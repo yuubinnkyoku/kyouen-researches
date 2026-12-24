@@ -622,3 +622,14 @@ trace モーメントの文献照合、twist/H¹。
 - K3119: `span_R{π^k,(π)_k} = {f: f(C14)=0 かつ f(C12)=f(C13)}` (rank23, codim2);
   saturation basis 22 e_C + e_C12+e_C13; index90。
 - 検証: **929 ゲート 0 失敗 / 606 テスト OK**; K3119 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 41 / 丸 402–404): C12,C13,C14 が不可視な理由
+
+詳細: `research/log/2026-12-24-invisible-classes-signature.md`。
+
+- K3120: C14 は唯一の all-zero fixed-count row; C12,C13 は唯一の重複 row pair。
+  ordered-tuple chars は row のみの関数なので C14 無視・C12/C13 不区別;
+  subset は tri45 k=2 (4 vs0)・k=3 (C14=3) で分離。
+- 検証: **932 ゲート 0 失敗 / 609 テスト OK**; K3120 validation エラー 0。

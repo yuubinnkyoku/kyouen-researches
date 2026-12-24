@@ -9547,6 +9547,39 @@ def gate_ordered_tuple_span_characterization():
     return {"span": "f(C14)=0, f(C12)=f(C13)", "codim": 2, "index": 90}
 
 
+def gate_invisible_classes_signature():
+    """Why C12,C13,C14 are invisible to ordered-tuple characters (K3120)."""
+    import json
+    with open(os.path.join(OUT, "invisible_classes_signature.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("INVCLASS/C14_unique_zero_row_C12_C13_unique_duplicate_row",
+         all(ch.values()) and d["zero_rows"] == ["C14"]
+         and d["duplicate_row_groups"] == [["C12", "C13"]]
+         and d["C12_C13_row"] == [0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+         and d["C14_row"] == [0] * 10
+         and ch["C14_unique_zero_row"]
+         and ch["C12_C13_unique_duplicate_row"]
+         and ch["C12_C13_row_tri45_only"],
+         [d["zero_rows"], d["duplicate_row_groups"],
+          d["C12_C13_row"]])
+    gate("INVCLASS/minimal_subset_witnesses_C12C13_k2_C14_k3",
+         d["C12_C13_subset_difference_minimal_witnesses"][0]
+             == [2, "tri45", 4, 0]
+         and d["C14_subset_nonzero_minimal_witnesses"][0]
+             == [3, "tri45", 3]
+         and ch["C12_C13_tri45_k2_witness_4_vs_0"]
+         and ch["C14_tri45_k3_witness_3"],
+         [d["C14_subset_nonzero_minimal_witnesses"][:2],
+          d["C12_C13_subset_difference_minimal_witnesses"][:2]])
+    gate("INVCLASS/all_checks",
+         all(ch.values()),
+         [ch])
+    return {"zero_row": ["C14"], "duplicate_pair": ["C12", "C13"],
+            "witness": "tri45 k2/k3"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10312,6 +10345,7 @@ def main():
     reflection_schur_functors_out = gate_reflection_schur_functors()
     orthogonal_complement_class_functions_out = gate_orthogonal_complement_class_functions()
     ordered_tuple_span_characterization_out = gate_ordered_tuple_span_characterization()
+    invisible_classes_signature_out = gate_invisible_classes_signature()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10624,6 +10658,7 @@ def main():
         "reflection_schur_functors": reflection_schur_functors_out,
         "orthogonal_complement_class_functions": orthogonal_complement_class_functions_out,
         "ordered_tuple_span_characterization": ordered_tuple_span_characterization_out,
+        "invisible_classes_signature": invisible_classes_signature_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

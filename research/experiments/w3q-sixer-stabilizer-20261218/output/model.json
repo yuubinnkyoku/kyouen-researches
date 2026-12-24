@@ -13705,10 +13705,82 @@
    ],
    "gate": "OTSPAN/saturation_basis_23_index90",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     "C14"
+    ],
+    [
+     [
+      "C12",
+      "C13"
+     ]
+    ],
+    [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "gate": "INVCLASS/C14_unique_zero_row_C12_C13_unique_duplicate_row",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      3,
+      "tri45",
+      3
+     ],
+     [
+      6,
+      "tri45",
+      3
+     ]
+    ],
+    [
+     [
+      2,
+      "tri45",
+      4,
+      0
+     ],
+     [
+      3,
+      "ds36",
+      4,
+      0
+     ]
+    ]
+   ],
+   "gate": "INVCLASS/minimal_subset_witnesses_C12C13_k2_C14_k3",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "C12_C13_row_tri45_only": true,
+     "C12_C13_tri45_k2_witness_4_vs_0": true,
+     "C12_C13_unique_duplicate_row": true,
+     "C14_tri45_k3_witness_3": true,
+     "C14_unique_zero_row": true
+    }
+   ],
+   "gate": "INVCLASS/all_checks",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 929,
+ "gates_total": 932,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14999,6 +15071,16 @@
    ]
   ],
   "total": 5
+ },
+ "invisible_classes_signature": {
+  "duplicate_pair": [
+   "C12",
+   "C13"
+  ],
+  "witness": "tri45 k2/k3",
+  "zero_row": [
+   "C14"
+  ]
  },
  "involution_degree_constraint": {
   "involutions": 892,

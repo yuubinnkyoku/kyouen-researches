@@ -1,0 +1,3 @@
+zero rows ['C14'] dups [['C12', 'C13']]
+C14 witnesses [[3, 'tri45', 3], [6, 'tri45', 3], [9, 'ds36', 4]] C12/C13 diff [[2, 'tri45', 4, 0], [3, 'ds36', 4, 0], [3, 'flags135', 5, 1]]
+checks: {'C14_unique_zero_row': True, 'C12_C13_unique_duplicate_row': True, 'C12_C13_row_tri45_only': True, 'C14_tri45_k3_witness_3': True, 'C12_C13_tri45_k2_witness_4_vs_0': True}

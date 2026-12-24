@@ -585,3 +585,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `OTSPAN/*` (3) → **929 ゲート 0 失敗 / 606 テスト OK**。
 詳細ログ `2026-12-24-ordered-tuple-span-characterization.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 41 / 402–404): C12,C13,C14 が不可視な理由
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3120](../knowledge/items/K3120-invisible-classes-signature-c12-c13-c14.md) | computation | computed | **invisible classes**: C14 唯一の zero row; C12/C13 唯一の重複 row; subset witness tri45 k2=4/0, k3 C14=3 |
+
+新ゲート `INVCLASS/*` (3) → **932 ゲート 0 失敗 / 609 テスト OK**。
+詳細ログ `2026-12-24-invisible-classes-signature.md`。

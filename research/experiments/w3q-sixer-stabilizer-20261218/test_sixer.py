@@ -6721,6 +6721,34 @@ class OrderedTupleSpanCharacterizationTests(unittest.TestCase):
         self.assertTrue(d["checks"]["L_ord_index_in_saturation_90"])
 
 
+class InvisibleClassesSignatureTests(unittest.TestCase):
+    """Why C12,C13,C14 are invisible to ordered-tuple characters (K3120)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "invisible_classes_signature.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_unique_rows(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["zero_rows"], ["C14"])
+        self.assertEqual(d["duplicate_row_groups"], [["C12", "C13"]])
+        self.assertEqual(d["C12_C13_row"], [0, 0, 1, 0, 0, 0, 0, 0, 0, 0])
+
+    def test_witnesses(self):
+        d = self.d
+        self.assertEqual(d["C12_C13_subset_difference_minimal_witnesses"][0],
+                         [2, "tri45", 4, 0])
+        self.assertEqual(d["C14_subset_nonzero_minimal_witnesses"][0],
+                         [3, "tri45", 3])
+
+    def test_rows_C14_zero(self):
+        self.assertEqual(self.d["C14_row"], [0] * 10)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
