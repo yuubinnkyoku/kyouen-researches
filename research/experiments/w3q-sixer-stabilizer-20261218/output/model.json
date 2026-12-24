@@ -14928,10 +14928,61 @@
    ],
    "gate": "GQOVSRG40/traces_0_480_960_spectrum_12_2_minus4",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      1,
+      8,
+      9
+     ],
+     [
+      2,
+      35,
+      36
+     ],
+     [
+      5,
+      19,
+      20
+     ],
+     [
+      6,
+      26,
+      30
+     ]
+    ]
+   ],
+   "gate": "GQ40SUB/local_4K3_degrees2_components",
+   "ok": true
+  },
+  {
+   "detail": [
+    27,
+    [
+     8
+    ],
+    108,
+    36
+   ],
+   "gate": "GQ40SUB/distance2_27_8regular_108edges_36triangles_connected",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "0": 27,
+     "1": 108,
+     "3": 216
+    }
+   ],
+   "gate": "GQ40SUB/distance2_common_0x27_1x108_3x216",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1001,
+ "gates_total": 1004,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17239,6 +17290,10 @@
  "ovoid40_srg": {
   "graph": "SRG(40,12,2,4)",
   "identified": "GQ(3,3) point graph"
+ },
+ "ovoid40_subconstituents": {
+  "distance2": "27,8-reg,108 edges,36 triangles",
+  "local": "4K3"
  },
  "ovoid_intersections": {
   "global_pairs": 19900,

@@ -7467,6 +7467,36 @@ class Ovoid40SRGTests(unittest.TestCase):
                          {"12": 1, "2": 24, "-4": 15})
 
 
+class Ovoid40SubconstituentTests(unittest.TestCase):
+    """Subconstituents at a vertex of SRG(40,12,2,4) (K3155)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid40_subconstituents.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_local_4K3(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(sorted(len(c) for c in d["local_components"]),
+                         [3, 3, 3, 3])
+        self.assertEqual(d["local_degrees"], [2] * 12)
+
+    def test_distance2(self):
+        d = self.d
+        self.assertEqual(d["distance2_size"], 27)
+        self.assertEqual(set(d["distance2_degrees"]), {8})
+        self.assertEqual(d["distance2_edges"], 108)
+        self.assertEqual(d["distance2_triangles"], 36)
+        self.assertTrue(d["distance2_connected"])
+
+    def test_common_distribution(self):
+        self.assertEqual(self.d["distance2_common_neighbor_distribution"],
+                         {"0": 27, "1": 108, "3": 216})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

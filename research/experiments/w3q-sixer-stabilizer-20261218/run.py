@@ -10432,6 +10432,36 @@ def gate_ovoid40_srg():
     return {"graph": "SRG(40,12,2,4)", "identified": "GQ(3,3) point graph"}
 
 
+def gate_ovoid40_subconstituents():
+    """Subconstituents at a vertex of the 40-orbit SRG(40,12,2,4) (K3155)."""
+    import json
+    with open(os.path.join(OUT, "ovoid40_subconstituents.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40SUB/local_4K3_degrees2_components",
+         all(ch.values())
+         and sorted(len(c) for c in d["local_components"]) == [3, 3, 3, 3]
+         and d["local_degrees"] == [2] * 12
+         and ch["local_4_components_K3"],
+         [d["local_components"]])
+    gate("GQ40SUB/distance2_27_8regular_108edges_36triangles_connected",
+         d["distance2_size"] == 27
+         and set(d["distance2_degrees"]) == {8}
+         and d["distance2_edges"] == 108
+         and d["distance2_connected"] and d["distance2_triangles"] == 36
+         and ch["distance2_27_8_regular_108_edges"]
+         and ch["distance2_connected"] and ch["distance2_triangles_36"],
+         [d["distance2_size"], sorted(set(d["distance2_degrees"])),
+          d["distance2_edges"], d["distance2_triangles"]])
+    gate("GQ40SUB/distance2_common_0x27_1x108_3x216",
+         d["distance2_common_neighbor_distribution"]
+             == {"0": 27, "1": 108, "3": 216}
+         and ch["distance2_common_0x27_1x108_3x216"],
+         [d["distance2_common_neighbor_distribution"]])
+    return {"local": "4K3", "distance2": "27,8-reg,108 edges,36 triangles"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11221,6 +11251,7 @@ def main():
     ovoid_stabilizer_invariants_out = gate_ovoid_stabilizer_invariants()
     ovoid_intersections_out = gate_ovoid_intersections()
     ovoid40_srg_out = gate_ovoid40_srg()
+    ovoid40_subconstituents_out = gate_ovoid40_subconstituents()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11557,6 +11588,7 @@ def main():
         "ovoid_stabilizer_invariants": ovoid_stabilizer_invariants_out,
         "ovoid_intersections": ovoid_intersections_out,
         "ovoid40_srg": ovoid40_srg_out,
+        "ovoid40_subconstituents": ovoid40_subconstituents_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -875,3 +875,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3153: 40-orbit 内 intersection=3 adjacency で degree12, λ=2, μ=4,
   A²=−2A+8I+4J, traces0,480,960, spectrum12¹2²⁴(−4)¹⁵。
 - 検証: **1001 ゲート 0 失敗 / 678 テスト OK**; K3153 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 64 / 丸 450–452): SRG(40,12,2,4) の subconstituents
+
+詳細: `research/log/2026-12-25-srg40-subconstituents.md`。
+
+- K3155: local graph = 4K3; distance2 = 27 vertices, 8-regular, 108 edges,
+  36 triangles, common dist {0:27,1:108,3:216}; not SRG。
+- 検証: **1004 ゲート 0 失敗 / 681 テスト OK**; K3155 validation エラー 0。

@@ -850,3 +850,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQOVSRG40/*` (3) → **1001 ゲート 0 失敗 / 678 テスト OK**。
 詳細ログ `2026-12-25-ovoid40-srg.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 64 / 450–452): SRG(40,12,2,4) の subconstituents
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3155](../knowledge/items/K3155-srg40-subconstituents-local-4k3-distance2-27.md) | computation | computed | **SRG40 subconstituents**: local=4K3; distance2=27 vertices 8-regular, 108 edges, 36 triangles, common {0:27,1:108,3:216} |
+
+新ゲート `GQ40SUB/*` (3) → **1004 ゲート 0 失敗 / 681 テスト OK**。
+詳細ログ `2026-12-25-srg40-subconstituents.md`。

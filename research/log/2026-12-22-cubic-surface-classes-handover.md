@@ -2805,3 +2805,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
   torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 64 / 450–452): SRG(40,12,2,4) の subconstituents
+
+詳細ログ: `research/log/2026-12-25-srg40-subconstituents.md`。
+
+- K3155: local graph=4K3; distance2=27 vertices 8-regular, 108 edges,
+  36 triangles, common dist {0:27,1:108,3:216}; not SRG。
+- 新ゲート GQ40SUB/* 3 → **1004 ゲート / 681 テスト** (0 failed, OK)。
+- 残り: distance2 graph の spectrum/27 lines との関係, 11 incidence maps 部分代数,
+  e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。
