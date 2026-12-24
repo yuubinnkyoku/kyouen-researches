@@ -7,7 +7,10 @@ audit-first re-parse):
   pp1..pp4 + b1..b4 after a 30M battery), 2 third rows at the resolving cap
   (A/B, plus A30/B30 iff third INDET at cap), gate 4/4 fresh-cold node-exact
   on the replay fields, third A/B pair-identical excluding tag and wall_s,
-  legal derived == expected on every row, 0 WIN rows. Third-escalation
+  legal derived == expected on every row. A single first-WIN key is accepted
+  iff res15 == resfin == third result == 1 (all rows agree) and the battery
+  stop-first-win marker is exactly one STOP_FIRST_WIN line naming that key
+  (STOP_AT_WIN closure); WIN rows on any other key are FAIL. Third-escalation
   records (third INDET runlimit:cap at the resolving cap -> A30/B30 at 30M)
   are accepted iff the A30/B30 pair is pair-identical with result == the
   gate result (the 218829/660015/185861 pattern, 2200z ck2 precedent).
@@ -80,14 +83,14 @@ for kid in order:
     if len(nodes) != 1:
         problems.append("nodes-not-exact(%s)" % sorted(nodes))
     if len(results) != 1:
-        problems.append("results-not-uniform(%s)" % sorted(results))
+        problems.append("resutts-not-uniform(%s)" % sorted(results))
     resfin = int(next(iter(results))) if results else None
     for r in gate_rows:
         if r[2][2] != expected_legal[kid]:
             problems.append("gate-legal-mismatch(cap=%d,tag=%s,%s!=%s)" % (r[0], r[1], r[2][2], expected_legal[kid]))
             break
-    if any(r[2][5] == "1" for r in gate_rows):
-        problems.append("WIN-gate-row")
+    if any(r[2][5] == "1" for r in gate_rows) and resfin != 1:
+        problems.append("WIN-gate-row-on-non-WIN-key")
 
     tpath = os.path.join(RAW, "third-%s.txt" % kid)
     third_rows = []
@@ -110,7 +113,7 @@ for kid in order:
         if a_rows[0][2][4] == "0":
             # third-escalation record (the 218829/660015/185861 pattern,
             # 2200z ck2 precedent): the third A/B pair at the resolving cap
-            # is legitimately INDET (result=0) with runlimit:cap disclosed
+            # is legitimely INDET (result=0) with runlimit:cap disclosed
             # on both rows; the verdict source is the escalated A30/B30 pair
             # at 30M, which must be pair-identical with result == resfin.
             if "runlimit:cap" not in a_rows[0][2] or "runlimit:cap" not in a_rows[1][2]:
@@ -125,10 +128,26 @@ for kid in order:
                     problems.append("A30B30-not-pair-identical")
                 if esc[0][2][4] != str(resfin):
                     problems.append("A30-result-vs-gate(%s vs %s)" % (esc[0][2][4], resfin))
-        elif a_rows[0][2][4] != str(resfin):
+          elif a_rows[0][2][4] != str(resfin):
             problems.append("third-result-vs-gate(%s vs %s)" % (a_rows[0][2][4], resfin))
-    if any(r[2][4] == "1" for r in third_rows):
-        problems.append("WIN-third-row")
+    if any(r[2][4] == "1" for r in third_rows) and resfin != 1:
+        problems.append("WIN-third-row-on-non-WIN-key")
+    if resfin == 1:
+        # First-WIN key (STOP_AT_WIN): every structural check above applies;
+        # additionally require the runner's stop-first-win marker to be the
+        # single STOP_FIRST_WIN line of the battery and to name this key.
+        sp = os.path.join(RAW, "stop-first-win.txt")
+        ok_sp = False
+        if os.path.exists(sp):
+            with open(sp) as f:
+                sp_lines = [l.strip() for l in f if l.strip()]
+            ok_sp = (
+                len(sp_lines) == 1
+                and sp_lines[0].split()[0] == "STOP_FIRST_WIN"
+                and sp_lines[0].split()[1] == kid
+                )
+        if not ok-sp:
+                problems.append("WIN-without-valid-stop-marker")
 
     if problems:
         fails += 1
