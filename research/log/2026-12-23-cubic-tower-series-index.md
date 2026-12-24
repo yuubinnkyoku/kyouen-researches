@@ -784,3 +784,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GRAMPOLY/*` (3) → **983 ゲート 0 失敗 / 660 テスト OK**。
 詳細ログ `2026-12-25-incidence-gram-polynomials.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 58 / 438–440): tritangent graph の clique 構造
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3146](../knowledge/items/K3146-tritangent-plane-graph-maximal-cliques.md) | computation | computed | **clique structure**: K3=270,K4=135,K5=27; maximal=27 K5 = 27 lines; every edge in unique K5 |
+
+新ゲート `TRICLIQUE/*` (3) → **986 ゲート 0 失敗 / 663 テスト OK**。
+詳細ログ `2026-12-25-tritangent-cliques.md`。

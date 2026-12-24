@@ -7291,6 +7291,31 @@ class IncidenceGramPolynomialsTests(unittest.TestCase):
         self.assertEqual(r["sixerline432"]["eigenvalues"], {"16": 27})
 
 
+class TritangentCliqueTests(unittest.TestCase):
+    """Clique structure of the tritangent-plane graph: 27 maximal K5s (K3146)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tritangent_cliques.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_counts(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["clique_counts"], {"3": 270, "4": 135, "5": 27})
+
+    def test_maximal_cliques(self):
+        d = self.d
+        self.assertEqual(d["maximal_clique_size_distribution"], {"5": 27})
+        self.assertEqual(d["num_maximal_cliques"], 27)
+        self.assertTrue(d["K5_equal_lines"])
+
+    def test_edges(self):
+        self.assertTrue(self.d["edges_in_unique_K5"])
+        self.assertTrue(self.d["checks"]["every_edge_in_unique_K5"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

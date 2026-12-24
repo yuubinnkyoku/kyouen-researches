@@ -2718,3 +2718,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: integral torsion の W-加群構造, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 58 / 438–440): tritangent graph の clique 構造
+
+詳細ログ: `research/log/2026-12-25-tritangent-cliques.md`。
+
+- K3146: K3=270, K4=135, K5=27; 27 K5 = line の5 planes; maximal cliques は
+  27個の K5 のみ; 全 edge が unique K5 に属す。
+- 新ゲート TRICLIQUE/* 3 → **986 ゲート / 663 テスト** (0 failed, OK)。
+- 残り: GQ(4,2) ovoid/spread, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

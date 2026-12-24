@@ -10234,6 +10234,33 @@ def gate_incidence_gram_polynomials():
             "sixers72": "11I+5J-5A"}
 
 
+def gate_tritangent_cliques():
+    """Clique structure of the tritangent-plane graph: 27 maximal K5s (K3146)."""
+    import json
+    with open(os.path.join(OUT, "tritangent_cliques.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("TRICLIQUE/clique_counts_K3_270_K4_135_K5_27",
+         all(ch.values()) and d["clique_counts"] == {"3": 270, "4": 135,
+                                                     "5": 27}
+         and ch["clique_counts_K3_270_K4_135_K5_27"]
+         and ch["K4_and_K3_are_subsets_of_lines"],
+         [d["clique_counts"]])
+    gate("TRICLIQUE/maximal_only_27_K5_and_K5_equal_line_sets",
+         d["maximal_clique_size_distribution"] == {"5": 27}
+         and d["num_maximal_cliques"] == 27 and d["K5_equal_lines"]
+         and ch["K5s_equal_27_line_plane_sets"]
+         and ch["maximal_cliques_only_27_K5"],
+         [d["maximal_clique_size_distribution"],
+          d["num_maximal_cliques"], d["K5_equal_lines"]])
+    gate("TRICLIQUE/every_edge_in_unique_K5",
+         d["edges_in_unique_K5"]
+         and ch["every_edge_in_unique_K5"] and ch["all_edges_covered"],
+         [d["edges_in_unique_K5"]])
+    return {"K3": 270, "K4": 135, "K5": 27, "maximal": "27 K5 = lines"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11017,6 +11044,7 @@ def main():
     incidence_atlas_out = gate_incidence_atlas()
     incidence_kernel_modules_out = gate_incidence_kernel_modules()
     incidence_gram_polynomials_out = gate_incidence_gram_polynomials()
+    tritangent_cliques_out = gate_tritangent_cliques()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11347,6 +11375,7 @@ def main():
         "incidence_atlas": incidence_atlas_out,
         "incidence_kernel_modules": incidence_kernel_modules_out,
         "incidence_gram_polynomials": incidence_gram_polynomials_out,
+        "tritangent_cliques": tritangent_cliques_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

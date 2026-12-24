@@ -814,3 +814,13 @@ trace モーメントの文献照合、twist/H¹。
   sixers72 11I+5J−5A (96¹36⁶6²⁰); int135 10I+A; skew216 15I+J−A;
   pairs351 25I+J; flags 5I; sixerline/dsline 16I; lines I。
 - 検証: **983 ゲート 0 失敗 / 660 テスト OK**; K3145 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 58 / 丸 438–440): tritangent graph の clique 構造
+
+詳細: `research/log/2026-12-25-tritangent-cliques.md`。
+
+- K3146: K3=270, K4=135, K5=27; 27 K5 = line の5 planes; maximal cliques は
+  27個の K5 のみ; 全 edge が unique K5 に属す。
+- 検証: **986 ゲート 0 失敗 / 663 テスト OK**; K3146 validation エラー 0。

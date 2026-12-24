@@ -14655,10 +14655,39 @@
    ],
    "gate": "GRAMPOLY/scalar_flags5_sixerline16_dsline16_lines1",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "3": 270,
+     "4": 135,
+     "5": 27
+    }
+   ],
+   "gate": "TRICLIQUE/clique_counts_K3_270_K4_135_K5_27",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "5": 27
+    },
+    27,
+    true
+   ],
+   "gate": "TRICLIQUE/maximal_only_27_K5_and_K5_equal_line_sets",
+   "ok": true
+  },
+  {
+   "detail": [
+    true
+   ],
+   "gate": "TRICLIQUE/every_edge_in_unique_K5",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 983,
+ "gates_total": 986,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17634,6 +17663,12 @@
    0,
    1
   ]
+ },
+ "tritangent_cliques": {
+  "K3": 270,
+  "K4": 135,
+  "K5": 27,
+  "maximal": "27 K5 = lines"
  },
  "tritangent_distance_transitive": {
   "array": "{12,8;1,3}",
