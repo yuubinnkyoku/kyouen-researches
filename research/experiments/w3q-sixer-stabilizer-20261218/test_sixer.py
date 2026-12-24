@@ -7754,6 +7754,34 @@ class GQ33SpreadTests(unittest.TestCase):
         self.assertEqual(51840 // self.d["num_spreads_by_orbit"][0], 1440)
 
 
+class GQ33SpreadDoubleSixTests(unittest.TestCase):
+    """36 GQ(3,3) spreads and 36 double sixes are isomorphic W-sets (K3169)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "gq33_spreads_double_sixes.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_characters_equal(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["spread_fixed_counts"],
+                         d["double_six_fixed_counts"])
+        self.assertEqual(len(d["spread_fixed_counts"]), 25)
+
+    def test_fixed_count_multiset(self):
+        self.assertEqual(sorted(self.d["spread_fixed_counts"].values()),
+                         [0] * 8 + [1] * 4 + [2] * 3 + [3] * 2
+                         + [4] * 2 + [6] * 2 + [8, 12, 16, 36])
+
+    def test_reps_and_spreads(self):
+        ch = self.d["checks"]
+        self.assertTrue(ch["25_class_reps_found"])
+        self.assertTrue(ch["36_spreads"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

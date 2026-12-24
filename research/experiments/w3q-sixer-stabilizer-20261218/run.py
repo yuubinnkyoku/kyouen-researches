@@ -10722,6 +10722,33 @@ def gate_gq33_spreads_ovoids():
             "stabilizer": 1440}
 
 
+def gate_gq33_spreads_double_sixes():
+    """36 GQ(3,3) spreads and 36 double sixes are isomorphic W-sets (K3169)."""
+    import json
+    with open(os.path.join(OUT, "gq33_spreads_double_sixes.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    sf = d["spread_fixed_counts"]
+    df = d["double_six_fixed_counts"]
+    gate("GQ33DSISO/25_reps_36_spreads_characters_equal",
+         all(ch.values()) and ch["25_class_reps_found"]
+         and ch["36_spreads"]
+         and ch["permutation_characters_equal_spreads_ds36"]
+         and sf == df and len(sf) == 25,
+         [len(sf), len(df)])
+    gate("GQ33DSISO/spread_fixed_equals_ds36_fixed_all25_classes",
+         sf == df,
+         [sf])
+    expected = [0] * 8 + [1] * 4 + [2] * 3 + [3] * 2 + [4] * 2 \
+        + [6] * 2 + [8, 12, 16, 36]
+    gate("GQ33DSISO/fixed_counts_multiset_expected",
+         sorted(sf.values()) == expected
+         and ch["fixed_counts_list"] == expected,
+         [sorted(sf.values())])
+    return {"W_sets_isomorphic": True, "size": 36, "stabilizer": 1440}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11521,6 +11548,7 @@ def main():
     ovoid_parallel_class_graph_out = gate_ovoid_parallel_class_graph()
     ovoid_parallel_class_lines_out = gate_ovoid_parallel_class_lines()
     gq33_spreads_ovoids_out = gate_gq33_spreads_ovoids()
+    gq33_spreads_double_sixes_out = gate_gq33_spreads_double_sixes()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11867,6 +11895,7 @@ def main():
         "ovoid_parallel_class_graph": ovoid_parallel_class_graph_out,
         "ovoid_parallel_class_lines": ovoid_parallel_class_lines_out,
         "gq33_spreads_ovoids": gq33_spreads_ovoids_out,
+        "gq33_spreads_double_sixes": gq33_spreads_double_sixes_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

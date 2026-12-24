@@ -15411,10 +15411,84 @@
    ],
    "gate": "GQ33SPREAD/stabilizer_order_1440",
    "ok": true
+  },
+  {
+   "detail": [
+    25,
+    25
+   ],
+   "gate": "GQ33DSISO/25_reps_36_spreads_characters_equal",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "C1": 36,
+     "C10": 3,
+     "C11": 0,
+     "C12": 0,
+     "C13": 0,
+     "C14": 0,
+     "C15": 1,
+     "C16": 16,
+     "C17": 4,
+     "C18": 2,
+     "C19": 6,
+     "C2": 8,
+     "C20": 0,
+     "C21": 4,
+     "C22": 1,
+     "C23": 1,
+     "C24": 0,
+     "C25": 1,
+     "C3": 12,
+     "C4": 0,
+     "C5": 2,
+     "C6": 6,
+     "C7": 0,
+     "C8": 2,
+     "C9": 3
+    }
+   ],
+   "gate": "GQ33DSISO/spread_fixed_equals_ds36_fixed_all25_classes",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     3,
+     3,
+     4,
+     4,
+     6,
+     6,
+     8,
+     12,
+     16,
+     36
+    ]
+   ],
+   "gate": "GQ33DSISO/fixed_counts_multiset_expected",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1031,
+ "gates_total": 1034,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15504,6 +15578,11 @@
   "checks_ok": true,
   "count03_with_class_aut": 36,
   "npoints_marginal": 35
+ },
+ "gq33_spreads_double_sixes": {
+  "W_sets_isomorphic": true,
+  "size": 36,
+  "stabilizer": 1440
  },
  "gq33_spreads_ovoids": {
   "W_orbit": [

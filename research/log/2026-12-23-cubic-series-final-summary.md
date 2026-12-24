@@ -975,3 +975,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3168: alpha=7 (no ovoid size10); 36 spreads; W orbit [36], stabilizer1440;
   36=double sixes 数と一致。
 - 検証: **1031 ゲート 0 失敗 / 708 テスト OK**; K3168 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 74 / 丸 470–472): 36 GQ(3,3) spreads と36 double sixes は W(E6)-同型
+
+詳細: `research/log/2026-12-25-gq33-spreads-double-sixes.md`。
+
+- K3169: permutation characters (25類固定点数) 完全一致; 両者 single orbit36,
+  stabilizer1440; W(E6)-同変 bijection が存在 (explicit 未構成)。
+- 検証: **1034 ゲート 0 失敗 / 711 テスト OK**; K3169 validation エラー 0。

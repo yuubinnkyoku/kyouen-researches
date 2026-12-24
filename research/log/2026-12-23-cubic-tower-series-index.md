@@ -960,3 +960,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ33SPREAD/*` (3) → **1031 ゲート 0 失敗 / 708 テスト OK**。
 詳細ログ `2026-12-25-gq33-spreads-ovoids.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 74 / 470–472): 36 GQ(3,3) spreads と36 double sixes は W(E6)-同型
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3169](../knowledge/items/K3169-gq33-spreads-double-sixes-isomorphic-w-sets.md) | computation | computed | **spreads ↔ double sixes W-isomorphism**: permutation characters equal on all25 classes; both orbit36 stab1440; equivariant bijection exists |
+
+新ゲート `GQ33DSISO/*` (3) → **1034 ゲート 0 失敗 / 711 テスト OK**。
+詳細ログ `2026-12-25-gq33-spreads-double-sixes.md`。
