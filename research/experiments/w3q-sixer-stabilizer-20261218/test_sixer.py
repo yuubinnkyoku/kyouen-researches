@@ -7055,7 +7055,7 @@ class GQLocalSubconstituentTests(unittest.TestCase):
 
 
 class TritangentDistanceTransitiveTests(unittest.TestCase):
-    """Tritangent-plane graph is distance-transitive rank 3 (K3133)."""
+    """Tritangent-plane graph is distance-transitive rank 3 (K3137)."""
 
     @classmethod
     def setUpClass(cls):

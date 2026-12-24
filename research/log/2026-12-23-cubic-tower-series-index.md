@@ -714,7 +714,7 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3133](../knowledge/items/K3133-tritangent-plane-graph-distance-transitive.md) | computation | computed | **distance-transitive rank3**: plane41 stabilizer 1152; orbits 1,12,32; N/M transitive; intersection array {12,8;1,3} |
+| [K3137](../knowledge/items/K3137-tritangent-plane-graph-distance-transitive.md) | computation | computed | **distance-transitive rank3**: plane41 stabilizer 1152; orbits 1,12,32; N/M transitive; intersection array {12,8;1,3} |
 
 新ゲート `TRIDIST/*` (3) → **965 ゲート 0 失敗 / 642 テスト OK**。
 詳細ログ `2026-12-24-tritangent-distance-transitive.md`。

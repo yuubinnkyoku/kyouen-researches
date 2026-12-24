@@ -1,5 +1,5 @@
 ---
-id: K3133
+id: K3137
 title: "**tritangent plane graph は distance-transitive (rank 3)**: W(E6) を e6.generators() から全列挙 (order51840) し、plane41 の stabilizer (order **1152**) の 45 planes への orbit を計算。orbits は **{plane41} (1), neighbors (12), distance2 (32)** の3つで、stabilizer は 12 neighbors に推移的、32 distance2 にも推移的 → graph は **distance-transitive, rank3**, intersection array **{12,8;1,3}** (b0=12,b1=8,c1=1,c2=3,a1=3,a2=9)。"
 kind: computation
 status: computed

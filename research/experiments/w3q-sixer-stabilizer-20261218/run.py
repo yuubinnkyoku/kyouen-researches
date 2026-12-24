@@ -9938,7 +9938,7 @@ def gate_gq_local_subconstituent():
 
 
 def gate_tritangent_distance_transitive():
-    """The tritangent-plane graph is distance-transitive rank 3 (K3133)."""
+    """The tritangent-plane graph is distance-transitive rank 3 (K3137)."""
     import json
     with open(os.path.join(OUT, "tritangent_distance_transitive.json"),
               encoding="utf-8") as fh:

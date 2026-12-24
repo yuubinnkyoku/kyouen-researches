@@ -2622,7 +2622,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-24-tritangent-distance-transitive.md`。
 
-- K3133: W(E6) 51840 を列挙、plane41 stabilizer 1152; orbits {1,12,32};
+- K3137: W(E6) 51840 を列挙、plane41 stabilizer 1152; orbits {1,12,32};
   N=12, distance2=32 に推移的; rank3; intersection array {12,8;1,3}。
 - 新ゲート TRIDIST/* 3 → **965 ゲート / 642 テスト** (0 failed, OK)。
 - 残り: stabilizer の内部構造, 11 incidence maps 部分代数, e_i の V 上行列,

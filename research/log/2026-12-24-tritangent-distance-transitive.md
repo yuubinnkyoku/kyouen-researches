@@ -1,9 +1,9 @@
 # tritangent plane graph は distance-transitive (rank 3) (新ゴール round 51 / 丸 424–426, 2026-12-24)
 
 round 51 は K3131/K3132 の tritangent-plane graph について、plane41 stabilizer の
-orbit を W(E6) 全列挙で計算し、distance-transitivity を確認した (K3133)。
+orbit を W(E6) 全列挙で計算し、distance-transitivity を確認した (K3137)。
 
-## K3133: distance-transitive (tritangent_distance_transitive.py)
+## K3137: distance-transitive (tritangent_distance_transitive.py)
 
 - e6.generators() から W(E6) を全列挙: **order 51840**。
 - plane41 の stabilizer: **order 1152** (=|W|/45)。
@@ -19,11 +19,14 @@ orbit を W(E6) 全列挙で計算し、distance-transitivity を確認した (K
 ## 検証・数値
 
 - **965 ゲート 0 失敗** (前回 962 + TRIDIST 3)、**642 テスト OK** (前回 639 + 3)。
-- K3133 validation エラー 0。
-- 新規 K: **K3133**。
+- K3137 validation エラー 0。
+- 新規 K: **K3137**。
 - 新規 script: `tritangent_distance_transitive.py`;
   出力: `output/tritangent_distance_transitive.{json,log}`,
   `output/run_round51_checks.log`。
+- 注: 当初 K3133 として push したが、他レーンが K3133–K3136 を使用したため
+  **K3137 へ再採番** (自分のファイル・参照のみ更新; 他レーンの K3133–K3136 は
+  変更せず)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -38,4 +41,4 @@ orbit を W(E6) 全列挙で計算し、distance-transitivity を確認した (K
 
 - `tritangent_distance_transitive.py`
 - `output/tritangent_distance_transitive.{json,log}`, `output/run_round51_checks.log`
-- K: `research/knowledge/items/K3133-tritangent-plane-graph-distance-transitive.md`
+- K: `research/knowledge/items/K3137-tritangent-plane-graph-distance-transitive.md`

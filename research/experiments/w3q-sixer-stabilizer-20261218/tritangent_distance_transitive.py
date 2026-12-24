@@ -1,4 +1,4 @@
-"""The tritangent-plane graph is distance-transitive of rank 3 (K3133).
+"""The tritangent-plane graph is distance-transitive of rank 3 (K3137).
 
 We enumerate W(E6) explicitly from e6.generators() (51840 elements as
 permutations of the 27 lines), take the stabilizer of the Coxeter-fixed plane

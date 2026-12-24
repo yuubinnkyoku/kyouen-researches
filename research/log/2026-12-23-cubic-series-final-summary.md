@@ -749,6 +749,6 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-24-tritangent-distance-transitive.md`。
 
-- K3133: W(E6) 51840 を列挙、plane41 stabilizer 1152; orbits {1,12,32};
+- K3137: W(E6) 51840 を列挙、plane41 stabilizer 1152; orbits {1,12,32};
   N=12, distance2=32 に推移的; rank3; intersection array {12,8;1,3}。
-- 検証: **965 ゲート 0 失敗 / 642 テスト OK**; K3133 validation エラー 0。
+- 検証: **965 ゲート 0 失敗 / 642 テスト OK**; K3137 validation エラー 0。
