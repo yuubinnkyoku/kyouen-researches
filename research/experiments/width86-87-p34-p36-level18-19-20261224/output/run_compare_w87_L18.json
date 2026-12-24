@@ -1,0 +1,64 @@
+{
+ "w": 87,
+ "L": 18,
+ "recorded_pre_reset": {
+  "totalNodes": 3113985481,
+  "chunks": 636,
+  "capEscalations": 97,
+  "uniqueMasks": 3447,
+  "leaves": 2,
+  "survivors": 2
+ },
+ "rerun_this_session": {
+  "totalNodes": 3113985481,
+  "chunks": 636,
+  "capEscalations": 97,
+  "uniqueMasks": 3447,
+  "leaves": 2,
+  "survivors": 2
+ },
+ "identical": true,
+ "survivor_sets_rederived": {
+  "regionA_masks_0_880": [
+   0,
+   4,
+   9,
+   11,
+   23,
+   31,
+   36,
+   44,
+   56,
+   58,
+   63,
+   67,
+   74,
+   77,
+   80,
+   81,
+   85,
+   86
+  ],
+  "regionB_masks_2967_3300": [
+   0,
+   1,
+   5,
+   6,
+   9,
+   12,
+   19,
+   23,
+   28,
+   30,
+   42,
+   50,
+   55,
+   63,
+   75,
+   77,
+   82,
+   86
+  ]
+ },
+ "note": "rerun reproduces recorded aggregates exactly; survivor row sets independently re-derived by width_sweep_dump.mjs region re-scans with chunk-by-chunk identity vs the completed run state (see dump_region_compare.json)"
+}

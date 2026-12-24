@@ -1,0 +1,131 @@
+{
+ "witness": "w=87 L=18 sweep survivors = 11050-circle placements (36 pts, 18 double rows each)",
+ "S1": [
+  0,
+  1,
+  5,
+  6,
+  9,
+  12,
+  19,
+  23,
+  28,
+  30,
+  42,
+  50,
+  55,
+  63,
+  75,
+  77,
+  82,
+  86
+ ],
+ "S2": [
+  0,
+  4,
+  9,
+  11,
+  23,
+  31,
+  36,
+  44,
+  56,
+  58,
+  63,
+  67,
+  74,
+  77,
+  80,
+  81,
+  85,
+  86
+ ],
+ "checks": {
+  "c1_full_points": 48,
+  "c1_window": {
+   "points": 36,
+   "rows": 18
+  },
+  "c1_rows_match_S1": true,
+  "c1_each_row_double_36pts": true,
+  "p2_rows_match_S2": true,
+  "p2_each_row_double_36pts": true,
+  "p2_on_shifted_circle": true,
+  "p2_equals_indep_enum_C2tr_window": true,
+  "p2mirror_rows_match_S2": true,
+  "p2mirror_each_row_double_36pts": true,
+  "c2pre_is_y_mirror_of_C1": true,
+  "c2pre_rows19to105_match_S2plus19": true,
+  "c2pre_each_row_double_36pts": true,
+  "mirror_S2_eq_86minus_S1": true,
+  "survival_S1": [
+   {
+    "m": 19,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 23,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 7,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 29,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 43,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 47,
+    "alive": true,
+    "liveActualCircle": true
+   }
+  ],
+  "survival_S2": [
+   {
+    "m": 19,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 23,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 7,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 29,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 43,
+    "alive": true,
+    "liveActualCircle": true
+   },
+   {
+    "m": 47,
+    "alive": true,
+    "liveActualCircle": true
+   }
+  ],
+  "survival_all_alive": true,
+  "actual_circle_params_live_all": true,
+  "S1_valid": true,
+  "S2_valid": true,
+  "all": true
+ }
+}
