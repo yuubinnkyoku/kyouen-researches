@@ -119,3 +119,20 @@ research/experiments/n11-7626-battery-0510z-20261223/
 (MANIFEST-sha256 13 lines, self-line true-empty-hash convention;
 MANIFEST pins the stake-time state, closure additions are
 output-side only per the lane convention).
+
+## Terminal (1940z) - STOP_AT_WIN, WIN WITNESS, CLOSED
+
+- STOP_AT_WIN terminal 47/62 at 21:12:47Z (runner r9 clean exit
+  21:14:48Z): **WIN witness 56097** (single-service 7626), 45 LOSS(2),
+  1 INDET@30M (274934), 15 unmeasured (completeness not claimed).
+- Closure artifacts on main: per-key raws 47x5 + stop-first-win.txt +
+  runner logs; merged raw-gate-passes.txt (196 rows) / raw-third.txt
+  (102 rows) byte-exact (git blob sha1 verified); k18cal 4 brackets
+  (START x3 + END 21:18:15Z) all pins matched;
+  costchild-verdict-7626.csv 47 rows 0 mismatches.
+- audit_7626.py closure-side WIN-validation fix disclosed (fixed audit
+  47/47 PASS; 8910 WIN-flags-only convention; 0057z closure-side fix
+  precedent).
+- 56097 is a WIN costchild witness for class 7626 under ifadopted_r6,
+  adoption-pending; adjudication is the chain owner's alone.
+  **11x11 empty board UNKNOWN; verdicts NOT consumed.**

@@ -53,3 +53,42 @@ publish as keys complete.
   (rank 143, 0100z) in flight, 6538 (rank 144, 0247z) staked/queued,
   4933 (rank 141) owned by a parallel host. This stake does not touch
   any of those kits.
+
+## Closure (1940z) - STOP_AT_WIN TERMINAL, WIN WITNESS
+
+- Terminal at 47/62 (STOP_FIRST_WIN 56097 21:12:47Z; runner r9 clean
+  exit 21:14:48Z). Measured set: 45 LOSS(2) (43 @15M + 274960 @30M
+  battery), **1 WIN (56097)**, 1 INDET@30M (274934, third still
+  INDET at the 30M cap, 60M supplement not needed for the terminal);
+  15 unmeasured (completeness not claimed, STOP_AT_WIN terminal per
+  the 3984 1/62 precedent).
+- WIN witness 56097 (u62 children CSV priority 4861,
+  serves_classes {7626} only - no dual-closure partner): gate pp1-pp4
+  4/4 fresh-cold WIN node-exact 5,007,531 result=1 @15M; third A/B
+  pair-identical WIN 5,814,136 / ttHits 3,247,607 / ttOverwrites
+  1,646,861 / clean; legal 78 (derived==expected); done marker
+  21:12:47Z; stop-first-win.txt single STOP_FIRST_WIN line.
+  56097 is a WIN costchild witness for class 7626, adoption-pending
+  scratch, a projection input under ifadopted_r6, NOT an adjudicated
+  verdict; adjudication is the chain owner's alone. Cross-host xcheck
+  pending per the 1500z convention.
+- The 4 dual-service keys (169215/274962/250354/272612) all measured
+  LOSS(2): no second-class closure via them.
+- k18cal brackets all pins matched: START 05:16:28Z (stake), 19:54:06Z
+  (1940z takeover), 20:58:58Z (post-reset), END 21:18:15Z (gate
+  2,794,769 node-exact both passes, third 3,206,199 ttOv 66,792
+  clean on every bracket).
+- merge_raw 196 gate / 102 third rows priority order (sandbox-side
+  byte-exact concatenation of the published per-key raws, git blob
+  sha1 verified); costchild-verdict-7626.csv 47 rows 0 mismatches
+  (45 LOSS + 1 WIN + 1 INDET@30M), 4 third-escalation notes
+  (274524/274926/274934/274958).
+- audit_7626.py closure-side WIN-validation fix disclosed (sha256
+  e9b776e58b21... stake -> 71439c7118dc... terminal; the 0057z
+  closure-side fix precedent): accepts a WIN key iff res15 == resfin
+  == third result == 1, gate 4/4 WIN-uniform node-exact at the
+  resolving cap, third A/B pair-identical, and exactly one
+  STOP_FIRST_WIN line naming the key; WIN rows on any other key FAIL.
+  Fixed audit on the terminal set 47/47 PASS 0 FAIL.
+- Epistemic state: 11x11 empty board **UNKNOWN** (unchanged);
+  verdicts NOT consumed; all rows adoption-pending scratch.
