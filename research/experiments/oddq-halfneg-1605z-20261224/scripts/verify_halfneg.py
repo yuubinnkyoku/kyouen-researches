@@ -4,7 +4,7 @@
 For each prime q given: builds the FULL odd-q norm model (same code path
 as the published 1445z/1550z kits; GF4._pow is class-patched with the
 validated log-table version BEFORE the first GF4(q) construction so the
-O(q^4) Frobenius tables use O(1) lookups â the patch is the same
+O(q^4) Frobenius tables use O(1) lookups — the patch is the same
 validated one used by oddq_census_q19.apply_patch, applied to a GF4(5)
 instance first), then recomputes every quantity from extract() and runs:
 

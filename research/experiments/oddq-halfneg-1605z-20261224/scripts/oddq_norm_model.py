@@ -543,7 +543,7 @@ def census_mitm(q, nmat, want_full=True):
       (= nmat[i][j] by the P=Lm double count; verify)."""
     n_po = 2 * (q + 1)
     # cmat check: nmat[i][j] should equal #lines of orbit j through point of orbit i
-    # (both equal |P_i â© L_j| for a line pair...). We verify numerically later.
+    # (both equal |P_i ∩ L_j| for a line pair...). We verify numerically later.
     half = n_po // 2
     mmax = q + 1
     results = {'point': {}, 'line': {}}
