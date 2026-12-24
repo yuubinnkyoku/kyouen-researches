@@ -1,5 +1,5 @@
 ---
-id: K3151
+id: K3152
 title: "**GQ(4,2) ovoid 200個の intersection numbers**: 40-orbit O は same40 (39個) と {1×27, 3×12}、other160 と {0×40, 2×108, 6×12}; 160-orbit O は same160 (159個) と {0×21, 1×81, 3×30, 4×27}、other40 と {0×10, 2×27, 6×3}。全 C(200,2)=19900 pairs の intersection 分布は **0:3280, 1:7020, 2:4320, 3:2640, 4:2160, 6:480** (5,7,8 なし)。"
 kind: computation
 status: computed

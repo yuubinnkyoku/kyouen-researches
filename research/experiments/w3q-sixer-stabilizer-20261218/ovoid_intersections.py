@@ -1,4 +1,4 @@
-"""Intersection numbers of the 200 GQ(4,2) ovoids (K3151).
+"""Intersection numbers of the 200 GQ(4,2) ovoids (K3152).
 
 The 200 ovoids split into W(E6)-orbits of sizes 40 and 160 (K3148).  We compute
 the intersection-size distribution of a representative of each orbit with all

@@ -10374,7 +10374,7 @@ def gate_ovoid_stabilizer_invariants():
 
 
 def gate_ovoid_intersections():
-    """Intersection numbers of the 200 GQ(4,2) ovoids (K3151)."""
+    """Intersection numbers of the 200 GQ(4,2) ovoids (K3152)."""
     import json
     with open(os.path.join(OUT, "ovoid_intersections.json"),
               encoding="utf-8") as fh:

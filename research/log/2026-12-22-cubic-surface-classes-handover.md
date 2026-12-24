@@ -2783,7 +2783,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-25-ovoid-intersections.md`。
 
-- K3151: 40-orbit same {1×27,3×12}, other {0×40,2×108,6×12};
+- K3152: 40-orbit same {1×27,3×12}, other {0×40,2×108,6×12};
   160-orbit same {0×21,1×81,3×30,4×27}, other {0×10,2×27,6×3};
   global 0:3280,1:7020,2:4320,3:2640,4:2160,6:480。
 - 新ゲート GQOVINT/* 3 → **998 ゲート / 675 テスト** (0 failed, OK)。

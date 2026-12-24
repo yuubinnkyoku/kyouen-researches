@@ -7413,7 +7413,7 @@ class OvoidStabilizerInvariantTests(unittest.TestCase):
 
 
 class OvoidIntersectionTests(unittest.TestCase):
-    """Intersection numbers of the 200 GQ(4,2) ovoids (K3151)."""
+    """Intersection numbers of the 200 GQ(4,2) ovoids (K3152)."""
 
     @classmethod
     def setUpClass(cls):

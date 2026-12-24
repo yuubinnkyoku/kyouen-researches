@@ -1,9 +1,9 @@
 # GQ(4,2) ovoid 200個の intersection numbers (新ゴール round 62 / 丸 446–448, 2026-12-24)
 
 round 62 は K3148 の200 ovoids の相互 intersection 分布を orbit (40/160) ごとに
-計算した (K3151)。
+計算した (K3152)。
 
-## K3151: ovoid intersections (ovoid_intersections.py)
+## K3152: ovoid intersections (ovoid_intersections.py)
 
 - **O in 40-orbit**:
   - same 40-orbit (39個): **1×27, 3×12**
@@ -20,11 +20,13 @@ round 62 は K3148 の200 ovoids の相互 intersection 分布を orbit (40/160)
 ## 検証・数値
 
 - **998 ゲート 0 失敗** (前回 995 + GQOVINT 3)、**675 テスト OK** (前回 672 + 3)。
-- K3151 validation エラー 0。
-- 新規 K: **K3151**。
+- K3152 validation エラー 0。
+- 新規 K: **K3152**。
 - 新規 script: `ovoid_intersections.py`;
   出力: `output/ovoid_intersections.{json,log}`,
   `output/run_round62_checks.log`。
+- 注: 当初 K3151 として push したが、他レーンが K3151-width88-89-p36-exact を
+  追加したため **K3152 へ再採番** (自分のファイル・参照のみ更新)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -39,4 +41,4 @@ round 62 は K3148 の200 ovoids の相互 intersection 分布を orbit (40/160)
 
 - `ovoid_intersections.py`
 - `output/ovoid_intersections.{json,log}`, `output/run_round62_checks.log`
-- K: `research/knowledge/items/K3151-gq-ovoid-intersection-numbers.md`
+- K: `research/knowledge/items/K3152-gq-ovoid-intersection-numbers.md`
