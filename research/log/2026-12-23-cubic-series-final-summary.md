@@ -612,3 +612,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3118: v1 ↦ −9δ_C14; v2 ↦ −36δ_C12+6δ_C13−9δ_C14; W は {C14} と {C12,C13}
   の2方向; C14 は全 π=0, C12/C13 は同一行; |C12|=720,|C13|=4320, 720·36=4320·6。
 - 検証: **926 ゲート 0 失敗 / 603 テスト OK**; K3118 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 40 / 丸 400–402): ordered-tuple span の特徴付け
+
+詳細: `research/log/2026-12-24-ordered-tuple-span-characterization.md`。
+
+- K3119: `span_R{π^k,(π)_k} = {f: f(C14)=0 かつ f(C12)=f(C13)}` (rank23, codim2);
+  saturation basis 22 e_C + e_C12+e_C13; index90。
+- 検証: **929 ゲート 0 失敗 / 606 テスト OK**; K3119 validation エラー 0。

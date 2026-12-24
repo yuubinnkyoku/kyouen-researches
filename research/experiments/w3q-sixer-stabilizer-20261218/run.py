@@ -9517,6 +9517,36 @@ def gate_orthogonal_complement_class_functions():
             "support": ["C12", "C13", "C14"]}
 
 
+def gate_ordered_tuple_span_characterization():
+    """Real span of ordered-tuple characters = f(C14)=0, f(C12)=f(C13) (K3119)."""
+    import json
+    with open(os.path.join(OUT, "ordered_tuple_span_characterization.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("OTSPAN/C14_zero_C12_eq_C13_all_ordered_tuple_chars",
+         all(ch.values()) and ch["all_ordered_tuple_chars_C14_zero"]
+         and ch["all_ordered_tuple_chars_C12_eq_C13"],
+         [ch["all_ordered_tuple_chars_C14_zero"],
+          ch["all_ordered_tuple_chars_C12_eq_C13"]])
+    gate("OTSPAN/constraint_rank2_span_rank23_equals_kernel",
+         d["constraint_rank"] == 2 and d["character_span_rank"] == 23
+         and d["codimension"] == 2
+         and ch["constraint_rank_2"]
+         and ch["character_span_rank_23"]
+         and ch["span_equals_constraint_kernel"]
+         and d["span_description"]
+             == "{f in R^25 : f(C14)=0 and f(C12)=f(C13)}",
+         [d["constraint_rank"], d["character_span_rank"]])
+    gate("OTSPAN/saturation_basis_23_index90",
+         d["num_saturation_basis"] == 23
+         and d["index_in_saturation"] == 90
+         and ch["saturation_basis_23_vectors_constraints"]
+         and ch["L_ord_index_in_saturation_90"],
+         [d["num_saturation_basis"], d["index_in_saturation"]])
+    return {"span": "f(C14)=0, f(C12)=f(C13)", "codim": 2, "index": 90}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10281,6 +10311,7 @@ def main():
     center_kernel_out = gate_center_kernel()
     reflection_schur_functors_out = gate_reflection_schur_functors()
     orthogonal_complement_class_functions_out = gate_orthogonal_complement_class_functions()
+    ordered_tuple_span_characterization_out = gate_ordered_tuple_span_characterization()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10592,6 +10623,7 @@ def main():
         "center_kernel": center_kernel_out,
         "reflection_schur_functors": reflection_schur_functors_out,
         "orthogonal_complement_class_functions": orthogonal_complement_class_functions_out,
+        "ordered_tuple_span_characterization": ordered_tuple_span_characterization_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

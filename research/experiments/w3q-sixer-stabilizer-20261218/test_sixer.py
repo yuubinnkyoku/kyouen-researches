@@ -6690,6 +6690,37 @@ class OrthogonalComplementClassFunctionsTests(unittest.TestCase):
         self.assertTrue(d["checks"]["C12_C13_balance_720x36_eq_4320x6"])
 
 
+class OrderedTupleSpanCharacterizationTests(unittest.TestCase):
+    """Real span of ordered-tuple characters (K3119)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ordered_tuple_span_characterization.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_C14_zero_C12_eq_C13(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["checks"]["all_ordered_tuple_chars_C14_zero"])
+        self.assertTrue(d["checks"]["all_ordered_tuple_chars_C12_eq_C13"])
+
+    def test_rank_and_description(self):
+        d = self.d
+        self.assertEqual(d["constraint_rank"], 2)
+        self.assertEqual(d["character_span_rank"], 23)
+        self.assertEqual(d["codimension"], 2)
+        self.assertEqual(d["span_description"],
+                         "{f in R^25 : f(C14)=0 and f(C12)=f(C13)}")
+
+    def test_saturation_index(self):
+        d = self.d
+        self.assertEqual(d["num_saturation_basis"], 23)
+        self.assertEqual(d["index_in_saturation"], 90)
+        self.assertTrue(d["checks"]["L_ord_index_in_saturation_90"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

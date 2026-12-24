@@ -574,3 +574,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `OTDUAL/*` (3) → **926 ゲート 0 失敗 / 603 テスト OK**。
 詳細ログ `2026-12-24-orthogonal-complement-class-functions.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 40 / 400–402): ordered-tuple span の特徴付け
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3119](../knowledge/items/K3119-ordered-tuple-span-characterization.md) | computation | computed | **ordered-tuple span**: `{f: f(C14)=0, f(C12)=f(C13)}`; rank23/codim2; saturation basis23; index90 |
+
+新ゲート `OTSPAN/*` (3) → **929 ゲート 0 失敗 / 606 テスト OK**。
+詳細ログ `2026-12-24-ordered-tuple-span-characterization.md`。

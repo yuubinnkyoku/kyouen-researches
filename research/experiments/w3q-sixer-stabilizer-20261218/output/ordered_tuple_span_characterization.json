@@ -1,0 +1,19 @@
+{
+ "character_span_rank": 23,
+ "checks": {
+  "L_ord_index_in_saturation_90": true,
+  "all_ordered_tuple_chars_C12_eq_C13": true,
+  "all_ordered_tuple_chars_C14_zero": true,
+  "character_span_rank_23": true,
+  "constraint_rank_2": true,
+  "saturation_basis_23_vectors_constraints": true,
+  "span_equals_constraint_kernel": true
+ },
+ "codimension": 2,
+ "constraint_rank": 2,
+ "index_in_saturation": 90,
+ "num_saturation_basis": 23,
+ "saturation_basis_description": "e_C for C not C12,C13,C14 (22 vectors) plus e_C12+e_C13",
+ "span_description": "{f in R^25 : f(C14)=0 and f(C12)=f(C13)}",
+ "title": "Characterization of the real span of ordered-tuple characters"
+}

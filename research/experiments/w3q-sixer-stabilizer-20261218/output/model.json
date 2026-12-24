@@ -13681,10 +13681,34 @@
    ],
    "gate": "OTDUAL/sizes_720_4320_5760_balance_25920",
    "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "OTSPAN/C14_zero_C12_eq_C13_all_ordered_tuple_chars",
+   "ok": true
+  },
+  {
+   "detail": [
+    2,
+    23
+   ],
+   "gate": "OTSPAN/constraint_rank2_span_rank23_equals_kernel",
+   "ok": true
+  },
+  {
+   "detail": [
+    23,
+    90
+   ],
+   "gate": "OTSPAN/saturation_basis_23_index90",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 926,
+ "gates_total": 929,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15925,6 +15949,11 @@
   "p_ranks": "22,21,22,23,23",
   "rank": 23,
   "snf": "1^21,3,30"
+ },
+ "ordered_tuple_span_characterization": {
+  "codim": 2,
+  "index": 90,
+  "span": "f(C14)=0, f(C12)=f(C13)"
  },
  "orthogonal_complement_class_functions": {
   "f1": "-9 delta_C14",
