@@ -54,3 +54,17 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - 9498 ck26 keys (323823, 322957, 320971) audited 3/3 PASS
   (all LOSS(2) @15M). Cumulative: 288 done keys, 0 FAIL.
 - audit-results.json updated: 9498 kit 43 audited keys.
+
+## Addendum-4 (21:5xZ)
+
+- 9498 ck27/ck28/ck29 keys (317394, 302393, 308722, 299132, 286666,
+  268335) audited 6/6 PASS (all LOSS(2) @15M). 7626 terminal keys
+  audited 2/2 PASS: 56097 WIN(1) (first audited WIN child; gate 4/4
+  WIN node-exact 5007531, third A/B pair-identical WIN 5814136 clean,
+  legal 78, STOP_FIRST_WIN marker consistent) and 274524 LOSS(2)
+  (third-escalation: 15M A/B runlimit:cap INDET -> A30/B30 @30M
+  pair-identical 15209022 clean). Cumulative: 296 done keys,
+  294 LOSS(2) + 1 WIN(1) + 1 INDET-at-30M, 0 FAIL.
+- audit-results.json updated: 9498 kit 49 audited keys, 7626 kit 47
+  (battery CLOSED, STOP_AT_WIN terminal 47/62).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

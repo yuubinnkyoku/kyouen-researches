@@ -100,3 +100,24 @@
 - Cumulative audit: 288 done keys across 8 kits, 0 FAIL
   (274934 remains the single INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-4 (2030z, ~21:5xZ)
+
+- 9498 ck27/ck28/ck29 keys (317394, 302393, 308722, 299132, 286666,
+  268335) audited 6/6 PASS, 0 FAIL: all LOSS(2) @15M, gate pp1-pp4
+  node-exact with pinned flags, third A/B pair-identical clean,
+  legal/slice consistent, values match the ck27/28/29 commit messages.
+- 7626 terminal keys audited 2/2 PASS:
+  - 56097 WIN(1): the first audited WIN child. gate 4/4 WIN
+    node-exact 5007531 @15M, third A/B pair-identical WIN 5814136
+    clean, legal 78, done res15=1, STOP_FIRST_WIN marker consistent
+    with the done marker timestamp (21:12:47Z). Battery terminal
+    47/62 (STOP_AT_WIN, 1940z session). Adoption-pending; this audit
+    does not consume verdicts.
+  - 274524 LOSS(2): third-escalation structure. 15M third A/B
+    runlimit:cap INDET (nodes 15000001) -> A30/B30 @30M LOSS(2)
+    pair-identical 15209022 clean, gate 4/4 node-exact 12911805,
+    legal 99. Consistent with the terminal commit message.
+- Cumulative audit: 296 done keys across 8 kits, 0 FAIL
+  (294 LOSS(2) + 1 WIN(1) + 274934 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
