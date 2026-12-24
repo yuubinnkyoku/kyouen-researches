@@ -1,0 +1,93 @@
+{
+ "range": "501-1000",
+ "primes": 73,
+ "exceptions": [
+  521,
+  563,
+  569,
+  587,
+  593,
+  617,
+  641,
+  659,
+  683,
+  761,
+  769,
+  809,
+  827,
+  829,
+  857,
+  881,
+  929,
+  937,
+  947,
+  953,
+  971,
+  977
+ ],
+ "density_pct": 30.1,
+ "mod24_forward_ok": true,
+ "mod24_reverse_violations": [
+  769,
+  829,
+  937
+ ],
+ "U1_detE_nonzero_all": true,
+ "dim0_implies_v2_0": true,
+ "anomaly_equivalence_mismatches": [],
+ "P1_violations": [],
+ "P3_violations": [],
+ "P2prime_violations": [
+  509,
+  521,
+  557,
+  617,
+  641,
+  653,
+  677,
+  719,
+  761,
+  821,
+  827,
+  839,
+  881,
+  971,
+  977,
+  983
+ ],
+ "gap_violations": [
+  587,
+  617,
+  659,
+  881
+ ],
+ "gap_values_seen": [
+  0,
+  2,
+  4,
+  10
+ ],
+ "E3K_3k_h_violations": [
+  521,
+  593,
+  769,
+  829,
+  881,
+  929,
+  937,
+  971
+ ],
+ "dim_is_2k": true,
+ "new_families": {
+  "593": "[33,12,10] m=33 k=6",
+  "881": "[21,8,6] m=21 k=4",
+  "929": "[93,12,30] m=93 k=6"
+ },
+ "k_values": [
+  1,
+  2,
+  3,
+  4,
+  6
+ ]
+}
