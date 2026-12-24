@@ -1,0 +1,24 @@
+K_atom(q=89) W = {0: 1, 6: 25, 8: 30, 10: 3, 12: 5}
+T_i (zero-sets of the 5 weight-12 words):
+    (0, 3, 10)
+    (1, 2, 11)
+    (4, 9, 12)
+    (5, 8, 13)
+    (6, 7, 14)
+[1] T_1..T_5 partition the 15 coordinates: True
+Q_j (zero-sets of the 3 weight-10 words):
+    (0, 5, 6, 11, 12)
+    (1, 4, 7, 10, 13)
+    (2, 3, 8, 9, 14)
+[2] Q_1..Q_3 partition the 15 coordinates: True
+[3] |T_i & Q_j| = 1 for all 15 pairs: True
+[4] |C_grid| = 16*4 = 64: True
+[5] C_grid == K_atom(q=89) as sets of 64 words: True
+    C_grid W = {0: 1, 6: 25, 8: 30, 10: 3, 12: 5}
+
+CONCLUSION (computed, constructive): K_atom(q=89) is explicitly isomorphic to the 5x3-grid product code
+  C_grid = { x_{(i,j)} = a_i XOR b_j : a in E_5, b in E_3 },
+i.e. E_5 (x) 1_3  +  1_5 (x) E_3, via the explicit coordinate bijection
+  phi(i,j) = the unique coordinate in T_i & Q_j.
+This is NOT the cyclic (x+1)*BCH[15,7,5] subcode (its weight enumerator is 1+30x^6+15x^8+18x^10).
+    grid-type automorphisms (S_5 x S_3): 720 / 720
