@@ -1,0 +1,15 @@
+== gate (kid,cap,tag prefixed replay rows; fields: id,stones,legal,is_or,budget,result,nodes,wall,lo,hi) ==
+pp1: deterministic-fields-equal=True nodes=5007531 result=1 wall_mine=25 wall_pub=59
+pp2: deterministic-fields-equal=True nodes=5007531 result=1 wall_mine=26 wall_pub=57
+pp3: deterministic-fields-equal=True nodes=5007531 result=1 wall_mine=26 wall_pub=58
+pp4: deterministic-fields-equal=True nodes=5007531 result=1 wall_mine=26 wall_pub=57
+== third (payload fields; wall excluded) ==
+A: deterministic-fields-equal=True result=1 nodes=5814136 ttHits=3247607 ttOv_mine=ttOverwrites=1646861 ttOv_pub=ttOverwrites=1646861 wall_mine=18.52 wall_pub=40.77
+B: deterministic-fields-equal=True result=1 nodes=5814136 ttHits=3247607 ttOv_mine=ttOverwrites=1646861 ttOv_pub=ttOverwrites=1646861 wall_mine=18.73 wall_pub=41.62
+legal probe: deterministic-fields-equal=True derived=78 status=2 wall_mine=0.01 wall_pub=0.06
+
+VERDICT: ALL DETERMINISTIC FIELDS IDENTICAL (walls differ, host-sensitive, expected)
+done marker mine: KEY_DONE 56097 capres=15000000 res15=1 21:47:23Z
+done marker pub : KEY_DONE 56097 capres=15000000 res15=1 21:12:47Z
+stop-first-win mine: STOP_FIRST_WIN 56097 21:47:23Z
+stop-first-win pub : STOP_FIRST_WIN 56097 21:12:47Z

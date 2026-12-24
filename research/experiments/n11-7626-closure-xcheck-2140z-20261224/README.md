@@ -1,0 +1,107 @@
+# n11 7626 closure cross-host xcheck (2140z, 2026-12-24): independent
+re-measurement of the STOP_AT_WIN terminal keys + closure artifact audit
+
+## Epistemic state (read first)
+
+- **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
+- **Verdicts are NOT consumed.** All rows are adoption-pending scratch.
+  56097 remains a WIN costchild *witness* for class 7626, an
+  ifadopted_r6 projection input; adjudication is the chain owner's
+  alone. This xcheck confirms the *measurement*, not a verdict.
+- check.py / build.py not run (no repo checkout; n11-lane convention).
+  PC unreachable (scheduled task).
+
+## What this is
+
+Cross-host xcheck of the n11-7626 battery closure (1940z session,
+STOP_AT_WIN terminal 47/62 CLOSED, WIN witness 56097), per the 1500z
+cross-host xcheck convention, from an independent host (2140z session).
+The original kit
+(research/experiments/n11-7626-battery-0510z-20261223/) was not
+modified; every file of it used here was fetched byte-exact from main
+and verified by git blob sha1 (engines additionally by their sha256
+pins: jsreplay 845856175d3c..., third_impl 08ea958ff59c...).
+
+## Checks and results (all computed on this host)
+
+1. **Staging verification (17 files)**: scripts (jsreplay.js,
+   third_impl.js, measure_one_7626.sh, k18cal_7626.sh, audit_7626.py,
+   build_verdict_7626.py, merge_raw_7626.sh), input (keys-7626.txt) and
+   the published closure artifacts (raw-gate-passes.txt 70,286 B,
+   raw-third.txt 14,753 B, costchild-verdict-7626.csv 4,157 B CRLF,
+   stop-first-win.txt, raw-k18cal-gate.txt, raw-k18cal-third.txt, the
+   per-key raws of 56097 and 274524) all match their GitHub blob sha1
+   (0 FAIL). Note: costchild-verdict-7626.csv uses CRLF line endings
+   (Python csv module default); the LF-normalized fetch restores
+   byte-exactly to blob 238cb2f6...
+2. **k18cal START bracket PASS (21:44:53Z)**: gate pp1/pp2 node-exact
+   `replay,0,5,88,0,15000000,2,2794769`; third nodes 3,206,199
+   ttHits 1,825,665 ttOverwrites=66,792 clean quads=95,670 memoPower=22.
+   All pins matched on this host (gate 14 s/pass, third 9.6 s).
+3. **56097 WIN witness re-measured independently: EXACT MATCH.**
+   measure_one_7626.sh 56097 1152921783918133248:0 78 (STOP_AT_WIN=1):
+   legal probe derived=78; gate pp1-pp4 4/4 fresh-cold WIN node-exact
+   **5,007,531** result=1 @15M budget==cap; third A/B pair-identical
+   WIN **5,814,136** / ttHits 3,247,607 / ttOverwrites 1,646,861 /
+   clean; done marker capres=15000000 res15=1; STOP_FIRST_WIN. Every
+   deterministic field identical to the published raws (compare-56097.txt;
+   only wall fields differ, host-sensitive).
+4. **274524 (first third-escalation record) re-measured
+   independently: EXACT MATCH.** measure_one_7626.sh 274524
+   1152921783817469952:0 99: legal probe derived=99; gate pp1-pp4 4/4
+   LOSS(2) node-exact **12,911,805** @15M; third A/B @15M
+   pair-identical INDET runlimit:cap **15,000,001**; escalation
+   A30/B30 @30M pair-identical LOSS(2) **15,209,022** clean
+   ttOverwrites 11,014,718; done marker capres=15000000 res15=2.
+   Every deterministic field identical to the published raws
+   (compare-274524.txt; walls differ only).
+5. **Closure artifact audit (xcheck_closure_audit.py, 61 checks ALL
+   PASS)**: merged raw-gate-passes.txt = 196 kid rows (45 keys x4 @15M
+   + 2 keys x8 battery, no k18cal rows), merged raw-third.txt = 102 kid
+   rows; per-key gate 4/4 node-exact at the resolving cap, legal and
+   key fields consistent across gate/third/keys for all 47 done keys;
+   costchild-verdict-7626.csv re-derived from the merged raws by an
+   independent implementation of the published extraction rules:
+   **47/47 rows identical in all 10 columns**; closure claims
+   reproduced (45 LOSS(2), 1 WIN 56097, 1 INDET@30M 274934, 4
+   third-escalation notes 274524/274926/274934/274958, 0 verdict or
+   pair mismatches).
+6. **Per-key audit of the two terminal keys (perkey_audit.py, 27
+   checks ALL PASS, 2030z cross-battery template invariants)**: gate
+   budget==cap, stones=5, is_or=0, pinned flags; third A/B
+   pair-identical (wall-excluded, tag-excluded payload), clean /
+   runlimit reasons; legal probe 7th field = 2 (probe status, not a
+   result); done marker == slice KEY_DONE line; stop-first-win.txt is
+   exactly one STOP_FIRST_WIN line naming 56097; merged raws contain
+   both per-key files byte-exact as blocks and the 47 key blocks follow
+   the keys-7626.txt priority order.
+7. **k18cal bracket file audit**: the published raw-k18cal-gate.txt
+   holds 8 bracket pairs (16 rows) and raw-k18cal-third.txt 8 rows,
+   every row on the pins (gate 2,794,769 result=2 @15M; third
+   3,206,199 / 1,825,665 / 66,792 clean). The closure README's
+   "4 brackets (START x3 + END)" counts only the 1940z-lineage
+   brackets; the file additionally carries the earlier 0510z/1520z
+   lineage brackets (all pin-exact, benign).
+
+## Conclusion
+
+- The 7626 closure is independently reproducible on a different host:
+  the WIN witness 56097 and the first third-escalation record 274524
+  re-measure to identical node counts, verdicts, TT statistics and
+  statuses, and the closure CSV re-derives exactly from the merged
+  raws. The cross-host xcheck that the 1940z closure left pending is
+  now complete and consistent.
+- This confirms measurements only. 56097 stays adoption-pending
+  (ifadopted_r6 projection input); the 11x11 empty board stays
+  **UNKNOWN**; verdicts are not consumed.
+
+## Kit
+
+research/experiments/n11-7626-closure-xcheck-2140z-20261224/
+(MANIFEST-sha256 self-line empty-hash convention. scripts/ carries the
+sha-pinned engines and the per-kit scripts byte-exact from the
+published 7626 kit plus the two audit scripts written for this xcheck;
+output/raw/ carries THIS host's fresh measurement raws and k18cal START
+bracket; output/ carries the audit transcripts and the field-level
+comparisons; pubraw/ is not republished here, it is the published 7626
+kit itself.)

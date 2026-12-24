@@ -1,0 +1,15 @@
+== gate ==
+pp1: deterministic-fields-equal=True nodes=12911805 result=2 wall_mine=75 wall_pub=172
+pp2: deterministic-fields-equal=True nodes=12911805 result=2 wall_mine=73 wall_pub=167
+pp3: deterministic-fields-equal=True nodes=12911805 result=2 wall_mine=71 wall_pub=165
+pp4: deterministic-fields-equal=True nodes=12911805 result=2 wall_mine=73 wall_pub=169
+== third ==
+A@15000000: deterministic-fields-equal=True result=0 nodes=15000001 ttHits=7704344 reason=runlimit:cap ttOv=ttOverwrites=10805688 wall_mine=42.56 wall_pub=101.70
+B@15000000: deterministic-fields-equal=True result=0 nodes=15000001 ttHits=7704344 reason=runlimit:cap ttOv=ttOverwrites=10805688 wall_mine=43.10 wall_pub=71.46
+A30@30000000: deterministic-fields-equal=True result=2 nodes=15209022 ttHits=7823718 reason=clean ttOv=ttOverwrites=11014718 wall_mine=42.99 wall_pub=46.87
+B30@30000000: deterministic-fields-equal=True result=2 nodes=15209022 ttHits=7823718 reason=clean ttOv=ttOverwrites=11014718 wall_mine=42.65 wall_pub=46.77
+legal probe: deterministic-fields-equal=True derived=99 status=2
+
+VERDICT: ALL DETERMINISTIC FIELDS IDENTICAL (walls differ, host-sensitive, expected)
+done marker mine: KEY_DONE 274524 capres=15000000 res15=2 21:56:01Z
+done marker pub : KEY_DONE 274524 capres=15000000 res15=2 21:14:47Z

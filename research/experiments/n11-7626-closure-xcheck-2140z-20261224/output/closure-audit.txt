@@ -1,0 +1,63 @@
+PASS keys-7626.txt 62 keys n=62
+PASS merged gate rows total 196 (45 keys x4 @15M + 2 keys x8 battery), no k18cal rows kid=196 k18=0 rows30M=8
+PASS merged gate file contains no k18cal rows (brackets live in raw-k18cal-*.txt) 
+PASS merged third kid rows 102 (43x2 + 3x4 escalation + 2x2 @30M), no k18cal rows n=102
+PASS merged raws contain no k18cal rows (k18cal brackets are separate files) 
+PASS done kids 47 n=47
+PASS 56097 invariants (gate 4/4 node-exact, legal 78, key match) gate4=True gres=1 gnodes=5007531 tres=1 tnodes=5814136
+PASS 112704 invariants (gate 4/4 node-exact, legal 104, key match) gate4=True gres=2 gnodes=11226120 tres=2 tnodes=13245786
+PASS 169215 invariants (gate 4/4 node-exact, legal 102, key match) gate4=True gres=2 gnodes=11030824 tres=2 tnodes=13215003
+PASS 221486 invariants (gate 4/4 node-exact, legal 102, key match) gate4=True gres=2 gnodes=11963997 tres=2 tnodes=14322258
+PASS 225768 invariants (gate 4/4 node-exact, legal 105, key match) gate4=True gres=2 gnodes=7014510 tres=2 tnodes=8263478
+PASS 231105 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=8910267 tres=2 tnodes=10700486
+PASS 236326 invariants (gate 4/4 node-exact, legal 99, key match) gate4=True gres=2 gnodes=4900999 tres=2 tnodes=5786516
+PASS 241342 invariants (gate 4/4 node-exact, legal 107, key match) gate4=True gres=2 gnodes=6865393 tres=2 tnodes=8189676
+PASS 246222 invariants (gate 4/4 node-exact, legal 112, key match) gate4=True gres=2 gnodes=6977304 tres=2 tnodes=8274625
+PASS 250354 invariants (gate 4/4 node-exact, legal 102, key match) gate4=True gres=2 gnodes=8548889 tres=2 tnodes=10100954
+PASS 252958 invariants (gate 4/4 node-exact, legal 111, key match) gate4=True gres=2 gnodes=8063065 tres=2 tnodes=9566751
+PASS 257183 invariants (gate 4/4 node-exact, legal 102, key match) gate4=True gres=2 gnodes=4483568 tres=2 tnodes=5260950
+PASS 261197 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=5469087 tres=2 tnodes=6470322
+PASS 265171 invariants (gate 4/4 node-exact, legal 109, key match) gate4=True gres=2 gnodes=4854511 tres=2 tnodes=5666388
+PASS 268915 invariants (gate 4/4 node-exact, legal 107, key match) gate4=True gres=2 gnodes=10402314 tres=2 tnodes=12431865
+PASS 272612 invariants (gate 4/4 node-exact, legal 104, key match) gate4=True gres=2 gnodes=5283919 tres=2 tnodes=6227358
+PASS 274398 invariants (gate 4/4 node-exact, legal 102, key match) gate4=True gres=2 gnodes=8735696 tres=2 tnodes=10871525
+PASS 274444 invariants (gate 4/4 node-exact, legal 93, key match) gate4=True gres=2 gnodes=4781489 tres=2 tnodes=5608644
+PASS 274524 invariants (gate 4/4 node-exact, legal 99, key match) gate4=True gres=2 gnodes=12911805 tres=2 tnodes=15209022
+PASS 274599 invariants (gate 4/4 node-exact, legal 97, key match) gate4=True gres=2 gnodes=7416105 tres=2 tnodes=8817206
+PASS 274926 invariants (gate 4/4 node-exact, legal 109, key match) gate4=True gres=2 gnodes=14380045 tres=2 tnodes=17073042
+PASS 274927 invariants (gate 4/4 node-exact, legal 100, key match) gate4=True gres=2 gnodes=9662471 tres=2 tnodes=11515467
+PASS 274928 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=8133513 tres=2 tnodes=9709591
+PASS 274929 invariants (gate 4/4 node-exact, legal 113, key match) gate4=True gres=2 gnodes=10735969 tres=2 tnodes=12763902
+PASS 274930 invariants (gate 4/4 node-exact, legal 111, key match) gate4=True gres=2 gnodes=8683267 tres=2 tnodes=10573893
+PASS 274931 invariants (gate 4/4 node-exact, legal 109, key match) gate4=True gres=2 gnodes=4570851 tres=2 tnodes=5350740
+PASS 274932 invariants (gate 4/4 node-exact, legal 105, key match) gate4=True gres=2 gnodes=11237618 tres=2 tnodes=13612372
+PASS 274933 invariants (gate 4/4 node-exact, legal 111, key match) gate4=True gres=2 gnodes=6170604 tres=2 tnodes=7149136
+PASS 274934 invariants (gate 4/4 node-exact, legal 106, key match) gate4=True gres=0 gnodes=30000000 tres=0 tnodes=30000001
+PASS 274935 invariants (gate 4/4 node-exact, legal 103, key match) gate4=True gres=2 gnodes=6033587 tres=2 tnodes=7090750
+PASS 274947 invariants (gate 4/4 node-exact, legal 112, key match) gate4=True gres=2 gnodes=7143740 tres=2 tnodes=8382171
+PASS 274948 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=10229621 tres=2 tnodes=12143720
+PASS 274949 invariants (gate 4/4 node-exact, legal 112, key match) gate4=True gres=2 gnodes=8165786 tres=2 tnodes=9776311
+PASS 274950 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=6523196 tres=2 tnodes=7706182
+PASS 274951 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=11750012 tres=2 tnodes=13865178
+PASS 274952 invariants (gate 4/4 node-exact, legal 112, key match) gate4=True gres=2 gnodes=11307943 tres=2 tnodes=13313355
+PASS 274953 invariants (gate 4/4 node-exact, legal 103, key match) gate4=True gres=2 gnodes=5738334 tres=2 tnodes=6848377
+PASS 274954 invariants (gate 4/4 node-exact, legal 112, key match) gate4=True gres=2 gnodes=7305816 tres=2 tnodes=8440650
+PASS 274955 invariants (gate 4/4 node-exact, legal 107, key match) gate4=True gres=2 gnodes=11437304 tres=2 tnodes=13608625
+PASS 274956 invariants (gate 4/4 node-exact, legal 110, key match) gate4=True gres=2 gnodes=7874501 tres=2 tnodes=9176031
+PASS 274957 invariants (gate 4/4 node-exact, legal 111, key match) gate4=True gres=2 gnodes=8147769 tres=2 tnodes=9783467
+PASS 274958 invariants (gate 4/4 node-exact, legal 108, key match) gate4=True gres=2 gnodes=14370461 tres=2 tnodes=17333699
+PASS 274959 invariants (gate 4/4 node-exact, legal 104, key match) gate4=True gres=2 gnodes=6448953 tres=2 tnodes=7720373
+PASS 274960 invariants (gate 4/4 node-exact, legal 113, key match) gate4=True gres=2 gnodes=16233844 tres=2 tnodes=19584594
+PASS 274961 invariants (gate 4/4 node-exact, legal 107, key match) gate4=True gres=2 gnodes=5284857 tres=2 tnodes=6357563
+PASS 274962 invariants (gate 4/4 node-exact, legal 90, key match) gate4=True gres=2 gnodes=4028503 tres=2 tnodes=4638806
+PASS 274963 invariants (gate 4/4 node-exact, legal 105, key match) gate4=True gres=2 gnodes=4301601 tres=2 tnodes=5012275
+PASS published CSV header ['row', 'key', 'legal', 'cap', 'verdict', 'nodes', 'third_verdict', 'third_nodes', 'third_cap', 'third_pair']
+PASS published CSV 47 rows n=47
+PASS re-derived CSV == published CSV (47/47 rows, all 10 columns) mismatches=0
+PASS closure claim: 45 LOSS(2) ['112704', '169215', '221486', '225768', '231105', '236326', '241342', '246222', '250354', '252958', '257183', '261197', '265171', '268915', '272612', '274398', '274444', '274524', '274599', '274926', '274927', '274928', '274929', '274930', '274931', '274932', '274933', '274935', '274947', '274948', '274949', '274950', '274951', '274952', '274953', '274954', '274955', '274956', '274957', '274958', '274959', '274960', '274961', '274962', '274963']
+PASS closure claim: 1 WIN(1) = 56097 ['56097']
+PASS closure claim: 1 INDET@30M = 274934 ['274934']
+PASS closure claim: 4 third-escalation notes (274524/274926/274934/274958) ['274524', '274926', '274934', '274958']
+PASS closure claim: 0 gate==third verdict mismatches, 0 pair mismatches 
+
+TOTAL: ALL PASS

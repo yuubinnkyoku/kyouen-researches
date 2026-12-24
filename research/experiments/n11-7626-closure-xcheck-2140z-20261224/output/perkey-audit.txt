@@ -1,0 +1,29 @@
+PASS 56097 gate pp1-pp4 all present 
+PASS 56097 gate 4/4 node-exact WIN 5007531 result=1 @15M budget==cap 
+PASS 56097 gate stones=5 is_or=0 legal=78 key match 
+PASS 56097 third A/B pair-identical (wall-excluded) 
+PASS 56097 third WIN 5814136 ttHits 3247607 ttOv 1646861 clean legal 78 
+PASS 56097 legal probe derived=78 status=2 (7th field is probe status, not a result) 
+PASS 56097 done marker capres=15000000 res15=1 
+PASS 56097 slice KEY_DONE line == done marker line 
+PASS 56097 slice has single STOP_FIRST_WIN line 
+PASS stop-first-win.txt exactly one line naming 56097 
+PASS 56097 cross-file verdict consistency (gate==third==done res15==WIN(1)) 
+PASS 274524 gate pp1-pp4 all present 
+PASS 274524 gate 4/4 node-exact LOSS 12911805 result=2 @15M budget==cap 
+PASS 274524 gate stones=5 is_or=0 legal=99 key match 
+PASS 274524 third A/B @15M pair-identical INDET runlimit:cap 15000001 
+PASS 274524 third A30/B30 @30M pair-identical LOSS 15209022 clean 
+PASS 274524 third legal 99 both caps key match 
+PASS 274524 legal probe derived=99 status=2 
+PASS 274524 done marker capres=15000000 res15=2 
+PASS 274524 slice KEY_DONE line == done marker line 
+PASS 274524 slice THIRD_INDET_AT_CAP escalation line present 
+PASS 274524 cross-file verdict consistency (gate==A30==done res15==LOSS(2)) 
+PASS merged gate contains per-key gate-56097.txt byte-exact as a block 
+PASS merged third contains per-key third-56097.txt byte-exact as a block 
+PASS merged gate contains per-key gate-274524.txt byte-exact as a block 
+PASS merged third contains per-key third-274524.txt byte-exact as a block 
+PASS merged gate key blocks follow keys-7626.txt priority order (47 blocks) n=47
+
+TOTAL: ALL PASS
