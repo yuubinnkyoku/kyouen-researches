@@ -1,0 +1,16 @@
+# oddq-rhopath-1308z dependencies (not vendored in this kit)
+# Lineage: oddq-cprime-core-0400z-20261224 -> oddq-anchor-transfer-1100z-20261224
+#          -> oddq-anchorinv-1330z-20261224 -> oddq-s2phase-1308z-20261224
+#          -> oddq-c2b-1308z-20261224 -> oddq-kapscale-1308z-20261224
+#          -> oddq-kapchi-ext-1308z-20261224 -> this kit
+# No module or data dependencies: this kit is a notes-only addendum.
+# Proof-ingredient dependencies (proved statements, not files):
+#   RHO-TRANSFER formula E[rho a][P] = chi(-1)(-1)^{m+isB+flip}
+#     chi(kappa_1(a)) vhat_a(ehat) u[P]^{eps2}  <- K3181 (derived,
+#     per-entry verified C4, 435 entries 0 failures,
+#     oddq-anchor-transfer-1100z-20261224)
+#   T3-RANK1 / T3-UW rectangle and product checks   <- C5/C8 (same kit)
+#   UNIF-HALFBIT, ANCHOR-SWAP existence (K3187), C2b (K3189),
+#   T1c (K3183)                                     <- proved items
+#   K3190/K3191 negative searches (chi-level closed form absent)
+# Conventions: notes-1100z.md section 0.
