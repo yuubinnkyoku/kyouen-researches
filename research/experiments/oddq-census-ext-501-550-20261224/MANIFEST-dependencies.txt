@@ -1,0 +1,33 @@
+Dependencies (sha256-pinned, unchanged) for oddq-census-ext-501-550-20261224
+==========================================================================
+
+Scripts (copied verbatim into scripts/, sha256 below; published in the
+2100z kit oddq-light-census-2100z-20261224 and the 2150z kit
+oddq-census-ext-251-401-20261224):
+
+  scripts/light_cprime.py     22862850...  (see MANIFEST-sha256)
+  scripts/census_light.py     7dfa47ab...
+  scripts/verify_census.py    40778571...
+  scripts/atom_structure.py  49e8910f...
+  scripts/katom_weights.py    d76151ee...
+
+Data used for cross-session verification (fetched byte-exact from
+published main, not modified, not republished here):
+
+  research/experiments/oddq-census-ext-402-500-2210z-20261224/outputs/census_401_500.json
+    - 2210z parallel-session census (401 cross-check entry + 402-500).
+    - Cross-checked against this session's independent 403-550 run:
+      16 shared primes, all computational fields identical.
+  research/experiments/oddq-census-ext-251-401-20261224/outputs/census_251_401.json
+    - this session's own published 251-401 census; its q=401 entry
+      cross-checked against the 2210z kit's 401 entry (identical).
+  research/experiments/oddq-light-census-2100z-20261224/outputs/census_3_250.json
+    - q<=250 census; used only for the cumulative law tallies at q<=550
+      in outputs/cross_session_check.txt [4].
+
+Range split note: q<=550 coverage is partitioned as
+  q<=250   : 2100z kit (K3210-K3213)
+  251-401 : 2150z kit (K3214-K3216)
+  402-500 : 2210z parallel kit (K3217)
+  501-550 : this kit (K3218)
+No overlapping publication. The n11 battery lane files were not touched.
