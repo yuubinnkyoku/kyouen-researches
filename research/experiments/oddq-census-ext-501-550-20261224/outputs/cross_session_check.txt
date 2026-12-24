@@ -1,0 +1,30 @@
+Cross-session check: 2300z delta kit (501-550) vs published kits
+=================================================================
+
+[1] This session independent run census_403_550.json (22:07Z, pre-reset
+    rerun 22:10Z) vs 2210z published census_401_500.json:
+    shared primes 409-499 (16 primes), ALL computational fields
+    (det_E, det_C, dim_ker_B, atoms, E3K, P2prime, mod24, ...) identical.
+    Status: PASS 16/16.
+
+[2] Reciprocal 401 entry: 2210z census_401_500.json q=401 vs this
+    session's published census_251_401.json (2150z kit) q=401:
+    all computational fields identical. Status: PASS 1/1.
+
+[3] Fresh 501-550 run vs 403-550 extract vs rerun: identical
+    (time field excluded, wall clock). Status: PASS.
+
+[4] Cumulative law tallies at q <= 550 (4 sources merged, 100 primes,
+    31 exceptions):
+    U1 (det E != 0): 100/100
+    mod-24 forward (pred=1 -> dim>0): 25/25  (pred=1 primes: [11, 17, 41, 59, 83, 89, 107, 113, 131, 137, 179, 227, 233, 251, 257, 281, 347, 353, 401, 419, 443, 449, 467, 491, 521])
+    ANOMALY-EQUIVALENCE (1_M in ker iff q%24 in (11,17), on exceptions): 31/31, mismatches: 0
+    UNIFORM-ATOM LAW: 31/31   m|h: 31/31   dim=2k: 31/31
+    E3K 3k|h violations (8): [109, 149, 167, 233, 269, 373, 389, 521]
+      note: = (1_M not-in-ker set) + E_9 set {233, 521}
+    P2prime violations (16): [101, 113, 131, 179, 227, 233, 251, 257, 281, 317, 359, 389, 443, 449, 509, 521]
+      dim-0 P2prime violators (4): [101, 317, 359, 509]
+    gap violations (5, unchanged): [(109, 4), (131, 6), (257, 4), (281, 4), (491, 6)]
+
+All comparisons exclude the "time" field (wall clock).
+Deterministic pipeline: light_cprime.py + census_light.py (sha256-pinned).

@@ -1,0 +1,14 @@
+q=503: dim=0 h=252 q%24=23 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=0 gap=0 (5.4s)
+q=509: dim=0 h=255 q%24=5 f(S)=0 f(M)=1 P1=True P3=True P2'=False mod24=True detC_sf=False v2=0 gap=0 (5.6s)
+q=521: dim=8 h=261 q%24=17 f(S)=0 f(M)=0 P1=True P3=True P2'=False mod24=True detC_sf=False v2=8 gap=0 (6.0s) <<< EXCEPTION
+q=523: dim=0 h=262 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (6.0s)
+q=541: dim=0 h=271 q%24=13 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (6.8s)
+q=547: dim=0 h=274 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (6.9s)
+-> kit5/outputs/census_501_550.json
+EXCEPTIONS: [521]
+mod-24 heuristic violations: []
+P2' violations (3|h only): [509, 521]
+P1 violations (3|h only): []
+P3 violations (3|h only): []
+gap not in {0,2}: []
+det E = 0 (U1 violation): []
