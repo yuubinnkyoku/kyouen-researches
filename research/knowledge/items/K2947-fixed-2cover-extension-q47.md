@@ -123,6 +123,13 @@ evidence: |
       150 s で primal なし / local search 最良残差 48 (27 restart, 152 s) /
       kissat404 は segfault。XCC 244,145 ノード・180 s で未決。対称性: 1,000 個の
       ランダム PSp(4,7) 元のうち Y0 を固定するものは 0 個。
+      追加 (CP-SAT): OR-Tools CP-SAT で点行+平面行 (300 bool, 800 行) を 300 s
+      解いたが UNKNOWN (m=3 は 0.17 s で INFEASIBLE)。LP 緩和 (HiGHS) は 0.17 s
+      で実行可能 (224 個の分数変数, 合計 100) で、大きな整数ギャップを示す。
+      LP 丸め warm-start の tabu 探索は 90 s で最良 L1 コスト 240。
+      m=3 の UNSAT は幾何的に説明可能: 固定 2-cover の 3 への拡張は disjoint な
+      spread を要求するが、Q(4,7) (q 奇数) には totally singular line の spread が
+      存在しない。
 ---
 
 調べた 3 個の 2-ovoid（K2903 のものと種を変えた 2 個）は、どれも m=3 に拡張しない
