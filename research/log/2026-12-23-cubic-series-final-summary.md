@@ -772,3 +772,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3141: H24 の cycle-type 19 types が W(F4) short roots と完全一致;
   K24 の 8 types が long-root W(D4) short roots と一致; orbits 8+8+8。
 - 検証: **971 ゲート 0 失敗 / 648 テスト OK**; K3141 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 54 / 丸 430–432): line–tritangent incidence rank21 SNF [1²¹]
+
+詳細: `research/log/2026-12-24-line-tritangent-incidence.md`。
+
+- K3142: B 27×45; rank21, SNF[1²¹]; right kernel24=χ24(row13), left/coker6=χ6(row3),
+  image=1+χ20; BBᵀ=5I+Schläfli, spectrum15¹6²⁰0⁶, traces135,945。
+- 検証: **974 ゲート 0 失敗 / 651 テスト OK**; K3142 validation エラー 0。

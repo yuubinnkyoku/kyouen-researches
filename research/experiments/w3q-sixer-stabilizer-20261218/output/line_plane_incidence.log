@@ -1,0 +1,3 @@
+rank 21 snf [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+kernel dims 6 24 BBt ok True Schlafli {10} {1} {5} traces 135 945
+checks: {'27x45_row5_col3': True, 'rank_Q_21': True, 'SNF_21_invariant_factors_all_1': True, 'rank_mod_2_3_5_21': True, 'left_kernel_dim6_right_kernel_dim24': True, 'BBt_5I_plus_Schlafli_meet': True, 'Schlafli_SRG_27_10_1_5': True, 'BBt_traces_135_and_945': True, 'line_tri_decompositions': True, 'kernels_match_irreps': True}

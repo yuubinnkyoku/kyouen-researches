@@ -740,3 +740,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `WF4SHORT/*` (3) → **971 ゲート 0 失敗 / 648 テスト OK**。
 詳細ログ `2026-12-24-wf4-short-root-identification.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 54 / 430–432): line–tritangent incidence rank21 SNF [1²¹]
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3142](../knowledge/items/K3142-line-tritangent-incidence-rank21-snf.md) | computation | computed | **27×45 incidence B**: rank21 SNF[1²¹]; ker24=χ24(row13), coker6=χ6(row3), image1+χ20; BBᵀ=5I+Schläfli spectrum15¹6²⁰0⁶ |
+
+新ゲート `LINPLANE/*` (3) → **974 ゲート 0 失敗 / 651 テスト OK**。
+詳細ログ `2026-12-24-line-tritangent-incidence.md`。

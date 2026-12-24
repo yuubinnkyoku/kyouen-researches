@@ -10045,6 +10045,41 @@ def gate_wf4_short_root_identification():
     return {"H24": "F4 short roots", "K": "long-root W(D4)"}
 
 
+def gate_line_plane_incidence():
+    """27x45 line-tritangent incidence matrix rank21 SNF [1^21] (K3142)."""
+    import json
+    with open(os.path.join(OUT, "line_plane_incidence.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("LINPLANE/27x45_row5_col3_rank21_SNF1x21_modp21",
+         all(ch.values()) and d["rank"] == 21
+         and d["snf"] == [1] * 21
+         and ch["27x45_row5_col3"] and ch["rank_Q_21"]
+         and ch["SNF_21_invariant_factors_all_1"]
+         and ch["rank_mod_2_3_5_21"],
+         [d["rank"], len(d["snf"])])
+    gate("LINPLANE/kernels6_24_BBt_5I_Schlafli_traces135_945",
+         d["left_kernel_dim"] == 6 and d["right_kernel_dim"] == 24
+         and d["BBt_is_5I_plus_Schlafli"]
+         and d["Schlafli_parameters"] == {"degree": 10, "lambda": [1],
+                                          "mu": [5]}
+         and d["BBt_traces"] == [135, 945]
+         and ch["left_kernel_dim6_right_kernel_dim24"]
+         and ch["BBt_5I_plus_Schlafli_meet"]
+         and ch["Schlafli_SRG_27_10_1_5"]
+         and ch["BBt_traces_135_and_945"],
+         [d["left_kernel_dim"], d["right_kernel_dim"],
+          d["BBt_traces"]])
+    gate("LINPLANE/ker_chi24_row13_coker_chi6_row3_image_1_plus_chi20",
+         d["line_decomposition"] == [[1, 1], [3, 1], [11, 1]]
+         and d["tri_decomposition"] == [[1, 1], [11, 1], [13, 1]]
+         and ch["line_tri_decompositions"] and ch["kernels_match_irreps"],
+         [d["line_decomposition"], d["tri_decomposition"]])
+    return {"rank": 21, "left_kernel": "chi6(row3)",
+            "right_kernel": "chi24(row13)", "image": "1+chi20"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10824,6 +10859,7 @@ def main():
     tritangent_distance_transitive_out = gate_tritangent_distance_transitive()
     plane_stabilizer_wf4_out = gate_plane_stabilizer_wf4()
     wf4_short_root_identification_out = gate_wf4_short_root_identification()
+    line_plane_incidence_out = gate_line_plane_incidence()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11150,6 +11186,7 @@ def main():
         "tritangent_distance_transitive": tritangent_distance_transitive_out,
         "plane_stabilizer_wf4": plane_stabilizer_wf4_out,
         "wf4_short_root_identification": wf4_short_root_identification_out,
+        "line_plane_incidence": line_plane_incidence_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -7152,6 +7152,39 @@ class WF4ShortRootIdentificationTests(unittest.TestCase):
         self.assertTrue(self.d["checks"]["WD4_subgroup_order_192"])
 
 
+class LinePlaneIncidenceTests(unittest.TestCase):
+    """27x45 line-tritangent incidence matrix rank21 SNF [1^21] (K3142)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "line_plane_incidence.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_rank_snf(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["rank"], 21)
+        self.assertEqual(d["snf"], [1] * 21)
+
+    def test_kernels_and_BBt(self):
+        d = self.d
+        self.assertEqual(d["left_kernel_dim"], 6)
+        self.assertEqual(d["right_kernel_dim"], 24)
+        self.assertTrue(d["BBt_is_5I_plus_Schlafli"])
+        self.assertEqual(d["BBt_traces"], [135, 945])
+        self.assertEqual(d["Schlafli_parameters"],
+                         {"degree": 10, "lambda": [1], "mu": [5]})
+
+    def test_irrep_kernels(self):
+        d = self.d
+        self.assertEqual(d["line_decomposition"],
+                         [[1, 1], [3, 1], [11, 1]])
+        self.assertEqual(d["tri_decomposition"],
+                         [[1, 1], [11, 1], [13, 1]])
+        self.assertTrue(d["checks"]["kernels_match_irreps"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -14419,10 +14419,64 @@
    ],
    "gate": "WF4SHORT/WD4_long_root_subgroup_order192",
    "ok": true
+  },
+  {
+   "detail": [
+    21,
+    21
+   ],
+   "gate": "LINPLANE/27x45_row5_col3_rank21_SNF1x21_modp21",
+   "ok": true
+  },
+  {
+   "detail": [
+    6,
+    24,
+    [
+     135,
+     945
+    ]
+   ],
+   "gate": "LINPLANE/kernels6_24_BBt_5I_Schlafli_traces135_945",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      1,
+      1
+     ],
+     [
+      3,
+      1
+     ],
+     [
+      11,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ],
+     [
+      11,
+      1
+     ],
+     [
+      13,
+      1
+     ]
+    ]
+   ],
+   "gate": "LINPLANE/ker_chi24_row13_coker_chi6_row3_image_1_plus_chi20",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 971,
+ "gates_total": 974,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15932,6 +15986,12 @@
  "line_perm_character_check": {
   "chi20_degree": 20,
   "pi_pi": 3
+ },
+ "line_plane_incidence": {
+  "image": "1+chi20",
+  "left_kernel": "chi6(row3)",
+  "rank": 21,
+  "right_kernel": "chi24(row13)"
  },
  "lines_verification": {
   "signature_total": 19,
