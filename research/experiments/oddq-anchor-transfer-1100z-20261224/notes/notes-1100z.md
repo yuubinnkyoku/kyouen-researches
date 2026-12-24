@@ -167,11 +167,35 @@ w_{ρa} = χ(−1)w_a。UW は q ≤ 61 で既に検証済み（K3179 キット�
 残る証明負担は (i) ANCHOR-SWAP の証明、(ii) T1c の証明、
 (iii) チャート対積 v̂_a(c)v̂_a(ext) と u 因子の rank-1 分解の代数証明。
 
-## §6 EPS-XOR（C6）
+## §6 EPS-XOR（C6）と閉形式（§6.1 addendum）
 
 ε₁(a,sP) ⊕ ε₂(ρa,P) = ξ(P) が P のみの関数（q ≤ 23 全 (a,P) で
 0 失敗）。ξ の表は outputs に記録（例: q=5 は全 0、q=11 は全 1、
-q=23 は {0..7}:0, {8,18}:1）。
+q=23 は {0,1,2}:1, {6..11}:0, {12,13,14}:1）。
+
+### §6.1 ξ(P) の閉形式（T1c から導出、addendum）
+
+**定理.** T1c（c_P(ρa) ≡ ext_{sP}(a) + h mod ncls、全 (a,P) で
+検証済み）が成り立つなら
+$\xi(P) = [\,(P+h) \bmod ncls < (d-P-h) \bmod ncls\,],$
+すなわち ξ(P) = 1 ⟺ ペア P の代表類 P の s-像（類 P+h）が
+ペア sP の代表類である。
+
+**証明.** T1c を (x, R) = (ρa, sP) に適用すると
+（ρ² = id、s² = id）c_{sP}(a) ≡ ext_P(ρa) + h。
+ε₂(ρa,P) = 1（c_P(ρa) = d−P、ext_P(ρa) = P）のとき
+c_{sP}(a) = (P+h) mod ncls なので
+ε₁(a,sP) = [(P+h) ≠ min((P+h), (d−P−h))] = [(d−P−h) < (P+h)]
+（類指数は [0, ncls) に正規化、両者はペア sP の2類で等しくない）。
+ε₂ = 0（ext_P(ρa) = d−P）のとき c_{sP}(a) = (d−P+h) ≡ (d−P−h)
+（2h ≡ 0 mod ncls）なので ε₁(a,sP) = [(P+h) < (d−P−h)]。
+前者と ε₂ = 1 の XOR、後者と ε₂ = 0 の XOR はどちらも
+[(P+h) < (d−P−h)] に等しい。∎
+
+検証: scripts/check_xi_closed_form.py が outputs の ξ 表と
+閉形式を照合（7素数51ペア、0 不一致）。C6 はこれにより
+「T1c からの導出（上の証明）＋閉形式の数値照合」になった
+（ξ が P-only であること自体の検証は主 verifier の C6 が担当）。
 
 ## §7 検証まとめ（verify_anchor_transfer.py、全 0 失敗）
 
