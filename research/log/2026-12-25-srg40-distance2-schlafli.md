@@ -1,9 +1,9 @@
 # SRG(40) の distance2 graph = Schläfli graph − 9 line-triangles (新ゴール round 65 / 丸 452–454, 2026-12-24)
 
 round 65 は K3155 の distance2 27-vertex graph を Schläfli graph から O の9 planes
-の line-triangles を除いた graph と同定した (K3156)。
+の line-triangles を除いた graph と同定した (K3157)。
 
-## K3156: distance2 = S − 9K3 (ovoid40_distance2_schlafli_minus_triangles.py)
+## K3157: distance2 = S − 9K3 (ovoid40_distance2_schlafli_minus_triangles.py)
 
 - 40-orbit ovoid O (9 planes→27 lines 分割) を固定。
 - distance2 27 ovoids (|O∩O'|=1) は intersection plane p∈O ごとに3個ずつ
@@ -22,11 +22,13 @@ round 65 は K3155 の distance2 27-vertex graph を Schläfli graph から O �
 ## 検証・数値
 
 - **1007 ゲート 0 失敗** (前回 1004 + GQ40D2SCHLAFLI 3)、**684 テスト OK** (前回 681 + 3)。
-- K3156 validation エラー 0。
-- 新規 K: **K3156**。
+- K3157 validation エラー 0。
+- 新規 K: **K3157**。
 - 新規 script: `ovoid40_distance2_schlafli_minus_triangles.py`;
   出力: `output/ovoid40_distance2_schlafli_minus_triangles.{json,log}`,
   `output/run_round65_checks.log`。
+- 注: 当初 K3156 として push したが、他レーンが K3156-width91-p36-exact を
+  追加したため **K3157 へ再採番**。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -41,4 +43,4 @@ round 65 は K3155 の distance2 27-vertex graph を Schläfli graph から O �
 
 - `ovoid40_distance2_schlafli_minus_triangles.py`
 - `output/ovoid40_distance2_schlafli_minus_triangles.{json,log}`, `output/run_round65_checks.log`
-- K: `research/knowledge/items/K3156-srg40-distance2-schlafli-minus-nine-triangles.md`
+- K: `research/knowledge/items/K3157-srg40-distance2-schlafli-minus-nine-triangles.md`

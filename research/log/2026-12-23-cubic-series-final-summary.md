@@ -892,6 +892,6 @@ trace モーメントの文献照合、twist/H¹。
 
 詳細: `research/log/2026-12-25-srg40-distance2-schlafli.md`。
 
-- K3156: 27 distance2 ovoids は plane p ごと3個の9 groups; B ≅ Schläfli−9K3
+- K3157: 27 distance2 ovoids は plane p ごと3個の9 groups; B ≅ Schläfli−9K3
   (explicit bijection witness); degree8, edges108, triangles36, traces0,216,216。
-- 検証: **1007 ゲート 0 失敗 / 684 テスト OK**; K3156 validation エラー 0。
+- 検証: **1007 ゲート 0 失敗 / 684 テスト OK**; K3157 validation エラー 0。

@@ -10463,7 +10463,7 @@ def gate_ovoid40_subconstituents():
 
 
 def gate_ovoid40_distance2_schlafli():
-    """Distance2 graph of SRG40 = Schlafli minus 9 line-triangles (K3156)."""
+    """Distance2 graph of SRG40 = Schlafli minus 9 line-triangles (K3157)."""
     import json
     with open(os.path.join(OUT,
                            "ovoid40_distance2_schlafli_minus_triangles.json"),

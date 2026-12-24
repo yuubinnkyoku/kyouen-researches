@@ -1,4 +1,4 @@
-"""Distance-2 subgraph of SRG(40,12,2,4) = Schlafli minus 9 line-triangles (K3156).
+"""Distance-2 subgraph of SRG(40,12,2,4) = Schlafli minus 9 line-triangles (K3157).
 
 Let O be a vertex of the 40-orbit SRG(40,12,2,4)=GQ(3,3) point graph (K3153).
 Its 27 distance-2 vertices are the 27 other 40-orbit ovoids O' with

@@ -7498,7 +7498,7 @@ class Ovoid40SubconstituentTests(unittest.TestCase):
 
 
 class Ovoid40Distance2SchlafliTests(unittest.TestCase):
-    """Distance2 graph of SRG40 = Schlafli minus 9 line-triangles (K3156)."""
+    """Distance2 graph of SRG40 = Schlafli minus 9 line-triangles (K3157)."""
 
     @classmethod
     def setUpClass(cls):

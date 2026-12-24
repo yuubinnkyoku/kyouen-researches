@@ -1,5 +1,5 @@
 ---
-id: K3156
+id: K3157
 title: "**SRG(40,12,2,4) の distance2 graph は Schläfli graph から O の9 line-triangles を除いたもの**: 40-orbit ovoid O の27 distance2 vertices (|O∩O'|=1) は intersection plane p ごとに3個ずつ9 groups に分かれる。**明示的 graph isomorphism B ≅ A_Schläfli − (9 disjoint line-triangles from planes in O)** を witness で検証; groups は9 plane-triangles に置換され (witness の plane 置換は 8-cycle+fixed point)、B は degree8, **108 edges, 36 triangles**, traces **0,216,216** (Schläfli−9K3 と一致、spectrum 8¹,2¹²,(−1)⁸,(−4)⁶)。"
 kind: computation
 status: computed
