@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2255z — 偶数因子を含む積の cyclic 同値 (gcd=1 なら任意パリティで cyclic) + E_2×E_n 全 n の統一生成多項式 + E_4×E_3/E_4×E_5/E_6×E_5 の repeated-root 生成多項式決定 (K3225)
 
-## Status: OPEN
+## Status: CLOSE (2026-12-24 fetch-back 検証済み: 出版 9 ファイルすべて remote main と byte-exact 一致・commit 7f47369d)
 
 ## セッション
 
