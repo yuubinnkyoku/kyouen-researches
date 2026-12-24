@@ -1,4 +1,4 @@
-# n11 class-9609 battery (1300z, 2026-12-23): u62-band queue item viable_rank
+successfully downloaded text file (SHA: 8d009ed0b132b2296c22ed5ec20ffae096642d7c)# n11 class-9609 battery (1300z, 2026-12-23): u62-band queue item viable_rank
 158 = 9609@62 (groups_served 3), 62-key STOP_AT_WIN battery under the n11
 lane protocol (long-lane) — STAKED
 
@@ -97,3 +97,13 @@ directory existed.
 Kit root: research/experiments/n11-9609-battery-1300z-20261223/
 (MANIFEST-sha256 pins the stake-time state; per-key raws and closure
 additions are output-side, disclosed per the lane convention).
+
+## Closure (0750z) - CLOSED
+
+- Complete 62/62 sweep, 0 WIN children; all 62 costchild verdicts
+  LOSS(2) adoption-pending @15M. costchild-verdict-9609.csv 62
+  rows 0 mismatches; merged raws 248 gate / 124 third rows;
+  fixed audit 62/62 PASS 0 FAIL; k18cal START (14:54:40Z stake +
+  08:26:48Z / 09:05:39Z resumes) and END (09:34:09Z) all pins
+  matched.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed.

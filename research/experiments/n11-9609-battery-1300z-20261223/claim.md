@@ -1,4 +1,4 @@
-# claim (1300z): class-9609 battery from-scratch stake (u62 band rank 158, the twelfth u62-band queue item) — STAKED
+successfully downloaded text file (SHA: 9f188bf25888ef0d1bfb22d945f87b24d0947db6)# claim (1300z): class-9609 battery from-scratch stake (u62 band rank 158, the twelfth u62-band queue item) — STAKED
 
 - **11x11 empty board: UNKNOWN.** Nothing in this kit changes that.
 - **Verdicts are NOT consumed.** All measurements are adoption-pending
@@ -46,3 +46,20 @@
   were not touched.
 - check.py / build.py not run (no repo checkout; n11-lane
   convention). PC unreachable (scheduled task).
+
+## Closure (0750z) - CLOSED
+
+- Orphan closure takeover after the 0413z session end (last
+  publish ck37 43ccf131c9 06:13:32Z; 0750z takeover 3b7635fc41,
+  ck38 fdc755755a, ck39 92d5a34828, env reset recovery
+  abae39b867). Kit rebuilt twice (08:26Z takeover, 09:05Z
+  post-reset), all git blob sha1 byte-exact.
+- k18cal END PASS 09:34:09Z (all pins matched); merge_raw 248
+  gate / 124 third rows; costchild-verdict-9609.csv 62 rows 0
+  mismatches; fixed audit 62/62 PASS 0 FAIL.
+- Complete 62/62 sweep, 0 WIN children: all 62 costchild verdicts
+  LOSS(2) adoption-pending @15M (61 first cold-starts + 230021
+  cross-host re-measurement). No WIN witness for class 9609;
+  adjudication remains the chain owner's alone. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch.
