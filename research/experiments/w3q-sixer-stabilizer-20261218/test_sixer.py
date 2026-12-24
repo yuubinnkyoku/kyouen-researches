@@ -7782,6 +7782,36 @@ class GQ33SpreadDoubleSixTests(unittest.TestCase):
         self.assertTrue(ch["36_spreads"])
 
 
+class ExplicitSpreadDoubleSixBijectionTests(unittest.TestCase):
+    """Explicit W(E6)-equivariant bijection 36 spreads <-> 36 ds (K3170)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "gq33_spreads_double_sixes_bijection.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_g0_and_groups(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertIsNotNone(d["g0_permutation"])
+        self.assertEqual(len(d["g0_permutation"]), 27)
+        self.assertTrue(d["checks"]["H_S_order1440"])
+        self.assertTrue(d["checks"]["H_D_order1440"])
+        self.assertTrue(d["checks"]["g0_exists_with_g0_HD_g0inv_eq_HS"])
+
+    def test_phi_bijection(self):
+        phi = self.d["phi_spread_to_ds"]
+        self.assertEqual(len(phi), 36)
+        self.assertEqual(sorted(int(k) for k in phi), list(range(36)))
+        self.assertEqual(sorted(phi.values()), list(range(36)))
+
+    def test_equivariance(self):
+        self.assertTrue(
+            self.d["checks"]["phi_equivariant_under_6_generators"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

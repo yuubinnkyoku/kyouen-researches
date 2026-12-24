@@ -971,3 +971,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ33DSISO/*` (3) → **1034 ゲート 0 失敗 / 711 テスト OK**。
 詳細ログ `2026-12-25-gq33-spreads-double-sixes.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 75 / 472–474): 36 spreads ↔ 36 double sixes の explicit equivariant bijection
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3170](../knowledge/items/K3170-explicit-equivariant-bijection-spreads-double-sixes.md) | computation | computed | **explicit bijection**: H_S=H_D=1440; g0 H_D g0^-1=H_S; φ(xS0)=x g0 D0; bijection36 & 6-generator equivariance |
+
+新ゲート `GQ33DSBIJ/*` (3) → **1037 ゲート 0 失敗 / 714 テスト OK**。
+詳細ログ `2026-12-25-gq33-spreads-double-sixes-bijection.md`。

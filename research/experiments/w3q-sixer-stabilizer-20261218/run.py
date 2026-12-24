@@ -10749,6 +10749,34 @@ def gate_gq33_spreads_double_sixes():
     return {"W_sets_isomorphic": True, "size": 36, "stabilizer": 1440}
 
 
+def gate_gq33_spreads_double_sixes_bijection():
+    """Explicit W(E6)-equivariant bijection 36 spreads <-> 36 double sixes (K3170)."""
+    import json
+    with open(os.path.join(OUT, "gq33_spreads_double_sixes_bijection.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    phi = d["phi_spread_to_ds"]
+    gate("GQ33DSBIJ/HS1440_HD1440_g0_exists_all36_reps",
+         all(ch.values()) and d["g0_permutation"] is not None
+         and len(d["g0_permutation"]) == 27
+         and ch["H_S_order1440"] and ch["H_D_order1440"]
+         and ch["g0_exists_with_g0_HD_g0inv_eq_HS"]
+         and ch["all_36_spreads_have_rep"],
+         [d["g0_permutation"][:5] if d["g0_permutation"] else None])
+    gate("GQ33DSBIJ/phi_is_bijection_36_spreads_to_36_ds",
+         len(phi) == 36
+         and sorted(int(k) for k in phi) == list(range(36))
+         and sorted(phi.values()) == list(range(36))
+         and ch["phi_is_bijection_36"],
+         [len(phi), sorted(phi.values())[:5]])
+    gate("GQ33DSBIJ/phi_equivariant_under_6_generators",
+         ch["phi_equivariant_under_6_generators"],
+         [ch["phi_equivariant_under_6_generators"]])
+    return {"bijection": 36, "equivariant_generators": 6,
+            "H_S": 1440, "H_D": 1440}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11549,6 +11577,7 @@ def main():
     ovoid_parallel_class_lines_out = gate_ovoid_parallel_class_lines()
     gq33_spreads_ovoids_out = gate_gq33_spreads_ovoids()
     gq33_spreads_double_sixes_out = gate_gq33_spreads_double_sixes()
+    gq33_spreads_double_sixes_bijection_out = gate_gq33_spreads_double_sixes_bijection()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11896,6 +11925,7 @@ def main():
         "ovoid_parallel_class_lines": ovoid_parallel_class_lines_out,
         "gq33_spreads_ovoids": gq33_spreads_ovoids_out,
         "gq33_spreads_double_sixes": gq33_spreads_double_sixes_out,
+        "gq33_spreads_double_sixes_bijection": gq33_spreads_double_sixes_bijection_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -15485,10 +15485,44 @@
    ],
    "gate": "GQ33DSISO/fixed_counts_multiset_expected",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     11,
+     7,
+     6,
+     3,
+     4
+    ]
+   ],
+   "gate": "GQ33DSBIJ/HS1440_HD1440_g0_exists_all36_reps",
+   "ok": true
+  },
+  {
+   "detail": [
+    36,
+    [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "gate": "GQ33DSBIJ/phi_is_bijection_36_spreads_to_36_ds",
+   "ok": true
+  },
+  {
+   "detail": [
+    true
+   ],
+   "gate": "GQ33DSBIJ/phi_equivariant_under_6_generators",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1034,
+ "gates_total": 1037,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15583,6 +15617,12 @@
   "W_sets_isomorphic": true,
   "size": 36,
   "stabilizer": 1440
+ },
+ "gq33_spreads_double_sixes_bijection": {
+  "H_D": 1440,
+  "H_S": 1440,
+  "bijection": 36,
+  "equivariant_generators": 6
  },
  "gq33_spreads_ovoids": {
   "W_orbit": [

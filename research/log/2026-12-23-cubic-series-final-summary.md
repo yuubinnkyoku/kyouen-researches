@@ -985,3 +985,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3169: permutation characters (25類固定点数) 完全一致; 両者 single orbit36,
   stabilizer1440; W(E6)-同変 bijection が存在 (explicit 未構成)。
 - 検証: **1034 ゲート 0 失敗 / 711 テスト OK**; K3169 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 75 / 丸 472–474): 36 spreads ↔ 36 double sixes の explicit equivariant bijection
+
+詳細: `research/log/2026-12-25-gq33-spreads-double-sixes-bijection.md`。
+
+- K3170: |H_S|=|H_D|=1440; g0 H_D g0^-1=H_S を探索; φ(xS0)=x g0 D0;
+  bijection36, 6 generators equivariance 検証; g0/φ 保存。
+- 検証: **1037 ゲート 0 失敗 / 714 テスト OK**; K3170 validation エラー 0。
