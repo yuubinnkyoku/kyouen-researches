@@ -135,3 +135,21 @@ research/experiments/n11-7869-battery-1117z-20261223/
 (MANIFEST-sha256 13 lines, self-line true-empty-hash convention;
 MANIFEST pins the stake-time state, closure additions are
 output-side only per the lane convention).
+
+## Closure (0235z, orphan closure takeover) - CLOSED
+
+- The 2334z host went silent after ck43 (62/62 complete raws,
+  01:37:02Z) with the closure un-started; this session rebuilt the
+  kit from main (201 files git-blob sha1 byte-exact), re-ran the
+  closure pipeline and closed the battery.
+- k18cal END PASS 03:06:59Z (gate 2,794,769 node-exact, third
+  3,206,199 / ttOv 66,792, all pins matched); merge_raw full rebuild
+  252 gate / 128 third rows; costchild-verdict-7869.csv 62 rows 0
+  mismatches (NOTE 284139 third-INDET-at-30M-escalated-60M-supp);
+  fixed audit 62/62 PASS 0 FAIL.
+- **Battery CLOSED: complete 62/62 sweep, 0 WIN children.** All 62
+  costchild verdicts LOSS(2) adoption-pending; no WIN witness for
+  class 7869 in its full key set (second full-completion closure in
+  the u62 band after 6653). Verdicts NOT consumed; adjudication is
+  the chain owner's alone.
+- 11x11 empty board UNKNOWN (unchanged).

@@ -101,3 +101,17 @@
   input under ifadopted_r6, not an adjudicated verdict.
 - check.py / build.py not run (no repo checkout; n11-lane
   convention). PC unreachable (scheduled task).
+
+## Closure (0235z) - CLOSED
+
+- Orphan closure takeover after the 2334z session end (last publish
+  ck43 01:37:02Z, no recovery note after the ~01:47Z reset). Kit
+  rebuilt from main, 201 files blob sha1 byte-exact.
+- k18cal END PASS 03:06:59Z (all pins matched); merge_raw 252 gate /
+  128 third rows; costchild-verdict-7869.csv 62 rows 0 mismatches;
+  fixed audit 62/62 PASS 0 FAIL.
+- Complete 62/62 sweep, 0 WIN children: all 62 costchild verdicts
+  LOSS(2) adoption-pending (284139: gate @30M, third @60M
+  supplementary). No WIN witness for class 7869; adjudication
+  remains the chain owner's alone. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch.
