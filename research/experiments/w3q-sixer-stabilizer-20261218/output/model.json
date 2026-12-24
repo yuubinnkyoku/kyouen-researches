@@ -14242,10 +14242,79 @@
    ],
    "gate": "TRIGRAPH/edges270_triangles270_traces_spectrum",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      3,
+      20,
+      39,
+      40
+     ],
+     [
+      9,
+      26,
+      35,
+      38
+     ],
+     [
+      12,
+      17,
+      30,
+      44
+     ]
+    ],
+    {
+     "14": [
+      9,
+      26,
+      35,
+      38
+     ],
+     "15": [
+      12,
+      17,
+      30,
+      44
+     ],
+     "9": [
+      3,
+      20,
+      39,
+      40
+     ]
+    }
+   ],
+   "gate": "GQLOCAL/local_3K4_thru_lines9_14_15",
+   "ok": true
+  },
+  {
+   "detail": [
+    32,
+    [
+     9
+    ],
+    144,
+    288
+   ],
+   "gate": "GQLOCAL/distance2_32_9regular_144_edges_288_triangles",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "0": 16,
+     "2": 288,
+     "3": 192
+    }
+   ],
+   "gate": "GQLOCAL/common_distribution_0_16_2_288_3_192",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 959,
+ "gates_total": 962,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14335,6 +14404,10 @@
   "checks_ok": true,
   "count03_with_class_aut": 36,
   "npoints_marginal": 35
+ },
+ "gq_local_subconstituent": {
+  "distance2": "32,9-reg,144 edges,288 triangles",
+  "local": "3K4"
  },
  "h4_gcd_failure": {
   "n_failure_d": 48,

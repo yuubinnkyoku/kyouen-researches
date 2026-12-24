@@ -1,0 +1,4 @@
+local comps [[3, 20, 39, 40], [9, 26, 35, 38], [12, 17, 30, 44]]
+line groups {'9': [3, 20, 39, 40], '14': [9, 26, 35, 38], '15': [12, 17, 30, 44]}
+nn 32 {9} 144 288 common {'2': 288, '3': 192, '0': 16}
+checks: {'plane41_lines_9_14_15': True, 'local_3_components_of_4_each': True, 'local_each_component_eq_line_group_K4': True, 'distance2_32_vertices_9_regular_144_edges': True, 'distance2_connected_triangles_288': True, 'distance2_common_neighbor_distribution': True}

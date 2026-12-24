@@ -9900,6 +9900,43 @@ def gate_tritangent_plane_graph():
     return {"graph": "SRG(45,12,3,3)", "spectrum": "12^1,3^20,(-3)^24"}
 
 
+def gate_gq_local_subconstituent():
+    """Local and distance-2 subconstituents at plane41 (K3132)."""
+    import json
+    with open(os.path.join(OUT, "gq_local_subconstituent.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQLOCAL/local_3K4_thru_lines9_14_15",
+         all(ch.values()) and d["plane"] == 41
+         and d["plane_lines"] == [9, 14, 15]
+         and d["local_components"] == [[3, 20, 39, 40],
+                                       [9, 26, 35, 38],
+                                       [12, 17, 30, 44]]
+         and d["line_groups"] == {"9": [3, 20, 39, 40],
+                                  "14": [9, 26, 35, 38],
+                                  "15": [12, 17, 30, 44]}
+         and d["local_degrees"] == [3] * 12 and d["local_edges"] == 18
+         and ch["local_3_components_of_4_each"]
+         and ch["local_each_component_eq_line_group_K4"],
+         [d["local_components"], d["line_groups"]])
+    gate("GQLOCAL/distance2_32_9regular_144_edges_288_triangles",
+         d["distance2_size"] == 32
+         and set(d["distance2_degrees"]) == {9}
+         and d["distance2_edges"] == 144
+         and d["distance2_connected"] and d["distance2_triangles"] == 288
+         and ch["distance2_32_vertices_9_regular_144_edges"]
+         and ch["distance2_connected_triangles_288"],
+         [d["distance2_size"], d["distance2_degrees"][:1],
+          d["distance2_edges"], d["distance2_triangles"]])
+    gate("GQLOCAL/common_distribution_0_16_2_288_3_192",
+         d["distance2_common_neighbor_distribution"]
+             == {"0": 16, "2": 288, "3": 192}
+         and ch["distance2_common_neighbor_distribution"],
+         [d["distance2_common_neighbor_distribution"]])
+    return {"local": "3K4", "distance2": "32,9-reg,144 edges,288 triangles"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10675,6 +10712,7 @@ def main():
     explicit_coxeter_action_out = gate_explicit_coxeter_action()
     tritangent_plane_incidence_out = gate_tritangent_plane_incidence()
     tritangent_plane_graph_out = gate_tritangent_plane_graph()
+    gq_local_subconstituent_out = gate_gq_local_subconstituent()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10997,6 +11035,7 @@ def main():
         "explicit_coxeter_action": explicit_coxeter_action_out,
         "tritangent_plane_incidence": tritangent_plane_incidence_out,
         "tritangent_plane_graph": tritangent_plane_graph_out,
+        "gq_local_subconstituent": gq_local_subconstituent_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

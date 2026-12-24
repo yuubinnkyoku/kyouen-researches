@@ -692,7 +692,18 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 | K | kind | status | title (先頭) |
 |---|---|---|---|
-| [K3131](../knowledge/items/K3131-tritangent-plane-collinearity-graph-srg.md) | computation | computed | **SRG(45,12,3,3)**: line 共有 graph; degree12, λ=μ=3, A²=9I+3J, spectrum 12¹3²⁰(−3)²⁴, GQ(2,4) point graph |
+| [K3131](../knowledge/items/K3131-tritangent-plane-collinearity-graph-srg.md) | computation | computed | **SRG(45,12,3,3)**: line 共有 graph; degree12, λ=μ=3, A²=9I+3J, spectrum 12¹3²⁰(−3)²⁴, GQ(4,2) point graph |
 
 新ゲート `TRIGRAPH/*` (3) → **959 ゲート 0 失敗 / 636 テスト OK**。
 詳細ログ `2026-12-24-tritangent-plane-graph.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 50 / 422–424): plane41 の局所・距離2部分グラフ
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3132](../knowledge/items/K3132-gq-local-distance2-subconstituents.md) | computation | computed | **GQ(4,2) subconstituents at plane41**: local=3K4; distance2=32 vertices 9-reg, 144 edges, 288 triangles; common {0:16,2:288,3:192} |
+
+新ゲート `GQLOCAL/*` (3) → **962 ゲート 0 失敗 / 639 テスト OK**。
+詳細ログ `2026-12-24-gq-local-subconstituent.md`。

@@ -13,7 +13,7 @@ SRG(45,12,3,3) であることを確認した (K3131)。
   - **edges=270, triangles=270**;
   - **trace A=0, trace A²=540, trace A³=1620**;
   - SRG(45,12,3,3) spectrum = **12¹, 3²⁰, (−3)²⁴**。
-- この graph は **GQ(2,4)** (45 points, 27 lines of size3) の point graph。
+- この graph は **GQ(4,2)** (45 points, 27 lines of size5, 各 point は3 lines 上) の point graph。
 - 検証: planes/lines, line multiplicity5, degree12, λ=μ=3, A²=9I+3J,
   edges/triangles, traces — checks all True。
 - 独立 DSH subagent 再計算は未依頼 (lead exact integer; K3069/K3129/K3130 と整合)。
@@ -30,7 +30,7 @@ SRG(45,12,3,3) であることを確認した (K3131)。
 
 ## 残る問い・次の方向
 
-1. collinearity graph / GQ(2,4) の subconstituents・code・spectral 応用。
+1. collinearity graph / GQ(4,2) の subconstituents・code・spectral 応用。
 2. 11 incidence maps が生成する Hecke 部分代数; 中心 idempotents の V 上行列。
 3. exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, C12/C13 の理由。
 4. torsion (Z/2)² の W-加群解釈, K3088 独立検証, 分布漸近, g45/g20/40,

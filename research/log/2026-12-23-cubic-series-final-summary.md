@@ -729,5 +729,16 @@ trace モーメントの文献照合、twist/H¹。
 
 - K3131: 45 planes の line 共有 graph: 各 line は5 planes; degree12; λ=μ=3;
   A²=9I+3J; edges/triangles=270; trace 0,540,1620; spectrum 12¹3²⁰(−3)²⁴;
-  GQ(2,4) point graph。
+  GQ(4,2) point graph。
 - 検証: **959 ゲート 0 失敗 / 636 テスト OK**; K3131 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 50 / 丸 422–424): plane41 の局所・距離2部分グラフ
+
+詳細: `research/log/2026-12-24-gq-local-subconstituent.md`。
+
+- K3132: local graph = 3 個の K4 (line9/14/15 の groups); distance2 = 32 vertices,
+  9-regular, 144 edges, 288 triangles, common dist {0:16,2:288,3:192}。
+  K3131 の GQ 表記を GQ(4,2) に訂正。
+- 検証: **962 ゲート 0 失敗 / 639 テスト OK**; K3132 validation エラー 0。

@@ -7024,6 +7024,36 @@ class TritangentPlaneGraphTests(unittest.TestCase):
                          {"12": 1, "3": 20, "-3": 24})
 
 
+class GQLocalSubconstituentTests(unittest.TestCase):
+    """Local and distance-2 subconstituents at plane41 (K3132)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gq_local_subconstituent.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_local_3K4(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["plane_lines"], [9, 14, 15])
+        self.assertEqual(d["local_components"],
+                         [[3, 20, 39, 40], [9, 26, 35, 38],
+                          [12, 17, 30, 44]])
+        self.assertEqual(d["local_edges"], 18)
+
+    def test_distance2(self):
+        d = self.d
+        self.assertEqual(d["distance2_size"], 32)
+        self.assertEqual(set(d["distance2_degrees"]), {9})
+        self.assertEqual(d["distance2_edges"], 144)
+        self.assertEqual(d["distance2_triangles"], 288)
+
+    def test_common_distribution(self):
+        self.assertEqual(self.d["distance2_common_neighbor_distribution"],
+                         {"0": 16, "2": 288, "3": 192})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

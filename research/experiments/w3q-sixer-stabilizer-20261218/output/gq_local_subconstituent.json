@@ -1,0 +1,115 @@
+{
+ "checks": {
+  "distance2_32_vertices_9_regular_144_edges": true,
+  "distance2_common_neighbor_distribution": true,
+  "distance2_connected_triangles_288": true,
+  "local_3_components_of_4_each": true,
+  "local_each_component_eq_line_group_K4": true,
+  "plane41_lines_9_14_15": true
+ },
+ "distance2_common_neighbor_distribution": {
+  "0": 16,
+  "2": 288,
+  "3": 192
+ },
+ "distance2_connected": true,
+ "distance2_degrees": [
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9,
+  9
+ ],
+ "distance2_edges": 144,
+ "distance2_size": 32,
+ "distance2_triangles": 288,
+ "line_groups": {
+  "14": [
+   9,
+   26,
+   35,
+   38
+  ],
+  "15": [
+   12,
+   17,
+   30,
+   44
+  ],
+  "9": [
+   3,
+   20,
+   39,
+   40
+  ]
+ },
+ "local_components": [
+  [
+   3,
+   20,
+   39,
+   40
+  ],
+  [
+   9,
+   26,
+   35,
+   38
+  ],
+  [
+   12,
+   17,
+   30,
+   44
+  ]
+ ],
+ "local_degrees": [
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3,
+  3
+ ],
+ "local_edges": 18,
+ "plane": 41,
+ "plane_lines": [
+  9,
+  14,
+  15
+ ],
+ "title": "Local and distance-2 subconstituents at Coxeter plane 41 of the tritangent graph"
+}
