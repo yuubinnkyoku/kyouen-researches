@@ -1,0 +1,28 @@
+# oddq-kapchi-ext-1308z dependencies (not vendored in this kit)
+# Lineage: oddq-cprime-core-0400z-20261224 -> oddq-anchor-transfer-1100z-20261224
+#          -> oddq-anchorinv-1330z-20261224 -> oddq-s2phase-1308z-20261224
+#          -> oddq-c2b-1308z-20261224 -> oddq-kapscale-1308z-20261224 -> this kit
+# Module dependencies (scripts resolve them via sys.path 'scripts';
+# copy them into scripts/ before running):
+scripts/oddq_norm_model.py    <- oddq-cprime-core-0400z-20261224/scripts/
+  sha256 64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+scripts/oddq_norm_model_fast.py <- oddq-cprime-core-0400z-20261224/scripts/
+  sha256 e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65
+scripts/oddq_census_q19.py    <- oddq-anchorinv-1330z-20261224/scripts/
+  repo blob sha256 d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61
+  local run copy sha256 7823898485501a0ca8270a104d98228ebd6fa929391390e9a6d63bae64cab99b
+  (same transcription as the oddq-kapscale-1308z-20261224 kit; all 51
+   census row records cross-checked against the published
+   anchor_invariants.json, functionally equivalent)
+scripts/probe_t3proof.py      <- oddq-anchor-transfer-1100z-20261224/scripts/
+  sha256 0e832b95f1a5a8e54a07b8a00b950e766850e0a70508917ff8a4381466b81942
+# Data dependency: none (kap_ext_q5-23.json is generated from the model
+# directly; row invariants A,B,C,s,t,det,tau,clsY,kapS1,kapS2,r match the
+# published oddq-kapscale-1308z-20261224 outputs/kap_scale_q5-23.json).
+# Proof-ingredient dependencies (proved statements, not files):
+#   section decomposition Y = kap*g2^{cls(Y)}, CHI-ETA chi(eta) = -1
+#                                              <- K3187/K3189/K3190
+#   Y1 = A*Nu on C=0 rows (model construction, K3190 kit probe)
+#   chi(N(mu^2)) = -1 (mu^2 = W K-nonsquare)  <- K3187/K3188
+# Conventions: notes-1100z.md section 0 (chart det kdet, split
+# coordinates, tau_K = g2^h, eta = tau_K^2, chN = chi(-1)).
