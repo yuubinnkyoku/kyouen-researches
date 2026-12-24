@@ -1,0 +1,204 @@
+{
+ "accounting": "n11-u62-secured-coverage-2030z",
+ "date": "2026-12-24",
+ "session": "2030z",
+ "snapshot": "~21:15Z",
+ "method": "done-marker census of every n11 class battery kit's output/raw/ on main (directory listing), plus verdict-CSV row counts for the 4 kits that publish costchild-verdict CSVs; union/duplicate accounting computed from the census",
+ "u62Band": {
+  "classes": 211,
+  "distinctKeys": 12082,
+  "classesWithMeasurements": 14,
+  "classesFullyMeasured": 2,
+  "distinctKeysMeasured": 409,
+  "coveragePctKeys": 3.4
+ },
+ "batteries": [
+  {
+   "cls": "3984",
+   "kit": "n11-3984-battery-2105z-20261222",
+   "status": "CLOSED (STOP_AT_WIN terminal 1/62, WIN child 145989, adoption-pending)",
+   "done": 1,
+   "verdictCsvRows": 1,
+   "win": 1,
+   "loss": 0
+  },
+  {
+   "cls": "4508",
+   "kit": "n11-4508-battery-2115z-20261222",
+   "status": "in flight (2115z lineage; silent since 2026-12-22)",
+   "done": 11,
+   "verdictCsvRows": 11,
+   "win": 0,
+   "loss": 11
+  },
+  {
+   "cls": "4933",
+   "kit": "n11-4933-battery-2350z-20261222",
+   "status": "in flight (2350z lineage; silent since 2026-12-22)",
+   "done": 18
+  },
+  {
+   "cls": "6126",
+   "kit": "n11-6126-battery-0057z-20261223",
+   "status": "in flight (1830z lineage, runner r8: 207215 30M battery)",
+   "done": 11
+  },
+  {
+   "cls": "6536",
+   "kit": "n11-6536-battery-0100z-20261223",
+   "status": "in flight (0100z lineage; silent since 2026-12-23)",
+   "done": 36
+  },
+  {
+   "cls": "6538",
+   "kit": "n11-6538-battery-0247z-20261223",
+   "status": "in flight (0247z lineage; silent since 2026-12-23)",
+   "done": 7
+  },
+  {
+   "cls": "6653",
+   "kit": "n11-6653-battery-0310z-20261223",
+   "status": "COMPLETE 62/62, all LOSS(2), third A/B identical 62/62",
+   "done": 62,
+   "verdictCsvRows": 62,
+   "win": 0,
+   "loss": 62
+  },
+  {
+   "cls": "7118",
+   "kit": "n11-7118-battery-0500z-20261223",
+   "status": "in flight (1612z lineage; last publish ~17:21Z 2026-12-24)",
+   "done": 27
+  },
+  {
+   "cls": "7626",
+   "kit": "n11-7626-battery-0510z-20261223",
+   "status": "in flight (1940z lineage, recovering after ~20:44Z reset, runner r9 next)",
+   "done": 44,
+   "note": "274934 INDET-at-30M (60M lane candidate)"
+  },
+  {
+   "cls": "9496",
+   "kit": "n11-9496-battery-1423z-20261223",
+   "status": "in flight (1520z lineage; silent since ~17:08Z 2026-12-24, orphan candidate)",
+   "done": 26
+  },
+  {
+   "cls": "9498",
+   "kit": "n11-9498-battery-1400z-20261223",
+   "status": "in flight (2025z lineage, runner r7 active)",
+   "done": 36
+  },
+  {
+   "cls": "11038",
+   "kit": "n11-11038-battery-1649z-20261223",
+   "status": "in flight (1612z lineage; last publish ~18:18Z 2026-12-24)",
+   "done": 19
+  },
+  {
+   "cls": "12146",
+   "kit": "n11-12146-battery-1949z-20261223",
+   "status": "61/62, final key 368339 in flight (1725z first-claim + 1830z co-run)",
+   "done": 61
+  },
+  {
+   "cls": "12255",
+   "kit": "n11-12255-battery-2201z-20261223",
+   "status": "in flight (1830z lineage, runner r5: 394344 etc., 6 remaining)",
+   "done": 56
+  },
+  {
+   "cls": "9274 (pre-u62)",
+   "kit": "n11-9274-battery-0430z-20261220",
+   "status": "pre-u62 battery (2026-12-20), 5 measured: 2 WIN + 3 LOSS",
+   "done": 5,
+   "verdictCsvRows": 5,
+   "win": 2,
+   "loss": 3,
+   "winKeys": [
+    "198774",
+    "309408"
+   ]
+  }
+ ],
+ "totals": {
+  "doneRows": 420,
+  "unionDistinctDoneKeys": 414,
+  "u62DistinctDoneKeys": 409,
+  "crossBatteryDuplicates": 6
+ },
+ "crossBatteryDeterminism": {
+  "pairs": [
+   {
+    "key": "274316",
+    "batteries": [
+     "9498",
+     "12255"
+    ],
+    "check": "all 5 git blob sha1 identical; values gate 6420032 / third 7514023 / legal 108 (2030z audit)"
+   },
+   {
+    "key": "169215",
+    "batteries": [
+     "4508 (costchild CSV)",
+     "7626 (raws)"
+    ],
+    "check": "gate 11030824 / third 13215003 / legal 102, verdict 2, third identical (CSV row vs audited raws)"
+   },
+   {
+    "key": "185847",
+    "batteries": [
+     "4933",
+     "6126"
+    ],
+    "check": "gate 5370801 / third 6299088 / legal 102 (old-kit raws fetched and compared 2030z)"
+   },
+   {
+    "key": "199231",
+    "batteries": [
+     "6536",
+     "9496"
+    ],
+    "check": "gate 5619248 / third 6592231 / legal 108 (old-kit raws fetched and compared 2030z)"
+   },
+   {
+    "key": "168564",
+    "batteries": [
+     "6538",
+     "12255"
+    ],
+    "check": "gate 12516438 / third 14790433 / legal 108 (old-kit raws fetched and compared 2030z)"
+   },
+   {
+    "key": "199266",
+    "batteries": [
+     "6538",
+     "9498"
+    ],
+    "check": "gate 5071971 / third 5983776 / legal 108 (old-kit raws fetched and compared 2030z)"
+   }
+  ],
+  "conclusion": "All 6 duplicate pairs are value-exact across batteries and lineages (2026-12-22 through 2026-12-24). No WIN/LOSS conflict anywhere. Cross-battery determinism holds on every overlap observed so far."
+ },
+ "winChildren": {
+  "total": 3,
+  "list": [
+   {
+    "key": "145989",
+    "battery": "3984",
+    "note": "STOP_AT_WIN terminal, closed battery, adoption-pending"
+   },
+   {
+    "key": "198774",
+    "battery": "9274 (pre-u62)",
+    "note": "verdict 1, third identical"
+   },
+   {
+    "key": "309408",
+    "battery": "9274 (pre-u62)",
+    "note": "verdict 1, third identical"
+   }
+  ]
+ },
+ "epistemic": "11x11 empty board UNKNOWN (unchanged). All verdicts adoption-pending scratch, NOT consumed. WIN children are projection inputs under ifadopted_r6, not adjudicated verdicts. 274934 remains INDET-at-30M (unresolved)."
+}
