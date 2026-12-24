@@ -7412,6 +7412,34 @@ class OvoidStabilizerInvariantTests(unittest.TestCase):
         self.assertEqual(sum(s["160"]["class_sizes"]), 324)
 
 
+class OvoidIntersectionTests(unittest.TestCase):
+    """Intersection numbers of the 200 GQ(4,2) ovoids (K3151)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "ovoid_intersections.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_40_splits(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        so = d["same_other"]
+        self.assertEqual(so["40"]["same"], {"1": 27, "3": 12})
+        self.assertEqual(so["40"]["other"], {"0": 40, "2": 108, "6": 12})
+
+    def test_160_splits(self):
+        so = self.d["same_other"]
+        self.assertEqual(so["160"]["same"],
+                         {"0": 21, "1": 81, "3": 30, "4": 27})
+        self.assertEqual(so["160"]["other"], {"0": 10, "2": 27, "6": 3})
+
+    def test_global(self):
+        self.assertEqual(self.d["global_pair_intersections"],
+                         {"0": 3280, "1": 7020, "2": 4320, "3": 2640,
+                          "4": 2160, "6": 480})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

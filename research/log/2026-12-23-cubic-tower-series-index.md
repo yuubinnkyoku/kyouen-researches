@@ -828,3 +828,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQOVINV/*` (3) → **995 ゲート 0 失敗 / 672 テスト OK**。
 詳細ログ `2026-12-25-ovoid-stabilizer-invariants.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 62 / 446–448): GQ(4,2) ovoid 200個の intersection numbers
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3151](../knowledge/items/K3151-gq-ovoid-intersection-numbers.md) | computation | computed | **ovoid intersections**: 40-orbit same 1×27/3×12, other 0×40/2×108/6×12; 160-orbit same 0×21/1×81/3×30/4×27; global 0:3280…6:480 |
+
+新ゲート `GQOVINT/*` (3) → **998 ゲート 0 失敗 / 675 テスト OK**。
+詳細ログ `2026-12-25-ovoid-intersections.md`。

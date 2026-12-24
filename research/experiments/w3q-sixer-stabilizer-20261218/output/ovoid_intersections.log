@@ -1,0 +1,4 @@
+40 {'same': {'3': 12, '1': 27}, 'other': {'6': 12, '2': 108, '0': 40}}
+160 {'same': {'3': 30, '4': 27, '1': 81, '0': 21}, 'other': {'6': 3, '2': 27, '0': 10}}
+global {0: 3280, 1: 7020, 2: 4320, 3: 2640, 4: 2160, 6: 480}
+checks: {'split_40_same_1x27_3x12': True, 'split_40_other_0x40_2x108_6x12': True, 'split_160_same_0x21_1x81_3x30_4x27': True, 'split_160_other_0x10_2x27_6x3': True, 'each_row_sums_199': True, 'global_pair_distribution': True, 'global_pairs_19900': True, 'no_intersection_5_7_8': True}

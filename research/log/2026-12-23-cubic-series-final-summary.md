@@ -854,3 +854,14 @@ trace モーメントの文献照合、twist/H¹。
 - K3150: S_40 (1296): center1, derived648, C2, 18 classes, exponent12;
   S_160 (324): center1, derived81, C2×C2, 17 classes, exponent9; class sizes も記録。
 - 検証: **995 ゲート 0 失敗 / 672 テスト OK**; K3150 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 62 / 丸 446–448): GQ(4,2) ovoid 200個の intersection numbers
+
+詳細: `research/log/2026-12-25-ovoid-intersections.md`。
+
+- K3151: 40-orbit same {1×27,3×12}, other {0×40,2×108,6×12};
+  160-orbit same {0×21,1×81,3×30,4×27}, other {0×10,2×27,6×3};
+  global 0:3280,1:7020,2:4320,3:2640,4:2160,6:480。
+- 検証: **998 ゲート 0 失敗 / 675 テスト OK**; K3151 validation エラー 0。

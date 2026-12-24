@@ -14838,10 +14838,60 @@
    ],
    "gate": "GQOVINV/class_size_multisets",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "other": {
+      "0": 40,
+      "2": 108,
+      "6": 12
+     },
+     "same": {
+      "1": 27,
+      "3": 12
+     }
+    }
+   ],
+   "gate": "GQOVINT/40orbit_same_1x27_3x12_other_0x40_2x108_6x12",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "other": {
+      "0": 10,
+      "2": 27,
+      "6": 3
+     },
+     "same": {
+      "0": 21,
+      "1": 81,
+      "3": 30,
+      "4": 27
+     }
+    }
+   ],
+   "gate": "GQOVINT/160orbit_same_0x21_1x81_3x30_4x27_other_0x10_2x27_6x3",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "0": 3280,
+     "1": 7020,
+     "2": 4320,
+     "3": 2640,
+     "4": 2160,
+     "6": 480
+    }
+   ],
+   "gate": "GQOVINT/global_0_3280_1_7020_2_4320_3_2640_4_2160_6_480",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 995,
+ "gates_total": 998,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17144,6 +17194,17 @@
    "C12",
    "C13",
    "C14"
+  ]
+ },
+ "ovoid_intersections": {
+  "global_pairs": 19900,
+  "possible_sizes": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6
   ]
  },
  "ovoid_stabilizer_invariants": {

@@ -10373,6 +10373,38 @@ def gate_ovoid_stabilizer_invariants():
             "S160": "derived81, C2xC2, 17 classes, exp9"}
 
 
+def gate_ovoid_intersections():
+    """Intersection numbers of the 200 GQ(4,2) ovoids (K3151)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_intersections.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    so = d["same_other"]
+    gate("GQOVINT/40orbit_same_1x27_3x12_other_0x40_2x108_6x12",
+         all(ch.values())
+         and so["40"]["same"] == {"1": 27, "3": 12}
+         and so["40"]["other"] == {"0": 40, "2": 108, "6": 12}
+         and ch["split_40_same_1x27_3x12"]
+         and ch["split_40_other_0x40_2x108_6x12"],
+         [so["40"]])
+    gate("GQOVINT/160orbit_same_0x21_1x81_3x30_4x27_other_0x10_2x27_6x3",
+         so["160"]["same"] == {"0": 21, "1": 81, "3": 30, "4": 27}
+         and so["160"]["other"] == {"0": 10, "2": 27, "6": 3}
+         and ch["split_160_same_0x21_1x81_3x30_4x27"]
+         and ch["split_160_other_0x10_2x27_6x3"],
+         [so["160"]])
+    gate("GQOVINT/global_0_3280_1_7020_2_4320_3_2640_4_2160_6_480",
+         d["global_pair_intersections"] == {
+             "0": 3280, "1": 7020, "2": 4320, "3": 2640, "4": 2160,
+             "6": 480}
+         and ch["global_pair_distribution"] and ch["global_pairs_19900"]
+         and ch["no_intersection_5_7_8"]
+         and ch["each_row_sums_199"],
+         [d["global_pair_intersections"]])
+    return {"global_pairs": 19900, "possible_sizes": [0, 1, 2, 3, 4, 6]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11160,6 +11192,7 @@ def main():
     gq_ovoids_spreads_out = gate_gq_ovoids_spreads()
     ovoid_stabilizers_out = gate_ovoid_stabilizers()
     ovoid_stabilizer_invariants_out = gate_ovoid_stabilizer_invariants()
+    ovoid_intersections_out = gate_ovoid_intersections()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11494,6 +11527,7 @@ def main():
         "gq_ovoids_spreads": gq_ovoids_spreads_out,
         "ovoid_stabilizers": ovoid_stabilizers_out,
         "ovoid_stabilizer_invariants": ovoid_stabilizer_invariants_out,
+        "ovoid_intersections": ovoid_intersections_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

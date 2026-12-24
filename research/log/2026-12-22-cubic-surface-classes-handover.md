@@ -2775,3 +2775,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: stabilizer 1296/324 の同型 type, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 62 / 446–448): GQ(4,2) ovoid 200個の intersection numbers
+
+詳細ログ: `research/log/2026-12-25-ovoid-intersections.md`。
+
+- K3151: 40-orbit same {1×27,3×12}, other {0×40,2×108,6×12};
+  160-orbit same {0×21,1×81,3×30,4×27}, other {0×10,2×27,6×3};
+  global 0:3280,1:7020,2:4320,3:2640,4:2160,6:480。
+- 新ゲート GQOVINT/* 3 → **998 ゲート / 675 テスト** (0 failed, OK)。
+- 残り: triple intersections/ovoid graph, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
