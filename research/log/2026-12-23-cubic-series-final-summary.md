@@ -720,3 +720,14 @@ trace モーメントの文献照合、twist/H¹。
 - K3130: W は45 planes に推移的; pairs |C|f_C は45で割れ、C13=96/plane, C12=16,
   C11=16, C14=0; Burnside Σ=51840; 固定 plane を持つ類20。
 - 検証: **956 ゲート 0 失敗 / 633 テスト OK**; K3130 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 49 追加 / 丸 420–422): tritangent plane graph は SRG(45,12,3,3)
+
+詳細: `research/log/2026-12-24-tritangent-plane-graph.md`。
+
+- K3131: 45 planes の line 共有 graph: 各 line は5 planes; degree12; λ=μ=3;
+  A²=9I+3J; edges/triangles=270; trace 0,540,1620; spectrum 12¹3²⁰(−3)²⁴;
+  GQ(2,4) point graph。
+- 検証: **959 ゲート 0 失敗 / 636 テスト OK**; K3131 validation エラー 0。

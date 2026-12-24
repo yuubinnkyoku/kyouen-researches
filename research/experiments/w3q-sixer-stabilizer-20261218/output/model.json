@@ -14206,10 +14206,46 @@
    ],
    "gate": "TRIPLANE/20_classes_fix_planes",
    "ok": true
+  },
+  {
+   "detail": [
+    45,
+    [
+     5
+    ],
+    12
+   ],
+   "gate": "TRIGRAPH/45_planes_27_lines_each_line5_degree12",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     3
+    ],
+    [
+     3
+    ]
+   ],
+   "gate": "TRIGRAPH/lambda3_mu3_A2_9I_3J",
+   "ok": true
+  },
+  {
+   "detail": [
+    270,
+    270,
+    [
+     0,
+     540,
+     1620
+    ]
+   ],
+   "gate": "TRIGRAPH/edges270_triangles270_traces_spectrum",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 956,
+ "gates_total": 959,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17147,6 +17183,10 @@
  "tritangent_fixed_counts": {
   "n_planes": 45,
   "total_fixed_planes": 51840
+ },
+ "tritangent_plane_graph": {
+  "graph": "SRG(45,12,3,3)",
+  "spectrum": "12^1,3^20,(-3)^24"
  },
  "tritangent_plane_incidence": {
   "C11_per_plane": 16,

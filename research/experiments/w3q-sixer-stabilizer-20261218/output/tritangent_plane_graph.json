@@ -1,0 +1,35 @@
+{
+ "checks": {
+  "45_planes_27_lines": true,
+  "A2_equals_9I_plus_3J": true,
+  "each_line_in_5_planes": true,
+  "edges_270_triangles_270": true,
+  "lambda_3_mu_3": true,
+  "regular_degree_12": true,
+  "traces_0_540_1620": true
+ },
+ "degree": 12,
+ "edges": 270,
+ "lambda": [
+  3
+ ],
+ "line_multiplicities": [
+  5
+ ],
+ "mu": [
+  3
+ ],
+ "n": 45,
+ "spectrum_expected": {
+  "-3": 24,
+  "12": 1,
+  "3": 20
+ },
+ "title": "Tritangent-plane collinearity graph is SRG(45,12,3,3)",
+ "traces_A_A2_A3": [
+  0,
+  540,
+  1620
+ ],
+ "triangles": 270
+}

@@ -685,3 +685,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `TRIPLANE/*` (3) → **956 ゲート 0 失敗 / 633 テスト OK**。
 詳細ログ `2026-12-24-tritangent-plane-incidence.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 49 追加 / 420–422): tritangent plane graph は SRG(45,12,3,3)
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3131](../knowledge/items/K3131-tritangent-plane-collinearity-graph-srg.md) | computation | computed | **SRG(45,12,3,3)**: line 共有 graph; degree12, λ=μ=3, A²=9I+3J, spectrum 12¹3²⁰(−3)²⁴, GQ(2,4) point graph |
+
+新ゲート `TRIGRAPH/*` (3) → **959 ゲート 0 失敗 / 636 テスト OK**。
+詳細ログ `2026-12-24-tritangent-plane-graph.md`。

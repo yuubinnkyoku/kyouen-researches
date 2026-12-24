@@ -6995,6 +6995,35 @@ class TritangentPlaneIncidenceTests(unittest.TestCase):
             "C22", "C23"])
 
 
+class TritangentPlaneGraphTests(unittest.TestCase):
+    """Tritangent-plane collinearity graph is SRG(45,12,3,3) (K3131)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "tritangent_plane_graph.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_parameters(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n"], 45)
+        self.assertEqual(d["degree"], 12)
+        self.assertEqual(d["line_multiplicities"], [5])
+        self.assertEqual(d["lambda"], [3])
+        self.assertEqual(d["mu"], [3])
+
+    def test_edges_triangles_traces(self):
+        d = self.d
+        self.assertEqual(d["edges"], 270)
+        self.assertEqual(d["triangles"], 270)
+        self.assertEqual(d["traces_A_A2_A3"], [0, 540, 1620])
+
+    def test_spectrum(self):
+        self.assertEqual(self.d["spectrum_expected"],
+                         {"12": 1, "3": 20, "-3": 24})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

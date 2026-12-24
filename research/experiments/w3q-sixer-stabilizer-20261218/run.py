@@ -9873,6 +9873,33 @@ def gate_tritangent_plane_incidence():
             "C11_per_plane": 16, "classes": 20}
 
 
+def gate_tritangent_plane_graph():
+    """Tritangent-plane collinearity graph is SRG(45,12,3,3) (K3131)."""
+    import json
+    with open(os.path.join(OUT, "tritangent_plane_graph.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("TRIGRAPH/45_planes_27_lines_each_line5_degree12",
+         all(ch.values()) and d["n"] == 45
+         and d["line_multiplicities"] == [5] and d["degree"] == 12
+         and ch["45_planes_27_lines"] and ch["each_line_in_5_planes"]
+         and ch["regular_degree_12"],
+         [d["n"], d["line_multiplicities"], d["degree"]])
+    gate("TRIGRAPH/lambda3_mu3_A2_9I_3J",
+         d["lambda"] == [3] and d["mu"] == [3]
+         and ch["lambda_3_mu_3"] and ch["A2_equals_9I_plus_3J"],
+         [d["lambda"], d["mu"]])
+    gate("TRIGRAPH/edges270_triangles270_traces_spectrum",
+         d["edges"] == 270 and d["triangles"] == 270
+         and d["traces_A_A2_A3"] == [0, 540, 1620]
+         and d["spectrum_expected"] == {"12": 1, "3": 20, "-3": 24}
+         and ch["edges_270_triangles_270"]
+         and ch["traces_0_540_1620"],
+         [d["edges"], d["triangles"], d["traces_A_A2_A3"]])
+    return {"graph": "SRG(45,12,3,3)", "spectrum": "12^1,3^20,(-3)^24"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10647,6 +10674,7 @@ def main():
     coxeter_fixed_plane_geometry_out = gate_coxeter_fixed_plane_geometry()
     explicit_coxeter_action_out = gate_explicit_coxeter_action()
     tritangent_plane_incidence_out = gate_tritangent_plane_incidence()
+    tritangent_plane_graph_out = gate_tritangent_plane_graph()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10968,6 +10996,7 @@ def main():
         "coxeter_fixed_plane_geometry": coxeter_fixed_plane_geometry_out,
         "explicit_coxeter_action": explicit_coxeter_action_out,
         "tritangent_plane_incidence": tritangent_plane_incidence_out,
+        "tritangent_plane_graph": tritangent_plane_graph_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

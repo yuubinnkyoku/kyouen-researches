@@ -2583,3 +2583,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: 固定 plane incidence の個別対応, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 49 追加 / 420–422): tritangent plane graph は SRG(45,12,3,3)
+
+詳細ログ: `research/log/2026-12-24-tritangent-plane-graph.md`。
+
+- K3131: 45 planes の line 共有 graph は **SRG(45,12,3,3)**: 各 line は5 planes,
+  degree12, λ=μ=3, A²=9I+3J, edges/triangles=270, trace 0,540,1620,
+  spectrum 12¹3²⁰(−3)²⁴; GQ(2,4) point graph。
+- 新ゲート TRIGRAPH/* 3 → **959 ゲート / 636 テスト** (0 failed, OK)。
+- 残り: GQ(2,4) subconstituents/code, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
