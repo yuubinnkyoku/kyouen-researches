@@ -39,10 +39,16 @@ rho anchor-swap (crossed/parallel), and the rho-transfer of the E matrix
 python3 scripts/verify_anchor_transfer.py 5 7 11 13 17 19 23 --json outputs/anchor_transfer.json
 ```
 
-Requires the cprime-core kit scripts on the path (see
-MANIFEST-dependencies.txt); run from a directory containing those scripts
-in `scripts/` (same layout as
-research/experiments/oddq-cprime-core-0400z-20261224).
+Requires oddq_norm_model.py, oddq_norm_model_fast.py and oddq_census_q19.py
+from the cprime-core kit on the path (see MANIFEST-dependencies.txt); run
+from a directory containing those scripts in `scripts/` (same layout as
+research/experiments/oddq-cprime-core-0400z-20261224). The fourth import,
+probe_t3proof.py (chi/sqrt_fq), is VENDORED in this kit as of addendum 2
+(1130z): the original 1030z-session file was never published, so the kit
+as first published was not runnable from a fresh checkout; the vendored
+copy reproduces the published output tables byte-exact (q = 5..19
+full-record checked, root convention: x^((q+1)/4) for q = 3 mod 4,
+min-root for q = 1 mod 4).
 
 ## Claims status
 
