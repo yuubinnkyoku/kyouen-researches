@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2235z — 直和型・偶重量型 K_atom は cyclic (生成多項式 x^k+1 / x+1)・補題 proved + 8 例外 computed 検証・K3216/K3220 と合わせ 31 例外すべて cyclic 同値 (K3221)
 
-## Status: OPEN
+## Status: CLOSE (2026-12-24 fetch-back 検証済み: 出版 9 ファイルすべて remote main と byte-exact 一致・commit 4c68f026)
 
 ## セッション
 
