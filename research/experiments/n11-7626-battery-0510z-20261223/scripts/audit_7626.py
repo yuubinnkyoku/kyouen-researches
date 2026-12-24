@@ -83,7 +83,7 @@ for kid in order:
     if len(nodes) != 1:
         problems.append("nodes-not-exact(%s)" % sorted(nodes))
     if len(results) != 1:
-        problems.append("resutts-not-uniform(%s)" % sorted(results))
+        problems.append("results-not-uniform(%s)" % sorted(results))
     resfin = int(next(iter(results))) if results else None
     for r in gate_rows:
         if r[2][2] != expected_legal[kid]:
@@ -113,7 +113,7 @@ for kid in order:
         if a_rows[0][2][4] == "0":
             # third-escalation record (the 218829/660015/185861 pattern,
             # 2200z ck2 precedent): the third A/B pair at the resolving cap
-            # is legitimely INDET (result=0) with runlimit:cap disclosed
+            # is legitimately INDET (result=0) with runlimit:cap disclosed
             # on both rows; the verdict source is the escalated A30/B30 pair
             # at 30M, which must be pair-identical with result == resfin.
             if "runlimit:cap" not in a_rows[0][2] or "runlimit:cap" not in a_rows[1][2]:
@@ -128,7 +128,7 @@ for kid in order:
                     problems.append("A30B30-not-pair-identical")
                 if esc[0][2][4] != str(resfin):
                     problems.append("A30-result-vs-gate(%s vs %s)" % (esc[0][2][4], resfin))
-          elif a_rows[0][2][4] != str(resfin):
+        elif a_rows[0][2][4] != str(resfin):
             problems.append("third-result-vs-gate(%s vs %s)" % (a_rows[0][2][4], resfin))
     if any(r[2][4] == "1" for r in third_rows) and resfin != 1:
         problems.append("WIN-third-row-on-non-WIN-key")
@@ -145,9 +145,9 @@ for kid in order:
                 len(sp_lines) == 1
                 and sp_lines[0].split()[0] == "STOP_FIRST_WIN"
                 and sp_lines[0].split()[1] == kid
-                )
-        if not ok-sp:
-                problems.append("WIN-without-valid-stop-marker")
+            )
+        if not ok_sp:
+            problems.append("WIN-without-valid-stop-marker")
 
     if problems:
         fails += 1
