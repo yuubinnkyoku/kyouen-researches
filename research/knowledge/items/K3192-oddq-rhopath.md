@@ -24,6 +24,9 @@ relations:
   - type: related
     target: K3179
     note: "UW への証明ルートの残存未証明要素が「単一行チャート rank-1 恒等式（1100z §8-4）」1つに確定した。R(a,P) = χ(−1)(−1)^{m+isB+flip}E[a][sP]v̂_a(ê)u[P]^{ε₂} の rank-1 分解が次の最有望課題"
+  - type: related
+    target: K3193
+    note: "本項目が特定した「唯一の残存未証明要素 = 単一行チャート rank-1 恒等式（§8-4）」の明示的形式が K3193 T3-CF として特定された: R(a,P) = f(a)g(P) は f = χ(κ₁)(−1)^{cls(Y_{σ(2)})+1}、g = γ_q^{ξ(P)}(−1)^P u[P]（435/435、q≤23 computed）。UW ルートの残内容は T3-CF + PAIR-UW の2本に確定"
 artifacts:
   - path: research/experiments/oddq-rhopath-1308z-20261224/notes/notes-1308z-rhopath.md
     role: proof
@@ -92,3 +95,7 @@ K3181 自身の (i)〜(iii) 分解は最初から κ₁ 値公式を含まず正
 チャート rank-1 恒等式（1100z §8-4）: R(a,P) の rank-1 分解
 （R(a,P) = f(a)g(P) 候補の特定、または長方形条件の代数証明）が
 UW に向けた唯一の残存課題であり、高速レーンの最有望ターゲット。
+
+**1500z 追補**: K3193 T3-CF がこの課題に直接回答した
+（f・g の明示的形式、435/435 検証、CPP としての正確な定式化）。
+残るは CPP の証明と PAIR-UW の SIG 場合分け。

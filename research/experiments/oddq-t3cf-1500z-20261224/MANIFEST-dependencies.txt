@@ -1,0 +1,27 @@
+# Dependencies (VENDORED byte-exact from the referenced repo blobs):
+#
+# needed by scripts/verify_t3cf.py (imports):
+#   oddq_norm_model.py, oddq_norm_model_fast.py, oddq_census_q19.py
+#     from research/experiments/oddq-cprime-core-0400z-20261224/scripts/
+#   probe_t3proof.py
+#     from research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/
+#     (vendored there in the 1130z addendum 2; the original 1030z-session
+#     file was never published)
+#
+# verify_t3cf.py's extract() is the 1100z verify_anchor_transfer.py
+# (research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/)
+# extended with per-entry dumps (E, T3, vhat, entry ingredients, row
+# data); the 1100z C1-C8 checks are re-run inside extract().
+#
+# sha256 (as published in the cprime-core / anchor-transfer kit
+# MANIFESTs; the census blob here is the repo blob d66a8145..., which
+# differs from the 1030z-session local transcription 78238984... by
+# two blank lines only, all 51 census rows identical):
+#   oddq_norm_model.py       64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+#   oddq_norm_model_fast.py  e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65
+#   oddq_census_q19.py       d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61
+#   probe_t3proof.py         0e832b95f1a5a8e54a07b8a00b950e766850e0a70508917ff8a4381466b81942
+#
+# The full verifier was re-run with the repo census blob before
+# publication: all C1-C14 checks 0 failures, q = 5..23 (identical to
+# the run with the local transcription).
