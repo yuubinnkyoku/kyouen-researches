@@ -1,0 +1,15 @@
+Vendored dependencies of oddq-halfneg-1605z-20261224 (byte-exact copies,
+sha256 verified against the publishing source kits on main):
+
+anchor_full.py          <- research/experiments/oddq-comp-rank-1550z-20261224/scripts/anchor_full.py
+oddq_norm_model.py     <- research/experiments/oddq-comp-rank-1550z-20261224/scripts/oddq_norm_model.py
+oddq_norm_model_fast.py <- research/experiments/oddq-comp-rank-1550z-20261224/scripts/oddq_norm_model_fast.py
+oddq_census_q19.py      <- research/experiments/oddq-comp-rank-1550z-20261224/scripts/oddq_census_q19.py
+probe_t3proof.py        <- research/experiments/oddq-comp-rank-1550z-20261224/scripts/probe_t3proof.py
+
+The oddq-comp-rank-1550z-20261224 kit in turn vendors from the 1445z
+assembly kit (K3196) and earlier kits; see its MANIFEST-dependencies.txt.
+
+New scripts of this kit: halfneg_light.py, probe_halfneg_scan.py,
+verify_halfneg.py, probe_tcfail.py (no external deps beyond the vendored
+files + the Python standard library).
