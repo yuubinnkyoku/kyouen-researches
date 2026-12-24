@@ -2790,3 +2790,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: triple intersections/ovoid graph, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 63 / 448–450): 40-orbit ovoids は SRG(40,12,2,4) = GQ(3,3) point graph
+
+詳細ログ: `research/log/2026-12-25-ovoid40-srg.md`。
+
+- K3153: 40-orbit 内 intersection=3 adjacency で degree12, λ=2, μ=4,
+  A²=−2A+8I+4J, traces0,480,960, spectrum12¹2²⁴(−4)¹⁵; GQ(3,3) point graph。
+- 新ゲート GQOVSRG40/* 3 → **1001 ゲート / 678 テスト** (0 failed, OK)。
+- 残り: SRG(40,12,2,4) の subconstituents/aut, 11 incidence maps 部分代数,
+  e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

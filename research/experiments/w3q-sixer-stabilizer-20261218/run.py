@@ -10405,6 +10405,33 @@ def gate_ovoid_intersections():
     return {"global_pairs": 19900, "possible_sizes": [0, 1, 2, 3, 4, 6]}
 
 
+def gate_ovoid40_srg():
+    """The 40-orbit GQ(4,2) ovoids form SRG(40,12,2,4) (K3153)."""
+    import json
+    with open(os.path.join(OUT, "ovoid40_srg.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQOVSRG40/40_vertices_intersections_1_3_degree12",
+         all(ch.values()) and d["n"] == 40
+         and d["intersection_sizes_within_orbit"] == [1, 3]
+         and d["degree"] == 12
+         and ch["40_vertices_intersection_sizes_1_3"]
+         and ch["degree_12"],
+         [d["n"], d["intersection_sizes_within_orbit"], d["degree"]])
+    gate("GQOVSRG40/lambda2_mu4_A2_minus2A_plus8I_plus4J",
+         d["lambda"] == [2] and d["mu"] == [4]
+         and ch["lambda_2_mu_4"]
+         and ch["A2_minus2A_plus8I_plus4J"],
+         [d["lambda"], d["mu"]])
+    gate("GQOVSRG40/traces_0_480_960_spectrum_12_2_minus4",
+         d["traces"] == [0, 480, 960]
+         and d["spectrum"] == {"12": 1, "2": 24, "-4": 15}
+         and ch["traces_0_480_960"],
+         [d["traces"], d["spectrum"]])
+    return {"graph": "SRG(40,12,2,4)", "identified": "GQ(3,3) point graph"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11193,6 +11220,7 @@ def main():
     ovoid_stabilizers_out = gate_ovoid_stabilizers()
     ovoid_stabilizer_invariants_out = gate_ovoid_stabilizer_invariants()
     ovoid_intersections_out = gate_ovoid_intersections()
+    ovoid40_srg_out = gate_ovoid40_srg()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11528,6 +11556,7 @@ def main():
         "ovoid_stabilizers": ovoid_stabilizers_out,
         "ovoid_stabilizer_invariants": ovoid_stabilizer_invariants_out,
         "ovoid_intersections": ovoid_intersections_out,
+        "ovoid40_srg": ovoid40_srg_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

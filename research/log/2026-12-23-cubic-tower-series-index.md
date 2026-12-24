@@ -839,3 +839,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQOVINT/*` (3) → **998 ゲート 0 失敗 / 675 テスト OK**。
 詳細ログ `2026-12-25-ovoid-intersections.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 63 / 448–450): 40-orbit ovoids は SRG(40,12,2,4) = GQ(3,3) point graph
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3153](../knowledge/items/K3153-ovoid40-orbit-srg-gq33-point-graph.md) | computation | computed | **40-orbit SRG(40,12,2,4)**: intersection-3 graph; degree12, λ2 μ4, spectrum12¹2²⁴(−4)¹⁵; GQ(3,3) point graph |
+
+新ゲート `GQOVSRG40/*` (3) → **1001 ゲート 0 失敗 / 678 テスト OK**。
+詳細ログ `2026-12-25-ovoid40-srg.md`。

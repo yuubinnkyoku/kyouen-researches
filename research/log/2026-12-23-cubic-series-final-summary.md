@@ -865,3 +865,13 @@ trace モーメントの文献照合、twist/H¹。
   160-orbit same {0×21,1×81,3×30,4×27}, other {0×10,2×27,6×3};
   global 0:3280,1:7020,2:4320,3:2640,4:2160,6:480。
 - 検証: **998 ゲート 0 失敗 / 675 テスト OK**; K3152 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 63 / 丸 448–450): 40-orbit ovoids は SRG(40,12,2,4) = GQ(3,3) point graph
+
+詳細: `research/log/2026-12-25-ovoid40-srg.md`。
+
+- K3153: 40-orbit 内 intersection=3 adjacency で degree12, λ=2, μ=4,
+  A²=−2A+8I+4J, traces0,480,960, spectrum12¹2²⁴(−4)¹⁵。
+- 検証: **1001 ゲート 0 失敗 / 678 テスト OK**; K3153 validation エラー 0。

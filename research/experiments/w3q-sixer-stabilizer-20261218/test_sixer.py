@@ -7440,6 +7440,33 @@ class OvoidIntersectionTests(unittest.TestCase):
                           "4": 2160, "6": 480})
 
 
+class Ovoid40SRGTests(unittest.TestCase):
+    """40-orbit GQ(4,2) ovoids form SRG(40,12,2,4) (K3153)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "ovoid40_srg.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_parameters(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["n"], 40)
+        self.assertEqual(d["degree"], 12)
+        self.assertEqual(d["lambda"], [2])
+        self.assertEqual(d["mu"], [4])
+
+    def test_relation_traces(self):
+        d = self.d
+        self.assertTrue(d["checks"]["A2_minus2A_plus8I_plus4J"])
+        self.assertEqual(d["traces"], [0, 480, 960])
+
+    def test_spectrum(self):
+        self.assertEqual(self.d["spectrum"],
+                         {"12": 1, "2": 24, "-4": 15})
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")
