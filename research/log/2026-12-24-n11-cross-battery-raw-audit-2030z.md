@@ -74,3 +74,19 @@
   one byte, retry with content+\n before declaring unverified.
 - 9498 battery remains in progress by the 2025z session (36/62 done at
   audit time); later keys are not covered here.
+
+## Addendum-2 (2030z, 2026-12-24 ~21:25Z)
+
+- New done keys published since the 21:05Z addendum were audited:
+  9498 ck24 (283617, 264457) + ck25 (239555, 324031), 7626 ck29
+  (274599). 5/5 PASS, 0 FAIL: all LOSS(2) @15M, gate pp1-pp4
+  node-exact with pinned flags, third A/B pair-identical clean,
+  legal count and key_lo/hi consistent across gate/third/legal/slice,
+  slice KEY_DONE == done marker, all values match the publishing
+  commit messages (274599 third ttOverwrites=4622927).
+- Cumulative audit: 285 done keys across 8 kits, 0 FAIL.
+  (274934 remains the single INDET-at-30M.)
+- Tooling note: raw.githubusercontent.com rate-limited the 25-call
+  parallel fetch (15/25 notice pages); sequential retry recovered
+  every file byte-exact against the fresh listing's git blob sha1.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

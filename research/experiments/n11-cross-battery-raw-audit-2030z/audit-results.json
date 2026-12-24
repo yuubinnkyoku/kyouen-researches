@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 280,
-  "resolvedLoss2": 279,
+  "doneKeysAudited": 285,
+  "resolvedLoss2": 284,
   "indetAt30M": 1,
   "fail": 0,
   "k18calKitsPass": 8,
@@ -20,7 +20,8 @@
   "legal-*.txt 7th field is the legal-probe status (constant 2), not the search verdict; audit invariant corrected accordingly.",
   "Slice logs absent at audit time: 6126: 185847, 218829; 9496: 199231; 12255: 168564, 343776.",
   "Addendum (21:05Z): 9498 ck22+ck23 keys 316446/87514/307069/296838 audited 4/4 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, slice KEY_DONE==done marker, values match the ck22/ck23 commit messages). 9498 cumulative audited: 36/36.",
-  "Tooling: open_url can strip a single trailing newline from fetched raw content (observed on legal-296838.txt, 108 bytes on main vs 107 fetched); when blob sha mismatches by exactly 1 byte, retry verification with content+\\n before treating the file as unverifiable."
+  "Tooling: open_url can strip a single trailing newline from fetched raw content (observed on legal-296838.txt, 108 bytes on main vs 107 fetched); when blob sha mismatches by exactly 1 byte, retry verification with content+\\n before treating the file as unverifiable.",
+  "Addendum-2 (21:2xZ): 9498 ck24/ck25 keys (283617/264457/239555/324031) and 7626 ck29 key (274599) audited 5/5 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, legal/slice consistent, values match the ck24/ck25/ck29 commit messages; 274599 third ttOverwrites=4622927 matches ck29). Cumulative: 285 done keys, 0 FAIL. Raw fetch note: raw.githubusercontent.com rate-limits 25 parallel open_url calls (15/25 returned a notice page); sequential retry with per-call spacing recovered all files byte-exact."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
@@ -689,9 +690,9 @@
    ]
   },
   "n11-9498-battery-1400z-20261223": {
-   "done": 36,
-   "pass": 36,
-   "note": "32 keys audited in the initial 2030z pass; 4 ck22/ck23 keys (316446/87514/307069/296838) audited in the 21:05Z addendum, all PASS",
+   "done": 40,
+   "pass": 40,
+   "note": "32 keys audited in the initial 2030z pass; 4 ck22/ck23 keys (316446/87514/307069/296838) audited in the 21:05Z addendum; 4 ck24/ck25 keys (283617/264457/239555/324031) audited in the 21:2xZ addendum-2, all PASS",
    "keys": [
     {
      "k": "137762",
@@ -1052,6 +1053,46 @@
      "ta": 15000000,
      "l": 110,
      "f": "ck23-addendum"
+    },
+    {
+     "k": "283617",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4158062,
+     "tn": 4837893,
+     "ta": 15000000,
+     "l": 103,
+     "f": "ck24-addendum-2"
+    },
+    {
+     "k": "264457",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10533801,
+     "tn": 12652772,
+     "ta": 15000000,
+     "l": 114,
+     "f": "ck24-addendum-2"
+    },
+    {
+     "k": "239555",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 11085046,
+     "tn": 13077446,
+     "ta": 15000000,
+     "l": 112,
+     "f": "ck25-addendum-2"
+    },
+    {
+     "k": "324031",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2958495,
+     "tn": 3378306,
+     "ta": 15000000,
+     "l": 104,
+     "f": "ck25-addendum-2"
     }
    ]
   },
@@ -2438,9 +2479,9 @@
    ]
   },
   "n11-7626-battery-0510z-20261223": {
-   "done": 44,
-   "pass": 44,
-   "note": "snapshot at 44/62 done; battery still progressing (1940z session)",
+   "done": 45,
+   "pass": 45,
+   "note": "snapshot at 45/62 done (ck29); battery still progressing (1940z session); 274599 audited in the 21:2xZ addendum-2",
    "keys": [
     {
      "k": "112704",
@@ -2881,6 +2922,16 @@
      "ta": 15000000,
      "l": 105,
      "f": ""
+    },
+    {
+     "k": "274599",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7416105,
+     "tn": 8817206,
+     "ta": 15000000,
+     "l": 97,
+     "f": "ck29-addendum-2"
     }
    ]
   }

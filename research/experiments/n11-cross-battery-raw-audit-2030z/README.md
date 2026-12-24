@@ -41,3 +41,10 @@ run by the 2030z long-lane session. No new measurements; audit only.
   (all LOSS(2) @15M). Cumulative: 280 done keys, 0 FAIL.
 - audit-results.json updated: 9498 kit now carries 36 audited keys with
   per-key addendum flags.
+
+## Addendum-2 (21:2xZ)
+
+- 9498 ck24/ck25 keys (283617, 264457, 239555, 324031) and 7626 ck29
+  key (274599) audited 5/5 PASS (all LOSS(2) @15M). Cumulative:
+  285 done keys, 0 FAIL.
+- audit-results.json updated: 9498 kit 40 audited keys, 7626 kit 45.
