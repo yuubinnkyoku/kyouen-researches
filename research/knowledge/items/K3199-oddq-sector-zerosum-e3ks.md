@@ -1,6 +1,6 @@
 ---
 id: K3199
-title: "SECTOR-ZEROSUM 定理 (proved、q ≡ 5 mod 6 全称): 類円 Z_{q+1} の mod-3 セクター分解はペア対合 c ↦ d−c と内在的に整合し、保存ペア集合 S_r (|S_r| = h/3) と混合ペア集合 M (|M| = 2h/3) の各々で tP の総和が ≡ 0 (mod q)。証明 = K3099 Lemma MU (トレース写像のファイバー = 類ペア) + 等比級数 (ζ³ ≠ 1)。さらに E3K-S: (3) s 型保存は K3177 NEG-pair (s(pair(c)) = pair(c+h)) + 3|h の系として proved (SZ6・全 7 保存素数で数値確認)、(1) セクター純度・(2) トリプル 1S+2M は conjectured (4/4 検証)"
+title: "SECTOR-ZEROSUM 定理 (proved、q ≡ 5 mod 6 全称): 類円 Z_{q+1} の mod-3 セクター分解はペア対合 c ↦ d−c と内在的に整合し、保存ペア集合 S_r (|S_r| = h/3) と混合ペア集合 M (|M| = 2h/3) の各々で tP の総和が ≡ 0 (mod q)。証明 = K3099 Lemma MU (トレース写像のファイバー = 類ペア) + 等比級数 (ζ³ ≠ 1)。さらに E3K-S: (3) s 型保存は K3177 NEG-pair (s(pair(c)) = pair(c+h)) + 3|h の系として proved (SZ6・全 7 保存素数で数値確認)、(1) セクター純度・(2) トリプル 1S+2M は conjectured (5/5 検証・q=83 は [M,S,M])"
 kind: proposition
 status: proved (SECTOR-ZEROSUM + E3K-S (3)) + conjectured (E3K-S (1)(2))
 topics: oddq, cprime, shadow, kernel, zero-sum, class-circle, trace-map
@@ -14,7 +14,13 @@ relations:
     note: "NEG-pair の明示形 s(pair(c)) = pair(c+h) (well-defined 対合・tP(s(P)) = −tP(P)・proved 全奇素数 q) が E3K-S (3) の証明そのもの: 3|h により類残差 (c mod 3, d−c mod 3) は s 不変でセクター型が保存される (系・SZ6 で全 7 保存素数 q=5..59 を数値確認)"
   - type: related
     target: K3163
-    note: "E3K の正準原子分割 (3k 原子・k トリプル) にセクター構造の制約を与える細化が E3K-S。q=11,17,41,59 で 4/4 検証。サイズ強制: |S_r| = h/3 = k 原子分・|M| = 2h/3 = 2k 原子分なので、セクター純度は全原子の (k, 2k) 分割を強制する"
+    note: "E3K の正準原子分割 (3k 原子・k トリプル) にセクター構造の制約を与える細化が E3K-S。q=11,17,41,59,83 で 5/5 検証。サイズ強制: |S_r| = h/3 = k 原子分・|M| = 2h/3 = 2k 原子分なので、セクター純度は全原子の (k, 2k) 分割を強制する"
+  - type: related
+    target: K3203
+    note: "q=83 (h=42, 3|h) の抽出 (1730z・stack4 最小構成): SZ4 相当の q=83 拡大 (r=1・|S_r| = 14・|M| = 28・両ブロック tP 零和) と E3K-S (1)(2) の 5 例目 (原子セクター型 [M,S,M]・トリプル 1S+2M) を確定"
+  - type: related
+    target: K3204
+    note: "SECTOR-ZEROSUM は DIVISOR-ORBIT-ZEROSUM 定理 (1630z・proved) の M=3 特殊化に相当 (mod-3 セクター = M=3 の ι 軌道ブロック)。K3204 は 3|h を仮定せず全真因数 M に一般化"
   - type: related
     target: K3201
     note: "SECTOR-IND 予想 (1550z・conjectured 8/8): 1_M ∈ ker2 B ⟺ 影例外。E3K を仮定すると 1_M ∈ ker2 B ⟺ E3K-S (1)(2) が proved (含意) なので、E3K-S の残る本体は単一ベクトルの kernel 所属検定に還元される"
@@ -43,6 +49,12 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/notes/notes-1550z.md
     role: log
     note: "SECTOR-ZEROSUM の証明 (§3)・E3K-S の詳細 (§4)・(3) 昇格の追記 (§4)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/q83_post.json
+    role: data
+    note: "q=83 の SZ4 相当データ (1730z・r=1・|S_r| = 14・|M| = 28・両ブロック tP 零和)・原子セクター型 [M,S,M]・s 恒等 [0,1,2]"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/atoms_q83.json
+    role: data
+    note: "q=83 の原子リスト・s 作用 (1550z atoms_all 形式・atoms_all.json は \"83\" エントリ拡張版として同梱)"
 date: 2026-12-24
 ---
 
@@ -90,6 +102,8 @@ SZ1 (tP 規約、q=11,17,19)・SZ2 (T ファイバー = 類ペア、全類、
 q=11,17,19)・SZ3 (セクター類和、q=11,17) は証明の各ステップの
 数値確認。**SZ4 は独立検証: 全 7 保存素数 q = 5, 11, 17, 23, 29,
 41, 59 で S_r・M の tP 零和が成立** (dim ker B と無関係)。
+**q=83 (1730z・K3203) でも SZ4 相当を確認: r=1・|S_r| = 14・
+|M| = 28・両ブロック tP 零和** (抽出データ経由・8 保存素数目)。
 
 ## E3K-S: (1)(2) 予想 (conjectured、4/4) と (3) 定理 (proved)
 
@@ -137,6 +151,7 @@ s 対合性・NEG-pair tP(s(P)) = −tP(P)・ラベル集合閉性・
 - q = 17 (k=1): [M, S, M]
 - q = 41 (k=1): [M, S, M]
 - q = 59 (k=2): [S, M, M, M, M, S] (両トリプル 1S+2M)
+- **q = 83 (k=1・1730z・K3203): [M, S, M]** (5 例目)
 
 q = 71 は dim ker B = 0 (K3198) で原子構造なし (自明に無矛盾)。
 
@@ -157,9 +172,11 @@ q = 71 は dim ker B = 0 (K3198) で原子構造なし (自明に無矛盾)。
 
 ## 限界
 
-- E3K-S (1)(2) は 4 例の有限検証 (conjectured)。全称主張しない。
+- E3K-S (1)(2) は 5 例の有限検証 (conjectured)。全称主張しない。
   (3) は proved (K3177 NEG-pair + 3|h の系)。
 - SZ1–SZ3 の数値確認は q ≤ 19 (T(c) の直接計算は模型構築が
-  q ≤ 19 向け)。SZ4・SZ6 は抽出データベースで q ≤ 59。
-- q=83 以降の保存素数での追加検証は今後の抽出に依存
-  (K3198 の lite3/fast3 スタックで q=83 はメモリ上限付近)。
+  q ≤ 19 向け)。SZ4・SZ6 は抽出データベースで q ≤ 59・
+  SZ4 相当は q=83 まで (1730z)。
+- q=89 以降の保存素数での追加検証は今後の抽出に依存
+  (q=89 は stack4 最小構成でも見積もり peak ~1.0-1.1GB で
+  memcg 1040MB に対し危険域・フル stack4 が必要になる見込み)。

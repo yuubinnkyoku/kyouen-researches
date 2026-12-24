@@ -1,8 +1,8 @@
 ---
 id: K3202
-title: "TAU-SPLIT 予想 (conjectured、8/8): M 制限行和 A_j := Σ_{P∈M} E[j][P] (mod 4) は行の接線ペア tau_j のセクター型のみで決まる — (i) S-tau 行 (tau_j ∈ S_r) は q ≥ 11 で無条件に ≡ 2 (dim と無関係)、(ii) Δ := g(S) − g(M) ≡ 2 (mod 4) ⟺ dim ker B = 0 (q=5 込み保存素数 8/8)・Δ ≡ 0 ⟺ 影例外。SECTOR-IND (K3201) の「全行 ≡ 2」検定が単一 M-tau 行検定に縮小される"
+title: "TAU-SPLIT 予想 (conjectured、9/9): M 制限行和 A_j := Σ_{P∈M} E[j][P] (mod 4) は行の接線ペア tau_j のセクター型のみで決まる — (i) S-tau 行 (tau_j ∈ S_r) は q ≥ 11 で無条件に ≡ 2 (dim と無関係)、(ii) Δ := g(S) − g(M) ≡ 2 (mod 4) ⟺ dim ker B = 0 (q=5 込み保存素数 9/9)・Δ ≡ 0 ⟺ 影例外。q=83 (1730z・K3203) で g(S)=g(M)=2・Δ=0・GF(2) P2/P3 予測 (f(S)=f(M)=1) が的中。SECTOR-IND (K3201) の「全行 ≡ 2」検定が単一 M-tau 行検定に縮小される"
 kind: proposition
-status: conjectured (TAU-SPLIT 8/8・TS0 分解/TS1 無条件 S 値/TS2 Δ 二分法/TS3 単一行検定が check_tau_split.py で全 PASS。全称主張しない)
+status: conjectured (TAU-SPLIT 9/9・TS0 分解/TS1 無条件 S 値/TS2 Δ 二分法/TS3 単一行検定が check_tau_split.py + check_tau_split_q83.py で全 PASS。全称主張しない)
 topics: oddq, cprime, shadow, kernel, sector, tangent-pair, row-sum, class-circle
 aliases: [TAU-SPLIT, tau-factorization, SECTOR-IND refinement, single-row dim test, GF(2) parity reformulation]
 relations:
@@ -23,7 +23,10 @@ relations:
     note: "証明ルート: COMP-RANK (proved) の行因子 (−1)^{[crossed_a]}・対因子 X(P)。crossed_a と typ(tau_a) の相関がもう一つの候補。q=5 は d = ncls−1 (ξ=1 集合空) という特異ケースで、TAU-SPLIT の q=5 異常との関連が疑われる"
   - type: related
     target: K3162
-    note: "dim ker B の全データ (q ≤ 71 で例外 {11,17,41,59}・他 0)。TS2 の Δ 二分法の突合せ対象"
+    note: "dim ker B の全データ (q ≤ 83 で例外 {11,17,41,59,83}・他 0)。TS2 の Δ 二分法の突合せ対象"
+  - type: related
+    target: K3203
+    note: "q=83 の抽出 (1730z・stack4 最小構成): TAU-SPLIT・GF(2) P2/P3 の q=83 予測が的中 (g(S)=g(M)=2・Δ=0・f(S)=f(M)=1・dim 2)。9 素数目のデータ点"
 artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/check_tau_split.py
     role: verifier
@@ -37,12 +40,24 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/gf2_functionals.json
     role: data
     note: "素数ごとの f(S)・f(M)・G0-G5・セクター汎関数別の分解判定。q=83 予測: |S_r|=14 → f(S)=1・E3K dim∈{2,4} 予測なら f(M)=1 → 全行 A_j ≡ 2 (mod 4)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/check_tau_split_q83.py
+    role: verifier
+    note: "1550z check_tau_split.py の q=83 拡張 (load_q・QS・例外リストのみの差分)。TS0-TS4・接線相関を 9 素数で実施 (1730z・K3203)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/tau_split_check.json
+    role: data
+    note: "q=83 追加後の TS 検定結果 (9/9・q=83 は g(S)=g(M)=2・Δ=0・dim 2 で例外側)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/probe_gf2_functionals_q83.py
+    role: verifier
+    note: "1550z probe_gf2_functionals.py の q=83 拡張 (load_q・QS のみの差分)。G0-G5 + q=83 予測判定 (1730z・K3203)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/gf2_functionals.json
+    role: data
+    note: "q=83 追加後の GF(2) 検定結果 (f(S)=f(M)=1・P2 pinned 予測 |S_r|=14 → 1 的中・P3 dim>0 → f(M)=f(S) 的中)"
 date: 2026-12-24
 ---
 
 # TAU-SPLIT: M 制限行和の接線ペアセクター型分解
 
-## 主張 (conjectured、8/8 検証)
+## 主張 (conjectured、9/9 検証)
 
 q ≡ 5 mod 6 (保存素数・3|h) とし、A_j := Σ_{P∈M} E[j][P]
 (混合セクター M への行 j の制限和・K3201 SECTOR-IND の行和)、
@@ -57,7 +72,7 @@ tau_j := 行 j の接線ペア、typ ∈ {S_r, M} は K3199 のセクター型�
    q = 5 は唯一の逸脱 (g(S) = 0)。
 3. **(Δ 二分法)** Δ := g(S) − g(M) (mod 4) について
    **Δ ≡ 2 ⟺ dim ker B = 0**・**Δ ≡ 0 ⟺ 影例外**。
-   q = 5 を含む全 8 保存素数で完全分離。
+   q = 5 を含む全 9 保存素数で完全分離。
 4. **(単一行検定)** q ≥ 11 では
    **dim ker B > 0 ⟺ 任意の単一 M-tau 行 j で A_j ≡ 2 (mod 4)**。
    S-tau 行は常に 2 なので、K3201 の「全行 ≡ 2」検定は
@@ -73,7 +88,7 @@ TAU-SPLIT が証明されれば SECTOR-IND (の行和版) は従属し、
 dim 検定のコストは抽出データから h 個の行和を計算する
 処理から単一行のそれに落ちる。
 
-## 数値検証 (check_tau_split.py → tau_split_check.json・8/8)
+## 数値検証 (check_tau_split.py + check_tau_split_q83.py → tau_split_check.json・9/9)
 
 | q | dim | g(S) | g(M) | Δ | 備考 |
 |---|-----|------|------|---|------|
@@ -85,21 +100,22 @@ dim 検定のコストは抽出データから h 個の行和を計算する
 | 41 | 2 | 2 | 2 | 0 | 例外 |
 | 59 | 4 | 2 | 2 | 0 | 例外 |
 | 71 | 0 | 2 | 0 | 2 | |
+| **83** | **2** | **2** | **2** | **0** | **例外 (1730z・K3203・予測的中)** |
 
-- TS0 (分解): 8/8。クラス内の整数値は複数あるが mod 4 で一意
+- TS0 (分解): 9/9。クラス内の整数値は複数あるが mod 4 で一意
   (例: q=59 S-tau 行の整数値 {−10,−2,2,6} はすべて ≡ 2)。
-- TS1: q ≥ 11 の 7 素数すべてで g(S) = 2。
+- TS1: q ≥ 11 の 8 素数すべてで g(S) = 2。
 - TS2: Δ ≡ 2 は dim 0 の 4 素数 (5,23,29,71) ちょうど、
-  Δ ≡ 0 は例外 4 素数 (11,17,41,59) ちょうど。
-- TS3: 単一 M-tau 行検定が 7/7 (q≥11) で dim と一致。
+  Δ ≡ 0 は例外 5 素数 (11,17,41,59,**83**) ちょうど。
+- TS3: 単一 M-tau 行検定が 8/8 (q≥11) で dim と一致。
 - **TS4 (負の検査)**: M をパートナーセクターで M1/M2 に割った
-  部分和は typ(tau_j) で分解しない (8/8 で非定数)。
+  部分和は typ(tau_j) で分解しない (9/9 で非定数)。
   分解はフル M でのみ成立し、M1-M2 キャンセルが必要。
 - **接線相関**: M-tau 行では A_j = bulk_j + tang_j
   (bulk_j := Σ_{P∈M∖{tau_j}} E[j][P] は奇 (自明: |M|−1 個の ±1 和)・
   tang_j = ±1) で、クラス定値性は
   **tang_j ≡ g(M) − bulk_j (mod 4)** という非自明な mod-4 相関を
-  強制する (8/8 で成立)。S-tau 行の bulk は偶 (自明) かつ ≡ 2
+  強制する (9/9 で成立)。S-tau 行の bulk は偶 (自明) かつ ≡ 2
   (非自明)。
 
 ## q=5 異常についての作業仮説 (未解決・記録)
@@ -109,7 +125,7 @@ q=5 は (i) |S_r| = 1 を持つ唯一の保存素数 (|S_r| = h/3 で
 (K3197 の ξ=1 集合が空という特異ケースと同源)。どちらが
 g(S)=0・g(M)=2 の逆転を説明するか (あるいは両方か) は未決。
 Δ ≡ 2 (dim 0 側) は q=5 でも保たれているため、TS2 の Δ 二分法
-は q=5 を含めて 8/8 で例外なし。
+は q=5 を含めて 9/9 で例外なし。
 
 ## 証明ルートのメモ (未解決)
 
@@ -143,12 +159,12 @@ M 列上の −1 個数の偶奇で、A_j = |M| − 2 f_M(j) (整数式) によ�
 
 したがって TAU-SPLIT は次の GF(2) 主張と同値:
 
-- **P1 (分解)**: f_m(j) は各 tau クラス上で定数。[8/8]
+- **P1 (分解)**: f_m(j) は各 tau クラス上で定数。[9/9]
 - **P2 (ピン止め S 値)**: q ≥ 11 で **f_m(S クラス) = |S_r| − 1
-  (mod 2)**。[7/7・q=5 は actual 1 vs pinned 0 で違反]
+  (mod 2)**。[8/8・q=5 は actual 1 vs pinned 0 で違反]
   (P2 ⟺ TS1: |M| = 2|S_r| により g(S) = |M| − 2f(S) ≡ 2 (mod 4)。)
 - **P3 (dim 反転)**: **f_m(M クラス) − f_m(S クラス) =
-  [dim ker B = 0] (mod 2)**。[8/8]
+  [dim ker B = 0] (mod 2)**。[9/9]
   (P3 ⟺ TS2: Δ = 2(f(M) − f(S)) mod 4。)
 
 **P2 + P3 は最安の dim 証明書を与える**: f(S) は |S_r| から
@@ -156,24 +172,27 @@ M 列上の −1 個数の偶奇で、A_j = |M| − 2 f_M(j) (整数式) によ�
 決まる (f(M) = f(S) ⟺ dim > 0・f(M) ≠ f(S) ⟺ dim 0)。
 mod 4 計算すら不要の純 GF(2) 検定。
 
-**一意性 (G4・q ≥ 11 で 7/7)**: セクター汎関数 X ∈
+**一意性 (G4・q ≥ 11 で 8/8)**: セクター汎関数 X ∈
 {1_M, 1_Sr, 1_T, 1_M1, 1_M2} のうち **1_M のみが typ(tau_j)
 で分解する** (dim 0 素数 23, 29, 71 で有意・例外では f_m が
 定数 = SECTOR-IND そのもの)。f_Sr は 7 種の行不変量
 (typ(tau)・tau%3・j%3・j%2・tang・u[tau]・typ+tang) のどれでも
-分解しない (G5・7/7) — M 特異性は頑健。
+分解しない (G5・8/8) — M 特異性は頑健。
 
-**q=83 予測 (P2/P3 経由)**: h = 42・|S_r| = 14 → f(S) = 1。
-E3K が予測する dim ∈ {2, 4} なら P3 は f(M) = f(S) = 1 を予測
-→ 全行 A_j ≡ 2 (mod 4) (SECTOR-IND 陽性テストと一致)。
-逆に f(M) = 0 なら dim 0 (E3K/mod-24 予測の反例)。
+**q=83 的中 (P2/P3 経由・1730z・K3203)**: h = 42・|S_r| = 14 →
+f(S) = 1 (P2 ピン止めどおり)。実測 f(M) = 1・dim ker B = 2 で
+P3 の f(M) = f(S) ⟺ dim > 0 もどおり的中。E3K が予測した
+dim ∈ {2, 4} の下側 (dim 2) が確定し、全行 A_j ≡ 2 (mod 4)
+(SECTOR-IND 陽性テストと一致)。mod-24 最初の陽性前向き予測
+(83 ≡ 11 mod 24) も的中。
 q=5 の G4/G5 退化: |S_r| = 1 で 1_Sr が単列になり接線エントリ
 構造から自明に分解するため、一意性は q ≥ 11 で有意。
 
 ## 限界
 
-- TAU-SPLIT は conjectured (8/8・保存素数 q ≤ 71)。全称主張しない。
-  q = 83, 89, 101, ... での追試は stack4 抽出 (K3198 §5) と
+- TAU-SPLIT は conjectured (9/9・保存素数 q ≤ 83)。全称主張しない。
+  q=83 は stack4 最小抽出 (K3203) で実施済み。
+  q = 89, 101, ... での追試は stack4 抽出 (K3198 §5) と
   同時に実行可能 (単一行検定なので抽出後の検定コストは軽い)。
 - TS3 の単一行検定は TAU-SPLIT (1)(2) を仮定しての帰結。
   単一行だけで dim を主張する場合はこの依存を明示すること。

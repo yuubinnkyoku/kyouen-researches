@@ -18,6 +18,9 @@ relations:
   - type: related
     target: K3175
     note: "q=47/53 抽出 (0630z・GF4Lite) から続く低メモリ抽出スタック系譜の第 4 世代 (GF4Lite → GF4Lite2 3-fix → lite3/fast3)"
+  - type: related
+    target: K3203
+    note: "q=83 抽出 (1730z・stack4 最小構成 = lite3/fast3 の上に GF4 シングルトン + log/alog 26-bit pack を載せた第 5 世代・fast3 幾何は変更なし)。q=83 は lite3/fast3 では OOM だった残課題を解消 (510s・peak 818MB・memcg 1040MB 内)。全数値は reset で喪失した 1630z 元抽出の Knowledge 記録と完全一致"
 artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/gf4_lite3.py
     role: verifier
@@ -43,6 +46,15 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/snf_Mp_q71.json
     role: data
     note: "SNF(M'_71) = [1^31, 95, 95, 6935, 6935] (2 実装一致・det M' = −658825²)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/gf4_lite4.py
+    role: verifier
+    note: "stack4 最小構成の場レイヤー (1730z): GF4Singleton (per-q キャッシュで 0400z パイプラインの GF4(q) 2 回構築を 1 化・−380MB/−165s) + Packed26 (log/alog を 26-bit pack・4 エントリ = 13 byte・q ≤ 97 で有効・−71MB)。ウォークは lite3 と同一の array('i') in-place・パックは後置の 2 パス構築"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/extract_q83.py
+    role: verifier
+    note: "q=83 抽出ドライバ (lite4 + fast3 変更なし + lowmem・510s・peak 818MB)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/verify_stack4.py
+    role: verifier
+    note: "stack4 等価検証: V0 Packed26 単体・V1 場テーブル全要素一致 (GF4Lite2 実 frob テーブルと・q=7,11,13,19)・V1s シングルトン同一性・V3 フルパイプライン抽出 JSON 深一致 (出版済み lite3/fast3 スタックと q=11,13,19) ALL PASS"
 date: 2026-12-24
 ---
 
@@ -81,6 +93,7 @@ date: 2026-12-24
 | 0630z | GF4Lite | q=47/53 |
 | 0830z | GF4Lite2 3-fix | q=59 (919MB), q=61 (2120s・919MB) |
 | 1550z | lite3/fast3 | **q=71 (310s・698MB)** |
+| 1730z | stack4 最小 (lite4) | **q=83 (510s・818MB)** |
 
 変更点: (1) frob1/frob2 テーブル廃止 (LazyFrob・−203MB)、
 (2) 線 dedup を GF(q)-RREF に変更 (線 = 2 次元部分空間の射影化、
@@ -92,16 +105,29 @@ RREF は一意なので正しいキー、挿入順は fast2 と同一)、
 等価性は V1 (場テーブル全要素一致)・V2 (幾何深比較)・
 V3 (フルパイプライン抽出 JSON 深一致) で検証済み。
 
-## q=83 の見通し (記録)
+## q=83 の見通し (解消済み・K3203)
 
 q=83 (mod-24 最初の陽性予測・E3K は k ∈ {1,2} を許容) は
-配列 380MB + 幾何 ~550MB + sec transients で memcg 1040MB を
-超える見込み (q=71 の内訳 203+345+150MB からのスケール)。
-試行結果はキット outputs/extract_q83.log 参照。
+lite3/fast3 では配列 380MB + 幾何 ~550MB + sec transients で
+memcg 1040MB を超える見込みだった (上記のとおり OOM)。
+**stack4 最小構成** (GF4 シングルトン −380MB/−165s +
+log/alog 26-bit pack −71MB・fast3 幾何は変更なし) で
+**510s・peak 818MB で抽出に成功** (1730z・K3203)。
+dim ker B = 2 (k=1 的中)・det C = 2150066²・全数値は reset で
+喪失した 1630z 元抽出の Knowledge 記録と完全一致
+(決定論的パイプラインの cross-reset 再現)。
+並走する 1630z 継続セッションが同レシピの独立実装
+(oddq-q83-stack4-1630z-20261224) で抽出を実施中。
+次の q=89 は stack4 最小構成でも見積もり peak ~1.0-1.1GB で
+危険域 (point_lines 遅延化 = フル stack4 が必要になる見込み)。
 
 ## 限界
 
 - q=71 は単一抽出 (決定論的パイプライン・V3 で旧スタックと
   深一致検証済みとはいえ、独立実装による再抽出は未実施)。
+  q=83 は 1630z 元抽出 (アーティファクト喪失・Knowledge 記録)
+  と 1730z 再抽出の完全一致に加え、並走セッションの
+  独立実装による抽出が進行中で多重に覆われている。
 - dim ker B = 0 の一般則は未解決 (E3K・mod-24 は予想のまま)。
-- det C_q の一般公式は未確定 (71 では 73 = q+2 と 19 が新規出現)。
+- det C_q の一般公式は未確定 (71 では 73 = q+2 と 19 が新規出現・
+  83 では 251 と 4283 が新規出現)。

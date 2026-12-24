@@ -1,6 +1,6 @@
 ---
 id: K3178
-title: "SNF(M'_q) 完全表と CR3-K 予想 (奇数 q ノルム模型・q=3..71 で計算、SNF 理論枠組みは全称 proved): M'_q = [E[0]; (E[i]−E[0])/2] (h×h 整数行列、det M' = ±det C・Lemma CR) の Smith 標準形を全 19 奇素数 q=3..71 で完全計算。q=59 は SNF = [1^26, 2, 2, 17900, 17900] (17900 = 2²·5²·179 = 4·4475、E_q 族で初の 4 整除不変因子) で、CR3 ギャップの正体は 2 進指数の多重集合 e2 = [1,1,2,2]。枠組み (proved・初等): M' mod 2 の corank = 偶数不変因子の個数、ゆえ dim ker B = #{even d_i}、gap = v2(det C) − dim ker B = Σ(e_i−1)。新予想 CR3-K: dim ker2 B = 2k のとき e2 = [1,1,2,2,...,k,k]、すなわち v2(det C) = k(k+1)・gap = k(k−1) (k=0,1,2 の全データに適合。旧「gap∈{0,2}」予想は k≥3 で破綻するため置き換え)"
+title: "SNF(M'_q) 完全表と CR3-K 予想 (奇数 q ノルム模型・q=3..83 で計算、SNF 理論枠組みは全称 proved): M'_q = [E[0]; (E[i]−E[0])/2] (h×h 整数行列、det M' = ±det C・Lemma CR) の Smith 標準形を全 20 奇素数 q=3..83 で完全計算。q=59 は SNF = [1^26, 2, 2, 17900, 17900] (17900 = 2²·5²·179 = 4·4475、E_q 族で初の 4 整除不変因子) で、CR3 ギャップの正体は 2 進指数の多重集合 e2 = [1,1,2,2]。q=83 (1730z・K3203) は SNF(M'_83) = [1^40, 2150066, 2150066]・e2 = [1,1] で CR3-K の k=1 予測 (v2(det C)=2・gap=0) 的中 (4 番目の k=1 点)。枠組み (proved・初等): M' mod 2 の corank = 偶数不変因子の個数、ゆえ dim ker B = #{even d_i}、gap = v2(det C) − dim ker B = Σ(e_i−1)。新予想 CR3-K: dim ker2 B = 2k のとき e2 = [1,1,2,2,...,k,k]、すなわち v2(det C) = k(k+1)・gap = k(k−1) (k=0,1,2 の全データに適合。旧「gap∈{0,2}」予想は k≥3 で破綻するため置き換え)"
 kind: proposition
 status: computed (表) + proved (SNF 理論枠組み) + conjectured (CR3-K)
 topics: oddq, cprime, z-kill, linear-algebra, determinant, smith-normal-form
@@ -21,6 +21,9 @@ relations:
   - type: related
     target: K3198
     note: "q=71 行を追加 (dim ker B=0・全不変因子が奇数で e2=[]・gap=0)。SNF(M'_71) = [1^31,95,95,6935,6935] は 2 実装一致・(a,a,ab,ab) 型
+  - type: related
+    target: K3203
+    note: "q=83 行を追加 (1730z・stack4 最小構成抽出)。SNF(M'_83) = [1^40, 2150066, 2150066] (corank-profile 法・corank mod 2/251/4283 = 2/2/2)・SNF(C_83) = [1^39, 2150066, 2150066]・e2 = [1,1]・gap = 0 で CR3-K の k=1 予測的中 (4 番目の k=1 点 q=11,17,41,83)。det C_83 = 2150066² は偶数なので 2150066 = 2·251·4283 は偶数不変因子・奇数部 1075033 = 251·4283"
 artifacts:
   - path: research/experiments/oddq-snf-wlaw-0930z-20261224/scripts/snf_table.py
     role: verifier
@@ -37,6 +40,12 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/analyze_q67_post.py
     role: verifier
     note: "corank-profile SNF 決定法の実装 (det 素因数指数 ≤2 のとき整除鎖で候補を列挙し corank で一意決定・snf_int 不要の厳密証明)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/q83_post.json
+    role: data
+    note: "q=83 (1730z): SNF(C_83) = [1^39, 2150066, 2150066]・SNF(M'_83) = [1^40, 2150066, 2150066] (corank-profile 法・corank mod 2/251/4283 = 2/2/2)・e2 = [1,1]・gap = 0・det M' = +det C"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/analyze_q83_post.py
+    role: verifier
+    note: "corank-profile 法の q=83 適用 (analyze_q67_post.py と同法・ker/原子構造・SZ4 相当データも出力)"
 date: 2026-12-24
 ---
 
@@ -53,8 +62,9 @@ date: 2026-12-24
    **dim ker B = 偶数不変因子の個数**、**CR3 ギャップ = Σ(e_i−1)**。
    q=59 の「4 ≠ 6」は e2 = [1,1,2,2] (4 整除の不変因子 2 個) として
    完全に説明される。
-2. **完全表 (computed、q=3..61 の全 17 奇素数 + q=67, 71)**:
-   snf2_all.json (q≤61)・q67_post.json (1550z)・snf_Mp_q71.json (1550z)。
+2. **完全表 (computed、q=3..61 の全 17 奇素数 + q=67, 71, 83)**:
+   snf2_all.json (q≤61)・q67_post.json (1550z)・snf_Mp_q71.json (1550z)・
+   q83_post.json (1730z)。
    **q=67 (1550z): SNF(C_67) = [1^31, 3262569, 3262569]**
    (3262569 = 3·271·4013・γ=δ 型)。det C_67 = 3262569² は奇数なので
    e2 = []・gap = 0。**corank-profile 法で厳密決定** (det の素因数
@@ -70,11 +80,17 @@ date: 2026-12-24
    全不変因子が奇数 (e2 = []・gap = 0)。4 非単元不変因子の
    (a, a, ab, ab) 型は q=59 (a=2, b=2·4475) と同型 (q=71 は
    a=95, b=73) で、γ=δ ペアが 2 レベルで保存。
+   **q=83 (1730z・K3203): SNF(M'_83) = [1^40, 2150066, 2150066]・
+   SNF(C_83) = [1^39, 2150066, 2150066]** (2150066 = 2·251·4283・
+   corank-profile 法で厳密決定・corank mod 2/251/4283 = 2/2/2)。
+   det C_83 = 2150066² は完全平方・det M' = +det C。
+   e2 = [1,1] (不変因子 2150066 が 2 整除・2 個)・gap = 0。
 3. **CR3-K 予想 (conjectured)**: dim ker2 B(E_q) = 2k と書くとき
    **e2 = [1,1,2,2,...,k,k]**、すなわち
    **v2(det C_q) = k(k+1)**、**gap = k(k−1)**。
    適合データ: k=0 (14 素数、v2=0・q=67, 71 を追加)、
-   k=1 (q=11,17,41、v2=2)、k=2 (q=59、v2=6)。#偶数不変因子 = 2k = dim ker B は枠組み (proved)
+   k=1 (q=11,17,41,**83**・v2=2・**q=83 は 1730z 抽出で的中
+   (4 番目の k=1 点)**)、k=2 (q=59、v2=6)。#偶数不変因子 = 2k = dim ker B は枠組み (proved)
    と整合。旧予想「gap ∈ {0,2}」は k=3 で gap=6 を予測し破綻する
    ため、CR3-K が置き換え。
 
@@ -88,7 +104,7 @@ date: 2026-12-24
 - 奇数部の観察 (未説明・記録): 大半の q で最後の 2 不変因子の奇数部は
   等しい (d,d) だが、q=29 [5,25]・q=41 [127,635]・q=53 [22049,154343]
   は比 5,5,7、q=13 は単一非単元 [3]。det C が完全平方になるのは
-  q ∈ {3,5,7,11,17,19,23,31,37,43,47,59,67,71} で非平方は
+  q ∈ {3,5,7,11,17,19,23,31,37,43,47,59,67,71,**83**} で非平方は
   {13,29,41,53,61} (平方・非平方とも ≡1 mod 4 を含むため
   mod-4 法則ではない)。
 
@@ -103,7 +119,11 @@ date: 2026-12-24
 
 - CR3-K は k ≤ 2 のみの適合で、k=3 テストは次の影例外素数まで未実施。
   q=71 は k=0 が的中 (1550z・E3K と同じ予測の二重検証完了)。
-  次の候補 q=83 は lite3/fast3 スタックでは OOM (stack4 が必要・K3198)。
+  **q=83 は k=1 が的中 (1730z・stack4 最小構成・K3203・4 番目の
+  k=1 点)**。次の候補 q=89 (89 ≡ 17 mod 24・k ∈ {1,3}) は
+  k=3 なら v2(det C) = 12・gap = 6・e2 = [1,1,2,2,3,3] の
+  初テストになる (stack4 最小構成でも見積もり peak ~1.0-1.1GB・
+  point_lines 遅延化が必要になる見込み)。
 - 奇数部の (d,d) 対称性の一般則は未確定 (q=13,29,41,53 の例外構造)。
 - SNF の奇数部と γ=δ 型 (K3162) の関係: γ,δ は奇数部が等しいとき
   一致するため、本表は γ=δ 予想の SNF レベルでの確定でもある。

@@ -1,8 +1,8 @@
 ---
 id: K3201
-title: "SECTOR-IND 予想 (conjectured、8/8): 混合セクター指示ベクトル 1_M は影例外ちょうどで ker2 B(E_q) に入る — dim ker B > 0 ⟺ 1_M ∈ ker2 B ⟺ 全行で Σ_{P∈M} E[j][P] ≡ 2 (mod 4)。条件付き定理 (proved、含意として): E3K を仮定すると 1_M ∈ ker2 B ⟺ E3K-S (1) セクター純度 + (2) トリプル 1S+2M — E3K-S の本体が単一ベクトルの kernel 所属検定に還元される"
+title: "SECTOR-IND 予想 (conjectured、9/9): 混合セクター指示ベクトル 1_M は影例外ちょうどで ker2 B(E_q) に入る — dim ker B > 0 ⟺ 1_M ∈ ker2 B ⟺ 全行で Σ_{P∈M} E[j][P] ≡ 2 (mod 4)。q=83 (1730z・K3203) で陽性テストが的中 (dim 2・|M| = 28・全行 ≡ 2)。条件付き定理 (proved、含意として): E3K を仮定すると 1_M ∈ ker2 B ⟺ E3K-S (1) セクター純度 + (2) トリプル 1S+2M — E3K-S の本体が単一ベクトルの kernel 所属検定に還元される"
 kind: proposition
-status: conjectured (SECTOR-IND 8/8) + proved (E3K 条件下の同値定理)
+status: conjectured (SECTOR-IND 9/9) + proved (E3K 条件下の同値定理)
 topics: oddq, cprime, shadow, kernel, sector, class-circle, zero-sum
 aliases: [sector indicator, 1_M kernel membership, mixed-sector shadow, SECTOR-IND]
 renumber_note: "当初 K3200 として起草したが、出版直前の確認で並走 1605z レーンが K3200-oddq-halfneg を先に出版済みと判明したため K3201 に再採番 (AGENTS.md: main 既存の K 番号を優先・相手ファイルには不触)"
@@ -18,7 +18,10 @@ relations:
     note: "E3K (ker2 B ≅ (E_3)^k・正準原子分割・k トリプル) が条件付き定理の仮定。1_M ∈ ker2 B は「M が原子の和集合でトリプルごとちょうど 2 原子」という E3K-S (1)(2) と同値"
   - type: related
     target: K3162
-    note: "dim ker B の全データ (q≤71 で例外 {11,17,41,59} のみ・他は 0)。SECTOR-IND の陰性側 (dim 0 ⟹ 1_M ∉ ker2 B) は保存素数 4 例 (q=5,23,29,71) で検証"
+    note: "dim ker B の全データ (q≤83 で例外 {11,17,41,59,83} のみ・他は 0)。SECTOR-IND の陰性側 (dim 0 ⟹ 1_M ∉ ker2 B) は保存素数 4 例 (q=5,23,29,71) で検証"
+  - type: related
+    target: K3203
+    note: "q=83 の抽出 (1730z・stack4 最小構成): SECTOR-IND の陽性テスト的中 (dim 2・SI0/SI1/SI1b とも True・|M| = 28 で全行 Σ_M E[j] ≡ 2 mod 4)。9 素数目のデータ点"
   - type: related
     target: K3177
     note: "NEG-pair s(pair(c)) = pair(c+h)。s はセクター型を保存 (E3K-S (3)・proved) ため、1_M は s 不変 (1_M(s(P)) = 1_M(P))。kernel が s 不変 (T3-INV/K3184 ライン) であれば 1_M の kernel 所属は s と両立する"
@@ -32,6 +35,12 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/sector_ind_check.json
     role: data
     note: "SI0/SI1/SI1b: 影例外 4 例 (q=11,17,41,59) で全 True・dim 0 の保存素数 4 例 (q=5,23,29,71) で全 False。SI2: 例外 4 例で原子セクター純度 True (SZ5 と独立再現)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/check_sector_ind_q83.py
+    role: verifier
+    note: "1550z check_sector_ind.py の q=83 拡張 (load_q・QS・例外リストのみの差分)。SI0/SI1/SI1b/SI2 を 9 素数で実施 (1730z・K3203)"
+  - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/sector_ind_check.json
+    role: data
+    note: "q=83 追加後の SI 検定結果 (9/9・影例外 5 素数 {11,17,41,59,83} すべて True・dim 0 の保存素数 4 例 {5,23,29,71} すべて False・対象外の q=67 (3∤h) も False)"
 date: 2026-12-24
 ---
 
@@ -59,14 +68,17 @@ q ≡ 5 mod 6 (保存素数・3 | h) とし、mod-3 セクター分解
 (3 番目は行 j=0 の値が実際に 2 (mod 4) であることも含む。
 a_j = [E[j] = −1] の指示行。)
 
-## 数値検証 (SI0/SI1/SI1b・3 実装一致・8/8)
+## 数値検証 (SI0/SI1/SI1b・3 実装一致・9/9)
 
 - 影例外 (dim > 0): q = 11 (dim 2)・17 (dim 2)・41 (dim 2)・
-  59 (dim 4) — **SI0・SI1・SI1b すべて True**。
+  59 (dim 4)・**83 (dim 2・1730z・K3203)** — **SI0・SI1・SI1b
+  すべて True**。
   特に SI1b: 全行で Σ_M E[j] ≡ 2 (mod 4) が成立
-  (|M| = 4, 6, 14, 20 といずれも定数 2)。
+  (|M| = 4, 6, 14, 20, 28 といずれも定数 2)。
 - dim 0 の保存素数: q = 5・23・29・71 — **SI0・SI1・SI1b すべて
   False** (行和は 0 と 2 が混在し非定数)。
+- 対象外の q = 67 (3 ∤ h・セクター構造なし) も False
+  (参考データ点)。
 
 陰性側は安価な dim 0 証明書として使える: 抽出データから
 h 個の行和 Σ_M E[j] (mod 4) を計算するだけで (kernel 全計算
@@ -102,18 +114,19 @@ SECTOR-IND (影例外 ⟺ 1_M ∈ ker2 B) が証明されれば、
 E3K + SECTOR-IND から E3K-S 全体 (1)(2)(3) が従う
 ((3) は K3177 系として既に proved)。
 
-## 予測 (q=83・q=83 以降の抽出テスト)
+## 予測 (q=83 は的中・今後の抽出テスト)
 
-- q = 83 (83 ≡ 5 mod 6・h = 42・3|h・mod-24 陽性クラス
-  83 ≡ 11・E3K は dim ∈ {2, 4} を予測): SECTOR-IND は
-  **dim > 0 ⟹ 全行 Σ_M E[j] ≡ 2 (mod 4)** を予測する。
-  逆に 1 行でも非定数なら dim ker B = 0 (E3K/mod-24 予測の
-  反例・SECTOR-IND の陰性側確認)。
+- **q = 83 (1730z・K3203 で的中)**: 83 ≡ 5 mod 6・h = 42・3|h・
+  mod-24 陽性クラス 83 ≡ 11 から dim > 0 が予測され、
+  SECTOR-IND は **全行 Σ_M E[j] ≡ 2 (mod 4)** を予測した。
+  抽出の結果 dim ker B = 2・|M| = 28 で全行 ≡ 2 が成立
+  (**陽性テスト的中**・影例外集合は {11,17,41,59,83} に拡大)。
 - q = 89 (≡ 5 mod 6・h = 45・E3K は dim ∈ {2, 6, 10}):
   同様に定数 2 予測。
 
-q=83 抽出 (stack4 が必要・K3198 §5) は SECTOR-ZEROSUM (proved)・
-E3K・mod-24・SECTOR-IND の 4 予測を同時にテストする。
+q=89 抽出 (フル stack4 が必要になる見込み・K3198) は
+SECTOR-ZEROSUM (proved)・E3K・mod-24・SECTOR-IND の 4 予測を
+同時にテストする次の機会。
 
 ## 証明ルートのメモ (未解決)
 
@@ -131,8 +144,8 @@ sel/u 分岐込み) なので、T3-CF チェーン (K3195/K3196/K3197・
 
 ## 限界
 
-- SECTOR-IND は conjectured (8/8・保存素数 q ≤ 71)。
-  全称主張しない。q = 83, 89, 101, ... で反例の可能性は
+- SECTOR-IND は conjectured (9/9・保存素数 q ≤ 83)。
+  全称主張しない。q = 89, 101, ... で反例の可能性は
   残る (特に dim > 0 かつ 1_M ∉ ker2 B のパターン)。
 - 条件付き定理は E3K (conjectured・4/4) を仮定する含意として
   proved。E3K 自体の証明状況は K3163 による。
