@@ -6902,6 +6902,36 @@ class CoxeterBurnsideTests(unittest.TestCase):
         self.assertEqual(pc["C12"]["burnside_orbit_counts"]["lines27"], 5)
 
 
+class CoxeterFixedPlaneGeometryTests(unittest.TestCase):
+    """Fixed tritangent plane / 3-cycle geometry (K3126)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "coxeter_fixed_plane_geometry.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_C13_unique_plane(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        fc = d["fixed_counts_and_cycles"]
+        self.assertEqual(fc["C13"]["tri45"]["fixed"], 1)
+        self.assertEqual(fc["C13"]["lines27"]["cycle_type"], [12, 12, 3])
+
+    def test_C14_3cycles_C11(self):
+        fc = self.d["fixed_counts_and_cycles"]
+        self.assertEqual(fc["C14"]["tri45"]["cycle_type"],
+                         [9, 9, 9, 9, 3, 3, 3])
+        self.assertEqual(fc["C11"]["tri45"]["fixed"], 9)
+
+    def test_C12_same_plane(self):
+        fc = self.d["fixed_counts_and_cycles"]
+        self.assertEqual(fc["C12"]["tri45"]["fixed"], 1)
+        self.assertEqual(fc["C12"]["lines27"]["cycle_type"],
+                         [6, 6, 6, 6, 3])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

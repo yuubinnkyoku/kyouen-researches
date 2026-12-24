@@ -2537,3 +2537,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: Coxeter/regular の幾何応用, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 47 / 414–416): Coxeter 固定平面と regular9 の 3-cycles
+
+詳細ログ: `research/log/2026-12-24-coxeter-fixed-plane-geometry.md`。
+
+- K3126: C13 は唯一の tritangent plane を固定・line 0; lines [12,12,3] の唯一の
+  3-cycle がその平面の3線。C12 も同じ平面を固定 (lines [6⁴,3])。
+  C14 は平面/line 固定せず; tri45 [9⁴,3³] の9点は C14³=C11 の固定点 (C11 は
+  tri45=9, lines0); lines [9³]。
+- 新ゲート COXGEO/* 3 → **950 ゲート / 627 テスト** (0 failed, OK)。
+- 残り: 固定平面の明示同定, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

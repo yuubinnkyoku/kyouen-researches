@@ -1,0 +1,4 @@
+C13 tri fixed 1 lines [12, 12, 3]
+C12 tri fixed 1 lines [6, 6, 6, 6, 3]
+C14 tri cycles [9, 9, 9, 9, 3, 3, 3] C11 tri fixed 9
+checks: {'C13_fixed_tri1_lines0': True, 'C13_lines_12_12_3_exactly_one_3cycle': True, 'C12_fixed_tri1_lines0_lines_6x4_3': True, 'C14_no_fixed_lines_no_fixed_tri': True, 'C14_tri_9x4_3x3_9_points_in_3cycles': True, 'C14_3_9_C11_fixes_9_tri': True, 'C14_lines_9x3': True, 'C13_C12_3cycle_same_plane_logical': True}
