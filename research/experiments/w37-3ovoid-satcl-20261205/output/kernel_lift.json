@@ -36,5 +36,17 @@
  "found_4cover": false,
  "verified": false,
  "candidate_weight": null,
- "conclusion": "No modular obstruction (primes 2,3,5,7,11); rational solution uniform 1/3; reduction to {-1,2} null vector holds; no 4-cover found; m=4 remains open."
+ "conclusion": "No modular obstruction (primes 2,3,5,7,11); rational solution uniform 1/3; reduction to {-1,2} null vector holds; CP-SAT 600s UNKNOWN and Glucose4 580s+ timeout; no 4-cover and no exact UNSAT proof; m=4 remains open (computational).",
+ "solver_attempts": {
+  "cpsat": {
+   "time_s": 600,
+   "status": "UNKNOWN"
+  },
+  "glucose4": {
+   "time_s": 580,
+   "status": "TIMEOUT",
+   "vars": 26000,
+   "clauses": 51300
+  }
+ }
 }
