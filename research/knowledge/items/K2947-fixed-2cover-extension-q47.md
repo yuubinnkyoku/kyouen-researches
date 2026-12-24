@@ -164,7 +164,18 @@ evidence: |
       spread 構成 (spread_m4.py): 全 400 直線には spread (50 本) が存在するが、
       Y0 にも 300 自由直線にも spread は存在しない (CP-SAT UNSAT)。
       したがって 4-cover を Y0 + 2 個の素な spread として作る構成法は不可能。
-      m=4 は依然として未決で、exact certificate も 4-cover も得られていない。位数 56 の元の
+      m=4 は依然として未決で、exact certificate も 4-cover も得られていない。
+      SAT 符号化 (point_sat.py): 点行のみの直接 CNF (補助変数なし、300 変数、
+      各点行 6 本の exactly-2 を C(6,3)=20 の 3-節と C(6,5)=6 の 5-節で符号化、
+      計 10,400 節)。CaDiCaL153/195 を DRAT proof logging 付きで走らせたが
+      60 分以上未決 (proof 出力なし)。kernel パラメータ SAT (kernel_sat.py):
+      GF(2) カーネル 75 ビットを決定変数とし x_i を XOR 連鎖で表す CNF
+      (7,594 変数 / 40,326 節) でも未決。drat-trim 検証系は小さな UNSAT 例で
+      VERIFIED を確認済み。スペクトル (spectral_analysis.py): G=ApᵀAp の固有値は
+      0 (重複度 75)、14 (重複度 125)、48 (重複度 1)、8 (重複度 1) ほか。
+      実行可能 x は (1/3)1 + ker(G) に限られ、14-固有空間に直交するが、これは
+      Ap x = 2·1 から Q 上で従うため新規のスペクトル obstruction は無し。
+      m=4 は未決、exact certificate も 4-cover も未取得。位数 56 の元の
       直線軌道は 10 個 (サイズ 4/28/56); Y0 と自由直線集合のいずれも軌道の和集合
       ではないため、この対称性では m=4 問題は縮約できない。代数的構成の試行: W(3,7) の
       対角自己同型 diag(a,b,a^{-1},b^{-1}) (a,b in F_7^*) と自明な座標置換の
