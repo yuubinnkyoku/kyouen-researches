@@ -1,0 +1,40 @@
+# Dependency scripts (not included in this kit; byte-identical copies exist
+# in the published kits listed below; local sha256 verified against the repo
+# copies at fetch time — same values as the MANIFEST-dependencies.txt of
+# oddq-q83-stack4-1730z-20261224).
+#
+# extract_q83.py / analyze_q_post.py / divisor_orbits_q_data.py /
+# check_sector_ind_v2.py / check_tau_split_v2.py /
+# probe_gf2_functionals_v2.py import:
+64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e  oddq_norm_model.py [oddq-cprime-core-0400z-20261224]
+e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65  oddq_norm_model_fast.py [oddq-cprime-core-0400z-20261224]
+d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61  oddq_census_q19.py [oddq-cprime-core-0400z-20261224]
+7fe7e995b5caa43adc99c2d1c0b69f668355f8868c5fb6afeee2c0b397e69d7c  cprime_data.py [oddq-cprime-core-0400z-20261224]
+8e562ba1200b8468f1e62c3860dd622d6e2716d2c0274f3e58cdf00e95f99aa7  cprime_core.py [oddq-cprime-core-0400z-20261224]
+c9173fddb34ed32a28722e20b50849c50b301a5ade1466d3dc5955d0bfa53ac5  cprime_gram.py [oddq-cprime-core-0400z-20261224]
+101fde80317f3cccd5482524708e6b951f5fa548a407ff3a0e6caab4e646c53d  cprime_shadow_kernel.py [oddq-cprime-core-0400z-20261224]
+c82fa695e5b21766aae5af7ee7eb30cf7a2d9c432094a6d170531b479ce516e2  cprime_full.py [oddq-cprime-core-0400z-20261224]
+32511e140d5eb94c0f91223c45222d02de192c3cc8593f338385aea142dbf18e  cprime_snf_core.py [oddq-cprime-core-0400z-20261224]
+707128d6cb84df2e74c3d61aaee66158a0440d2732110e3441d7bfa8f4a5d1ed  gf4_lite2.py [oddq-neginv-q59-0830z-20261224]
+f26a9e2702db6872986d51ba58092f1f9e90ec2aae4440e41ceeaae5520003f4  oddq_census_lowmem.py [oddq-neginv-q59-0830z-20261224]
+330c0c19c74d46e6f5c06133acce5ca1300cccf9b582d44662ebddd5d20d75a3  gf4_lite3.py [oddq-q71-sectors-1550z-20261224]
+ec486f851c89d0cbf61c0a071cb9ebcc29867dd104164daf676eae5907747931  build_geometry_fast3.py [oddq-q71-sectors-1550z-20261224]
+69b9b3eb062f8c323639c33c9b787decb2eaaf1273d596ca5c0586d22fab0ff1  divisor_orbits.py [oddq-divisor-orbits-1630z-20261224]
+#
+# scripts/extract_q83.py and scripts/gf4_lite4.py in THIS kit are the
+# byte-exact copies of the 1730z kit (sha256 in its MANIFEST-sha256):
+#   extract_q83.py           38783c9b7693629522d848d4f88c33ec06d2eac2060ddc52e33200ed2749580b
+#   gf4_lite4.py             41cf2343ab397fad8ec54624f0073348f715d57e3f62789a53b5db96dc25ffa5
+#
+# Input data JSONs (byte-exact copies included in outputs/ for
+# self-containment; sha256 matches the source kits' MANIFEST-sha256):
+#   outputs/cprime_small.json    8e630defd378a9ddc912b4343c54b77115d2b9e227524016059a4834322a9ba7  [oddq-cprime-core-0400z-20261224]
+#   outputs/cprime_big.json       c34adfb8da9ac630e87e6a180d9142f14e341f94b2603c9fce328dd0da2df5d4  [oddq-cprime-core-0400z-20261224]
+#   outputs/ext_seq.json          f233d5e076529e3510e6ad014b0a86b81973b862536d8adc7e83aad2b35cbd3c  [oddq-cprime-core-0400z-20261224]
+#   outputs/cprime_data_q59.json 6eee2b0e3032bd3cb477cb5fb6e45a8d3195715e2286119075afced312502451  [oddq-neginv-q59-0830z-20261224]
+#   outputs/cprime_data_q67.json 8bd72357624550f7340045f7427e48fb647b700ed6ed687bfa801025446f5d76  [oddq-q71-sectors-1550z-20261224]
+#   outputs/cprime_data_q71.json 026619bde213f64e3cecf72c4e5c9e6bec58694485af679feef9b851d7495942  [oddq-q71-sectors-1550z-20261224]
+#   outputs/cprime_data_q83.json 4350b09c39c78d3618ac283e6986695cb01d3a34c4431e6e011841092a553270  [oddq-q83-stack4-1730z-20261224]
+# NOTE: this kit does NOT include verify_stack4.py (the stack verification
+# was done by the 1730z kit; the stack is unchanged and byte-exact).
+# extract_q71.py / mod6_orbits.py are therefore not needed as dependencies.

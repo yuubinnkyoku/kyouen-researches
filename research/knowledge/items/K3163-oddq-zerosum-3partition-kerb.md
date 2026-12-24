@@ -39,6 +39,9 @@ relations:
   - type: related
     target: K3204
     note: "q=83 の原子はペア代表 mod-6 残差の {0,5},{1,4},{2,3} 型ブロックそのもの (ATOM-ORBIT 予想の 5 例目・k=1)。s 恒等 [0,1,2] は s-ブロック公式 (h ≡ 0 mod 6) の恒等ケース"
+  - type: related
+    target: K3205
+    note: "q=73 (h=37)・q=79 (h=40) の抽出 (1850z): 3∤h (q≡1 mod 6 では常に 3∤h) で dim ker B = 0 (E3K 必要条件から自明・q=67 と同じ)。影例外は q ≤ 83 で {11,17,41,59,83} のまま。mod-24 陰性クラス (73≡1, 79≡7 mod 24) の的中"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_blocks.py
     role: verifier
@@ -87,6 +90,12 @@ artifacts:
   - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/cprime_core_q83.json
     role: data
     note: "q=83 (h=42, 3|h) の dim ker B = 2 の確認データ (1730z・stack4 最小構成抽出・5 番目の影例外)"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_core_q73.json
+    role: data
+    note: "q=73 (h=37・3∤h) の dim ker B = 0 の確認データ (1850z・stack4 最小構成抽出)"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/cprime_core_q79.json
+    role: data
+    note: "q=79 (h=40・3∤h) の dim ker B = 0 の確認データ (1850z・stack4 最小構成抽出)"
   - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/atoms_q83.json
     role: data
     note: "q=83 の原子リスト・s 作用 (1730z・3 原子サイズ 14 = h/3・各々零和・s 恒等 [0,1,2]・セクター型 [M,S,M])"
@@ -109,7 +118,9 @@ dim ker2 B(E_q) = 2 となるのは q ∈ {11, 17, 41, **83**}、
 **dim 4 は q = 59 (0830z 抽出・最初の dim-4 例)**
 (q=23,29,47,53 は 0 — q=47,53 は 0630z GF4Lite 抽出)。
 影例外素数は q ≤ 83 で {11, 17, 41, 59, **83**} (q=71 は 1550z 抽出で
-dim ker B = 0・K3198・q=83 は 1730z stack4 抽出で dim 2・K3203)。
+dim ker B = 0・K3198・q=83 は 1730z stack4 抽出で dim 2・K3203。
+q=73, 79 も 1850z 抽出で dim ker B = 0 (K3205) — q ≤ 83 の全 22 素数
+抽出済みで影例外集合は確定)。
 ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサイズ 2h/3、
 共通部分は h/3 で、T を 3 つの零和ブロック (和 ≡ 0 mod q、サイズ h/3)
 に分割する:
@@ -215,9 +226,11 @@ ker2 B(E_q) ≅ (E_3)^k (dim ker B = 2k は常に偶数)、T は
 予測: q=71 (h=36) は k=0 (**的中・1550z 抽出・K3198**)、
 q=83 (h=42) は k∈{1,2} (**k=1 的中・1730z 抽出・K3203**)、
 q=89 (h=45) は k∈{1,3} (k=3 なら初の k≥3 テスト)。
-heuristic 備考 (11 データ点): 影例外 {11,59,83} ≡ 11 (mod 24)、
+heuristic 備考 (13 データ点): 影例外 {11,59,83} ≡ 11 (mod 24)、
 {17,41} ≡ 17 (mod 24)、3|h 非例外 {5,23,29,47,53,71} は全て
-≡ 5 or 23 (mod 24) (71 ≡ 23)。**q=83 はこの heuristic の
+≡ 5 or 23 (mod 24) (71 ≡ 23)。3∤h 素数 {67,73,79} は
+≡ 1 or 7 (mod 24) (1850z・K3205 — 3∤h は dim 0 を E3K 必要条件
+から強制するので mod-24 の陰性クラス対応は heuristic 確認)。**q=83 はこの heuristic の
 最初の陽性前向き予測的中** (83 ≡ 11 mod 24 は q=71 の陰性的中
 後に予測され、抽出で確定)。
 さらに **E3K-S 予想 (K3199・conjectured・5/5)**: 原子分割は

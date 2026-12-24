@@ -21,6 +21,9 @@ relations:
   - type: related
     target: K3201
     note: "SECTOR-IND (1_M ∈ ker2 B ⟺ 影例外) との接続: k=1 では M=6 ブロック = 原子なので、ATOM-ORBIT が成立すれば混合セクター指示 1_M のサポート構造が mod-6 ブロック代数の言葉で書ける。q=83 (k=1・dim 2) では SECTOR-IND が成立すれば 1_M ∈ ker2 B と M=6 ブロック分割がカーネル構造の両側の描写になる"
+  - type: related
+    target: K3205
+    note: "q=73 (ncls=74・d=21)・q=79 (ncls=80・d=77) の抽出データでの全 M スイープ (1850z): pass 集合 = 真因数集合 ({1,2,37} / {1,2,4,5,8,10,16,20,40})・converse OK — q≡1 mod 6 素数では初の抽出データによる定理検証 (定理自体は全称 proved なので確認)"
 artifacts:
   - path: research/experiments/oddq-divisor-orbits-1630z-20261224/scripts/divisor_orbits.py
     role: verifier
@@ -43,6 +46,12 @@ artifacts:
   - path: research/experiments/oddq-divisor-orbits-1630z-20261224/outputs/divisor_orbits_q83_light.json
     role: data
     note: "q=83 軽量再検証の完全出力 (d・h・全 M スイープ・M=6 ブロック・tP 先頭)"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/divisor_orbits_q73.json
+    role: data
+    note: "q=73 の全 M スイープ (1850z・ncls=74・抽出データ直接): pass = {1,2,37} = 真因数集合・converse OK"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/divisor_orbits_q79.json
+    role: data
+    note: "q=79 の全 M スイープ (1850z・ncls=80・抽出データ直接): pass = {1,2,4,5,8,10,16,20,40} = 真因数集合・converse OK"
 date: 2026-12-24
 ---
 

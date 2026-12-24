@@ -1,0 +1,896 @@
+{
+ "5": {
+  "h": 3,
+  "dim_ker_B": 0,
+  "|S_r|": 1,
+  "|M|": 2,
+  "f_S_class": 1,
+  "f_M_class": 0,
+  "G0_factorization": true,
+  "G1_pinned_S": null,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": false,
+  "G5_Sr_no_factor": false,
+  "Sr_factors_through": [
+   "typ(tau)",
+   "tau%3",
+   "j%3",
+   "typ+tang"
+  ],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     0
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": true,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "11": {
+  "h": 6,
+  "dim_ker_B": 2,
+  "|S_r|": 2,
+  "|M|": 4,
+  "f_S_class": 1,
+  "f_M_class": 1,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "17": {
+  "h": 9,
+  "dim_ker_B": 2,
+  "|S_r|": 3,
+  "|M|": 6,
+  "f_S_class": 0,
+  "f_M_class": 0,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     0
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "23": {
+  "h": 12,
+  "dim_ker_B": 0,
+  "|S_r|": 4,
+  "|M|": 8,
+  "f_S_class": 1,
+  "f_M_class": 0,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     0
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "29": {
+  "h": 15,
+  "dim_ker_B": 0,
+  "|S_r|": 5,
+  "|M|": 10,
+  "f_S_class": 0,
+  "f_M_class": 1,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "41": {
+  "h": 21,
+  "dim_ker_B": 2,
+  "|S_r|": 7,
+  "|M|": 14,
+  "f_S_class": 0,
+  "f_M_class": 0,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     0
+    ],
+    "M_vals": [
+     0
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "59": {
+  "h": 30,
+  "dim_ker_B": 4,
+  "|S_r|": 10,
+  "|M|": 20,
+  "f_S_class": 1,
+  "f_M_class": 1,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "67": {
+  "h": 34,
+  "dim_ker_B": 0,
+  "|S_r|": 11,
+  "|M|": 23,
+  "f_S_class": 0,
+  "f_M_class": 0,
+  "G0_factorization": false,
+  "G1_pinned_S": true,
+  "G2_dim_flip": false,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": false,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "71": {
+  "h": 36,
+  "dim_ker_B": 0,
+  "|S_r|": 12,
+  "|M|": 24,
+  "f_S_class": 1,
+  "f_M_class": 0,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     0
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "73": {
+  "h": 37,
+  "dim_ker_B": 0,
+  "|S_r|": 12,
+  "|M|": 25,
+  "f_S_class": 0,
+  "f_M_class": 0,
+  "G0_factorization": false,
+  "G1_pinned_S": false,
+  "G2_dim_flip": false,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": false,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "79": {
+  "h": 40,
+  "dim_ker_B": 0,
+  "|S_r|": 13,
+  "|M|": 27,
+  "f_S_class": 0,
+  "f_M_class": 0,
+  "G0_factorization": false,
+  "G1_pinned_S": true,
+  "G2_dim_flip": false,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": false,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "83": {
+  "h": 42,
+  "dim_ker_B": 2,
+  "|S_r|": 14,
+  "|M|": 28,
+  "f_S_class": 1,
+  "f_M_class": 1,
+  "G0_factorization": true,
+  "G1_pinned_S": true,
+  "G2_dim_flip": true,
+  "G3_consistency_TS": true,
+  "G4_uniqueness_1M": true,
+  "G5_Sr_no_factor": true,
+  "Sr_factors_through": [],
+  "sector_functionals": {
+   "1_M": {
+    "factors_typ": true,
+    "S_vals": [
+     1
+    ],
+    "M_vals": [
+     1
+    ]
+   },
+   "1_Sr": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_T": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M1": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   },
+   "1_M2": {
+    "factors_typ": false,
+    "S_vals": [
+     0,
+     1
+    ],
+    "M_vals": [
+     0,
+     1
+    ]
+   }
+  }
+ },
+ "ALL_PASS": {
+  "G0_all": true,
+  "G1_q_ge11": true,
+  "G2_all": true,
+  "G3_all": true,
+  "G4_q_ge11": true,
+  "G5_q_ge11": true,
+  "G4G5_q5_note": "q=5 is degenerate: |S_r|=1 makes 1_Sr a single column whose functional trivially factors through typ(tau_j) (tangent-entry structure); uniqueness is meaningful for q >= 11 (7/7)",
+  "boundary_3ncls_primes": {
+   "67": {
+    "h": 34,
+    "dim_ker_B": 0,
+    "f_S_class": 0,
+    "f_M_class": 0,
+    "G0_factorization": false,
+    "G1_pinned_S": true,
+    "G2_dim_flip": false,
+    "G4_uniqueness_1M": false
+   },
+   "73": {
+    "h": 37,
+    "dim_ker_B": 0,
+    "f_S_class": 0,
+    "f_M_class": 0,
+    "G0_factorization": false,
+    "G1_pinned_S": false,
+    "G2_dim_flip": false,
+    "G4_uniqueness_1M": false
+   },
+   "79": {
+    "h": 40,
+    "dim_ker_B": 0,
+    "f_S_class": 0,
+    "f_M_class": 0,
+    "G0_factorization": false,
+    "G1_pinned_S": true,
+    "G2_dim_flip": false,
+    "G4_uniqueness_1M": false
+   }
+  },
+  "q5_anomaly": {
+   "f_S_actual": 1,
+   "f_S_pinned": 0,
+   "note": "q=5 violates P2 (actual 1 vs pinned 0); P1/P3 still hold"
+  },
+  "q83_prediction": {
+   "|S_r|": 14,
+   "f_S": 1,
+   "f_M_if_dim_pos": 1,
+   "f_M_if_dim0": 0,
+   "note": "E3K predicts dim in {2,4} -> f(M)=f(S)=1 -> all rows A_j = 2 mod 4"
+  }
+ }
+}

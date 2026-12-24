@@ -34,6 +34,12 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/tau_split_check.json
     role: data
     note: "素数ごとの g(S)・g(M)・Δ・整数クラス値・M1/M2 値・接線相関。ALL_PASS: TS0/TS1/TS2/TS3/TS4/接線相関すべて true"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/tau_split_check_v2.json
+    role: data
+    note: "TS 検定の拡張版 (1850z・3|h 素数で ALL PASS・boundary_3ncls_primes セクションに 67/73/79 の失敗を記録 = スコープデータ)"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/gf2_functionals_v2.json
+    role: data
+    note: "GF(2) 汎関数の拡張版 (1850z・G0-G5 は 3|h 素数で ALL PASS・G1 pinned S は 67/79 では成り立つが 73 では False — pinned S も 3|ncls 現象)"
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/probe_gf2_functionals.py
     role: verifier
     note: "GF(2) 定式化の検証器 (G0-G5): f_M = a·1_M (mod 2) の typ(tau) 分解 (P1)・ピン止め S 値 f(S) = |S_r|−1 (P2・q≥11)・dim 反転 f(M)−f(S) = [dim=0] (P3)・TS0-TS2 との整合 (A_j = |M| − 2f_M(j))・1_M の一意性 (S_r/T/M1/M2 は分解しない)・f_Sr の不分解。G0-G3 は 8 素数・G4/G5 は q≥11 の 7 素数で ALL PASS (q=5 は |S_r|=1 の退化)"
@@ -46,6 +52,9 @@ artifacts:
   - path: research/experiments/oddq-q83-stack4-1730z-20261224/outputs/tau_split_check.json
     role: data
     note: "q=83 追加後の TS 検定結果 (9/9・q=83 は g(S)=g(M)=2・Δ=0・dim 2 で例外側)"
+  - type: related
+    target: K3205
+    note: "スコープ確定 (1850z): TS0/TS1/TS2/tangcorr は 3∤ncls 素数 (q=67/73/79) では typ()-分割版が False — TAU-SPLIT は 3|ncls (⟺ 3|h・q≡5 mod 6) 現象であることが境界データで確認された (反例でなくスコープ確認・3|h 素数では 9/9 のまま)"
   - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/probe_gf2_functionals_q83.py
     role: verifier
     note: "1550z probe_gf2_functionals.py の q=83 拡張 (load_q・QS のみの差分)。G0-G5 + q=83 予測判定 (1730z・K3203)"

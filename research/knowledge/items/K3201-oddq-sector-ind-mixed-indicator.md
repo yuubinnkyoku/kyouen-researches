@@ -28,6 +28,9 @@ relations:
   - type: related
     target: K3202
     note: "TAU-SPLIT による精密化 (後追い出版): 行和 A_j = Σ_M E[j] (mod 4) は行の接線ペア tau_j のセクター型のみで決まり、S-tau 行は q≥11 で無条件に ≡ 2。本項目の「全行 ≡ 2」検定は「任意の単一 M-tau 行 ≡ 2」に縮小される (TS3)"
+  - type: related
+    target: K3205
+    note: "q=73/79 (3∤ncls・1850z 抽出) でも SI0/SI1 は False (dim 0 と整合・対象外クラスの陰性確認)。重要なスコープ情報: SI0 (GF(2) matvec・B·1_M = 0) は 3∤ncls 素数でも dim 0 証明書として有効だが、SI1b (mod-4 行和 ≡ 2) は q=67/73/79 で False — SI1b の正当性は 3|ncls の零和構造 (SECTOR-ZEROSUM) に依存し、3∤ncls では成り立たない"
 artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/check_sector_ind.py
     role: verifier
@@ -35,6 +38,9 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/sector_ind_check.json
     role: data
     note: "SI0/SI1/SI1b: 影例外 4 例 (q=11,17,41,59) で全 True・dim 0 の保存素数 4 例 (q=5,23,29,71) で全 False。SI2: 例外 4 例で原子セクター純度 True (SZ5 と独立再現)"
+  - path: research/experiments/oddq-u1-holes-1850z-20261224/outputs/sector_ind_check_v2.json
+    role: data
+    note: "SI 検定の拡張版 (1850z・12 素数 = 9 セクター素数 + 67/73/79): SI_iff_dim_all True。3∤ncls 素数では SI0 は dim 0 と整合 (False) だが SI1b は False (mod-4 行和証明書は 3|ncls 現象)"
   - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/check_sector_ind_q83.py
     role: verifier
     note: "1550z check_sector_ind.py の q=83 拡張 (load_q・QS・例外リストのみの差分)。SI0/SI1/SI1b/SI2 を 9 素数で実施 (1730z・K3203)"
