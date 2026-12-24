@@ -60,6 +60,15 @@ E3K-S (3) proved 昇格・SECTOR-IND 予想 (8/8) + E3K-S (1)(2) への
    (配列 380MB + 幾何 ~550MB + transients ~250MB) は正確だった。
    q=83 は stack4 (log/alog 24bit pack・幾何 2 パス化等) が必要。
    予測テスト (dim ∈ {2,4} か) は次回レーンへ持ち越し。
+9. **TAU-SPLIT 予想 (conjectured 8/8・K3202)**: M 制限行和
+   A_j = Σ_{P∈M} E[j][P] (mod 4) は行の接線ペア tau_j の
+   セクター型のみで決まる。q ≥ 11 では S-tau 行は無条件に
+   ≡ 2 (dim と無関係) で、Δ := g(S)−g(M) ≡ 2 ⟺ dim 0
+   (q=5 込み)・Δ ≡ 0 ⟺ 影例外。SECTOR-IND の全行検定が
+   単一 M-tau 行検定に縮小。
+   `scripts/check_tau_split.py` → `outputs/tau_split_check.json`
+   (TS0 分解・TS1 無条件 S 値・TS2 Δ 二分法・TS3 単一行・
+   TS4 部分セクター非分解・接線相関、全 8 保存素数 PASS)。
 
 ## 実行方法
 
@@ -74,6 +83,7 @@ E3K-S (3) proved 昇格・SECTOR-IND 予想 (8/8) + E3K-S (1)(2) への
     python3 scripts/check_sector_ind.py     # SI0-SI2 (SECTOR-IND)
     python3 scripts/extract_q71.py 67       # q=67 抽出 (~4 min, ~550MB)
     python3 scripts/analyze_q67_post.py     # q=67 SNF・corank
+    python3 scripts/check_tau_split.py     # TS0-TS4 (TAU-SPLIT)
 
 verify_stack3.py・extract_q71.py は抽出データ JSON
 (cprime_small/big.json・ext_seq.json・cprime_data_q59.json) を
@@ -96,5 +106,8 @@ verify_sectors.py は全保存素数の抽出データと oddq_norm_model.py を
 - SECTOR-IND: 8/8 (conjectured)。3 実装 (SI0/SI1/SI1b) 一致。
   条件付き定理 (E3K + SECTOR-IND ⟹ E3K-S (1)(2)) は含意として proved。
 - q=83: 結果は outputs/extract_q83.log と (成功時) cprime_*_q83.json。
+- TAU-SPLIT: 8/8 (conjectured)。TS0-TS4 と接線相関は全 PASS
+  (check_tau_split.py・決定論的)。q=5 は g(S)=0 の唯一の
+  逸脱 (Δ 二分法は q=5 でも成立)。
 
 詳細は notes/notes-1550z.md。

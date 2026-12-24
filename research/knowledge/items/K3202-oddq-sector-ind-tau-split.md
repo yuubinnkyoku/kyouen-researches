@@ -1,0 +1,138 @@
+---
+id: K3202
+title: "TAU-SPLIT 予想 (conjectured、8/8): M 制限行和 A_j := Σ_{P∈M} E[j][P] (mod 4) は行の接線ペア tau_j のセクター型のみで決まる — (i) S-tau 行 (tau_j ∈ S_r) は q ≥ 11 で無条件に ≡ 2 (dim と無関係)、(ii) Δ := g(S) − g(M) ≡ 2 (mod 4) ⟺ dim ker B = 0 (q=5 込み保存素数 8/8)・Δ ≡ 0 ⟺ 影例外。SECTOR-IND (K3201) の「全行 ≡ 2」検定が単一 M-tau 行検定に縮小される"
+kind: proposition
+status: conjectured (TAU-SPLIT 8/8・TS0 分解/TS1 無条件 S 値/TS2 Δ 二分法/TS3 単一行検定が check_tau_split.py で全 PASS。全称主張しない)
+topics: oddq, cprime, shadow, kernel, sector, tangent-pair, row-sum, class-circle
+aliases: [TAU-SPLIT, tau-factorization, SECTOR-IND refinement, single-row dim test]
+relations:
+  - type: depends_on
+    target: K3201
+    note: "SECTOR-IND (dim > 0 ⟺ 1_M ∈ ker2 B ⟺ 全行 Σ_M E[j] ≡ 2 mod 4) の精密化。TAU-SPLIT が証明されると SECTOR-IND の行検定は「S-tau 行は無条件に 2」+「任意の単一 M-tau 行が 2」に縮小される (q ≥ 11)"
+  - type: related
+    target: K3199
+    note: "mod-3 セクター分解 (S_r・M) の定義と SECTOR-ZEROSUM (proved)。M 制限和はセクター r+1 の類和 A_j = Σ_{c≡r+1} E[j][pair_of(c)] と一致 (各 M ペアはセクター r+1 に類をちょうど 1 個持つ) ため、TAU-SPLIT の証明は SECTOR-ZEROSUM と同じ単一セクター類和構造の上に載る"
+  - type: related
+    target: K3177
+    note: "NEG-pair s(pair(c)) = pair(c+h) は 3|h でセクター型を保存するため tau のセクター型は s 不変。行の接線ペア tau_j と s の関係は未整理 (今後の精査課題)"
+  - type: related
+    target: K3195
+    note: "証明ルート: CPP-SEC (proved) の行因子 (−1)^{cls(Y₁^a)}。行閉形式の行依存が tau_j のセクター型を経由するか (cls と typ(tau_a) の相関) が TAU-SPLIT 機構の候補"
+  - type: related
+    target: K3197
+    note: "証明ルート: COMP-RANK (proved) の行因子 (−1)^{[crossed_a]}・対因子 X(P)。crossed_a と typ(tau_a) の相関がもう一つの候補。q=5 は d = ncls−1 (ξ=1 集合空) という特異ケースで、TAU-SPLIT の q=5 異常との関連が疑われる"
+  - type: related
+    target: K3162
+    note: "dim ker B の全データ (q ≤ 71 で例外 {11,17,41,59}・他 0)。TS2 の Δ 二分法の突合せ対象"
+artifacts:
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/check_tau_split.py
+    role: verifier
+    note: "TS0 (S-tau クラス・M-tau クラス内で A_j mod 4 が定数)・TS1 (q≥11 で g(S)=2)・TS2 (Δ≡2 ⟺ dim 0)・TS3 (単一 M-tau 行検定が dim と一致)・TS4 (負の検査: M1/M2 部分セクター和は分解しない)・接線相関 (bulk+tang ≡ g(M) mod 4)。全 8 保存素数で全 PASS"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/tau_split_check.json
+    role: data
+    note: "素数ごとの g(S)・g(M)・Δ・整数クラス値・M1/M2 値・接線相関。ALL_PASS: TS0/TS1/TS2/TS3/TS4/接線相関すべて true"
+date: 2026-12-24
+---
+
+# TAU-SPLIT: M 制限行和の接線ペアセクター型分解
+
+## 主張 (conjectured、8/8 検証)
+
+q ≡ 5 mod 6 (保存素数・3|h) とし、A_j := Σ_{P∈M} E[j][P]
+(混合セクター M への行 j の制限和・K3201 SECTOR-IND の行和)、
+tau_j := 行 j の接線ペア、typ ∈ {S_r, M} は K3199 のセクター型とする。
+
+**TAU-SPLIT**:
+
+1. **(分解)** A_j (mod 4) は typ(tau_j) のみで決まる
+   (S-tau 行全体で一つの値 g(S)、M-tau 行全体で一つの値 g(M))。
+2. **(無条件 S 値)** q ≥ 11 では **g(S) = 2 (mod 4)** が
+   dim ker B の値と無関係に成立 (影例外・dim 0 保存素数の両方で)。
+   q = 5 は唯一の逸脱 (g(S) = 0)。
+3. **(Δ 二分法)** Δ := g(S) − g(M) (mod 4) について
+   **Δ ≡ 2 ⟺ dim ker B = 0**・**Δ ≡ 0 ⟺ 影例外**。
+   q = 5 を含む全 8 保存素数で完全分離。
+4. **(単一行検定)** q ≥ 11 では
+   **dim ker B > 0 ⟺ 任意の単一 M-tau 行 j で A_j ≡ 2 (mod 4)**。
+   S-tau 行は常に 2 なので、K3201 の「全行 ≡ 2」検定は
+   h 行から 1 行 (M-tau 行を 1 つ取るだけ) に縮小される。
+
+### K3201 との関係
+
+SECTOR-IND の「全行 A_j ≡ 2 ⟺ dim > 0」は TAU-SPLIT により
+「S-tau 行は無条件に 2 (q≥11)」+「M-tau 行の値が dim を運ぶ」
+に分解される。影例外では g(M) = 2 = g(S) で 2 つのクラス値が
+合流 (分離の崩壊) し、dim 0 では g(M) = 0 で分離する。
+TAU-SPLIT が証明されれば SECTOR-IND (の行和版) は従属し、
+dim 検定のコストは抽出データから h 個の行和を計算する
+処理から単一行のそれに落ちる。
+
+## 数値検証 (check_tau_split.py → tau_split_check.json・8/8)
+
+| q | dim | g(S) | g(M) | Δ | 備考 |
+|---|-----|------|------|---|------|
+| 5 | 0 | 0 | 2 | 2 | 異常: g(S)=0・g(M)=2 (逆転) |
+| 11 | 2 | 2 | 2 | 0 | 例外 |
+| 17 | 2 | 2 | 2 | 0 | 例外 |
+| 23 | 0 | 2 | 0 | 2 | |
+| 29 | 0 | 2 | 0 | 2 | |
+| 41 | 2 | 2 | 2 | 0 | 例外 |
+| 59 | 4 | 2 | 2 | 0 | 例外 |
+| 71 | 0 | 2 | 0 | 2 | |
+
+- TS0 (分解): 8/8。クラス内の整数値は複数あるが mod 4 で一意
+  (例: q=59 S-tau 行の整数値 {−10,−2,2,6} はすべて ≡ 2)。
+- TS1: q ≥ 11 の 7 素数すべてで g(S) = 2。
+- TS2: Δ ≡ 2 は dim 0 の 4 素数 (5,23,29,71) ちょうど、
+  Δ ≡ 0 は例外 4 素数 (11,17,41,59) ちょうど。
+- TS3: 単一 M-tau 行検定が 7/7 (q≥11) で dim と一致。
+- **TS4 (負の検査)**: M をパートナーセクターで M1/M2 に割った
+  部分和は typ(tau_j) で分解しない (8/8 で非定数)。
+  分解はフル M でのみ成立し、M1-M2 キャンセルが必要。
+- **接線相関**: M-tau 行では A_j = bulk_j + tang_j
+  (bulk_j := Σ_{P∈M∖{tau_j}} E[j][P] は奇 (自明: |M|−1 個の ±1 和)・
+  tang_j = ±1) で、クラス定値性は
+  **tang_j ≡ g(M) − bulk_j (mod 4)** という非自明な mod-4 相関を
+  強制する (8/8 で成立)。S-tau 行の bulk は偶 (自明) かつ ≡ 2
+  (非自明)。
+
+## q=5 異常についての作業仮説 (未解決・記録)
+
+q=5 は (i) |S_r| = 1 を持つ唯一の保存素数 (|S_r| = h/3 で
+次小は q=11 の 2)、(ii) d = ncls − 1 を持つ唯一の素数
+(K3197 の ξ=1 集合が空という特異ケースと同源)。どちらが
+g(S)=0・g(M)=2 の逆転を説明するか (あるいは両方か) は未決。
+Δ ≡ 2 (dim 0 側) は q=5 でも保たれているため、TS2 の Δ 二分法
+は q=5 を含めて 8/8 で例外なし。
+
+## 証明ルートのメモ (未解決)
+
+1. **単一セクター類和構造**: 各 M ペアはセクター r+1 に類を
+   ちょうど 1 個持つので
+   **A_j = Σ_{c ≡ r+1 (mod 3)} E[j][pair_of(c)]**
+   (ペア持ち上げ c ↦ E[j][pair_of(c)] の単一セクター類和)。
+   これは SECTOR-ZEROSUM (proved) の証明ステップ 3 と同じ
+   構造 (tP の M 和 = セクター r+1 の類和) であり、持ち上げ
+   関数が文字和として閉じれば等比級数 (ζ³ ≠ 1) が効く。
+   注意: S_r 制限和も (係数 2 で) セクター r の類和だが、
+   こちらは typ(tau_j) で分解しない (TS4 と同型の非対称性)。
+   したがって行閉形式の行因子は M 列で typ(tau_j) 依存に、
+   S_r 列ではより細かい行依存に落ちる必要がある。
+2. **行因子候補**: proved 済み rank-1 閉形式の行因子は
+   (−1)^{cls(Y₁^a)} (K3195 CPP-SEC) と (−1)^{[crossed_a]}
+   (K3197 COMP-RANK)。cls・crossed と typ(tau_a) の相関が
+   TAU-SPLIT 機構の第一候補 (未検証)。
+3. **前提**: E[j][P] の成分閉形式 (T3-CF チェーン・並走レーン) の
+   完成がおそらく必要。接線エントリ E[j][tau_j] = tang_D[0] は
+   行ごとに特殊で、接線相関 (bulk + tang ≡ g(M)) の証明には
+   接線列の閉形式 (TAN-CF・K3196 で computed) の proved 化が要る。
+
+## 限界
+
+- TAU-SPLIT は conjectured (8/8・保存素数 q ≤ 71)。全称主張しない。
+  q = 83, 89, 101, ... での追試は stack4 抽出 (K3198 §5) と
+  同時に実行可能 (単一行検定なので抽出後の検定コストは軽い)。
+- TS3 の単一行検定は TAU-SPLIT (1)(2) を仮定しての帰結。
+  単一行だけで dim を主張する場合はこの依存を明示すること。
+- 整数レベルのクラス値 (A_j の整数そのもの) には構造主張しない
+  (mod 4 のみ)。エントリは ±1 (q ≤ 71 の抽出データで確認)。

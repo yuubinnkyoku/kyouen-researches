@@ -22,6 +22,9 @@ relations:
   - type: related
     target: K3177
     note: "NEG-pair s(pair(c)) = pair(c+h)。s はセクター型を保存 (E3K-S (3)・proved) ため、1_M は s 不変 (1_M(s(P)) = 1_M(P))。kernel が s 不変 (T3-INV/K3184 ライン) であれば 1_M の kernel 所属は s と両立する"
+  - type: related
+    target: K3202
+    note: "TAU-SPLIT による精密化 (後追い出版): 行和 A_j = Σ_M E[j] (mod 4) は行の接線ペア tau_j のセクター型のみで決まり、S-tau 行は q≥11 で無条件に ≡ 2。本項目の「全行 ≡ 2」検定は「任意の単一 M-tau 行 ≡ 2」に縮小される (TS3)"
 artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/check_sector_ind.py
     role: verifier
@@ -138,3 +141,16 @@ sel/u 分岐込み) なので、T3-CF チェーン (K3195/K3196/K3197・
 - SI1b の定数 2 は行 j=0 の値由来 (|M| と E[0] の M 制限の
   −1 個数で決まる)。「2」という値そのものに普遍的意味は
   主張しない (行間の一致が本質)。
+
+## 追記 (同セッション後半3): TAU-SPLIT による精密化 (K3202)
+
+本項目の行和 A_j = Σ_{P∈M} E[j][P] を行の接線ペア tau_j の
+セクター型別に再集計すると、**A_j (mod 4) は typ(tau_j) のみで
+決まる** (8/8)。q ≥ 11 では S-tau 行 (tau_j ∈ S_r) は
+**dim と無関係に常に ≡ 2** で、影例外との差は M-tau 行の値
+(g(M) = 2 ⟺ 例外・g(M) = 0 ⟺ dim 0) に集中する。
+Δ := g(S) − g(M) ≡ 2 ⟺ dim 0 (q=5 込み)・Δ ≡ 0 ⟺ 例外。
+したがって「全行 ≡ 2」検定は「任意の単一 M-tau 行 ≡ 2」に
+縮小される (ただし TAU-SPLIT の分解を仮定)。
+詳細・検証 (TS0-TS4) は K3202 と
+check_tau_split.py → tau_split_check.json。
