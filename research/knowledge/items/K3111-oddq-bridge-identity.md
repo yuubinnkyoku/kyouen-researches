@@ -17,7 +17,7 @@ relations:
   note: K3099 の watch item「A²+BC と t²−N(m²) の平方類の正確な関係は未証明」を閉じる(χ_q(t²−N(m²))=−χ_q(A²+BC)、すなわち t²−N(m²)=4D²(A²+BC) で 4D² は固定非平方)。線レベル二分法として K3099 Lemma TWIN の別形を与える
 - type: related
   target: K3109
-  note: K3109(接線 t 値予想)を仮定すると K3077 Thm SZ + 本恒等式から K3099 のペアレベル Lemma TWIN が条件的に従う(相互クロスチェック路線)
+  note: K3109(接線 t 値定理、2350z に proved)と合わせて K3077 Thm SZ + 本恒等式から K3099 のペアレベル Lemma TWIN が従う(独立別証明路線として完成)
 artifacts:
 - path: research/experiments/oddq-bridge-2215z-20261223/notes/bridge-proof.md
   role: proof-note
@@ -67,9 +67,9 @@ $$t(\ell)^2 - N(m^2) = 4D^2(A^2 + BC)$$
 
 - デッキ係数の同定は Grassmann 関係 BNu=An+CNv(2次元ベクトルの
   標準恒等式)が K3077 デッキ D1 と一致することで確認済み。
-- K3109(接線 t 値予想)を仮定すると、K3077 Thm SZ + 本恒等式から
-  K3099 のペアレベル Lemma TWIN が条件的に再導出される
-  (K3099 自身の証明は独立・不要)。
+- K3109(接線 t 値定理、2350z に proved)により、K3077 Thm SZ +
+  本恒等式 + K3109 から K3099 のペアレベル Lemma TWIN が再導出される
+  (第2独立証明。K3099 自身の直接証明とは独立のルート)。
 - 数値検証は q≤31(全 M-対 rep 線)・q≤17(全非拡散 rep 線)で
   100% 成立。証明は有限計算に依存しない。
 - 当初仮番号 K3108 で公開したが、2210z レーンの再採番済み項目

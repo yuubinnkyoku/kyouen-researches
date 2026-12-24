@@ -7,7 +7,7 @@ topics: [geometry, number-theory]
 aliases:
 - Lemma MU (mu = zeta^d): the partner-class constant of K3071 equals zeta^d = conj(m^2)/m^2 (proof: d = Klog(tau^2) mod (q+1) gives (tau^2)^{q-1} = zeta^d = conj(m2)/m2); hence Tr(m2 zeta^j) = Tr(m2 zeta^{d-j}) (orbit-constant trace), and the trace fibers on the norm-1 torus are exactly the quadric-pair orbits {j, d-j}: three distinct torus elements with equal trace would put two of them on an affine line meeting the nondegenerate conic N(x)=x^{1+q}=1 in >=3 points, impossible (on the line the norm is a genuine quadratic in the parameter). Consequences: t_P = Tr(m2 zeta^{i(P)})/2 (trace form of the K3071 formula) and the h values t_P are distinct (R4, alternative to the K3071 s+mu/s injectivity)
 - Lemma TWIN (quadratic characterization): with N = N(m^2) = m2*conj(m2) in GF(q): (i) chi_q(t^2-N) = -1 implies t is an asymmetric value (the roots v = t +- s of v^2-2tv+N have s = tau_K*c for a nonsquare discriminant, conj(s) = -s, so N(v) = N and v = m2*u with u in the torus); (ii) N is a NONSQUARE (if N were a square, t = +-sqrt(N) would give two extra asymmetric values via v = t, contradicting the h distinct t_P; counting uses the classical Jacobi sum sum_x chi(x^2-c) = -1, c != 0, already used in K3071); (iii) chi_q(t^2-N) = +1 implies t is a twin (an asymmetric t would force the discriminant 4(t^2-N) to be a square and v in GF(q), making N = v^2 a square). So twins = {chi_q(t^2-N) = +1} (count (q-1)/2) and asymmetric = {chi_q(t^2-N) = -1} (count h), square-free
-scope: 全奇素数 q、W(3,q) ノルム模型の非拡散 M-対。証明は初等(円錐交点計数 1 つ・古典的指標和 1 つ)で有限計算に依存しない。A²+BC(K3077 デッキ対合判別式)と t²−N(m²) の平方類の正確な関係は本項目では証明しない(watch item)。
+scope: 全奇素数 q、W(3,q) ノルム模型の非拡散 M-対。証明は初等(円錐交点計数 1 つ・古典的指標和 1 つ)で有限計算に依存しない。A²+BC(K3077 デッキ対合判別式)と t²−N(m²) の平方類の正確な関係は本項目では証明しない(K3111 で閉じ済み)。
 evidence: research/experiments/oddq-twin-char-2115z-20261223/(キット一式・英語証明 notes/twin-quadratic.md)。機械検証 verify_cl_theorem.py の P1-P4 が本項目本体: q∈{3,5,7,11,13,17,19,23} フル PASS、q∈{29,37} ライト PASS(P1-P7・P11)。P5-P11 は並走 2100z 出版の CL 定理成分の独立実装による再検証。zkill の sigma_t 表(σ=−1 ⟺ 双璧、q≤31)とも整合。
 relations:
 - type: refines
@@ -15,7 +15,7 @@ relations:
   note: t_P のトレース閉形式・μ=ζ^d の同定・R4(t_P distinct)の別証明。Thm 4.1 の双璧集合 GF(q)∖{t_P} を2次指標 χ_q(t²−N(m²)) で明示化
 - type: related
   target: K3077
-  note: Thm SZ(双璧 ⟺ デッキ対合楕円型 ⟺ A²+BC 非平方)の t 値レベル対応。σ と χ_q(t²−N) の符号対応は zkill sigma_t 表で q≤31 にわたり観測済みだが、平方類の正確な関係式は未証明
+  note: Thm SZ(双璧 ⟺ デッキ対合楕円型 ⟺ A²+BC 非平方)の t 値レベル対応。σ と χ_q(t²−N) の符号対応は zkill sigma_t 表で q≤31 にわたり観測済み。平方類の正確な関係式は K3111 で証明済み(χ_q(t²−N(m²))=−χ_q(A²+BC))
 - type: related
   target: K3079
   note: CL 分類の m=h 解族 y(t)=1−ρχ_q(t−t*) は双璧 t* で添字づけられる。本項目がその添字集合を明示的に特徴づける
@@ -62,7 +62,9 @@ K3071 Thm 4.1 は非拡散 M-対 ↔ t ∈ GF(q) の全単射を確定し、非�
 - 双璧個数 (q−1)/2・非対称個数 h が、K3071 の計数と独立に
   指標和から落ちる。
 - K3077 Thm SZ との接続: 線レベルでは双璧 ⟺ A²+BC 非平方(楕円型)。
-  t レベルでは双璧 ⟺ t²−N 平方。両者の平方類の正確な関係式は
-  watch item(zkill の sigma_t 表で q≤31 まで符号一致を観測)。
+  t レベルでは双璧 ⟺ t²−N 平方。両者の平方類の正確な関係式は K3111 で閉じ済み
+  (t²−N(m²)=4D²(A²+BC)、4D² は固定非平方)。K3109(2350z proved)
+  経由の第2独立証明ルートも完成(K3077 Thm SZ + K3111 + K3109 ⟹
+  Lemma TWIN)。
 - CL(K3079、2100z で証明済み)の m=h 解族の添字である双璧集合が、
   本項目で初めて明示的に書けた。
