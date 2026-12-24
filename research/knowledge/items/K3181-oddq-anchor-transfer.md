@@ -2,7 +2,7 @@
 id: K3181
 title: "ANCHOR-TRANSFER バンドル (奇数qノルム模型・asym行): Y-アンカー統一半ビット公式（secant+tangent、tangent C≠0 は proved）・ρ-アンカースワップ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a（σ ∈ {id,swap}、不変積 χ(κ₁κ₂) = −1、parallel 変種は q=17 で初出現）・RHO-TRANSFER E[ρa][P] = χ(−1)(−1)^{m+isB+flip}χ(κ₁(a))v̂_a(ê)u[P]^{ε₂}（E の ρ 行を行 a のチャート関数から再構成、導出+全件検証）・T3-RANK1（T3 = E[a][sP]·E[ρa][P] が rank-1、q≤23）と UW (K3179) への含意ルート・ディスク法則 γ_q = −χ(−2)・EPS-XOR。検証は7素数 q=5..23 全主張 0 失敗"
 kind: proposition
-status: proved (UNIF-HALFBIT tangent C≠0 = VIETA退化極限+TANSEC、secant = K3176) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結、T1c = ディスク法則+t恒等式から導出) + computed (ANCHOR-SWAP・T3-RANK1・EPS-XOR・ディスク法則χレベル・γ_q閉形式の検証 q=5..23)
+status: proved (UNIF-HALFBIT tangent C≠0 = VIETA退化極限+TANSEC、secant = K3176) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結、T1c = ディスク法則+t恒等式から導出、EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出) + computed (ANCHOR-SWAP・T3-RANK1・ディスク法則χレベル・γ_q閉形式の検証 q=5..23)
 topics: oddq, cprime, quadratic-character, involution, half-bit, anchor, chart, rank-one
 aliases: [UNIF-HALFBIT, ANCHOR-SWAP, RHO-TRANSFER, T3-RANK1, T3-UW, EPS-XOR, DISC-LAW-GAMMA, parallel-variant]
 relations:
@@ -28,6 +28,9 @@ artifacts:
   - path: research/experiments/oddq-anchor-transfer-1100z-20261224/outputs/anchor_transfer.json
     role: data
     note: "7素数の失敗数（全 0）・κ/σ/ξ/γ_q 表・435 transfer エントリ"
+  - path: research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/check_xi_closed_form.py
+    role: verifier-addendum
+    note: "ξ(P) 閉形式 [(P+h) mod ncls < (d-P-h) mod ncls] と outputs の ξ 表の照合（51ペア 0 不一致）"
   - path: research/experiments/oddq-anchor-transfer-1100z-20261224/notes/notes-1100z.md
     role: proof-notes
     note: "UNIF-HALFBIT tangent 証明（VIETA 退化極限 y₀ = ∓s/α）、TRANSFER 導出（随伴恒等式+extフリップ+χ(κ₂) = −χ(κ₁)）、γ_q = −χ(−2)、残課題"
@@ -88,9 +91,15 @@ TRANSFER により証明負担は (i) ANCHOR-SWAP、(ii) T1c、
 Δ_c(a) = 0 ⟺ t_a + t(c) = 0、χ(Δ_c(a)) = γ_q·(−1)^c·χ(t_a+t(c))、
 **γ_q = −χ(−2)**（7素数全一致: 5,7,13,23 で +1、11,17,19 で −1）。
 
-### EPS-XOR（computed）
+### EPS-XOR（derived from T1c + computed 検証）
 
 ε₁(a,sP) ⊕ ε₂(ρa,P) = ξ(P)（P のみの関数、q≤23 で 0 失敗）。
+**閉形式（addendum）**: ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls]
+（ξ(P) = 1 ⟺ ペア P の代表類の s-像がペア sP の代表類）。
+T1c を2回適用するだけで導出できる（notes §6.1、QED）:
+c_{sP}(a) = ext_P(ρa)+h と ε₂ の場合分けで、両ケースの XOR が
+同じ比較式に帰着する。check_xi_closed_form.py が ξ 表と閉形式を
+照合（7素数51ペア、0 不一致）。
 
 ## 検証
 
