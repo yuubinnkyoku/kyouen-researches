@@ -1,0 +1,34 @@
+q=251: dim=2 h=126 q%24=11 f(S)=0 f(M)=0 P1=True P3=True P2'=False mod24=True detC_sf=True v2=2 gap=0 (0.9s) <<< EXCEPTION
+q=257: dim=2 h=129 q%24=17 f(S)=1 f(M)=1 P1=True P3=True P2'=False mod24=True detC_sf=True v2=6 gap=4 (0.9s) <<< EXCEPTION
+q=263: dim=0 h=132 q%24=23 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=0 gap=0 (1.1s)
+q=269: dim=12 h=135 q%24=5 f(S)=1 f(M)=0 P1=True P3=False P2'=True mod24=False detC_sf=False v2=12 gap=0 (1.1s) <<< EXCEPTION
+q=271: dim=0 h=136 q%24=7 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (1.2s)
+q=277: dim=0 h=139 q%24=13 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (1.2s)
+q=281: dim=2 h=141 q%24=17 f(S)=1 f(M)=1 P1=True P3=True P2'=False mod24=True detC_sf=False v2=6 gap=4 (1.3s) <<< EXCEPTION
+q=283: dim=0 h=142 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (1.3s)
+q=293: dim=0 h=147 q%24=5 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=False v2=0 gap=0 (1.4s)
+q=307: dim=0 h=154 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (1.5s)
+q=311: dim=0 h=156 q%24=23 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=0 gap=0 (1.5s)
+q=313: dim=0 h=157 q%24=1 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (1.7s)
+q=317: dim=0 h=159 q%24=5 f(S)=1 f(M)=0 P1=True P3=True P2'=False mod24=True detC_sf=False v2=0 gap=0 (1.7s)
+q=331: dim=0 h=166 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (1.8s)
+q=337: dim=0 h=169 q%24=1 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (1.9s)
+q=347: dim=2 h=174 q%24=11 f(S)=1 f(M)=1 P1=True P3=True P2'=True mod24=True detC_sf=True v2=2 gap=0 (2.0s) <<< EXCEPTION
+q=349: dim=0 h=175 q%24=13 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (2.2s)
+q=353: dim=2 h=177 q%24=17 f(S)=0 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=False v2=4 gap=2 (2.1s) <<< EXCEPTION
+q=359: dim=0 h=180 q%24=23 f(S)=0 f(M)=1 P1=True P3=True P2'=False mod24=True detC_sf=True v2=0 gap=0 (2.2s)
+q=367: dim=0 h=184 q%24=7 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (2.4s)
+q=373: dim=8 h=187 q%24=13 f(S)=None f(M)=None P1=False P3=False mod24=False detC_sf=False v2=8 gap=0 (2.5s) <<< EXCEPTION
+q=379: dim=0 h=190 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (2.6s)
+q=383: dim=0 h=192 q%24=23 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=0 gap=0 (2.6s)
+q=389: dim=4 h=195 q%24=5 f(S)=0 f(M)=1 P1=True P3=False P2'=False mod24=False detC_sf=False v2=4 gap=0 (2.7s) <<< EXCEPTION
+q=397: dim=0 h=199 q%24=13 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (2.9s)
+q=401: dim=2 h=201 q%24=17 f(S)=0 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=2 gap=0 (3.1s) <<< EXCEPTION
+-> /home/user/work/census_251_400_rerun.json
+EXCEPTIONS: [251, 257, 269, 281, 347, 353, 373, 389, 401]
+mod-24 heuristic violations: [269, 373, 389]
+P2' violations (3|h only): [251, 257, 281, 317, 359, 389]
+P1 violations (3|h only): []
+P3 violations (3|h only): [269, 389]
+gap not in {0,2}: [257, 281]
+det E = 0 (U1 violation): []
