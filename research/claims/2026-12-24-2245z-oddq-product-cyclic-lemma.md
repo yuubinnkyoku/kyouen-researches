@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2245z — CRT 積符号補題 (E_m × E_n は cyclic・定義集合 = 軸の補集合 ∪ {0}) proved + (5,3)(7,3)(7,5) computed 検証 + q=89 Melas-even 強制の抽象化 (K3222)
 
-## Status: OPEN
+## Status: CLOSE (2026-12-24 fetch-back 検証済み: 出版 9 ファイルすべて remote main と byte-exact 一致・commit 624ae02d)
 
 ## セッション
 
