@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: 75bb19669ed96b0dd5f78cedd8ab51e6baf88607)
 ---
 id: K3162
 title: C'行列E_qの0/1コア還元 (Lemma CR) — det E = ±2^(h-1) det C (proved)、dim ker B ≤ v2(det C) (等号は q≤53 で計算・q=59 で最初の反例 4≠6)
@@ -28,6 +27,9 @@ relations:
   - type: related
     target: K3178
     note: "SNF(M'_q) 完全表 (0930z)。q=59 は SNF = [1^26,2,2,17900,17900] で CR3 ギャップの正体は e2=[1,1,2,2]。正しい一般関係の候補は CR3-K 予想 (dim ker B=2k ⟹ v2(det C)=k(k+1))。q=61 行も追加 (dim ker B=0・v2=0)"
+  - type: related
+    target: K3198
+    note: "q=71 の抽出 (1550z・lite3/fast3 スタック)。det C_71 = 658825² = (5²·19²·73)²・dim ker B = 0 で CR3 等式は q=61・71 で復帰。SNF(C_71) = [1^31, 95, 95, 6935, 6935] で非単元不変因子 4 個・(a,a,ab,ab) 型 (q=59 と同型・γ=δ ペアが 2 レベルで保存)"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_core.py
     role: verifier
@@ -68,6 +70,12 @@ artifacts:
   - path: research/experiments/oddq-snf-wlaw-0930z-20261224/outputs/cprime_core_q61.json
     role: data
     note: "q=61 抽出結果 (0930z・extract_q59.py 61): det E = −92596321994670080, det C = 5·4153², dim ker B = 0, CR3 = True, 抽出 2120s・peak RSS 919MB"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/cprime_core_q71.json
+    role: data
+    note: "q=71 抽出結果 (1550z・lite3/fast3): det E = −2^35·658825², det C = 658825² = (5²·19²·73)², dim ker B = 0, CR3 = True, 抽出 310s・peak RSS 698MB"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/snf_Mp_q71.json
+    role: data
+    note: "SNF(M'_71) = [1^31, 95, 95, 6935, 6935] (1550z・2実装一致、95=5·19, 6935=5·19·73、全不変因子が奇数)"
 date: 2026-12-24
 ---
 
@@ -109,18 +117,20 @@ det C が出る。∎
   v2(det C) ∈ {0, 2, 6} で dim ker B ∈ {0, 2, 4} — v2(det C) は
   dim ker B と同じ偶数性を持つが等しくはない)。
 
-## 有限データ (computed, q ≤ 59)
+## 有限データ (computed, q ≤ 71)
 
 det C_q = 1, 1, 1, −4, −3, 4, −9, 49, −125, 9409(=97²), 326041(=571²),
 322580 (=2²·5·127²), −1121481 (=−1059² = −(3·353)²),
 2719201 (=1649² = 17²·97²), 3403108807 (=7·17²·1297² = 7·22049²),
 1281640000 (=2^6·5^4·179² = **35800²・完全平方**)、
-86237045 (=5·4153²・非平方)
-(q = 3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61)。
-dim ker B = v2(det C) は q ≤ 53 で成立、**q=59 で反例 (4 ≠ 6)**
-(core_all.json・cprime_core_q47/53/59.json)。
-det E = ±2^(h-1) det C も全 q ≤ 59 で厳密に成立 (CR2)。
-v2(det E) = (h−1) + v2(det C) (q ≤ 59)、Lemma SNF 不等式
+86237045 (=5·4153²・非平方)、
+434050380625 (=658825² = (5²·19²·73)²・完全平方)
+(q = 3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61,71)。
+dim ker B = v2(det C) は q ≤ 53 で成立、**q=59 で反例 (4 ≠ 6)**、
+q=61・q=71 では 0 = 0 で復帰
+(core_all.json・cprime_core_q47/53/59/61/71.json)。
+det E = ±2^(h-1) det C も全 q ≤ 71 で厳密に成立 (CR2)。
+v2(det E) = (h−1) + v2(det C) (q ≤ 71)、Lemma SNF 不等式
 v2(det E) ≥ (h−1) + dim ker B は q=59 で初めて厳密不等号
 (35 ≥ 33)。
 
@@ -189,13 +199,14 @@ det C_q の極端な小ささ (q=37 で 0/1 Hadamard 型上界より 13.3 桁小
   4475 = 5²·179 などのパターン。97 は q=29,47 に、17 は q=47,53 に、
   179 は q=59 に現れる。q=13,29,41,53 は「単一小素数因子 × 平方」形
   (3, 5, 5, 7)、q=59 は完全平方)。
-- dim ker B の一般則は未解決。影例外は {11, 17, 41, 59} (q ≤ 61)。
+- dim ker B の一般則は未解決。影例外は {11, 17, 41, 59} (q ≤ 71)。
   **CR3 等式 dim ker B = v2(det C) は q=59 で反例** — 正しい一般関係の
   候補は CR3-K 予想 (K3178): dim ker B = 2k のとき v2(det C) = k(k+1)・
   e2 = [1,1,..,k,k] (k ≤ 2 の全データに適合)。E3K 予想 (K3163) では
   dim ker B = 2k。
-- q=71 (h=36, 3|h) が次の抽出ターゲット (E3K 予想 k=0・CR3-K も
-  v2(det C)=0 を予測)。ただし現スタックではメモリ超過の見込み
-  (q=61 で peak 919MB・memcg 1.09GB、q=71 は更に 1.15-1.25×)。
+- q=71 (h=36, 3|h) は抽出済み (1550z・lite3/fast3 スタック・K3198):
+  dim ker B = 0・det C = 658825² で E3K・CR3-K の k=0 予測が的中。
+  次のターゲット q=83 (mod-24 陽性予測) は lite3/fast3 では OOM
+  (線構築で memcg 1040MB 到達)・stack4 が必要 (K3198)。
 - サイズ相当基準線との比較は heuristic。基準線自体の有限サンプル
   (300/点) を増やすこと。

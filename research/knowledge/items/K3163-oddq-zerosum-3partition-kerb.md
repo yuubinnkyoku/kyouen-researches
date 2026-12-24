@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: 5d50ca7f05840dcad8a3b3c321cedacc08381e31)---
+---
 id: K3163
 title: ker Bと零和ブロック構造: full-liftは正準分割ただ1個 (q=41で39824分割)、q=59はdim 4でE_3⊕E_3・6原子分割 (s適合・4例)
 kind: proposition
@@ -27,6 +27,12 @@ relations:
   - type: related
     target: K3184
     note: "全称化の未証明ステップ s(ker2 B(E))=ker2 B(E) は T3-INV で T3-RANK1 への proved 含意に確定 (1200z・T3-RANK1 は q<=61 全15保存素数で 0 失敗検証・UW 単独では不十分は h=4 完全列挙の抽象反例で確定)。full-lift 一意性 (q=41 exact) と合わせ正準分割の s 適合性は T3-RANK1 の条件付き系"
+  - type: related
+    target: K3198
+    note: "q=71 (h=36, 3|h) の抽出: dim ker B = 0 で E3K の k=0 予測が的中 (1550z)。影例外は q ≤ 71 で {11,17,41,59} のまま"
+  - type: related
+    target: K3199
+    note: "E3K-S 予想: 正準原子分割のセクター純度・トリプル 1S+2M・s 型保存 (4/4 検証)。背景定理 SECTOR-ZEROSUM (proved) は S_r/M の tP 零和を ker B と無関係に保証"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_blocks.py
     role: verifier
@@ -63,6 +69,15 @@ artifacts:
   - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/analyze_ker_q59.py
     role: verifier
     note: "q=59 ker 構造の全検証 (原子分割・E_3⊕E_3一致・s作用)"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/cprime_core_q71.json
+    role: data
+    note: "q=71 (h=36, 3|h) の dim ker B = 0 の確認データ (1550z・lite3/fast3抽出)"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/atoms_all.json
+    role: data
+    note: "4 影例外の原子リスト・s 作用 (1550z・E3K-S 検証の基礎データ)"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/sector_analysis.json
+    role: data
+    note: "SZ1-SZ5: セクター分解・零和・E3K-S 原子型 (1550z・ALL PASS)"
 date: 2026-12-24
 ---
 
@@ -81,7 +96,8 @@ mod 4 で互いに合同。
 dim ker2 B(E_q) = 2 となるのは q ∈ {11, 17, 41}、
 **dim 4 は q = 59 (0830z 抽出・最初の dim-4 例)**
 (q=23,29,47,53 は 0 — q=47,53 は 0630z GF4Lite 抽出)。
-影例外素数は q ≤ 59 で {11, 17, 41, 59}。
+影例外素数は q ≤ 71 で {11, 17, 41, 59} (q=71 は 1550z 抽出で
+dim ker B = 0・K3198)。
 ker B ≠ 0 のとき、基底 2 ベクトルのサポートはいずれもサイズ 2h/3、
 共通部分は h/3 で、T を 3 つの零和ブロック (和 ≡ 0 mod q、サイズ h/3)
 に分割する:
@@ -167,11 +183,16 @@ ker2 B(E_q) ≅ (E_3)^k (dim ker B = 2k は常に偶数)、T は
 3k 個の零和ブロック (サイズ h/(3k)) の k トリプル分割。
 必要条件 3k | h。データ: 非例外は k=0、q=11,17,41 は k=1
 (ブロック h/3)、q=59 は k=2 (ブロック h/6=5)。
-予測: q=71 (h=36) は k=0、q=83 (h=42) は k∈{1,2}、
-q=89 (h=45) は k∈{1,3}。
-heuristic 備考 (9 データ点): 影例外 {11,59} ≡ 11 (mod 24)、
-{17,41} ≡ 17 (mod 24)、3|h 非例外 {5,23,29,47,53} は全て
-≡ 5 or 23 (mod 24)。
+予測: q=71 (h=36) は k=0 (**的中・1550z 抽出・K3198**)、
+q=83 (h=42) は k∈{1,2}、q=89 (h=45) は k∈{1,3}。
+heuristic 備考 (10 データ点): 影例外 {11,59} ≡ 11 (mod 24)、
+{17,41} ≡ 17 (mod 24)、3|h 非例外 {5,23,29,47,53,71} は全て
+≡ 5 or 23 (mod 24) (71 ≡ 23)。
+さらに **E3K-S 予想 (K3199・conjectured・4/4)**: 原子分割は
+類円 mod-3 セクター構造 (保存ペア S_r・混合ペア M) と整合し、
+各原子はセクター純・各トリプルは 1S+2M・s は型を保存。
+背景定理 SECTOR-ZEROSUM (K3199・proved) は Σ_{S_r} tP = Σ_M tP = 0
+を ker B と無関係に全保存素数で保証する。
 
 ## 補助データ (computed)
 
@@ -180,7 +201,9 @@ heuristic 備考 (9 データ点): 影例外 {11,59} ≡ 11 (mod 24)、
   q=53 (h=27) は 0630z の GF4Lite 抽出で dim ker B = 0 と判明し
   4・5 例目**)。**q=59 (h=30) は 3|h で影例外 (dim 4)** —
   23/29/47/53 の連続は q=59 で終了。
-- 次の 3|h テストは q=71 (h=36) (K3164・E3K 予想では k=0)。
+- q=71 (h=36) は抽出済み (1550z・K3198): dim ker B = 0 で E3K の
+  k=0 予測が的中。次の 3|h テストは q=83 (h=42・k∈{1,2})。
+  lite3/fast3 スタックでは OOM (stack4 が必要・K3198)。
 - 予想 (未証明、q=11,17,41 で確認): dim ker B = 2 かつ正準分割が
   T の分割 (A⊔B⊔C=T、サイズ h/3) をなすとき、正準分割の各ブロック
   は零和。

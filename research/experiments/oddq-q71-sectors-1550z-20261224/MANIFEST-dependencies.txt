@@ -1,0 +1,26 @@
+# Dependency scripts (not included in this kit; byte-identical copies exist in
+# research/experiments/oddq-cprime-core-0400z-20261224/scripts/ and
+# research/experiments/oddq-neginv-q59-0830z-20261224/scripts/).
+# Local sha256 verified against the repo copies.
+#
+# gf4_lite3.py / extract_q71.py / verify_stack3.py import:
+64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e  oddq_norm_model.py [oddq-cprime-core-0400z-20261224]
+e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65  oddq_norm_model_fast.py [oddq-cprime-core-0400z-20261224]
+d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61  oddq_census_q19.py [oddq-cprime-core-0400z-20261224]
+7fe7e995b5caa43adc99c2d1c0b69f668355f8868c5fb6afeee2c0b397e69d7c  cprime_data.py [oddq-cprime-core-0400z-20261224]
+8e562ba1200b8468f1e62c3860dd622d6e2716d2c0274f3e58cdf00e95f99aa7  cprime_core.py [oddq-cprime-core-0400z-20261224]
+f26a9e2702db6872986d51ba58092f1f9e90ec2aae4440e41ceeaae5520003f4  oddq_census_lowmem.py [oddq-neginv-q59-0830z-20261224]
+707128d6cb84df2e74c3d61aaee66158a0440d2732110e3441d7bfa8f4a5d1ed  gf4_lite2.py [oddq-neginv-q59-0830z-20261224]
+7074f297967e7ca6447233eec93c474a424473e1066b69cb88cb3f6812056ab9  build_geometry_fast2.py [oddq-neginv-q59-0830z-20261224]
+# analyze_q71_post.py / verify_sectors.py / analyze_atoms.py import:
+c9173fddb34ed32a28722e20b50849c50b301a5ade1466d3dc5955d0bfa53ac5  cprime_gram.py [oddq-cprime-core-0400z-20261224]
+101fde80317f3cccd5482524708e6b951f5fa548a407ff3a0e6caab4e646c53d  cprime_shadow_kernel.py [oddq-cprime-core-0400z-20261224]
+c82fa695e5b21766aae5af7ee7eb30cf7a2d9c432094a6d170531b479ce516e2  cprime_full.py [oddq-cprime-core-0400z-20261224]
+32511e140d5eb94c0f91223c45222d02de192c3cc8593f338385aea142dbf18e  cprime_snf_core.py [oddq-cprime-core-0400z-20261224]
+# verify_stack3.py V3 comparison driver (0830z kit, reused unchanged):
+research/experiments/oddq-neginv-q59-0830z-20261224/scripts/extract_q59.py  (run as: python3 scripts/extract_q59.py <q>)
+# Input data JSONs (published in earlier kits, byte-exact):
+#   outputs/cprime_small.json, cprime_big.json [oddq-cprime-core-0400z-20261224]
+#   outputs/ext_seq.json (q=41,43) [oddq-cprime-core-0400z-20261224]
+#   outputs/cprime_data_q59.json, outputs/ker_structure_q59.json
+#     [oddq-neginv-q59-0830z-20261224] (analyze_atoms.py が ker 構造を読む)
