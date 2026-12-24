@@ -1,0 +1,58 @@
+# serves-verify-56097.txt -- independent verification of the 7626 closure
+# claim's serves_classes statements (2140z xcheck host, 2026-12-24)
+#
+# Claim under test (research/experiments/n11-7626-battery-0510z-20261223/claim.md,
+# Closure 1940z section):
+#   - WIN witness 56097: serves_classes {7626} only, no dual-closure partner
+#   - the 4 dual-service keys 169215/274962/250354/272612 all measured LOSS(2)
+#
+# Evidence basis: published u62 children CSV
+# research/experiments/n11-next-bracket-r6-u61-bandscan-0900z-20261222/output/band-scan-u62/next-bracket-children-r6-u62.csv
+# fetched byte-exact on this host: git blob sha1 121584c039ce3b9c59ef7c7f2942ebcf45587347
+# (matches repo listing), sha256 a1a7bdf603c1bd93a202ed464f5174509c9b5ab6c21a5bfcf5aaf1b9f81df6c0
+# (matches the kit MANIFEST-sha256 line; CRLF restored after LF-normalizing fetch,
+# 663,972 B, 12,083 lines).
+#
+## 1. keys-7626.txt reproduction (independent re-extraction on this host)
+$ awk -F',' '$6 ~ /(^| )7626( |$)/ {print $2, $3, $4}' next-bracket-children-r6-u62.csv
+-> byte-exact equal to published input/keys-7626.txt (62 lines, diff empty).
+sha256(input/keys-7626.txt) = 879c403b94f2db341810f38d01c023718277af89fd2c54514d7780ddaf53c423
+(matches the 0510z stake claim).
+
+## 2. 56097 row (single-service check)
+row (priority,s5_index,key,legal,serves_count,serves_classes,serves_unknown_counts,is_winchild): 4861,56097,1152921783918133248:0,78,1,7626,62,0
+key uniqueness: 1 row(s) with key 1152921783918133248:0
+battery keys file row: 56097 1152921783918133248:0 78
+-> serves_count=1, serves_classes='7626' exactly: SINGLE-SERVICE. No second-class
+   closure partner for the WIN witness. Claim VERIFIED.
+
+## 3. class-7626 service composition
+rows serving 7626 (word match): 62
+single-service (serves_classes=='7626'): 58
+dual-service: 4
+dual-service rows:
+  s5_index=274962 key=1152921783783915520:262144 legal=90 serves_classes="7626 9274"
+  s5_index=250354 key=1152921783783915552:0 legal=102 serves_classes="7626 13170"
+  s5_index=272612 key=1152921783783981056:0 legal=104 serves_classes="7626 10502"
+  s5_index=169215 key=1153484733737336832:0 legal=102 serves_classes="4508 7626"
+
+## 4. dual-service LOSS(2) cross-check vs published costchild-verdict-7626.csv
+(fetched byte-exact, git blob sha1 238cb2f60c2690127ca4bae52f128ee7c668193c)
+169215: 2,11030824,2,13215003 identical  <- also identical to the 4508 battery's
+         costchild-verdict-4508.csv row (same raws reused, per the 0510z stake claim)
+274962: 2,4028503,2,4638806 identical
+250354: 2,8548889,2,10100954 identical
+272612: 2,5283919,2,6227358 identical  <- already recorded as pre-measured LOSS(2)
+         in the 10502 battery claim (1523z)
+-> all 4 dual-service keys LOSS(2) in the battery CSV: claim VERIFIED.
+   No second-class closure via them (9274/13170/10502/4508 inherit LOSS child
+   verdicts only; adoption-pending scratch, adjudication is the chain owner's).
+
+## 5. 274934 (the battery's INDET key) also single-service
+row: 666,274934,1152921504606847008:17196908544,106,1,7626,62,0
+
+## Conclusion
+- Both terminal-signal keys of the 7626 battery (WIN 56097, INDET 274934) are
+  single-service to class 7626; the 4 dual-service keys are all LOSS(2).
+- Measurements only: 11x11 empty board UNKNOWN (unchanged), verdicts NOT consumed,
+  56097 stays adoption-pending (ifadopted_r6 projection input).

@@ -123,3 +123,56 @@ kit itself.)
   deeper budget or a different technique; it is the deepest INDET
   observed in the u62-band batteries so far (30M gate + 30M third +
   60M third all cap-limited).
+
+## Addendum-2 (2140z, same session): 274934 200M supplement - first resolution signal, pair-identical LOSS at 89.7M nodes
+
+- The 60M supplement left 274934 INDET (runlimit:cap 60,000,001). The
+  next disclosed escalation step is a 200M supplementary third pair
+  (scripts/supp200_274934.sh, same engine sha pin as
+  measure_one_7626.sh): **A200/B200 pair-identical LOSS (result=2,
+  reason=clean) at 89,673,482 nodes - resolved well below the
+  200,000,000 cap** (ttHits 42,985,314, ttOverwrites 85,479,178,
+  wall 264.0/263.3 s, 22:08:47Z-22:17:35Z,
+  output/supp/third-274934-200m.txt, output/supp200-run.log).
+- This is the FIRST non-INDET signal for the battery's only INDET key:
+  the third lane resolves it as LOSS between the 60M and 200M caps.
+  The gate lane record stands unchanged (gate INDET @15M/@30M).
+- scripts/supp200_projection.py re-implements the build_verdict_7626.py
+  extraction rules with one more disclosed escalation step (200M) and
+  prints the projected verdict row for 274934
+  (output/supp200-projection.txt): verdict 0 (gate INDET@30M,
+  unchanged), third_verdict 2, third_nodes 89,673,482,
+  third_cap 200000000, pair identical, note
+  third-INDET-at-60M-escalated-200M-supp. The published
+  build_verdict_7626.py is NOT modified (kit scripts stay byte-exact
+  from the published battery kit).
+- The published costchild-verdict-7626.csv row INDET@30M stands
+  unchanged: this is a supplement and a projection only, NOT a verdict.
+  All rows stay adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's alone. 11x11 empty board stays UNKNOWN.
+
+## Addendum-3 (2140z, same session): serves_classes independent verification (56097 single-service)
+
+- The 1940z closure claim states: WIN witness 56097 has serves_classes
+  {7626} only (no dual-closure partner), and the 4 dual-service keys
+  169215/274962/250354/272612 all measured LOSS(2). Both statements
+  are now independently verified on this host against the published u62
+  children CSV (byte-exact fetch: git blob sha1 121584c039ce...,
+  sha256 a1a7bdf6... per the band-scan kit MANIFEST, CRLF restored;
+  transcript output/serves-verify-56097.txt):
+  - 56097 row: priority 4861, key 1152921783918133248:0, legal 78,
+    serves_count=1, serves_classes='7626' exactly; the key is unique
+    in the CSV; the battery keys-7626.txt row agrees. The
+    keys-7626.txt extraction filter reproduces the published file
+    byte-exact on this host (62 lines, sha256 879c403b...).
+  - class-7626 composition: 62 serving children = 58 single-service +
+    4 dual-service (274962/9274, 250354/13170, 272612/10502,
+    169215/4508); all 4 dual-service rows are LOSS(2) in the battery
+    CSV (169215's raws identical to the 4508 battery row; 272612
+    already recorded as pre-measured LOSS(2) in the 10502 battery
+    claim).
+  - 274934 is also single-service to 7626.
+- Consequence: no second-class closure opportunity exists via the 7626
+  terminal keys (WIN 56097, INDET 274934); classes 9274/13170/10502/
+  4508 inherit LOSS child verdicts only (adoption-pending scratch,
+  adjudication is the chain owner's).
