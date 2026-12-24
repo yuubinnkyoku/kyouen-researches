@@ -1,0 +1,22 @@
+Dependencies of oddq-census-ext-251-401-20261224 (sha256 verified):
+
+1. light_cprime.py (O(q^2) light extractor, published as
+   research/experiments/oddq-light-census-2100z-20261224/scripts/light_cprime.py
+   in commit 8ca715f2, K3210)
+   sha256: 22862850f19a0919fdc54c631bafdb924ce22b51b56b417bfdbdea479bd9d79c
+   local copy /home/user/work/light_cprime.py is byte-exact (verified).
+
+2. census_3_250.json (q<=250 census, published as
+   research/experiments/oddq-light-census-2100z-20261224/outputs/census_3_250.json
+   in commit dfd86b65, K3211)
+   sha256: d83d72ff05aa36d678ee759b3f5ee2b29e801f69ace62950cdb2992e3dd72f78
+   local copy /home/user/work/census_3_250.json is byte-exact (verified).
+   Used only for the combined 78-prime law scans (mod-24 forward,
+   U1, P2'/P3/E3K/gap violator sets); the 251-401 extension itself
+   is self-contained in this kit.
+
+No other inputs. All scripts are deterministic pure Python 3 (no
+numpy/sympy). verify_census.py re-derives everything from extract_light
+and the census JSON; katom_weights.py / verify_katom_types.py /
+verify_relation_code.py re-derive kernel and patterns from
+extract_light independently.
