@@ -9683,6 +9683,46 @@ def gate_fourth_cumulants():
     return {"count": 715, "min_Haar": 57, "min_q2": "1561/256"}
 
 
+def gate_coxeter_action_profiles():
+    """Cyclic action profiles of C13, C12, C14 (K3124)."""
+    import json
+    with open(os.path.join(OUT, "coxeter_action_profiles.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    p = d["profiles"]
+    gate("COXPROF/C13_lines_12_12_3_sixers_12x6_sixerline_12x36",
+         all(ch.values())
+         and p["C13"]["lines27"]["cycle_type"] == [12, 12, 3]
+         and p["C13"]["sixers72"]["cycle_type"] == [12] * 6
+         and p["C13"]["sixerline432"]["cycle_type"] == [12] * 36
+         and p["C13"]["tri45"]["cycle_type"] == [12, 12, 6, 6, 4, 4, 1]
+         and ch["C13_lines_12_12_3"] and ch["C13_sixers_12x6"]
+         and ch["C13_sixerline_12x36"]
+         and ch["C13_tri_12_12_6_6_4_4_1"],
+         [p["C13"]["lines27"]["cycle_type"],
+          p["C13"]["sixers72"]["cycle_type"]])
+    gate("COXPROF/C14_all_9_except_tri45_9_4_3_3",
+         d["C14_non9_sets"] == {"tri45": {"3": 3, "9": 4}}
+         and p["C14"]["lines27"]["cycle_type"] == [9, 9, 9]
+         and ch["C14_all_9_except_tri45"] and ch["C14_lines_9x3"],
+         [d["C14_non9_sets"]])
+    gate("COXPROF/C12_square_C13_same_orbits_lines_ds_tri",
+         ch["C12_is_square_of_C13_cyclewise"]
+         and ch["C13_C14_same_orbits_lines_ds_tri"]
+         and ch["C12_orbits"]
+         and [p["C13"][S]["orbit_count"] for S in
+              ("lines27", "ds36", "tri45")] == [3, 4, 7]
+         and [p["C14"][S]["orbit_count"] for S in
+              ("lines27", "ds36", "tri45")] == [3, 4, 7],
+         [[p["C13"][S]["orbit_count"] for S in
+           ("lines27", "ds36", "tri45")],
+          [p["C14"][S]["orbit_count"] for S in
+           ("lines27", "ds36", "tri45")]])
+    return {"C13_orbits": [3, 4, 7, 6, 13, 18, 31, 13, 36, 36],
+            "C14_free_except_tri45": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10452,6 +10492,7 @@ def main():
     higher_cumulants_out = gate_higher_cumulants()
     c12_c13_c14_coxeter_regular_out = gate_c12_c13_c14_coxeter_regular()
     fourth_cumulants_out = gate_fourth_cumulants()
+    coxeter_action_profiles_out = gate_coxeter_action_profiles()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10768,6 +10809,7 @@ def main():
         "higher_cumulants": higher_cumulants_out,
         "c12_c13_c14_coxeter_regular": c12_c13_c14_coxeter_regular_out,
         "fourth_cumulants": fourth_cumulants_out,
+        "coxeter_action_profiles": coxeter_action_profiles_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

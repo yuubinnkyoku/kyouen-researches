@@ -1,0 +1,5 @@
+C13 [3, 4, 7, 6, 13, 18, 31, 13, 36, 36]
+C12 [5, 8, 13, 12, 25, 36, 61, 25, 72, 72]
+C14 [3, 4, 7, 8, 15, 24, 39, 15, 48, 48]
+C14 non9: {'tri45': {'3': 3, '9': 4}}
+checks: {'C13_lines_12_12_3': True, 'C13_sixers_12x6': True, 'C13_sixerline_12x36': True, 'C13_tri_12_12_6_6_4_4_1': True, 'C14_all_9_except_tri45': True, 'C14_lines_9x3': True, 'C13_C14_same_orbits_lines_ds_tri': True, 'C12_orbits': True, 'C12_is_square_of_C13_cyclewise': True}

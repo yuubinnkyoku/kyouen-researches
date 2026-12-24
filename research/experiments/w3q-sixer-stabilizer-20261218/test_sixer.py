@@ -6841,6 +6841,36 @@ class FourthCumulantsTests(unittest.TestCase):
             "811530")
 
 
+class CoxeterActionProfilesTests(unittest.TestCase):
+    """Cyclic action profiles of C13, C12, C14 (K3124)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "coxeter_action_profiles.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_C13_profiles(self):
+        p = self.d["profiles"]["C13"]
+        self.assertTrue(all(self.d["checks"].values()))
+        self.assertEqual(p["lines27"]["cycle_type"], [12, 12, 3])
+        self.assertEqual(p["sixers72"]["cycle_type"], [12] * 6)
+        self.assertEqual(p["tri45"]["cycle_type"],
+                         [12, 12, 6, 6, 4, 4, 1])
+
+    def test_C14_free_except_tri45(self):
+        d = self.d
+        self.assertEqual(d["C14_non9_sets"], {"tri45": {"3": 3, "9": 4}})
+        self.assertEqual(d["profiles"]["C14"]["lines27"]["cycle_type"],
+                         [9, 9, 9])
+
+    def test_square_and_same_orbits(self):
+        d = self.d
+        self.assertTrue(d["checks"]["C12_is_square_of_C13_cyclewise"])
+        self.assertTrue(d["checks"]["C13_C14_same_orbits_lines_ds_tri"])
+        self.assertEqual(d["profiles"]["C12"]["lines27"]["orbit_count"], 5)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

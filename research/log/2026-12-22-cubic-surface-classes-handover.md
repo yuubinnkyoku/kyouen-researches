@@ -2506,3 +2506,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: 高次 cumulants 全正の一般証明, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 45 / 410–412): Coxeter / regular9 の作用プロファイル
+
+詳細ログ: `research/log/2026-12-24-coxeter-action-profiles.md`。
+
+- K3124: C13=Coxeter orbit数 [3,4,7,6,13,18,31,13,36,36]; C12=Coxeter²
+  [5,8,13,12,25,36,61,25,72,72]; C14=regular9 は tri45 以外 free (all 9),
+  tri45 のみ 9⁴3³; C13/C14 same orbit counts on lines/ds/tri。
+- 新ゲート COXPROF/* 3 → **944 ゲート / 621 テスト** (0 failed, OK)。
+- 残り: Coxeter/regular orbit の幾何応用, 11 incidence maps 部分代数,
+  e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

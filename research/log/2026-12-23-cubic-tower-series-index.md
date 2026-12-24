@@ -629,3 +629,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `CUMUL4/*` (3) → **941 ゲート 0 失敗 / 618 テスト OK**。
 詳細ログ `2026-12-24-mixed-fourth-cumulants.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 45 / 410–412): Coxeter / regular9 の作用プロファイル
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3124](../knowledge/items/K3124-coxeter-regular-action-profiles.md) | computation | computed | **Coxeter/regular9 profiles**: C13 orbit数 [3,4,7,6,13,18,31,13,36,36]; C14 free except tri45 9⁴3³; C13/C14 same orbits lines/ds/tri |
+
+新ゲート `COXPROF/*` (3) → **944 ゲート 0 失敗 / 621 テスト OK**。
+詳細ログ `2026-12-24-coxeter-action-profiles.md`。
