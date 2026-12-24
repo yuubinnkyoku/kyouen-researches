@@ -32,3 +32,12 @@ f1922332e8e166e41736048f8424698baeba7a6e134745c7520b6dd69a1dc6d9  mod6_orbits.py
 # analyze_q89_post.py shakeout uses cprime_data_q83.json / cprime_data_q59.json
 # and cross-checks atoms against atoms_all.json (published entries are
 # canonical and are NOT rewritten by the merge; only missing entries are added).
+#
+# q=89 extraction follow-up (same session): the merge added the "89" entry
+# only. The five published entries (11,17,41,59,83) are byte-identical to
+# the repo copy above (verified by full-entry comparison against the
+# q83-stack4 kit's atoms_all.json at fetch time). The extended file lives
+# in THIS kit at outputs/atoms_all.json:
+#   sha256 5a5339e9d9626b7b0b83de9e9d83325e3931ba4bc90d152f7499f700936e7dba
+# The canonical repo copy in oddq-q83-stack4-1730z-20261224/outputs/
+# is left unchanged (2f133d0f...).
