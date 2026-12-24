@@ -1,0 +1,33 @@
+# oddq-kapscale-1308z dependencies (not vendored in this kit)
+# Lineage: oddq-cprime-core-0400z-20261224 -> oddq-anchor-transfer-1100z-20261224
+#          -> oddq-anchorinv-1330z-20261224 -> oddq-s2phase-1308z-20261224
+#          -> oddq-c2b-1308z-20261224 -> this kit
+# Module dependencies (scripts resolve them via sys.path 'scripts';
+# copy them into scripts/ before running):
+scripts/oddq_norm_model.py    <- oddq-cprime-core-0400z-20261224/scripts/
+  sha256 64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+  (matches the published kit blob; local run copy sha256-verified
+   identical at publish time)
+scripts/oddq_norm_model_fast.py <- oddq-cprime-core-0400z-20261224/scripts/
+  sha256 e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65
+  (same kit; local run copy identical)
+scripts/oddq_census_q19.py    <- oddq-anchorinv-1330z-20261224/scripts/
+  repo blob sha256 d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61
+  local run copy sha256 7823898485501a0ca8270a104d98228ebd6fa929391390e9a6d63bae64cab99b
+  (2-byte transcription difference; all 51 census row records
+   cross-checked field-by-field against the published
+   anchor_invariants.json, functionally equivalent for this kit)
+scripts/probe_t3proof.py      <- oddq-anchor-transfer-1100z-20261224/scripts/
+  sha256 0e832b95f1a5a8e54a07b8a00b950e766850e0a70508917ff8a4381466b81942
+  (matches the published kit blob; local run copy identical)
+# Data dependency: none. kap_scale_q5-23.json is generated from the
+# model directly; row invariants were additionally cross-checked
+# against the published anchor_invariants.json (51/51 fields match).
+# Proof-ingredient dependencies (proved statements, not files):
+#   PHI-EQV, D-FORM, KAP-PROD, S-CHI, FIXED-CHAR  <- K3187
+#   ANCHOR-PHASE, S-SIGN, PAR-CHAR, S2-MASTER (s^2 = A^2 on C=0 rows)
+#                                              <- K3188
+#   C2b-ALL (chi(kappa1*kappa2) = -1 all pair types), CHI-ETA
+#                                              <- K3189
+# Conventions and definitions: notes-1100z.md section 0 (chart det
+# kdet, split coordinates, tau_K = g2^h, eta = tau_K^2, chN = chi(-1)).

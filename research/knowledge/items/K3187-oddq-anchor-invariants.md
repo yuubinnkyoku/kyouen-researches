@@ -12,6 +12,9 @@ relations:
   - type: related
     target: K3189
     note: "残課題 §10-2（混合ペアを含む全ペアタイプの C2b）は K3189 C2b-ALL で閉鎖。§10 の残りは κ₁ 単独の値公式（§10-4）のみ。χ(η) = −1 補題（CHI-ETA）も K3189 で proved"
+  - type: related
+    target: K3190
+    note: "残課題 §10-4（κ₁ 単独の値公式）に構造的進展: K3190 KAP-SCALE により κ₁ の値は行内スカラー kap_i ∈ GF(q)* と既知定数 N(g2) の既知冪に完全分解され、未知は行あたり1ビット u_a = χ(kap₁^a) に純化（閉鎖ではない）。行内スカラー積の閉形式 kap₁kap₂ = W·P/g2^{c₁+c₂}（KAP-PROD-R）と純行不変量 χ-恒等式 χ(r_a)χ(r_{ρa})(−1)^{w₁+w₂} = −1（SCALE-C2B）も K3190"
   - type: proves
     target: K3181
     note: "1100zノート§8残課題1「ANCHOR-SWAPの証明」の存在部を解決（κ_i ∈ GF(q)* の存在）。C2b χ(κ₁κ₂) = −1 は行不変量の χ-恒等式 χ(det^a·det^{ρa}) = +1(crossed)/chN(parallel) に簡約され、C≠0–C≠0 ペアでは S2-LAW + T-NEG により自動成立（q≡3 mod 4 では crossed 強制）。混合ペアを含む全ケースは K3189 C2b-ALL で proved。残る: κ₁ の値公式"
@@ -144,3 +147,12 @@ S2-LAW は K3188 で記号証明付き、C2b は K3189 で手証明付き）。
 4. κ₁ 単独の値の公式（RHO-TRANSFER の χ(κ₁) 因子。積公式は KAP-PROD
    で値が決まるが、κ₁ 単独はクラスシフトを超える本物の K レベル情報）。
    **§10 の残課題はこれのみ**（チャート rank-1 恒等式は 1100z §8-4 側）。
+   **K3190 KAP-SCALE で進展（未閉鎖）**: κ₁ の値は行内スカラー
+   Y_i = kap_i·g2^{c_i}（kap_i ∈ GF(q)*、PHI-EQV の節分解）を用いて
+   κ₁ = (kap_1^{ρa}/kap_2^a)·N(g2)^{w₁}（swap; id は同側、
+   w₁ = (c₁^{ρa}−c₂^a−h)/(q+1) ∈ ℤ ラップ、χ(N(g2)) = −1）に完全分解
+   され、行内スカラー積には閉形式 kap₁kap₂ = W·P/g2^{c₁+c₂}（Y-PROD
+   Y₁Y₂ = W·C²/A² から）、χ-恒等式 χ(r_a)χ(r_{ρa})(−1)^{w₁+w₂} = −1
+   （SCALE-C2B）が従う。未知は行あたり1ビット u_a = χ(kap₁^a) =
+   χ(N(Y₁^a))·(−1)^{c₁^a} に純化（18因子行不変量プールの ≤3 因子積
+   では表せない、computed 負探索）。
