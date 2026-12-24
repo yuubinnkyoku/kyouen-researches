@@ -1,0 +1,65 @@
+{
+ "q": 73,
+ "h": 37,
+ "d": 21,
+ "ncls": 74,
+ "detC": 154128346707,
+ "detC_factorization": {
+  "3": 1,
+  "226663": 2
+ },
+ "snf_C_nonunit": [
+  226663,
+  679989
+ ],
+ "detMp": 154128346707,
+ "detMp_eq_pm_detC": true,
+ "snf_Mp_nonunit": [
+  226663,
+  679989
+ ],
+ "snf_Mp_e2": [
+  0,
+  0
+ ],
+ "dim_ker_B": 0,
+ "v2_detC": 0,
+ "CR3": true,
+ "CR3K_k": null,
+ "ker": {
+  "dim_ker_B": 0,
+  "note": "trivial kernel; no atom structure"
+ },
+ "GF2": {
+  "P1_factorization": false,
+  "S_r_size": 12,
+  "f_S": 0,
+  "f_M": 0,
+  "P2_pinned_S": false,
+  "P3_dim_flip": false
+ },
+ "TAU": {
+  "g_S": 1,
+  "g_M": 1,
+  "delta_mod4": 0,
+  "TS0_factorization": false,
+  "TS1_S_unconditional2": false,
+  "TS2_delta_dichotomy": false,
+  "TS3_single_Mrow_test": true,
+  "TS4_subsectors_dont_factor": true,
+  "tangent_bulk_correlation": false
+ },
+ "DIVISOR": {
+  "pass_set": [
+   1,
+   2,
+   37
+  ],
+  "expected_set": [
+   1,
+   2,
+   37
+  ],
+  "converse_ok": true
+ }
+}

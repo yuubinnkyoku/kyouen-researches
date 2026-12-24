@@ -1,0 +1,27 @@
+# Dependency data (published inputs, byte-exact copies from the kits
+# listed in brackets; local sha256 verified against each kit's
+# MANIFEST-sha256 at fetch time).
+#
+# verify_q89_independent.py inputs:
+8e630defd378a9ddc912b4343c54b77115d2b9e227524016059a4834322a9ba7  cprime_small.json [oddq-q83-stack4-1730z-20261224]
+6eee2b0e3032bd3cb477cb5fb6e45a8d3195715e2286119075afced312502451  cprime_data_q59.json [oddq-q83-stack4-1730z-20261224]
+8bd72357624550f7340045f7427e48fb647b700ed6ed687bfa801025446f5d76  cprime_data_q67.json [oddq-q83-stack4-1730z-20261224]
+026619bde213f64e3cecf72c4e5c9e6bec58694485af679feef9b851d7495942  cprime_data_q71.json [oddq-q83-stack4-1730z-20261224]
+4350b09c39c78d3618ac283e6986695cb01d3a34c4431e6e011841092a553270  cprime_data_q83.json [oddq-q83-stack4-1730z-20261224]
+22f301717245bbb768495fc5297b0b646b7c24cdc87542db6b8cc249065010c3  cprime_data_q89.json [oddq-q89-fast5-1730z-20261224]
+59e0590b858807668b9bfa0cd2245e5d05538002145303c509892ac7095b6a34  cprime_core_q89.json [oddq-q89-fast5-1730z-20261224]
+08fae55ffb25355bae84b81d847d9c0b91f66ae46217e74e3591aff67a309692  q89_post.json [oddq-q89-fast5-1730z-20261224]
+5a5339e9d9626b7b0b83de9e9d83325e3931ba4bc90d152f7499f700936e7dba  atoms_all.json [oddq-q89-fast5-1730z-20261224]
+#
+# compare_q7379.py inputs (published 1850z stack4 extractions):
+ce99ec35f6d4fc5c2a48d48d6c19924435a59d82a590e73a4ce32d7adfbbb6ef  pub1850_cprime_data_q73.json [oddq-u1-holes-1850z-20261224/outputs/cprime_data_q73.json]
+a3becaaea6138e29ab1913fe5eb1f407632d45003af359f49cc5a05e0667013e  pub1850_cprime_data_q79.json [oddq-u1-holes-1850z-20261224/outputs/cprime_data_q79.json]
+6fac9a6b028d785eb7e6fb1955b0215eca7482ab92b069baa735c208b6ce12fe  pub1850_q73_post.json [oddq-u1-holes-1850z-20261224/outputs/q73_post.json]
+3d8239ec329e9b8114f19c7c5b7d9b9af105161055b60ffdd00b2dce1db90b59  pub1850_q79_post.json [oddq-u1-holes-1850z-20261224/outputs/q79_post.json]
+65e84a7e3e59cedcc63e1a21a18b15a554b7aae8919ae731a282bf8c664af615  pub1850_divisor_orbits_q73.json [oddq-u1-holes-1850z-20261224/outputs/divisor_orbits_q73.json]
+e50937178d4c2584252293bc6b8d26e9b1d77315c4431fe6beefbffc45f5ed4b  pub1850_divisor_orbits_q79.json [oddq-u1-holes-1850z-20261224/outputs/divisor_orbits_q79.json]
+#
+# This session's own outputs (fast5 re-extractions, not dependencies):
+#   cprime_data_q73/79.json, cprime_core_q73/79.json, q73/79_post.json,
+#   extract_q7379_fast5.log, verify_q89.json, compare_q7379.json
+# (sha256 in MANIFEST-sha256)

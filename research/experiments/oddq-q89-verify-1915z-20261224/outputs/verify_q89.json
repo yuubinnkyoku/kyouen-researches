@@ -1,0 +1,474 @@
+{
+ "validation": [
+  {
+   "q": 11,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 13,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 17,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 19,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 59,
+   "dim_match": true,
+   "detC_match": true,
+   "snfMp_match": true,
+   "ok": true
+  },
+  {
+   "q": 67,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 71,
+   "dim_match": true,
+   "detC_match": true,
+   "snfMp_match": true,
+   "ok": true
+  },
+  {
+   "q": 73,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 79,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "ok": true
+  },
+  {
+   "q": 83,
+   "dim_match": true,
+   "detC_match": true,
+   "snfC_match": true,
+   "snfMp_match": true,
+   "ok": true
+  }
+ ],
+ "q89": {
+  "q": 89,
+  "h": 45,
+  "d": 53,
+  "ncls": 90,
+  "dim_ker_B": 6,
+  "detC": 41870839749152000,
+  "detMp": -41870839749152000,
+  "detMp_eq_pm_detC": true,
+  "snf_C_nonunit": [
+   2,
+   2,
+   2,
+   2,
+   22877620,
+   114388100
+  ],
+  "snf_Mp_nonunit": [
+   2,
+   2,
+   2,
+   2,
+   22877620,
+   114388100
+  ],
+  "snf_Mp_e2": [
+   1,
+   1,
+   1,
+   1,
+   2,
+   2
+  ],
+  "v2_detC": 8,
+  "CR3": false,
+  "atoms": {
+   "atom_sets": [
+    [
+     0,
+     23,
+     60
+    ],
+    [
+     1,
+     22,
+     61
+    ],
+    [
+     2,
+     21,
+     62
+    ],
+    [
+     3,
+     20,
+     63
+    ],
+    [
+     4,
+     19,
+     64
+    ],
+    [
+     5,
+     18,
+     65
+    ],
+    [
+     6,
+     17,
+     66
+    ],
+    [
+     7,
+     16,
+     67
+    ],
+    [
+     8,
+     15,
+     68
+    ],
+    [
+     9,
+     14,
+     69
+    ],
+    [
+     10,
+     13,
+     70
+    ],
+    [
+     11,
+     12,
+     71
+    ],
+    [
+     24,
+     54,
+     59
+    ],
+    [
+     25,
+     55,
+     58
+    ],
+    [
+     26,
+     56,
+     57
+    ]
+   ],
+   "n_atoms": 15,
+   "sizes": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "zero_columns": [],
+   "partition_T": true,
+   "atom_tsums": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "all_zero_sum": true,
+   "sector_types": [
+    "M",
+    "S",
+    "M",
+    "M",
+    "S",
+    "M",
+    "M",
+    "S",
+    "M",
+    "M",
+    "S",
+    "M",
+    "M",
+    "S",
+    "M"
+   ],
+   "all_pure": true,
+   "n_S_atoms": 5,
+   "n_M_atoms": 10,
+   "s_is_atom_permutation": true,
+   "s_cycle_type": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "ker": {
+   "n_supports": 63,
+   "support_sizes": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    30,
+    30,
+    30,
+    36,
+    36,
+    36,
+    36,
+    36
+   ],
+   "all_zero_sum": true
+  },
+  "SZ4": {
+   "r_star": 1,
+   "S_size": 15,
+   "M_size": 30,
+   "S_sum": 0,
+   "M_sum": 0,
+   "sizes_h_over_3": true,
+   "both_zero_sum": true
+  },
+  "GF2": {
+   "P1_factorization": true,
+   "S_r_size": 15,
+   "f_S": 1,
+   "f_M": 1,
+   "P2_pinned_S": false,
+   "P3_dim_flip": true,
+   "SI0_1M_in_kernel": true
+  },
+  "TAU": {
+   "g_S": 0,
+   "g_M": 0,
+   "delta_mod4": 0,
+   "TS0_factorization": true,
+   "TS2_delta_dichotomy": true,
+   "TS4_subsectors_dont_factor": true
+  },
+  "ATOM_ORBIT": {
+   "orbits_mod6": [
+    [
+     0,
+     5
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "block_sizes": [
+    15,
+    15,
+    15
+   ],
+   "block_sums": [
+    0,
+    0,
+    0
+   ],
+   "all_zero_sum": true,
+   "atom_block_containment": true,
+   "atoms_per_block": [
+    5,
+    5,
+    5
+   ],
+   "s_block_induced": {
+    "0": 2,
+    "1": 1,
+    "2": 0
+   },
+   "s_block_predicted": {
+    "0": 2,
+    "1": 1,
+    "2": 0
+   },
+   "s_block_consistent": true
+  },
+  "DIVISOR": {
+   "pass_set": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    9,
+    10,
+    15,
+    18,
+    30,
+    45
+   ],
+   "expected_set": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    9,
+    10,
+    15,
+    18,
+    30,
+    45
+   ],
+   "converse_ok": true
+  }
+ },
+ "checks": {
+  "dim_ker_B_eq_6": true,
+  "detC_eq_published": true,
+  "detMp_eq_pm_published": true,
+  "snfC_eq_published": true,
+  "snfMp_eq_published": true,
+  "e2_eq_111122": true,
+  "v2_detC_eq_8": true,
+  "CR3_false": true,
+  "CR3K_v2_pred_fails": true,
+  "CR3K_gap_pred_fails": true,
+  "CR3K_e2_pred_fails": true,
+  "published_supports_in_kernel": true,
+  "published_supports_rank_6": true,
+  "atoms_partition_eq_published": true,
+  "atoms_15_size3": true,
+  "atoms_all_zero_sum": true,
+  "atoms_partition_T": true,
+  "sector_purity_5S_10M": true,
+  "s_is_atom_permutation": true,
+  "s_cycle_type_eq_published": true,
+  "published_s_action_consistent": true,
+  "ker_63_supports": true,
+  "ker_all_zero_sum": true,
+  "ker_size_histogram_eq": true,
+  "SZ4": true,
+  "GF2_P1": true,
+  "GF2_fS_fM_eq_1": true,
+  "GF2_P2_falsified": true,
+  "GF2_P3": true,
+  "SI0_1M_in_kernel": true,
+  "TAU_gS_gM_eq_0": true,
+  "TAU_TS0": true,
+  "TAU_TS2": true,
+  "TAU_TS4": true,
+  "ATOM_ORBIT_blocks_15_zerosum": true,
+  "ATOM_ORBIT_atoms_per_block_555": true,
+  "ATOM_ORBIT_s_block": true,
+  "DIVISOR_pass_eq_proper_divisors": true,
+  "DIVISOR_pass_eq_published": true,
+  "detE_eq_published": true,
+  "CR2_ratio": true,
+  "functional_triples_eq_0": true
+ },
+ "all_validation_ok": true,
+ "n_checks_pass": 42,
+ "n_checks_total": 42
+}

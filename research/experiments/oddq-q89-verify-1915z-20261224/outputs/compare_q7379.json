@@ -1,0 +1,65 @@
+{
+ "73": {
+  "data_deep_equal_time_stripped": true,
+  "n_pairs": 37,
+  "n_sec": 1332,
+  "mine": {
+   "detE": "10591619335889828708352",
+   "detC": "154128346707",
+   "dim_ker_B": 0,
+   "CR3": true,
+   "factorization_detC": {
+    "3": 1,
+    "226663": 2
+   },
+   "extract_time_s": 278.7,
+   "peak_rss_mb": 418
+  },
+  "post": {
+   "detC_match": true,
+   "snf_C_nonunit_match": true,
+   "snf_Mp_nonunit_match": true,
+   "e2_match": true,
+   "v2_match": true,
+   "CR3_match": true,
+   "DIVISOR_pass_match": true,
+   "snf_method_note": {
+    "this_session": "snf_local2 (local Smith over Z/p^E)",
+    "published": "corank-profile (rigorous)"
+   }
+  },
+  "all_ok": true
+ },
+ "79": {
+  "data_deep_equal_time_stripped": true,
+  "n_pairs": 40,
+  "n_sec": 1560,
+  "mine": {
+   "detE": "-147981773692252890230423552",
+   "detC": "-269177278264129",
+   "dim_ker_B": 0,
+   "CR3": true,
+   "factorization_detC": {
+    "257": 2,
+    "63839": 2
+   },
+   "extract_time_s": 371.1,
+   "peak_rss_mb": 540
+  },
+  "post": {
+   "detC_match": true,
+   "snf_C_nonunit_match": true,
+   "snf_Mp_nonunit_match": true,
+   "e2_match": true,
+   "v2_match": true,
+   "CR3_match": true,
+   "DIVISOR_pass_match": true,
+   "snf_method_note": {
+    "this_session": "snf_local2 (local Smith over Z/p^E)",
+    "published": "corank-profile (rigorous)"
+   }
+  },
+  "all_ok": true
+ },
+ "all_ok": true
+}
