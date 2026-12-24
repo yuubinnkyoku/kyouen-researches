@@ -2,7 +2,7 @@
 id: K3193
 title: "T3-CF / PAIR-UW: T3(a,P) = E[a][sP]·E[ρa][P] の明示的 rank-1 閉形式 T3 = χ(κ₁(a))·(−1)^{cls(Y_{σ(2)}^a)+1}·γ_q^{ξ(P)}·(−1)^P·u[P]（行因子=スワップ錨のクラスパリティ、対因子=γ_q^{ξ}·(−1)^P·u[P]。1100z §8-4「チャート rank-1 恒等式」の完全に明示的な形。C5/T3-RANK1 を「rank-1 が存在する」から「因子はこれ」へ強化）・PAIR-UW u[P]·u[sP] = chN·(−1)^{P+sP}（UW ルートの残内容が T3-CF + PAIR-UW の2本に確定: T3(a,P)T3(a,sP) = chN が初等帰結）・BRIDGE（per-class スワップチャート橋、随伴恒等式+ext flip から初等）・SIG（PAIR-UW を C2b proved + 有限符号場合分けに帰着）・ANCHOR-SUM cls(Y₁)+cls(Y₂) ≡ d（K3181 接線類=錨類の系、proved）・XI-INV ξ(sP) = ξ(P)・CPP（§8-4 の正確な定式化）。検証は独立検証器で q=5..23 全 0 失敗（C9 435 + C10/C11/C14 各51 + C12 51行 + C13 102类）"
 kind: proposition
-status: computed (T3-CF 435/435・PAIR-UW 51/51・SIG 51/51・XI-INV 51/51、q=5..23、独立検証器が census/模型から全再計算。γ_q^{ξ(P)} 因子が対依存として実効するのは γ=−1 かつ ξ 混合の q=17,19 のみ——q=11 は ξ≡1 で一様=ゲージ、γ=+1 素数は不変。全称主張はしない。1600z 追記: SIG は K3194 で完全場合分け proved、XI-INV は K3194 で proved、PAIR-UW は K3194 により proved-in-framework に昇格——本項目の computed 部分で残るのは T3-CF 本体のみ) + derived (BRIDGE: 随伴恒等式 det(μx,y) = det(x,μ^q y)・ext flip・スワップ定義から初等、102/102 で値検証。PAIR-UW の導出: BRIDGE + 対類の h シフト（対 sP の類は h シフトで対 P の類）+ case B（cls(Y₁^{ρa}) は ra の接線類ゆえ対 sP の類、K3181 接線類=錨類から定理として成立）+ C2b【proved: K3189】で κ 因子が χ(κ₁κ₂) = −1 に確定し、残るのは有限符号恒等式 SIG の場合分けのみ【1600z: SIG は K3194 で proved、よって PAIR-UW は proved-in-framework】) + proved (ANCHOR-SUM: K3181 UNIF-HALFBIT の「接線類の組 = {cls(Y₁), cls(Y₂)}」【C≠0 は VIETA 鎖、C=0 は K3185/K3186】+ 接線2類が対 τ_a を構成、から従う系。d は奇、τ_a = min(cls(Y₁), d−cls(Y₁))、case B の根拠) + proved-as-implication (T3-CF + PAIR-UW + XI-INV ⟹ C5 + C8: T3(a,P)T3(a,sP) = γ^{ξ(P)+ξ(sP)}·(−1)^{P+sP}u[P]u[sP] = chN。UW (K3179) ルートの残内容は T3-CF + PAIR-UW の2本に確定【1600z: PAIR-UW・XI-INV が K3194 で proved になったので残る open は T3-CF (CPP) の1本のみ】)
+status: computed (T3-CF 435/435・PAIR-UW 51/51・SIG 51/51・XI-INV 51/51、q=5..23、独立検証器が census/模型から全再計算。γ_q^{ξ(P)} 因子が対依存として実効するのは γ=−1 かつ ξ 混合の q=17,19 のみ——q=11 は ξ≡1 で一様=ゲージ、γ=+1 素数は不変。全称主張はしない。1600z 追記: SIG は K3194 で完全場合分け proved、XI-INV は K3194 で proved、PAIR-UW は K3194 により proved-in-framework に昇格——本項目の computed 部分で残るのは T3-CF 本体のみ。1445z 追記: T3-CF の sec-sector（CPP-SEC）は K3195 で proved 化、T3-CF 本体の残りは u-因子の ε₁(a,sP) 依存処理と接線列 isB=1 のみ) + derived (BRIDGE: 随伴恒等式 det(μx,y) = det(x,μ^q y)・ext flip・スワップ定義から初等、102/102 で値検証。PAIR-UW の導出: BRIDGE + 対類の h シフト（対 sP の類は h シフトで対 P の類）+ case B（cls(Y₁^{ρa}) は ra の接線類ゆえ対 sP の類、K3181 接線類=錨類から定理として成立）+ C2b【proved: K3189】で κ 因子が χ(κ₁κ₂) = −1 に確定し、残るのは有限符号恒等式 SIG の場合分けのみ【1600z: SIG は K3194 で proved、よって PAIR-UW は proved-in-framework】) + proved (ANCHOR-SUM: K3181 UNIF-HALFBIT の「接線類の組 = {cls(Y₁), cls(Y₂)}」【C≠0 は VIETA 鎖、C=0 は K3185/K3186】+ 接線2類が対 τ_a を構成、から従う系。d は奇、τ_a = min(cls(Y₁), d−cls(Y₁))、case B の根拠) + proved-as-implication (T3-CF + PAIR-UW + XI-INV ⟹ C5 + C8: T3(a,P)T3(a,sP) = γ^{ξ(P)+ξ(sP)}·(−1)^{P+sP}u[P]u[sP] = chN。UW (K3179) ルートの残内容は T3-CF + PAIR-UW の2本に確定【1600z: PAIR-UW・XI-INV が K3194 で proved になったので残る open は T3-CF (CPP) の1本のみ】)
 topics: oddq, cprime, quadratic-character, anchor, chart, rank-one, uw, pair
 aliases: [T3-CF, PAIR-UW, BRIDGE, SIG, XI-INV, ANCHOR-SUM, CPP]
 relations:
@@ -39,6 +39,9 @@ relations:
   - type: related
     target: K3194
     note: "本項目の残課題1「SIG の場合分けの書き下ろし」が K3194 で完了（SIG proved・XI-INV proved・SAME-HALF 閉形式）。PAIR-UW は proved-in-framework に昇格し、UW ルートの残る open 要素は T3-CF (CPP) の1本のみに確定"
+  - type: related
+    target: K3195
+    note: "本項目の残課題2「CPP の証明」の sec-sector が K3195 で proved（CORE 定理 χ(T·Z̃) = −χ(c*/2) + CPP-SEC: V_a(Q)·(−1)^{ε₁(a,Q)} = C_q·(−1)^{cls(Y₁^a)}·(−1)^Q·(−1)^{[Q>d]}、SEC-CHAR + disc law + N-ANCHOR との合成）。T3-CF 組立の残余は u-因子の ε₁(a,sP) 依存処理と接線列 isB=1 のみ"
 artifacts:
   - path: research/experiments/oddq-t3cf-1500z-20261224/scripts/verify_t3cf.py
     role: verifier
@@ -126,7 +129,11 @@ C9 435・C10 51・C11 51・C12 51行・C13 102类・C14 51、全 0 失敗。
 
 1. ~~SIG の場合分けの書き下ろし~~ **完了（K3194、1600z）**。
    PAIR-UW proved-in-framework・XI-INV proved・SAME-HALF 閉形式。
-2. **CPP の証明**（対チャート積 V_a(Q) の構造、DISC-LAW との関係が
-   有望）。UW ルート唯一の残存 open 要素。
+2. **CPP の証明** — sec-sector は **完了（K3195、1445z）**:
+   V_a(Q)·(−1)^{ε₁(a,Q)} = C_q·(−1)^{cls(Y₁^a)}·(−1)^Q·(−1)^{[Q>d]}
+   （CORE 定理 χ(T·Z̃) = −χ(c*/2) を SEC-CHAR + disc law + N-ANCHOR
+   と合成して proved、C_q := −γ_q·χ(c*/2)）。T3-CF 組立の残余は
+   u-因子の ε₁(a,sP) 依存処理（disc law による CORE 類似の文字評価が
+   有望）と接線列 isB=1 のみ。
 3. RHO-TRANSFER 本体の書き下ろし（BRIDGE はその第1ステップ）。
 4. q=29..47 拡大（γ=−1 素数での T3-CF 追試が特に価値高い）。
