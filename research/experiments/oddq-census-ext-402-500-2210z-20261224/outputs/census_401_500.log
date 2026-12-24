@@ -1,0 +1,25 @@
+q=401: dim=2 h=201 q%24=17 f(S)=0 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=2 gap=0 (2.9s) <<< EXCEPTION
+q=409: dim=0 h=205 q%24=1 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (3.3s)
+q=419: dim=2 h=210 q%24=11 f(S)=1 f(M)=1 P1=True P3=True P2'=True mod24=True detC_sf=True v2=2 gap=0 (3.3s) <<< EXCEPTION
+q=421: dim=0 h=211 q%24=13 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (3.3s)
+q=431: dim=0 h=216 q%24=23 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=0 gap=0 (3.6s)
+q=433: dim=0 h=217 q%24=1 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (3.6s)
+q=439: dim=0 h=220 q%24=7 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (3.6s)
+q=443: dim=2 h=222 q%24=11 f(S)=0 f(M)=0 P1=True P3=True P2'=False mod24=True detC_sf=True v2=2 gap=0 (3.8s) <<< EXCEPTION
+q=449: dim=2 h=225 q%24=17 f(S)=0 f(M)=0 P1=True P3=True P2'=False mod24=True detC_sf=False v2=2 gap=0 (3.9s) <<< EXCEPTION
+q=457: dim=0 h=229 q%24=1 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=False v2=0 gap=0 (4.0s)
+q=461: dim=0 h=231 q%24=5 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=False v2=0 gap=0 (4.4s)
+q=463: dim=0 h=232 q%24=7 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (4.3s)
+q=467: dim=2 h=234 q%24=11 f(S)=1 f(M)=1 P1=True P3=True P2'=True mod24=True detC_sf=True v2=2 gap=0 (4.4s) <<< EXCEPTION
+q=479: dim=0 h=240 q%24=23 f(S)=1 f(M)=0 P1=True P3=True P2'=True mod24=True detC_sf=True v2=0 gap=0 (4.7s)
+q=487: dim=0 h=244 q%24=7 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (5.0s)
+q=491: dim=4 h=246 q%24=11 f(S)=1 f(M)=1 P1=True P3=True P2'=True mod24=True detC_sf=True v2=10 gap=6 (5.1s) <<< EXCEPTION
+q=499: dim=0 h=250 q%24=19 f(S)=None f(M)=None P1=False P3=False mod24=True detC_sf=True v2=0 gap=0 (5.6s)
+-> outputs/census_401_500.json
+EXCEPTIONS: [401, 419, 443, 449, 467, 491]
+mod-24 heuristic violations: []
+P2' violations (3|h only): [443, 449]
+P1 violations (3|h only): []
+P3 violations (3|h only): []
+gap not in {0,2}: [491]
+det E = 0 (U1 violation): []
