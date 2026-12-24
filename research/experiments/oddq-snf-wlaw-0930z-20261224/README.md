@@ -28,6 +28,12 @@
    dim ker2 F = 1・核は全 1 ベクトル、v2(det F) = 1 (q≡5 mod 8) /
    2 (q≡1 mod 8) ⟹ SNF(F) の 2-部は [2] / [4]、
    det F の平方自由核は {2,3} のみ (m ∈ {1,3}・3 は q=37,61)。
+5. **UW 系バンドル (追記・K3180)**: `scripts/uw_corollaries.py` →
+   `outputs/uw_corollaries.json`。UW-X (UW と同値): X[j][P] :=
+   E[j][P]·E[ρj][P] は s-同変 (X[j][sP] = χ(−1)X[j][P])。
+   q≡3 mod 4 系: G[P][sP] = 0・R[j][ρj] = 0・rprod/cprod の
+   χ(2) 法則。q≡1 mod 4 系: RP-FIX・CP-FIX (不動ペア P0・不動行 j0)。
+   全て UW ⟹ 系 として proved、17 素数で 0 失敗。
 
 ## 実行方法
 
@@ -39,6 +45,7 @@
     python3 phi_toolkit.py              # outputs/phi_toolkit.json
     python3 lambda_probe.py             # outputs/lambda_probe.json (q<=19 模型)
     python3 detf_kernel.py              # outputs/detf_kernel.json (追記)
+    python3 uw_corollaries.py           # outputs/uw_corollaries.json (追記)
     python3 scripts/extract_q59.py 61   # q=61 抽出 (0830z キット)
 
 snf_table.py・analyze_wlaw.py は抽出データ JSON
@@ -47,7 +54,8 @@ snf_table.py・analyze_wlaw.py は抽出データ JSON
 phi_toolkit.py は cprime_small/big/q37.json、lambda_probe.py は
 模型構築 (oddq_norm_model_fast) を要求する。detf_kernel.py は
 cprime_full (build_F)・cprime_shadow_kernel (gf2_kernel) と
-q≡1 mod 4 の全抽出データ JSON を要求する。
+q≡1 mod 4 の全抽出データ JSON を要求する。uw_corollaries.py は
+全 17 素数の抽出データ JSON のみを要求する (依存スクリプトなし)。
 
 ## 検証状態
 
@@ -58,5 +66,7 @@ q≡1 mod 4 の全抽出データ JSON を要求する。
 - q=61: 抽出ログ・det E/det C/dim ker B/det F は notes §3。
 - det F kernel: 8/8 素数で dim ker2 F = 1 (全 1 ベクトル)・
   v2 パターン・{2,3} 核。計算観察 (全称主張ではない) は notes §5。
+- UW 系バンドル: UW-X・GRAM-ZERO・RG-ZERO・RP/CP-CHI2・RP/CP-FIX は
+  全て「UW ⟹ 系」として proved (§6)。1 ∈ ker2 F は proved (§5.1)。
 
 詳細は notes/notes-0930z.md。

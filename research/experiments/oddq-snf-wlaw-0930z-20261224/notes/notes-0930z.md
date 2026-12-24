@@ -260,3 +260,50 @@ Corollaries and consequences for the rest of §5:
   q = 1 and 3 mod 4) and carries no information.
   The non-trivial content of §5 is exactly: v2(det F) = 1 + [q = 1 mod 8],
   corank(F mod 2) = 1, and the {2, 3}-supported squarefree kernel of det F.
+
+## §6 UW corollary bundle: UW-X equivalent form + Gram/product laws (addendum 3)
+
+Run: `python3 uw_corollaries.py` (saved extraction data only, all 17 primes).
+Output: `outputs/uw_corollaries.json`. All checks 0 failures.
+
+**UW-X (EQUIVALENT to UW, proved equivalence).** With
+X[j][P] := E[j][P]·E[ρ(j)][P]:
+    X[j][s(P)] = χ(−1)·X[j][P]   for all (j, P).
+Proof of equivalence (elementary ±1 arithmetic):
+X[j][P]·X[j][sP] = w_j(P)·w_{ρj}(P), and UW says w_{ρj} = χ(−1)·w_j with
+w² = 1. So UW-X is literally UW restated in the "cross-row chart" X: the
+matrix X is s-equivariant (s-antisymmetric for q = 3 mod 4, s-symmetric for
+q = 1 mod 4). This reframes the UW proof burden: the λ-probe decomposition
+(linked alignment + aligned-flip parity + misaligned u-compensation, §2) is
+exactly UW-X read in λ-bits. Verified 0/5372 (all 17 primes, tangent
+diagonal included).
+
+**Corollaries for q = 3 mod 4** (s and ρ fixed-point-free, χ(−1) = −1;
+all PROVED as UW implications, all verified 9/9 primes):
+- GRAM-ZERO: the column Gram G = E^T E satisfies G[P][sP] = Σ_j w_j(P) = 0
+  (sum over ρ-orbits: w_j + w_{ρj} = 0).
+- RG-ZERO: the row Gram R = E E^T satisfies R[j][ρj] = Σ_P X[j][P] = 0
+  (sum over an s-transversal: X[j][P] + X[j][sP] = 0 by UW-X).
+- RP-CHI2: row products rprod_j = ∏_P E[j][P] satisfy
+  rprod_{ρj} = χ(2)·rprod_j. Proof: ∏ over an s-transversal T (|T| = h/2)
+  of w_j(P) = rprod_j (each column once), and UW multiplies by
+  χ(−1)^{h/2} = (−1)^{(q+1)/4} = χ(2) for q = 3 mod 4.
+- CP-CHI2: column products cprod_P = ∏_j E[j][P] satisfy
+  cprod_{sP} = χ(2)·cprod_P. Proof: cprod_P·cprod_{sP} = ∏_j w_j(P) = χ(2)
+  (ρ-orbit), and cprod² = 1.
+
+**Corollaries for q = 1 mod 4** (exactly one s-fixed pair P0, one
+ρ-fixed row j0, χ(−1) = +1; all PROVED as UW implications, verified 8/8
+primes, 0/132 each):
+- RP-FIX: rprod_{ρj} = rprod_j · E[j][P0] · E[ρj][P0].
+  Proof: the s-transversal contains P0, which contributes E[j][P0]² = 1,
+  so ∏_{P∈T} w_j(P) = rprod_j / E[j][P0]; UW with χ(−1) = +1 equates the
+  ρj and j versions.
+- CP-FIX: cprod_P · cprod_{sP} = w_{j0}(P).
+  Proof: ∏_j w_j(P) = ∏ over ρ-orbits of (w_j·w_{ρj}) · w_{j0}(P) =
+  χ(−1)^{(h−1)/2}·w_{j0}(P) = w_{j0}(P).
+
+Status: every statement above is a PROVED implication (UW ⟹ corollary);
+UW itself remains conjectural (0 failures q = 3..61, K3179). The corollary
+verification (0 failures across 5372 + 132 + 132 + 9·(h summed) cases) is
+an independent re-confirmation of UW through derived consequences.
