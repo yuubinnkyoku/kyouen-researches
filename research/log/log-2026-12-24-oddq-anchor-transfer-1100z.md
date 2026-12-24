@@ -66,6 +66,21 @@
   閉形式の照合、geometry 再構築不要）、K3181 の EPS-XOR を
   derived に昇格。
 
+## step 6: probe_t3proof.py の欠落発見とvendoring（addendum 2、1130z セッション）
+
+- 新セッションで verifier を再実行しようとしたところ、依存
+  probe_t3proof.py が main 上のどこにも存在しないことが判明
+  （1030z セッションは出版前に終了しており、MANIFEST-dependencies の
+  案内先 neginv-0830z kit にも含まれていない）。つまり 1100z キットは
+  新規 checkout からは実行不可能な状態だった。
+- chi/sqrt_fq を再構築し、sqrt の根規約を出版済み outputs の
+  kappa/sig 表と突き合わせて特定: **q≡3 mod 4 は x^((q+1)/4)、
+  q≡1 mod 4 は min-root（Tonelli-Shanks 後 min(r, q−r)）**。
+  この規約で q ∈ {5,7,11,13,17,19} の全記録（kappa・sig・xi・u・
+  gamma_q・rho・tau_of 込み）が出版済み JSON と byte-exact 一致。
+- scripts/probe_t3proof.py をキットに vendoring、MANIFEST 両方と
+  README を更新。q=23 の再現は別途実行中。
+
 ## 残課題（次回）
 
 1. ANCHOR-SWAP の証明（ρ の幾何的正体、parallel 出現条件の特徴づけ）
