@@ -7497,6 +7497,38 @@ class Ovoid40SubconstituentTests(unittest.TestCase):
                          {"0": 27, "1": 108, "3": 216})
 
 
+class Ovoid40Distance2SchlafliTests(unittest.TestCase):
+    """Distance2 graph of SRG40 = Schlafli minus 9 line-triangles (K3156)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid40_distance2_schlafli_minus_triangles.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_iso_and_stats(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["checks"]["bijection_iso_edges"])
+        self.assertEqual(d["stats_B"]["edges"], 108)
+        self.assertEqual(d["stats_B"]["triangles"], 36)
+        self.assertEqual(d["stats_B"]["traces"], [0, 216, 216])
+
+    def test_groups_and_triangles(self):
+        d = self.d
+        self.assertEqual(len(d["groups_by_plane"]), 9)
+        self.assertEqual(len(d["removed_triangles_lines"]), 9)
+        self.assertTrue(
+            d["checks"]["groups_by_intersection_plane_map_to_the_9_plane_triangles"])
+
+    def test_iso_witness_size(self):
+        iso = self.d["iso_witness_B_vertex_to_line"]
+        self.assertEqual(len(iso), 27)
+        self.assertEqual(sorted(int(x) for x in iso), list(range(27)))
+        self.assertEqual(sorted(iso.values()), list(range(27)))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

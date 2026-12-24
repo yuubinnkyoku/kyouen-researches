@@ -861,3 +861,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40SUB/*` (3) → **1004 ゲート 0 失敗 / 681 テスト OK**。
 詳細ログ `2026-12-25-srg40-subconstituents.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 65 / 452–454): SRG(40) の distance2 graph = Schläfli − 9 line-triangles
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3156](../knowledge/items/K3156-srg40-distance2-schlafli-minus-nine-triangles.md) | computation | computed | **distance2 = Schläfli − 9 line-triangles**: explicit iso; degree8,108 edges,36 triangles; groups→plane triangles; witness 8-cycle+fixed |
+
+新ゲート `GQ40D2SCHLAFLI/*` (3) → **1007 ゲート 0 失敗 / 684 テスト OK**。
+詳細ログ `2026-12-25-srg40-distance2-schlafli.md`。

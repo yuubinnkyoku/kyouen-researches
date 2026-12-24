@@ -14979,10 +14979,61 @@
    ],
    "gate": "GQ40SUB/distance2_common_0x27_1x108_3x216",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "degree": 8,
+     "edges": 108,
+     "traces": [
+      0,
+      216,
+      216
+     ],
+     "triangles": 36
+    },
+    {
+     "degree": 8,
+     "edges": 108,
+     "traces": [
+      0,
+      216,
+      216
+     ],
+     "triangles": 36
+    }
+   ],
+   "gate": "GQ40D2SCHLAFLI/explicit_bijection_and_stats_8_108_36",
+   "ok": true
+  },
+  {
+   "detail": [
+    {
+     "0": 0,
+     "10": 24,
+     "18": 10,
+     "24": 38,
+     "28": 18,
+     "38": 40,
+     "40": 6,
+     "44": 28,
+     "6": 44
+    }
+   ],
+   "gate": "GQ40D2SCHLAFLI/traces_match_and_groups_map_to_plane_triangles",
+   "ok": true
+  },
+  {
+   "detail": [
+    9,
+    9
+   ],
+   "gate": "GQ40D2SCHLAFLI/nine_groups_nine_removed_triangles",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1004,
+ "gates_total": 1007,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17286,6 +17337,10 @@
    "C13",
    "C14"
   ]
+ },
+ "ovoid40_distance2_schlafli": {
+  "distance2": "Schlafli - 9 line-triangles",
+  "spectrum": "8^1,2^12,(-1)^8,(-4)^6"
  },
  "ovoid40_srg": {
   "graph": "SRG(40,12,2,4)",

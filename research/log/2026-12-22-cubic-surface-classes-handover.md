@@ -2820,3 +2820,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
   torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 65 / 452–454): SRG(40) の distance2 graph = Schläfli − 9 line-triangles
+
+詳細ログ: `research/log/2026-12-25-srg40-distance2-schlafli.md`。
+
+- K3156: 27 distance2 ovoids は plane p ごと3個の9 groups; B ≅ Schläfli−9K3
+  (explicit bijection witness); degree8, edges108, triangles36, traces0,216,216;
+  groups は plane triangles に置換 (witness 8-cycle+fixed)。
+- 新ゲート GQ40D2SCHLAFLI/* 3 → **1007 ゲート / 684 テスト** (0 failed, OK)。
+- 残り: canonical bijection, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

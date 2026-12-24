@@ -10462,6 +10462,44 @@ def gate_ovoid40_subconstituents():
     return {"local": "4K3", "distance2": "27,8-reg,108 edges,36 triangles"}
 
 
+def gate_ovoid40_distance2_schlafli():
+    """Distance2 graph of SRG40 = Schlafli minus 9 line-triangles (K3156)."""
+    import json
+    with open(os.path.join(OUT,
+                           "ovoid40_distance2_schlafli_minus_triangles.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40D2SCHLAFLI/explicit_bijection_and_stats_8_108_36",
+         all(ch.values()) and d["distance2_size"] == 27
+         and d["stats_B"] == {"degree": 8, "edges": 108, "triangles": 36,
+                              "traces": [0, 216, 216]}
+         and d["stats_S_minus_tri"] == {"degree": 8, "edges": 108,
+                                        "triangles": 36,
+                                        "traces": [0, 216, 216]}
+         and ch["bijection_iso_edges"]
+         and ch["B_and_S_minus_triangles_deg8_108edges_36tri"],
+         [d["stats_B"], d["stats_S_minus_tri"]])
+    gate("GQ40D2SCHLAFLI/traces_match_and_groups_map_to_plane_triangles",
+         d["stats_B"]["traces"] == d["stats_S_minus_tri"]["traces"]
+             == [0, 216, 216]
+         and ch["traces_match_0_216_216"]
+         and ch["groups_by_intersection_plane_map_to_the_9_plane_triangles"],
+         [d["groups_to_plane_permutation"]])
+    gate("GQ40D2SCHLAFLI/nine_groups_nine_removed_triangles",
+         ch["nine_groups_of_three"] and ch["nine_removed_triangles"]
+         and len(d["groups_by_plane"]) == 9
+         and len(d["groups_mapped_to_plane_lines"]) == 9
+         and len(d["removed_triangles_lines"]) == 9
+         and sorted(int(x) for x in
+                    d["groups_to_plane_permutation"].keys())
+             == sorted(d["groups_to_plane_permutation"].values()),
+         [len(d["groups_by_plane"]),
+          len(d["removed_triangles_lines"])])
+    return {"distance2": "Schlafli - 9 line-triangles",
+            "spectrum": "8^1,2^12,(-1)^8,(-4)^6"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11252,6 +11290,7 @@ def main():
     ovoid_intersections_out = gate_ovoid_intersections()
     ovoid40_srg_out = gate_ovoid40_srg()
     ovoid40_subconstituents_out = gate_ovoid40_subconstituents()
+    ovoid40_distance2_schlafli_out = gate_ovoid40_distance2_schlafli()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11589,6 +11628,7 @@ def main():
         "ovoid_intersections": ovoid_intersections_out,
         "ovoid40_srg": ovoid40_srg_out,
         "ovoid40_subconstituents": ovoid40_subconstituents_out,
+        "ovoid40_distance2_schlafli": ovoid40_distance2_schlafli_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -885,3 +885,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3155: local graph = 4K3; distance2 = 27 vertices, 8-regular, 108 edges,
   36 triangles, common dist {0:27,1:108,3:216}; not SRG。
 - 検証: **1004 ゲート 0 失敗 / 681 テスト OK**; K3155 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 65 / 丸 452–454): SRG(40) の distance2 graph = Schläfli − 9 line-triangles
+
+詳細: `research/log/2026-12-25-srg40-distance2-schlafli.md`。
+
+- K3156: 27 distance2 ovoids は plane p ごと3個の9 groups; B ≅ Schläfli−9K3
+  (explicit bijection witness); degree8, edges108, triangles36, traces0,216,216。
+- 検証: **1007 ゲート 0 失敗 / 684 テスト OK**; K3156 validation エラー 0。
