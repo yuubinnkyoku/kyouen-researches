@@ -10261,6 +10261,34 @@ def gate_tritangent_cliques():
     return {"K3": 270, "K4": 135, "K5": 27, "maximal": "27 K5 = lines"}
 
 
+def gate_gq_ovoids_spreads():
+    """GQ(4,2) ovoids (200, W-orbits 40+160) and no spread (K3147)."""
+    import json
+    with open(os.path.join(OUT, "gq_ovoids_spreads.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQOVOID/200_ovoids_every_line_exactly_once",
+         all(ch.values()) and d["num_ovoids"] == 200
+         and ch["ovoid_count_200"]
+         and ch["all_ovoids_meet_every_line_once"],
+         [d["num_ovoids"]])
+    gate("GQOVOID/W_orbits_40_160_stabilizers1296_324",
+         d["W_orbit_sizes_on_ovoids"] == [40, 160]
+         and d["stabilizer_orders"] == [1296, 324]
+         and ch["W_orbits_on_ovoids_40_160"]
+         and ch["stabilizers_1296_and_324"],
+         [d["W_orbit_sizes_on_ovoids"], d["stabilizer_orders"]])
+    gate("GQOVOID/per_plane_8_32_total40_no_spread",
+         [x["values"] for x in d["ovoids_per_plane_by_orbit"]] == [[8], [32]]
+         and d["num_spreads"] == 0
+         and ch["per_plane_40_orbit_8_160_orbit_32"]
+         and ch["total_ovoids_per_plane_40"]
+         and ch["no_spread"],
+         [d["ovoids_per_plane_by_orbit"], d["num_spreads"]])
+    return {"ovoids": 200, "orbits": [40, 160], "spreads": 0}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11045,6 +11073,7 @@ def main():
     incidence_kernel_modules_out = gate_incidence_kernel_modules()
     incidence_gram_polynomials_out = gate_incidence_gram_polynomials()
     tritangent_cliques_out = gate_tritangent_cliques()
+    gq_ovoids_spreads_out = gate_gq_ovoids_spreads()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11376,6 +11405,7 @@ def main():
         "incidence_kernel_modules": incidence_kernel_modules_out,
         "incidence_gram_polynomials": incidence_gram_polynomials_out,
         "tritangent_cliques": tritangent_cliques_out,
+        "gq_ovoids_spreads": gq_ovoids_spreads_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

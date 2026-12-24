@@ -1,0 +1,84 @@
+{
+ "W_orbit_sizes_on_ovoids": [
+  40,
+  160
+ ],
+ "checks": {
+  "W_orbits_on_ovoids_40_160": true,
+  "all_ovoids_meet_every_line_once": true,
+  "no_spread": true,
+  "ovoid_count_200": true,
+  "per_plane_40_orbit_8_160_orbit_32": true,
+  "stabilizers_1296_and_324": true,
+  "total_ovoids_per_plane_40": true
+ },
+ "num_ovoids": 200,
+ "num_spreads": 0,
+ "ovoid_examples": [
+  [
+   0,
+   6,
+   10,
+   18,
+   24,
+   28,
+   38,
+   40,
+   44
+  ],
+  [
+   1,
+   5,
+   11,
+   19,
+   23,
+   29,
+   38,
+   40,
+   44
+  ],
+  [
+   0,
+   6,
+   10,
+   18,
+   24,
+   28,
+   37,
+   41,
+   43
+  ],
+  [
+   1,
+   5,
+   11,
+   19,
+   23,
+   29,
+   37,
+   41,
+   43
+  ]
+ ],
+ "ovoids_per_plane_by_orbit": [
+  {
+   "max": 8,
+   "min": 8,
+   "values": [
+    8
+   ]
+  },
+  {
+   "max": 32,
+   "min": 32,
+   "values": [
+    32
+   ]
+  }
+ ],
+ "stabilizer_orders": [
+  1296,
+  324
+ ],
+ "title": "GQ(4,2) ovoids and spreads: 200 ovoids in W-orbits 40+160, no spread"
+}

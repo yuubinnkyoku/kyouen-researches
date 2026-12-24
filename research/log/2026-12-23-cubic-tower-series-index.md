@@ -795,3 +795,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `TRICLIQUE/*` (3) → **986 ゲート 0 失敗 / 663 テスト OK**。
 詳細ログ `2026-12-25-tritangent-cliques.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 59 / 440–442): GQ(4,2) の ovoid 200個 と spread 不在
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3147](../knowledge/items/K3147-gq-ovoids-spreads-40-160-no-spread.md) | computation | computed | **GQ(4,2) ovoids**: 200 ovoids, W-orbits 40+160 (stab 1296/324); each plane 8+32=40; no spread |
+
+新ゲート `GQOVOID/*` (3) → **989 ゲート 0 失敗 / 666 テスト OK**。
+詳細ログ `2026-12-25-gq-ovoids-spreads.md`。

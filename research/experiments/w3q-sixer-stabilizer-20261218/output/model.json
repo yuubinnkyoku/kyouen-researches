@@ -14684,10 +14684,54 @@
    ],
    "gate": "TRICLIQUE/every_edge_in_unique_K5",
    "ok": true
+  },
+  {
+   "detail": [
+    200
+   ],
+   "gate": "GQOVOID/200_ovoids_every_line_exactly_once",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     40,
+     160
+    ],
+    [
+     1296,
+     324
+    ]
+   ],
+   "gate": "GQOVOID/W_orbits_40_160_stabilizers1296_324",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     {
+      "max": 8,
+      "min": 8,
+      "values": [
+       8
+      ]
+     },
+     {
+      "max": 32,
+      "min": 32,
+      "values": [
+       32
+      ]
+     }
+    ],
+    0
+   ],
+   "gate": "GQOVOID/per_plane_8_32_total40_no_spread",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 986,
+ "gates_total": 989,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -14781,6 +14825,14 @@
  "gq_local_subconstituent": {
   "distance2": "32,9-reg,144 edges,288 triangles",
   "local": "3K4"
+ },
+ "gq_ovoids_spreads": {
+  "orbits": [
+   40,
+   160
+  ],
+  "ovoids": 200,
+  "spreads": 0
  },
  "h4_gcd_failure": {
   "n_failure_d": 48,

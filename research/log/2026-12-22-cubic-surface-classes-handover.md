@@ -2732,3 +2732,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: GQ(4,2) ovoid/spread, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 59 / 440–442): GQ(4,2) の ovoid 200個 と spread 不在
+
+詳細ログ: `research/log/2026-12-25-gq-ovoids-spreads.md`。
+
+- K3147: ovoid 200個; W-orbits 40+160 (stabilizer 1296/324); 各 plane に
+  8+32=40 ovoid; spread 0 (exact cover 全探索)。
+- 新ゲート GQOVOID/* 3 → **989 ゲート / 666 テスト** (0 failed, OK)。
+- 残り: 40-orbit ovoid の特徴付け, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

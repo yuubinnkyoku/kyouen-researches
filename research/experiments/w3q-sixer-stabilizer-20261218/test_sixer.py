@@ -7316,6 +7316,33 @@ class TritangentCliqueTests(unittest.TestCase):
         self.assertTrue(self.d["checks"]["every_edge_in_unique_K5"])
 
 
+class GQOvoidSpreadTests(unittest.TestCase):
+    """GQ(4,2) ovoids (200, W-orbits 40+160) and no spread (K3147)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "gq_ovoids_spreads.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_ovoids(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["num_ovoids"], 200)
+        self.assertTrue(d["checks"]["all_ovoids_meet_every_line_once"])
+
+    def test_orbits_stabilizers(self):
+        d = self.d
+        self.assertEqual(d["W_orbit_sizes_on_ovoids"], [40, 160])
+        self.assertEqual(d["stabilizer_orders"], [1296, 324])
+
+    def test_per_plane_and_spread(self):
+        d = self.d
+        self.assertEqual([x["values"] for x in d["ovoids_per_plane_by_orbit"]],
+                         [[8], [32]])
+        self.assertEqual(d["num_spreads"], 0)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

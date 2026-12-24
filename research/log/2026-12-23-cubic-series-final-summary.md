@@ -824,3 +824,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3146: K3=270, K4=135, K5=27; 27 K5 = line の5 planes; maximal cliques は
   27個の K5 のみ; 全 edge が unique K5 に属す。
 - 検証: **986 ゲート 0 失敗 / 663 テスト OK**; K3146 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 59 / 丸 440–442): GQ(4,2) の ovoid 200個 と spread 不在
+
+詳細: `research/log/2026-12-25-gq-ovoids-spreads.md`。
+
+- K3147: ovoid 200個; W-orbits 40+160 (stabilizer 1296/324); 各 plane に
+  8+32=40 ovoid; spread 0 (exact cover 全探索)。
+- 検証: **989 ゲート 0 失敗 / 666 テスト OK**; K3147 validation エラー 0。
