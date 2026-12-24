@@ -1,8 +1,8 @@
 ---
 id: K3202
-title: "TAU-SPLIT 予想 (conjectured、9/9): M 制限行和 A_j := Σ_{P∈M} E[j][P] (mod 4) は行の接線ペア tau_j のセクター型のみで決まる — (i) S-tau 行 (tau_j ∈ S_r) は q ≥ 11 で無条件に ≡ 2 (dim と無関係)、(ii) Δ := g(S) − g(M) ≡ 2 (mod 4) ⟺ dim ker B = 0 (q=5 込み保存素数 9/9)・Δ ≡ 0 ⟺ 影例外。q=83 (1730z・K3203) で g(S)=g(M)=2・Δ=0・GF(2) P2/P3 予測 (f(S)=f(M)=1) が的中。SECTOR-IND (K3201) の「全行 ≡ 2」検定が単一 M-tau 行検定に縮小される。q=89 (1730z fastlane・K3206・dim 6・3|ncls=90) で TS0/TS2/TS4/tangcorr は生存したが TS1/TS3 は反例 (g(S)=g(M)=0・「S 行は無条件 ≡2」も単一行検定も非普遍 — A_j ≡ |M|−2c mod 4 の定数は |M| mod 4 と f_M 定数 c で決まる)。GF(2) は P1/P3 生存・**P2 は q≥11 で初の反例** (f(S)=1 vs pinned |S_r|−1=14≡0)
+title: "TAU-SPLIT 予想 (conjectured、9/9): M 制限行和 A_j := Σ_{P∈M} E[j][P] (mod 4) は行の接線ペア tau_j のセクター型のみで決まる — (i) S-tau 行 (tau_j ∈ S_r) は q ≥ 11 で無条件に ≡ 2 (dim と無関係)、(ii) Δ := g(S) − g(M) ≡ 2 (mod 4) ⟺ dim ker B = 0 (q=5 込み保存素数 9/9)・Δ ≡ 0 ⟺ 影例外。q=83 (1730z・K3203) で g(S)=g(M)=2・Δ=0・GF(2) P2/P3 予測 (f(S)=f(M)=1) が的中。SECTOR-IND (K3201) の「全行 ≡ 2」検定が単一 M-tau 行検定に縮小される。q=89 (1730z fastlane・K3206・dim 6・3|ncls=90) で TS0/TS2/TS4/tangcorr は生存したが TS1/TS3 は反例 (g(S)=g(M)=0・「S 行は無条件 ≡2」も単一行検定も非普遍 — A_j ≡ |M|−2c mod 4 の定数は |M| mod 4 と f_M 定数 c で決まる)。GF(2) は P1/P3 生存・**P2 は反例** (q≥11 では初が q=89: f(S)=1 vs pinned 14≡0・第2が q=53: f(S)=1 vs pinned 8≡0・dim-0 側からは初)。K3207 の P2′ 則 (f(S)=0 ⟺ h/3 が奇素数・12/12) が q=5/53/89 の反例を単一現象に統一・TS3 は両側から反例 (53: false positive・89: false negative)"
 kind: proposition
-status: conjectured (TS0/TS2/TS4 は 10/10 で生存) + falsified (TS1/TS3 の定数「≡2」・q=89 で反例・A_j ≡ |M|−2c mod 4 により定数は |M| mod 4 と f_M 定数依存) + falsified (GF(2) P2・q=89 で q≥11 初の反例・P1/P3 は生存)
+status: conjectured (TS0/TS2/TS4 は 10/10 で生存) + falsified (TS1/TS3 の定数「≡2」・反例 {q=5,53,89} = h/3 奇非素数 (K3207 P2′ 則で統一)・A_j ≡ |M|−2c mod 4 により定数は |M| mod 4 と f_M 定数依存) + falsified (GF(2) P2・反例 {q=53,89} (q≥11)・P1/P3 は 3|h 全 12 素数で生存)
 topics: oddq, cprime, shadow, kernel, sector, tangent-pair, row-sum, class-circle
 aliases: [TAU-SPLIT, tau-factorization, SECTOR-IND refinement, single-row dim test, GF(2) parity reformulation]
 relations:
@@ -58,6 +58,9 @@ artifacts:
   - type: related
     target: K3206
     note: "q=89 (3|ncls=90・dim 6・k=3・1730z fastlane 抽出) の判定 — **3|ncls クラス内での初の反例**: TS0 ✓ (g(S)=g(M)=0 で typ 分解は保存)・TS2 ✓ (Δ=0 ⟺ dim>0 は 10/10 で生存)・TS4 ✓・tangcorr ✓ は生存。**TS1 ✗** (g(S)=0・「S-tau 行は q≥11 で無条件 ≡2」は偽)・**TS3 ✗** (単一 M-tau 行検定も偽)。機構: A_j ≡ |M| − 2·f_M(j) (mod 4) は恒等式 (G3) で、q=89 は |M|=30 ≡ 2 (mod 4)・f_M ≡ 1 → g = 30−2 = 28 ≡ 0。「≡2」が成り立つのは (|M| mod 4, c) = (0,1) または (2,0) のときのみ (q=83: (0,1)・q=17: (2,0)・q=89: (2,1) で破綻)。**GF(2): P1 ✓・P3 ✓ (f(M)−f(S)=0=[dim>0]) は生存だが P2 ✗** — f(S)=1 vs pinned |S_r|−1 = 14 ≡ 0 (mod 2)。q≥11 では初の P2 反例 (q=5 と同型の違反・1850z が 73 で見つけた 3∤ncls スコープ違反とは別の・3|ncls クラス内の本物の反例)"
+  - type: related
+    target: K3207
+    note: "P2′ 則 (f(S) = 0 ⟺ h/3 が奇素数・3|h 全 12 素数 q ≤ 89 で 12/12) が本項目の P2 を置き換え。q=53 (0630z 抽出データの初 GF(2) 判定) が第 2 の P2 反例 (f(S)=1 vs pinned 8≡0・dim 0) で、同時に TS1 (g(S)=0) と TS3 (g(M)=2 で dim>0 と誤予測・false positive) も反例 — TS3 は q=89 の false negative と合わせ両側から反例。旧 P2 と P2′ は h/3 が偶数または奇素数のとき一致し、反例集合 {5,53,89} = h/3 ∈ {1,9,15} がちょうど食い違い集合。**P2′ + P3 で「最安 dim 証明書」が復活** (f(S) は h/3 の素因数分解から事前決定・単一 M-tau 行の偶奇で dim が決まる・mod 4 不要)"
   - path: research/experiments/oddq-q83-stack4-1730z-20261224/scripts/probe_gf2_functionals_q83.py
     role: verifier
     note: "1550z probe_gf2_functionals.py の q=83 拡張 (load_q・QS のみの差分)。G0-G5 + q=83 予測判定 (1730z・K3203)"
@@ -174,6 +177,12 @@ M 列上の −1 個数の偶奇で、A_j = |M| − 2 f_M(j) (整数式) によ�
 - **P1 (分解)**: f_m(j) は各 tau クラス上で定数。[9/9]
 - **P2 (ピン止め S 値)**: q ≥ 11 で **f_m(S クラス) = |S_r| − 1
   (mod 2)**。[8/8・q=5 は actual 1 vs pinned 0 で違反]
+  **→ falsified**: q=53 (f(S)=1 vs pinned 8≡0・dim 0) と q=89
+  (f(S)=1 vs pinned 14≡0・dim 6) で反例。**K3207 の P2′ 則
+  (f(S) = 0 ⟺ h/3 が奇素数・12/12) が置き換え**: 旧 P2 と P2′ は
+  h/3 が偶数または奇素数のとき一致し、h/3 ∈ {1,9,15} (奇非素数)
+  がちょうど反例集合 {q=5,53,89}。P2′ + P3 で最安 dim 証明書は
+  復活 (f(S) は h/3 の素因数分解から事前決定)
   (P2 ⟺ TS1: |M| = 2|S_r| により g(S) = |M| − 2f(S) ≡ 2 (mod 4)。)
 - **P3 (dim 反転)**: **f_m(M クラス) − f_m(S クラス) =
   [dim ker B = 0] (mod 2)**。[9/9]

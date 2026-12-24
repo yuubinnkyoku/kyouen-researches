@@ -1,0 +1,72 @@
+# log-2026-12-24-oddq-gf2-p2prime-1730z
+
+## 2026-12-24 19:2x-19:5xZ — 1730z fastlane 第 3 ハーフ
+
+### 背景
+
+Commit 1 (abd87066・q=89 抽出キット + K3206) と Commit 2
+(166d85e1・5 items の q=89 マージ・fetch-back 5/5 byte-exact) を
+出版済み。次の価値ある課題として K3206 レジュームの (b)「P2 反例の
+理論化」に着手。
+
+### 経過
+
+1. 出版済み gf2_functionals.json (1550z・8 素数) を取得し f(S) 表を
+   整理。q=83/89 の値は q83_post/q89_post と一致を確認。
+2. **q=47/53 が GF(2)/TAU 判定から漏れていることを特定** (0630z は
+   det C 中心で GF(2) 汎関数は未実施・1550z probe の QS は
+   [5,11,17,23,29,41,59,71])。両素数の抽出データは出版済み
+   (oddq-deck-tclosed-0630z) なので判定は軽い。
+3. 1550z 出版 probe_gf2_functionals.py を取得・load_q と QS の
+   2 行のみ拡張 (12 素数) して実行。
+4. **q=53 で P2 第 2 反例を発見** (f(S)=1 vs pinned 8≡0・G1=False)。
+   q=47 は P2 生存。既存 8 素数は全て出版値を再現。
+5. −1 個数の実測値 (cntS/cntM) を全 12 素数で計算したところ
+   **f(S)=0 がちょうど h/3 ∈ {3,5,7} (奇素数) の q={17,29,41} で
+   起きている**ことを発見 → P2′ 剰 (f(S) = 0 ⟺ h/3 奇素数) が
+   12/12 で成立。q=5 の既知の「異常」(h/3=1) も統一される。
+6. TS1/TS3 の反例集合も {5,53,89} で同一。**TS3 は q=53 が
+   false positive・q=89 が false negative で両側から反例**。
+7. summarize_p2prime.py (L1-L5) を書いて検証。ALL PASS・
+   2 回実行 byte-identical。
+8. 依存の byte-exact 性を検証中に **cprime_shadow_kernel.py の
+   fetch で trailing newline が 1 個余分に付く問題** (過去セッション
+   の既知 lesson) を再確認・4 データ JSON + カーネルを出版
+   MANIFEST-sha256 と照合して修復 (101fde80… 一致)。
+9. **own-bug 発見・修復**: Commit 2 (166d85e1) の K3202 title から
+   YAML 閉じクォートが欠落していた (前回マージの old/new 文字列で
+   閉じクォートを取り落とした)。本コミットの K3202 更新で修復。
+
+### 出版
+
+- キット research/experiments/oddq-gf2-p2prime-1730z-20261224/
+  (README・MANIFEST-sha256・MANIFEST-dependencies・scripts 2・
+  outputs 2)
+- K3207 item (P2′ 則・conjectured)
+- K3202 更新 (q=53 第 2 反例・P2′ relation・title クォート修復)
+- claim + 本 log
+
+### 技術 lessons
+
+- **出版済み抽出データの検定カバレッジを横断確認する価値が高い**:
+  0630z の q=47/53 は det C には使われたが GF(2)/TAU には通されて
+  おらず、「既に持っているデータからの新反例 + 新法則」が 30 分で
+  得られた。抽出コストゼロ。
+- f(S) のような軽い汎関数は素数追加のたびに全素数で再判定すべき
+  (今回の q=53 反例は q=89 出版の副産物としてのみ発見可能だった
+  わけではなく、0630z 時点でも計算可能だった)。
+- get_file_contents → heredoc 保存は trailing newline +1 の罠が
+  3 度目 (sha256 照合で毎回検出・修復手順は確立済み)。
+
+### 次回レジューム
+
+1. **q=149 (h=75・h/3=25) が P2′ の判別実験** (旧 P2 は 0・P2′ は
+   1 を予測)。q=101/107 は両予測一致。いずれも 26-bit pack 拡張が
+   前提 (q ≥ 97)。
+2. P2′ の機構解明: E 行列 sec テーブルの閉形式化 (0400z 模型)。
+   f(S) は S-tau 行の M 列上の −1 個数の偶奇で、h/3 の素数性が
+   これを決める構造の解明。
+3. K3206 レジュームの (a) q=89 原子明示形
+   ({i,23−i,60+i} + {24+j,54+j,59−j}) の理論化・原子数系列
+   3·(1,2,5) の一般式は未着手 (本ハーフでは P2′ を優先)。
+4. K番号は K3208 以降 (push 直前に commit 走査で再確認)。

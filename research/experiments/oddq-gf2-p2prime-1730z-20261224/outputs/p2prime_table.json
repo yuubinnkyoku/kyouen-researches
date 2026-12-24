@@ -1,0 +1,406 @@
+{
+ "per_prime": [
+  {
+   "q": 5,
+   "h": 3,
+   "h_over_3": 1,
+   "dim_ker_B": 0,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": false,
+   "L2_oldP2_agrees_P2prime": false,
+   "M_size": 2,
+   "M_mod4": 2,
+   "g_S": 0,
+   "g_M": 2,
+   "TS1_holds": false,
+   "TS3_holds": false,
+   "cntS_values": [
+    1
+   ],
+   "cntM_values": [
+    0,
+    2
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 11,
+   "h": 6,
+   "h_over_3": 2,
+   "dim_ker_B": 2,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 1,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 4,
+   "M_mod4": 0,
+   "g_S": 2,
+   "g_M": 2,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    1
+   ],
+   "cntM_values": [
+    1,
+    3
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 17,
+   "h": 9,
+   "h_over_3": 3,
+   "dim_ker_B": 2,
+   "h_over_3_odd_prime": true,
+   "f_S": 0,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 6,
+   "M_mod4": 2,
+   "g_S": 2,
+   "g_M": 2,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    2,
+    4
+   ],
+   "cntM_values": [
+    0,
+    2,
+    4
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 23,
+   "h": 12,
+   "h_over_3": 4,
+   "dim_ker_B": 0,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 8,
+   "M_mod4": 0,
+   "g_S": 2,
+   "g_M": 0,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    3
+   ],
+   "cntM_values": [
+    2,
+    4,
+    6
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 29,
+   "h": 15,
+   "h_over_3": 5,
+   "dim_ker_B": 0,
+   "h_over_3_odd_prime": true,
+   "f_S": 0,
+   "f_M": 1,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 10,
+   "M_mod4": 2,
+   "g_S": 2,
+   "g_M": 0,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    4,
+    6
+   ],
+   "cntM_values": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 41,
+   "h": 21,
+   "h_over_3": 7,
+   "dim_ker_B": 2,
+   "h_over_3_odd_prime": true,
+   "f_S": 0,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 14,
+   "M_mod4": 2,
+   "g_S": 2,
+   "g_M": 2,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    6,
+    8
+   ],
+   "cntM_values": [
+    4,
+    6,
+    8,
+    10
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 47,
+   "h": 24,
+   "h_over_3": 8,
+   "dim_ker_B": 0,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 16,
+   "M_mod4": 0,
+   "g_S": 2,
+   "g_M": 0,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    7,
+    9
+   ],
+   "cntM_values": [
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 53,
+   "h": 27,
+   "h_over_3": 9,
+   "dim_ker_B": 0,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": false,
+   "L2_oldP2_agrees_P2prime": false,
+   "M_size": 18,
+   "M_mod4": 2,
+   "g_S": 0,
+   "g_M": 2,
+   "TS1_holds": false,
+   "TS3_holds": false,
+   "cntS_values": [
+    7,
+    9,
+    11
+   ],
+   "cntM_values": [
+    6,
+    8,
+    10,
+    12
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 59,
+   "h": 30,
+   "h_over_3": 10,
+   "dim_ker_B": 4,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 1,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 20,
+   "M_mod4": 0,
+   "g_S": 2,
+   "g_M": 2,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    7,
+    9,
+    11,
+    15
+   ],
+   "cntM_values": [
+    7,
+    9,
+    11,
+    13
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 71,
+   "h": 36,
+   "h_over_3": 12,
+   "dim_ker_B": 0,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 0,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 24,
+   "M_mod4": 0,
+   "g_S": 2,
+   "g_M": 0,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    9,
+    11,
+    13,
+    15
+   ],
+   "cntM_values": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 83,
+   "h": 42,
+   "h_over_3": 14,
+   "dim_ker_B": 2,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 1,
+   "L1_law": true,
+   "L2_oldP2": true,
+   "L2_oldP2_agrees_P2prime": true,
+   "M_size": 28,
+   "M_mod4": 0,
+   "g_S": 2,
+   "g_M": 2,
+   "TS1_holds": true,
+   "TS3_holds": true,
+   "cntS_values": [
+    9,
+    11,
+    13,
+    15,
+    17,
+    19
+   ],
+   "cntM_values": [
+    11,
+    13,
+    15,
+    17
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  },
+  {
+   "q": 89,
+   "h": 45,
+   "h_over_3": 15,
+   "dim_ker_B": 6,
+   "h_over_3_odd_prime": false,
+   "f_S": 1,
+   "f_M": 1,
+   "L1_law": true,
+   "L2_oldP2": false,
+   "L2_oldP2_agrees_P2prime": false,
+   "M_size": 30,
+   "M_mod4": 2,
+   "g_S": 0,
+   "g_M": 0,
+   "TS1_holds": false,
+   "TS3_holds": false,
+   "cntS_values": [
+    13,
+    15,
+    17,
+    19
+   ],
+   "cntM_values": [
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21
+   ],
+   "L3_parity_factorization": true,
+   "L4_dim_flip": true,
+   "L5_G3_identity": true
+  }
+ ],
+ "ALL": {
+  "L1_all": true,
+  "L2_oldP2_failures": [
+   5,
+   53,
+   89
+  ],
+  "L3_all": true,
+  "L4_all": true,
+  "L5_all": true,
+  "TS1_failures": [
+   5,
+   53,
+   89
+  ],
+  "TS3_failures": [
+   5,
+   53,
+   89
+  ],
+  "n_primes": 12,
+  "note": "P2' law: f(S)=0 <=> h/3 odd prime; old P2 fails exactly when h/3 is odd non-prime (q=5:1, 53:9, 89:15); predictions: q=101 (h/3=17) f(S)=0, q=107 (h/3=18) f(S)=1, q=149 (h/3=25) f(S)=1 vs old pinned 0 (next discriminating test), q=197 (h/3=33) f(S)=1 vs pinned 0"
+ }
+}

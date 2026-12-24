@@ -1,0 +1,24 @@
+# Dependencies (not included in this kit; byte-exact copies verified by
+# sha256 against the published kits at fetch time):
+#
+# scripts/probe_gf2_functionals.py and scripts/summarize_p2prime.py import:
+101fde80317f3cccd5482524708e6b951f5fa548a407ff3a0e6caab4e646c53d  cprime_shadow_kernel.py [oddq-cprime-core-0400z-20261224]
+#
+# Input data JSONs (byte-exact, sha256 = published MANIFEST-sha256 values):
+dde2a5ef788bef62ed5a491b329dcacc9180a3d29e51e9ea9ed56489461f8f64  cprime_data_q47.json [oddq-deck-tclosed-0630z-20261224]
+3f2345e5be6e197ce372e63568f0092510e5b8486a1631de0b6d3e330d01915c  cprime_data_q53.json [oddq-deck-tclosed-0630z-20261224]
+8e630defd378a9ddc912b4343c54b77115d2b9e227524016059a4834322a9ba7  cprime_small.json [oddq-q83-stack4-1730z-20261224]
+c34adfb8da9ac630e87e6a180d9142f14e341f94b2603c9fce328dd0da2df5d4  cprime_big.json [oddq-q83-stack4-1730z-20261224]
+f233d5e076529e3510e6ad014b0a86b81973b862536d8adc7e83aad2b35cbd3c  ext_seq.json [oddq-q83-stack4-1730z-20261224]
+6eee2b0e3032bd3cb477cb5fb6e45a8d3195715e2286119075afced312502451  cprime_data_q59.json [oddq-q83-stack4-1730z-20261224]
+8bd72357624550f7340045f7427e48fb647b700ed6ed687bfa801025446f5d76  cprime_data_q67.json [oddq-q83-stack4-1730z-20261224]
+026619bde213f64e3cecf72c4e5c9e6bec58694485af679feef9b851d7495942  cprime_data_q71.json [oddq-q83-stack4-1730z-20261224]
+4350b09c39c78d3618ac283e6986695cb01d3a34c4431e6e011841092a553270  cprime_data_q83.json [oddq-q83-stack4-1730z-20261224]
+22f301717245bbb768495fc5297b0b646b7c24cdc87542db6b8cc249065010c3  cprime_data_q89.json [oddq-q89-fast5-1730z-20261224]
+#
+# probe_gf2_functionals.py is the published 1550z verifier
+# (oddq-q71-sectors-1550z-20261224/scripts/probe_gf2_functionals.py)
+# extended ONLY in two lines: the load_q file list (adds the q83/q89/q47/
+# q53 data files) and QS = [5,11,17,23,29,41,47,53,59,71,83,89].
+# All 8 previously published primes reproduce their published values
+# exactly (gf2_functionals.json 1550z vs this kit's regenerated copy).
