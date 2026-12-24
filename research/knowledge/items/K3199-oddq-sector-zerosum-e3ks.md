@@ -16,6 +16,9 @@ relations:
     target: K3163
     note: "E3K の正準原子分割 (3k 原子・k トリプル) にセクター構造の制約を与える細化が E3K-S。q=11,17,41,59 で 4/4 検証。サイズ強制: |S_r| = h/3 = k 原子分・|M| = 2h/3 = 2k 原子分なので、セクター純度は全原子の (k, 2k) 分割を強制する"
   - type: related
+    target: K3201
+    note: "SECTOR-IND 予想 (1550z・conjectured 8/8): 1_M ∈ ker2 B ⟺ 影例外。E3K を仮定すると 1_M ∈ ker2 B ⟺ E3K-S (1)(2) が proved (含意) なので、E3K-S の残る本体は単一ベクトルの kernel 所属検定に還元される"
+  - type: related
     target: K3162
     note: "SECTOR-ZEROSUM は kernel 不要 (dim ker B = 0 の保存素数でも成立・SZ4 で q=5,23,29 を含む全 7 保存素数で確認)。影例外の零和構造の「背景定理」として E3K の原子零和の下位構造を成す"
 artifacts:
@@ -103,6 +106,12 @@ dim ker2 B(E_q) = 2k > 0 (影例外) のとき:
 セクター純度 (1) が成立すれば S_r 原子はちょうど k 個・M 原子は
 2k 個であり、全 3k 原子の (k, 2k) 分割は自動的に整合する。
 (2) はこの大域的計数より強い (トリプルごとの配分)。
+
+**K3201 による還元 (1550z 追記)**: E3K を仮定すると
+(1)(2) は「1_M ∈ ker2 B (SECTOR-IND)」と同値であることが
+proved (含意として・K3201)。SECTOR-IND は 8/8 で検証済み
+(conjectured) で、影例外 4 例では全行 Σ_M E[j] ≡ 2 (mod 4)
+という検定で kernel 全計算なしに確認できる。
 
 ### (3) の証明 (proved、q ≡ 5 mod 6 全称・kernel 不要)
 

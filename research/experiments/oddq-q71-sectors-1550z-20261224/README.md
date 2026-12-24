@@ -1,8 +1,9 @@
 # oddq-q71-sectors-1550z-20261224
 
-高速レーン 1550z セッション (2026-12-24)。q=71 抽出 (lite3/fast3
-低メモリスタック)、SECTOR-ZEROSUM 定理 (proved)、E3K-S 予想
-(4/4 検証)、q=83 抽出試行。
+高速レーン 1550z セッション (2026-12-24)。q=71・q=67 抽出
+(lite3/fast3 低メモリスタック)、SECTOR-ZEROSUM 定理 (proved)、
+E3K-S (3) proved 昇格・SECTOR-IND 予想 (8/8) + E3K-S (1)(2) への
+還元 (条件付き定理)、q=83 抽出試行。
 
 ## 内容
 
@@ -37,7 +38,22 @@
    (c mod 3, d−c mod 3) が s 不変となる系。SZ6
    (`scripts/verify_s_sector.py` → `outputs/s_sector_check.json`、
    全 7 保存素数 ALL PASS)。(1)(2) は conjectured のまま。
-6. **q=83 抽出試行 (OOM・記録)**: `outputs/extract_q83.log`
+6. **SECTOR-IND 予想 (conjectured 8/8) + E3K-S (1)(2) への還元
+   (条件付き定理)**: 混合セクター指示ベクトル 1_M は影例外
+   (q=11,17,41,59) ちょうどで ker2 B に入る (dim ker B > 0 ⟺
+   1_M ∈ ker2 B ⟺ 全行 Σ_M E[j] ≡ 2 mod 4)。E3K を仮定すると
+   1_M ∈ ker2 B ⟺ E3K-S (1) 純度 + (2) トリプル 1S+2M。
+   `scripts/check_sector_ind.py` → `outputs/sector_ind_check.json`
+   (SI0 matvec・SI1 span・SI1b 行和の 3 実装一致・8/8)。
+7. **q=67 抽出 (computed)**: `scripts/extract_q71.py 67` →
+   `outputs/cprime_data_q67.json`・`outputs/cprime_core_q67.json`
+   (223s・peak 550MB)。**dim ker B = 0** (67 ≡ 1 mod 6・3∤h=34 で
+   E3K 必要条件から自明)・det E = −2^33·3262569²・
+   **det C = 3262569² = (3·271·4013)² (完全平方)**・CR3 True。
+   U1 有限証明書が q ≤ 71 の全 19 奇素数で完成。
+   `scripts/analyze_q67_post.py` → `outputs/q67_post.json`
+   (SNF(M'_67) 2 実装一致・corank mod 3/271/4013)。
+8. **q=83 抽出試行 (OOM・記録)**: `outputs/extract_q83.log`
    (mod-24 最初の陽性予測 83 ≡ 11、E3K は dim ∈ {2,4} を予測)。
    **結果: 線構築フェーズで memcg 1040MB に到達し OOM kill**
    (最終 RSS 観測 958MB・memory.events oom_kill 1)。見積もり
@@ -55,6 +71,9 @@
     python3 scripts/analyze_atoms.py       # 4 影例外の原子構造
     python3 scripts/verify_sectors.py       # SZ1-SZ5 (SECTOR-ZEROSUM 検証)
     python3 scripts/verify_s_sector.py      # SZ6 (E3K-S (3) s 型保存)
+    python3 scripts/check_sector_ind.py     # SI0-SI2 (SECTOR-IND)
+    python3 scripts/extract_q71.py 67       # q=67 抽出 (~4 min, ~550MB)
+    python3 scripts/analyze_q67_post.py     # q=67 SNF・corank
 
 verify_stack3.py・extract_q71.py は抽出データ JSON
 (cprime_small/big.json・ext_seq.json・cprime_data_q59.json) を
@@ -74,6 +93,8 @@ verify_sectors.py は全保存素数の抽出データと oddq_norm_model.py を
   確認、SZ4 は独立数値検証 (7 素数)。
 - E3K-S: (1)(2) は有限検証 4/4 (conjectured のまま、全称主張しない)。
   (3) s 型保存は proved (K3177 NEG-pair + 3|h の系・SZ6 数値確認)。
+- SECTOR-IND: 8/8 (conjectured)。3 実装 (SI0/SI1/SI1b) 一致。
+  条件付き定理 (E3K + SECTOR-IND ⟹ E3K-S (1)(2)) は含意として proved。
 - q=83: 結果は outputs/extract_q83.log と (成功時) cprime_*_q83.json。
 
 詳細は notes/notes-1550z.md。
