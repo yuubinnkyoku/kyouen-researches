@@ -7343,6 +7343,38 @@ class GQOvoidSpreadTests(unittest.TestCase):
         self.assertEqual(d["num_spreads"], 0)
 
 
+class OvoidStabilizerTests(unittest.TestCase):
+    """Stabilizer structure of the two GQ(4,2) ovoid orbits (K3149)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "ovoid_stabilizers.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_orders(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["reps"]["40"]["stabilizer_order"], 1296)
+        self.assertEqual(d["reps"]["160"]["stabilizer_order"], 324)
+        self.assertEqual(d["reps"]["40"]["order_distribution"],
+                         {"1": 1, "2": 117, "3": 98, "4": 54, "6": 450,
+                          "8": 324, "9": 144, "12": 108})
+
+    def test_plane_orbits(self):
+        d = self.d
+        self.assertEqual(d["reps"]["40"]["orbits_on_45_planes_sizes"],
+                         [9, 36])
+        self.assertEqual(d["reps"]["160"]["orbits_on_45_planes_sizes"],
+                         [9, 9, 27])
+
+    def test_transitive(self):
+        d = self.d
+        self.assertEqual(d["reps"]["40"]["orbits_on_9_ovoid_points_sizes"],
+                         [9])
+        self.assertEqual(d["reps"]["160"]["orbits_on_27_lines_sizes"], [27])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

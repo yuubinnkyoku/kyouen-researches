@@ -10289,6 +10289,46 @@ def gate_gq_ovoids_spreads():
     return {"ovoids": 200, "orbits": [40, 160], "spreads": 0}
 
 
+def gate_ovoid_stabilizers():
+    """Stabilizer structure of the two W(E6)-orbits on GQ(4,2) ovoids (K3149)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_stabilizers.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["reps"]
+    ord40 = {int(k): v for k, v in r["40"]["order_distribution"].items()}
+    ord160 = {int(k): v for k, v in
+              r["160"]["order_distribution"].items()}
+    gate("GQOVSTAB/orders1296_324_and_order_distributions",
+         all(ch.values()) and r["40"]["stabilizer_order"] == 1296
+         and r["160"]["stabilizer_order"] == 324
+         and ord40 == {1: 1, 2: 117, 3: 98, 4: 54, 6: 450, 8: 324,
+                       9: 144, 12: 108}
+         and ord160 == {1: 1, 2: 63, 3: 44, 6: 180, 9: 36}
+         and ch["stabilizer_orders_1296_324"]
+         and ch["order_distributions_match"],
+         [r["40"]["stabilizer_order"], r["160"]["stabilizer_order"], ord40])
+    gate("GQOVSTAB/plane_orbits_40rep_9_36_160rep_9_9_27",
+         r["40"]["orbits_on_45_planes_sizes"] == [9, 36]
+         and r["160"]["orbits_on_45_planes_sizes"] == [9, 9, 27]
+         and ch["45_plane_orbits_40rep_9_36"]
+         and ch["45_plane_orbits_160rep_9_9_27"],
+         [r["40"]["orbits_on_45_planes_sizes"],
+          r["160"]["orbits_on_45_planes_sizes"]])
+    gate("GQOVSTAB/transitive_on_9_ovoid_points_and_27_lines",
+         r["40"]["orbits_on_9_ovoid_points_sizes"] == [9]
+         and r["160"]["orbits_on_9_ovoid_points_sizes"] == [9]
+         and r["40"]["orbits_on_27_lines_sizes"] == [27]
+         and r["160"]["orbits_on_27_lines_sizes"] == [27]
+         and ch["both_transitive_on_9_ovoid_points"]
+         and ch["both_transitive_on_27_lines"],
+         [r["40"]["orbits_on_9_ovoid_points_sizes"],
+          r["40"]["orbits_on_27_lines_sizes"]])
+    return {"stab_orders": [1296, 324],
+            "plane_orbits": [[9, 36], [9, 9, 27]]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11074,6 +11114,7 @@ def main():
     incidence_gram_polynomials_out = gate_incidence_gram_polynomials()
     tritangent_cliques_out = gate_tritangent_cliques()
     gq_ovoids_spreads_out = gate_gq_ovoids_spreads()
+    ovoid_stabilizers_out = gate_ovoid_stabilizers()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11406,6 +11447,7 @@ def main():
         "incidence_gram_polynomials": incidence_gram_polynomials_out,
         "tritangent_cliques": tritangent_cliques_out,
         "gq_ovoids_spreads": gq_ovoids_spreads_out,
+        "ovoid_stabilizers": ovoid_stabilizers_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -14728,10 +14728,55 @@
    ],
    "gate": "GQOVOID/per_plane_8_32_total40_no_spread",
    "ok": true
+  },
+  {
+   "detail": [
+    1296,
+    324,
+    {
+     "1": 1,
+     "2": 117,
+     "3": 98,
+     "4": 54,
+     "6": 450,
+     "8": 324,
+     "9": 144,
+     "12": 108
+    }
+   ],
+   "gate": "GQOVSTAB/orders1296_324_and_order_distributions",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     9,
+     36
+    ],
+    [
+     9,
+     9,
+     27
+    ]
+   ],
+   "gate": "GQOVSTAB/plane_orbits_40rep_9_36_160rep_9_9_27",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     9
+    ],
+    [
+     27
+    ]
+   ],
+   "gate": "GQOVSTAB/transitive_on_9_ovoid_points_and_27_lines",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 989,
+ "gates_total": 992,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17034,6 +17079,23 @@
    "C12",
    "C13",
    "C14"
+  ]
+ },
+ "ovoid_stabilizers": {
+  "plane_orbits": [
+   [
+    9,
+    36
+   ],
+   [
+    9,
+    9,
+    27
+   ]
+  ],
+  "stab_orders": [
+   1296,
+   324
   ]
  },
  "permutation_character_gram": {

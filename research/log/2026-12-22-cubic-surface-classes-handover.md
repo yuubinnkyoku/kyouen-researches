@@ -2746,3 +2746,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: 40-orbit ovoid の特徴付け, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 60 / 442–444): GQ(4,2) ovoid 2 orbit の stabilizer 構造
+
+詳細ログ: `research/log/2026-12-25-ovoid-stabilizers.md`。
+
+- K3149: 40-orbit stabilizer order1296 (plane orbits9+36), 160-orbit order324
+  (9+9+27); 両方9 points/27 lines に推移的; order distributions も記録。
+- 新ゲート GQOVSTAB/* 3 → **992 ゲート / 669 テスト** (0 failed, OK)。
+- 残り: stabilizer 1296/324 の同定, 40-orbit ovoid の特徴付け, 11 incidence maps
+  部分代数, e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の
+  起源, torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

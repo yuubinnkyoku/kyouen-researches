@@ -806,3 +806,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQOVOID/*` (3) → **989 ゲート 0 失敗 / 666 テスト OK**。
 詳細ログ `2026-12-25-gq-ovoids-spreads.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 60 / 442–444): GQ(4,2) ovoid 2 orbit の stabilizer 構造
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3149](../knowledge/items/K3149-ovoid-stabilizers-structure.md) | computation | computed | **ovoid stabilizers**: 40-orbit stab1296 plane orbits9+36; 160-orbit stab324 orbits9+9+27; both transitive on9/27 lines; order dists |
+
+新ゲート `GQOVSTAB/*` (3) → **992 ゲート 0 失敗 / 669 テスト OK**。
+詳細ログ `2026-12-25-ovoid-stabilizers.md`。
