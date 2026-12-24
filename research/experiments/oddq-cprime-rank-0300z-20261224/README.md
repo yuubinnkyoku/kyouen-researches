@@ -32,6 +32,20 @@
    (偶数・q≤37、odd-full・q≤37)により **C'(z-kill) は全 S・
    全 q ≤ 37 で証明済み**。全称証明は 2 つの行列式非消滅
    (U1: det(E_q) ≠ 0 ∀q、U2: det(F_q) ≠ 0 ∀q≡1 mod 4)に正確帰着。
+6. **Theorem SR(shadow-kernel identity、全称、続続セッション)**:
+   K3114 の mod-4 影系の可解性は 1_S ∈ ker₂ B(E)(E の augmented
+   difference GF(2) 行列の右核)と同値。K3114 の例外 6 個
+   (q=11,17 で各 3)は 2 次元カーネルの非零 3 ベクトルの
+   サポートと完全一致(全偶数 S 52,068 個・違反 0 で検証)。
+   SNF 補題 v₂(det M) ≥ h−1+dim ker₂ B(M) と合わせて、影例外は
+   v₂(det E_q) > h−1 の q にしか起きない。dim ker B(E_q) = 0 なら
+   その q の全偶数 S が影で一括 kill(q ≤ 37 で 11,17 以外全て)。
+7. **V5(E 成分の明示的 GF(q) 元、HB の系)**: E[j][P] = χ_q(X[j][P])
+   (X ∈ GF(q)* 明示、根なし Vieta 経由)を q ∈ {5,...,19} 全成分で
+   検証。G = E^T E の成分は行にわたる平方剰余特徴和になる
+   (U1 の Jacobi 和路線への入力データ)。行・ペアの t 不変量は
+   同一集合 T を動き τ が t を保存。正規化後の Toeplitz/Hankel/
+   乗法構造は全 q で否定。
 
 ## 構成
 
@@ -44,6 +58,10 @@
 - `scripts/cprime_full.py`: OF1a/OF1b(OF 同値性の全列挙検証)・
   OF2(det F 厳密)・OF3(元系・F 系の全数探索)
 - `scripts/cprime_e4.py`: V0-V3b(半ビット閉形式・Vieta 検証)
+- `scripts/cprime_shadow_kernel.py`: K1(影⟺カーネルの全数検証)・
+  K2(dim ker B とサポート)・K3(v₂ 等号)
+- `scripts/cprime_chars.py`: V5(E 成分の明示的 GF(q) 元 X の抽出
+  と検証、t 不変量・構造観察データ)
 - `outputs/`: 上記の実行結果(JSON)
 - `MANIFEST-sha256`: 全ファイルの SHA-256
 
@@ -59,5 +77,9 @@ oddq_census_q19.py)は 2210z/2350z/0100z キットと byte-identical
 ## ステータス
 
 - Theorem ER/OF(帰着): proved(全称、導出は整数論証のみ)
+- Theorem SR(影⟺カーネル)+ SNF 補題: proved(全称)、
+  K1 全数検証は q ≤ 31・違反 0、ker B の次元は q ≤ 37 で計算
+- V5(E = χ_q(明示的 GF(q) 元)): HB の系として proved、
+  抽出・照合は q ∈ {5,...,19} で ALL PASS
 - det(E) ≠ 0 / det(F) ≠ 0: computed(q ≤ 37、厳密有理数計算)
 - C'(z-kill) 全体: q ≤ 37 で証明済み(上記の合成)、全称は U1+U2 が開
