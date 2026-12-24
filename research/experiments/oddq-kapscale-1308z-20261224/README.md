@@ -29,7 +29,14 @@ rho-pairs, q = 5..23):
 - **ROW-ID / PARTNER-SYM**: elementary kdet identities of the anchors
   and the partner-symmetry kappa_1(rho a) = (eta*kappa_2(a))^{-1}.
 - **Reduction of 10-4**: the kappa_1 value formula is equivalent to
-  ONE BIT per row, u_a = chi(kap_1^a) = chi(N(Y_1^a))*(-1)^{c_1^a}.
+  ONE BIT per row, u_a = chi(kap_1^a):
+  chi(kappa_1(a)) = u_{rho a}*u_a*chi(r_a)*(-1)^{w_1}. The identity
+  N-ANCHOR (proved, 51/51): chi(N(Y_i^a)) = (-1)^{c_i^a} shows
+  N(Y_1) carries no information about u_a (chi_K is trivial on
+  GF(q)*); u_a is the free sign of kap_1 = +/-sqrt(N(Y_1)*eta^{-c_1}).
+  (Erratum: the first published version wrongly stated
+  u_a = chi(N(Y_1^a))*(-1)^{c_1^a}, which is identically +1 and
+  refuted by the census data, chi(kap_1) = -1 on 27/51 rows.)
   A finite negative search (computed, NOT a nonexistence proof) shows
   no product of <= 3 factors from the 18-factor standard row-invariant
   pool fits chi(kapS1), chi(kapS2) or chi(r) on all 51 rows (best

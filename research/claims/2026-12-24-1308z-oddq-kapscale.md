@@ -33,8 +33,20 @@ Items: K3190 (new), K3187 (update: 10-4 progress note, not closed)
    swap / (eta*kappa_1(a))^{-1} id), both proved.
 
 4. **Reduction of K3187 10-4 (proved)**: the kappa_1 value formula
-   is equivalent to ONE BIT per row,
-   u_a = chi(kap_1^a) = chi(N(Y_1^a))*(-1)^{c_1^a}.
+   is equivalent to ONE BIT per row, u_a = chi(kap_1^a):
+   chi(kappa_1(a)) = u_{rho a}*u_a*chi(r_a)*(-1)^{w_1}, with
+   chi(r_a) computable from row data (KAP-PROD-R + frame).
+   Identity N-ANCHOR (proved, 51/51): chi(N(Y_i^a)) = (-1)^{c_i^a}
+   (from N(Y_i) = kap_i^2*eta^{c_i}, chi(eta) = -1; chi_K is
+   TRIVIAL on GF(q)*: chi_K(x) = chi(x)^{q+1} = 1) -- N(Y_1)
+   carries no information about u_a, which is the free sign of
+   kap_1 = +/-sqrt(N(Y_1)*eta^{-c_1}).
+   ERRATUM: the first published version of this claim stated
+   u_a = chi(N(Y_1^a))*(-1)^{c_1^a} (mistaking chi_K(kap_1) for
+   chi(kap_1)); that expression is identically +1 by N-ANCHOR and
+   is refuted by the census data (chi(kap_1) = -1 on 27/51 rows).
+   Corrected in the erratum commit; the one-bit reduction itself
+   is unaffected.
    A finite negative search (computed, NOT a nonexistence proof)
    over all products of <= 3 factors from an 18-factor standard
    row-invariant pool finds NO formula for chi(kapS1), chi(kapS2)
