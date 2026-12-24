@@ -7529,6 +7529,37 @@ class Ovoid40Distance2SchlafliTests(unittest.TestCase):
         self.assertEqual(sorted(iso.values()), list(range(27)))
 
 
+class Ovoid40CanonicalIsomorphismTests(unittest.TestCase):
+    """Exactly 3 group-preserving distance2 isomorphisms (K3158)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid40_canonical_isomorphism.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_count_three(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["count"], 3)
+        self.assertEqual(len(d["isomorphisms"]), 3)
+
+    def test_bijections(self):
+        for iso in self.d["isomorphisms"]:
+            self.assertEqual(len(iso), 27)
+            self.assertEqual(sorted(int(x) for x in iso), list(range(27)))
+            self.assertEqual(sorted(iso.values()), list(range(27)))
+        self.assertTrue(
+            self.d["checks"]["all_are_group_preserving_and_edge_isos"])
+
+    def test_groups(self):
+        d = self.d
+        self.assertEqual(len(d["groups_by_plane"]), 9)
+        self.assertEqual(len(d["plane_lines"]), 9)
+        self.assertTrue(all(len(v) == 3 for v in d["plane_lines"].values()))
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

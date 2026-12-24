@@ -895,3 +895,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3157: 27 distance2 ovoids は plane p ごと3個の9 groups; B ≅ Schläfli−9K3
   (explicit bijection witness); degree8, edges108, triangles36, traces0,216,216。
 - 検証: **1007 ゲート 0 失敗 / 684 テスト OK**; K3157 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 66 / 丸 454–456): group-preserving distance2 isomorphism はちょうど3個
+
+詳細: `research/log/2026-12-25-srg40-canonical-isomorphism.md`。
+
+- K3158: 各 group p→同じ plane p の3 lines に写す distance2≅Schläfli−9K3 の
+  graph isomorphism がちょうど3個 (backtracking); 3個とも bijection/edge iso/group。
+- 検証: **1010 ゲート 0 失敗 / 687 テスト OK**; K3158 validation エラー 0。

@@ -2835,3 +2835,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: canonical bijection, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 66 / 454–456): group-preserving distance2 isomorphism はちょうど3個
+
+詳細ログ: `research/log/2026-12-25-srg40-canonical-isomorphism.md`。
+
+- K3158: 各 group p→同じ plane p の3 lines に写す distance2≅Schläfli−9K3 の
+  graph isomorphism がちょうど3個 (backtracking); 3個とも bijection/edge iso/group。
+- 新ゲート GQ40CANON/* 3 → **1010 ゲート / 687 テスト** (0 failed, OK)。
+- 残り: 3 iso の関係/全 iso 数, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

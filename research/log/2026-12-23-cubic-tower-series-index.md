@@ -872,3 +872,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40D2SCHLAFLI/*` (3) → **1007 ゲート 0 失敗 / 684 テスト OK**。
 詳細ログ `2026-12-25-srg40-distance2-schlafli.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 66 / 454–456): group-preserving distance2 isomorphism はちょうど3個
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3158](../knowledge/items/K3158-srg40-distance2-group-preserving-isomorphism-three.md) | computation | computed | **group-preserving iso 3個**: 各 group p を同じ plane p の3 lines に写す distance2≅Schläfli−9K3; backtracking でちょうど3個 |
+
+新ゲート `GQ40CANON/*` (3) → **1010 ゲート 0 失敗 / 687 テスト OK**。
+詳細ログ `2026-12-25-srg40-canonical-isomorphism.md`。

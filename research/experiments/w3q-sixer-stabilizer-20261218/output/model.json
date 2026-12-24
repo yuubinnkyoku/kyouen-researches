@@ -15030,10 +15030,33 @@
    ],
    "gate": "GQ40D2SCHLAFLI/nine_groups_nine_removed_triangles",
    "ok": true
+  },
+  {
+   "detail": [
+    3
+   ],
+   "gate": "GQ40CANON/exactly_3_group_preserving_isomorphisms",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "GQ40CANON/three_bijections_all_group_preserving_edge_isos",
+   "ok": true
+  },
+  {
+   "detail": [
+    9,
+    9
+   ],
+   "gate": "GQ40CANON/nine_groups_nine_planes",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1007,
+ "gates_total": 1010,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17337,6 +17360,10 @@
    "C13",
    "C14"
   ]
+ },
+ "ovoid40_canonical_isomorphism": {
+  "all_bijective": true,
+  "group_preserving_isos": 3
  },
  "ovoid40_distance2_schlafli": {
   "distance2": "Schlafli - 9 line-triangles",

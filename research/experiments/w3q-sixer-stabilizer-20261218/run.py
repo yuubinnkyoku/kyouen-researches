@@ -10500,6 +10500,32 @@ def gate_ovoid40_distance2_schlafli():
             "spectrum": "8^1,2^12,(-1)^8,(-4)^6"}
 
 
+def gate_ovoid40_canonical_isomorphism():
+    """Exactly 3 group-preserving isos distance2 = Schlafli-9K3 (K3158)."""
+    import json
+    with open(os.path.join(OUT, "ovoid40_canonical_isomorphism.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40CANON/exactly_3_group_preserving_isomorphisms",
+         all(ch.values()) and d["count"] == 3
+         and len(d["isomorphisms"]) == 3
+         and ch["exactly_3_group_preserving_isomorphisms"],
+         [d["count"]])
+    gate("GQ40CANON/three_bijections_all_group_preserving_edge_isos",
+         ch["all_are_group_preserving_and_edge_isos"]
+         and ch["three_bijections"],
+         [ch["all_are_group_preserving_and_edge_isos"],
+          ch["three_bijections"]])
+    gate("GQ40CANON/nine_groups_nine_planes",
+         ch["nine_groups_of_three"]
+         and len(d["groups_by_plane"]) == 9
+         and len(d["plane_lines"]) == 9
+         and all(len(v) == 3 for v in d["plane_lines"].values()),
+         [len(d["groups_by_plane"]), len(d["plane_lines"])])
+    return {"group_preserving_isos": 3, "all_bijective": True}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11291,6 +11317,7 @@ def main():
     ovoid40_srg_out = gate_ovoid40_srg()
     ovoid40_subconstituents_out = gate_ovoid40_subconstituents()
     ovoid40_distance2_schlafli_out = gate_ovoid40_distance2_schlafli()
+    ovoid40_canonical_isomorphism_out = gate_ovoid40_canonical_isomorphism()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11629,6 +11656,7 @@ def main():
         "ovoid40_srg": ovoid40_srg_out,
         "ovoid40_subconstituents": ovoid40_subconstituents_out,
         "ovoid40_distance2_schlafli": ovoid40_distance2_schlafli_out,
+        "ovoid40_canonical_isomorphism": ovoid40_canonical_isomorphism_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,
