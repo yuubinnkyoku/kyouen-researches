@@ -11,6 +11,10 @@ audit-first re-parse):
   records (third INDET runlimit:cap at the resolving cap -> A30/B30 at 30M)
   are accepted iff the A30/B30 pair is pair-identical with result == the
   gate result (the 218829/660015/185861 pattern, 2200z ck2 precedent).
+  If the A30/B30 pair is itself INDET (runlimit:cap on both rows), the
+  disclosed 60M supplementary tier applies (anticipated by
+  build_verdict_7869): an A60/B60 pair at cap 60000000 must exist, be
+  pair-identical, and have result == the gate result (the 284139 pattern).
 Prints one line per key and a final PASS/FAIL count; exit 1 on any FAIL.
 """
 import os
@@ -123,7 +127,25 @@ for kid in order:
                 e1 = esc[1][2][:7] + esc[1][2][8:]
                 if e0 != e1:
                     problems.append("A30B30-not-pair-identical")
-                if esc[0][2][4] != str(resfin):
+                if esc[0][2][4] == "0":
+                    # 60M supplementary tier (the 284139 pattern, disclosed
+                    # addendum escalation anticipated by build_verdict_7869):
+                    # the A30/B30 pair is itself INDET (runlimit:cap on both
+                    # rows); the verdict source is then the A60/B60 pair at
+                    # 60M, which must be pair-identical with result == resfin.
+                    if "runlimit:cap" not in esc[0][2] or "runlimit:cap" not in esc[1][2]:
+                        problems.append("A30B30-INDET-without-runlimit")
+                    supp = [r for r in third_rows if r[1] in ("A60", "B60") and r[0] == 60000000]
+                    if len(supp) != 2:
+                        problems.append("A60B60-rows=%d" % len(supp))
+                    if len(supp) == 2:
+                        s0 = supp[0][2][:7] + supp[0][2][8:]
+                        s1 = supp[1][2][:7] + supp[1][2][8:]
+                        if s0 != s1:
+                            problems.append("A60B60-not-pair-identical")
+                        if supp[0][2][4] != str(resfin):
+                            problems.append("A60-result-vs-gate(%s vs %s)" % (supp[0][2][4], resfin))
+                elif esc[0][2][4] != str(resfin):
                     problems.append("A30-result-vs-gate(%s vs %s)" % (esc[0][2][4], resfin))
         elif a_rows[0][2][4] != str(resfin):
             problems.append("third-result-vs-gate(%s vs %s)" % (a_rows[0][2][4], resfin))
