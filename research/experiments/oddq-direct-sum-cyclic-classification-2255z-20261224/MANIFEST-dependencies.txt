@@ -1,0 +1,13 @@
+Dependencies of oddq-direct-sum-cyclic-classification-2255z-20261224
+(sha256 verified):
+
+None. direct_sum_cyclic.py is deterministic pure Python 3 (standard
+library only: itertools, json, collections). All direct-sum codes are
+constructed from first principles (even-weight words per block). No
+imports from previously published kits and no external data.
+
+Convention note (clarifies K3221's relabel wording): the residue-class
+relabel is t = k*o + p where p = block index in [0,k), o = in-block
+offset, so block p = {t : t mod k = p}. The shift t -> t+1 maps block p
+to block p+1 as a set; E_n is invariant under all in-block coordinate
+permutations, giving shift invariance.

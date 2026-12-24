@@ -1,0 +1,105 @@
+{
+ "theorem": "E_{n1} \u2295 ... \u2295 E_{nj} (n_i >= 2) is permutation-equivalent to a cyclic code iff n_1 = ... = n_j. (<=) K3221 relabel; (=>) weight-2 graph components = blocks, Aut preserves blocks, full N-cycle induces transitive block action -> all blocks equal.",
+ "case_3+5": {
+  "blocks": [
+   3,
+   5
+  ],
+  "N": 8,
+  "dim": 6,
+  "n_words": 64,
+  "injective": true,
+  "components_equal_blocks": true,
+  "aut_size": 720,
+  "full_cycles": 0,
+  "cyclic_equivalent": false,
+  "aut_size_predicted": 720,
+  "aut_size_matches_prediction": true
+ },
+ "case_2+4": {
+  "blocks": [
+   2,
+   4
+  ],
+  "N": 6,
+  "dim": 4,
+  "n_words": 16,
+  "injective": true,
+  "components_equal_blocks": true,
+  "aut_size": 48,
+  "full_cycles": 0,
+  "cyclic_equivalent": false,
+  "aut_size_predicted": 48,
+  "aut_size_matches_prediction": true
+ },
+ "case_2+3": {
+  "blocks": [
+   2,
+   3
+  ],
+  "N": 5,
+  "dim": 3,
+  "n_words": 8,
+  "injective": true,
+  "components_equal_blocks": true,
+  "aut_size": 12,
+  "full_cycles": 0,
+  "cyclic_equivalent": false,
+  "aut_size_predicted": 12,
+  "aut_size_matches_prediction": true
+ },
+ "case_2+2+4": {
+  "blocks": [
+   2,
+   2,
+   4
+  ],
+  "N": 8,
+  "dim": 5,
+  "n_words": 32,
+  "injective": true,
+  "components_equal_blocks": true,
+  "aut_size": 192,
+  "full_cycles": 0,
+  "cyclic_equivalent": false,
+  "aut_size_predicted": 192,
+  "aut_size_matches_prediction": true
+ },
+ "case_3+3": {
+  "blocks": [
+   3,
+   3
+  ],
+  "N": 6,
+  "dim": 4,
+  "n_words": 16,
+  "injective": true,
+  "components_equal_blocks": true,
+  "aut_size": 72,
+  "full_cycles": 12,
+  "cyclic_equivalent": true,
+  "aut_size_predicted": 72,
+  "aut_size_matches_prediction": true,
+  "k3221_shift_invariant": true,
+  "k3221_word_count": 16
+ },
+ "case_2+2": {
+  "blocks": [
+   2,
+   2
+  ],
+  "N": 4,
+  "dim": 2,
+  "n_words": 4,
+  "injective": true,
+  "components_equal_blocks": true,
+  "aut_size": 8,
+  "full_cycles": 2,
+  "cyclic_equivalent": true,
+  "aut_size_predicted": 8,
+  "aut_size_matches_prediction": true,
+  "k3221_shift_invariant": true,
+  "k3221_word_count": 4
+ },
+ "all_ok": true
+}
