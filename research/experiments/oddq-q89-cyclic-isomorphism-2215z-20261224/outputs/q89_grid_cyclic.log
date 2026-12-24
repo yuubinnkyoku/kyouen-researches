@@ -1,0 +1,14 @@
+[1] K_atom(q=89): dim=6 m=15 |A|=64 W={0: 1, 6: 25, 8: 30, 10: 3, 12: 5}
+[2] T_i (5x3pts) / Q_j (3x5pts) partitions OK, |T_i^Q_j|=1 (15/15), phi bijection OK
+[2] C_grid == K_atom relabeled by phi: True (64 words)
+[3] CRT relabel: bijection OK, shift-invariant (cyclic): True
+[4] defining set (from words): [0, 1, 2, 4, 7, 8, 11, 13, 14]
+[4] CRT-relabeled grid code == Y (gen (x+1)m1m7): True (64 words)
+[5] all 720 grid permutations preserve K_atom: True
+[5] 15-cycles in S_5 x S_3 action: 48 (= 24 five-cycles x 2 three-cycles)
+[5] 2215z pi in grid coords: sigma cycle len 5, tau cycle len 3
+[6] cyclic [15,6] classes: X={C0,C1,C3} W={0: 1, 6: 30, 8: 15, 10: 18}
+[6]                       Z={C0,C3,C7} W={0: 1, 6: 30, 8: 15, 10: 18} (=X: multiplier-7 equivalent)
+[6]                       Y={C0,C1,C7} W={0: 1, 6: 25, 8: 30, 10: 3, 12: 5} (=K_atom)
+-> /home/user/work/q89_grid_cyclic.json
+ALL OK

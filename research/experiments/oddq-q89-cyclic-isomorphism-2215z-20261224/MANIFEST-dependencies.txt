@@ -1,0 +1,28 @@
+Dependencies of oddq-q89-cyclic-isomorphism-2215z-20261224 (sha256 verified):
+
+1. light_cprime.py (O(q^2) light extractor, published as
+   research/experiments/oddq-light-census-2100z-20261224/scripts/light_cprime.py
+   in commit 8ca715f2, K3210)
+   sha256: 22862850f19a0919fdc54c631bafdb924ce22b51b56b417bfdbdea479bd9d79c
+   local copy /home/user/work/light_cprime.py is byte-exact (verified
+   against the published MANIFEST-sha256).
+
+2. atom_structure.py (build_E / gf2_kernel, published as
+   research/experiments/oddq-light-census-2100z-20261224/scripts/atom_structure.py
+   in commit 8ca715f2, K3210)
+   sha256: 49e8910fe6141b78554708c028645b098bc3a99f4450766aded21d428cfc6052
+   local copy is byte-exact (verified).
+
+No other inputs. q89_cyclic.py, q89_cyclic_verify.py and
+q89_grid_cyclic.py are deterministic pure Python 3 (no numpy/sympy);
+they re-derive the kernel and atoms from extract_light(89)
+independently of the census kit, construct all cyclic length-15 dim-6
+codes from first principles (GF(16) via the primitive polynomial
+x^4+x+1, minimal polynomials from Frobenius orbits), and verify the
+isomorphism by three independent paths (generator polynomial /
+defining set from words / zero-condition enumeration over all 2^15
+vectors). q89_grid_cyclic.py additionally reproduces the 2330z grid
+result (K3219) independently from its published statement (no files
+consumed) and unifies it with the cyclic structure via CRT. The 2330z
+published item K3219 was read for the correction; its data files are
+not inputs to any computation here.

@@ -1,0 +1,192 @@
+{
+ "pi_direct_ok": true,
+ "shift_ok": true,
+ "defining_set_from_words": [
+  0,
+  1,
+  2,
+  4,
+  7,
+  8,
+  11,
+  13,
+  14
+ ],
+ "defining_set_is_melas_even": true,
+ "melas_W": {
+  "0": 1,
+  "3": 5,
+  "5": 3,
+  "6": 25,
+  "7": 30,
+  "8": 30,
+  "9": 25,
+  "10": 3,
+  "12": 5,
+  "15": 1
+ },
+ "melas_even_equals_Arel": true,
+ "atom_map": [
+  {
+   "atom_idx": 0,
+   "cyclic_coord": 0,
+   "pairs": [
+    0,
+    23,
+    60
+   ]
+  },
+  {
+   "atom_idx": 7,
+   "cyclic_coord": 1,
+   "pairs": [
+    7,
+    16,
+    67
+   ]
+  },
+  {
+   "atom_idx": 8,
+   "cyclic_coord": 2,
+   "pairs": [
+    8,
+    15,
+    68
+   ]
+  },
+  {
+   "atom_idx": 11,
+   "cyclic_coord": 3,
+   "pairs": [
+    11,
+    12,
+    71
+   ]
+  },
+  {
+   "atom_idx": 4,
+   "cyclic_coord": 4,
+   "pairs": [
+    4,
+    19,
+    64
+   ]
+  },
+  {
+   "atom_idx": 3,
+   "cyclic_coord": 5,
+   "pairs": [
+    3,
+    20,
+    63
+   ]
+  },
+  {
+   "atom_idx": 6,
+   "cyclic_coord": 6,
+   "pairs": [
+    6,
+    17,
+    66
+   ]
+  },
+  {
+   "atom_idx": 13,
+   "cyclic_coord": 7,
+   "pairs": [
+    25,
+    55,
+    58
+   ]
+  },
+  {
+   "atom_idx": 2,
+   "cyclic_coord": 8,
+   "pairs": [
+    2,
+    21,
+    62
+   ]
+  },
+  {
+   "atom_idx": 12,
+   "cyclic_coord": 9,
+   "pairs": [
+    24,
+    54,
+    59
+   ]
+  },
+  {
+   "atom_idx": 10,
+   "cyclic_coord": 10,
+   "pairs": [
+    10,
+    13,
+    70
+   ]
+  },
+  {
+   "atom_idx": 14,
+   "cyclic_coord": 11,
+   "pairs": [
+    26,
+    56,
+    57
+   ]
+  },
+  {
+   "atom_idx": 5,
+   "cyclic_coord": 12,
+   "pairs": [
+    5,
+    18,
+    65
+   ]
+  },
+  {
+   "atom_idx": 1,
+   "cyclic_coord": 13,
+   "pairs": [
+    1,
+    22,
+    61
+   ]
+  },
+  {
+   "atom_idx": 9,
+   "cyclic_coord": 14,
+   "pairs": [
+    9,
+    14,
+    69
+   ]
+  }
+ ],
+ "aut_order": 720,
+ "stabilizer_order": 48,
+ "stabilizer_orbits": [
+  [
+   3,
+   10
+  ],
+  [
+   5,
+   6,
+   11,
+   12
+  ],
+  [
+   1,
+   2,
+   4,
+   7,
+   8,
+   9,
+   13,
+   14
+  ]
+ ],
+ "two_transitive": false,
+ "time_s": 0.9
+}
