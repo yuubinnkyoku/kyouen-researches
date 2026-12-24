@@ -33,7 +33,7 @@ def sgn(x, q):
 
 
 def main():
-    primes = [int(x) for x in sys.argv[1:7]] or [5, 7, 11, 13, 17, 19, 23]
+    primes = [int(x) for x in sys.argv[1:]] or [5, 7, 11, 13, 17, 19, 23]
     out = {}
     for q in primes:
         r = extract(q)

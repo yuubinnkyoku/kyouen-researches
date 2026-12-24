@@ -1,0 +1,18 @@
+# Dependencies (VENDORED byte-exact from the published repo blobs):
+#
+# needed by scripts/verify_comprank.py and the probe chain:
+#   anchor_full.py, probe_t3proof.py, oddq_norm_model.py,
+#   oddq_norm_model_fast.py, oddq_census_q19.py
+#     = byte-identical to the blobs of
+#       research/experiments/oddq-cpp-assembly-1445z-20261224/scripts/
+#       (published at commit d888e64b), which in turn vendored them
+#       byte-exact from the cpp-core kit (f94377b4) / 1100z / 0400z kits.
+#
+# sha256 (as published in the assembly kit MANIFEST):
+#   anchor_full.py           93bcc6028f9ec21fc0863270c803ec5bc5499ea46d36cb97cf2bd48c2fbfbcfd
+#   oddq_norm_model.py       64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+#   oddq_norm_model_fast.py  e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65
+#   oddq_census_q19.py       d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61
+#   probe_t3proof.py         0e832b95f1a5a8e54a07b8a00b950e766850e0a70508917ff8a4381466b81942
+#
+# The vendored copies here are byte-identical to those published blobs.

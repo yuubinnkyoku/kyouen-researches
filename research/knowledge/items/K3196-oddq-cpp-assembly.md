@@ -26,6 +26,9 @@ relations:
   - type: related
     target: K3176
     note: "SEC-CHAR。CPP-SEC (K3195) 合成の第1要素として組立に寄与"
+  - type: related
+    target: K3197
+    note: "本項目の COMP-CF の rank-1 構造（行因子 = crossed/parallel 指示子、対因子 pair-only）は K3197 で全称証明（T1c + WRAP 補題 + PAIR-EQ）。残る g(P) 同定は K3197 により HALF-NEG（χ(c*/2) = −1）+ U-CF（ξ=0 対での u[P] 閉形式）の2つの pair-level スカラーに分解済み"
 artifacts:
   - path: research/experiments/oddq-cpp-assembly-1445z-20261224/scripts/verify_assembly.py
     role: verifier
@@ -119,6 +122,8 @@ g(P) := γ^{ξ(P)}(−1)^P·u[P]/(chN·C_q·(−1)^Q·(−1)^{[Q>d]}·u[P]^{ξ(P
 cls(Y₁)+cls(Y₂) ≡ d 奇）。0/384、sec のみ四隅 rank-1 一貫性は
 q=23 で 0/5940。K3195 残課題1 の u-因子 ε₁ 依存は転移符号 m(c₂)
 による補償の下で rank-1。
+※1550z 追記: この rank-1 構造（対因子の明示形 X(P) = −(−1)^{[(d−s(P))%ncls≥h]}
+を含む）は K3197 で proved。g(P) = X(P) 同定は HALF-NEG + U-CF に分解済み。
 
 ### §5 TAN-CF（computed; K3195 残課題2 の computed 閉包）
 
@@ -137,6 +142,10 @@ sec 列（B1 0 失敗）+ 接線列（TC 0 失敗）で T3-CF が per-entry 再�
 （per-entry 検証済み、構成要素は全て proved 框内）、(2) EPS-XOR の
 証明、(3) COMP-CF の証明（§3 の ε₁ 明示形と m(c₂) の場合分れで
 閉じる見込み）、(4) TAN-CF の証明。
+※1550z 更新: (2) EPS-XOR は K3181 で既に proved（閉形式 ξ(P) =
+[(P+h) mod ncls < (d−P−h) mod ncls]）。(3) の rank-1 部分は K3197
+で proved、残るは HALF-NEG + U-CF の2つの pair-level スカラー。
+残る証明負担は (1) + HALF-NEG + U-CF + (4)。
 
 ## 検証
 
