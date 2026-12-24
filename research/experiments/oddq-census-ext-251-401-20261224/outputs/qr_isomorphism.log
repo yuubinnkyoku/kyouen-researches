@@ -1,0 +1,12 @@
+q=373: dim=8 m=17 relation-dim=9
+weight-5 words: 34
+co-degree values: {2: 68, 3: 68}
+G3 degrees: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+17-cycles in Aut(G3) preserving check (found 4):
+sigma orbit: [0, 1, 5, 9, 13, 14, 10, 6, 2, 16, 3, 7, 11, 15, 12, 8, 4]
+sigma(R) == R: True
+R relabeled is cyclic: True
+QR_17 size: 512  NQR_17 size: 512
+R_cyclic == QR_17: True
+R_cyclic == NQR_17: False
+MULTIPLIER FOUND: x -> 1 x maps R_cyclic onto QR_17 -> R is isomorphic to QR_17 (constructive)
