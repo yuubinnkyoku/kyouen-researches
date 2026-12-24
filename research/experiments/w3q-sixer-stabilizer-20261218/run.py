@@ -9653,6 +9653,36 @@ def gate_c12_c13_c14_coxeter_regular():
     return {"C13": "Coxeter", "C12": "Coxeter^2", "C14": "regular order9"}
 
 
+def gate_fourth_cumulants():
+    """Mixed fourth cumulants of configuration counts: all 715 positive (K3123)."""
+    import json
+    with open(os.path.join(OUT, "fourth_cumulants.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    sm = d["summary"]
+    gate("CUMUL4/715_positive_Haar_and_q2_no_zero_negative",
+         all(ch.values()) and len(d["mixed_fourth_cumulants"]["Haar"]) == 715
+         and len(d["mixed_fourth_cumulants"]["q2"]) == 715
+         and sm["Haar"]["positive"] == 715 and sm["q2"]["positive"] == 715
+         and sm["Haar"]["zero"] == 0 and sm["q2"]["zero"] == 0
+         and sm["Haar"]["negative"] == 0 and sm["q2"]["negative"] == 0
+         and ch["all_715_positive_Haar"] and ch["all_715_positive_q2"]
+         and ch["no_zero_negative"],
+         [sm["Haar"], sm["q2"]])
+    gate("CUMUL4/minmax_Haar_57_811530_q2_1561_256_3248251_128",
+         sm["Haar"]["min"] == "57" and sm["Haar"]["max"] == "811530"
+         and sm["q2"]["min"] == "1561/256"
+         and sm["q2"]["max"] == "3248251/128",
+         [sm["Haar"]["min"], sm["Haar"]["max"],
+          sm["q2"]["min"], sm["q2"]["max"]])
+    gate("CUMUL4/single_S4_kappa4_expected",
+         ch["single_kappa4_positive_expected"]
+         and d["mixed_fourth_cumulants"]["Haar"]["sixerline432|sixerline432|sixerline432|sixerline432"] == "811530",
+         [d["mixed_fourth_cumulants"]["Haar"]["lines27|lines27|lines27|lines27"]])
+    return {"count": 715, "min_Haar": 57, "min_q2": "1561/256"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10421,6 +10451,7 @@ def main():
     invisible_classes_signature_out = gate_invisible_classes_signature()
     higher_cumulants_out = gate_higher_cumulants()
     c12_c13_c14_coxeter_regular_out = gate_c12_c13_c14_coxeter_regular()
+    fourth_cumulants_out = gate_fourth_cumulants()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10736,6 +10767,7 @@ def main():
         "invisible_classes_signature": invisible_classes_signature_out,
         "higher_cumulants": higher_cumulants_out,
         "c12_c13_c14_coxeter_regular": c12_c13_c14_coxeter_regular_out,
+        "fourth_cumulants": fourth_cumulants_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -618,3 +618,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `COXREG/*` (3) → **938 ゲート 0 失敗 / 615 テスト OK**。
 詳細ログ `2026-12-24-c12-c13-c14-coxeter-regular.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 44 / 408–410): mixed fourth cumulants の全正値性
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3123](../knowledge/items/K3123-mixed-fourth-cumulants-positivity.md) | computation | computed | **mixed fourth cumulants**: 全715が Haar/q2 で厳密に正; Haar min57 max811530; q2 min1561/256 |
+
+新ゲート `CUMUL4/*` (3) → **941 ゲート 0 失敗 / 618 テスト OK**。
+詳細ログ `2026-12-24-mixed-fourth-cumulants.md`。

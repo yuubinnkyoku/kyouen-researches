@@ -6809,6 +6809,38 @@ class CoxeterRegularElementTests(unittest.TestCase):
         self.assertTrue(self.d["checks"]["traces_orders"])
 
 
+class FourthCumulantsTests(unittest.TestCase):
+    """Mixed fourth cumulants of configuration counts (K3123)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "fourth_cumulants.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_all_positive(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["summary"]["Haar"]["positive"], 715)
+        self.assertEqual(d["summary"]["q2"]["positive"], 715)
+        self.assertEqual(d["summary"]["Haar"]["negative"], 0)
+        self.assertEqual(d["summary"]["q2"]["negative"], 0)
+
+    def test_minmax(self):
+        sm = self.d["summary"]
+        self.assertEqual(sm["Haar"]["min"], "57")
+        self.assertEqual(sm["Haar"]["max"], "811530")
+        self.assertEqual(sm["q2"]["min"], "1561/256")
+        self.assertEqual(sm["q2"]["max"], "3248251/128")
+
+    def test_single_S4(self):
+        q = self.d["mixed_fourth_cumulants"]["Haar"]
+        self.assertEqual(q["lines27|lines27|lines27|lines27"], "59")
+        self.assertEqual(
+            q["sixerline432|sixerline432|sixerline432|sixerline432"],
+            "811530")
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

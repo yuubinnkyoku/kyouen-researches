@@ -2491,3 +2491,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: C14/C12/C13 の幾何への含意, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 44 / 408–410): mixed fourth cumulants の全正値性
+
+詳細ログ: `research/log/2026-12-24-mixed-fourth-cumulants.md`。
+
+- K3123: 全715 mixed fourth cumulants が Haar/q2 両方で厳密に正
+  (Haar min57/max811530; q2 min1561/256≈6.0977, max3248251/128≈25377);
+  K3121 と合わせ 1–4次 joint cumulants 全正。
+- 新ゲート CUMUL4/* 3 → **941 ゲート / 618 テスト** (0 failed, OK)。
+- 残り: 高次 cumulants 全正の一般証明, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

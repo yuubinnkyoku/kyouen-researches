@@ -2196,6 +2196,11 @@
   "saturated_basis_snf": "1^7",
   "torsion_generators": 2
  },
+ "fourth_cumulants": {
+  "count": 715,
+  "min_Haar": 57,
+  "min_q2": "1561/256"
+ },
  "full_exterior_symmetric_lattice": {
   "exterior_chars": 1881,
   "rank": 25,
@@ -13858,10 +13863,51 @@
    ],
    "gate": "COXREG/orders_traces",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "max": "811530",
+     "max_float": 811530.0,
+     "min": "57",
+     "min_float": 57.0,
+     "negative": 0,
+     "positive": 715,
+     "zero": 0
+    },
+    {
+     "max": "3248251/128",
+     "max_float": 25376.9609375,
+     "min": "1561/256",
+     "min_float": 6.09765625,
+     "negative": 0,
+     "positive": 715,
+     "zero": 0
+    }
+   ],
+   "gate": "CUMUL4/715_positive_Haar_and_q2_no_zero_negative",
+   "ok": true
+  },
+  {
+   "detail": [
+    "57",
+    "811530",
+    "1561/256",
+    "3248251/128"
+   ],
+   "gate": "CUMUL4/minmax_Haar_57_811530_q2_1561_256_3248251_128",
+   "ok": true
+  },
+  {
+   "detail": [
+    "59"
+   ],
+   "gate": "CUMUL4/single_S4_kappa4_expected",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 938,
+ "gates_total": 941,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

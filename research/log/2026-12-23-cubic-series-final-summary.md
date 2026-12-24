@@ -654,3 +654,13 @@ trace モーメントの文献照合、twist/H¹。
   C12=Φ3Φ6² (C13²=C12; Coxeter²; order6), C14=Φ9=t⁶+t³+1 (regular order9;
   C14³=C11, C14⁹=1)。
 - 検証: **938 ゲート 0 失敗 / 615 テスト OK**; K3122 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 44 / 丸 408–410): mixed fourth cumulants の全正値性
+
+詳細: `research/log/2026-12-24-mixed-fourth-cumulants.md`。
+
+- K3123: 全715 mixed fourth cumulants が Haar・q2 両方で厳密に正
+  (Haar min57/max811530; q2 min1561/256, max3248251/128); 1–4次 joint cumulants 全正。
+- 検証: **941 ゲート 0 失敗 / 618 テスト OK**; K3123 validation エラー 0。
