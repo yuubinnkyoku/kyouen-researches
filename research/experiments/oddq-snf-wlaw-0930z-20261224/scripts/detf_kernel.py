@@ -6,10 +6,13 @@ its 2-adic valuation, its squarefree kernel, and the GF(2) kernel of F mod 2.
 
 Computed observations (8/8 primes q = 5,13,17,29,37,41,53,61):
   - dim ker2 F = 1 for ALL of them, and the kernel is spanned by the
-    all-ones vector 1 (i.e. every row of F has an even number of odd
-    entries). Zeroing the tangent diagonal creates this kernel: for the
-    primes with dim ker2 B(E) = 0 (e.g. q = 61) the all-ones vector is
-    NOT in ker2 E, so row sums of E reduce mod 2 to the tangent entries.
+    all-ones vector 1. PROVED (universal, q = 1 mod 4): dl and tang_D are
+    +-1 (pipeline-asserted), so E is a +-1 matrix and E mod 2 = J; F has
+    order h = (q+1)/2 odd, each row has one zero (at tau_j) and h-1
+    entries +-1, so each row sum = h-1 = 0 (mod 2). The = 1 part (corank
+    exactly 1, not more) is computed: proved for the six q = 5 mod 8
+    primes via v2(det F) = 1, computed directly for q = 17, 41.
+    Note: E mod 2 = J makes any mod-2 statement about E entries vacuous.
   - v2(det F_q) = 1 if q = 5 mod 8, v2(det F_q) = 2 if q = 1 mod 8.
     Combined with dim ker2 F = 1 this pins the 2-part of SNF(F) to
     [2] (q = 5 mod 8) resp. [4] (q = 1 mod 8): exactly one even invariant

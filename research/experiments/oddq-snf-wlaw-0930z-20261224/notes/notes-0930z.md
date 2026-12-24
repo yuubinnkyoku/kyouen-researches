@@ -230,3 +230,33 @@ q = 5, 13, 17, 29, 37, 41, 53, 61 (all q = 1 mod 4 with saved data):
 Status: computed observations on 8 primes; no universal claim. Next data
 point for the q = 1 mod 8 branch and the m = 3 branch: q = 73 (1 mod 8,
 3 | h = 36) — requires the q >= 71 memory route of §4.
+
+## §5.1 Upgrade: the all-ones kernel of F is PROVED (same session, follow-up)
+
+The first bullet of §5 ("proof lead: a row-parity argument") closes trivially,
+and the observation is upgraded from computed to proved:
+
+**PROVED (universal, all q = 1 mod 4).** 1 ∈ ker2 F_q.
+Proof: dl and tang_D are ±1 by the extraction pipeline (cprime_data.py
+asserts `abs(dl) == 1`; verified across all 5114 sec entries and all rows of
+the 17 saved primes). Hence E is a ±1 matrix and E mod 2 = J (all-ones
+matrix). F has order h = (q+1)/2 (odd for q = 1 mod 4), each row has exactly
+one zero (at column tau_j) and h−1 entries ±1; mod 2 every ±1 entry is 1, so
+each row sum ≡ h−1 ≡ 0 (mod 2). ∎
+
+Corollaries and consequences for the rest of §5:
+- E·1 ≡ h·1 (mod 2): for q = 1 mod 4 (h odd) every row sum of E is odd, so
+  1 ∉ ker2 E — the published dim ker2 B(E) = 0 primes are consistent
+  trivially. For q = 3 mod 4 (h even) E·1 ≡ 0, i.e. 1 ∈ ker2 E always; the
+  core reduction (Lemma CR, K3162) is what removes this trivial vector.
+- For the six q = 5 mod 8 primes, v2(det F) = 1 (computed) now PROVES
+  corank(F mod 2) = 1 exactly (two or more even invariant factors would
+  force v2 ≥ 2). For q = 17, 41 corank = 1 is computed directly. Universal
+  conjecture remaining: corank(F_q mod 2) = 1 for all q = 1 mod 4.
+- Negative result (recorded to prevent re-search): any mod-2 statement
+  about E entries is vacuous because E mod 2 = J. In particular the
+  tempting "pair symmetry" E[j][s(P)] ≡ E[j][P] (mod 2) holds trivially
+  for ALL (j, P) at every q (checked: 0 failures / 5224 cases, both
+  q = 1 and 3 mod 4) and carries no information.
+  The non-trivial content of §5 is exactly: v2(det F) = 1 + [q = 1 mod 8],
+  corank(F mod 2) = 1, and the {2, 3}-supported squarefree kernel of det F.
