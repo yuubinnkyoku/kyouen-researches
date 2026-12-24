@@ -41,6 +41,12 @@ artifacts:
   - path: research/experiments/oddq-q89-verify-1915z-20261224/outputs/cprime_data_q79.json
     role: data
     note: "本セッション fast5 抽出 (q=79): dim ker B = 0・371.0s・peak 540MB。出版 stack4 版と time 欄除き深一致"
+  - path: research/experiments/oddq-q89-verify-1915z-20261224/scripts/compare_q89_reextract.py
+    role: verifier
+    note: "追補 (出版後同一セッション): 出版キット依存の byte-exact fast5 スタックで q=89 幾何を再抽出し出版データと比較。深一致 + core 値一致 (585.7s・peak 877MB vs 出版 601.4s)"
+  - path: research/experiments/oddq-q89-verify-1915z-20261224/outputs/compare_q89_reextract.json
+    role: data
+    note: "q=89 幾何再検証記録: data_deep_equal_time_stripped=true (45 pairs・1980 sec エントリ)・dim/detE/detC/CR3 全一致。幾何→データ→主張の全チェーンが独立確認された"
 ---
 
 # q=89 独立検証 + q=73/79 クロススタック二重確定
@@ -92,8 +98,9 @@ MANIFEST と突合してから**。
 ## 検証と限界
 
 - 全て決定論的有限計算 (computed)。
-- q=89 検証は「出版データ + 仕様からの再導出」であり、幾何
-  計算自体の独立再実行ではない (q=73/79 は fast5 による
-  幾何の独立再実行を含む)。q=89 幾何の完全独立再検証は
-  fast5 再抽出 (~10 分) が次候補。
+- q=89 検証は「出版データ + 仕様からの再導出」だが、追補で
+  同一 fast5 実装による幾何の再抽出 (585.7s・出版データと
+  time 欄除き深一致) も実施済み → 幾何 → データ → 主張の
+  全チェーンが確認された。幾何の**異実装**クロスチェックは
+  q=73/79 (fast5 vs 出版 stack4) のみで成立。
 - 生存/反例ラベルの帰属は K3206 のまま。本項目はその確認。

@@ -79,11 +79,32 @@ q=73/79 を独立再抽出し、`scripts/compare_q7379.py`
 誤配置版での比較は mine-vs-mine の無効比較であり、
 outputs/compare_q7379.json は差し替え後の正規版で上書き済み。
 
+## 成果 3: q=89 幾何自体の再検証 (fast5 再抽出・深一致)
+
+上記 2 つで「出版データ → 主張」の再導出は完了したが、
+「幾何 → 出版データ」の再実行が残っていたため、同一の
+検証済み fast5 スタック (出版キットの byte-exact 依存) で
+q=89 抽出を再実行した (`scripts/compare_q89_reextract.py`・
+`outputs/compare_q89_reextract.json`):
+
+- **再抽出データが出版 cprime_data_q89.json と time 欄を除き
+  深一致** (45 pairs・1980 sec エントリ・全フィールド)。
+- core 値一致: dim ker B = 6・det E = −2^52·5^3·71^2·16111^2・
+  det C = 2^8·5^3·71^2·16111^2・CR3 = False。
+- 抽出時間は独立 (585.7s・peak 877MB vs 出版 601.4s・877MB)
+  で別ランであることを確認。
+
+これで q=89 の全チェーン (幾何 → データ → 主張) が独立確認
+された。ただし幾何の再実行は同一実装 (fast5) による
+replication であり、q=73/79 のような異実装クロスチェックは
+「出版 stack4 vs 本セッション fast5」に対してのみ成立。
+
 ## 実行方法
 
 ```sh
 python3 scripts/verify_q89_independent.py   # -> outputs/verify_q89.json
 python3 scripts/compare_q7379.py            # -> outputs/compare_q7379.json
+python3 scripts/compare_q89_reextract.py     # -> outputs/compare_q89_reextract.json
 ```
 
 依存データ (出版キット由来・MANIFEST-dependencies.txt で
@@ -94,8 +115,8 @@ sha256 管理): cprime_small・q59/67/71/83 データ
 ## 検証の性質
 
 上記はすべて決定論的有限計算 (computed)。検証は「出版データ
-+ その仕様からの再導出」であり、抽出の幾何計算自体の独立
-再実行は q=73/79 (fast5 による) のみ。q=89 の幾何の独立
-再検証は fast5 による再抽出 (推定 ~10 分・877MB) が別レーン
-の候補。E3K・CR3-K・SECTOR-IND・TAU-SPLIT・ATOM-ORBIT の
-生存/反例ラベルは K3206 のままで、本キットはその確認のみ。
++ その仕様からの再導出」であり、q=89 の幾何自体は同一
+fast5 実装による再抽出 (成果 3) で、異実装による幾何の独立
+再実行は q=73/79 (fast5 vs 出版 stack4) のみ。E3K・CR3-K・
+SECTOR-IND・TAU-SPLIT・ATOM-ORBIT の生存/反例ラベルは K3206
+のままで、本キットはその確認のみ。
