@@ -110,3 +110,16 @@ dim 0 は E3K 必要条件 (3|h) の不足から自明。
 3. ATOM-ORBIT (K3204) の証明タスク・TAU-SPLIT 行因子候補は
    継続課題。
 4. 11×11 空盤 UNKNOWN 不変・verdicts 不消費 (本ログは oddq 界隈)。
+
+## 追補 (第 2 コミット・~19:4xZ)
+
+**DIVISOR-ORBIT 抽出データ検証の完結**: 1550z 抽出データ
+(cprime_data_q59/67/71.json) に対して divisor_orbits_q_data.py を
+実行。q=59 (ncls=60・d=15) pass = {1,2,3,4,5,6,10,12,15,20,30}・
+q=67 (ncls=68・d=41) pass = {1,2,4,17,34}・q=71 (ncls=72・d=45)
+pass = {1,2,3,4,6,8,9,12,18,24,36}・すべて真因数集合と一致・
+converse OK。これで抽出データによる定理 (K3204・全称 proved)
+検証は抽出済み全 6 大型素数 (59, 67, 71, 73, 79, 83) で完結
+(小素数は 1630z light スイープ q=3..43 で被覆済み)。
+キット outputs に 3 JSON を追記・MANIFEST-sha256 再生成・
+K3204 item に追補 note。
