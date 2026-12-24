@@ -1,0 +1,80 @@
+{
+ "lemma": "(E_n)^k is permutationally equivalent to the length-nk cyclic code with generator x^k+1 (relabel t=k*p+b; shift permutes blocks as sets; E_n is S_n-invariant; dual = span of residue-class indicators)",
+ "verified": [
+  {
+   "q": 269,
+   "type": "(E_5)^3",
+   "m": 15,
+   "blocks": 3,
+   "block_size": 5,
+   "weight2": 30,
+   "shift_invariant": true,
+   "equals_cyclic": true,
+   "dual_indicators_orthogonal": true
+  },
+  {
+   "q": 491,
+   "type": "(E_3)^2",
+   "m": 6,
+   "blocks": 2,
+   "block_size": 3,
+   "weight2": 6,
+   "shift_invariant": true,
+   "equals_cyclic": true,
+   "dual_indicators_orthogonal": true
+  },
+  {
+   "q": 59,
+   "type": "(E_3)^2",
+   "m": 6,
+   "blocks": 2,
+   "block_size": 3,
+   "weight2": 6,
+   "shift_invariant": true,
+   "equals_cyclic": true,
+   "dual_indicators_orthogonal": true
+  },
+  {
+   "q": 233,
+   "type": "E_9",
+   "m": 9,
+   "weight2": 36,
+   "equals_even_weight": true,
+   "equals_cyclic": true
+  },
+  {
+   "q": 521,
+   "type": "E_9",
+   "m": 9,
+   "weight2": 36,
+   "equals_even_weight": true,
+   "equals_cyclic": true
+  },
+  {
+   "q": 167,
+   "type": "E_7",
+   "m": 7,
+   "weight2": 21,
+   "equals_even_weight": true,
+   "equals_cyclic": true
+  },
+  {
+   "q": 109,
+   "type": "E_5",
+   "m": 5,
+   "weight2": 10,
+   "equals_even_weight": true,
+   "equals_cyclic": true
+  },
+  {
+   "q": 11,
+   "type": "E_3",
+   "m": 3,
+   "weight2": 3,
+   "equals_even_weight": true,
+   "equals_cyclic": true
+  }
+ ],
+ "note": "combined with K3216 (q=373 QR_17^perp cyclic) and K3220 (q=89 Melas-even cyclic), all 31 exception K_atoms are cyclic-equivalent with explicit generators: x+1 (E_m), x^2+1 ((E_3)^2), x^3+1 ((E_5)^3), (x+1)m1m7 (q=89), QR_17 dual (q=373)",
+ "time_s": 9.1
+}

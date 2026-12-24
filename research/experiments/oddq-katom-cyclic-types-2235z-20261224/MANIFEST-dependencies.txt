@@ -1,0 +1,26 @@
+Dependencies of oddq-katom-cyclic-types-2235z-20261224 (sha256 verified):
+
+1. light_cprime.py (O(q^2) light extractor, published as
+   research/experiments/oddq-light-census-2100z-20261224/scripts/light_cprime.py
+   in commit 8ca715f2, K3210)
+   sha256: 22862850f19a0919fdc54c631bafdb924ce22b51b56b417bfdbdea479bd9d79c
+   local copy /home/user/work/light_cprime.py is byte-exact (verified
+   against the published MANIFEST-sha256).
+
+2. atom_structure.py (build_E / gf2_kernel, published as
+   research/experiments/oddq-light-census-2100z-20261224/scripts/atom_structure.py
+   in commit 8ca715f2, K3210)
+   sha256: 49e8910fe6141b78554708c028645b098bc3a99f4450766aded21d428cfc6052
+   local copy is byte-exact (verified).
+
+3. q89_cyclic.py (published in this session's kit
+   research/experiments/oddq-q89-cyclic-isomorphism-2215z-20261224/scripts/
+   in commit d46596bb, K3220) — katom_code/wdist helpers only
+   (K_atom construction from extract_light). sha256 in that kit's
+   MANIFEST-sha256. The kit's copy is byte-exact (verified).
+
+No other inputs. katom_cyclic_types.py is deterministic pure Python 3
+(no numpy/sympy). Block structures are auto-detected from the K_atom's
+own weight-2 words (no external data). The cyclic codes are constructed
+from first principles (span of shifts of the generator's coefficient
+vector).
