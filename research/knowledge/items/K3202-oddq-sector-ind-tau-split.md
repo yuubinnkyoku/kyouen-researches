@@ -4,7 +4,7 @@ title: "TAU-SPLIT 予想 (conjectured、8/8): M 制限行和 A_j := Σ_{P∈M} E
 kind: proposition
 status: conjectured (TAU-SPLIT 8/8・TS0 分解/TS1 無条件 S 値/TS2 Δ 二分法/TS3 単一行検定が check_tau_split.py で全 PASS。全称主張しない)
 topics: oddq, cprime, shadow, kernel, sector, tangent-pair, row-sum, class-circle
-aliases: [TAU-SPLIT, tau-factorization, SECTOR-IND refinement, single-row dim test]
+aliases: [TAU-SPLIT, tau-factorization, SECTOR-IND refinement, single-row dim test, GF(2) parity reformulation]
 relations:
   - type: depends_on
     target: K3201
@@ -31,6 +31,12 @@ artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/tau_split_check.json
     role: data
     note: "素数ごとの g(S)・g(M)・Δ・整数クラス値・M1/M2 値・接線相関。ALL_PASS: TS0/TS1/TS2/TS3/TS4/接線相関すべて true"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/probe_gf2_functionals.py
+    role: verifier
+    note: "GF(2) 定式化の検証器 (G0-G5): f_M = a·1_M (mod 2) の typ(tau) 分解 (P1)・ピン止め S 値 f(S) = |S_r|−1 (P2・q≥11)・dim 反転 f(M)−f(S) = [dim=0] (P3)・TS0-TS2 との整合 (A_j = |M| − 2f_M(j))・1_M の一意性 (S_r/T/M1/M2 は分解しない)・f_Sr の不分解。G0-G3 は 8 素数・G4/G5 は q≥11 の 7 素数で ALL PASS (q=5 は |S_r|=1 の退化)"
+  - path: research/experiments/oddq-q71-sectors-1550z-20261224/outputs/gf2_functionals.json
+    role: data
+    note: "素数ごとの f(S)・f(M)・G0-G5・セクター汎関数別の分解判定。q=83 予測: |S_r|=14 → f(S)=1・E3K dim∈{2,4} 予測なら f(M)=1 → 全行 A_j ≡ 2 (mod 4)"
 date: 2026-12-24
 ---
 
@@ -126,6 +132,43 @@ g(S)=0・g(M)=2 の逆転を説明するか (あるいは両方か) は未決。
    完成がおそらく必要。接線エントリ E[j][tau_j] = tang_D[0] は
    行ごとに特殊で、接線相関 (bulk + tang ≡ g(M)) の証明には
    接線列の閉形式 (TAN-CF・K3196 で computed) の proved 化が要る。
+
+## GF(2) 定式化 (P1/P2/P3・probe_gf2_functionals.py・G0-G5 全 PASS)
+
+a_j := [E[j] = −1] (指示行・B の構成行そのもの) とおき、
+GF(2) 汎関数 f_X(j) := (a_j·X) mod 2 を定義する。X = 1_M は
+M 列上の −1 個数の偶奇で、A_j = |M| − 2 f_M(j) (整数式) により
+
+    A_j ≡ 2 (mod 4)  ⟺  f_M(j) = 1。
+
+したがって TAU-SPLIT は次の GF(2) 主張と同値:
+
+- **P1 (分解)**: f_m(j) は各 tau クラス上で定数。[8/8]
+- **P2 (ピン止め S 値)**: q ≥ 11 で **f_m(S クラス) = |S_r| − 1
+  (mod 2)**。[7/7・q=5 は actual 1 vs pinned 0 で違反]
+  (P2 ⟺ TS1: |M| = 2|S_r| により g(S) = |M| − 2f(S) ≡ 2 (mod 4)。)
+- **P3 (dim 反転)**: **f_m(M クラス) − f_m(S クラス) =
+  [dim ker B = 0] (mod 2)**。[8/8]
+  (P3 ⟺ TS2: Δ = 2(f(M) − f(S)) mod 4。)
+
+**P2 + P3 は最安の dim 証明書を与える**: f(S) は |S_r| から
+事前に決まるので、単一 M-tau 行の f_m の偶奇だけで dim が
+決まる (f(M) = f(S) ⟺ dim > 0・f(M) ≠ f(S) ⟺ dim 0)。
+mod 4 計算すら不要の純 GF(2) 検定。
+
+**一意性 (G4・q ≥ 11 で 7/7)**: セクター汎関数 X ∈
+{1_M, 1_Sr, 1_T, 1_M1, 1_M2} のうち **1_M のみが typ(tau_j)
+で分解する** (dim 0 素数 23, 29, 71 で有意・例外では f_m が
+定数 = SECTOR-IND そのもの)。f_Sr は 7 種の行不変量
+(typ(tau)・tau%3・j%3・j%2・tang・u[tau]・typ+tang) のどれでも
+分解しない (G5・7/7) — M 特異性は頑健。
+
+**q=83 予測 (P2/P3 経由)**: h = 42・|S_r| = 14 → f(S) = 1。
+E3K が予測する dim ∈ {2, 4} なら P3 は f(M) = f(S) = 1 を予測
+→ 全行 A_j ≡ 2 (mod 4) (SECTOR-IND 陽性テストと一致)。
+逆に f(M) = 0 なら dim 0 (E3K/mod-24 予測の反例)。
+q=5 の G4/G5 退化: |S_r| = 1 で 1_Sr が単列になり接線エントリ
+構造から自明に分解するため、一意性は q ≥ 11 で有意。
 
 ## 限界
 

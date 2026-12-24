@@ -69,6 +69,14 @@ E3K-S (3) proved 昇格・SECTOR-IND 予想 (8/8) + E3K-S (1)(2) への
    `scripts/check_tau_split.py` → `outputs/tau_split_check.json`
    (TS0 分解・TS1 無条件 S 値・TS2 Δ 二分法・TS3 単一行・
    TS4 部分セクター非分解・接線相関、全 8 保存素数 PASS)。
+10. **TAU-SPLIT GF(2) 定式化 (P1/P2/P3・K3202 追記)**:
+   f_M(j) = (a_j·1_M) mod 2 (M 列上の −1 個数の偶奇) は
+   typ(tau_j) クラス上で定数 (P1)・q≥11 で f(S) = |S_r|−1
+   (P2)・f(M)−f(S) = [dim=0] (P3)。P2+P3 で単一 M-tau 行の
+   偶奇だけで dim が決まる (mod 4 不要の最安検定)。
+   1_M はセクター汎関数中で唯一 typ(tau) 分解する (G4)。
+   `scripts/probe_gf2_functionals.py` →
+   `outputs/gf2_functionals.json` (G0-G5・q=83 予測 f(S)=1)。
 
 ## 実行方法
 
@@ -84,6 +92,7 @@ E3K-S (3) proved 昇格・SECTOR-IND 予想 (8/8) + E3K-S (1)(2) への
     python3 scripts/extract_q71.py 67       # q=67 抽出 (~4 min, ~550MB)
     python3 scripts/analyze_q67_post.py     # q=67 SNF・corank
     python3 scripts/check_tau_split.py     # TS0-TS4 (TAU-SPLIT)
+    python3 scripts/probe_gf2_functionals.py # G0-G5 (GF(2) reformulation)
 
 verify_stack3.py・extract_q71.py は抽出データ JSON
 (cprime_small/big.json・ext_seq.json・cprime_data_q59.json) を
@@ -109,5 +118,8 @@ verify_sectors.py は全保存素数の抽出データと oddq_norm_model.py を
 - TAU-SPLIT: 8/8 (conjectured)。TS0-TS4 と接線相関は全 PASS
   (check_tau_split.py・決定論的)。q=5 は g(S)=0 の唯一の
   逸脱 (Δ 二分法は q=5 でも成立)。
+- GF(2) 定式化: G0-G3 は 8 素数・G4/G5 は q≥11 の 7 素数で
+  ALL PASS (probe_gf2_functionals.py・決定論的)。q=5 の P2 違反
+  (actual 1 vs pinned 0) は既知の q=5 異常と同一。
 
 詳細は notes/notes-1550z.md。
