@@ -1,0 +1,50 @@
+{
+ "lemma": "E_m x E_n (m,n odd, gcd=1) is cyclic of length mn with defining set {0} u {t: t mod m != 0 and t mod n != 0}; dim = m+n-2; proof: CRT diagonal shift preserves the product, character sums vanish on S, dimension counting closes equality",
+ "verified": [
+  {
+   "m": 5,
+   "n": 3,
+   "N": 15,
+   "dim": 6,
+   "shift_invariant": true,
+   "S_size": 9,
+   "dim_counting_ok": true,
+   "dual_char_ok": true,
+   "dual_dim_ok": true,
+   "defining_set_from_words": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "m": 7,
+   "n": 3,
+   "N": 21,
+   "dim": 8,
+   "shift_invariant": true,
+   "S_size": 13,
+   "dim_counting_ok": true,
+   "dual_char_ok": true,
+   "dual_dim_ok": true
+  },
+  {
+   "m": 7,
+   "n": 5,
+   "N": 35,
+   "dim": 10,
+   "shift_invariant": true,
+   "S_size": 25,
+   "dim_counting_ok": true,
+   "dual_char_ok": true,
+   "dual_dim_ok": true
+  }
+ ],
+ "time_s": 0.0
+}

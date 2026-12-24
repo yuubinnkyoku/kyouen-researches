@@ -1,0 +1,13 @@
+Dependencies of oddq-product-cyclic-lemma-2245z-20261224 (sha256 verified):
+
+1. q89_cyclic.py (published as
+   research/experiments/oddq-q89-cyclic-isomorphism-2215z-20261224/scripts/q89_cyclic.py
+   in commit d46596bb, K3220) — g16_pow (GF(16) exponentiation for the
+   (5,3) defining-set check) and popcount helpers only.
+   sha256: 0298cc4d3bd1b9e5f185bf1e4060a49e081ddefba57b7ebdc607a0707ec2166e
+   (from that kit's MANIFEST-sha256). The import is byte-exact (verified).
+
+No other inputs. product_cyclic_lemma.py is deterministic pure Python 3
+(no numpy/sympy). The grid product codes are constructed from first
+principles (even-weight words); the dual is computed by an independent
+GF(2) RREF implementation (unit-tested on a known small example).
