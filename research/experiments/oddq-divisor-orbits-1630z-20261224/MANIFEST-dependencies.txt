@@ -1,0 +1,16 @@
+# Dependency scripts (not included in this kit; byte-identical copies exist in
+# research/experiments/oddq-cprime-core-0400z-20261224/scripts/).
+# Local sha256 verified against the repo copies (same values as the
+# MANIFEST-dependencies.txt of oddq-q71-sectors-1550z-20261224).
+#
+# divisor_orbits.py / mod6_orbits.py import:
+64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e  oddq_norm_model.py [oddq-cprime-core-0400z-20261224]
+e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65  oddq_norm_model_fast.py [oddq-cprime-core-0400z-20261224]
+d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61  oddq_census_q19.py [oddq-cprime-core-0400z-20261224]
+7fe7e995b5caa43adc99c2d1c0b69f668355f8868c5fb6afeee2c0b397e69d7c  cprime_data.py [oddq-cprime-core-0400z-20261224]
+# Input data JSONs (published in the 1550z sector kit; byte-exact copies
+# included in outputs/ for self-containment, sha256 matches the source kit's
+# MANIFEST-sha256):
+#   outputs/atoms_all.json      [oddq-q71-sectors-1550z-20261224]
+#   outputs/sector_analysis.json [oddq-q71-sectors-1550z-20261224]
+# mod6_orbits.py reads both from outputs/ (kit-root relative).

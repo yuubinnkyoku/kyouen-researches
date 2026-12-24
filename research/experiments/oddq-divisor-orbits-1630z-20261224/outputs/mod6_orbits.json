@@ -1,0 +1,896 @@
+{
+ "3": {
+  "q": 3,
+  "d": 3,
+  "h": 2,
+  "ncls": 4,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "blocks": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   []
+  ],
+  "block_sums": [
+   2,
+   1,
+   0
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "5": {
+  "q": 5,
+  "d": 5,
+  "h": 3,
+  "ncls": 6,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "blocks": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "block_sums": [
+   1,
+   0,
+   4
+  ],
+  "all_zero_sum": false,
+  "h_div3": true,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true,
+  "MO6": {
+   "r_star": 1,
+   "published_r": 1,
+   "fixed_block_size": 1,
+   "published_S": 1,
+   "pair_block_size": 2,
+   "published_M": 2,
+   "both_zero_sum": true,
+   "match": true
+  }
+ },
+ "7": {
+  "q": 7,
+  "d": 5,
+  "h": 4,
+  "ncls": 8,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    6
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "block_sums": [
+   1,
+   4,
+   2
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "11": {
+  "q": 11,
+  "d": 5,
+  "h": 6,
+  "ncls": 12,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    2,
+    8
+   ]
+  ],
+  "block_sums": [
+   0,
+   0,
+   0
+  ],
+  "all_zero_sum": true,
+  "h_div3": true,
+  "6_proper_divisor": true,
+  "theorem_predicts": true,
+  "matches_theorem": true,
+  "tP_crosscheck_1550z": true,
+  "atom_block_containment": true,
+  "atoms_per_block": [
+   1,
+   1,
+   1
+  ],
+  "atom_equals_block_k1": true,
+  "atom_2to1_subdivision_k2": false,
+  "atom_sums_fresh": [
+   0,
+   0,
+   0
+  ],
+  "s_block_induced": {
+   "2": 2,
+   "1": 1,
+   "0": 0
+  },
+  "s_block_predicted": {
+   "0": 0,
+   "1": 1,
+   "2": 2
+  },
+  "s_block_consistent": true,
+  "MO6": {
+   "r_star": 1,
+   "published_r": 1,
+   "fixed_block_size": 2,
+   "published_S": 2,
+   "pair_block_size": 4,
+   "published_M": 4,
+   "both_zero_sum": true,
+   "match": true
+  }
+ },
+ "13": {
+  "q": 13,
+  "d": 9,
+  "h": 7,
+  "ncls": 14,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    10,
+    11
+   ]
+  ],
+  "block_sums": [
+   7,
+   4,
+   2
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "17": {
+  "q": 17,
+  "d": 13,
+  "h": 9,
+  "ncls": 18,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    6
+   ],
+   [
+    2,
+    5,
+    14
+   ],
+   [
+    3,
+    4,
+    15
+   ]
+  ],
+  "block_sums": [
+   0,
+   0,
+   0
+  ],
+  "all_zero_sum": true,
+  "h_div3": true,
+  "6_proper_divisor": true,
+  "theorem_predicts": true,
+  "matches_theorem": true,
+  "tP_crosscheck_1550z": true,
+  "atom_block_containment": true,
+  "atoms_per_block": [
+   1,
+   1,
+   1
+  ],
+  "atom_equals_block_k1": true,
+  "atom_2to1_subdivision_k2": false,
+  "atom_sums_fresh": [
+   0,
+   0,
+   0
+  ],
+  "s_block_induced": {
+   "2": 0,
+   "1": 1,
+   "0": 2
+  },
+  "s_block_predicted": {
+   "0": 2,
+   "1": 1,
+   "2": 0
+  },
+  "s_block_consistent": true,
+  "MO6": {
+   "r_star": 2,
+   "published_r": 2,
+   "fixed_block_size": 3,
+   "published_S": 3,
+   "pair_block_size": 6,
+   "published_M": 6,
+   "both_zero_sum": true,
+   "match": true
+  }
+ },
+ "19": {
+  "q": 19,
+  "d": 17,
+  "h": 10,
+  "ncls": 20,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    5,
+    6,
+    18
+   ],
+   [
+    1,
+    4,
+    7
+   ],
+   [
+    2,
+    3,
+    8
+   ]
+  ],
+  "block_sums": [
+   9,
+   16,
+   13
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "23": {
+  "q": 23,
+  "d": 5,
+  "h": 12,
+  "ncls": 24,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    3
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    6,
+    11,
+    12
+   ],
+   [
+    1,
+    7,
+    10,
+    13
+   ],
+   [
+    2,
+    8,
+    9,
+    14
+   ]
+  ],
+  "block_sums": [
+   0,
+   0,
+   0
+  ],
+  "all_zero_sum": true,
+  "h_div3": true,
+  "6_proper_divisor": true,
+  "theorem_predicts": true,
+  "matches_theorem": true,
+  "MO6": {
+   "r_star": 1,
+   "published_r": 1,
+   "fixed_block_size": 4,
+   "published_S": 4,
+   "pair_block_size": 8,
+   "published_M": 8,
+   "both_zero_sum": true,
+   "match": true
+  }
+ },
+ "29": {
+  "q": 29,
+  "d": 3,
+  "h": 15,
+  "ncls": 30,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    6,
+    9,
+    12,
+    15
+   ],
+   [
+    1,
+    7,
+    8,
+    13,
+    14
+   ],
+   [
+    4,
+    5,
+    10,
+    11,
+    16
+   ]
+  ],
+  "block_sums": [
+   0,
+   0,
+   0
+  ],
+  "all_zero_sum": true,
+  "h_div3": true,
+  "6_proper_divisor": true,
+  "theorem_predicts": true,
+  "matches_theorem": true,
+  "MO6": {
+   "r_star": 0,
+   "published_r": 0,
+   "fixed_block_size": 5,
+   "published_S": 5,
+   "pair_block_size": 10,
+   "published_M": 10,
+   "both_zero_sum": true,
+   "match": true
+  }
+ },
+ "31": {
+  "q": 31,
+  "d": 13,
+  "h": 16,
+  "ncls": 32,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    6,
+    18,
+    19
+   ],
+   [
+    2,
+    5,
+    14,
+    17,
+    20
+   ],
+   [
+    3,
+    4,
+    15,
+    16,
+    21,
+    22
+   ]
+  ],
+  "block_sums": [
+   6,
+   27,
+   29
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "37": {
+  "q": 37,
+  "d": 13,
+  "h": 19,
+  "ncls": 38,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    6,
+    18,
+    19,
+    24,
+    25
+   ],
+   [
+    2,
+    5,
+    14,
+    17,
+    20,
+    23
+   ],
+   [
+    3,
+    4,
+    15,
+    16,
+    21,
+    22
+   ]
+  ],
+  "block_sums": [
+   3,
+   30,
+   4
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "41": {
+  "q": 41,
+  "d": 25,
+  "h": 21,
+  "ncls": 42,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    6,
+    7,
+    12,
+    30,
+    31
+   ],
+   [
+    2,
+    5,
+    8,
+    11,
+    26,
+    29,
+    32
+   ],
+   [
+    3,
+    4,
+    9,
+    10,
+    27,
+    28,
+    33
+   ]
+  ],
+  "block_sums": [
+   0,
+   0,
+   0
+  ],
+  "all_zero_sum": true,
+  "h_div3": true,
+  "6_proper_divisor": true,
+  "theorem_predicts": true,
+  "matches_theorem": true,
+  "tP_crosscheck_1550z": true,
+  "atom_block_containment": true,
+  "atoms_per_block": [
+   1,
+   1,
+   1
+  ],
+  "atom_equals_block_k1": true,
+  "atom_2to1_subdivision_k2": false,
+  "atom_sums_fresh": [
+   0,
+   0,
+   0
+  ],
+  "s_block_induced": {
+   "2": 0,
+   "1": 1,
+   "0": 2
+  },
+  "s_block_predicted": {
+   "0": 2,
+   "1": 1,
+   "2": 0
+  },
+  "s_block_consistent": true,
+  "MO6": {
+   "r_star": 2,
+   "published_r": 2,
+   "fixed_block_size": 7,
+   "published_S": 7,
+   "pair_block_size": 14,
+   "published_M": 14,
+   "both_zero_sum": true,
+   "match": true
+  }
+ },
+ "43": {
+  "q": 43,
+  "d": 37,
+  "h": 22,
+  "ncls": 44,
+  "data_source": "fresh_extraction",
+  "orbits_mod6": [
+   [
+    0,
+    1
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    1,
+    6,
+    7,
+    12,
+    13,
+    18
+   ],
+   [
+    2,
+    5,
+    8,
+    11,
+    14,
+    17,
+    38
+   ],
+   [
+    3,
+    4,
+    9,
+    10,
+    15,
+    16,
+    39,
+    40
+   ]
+  ],
+  "block_sums": [
+   3,
+   8,
+   32
+  ],
+  "all_zero_sum": false,
+  "h_div3": false,
+  "6_proper_divisor": false,
+  "theorem_predicts": false,
+  "matches_theorem": true
+ },
+ "59": {
+  "q": 59,
+  "d": 15,
+  "h": 30,
+  "ncls": 60,
+  "data_source": "atoms_all_1550z",
+  "orbits_mod6": [
+   [
+    0,
+    3
+   ],
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    5
+   ]
+  ],
+  "blocks": [
+   [
+    0,
+    3,
+    6,
+    18,
+    21,
+    24,
+    27,
+    30,
+    33,
+    36
+   ],
+   [
+    1,
+    2,
+    7,
+    19,
+    20,
+    25,
+    26,
+    31,
+    32,
+    37
+   ],
+   [
+    4,
+    5,
+    16,
+    17,
+    22,
+    23,
+    28,
+    29,
+    34,
+    35
+   ]
+  ],
+  "block_sums": [
+   0,
+   0,
+   0
+  ],
+  "all_zero_sum": true,
+  "h_div3": true,
+  "6_proper_divisor": true,
+  "theorem_predicts": true,
+  "matches_theorem": true,
+  "tP_crosscheck_1550z": true,
+  "atom_block_containment": true,
+  "atoms_per_block": [
+   2,
+   2,
+   2
+  ],
+  "atom_equals_block_k1": false,
+  "atom_2to1_subdivision_k2": true,
+  "atom_sums_fresh": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "s_block_induced": {
+   "0": 0,
+   "2": 2,
+   "1": 1
+  },
+  "s_block_predicted": {
+   "0": 0,
+   "1": 1,
+   "2": 2
+  },
+  "s_block_consistent": true,
+  "MO6": {
+   "r_star": 0,
+   "published_r": 0,
+   "fixed_block_size": 10,
+   "published_S": 10,
+   "pair_block_size": 20,
+   "published_M": 20,
+   "both_zero_sum": true,
+   "match": true
+  }
+ }
+}

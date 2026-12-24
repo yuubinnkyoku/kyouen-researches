@@ -1,0 +1,89 @@
+{
+ "rows": [
+  {
+   "M": 1,
+   "proper_divisor": true,
+   "ok": true,
+   "nblocks": 1,
+   "fixed_orbits": 1,
+   "block_sizes": [
+    3
+   ],
+   "nonzero_blocks": 0
+  },
+  {
+   "M": 2,
+   "proper_divisor": true,
+   "ok": true,
+   "nblocks": 1,
+   "fixed_orbits": 0,
+   "block_sizes": [
+    3
+   ],
+   "nonzero_blocks": 0
+  },
+  {
+   "M": 3,
+   "proper_divisor": true,
+   "ok": true,
+   "nblocks": 2,
+   "fixed_orbits": 1,
+   "block_sizes": [
+    1,
+    2
+   ],
+   "nonzero_blocks": 0
+  },
+  {
+   "M": 4,
+   "proper_divisor": false,
+   "ok": false,
+   "nblocks": 2,
+   "fixed_orbits": 0,
+   "block_sizes": [
+    1,
+    2
+   ],
+   "nonzero_blocks": 2
+  },
+  {
+   "M": 5,
+   "proper_divisor": false,
+   "ok": false,
+   "nblocks": 3,
+   "fixed_orbits": 1,
+   "block_sizes": [
+    1
+   ],
+   "nonzero_blocks": 2
+  },
+  {
+   "M": 6,
+   "proper_divisor": false,
+   "ok": false,
+   "nblocks": 3,
+   "fixed_orbits": 0,
+   "block_sizes": [
+    1
+   ],
+   "nonzero_blocks": 2
+  }
+ ],
+ "pass_set": [
+  1,
+  2,
+  3
+ ],
+ "expected_set": [
+  1,
+  2,
+  3
+ ],
+ "converse_ok": true,
+ "q": 5,
+ "d": 5,
+ "h": 3,
+ "ncls": 6,
+ "npairs": 3,
+ "time": 0.1
+}

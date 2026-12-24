@@ -1,0 +1,63 @@
+{
+ "rows": [
+  {
+   "M": 1,
+   "proper_divisor": true,
+   "ok": true,
+   "nblocks": 1,
+   "fixed_orbits": 1,
+   "block_sizes": [
+    2
+   ],
+   "nonzero_blocks": 0
+  },
+  {
+   "M": 2,
+   "proper_divisor": true,
+   "ok": true,
+   "nblocks": 1,
+   "fixed_orbits": 0,
+   "block_sizes": [
+    2
+   ],
+   "nonzero_blocks": 0
+  },
+  {
+   "M": 3,
+   "proper_divisor": false,
+   "ok": false,
+   "nblocks": 2,
+   "fixed_orbits": 1,
+   "block_sizes": [
+    1
+   ],
+   "nonzero_blocks": 2
+  },
+  {
+   "M": 4,
+   "proper_divisor": false,
+   "ok": false,
+   "nblocks": 2,
+   "fixed_orbits": 0,
+   "block_sizes": [
+    1
+   ],
+   "nonzero_blocks": 2
+  }
+ ],
+ "pass_set": [
+  1,
+  2
+ ],
+ "expected_set": [
+  1,
+  2
+ ],
+ "converse_ok": true,
+ "q": 3,
+ "d": 3,
+ "h": 2,
+ "ncls": 4,
+ "npairs": 2,
+ "time": 0.0
+}

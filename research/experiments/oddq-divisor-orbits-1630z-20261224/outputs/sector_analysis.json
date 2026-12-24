@@ -1,0 +1,127 @@
+{
+ "SZ1_SZ2_SZ3": {
+  "11": {
+   "SZ1_tP_convention": true,
+   "SZ2_T_fibers_are_pairs": true,
+   "SZ3_class_sector_sums_zero": true
+  },
+  "17": {
+   "SZ1_tP_convention": true,
+   "SZ2_T_fibers_are_pairs": true,
+   "SZ3_class_sector_sums_zero": true
+  },
+  "19": {
+   "SZ1_tP_convention": true,
+   "SZ2_T_fibers_are_pairs": true,
+   "SZ3_class_sector_sums_zero": false
+  }
+ },
+ "SZ4_sector_zerosum": {
+  "5": {
+   "r": 1,
+   "|S|": 1,
+   "|M|": 2,
+   "S_zerosum": true,
+   "M_zerosum": true
+  },
+  "11": {
+   "r": 1,
+   "|S|": 2,
+   "|M|": 4,
+   "S_zerosum": true,
+   "M_zerosum": true
+  },
+  "17": {
+   "r": 2,
+   "|S|": 3,
+   "|M|": 6,
+   "S_zerosum": true,
+   "M_zerosum": true
+  },
+  "23": {
+   "r": 1,
+   "|S|": 4,
+   "|M|": 8,
+   "S_zerosum": true,
+   "M_zerosum": true
+  },
+  "29": {
+   "r": 0,
+   "|S|": 5,
+   "|M|": 10,
+   "S_zerosum": true,
+   "M_zerosum": true
+  },
+  "41": {
+   "r": 2,
+   "|S|": 7,
+   "|M|": 14,
+   "S_zerosum": true,
+   "M_zerosum": true
+  },
+  "59": {
+   "r": 0,
+   "|S|": 10,
+   "|M|": 20,
+   "S_zerosum": true,
+   "M_zerosum": true
+  }
+ },
+ "SZ5_atoms_respect_sectors": {
+  "11": {
+   "r": 1,
+   "atom_types": [
+    "M",
+    "S",
+    "M"
+   ],
+   "triple_composition_1S_2M": true,
+   "counts": {
+    "S": 1,
+    "M": 2
+   }
+  },
+  "17": {
+   "r": 2,
+   "atom_types": [
+    "M",
+    "S",
+    "M"
+   ],
+   "triple_composition_1S_2M": true,
+   "counts": {
+    "S": 1,
+    "M": 2
+   }
+  },
+  "41": {
+   "r": 2,
+   "atom_types": [
+    "M",
+    "S",
+    "M"
+   ],
+   "triple_composition_1S_2M": true,
+   "counts": {
+    "S": 1,
+    "M": 2
+   }
+  },
+  "59": {
+   "r": 0,
+   "atom_types": [
+    "S",
+    "M",
+    "M",
+    "M",
+    "M",
+    "S"
+   ],
+   "triple_composition_1S_2M": true,
+   "counts": {
+    "S": 2,
+    "M": 4
+   }
+  }
+ }
+}
