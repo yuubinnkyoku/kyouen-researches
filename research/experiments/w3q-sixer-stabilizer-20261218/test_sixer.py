@@ -7185,6 +7185,37 @@ class LinePlaneIncidenceTests(unittest.TestCase):
         self.assertTrue(d["checks"]["kernels_match_irreps"])
 
 
+class IncidenceAtlasTests(unittest.TestCase):
+    """Incidence matrix atlas for the 10 natural W(E6)-sets (K3143)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output", "incidence_atlas.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_ranks(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        r = d["results"]
+        self.assertEqual(r["ds36"]["rank"], 21)
+        self.assertEqual(r["ds36"]["ranks_mod"], {"2": 6, "3": 21, "5": 21})
+        self.assertEqual(r["sixers72"]["ranks_mod"],
+                         {"2": 26, "3": 21, "5": 27})
+
+    def test_snf(self):
+        r = self.d["results"]
+        self.assertEqual(r["ds36"]["snf"], [1] * 6 + [2] * 14 + [4])
+        self.assertEqual(r["sixers72"]["snf"], [1] * 21 + [3] * 5 + [18])
+        self.assertEqual(r["int135"]["snf"], [1] * 26 + [2])
+
+    def test_indices(self):
+        r = self.d["results"]
+        self.assertEqual(r["ds36"]["snf_index"], str(2 ** 16))
+        self.assertEqual(r["sixers72"]["snf_index"], str(4374))
+        self.assertEqual(r["flags135"]["snf"], [1] * 27)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

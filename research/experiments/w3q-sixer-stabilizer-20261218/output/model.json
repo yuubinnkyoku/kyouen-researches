@@ -14473,10 +14473,69 @@
    ],
    "gate": "LINPLANE/ker_chi24_row13_coker_chi6_row3_image_1_plus_chi20",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "2": 6,
+     "3": 21,
+     "5": 21
+    },
+    {
+     "2": 26,
+     "3": 21,
+     "5": 27
+    }
+   ],
+   "gate": "INCATLAS/sizes_ranks_mod2_3_5_all10",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     4
+    ],
+    [
+     3,
+     3,
+     3,
+     3,
+     3,
+     18
+    ],
+    [
+     2
+    ]
+   ],
+   "gate": "INCATLAS/SNF_ds36_2pow14_4_sixers_3pow5_18_pairs_2_flags1",
+   "ok": true
+  },
+  {
+   "detail": [
+    "65536",
+    "4374",
+    "2"
+   ],
+   "gate": "INCATLAS/index_ds36_2pow16_sixers_4374_int_2_unimodular_flags",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 974,
+ "gates_total": 977,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -15728,6 +15787,12 @@
    "planes": 45,
    "sixers": 72
   }
+ },
+ "incidence_atlas": {
+  "ds36": "rank21, 2^16 torsion",
+  "flags_lines": "unimodular",
+  "int/skew/pairs": "rank27, Z/2",
+  "sixers72": "rank27, order4374"
  },
  "incidence_operators": {
   "full_rank": 5,

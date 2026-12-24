@@ -10080,6 +10080,57 @@ def gate_line_plane_incidence():
             "right_kernel": "chi24(row13)", "image": "1+chi20"}
 
 
+def gate_incidence_atlas():
+    """Incidence matrix atlas for the 10 natural W(E6)-sets (K3143)."""
+    import json
+    with open(os.path.join(OUT, "incidence_atlas.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    r = d["results"]
+    gate("INCATLAS/sizes_ranks_mod2_3_5_all10",
+         all(ch.values())
+         and ch["Sizes_match_10_sets"] and ch["ranks_match_expected"]
+         and ch["mod2_ranks_match"]
+         and [r[n]["rank"] for n in ("lines27", "ds36", "tri45", "sixers72",
+                                     "int135", "skew216", "pairs351",
+                                     "flags135", "sixerline432", "dsline432")]
+             == [27, 21, 21, 27, 27, 27, 27, 27, 27, 27]
+         and r["ds36"]["ranks_mod"] == {"2": 6, "3": 21, "5": 21}
+         and r["sixers72"]["ranks_mod"] == {"2": 26, "3": 21, "5": 27},
+         [r["ds36"]["ranks_mod"], r["sixers72"]["ranks_mod"]])
+    exp_snf = {
+        "lines27": [1] * 27,
+        "ds36": [1] * 6 + [2] * 14 + [4],
+        "tri45": [1] * 21,
+        "sixers72": [1] * 21 + [3] * 5 + [18],
+        "int135": [1] * 26 + [2],
+        "skew216": [1] * 26 + [2],
+        "pairs351": [1] * 26 + [2],
+        "flags135": [1] * 27,
+        "sixerline432": [1] * 27,
+        "dsline432": [1] * 27,
+    }
+    gate("INCATLAS/SNF_ds36_2pow14_4_sixers_3pow5_18_pairs_2_flags1",
+         all(r[n]["snf"] == exp_snf[n] for n in exp_snf)
+         and ch["SNF_match_expected_all_10"],
+         [r["ds36"]["torsion_invariant_factors"],
+          r["sixers72"]["torsion_invariant_factors"],
+          r["int135"]["torsion_invariant_factors"]])
+    gate("INCATLAS/index_ds36_2pow16_sixers_4374_int_2_unimodular_flags",
+         r["ds36"]["snf_index"] == str(2 ** 16)
+         and r["sixers72"]["snf_index"] == str(4374)
+         and r["int135"]["snf_index"] == "2"
+         and r["skew216"]["snf_index"] == "2"
+         and r["pairs351"]["snf_index"] == "2"
+         and all(r[n]["snf_index"] == "1" for n in
+                 ("flags135", "sixerline432", "dsline432")),
+         [r["ds36"]["snf_index"], r["sixers72"]["snf_index"],
+          r["int135"]["snf_index"]])
+    return {"ds36": "rank21, 2^16 torsion", "sixers72": "rank27, order4374",
+            "int/skew/pairs": "rank27, Z/2", "flags_lines": "unimodular"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10860,6 +10911,7 @@ def main():
     plane_stabilizer_wf4_out = gate_plane_stabilizer_wf4()
     wf4_short_root_identification_out = gate_wf4_short_root_identification()
     line_plane_incidence_out = gate_line_plane_incidence()
+    incidence_atlas_out = gate_incidence_atlas()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11187,6 +11239,7 @@ def main():
         "plane_stabilizer_wf4": plane_stabilizer_wf4_out,
         "wf4_short_root_identification": wf4_short_root_identification_out,
         "line_plane_incidence": line_plane_incidence_out,
+        "incidence_atlas": incidence_atlas_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

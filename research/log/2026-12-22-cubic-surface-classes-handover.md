@@ -2672,3 +2672,19 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: B の W-equivariant structure, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 55 / 432–434): 10自然集合の line-incidence matrix atlas
+
+詳細ログ: `research/log/2026-12-25-incidence-atlas.md`。
+
+- K3143: ds36 rank21 SNF[1⁶,2¹⁴,4] index2¹⁶ (mod2 rank6); sixers72 rank27
+  SNF[1²¹,3⁵,18] coker order4374 (mod2 26, mod3 21); int/skew/pairs [1²⁶,2];
+  flags/sixerline/dsline 1²⁷; tri45 1²¹。
+- 新ゲート INCATLAS/* 3 → **977 ゲート / 654 テスト** (0 failed, OK)。
+- 残り: ds36/sixers torsion の W-加群意味, 11 incidence maps 部分代数,
+  e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

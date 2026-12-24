@@ -751,3 +751,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `LINPLANE/*` (3) → **974 ゲート 0 失敗 / 651 テスト OK**。
 詳細ログ `2026-12-24-line-tritangent-incidence.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 55 / 432–434): 10自然集合の line-incidence matrix atlas
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3143](../knowledge/items/K3143-incidence-atlas-10-natural-sets.md) | computation | computed | **incidence atlas**: ds36 [1⁶,2¹⁴,4] index2¹⁶; sixers72 [1²¹,3⁵,18] order4374; int/skew/pairs [1²⁶,2]; flags/sixerline/dsline 1²⁷ |
+
+新ゲート `INCATLAS/*` (3) → **977 ゲート 0 失敗 / 654 テスト OK**。
+詳細ログ `2026-12-25-incidence-atlas.md`。
