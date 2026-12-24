@@ -762,3 +762,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3140: H order1152, K order192, image S3 order6; H orbits [24,3], K [8,8,8,1,1,1];
   H order dist = W(F4), K dist = W(D4); classes H25/WF4 25, K13/WD4 13; center2。
 - 検証: **968 ゲート 0 失敗 / 645 テスト OK**; K3140 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 53 / 丸 428–430): H の24-line orbit = F4 short roots
+
+詳細: `research/log/2026-12-24-wf4-short-root-identification.md`。
+
+- K3141: H24 の cycle-type 19 types が W(F4) short roots と完全一致;
+  K24 の 8 types が long-root W(D4) short roots と一致; orbits 8+8+8。
+- 検証: **971 ゲート 0 失敗 / 648 テスト OK**; K3141 validation エラー 0。

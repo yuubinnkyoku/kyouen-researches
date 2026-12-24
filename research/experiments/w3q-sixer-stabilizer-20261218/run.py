@@ -10015,6 +10015,36 @@ def gate_plane_stabilizer_wf4():
             "H_orbits": [3, 24], "K_orbits": [8, 8, 8, 1, 1, 1]}
 
 
+def gate_wf4_short_root_identification():
+    """H 24-line orbit = 24 short roots of F4; K = long-root W(D4) (K3141)."""
+    import json
+    with open(os.path.join(OUT, "wf4_short_root_identification.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("WF4SHORT/H24_19types_eq_WF4short_K24_8types_eq_WD4short",
+         all(ch.values()) and d["num_H24_cycle_types"] == 19
+         and len(d["WF4_short_cycle_type_distribution"]) == 19
+         and d["H24_cycle_type_distribution"]
+             == d["WF4_short_cycle_type_distribution"]
+         and d["K24_cycle_type_distribution"]
+             == d["WD4_short_cycle_type_distribution"]
+         and ch["H24_cycle_types_eq_WF4_short_roots"]
+         and ch["K24_cycle_types_eq_WD4_short_roots"],
+         [d["num_H24_cycle_types"],
+          len(d["K24_cycle_type_distribution"])])
+    gate("WF4SHORT/transitive24_K24_orbits_8_8_8",
+         ch["H24_and_WF4_short_transitive_24"]
+         and ch["K24_and_WD4_short_orbits_8_8_8"]
+         and ch["K24_orbits_8_8_8"],
+         [ch["H24_and_WF4_short_transitive_24"],
+          ch["K24_and_WD4_short_orbits_8_8_8"]])
+    gate("WF4SHORT/WD4_long_root_subgroup_order192",
+         ch["WD4_subgroup_order_192"],
+         [ch["WD4_subgroup_order_192"]])
+    return {"H24": "F4 short roots", "K": "long-root W(D4)"}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10793,6 +10823,7 @@ def main():
     gq_local_subconstituent_out = gate_gq_local_subconstituent()
     tritangent_distance_transitive_out = gate_tritangent_distance_transitive()
     plane_stabilizer_wf4_out = gate_plane_stabilizer_wf4()
+    wf4_short_root_identification_out = gate_wf4_short_root_identification()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11118,6 +11149,7 @@ def main():
         "gq_local_subconstituent": gq_local_subconstituent_out,
         "tritangent_distance_transitive": tritangent_distance_transitive_out,
         "plane_stabilizer_wf4": plane_stabilizer_wf4_out,
+        "wf4_short_root_identification": wf4_short_root_identification_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

@@ -7123,6 +7123,35 @@ class PlaneStabilizerWF4Tests(unittest.TestCase):
         self.assertEqual(d["center_WF4_order"], 2)
 
 
+class WF4ShortRootIdentificationTests(unittest.TestCase):
+    """H 24-line orbit = 24 short roots of F4; K = long-root W(D4) (K3141)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "wf4_short_root_identification.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_cycle_type_distributions(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["num_H24_cycle_types"], 19)
+        self.assertEqual(d["H24_cycle_type_distribution"],
+                         d["WF4_short_cycle_type_distribution"])
+        self.assertEqual(d["K24_cycle_type_distribution"],
+                         d["WD4_short_cycle_type_distribution"])
+
+    def test_orbits(self):
+        d = self.d
+        self.assertTrue(d["checks"]["H24_and_WF4_short_transitive_24"])
+        self.assertTrue(d["checks"]["K24_and_WD4_short_orbits_8_8_8"])
+        self.assertTrue(d["checks"]["K24_orbits_8_8_8"])
+
+    def test_wd4_order(self):
+        self.assertTrue(self.d["checks"]["WD4_subgroup_order_192"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

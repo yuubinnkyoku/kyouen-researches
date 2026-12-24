@@ -2643,3 +2643,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: explicit isomorphism, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 53 / 428–430): H の24-line orbit = F4 short roots
+
+詳細ログ: `research/log/2026-12-24-wf4-short-root-identification.md`。
+
+- K3141: H24 の cycle-type 19 types が W(F4) short roots と完全一致;
+  K24 の 8 types が long-root W(D4) short roots と一致; orbits 8+8+8。
+- 新ゲート WF4SHORT/* 3 → **971 ゲート / 648 テスト** (0 failed, OK)。
+- 残り: 24 lines ↔24 short roots の explicit bijection, 11 incidence maps 部分代数,
+  e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
+  torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
+  zeta pullback, twist/H¹。

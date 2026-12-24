@@ -729,3 +729,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `WF4STAB/*` (3) → **968 ゲート 0 失敗 / 645 テスト OK**。
 詳細ログ `2026-12-24-plane-stabilizer-wf4.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 53 / 428–430): H の24-line orbit = F4 short roots
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3141](../knowledge/items/K3141-wf4-short-root-action-identification.md) | computation | computed | **F4 short-root action**: H24 cycle-type 19 types = WF4 short roots; K24 8 types = long-root WD4 short roots; orbits 8+8+8 |
+
+新ゲート `WF4SHORT/*` (3) → **971 ゲート 0 失敗 / 648 テスト OK**。
+詳細ログ `2026-12-24-wf4-short-root-identification.md`。

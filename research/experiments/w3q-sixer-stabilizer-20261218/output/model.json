@@ -14396,10 +14396,33 @@
    ],
    "gate": "WF4STAB/classes_H25_K13_centers2",
    "ok": true
+  },
+  {
+   "detail": [
+    19,
+    8
+   ],
+   "gate": "WF4SHORT/H24_19types_eq_WF4short_K24_8types_eq_WD4short",
+   "ok": true
+  },
+  {
+   "detail": [
+    true,
+    true
+   ],
+   "gate": "WF4SHORT/transitive24_K24_orbits_8_8_8",
+   "ok": true
+  },
+  {
+   "detail": [
+    true
+   ],
+   "gate": "WF4SHORT/WD4_long_root_subgroup_order192",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 968,
+ "gates_total": 971,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17733,6 +17756,10 @@
   "D4": "13/9 signed",
   "E6": "25/25/24 signed/line",
   "groups": 8
+ },
+ "wf4_short_root_identification": {
+  "H24": "F4 short roots",
+  "K": "long-root W(D4)"
  },
  "witness_table": {
   "field_counts": {
