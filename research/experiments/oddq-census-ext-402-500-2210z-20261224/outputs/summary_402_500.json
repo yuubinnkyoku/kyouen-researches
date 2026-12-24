@@ -1,0 +1,69 @@
+{
+ "delta_range": "402-500",
+ "primes_in_range": 16,
+ "new_exceptions": [
+  419,
+  443,
+  449,
+  467,
+  491
+ ],
+ "total_exceptions_q500": 30,
+ "primes_q500": 94,
+ "density_pct": 31.9,
+ "u1": "det E != 0 for all 94 primes q<=500 (78/78 at q<=401 + 16 new)",
+ "mod24_forward": "24/24 (19/19 at q<=401 + 5 new positive-class primes, all exceptions)",
+ "anomaly_equivalence": "1_M in ker iff q%24 in {11,17} among all 30 exceptions (24 true-true, 6 false-false, 0 mismatch); violation set stays {109,149,167,269,373,389}",
+ "block_length_divisibility": "30/30 (new: 3|h for 419,443,449,467,491)",
+ "katom_families_new": {
+  "419": "E_3",
+  "443": "E_3",
+  "449": "E_3",
+  "467": "E_3",
+  "491": "(E_3)^2"
+ },
+ "dim_2k": "30/30",
+ "dim0_v2_0": "94/94",
+ "P1_3h": "36/36",
+ "G3": "36/36",
+ "p2prime_violations_q500": [
+  101,
+  113,
+  131,
+  179,
+  227,
+  233,
+  251,
+  257,
+  281,
+  317,
+  359,
+  389,
+  443,
+  449
+ ],
+ "gap_not_02_q500": [
+  109,
+  131,
+  257,
+  281,
+  491
+ ],
+ "gap6_note": "491 is the second gap-6 exception (after 131); both are k=2",
+ "p3_violations_q500": [
+  149,
+  167,
+  269,
+  389
+ ],
+ "e3k_3k_h_violations_q500": [
+  109,
+  149,
+  167,
+  233,
+  269,
+  373,
+  389
+ ],
+ "cross_session": "25 shared primes 251-400 + 401 all computational fields identical vs parallel 2150z census_251_401.json; q<=250 published census reproduced 52/52"
+}

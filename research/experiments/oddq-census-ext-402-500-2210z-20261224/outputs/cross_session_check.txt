@@ -1,0 +1,38 @@
+# Cross-session determinism / reproduction checks (2210z session, 2026-12-24)
+# Context: a parallel 2150z fastlane session published the census extension
+# 251-401 (kit oddq-census-ext-251-401-20261224, K3214/K3215, claim CLOSE
+# d7b1bb2b) while this session was running the same 2100z resume item with
+# a wider range (251-500). This session therefore publishes only the
+# 402-500 delta. All overlap was cross-checked instead of duplicated.
+
+1) My independent 251-400 run (census_251_400.json, this session) vs the
+   parallel session's published census_251_401.json (sha256 0d8c1ced...,
+   byte-exact fetch verified):
+   - 25 shared primes, ALL computational fields identical (time excluded).
+   - My independent 401 run (in census_401_500.json) vs their 401 entry:
+     all computational fields identical.
+   -> two independent session runs on different sandbox hosts agree.
+
+2) Reproduction of the published q<=250 census (2100z kit,
+   census_3_250.json sha256 d83d72ff...): fresh run 3..250 in this
+   environment reproduces all 52 entries, all computational fields
+   identical. Exception list identical.
+
+3) Rerun determinism (this session): 251-400 and 401-500 each rerun once;
+   all computational fields identical (the per-entry 'time' field is
+   wall-clock; note the 2100z claim "byte-identical" is imprecise for
+   that reason - the census JSON contains wall-clock time fields).
+
+4) verify_census.py V1-V9 battery (published script, unmodified):
+   401-500: 6/6 exceptions ALL PASS (401,419,443,449,467,491).
+   (251-400: 8/8 ALL PASS in this session; the same 8 exceptions are
+   covered by the parallel session's census_251_401_verify.json.)
+
+5) K_atom classification cross-validation of the 5 new (402-500)
+   exceptions with the parallel session's published tool
+   katom_weights.py (sha256 d76151ee..., byte-exact):
+   419,443,449,467 -> E_3 (=(E_3)^1); 491 -> (E_3)^2.
+   My atom_structure_2145z.py gives the same families, atom sizes and
+   weight distributions. My classifier was first validated against the
+   published 16-exception classifications (7 exceptions: m, atom_size,
+   weight dist, oneM all match).
