@@ -127,6 +127,10 @@ evidence: |
       解いたが UNKNOWN (m=3 は 0.17 s で INFEASIBLE)。LP 緩和 (HiGHS) は 0.17 s
       で実行可能 (224 個の分数変数, 合計 100) で、大きな整数ギャップを示す。
       LP 丸め warm-start の tabu 探索は 90 s で最良 L1 コスト 240。
+      GF(2) 解析: 点行+平面行の 0/1 係数行列 (800×300) の GF(2) 階数は 225、
+      連通成分は 1 個、mod 2 解の数は 2^75。代数的構成の試行: W(3,7) の
+      対角自己同型 diag(a,b,a^{-1},b^{-1}) (a,b in F_7^*) と自明な座標置換の
+      いずれも Y0 を disjoint 2-cover に移さない (全 36 対 + 5 置換を検査)。
       m=3 の UNSAT は幾何的に説明可能: 固定 2-cover の 3 への拡張は disjoint な
       spread を要求するが、Q(4,7) (q 奇数) には totally singular line の spread が
       存在しない。
