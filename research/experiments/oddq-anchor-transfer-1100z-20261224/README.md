@@ -1,0 +1,54 @@
+# oddq-anchor-transfer-1100z-20261224
+
+ANCHOR-TRANSFER: unified half-bit (secant+tangent) via Y-anchors,
+rho anchor-swap (crossed/parallel), and the rho-transfer of the E matrix
+(K3181) verification kit (1100z fastlane, 2026-12-24; continuation of the
+0800z SEC-CHAR / 0830z NEG line).
+
+## Contents
+
+- `notes/notes-1100z.md` — proof notes: UNIF-HALFBIT (unified secant+tangent
+  half-bit rule delta = chi(-1)chi(det(Y_i,g_c)); tangent part proved via the
+  VIETA degenerate limit y0 = -(C*beta+2A*alpha)/(2*alpha^2) = -+s/alpha plus
+  TANSEC; C=0 rows need A-scaled anchors Y1 = A*Nu, Y2 = A*(lam^2*Nu-4*Nv)),
+  ANCHOR-SWAP (Y_i^{rho a} = kappa_i tau_K Y_{sigma(i)}^a, sigma in
+  {id,swap}, invariant kappa1*kappa2 = Y1Y2_{rho a}/(eta Y1Y2_a) with
+  chi = -1; parallel variant first at q=17), RHO-TRANSFER (E[rho a][P] =
+  chi(-1)(-1)^{m+isB+flip} chi(kappa1) vhat_a(ehat) u[P]^eps2 — the rho row
+  of E reconstructed from row a's own chart), T3-RANK1 => UW route, disc law
+  gamma_q = -chi(-2), EPS-XOR.
+- `scripts/verify_anchor_transfer.py` — independent verifier against the
+  odd-q norm model (oddq_norm_model / oddq_norm_model_fast /
+  oddq_census_q19 / probe_t3proof chi): claims C1 (unified half-bit, all
+  secant+tangent classes, C=0 rows included), C2/C2b (anchor swap with
+  crossed/parallel variant detection + chi(kappa1*kappa2) = -1), C3 (T1c),
+  C4/C4b (rho-transfer derived formula per entry, tangent subcases),
+  C5 (T3 rank-1 rectangle test), C6 (eps-xor), C8 (T3-UW:
+  T3(a,P)T3(a,sP) = w_a w_{rho a} = chi(-1), the K3179 UW statement),
+  C7 (disc law zero-set + chi level + gamma_q).
+- `outputs/anchor_transfer.json` — full verification output, q in
+  {5,7,11,13,17,19,23}, ALL PASS (0 failures on every claim; totals in the
+  notes §7; 435 rho-transfer entries).
+
+## Reproduce
+
+```
+python3 scripts/verify_anchor_transfer.py 5 7 11 13 17 19 23 --json outputs/anchor_transfer.json
+```
+
+Requires the cprime-core kit scripts on the path (see
+MANIFEST-dependencies.txt); run from a directory containing those scripts
+in `scripts/` (same layout as
+research/experiments/oddq-cprime-core-0400z-20261224).
+
+## Claims status
+
+- UNIF-HALFBIT: secant = K3176 SEC-CHAR (proved, 0800z kit); tangent C!=0
+  proved here (algebra level, notes §1); tangent C=0 verified only.
+- ANCHOR-SWAP, T3-RANK1, EPS-XOR, disc-law chi level with gamma_q = -chi(-2):
+  verified q <= 23, not proved.
+- T1c: derived (disc law + t-identities, 0830z session) + verified q <= 23.
+- RHO-TRANSFER: derived (elementary given UNIF-HALFBIT + ANCHOR-SWAP +
+  T1c; notes §4), per-entry verified q <= 23.
+- T3-RANK1 + mu(sP) = chi(-1)mu(P) => UW (K3179): implication elementary,
+  both ingredients verified (UW itself verified to q=61 in the 0930z kit).
