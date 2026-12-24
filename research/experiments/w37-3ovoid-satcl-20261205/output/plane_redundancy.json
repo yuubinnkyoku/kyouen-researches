@@ -1,0 +1,12 @@
+{
+ "rank_Ap": 225,
+ "rank_Aq": 225,
+ "rank_combined": 225,
+ "Aq_equals_C_Ap_max_residual": 2.1094237467877974e-15,
+ "C1_min": 0.9999999999999779,
+ "C1_max": 1.0000000000000058,
+ "plane_rows_redundant_over_Q": true,
+ "reduction": "any x in {0,1}^300 with Ap x = 2*1 also satisfies Aq x = 2*1; plane rows add no constraint",
+ "quadratic_form": "Ap^T Ap = 8I + B (B line intersection adjacency); feasibility <=> x^T Ap^T Ap x = 1600 (Cauchy-Schwarz equality)",
+ "note": "point-only CP-SAT 240s UNKNOWN; point-only SA 110s best cost 238"
+}

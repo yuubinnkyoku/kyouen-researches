@@ -151,7 +151,20 @@ evidence: |
       追加試行: CP-SAT 600s (UNKNOWN) と Glucose4 580s+ (timeout, 26000 vars/51300 clauses)
       でも 4-cover も UNSAT proof も得られず。m=4 は計算的に未解決。
       Kernel CP-SAT: 75 変数/300 制約の {-1,2} インスタンスでも CP-SAT 280s UNKNOWN。
-      したがってこの reduction からも exact certificate は得られず、m=4 は未解決。位数 56 の元の
+      したがってこの reduction からも exact certificate は得られず、m=4 は未解決。
+      新構造 (plane_redundancy.py): 点行 Ap (400×300) と平面行 Aq (400×300) について
+      rank(Ap)=rank(Aq)=rank([Ap;Aq])=225 かつ Aq = C Ap、C·1 = 1 が成立。
+      よって Ap x = 2·1 を満たす任意の 0/1 x は自動的に Aq x = 2·1 を満たす。
+      m=4 は点行だけの 2-cover 問題 (400 制約、300 変数) に厳密に縮約できる。
+      等価な 2 次形式: ApᵀAp = 8I + B (B は直線交差グラフの隣接行列) で、
+      Cauchy–Schwarz より実行可能 <=> xᵀ ApᵀAp x = 1600。
+      点行のみの CP-SAT は 240s UNKNOWN、SA 110s で最良コスト 238 (0 が解)。
+      0/1 制約付き mod 3 緩和 (各行の和 ∈ {2,5}) と mod 4 緩和 (c=1−x で各行 ∈ {0,4})
+      はともに CP-SAT で OPTIMAL (実行可能) — 新規 obstruction なし。
+      spread 構成 (spread_m4.py): 全 400 直線には spread (50 本) が存在するが、
+      Y0 にも 300 自由直線にも spread は存在しない (CP-SAT UNSAT)。
+      したがって 4-cover を Y0 + 2 個の素な spread として作る構成法は不可能。
+      m=4 は依然として未決で、exact certificate も 4-cover も得られていない。位数 56 の元の
       直線軌道は 10 個 (サイズ 4/28/56); Y0 と自由直線集合のいずれも軌道の和集合
       ではないため、この対称性では m=4 問題は縮約できない。代数的構成の試行: W(3,7) の
       対角自己同型 diag(a,b,a^{-1},b^{-1}) (a,b in F_7^*) と自明な座標置換の
