@@ -4,13 +4,14 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 288,
-  "resolvedLoss2": 287,
+  "doneKeysAudited": 296,
+  "resolvedLoss2": 294,
   "indetAt30M": 1,
   "fail": 0,
   "k18calKitsPass": 8,
   "k18calGateRows": 156,
-  "k18calThirdRows": 75
+  "k18calThirdRows": 75,
+  "win1": 1
  },
  "findings": [
   "274934 (7626): INDET-at-30M. 15M gate INDET at budget (4/4 node-exact 15000000), 30M battery INDET at budget (b rows node-exact 30000000), third A/B/A30/B30 all runlimit:cap (nodes 30000001, ttHits 14747068, ttOverwrites 25805688), legal 106 consistent. done marker capres=30000000 res15=0 is a battery-exhausted marker, NOT a resolution. 60M lane candidate.",
@@ -22,7 +23,9 @@
   "Addendum (21:05Z): 9498 ck22+ck23 keys 316446/87514/307069/296838 audited 4/4 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, slice KEY_DONE==done marker, values match the ck22/ck23 commit messages). 9498 cumulative audited: 36/36.",
   "Tooling: open_url can strip a single trailing newline from fetched raw content (observed on legal-296838.txt, 108 bytes on main vs 107 fetched); when blob sha mismatches by exactly 1 byte, retry verification with content+\\n before treating the file as unverifiable.",
   "Addendum-2 (21:2xZ): 9498 ck24/ck25 keys (283617/264457/239555/324031) and 7626 ck29 key (274599) audited 5/5 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, legal/slice consistent, values match the ck24/ck25/ck29 commit messages; 274599 third ttOverwrites=4622927 matches ck29). Cumulative: 285 done keys, 0 FAIL. Raw fetch note: raw.githubusercontent.com rate-limits 25 parallel open_url calls (15/25 returned a notice page); sequential retry with per-call spacing recovered all files byte-exact.",
-  "Addendum-3 (21:3xZ): 9498 ck26 keys (323823/322957/320971) audited 3/3 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, values match the ck26 commit message). Cumulative: 288 done keys, 0 FAIL."
+  "Addendum-3 (21:3xZ): 9498 ck26 keys (323823/322957/320971) audited 3/3 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, values match the ck26 commit message). Cumulative: 288 done keys, 0 FAIL.",
+  "56097 (7626): first audited WIN child. gate 4/4 WIN node-exact 5007531 @15M, third A/B pair-identical WIN 5814136 clean, legal 78, STOP_FIRST_WIN marker consistent, done res15=1. Battery terminal 47/62 (STOP_AT_WIN). Adoption-pending; verdicts not consumed.",
+  "274524 (7626): third-escalation key. 15M third A/B runlimit:cap INDET (nodes 15000001) -> A30/B30 @30M LOSS(2) pair-identical 15209022 clean. Consistent with the terminal commit message."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
@@ -691,9 +694,9 @@
    ]
   },
   "n11-9498-battery-1400z-20261223": {
-   "done": 43,
-   "pass": 43,
-   "note": "32 keys in the initial 2030z pass; ck22/ck23 keys (21:05Z addendum), ck24/ck25 keys (21:2xZ addendum-2), ck26 keys 323823/322957/320971 (21:3xZ addendum-3), all PASS",
+   "done": 49,
+   "pass": 49,
+   "note": "32 keys in the initial 2030z pass; ck22/ck23 (addendum), ck24/ck25 (addendum-2), ck26 (addendum-3), ck27/ck28/ck29 keys 317394/302393/308722/299132/286666/268335 (addendum-4), all PASS",
    "keys": [
     {
      "k": "137762",
@@ -1124,6 +1127,66 @@
      "ta": 15000000,
      "l": 99,
      "f": "ck26-addendum-3"
+    },
+    {
+     "k": "317394",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3457946,
+     "tn": 3984591,
+     "ta": 15000000,
+     "l": 114,
+     "f": "ck27-addendum-4"
+    },
+    {
+     "k": "302393",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4534685,
+     "tn": 5237020,
+     "ta": 15000000,
+     "l": 111,
+     "f": "ck27-addendum-4"
+    },
+    {
+     "k": "308722",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5724613,
+     "tn": 6754702,
+     "ta": 15000000,
+     "l": 106,
+     "f": "ck28-addendum-4"
+    },
+    {
+     "k": "299132",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2922798,
+     "tn": 3346304,
+     "ta": 15000000,
+     "l": 113,
+     "f": "ck28-addendum-4"
+    },
+    {
+     "k": "286666",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5357094,
+     "tn": 6274319,
+     "ta": 15000000,
+     "l": 110,
+     "f": "ck29-addendum-4"
+    },
+    {
+     "k": "268335",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4185908,
+     "tn": 4835891,
+     "ta": 15000000,
+     "l": 110,
+     "f": "ck29-addendum-4"
     }
    ]
   },
@@ -2510,9 +2573,9 @@
    ]
   },
   "n11-7626-battery-0510z-20261223": {
-   "done": 45,
-   "pass": 45,
-   "note": "snapshot at 45/62 done (ck29); battery still progressing (1940z session); 274599 audited in the 21:2xZ addendum-2",
+   "done": 47,
+   "pass": 47,
+   "note": "battery CLOSED (STOP_AT_WIN terminal 47/62, 1940z session): 45 keys audited through ck29 (274599 in addendum-2); terminal keys 56097 (WIN(1), first audited WIN child) and 274524 (third-escalation A30/B30 @30M LOSS(2)) audited in addendum-4",
    "keys": [
     {
      "k": "112704",
@@ -2963,6 +3026,26 @@
      "ta": 15000000,
      "l": 97,
      "f": "ck29-addendum-2"
+    },
+    {
+     "k": "56097",
+     "cap": 15000000,
+     "res": 1,
+     "gn": 5007531,
+     "tn": 5814136,
+     "ta": 15000000,
+     "l": 78,
+     "f": "terminal-addendum-4"
+    },
+    {
+     "k": "274524",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 12911805,
+     "tn": 15209022,
+     "ta": 30000000,
+     "l": 99,
+     "f": "terminal-addendum-4"
     }
    ]
   }
