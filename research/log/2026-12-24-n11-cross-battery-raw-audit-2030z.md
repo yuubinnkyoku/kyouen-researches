@@ -121,3 +121,17 @@
 - Cumulative audit: 296 done keys across 8 kits, 0 FAIL
   (294 LOSS(2) + 1 WIN(1) + 274934 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-5 (2030z, ~22:2xZ)
+
+- 9498 ck30/ck31 keys (244631, 323902, 323207, 321486, 318268)
+  audited 5/5 PASS, 0 FAIL: all LOSS(2) @15M, gate pp1-pp4
+  node-exact with pinned flags, third A/B pair-identical clean,
+  legal/slice consistent, values match the ck30/ck31 commit
+  messages.
+- Cumulative audit: 301 done keys across 8 kits, 0 FAIL
+  (299 LOSS(2) + 1 WIN(1) + 274934 INDET-at-30M).
+- Note: 2140z published a 274934 60M supplement (A60/B60
+  pair-identical INDET runlimit:cap at 60M) - the key remains
+  unresolved (commit d7cfe6c40).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

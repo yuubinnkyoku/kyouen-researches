@@ -68,3 +68,15 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json updated: 9498 kit 49 audited keys, 7626 kit 47
   (battery CLOSED, STOP_AT_WIN terminal 47/62).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-5 (22:1xZ)
+
+- 9498 ck30/ck31 keys (244631, 323902, 323207, 321486, 318268)
+  audited 5/5 PASS (all LOSS(2) @15M, values match the ck30/ck31
+  commit messages). Cumulative: 301 done keys, 0 FAIL
+  (299 LOSS(2) + 1 WIN(1) + 1 INDET-at-30M).
+- audit-results.json updated: 9498 kit 54 audited keys.
+- Note: 2140z published a 274934 60M supplement (A60/B60
+  pair-identical INDET runlimit:cap at 60M) - the key remains
+  unresolved; see the 7626 closure xcheck addendum commit d7cfe6c40.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
