@@ -1,0 +1,19 @@
+# Dependency scripts (not included in this kit; byte-identical copies exist in
+# research/experiments/oddq-cprime-core-0400z-20261224/scripts/ and earlier kits).
+# Local sha256 verified against the repo copies.
+#
+# snf_table.py imports:
+c9173fddb34ed32a28722e20b50849c50b301a5ade1466d3dc5955d0bfa53ac5  cprime_gram.py (build_Efull) [oddq-cprime-core-0400z-20261224]
+101fde80317f3cccd5482524708e6b951f5fa548a407ff3a0e6caab4e646c53d  cprime_shadow_kernel.py (gf2_kernel) [oddq-cprime-core-0400z-20261224]
+# lambda_probe.py imports:
+64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e  oddq_norm_model.py (labels_and_nmat, verify_cmat, GF4) [oddq-cprime-core-0400z-20261224]
+e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65  oddq_norm_model_fast.py (build_geometry_fast) [oddq-cprime-core-0400z-20261224]
+d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61  oddq_census_q19.py (apply_patch, structure) [oddq-cprime-core-0400z-20261224]
+# q=61 extraction driver (0830z kit, reused with argv q=61):
+research/experiments/oddq-neginv-q59-0830z-20261224/scripts/extract_q59.py  (run as: python3 scripts/extract_q59.py 61)
+# Input data JSONs (published in earlier kits, byte-exact):
+#   outputs/cprime_small.json, cprime_big.json, cprime_q37.json [oddq-cprime-core-0300z/0400z kits]
+#   outputs/ext_seq.json (q=41,43) [oddq-cprime-core-0400z-20261224]
+#   outputs/cprime_data_q47.json, cprime_data_q53.json [oddq-deck-tclosed-0630z-20261224]
+#   outputs/cprime_data_q59.json [oddq-neginv-q59-0830z-20261224]
+#   outputs/chars_small.json, chars_big.json (X matrices) [oddq-cprime-rank-0300z-20261224]

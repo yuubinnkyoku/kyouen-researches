@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: 75bb19669ed96b0dd5f78cedd8ab51e6baf88607)
 ---
 id: K3162
 title: C'行列E_qの0/1コア還元 (Lemma CR) — det E = ±2^(h-1) det C (proved)、dim ker B ≤ v2(det C) (等号は q≤53 で計算・q=59 で最初の反例 4≠6)
@@ -24,6 +25,9 @@ relations:
   - type: related
     target: K3177
     note: "q=59 の抽出 (0830z キット・GF4Lite2 3点低メモリスタック)。det C_59 = 35800² (完全平方)、dim ker B = 4 ≠ v2(det C) = 6 — CR3 等式の E_q 族での最初の反例。不等式 dim ker B ≤ v2(det C) は q=59 でも成立"
+  - type: related
+    target: K3178
+    note: "SNF(M'_q) 完全表 (0930z)。q=59 は SNF = [1^26,2,2,17900,17900] で CR3 ギャップの正体は e2=[1,1,2,2]。正しい一般関係の候補は CR3-K 予想 (dim ker B=2k ⟹ v2(det C)=k(k+1))。q=61 行も追加 (dim ker B=0・v2=0)"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_core.py
     role: verifier
@@ -55,6 +59,15 @@ artifacts:
   - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/extract_q59.py
     role: verifier
     note: "q=59 抽出ドライバ (GF4Lite2・tuple化line_set・pt2lines参照共有の3点低メモリスタック・0400zパイプラインを変更なしで実行)"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/outputs/snf2_all.json
+    role: data
+    note: "SNF(M'_q) 完全表 (0930z・q=3..61 全17素数): nonunit_snf・e2・gap・detC・素因数分解"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/scripts/snf_table.py
+    role: verifier
+    note: "SNF(M'_q) 計算 (M' 構成・整数SNF・e2・gap、q≤43 は snf_core.json と全件一致)"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/outputs/cprime_core_q61.json
+    role: data
+    note: "q=61 抽出結果 (0930z・extract_q59.py 61): det E = −92596321994670080, det C = 5·4153², dim ker B = 0, CR3 = True, 抽出 2120s・peak RSS 919MB"
 date: 2026-12-24
 ---
 
@@ -101,8 +114,9 @@ det C が出る。∎
 det C_q = 1, 1, 1, −4, −3, 4, −9, 49, −125, 9409(=97²), 326041(=571²),
 322580 (=2²·5·127²), −1121481 (=−1059² = −(3·353)²),
 2719201 (=1649² = 17²·97²), 3403108807 (=7·17²·1297² = 7·22049²),
-1281640000 (=2^6·5^4·179² = **35800²・完全平方**)
-(q = 3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59)。
+1281640000 (=2^6·5^4·179² = **35800²・完全平方**)、
+86237045 (=5·4153²・非平方)
+(q = 3,5,7,11,13,17,19,23,29,31,37,41,43,47,53,59,61)。
 dim ker B = v2(det C) は q ≤ 53 で成立、**q=59 で反例 (4 ≠ 6)**
 (core_all.json・cprime_core_q47/53/59.json)。
 det E = ±2^(h-1) det C も全 q ≤ 59 で厳密に成立 (CR2)。
@@ -121,11 +135,14 @@ q=47 は SNF 計算未実施だが corank mod 17 = corank mod 97 = 2 で
 q=53 も SNF 計算未実施だが corank mod 7 = 1, mod 17 = 2,
 mod 1297 = 2 で [1^25, 22049, 7·22049] 型 (γ ≠ δ・q=29/41 と同じ
 非ペア型) と整合 (cprime_core_q53.json)。
-q=59 も SNF 計算未実施だが corank mod 5 = corank mod 179 = 2 で
-γ = δ = 4475 (=5²·179) 型 (q=47 と同型) と整合
-(cprime_core_q59.json)。2進側は v2(det C)=6 に対し dim ker B=4
-で、SNF の 2進部分 [2^a, 2^b] (a+b=6) と mod 2 kernel の次元 4
-(= 30−1−25... rank 側) の関係は次の検証課題。
+**q=59 の SNF 直接計算 (0930z・K3178)**: SNF(M'_59) =
+[1^26, 2, 2, 17900, 17900] (17900 = 4·4475・E_q 族で初の 4 整除
+不変因子)。2進部分の指数は e2 = [1,1,2,2] で、dim ker B = 4 =
+偶数不変因子の個数 (SNF 理論・proved)、gap = 2 = Σ(e_i−1) として
+CR3 ギャップ (4 ≠ 6) は完全に説明された。γ=δ (奇数部 4475) も確定。
+**q=61 (0930z)**: SNF = [1^29, 4153, 20765] (20765 = 5·4153・
+q=29/41/53 と同じ「単一小素数×平方」型)。dim ker B = 0 = v2(det C)
+(CR3 を q=61 に拡大)。
 
 ## 重要な負の結果とその限界 (heuristic、過大主張の防止)
 
@@ -172,11 +189,13 @@ det C_q の極端な小ささ (q=37 で 0/1 Hadamard 型上界より 13.3 桁小
   4475 = 5²·179 などのパターン。97 は q=29,47 に、17 は q=47,53 に、
   179 は q=59 に現れる。q=13,29,41,53 は「単一小素数因子 × 平方」形
   (3, 5, 5, 7)、q=59 は完全平方)。
-- dim ker B の一般則は未解決。影例外は {11, 17, 41, 59} (q ≤ 59)。
-  **CR3 等式 dim ker B = v2(det C) は q=59 で反例** — 正しい一般関係は
-  未確定 (v2(det C) − dim ker B ∈ {0, 2})。E3K 予想 (K3163) では
+- dim ker B の一般則は未解決。影例外は {11, 17, 41, 59} (q ≤ 61)。
+  **CR3 等式 dim ker B = v2(det C) は q=59 で反例** — 正しい一般関係の
+  候補は CR3-K 予想 (K3178): dim ker B = 2k のとき v2(det C) = k(k+1)・
+  e2 = [1,1,..,k,k] (k ≤ 2 の全データに適合)。E3K 予想 (K3163) では
   dim ker B = 2k。
-- q=59 の SNF 直接計算 (γ=δ=4475 検証) と 2進 SNF 部分の次元解析が
-  次の検証。q=71 (h=36, 3|h) が次の抽出ターゲット (E3K 予想 k=0)。
+- q=71 (h=36, 3|h) が次の抽出ターゲット (E3K 予想 k=0・CR3-K も
+  v2(det C)=0 を予測)。ただし現スタックではメモリ超過の見込み
+  (q=61 で peak 919MB・memcg 1.09GB、q=71 は更に 1.15-1.25×)。
 - サイズ相当基準線との比較は heuristic。基準線自体の有限サンプル
   (300/点) を増やすこと。

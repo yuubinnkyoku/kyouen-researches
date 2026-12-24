@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: ae37d7004199c0839cc6e5ef0802ac954d68d140)
 ---
 id: K3177
 title: "半周期シフト対合(奇数qノルム模型・全奇素数qでproved): ζ=g2^(q−1)は位数q+1でζ^h=−1(Lemma ZETA・h=(q+1)/2)。類シフトc↦c+hは対合を誘導し、閉形式T(c)=−Tr(m²·ζ^(c+h))/2(K3099 MUと同型の模型規約)からT(c+h)=−T(c)(NEG-class)。ペアへの降下s(pair(c))=pair(c+h)はwell-definedな対合でtP(s(P))=−tP(P)(NEG-pair・K3099 MUの軌道定数トレースからT(c)=T(d−c)で降下)。行側ではτ_{ρ(j)}=s(τ_j)なる行ρ(j)がt_{ρ(j)}=−t_jを満たす(NEG-row・K3109 t_P(τ_j)=t_jとNEG-pairの合成)。系SUM: 全ペアのtPの総和≡0 (mod q)(0400z出力のsum_t_mod_q=0の説明)。補題V-SQ: V={x∈GF(q⁴)*: x^(q²)=−x}はK*上1次元で、x∈Vならx²∈K*は非平方(x²=w²⟹x=±w∈K⟹x=0で矛盾)。系d奇数: 模型定数τ=y^(q²)−y∈VよりKlog(τ²)は奇数、q+1の偶性からdは奇数(全奇素数q)。系tP=0二分法: sの不動ペア⟺2c≡d−h可解⟺h奇数⟺q≡1 (mod 4)で、不動⟺tP=0(K3099 R4のtP相異なる性から)。よってtP=0ペアが存在するのはq≡1 (mod 4)のとき、かつそのときちょうど1個。q≡3 (mod 4)ではどのペアもtP≠0"
@@ -35,6 +36,9 @@ relations:
   - type: related
     target: K3176
     note: "0800z残課題(c) q=59抽出・(d) ker B零和3分割t空間構造のうち(d)に着手し、(c)も同時実施"
+  - type: related
+    target: K3179
+    note: "N10 (w_{rho(j)}=−w_j iff q≡3 mod 4) は普遍 w-法則 UW (w_{rho(j)}=χ(−1)·w_j・全素数) の q≡3 mod 4 影だった (0930z・K3179)。N9 は UW の証明済み帰結として導出可能。s(ker2 B(E))=ker2 B(E) の証明ルートは UW 全称証明が最有力"
 artifacts:
   - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/verify_neginv.py
     role: verifier
@@ -51,6 +55,9 @@ artifacts:
   - path: research/experiments/oddq-neginv-q59-0830z-20261224/notes/notes-0830z.md
     role: proof
     note: "証明: §1 ZETA・§2 NEG-class/pair/row/SUM・§3 V-SQ・§4 d奇数・§5 tP=0二分法・§6 正準分割適合性(computed)・§8 残リード"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/notes/notes-0930z.md
+    role: proof
+    note: "0930z: UW の E/X/λ レベル検証・φ-toolkit 証明と数値検証・N9 帰結の導出・連鎖整列・整列時フリップパリティ (K3179)"
 date: 2026-12-24
 ---
 
@@ -144,6 +151,8 @@ s(ker2 B(E)) = ker2 B(E) の全称化 (notes §8(a))。
 ## 限界
 
 - 正準分割適合性は 4 例 (q=11,17,41,59) の計算観測で全称主張ではない。
-- N9/N10 は有限確認 (N9: 7 素数、N10: 13 素数)。w-法則の証明は
-  E 行因子閉形式 (0800z lead (a)) がルート。
+- N9/N10 は有限確認だったが、0930z に N10 は普遍 w-法則 UW
+  (K3179: w_{ρ(j)} = χ(−1)·w_j・q=3..61 の全 17 素数で 0 失敗)
+  に鋭化され、N9 は UW の証明済み帰結になった。UW 全称証明は
+  K3179 §限界 (連鎖整列・整列時フリップパリティ・非整列 u 補償)。
 - pencil 側の対合形式 (K3174 PN との合成) は次回リード。

@@ -1,6 +1,7 @@
+successfully downloaded text file (SHA: 5d1ce9324e269fa4ea798f2dcf338fb264950e01)
 ---
 id: K3164
-title: det E・det F 証明書の q<=59 拡大と ker B 次元データ (q=41,43,47,53,59 達成・q=59はdim ker B=4の影例外4例目・CR3等式はq=59で最初の反例)
+title: det E・det F 証明書の q<=61 拡大と ker B 次元データ (q=41,43,47,53,59,61 達成・q=59はdim ker B=4の影例外4例目・CR3等式はq=59で最初の反例・q=61は3∤hでdim ker B=0・U1/U2証明書をq<=61に拡大)
 kind: computation
 status: computed
 topics: oddq, cprime, z-kill, determinant, certificate
@@ -24,6 +25,9 @@ relations:
   - type: related
     target: K3177
     note: "q=59 の抽出は 0830z キット (GF4Lite2・tuple化line_set・pt2lines参照共有の3点低メモリスタック・extract_q59.py) による。dim ker B=4 の構造解析は K3163・K3177"
+  - type: related
+    target: K3178
+    note: "q=61 の抽出は 0930z キット (extract_q59.py 61・同一スタック) による。dim ker B=0・v2(det C)=0 で E3K/CR3-K の k=0 予測を確認。SNF(M'_61) = [1^29, 4153, 20765]"
 artifacts:
   - path: research/experiments/oddq-cprime-core-0400z-20261224/scripts/cprime_extend.py
     role: verifier
@@ -58,6 +62,15 @@ artifacts:
   - path: research/experiments/oddq-neginv-q59-0830z-20261224/scripts/check_q59prep.py
     role: verifier
     note: "低メモリスタックの等価性検証 (C1 テーブル q=5,7,11,13・C3 geometry q=7,11・C4 structure q=7,11,13・C2 全パイプラインJSON一致 q=11,13,19) ALL PASS"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/outputs/cprime_core_q61.json
+    role: data
+    note: "q=61 の全データ (0930z・extract_q59.py 61): det E = −92596321994670080, det C = 86237045 = 5·4153², dim ker B = 0, CR3 = True, 抽出時間 2120s・peak RSS 919MB"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/outputs/cprime_data_q61.json
+    role: data
+    note: "q=61 の抽出データ (0400z 形式・pairs/rows/sec 完全)"
+  - path: research/experiments/oddq-snf-wlaw-0930z-20261224/outputs/extract_q61.log
+    role: log
+    note: "q=61 抽出ログ (2120s・peak 919MB・census相はGIL飢餓で[mon]停止するがCPU進行は正常)"
 date: 2026-12-24
 ---
 
@@ -65,9 +78,10 @@ date: 2026-12-24
 
 ## 主張 (有限範囲)
 
-q ∈ {41, 43, 47, 53, 59} (と既存の q ≤ 37) について達成:
-- det(E_q) ≠ 0 (U1 の有限証明書を q ≤ 59 に拡大)。
-- q ≡ 1 mod 4 の q=41, 53: det(F_q) ≠ 0 (U2 の有限証明書を q ≤ 53 に拡大)。
+q ∈ {41, 43, 47, 53, 59, 61} (と既存の q ≤ 37) について達成:
+- det(E_q) ≠ 0 (U1 の有限証明書を q ≤ 61 に拡大)。
+- q ≡ 1 mod 4 の q=41, 53, 61: det(F_q) ≠ 0 (U2 の有限証明書を
+  q ≤ 61 に拡大)。
 - v2(det E_q) = (h−1) + v2(det C_q) (CR2・det E = ±2^(h−1) det C、41..59 で確認)。
 - dim ker2 B(E_q) の値と ker サポート (影例外の有無)。
   q=43 (h=22) は 3 ∤ h で ker B = 0 (予想どおり)。
@@ -85,6 +99,7 @@ q ∈ {41, 43, 47, 53, 59} (と既存の q ≤ 37) について達成:
 | 47 | 24 | 22810311262208 = 2^23·1649² (v2=23) | **0** | — (q≡3 mod 4) | いいえ (**3\|h なのに**) |
 | 53 | 27 | −228378766106165248 = −2^26·7·17²·1297² (v2=26) | **0** | 5866165579982498 ≠ 0 | いいえ (**3\|h なのに**) |
 | 59 | 30 | 688075235655680000 = 2^35·5^4·179² (v2=35) | **4** | — (q≡3 mod 4) | **はい (4例目・dim 4)** |
+| 61 | 31 | −92596321994670080 = −2^30·5·4153² (v2=30) | **0** | 667776158564215686 ≠ 0 | いいえ (3∤h) |
 
 - q=41: v2(det E)=22=(h−1)+dim ker B=20+2 ✓ (Lemma SNF 等式)。
   det C = det E / 2^20 = 2²·5·127² = 322580、v2(det C)=2=dim ker B ✓
@@ -128,7 +143,20 @@ q ∈ {41, 43, 47, 53, 59} (と既存の q ≤ 37) について達成:
   3 点修正: GF4Lite2 の log/alog array('i') 直接構築 (~440MB削減)・
   line_set tuple化 (~118MB削減)・pt2lines 参照共有 (~112MB削減)。
   等価性は check_q59prep.py で全確認)。
-- 次の 3|h テストは q=71 (h=36)。E3K 予想 (K3163) は k=0 を予測。
+- **q=61 (0930z・同一 GF4Lite2 スタック・extract_q59.py 61)**:
+  v2(det E)=30=(h−1)+v2(det C)=30+0 ✓ (CR2)。
+  det C = det E / 2^30 = 86237045 = 5·4153² (非平方・q=29/41/53 と
+  同じ「単一小素数×平方」形)。dim ker B = 0 = v2(det C) ✓
+  (CR3 を q=61 に拡大)。**3 ∤ h (h=31) で影例外でない** — E3K
+  (K3163) と CR3-K (K3178) の k=0 予測を両方確認。
+  det F = 667776158564215686 ≠ 0 (q≡1 mod 4・保存抽出データから
+  cprime_full.build_F で計算) で **U2 を q=61 に拡大**。
+  SNF(M'_61) = [1^29, 4153, 20765] (K3178)。
+  抽出は 2120s・peak RSS 919MB (q=59 の 1359s/811MB の 1.56×/1.13×。
+  q=71 はメモリ超過の見込み — K3178 notes §4)。
+- 次の 3|h テストは q=71 (h=36)。E3K 予想 (K3163) は k=0 を予測
+  (CR3-K も v2(det C)=0 を予測)。ただし現スタックでは
+  メモリ超過のためストリーミング/チャンク化が必要。
 
 ## 運用上の注意
 
