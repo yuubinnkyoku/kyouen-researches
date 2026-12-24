@@ -1340,6 +1340,11 @@
   ],
   "C14_free_except_tri45": true
  },
+ "coxeter_burnside_checks": {
+  "C13_lines_sum": 36,
+  "C14_lines_sum": 27,
+  "burnside_ok": "30/30"
+ },
  "crystallographic_rationality": {
   "W_B6_46080_rational": true,
   "W_F4_rational": true,
@@ -13966,10 +13971,80 @@
    ],
    "gate": "COXPROF/C12_square_C13_same_orbits_lines_ds_tri",
    "ok": true
+  },
+  {
+   "detail": [
+    3.0,
+    3.0
+   ],
+   "gate": "COXBURN/burnside_matches_K3124_all_3x10",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     "C1",
+     "C13",
+     "C12",
+     "C4",
+     "C11",
+     "C13",
+     "C3",
+     "C13",
+     "C11",
+     "C4",
+     "C12",
+     "C13"
+    ],
+    [
+     "C1",
+     "C14",
+     "C14",
+     "C11",
+     "C14",
+     "C14",
+     "C11",
+     "C14",
+     "C14"
+    ]
+   ],
+   "gate": "COXBURN/power_classes_C13_C14",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     27,
+     0,
+     0,
+     3,
+     0,
+     0,
+     3,
+     0,
+     0,
+     3,
+     0,
+     0
+    ],
+    [
+     27,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "gate": "COXBURN/lines_fixed_counts_C13_36_over12_C14_27_over9_C12_5",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 944,
+ "gates_total": 947,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,

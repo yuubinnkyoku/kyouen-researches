@@ -9723,6 +9723,40 @@ def gate_coxeter_action_profiles():
             "C14_free_except_tri45": True}
 
 
+def gate_coxeter_burnside_checks():
+    """Burnside checks for Coxeter/Coxeter^2/regular9 actions (K3125)."""
+    import json
+    with open(os.path.join(OUT, "coxeter_burnside_checks.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    pc = d["per_class"]
+    gate("COXBURN/burnside_matches_K3124_all_3x10",
+         all(ch.values())
+         and ch["burnside_matches_K3124_all_3x10"]
+         and all(pc[C]["matches_K3124"] for C in pc),
+         [pc["C13"]["burnside_orbit_counts"]["lines27"],
+          pc["C14"]["burnside_orbit_counts"]["lines27"]])
+    gate("COXBURN/power_classes_C13_C14",
+         ch["C13_power_classes_order12"] and ch["C14_power_classes_order9"]
+         and pc["C13"]["power_classes"] == [
+             "C1", "C13", "C12", "C4", "C11", "C13", "C3", "C13",
+             "C11", "C4", "C12", "C13"]
+         and pc["C14"]["power_classes"] == [
+             "C1", "C14", "C14", "C11", "C14", "C14", "C11", "C14",
+             "C14"],
+         [pc["C13"]["power_classes"], pc["C14"]["power_classes"]])
+    gate("COXBURN/lines_fixed_counts_C13_36_over12_C14_27_over9_C12_5",
+         pc["C13"]["fixed_counts_by_power"]["lines27"] == [
+             27, 0, 0, 3, 0, 0, 3, 0, 0, 3, 0, 0]
+         and pc["C14"]["fixed_counts_by_power"]["lines27"] == [27] + [0] * 8
+         and ch["C13_lines_burnside_3"] and ch["C14_lines_burnside_3"]
+         and ch["C12_lines_burnside_5"],
+         [pc["C13"]["fixed_counts_by_power"]["lines27"],
+          pc["C14"]["fixed_counts_by_power"]["lines27"]])
+    return {"burnside_ok": "30/30", "C13_lines_sum": 36, "C14_lines_sum": 27}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -10493,6 +10527,7 @@ def main():
     c12_c13_c14_coxeter_regular_out = gate_c12_c13_c14_coxeter_regular()
     fourth_cumulants_out = gate_fourth_cumulants()
     coxeter_action_profiles_out = gate_coxeter_action_profiles()
+    coxeter_burnside_checks_out = gate_coxeter_burnside_checks()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -10810,6 +10845,7 @@ def main():
         "c12_c13_c14_coxeter_regular": c12_c13_c14_coxeter_regular_out,
         "fourth_cumulants": fourth_cumulants_out,
         "coxeter_action_profiles": coxeter_action_profiles_out,
+        "coxeter_burnside_checks": coxeter_burnside_checks_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

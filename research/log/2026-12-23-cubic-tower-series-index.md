@@ -640,3 +640,14 @@ DSH fingerprint-verifier: CONFIRM (all 5 claims; sympy independent)。
 
 新ゲート `COXPROF/*` (3) → **944 ゲート 0 失敗 / 621 テスト OK**。
 詳細ログ `2026-12-24-coxeter-action-profiles.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 46 / 412–414): Coxeter/regular9 の Burnside 検算
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3125](../knowledge/items/K3125-burnside-checks-coxeter-regular-actions.md) | computation | computed | **Burnside checks**: C13/C12/C14 の固定点数表と orbit数が 30/30 一致; C13 lines powers [27,0,0,3,0,0,3,0,0,3,0,0] |
+
+新ゲート `COXBURN/*` (3) → **947 ゲート 0 失敗 / 624 テスト OK**。
+詳細ログ `2026-12-24-coxeter-burnside-checks.md`。

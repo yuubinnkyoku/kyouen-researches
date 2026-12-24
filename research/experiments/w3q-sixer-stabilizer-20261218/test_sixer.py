@@ -6871,6 +6871,37 @@ class CoxeterActionProfilesTests(unittest.TestCase):
         self.assertEqual(d["profiles"]["C12"]["lines27"]["orbit_count"], 5)
 
 
+class CoxeterBurnsideTests(unittest.TestCase):
+    """Burnside orbit-count checks for Coxeter/regular actions (K3125)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "coxeter_burnside_checks.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_burnside_all(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertTrue(d["checks"]["burnside_matches_K3124_all_3x10"])
+
+    def test_power_classes(self):
+        pc = self.d["per_class"]
+        self.assertEqual(pc["C13"]["power_classes"][:5],
+                         ["C1", "C13", "C12", "C4", "C11"])
+        self.assertEqual(pc["C14"]["power_classes"][:4],
+                         ["C1", "C14", "C14", "C11"])
+
+    def test_lines_fixed_counts(self):
+        pc = self.d["per_class"]
+        self.assertEqual(pc["C13"]["fixed_counts_by_power"]["lines27"],
+                         [27, 0, 0, 3, 0, 0, 3, 0, 0, 3, 0, 0])
+        self.assertEqual(pc["C14"]["fixed_counts_by_power"]["lines27"],
+                         [27] + [0] * 8)
+        self.assertEqual(pc["C12"]["burnside_orbit_counts"]["lines27"], 5)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

@@ -675,3 +675,14 @@ trace モーメントの文献照合、twist/H¹。
   [5,8,13,12,25,36,61,25,72,72]; **C14=regular9 は tri45 以外 free (全cycle長9)**,
   tri45 のみ 9⁴3³; C13/C14 は lines/ds/tri で同じ orbit 数。
 - 検証: **944 ゲート 0 失敗 / 621 テスト OK**; K3124 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 46 / 丸 412–414): Coxeter/regular9 の Burnside 検算
+
+詳細: `research/log/2026-12-24-coxeter-burnside-checks.md`。
+
+- K3125: C13/C12/C14 の全 power の固定点数表を計算し、Burnside 平均が
+  K3124 orbit 数と全 30 cases で一致。C13 lines fixed powers [27,0,0,3,0,0,3,0,0,3,0,0]。
+  row3-verifier に K3112 他再検証を依頼中。
+- 検証: **947 ゲート 0 失敗 / 624 テスト OK**; K3125 validation エラー 0。
