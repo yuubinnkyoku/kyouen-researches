@@ -1,8 +1,8 @@
 ---
 id: K3201
-title: "SECTOR-IND 予想 (conjectured、9/9): 混合セクター指示ベクトル 1_M は影例外ちょうどで ker2 B(E_q) に入る — dim ker B > 0 ⟺ 1_M ∈ ker2 B ⟺ 全行で Σ_{P∈M} E[j][P] ≡ 2 (mod 4)。q=83 (1730z・K3203) で陽性テストが的中 (dim 2・|M| = 28・全行 ≡ 2)。条件付き定理 (proved、含意として): E3K を仮定すると 1_M ∈ ker2 B ⟺ E3K-S (1) セクター純度 + (2) トリプル 1S+2M — E3K-S の本体が単一ベクトルの kernel 所属検定に還元される"
+title: "SECTOR-IND 予想 (conjectured、9/9): 混合セクター指示ベクトル 1_M は影例外ちょうどで ker2 B(E_q) に入る — dim ker B > 0 ⟺ 1_M ∈ ker2 B ⟺ 全行で Σ_{P∈M} E[j][P] ≡ 2 (mod 4)。q=83 (1730z・K3203) で陽性テストが的中 (dim 2・|M| = 28・全行 ≡ 2)。条件付き定理 (proved、含意として): E3K を仮定すると 1_M ∈ ker2 B ⟺ E3K-S (1) セクター純度 + (2) トリプル 1S+2M — E3K-S の本体が単一ベクトルの kernel 所属検定に還元される。q=89 (1730z fastlane・K3206・dim 6) で GF(2) 定式化は的中 (f_M 全行定数 1 → 1_M ∈ ker2 B) だが mod-4 形態 SI1b は反例 (g(S)=g(M)=0・A_j ≡ |M|−2c mod 4 で「≡2」は |M| mod 4 と f_M 定数 c に依存し非普遍)"
 kind: proposition
-status: conjectured (SECTOR-IND 9/9) + proved (E3K 条件下の同値定理)
+status: conjectured (SECTOR-IND 10/10・q=89 で GF(2) 定式化的中) + proved (E3K 条件下の同値定理) + falsified (SI1b mod-4 形態・q=89 で反例)
 topics: oddq, cprime, shadow, kernel, sector, class-circle, zero-sum
 aliases: [sector indicator, 1_M kernel membership, mixed-sector shadow, SECTOR-IND]
 renumber_note: "当初 K3200 として起草したが、出版直前の確認で並走 1605z レーンが K3200-oddq-halfneg を先に出版済みと判明したため K3201 に再採番 (AGENTS.md: main 既存の K 番号を優先・相手ファイルには不触)"
@@ -31,6 +31,9 @@ relations:
   - type: related
     target: K3205
     note: "q=73/79 (3∤ncls・1850z 抽出) でも SI0/SI1 は False (dim 0 と整合・対象外クラスの陰性確認)。重要なスコープ情報: SI0 (GF(2) matvec・B·1_M = 0) は 3∤ncls 素数でも dim 0 証明書として有効だが、SI1b (mod-4 行和 ≡ 2) は q=67/73/79 で False — SI1b の正当性は 3|ncls の零和構造 (SECTOR-ZEROSUM) に依存し、3∤ncls では成り立たない"
+  - type: related
+    target: K3206
+    note: "q=89 (3|ncls=90・dim 6・k=3) の判定: **GF(2) 定式化の SECTOR-IND は的中** — f_M(j) = 1 が S/M 両クラスの全行で定数 (P1 ✓) → (a_j + a_1)·1_M = 0 ∀j かつ |M| = 30 偶 → 1_M ∈ ker2 B(E_89)・dim > 0 (10/10)。**しかし SI1b (全行 Σ_M E[j] ≡ 2 mod 4) は 3|ncls 素数でも反例**: g(S) = g(M) = 0。機構: A_j ≡ |M| − 2·f_M(j) (mod 4) で |M| = 30 ≡ 2 (mod 4)・f_M ≡ 1 → A_j ≡ 28 ≡ 0。「≡2」は |M| mod 4 と f_M 定数 c の両方に依存 (q=83: |M|=28≡0・c=1 → 2。q=17: |M|=6≡2・c=0 → 2。q=89: |M|=30≡2・c=1 → 0)。mod-4 検定は恒等式 A_j ≡ |M|−2c の c を仮定しない限り証明書として使えない"
 artifacts:
   - path: research/experiments/oddq-q71-sectors-1550z-20261224/scripts/check_sector_ind.py
     role: verifier
