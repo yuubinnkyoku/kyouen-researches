@@ -1,6 +1,6 @@
 # Claim: 2026-12-24 2250z — k 個 CRT 積符号補題 (E_{m_1}×…×E_{m_k} は cyclic・定義集合 = zero-residue 計数 ≤ k−2) proved + (5,3)(3,5,7)(3,5,11)(3,) computed 検証 + 境界 3 種 (E_3×E_3 非 cyclic 完全判定・E_2×E_n = x^n+1・E_2×E_2 = 反復) (K3223)
 
-## Status: OPEN
+## Status: CLOSE (2026-12-24 fetch-back 検証済み: 出版 9 ファイルすべて remote main と byte-exact 一致・commit ac13da26)
 
 ## セッション
 
