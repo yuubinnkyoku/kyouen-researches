@@ -10582,6 +10582,38 @@ def gate_ovoid40_automorphisms():
             "group_preserving": 3}
 
 
+def gate_ovoid_stabilizer_orbits():
+    """S_40 orbits on the 200 GQ(4,2) ovoids (K3161)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_stabilizer_orbits.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    orb = sorted((r["size"], r["intersection_with_O"],
+                  r["stabilizer_order"]) for r in d["orbits"])
+    gate("GQ40S40ORB/7_orbits_sum200_distribution_1_12_27_108_12_4_36",
+         all(ch.values()) and d["num_orbits"] == 7
+         and sum(r["size"] for r in d["orbits"]) == 200
+         and orb == [(1, 9, 1296), (4, 0, 324), (12, 3, 108),
+                     (12, 6, 108), (27, 1, 48), (36, 0, 36),
+                     (108, 2, 12)]
+         and ch["seven_S40_orbits_total200"]
+         and ch["distribution_1_12_27_108_12_4_36_by_intersection"],
+         [orb])
+    gate("GQ40S40ORB/intersection0_splits_4_36_others_single_orbit",
+         ch["intersection0_splits_4_plus_36"]
+         and ch["other_intersection_strata_single_orbit"],
+         [sorted(r["size"] for r in d["orbits"]
+                 if r["intersection_with_O"] == 0)])
+    gate("GQ40S40ORB/stabilizer_orders_1296_over_size",
+         ch["stabilizer_orders"]
+         and all(r["stabilizer_order"] * r["size"] == 1296
+                 for r in d["orbits"]),
+         [[r["size"], r["stabilizer_order"]] for r in d["orbits"]])
+    return {"orbits": 7, "sizes": [1, 4, 12, 12, 27, 36, 108],
+            "intersection0": [4, 36]}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11376,6 +11408,7 @@ def main():
     ovoid40_canonical_isomorphism_out = gate_ovoid40_canonical_isomorphism()
     ovoid40_canonical_iso_torsor_out = gate_ovoid40_canonical_iso_torsor()
     ovoid40_automorphisms_out = gate_ovoid40_automorphisms()
+    ovoid_stabilizer_orbits_out = gate_ovoid_stabilizer_orbits()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11717,6 +11750,7 @@ def main():
         "ovoid40_canonical_isomorphism": ovoid40_canonical_isomorphism_out,
         "ovoid40_canonical_iso_torsor": ovoid40_canonical_iso_torsor_out,
         "ovoid40_automorphisms": ovoid40_automorphisms_out,
+        "ovoid_stabilizer_orbits": ovoid_stabilizer_orbits_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

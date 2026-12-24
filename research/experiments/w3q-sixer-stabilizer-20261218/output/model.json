@@ -15141,10 +15141,97 @@
    ],
    "gate": "GQ40AUT/total_isos1296_group_preserving3",
    "ok": true
+  },
+  {
+   "detail": [
+    [
+     [
+      1,
+      9,
+      1296
+     ],
+     [
+      4,
+      0,
+      324
+     ],
+     [
+      12,
+      3,
+      108
+     ],
+     [
+      12,
+      6,
+      108
+     ],
+     [
+      27,
+      1,
+      48
+     ],
+     [
+      36,
+      0,
+      36
+     ],
+     [
+      108,
+      2,
+      12
+     ]
+    ]
+   ],
+   "gate": "GQ40S40ORB/7_orbits_sum200_distribution_1_12_27_108_12_4_36",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     4,
+     36
+    ]
+   ],
+   "gate": "GQ40S40ORB/intersection0_splits_4_36_others_single_orbit",
+   "ok": true
+  },
+  {
+   "detail": [
+    [
+     4,
+     324
+    ],
+    [
+     36,
+     36
+    ],
+    [
+     27,
+     48
+    ],
+    [
+     108,
+     12
+    ],
+    [
+     12,
+     108
+    ],
+    [
+     12,
+     108
+    ],
+    [
+     1,
+     1296
+    ]
+   ],
+   "gate": "GQ40S40ORB/stabilizer_orders_1296_over_size",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1016,
+ "gates_total": 1019,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17490,6 +17577,22 @@
  "ovoid_stabilizer_invariants": {
   "S160": "derived81, C2xC2, 17 classes, exp9",
   "S40": "derived648, C2, 18 classes, exp12"
+ },
+ "ovoid_stabilizer_orbits": {
+  "intersection0": [
+   4,
+   36
+  ],
+  "orbits": 7,
+  "sizes": [
+   1,
+   4,
+   12,
+   12,
+   27,
+   36,
+   108
+  ]
  },
  "ovoid_stabilizers": {
   "plane_orbits": [

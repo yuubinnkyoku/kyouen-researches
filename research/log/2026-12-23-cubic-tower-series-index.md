@@ -905,3 +905,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40AUT/*` (3) → **1016 ゲート 0 失敗 / 693 テスト OK**。
 詳細ログ `2026-12-25-srg40-automorphisms.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 69 / 460–462): S_40 の200 ovoids への orbits
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3161](../knowledge/items/K3161-s40-orbits-on-200-ovoids.md) | computation | computed | **S40 orbits**: 7 orbits (intersection,size) (9,1),(3,12),(1,27),(2,108),(6,12),(0,4),(0,36); intersect0 splits 4+36 |
+
+新ゲート `GQ40S40ORB/*` (3) → **1019 ゲート 0 失敗 / 696 テスト OK**。
+詳細ログ `2026-12-25-s40-orbits-200-ovoids.md`。

@@ -7615,6 +7615,32 @@ class Ovoid40AutomorphismTests(unittest.TestCase):
         self.assertEqual(d["group_preserving_isomorphisms"], 3)
 
 
+class S40OrbitTests(unittest.TestCase):
+    """S_40 orbits on the 200 GQ(4,2) ovoids (K3161)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid_stabilizer_orbits.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_seven_orbits(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["num_orbits"], 7)
+        self.assertEqual(sum(r["size"] for r in d["orbits"]), 200)
+
+    def test_intersection0_split(self):
+        sizes = sorted(r["size"] for r in self.d["orbits"]
+                       if r["intersection_with_O"] == 0)
+        self.assertEqual(sizes, [4, 36])
+
+    def test_stabilizer_orders(self):
+        for r in self.d["orbits"]:
+            self.assertEqual(r["stabilizer_order"] * r["size"], 1296)
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

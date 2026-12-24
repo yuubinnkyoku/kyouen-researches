@@ -925,3 +925,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3160: |Aut(B)|=|Aut(S)|=1296=S40; S40 transitive/faitful on 27; total isos
   1296, group-preserving3。
 - 検証: **1016 ゲート 0 失敗 / 693 テスト OK**; K3160 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 69 / 丸 460–462): S_40 の200 ovoids への orbits
+
+詳細: `research/log/2026-12-25-s40-orbits-200-ovoids.md`。
+
+- K3161: 7 orbits; (intersection,size)=(9,1),(3,12),(1,27),(2,108),
+  (6,12),(0,4),(0,36); intersection0 のみ4+36 split。
+- 検証: **1019 ゲート 0 失敗 / 696 テスト OK**; K3161 validation エラー 0。

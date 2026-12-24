@@ -1,0 +1,175 @@
+{
+ "O": [
+  0,
+  6,
+  10,
+  18,
+  24,
+  28,
+  38,
+  40,
+  44
+ ],
+ "checks": {
+  "distribution_1_12_27_108_12_4_36_by_intersection": true,
+  "intersection0_splits_4_plus_36": true,
+  "other_intersection_strata_single_orbit": true,
+  "seven_S40_orbits_total200": true,
+  "stabilizer_orders": true
+ },
+ "distribution": {
+  "|intersection|,size": [
+   [
+    0,
+    4,
+    1
+   ],
+   [
+    0,
+    36,
+    1
+   ],
+   [
+    1,
+    27,
+    1
+   ],
+   [
+    2,
+    108,
+    1
+   ],
+   [
+    3,
+    12,
+    1
+   ],
+   [
+    6,
+    12,
+    1
+   ],
+   [
+    9,
+    1,
+    1
+   ]
+  ]
+ },
+ "num_orbits": 7,
+ "orbits": [
+  {
+   "intersection_with_O": 0,
+   "representative": [
+    1,
+    5,
+    11,
+    19,
+    23,
+    29,
+    37,
+    41,
+    43
+   ],
+   "size": 4,
+   "stabilizer_order": 324
+  },
+  {
+   "intersection_with_O": 0,
+   "representative": [
+    1,
+    7,
+    13,
+    19,
+    20,
+    26,
+    30,
+    37,
+    42
+   ],
+   "size": 36,
+   "stabilizer_order": 36
+  },
+  {
+   "intersection_with_O": 1,
+   "representative": [
+    0,
+    7,
+    14,
+    15,
+    22,
+    29,
+    34,
+    41,
+    42
+   ],
+   "size": 27,
+   "stabilizer_order": 48
+  },
+  {
+   "intersection_with_O": 2,
+   "representative": [
+    0,
+    6,
+    12,
+    19,
+    20,
+    29,
+    35,
+    37,
+    43
+   ],
+   "size": 108,
+   "stabilizer_order": 12
+  },
+  {
+   "intersection_with_O": 3,
+   "representative": [
+    0,
+    6,
+    10,
+    19,
+    23,
+    29,
+    37,
+    41,
+    43
+   ],
+   "size": 12,
+   "stabilizer_order": 108
+  },
+  {
+   "intersection_with_O": 6,
+   "representative": [
+    0,
+    6,
+    10,
+    18,
+    24,
+    28,
+    37,
+    41,
+    43
+   ],
+   "size": 12,
+   "stabilizer_order": 108
+  },
+  {
+   "intersection_with_O": 9,
+   "representative": [
+    0,
+    6,
+    10,
+    18,
+    24,
+    28,
+    38,
+    40,
+    44
+   ],
+   "size": 1,
+   "stabilizer_order": 1296
+  }
+ ],
+ "title": "S_40 orbits on the 200 GQ(4,2) ovoids"
+}

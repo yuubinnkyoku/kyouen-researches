@@ -2879,3 +2879,18 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
   e_i の V 上行列, exterior/symmetric lattice 不変性の理由, g の意味/37 の起源,
   torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能,
   zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 69 / 460–462): S_40 の200 ovoids への orbits
+
+詳細ログ: `research/log/2026-12-25-s40-orbits-200-ovoids.md`。
+
+- K3161: 7 orbits; (intersection,size)=(9,1),(3,12),(1,27),(2,108),
+  (6,12),(0,4),(0,36); intersection0 のみ4+36 split; stabilizer orders も記録。
+- 新ゲート GQ40S40ORB/* 3 → **1019 ゲート / 696 テスト** (0 failed, OK)。
+- 残り: 4/36-orbit の特徴付け, Aut=S40 の純粋証明, s (C11) の共役位置,
+  11 incidence maps 部分代数, e_i の V 上行列, exterior/symmetric lattice 不変性の理由,
+  g の意味/37 の起源, torsion W-加群解釈, 分布漸近, g45/g20/40, F3 拡張, E7/E8,
+  Gassmann/分離能, zeta pullback, twist/H¹。
