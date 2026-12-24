@@ -1,8 +1,8 @@
 ---
 id: K3181
-title: "ANCHOR-TRANSFER バンドル (奇数qノルム模型・asym行): Y-アンカー統一半ビット公式（secant+tangent、tangent C≠0 は proved）・ρ-アンカースワップ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a（σ ∈ {id,swap}、不変積 χ(κ₁κ₂) = −1、parallel 変種は q=17 で初出現）・RHO-TRANSFER E[ρa][P] = χ(−1)(−1)^{m+isB+flip}χ(κ₁(a))v̂_a(ê)u[P]^{ε₂}（E の ρ 行を行 a のチャート関数から再構成、導出+全件検証）・T3-RANK1（T3 = E[a][sP]·E[ρa][P] が rank-1、q≤23）と UW (K3179) への含意ルート・ディスク法則 γ_q = −χ(−2)・EPS-XOR。検証は7素数 q=5..23 全主張 0 失敗"
+title: "ANCHOR-TRANSFER バンドル (奇数qノルム模型・asym行): Y-アンカー統一半ビット公式（secant+tangent 全ケース proved）・ρ-アンカースワップ Y_i^{ρa} = κ_i·τ_K·Y_{σ(i)}^a（σ ∈ {id,swap}、不変積 χ(κ₁κ₂) = −1、parallel 変種は q=17 で初出現）・RHO-TRANSFER E[ρa][P] = χ(−1)(−1)^{m+isB+flip}χ(κ₁(a))v̂_a(ê)u[P]^{ε₂}（E の ρ 行を行 a のチャート関数から再構成、導出+全件検証）・T3-RANK1（T3 = E[a][sP]·E[ρa][P] が rank-1、q≤23）と UW (K3179) への含意ルート・ディスク法則 γ_q = −χ(−2)・EPS-XOR。検証は7素数 q=5..23 全主張 0 失敗"
 kind: proposition
-status: proved (UNIF-HALFBIT tangent C≠0 = VIETA退化極限+TANSEC、secant = K3176; T1c = K3183 として全称証明閉鎖(1130z、PN+NEG の初等合成); EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出ゆえ proved; ディスク法則 γ_q = −χ(−2) は K3174 PN/PN-eps により proved——1100z 時点の「not proved」残課題は K3174 の見落としで、1130z に訂正) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結; 残る未証明原料は ANCHOR-SWAP・tangent C=0 半ビット(K3182 に昇格ルート)・導出本体の書き下ろし) + computed (ANCHOR-SWAP・T3-RANK1の検証 q=5..23)
+status: proved (UNIF-HALFBIT 全ケース: secant = K3176、tangent C≠0 = VIETA退化極限+TANSEC、tangent C=0 = K3185 TAN-C0 (1330z、厳密等式 y₀ = A/γ_{c₀}); T1c = K3183 として全称証明閉鎖(1130z、PN+NEG の初等合成); EPS-XOR閉形式 ξ(P) = [(P+h) mod ncls < (d−P−h) mod ncls] も T1c から初等導出ゆえ proved; ディスク法則 γ_q = −χ(−2) は K3174 PN/PN-eps により proved——1100z 時点の「not proved」残課題は K3174 の見落としで、1130z に訂正) + derived (RHO-TRANSFER = UNIF-HALFBIT+ANCHOR-SWAP+T1c からの初等帰結; 残る未証明原料は ANCHOR-SWAP・導出本体の書き下ろし——tangent C=0 半ビットは K3185 で proved 化) + computed (ANCHOR-SWAP・T3-RANK1の検証 q=5..23)
 topics: oddq, cprime, quadratic-character, involution, half-bit, anchor, chart, rank-one
 aliases: [UNIF-HALFBIT, ANCHOR-SWAP, RHO-TRANSFER, T3-RANK1, T3-UW, EPS-XOR, DISC-LAW-GAMMA, parallel-variant]
 relations:
@@ -15,6 +15,9 @@ relations:
   - type: derived_from
     target: K3183
     note: "T1c の全称証明（1130z、K3174+K3177+K3099 の初等合成）。本バンドルの T1c と EPS-XOR 閉形式の status は K3183 により proved に昇格。RHO-TRANSFER の T1c 脚は proved になった"
+  - type: related
+    target: K3185
+    note: "tangent C=0 半ビット（c₀ = cls(Nu)）が K3185 TAN-C0 で proved 化（1330z、厳密等式 y₀ = A/γ_{c₀}、モデル橋も本ケースは proved）。UNIF-HALFBIT の全 4 ケースが proved になり、1100z §8 残課題 3 が閉鎖。残る未証明原料は ANCHOR-SWAP とチャート rank-1 恒等式のみ"
   - type: related
     target: K3179
     note: "T3(a,P)·T3(a,sP) = w_a(P)w_{ρa}(P) = χ(−1)（検証）。T3-RANK1 + μ(sP) = χ(−1)μ(P) ⟹ UW が初等帰結なので、本バンドルは UW の証明ルートを「単一行チャートの組合せ論」に帰着させる。残る証明負担: ANCHOR-SWAP・T1c・チャート rank-1 恒等式"
@@ -46,6 +49,12 @@ artifacts:
   - path: research/experiments/oddq-t1c-proof-1130z-20261224/outputs/at_repro_q23.json
     role: data-addendum
     note: "本キット（vendored probe_t3proof.py 含む）の q=23 再現が出版済み anchor_transfer.json と byte-exact であることの証明書"
+  - path: research/experiments/oddq-tanc0-1330z-20261224/notes/notes-1330z.md
+    role: proof-addendum
+    note: "1330z: TAN-C0 証明（§8 残課題 3 の解決）——厳密等式 y₀ = A/γ_{c₀} による UNIF-HALFBIT tangent C=0 の proved 昇格、モデル橋の proved 化、K3182 交叉"
+  - path: research/experiments/oddq-tanc0-1330z-20261224/scripts/verify_tan_c0.py
+    role: verifier-addendum
+    note: "T0〜T6 検査（C=0 行 13 本、q=5..29、ALL PASS）。1100z の q≤23 を q=29 に拡大"
 date: 2026-12-24
 ---
 
@@ -53,7 +62,7 @@ date: 2026-12-24
 
 ## 主張と status
 
-### UNIF-HALFBIT（統一半ビット公式; proved: secant/tangent C≠0, verified: tangent C=0）
+### UNIF-HALFBIT（統一半ビット公式; proved: 全ケース——secant C≠0/C=0・tangent C≠0/C=0）
 
 asym 行 a の半ビットが定義される全類 c（secant・tangent 両方）で
 δ_{a,c} = χ(−1)·χ(det(Y_i, g_c))（i は det ≠ 0 の錨）。Y-アンカーは
@@ -66,7 +75,9 @@ C≠0: (Z₁, Z₂)、C=0: (A·Nu, A·(λ²Nu−4Nv))。接線類の組は
   非消滅錨の det は ∓4sα で χ が一致（notes §1）。
   モデル正規化 μ² の χ 不変性は secant hb（0800z）と同一の実証的前提
   （tangent 側も q≤13 で直接確認）。
-- tangent C=0（c₀ = cls(Nu)）は verified only（q≤23 bad=0）。
+- tangent C=0（c₀ = cls(Nu)）は **proved（K3185 TAN-C0、1330z）**: 厳密等式
+  y₀ = Nu/g_{c₀} = A/γ_{c₀}（±なし）から χ レベルが即座に出る。
+  検証は q≤29（1100z の q≤23 を拡大、C=0 行 13 本 T0〜T6 ALL PASS）。
 
 ### ANCHOR-SWAP（computed; 証明は未解決）
 
