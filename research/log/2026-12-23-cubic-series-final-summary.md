@@ -945,3 +945,13 @@ trace モーメントの文献照合、twist/H¹。
 - K3165: 40-orbit O + S40 disjoint 4-orbit = 5 disjoint ovoids (45 planes分割);
   W-orbit で40 classes; 各 class 1×40-orbit+4×160-orbit; 各 ovoid が1 class。
 - 検証: **1022 ゲート 0 失敗 / 699 テスト OK**; K3165 validation エラー 0。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 71 / 丸 464–466): 40 parallel classes は SRG(40,12,2,4) で元の SRG40 と自然同型
+
+詳細: `research/log/2026-12-25-parallel-class-graph-srg40.md`。
+
+- K3166: class間 5×5 pattern typeA 540/typeB 240; typeB graph degree12 λ2 μ4;
+  class→40-orbit ovoid の自然 bijection で typeB⇔intersection3。
+- 検証: **1025 ゲート 0 失敗 / 702 テスト OK**; K3166 validation エラー 0。

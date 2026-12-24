@@ -15250,10 +15250,114 @@
    ],
    "gate": "GQ40PAR/each_200_ovoid_in_exactly_one_class_incidences200",
    "ok": true
+  },
+  {
+   "detail": [
+    {
+     "typeA": 540,
+     "typeB": 240
+    },
+    [
+     [
+      1,
+      1,
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      1,
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      2,
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     [
+      0,
+      0,
+      0,
+      3,
+      6
+     ],
+     [
+      0,
+      0,
+      0,
+      3,
+      6
+     ],
+     [
+      0,
+      0,
+      3,
+      3,
+      3
+     ],
+     [
+      0,
+      0,
+      3,
+      3,
+      3
+     ],
+     [
+      0,
+      0,
+      3,
+      3,
+      3
+     ]
+    ]
+   ],
+   "gate": "GQ40PARGRAPH/two_patterns_540_typeA_240_typeB",
+   "ok": true
+  },
+  {
+   "detail": [
+    12,
+    [
+     2
+    ],
+    [
+     4
+    ]
+   ],
+   "gate": "GQ40PARGRAPH/typeB_graph_SRG_40_12_2_4",
+   "ok": true
+  },
+  {
+   "detail": [
+    true
+   ],
+   "gate": "GQ40PARGRAPH/natural_bijection_typeB_iff_intersection3",
+   "ok": true
   }
  ],
  "gates_failed": 0,
- "gates_total": 1022,
+ "gates_total": 1025,
  "gcd_class_function_table": {
   "n_fields": 63,
   "n_rows": 2268,
@@ -17595,6 +17699,13 @@
    4,
    6
   ]
+ },
+ "ovoid_parallel_class_graph": {
+  "parallel_class_graph": "SRG(40,12,2,4)",
+  "patterns": {
+   "typeA": 540,
+   "typeB": 240
+  }
  },
  "ovoid_parallel_classes": {
   "class_size": 5,

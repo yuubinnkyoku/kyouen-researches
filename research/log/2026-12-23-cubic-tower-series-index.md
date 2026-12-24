@@ -927,3 +927,14 @@ row3-verifier partial: K3112/K3117 CONFIRM; K3118–K3124 未完了 (subagent fa
 
 新ゲート `GQ40PAR/*` (3) → **1022 ゲート 0 失敗 / 699 テスト OK**。
 詳細ログ `2026-12-25-ovoid-parallel-classes.md`。
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 71 / 464–466): 40 parallel classes は SRG(40,12,2,4) で元の SRG40 と自然同型
+
+| K | kind | status | title (先頭) |
+|---|---|---|---|
+| [K3166](../knowledge/items/K3166-parallel-class-graph-srg40-selfisomorphic.md) | computation | computed | **parallel class graph SRG(40,12,2,4)**: patterns typeA 540/typeB 240; typeB graph SRG; naturally iso to SRG40 via class→40-orbit ovoid |
+
+新ゲート `GQ40PARGRAPH/*` (3) → **1025 ゲート 0 失敗 / 702 テスト OK**。
+詳細ログ `2026-12-25-parallel-class-graph-srg40.md`。

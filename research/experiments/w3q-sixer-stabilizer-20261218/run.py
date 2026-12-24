@@ -10641,6 +10641,35 @@ def gate_ovoid_parallel_classes():
             "orbit_type": "1+4"}
 
 
+def gate_ovoid_parallel_class_graph():
+    """The 40 parallel classes form SRG(40,12,2,4), naturally iso SRG40 (K3166)."""
+    import json
+    with open(os.path.join(OUT, "ovoid_parallel_class_graph.json"),
+              encoding="utf-8") as fh:
+        d = json.load(fh)
+    ch = d["checks"]
+    gate("GQ40PARGRAPH/two_patterns_540_typeA_240_typeB",
+         all(ch.values()) and d["pattern_counts"] == {"typeA": 540,
+                                                      "typeB": 240}
+         and d["typeA_rows"] == [[1, 1, 1, 2, 4]] * 4
+             + [[1, 2, 2, 2, 2]]
+         and d["typeB_rows"] == [[0, 0, 0, 3, 6]] * 2
+             + [[0, 0, 3, 3, 3]] * 3
+         and ch["two_patterns_540_typeA_240_typeB"],
+         [d["pattern_counts"], d["typeA_rows"], d["typeB_rows"]])
+    gate("GQ40PARGRAPH/typeB_graph_SRG_40_12_2_4",
+         d["num_classes"] == 40 and d["degree"] == 12
+         and d["lambda"] == [2] and d["mu"] == [4]
+         and ch["typeB_graph_SRG_40_12_2_4"],
+         [d["degree"], d["lambda"], d["mu"]])
+    gate("GQ40PARGRAPH/natural_bijection_typeB_iff_intersection3",
+         ch["typeB_iff_40orbit_ovoids_intersect3_typeA_intersect1"]
+         and ch["natural_bijection_class_to_40orbit_is_SRG_isomorphism"],
+         [ch["typeB_iff_40orbit_ovoids_intersect3_typeA_intersect1"]])
+    return {"parallel_class_graph": "SRG(40,12,2,4)",
+            "patterns": {"typeA": 540, "typeB": 240}}
+
+
 def gate_shapes():
     """Six points in general position in PG(2,q): the sharp threshold q = 4 or q >= 7.
 
@@ -11437,6 +11466,7 @@ def main():
     ovoid40_automorphisms_out = gate_ovoid40_automorphisms()
     ovoid_stabilizer_orbits_out = gate_ovoid_stabilizer_orbits()
     ovoid_parallel_classes_out = gate_ovoid_parallel_classes()
+    ovoid_parallel_class_graph_out = gate_ovoid_parallel_class_graph()
     model = {
         "setting": {
             "what": "stabilisers of sixers and double sixes in W(E6), and the character "
@@ -11780,6 +11810,7 @@ def main():
         "ovoid40_automorphisms": ovoid40_automorphisms_out,
         "ovoid_stabilizer_orbits": ovoid_stabilizer_orbits_out,
         "ovoid_parallel_classes": ovoid_parallel_classes_out,
+        "ovoid_parallel_class_graph": ovoid_parallel_class_graph_out,
         "gates_total": len(RESULTS),
         "gates_failed": sum(1 for r in RESULTS if not r["ok"]),
         "gates": RESULTS,

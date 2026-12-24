@@ -2908,3 +2908,17 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 - 残り: parallel classes の幾何的解釈, 11 incidence maps 部分代数, e_i の V 上行列,
   exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
   分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。
+
+
+---
+
+## 追記 (2026-12-24, 新ゴール round 71 / 464–466): 40 parallel classes は SRG(40,12,2,4) で元の SRG40 と自然同型
+
+詳細ログ: `research/log/2026-12-25-parallel-class-graph-srg40.md`。
+
+- K3166: class間 5×5 pattern typeA 540/typeB 240; typeB graph degree12 λ2 μ4;
+  class→40-orbit ovoid の自然 bijection で typeB⇔intersection3。
+- 新ゲート GQ40PARGRAPH/* 3 → **1025 ゲート / 702 テスト** (0 failed, OK)。
+- 残り: parallel classes のさらなる幾何, 11 incidence maps 部分代数, e_i の V 上行列,
+  exterior/symmetric lattice 不変性の理由, g の意味/37 の起源, torsion W-加群解釈,
+  分布漸近, g45/g20/40, F3 拡張, E7/E8, Gassmann/分離能, zeta pullback, twist/H¹。

@@ -7669,6 +7669,36 @@ class OvoidParallelClassesTests(unittest.TestCase):
         self.assertTrue(d["checks"]["each_class_5_disjoint_ovoids_union45"])
 
 
+class ParallelClassGraphTests(unittest.TestCase):
+    """The 40 parallel classes form SRG(40,12,2,4) (K3166)."""
+
+    @classmethod
+    def setUpClass(cls):
+        with open(os.path.join(HERE, "output",
+                               "ovoid_parallel_class_graph.json"),
+                  encoding="utf-8") as fh:
+            cls.d = json.load(fh)
+
+    def test_patterns(self):
+        d = self.d
+        self.assertTrue(all(d["checks"].values()))
+        self.assertEqual(d["pattern_counts"], {"typeA": 540, "typeB": 240})
+        self.assertEqual(d["typeA_rows"][0], [1, 1, 1, 2, 4])
+
+    def test_srg_parameters(self):
+        d = self.d
+        self.assertEqual(d["degree"], 12)
+        self.assertEqual(d["lambda"], [2])
+        self.assertEqual(d["mu"], [4])
+
+    def test_bijection(self):
+        ch = self.d["checks"]
+        self.assertTrue(
+            ch["typeB_iff_40orbit_ovoids_intersect3_typeA_intersect1"])
+        self.assertTrue(
+            ch["natural_bijection_class_to_40orbit_is_SRG_isomorphism"])
+
+
 class ArtifactTests(unittest.TestCase):
     def test_artifact_has_no_failed_gate(self):
         path = os.path.join(HERE, "output", "model.json")

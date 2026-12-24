@@ -1,0 +1,2 @@
+patterns Counter({((1, 1, 1, 2, 4), (1, 1, 1, 2, 4), (1, 1, 1, 2, 4), (1, 1, 1, 2, 4), (1, 2, 2, 2, 2)): 540, ((0, 0, 0, 3, 6), (0, 0, 0, 3, 6), (0, 0, 3, 3, 3), (0, 0, 3, 3, 3), (0, 0, 3, 3, 3)): 240}) deg 12 lam {2} mu {4} rel Counter({((1, 1, 1, 2, 4), 1): 540, ((0, 0, 0, 3, 6), 3): 240})
+checks: {'two_patterns_540_typeA_240_typeB': True, 'typeB_graph_SRG_40_12_2_4': True, 'typeB_iff_40orbit_ovoids_intersect3_typeA_intersect1': True, 'natural_bijection_class_to_40orbit_is_SRG_isomorphism': True}
