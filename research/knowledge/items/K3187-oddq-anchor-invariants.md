@@ -1,21 +1,24 @@
 ---
 id: K3187
-title: "ANCHOR-INVARIANTS: ANCHOR-SWAP (K3181 C2) の存在部を proved 化（PHI-EQV: φ(y)=y^q/y により GF(q)* 倍比例 ⟺ クラスシフト cls(Y_i^{ρa}) = cls(Y_{σ(i)}^a)+h、存在は ρ のペアレベル定義 + census 全単射 F1/F2 から従う）・不変量積公式 κ₁κ₂ = −(−1)^{flip}·det^{ρa}/(η·det^a)（det = kdet(Y₁,Y₂) = −4sC²/4A³）・C2b を χ(det^a·det^{ρa}) = +1(chN) に簡約・T-NEG t_{ρa} = −t_a（proved）・S2-LAW s² = A²+BC = α_q t_a² + β_q（K3188 で proved・閉形式 α_q = 1/(4·disc)、β_q = −N(μ²)/(4·disc)、χ(α_q) = −1・χ(β_q) = chN）・PAR-CHAR σ = id ⟺ ペア内ちょうど1つの C0+ 行（K3188）"
+title: "ANCHOR-INVARIANTS: ANCHOR-SWAP (K3181 C2) の存在部を proved 化（PHI-EQV: φ(y)=y^q/y により GF(q)* 倍比例 ⟺ クラスシフト cls(Y_i^{ρa}) = cls(Y_{σ(i)}^a)+h、存在は ρ のペアレベル定義 + census 全単射 F1/F2 から従う）・不変量積公式 κ₁κ₂ = −(−1)^{flip}·det^{ρa}/(η·det^a)（det = kdet(Y₁,Y₂) = −4sC²/4A³）・C2b を χ(det^a·det^{ρa}) = +1(chN) に簡約・T-NEG t_{ρa} = −t_a（proved）・S2-LAW s² = A²+BC = α_q t_a² + β_q（K3188 で proved・閉形式 α_q = 1/(4·disc)、β_q = −N(μ²)/(4·disc)、χ(α_q) = −1・χ(β_q) = chN）・PAR-CHAR σ = id ⟺ ペア内ちょうど1つの C0+ 行（K3188）・C2b 全ペアタイプ proved（K3189 C2b-ALL）"
 kind: proposition
-status: proved (PHI-EQV, C2-EXIST mod F1/F2, D-FORM, KAP-PROD, S-CHI, T-NEG, FIXED-CHAR, S2-LAW→K3188 で proved, S-SIGN→K3188 で proved) + proved-in-framework (PAR-CHAR→K3188) + verified (TAU0-C0, PAR-MIX は PAR-CHAR に吸収)
+status: proved (PHI-EQV, C2-EXIST mod F1/F2, D-FORM, KAP-PROD, S-CHI, T-NEG, FIXED-CHAR, S2-LAW→K3188 で proved, S-SIGN→K3188 で proved, C2b-ALL→K3189 で proved) + proved-in-framework (PAR-CHAR→K3188) + verified (TAU0-C0, PAR-MIX は PAR-CHAR に吸収)
 topics: oddq, cprime, quadratic-character, anchor, involution, chart, invariant, norm-model
 aliases: [ANCHOR-INVARIANTS, PHI-EQV, C2-EXIST, D-FORM, KAP-PROD, S-CHI, T-NEG, S2-LAW, S-SIGN, C2B-NN, FIXED-CHAR, TAU0-C0, PAR-MIX]
 relations:
   - type: related
     target: K3188
-    note: "残課題 §10-1（S2-LAW の形式的証明と閉形式）と §10-3（parallel の特徴づけ PAR-CHAR）は K3188 で閉鎖。S2-LAW は verified → proved、S-SIGN は derived → proved に昇格。混合ペア C2b（§10-2）は PAR-CHAR + D-FORM により単一符号法則 χ(A_{C0})·χ(s_{Cn}) に簡約済み（値の公式は未解決のまま）"
-  - type: closes_task
+    note: "残課題 §10-1（S2-LAW の形式的証明と閉形式）と §10-3（parallel の特徴づけ PAR-CHAR）は K3188 で閉鎖。S2-LAW は verified → proved、S-SIGN は derived → proved に昇格。混合ペア C2b（§10-2）は PAR-CHAR + D-FORM により単一符号法則 χ(A_{C0})·χ(s_{Cn}) に簡約済みだったが、K3189 がその両分枝で χ(A) がキャンセルすることを示し閉鎖"
+  - type: related
+    target: K3189
+    note: "残課題 §10-2（混合ペアを含む全ペアタイプの C2b）は K3189 C2b-ALL で閉鎖。§10 の残りは κ₁ 単独の値公式（§10-4）のみ。χ(η) = −1 補題（CHI-ETA）も K3189 で proved"
+  - type: proves
     target: K3181
-    note: "1100zノート§8残課題1「ANCHOR-SWAPの証明」の存在部を解決（κ_i ∈ GF(q)* の存在）。C2b χ(κ₁κ₂) = −1 は行不変量の χ-恒等式 χ(det^a·det^{ρa}) = +1(crossed)/chN(parallel) に簡約され、C≠0–C≠0 ペアでは S2-LAW + T-NEG により自動成立（q≡3 mod 4 では crossed 強制）。残る: 混合ペア（C=0 を含む）の C2b 符号法則、κ₁ の値公式"
-  - type: derived_from
+    note: "1100zノート§8残課題1「ANCHOR-SWAPの証明」の存在部を解決（κ_i ∈ GF(q)* の存在）。C2b χ(κ₁κ₂) = −1 は行不変量の χ-恒等式 χ(det^a·det^{ρa}) = +1(crossed)/chN(parallel) に簡約され、C≠0–C≠0 ペアでは S2-LAW + T-NEG により自動成立（q≡3 mod 4 では crossed 強制）。混合ペアを含む全ケースは K3189 C2b-ALL で proved。残る: κ₁ の値公式"
+  - type: depends_on
     target: K3181
-    note: "UNIF-HALFBIT（全ケース proved、接線類の組 = {cls(Y₁),cls(Y₂)}）が C2-EXIST 証明の脚。RHO-TRANSFER の証明負担は本項目で「混合ペアの C2b χ-恒等式 + κ₁ 値公式 + チャート rank-1 恒等式」に縮小"
-  - type: derived_from
+    note: "UNIF-HALFBIT（全ケース proved、接線類の組 = {cls(Y₁),cls(Y₂)}）が C2-EXIST 証明の脚。RHO-TRANSFER の証明負担は本項目で「混合ペアの C2b χ-恒等式 + κ₁ 値公式 + チャート rank-1 恒等式」に縮小し、そのうち C2b は K3189 で閉鎖"
+  - type: depends_on
     target: K3183
     note: "T-NEG の証明は大域類 t の閉形式 t(c) = (q−tr(m2·θ^c))/2（0500z 系、T1c 証明キットでも使用）に依存。θ^h = −1 から t(c+h) = −t(c)"
   - type: related
@@ -26,7 +29,7 @@ relations:
     note: "同じ 1330z セッションの TAN-C0 と合わせ、K3181 バンドルの残課題 §8-1（存在部）と §8-3 が閉鎖。§8-2（ディスク法則の χ レベル）は K3174/K3183 で既に閉鎖済み"
   - type: related
     target: K3186
-    note: "並走 1400z セッションの TAN-C1。C=0 行の両接線類で錨の厳密等式（c₀: y₀ = A/γ_{c₀}、c₁: y₁ = −A/α）が確定したことで、残課題2「混合ペア（C=0 を含む）の C2b」の C=0 側が行データから直接読める（det^a = 4A³、χ(A) = χ(−y₁α) = χ(y₀γ_{c₀})）。混合ペアの χ-恒等式の検証・証明に接続"
+    note: "並走 1400z セッションの TAN-C1。C=0 行の両接線類で錨の厳密等式（c₀: y₀ = A/γ_{c₀}、c₁: y₁ = −A/α）が確定したことで、残課題2「混合ペア（C=0 を含む）の C2b」の C=0 側が行データから直接読める（det^a = 4A³、χ(A) = χ(−y₁α) = χ(y₀γ_{c₀})）——K3189 C2b-ALL で閉鎖済み"
 artifacts:
   - path: research/experiments/oddq-anchorinv-1330z-20261224/notes/notes-1330z.md
     role: proof
@@ -35,11 +38,11 @@ artifacts:
     role: verifier
     note: "新恒等式群の per-row 検証器（D-FORM, KAP-PROD, S-CHI, PHI クラスシフト, T-NEG, FIXED, F1/F2 構造）。q=5..23 の 51 行、全 0 失敗"
   - path: research/experiments/oddq-anchorinv-1330z-20261224/scripts/probe_s2_law.py
-    role: probe
+    role: verifier
     note: "S2-LAW の普遍性プローブ: census と無関係の乱数正規化対 (u0,v0) でも s² = α_q t² + β_q が成立（416/416、0 失敗、seed 固定・再現可能）。S2-LAW が正規化写像の代数恒等式であることを示す（証明自体は K3188）"
   - path: research/experiments/oddq-anchorinv-1330z-20261224/outputs/anchor_invariants.json
     role: data
-    note: "q=5..23 の per-row 完全記録（A,B,C,s,s²,t,det,flip,κ₁κ₂,sig,接線類,τ,ρ）。K3188 の 51 行 end-to-end 検証でも使用（sha256 一致確認済み）"
+    note: "q=5..23 の per-row 完全記録（A,B,C,s,s²,t,det,flip,κ₁κ₂,sig,接線類,τ,ρ）。K3188 の 51 行 end-to-end 検証と K3189 の C2b-ALL 検証でも使用（sha256 一致確認済み）"
   - path: research/experiments/oddq-anchorinv-1330z-20261224/outputs/s2_law_universal.json
     role: data
     note: "S2-LAW 普遍性プローブの記録（α_q, β_q の表を含む）"
@@ -74,6 +77,8 @@ cls(Y₁^a) ≠ cls(Y₂^a)（det(Y₁,Y₂) ≠ 0）より σ が定まりク�
   ρ-不動行では κ₁κ₂ = η^{-1}。
 - C2b: χ(κ₁κ₂) = −1 ⟺ χ(det^a·det^{ρa}) = +1（crossed）/ chN（parallel）。
   C≠0 行では χ(det) = chN·χ(s) なので χ(s_a·s_{ρa}) = +1 / chN。
+  **この χ-恒等式は全ペアタイプ（Cn–Cn・混合・C0–C0・不動行）で
+  K3189 C2b-ALL として proved（混合では χ(A) が両分枝でキャンセル）。**
 
 ## 定理（T-NEG / FIXED-CHAR; proved）
 
@@ -105,13 +110,13 @@ verified の普遍代数恒等式として発見された。K3188 (S2-MASTER) �
 **系 (C2B-NN).** C≠0–C≠0 ペアでは χ(det^a det^{ρa}) = χ(s_a²) = +1
 より、crossed なら C2b 成立。q≡3 mod 4 では parallel との両立不可能性
 から crossed が強制。q≡1 mod 4 では C2b ⟺ C≠0–C≠0 ペアが crossed
-（データ: 43/43 crossed）。
+（データ: 43/43 crossed）。C2b の全ペアタイプでの証明は K3189。
 
 ## 構造観察（verified; PAR-MIX は K3188 PAR-CHAR で proved 化）
 
 - TAU0-C0: 接線ペア τ=0 の行は常に C=0（7/7 素数。逆は不成立）。
 - PAR-MIX → **PAR-CHAR (K3188, proved in C2-EXIST framework)**:
-  σ(a) = id ⟺ ρ-ペアのうちちょうど一方が「C=0 かつ s=+A」型（C0+）。
+  σ(a) = id ⟺ ρ-ペアのうちちょうど一方が「C = 0 かつ s = +A」型（C0+）。
   census 51/51（C0+ 行は q=17 row13・q=23 row6 のみ、いずれも
   parallel。C0+ は常に Cn と混合、C0−–C0− ペア（q=13）は crossed、
   C0+–C0+ ペアは非出現）。
@@ -122,17 +127,20 @@ verified の普遍代数恒等式として発見された。K3188 (S2-MASTER) �
 check_anchor_invariants.py: q=5..23、51 行、D-FORM/KAP-PROD/S-CHI/
 PHI/T-NEG/FIXED/F1/F2 全 0 失敗。probe_s2_law.py: 416/416。
 検証は証明の一部ではない（PHI-EQV〜FIXED-CHAR は紙の証明付き、
-S2-LAW は K3188 で記号証明付き）。
+S2-LAW は K3188 で記号証明付き、C2b は K3189 で手証明付き）。
 
 ## 残課題
 
 1. ~~S2-LAW の形式的証明と (α_q, β_q) の閉形式~~ —— **K3188 で閉鎖**
    （S2-MASTER: ℤ 零多項式、α_q = 1/(4·disc)、β_q = −N(μ²)/(4·disc)）。
-2. 混合ペア（C=0 を含む）での C2b: χ(A_a·s_{ρa}) の符号法則。
-   K3188 PAR-CHAR + D-FORM により、必要な法則は
-   χ(A_{C0})·χ(s_{Cn}) = χ(−1)^{[crossed]} に確定（値の公式は open）。
+2. ~~混合ペア（C=0 を含む）での C2b: χ(A_a·s_{ρa}) の符号法則~~ ——
+   **K3189 C2b-ALL で閉鎖**（PAR-CHAR + D-FORM + S-SIGN + s²=A² から
+   全ペアタイプで χ(det^a·det^{ρa}) = +1/chN が従う。単一符号法則
+   χ(A_{C0})·χ(s_{Cn}) の値の公式そのものは未解決のままだが、C2b の
+   証明には不要——χ(A) は両分枝でキャンセルする）。
 3. ~~parallel の特徴づけ（PAR-MIX を超える条件）~~ —— **K3188 PAR-CHAR
    で閉鎖**（σ = id ⟺ ペア内ちょうど1つの C0+ 行、51/51）。
    q=29..47 拡大は K3188 §残課題4 に継承。
 4. κ₁ 単独の値の公式（RHO-TRANSFER の χ(κ₁) 因子。積公式は KAP-PROD
    で値が決まるが、κ₁ 単独はクラスシフトを超える本物の K レベル情報）。
+   **§10 の残課題はこれのみ**（チャート rank-1 恒等式は 1100z §8-4 側）。

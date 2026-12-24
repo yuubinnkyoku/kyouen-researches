@@ -1,0 +1,17 @@
+# oddq-c2b-1308z dependencies (not vendored in this kit)
+# Lineage: oddq-cprime-core-0400z-20261224 -> oddq-anchor-transfer-1100z-20261224
+#          -> oddq-anchorinv-1330z-20261224 -> oddq-s2phase-1308z-20261224 -> this kit
+# Data dependency (row records for the 27-pair census checks):
+outputs/anchor_invariants.json    <- oddq-anchorinv-1330z-20261224
+  sha256 a0285a16e51d9a4ad00aad0f53d75f29b1d29c8ace8a29138ec257f69773e1d8
+  (matches the 1330z kit MANIFEST-sha256 entry; scripts resolve it via the
+   relative default path
+   ../oddq-anchorinv-1330z-20261224/outputs/anchor_invariants.json,
+   overridable with the ANCHORINV environment variable; local run copy
+   sha256-verified identical at publish time)
+# Proof-ingredient dependencies (proved statements, not files):
+#   D-FORM, S-CHI, KAP-PROD, FIXED-CHAR  <- K3187 (oddq-anchorinv-1330z kit)
+#   S-SIGN, PAR-CHAR, S2-MASTER (corollary s^2 = A^2 on C=0 rows)
+#                                         <- K3188 (oddq-s2phase-1308z kit)
+# Conventions and definitions: notes-1100z.md section 0 (chart det kdet,
+# split coordinates, tau_K = g2^h, eta = tau_K^2, chN = chi(-1)).
