@@ -1,0 +1,23 @@
+# Dependencies (VENDORED byte-exact from the published repo blobs):
+#
+# needed by scripts/verify_sigproof.py (imports extract from):
+#   verify_t3cf.py
+#     from research/experiments/oddq-t3cf-1500z-20261224/scripts/
+#     (the 1500z kit verifier, published at commit e2fa3561; its
+#     extract() is the 1100z verify_anchor_transfer.py extended with
+#     per-entry dumps and re-runs the 1100z C1-C8 checks)
+# which in turn needs:
+#   oddq_norm_model.py, oddq_norm_model_fast.py, oddq_census_q19.py
+#     from research/experiments/oddq-cprime-core-0400z-20261224/scripts/
+#   probe_t3proof.py
+#     from research/experiments/oddq-anchor-transfer-1100z-20261224/scripts/
+#
+# sha256 (as published in the respective kit MANIFESTs):
+#   verify_t3cf.py            1ad4241b5c47c887e468b4cc6cfd7c763663e512ca1e853d683f194ee6b7f5ef
+#   oddq_norm_model.py         64eddc8fc5349d0095c08b99f6929964e987aa6200c229b59f81750c5d8daf6e
+#   oddq_norm_model_fast.py   e9e760d770f615df221e88d9716b9485766f5154825a9181fcb259834d363a65
+#   oddq_census_q19.py         d66a81456d1e54675c239972a9255cdc946d55e0f6c0f66fe90e9c0c263b6e61
+#   probe_t3proof.py          0e832b95f1a5a8e54a07b8a00b950e766850e0a70508917ff8a4381466b81942
+#
+# The vendored copies here are byte-identical to the 1500z kit blobs
+# (sha256 above match the 1500z MANIFEST-sha256 entries).
