@@ -10262,7 +10262,7 @@ def gate_tritangent_cliques():
 
 
 def gate_gq_ovoids_spreads():
-    """GQ(4,2) ovoids (200, W-orbits 40+160) and no spread (K3147)."""
+    """GQ(4,2) ovoids (200, W-orbits 40+160) and no spread (K3148)."""
     import json
     with open(os.path.join(OUT, "gq_ovoids_spreads.json"),
               encoding="utf-8") as fh:

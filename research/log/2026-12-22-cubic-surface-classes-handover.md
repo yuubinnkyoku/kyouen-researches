@@ -2740,7 +2740,7 @@ uv run --locked python -m unittest test_sixer   # テスト (472 個, ~35 秒)
 
 詳細ログ: `research/log/2026-12-25-gq-ovoids-spreads.md`。
 
-- K3147: ovoid 200個; W-orbits 40+160 (stabilizer 1296/324); 各 plane に
+- K3148: ovoid 200個; W-orbits 40+160 (stabilizer 1296/324); 各 plane に
   8+32=40 ovoid; spread 0 (exact cover 全探索)。
 - 新ゲート GQOVOID/* 3 → **989 ゲート / 666 テスト** (0 failed, OK)。
 - 残り: 40-orbit ovoid の特徴付け, 11 incidence maps 部分代数, e_i の V 上行列,

@@ -7317,7 +7317,7 @@ class TritangentCliqueTests(unittest.TestCase):
 
 
 class GQOvoidSpreadTests(unittest.TestCase):
-    """GQ(4,2) ovoids (200, W-orbits 40+160) and no spread (K3147)."""
+    """GQ(4,2) ovoids (200, W-orbits 40+160) and no spread (K3148)."""
 
     @classmethod
     def setUpClass(cls):

@@ -2,9 +2,9 @@
 
 round 59 は 45 tritangent-plane points / 27 line K5s の GQ(4,2) について、
 ovoid (各 line と1点で交わる9点集合) と spread (9 lines による45点分割) を
-全探索した (K3147)。
+全探索した (K3148)。
 
-## K3147: GQ ovoids/spreads (gq_ovoids_spreads.py)
+## K3148: GQ ovoids/spreads (gq_ovoids_spreads.py)
 
 - **ovoid = 200個**; 全 ovoid が 27 lines 各々と1点で交わる。
 - **W(E6) の ovoid への orbits = size 40 と160**:
@@ -20,11 +20,13 @@ ovoid (各 line と1点で交わる9点集合) と spread (9 lines による45�
 ## 検証・数値
 
 - **989 ゲート 0 失敗** (前回 986 + GQOVOID 3)、**666 テスト OK** (前回 663 + 3)。
-- K3147 validation エラー 0。
-- 新規 K: **K3147**。
+- K3148 validation エラー 0。
+- 新規 K: **K3148**。
 - 新規 script: `gq_ovoids_spreads.py`;
   出力: `output/gq_ovoids_spreads.{json,log}`,
   `output/run_round59_checks.log`。
+- 注: 当初 K3147 として push したが、他レーンが K3147-width86-87-p34-p36-exact を
+  追加したため **K3148 へ再採番** (自分のファイル・参照のみ更新)。
 - opencode deepseek/muse は free usage limit 継続。
 
 ## 残る問い・次の方向
@@ -39,4 +41,4 @@ ovoid (各 line と1点で交わる9点集合) と spread (9 lines による45�
 
 - `gq_ovoids_spreads.py`
 - `output/gq_ovoids_spreads.{json,log}`, `output/run_round59_checks.log`
-- K: `research/knowledge/items/K3147-gq-ovoids-spreads-40-160-no-spread.md`
+- K: `research/knowledge/items/K3148-gq-ovoids-spreads-40-160-no-spread.md`

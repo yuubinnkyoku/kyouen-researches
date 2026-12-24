@@ -1,4 +1,4 @@
-"""Ovoids and spreads of GQ(4,2): 200 ovoids in W-orbits 40+160, no spread (K3147).
+"""Ovoids and spreads of GQ(4,2): 200 ovoids in W-orbits 40+160, no spread (K3148).
 
 The 45 tritangent planes form the point graph of GQ(4,2) (SRG(45,12,3,3),
 lines = the 27 K5s from K3146).

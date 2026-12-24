@@ -1,5 +1,5 @@
 ---
-id: K3147
+id: K3148
 title: "**GQ(4,2) の ovoid と spread**: 45 tritangent-plane points / 27 lines の GQ(4,2) で **ovoid (各 line と1点で交わる9点集合) は200個**; W(E6) は ovoid に **2 orbit (size 40 と160)** を持つ (stabilizer order 1296 と324); 各 plane は 40-orbit の **8** 個・160-orbit の **32** 個 (計40) の ovoid に含まれる。**spread (9 lines による45点の分割) は存在しない** (line K5 による exact cover を全探索して0)。"
 kind: computation
 status: computed
