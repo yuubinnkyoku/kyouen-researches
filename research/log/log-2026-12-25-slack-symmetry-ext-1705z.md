@@ -1,4 +1,4 @@
-# 2026-12-25 1705z fastlane: slack-symmetry-ext — K2569 対称性強制予想の反証（奇数側・偶数側）
+# 2026-12-25 1705z fastlane: slack-symmetry-ext — K2569 対称性強制予想の反証（奇数側・偶数側）+ slack 床構造（K3271）
 
 ## レーン選定
 
@@ -58,13 +58,27 @@ n11 battery に集中していたため、円整数論レーン（K2563/K2569・
   「最適類 ⟹ slack ≥ 4」の直接証明のみが残る（反例類は非最適で
   無影響）。
 
+9. **第 2 成果（K3271）: slack の普遍下界と −2 類の構造**:
+   補題 F（slack ≥ −2・全 M・全 q0・3 行証明）・補題 AR
+   （min(W,H) ≥ span−2−slack・全 span-argmin）・補題 SQ
+   （slack = −2 ⟹ 全 span-argmin は正方形 + コーナー対 = ケース3署名）
+   を初等証明。K2606 定理A（ケース3は奇数 M で不可能・全 q0）と合成して
+   **定理 OM（奇数 M ⟹ slack ≥ −1・全 q0・新規）**と系
+   （slack = −2 ⟹ M 偶数）を得た。予想 2s²（slack = −2 ⟹ M = 2s²）は
+   56/56（本次 40 + K2606 16）。slack 0 の 2 経路（A: |W−H|=2 飽和・
+   B: 正方形非飽和 = K2563 非キル分枝の実現・偶数 M のみ）を分類。
+   検証: verify_neg2_structure.js 40/40（全列挙・span-argmin 一意・
+   正方形・飽和）・analyze_slack_floor.py 832/832（AR 違反 0）・決定的。
+
 ## 出版
 
 - キット: `research/experiments/slack-symmetry-ext-1705z-20261225/`
-  （README・scripts 4（偶数版センサスを含む）・outputs 8（偶数版
-  summary/details/cdlow・verify-counter-even を含む）・MANIFEST-sha256）
+  （README・scripts 6（偶数版センサス・analyze_slack_floor.py・
+  verify_neg2_structure.js を含む）・outputs 10（偶数版 4・
+  neg2-structure.jsonl・floor-analysis.json を含む）・MANIFEST-sha256）
 - K 項目: K3270（新規・反証記録）+ K2569（status → refuted）+
-  K2563（K3270 relation・次課題2更新）+ K2567（K2569 note 更新）
+  K2563（K3270 relation・次課題2更新）+ K2567（K2569 note 更新）+
+  K3271（新規・床補題・定理 OM・2s² 予想）
 - claim: claim-2026-12-25-1705z-slack-symmetry-ext を CLOSE
 
 ## エピステミック状態
@@ -78,12 +92,17 @@ Lemma CD・「最適類 ⟹ slack ≥ 4」は有限観測のまま。11×11 空�
 
 ## 次課題（高速レーン）
 
-1. **Lemma CD の全称証明攻撃**: c/d 類の u/v 交換構造
+1. **予想 2s² の証明**: ケース3のコーナー対条件 a+b = −q0t から
+   M = ((q0t)²+d²)/2・M = 2s² ⟺ (q0t)²+d² = (2s)²。定理A の τ 機構
+   （固定点・鏡映 ρ・窗口数え上げ）からこのピタゴラス条件を導く。
+2. **Lemma CD の全称証明攻撃**: c/d 類の u/v 交換構造
    （(u,v) ↦ (±v,±u)）から ndiagMin ≤ 2n−8 を導く。cdlow 252 類の
    ペア構造データが入力。
 2. **「最適類 ⟹ slack ≥ 4」の直接証明**: 反例の機構（v 飽和 + u 圧縮・
    非対称で slack 0 可能）を踏まえ、最適性がこの構成を排除する
    理由の定式化。K2568 恒等式で「最適類の倍化は ncut5 を 3 以上
-   落とす」と同値。
+   落とす」と同値。補題 AR は最適類の span-argmin 幾何を
+   |W−H| ≤ 6 に制限し、前提を狭める。
 3. 反例機構の理論化: 5 で割り切れ ≡1 mod 4 素因数 4 個以上の M が
    「5 点だけ残る剰余分割」を作る条件の定式化（現在は観察）。
+   経路 A/B の分布（B が偶数 M のみ）の理論的説明も未解決。

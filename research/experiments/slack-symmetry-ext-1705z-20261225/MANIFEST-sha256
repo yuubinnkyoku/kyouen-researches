@@ -1,17 +1,24 @@
 # MANIFEST-sha256 — slack-symmetry-ext-1705z-20261225
 # determinism: odd census 3x byte-identical (summary/details/cdlow); even census details/cdlow 3x byte-identical,
-#   even summary data fields identical (only meta.elapsedSec 46/47/62s varies)
-# verification: verify_counter.js odd 632/632 PASS (88/88 asym slack<=4), even 200/200 PASS (32/32 asym slack<=4)
-89adf1a138d7b3b53240a01bbd25cf0498c87dc3f57bb848939910c8a70bddde  README.md
-da00e44a539790d496e4828d93e9864e36b103b146208881f0f372f5583fbfa0  scripts/census_slack_ext.js
+#   even summary data fields identical (only meta.elapsedSec 46/47/62s varies); neg2-structure.jsonl byte-identical
+#   across reruns; floor analysis deterministic
+# verification: verify_counter.js odd 632/632 PASS (88/88 asym slack<=4), even 200/200 PASS (32/32 asym slack<=4);
+#   verify_neg2_structure.js 40/40 slack=-2 classes PASS (unique square saturated span-argmin, full enumeration);
+#   analyze_slack_floor.py 832/832 detail records PASS (Lemma AR zero violations)
+5189349460bf1fb7d0254c1245ad4e78abf36a9701020d12b0b6cb2cd4b097f3  README.md
+b494b3e8f7e9bbfe8b5e5d46aaa0e35817e2c05fe94581db1af86085bcb861a8  scripts/analyze_slack_floor.py
 5b54d81aa6f89774e5cc8eef108940db3db9574672d1c409ba33adabd48eafa4  scripts/census_even_ext.js
-7c483577961683622398d435f39a07f56e301e4dfa36e4d5847f6a3c6a53599e  scripts/verify_counter.js
+da00e44a539790d496e4828d93e9864e36b103b146208881f0f372f5583fbfa0  scripts/census_slack_ext.js
 9e65976543e81d66b4c89348d11b27d22ebaecc3da81147ac74dd8a52a08fdad  scripts/selftest_metrics.js
-ea2f03ef7bc0c1851b49d43b99c71e4a6efcbfcbebe85f5e3ef60cca0a8b9e27  outputs/census-summary.json
-fc2360079d1073538f30f617ae00b1af1860ba6ba790547c5406e427e7e21a65  outputs/census-details.jsonl
+7c483577961683622398d435f39a07f56e301e4dfa36e4d5847f6a3c6a53599e  scripts/verify_counter.js
+f8ce30985ccd740ff186a93fef9b9fabd1eed66100af407f1eddc5dfbc7dbd68  scripts/verify_neg2_structure.js
 4584d5d1c3575c83a31b8f0a856efe45f2c1872428983769b8390a526bdf019c  outputs/census-cdlow.jsonl
-0cd97f96cfce4eb80b2633993e29058be38f227d2751b08b76b7ced8fb4289eb  outputs/census-even-summary.json
-b8030301abc2f9b7d9705ff8ab2f74921ba06642ae1a6b553655c4cd39780ad5  outputs/census-even-details.jsonl
+fc2360079d1073538f30f617ae00b1af1860ba6ba790547c5406e427e7e21a65  outputs/census-details.jsonl
 4874a8743951a72413b8401cdd9229afe1110f38ccd0a6d129f4d9a5153eb779  outputs/census-even-cdlow.jsonl
-aa72cd7d5d9e40de4fa1a66d551be15b6d873fbff21d9ac68a71788bb5bf5698  outputs/verify-counter.jsonl
+b8030301abc2f9b7d9705ff8ab2f74921ba06642ae1a6b553655c4cd39780ad5  outputs/census-even-details.jsonl
+0cd97f96cfce4eb80b2633993e29058be38f227d2751b08b76b7ced8fb4289eb  outputs/census-even-summary.json
+ea2f03ef7bc0c1851b49d43b99c71e4a6efcbfcbebe85f5e3ef60cca0a8b9e27  outputs/census-summary.json
+90c816e0e691f15529a0710f7da47db22dc8e8676aa4653eb70c268b182d269a  outputs/floor-analysis.json
+1756672d4c7d227782b0578407ec4c320875dd08c8624d95884cd28bd142569f  outputs/neg2-structure.jsonl
 23d0a5ccbe17056c97acf8c63d21c135d1017e22e5314a2c17a58c6014287f15  outputs/verify-counter-even.jsonl
+aa72cd7d5d9e40de4fa1a66d551be15b6d873fbff21d9ac68a71788bb5bf5698  outputs/verify-counter.jsonl

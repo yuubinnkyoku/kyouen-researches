@@ -1,4 +1,4 @@
-# slack-symmetry-ext-1705z (2026-12-25) — K2569 対称性強制予想の両側反証と拡張センサス
+# slack-symmetry-ext-1705z (2026-12-25) — K2569 対称性強制予想の両側反証・拡張センサス・slack 床構造（K3271）
 
 ## 目的
 
@@ -98,6 +98,21 @@ K2568 恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) の言葉では、
 反例類は倍化で ncut5 が 1（slack 0）〜 2（slack 2）しか落ちない
 「難クラス」だが、first(q0) を達成しないため二分法・−3 問題に無害。
 
+## 第 2 成果: slack の普遍下界と −2 類の構造（K3271）
+
+- **補題 F（床・初等証明）**: slack ≥ −2（全 M・全 q0）。
+  K2567 の観測「−2 は最小負値」が証明に昇格。
+- **補題 AR（縦横比）**: 全 span-argmin で min(W,H) ≥ span−2−slack。
+  低 slack 幾何（反例の 195×197 など）は対称性ではなくこれが強制。
+- **補題 SQ**: slack = −2 ⟹ 全 span-argmin は正方形 + 対角/反対角
+  コーナー対（ケース3署名）。**定理 OM**: 奇数 M ⟹ slack ≥ −1
+  （全 q0・K2606 定理A との合成・新規定理）。**系**: slack = −2 ⟹ M 偶数。
+- **予想 2s²**: slack = −2 ⟹ M = 2s²。56/56（本次 40 + K2606 の 16）。
+- **slack 0 の 2 経路**: A（|W−H|=2 飽和・AR 等号）と B（正方形非飽和・
+  K2563 非キル分枝の実現・偶数 M のみ 8/24）。
+- 検証: verify_neg2_structure.js 40/40 PASS（全列挙・span-argmin 一意）・
+  analyze_slack_floor.py 832/832（AR 違反 0）・両スクリプト決定的。
+
 ## 副結果
 
 1. **L4（奇数 M）の有限支持を 5 倍拡張**: 全 622,388 奇数類
@@ -169,6 +184,8 @@ K2568 恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) の言葉では、
 
 ## ファイル
 
+- `scripts/analyze_slack_floor.py` — 床・縦横比・SQ 補題の機械検証（832 明細）
+- `scripts/verify_neg2_structure.js` — slack = −2 全 40 類の全列挙再構築（K3271）
 - `scripts/census_slack_ext.js` — 奇数 M センサス本体
 - `scripts/census_even_ext.js` — 偶数 M センサス（K2569 偶数側検証）
 - `scripts/verify_counter.js` — 独立検証器（別アルゴリズム）
@@ -183,4 +200,6 @@ K2568 恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) の言葉では、
 - `outputs/census-even-cdlow.jsonl` — 偶数 M c/d 類 slack ≤ 10 の 44 レコード
 - `outputs/verify-counter.jsonl` — 独立検証の全出力（奇数 632 レコード）
 - `outputs/verify-counter-even.jsonl` — 独立検証の全出力（偶数 200 レコード）
+- `outputs/neg2-structure.jsonl` — slack = −2 40 類の SQ 検証レコード
+- `outputs/floor-analysis.json` — 832 レコードの AR/SQ・slack0 経路集計
 - `MANIFEST-sha256` — 全ファイル SHA-256

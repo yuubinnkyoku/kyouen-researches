@@ -1,0 +1,42 @@
+{
+ "odd": {
+  "label": "odd",
+  "n_records": 632,
+  "checks": {
+   "fails": [],
+   "n_fail": 0,
+   "neg2_count": 0,
+   "neg2_all_even_M": true,
+   "neg2_all_v2_ge1": true
+  },
+  "slack0": {
+   "|W-H|=2": 16,
+   "sat": {
+    "v/eq": 8,
+    "u/eq": 8
+   }
+  },
+  "neg2": []
+ },
+ "even": {
+  "label": "even",
+  "n_records": 200,
+  "checks": {
+   "fails": [],
+   "n_fail": 0,
+   "neg2_count": 0,
+   "neg2_all_even_M": true,
+   "neg2_all_v2_ge1": true
+  },
+  "slack0": {
+   "|W-H|=2": 16,
+   "sat": {
+    "v/eq": 8,
+    "u/eq": 8,
+    "none/strict": 8
+   },
+   "|W-H|=0": 8
+  },
+  "neg2": []
+ }
+}
