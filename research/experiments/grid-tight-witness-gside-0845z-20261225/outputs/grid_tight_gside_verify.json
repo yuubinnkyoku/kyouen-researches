@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "core_cases": 3728,
+  "ext_cases": 2072,
+  "full_cases": 761,
+  "fails": 0,
+  "elapsed_sec": 120.957,
+  "deterministic_note": "byte-identical on re-run except elapsed_sec"
+ },
+ "census": {
+  "tight_core": 1900,
+  "tight_ext": 1293,
+  "tight_total": 3193,
+  "loss_hist": {
+   "2": 1632,
+   "3": 849,
+   "5": 247,
+   "7": 78,
+   "11": 38,
+   "13": 12
+  },
+  "k3244_anchor_expected": {
+   "tight_total": 3193,
+   "tight_core": 1900,
+   "loss_hist": {
+    "2": 1632,
+    "3": 849,
+    "5": 247,
+    "7": 78,
+    "11": 38,
+    "13": 12
+   }
+  }
+ },
+ "check_counter": {
+  "cases": 6564,
+  "core_cases": 3728,
+  "cyc_exist": 26,
+  "cyc_skip": 24,
+  "exact_id": 15729,
+  "ext_cases": 2072,
+  "full_cases": 761,
+  "full_tight": 761,
+  "full_wit": 761,
+  "loss2_x1kill": 1633,
+  "m_uniform": 96,
+  "ord_reconstruct": 6564,
+  "ord_routes": 6564,
+  "prune2": 2503,
+  "prune_odd": 2099,
+  "vp_exact": 4602,
+  "worked": 3,
+  "x1_agree": 2484,
+  "x1_disagree": 19
+ },
+ "fails": []
+}
