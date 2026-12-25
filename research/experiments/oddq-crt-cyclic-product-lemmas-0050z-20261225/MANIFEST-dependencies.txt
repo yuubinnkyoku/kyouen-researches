@@ -1,0 +1,20 @@
+Dependencies of oddq-crt-cyclic-product-lemmas-0050z-20261225 (sha256 verified):
+
+1. inputs/newfam_809_881.json, inputs/newfam_929.json — copied VERBATIM
+   from the published kit
+   research/experiments/oddq-newfam-isomorphism-0030z-20261225/outputs
+   (K_atom data of q=809/881/929: atoms, patterns, W, dim/m; the
+   published versions omit the redundant words_hex field). Used only as
+   the reference weight distributions for the three grid applications.
+
+2. The q=269 reference weight distribution is the published value of
+   K3215 (threefold convolution of E_5's W), embedded as a constant in
+   scripts/crt_lemmas_verify.py with an explicit comment. No file
+   dependency.
+
+crt_lemmas_verify.py is deterministic pure Python 3 (standard library
+only: json, os, sys, time). All cyclic codes, grid/tensor products, the
+CRT relabel, GF(2^M) fields (M = ord_N(2) <= 20, primitive-polynomial
+search + log/antilog tables), minimal polynomials, and the cyclotomic
+factorization of x^n+1 are constructed from first principles in-script.
+No external data beyond item 1.
