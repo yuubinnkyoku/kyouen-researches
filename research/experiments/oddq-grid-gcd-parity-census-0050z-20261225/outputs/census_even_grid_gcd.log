@@ -1,0 +1,14 @@
+pairs checked: 2048  pass: 2048  dim_formula_pass(old e-form): 1576  dim_kernel_formula_pass: 2048
+new_only count: 472  old_only count: 0
+parity: {'even-involved': [1776, 1776], 'odd-odd': [272, 272]}
+failures: 0
+E3xR31 special (N=93): True deg 81 vs pub 81
+K3225 specials:
+  E4xE3 {'ok': True, 'dim': 5, 'gen_deg': 7, 'gen': '10111101'}
+  E4xE5 {'ok': True, 'dim': 7, 'gen_deg': 13, 'gen': '10101111110101'}
+  E6xE5 {'ok': True, 'dim': 9, 'gen_deg': 21, 'gen': '1010011110110111100101'}
+  E4xE3: gen deg 7 (K3225 published 7) match: True
+  E4xE5: gen deg 13 (K3225 published 13) match: True
+  E6xE5: gen deg 21 (K3225 published 21) match: True
+wall 0.4s
+RESULT: ALL PASS
