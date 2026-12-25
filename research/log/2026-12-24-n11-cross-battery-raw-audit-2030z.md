@@ -325,3 +325,33 @@
 - Cumulative 421 done keys, 0 FAIL (416 LOSS(2) + 2
   WIN(1) + 3 INDET-at-30M). 11x11 UNKNOWN, verdicts
   NOT consumed.
+
+## Addendum-17 (0720z, 2026-12-25 07:5xZ)
+
+- New published keys audited 2/2 PASS, 0 FAIL: 10583 ck34
+  (372494, 0658z publish 525d19aa) and the 12255 final key
+  54925 (0600z publish 24ef3627 - the 62/62 closure key).
+- Both resolved LOSS(2) @15M with the standard clean
+  pattern: gate pp1-pp4 node-exact (372494: 5,543,302;
+  54925: 4,828,144), third A/B pair-identical clean
+  (6,572,241 nodes / ttHits 3,550,586 / ttOv 2,384,184;
+  5,646,644 / 3,012,619 / 1,492,336), legal counts
+  111/108 consistent across gate, third, legal probe and
+  slice log; slice LEGAL derived==expected; done markers
+  and slice KEY_DONE lines byte-identical
+  (capres=15000000 res15=2).
+- All 10 per-key files fetched from main and
+  blob-sha1-verified against a fresh directory listing
+  before parsing (independent-host re-parse, audit17.py
+  following the 2030z template invariants); all values
+  match the publishing commits.
+- Cumulative: 423 done keys across 11 kits, 0 FAIL (418
+  LOSS(2) + 2 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions).
+- audit-results.json updated (round-trip-stable
+  re-serialization verified against the published bytes
+  before the update): 10583 kit 42, 12255 kit 62 audited
+  keys - the 12255 battery is now fully audited 62/62
+  (all LOSS(2), no WIN rows, matching the 0600z closure).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

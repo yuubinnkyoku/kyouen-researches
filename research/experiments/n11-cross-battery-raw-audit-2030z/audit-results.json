@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 421,
-  "resolvedLoss2": 416,
+  "doneKeysAudited": 423,
+  "resolvedLoss2": 418,
   "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 9,
@@ -2293,8 +2293,8 @@
    ]
   },
   "n11-12255-battery-2201z-20261223": {
-   "done": 61,
-   "pass": 61,
+   "done": 62,
+   "pass": 62,
    "sliceMissing": [
     "168564",
     "343776"
@@ -2909,6 +2909,16 @@
      "ta": 15000000,
      "l": 102,
      "f": "addendum-16"
+    },
+    {
+     "k": "54925",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4828144,
+     "tn": 5646644,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-17"
     }
    ]
   },
@@ -3390,8 +3400,8 @@
    ]
   },
   "n11-10583-battery-1522z-20261223": {
-   "done": 41,
-   "pass": 41,
+   "done": 42,
+   "pass": 42,
    "sliceMissing": [
     "272644",
     "322347"
@@ -3806,6 +3816,16 @@
      "ta": 15000000,
      "l": 110,
      "f": "addendum-15"
+    },
+    {
+     "k": "372494",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5543302,
+     "tn": 6572241,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-17"
     }
    ]
   },
