@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "core_cases": 3728,
+  "ext_cases": 2072,
+  "full_cases": 761,
+  "fails": 0,
+  "elapsed_sec": 0.269,
+  "deterministic_note": "byte-identical on re-run except elapsed_sec"
+ },
+ "census": {
+  "mg_hist_core": {
+   "0": 1511,
+   "1": 1672,
+   "2": 445,
+   "3": 86,
+   "4": 12,
+   "5": 2
+  },
+  "k3245_anchor_expected": {
+   "0": 1511,
+   "1": 1672,
+   "2": 445,
+   "3": 86,
+   "4": 12,
+   "5": 2
+  }
+ },
+ "check_counter": {
+  "ann_tab": 6563,
+  "cases": 6563,
+  "core_cases": 3728,
+  "ext_cases": 2072,
+  "full_cases": 761,
+  "full_geng": 761,
+  "geng_id": 20654,
+  "inv_match": 20654,
+  "k2_bound": 6563,
+  "mg_match": 6563,
+  "ord_tab": 6563,
+  "worked": 2
+ },
+ "fails": []
+}

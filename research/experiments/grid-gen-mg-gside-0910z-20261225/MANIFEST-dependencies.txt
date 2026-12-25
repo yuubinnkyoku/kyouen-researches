@@ -1,0 +1,7 @@
+runtime: python3 (CPython, system)
+imports: json, sys, time, collections.defaultdict
+third-party: none
+platform: linux sandbox (upgraded execution environment)
+inputs: none (all case data generated deterministically in-code)
+outputs: outputs/grid_gen_mg_gside_verify.json (deterministic, byte-identical on re-run except meta.elapsed_sec, confirmed twice), outputs/grid_gen_mg_gside_verify.log (stdout summary)
+upstream: research/experiments/grid-perphi-order-integrality-0905z-20261225 (K3247 kit, arithmetic core + case space + uniform valuation lemma, recovered from repo with sha256 match 2b3ba634450297f4e66c7399b8bc7564222acec182dc6395d844c5b693433b6d), research/experiments/grid-kernel-orbit-generators-complement-0755z-20261225 (K3245 kit, GEN/invariant factors/mg census anchor), research/experiments/grid-tight-witness-gside-0845z-20261225 (K3248 kit, c-table/VP)
