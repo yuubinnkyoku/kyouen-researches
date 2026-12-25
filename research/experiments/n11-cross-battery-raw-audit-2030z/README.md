@@ -978,3 +978,35 @@ run by the 2030z long-lane session. No new measurements; audit only.
   INDET-at-30M, 0 FAIL.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-32 (2200z, 2026-12-25 ~23:35Z)
+
+- Global recount (fresh 15-kit output/raw listings vs ledger):
+  14/15 exact; only 14497 drifted 37 -> 46 done keys on main
+  (ck6-ck9 of the 2125z takeover #2 lineage). 9496 and 9498
+  re-confirmed 62/62 exact.
+- 14497 ck6-ck9 keys audited 9/9 PASS, 0 FAIL - all LOSS(2)
+  @15M standard clean: 30500 (gate 4/4 node-exact 4,375,145,
+  third A/B pair-identical 5,076,886, legal 106), 465645
+  (4,621,731 / 5,389,719 / 110), 467904 (4,386,540 / 5,104,391 /
+  109), 470125 (5,559,543 / 6,572,764 / 114), 472133 (3,513,305 /
+  4,038,441 / 103), 474105 (2,828,950 / 3,231,108 / 108), 490306
+  (8,759,263 / 10,386,763 / 105), 490328 (6,724,348 / 7,920,334 /
+  115), 490351 (4,859,302 / 5,658,735 / 115). All done
+  capres=15000000 res15=2.
+- All values match the ck6-ck9 commit messages exactly
+  (cross-host determinism; independent re-parse on this host).
+- 45/45 per-key files (done/gate/third/legal/slice x 9)
+  git-blob-sha1 verified vs the fresh directory listing; slice
+  LEGAL derived==expected and slice KEY_DONE == done marker for
+  all 9; legal counts and key_lo/key_hi consistent across
+  gate/third/legal/slice.
+- audit-results.json updated: 14497 kit 37 -> 46, totals 578
+  records / 572 unique / 568 LOSS(2) + 5 WIN(1) + 5 INDET-at-30M,
+  0 FAIL.
+- Battery status at audit time (observation only): 14497 runner
+  r3 active (ck9 23:03:16Z, 46/62, 475891/477492 in flight); 6126
+  silent since ck23 21:43:38Z (218390 30M-battery + 218526 in
+  flight per runner-r14.log, last entry 21:37:37Z); 12741 silent
+  since ck7 22:04:36Z; 11038 388543 in flight since 21:12:26Z.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

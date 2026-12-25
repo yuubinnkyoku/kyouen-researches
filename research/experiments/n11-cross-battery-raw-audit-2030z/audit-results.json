@@ -4,15 +4,15 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 569,
-  "resolvedLoss2": 559,
+  "doneKeysAudited": 578,
+  "resolvedLoss2": 568,
   "indetAt30M": 5,
   "fail": 0,
   "k18calKitsPass": 15,
   "k18calGateRows": 252,
   "k18calThirdRows": 126,
   "win1": 5,
-  "uniqueDoneKeys": 563,
+  "uniqueDoneKeys": 572,
   "dupKeyPairs": 6
  },
  "findings": [
@@ -3209,8 +3209,8 @@
    ]
   },
   "n11-14497-battery-1522z-20261225": {
-   "done": 37,
-   "pass": 37,
+   "done": 46,
+   "pass": 46,
    "sliceMissing": [],
    "keys": [
     {
@@ -3582,6 +3582,96 @@
      "ta": 30000000,
      "l": 115,
      "f": "third-esc,addendum-31"
+    },
+    {
+     "k": "30500",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4375145,
+     "tn": 5076886,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-32"
+    },
+    {
+     "k": "465645",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4621731,
+     "tn": 5389719,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-32"
+    },
+    {
+     "k": "467904",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4386540,
+     "tn": 5104391,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-32"
+    },
+    {
+     "k": "470125",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5559543,
+     "tn": 6572764,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-32"
+    },
+    {
+     "k": "472133",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3513305,
+     "tn": 4038441,
+     "ta": 15000000,
+     "l": 103,
+     "f": "addendum-32"
+    },
+    {
+     "k": "474105",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2828950,
+     "tn": 3231108,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-32"
+    },
+    {
+     "k": "490306",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8759263,
+     "tn": 10386763,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-32"
+    },
+    {
+     "k": "490328",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6724348,
+     "tn": 7920334,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-32"
+    },
+    {
+     "k": "490351",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4859302,
+     "tn": 5658735,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-32"
     }
    ]
   },

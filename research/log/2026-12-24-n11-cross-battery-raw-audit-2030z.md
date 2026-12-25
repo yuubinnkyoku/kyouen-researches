@@ -761,3 +761,20 @@
   (22:14:03Z) verified pin-exact. Ledger: 14497 35->37,
   totals 569/563/559+5+5, 0 FAIL. 11x11 UNKNOWN,
   verdicts not consumed.
+
+## addendum-32 (2200z, 2026-12-25 ~23:35Z)
+
+- Global recount first: fresh 15-kit output/raw listings vs
+  ledger, 14/15 exact; 14497 drifted 37->46 (ck6-ck9); 9496/9498
+  re-confirmed 62/62 exact.
+- 14497 ck6-ck9 keys audited 9/9 PASS, all LOSS(2) @15M standard
+  clean: 30500 (4,375,145/5,076,886/106), 465645 (4,621,731/
+  5,389,719/110), 467904 (4,386,540/5,104,391/109), 470125
+  (5,559,543/6,572,764/114), 472133 (3,513,305/4,038,441/103),
+  474105 (2,828,950/3,231,108/108), 490306 (8,759,263/
+  10,386,763/105), 490328 (6,724,348/7,920,334/115), 490351
+  (4,859,302/5,658,735/115). 45/45 blob-sha1 verified vs fresh
+  listing; slice LEGAL/KEY_DONE cross-checked; values match the
+  ck6-ck9 commit messages. Ledger: 14497 37->46, totals
+  578 records / 572 unique / 568 LOSS(2) + 5 WIN(1) + 5
+  INDET-at-30M, 0 FAIL. 11x11 UNKNOWN, verdicts not consumed.
