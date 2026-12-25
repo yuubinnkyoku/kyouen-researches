@@ -1,6 +1,6 @@
 # claim 2026-12-25 1315z: holc-pk-orbits
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1315z fastlane
 - kit: research/experiments/holc-pk-orbits-1315z-20261225/
 - K item: K3262-holc-pk-orbits
@@ -56,3 +56,18 @@ byte-identical）が **5 checks ALL PASS**:
   一般推移群での軌道数の組合せ論（上界・下界）は open のまま。
 - K番号 K3262 は出版時点の最新 main で空き確認
   （items/claim/experiment/log の4パスとも取得 404）。
+
+## CLOSE
+
+- 出版コミット: 89be357f（7ファイル・1コミット・main）。
+- fetch-back 照合: 7/7 byte-exact（remote 取得内容 == local 生テキスト・
+  git blob SHA-1 全一致: README 75b5a100・verify.py f9a9b405・
+  verify.json 681809d7・verify.log 9f2754f1・K item c4f69c11・
+  claim d875f11b・log f6e91a09）。
+- 検証: ALL PASS・5 checks・決定的（別 cwd 再実行で log byte-identical・
+  JSON は meta.elapsed_sec 以外 byte-identical）・stdlibのみ・約6.5秒。
+- K番号 K3262 は出版時点の最新 main で空き確認
+  （items/claim/experiment/log の4パスとも取得 404）・出版後の
+  list_commits で K3262 の奪合なし（隣接コミットは n11 レーンと
+  leak54-singleclass evidence upgrade（K3259/K3260 更新・新規K番号なし））。
+- 並走 n11 長期レーンとのパス・K番号衝突なし。
