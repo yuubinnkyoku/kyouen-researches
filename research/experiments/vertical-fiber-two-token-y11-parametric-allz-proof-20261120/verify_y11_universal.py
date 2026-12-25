@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Universal verifier for the y=11 two-token residual family (PART 1).
+"""Universal verifier for the y=11 two-token residual family (PART 2).
 
 Family: H(R; (x,11); z), all z >= 0, all x >= 11, all R >= 0.
 Claim under test (K1143, currently status "observed"; this machine is the
@@ -9,20 +9,21 @@ equals H everywhere; with corollaries
        =>  H == single_token(x+11, z, R)
   tail:                                 R >= x+z+12  =>  H == (x+11) % 2
 
-STAGE: part 1 (machine construction). Checks implemented and run here:
-C1, C1b, C2, C2b, C3, C4 (clip window 2y+2 = 24, sentinel 25), C4t (clip
-tightness probe 23/24), C7, C8, C9, C11, C12. C1d (published fixed-z
-slice anchors z = 8/9/10/15/16/17 specialised at y=11 -- the K0999/K1000/
-K1001/K1011/K1065/K1077/K1087 uniform closed forms, whose scopes x>=y>=9
-resp. x>=y>=6 all include y=11) and the census_rows.py duplication are
-deferred to part 2, exactly as the y=10 machine deferred its C1d in
-part 1. K1143 is promoted observed -> proved only after part 2 completes
-and 3 byte-identical audit runs are recorded, per the procedure that
-promoted y=5..y=10 (K1023/K1099/K1104/K1112/K1126/K1127/K1131/K1135/
-K1138/K1141).
+STAGE: part 2 (promotion stage). Checks implemented and run here: C1,
+C1b, C1d (published fixed-z slice anchors z = 8/9/10/15/16/17 specialised
+at y=11, transcribed from the published K0999/K1000/K1011 (z=8/9/10,
+y>=9) and K1065/K1077/K1087 (z=15/16/17, y>=6) uniform closed forms --
+the y>=9 lines specialise the K0999/K1002 uniform candidates; part 1
+deferred C1d to part 2), C2, C2b, C3, C4, C4t (clip tightness
+probe), C7, C8, C9, C11, C12. The census rows file
+(census_rows.py, double-recursion row extraction) is published alongside
+this machine as part 2. K1143 is promoted observed -> proved once this
+full machine passes and 3 byte-identical runs are recorded, per the same
+procedure that promoted y=5..y=10 (K1023/K1099/K1104/K1112/K1126/K1127/
+K1131/K1135/K1138/K1141).
 
 Run modes:
-  python3 verify_y11_universal.py            # all checks except C11
+  python3 verify_y11_universal.py            # all checks incl. C11 (matches committed audit.json)
   python3 verify_y11_universal.py C11        # census check only (slow)
   python3 verify_y11_universal.py C1 C2 ...  # explicit check list
 
@@ -32,6 +33,9 @@ Run modes:
        form (K1141 transcription, the B-child of every y=11 point and the
        x=11 A-child) raw anchor; x=11 multiset merger (10,11)==(11,10)
        i.e. A==B child value raw anchor
+  C1d  published fixed-z slice anchors z=8/9/10/15/16/17 specialised at
+       y=11 vs cand11, x=11..159, R<=x+61; + low-R single-token
+       reduction R<=z+6 (z=15..17)
   C2   closed-form identity grid z=0..48, x=11..56, R<=x+z+40 (+merge,tail)
   C2b  deep-tail identity rows z in {60,72,84,96,108,120,240,400},
        x in {11,16,...,61}, R <= x+z+30
@@ -56,7 +60,8 @@ Trust boundary (same machine as K1023/K1099/K1104/K1112/K1126/K1127/
 K1131/K1135/K1138/K1141): option decomposition + closed-form mex identity
 + finite-type confluence over the free-coordinate box, anchored to raw
 engines and to the published y=10 family (K1141, the B-child) and to the
-x=11 multiset merger ((10,11)==(11,10)). The family law shifts carried
+x=11 multiset merger ((10,11)==(11,10)), and (here, part 2) to the
+published fixed-z slices specialised at y=11. The family law shifts carried
 from y=10 to y=11 (S parity flip to the odd-y type: value-1 infinite
 band and tail on x even rows; pin lattice d==3 mod 4 (z odd, 6 rows) /
 d==1 mod 4 (z even, 5 rows); sweep row d=12; steady pins z+22/z+23;
@@ -526,6 +531,269 @@ def check_C1b(audit):
                     'points': n, 'bad': bad}
 
 
+# ------------------------------------------------------------------
+# Published fixed-z slice anchors specialised at y=11 (C1d).
+# Independent of the cand11 tables above. Uniform closed forms kept in
+# their published parametric (x,y,r) form and evaluated at the y=11 row:
+#   z=8:  K0999/K1000 uniform candidate, scope x>=y>=9
+#         (verify_z8_y_ge9_proof.py, SHA-256 e88e5ea7...)
+#   z=9:  K1001 uniform candidate, scope x>=y>=9
+#         (verify_z9_y_ge9_proof.py, SHA-256 db1d60c6...)
+#   z=10: K1002 uniform candidate restricted to y>=9 = the K1011 proof
+#         scope (verify_z10_y_ge9_proof.py, SHA-256 42db00b2...)
+#   z=15: K1065 uniform y>=6 family (verify_z15_y_ge6.py,
+#         SHA-256 131e1c64...); the small-y transitional cells
+#         (y,d) in {(6,0),(6,1),(6,2),(7,0),(6,3),(7,1)} are unreachable
+#         at y=11, so the published generic rows apply as-is
+#   z=16: K1077 uniform y>=6 family (verify_z16_y_ge6.py,
+#         SHA-256 d07c3b0e...); unreachable transitional (y,d) cells
+#         at y=11 likewise
+#   z=17: K1087 uniform y>=6 family (verify_z17_y_ge6.py,
+#         SHA-256 e49d24d2...); the S<17 / S==17 transitional branches
+#         are unreachable at y=11 (S=x+11>=22)
+# Every anchor was pre-validated against both raw engines at the y=11
+# rows before incorporation (pre-flight box: z fixed, x=11..45,
+# R<=x+z+30: 15,015 points, mismatch 0, both engines).
+# ------------------------------------------------------------------
+
+
+def _od(r, a, b):
+    return r % 2 == 1 and a <= r <= b
+
+
+def _ev(r, a, b):
+    return r % 2 == 0 and a <= r <= b
+
+
+def A8u(x, y, r):
+    """K0999/K1000 published uniform form: H(R;(x,y);8), x>=y>=9."""
+    if r == 0:
+        return 0
+    if r >= x + y + 9:
+        return (x + y) % 2
+    d = x - y
+    t = (r in (1, 3, 5, 7) or
+         (d == 2 and r == 2 * y + 5) or
+         (d == 6 and r == 2 * y + 7) or
+         (d == 9 and _od(r, 2 * y + 9, 2 * y + 17)) or
+         (d >= 10 and r == 2 * y + 9))
+    if t:
+        return 2
+    if d == 0:
+        p = _od(r, 9, 2 * y + 3)
+    elif d == 1:
+        p = _od(r, 9, 2 * y + 9) or _ev(r, 2 * y + 6, 2 * y + 9)
+    elif d == 2:
+        p = _od(r, 9, 2 * y + 3)
+    elif d == 3:
+        p = _od(r, 9, 2 * y + 11) or _ev(r, 2 * y + 6, 2 * y + 11)
+    elif d == 4:
+        p = _od(r, 9, 2 * y + 5)
+    elif d == 5:
+        p = _od(r, 9, 2 * y + 13) or _ev(r, 2 * y + 8, 2 * y + 13)
+    elif d == 6:
+        p = _od(r, 9, 2 * y + 5)
+    elif d == 7:
+        p = _od(r, 9, 2 * y + 15) or _ev(r, 2 * y + 8, 2 * y + 15)
+    elif d == 8:
+        p = _od(r, 9, 2 * y + 7)
+    elif d == 9:
+        p = _od(r, 9, 2 * y + 7) or _ev(r, 2 * y + 10, 2 * y + 16)
+    else:
+        p = _od(r, 9, 2 * y + 7) or _ev(r, 2 * y + 10, x + y + 8)
+    return 1 if p else 0
+
+
+def A9u(x, y, r):
+    """K1001 published uniform form: H(R;(x,y);9), x>=y>=9."""
+    if r == 0:
+        return 0
+    if r >= x + y + 10:
+        return (x + y) % 2
+    d = x - y
+    top = x + y + 9
+    t = (r in (1, 3, 5, 7, 9) or
+         (d == 1 and r == 2 * y + 5) or
+         (d == 5 and r == 2 * y + 7) or
+         (d == 9 and r == 2 * y + 9) or
+         (d == 10 and _od(r, 2 * y + 9, 2 * y + 19)) or
+         (d >= 11 and r == 2 * y + 9))
+    if t:
+        return 2
+    if d == 10:
+        p = _ev(r, 10, 2 * y + 8)
+    elif d % 2 == 1:
+        if d <= 3:
+            p = _ev(r, 10, 2 * y + 6) or r >= 2 * y + 7
+        elif d <= 7:
+            p = _ev(r, 10, 2 * y + 8) or r >= 2 * y + 9
+        elif d == 9:
+            p = _ev(r, 10, 2 * y + 8) or r >= 2 * y + 10
+        else:
+            p = _ev(r, 10, 2 * y + 8) or _od(r, 2 * y + 11, top)
+    else:
+        if d <= 2:
+            ht = 2 * y + 4
+        elif d <= 6:
+            ht = 2 * y + 6
+        else:
+            ht = 2 * y + 8
+        if d >= 12:
+            p = _ev(r, 10, ht) or _od(r, 2 * y + 11, top)
+        else:
+            p = _ev(r, 10, ht)
+    return 1 if p else 0
+
+
+def A10u(x, y, r):
+    """K1002 uniform form restricted to y>=9 (K1011 proof scope):
+    H(R;(x,y);10), x>=y>=9."""
+    if r == 0:
+        return 0
+    S = x + y
+    if r >= S + 11:
+        return S % 2
+    d = x - y
+    t = (r in (1, 3, 5, 7, 9) or
+         (d in (0, 4, 8) and r == 2 * y + 5 + d // 2) or
+         (d == 11 and _od(r, 2 * y + 11, S + 10)) or
+         (d >= 12 and r == 2 * y + 11))
+    if t:
+        return 2
+    if d % 2 == 0 and d <= 10:
+        p = _od(r, 11, 2 * y + 3 + 2 * ((d + 3) // 4))
+    elif d % 2 == 0:
+        p = _od(r, 11, 2 * y + 9) or _ev(r, 2 * y + 12, S + 10)
+    elif d <= 9:
+        p = _od(r, 11, S + 10) or _ev(r, 2 * y + 6 + 2 * ((d + 1) // 4), S + 9)
+    else:
+        p = _od(r, 11, 2 * y + 9) or _ev(r, 2 * y + 12, S + 9)
+    return 1 if p else 0
+
+
+def A15u(x, y, r):
+    """K1065 published uniform form: H(R;(x,y);15), x>=y>=6.
+    The (y,d) transitional cells are unreachable at y=11."""
+    d = x - y
+    Y = 2 * y
+    S = x + y
+    if r == 0:
+        return 0
+    if r >= S + 16:
+        return S % 2
+    t = (_od(r, 1, 15) or
+         (d in (3, 7, 11, 15) and r == Y + (d + 15) // 2) or
+         (d == 16 and _od(r, Y + 15, S + 15)) or
+         (d >= 17 and r == Y + 15))
+    if t:
+        return 2
+    if d % 2 == 0 and d <= 14:
+        p = _ev(r, 16, Y + 6 + 2 * ((d + 3) // 4))
+    elif d % 2 == 1 and d <= 15:
+        p = (_ev(r, 16, S + 15) or _od(r, Y + 7 + 2 * ((d + 5) // 4), S + 14)
+             or r >= S + 16)
+    elif d == 16:
+        p = _ev(r, 16, Y + 14)
+    else:
+        hi = S + (15 if d % 2 == 0 else 14)
+        p = (_ev(r, 16, Y + 14) or _od(r, Y + 17, hi)
+             or (d % 2 == 1 and r >= S + 16))
+    return 1 if p else 0
+
+
+def A16u(x, y, r):
+    """K1077 published uniform form: H(R;(x,y);16), x>=y>=6.
+    The (y,d) transitional cells are unreachable at y=11."""
+    d = x - y
+    Y = 2 * y
+    S = x + y
+    if r == 0:
+        return 0
+    if r >= S + 17:
+        return S % 2
+    t = (_od(r, 1, 15) or
+         (d in (2, 6, 10, 14) and r == Y + (d + 16) // 2) or
+         (d == 17 and _od(r, Y + 17, S + 16)) or
+         (d >= 18 and r == Y + 17))
+    if t:
+        return 2
+    if d % 2 == 0 and d <= 14:
+        p = _od(r, 17, Y + 7 + 2 * (d // 4))
+    elif d % 2 == 1 and d <= 15:
+        p = (_od(r, 17, S + 16) or _ev(r, Y + 10 + 2 * ((d - 1) // 4), S + 15)
+             or r >= S + 17)
+    elif d == 16:
+        p = _od(r, 17, Y + 15)
+    elif d % 2 == 1:
+        p = (_od(r, 17, Y + 15) or _ev(r, Y + 18, S + 15) or r >= S + 17)
+    else:
+        p = _od(r, 17, Y + 15) or _ev(r, Y + 18, S + 16)
+    return 1 if p else 0
+
+
+def A17u(x, y, r):
+    """K1087 published uniform form: H(R;(x,y);17), x>=y>=6.
+    T fully evaluated before P (value17 order); the S<17 and S==17
+    transitional branches are unreachable at y=11 (S=x+11>=22)."""
+    d = x - y
+    Y = 2 * y
+    S = x + y
+    if r == 0:
+        return 0
+    if r >= S + 18:
+        return S % 2
+    if _od(r, 1, 17):
+        return 2
+    if d == 18 and _od(r, Y + 17, S + 17):
+        return 2
+    if d >= 19 and r == Y + 17:
+        return 2
+    if d % 2 == 1 and d % 4 == 1 and d <= 17 and r == Y + (d + 17) // 2:
+        return 2
+    if d >= 19:
+        if _ev(r, 18, Y + 16):
+            return 1
+        if _od(r, Y + 19, S + 17):
+            return 1
+        if S % 2 == 1 and r >= S + 18:
+            return 1
+        return 0
+    if d == 18:
+        return 1 if _ev(r, 18, Y + 16) else 0
+    if d % 2 == 1:
+        rt = Y + (d + 17) // 2
+        if d % 4 == 1:
+            p = _ev(r, 18, rt - 1) or r >= rt + 1
+        else:
+            p = _ev(r, 18, rt - 2) or r >= rt
+        return 1 if p else 0
+    U = Y + 8 + 2 * (d // 4)
+    return 1 if _ev(r, 18, U) else 0
+
+
+def check_C1d(audit):
+    n = bad = 0
+    anchors = (8, A8u), (9, A9u), (10, A10u), (15, A15u), (16, A16u), (17, A17u)
+    for z0, fn in anchors:
+        for x in range(11, 160):
+            for r in range(1, x + 62):
+                n += 1
+                if fn(x, 11, r) != cand11(z0, x, r):
+                    bad += 1
+    # published low-R single-token reduction of the fixed-z y>=6 slices
+    # (R<=z+6) checked directly on the y=11 rows
+    n_low = bad_low = 0
+    for z0 in (15, 16, 17):
+        for x in range(11, 160):
+            for R in range(1, z0 + 7):
+                n_low += 1
+                if cand11(z0, x, R) != single_token(x + 11, z0, R):
+                    bad_low += 1
+    audit['C1d'] = {'desc': 'published z=8/9/10/15/16/17 uniform slices (y=11) vs cand11, x=11..159 R<=x+61; + low-R single-token reduction R<=z+6 (z=15..17)',
+                    'points': n + n_low, 'bad': bad + bad_low,
+                    'anchor_bad': bad, 'lowR_bad': bad_low}
+
+
 def check_C2(audit, corr):
     n = bad = 0
     for z in range(0, 49):
@@ -753,11 +1021,11 @@ def corollary(z, x, R, corr):
 
 def main():
     requested = set(sys.argv[1:])
-    everything = {'C1', 'C1b', 'C2', 'C2b', 'C3', 'C4', 'C4t', 'C7', 'C8', 'C9', 'C11', 'C12'}
-    todo = requested & everything if requested else (everything - {'C11'})
+    everything = {'C1', 'C1b', 'C1d', 'C2', 'C2b', 'C3', 'C4', 'C4t', 'C7', 'C8', 'C9', 'C11', 'C12'}
+    todo = requested & everything if requested else everything
     audit = {'experiment': 'vertical-fiber-two-token-y11-parametric-allz-proof-20261120',
              'family': 'H(R;(x,11);z), z>=0, x>=11, R>=0',
-             'stage': 'part1 (12-check machine constructed; C1d published-slice anchors at y=11 and the census_rows.py duplication deferred to part 2; K1143 stays observed until the full two-part procedure with 3 byte-identical audit runs)',
+             'stage': 'part2 (all check machines incl. C1d published-slice anchors and the C11 raw census anchor PASS; census_rows.py published alongside; promotion of K1143 observed->proved on this basis)',
              'checks_run': sorted(todo),
              'checks': {},
              'corollaries': {
@@ -766,13 +1034,15 @@ def main():
     corr = {'merge': {'points': 0, 'bad': 0}, 'tail': {'points': 0, 'bad': 0}}
     types = {}
 
-    for name in ('C1', 'C1b', 'C2', 'C2b', 'C3', 'C4', 'C4t', 'C7', 'C8', 'C9', 'C11', 'C12'):
+    for name in ('C1', 'C1b', 'C1d', 'C2', 'C2b', 'C3', 'C4', 'C4t', 'C7', 'C8', 'C9', 'C11', 'C12'):
         if name not in todo:
             continue
         if name == 'C1':
             check_C1(audit['checks'])
         elif name == 'C1b':
             check_C1b(audit['checks'])
+        elif name == 'C1d':
+            check_C1d(audit['checks'])
         elif name == 'C2':
             check_C2(audit['checks'], corr)
         elif name == 'C2b':

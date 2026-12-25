@@ -20,6 +20,13 @@
       "desc": "single_token/y=10-child/x=11 merger raw anchors",
       "points": 42935
     },
+    "C1d": {
+      "anchor_bad": 0,
+      "bad": 0,
+      "desc": "published z=8/9/10/15/16/17 uniform slices (y=11) vs cand11, x=11..159 R<=x+61; + low-R single-token reduction R<=z+6 (z=15..17)",
+      "lowR_bad": 0,
+      "points": 140358
+    },
     "C2": {
       "bad": 0,
       "desc": "closed identity grid z=0..48 x=11..56 R<=x+z+40 (+merge,tail)",
@@ -74,6 +81,7 @@
     "C11",
     "C12",
     "C1b",
+    "C1d",
     "C2",
     "C2b",
     "C3",
@@ -98,9 +106,9 @@
   "experiment": "vertical-fiber-two-token-y11-parametric-allz-proof-20261120",
   "family": "H(R;(x,11);z), z>=0, x>=11, R>=0",
   "overall": "PASS",
-  "stage": "part1 (12-check machine constructed; C1d published-slice anchors at y=11 and the census_rows.py duplication deferred to part 2; K1143 stays observed until the full two-part procedure with 3 byte-identical audit runs)",
+  "stage": "part2 (all check machines incl. C1d published-slice anchors and the C11 raw census anchor PASS; census_rows.py published alongside; promotion of K1143 observed->proved on this basis)",
   "total_bad": 0,
-  "total_points": 6270161,
+  "total_points": 6410519,
   "type_count": 155182,
-  "verifier_sha256": "c57baf5c5270c47ef9f29cc390a2d2eb6b18de438f576aa8f5e94264e3fd8c6b"
+  "verifier_sha256": "4827eab7b36bfea204e5b3f85427a70a1f7c0067370327971fdf9674660e6065"
 }

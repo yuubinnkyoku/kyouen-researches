@@ -1,4 +1,4 @@
-successfully downloaded text file (SHA: ec2b9061bf4d1e99c284fe4cff540d2fe821a97d)# y=11族パラメトリック全称証明 part1（正本検証器12チェック）（2026-11-20 高速レーン）
+# y=11族パラメトリック全称証明 part1（正本検証器12チェック）（2026-11-20 高速レーン）
 
 単一オーナー宣言（[宣言ノート](2026-11-20-y11-two-token-skeleton-single-owner-note.md)・
 2026-11-20T11:58:00Z・commit ed778278）に基づく y=11 族着手の第二段階（正本監査 part1）の記録。
