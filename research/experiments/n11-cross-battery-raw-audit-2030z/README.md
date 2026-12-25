@@ -123,3 +123,24 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json updated: 10583 kit 21 audited keys, 10502 kit
   15.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-8 (0040z, 2026-12-25 01:3xZ)
+
+- 9498 recovery keys 249468 and 23494 audited 2/2 PASS (all LOSS(2)
+  @15M). These are the cross-reset determinism reproductions
+  published by the recovered 2355z lineage: gate pp1-pp4 node-exact
+  9,196,018 (249468) and 2,944,712 (23494), matching both the
+  publishing session's commit messages and the pre-reset
+  observations recorded before the sandbox loss; third A/B
+  pair-identical clean 10,819,999 / 3,361,297; legal 109 / 100
+  consistent across gate/third/legal/slice; slice LEGAL
+  derived==expected and KEY_DONE lines == done markers.
+- Independent re-parse on a third host: the cross-reset node-exact
+  claims in the 2355z recovery commits are confirmed from published
+  raws alone.
+- Cumulative: 340 done keys across 10 kits, 0 FAIL (336 LOSS(2) +
+  1 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M lane
+  candidates, NOT resolutions).
+- audit-results.json updated: 9498 kit 56 audited keys (per-key
+  addendum-8 flags).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

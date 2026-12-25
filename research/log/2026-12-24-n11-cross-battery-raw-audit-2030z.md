@@ -168,3 +168,21 @@
 - Cumulative 338 done keys across 10 kits, 0 FAIL (334 LOSS(2) +
   1 WIN(1) + 3 INDET-at-30M). Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-8 (0040z, 2026-12-25 01:3xZ)
+
+- 9498 recovery keys 249468 + 23494 audited 2/2 PASS, 0 FAIL (both
+  LOSS(2) @15M). These keys were lost in the ~00:58Z sandbox reset,
+  re-measured by the recovered 2355z lineage (runner r9), and
+  published with cross-reset node-exact claims (249468 gate pp1-4
+  9,196,018; 23494 gate pp1-4 2,944,712). This audit re-parses the
+  published raws on a third host and confirms: gate pp1-pp4
+  node-exact with pinned flags, third A/B pair-identical clean
+  (10,819,999 ttOv 6,625,696; 3,361,297 ttOv 98,010), legal
+  109/100 consistent, slice LEGAL derived==expected, KEY_DONE ==
+  done markers, quads 95,670 consistent.
+- All 10 per-key files byte-verified against git blob sha1 from a
+  fresh directory listing before parsing.
+- Cumulative 340 done keys, 0 FAIL (336 LOSS(2) + 1 WIN(1) + 3
+  INDET-at-30M). Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).
