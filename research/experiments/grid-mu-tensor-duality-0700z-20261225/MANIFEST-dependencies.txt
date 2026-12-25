@@ -1,0 +1,14 @@
+Runtime: Python 3 (stdlib only; no third-party packages).
+Inputs: none (all case lists are hardcoded in scripts/grid_mu_kernel_module_verify.py).
+External data: none. Network: none. Randomness: none (deterministic).
+Reproduce: python3 scripts/grid_mu_kernel_module_verify.py outputs/grid_mu_kernel_module_verify.json
+  -> exit 0, stdout "cases=3728 fail=0 flag_checks=6031 flag_1support=3157 ann_zero=3728 tau_id=3728 ord_matrix=2217 RESULT: ALL PASS";
+  rerun -> byte-identical JSON except elapsed_sec (observed 0.241 vs 0.242 s).
+Inherits (definitions only, re-verified independently here): K3238 setup
+  (mu, cof_r, dim K = sum deg cof - deg L per-phi form), K3238 T3 (k=2 cyclic,
+  ann = gcd(cof_1,cof_2)), K3238 T5 (identical factors, ann = cof),
+  K3238 T2 (dim formula, three-way cross-check per case).
+Cited (not imported as evidence): K3240 (ker psi = ideal(x^D+1), D),
+  K3241 T10 (per-character multiplicity 2^B - prod(2^{b_r} - v_{pi_r}(g_r))),
+  K3242 TC/L2 (Jordan flag formula, essential-factor scalarization) -
+  used only in the dictionary section comparing proved statements.
