@@ -583,3 +583,41 @@
   LOSS(2) + 5 WIN(1) + 3 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## addendum-26 (2115z, 2026-12-25 ~21:30Z)
+
+- Audited 12/12 PASS 0 FAIL across two kits:
+  - 14497 kit 23->30 (1905z takeover runner keys ck12-ck16):
+    445939 gate 3,639,662 third 4,205,407 legal 110; 442434
+    7,017,778/8,251,554/109; 449166 7,486,639/8,669,680/113;
+    452320 4,342,916/5,068,677/109; 455298 7,092,537/
+    8,327,948/109; 460724 6,104,617/7,113,909/104 (all
+    LOSS(2) @15M standard clean); 458154 third-escalation
+    (gate 13,127,494 @15M, A/B INDET runlimit:cap 15,000,001
+    -> A30/B30 @30M 15,572,393 pair-identical clean, legal
+    114, the 490288 pattern).
+  - 6126 kit 16->21 (1410z/1945z lineage keys ck17-ck20):
+    218801 7,465,791/8,985,491/113; 218291 7,111,203/
+    8,509,047/105; 218432 12,013,056/14,146,748/107; 218564
+    11,903,625/14,084,261/106 (all LOSS(2) @15M standard
+    clean); 207215 INDET-at-30M (gate @15M + b1-b4 @30M all
+    INDET node-exact at cap, third A/B + A30/B30 @30M INDET
+    runlimit:cap 30,000,001 pair-identical, legal 108, done
+    capres=30000000 res15=0) - 4th INDET-at-30M
+    cross-battery, 60M/200M lane candidate, NOT a resolution.
+- Method: 60 per-key files fetched via the GitHub contents
+  API and git-blob-sha1-verified (pure-JS SHA-1, self-tested)
+  against fresh main directory listings (60/60 exact)
+  before the invariant re-parse; no sliceMissing.
+- Fresh 15-kit k18cal census: 246 gate + 123 third rows all
+  pin-exact (2,794,769 / 3,206,199); totals recounted
+  (replaces addendum-24's 238/119; new brackets: 6126
+  post-reset re-PASS 20:54Z, 12741 takeover #4 START
+  20:19Z, 11038 2010z takeover START 20:32Z).
+- audit-results.json updated (indent=1, no trailing
+  newline): 14497 kit 30, 6126 kit 21, totals 538->550,
+  resolvedLoss2 530->541, indetAt30M 3->4. Cumulative 550
+  done keys across 15 kits, 0 FAIL (541 LOSS(2) + 5 WIN(1)
+  + 4 INDET-at-30M: 274934, 369389, 368339, 207215).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

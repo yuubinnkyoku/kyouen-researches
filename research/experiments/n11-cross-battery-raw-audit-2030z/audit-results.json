@@ -4,13 +4,13 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 538,
-  "resolvedLoss2": 530,
-  "indetAt30M": 3,
+  "doneKeysAudited": 550,
+  "resolvedLoss2": 541,
+  "indetAt30M": 4,
   "fail": 0,
   "k18calKitsPass": 15,
-  "k18calGateRows": 238,
-  "k18calThirdRows": 119,
+  "k18calGateRows": 246,
+  "k18calThirdRows": 123,
   "win1": 5
  },
  "findings": [
@@ -39,7 +39,9 @@
   "10502 closure 55-vs-56 resolved: the merged lane raws (raw-gate-passes.txt / raw-third.txt, 0 merged-line corruption, both trailing-newline clean) hold 56 distinct kids; the 56th is 369395 - fully measured standard LOSS(2) @15M (gate pp1-pp4 node-exact 11950412, third A/B pair-identical clean 14098964, legal 110) but published without a done marker or per-key files; rows verified consistent in this addendum, done-marker publication left to the kit owner (1330z closure session). The 6 unmeasured moot keys are 369400/369401/337669/16112/238539/130621.",
   "6126 raw-k18cal-gate.txt carried 2 mid-file merged comment rows (replay_done wall_s line fused to the next bracket header; same append-merge class as the 77235a34 third-file fix); all 22 replay data rows were intact pin-exact; rows split as repair in 1ad283ff (+2 newline bytes, data invariant). 12741 k18cal raws verified for the first time: 6 brackets, 12 gate rows node-exact 2794769 result=2 + 6 third rows pin-exact 3206199 ttHits 1825665 ttOv 66792 clean. k18calKitsPass 9->10, gate rows 164->178, third rows 79->86.",
   "Slice logs absent for the 5 new 10502 keys (53162, 369396-369399; post-reset recovery publications) - extends the absent-slice-log pattern; done/gate/third/legal complete and verified, slice cross-checks skipped. 218583/218700 (6126) have slice logs published (ck15/ck16) and cross-checked in the 16/16 fixed audit.",
-  "Method note: blob-sha1 cross-check vs directory listings skipped this addendum (listings returned stale results earlier in the session); replaced by per-file contents-API fetch + byte-compare against the local bridge + invariant re-parse."
+  "Method note: blob-sha1 cross-check vs directory listings skipped this addendum (listings returned stale results earlier in the session); replaced by per-file contents-API fetch + byte-compare against the local bridge + invariant re-parse.",
+  "207215 (6126) is the 4th INDET-at-30M key cross-battery (gate pp1-pp4 @15M + b1-b4 @30M all INDET node-exact at cap, third A/B + A30/B30 @30M all runlimit:cap 30000001 pair-identical, done capres=30000000 res15=0) - 60M/200M lane candidate, NOT a resolution.",
+  "Fresh 15-kit k18cal census at addendum-26: 246 gate + 123 third rows all pin-exact (2,794,769 / 3,206,199); replaces the addendum-24 counts (238/119); new brackets since: 6126 post-reset re-PASS 20:54Z, 12741 takeover #4 START 20:19Z, 11038 2010z takeover START 20:32Z."
  ],
  "kits": {
   "n11-10502-battery-1523z-20261223": {
@@ -3165,8 +3167,8 @@
    ]
   },
   "n11-14497-battery-1522z-20261225": {
-   "done": 23,
-   "pass": 23,
+   "done": 30,
+   "pass": 30,
    "sliceMissing": [],
    "keys": [
     {
@@ -3398,12 +3400,82 @@
      "ta": 15000000,
      "l": 114,
      "f": ""
+    },
+    {
+     "k": "445939",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3639662,
+     "tn": 4205407,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-26"
+    },
+    {
+     "k": "442434",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7017778,
+     "tn": 8251554,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-26"
+    },
+    {
+     "k": "449166",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7486639,
+     "tn": 8669680,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-26"
+    },
+    {
+     "k": "452320",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4342916,
+     "tn": 5068677,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-26"
+    },
+    {
+     "k": "455298",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7092537,
+     "tn": 8327948,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-26"
+    },
+    {
+     "k": "460724",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6104617,
+     "tn": 7113909,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-26"
+    },
+    {
+     "k": "458154",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 13127494,
+     "tn": 15572393,
+     "ta": 30000000,
+     "l": 114,
+     "f": "third-esc,addendum-26"
     }
    ]
   },
   "n11-6126-battery-0057z-20261223": {
-   "done": 16,
-   "pass": 16,
+   "done": 21,
+   "pass": 21,
    "sliceMissing": [
     "185847",
     "218829"
@@ -3568,6 +3640,56 @@
      "ta": 15000000,
      "l": 105,
      "f": "addendum-23"
+    },
+    {
+     "k": "218801",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7465791,
+     "tn": 8985491,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-26"
+    },
+    {
+     "k": "218291",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7111203,
+     "tn": 8509047,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-26"
+    },
+    {
+     "k": "218432",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 12013056,
+     "tn": 14146748,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-26"
+    },
+    {
+     "k": "218564",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 11903625,
+     "tn": 14084261,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-26"
+    },
+    {
+     "k": "207215",
+     "cap": 30000000,
+     "res": 0,
+     "gn": 15000000,
+     "tn": 30000001,
+     "ta": 30000000,
+     "l": 108,
+     "f": "indet30,addendum-26"
     }
    ]
   },
