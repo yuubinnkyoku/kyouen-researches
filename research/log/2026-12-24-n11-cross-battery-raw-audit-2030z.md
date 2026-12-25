@@ -514,3 +514,21 @@
   done keys across 14 kits, 0 FAIL (499 LOSS(2) + 5 WIN(1)
   + 3 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## addendum-23 ops note (1410z, 2026-12-25 ~16:05Z)
+
+- Push-truncation incident disclosed: the addendum-23 commit
+  4e8a671a published audit-results.json truncated at 63,988
+  bytes (invalid JSON, cut mid-file) - the sandbox
+  file_system.read_file bridge silently caps reads near 64KB,
+  so the push content was cut before upload. Detected by the
+  fetch-back byte-compare (63,988 != 98,484) and the GitHub
+  directory listing size; repaired in 374170ab by splitting
+  the local file into two sub-64KB chunks, concatenating
+  in-sandbox, and repushing; full 98,484-byte round-trip
+  then verified byte-exact. Main held the truncated file for
+  ~4 minutes. Lesson recorded: files near/above 64KB must
+  never be pushed via a single read_file; chunk and
+  concatenate, and always fetch-back byte-compare.
+- README.md and the audit log in 4e8a671a were unaffected
+  (29,553 / 25,894 bytes, both round-trip verified).
