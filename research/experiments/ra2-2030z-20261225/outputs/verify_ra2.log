@@ -1,0 +1,39 @@
+verify_ra2.py — RAUT-E2MNK kit (K3282: raut-e2mnk)
+python 3.12.14
+--- check raut_brute ---
+check raut_brute: PASS
+  (2,2,2): |R| = 16, weight distribution 0/4/8 = 1/14/1 (RM(1,3) = extended Hamming [8,4,4]) = True
+  (2,2,2): brute |Aut| = 1344 (expected 1344 = |AGL(3,2)|), all even = True (AGL(3,2) <= A_8, K3280 COR-SQ-AGL d=3 case)
+--- check raut_minwords ---
+check raut_minwords: PASS
+  (3,5,7): d(R) = 15 (= mn), min-words = 7, predicted (z-hyperplanes) = 7, match = True
+  (3,3,5): d(R) = 9 (= mn), min-words = 5, predicted (z-hyperplanes) = 5, match = True
+  (3,5,5): d(R) = 15 (= mn), min-words = 10, predicted (yz-hyperplanes) = 10, match = True
+  (3,3,3): d(R) = 9 (= mn), min-words = 9, predicted (xyz-hyperplanes) = 9, match = True
+  (4,5,7): d(R) = 20 (= mn), min-words = 7, predicted (z-hyperplanes) = 7, match = True
+--- check raut_membership ---
+check raut_membership: PASS
+  (3,5,7): grid (sigma,tau,upsilon) membership (3 samples) = True
+  (3,3,5): grid + T_xy membership = True
+  (3,5,5): grid + T_yz membership = True
+  (3,3,3): all 6 factor-permutation membership = True
+--- check e2mnk_357 ---
+check e2mnk_357: PASS
+  (3,5,7): fiber-equality (all 8192 words X(0,f)=X(1,f)) = True => all 105 flips fix every word; quotient == R_{3,5,7} as sets (|quot| = 8192) = True
+  (3,5,7): lifted grid membership = True, single-fiber flip membership = True
+  (3,5,7): full criterion (grid-fulls 34560, sample 4 x 128 eps): violations = 0, fulls odd-sum = 256, even-sum = 0 (full ⟺ sum eps odd)
+  (3,5,7): arithmetic: |Aut| = 2^105*3!*5!*7! = 147201615939462363268839570933389721600, #full = 2*24*720*2^104 = 700960075902201729851617004444712960 = |Aut|/(2*105) ok = True (single class)
+  (3,5,7): centralizer: algebraic solutions = 210 (expected 2mnp = 210), solution set == powers of c: True (C_Aut(c) = <c>)
+--- check e2mnk_335 ---
+check e2mnk_335: PASS
+  (3,3,5): quotient == R_{3,3,5} = True (|quot| = 512), grid membership = True, T_xy membership = True
+  (3,3,5): full 90-cycle sample (96 elements: grid-type 64 + transpose-type 32): found 0 (expected 0: lcm(3,3,5)=15 < 45, phi^2 grid orbit <= 30 < 45)
+--- check regressions ---
+check regressions: PASS
+  K3281: R_{m,n} = Q_{m,n}（k=2 case: THM-RAUT は THM-QAUT の 3 因子一般化・面内制限符号が Q になる構造が両者を繋ぐ）
+  K3235: 全奇 E-code 3 因子 Aut = (Pi S) wreath mult と THM-RAUT は同形（E-code 側は K3235 が既証・R 側は本項目が全パリティで確定・COR-RAUT-PARITY の sandwich Aut(E) <= Aut(R) で整合）
+  K3236: k>=3 奇の gcd 境界と多重度構造の枠組みを引用（本項目は偶数因子を含む R 側を確定）
+  K3223: criterion（cyclic ⟺ Aut が full cycle を含む）で THM-E2MNK の R ⟺ pairwise coprime がcyclic 性と結びつく
+  K3280 THM-PRODA-R: k=4 E_2 族は N = 2mnp 偶なので full は全て奇置換で R(cap A) = empty（生存は coprime ∧ 両奇も 2|N で不成立）
+  K3297 merged open 2: k=4 E_2 族の全奇ケースを解決（偶数因子を含む商 Aut は K3235 open に帰着）
+RESULT: 6/6 checks PASS (ALL PASS)
