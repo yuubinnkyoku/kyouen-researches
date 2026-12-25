@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0910z-grid-gen-mg-gside
 session: 2026-12-25 0910z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3249]
 ---
@@ -49,3 +49,10 @@ K3247 ä¸æ§è©ä¾¡å¤è£é¡ï¼v_Ï(x^n+1) = 2^{vâ
 - 11Ã11 ç©ºç¤ UNKNOWN ä¸å¤ã»verdicts ä¸æ¶è²»ã»check.py/build.py æªå®æ½
   ï¼repo checkout ãªãã»æ£ä¾éç¤ºï¼ã
 - Kçªå·ã¯ä»®çªå·ï¼åºçæã«ææ° main ã§ç©ºãç¢ºèªï¼ãqç¹çã»åºå®å¹ã«ã¯æªå°éã
+
+## CLOSE (2026-12-25)
+
+- 出版コミット: c444929b9272c0eeff00a7a93a0f2692324157a5 (main, 9ファイル単一コミット)
+- fetch-back照合: 9/9 byte-exact (remote raw == local raw)
+- K番号空き確認: 出版直前に最新main (HEAD 1b0e1976) で K3249 item path・claim path ともに404を確認済み
+- 検証: 6563ケース ALL PASS・fail 0・決定的 (byte-identical再実行2回)・K3245出版mg分布完全再現 (0:1511 1:1672 2:445 3:86 4:12 5:2)
