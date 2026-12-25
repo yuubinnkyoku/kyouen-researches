@@ -174,3 +174,31 @@ run by the 2030z long-lane session. No new measurements; audit only.
   addendum-9 flags; 301307 recorded res=2 with b30n + 60m-supp
   flags, tn/ta carry the resolving 60M lane).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-10 (0040z, 2026-12-25 02:1xZ)
+
+- 11309 battery (1819z) added: the 0115z takeover lineage's ck1-ck9
+  keys audited 11/11 PASS, 0 FAIL. All gate-resolved LOSS(2) @15M
+  (gate pp1-pp4 node-exact with pinned flags); 396885 and 396883
+  are third-escalation records (third A/B INDET runlimit:cap
+  @15M -> A30/B30 @30M pair-identical clean 15,124,790 /
+  16,221,661); legal counts 98-112 consistent across
+  gate/third/legal/slice; slice LEGAL derived==expected and
+  KEY_DONE == done markers for all 11.
+- All 57 per-key files byte-verified against git blob sha1 from
+  fresh directory listings before parsing (47 pinned at the
+  4c8c1639 listing + 10 for the ck9 keys against a fresh
+  listing).
+- k18cal START pins re-verified on the published raw files:
+  gate pp1/pp2 node-exact 2,794,769 result=2 across both
+  lineage runs (1819z original + 0115z takeover), third
+  3,206,199 ttHits 1,825,665 ttOv 66,792 clean - identical to
+  the cross-kit pins. k18calKitsPass 8 -> 9 (gate rows +4,
+  third rows +2).
+- All values match the publishing session's commit messages
+  (cross-host determinism; independent re-parse on a third
+  host).
+- Cumulative: 353 done keys across 11 kits, 0 FAIL (349 LOSS(2)
+  + 1 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M
+  lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

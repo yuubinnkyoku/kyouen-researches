@@ -204,3 +204,17 @@
 - Cumulative 342 done keys across 10 kits, 0 FAIL (338 LOSS(2) +
   1 WIN(1) + 3 INDET-at-30M). Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-10 (0040z, 2026-12-25 02:1xZ)
+
+- 11309 battery (1819z) added to the audit: 0115z takeover
+  lineage ck1-ck9 keys audited 11/11 PASS, 0 FAIL. All LOSS(2)
+  gate-resolved @15M; 396885/396883 third-escalation records
+  (A/B INDET @15M -> A30/B30 @30M pair-identical clean
+  15,124,790 / 16,221,661). k18cal START pins match the
+  cross-kit values (gate 2,794,769, third 3,206,199 /
+  1,825,665 / 66,792). All 57 files blob-sha1-verified; all
+  values match the publishing commits.
+- Cumulative 353 done keys across 11 kits, 0 FAIL (349 LOSS(2) +
+  1 WIN(1) + 3 INDET-at-30M). Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).
