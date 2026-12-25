@@ -288,3 +288,24 @@
   368339 - 60M lane candidates, NOT resolutions).
   Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-15 (0405z, 2026-12-25 04:4xZ)
+
+- New published keys audited 4/4 PASS, 0 FAIL: 10583
+  ck32-ck33 (372136, 372491, 372492, 372493). All four
+  LOSS(2) @15M clean: gate pp1-pp4 node-exact
+  (3,520,839 / 5,437,895 / 3,655,981 / 1,991,158),
+  third A/B pair-identical clean (4,085,722 / 6,380,598
+  / 4,208,505 / 2,260,702 nodes), legal 99/112/106/110
+  consistent across gate, third, legal probe and slice
+  log.
+- All 20 per-key files fetched from main and
+  blob-sha1-verified against a fresh directory listing
+  before parsing (third-host independent re-parse);
+  values match the publishing commits 4102f27c (ck32)
+  and 18957135 (ck33).
+- Cumulative 407 done keys across 11 kits, 0 FAIL (402
+  LOSS(2) + 2 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions).
+  Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).

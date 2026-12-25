@@ -293,3 +293,27 @@ run by the 2030z long-lane session. No new measurements; audit only.
   audited keys.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+## Addendum-15 (0405z, 2026-12-25 04:4xZ)
+
+- New published keys audited 4/4 PASS, 0 FAIL: 10583
+  ck32-ck33 (372136, 372491, 372492, 372493).
+- All four resolved LOSS(2) @15M with the standard
+  clean pattern: gate pp1-pp4 node-exact (372136:
+  3,520,839; 372491: 5,437,895; 372492: 3,655,981;
+  372493: 1,991,158), third A/B pair-identical clean
+  (4085722/2193574, 6380598/3325202, 4208505/2335657,
+  2260702/1333758 nodes/ttHits), legal counts
+  99/112/106/110 consistent across gate, third, legal
+  probe and slice log; done markers and slice KEY_DONE
+  lines byte-identical.
+- All 20 per-key files fetched from main and
+  blob-sha1-verified against a fresh directory listing
+  before parsing (third-host independent re-parse); all
+  values match the publishing commits 4102f27c (ck32)
+  and 18957135 (ck33).
+- Cumulative: 407 done keys across 11 kits, 0 FAIL (402
+  LOSS(2) + 2 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions).
+- audit-results.json updated: 10583 kit 41 audited keys.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
