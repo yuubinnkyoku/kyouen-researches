@@ -1,6 +1,6 @@
 # claim 2026-12-25 1315z: lerch-sign
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1315z fastlane
 - kit: research/experiments/lerch-sign-1315z-20261225/
 - K item: K3261-lerch-sign
@@ -62,3 +62,18 @@ byte-identical）が **8 checks ALL PASS**:
   leak 家族への参照値にあり、Lerch 公式の優先権は主張しない。
 - K番号 K3261 は出版時点の最新 main で空き確認
   （items/claim/experiment/log の4パスとも取得 404）。
+
+## CLOSE
+
+- 出版コミット: 0db774b4（7ファイル・1コミット・main）。
+- fetch-back 照合: 7/7 byte-exact（remote 取得内容 == local 生テキスト・
+  git blob SHA-1 全一致: README cee72908・verify.py 31352559・
+  verify.json 191b74c0・verify.log 5fcaa307・K item 0d284514・
+  claim 978f5cab・log 0e5179a8）。
+- 検証: ALL PASS・8 checks・決定的（別 cwd 再実行で log byte-identical・
+  JSON は meta.elapsed_sec 以外 byte-identical）・stdlibのみ・約5.3秒。
+- K番号 K3261 は出版時点の最新 main で空き確認
+  （items/claim/experiment/log の4パスとも取得 404）・出版後の
+  list_commits で K3261 の奪合なし（隣接コミットは n11 レーンと
+  leak54-singleclass evidence upgrade（K3259/K3260 更新・新規K番号なし））。
+- 並走 n11 長期レーンとのパス・K番号衝突なし。
