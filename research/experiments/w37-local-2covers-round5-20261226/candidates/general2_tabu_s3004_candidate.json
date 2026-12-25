@@ -1,0 +1,397 @@
+{
+ "candidate_id": "general2_tabu_s3004_candidate",
+ "source_raw": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\local-2covers-round5\\runs\\general2_tabu_s3004_candidate.txt",
+ "search_meta": {
+  "mode": "tabu",
+  "seed": "3004",
+  "iters": "29051",
+  "elapsed": "2.980285",
+  "I": "400"
+ },
+ "method": "C local search over line-intersection graph; I=400 iff 2-cover",
+ "size": 100,
+ "distinct": 100,
+ "load_profile": {
+  "2": 400
+ },
+ "all_loads_2": true,
+ "solution": [
+  3,
+  4,
+  12,
+  14,
+  19,
+  21,
+  22,
+  24,
+  33,
+  35,
+  39,
+  40,
+  45,
+  47,
+  52,
+  56,
+  57,
+  59,
+  64,
+  69,
+  72,
+  77,
+  82,
+  83,
+  88,
+  93,
+  96,
+  105,
+  106,
+  108,
+  117,
+  118,
+  120,
+  126,
+  132,
+  133,
+  135,
+  142,
+  144,
+  152,
+  156,
+  158,
+  162,
+  168,
+  169,
+  175,
+  180,
+  181,
+  188,
+  191,
+  194,
+  199,
+  205,
+  208,
+  212,
+  216,
+  222,
+  224,
+  227,
+  230,
+  232,
+  239,
+  242,
+  252,
+  253,
+  254,
+  261,
+  266,
+  271,
+  273,
+  274,
+  278,
+  286,
+  291,
+  293,
+  297,
+  302,
+  303,
+  309,
+  315,
+  319,
+  322,
+  325,
+  327,
+  335,
+  341,
+  342,
+  345,
+  351,
+  354,
+  359,
+  364,
+  365,
+  370,
+  374,
+  377,
+  385,
+  387,
+  390,
+  397
+ ],
+ "sha256_sorted_csv": "553334673577e62838454cfe27afb8944bf07774a8af647fe8c28f157173c534",
+ "overlap_with_seeds": {
+  "Y0": 25,
+  "q7_m2_seed1": 18,
+  "q7_m2_seed2": 22,
+  "pseudo_min9": 20
+ },
+ "intersection_graph": {
+  "vertices": 100,
+  "edges": 400,
+  "degree_histogram": {
+   "8": 100
+  },
+  "adjacent_common_neighbor_hist": {
+   "0": 400
+  },
+  "nonadjacent_common_neighbor_hist": {
+   "0": 2296,
+   "1": 1744,
+   "2": 476,
+   "3": 32,
+   "4": 2
+  },
+  "adjacency_spectrum": [
+   {
+    "eigenvalue": -5.38590284,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -5.0090207,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -4.81189436,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -4.50871071,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.23731865,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.14119249,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.05953632,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.71356457,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.66043991,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.58333837,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.55887844,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.48220322,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.89397268,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.73880779,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.68207659,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.56721578,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -2.52607042,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -2.12951114,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.79103262,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.65328215,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.62325527,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.46889146,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.44511258,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.15860826,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.01177736,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.93339018,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.79309611,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.78498523,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.55291339,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.26379122,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.0,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.14255026,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.27757164,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.28753068,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.37570014,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.80506897,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 1.10161732,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.34496841,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 1.42387824,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.63267164,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 1.73991976,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.7760216,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.8875108,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.0,
+    "multiplicity": 3
+   },
+   {
+    "eigenvalue": 2.2092675,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.23258993,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.31919588,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.36937235,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.71371379,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.96346689,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.05828945,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.06379687,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.2620114,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.29367643,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.29931397,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.4025825,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.78111268,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.92811155,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 4.11563785,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.18108166,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.18156066,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 8.0,
+    "multiplicity": 1
+   }
+  ],
+  "spectrum_all_multiplicity_one": false,
+  "numpy_eigenvalue_min_gap": 4.440892098500626e-16
+ },
+ "status": "verified 100 distinct isotropic lines, all 400 points load 2"
+}

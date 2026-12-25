@@ -1,0 +1,397 @@
+{
+ "candidate_id": "general2_tabu_s3005_candidate",
+ "source_raw": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\local-2covers-round5\\runs\\general2_tabu_s3005_candidate.txt",
+ "search_meta": {
+  "mode": "tabu",
+  "seed": "3005",
+  "iters": "374262",
+  "elapsed": "41.873232",
+  "I": "400"
+ },
+ "method": "C local search over line-intersection graph; I=400 iff 2-cover",
+ "size": 100,
+ "distinct": 100,
+ "load_profile": {
+  "2": 400
+ },
+ "all_loads_2": true,
+ "solution": [
+  4,
+  7,
+  8,
+  12,
+  15,
+  16,
+  24,
+  27,
+  30,
+  31,
+  37,
+  42,
+  45,
+  46,
+  52,
+  54,
+  62,
+  66,
+  67,
+  71,
+  77,
+  79,
+  82,
+  87,
+  92,
+  93,
+  103,
+  104,
+  107,
+  116,
+  117,
+  122,
+  124,
+  127,
+  129,
+  140,
+  141,
+  146,
+  149,
+  153,
+  159,
+  162,
+  166,
+  170,
+  174,
+  176,
+  178,
+  188,
+  191,
+  193,
+  199,
+  203,
+  208,
+  212,
+  213,
+  218,
+  220,
+  229,
+  230,
+  232,
+  240,
+  242,
+  251,
+  252,
+  255,
+  264,
+  265,
+  267,
+  269,
+  274,
+  277,
+  282,
+  292,
+  294,
+  296,
+  300,
+  302,
+  313,
+  314,
+  317,
+  319,
+  324,
+  325,
+  330,
+  339,
+  342,
+  348,
+  350,
+  354,
+  359,
+  360,
+  366,
+  371,
+  376,
+  377,
+  384,
+  386,
+  388,
+  393,
+  397
+ ],
+ "sha256_sorted_csv": "d9e9f7fdacfdfbf796e6be4f08cc98c2f7a10578a79e75ed5b55a39a5b304265",
+ "overlap_with_seeds": {
+  "Y0": 32,
+  "q7_m2_seed1": 21,
+  "q7_m2_seed2": 31,
+  "pseudo_min9": 18
+ },
+ "intersection_graph": {
+  "vertices": 100,
+  "edges": 400,
+  "degree_histogram": {
+   "8": 100
+  },
+  "adjacent_common_neighbor_hist": {
+   "0": 400
+  },
+  "nonadjacent_common_neighbor_hist": {
+   "0": 2296,
+   "1": 1744,
+   "2": 476,
+   "3": 32,
+   "4": 2
+  },
+  "adjacency_spectrum": [
+   {
+    "eigenvalue": -5.38590284,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -5.0090207,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -4.81189436,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -4.50871071,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.23731865,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.14119249,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.05953632,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.71356457,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.66043991,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.58333837,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -3.55887844,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.48220322,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.89397268,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.73880779,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.68207659,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.56721578,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -2.52607042,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -2.12951114,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.79103262,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.65328215,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.62325527,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.46889146,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.44511258,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -1.15860826,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.01177736,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.93339018,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.79309611,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.78498523,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.55291339,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": -0.26379122,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.0,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.14255026,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.27757164,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.28753068,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.37570014,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 0.80506897,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 1.10161732,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.34496841,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 1.42387824,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.63267164,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 1.73991976,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.7760216,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.8875108,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.0,
+    "multiplicity": 3
+   },
+   {
+    "eigenvalue": 2.2092675,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.23258993,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.31919588,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.36937235,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.71371379,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 2.96346689,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.05828945,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.06379687,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.2620114,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.29367643,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.29931397,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.4025825,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.78111268,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 3.92811155,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 4.11563785,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.18108166,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.18156066,
+    "multiplicity": 2
+   },
+   {
+    "eigenvalue": 8.0,
+    "multiplicity": 1
+   }
+  ],
+  "spectrum_all_multiplicity_one": false,
+  "numpy_eigenvalue_min_gap": 1.6653345369377348e-16
+ },
+ "status": "verified 100 distinct isotropic lines, all 400 points load 2"
+}

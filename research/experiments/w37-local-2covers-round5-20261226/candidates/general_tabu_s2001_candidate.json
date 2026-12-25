@@ -1,0 +1,549 @@
+{
+ "candidate_id": "general_tabu_s2001_candidate",
+ "source_raw": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\local-2covers-round5\\runs\\general_tabu_s2001_candidate.txt",
+ "search_meta": {
+  "mode": "tabu",
+  "seed": "2001",
+  "iters": "75209",
+  "elapsed": "15.305472",
+  "I": "400"
+ },
+ "method": "C local search over line-intersection graph; I=400 iff 2-cover",
+ "size": 100,
+ "distinct": 100,
+ "load_profile": {
+  "2": 400
+ },
+ "all_loads_2": true,
+ "solution": [
+  1,
+  7,
+  9,
+  10,
+  16,
+  17,
+  26,
+  28,
+  29,
+  31,
+  37,
+  40,
+  47,
+  48,
+  50,
+  56,
+  58,
+  60,
+  66,
+  73,
+  81,
+  83,
+  86,
+  91,
+  92,
+  96,
+  103,
+  104,
+  109,
+  110,
+  118,
+  120,
+  128,
+  130,
+  136,
+  139,
+  142,
+  147,
+  150,
+  152,
+  156,
+  159,
+  165,
+  173,
+  179,
+  181,
+  184,
+  185,
+  192,
+  196,
+  197,
+  202,
+  207,
+  209,
+  213,
+  224,
+  225,
+  228,
+  233,
+  234,
+  240,
+  243,
+  250,
+  251,
+  256,
+  257,
+  261,
+  269,
+  276,
+  279,
+  285,
+  287,
+  289,
+  293,
+  295,
+  298,
+  305,
+  308,
+  313,
+  318,
+  324,
+  326,
+  332,
+  335,
+  338,
+  341,
+  344,
+  349,
+  353,
+  357,
+  361,
+  369,
+  374,
+  377,
+  380,
+  382,
+  387,
+  391,
+  393,
+  397
+ ],
+ "sha256_sorted_csv": "250e196d919ff3914c89f26e98154001fec0beec07d788711056e4f2f17cf9ce",
+ "overlap_with_seeds": {
+  "Y0": 26,
+  "q7_m2_seed1": 18,
+  "q7_m2_seed2": 20,
+  "pseudo_min9": 29
+ },
+ "intersection_graph": {
+  "vertices": 100,
+  "edges": 400,
+  "degree_histogram": {
+   "8": 100
+  },
+  "adjacent_common_neighbor_hist": {
+   "0": 400
+  },
+  "nonadjacent_common_neighbor_hist": {
+   "0": 2356,
+   "1": 1664,
+   "2": 456,
+   "3": 72,
+   "4": 2
+  },
+  "adjacency_spectrum": [
+   {
+    "eigenvalue": -5.528636,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.99562604,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.99459079,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.8590938,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.80610438,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.79241267,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.32181993,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.25150032,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.08851327,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.0323119,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -4.02653578,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.86179945,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.55513418,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.54000659,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.47465248,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.4257271,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.32038869,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.17601308,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -3.01932392,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.94998905,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.63497771,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.6169446,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.48097872,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.28162415,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.27967491,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -2.21880973,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.93193862,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.83373503,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.75157731,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.72364974,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.65689871,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.6258278,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.49131057,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.40768079,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.39209257,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.33586503,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.20770122,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -1.10502251,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.97789911,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.91922109,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.83026157,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.72743754,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.71168652,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.50708454,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.49545177,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.39837493,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.2334489,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": -0.14906953,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.05123577,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.11375877,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.14656661,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.14677614,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.29106453,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.35444431,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.57825559,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.66814872,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.68728285,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.77438718,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 0.97264167,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.0203585,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.05008481,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.09469857,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.16827895,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.67211,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.71088316,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.75796321,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.79000813,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.93481161,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 1.97866008,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.0,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.02627277,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.10357002,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.12269967,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.16952643,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.19756858,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.20469896,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.30496261,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.34728416,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.43042379,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.4390547,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.56437124,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.59078153,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.97098013,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 2.99909469,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.10927465,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.22209489,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.4239898,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.45067916,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.49825761,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.50009364,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.52592357,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.64393018,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.78108195,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 3.7813868,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.03559879,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.19077021,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.36332665,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.41806416,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 4.56824412,
+    "multiplicity": 1
+   },
+   {
+    "eigenvalue": 8.0,
+    "multiplicity": 1
+   }
+  ],
+  "spectrum_all_multiplicity_one": true,
+  "numpy_eigenvalue_min_gap": 0.00020952469309606925
+ },
+ "status": "verified 100 distinct isotropic lines, all 400 points load 2"
+}
