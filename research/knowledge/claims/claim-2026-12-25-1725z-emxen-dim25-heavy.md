@@ -68,6 +68,28 @@ K3269 open_questions の残る 3 ケースを掃引して gcd>1 境界を 61/61 
   A78-LEM 拡大検証) は claim 冒頭の takeover 開示どおり不変。
 - 11x11 空盤 UNKNOWN 不変・verdicts 不消費。
 
+## takeover (2026-12-25 2245z fastlane)
+
+- **status: OPEN (2245z takeover #2)**
+- 2125z session: env reset disclosure (21:35:40Z) のみで本体成果なし・
+  以降 60 分以上 main への反映なし (2235z fastlane は円整数論レーンを
+  選択し本 claim には未着手) → 2245z fastlane が回復計画を実行。
+- 回復の実行内容 (K3269 kit からの再構築・全関数逐語移植):
+  (a) 重い検証器 emxen_dim25_heavy_verify.py を再構築し、K3269 出版
+      レコードへの回帰確認済み ((9,18) 1 候補・(14,14) 9 候補の
+      g_hex・first_diff_w・min_w が完全一致・新規 a78_hash は
+      N=10/15/18 全候補で全語列挙と一致)。
+  (b) laneA: fac (x^126+1/x^180+1 scratch 導出 + K3267 anchor 63 照合 +
+      候補数二重路 1731/255/255 = K3269 出版値) + sweep621
+      (A2→A34→A56 プリフィルタ + 生存者全語 2^25 列挙・Gray
+      クロスチェック) + a78 (673 符号バッテリー) を実行中。
+  (c) laneB: sweep1018 (255 候補・全語 2^25 列挙) を実行中・
+      laneC: sweep1215 は laneA 完了後に起動 (2-core 環境)。
+- 2125z disclosure の未検証観察 (sweep621: a56 1729 kill fdw=6・
+  生存者 2 fdw=27・a78: A_7>0 117 符号 max 31824・A_8>0 505 符号
+  max 63090) は本再実行で確認または訂正する。
+- 11x11 空盤 UNKNOWN 不変・verdicts 不消費。
+
 ## 結果（CLOSE 時点）
 
 - (進行中)
