@@ -26,3 +26,14 @@ claim (1125z): class-14204 battery - u62-band viable_rank 170 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## CLOSED (1125z, 2026-12-25 13:22Z)
+
+STOP_AT_WIN terminal at 4/62: 3 LOSS(2) (484178/484379 @15M,
+484570 @15M third-escalation A30/B30 @30M) + 1 WIN (199727,
+first WIN witness for class 14204, dual-service 5343+14204).
+k18cal START/recovery-START/END PASS, merge_raw 16/10 rows,
+build_verdict 4 rows 0 mismatches, fixed audit 3 PASS +
+WIN-flags only. One env reset recovered (r1 -> r2). Battery
+CLOSED. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch.
