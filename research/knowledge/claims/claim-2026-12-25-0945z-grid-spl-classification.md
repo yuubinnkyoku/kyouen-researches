@@ -1,6 +1,6 @@
 # claim 2026-12-25 0945z: grid-spl-classification
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 0945z fastlane
 - kit: research/experiments/grid-spl-classification-0945z-20261225/
 - K item: K3250-grid-spl-classification（本コミットで出版・仮番号 K3249 からの再採番: 出版直前の最新 main で 0910z セッションが K3249（grid-gen-mg-gside）を出版済みと判明）
@@ -49,3 +49,14 @@ K3245 argmax selector の gcd/ann 性質は ext 2072ケースに拡大確認
 - check.py / build.py は未実施（repo checkout を伴わない運用・慣例開示）。
 - branch/PR は作らず main に直接反映（repo方針）。
 - K番号 K3250 は出版時点の最新 main で空きを確認済み（K3249 は 0910z セッションの grid-gen-mg-gside が取得済みのため再採番）。
+
+## CLOSE
+
+- 出版コミット: 5d0da841（9ファイル）→ 1ba9cb7c（空push修正: 5d0da841 は
+  local read の戻り形状誤り（content フィールドでなく text を抽出）により
+  9ファイル全て空として push されてしまったため、正しい内容で上書きした。
+  最終状態は 1ba9cb7c。
+- fetch-back 照合: 9/9 byte-exact（remote raw == local raw・最長 resource.text 抽出）。
+- 検証: 5800ケース ALL PASS・fail 0・決定的（byte-identical 再実行2回）・stdlibのみ・約3秒。
+- K3250 は出版時点の最新 main で空き確認済み。K3249 は 0910z セッションの
+  grid-gen-mg-gside が取得済みのため再採番（log に記録）。
