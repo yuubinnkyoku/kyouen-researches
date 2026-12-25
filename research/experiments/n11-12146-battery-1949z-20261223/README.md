@@ -89,3 +89,13 @@ pins matched; merged raws 252 gate / 126 third rows;
 costchild-verdict 62 rows 0 mismatches; fixed audit 62/62 PASS.
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch.
+
+addendum-1 (0405z, 2026-12-25): 368339 third-lane 60M supplement A60/B60
+pair-identical LOSS(2) clean @42,922,436 nodes (60M cap, ttOv 38,728,132,
+legal 102). Third lane resolved; gate lane remains INDET@30M
+battery-exhausted (no gate supplement run) - the row is NOT gate-resolved
+and adjudication is the chain owner's alone. Updated: third-368339.txt,
+raw-third.txt (128 rows), costchild-verdict-12146.csv (368339 row
+third_verdict=2 @60M, gate verdict 0 unchanged, expected gate==third flag),
+output/supp/third-368339-60m.txt. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch.
