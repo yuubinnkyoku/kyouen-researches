@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "kit": "emxen-xmingen-1105z-20261225",
+    "script": "emxen_xmingen_verify.py",
+    "python": "3.12.14",
+    "n_checks": 13,
+    "all_pass": true,
+    "elapsed_sec": 1.87,
+    "deterministic": "stdlib only, fixed enumeration orders; rerun byte-identical except elapsed_sec"
+  },
+  "checks": [
+    {
+      "name": "xmingen_sweep_3_to_10",
+      "status": "PASS",
+      "data": {
+        "n_pairs": 64,
+        "all_pass": true,
+        "case_labels": {
+          "EE": 12,
+          "EE-square": 3,
+          "EE4-exception": 1,
+          "EO-col": 12,
+          "EO-rowpairs": 2,
+          "EO-tie": 2,
+          "OE-colpairs": 2,
+          "OE-row": 12,
+          "OE-tie": 2,
+          "OO": 6,
+          "OO-square": 4,
+          "OO-tie": 6
+        },
+        "failures": []
+      }
+    },
+    {
+      "name": "struct_3_4",
+      "status": "PASS",
+      "data": {
+        "case": "OE-row",
+        "class_size": 3,
+        "min_wt": 4,
+        "pairwise_inter": [
+          0
+        ]
+      }
+    },
+    {
+      "name": "struct_3_6",
+      "status": "PASS",
+      "data": {
+        "case": "OE-tie",
+        "class_size": 18,
+        "min_wt": 6,
+        "note": "K3254 anchor: E_3xE_6 min words 18 = 15 col pairs + 3 row words"
+      }
+    },
+    {
+      "name": "struct_3_5",
+      "status": "PASS",
+      "data": {
+        "case": "OO-tie",
+        "class_size": 25,
+        "min_wt": 6,
+        "col_pairs": 10,
+        "cross": 15
+      }
+    },
+    {
+      "name": "struct_5_7",
+      "status": "PASS",
+      "data": {
+        "case": "OO-tie",
+        "class_size": 56,
+        "min_wt": 10
+      }
+    },
+    {
+      "name": "struct_6_3",
+      "status": "PASS",
+      "data": {
+        "case": "EO-tie",
+        "class_size": 18,
+        "min_wt": 6,
+        "col_words": 3,
+        "row_pairs": 15
+      }
+    },
+    {
+      "name": "struct_8_3",
+      "status": "PASS",
+      "data": {
+        "case": "EO-rowpairs",
+        "class_size": 28,
+        "min_wt": 6
+      }
+    },
+    {
+      "name": "struct_3_8",
+      "status": "PASS",
+      "data": {
+        "case": "OE-colpairs",
+        "class_size": 28,
+        "min_wt": 6
+      }
+    },
+    {
+      "name": "struct_3_9",
+      "status": "PASS",
+      "data": {
+        "case": "OO",
+        "class_size": 36,
+        "min_wt": 6,
+        "note": "K3253 anchor: E_3xE_9 min words = 36 col pairs"
+      }
+    },
+    {
+      "name": "struct_4_6",
+      "status": "PASS",
+      "data": {
+        "case": "EE",
+        "class_size": 15,
+        "min_wt": 8,
+        "note": "K3256 anchor: E_4xE_6 min class = 15 col pairs"
+      }
+    },
+    {
+      "name": "struct_4_5",
+      "status": "PASS",
+      "data": {
+        "case": "EO-col",
+        "class_size": 5,
+        "min_wt": 4,
+        "pairwise_inter": [
+          0
+        ],
+        "note": "min class = single columns; trivial intersection structure (Aut bound needs next class)"
+      }
+    },
+    {
+      "name": "struct_5_5",
+      "status": "PASS",
+      "data": {
+        "case": "OO-square",
+        "class_size": 25,
+        "min_wt": 8,
+        "note": "K3255 anchor"
+      }
+    },
+    {
+      "name": "struct_6_6",
+      "status": "PASS",
+      "data": {
+        "case": "EE-square",
+        "class_size": 30,
+        "min_wt": 12,
+        "note": "K3255 anchor"
+      }
+    }
+  ]
+}
