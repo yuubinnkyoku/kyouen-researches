@@ -17,12 +17,15 @@ relations:
   - type: related
     target: K3225
     note: "境界の有限陈述の ⟸（min(m,n) = 2 なら cyclic）は K3225 の全称定理。⟹ 側が dim ≤ 24 で 51 ケースの掃引で確定（K3265+K3266+K3267+本項目）。"
+  - type: related
+    target: K3269
+    note: "本項目の open_questions「A34-LEM の w ≥ 5 拡張（未実施）」を K3269 の A56-LEM が解決（w = 5, 6・3-和ハッシュ O(N^3)・A_2 = 0 仮定不要で A_2 > 0 の 95 符号にも適用・全 673 符号で全語列挙と完全一致）。あわせて open「dim ≥ 25 の境界掃引（候補数調査から）」を K3269 が部分解決（dim 25 の 10 ケースを調査し軽い 7 ケースを掃引・境界 58/61）。本項目の出版 JSON の 569 候補 first_diff_w 分布は K3269 で PRUNE-YIELD 分析（A_w 比較は w ≤ min(W_C) で 172/176・390/393 を排除・19 アンカー再導出で写取を検証）。"
 artifacts:
   - research/experiments/emxen-cycobs-heavy-1535z-20261225/README.md
   - research/experiments/emxen-cycobs-heavy-1535z-20261225/scripts/emxen_cycobs_heavy_verify.py
   - research/experiments/emxen-cycobs-heavy-1535z-20261225/outputs/emxen_cycobs_heavy_verify.json
   - research/experiments/emxen-cycobs-heavy-1535z-20261225/outputs/emxen_cycobs_heavy_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 24 で 51/51 ケースの計算証拠に到達・一般論なし・deep-mimic 候補（A_12 = 190 まで一致する 4 本・A_24 = 91 まで一致する 3 本）の存在が低重量側だけの判別不能性を示す）。A34-LEM の w ≥ 5 拡張（triple ハッシュ O(N^3) は (6,20)/(12,14) で実行可能圏・未実施）。dim ≥ 25 の境界掃引（候補数調査から）。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
+open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 25 で 58/61 ケースまで計算証拠に拡張・K3269・一般論なし・deep-mimic 候補（A_12 = 190 まで一致する 4 本・A_24 = 91 まで一致する 3 本）の存在が低重量側だけの判別不能性を示す）。A34-LEM の w ≥ 5 拡張は K3269 の A56-LEM が w = 5, 6 を解決（A_2 = 0 仮定不要に強化・w ≥ 7 は未開拓）。dim ≥ 25 の境界掃引は K3269 が dim 25 を 7/10 掃引（残る (6,21) 1731 候補・(10,18)/(12,15) 255 候補は次回レーン）。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
 date: 2026-12-25
 session: 2026-12-25 1535z fastlane
 ---

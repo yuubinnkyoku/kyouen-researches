@@ -1,0 +1,33 @@
+emxen-a56-dim25 verify start
+[1/6] fac_verify
+  fac anchors: 14/14 match
+  fac N=72: factors=3 degs=[1, 2, 6] mult=[8]
+  fac N=96: factors=2 degs=[1, 2] mult=[32]
+  fac N=126: factors=13 degs=[1, 2, 3, 3, 6, 6, 6, 6, 6, 6, 6, 6, 6] mult=[2]
+  fac N=132: factors=5 degs=[1, 2, 10, 10, 10] mult=[4]
+  fac N=160: factors=2 degs=[1, 4] mult=[32]
+  fac N=162: factors=5 degs=[1, 2, 6, 18, 54] mult=[2]
+  fac N=180: factors=8 degs=[1, 2, 4, 4, 4, 6, 12, 12] mult=[4]
+  fac N=192: factors=2 degs=[1, 2] mult=[64]
+  fac N=196: factors=5 degs=[1, 3, 3, 21, 21] mult=[4]
+[2/6] a56lem_small
+  a56lem_small: checked=673 (a2pos_included=95 a34_regression=578) mismatches=0
+[3/6] dim25_survey_sweep
+  dim25 (3,24): N=72 cands=12 gf=12 a2kill=0 a34kill=5 a56kill=7 enum=0 matches=0 wcmin=6
+  dim25 (4,24): N=96 cands=13 gf=13 a2kill=0 a34kill=1 a56kill=5 enum=7 matches=0 wcmin=8
+  dim25 (6,21): N=126 cands=1731 gf=1731 a2kill=0 a34kill=0 a56kill=0 enum=deferred matches=deferred wcmin=6
+  dim25 (6,22): N=132 cands=12 gf=12 a2kill=0 a34kill=0 a56kill=1 enum=11 matches=0 wcmin=12
+  dim25 (8,20): N=160 cands=7 gf=7 a2kill=0 a34kill=0 a56kill=0 enum=7 matches=0 wcmin=16
+  dim25 (9,18): N=162 cands=1 gf=1 a2kill=0 a34kill=0 a56kill=0 enum=1 matches=0 wcmin=18
+  dim25 (10,18): N=180 cands=255 gf=255 a2kill=0 a34kill=0 a56kill=0 enum=deferred matches=deferred wcmin=20
+  dim25 (12,15): N=180 cands=255 gf=255 a2kill=0 a34kill=0 a56kill=0 enum=deferred matches=deferred wcmin=12
+  dim25 (12,16): N=192 cands=13 gf=13 a2kill=0 a34kill=0 a56kill=0 enum=13 matches=0 wcmin=24
+  dim25 (14,14): N=196 cands=9 gf=9 a2kill=0 a34kill=0 a56kill=0 enum=9 matches=0 wcmin=28
+[4/6] ref_cross
+  ref_cross (9,18): gray==packed True match_wc=False
+[5/6] prune_yield
+  prune_yield (6,20): total=176 cum@max=176
+  prune_yield (12,14): total=393 cum@max=393
+  prune_yield anchors: 19/19 match
+[6/6] coverage_dim25
+  coverage: dim<=25 cases=61 (d24=51 d25=10) swept=58 deferred=3
