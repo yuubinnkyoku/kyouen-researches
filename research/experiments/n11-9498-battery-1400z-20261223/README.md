@@ -132,3 +132,24 @@ battery was touched.
 - Epistemic state: 1/62 done (reused), 61 remaining; 11x11 empty
   board **UNKNOWN** (unchanged); verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (2026-12-25 01:52Z)
+
+- 62/62 terminal keys CLOSED: 61 LOSS(2) @15M + 301307 (gate battery
+  b1-b4 LOSS(2) node-exact 28,524,058 @30M; third A/B + A30/B30
+  pair-identical INDET runlimit:cap @30M — first gate-resolved /
+  third-INDET-at-cap row in this lineage, 60M supplement candidate).
+  WIN child 0; STOP_AT_WIN never fired.
+- Recovery: after the ~00:58Z host reset the 2355z-lineage session
+  re-bridged the kit (core 13 sha256-verified, 291 raws blob-sha1
+  verified), re-ran k18cal START PASS 01:06:33Z, and runner r9
+  (maxpar 2) re-measured the 4 remaining keys cold. 249468 and 23494
+  reproduced their pre-reset node counts exactly (9,196,018 /
+  2,944,712) — cross-reset determinism. k18cal END PASS 01:49:12Z.
+- Fixed audit 62 keys: PASS=61 FAIL=1 (301307 A30-result-vs-gate
+  0 vs 2 — expected flag for the new mixed-row class; audit script
+  unchanged). Merged raws 252 gate / 126 third rows;
+  costchild-verdict-9498.csv 62 rows, 0 pair mismatches, 1 escalation
+  note.
+- Epistemic state: 11x11 empty board **UNKNOWN** (unchanged); verdicts
+  NOT consumed; all rows adoption-pending scratch.

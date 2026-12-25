@@ -49,3 +49,38 @@ verdicts not consumed)
   instances should not duplicate.** In-flight batteries
   4508/4933/6126/6536/6538/7118/7626/7710/7869/9303/9355/9463/9492/
   9496 were not touched.
+
+## Closure (2355z-lineage recovery session, 2026-12-25 01:52Z)
+
+- **62/62 terminal keys CLOSED.** Final state: 61 LOSS(2) @15M + 301307
+  (gate battery b1-b4 LOSS(2) node-exact 28,524,058 @30M after 15M
+  gate pp1-4 INDET; third lane A/B + A30/B30 pair-identical INDET
+  runlimit:cap @30M, 30,000,001 nodes / ttHits 15,123,199 / ttOv
+  25,805,687). WIN child 0; STOP_AT_WIN never fired.
+- 301307 is the first gate-resolved/third-INDET-at-cap row in this
+  lineage (218829/660015/185861/274524 escalated to a resolving
+  A30/B30; 368339 was INDET on both lanes). Its third lane is a 60M
+  supplement candidate; the gate lane record is final.
+- Cross-reset determinism: the ~00:58Z host reset destroyed the
+  2025z-lineage in-flight work; the recovery runner r9 re-measured
+  249468 (gate pp1-4 node-exact 9,196,018) and 23494 (2,944,712)
+  cold, matching the pre-reset observations exactly. k18cal START
+  (01:06:33Z) and END (01:49:12Z) pins both exact (gate 2,794,769,
+  third 3,206,199 / 1,825,665 / 66,792 clean).
+- Fixed audit: done-keys=62 PASS=61 FAIL=1; the single FAIL is the
+  301307 "A30-result-vs-gate(0 vs 2)" flag — the audit script (unchanged,
+  sha-pinned) requires an escalated third to resolve to the gate
+  result and has no category for a gate-resolved/third-INDET row.
+  Disclosed as an expected flag, not a data inconsistency; the
+  verdict CSV records the row via the escalation-note path.
+- Merged raws: 252 gate rows / 126 third rows (deterministic full
+  rebuild in keys-9498.txt priority order). costchild-verdict-9498.csv:
+  62 rows, 0 pair mismatches, 1 escalation note (301307).
+- Lineage: 1400z original -> 2025z takeover (58/62) -> ~00:58Z reset
+  -> 2355z-lineage recovery (runner r9, this session) -> 62/62. The
+  0115z session re-staked at 01:14:10Z on the (then-reasonable) premise
+  that the 2355z lineage died at the reset, then yielded at 01:29:26Z
+  after this session's 249468/23494 publications; no raw conflicts.
+- Epistemic state: 11x11 empty board **UNKNOWN** (unchanged); verdicts
+  NOT consumed; all rows adoption-pending scratch; adjudication is
+  the chain owner's alone.
