@@ -1,0 +1,27 @@
+input sha256:
+  class_census.py: 37e74492508031d55669efae1926b2a66d261674ee5f333663336381ee3464e3
+  class_resolved_census.json: 4500dd15591305a49e76ca042a3464282947b519e11b1fff2629ab0f5d182d3b
+  wplane.py: 1b853576d621eb184eade523bad82195e8a15bdea5ead425289b2c018861c4d6
+  w37geo.py: f90961360b6c291da53cdd1f912e576a34a36dcfd716cececd425003eace920d
+  dual_q7_m2.json: 59970047d10a939c0dd5baf72e57ed1635b63582b50928473393c511d6eb44cc
+rebuilt census geometry for classes [1, 2, 3, 6, 9] in 27.31 s
+J = [[0, 4, 5, 1], [3, 0, 6, 1], [2, 1, 0, 0], [6, 6, 0, 0]]  (identical for all five classes)
+census line_side counts m=0..8: [1, 1, 0, 0, 12, 0, 0, 1, 1]
+census point_side counts m=0..8: [1, 0, 4, 0, 6, 0, 4, 0, 1]
+labelled covers: 60 (= 5 classes x 12)
+distinct covers by line-index set: 12
+all five classes produce the SAME 12 covers with the SAME 8-orbit subsets
+wrote output/invariant_m4_covers.json  (12 covers x 200 lines) in 27.98 s
+orbit subsets of each cover and complement:
+  c00: orbits=[0, 1, 5, 6, 9, 10, 12, 15] complement=c11
+  c01: orbits=[0, 2, 4, 6, 11, 12, 13, 15] complement=c10
+  c02: orbits=[0, 2, 4, 6, 11, 12, 14, 15] complement=c09
+  c03: orbits=[0, 2, 5, 7, 10, 13, 14, 15] complement=c08
+  c04: orbits=[0, 2, 5, 8, 10, 13, 14, 15] complement=c07
+  c05: orbits=[0, 3, 4, 7, 8, 11, 13, 14] complement=c06
+  c06: orbits=[1, 2, 5, 6, 9, 10, 12, 15] complement=c05
+  c07: orbits=[1, 3, 4, 6, 7, 9, 11, 12] complement=c04
+  c08: orbits=[1, 3, 4, 6, 8, 9, 11, 12] complement=c03
+  c09: orbits=[1, 3, 5, 7, 8, 9, 10, 13] complement=c02
+  c10: orbits=[1, 3, 5, 7, 8, 9, 10, 14] complement=c01
+  c11: orbits=[2, 3, 4, 7, 8, 11, 13, 14] complement=c00

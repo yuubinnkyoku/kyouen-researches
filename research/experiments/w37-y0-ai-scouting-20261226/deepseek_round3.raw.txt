@@ -1,0 +1,42 @@
+
+> orchestrator · deepseek-v4.1-flash-free
+> orchestrator · deepseek-v4.1-flash-free
+1. F7 Boolean Nullstellensatz certificate with Singer Reynolds reduction (best).
+
+(a) Work over F7 with variables x_p (p∈400 points), equations ∑_{p∈L}x_p=3 for all 400 lines, and x_p^2−x_p=0. Since a Boolean line sum is between 0 and 8, “≡3 mod 7” forces the exact integer value 3, so this system is exactly Q9.1, not a relaxation. Test whether the constant polynomial 1 lies in the degree-≤d truncation of the generated ideal.
+
+(b) New ingredient: nonlinear finite-field ideal membership over F7. It is not LP/SDP/spectral/mod-7 rank of A: the quadrics x_p^2−x_p encode the hypercube, and an element of the ideal is a finite, checkable nonexistence certificate. Because the Singer element g has order 25 and 25 is invertible in F7, any certificate can be Reynolds-averaged to a g-invariant certificate, so only invariant monomials need be kept.
+
+(c) Start at degree 2: total monomials in 400 variables of degree≤2 are C(402,2)=80,601; only the constant monomial is g-fixed, leaving 3,225 invariant monomials. Degree 3: C(403,3)=10,827,401 monomials, hence exactly 433,096 g-orbits. Build the sparse F7 matrix expressing invariant multiples of the 800 generators (400 linear, 400 quadratic) of degree≤3 and test whether 1 is in its column span. A degree-2 hit already proves nonexistence; otherwise degree 3 is the first real test.
+
+(d) Cost: degree 2 is seconds/minutes; degree 3 is sparse linear algebra over F7 on roughly 4.3×10^5 columns and perhaps a few million sparse rows, feasible with Wiedemann/structured elimination. Failure signal: 1 is not in the degree-≤3 span. Then the test is inconclusive, not a mathematical negative; degree 4 invariant space already has ≃43.7 million monomials.
+
+(e) Main weakness: Hilbert Nullstellensatz gives no useful degree bound; the first certificate could live at degree 50. Absence of a degree-3 certificate says little. Still, if a low-degree obstruction exists, this is the cleanest cheap way to find it.
+
+2. Couple Y0 with the four known 2-ovoids through a four-2-factor decomposition of the 100-vertex graph H.
+
+(a) Y0 (100 lines) defines an 8-regular graph H on 100 vertices and 400 edges, edges being points. Each known point 2-ovoid A_i meets every Y0-line in 2 points, so A_i selects exactly 2 incident edges at every vertex: a spanning 2-factor F_i of H. The four A_i partition the 400 edges, so H is the disjoint union of four colored 2-factors. A 3-ovoid S selects 150 edges forming a spanning 3-factor F⊂H (degree 3 at every vertex), and then must pass the 250? No: the remaining 300 GQ-lines outside Y0 must each contain 3 selected edges/points.
+
+(b) New ingredient: the Y0–A_i incidence coupling and its exact cycle-factor decomposition. The blind list uses Y0 only to discuss spread extensions and uses Y to form a 150×150 incidence matrix; it does not use the four 2-factors coming from point-side 2-ovoids.
+
+(c) First decisive object: reconstruct H, the four 2-factors F_i, their cycle-length partitions (four partitions of 100), and the treewidth/branchwidth of H. Exact computation: count edge subsets with vertex constraint ∑_{i=1}^4 deg_{F∩F_i}(v)=3 by tensor-network/cycle-transfer DP, then check the 300 non-Y0 line equations on surviving candidates.
+
+(d) Cost depends on the overlay width: if treewidth is ≤12–15, exact contraction is feasible; otherwise abort. Failure signal: high treewidth/expander-like H or more than 10^8 Y0-compatible 3-factors before the 300-line filter.
+
+(e) Main risk: H may look like an 8-regular expander with treewidth near 25–40, making DP worse than brute force; and most 3-factors may satisfy Y0 but fail the remaining 300 lines only late.
+
+3. Additive-character (F7^4) Radon dual with nonlinear point-sum disjunction.
+
+(a) Lift S to a scalar-invariant Boolean function f on F7^4\0. Its additive Fourier coefficients collapse because ∑_{λ∈F7*}ζ_7^{λt} is 6 or −1: for each projective plane P, the coefficient is 7n_P−150, where n_P=|S∩P|. The isotropic-line condition becomes the exact integer condition ∑_{P⊃L}n_P=171 for every isotropic line L (8 planes through L).
+
+(b) New ingredient: finite-field character sums plus their Möbius/inverse transform produce a nonlinear integer condition on the 400 plane counts n_P: for every point x, ∑_{P∋x}n_P=1200+49·1_S(x), i.e. 1200 or 1249, together with plane consistency n_P=∑_{x∈P}1_S(x). This is not real spectrum, LP or low moments; it is an exact cyclotomic Fourier dual.
+
+(c) Solve for 400 integers n_P∈{0,…,57}: 400 line equations ∑_{P⊃L}n_P=171 and the 400 point-sum disjunctions 1200/1249. Smallest test: compute the integer solution space of the line equations alone, then check whether any vector satisfies all point-sum disjunctions.
+
+(d) Cost: the line system can be reduced by Singer orbits/characters; the binary disjunction remains 400-way. Failure signal: huge solution family with no vector hitting only 1200/1249.
+
+(e) Main risk: this is essentially the same 400-point problem under projective duality; it may merely re-encode the original search while adding awkward integer constraints. I would fund it only as a short exploratory computation.
+
+Ranking: 1 > 2 > 3. Best: Direction 1, because its first test is cheap, exact if successful, and genuinely outside the listed blind spots.
+
+Honestly, Q9.1 is only realistically attackable this way if a surprisingly low-degree F7 Nullstellensatz certificate exists or the Y0–A_i overlay collapses to low width; otherwise these are sharp probes, not a likely solution.

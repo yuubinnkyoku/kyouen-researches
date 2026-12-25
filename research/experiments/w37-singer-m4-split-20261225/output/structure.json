@@ -1,0 +1,2786 @@
+{
+ "experiment": "w37-singer-m4-split-20261225",
+ "description": "Negative structural analysis of the 12 distinct Singer-invariant m=4 line covers of W(3,7): pairwise intersections, disjointness, relation to known 2-covers (Y0 and seeds), orbit-union obstruction, Y0 baseline graph invariants.",
+ "facts": {
+  "distinct_invariant_m4_covers": 12,
+  "labelled_covers_5_classes_x_12": 60,
+  "distinct_covers_per_class": {
+   "1": 12,
+   "2": 12,
+   "3": 12,
+   "6": 12,
+   "9": 12
+  },
+  "all_five_classes_share_the_same_12_covers": true,
+  "all_covers_are_S_invariant": true,
+  "covers_with_split": 0,
+  "covers_proven_unsplittable": 12,
+  "orbit_union_2cover_subsets_total": 0,
+  "orbit_union_subsets_checked_per_cover": 256,
+  "covers_containing_an_orbit_union_2cover": 0,
+  "disjoint_unordered_pairs_among_12_covers": 6,
+  "disjoint_pairs_are_exactly_the_6_complement_pairs": true,
+  "disjoint_pairs": [
+   [
+    "c00",
+    "c11"
+   ],
+   [
+    "c01",
+    "c10"
+   ],
+   [
+    "c02",
+    "c09"
+   ],
+   [
+    "c03",
+    "c08"
+   ],
+   [
+    "c04",
+    "c07"
+   ],
+   [
+    "c05",
+    "c06"
+   ]
+  ],
+  "complement_pairs": [
+   [
+    "c00",
+    "c11"
+   ],
+   [
+    "c01",
+    "c10"
+   ],
+   [
+    "c02",
+    "c09"
+   ],
+   [
+    "c03",
+    "c08"
+   ],
+   [
+    "c04",
+    "c07"
+   ],
+   [
+    "c05",
+    "c06"
+   ]
+  ],
+  "pairwise_intersection_histogram_offdiag": {
+   "0": 6,
+   "25": 6,
+   "100": 48,
+   "175": 6
+  },
+  "pairwise_intersections_are_unions_of_common_line_orbits": true,
+  "pairwise_intersection_sizes_are_multiples_of_25": true,
+  "known_line_side_2covers_verified_in_wplane_and_census": [
+   "Y0",
+   "seed1",
+   "seed2"
+  ],
+  "known_2cover_aliases": {
+   "Y0": [
+    "q7_m2_extend_m2"
+   ]
+  },
+  "known_2covers_s_invariant": {
+   "Y0": false,
+   "seed1": false,
+   "seed2": false
+  },
+  "known_2cover_origin_notes": "Y0=dual_q7_m2.json (K2903, CaDiCaL); q7_m2_extend_m2.json reproduces Y0; seed1/seed2 from sample_extend.py. Other length-100 witnesses in w37 outputs are point-side 2-ovoids (e.g. q7_m2_milp_*.json use point variables in wplane lines-as-rows formulation) and do not verify as line covers; not counted.",
+  "any_invariant_cover_contains_known_2cover": false,
+  "any_invariant_cover_disjoint_from_known_2cover": false,
+  "Y0_intersection_sizes_with_12_covers_sorted": [
+   46,
+   47,
+   49,
+   49,
+   50,
+   50,
+   50,
+   50,
+   51,
+   51,
+   53,
+   54
+  ],
+  "Y0_intersection_range": [
+   46,
+   54
+  ],
+  "Y0_intersection_histogram": {
+   "46": 1,
+   "47": 1,
+   "49": 2,
+   "50": 4,
+   "51": 2,
+   "53": 1,
+   "54": 1
+  },
+  "Y0_min_overlap_with_invariant_cover": 46,
+  "Y0_max_overlap_with_invariant_cover": 54,
+  "Y0_relates_directly": false,
+  "Y0_relation_detail": "No invariant cover contains or is disjoint from Y0: every |C cap Y0| is 46..54, close to the random 200-of-400 expectation 50. Since every C is S-invariant, |g^i(Y0) cap C| = |Y0 cap C| for all 25 images, so no S-image of Y0 is contained in or disjoint from any invariant cover either. Y0's own 25 S-images are all distinct and pairwise intersect in 17..100 lines (no disjoint pairs), so no union of two S-images is a 4-cover.",
+  "known_cover_S_orbit_intersections": {
+   "Y0": {
+    "orbit_size": 25,
+    "distinct_images": 25,
+    "self_intersection_with_Y": 18,
+    "intersection_with_original_over_25_images": [
+     17,
+     17,
+     17,
+     17,
+     18,
+     18,
+     18,
+     18,
+     20,
+     20,
+     20,
+     20,
+     23,
+     23,
+     23,
+     23,
+     25,
+     25,
+     29,
+     29,
+     29,
+     29,
+     30,
+     30,
+     100
+    ],
+    "self_intersection_distribution": {
+     "17": 4,
+     "18": 4,
+     "20": 4,
+     "23": 4,
+     "25": 2,
+     "29": 4,
+     "30": 2,
+     "100": 1
+    },
+    "disjoint_pairs_inside_orbit": 0,
+    "total_pairs_inside_orbit": 300
+   },
+   "seed1": {
+    "orbit_size": 25,
+    "distinct_images": 25,
+    "self_intersection_with_Y": 23,
+    "intersection_with_original_over_25_images": [
+     12,
+     12,
+     19,
+     19,
+     21,
+     21,
+     23,
+     23,
+     26,
+     26,
+     28,
+     28,
+     28,
+     28,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     34,
+     34,
+     41,
+     41,
+     100
+    ],
+    "self_intersection_distribution": {
+     "12": 2,
+     "19": 2,
+     "21": 2,
+     "23": 2,
+     "26": 2,
+     "28": 4,
+     "30": 6,
+     "34": 2,
+     "41": 2,
+     "100": 1
+    },
+    "disjoint_pairs_inside_orbit": 0,
+    "total_pairs_inside_orbit": 300
+   },
+   "seed2": {
+    "orbit_size": 25,
+    "distinct_images": 25,
+    "self_intersection_with_Y": 18,
+    "intersection_with_original_over_25_images": [
+     14,
+     14,
+     18,
+     18,
+     19,
+     19,
+     22,
+     22,
+     22,
+     22,
+     23,
+     23,
+     27,
+     27,
+     29,
+     29,
+     29,
+     29,
+     33,
+     33,
+     35,
+     35,
+     39,
+     39,
+     100
+    ],
+    "self_intersection_distribution": {
+     "14": 2,
+     "18": 2,
+     "19": 2,
+     "22": 4,
+     "23": 2,
+     "27": 2,
+     "29": 4,
+     "33": 2,
+     "35": 2,
+     "39": 2,
+     "100": 1
+    },
+    "disjoint_pairs_inside_orbit": 0,
+    "total_pairs_inside_orbit": 300
+   }
+  },
+  "disjoint_pairs_between_S_orbits_of_known_2covers": {
+   "Y0|Y0": {
+    "disjoint_pairs": 0,
+    "total_pairs": 625
+   },
+   "Y0|seed1": {
+    "disjoint_pairs": 0,
+    "total_pairs": 625
+   },
+   "Y0|seed2": {
+    "disjoint_pairs": 0,
+    "total_pairs": 625
+   },
+   "seed1|seed1": {
+    "disjoint_pairs": 0,
+    "total_pairs": 625
+   },
+   "seed1|seed2": {
+    "disjoint_pairs": 0,
+    "total_pairs": 625
+   },
+   "seed2|seed2": {
+    "disjoint_pairs": 0,
+    "total_pairs": 625
+   }
+  },
+  "psp_half_analysis": "NOT APPLICABLE: 0 of 12 covers split, so there are no 100-line halves (invariant or not) to compare with Y0 and no symplectic-map search was performed. Any subset H of C with point loads 2 is impossible by the exact orbit-count certificate in split_verdicts.json.",
+  "unique_S_invariant_spread": {
+   "orbits": [
+    3,
+    15
+   ],
+   "line_count": 50,
+   "point_load_hist": {
+    "1": 400
+   },
+   "intersections_with_12_covers": {
+    "c00": 25,
+    "c01": 25,
+    "c02": 25,
+    "c03": 25,
+    "c04": 25,
+    "c05": 25,
+    "c06": 25,
+    "c07": 25,
+    "c08": 25,
+    "c09": 25,
+    "c10": 25,
+    "c11": 25
+   },
+   "intersection_histogram": {
+    "25": 12
+   },
+   "contained_in_any_cover": false,
+   "note": "The unique S-invariant spread has 50 lines = 2 orbits. If it were contained in an S-invariant 4-cover C, C minus it would be an S-invariant 3-cover; the census line-side m=3 count is 0, so containment is impossible (and no intersection of size 50 occurs)."
+  },
+  "Y0_collinearity_graph_baseline": {
+   "vertices": 100,
+   "edges": 400,
+   "degree_distribution": {
+    "8": 100
+   },
+   "connected_components": [
+    100
+   ],
+   "spectrum_ascending_rounded_6dp": [
+    -5.657198,
+    -5.102162,
+    -5.102162,
+    -4.90594,
+    -4.852106,
+    -4.852106,
+    -4.662434,
+    -4.662434,
+    -4.490566,
+    -3.977149,
+    -3.870252,
+    -3.870252,
+    -3.429982,
+    -3.429982,
+    -3.411067,
+    -3.154797,
+    -3.122444,
+    -3.122444,
+    -2.992454,
+    -2.674752,
+    -2.674752,
+    -2.486878,
+    -2.486878,
+    -2.0,
+    -1.77108,
+    -1.77108,
+    -1.747769,
+    -1.51381,
+    -1.51381,
+    -1.482752,
+    -1.464088,
+    -1.464088,
+    -1.447896,
+    -1.434926,
+    -1.434926,
+    -1.046709,
+    -0.976377,
+    -0.976377,
+    -0.975979,
+    -0.975979,
+    -0.839505,
+    -0.839505,
+    -0.732051,
+    -0.559991,
+    -0.559991,
+    -0.545497,
+    -0.457515,
+    -0.457515,
+    -0.261762,
+    -0.261762,
+    -0.184079,
+    -0.184079,
+    0.310181,
+    0.310181,
+    0.324817,
+    0.692234,
+    0.722644,
+    0.722644,
+    0.824581,
+    0.824581,
+    1.046709,
+    1.238152,
+    1.240761,
+    1.240761,
+    1.447896,
+    1.49591,
+    1.49591,
+    1.747769,
+    1.781869,
+    1.781869,
+    1.93603,
+    1.93603,
+    2.083575,
+    2.083575,
+    2.213185,
+    2.213185,
+    2.502914,
+    2.560552,
+    2.560552,
+    2.647304,
+    2.732051,
+    2.885228,
+    2.885228,
+    3.154797,
+    3.38988,
+    3.38988,
+    3.411067,
+    3.418595,
+    3.418595,
+    3.421544,
+    3.421544,
+    3.866553,
+    3.866553,
+    4.155567,
+    4.218719,
+    4.218719,
+    4.270313,
+    4.270313,
+    4.490566,
+    8.0
+   ],
+   "adjacent_pairs": 400,
+   "common_neighbors_hist_adjacent_pairs": {
+    "0": 400
+   },
+   "common_neighbors_hist_skew_pairs": {
+    "0": 2422,
+    "1": 1592,
+    "2": 416,
+    "3": 104,
+    "4": 16
+   },
+   "note": "A 100-line 2-cover has each line meeting exactly 8 others (one per point on it), so this graph is 8-regular on 100 vertices, edges = 400."
+  },
+  "invariant_cover_collinearity_graph_degree_distributions": {
+   "c00": {
+    "24": 200
+   },
+   "c01": {
+    "24": 200
+   },
+   "c02": {
+    "24": 200
+   },
+   "c03": {
+    "24": 200
+   },
+   "c04": {
+    "24": 200
+   },
+   "c05": {
+    "24": 200
+   },
+   "c06": {
+    "24": 200
+   },
+   "c07": {
+    "24": 200
+   },
+   "c08": {
+    "24": 200
+   },
+   "c09": {
+    "24": 200
+   },
+   "c10": {
+    "24": 200
+   },
+   "c11": {
+    "24": 200
+   }
+  }
+ },
+ "cover_ids": [
+  "c00",
+  "c01",
+  "c02",
+  "c03",
+  "c04",
+  "c05",
+  "c06",
+  "c07",
+  "c08",
+  "c09",
+  "c10",
+  "c11"
+ ],
+ "cover_orbits": {
+  "c00": [
+   0,
+   1,
+   5,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  "c01": [
+   0,
+   2,
+   4,
+   6,
+   11,
+   12,
+   13,
+   15
+  ],
+  "c02": [
+   0,
+   2,
+   4,
+   6,
+   11,
+   12,
+   14,
+   15
+  ],
+  "c03": [
+   0,
+   2,
+   5,
+   7,
+   10,
+   13,
+   14,
+   15
+  ],
+  "c04": [
+   0,
+   2,
+   5,
+   8,
+   10,
+   13,
+   14,
+   15
+  ],
+  "c05": [
+   0,
+   3,
+   4,
+   7,
+   8,
+   11,
+   13,
+   14
+  ],
+  "c06": [
+   1,
+   2,
+   5,
+   6,
+   9,
+   10,
+   12,
+   15
+  ],
+  "c07": [
+   1,
+   3,
+   4,
+   6,
+   7,
+   9,
+   11,
+   12
+  ],
+  "c08": [
+   1,
+   3,
+   4,
+   6,
+   8,
+   9,
+   11,
+   12
+  ],
+  "c09": [
+   1,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10,
+   13
+  ],
+  "c10": [
+   1,
+   3,
+   5,
+   7,
+   8,
+   9,
+   10,
+   14
+  ],
+  "c11": [
+   2,
+   3,
+   4,
+   7,
+   8,
+   11,
+   13,
+   14
+  ]
+ },
+ "cover_complements": {
+  "c00": "c11",
+  "c01": "c10",
+  "c02": "c09",
+  "c03": "c08",
+  "c04": "c07",
+  "c05": "c06",
+  "c06": "c05",
+  "c07": "c04",
+  "c08": "c03",
+  "c09": "c02",
+  "c10": "c01",
+  "c11": "c00"
+ },
+ "intersection_matrix_12x12": [
+  [
+   200,
+   100,
+   100,
+   100,
+   100,
+   25,
+   175,
+   100,
+   100,
+   100,
+   100,
+   0
+  ],
+  [
+   100,
+   200,
+   175,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   25,
+   0,
+   100
+  ],
+  [
+   100,
+   175,
+   200,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   0,
+   25,
+   100
+  ],
+  [
+   100,
+   100,
+   100,
+   200,
+   175,
+   100,
+   100,
+   25,
+   0,
+   100,
+   100,
+   100
+  ],
+  [
+   100,
+   100,
+   100,
+   175,
+   200,
+   100,
+   100,
+   0,
+   25,
+   100,
+   100,
+   100
+  ],
+  [
+   25,
+   100,
+   100,
+   100,
+   100,
+   200,
+   0,
+   100,
+   100,
+   100,
+   100,
+   175
+  ],
+  [
+   175,
+   100,
+   100,
+   100,
+   100,
+   0,
+   200,
+   100,
+   100,
+   100,
+   100,
+   25
+  ],
+  [
+   100,
+   100,
+   100,
+   25,
+   0,
+   100,
+   100,
+   200,
+   175,
+   100,
+   100,
+   100
+  ],
+  [
+   100,
+   100,
+   100,
+   0,
+   25,
+   100,
+   100,
+   175,
+   200,
+   100,
+   100,
+   100
+  ],
+  [
+   100,
+   25,
+   0,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   200,
+   175,
+   100
+  ],
+  [
+   100,
+   0,
+   25,
+   100,
+   100,
+   100,
+   100,
+   100,
+   100,
+   175,
+   200,
+   100
+  ],
+  [
+   0,
+   100,
+   100,
+   100,
+   100,
+   175,
+   25,
+   100,
+   100,
+   100,
+   100,
+   200
+  ]
+ ],
+ "shared_orbit_count_matrix_12x12": [
+  [
+   8,
+   4,
+   4,
+   4,
+   4,
+   1,
+   7,
+   4,
+   4,
+   4,
+   4,
+   0
+  ],
+  [
+   4,
+   8,
+   7,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   1,
+   0,
+   4
+  ],
+  [
+   4,
+   7,
+   8,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   0,
+   1,
+   4
+  ],
+  [
+   4,
+   4,
+   4,
+   8,
+   7,
+   4,
+   4,
+   1,
+   0,
+   4,
+   4,
+   4
+  ],
+  [
+   4,
+   4,
+   4,
+   7,
+   8,
+   4,
+   4,
+   0,
+   1,
+   4,
+   4,
+   4
+  ],
+  [
+   1,
+   4,
+   4,
+   4,
+   4,
+   8,
+   0,
+   4,
+   4,
+   4,
+   4,
+   7
+  ],
+  [
+   7,
+   4,
+   4,
+   4,
+   4,
+   0,
+   8,
+   4,
+   4,
+   4,
+   4,
+   1
+  ],
+  [
+   4,
+   4,
+   4,
+   1,
+   0,
+   4,
+   4,
+   8,
+   7,
+   4,
+   4,
+   4
+  ],
+  [
+   4,
+   4,
+   4,
+   0,
+   1,
+   4,
+   4,
+   7,
+   8,
+   4,
+   4,
+   4
+  ],
+  [
+   4,
+   1,
+   0,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   8,
+   7,
+   4
+  ],
+  [
+   4,
+   0,
+   1,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   7,
+   8,
+   4
+  ],
+  [
+   0,
+   4,
+   4,
+   4,
+   4,
+   7,
+   1,
+   4,
+   4,
+   4,
+   4,
+   8
+  ]
+ ],
+ "overlap_rows": {
+  "c00": {
+   "with": {
+    "c01": 100,
+    "c02": 100,
+    "c03": 100,
+    "c04": 100,
+    "c05": 25,
+    "c06": 175,
+    "c07": 100,
+    "c08": 100,
+    "c09": 100,
+    "c10": 100,
+    "c11": 0
+   },
+   "shared_orbits": {
+    "c01": 4,
+    "c02": 4,
+    "c03": 4,
+    "c04": 4,
+    "c05": 1,
+    "c06": 7,
+    "c07": 4,
+    "c08": 4,
+    "c09": 4,
+    "c10": 4,
+    "c11": 0
+   }
+  },
+  "c01": {
+   "with": {
+    "c00": 100,
+    "c02": 175,
+    "c03": 100,
+    "c04": 100,
+    "c05": 100,
+    "c06": 100,
+    "c07": 100,
+    "c08": 100,
+    "c09": 25,
+    "c10": 0,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c02": 7,
+    "c03": 4,
+    "c04": 4,
+    "c05": 4,
+    "c06": 4,
+    "c07": 4,
+    "c08": 4,
+    "c09": 1,
+    "c10": 0,
+    "c11": 4
+   }
+  },
+  "c02": {
+   "with": {
+    "c00": 100,
+    "c01": 175,
+    "c03": 100,
+    "c04": 100,
+    "c05": 100,
+    "c06": 100,
+    "c07": 100,
+    "c08": 100,
+    "c09": 0,
+    "c10": 25,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 7,
+    "c03": 4,
+    "c04": 4,
+    "c05": 4,
+    "c06": 4,
+    "c07": 4,
+    "c08": 4,
+    "c09": 0,
+    "c10": 1,
+    "c11": 4
+   }
+  },
+  "c03": {
+   "with": {
+    "c00": 100,
+    "c01": 100,
+    "c02": 100,
+    "c04": 175,
+    "c05": 100,
+    "c06": 100,
+    "c07": 25,
+    "c08": 0,
+    "c09": 100,
+    "c10": 100,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 4,
+    "c02": 4,
+    "c04": 7,
+    "c05": 4,
+    "c06": 4,
+    "c07": 1,
+    "c08": 0,
+    "c09": 4,
+    "c10": 4,
+    "c11": 4
+   }
+  },
+  "c04": {
+   "with": {
+    "c00": 100,
+    "c01": 100,
+    "c02": 100,
+    "c03": 175,
+    "c05": 100,
+    "c06": 100,
+    "c07": 0,
+    "c08": 25,
+    "c09": 100,
+    "c10": 100,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 4,
+    "c02": 4,
+    "c03": 7,
+    "c05": 4,
+    "c06": 4,
+    "c07": 0,
+    "c08": 1,
+    "c09": 4,
+    "c10": 4,
+    "c11": 4
+   }
+  },
+  "c05": {
+   "with": {
+    "c00": 25,
+    "c01": 100,
+    "c02": 100,
+    "c03": 100,
+    "c04": 100,
+    "c06": 0,
+    "c07": 100,
+    "c08": 100,
+    "c09": 100,
+    "c10": 100,
+    "c11": 175
+   },
+   "shared_orbits": {
+    "c00": 1,
+    "c01": 4,
+    "c02": 4,
+    "c03": 4,
+    "c04": 4,
+    "c06": 0,
+    "c07": 4,
+    "c08": 4,
+    "c09": 4,
+    "c10": 4,
+    "c11": 7
+   }
+  },
+  "c06": {
+   "with": {
+    "c00": 175,
+    "c01": 100,
+    "c02": 100,
+    "c03": 100,
+    "c04": 100,
+    "c05": 0,
+    "c07": 100,
+    "c08": 100,
+    "c09": 100,
+    "c10": 100,
+    "c11": 25
+   },
+   "shared_orbits": {
+    "c00": 7,
+    "c01": 4,
+    "c02": 4,
+    "c03": 4,
+    "c04": 4,
+    "c05": 0,
+    "c07": 4,
+    "c08": 4,
+    "c09": 4,
+    "c10": 4,
+    "c11": 1
+   }
+  },
+  "c07": {
+   "with": {
+    "c00": 100,
+    "c01": 100,
+    "c02": 100,
+    "c03": 25,
+    "c04": 0,
+    "c05": 100,
+    "c06": 100,
+    "c08": 175,
+    "c09": 100,
+    "c10": 100,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 4,
+    "c02": 4,
+    "c03": 1,
+    "c04": 0,
+    "c05": 4,
+    "c06": 4,
+    "c08": 7,
+    "c09": 4,
+    "c10": 4,
+    "c11": 4
+   }
+  },
+  "c08": {
+   "with": {
+    "c00": 100,
+    "c01": 100,
+    "c02": 100,
+    "c03": 0,
+    "c04": 25,
+    "c05": 100,
+    "c06": 100,
+    "c07": 175,
+    "c09": 100,
+    "c10": 100,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 4,
+    "c02": 4,
+    "c03": 0,
+    "c04": 1,
+    "c05": 4,
+    "c06": 4,
+    "c07": 7,
+    "c09": 4,
+    "c10": 4,
+    "c11": 4
+   }
+  },
+  "c09": {
+   "with": {
+    "c00": 100,
+    "c01": 25,
+    "c02": 0,
+    "c03": 100,
+    "c04": 100,
+    "c05": 100,
+    "c06": 100,
+    "c07": 100,
+    "c08": 100,
+    "c10": 175,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 1,
+    "c02": 0,
+    "c03": 4,
+    "c04": 4,
+    "c05": 4,
+    "c06": 4,
+    "c07": 4,
+    "c08": 4,
+    "c10": 7,
+    "c11": 4
+   }
+  },
+  "c10": {
+   "with": {
+    "c00": 100,
+    "c01": 0,
+    "c02": 25,
+    "c03": 100,
+    "c04": 100,
+    "c05": 100,
+    "c06": 100,
+    "c07": 100,
+    "c08": 100,
+    "c09": 175,
+    "c11": 100
+   },
+   "shared_orbits": {
+    "c00": 4,
+    "c01": 0,
+    "c02": 1,
+    "c03": 4,
+    "c04": 4,
+    "c05": 4,
+    "c06": 4,
+    "c07": 4,
+    "c08": 4,
+    "c09": 7,
+    "c11": 4
+   }
+  },
+  "c11": {
+   "with": {
+    "c00": 0,
+    "c01": 100,
+    "c02": 100,
+    "c03": 100,
+    "c04": 100,
+    "c05": 175,
+    "c06": 25,
+    "c07": 100,
+    "c08": 100,
+    "c09": 100,
+    "c10": 100
+   },
+   "shared_orbits": {
+    "c00": 0,
+    "c01": 4,
+    "c02": 4,
+    "c03": 4,
+    "c04": 4,
+    "c05": 7,
+    "c06": 1,
+    "c07": 4,
+    "c08": 4,
+    "c09": 4,
+    "c10": 4
+   }
+  }
+ },
+ "invariant_half_obstruction": {
+  "c00": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c01": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c02": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c03": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c04": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c05": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c06": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c07": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c08": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c09": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c10": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  },
+  "c11": {
+   "orbit_subsets_with_all_point_loads_2": [],
+   "count": 0
+  }
+ },
+ "known_2covers": [
+  {
+   "name": "Y0",
+   "aliases": [
+    "q7_m2_extend_m2"
+   ],
+   "sources": [
+    {
+     "name": "Y0",
+     "path": "research/experiments/w37-3ovoid-satcl-20261205/output/dual_q7_m2.json",
+     "sha256": "59970047d10a939c0dd5baf72e57ed1635b63582b50928473393c511d6eb44cc",
+     "key": "solution"
+    },
+    {
+     "name": "q7_m2_extend_m2",
+     "path": "research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_extend_m2.json",
+     "sha256": "db728ebbceb641a4338216effb8856572b535071e15e7df312e55fc2b3faa5ba",
+     "key": "solution"
+    }
+   ],
+   "census_lines": [
+    0,
+    1,
+    8,
+    16,
+    28,
+    34,
+    42,
+    47,
+    50,
+    61,
+    63,
+    66,
+    75,
+    77,
+    79,
+    83,
+    85,
+    88,
+    93,
+    94,
+    102,
+    104,
+    106,
+    112,
+    114,
+    115,
+    125,
+    130,
+    131,
+    137,
+    138,
+    141,
+    143,
+    153,
+    154,
+    158,
+    159,
+    167,
+    168,
+    173,
+    174,
+    176,
+    184,
+    186,
+    190,
+    191,
+    199,
+    203,
+    205,
+    210,
+    213,
+    216,
+    218,
+    224,
+    226,
+    227,
+    236,
+    243,
+    244,
+    246,
+    249,
+    255,
+    256,
+    262,
+    266,
+    267,
+    270,
+    275,
+    279,
+    286,
+    287,
+    292,
+    295,
+    296,
+    303,
+    306,
+    312,
+    315,
+    316,
+    322,
+    324,
+    325,
+    332,
+    335,
+    337,
+    340,
+    348,
+    352,
+    360,
+    361,
+    365,
+    368,
+    374,
+    377,
+    380,
+    385,
+    386,
+    390,
+    397,
+    398
+   ],
+   "wplane_lines_of_primary_source": [
+    0,
+    7,
+    8,
+    16,
+    26,
+    33,
+    38,
+    44,
+    55,
+    58,
+    64,
+    66,
+    74,
+    76,
+    78,
+    82,
+    87,
+    90,
+    95,
+    98,
+    100,
+    103,
+    108,
+    116,
+    117,
+    120,
+    124,
+    128,
+    132,
+    134,
+    137,
+    143,
+    146,
+    149,
+    154,
+    159,
+    166,
+    168,
+    170,
+    171,
+    178,
+    179,
+    183,
+    188,
+    190,
+    193,
+    198,
+    202,
+    205,
+    211,
+    213,
+    221,
+    224,
+    229,
+    230,
+    232,
+    237,
+    241,
+    242,
+    247,
+    250,
+    257,
+    263,
+    264,
+    267,
+    268,
+    274,
+    276,
+    282,
+    283,
+    291,
+    293,
+    300,
+    301,
+    302,
+    309,
+    313,
+    318,
+    321,
+    326,
+    329,
+    333,
+    334,
+    338,
+    342,
+    345,
+    346,
+    355,
+    358,
+    363,
+    367,
+    368,
+    372,
+    374,
+    380,
+    385,
+    387,
+    391,
+    396,
+    397
+   ],
+   "size": 100,
+   "point_load_hist": {
+    "2": 400
+   },
+   "wplane_loads_verified": {
+    "2": 400
+   },
+   "census_loads_verified": {
+    "2": 400
+   },
+   "s_invariant": false,
+   "s_orbit_stats": {
+    "orbit_size": 25,
+    "distinct_images": 25,
+    "self_intersection_with_Y": 18,
+    "intersection_with_original_over_25_images": [
+     17,
+     17,
+     17,
+     17,
+     18,
+     18,
+     18,
+     18,
+     20,
+     20,
+     20,
+     20,
+     23,
+     23,
+     23,
+     23,
+     25,
+     25,
+     29,
+     29,
+     29,
+     29,
+     30,
+     30,
+     100
+    ],
+    "self_intersection_distribution": {
+     "17": 4,
+     "18": 4,
+     "20": 4,
+     "23": 4,
+     "25": 2,
+     "29": 4,
+     "30": 2,
+     "100": 1
+    },
+    "disjoint_pairs_inside_orbit": 0,
+    "total_pairs_inside_orbit": 300
+   },
+   "intersections_with_12_covers": [
+    {
+     "cover": "c00",
+     "size": 53,
+     "point_load_hist_of_intersection": {
+      "0": 68,
+      "1": 240,
+      "2": 92
+     }
+    },
+    {
+     "cover": "c01",
+     "size": 49,
+     "point_load_hist_of_intersection": {
+      "0": 91,
+      "1": 226,
+      "2": 83
+     }
+    },
+    {
+     "cover": "c02",
+     "size": 51,
+     "point_load_hist_of_intersection": {
+      "0": 81,
+      "1": 230,
+      "2": 89
+     }
+    },
+    {
+     "cover": "c03",
+     "size": 50,
+     "point_load_hist_of_intersection": {
+      "0": 81,
+      "1": 238,
+      "2": 81
+     }
+    },
+    {
+     "cover": "c04",
+     "size": 50,
+     "point_load_hist_of_intersection": {
+      "0": 84,
+      "1": 232,
+      "2": 84
+     }
+    },
+    {
+     "cover": "c05",
+     "size": 46,
+     "point_load_hist_of_intersection": {
+      "0": 90,
+      "1": 252,
+      "2": 58
+     }
+    },
+    {
+     "cover": "c06",
+     "size": 54,
+     "point_load_hist_of_intersection": {
+      "0": 58,
+      "1": 252,
+      "2": 90
+     }
+    },
+    {
+     "cover": "c07",
+     "size": 50,
+     "point_load_hist_of_intersection": {
+      "0": 84,
+      "1": 232,
+      "2": 84
+     }
+    },
+    {
+     "cover": "c08",
+     "size": 50,
+     "point_load_hist_of_intersection": {
+      "0": 81,
+      "1": 238,
+      "2": 81
+     }
+    },
+    {
+     "cover": "c09",
+     "size": 49,
+     "point_load_hist_of_intersection": {
+      "0": 89,
+      "1": 230,
+      "2": 81
+     }
+    },
+    {
+     "cover": "c10",
+     "size": 51,
+     "point_load_hist_of_intersection": {
+      "0": 83,
+      "1": 226,
+      "2": 91
+     }
+    },
+    {
+     "cover": "c11",
+     "size": 47,
+     "point_load_hist_of_intersection": {
+      "0": 92,
+      "1": 240,
+      "2": 68
+     }
+    }
+   ],
+   "intersection_sizes_sorted": [
+    46,
+    47,
+    49,
+    49,
+    50,
+    50,
+    50,
+    50,
+    51,
+    51,
+    53,
+    54
+   ],
+   "intersection_histogram": {
+    "46": 1,
+    "47": 1,
+    "49": 2,
+    "50": 4,
+    "51": 2,
+    "53": 1,
+    "54": 1
+   },
+   "intersection_min": 46,
+   "intersection_max": 54,
+   "contained_in_cover_ids": [],
+   "disjoint_from_cover_ids": []
+  },
+  {
+   "name": "seed1",
+   "aliases": [],
+   "sources": [
+    {
+     "name": "seed1",
+     "path": "research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_seed1.json",
+     "sha256": "350700b5380acf9723050b7d4c2b250b4a1fc3ad971827d1c8fb4abf7469214d",
+     "key": "solution"
+    }
+   ],
+   "census_lines": [
+    3,
+    4,
+    9,
+    14,
+    19,
+    21,
+    23,
+    26,
+    29,
+    35,
+    36,
+    38,
+    46,
+    47,
+    51,
+    56,
+    62,
+    63,
+    64,
+    69,
+    72,
+    75,
+    79,
+    84,
+    89,
+    94,
+    95,
+    99,
+    112,
+    116,
+    118,
+    120,
+    122,
+    129,
+    131,
+    134,
+    139,
+    142,
+    149,
+    154,
+    155,
+    159,
+    168,
+    172,
+    174,
+    177,
+    182,
+    184,
+    185,
+    190,
+    193,
+    199,
+    209,
+    211,
+    212,
+    220,
+    227,
+    228,
+    232,
+    238,
+    242,
+    243,
+    247,
+    250,
+    255,
+    257,
+    265,
+    268,
+    270,
+    280,
+    281,
+    284,
+    290,
+    293,
+    296,
+    299,
+    305,
+    307,
+    309,
+    311,
+    317,
+    327,
+    329,
+    336,
+    340,
+    341,
+    346,
+    349,
+    354,
+    357,
+    362,
+    363,
+    365,
+    366,
+    376,
+    379,
+    384,
+    389,
+    395,
+    399
+   ],
+   "wplane_lines_of_primary_source": [
+    2,
+    5,
+    12,
+    13,
+    19,
+    21,
+    22,
+    23,
+    29,
+    30,
+    37,
+    40,
+    43,
+    44,
+    51,
+    53,
+    60,
+    62,
+    68,
+    70,
+    71,
+    76,
+    80,
+    84,
+    85,
+    94,
+    100,
+    102,
+    106,
+    112,
+    115,
+    116,
+    123,
+    125,
+    128,
+    131,
+    136,
+    141,
+    153,
+    154,
+    157,
+    159,
+    167,
+    168,
+    170,
+    175,
+    176,
+    181,
+    186,
+    190,
+    199,
+    200,
+    204,
+    209,
+    213,
+    215,
+    221,
+    223,
+    226,
+    228,
+    238,
+    239,
+    248,
+    252,
+    258,
+    259,
+    260,
+    262,
+    270,
+    272,
+    276,
+    278,
+    282,
+    291,
+    295,
+    301,
+    304,
+    305,
+    311,
+    314,
+    316,
+    322,
+    324,
+    328,
+    334,
+    337,
+    347,
+    350,
+    351,
+    357,
+    359,
+    363,
+    367,
+    368,
+    374,
+    376,
+    382,
+    386,
+    398,
+    399
+   ],
+   "size": 100,
+   "point_load_hist": {
+    "2": 400
+   },
+   "wplane_loads_verified": {
+    "2": 400
+   },
+   "census_loads_verified": {
+    "2": 400
+   },
+   "s_invariant": false,
+   "s_orbit_stats": {
+    "orbit_size": 25,
+    "distinct_images": 25,
+    "self_intersection_with_Y": 23,
+    "intersection_with_original_over_25_images": [
+     12,
+     12,
+     19,
+     19,
+     21,
+     21,
+     23,
+     23,
+     26,
+     26,
+     28,
+     28,
+     28,
+     28,
+     30,
+     30,
+     30,
+     30,
+     30,
+     30,
+     34,
+     34,
+     41,
+     41,
+     100
+    ],
+    "self_intersection_distribution": {
+     "12": 2,
+     "19": 2,
+     "21": 2,
+     "23": 2,
+     "26": 2,
+     "28": 4,
+     "30": 6,
+     "34": 2,
+     "41": 2,
+     "100": 1
+    },
+    "disjoint_pairs_inside_orbit": 0,
+    "total_pairs_inside_orbit": 300
+   },
+   "intersections_with_12_covers": [
+    {
+     "cover": "c00",
+     "size": 41,
+     "point_load_hist_of_intersection": {
+      "0": 128,
+      "1": 216,
+      "2": 56
+     }
+    },
+    {
+     "cover": "c01",
+     "size": 56,
+     "point_load_hist_of_intersection": {
+      "0": 62,
+      "1": 228,
+      "2": 110
+     }
+    },
+    {
+     "cover": "c02",
+     "size": 51,
+     "point_load_hist_of_intersection": {
+      "0": 83,
+      "1": 226,
+      "2": 91
+     }
+    },
+    {
+     "cover": "c03",
+     "size": 47,
+     "point_load_hist_of_intersection": {
+      "0": 89,
+      "1": 246,
+      "2": 65
+     }
+    },
+    {
+     "cover": "c04",
+     "size": 53,
+     "point_load_hist_of_intersection": {
+      "0": 72,
+      "1": 232,
+      "2": 96
+     }
+    },
+    {
+     "cover": "c05",
+     "size": 55,
+     "point_load_hist_of_intersection": {
+      "0": 63,
+      "1": 234,
+      "2": 103
+     }
+    },
+    {
+     "cover": "c06",
+     "size": 45,
+     "point_load_hist_of_intersection": {
+      "0": 103,
+      "1": 234,
+      "2": 63
+     }
+    },
+    {
+     "cover": "c07",
+     "size": 47,
+     "point_load_hist_of_intersection": {
+      "0": 96,
+      "1": 232,
+      "2": 72
+     }
+    },
+    {
+     "cover": "c08",
+     "size": 53,
+     "point_load_hist_of_intersection": {
+      "0": 65,
+      "1": 246,
+      "2": 89
+     }
+    },
+    {
+     "cover": "c09",
+     "size": 49,
+     "point_load_hist_of_intersection": {
+      "0": 91,
+      "1": 226,
+      "2": 83
+     }
+    },
+    {
+     "cover": "c10",
+     "size": 44,
+     "point_load_hist_of_intersection": {
+      "0": 110,
+      "1": 228,
+      "2": 62
+     }
+    },
+    {
+     "cover": "c11",
+     "size": 59,
+     "point_load_hist_of_intersection": {
+      "0": 56,
+      "1": 216,
+      "2": 128
+     }
+    }
+   ],
+   "intersection_sizes_sorted": [
+    41,
+    44,
+    45,
+    47,
+    47,
+    49,
+    51,
+    53,
+    53,
+    55,
+    56,
+    59
+   ],
+   "intersection_histogram": {
+    "41": 1,
+    "44": 1,
+    "45": 1,
+    "47": 2,
+    "49": 1,
+    "51": 1,
+    "53": 2,
+    "55": 1,
+    "56": 1,
+    "59": 1
+   },
+   "intersection_min": 41,
+   "intersection_max": 59,
+   "contained_in_cover_ids": [],
+   "disjoint_from_cover_ids": []
+  },
+  {
+   "name": "seed2",
+   "aliases": [],
+   "sources": [
+    {
+     "name": "seed2",
+     "path": "research/experiments/w37-3ovoid-satcl-20261205/output/q7_m2_seed2.json",
+     "sha256": "64b6e8e86fdd769b74bb036af78b4840905091945fb4349b8116a5515fb078a3",
+     "key": "solution"
+    }
+   ],
+   "census_lines": [
+    3,
+    4,
+    10,
+    13,
+    16,
+    19,
+    23,
+    28,
+    30,
+    31,
+    38,
+    39,
+    47,
+    49,
+    51,
+    54,
+    61,
+    63,
+    69,
+    72,
+    75,
+    78,
+    79,
+    88,
+    97,
+    98,
+    99,
+    101,
+    108,
+    111,
+    114,
+    116,
+    120,
+    127,
+    133,
+    136,
+    139,
+    145,
+    149,
+    154,
+    157,
+    158,
+    162,
+    168,
+    169,
+    172,
+    182,
+    184,
+    187,
+    191,
+    195,
+    199,
+    205,
+    211,
+    217,
+    221,
+    223,
+    227,
+    229,
+    232,
+    242,
+    243,
+    247,
+    248,
+    254,
+    258,
+    265,
+    269,
+    270,
+    277,
+    278,
+    281,
+    287,
+    289,
+    297,
+    299,
+    306,
+    307,
+    310,
+    315,
+    321,
+    325,
+    326,
+    330,
+    332,
+    340,
+    343,
+    348,
+    352,
+    360,
+    363,
+    368,
+    370,
+    376,
+    379,
+    385,
+    386,
+    392,
+    396,
+    397
+   ],
+   "wplane_lines_of_primary_source": [
+    2,
+    7,
+    12,
+    13,
+    15,
+    17,
+    23,
+    28,
+    32,
+    34,
+    37,
+    39,
+    44,
+    46,
+    51,
+    55,
+    57,
+    60,
+    68,
+    69,
+    72,
+    73,
+    80,
+    84,
+    85,
+    97,
+    102,
+    103,
+    106,
+    108,
+    116,
+    117,
+    123,
+    124,
+    127,
+    129,
+    135,
+    146,
+    153,
+    154,
+    159,
+    160,
+    164,
+    168,
+    169,
+    172,
+    178,
+    179,
+    188,
+    191,
+    197,
+    201,
+    204,
+    208,
+    213,
+    214,
+    219,
+    221,
+    227,
+    230,
+    237,
+    239,
+    250,
+    252,
+    255,
+    258,
+    263,
+    264,
+    268,
+    272,
+    274,
+    276,
+    284,
+    288,
+    299,
+    301,
+    305,
+    307,
+    311,
+    312,
+    316,
+    320,
+    324,
+    327,
+    330,
+    339,
+    349,
+    350,
+    355,
+    356,
+    361,
+    363,
+    367,
+    371,
+    374,
+    376,
+    379,
+    387,
+    393,
+    396
+   ],
+   "size": 100,
+   "point_load_hist": {
+    "2": 400
+   },
+   "wplane_loads_verified": {
+    "2": 400
+   },
+   "census_loads_verified": {
+    "2": 400
+   },
+   "s_invariant": false,
+   "s_orbit_stats": {
+    "orbit_size": 25,
+    "distinct_images": 25,
+    "self_intersection_with_Y": 18,
+    "intersection_with_original_over_25_images": [
+     14,
+     14,
+     18,
+     18,
+     19,
+     19,
+     22,
+     22,
+     22,
+     22,
+     23,
+     23,
+     27,
+     27,
+     29,
+     29,
+     29,
+     29,
+     33,
+     33,
+     35,
+     35,
+     39,
+     39,
+     100
+    ],
+    "self_intersection_distribution": {
+     "14": 2,
+     "18": 2,
+     "19": 2,
+     "22": 4,
+     "23": 2,
+     "27": 2,
+     "29": 4,
+     "33": 2,
+     "35": 2,
+     "39": 2,
+     "100": 1
+    },
+    "disjoint_pairs_inside_orbit": 0,
+    "total_pairs_inside_orbit": 300
+   },
+   "intersections_with_12_covers": [
+    {
+     "cover": "c00",
+     "size": 52,
+     "point_load_hist_of_intersection": {
+      "0": 80,
+      "1": 224,
+      "2": 96
+     }
+    },
+    {
+     "cover": "c01",
+     "size": 65,
+     "point_load_hist_of_intersection": {
+      "0": 34,
+      "1": 212,
+      "2": 154
+     }
+    },
+    {
+     "cover": "c02",
+     "size": 56,
+     "point_load_hist_of_intersection": {
+      "0": 55,
+      "1": 242,
+      "2": 103
+     }
+    },
+    {
+     "cover": "c03",
+     "size": 45,
+     "point_load_hist_of_intersection": {
+      "0": 102,
+      "1": 236,
+      "2": 62
+     }
+    },
+    {
+     "cover": "c04",
+     "size": 48,
+     "point_load_hist_of_intersection": {
+      "0": 85,
+      "1": 246,
+      "2": 69
+     }
+    },
+    {
+     "cover": "c05",
+     "size": 52,
+     "point_load_hist_of_intersection": {
+      "0": 73,
+      "1": 238,
+      "2": 89
+     }
+    },
+    {
+     "cover": "c06",
+     "size": 48,
+     "point_load_hist_of_intersection": {
+      "0": 89,
+      "1": 238,
+      "2": 73
+     }
+    },
+    {
+     "cover": "c07",
+     "size": 52,
+     "point_load_hist_of_intersection": {
+      "0": 69,
+      "1": 246,
+      "2": 85
+     }
+    },
+    {
+     "cover": "c08",
+     "size": 55,
+     "point_load_hist_of_intersection": {
+      "0": 62,
+      "1": 236,
+      "2": 102
+     }
+    },
+    {
+     "cover": "c09",
+     "size": 44,
+     "point_load_hist_of_intersection": {
+      "0": 103,
+      "1": 242,
+      "2": 55
+     }
+    },
+    {
+     "cover": "c10",
+     "size": 35,
+     "point_load_hist_of_intersection": {
+      "0": 154,
+      "1": 212,
+      "2": 34
+     }
+    },
+    {
+     "cover": "c11",
+     "size": 48,
+     "point_load_hist_of_intersection": {
+      "0": 96,
+      "1": 224,
+      "2": 80
+     }
+    }
+   ],
+   "intersection_sizes_sorted": [
+    35,
+    44,
+    45,
+    48,
+    48,
+    48,
+    52,
+    52,
+    52,
+    55,
+    56,
+    65
+   ],
+   "intersection_histogram": {
+    "35": 1,
+    "44": 1,
+    "45": 1,
+    "48": 3,
+    "52": 3,
+    "55": 1,
+    "56": 1,
+    "65": 1
+   },
+   "intersection_min": 35,
+   "intersection_max": 65,
+   "contained_in_cover_ids": [],
+   "disjoint_from_cover_ids": []
+  }
+ ],
+ "line_side_orbit_subsets_by_m": {
+  "0": [
+   []
+  ],
+  "1": [
+   [
+    3,
+    15
+   ]
+  ],
+  "2": [],
+  "3": [],
+  "4": [
+   [
+    0,
+    1,
+    5,
+    6,
+    9,
+    10,
+    12,
+    15
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    11,
+    12,
+    13,
+    15
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    11,
+    12,
+    14,
+    15
+   ],
+   [
+    0,
+    2,
+    5,
+    7,
+    10,
+    13,
+    14,
+    15
+   ],
+   [
+    0,
+    2,
+    5,
+    8,
+    10,
+    13,
+    14,
+    15
+   ],
+   [
+    0,
+    3,
+    4,
+    7,
+    8,
+    11,
+    13,
+    14
+   ],
+   [
+    1,
+    2,
+    5,
+    6,
+    9,
+    10,
+    12,
+    15
+   ],
+   [
+    1,
+    3,
+    4,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   [
+    1,
+    3,
+    4,
+    6,
+    8,
+    9,
+    11,
+    12
+   ],
+   [
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    13
+   ],
+   [
+    1,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    14
+   ],
+   [
+    2,
+    3,
+    4,
+    7,
+    8,
+    11,
+    13,
+    14
+   ]
+  ],
+  "5": [],
+  "6": [],
+  "7": [
+   [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ]
+  ],
+  "8": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  ]
+ }
+}

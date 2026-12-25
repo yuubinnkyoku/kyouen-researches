@@ -1,0 +1,152 @@
+{
+ "reference_frame_P_point_indices": [
+  0,
+  2,
+  104,
+  360
+ ],
+ "Gram_GP_in_P_basis": [
+  [
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   0,
+   6,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   6,
+   0,
+   0,
+   0
+  ]
+ ],
+ "Gram_nonzero_entries": {
+  "03": 1,
+  "12": 6
+ },
+ "Y0_lines_with_nonzero_plucker_coord_in_P_basis": {
+  "(0, 1)": 91,
+  "(0, 2)": 91,
+  "(0, 3)": 84,
+  "(1, 2)": 84,
+  "(1, 3)": 91,
+  "(2, 3)": 91
+ },
+ "Y0_lines_with_both_p14_and_p23_nonzero": 84,
+ "isotropy_relation_GP14_p14_plus_GP23_p23_holds_for_all_Y0": true,
+ "diagonal_torus_lifts_per_frame_PGL_stabilizer_size": 216,
+ "random_similitude_demo": [
+  {
+   "trial": 0,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 1,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 2,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 3,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 4,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 5,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 6,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 7,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 8,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 9,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 10,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 11,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 12,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 13,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 14,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 15,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 16,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 100
+  },
+  {
+   "trial": 17,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 18,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  },
+  {
+   "trial": 19,
+   "g_maps_Y0_to_isotropic_count": 100,
+   "canonical_lift_Q_Pinv_isotropic_count": 16
+  }
+ ],
+ "demo_conclusion": "Every random symplectic g maps all 100 Y0 lines to isotropic lines, but the canonical lift Q P^-1 actually tested by frame_min_overlap2.c maps Y0 to isotropic lines only rarely; g is one of the 216 lifts per frame, and the code tests only the D=I lift."
+}

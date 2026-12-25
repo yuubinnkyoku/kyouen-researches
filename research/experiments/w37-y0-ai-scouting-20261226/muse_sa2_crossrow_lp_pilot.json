@@ -1,0 +1,18 @@
+{
+ "formulation": "Cross-row SA2-LP: x_i (300) and X_ij for all 44850 pairs; 400 row sums; 400*300 cross-row product equations sum_{j in S_p} X_jk = 2 x_k (X_kk=x_k); 134550 McCormick inequalities for all pairs.",
+ "nvar": 45150,
+ "n_x": 300,
+ "n_pair_vars": 44850,
+ "n_eq": 120400,
+ "n_ub": 134550,
+ "nnz_Aeq": 840000,
+ "nnz_Aub": 313950,
+ "nnz_total": 1153950,
+ "objective": "zero (feasibility only)",
+ "time_limit_s": 90.0,
+ "solver": "scipy.optimize.linprog(method='highs', presolve=True)",
+ "status": 1,
+ "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is Infeasible)",
+ "wall_s": 91.307,
+ "infeasible": false
+}

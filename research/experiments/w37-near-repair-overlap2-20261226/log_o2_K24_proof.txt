@@ -1,0 +1,19 @@
+seed=o2 K=24 point_clauses=10400 card_clauses=47339 total_clauses=57739 vars=2788
+dumped scratch/near-repair/cnf_o2_K24.cnf
+{
+ "seed": "o2",
+ "K": 24,
+ "solver": "cadical195",
+ "build_s": 1.416,
+ "solve_s": 4.547,
+ "vars": 2788,
+ "clauses": 57739,
+ "sat": false,
+ "stats": {
+  "restarts": 524,
+  "conflicts": 19498,
+  "decisions": 29287,
+  "propagations": 5823311
+ },
+ "proof_lines": 135230
+}

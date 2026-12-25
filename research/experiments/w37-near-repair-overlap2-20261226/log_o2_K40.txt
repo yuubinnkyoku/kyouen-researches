@@ -1,0 +1,17 @@
+seed=o2 K=40 point_clauses=10400 card_clauses=47339 total_clauses=57739 vars=2788
+{
+ "seed": "o2",
+ "K": 40,
+ "solver": "cadical195",
+ "build_s": 2.384,
+ "solve_s": 240.922,
+ "vars": 2788,
+ "clauses": 57739,
+ "sat": false,
+ "stats": {
+  "restarts": 19494,
+  "conflicts": 869349,
+  "decisions": 1207915,
+  "propagations": 164954331
+ }
+}

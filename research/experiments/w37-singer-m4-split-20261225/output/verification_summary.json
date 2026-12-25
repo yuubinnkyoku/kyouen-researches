@@ -1,0 +1,2434 @@
+{
+ "experiment": "w37-singer-m4-split-20261225",
+ "status": "ALL PASS",
+ "check_count": 483,
+ "checks": [
+  {
+   "check": "input hash unchanged: class_census.py",
+   "status": "PASS",
+   "detail": "37e74492508031d5"
+  },
+  {
+   "check": "input hash unchanged: class_resolved_census.json",
+   "status": "PASS",
+   "detail": "4500dd15591305a4"
+  },
+  {
+   "check": "input hash unchanged: wplane.py",
+   "status": "PASS",
+   "detail": "1b853576d621eb18"
+  },
+  {
+   "check": "input hash unchanged: w37geo.py",
+   "status": "PASS",
+   "detail": "f90961360b6c291d"
+  },
+  {
+   "check": "input hash unchanged: dual_q7_m2.json",
+   "status": "PASS",
+   "detail": "59970047d10a939c"
+  },
+  {
+   "check": "invariant_m4_covers.json hash matches index_map record",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "400 stored line tuples of 8 distinct point indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "every point lies on exactly 8 of the 400 stored lines",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "400 canonical points lex-sorted",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "all 400 stored lines are J-isotropic (all 28 point pairs per line checked)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "line orbits: 16 x 25 partition of 400 lines",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "point orbits: 16 x 25 partition of 400 points",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "N row/column sums are 8",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "N[k][j] recomputed from line orbits x point-orbit rep matches stored N",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "12 covers with unique ids",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "12 distinct line-index sets",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: line set equals union of its 8 line orbits [0, 1, 5, 6, 9, 10, 12, 15]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: line set equals union of its 8 line orbits [0, 2, 4, 6, 11, 12, 13, 15]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: line set equals union of its 8 line orbits [0, 2, 4, 6, 11, 12, 14, 15]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: line set equals union of its 8 line orbits [0, 2, 5, 7, 10, 13, 14, 15]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: line set equals union of its 8 line orbits [0, 2, 5, 8, 10, 13, 14, 15]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: line set equals union of its 8 line orbits [0, 3, 4, 7, 8, 11, 13, 14]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: line set equals union of its 8 line orbits [1, 2, 5, 6, 9, 10, 12, 15]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: line set equals union of its 8 line orbits [1, 3, 4, 6, 7, 9, 11, 12]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: line set equals union of its 8 line orbits [1, 3, 4, 6, 8, 9, 11, 12]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: line set equals union of its 8 line orbits [1, 3, 5, 7, 8, 9, 10, 13]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: line set equals union of its 8 line orbits [1, 3, 5, 7, 8, 9, 10, 14]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: 200 distinct valid line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: point load histogram exactly {4: 400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: line set equals union of its 8 line orbits [2, 3, 4, 7, 8, 11, 13, 14]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: orbit subset satisfies the line-side m=4 census condition",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: complement id is the set complement",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: present in all five classes",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "all 12 covers pass direct incidence and orbit checks",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: all 12 covers listed (12 distinct)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: g has order 25",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: g read back",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: g is J-symplectic",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: point permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: line permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c00 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c01 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c02 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c03 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c04 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c05 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c06 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c07 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c08 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c09 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c10 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 1: c11 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "g_1 = g_1^1 matrix identity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "g_2 = g_1^2 matrix identity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "g_3 = g_1^3 matrix identity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "g_6 = g_1^6 matrix identity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "g_9 = g_1^9 matrix identity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: all 12 covers listed (12 distinct)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: g has order 25",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: g read back",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: g is J-symplectic",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: point permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: line permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c00 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c01 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c02 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c03 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c04 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c05 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c06 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c07 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c08 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c09 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c10 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 2: c11 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: all 12 covers listed (12 distinct)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: g has order 25",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: g read back",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: g is J-symplectic",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: point permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: line permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c00 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c01 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c02 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c03 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c04 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c05 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c06 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c07 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c08 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c09 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c10 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 3: c11 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: all 12 covers listed (12 distinct)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: g has order 25",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: g read back",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: g is J-symplectic",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: point permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: line permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c00 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c01 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c02 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c03 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c04 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c05 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c06 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c07 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c08 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c09 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c10 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 6: c11 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: all 12 covers listed (12 distinct)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: g has order 25",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: g read back",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: g is J-symplectic",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: point permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: line permutation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c00 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c01 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c02 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c03 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c04 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c05 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c06 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c07 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c08 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c09 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c10 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "class 9: c11 is g_a-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: rank over Q = 8",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: kernel basis size = nullity 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c00: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: rank over Q = 7",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: kernel basis size = nullity 1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: every kernel vector vanishes on fixed positions [2, 3, 4, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: exact certificate: fixed coords [2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c01: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: rank over Q = 7",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: kernel basis size = nullity 1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: every kernel vector vanishes on fixed positions [2, 3, 4, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: exact certificate: fixed coords [2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c02: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: rank over Q = 6",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: kernel basis size = nullity 2",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: kernel vector [0, 0, 0, 0, 0, 1, -1, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: every kernel vector vanishes on fixed positions [2, 3, 4, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: exact certificate: fixed coords [2, 3, 4, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c03: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: rank over Q = 6",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: kernel basis size = nullity 2",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: kernel vector [0, 0, 0, 0, 0, 1, -1, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: every kernel vector vanishes on fixed positions [2, 3, 4, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: exact certificate: fixed coords [2, 3, 4, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c04: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: rank over Q = 6",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: kernel basis size = nullity 2",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: kernel vector [0, 0, 0, 0, 0, 0, 1, -1] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: every kernel vector vanishes on fixed positions [0, 1, 2, 5]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: exact certificate: fixed coords [0, 1, 2, 5] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c05: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: rank over Q = 8",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: kernel basis size = nullity 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c06: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: rank over Q = 8",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: kernel basis size = nullity 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c07: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: rank over Q = 8",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: kernel basis size = nullity 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c08: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: rank over Q = 7",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: kernel basis size = nullity 1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: every kernel vector vanishes on fixed positions [0, 1, 2, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: exact certificate: fixed coords [0, 1, 2, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c09: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: rank over Q = 7",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: kernel basis size = nullity 1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: every kernel vector vanishes on fixed positions [0, 1, 2, 5, 6, 7]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: exact certificate: fixed coords [0, 1, 2, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c10: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: stored M equals recomputed M[j][k]=N[orbits[k]][j]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: M row sums all 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: rank over Q = 6",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: kernel basis size = nullity 2",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: kernel vector [0, 0, 0, 0, 0, 0, 1, -1] in integer kernel",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: kernel vector sign sanity",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: kernel vectors independent",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: fixed/free orbit positions recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: every kernel vector vanishes on fixed positions [0, 1, 2, 5]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: M*1 = 4*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: M*(25/2)*1 = 50*1",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: exact certificate: fixed coords [0, 1, 2, 5] forced to 25/2, no integer u, hence no 2-cover subset of C",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: raw MILP matrix has line degree 8 and point degree 4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)",
+   "status": "PASS",
+   "detail": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  },
+  {
+   "check": "c11: saved solver statuses all INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: fresh aggregate 8-integer MILP status 2 INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: no witness halves stored",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "fresh HiGHS: 12/12 raw INFEASIBLE, 12/12 aggregate INFEASIBLE",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "verdict summary: 0 split, 12 proven infeasible, 0 unknown",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "rank histogram 8:4, 7:4, 6:4",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "min integer orbit-count L1 residual = 8 for all 12 covers (exact check in residual model below)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: solver residual witness u=[13, 12, 12, 13, 12, 12, 13, 13] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: solver residual witness u=[0, 24, 13, 13, 13, 13, 11, 13] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: solver residual witness u=[0, 24, 13, 13, 13, 13, 11, 13] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: solver residual witness u=[0, 24, 13, 13, 13, 0, 25, 12] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: solver residual witness u=[0, 24, 13, 13, 13, 0, 25, 12] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: solver residual witness u=[13, 12, 12, 0, 25, 13, 0, 25] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: solver residual witness u=[12, 14, 12, 12, 12, 12, 12, 14] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: solver residual witness u=[13, 12, 12, 13, 12, 13, 12, 13] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: solver residual witness u=[13, 12, 12, 13, 12, 13, 12, 13] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: solver residual witness u=[13, 13, 12, 0, 25, 13, 12, 12] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: solver residual witness u=[13, 13, 12, 0, 25, 13, 12, 12] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: solver residual witness u=[13, 12, 12, 0, 25, 13, 0, 25] has exact L1=8 and sum u=100",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "T^T J0 T = J over GF(7)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "stored J0 equals wplane form and differs from census J",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "stored T reproduced by generic symplectic basis construction",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "census<->wplane line permutation is bijective and inverse",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "fixed-line count matches",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "census->wplane point map bijective",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "point map = y=canon(T p)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: 100 distinct wplane line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: wplane point loads {2:400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: census point loads {2:400} after explicit T translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "q7_m2_extend_m2: 100 distinct wplane line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "q7_m2_extend_m2: wplane point loads {2:400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "q7_m2_extend_m2: census point loads {2:400} after explicit T translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: 100 distinct wplane line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: wplane point loads {2:400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: census point loads {2:400} after explicit T translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: 100 distinct wplane line indices",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: wplane point loads {2:400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: census point loads {2:400} after explicit T translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "3 distinct known line-side 2-covers (Y0=extend_m2, seed1, seed2)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "structure lists 3 canonical known covers",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: stored census_lines match independent translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: size/loads recorded",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: intersections with 12 covers recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: intersection min/max/sorted match",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: contained in none, disjoint from none",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: every |C cap Y| strictly between 0 and 100: [46, 47, 49, 49, 50, 50, 50, 50, 51, 51, 53, 54]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: not S-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: |gY cap Y| = 18 recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: gY != Y",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: stored census_lines match independent translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: size/loads recorded",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: intersections with 12 covers recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: intersection min/max/sorted match",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: contained in none, disjoint from none",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: every |C cap Y| strictly between 0 and 100: [41, 44, 45, 47, 47, 49, 51, 53, 53, 55, 56, 59]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: not S-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: |gY cap Y| = 23 recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed1: gY != Y",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: stored census_lines match independent translation",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: size/loads recorded",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: intersections with 12 covers recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: intersection min/max/sorted match",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: contained in none, disjoint from none",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: every |C cap Y| strictly between 0 and 100: [35, 44, 45, 48, 48, 48, 52, 52, 52, 55, 56, 65]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: not S-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: |gY cap Y| = 18 recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "seed2: gY != Y",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: exactly 2 Y0-lines through every point",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0 collinearity graph is 8-regular",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0 graph invariants: 400 edges, 8-regular, connected",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0: adjacent line pairs have 0 common neighbours",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0 skew-pair common-neighbour histogram recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0 adjacent-pair common-neighbour histogram recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "12x12 line-intersection matrix recomputed",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "every intersection size = 25 * shared line orbits",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "pairwise intersection histogram {0:6,25:6,100:48,175:6}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "disjoint pairs are exactly the 6 complement pairs",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c00: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c01: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c02: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c03: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c04: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c05: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c06: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c07: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c08: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c09: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c10: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "c11: no S-invariant subset of C (out of 256) is a 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "orbit-union 2-cover subsets total 0",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "unique S-invariant spread: 50 lines, point loads {1:400}",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "spread meets every invariant m=4 cover in exactly 25 lines (never contained)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "Y0 intersections with 12 covers sorted [46,47,49,49,50,50,50,50,51,51,53,54]",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "no invariant cover contains or is disjoint from a known 2-cover",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "recorded known covers non-S-invariant",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "each known cover has 25 distinct S-images",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "no disjoint pairs among the S-orbits of Y0/seed1/seed2 (225 pair types, 625 pairs each)",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "check": "PSp half analysis recorded not applicable (no halves)",
+   "status": "PASS",
+   "detail": ""
+  }
+ ],
+ "environment": {
+  "python": "3.12.13",
+  "numpy": "2.5.1",
+  "scipy": "1.18.0",
+  "sympy": "1.14.0"
+ },
+ "output_sha256": {
+  "invariant_m4_covers.json": "f6f22ad675a6f51d73e5ebe9cefc455a6f1a17573b57b595fa697cd89a963eb3",
+  "index_map.json": "b2fc67b3afaaabfe9777004c44d7512fe87332bea9f6e0db8248134bcd021411",
+  "split_verdicts.json": "1e2242fb216493094e8e2bd88090985dd387fd175c3f5d8b67730f339f2c6205",
+  "structure.json": "31487ba87508508c7a07d16e574b86c6b2a014249346d6dd8abe613f5bab9116"
+ }
+}

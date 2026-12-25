@@ -1,0 +1,59 @@
+== 1. Fresh geometry from coordinates over F_7 ==
+PASS: 400 points, 400 isotropic lines (8 pts, point degree 8),
+      Y0 = 100 lines from dual_q7_m2.json, every point on exactly 2 lines.
+      frame_data.txt agrees exactly with fresh coordinate geometry.
+
+== 2. Fixed frame P=(0,2,104,360), lines {0,7,16,329} in Y0 ==
+  line 0 in Y0 contains points 0,2: isotropic=True
+  line 7 in Y0 contains points 0,104: isotropic=True
+  line 16 in Y0 contains points 2,360: isotropic=True
+  line 329 in Y0 contains points 104,360: isotropic=True
+PASS: P invertible, four frame sides are isotropic lines of Y0.
+
+== 3. Prior canonical-slice best M (overlap 3) ==
+M3 = [[3, 4, 0, 1], [3, 4, 6, 0], [3, 3, 0, 1], [4, 4, 6, 0]]
+det=1, M^T J M = 1 J (PSp), projective order=4, matrix order=8
+all 100 images isotropic; image is a 2-cover; overlap=3; shared lines=[117, 137, 302] (all three pairwise skew)
+PASS: prior witness is genuine PSp overlap-3, but only canonical-slice minimum.
+
+== 4. All overlap-2, overlap-3 and stabilizer elements from full GSp run ==
+overlap 2: 32 GSp matrices, classes={'PSp': 32}, all valid 2-covers; 2 distinct projective images, each represented 16 times.
+  image 1: shared lines=[103, 117], pairwise-all-skew=True, representative M=[[1, 6, 0, 0], [0, 1, 1, 1], [4, 1, 0, 5], [5, 3, 3, 3]], c=2, proj_order=12, matrix_order=24
+  image 2: shared lines=[103, 117], pairwise-all-skew=True, representative M=[[6, 1, 6, 1], [1, 1, 0, 0], [0, 4, 4, 3], [0, 4, 6, 3]], c=2, proj_order=8, matrix_order=48
+overlap 3: 256 GSp matrices, classes={'PSp': 256}, all valid 2-covers; 16 distinct projective images, each represented 16 times.
+  image 1: shared lines=[117, 146, 374], pairwise-all-skew=True, representative M=[[2, 2, 6, 1], [0, 3, 0, 5], [5, 1, 3, 4], [2, 5, 0, 5]], c=4, proj_order=12, matrix_order=24
+  image 2: shared lines=[103, 146, 149], pairwise-all-skew=True, representative M=[[2, 3, 1, 1], [1, 6, 0, 0], [1, 4, 0, 0], [0, 2, 3, 1]], c=2, proj_order=12, matrix_order=24
+  image 3: shared lines=[117, 146, 329], pairwise-all-skew=True, representative M=[[6, 3, 0, 0], [1, 0, 3, 1], [1, 1, 4, 5], [6, 4, 5, 4]], c=4, proj_order=14, matrix_order=84
+  image 4: shared lines=[117, 302, 334], pairwise-all-skew=True, representative M=[[2, 5, 6, 1], [1, 3, 4, 3], [6, 1, 2, 6], [4, 5, 3, 6]], c=4, proj_order=12, matrix_order=24
+  image 5: shared lines=[117, 146, 154], pairwise-all-skew=True, representative M=[[6, 4, 0, 0], [1, 6, 4, 1], [6, 2, 5, 0], [4, 1, 2, 4]], c=2, proj_order=14, matrix_order=84
+  image 6: shared lines=[103, 146, 242], pairwise-all-skew=True, representative M=[[3, 1, 5, 1], [2, 2, 2, 6], [5, 1, 3, 5], [2, 3, 4, 1]], c=2, proj_order=12, matrix_order=24
+  image 7: shared lines=[103, 302, 342], pairwise-all-skew=True, representative M=[[2, 1, 3, 1], [2, 1, 4, 6], [4, 5, 6, 6], [3, 2, 3, 5]], c=1, proj_order=14, matrix_order=14
+  image 8: shared lines=[16, 103, 146], pairwise-all-skew=True, representative M=[[3, 0, 6, 1], [1, 1, 0, 0], [5, 5, 3, 4], [1, 0, 2, 0]], c=2, proj_order=14, matrix_order=84
+  image 9: shared lines=[78, 103, 302], pairwise-all-skew=True, representative M=[[3, 2, 3, 1], [6, 3, 0, 0], [1, 4, 5, 4], [6, 6, 3, 4]], c=2, proj_order=25, matrix_order=150
+  image 10: shared lines=[103, 178, 302], pairwise-all-skew=True, representative M=[[5, 3, 2, 1], [5, 4, 0, 0], [0, 5, 3, 5], [5, 6, 2, 2]], c=4, proj_order=14, matrix_order=42
+  image 11: shared lines=[7, 103, 146], pairwise-all-skew=True, representative M=[[0, 4, 0, 0], [4, 1, 6, 0], [6, 2, 0, 1], [6, 4, 3, 0]], c=4, proj_order=12, matrix_order=24
+  image 12: shared lines=[117, 263, 302], pairwise-all-skew=True, representative M=[[2, 1, 6, 1], [2, 4, 2, 5], [1, 6, 3, 3], [3, 4, 5, 5]], c=4, proj_order=14, matrix_order=42
+  image 13: shared lines=[117, 146, 355], pairwise-all-skew=True, representative M=[[4, 3, 0, 1], [0, 6, 0, 2], [5, 1, 2, 5], [4, 2, 6, 2]], c=1, proj_order=14, matrix_order=28
+  image 14: shared lines=[103, 264, 302], pairwise-all-skew=True, representative M=[[1, 1, 3, 1], [1, 2, 2, 3], [3, 4, 2, 1], [5, 2, 0, 3]], c=4, proj_order=8, matrix_order=24
+  image 15: shared lines=[117, 137, 302], pairwise-all-skew=True, representative M=[[3, 4, 0, 1], [3, 4, 6, 0], [3, 3, 0, 1], [4, 4, 6, 0]], c=1, proj_order=4, matrix_order=8
+  image 16: shared lines=[108, 117, 302], pairwise-all-skew=True, representative M=[[0, 3, 0, 1], [1, 0, 0, 0], [1, 1, 0, 4], [5, 3, 4, 1]], c=4, proj_order=12, matrix_order=24
+  prior M3 image is one of these 16 images; all shared triples are pairwise skew.
+overlap 4: 1792 GSp matrices, classes={'PSp': 896, 'outer_GSp': 896}, all valid 2-covers; 112 distinct projective images, each represented 16 times.
+  shared 4-line configurations by number of intersecting pairs: {0: 1536, 1: 256}
+  first image: shared lines=[0, 66, 132, 171], M=[[5, 0, 0, 1], [6, 0, 0, 3], [1, 3, 5, 4], [6, 1, 3, 1]], c=1, proj_order=25, matrix_order=50
+  outer overlap-4 representative: M=[[4, 0, 6, 1], [4, 4, 0, 0], [4, 4, 6, 1], [5, 1, 6, 0]], c=3, proj_order=14, matrix_order=84, shared=[211, 229, 250, 342]
+PASS: all 32 overlap-2 witnesses independently verified; shared pairs are skew.
+stabilizer H = {M in GSp: M(Y0)=Y0}: |H|=16, all PSp, closed under multiplication;
+  projective orders in H: {1: 1, 2: 9, 4: 2, 8: 4}; contains identity=True
+PASS: |Stab_GSp(Y0)|=16 (not 1); every stabilizer element verified to map Y0 onto itself.
+
+== 5. Full GSp histogram and group-order checks ==
+|GSp(4,7) image|=|Sp(4,7)|=276,595,200; |PSp(4,7)|=138,297,600; frames*|K|=7,683,200*36=276,595,200
+sum(all)=276,595,200; sum(PSp)=138,297,600; sum(outer)=138,297,600
+all counts divisible by 16: YES; PSp+outer partition equals all: YES
+minimum overlap: all=2, PSp=2, outer=4; counts at min: all[2]=32, PSp[2]=32, outer[4]=896
+means: all=25.0, PSp=25.0, outer=25.0 (all exactly 25)
+overlap-100 count=16 = |Stab|; distinct GSp images=|GSp|/16=17,287,200; PSp orbit=8,643,600; outer orbit=8,643,600
+PASS: histogram totals = group orders, partition, mean 25, divisibility 16.
+
+ALL INDEPENDENT CHECKS PASSED

@@ -1,0 +1,488 @@
+verify_all start: environment python 3.12.13 numpy 2.5.1 scipy 1.18.0 sympy 1.14.0
+-- split verdicts / exact certificates
+-- index map and known covers
+-- structure summary
+PASS 001 input hash unchanged: class_census.py
+PASS 002 input hash unchanged: class_resolved_census.json
+PASS 003 input hash unchanged: wplane.py
+PASS 004 input hash unchanged: w37geo.py
+PASS 005 input hash unchanged: dual_q7_m2.json
+PASS 006 invariant_m4_covers.json hash matches index_map record
+PASS 007 400 stored line tuples of 8 distinct point indices
+PASS 008 every point lies on exactly 8 of the 400 stored lines
+PASS 009 400 canonical points lex-sorted
+PASS 010 all 400 stored lines are J-isotropic (all 28 point pairs per line checked)
+PASS 011 line orbits: 16 x 25 partition of 400 lines
+PASS 012 point orbits: 16 x 25 partition of 400 points
+PASS 013 N row/column sums are 8
+PASS 014 N[k][j] recomputed from line orbits x point-orbit rep matches stored N
+PASS 015 12 covers with unique ids
+PASS 016 12 distinct line-index sets
+PASS 017 c00: 200 distinct valid line indices
+PASS 018 c00: point load histogram exactly {4: 400}
+PASS 019 c00: line set equals union of its 8 line orbits [0, 1, 5, 6, 9, 10, 12, 15]
+PASS 020 c00: orbit subset satisfies the line-side m=4 census condition
+PASS 021 c00: complement id is the set complement
+PASS 022 c00: present in all five classes
+PASS 023 c01: 200 distinct valid line indices
+PASS 024 c01: point load histogram exactly {4: 400}
+PASS 025 c01: line set equals union of its 8 line orbits [0, 2, 4, 6, 11, 12, 13, 15]
+PASS 026 c01: orbit subset satisfies the line-side m=4 census condition
+PASS 027 c01: complement id is the set complement
+PASS 028 c01: present in all five classes
+PASS 029 c02: 200 distinct valid line indices
+PASS 030 c02: point load histogram exactly {4: 400}
+PASS 031 c02: line set equals union of its 8 line orbits [0, 2, 4, 6, 11, 12, 14, 15]
+PASS 032 c02: orbit subset satisfies the line-side m=4 census condition
+PASS 033 c02: complement id is the set complement
+PASS 034 c02: present in all five classes
+PASS 035 c03: 200 distinct valid line indices
+PASS 036 c03: point load histogram exactly {4: 400}
+PASS 037 c03: line set equals union of its 8 line orbits [0, 2, 5, 7, 10, 13, 14, 15]
+PASS 038 c03: orbit subset satisfies the line-side m=4 census condition
+PASS 039 c03: complement id is the set complement
+PASS 040 c03: present in all five classes
+PASS 041 c04: 200 distinct valid line indices
+PASS 042 c04: point load histogram exactly {4: 400}
+PASS 043 c04: line set equals union of its 8 line orbits [0, 2, 5, 8, 10, 13, 14, 15]
+PASS 044 c04: orbit subset satisfies the line-side m=4 census condition
+PASS 045 c04: complement id is the set complement
+PASS 046 c04: present in all five classes
+PASS 047 c05: 200 distinct valid line indices
+PASS 048 c05: point load histogram exactly {4: 400}
+PASS 049 c05: line set equals union of its 8 line orbits [0, 3, 4, 7, 8, 11, 13, 14]
+PASS 050 c05: orbit subset satisfies the line-side m=4 census condition
+PASS 051 c05: complement id is the set complement
+PASS 052 c05: present in all five classes
+PASS 053 c06: 200 distinct valid line indices
+PASS 054 c06: point load histogram exactly {4: 400}
+PASS 055 c06: line set equals union of its 8 line orbits [1, 2, 5, 6, 9, 10, 12, 15]
+PASS 056 c06: orbit subset satisfies the line-side m=4 census condition
+PASS 057 c06: complement id is the set complement
+PASS 058 c06: present in all five classes
+PASS 059 c07: 200 distinct valid line indices
+PASS 060 c07: point load histogram exactly {4: 400}
+PASS 061 c07: line set equals union of its 8 line orbits [1, 3, 4, 6, 7, 9, 11, 12]
+PASS 062 c07: orbit subset satisfies the line-side m=4 census condition
+PASS 063 c07: complement id is the set complement
+PASS 064 c07: present in all five classes
+PASS 065 c08: 200 distinct valid line indices
+PASS 066 c08: point load histogram exactly {4: 400}
+PASS 067 c08: line set equals union of its 8 line orbits [1, 3, 4, 6, 8, 9, 11, 12]
+PASS 068 c08: orbit subset satisfies the line-side m=4 census condition
+PASS 069 c08: complement id is the set complement
+PASS 070 c08: present in all five classes
+PASS 071 c09: 200 distinct valid line indices
+PASS 072 c09: point load histogram exactly {4: 400}
+PASS 073 c09: line set equals union of its 8 line orbits [1, 3, 5, 7, 8, 9, 10, 13]
+PASS 074 c09: orbit subset satisfies the line-side m=4 census condition
+PASS 075 c09: complement id is the set complement
+PASS 076 c09: present in all five classes
+PASS 077 c10: 200 distinct valid line indices
+PASS 078 c10: point load histogram exactly {4: 400}
+PASS 079 c10: line set equals union of its 8 line orbits [1, 3, 5, 7, 8, 9, 10, 14]
+PASS 080 c10: orbit subset satisfies the line-side m=4 census condition
+PASS 081 c10: complement id is the set complement
+PASS 082 c10: present in all five classes
+PASS 083 c11: 200 distinct valid line indices
+PASS 084 c11: point load histogram exactly {4: 400}
+PASS 085 c11: line set equals union of its 8 line orbits [2, 3, 4, 7, 8, 11, 13, 14]
+PASS 086 c11: orbit subset satisfies the line-side m=4 census condition
+PASS 087 c11: complement id is the set complement
+PASS 088 c11: present in all five classes
+PASS 089 all 12 covers pass direct incidence and orbit checks
+PASS 090 class 1: all 12 covers listed (12 distinct)
+PASS 091 class 1: g has order 25
+PASS 092 class 1: g read back
+PASS 093 class 1: g is J-symplectic
+PASS 094 class 1: point permutation
+PASS 095 class 1: line permutation
+PASS 096 class 1: c00 is g_a-invariant
+PASS 097 class 1: c01 is g_a-invariant
+PASS 098 class 1: c02 is g_a-invariant
+PASS 099 class 1: c03 is g_a-invariant
+PASS 100 class 1: c04 is g_a-invariant
+PASS 101 class 1: c05 is g_a-invariant
+PASS 102 class 1: c06 is g_a-invariant
+PASS 103 class 1: c07 is g_a-invariant
+PASS 104 class 1: c08 is g_a-invariant
+PASS 105 class 1: c09 is g_a-invariant
+PASS 106 class 1: c10 is g_a-invariant
+PASS 107 class 1: c11 is g_a-invariant
+PASS 108 g_1 = g_1^1 matrix identity
+PASS 109 g_2 = g_1^2 matrix identity
+PASS 110 g_3 = g_1^3 matrix identity
+PASS 111 g_6 = g_1^6 matrix identity
+PASS 112 g_9 = g_1^9 matrix identity
+PASS 113 class 2: all 12 covers listed (12 distinct)
+PASS 114 class 2: g has order 25
+PASS 115 class 2: g read back
+PASS 116 class 2: g is J-symplectic
+PASS 117 class 2: point permutation
+PASS 118 class 2: line permutation
+PASS 119 class 2: c00 is g_a-invariant
+PASS 120 class 2: c01 is g_a-invariant
+PASS 121 class 2: c02 is g_a-invariant
+PASS 122 class 2: c03 is g_a-invariant
+PASS 123 class 2: c04 is g_a-invariant
+PASS 124 class 2: c05 is g_a-invariant
+PASS 125 class 2: c06 is g_a-invariant
+PASS 126 class 2: c07 is g_a-invariant
+PASS 127 class 2: c08 is g_a-invariant
+PASS 128 class 2: c09 is g_a-invariant
+PASS 129 class 2: c10 is g_a-invariant
+PASS 130 class 2: c11 is g_a-invariant
+PASS 131 class 3: all 12 covers listed (12 distinct)
+PASS 132 class 3: g has order 25
+PASS 133 class 3: g read back
+PASS 134 class 3: g is J-symplectic
+PASS 135 class 3: point permutation
+PASS 136 class 3: line permutation
+PASS 137 class 3: c00 is g_a-invariant
+PASS 138 class 3: c01 is g_a-invariant
+PASS 139 class 3: c02 is g_a-invariant
+PASS 140 class 3: c03 is g_a-invariant
+PASS 141 class 3: c04 is g_a-invariant
+PASS 142 class 3: c05 is g_a-invariant
+PASS 143 class 3: c06 is g_a-invariant
+PASS 144 class 3: c07 is g_a-invariant
+PASS 145 class 3: c08 is g_a-invariant
+PASS 146 class 3: c09 is g_a-invariant
+PASS 147 class 3: c10 is g_a-invariant
+PASS 148 class 3: c11 is g_a-invariant
+PASS 149 class 6: all 12 covers listed (12 distinct)
+PASS 150 class 6: g has order 25
+PASS 151 class 6: g read back
+PASS 152 class 6: g is J-symplectic
+PASS 153 class 6: point permutation
+PASS 154 class 6: line permutation
+PASS 155 class 6: c00 is g_a-invariant
+PASS 156 class 6: c01 is g_a-invariant
+PASS 157 class 6: c02 is g_a-invariant
+PASS 158 class 6: c03 is g_a-invariant
+PASS 159 class 6: c04 is g_a-invariant
+PASS 160 class 6: c05 is g_a-invariant
+PASS 161 class 6: c06 is g_a-invariant
+PASS 162 class 6: c07 is g_a-invariant
+PASS 163 class 6: c08 is g_a-invariant
+PASS 164 class 6: c09 is g_a-invariant
+PASS 165 class 6: c10 is g_a-invariant
+PASS 166 class 6: c11 is g_a-invariant
+PASS 167 class 9: all 12 covers listed (12 distinct)
+PASS 168 class 9: g has order 25
+PASS 169 class 9: g read back
+PASS 170 class 9: g is J-symplectic
+PASS 171 class 9: point permutation
+PASS 172 class 9: line permutation
+PASS 173 class 9: c00 is g_a-invariant
+PASS 174 class 9: c01 is g_a-invariant
+PASS 175 class 9: c02 is g_a-invariant
+PASS 176 class 9: c03 is g_a-invariant
+PASS 177 class 9: c04 is g_a-invariant
+PASS 178 class 9: c05 is g_a-invariant
+PASS 179 class 9: c06 is g_a-invariant
+PASS 180 class 9: c07 is g_a-invariant
+PASS 181 class 9: c08 is g_a-invariant
+PASS 182 class 9: c09 is g_a-invariant
+PASS 183 class 9: c10 is g_a-invariant
+PASS 184 class 9: c11 is g_a-invariant
+PASS 185 c00: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 186 c00: M row sums all 4
+PASS 187 c00: rank over Q = 8
+PASS 188 c00: kernel basis size = nullity 0
+PASS 189 c00: kernel vectors independent
+PASS 190 c00: fixed/free orbit positions recomputed
+PASS 191 c00: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]
+PASS 192 c00: M*1 = 4*1
+PASS 193 c00: M*(25/2)*1 = 50*1
+PASS 194 c00: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 195 c00: raw MILP matrix has line degree 8 and point degree 4
+PASS 196 c00: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 197 c00: saved solver statuses all INFEASIBLE
+PASS 198 c00: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 199 c00: no witness halves stored
+PASS 200 c01: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 201 c01: M row sums all 4
+PASS 202 c01: rank over Q = 7
+PASS 203 c01: kernel basis size = nullity 1
+PASS 204 c01: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel
+PASS 205 c01: kernel vector sign sanity
+PASS 206 c01: kernel vectors independent
+PASS 207 c01: fixed/free orbit positions recomputed
+PASS 208 c01: every kernel vector vanishes on fixed positions [2, 3, 4, 5, 6, 7]
+PASS 209 c01: M*1 = 4*1
+PASS 210 c01: M*(25/2)*1 = 50*1
+PASS 211 c01: exact certificate: fixed coords [2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 212 c01: raw MILP matrix has line degree 8 and point degree 4
+PASS 213 c01: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 214 c01: saved solver statuses all INFEASIBLE
+PASS 215 c01: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 216 c01: no witness halves stored
+PASS 217 c02: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 218 c02: M row sums all 4
+PASS 219 c02: rank over Q = 7
+PASS 220 c02: kernel basis size = nullity 1
+PASS 221 c02: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel
+PASS 222 c02: kernel vector sign sanity
+PASS 223 c02: kernel vectors independent
+PASS 224 c02: fixed/free orbit positions recomputed
+PASS 225 c02: every kernel vector vanishes on fixed positions [2, 3, 4, 5, 6, 7]
+PASS 226 c02: M*1 = 4*1
+PASS 227 c02: M*(25/2)*1 = 50*1
+PASS 228 c02: exact certificate: fixed coords [2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 229 c02: raw MILP matrix has line degree 8 and point degree 4
+PASS 230 c02: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 231 c02: saved solver statuses all INFEASIBLE
+PASS 232 c02: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 233 c02: no witness halves stored
+PASS 234 c03: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 235 c03: M row sums all 4
+PASS 236 c03: rank over Q = 6
+PASS 237 c03: kernel basis size = nullity 2
+PASS 238 c03: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel
+PASS 239 c03: kernel vector sign sanity
+PASS 240 c03: kernel vector [0, 0, 0, 0, 0, 1, -1, 0] in integer kernel
+PASS 241 c03: kernel vector sign sanity
+PASS 242 c03: kernel vectors independent
+PASS 243 c03: fixed/free orbit positions recomputed
+PASS 244 c03: every kernel vector vanishes on fixed positions [2, 3, 4, 7]
+PASS 245 c03: M*1 = 4*1
+PASS 246 c03: M*(25/2)*1 = 50*1
+PASS 247 c03: exact certificate: fixed coords [2, 3, 4, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 248 c03: raw MILP matrix has line degree 8 and point degree 4
+PASS 249 c03: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 250 c03: saved solver statuses all INFEASIBLE
+PASS 251 c03: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 252 c03: no witness halves stored
+PASS 253 c04: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 254 c04: M row sums all 4
+PASS 255 c04: rank over Q = 6
+PASS 256 c04: kernel basis size = nullity 2
+PASS 257 c04: kernel vector [1, -1, 0, 0, 0, 0, 0, 0] in integer kernel
+PASS 258 c04: kernel vector sign sanity
+PASS 259 c04: kernel vector [0, 0, 0, 0, 0, 1, -1, 0] in integer kernel
+PASS 260 c04: kernel vector sign sanity
+PASS 261 c04: kernel vectors independent
+PASS 262 c04: fixed/free orbit positions recomputed
+PASS 263 c04: every kernel vector vanishes on fixed positions [2, 3, 4, 7]
+PASS 264 c04: M*1 = 4*1
+PASS 265 c04: M*(25/2)*1 = 50*1
+PASS 266 c04: exact certificate: fixed coords [2, 3, 4, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 267 c04: raw MILP matrix has line degree 8 and point degree 4
+PASS 268 c04: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 269 c04: saved solver statuses all INFEASIBLE
+PASS 270 c04: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 271 c04: no witness halves stored
+PASS 272 c05: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 273 c05: M row sums all 4
+PASS 274 c05: rank over Q = 6
+PASS 275 c05: kernel basis size = nullity 2
+PASS 276 c05: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel
+PASS 277 c05: kernel vector sign sanity
+PASS 278 c05: kernel vector [0, 0, 0, 0, 0, 0, 1, -1] in integer kernel
+PASS 279 c05: kernel vector sign sanity
+PASS 280 c05: kernel vectors independent
+PASS 281 c05: fixed/free orbit positions recomputed
+PASS 282 c05: every kernel vector vanishes on fixed positions [0, 1, 2, 5]
+PASS 283 c05: M*1 = 4*1
+PASS 284 c05: M*(25/2)*1 = 50*1
+PASS 285 c05: exact certificate: fixed coords [0, 1, 2, 5] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 286 c05: raw MILP matrix has line degree 8 and point degree 4
+PASS 287 c05: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 288 c05: saved solver statuses all INFEASIBLE
+PASS 289 c05: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 290 c05: no witness halves stored
+PASS 291 c06: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 292 c06: M row sums all 4
+PASS 293 c06: rank over Q = 8
+PASS 294 c06: kernel basis size = nullity 0
+PASS 295 c06: kernel vectors independent
+PASS 296 c06: fixed/free orbit positions recomputed
+PASS 297 c06: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]
+PASS 298 c06: M*1 = 4*1
+PASS 299 c06: M*(25/2)*1 = 50*1
+PASS 300 c06: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 301 c06: raw MILP matrix has line degree 8 and point degree 4
+PASS 302 c06: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 303 c06: saved solver statuses all INFEASIBLE
+PASS 304 c06: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 305 c06: no witness halves stored
+PASS 306 c07: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 307 c07: M row sums all 4
+PASS 308 c07: rank over Q = 8
+PASS 309 c07: kernel basis size = nullity 0
+PASS 310 c07: kernel vectors independent
+PASS 311 c07: fixed/free orbit positions recomputed
+PASS 312 c07: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]
+PASS 313 c07: M*1 = 4*1
+PASS 314 c07: M*(25/2)*1 = 50*1
+PASS 315 c07: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 316 c07: raw MILP matrix has line degree 8 and point degree 4
+PASS 317 c07: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 318 c07: saved solver statuses all INFEASIBLE
+PASS 319 c07: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 320 c07: no witness halves stored
+PASS 321 c08: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 322 c08: M row sums all 4
+PASS 323 c08: rank over Q = 8
+PASS 324 c08: kernel basis size = nullity 0
+PASS 325 c08: kernel vectors independent
+PASS 326 c08: fixed/free orbit positions recomputed
+PASS 327 c08: every kernel vector vanishes on fixed positions [0, 1, 2, 3, 4, 5, 6, 7]
+PASS 328 c08: M*1 = 4*1
+PASS 329 c08: M*(25/2)*1 = 50*1
+PASS 330 c08: exact certificate: fixed coords [0, 1, 2, 3, 4, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 331 c08: raw MILP matrix has line degree 8 and point degree 4
+PASS 332 c08: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 333 c08: saved solver statuses all INFEASIBLE
+PASS 334 c08: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 335 c08: no witness halves stored
+PASS 336 c09: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 337 c09: M row sums all 4
+PASS 338 c09: rank over Q = 7
+PASS 339 c09: kernel basis size = nullity 1
+PASS 340 c09: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel
+PASS 341 c09: kernel vector sign sanity
+PASS 342 c09: kernel vectors independent
+PASS 343 c09: fixed/free orbit positions recomputed
+PASS 344 c09: every kernel vector vanishes on fixed positions [0, 1, 2, 5, 6, 7]
+PASS 345 c09: M*1 = 4*1
+PASS 346 c09: M*(25/2)*1 = 50*1
+PASS 347 c09: exact certificate: fixed coords [0, 1, 2, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 348 c09: raw MILP matrix has line degree 8 and point degree 4
+PASS 349 c09: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 350 c09: saved solver statuses all INFEASIBLE
+PASS 351 c09: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 352 c09: no witness halves stored
+PASS 353 c10: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 354 c10: M row sums all 4
+PASS 355 c10: rank over Q = 7
+PASS 356 c10: kernel basis size = nullity 1
+PASS 357 c10: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel
+PASS 358 c10: kernel vector sign sanity
+PASS 359 c10: kernel vectors independent
+PASS 360 c10: fixed/free orbit positions recomputed
+PASS 361 c10: every kernel vector vanishes on fixed positions [0, 1, 2, 5, 6, 7]
+PASS 362 c10: M*1 = 4*1
+PASS 363 c10: M*(25/2)*1 = 50*1
+PASS 364 c10: exact certificate: fixed coords [0, 1, 2, 5, 6, 7] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 365 c10: raw MILP matrix has line degree 8 and point degree 4
+PASS 366 c10: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 367 c10: saved solver statuses all INFEASIBLE
+PASS 368 c10: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 369 c10: no witness halves stored
+PASS 370 c11: stored M equals recomputed M[j][k]=N[orbits[k]][j]
+PASS 371 c11: M row sums all 4
+PASS 372 c11: rank over Q = 6
+PASS 373 c11: kernel basis size = nullity 2
+PASS 374 c11: kernel vector [0, 0, 0, 1, -1, 0, 0, 0] in integer kernel
+PASS 375 c11: kernel vector sign sanity
+PASS 376 c11: kernel vector [0, 0, 0, 0, 0, 0, 1, -1] in integer kernel
+PASS 377 c11: kernel vector sign sanity
+PASS 378 c11: kernel vectors independent
+PASS 379 c11: fixed/free orbit positions recomputed
+PASS 380 c11: every kernel vector vanishes on fixed positions [0, 1, 2, 5]
+PASS 381 c11: M*1 = 4*1
+PASS 382 c11: M*(25/2)*1 = 50*1
+PASS 383 c11: exact certificate: fixed coords [0, 1, 2, 5] forced to 25/2, no integer u, hence no 2-cover subset of C
+PASS 384 c11: raw MILP matrix has line degree 8 and point degree 4
+PASS 385 c11: fresh scipy/HiGHS raw MILP returns status 2 INFEASIBLE (wall None nodes)
+PASS 386 c11: saved solver statuses all INFEASIBLE
+PASS 387 c11: fresh aggregate 8-integer MILP status 2 INFEASIBLE
+PASS 388 c11: no witness halves stored
+PASS 389 fresh HiGHS: 12/12 raw INFEASIBLE, 12/12 aggregate INFEASIBLE
+PASS 390 verdict summary: 0 split, 12 proven infeasible, 0 unknown
+PASS 391 rank histogram 8:4, 7:4, 6:4
+PASS 392 min integer orbit-count L1 residual = 8 for all 12 covers (exact check in residual model below)
+PASS 393 c00: solver residual witness u=[13, 12, 12, 13, 12, 12, 13, 13] has exact L1=8 and sum u=100
+PASS 394 c01: solver residual witness u=[0, 24, 13, 13, 13, 13, 11, 13] has exact L1=8 and sum u=100
+PASS 395 c02: solver residual witness u=[0, 24, 13, 13, 13, 13, 11, 13] has exact L1=8 and sum u=100
+PASS 396 c03: solver residual witness u=[0, 24, 13, 13, 13, 0, 25, 12] has exact L1=8 and sum u=100
+PASS 397 c04: solver residual witness u=[0, 24, 13, 13, 13, 0, 25, 12] has exact L1=8 and sum u=100
+PASS 398 c05: solver residual witness u=[13, 12, 12, 0, 25, 13, 0, 25] has exact L1=8 and sum u=100
+PASS 399 c06: solver residual witness u=[12, 14, 12, 12, 12, 12, 12, 14] has exact L1=8 and sum u=100
+PASS 400 c07: solver residual witness u=[13, 12, 12, 13, 12, 13, 12, 13] has exact L1=8 and sum u=100
+PASS 401 c08: solver residual witness u=[13, 12, 12, 13, 12, 13, 12, 13] has exact L1=8 and sum u=100
+PASS 402 c09: solver residual witness u=[13, 13, 12, 0, 25, 13, 12, 12] has exact L1=8 and sum u=100
+PASS 403 c10: solver residual witness u=[13, 13, 12, 0, 25, 13, 12, 12] has exact L1=8 and sum u=100
+PASS 404 c11: solver residual witness u=[13, 12, 12, 0, 25, 13, 0, 25] has exact L1=8 and sum u=100
+PASS 405 T^T J0 T = J over GF(7)
+PASS 406 stored J0 equals wplane form and differs from census J
+PASS 407 stored T reproduced by generic symplectic basis construction
+PASS 408 census<->wplane line permutation is bijective and inverse
+PASS 409 fixed-line count matches
+PASS 410 census->wplane point map bijective
+PASS 411 point map = y=canon(T p)
+PASS 412 Y0: 100 distinct wplane line indices
+PASS 413 Y0: wplane point loads {2:400}
+PASS 414 Y0: census point loads {2:400} after explicit T translation
+PASS 415 q7_m2_extend_m2: 100 distinct wplane line indices
+PASS 416 q7_m2_extend_m2: wplane point loads {2:400}
+PASS 417 q7_m2_extend_m2: census point loads {2:400} after explicit T translation
+PASS 418 seed1: 100 distinct wplane line indices
+PASS 419 seed1: wplane point loads {2:400}
+PASS 420 seed1: census point loads {2:400} after explicit T translation
+PASS 421 seed2: 100 distinct wplane line indices
+PASS 422 seed2: wplane point loads {2:400}
+PASS 423 seed2: census point loads {2:400} after explicit T translation
+PASS 424 3 distinct known line-side 2-covers (Y0=extend_m2, seed1, seed2)
+PASS 425 structure lists 3 canonical known covers
+PASS 426 Y0: stored census_lines match independent translation
+PASS 427 Y0: size/loads recorded
+PASS 428 Y0: intersections with 12 covers recomputed
+PASS 429 Y0: intersection min/max/sorted match
+PASS 430 Y0: contained in none, disjoint from none
+PASS 431 Y0: every |C cap Y| strictly between 0 and 100: [46, 47, 49, 49, 50, 50, 50, 50, 51, 51, 53, 54]
+PASS 432 Y0: not S-invariant
+PASS 433 Y0: |gY cap Y| = 18 recomputed
+PASS 434 Y0: gY != Y
+PASS 435 seed1: stored census_lines match independent translation
+PASS 436 seed1: size/loads recorded
+PASS 437 seed1: intersections with 12 covers recomputed
+PASS 438 seed1: intersection min/max/sorted match
+PASS 439 seed1: contained in none, disjoint from none
+PASS 440 seed1: every |C cap Y| strictly between 0 and 100: [41, 44, 45, 47, 47, 49, 51, 53, 53, 55, 56, 59]
+PASS 441 seed1: not S-invariant
+PASS 442 seed1: |gY cap Y| = 23 recomputed
+PASS 443 seed1: gY != Y
+PASS 444 seed2: stored census_lines match independent translation
+PASS 445 seed2: size/loads recorded
+PASS 446 seed2: intersections with 12 covers recomputed
+PASS 447 seed2: intersection min/max/sorted match
+PASS 448 seed2: contained in none, disjoint from none
+PASS 449 seed2: every |C cap Y| strictly between 0 and 100: [35, 44, 45, 48, 48, 48, 52, 52, 52, 55, 56, 65]
+PASS 450 seed2: not S-invariant
+PASS 451 seed2: |gY cap Y| = 18 recomputed
+PASS 452 seed2: gY != Y
+PASS 453 Y0: exactly 2 Y0-lines through every point
+PASS 454 Y0 collinearity graph is 8-regular
+PASS 455 Y0 graph invariants: 400 edges, 8-regular, connected
+PASS 456 Y0: adjacent line pairs have 0 common neighbours
+PASS 457 Y0 skew-pair common-neighbour histogram recomputed
+PASS 458 Y0 adjacent-pair common-neighbour histogram recomputed
+PASS 459 12x12 line-intersection matrix recomputed
+PASS 460 every intersection size = 25 * shared line orbits
+PASS 461 pairwise intersection histogram {0:6,25:6,100:48,175:6}
+PASS 462 disjoint pairs are exactly the 6 complement pairs
+PASS 463 c00: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 464 c01: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 465 c02: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 466 c03: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 467 c04: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 468 c05: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 469 c06: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 470 c07: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 471 c08: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 472 c09: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 473 c10: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 474 c11: no S-invariant subset of C (out of 256) is a 2-cover
+PASS 475 orbit-union 2-cover subsets total 0
+PASS 476 unique S-invariant spread: 50 lines, point loads {1:400}
+PASS 477 spread meets every invariant m=4 cover in exactly 25 lines (never contained)
+PASS 478 Y0 intersections with 12 covers sorted [46,47,49,49,50,50,50,50,51,51,53,54]
+PASS 479 no invariant cover contains or is disjoint from a known 2-cover
+PASS 480 recorded known covers non-S-invariant
+PASS 481 each known cover has 25 distinct S-images
+PASS 482 no disjoint pairs among the S-orbits of Y0/seed1/seed2 (225 pair types, 625 pairs each)
+PASS 483 PSp half analysis recorded not applicable (no halves)
+ALL 483 CHECKS PASS in 5.09 s

@@ -1,0 +1,15 @@
+environment: {"highs_wrapper_version_attr": null, "numpy": "2.5.1", "os": "Windows-11-10.0.26300-SP0", "python": "3.12.13", "scipy": "1.18.0", "solver": "HiGHS bundled in scipy.optimize.milp (scipy 1.18.0)", "sympy": "1.14.0"}
+c00 orbits=[0, 1, 5, 6, 9, 10, 12, 15] rank=8 fixed=[0, 1, 2, 3, 4, 5, 6, 7] raw_on=INFEASIBLE/0.2238s raw_off=INFEASIBLE/0.1085s agg=INFEASIBLE/0.0035s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c01 orbits=[0, 2, 4, 6, 11, 12, 13, 15] rank=7 fixed=[2, 3, 4, 5, 6, 7] raw_on=INFEASIBLE/0.1113s raw_off=INFEASIBLE/0.1282s agg=INFEASIBLE/0.0041s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c02 orbits=[0, 2, 4, 6, 11, 12, 14, 15] rank=7 fixed=[2, 3, 4, 5, 6, 7] raw_on=INFEASIBLE/0.1229s raw_off=INFEASIBLE/0.129s agg=INFEASIBLE/0.0035s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c03 orbits=[0, 2, 5, 7, 10, 13, 14, 15] rank=6 fixed=[2, 3, 4, 7] raw_on=INFEASIBLE/0.0895s raw_off=INFEASIBLE/0.1039s agg=INFEASIBLE/0.0042s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c04 orbits=[0, 2, 5, 8, 10, 13, 14, 15] rank=6 fixed=[2, 3, 4, 7] raw_on=INFEASIBLE/0.1415s raw_off=INFEASIBLE/0.1895s agg=INFEASIBLE/0.031s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c05 orbits=[0, 3, 4, 7, 8, 11, 13, 14] rank=6 fixed=[0, 1, 2, 5] raw_on=INFEASIBLE/0.081s raw_off=INFEASIBLE/0.0898s agg=INFEASIBLE/0.0243s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c06 orbits=[1, 2, 5, 6, 9, 10, 12, 15] rank=8 fixed=[0, 1, 2, 3, 4, 5, 6, 7] raw_on=INFEASIBLE/0.1921s raw_off=INFEASIBLE/0.1889s agg=INFEASIBLE/0.0056s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c07 orbits=[1, 3, 4, 6, 7, 9, 11, 12] rank=8 fixed=[0, 1, 2, 3, 4, 5, 6, 7] raw_on=INFEASIBLE/0.1195s raw_off=INFEASIBLE/0.1356s agg=INFEASIBLE/0.0091s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c08 orbits=[1, 3, 4, 6, 8, 9, 11, 12] rank=8 fixed=[0, 1, 2, 3, 4, 5, 6, 7] raw_on=INFEASIBLE/0.1383s raw_off=INFEASIBLE/0.1486s agg=INFEASIBLE/0.0344s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c09 orbits=[1, 3, 5, 7, 8, 9, 10, 13] rank=7 fixed=[0, 1, 2, 5, 6, 7] raw_on=INFEASIBLE/0.1272s raw_off=INFEASIBLE/0.0919s agg=INFEASIBLE/0.008s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c10 orbits=[1, 3, 5, 7, 8, 9, 10, 14] rank=7 fixed=[0, 1, 2, 5, 6, 7] raw_on=INFEASIBLE/0.1736s raw_off=INFEASIBLE/0.0959s agg=INFEASIBLE/0.0076s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+c11 orbits=[2, 3, 4, 7, 8, 11, 13, 14] rank=6 fixed=[0, 1, 2, 5] raw_on=INFEASIBLE/0.1184s raw_off=INFEASIBLE/0.0965s agg=INFEASIBLE/0.0041s minL1=8 -> INFEASIBLE (exact orbit-count certificate)
+SUMMARY: {"aggregate_feasibility_status_counts": {"INFEASIBLE": 12}, "aggregate_residual_status_counts": {"OPTIMAL": 12}, "all_certified_by_exact_orbit_count": true, "distinct_covers_tested": 12, "exact_L1_residual_values": [8], "min_L1_residual_values": [8], "proven_infeasible_count": 12, "rank_histogram": {"6": 4, "7": 4, "8": 4}, "raw_presolve_off_status_counts": {"INFEASIBLE": 12}, "raw_presolve_on_status_counts": {"INFEASIBLE": 12}, "split_exists_count": 0, "unknown_count": 0}
+wrote output/split_verdicts.json in 11.16 s

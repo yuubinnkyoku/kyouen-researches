@@ -1,6 +1,6 @@
 ---
 id: K2947
-title: "Q(4,7) の固定 2-ovoid（100 直線）は m=3 に拡張できない: 固定 2-cover CNF（各点で残り 6 本からちょうど 1 本）を cadical195 が 0.26 秒・2,328 衝突で UNSAT。種の違う 3 個の 2-ovoid すべてで m=3 は 0.25–0.33 秒・2,225–2,509 衝突で UNSAT。m=4（残り 6 本からちょうど 2 本）は未決: cadical195 で 1,500 s、glucose4 で 120 s / 257,256 衝突まで未決。m=3 の 3 件の UNSAT は drat-trim で検証済み。拡張の同値: 3-cover は 2-cover + 素な spread、4-cover は 2 つの素な 2-cover"
+title: "Q(4,7) の固定 2-ovoid（100 直線）は m=3 に拡張できない: 固定 2-cover CNF（各点で残り 6 本からちょうど 1 本）を cadical195 が 0.26 秒・2,328 衝突で UNSAT。種の違う 3 個の 2-ovoid すべてで m=3 は 0.25–0.33 秒・2,225–2,509 衝突で UNSAT。m=4（残り 6 本からちょうど 2 本）は未決: cadical195 で 1,500 s、glucose4 で 120 s / 257,256 衝突まで未決。m=3 の 3 件の UNSAT は drat-trim で検証済み。拡張の同値: 3-cover は 2-cover + 素な spread、4-cover は 2 つの素な 2-cover。2026-12-26追記: 線側一般 m=4 は K1708 で既知。固定 Y0 拡張は射影像・Singer不変12個・最良射影像近傍≤40を排除したが、任意の非射影同値2-coverは未決（K3273–K3275）"
 kind: proposition
 status: computed
 topics: [geometry, verification, search-methods, maximum-safe]
@@ -23,6 +23,15 @@ relations:
 - type: related
   target: K1680
   note: "K1680 の MILP と同じ直線行 Aᵀy = m·1 を、固定した 2-cover を unit clause にして残り 6 本の cardinality 行に縮約した。q=5 の較正では 2-cover は m=3, m=4 とも拡張しない"
+- type: related
+  target: K3273
+  note: "固定 Y0 の全射影像を決定: 有効写像は GSp 軌道 276,595,200、重なり最小2（PSp 32写像）、0/1無し、Stab次数16、素な射影像なし。ランダム PSp の最小7は標本不足で、真の最小2。射影像という入れ物候補は全て障害"
+- type: related
+  target: K3274
+  note: "Singer 不変な直線側 m=4 cover は同じ巡回部分群 S の12個に重複し、全て 2-cover に不分割（軌道カウント整数性）。Y0 はどの不変 cover にも含まれず、どれとも素でない。Singer 不変な入れ物も全て障害"
+- type: related
+  target: K3275
+  note: "K3273 の最小 overlap-2 射影像 Zfree98 から編集距離≤40 に素な 2-cover は無い（K14..40 bounded SAT 全 UNSAT、全 DRAT VERIFIED）。最良射影像近傍という第三条も局所的に閉じた。大域の任意 2-cover は未排除"
 artifacts:
 - path: research/experiments/w37-3ovoid-satcl-20261205/extend_cnf.py
   role: solver
@@ -78,7 +87,16 @@ artifacts:
 - path: research/experiments/w37-3ovoid-satcl-20261205/README.md
   role: source
   note: "拡張 CNF の定義、対照 3 件、3 個の 2-cover の m=3/m=4 の表、限界"
-scope: "W(3,7) の直線側（Q(4,7) の直線、400 本の等方直線）。固定した 2-cover（K2903 の 100 直線と、種を変えた 2 個）の m=3・m=4 への拡張可否だけ。一般の 3-cover の存在、m=4 の存在は未決。"
+- path: research/experiments/w37-frame-pgl-orbit-20261225/README.md
+  role: source
+  note: "2026-12-26追記分: 固定 Y0 射影像の完全監査。旧フレームプログラムの正準リフト欠陥、有効写像=GSp の証明、全重なり分布、全216ツイスト素検索 NONE、独立検算"
+- path: research/experiments/w37-singer-m4-split-20261225/README.md
+  role: source
+  note: "2026-12-26追記分: Singer 不変直線側 m4 cover 12個の抽出・非分割の整数性証明・Y0 との交差・独立483項目監査"
+- path: research/experiments/w37-near-repair-overlap2-20261226/README.md
+  role: source
+  note: "2026-12-26追記分: 最小 overlap-2 射影像 Zfree の欠損16点構造と編集距離≤40の DRAT 検証済み近傍排除"
+scope: "W(3,7) の直線側（Q(4,7) の直線、400 本の等方直線）。固定した 2-cover（K2903 の 100 直線と、種を変えた 2 個）の m=3・m=4 への拡張可否。一般の線側 3-cover は K1692、一般の線側 m=4 は K1708 で既知であり本項の未決事項ではない（旧末尾の『一般の m=4 存在は未決』は本追記で訂正）。固定 Y0 の m=4 拡張は、射影像の入れ物（K3273）・Singer 不変な入れ物（K3274）・最良射影像近傍≤40（K3275）を排除したが、任意の非射影同値 2-cover を入れる一般問題は未決のまま。"
 evidence: |
   符号化（extend_cnf.py、厳密な 0/1 cardinality、緩和なし）
     固定 2-cover Y0（100 直線、全 400 点がちょうど 2 本の上）を unit clause にする。
@@ -194,4 +212,29 @@ evidence: |
 
 調べた 3 個の 2-ovoid（K2903 のものと種を変えた 2 個）は、どれも m=3 に拡張しない
 （0.25–0.33 秒で UNSAT）。m=4 は 300 秒では決まらない（46–62 万衝突で打ち切り）。
-3-cover の存在と m=4 の存在は未決のまま。
+［当時の記述］3-cover の存在と m=4 の存在は未決のまま。
+
+### 2026-12-26 追記: 射影軌道・Singer 不変 cover・近傍排除
+
+上記は 2026-12-25 時点の一次記録である。その後、固定 Y0 の m=4 拡張を三方向から
+切り分けた。一般の線側 m=3 は K1692、一般の線側 m=4 は K1708 で既に実在が示されて
+おり、当時の『一般の m=4 存在は未決』は誤りなので訂正する。未決なのは K2903 の
+特定 2-cover Y0 が第2の素な 2-cover Z を持つか（Y0 を含む m=4 cover の存在）である。
+
+1. **射影像（K3273）** 旧フレーム探索は枠あたり正準リフト1個だけで、216 対角ツイストを
+   見落としていた。全 7,683,200 枠・216 ツイストを扱う有限計算で、Y0 を全等方直線に
+   移す PGL(4,7) 写像はちょうど GSp(4,7)（276,595,200 写像）。重なり全分布の最小は 3 で
+   なく **2**（PSp 32写像、相異なる像2個）、0 と 1 は無し、外側最小4、Stab は次数16。
+   overlap-2 witness M2=[[6,1,6,1],[1,1,0,0],[0,4,4,3],[0,4,6,3]]、共有 {103,117}（素）。
+   旧正規化切片の最小3、旧ランダム PSp の最小7はいずれも全数最小ではない。
+   素な射影像は全216ツイスト検索で NONE（1,963,296 自由枠×216=424,071,936）。
+2. **Singer 不変 4-cover（K3274）** K1708 の 5 類の代表は同じ巡回部分群 S の生成元で、
+   60 ラベルは 12 個の相異なる直線集合に重複。各 C の任意の 2-cover 部分集合 H の
+   軌道別本数 u は M u=50·1 を満たすが、全12で少なくとも1座標が 25/2 に強制され整数
+   不能。相異なる像は12、分割可能は0。Y0 は各 C と 46–54 直線で交わり、含まれず素でもない。
+3. **近傍排除（K3275）** 最良 overlap-2 像 Zfree98 は 16 点欠損。編集距離≤40 の
+   2-cover は境界 SAT 全14件（K=14..40偶数）UNSAT、DRAT 全件 drat-trim VERIFIED。
+   次距離は42以上。K42/44 は証明なし UNSAT 観測に留める。
+
+これらは「入れ物」候補を閉じたが、任意の非射影同値 2-cover Z の存在は排除しない。
+従って固定 Y0 の m=4 拡張可否（K2947 の主未決）は依然として開いている。

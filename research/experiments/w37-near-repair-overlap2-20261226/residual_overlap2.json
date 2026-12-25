@@ -1,0 +1,135 @@
+{
+ "seed": "o2",
+ "E": [
+  103,
+  117
+ ],
+ "D": [
+  14,
+  16,
+  85,
+  86,
+  140,
+  143,
+  188,
+  200,
+  208,
+  236,
+  265,
+  284,
+  322,
+  332,
+  372,
+  380
+ ],
+ "notes": [],
+ "Y0": {
+  "size": 100,
+  "D_count_hist": {
+   "0": 82,
+   "1": 16,
+   "8": 2
+  },
+  "pattern_hist_hits_any_E": {
+   "0": 82,
+   "1": 18
+  }
+ },
+ "Zfree": {
+  "size": 98,
+  "D_count_hist": {
+   "0": 82,
+   "1": 16
+  },
+  "pattern_hist_hits_any_E": {
+   "0": 82,
+   "1": 16
+  }
+ },
+ "U": {
+  "size": 202,
+  "D_count_hist": {
+   "0": 130,
+   "1": 64,
+   "2": 8
+  },
+  "pattern_hist_hits_any_E": {
+   "0": 130,
+   "1": 64,
+   "2": 8
+  }
+ },
+ "eight_double_D_U_lines": [
+  5,
+  19,
+  99,
+  114,
+  185,
+  235,
+  328,
+  378
+ ],
+ "double_D_lines_partition_D": true,
+ "Zfree_lines_D_disjoint_count": 82,
+ "Zfree_lines_hit_D_once": [
+  14,
+  61,
+  115,
+  145,
+  177,
+  204,
+  216,
+  231,
+  265,
+  275,
+  290,
+  304,
+  315,
+  319,
+  330,
+  351
+ ],
+ "lower_bound_argument": [
+  "Let R subset Zfree be removed (r=|R|), A subset U be added (a=|A|).",
+  "Every added line can hit D only in D = L103 union L117 with 103,117 skew, so |A cap D| <= 2 per line.",
+  "Total D-incidence demanded from A is 16 + s, s = sum_{l in R} |l cap D| >=0, hence 2a >= 16+s >=16 => a>=8.",
+  "Cardinality: 98-r+a=100 => a=r+2, so r>=6 and edits r+a=2r+2>=14.",
+  "For r=6 (a=8): equality forces s=0 and every added line hits D twice, so A={5,19,99,114,185,235,328,378}.",
+  "This fixed A has point loads 1 on 64 distinct points (16 in D +48 off D); any R line is from Zfree disjoint D,",
+  "so all 8 points of any candidate R line must lie in the 48-point off-D support of A. No Zfree line does.",
+  "Hence r=6 is impossible. Combined with r>=6, edits>=16 for every repair (and K=14 UNSAT)."
+ ],
+ "r6_fixed_A": [
+  5,
+  19,
+  99,
+  114,
+  185,
+  235,
+  328,
+  378
+ ],
+ "r6_A_point_load_hist": {
+  "0": 336,
+  "1": 64
+ },
+ "r6_candidate_R_lines_in_A_offD_support": [],
+ "r6_exhaustively_impossible": true,
+ "Zfree_L1": 16,
+ "Zfree_L2sq": 16,
+ "best_100_line_superset_of_Zfree": {
+  "min_L1": 24,
+  "one_argmin_added_pair": [
+   5,
+   19
+  ],
+  "L1_histogram_of_all_C(202,2)_supersets": {
+   "24": 28,
+   "26": 448,
+   "28": 3024,
+   "30": 8416,
+   "32": 8385
+  }
+ },
+ "elapsed_s": 4.84
+}
