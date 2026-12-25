@@ -1,0 +1,7 @@
+runtime: python3 (CPython, system)
+imports: json, sys, time, collections.defaultdict
+third-party: none
+platform: linux sandbox (upgraded execution environment)
+inputs: none (all case data generated deterministically in-code)
+outputs: outputs/grid_pairwise_c4_dual_verify.json (deterministic, byte-identical on re-run except meta.elapsed_sec, confirmed twice), outputs/grid_pairwise_c4_dual_verify.log (stdout summary)
+upstream: research/experiments/grid-kernel-orbit-generators-complement-0755z-20261225 (K3245 kit, arithmetic core inherited: factor_xn1, v_phi, divisor_list, TUPLES/EXT_TUPLES case space)

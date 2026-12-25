@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "core_cases": 3728,
+  "ext_cases": 2072,
+  "fails": 0,
+  "elapsed_sec": 0.163,
+  "deterministic_note": "byte-identical on re-run except elapsed_sec"
+ },
+ "check_counter": {
+  "cases": 5802,
+  "ce_H_equal": 1,
+  "ce_P_joint_different": 1,
+  "ce_cs_equal": 1,
+  "ce_dim_equal": 1,
+  "ce_dim_phi_equal": 1,
+  "ce_key_equal": 1,
+  "dim": 5802,
+  "fwd_phi": 17708,
+  "inv_phi": 17708
+ },
+ "census": {
+  "module_classes": 191,
+  "classes_with_multiple_P_joint": 6,
+  "P_joint_count_hist": {
+   "1": 185,
+   "2": 6
+  },
+  "atrisk_classes_k3_2phi": 67,
+  "atrisk_classes_with_collision": 6,
+  "collisions_outside_atrisk": 0,
+  "example_classes": [
+   {
+    "k": 3,
+    "cs": [
+     [
+      "3",
+      [
+       1
+      ]
+     ],
+     [
+      "7",
+      [
+       1
+      ]
+     ]
+    ],
+    "distinct_P_joint": 2
+   },
+   {
+    "k": 3,
+    "cs": [
+     [
+      "3",
+      [
+       1
+      ]
+     ],
+     [
+      "31",
+      [
+       1
+      ]
+     ]
+    ],
+    "distinct_P_joint": 2
+   },
+   {
+    "k": 3,
+    "cs": [
+     [
+      "3",
+      [
+       1
+      ]
+     ],
+     [
+      "7",
+      [
+       2
+      ]
+     ]
+    ],
+    "distinct_P_joint": 2
+   },
+   {
+    "k": 3,
+    "cs": [
+     [
+      "3",
+      [
+       1
+      ]
+     ],
+     [
+      "7",
+      [
+       1
+      ]
+     ],
+     [
+      "73",
+      [
+       1
+      ]
+     ]
+    ],
+    "distinct_P_joint": 2
+   },
+   {
+    "k": 4,
+    "cs": [
+     [
+      "3",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "7",
+      [
+       1
+      ]
+     ]
+    ],
+    "distinct_P_joint": 2
+   },
+   {
+    "k": 5,
+    "cs": [
+     [
+      "3",
+      [
+       1,
+       1
+      ]
+     ],
+     [
+      "7",
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "distinct_P_joint": 2
+   }
+  ]
+ },
+ "counterexample": {
+  "cs_equal": true,
+  "H_equal": true,
+  "dim_equal": true,
+  "dim_phi_equal": true,
+  "key_equal": true,
+  "P_joint_different": true,
+  "P_joint_A": [
+   "1",
+   "1",
+   "9"
+  ],
+  "P_joint_B": [
+   "1",
+   "3",
+   "7"
+  ],
+  "cs": {
+   "3": [
+    1
+   ],
+   "7": [
+    1
+   ]
+  },
+  "H": "9",
+  "dimK": 3
+ },
+ "fails": []
+}
