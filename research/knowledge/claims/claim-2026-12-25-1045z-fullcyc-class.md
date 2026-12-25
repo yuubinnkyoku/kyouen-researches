@@ -1,6 +1,6 @@
 # claim 2026-12-25 1045z: fullcyc-class
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1045z fastlane（同一実行内第2キット）
 - kit: research/experiments/fullcyc-class-1045z-20261225/
 - K item: K3259-fullcyc-class
@@ -54,3 +54,14 @@ byte-identical 再実行 2 回・meta.elapsed_sec 以外）が
 - (5,4) の単一類は導出（DFS 等号 + 補題）であり機械直接確認ではない
   ことを README・K item に明記。
 - K番号 K3259 は出版時点の最新 main で空き確認。
+
+## CLOSE
+
+- 出版コミット: a525b78e（7ファイル・1コミット・main）。
+- fetch-back 照合: 7/7 byte-exact（remote 取得内容 == local 生テキスト）。
+- 検証: ALL PASS・8 checks・決定的（byte-identical 再実行 2 回・
+  meta.elapsed_sec 以外）・stdlibのみ・約10-13秒。
+- K番号 K3259 は出版時点の最新 main で空き確認
+  （items/claim/experiment/log の4パスとも取得 404）。
+- 同一実行内で K3258（aut-emxn-odd）に続く第2キット。
+  並走 n11 長期レーンとのパス・K番号衝突なし。
