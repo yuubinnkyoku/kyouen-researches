@@ -54,5 +54,13 @@ E36-AUT / E36-NOCYC を出版する。
 
 ## CLOSE
 
-- 出版コミット: （push 後に記載）
-- fetch-back 照合: （push 後に記載）
+- 出版コミット: fdbff063（9ファイル・修正コミット。最初の 7f471f55 は
+  push_files に base64 文字列を渡した誤pushでファイルが base64 のまま
+  保存されたため、同一内容を生テキストで再pushして修正。K3250 の
+  5d0da841 と同じ失敗モード）。
+- fetch-back 照合: 9/9 byte-exact（remote raw == local raw・
+  resource.text 抽出・UTF-8 デコード比較）。
+- 検証: 8ケース・ALL PASS・fail 0・決定的（byte-identical 再実行2回・
+  meta.elapsed_sec 以外）・stdlibのみ・約13秒。
+- K3252 は出版時点の最新 main（1af1e394）で空き確認済み
+  （search_code K3252/K3253/emxen → 0件・並走の新規出版なし）。
