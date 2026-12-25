@@ -1,7 +1,8 @@
 ---
 id: claim-2026-12-25-0930z-six-row-q7-sharpening
-status: OPEN
+status: CLOSED
 opened: 2026-12-25T09:30:00Z
+closed: 2026-12-25T09:32:30Z
 opened_by: fastlane autonomous run (0930z)
 kit: research/experiments/six-row-q7-sharpening-0930z-20261225/
 item: K3252
@@ -45,3 +46,10 @@ item: K3252
 
 K3252 item + 実験 8 ファイルが main に反映され fetch-back で byte-exact
 確認できたら CLOSE。
+
+## クローズ記録
+
+- 出版コミット: a6d628c4（9 ファイル 1 コミット・2026-12-25T09:32Z）
+- fetch-back: 9/9 byte-exact 確認済み
+- K3252 item・実験キット（README・scripts 2・outputs 2・MANIFEST-sha256）・log
+  すべて main 反映済み
