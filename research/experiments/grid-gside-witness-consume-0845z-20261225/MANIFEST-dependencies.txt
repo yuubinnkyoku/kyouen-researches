@@ -1,0 +1,7 @@
+runtime: python3 (CPython 3.12, system)
+imports: json, sys, time, collections.defaultdict, math.gcd
+third-party: none
+platform: linux sandbox (upgraded execution environment)
+inputs: none (all case data generated deterministically in-code)
+outputs: outputs/grid_gside_witness_consume_verify.json (deterministic, byte-identical on re-run except meta.elapsed_sec, confirmed twice), outputs/grid_gside_witness_consume_verify.log (stdout summary)
+upstream: research/experiments/grid-pairwise-c4-dual-0840z-20261225 (K3246 kit, arithmetic core inherited: factor_xn1, v_phi, divisor_list, TUPLES/EXT_TUPLES case space, A/B counterexample); theorems used: K3244 POI/PAT/TIGHT/FULL, K3245 GEN, K3239 module classification

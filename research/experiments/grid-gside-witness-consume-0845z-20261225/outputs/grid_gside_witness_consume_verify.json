@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "core_cases": 3728,
+  "ext_cases": 2072,
+  "we_cases": 5,
+  "ce_cases": 2,
+  "fails": 0,
+  "elapsed_sec": 0.706,
+  "deterministic_note": "byte-identical on re-run except elapsed_sec"
+ },
+ "check_counter": {
+  "budget_anchor": 5807,
+  "c1_reg": 5807,
+  "cases_ce": 2,
+  "cases_core": 3728,
+  "cases_ext": 2072,
+  "cases_we": 5,
+  "ce_G_equal": 1,
+  "ce_key_equal": 1,
+  "ce_ord_equal": 1,
+  "ce_tight_equal": 1,
+  "lost_11": 38,
+  "lost_13": 12,
+  "lost_2": 1632,
+  "lost_3": 849,
+  "lost_5": 247,
+  "lost_7": 78,
+  "mg0_tight": 1354,
+  "mg0_untight": 1285,
+  "mg1_tight": 1468,
+  "mg1_untight": 1010,
+  "mg2_tight": 306,
+  "mg2_untight": 277,
+  "mg3_tight": 51,
+  "mg3_untight": 35,
+  "mg4_tight": 12,
+  "mg5_tight": 2,
+  "mono_con": 5327,
+  "mono_con_ok": 5327,
+  "mono_de": 5326,
+  "mono_de_ok": 5326,
+  "ord_formula_anchor": 216,
+  "ord_gside": 5807,
+  "ord_routes": 5807,
+  "repair_11_1": 27,
+  "repair_11_2": 11,
+  "repair_13_1": 8,
+  "repair_13_2": 4,
+  "repair_2_1": 481,
+  "repair_2_10": 9,
+  "repair_2_11": 2,
+  "repair_2_13": 1,
+  "repair_2_18": 1,
+  "repair_2_2": 544,
+  "repair_2_3": 257,
+  "repair_2_4": 243,
+  "repair_2_5": 45,
+  "repair_2_6": 40,
+  "repair_2_7": 3,
+  "repair_2_8": 3,
+  "repair_2_9": 3,
+  "repair_3_1": 590,
+  "repair_3_2": 259,
+  "repair_5_1": 172,
+  "repair_5_2": 75,
+  "repair_7_1": 65,
+  "repair_7_2": 13,
+  "repair_apply": 2861,
+  "repair_apply_ok": 2861,
+  "retention_anchor": 5807,
+  "tight": 3193,
+  "tight_pred": 5807,
+  "toppair": 5807,
+  "tot_tight": 3195,
+  "tot_untight": 2612,
+  "untight": 2607,
+  "wit2_both": 28,
+  "wit2_higher_only": 19,
+  "wit2_x1_only": 553,
+  "witness": 5807
+ },
+ "census": {
+  "tight": 3193,
+  "untight": 2607,
+  "tot_tight": 3195,
+  "tot_untight": 2612,
+  "lost_prime_hist": {
+   "2": 1632,
+   "3": 849,
+   "5": 247,
+   "7": 78,
+   "11": 38,
+   "13": 12
+  },
+  "repair_cost_hist": {
+   "2": {
+    "1": 481,
+    "2": 544,
+    "3": 257,
+    "4": 243,
+    "5": 45,
+    "6": 40,
+    "7": 3,
+    "8": 3,
+    "9": 3,
+    "10": 9,
+    "11": 2,
+    "13": 1,
+    "18": 1
+   },
+   "3": {
+    "1": 590,
+    "2": 259
+   },
+   "5": {
+    "1": 172,
+    "2": 75
+   },
+   "7": {
+    "1": 65,
+    "2": 13
+   },
+   "11": {
+    "1": 27,
+    "2": 11
+   },
+   "13": {
+    "1": 8,
+    "2": 4
+   }
+  },
+  "witness2_carrier": {
+   "x1_only": 553,
+   "higher_only": 19,
+   "both": 28
+  },
+  "mg_vs_tight": {
+   "mg0_tight": 1354,
+   "mg0_untight": 1285,
+   "mg1_tight": 1468,
+   "mg1_untight": 1010,
+   "mg2_tight": 306,
+   "mg2_untight": 277,
+   "mg3_tight": 51,
+   "mg3_untight": 35,
+   "mg4_tight": 12,
+   "mg5_tight": 2
+  },
+  "class_stats": {
+   "module_classes": 192,
+   "classes_multiple_ns": 103,
+   "classes_with_tight_variation": 52,
+   "classes_with_multiple_P_joint": 6,
+   "ns_groups": 1843,
+   "ns_groups_multiple_P_joint": 13,
+   "ns_groups_multiple_pair_ord": 62,
+   "k3246_module_classes": 191,
+   "k3246_classes_with_multiple_P_joint": 6
+  }
+ },
+ "counterexample": {
+  "key_equal": true,
+  "ord_equal": true,
+  "tight_equal": true,
+  "G_equal": true,
+  "pair_ord_A": [
+   3,
+   1,
+   1
+  ],
+  "pair_ord_B": [
+   1,
+   3,
+   1
+  ],
+  "pair_gcds_A": [
+   "9",
+   "1",
+   "1"
+  ],
+  "pair_gcds_B": [
+   "3",
+   "7",
+   "1"
+  ],
+  "ord": 3,
+  "G": 12,
+  "tight": false,
+  "lost_A": [
+   2
+  ],
+  "lost_B": [
+   2
+  ]
+ },
+ "worked_examples": [
+  {
+   "ns": [
+    2,
+    2
+   ],
+   "gs": [
+    "3",
+    "1"
+   ],
+   "cofs": [
+    "3",
+    "5"
+   ],
+   "ord": 1,
+   "G": 2,
+   "tight": false,
+   "mg": 1,
+   "H": "3",
+   "pair_ord": [
+    1
+   ],
+   "pair_gcds": [
+    "3"
+   ],
+   "primes": [
+    {
+     "p": 2,
+     "E": 1,
+     "witnessed": false,
+     "n_wits": 0,
+     "repair": 1
+    }
+   ],
+   "lost": [
+    2
+   ]
+  },
+  {
+   "ns": [
+    6,
+    10,
+    15
+   ],
+   "gs": [
+    "1",
+    "1",
+    "1"
+   ],
+   "cofs": [
+    "65",
+    "1025",
+    "32769"
+   ],
+   "ord": 30,
+   "G": 30,
+   "tight": true,
+   "mg": 2,
+   "H": "297",
+   "pair_ord": [
+    2,
+    3,
+    5
+   ],
+   "pair_gcds": [
+    "5",
+    "9",
+    "33"
+   ],
+   "primes": [
+    {
+     "p": 2,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    },
+    {
+     "p": 3,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    },
+    {
+     "p": 5,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    }
+   ],
+   "lost": []
+  },
+  {
+   "ns": [
+    6,
+    6,
+    6
+   ],
+   "gs": [
+    "7",
+    "27",
+    "21"
+   ],
+   "cofs": [
+    "27",
+    "7",
+    "5"
+   ],
+   "ord": 6,
+   "G": 6,
+   "tight": true,
+   "mg": 1,
+   "H": "27",
+   "pair_ord": [
+    3,
+    2,
+    1
+   ],
+   "pair_gcds": [
+    "7",
+    "5",
+    "1"
+   ],
+   "primes": [
+    {
+     "p": 2,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    },
+    {
+     "p": 3,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    }
+   ],
+   "lost": []
+  },
+  {
+   "ns": [
+    12,
+    12,
+    12
+   ],
+   "gs": [
+    "455",
+    "585",
+    "4097"
+   ],
+   "cofs": [
+    "27",
+    "9",
+    "1"
+   ],
+   "ord": 3,
+   "G": 12,
+   "tight": false,
+   "mg": 1,
+   "H": "9",
+   "pair_ord": [
+    3,
+    1,
+    1
+   ],
+   "pair_gcds": [
+    "9",
+    "1",
+    "1"
+   ],
+   "primes": [
+    {
+     "p": 2,
+     "E": 2,
+     "witnessed": false,
+     "n_wits": 0,
+     "repair": 3
+    },
+    {
+     "p": 3,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    }
+   ],
+   "lost": [
+    2
+   ],
+   "tag": "A"
+  },
+  {
+   "ns": [
+    12,
+    12,
+    12
+   ],
+   "gs": [
+    "455",
+    "4095",
+    "1755"
+   ],
+   "cofs": [
+    "27",
+    "3",
+    "7"
+   ],
+   "ord": 3,
+   "G": 12,
+   "tight": false,
+   "mg": 1,
+   "H": "9",
+   "pair_ord": [
+    1,
+    3,
+    1
+   ],
+   "pair_gcds": [
+    "3",
+    "7",
+    "1"
+   ],
+   "primes": [
+    {
+     "p": 2,
+     "E": 2,
+     "witnessed": false,
+     "n_wits": 0,
+     "repair": 3
+    },
+    {
+     "p": 3,
+     "E": 1,
+     "witnessed": true,
+     "n_wits": 1,
+     "repair": null
+    }
+   ],
+   "lost": [
+    2
+   ],
+   "tag": "B"
+  }
+ ],
+ "fails": []
+}
