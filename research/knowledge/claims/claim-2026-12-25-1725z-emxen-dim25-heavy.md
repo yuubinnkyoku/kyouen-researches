@@ -45,6 +45,29 @@ K3269 open_questions の残る 3 ケースを掃引して gcd>1 境界を 61/61 
   first_diff_w ≤ 6 が確定し全候補分布が導出できる）+ 生存者全語 2^25 列挙
   （packed bulk-popcount 路）+ A78-LEM バッテリー（K3269 kit 再利用）。
 
+## env reset disclosure (2026-12-25 2125z fastlane)
+
+- ~21:31Z に実行環境リセットが発生。2100z takeover セッションのローカル
+  成果がすべて喪失した:
+  (a) laneA 完了出力 (out_sweep621 / out_a78 / out_fac の json+log・
+  21:13Z 完了・出版前だった)
+  (b) ローカル検証器 emxen_dim25_heavy_verify.py (repo 未出版)
+  (c) laneB (sweep1018) 実行中プロセス (21:13Z 開始・最初の
+  (10,18) 処理中に kill)。
+- laneA のセッション記録 (出力 artifact がないため**未検証観察**として
+  扱う・再実行で確認が必要):
+  - sweep621 (6,21): PASS・matches=0・stages = {a56: 1729 候補 kill
+    (first_diff_w=6)・enum: 生存者 2 件 (fdw=27 で W 非一致)}・
+    elapsed 1060.9s。
+  - a78: 673 符号バッテリー 0 ミスマッチ (A_7>0 は 117 符号・
+    max 31824・A_8>0 は 505 符号・max 63090)・elapsed 28.8s。
+  - fac: PASS (anchors 63/126/180)。
+- 次回の回復計画: K3269 kit から heavy 検証器を再構築し laneA
+  (sweep621 ~18 分) → laneB (sweep1018/sweep1215) を再実行して
+  出版。THM-GCD-NONCYC (K3276) の系としての価値 (独立ルート確認・
+  A78-LEM 拡大検証) は claim 冒頭の takeover 開示どおり不変。
+- 11x11 空盤 UNKNOWN 不変・verdicts 不消費。
+
 ## 結果（CLOSE 時点）
 
 - (進行中)
