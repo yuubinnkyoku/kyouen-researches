@@ -1,0 +1,31 @@
+  fac N=63: factors=13 irred=True prod=True k3266=True
+  fac N=80: factors=2 irred=True prod=True k3266=True
+  fac N=88: factors=2 irred=True prod=True k3266=n/a
+  fac N=100: factors=3 irred=True prod=True k3266=True
+  fac N=108: factors=4 irred=True prod=True k3266=True
+  fac N=120: factors=5 irred=True prod=True k3266=True
+  fac N=128: factors=1 irred=True prod=True k3266=True
+  fac N=135: factors=11 irred=True prod=True k3266=True
+  fac N=140: factors=6 irred=True prod=True k3266=True
+  fac N=144: factors=3 irred=True prod=True k3266=True
+  fac N=150: factors=8 irred=True prod=True k3266=n/a
+  fac N=160: factors=2 irred=True prod=True k3266=n/a
+  fac N=168: factors=6 irred=True prod=True k3266=n/a
+  fac N=169: factors=3 irred=True prod=True k3266=n/a
+  phi_169: deg=156 irred=True ; phi_13: deg=12 irred=True
+[PASS] fac_verify
+  coverage: bound=51 d23=7 d24=1([(13, 13)]) d23ok=True d24ok=True
+[PASS] coverage_check
+  (13,13) N=169 k=24 degs=[1, 12, 156] mult=[1] cands=0 (enum) / 0 (gf) reach145=False PASS
+[PASS] d24_1313
+  (4,22) N=88 k=23 cands=1 a2pos=0 matches=0 minw=8 PASS
+  (5,20) N=100 k=23 cands=1 a2pos=0 matches=0 minw=10 PASS
+  (8,18) N=144 k=23 cands=25 a2pos=0 matches=0 minw=16 PASS
+  (10,15) N=150 k=23 cands=6 a2pos=0 matches=0 minw=10 PASS
+  (10,16) N=160 k=23 cands=6 a2pos=0 matches=0 minw=20 PASS
+[PASS] sweep_d23_light
+  defer (6,20) N=120 cands=176 (gf=176, exp=176) a2pos=0 PASS
+  defer (12,14) N=168 cands=393 (gf=393, exp=393) a2pos=0 PASS
+[PASS] heavy_defer
+  k3266cands: 7/7 cases match
+[PASS] k3266_cands_recheck

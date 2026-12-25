@@ -14,12 +14,15 @@ relations:
   - type: related
     target: K3225
     note: "境界の有限陈述を更新: gcd > 1 ∧ dim ≤ 22 で「cyclic ⟺ min(m,n) = 2」（⟸ K3225 全称定理・⟹ 43 ケース掃引）。"
+  - type: related
+    target: K3267
+    note: "本項目の open_questions「残る未掃引: dim 23 の 7 ケースと dim 24 の (13,13)」を K3267 が部分解決: dim 23 の軽い 5 ケース（39 候補・W 全比較）と dim 24 の (13,13)（候補不在・DIM-OBS）を掃引して非 cyclic と確定。gcd>1 掃引が dim ≤ 22 + dim 24 + dim 23 の 5/7（49/51 ケース）に拡張。残る (6,20)（176 候補）・(12,14)（393 候補）の候補数と全候補 A_2 = 0 は K3267 で記録済み。A2-LEM は K3267 の全候補判定に使用。"
 artifacts:
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/README.md
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/scripts/emxen_cycobs_d21d22_verify.py
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/outputs/emxen_cycobs_d21d22_verify.json
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/outputs/emxen_cycobs_d21d22_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 22 の全 43 ケースまで計算証拠・一般論なし）。残る未掃引: dim 23 の (4,22)・(6,20)・(8,18)・(10,16)・(12,14)・(5,20)・(10,15) と dim 24 の (13,13)（N=169・Φ_13/Φ_169 の EDF が必要）。A2-LEM の一般化（A_w 判定の多項式割り算版）は未開拓。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
+open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 24 で 49/51 ケースまで計算証拠・一般論なし）。残る未掃引: dim 23 の (6,20)（176 候補）・(12,14)（393 候補）の W 比較（全候補 A_2 = 0 は A2-LEM で検証済み・K3267 で候補数を記録）。A2-LEM の一般化（A_w 判定の多項式割り算版）は未開拓。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane
 ---
@@ -98,6 +101,7 @@ log byte-identical・JSON は meta.elapsed_sec 以外 byte-identical）が
 - A2-LEM は全称・初等（上記の証明・検証器 docstring にも同一内容）。
 - 7 個の「非 cyclic」判定は証明済み（CYC-OBS の有限完全適用）。
 - 「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic」の全称予想は**未証明のまま**
-  （43 ケースは計算証拠）。
+  （dim ≤ 22 の 43 ケースは計算証拠・K3267 により dim ≤ 24 で
+  49/51 ケースまで拡張）。
 - LEM-W2（廃案）は偽の補題として記録。
 - 11×11 空盤の勝敗 UNKNOWN は不変・verdicts は不消費。
