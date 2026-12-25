@@ -1,0 +1,2 @@
+stdlib only (python3 >= 3.8): json, sys, time, math.gcd, math.factorial, itertools.permutations, random.Random (fixed seed 12345, deterministic)
+no network, no repo checkout, deterministic (byte-identical except meta.elapsed_sec, confirmed 2 runs)
