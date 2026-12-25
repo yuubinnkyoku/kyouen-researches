@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0840z-grid-pairwise-c4-dual
 session: 2026-12-25 0840z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3246]
 ---
@@ -44,3 +44,9 @@ K3244 open「C4の逆: Kの不変因子からペアワイズgcd多重集合を�
 - センサス統計は有限データ。11×11空盤UNKNOWN不変・verdicts不消費・
   check.py/build.py未実施（repo checkoutなし・慣例開示）。
 - K番号は仮番号（出版時に最新mainで空き確認）。q点版・固定幅には未到達。
+
+## CLOSE (2026-12-25 0840z)
+
+- 出版完了: commit 698f0eb8（main・単一コミット9ファイル）。
+- fetch-back照合: 9/9 byte-exact一致（remote raw == local raw）。
+- K3244 open「C4逆写像」はK3246（C4D-INVERSE/FAIL/NEC）で解決済みとしてクローズ。
