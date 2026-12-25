@@ -1,0 +1,6 @@
+runtime: python3 (CPython, system)
+imports: json, math, sys, time, collections.Counter, collections.defaultdict
+third-party: none
+platform: linux sandbox (reset mid-session; post-reset rerun only)
+inputs: none (all case data generated deterministically in-code)
+outputs: outputs/grid_pairwise_ann_tight_verify.json (deterministic, byte-identical on re-run except meta.elapsed_sec), outputs/grid_pairwise_ann_tight_verify.log (stdout summary)
