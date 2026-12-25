@@ -1,0 +1,12 @@
+Dependencies of oddq-crt-kfactor-product-lemmas-0100z-20261225 (sha256 verified):
+
+None. This kit has no external data dependencies.
+
+kfactor_crt_verify.py is deterministic pure Python 3 (standard
+library only: json, os, sys, time). All cyclic codes, grid/tensor
+products, the CRT relabel, GF(2^M) fields (M = ord_N(2) <= 20,
+primitive-polynomial search + log/antilog tables), minimal
+polynomials, the cyclotomic factorization of x^n+1, and the trial
+factorization fallback (for the ord_1155(2)=60 tuple) are
+constructed from first principles in-script. No input files, no
+reference values from other kits.
