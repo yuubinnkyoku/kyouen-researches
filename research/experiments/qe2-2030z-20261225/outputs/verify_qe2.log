@@ -1,0 +1,39 @@
+verify_qe2.py — QAUT-E2MN kit (K3281: qaut-e2mn)
+python 3.12.14
+--- check qaut_brute ---
+check qaut_brute: PASS
+  (2,2): |Q| = 8, brute |Aut(Q)| = 24 (expected 24 = S_4), constructed match = True
+  (2,3): |Q| = 16, brute |Aut(Q)| = 48 (expected 48 = C_2 wreath S_3), constructed match = True
+  (2,4): |Q| = 32, brute |Aut(Q)| = 384 (expected 384 = C_2 wreath S_4), constructed match = True
+  (3,3): |Q| = 32, brute |Aut(Q)| = 72 (expected 72 = (S_3xS_3) wreath C_2), constructed match = True
+--- check qaut_minwords ---
+check qaut_minwords: PASS
+  (3,5): |Q| = 128, d(Q) = 3 (= min(m,n)), min-words = 5, predicted (cols) = 5, match = True
+  (4,5): |Q| = 256, d(Q) = 4 (= min(m,n)), min-words = 5, predicted (cols) = 5, match = True
+  (5,5): |Q| = 512, d(Q) = 5 (= min(m,n)), min-words = 10, predicted (rows union cols) = 10, match = True
+  (2,5): |Q| = 64, d(Q) = 2 (= min(m,n)), min-words = 5, predicted (cols) = 5, match = True
+--- check e2mn_33 ---
+check e2mn_33: PASS
+  (3,3): |code| = 32 (dim 7), generator membership = True (22 generators: 9 fiber flips + 6+6 grid + T)
+  (3,3): |constructed Aut| = 36864 (expected 2^9 * 72 = 36864), full 18-cycles = 0 (expected 0: gcd(3,3)=3, quotient non-cyclic, K3276)
+  (3,3): sign formula sgn = (-1)^sum(eps): violations = 0, |cap A| = 18432 (expected 18432, index 2)
+--- check e2mn_35 ---
+check e2mn_35: PASS
+  (3,5): fiber flips in Aut = True (15/15, u_0=u_1 so flips fix all 128 words), grid membership = True
+  (3,5): full criterion: 48 grid-fulls x 128 eps sample: violations = 0, fulls with odd sum = 3072, with even sum = 0 (full ⟺ sum eps odd)
+  (3,5): arithmetic: |Aut| = 2^15*3!*5! = 23592960, #full = 48*2^14 = 786432 = |Aut|/(2mn) ok = True (single class)
+  (3,5): centralizer of one full: algebraic solutions = 30 (expected 2mn = 30), solution set == powers of c: True (C_Aut(c) = <c>)
+--- check e2e2n ---
+check e2e2n: PASS
+  (2,2,2): |code| = 2 (完全反復), brute |Aut| = 40320 (expected 40320 = |S_8|)
+  (2,2,3): |code| = 8 (スライス定数, dim 3), R-premises: same-slice equal = True, diff-slice separated = True
+  (2,2,3): constructed S_4 wreath S_3 = 82944 elements, all in Aut = True (Aut = S_4 wreath S_3 by R-invariance, paper)
+--- check regressions ---
+check regressions: PASS
+  K3279: Aut(E_2 x E_n) = C_2 wreath S_n — Q(2,n) has the SAME Aut (48/384 at n=3,4): the E_2-factor wreath mechanism is parity-independent (check 1)
+  K3234/K3223: (3,3) Aut(E_3xE_3) = 72 = Aut(Q(3,3)) (check 1): 4 not in {m,n} so COR-QAUT-PARITY applies
+  K3275/K3273: (4,odd) quotient H_n fulls 3(n-1)!4^n/2 cited for the 4 in {m,n} E2MN arithmetic (paper proof); kit anchors the 4-free cases
+  K3276: gcd>1 non-cyclic: (3,3) E2MN full 18-cycles = 0 (check 3)
+  K3280 THM-PRODA-R: k=3 E_2 family: 2mn even so fulls need sum eps odd => all fulls odd => R(Aut cap A) = empty: consistent with survival iff coprime and both odd (impossible here since 2 | 2mn)
+  K3297 merged open 2: first family (E_2 factor, k=3) resolved by THM-E2MN
+RESULT: 6/6 checks PASS (ALL PASS)
