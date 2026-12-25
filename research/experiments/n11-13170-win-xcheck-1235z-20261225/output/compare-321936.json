@@ -1,0 +1,102 @@
+{
+ "xcheck": "n11-13170 WIN key 321936 cross-host re-measurement (1235z)",
+ "key": "321936",
+ "key_lo": "1152921508906008608",
+ "key_hi": "262144",
+ "legal": 86,
+ "published_ref": "research/experiments/n11-13170-battery-1125z-20261225 (1125z closure, STOP_AT_WIN terminal 7/62)",
+ "engine_pins": {
+  "jsreplay.js": "845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df",
+  "third_impl.js": "08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998"
+ },
+ "verdict": "WIN(1) @15M reproduced node-exact on both engines (gate 4/4 + third A/B pair)",
+ "checks": [
+  {
+   "check": "gate-tags",
+   "ok": true,
+   "detail": "pp1,pp2,pp3,pp4"
+  },
+  {
+   "check": "gate-pp1-field-exact",
+   "ok": true,
+   "detail": "pub=0,5,86,0,15000000,1,8108252,1152921508906008608,262144 new=0,5,86,0,15000000,1,8108252,1152921508906008608,262144"
+  },
+  {
+   "check": "gate-pp2-field-exact",
+   "ok": true,
+   "detail": "pub=0,5,86,0,15000000,1,8108252,1152921508906008608,262144 new=0,5,86,0,15000000,1,8108252,1152921508906008608,262144"
+  },
+  {
+   "check": "gate-pp3-field-exact",
+   "ok": true,
+   "detail": "pub=0,5,86,0,15000000,1,8108252,1152921508906008608,262144 new=0,5,86,0,15000000,1,8108252,1152921508906008608,262144"
+  },
+  {
+   "check": "gate-pp4-field-exact",
+   "ok": true,
+   "detail": "pub=0,5,86,0,15000000,1,8108252,1152921508906008608,262144 new=0,5,86,0,15000000,1,8108252,1152921508906008608,262144"
+  },
+  {
+   "check": "gate-4of4-node-exact-8108252",
+   "ok": true,
+   "detail": "nodes=['8108252']"
+  },
+  {
+   "check": "gate-result-WIN-1",
+   "ok": true,
+   "detail": "result=1 on all 4 passes"
+  },
+  {
+   "check": "third-tags",
+   "ok": true,
+   "detail": "A,B"
+  },
+  {
+   "check": "third-AB-pair-identical-new",
+   "ok": true,
+   "detail": "A==B excluding tag/wall"
+  },
+  {
+   "check": "third-A-field-exact",
+   "ok": true,
+   "detail": "pub=321936,5,86,86,1,9633110,5103978,1152921508906008608,262144,clean,quads=95670,ttOverwrites=5438808,memoPower=22 new=321936,5,86,86,1,9633110,5103978,1152921508906008608,262144,clean,quads=95670,ttOverwrites=5438808,memoPower=22"
+  },
+  {
+   "check": "third-B-field-exact",
+   "ok": true,
+   "detail": "pub=321936,5,86,86,1,9633110,5103978,1152921508906008608,262144,clean,quads=95670,ttOverwrites=5438808,memoPower=22 new=321936,5,86,86,1,9633110,5103978,1152921508906008608,262144,clean,quads=95670,ttOverwrites=5438808,memoPower=22"
+  },
+  {
+   "check": "third-result-WIN-1-nodes-9633110",
+   "ok": true,
+   "detail": "result=1 nodes=9633110 ttHits=5103978 ttOv=ttOverwrites=5438808"
+  },
+  {
+   "check": "legal-derived-86",
+   "ok": true,
+   "detail": "derived=86 both hosts"
+  },
+  {
+   "check": "done-marker-capres-res15",
+   "ok": true,
+   "detail": "capres=15000000 res15=1"
+  },
+  {
+   "check": "stop-first-win-present",
+   "ok": true,
+   "detail": "STOP_FIRST_WIN 321936 recorded on the xcheck host"
+  },
+  {
+   "check": "k18cal-gate-pin",
+   "ok": true,
+   "detail": "last bracket pp1/pp2 result=2 nodes=2794769 node-exact"
+  },
+  {
+   "check": "k18cal-third-pin",
+   "ok": true,
+   "detail": "third result=2 nodes=3206199 ttHits=1825665 ttOv=66792 clean"
+  }
+ ],
+ "pass": 17,
+ "fail": 0
+}
