@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0700z-grid-mu-tensor-duality
 session: 2026-12-25 0700z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3243]
 ---
@@ -67,3 +67,20 @@ K3239 open「gcd>1でのテンソル積側との対応」、K3241 open（K3242�
 - 11×11空盤のUNKNOWN不変・verdictsの消費なし（本セッションは不使用）。
 - repo checkoutなしのため check.py / build.py は未実施（慣例開示）。
 - q点版・固定幅盤・r人対戦・d次元版には未到達（open_questionsに記録）。
+
+
+## CLOSE (2026-12-25 0700z)
+
+- 出版完了: commit 8873dfe4（main・単一コミット9ファイル）。
+- fetch-back照合: 9/9 byte-exact一致（README.md 16173・verify.py 27129・
+  verify.json 17940・verify.log 113・MANIFEST-sha256 489・
+  MANIFEST-dependencies.txt 1094・K3243 item 9236・claim 2293・log 3511文字）。
+- K item: research/knowledge/items/K3243-grid-mu-tensor-duality.md
+  （status: proved・resolves-open K3241（K3242 open[0]も同時解決）・
+  extends K3239（独立再証明+新系C1/C2）・related K3242/K3238）。
+- 検証: 3728コードケース+6031 flag+3157 one-support+3728 ann/τid/巡回/
+  半単純+2217 ord行列+C1多項式側3728/3728+回帰 ALL PASS・決定的・
+  約0.3秒・stdlibのみ・exit 0。
+- 帰属: カーネルモジュール分類はK3239の定理（本セッションは独立再導出後に
+  優先権を発見・出版前に組み替え）。新規主張はC1・辞書・負の結果
+  （C2は記録係）のみ。重複出版なし。
