@@ -52,3 +52,25 @@ verdicts not consumed)
   instances should not duplicate.** In-flight batteries
   4508/4933/6126/6536/6538/7118/7626/7710/7869/9244/9303/9355/9463/
   9492 were not touched.
+
+## Measurement takeover (1235z, 2026-12-25)
+
+- Orphan basis: the 1030z host (re-bridge takeover 74d8771b 11:49:03Z,
+  runner r12) has published no 9496 checkpoint since the re-bridge and
+  no commit of any kind since 6126 ck14 1b97d8c1 12:20:30Z; at stake
+  time the 9496 silence is 112 min and the host silence 81 min, both
+  past the 75-95 min lane threshold (per-key cadence 5-15 min).
+- Stake pushed before any measurement; yield on any foreign 9496
+  publish per the first-claim precedent.
+- Scope: measurement-only partial takeover of the 17 remaining cold
+  keys (45/62 done on main), published priority order: 298991,
+  286523, 268195, 244486, 324033, 323895, 323180, 321431, 318183,
+  186806, 310111, 301162, 289229, 272038, 249354, 18148, 86769;
+  per-key 5-file immediate publication as ck30+, STOP_AT_WIN honored.
+- Partial bridge (disclosed): measure/k18cal scripts sha256-verified
+  against the kit MANIFEST, engines lane pins 845856175d... /
+  08ea958ff5..., keys-9496.txt bridged from main. The 45 done keys'
+  raws were NOT re-bridged (cold keys need no done-marker skip);
+  merge_raw / fixed audit / closure remain with the full-bridge owner.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
