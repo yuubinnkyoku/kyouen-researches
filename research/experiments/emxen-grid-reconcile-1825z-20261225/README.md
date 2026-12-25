@@ -1,7 +1,7 @@
-# emxen-grid-reconcile: two parallel threads on E_m×E_n, cross-validated (K3277)
+# emxen-grid-reconcile: two parallel threads on E_m×E_n, cross-validated (K3297)
 
 Session: 1825z fastlane, 2026-12-25 (task 5, after task 4's gcdnoncyc CLOSE).
-Knowledge item: **K3277**.
+Knowledge item: **K3297**.
 
 ## What happened
 
@@ -58,7 +58,7 @@ The 1825z task-4 open_questions updates published in K3253/K3255 said
 (min = 3, but |Aut| = 2304 ≠ 144 = |S_3×S_4|). The correct statement
 (m,n ≥ 3): **Aut(E_m×E_n) ≠ S_m×S_n ⟺ m = n or 4 ∈ {m,n}**. K3276's own
 case analysis is unaffected (for gcd>1, "4∈{m,n}, m≠n" forces min=4 since
-(3,4),(5,4),(4,odd) all have gcd=1). K3253/K3255 are corrected by K3277's
+(3,4),(5,4),(4,odd) all have gcd=1). K3253/K3255 are corrected by K3297's
 update commits; K3276's relations notes use the corrected phrasing.
 
 ## What each thread still uniquely owns
@@ -102,3 +102,10 @@ convention).
 Verifier: `scripts/verify_emxen_reconcile.py` (stdlib only,
 deterministic, ~7 s, exit 0 iff ALL PASS). Outputs:
 `outputs/emxen_reconcile_verify.{log,json}`.
+
+## リナンバーの開示（2026-12-25 2030z fastlane）
+
+本キットの K item は K3277 二重掃番の解消のため K3297 にリナンバーされた
+（並走 1930z セッションの K3277-agrid-hol-a-intersect が 3 分先行出版。
+内容は同一・id と参照のみ更新）。script/outputs は出版時の決定的成果物なので
+不改変。MANIFEST の README 行は本編集に合わせて再計算（他行は不改変）。

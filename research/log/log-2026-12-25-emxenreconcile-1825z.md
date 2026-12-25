@@ -1,4 +1,4 @@
-# 2026-12-25 1825z fastlane task 5: emxenreconcile — 2並走スレッド重複の発見と照合（K3277）
+# 2026-12-25 1825z fastlane task 5: emxenreconcile — 2並走スレッド重複の発見と照合（K3297）
 
 ## レーン選定
 
@@ -42,7 +42,7 @@ task 4（K3276 gcdnoncyc）CLOSE 後、次課題候補（m ≤ 2 境界の統合
    出版した「Aut ≠ S_m×S_n ⟺ min(m,n) = 4」は (3,4)（min=3・
    |Aut| = 2304）に対して誤り。正しくは「m = n ∨ 4 ∈ {m,n}」。
    K3253/K3255 を修正。K3276 自体の場合分けは gcd>1 範囲で影響なし。
-4. **K3277 出版 + 10項目に相互参照 relation 追加**
+4. **K3297 出版 + 10項目に相互参照 relation 追加**
    （K3234/K3253/K3254/K3255/K3258/K3263/K3273/K3274/K3275/K3276）。
    K3276 には本文冒頭に先行出版の補記を追加。
 5. **merged open**: k≥3 への #full = |Aut|/N 単一類理論の拡張
@@ -55,12 +55,12 @@ task 4（K3276 gcdnoncyc）CLOSE 後、次課題候補（m ≤ 2 境界の統合
   K3276/K3273/K3274 には先行出版（K3234）への言及を補記した。
 - erratum 1件を修正（K3253/K3255 の open_questions）。
 - 毎時実行の今後のタスク選定は threads 統合後の open リスト
-  （K3277 open_questions）を参照のこと。
+  （K3297 open_questions）を参照のこと。
 
 ## 出版
 
 - キット: research/experiments/emxen-grid-reconcile-1825z-20261225/
-- K 項目: K3277（新規・reconciliation）+ 10項目更新
+- K 項目: K3297（新規・reconciliation）+ 10項目更新
 - claim: claim-2026-12-25-1825z-emxenreconcile（OPEN dac13698 → CLOSE）
 
 ## エピステミック状態
@@ -68,3 +68,9 @@ task 4（K3276 gcdnoncyc）CLOSE 後、次課題候補（m ≤ 2 境界の統合
 照合・有限一致点は機械確認（決定的・log byte-identical）。COR-AUT-CHAR
 は K3234 の全称証明済み Aut 表の読み替え。11×11 空盤 UNKNOWN 不変・
 verdicts 不消費・check.py/build.py は repo checkout なし運用の慣例開示。
+
+## リナンバーの開示（2026-12-25 2030z fastlane）
+
+本 log の対象 K item（emxen-grid-reconcile）は K3277 二重掃番の解消のため
+K3297 にリナンバーされた（並走 1930z の K3277-agrid-hol-a-intersect が
+3 分先行出版。詳細は K3297 本文のリナンバーの記録と claim の開示）。

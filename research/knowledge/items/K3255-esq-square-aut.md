@@ -27,14 +27,14 @@ relations:
     target: K3276
     note: "本項目の open「全称予想の非正方検証」を K3276 THM-GCD-NONCYC が解決（正方 SQ-NOCYC + 非正方 Aut 分類アセンブリで全称予想が全称証明）。COR-CYC-CLASS: E_m×E_n（m,n ≥ 3）は cyclic ⟺ gcd = 1。"
   - type: related
-    target: K3277
-    note: "正方 Aut = (S_m×S_m)⋊C_2（m ≠ 4）と full m²-cycle 不存在（TRANS-CYC）は thread B の K3234 m=n 行・Lemma 7 転置ケースと一致（K3277 照合・m=5 位数 28,800 一致）。"
+    target: K3297
+    note: "正方 Aut = (S_m×S_m)⋊C_2（m ≠ 4）と full m²-cycle 不存在（TRANS-CYC）は thread B の K3234 m=n 行・Lemma 7 転置ケースと一致（K3297 照合・m=5 位数 28,800 一致）。"
 artifacts:
   - research/experiments/esq-square-aut-1035z-20261225/README.md
   - research/experiments/esq-square-aut-1035z-20261225/scripts/esq_square_aut_verify.py
   - research/experiments/esq-square-aut-1035z-20261225/outputs/esq_square_aut_verify.json
   - research/experiments/esq-square-aut-1035z-20261225/outputs/esq_square_aut_verify.log
-open_questions: "[2026-12-25 1825z 更新: 非正方 Aut の完全同定は K3273（(4,·) 族）+ K3274（両偶 ≥ 6）+ K3258（m 奇）で完成（Aut ≠ S_m×S_n ⟺ m = n ∨ 4 ∈ {m,n}・task 5 erratum 修正: 元の「min(m,n) = 4」は (3,4)（min=3・|Aut| = 2304）に対して誤り・K3277 R3/R5 で機械確認）。] [2026-12-25 1825z task 4 更新: 全称予想の非正方検証は K3276 THM-GCD-NONCYC で完了 ⟹ 全称予想が全称証明済み（正方 SQ-NOCYC + 非正方アセンブリ）。SQAUT の構造帰着（ローク/L(K_m) クリーク構造）の E_m×E_n への一般化（最小語が交差語になる条件 = 重量解析の非対称版）。[2026-12-25 1825z 更新: K3256 G_n の full Aut 同定は K3273 で解決（Aut = G_n・|Aut(E_4×E_6)| = 4,423,680）。]"
+open_questions: "[2026-12-25 1825z 更新: 非正方 Aut の完全同定は K3273（(4,·) 族）+ K3274（両偶 ≥ 6）+ K3258（m 奇）で完成（Aut ≠ S_m×S_n ⟺ m = n ∨ 4 ∈ {m,n}・task 5 erratum 修正: 元の「min(m,n) = 4」は (3,4)（min=3・|Aut| = 2304）に対して誤り・K3297 R3/R5 で機械確認）。] [2026-12-25 1825z task 4 更新: 全称予想の非正方検証は K3276 THM-GCD-NONCYC で完了 ⟹ 全称予想が全称証明済み（正方 SQ-NOCYC + 非正方アセンブリ）。SQAUT の構造帰着（ローク/L(K_m) クリーク構造）の E_m×E_n への一般化（最小語が交差語になる条件 = 重量解析の非対称版）。[2026-12-25 1825z 更新: K3256 G_n の full Aut 同定は K3273 で解決（Aut = G_n・|Aut(E_4×E_6)| = 4,423,680）。]"
 date: 2026-12-25
 session: 2026-12-25 1035z fastlane
 ---

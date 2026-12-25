@@ -34,9 +34,9 @@ relations:
     note: "BOTHEVEN-AUT が場合 (iii) の両偶 ≥ 6 の Aut = S_m×S_n を供給。"
   - type: related
     target: K3234
-    note: "同一の全称命題（cyclic ⟺ gcd=1・m,n ≥ 3）+ Aut 完全決定が 0245z 並走セッションの K3234（grid 記法・c(x,y) 定義可能性と monodromy のルート）で先行全称証明済みだった（本項目出版後に K3277 で発見・同一符号を機械確認）。本項目は独立ルート（Aut 分類アセンブリ）による再証明。数値完全一致。"
+    note: "同一の全称命題（cyclic ⟺ gcd=1・m,n ≥ 3）+ Aut 完全決定が 0245z 並走セッションの K3234（grid 記法・c(x,y) 定義可能性と monodromy のルート）で先行全称証明済みだった（本項目出版後に K3297 で発見・同一符号を機械確認）。本項目は独立ルート（Aut 分類アセンブリ）による再証明。数値完全一致。"
   - type: related
-    target: K3277
+    target: K3297
     note: "thread A/B 重複照合の本体記録（erratum 修正を含む）。"
 artifacts:
   - research/experiments/gcdnoncyc-1825z-20261225/README.md
@@ -50,7 +50,7 @@ session: 2026-12-25 1825z fastlane (task 4)
 
 # GCD-NONCYC: gcd>1 積符号の非 cyclic 全称定理と cyclic 分類の完成（K3263 主 open・K3254/K3255/K3253/K3258 移管 open の解決）
 
-（2026-12-25 1825z task 5 補記: 出版後に発見したが、同一の全称命題「m,n ≥ 3 で cyclic ⟺ gcd(m,n) = 1」+ Aut 完全決定は 0245z 並走セッションの K3234（grid(E_m,E_n) 記法・c(x,y) 定義可能性と monodromy のルート）が数時間先行して全称証明済みだった。E_m×E_n と grid(E_m,E_n) は同一符号（K3277 R1 で語集合一致を機械確認）。本項目の価値は独立ルート（Aut 分類完成のアセンブリ）による再証明であり、両ルートの数値は完全一致（K3277 R2-R8・8/8 ALL PASS）。詳細は K3277。）
+（2026-12-25 1825z task 5 補記: 出版後に発見したが、同一の全称命題「m,n ≥ 3 で cyclic ⟺ gcd(m,n) = 1」+ Aut 完全決定は 0245z 並走セッションの K3234（grid(E_m,E_n) 記法・c(x,y) 定義可能性と monodromy のルート）が数時間先行して全称証明済みだった。E_m×E_n と grid(E_m,E_n) は同一符号（K3297 R1 で語集合一致を機械確認）。本項目の価値は独立ルート（Aut 分類完成のアセンブリ）による再証明であり、両ルートの数値は完全一致（K3297 R2-R8・8/8 ALL PASS）。詳細は K3297。）
 
 ## 主張（proved・全称・アセンブリ証明＋有限機械アンカー）
 
