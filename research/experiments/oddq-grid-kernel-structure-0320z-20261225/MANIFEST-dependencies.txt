@@ -1,0 +1,9 @@
+No external data dependencies. scripts/grid_kernel_structure_verify.py uses
+Python stdlib only (json, sys, itertools, math) and is deterministic
+(re-run produces byte-identical outputs/grid_kernel_structure_verify.json).
+
+Framework references (definitions only, no data import):
+- K3230 (grid product = image of the sum map, g_G = gcd(g_1h_1,...,g_kh_k, x^N+1))
+- K3231 (k=2 kappa dim formula dim G = dim1+dim2-kappa1*kappa2)
+- K3232 (rho dim formula dim G = sum dim - sum rho + max rho, rho_r = 2^v2(n_r) - val_{x+1}(g_r))
+- K3229 (all-odd e-formula regression target)

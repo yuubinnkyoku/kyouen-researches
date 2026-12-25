@@ -1,0 +1,434 @@
+{
+ "meta": {
+  "checks": [
+   "R1_dim_sum_minus_max",
+   "R2_dim_kappa_count",
+   "R3_identity",
+   "S1_ones_only",
+   "S2_explicit_span",
+   "S3_tau_id",
+   "S4_in_Kr",
+   "S5_pair_dim",
+   "S5_pair_in_K",
+   "S6_star_dim",
+   "S6_star_membership",
+   "S7_dim",
+   "S7_membership",
+   "S8_ideal_image",
+   "E1_kappa_product",
+   "E2_e_formula"
+  ],
+  "deterministic": true,
+  "item": "K3237 (provisional)",
+  "subject": "k-factor grid kernel structure (pairwise coprime, any parity)"
+ },
+ "summary": {
+  "all_pass": true,
+  "deep_even_combos": 996,
+  "nonzero_K_combos": 1404,
+  "total_combos": 2156,
+  "total_ok": 2156
+ },
+ "tuples": [
+  {
+   "N": 15,
+   "all_pass": true,
+   "combos": 16,
+   "ns": [
+    3,
+    5
+   ],
+   "ok": 16,
+   "stats": {
+    "deep_even": 0,
+    "kappa_hist": {
+     "0": 4,
+     "1": 8,
+     "2": 4
+    },
+    "max_dimK": 1,
+    "nonzero_K": 4
+   }
+  },
+  {
+   "N": 12,
+   "all_pass": true,
+   "combos": 20,
+   "ns": [
+    4,
+    3
+   ],
+   "ok": 20,
+   "stats": {
+    "deep_even": 12,
+    "kappa_hist": {
+     "0": 2,
+     "1": 10,
+     "2": 8
+    },
+    "max_dimK": 1,
+    "nonzero_K": 8
+   }
+  },
+  {
+   "N": 20,
+   "all_pass": true,
+   "combos": 20,
+   "ns": [
+    4,
+    5
+   ],
+   "ok": 20,
+   "stats": {
+    "deep_even": 12,
+    "kappa_hist": {
+     "0": 2,
+     "1": 10,
+     "2": 8
+    },
+    "max_dimK": 1,
+    "nonzero_K": 8
+   }
+  },
+  {
+   "N": 24,
+   "all_pass": true,
+   "combos": 36,
+   "ns": [
+    8,
+    3
+   ],
+   "ok": 36,
+   "stats": {
+    "deep_even": 28,
+    "kappa_hist": {
+     "0": 2,
+     "1": 18,
+     "2": 16
+    },
+    "max_dimK": 1,
+    "nonzero_K": 16
+   }
+  },
+  {
+   "N": 18,
+   "all_pass": true,
+   "combos": 24,
+   "ns": [
+    9,
+    2
+   ],
+   "ok": 24,
+   "stats": {
+    "deep_even": 8,
+    "kappa_hist": {
+     "0": 4,
+     "1": 12,
+     "2": 8
+    },
+    "max_dimK": 1,
+    "nonzero_K": 8
+   }
+  },
+  {
+   "N": 10,
+   "all_pass": true,
+   "combos": 12,
+   "ns": [
+    5,
+    2
+   ],
+   "ok": 12,
+   "stats": {
+    "deep_even": 4,
+    "kappa_hist": {
+     "0": 2,
+     "1": 6,
+     "2": 4
+    },
+    "max_dimK": 1,
+    "nonzero_K": 4
+   }
+  },
+  {
+   "N": 36,
+   "all_pass": true,
+   "combos": 40,
+   "ns": [
+    4,
+    9
+   ],
+   "ok": 40,
+   "stats": {
+    "deep_even": 24,
+    "kappa_hist": {
+     "0": 4,
+     "1": 20,
+     "2": 16
+    },
+    "max_dimK": 1,
+    "nonzero_K": 16
+   }
+  },
+  {
+   "N": 40,
+   "all_pass": true,
+   "combos": 36,
+   "ns": [
+    8,
+    5
+   ],
+   "ok": 36,
+   "stats": {
+    "deep_even": 28,
+    "kappa_hist": {
+     "0": 2,
+     "1": 18,
+     "2": 16
+    },
+    "max_dimK": 1,
+    "nonzero_K": 16
+   }
+  },
+  {
+   "N": 48,
+   "all_pass": true,
+   "combos": 68,
+   "ns": [
+    16,
+    3
+   ],
+   "ok": 68,
+   "stats": {
+    "deep_even": 60,
+    "kappa_hist": {
+     "0": 2,
+     "1": 34,
+     "2": 32
+    },
+    "max_dimK": 1,
+    "nonzero_K": 32
+   }
+  },
+  {
+   "N": 30,
+   "all_pass": true,
+   "combos": 36,
+   "ns": [
+    6,
+    5
+   ],
+   "ok": 36,
+   "stats": {
+    "deep_even": 12,
+    "kappa_hist": {
+     "0": 6,
+     "1": 18,
+     "2": 12
+    },
+    "max_dimK": 1,
+    "nonzero_K": 12
+   }
+  },
+  {
+   "N": 18,
+   "all_pass": true,
+   "combos": 24,
+   "ns": [
+    2,
+    9
+   ],
+   "ok": 24,
+   "stats": {
+    "deep_even": 8,
+    "kappa_hist": {
+     "0": 4,
+     "1": 12,
+     "2": 8
+    },
+    "max_dimK": 1,
+    "nonzero_K": 8
+   }
+  },
+  {
+   "N": 105,
+   "all_pass": true,
+   "combos": 128,
+   "ns": [
+    3,
+    5,
+    7
+   ],
+   "ok": 128,
+   "stats": {
+    "deep_even": 0,
+    "kappa_hist": {
+     "0": 16,
+     "1": 48,
+     "2": 48,
+     "3": 16
+    },
+    "max_dimK": 2,
+    "nonzero_K": 64
+   }
+  },
+  {
+   "N": 30,
+   "all_pass": true,
+   "combos": 48,
+   "ns": [
+    2,
+    3,
+    5
+   ],
+   "ok": 48,
+   "stats": {
+    "deep_even": 16,
+    "kappa_hist": {
+     "0": 4,
+     "1": 16,
+     "2": 20,
+     "3": 8
+    },
+    "max_dimK": 2,
+    "nonzero_K": 28
+   }
+  },
+  {
+   "N": 60,
+   "all_pass": true,
+   "combos": 80,
+   "ns": [
+    4,
+    3,
+    5
+   ],
+   "ok": 80,
+   "stats": {
+    "deep_even": 48,
+    "kappa_hist": {
+     "0": 4,
+     "1": 24,
+     "2": 36,
+     "3": 16
+    },
+    "max_dimK": 2,
+    "nonzero_K": 52
+   }
+  },
+  {
+   "N": 84,
+   "all_pass": true,
+   "combos": 160,
+   "ns": [
+    4,
+    3,
+    7
+   ],
+   "ok": 160,
+   "stats": {
+    "deep_even": 96,
+    "kappa_hist": {
+     "0": 8,
+     "1": 48,
+     "2": 72,
+     "3": 32
+    },
+    "max_dimK": 2,
+    "nonzero_K": 104
+   }
+  },
+  {
+   "N": 210,
+   "all_pass": true,
+   "combos": 288,
+   "ns": [
+    6,
+    5,
+    7
+   ],
+   "ok": 288,
+   "stats": {
+    "deep_even": 96,
+    "kappa_hist": {
+     "0": 24,
+     "1": 96,
+     "2": 120,
+     "3": 48
+    },
+    "max_dimK": 2,
+    "nonzero_K": 168
+   }
+  },
+  {
+   "N": 90,
+   "all_pass": true,
+   "combos": 96,
+   "ns": [
+    2,
+    9,
+    5
+   ],
+   "ok": 96,
+   "stats": {
+    "deep_even": 32,
+    "kappa_hist": {
+     "0": 8,
+     "1": 32,
+     "2": 40,
+     "3": 16
+    },
+    "max_dimK": 2,
+    "nonzero_K": 56
+   }
+  },
+  {
+   "N": 210,
+   "all_pass": true,
+   "combos": 384,
+   "ns": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "ok": 384,
+   "stats": {
+    "deep_even": 128,
+    "kappa_hist": {
+     "0": 16,
+     "1": 80,
+     "2": 144,
+     "3": 112,
+     "4": 32
+    },
+    "max_dimK": 3,
+    "nonzero_K": 288
+   }
+  },
+  {
+   "N": 420,
+   "all_pass": true,
+   "combos": 640,
+   "ns": [
+    4,
+    3,
+    5,
+    7
+   ],
+   "ok": 640,
+   "stats": {
+    "deep_even": 384,
+    "kappa_hist": {
+     "0": 16,
+     "1": 112,
+     "2": 240,
+     "3": 208,
+     "4": 64
+    },
+    "max_dimK": 3,
+    "nonzero_K": 512
+   }
+  }
+ ]
+}
