@@ -31,3 +31,12 @@ claim (1125z): class-13170 battery - u62-band viable_rank 169 =
   on this kit triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## CLOSED (1125z, 2026-12-25 12:11Z)
+
+STOP_AT_WIN terminal at 7/62: 6 LOSS(2) + 1 WIN (321936,
+first WIN witness for class 13170, dual-service 9274+13170).
+k18cal START/END PASS, merge_raw 32/14 rows, build_verdict 7
+rows 0 mismatches, fixed audit 6 PASS + WIN-flags only.
+Battery CLOSED. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch.

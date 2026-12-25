@@ -94,3 +94,32 @@ partner classes {9274, 10502, 7626, 4508}:
   closure docs (12255 full-LOSS closure template).
 - Env reset: rebuild kit from main (this stake + published per-key
   raws), k18cal START, fixed audit, runner resume.
+
+## Closure (1125z, 2026-12-25 12:11Z): STOP_AT_WIN terminal
+
+- 7/62 done at terminal: 6 LOSS(2) (348522/250354/143353
+  pre-measured reuse + 453633/453632 @15M + 453644 @30M
+  battery) + **321936 WIN(1) @15M** (gate pp1-pp4 WIN
+  node-exact 8,108,252, third A/B pair-identical WIN 9,633,110
+  clean, legal 86, dual-service 9274+13170, **first WIN witness
+  for class 13170**; for 9274 an additional WIN witness - its
+  u58 battery already stopped at WIN children 198774/309408).
+- STOP_FIRST_WIN 321936 11:41:53Z; in-flight 453644 (30M
+  battery) and 453632 ran to completion (published ck2/ck3),
+  runner SLICE_END 12:08:56Z done=7/62, no further launches.
+- k18cal START 11:31:09Z / END 12:11:46Z both PASS (gate
+  2,794,769 node-exact, third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean on both brackets).
+- merge_raw: 32 gate rows / 14 third rows in keys-13170.txt
+  priority order. build_verdict: 7 rows, 0 gate-vs-third
+  mismatches, 0 pair mismatches.
+- Fixed audit at closure: 6 PASS + 321936 WIN-flags only
+  (WIN-gate-row; WIN-third-row - 8910 closure convention; all
+  structural invariants pass: gate 4/4 node-exact per key, third
+  A/B pair-identical, legal derived == expected, 30M battery
+  structure on the res15=0 key).
+- **Battery CLOSED (STOP_AT_WIN terminal, 7/62).** 55 keys
+  remain unmeasured (moot for this kit per the STOP marker).
+- 11x11 empty board **UNKNOWN** (unchanged); verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is chain-owner-only.
