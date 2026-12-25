@@ -153,3 +153,20 @@ battery was touched.
   note.
 - Epistemic state: 11x11 empty board **UNKNOWN** (unchanged); verdicts
   NOT consumed; all rows adoption-pending scratch.
+
+## Addendum-1: 301307 third-lane 60M supplement (2026-12-25 01:57Z)
+
+- A60/B60 (kit third_run equivalent, cap=60000000, parallel, wall
+  222.19/221.30s): pair-identical LOSS (result=2) @ 33,820,974 nodes,
+  ttHits 17,136,224, ttOv 29,626,670, clean. The 301307 third lane
+  resolves at 60M, consistent with the gate lane (battery b1-b4 LOSS
+  node-exact 28,524,058 @30M).
+- costchild-verdict-9498.csv rebuilt: 62 rows, all verdict=2, all
+  third_verdict=2 (61 @cap 15M + 301307 @cap 60M), all pairs
+  identical, 0 mismatches. raw-third.txt now 128 rows.
+- The fixed audit's 301307 flag (A30-result-vs-gate 0 vs 2) is
+  unchanged and expected: the audit escalation rule reads only
+  A30/B30 and has no 60M-supplement category. Script unchanged.
+- Supplement details: output/supp/third-301307-60m.txt. Projection
+  only, not a verdict; 11x11 empty board UNKNOWN (unchanged);
+  verdicts NOT consumed; all rows adoption-pending scratch.
