@@ -2,7 +2,7 @@
 
 - session: 2026-12-25 1300z fastlane（同一実行内第3キット）
 - kit: research/experiments/emxen-cycobs-1300z-20261225/
-- 新規 K item: K3261-emxen-cycobs
+- 新規 K item: K3263-emxen-cycobs
 - 更新対象 K item: K3256-emxen46-supergrid（(4,6) cyclic 判定 open → 解決）・
   K3254-emxen-gcd-cyclic（残 gcd>1 ケース → 15 ケース解決・手法追加）
 - 前提: K3221（E_m×E_n 基本設定）・K3222/K3225（gcd=1 は CRT 対角シフトで

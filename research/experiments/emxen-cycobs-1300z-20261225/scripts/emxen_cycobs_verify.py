@@ -461,7 +461,7 @@ def main():
     print(LOG[-1], flush=True)
 
     RESULTS['meta'] = {'kit': 'emxen-cycobs-1300z-20261225',
-                       'k_numbers': ['K3261 (new)', 'K3256 (open resolved)',
+                       'k_numbers': ['K3263 (new)', 'K3256 (open resolved)',
                                      'K3254 (open resolved)'],
                        'all_pass': bool(all_ok),
                        'elapsed_sec': round(time.time() - T0, 2)}
