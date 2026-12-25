@@ -17,6 +17,9 @@ relations:
   - type: related
     target: K3273
     note: "本項目の open#1「leak 家族 Aut(E_m×E_4) m≥7 と Aut(E_4×E_6) で ratio が 1 を超えるか」を K3273 AUT4N-COMPLETE で解決: Aut(E_4×E_n) の完全決定（n ≥ 6 偶は Aut = G_n で #full = 0・ratio 0・R(Aut) = ∅・EQUAL-CHAR は空虚充足）から偶数側は ratio 1 を超えないことが確定。奇 n = 3,5 は ratio 1（単一類・(i)+(ii) 充足）。奇 n ≥ 7 の単一類は open。"
+  - type: related
+    target: K3275
+    note: "open_questions の「奇 n ≥ 7 の leak 家族 H_n での単一類検査」を K3275 HNFULL が解決: THM-HN-FULL の完全特徴づけから #full(H_n) = |H_n|/(4n)（全奇数 n ≥ 3）が従い、THM-EQUAL-CHAR により (i) R 上推移 + (ii) μ 全射は自動的に充足（計数ルートで単一類が証明されるため直接認証は不要）。n=7: 17,694,720・n=9: 15,854,469,120・n=11: 22,830,435,532,800・n=13: 48,217,879,845,273,600。"
 artifacts:
   - research/experiments/regcyc-class-1300z-20261225/README.md
   - research/experiments/regcyc-class-1300z-20261225/scripts/regcyc_class_verify.py
@@ -26,7 +29,7 @@ artifacts:
   - research/experiments/leak54-singleclass-1300z-20261225/scripts/leak54_singleclass_verify.py
   - research/experiments/leak54-singleclass-1300z-20261225/outputs/leak54_singleclass_verify.json
   - research/experiments/leak54-singleclass-1300z-20261225/outputs/leak54_singleclass_verify.log
-open_questions: "[2026-12-25 1825z 更新: open#1 は K3273 で解決（偶 n ≥ 6 は #full = 0・ratio 0・R(Aut) = ∅・奇 n=3,5 は ratio 1。ratio > 1 の可能性は奇 n ≥ 7 にのみ残る）。] 奇 n ≥ 7 の leak 家族 Aut(E_4×E_n) = H_n（|Aut| = 6·4^n·n!）での単一類検査（(i) R 上推移・(ii) μ 全射の直接認証・n=7 は |Aut| = 495,452,160）。E_N（偶乗数群）の合成数 N での符号閉公式（Lerch 型・機械範囲は N ≤ 9・素数は Zolotarev）。#orbits ≥ 3 の例の探索（Hol(C_N) の N ≥ 10・一般の推移群での多軌道の組合せ論）。[2026-12-25 1300z 更新: APP-LEAK テンプレートの (5,4) 直接適用は leak54 kit で完了（(i) R 4608 単一軌道 + (ii) im μ = U(20) で単一類・#full = 36864 を full cycle 列挙なしに構造認証・全要素収集による直接計算とも一致）。]"
+open_questions: "[2026-12-25 1825z 更新: open#1 は K3273 で解決（偶 n ≥ 6 は #full = 0・ratio 0・R(Aut) = ∅・奇 n=3,5 は ratio 1。ratio > 1 の可能性は奇 n ≥ 7 にのみ残る）。] [2026-12-25 1825z task 3 更新: 奇 n ≥ 7 の H_n 単一類検査は K3275 で解決（#full = |H_n|/(4n) 全奇数 n ≥ 3 ⟹ 単一類・(i)+(ii) は THM-EQUAL-CHAR から従う）。E_N（偶乗数群）の合成数 N での符号閉公式（Lerch 型・機械範囲は N ≤ 9・素数は Zolotarev）。#orbits ≥ 3 の例の探索（Hol(C_N) の N ≥ 10・一般の推移群での多軌道の組合せ論）。[2026-12-25 1300z 更新: APP-LEAK テンプレートの (5,4) 直接適用は leak54 kit で完了（(i) R 4608 単一軌道 + (ii) im μ = U(20) で単一類・#full = 36864 を full cycle 列挙なしに構造認証・全要素収集による直接計算とも一致）。]"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane (1825z update)
 ---

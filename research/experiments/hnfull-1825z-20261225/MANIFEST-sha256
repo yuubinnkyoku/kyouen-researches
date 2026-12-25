@@ -1,0 +1,8 @@
+# MANIFEST-sha256 — hnfull-1825z-20261225
+# kit: THM-HN-FULL + COR-SINGLE-CLASS (H_n = Aut(E_4×E_n), n odd >= 3)
+# determinism: /tmp copy + separate cwd rerun -> log byte-identical, JSON identical except meta.elapsed_sec (verified 2026-12-25)
+# verification: 7/7 checks ALL PASS, ~2.1s, deterministic, stdlib-only
+619a4e2a183d4eb8888d7917ba942e72d3667f736ea43510114ea042da400e77  README.md
+e925951c8e68b08fdc02c1fe649a8fe71017a752b88e8794ec69ddf11aaabbfd  scripts/verify_hnfull.py
+7c894c1d72b40ea51f65e623afbd188c906ebcb1e461a2a4792962911d1b9497  outputs/hnfull_verify.log
+7692e249d171335b13d8a825f18d959878e952ffabec8b353121570e06d09e80  outputs/hnfull_verify.json

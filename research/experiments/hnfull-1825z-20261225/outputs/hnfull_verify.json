@@ -1,0 +1,146 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "details": {
+    "n=3": {
+     "brute_force_pairs": 384,
+     "good_g_per_ord2_A": 32,
+     "total_good_g": 96
+    },
+    "n=5": {
+     "brute_force_pairs": 6144,
+     "good_g_per_ord2_A": 512,
+     "total_good_g": 1536
+    },
+    "n=7": {
+     "brute_force_pairs": 98304,
+     "good_g_per_ord2_A": 8192,
+     "total_good_g": 24576
+    }
+   },
+   "name": "criterion_full",
+   "pass": true
+  },
+  {
+   "details": {
+    "full_samples": 5043,
+    "note": "n=9 full brute force \u306f 6*4^9 = 1.57M \u3067\u91cd\u3044\u306e\u3067\u6a19\u672c (\u4e21\u65b9\u5411\u542b\u610f\u306f\u6a19\u672c\u5185\u3067\u5b8c\u5168)",
+    "samples": 20004
+   },
+   "name": "criterion_sample_n9",
+   "pass": true
+  },
+  {
+   "details": {
+    "conj_invariance": "2 extra n-cycles x 3 ord-2 A: good-g = 4^7/2 each",
+    "nonncycle_never_full_samples": 2000
+   },
+   "name": "tau_necessity_conj",
+   "pass": true
+  },
+  {
+   "details": {
+    "Deq0_maxlen_2n": 149,
+    "Dne0_single_orbit": 151,
+    "ordA3_maxlen_3n": 300
+   },
+   "name": "orbit_structure",
+   "pass": true
+  },
+  {
+   "details": {
+    "n=11": {
+     "aut": 1004539163443200,
+     "full_cycles": 22830435532800,
+     "ratio": 1
+    },
+    "n=13": {
+     "aut": 2507329751954227200,
+     "full_cycles": 48217879845273600,
+     "ratio": 1
+    },
+    "n=3": {
+     "aut": 2304,
+     "full_cycles": 192,
+     "ratio": 1
+    },
+    "n=5": {
+     "aut": 737280,
+     "full_cycles": 36864,
+     "ratio": 1
+    },
+    "n=7": {
+     "aut": 495452160,
+     "full_cycles": 17694720,
+     "ratio": 1
+    },
+    "n=9": {
+     "aut": 570760888320,
+     "full_cycles": 15854469120,
+     "ratio": 1
+    }
+   },
+   "name": "count_formula",
+   "pass": true
+  },
+  {
+   "details": {
+    "leak_family_ratio": {
+     "even_n_ge6": 0,
+     "odd_n_ge3": 1
+    },
+    "n=11": {
+     "#full": 22830435532800,
+     "classes": 1,
+     "|Aut|/N": 22830435532800
+    },
+    "n=3": {
+     "#full": 192,
+     "classes": 1,
+     "|Aut|/N": 192
+    },
+    "n=5": {
+     "#full": 36864,
+     "classes": 1,
+     "|Aut|/N": 36864
+    },
+    "n=7": {
+     "#full": 17694720,
+     "classes": 1,
+     "|Aut|/N": 17694720
+    },
+    "n=9": {
+     "#full": 15854469120,
+     "classes": 1,
+     "|Aut|/N": 15854469120
+    }
+   },
+   "name": "single_class_application",
+   "pass": true
+  },
+  {
+   "details": {
+    "K3225_crt_consistency": true,
+    "K3258_e34_e54": true,
+    "K3260_thm_count": "multiplier = #classes = 1 for all odd n >= 3",
+    "K3273_aut_e47": 495452160,
+    "even_side_no_full": 0
+   },
+   "name": "published_regression",
+   "pass": true
+  }
+ ],
+ "meta": {
+  "claim": "H_n full 4n-cycle characterization + single class for all odd n >= 3 (THM-HN-FULL)",
+  "deterministic": "byte-identical on rerun except meta.elapsed_sec",
+  "elapsed_sec": 2.14,
+  "kit": "hnfull-1825z-20261225",
+  "theorems": [
+   "THM-HN-FULL",
+   "COR-SINGLE-CLASS"
+  ]
+ },
+ "num_checks": 7,
+ "num_pass": 7
+}
