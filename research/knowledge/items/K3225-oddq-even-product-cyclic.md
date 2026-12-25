@@ -15,6 +15,9 @@ relations:
   - type: related
     target: K3221
     note: "cyclic 機構の整理: 直和は同サイズのみ (K3224)・積は gcd=1 なら常に + E_2 因子は gcd 不問・E_3×E_3 (gcd 3) は否"
+  - type: related
+    target: K3279
+    note: "E_2×E_n の Aut 側（Aut = C_2≀S_n 同定・full 2n-cycle criterion・#full = |Aut|/(2n) 単一類・符号）は K3279 が全称確定。本項目の cyclic 構造（生成多項式）と K3223 の cyclic 同値基準 (cyclic ⟺ Aut が full cycle を含む) が #full > 0 (全 n ≥ 3) で接続"
 artifacts:
   - path: research/experiments/oddq-even-product-cyclic-2255z-20261224/scripts/even_product_cyclic.py
     role: verifier

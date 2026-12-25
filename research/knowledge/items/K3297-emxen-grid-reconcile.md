@@ -46,7 +46,7 @@ artifacts:
   - research/experiments/emxen-grid-reconcile-1825z-20261225/scripts/verify_emxen_reconcile.py
   - research/experiments/emxen-grid-reconcile-1825z-20261225/outputs/emxen_reconcile_verify.json
   - research/experiments/emxen-grid-reconcile-1825z-20261225/outputs/emxen_reconcile_verify.log
-open_questions: "1. k≥3 への #full = |Aut|/N 単一類理論の拡張（thread B の pairwise-coprime cyclic 分類 K3235/K3236 と thread A の K3259/K3260/K3275 計数理論の橋渡し・未着手）。2. k≥3 で偶数因子を含む一般分類（K3234 open の継承）。3. V4フリップ族の k≥3 類似物（K3234 open の継承）。4. E_2×E_n の Aut = C_2≀S_n（n ≥ 3）と #full = (n−1)!·2^{n−1} = |Aut|/(2n) 単一類の既存扱い確認（K3222/K3225 に既にあるか要照合・本項目 R6 は n ≤ 4 の brute と構成 witness の回帰のみ）。"
+open_questions: "1. k≥3 への #full = |Aut|/N 単一類理論の拡張（thread B の pairwise-coprime cyclic 分類 K3235/K3236 と thread A の K3259/K3260/K3275 計数理論の橋渡し・未着手）。2. k≥3 で偶数因子を含む一般分類（K3234 open の継承）。3. V4フリップ族の k≥3 類似物（K3234 open の継承）。4. E_2×E_n の Aut = C_2≀S_n（n ≥ 3）と #full = (n−1)!·2^{n−1} = |Aut|/(2n) 単一類の既存扱い確認（K3222/K3225 に既にあるか要照合・本項目 R6 は n ≤ 4 の brute と構成 witness の回帰のみ）。[2026-12-25 2030z 更新: 4 は K3279 で解決（K3222/K3225 を照合し cyclic 構造は既存だが Aut 同定・#full 計数・単一類は未着手の新規領域と確認。K3279 が COR-E2N-AUT（Aut = C_2≀S_n・|Aut| = 2^n n!・n=2 は反復符号で S_4 例外）・COR-E2N-FULL（criterion: τ n-cycle ∧ Σε 奇・#full = |Aut|/(2n)・単一類・C_Aut(c) = ⟨c⟩）・COR-E2N-SIGN（sgn = (−1)^{Σε}・指数 2・R(∩A) = ∅）を全称確定。R6 brute 値 (2,2)=24・(2,3)=48・(2,4)=384 と回帰一致。）]"
 date: 2026-12-25
 session: 2026-12-25 1825z fastlane (task 5)
 ---

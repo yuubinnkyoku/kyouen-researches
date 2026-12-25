@@ -1,0 +1,31 @@
+verify_e2n.py — E2N-BOUNDARY kit (K3279: e2n-boundary-aut)
+python 3.12.14
+--- check code_model ---
+check code_model: PASS
+  n=2: |code| = 2 = 2^1 (dim = n - [n even]), code = {[w;w] : w in W}: match
+  n=3: |code| = 8 = 2^3 (dim = n - [n even]), code = {[w;w] : w in W}: match
+  n=4: |code| = 8 = 2^3 (dim = n - [n even]), code = {[w;w] : w in W}: match
+  n=5: |code| = 32 = 2^5 (dim = n - [n even]), code = {[w;w] : w in W}: match
+  n=6: |code| = 32 = 2^5 (dim = n - [n even]), code = {[w;w] : w in W}: match
+--- check aut_brute ---
+check aut_brute: PASS
+  n=2: brute |Aut| = 24 (expected 24, emxenreconcile R6 published) · S_4 exception (repetition code)
+  n=3: brute |Aut| = 48 (expected 48, emxenreconcile R6 published) · Aut = C_2 wr S_n as sets
+  n=4: brute |Aut| = 384 (expected 384, emxenreconcile R6 published) · Aut = C_2 wr S_n as sets
+--- check full_census ---
+check full_census: PASS
+  n=3: #full = 8 (expected (n-1)!*2^(n-1) = 8), criterion match = True, all fulls odd = True, C_Aut(c) = <c> (first 64 fulls) = True, single conjugacy class (orbit 8 == #full) = True
+  n=4: #full = 48 (expected (n-1)!*2^(n-1) = 48), criterion match = True, all fulls odd = True, C_Aut(c) = <c> (first 64 fulls) = True, single conjugacy class (orbit 48 == #full) = True
+  n=5: #full = 384 (expected (n-1)!*2^(n-1) = 384), criterion match = True, all fulls odd = True, C_Aut(c) = <c> (first 64 fulls) = True, single conjugacy class (orbit 384 == #full) = True
+--- check sign_formula ---
+check sign_formula: PASS
+  n=3: sgn(eps,tau) = (-1)^sum(eps) violations = 0 (complete |C_2 wr S_n| = 48), |Aut cap A_6| = 24 = 2^(n-1)*n! (index 2)
+  n=4: sgn(eps,tau) = (-1)^sum(eps) violations = 0 (complete |C_2 wr S_n| = 384), |Aut cap A_8| = 192 = 2^(n-1)*n! (index 2)
+  n=5: sgn(eps,tau) = (-1)^sum(eps) violations = 0 (complete |C_2 wr S_n| = 3840), |Aut cap A_10| = 1920 = 2^(n-1)*n! (index 2)
+--- check regressions ---
+check regressions: PASS
+  emxenreconcile (K3297) R6 brute Aut: (2,2)=24, (2,3)=48, (2,4)=384 - matched in check 2
+  K3225 cyclic claim consistency: #full > 0 for n=3,4,5 (check 3) => E_2 x E_n cyclic-compatible for all n >= 3 (K3223 criterion: cyclic equivalent iff Aut contains a full cycle); n=2 repetition code has 4-cycles in S_4
+  K3278 REMARK-EVEN-TRIVIAL: 2n even => all full 2n-cycles odd (verified in check 3) => R(Aut cap A_{2n}) = empty; COR-E2N-SIGN gives the finer structure Aut cap A = {sum(eps) even}, index 2
+  K3259 FULL-CYC-CLASS framework: #full = |Aut|/(2n) with C_Aut(c) = <c> => single class (EQUAL-CHAR (i)+(ii) hold by counting, as in K3275)
+RESULT: 5/5 checks PASS (ALL PASS)
