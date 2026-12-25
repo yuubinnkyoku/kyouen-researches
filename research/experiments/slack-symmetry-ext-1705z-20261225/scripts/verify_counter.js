@@ -1,1 +1,165 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovLyB2ZXJpZnlfY291bnRlci5qcyDigJQgaW5kZXBlbmRlbnQgZnJvbS1zY3JhdGNoIHZlcmlmaWNhdGlvbiBvZiB0aGUgSzI1NjkKLy8gY291bnRlcmV4YW1wbGVzIGZvdW5kIGJ5IGNlbnN1c19zbGFja19leHQuanMgKDIwMjYtMTItMjUgMTcwNXogc2Vzc2lvbikuCi8vIERlbGliZXJhdGVseSBkaWZmZXJlbnQgaW1wbGVtZW50YXRpb24gY2hvaWNlczoKLy8gICAqIHJlcHMgZW51bWVyYXRlZCBieSBkaXJlY3Qgc3FydCBsb29wIChub3QgYnVja2V0cykKLy8gICAqIG5jdXQ1IC8gbmRpYWdNaW4gYnkgYmluYXJ5IHNlYXJjaCBvbiBjYW5kaWRhdGUgc3BhbnMgKyBzbGlkaW5nLXdpbmRvdwovLyAgICAgZmVhc2liaWxpdHkgKG5vdCBjb21iaW5hdG9yaWFsIHJlY3Vyc2lvbiB3aXRoIHdhcm0gc3RhcnQpCi8vICAgKiBzeW1tZXRyeSBieSBkaXJlY3QgZW51bWVyYXRpb24gb2YgQUxMIGxhdHRpY2UtcHJlc2VydmluZyByZWZsZWN0aW9ucwovLyAgICAgdGhhdCBjb3VsZCBtYXAgdGhlIHBvaW50IHNldCB0byBpdHNlbGYgKG5vdCB3MCBjbGFzc2lmaWNhdGlvbikKLy8gVXNhZ2U6IG5vZGUgdmVyaWZ5X2NvdW50ZXIuanMgPGRldGFpbHMuanNvbmw+ICAgKHZlcmlmaWVzIGV2ZXJ5IHJlY29yZCkKJ3VzZSBzdHJpY3QnOwpjb25zdCBmcyA9IHJlcXVpcmUoJ2ZzJyk7CgpmdW5jdGlvbiByZXBzT2YoTSkgeyAvLyBhbGwgc2lnbmVkICh4LHkpLCB4XjIreV4yPU0sIGRpcmVjdCBzcXJ0IGVudW1lcmF0aW9uCiAgY29uc3Qgb3V0ID0gW107CiAgY29uc3QgUiA9IE1hdGguZmxvb3IoTWF0aC5zcXJ0KE0pKTsKICBmb3IgKGxldCB4ID0gLVI7IHggPD0gUjsgeCsrKSB7CiAgICBjb25zdCByMiA9IE0gLSB4ICogeDsKICAgIGlmIChyMiA8IDApIGNvbnRpbnVlOwogICAgY29uc3QgeSA9IE1hdGgucm91bmQoTWF0aC5zcXJ0KHIyKSk7CiAgICBpZiAoeSA+PSAwICYmIHkgKiB5ID09PSByMikgeyBvdXQucHVzaChbeCwgeV0pOyBpZiAoeSAhPT0gMCkgb3V0LnB1c2goW3gsIC15XSk7IH0KICB9CiAgcmV0dXJuIG91dDsKfQpmdW5jdGlvbiBjbGFzc09mKE0sIHEwLCB3MCkgeyAvLyBwb2ludCBzZXQgb2YgdGhlIGNsYXNzIHdpdGggdGhpcyB3MAogIGNvbnN0IHJobyA9IFsocTAgLSB3MFswXSkgJSBxMCwgKHEwIC0gdzBbMV0pICUgcTBdOwogIGNvbnN0IHB0cyA9IFtdOwogIGZvciAoY29uc3QgW3gsIHldIG9mIHJlcHNPZihNKSkgewogICAgY29uc3Qga3ggPSAoKHggJSBxMCkgKyBxMCkgJSBxMCwga3kgPSAoKHkgJSBxMCkgKyBxMCkgJSBxMDsKICAgIGlmIChreCAhPT0gcmhvWzBdIHx8IGt5ICE9PSByaG9bMV0pIGNvbnRpbnVlOwogICAgY29uc3QgcHggPSAoeCArIHcwWzBdKSAvIHEwLCBweSA9ICh5ICsgdzBbMV0pIC8gcTA7CiAgICBpZiAoIU51bWJlci5pc0ludGVnZXIocHgpIHx8ICFOdW1iZXIuaXNJbnRlZ2VyKHB5KSkgdGhyb3cgbmV3IEVycm9yKCdub24tbGF0dGljZSBwb2ludCcpOwogICAgcHRzLnB1c2goW3B4LCBweV0pOwogIH0KICByZXR1cm4gcHRzOwp9Ci8vIGZlYXNpYmlsaXR5OiBleGlzdHMgNSBwb2ludHMgd2l0aCB1LXJhbmdlPD1UIGFuZCB2LXJhbmdlPD1UID8KLy8gc2xpZGluZyB3aW5kb3cgb24gdTsgaW5zaWRlIHdpbmRvdywgc2xpZGluZyB3aW5kb3cgb24gc29ydGVkIHYncy4KZnVuY3Rpb24gZmVhc2libGU1KHV2LCBUKSB7CiAgY29uc3QgcyA9IHV2LnNsaWNlKCkuc29ydCgoYSwgYikgPT4gYVswXSAtIGJbMF0pOwogIGNvbnN0IG4gPSBzLmxlbmd0aDsKICBmb3IgKGxldCBpID0gMDsgaSArIDQgPCBuOyBpKyspIHsKICAgIGxldCBqID0gaSArIDQ7CiAgICB3aGlsZSAoaiA8IG4gJiYgc1tqXVswXSAtIHNbaV1bMF0gPD0gVCkgaisrOwogICAgLy8gd2luZG93ID0gc1tpLi5qLTFdOyBjaGVjayA1IHYncyB3aXRoaW4gVAogICAgY29uc3QgdnMgPSBbXTsKICAgIGZvciAobGV0IGsgPSBpOyBrIDwgajsgaysrKSB2cy5wdXNoKHNba11bMV0pOwogICAgdnMuc29ydCgoYSwgYikgPT4gYSAtIGIpOwogICAgZm9yIChsZXQgYSA9IDA7IGEgKyA0IDwgdnMubGVuZ3RoOyBhKyspIHsKICAgICAgaWYgKHZzW2EgKyA0XSAtIHZzW2FdIDw9IFQpIHJldHVybiB0cnVlOwogICAgfQogIH0KICByZXR1cm4gZmFsc2U7Cn0KZnVuY3Rpb24gbmRpYWdNaW5CUyhwdHMpIHsgLy8gZXhhY3QgbWluIG92ZXIgNS1zdWJzZXRzLCBiaW5hcnkgc2VhcmNoIG9uIGNhbmRpZGF0ZXMKICBjb25zdCB1diA9IHB0cy5tYXAocCA9PiBbcFswXSAtIHBbMV0sIHBbMF0gKyBwWzFdXSk7CiAgaWYgKHB0cy5sZW5ndGggPCA1KSByZXR1cm4gSW5maW5pdHk7CiAgaWYgKHB0cy5sZW5ndGggPT09IDUpIHJldHVybiBNYXRoLm1heCh1dk1heFJhbmdlKHV2LCAwKSwgdXZNYXhSYW5nZSh1diwgMSkpOwogIGNvbnN0IGNhbmQgPSBuZXcgU2V0KCk7CiAgZm9yIChjb25zdCBrIG9mIFswLCAxXSkgewogICAgY29uc3QgdmFscyA9IHV2Lm1hcChwID0+IHBba10pLnNvcnQoKGEsIGIpID0+IGEgLSBiKTsKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgdmFscy5sZW5ndGg7IGkrKykgZm9yIChsZXQgaiA9IGkgKyAxOyBqIDwgdmFscy5sZW5ndGg7IGorKykgY2FuZC5hZGQodmFsc1tqXSAtIHZhbHNbaV0pOwogIH0KICBjb25zdCBzb3J0ZWQgPSBbLi4uY2FuZF0uc29ydCgoYSwgYikgPT4gYSAtIGIpOwogIGxldCBsbyA9IDAsIGhpID0gc29ydGVkLmxlbmd0aCAtIDE7CiAgd2hpbGUgKGxvIDwgaGkpIHsgY29uc3QgbWlkID0gKGxvICsgaGkpID4+IDE7IGlmIChmZWFzaWJsZTUodXYsIHNvcnRlZFttaWRdKSkgaGkgPSBtaWQ7IGVsc2UgbG8gPSBtaWQgKyAxOyB9CiAgcmV0dXJuIHNvcnRlZFtsb107Cn0KZnVuY3Rpb24gdXZNYXhSYW5nZSh1diwgaykgeyBsZXQgbW4gPSBJbmZpbml0eSwgbXggPSAtSW5maW5pdHk7IGZvciAoY29uc3QgcCBvZiB1dikgeyBpZiAocFtrXSA8IG1uKSBtbiA9IHBba107IGlmIChwW2tdID4gbXgpIG14ID0gcFtrXTsgfSByZXR1cm4gbXggLSBtbjsgfQpmdW5jdGlvbiBuY3V0NUJTKHB0cykgeyAvLyBtaW4gb3ZlciA1LXN1YnNldHMgb2YgbWF4KHhyYW5nZSx5cmFuZ2UpKzEsIHNhbWUgc3R5bGUKICBpZiAocHRzLmxlbmd0aCA8IDUpIHJldHVybiBJbmZpbml0eTsKICBpZiAocHRzLmxlbmd0aCA9PT0gNSkgcmV0dXJuIE1hdGgubWF4KHV2TWF4UmFuZ2UocHRzLCAwKSwgdXZNYXhSYW5nZShwdHMsIDEpKSArIDE7CiAgY29uc3QgY2FuZCA9IG5ldyBTZXQoKTsKICBmb3IgKGNvbnN0IGsgb2YgWzAsIDFdKSB7CiAgICBjb25zdCB2YWxzID0gcHRzLm1hcChwID0+IHBba10pLnNvcnQoKGEsIGIpID0+IGEgLSBiKTsKICAgIGZvciAobGV0IGkgPSAwOyBpIDwgdmFscy5sZW5ndGg7IGkrKykgZm9yIChsZXQgaiA9IGkgKyAxOyBqIDwgdmFscy5sZW5ndGg7IGorKykgY2FuZC5hZGQodmFsc1tqXSAtIHZhbHNbaV0pOwogIH0KICBjb25zdCBzb3J0ZWQgPSBbLi4uY2FuZF0uc29ydCgoYSwgYikgPT4gYSAtIGIpOwogIGxldCBsbyA9IDAsIGhpID0gc29ydGVkLmxlbmd0aCAtIDE7CiAgd2hpbGUgKGxvIDwgaGkpIHsgY29uc3QgbWlkID0gKGxvICsgaGkpID4+IDE7IGlmIChmZWFzaWJsZTV4eShwdHMsIHNvcnRlZFttaWRdKSkgaGkgPSBtaWQ7IGVsc2UgbG8gPSBtaWQgKyAxOyB9CiAgcmV0dXJuIHNvcnRlZFtsb10gKyAxOwp9CmZ1bmN0aW9uIGZlYXNpYmxlNXh5KHB0cywgVCkgewogIGNvbnN0IHMgPSBwdHMuc2xpY2UoKS5zb3J0KChhLCBiKSA9PiBhWzBdIC0gYlswXSk7CiAgY29uc3QgbiA9IHMubGVuZ3RoOwogIGZvciAobGV0IGkgPSAwOyBpICsgNCA8IG47IGkrKykgewogICAgbGV0IGogPSBpICsgNDsKICAgIHdoaWxlIChqIDwgbiAmJiBzW2pdWzBdIC0gc1tpXVswXSA8PSBUKSBqKys7CiAgICBjb25zdCB2cyA9IFtdOwogICAgZm9yIChsZXQgayA9IGk7IGsgPCBqOyBrKyspIHZzLnB1c2goc1trXVsxXSk7CiAgICB2cy5zb3J0KChhLCBiKSA9PiBhIC0gYik7CiAgICBmb3IgKGxldCBhID0gMDsgYSArIDQgPCB2cy5sZW5ndGg7IGErKykgaWYgKHZzW2EgKyA0XSAtIHZzW2FdIDw9IFQpIHJldHVybiB0cnVlOwogIH0KICByZXR1cm4gZmFsc2U7Cn0KLy8gYWxsIGxhdHRpY2UtcHJlc2VydmluZyByZWZsZWN0aW9ucyB0aGF0IGZpeCB0aGUgY2VudGVyIChjeCxjeSkg4oCUCi8vIHZlcnRpY2FsIHg9YyAoMmMgaW50ZWdlciksIGhvcml6b250YWwgeT1jLCBkaWFnb25hbCB4LXk9YyAoYyBpbnRlZ2VyKSwKLy8gYW50aS1kaWFnb25hbCB4K3k9Yy4gUmV0dXJucyBsaXN0IG9mIG5hbWVzIGZpeGVkLgpmdW5jdGlvbiBsYXR0aWNlUmVmbHMoY3gsIGN5KSB7CiAgY29uc3Qgb3V0ID0gW107CiAgaWYgKDIgKiBjeCA9PT0gTWF0aC5yb3VuZCgyICogY3gpKSBvdXQucHVzaCgndmVydCcpOwogIGlmICgyICogY3kgPT09IE1hdGgucm91bmQoMiAqIGN5KSkgb3V0LnB1c2goJ2hvcml6Jyk7CiAgaWYgKGN4IC0gY3kgPT09IE1hdGgucm91bmQoY3ggLSBjeSkpIG91dC5wdXNoKCdkaWFnJyk7CiAgaWYgKGN4ICsgY3kgPT09IE1hdGgucm91bmQoY3ggKyBjeSkpIG91dC5wdXNoKCdhbnRpZGlhZycpOwogIHJldHVybiBvdXQ7Cn0KZnVuY3Rpb24gYXBwbHlSZWZsKG5hbWUsIHgsIHkpIHsKICBpZiAobmFtZSA9PT0gJ3ZlcnQnKSByZXR1cm4gWzIgKiAwIC0geCwgeV07IC8vIGNlbnRlciBsaW5lIHg9MCAoY3g9MCBmb3IgdHlwZSBjKQogIGlmIChuYW1lID09PSAnaG9yaXonKSByZXR1cm4gW3gsIC15XTsKICBpZiAobmFtZSA9PT0gJ2RpYWcnKSByZXR1cm4gW3ksIHhdOwogIGlmIChuYW1lID09PSAnYW50aWRpYWcnKSByZXR1cm4gWzEgLSB5LCAxIC0geF07CiAgdGhyb3cgbmV3IEVycm9yKG5hbWUpOwp9Ci8vIGdlbmVyaWM6IGFueSByZWZsZWN0aW9uIHByZXNlcnZpbmcgWl4yIGlzIG9uZSBvZiB4LT5rLXgsIHktPmsteSwgKHgseSktPih5K2sseC1rKSwgKHgseSktPihrLXksay14KSBmb3IgaW50ZWdlciBrLgovLyBhIHNldCBzeW1tZXRyeSBtdXN0IGZpeCB0aGUgY2lyY3VtY2VudGVyOyBlbnVtZXJhdGUgYWxsIGsgbmVhciBjZW50ZXIuCmZ1bmN0aW9uIGhhc0FueUxhdHRpY2VSZWZsU3ltKHB0cykgewogIGNvbnN0IG4gPSBwdHMubGVuZ3RoOwogIC8vIGNpcmN1bWNlbnRlciBvZiBwdHMgKHRoZXkgYXJlIGNvbmN5Y2xpYyk7IGNvbXB1dGUgZnJvbSBmaXJzdCAzIGRpc3RpbmN0IG5vbi1jb2xsaW5lYXIKICBsZXQgY3ggPSBudWxsLCBjeSA9IG51bGw7CiAgb3V0ZXI6IGZvciAobGV0IGkgPSAwOyBpIDwgbjsgaSsrKSBmb3IgKGxldCBqID0gaSArIDE7IGogPCBuOyBqKyspIGZvciAobGV0IGsgPSBqICsgMTsgayA8IG47IGsrKykgewogICAgY29uc3QgW3gxLCB5MV0gPSBwdHNbaV0sIFt4MiwgeTJdID0gcHRzW2pdLCBbeDMsIHkzXSA9IHB0c1trXTsKICAgIGNvbnN0IGQgPSAyICogKHgxICogKHkyIC0geTMpICsgeDIgKiAoeTMgLSB5MSkgKyB4MyAqICh5MSAtIHkyKSk7CiAgICBpZiAoZCA9PT0gMCkgY29udGludWU7CiAgICBjeCA9ICgoeDEgKiB4MSArIHkxICogeTEpICogKHkyIC0geTMpICsgKHgyICogeDIgKyB5MiAqIHkyKSAqICh5MyAtIHkxKSArICh4MyAqIHgzICsgeTMgKiB5MykgKiAoeTEgLSB5MikpIC8gZDsKICAgIGN5ID0gKCh4MSAqIHgxICsgeTEgKiB5MSkgKiAoeDMgLSB4MikgKyAoeDIgKiB4MiArIHkyICogeTIpICogKHgxIC0geDMpICsgKHgzICogeDMgKyB5MyAqIHkzKSAqICh4MiAtIHgxKSkgLyBkOwogICAgYnJlYWsgb3V0ZXI7CiAgfQogIGlmIChjeCA9PT0gbnVsbCkgcmV0dXJuIHsgc3ltOiBmYWxzZSwgd2h5OiAnZGVnZW5lcmF0ZScgfTsKICBjb25zdCBzZXQgPSBuZXcgU2V0KHB0cy5tYXAocCA9PiBwWzBdICsgJzonICsgcFsxXSkpOwogIGNvbnN0IGlzU3ltID0gKGYpID0+IHB0cy5ldmVyeShwID0+IHsgY29uc3QgcSA9IGYocFswXSwgcFsxXSk7IHJldHVybiBzZXQuaGFzKHFbMF0gKyAnOicgKyBxWzFdKTsgfSk7CiAgY29uc3QgcmVmbHMgPSBbXTsKICAvLyB2ZXJ0aWNhbCBmYW1pbHkgeCAtPiBrIC0geCwgayBpbnRlZ2VyLCBtdXN0IGZpeCBjZW50ZXI6IGsgPSAyY3gKICBpZiAoTnVtYmVyLmlzSW50ZWdlcigyICogY3gpKSByZWZscy5wdXNoKFsndmVydDp4PScgKyAoMiAqIGN4KSAvIDIsICh4LCB5KSA9PiBbMiAqIGN4IC0geCwgeV1dKTsKICBpZiAoTnVtYmVyLmlzSW50ZWdlcigyICogY3kpKSByZWZscy5wdXNoKFsnaG9yaXo6eT0nICsgKDIgKiBjeSkgLyAyLCAoeCwgeSkgPT4gW3gsIDIgKiBjeSAtIHldXSk7CiAgaWYgKE51bWJlci5pc0ludGVnZXIoY3ggLSBjeSkpIHsgY29uc3QgYyA9IGN4IC0gY3k7IHJlZmxzLnB1c2goWydkaWFnJywgKHgsIHkpID0+IFt5ICsgYywgeCAtIGNdXSk7IH0KICBpZiAoTnVtYmVyLmlzSW50ZWdlcihjeCArIGN5KSkgeyBjb25zdCBjID0gY3ggKyBjeTsgcmVmbHMucHVzaChbJ2FudGlkaWFnJywgKHgsIHkpID0+IFtjIC0geSwgYyAtIHhdXSk7IH0KICBmb3IgKGNvbnN0IFtuYW1lLCBmXSBvZiByZWZscykgaWYgKGlzU3ltKGYpKSByZXR1cm4geyBzeW06IHRydWUsIHdoeTogbmFtZSwgY2VudGVyOiBbY3gsIGN5XSB9OwogIHJldHVybiB7IHN5bTogZmFsc2UsIHdoeTogJ25vIGxhdHRpY2UgcmVmbGVjdGlvbiBmaXhlcyBjZW50ZXIrc2V0JywgY2VudGVyOiBbY3gsIGN5XSB9Owp9CgpmdW5jdGlvbiBtYWluKCkgewogIGNvbnN0IGZpbGUgPSBwcm9jZXNzLmFyZ3ZbMl07CiAgY29uc3QgcmVjcyA9IGZzLnJlYWRGaWxlU3luYyhmaWxlLCAndXRmOCcpLnRyaW0oKS5zcGxpdCgnXG4nKS5tYXAoSlNPTi5wYXJzZSk7CiAgY29uc3Qgb25seUFzeW1MRTQgPSBwcm9jZXNzLmFyZ3ZbM10gPT09ICdhc3ltJzsKICBsZXQgcGFzcyA9IDAsIGZhaWwgPSAwOwogIGNvbnN0IG91dCA9IFtdOwogIGZvciAoY29uc3QgciBvZiByZWNzKSB7CiAgICBpZiAob25seUFzeW1MRTQgJiYgKHIuc3ltIHx8IHIucyA+IDQpKSBjb250aW51ZTsKICAgIGNvbnN0IHB0cyA9IGNsYXNzT2Yoci5NLCByLnEwLCByLncwKTsKICAgIGNvbnN0IHNpemUgPSBwdHMubGVuZ3RoOwogICAgY29uc3QgbiA9IG5jdXQ1QlMocHRzKTsKICAgIGNvbnN0IG5kID0gbmRpYWdNaW5CUyhwdHMpOwogICAgY29uc3QgcyA9IDIgKiBuIC0gNCAtIG5kOwogICAgY29uc3Qgc3ltQ2hlY2sgPSBoYXNBbnlMYXR0aWNlUmVmbFN5bShwdHMpOwogICAgY29uc3Qgb2sgPSBzaXplID09PSByLnNpemUgJiYgbiA9PT0gci5uICYmIG5kID09PSByLm5kICYmIHMgPT09IHIucyAmJiAoci5zeW0gPyBzeW1DaGVjay5zeW0gOiAhc3ltQ2hlY2suc3ltKTsKICAgIGlmICghb2spIHsKICAgICAgZmFpbCsrOwogICAgICBjb25zb2xlLmxvZygnRkFJTCcsIEpTT04uc3RyaW5naWZ5KHsgTTogci5NLCBxMDogci5xMCwgdzA6IHIudzAsIGNlbnN1czogeyBzaXplOiByLnNpemUsIG46IHIubiwgbmQ6IHIubmQsIHM6IHIucywgc3ltOiByLnN5bSB9LCBpbmRlcDogeyBzaXplLCBuLCBuZCwgcywgc3ltOiBzeW1DaGVjay5zeW0sIHdoeTogc3ltQ2hlY2sud2h5IH0gfSkpOwogICAgfSBlbHNlIHBhc3MrKzsKICAgIG91dC5wdXNoKHsgTTogci5NLCBxMDogci5xMCwgdzA6IHIudzAsIHNpemUsIG4sIG5kLCBzLCBzeW06IHN5bUNoZWNrLnN5bSwgc3ltV2h5OiBzeW1DaGVjay53aHksIGNlbnRlcjogc3ltQ2hlY2suY2VudGVyIH0pOwogIH0KICBmcy53cml0ZUZpbGVTeW5jKF9fZGlybmFtZSArICcvLi4vb3V0cHV0cy92ZXJpZnktY291bnRlci5qc29ubCcsIG91dC5tYXAobyA9PiBKU09OLnN0cmluZ2lmeShvKSkuam9pbignXG4nKSArICdcbicpOwogIGNvbnNvbGUubG9nKCd2ZXJpZmllZCAnICsgKHBhc3MgKyBmYWlsKSArICcgcmVjb3JkczogUEFTUz0nICsgcGFzcyArICcgRkFJTD0nICsgZmFpbCk7Cn0KbWFpbigpOwo=
+#!/usr/bin/env node
+// verify_counter.js — independent from-scratch verification of the K2569
+// counterexamples found by census_slack_ext.js (2026-12-25 1705z session).
+// Deliberately different implementation choices:
+//   * reps enumerated by direct sqrt loop (not buckets)
+//   * ncut5 / ndiagMin by binary search on candidate spans + sliding-window
+//     feasibility (not combinatorial recursion with warm start)
+//   * symmetry by direct enumeration of ALL lattice-preserving reflections
+//     that could map the point set to itself (not w0 classification)
+// Usage: node verify_counter.js <details.jsonl>   (verifies every record)
+'use strict';
+const fs = require('fs');
+
+function repsOf(M) { // all signed (x,y), x^2+y^2=M, direct sqrt enumeration
+  const out = [];
+  const R = Math.floor(Math.sqrt(M));
+  for (let x = -R; x <= R; x++) {
+    const r2 = M - x * x;
+    if (r2 < 0) continue;
+    const y = Math.round(Math.sqrt(r2));
+    if (y >= 0 && y * y === r2) { out.push([x, y]); if (y !== 0) out.push([x, -y]); }
+  }
+  return out;
+}
+function classOf(M, q0, w0) { // point set of the class with this w0
+  const rho = [(q0 - w0[0]) % q0, (q0 - w0[1]) % q0];
+  const pts = [];
+  for (const [x, y] of repsOf(M)) {
+    const kx = ((x % q0) + q0) % q0, ky = ((y % q0) + q0) % q0;
+    if (kx !== rho[0] || ky !== rho[1]) continue;
+    const px = (x + w0[0]) / q0, py = (y + w0[1]) / q0;
+    if (!Number.isInteger(px) || !Number.isInteger(py)) throw new Error('non-lattice point');
+    pts.push([px, py]);
+  }
+  return pts;
+}
+// feasibility: exists 5 points with u-range<=T and v-range<=T ?
+// sliding window on u; inside window, sliding window on sorted v's.
+function feasible5(uv, T) {
+  const s = uv.slice().sort((a, b) => a[0] - b[0]);
+  const n = s.length;
+  for (let i = 0; i + 4 < n; i++) {
+    let j = i + 4;
+    while (j < n && s[j][0] - s[i][0] <= T) j++;
+    // window = s[i..j-1]; check 5 v's within T
+    const vs = [];
+    for (let k = i; k < j; k++) vs.push(s[k][1]);
+    vs.sort((a, b) => a - b);
+    for (let a = 0; a + 4 < vs.length; a++) {
+      if (vs[a + 4] - vs[a] <= T) return true;
+    }
+  }
+  return false;
+}
+function ndiagMinBS(pts) { // exact min over 5-subsets, binary search on candidates
+  const uv = pts.map(p => [p[0] - p[1], p[0] + p[1]]);
+  if (pts.length < 5) return Infinity;
+  if (pts.length === 5) return Math.max(uvMaxRange(uv, 0), uvMaxRange(uv, 1));
+  const cand = new Set();
+  for (const k of [0, 1]) {
+    const vals = uv.map(p => p[k]).sort((a, b) => a - b);
+    for (let i = 0; i < vals.length; i++) for (let j = i + 1; j < vals.length; j++) cand.add(vals[j] - vals[i]);
+  }
+  const sorted = [...cand].sort((a, b) => a - b);
+  let lo = 0, hi = sorted.length - 1;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (feasible5(uv, sorted[mid])) hi = mid; else lo = mid + 1; }
+  return sorted[lo];
+}
+function uvMaxRange(uv, k) { let mn = Infinity, mx = -Infinity; for (const p of uv) { if (p[k] < mn) mn = p[k]; if (p[k] > mx) mx = p[k]; } return mx - mn; }
+function ncut5BS(pts) { // min over 5-subsets of max(xrange,yrange)+1, same style
+  if (pts.length < 5) return Infinity;
+  if (pts.length === 5) return Math.max(uvMaxRange(pts, 0), uvMaxRange(pts, 1)) + 1;
+  const cand = new Set();
+  for (const k of [0, 1]) {
+    const vals = pts.map(p => p[k]).sort((a, b) => a - b);
+    for (let i = 0; i < vals.length; i++) for (let j = i + 1; j < vals.length; j++) cand.add(vals[j] - vals[i]);
+  }
+  const sorted = [...cand].sort((a, b) => a - b);
+  let lo = 0, hi = sorted.length - 1;
+  while (lo < hi) { const mid = (lo + hi) >> 1; if (feasible5xy(pts, sorted[mid])) hi = mid; else lo = mid + 1; }
+  return sorted[lo] + 1;
+}
+function feasible5xy(pts, T) {
+  const s = pts.slice().sort((a, b) => a[0] - b[0]);
+  const n = s.length;
+  for (let i = 0; i + 4 < n; i++) {
+    let j = i + 4;
+    while (j < n && s[j][0] - s[i][0] <= T) j++;
+    const vs = [];
+    for (let k = i; k < j; k++) vs.push(s[k][1]);
+    vs.sort((a, b) => a - b);
+    for (let a = 0; a + 4 < vs.length; a++) if (vs[a + 4] - vs[a] <= T) return true;
+  }
+  return false;
+}
+// all lattice-preserving reflections that fix the center (cx,cy) —
+// vertical x=c (2c integer), horizontal y=c, diagonal x-y=c (c integer),
+// anti-diagonal x+y=c. Returns list of names fixed.
+function latticeRefls(cx, cy) {
+  const out = [];
+  if (2 * cx === Math.round(2 * cx)) out.push('vert');
+  if (2 * cy === Math.round(2 * cy)) out.push('horiz');
+  if (cx - cy === Math.round(cx - cy)) out.push('diag');
+  if (cx + cy === Math.round(cx + cy)) out.push('antidiag');
+  return out;
+}
+function applyRefl(name, x, y) {
+  if (name === 'vert') return [2 * 0 - x, y]; // center line x=0 (cx=0 for type c)
+  if (name === 'horiz') return [x, -y];
+  if (name === 'diag') return [y, x];
+  if (name === 'antidiag') return [1 - y, 1 - x];
+  throw new Error(name);
+}
+// generic: any reflection preserving Z^2 is one of x->k-x, y->k-y, (x,y)->(y+k,x-k), (x,y)->(k-y,k-x) for integer k.
+// a set symmetry must fix the circumcenter; enumerate all k near center.
+function hasAnyLatticeReflSym(pts) {
+  const n = pts.length;
+  // circumcenter of pts (they are concyclic); compute from first 3 distinct non-collinear
+  let cx = null, cy = null;
+  outer: for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) for (let k = j + 1; k < n; k++) {
+    const [x1, y1] = pts[i], [x2, y2] = pts[j], [x3, y3] = pts[k];
+    const d = 2 * (x1 * (y2 - y3) + x2 * (y3 - y1) + x3 * (y1 - y2));
+    if (d === 0) continue;
+    cx = ((x1 * x1 + y1 * y1) * (y2 - y3) + (x2 * x2 + y2 * y2) * (y3 - y1) + (x3 * x3 + y3 * y3) * (y1 - y2)) / d;
+    cy = ((x1 * x1 + y1 * y1) * (x3 - x2) + (x2 * x2 + y2 * y2) * (x1 - x3) + (x3 * x3 + y3 * y3) * (x2 - x1)) / d;
+    break outer;
+  }
+  if (cx === null) return { sym: false, why: 'degenerate' };
+  const set = new Set(pts.map(p => p[0] + ':' + p[1]));
+  const isSym = (f) => pts.every(p => { const q = f(p[0], p[1]); return set.has(q[0] + ':' + q[1]); });
+  const refls = [];
+  // vertical family x -> k - x, k integer, must fix center: k = 2cx
+  if (Number.isInteger(2 * cx)) refls.push(['vert:x=' + (2 * cx) / 2, (x, y) => [2 * cx - x, y]]);
+  if (Number.isInteger(2 * cy)) refls.push(['horiz:y=' + (2 * cy) / 2, (x, y) => [x, 2 * cy - y]]);
+  if (Number.isInteger(cx - cy)) { const c = cx - cy; refls.push(['diag', (x, y) => [y + c, x - c]]); }
+  if (Number.isInteger(cx + cy)) { const c = cx + cy; refls.push(['antidiag', (x, y) => [c - y, c - x]]); }
+  for (const [name, f] of refls) if (isSym(f)) return { sym: true, why: name, center: [cx, cy] };
+  return { sym: false, why: 'no lattice reflection fixes center+set', center: [cx, cy] };
+}
+
+function main() {
+  const file = process.argv[2];
+  const recs = fs.readFileSync(file, 'utf8').trim().split('\n').map(JSON.parse);
+  const onlyAsymLE4 = process.argv[3] === 'asym';
+  let pass = 0, fail = 0;
+  const out = [];
+  for (const r of recs) {
+    if (onlyAsymLE4 && (r.sym || r.s > 4)) continue;
+    const pts = classOf(r.M, r.q0, r.w0);
+    const size = pts.length;
+    const n = ncut5BS(pts);
+    const nd = ndiagMinBS(pts);
+    const s = 2 * n - 4 - nd;
+    const symCheck = hasAnyLatticeReflSym(pts);
+    const ok = size === r.size && n === r.n && nd === r.nd && s === r.s && (r.sym ? symCheck.sym : !symCheck.sym);
+    if (!ok) {
+      fail++;
+      console.log('FAIL', JSON.stringify({ M: r.M, q0: r.q0, w0: r.w0, census: { size: r.size, n: r.n, nd: r.nd, s: r.s, sym: r.sym }, indep: { size, n, nd, s, sym: symCheck.sym, why: symCheck.why } }));
+    } else pass++;
+    out.push({ M: r.M, q0: r.q0, w0: r.w0, size, n, nd, s, sym: symCheck.sym, symWhy: symCheck.why, center: symCheck.center });
+  }
+  fs.writeFileSync(__dirname + '/../outputs/verify-counter.jsonl', out.map(o => JSON.stringify(o)).join('\n') + '\n');
+  console.log('verified ' + (pass + fail) + ' records: PASS=' + pass + ' FAIL=' + fail);
+}
+main();

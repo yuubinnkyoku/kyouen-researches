@@ -1,1 +1,77 @@
-IyAyMDI2LTEyLTI1IDE3MDV6IGZhc3RsYW5lOiBzbGFjay1zeW1tZXRyeS1leHQg4oCUIEsyNTY5IOWvvuensOaAp+W8t+WItuS6iOaDs+OBruWPjeiovAoKIyMg44Os44O844Oz6YG45a6aCgrkuKbotbDjgrvjg4Pjgrfjg6fjg7Pjga8gZW14ZW4vZ3JpZC/nqY3nrKblj7fns7vvvIhLMzI2My1LMzI2OeODu2RpbTI1IOaOg+W8le+8ieOBqApuMTEgYmF0dGVyeSDjgavpm4bkuK3jgZfjgabjgYTjgZ/jgZ/jgoHjgIHlhobmlbTmlbDoq5bjg6zjg7zjg7PvvIhLMjU2My9LMjU2OeODuwoyMDI2LTEyLTE4IOOBriBjYXNlMy1xNDYtd2lubmVyIOS7pemZjeacquedgOaJi++8ieOCkumBuOWumuOAguWJjeOCu+ODg+OCt+ODp+ODswrvvIgxNzA1eiBPUEVOIGNsYWlt77yJ44GM5rqW5YKZ44GX44Gf5ouh5by144K744Oz44K144K544Gu44Kz44O844OJ44O744Kt44Oj44Oq44OW44Os44O844K344On44OzCu+8iDEyNSw4ODgg6aGe44Gu5Ye654mI5YCk5a6M5YWo5LiA6Ie044O7MiDjg5DjgrDkv67mraPmuIjjgb/vvInjgpLlvJXjgY3ntpnjgYTjgaflrp/ooYzjgIIKCiMjIOWun+ihjOWGheWuuQoKMS4gKirjgq3jg6Pjg6rjg5bjg6zjg7zjgrfjg6fjg7Pnorroqo0qKjogc2xhY2sg4omkIDQg44Gu5Ye654mIIDc2IOmhngogICDvvIhhOjI444O7YjoyOOODu2M6MTDjg7tkOjEw77yJ44O76Z2e5a++56ew5pyA5bCPIHNsYWNrIDbvvIhNPTQwODg177yJ44O7CiAgIHNsYWNrIDDvvIhNPTg4Mzc0Ne+8ieODu3NsYWNrIDLvvIhNPTU3NjY2Ne+8ieODu2MvZCDmnIDlsI8gNO+8iE09MzI177yJCiAgIOOBvuOBp+OBmeOBueOBpuWHuueJiOWApOOBqOS4gOiHtOOAggoyLiAqKuacrOeVqui1sOafuyoqOiBNTUFYPTQwMDAwMDDjg7tRME1BWD00OeODu0RFVEFJTF9TTEFDSz0444O7NDkg56eS44CCCiAgIOWHuueJiOW4ryAxMjUsODg4IOmhnu+8iOWujOWFqOS4gOiHtO+8iSsg5ouh5by15bivIDQ5Niw1MDAg6aGeID0gNjIyLDM4OCDpoZ7jgIIKICAgTDQg6YGV5Y+NIDDjgIIKMy4gKirnmbroposqKjog5ouh5by15biv44Gr6Z2e5a++56ewIHNsYWNrIOKJpCA0IOOBjCA4OCDpoZ7jgIHmnIDlsI8gc2xhY2sgMOOAggogICDihpIgKipLMjU2OSDlpYfmlbDlgbTkuojmg7PvvIhzbGFjayDiiaQgNCDin7kg5a++56ew77yJ44Gu5Y+N5L6LKirjgIIKICAgMTEg5YCL44GuIChNLCBxMCkg44Kq44O844OT44OD44OI77yI5ZCEIDgg6aGe77yJ44Gr5a6M5YWo5YiG6aGe44CCCjQuICoq54us56uL5qSc6Ki8Kio6IHZlcmlmeV9jb3VudGVyLmpz77yI5Yil44Ki44Or44K044Oq44K644OgOiDnm7TmjqUgc3FydCDlhajotbDmn7vjg7sKICAg5LqM5YiG5o6i57SiK3NsaWRpbmctd2luZG9344O76Y+h5pigIDQg5peP44Gu55u05o6l5YWo5YiX5oyZ77yJ44GnIDYzMi82MzIgUEFTU+ODuwogICA4OC84OCBQQVNT44CC5Li75Y+N5L6LIE09MzI2NTQ0NSDjga4gNSDngrnjgpLmiYvli5Xlho3mp4vnr4njgZflhobkuIrjg7sKICAgbmN1dDU9MTk444O7bmRpYWdNaW49Mzky44O7c2xhY2sgMOODu+S4reW/gyAoMi8xMSw1LzExKSDjga7pj6HmmKDpnZ7lm7rlrpoKICAg44KS56K66KqN44CCcTA9Mzcgd2l0bmVzcyAoTT0yNDAxMTY1KSDjga4gOCDpoZ7jgoLlh7rniYggd2l0bmVzcy1zbGFjay5qc29uCiAgIOOBqOWujOWFqOS4gOiHtO+8iG49ODDjg7tuZD0xMTbjg7tzPTQw77yJ44CCCjUuICoqd2l0bmVzcyDnhKHkuqTlt67jga7norroqo0qKjogMTEg44Kq44O844OT44OD44OI44GoIDQ5IOWHuueJiCB3aXRuZXNzIOOBrgogICB3aXRuZXNzTSDjga8gMCDkuqTlt67jgILjgIzmnIDpganpoZ4g4p+5IHNsYWNrIOKJpSA044CN44Gv54Sh5YK344CCCjYuICoq5rG65a6a5oCnKio6IOOCu+ODs+OCteOCuSAzIOWbniBieXRlLWlkZW50aWNhbOOAggoKIyMg5Yik5a6aCgotICoqSzI1Njkg5aWH5pWw5YG0OiDlj43oqLznorrlrpoqKu+8iHN0YXR1cyDihpIgcmVmdXRlZOODu0szMjcwIOOBq+WPjeiovOiomOmMsu+8ieOAggogIOWPjeS+izogTT0zMjY1NDQ1ID0gNcK3MTfCtzQxwrc5Mzfjg7txMD0xMeODu3cwPSgyLDUp44O7NSDngrnjg7tzbGFjayAw44O76Z2e5a++56ew44CCCiAg5bm+5L2VOiBiYm94IDE5NcOXMTk344O7di1yYW5nZSA9IFcrSCA9IDM5MiDpo73lkozjg7t1LXJhbmdlIDEwOCDlnKfnuK7jgIIKLSAqKksyNTY5IOWBtuaVsOWBtDog54Sh5YK3KirvvIjlpYfmlbAgTSDotbDmn7vjga7jgb/vvInjgIIKLSAqKkxlbW1hIENE77yIYy9kIOKfuSBzbGFjayDiiaUgNO+8iTog5ouh5by15biv44Gn44KC5Y+N5L6L44Gq44GXKirvvIgxNjgsMzI0IGMvZCDpoZ7jg7sKICDmnIDlsI8gNOODu009MjY3OTQyMeODu3EwPTXvvInjgILmnInpmZDoprPmuKzjga7jgb7jgb7jgIIKLSAqKkw077yI5aWH5pWwIE3vvIkqKjogNjIyLDM4OCDpoZ7jgafpgZXlj40gMO+8iOaUr+aMgSA1IOWAjeaLoeW8te+8ieOAgkw0IOetieWPt+OBrwogIOWvvuensO+8iE09ODgzNzQ177yJ44O76Z2e5a++56ew77yITT0zMjY1NDQ177yJ44Gu5Lih5pa544Gn5a6f54++44CCCi0gKipLMjU2MyDmrKHoqrLpoYwy44G444Gu5b2x6Z+/Kio6IOani+mAoOODq+ODvOODiCAoaSnvvIhLMjU2OSDntYznlLHvvInjga/plonpjpbjgIIKICDjgIzmnIDpganpoZ4g4p+5IHNsYWNrIOKJpSA044CN44Gu55u05o6l6Ki85piO44Gu44G/44GM5q6L44KL77yI5Y+N5L6L6aGe44Gv6Z2e5pyA6YGp44GnCiAg54Sh5b2x6Z+/77yJ44CCCgojIyDlh7rniYgKCi0g44Kt44OD44OIOiBgcmVzZWFyY2gvZXhwZXJpbWVudHMvc2xhY2stc3ltbWV0cnktZXh0LTE3MDV6LTIwMjYxMjI1L2AKICDvvIhSRUFETUXjg7tzY3JpcHRzIDPjg7tvdXRwdXRzIDTjg7tNQU5JRkVTVC1zaGEyNTbvvIkKLSBLIOmgheebrjogSzMyNzDvvIjmlrDopo/jg7vlj43oqLzoqJjpjLLvvIkrIEsyNTY577yIc3RhdHVzIOKGkiByZWZ1dGVk77yJKwogIEsyNTYz77yISzMyNzAgcmVsYXRpb27jg7vmrKHoqrLpoYwy5pu05paw77yJKyBLMjU2N++8iEsyNTY5IG5vdGUg5pu05paw77yJCi0gY2xhaW06IGNsYWltLTIwMjYtMTItMjUtMTcwNXotc2xhY2stc3ltbWV0cnktZXh0IOOCkiBDTE9TRQoKIyMg44Ko44OU44K544OG44Of44OD44Kv54q25oWLCgrlj43oqLzjga/mnInpmZDoqIjnrpfjgaflrozntZDvvIjlhajnp7Dlkb3poYzjga7lkKblrprjga/lj43kvosgMSDjgaTjgafljrPlr4bjg7syIOWun+ijheS4gOiHtOODuwrpj6HmmKDpnZ7lrZjlnKjjga/liJ3nrYnoq5boqLzjgafkuozph43norroqo3vvInjgILjgrvjg7PjgrXjgrnmlbDlgKTjga/mnInpmZAK77yITSDiiaQgNGU244O7cTAg4omkIDQ544O75aWH5pWwIE0g4omhIDEgbW9kIDTvvInjgIJMZW1tYSBDROODu+OAjOacgOmBqemhniDin7kKc2xhY2sg4omlIDTjgI3jg7tLMjU2OSDlgbbmlbDlgbTjga/mnInpmZDoprPmuKzjga7jgb7jgb7jgIIxMcOXMTEg56m655uk44GvIFVOS05PV04K5LiN5aSJ44O7dmVyZGljdHMg5LiN5raI6LK744O7Y2hlY2sucHkvYnVpbGQucHkg5pyq5a6f5pa977yIcmVwbyBjaGVja291dCDjgarjgZfjg7sK5oWj5L6L6ZaL56S677yJ44CCCgojIyDmrKHoqrLpoYzvvIjpq5jpgJ/jg6zjg7zjg7PvvIkKCjEuICoqSzI1Njkg5YG25pWw5YG044Gu5qSc6Ki8Kio6IOWBtuaVsCBNIOaLoeW8teW4r++8iDFlNiA8IE0g4omkIDRlNuODu+WBtuaVsO+8ieOBpwogICBzbGFjayDiiaQgNCDjga7lgbbmlbDpoZ7jgYzlr77np7DjgYvvvIjml6c6IDI0IOmhnuOBmeOBueOBpiBhL2LvvInjgILpnZ7lr77np7DlgbbmlbAKICAgc2xhY2sg4omkIDQg44GM6KaL44Gk44GL44KM44Gw5YG25pWw5YG044KC5Y+N6Ki844CCCjIuICoqTGVtbWEgQ0Qg44Gu5YWo56ew6Ki85piO5pS75pKDKio6IGMvZCDpoZ7jga4gdS92IOS6pOaPm+ani+mAoAogICDvvIgodSx2KSDihqYgKMKxdizCsXUp77yJ44GL44KJIG5kaWFnTWluIOKJpCAybuKIkjgg44KS5bCO44GP44CCY2Rsb3cgMjUyIOmhnuOBrgogICDjg5rjgqLmp4vpgKDjg4fjg7zjgr/jgYzlhaXlipvjgIIKMy4gKirjgIzmnIDpganpoZ4g4p+5IHNsYWNrIOKJpSA044CN44Gu55u05o6l6Ki85piOKio6IOWPjeS+i+OBruapn+ani++8iHYg6aO95ZKMICsgdSDlnKfnuK7jg7sKICAg6Z2e5a++56ew44GnIHNsYWNrIDAg5Y+v6IO977yJ44KS6LiP44G+44GI44CB5pyA6YGp5oCn44GM44GT44Gu5qeL5oiQ44KS5o6S6Zmk44GZ44KLCiAgIOeQhueUseOBruWumuW8j+WMluOAgksyNTY4IOaBkuetieW8j+OBp+OAjOacgOmBqemhnuOBruWAjeWMluOBryBuY3V0NSDjgpIgMyDku6XkuIoKICAg6JC944Go44GZ44CN44Go5ZCM5YCk44CCCjQuIOWPjeS+i+apn+ani+OBrueQhuirluWMljogNSDjgaflibLjgorliIfjgowg4omhMSBtb2QgNCDntKDlm6DmlbAgNCDlgIvku6XkuIrjga4gTSDjgYwKICAg44CMNSDngrnjgaDjgZHmrovjgovlibDkvZnliIblibLjgI3jgpLkvZzjgovmnaHku7bjga7lrprlvI/ljJbvvIjnj77lnKjjga/oprPlr5/vvInjgIIK
+# 2026-12-25 1705z fastlane: slack-symmetry-ext — K2569 対称性強制予想の反証
+
+## レーン選定
+
+並走セッションは emxen/grid/積符号系（K3263-K3269・dim25 掃引）と
+n11 battery に集中していたため、円整数論レーン（K2563/K2569・
+2026-12-18 の case3-q46-winner 以降未着手）を選定。前セッション
+（1705z OPEN claim）が準備した拡張センサスのコード・キャリブレーション
+（125,888 類の出版値完全一致・2 バグ修正済み）を引き継いで実行。
+
+## 実行内容
+
+1. **キャリブレーション確認**: slack ≤ 4 の出版 76 類
+   （a:28・b:28・c:10・d:10）・非対称最小 slack 6（M=40885）・
+   slack 0（M=883745）・slack 2（M=576665）・c/d 最小 4（M=325）
+   まですべて出版値と一致。
+2. **本番走査**: MMAX=4000000・Q0MAX=49・DETAIL_SLACK=8・49 秒。
+   出版帯 125,888 類（完全一致）+ 拡張帯 496,500 類 = 622,388 類。
+   L4 違反 0。
+3. **発見**: 拡張帯に非対称 slack ≤ 4 が 88 類、最小 slack 0。
+   → **K2569 奇数側予想（slack ≤ 4 ⟹ 対称）の反例**。
+   11 個の (M, q0) オービット（各 8 類）に完全分類。
+4. **独立検証**: verify_counter.js（別アルゴリズム: 直接 sqrt 全走査・
+   二分探索+sliding-window・鏡映 4 族の直接全列挙）で 632/632 PASS・
+   88/88 PASS。主反例 M=3265445 の 5 点を手動再構築し円上・
+   ncut5=198・ndiagMin=392・slack 0・中心 (2/11,5/11) の鏡映非固定
+   を確認。q0=37 witness (M=2401165) の 8 類も出版 witness-slack.json
+   と完全一致（n=80・nd=116・s=40）。
+5. **witness 無交差の確認**: 11 オービットと 49 出版 witness の
+   witnessM は 0 交差。「最適類 ⟹ slack ≥ 4」は無傷。
+6. **決定性**: センサス 3 回 byte-identical。
+
+## 判定
+
+- **K2569 奇数側: 反証確定**（status → refuted・K3270 に反証記録）。
+  反例: M=3265445 = 5·17·41·937・q0=11・w0=(2,5)・5 点・slack 0・非対称。
+  幾何: bbox 195×197・v-range = W+H = 392 飽和・u-range 108 圧縮。
+- **K2569 偶数側: 無傷**（奇数 M 走査のみ）。
+- **Lemma CD（c/d ⟹ slack ≥ 4）: 拡張帯でも反例なし**（168,324 c/d 類・
+  最小 4・M=2679421・q0=5）。有限観測のまま。
+- **L4（奇数 M）**: 622,388 類で違反 0（支持 5 倍拡張）。L4 等号は
+  対称（M=883745）・非対称（M=3265445）の両方で実現。
+- **K2563 次課題2への影響**: 構造ルート (i)（K2569 経由）は閉鎖。
+  「最適類 ⟹ slack ≥ 4」の直接証明のみが残る（反例類は非最適で
+  無影響）。
+
+## 出版
+
+- キット: `research/experiments/slack-symmetry-ext-1705z-20261225/`
+  （README・scripts 3・outputs 4・MANIFEST-sha256）
+- K 項目: K3270（新規・反証記録）+ K2569（status → refuted）+
+  K2563（K3270 relation・次課題2更新）+ K2567（K2569 note 更新）
+- claim: claim-2026-12-25-1705z-slack-symmetry-ext を CLOSE
+
+## エピステミック状態
+
+反証は有限計算で完結（全称命題の否定は反例 1 つで厳密・2 実装一致・
+鏡映非存在は初等論証で二重確認）。センサス数値は有限
+（M ≤ 4e6・q0 ≤ 49・奇数 M ≡ 1 mod 4）。Lemma CD・「最適類 ⟹
+slack ≥ 4」・K2569 偶数側は有限観測のまま。11×11 空盤は UNKNOWN
+不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・
+慣例開示）。
+
+## 次課題（高速レーン）
+
+1. **K2569 偶数側の検証**: 偶数 M 拡張帯（1e6 < M ≤ 4e6・偶数）で
+   slack ≤ 4 の偶数類が対称か（旧: 24 類すべて a/b）。非対称偶数
+   slack ≤ 4 が見つかれば偶数側も反証。
+2. **Lemma CD の全称証明攻撃**: c/d 類の u/v 交換構造
+   （(u,v) ↦ (±v,±u)）から ndiagMin ≤ 2n−8 を導く。cdlow 252 類の
+   ペア構造データが入力。
+3. **「最適類 ⟹ slack ≥ 4」の直接証明**: 反例の機構（v 飽和 + u 圧縮・
+   非対称で slack 0 可能）を踏まえ、最適性がこの構成を排除する
+   理由の定式化。K2568 恒等式で「最適類の倍化は ncut5 を 3 以上
+   落とす」と同値。
+4. 反例機構の理論化: 5 で割り切れ ≡1 mod 4 素因数 4 個以上の M が
+   「5 点だけ残る剰余分割」を作る条件の定式化（現在は観察）。

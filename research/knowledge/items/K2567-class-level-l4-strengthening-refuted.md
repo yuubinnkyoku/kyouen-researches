@@ -1,1 +1,140 @@
-LS0tCmlkOiBLMjU2Nwp0aXRsZTogIumhnuODrOODmeODq+OBrkw05by35YyW44Gv44GZ44G544Gm5YG977yI4oiSOOODu+KIkjbjg7tkaWFnLWdhcOODu+WBtuaVsE3mi6HlvLXvvInjgadMNO+8iOWlh+aVsE3vvInjga/jgr/jgqTjg4gg4oCUIOWPjeS+iyBNPTU3NjY2Ne+8iHNsYWNrIDLvvInjg7tNPTg4Mzc0Ne+8iHNsYWNrIDDjg7tMNOetieWPt++8ieODu009NDIwMjXvvIhkZ2FwIOKIkjHvvInjg7tNPTg0MDUwLzMzNjIwMC82Mzg0NTDvvIjlgbbmlbBN44Gnc2xhY2sg4oiSMu+8ieOAguacgOmBqemhnuOBp+OBr3NsYWNrIOKJpSA077yIMzkyLzM5MiB3aXRuZXNz6aGe44O75pyJ6ZmQ77yJIgpraW5kOiBwcm9wb3NpdGlvbgpzdGF0dXM6IHJlZnV0ZWQKdG9waWNzOgotIGZpcnN0LWFwcGVhcmFuY2UKLSByYXRpb25hbC1jZW50ZXIKLSBjaXJjbGUtbGF0dGljZS1wb2ludHMKLSBjbGFzcy1pbnZhcmlhbnQKLSBudW1iZXItdGhlb3J5CmFsaWFzZXM6Ci0gcmVmdXRlZDogdGhlIGNsYXNzLWxldmVsIHN0cmVuZ3RoZW5pbmcgbmRpYWdNaW4oQykgPD0gMipuY3V0NShDKS04ICh3aGljaCB3aXRoIHRoZSBLMjU2MyBjaGFpbiB3b3VsZCBnaXZlIGZpcnN0KDJxMCkgPD0gZmlyc3QocTApLTMgZm9yIGFsbCBvZGQgcTA+PTMpIGlzIEZBTFNFIGF0IGNsYXNzIGxldmVsOiBjb3VudGVyZXhhbXBsZSBNPTU3NjY2NT01KjE3KjM3KjI4MSwgcTA9MywgNCBjbGFzc2VzIG9mIDE2IHBvaW50cyBlYWNoLCBuPTE1MywgbmRpYWdNaW49MzAwPTJuLTYgKHNsYWNrIDIpOyBhbmQgTT04ODM3NDU9NSoyOSo0MSo5NywgcTA9MywgNCBjbGFzc2VzLCBuPTIzMCwgbmRpYWdNaW49NDU2PTJuLTQgKHNsYWNrIDApCi0gcmVmdXRlZDogdGhlIGNsYXNzLWxldmVsIC02IGxlbW1hIChuZGlhZ01pbiA8PSAybi02KSBpcyBGQUxTRTogTT04ODM3NDUgcmVhbGl6ZXMgbmRpYWdNaW4gPSAybi00IGV4YWN0bHksIHNvIEw0IChuZGlhZ01pbiA8PSAybmN1dDUtNCwgb2RkIE0pIGlzIFRJR0hUIGFuZCBpdHMgY29uc3RhbnQgNCBjYW5ub3QgYmUgaW1wcm92ZWQgYXQgY2xhc3MgbGV2ZWwKLSByZWZ1dGVkOiB0aGUgY2xhc3MtbGV2ZWwgZGlhZy1nYXAgKG5kaWFnTWluID49IG5jdXQ1KzIpIGlzIEZBTFNFOiBNPTQyMDI1PTIwNV4yLCBxMD0zLCA0IGNsYXNzZXMgb2YgOSBwb2ludHMsIG49MTA1LCBuZGlhZ01pbj0xMDQ9bi0xIChkZ2FwPS0xLCBob3Jpem9udGFsLWNvZGUgY29uZmlnLCB0eXBlLWMgc3ltbWV0cmljKQotIHJlZnV0ZWQ6IEw0IGRvZXMgTk9UIGV4dGVuZCB0byBldmVuIE06IE09ODQwNTA9MioyMDVeMiwgcTA9MywgNCBjbGFzc2VzLCBuPTEwNSwgbmRpYWdNaW49MjA4PTJuLTIgKHNsYWNrIC0yKTsgYWxzbyBNPTMzNjIwMCBhbmQgTT02Mzg0NTAgd2l0aCBzbGFjayAtMi4gMTIgZXZlbi1NIGNsYXNzZXMgdmlvbGF0ZSBuZGlhZ01pbiA8PSAybi00IGluIHRoZSB3aWRlIGV2ZW4gc2NhbiAoOTksMTM2IGNsYXNzZXMpLiBUaGUgb2RkLU0gaHlwb3RoZXNpcyBvZiBLMjU2MydzIEw0IGlzIGVzc2VudGlhbAotIGZpbml0ZTogdGhlIE9QVElNQUwtY2xhc3MgZm9ybSBzdXJ2aXZlcyBhbGwgZGF0YTogYWxsIDM5MiBjbGFzc2VzIG9mIHRoZSA0OSBwdWJsaXNoZWQgd2l0bmVzc2VzIChvZGQgcTA9My4uOTkpIGhhdmUgc2xhY2sgPj0gNCAobWluaW11bSBleGFjdGx5IDQgYXQgcTA9MywgTT0zMjU7IGFsbCBvdGhlcnMgPj0gMTApLiBBbnkgcHJvb2Ygb2YgZmlyc3QoMnEwKSA8PSBmaXJzdChxMCktMyBtdXN0IHVzZSBvcHRpbWFsaXR5IG9mIHRoZSBjbGFzcwotIGNlbnN1czogb2RkLU0gd2lkZSBzY2FuIChxMD0zLi4zMyBvZGQsIE08PTFlNiwgMTI1LDg4OCBjbGFzc2VzKSBzbGFjayBoaXN0b2dyYW0gezA6NCwgMjo0LCA0OjY4LCA2OjQwLCA4OjE0OCwgLi4ufTsgZXZlbi1NIHNjYW4gKDk5LDEzNiBjbGFzc2VzKSBoYXMgTk8gc2xhY2sgMC8yIGFuZCAxMiBjbGFzc2VzIGF0IHNsYWNrIC0yCi0gZXh0ZW5zaW9uIGNlbnN1cyAoMjAyNi0xMi0yNSwgSzMyNzApOiB0aGUgZXh0ZW5zaW9uIGJhbmQgKDFlNjxNPD00ZTYgeCBxMD0zLi40OSwgNDk2LDUwMCBjbGFzc2VzKSBjb250YWlucyA4OCBBU1lNTUVUUklDIGNsYXNzZXMgd2l0aCBzbGFjazw9NCAobWluIHNsYWNrIDAgYXQgTT0zMjY1NDQ1LCBxMD0xMSkg4oCUIHRoZSBvbGQgImFsbCBzbGFjazw9NCBjbGFzc2VzIGFyZSBzeW1tZXRyaWMiIHdhcyBhbiBhcnRpZmFjdCBvZiB0aGUgTTw9MWU2IGJhbmQ7IEw0IHN0aWxsIGhhcyB6ZXJvIHZpb2xhdGlvbnMgb24gYWxsIDYyMiwzODggb2RkIGNsYXNzZXMKLSBlcnJhdHVtOiBLMjU2MydzICJtaW5pbXVtIHNsYWNrIDQgb24gYWxsIGRhdGEiIChhbmQgdGhlIGZvbGxvdy11cCBjbGFpbXMgInNsYWNrPDQgbmV2ZXIgb2NjdXJzIGF0IG9kZCBxMD49MyIgYW5kICJzbGFjaz00IG9ubHkgYXQgTT0zMjUiKSBoZWxkIG9ubHkgb24gdGhlIHNtYWxsIHNjYW4gKG9kZCBNPD0yMDAwMCwgMSwxMjQgY2xhc3NlcywgbWluIHNsYWNrIDQpIGFuZCB0aGUgMSw5MTYtY2lyY2xlIGNvcnB1czsgdGhlIHdpZGUtc2NhbiBtaW5pbXVtIHNsYWNrIGlzIDAuIEsyNTYzJ3MgbWFpbiB0aGVvcmVtIGFuZCBMNCBhcmUgdW5hZmZlY3RlZApyZWxhdGlvbnM6Ci0gdHlwZTogcmVmdXRlcwogIHRhcmdldDogSzI1NjMKICBub3RlOiDlkIzpoIXjga7mrKHoqrLpoYwy44Go44GX44Gm5oyZ44GS44KJ44KM44Gm44GE44Gf6aGe44Os44OZ44Or6KOc6aGMIG5kaWFnTWluIOKJpCAybuKIkjjvvIjlhajljp/lp4vpoZ7vvInjgpLlj43kvovjgaflkKblrprjgILkuLvlrprnkIYgZmlyc3QoMnEwKSDiiaQgZmlyc3QocTAp4oiSMSDjgaggTDQg6Ieq5L2T44Gv5ZCm5a6a44GX44Gq44GE77yITDQg44Gv44K/44Kk44OI44Go56K65a6a77yJCi0gdHlwZTogcmVsYXRlZAogIHRhcmdldDogSzI1NjgKICBub3RlOiDlgI3ljJbjgrnjg6njg4Pjgq/mgZLnrYnlvI8gc2xhY2sgPSAyKG5jdXQ1KEMp4oiSbmN1dDUoUyhDKSniiJIxKSDjgavjgojjgorjgIHmnKzpoIXjga7lj43kvovpoZ7jga/jgIzlgI3ljJbjgacgbmN1dDUg44GMIDHvvIhzbGFjayAw77yJ44G+44Gf44GvIDLvvIhzbGFjayAy77yJ44GX44GL6JC944Gh44Gq44GE44CN6aGe44Go44GX44Gm54m55b6044Gl44GR44KJ44KM44KLCi0gdHlwZTogcmVsYXRlZAogIHRhcmdldDogSzI1NjkKICBub3RlOiDlhajjgabjga7mnKzpoIXjga7lj43kvovpoZ7vvIhzbGFjayDiiaQgNOODu+WBtuaVsOWQq+OCgO+8ieOBr+agvOWtkOmPoeaYoOWvvuensOOBoOOBo+OBn+OBn+OCgeWvvuensOaAp+W8t+WItuS6iOaDs+OBq+OCiOOCi+ani+mAoOiqrOaYjuOCkuaDs+WumuOBl+OBn+OBjOOAgUsyNTY5IOOBryAyMDI2LTEyLTI1IOOBqyBLMzI3MCDjgYzlj43oqLzvvIjpnZ7lr77np7Agc2xhY2sgMCDpoZ4gTT0zMjY1NDQ1IOOBu+OBiyA4OCDpoZ7vvInjgILlr77np7DmgKfjga/kvY4gc2xhY2sg44Gu5b+F6KaB5p2h5Lu244Gn44Gv44Gq44GECi0gdHlwZTogcmVsYXRlZAogIHRhcmdldDogSzMyNzAKICBub3RlOiDmi6HlvLXjgrvjg7PjgrXjgrnvvIhNIOKJpCA0ZTbjg7txMCDiiaQgNDnvvInjgacgTDQg6YGV5Y+NIDDjg7vpnZ7lr77np7DkvY4gc2xhY2sg6aGe44Gu55m66KaL44CC44CM5pyA6YGp6aGeIOKfuSBzbGFjayDiiaUgNOOAjeOBr+WPjeS+i+mhnuOBjOOBmeOBueOBpumdnuacgOmBqeOBruOBn+OCgeeEoeWCtwphcnRpZmFjdHM6Ci0gcGF0aDogcmVzZWFyY2gvZXhwZXJpbWVudHMvbDQtdGlnaHRuZXNzLXJlZnV0YXRpb24tMDczMHotMjAyNjEyMTcvUkVBRE1FLm1kCiAgcm9sZTogcHJvb2YKICBub3RlOiDlj43kvovjg5Hjg4PjgrHjg7zjgrjjg7vjgrvjg7PjgrXjgrnjg7tlcnJhdHVtIOOBruWFqOS9k+ani+aIkOOBqOOCqOODlOOCueODhuODn+ODg+OCr+eKtuaFiwotIHBhdGg6IHJlc2VhcmNoL2V4cGVyaW1lbnRzL2w0LXRpZ2h0bmVzcy1yZWZ1dGF0aW9uLTA3MzB6LTIwMjYxMjE3L3NjcmlwdHMvdmVyaWZ5X2V4dHJlbWFsLnB5CiAgcm9sZTogdmVyaWZpZXIKICBub3RlOiDni6znq4sgUHl0aG9uIOaknOiovO+8iOWPjeS+iyA2IOWGhiArIE09NDA4ODUgKyBNPTMyNeODu2NvbWJpbmF0aW9ucyDlhajliJfmjJnjg7vpj6HmmKDlhpnlg4/jga7ngrnpm4blkIjkv53lrZjjgoLmpJzoqLzvvIkKLSBwYXRoOiByZXNlYXJjaC9leHBlcmltZW50cy9sNC10aWdodG5lc3MtcmVmdXRhdGlvbi0wNzMwei0yMDI2MTIxNy9zY3JpcHRzL3Byb2JlX2RpYWdnYXAuanMKICByb2xlOiB2ZXJpZmllcgogIG5vdGU6IOW6g+Wfn+OCu+ODs+OCteOCuSB2Mu+8iHNsYWNrL2RpYWcg44OS44K544OI44Kw44Op44Og44O75YG25pWw6YGV5Y+N44O7c2xhY2viiaQ0IOips+e0sO+8iQotIHBhdGg6IHJlc2VhcmNoL2V4cGVyaW1lbnRzL2w0LXRpZ2h0bmVzcy1yZWZ1dGF0aW9uLTA3MzB6LTIwMjYxMjE3L3NjcmlwdHMvcHJvYmVfd2l0bmVzc19zbGFjay5qcwogIHJvbGU6IHZlcmlmaWVyCiAgbm90ZTogNDkgd2l0bmVzcyDlhaggMzkyIOmhnuOBriBzbGFja++8iOacgOmBqemhnueJiCDiiJI4IOOBruaciemZkOaUr+aMge+8iQotIHBhdGg6IHJlc2VhcmNoL2V4cGVyaW1lbnRzL2w0LXRpZ2h0bmVzcy1yZWZ1dGF0aW9uLTA3MzB6LTIwMjYxMjE3L3NjcmlwdHMvcHJvYmVfc21hbGxzY2FuLmpzCiAgcm9sZTogdmVyaWZpZXIKICBub3RlOiDlsI/otbDmn7vvvIhNIOKJpCAyMDAwMOODuzEsMTI0IOmhnu+8ieacgOWwjyBzbGFjayA0IOOBruWGjeePvu+8iEsyNTYzIGVycmF0dW0g44GuIGNvcnB1cyDnibnlrprvvIkKLSBwYXRoOiByZXNlYXJjaC9leHBlcmltZW50cy9sNC10aWdodG5lc3MtcmVmdXRhdGlvbi0wNzMwei0yMDI2MTIxNy9vdXRwdXRzL2V4dHJlbWFsLXB5dGhvbi5qc29uCiAgcm9sZTogZGF0YQogIG5vdGU6IOeLrOeri+aknOiovOWHuuWKm++8iE5vZGUg44Go5pWw5YCk5a6M5YWo5LiA6Ie044O75oGS562J5byP44O75a++56ew5oCn5qSc6Ki844Gk44GN77yJCi0gcGF0aDogcmVzZWFyY2gvZXhwZXJpbWVudHMvbDQtdGlnaHRuZXNzLXJlZnV0YXRpb24tMDczMHotMjAyNjEyMTcvb3V0cHV0cy93aXRuZXNzLXNsYWNrLmpzb24KICByb2xlOiBkYXRhCiAgbm90ZTogd2l0bmVzcyAzOTIg6aGe44GuIHNsYWNrIOWIhuW4g++8iOacgOWwjyA044O7cTA9MyDjga7jgb/vvIkKLSBwYXRoOiByZXNlYXJjaC9leHBlcmltZW50cy9sNC10aWdodG5lc3MtcmVmdXRhdGlvbi0wNzMwei0yMDI2MTIxNy9NQU5JRkVTVC1zaGEyNTYKICByb2xlOiBtYW5pZmVzdAogIG5vdGU6IOWFqOODleOCoeOCpOODqyBTSEEtMjU244O75rG65a6a5oCnIDMg5ZueIGJ5dGUtaWRlbnRpY2FsCnNjb3BlOiDlj43kvovjga/mnInpmZDjg7syIOWun+ijhe+8iE5vZGXjg7vni6znq4sgUHl0aG9u77yJ44Gn5pWw5YCk5LiA6Ie044O75rG65a6a5oCn56K66KqN5riI44G/44CC5Y+N6Ki85a++6LGh44Gv44CM5YWo5Y6f5aeL6aGe44GnIG5kaWFnTWluIOKJpCAybuKIkjjvvIjiiJI244O7ZGlhZy1nYXDjg7vlgbbmlbDmi6HlvLXvvInjgI3jgajjgYTjgYblhajnp7Dlkb3poYzjgIJMNO+8iOWlh+aVsCBN77yJ44Gu5YWo56ew6Ki85piO44GvIEsyNTYzIOOBruOBvuOBvuacieWKueOAguOAjOacgOmBqemhniDin7kgc2xhY2sg4omlIDTjgI3jga/mnInpmZDoprPmuKzvvIgzOTIg6aGe77yJ44Gn5pyq6Ki85piO44CCMTHDlzExIOepuuebpOOBryBVTktOT1dOIOS4jeWkieODu3ZlcmRpY3RzIOS4jea2iOiyuwpldmlkZW5jZTogY291bnRlcmV4YW1wbGVzX21hY2hpbmVfdmVyaWZpZWRfdHdvX2ltcGxlbWVudGF0aW9uc19ub2RlX2FuZF9pbmRlcGVuZGVudF9weXRob25fYnJ1dGVmb3JjZV9hZ3JlZW1lbnRfZGV0ZXJtaW5pc21fM3hfYnl0ZV9pZGVudGljYWxfd2lkZV9jZW5zdXNfMTI1ODg4X29kZF9wbHVzXzk5MTM2X2V2ZW5fY2xhc3Nlc193aXRuZXNzXzM5Ml9jbGFzc2VzX21pbl9zbGFja180X2NvcnB1c19hdHRyaWJ1dGlvbl9lcnJhdHVtX3NtYWxsX3NjYW5fMTEyNF9jbGFzc2VzX21pbl9zbGFja180X2NvbmZpcm1lZAotLS0KCiMg6aGe44Os44OZ44Or44GuIEw0IOW8t+WMluOBruWPjeiovOOBqCBMNCDjga7jgr/jgqTjg4jmgKcKCiMjIOWRvemhjOOBqOWIpOWumgoKSzI1NjMg5qyh6Kqy6aGMMuOBjOebruaomeOBqOOBl+OBn+mhnuODrOODmeODq+ijnOmhjOe+pOOCkuWPjeS+i+OBp+eiuuWumuWIpOWumuOBl+OBn+OAggoKfCDlkb3poYzvvIjlhajljp/lp4vpoZ7vvIkgfCDliKTlrpogfCDlj43kvosgfAp8LS0tfC0tLXwtLS18CnwgbmRpYWdNaW4g4omkIDJu4oiSOO+8iOKIkjgg6KOc6aGM77yJIHwgKirlgb0qKiB8IE09NTc2NjY1LCBxMD0z77yIc2xhY2sgMu+8ieODu009ODgzNzQ177yIc2xhY2sgMO+8iSB8CnwgbmRpYWdNaW4g4omkIDJu4oiSNu+8iOKIkjYg6KOc6aGM77yJIHwgKirlgb0qKiB8IE09ODgzNzQ177yIc2xhY2sgMO+8iSB8CnwgbmRpYWdNaW4g4omlIG4rMu+8iGRpYWctZ2Fw77yJIHwgKirlgb0qKiB8IE09NDIwMjUsIHEwPTPvvIhkZ2FwIOKIkjHvvIkgfAp8IEw0IOOBruWBtuaVsCBNIOaLoeW8tSB8ICoq5YG9KiogfCBNPTg0MDUw44O7MzM2MjAw44O7NjM4NDUw77yIc2xhY2sg4oiSMu+8iSB8CnwgTDTvvIjlpYfmlbAgTe+8iW5kaWFnTWluIOKJpCAybuKIkjQgfCDnnJ/jg7sqKuOCv+OCpOODiCoqIHwgTT04ODM3NDUg44GM562J5Y+344KS6YGU5oiQIHwKCuiomOazlTogbiA9IG5jdXQ1KEMp44CBc2xhY2sgPSAybuKIkjTiiJJuZGlhZ01pbuOAgnNsYWNrIOOBr+W4uOOBq+WBtuaVsArvvIjpoZ7lhoXjgacgdSA9IHjiiJJ5IOOBruWBtuWlh+OBr+S4gOanmOOAgeOBl+OBn+OBjOOBo+OBpiByYW5nZV9144O7cmFuZ2VfdiDjga/lgbbmlbDvvInjgIIK5YG25pWwIE0g44GuIHNsYWNrIOKIkjIg44Gv5Y+v6IO944Gq5pyA5bCP44Gu6LKg5YCk44CCCgojIyDlj43kvovjga7oqbPntLDvvIgyIOWun+ijheaknOiovOa4iOOBv++8iQoKLSAqKk09ODgzNzQ1ID0gNcK3MjnCtzQxwrc5Nyoq77yIcTA9M+ODuzQg44Kv44Op44K544O75ZCEIDE2IOeCue+8iToKICBuPTIzMCwgbmRpYWdNaW49NDU2ID0gMm7iiJI044CCY29uZmlnIEHvvIhIID0gbuKIkjPjg7t2LXJhbmdlIOmjveWSjO+8nQogIOWvvuinkuOCs+ODvOODiuODvOWvvu+8ieOBruWun+ePvuOAgkw0IOOBruetieWPt+ahiOS+i+OAggotICoqTT01NzY2NjUgPSA1wrcxN8K3MzfCtzI4MSoq77yI5ZCMIDQg44Kv44Op44K577yJOiBuPTE1MywgZD0zMDAgPSAybuKIkjbjgIIKLSAqKk09NDIwMjUgPSAyMDXCsioq77yINCDjgq/jg6njgrnjg7s5IOeCue+8iTogbj0xMDUsIGQ9MTA0ID0gbuKIkjHjgIIKICDkuK3lv4PjgYwgeD0wIOS4iu+8iHR5cGUgYyDlr77np7DvvInjga7msLTlubPjgrPjg7zjg4nmp4vpgKDjgIIKLSAqKk09ODQwNTAgPSAywrcyMDXCsioq77yIOSDngrnvvIk6IG49MTA1LCBkPTIwOCA9IDJu4oiSMuOAggogIE09MzM2MjAwID0gNMK3ODQwNTDjg7tNPTYzODQ1MCDjgoLlkIzlnovjgIIKLSDni6znq4sgUHl0aG9u77yIdmVyaWZ5X2V4dHJlbWFsLnB544O7Y29tYmluYXRpb25zIOWFqOWIl+aMmeODu+mhnuani+evieOBrwogIOWJsOS9meebtOaOpeODleOCo+ODq+OCv++8ieOBpyBOb2RlIOOBqOaVsOWApOWujOWFqOS4gOiHtOOAgumPoeaYoOWGmeWDj+OBjOWun+mam+OBqwogIOeCuembhuWQiOOCkuS/neOBpOOBk+OBqOOCguaknOiovOOAggoKIyMg44K744Oz44K144K577yI5bqD5Z+f44O75pyJ6ZmQ77yJCgotIOWlh+aVsDogcTA9My4uMzMg5aWH5pWw44O7TSDiiaQgMWU244O7MTI1LDg4OCDpoZ7jgIJzbGFjayDjg5Ljgrnjg4jjgrDjg6njg6AKICB7MDo0LCAyOjQsIDQ6NjgsIDY6NDAsIDg6MTQ4LCDigKZ977yI6KO+44GvIG1heCA2MDLvvInjgIIKICBzbGFjayAwLzIg44GvIE09ODgzNzQ1L009NTc2NjY1IOOBruWQhCA0IOmhnuOBruOBv+OAggotIOWBtuaVsDogOTksMTM2IOmhnuOAgnNsYWNrIDAvMiDjga/lrZjlnKjjgZvjgZrjgIFzbGFjayDiiJIyIOOBjCAxMiDpoZ4KICDvvIhNPTg0MDUw44O7MzM2MjAw44O7NjM4NDUwIOOBriA0IOmhnuOBmuOBpO+8ieOAggotIHBlci1xMCDmnIDlsI8gc2xhY2vvvIjlpYfmlbDvvIk6IHEwPTMg44GMIDDjgIFxMD01Li4xMyDjga8gNOOAnDEw44CBCiAgcTA9MjUuLjMzIOOBr+i1sOafu+evhOWbsuOBq+mhnuOBquOBl+OAggotIOaLoeW8teOCu+ODs+OCteOCue+8iDIwMjYtMTItMjXjg7tLMzI3MOODu00g4omkIDRlNuODu3EwIOKJpCA0Oe+8iToKICDpnZ7lr77np7Agc2xhY2sg4omkIDQg44GMIDg4IOmhnu+8iOacgOWwjyAw44O7TT0zMjY1NDQ177yJ44Gn44CMc2xhY2sg4omkIDQg44GvCiAg44GZ44G544Gm5a++56ew44CN44GvIE0g5biv44Gu54ut44GV44Gu5Y+N5pig44Gg44Gj44Gf44CCTDQg6YGV5Y+N44Gv5ouh5by15b6M44KCIDDjgIIKCiMjIOacgOmBqemhnuOBp+OBr+aIkOeri++8iOaciemZkOODu+WPjeS+i+OBquOBl++8iQoKNDkgd2l0bmVzc++8iOWlh+aVsCBxMD0zLi45Oe+8ieOBruacgOe1giB3aXRuZXNzTSDlhaggMzkyIOmhnuOBruacgOWwjyBzbGFjayDjga8gNArvvIhxMD0z44O7TT0zMjUg44GuIDQg6aGe44Gu44G/44CB5LuW44GvIOKJpSAxMO+8ieOAgumhnuODrOODmeODqyDiiJI4IOOBr+WBveOBoOOBjAoqKm5jdXQ1IOacgOmBqemhnuOBq+mZkOOCjOOBsOWFqOODh+ODvOOCv+OBpyBzbGFjayDiiaUgNCoq44CCCmZpcnN0IOODrOODmeODq+OBp+OCgiAyNC8yNO+8iOWlh+aVsCBxMD0zLi40OSDjgacgZmlyc3QocTAp4oiSZmlyc3QoMnEwKSDiiaUgM+OAgQrnrYnlj7fjga8gcTA9MyDjga7jgb/vvInjgIIKCuOBl+OBn+OBjOOBo+OBpiBmaXJzdCgycTApIOKJpCBmaXJzdChxMCniiJIzIOOBuOOBrue1jOi3r+OBrwrjgIwqKuacgOmBqemhniDin7kgc2xhY2sg4omlIDQqKuOAjeOBruWFqOensOiovOaYjuOBq+e1nuOCieOCjOOBn++8iOmhnuODrOODmeODq+e1jOi3r+OBr+mWieOBmOOBn++8ieOAggpLMjU2OCDjga7mgZLnrYnlvI/jgafjgZPjgozjga/jgIzmnIDpganpoZ7jgafjga/lgI3ljJbjgacgbmN1dDUg44GMIDMg5Lul5LiK6JC944Gh44KL44CN44GoCuiqreOBv+abv+OBiOOCieOCjOOCi+OAguani+mAoOODq+ODvOODiOOBqOOBl+OBpuaDs+WumuOBleOCjOOBnyBLMjU2OSDjga7lr77np7DmgKflvLfliLbkuojmg7MK77yI6Z2e5a++56ewIOKfuSBzbGFjayDiiaUgNu+8ieOBryBLMzI3MCDjgYzlj43oqLzjgZfjgZ/jgZ/jgoHjgIHlr77np7DmgKfntYznlLHjga7oo5zliqnnt5rjga8K5L2/44GI44Ga44CB55u05o6l6Ki85piO44Gu44G/44GM5q6L44KL77yI5Y+N5L6LIDExIOOCquODvOODk+ODg+ODiOOBryB3aXRuZXNzIOOBqOS6pOW3riAw77yJ44CCCgojIyBLMjU2MyDlrp/pqJPoqJjov7Djgbjjga4gZXJyYXR1be+8iOS4u+WumueQhuOBr+eEoeW9semfv++8iQoKSzI1NjMg44Gu44CMMTI1LDg4OCDluoPln5/otbDmn7vjgafmnIDlsI8gc2xhY2sgNO+8iG5kaWFnTWluIOKJpCAybuKIkjggb24gYWxsCmRhdGHvvInjgI3jga8gY29ycHVzIOWPluOCiumBleOBiOOAguWHuueJiCAwNTMweiDjga4gcHJvYmVfbDQuanMg44GMIHNsYWNrIOOCkgroqIjnrpfjgZfjgZ/jga7jga8gd2l0bmVzcyDpoZ7jgajlsI/otbDmn7vvvIhNIOKJpCAyMDAwMOODuzEsMTI0IOmhnu+8ieOBruOBv+OBp+OAgQrluoPln5/otbDmn7vjga8gTDQg6YGV5Y+N44Gu5pyJ54Sh44Gu44G/5qSc5p+744GXIHNsYWNrIOacgOWwj+WApOOBr+ioiOeul+OBl+OBpuOBhOOBquOBi+OBo+OBn+OAggrlsI/otbDmn7vjga7mnIDlsI8gc2xhY2sg44Gv5a6f6Zqb44GrIDTvvIhNPTMyNe+8ieOBoOOBjOW6g+Wfn+i1sOafu+OBruacgOWwj+OBryAw44CCCue2muWgseOBruOAjHNsYWNrPDQg44Gv5aWH5pWwIHEw4omlMyDjgacgMCDku7bjgI3jgIxzbGFjaz00IOOBr+i1sOafu+WFqOWfn+OBpyBNPTMyNSDjga7jgb/jgI0K44KCIDEsOTE2IOWGhuOCs+ODvOODkeOCueODu+Wwj+i1sOafu+OBq+mZkOWumuOBmeOCjOOBsOato+OBl+OBhOOBjOOAgeW6g+Wfn+OBq+OBr+aIkOOCiueri+OBn+OBquOBhArvvIhzbGFjazw0IOOBjCA4IOmhnuODu3NsYWNrPTQg44GMIDY4IOmhnu+8ieOAgksyNTYzIOOBruS4u+WumueQhuOBqCBMNCDjga/lvbHpn7/jgarjgZfjgIIKSzI1NjMgaXRlbSDjgasgZXJyYXR1bSDov73oqJjmuIjjgb/jgIIKCiMjIOOCqOODlOOCueODhuODn+ODg+OCr+eKtuaFiwoK5Y+N5L6L44Gr44KI44KL5Y+N6Ki844Gv5pyJ6ZmQ6KiI566X44Gn5a6M57WQ44GZ44KL77yI5YWo56ew5ZG96aGM44Gu5ZCm5a6a44Gv5Y+N5L6LIDEg44Gk44GnCuWOs+Wvhu+8ieOAgjIg5a6f6KOF5LiA6Ie044O75rG65a6a5oCnIDMg5ZueIGJ5dGUtaWRlbnRpY2Fs44CC44CM5pyA6YGp6aGeIOKfuSBzbGFjayDiiaUgNOOAjQrjga/mnInpmZDoprPmuKzvvIgzOTIg6aGe77yJ44Gn44CB5YWo56ew6Ki85piO44Gn44Gv44Gq44GE44CCMTHDlzExIOepuuebpOOBryBVTktOT1dOIOS4jeWkieODuwp2ZXJkaWN0cyDkuI3mtojosrvjg7tjaGVjay5weS9idWlsZC5weSDmnKrlrp/mlr3vvIhyZXBvIGNoZWNrb3V0IOOBquOBl+ODu+aFo+S+i+mWi+ekuu+8ieOAggo=
+---
+id: K2567
+title: "類レベルのL4強化はすべて偽（−8・−6・diag-gap・偶数M拡張）でL4（奇数M）はタイト — 反例 M=576665（slack 2）・M=883745（slack 0・L4等号）・M=42025（dgap −1）・M=84050/336200/638450（偶数Mでslack −2）。最適類ではslack ≥ 4（392/392 witness類・有限）"
+kind: proposition
+status: refuted
+topics:
+- first-appearance
+- rational-center
+- circle-lattice-points
+- class-invariant
+- number-theory
+aliases:
+- refuted: the class-level strengthening ndiagMin(C) <= 2*ncut5(C)-8 (which with the K2563 chain would give first(2q0) <= first(q0)-3 for all odd q0>=3) is FALSE at class level: counterexample M=576665=5*17*37*281, q0=3, 4 classes of 16 points each, n=153, ndiagMin=300=2n-6 (slack 2); and M=883745=5*29*41*97, q0=3, 4 classes, n=230, ndiagMin=456=2n-4 (slack 0)
+- refuted: the class-level -6 lemma (ndiagMin <= 2n-6) is FALSE: M=883745 realizes ndiagMin = 2n-4 exactly, so L4 (ndiagMin <= 2ncut5-4, odd M) is TIGHT and its constant 4 cannot be improved at class level
+- refuted: the class-level diag-gap (ndiagMin >= ncut5+2) is FALSE: M=42025=205^2, q0=3, 4 classes of 9 points, n=105, ndiagMin=104=n-1 (dgap=-1, horizontal-code config, type-c symmetric)
+- refuted: L4 does NOT extend to even M: M=84050=2*205^2, q0=3, 4 classes, n=105, ndiagMin=208=2n-2 (slack -2); also M=336200 and M=638450 with slack -2. 12 even-M classes violate ndiagMin <= 2n-4 in the wide even scan (99,136 classes). The odd-M hypothesis of K2563's L4 is essential
+- finite: the OPTIMAL-class form survives all data: all 392 classes of the 49 published witnesses (odd q0=3..99) have slack >= 4 (minimum exactly 4 at q0=3, M=325; all others >= 10). Any proof of first(2q0) <= first(q0)-3 must use optimality of the class
+- census: odd-M wide scan (q0=3..33 odd, M<=1e6, 125,888 classes) slack histogram {0:4, 2:4, 4:68, 6:40, 8:148, ...}; even-M scan (99,136 classes) has NO slack 0/2 and 12 classes at slack -2
+- extension census (2026-12-25, K3270): the extension band (1e6<M<=4e6 x q0=3..49, 496,500 classes) contains 88 ASYMMETRIC classes with slack<=4 (min slack 0 at M=3265445, q0=11) — the old "all slack<=4 classes are symmetric" was an artifact of the M<=1e6 band; L4 still has zero violations on all 622,388 odd classes
+- erratum: K2563's "minimum slack 4 on all data" (and the follow-up claims "slack<4 never occurs at odd q0>=3" and "slack=4 only at M=325") held only on the small scan (odd M<=20000, 1,124 classes, min slack 4) and the 1,916-circle corpus; the wide-scan minimum slack is 0. K2563's main theorem and L4 are unaffected
+relations:
+- type: refutes
+  target: K2563
+  note: 同項の次課題2として挙げられていた類レベル補題 ndiagMin ≤ 2n−8（全原始類）を反例で否定。主定理 first(2q0) ≤ first(q0)−1 と L4 自体は否定しない（L4 はタイトと確定）
+- type: related
+  target: K2568
+  note: 倍化スラック恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) により、本項の反例類は「倍化で ncut5 が 1（slack 0）または 2（slack 2）しか落ちない」類として特徴づけられる
+- type: related
+  target: K2569
+  note: 全ての本項の反例類（slack ≤ 4・偶数含む）は格子鏡映対称だったため対称性強制予想による構造説明を想定したが、K2569 は 2026-12-25 に K3270 が反証（非対称 slack 0 類 M=3265445 ほか 88 類）。対称性は低 slack の必要条件ではない
+- type: related
+  target: K3270
+  note: 拡張センサス（M ≤ 4e6・q0 ≤ 49）で L4 違反 0・非対称低 slack 類の発見。「最適類 ⟹ slack ≥ 4」は反例類がすべて非最適のため無傷
+artifacts:
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/README.md
+  role: proof
+  note: 反例パッケージ・センサス・erratum の全体構成とエピステミック状態
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/verify_extremal.py
+  role: verifier
+  note: 独立 Python 検証（反例 6 円 + M=40885 + M=325・combinations 全列挙・鏡映写像の点集合保存も検証）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/probe_diaggap.js
+  role: verifier
+  note: 広域センサス v2（slack/diag ヒストグラム・偶数違反・slack≤4 詳細）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/probe_witness_slack.js
+  role: verifier
+  note: 49 witness 全 392 類の slack（最適類版 −8 の有限支持）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/scripts/probe_smallscan.js
+  role: verifier
+  note: 小走査（M ≤ 20000・1,124 類）最小 slack 4 の再現（K2563 erratum の corpus 特定）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/extremal-python.json
+  role: data
+  note: 独立検証出力（Node と数値完全一致・恒等式・対称性検証つき）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/witness-slack.json
+  role: data
+  note: witness 392 類の slack 分布（最小 4・q0=3 のみ）
+- path: research/experiments/l4-tightness-refutation-0730z-20261217/MANIFEST-sha256
+  role: manifest
+  note: 全ファイル SHA-256・決定性 3 回 byte-identical
+scope: 反例は有限・2 実装（Node・独立 Python）で数値一致・決定性確認済み。反証対象は「全原始類で ndiagMin ≤ 2n−8（−6・diag-gap・偶数拡張）」という全称命題。L4（奇数 M）の全称証明は K2563 のまま有効。「最適類 ⟹ slack ≥ 4」は有限観測（392 類）で未証明。11×11 空盤は UNKNOWN 不変・verdicts 不消費
+evidence: counterexamples_machine_verified_two_implementations_node_and_independent_python_bruteforce_agreement_determinism_3x_byte_identical_wide_census_125888_odd_plus_99136_even_classes_witness_392_classes_min_slack_4_corpus_attribution_erratum_small_scan_1124_classes_min_slack_4_confirmed
+---
+
+# 類レベルの L4 強化の反証と L4 のタイト性
+
+## 命題と判定
+
+K2563 次課題2が目標とした類レベル補題群を反例で確定判定した。
+
+| 命題（全原始類） | 判定 | 反例 |
+|---|---|---|
+| ndiagMin ≤ 2n−8（−8 補題） | **偽** | M=576665, q0=3（slack 2）・M=883745（slack 0） |
+| ndiagMin ≤ 2n−6（−6 補題） | **偽** | M=883745（slack 0） |
+| ndiagMin ≥ n+2（diag-gap） | **偽** | M=42025, q0=3（dgap −1） |
+| L4 の偶数 M 拡張 | **偽** | M=84050・336200・638450（slack −2） |
+| L4（奇数 M）ndiagMin ≤ 2n−4 | 真・**タイト** | M=883745 が等号を達成 |
+
+記法: n = ncut5(C)、slack = 2n−4−ndiagMin。slack は常に偶数
+（類内で u = x−y の偶奇は一様、したがって range_u・range_v は偶数）。
+偶数 M の slack −2 は可能な最小の負値。
+
+## 反例の詳細（2 実装検証済み）
+
+- **M=883745 = 5·29·41·97**（q0=3・4 クラス・各 16 点）:
+  n=230, ndiagMin=456 = 2n−4。config A（H = n−3・v-range 飽和＝
+  対角コーナー対）の実現。L4 の等号案例。
+- **M=576665 = 5·17·37·281**（同 4 クラス）: n=153, d=300 = 2n−6。
+- **M=42025 = 205²**（4 クラス・9 点）: n=105, d=104 = n−1。
+  中心が x=0 上（type c 対称）の水平コード構造。
+- **M=84050 = 2·205²**（9 点）: n=105, d=208 = 2n−2。
+  M=336200 = 4·84050・M=638450 も同型。
+- 独立 Python（verify_extremal.py・combinations 全列挙・類構築は
+  剰余直接フィルタ）で Node と数値完全一致。鏡映写像が実際に
+  点集合を保つことも検証。
+
+## センサス（広域・有限）
+
+- 奇数: q0=3..33 奇数・M ≤ 1e6・125,888 類。slack ヒストグラム
+  {0:4, 2:4, 4:68, 6:40, 8:148, …}（裾は max 602）。
+  slack 0/2 は M=883745/M=576665 の各 4 類のみ。
+- 偶数: 99,136 類。slack 0/2 は存在せず、slack −2 が 12 類
+  （M=84050・336200・638450 の 4 類ずつ）。
+- per-q0 最小 slack（奇数）: q0=3 が 0、q0=5..13 は 4〜10、
+  q0=25..33 は走査範囲に類なし。
+- 拡張センサス（2026-12-25・K3270・M ≤ 4e6・q0 ≤ 49）:
+  非対称 slack ≤ 4 が 88 類（最小 0・M=3265445）で「slack ≤ 4 は
+  すべて対称」は M 帯の狭さの反映だった。L4 違反は拡張後も 0。
+
+## 最適類では成立（有限・反例なし）
+
+49 witness（奇数 q0=3..99）の最終 witnessM 全 392 類の最小 slack は 4
+（q0=3・M=325 の 4 類のみ、他は ≥ 10）。類レベル −8 は偽だが
+**ncut5 最適類に限れば全データで slack ≥ 4**。
+first レベルでも 24/24（奇数 q0=3..49 で first(q0)−first(2q0) ≥ 3、
+等号は q0=3 のみ）。
+
+したがって first(2q0) ≤ first(q0)−3 への経路は
+「**最適類 ⟹ slack ≥ 4**」の全称証明に絞られた（類レベル経路は閉じた）。
+K2568 の恒等式でこれは「最適類では倍化で ncut5 が 3 以上落ちる」と
+読み替えられる。構造ルートとして想定された K2569 の対称性強制予想
+（非対称 ⟹ slack ≥ 6）は K3270 が反証したため、対称性経由の補助線は
+使えず、直接証明のみが残る（反例 11 オービットは witness と交差 0）。
+
+## K2563 実験記述への erratum（主定理は無影響）
+
+K2563 の「125,888 広域走査で最小 slack 4（ndiagMin ≤ 2n−8 on all
+data）」は corpus 取り違え。出版 0530z の probe_l4.js が slack を
+計算したのは witness 類と小走査（M ≤ 20000・1,124 類）のみで、
+広域走査は L4 違反の有無のみ検査し slack 最小値は計算していなかった。
+小走査の最小 slack は実際に 4（M=325）だが広域走査の最小は 0。
+続報の「slack<4 は奇数 q0≥3 で 0 件」「slack=4 は走査全域で M=325 のみ」
+も 1,916 円コーパス・小走査に限定すれば正しいが、広域には成り立たない
+（slack<4 が 8 類・slack=4 が 68 類）。K2563 の主定理と L4 は影響なし。
+K2563 item に erratum 追記済み。
+
+## エピステミック状態
+
+反例による反証は有限計算で完結する（全称命題の否定は反例 1 つで
+厳密）。2 実装一致・決定性 3 回 byte-identical。「最適類 ⟹ slack ≥ 4」
+は有限観測（392 類）で、全称証明ではない。11×11 空盤は UNKNOWN 不変・
+verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）。
