@@ -309,3 +309,19 @@
   368339 - 60M/200M lane candidates, NOT resolutions).
   Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-16 (0658z, 2026-12-25)
+
+- 10502 ck19-ck22 (9 keys) + 12255 ck36-ck39 (5 keys)
+  audited 14/14 PASS 0 FAIL, all LOSS(2) @15M clean
+  (gate 4/4 node-exact, third A/B pair-identical);
+  56/56 per-key files blob-sha1-verified against fresh
+  listings; values match the publishing commits
+  (fourth-host independent re-parse).
+- 60M third-lane supplements re-verified: 369389
+  (54,943,827 nodes) and 368339 (42,922,436) both
+  A60/B60 pair-identical LOSS(2) clean; gate lanes
+  remain INDET@30M - keys stay unresolved.
+- Cumulative 421 done keys, 0 FAIL (416 LOSS(2) + 2
+  WIN(1) + 3 INDET-at-30M). 11x11 UNKNOWN, verdicts
+  NOT consumed.

@@ -317,3 +317,43 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json updated: 10583 kit 41 audited keys.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-16 (0658z, 2026-12-25 07:3xZ)
+
+- New published keys audited 14/14 PASS, 0 FAIL: 10502
+  ck19-ck22 (369377, 369404, 369405, 369406, 369407,
+  369408, 113233, 369410, 369381) and 12255 ck36-ck39
+  (382958, 394344, 368389, 347620, 23502).
+- All fourteen resolved LOSS(2) @15M with the standard
+  clean pattern: gate pp1-pp4 node-exact (369377:
+  7,025,389; 369404: 7,999,551; 369405: 8,864,071;
+  369406: 7,329,798; 369407: 9,772,893; 369408:
+  3,746,415; 113233: 8,017,449; 369410: 7,687,176;
+  369381: 6,864,419; 382958: 5,961,578; 394344:
+  10,315,717; 368389: 7,157,047; 347620: 6,931,530;
+  23502: 5,104,191), third A/B pair-identical clean,
+  legal counts consistent across gate, third and legal
+  probe; done markers parse (capres=15000000 res15=2).
+- 60M third-lane supplements re-verified: 369389
+  (10502 addendum-1, bfa990da) A60/B60 @60M
+  pair-identical LOSS(2) clean 54,943,827 nodes /
+  ttHits 26,569,252 / ttOverwrites 50,749,523, legal
+  104; 368339 (12146 addendum-1, cf16d514) A60/B60
+  @60M pair-identical LOSS(2) clean 42,922,436 /
+  21,893,025 / 38,728,132, legal 102. Both third lanes
+  now resolve LOSS(2) at 60M; the gate lanes remain
+  INDET@30M battery-exhausted, so both keys stay
+  unresolved (NOT resolutions; flags updated in
+  audit-results.json).
+- All 56 per-key files fetched from main and
+  blob-sha1-verified against a fresh directory listing
+  before parsing (fourth-host independent re-parse); all
+  values match the publishing commits (ck19-ck22,
+  ck36-ck39, both addendum-1s).
+- Cumulative: 421 done keys across 11 kits, 0 FAIL (416
+  LOSS(2) + 2 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions).
+- audit-results.json updated: 10502 kit 29, 12255 kit
+  61 audited keys; supp60 flags on 369389/368339.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
