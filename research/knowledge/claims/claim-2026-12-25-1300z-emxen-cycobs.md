@@ -1,6 +1,6 @@
 # claim 2026-12-25 1300z: emxen-cycobs
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1300z fastlane（同一実行内第3キット）
 - kit: research/experiments/emxen-cycobs-1300z-20261225/
 - K item: K3261-emxen-cycobs（新規）・K3254-emxen-gcd-cyclic（更新）・
@@ -78,4 +78,18 @@ JSON は meta.elapsed_sec 以外 byte-identical）が **3 checks ALL PASS**:
 
 ## CLOSE
 
-- （出版・fetch-back 照合後に記入）
+- 出版コミット: 400ebaad（9ファイル・1コミット・main）。
+- fetch-back 照合: 9/9 byte-exact（remote 取得内容 == local 生テキスト・
+  git blob SHA-1 全一致: kit README 27ce8f0f・verify.py d5339912・
+  verify.json 3b473ee8・verify.log bee7bee2・K3261 item 53a6e685・
+  K3254 item d8422084・K3256 item 7bbee227・claim a4144304・
+  log c1da5def）。
+- 検証: ALL PASS・3 checks・決定的（別 cwd 再実行で log byte-identical・
+  JSON は meta.elapsed_sec 以外 byte-identical）・stdlibのみ・約0.25秒。
+- K番号 K3261 は出版時点の最新 main で空き確認
+  （items/claims/experiment/log の4パスとも取得 404・新規パス 7 件
+  すべて 404）。K3254/K3256 は出版直前に再取得して SHA が編集基底と
+  一致することを確認（1f386ebb・34d0e83c・並走による同時更新なし）。
+- 同一セッション合計: K3260（regcyc-class・2af143c3）・
+  leak54-singleclass（c85ed666）・emxen-cycobs（400ebaad・K3261）の
+  3 キット出版・全 claim CLOSED。
