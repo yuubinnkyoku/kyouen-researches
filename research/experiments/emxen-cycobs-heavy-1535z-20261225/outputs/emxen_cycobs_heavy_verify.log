@@ -1,0 +1,14 @@
+emxen-cycobs-heavy verify start
+[1/6] fac_verify
+  fac N=120: factors=5 degs=[1, 2, 4, 4, 4] mult=[8] k3267=True k3266=True
+  fac N=168: factors=6 degs=[1, 2, 3, 3, 6, 6] mult=[8] k3267=True k3266=n/a
+[2/6] wc_triple
+  wc (6,20): triple=True min=12 A_min=190 A2=A3=A4=0
+  wc (12,14): triple=True min=24 A_min=91 A2=A3=A4=0
+[3/6] a34lem_small
+  a34lem_small: checked=578 a2pos_outside=95 mismatches=0
+[4/6] sweep_heavy (569 candidates x 2^23 words)
+  sweep (6,20): cands=176 matches=0 a2pos=0 a34kill=0 ref=2
+  sweep (12,14): cands=393 matches=0 a2pos=0 a34kill=0 ref=2
+[5/6] coverage_complete
+  coverage: bound=51 listed=51 equal=True (36+7+6+2)

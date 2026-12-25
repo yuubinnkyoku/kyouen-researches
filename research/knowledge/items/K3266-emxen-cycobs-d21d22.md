@@ -17,12 +17,15 @@ relations:
   - type: related
     target: K3267
     note: "本項目の open_questions「残る未掃引: dim 23 の 7 ケースと dim 24 の (13,13)」を K3267 が部分解決: dim 23 の軽い 5 ケース（39 候補・W 全比較）と dim 24 の (13,13)（候補不在・DIM-OBS）を掃引して非 cyclic と確定。gcd>1 掃引が dim ≤ 22 + dim 24 + dim 23 の 5/7（49/51 ケース）に拡張。残る (6,20)（176 候補）・(12,14)（393 候補）の候補数と全候補 A_2 = 0 は K3267 で記録済み。A2-LEM は K3267 の全候補判定に使用。"
+  - type: related
+    target: K3268
+    note: "本項目の open_questions「残る未掃引: dim 23 の (6,20)（176 候補）・(12,14)（393 候補）の W 比較」を K3268 が解決（全 569 候補の W 不一致で両ケース非 cyclic・gcd>1 掃引が dim ≤ 24 で 51/51 完結）。あわせて open「A2-LEM の一般化（A_w 判定の多項式割り算版）は未開拓」を K3268 の A34-LEM（w = 3, 4・ペア和ハッシュ O(N^2)・A_2 = 0 全 578 符号で全語列挙と完全一致）が解決。"
 artifacts:
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/README.md
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/scripts/emxen_cycobs_d21d22_verify.py
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/outputs/emxen_cycobs_d21d22_verify.json
   - research/experiments/emxen-cycobs-d21d22-1300z-20261225/outputs/emxen_cycobs_d21d22_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 24 で 49/51 ケースまで計算証拠・一般論なし）。残る未掃引: dim 23 の (6,20)（176 候補）・(12,14)（393 候補）の W 比較（全候補 A_2 = 0 は A2-LEM で検証済み・K3267 で候補数を記録）。A2-LEM の一般化（A_w 判定の多項式割り算版）は未開拓。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
+open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 24 で 51/51 ケースまで計算証拠・一般論なし・K3268 で掃引完結）。A2-LEM の一般化は K3268 の A34-LEM が w = 3, 4 を解決（w ≥ 5 は未開拓）。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane
 ---
