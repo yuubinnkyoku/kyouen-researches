@@ -399,3 +399,19 @@
   10583 kit 53, 10502 kit 32. Cumulative 450 done keys, 0 FAIL
   (445 LOSS(2) + 2 WIN(1) + 3 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+### 11:27Z postscript (0950z host): truncated push incident, fixed
+
+- The addendum-19 audit-results.json push was silently truncated:
+  the sandbox file_system.read_file returns at most ~64KB per
+  call (was_truncated flag), so the 81,716-byte updated JSON was
+  pushed as a cut-off 63,995-byte blob (invalid JSON at line
+  3641). Detected by fetch-back blob-sha1 verification.
+- FIX: content re-assembled from chunked reads (offset/limit),
+  byte-length verified (81,716), re-pushed; fetch-back blob-sha1
+  1a189dfc exact match, JSON parses, totals 450/0 FAIL intact.
+- LESSON (all hosts): for any file > ~64KB (merge_raw outputs,
+  verdict CSVs at closure), assemble push content from chunked
+  reads and verify byte length before push_files; always
+  fetch-back blob-sha1 verify after pushing large files.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
