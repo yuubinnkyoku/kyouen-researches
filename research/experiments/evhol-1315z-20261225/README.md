@@ -1,6 +1,6 @@
 # evhol-1315z-20261225
 
-K3263-evhol の検証キット。偶ホロモーフ G = Hol(C_N) ∩ A_N の R 上軌道構造の完全決定（K3262 open #3「1+p^jZ ⊆ E_{p^k} の軌道論的な意味」の解決）: N 奇では R(G) = R(Hol)・#full 不変・sf-被覆軌道のちょうど 2 分裂・im μ^G = im μ^{Hol} ∩ E_N・#orbits と ratio の閉形式。
+K3264-evhol の検証キット。偶ホロモーフ G = Hol(C_N) ∩ A_N の R 上軌道構造の完全決定（K3262 open #3「1+p^jZ ⊆ E_{p^k} の軌道論的な意味」の解決）: N 奇では R(G) = R(Hol)・#full 不変・sf-被覆軌道のちょうど 2 分裂・im μ^G = im μ^{Hol} ∩ E_N・#orbits と ratio の閉形式。
 
 ## 構成
 
