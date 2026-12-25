@@ -245,3 +245,17 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json updated: 11309 kit 12, 10583 kit 22,
   10502 kit 20 audited keys.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-13 (0040z, 2026-12-25 02:42Z)
+
+- 11309 ck11/ck12 keys audited 3/3 PASS, 0 FAIL: 396881
+  (ck11, ~02:12Z-reset cold re-start), 396898 + 396899
+  (ck12). All LOSS(2) @15M (gate pp1-pp4 node-exact,
+  third A/B pair-identical clean).
+- All 15 per-key files fetched from main and byte-verified
+  against git blob sha1 from a fresh directory listing;
+  values match the publishing commits (ck11/ck12).
+- Cumulative: 382 done keys across 11 kits, 0 FAIL (378
+  LOSS(2) + 1 WIN(1) + 3 INDET-at-30M).
+- audit-results.json updated: 11309 kit 15 audited keys.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

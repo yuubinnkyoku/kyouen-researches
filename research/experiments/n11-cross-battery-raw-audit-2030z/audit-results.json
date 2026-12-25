@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 379,
-  "resolvedLoss2": 375,
+  "doneKeysAudited": 382,
+  "resolvedLoss2": 378,
   "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 9,
@@ -3780,8 +3780,8 @@
    ]
   },
   "n11-11309-battery-1819z-20261223": {
-   "done": 12,
-   "pass": 12,
+   "done": 15,
+   "pass": 15,
    "note": "0115z takeover lineage ck1-ck9 keys (11 done at audit time), all gate-resolved LOSS(2) @15M; 396885/396883 are third-escalation records (A/B INDET runlimit:cap @15M -> A30/B30 @30M pair-identical clean). k18cal START pins match the cross-kit values (gate pp1/pp2 node-exact 2,794,769 result=2 across both lineage runs, third 3,206,199 ttHits 1,825,665 ttOv 66,792 clean). All values match the publishing session's commit messages (cross-host determinism).",
    "keys": [
     {
@@ -3903,6 +3903,36 @@
      "ta": 15000000,
      "l": 97,
      "f": "addendum-12"
+    },
+    {
+     "k": "396881",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10076269,
+     "tn": 11953808,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-13"
+    },
+    {
+     "k": "396898",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9087213,
+     "tn": 10822663,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-13"
+    },
+    {
+     "k": "396899",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5720607,
+     "tn": 6722952,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-13"
     }
    ]
   }

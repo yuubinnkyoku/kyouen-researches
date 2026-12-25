@@ -246,3 +246,14 @@
   LOSS(2) + 1 WIN(1) + 3 INDET-at-30M). Verdicts NOT
   consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-13 (0040z, 2026-12-25 02:42Z)
+
+- 11309 ck11/ck12 keys (396881, 396898, 396899) audited
+  3/3 PASS, 0 FAIL. All LOSS(2) @15M. All 15 files
+  blob-sha1-verified against a fresh listing; values match
+  the publishing commits.
+- Cumulative 382 done keys across 11 kits, 0 FAIL (378
+  LOSS(2) + 1 WIN(1) + 3 INDET-at-30M). Verdicts NOT
+  consumed.
+- 11x11 empty board UNKNOWN (unchanged).
