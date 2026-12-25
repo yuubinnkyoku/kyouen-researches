@@ -1,0 +1,24 @@
+Dependencies of oddq-newfam-isomorphism-0030z-20261225 (sha256 verified):
+
+1. scripts/light_cprime.py — copied VERBATIM from the published kit
+   research/experiments/oddq-census-ext-501-1000-2240z-20261224
+   (O(q^2) light extractor, itself dependency-free pure Python 3).
+   Only needed for --reextract mode / newfam_katom.py.
+
+2. outputs/newfam_593.json, outputs/newfam_809_881.json,
+   outputs/newfam_929.json — K_atom
+   data produced by scripts/newfam_katom.py + light_cprime.py
+   (same conventions as the published katom_weights.py / atom_structure.py,
+   K3213/K3215 lineage). newfam_verify.py consumes these by default.
+   NOTE: the published JSONs omit the redundant words_hex field (file
+   size); the full codeword set is reconstructed exactly from the
+   pattern table (word bit t = <a, patterns[t]>, the same defining
+   formula as newfam_katom.py) and cross-checked against the
+   extraction-time weight distribution W (hard assert in load_recs).
+
+newfam_verify.py itself is deterministic pure Python 3 (standard library
+only: json, os, sys, itertools). All target codes (cyclic [15,6],
+[21,8], [31,10], [33,12], grid products) are constructed from first
+principles; GF(16)/GF(32) arithmetic, polynomial factorization of
+x^15+1 / x^31+1 / x^33+1, and the individualization-refinement isomorphism
+search are implemented in-script. No external data.
