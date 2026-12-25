@@ -233,3 +233,16 @@
   + 1 WIN(1) + 3 INDET-at-30M). Every done key on main at
   02:2xZ is now audited. Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-12 (0040z, 2026-12-25 02:38Z)
+
+- New-key audit: 396903 (11309 ck10), 372509 (10583 ck21),
+  369403 + 369409 (10502 ck18) audited 4/4 PASS, 0 FAIL.
+  All LOSS(2); 369403 via third-escalation (A30/B30 @30M
+  pair-identical 16,624,799 clean, gate node-exact
+  14,119,802 @15M). All 20 files blob-sha1-verified against
+  fresh listings; values match the publishing commits.
+- Cumulative 379 done keys across 11 kits, 0 FAIL (375
+  LOSS(2) + 1 WIN(1) + 3 INDET-at-30M). Verdicts NOT
+  consumed.
+- 11x11 empty board UNKNOWN (unchanged).

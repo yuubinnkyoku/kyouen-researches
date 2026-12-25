@@ -225,3 +225,23 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json updated: 9496 kit 45 audited keys,
   10502 kit 18.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-12 (0040z, 2026-12-25 02:38Z)
+
+- New published keys audited 4/4 PASS, 0 FAIL: 396903
+  (11309 ck10), 372509 (10583 ck21), 369403 + 369409
+  (10502 ck18). All LOSS(2).
+- 369403 resolved via third-escalation (gate pp1-pp4
+  node-exact 14,119,802 LOSS @15M; third A/B INDET
+  runlimit:cap @15M 15,000,001 -> A30/B30 @30M
+  pair-identical 16,624,799 clean) - the same escalation
+  pattern as 301307/291803.
+- All 20 per-key files fetched from main and byte-verified
+  against git blob sha1 from fresh directory listings
+  before parsing; all values match the publishing commits.
+- Cumulative: 379 done keys across 11 kits, 0 FAIL (375
+  LOSS(2) + 1 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M lane candidates, NOT resolutions).
+- audit-results.json updated: 11309 kit 12, 10583 kit 22,
+  10502 kit 20 audited keys.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
