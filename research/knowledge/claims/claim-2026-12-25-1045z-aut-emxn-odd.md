@@ -1,6 +1,6 @@
 # claim 2026-12-25 1045z: aut-emxn-odd
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1045z fastlane
 - kit: research/experiments/aut-emxn-odd-1045z-20261225/
 - K item: K3258-emxn-odd-aut
@@ -73,3 +73,17 @@ byte-identical 再実行 2 回・meta.elapsed_sec 以外）が
   有限計算を全称定理として過大主張しない区別を README に明記。
 - K番号 K3258 は出版時点の最新 main で空き確認
   （K3258-emxn-odd-aut.md の取得 404・HEAD 3938ede7 は n11 レーン）。
+
+## CLOSE
+
+- 出版コミット: 57b0c958（7ファイル・1コミット・main）。
+- fetch-back 照合: 7/7 byte-exact（remote 取得内容 == local 生テキスト・
+  文字列完全一致・長さ一致で確認）。
+- 検証: ALL PASS・13 checks・決定的（byte-identical 再実行 2 回・
+  meta.elapsed_sec 以外）・stdlibのみ・約39秒。
+- K番号 K3258 は出版時点の最新 main で空き確認
+  （items/K3258-emxn-odd-aut.md の取得 404・claim パスも空き）。
+- 並走: 同時間帯の n11 長期レーン（10583/13170）は頻繁にコミットするが
+  K番号を使用せず・パス衝突なし（出版直前 HEAD 1c432fbc を確認後 push）。
+- セッション途中で実行環境リセット1回（work ツリー再作成で継続・
+  成果は全て出版時に保全）。
