@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0730z-grid-pairwise-ann-tight
 session: 2026-12-25 0730z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3244]
 ---
@@ -54,3 +54,23 @@ ann | lcm_{r<s} gcd(cof_r, cof_s) を等式に強化し、位数・半単純性�
 - セッション中のサンドボックスリセット（07:31Z）で最初のビルドが
   消滅。検証器をゼロから再構築し、全数値はリセット後のクリーン実行。
 - q点版・固定幅盤・r人対戦・d次元版には未到達（open_questionsに記録）。
+
+
+## CLOSE (2026-12-25 0730z)
+
+- 出版完了: commit 45b9b51b（main・単一コミット9ファイル）。
+- fetch-back照合: 9/9 byte-exact一致（README 11860・verify.py 34007・
+  verify.json 40818・verify.log 153・MANIFEST-sha256 403・
+  MANIFEST-dependencies 442・K3244 item 9367・claim 1685・log 3014文字）。
+- K item: research/knowledge/items/K3244-grid-pairwise-ann-tight.md
+  （status: proved・resolves-open K3243 open[0]・extends K3239/K3243・
+  related K3238/K3241）。
+- 検証: core 3728（K3243同一ケース空間・tight 1900再現）+EXT 2072+
+  FULL 3649タプル ALL PASS・C4再構成17704・決定的・約0.4秒・
+  stdlibのみ・exit 0。
+- 新規主張: PAT（等式化）・POI・TIGHT（K3243 open[0]解決）・FULL・
+  C4（ペアワイズgcdによる加群決定・annより真に強い）。
+  分類はK3239帰属のまま。
+- 環境開示: セッション中のサンドボックスリセット（0731Z）で
+  最初のビルドが消滅・検証器はリセット後にゼロから再構築し
+  全数値はリセット後のクリーン実行による（README/logに開示済み）。
