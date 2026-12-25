@@ -257,3 +257,34 @@
   LOSS(2) + 1 WIN(1) + 3 INDET-at-30M). Verdicts NOT
   consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+## Addendum-14 (0405z, 2026-12-25 04:2xZ)
+
+- New published keys audited 21/21 PASS, 0 FAIL: 10583
+  ck22-ck31 (113636, 372511, 325863, 330830, 335674,
+  372510, 340337, 351043, 344886, 354858, 358723,
+  362263, 365455, 368803, 372063) and 11309 ck13-ck15
+  (396900, 396901, 396893, 396904, 396905, 396906).
+- 396906 (11309) is the second audited WIN(1) child and
+  the 11309 battery's STOP_FIRST_WIN terminal: gate 4/4
+  WIN node-exact 4,181,300, third A/B pair-identical WIN
+  4,794,080 clean, legal 78; stop-first-win.txt marker
+  consistent. Battery CLOSED 21/62 by the 0115z lineage
+  (41 unmeasured, completeness not claimed).
+- 113636 resolved LOSS(2) via third-escalation (gate
+  node-exact 14,905,684 @15M; third A/B INDET
+  runlimit:cap 15,000,001 -> A30/B30 @30M
+  pair-identical 17,562,982 clean). 372510 resolved via
+  the 30M battery pattern (gate pp1-pp4 INDET
+  node-exact 15,000,000 @15M, b1-b4 LOSS node-exact
+  22,664,866 @30M, third A/B @30M pair-identical
+  26,840,446 clean) - same class as 301307/291803/166839.
+- All 105 per-key files fetched from main and
+  blob-sha1-verified against fresh directory listings
+  before parsing (third-host independent re-parse); all
+  values match the publishing commits (ck22-ck31,
+  ck13-ck15, closure).
+- Cumulative 403 done keys across 11 kits, 0 FAIL (398
+  LOSS(2) + 2 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M lane candidates, NOT resolutions).
+  Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).
