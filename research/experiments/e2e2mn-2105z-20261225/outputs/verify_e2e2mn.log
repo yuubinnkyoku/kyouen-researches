@@ -1,0 +1,27 @@
+e2e2mn verify start
+[1/6] prodcode
+  prodcode: 21 cases, dim/canonical/cellcode/weight all OK
+[2/6] k3reg
+  k3reg: 4 cases OK
+[3/6] autgens
+  autgens: 21 cases OK
+  cellaut_brute (3,3): |Aut(Q_{3,3})| = 72 (expect 72) OK
+[4/6] wreath_census
+  census C2: |G|=2 nu=1 kappa=1 full=144/144 OK
+    class: size=144/144 kappa-consistency=True OK
+  census C3: |G|=3 nu=2 kappa=2 full=6912/6912 OK
+    class: size=3456/3456 kappa-consistency=True OK
+  census S3: |G|=6 nu=2 kappa=1 full=6912/6912 OK
+    class: size=6912/6912 kappa-consistency=True OK
+  census V4: |G|=4 nu=0 kappa=0 full=0/0 OK
+  census C4: |G|=4 nu=2 kappa=2 full=165888/165888 OK
+    class: size=82944/82944 kappa-consistency=True OK
+  census D4: |G|=8 nu=2 kappa=1 full=165888/165888 OK
+    class: size=165888/165888 kappa-consistency=True OK
+  census A4: |G|=12 nu=0 kappa=0 full=0/0 OK
+  census S4: |G|=24 nu=6 kappa=1 full=497664/497664 OK
+    class: size=497664/497664 kappa-consistency=True OK
+[5/6] nu
+  nu: 10 cases OK
+[6/6] arith
+  arith: 8 coprime cases OK
