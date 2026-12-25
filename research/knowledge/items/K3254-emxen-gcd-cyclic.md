@@ -20,14 +20,21 @@ relations:
   - type: related
     target: K3221
     note: "E_m×E_n 積符号の基本設定（dim = (m−1)+(n−1) − [m偶][n偶]）を踏襲。E_4×E_4 は dim 5・32 語・E_3×E_6 は dim 7・128 語で検証一致。"
+  - type: related
+    target: K3261
+    note: "本項目の open「残りの gcd>1 積ケースの cyclic 判定」を K3261 が Aut-free（CYC-OBS 重量枚挙子妨害・DIM-OBS 次元妨害）で解決: m,n ≥ 3・gcd > 1 の 15 ケースすべて非 cyclic。本項目の懸念「AGL(4,2) 列挙は N=16 が実用上限・E_4×E_6 は N=24 で完了法が重い」を回避する手法。(4,4)・(3,6) は K3261 で独立 Aut-free 再証明済み。"
 artifacts:
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/README.md
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/scripts/emxen_gcd_cyclic_verify.py
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/outputs/emxen_gcd_cyclic_verify.json
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/outputs/emxen_gcd_cyclic_verify.log
-open_questions: "残りの gcd>1 積ケース（E_4×E_6・E_6×E_6・E_3×E_9 等）の cyclic 判定と「m,n ≥ 3 かつ gcd(m,n) > 1 ⟹ 非 cyclic」全称予想の検証（現データは整合するが反例探索が浅い・E_4×E_4 の AGL(4,2) 列挙手法は N=16 が実用上限、E_4×E_6 は N=24 で完了法が重くなるため最小語構造経由の構造化列挙への拡張が必要）。E_4 = RM(1,2) の n=4 特異性（偶重量語空間 = アフィン関数空間）の他スロットへの応用探索。E_3×E_6 の最小語交差グラフ = L(K_6) 構造の一般化（E_m×E_n の最小語交差グラフが line graph 型になる条件）。"
+  - research/experiments/emxen-cycobs-1300z-20261225/README.md
+  - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py
+  - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.json
+  - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.log
+open_questions: "[2026-12-25 1300z 更新: 残り gcd>1 積ケース（E_4×E_6・E_6×E_6・E_3×E_9 等 15 ケース）は K3261 CYC-OBS/DIM-OBS で全部非 cyclic と確定（Aut-free・「N=24 で完了法が重い」問題は回避された）。全称予想「m,n ≥ 3 かつ gcd(m,n) > 1 ⟹ 非 cyclic」は 15 ケースの計算証拠で強く支持されるがなお未証明（K3261 open に移管）。] E_4 = RM(1,2) の n=4 特異性（偶重量語空間 = アフィン関数空間）の他スロットへの応用探索。E_3×E_6 の最小語交差グラフ = L(K_6) 構造の一般化（E_m×E_n の最小語交差グラフが line graph 型になる条件）。"
 date: 2026-12-25
-session: 2026-12-25 0930z fastlane
+session: 2026-12-25 0930z fastlane (1300z update)
 ---
 
 # E_4×E_4・E_3×E_6 の cyclic 同値判定: RM(1,4) 同定と完全列挙（K3225残openの解決）
@@ -94,6 +101,9 @@ cyclic 同値 ⟺ ある点置換で cyclic 符号になる）。判定原理は
 - **gcd = 1**: cyclic（任意パリティ・K3225）。
 - **gcd > 1**: E_2×E_n は全 n で cyclic（K3225・定数語機構）。
   E_3×E_3（K3223）・E_4×E_4・E_3×E_6（本項目）は非 cyclic。
+  **[2026-12-25 1300z 追記]** m,n ≥ 3・gcd > 1 の判定済み 15 ケースは
+  すべて非 cyclic（本項目 3 ケース + K3261 の 12 ケース・K3261 は
+  Aut-free の CYC-OBS/DIM-OBS による）。全称予想は未証明。
 
 ## エピステミック状態
 

@@ -3,7 +3,7 @@ id: K3256-emxen46-supergrid
 kind: theorem-package
 status: proved
 topics: oddq, code, cyclic-code, product-code, grid, reed-muller, automorphism-group, complete-enumeration, element-order, affine-group, translation-subgroup, supergroup, gcd, classification
-aliases: [E_4 x E_n j-dependent translation subgroup, G_n subgroup of Aut E_4 x E_n, Aut E_4 x E_6 exceeds S_4 x S_6, Aut E_4 x E_6 at least 4423680, sum g equals zero membership criterion, E_4 RM(1,2) leak to product side, no 24-cycle in G_6, max order 20 in G_6, supergrid automorphism]
+aliases: [E_4 x E_n j-dependent translation subgroup, G_n subgroup of Aut E_4 x E_n, Aut E_4 x E_6 exceeds S_4 x S_6, Aut E_4 x E_6 at least 4423680, sum g equals zero membership criterion, E_4 RM(1,2) leak to product side, no 24-cycle in G_6, max order 20 in G_6, supergrid automorphism, E_4xE_6 not cyclic full Aut]
 relations:
   - type: resolves-open
     target: K3253
@@ -17,14 +17,21 @@ relations:
   - type: related
     target: K3221
     note: "基本設定の (4,6): dim 7・128 語・ヒストグラム {0:1,8:15,12:96,16:15,24:1}・最小類 = 列ペア語 15 個（重量 8）を行側復元不能性込みで確定値として記録。"
+  - type: related
+    target: K3261
+    note: "本項目の open「E_4×E_6 の cyclic 判定（full Aut 未知）」を K3261 CYC-OBS が解決: E_4×E_6 は非 cyclic（Aut-free・重量枚挙子妨害）。G-NO24（G_6 に 24-cycle なし）は full Aut に強化された。|Aut(E_4×E_6)| の完全同定は引き続き open。"
 artifacts:
   - research/experiments/emxen46-supergrid-1035z-20261225/README.md
   - research/experiments/emxen46-supergrid-1035z-20261225/scripts/emxen46_supergrid_verify.py
   - research/experiments/emxen46-supergrid-1035z-20261225/outputs/emxen46_supergrid_verify.json
   - research/experiments/emxen46-supergrid-1035z-20261225/outputs/emxen46_supergrid_verify.log
-open_questions: "Aut(E_4×E_6) の完全同定（G_6 = 4,423,680 は下界のみ。上界構築には最小語 = 列ペア 15 個の交差構造だけでは足りず、重量 12 クラス 96 語の構造解析か決定集合完了法が必要・完了法は N=24 で重い）。E_4×E_6 の cyclic 判定（G_6 に 24-cycle なしは確定済みだが full Aut 未知）。G_n ⊆ Aut(E_4×E_n) の n ≥ 8 側（|G_8| ≈ 40億・full Aut との差の測定）。E_8×E_8（E_8 ≠ RM(1,3) でアフィン性なし・K3255 の SQAUT 偶数経路で 2(8!)²）との対比で、アフィン性が Aut 超過の必要条件か。『m,n ≥ 3 かつ gcd > 1 ⟹ 非 cyclic』予想の (4,6) での判定。"
+  - research/experiments/emxen-cycobs-1300z-20261225/README.md
+  - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py
+  - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.json
+  - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.log
+open_questions: "[2026-12-25 1300z 更新: E_4×E_6 の cyclic 判定は K3261 で解決（非 cyclic・Aut-free・full Aut に 24-cycle なし）。『m,n ≥ 3 かつ gcd > 1 ⟹ 非 cyclic』予想の (4,6) での判定も K3261 で YES（非 cyclic）。] Aut(E_4×E_6) の完全同定（G_6 = 4,423,680 は下界のみ。上界構築には最小語 = 列ペア 15 個の交差構造だけでは足りず、重量 12 クラス 96 語の構造解析か決定集合完了法が必要・完了法は N=24 で重い）。G_n ⊆ Aut(E_4×E_n) の n ≥ 8 側（|G_8| ≈ 40億・full Aut との差の測定）。E_8×E_8（E_8 ≠ RM(1,3) でアフィン性なし・K3255 の SQAUT 偶数経路で 2(8!)²）との対比で、アフィン性が Aut 超過の必要条件か。"
 date: 2026-12-25
-session: 2026-12-25 1035z fastlane
+session: 2026-12-25 1035z fastlane (1300z update)
 ---
 
 # E_4×E_n の j 依存平行移動 supergroup: Aut(E_4×E_6) ⊋ S_4×S_6 の確定（K3253/K3254 open の前半解決）
@@ -80,7 +87,9 @@ meta.elapsed_sec 以外）が 9 checks ALL PASS:
 
 G-EMBED・G-NEC は全称証明（構成的計算・アフィン分解）。
 G-NO24 は数学的共役削減 + 有限完全列挙の合成で全称。
-**Aut(E_4×E_6) の完全同定と E_4×E_6 の cyclic 判定は open**
-（G_6 は下界のみ）。n 奇の (4,n) は gcd=1 で CRT-cyclic
+**[2026-12-25 1300z 更新]** E_4×E_6 の cyclic 判定は K3261
+CYC-OBS で解決済み（**非 cyclic**・full Aut に 24-cycle なし・
+Aut-free 証明）。Aut(E_4×E_6) の完全同定は open（G_6 は下界のみ）。
+n 奇の (4,n) は gcd=1 で CRT-cyclic
 （K3225）のため G_n の情報は埋没する（K3221 整合）。
-11×11 空盤の勝敗 UNKNOWN は不変・verdicts 不消費。
+11×11 空盤の勝敗 UNKNOWN は不変・verdicts は不消費。
