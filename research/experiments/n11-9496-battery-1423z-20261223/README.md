@@ -153,3 +153,23 @@ n11-9496; claims listing has no 9496 entry).
   + merge_raw_9496.sh priority-order full rebuild), fixed audit over
   the full done set, k18cal END, closure docs; registry addendum for
   the closure delta is the chain owner's call.
+
+## Closure (1643z, 2026-12-25) - 62/62 full completion
+
+- Takeover #2 (orphan basis: 1235z host silent 127 min since ck38
+  3bf92c4e 14:38:34Z): stake 089896d3 pushed before any
+  measurement, kit bridge (MANIFEST sha256 10/10 + 54-key raw
+  bridge blob-sha1 verified), k18cal START PASS 16:54:17Z, runner
+  r13 maxpar 2 up 16:54:23Z.
+- 8 remaining cold keys all LOSS(2) @15M (186806, 310111, 301162,
+  289229, 272038, 249354, 18148, 86769; ck39-ck42, fetch-back
+  blob-sha1 verified 44/44 files), runner r13 END 17:27:54Z
+  done=62/62 elapsed=2011s, STOP_AT_WIN not fired.
+- Closure: merge_raw 256 gate / 130 third rows; verdict CSV 62
+  rows 0 mismatches (LF-normalized before push, csv.writer CRLF
+  disclosed); fixed audit 61 PASS + 1 FAIL (298991 60m-supp,
+  documented exception, script unmodified); k18cal END PASS
+  17:31:39Z pins node-exact.
+- Battery outcome: 62/62 all LOSS(2), WIN witness 0. 11x11
+  UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is the
+  chain owner's alone.

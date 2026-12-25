@@ -74,3 +74,38 @@ verdicts not consumed)
   merge_raw / fixed audit / closure remain with the full-bridge owner.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (1643z, 2026-12-25) - scope extension disclosed
+
+- The 1235z measurement-takeover host went silent after ck38
+  3bf92c4e 14:38:34Z (127 min at stake time, past the 75-95 min
+  lane threshold); this host staked takeover #2 (089896d3,
+  research/claims/2026-12-25-1643z-9496-battery-takeover2-claim.md)
+  before any measurement, bridged the kit (scripts+inputs MANIFEST
+  sha256 10/10 pins exact; 54 done markers + 54 gate + 54 third
+  raws bridged from main, fetch notice blob-sha1 verified), k18cal
+  START PASS 16:54:17Z, runner r13 (maxpar 2, budget 100000s,
+  STOP_AT_WIN, setsid).
+- The 8 remaining cold keys measured, all LOSS(2) @15M, gate 4/4
+  node-exact, third A/B pair-identical, legal derived==expected:
+  186806, 310111, 301162, 289229, 272038, 249354, 18148, 86769
+  (published ck39 f9456003 / ck40 a137eee9 / ck41 3218bb89 /
+  ck42 cc51a161, all fetch-back git blob sha1 verified).
+- Scope extension (disclosed): with the owner silent past the
+  threshold and 62/62 reached, this lineage extended the
+  measurement-only takeover to full closure per the 10583
+  precedent (1235z host, bf7fb49d).
+- Closure pipeline: merge_raw 256 gate / 130 third rows;
+  build_verdict 62 rows 0 mismatches (2 third-escalation notes:
+  274282 A30/B30 @30M, 298991 A60/B60 @60M supp); fixed audit
+  62 done keys = 61 PASS + 1 FAIL (298991 A30-result-vs-gate, the
+  documented 60m-supp exception disclosed at ck30 99c546c2 and
+  audited in addendum-22 606148a7; audit script unmodified);
+  k18cal END PASS 17:31:39Z (gate 2,794,769 result=2 node-exact,
+  third 3,206,199 / ttOverwrites 66,792 clean).
+- Battery outcome: 62/62 all LOSS(2), WIN witness 0, STOP_AT_WIN
+  not fired - full completion. Class 9496's verdict itself is NOT
+  adjudicated here (chain owner's call); registry addendum is the
+  chain owner's call.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
