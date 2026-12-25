@@ -1,5 +1,5 @@
 ---
-id: K3275
+id: K3292
 title: "固定 Y0 の最良 overlap-2 射影像 Z から重なり2直線を除いた 98 直線 Zfree は欠損16点。ここから編集距離≤40 の範囲に Y0 と素な 2-cover は存在しない（K=14,16,…,40 の bounded-edit SAT 全 UNSAT、CaDiCaL195 の DRAT を drat-trim が全件 VERIFIED）。構造下界は r≥6 を強制し r=6 配置は不可能。次距離は42以上。近傍排除であり大域的非存在ではない"
 kind: computation
 status: computed
@@ -11,13 +11,13 @@ aliases:
 - certified Hamming-ball exclusion around the best projective 2-cover image
 relations:
 - type: depends_on
-  target: K3273
-  note: "K3273 の全軌道 histogram が与えた最小 overlap-2 PSp witness M2 を出発点にする。M2(Y0) は Y0 と素な2直線 {103,117} だけを共有する 2-cover。Zfree=M2(Y0)∖Y0 は98本で荷重 {1:16,2:384}"
+  target: K3290
+  note: "K3290 の全軌道 histogram が与えた最小 overlap-2 PSp witness M2 を出発点にする。M2(Y0) は Y0 と素な2直線 {103,117} だけを共有する 2-cover。Zfree=M2(Y0)∖Y0 は98本で荷重 {1:16,2:384}"
 - type: related
   target: K2947
   note: "固定 Y0 の m=4 拡張（素な第2の2-cover Z の存在）に対する局所排除。任意の遠い非射影 2-cover は排除しないので未決は残る"
 - type: related
-  target: K3274
+  target: K3291
   note: "Singer 不変 4-cover 12個の非分割という別の入れ物側排除と相補的。本項は最良射影像近傍の厳密な Hamming 球排除"
 artifacts:
 - path: research/experiments/w37-near-repair-overlap2-20261226/README.md
@@ -101,7 +101,7 @@ evidence: |
   **(5) 限界** K42 は証明なしソルバで UNSAT（442.147 s）、K44 も UNSAT（733.384 s）
   と観測したが DRAT 未検証なので本項の証明範囲に含めない（log_o2_K42/44.txt）。
   またこれは最良 overlap-2 射影像 Zfree 近傍の Hamming 球排除であり、
-  任意の非射影同値 2-cover や K3274 の非 Singer 不変 4-cover を排除しない。
+  任意の非射影同値 2-cover や K3291 の非 Singer 不変 4-cover を排除しない。
   固定 Y0 の m=4 拡張の一般判定は依然未決。
 ---
 

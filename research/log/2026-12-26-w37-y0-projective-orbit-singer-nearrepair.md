@@ -7,7 +7,10 @@
   n11 CSV の CRLF 差分が残っていた。追跡 2 CSV は改行だけの差分だったため
   HEAD bytes に復元し、local skip-worktree で隔離（内容は不変更）。
 - main を fast-forward し、最新 K3203–K3272 と並走 n11/oddq/emxen を確認。
-  本 session の新規 K は K3273–K3275（公開直前に remote 最大 K3272 を確認）。
+  本 session の新規 K は当初 K3273–K3275 として push したが、直後に別レーンが
+  K3273（aut4n）・K3274（botheven-aut）を公開し、K3275 も hnfull が予定していた。
+  AGENTS の再採番規約に従い自分の3項目を **K3290–K3292** へ移し、自分の relation・
+  log・README 参照だけを更新した（先方の K 項目・参照は不変更。旧番号は git 履歴に残る）。
 - 旧 w37 フレーム出力は「NONE / min overlap 3」だったが、監査で正準リフト
   1 個だけを調べる欠陥が判明。旧ファイルは新監査ディレクトリへ正準コピー後、
   不要な untracked probe / exe を掃除した。
@@ -30,7 +33,7 @@
   批評は subagent 自身による。Muse の他2-cover重なり初期20は添字取違えで
   撤回、正しくは28。
 
-## 1. 固定 Y0 の射影軌道（K3273, auditor）
+## 1. 固定 Y0 の射影軌道（K3290, auditor）
 
 - Y0 K2903 の 100 直線 2-cover。P=(0,2,104,360)、枠辺 {0,7,16,329}⊂Y0。
 - 旧 frame_search.c / frame_min_overlap2.c は各枠 Q で M=QP^{-1} の1個だけ。
@@ -55,7 +58,7 @@
   独立 Python 検証（全32+256+1792+16 境界証人、Stab閉包、群位数）PASS。
 - 重要: これは射影像だけ。任意の抽象 2-cover Z は排除しない。
 
-## 2. Singer 不変直線側 m=4 cover（K3274, singer-split）
+## 2. Singer 不変直線側 m=4 cover（K3291, singer-split）
 
 - K1708 の5類 a=1,2,3,6,9 を再生成。全類で J・点/直線/軌道/N が同一、
   g2=g1² 等、同じ巡回部分群 S=<g1>。60 labeled covers は同じ12線集合に重複。
@@ -71,7 +74,7 @@
 - 注意: 12個はこの S に不変な cover。非 S 不変 4-cover は対象外。
   K1708 のクラス別12は同じ S の生成元なので重複する、という clarify を追加。
 
-## 3. overlap-2 近傍の厳密排除（K3275, near-repair）
+## 3. overlap-2 近傍の厳密排除（K3292, near-repair）
 
 - Zfree=M2(Y0)\Y0: 98自由直線、荷重 {1:16,2:384}。D16点は2本の素な
   共有直線 {103,117} の和集合。U202本のうち D に2点乗るのは8本

@@ -2,7 +2,7 @@
 
 opencode CLI 経由の外部モデル探索の一次記録。2026-12-26 02:xx JST に
 `opencode run --standalone --auto -m <model> --format default <prompt>` で実行。
-ここでの数値・提案は探索記録であり、K3273–K3275 の確定結果と区別する。
+ここでの数値・提案は探索記録であり、K3290–K3292 の確定結果と区別する。
 
 ## 実際に使ったモデルと終了状態
 
@@ -28,13 +28,13 @@ opencode CLI 経由の外部モデル探索の一次記録。2026-12-26 02:xx JS
    Y0 の84直線が該当 Plücker 座標を両方非零、20 回中19回で similitudes は
    100/100 直線を等方へ移すのに正準リフトは16/100、を記録。枠数は343ではなく
    **216**。この指摘は auditor が独立確認し、旧 `NONE`/最小3の主張を撤回、
-   全216ツイストと全 GSp 軌道の再計算（K3273）へ直結した。
+   全216ツイストと全 GSp 軌道の再計算（K3290）へ直結した。
 2. **行ローカル SA2-LP は証明にならない（実際に計算）。**
    `muse_sa2_lp_pilot.py/json`: 300 x + 6000 X、2800等式、18000 McCormick、
    6300変数。HiGHS 9.258 s で feasible、全300 x が分数（min .027758,max .698650,
    sum100）、X平均1/15、max residual 7.2e-13。一様疑似モーメント x=1/3,
    X=1/15 が厳密に可行。モデルは初回「level2 は一様を排除」と誤ったが、批判呼び出し
-   で撤回。これは K3273–3275 の証明には使わない。
+   で撤回。これは K3290–3275 の証明には使わない。
 3. **cross-row SA2-LP は保留。** `muse_sa2_crossrow_lp_pilot.py/json`:
    45,150 vars,120,400 eq,134,550 ub,1,153,950 nnz。HiGHS 90s cap に91.307sで到達、
    status1 Time limit reached、primal_status Infeasible。実行不能証明・双対 ray は
@@ -62,5 +62,5 @@ opencode CLI 経由の外部モデル探索の一次記録。2026-12-26 02:xx JS
 使ったラッパ（元名 runner.py）。プロンプト内の相対パスはリポジトリ root 基準。
 DeepSeek は `deepseek_prompt_round1.md`, `deepseek_prompt_round3.md`。
 生のモデル出力には思考表示や途中の読み込みログが混ざる。確定事実は
-K3273–K3275 と各監査 README を参照し、本ディレクトリの提案文を証拠として
+K3290–K3292 と各監査 README を参照し、本ディレクトリの提案文を証拠として
 引用しないこと。

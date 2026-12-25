@@ -1,5 +1,5 @@
 ---
-id: K3274
+id: K3291
 title: "W(3,7) の順序25 Singer 部分群 S に不変な直線側 4-cover は 5 類の代表が同じ S の 12 個に重複し、そのいずれも 2 つの 2-cover に分割できない。線軌道カウント M u=50·1 が座標 25/2 を強制する厳密な整数性障害が 12/12 を排除（rank 8/7/6 が各4個、任意の2-cover部分集合・不変でなくても不可）。Y0 は各 cover と 46–54 直線で交わり、含まれることも素であることもない"
 kind: computation
 status: computed
@@ -21,7 +21,7 @@ relations:
   target: K2947
   note: "固定 Y0 の m=4 拡張に対し、Singer 不変な 4-cover を入れ物にする道は全て排除される。ただし任意の非 S 不変 4-cover が Y0 を含むかは未決のまま。K2947 の一般 m=4 存在には関係しない"
 - type: related
-  target: K3273
+  target: K3290
   note: "もう一方の入れ物候補『Y0 の射影写像』も全て素にならない。本項は Singer 不変 4-cover 側の排除。両者とも任意の非射影同値 2-cover は排除しない"
 artifacts:
 - path: research/experiments/w37-singer-m4-split-20261225/README.md
