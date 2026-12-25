@@ -1,1 +1,71 @@
-[object Object]
+e4kgen verify start
+  dimk: 28 cases (k=2..6) OK
+  wk: 96160 words (k=2..6) mismatches=0 OK
+  minclass4 (3, 3, 3, 4): e=1 dim=9 min=36 n=9 clean=False OK
+  minclass4 (3, 3, 3, 6): e=1 dim=11 min=54 n=24 clean=True OK
+  minclass4 (3, 3, 4, 4): e=2 dim=9 min=48 n=6 clean=False OK
+  minclass4 (3, 3, 4, 6): e=2 dim=11 min=72 n=21 clean=False OK
+  minclass4 (3, 3, 4, 8): e=2 dim=13 min=72 n=28 clean=False OK
+  minclass4 (3, 3, 5, 4): e=1 dim=11 min=36 n=5 clean=False OK
+  minclass4 (3, 3, 6, 6): e=2 dim=13 min=108 n=36 clean=True OK
+  minclass4 (3, 4, 4, 4): e=3 dim=9 min=64 n=3 clean=False OK
+  minclass4 (3, 4, 5, 6): e=2 dim=13 min=72 n=5 clean=False OK
+  minclass4 (3, 5, 4, 6): e=2 dim=13 min=72 n=5 clean=False OK
+  minclass4 (4, 4, 4, 4): e=4 dim=9 min=128 n=510 OBS (all4=True allodd=False) match=False
+  minclass4 (3, 3, 5, 6): e=1 dim=13 min=54 n=5 clean=True OK
+  minclass4 (3, 5, 5, 4): e=1 dim=13 min=60 n=10 clean=False OK
+  minclass4 (5, 5, 4, 4): e=2 dim=13 min=80 n=10 clean=False OK
+  minclass4 (3, 4, 4, 6): e=3 dim=11 min=96 n=18 clean=False OK
+  minclass4 (3, 3, 4, 10): e=2 dim=15 min=72 n=45 clean=False OK
+  minclass4 (3, 5, 6, 8): e=2 dim=17 min=144 n=5 clean=True OK
+  minclass4 (5, 5, 4, 6): e=2 dim=15 min=120 n=10 clean=False OK
+  minclass4 (3, 7, 4, 6): e=2 dim=15 min=72 n=7 clean=False OK
+  minclass4 (3, 3, 3, 3): e=0 dim=8 min=36 n=54 OBS (all4=False allodd=True) match=False
+  minclass4 (3, 5, 6, 10): e=2 dim=19 min=180 n=50 clean=True OK
+  minclass4 (3, 3, 7, 6): e=1 dim=15 min=54 n=7 clean=True OK
+  minclass4: 22 cases (2 obs) OK
+  mixbound4 (3, 3, 3, 6): minval=54 tuples=32 min-tuples=4 allowed=7 OK
+  mixbound4 (3, 3, 5, 6): minval=54 tuples=48 min-tuples=1 allowed=7 OK
+  mixbound4 (3, 3, 6, 6): minval=108 tuples=64 min-tuples=8 allowed=12 OK
+  mixbound4 (3, 5, 6, 8): minval=144 tuples=120 min-tuples=2 allowed=12 OK
+  mixbound4 (3, 5, 6, 10): minval=180 tuples=144 min-tuples=4 allowed=12 OK
+  mixbound4 (3, 3, 7, 6): minval=54 tuples=64 min-tuples=1 allowed=7 OK
+  mixbound4 (5, 7, 6, 10): minval=300 tuples=288 min-tuples=2 allowed=12 OK
+  mixbound4 (5, 5, 6, 8): minval=240 tuples=180 min-tuples=4 allowed=12 OK
+  mixbound4 (7, 9, 6, 10): minval=420 tuples=480 min-tuples=2 allowed=12 OK
+  mixbound4 (3, 3, 3, 4): minval=36 tuples=24 min-tuples=3 allowed=7 OK
+  mixbound4 (3, 3, 4, 4): minval=48 tuples=36 min-tuples=4 allowed=12 OK
+  mixbound4 (3, 4, 5, 6): minval=72 tuples=72 min-tuples=2 allowed=12 OK
+  mixbound4: 12 cases OK
+  slicerecov4 (3, 5, 6, 8): OK
+  slicerecov4 (3, 5, 6, 10): OK
+  slicerecov4 (3, 5, 7, 8): OK
+  slicerecov4 (5, 6, 7, 8): OK
+  slicerecov4 (3, 7, 8, 10): OK
+  slicerecov4: 5 cases OK
+  autgens4 (3, 3, 3, 6): 14 gens OK
+  autgens4 (3, 5, 6, 8): 18 gens OK
+  autgens4 (6, 6, 3, 5): 17 gens OK
+  autgens4: 49 generators OK
+  nondiag4: nondiag_in_aut=False (expect False) diag_in_aut=True (expect True) OK
+  k6cell a=1 rest=(3, 3, 3, 4): dim=9 const=512/512 cellcode=OK histscale=OK
+  k6cell a=1 rest=(3, 3, 5, 6): dim=13 const=8192/8192 cellcode=OK histscale=OK
+  k6cell a=1 rest=(3, 3, 6, 6): dim=13 const=8192/8192 cellcode=OK histscale=OK
+  k6cell a=2 rest=(3, 3, 3, 4): dim=9 const=512/512 cellcode=OK histscale=OK
+  k6cell a=2 rest=(3, 3, 5, 6): dim=13 const=8192/8192 cellcode=OK histscale=OK
+  k6cell a=2 rest=(3, 3, 6, 6): dim=13 const=8192/8192 cellcode=OK histscale=OK
+  k6cell: 6 cases OK
+  nu4 (3, 4, 5, 7): lcm=420 N=420 pairwise_coprime=True single_orbit=True (96 tuples checked)
+  nu4 (3, 4, 5, 6): lcm=60 N=360 pairwise_coprime=False single_orbit=False (128 tuples checked)
+  nu4 (3, 5, 7, 8): lcm=840 N=840 pairwise_coprime=True single_orbit=True (320 tuples checked)
+  nu4: 320 tuples OK
+  numult4 (3, 3, 3, 3) tau=(0,1): cumulative 1296 elems full=0
+  numult4 (3, 3, 3, 3) tau=(0,2): cumulative 2592 elems full=0
+  numult4 (3, 3, 3, 3) tau=(0,3): cumulative 3888 elems full=0
+  numult4 (3, 3, 3, 3) tau=(1,2): cumulative 5184 elems full=0
+  numult4 (3, 3, 3, 3) tau=(1,3): cumulative 6480 elems full=0
+  numult4 (3, 3, 3, 3) tau=(2,3): cumulative 7776 elems full=0
+  numult4 (3, 3, 3, 5) tau=(0,1): cumulative 33696 elems full=0
+  numult4 (3, 3, 3, 5) tau=(0,2): cumulative 59616 elems full=0
+  numult4 (3, 3, 3, 5) tau=(1,2): cumulative 85536 elems full=0
+  numult4: 85536 elements full=0 OK

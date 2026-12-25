@@ -1,1 +1,458 @@
-[object Object]
+{
+ "checks": {
+  "autgens4": {
+   "detail": {
+    "n_generators": 49
+   },
+   "pass": true
+  },
+  "dimk": {
+   "detail": {
+    "n_cases": 28
+   },
+   "pass": true
+  },
+  "k6cell": {
+   "detail": {
+    "n_cases": 6
+   },
+   "pass": true
+  },
+  "minclass4": {
+   "detail": {
+    "n_cases": 22,
+    "n_obs": 2,
+    "rows": [
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 9,
+      "dims": [
+       3,
+       3,
+       3,
+       4
+      ],
+      "e": 1,
+      "match": true,
+      "minw": 36,
+      "n_min": 9,
+      "n_pred_min": 9
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": true,
+      "dim": 11,
+      "dims": [
+       3,
+       3,
+       3,
+       6
+      ],
+      "e": 1,
+      "match": true,
+      "minw": 54,
+      "n_min": 24,
+      "n_pred_min": 24
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 9,
+      "dims": [
+       3,
+       3,
+       4,
+       4
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 48,
+      "n_min": 6,
+      "n_pred_min": 6
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 11,
+      "dims": [
+       3,
+       3,
+       4,
+       6
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 72,
+      "n_min": 21,
+      "n_pred_min": 21
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 13,
+      "dims": [
+       3,
+       3,
+       4,
+       8
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 72,
+      "n_min": 28,
+      "n_pred_min": 28
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 11,
+      "dims": [
+       3,
+       3,
+       5,
+       4
+      ],
+      "e": 1,
+      "match": true,
+      "minw": 36,
+      "n_min": 5,
+      "n_pred_min": 5
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": true,
+      "dim": 13,
+      "dims": [
+       3,
+       3,
+       6,
+       6
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 108,
+      "n_min": 36,
+      "n_pred_min": 36
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 9,
+      "dims": [
+       3,
+       4,
+       4,
+       4
+      ],
+      "e": 3,
+      "match": true,
+      "minw": 64,
+      "n_min": 3,
+      "n_pred_min": 3
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 13,
+      "dims": [
+       3,
+       4,
+       5,
+       6
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 72,
+      "n_min": 5,
+      "n_pred_min": 5
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 13,
+      "dims": [
+       3,
+       5,
+       4,
+       6
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 72,
+      "n_min": 5,
+      "n_pred_min": 5
+     },
+     {
+      "all4": true,
+      "allodd": false,
+      "clean": false,
+      "dim": 9,
+      "dims": [
+       4,
+       4,
+       4,
+       4
+      ],
+      "e": 4,
+      "match": false,
+      "minw": 128,
+      "n_min": 510,
+      "n_pred_min": 24
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": true,
+      "dim": 13,
+      "dims": [
+       3,
+       3,
+       5,
+       6
+      ],
+      "e": 1,
+      "match": true,
+      "minw": 54,
+      "n_min": 5,
+      "n_pred_min": 5
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 13,
+      "dims": [
+       3,
+       5,
+       5,
+       4
+      ],
+      "e": 1,
+      "match": true,
+      "minw": 60,
+      "n_min": 10,
+      "n_pred_min": 10
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 13,
+      "dims": [
+       5,
+       5,
+       4,
+       4
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 80,
+      "n_min": 10,
+      "n_pred_min": 10
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 11,
+      "dims": [
+       3,
+       4,
+       4,
+       6
+      ],
+      "e": 3,
+      "match": true,
+      "minw": 96,
+      "n_min": 18,
+      "n_pred_min": 18
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 15,
+      "dims": [
+       3,
+       3,
+       4,
+       10
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 72,
+      "n_min": 45,
+      "n_pred_min": 45
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": true,
+      "dim": 17,
+      "dims": [
+       3,
+       5,
+       6,
+       8
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 144,
+      "n_min": 5,
+      "n_pred_min": 5
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 15,
+      "dims": [
+       5,
+       5,
+       4,
+       6
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 120,
+      "n_min": 10,
+      "n_pred_min": 10
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": false,
+      "dim": 15,
+      "dims": [
+       3,
+       7,
+       4,
+       6
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 72,
+      "n_min": 7,
+      "n_pred_min": 7
+     },
+     {
+      "all4": false,
+      "allodd": true,
+      "clean": false,
+      "dim": 8,
+      "dims": [
+       3,
+       3,
+       3,
+       3
+      ],
+      "e": 0,
+      "match": false,
+      "minw": 36,
+      "n_min": 54,
+      "n_pred_min": 12
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": true,
+      "dim": 19,
+      "dims": [
+       3,
+       5,
+       6,
+       10
+      ],
+      "e": 2,
+      "match": true,
+      "minw": 180,
+      "n_min": 50,
+      "n_pred_min": 50
+     },
+     {
+      "all4": false,
+      "allodd": false,
+      "clean": true,
+      "dim": 15,
+      "dims": [
+       3,
+       3,
+       7,
+       6
+      ],
+      "e": 1,
+      "match": true,
+      "minw": 54,
+      "n_min": 7,
+      "n_pred_min": 7
+     }
+    ]
+   },
+   "pass": true
+  },
+  "mixbound4": {
+   "detail": {
+    "n_cases": 12
+   },
+   "pass": true
+  },
+  "nondiag4": {
+   "detail": {
+    "diag_in_aut": true,
+    "nondiag_in_aut": false
+   },
+   "pass": true
+  },
+  "nu4": {
+   "detail": {
+    "n_tuples": 320
+   },
+   "pass": true
+  },
+  "numult4": {
+   "detail": {
+    "n_elements": 85536,
+    "n_full_cycles": 0
+   },
+   "pass": true
+  },
+  "slicerecov4": {
+   "detail": {
+    "n_cases": 5
+   },
+   "pass": true
+  },
+  "wk": {
+   "detail": {
+    "n_mismatches": 0,
+    "n_words": 96160
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 85.88,
+  "k_numbers": [
+   "K3289 (new)",
+   "K3288 (k=3 base, cited)",
+   "K3287 (cell canonicity pattern, cited)",
+   "K3284 (WREATH-FULL, cited)",
+   "K3223 (criterion, cited)",
+   "K3276 (THM-GCD-NONCYC, cited)"
+  ],
+  "kit": "e4kgen-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}
