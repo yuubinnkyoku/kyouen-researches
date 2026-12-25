@@ -1,0 +1,49 @@
+verify_sqa.py — SQUARE-A kit (K3280: sq-a-proda)
+python 3.12.14
+--- check sq_sign_factors ---
+check sq_sign_factors: PASS
+  m=3: sign((sigma,id)) = sgn(sigma)^m violations = 0 (complete |S_3| = 6), sign((id,tau)) violations = 0, sgn(T) = -1 = (-1)^C(m,2) = -1 ok=True, fixed pts of T = 3 (= m)
+  m=5: sign((sigma,id)) = sgn(sigma)^m violations = 0 (complete |S_5| = 120), sign((id,tau)) violations = 0, sgn(T) = 1 = (-1)^C(m,2) = 1 ok=True, fixed pts of T = 5 (= m)
+  m=6: sign((sigma,id)) = sgn(sigma)^m violations = 0 (complete |S_6| = 720), sign((id,tau)) violations = 0, sgn(T) = -1 = (-1)^C(m,2) = -1 ok=True, fixed pts of T = 6 (= m)
+  m=8: sign((sigma,id)) = sgn(sigma)^m violations = 0 (complete |S_8| = 40320), sign((id,tau)) violations = 0, sgn(T) = 1 = (-1)^C(m,2) = 1 ok=True, fixed pts of T = 8 (= m)
+  m=3: sign((sigma,tau)) = sign((sigma,id))*sign((id,tau)) violations = 0 (complete 36 pairs)
+  m=5: sign((sigma,tau)) = sign((sigma,id))*sign((id,tau)) violations = 0 (complete 14400 pairs)
+--- check sq_census_33 ---
+check sq_census_33: PASS
+  (3,3): brute |Aut| = 72 (expected 72, K3223/K3234), constructed match = True, generator membership = True
+  (3,3): |Aut cap A_9| = 36 (expected 36 = (3!)^2, index 2), structure match = True, full 9-cycles in Aut = 0 (expected 0, K3276 non-cyclic regression)
+--- check sq_census_55 ---
+check sq_census_55: PASS
+  (5,5): constructed |Aut| = 28800 (expected 28800, K3234), generator membership = True, sgn(T) = 1 (+1, m=5 = 1 mod 4)
+  (5,5): complete sign census: #even = 14400 (expected 14400 = (5!)^2, index 2), structure match = True, full 25-cycles = 0 (expected 0)
+--- check sq_census_66 ---
+check sq_census_66: PASS
+  (6,6): generator membership = True, factor census violations = 0 (complete S_6: grid part 720*720 = 518400 all even), sgn(T) = -1 (-1, m=6 = 2 mod 4) => Aut cap A_64 = S_6 x S_6 (index 2)
+  (6,6): full 36-cycles: grid = 0, T-coset = 0 (complete scans, expected 0, K3276 non-cyclic regression)
+--- check sq4_agl ---
+check sq4_agl: PASS
+  GL(4,2): |GL| = 20160 (expected 20160), #even on 16 pts = 20160 (ALL even — transvection generation anchor: each transvection has 2^(d-2) = 4 two-cycles)
+  GL(3,2): |GL| = 168 (expected 168), #even on 8 pts = 168 (ALL even, d=3 regression)
+  translations (16): all even = True
+  AGL(4,2): |AGL| = 322560 (expected 322560 = 16*20160), full 16-cycles = 0 (expected 0: ord(A,b) in {ord A, 2 ord A} and GL(4,2) has no order-8 element => no order 16)
+--- check proda_r ---
+check proda_r: PASS
+  (3,5): (m-cycle, n-cycle): full 15-cycle = True, sign = 1 (+1, in A_{15}), in Aut = True => R(Aut cap A) != EMPTY (K3277 THM-GRID-A positive branch)
+  (5,7): (m-cycle, n-cycle): full 35-cycle = True, sign = 1 (+1, in A_{35}), in Aut = True => R(Aut cap A) != EMPTY (K3277 THM-GRID-A positive branch)
+  (3,4): CRT diagonal shift: full 12-cycle = True, sign = -1 (-1: L=12 even, REMARK-EVEN-TRIVIAL), in Aut = True => fulls exist but all odd => R(cap A) = EMPTY
+  (2,2): |Aut| = 24 (S_4), full 4-cycles = 6, all odd = True => R(cap A) = EMPTY
+  (2,3): wreath fulls = 8 (expected 8, K3279), all odd = True => R(cap A) = EMPTY
+  (2,4): wreath fulls = 48 (expected 48, K3279), all odd = True => R(cap A) = EMPTY
+  (3,6): complete S_3 x S_6 scan (4320 elements): full 18-cycles = 0 (expected 0, K3276 non-cyclic: orbit = lcm <= 6 < 18)
+  (3,3)/(5,5)/(6,6)/(4,4): full m^2-cycles = 0 (checks 2,3,4,5) => square branch R = EMPTY
+--- check regressions ---
+check regressions: PASS
+  K3223: (3,3) Aut = (S_3xS_3) wreath C_2 = 72, no full 9-cycle - matched in check 2
+  K3234: (5,5) Aut = (S_5xS_5) wreath C_2 = 28800, (4,4) Aut = AGL(4,2) - matched in checks 3,5
+  K3297 R6: brute (2,2)=24, (2,3)=48, (2,4)=384 - matched in check 6
+  K3276: gcd>1 non-cyclic: (3,3),(3,6),(4,4),(5,5),(6,6) no full N-cycle - matched in checks 2,3,4,5,6
+  K3277 THM-GRID-A: (m,n) odd coprime fulls even ((3,5),(5,7) witnesses) - matched in check 6
+  K3278 REMARK-EVEN-TRIVIAL: even-length fulls odd ((3,4),(2,2),(2,3),(2,4)) - matched in check 6
+  K3278 COR-GN-EVEN parallel: m = 0 mod 4 square Aut <= A_{m^2} (m=8 factor census in check 1, m=4 AGL in check 5) - new instance of the entirely-even Aut phenomenon
+  K3279: (2,n) boundary fulls all odd - matched in check 6
+RESULT: 7/7 checks PASS (ALL PASS)

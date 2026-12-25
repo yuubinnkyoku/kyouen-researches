@@ -31,7 +31,7 @@ artifacts:
   - research/experiments/aint2-even-2030z-20261225/scripts/verify_aint2.py
   - research/experiments/aint2-even-2030z-20261225/outputs/verify_aint2.json
   - research/experiments/aint2-even-2030z-20261225/outputs/verify_aint2.log
-open_questions: "一般 (m,n)（m,n ≠ 4・非正方）での Aut(E_m×E_n) = S_m×S_n の A_{mn} 交叉は K3277 THM-GRID-A が m,n 奇を扱い片側偶は REMARK-EVEN-TRIVIAL で空なので閉じている（残るは m=n 正方の (S_m×S_m)⋊C_2 の A 交叉・転置の符号 (−1)^{m(m−1)/2} 次第）。H_n∩A_{4n}（n 奇・指数 2）の内部構造（軌道・類の簿記）は full cycle を持たないため R の枠組みでは自明だが、部分群としての作用の一軌道性などは未調査。E_{2^d}×E_n への一般化（GL(d,2) の符号と ord-2 元の寄与）。"
+open_questions: "一般 (m,n)（m,n ≠ 4・非正方）での Aut(E_m×E_n) = S_m×S_n の A_{mn} 交叉は K3277 THM-GRID-A が m,n 奇を扱い片側偶は REMARK-EVEN-TRIVIAL で空なので閉じている（残るは m=n 正方の (S_m×S_m)⋊C_2 の A 交叉・転置の符号 (−1)^{m(m−1)/2} 次第）。H_n∩A_{4n}（n 奇・指数 2）の内部構造（軌道・類の簿記）は full cycle を持たないため R の枠組みでは自明だが、部分群としての作用の一軌道性などは未調査。E_{2^d}×E_n への一般化（GL(d,2) の符号と ord-2 元の寄与）。[2026-12-25 2030z 更新: 正方ケースは K3280 で解決（COR-SQ-A: m mod 4 で ∩A 構造を完全決定し m ≡ 0 mod 4 では Aut 全体 ≤ A_{m²}・m=4 は AGL(4,2) ≤ A_16（transvection 生成）で同類に合流・R(∩A) = ∅ は K3276+K3223 criterion で即決）。あわせて THM-PRODA-R で R(Aut(E_m×E_n)∩A_{mn}) ≠ ∅ ⟺ gcd=1 ∧ 両奇 の完全分類が成立し積符号 A 交叉プログラム完結。]"
 date: 2026-12-25
 session: 2026-12-25 1930z fastlane
 ---
