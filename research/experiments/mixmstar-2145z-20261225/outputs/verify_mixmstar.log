@@ -1,0 +1,25 @@
+mixmstar verify start
+  mixcfopt: 511 tuples OK
+  all4 k=2: dist={0: 1, 8: 30, 16: 1} expect={0: 1, 8: 30, 16: 1} other=0 OK
+  all4 k=3: dist={0: 1, 32: 126, 64: 1} expect={0: 1, 32: 126, 64: 1} other=0 OK
+  all4 k=4: dist={0: 1, 128: 510, 256: 1} expect={0: 1, 128: 510, 256: 1} other=0 OK
+  all4 k=5: dist={0: 1, 512: 2046, 1024: 1} expect={0: 1, 512: 2046, 1024: 1} other=0 OK
+  all4: 4 cases OK
+  enumspot (3, 4): enum=4 cf=4 family=B2 OK
+  enumspot (5, 4): enum=4 cf=4 family=B2 OK
+  enumspot (3, 4, 4): enum=16 cf=16 family=B2 OK
+  enumspot (4, 6): enum=8 cf=8 family=A OK
+  enumspot (4, 4, 6): enum=32 cf=32 family=A OK
+  enumspot (6, 10, 3): enum=36 cf=36 family=A OK
+  enumspot (3, 6, 5): enum=18 cf=18 family=B2 OK
+  enumspot (4, 6, 8): enum=48 cf=48 family=A OK
+  enumspot (3, 5, 6, 8): enum=144 cf=144 family=B2 OK
+  enumspot (6, 6, 5): enum=36 cf=36 family=B2 OK
+  enumspot (5, 6, 5): enum=30 cf=30 family=B2 OK
+  enumspot (8, 6, 5): enum=48 cf=48 family=B2 OK
+  enumspot (3, 8, 5): enum=24 cf=24 family=B2 OK
+  enumspot (3, 10, 5): enum=30 cf=30 family=A OK
+  enumspot: 14 cases 265106 words OK
+  obsreg3 (4,4,4,4): M*=0 (expect 0, family A) OK
+  obsreg3: min=128 (expect 128) OK
+  obsreg3: OK

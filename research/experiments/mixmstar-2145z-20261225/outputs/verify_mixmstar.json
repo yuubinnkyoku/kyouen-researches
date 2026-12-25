@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "all4": {
+   "detail": {
+    "n_cases": 4
+   },
+   "pass": true
+  },
+  "enumspot": {
+   "detail": {
+    "n_cases": 14,
+    "n_words": 265106
+   },
+   "pass": true
+  },
+  "mixcfopt": {
+   "detail": {
+    "n_tuples": 511
+   },
+   "pass": true
+  },
+  "obsreg3": {
+   "detail": {
+    "n_cases": 2
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 1.13,
+  "k_numbers": [
+   "K3292 (new)",
+   "K3291 (all-odd special case)",
+   "K3290 (optimization, cross-check)",
+   "K3289 (OBS-E4-HAD, explained)"
+  ],
+  "kit": "mixmstar-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}
