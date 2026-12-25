@@ -1,0 +1,23 @@
+oddmstar verify start
+  cfopt: 316 tuples OK
+  gapalg: 105 (C,D) pairs OK
+  enumspot (7, 7, 7): min=84/84 words=147/147 gap=0 tie=False slice=0 mixed=147 OK
+  enumspot (9, 9, 9): min=144/144 words=243/243 gap=0 tie=False slice=0 mixed=243 OK
+  enumspot (5, 9, 9): min=80/80 words=81/81 gap=0 tie=False slice=0 mixed=81 OK
+  enumspot (3, 3, 11): min=18/18 words=55/55 gap=8 tie=False slice=55 mixed=0 OK
+  enumspot (3, 5, 11): min=30/30 words=55/55 gap=6 tie=False slice=55 mixed=0 OK
+  enumspot (5, 5, 5, 5): min=200/200 words=150/150 gap=0 tie=False slice=0 mixed=150 OK
+  enumspot (3, 3, 9, 9): min=144/144 words=81/81 gap=0 tie=False slice=0 mixed=81 OK
+  enumspot (3, 3, 3, 9): min=54/54 words=36/36 gap=6 tie=False slice=36 mixed=0 OK
+  enumspot (5, 5, 7, 7): min=300/300 words=49/49 gap=0 tie=False slice=0 mixed=49 OK
+  enumspot (3, 3, 3, 3, 7): min=162/162 words=21/21 gap=4 tie=False slice=21 mixed=0 OK
+  enumspot (3, 7, 9): min=42/42 words=99/99 gap=2 tie=True slice=36 mixed=63 OK
+  enumspot (5, 7, 9): min=70/70 words=99/99 gap=2 tie=True slice=36 mixed=63 OK
+  enumspot: 12 cases 20692980 words OK
+  obsreg2 (3, 3, 3): min=12/12 tot=27/27 slice=0/0 mixed=27/27 gap=0 OK
+  obsreg2 (3, 5, 5): min=24/24 tot=25/25 slice=0/0 mixed=25/25 gap=0 OK
+  obsreg2 (3, 3, 5): min=18/18 tot=40/40 slice=10/10 mixed=30/30 gap=2 OK
+  obsreg2 (3, 5, 7): min=30/30 tot=56/56 slice=21/21 mixed=35/35 gap=2 OK
+  obsreg2 (5, 5, 7): min=50/50 tot=91/91 slice=21/21 mixed=70/70 gap=2 OK
+  obsreg2 (3, 3, 3, 3): min=36/36 tot=54/54 slice=0/0 mixed=54/54 gap=0 OK
+  obsreg2: 6 cases OK

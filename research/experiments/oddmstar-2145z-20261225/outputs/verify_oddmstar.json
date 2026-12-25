@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "cfopt": {
+   "detail": {
+    "n_tuples": 316
+   },
+   "pass": true
+  },
+  "enumspot": {
+   "detail": {
+    "n_cases": 12,
+    "n_words": 20692980
+   },
+   "pass": true
+  },
+  "gapalg": {
+   "detail": {
+    "n_pairs": 105
+   },
+   "pass": true
+  },
+  "obsreg2": {
+   "detail": {
+    "n_cases": 6
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 94.36,
+  "k_numbers": [
+   "K3291 (new)",
+   "K3290 (GENMIN/ODDCEN, closed-form upgrade)",
+   "K3288 (all-odd observations, derived)",
+   "K3289 (OBS-E4-ODD, derived)"
+  ],
+  "kit": "oddmstar-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}
