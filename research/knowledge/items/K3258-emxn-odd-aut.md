@@ -29,12 +29,15 @@ relations:
   - type: related
     target: K3275
     note: "本項目の観測「全 cyclic ケースで #full-cycles = |Aut|/N」の (4, 奇 n) leak 族での構造説明を K3275 HNFULL が全称証明: THM-HN-FULL が full 4n-cycle を [ord A = 2・τ は n-cycle・(A+I)G ≠ 0] で特徴づけ・COR-SINGLE-CLASS が #full(H_n) = 3·(n−1)!·4^n/2 = |Aut|/(4n)（n=3: 192・n=5: 36864 は本項目 DFS 値と一致・n=7: 17,694,720・n=9: 15,854,469,120）。"
+  - type: related
+    target: K3276
+    note: "本項目の open「full-cycle 数 = |Aut|/N 観測の一般則化」を K3276 COR-SINGLE-UNIV が解決: gcd(m,n)=1 の全ケースで #full = |Aut|/(mn)・単一共役類（grid は COR-GRID・(4,奇) は K3275・(3,4)/(5,4) は APP-LEAK）。THM-ODD-CLASS は K3276 THM-GCD-NONCYC の場合 (iii) の Aut 情報源。"
 artifacts:
   - research/experiments/aut-emxn-odd-1045z-20261225/README.md
   - research/experiments/aut-emxn-odd-1045z-20261225/scripts/aut_emxn_odd_verify.py
   - research/experiments/aut-emxn-odd-1045z-20261225/outputs/aut_emxn_odd_verify.json
   - research/experiments/aut-emxn-odd-1045z-20261225/outputs/aut_emxn_odd_verify.log
-open_questions: "[2026-12-25 1825z 更新: AUT-M4 予想は K3273 で解決（m 奇 ≥ 3 全称証明・m=3,5 は本項目 DFS 値と一致）。(4,6) 型の Aut 完全分類も K3273 で解決（n ≥ 6 偶で Aut = G_n）。両側偶・非正方で m,n ≥ 6 の Aut 完全分類も K3274 BOTHEVEN-AUT で解決（m,n 偶・6 ≤ m < n で Aut = S_m×S_n・tie ケース含む）⟹ 非正方 E_m×E_n の Aut 分類が完成（Aut ≠ S_m×S_n ⟺ min(m,n) = 4）。] full-cycle 数 = |Aut|/N 観測の一般則化（grid 群 S_m×S_n の full-cycle 計数の閉形式・E_m 側の cycle 型に依る積公式の有無）。[2026-12-25 1825z task 3 更新: (4, 奇 n) leak 族では K3275 が #full = |Aut|/(4n) を全称証明（観測のこの族での裏付け・一般 grid 族は open のまま）。THM-ODD-CLASS の m≥5・n≥9 個別ケースの直接 DFS（予測 6n! または m!·n! と無矛盾だが未実施・5×7 は 604800 で現 DFS 設計なら重い）。THM-ROW の escape 解析を m 側（行アフィン性）に拡張した場合の (m,4) m 偶との接続。"
+open_questions: "[2026-12-25 1825z 更新: AUT-M4 予想は K3273 で解決（m 奇 ≥ 3 全称証明・m=3,5 は本項目 DFS 値と一致）。(4,6) 型の Aut 完全分類も K3273 で解決（n ≥ 6 偶で Aut = G_n）。両側偶・非正方で m,n ≥ 6 の Aut 完全分類も K3274 BOTHEVEN-AUT で解決（m,n 偶・6 ≤ m < n で Aut = S_m×S_n・tie ケース含む）⟹ 非正方 E_m×E_n の Aut 分類が完成（Aut ≠ S_m×S_n ⟺ min(m,n) = 4）。] full-cycle 数 = |Aut|/N 観測の一般則化（grid 群 S_m×S_n の full-cycle 計数の閉形式・E_m 側の cycle 型に依る積公式の有無）。[2026-12-25 1825z task 3 更新: (4, 奇 n) leak 族では K3275 が #full = |Aut|/(4n) を全称証明（観測のこの族での裏付け）。] [2026-12-25 1825z task 4 更新: 観測は一般則として確定: K3276 COR-SINGLE-UNIV が gcd(m,n)=1 の全ケースで #full = |Aut|/(mn)・単一共役類を全称証明（grid は (m−1)!(n−1)! = |S_m×S_n|/(mn)・(4,奇) は K3275・(3,4)/(5,4) は K3260 APP-LEAK）・gcd>1 は #full = 0（K3276 THM-GCD-NONCYC）。THM-ODD-CLASS の m≥5・n≥9 個別ケースの直接 DFS（予測 6n! または m!·n! と無矛盾だが未実施・5×7 は 604800 で現 DFS 設計なら重い）。THM-ROW の escape 解析を m 側（行アフィン性）に拡張した場合の (m,4) m 偶との接続。"
 date: 2026-12-25
 session: 2026-12-25 1045z fastlane (1825z update, task 2)
 ---

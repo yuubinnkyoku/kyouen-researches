@@ -20,12 +20,15 @@ relations:
   - type: related
     target: K3222
     note: "GRID-CYC の ⟸ 方向（σ m-cycle・τ n-cycle・gcd=1 ⟹ full mn-cycle）は CRT 対角シフトの一般化そのもの。検証器は gcd=1 ケースの full-cycle 数え上げで K3222/K3225 機構と照合。"
+  - type: related
+    target: K3276
+    note: "本項目の GRID-CLASS が K3276 THM-GCD-NONCYC のアセンブリの核（Aut = S_m×S_n のケースを閉じる）。残る反例候補（Aut が S_m×S_n を超えるケース）は K3255（正方）と K3273（min=4 leak 族）に完全特徴づけされ、いずれも非 cyclic。"
 artifacts:
   - research/experiments/gridcyc-e39-0945z-20261225/README.md
   - research/experiments/gridcyc-e39-0945z-20261225/scripts/gridcyc_e39_verify.py
   - research/experiments/gridcyc-e39-0945z-20261225/outputs/gridcyc_e39_verify.json
   - research/experiments/gridcyc-e39-0945z-20261225/outputs/gridcyc_e39_verify.log
-open_questions: "E_4×E_6・E_6×E_6 の cyclic 判定（Aut が S_m×S_n を超える候補・E_4×E_6 は最小語 = 列ペア 15 個のみで行構造が最小語から復元できない点が E_3×E_9 との違い、E_6×E_6 は列ペア 15 + 行ペア 15 が同重量 12 で signature 分離が未確定）。「m,n ≥ 3 かつ gcd > 1 ⟹ 非 cyclic」全称予想の残る反例探索（Aut = S_m×S_n でないケースの体系的特徴づけ: E_4×E_4 = RM(1,4) 型の RM 同型が起こる条件 = n=4 特異性の積への拡張）。GRID-CYC の非 grid 形 Aut への拡張（転置つき (S_m×S_m)⋊C_2 の場合の full-cycle 特徴づけ・E_3×E_3 の 9-cycle 不存在の機械的説明）。"
+open_questions: "[2026-12-25 1825z 更新: E_4×E_6 は K3273 COR-NO4N で・E_6×E_6 は K3255 SQ-NOCYC で非 cyclic 確定。] [2026-12-25 1825z task 4 更新: Aut ≠ S_m×S_n のケースは正方（K3255）と min(m,n) = 4（K3273 leak 族）に完全特徴づけされ、全称予想は K3276 THM-GCD-NONCYC で全称証明済み。] [同更新: 転置つき (S_m×S_m)⋊C_2 の full-cycle 特徴づけは K3255 TRANS-CYC で完了（full m²-cycle は m=2 のみ）。"
 date: 2026-12-25
 session: 2026-12-25 0945z fastlane（0930z セッションの続き・第2キット）
 ---

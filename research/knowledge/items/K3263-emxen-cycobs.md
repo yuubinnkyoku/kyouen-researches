@@ -20,6 +20,9 @@ relations:
   - type: related
     target: K3265
     note: "本項目の open_questions（未掃引ケース (3,15)・(5,15)・m,n ≥ 11 の最小例）は K3265（emxen-cycobs-ext）で解決: EDF（trace による Φ_7/Φ_15/Φ_45/Φ_49/Φ_75 の 2 分割）を実装し、dim ≤ 20 の全ケース（本項目の 15 + 新規 21 = 36）を掃引してすべて非 cyclic と確定。本項目の 15 ケースも K3265 検証器で独立再検証（ハードコード因子分解表と derive-from-scratch が一致）。"
+  - type: related
+    target: K3276
+    note: "本項目の主 open「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic の全称証明」を K3276 THM-GCD-NONCYC が解決: Aut 分類の完成（K3258 THM-ODD-CLASS・K3273 AUT4N-COMPLETE・K3274 BOTHEVEN-AUT・K3255 SQAUT・K3254 E44）と K3253 GRID-CLASS をアセンブリした全称証明。本項目の CYC-OBS/DIM-OBS 36 ケースは独立 Aut-free ルートの計算証拠としての価値が残る。"
 artifacts:
   - research/experiments/emxen-cycobs-1300z-20261225/README.md
   - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py
@@ -29,7 +32,7 @@ artifacts:
   - research/experiments/emxen-cycobs-ext-1300z-20261225/scripts/emxen_cycobs_ext_verify.py
   - research/experiments/emxen-cycobs-ext-1300z-20261225/outputs/emxen_cycobs_ext_verify.json
   - research/experiments/emxen-cycobs-ext-1300z-20261225/outputs/emxen_cycobs_ext_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 20 の全 36 ケースまで計算証拠が揃い・K3265 で掃引完了。一般論なし。CYC-OBS の一般化には W_{E_m×E_n} と repeated-root cyclic 符号の重量枚挙子の一般比較が必要）。残る未掃引: dim ≥ 21 のケース（(4,20)・(6,18)・(8,16)・(10,14)・(12,12) など・候補数 × 2^21 語の重量枚挙子計算が必要）。CYC-OBS が inconclusive になるケース（候補の重量枚挙子が一致するが非同値）の探索。|Aut(E_4×E_6)| の完全同定（K3256 から継続・G_6 = 4,423,680 は下界）。"
+open_questions: "[2026-12-25 1825z task 4 更新: 主 open の全称予想は K3276 THM-GCD-NONCYC で全称証明（K3258/K3273/K3274/K3255/K3254 の Aut 分類完成 + K3253 GRID-CLASS のアセンブリ・CYC-OBS の重量枚挙子一般化は分類のためには不要になった）。dim ≥ 21 の未掃引ケースも全て非 cyclic が従い掃引の必要性は消滅。|Aut(E_4×E_6)| の完全同定は K3273 で解決済み（4,423,680 = |G_6|・2026-12-25 1825z task 1）。] 残る趣味課題: CYC-OBS が inconclusive になるケース（候補の重量枚挙子が一致するが非同値）の探索（独立 Aut-free ルートとしての価値は残る）。"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane
 ---
@@ -109,8 +112,8 @@ log byte-identical・JSON は meta.elapsed_sec 以外 byte-identical）が
 - **min(m,n) = 2**: 全 n で cyclic（K3225・wreath）。
 - **m,n ≥ 3・gcd > 1**: 判定済み 15 ケースすべて**非 cyclic**
   （本項目・Aut-free）。**K3265 で dim ≤ 20 の全ケース（36）に拡張
-  完了・すべて非 cyclic**。全称予想「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic」は
-  未証明（open_questions 参照）。
+  完了・すべて非 cyclic**。全称予想は **K3276 THM-GCD-NONCYC で
+  全称証明済み**（2026-12-25 1825z task 4・アセンブリ証明）。
 
 ## エピステミック状態
 
@@ -118,6 +121,7 @@ LEM-CYCEQ・CYC-OBS・DIM-OBS は全称（初等・紙）。15 ケースへの�
 有限完全（因子分解機械検証 + 候補総当たり + 重量枚挙子直接比較）で、
 各「非 cyclic」判定は証明済み。正の witness は構成的。
 K3265 により計算証拠は dim ≤ 20 の全 36 ケースに拡大（うち 15 は
-独立再検証）。全称予想は計算証拠のみで未証明。
-|Aut(E_4×E_6)| 同定は open のまま。
+独立再検証）。全称予想は K3276 THM-GCD-NONCYC で全称証明済み
+（2026-12-25 1825z task 4）。
+|Aut(E_4×E_6)| 同定は K3273 で解決済み（4,423,680・task 1）。
 11×11 空盤の勝敗 UNKNOWN は不変・verdicts は不消費。

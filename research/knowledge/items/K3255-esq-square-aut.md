@@ -23,12 +23,15 @@ relations:
   - type: related
     target: K3221
     note: "基本設定（E_m×E_n・dim = (m−1)+(n−1) − [m偶][n偶]）を正方で確定: 奇 m は dim 2m−2（|C| = 2^(2m−2)・表現一意）、偶 m は dim 2m−3（表現2価性で半減）。重量閉形式 wt = m(|u|+|v|) − 2|u||v| の因数分解 (2x−m)(2y−m) = (m−2)² / m(m−4) で最小語類を全称決定。"
+  - type: related
+    target: K3276
+    note: "本項目の open「全称予想の非正方検証」を K3276 THM-GCD-NONCYC が解決（正方 SQ-NOCYC + 非正方 Aut 分類アセンブリで全称予想が全称証明）。COR-CYC-CLASS: E_m×E_n（m,n ≥ 3）は cyclic ⟺ gcd = 1。"
 artifacts:
   - research/experiments/esq-square-aut-1035z-20261225/README.md
   - research/experiments/esq-square-aut-1035z-20261225/scripts/esq_square_aut_verify.py
   - research/experiments/esq-square-aut-1035z-20261225/outputs/esq_square_aut_verify.json
   - research/experiments/esq-square-aut-1035z-20261225/outputs/esq_square_aut_verify.log
-open_questions: "非正方積 E_m×E_n（m≠n）の Aut 完全同定（(4,6) は K3256 の supergroup で下界のみ・(3,9) は K3253 で S_3×S_9 確定済み・残る (3,6) 以外の混合偶奇ケース）。『m,n ≥ 3 かつ gcd(m,n) > 1 ⟹ 非 cyclic』全称予想の非正方検証（正方は本項目で完了）。SQAUT の構造帰着（ローク/L(K_m) クリーク構造）の E_m×E_n への一般化（最小語が交差語になる条件 = 重量解析の非対称版）。E_4 = RM(1,2) 特異性の (4,n) 族への波及の全貌（K3256 の G_n の full Aut 同定）。"
+open_questions: "[2026-12-25 1825z 更新: 非正方 Aut の完全同定は K3273（(4,·) 族）+ K3274（両偶 ≥ 6）+ K3258（m 奇）で完成（Aut ≠ S_m×S_n ⟺ min(m,n) = 4）。] [2026-12-25 1825z task 4 更新: 全称予想の非正方検証は K3276 THM-GCD-NONCYC で完了 ⟹ 全称予想が全称証明済み（正方 SQ-NOCYC + 非正方アセンブリ）。SQAUT の構造帰着（ローク/L(K_m) クリーク構造）の E_m×E_n への一般化（最小語が交差語になる条件 = 重量解析の非対称版）。[2026-12-25 1825z 更新: K3256 G_n の full Aut 同定は K3273 で解決（Aut = G_n・|Aut(E_4×E_6)| = 4,423,680）。]"
 date: 2026-12-25
 session: 2026-12-25 1035z fastlane
 ---

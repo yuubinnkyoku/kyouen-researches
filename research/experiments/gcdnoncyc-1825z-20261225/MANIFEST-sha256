@@ -1,0 +1,8 @@
+# MANIFEST-sha256 — gcdnoncyc-1825z-20261225
+# kit: THM-GCD-NONCYC + COR-CYC-CLASS + COR-SINGLE-UNIV (universal assembly)
+# determinism: /tmp copy + separate cwd rerun -> log byte-identical, JSON identical except meta.elapsed_sec (verified 2026-12-25)
+# verification: 7/7 checks ALL PASS, ~8.6s, deterministic, stdlib-only
+189ab7abb37e2ce87a8157b82378ded84c94fddc75df1cb3954db75152429830  README.md
+3b5551281d0d552c3d2ef7ea3041fd1e89259aa6c467e38044fe4b25233fc0ed  scripts/verify_gcdnoncyc.py
+1774ac0b007855fdadf04d49cf7477f44c6ef1d6c2da46dd6dc92118279e8a71  outputs/gcdnoncyc_verify.log
+3e9e822ce479046ba6b8053dc61c0f5f688715d4df11161f55347b4c3c769193  outputs/gcdnoncyc_verify.json

@@ -23,6 +23,9 @@ relations:
   - type: related
     target: K3263
     note: "本項目の open「残りの gcd>1 積ケースの cyclic 判定」を K3263 が Aut-free（CYC-OBS 重量枚挙子妨害・DIM-OBS 次元妨害）で解決: m,n ≥ 3・gcd > 1 の 15 ケースすべて非 cyclic。本項目の懸念「AGL(4,2) 列挙は N=16 が実用上限・E_4×E_6 は N=24 で完了法が重い」を回避する手法。(4,4)・(3,6) は K3263 で独立 Aut-free 再証明済み。"
+  - type: related
+    target: K3276
+    note: "本項目から K3263 に移管した全称予想を K3276 THM-GCD-NONCYC が全称証明。E44-NOCYC（AGL(4,2) に位数 16 なし）はその正方 m=4 の場合としてアセンブリに寄与。"
 artifacts:
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/README.md
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/scripts/emxen_gcd_cyclic_verify.py
@@ -32,7 +35,7 @@ artifacts:
   - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py
   - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.json
   - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.log
-open_questions: "[2026-12-25 1300z 更新: 残り gcd>1 積ケース（E_4×E_6・E_6×E_6・E_3×E_9 等 15 ケース）は K3263 CYC-OBS/DIM-OBS で全部非 cyclic と確定（Aut-free・「N=24 で完了法が重い」問題は回避された）。全称予想「m,n ≥ 3 かつ gcd(m,n) > 1 ⟹ 非 cyclic」は 15 ケースの計算証拠で強く支持されるがなお未証明（K3263 open に移管）。] E_4 = RM(1,2) の n=4 特異性（偶重量語空間 = アフィン関数空間）の他スロットへの応用探索。E_3×E_6 の最小語交差グラフ = L(K_6) 構造の一般化（E_m×E_n の最小語交差グラフが line graph 型になる条件）。"
+open_questions: "[2026-12-25 1300z 更新: 残り gcd>1 積ケース（E_4×E_6・E_6×E_6・E_3×E_9 等 15 ケース）は K3263 CYC-OBS/DIM-OBS で全部非 cyclic と確定（Aut-free・「N=24 で完了法が重い」問題は回避された）。全称予想「m,n ≥ 3 かつ gcd(m,n) > 1 ⟹ 非 cyclic」は 15 ケースの計算証拠で強く支持されるがK3263 open に移管後、K3276 THM-GCD-NONCYC で全称証明済み（2026-12-25 1825z task 4・Aut 分類完成によるアセンブリ証明）。] E_4 = RM(1,2) の n=4 特異性（偶重量語空間 = アフィン関数空間）の他スロットへの応用探索。E_3×E_6 の最小語交差グラフ = L(K_6) 構造の一般化（E_m×E_n の最小語交差グラフが line graph 型になる条件）。"
 date: 2026-12-25
 session: 2026-12-25 0930z fastlane (1300z update)
 ---
