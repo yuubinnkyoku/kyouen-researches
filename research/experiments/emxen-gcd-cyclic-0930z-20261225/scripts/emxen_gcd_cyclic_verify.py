@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""emxen_gcd_cyclic_verify.py -- K3252 kit verifier.
+"""emxen_gcd_cyclic_verify.py -- K3254 kit verifier (renumbered from K3252 after a same-minute K-number collision with a parallel session).
 
 Cyclic-equivalence decision for the two named gcd>1 grid product
 codes left open in K3225 ("E_4 x E_4, E_3 x E_6 etc. are unresolved"):
@@ -669,7 +669,7 @@ def main():
 
     result = "ALL PASS" if not fails else "FAIL"
     out["meta"] = {
-        "kit": "K3252 emxen-gcd-cyclic",
+        "kit": "K3254 emxen-gcd-cyclic",
         "claims": ["R1-RM14", "R2-AGL4-no-16cycle",
                    "R3-S3S6-no-18cycle"],
         "result": result,

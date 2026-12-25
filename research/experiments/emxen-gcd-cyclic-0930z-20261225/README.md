@@ -1,9 +1,15 @@
-# emxen-gcd-cyclic（K3252 キット）
+# emxen-gcd-cyclic（K3254 キット・出版時 K3252 から再掃番）
 
 高速レーン 2026-12-25 0930z セッション。K3225（oddq-even-product-cyclic）の
 残 open question「**E_4×E_4・E_3×E_6 等は未解決（次課題）**」を解決する
 定理パッケージ **E44-RM / E44-AUT / E44-NOCYC / E36-AUT / E36-NOCYC** の
 証明と完全列挙による独立検証キット。
+
+（K番号について: 出版時刻 09:29Z 前後、並走セッション
+（six-row-q7-sharpening・09:29:46Z）が同一の K3252 を同時取得して
+重複が発生したため、当キットを K3254 に再掃番した。並走の
+K3252-six-row-q7-stabilization-sharpening は claim CLOSE 済みのため
+残置。以降の参照はすべて K3254。）
 
 - スクリプト: `scripts/emxen_gcd_cyclic_verify.py`（単一ファイル・stdlibのみ）
 - 出力: `outputs/emxen_gcd_cyclic_verify.json`（決定的・再実行で

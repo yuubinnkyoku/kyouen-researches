@@ -3,7 +3,7 @@
 - **status: CLOSED**
 - session: 2026-12-25 0930z fastlane
 - kit: research/experiments/emxen-gcd-cyclic-0930z-20261225/
-- K item: K3252-emxen-gcd-cyclic
+- K item: K3254-emxen-gcd-cyclic（出版時 K3252 から再掃番）
 
 ## claim
 
@@ -54,6 +54,17 @@ E36-AUT / E36-NOCYC を出版する。
 
 ## CLOSE
 
+- **K番号競合の発生と解消**: 出版コミット 7f471f55（09:29:43Z）の
+  約3秒後、並走セッション（six-row-q7-sharpening・a6d628c4・09:29:46Z）
+  が同一の K3252 を取得して出版し、main に K3252 が2つ存在する状態に
+  なった（当方 K3252-emxen-gcd-cyclic・並走 K3252-six-row-q7-
+  stabilization-sharpening・両方 claim CLOSE 済み）。両者の成果は
+  無関係（emxen 積符号の cyclic 判定 vs 6行q7安定化のシャープ化）で
+  内容の重複なし。**当方を K3254 に再掃番**して解消した
+  （並走の K3252 は残置・当方の item ファイルを
+  K3252-emxen-gcd-cyclic.md → K3254-emxen-gcd-cyclic.md に改名し、
+  kit README・検証器 meta.kit・claim・log の参照を更新。
+  K3253 は当方の gridcyc-e39 が取得済み）。
 - 出版コミット: fdbff063（9ファイル・修正コミット。最初の 7f471f55 は
   push_files に base64 文字列を渡した誤pushでファイルが base64 のまま
   保存されたため、同一内容を生テキストで再pushして修正。K3250 の
