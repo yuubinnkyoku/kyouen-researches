@@ -1,6 +1,6 @@
 # claim 2026-12-25 0915z: grid-gsym-count
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 0915z fastlane（0945z セッションの続き・第2キット）
 - kit: research/experiments/grid-gsym-count-0915z-20261225/
 - K item: K3251-grid-gsym-count
@@ -46,3 +46,12 @@ swap 分割は K3250 の m0 ベース計算・E 部分系 nullity・閉形式の
 - branch/PR は作らず main に直接反映（repo方針）。
 - K番号 K3251 は出版時点の最新 main で空き確認済み
   （search_code K3251/K3252/K3253 → 0 件）。
+
+## CLOSE
+
+- 出版コミット: c2b2633a（9ファイル・1コミット）。
+- fetch-back 照合: 9/9 byte-exact（remote raw == local raw・最長 resource.text 抽出）。
+- 検証: 5800ケース・軌道分割7485・ALL PASS・fail 0・決定的
+  （byte-identical 再実行2回）・stdlibのみ・約4.6秒。
+- K3251 は出版時点の最新 main（794c5f14）で空き確認済み
+  （search_code K3251/K3252/K3253 → 0件・並走の新規出版なし）。
