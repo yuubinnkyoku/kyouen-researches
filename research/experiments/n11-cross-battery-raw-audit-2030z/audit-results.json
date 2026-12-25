@@ -11,7 +11,9 @@
   "k18calKitsPass": 15,
   "k18calGateRows": 252,
   "k18calThirdRows": 126,
-  "win1": 5
+  "win1": 5,
+  "uniqueDoneKeys": 556,
+  "dupKeyPairs": 6
  },
  "findings": [
   "274934 (7626): INDET-at-30M. 15M gate INDET at budget (4/4 node-exact 15000000), 30M battery INDET at budget (b rows node-exact 30000000), third A/B/A30/B30 all runlimit:cap (nodes 30000001, ttHits 14747068, ttOverwrites 25805688), legal 106 consistent. done marker capres=30000000 res15=0 is a battery-exhausted marker, NOT a resolution. 60M lane candidate.",

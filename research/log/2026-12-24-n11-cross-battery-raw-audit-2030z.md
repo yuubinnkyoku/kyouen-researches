@@ -681,3 +681,22 @@
   series' per-key records); CSV key set == 17 done keys.
   Owner's "17 rows 0 mismatches" confirmed by independent
   re-parse. 11x11 UNKNOWN, verdicts not consumed.
+
+## addendum-27 note 2 (2200z, 2026-12-25 ~22:45Z)
+
+- Ledger self-consistency audit of audit-results.json
+  (fresh main): 15 kits, 562 = 562 = 562 records PASS;
+  classification 552/5/5 matches totals PASS; 14
+  sliceMissing (known); no gn>cap anomalies.
+- Cross-kit duplicate detection: 6 keys recorded in two
+  kits each (272612 10502+7626, 348522 10502+13170,
+  388535 11038+14497, 274316 12255+9498 flagged,
+  249898 12741+7118, 250354 13170+7626). All 18
+  done/gate/third pairs byte-identical by git blob sha -
+  same measurement listed twice, 0 conflicts.
+  slice-388535.log identical incl. timestamps/pid
+  (17:24:07Z single run carried into the 14497 kit).
+- Unique done keys = 556 (546 LOSS(2) + 5 WIN(1) + 5
+  INDET-at-30M); totals now record uniqueDoneKeys=556,
+  dupKeyPairs=6; per-record totals unchanged. 11x11
+  UNKNOWN, verdicts not consumed.

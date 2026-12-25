@@ -811,3 +811,36 @@ run by the 2030z long-lane session. No new measurements; audit only.
   owner's "verdict CSV rebuilt 17 rows 0 mismatches" claim
   by independent re-parse.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-27 note 2 (2200z, 2026-12-25 ~22:45Z)
+
+- Ledger self-consistency audit of the published
+  audit-results.json (fresh main): 15 kits, sum(done) =
+  sum(pass) = sum(per-key records) = 562 =
+  totals.doneKeysAudited PASS; verdict classification by
+  res/flag fields: 552 res=2, 5 res=1, 5 indet30 - all
+  match totals PASS; sliceMissing 14 records (known
+  pattern); no gn>cap anomalies on non-battery keys.
+- Cross-kit duplicate detection over all 562 records: 6
+  keys are each recorded in two different kits - 272612
+  (10502+7626), 348522 (10502+13170), 388535
+  (11038+14497), 274316 (12255+9498, already flagged
+  cross-battery-dup), 249898 (12741+7118), 250354
+  (13170+7626). All 18 done/gate/third file pairs are
+  byte-identical (equal git blob sha in both kits' raw
+  listings) - the same measurement listed twice, 0 WIN/
+  LOSS conflicts. slice-388535.log is byte-identical
+  between 11038 and 14497 including run timestamps and
+  pid (ONE_START 17:24:07Z, KEY_DONE 17:31:25Z): a single
+  run whose raws were carried into the later 14497 kit,
+  not an independent re-run. 10502's side of 272612 is
+  slice-missing (consistent with its sliceMissing list).
+- Accounting correction: unique done keys = 556 (546
+  LOSS(2) + 5 WIN(1) + 5 INDET-at-30M), not 562;
+  totals now also record uniqueDoneKeys=556 and
+  dupKeyPairs=6. Per-record verdict totals are unchanged.
+  Future addenda check new done keys against the global
+  unique key set before counting.
+- No WIN/LOSS conflict found anywhere in the ledger;
+  verdicts unaffected. 11x11 empty board remains UNKNOWN.
+  Verdicts NOT consumed.
