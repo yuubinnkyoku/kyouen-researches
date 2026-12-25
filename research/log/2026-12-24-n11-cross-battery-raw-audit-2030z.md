@@ -154,3 +154,17 @@
   (274934, 369389, 368339): 60M lane candidates, NOT
   resolutions; verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-7 (0040z, 2026-12-25 01:2xZ)
+
+- Backlog audit (the pre-takeover done sets left by addendum-6):
+  10583 13 keys + 10502 12 keys audited 25/25 PASS, 0 FAIL. All
+  LOSS(2) @15M, gate pp1-pp4 node-exact, third A/B pair-identical
+  clean, legal consistent; 369386 resolved LOSS(2) via 30M battery
+  (b30n=16302693, third A/B pair-identical 19065173 clean).
+- 4 keys have slice logs absent on main (272644, 322347, 166805,
+  272612): known slice-missing publication pattern, flagged in
+  audit-results.json, no invariant affected.
+- Cumulative 338 done keys across 10 kits, 0 FAIL (334 LOSS(2) +
+  1 WIN(1) + 3 INDET-at-30M). Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).

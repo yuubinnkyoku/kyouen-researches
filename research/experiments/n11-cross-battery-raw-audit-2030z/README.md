@@ -103,3 +103,23 @@ run by the 2030z long-lane session. No new measurements; audit only.
   unaudited by this series (owner-session fixed audits cover
   them); left for a future addendum.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-7 (0040z, 2026-12-25 01:2xZ)
+
+- Backlog cleared: 10583 pre-takeover 13 keys (222332, 272644,
+  322347, 348583, 372475, 372476, 372477, 372480, 372486, 372487,
+  372490, 372501, 372502) and 10502 pre-takeover 12 keys (166805,
+  272612, 321947, 348522, 369374, 369378, 369380, 369386, 369387,
+  369388, 369390, 369391) audited 25/25 PASS, 0 FAIL. All LOSS(2)
+  @15M except 369386: resolved LOSS(2) via 30M battery
+  (b30n=16302693, third A/B pair-identical 19065173 clean).
+- 4 slice logs absent on main (10583: 272644, 322347; 10502:
+  166805, 272612) - known slice-missing publication pattern;
+  gate/third/legal invariants unaffected, flagged slice-missing
+  in audit-results.json.
+- Cumulative: 338 done keys across 10 kits, 0 FAIL (334 LOSS(2) +
+  1 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M lane
+  candidates, NOT resolutions).
+- audit-results.json updated: 10583 kit 21 audited keys, 10502 kit
+  15.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
