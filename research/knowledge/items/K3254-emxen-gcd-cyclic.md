@@ -26,6 +26,9 @@ relations:
   - type: related
     target: K3276
     note: "本項目から K3263 に移管した全称予想を K3276 THM-GCD-NONCYC が全称証明。E44-NOCYC（AGL(4,2) に位数 16 なし）はその正方 m=4 の場合としてアセンブリに寄与。"
+  - type: related
+    target: K3277
+    note: "E_4×E_4 = RM(1,4)・Aut = AGL(4,2)・E_3×E_6 の Aut = S_3×S_6 は thread B の K3234（grid 記法・0245z 先行）の (4,4) 行・m=3 行と一致（K3277 R5/R8 で照合・数値完全一致）。"
 artifacts:
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/README.md
   - research/experiments/emxen-gcd-cyclic-0930z-20261225/scripts/emxen_gcd_cyclic_verify.py

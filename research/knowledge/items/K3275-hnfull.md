@@ -14,6 +14,9 @@ relations:
   - type: related
     target: K3258
     note: "K3258 の観測「全 cyclic ケースで #full-cycles = |Aut|/N」の (4, 奇 n) leak 族での全称裏付け（n=3: 192・n=5: 36864 は K3258 DFS 値と一致）。一般 grid 族（S_m×S_n）への拡張は open のまま。"
+  - type: related
+    target: K3277
+    note: "(4, 奇 n) の #full = |Aut|/(4n)・単一類は thread B が扱っていない結果（K3234 は #full を扱わない）で重複なし。K3277 R4 が (4,5) で独立に #full = 36,864・|C(c0)| = 20 を機械確認。merged open: k≥3 への #full 単一類理論の拡張。"
 artifacts:
   - research/experiments/hnfull-1825z-20261225/README.md
   - research/experiments/hnfull-1825z-20261225/scripts/verify_hnfull.py

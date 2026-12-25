@@ -1,0 +1,50 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "detail": "E_m x E_n == grid(E_m,E_n) word sets for 3<=m,n<=7 (25 pairs), dim = (m-1)+(n-1)-[m even][n even] verified",
+   "name": "R1_notation_equivalence",
+   "ok": true
+  },
+  {
+   "detail": "|Aut(E3xE3)| = 72 (expect 72), full 9-cycles = 0 (expect 0), 9! = 362880 exhaustive",
+   "name": "R2_e33_brute",
+   "ok": true
+  },
+  {
+   "detail": "c(x,y)=(5,3,3) rows=cliques ok=True, row-preserving exhaustive 82944 -> |Aut|=2304 (expect 2304), #full=192 (=|Aut|/12, K3260 APP-LEAK), |C(c0)|=12 -> single class size 192 = #full",
+   "name": "R3_e34_exhaustive",
+   "ok": true
+  },
+  {
+   "detail": "raw 24576 -> 6144 distinct maps (expect 6144), family size 737280 (= 6*5!*4^5 = 737280 = |Aut|, K3234 formula = K3273 G_5), generators in Aut ok, #full = 36864 (= |Aut|/20, K3275 COR-SINGLE-CLASS), |C(c0)| = 20 -> single class size 36864 = #full",
+   "name": "R4_v4_family_45",
+   "ok": true
+  },
+  {
+   "detail": "(4,6): 6*6!*2^10 = 4,423,680 = K3256 |G_6| = K3273 |Aut| = K3234 6*n!*2^(2n-2) | (4,5): 6*5!*4^5 = 737,280 (K3234 = K3273 G_5) | (5,5): |S5xS5|*2 = 28,800 = K3255 m=5 histogram = K3234 m=n row | (3,6): |S3xS6| = 4,320 = K3254 E36-AUT = K3234 m=3 row | (4,4): |AGL(4,2)| = 322,560 = K3254/K3234 | (3,3): 72 = K3223/K3233/K3234/K3276 assembly anchor | Aut order table correspondence 3<=m,n<=8: all 36 pairs agree",
+   "name": "R5_order_arithmetic",
+   "ok": true
+  },
+  {
+   "detail": "CRT diagonal shift in Aut for 10 pairs, full mn-cycle iff gcd=1 | E2xEn doubled: n odd dim n (full), n even dim n-1 (even), n=2..6 | wreath flip-cycle witness in Aut and full 2n-cycle for n=2..6,12 (E2xEn cyclic for all n, K3222/K3225 regression; (2,4) = K3263 witness) | brute |Aut(E2xEn)|: (2,2)=24=S4, (2,3)=48, (2,4)=384 (= |C2 wreath Sn| = 2^n n!)",
+   "name": "R6_boundary_crt",
+   "ok": true
+  },
+  {
+   "detail": "K3234 Lemma 3 c(x,y) formulas verified on H: (3,5)=(2,4,1) wt4=30 | (5,5)=(4,4,1) wt4=100 | (3,9)=(2,8,1) wt4=108 | (4,4)=(7,7,7) wt4=140 | (4,5)=(3,9,3) wt4=125 | (3,4)=(5,3,3) wt4=39",
+   "name": "R7_wt4_pair_counts",
+   "ok": true
+  },
+  {
+   "detail": "relabeled E4xE4 == RM(1,4) word set: True, wt-dist {0:1,8:30,16:1}: True, AGL(4,2) membership over all 322560 affine perms: bad=0 (K3254 E44-RM = K3234 S7)",
+   "name": "R8_rm14_regression",
+   "ok": true
+  }
+ ],
+ "meta": {
+  "deterministic": true,
+  "item": "K3277",
+  "kit": "emxen-grid-reconcile-1825z-20261225"
+ }
+}

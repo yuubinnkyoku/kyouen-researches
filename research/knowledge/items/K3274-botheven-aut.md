@@ -20,6 +20,12 @@ relations:
   - type: related
     target: K3256
     note: "leak の不在の証明例: (6,8) では非対角列毎置換が行ペア語で必ず排除される（500 標本・基底語）。アフィン性（E_4 = RM(1,2)）が Aut 超過の必要条件であることの (4,·) 以外側からの裏付け。"
+  - type: related
+    target: K3234
+    note: "両偶 m,n ≥ 6 非正方の Aut = S_m×S_n は thread B K3234（0245z 先行）の generic 行（m,n ≥ 5・m ≠ n）に含まれる（K3277 R5 で照合）。"
+  - type: related
+    target: K3277
+    note: "thread A/B 重複照合の記録。"
 artifacts:
   - research/experiments/botheven-aut-1825z-20261225/README.md
   - research/experiments/botheven-aut-1825z-20261225/scripts/verify_botheven_complete.py

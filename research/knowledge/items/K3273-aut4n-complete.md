@@ -32,6 +32,12 @@ relations:
   - type: related
     target: K3275
     note: "本項目の open_questions「奇 n ≥ 7 の単一類」を K3275 HNFULL が解決: THM-HN-FULL が H_n の full 4n-cycle を [ord A = 2・τ は n-cycle・(A+I)G ≠ 0] で完全特徴づけし、COR-SINGLE-CLASS が #full(H_n) = 3·(n−1)!·4^n/2 = |H_n|/(4n)（全奇数 n ≥ 3）を全称証明。COR-RATIO の奇数側が全 n で ratio 1 に確定し leak 家族 ratio が完成形（奇 1・偶 ≥ 6 は 0）。"
+  - type: related
+    target: K3234
+    note: "本項目の G_n（leak 族）= thread B K3234（0245z 先行・grid 記法）の V4フリップ族群（Lemma 5(a)・m=4 行）と同一群。|Aut| 公式 6·n!·4^n（n 奇）/ 6·n!·2^(2n−2)（n 偶）が完全一致（(4,5) 737,280・(4,6) 4,423,680・K3277 R4/R5 で照合）。"
+  - type: related
+    target: K3277
+    note: "thread A/B 重複照合の記録。本項目は K3234 の独立再導出（leak 族の発見経路が異なる: 本項目は核列挙・K3234 は c(x,y) 定義可能性 + V4 分類）。"
 artifacts:
   - research/experiments/aut4n-complete-1825z-20261225/README.md
   - research/experiments/aut4n-complete-1825z-20261225/scripts/verify_aut4n_complete.py

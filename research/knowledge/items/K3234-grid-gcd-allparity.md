@@ -21,6 +21,9 @@ relations:
   - type: related
     target: claim-2026-12-25-0245z-oddq-grid-gcd-allparity
     note: "claim OPEN時の予告番号どおりK3234として着地。claim本文のAut記述はm=4系のV4フリップ族を欠いていた（(4,4)のみ例外と書いていた）ため、最終定理はkit READMEの完全決定に置き換えた"
+  - type: related
+    target: K3277
+    note: "2026-12-25 1825z task 5 で発見・照合: 並走 thread A（E_m×E_n 記法・K3221-K3225 + K3253-K3276）が本項目の (T) と Aut 表の各行を独立に再導出していた（K3254 (4,4)/(3,6)・K3255 正方・K3258 m 奇・K3273 (4,n) V4 族 = 本項目 Lemma 5(a)・K3274 両偶・K3276 (T)）。E_m×E_n = grid(E_m,E_n) は同一符号（K3277 R1 で語集合一致を機械確認）。数値は完全一致（(3,4) 2304・(4,5) 737,280・(4,6) 4,423,680・(5,5) 28,800・(3,3) 72）。"
 artifacts:
   - path: research/experiments/grid-gcd-allparity-0245z-20261225/README.md
     role: proof
@@ -39,5 +42,5 @@ artifacts:
   - path: research/experiments/grid-gcd-allparity-0245z-20261225/MANIFEST-dependencies.txt
     role: manifest
 evidence: "証明: kit README Lemma 1-7 + Assembly（初等・K3233/K3236の既出版補題のみ引用）。機械検証: S1-S11 ALL PASS・決定的・~170秒。独立ルート: S8重量分布（23ペア・Aut定理不使用）・S7 (4,4)語集合一致。V4族は(4,5)(4,6)で全数census・パラメトライズ4対1も機械確認（24576組→6144写像）"
-open_questions: "k≥3での偶数因子を含む一般分類（k=3はK3235が奇数全多重度で解決済み・偶数n_rを含むk=3とk≥4全多重度は未着手）。V4フリップ族のk≥3類似物（factor 4がk≥3の軸に現れる場合のPer-axis混合）は未調査"
+open_questions: "[2026-12-25 1825z task 5 補記: 並走 thread A（E_m×E_n 記法）が本項目の (T) と Aut 表の各行を独立に再導出していたことを K3277 で照合（語集合同一・数値完全一致）。k≥3 側の open はそのまま有効。] k≥3での偶数因子を含む一般分類（k=3はK3235が奇数全多重度で解決済み・偶数n_rを含むk=3とk≥4全多重度は未着手）。V4フリップ族のk≥3類似物（factor 4がk≥3の軸に現れる場合のPer-axis混合）は未調査"
 ---

@@ -23,6 +23,9 @@ relations:
   - type: related
     target: K3276
     note: "本項目の主 open「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic の全称証明」を K3276 THM-GCD-NONCYC が解決: Aut 分類の完成（K3258 THM-ODD-CLASS・K3273 AUT4N-COMPLETE・K3274 BOTHEVEN-AUT・K3255 SQAUT・K3254 E44）と K3253 GRID-CLASS をアセンブリした全称証明。本項目の CYC-OBS/DIM-OBS 36 ケースは独立 Aut-free ルートの計算証拠としての価値が残る。"
+  - type: related
+    target: K3277
+    note: "CYC-OBS（重量枚挙子妨害）と同型の重量分布ルートが thread B の K3234 S8（23 ペア・x^N+1 約数候補列挙）で先行使用されていた（K3277 で対応を記録）。LEM-CYCEQ は K3234 の冒頭の同値定義と同一。"
 artifacts:
   - research/experiments/emxen-cycobs-1300z-20261225/README.md
   - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py

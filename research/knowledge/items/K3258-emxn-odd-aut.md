@@ -32,6 +32,9 @@ relations:
   - type: related
     target: K3276
     note: "本項目の open「full-cycle 数 = |Aut|/N 観測の一般則化」を K3276 COR-SINGLE-UNIV が解決: gcd(m,n)=1 の全ケースで #full = |Aut|/(mn)・単一共役類（grid は COR-GRID・(4,奇) は K3275・(3,4)/(5,4) は APP-LEAK）。THM-ODD-CLASS は K3276 THM-GCD-NONCYC の場合 (iii) の Aut 情報源。"
+  - type: related
+    target: K3277
+    note: "THM-ODD-CLASS（m 奇）は thread B の K3234 m=3 行・generic 行と一致（K3277 照合）。E34（穿孔 RM 同型・stab=Aut）は K3234 の (3,4) 2304 と一致（K3277 R3 で行保存全列挙により独立確認・#full 192 = |Aut|/12・単一類）。"
 artifacts:
   - research/experiments/aut-emxn-odd-1045z-20261225/README.md
   - research/experiments/aut-emxn-odd-1045z-20261225/scripts/aut_emxn_odd_verify.py

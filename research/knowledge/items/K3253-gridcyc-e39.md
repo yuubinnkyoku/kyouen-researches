@@ -23,12 +23,15 @@ relations:
   - type: related
     target: K3276
     note: "本項目の GRID-CLASS が K3276 THM-GCD-NONCYC のアセンブリの核（Aut = S_m×S_n のケースを閉じる）。残る反例候補（Aut が S_m×S_n を超えるケース）は K3255（正方）と K3273（min=4 leak 族）に完全特徴づけされ、いずれも非 cyclic。"
+  - type: related
+    target: K3277
+    note: "GRID-CLASS の一般則（Aut = S_m×S_n ⟹ cyclic ⟺ gcd=1）は thread B の K3234 (T)（grid 記法・0245z 先行）と同一対象上で一致（K3277 照合）。GRID-CYC の軌道長公式は K3234 Lemma 7 の軌道数公式と同型。"
 artifacts:
   - research/experiments/gridcyc-e39-0945z-20261225/README.md
   - research/experiments/gridcyc-e39-0945z-20261225/scripts/gridcyc_e39_verify.py
   - research/experiments/gridcyc-e39-0945z-20261225/outputs/gridcyc_e39_verify.json
   - research/experiments/gridcyc-e39-0945z-20261225/outputs/gridcyc_e39_verify.log
-open_questions: "[2026-12-25 1825z 更新: E_4×E_6 は K3273 COR-NO4N で・E_6×E_6 は K3255 SQ-NOCYC で非 cyclic 確定。] [2026-12-25 1825z task 4 更新: Aut ≠ S_m×S_n のケースは正方（K3255）と min(m,n) = 4（K3273 leak 族）に完全特徴づけされ、全称予想は K3276 THM-GCD-NONCYC で全称証明済み。] [同更新: 転置つき (S_m×S_m)⋊C_2 の full-cycle 特徴づけは K3255 TRANS-CYC で完了（full m²-cycle は m=2 のみ）。"
+open_questions: "[2026-12-25 1825z 更新: E_4×E_6 は K3273 COR-NO4N で・E_6×E_6 は K3255 SQ-NOCYC で非 cyclic 確定。] [2026-12-25 1825z task 4 更新: Aut ≠ S_m×S_n のケースは正方（K3255）と 4 ∈ {m,n}（K3273 leak 族・(3,4)/(5,4) を含む）に完全特徴づけされ、全称予想は K3276 THM-GCD-NONCYC で全称証明済み。] [task 5 erratum 修正: 元記述「min(m,n) = 4」は (3,4)（min=3・|Aut| = 2304 ≠ 144 = |S_3×S_4|）に対して誤り。正しくは m = n ∨ 4 ∈ {m,n}（K3277 R3/R5 で機械確認）。] [同更新: 転置つき (S_m×S_m)⋊C_2 の full-cycle 特徴づけは K3255 TRANS-CYC で完了（full m²-cycle は m=2 のみ）。"
 date: 2026-12-25
 session: 2026-12-25 0945z fastlane（0930z セッションの続き・第2キット）
 ---
