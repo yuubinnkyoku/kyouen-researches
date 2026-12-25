@@ -436,3 +436,29 @@
   newline): 6126 kit 13, 10583 kit 56, 10502 kit 34, new
   13170 kit entry 2. Cumulative 459 done keys, 0 FAIL.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## addendum-21 (1410z, 2026-12-25 ~14:55Z)
+
+- Audited 16/16 PASS 0 FAIL: new 14204 kit entry (4 keys:
+  199727 WIN(1) @15M STOP_FIRST_WIN witness - gate 4/4 WIN
+  node-exact 5800791, third A/B pair-identical WIN 6797666
+  clean, legal 88, stop-first-win consistent; 484178/484379/
+  484570 LOSS(2) @15M standard clean); 13170 completion 7/7
+  (143353/250354/348522/453632 LOSS(2) @15M; 453644 30M battery
+  LOSS(2) b30n=15035903 third 18146176 @30M, done marker
+  capres=30000000 res15=0); 10583 completion 62/62 closed
+  battery (372481/372485/43102/263381/156891/53194 all LOSS(2)
+  @15M); 6126 218451 third-esc (gate LOSS node-exact 14825163
+  @15M, A30/B30 @30M LOSS pair-identical 17916798, legal 108).
+- verify_addendum21.py re-run on the independent audit host:
+  16/16 PASS, WIN-key 199727 stop-first-win consistent True.
+- k18cal third append-merge recurred on 6126 at the 1410z
+  re-bridge takeover (repo raw left without trailing newline
+  by the 1030z repair); merged line split, trailing newline
+  added as root-cause fix, both k18cal raws republished
+  (77235a34).
+- audit-results.json updated (indent=1, no trailing newline):
+  new 14204 kit entry 4, 13170 kit 7, 10583 kit 62, 6126 kit
+  14. Cumulative 475 done keys across 14 kits, 0 FAIL (469
+  LOSS(2) + 4 WIN(1) + 3 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

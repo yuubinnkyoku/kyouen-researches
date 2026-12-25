@@ -477,3 +477,39 @@ run by the 2030z long-lane session. No new measurements; audit only.
   LOSS(2) + 3 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 -
   60M/200M lane candidates, NOT resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-21 (1410z, 2026-12-25 ~14:55Z)
+
+- New keys published after addendum-20 audited 16/16 PASS, 0
+  FAIL across four kits:
+  - 14204 kit (new entry, 1125z battery closure keys, 4 keys):
+    199727 WIN(1) @15M - STOP_FIRST_WIN witness, gate 4/4 WIN
+    node-exact 5800791, third A/B pair-identical WIN 6797666
+    clean, legal 88, stop-first-win consistent; 484178, 484379,
+    484570 all LOSS(2) @15M standard clean.
+  - 13170 kit completion (5 keys): 143353, 250354, 348522,
+    453632 LOSS(2) @15M; 453644 30M battery LOSS(2) (gate pp1-pp4
+    INDET @15M, b1-b4 @30M node-exact 15035903, third A/B @30M
+    pair-identical 18146176 clean, legal 108, done marker
+    capres=30000000 res15=0). 13170 now fully audited 7/7.
+  - 10583 kit completion (6 keys): 372481, 372485, 43102,
+    263381, 156891, 53194 all LOSS(2) @15M standard clean.
+    10583 now fully audited 62/62 (closed battery).
+  - 6126 kit: 218451 third-escalation LOSS(2) - gate 4/4 LOSS
+    node-exact 14825163 @15M, third A/B INDET runlimit:cap @15M
+    -> A30/B30 @30M LOSS(2) pair-identical 17916798 clean,
+    legal 108. 6126 now 14/14 audited.
+- Method: per-key files fetched from main via the GitHub contents
+  API and blob-sha1-verified against fresh directory listings
+  before parsing; verify_addendum21.py re-run on the independent
+  audit host (16/16 PASS, WIN stop-first-win consistency
+  confirmed); all values match the publishing commits.
+- Finding: k18cal third append-merge recurred on 6126 at the
+  1410z re-bridge takeover (the repo raw-k18cal-third.txt was
+  left without a trailing newline by the 1030z repair); 1
+  merged line split, trailing newline added as root-cause fix,
+  both k18cal raws republished (77235a34).
+- Cumulative: 475 done keys across 14 kits, 0 FAIL (469 LOSS(2) +
+  4 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M/200M
+  lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
