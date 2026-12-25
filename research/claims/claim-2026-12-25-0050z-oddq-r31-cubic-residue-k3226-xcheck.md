@@ -1,6 +1,6 @@
 # Claim: 2026-12-25 0050z — R31 立方剰余構造同定 (K3228・computed) + K3226 主張 3・4 (929・593) の thirdparty xcheck + K3227 補題 A の E 因子特殊化の独立交叉検証
 
-## Status: OPEN
+## Status: CLOSE
 
 ## セッション
 
@@ -70,3 +70,12 @@ n11 battery レーンのファイル群には非接触。
 主張 1 は有限計算 (computed)。主張 2・3 は観察・交叉検証
 (observed) で、主張 2 の全称命題自体は K3227 (proved・別
 セッション) が担う。K 番号は仮番号扱い (AGENTS.md)。
+
+## クローズ記録
+
+push 後の fetch-back で全 19 ファイル (kit A 5・kit B 11・
+K3228・claim・log) がローカルと byte-exact 一致
+(コミット 777d8ff8 + 末尾改行修復 fed9f6ee)。両 kit の
+MANIFEST-sha256 は repo 上のファイルに対して有効
+(sha256sum -c 全 OK・スクリプト再実行 exit 0・出力
+byte-exact 再現)。クローズ。
