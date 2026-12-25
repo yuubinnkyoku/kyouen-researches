@@ -1,0 +1,60 @@
+  fac N=4: factors=1 irred=True prod=True k3265=True
+  fac N=8: factors=1 irred=True prod=True k3265=True
+  fac N=9: factors=3 irred=True prod=True k3265=True
+  fac N=12: factors=2 irred=True prod=True k3265=True
+  fac N=16: factors=1 irred=True prod=True k3265=True
+  fac N=18: factors=3 irred=True prod=True k3265=True
+  fac N=20: factors=2 irred=True prod=True k3265=True
+  fac N=24: factors=2 irred=True prod=True k3265=True
+  fac N=25: factors=3 irred=True prod=True k3265=True
+  fac N=27: factors=4 irred=True prod=True k3265=True
+  fac N=28: factors=3 irred=True prod=True k3265=True
+  fac N=32: factors=1 irred=True prod=True k3265=True
+  fac N=36: factors=3 irred=True prod=True k3265=True
+  fac N=40: factors=2 irred=True prod=True k3265=True
+  fac N=45: factors=8 irred=True prod=True k3265=True
+  fac N=48: factors=2 irred=True prod=True k3265=True
+  fac N=49: factors=5 irred=True prod=True k3265=True
+  fac N=50: factors=3 irred=True prod=True k3265=True
+  fac N=54: factors=4 irred=True prod=True k3265=True
+  fac N=56: factors=3 irred=True prod=True k3265=True
+  fac N=60: factors=5 irred=True prod=True k3265=True
+  fac N=63: factors=13 irred=True prod=True k3265=n/a
+  fac N=64: factors=1 irred=True prod=True k3265=True
+  fac N=72: factors=3 irred=True prod=True k3265=True
+  fac N=75: factors=8 irred=True prod=True k3265=True
+  fac N=80: factors=2 irred=True prod=True k3265=True
+  fac N=81: factors=5 irred=True prod=True k3265=True
+  fac N=84: factors=6 irred=True prod=True k3265=True
+  fac N=90: factors=8 irred=True prod=True k3265=True
+  fac N=96: factors=2 irred=True prod=True k3265=True
+  fac N=98: factors=5 irred=True prod=True k3265=True
+  fac N=100: factors=3 irred=True prod=True k3265=True
+  fac N=108: factors=4 irred=True prod=True k3265=True
+  fac N=112: factors=3 irred=True prod=True k3265=True
+  fac N=120: factors=5 irred=True prod=True k3265=True
+  fac N=121: factors=3 irred=True prod=True k3265=True
+  fac N=128: factors=1 irred=True prod=True k3265=n/a
+  fac N=135: factors=11 irred=True prod=True k3265=n/a
+  fac N=140: factors=6 irred=True prod=True k3265=n/a
+  fac N=144: factors=3 irred=True prod=True k3265=n/a
+[PASS] fac_verify
+  coverage: bound=43 listed=43 d21_22=7 k3265=36 equal=True
+[PASS] coverage_check
+  a2lem N=12 g=0x11: lem=True (e=4) enum_A2=12 expected=True PASS
+  a2lem N=16 g=0x101: lem=True (e=8) enum_A2=8 expected=True PASS
+  a2lem N=16 g=0xf0f: lem=False (e=None) enum_A2=0 expected=False PASS
+  a2lem N=9 g=0x9: lem=True (e=3) enum_A2=9 expected=True PASS
+  a2lem N=9 g=0x49: lem=False (e=None) enum_A2=0 expected=False PASS
+  a2lem N=10 g=0x5: lem=True (e=2) enum_A2=20 expected=True PASS
+[PASS] a2lem_check
+  (3,21) N=63 k=22 cands=168 a2pos=0 matches=0 minw=6 PASS
+  (4,20) N=80 k=21 cands=4 a2pos=0 matches=0 minw=8 PASS
+  (6,18) N=108 k=21 cands=6 a2pos=0 matches=0 minw=12 PASS
+  (8,16) N=128 k=21 cands=1 a2pos=0 matches=0 minw=16 PASS
+  (9,15) N=135 k=22 cands=15 a2pos=0 matches=0 minw=18 PASS
+  (10,14) N=140 k=21 cands=47 a2pos=0 matches=0 minw=20 PASS
+  (12,12) N=144 k=21 cands=23 a2pos=0 matches=0 minw=24 PASS
+[PASS] sweep_d21_22
+  k3265cands: 36/36 cases match
+[PASS] k3265_cands_recheck

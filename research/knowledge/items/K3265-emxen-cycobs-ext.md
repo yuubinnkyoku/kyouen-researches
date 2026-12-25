@@ -14,12 +14,19 @@ relations:
   - type: related
     target: K3254
     note: "K3254 の積 cyclic 分類の gcd > 1 側を dim ≤ 20 で完全化: 36 ケースすべて非 cyclic（m,n ≥ 3）+ K3225 の m=2 全称定理（cyclic）により、gcd > 1 ∧ dim ≤ 20 で「cyclic ⟺ min(m,n) = 2」が確定。"
+  - type: related
+    target: K3266
+    note: "本項目の open_questions「dim ≥ 21 のケース」は K3266（emxen-cycobs-d21d22）で解決: dim 21/22 の 7 ケース（(3,21)・(4,20)・(6,18)・(8,16)・(9,15)・(10,14)・(12,12)）が全 264 候補との W 比較で非 cyclic と確定し、掃引が dim ≤ 22（43 ケース）に拡張。A2-LEM（A_2 > 0 ⟺ ∃ e | N, e < N: g | x^e+1）も K3266 で確立。本項目の 36 ケースの候補数は K3266 検証器の derive-from-scratch FAC から 36/36 再現（独立アンカー）。"
 artifacts:
   - research/experiments/emxen-cycobs-ext-1300z-20261225/README.md
   - research/experiments/emxen-cycobs-ext-1300z-20261225/scripts/emxen_cycobs_ext_verify.py
   - research/experiments/emxen-cycobs-ext-1300z-20261225/outputs/emxen_cycobs_ext_verify.json
   - research/experiments/emxen-cycobs-ext-1300z-20261225/outputs/emxen_cycobs_ext_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 20 の全 36 ケースまで計算証拠・一般論なし）。残る未掃引: dim ≥ 21 のケース（(4,20)・(6,18)・(8,16)・(10,14)・(12,12) など・候補数 × 2^21 語の重量枚挙子計算・推定数分オーダー・(10,14) は Φ_35 の EDF 追加が必要）。CYC-OBS が inconclusive になるケース（候補の W 一致・非同値）の探索。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
+  - research/experiments/emxen-cycobs-d21d22-1300z-20261225/README.md
+  - research/experiments/emxen-cycobs-d21d22-1300z-20261225/scripts/emxen_cycobs_d21d22_verify.py
+  - research/experiments/emxen-cycobs-d21d22-1300z-20261225/outputs/emxen_cycobs_d21d22_verify.json
+  - research/experiments/emxen-cycobs-d21d22-1300z-20261225/outputs/emxen_cycobs_d21d22_verify.log
+open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 22 の全 43 ケースまで計算証拠が揃い・K3266 で掃引完了。一般論なし。CYC-OBS の一般化には W_{E_m×E_n} と repeated-root cyclic 符号の重量枚挙子の一般比較が必要）。残る未掃引: dim ≥ 23 のケース（dim 23 は (4,22)・(6,20)・(8,18)・(10,16)・(12,14)・(5,20)・(10,15)・dim 24 は (13,13) のみ・(13,13) は N=169 で Φ_13/Φ_169 の EDF が必要）。CYC-OBS が inconclusive になるケース（候補の重量枚挙子が一致するが非同値）の探索。|Aut(E_4×E_6)| の完全同定（K3256 から継続・G_6 = 4,423,680 は下界）。"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane
 ---
@@ -29,6 +36,11 @@ session: 2026-12-25 1300z fastlane
 （K番号について: K3264 は並走 1315z（evhol）が取得済みだったため
 （search_commits で確認・当方の出版前）、本項目は **K3265** として
 出版（K3265 は search_commits で空き確認済み）。）
+
+（2026-12-25 同日更新: open_questions の dim ≥ 21 のケースは K3266
+emxen-cycobs-d21d22 で解決。dim 21/22 の 7 ケースが全 264 候補との
+W 比較で非 cyclic と確定し、掃引は dim ≤ 22（43 ケース）に拡張。
+A2-LEM も K3266 で確立。）
 
 ## 主張
 
@@ -76,6 +88,7 @@ session: 2026-12-25 1300z fastlane
 5. **境界の確定した有限陈述**: gcd(m,n) > 1 かつ dim ≤ 20 の全ケースで
    **E_m×E_n が cyclic 同値 ⟺ min(m,n) = 2**。
    ⟸ は K3225 全称定理（無条件）・⟹ は本掃引 36 ケース。
+   （2026-12-25 更新: K3266 により dim ≤ 22 の 43 ケースに拡張。）
 
 ## 検証（computed・有限完全・決定的）
 
