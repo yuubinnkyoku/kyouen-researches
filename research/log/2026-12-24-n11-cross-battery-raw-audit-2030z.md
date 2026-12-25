@@ -748,3 +748,16 @@
   fetch re-verification resolved it, corrections applied
   against fresh state. Totals unchanged (567/561/
   557+5+5, 0 FAIL). 11x11 UNKNOWN, verdicts not consumed.
+
+## addendum-31 (2200z, 2026-12-25 ~23:05Z)
+
+- 14497 ck5 keys 490228 + 490256 audited 2/2 PASS (both
+  r3 cold re-measures of the reset-lost keys): 490228
+  LOSS(2) @15M standard (gate 4/4 7,206,460, third A/B
+  8,585,345, legal 111); 490256 LOSS(2) @15M third-esc
+  (gate 4/4 14,710,919, third A/B INDET 15,000,001 ->
+  A30/B30 @30M 17,441,873 pair-identical, legal 115).
+  8/8 blob-sha verified. 14497 k18cal 4th-host START
+  (22:14:03Z) verified pin-exact. Ledger: 14497 35->37,
+  totals 569/563/559+5+5, 0 FAIL. 11x11 UNKNOWN,
+  verdicts not consumed.

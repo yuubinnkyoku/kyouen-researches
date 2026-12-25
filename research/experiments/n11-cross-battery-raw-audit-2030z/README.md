@@ -949,3 +949,32 @@ run by the 2030z long-lane session. No new measurements; audit only.
   + 5 WIN(1) + 5 INDET-at-30M, 0 FAIL.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-31 (2200z, 2026-12-25 ~23:05Z)
+
+- 14497 ck5 (92a96345, 22:37:26Z) new keys audited 2/2
+  PASS - both are runner r3 cold re-measurements of the
+  keys lost unpublished in the ~22:07Z env reset:
+  - 490228 LOSS(2) @15M standard clean - gate pp1-4 4/4
+    node-exact gn=7,206,460; third A/B pair-identical
+    tn=8,585,345 @15M clean; legal 111, key range
+    1152921504648790016:134217730 matches worklist; done
+    capres=15000000 res15=2 (22:33:06Z).
+  - 490256 LOSS(2) @15M third-escalation - gate pp1-4 4/4
+    node-exact gn=14,710,919 result=2; third A/B @15M
+    INDET 15,000,001 runlimit:cap -> A30/B30 @30M
+    pair-identical 17,441,873 clean; legal 115, key range
+    1152921504644595712:134217730 matches worklist; done
+    capres=15000000 res15=2 (22:34:41Z). 4th third-esc key
+    of this kit (458154/490079/490288 precedent).
+- 8/8 files (done/gate/third/legal x 2) git-blob-sha1
+  verified vs fresh listing.
+- 14497 k18cal post-reset START (22:14:03Z, 4th host)
+  also verified in this session: all gate rows node-exact
+  2,794,769, all third rows 3,206,199 / ttOv 66,792
+  pin-exact (9 START brackets total in the raw).
+- audit-results.json updated: 14497 kit 35->37, totals
+  569 records / 563 unique / 559 LOSS(2) + 5 WIN(1) + 5
+  INDET-at-30M, 0 FAIL.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
