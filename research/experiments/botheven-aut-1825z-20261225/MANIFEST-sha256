@@ -1,0 +1,23 @@
+# MANIFEST-sha256 — botheven-aut-1825z-20261225
+# determinism: verify_botheven_complete.py rerun byte-identical log across 2 runs from different cwds;
+#   JSON byte-identical except meta.elapsed_sec
+# verification: 8/8 checks ALL PASS (~1s, stdlib only, deterministic)
+#   code_invariants ((6,8),(6,10),(8,10),(8,12),(6,12) full enumeration dim<=17:
+#     min class = column pairs set-exact, wt-2n class = row pairs + v-t0 set-exact,
+#     (|u|,|v|) weight-solution structure, column-weight profile separation),
+#   arith_histogram ((6,18) tie t0=6, (10,14) no tie: class counts and solution structure),
+#   spine_stars (Bron-Kerbosch full maximal clique enumeration n<=12: (n-1)-cliques = stars exactly,
+#     S_a cap S_b = {R_ab}, supp(R_ab) & supp(R_ac) = column a, share-size formula),
+#   kernel_reduction (2-subset action faithfulness S_6/S_8 exhaustive, j-independence implication
+#     300 samples, 500 non-diagonal column-wise samples all fail on a row pair),
+#   diagonal_membership ((6,8) all 720 sigma x basis words, (8,10) 2000 samples, grid generators),
+#   tie_case ((6,12) wt-24 class = 15 row pairs + 495 v-quads set-exact, profile separation,
+#     image of row pair lands in row pairs),
+#   m4_contrast ((4,6) non-diagonal column-wise affine translation in Aut = K3273 leak,
+#     (6,8) non-diagonal column-wise out of Aut, order contrasts, K3221 (4,6) hist regression,
+#     K3273 |G_8| formula regression),
+#   published_regression (|Aut| = m! n! closed forms 5 cases, K3258 (7,8), K3255 square contrast)
+db1040c56ee74c600de89d5e1ef163e2683ca52d523fd7d19909deb8ac2c2b23  README.md
+75808c0da168d8c07d48bd2ad228f2ed97e7ba81015a1d39c1e605b012c303d6  scripts/verify_botheven_complete.py
+71bcfdc7b753ab6aeeafd1e887e6c11c7cdd5169040ff3b663e27545560a0826  outputs/botheven_complete_verify.json
+e0c2a72d4b1f1aa835dfc1e7c6d2d2f86744e573f62fea1fb83827cd6c99180a  outputs/botheven_complete_verify.log

@@ -26,12 +26,15 @@ relations:
   - type: related
     target: K3255
     note: "正方側 Aut(E_m×E_m) = (S_m×S_m)⋊C_2（m≠4）との対比で、(4,n) 非正方では Aut = H_n/G_n（S_4×S_n を超えるが (S_4×S_n)⋊C_2 とは異なる拡大・転置対称性なし）という第三の形を確定。"
+  - type: related
+    target: K3274
+    note: "本項目の open_questions「両側偶 m,n ≥ 6 非正方の Aut 分類」を K3274 BOTHEVEN-AUT が解決（Aut = S_m×S_n・非正方分類完成）。m=4 では E_4 = RM(1,2) のアフィン性が列毎並進を吸収して核が巨大化（本項目の G_n/H_n）するのに対し、m ≥ 6 では E_m がアフィンでなく重量 2n クラスの行ペア語が核の対角性を強制する機構の対比。"
 artifacts:
   - research/experiments/aut4n-complete-1825z-20261225/README.md
   - research/experiments/aut4n-complete-1825z-20261225/scripts/verify_aut4n_complete.py
   - research/experiments/aut4n-complete-1825z-20261225/outputs/aut4n_complete_verify.json
   - research/experiments/aut4n-complete-1825z-20261225/outputs/aut4n_complete_verify.log
-open_questions: "奇 n ≥ 7 で #full(H_n) = |H_n|/(4n)（単一類・EQUAL-CHAR (i)+(ii) の H_n での充足）か（n=3,5 は確認済み・n ≥ 7 の R 上推移性と μ 全射は未検査）。両側偶・非正方で m,n ≥ 6 の Aut 完全分類（(6,8) 型・K3258 残 open・両側アフィンでないため本項目の機構は直接適用できない）。n=4（E_4×E_4・正方）は K3255/K3254 領域のまま。E_4×E_n の重量 16 クラス（n=8 の 454 語など）の構造が 11×11 探索の枝刈りに効くか（構造補題の長期レーンへの接続）。"
+open_questions: "奇 n ≥ 7 で #full(H_n) = |H_n|/(4n)（単一類・EQUAL-CHAR (i)+(ii) の H_n での充足）か（n=3,5 は確認済み・n ≥ 7 の R 上推移性と μ 全射は未検査）。[2026-12-25 1825z task 2 更新: 両側偶・非正方で m,n ≥ 6 の Aut 完全分類は K3274 BOTHEVEN-AUT で解決（Aut = S_m×S_n・非正方分類が完成）。] n=4（E_4×E_4・正方）は K3255/K3254 領域のまま。E_4×E_n の重量 16 クラス（n=8 の 454 語など）の構造が 11×11 探索の枝刈りに効くか（構造補題の長期レーンへの接続）。"
 date: 2026-12-25
 session: 2026-12-25 1825z fastlane
 ---
@@ -108,6 +111,6 @@ Aut ↠ S_n。
 
 THM 1-3 は全称証明（初等・紙）。機械は n ∈ {3,5,6,7,8} の有限
 アンカー（核完全列挙・576 対 compatibility 完全・脊柱クリーク完全・
-no-4n-cycle n=6,8 完全）。n ≥ 9 は紙証明のみ。奇 n ≥ 7 の単一類・
-両側偶 m,n ≥ 6 非正方の Aut は open。11×11 空盤の勝敗 UNKNOWN は
-不変・verdicts は不消費。
+no-4n-cycle n=6,8 完全）。n ≥ 9 は紙証明のみ。奇 n ≥ 7 の単一類は
+open。両側偶 m,n ≥ 6 非正方の Aut は K3274 で解決済み（task 2）。
+11×11 空盤の勝敗 UNKNOWN は不変・verdicts は不消費。
