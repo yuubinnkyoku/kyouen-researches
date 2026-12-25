@@ -900,3 +900,52 @@ run by the 2030z long-lane session. No new measurements; audit only.
   INDET-at-30M, 0 FAIL.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-30 (2200z, 2026-12-25 ~22:55Z)
+
+- Independent cross-check of the 9 owner verdict CSVs not
+  previously re-parsed by this audit (12741: addendum-27
+  note; 9496: addendum-24; 6126/7118/14497/11038 have no
+  CSV yet - unclosed). Method: CSV re-parsed (CRLF) and
+  compared row-by-row against the ledger per-key records
+  under the battery (b30n) / third-esc / indet30 / supp60
+  flag conventions.
+- Results: 10583 62/62, 12255 62/62, 9498 62/62 (includes
+  the 4 addendum-28 keys), 11309 21/21, 13170 7/7, 7626
+  46/47 exact - all owner CSV claims confirmed. The
+  non-exact rows: 10502 56 rows = 54 exact + 369389
+  (supp60-third consistent: tv=2 @60M tn=54,943,827 ==
+  flag) + 369395 (the documented raw-less key of
+  addendum-23; row values match that documentation);
+  12146 62 rows = 61 exact + 392250 (ledger typo, below);
+  14204 4 rows = 3 exact + 484570 (ledger convention gap,
+  below); 7626's 1 non-exact row 274960 (missing battery
+  flag, below).
+- 3 ledger metadata corrections (each re-verified against
+  the raws; verdicts unaffected, all LOSS(2) already
+  counted):
+  - 392250 (12146): gn 3,584,444 -> 3,580,444 (gate raw
+    pp1-4 4/4 node-exact 3,580,444; the CSV was correct,
+    the ledger had the typo).
+  - 274960 (7626): f -> b30n=16,233,844 (cap/ta already
+    30M on main; done capres=30000000 res15=0; gate pp1-4
+    @15M INDET cap-exact, b1-b4 @30M node-exact
+    16,233,844, third A/B @30M pair-identical 19,584,594
+    clean; battery convention as 218234/218583/53162).
+  - 484570 (14204): ta 15M -> 30M, f -> third-esc (third
+    A/B @15M INDET 15,000,001 runlimit:cap -> A30/B30
+    @30M pair-identical 15,236,869 clean; gate @15M
+    resolved 12,844,705; convention as 458154/490079).
+- Stale-read note: one intermediate JSON fetch during this
+  cross-check served a stale copy (274960 appeared with
+  cap/ta 15M; fresh fetches confirm 30M, matching the
+  7626 CSV and raws) - same class as the stale directory
+  listings noted in addendum-23. All published
+  corrections above were applied against a fresh fetch
+  with round-trip and anchor checks.
+- audit-results.json updated with the 3 corrected records
+  (flagged gn-fix-addendum-30 / addendum-30-fix). Verdict
+  totals unchanged: 567 records / 561 unique / 557 LOSS(2)
+  + 5 WIN(1) + 5 INDET-at-30M, 0 FAIL.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

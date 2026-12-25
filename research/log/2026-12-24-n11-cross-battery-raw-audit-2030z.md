@@ -728,3 +728,23 @@
   re-polled: no change. Ledger: 14497 34->35, totals 567
   records / 561 unique / 0 FAIL. 11x11 UNKNOWN, verdicts
   not consumed.
+
+## addendum-30 (2200z, 2026-12-25 ~22:55Z)
+
+- 9 unchecked owner verdict CSVs independently
+  cross-checked vs ledger (CRLF re-parse; battery/third-
+  esc/indet30/supp60 conventions): 10583 62/62, 12255
+  62/62, 9498 62/62, 11309 21/21, 13170 7/7, 7626 46/47
+  exact - owner claims confirmed. Non-exact rows all
+  explained: 10502 54+369389(supp60-consistent)+
+  369395(documented raw-less); 12146 61+392250; 14204
+  3+484570; 7626 274960.
+- 3 raw-verified ledger metadata fixes (verdicts
+  unaffected): 392250 gn 3,584,444->3,580,444 (ledger
+  typo); 274960 f+=b30n=16,233,844 (battery convention;
+  cap/ta already 30M); 484570 ta 15M->30M + third-esc
+  (A30/B30 @30M 15,236,869). One stale JSON fetch observed
+  mid-check (274960 showed 15M; fresh = 30M) - fresh-
+  fetch re-verification resolved it, corrections applied
+  against fresh state. Totals unchanged (567/561/
+  557+5+5, 0 FAIL). 11x11 UNKNOWN, verdicts not consumed.
