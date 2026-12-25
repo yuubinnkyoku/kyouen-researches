@@ -28,6 +28,23 @@ K3269 open_questions の残る 3 ケースを掃引して gcd>1 境界を 61/61 
 が「emxen lanes left to parallel sessions」と明記済み。11x11 空盤 UNKNOWN
 不変・verdicts 不消費。
 
+
+## takeover (2026-12-25 2100z fastlane)
+
+- **status: OPEN (2100z takeover)**
+- 1725z session: claim OPEN 後 3.5 時間以上 main への反映なし → orphan と判定し
+  2100z fastlane が takeover（repo 慣例: 75-95 分以上の沈黙で orphan）。
+- 状況変化の開示: K3276 THM-GCD-NONCYC (1825z) が「m,n≥3 ∧ gcd>1 ⟹ E_m×E_n
+  非 cyclic」を全称証明済み。本 claim (3) の有限境界陈述は定理の系となった。
+  残る価値: (a) CYC-OBS（重量枚挙子・Aut-free）独立ルートによる重い 3 ケース
+  の計算確認（K3276 open_questions が独立ルートの価値を明記） (b) A78-LEM
+  （A56-LEM の w≥7 拡張・新規全称補題）の 673 符号バッテリー有限検証
+  (c) 重い 3 ケースの全候補 first_diff_w 分布（PRUNE-YIELD 拡大）
+  (d) claim 閉鎖。
+- 2100z 実行計画: A2→A34→A56 プリフィルタ・カスケード（kill 候補は
+  first_diff_w ≤ 6 が確定し全候補分布が導出できる）+ 生存者全語 2^25 列挙
+  （packed bulk-popcount 路）+ A78-LEM バッテリー（K3269 kit 再利用）。
+
 ## 結果（CLOSE 時点）
 
 - (進行中)
