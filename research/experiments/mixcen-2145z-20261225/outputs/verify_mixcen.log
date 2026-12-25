@@ -1,0 +1,53 @@
+mixcen verify start
+  mixcen (3, 4): min=4/4 words=3/3 M*=4 OK
+  mixcen (5, 4): min=4/4 words=5/5 M*=12 OK
+  mixcen (3, 4, 4): min=16/16 words=3/3 M*=16 OK
+  mixcen (4, 6): min=8/8 words=15/15 M*=8 OK
+  mixcen (4, 4, 6): min=32/32 words=15/15 M*=32 OK
+  mixcen (6, 6, 3): min=36/36 words=33/33 M*=36 OK
+  mixcen (3, 6, 5): min=18/18 words=5/5 M*=54 OK
+  mixcen (4, 6, 8): min=48/48 words=28/28 M*=96 OK
+  mixcen (6, 6, 5): min=36/36 words=5/5 M*=108 OK
+  mixcen (5, 6, 5): min=30/30 words=10/10 M*=90 OK
+  mixcen (8, 6, 5): min=48/48 words=5/5 M*=144 OK
+  mixcen (3, 8, 5): min=24/24 words=5/5 M*=72 OK
+  mixcen (3, 10, 5): min=30/30 words=50/50 M*=90 OK
+  mixcen (6, 10, 3): min=36/36 words=45/45 M*=108 OK
+  mixcen (3, 3, 6): min=18/18 words=21/21 M*=18 OK
+  mixcen (3, 6, 7): min=18/18 words=7/7 M*=90 OK
+  mixcen (3, 5, 6, 8): min=144/144 words=5/5 M*=432 OK
+  mixcen (3, 3, 3, 6): min=54/54 words=24/24 M*=54 OK
+  mixcen (3, 3, 6, 6): min=108/108 words=36/36 M*=108 OK
+  mixcen (3, 3, 5, 6): min=54/54 words=5/5 M*=162 OK
+  mixcen (3, 5, 6, 10): min=180/180 words=50/50 M*=540 OK
+  mixcen (3, 3, 7, 6): min=54/54 words=7/7 M*=270 OK
+  mixcen (5, 5, 6, 8): min=240/240 words=10/10 M*=720 OK
+  mixcen (3, 3, 3, 4): min=36/36 words=9/9 M*=36 OK
+  mixcen (3, 3, 4, 4): min=48/48 words=6/6 M*=48 OK
+  mixcen (3, 4, 5, 6): min=72/72 words=5/5 M*=216 OK
+  mixcen (3, 7, 6, 6): min=108/108 words=7/7 M*=540 OK
+  mixcen (5, 5, 4, 6): min=120/120 words=10/10 M*=360 OK
+  mixcen (4, 4, 4, 6): min=128/128 words=15/15 M*=128 OK
+  mixcen (6, 6, 6, 3): min=216/216 words=48/48 M*=216 OK
+  mixcen (3, 4, 4, 4): min=64/64 words=3/3 M*=64 OK
+  mixcen (4, 4, 4, 4): min=128/128 words=510/510 M*=0 OK
+  mixcen: 32 cases 1584544 words OK
+  all4cen (4, 4): min=8/8/8 words=30/30/30 OK
+  all4cen (4, 4, 4): min=32/32/32 words=126/126/126 OK
+  all4cen (4, 4, 4, 4): min=128/128/128 words=510/510/510 OK
+  all4cen: 3 cases OK
+  oddreg (3, 3): min=4/4 words=9/9 OK
+  oddreg (3, 5): min=6/6 words=25/25 OK
+  oddreg (5, 5): min=8/8 words=25/25 OK
+  oddreg (3, 3, 3): min=12/12 words=27/27 OK
+  oddreg (3, 3, 5): min=18/18 words=40/40 OK
+  oddreg (3, 5, 5): min=24/24 words=25/25 OK
+  oddreg (3, 5, 7): min=30/30 words=56/56 OK
+  oddreg (5, 5, 7): min=50/50 words=91/91 OK
+  oddreg (3, 3, 3, 3): min=36/36 words=54/54 OK
+  oddreg (3, 3, 3, 5): min=54/54 words=55/55 OK
+  oddreg (3, 3, 5, 5): min=72/72 words=25/25 OK
+  oddreg (3, 3, 3, 3, 3): min=108/108 words=90/90 OK
+  oddreg: 12 cases OK
+  obsreg4 (4,4,4,4): M*=0 min=128 words=510 hand=510 OK
+  obsreg4: OK

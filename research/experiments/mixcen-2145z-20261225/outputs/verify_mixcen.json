@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "all4cen": {
+   "detail": {
+    "n_cases": 3
+   },
+   "pass": true
+  },
+  "mixcen": {
+   "detail": {
+    "n_cases": 32,
+    "n_words": 1584544
+   },
+   "pass": true
+  },
+  "obsreg4": {
+   "detail": {
+    "n_cases": 1
+   },
+   "pass": true
+  },
+  "oddreg": {
+   "detail": {
+    "n_cases": 12
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 11.42,
+  "k_numbers": [
+   "K3293 (new)",
+   "K3290 (GENMIN/ODDCEN, generalized with kernel correction)",
+   "K3292 (COR-HAD, count derived)",
+   "K3289 (OBS-E4-HAD 510, derived)"
+  ],
+  "kit": "mixcen-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}
