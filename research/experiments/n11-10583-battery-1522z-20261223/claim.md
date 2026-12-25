@@ -96,3 +96,15 @@ Orphan measurement takeover by the 1235z long-term-lane host:
   1,825,665 / ttOverwrites 66,792).
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (1235z, scope extension disclosed)
+
+After ck47 (62/62 raws complete) the 0950z host remained silent; the 1235z
+host extended the takeover to the full bridge + closure: 57 done keys'
+done/gate/third raws bridged from main (blob-sha1 spot-verified), closure
+scripts bridged blob-exact (merge_raw dda5d8ad / build_verdict 0abb9d49 /
+audit ff349673), merge 264 gate / 128 third rows, build_verdict 62 rows
+0 mismatches, fixed audit 62/62 PASS 0 FAIL, k18cal END PASS 13:33:42Z
+(pins reproduced). Battery outcome: 62/62 LOSS(2), zero WIN witnesses,
+STOP_AT_WIN never triggered. Class verdict NOT adjudicated (chain-owner
+only); 11x11 UNKNOWN; verdicts not consumed.
