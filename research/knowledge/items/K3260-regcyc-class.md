@@ -3,7 +3,7 @@ id: K3260-regcyc-class
 kind: theorem-package
 status: proved
 topics: permutation-group, conjugacy-class, full-cycle, regular-cyclic-subgroup, normalizer, multiplier-map, orbit-counting, alternating-group, zolotarev, holomorph, grid-group, product-code, automorphism-group
-aliases: [regular cyclic subgroup classification, REG-CYC-CLASS, THM-COUNT formula #full = (|G|/N) sum phi(N)/|im mu|, THM-EQUAL-CHAR equality iff transitive on R and mu surjective, LEM-MU multiplier homomorphism, COR-GRID structural rederivation of GRID-CYC count, COR-ALTN A_N has exactly 2 full-cycle classes, E_N even multipliers, E_9 = U(9) all multipliers even, Hol(C_9) contained in A_9, Hol(C_8) two normal regular cyclic subgroups ratio 2, Hol(C_9) compound defect ratio 3, COR-POW c^a conjugate iff a in im mu, APP-LEAK (3,4) structural certificate 48 subgroups single orbit mu surjective]
+aliases: [regular cyclic subgroup classification, REG-CYC-CLASS, THM-COUNT formula #full = (|G|/N) sum phi(N)/|im mu|, THM-EQUAL-CHAR equality iff transitive on R and mu surjective, LEM-MU multiplier homomorphism, COR-GRID structural rederivation of GRID-CYC count, COR-ALTN A_N has exactly 2 full-cycle classes, E_N even multipliers, E_9 = U(9) all multipliers even, Hol(C_9) contained in A_9, Hol(C_8) two normal regular cyclic subgroups ratio 2, Hol(C_9) compound defect ratio 3, COR-POW c^a conjugate iff a in im mu, APP-LEAK (3,4) structural certificate 48 subgroups single orbit mu surjective, APP-LEAK (5,4) structural certificate 4608 subgroups single orbit mu surjective U(20)]
 relations:
   - type: resolves-open
     target: K3259
@@ -13,13 +13,17 @@ relations:
     note: "COR-GRID: gcd(m,n)=1 の grid 群が (i)+(ii) を満たすこと（m-cycle/n-cycle 共役一意性 + CRT による U(m)×U(n) ≅ U(mn) 全射）から #full = (m−1)!(n−1)!・単一類を構造的に再導出。K3253 GRID-CYC の直接計数と独立なルートで同一値。"
   - type: related
     target: K3258
-    note: "leak 例外 (3,4) Aut（2304・N=12）の #full = 192 = |Aut|/N 単一類を (i) R 48 部分群単一軌道 + (ii) im μ = U(12) の2検査で構造認証（K3259 の共役閉包直接計算と独立）。大きな Aut（(5,4) 737280 等）でも構造記述があれば (i)+(ii) だけで等号認証できるテンプレートを提供。"
+    note: "leak 例外 (3,4) Aut（2304・N=12）の #full = 192 = |Aut|/N 単一類を (i) R 48 部分群単一軌道 + (ii) im μ = U(12) の2検査で構造認証（K3259 の共役閉包直接計算と独立）。大きな Aut でも構造記述があれば (i)+(ii) だけで等号認証できるテンプレートを提供。(5,4)（737280・N=20）への適用は 2026-12-25 1300z leak54 kit で完了（(i) R 4608 単一軌道 + (ii) im μ = U(20)・全要素収集 DFS による共役閉包直接計算とも一致）。"
 artifacts:
   - research/experiments/regcyc-class-1300z-20261225/README.md
   - research/experiments/regcyc-class-1300z-20261225/scripts/regcyc_class_verify.py
   - research/experiments/regcyc-class-1300z-20261225/outputs/regcyc_class_verify.json
   - research/experiments/regcyc-class-1300z-20261225/outputs/regcyc_class_verify.log
-open_questions: "leak 家族 Aut(E_m×E_4) m≥7 と Aut(E_4×E_6) で ratio = #full/(|Aut|/N) が 1 を超えるか（EQUAL-CHAR の (i)/(ii) のどちらが破れるか・構造記述からの判定）。E_N（偶乗数群）の合成数 N での符号閉公式（Lerch 型・機械範囲は N ≤ 9・素数は Zolotarev）。#orbits ≥ 3 の例の探索（Hol(C_N) の N ≥ 10・一般の推移群での多軌道の組合せ論）。APP-LEAK テンプレートの (5,4) への直接適用（Aut の構造記述から (i)+(ii) を検査すれば 36864 個の full cycle 列挙なしで単一類が証明できるはず）。"
+  - research/experiments/leak54-singleclass-1300z-20261225/README.md
+  - research/experiments/leak54-singleclass-1300z-20261225/scripts/leak54_singleclass_verify.py
+  - research/experiments/leak54-singleclass-1300z-20261225/outputs/leak54_singleclass_verify.json
+  - research/experiments/leak54-singleclass-1300z-20261225/outputs/leak54_singleclass_verify.log
+open_questions: "leak 家族 Aut(E_m×E_4) m≥7 と Aut(E_4×E_6) で ratio = #full/(|Aut|/N) が 1 を超えるか（EQUAL-CHAR の (i)/(ii) のどちらが破れるか・構造記述からの判定）。E_N（偶乗数群）の合成数 N での符号閉公式（Lerch 型・機械範囲は N ≤ 9・素数は Zolotarev）。#orbits ≥ 3 の例の探索（Hol(C_N) の N ≥ 10・一般の推移群での多軌道の組合せ論）。[2026-12-25 1300z 更新: APP-LEAK テンプレートの (5,4) 直接適用は leak54 kit で完了（(i) R 4608 単一軌道 + (ii) im μ = U(20) で単一類・#full = 36864 を full cycle 列挙なしに構造認証・全要素収集による直接計算とも一致）。]"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane
 ---
@@ -58,6 +62,10 @@ G を N 点上の置換群・c ∈ G を full N-cycle とする。
 8. **APP-LEAK**: (3,4) leak Aut（2304）は (i) R=48 単一軌道 +
    (ii) im μ = U(12) だけで単一類・192 = 2304/12 が従う
    （K3259 共役閉包計算と独立な構造証明書・大きな Aut への認証テンプレート）。
+   (5,4) leak Aut（737280・N=20）への適用は 2026-12-25 1300z
+   leak54-singleclass kit で完了: (i) R=4608 単一軌道 + (ii) im μ = U(20)
+   だけで単一類・36864 = 737280/20 が従い、全要素収集 DFS による
+   共役閉包直接計算（= 36864 全体）と一致。
 
 ## 検証（computed・有限完全・決定的）
 
@@ -72,10 +80,17 @@ THM-COUNT を直接類列挙と完全照合（軌道ごとの類数・合計・�
 stab 構造認証・grid 再導出・K3259 回帰（C_6 2>1・C_8 4>1・D_6 2=2・
 grid(3,5) 48・stab 192）すべて一致。
 
+2026-12-25 1300z 追試（leak54-singleclass kit・5 checks ALL PASS・
+約 31 秒・決定的）: (5,4) の EQUAL-CHAR 適用（(i)+(ii) の2検査で
+単一類・#full = 36864 を構造認証）と全要素収集 DFS による共役閉包
+直接計算の一致・(3,4) 回帰（2304/192・R 48・U(12)）。
+
 ## エピステミック状態
 
 (1)〜(8) は全称証明（紙・初等群論）。機械は 22 群の有限アンカー
 （A_9 は 181440 元の全列挙を含む）。Hol(C_8)/Hol(C_9) の full cycle
-目録は有限完全列挙。(5,4) の単一類は引き続き K3259 の導出のまま
-（本項目は (3,4) の直接構造認証のみ）。11×11 空盤の勝敗 UNKNOWN
+目録は有限完全列挙。(5,4) の単一類は 2026-12-25 1300z leak54 kit で
+直接認証（Aut 全 737280 元収集・共役閉包 = 36864 全体・
+EQUAL-CHAR の (i) R 4608 単一軌道 + (ii) im μ = U(20) の 2 ルート
+一致・K3259 は導出から直接認証へ昇格）。11×11 空盤の勝敗 UNKNOWN
 は不変・verdicts は不消費。

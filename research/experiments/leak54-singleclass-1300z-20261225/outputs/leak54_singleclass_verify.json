@@ -1,0 +1,101 @@
+{
+ "class54_direct": {
+  "detail": {
+   "G_over_N": 36864,
+   "class_equals_all_fulls": true,
+   "class_size": 36864,
+   "match": true,
+   "n_full": 36864,
+   "single_class_direct": true
+  },
+  "pass": true
+ },
+ "dfs34_collect": {
+  "detail": {
+   "dfs_count": 2304,
+   "match": true,
+   "n_full": 192,
+   "no_duplicate_completions": true,
+   "set_equal_stab": true,
+   "stab_size": 2304,
+   "unique": 2304
+  },
+  "pass": true
+ },
+ "dfs54_collect": {
+  "detail": {
+   "all_preserve_basis_to_code": true,
+   "dfs_count": 737280,
+   "has_identity": true,
+   "inverse_closed": true,
+   "match": true,
+   "n_full": 36864,
+   "no_duplicate_completions": true,
+   "unique": 737280
+  },
+  "pass": true
+ },
+ "equal_char54": {
+  "detail": {
+   "U20": [
+    1,
+    3,
+    7,
+    9,
+    11,
+    13,
+    17,
+    19
+   ],
+   "equal_char_certifies_single_class": true,
+   "im_mu": [
+    1,
+    3,
+    7,
+    9,
+    11,
+    13,
+    17,
+    19
+   ],
+   "match": true,
+   "mu_surjective": true,
+   "n_regular_cyclic": 4608,
+   "orbit_of_c_covers_R": true,
+   "phi_N": 8
+  },
+  "pass": true
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 47.19,
+  "k_numbers": [
+   "K3259 (evidence upgrade)",
+   "K3260 (template application)"
+  ],
+  "kit": "leak54-singleclass-1300z-20261225"
+ },
+ "regression34": {
+  "detail": {
+   "U12": [
+    1,
+    5,
+    7,
+    11
+   ],
+   "im_mu": [
+    1,
+    5,
+    7,
+    11
+   ],
+   "match": true,
+   "n_full": 192,
+   "n_regular_cyclic": 48,
+   "orbit_covers_R": true,
+   "order": 2304,
+   "single_class": true
+  },
+  "pass": true
+ }
+}
