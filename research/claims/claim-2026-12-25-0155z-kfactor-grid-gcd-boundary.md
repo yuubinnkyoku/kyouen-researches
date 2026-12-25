@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0155z-kfactor-grid-gcd-boundary
 session: 2026-12-25 0155z fastlane
-status: OPEN
+status: CLOSE
 created: 2026-12-25
 items: [K3236]
 ---
