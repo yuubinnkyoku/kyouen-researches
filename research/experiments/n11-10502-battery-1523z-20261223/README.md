@@ -152,3 +152,14 @@ directory or battery commit existed at the pre-stake re-check
   + merge_raw_10502.sh priority-order full rebuild), fixed audit over
   the full done set, k18cal END, closure docs; registry addendum for
   the closure delta is the chain owner's call.
+
+## Closure (1330z lineage, 2026-12-25): STOP_AT_WIN terminal 56/62
+
+- 55 LOSS(2) + 53162 WIN(1) @30M battery (first WIN witness
+  for class 10502); 6 keys unmeasured, moot per
+  stop-first-win.txt. Merge 240 gate / 118 third rows;
+  verdict CSV 56 rows (1 flagged = the documented 369389
+  gate-INDET@30M / third-LOSS@60M supp case); fixed audit 55
+  PASS + 53162 WIN-flags only (8910/14204 convention);
+  k18cal START 14:32:55Z / END 15:19:50Z PASS. 11x11 UNKNOWN,
+  verdicts not consumed; adjudication is the chain owner's.

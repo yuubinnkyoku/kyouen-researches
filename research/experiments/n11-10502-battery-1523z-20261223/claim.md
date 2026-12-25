@@ -54,3 +54,31 @@ verdicts not consumed)
   instances should not duplicate.** In-flight batteries
   4508/4933/6126/6536/6538/7118/7626/7710/7869/9303/9355/9496/9498/
   9609 were not touched.
+
+## Closure (1330z takeover lineage, 2026-12-25)
+
+- The 0950z measurement host went silent 110+ min past ck29
+  (e90cf51f 11:42:38Z); the 1330z session staked the
+  measurement takeover (bf53ea2f 13:31:46Z), bridged the kit
+  (65 core + 98 raw files git-blob-sha1 exact), and ran
+  runners r11/r12 through a 14:27Z env reset (disclosed
+  d21b189c) to the STOP_AT_WIN terminal. Closure is a scope
+  extension of the measurement takeover, disclosed here.
+- Terminal state: 56/62 measured - 55 LOSS(2) + 53162
+  WIN(1) @30M battery (gate @15M INDET, b1-b4 WIN node-exact
+  18,069,983, third A/B pair-identical WIN 21,670,264 /
+  11,648,128 clean) - the first WIN witness for class 10502.
+  6 keys unmeasured, moot per stop-first-win.txt
+  (STOP_FIRST_WIN 15:09:56Z).
+- Closure pipeline on the full done set: merge_raw 240 gate /
+  118 third rows (priority-order full rebuild); build_verdict
+  56 rows, exactly 1 flagged row = the documented 369389
+  gate-INDET@30M / third-LOSS@60M supp case (Addendum-1,
+  0405z); fixed audit 55 PASS + 53162 WIN-flags only
+  (WIN-gate-row / WIN-third-row, the 8910/14204 convention;
+  all other 53162 invariants hold); k18cal START 14:32:55Z +
+  END 15:19:50Z PASS (all brackets gate 2,794,769 /
+  third 3,206,199 / ttOv 66,792 node-exact).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's alone.
