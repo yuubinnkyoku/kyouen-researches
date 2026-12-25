@@ -382,3 +382,31 @@ run by the 2030z long-lane session. No new measurements; audit only.
   audited keys - the 12255 battery is now fully audited 62/62
   (all LOSS(2), no WIN rows, matching the 0600z closure).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-18 (0720z, 2026-12-25 ~08:0xZ)
+
+- New published keys audited 4/4 PASS, 0 FAIL: 10583 ck35
+  (372495 + 372210, 0658z publish 5a5e10d0) and ck36 (372496 +
+  372497, 0658z publish a15700e1).
+- 372495 / 372497: standard LOSS(2) @15M clean pattern - gate
+  pp1-pp4 node-exact (6,373,565 / 3,014,875), third A/B
+  pair-identical clean (7,314,130 / 3,450,884), legal 105/101
+  consistent across gate, third, legal probe and slice log.
+- 372496: third-escalation (2nd 113636-pattern in this kit) -
+  gate LOSS(2) @15M node-exact 14,466,530; third A/B INDET
+  runlimit:cap @15M (nodes==cap+1) -> A30/B30 @30M LOSS(2)
+  pair-identical 17,134,542 clean; legal 108.
+- 372210: 30M battery key - gate pp1-pp4 INDET @15M (all four
+  nodes==cap), battery b1-b4 @30M LOSS(2) node-exact 15,527,501,
+  third A/B @30M pair-identical 18,255,671 clean, legal 94; done
+  marker capres=30000000 res15=0 (first audited 30M-battery key
+  with the b-row battery format in this kit's 10583 lane).
+- All 20 per-key files fetched from main and blob-sha1-verified
+  before parsing (independent-host re-parse, audit18.py
+  following the 2030z template invariants, extended for the
+  battery/escalation variants); all values match the publishing
+  commits.
+- Cumulative: 427 done keys across 11 kits, 0 FAIL (422 LOSS(2) +
+  2 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M/200M
+  lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

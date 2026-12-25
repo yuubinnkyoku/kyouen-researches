@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 423,
-  "resolvedLoss2": 418,
+  "doneKeysAudited": 427,
+  "resolvedLoss2": 422,
   "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 9,
@@ -25,7 +25,8 @@
   "Addendum-2 (21:2xZ): 9498 ck24/ck25 keys (283617/264457/239555/324031) and 7626 ck29 key (274599) audited 5/5 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, legal/slice consistent, values match the ck24/ck25/ck29 commit messages; 274599 third ttOverwrites=4622927 matches ck29). Cumulative: 285 done keys, 0 FAIL. Raw fetch note: raw.githubusercontent.com rate-limits 25 parallel open_url calls (15/25 returned a notice page); sequential retry with per-call spacing recovered all files byte-exact.",
   "Addendum-3 (21:3xZ): 9498 ck26 keys (323823/322957/320971) audited 3/3 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, values match the ck26 commit message). Cumulative: 288 done keys, 0 FAIL.",
   "56097 (7626): first audited WIN child. gate 4/4 WIN node-exact 5007531 @15M, third A/B pair-identical WIN 5814136 clean, legal 78, STOP_FIRST_WIN marker consistent, done res15=1. Battery terminal 47/62 (STOP_AT_WIN). Adoption-pending; verdicts not consumed.",
-  "274524 (7626): third-escalation key. 15M third A/B runlimit:cap INDET (nodes 15000001) -> A30/B30 @30M LOSS(2) pair-identical 15209022 clean. Consistent with the terminal commit message."
+  "274524 (7626): third-escalation key. 15M third A/B runlimit:cap INDET (nodes 15000001) -> A30/B30 @30M LOSS(2) pair-identical 15209022 clean. Consistent with the terminal commit message.",
+  "Addendum-18 (0720z, 2026-12-25 ~08:0xZ): 10583 ck35/ck36 keys audited 4/4 PASS 0 FAIL (0658z publishes 5a5e10d0 + a15700e1). 372495/372497 standard LOSS(2) @15M (gate 4/4 node-exact 6373565 / 3014875, third A/B pair-identical clean 7314130 / 3450884, legal 105/101). 372496 third-esc (2nd 113636-pattern): gate LOSS(2) @15M node-exact 14466530, third A/B INDET runlimit:cap @15M -> A30/B30 @30M LOSS(2) pair-identical 17134542 clean, legal 108. 372210 30M battery: gate pp1-pp4 INDET @15M (nodes==cap), b1-b4 @30M LOSS(2) node-exact 15527501, third A/B @30M pair-identical 18255671 clean, legal 94, done marker capres=30000000 res15=0. Cumulative 427 done keys 0 FAIL."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
@@ -3400,8 +3401,8 @@
    ]
   },
   "n11-10583-battery-1522z-20261223": {
-   "done": 42,
-   "pass": 42,
+   "done": 46,
+   "pass": 46,
    "sliceMissing": [
     "272644",
     "322347"
@@ -3826,6 +3827,46 @@
      "ta": 15000000,
      "l": 111,
      "f": "addendum-17"
+    },
+    {
+     "k": "372495",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6373565,
+     "tn": 7314130,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-18"
+    },
+    {
+     "k": "372496",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 14466530,
+     "tn": 17134542,
+     "ta": 30000000,
+     "l": 108,
+     "f": "third-esc,addendum-18"
+    },
+    {
+     "k": "372497",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3014875,
+     "tn": 3450884,
+     "ta": 15000000,
+     "l": 101,
+     "f": "addendum-18"
+    },
+    {
+     "k": "372210",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 18255671,
+     "ta": 30000000,
+     "l": 94,
+     "f": "b30n=15527501,addendum-18"
     }
    ]
   },

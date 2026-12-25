@@ -355,3 +355,31 @@
   (all LOSS(2), no WIN rows, matching the 0600z closure).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-18 (0720z, 2026-12-25 ~08:0xZ)
+
+- New published keys audited 4/4 PASS, 0 FAIL: 10583 ck35
+  (372495 + 372210, publish 5a5e10d0) and ck36 (372496 +
+  372497, publish a15700e1), all fetched from main and
+  blob-sha1-verified before the independent re-parse
+  (audit18.py, 133 checks 0 fails).
+- 372495 / 372497: standard LOSS(2) @15M (gate 4/4
+  node-exact 6,373,565 / 3,014,875; third A/B pair-identical
+  clean 7,314,130 / 3,450,884; legal 105/101 consistent
+  across gate, third, legal probe, slice log; done markers
+  and slice KEY_DONE lines byte-identical).
+- 372496: third-esc (2nd 113636-pattern) - gate LOSS(2)
+  @15M node-exact 14,466,530; third A/B INDET runlimit:cap
+  @15M (nodes==cap+1) -> A30/B30 @30M LOSS(2) pair-identical
+  17,134,542 clean; legal 108.
+- 372210: 30M battery - gate pp1-pp4 INDET @15M (nodes==cap
+  4x), b1-b4 @30M LOSS(2) node-exact 15,527,501, third A/B
+  @30M pair-identical 18,255,671 clean, legal 94, done marker
+  capres=30000000 res15=0.
+- audit-results.json updated (round-trip-stable
+  re-serialization, indent=1 no-trailing-newline, verified
+  byte-exact against the published 76,324 bytes before the
+  update): 10583 kit 46 audited keys; cumulative 427 done
+  keys 0 FAIL (422 LOSS(2) + 2 WIN(1) + 3 INDET@30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
