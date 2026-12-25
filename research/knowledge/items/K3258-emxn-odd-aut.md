@@ -20,14 +20,17 @@ relations:
   - type: related
     target: K3253
     note: "E_3×E_9 は OO |m−n|≥4 ケース: Aut = S_3×S_9 = 2177280 と K3253 の構造値が一致。COR-CYC-E3 は K3253 の「27-cycle なし」を全称化（3|n ⟹ 非 cyclic・型ペア論法）し、3∤n 側は witness (i+1,j+1) で全称証明。"
+  - type: related
+    target: K3273
+    note: "本項目の open「AUT-M4 予想の m≥7 上界証明」を K3273 AUT4N-COMPLETE が解決: THM-AUT4N-ODD が転置双対で m 奇 ≥ 3 の |Aut(E_m×E_4)| = 24·4^{m−1}·m! を全称証明（m=3: 2304・m=5: 737280 は本項目の DFS 値と一致・m ≥ 7 を含む）。leak 家族の (4, 奇 m) 側は閉鎖。残る両側偶非正方（m,n ≥ 6・(6,8) 型）は open のまま。"
 artifacts:
   - research/experiments/aut-emxn-odd-1045z-20261225/README.md
   - research/experiments/aut-emxn-odd-1045z-20261225/scripts/aut_emxn_odd_verify.py
   - research/experiments/aut-emxn-odd-1045z-20261225/outputs/aut_emxn_odd_verify.json
   - research/experiments/aut-emxn-odd-1045z-20261225/outputs/aut_emxn_odd_verify.log
-open_questions: "AUT-M4 予想の m≥7 での上界証明（leak 家族 |Aut(E_m×E_4)| = 24·4^{m−1}·m! の全称化・stab 型半直積の列挙と上界マッチ）。両側偶・非正方（m,n ≥ 4 偶・(4,6) 型）の Aut 完全分類（K3256 supergroup が下側に入るが上界未確定）。full-cycle 数 = |Aut|/N 観測の一般則化（grid 群 S_m×S_n の full-cycle 計数の閉形式・E_m 側の cycle 型に依る積公式の有無）。THM-ODD-CLASS の m≥5・n≥9 個別ケースの直接 DFS（予測 6n! または m!·n! と無矛盾だが未実施・5×7 は 604800 で現 DFS 設計なら重い）。THM-ROW の escape 解析を m 側（行アフィン性）に拡張した場合の (m,4) m 偶との接続。"
+open_questions: "[2026-12-25 1825z 更新: AUT-M4 予想は K3273 で解決（m 奇 ≥ 3 全称証明・m=3,5 は本項目 DFS 値と一致）。(4,6) 型の Aut 完全分類も K3273 で解決（n ≥ 6 偶で Aut = G_n）。] 両側偶・非正方で m,n ≥ 6 の Aut 完全分類（(6,8) 型・両側アフィンでないため K3273 の機構は直接適用不可）。full-cycle 数 = |Aut|/N 観測の一般則化（grid 群 S_m×S_n の full-cycle 計数の閉形式・E_m 側の cycle 型に依る積公式の有無）。THM-ODD-CLASS の m≥5・n≥9 個別ケースの直接 DFS（予測 6n! または m!·n! と無矛盾だが未実施・5×7 は 604800 で現 DFS 設計なら重い）。THM-ROW の escape 解析を m 側（行アフィン性）に拡張した場合の (m,4) m 偶との接続。"
 date: 2026-12-25
-session: 2026-12-25 1045z fastlane
+session: 2026-12-25 1045z fastlane (1825z update)
 ---
 
 # E_m×E_n（m 奇）の自己同型群の完全分類 THM-ODD-CLASS（K3257 open の解決・前編）
@@ -58,8 +61,10 @@ session: 2026-12-25 1045z fastlane
    全要素 (σ,ρ_i) 形。full 12-cycle 192 = grid 12 + exotic 180。
 4. **COR-CYC-E3**: E_3×E_n が cyclic ⟺ 3∤n
    （3∤n: witness (i+1,j+1)・3|n: grid のみ＋型ペア論法）。
-5. **AUT-M4（予想）**: m 奇 ≥3 で |Aut(E_m×E_4)| = 24·4^{m−1}·m!
-   （m=3: 2304 ✓・m=5: 737280 ✓・m≥7 open）。
+5. **AUT-M4（予想 → K3273 で解決）**: m 奇 ≥3 で
+   |Aut(E_m×E_4)| = 24·4^{m−1}·m!
+   （m=3: 2304 ✓・m=5: 737280 ✓・m≥7 は K3273 THM-AUT4N-ODD
+   の転置双対で全称証明済み・2026-12-25 1825z）。
 
 ## 新確定値（computed・完了法 DFS・有限完全・決定的）
 
@@ -90,6 +95,8 @@ E34（穿孔RM 同型・stab=Aut・full 内訳）・CYC-E3（witness 9＋
 
 THM-ODD-CLASS は紙証明（補題は全称）＋有限機械アンカー
 （m=3 行 n≤8 の DFS 完全一致・(5,6)/(5,4) の DFS・掃引・標本）。
-AUT-M4 は予想（m=3,5 の 2 点＋stab 型構造）。E34-RM・COR-CYC-E3 は
-証明＋機械確認。両側偶非正方の Aut は open（本項目の外）。
+AUT-M4 は K3273 で解決済み（2026-12-25 1825z・m 奇 ≥ 3 全称証明）。
+E34-RM・COR-CYC-E3 は
+証明＋機械確認。両側偶非正方（m,n ≥ 6）の Aut は open
+（本項目の外・(4, 偶 n ≥ 6) 側は K3273 で閉鎖）。
 11×11 空盤の勝敗 UNKNOWN は不変・verdicts 不消費。

@@ -20,6 +20,9 @@ relations:
   - type: related
     target: K3263
     note: "本項目の open「E_4×E_6 の cyclic 判定（full Aut 未知）」を K3263 CYC-OBS が解決: E_4×E_6 は非 cyclic（Aut-free・重量枚挙子妨害）。G-NO24（G_6 に 24-cycle なし）は full Aut に強化された。|Aut(E_4×E_6)| の完全同定は引き続き open。"
+  - type: related
+    target: K3273
+    note: "本項目の主 open「Aut(E_4×E_6) の完全同定」を K3273 AUT4N-COMPLETE が解決: n ≥ 6 偶で Aut(E_4×E_n) = G_n そのもの（下界 = 上界・差 0）・|Aut(E_4×E_6)| = |G_6| = 4,423,680・n ≥ 8 側の差も 0（|Aut(E_4×E_8)| = |G_8|）。G-NO24 は K3273 COR-NO4N で full Aut・全偶数 n ≥ 6 に拡張（full 4n-cycle なし ⟹ 全偶数 n ≥ 6 で cyclic 不可能）。アフィン性が Aut 超過の必要条件か、にも (4,·) 族で YES（Aut 超過 = アフィン leak 群 G_n のみ）。"
 artifacts:
   - research/experiments/emxen46-supergrid-1035z-20261225/README.md
   - research/experiments/emxen46-supergrid-1035z-20261225/scripts/emxen46_supergrid_verify.py
@@ -29,9 +32,9 @@ artifacts:
   - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py
   - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.json
   - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.log
-open_questions: "[2026-12-25 1300z 更新: E_4×E_6 の cyclic 判定は K3263 で解決（非 cyclic・Aut-free・full Aut に 24-cycle なし）。『m,n ≥ 3 かつ gcd > 1 ⟹ 非 cyclic』予想の (4,6) での判定も K3263 で YES（非 cyclic）。] Aut(E_4×E_6) の完全同定（G_6 = 4,423,680 は下界のみ。上界構築には最小語 = 列ペア 15 個の交差構造だけでは足りず、重量 12 クラス 96 語の構造解析か決定集合完了法が必要・完了法は N=24 で重い）。G_n ⊆ Aut(E_4×E_n) の n ≥ 8 側（|G_8| ≈ 40億・full Aut との差の測定）。E_8×E_8（E_8 ≠ RM(1,3) でアフィン性なし・K3255 の SQAUT 偶数経路で 2(8!)²）との対比で、アフィン性が Aut 超過の必要条件か。"
+open_questions: "[2026-12-25 1825z 更新: 主 open「Aut(E_4×E_6) の完全同定」は K3273 AUT4N-COMPLETE で解決（n ≥ 6 偶で Aut = G_n そのもの・|Aut(E_4×E_6)| = |G_6| = 4,423,680・n ≥ 8 側の full Aut との差も 0・|Aut(E_4×E_8)| = |G_8|）。G-NO24 は K3273 COR-NO4N で全偶数 n ≥ 6 に拡張。「アフィン性が Aut 超過の必要条件か」も (4,·) 族で YES（Aut 超過 = G_n のみ）。残るのは n 奇側 H_n の構造（Σg 自由・|Aut| = 6·4^n·n!・K3273 THM-AUT4N-ODD）と n=4 正方（K3254/K3255 領域）。] [2026-12-25 1300z 更新: E_4×E_6 の cyclic 判定は K3263 で解決（非 cyclic・Aut-free・full Aut に 24-cycle なし）。『m,n ≥ 3 かつ gcd > 1 ⟹ 非 cyclic』予想の (4,6) での判定も K3263 で YES（非 cyclic）。]"
 date: 2026-12-25
-session: 2026-12-25 1035z fastlane (1300z update)
+session: 2026-12-25 1035z fastlane (1300z/1825z update)
 ---
 
 # E_4×E_n の j 依存平行移動 supergroup: Aut(E_4×E_6) ⊋ S_4×S_6 の確定（K3253/K3254 open の前半解決）
@@ -90,6 +93,8 @@ G-NO24 は数学的共役削減 + 有限完全列挙の合成で全称。
 **[2026-12-25 1300z 更新]** E_4×E_6 の cyclic 判定は K3263
 CYC-OBS で解決済み（**非 cyclic**・full Aut に 24-cycle なし・
 Aut-free 証明）。Aut(E_4×E_6) の完全同定は open（G_6 は下界のみ）。
+**[2026-12-25 1825z 更新]** 完全同定も K3273 で解決
+（Aut(E_4×E_n) = G_n・下界 = 上界・差 0）。
 n 奇の (4,n) は gcd=1 で CRT-cyclic
 （K3225）のため G_n の情報は埋没する（K3221 整合）。
 11×11 空盤の勝敗 UNKNOWN は不変・verdicts は不消費。

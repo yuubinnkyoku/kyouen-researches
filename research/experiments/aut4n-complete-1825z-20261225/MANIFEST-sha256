@@ -1,0 +1,19 @@
+# MANIFEST-sha256 — aut4n-complete-1825z-20261225
+# determinism: verify_aut4n_complete.py rerun byte-identical log across 2 runs from different cwds;
+#   JSON byte-identical except meta.elapsed_sec
+# verification: 10/10 checks ALL PASS (~10.7s, stdlib only, deterministic)
+#   code_invariants (n=3,5,6,7,8 dims/histograms/min classes + K3221 n=6 regression),
+#   spine_stars (odd single-column spine + pair-star EKR spine n=5..8),
+#   pairwise_compat (576 ordered pairs complete: compatible iff common linear part),
+#   kernel_even (n=6,8 all common-A tuples 24576/393216: valid iff sum s = 0 both directions,
+#     |K_6|=6144, |K_8|=98304, G-NEC regression 18432),
+#   kernel_odd (n=3,5,7 all common-A tuples valid, |Aut(E_3 x E_4)|=2304 = K3258),
+#   noncommon_sample (2000 non-common-A samples all invalid),
+#   gembed_regression (720 tau + 36864 mixed samples, K3256 regression),
+#   no4n_cycle (tau = fixed n-cycle conjugation reduction, n=6: 6144, n=8: 98304 complete, zero full 4n-cycles),
+#   affine_algebra (order 4 iff linear part order 2, A^n never order 2 for even n in [5,16]),
+#   published_regression (2304/737280/|G_n| formula n=2..8/|Aut| closed forms/new |Aut(E_4 x E_7)|=495452160)
+43439e0a5bbfeeee3811215cffe7f19b89965cfe79faedf2bf04e466c890ffa7  README.md
+01c8f0708697f7328151a8a4f9589f7ab06ab8f047762b7c2a97b51eadb2ae7a  scripts/verify_aut4n_complete.py
+5de7712cb906f92e5477a678b8cfc1baa3f5f04db76bf8db4851d6445ed84bc6  outputs/aut4n_complete_verify.json
+fc1d2b51e9f5d084d4f877af83e3a9033bcfd508ee1bbed4baa0560df1de2415  outputs/aut4n_complete_verify.log

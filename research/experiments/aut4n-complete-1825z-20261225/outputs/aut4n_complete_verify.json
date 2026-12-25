@@ -1,0 +1,312 @@
+{
+ "all_pass": true,
+ "checks": [
+  {
+   "details": {
+    "k3221_regression_n6_hist": "OK",
+    "n=3": {
+     "dim": 5,
+     "hist": {
+      "0": 1,
+      "12": 1,
+      "4": 3,
+      "6": 24,
+      "8": 3
+     },
+     "min_class": 3,
+     "min_class_kind": "single_columns",
+     "min_weight": 4,
+     "size": 32,
+     "weight8_class": 3
+    },
+    "n=5": {
+     "dim": 7,
+     "hist": {
+      "0": 1,
+      "10": 96,
+      "12": 10,
+      "16": 5,
+      "20": 1,
+      "4": 5,
+      "8": 10
+     },
+     "min_class": 5,
+     "min_class_kind": "single_columns",
+     "min_weight": 4,
+     "size": 128,
+     "weight8_class": 10
+    },
+    "n=6": {
+     "dim": 7,
+     "hist": {
+      "0": 1,
+      "12": 96,
+      "16": 15,
+      "24": 1,
+      "8": 15
+     },
+     "min_class": 15,
+     "min_class_kind": "column_pairs",
+     "min_weight": 8,
+     "size": 128
+    },
+    "n=7": {
+     "dim": 9,
+     "hist": {
+      "0": 1,
+      "12": 35,
+      "14": 384,
+      "16": 35,
+      "20": 21,
+      "24": 7,
+      "28": 1,
+      "4": 7,
+      "8": 21
+     },
+     "min_class": 7,
+     "min_class_kind": "single_columns",
+     "min_weight": 4,
+     "size": 512,
+     "weight8_class": 21
+    },
+    "n=8": {
+     "dim": 9,
+     "hist": {
+      "0": 1,
+      "16": 454,
+      "24": 28,
+      "32": 1,
+      "8": 28
+     },
+     "min_class": 28,
+     "min_class_kind": "column_pairs",
+     "min_weight": 8,
+     "size": 512
+    }
+   },
+   "name": "code_invariants",
+   "pass": true
+  },
+  {
+   "details": {
+    "n=3": {
+     "single_column_spine": {
+      "covers_all_points": true,
+      "min_words": 3,
+      "supports_disjoint": true,
+      "tau_action_natural": true
+     }
+    },
+    "n=5": {
+     "pair_star_spine": {
+      "inter_sizes": [
+       0,
+       4
+      ],
+      "max_clique_size": 4,
+      "nodes": 10,
+      "num_size_nminus1_cliques": 5,
+      "star_size": 4,
+      "stars": 5
+     },
+     "single_column_spine": {
+      "covers_all_points": true,
+      "min_words": 5,
+      "supports_disjoint": true,
+      "tau_action_natural": true
+     }
+    },
+    "n=6": {
+     "pair_star_spine": {
+      "inter_sizes": [
+       0,
+       4
+      ],
+      "max_clique_size": 5,
+      "nodes": 15,
+      "num_size_nminus1_cliques": 6,
+      "star_size": 5,
+      "stars": 6
+     }
+    },
+    "n=7": {
+     "pair_star_spine": {
+      "inter_sizes": [
+       0,
+       4
+      ],
+      "max_clique_size": 6,
+      "nodes": 21,
+      "num_size_nminus1_cliques": 7,
+      "star_size": 6,
+      "stars": 7
+     },
+     "single_column_spine": {
+      "covers_all_points": true,
+      "min_words": 7,
+      "supports_disjoint": true,
+      "tau_action_natural": true
+     }
+    },
+    "n=8": {
+     "pair_star_spine": {
+      "inter_sizes": [
+       0,
+       4
+      ],
+      "max_clique_size": 7,
+      "nodes": 28,
+      "num_size_nminus1_cliques": 8,
+      "star_size": 7,
+      "stars": 8
+     }
+    }
+   },
+   "name": "spine_stars",
+   "pass": true
+  },
+  {
+   "details": {
+    "compatible_iff_same_linear_part": true,
+    "compatible_pairs": 96,
+    "ordered_pairs": 576,
+    "per_sigma_compatible": 4
+   },
+   "name": "pairwise_compat",
+   "pass": true
+  },
+  {
+   "details": {
+    "gnec_regression_n6_invalid": 18432,
+    "n=6": {
+     "common_A_tuples": 24576,
+     "expected_kernel": 6144,
+     "invalid": 18432,
+     "kernel_size": 6144,
+     "mismatch": 0,
+     "valid": 6144
+    },
+    "n=8": {
+     "common_A_tuples": 393216,
+     "expected_kernel": 98304,
+     "invalid": 294912,
+     "kernel_size": 98304,
+     "mismatch": 0,
+     "valid": 98304
+    }
+   },
+   "name": "kernel_even",
+   "pass": true
+  },
+  {
+   "details": {
+    "aut_e3xe4_from_kernel": 2304,
+    "n=3": {
+     "common_A_tuples": 384,
+     "expected_kernel": 384,
+     "kernel_size": 384,
+     "mismatch": 0,
+     "valid": 384
+    },
+    "n=5": {
+     "common_A_tuples": 6144,
+     "expected_kernel": 6144,
+     "kernel_size": 6144,
+     "mismatch": 0,
+     "valid": 6144
+    },
+    "n=7": {
+     "common_A_tuples": 98304,
+     "expected_kernel": 98304,
+     "kernel_size": 98304,
+     "mismatch": 0,
+     "valid": 98304
+    },
+    "odd_freedom_n5_sum_neq0_valid": 4608
+   },
+   "name": "kernel_odd",
+   "pass": true
+  },
+  {
+   "details": {
+    "trials": 2000,
+    "unexpected_valid": 0
+   },
+   "name": "noncommon_sample",
+   "pass": true
+  },
+  {
+   "details": {
+    "mixed_sample_total": 36864,
+    "mixed_sample_valid": 36864,
+    "regression_k3256_sample_size": 36864,
+    "tau_only_all_720_valid": 720,
+    "tau_star_action_natural": true
+   },
+   "name": "gembed_regression",
+   "pass": true
+  },
+  {
+   "details": {
+    "n=6": {
+     "full_4n_cycles": 0,
+     "max_cycle_len_in_subset": 12,
+     "tau_fixed_ncycle_elements": 6144
+    },
+    "n=8": {
+     "full_4n_cycles": 0,
+     "max_cycle_len_in_subset": 24,
+     "tau_fixed_ncycle_elements": 98304
+    }
+   },
+   "name": "no4n_cycle",
+   "pass": true
+  },
+  {
+   "details": {
+    "affine_orders": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "even_n_An_never_order2": true,
+    "num_order4": 6,
+    "odd_n_An_order2_cases": 18,
+    "order4_iff_linear_order2": true
+   },
+   "name": "affine_algebra",
+   "pass": true
+  },
+  {
+   "details": {
+    "aut_e3xe4_2304": true,
+    "aut_e5xe4_737280": true,
+    "aut_sizes": {
+     "5": 737280,
+     "6": 4423680,
+     "7": 495452160,
+     "8": 3963617280
+    },
+    "gn_formula_n2to8": true,
+    "new_value_n7": 495452160
+   },
+   "name": "published_regression",
+   "pass": true
+  }
+ ],
+ "meta": {
+  "claim": "Aut(E_4 x E_n) complete determination, n >= 5 both parities",
+  "deterministic": "byte-identical on rerun except meta.elapsed_sec",
+  "elapsed_sec": 10.65,
+  "kit": "aut4n-complete-1825z-20261225",
+  "theorems": [
+   "THM-AUT4N-ODD",
+   "THM-AUT4N-EVEN",
+   "COR-NO4N",
+   "COR-RATIO"
+  ]
+ },
+ "num_checks": 10,
+ "num_pass": 10
+}
