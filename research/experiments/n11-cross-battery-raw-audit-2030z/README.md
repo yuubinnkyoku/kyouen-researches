@@ -595,3 +595,48 @@ run by the 2030z long-lane session. No new measurements; audit only.
   LOSS(2) + 5 WIN(1) + 3 INDET-at-30M: 274934, 369389,
   368339 - 60M/200M lane candidates, NOT resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-24 (1905z, 2026-12-25 ~19:25Z)
+
+- 9496 closure tail audited 8/8 PASS, 0 FAIL - the kit is now
+  fully audited 62/62 (closure published 17:33Z by the 1643z
+  lineage): 186806 (gate node-exact 4,970,278, third A/B
+  pair-identical 5,787,263, legal 112), 310111 (5,448,092 /
+  6,429,385 / 115), 301162 (5,081,985 / 5,940,342 / 112),
+  289229 (9,683,556 / 11,564,520 / 110), 272038 (9,948,874 /
+  11,912,661 / 114), 18148 (4,283,103 / 4,924,612 / 100),
+  249354 (10,283,504 / 12,314,513 / 114), 86769 (7,565,871 /
+  9,199,905 / 108) - all LOSS(2) @15M standard clean; all
+  values match the ck39-42 publishing commits.
+- Closure-level invariants re-verified from the published
+  closure files: costchild-verdict-9496.csv 62 rows all
+  verdict==third_verdict==2 with third_pair identical; the 3
+  non-15M rows are the documented battery keys (274282
+  third-escalation @30M, 291803 30M battery, 298991 60m-supp
+  A60/B60 @60M pair-identical 30,611,852) consistent with
+  addenda 20/22; merged raw-gate-passes.txt (256 replay rows)
+  and raw-third.txt (130 rows) contain each audited key
+  exactly once, key sets equal to the verdict key set.
+- 9496 k18cal END bracket pin-exact (kit now 6 gate + 3
+  third rows).
+- Fresh k18cal census across all 15 kits with k18cal raws on
+  main: 238 gate + 119 third rows, every row pin-exact
+  (2,794,769 / 3,206,199 / ttOv 66,792); totals recounted to
+  the census (k18calKitsPass 15; replaces the addendum-23
+  counts, which predated the 12741 post-reset recovery, the
+  9496 END, the 14497 START brackets and the 7118 / 11309 /
+  13170 / 14204 kits).
+- Method: the 40 per-key files fetched via the GitHub
+  contents API and blob-sha1-verified against fresh directory
+  listings before the invariant re-parse on an independent
+  host; closure and census files fetched and verified the
+  same way; audit-results.json regenerated in-sandbox from
+  the fetched original (JSON round-trip exact, no read_file
+  bridge in the path - the 4e8a671a truncation class cannot
+  recur) and fetch-back byte-compared after push.
+- Cumulative: 515 done keys across 14 kits, 0 FAIL (507
+  LOSS(2) + 5 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions). The 21
+  pre-takeover keys of the 14497 kit are bridge-verified but
+  not yet incorporated (addendum-25 candidate).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

@@ -532,3 +532,28 @@
   concatenate, and always fetch-back byte-compare.
 - README.md and the audit log in 4e8a671a were unaffected
   (29,553 / 25,894 bytes, both round-trip verified).
+
+## addendum-24 (1905z, 2026-12-25 ~19:25Z)
+
+- Audited 8/8 PASS 0 FAIL: 9496 kit 54->62 (closure tail,
+  publication order: 186806 gate 4,970,278 third 5,787,263
+  legal 112; 310111 5,448,092/6,429,385/115; 301162
+  5,081,985/5,940,342/112; 289229 9,683,556/11,564,520/110;
+  272038 9,948,874/11,912,661/114; 18148 4,283,103/4,924,612/
+  100; 249354 10,283,504/12,314,513/114; 86769 7,565,871/
+  9,199,905/108 - all LOSS(2) @15M standard clean). 9496 now
+  fully audited 62/62 (closure by the 1643z lineage).
+- Closure-level invariants re-verified: verdict CSV 62 rows
+  all LOSS(2) pair-identical; 3 documented battery-key
+  exceptions (274282 @30M third-escalation, 291803 30M
+  battery, 298991 60m-supp A60/B60 30,611,852) consistent;
+  merged raws key sets match. 9496 k18cal END pin-exact.
+- Fresh 15-kit k18cal census: 238 gate + 119 third rows all
+  pin-exact; totals recounted (k18calKitsPass 15, gate rows
+  178->238, third rows 86->119). The 21 pre-takeover keys of
+  the 14497 kit are bridge-verified but not yet incorporated
+  (addendum-25 candidate).
+- audit-results.json updated (indent=1, no trailing newline):
+  9496 kit 62. Cumulative 515 done keys across 14 kits, 0
+  FAIL (507 LOSS(2) + 5 WIN(1) + 3 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

@@ -4,13 +4,13 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 507,
-  "resolvedLoss2": 499,
+  "doneKeysAudited": 515,
+  "resolvedLoss2": 507,
   "indetAt30M": 3,
   "fail": 0,
-  "k18calKitsPass": 10,
-  "k18calGateRows": 178,
-  "k18calThirdRows": 86,
+  "k18calKitsPass": 15,
+  "k18calGateRows": 238,
+  "k18calThirdRows": 119,
   "win1": 5
  },
  "findings": [
@@ -489,8 +489,8 @@
    ]
   },
   "n11-9496-battery-1423z-20261223": {
-   "done": 54,
-   "pass": 54,
+   "done": 62,
+   "pass": 62,
    "sliceMissing": [
     "199231"
    ],
@@ -1034,6 +1034,86 @@
      "ta": 15000000,
      "l": 104,
      "f": "addendum-22"
+    },
+    {
+     "k": "186806",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4970278,
+     "tn": 5787263,
+     "ta": 15000000,
+     "l": 112,
+     "f": ""
+    },
+    {
+     "k": "310111",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5448092,
+     "tn": 6429385,
+     "ta": 15000000,
+     "l": 115,
+     "f": ""
+    },
+    {
+     "k": "301162",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5081985,
+     "tn": 5940342,
+     "ta": 15000000,
+     "l": 112,
+     "f": ""
+    },
+    {
+     "k": "289229",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9683556,
+     "tn": 11564520,
+     "ta": 15000000,
+     "l": 110,
+     "f": ""
+    },
+    {
+     "k": "272038",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9948874,
+     "tn": 11912661,
+     "ta": 15000000,
+     "l": 114,
+     "f": ""
+    },
+    {
+     "k": "18148",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4283103,
+     "tn": 4924612,
+     "ta": 15000000,
+     "l": 100,
+     "f": ""
+    },
+    {
+     "k": "249354",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10283504,
+     "tn": 12314513,
+     "ta": 15000000,
+     "l": 114,
+     "f": ""
+    },
+    {
+     "k": "86769",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7565871,
+     "tn": 9199905,
+     "ta": 15000000,
+     "l": 108,
+     "f": ""
     }
    ]
   },
