@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0905z-grid-perphi-order-integrality
 session: 2026-12-25 0905z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3247]
 ---
@@ -45,3 +45,10 @@ K3245 openãN(A) â¡ 0 mod ord(x mod A) ã®æ´é¤æ§ã®ç�
 - 11Ã11ç©ºç¤UNKNOWNä¸å¤ã»verdictsä¸æ¶è²»ã»check.py/build.pyæªå®æ½
   ï¼repo checkoutãªãã»æ£ä¾éç¤ºï¼ã
 - Kçªå·ã¯ä»®çªå·ï¼åºçæã«ææ°mainã§ç©ºãç¢ºèªï¼ãqç¹çã»åºå®å¹ã«ã¯æªå°éã
+
+## CLOSE (2026-12-25)
+
+- 出版コミット: bcffe5156cbc5727abf6e63c85728fd5612aec64 (main, 9ファイル単一コミット)
+- fetch-back照合: 9/9 byte-exact (remote raw == local raw)
+- K番号空き確認: 出版直前に最新main (HEAD 0b50901e) で K3247 item path・claim path ともに404を確認済み
+- 検証: 5800ケース ALL PASS・fail 0・決定的 (byte-identical再実行2回+キット内1回)
