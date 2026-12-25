@@ -1,0 +1,108 @@
+================================================================
+verify_wreath.py — WREATH-FULL (K3284) 検証器
+THM: S_m wr S_n の full mn-cycle:
+  criterion: tau n-cycle ∧ 輪積 P = sigma_{tau^{n-1}(0)} o ... o sigma_0
+             が m-cycle
+  #full = (m-1)! (m!)^{n-1} (n-1)! = |W|/(mn)・単一類・C_W(c) = <c>
+  sgn(full) = (-1)^{mn-1}・prod_k sgn(sigma_k) = (-1)^{m-1} 強制
+================================================================
+
+## check 1: criterion_census（S_m wr S_n 完全センサス）
+  (1,3): |W| = 6  #full = 2  criterion = 2  equiv = True  sign_ok = True  prod_ok = True
+  (1,4): |W| = 24  #full = 6  criterion = 6  equiv = True  sign_ok = True  prod_ok = True
+  (2,2): |W| = 8  #full = 2  criterion = 2  equiv = True  sign_ok = True  prod_ok = True
+  (2,3): |W| = 48  #full = 8  criterion = 8  equiv = True  sign_ok = True  prod_ok = True
+  (2,4): |W| = 384  #full = 48  criterion = 48  equiv = True  sign_ok = True  prod_ok = True
+  (2,5): |W| = 3,840  #full = 384  criterion = 384  equiv = True  sign_ok = True  prod_ok = True
+  (2,6): |W| = 46,080  #full = 3,840  criterion = 3,840  equiv = True  sign_ok = True  prod_ok = True
+  (3,1): |W| = 6  #full = 2  criterion = 2  equiv = True  sign_ok = True  prod_ok = True
+  (3,2): |W| = 72  #full = 12  criterion = 12  equiv = True  sign_ok = True  prod_ok = True
+  (3,3): |W| = 1,296  #full = 144  criterion = 144  equiv = True  sign_ok = True  prod_ok = True
+  (3,4): |W| = 31,104  #full = 2,592  criterion = 2,592  equiv = True  sign_ok = True  prod_ok = True
+  (4,1): |W| = 24  #full = 6  criterion = 6  equiv = True  sign_ok = True  prod_ok = True
+  (4,2): |W| = 1,152  #full = 144  criterion = 144  equiv = True  sign_ok = True  prod_ok = True
+  (4,3): |W| = 82,944  #full = 6,912  criterion = 6,912  equiv = True  sign_ok = True  prod_ok = True
+  (5,1): |W| = 120  #full = 24  criterion = 24  equiv = True  sign_ok = True  prod_ok = True
+  (5,2): |W| = 28,800  #full = 2,880  criterion = 2,880  equiv = True  sign_ok = True  prod_ok = True
+  (6,2): |W| = 1,036,800  #full = 86,400  criterion = 86,400  equiv = True  sign_ok = True  prod_ok = True
+[PASS] criterion_census
+
+## check 2: single_class（共役 BFS・軌道 = full 全体）
+  (1,3): classes = 1  orbit ⊆ fulls: True
+  (1,4): classes = 1  orbit ⊆ fulls: True
+  (2,2): classes = 1  orbit ⊆ fulls: True
+  (2,3): classes = 1  orbit ⊆ fulls: True
+  (2,4): classes = 1  orbit ⊆ fulls: True
+  (2,5): classes = 1  orbit ⊆ fulls: True
+  (2,6): classes = 1  orbit ⊆ fulls: True
+  (3,1): classes = 1  orbit ⊆ fulls: True
+  (3,2): classes = 1  orbit ⊆ fulls: True
+  (3,3): classes = 1  orbit ⊆ fulls: True
+  (3,4): classes = 1  orbit ⊆ fulls: True
+  (4,1): classes = 1  orbit ⊆ fulls: True
+  (4,2): classes = 1  orbit ⊆ fulls: True
+  (4,3): classes = 1  orbit ⊆ fulls: True
+  (5,1): classes = 1  orbit ⊆ fulls: True
+  (5,2): classes = 1  orbit ⊆ fulls: True
+  (6,2): classes = 1  orbit ⊆ fulls: True
+[PASS] single_class
+
+## check 3: centralizer（|W| ≤ 200,000 で C_W(c0) を直接数え上げ）
+  (1,3): |C_W(c0)| = 3 (期待 3) ok
+  (1,4): |C_W(c0)| = 4 (期待 4) ok
+  (2,2): |C_W(c0)| = 4 (期待 4) ok
+  (2,3): |C_W(c0)| = 6 (期待 6) ok
+  (2,4): |C_W(c0)| = 8 (期待 8) ok
+  (2,5): |C_W(c0)| = 10 (期待 10) ok
+  (2,6): |C_W(c0)| = 12 (期待 12) ok
+  (3,1): |C_W(c0)| = 3 (期待 3) ok
+  (3,2): |C_W(c0)| = 6 (期待 6) ok
+  (3,3): |C_W(c0)| = 9 (期待 9) ok
+  (3,4): |C_W(c0)| = 12 (期待 12) ok
+  (4,1): |C_W(c0)| = 4 (期待 4) ok
+  (4,2): |C_W(c0)| = 8 (期待 8) ok
+  (4,3): |C_W(c0)| = 12 (期待 12) ok
+  (5,1): |C_W(c0)| = 5 (期待 5) ok
+  (5,2): |C_W(c0)| = 10 (期待 10) ok
+[PASS] centralizer
+
+## check 4: block_recover（c^n の軌道分解 = block 分解）
+  all pairs: True
+[PASS] block_recover
+
+## check 5: wreath_sign（LEM-WREATH-SIGN・全要素検証は |W| ≤ 20,000 のペア）
+  全要素検証ペア: ['(1,3)', '(1,4)', '(2,2)', '(2,3)', '(2,4)', '(2,5)', '(3,1)', '(3,2)', '(3,3)', '(4,1)', '(4,2)', '(5,1)']
+  all ok: True
+[PASS] wreath_sign
+
+## check 6: g_wreath（COR-G-WREATH: #full = (n-1)! |G|^{n-1} c_G・類数 = kappa_G）
+  S_2 wr S_2: |G| = 2  c_G = 1  kappa_G = 1  |W| = 8  #full = 2  pred = 2  classes = 1  ok
+  S_2 wr S_3: |G| = 2  c_G = 1  kappa_G = 1  |W| = 48  #full = 8  pred = 8  classes = 1  ok
+  S_3 wr S_2: |G| = 6  c_G = 2  kappa_G = 1  |W| = 72  #full = 12  pred = 12  classes = 1  ok
+  S_3 wr S_3: |G| = 6  c_G = 2  kappa_G = 1  |W| = 1,296  #full = 144  pred = 144  classes = 1  ok
+  S_4 wr S_2: |G| = 24  c_G = 6  kappa_G = 1  |W| = 1,152  #full = 144  pred = 144  classes = 1  ok
+  S_4 wr S_3: |G| = 24  c_G = 6  kappa_G = 1  |W| = 82,944  #full = 6912  pred = 6912  classes = 1  ok
+  A_3 wr S_2: |G| = 3  c_G = 2  kappa_G = 2  |W| = 18  #full = 6  pred = 6  classes = 2  ok
+  A_3 wr S_3: |G| = 3  c_G = 2  kappa_G = 2  |W| = 162  #full = 36  pred = 36  classes = 2  ok
+  A_4 wr S_2: |G| = 12  c_G = 0  kappa_G = 0  |W| = 288  #full = 0  pred = 0  classes = 0  ok
+  A_4 wr S_3: |G| = 12  c_G = 0  kappa_G = 0  |W| = 10,368  #full = 0  pred = 0  classes = 0  ok
+  C_4 wr S_2: |G| = 4  c_G = 2  kappa_G = 2  |W| = 32  #full = 8  pred = 8  classes = 2  ok
+  C_4 wr S_3: |G| = 4  c_G = 2  kappa_G = 2  |W| = 384  #full = 64  pred = 64  classes = 2  ok
+  A_5 wr S_2: |G| = 60  c_G = 24  kappa_G = 2  |W| = 7,200  #full = 1440  pred = 1440  classes = 2  ok
+  C_5 wr S_2: |G| = 5  c_G = 4  kappa_G = 4  |W| = 50  #full = 20  pred = 20  classes = 4  ok
+  C_5 wr S_3: |G| = 5  c_G = 4  kappa_G = 4  |W| = 750  #full = 200  pred = 200  classes = 4  ok
+[PASS] g_wreath
+
+## check 7: arithmetic（m,n ≤ 8 で #full * mn = |W|）+ 回帰
+  arithmetic m,n ≤ 8: True
+  K3279 (m=2) n=2..6 センサス回帰・K3283 (m=4) anchors 144/6912: 含む
+[PASS] arithmetic
+
+## check 8: conj_constructor（明示共役子構成の直接検証）
+  A_5 wr S_2: P の G-類が一致する full 720 本すべてで明示共役子が構成・検証成功（census 類数 2）: ok
+  C_4 wr S_3: P の G-類が一致する full 32 本すべてで明示共役子が構成・検証成功（census 類数 2）: ok
+[PASS] conj_constructor
+
+================================================================
+RESULT: ALL PASS  (8 checks)
+================================================================
