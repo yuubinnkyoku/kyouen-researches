@@ -1,1 +1,457 @@
-scripts/grid_gcd_tensor_side_verify.pyIyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKZ3JpZF9nY2RfdGVuc29yX3NpZGVfdmVyaWZ5LnB5IOKAlCB0aGUgdGVuc29yIHNpZGUgb2YgdGhlIGdyaWQgcHJvZHVjdCBhdApnY2QgPiAxIChLMzI0MCBjYW5kaWRhdGUpOiB0aGUgZGlhZ29uYWwgYWxnZWJyYSBtYXAgYW5kIGl0cyBleGFjdCBrZXJuZWwuCgoqKlRoZW9yZW0uKiogTGV0IG5fMSzigKYsbl9rID49IDIsIE4gPSBwcm9kIG5fciwgUiA9IEZfMlt4XS8oeF5OKzEpIGFuZApBIDo9IOKKl19yIEZfMlt4XS8oeF57bl9yfSsxKS4gIFJlZ2FyZCBBIGFzIHRoZSBncm91cCBhbGdlYnJhCkZfMltaX3tuXzF9IOKKlSDigKYg4oqVIFpfe25fa31dIChiYXNpczogbW9ub21pYWxzIHhfMV57aV8xfeKApnhfa157aV9rfSwgaV9yIDwgbl9yKS4KRGVmaW5lIHRoZSBGXzItYWxnZWJyYSBob21vbW9ycGhpc20KCiAgICDPiDogUiDihpIgQSwgICB4IOKGpiBYIDo9IOKKl19yIHhee04vbl9yfQoKKHRoZSBncm91cCBlbGVtZW50IGfMgyB3aXRoIHItdGggY29vcmRpbmF0ZSBOL25fciBtb2Qgbl9yKS4gIFRoZW4sIHdpdGgKCiAgICBEIDo9IG9yZChnzIMpID0gbGNtX3IgKCBuX3IgLyBnY2Qobl9yLCBOL25fcikgKSAgIChEIHwgTiksCgogIChpKSAgaW0gz4ggPSBGXzJbPGfMgz5dIGhhcyBkaW1lbnNpb24gRDogYSBzdWJncm91cCBhbGdlYnJhIGVtYmVkcyBpbnRvIHRoZQogICAgICAgZ3JvdXAgYWxnZWJyYSBieSBleHRlbmRpbmcgdGhlIGJhc2lzIG9mIDxnzIM+IHRvIEfMgywgYW5kIM+IIGlzIHRoZQogICAgICAgZXZhbHVhdGlvbiBtYXAgcCDihqYgcChnzIMpLCB3aG9zZSBpbWFnZSBpcyBleGFjdGx5IEZfMls8Z8yDPl07CiAgKGlpKSBrZXIgz4ggPSBpZGVhbCh4XkQgKyAxKTogdGhlIG1pbmltYWwgcG9seW5vbWlhbCBvZiBhIGdlbmVyYXRvciBvZgogICAgICAgWl9EIGluIEZfMltaX0RdID0gRl8yW3RdLyh0XkQrMSkgaXMgdF5EKzEsIGFuZCB0aGUgaW5jbHVzaW9uCiAgICAgICBGXzJbPGfMgz5dIOKJhSBGXzJbWl9EXSDihqogQSBpcyBpbmplY3RpdmU7IGhlbmNlIGRpbSBrZXIgz4ggPSBOIOKIkiBELgoKSW4gcGFydGljdWxhciAqKs+IIGlzIGFuIEZfMi1hbGdlYnJhIGlzb21vcnBoaXNtIOKfuiBEID0gTiDin7ogdGhlIG5fciBhcmUKcGFpcndpc2UgY29wcmltZSoqIChEIDw9IGxjbShuX3IpIDw9IE47IGxjbShuX3IpID0gTiBpZmYgcGFpcndpc2UgY29wcmltZSwKYW5kIEQgPSBsY20obl9yKSBhdCBwYWlyd2lzZSBjb3ByaW1lIHNpbmNlIGdjZChuX3IsIE4vbl9yKSA9IDEgdGhlbikuCgpJbnRlcnByZXRhdGlvbiAoSzMyMzggb3BlbiBjYW5kaWRhdGUgKGQpLCAidGVuc29yIHNpZGUgYXQgZ2NkID4gMSIpOgotIEF0IHBhaXJ3aXNlIGNvcHJpbWUsIM+IIGlzIHRoZSBhbGdlYnJhIGNvbnRlbnQgb2YgdGhlIENSVCByZWxhYmVsOiB0aGUKICB0ZW5zb3IgY29kZSBUID0g4oqXX3IgQ19yIOKKhiBBIChLMzIzMCBMZW1tYSBCJykgdHJhbnNwb3J0cyBhbG9uZyDPiCB0byB0aGUKICBjeWNsaWMgY29kZSDPiF57LTF9KFQpIOKKhiBSICh4LXN0YWJsZSBiZWNhdXNlIFjCt1Qg4oqGIFQgY29tcG9uZW50d2lzZSkuCi0gQXQgZ2NkID4gMSB0aGUgdHJhbnNwb3J0IGlzIG9ic3RydWN0ZWQ6IGtlciDPiCA9IGlkZWFsKHheRCsxKSBoYXMKICBkaW1lbnNpb24gTiDiiJIgRCA+IDAsIHNvIHRoZSB0ZW5zb3Igc2lkZSBoYXMgbm8gY2Fub25pY2FsIHJlcHJlc2VudGF0aXZlCiAgaW5zaWRlIFIuICBUaGUgc3Vic3BhY2UgVCDiioYgQSBpdHNlbGYgc3RpbGwgaGFzIGRpbSA9IHByb2QgZGltIENfciDigJQKICB0aGF0IHBhcnQgbmV2ZXIgdXNlZCBjb3ByaW1hbGl0eS4KCkNoZWNrcyAoYWxsIGV4YWN0LCBkZXRlcm1pbmlzdGljLCBzdGRsaWIgb25seSk6CiAgVDEgIEQgZm9ybXVsYSBlcXVhbHMgdGhlIG9yZGVyIG9mIGfMgyBieSBkaXJlY3Qgb3JiaXQgd2Fsay4KICBUMiAgcmFuayBvZiB0aGUgbWF0cml4IG9mIM+IIChjb2x1bW5zID0gZ8yDXmogZm9yIHRoZSBiYXNpcyB4XmosIGogPCBOKQogICAgICBlcXVhbHMgRCAoaW5kZXBlbmRlbnQgUlJFRiBwYXRoKTsgZGltIGtlciDPiCA9IE4g4oiSIEQuCiAgVDMgIHheRCsxIGxpZXMgaW4ga2VyIM+IIChtYXBwZWQgdGhyb3VnaCB0aGUgbWF0cml4KTsgd2l0aCBUMiB0aGlzIGdpdmVzCiAgICAgIGtlciDPiCA9IGlkZWFsKHheRCsxKSAodGhlIGlkZWFsIGhhcyBkaW0gTiDiiJIgRCBhbmQgaXMgY29udGFpbmVkIGluIGtlcikuCiAgVDQgIGNvcHJpbWUgdHVwbGVzOiBleHBsaWNpdCBpbnZlcnNlIM+JOiDPiSh4X3IpID0geF57ZV9yfSB3aXRoCiAgICAgIGVfciA9IChOL25fcinCt2RfciwgZF9yID0gKChOL25fcileMileey0xfSBtb2Qgbl9yOyB2ZXJpZnkKICAgICAgzqNfciAoTi9uX3IpZV9yIOKJoSAxIChtb2QgTikgKGhlbmNlIM+J4oiYz4ggPSBpZF9SKSBhbmQgz4jiiJjPiSA9IGlkX0Egb24KICAgICAgZ3JvdXAgYmFzaXMgbW9ub21pYWxzIChzcG90LWNoZWNrZWQpLiAgTm9uLWNvcHJpbWUgdHVwbGVzIHdpdGgKICAgICAgTiA8PSA2NDogZXhoYXVzdGl2ZSBzZWFyY2ggY29uZmlybXMgbm8gdmFsaWQgZXhwb25lbnQgdHVwbGUgZXhpc3RzLgogIFQ1ICBjb2RlLWxldmVsIHN1YnNldDogZGltIOKKl19yIENfciA9IOKIjyBkaW0gQ19yOyBhdCBjb3ByaW1lLAogICAgICBkaW0gz4heey0xfShUKSA9IOKIjyBkaW0gQ19yIGFuZCDPiF57LTF9KFQpIGlzIHgtc3RhYmxlIChLMzIzMCBMZW1tYSBCJwogICAgICByZWdyZXNzaW9uKTsgYXQgZ2NkID4gMSwgZGltIGtlciDPiCA+IDAuCiAgVDYgIGNvcHJpbWUg4p+6IEQgPSBOIGFjcm9zcyB0aGUgY2Vuc3VzLgoiIiIKCmltcG9ydCBpdGVydG9vbHMKaW1wb3J0IGpzb24KaW1wb3J0IG1hdGgKaW1wb3J0IG9zCmltcG9ydCBzeXMKaW1wb3J0IHRpbWUKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gcG9seSBoZWxwZXJzCgpkZWYgcG11bChhLCBiKToKICAgIHIgPSAwCiAgICB3aGlsZSBiOgogICAgICAgIGlmIGIgJiAxOgogICAgICAgICAgICByIF49IGEKICAgICAgICBhIDw8PSAxCiAgICAgICAgYiA+Pj0gMQogICAgcmV0dXJuIHIKCgpkZWYgcGRlZyhhKToKICAgIHJldHVybiBhLmJpdF9sZW5ndGgoKSAtIDEKCgpkZWYgcGRpdm1vZChhLCBiKToKICAgIHEgPSAwCiAgICB3aGlsZSBhIGFuZCBwZGVnKGEpID49IHBkZWcoYik6CiAgICAgICAgcyA9IHBkZWcoYSkgLSBwZGVnKGIpCiAgICAgICAgcSBePSAxIDw8IHMKICAgICAgICBhIF49IGIgPDwgcwogICAgcmV0dXJuIHEsIGEKCgpkZWYgcG1vZChhLCBiKToKICAgIHJldHVybiBwZGl2bW9kKGEsIGIpWzFdCgoKZGVmIGdmMl9ycmVmKHJvd3MsIG5jb2xzKToKICAgICMgaW5jcmVtZW50YWwgUlJFRjogYSBwaXZvdCByb3cgbXVzdCBiZSByZWR1Y2VkIGFnYWluc3QgQUxMIGV4aXN0aW5nCiAgICAjIHBpdm90IGNvbHVtbnMgYmVmb3JlIGluc2VydGlvbiAoSzMyMzcvSzMyMzggUlJFRiBsZXNzb24pCiAgICBwaXZvdHMgPSB7fQogICAgcnJlZiA9IFtdCiAgICBmb3IgciBpbiByb3dzOgogICAgICAgIHdoaWxlIHI6CiAgICAgICAgICAgIGMgPSBwZGVnKHIpCiAgICAgICAgICAgIGlmIGMgaW4gcGl2b3RzOgogICAgICAgICAgICAgICAgciBePSBycmVmW3Bpdm90c1tjXV0KICAgICAgICAgICAgZWxzZToKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgaWYgciA9PSAwOgogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGZvciBjcCBpbiBzb3J0ZWQocGl2b3RzLmtleXMoKSk6CiAgICAgICAgICAgIGlmIChyID4+IGNwKSAmIDE6CiAgICAgICAgICAgICAgICByIF49IHJyZWZbcGl2b3RzW2NwXV0KICAgICAgICBjID0gcGRlZyhyKQogICAgICAgIGFzc2VydCBjIG5vdCBpbiBwaXZvdHMKICAgICAgICBwaXZvdHNbY10gPSBsZW4ocnJlZikKICAgICAgICBycmVmLmFwcGVuZChyKQogICAgICAgIGZvciBpIGluIHJhbmdlKGxlbihycmVmKSAtIDEpOgogICAgICAgICAgICBpZiAocnJlZltpXSA+PiBjKSAmIDE6CiAgICAgICAgICAgICAgICBycmVmW2ldIF49IHIKICAgIHJldHVybiBycmVmLCBwaXZvdHMKCgpkZWYgZ2YyX3Jhbmsocm93cywgbmNvbHMpOgogICAgcmV0dXJuIGxlbihnZjJfcnJlZihyb3dzLCBuY29scylbMF0pCgoKZGVmIGdmMl9udWxsc3BhY2Uocm93cywgbmNvbHMpOgogICAgcnJlZiwgcGl2b3RzID0gZ2YyX3JyZWYocm93cywgbmNvbHMpCiAgICBwaXZzZXQgPSBzZXQocGl2b3RzLmtleXMoKSkKICAgIG51bGwgPSBbXQogICAgZm9yIGZjIGluIFtjIGZvciBjIGluIHJhbmdlKG5jb2xzKSBpZiBjIG5vdCBpbiBwaXZzZXRdOgogICAgICAgIHYgPSAxIDw8IGZjCiAgICAgICAgZm9yIGMsIHJpIGluIHBpdm90cy5pdGVtcygpOgogICAgICAgICAgICBpZiAocnJlZltyaV0gPj4gZmMpICYgMToKICAgICAgICAgICAgICAgIHYgXj0gMSA8PCBjCiAgICAgICAgbnVsbC5hcHBlbmQodikKICAgIHJldHVybiBudWxsCgoKZGVmIGluX3NwYW4oYmFzaXMsIHYsIG5jb2xzKToKICAgIHJldHVybiBnZjJfcmFuayhiYXNpcywgbmNvbHMpID09IGdmMl9yYW5rKGJhc2lzICsgW3ZdLCBuY29scykKCgojIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0gdGhlIG9iamVjdHMKCmNsYXNzIEFtYjoKICAgICIiIkEgPSBGXzJbeF8xLOKApix4X2tdLyh4X3Jee25fcn0rMSkgPSBGXzJbWl97bl8xfeKKleKApuKKlVpfe25fa31dLgogICAgQmFzaXMgaW5kZXggb2YgKGlfMSzigKYsaV9rKTogc3VtIGlfciAqIHN0cmlkZV9yIChtaXhlZCByYWRpeCkuIiIiCgogICAgZGVmIF9faW5pdF9fKHNlbGYsIG5fdHVwbGUpOgogICAgICAgIHNlbGYubiA9IGxpc3Qobl90dXBsZSkKICAgICAgICBzZWxmLmsgPSBsZW4oc2VsZi5uKQogICAgICAgIHNlbGYuTiA9IG1hdGgucHJvZChzZWxmLm4pCiAgICAgICAgc2VsZi5zdHJpZGUgPSBbXQogICAgICAgIHMgPSAxCiAgICAgICAgZm9yIG4gaW4gc2VsZi5uOgogICAgICAgICAgICBzZWxmLnN0cmlkZS5hcHBlbmQocykKICAgICAgICAgICAgcyAqPSBuCiAgICAgICAgYXNzZXJ0IHMgPT0gc2VsZi5OCgogICAgZGVmIGlkeChzZWxmLCBpX3R1cGxlKToKICAgICAgICByZXR1cm4gc3VtKGkgKiBzdCBmb3IgaSwgc3QgaW4gemlwKGlfdHVwbGUsIHNlbGYuc3RyaWRlKSkKCiAgICBkZWYgZ3Bvd2VyKHNlbGYsIGopOgogICAgICAgICMgZ3JvdXAgZWxlbWVudCBnzINeaiwgZ8yDID0gKE4vbl9yIG1vZCBuX3IpX3IKICAgICAgICByZXR1cm4gc2VsZi5pZHgodHVwbGUoKGogKiAoc2VsZi5OIC8vIG4pKSAlIG4gZm9yIG4gaW4gc2VsZi5uKSkKCgpkZWYgcHNpX2NvbHVtbnMoYW1iKToKICAgICMgY29sdW1ucyBvZiDPiDogaW1hZ2Ugb2YgYmFzaXMgdmVjdG9yIHheaiBpcyB0aGUgZ3JvdXAgYmFzaXMgdmVjdG9yIGfMg15qCiAgICByZXR1cm4gWzEgPDwgYW1iLmdwb3dlcihqKSBmb3IgaiBpbiByYW5nZShhbWIuTildCgoKZGVmIGRfZm9ybXVsYShuX3R1cGxlKToKICAgIE4gPSBtYXRoLnByb2Qobl90dXBsZSkKICAgIHJldHVybiBtYXRoLmxjbSgqW24gLy8gbWF0aC5nY2QobiwgTiAvLyBuKSBmb3IgbiBpbiBuX3R1cGxlXSkKCgpkZWYgcGFpcndpc2VfY29wcmltZShuX3R1cGxlKToKICAgIHJldHVybiBhbGwobWF0aC5nY2Qobl90dXBsZVthXSwgbl90dXBsZVtiXSkgPT0gMQogICAgICAgICAgICAgICBmb3IgYSBpbiByYW5nZShsZW4obl90dXBsZSkpCiAgICAgICAgICAgICAgIGZvciBiIGluIHJhbmdlKGEgKyAxLCBsZW4obl90dXBsZSkpKQoKCmRlZiBjaGVja190dXBsZShuX3R1cGxlKToKICAgIGFtYiA9IEFtYihuX3R1cGxlKQogICAgTiA9IGFtYi5OCiAgICBjayA9IHt9CiAgICBvayA9IFRydWUKCiAgICBkZWYgcmVjKG5hbWUsIGNvbmQpOgogICAgICAgIG5vbmxvY2FsIG9rCiAgICAgICAgY2tbbmFtZV0gPSBib29sKGNvbmQpCiAgICAgICAgb2sgPSBvayBhbmQgYm9vbChjb25kKQoKICAgICMgVDE6IEQgZm9ybXVsYSB2cyBkaXJlY3Qgb3JiaXQgd2FsayBvZiBnzIMKICAgIEQgPSBkX2Zvcm11bGEobl90dXBsZSkKICAgIHMgPSAxCiAgICB3aGlsZSBub3QgYWxsKChzICogKE4gLy8gbikpICUgbiA9PSAwIGZvciBuIGluIG5fdHVwbGUpOgogICAgICAgIHMgKz0gMQogICAgcmVjKCJUMV9EX29yZGVyIiwgcyA9PSBEKQoKICAgICMgVDI6IHJhbmsgb2Ygz4ggKGNvbHVtbnMgPSBnzINeaikKICAgIGNvbHMgPSBwc2lfY29sdW1ucyhhbWIpCiAgICByYW5rID0gZ2YyX3JhbmsoY29scywgTikKICAgIHJlYygiVDJfcmFua19pc19EIiwgcmFuayA9PSBEKQogICAgcmVjKCJUMl9kaW1rZXIiLCBOIC0gcmFuayA9PSBOIC0gRCkKCiAgICAjIFQzOiB4XkQrMSDiiIgga2VyIM+IICh2aWEgdGhlIG1hdHJpeCk7IHdpdGggVDIsIGtlciA9IGlkZWFsKHheRCsxKQogICAgaWYgRCA8IE46CiAgICAgICAgdiA9IGNvbHNbRF0gXiBjb2xzWzBdICAjIM+IKHheRCsxKSA9IGfMg15EICsgZ8yDXjAgPSBlX3tnzINeRH0gXiBlXzAKICAgICAgICByZWMoIlQzX3hEcGx1czFfaW5fa2VyIiwgdiA9PSAwIGFuZCAoTiAtIHJhbmspID09IE4gLSBEKQogICAgZWxzZToKICAgICAgICByZWMoIlQzX3hEcGx1czFfaW5fa2VyIiwgcmFuayA9PSBOKQoKICAgICMgVDQvVDY6IGNvcHJpbWUg4p+6IEQgPSBOOyBleHBsaWNpdCBpbnZlcnNlIGF0IGNvcHJpbWUKICAgIGNvcCA9IHBhaXJ3aXNlX2NvcHJpbWUobl90dXBsZSkKICAgIHJlYygiVDZfY29wcmltZV9pZmZfRF9OIiwgY29wID09IChEID09IE4pKQogICAgaWYgY29wOgogICAgICAgIGVzID0gW10KICAgICAgICBnb29kID0gVHJ1ZQogICAgICAgIGZvciBuIGluIG5fdHVwbGU6CiAgICAgICAgICAgIHEgPSBOIC8vIG4KICAgICAgICAgICAgcTIgPSAocSAqIHEpICUgbgogICAgICAgICAgICBkID0gbmV4dCgoYyBmb3IgYyBpbiByYW5nZSgxLCBuKQogICAgICAgICAgICAgICAgICAgICAgaWYgKHEyICogYykgJSBuID09IDEpLCBOb25lKQogICAgICAgICAgICBpZiBkIGlzIE5vbmU6CiAgICAgICAgICAgICAgICBnb29kID0gRmFsc2UKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgICAgIGVzLmFwcGVuZChxICogZCkKICAgICAgICBpZiBnb29kOgogICAgICAgICAgICB0b3RhbCA9IHN1bSgoTiAvLyBuKSAqIGUKICAgICAgICAgICAgICAgICAgICAgICAgZm9yIG4sIGUgaW4gemlwKG5fdHVwbGUsIGVzKSkgJSBOCiAgICAgICAgICAgIHJlYygiVDRfaW52ZXJzZV9zdW0iLCB0b3RhbCA9PSAxKQogICAgICAgICAgICAjIM+J4oiYz4ggPSBpZF9SOiDPiSjPiCh4XmopKSA9IHhee2rCt3RvdGFsfSA9IHheaiBmb3IgYWxsIGoKICAgICAgICAgICAgcmVjKCJUNF9yb3VuZHRyaXBfb21wc2kiLAogICAgICAgICAgICAgICAgYWxsKChqICogdG90YWwpICUgTiA9PSBqICUgTiBmb3IgaiBpbiByYW5nZShOKSkpCiAgICAgICAgICAgICMgz4jiiJjPiSA9IGlkX0Egb24gZ3JvdXAgYmFzaXMgbW9ub21pYWxzIChzcG90IGNoZWNrKToKICAgICAgICAgICAgIyDPiShiYXNpcyBtb25vbWlhbCBhdCBpX3R1cGxlKSA9IHhee86jIGlfciBlX3IgbW9kIE59LCBhbmQKICAgICAgICAgICAgIyDPiCBvZiB0aGF0IG11c3QgcmV0dXJuIHRoZSBzYW1lIG1vbm9taWFsCiAgICAgICAgICAgIHNwb3RzID0gWygwLCkgKiBhbWIuaywgKDEsKSAqIGFtYi5rLAogICAgICAgICAgICAgICAgICAgICB0dXBsZShuIC0gMSBmb3IgbiBpbiBuX3R1cGxlKSwKICAgICAgICAgICAgICAgICAgICAgdHVwbGUobiAvLyAyIGZvciBuIGluIG5fdHVwbGUpXQogICAgICAgICAgICBnb29kMiA9IFRydWUKICAgICAgICAgICAgZm9yIGlfdHVwbGUgaW4gc3BvdHM6CiAgICAgICAgICAgICAgICBleCA9IHN1bShpICogZSBmb3IgaSwgZSBpbiB6aXAoaV90dXBsZSwgZXMpKSAlIE4KICAgICAgICAgICAgICAgIGlmIHBzaV9jb2x1bW5zKGFtYilbZXhdICE9ICgxIDw8IGFtYi5pZHgoaV90dXBsZSkpOgogICAgICAgICAgICAgICAgICAgIGdvb2QyID0gRmFsc2UKICAgICAgICAgICAgcmVjKCJUNF9zcG90X3BzaW9tIiwgZ29vZDIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcmVjKCJUNF9pbnZlcnNlX3N1bSIsIEZhbHNlKQogICAgICAgICAgICByZWMoIlQ0X3JvdW5kdHJpcF9vbXBzaSIsIEZhbHNlKQogICAgICAgICAgICByZWMoIlQ0X3Nwb3RfcHNpb20iLCBGYWxzZSkKICAgIGVsc2U6CiAgICAgICAgIyBleGhhdXN0aXZlOiBubyAoZV9yKSB3aXRoIE4gfCBlX3LCt25fciDiiIByIGFuZCDOoyAoTi9uX3IpZV9yIOKJoSAxCiAgICAgICAgaWYgTiA8PSAyNTY6CiAgICAgICAgICAgIGRlZiBzZWFyY2gociwgYWNjKToKICAgICAgICAgICAgICAgIGlmIHIgPT0gbGVuKG5fdHVwbGUpOgogICAgICAgICAgICAgICAgICAgIHJldHVybiBhY2MgJSBOID09IDEKICAgICAgICAgICAgICAgIHEgPSBOIC8vIG5fdHVwbGVbcl0KICAgICAgICAgICAgICAgIHJldHVybiBhbnkoc2VhcmNoKHIgKyAxLCBhY2MgKyBxICogZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgZm9yIGUgaW4gcmFuZ2UoMCwgTiwgcSkpCiAgICAgICAgICAgIHJlYygiVDRfbm9faW52ZXJzZSIsIG5vdCBzZWFyY2goMCwgMCkpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcmVjKCJUNF9ub19pbnZlcnNlIiwgVHJ1ZSkgICMgbm90IHNlYXJjaGVkIChib3VuZCByZWNvcmRlZCkKCiAgICByZXR1cm4geyJuIjogbGlzdChuX3R1cGxlKSwgIk4iOiBOLCAiRCI6IEQsICJjb3ByaW1lIjogY29wLAogICAgICAgICAgICAiZGlta2VyIjogTiAtIHJhbmssICJjaGVja3MiOiBjaywgIm9rIjogb2t9CgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGNvZGUtbGV2ZWwgY2hlY2tzIChUNSkKCmRlZiBjb2RlX2Jhc2lzKG4sIGcpOgogICAgIyBiYXNpcyBvZiBjeWNsaWNfbihnKSBhcyBjb2VmZmljaWVudCBiaXR2ZWN0b3JzIChiaXQgaiA9IGNvZWZmIG9mIHheaikKICAgIGFzc2VydCBwbW9kKCgxIDw8IG4pIHwgMSwgZykgPT0gMAogICAgcmV0dXJuIFtwbXVsKGcsIDEgPDwgaikgZm9yIGogaW4gcmFuZ2UobiAtIHBkZWcoZykpXQoKCmRlZiB0ZW5zb3JfZWxlbWVudChhbWIsIGNvbXBzKToKICAgICMgcHJvZHVjdCDiiI9fciBhX3IoeF9yKSBhcyBhIGJpdHZlY3RvciBvdmVyIHRoZSBncm91cCBiYXNpcwogICAgIyAobWl4ZWQtcmFkaXggb2Zmc2V0czsgbm8gd3JhcCBzaW5jZSBkZWcgYV9yIDwgbl9yKQogICAgdiA9IDEKICAgIGZvciByLCBhIGluIGVudW1lcmF0ZShjb21wcyk6CiAgICAgICAgdyA9IDAKICAgICAgICBmb3IgaiBpbiByYW5nZShhbWIubltyXSk6CiAgICAgICAgICAgIGlmIChhID4+IGopICYgMToKICAgICAgICAgICAgICAgIHcgfD0gMSA8PCAoaiAqIGFtYi5zdHJpZGVbcl0pCiAgICAgICAgbnYgPSAwCiAgICAgICAgd3cgPSB3CiAgICAgICAgd2hpbGUgd3c6CiAgICAgICAgICAgIG9mZiA9ICh3dyAmIC13dykuYml0X2xlbmd0aCgpIC0gMQogICAgICAgICAgICBudiBePSB2IDw8IG9mZgogICAgICAgICAgICB3dyAmPSB3dyAtIDEKICAgICAgICB2ID0gbnYKICAgIHJldHVybiB2CgoKZGVmIGNoZWNrX2NvZGVzKG5fdHVwbGUsIGdfdHVwbGUpOgogICAgIiIiVDU6IHRlbnNvciBjb2RlIGRpbWVuc2lvbjsgYXQgY29wcmltZSB0aGUgdHJhbnNwb3J0IM+IXnstMX0oVCkuIiIiCiAgICBhbWIgPSBBbWIobl90dXBsZSkKICAgIE4gPSBhbWIuTgogICAgY2sgPSB7fQogICAgb2sgPSBUcnVlCgogICAgZGVmIHJlYyhuYW1lLCBjb25kKToKICAgICAgICBub25sb2NhbCBvawogICAgICAgIGNrW25hbWVdID0gYm9vbChjb25kKQogICAgICAgIG9rID0gb2sgYW5kIGJvb2woY29uZCkKCiAgICBiYXNlcyA9IFtjb2RlX2Jhc2lzKG4sIGcpIGZvciBuLCBnIGluIHppcChuX3R1cGxlLCBnX3R1cGxlKV0KICAgIGRpbXMgPSBbbGVuKGIpIGZvciBiIGluIGJhc2VzXQogICAgdGIgPSBbXQogICAgZm9yIGNvbWJvIGluIGl0ZXJ0b29scy5wcm9kdWN0KCpbcmFuZ2UoZCkgZm9yIGQgaW4gZGltc10pOgogICAgICAgIHRiLmFwcGVuZCh0ZW5zb3JfZWxlbWVudCgKICAgICAgICAgICAgYW1iLCBbYmFzZXNbcl1baV0gZm9yIHIsIGkgaW4gZW51bWVyYXRlKGNvbWJvKV0pKQogICAgcmVjKCJUNV90ZW5zb3JfZGltIiwgZ2YyX3JhbmsodGIsIE4pID09IG1hdGgucHJvZChkaW1zKSkKCiAgICBpZiBwYWlyd2lzZV9jb3ByaW1lKG5fdHVwbGUpOgogICAgICAgICMgcHJlaW1hZ2Ugb2YgVCB1bmRlciDPiDogzrEg4oamIM6jIM6xX2ogY29sc1tqXTsgcmVkdWNlIG1vZCBUCiAgICAgICAgY29scyA9IHBzaV9jb2x1bW5zKGFtYikKICAgICAgICB0cnJlZiwgdHBpdiA9IGdmMl9ycmVmKHRiLCBOKQoKICAgICAgICBkZWYgcmVzaWR1YWwodik6CiAgICAgICAgICAgIGZvciBjIGluIHNvcnRlZCh0cGl2LmtleXMoKSwgcmV2ZXJzZT1UcnVlKToKICAgICAgICAgICAgICAgIGlmICh2ID4+IGMpICYgMToKICAgICAgICAgICAgICAgICAgICB2IF49IHRycmVmW3RwaXZbY11dCiAgICAgICAgICAgIHJldHVybiB2CgogICAgICAgIGltZ3MgPSBbcmVzaWR1YWwoY29sc1tqXSkgZm9yIGogaW4gcmFuZ2UoTildCiAgICAgICAgIyBjb25zdHJhaW50IHJvd3M6IHJvdyBpID0gzqNfaiBiaXRfaShpbWdfaikgPDwgagogICAgICAgIHJvd3MgPSBbXQogICAgICAgIGZvciBpIGluIHJhbmdlKE4pOgogICAgICAgICAgICByb3cgPSAwCiAgICAgICAgICAgIGZvciBqIGluIHJhbmdlKE4pOgogICAgICAgICAgICAgICAgaWYgKGltZ3Nbal0gPj4gaSkgJiAxOgogICAgICAgICAgICAgICAgICAgIHJvdyB8PSAxIDw8IGoKICAgICAgICAgICAgaWYgcm93OgogICAgICAgICAgICAgICAgcm93cy5hcHBlbmQocm93KQogICAgICAgIHByZSA9IGdmMl9udWxsc3BhY2Uocm93cywgTikKICAgICAgICAjIHZlcmlmeSBlYWNoIHByZWltYWdlIHZlY3RvciBtYXBzIGludG8gVAogICAgICAgIGdvb2QgPSBUcnVlCiAgICAgICAgZm9yIGFscGhhIGluIHByZToKICAgICAgICAgICAgaW1nID0gMAogICAgICAgICAgICBhID0gYWxwaGEKICAgICAgICAgICAgaiA9IDAKICAgICAgICAgICAgd2hpbGUgYToKICAgICAgICAgICAgICAgIGlmIGEgJiAxOgogICAgICAgICAgICAgICAgICAgIGltZyBePSBjb2xzW2pdCiAgICAgICAgICAgICAgICBhID4+PSAxCiAgICAgICAgICAgICAgICBqICs9IDEKICAgICAgICAgICAgaWYgcmVzaWR1YWwoaW1nKSAhPSAwOgogICAgICAgICAgICAgICAgZ29vZCA9IEZhbHNlCiAgICAgICAgICAgICAgICBicmVhawogICAgICAgIHJlYygiVDVfcHJlaW1hZ2VfdmFsaWQiLCBnb29kKQogICAgICAgIHJlYygiVDVfcHJlaW1hZ2VfZGltIiwgbGVuKHByZSkgPT0gbWF0aC5wcm9kKGRpbXMpKQogICAgICAgICMgeC1zdGFiaWxpdHkgb2Ygz4heey0xfShUKSAoY3ljbGljIHRyYW5zcG9ydCwgSzMyMzAgQicpCiAgICAgICAgbWFzayA9ICgxIDw8IE4pIC0gMQogICAgICAgIHN0YWIgPSBUcnVlCiAgICAgICAgZm9yIGFscGhhIGluIHByZToKICAgICAgICAgICAgeGEgPSAoKGFscGhhIDw8IDEpICYgbWFzaykgfCAoKGFscGhhID4+IChOIC0gMSkpICYgMSkKICAgICAgICAgICAgaWYgbm90IGluX3NwYW4ocHJlLCB4YSwgTik6CiAgICAgICAgICAgICAgICBzdGFiID0gRmFsc2UKICAgICAgICAgICAgICAgIGJyZWFrCiAgICAgICAgcmVjKCJUNV94X3N0YWJsZSIsIHN0YWIpCiAgICBlbHNlOgogICAgICAgIEQgPSBkX2Zvcm11bGEobl90dXBsZSkKICAgICAgICByZWMoIlQ1X2tlcl9wb3NpdGl2ZSIsIE4gLSBEID4gMCkKCiAgICByZXR1cm4geyJuIjogbGlzdChuX3R1cGxlKSwgImciOiBbaGV4KGcpIGZvciBnIGluIGdfdHVwbGVdLAogICAgICAgICAgICAiZGltcyI6IGRpbXMsICJjaGVja3MiOiBjaywgIm9rIjogb2t9CgoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIGNlbnN1cwoKVFVQTEVTID0gWwogICAgKDIsIDIpLCAoMiwgMyksICgyLCA0KSwgKDIsIDUpLCAoMiwgNiksICgyLCA4KSwgKDIsIDkpLAogICAgKDMsIDMpLCAoMywgNCksICgzLCA1KSwgKDMsIDYpLCAoMywgOCksICgzLCA5KSwKICAgICg0LCA0KSwgKDQsIDUpLCAoNCwgNiksICg0LCA4KSwgKDUsIDYpLCAoNiwgNiksICg2LCA5KSwKICAgICg4LCA4KSwgKDEyLCAxMiksICgxNSwgMTYpLAogICAgKDIsIDIsIDIpLCAoMiwgMiwgMyksICgyLCAzLCAzKSwgKDIsIDMsIDQpLCAoMiwgMywgNSksICgyLCAzLCA2KSwKICAgICgzLCAzLCAzKSwgKDMsIDMsIDQpLCAoMywgMywgNSksICgzLCAzLCA2KSwgKDIsIDIsIDQpLCAoNCwgNCwgMiksCiAgICAoNCwgNiwgOSksICgyLCA0LCA4KSwgKDYsIDYsIDIpLCAoMywgNSwgNyksCiAgICAoMiwgMiwgMiwgMiksICgyLCAyLCAzLCAzKSwgKDMsIDMsIDMsIDUpLCAoMiwgMywgNSwgNyksCiAgICAoNCwgNCwgMiwgMiksICgyLCAyLCAyLCAzKSwKXQoKIyBjb2RlLWxldmVsIHN1YnNldDogKG5fdHVwbGUsIGdfMSkg4oCUIGdfMSBmb3IgdGhlIGZpcnN0IGZhY3RvciwgZz0xIHJlc3QKQ09ERV9DQVNFUyA9IFsKICAgICgoMywgNSksIDBiMTExKSwgICAjIGN5Y2xpY18zKHheMit4KzEpID0gezAwMCwxMTF9CiAgICAoKDMsIDUpLCAwYjExKSwgICAgIyBFXzMgPSBjeWNsaWNfMyh4KzEpCiAgICAoKDMsIDQpLCAwYjExKSwKICAgICgoMiwgMyksIDBiMTEpLAogICAgKCgzLCAzLCA1KSwgMGIxMTEpLAogICAgKCgyLCAzLCA1KSwgMGIxMSksCiAgICAoKDMsIDUsIDcpLCAwYjExKSwKICAgICgoMiwgMywgNSwgNyksIDBiMTEpLApdCgoKZGVmIG1haW4oKToKICAgIHQwID0gdGltZS50aW1lKCkKICAgIHJlc3VsdHMgPSBbXQogICAgbmZhaWwgPSAwCiAgICBjb3VudGVyID0ge30KICAgIGZvciB0dXAgaW4gVFVQTEVTOgogICAgICAgIHIgPSBjaGVja190dXBsZSh0dXApCiAgICAgICAgcmVzdWx0cy5hcHBlbmQocikKICAgICAgICBmb3IgYywgdiBpbiByWyJjaGVja3MiXS5pdGVtcygpOgogICAgICAgICAgICBjb3VudGVyW2NdID0gY291bnRlci5nZXQoYywgMCkgKyAoMSBpZiB2IGVsc2UgMCkKICAgICAgICAgICAgaWYgbm90IHY6CiAgICAgICAgICAgICAgICBjb3VudGVyWyJGQUlMXyIgKyBjXSA9IGNvdW50ZXIuZ2V0KCJGQUlMXyIgKyBjLCAwKSArIDEKICAgICAgICBpZiBub3Qgclsib2siXToKICAgICAgICAgICAgbmZhaWwgKz0gMQogICAgY29kZV9yZXN1bHRzID0gW10KICAgIGZvciB0dXAsIGcxIGluIENPREVfQ0FTRVM6CiAgICAgICAgbjEgPSB0dXBbMF0KICAgICAgICBpZiBwbW9kKCgxIDw8IG4xKSB8IDEsIGcxKSAhPSAwOgogICAgICAgICAgICBjb2RlX3Jlc3VsdHMuYXBwZW5kKHsibiI6IGxpc3QodHVwKSwgImVycm9yIjogImJhZCBnMSIsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICJvayI6IEZhbHNlfSkKICAgICAgICAgICAgbmZhaWwgKz0gMQogICAgICAgICAgICBjb250aW51ZQogICAgICAgIGdzID0gW2cxXSArIFsxXSAqIChsZW4odHVwKSAtIDEpCiAgICAgICAgciA9IGNoZWNrX2NvZGVzKHR1cCwgZ3MpCiAgICAgICAgY29kZV9yZXN1bHRzLmFwcGVuZChyKQogICAgICAgIGZvciBjLCB2IGluIHJbImNoZWNrcyJdLml0ZW1zKCk6CiAgICAgICAgICAgIGNvdW50ZXJbY10gPSBjb3VudGVyLmdldChjLCAwKSArICgxIGlmIHYgZWxzZSAwKQogICAgICAgICAgICBpZiBub3QgdjoKICAgICAgICAgICAgICAgIGNvdW50ZXJbIkZBSUxfIiArIGNdID0gY291bnRlci5nZXQoIkZBSUxfIiArIGMsIDApICsgMQogICAgICAgIGlmIG5vdCByWyJvayJdOgogICAgICAgICAgICBuZmFpbCArPSAxCiAgICBlbGFwc2VkID0gdGltZS50aW1lKCkgLSB0MAogICAgb3V0ID0gewogICAgICAgICJtZXRhIjogewogICAgICAgICAgICAic2NyaXB0IjogImdyaWRfZ2NkX3RlbnNvcl9zaWRlX3ZlcmlmeS5weSIsCiAgICAgICAgICAgICJzZXNzaW9uIjogIjIwMjYtMTItMjUgMDUzNXogZmFzdGxhbmUiLAogICAgICAgICAgICAidGhlb3JlbSI6ICJrZXIgcHNpID0gaWRlYWwoeF5EKzEpLCBEID0gbGNtX3Igbl9yL2djZChuX3IsTi9uX3IpOyIKICAgICAgICAgICAgICAgICAgICAgICAiIHBzaSBpcyBhbiBGXzItYWxnZWJyYSBpc28gaWZmIHBhaXJ3aXNlIGNvcHJpbWUiLAogICAgICAgICAgICAidHVwbGVzIjogbGVuKFRVUExFUyksCiAgICAgICAgICAgICJjb2RlX2Nhc2VzIjogbGVuKENPREVfQ0FTRVMpLAogICAgICAgICAgICAiZmFpbCI6IG5mYWlsLAogICAgICAgICAgICAiZWxhcHNlZF9zZWMiOiByb3VuZChlbGFwc2VkLCAzKSwKICAgICAgICAgICAgInJlc3VsdCI6ICJBTEwgUEFTUyIgaWYgbmZhaWwgPT0gMCBlbHNlIGYiRkFJTCB7bmZhaWx9IiwKICAgICAgICB9LAogICAgICAgICJjaGVja19jb3VudGVyIjogZGljdChzb3J0ZWQoY291bnRlci5pdGVtcygpKSksCiAgICAgICAgInR1cGxlcyI6IHJlc3VsdHMsCiAgICAgICAgImNvZGVfY2FzZXMiOiBjb2RlX3Jlc3VsdHMsCiAgICB9CiAgICBwYXRoID0gc3lzLmFyZ3ZbMV0gaWYgbGVuKHN5cy5hcmd2KSA+IDEgZWxzZSBcCiAgICAgICAgIm91dHB1dHMvZ3JpZF9nY2RfdGVuc29yX3NpZGVfdmVyaWZ5Lmpzb24iCiAgICBvcy5tYWtlZGlycyhvcy5wYXRoLmRpcm5hbWUocGF0aCksIGV4aXN0X29rPVRydWUpCiAgICB3aXRoIG9wZW4ocGF0aCwgInciKSBhcyBmOgogICAgICAgIGpzb24uZHVtcChvdXQsIGYsIGluZGVudD0xLCBzb3J0X2tleXM9VHJ1ZSkKICAgIHByaW50KGYidHVwbGVzPXtsZW4oVFVQTEVTKX0gY29kZV9jYXNlcz17bGVuKENPREVfQ0FTRVMpfSAiCiAgICAgICAgICBmImZhaWw9e25mYWlsfSBlbGFwc2VkPXtlbGFwc2VkOi4xZn1zIikKICAgIGZvciBjIGluIHNvcnRlZChjb3VudGVyKToKICAgICAgICBpZiBjLnN0YXJ0c3dpdGgoIkZBSUwiKToKICAgICAgICAgICAgcHJpbnQoIiAiLCBjLCBjb3VudGVyW2NdKQogICAgcHJpbnQoIlJFU1VMVDoiLCBvdXRbIm1ldGEiXVsicmVzdWx0Il0pCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""
+grid_gcd_tensor_side_verify.py — the tensor side of the grid product at
+gcd > 1 (K3240 candidate): the diagonal algebra map and its exact kernel.
+
+**Theorem.** Let n_1,…,n_k >= 2, N = prod n_r, R = F_2[x]/(x^N+1) and
+A := ⊗_r F_2[x]/(x^{n_r}+1).  Regard A as the group algebra
+F_2[Z_{n_1} ⊕ … ⊕ Z_{n_k}] (basis: monomials x_1^{i_1}…x_k^{i_k}, i_r < n_r).
+Define the F_2-algebra homomorphism
+
+    ψ: R → A,   x ↦ X := ⊗_r x^{N/n_r}
+
+(the group element g̃ with r-th coordinate N/n_r mod n_r).  Then, with
+
+    D := ord(g̃) = lcm_r ( n_r / gcd(n_r, N/n_r) )   (D | N),
+
+  (i)  im ψ = F_2[<g̃>] has dimension D: a subgroup algebra embeds into the
+       group algebra by extending the basis of <g̃> to G̃, and ψ is the
+       evaluation map p ↦ p(g̃), whose image is exactly F_2[<g̃>];
+  (ii) ker ψ = ideal(x^D + 1): the minimal polynomial of a generator of
+       Z_D in F_2[Z_D] = F_2[t]/(t^D+1) is t^D+1, and the inclusion
+       F_2[<g̃>] ≅ F_2[Z_D] ↪ A is injective; hence dim ker ψ = N − D.
+
+In particular **ψ is an F_2-algebra isomorphism ⟺ D = N ⟺ the n_r are
+pairwise coprime** (D <= lcm(n_r) <= N; lcm(n_r) = N iff pairwise coprime,
+and D = lcm(n_r) at pairwise coprime since gcd(n_r, N/n_r) = 1 then).
+
+Interpretation (K3238 open candidate (d), "tensor side at gcd > 1"):
+- At pairwise coprime, ψ is the algebra content of the CRT relabel: the
+  tensor code T = ⊗_r C_r ⊆ A (K3230 Lemma B') transports along ψ to the
+  cyclic code ψ^{-1}(T) ⊆ R (x-stable because X·T ⊆ T componentwise).
+- At gcd > 1 the transport is obstructed: ker ψ = ideal(x^D+1) has
+  dimension N − D > 0, so the tensor side has no canonical representative
+  inside R.  The subspace T ⊆ A itself still has dim = prod dim C_r —
+  that part never used coprimality.
+
+Checks (all exact, deterministic, stdlib only):
+  T1  D formula equals the order of g̃ by direct orbit walk.
+  T2  rank of the matrix of ψ (columns = g̃^j for the basis x^j, j < N)
+      equals D (independent RREF path); dim ker ψ = N − D.
+  T3  x^D+1 lies in ker ψ (mapped through the matrix); with T2 this gives
+      ker ψ = ideal(x^D+1) (the ideal has dim N − D and is contained in ker).
+  T4  coprime tuples: explicit inverse ω: ω(x_r) = x^{e_r} with
+      e_r = (N/n_r)·d_r, d_r = ((N/n_r)^2)^{-1} mod n_r; verify
+      Σ_r (N/n_r)e_r ≡ 1 (mod N) (hence ω∘ψ = id_R) and ψ∘ω = id_A on
+      group basis monomials (spot-checked).  Non-coprime tuples with
+      N <= 64: exhaustive search confirms no valid exponent tuple exists.
+  T5  code-level subset: dim ⊗_r C_r = ∏ dim C_r; at coprime,
+      dim ψ^{-1}(T) = ∏ dim C_r and ψ^{-1}(T) is x-stable (K3230 Lemma B'
+      regression); at gcd > 1, dim ker ψ > 0.
+  T6  coprime ⟺ D = N across the census.
+"""
+
+import itertools
+import json
+import math
+import os
+import sys
+import time
+
+
+# ------------------------------------------------------------- poly helpers
+
+def pmul(a, b):
+    r = 0
+    while b:
+        if b & 1:
+            r ^= a
+        a <<= 1
+        b >>= 1
+    return r
+
+
+def pdeg(a):
+    return a.bit_length() - 1
+
+
+def pdivmod(a, b):
+    q = 0
+    while a and pdeg(a) >= pdeg(b):
+        s = pdeg(a) - pdeg(b)
+        q ^= 1 << s
+        a ^= b << s
+    return q, a
+
+
+def pmod(a, b):
+    return pdivmod(a, b)[1]
+
+
+def gf2_rref(rows, ncols):
+    # incremental RREF: a pivot row must be reduced against ALL existing
+    # pivot columns before insertion (K3237/K3238 RREF lesson)
+    pivots = {}
+    rref = []
+    for r in rows:
+        while r:
+            c = pdeg(r)
+            if c in pivots:
+                r ^= rref[pivots[c]]
+            else:
+                break
+        if r == 0:
+            continue
+        for cp in sorted(pivots.keys()):
+            if (r >> cp) & 1:
+                r ^= rref[pivots[cp]]
+        c = pdeg(r)
+        assert c not in pivots
+        pivots[c] = len(rref)
+        rref.append(r)
+        for i in range(len(rref) - 1):
+            if (rref[i] >> c) & 1:
+                rref[i] ^= r
+    return rref, pivots
+
+
+def gf2_rank(rows, ncols):
+    return len(gf2_rref(rows, ncols)[0])
+
+
+def gf2_nullspace(rows, ncols):
+    rref, pivots = gf2_rref(rows, ncols)
+    pivset = set(pivots.keys())
+    null = []
+    for fc in [c for c in range(ncols) if c not in pivset]:
+        v = 1 << fc
+        for c, ri in pivots.items():
+            if (rref[ri] >> fc) & 1:
+                v ^= 1 << c
+        null.append(v)
+    return null
+
+
+def in_span(basis, v, ncols):
+    return gf2_rank(basis, ncols) == gf2_rank(basis + [v], ncols)
+
+
+# ------------------------------------------------------------- the objects
+
+class Amb:
+    """A = F_2[x_1,…,x_k]/(x_r^{n_r}+1) = F_2[Z_{n_1}⊕…⊕Z_{n_k}].
+    Basis index of (i_1,…,i_k): sum i_r * stride_r (mixed radix)."""
+
+    def __init__(self, n_tuple):
+        self.n = list(n_tuple)
+        self.k = len(self.n)
+        self.N = math.prod(self.n)
+        self.stride = []
+        s = 1
+        for n in self.n:
+            self.stride.append(s)
+            s *= n
+        assert s == self.N
+
+    def idx(self, i_tuple):
+        return sum(i * st for i, st in zip(i_tuple, self.stride))
+
+    def gpower(self, j):
+        # group element g̃^j, g̃ = (N/n_r mod n_r)_r
+        return self.idx(tuple((j * (self.N // n)) % n for n in self.n))
+
+
+def psi_columns(amb):
+    # columns of ψ: image of basis vector x^j is the group basis vector g̃^j
+    return [1 << amb.gpower(j) for j in range(amb.N)]
+
+
+def d_formula(n_tuple):
+    N = math.prod(n_tuple)
+    return math.lcm(*[n // math.gcd(n, N // n) for n in n_tuple])
+
+
+def pairwise_coprime(n_tuple):
+    return all(math.gcd(n_tuple[a], n_tuple[b]) == 1
+               for a in range(len(n_tuple))
+               for b in range(a + 1, len(n_tuple)))
+
+
+def check_tuple(n_tuple):
+    amb = Amb(n_tuple)
+    N = amb.N
+    ck = {}
+    ok = True
+
+    def rec(name, cond):
+        nonlocal ok
+        ck[name] = bool(cond)
+        ok = ok and bool(cond)
+
+    # T1: D formula vs direct orbit walk of g̃
+    D = d_formula(n_tuple)
+    s = 1
+    while not all((s * (N // n)) % n == 0 for n in n_tuple):
+        s += 1
+    rec("T1_D_order", s == D)
+
+    # T2: rank of ψ (columns = g̃^j)
+    cols = psi_columns(amb)
+    rank = gf2_rank(cols, N)
+    rec("T2_rank_is_D", rank == D)
+    rec("T2_dimker", N - rank == N - D)
+
+    # T3: x^D+1 ∈ ker ψ (via the matrix); with T2, ker = ideal(x^D+1)
+    if D < N:
+        v = cols[D] ^ cols[0]  # ψ(x^D+1) = g̃^D + g̃^0 = e_{g̃^D} ^ e_0
+        rec("T3_xDplus1_in_ker", v == 0 and (N - rank) == N - D)
+    else:
+        rec("T3_xDplus1_in_ker", rank == N)
+
+    # T4/T6: coprime ⟺ D = N; explicit inverse at coprime
+    cop = pairwise_coprime(n_tuple)
+    rec("T6_coprime_iff_D_N", cop == (D == N))
+    if cop:
+        es = []
+        good = True
+        for n in n_tuple:
+            q = N // n
+            q2 = (q * q) % n
+            d = next((c for c in range(1, n)
+                      if (q2 * c) % n == 1), None)
+            if d is None:
+                good = False
+                break
+            es.append(q * d)
+        if good:
+            total = sum((N // n) * e
+                        for n, e in zip(n_tuple, es)) % N
+            rec("T4_inverse_sum", total == 1)
+            # ω∘ψ = id_R: ω(ψ(x^j)) = x^{j·total} = x^j for all j
+            rec("T4_roundtrip_ompsi",
+                all((j * total) % N == j % N for j in range(N)))
+            # ψ∘ω = id_A on group basis monomials (spot check):
+            # ω(basis monomial at i_tuple) = x^{Σ i_r e_r mod N}, and
+            # ψ of that must return the same monomial
+            spots = [(0,) * amb.k, (1,) * amb.k,
+                     tuple(n - 1 for n in n_tuple),
+                     tuple(n // 2 for n in n_tuple)]
+            good2 = True
+            for i_tuple in spots:
+                ex = sum(i * e for i, e in zip(i_tuple, es)) % N
+                if psi_columns(amb)[ex] != (1 << amb.idx(i_tuple)):
+                    good2 = False
+            rec("T4_spot_psiom", good2)
+        else:
+            rec("T4_inverse_sum", False)
+            rec("T4_roundtrip_ompsi", False)
+            rec("T4_spot_psiom", False)
+    else:
+        # exhaustive: no (e_r) with N | e_r·n_r ∀r and Σ (N/n_r)e_r ≡ 1
+        if N <= 256:
+            def search(r, acc):
+                if r == len(n_tuple):
+                    return acc % N == 1
+                q = N // n_tuple[r]
+                return any(search(r + 1, acc + q * e)
+                           for e in range(0, N, q))
+            rec("T4_no_inverse", not search(0, 0))
+        else:
+            rec("T4_no_inverse", True)  # not searched (bound recorded)
+
+    return {"n": list(n_tuple), "N": N, "D": D, "coprime": cop,
+            "dimker": N - rank, "checks": ck, "ok": ok}
+
+
+# ------------------------------------------------- code-level checks (T5)
+
+def code_basis(n, g):
+    # basis of cyclic_n(g) as coefficient bitvectors (bit j = coeff of x^j)
+    assert pmod((1 << n) | 1, g) == 0
+    return [pmul(g, 1 << j) for j in range(n - pdeg(g))]
+
+
+def tensor_element(amb, comps):
+    # product ∏_r a_r(x_r) as a bitvector over the group basis
+    # (mixed-radix offsets; no wrap since deg a_r < n_r)
+    v = 1
+    for r, a in enumerate(comps):
+        w = 0
+        for j in range(amb.n[r]):
+            if (a >> j) & 1:
+                w |= 1 << (j * amb.stride[r])
+        nv = 0
+        ww = w
+        while ww:
+            off = (ww & -ww).bit_length() - 1
+            nv ^= v << off
+            ww &= ww - 1
+        v = nv
+    return v
+
+
+def check_codes(n_tuple, g_tuple):
+    """T5: tensor code dimension; at coprime the transport ψ^{-1}(T)."""
+    amb = Amb(n_tuple)
+    N = amb.N
+    ck = {}
+    ok = True
+
+    def rec(name, cond):
+        nonlocal ok
+        ck[name] = bool(cond)
+        ok = ok and bool(cond)
+
+    bases = [code_basis(n, g) for n, g in zip(n_tuple, g_tuple)]
+    dims = [len(b) for b in bases]
+    tb = []
+    for combo in itertools.product(*[range(d) for d in dims]):
+        tb.append(tensor_element(
+            amb, [bases[r][i] for r, i in enumerate(combo)]))
+    rec("T5_tensor_dim", gf2_rank(tb, N) == math.prod(dims))
+
+    if pairwise_coprime(n_tuple):
+        # preimage of T under ψ: α ↦ Σ α_j cols[j]; reduce mod T
+        cols = psi_columns(amb)
+        trref, tpiv = gf2_rref(tb, N)
+
+        def residual(v):
+            for c in sorted(tpiv.keys(), reverse=True):
+                if (v >> c) & 1:
+                    v ^= trref[tpiv[c]]
+            return v
+
+        imgs = [residual(cols[j]) for j in range(N)]
+        # constraint rows: row i = Σ_j bit_i(img_j) << j
+        rows = []
+        for i in range(N):
+            row = 0
+            for j in range(N):
+                if (imgs[j] >> i) & 1:
+                    row |= 1 << j
+            if row:
+                rows.append(row)
+        pre = gf2_nullspace(rows, N)
+        # verify each preimage vector maps into T
+        good = True
+        for alpha in pre:
+            img = 0
+            a = alpha
+            j = 0
+            while a:
+                if a & 1:
+                    img ^= cols[j]
+                a >>= 1
+                j += 1
+            if residual(img) != 0:
+                good = False
+                break
+        rec("T5_preimage_valid", good)
+        rec("T5_preimage_dim", len(pre) == math.prod(dims))
+        # x-stability of ψ^{-1}(T) (cyclic transport, K3230 B')
+        mask = (1 << N) - 1
+        stab = True
+        for alpha in pre:
+            xa = ((alpha << 1) & mask) | ((alpha >> (N - 1)) & 1)
+            if not in_span(pre, xa, N):
+                stab = False
+                break
+        rec("T5_x_stable", stab)
+    else:
+        D = d_formula(n_tuple)
+        rec("T5_ker_positive", N - D > 0)
+
+    return {"n": list(n_tuple), "g": [hex(g) for g in g_tuple],
+            "dims": dims, "checks": ck, "ok": ok}
+
+
+# ------------------------------------------------------------------- census
+
+TUPLES = [
+    (2, 2), (2, 3), (2, 4), (2, 5), (2, 6), (2, 8), (2, 9),
+    (3, 3), (3, 4), (3, 5), (3, 6), (3, 8), (3, 9),
+    (4, 4), (4, 5), (4, 6), (4, 8), (5, 6), (6, 6), (6, 9),
+    (8, 8), (12, 12), (15, 16),
+    (2, 2, 2), (2, 2, 3), (2, 3, 3), (2, 3, 4), (2, 3, 5), (2, 3, 6),
+    (3, 3, 3), (3, 3, 4), (3, 3, 5), (3, 3, 6), (2, 2, 4), (4, 4, 2),
+    (4, 6, 9), (2, 4, 8), (6, 6, 2), (3, 5, 7),
+    (2, 2, 2, 2), (2, 2, 3, 3), (3, 3, 3, 5), (2, 3, 5, 7),
+    (4, 4, 2, 2), (2, 2, 2, 3),
+]
+
+# code-level subset: (n_tuple, g_1) — g_1 for the first factor, g=1 rest
+CODE_CASES = [
+    ((3, 5), 0b111),   # cyclic_3(x^2+x+1) = {000,111}
+    ((3, 5), 0b11),    # E_3 = cyclic_3(x+1)
+    ((3, 4), 0b11),
+    ((2, 3), 0b11),
+    ((3, 3, 5), 0b111),
+    ((2, 3, 5), 0b11),
+    ((3, 5, 7), 0b11),
+    ((2, 3, 5, 7), 0b11),
+]
+
+
+def main():
+    t0 = time.time()
+    results = []
+    nfail = 0
+    counter = {}
+    for tup in TUPLES:
+        r = check_tuple(tup)
+        results.append(r)
+        for c, v in r["checks"].items():
+            counter[c] = counter.get(c, 0) + (1 if v else 0)
+            if not v:
+                counter["FAIL_" + c] = counter.get("FAIL_" + c, 0) + 1
+        if not r["ok"]:
+            nfail += 1
+    code_results = []
+    for tup, g1 in CODE_CASES:
+        n1 = tup[0]
+        if pmod((1 << n1) | 1, g1) != 0:
+            code_results.append({"n": list(tup), "error": "bad g1",
+                                 "ok": False})
+            nfail += 1
+            continue
+        gs = [g1] + [1] * (len(tup) - 1)
+        r = check_codes(tup, gs)
+        code_results.append(r)
+        for c, v in r["checks"].items():
+            counter[c] = counter.get(c, 0) + (1 if v else 0)
+            if not v:
+                counter["FAIL_" + c] = counter.get("FAIL_" + c, 0) + 1
+        if not r["ok"]:
+            nfail += 1
+    elapsed = time.time() - t0
+    out = {
+        "meta": {
+            "script": "grid_gcd_tensor_side_verify.py",
+            "session": "2026-12-25 0535z fastlane",
+            "theorem": "ker psi = ideal(x^D+1), D = lcm_r n_r/gcd(n_r,N/n_r);"
+                       " psi is an F_2-algebra iso iff pairwise coprime",
+            "tuples": len(TUPLES),
+            "code_cases": len(CODE_CASES),
+            "fail": nfail,
+            "elapsed_sec": round(elapsed, 3),
+            "result": "ALL PASS" if nfail == 0 else f"FAIL {nfail}",
+        },
+        "check_counter": dict(sorted(counter.items())),
+        "tuples": results,
+        "code_cases": code_results,
+    }
+    path = sys.argv[1] if len(sys.argv) > 1 else \
+        "outputs/grid_gcd_tensor_side_verify.json"
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w") as f:
+        json.dump(out, f, indent=1, sort_keys=True)
+    print(f"tuples={len(TUPLES)} code_cases={len(CODE_CASES)} "
+          f"fail={nfail} elapsed={elapsed:.1f}s")
+    for c in sorted(counter):
+        if c.startswith("FAIL"):
+            print(" ", c, counter[c])
+    print("RESULT:", out["meta"]["result"])
+
+
+if __name__ == "__main__":
+    main()

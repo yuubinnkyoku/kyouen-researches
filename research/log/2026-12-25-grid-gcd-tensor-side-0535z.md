@@ -1,1 +1,83 @@
-2026-12-25-grid-gcd-tensor-side-0535z.mdIyAyMDI2LTEyLTI1IGdyaWQtZ2NkLXRlbnNvci1zaWRlICgwNTM1eiBmYXN0bGFuZSkKCiMjIOOCu+ODg+OCt+ODp+ODs+amguimgQoKSzMyMzjvvIgwNDQ1eu+8ieOBjG9wZW7lgJnoo5woZCnjgajjgZfjgabmrovjgZdLMzIzOeOBq+e2meaJv+OBleOCjOOBnwrjgIxnY2Q+MeOBp+OBruODhuODs+OCveODq+epjeWBtOOBqOOBruWvvuW/nOOAjeOCkuino+axuuOBl+OBn+OAguS7rueVquWPtyBLMzI0MOOAggrlkIzjgrvjg4Pjgrfjg6fjg7PjgadLMzIzOO+8iOWHuueJiCBhZDlmYjU0MOODu2NsYWltcyBDTE9TRSA2NzRhNmU4Ze+8ieOBqApLMzIzOe+8iOWHuueJiCBkNDBlYTg2MeODu2NsYWltcyBDTE9TRSAyMTJlY2IxZe+8ieOCkuWHuueJiOa4iOOBv+OAggoKIyMg5a6a55CG77yI5YWo56ew44O75Lu75oSPa+KJpTLjg7vku7vmhI9nY2Tjg7vku7vmhI/jg5Hjg6rjg4bjgqPvvIkKCkEgOj0g4oqXX3IgRl8yW3hdLyh4XntuX3J9KzEpID0gRl8yW+KKlV9yIFpfe25fcn1d77yI576k5Luj5pWw77yJ44O7CuWvvuinkuS7o+aVsOa6luWQjOWeiyDPiDogRl8yW3hdLyh4Xk4rMSkg4oaSIEEsIHgg4oamIOKKl19yIHhee04vbl9yfQrvvIjnvqTopoHntKBnzIPvvInjg7tEIDo9IG9yZChnzIMpID0gbGNtX3IgKG5fci9nY2Qobl9yLCBOL25fcikpIOOBq+OBpOOBhOOBpjoKCjEuICoqaW0gz4ggPSBGXzJb4p+oZ8yD4p+pXSoq77yI6YOo5YiG576k5Luj5pWw44Gu5Z+L44KB6L6844G/77yJ44O7ZGltIGltIM+IID0gROOAggoyLiAqKmtlciDPiCA9IGlkZWFsKHheRCsxKSoq44O7ZGltIGtlciDPiCA9IE4g4oiSIETjgIIKMy4gKirPiOOBjOS7o+aVsOWQjOWeiyDin7ogRCA9IE4g4p+6IOS6kuOBhOOBq+e0oCoqCiAgIO+8iEQg4omkIGxjbShuX3IpIOKJpCBO44O76Z2e5LqS44GE44Gr57Sg44Gq44KJbGNtKG5fcikgPCBO77yJ44CCCjQuICoq5LqS44GE44Gr57Sg44Gn5piO56S655qE5Lih5YG06YCG5YaZ5YOPz4kqKjoKICAgZF9yID0gKChOL25fcinCsileey0xfSBtb2Qgbl9y44O7TV9yID0gKE4vbl9yKWRfciDjgajjgZnjgovjgagKICAga2V5IGlkZW50aXR5IChOL25fcilNX3Mg4omhIM60X3tyc30gKG1vZCBuX3Ip44O7CiAgIFMgOj0gzqMoTi9uX3IpTV9yIOKJoSAxIChtb2QgTikg44GM5oiQ44KK56uL44Gh44CBCiAgIM+JKOKKl3hfcl57aV9yfSkgPSB4XnvOo2lfck1fciBtb2QgTn0g44GvIM+IXnstMX3vvIjkuKHlgbRpZO+8ieOAggoKIyMg5Li76KaB44Gq55m66KaLCgotICoq44OG44Oz44K944Or5YG044Gu5Y+M5a++44GvZ2NkPjHjgafmtojmu4XjgZnjgosqKjog5LqS44GE44Gr57Sg44Gn44GuSzMyMzAgTGVtbWEgQicKICDvvIjjg4bjg7Pjgr3jg6vjgrPjg7zjg4niipdDX3Ljga5jeWNsaWPovLjpgIHvvInjga/PiOOBruS7o+aVsOeahOWGheWuueOBp+OAgQogIGdjZD4x44Gn44Gva2VyIM+IID0gaWRlYWwoeF5EKzEp77yIZGltIE7iiJJEID4gMO+8ieOBjOato+eiuuOBqumanOWus+OAggogIM685YG077yIaW0gzrwgPSBpZGVhbCgoeF5OKzEpL0wp44O744Kr44O844ON44Or5Yqg576k5YiG6aGe77yJ44GvCiAg44Kk44OH44Ki44Or5oGS562J5byP44Go44GX44Gm5a2Y57aa44GZ44KL44Gu44Gn44CBYXhpcy1zdW0g4oaUIHRlbnNvcuWPjOWvvuOBrgogIOWjiuOCjOaWueOBr+mdnuWvvuensDog54mH5YG044Gg44GR44GM55Sf44GN5q6L44KL44CCCi0gKirntKDmnLRDUlTjga/PiOOBrumAhuOBp+OBquOBhCoqOiDPiOOBr+e0oOactENSVCByZWxhYmVsIGEg4oamIChhIG1vZCBuX3Ip44KSCiAgWl9O44Gu5LmX5rOVYy3mjbvjgorvvIhjID0gZ8yD44GuQ1JU5Y6f5YOP77yJ44Gn5ZCI5oiQ44GX44Gf44KC44Gu44CCCiAg6YCG5YaZ5YOP44Gu5L+C5pWw44GvZF9yID0gKE4vbl9yKV57LTF944Gn44Gv44Gq44GPCiAgKipkX3IgPSAoKE4vbl9yKcKyKV57LTF9IG1vZCBuX3IqKuOAguiqpOOBo+OBn+mBuOaKnuOBrwogIM+I4oiYz4njgYzluqfmqJly44GnKE4vbl9yKeWAjeOBq+atquOCgOW9ouOBp+m7meOBo+OBpuWkseaVl+OBmeOCi+OAggotICoqROOBrumWieW9ouW8jyoqOiBEID0gbGNtX3IgKG5fci9nY2Qobl9yLCBOL25fcikp44CCCiAg5omL5qSc6Ki8OiAoMiwyKeKGkjHjg7soMiw0KeKGkjLjg7soMiw2KeKGkjPjg7soMyw1KeKGkjE1PU7jg7sKICAoMTIsMTIp4oaSMeODuygxNSwxNinihpIyNDA9TuOAggotIOWvvuinkuWDj0ZfMlvin6hnzIPin6ld44GvRCA8IE7jga7jgajjgY3nnJ/jga7pg6jliIbnvqTku6PmlbA6IOmdnuS6kuOBhOOBq+e0oOOBp+OBrwogIOOAjOWvvuinklpfTuOAjeOBr+e+pOKKlVpfe25fcn3jga7lhajkvZPjgpLopovjgonjgozjgarjgYTjgIIKCiMjIOaknOiovAoKLSA0NeOCv+ODl+ODq++8iGs9Mi4uNOODu07iiaQyNDDjg7vkupLjgYTjgavntKAxMivpnZ7kupLjgYTjgavntKAzM++8iSs444Kz44O844OJ44Kx44O844K5CiAgQUxMIFBBU1Pjg7swLjLnp5Ljg7tzdGRsaWLjga7jgb/jg7vmsbrlrprnmoTvvIjlho3lrp/ooYzjgadKU09OIGJ5dGUtaWRlbnRpY2Fs44O7CiAgZWxhcHNlZOashOS7peWklu+8ieOAggotIFQyL1Q144GvUlJFRi9udWxsc3BhY2Xjga7ni6znq4vntYzot6/jgIJUNOmdnuS6kuOBhOOBq+e0oOOBr07iiaQyNTbjgacKICDljZjpoIXlrZDlvaLpgIblhpnlg4/jga7lhajliJfmjJnvvIh3ZWxsLWRlZmluZWTmgKfjgYvjgollX3Ig4omhIDAgbW9kIE4vbl9y77yJ44GnCiAg6Z2e5a2Y5Zyo44KS56K66KqN77yI5a6a55CGM+OBruaciemZkOOCr+ODreOCueODgeOCp+ODg+OCr++8ieOAggotIFQ1OiDkupLjgYTjgavntKA344Kx44O844K544Gnz4heey0xfShUKe+8iOeLrOeri251bGxzcGFjZee1jOi3r++8ieOBjAogIGRpbSA9IOKIj2RpbSBDX3Ljg7vlhajln7rlupXjgYxU44Gr5YaZ44KL44O7eC3lronlrpoKICDvvIhLMzIzMCBMZW1tYSBCJ+WbnuW4sO+8ieOAgumdnuS6kuOBhOOBq+e0oDHjgrHjg7zjgrnjgadkaW0ga2VyIM+IID4gMOOAggotIOWHuuWKmzogcmVzZWFyY2gvZXhwZXJpbWVudHMvZ3JpZC1nY2QtdGVuc29yLXNpZGUtMDUzNXotMjAyNjEyMjUvCgojIyDlrp/oo4VsZXNzb27vvIjplovnmbrkuK3jgavnmbropovjg7vkv67mraPmuIjjgb/jg7vlsIbmnaXjga7jgq3jg4Pjg4jlkJHjgZHvvIkKCjEuIOe0oOactENSVOOBrumAhu+8iGQnX3IgPSAoTi9uX3IpXnstMX3vvInjga/pu5njgaPjgablpLHmlZfjgZnjgosKICAg77yI5bqn5qiZ44GMKE4vbl9yKeWAjeOBq+atquOCgO+8ieOAguato+OBl+OBhOS/guaVsCgoTi9uX3IpwrIpXnstMX3jga8KICAgVDTjga7jgrnjg53jg4Pjg4jmpJzmn7vjgafjga7jgb/mpJzlh7rlj6/og73jgIIKMi4gz4niiJjPiOOBrndyYXBhcm91bmTpoIXjga9uX3JNX3IgPSBOwrdkX3Ig4omhIDAgKG1vZCBOKeOBp+a2iOOBiOOCi+OAggogICDluqfmqJnjgZTjgajjgavnsKHntITjgZvjgZrmjIfmlbDjgpLpm4bjgoHjgabjgYvjgoltb2QgTuOCkuWPluOCi+OAggozLiBSUkVG44Gu5pei5a2YbGVzc29u77yI5oy/5YWl5YmN44Gr5YWo44OU44Oc44OD44OI5YiX44Gn5YmK5rib77yJ44KS5YaN5Yip55So44CCCgojIyDjgqjjg5Tjgrnjg4bjg5/jg4Pjgq/nirbmhYsKCi0g5Li75by1MS0044Gv5YWo56ew6Ki85piO77yIa2l0IFJFQURNReOBq0xlbW1hIDDjg7tUaGVvcmVtIDEtM+OBruWujOWFqOiovOaYju+8ieOAggotIGNlbnN1c+OBr+aciemZkOOCteODneODvOODiO+8iE7iiaQyNDDjgr/jg5fjg6vjg7tO4omkMjU25o6i57Si44O7a+KJpDTvvInjgIIKLSBnY2Q+MeOBp+OBruOAjFLlhoXku6Pmm7/ku6PooajjgI3jga7nqY3mpbXnmoTlrprlvI/ljJbjga9ub3QtY2xhaW1lZAogIO+8iOS4u+W8teOBr+ato+eiuuOBquWQpuWumueahOeJueW+tOOBpeOBkTog5Y2Y5bCE6Ly46YCB44Gu6Z2e5a2Y5Zyo44Go6Zqc5a6z44Gu5rG65a6a77yJ44CCCi0gMTHDlzEx56m655ukVU5LTk9XTuS4jeWkieODu3ZlcmRpY3Rz5LiN5raI6LK744O7Y2hlY2sucHkvYnVpbGQucHnmnKrlrp/mlr0KICDvvIhyZXBvIGNoZWNrb3V044Gq44GX44O75oWj5L6L6ZaL56S677yJ44CCCgojIyDmrKHlm54KCi0gS+eVquWPt+OBr0szMjQx5Lul6ZmN44CCCi0g5YCZ6KOcOiAoYSkgZ2NkPjHjgafjga5UIOKIqSBGXzJb4p+oZ8yD4p+pXeOBruani+mAoOOBqAogIGRpbSDPiF57LTF9KFQpID0gZGltKFQg4oipIEZfMlvin6hnzIPin6ldKSArIE4g4oiSIETjga7lub7kvZXnmoTmhI/lkbPjgIIKICAoYikgRO+8iOWvvuinkumDqOWIhue+pOS9jeaVsO+8ieOBqM685YG0aW0gzrwgPSBpZGVhbCgoeF5OKzEpL0wp44Gu5Y+M5a++55qE6Zai5L+C44CCCiAgKGMpIEszMjM55Yqg576k5YiG6aGe44Go44Gu57WE44G/5ZCI44KP44Gb44Gr44KI44KLZ2NkPjHniYjlj4zlr77jga7mraPjgZfjgYTlrprlvI/ljJbjgIIKICAoZCkgceeCueeJiOODu+WbuuWumuW5heOBuOOBruaOpee2mu+8iOedgOaJi+WJjeOBq+acgOaWsG1haW7jgafph43opIfnorroqo3vvInjgIIK
+# 2026-12-25 grid-gcd-tensor-side (0535z fastlane)
+
+## セッション概要
+
+K3238（0445z）がopen候補(d)として残しK3239に継承された
+「gcd>1でのテンソル積側との対応」を解決した。仮番号 K3240。
+同セッションでK3238（出版 ad9fb540・claims CLOSE 674a6e8e）と
+K3239（出版 d40ea861・claims CLOSE 212ecb1e）を出版済み。
+
+## 定理（全称・任意k≥2・任意gcd・任意パリティ）
+
+A := ⊗_r F_2[x]/(x^{n_r}+1) = F_2[⊕_r Z_{n_r}]（群代数）・
+対角代数準同型 ψ: F_2[x]/(x^N+1) → A, x ↦ ⊗_r x^{N/n_r}
+（群要素g̃）・D := ord(g̃) = lcm_r (n_r/gcd(n_r, N/n_r)) について:
+
+1. **im ψ = F_2[⟨g̃⟩]**（部分群代数の埋め込み）・dim im ψ = D。
+2. **ker ψ = ideal(x^D+1)**・dim ker ψ = N − D。
+3. **ψが代数同型 ⟺ D = N ⟺ 互いに素**
+   （D ≤ lcm(n_r) ≤ N・非互いに素ならlcm(n_r) < N）。
+4. **互いに素で明示的両側逆写像ω**:
+   d_r = ((N/n_r)²)^{-1} mod n_r・M_r = (N/n_r)d_r とすると
+   key identity (N/n_r)M_s ≡ δ_{rs} (mod n_r)・
+   S := Σ(N/n_r)M_r ≡ 1 (mod N) が成り立ち、
+   ω(⊗x_r^{i_r}) = x^{Σi_rM_r mod N} は ψ^{-1}（両側id）。
+
+## 主要な発見
+
+- **テンソル側の双対はgcd>1で消滅する**: 互いに素でのK3230 Lemma B'
+  （テンソルコード⊗C_rのcyclic輸送）はψの代数的内容で、
+  gcd>1ではker ψ = ideal(x^D+1)（dim N−D > 0）が正確な障害。
+  μ側（im μ = ideal((x^N+1)/L)・カーネル加群分類）は
+  イデアル恒等式として存続するので、axis-sum ↔ tensor双対の
+  壊れ方は非対称: 片側だけが生き残る。
+- **素朴CRTはψの逆でない**: ψは素朴CRT relabel a ↦ (a mod n_r)を
+  Z_Nの乗法c-捻り（c = g̃のCRT原像）で合成したもの。
+  逆写像の係数はd_r = (N/n_r)^{-1}ではなく
+  **d_r = ((N/n_r)²)^{-1} mod n_r**。誤った選択は
+  ψ∘ωが座標rで(N/n_r)倍に歪む形で黙って失敗する。
+- **Dの閉形式**: D = lcm_r (n_r/gcd(n_r, N/n_r))。
+  手検証: (2,2)→1・(2,4)→2・(2,6)→3・(3,5)→15=N・
+  (12,12)→1・(15,16)→240=N。
+- 対角像F_2[⟨g̃⟩]はD < Nのとき真の部分群代数: 非互いに素では
+  「対角Z_N」は群⊕Z_{n_r}の全体を見られない。
+
+## 検証
+
+- 45タプル（k=2..4・N≤240・互いに素12+非互いに素33）+8コードケース
+  ALL PASS・0.2秒・stdlibのみ・決定的（再実行でJSON byte-identical・
+  elapsed欄以外）。
+- T2/T5はRREF/nullspaceの独立経路。T4非互いに素はN≤256で
+  単項子形逆写像の全列挙（well-defined性からe_r ≡ 0 mod N/n_r）で
+  非存在を確認（定理3の有限クロスチェック）。
+- T5: 互いに素7ケースでψ^{-1}(T)（独立nullspace経路）が
+  dim = ∏dim C_r・全基底がTに写る・x-安定
+  （K3230 Lemma B'回帰）。非互いに素1ケースでdim ker ψ > 0。
+- 出力: research/experiments/grid-gcd-tensor-side-0535z-20261225/
+
+## 実装lesson（開発中に発見・修正済み・将来のキット向け）
+
+1. 素朴CRTの逆（d'_r = (N/n_r)^{-1}）は黙って失敗する
+   （座標が(N/n_r)倍に歪む）。正しい係数((N/n_r)²)^{-1}は
+   T4のスポット検査でのみ検出可能。
+2. ω∘ψのwraparound項はn_rM_r = N·d_r ≡ 0 (mod N)で消える。
+   座標ごとに簡約せず指数を集めてからmod Nを取る。
+3. RREFの既存lesson（挿入前に全ピボット列で削減）を再利用。
+
+## エピステミック状態
+
+- 主張1-4は全称証明（kit READMEにLemma 0・Theorem 1-3の完全証明）。
+- censusは有限サポート（N≤240タプル・N≤256探索・k≤4）。
+- gcd>1での「R内代替代表」の積極的定式化はnot-claimed
+  （主張は正確な否定的特徴づけ: 単射輸送の非存在と障害の決定）。
+- 11×11空盤UNKNOWN不変・verdicts不消費・check.py/build.py未実施
+  （repo checkoutなし・慣例開示）。
+
+## 次回
+
+- K番号はK3241以降。
+- 候補: (a) gcd>1でのT ∩ F_2[⟨g̃⟩]の構造と
+  dim ψ^{-1}(T) = dim(T ∩ F_2[⟨g̃⟩]) + N − Dの幾何的意味。
+  (b) D（対角部分群位数）とμ側im μ = ideal((x^N+1)/L)の双対的関係。
+  (c) K3239加群分類との組み合わせによるgcd>1版双対の正しい定式化。
+  (d) q点版・固定幅への接続（着手前に最新mainで重複確認）。

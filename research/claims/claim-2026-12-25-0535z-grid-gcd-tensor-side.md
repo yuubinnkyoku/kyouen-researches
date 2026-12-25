@@ -1,1 +1,59 @@
-claim-2026-12-25-0535z-grid-gcd-tensor-side.mdLS0tCmNsYWltX2lkOiBjbGFpbS0yMDI2LTEyLTI1LTA1MzV6LWdyaWQtZ2NkLXRlbnNvci1zaWRlCnNlc3Npb246IDIwMjYtMTItMjUgMDUzNXogZmFzdGxhbmUKc3RhdHVzOiBPUEVOCmNyZWF0ZWQ6IDIwMjYtMTItMjUKaXRlbXM6IFtLMzI0MF0KLS0tCgojIGNsYWltOiBncmlk56mN44OG44Oz44K944Or56mN5YG044Gu6Z2e5LqS44GE44Gr57Sg5LiA6Iis5YyW77yISzMyMzggb3BlbuWAmeijnChkKeOBruino+axuu+8iQoKIyMg55uu5qiZCgpLMzIzOO+8iDA0NDV644O76Z2e5LqS44GE44Gr57Sg44Kr44O844ON44Or5qeL6YCg77yJ44GMb3BlbuWAmeijnChkKeOBqOOBl+OBpuaui+OBlwpLMzIzOeOBrm9wZW5fcXVlc3Rpb25z44Gr57aZ5om/44GV44KM44Gf44CMZ2NkPjHjgafjga7jg4bjg7Pjgr3jg6vnqY3lgbTjgajjga7lr77lv5zjgI3jgpIK5YWo56ew5a6a55CG44Go44GX44Gm6Kej5rG644GZ44KL44CC5LqS44GE44Gr57Sg44GnSzMyMzAgTGVtbWEgQifjgYzkuI7jgYjjgabjgYTjgZ8K44OG44Oz44K944Or44Kz44O844OJ44GuY3ljbGlj6Ly46YCB44GM44CBZ2NkPjHjgafjganjgYbjgarjgovjgYvjgpLmraPnorrjgavmsbrlrprjgZnjgovjgIIKCiMjIOS4u+W8te+8iOS7rueVquWPtyBLMzI0MOODu+WFqOensOODu+S7u+aEj2viiaUy44O75Lu75oSPZ2Nk44O75Lu75oSP44OR44Oq44OG44Kj77yJCgpBIDo9IOKKl19yIEZfMlt4XS8oeF57bl9yfSsxKSA9IEZfMltaX3tuXzF94oqV4oCm4oqVWl97bl9rfV3vvIjnvqTku6PmlbDvvInjgajjgZfjgIEK5a++6KeS5Luj5pWw5rqW5ZCM5Z6LIM+IOiBSID0gRl8yW3hdLyh4Xk4rMSkg4oaSIEEsIHgg4oamIOKKl19yIHhee04vbl9yfQrvvIjnvqTopoHntKBnzIPvvInjg7tEIDo9IG9yZChnzIMpID0gbGNtX3IgKG5fci9nY2Qobl9yLCBOL25fcikpIOOBq+OBpOOBhOOBpjoKCjEuIGltIM+IID0gRl8yW+KfqGfMg+KfqV3vvIjpg6jliIbnvqTku6PmlbDjgajjgZfjgabln4vjgoHovrzjgb/vvInjg7tkaW0gaW0gz4ggPSBE44CCCjIuIGtlciDPiCA9IGlkZWFsKHheRCsxKeODu2RpbSBrZXIgz4ggPSBOIOKIkiBE77yIRCB8IE4g44Gv5bi444Gr5oiQ56uL77yJ44CCCjMuIM+I44GM5Luj5pWw5ZCM5Z6LIOKfuiBEID0gTiDin7ogbl9y44GM5LqS44GE44Gr57Sg44CCCjQuIOS6kuOBhOOBq+e0oOOBp+OBr+aYjuekuueahOS4oeWBtOmAhuWGmeWDj8+J77yIZF9yID0gKChOL25fcinCsileey0xfSBtb2Qgbl9y44O7CiAgIE1fciA9IChOL25fcilkX3Ljg7trZXkgaWRlbnRpdHkgKE4vbl9yKU1fcyDiiaEgzrRfe3JzfSBtb2Qgbl9y44O7CiAgIM6jKE4vbl9yKU1fciDiiaEgMSBtb2QgTu+8ieOBjOWtmOWcqOOBl+OAgc+I4oiYz4kgPSBpZOODu8+J4oiYz4ggPSBpZOOAggoK57O7OiDkupLjgYTjgavntKDjgafjg4bjg7Pjgr3jg6vjgrPjg7zjg4lUID0g4oqXQ19y44Gu6Ly46YCBz4heey0xfShUKeOBr3gt5a6J5a6aCu+8iFjCt1Qg4oqGIFTmiJDliIbjgZTjgajvvInjgafplbfjgZVO44GuY3ljbGljIGNvZGXjg7tkaW0gPSDiiI9kaW0gQ19yCu+8iEszMjMwIExlbW1hIEIn44Gu5Luj5pWw55qE5YaF5a6577yJ44CCZ2NkPjHjgafjga/ovLjpgIHjga9rZXIgz4jvvIhkaW0gTuKIkkQgPiAw77yJCuOBp+ato+eiuuOBq+manOWus+S7mOOBkeOBleOCjOOAgeODhuODs+OCveODq+WBtOOBrlLlhoXmqJnmupbku6Pooajjga/lrZjlnKjjgZfjgarjgYTjgIIKzrzlgbTvvIhLMzIzOC9LMzIzOe+8ieOBr+WtmOe2muOBmeOCi+OBruOBp+OAgWF4aXMtc3VtIOKGlCB0ZW5zb3Llj4zlr77jga4K6Z2e5a++56ew44Gq5aOK44KM5pa544GM5a6M5YWo5rG65a6a44GV44KM44KL44CCCgojIyDmpJzoqLzoqIjnlLsKCi0g5rG65a6a55qE5qSc6Ki844K544Kv44Oq44OX44OI77yIc3RkbGli44Gu44G/44O75YaN5a6f6KGM44GnYnl0ZS1pZGVudGljYWwgSlNPTu+8iToKICA0NeOCv+ODl+ODq++8iGs9Mi4uNOODu07iiaQyNDDjg7vkupLjgYTjgavntKAxMivpnZ7kupLjgYTjgavntKAzM++8iSs444Kz44O844OJ44Kx44O844K544CCCiAgVDE6IETlhazlvI8gdnMg6LuM6YGT5q2p6KGM44CCVDI6IM+I6KGM5YiX44GucmFuayA9IETvvIjni6znq4tSUkVG77yJ44CCCiAgVDM6IHheRCsxIOKIiCBrZXIgz4jjgIJUNDog5LqS44GE44Gr57Sg44Gnz4njga7mgZLnrYnlvI/vvIhTIOKJoSAxIG1vZCBO44O7CiAgz4niiJjPiOWFqOWfuuW6leODu8+I4oiYz4njgrnjg53jg4Pjg4jvvInjg7vpnZ7kupLjgYTjgavntKBO4omkMjU244Gn5Y2Y6YCG5b2i44Gu5YWo5YiX5oyZ6Z2e5a2Y5Zyo44CCCiAgVDU6IOKKl0NfcuasoeWFg+ODu+S6kuOBhOOBq+e0oOOBp8+IXnstMX0oVCnjga7mrKHlhYPjg7vlpqXlvZPmgKfjg7t4LeWuieWumgogIO+8iOeLrOeri251bGxzcGFjZee1jOi3r++8ieOAglQ2OiBjb3ByaW1lIOKfuiBEID0gTuOAggotIOioiOeul+e1kOaenOOCkuWFqOensOWumueQhuOBqOOBl+OBpumBjuWkp+S4u+W8teOBl+OBquOBhOOAguS4u+W8tTEtNOOBr1JFQURNReOBruWujOWFqOiovOaYjuOAgQogIOOCueOCr+ODquODl+ODiOOBr+aciemZkOODgeOCp+ODg+OCr+OAglQ044Gu6Z2e5LqS44GE44Gr57Sg5o6i57Si44Gv5Y2Y6aCF5byP5b2i5peP5YaF44GuCiAg44Kv44Ot44K544OB44Kn44OD44Kv44Gn44CB5LiA6Iis6YCG5YaZ5YOP44Gu6Z2e5a2Y5Zyo44Gv5a6a55CGM+OBp+iovOaYjua4iOOBv+OAggotIDExw5cxMeOBr1VOS05PV07kuI3lpInjg7t2ZXJkaWN0c+S4jea2iOiyu+ODu2NoZWNrLnB5L2J1aWxkLnB55pyq5a6f5pa9CiAg77yIcmVwbyBjaGVja291dOOBquOBl+ODu+aFo+S+i+mWi+ekuu+8ieOAggoKIyMg5YKZ6ICDCgotIEvnlarlj7fjga/ku67nlarlj7fvvIhBR0VOVFMubWTopo/ntITvvInjg7twdXNo55u05YmN44Gr5pyA5pawbWFpbuOBp+WGjeeiuuiqjeOBmeOCi+OAggogIDA1MzV65pmC54K544Gu5pyA5pawbWFpbiAyMTJlY2IxZe+8iDA1OjA4OjI2Wu+8ieOBpyBpdGVtcyDjgbjjga4KICDmnIDntYLjgrPjg5/jg4Pjg4jjga8gZDQwZWE4NjEgPSBLMzIzOe+8iOacrOOCu+ODg+OCt+ODp+ODs++8ieODu0szMjQw44Gv5pyq5L2/55So44CCCi0g5pys5Lu244GvSzMyMzkgb3Blbl9xdWVzdGlvbnPjgIxnY2Q+MeOBp+OBruODhuODs+OCveODq+epjeWBtOOBqOOBruWvvuW/nAogIO+8iEszMjM4IG9wZW7jgYvjgonntpnmib/vvInjgI3jga7nm7TmjqXjga7op6PmsbrjgIIK
+---
+claim_id: claim-2026-12-25-0535z-grid-gcd-tensor-side
+session: 2026-12-25 0535z fastlane
+status: OPEN
+created: 2026-12-25
+items: [K3240]
+---
+
+# claim: grid積テンソル積側の非互いに素一般化（K3238 open候補(d)の解決）
+
+## 目標
+
+K3238（0445z・非互いに素カーネル構造）がopen候補(d)として残し
+K3239のopen_questionsに継承された「gcd>1でのテンソル積側との対応」を
+全称定理として解決する。互いに素でK3230 Lemma B'が与えていた
+テンソルコードのcyclic輸送が、gcd>1でどうなるかを正確に決定する。
+
+## 主張（仮番号 K3240・全称・任意k≥2・任意gcd・任意パリティ）
+
+A := ⊗_r F_2[x]/(x^{n_r}+1) = F_2[Z_{n_1}⊕…⊕Z_{n_k}]（群代数）とし、
+対角代数準同型 ψ: R = F_2[x]/(x^N+1) → A, x ↦ ⊗_r x^{N/n_r}
+（群要素g̃）・D := ord(g̃) = lcm_r (n_r/gcd(n_r, N/n_r)) について:
+
+1. im ψ = F_2[⟨g̃⟩]（部分群代数として埋め込み）・dim im ψ = D。
+2. ker ψ = ideal(x^D+1)・dim ker ψ = N − D（D | N は常に成立）。
+3. ψが代数同型 ⟺ D = N ⟺ n_rが互いに素。
+4. 互いに素では明示的両側逆写像ω（d_r = ((N/n_r)²)^{-1} mod n_r・
+   M_r = (N/n_r)d_r・key identity (N/n_r)M_s ≡ δ_{rs} mod n_r・
+   Σ(N/n_r)M_r ≡ 1 mod N）が存在し、ψ∘ω = id・ω∘ψ = id。
+
+系: 互いに素でテンソルコードT = ⊗C_rの輸送ψ^{-1}(T)はx-安定
+（X·T ⊆ T成分ごと）で長さNのcyclic code・dim = ∏dim C_r
+（K3230 Lemma B'の代数的内容）。gcd>1では輸送はker ψ（dim N−D > 0）
+で正確に障害付けされ、テンソル側のR内標準代表は存在しない。
+μ側（K3238/K3239）は存続するので、axis-sum ↔ tensor双対の
+非対称な壊れ方が完全決定される。
+
+## 検証計画
+
+- 決定的検証スクリプト（stdlibのみ・再実行でbyte-identical JSON）:
+  45タプル（k=2..4・N≤240・互いに素12+非互いに素33）+8コードケース。
+  T1: D公式 vs 軌道歩行。T2: ψ行列のrank = D（独立RREF）。
+  T3: x^D+1 ∈ ker ψ。T4: 互いに素でωの恒等式（S ≡ 1 mod N・
+  ω∘ψ全基底・ψ∘ωスポット）・非互いに素N≤256で単逆形の全列挙非存在。
+  T5: ⊗C_r次元・互いに素でψ^{-1}(T)の次元・妥当性・x-安定
+  （独立nullspace経路）。T6: coprime ⟺ D = N。
+- 計算結果を全称定理として過大主張しない。主張1-4はREADMEの完全証明、
+  スクリプトは有限チェック。T4の非互いに素探索は単項式形族内の
+  クロスチェックで、一般逆写像の非存在は定理3で証明済み。
+- 11×11はUNKNOWN不変・verdicts不消費・check.py/build.py未実施
+  （repo checkoutなし・慣例開示）。
+
+## 備考
+
+- K番号は仮番号（AGENTS.md規約）・push直前に最新mainで再確認する。
+  0535z時点の最新main 212ecb1e（05:08:26Z）で items への
+  最終コミットは d40ea861 = K3239（本セッション）・K3240は未使用。
+- 本件はK3239 open_questions「gcd>1でのテンソル積側との対応
+  （K3238 openから継承）」の直接の解決。

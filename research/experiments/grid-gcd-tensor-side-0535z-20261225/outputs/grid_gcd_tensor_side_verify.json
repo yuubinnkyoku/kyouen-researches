@@ -1,1 +1,1120 @@
-outputs/grid_gcd_tensor_side_verify.jsonewogImNoZWNrX2NvdW50ZXIiOiB7CiAgIlQxX0Rfb3JkZXIiOiA0NSwKICAiVDJfZGlta2VyIjogNDUsCiAgIlQyX3JhbmtfaXNfRCI6IDQ1LAogICJUM194RHBsdXMxX2luX2tlciI6IDQ1LAogICJUNF9pbnZlcnNlX3N1bSI6IDEyLAogICJUNF9ub19pbnZlcnNlIjogMzMsCiAgIlQ0X3JvdW5kdHJpcF9vbXBzaSI6IDEyLAogICJUNF9zcG90X3BzaW9tIjogMTIsCiAgIlQ1X2tlcl9wb3NpdGl2ZSI6IDEsCiAgIlQ1X3ByZWltYWdlX2RpbSI6IDcsCiAgIlQ1X3ByZWltYWdlX3ZhbGlkIjogNywKICAiVDVfdGVuc29yX2RpbSI6IDgsCiAgIlQ1X3hfc3RhYmxlIjogNywKICAiVDZfY29wcmltZV9pZmZfRF9OIjogNDUKIH0sCiAiY29kZV9jYXNlcyI6IFsKICB7CiAgICJjaGVja3MiOiB7CiAgICAiVDVfcHJlaW1hZ2VfZGltIjogdHJ1ZSwKICAgICJUNV9wcmVpbWFnZV92YWxpZCI6IHRydWUsCiAgICAiVDVfdGVuc29yX2RpbSI6IHRydWUsCiAgICAiVDVfeF9zdGFibGUiOiB0cnVlCiAgIH0sCiAgICJkaW1zIjogWwogICAgMSwKICAgIDUKICAgXSwKICAgImciOiBbCiAgICAiMHg3IiwKICAgICIweDEiCiAgIF0sCiAgICJuIjogWwogICAgMywKICAgIDUKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiY2hlY2tzIjogewogICAgIlQ1X3ByZWltYWdlX2RpbSI6IHRydWUsCiAgICAiVDVfcHJlaW1hZ2VfdmFsaWQiOiB0cnVlLAogICAgIlQ1X3RlbnNvcl9kaW0iOiB0cnVlLAogICAgIlQ1X3hfc3RhYmxlIjogdHJ1ZQogICB9LAogICAiZGltcyI6IFsKICAgIDIsCiAgICA1CiAgIF0sCiAgICJnIjogWwogICAgIjB4MyIsCiAgICAiMHgxIgogICBdLAogICAibiI6IFsKICAgIDMsCiAgICA1CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgImNoZWNrcyI6IHsKICAgICJUNV9wcmVpbWFnZV9kaW0iOiB0cnVlLAogICAgIlQ1X3ByZWltYWdlX3ZhbGlkIjogdHJ1ZSwKICAgICJUNV90ZW5zb3JfZGltIjogdHJ1ZSwKICAgICJUNV94X3N0YWJsZSI6IHRydWUKICAgfSwKICAgImRpbXMiOiBbCiAgICAyLAogICAgNAogICBdLAogICAiZyI6IFsKICAgICIweDMiLAogICAgIjB4MSIKICAgXSwKICAgIm4iOiBbCiAgICAzLAogICAgNAogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJjaGVja3MiOiB7CiAgICAiVDVfcHJlaW1hZ2VfZGltIjogdHJ1ZSwKICAgICJUNV9wcmVpbWFnZV92YWxpZCI6IHRydWUsCiAgICAiVDVfdGVuc29yX2RpbSI6IHRydWUsCiAgICAiVDVfeF9zdGFibGUiOiB0cnVlCiAgIH0sCiAgICJkaW1zIjogWwogICAgMSwKICAgIDMKICAgXSwKICAgImciOiBbCiAgICAiMHgzIiwKICAgICIweDEiCiAgIF0sCiAgICJuIjogWwogICAgMiwKICAgIDMKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiY2hlY2tzIjogewogICAgIlQ1X2tlcl9wb3NpdGl2ZSI6IHRydWUsCiAgICAiVDVfdGVuc29yX2RpbSI6IHRydWUKICAgfSwKICAgImRpbXMiOiBbCiAgICAxLAogICAgMywKICAgIDUKICAgXSwKICAgImciOiBbCiAgICAiMHg3IiwKICAgICIweDEiLAogICAgIjB4MSIKICAgXSwKICAgIm4iOiBbCiAgICAzLAogICAgMywKICAgIDUKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiY2hlY2tzIjogewogICAgIlQ1X3ByZWltYWdlX2RpbSI6IHRydWUsCiAgICAiVDVfcHJlaW1hZ2VfdmFsaWQiOiB0cnVlLAogICAgIlQ1X3RlbnNvcl9kaW0iOiB0cnVlLAogICAgIlQ1X3hfc3RhYmxlIjogdHJ1ZQogICB9LAogICAiZGltcyI6IFsKICAgIDEsCiAgICAzLAogICAgNQogICBdLAogICAiZyI6IFsKICAgICIweDMiLAogICAgIjB4MSIsCiAgICAiMHgxIgogICBdLAogICAibiI6IFsKICAgIDIsCiAgICAzLAogICAgNQogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJjaGVja3MiOiB7CiAgICAiVDVfcHJlaW1hZ2VfZGltIjogdHJ1ZSwKICAgICJUNV9wcmVpbWFnZV92YWxpZCI6IHRydWUsCiAgICAiVDVfdGVuc29yX2RpbSI6IHRydWUsCiAgICAiVDVfeF9zdGFibGUiOiB0cnVlCiAgIH0sCiAgICJkaW1zIjogWwogICAgMiwKICAgIDUsCiAgICA3CiAgIF0sCiAgICJnIjogWwogICAgIjB4MyIsCiAgICAiMHgxIiwKICAgICIweDEiCiAgIF0sCiAgICJuIjogWwogICAgMywKICAgIDUsCiAgICA3CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgImNoZWNrcyI6IHsKICAgICJUNV9wcmVpbWFnZV9kaW0iOiB0cnVlLAogICAgIlQ1X3ByZWltYWdlX3ZhbGlkIjogdHJ1ZSwKICAgICJUNV90ZW5zb3JfZGltIjogdHJ1ZSwKICAgICJUNV94X3N0YWJsZSI6IHRydWUKICAgfSwKICAgImRpbXMiOiBbCiAgICAxLAogICAgMywKICAgIDUsCiAgICA3CiAgIF0sCiAgICJnIjogWwogICAgIjB4MyIsCiAgICAiMHgxIiwKICAgICIweDEiLAogICAgIjB4MSIKICAgXSwKICAgIm4iOiBbCiAgICAyLAogICAgMywKICAgIDUsCiAgICA3CiAgIF0sCiAgICJvayI6IHRydWUKICB9CiBdLAogIm1ldGEiOiB7CiAgImNvZGVfY2FzZXMiOiA4LAogICJlbGFwc2VkX3NlYyI6IDAuMTY4LAogICJmYWlsIjogMCwKICAicmVzdWx0IjogIkFMTCBQQVNTIiwKICAic2NyaXB0IjogImdyaWRfZ2NkX3RlbnNvcl9zaWRlX3ZlcmlmeS5weSIsCiAgInNlc3Npb24iOiAiMjAyNi0xMi0yNSAwNTM1eiBmYXN0bGFuZSIsCiAgInRoZW9yZW0iOiAia2VyIHBzaSA9IGlkZWFsKHheRCsxKSwgRCA9IGxjbV9yIG5fci9nY2Qobl9yLE4vbl9yKTsgcHNpIGlzIGFuIEZfMi1hbGdlYnJhIGlzbyBpZmYgcGFpcndpc2UgY29wcmltZSIsCiAgInR1cGxlcyI6IDQ1CiB9LAogInR1cGxlcyI6IFsKICB7CiAgICJEIjogMSwKICAgIk4iOiA0LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMywKICAgIm4iOiBbCiAgICAyLAogICAgMgogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogNiwKICAgIk4iOiA2LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfaW52ZXJzZV9zdW0iOiB0cnVlLAogICAgIlQ0X3JvdW5kdHJpcF9vbXBzaSI6IHRydWUsCiAgICAiVDRfc3BvdF9wc2lvbSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IHRydWUsCiAgICJkaW1rZXIiOiAwLAogICAibiI6IFsKICAgIDIsCiAgICAzCiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAyLAogICAiTiI6IDgsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiA2LAogICAibiI6IFsKICAgIDIsCiAgICA0CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxMCwKICAgIk4iOiAxMCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X2ludmVyc2Vfc3VtIjogdHJ1ZSwKICAgICJUNF9yb3VuZHRyaXBfb21wc2kiOiB0cnVlLAogICAgIlQ0X3Nwb3RfcHNpb20iOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiB0cnVlLAogICAiZGlta2VyIjogMCwKICAgIm4iOiBbCiAgICAyLAogICAgNQogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMywKICAgIk4iOiAxMiwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDksCiAgICJuIjogWwogICAgMiwKICAgIDYKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDQsCiAgICJOIjogMTYsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiAxMiwKICAgIm4iOiBbCiAgICAyLAogICAgOAogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMTgsCiAgICJOIjogMTgsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9pbnZlcnNlX3N1bSI6IHRydWUsCiAgICAiVDRfcm91bmR0cmlwX29tcHNpIjogdHJ1ZSwKICAgICJUNF9zcG90X3BzaW9tIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogdHJ1ZSwKICAgImRpbWtlciI6IDAsCiAgICJuIjogWwogICAgMiwKICAgIDkKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEsCiAgICJOIjogOSwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDgsCiAgICJuIjogWwogICAgMywKICAgIDMKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEyLAogICAiTiI6IDEyLAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfaW52ZXJzZV9zdW0iOiB0cnVlLAogICAgIlQ0X3JvdW5kdHJpcF9vbXBzaSI6IHRydWUsCiAgICAiVDRfc3BvdF9wc2lvbSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IHRydWUsCiAgICJkaW1rZXIiOiAwLAogICAibiI6IFsKICAgIDMsCiAgICA0CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxNSwKICAgIk4iOiAxNSwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X2ludmVyc2Vfc3VtIjogdHJ1ZSwKICAgICJUNF9yb3VuZHRyaXBfb21wc2kiOiB0cnVlLAogICAgIlQ0X3Nwb3RfcHNpb20iOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiB0cnVlLAogICAiZGlta2VyIjogMCwKICAgIm4iOiBbCiAgICAzLAogICAgNQogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMiwKICAgIk4iOiAxOCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDE2LAogICAibiI6IFsKICAgIDMsCiAgICA2CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAyNCwKICAgIk4iOiAyNCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X2ludmVyc2Vfc3VtIjogdHJ1ZSwKICAgICJUNF9yb3VuZHRyaXBfb21wc2kiOiB0cnVlLAogICAgIlQ0X3Nwb3RfcHNpb20iOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiB0cnVlLAogICAiZGlta2VyIjogMCwKICAgIm4iOiBbCiAgICAzLAogICAgOAogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMywKICAgIk4iOiAyNywKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDI0LAogICAibiI6IFsKICAgIDMsCiAgICA5CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDE2LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMTUsCiAgICJuIjogWwogICAgNCwKICAgIDQKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDIwLAogICAiTiI6IDIwLAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfaW52ZXJzZV9zdW0iOiB0cnVlLAogICAgIlQ0X3JvdW5kdHJpcF9vbXBzaSI6IHRydWUsCiAgICAiVDRfc3BvdF9wc2lvbSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IHRydWUsCiAgICJkaW1rZXIiOiAwLAogICAibiI6IFsKICAgIDQsCiAgICA1CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiA2LAogICAiTiI6IDI0LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMTgsCiAgICJuIjogWwogICAgNCwKICAgIDYKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDIsCiAgICJOIjogMzIsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiAzMCwKICAgIm4iOiBbCiAgICA0LAogICAgOAogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMzAsCiAgICJOIjogMzAsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9pbnZlcnNlX3N1bSI6IHRydWUsCiAgICAiVDRfcm91bmR0cmlwX29tcHNpIjogdHJ1ZSwKICAgICJUNF9zcG90X3BzaW9tIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogdHJ1ZSwKICAgImRpbWtlciI6IDAsCiAgICJuIjogWwogICAgNSwKICAgIDYKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEsCiAgICJOIjogMzYsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiAzNSwKICAgIm4iOiBbCiAgICA2LAogICAgNgogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogNiwKICAgIk4iOiA1NCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDQ4LAogICAibiI6IFsKICAgIDYsCiAgICA5CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDY0LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogNjMsCiAgICJuIjogWwogICAgOCwKICAgIDgKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEsCiAgICJOIjogMTQ0LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMTQzLAogICAibiI6IFsKICAgIDEyLAogICAgMTIKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDI0MCwKICAgIk4iOiAyNDAsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9pbnZlcnNlX3N1bSI6IHRydWUsCiAgICAiVDRfcm91bmR0cmlwX29tcHNpIjogdHJ1ZSwKICAgICJUNF9zcG90X3BzaW9tIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogdHJ1ZSwKICAgImRpbWtlciI6IDAsCiAgICJuIjogWwogICAgMTUsCiAgICAxNgogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMSwKICAgIk4iOiA4LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogNywKICAgIm4iOiBbCiAgICAyLAogICAgMiwKICAgIDIKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDMsCiAgICJOIjogMTIsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiA5LAogICAibiI6IFsKICAgIDIsCiAgICAyLAogICAgMwogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMiwKICAgIk4iOiAxOCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDE2LAogICAibiI6IFsKICAgIDIsCiAgICAzLAogICAgMwogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogNiwKICAgIk4iOiAyNCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDE4LAogICAibiI6IFsKICAgIDIsCiAgICAzLAogICAgNAogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMzAsCiAgICJOIjogMzAsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9pbnZlcnNlX3N1bSI6IHRydWUsCiAgICAiVDRfcm91bmR0cmlwX29tcHNpIjogdHJ1ZSwKICAgICJUNF9zcG90X3BzaW9tIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogdHJ1ZSwKICAgImRpbWtlciI6IDAsCiAgICJuIjogWwogICAgMiwKICAgIDMsCiAgICA1CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDM2LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMzUsCiAgICJuIjogWwogICAgMiwKICAgIDMsCiAgICA2CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDI3LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMjYsCiAgICJuIjogWwogICAgMywKICAgIDMsCiAgICAzCiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiA0LAogICAiTiI6IDM2LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMzIsCiAgICJuIjogWwogICAgMywKICAgIDMsCiAgICA0CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiA1LAogICAiTiI6IDQ1LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogNDAsCiAgICJuIjogWwogICAgMywKICAgIDMsCiAgICA1CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAyLAogICAiTiI6IDU0LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogNTIsCiAgICJuIjogWwogICAgMywKICAgIDMsCiAgICA2CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDE2LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMTUsCiAgICJuIjogWwogICAgMiwKICAgIDIsCiAgICA0CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDMyLAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMzEsCiAgICJuIjogWwogICAgNCwKICAgIDQsCiAgICAyCiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiA2LAogICAiTiI6IDIxNiwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDIxMCwKICAgIm4iOiBbCiAgICA0LAogICAgNiwKICAgIDkKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEsCiAgICJOIjogNjQsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiA2MywKICAgIm4iOiBbCiAgICAyLAogICAgNCwKICAgIDgKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEsCiAgICJOIjogNzIsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiA3MSwKICAgIm4iOiBbCiAgICA2LAogICAgNiwKICAgIDIKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDEwNSwKICAgIk4iOiAxMDUsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9pbnZlcnNlX3N1bSI6IHRydWUsCiAgICAiVDRfcm91bmR0cmlwX29tcHNpIjogdHJ1ZSwKICAgICJUNF9zcG90X3BzaW9tIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogdHJ1ZSwKICAgImRpbWtlciI6IDAsCiAgICJuIjogWwogICAgMywKICAgIDUsCiAgICA3CiAgIF0sCiAgICJvayI6IHRydWUKICB9LAogIHsKICAgIkQiOiAxLAogICAiTiI6IDE2LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMTUsCiAgICJuIjogWwogICAgMiwKICAgIDIsCiAgICAyLAogICAgMgogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMSwKICAgIk4iOiAzNiwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDM1LAogICAibiI6IFsKICAgIDIsCiAgICAyLAogICAgMywKICAgIDMKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDUsCiAgICJOIjogMTM1LAogICAiY2hlY2tzIjogewogICAgIlQxX0Rfb3JkZXIiOiB0cnVlLAogICAgIlQyX2RpbWtlciI6IHRydWUsCiAgICAiVDJfcmFua19pc19EIjogdHJ1ZSwKICAgICJUM194RHBsdXMxX2luX2tlciI6IHRydWUsCiAgICAiVDRfbm9faW52ZXJzZSI6IHRydWUsCiAgICAiVDZfY29wcmltZV9pZmZfRF9OIjogdHJ1ZQogICB9LAogICAiY29wcmltZSI6IGZhbHNlLAogICAiZGlta2VyIjogMTMwLAogICAibiI6IFsKICAgIDMsCiAgICAzLAogICAgMywKICAgIDUKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDIxMCwKICAgIk4iOiAyMTAsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9pbnZlcnNlX3N1bSI6IHRydWUsCiAgICAiVDRfcm91bmR0cmlwX29tcHNpIjogdHJ1ZSwKICAgICJUNF9zcG90X3BzaW9tIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogdHJ1ZSwKICAgImRpbWtlciI6IDAsCiAgICJuIjogWwogICAgMiwKICAgIDMsCiAgICA1LAogICAgNwogICBdLAogICAib2siOiB0cnVlCiAgfSwKICB7CiAgICJEIjogMSwKICAgIk4iOiA2NCwKICAgImNoZWNrcyI6IHsKICAgICJUMV9EX29yZGVyIjogdHJ1ZSwKICAgICJUMl9kaW1rZXIiOiB0cnVlLAogICAgIlQyX3JhbmtfaXNfRCI6IHRydWUsCiAgICAiVDNfeERwbHVzMV9pbl9rZXIiOiB0cnVlLAogICAgIlQ0X25vX2ludmVyc2UiOiB0cnVlLAogICAgIlQ2X2NvcHJpbWVfaWZmX0RfTiI6IHRydWUKICAgfSwKICAgImNvcHJpbWUiOiBmYWxzZSwKICAgImRpbWtlciI6IDYzLAogICAibiI6IFsKICAgIDQsCiAgICA0LAogICAgMiwKICAgIDIKICAgXSwKICAgIm9rIjogdHJ1ZQogIH0sCiAgewogICAiRCI6IDMsCiAgICJOIjogMjQsCiAgICJjaGVja3MiOiB7CiAgICAiVDFfRF9vcmRlciI6IHRydWUsCiAgICAiVDJfZGlta2VyIjogdHJ1ZSwKICAgICJUMl9yYW5rX2lzX0QiOiB0cnVlLAogICAgIlQzX3hEcGx1czFfaW5fa2VyIjogdHJ1ZSwKICAgICJUNF9ub19pbnZlcnNlIjogdHJ1ZSwKICAgICJUNl9jb3ByaW1lX2lmZl9EX04iOiB0cnVlCiAgIH0sCiAgICJjb3ByaW1lIjogZmFsc2UsCiAgICJkaW1rZXIiOiAyMSwKICAgIm4iOiBbCiAgICAyLAogICAgMiwKICAgIDIsCiAgICAzCiAgIF0sCiAgICJvayI6IHRydWUKICB9CiBdCn0=
+{
+ "check_counter": {
+  "T1_D_order": 45,
+  "T2_dimker": 45,
+  "T2_rank_is_D": 45,
+  "T3_xDplus1_in_ker": 45,
+  "T4_inverse_sum": 12,
+  "T4_no_inverse": 33,
+  "T4_roundtrip_ompsi": 12,
+  "T4_spot_psiom": 12,
+  "T5_ker_positive": 1,
+  "T5_preimage_dim": 7,
+  "T5_preimage_valid": 7,
+  "T5_tensor_dim": 8,
+  "T5_x_stable": 7,
+  "T6_coprime_iff_D_N": 45
+ },
+ "code_cases": [
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    1,
+    5
+   ],
+   "g": [
+    "0x7",
+    "0x1"
+   ],
+   "n": [
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    2,
+    5
+   ],
+   "g": [
+    "0x3",
+    "0x1"
+   ],
+   "n": [
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    2,
+    4
+   ],
+   "g": [
+    "0x3",
+    "0x1"
+   ],
+   "n": [
+    3,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    1,
+    3
+   ],
+   "g": [
+    "0x3",
+    "0x1"
+   ],
+   "n": [
+    2,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_ker_positive": true,
+    "T5_tensor_dim": true
+   },
+   "dims": [
+    1,
+    3,
+    5
+   ],
+   "g": [
+    "0x7",
+    "0x1",
+    "0x1"
+   ],
+   "n": [
+    3,
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    1,
+    3,
+    5
+   ],
+   "g": [
+    "0x3",
+    "0x1",
+    "0x1"
+   ],
+   "n": [
+    2,
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    2,
+    5,
+    7
+   ],
+   "g": [
+    "0x3",
+    "0x1",
+    "0x1"
+   ],
+   "n": [
+    3,
+    5,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "checks": {
+    "T5_preimage_dim": true,
+    "T5_preimage_valid": true,
+    "T5_tensor_dim": true,
+    "T5_x_stable": true
+   },
+   "dims": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "g": [
+    "0x3",
+    "0x1",
+    "0x1",
+    "0x1"
+   ],
+   "n": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "ok": true
+  }
+ ],
+ "meta": {
+  "code_cases": 8,
+  "elapsed_sec": 0.168,
+  "fail": 0,
+  "result": "ALL PASS",
+  "script": "grid_gcd_tensor_side_verify.py",
+  "session": "2026-12-25 0535z fastlane",
+  "theorem": "ker psi = ideal(x^D+1), D = lcm_r n_r/gcd(n_r,N/n_r); psi is an F_2-algebra iso iff pairwise coprime",
+  "tuples": 45
+ },
+ "tuples": [
+  {
+   "D": 1,
+   "N": 4,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 3,
+   "n": [
+    2,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "D": 6,
+   "N": 6,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    2,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "D": 2,
+   "N": 8,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 6,
+   "n": [
+    2,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "D": 10,
+   "N": 10,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    2,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "D": 3,
+   "N": 12,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 9,
+   "n": [
+    2,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 4,
+   "N": 16,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 12,
+   "n": [
+    2,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "D": 18,
+   "N": 18,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    2,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 9,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 8,
+   "n": [
+    3,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "D": 12,
+   "N": 12,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    3,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "D": 15,
+   "N": 15,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "D": 2,
+   "N": 18,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 16,
+   "n": [
+    3,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 24,
+   "N": 24,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    3,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "D": 3,
+   "N": 27,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 24,
+   "n": [
+    3,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 16,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 15,
+   "n": [
+    4,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "D": 20,
+   "N": 20,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    4,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "D": 6,
+   "N": 24,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 18,
+   "n": [
+    4,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 2,
+   "N": 32,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 30,
+   "n": [
+    4,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "D": 30,
+   "N": 30,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    5,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 36,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 35,
+   "n": [
+    6,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 6,
+   "N": 54,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 48,
+   "n": [
+    6,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 64,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 63,
+   "n": [
+    8,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 144,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 143,
+   "n": [
+    12,
+    12
+   ],
+   "ok": true
+  },
+  {
+   "D": 240,
+   "N": 240,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    15,
+    16
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 8,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 7,
+   "n": [
+    2,
+    2,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "D": 3,
+   "N": 12,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 9,
+   "n": [
+    2,
+    2,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "D": 2,
+   "N": 18,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 16,
+   "n": [
+    2,
+    3,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "D": 6,
+   "N": 24,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 18,
+   "n": [
+    2,
+    3,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "D": 30,
+   "N": 30,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    2,
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 36,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 35,
+   "n": [
+    2,
+    3,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 27,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 26,
+   "n": [
+    3,
+    3,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "D": 4,
+   "N": 36,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 32,
+   "n": [
+    3,
+    3,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "D": 5,
+   "N": 45,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 40,
+   "n": [
+    3,
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "D": 2,
+   "N": 54,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 52,
+   "n": [
+    3,
+    3,
+    6
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 16,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 15,
+   "n": [
+    2,
+    2,
+    4
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 32,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 31,
+   "n": [
+    4,
+    4,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "D": 6,
+   "N": 216,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 210,
+   "n": [
+    4,
+    6,
+    9
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 64,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 63,
+   "n": [
+    2,
+    4,
+    8
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 72,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 71,
+   "n": [
+    6,
+    6,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "D": 105,
+   "N": 105,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    3,
+    5,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 16,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 15,
+   "n": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 36,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 35,
+   "n": [
+    2,
+    2,
+    3,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "D": 5,
+   "N": 135,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 130,
+   "n": [
+    3,
+    3,
+    3,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "D": 210,
+   "N": 210,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_inverse_sum": true,
+    "T4_roundtrip_ompsi": true,
+    "T4_spot_psiom": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": true,
+   "dimker": 0,
+   "n": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "ok": true
+  },
+  {
+   "D": 1,
+   "N": 64,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 63,
+   "n": [
+    4,
+    4,
+    2,
+    2
+   ],
+   "ok": true
+  },
+  {
+   "D": 3,
+   "N": 24,
+   "checks": {
+    "T1_D_order": true,
+    "T2_dimker": true,
+    "T2_rank_is_D": true,
+    "T3_xDplus1_in_ker": true,
+    "T4_no_inverse": true,
+    "T6_coprime_iff_D_N": true
+   },
+   "coprime": false,
+   "dimker": 21,
+   "n": [
+    2,
+    2,
+    2,
+    3
+   ],
+   "ok": true
+  }
+ ]
+}
