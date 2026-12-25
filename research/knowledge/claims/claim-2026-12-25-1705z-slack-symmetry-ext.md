@@ -32,14 +32,24 @@ case3-q46-winner 以降未着手。
 - **L4（slack ≥ 0）は 622,388 奇数類で違反 0**（出版支持の 5 倍）。
 - **witness との交差 0**: 「最適類 ⟹ slack ≥ 4」（−3 問題の残る経路）
   は無傷。K2563 次課題2 の構造ルート (i) は閉鎖、直接証明のみ残る。
-- K2569 偶数側予想は無傷（奇数 M 走査のみ）。
+- **K2569 偶数側予想も反証確定**（同セッションの偶数 M 拡張走査・
+  M ≤ 4e6・q0=3..49・505,864 類・出版帯 99,136 類は完全再現）:
+  非対称偶数 slack ≤ 4 が 32 類（4 完備オービット）。最小反例
+  M=3272650 = 2·5²·29·37·61・q0=9・slack 0・size 8・非対称。
+  ほか M=3036370（q0=11・slack 0・size 5）・M=1596130・2785450
+  （q0=11・slack 4）。独立検証 200/200 PASS（非対称 32/32 PASS）。
+  副次: 偶数 L4 違反 12 → 40（すべて a/b 対称のまま）・a/b が
+  偶数で初めて slack 0/2 に到達・偶数 c/d 最小 slack 8
+  （M=2605114・q0=5）。K2569 は奇数側・偶数側とも反証確定。
 
 ## 成果物（反映済み）
 
 - kit: research/experiments/slack-symmetry-ext-1705z-20261225/
-  （README・census_slack_ext.js・verify_counter.js・selftest_metrics.js・
-  census-summary.json・census-details.jsonl・census-cdlow.jsonl・
-  verify-counter.jsonl・MANIFEST-sha256）
+  （README・census_slack_ext.js・census_even_ext.js・verify_counter.js・
+  selftest_metrics.js・census-summary.json・census-details.jsonl・
+  census-cdlow.jsonl・verify-counter.jsonl・census-even-summary.json・
+  census-even-details.jsonl・census-even-cdlow.jsonl・
+  verify-counter-even.jsonl・MANIFEST-sha256）
 - K item: K3270（新規・K2569 反証の記録）
 - K2569 status → refuted・K2563 に K3270 relation と次課題2 更新・
   K2567 に K2569 note 更新

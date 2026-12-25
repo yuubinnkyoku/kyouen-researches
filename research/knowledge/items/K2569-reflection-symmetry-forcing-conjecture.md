@@ -10,9 +10,9 @@ topics:
 - first-appearance
 - number-theory
 aliases:
-- refuted (2026-12-25, K3270): the odd-side conjecture is FALSE. Counterexample M=3265445=5*17*41*937, q0=11, w0=(2,5): 5 lattice points, ncut5=198, ndiagMin=392, slack 0, center (2/11,5/11) fixed by NO lattice-preserving reflection (hence asymmetric). 88 asymmetric classes with slack<=4 in the extension census (1e6<M<=4e6 x q0=3..49), minimum slack 0, forming 11 complete w0-orbits. The even-side conjecture remains open (odd-M census only)
+- refuted (2026-12-25, K3270): the odd-side conjecture is FALSE. Counterexample M=3265445=5*17*41*937, q0=11, w0=(2,5): 5 lattice points, ncut5=198, ndiagMin=392, slack 0, center (2/11,5/11) fixed by NO lattice-preserving reflection (hence asymmetric). 88 asymmetric classes with slack<=4 in the extension census (1e6<M<=4e6 x q0=3..49), minimum slack 0, forming 11 complete w0-orbits. The even-side conjecture is ALSO refuted (same session, even-M extension census): 32 asymmetric even-M classes with slack<=4 in 4 complete orbits, minimum slack 0 at M=3272650 (q0=9) and M=3036370 (q0=11)
 - original conjecture (odd side): if a primitive class C (odd M, q0>=3 odd) has slack(C) <= 4, i.e. ndiagMin(C) >= 2*ncut5(C)-8, then C has a lattice-preserving reflection symmetry; equivalently every asymmetric class satisfies ndiagMin <= 2n-10 (slack >= 6). Census at the time: 125,888 odd classes, all 76 with slack<=4 are symmetric (0 asymmetric counterexamples), asymmetric minimum slack 6 at M=40885, q0=9, w0=(5,6) (5 points, n=36, d=62)
-- conjecture (even side, still open): all 24 even-M classes with slack <= 4 (including the 12 slack -2 L4 violations) are symmetric (types a/b only). 0 counterexamples in 99,136 even classes
+- refuted (even side, 2026-12-25 even-M extension census M<=4e6 q0=3..49): 32 asymmetric even-M classes with slack <= 4 in 4 complete orbits: (3036370,11) slack 0 size 5, (3272650,9) slack 0 size 8, (1596130,11) slack 4 size 5, (2785450,11) slack 4 size 8. The published band (99,136 even classes) is reproduced exactly and contains 0 counterexamples, so the old claim was true only on M<=1e6 q0<=33
 - symmetry types: a: w0x+w0y=q0 (center on x+y=1, rho(x,y)=(1-y,1-x)), b: w0x=w0y (center on x=y, rho(x,y)=(y,x)), c: w0x=0 (center on x=0, rho(x,y)=(-x,y)), d: w0y=0 (center on y=0, rho(x,y)=(x,-y)). Types a/b reach slack 0/2 (odd) and -2 (even); types c/d stop at slack 4 in all corpora so far (extension census: 168,324 c/d classes, min slack 4 at M=2679421, q0=5). All extremal classes of K2567 are symmetric; the reflection maps were verified to preserve the actual point sets (verify_extremal.py symVerified all true)
 - mechanism (algebra + machine check): the action of each reflection on (u,v)=(x-y,x+y): type a pairs SHARE u (u preserved, v -> 2-v), type b pairs SHARE v (v preserved, u -> -u), types c/d SWAP u and v ((u,v)->(-v,-u) resp. (v,u)). a/b force diagonal spread UP (all slack 0/2/-2 classes in the OLD census are a/b); c/d give per-pair sign-code compression of both ranges (all 28 classes with dgap<=0 in the wide corpus are type c or d, at exactly 7 M values) but never reach slack < 4. REFUTATION MECHANISM (K3270): the asymmetric slack-0 configuration is a NEAR-square bbox (195x197) with v=x+y saturated at W+H=392 (diagonal corner pair) while u=x-y is compressed (108) — the near-tight configuration does NOT force the center onto a lattice line
 - optimal-class cross-tab (unaffected by the refutation): among the 392 witness classes, 264 (67%) are ASYMMETRIC with minimum slack 14, 128 are symmetric (c/d: 108, a/b: 20) with minimum slack 4 (M=325). The 11 counterexample orbits have ZERO overlap with the 49 witnesses, so "optimal => slack >= 4" survives
@@ -57,8 +57,8 @@ artifacts:
 - path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/dgap0.json
   role: data
   note: dgap ≤ 0 分類出力（28 類の明細）
-scope: 奇数側予想は反証確定（反例は有限計算で完結・2 実装一致・鏡映非存在は初等論証）。偶数側予想は未解決のまま。c/d ⟹ slack ≥ 4（Lemma CD）と「最適類 ⟹ slack ≥ 4」は有限観測で全称未証明。11×11 空盤は UNKNOWN 不変・verdicts 不消費
-evidence: refuted_by_counterexample_M3265445_q0_11_w0_2_5_slack0_asymmetric_two_implementations_agree_reflection_families_enumerated_88_asym_slack_le_4_in_11_orbits_extension_census_622388_odd_classes_old_census_225024_classes_zero_asymmetric_counterexamples_was_true_only_on_M_le_1e6_q0_le_33_determinism_3x_byte_identical
+scope: 奇数側・偶数側とも反証確定（各反例は有限計算で完結・2 実装一致・鏡映非存在は初等論証）。c/d ⟹ slack ≥ 4（Lemma CD）と「最適類 ⟹ slack ≥ 4」は有限観測で全称未証明。11×11 空盤は UNKNOWN 不変・verdicts 不消費
+evidence: refuted_by_counterexample_M3265445_q0_11_w0_2_5_slack0_asymmetric_two_implementations_agree_reflection_families_enumerated_88_asym_slack_le_4_in_11_orbits_odd_extension_census_622388_odd_classes_even_side_also_refuted_32_asym_in_4_orbits_min_M3272650_q0_9_even_census_505864_classes_published_band_reproduced_old_census_true_only_on_M_le_1e6_q0_le_33_determinism_3x_byte_identical
 ---
 
 # 対称性強制予想（反証確定）
@@ -70,7 +70,7 @@ evidence: refuted_by_counterexample_M3265445_q0_11_w0_2_5_slack0_asymmetric_two_
 > 言い換え: **非対称類は ndiagMin ≤ 2n−10**（slack ≥ 6）。
 >
 > **予想（偶数側）**: slack ≤ 4 の偶数 M 類も同様（偶数の L4 違反
-> slack −2 を含む）。← 奇数側反証後も未解決。
+> slack −2 を含む）。← 同一セッションの偶数 M 拡張走査で反証。
 
 > **反証（2026-12-25・K3270）**: 奇数側予想は偽。反例
 > **M = 3265445 = 5·17·41·937・q0 = 11・w0 = (2,5)**: 5 点
@@ -127,6 +127,13 @@ Z² を保つ鏡映はこの 4 族（x↦k−x・y↦k−y・(x,y)↦(y+c,x−c)
 - **L4 違反 0**（全 622,388 奇数類）。slack 0（L4 等号）は対称
   （M=883745）と非対称（M=3265445）の両方で実現。
 - witness との交差 0: 反例 11 オービットはいずれも最適類ではない。
+- **偶数側も同一セッションで反証**: 偶数 M 拡張センサス
+  （M ≤ 4e6・q0 = 3..49・505,864 類・出版帯 99,136 類は完全再現）で
+  非対称 slack ≤ 4 が **32 類**（4 完備オービット）: slack 0 は
+  M=3036370（q0=11・size 5）と M=3272650（q0=9・size 8）・
+  slack 4 は M=1596130・2785450（q0=11）。偶数 L4 違反は
+  12 → 40 類だがすべて a/b 対称のまま・a/b が slack 0/2 に初到達・
+  c/d の最小は 8（M=2605114・q0=5）。
 
 ## 機構（u,v 座標への作用・代数+機械検証）
 
@@ -168,9 +175,10 @@ v 飽和 + u 圧縮で鏡映なしに実現する。非対称 ⟹ slack ≥ 6 �
 
 ## エピステミック状態
 
-奇数側予想は反証確定（反例は有限計算で完結・2 実装一致・
-鏡映 4 族の直接全列挙と初等論証で非対称性を二重確認）。
-偶数側予想は未解決（奇数 M センサスのみ）。c/d ⟹ slack ≥ 4・
+奇数側・偶数側とも反証確定（各反例は有限計算で完結・2 実装一致・
+鏡映 4 族の直接全列挙と初等論証で非対称性を二重確認。
+偶数側は 4 オービット 32 類・最小 M=3272650・q0=9）。
+c/d ⟹ slack ≥ 4・
 「最適類 ⟹ slack ≥ 4」は有限観測。11×11 空盤は UNKNOWN 不変・
 verdicts 不消費・check.py/build.py 未実施（repo checkout なし・
 慣例開示）。

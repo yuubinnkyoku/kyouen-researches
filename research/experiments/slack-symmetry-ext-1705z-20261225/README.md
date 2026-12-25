@@ -1,4 +1,4 @@
-# slack-symmetry-ext-1705z (2026-12-25) — K2569 対称性強制予想の反証と拡張センサス
+# slack-symmetry-ext-1705z (2026-12-25) — K2569 対称性強制予想の両側反証と拡張センサス
 
 ## 目的
 
@@ -11,11 +11,13 @@ probe_symtab2.js・奇数 q0=3..33・M ≤ 1e6・125,888 奇数類）を
 3. type c/d ⟹ slack ≥ 4（Lemma CD）
 
 を検証する。拡張方向: (a) M 帯 1e6 < M ≤ 4e6、(b) 奇数 q0 = 35..49。
+後段で偶数 M 側（K2569 偶数側予想）も同パラメータで走査した。
 
-## 主結果: K2569 奇数側予想の反証
+## 主結果: K2569 は奇数側・偶数側とも反証
 
-**分枝 1・2 は偽。** 拡張帯に非対称かつ slack ≤ 4 の類が **88 個**、
-その最小 slack は **0**。
+**奇数側・偶数側とも分枝 1・2 は偽。** 奇数 M 拡張帯に非対称かつ
+slack ≤ 4 の類が 88 個（最小 slack 0）、偶数 M 拡張帯に 32 個
+（最小 slack 0）。
 
 ### 最小反例（独立検証済み・2 実装一致）
 
@@ -58,6 +60,35 @@ slack 4: 48 類（6 オービット）。すべて 1e6 < M ≤ 4e6・q0 ≤ 23
 （q0 = 35..49 拡張 alone には 0 件）。すべての M は 5 で割り切れ、
 ≡ 1 (mod 4) の素因数を重複込み 4 個以上もつ（観察）。
 
+## 偶数側の反証（census_even_ext.js・後段の追加走査）
+
+K2569 偶数側予想「slack ≤ 4 の偶数 M 類は対称（a/b のみ）」も
+**反証**。偶数 M（M ≡ 0, 2 mod 4）を同パラメータ
+（M ≤ 4e6・q0 = 3..49）で走査:
+
+- 出版帯の完全再現: 99,136 類・slackHist {4:12, 6:4, 8:40, …, −2:12}・
+  slack ≤ 4 は 24 類（slack 4 の 12 類 a/b + slack −2 の 12 類 a/b）。
+- 拡張帯 406,728 類。**非対称 slack ≤ 4 が 32 類**（4 完備オービット）:
+
+| M | q0 | slack | size | 素因数分解 |
+|---|---|---|---|---|
+| 3036370 | 11 | 0 | 5 | 2·5·17·53·337 |
+| 3272650 | 9 | 0 | 8 | 2·5²·29·37·61 |
+| 1596130 | 11 | 4 | 5 | 2·5·17·41·229 |
+| 2785450 | 11 | 4 | 8 | 2·5²·17·29·113 |
+
+- 偶数側の新現象（出版帯には存在しなかった）: a/b 対称類が
+  slack 0（M=1817810・q0=3・M=1149850・q0=7）と slack 2
+  （M=1036850・2544050・3534980・q0=3）に到達（20 類）。
+- 偶数側 L4 違反（slack −2）は 12 → **40 類**に拡張
+  （すべて type a/b 対称のまま・非対称違反は 0）。
+- 偶数側 c/d の最小 slack は 8（M=2605114・q0=5）で高水準を維持。
+- 独立検証: verify_counter.js で偶数詳細 200/200 PASS・
+  非対称 slack ≤ 4 は 32/32 PASS。
+- 決定性: details/cdlow は 3 回 byte-identical。summary は
+  meta.elapsedSec（46/47/62 秒）のみ変動・データフィールドは全走査で
+  完全一致（JSON 比較で確認）。
+
 ### witness（最適類）との無交差
 
 49 出版 witness（q0 = 3..99）の witnessM と 11 オービットの
@@ -77,11 +108,14 @@ K2568 恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) の言葉では、
 2. **Lemma CD（c/d ⟹ slack ≥ 4）は拡張帯でも生存**: 拡張帯の
    c/d 類 168,324 個の最小 slack は 4（M=2679421・q0=5・w0=(0,4)・
    8 点・n=401・nd=794）。c/d の slack ≤ 10 明細は census-cdlow.jsonl
-   （252 レコード）。
+   （252 レコード）。偶数側でも c/d の最小 slack は 8
+   （M=2605114・q0=5）で反例なし。
 3. **出版センサスの完全再現（キャリブレーション）**: 出版帯は
    125,888 類・slack≤4 は 76 類（a:28・b:28・c:10・d:10）・
    非対称最小 slack 6（M=40885）・slack 0（M=883745）・slack 2
    （M=576665）・c/d 最小 4（M=325）まで出版値と完全一致。
+   偶数帯も 99,136 類・slackHist・slack ≤ 4 の 24 類が出版値と
+   完全一致。
 4. **q0=37 witness の交叉照合**: 拡張 q0 域の witness
    (M=2401165, q0=37) の 8 類（各 5 点）は独立実装で n=80・nd=116・
    s=40、出版 witness-slack.json と完全一致。
@@ -126,22 +160,27 @@ K2568 恒等式 slack = 2(ncut5(C)−ncut5(S(C))−1) の言葉では、
   （センサス逐語移植 + 独立アルゴリズム）で数値一致し、非対称性は
   「格子鏡映は外接円中心を固定する」「中心 (2/11,5/11) を固定する
   格子鏡映は存在しない」という初等論証でも裏付けられる。
-- **センサスは有限計算**（M ≤ 4e6・q0 ≤ 49・奇数 M ≡ 1 mod 4）。
-  Lemma CD・「最適類 ⟹ slack ≥ 4」は有限観測のまま全称未証明。
-- K2569 の偶数側予想（偶数 M・slack ≤ 4 ⟹ 対称）は本走査の対象外
-  （奇数 M のみ）で無傷。
+  奇数側・偶数側の両方で反例あり（K2569 全体が反証）。
+- **センサスは有限計算**（M ≤ 4e6・q0 ≤ 49・奇数 M ≡ 1 mod 4 と
+  偶数 M ≡ 0, 2 mod 4）。Lemma CD・「最適類 ⟹ slack ≥ 4」は有限観測
+  のまま全称未証明。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
   （repo checkout なし・慣例開示）。
 
 ## ファイル
 
-- `scripts/census_slack_ext.js` — センサス本体
+- `scripts/census_slack_ext.js` — 奇数 M センサス本体
+- `scripts/census_even_ext.js` — 偶数 M センサス（K2569 偶数側検証）
 - `scripts/verify_counter.js` — 独立検証器（別アルゴリズム）
 - `scripts/selftest_metrics.js` — メトリクス自己テスト
-- `outputs/census-summary.json` — 集計（pub/new 別・タイプ別最小 slack・
-  ヒストグラム・L4 違反リスト）
-- `outputs/census-details.jsonl` — slack ≤ 8 の全 632 類の明細
+- `outputs/census-summary.json` — 奇数 M 集計（pub/new 別・タイプ別
+  最小 slack・ヒストグラム・L4 違反リスト）
+- `outputs/census-details.jsonl` — 奇数 M slack ≤ 8 の全 632 類の明細
   （argmin 部分集合・ペア構造つき）
-- `outputs/census-cdlow.jsonl` — c/d 類 slack ≤ 10 の 252 レコード
-- `outputs/verify-counter.jsonl` — 独立検証の全出力（632 レコード）
+- `outputs/census-cdlow.jsonl` — 奇数 M c/d 類 slack ≤ 10 の 252 レコード
+- `outputs/census-even-summary.json` — 偶数 M 集計
+- `outputs/census-even-details.jsonl` — 偶数 M slack ≤ 8 の 200 類の明細
+- `outputs/census-even-cdlow.jsonl` — 偶数 M c/d 類 slack ≤ 10 の 44 レコード
+- `outputs/verify-counter.jsonl` — 独立検証の全出力（奇数 632 レコード）
+- `outputs/verify-counter-even.jsonl` — 独立検証の全出力（偶数 200 レコード）
 - `MANIFEST-sha256` — 全ファイル SHA-256
