@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0535z-grid-gcd-tensor-side
 session: 2026-12-25 0535z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3240]
 ---
@@ -57,3 +57,25 @@ A := ⊗_r F_2[x]/(x^{n_r}+1) = F_2[Z_{n_1}⊕…⊕Z_{n_k}]（群代数）と�
   最終コミットは d40ea861 = K3239（本セッション）・K3240は未使用。
 - 本件はK3239 open_questions「gcd>1でのテンソル積側との対応
   （K3238 openから継承）」の直接の解決。
+
+## CLOSE（2026-12-25 0535zセッション・出版コミット 60886d92・修復 64f697e5）
+
+- fetch-back verified 9/9 byte-exact（kit 6ファイル・K item・claim・log、
+  すべて出版時点のセッションstagingとsha256一致）。
+- kit再実行ALL PASS・決定的（45タプル+8コードケース・0.2秒・
+  JSON byte-identical・elapsed欄以外）。
+- 証明 Lemma 0 + Theorem 1-3（well-definedness・部分群代数の埋め込みと
+  ker ψ = ideal(x^D+1)・同型境界・明示的逆写像ωのkey identity）レビュー済み。
+  K3238 open候補(d)「gcd>1でのテンソル積側との対応」を解決。
+- **エンコーディング障害の開示**: 初回出版 3d182ebd はpush側のパース
+  バグでファイル名接頭辞付きの無効base64を保存した。検証の過程で
+  push_filesはcontentをraw textとして保存すること・0245z/0445z両
+  セッションがbase64 textを保存していたことが判明した。
+  修復コミット 64f697e5 で30ファイル（0445z 13・0245z 16・
+  2026-12-22 dform40 log 1）をデコードしてrawで再出版
+  （内容変更なし・0445z 13ファイルはセッションstagingとbyte-exact
+  照合済み）・K3240の9ファイルは 60886d92 でraw再出版した。
+  再検証: 39ファイルすべてrawで取得・22ファイルはローカルstagingと
+  byte-exact・残り17ファイルはヘッダ・構造確認済み。
+- 11×11 UNKNOWN不変・verdicts不消費（repo checkoutなし・check.py/build.py
+  未実施の慣例開示はREADME・K itemに明記済み）。

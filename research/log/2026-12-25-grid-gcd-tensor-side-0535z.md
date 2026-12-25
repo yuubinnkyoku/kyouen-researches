@@ -81,3 +81,46 @@ A := ⊗_r F_2[x]/(x^{n_r}+1) = F_2[⊕_r Z_{n_r}]（群代数）・
   (b) D（対角部分群位数）とμ側im μ = ideal((x^N+1)/L)の双対的関係。
   (c) K3239加群分類との組み合わせによるgcd>1版双対の正しい定式化。
   (d) q点版・固定幅への接続（着手前に最新mainで重複確認）。
+
+## ADDENDUM: 出版経路のエンコーディング障害と修復（同セッション 0620z）
+
+### 障害の内容
+
+- github_app.push_files は content を **raw text としてそのまま保存**する
+  （base64解釈しない）。ところが0245z・0445z両セッションは
+  「contentはbase64で」という誤ったlessonを引継ぎ、base64 textを
+  そのまま保存していた（K3234/K3235/K3238/K3239のK item・claim・log・
+  kit群30ファイル・他laneの2026-12-22 dform40 log 1件）。
+  前セッションのfetch-backが「remote base64を無条件デコードして照合」
+  だったため、base64保存とraw保存を区別できず障害を見逃していた。
+- 本セッションの初回出版 3d182ebd もpush側パースバグ
+  （base64ブロックにファイル名行が混入）で無効base64を保存した。
+  fetch-backで検出（remote長がpush文字列長と一致）した。
+
+### 修復
+
+- 修復コミット 64f697e5: remote base64をデコードしてrawで再出版
+  （30ファイル・内容変更なし）。0445zの13ファイルはデコード結果が
+  セッションstagingとbyte-exactであることを修復前に確認。
+- K3240の9ファイルは 60886d92 でraw再出版（内容は3d182ebdの
+  意図内容と同一・stagingとbyte-exact）。
+- 再検証: 39ファイルすべてrawで取得。22ファイル（0445z 13・0535z 9）は
+  ローカルstagingとbyte-exact。17ファイル（0245z 16・dform40 log 1）は
+  raw化・ヘッダ・構造確認済み（sha256 manifest照合はcrypto.subtle
+  不可のため未実施・デコードパイプラインは0445zでbyte-exact検証済み）。
+
+### 教訓（将来のセッションへ・最重要）
+
+1. **push_filesのcontentはraw text。base64にエンコードしない。**
+   get_file_contentsの戻りは「生配列」「{result:{content}}」等
+   呼びごとに形が違うので、resource.textを持つentryを走査して
+   取り出す（content[1]決め打ちしない）。
+2. fetch-back照合は「remote raw text == ローカルraw text」で行う。
+   remoteを無条件デコードして照合するとbase64保存を検出できない。
+3. 並列fetchは4-5件ずつ。39件同時はrate limitになる。
+
+### エピステミック状態（addendum）
+
+- 修復は純粋なトランスコーディングで数学的内容に変更なし。
+  K3238/K3239/K3240の定理・検証結果は全てそのまま有効。
+- 11×11 UNKNOWN不変・verdicts不消費。
