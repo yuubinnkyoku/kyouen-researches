@@ -1,0 +1,1782 @@
+{
+ "defect_modes": {
+  "detail": {
+   "A_9": {
+    "all_surjective": true,
+    "match": true,
+    "mode": "multi-orbit",
+    "orbits": 2,
+    "ratio": 2
+   },
+   "C_6_regular": {
+    "im_mu_size": 1,
+    "match": true,
+    "mode": "multiplier",
+    "orbits": 1,
+    "ratio": 2
+   },
+   "C_8_regular": {
+    "im_mu_size": 1,
+    "match": true,
+    "mode": "multiplier",
+    "orbits": 1,
+    "ratio": 4
+   },
+   "C_9_regular": {
+    "im_mu_size": 1,
+    "match": true,
+    "mode": "multiplier",
+    "orbits": 1,
+    "ratio": 6
+   },
+   "D_5": {
+    "im_mu_size": 2,
+    "match": true,
+    "mode": "multiplier",
+    "orbits": 1,
+    "ratio": 2
+   },
+   "D_8": {
+    "im_mu_size": 2,
+    "match": true,
+    "mode": "multiplier",
+    "orbits": 1,
+    "ratio": 2
+   },
+   "Hol(C_8)": {
+    "all_surjective": true,
+    "match": true,
+    "mode": "multi-orbit",
+    "orbits": 2,
+    "ratio": 2
+   },
+   "Hol(C_9)": {
+    "match": true,
+    "mode": "compound",
+    "nonsurj_im_mu_size": 3,
+    "orbits": 2,
+    "ratio": 3,
+    "surj_flags": [
+     false,
+     true
+    ]
+   }
+  },
+  "pass": true
+ },
+ "expected_values": {
+  "detail": {
+   "A_5.equality": {
+    "expected": false,
+    "got": false,
+    "match": true
+   },
+   "A_5.n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "A_5.n_full": {
+    "expected": 24,
+    "got": 24,
+    "match": true
+   },
+   "A_5.n_orbits_R": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "A_7.n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "A_7.n_full": {
+    "expected": 720,
+    "got": 720,
+    "match": true
+   },
+   "A_7.n_orbits_R": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "A_9.n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "A_9.n_full": {
+    "expected": 40320,
+    "got": 40320,
+    "match": true
+   },
+   "A_9.n_orbits_R": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "AutE3xE4_stab.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "AutE3xE4_stab.n_classes_direct": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "AutE3xE4_stab.n_full": {
+    "expected": 192,
+    "got": 192,
+    "match": true
+   },
+   "AutE3xE4_stab.n_regular_cyclic": {
+    "expected": 48,
+    "got": 48,
+    "match": true
+   },
+   "C_6_regular.n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "C_6_regular.n_full": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "C_6_regular.n_orbits_R": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "C_8_regular.n_classes_direct": {
+    "expected": 4,
+    "got": 4,
+    "match": true
+   },
+   "C_8_regular.n_full": {
+    "expected": 4,
+    "got": 4,
+    "match": true
+   },
+   "C_9_regular.n_classes_direct": {
+    "expected": 6,
+    "got": 6,
+    "match": true
+   },
+   "C_9_regular.n_full": {
+    "expected": 6,
+    "got": 6,
+    "match": true
+   },
+   "D_5.equality": {
+    "expected": false,
+    "got": false,
+    "match": true
+   },
+   "D_5.n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "D_5.n_full": {
+    "expected": 4,
+    "got": 4,
+    "match": true
+   },
+   "D_6.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "D_6.n_classes_direct": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "D_6.n_full": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "D_8.equality": {
+    "expected": false,
+    "got": false,
+    "match": true
+   },
+   "D_8.n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "D_8.n_full": {
+    "expected": 4,
+    "got": 4,
+    "match": true
+   },
+   "Hol(C_5).equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "Hol(C_5).n_full": {
+    "expected": 4,
+    "got": 4,
+    "match": true
+   },
+   "Hol(C_7).equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "Hol(C_7).n_full": {
+    "expected": 6,
+    "got": 6,
+    "match": true
+   },
+   "Hol(C_8).equality": {
+    "expected": false,
+    "got": false,
+    "match": true
+   },
+   "Hol(C_8).n_classes_direct": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "Hol(C_8).n_full": {
+    "expected": 8,
+    "got": 8,
+    "match": true
+   },
+   "Hol(C_8).n_orbits_R": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "Hol(C_9).equality": {
+    "expected": false,
+    "got": false,
+    "match": true
+   },
+   "Hol(C_9).n_classes_direct": {
+    "expected": 3,
+    "got": 3,
+    "match": true
+   },
+   "Hol(C_9).n_full": {
+    "expected": 18,
+    "got": 18,
+    "match": true
+   },
+   "Hol(C_9).n_orbits_R": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "Hol(C_9).orbit_sizes_R": {
+    "expected": [
+     1,
+     2
+    ],
+    "got": [
+     1,
+     2
+    ],
+    "match": true
+   },
+   "S3wrS2.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "S3wrS2.n_full": {
+    "expected": 12,
+    "got": 12,
+    "match": true
+   },
+   "S_4.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "S_4.n_full": {
+    "expected": 6,
+    "got": 6,
+    "match": true
+   },
+   "S_5.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "S_5.n_full": {
+    "expected": 24,
+    "got": 24,
+    "match": true
+   },
+   "S_6.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "S_6.n_full": {
+    "expected": 120,
+    "got": 120,
+    "match": true
+   },
+   "grid_3x4.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "grid_3x4.n_full": {
+    "expected": 12,
+    "got": 12,
+    "match": true
+   },
+   "grid_3x5.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "grid_3x5.n_full": {
+    "expected": 48,
+    "got": 48,
+    "match": true
+   },
+   "grid_3x7.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "grid_3x7.n_full": {
+    "expected": 1440,
+    "got": 1440,
+    "match": true
+   },
+   "grid_5x6.equality": {
+    "expected": true,
+    "got": true,
+    "match": true
+   },
+   "grid_5x6.n_full": {
+    "expected": 2880,
+    "got": 2880,
+    "match": true
+   }
+  },
+  "pass": true
+ },
+ "formula_groups": {
+  "detail": {
+   "A_5": {
+    "G_over_N": 12,
+    "N": 5,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     12,
+     12
+    ],
+    "classes_per_orbit_direct": [
+     2
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 24,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 6,
+    "name": "A_5",
+    "ok": true,
+    "orbit_sizes_R": [
+     6
+    ],
+    "order": 60,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       4
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": false,
+      "normalizer_size": 10,
+      "orbit_size": 6,
+      "predicted_classes": 2
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 24,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "A_7": {
+    "G_over_N": 360,
+    "N": 7,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     360,
+     360
+    ],
+    "classes_per_orbit_direct": [
+     2
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 720,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 120,
+    "name": "A_7",
+    "ok": true,
+    "orbit_sizes_R": [
+     120
+    ],
+    "order": 2520,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       4
+      ],
+      "im_mu_size": 3,
+      "mu_surjective": false,
+      "normalizer_size": 21,
+      "orbit_size": 120,
+      "predicted_classes": 2
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 720,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "A_9": {
+    "G_over_N": 20160,
+    "N": 9,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     20160,
+     20160
+    ],
+    "classes_per_orbit_direct": [
+     1,
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 40320,
+    "n_orbits_R": 2,
+    "n_regular_cyclic": 6720,
+    "name": "A_9",
+    "ok": true,
+    "orbit_sizes_R": [
+     3360,
+     3360
+    ],
+    "order": 181440,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       4,
+       5,
+       7,
+       8
+      ],
+      "im_mu_size": 6,
+      "mu_surjective": true,
+      "normalizer_size": 54,
+      "orbit_size": 3360,
+      "predicted_classes": 1
+     },
+     {
+      "im_mu": [
+       1,
+       2,
+       4,
+       5,
+       7,
+       8
+      ],
+      "im_mu_size": 6,
+      "mu_surjective": true,
+      "normalizer_size": 54,
+      "orbit_size": 3360,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 40320,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "AutE3xE4_stab": {
+    "G_over_N": 192,
+    "N": 12,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     192
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 192,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 48,
+    "name": "AutE3xE4_stab",
+    "ok": true,
+    "orbit_sizes_R": [
+     48
+    ],
+    "order": 2304,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "im_mu_size": 4,
+      "mu_surjective": true,
+      "normalizer_size": 48,
+      "orbit_size": 48,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 192,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "C_6_regular": {
+    "G_over_N": 1,
+    "N": 6,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     1,
+     1
+    ],
+    "classes_per_orbit_direct": [
+     2
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 2,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "C_6_regular",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 6,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1
+      ],
+      "im_mu_size": 1,
+      "mu_surjective": false,
+      "normalizer_size": 6,
+      "orbit_size": 1,
+      "predicted_classes": 2
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 2,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "C_8_regular": {
+    "G_over_N": 1,
+    "N": 8,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "classes_per_orbit_direct": [
+     4
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 4,
+    "n_full": 4,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "C_8_regular",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 8,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1
+      ],
+      "im_mu_size": 1,
+      "mu_surjective": false,
+      "normalizer_size": 8,
+      "orbit_size": 1,
+      "predicted_classes": 4
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 4,
+    "predicted_full": 4,
+    "premise": true,
+    "ratio": 4,
+    "ratio_eq_classes": true
+   },
+   "C_9_regular": {
+    "G_over_N": 1,
+    "N": 9,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "classes_per_orbit_direct": [
+     6
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 6,
+    "n_full": 6,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "C_9_regular",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 9,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1
+      ],
+      "im_mu_size": 1,
+      "mu_surjective": false,
+      "normalizer_size": 9,
+      "orbit_size": 1,
+      "predicted_classes": 6
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 6,
+    "predicted_full": 6,
+    "premise": true,
+    "ratio": 6,
+    "ratio_eq_classes": true
+   },
+   "D_5": {
+    "G_over_N": 2,
+    "N": 5,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     2,
+     2
+    ],
+    "classes_per_orbit_direct": [
+     2
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 4,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "D_5",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 10,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       4
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": false,
+      "normalizer_size": 10,
+      "orbit_size": 1,
+      "predicted_classes": 2
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 4,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "D_6": {
+    "G_over_N": 2,
+    "N": 6,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     2
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 2,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "D_6",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 12,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       5
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": true,
+      "normalizer_size": 12,
+      "orbit_size": 1,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 2,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "D_8": {
+    "G_over_N": 2,
+    "N": 8,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     2,
+     2
+    ],
+    "classes_per_orbit_direct": [
+     2
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 4,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "D_8",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 16,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       7
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": false,
+      "normalizer_size": 16,
+      "orbit_size": 1,
+      "predicted_classes": 2
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 4,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "Hol(C_5)": {
+    "G_over_N": 4,
+    "N": 5,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     4
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 4,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "Hol(C_5)",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 20,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "im_mu_size": 4,
+      "mu_surjective": true,
+      "normalizer_size": 20,
+      "orbit_size": 1,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 4,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "Hol(C_7)": {
+    "G_over_N": 6,
+    "N": 7,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     6
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 6,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 1,
+    "name": "Hol(C_7)",
+    "ok": true,
+    "orbit_sizes_R": [
+     1
+    ],
+    "order": 42,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6
+      ],
+      "im_mu_size": 6,
+      "mu_surjective": true,
+      "normalizer_size": 42,
+      "orbit_size": 1,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 6,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "Hol(C_8)": {
+    "G_over_N": 4,
+    "N": 8,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     4,
+     4
+    ],
+    "classes_per_orbit_direct": [
+     1,
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 2,
+    "n_full": 8,
+    "n_orbits_R": 2,
+    "n_regular_cyclic": 2,
+    "name": "Hol(C_8)",
+    "ok": true,
+    "orbit_sizes_R": [
+     1,
+     1
+    ],
+    "order": 32,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       3,
+       5,
+       7
+      ],
+      "im_mu_size": 4,
+      "mu_surjective": true,
+      "normalizer_size": 32,
+      "orbit_size": 1,
+      "predicted_classes": 1
+     },
+     {
+      "im_mu": [
+       1,
+       3,
+       5,
+       7
+      ],
+      "im_mu_size": 4,
+      "mu_surjective": true,
+      "normalizer_size": 32,
+      "orbit_size": 1,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 2,
+    "predicted_full": 8,
+    "premise": true,
+    "ratio": 2,
+    "ratio_eq_classes": true
+   },
+   "Hol(C_9)": {
+    "G_over_N": 6,
+    "N": 9,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     6,
+     6,
+     6
+    ],
+    "classes_per_orbit_direct": [
+     1,
+     2
+    ],
+    "equal_char_holds": true,
+    "equality": false,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 3,
+    "n_full": 18,
+    "n_orbits_R": 2,
+    "n_regular_cyclic": 3,
+    "name": "Hol(C_9)",
+    "ok": true,
+    "orbit_sizes_R": [
+     1,
+     2
+    ],
+    "order": 54,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       4,
+       5,
+       7,
+       8
+      ],
+      "im_mu_size": 6,
+      "mu_surjective": true,
+      "normalizer_size": 54,
+      "orbit_size": 1,
+      "predicted_classes": 1
+     },
+     {
+      "im_mu": [
+       1,
+       4,
+       7
+      ],
+      "im_mu_size": 3,
+      "mu_surjective": false,
+      "normalizer_size": 27,
+      "orbit_size": 2,
+      "predicted_classes": 2
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 3,
+    "predicted_full": 18,
+    "premise": true,
+    "ratio": 3,
+    "ratio_eq_classes": true
+   },
+   "S3wrS2": {
+    "G_over_N": 12,
+    "N": 6,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     12
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 12,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 6,
+    "name": "S3wrS2",
+    "ok": true,
+    "orbit_sizes_R": [
+     6
+    ],
+    "order": 72,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       5
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": true,
+      "normalizer_size": 12,
+      "orbit_size": 6,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 12,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "S_4": {
+    "G_over_N": 6,
+    "N": 4,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     6
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 6,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 3,
+    "name": "S_4",
+    "ok": true,
+    "orbit_sizes_R": [
+     3
+    ],
+    "order": 24,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       3
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": true,
+      "normalizer_size": 8,
+      "orbit_size": 3,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 6,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "S_5": {
+    "G_over_N": 24,
+    "N": 5,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     24
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 24,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 6,
+    "name": "S_5",
+    "ok": true,
+    "orbit_sizes_R": [
+     6
+    ],
+    "order": 120,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       3,
+       4
+      ],
+      "im_mu_size": 4,
+      "mu_surjective": true,
+      "normalizer_size": 20,
+      "orbit_size": 6,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 24,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "S_6": {
+    "G_over_N": 120,
+    "N": 6,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     120
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 120,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 60,
+    "name": "S_6",
+    "ok": true,
+    "orbit_sizes_R": [
+     60
+    ],
+    "order": 720,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       5
+      ],
+      "im_mu_size": 2,
+      "mu_surjective": true,
+      "normalizer_size": 12,
+      "orbit_size": 60,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 120,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "grid_3x4": {
+    "G_over_N": 12,
+    "N": 12,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     12
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 12,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 3,
+    "name": "grid_3x4",
+    "ok": true,
+    "orbit_sizes_R": [
+     3
+    ],
+    "order": 144,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       5,
+       7,
+       11
+      ],
+      "im_mu_size": 4,
+      "mu_surjective": true,
+      "normalizer_size": 48,
+      "orbit_size": 3,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 12,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "grid_3x5": {
+    "G_over_N": 48,
+    "N": 15,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     48
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 48,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 6,
+    "name": "grid_3x5",
+    "ok": true,
+    "orbit_sizes_R": [
+     6
+    ],
+    "order": 720,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       4,
+       7,
+       8,
+       11,
+       13,
+       14
+      ],
+      "im_mu_size": 8,
+      "mu_surjective": true,
+      "normalizer_size": 120,
+      "orbit_size": 6,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 48,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "grid_3x7": {
+    "G_over_N": 1440,
+    "N": 21,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     1440
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 1440,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 120,
+    "name": "grid_3x7",
+    "ok": true,
+    "orbit_sizes_R": [
+     120
+    ],
+    "order": 30240,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       2,
+       4,
+       5,
+       8,
+       10,
+       11,
+       13,
+       16,
+       17,
+       19,
+       20
+      ],
+      "im_mu_size": 12,
+      "mu_surjective": true,
+      "normalizer_size": 252,
+      "orbit_size": 120,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 1440,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   },
+   "grid_5x6": {
+    "G_over_N": 2880,
+    "N": 30,
+    "all_class_size_G_over_N": true,
+    "class_sizes": [
+     2880
+    ],
+    "classes_per_orbit_direct": [
+     1
+    ],
+    "equal_char_holds": true,
+    "equality": true,
+    "formula_classes_match": true,
+    "formula_full_match": true,
+    "n_classes_direct": 1,
+    "n_full": 2880,
+    "n_orbits_R": 1,
+    "n_regular_cyclic": 360,
+    "name": "grid_5x6",
+    "ok": true,
+    "orbit_sizes_R": [
+     360
+    ],
+    "order": 86400,
+    "per_orbit": [
+     {
+      "im_mu": [
+       1,
+       7,
+       11,
+       13,
+       17,
+       19,
+       23,
+       29
+      ],
+      "im_mu_size": 8,
+      "mu_surjective": true,
+      "normalizer_size": 240,
+      "orbit_size": 360,
+      "predicted_classes": 1
+     }
+    ],
+    "per_orbit_class_match": true,
+    "predicted_classes": 1,
+    "predicted_full": 2880,
+    "premise": true,
+    "ratio": 1,
+    "ratio_eq_classes": true
+   }
+  },
+  "pass": true
+ },
+ "grid_rederive": {
+  "detail": {
+   "grid_3x4": {
+    "expected": 12,
+    "im_mu_size": 4,
+    "match": true,
+    "n_full": 12,
+    "orbits": 1,
+    "single_class": true,
+    "surjective": true
+   },
+   "grid_3x5": {
+    "expected": 48,
+    "im_mu_size": 8,
+    "match": true,
+    "n_full": 48,
+    "orbits": 1,
+    "single_class": true,
+    "surjective": true
+   },
+   "grid_3x7": {
+    "expected": 1440,
+    "im_mu_size": 12,
+    "match": true,
+    "n_full": 1440,
+    "orbits": 1,
+    "single_class": true,
+    "surjective": true
+   },
+   "grid_5x6": {
+    "expected": 2880,
+    "im_mu_size": 8,
+    "match": true,
+    "n_full": 2880,
+    "orbits": 1,
+    "single_class": true,
+    "surjective": true
+   }
+  },
+  "pass": true
+ },
+ "k3259_regression": {
+  "detail": {
+   "C6_GoverN": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "C6_nfull": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "C8_nfull": {
+    "expected": 4,
+    "got": 4,
+    "match": true
+   },
+   "D6_nfull": {
+    "expected": 2,
+    "got": 2,
+    "match": true
+   },
+   "D6_single_class": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   },
+   "grid35_GoverN": {
+    "expected": 48,
+    "got": 48,
+    "match": true
+   },
+   "grid35_nfull": {
+    "expected": 48,
+    "got": 48,
+    "match": true
+   },
+   "lower_bound_all_groups": true,
+   "ratio_equals_classes_all": true,
+   "stab34_GoverN": {
+    "expected": 192,
+    "got": 192,
+    "match": true
+   },
+   "stab34_nfull": {
+    "expected": 192,
+    "got": 192,
+    "match": true
+   },
+   "stab34_single_class": {
+    "expected": 1,
+    "got": 1,
+    "match": true
+   }
+  },
+  "pass": true
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 16.67,
+  "k_number": "K3260",
+  "kit": "regcyc-class-1300z-20261225"
+ },
+ "pow_cor": {
+  "detail": {
+   "A_5": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1,
+     4
+    ],
+    "match": true,
+    "n_units": 4,
+    "pow_full_matches_gcd": true
+   },
+   "C_6_regular": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1
+    ],
+    "match": true,
+    "n_units": 2,
+    "pow_full_matches_gcd": true
+   },
+   "D_6": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1,
+     5
+    ],
+    "match": true,
+    "n_units": 2,
+    "pow_full_matches_gcd": true
+   },
+   "D_8": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1,
+     7
+    ],
+    "match": true,
+    "n_units": 4,
+    "pow_full_matches_gcd": true
+   },
+   "Hol(C_8)": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1,
+     3,
+     5,
+     7
+    ],
+    "match": true,
+    "n_units": 4,
+    "pow_full_matches_gcd": true
+   },
+   "Hol(C_9)": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "match": true,
+    "n_units": 6,
+    "pow_full_matches_gcd": true
+   },
+   "grid_3x4": {
+    "conj_iff_in_im_mu": true,
+    "im_mu": [
+     1,
+     5,
+     7,
+     11
+    ],
+    "match": true,
+    "n_units": 4,
+    "pow_full_matches_gcd": true
+   }
+  },
+  "pass": true
+ },
+ "stab34_structural": {
+  "detail": {
+   "R_single_orbit": true,
+   "U12": [
+    1,
+    5,
+    7,
+    11
+   ],
+   "im_mu": [
+    1,
+    5,
+    7,
+    11
+   ],
+   "match": true,
+   "mu_surjective": true,
+   "n_full": 192,
+   "n_regular_cyclic": 48,
+   "single_class": true,
+   "stab_in_aut": true,
+   "stab_size": 2304
+  },
+  "pass": true
+ },
+ "zolotarev": {
+  "detail": {
+   "A_5": {
+    "E_N": [
+     1,
+     4
+    ],
+    "E_equals_U": false,
+    "U_N": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "classes": 2,
+    "im_mu_sizes": [
+     2
+    ],
+    "match": true,
+    "mu_match": true,
+    "n_full": 24,
+    "orbits": 1,
+    "trade_off": true,
+    "two_G_over_N": true
+   },
+   "A_7": {
+    "E_N": [
+     1,
+     2,
+     4
+    ],
+    "E_equals_U": false,
+    "U_N": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "classes": 2,
+    "im_mu_sizes": [
+     3
+    ],
+    "match": true,
+    "mu_match": true,
+    "n_full": 720,
+    "orbits": 1,
+    "trade_off": true,
+    "two_G_over_N": true
+   },
+   "A_9": {
+    "E_N": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "E_equals_U": true,
+    "U_N": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "classes": 2,
+    "im_mu_sizes": [
+     6,
+     6
+    ],
+    "match": true,
+    "mu_match": true,
+    "n_full": 40320,
+    "orbits": 2,
+    "trade_off": true,
+    "two_G_over_N": true
+   },
+   "QR_5": {
+    "E": [
+     1,
+     4
+    ],
+    "QR": [
+     1,
+     4
+    ],
+    "match": true
+   },
+   "QR_7": {
+    "E": [
+     1,
+     2,
+     4
+    ],
+    "QR": [
+     1,
+     2,
+     4
+    ],
+    "match": true
+   },
+   "S_4_surjective": {
+    "im_mu_size": 2,
+    "match": true
+   },
+   "S_5_surjective": {
+    "im_mu_size": 4,
+    "match": true
+   },
+   "S_6_surjective": {
+    "im_mu_size": 2,
+    "match": true
+   }
+  },
+  "pass": true
+ }
+}

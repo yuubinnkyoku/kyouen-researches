@@ -1,0 +1,30 @@
+  group C_6_regular: order=6 n_full=2 classes=2 orbits_R=1 ratio=2 ok=True
+  group C_8_regular: order=8 n_full=4 classes=4 orbits_R=1 ratio=4 ok=True
+  group C_9_regular: order=9 n_full=6 classes=6 orbits_R=1 ratio=6 ok=True
+  group D_5: order=10 n_full=4 classes=2 orbits_R=1 ratio=2 ok=True
+  group D_6: order=12 n_full=2 classes=1 orbits_R=1 ratio=1 ok=True
+  group D_8: order=16 n_full=4 classes=2 orbits_R=1 ratio=2 ok=True
+  group Hol(C_5): order=20 n_full=4 classes=1 orbits_R=1 ratio=1 ok=True
+  group Hol(C_7): order=42 n_full=6 classes=1 orbits_R=1 ratio=1 ok=True
+  group Hol(C_8): order=32 n_full=8 classes=2 orbits_R=2 ratio=2 ok=True
+  group Hol(C_9): order=54 n_full=18 classes=3 orbits_R=2 ratio=3 ok=True
+  group S_4: order=24 n_full=6 classes=1 orbits_R=1 ratio=1 ok=True
+  group S_5: order=120 n_full=24 classes=1 orbits_R=1 ratio=1 ok=True
+  group S_6: order=720 n_full=120 classes=1 orbits_R=1 ratio=1 ok=True
+  group A_5: order=60 n_full=24 classes=2 orbits_R=1 ratio=2 ok=True
+  group A_7: order=2520 n_full=720 classes=2 orbits_R=1 ratio=2 ok=True
+  group A_9: order=181440 n_full=40320 classes=2 orbits_R=2 ratio=2 ok=True
+  group grid_3x4: order=144 n_full=12 classes=1 orbits_R=1 ratio=1 ok=True
+  group grid_3x5: order=720 n_full=48 classes=1 orbits_R=1 ratio=1 ok=True
+  group grid_3x7: order=30240 n_full=1440 classes=1 orbits_R=1 ratio=1 ok=True
+  group grid_5x6: order=86400 n_full=2880 classes=1 orbits_R=1 ratio=1 ok=True
+  group S3wrS2: order=72 n_full=12 classes=1 orbits_R=1 ratio=1 ok=True
+  group AutE3xE4_stab: order=2304 n_full=192 classes=1 orbits_R=1 ratio=1 ok=True
+[PASS] formula_groups
+[PASS] expected_values
+[PASS] defect_modes
+[PASS] zolotarev
+[PASS] pow_cor
+[PASS] stab34_structural
+[PASS] grid_rederive
+[PASS] k3259_regression
