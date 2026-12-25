@@ -1,1 +1,58 @@
-IyBjbGFpbSAyMDI2LTEyLTI1IDA5MzB6OiBlbXhlbi1nY2QtY3ljbGljCgotICoqc3RhdHVzOiBDTE9TRUQqKgotIHNlc3Npb246IDIwMjYtMTItMjUgMDkzMHogZmFzdGxhbmUKLSBraXQ6IHJlc2VhcmNoL2V4cGVyaW1lbnRzL2VteGVuLWdjZC1jeWNsaWMtMDkzMHotMjAyNjEyMjUvCi0gSyBpdGVtOiBLMzI1Mi1lbXhlbi1nY2QtY3ljbGljCgojIyBjbGFpbQoKSzMyMjXvvIhvZGRxLWV2ZW4tcHJvZHVjdC1jeWNsaWPvvInjga7mrosgb3BlbiBxdWVzdGlvbuOAjEVfNMOXRV8044O7RV8zw5dFXzYg562J44GvCuacquino+axuu+8iOasoeiqsumhjO+8ieOAjeOCkuino+axuuOBmeOCi+WumueQhuODkeODg+OCseODvOOCuCBFNDQtUk0gLyBFNDQtQVVUIC8gRTQ0LU5PQ1lDIC8KRTM2LUFVVCAvIEUzNi1OT0NZQyDjgpLlh7rniYjjgZnjgovjgIIKCuS4u+imgeOBque1kOaenDoKCjEuICoqRTQ0LVJNKio6IEVfNMOXRV80ID0gUk0oMSw0Ke+8iHdvcmQtYnktd29yZCDlkIzlnovjg7tyZWxhYmVsCiAgIChpLGopIOKIiCBaXzTDl1pfNCDihqYgRuKCgsKyw5dG4oKCwrLvvInjgILmqZ/mp4vjga8gRV80ID0gUk0oMSwyKe+8iG49NCDjga7jgb/jga4KICAg54m555Ww54++6LGh44O75YG26YeN6YeP6Kqe56m66ZaTID0g44Ki44OV44Kj44Oz6Zai5pWw56m66ZaT44Gu5LiA6Ie044GvIEbigoLCsiDjga7jgb/vvIkrCiAgIOWkieaVsOWIhumbouOCouODleOCo+ODs+mWouaVsOOBjCBSTSgxLDQpIOWFqOS9k+OCkuW8teOCi+OBk+OBqOOAgmRpbSA144O7MzIg6Kqe44O7CiAgIOmHjemHj+WIhuW4gyB7MDoxLCA4OjMwLCAxNjoxfSDkuIDoh7TjgIIKMi4gKipFNDQtQVVUKio6IEF1dChFXzTDl0VfNCkgPSBBR0woNCwyKeODu+S9jeaVsCAzMjI1NjDvvIjmsbrlrprpm4blkIggREZTICsKICAg5LiA5oSP5a6M5LqG5rOV44Gr44KI44KL5a6M5YWo5YiX5oyZ44O75YWo6KaB57Sg44Ki44OV44Kj44Oz44O75Y+k5YW45LqL5a6f44KS5YmN5o+Q44Go44Gb44Ga54us56uL56K66KqN77yJ44CCCjMuICoqRTQ0LU5PQ1lDKio6IEFHTCg0LDIpIOKJhSBWIOKLiiBBXzgg44Gr5L2N5pWwIDE2IOOBruWFg+OBquOBlwogICDvvIhHTCg0LDIpIOOBruS9jeaVsOOBryAxLDIsMyw0LDUsNiw3LDE1IOOBruOBv+ODu+WGquWNmOOCouODleOCo+ODs+S9jeaVsCDiiaQgOOODuwogICDliJfmjJkgbWF4IG9yZGVyIDE177yJ4p+5IDE2LWN5Y2xlIOOBquOBlyDin7kgKipFXzTDl0VfNCDjga/pnZ4gY3ljbGljKirjgIIKNC4gKipFMzYtQVVUKio6IEF1dChFXzPDl0VfNikgPSBTXzPDl1NfNu+8iOiHqueEtiBncmlkIOS9nOeUqO+8ieODu+S9jeaVsCA0MzIw44CCCiAgIOacgOWwj+iqniAxOCDlgIsgPSDliJfjg5rjgqIgMTUgKyDooYwgM++8iOS6pOW3ruODkeOCv+ODvOODs+OBp+WIhumbou+8ieODuwogICDjg5rjgqLjgrDjg6njg5UgPSBMKEtfNinvvIjmrKHmlbAgOCDmraPliYfvvInjg7socm93LCBzdGFyKSDjgYzngrnjgpLkuIDmhI/msbrlrprjgIIKNS4gKipFMzYtTk9DWUMqKjogU18zw5dTXzYg44Gu5YWD44Gu5L2N5pWwIOKJpCBsY20oMyw1KSA9IDE1IDwgMTgg4p+5CiAgIDE4LWN5Y2xlIOOBquOBlyDin7kgKipFXzPDl0VfNiDjga/pnZ4gY3ljbGljKirjgIIKCuWIhumhnuePvueKtuOBruabtOaWsDogZ2NkPjEg44Gu56mN44GnIGN5Y2xpYyDjgarjga7jga8gRV8yw5dFX27vvIjlhaggbu+8ieOBruOBvwrvvIjml6Lnn6XvvInjgafjgIFFXzPDl0VfM+ODu0VfNMOXRV8044O7RV8zw5dFXzYg44Gv6Z2eIGN5Y2xpY+OAggoK5qSc6Ki8OiDljZjkuIDjg5XjgqHjgqTjg6vmpJzoqLzlmajvvIhzdGRsaWLjga7jgb/jg7vmsbrlrprnmoTjg7vntIQxM+enkuODu2J5dGUtaWRlbnRpY2FsCuWGjeWun+ihjDLlm57vvInjgYwgOCDjgrHjg7zjgrkgQUxMIFBBU1PvvIhmYWlsIDDvvInjgIIKLSAoNCw0KTogMzIyNTYwID0gfEFHTCg0LDIpfOODu+WFqOOCouODleOCo+ODs+ODuzE2LWN5Y2xlIDDjg7tSTSgxLDQpIOWQjOWei+OAggotICgzLDYpOiA0MzIwID0gfFNfM8OXU182fOODu+WFqCBncmlkIOW9ouODuzE4LWN5Y2xlIDDjg7ttYXggb3JkZXIgMTXjgIIKLSDlm57luLDjgqLjg7Pjgqvjg7w6ICgzLDMpIDcy44O7OS1jeWNsZSAw77yISzMyMjMgTUFUQ0jvvInjg7sKICAoMiwyKSAyNOODuzQtY3ljbGUgNuODuygyLDQpIDM4NOODuzgtY3ljbGUgNDjjg7soMiw2KSA0NjA4MOODuzEyLWN5Y2xlIDM4NDAKICDvvIhLMzIyNSBFXzLDl0VfbiBjeWNsaWMgTUFUQ0jvvInjg7soMiwzKS8oMyw1KSBDUlQg5a++6KeS44K344OV44OICiAgNi8xNS1jeWNsZSDkv53lrZjvvIhLMzIyMiBNQVRDSO+8ieOAggoKIyMg6YGL55So5LiK44Gu6ZaL56S6CgotIDExw5cxMSDnqbrnm6Tjga7li53mlZcgVU5LTk9XTiDjga/kuI3lpInjgIJ2ZXJkaWN0cyDjga/kuI3mtojosrvjgIIKLSBjaGVjay5weSAvIGJ1aWxkLnB5IOOBr+acquWun+aWve+8iHJlcG8gY2hlY2tvdXQg44KS5Ly044KP44Gq44GE6YGL55So44O75oWj5L6L6ZaL56S677yJ44CCCi0gYnJhbmNoL1BSIOOBr+S9nOOCieOBmiBtYWluIOOBq+ebtOaOpeWPjeaYoO+8iHJlcG/mlrnph53vvInjgIIKLSBL55Wq5Y+3IEszMjUyIOOBr+WHuueJiOaZgueCueOBruacgOaWsCBtYWluIOOBp+epuuOBjeeiuuiqjQogIO+8iHNlYXJjaF9jb2RlIEszMjUyL0szMjUzL0szMjU0IOKGkiAwIOS7tu+8ieOAggotIOWQjOOCu+ODg+OCt+ODp+ODs+WJjeWNiuOBruaIkOaenEHvvIhzd2Fw5LiN5aSJ44K744Kv44K344On44Oz5YCL5pWw44Gu6ZaJ5b2i5byP44O75qSc6Ki85Zmo5a6M5oiQ5riI77yJ44GvCiAg5Lim6LWw44GMIEszMjUx77yIZ3JpZC1nc3ltLWNvdW5044O7zpMg44G444Gu5LiA6Iis5YyW44KS5ZCr44KA77yJ44Go44GX44Gm5YWI5Y+W44KK5Ye654mI44GX44GfCiAg44Gf44KB6YeN6KSH44GX56C05qOE77yI5pysIGNsYWltIOOBq+OBr+WQq+OCgeOBquOBhOODu+aknOiovOWZqOOBr+ODreODvOOCq+ODq+OBruOBv++8ieOAggoKIyMgQ0xPU0UKCi0g5Ye654mI44Kz44Of44OD44OIOiDvvIhwdXNoIOW+jOOBq+iomOi8ie+8iQotIGZldGNoLWJhY2sg54Wn5ZCIOiDvvIhwdXNoIOW+jOOBq+iomOi8ie+8iQo=
+# claim 2026-12-25 0930z: emxen-gcd-cyclic
+
+- **status: CLOSED**
+- session: 2026-12-25 0930z fastlane
+- kit: research/experiments/emxen-gcd-cyclic-0930z-20261225/
+- K item: K3252-emxen-gcd-cyclic
+
+## claim
+
+K3225（oddq-even-product-cyclic）の残 open question「E_4×E_4・E_3×E_6 等は
+未解決（次課題）」を解決する定理パッケージ E44-RM / E44-AUT / E44-NOCYC /
+E36-AUT / E36-NOCYC を出版する。
+
+主要な結果:
+
+1. **E44-RM**: E_4×E_4 = RM(1,4)（word-by-word 同型・relabel
+   (i,j) ∈ Z_4×Z_4 ↦ F₂²×F₂²）。機構は E_4 = RM(1,2)（n=4 のみの
+   特異現象・偶重量語空間 = アフィン関数空間の一致は F₂² のみ）+
+   変数分離アフィン関数が RM(1,4) 全体を張ること。dim 5・32 語・
+   重量分布 {0:1, 8:30, 16:1} 一致。
+2. **E44-AUT**: Aut(E_4×E_4) = AGL(4,2)・位数 322560（決定集合 DFS +
+   一意完了法による完全列挙・全要素アフィン・古典事実を前提とせず独立確認）。
+3. **E44-NOCYC**: AGL(4,2) ≅ V ⋊ A_8 に位数 16 の元なし
+   （GL(4,2) の位数は 1,2,3,4,5,6,7,15 のみ・冪単アフィン位数 ≤ 8・
+   列挙 max order 15）⟹ 16-cycle なし ⟹ **E_4×E_4 は非 cyclic**。
+4. **E36-AUT**: Aut(E_3×E_6) = S_3×S_6（自然 grid 作用）・位数 4320。
+   最小語 18 個 = 列ペア 15 + 行 3（交差パターンで分離）・
+   ペアグラフ = L(K_6)（次数 8 正則）・(row, star) が点を一意決定。
+5. **E36-NOCYC**: S_3×S_6 の元の位数 ≤ lcm(3,5) = 15 < 18 ⟹
+   18-cycle なし ⟹ **E_3×E_6 は非 cyclic**。
+
+分類現状の更新: gcd>1 の積で cyclic なのは E_2×E_n（全 n）のみ
+（既知）で、E_3×E_3・E_4×E_4・E_3×E_6 は非 cyclic。
+
+検証: 単一ファイル検証器（stdlibのみ・決定的・約13秒・byte-identical
+再実行2回）が 8 ケース ALL PASS（fail 0）。
+- (4,4): 322560 = |AGL(4,2)|・全アフィン・16-cycle 0・RM(1,4) 同型。
+- (3,6): 4320 = |S_3×S_6|・全 grid 形・18-cycle 0・max order 15。
+- 回帰アンカー: (3,3) 72・9-cycle 0（K3223 MATCH）・
+  (2,2) 24・4-cycle 6・(2,4) 384・8-cycle 48・(2,6) 46080・12-cycle 3840
+  （K3225 E_2×E_n cyclic MATCH）・(2,3)/(3,5) CRT 対角シフト
+  6/15-cycle 保存（K3222 MATCH）。
+
+## 運用上の開示
+
+- 11×11 空盤の勝敗 UNKNOWN は不変。verdicts は不消費。
+- check.py / build.py は未実施（repo checkout を伴わない運用・慣例開示）。
+- branch/PR は作らず main に直接反映（repo方針）。
+- K番号 K3252 は出版時点の最新 main で空き確認
+  （search_code K3252/K3253/K3254 → 0 件）。
+- 同セッション前半の成果A（swap不変セクション個数の閉形式・検証器完成済）は
+  並走が K3251（grid-gsym-count・Γ への一般化を含む）として先取り出版した
+  ため重複し破棄（本 claim には含めない・検証器はローカルのみ）。
+
+## CLOSE
+
+- 出版コミット: （push 後に記載）
+- fetch-back 照合: （push 後に記載）

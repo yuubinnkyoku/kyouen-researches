@@ -1,1 +1,90 @@
-IyAyMDI2LTEyLTI1IGVteGVuLWdjZC1jeWNsaWMgMDkzMHrvvIjpq5jpgJ/jg6zjg7zjg7PvvIkKCiMjIOOCu+ODg+OCt+ODp+ODs+amguimgQoKLSAwOTMweiBmYXN0bGFuZeOAgumWi+Wni+aZguacgOaWsCBtYWluOiBhMjg5MTU0Ye+8iDA5OjE2WuODu0szMjUxIGNsYWltIENMT1NF77yJ44CCCi0g44K744OD44K344On44Oz5YmN5Y2K77yI44Kz44Oz44OR44Kv44K344On44Oz5YmN77yJ44GvIEszMjUwIOauiyBvcGVu44CMc3dhcCDkuI3lpInjgrvjgq/jgrfjg6fjg7MKICDlgIvmlbDjga7nm7TmjqXplonlvaLlvI/jgI3jgavlj5bjgorntYTjgb/jgIHmpJzoqLzlmaggZ3JpZF9zeW1fY291bnRfdmVyaWZ5LnB5IOOCkgogIOWujOaIkOOBleOBm+OBpuOBhOOBn++8iDMwNSDlr77np7DjgrHjg7zjgrnjg7szK+eLrOeri+ODq+ODvOODiOS4gOiHtOODu0FMTCBQQVNT44O75rG65a6a55qE77yJ44CCCi0gKirmnIDmlrAgbWFpbiDlj5blvpfjgafkuKbotbDjgYwgSzMyNTHvvIhncmlkLWdzeW0tY291bnQtMDkxNXrjg7swOToxNlog5Ye654mI77yJ44Go44GX44GmCiAg5ZCM5LiAIG9wZW4g44KS6Kej5rG65riI44G/44Go5Yik5piOKirvvIhzd2FwIOOBi+OCieS7u+aEjyDOkyDiiaQgQXV0KG4sZykg44G444Gu5LiA6Iis5YyW44KS5ZCr44KA44O7CiAg5qSc6Ki844KCIDMwNSDliIblibIgMyDni6znq4vjg6vjg7zjg4jjgafnhaflkIjmuIjjgb/vvInjgILlrozlhajjgarph43opIfjga7jgZ/jgoHmiJDmnpxB44GvCiAgKirnoLTmo4QqKu+8iOWHuueJiOOBm+OBmuODu+aknOiovOWZqOOBr+ODreODvOOCq+ODq+S9nOalreODleOCoeOCpOODq+OBq+OBqOOBqeOCgeOCi+OAggogIOeLrOeri+ODq+ODvOODiOOBjDHjgaTlopfjgYjjgovku5jliqDkvqHlgKTjga/jgYLjgovjgYwgSzMyNTEg44GM5pei44GrIDMg44Or44O844OIK+WbnuW4sAogIOOCouODs+OCq+ODvOWujOWFqOS4gOiHtOOBp+WNgeWIhuOBqOWIpOaWre+8ieOAggotIOW+jOWNiuOBryBLMzIyNSDmrosgb3BlbuOAjEVfNMOXRV8044O7RV8zw5dFXzYg562J44Gv5pyq6Kej5rG644CN44Gr5YiH44KK5pu/44GI44CBCiAg44GT44Gh44KJ44Gv5pyq5YWI5Y+W44KK44KS56K66KqN77yI55u06L+R44Kz44Of44OD44OI44GrIGVteGVuIOmWoumAo+OBquOBl+ODu3NlYXJjaF9jb2RlIOOBpwogIEszMjUyIOepuuOBjeeiuuiqje+8ieOBl+OBpiBLMzI1MiDjgajjgZfjgablh7rniYjjgZfjgZ/jgIIKCiMjIOeZuuimi+ODu+WIpOaWreOBrue1jOe3rwoKMS4gKipFXzTDl0VfNCA9IFJNKDEsNCkqKjogcmVsYWJlbCAoaSxqKSDiiIggWl80w5daXzQg4oamIEbigoLCssOXRuKCgsKyIOOBpwogICB3b3JkLWJ5LXdvcmQg5ZCM5Z6L44CC5qC444GvIEVfNCA9IFJNKDEsMinvvIjlgbbph43ph4806KqeIDgg5YCLID0g44Ki44OV44Kj44Oz6Zai5pWw6KqeCiAgIDgg5YCL44O76Z2e5a6a5pWw44Ki44OV44Kj44OzIDYgPSBDKDQsMinvvInjgILjgZPjga7kuIDoh7Tjga8gbj00IOOBruOBv+OBp+OAgQogICBuPTgg44Gn44GvIEMoOCw0KT03MCDiiasgMTQg44Gn5bSp44KM44KL77yIRV84w5dFXzgg44GvIGRpbSAxMyDiiaAgNyDjgacKICAgUk0oMSw2KSDjgavjgarjgonjgarjgYTvvInjgILjgIxFX3syXmF9w5dFX3syXmJ9ID0gUk0oMSxhK2Ip44CN44GvCiAgIGRpbSDkuIDoh7QgMl5hKzJeYuKIkjMgPSBhK2IrMSDjgYwgKDIsMikg44Gu44G/44Gn5oiQ56uL44GZ44KL54m555Ww54++6LGh44Go5Yik5piO44CCCiAgIOS4gOiIrOWMluOBruiqpOOCiuOCkumYsuOBkOOBn+OCgSBSRUFETUUg44Gr5piO6KiY44GX44Gf44CCCjIuICoqQXV0KEVfNMOXRV80KSDjga7lrozlhajliJfmjJkqKjog5rG65a6a6ZuG5ZCIIHByZWZpeAogICBbKDAsMCksKDAsMSksKDEsMCksKDEsMSksKDAsMiksKDIsMCldIOOBriBERlMgKyDkuIDmhI/lrozkuobms5XjgIIKICAgcHJlZml4IOOBr+iqnuOBruWItumZkOOBjOWNmOWwhOOBq+OBquOCi+acgOWwj+OBruaxuuWumumbhuWQiOOBp+OAgea3seOBlSA0IOOBp+WFsemdouaAp+OBqwogICDjgojjgovmnp3liIjjgorjgYzlirnjgY0gMzIyNTYwIOWujOS6huOBvuOBp+e0hCA4IOenku+8iFB5dGhvbuODu+WNmOS4gOODl+ODreOCu+OCue+8ieOAggogICDlhajopoHntKDjgqLjg5XjgqPjg7Pjg7t8QUdMKDQsMil8ID0gMTbCtzIwMTYwIOOBqOS4gOiHtOOAggozLiAqKuS9jeaVsCAxNiDjga7lhYPjgarjgZcqKjogR0woNCwyKSDiiYUgQV84IOOBruWFg+OBruS9jeaVsOOBryAxLDIsMyw0LDUsNiw3LDE1CiAgIO+8iDQtY3ljbGUg44Gv5aWH572u5o+b44GnIEFfOCDlpJbjg7soNCw0KSDlnovlgbbnva7mj5vjgafkvY3mlbAgNCDjgYzmnIDlpKcgMi3lhqrvvInjgIIKICAg5Yaq5Y2Y44Ki44OV44Kj44OzICh2LEEpIOOBruS9jeaVsOOBryAywrcoQSDjga4gMi3lhqrkvY3mlbApIOKJpCA4IOOBquOBruOBpwogICBBIOOBruS9jeaVsCA4IOOBjOW/heimgeOBoOOBjOWtmOWcqOOBl+OBquOBhOOAguWIl+aMmeOBp+OCgiBtYXggb3JkZXIgMTUg44Gn56K66KqN44CCCjQuICoqRV8zw5dFXzYg44GuIEF1dCoqOiDmnIDlsI/oqp4gMTgg5YCL77yI6YeN6YePIDbvvInjgYzliJfjg5rjgqIgMTUgKyDooYwgMyDjgasKICAg5YiG44GL44KM44KL44GT44Go44Gv57SZ5LiK5bCO5Ye65riI44G/44Gg44Gj44Gf44GM44CB5Lqk5beu44OR44K/44O844Oz44GuIHNpZ25hdHVyZSDjgacKICAg5qmf5qKw55qE44GrMumhnuWIhumbouOBp+OBjeOCi+OBk+OBqOOCkuaknOiovOWZqOOBq+Wun+ijhe+8iG5fbWlud29yZF9jbGFzc2VzID0gMu+8ieOAggogICDjg5rjgqLjgrDjg6njg5Xjga/kuqTlt67jgrXjgqTjgrogMyDjga7pmqPmjqXjgacgTChLXzYp77yI5qyh5pWwIDjjg7s2MCDovrrvvInjgIIKICAgKHJvdywgc3Rhcikg44GM54K544KS5LiA5oSP5rG65a6a44GZ44KL77yIcm93X3N0YXJfZGV0ZXJtaW5lc19wb2ludO+8ieOBn+OCgeOAgQogICBBdXQg44GvIFNfMyDDlyBBdXQoTChLXzYpKSDjgavlrozlhajmp4vpgKDljJbjgZXjgowgNDMyMCDlgIvjgpLlhajliJfmjJnjgIIKICAg5YWo6KaB57SgIGdyaWQg5b2i77yI6KGM572u5o+bw5fliJfnva7mj5vvvInjgacgU18zw5dTXzYg56K65a6a44CCCjUuICoq6Z2eIGN5Y2xpYyDliKTlrpoqKjogU18zw5dTXzYg44Gu5YWD44Gu5L2N5pWw44Gv5pyA5aSnIGxjbSgzLDUpID0gMTUgPCAxOOOAggogICDntJnkuIrjga7liJ3mnJ/opovnqY3jgoLjgorjgIxtYXggb3JkZXIgNuOAjeOBr+iqpOOCiuOBp+OAgeihjCAzLWN5Y2xlIMOXIOWIlyA1LWN5Y2xlCiAgIOOBrue1hOOBv+WQiOOCj+OBm+OBpyAxNSDjgavjgarjgovjgZPjgajjgpLliJfmjJnjgafnmbropovjgZcgZG9jc3RyaW5nIOOCkuS/ruatowogICDvvIgxOCA8IDE1IOOBp+e1kOirluOBr+S4jeWkie+8ieOAggoKIyMg5aSx5pWX44O75L+u5q2j44Gu6KiY6YyyCgotIOaknOiovOWZqOWIneWbnuWun+ihjOOBpyBybTE0X3Byb2ZpbGUg44OB44Kn44OD44Kv44Gu44G/5aSx5pWXOiB3ZWlnaHRfZW51bSDjga4KICBpbi1tZW1vcnkg44Kt44O844GvIGludCDjgaDjgYzjg4Hjgqfjg4Pjgq/jgYzmloflrZfliJfjgq3jg7wgYCI4ImAvYCIxNiJgIOOBpwogIGxvb2t1cCDjgZfjgabjgYTjgZ/vvIhKU09OIHNlcmlhbGl6ZSDlvozjga7jgq3jg7zlnovjgajjga7mt7flkIzvvInjgIIKICBpbnQg44Kt44O844Gr5L+u5q2j44GXIEFMTCBQQVNT44CCCi0g5Ye65YqbIEpTT04g44GrIGF1dF9lbnVtX3NlY++8iOOCseODvOOCueavjuOBruWun+ihjOaZgumWk++8ieOCkuWQq+OCgeOBpuOBhOOBn+OBn+OCgQogIOWGjeWun+ihjOOBriBieXRlIOavlOi8g+OBjOS4jeS4gOiHtOOAguOCv+OCpOODn+ODs+OCsOioiOa4rOOCkiBKU09OIOWHuuWKm+OBi+OCiemZpOWklgogIO+8iG1ldGEuZWxhcHNlZF9zZWMg44Gu44G/5q6L44GZ44O7SzMyNTEg44Go5ZCM44GY5rG65a6a5oCn5Z+65rqW77yJ44GXCiAgYnl0ZS1pZGVudGljYWwg44KS56K66KqN44CCCi0gKDIsbikg57O744Gv5a6M5LqG5rOV44GM5L2/44GI44Gq44GE77yIRV8yIOOBruWumuaVsOiqnuapn+ani+OBp+WIl+WGhSAyIOeCueOBjOWQjOS4gAogIOipleS+oeODl+ODreODleOCoeOCpOODq+OBq+OBquOCi++8ieOBn+OCgeOAgc+E4oiIU19uLCDOteKIiEbigoJebiDjga7mp4vpgKDljJblgJnoo5znqbrplpPjgacKICDlrozlhajliJfmjJnjgavliIfjgormm7/jgYjjgZ/ntYznt6/jga8gSzMyNTIgUkVBRE1FIMKnNyDjgavoqJjpjLIKICDvvIjlrozkuobms5XkuI3pgannlKjjgrHjg7zjgrnjgbjjga7oqK3oqIjkvovvvInjgIIKCiMjIOOCqOODlOOCueODhuODn+ODg+OCr+eKtuaFiwoKLSBFNDQtUk3jg7tFNDQtTk9DWUPjg7tFMzYtTk9DWUM6IOWFqOensOiovOaYjuOAggotIEU0NC1BVVTjg7tFMzYtQVVUOiDmnInpmZDlrozlhajliJfmjJnvvIhleGhhdXN0aXZl44O75rG65a6a55qE44O7QUxMIFBBU1PvvInjgIIKLSDlm57luLAgNiDjgrHjg7zjgrk6IGNvbXB1dGVk77yISzMyMjMvSzMyMjUvSzMyMjIg44Ki44Oz44Kr44O85YWoIE1BVENI77yJ44CCCi0gMTHDlzExIOepuuebpOOBruWLneaVlyBVTktOT1dOIOOBr+S4jeWkieOAgnZlcmRpY3RzIOOBr+S4jea2iOiyu+OAggotIGNoZWNrLnB5IC8gYnVpbGQucHkg44Gv5pyq5a6f5pa977yIcmVwbyBjaGVja291dCDjgpLkvLTjgo/jgarjgYTpgYvnlKjjg7vmhaPkvovplovnpLrvvInjgIIKCiMjIOaIkOaenEHvvIjnoLTmo4TvvInjga7oqJjpjLIKCnN3YXAg5LiN5aSJ44K744Kv44K344On44Oz5YCL5pWw44Gu6ZaJ5b2i5byPCmRpbShL4oipRml4KHN3YXApKSA9IGRlZyBjb2ZfMSArIM6jX3ty4omlM30gZGVnIGNvZl9yIOKIkiBkZWcgTCfjg7sK5YCL5pWwID0gTCB8IEwnIOOBquOCiSAyXmRpbSAvIDDjgIHmpJzoqLzlmaggZ3JpZF9zeW1fY291bnRfdmVyaWZ5LnB5Cu+8iDMwNSDlr77np7DjgrHjg7zjgrnjg7vplonlvaLlvI8vSzMyNTAg57ea5b2i5Luj5pWwL0ZpeCDln7rlupUgcmFuay9pZGVhbCBnY2QvCuebtOaOpeWIl+aMmeOBrueLrOeri+ODq+ODvOODiOS4gOiHtOODu0szMjUwIOOCu+ODs+OCteOCueOCouODs+OCq+ODvOWujOWFqOS4gOiHtOODu0FMTCBQQVNT44O7CuaxuuWumueahOODuzEuNCDnp5Ljg7tzdGRsaWLjga7jgb/vvInjgpLlrozmiJDjgZXjgZvjgabjgYTjgZ/jgYzjgIHkuKbotbDjga4gSzMyNTEg5Ye654mICu+8iGMyYjI2MzNh44O7MDk6MTZa77yJ44GM5ZCM5LiAIG9wZW4g44KS5Lu75oSPIM6TIOOBuOOBruS4gOiIrOWMluOBpOOBjeOBp+ino+axuua4iOOBv+OAggrlrozlhajph43opIfjgajliKTmlq3jgZflh7rniYjjgpLlj5bjgorjgoTjgoHjgIJLMzI1MSDjga8gY2xhaW0gQ0xPU0Ug5riI44G/77yIYTI4OTE1NGHvvInjgIIKCiMjIOasoeOBruWun+ihjOWPr+iDveOBquiqsumhjAoKLSDmrovjgoogZ2NkPjEg56mN44Kx44O844K577yIRV80w5dFXzbjg7tFXzbDl0VfNuODu0VfM8OXRV8577yJ44GuIGN5Y2xpYyDliKTlrpoKICDvvIhFXzPDl0VfNiDjga7mnIDlsI/oqp7mp4vpgKDljJbliJfmjJnjga7mi6HlvLXjg7vjgIxtLG7iiaUzIOOBi+OBpCBnY2Q+MSDin7kg6Z2eIGN5Y2xpY+OAjQogIOS6iOaDs+OBrui/veWKoOODh+ODvOOCv++8ieOAggotIEszMjUxIG9wZW7jgIzOvOKBu8K5KHUpIOODleOCoeOCpOODkOODvOOBriBnIOWBtOeJueW+tOOBpeOBke+8iEszMjQ4IEdTSURFIOaOpee2mu+8ieOAjeOAggotIEszMjUwL0szMjUxIOOBriBx54K554mI44O75Zu65a6a5bmF44O7cuS6uuWvvuaIpuODu2TmrKHlhYPniYjjgbjjga7np7vmpI0KICDvvIjkuKHpoIXnm67jga4gb3Blbl9xdWVzdGlvbnMg44GL44KJ5byV44GN57aZ44GO77yJ44CCCg==
+# 2026-12-25 emxen-gcd-cyclic 0930z（高速レーン）
+
+## セッション概要
+
+- 0930z fastlane。開始時最新 main: a289154a（09:16Z・K3251 claim CLOSE）。
+- セッション前半（コンパクション前）は K3250 残 open「swap 不変セクション
+  個数の直接閉形式」に取り組み、検証器 grid_sym_count_verify.py を
+  完成させていた（305 対称ケース・3+独立ルート一致・ALL PASS・決定的）。
+- **最新 main 取得で並走が K3251（grid-gsym-count-0915z・09:16Z 出版）として
+  同一 open を解決済みと判明**（swap から任意 Γ ≤ Aut(n,g) への一般化を含む・
+  検証も 305 分割 3 独立ルートで照合済み）。完全な重複のため成果Aは
+  **破棄**（出版せず・検証器はローカル作業ファイルにとどめる。
+  独立ルートが1つ増える付加価値はあるが K3251 が既に 3 ルート+回帰
+  アンカー完全一致で十分と判断）。
+- 後半は K3225 残 open「E_4×E_4・E_3×E_6 等は未解決」に切り替え、
+  こちらは未先取りを確認（直近コミットに emxen 関連なし・search_code で
+  K3252 空き確認）して K3252 として出版した。
+
+## 発見・判断の経緯
+
+1. **E_4×E_4 = RM(1,4)**: relabel (i,j) ∈ Z_4×Z_4 ↦ F₂²×F₂² で
+   word-by-word 同型。核は E_4 = RM(1,2)（偶重量4語 8 個 = アフィン関数語
+   8 個・非定数アフィン 6 = C(4,2)）。この一致は n=4 のみで、
+   n=8 では C(8,4)=70 ≫ 14 で崩れる（E_8×E_8 は dim 13 ≠ 7 で
+   RM(1,6) にならない）。「E_{2^a}×E_{2^b} = RM(1,a+b)」は
+   dim 一致 2^a+2^b−3 = a+b+1 が (2,2) のみで成立する特異現象と判明。
+   一般化の誤りを防ぐため README に明記した。
+2. **Aut(E_4×E_4) の完全列挙**: 決定集合 prefix
+   [(0,0),(0,1),(1,0),(1,1),(0,2),(2,0)] の DFS + 一意完了法。
+   prefix は語の制限が単射になる最小の決定集合で、深さ 4 で共面性に
+   よる枝刈りが効き 322560 完了まで約 8 秒（Python・単一プロセス）。
+   全要素アフィン・|AGL(4,2)| = 16·20160 と一致。
+3. **位数 16 の元なし**: GL(4,2) ≅ A_8 の元の位数は 1,2,3,4,5,6,7,15
+   （4-cycle は奇置換で A_8 外・(4,4) 型偶置換で位数 4 が最大 2-冪）。
+   冪単アフィン (v,A) の位数は 2·(A の 2-冪位数) ≤ 8 なので
+   A の位数 8 が必要だが存在しない。列挙でも max order 15 で確認。
+4. **E_3×E_6 の Aut**: 最小語 18 個（重量 6）が列ペア 15 + 行 3 に
+   分かれることは紙上導出済みだったが、交差パターンの signature で
+   機械的に2類分離できることを検証器に実装（n_minword_classes = 2）。
+   ペアグラフは交差サイズ 3 の隣接で L(K_6)（次数 8・60 辺）。
+   (row, star) が点を一意決定する（row_star_determines_point）ため、
+   Aut は S_3 × Aut(L(K_6)) に完全構造化され 4320 個を全列挙。
+   全要素 grid 形（行置換×列置換）で S_3×S_6 確定。
+5. **非 cyclic 判定**: S_3×S_6 の元の位数は最大 lcm(3,5) = 15 < 18。
+   紙上の初期見積もり「max order 6」は誤りで、行 3-cycle × 列 5-cycle
+   の組み合わせで 15 になることを列挙で発見し docstring を修正
+   （18 < 15 で結論は不変）。
+
+## 失敗・修正の記録
+
+- 検証器初回実行で rm14_profile チェックのみ失敗: weight_enum の
+  in-memory キーは int だがチェックが文字列キー `"8"`/`"16"` で
+  lookup していた（JSON serialize 後のキー型との混同）。
+  int キーに修正し ALL PASS。
+- 出力 JSON に aut_enum_sec（ケース毎の実行時間）を含めていたため
+  再実行の byte 比較が不一致。タイミング計測を JSON 出力から除外
+  （meta.elapsed_sec のみ残す・K3251 と同じ決定性基準）し
+  byte-identical を確認。
+- (2,n) 系は完了法が使えない（E_2 の定数語機構で列内 2 点が同一
+  評価プロファイルになる）ため、τ∈S_n, ε∈F₂^n の構造化候補空間で
+  完全列挙に切り替えた経緯は K3252 README §7 に記録
+  （完了法不適用ケースへの設計例）。
+
+## エピステミック状態
+
+- E44-RM・E44-NOCYC・E36-NOCYC: 全称証明。
+- E44-AUT・E36-AUT: 有限完全列挙（exhaustive・決定的・ALL PASS）。
+- 回帰 6 ケース: computed（K3223/K3225/K3222 アンカー全 MATCH）。
+- 11×11 空盤の勝敗 UNKNOWN は不変。verdicts は不消費。
+- check.py / build.py は未実施（repo checkout を伴わない運用・慣例開示）。
+
+## 成果A（破棄）の記録
+
+swap 不変セクション個数の閉形式
+dim(K∩Fix(swap)) = deg cof_1 + Σ_{r≥3} deg cof_r − deg L'・
+個数 = L | L' なら 2^dim / 0、検証器 grid_sym_count_verify.py
+（305 対称ケース・閉形式/K3250 線形代数/Fix 基底 rank/ideal gcd/
+直接列挙の独立ルート一致・K3250 センサスアンカー完全一致・ALL PASS・
+決定的・1.4 秒・stdlibのみ）を完成させていたが、並走の K3251 出版
+（c2b2633a・09:16Z）が同一 open を任意 Γ への一般化つきで解決済み。
+完全重複と判断し出版を取りやめ。K3251 は claim CLOSE 済み（a289154a）。
+
+## 次の実行可能な課題
+
+- 残り gcd>1 積ケース（E_4×E_6・E_6×E_6・E_3×E_9）の cyclic 判定
+  （E_3×E_6 の最小語構造化列挙の拡張・「m,n≥3 かつ gcd>1 ⟹ 非 cyclic」
+  予想の追加データ）。
+- K3251 open「μ⁻¹(u) ファイバーの g 側特徴づけ（K3248 GSIDE 接続）」。
+- K3250/K3251 の q点版・固定幅・r人対戦・d次元版への移植
+  （両項目の open_questions から引き継ぎ）。
