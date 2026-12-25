@@ -1,6 +1,6 @@
 # claim 2026-12-25 2235z: cd-structural
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 2235z fastlane
 - lane: 円整数論（K2569 残枝 Lemma CD の証明攻撃・1705z セッションの次課題1の直接継承）
 
