@@ -1,6 +1,6 @@
 # claim 2026-12-25 1300z: regcyc-class
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1300z fastlane
 - kit: research/experiments/regcyc-class-1300z-20261225/
 - K item: K3260-regcyc-class
@@ -64,3 +64,17 @@ log byte-identical・JSON は meta.elapsed_sec 以外 byte-identical）が
   構造認証のみ・過大主張しない）。
 - K番号 K3260 は出版時点の最新 main で空き確認
   （items/claim/experiment/log の4パスとも取得 404）。
+
+## CLOSE
+
+- 出版コミット: 2af143c3（7ファイル・1コミット・main）。
+- fetch-back 照合: 7/7 byte-exact（remote 取得内容 == local 生テキスト・
+  git blob SHA-1 全一致: README e9a54af7・verify.py 0b07cb1d・
+  verify.json 60610bd6・verify.log ea3f75c2・K item df0054ec・
+  claim c718260a・log eb823f2e）。
+- 検証: ALL PASS・8 checks・決定的（別 cwd 再実行で log byte-identical・
+  JSON は meta.elapsed_sec 以外 byte-identical）・stdlibのみ・約17秒。
+- K番号 K3260 は出版時点の最新 main で空き確認
+  （items/claim/experiment/log の4パスとも取得 404）・出版後の
+  list_commits で K3260 の奪合なし（直前は n11 レーンのみ）。
+- 並走 n11 長期レーン（10583 battery）とのパス・K番号衝突なし。
