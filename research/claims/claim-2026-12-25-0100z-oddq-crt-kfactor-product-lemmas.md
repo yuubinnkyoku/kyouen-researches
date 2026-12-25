@@ -1,6 +1,6 @@
 # Claim: 2026-12-25 0100z — CRT 積補題の k≥3 因子への一般化 (grid 積: 生成多項式閉形式 gcd(g_1h_1,…,g_kh_k, x^N+1)・dim 公式 Σdim_r−(k−1)+Σe_r−∏e_r・零点集合 Z(G) = {t : ∀r, (N/n_r)|t ⟹ s_r(t)∈Z_r}・計数形) + テンソル積補題 (dim T = ∏dim_r・Z(T) = {t : ∃r, s_r(t)∈Z_r}) + K3223 E 帰着 (全因子 x+1 で定義集合 S・dim Σ(n_r−1) に正確に帰着) (K3229)
 
-## Status: OPEN
+## Status: CLOSE
 
 ## セッション
 
