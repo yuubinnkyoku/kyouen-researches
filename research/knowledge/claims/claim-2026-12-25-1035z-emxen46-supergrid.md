@@ -1,6 +1,6 @@
 # claim 2026-12-25 1035z: emxen46-supergrid
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1035z fastlane（第2キット）
 - kit: research/experiments/emxen46-supergrid-1035z-20261225/
 - K item: K3256-emxen46-supergrid
@@ -44,3 +44,14 @@ byte-identical 再実行2回）が 9 checks ALL PASS。
 - branch/PR は作らず main に直接反映（repo方針）。
 - K番号 K3256 は出版時点の最新 main で空き確認
   （search_commits K3256 → 0 件・K3255 は本セッション同時出版）。
+
+## CLOSE
+
+- 出版コミット: 20ebe3f7（8ファイル・1コミット・main）。
+- fetch-back 照合: 8/8 byte-exact（remote raw == local raw）。
+- 検証: ALL PASS・fail 0・決定的（byte-identical 再実行2回・
+  meta.elapsed_sec 以外）・stdlibのみ・約2.0秒。
+- K番号 K3256 は出版時点の最新 main で空き確認
+  （search_commits K3256 → 0 件・同セッションで K3255 出版直後）。
+- Aut(E_4 x E_6) の完全同定と cyclic 判定は open のまま
+  （K3256 item の open_questions に記録・次回レジューム課題）。
