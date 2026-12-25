@@ -1,0 +1,7 @@
+runtime: python3 (CPython, system)
+imports: json, sys, time, collections.Counter, collections.defaultdict
+third-party: none
+platform: linux sandbox (upgraded execution environment)
+inputs: none (all case data generated deterministically in-code)
+outputs: outputs/grid_kernel_orbit_generators_complement_verify.json (deterministic, byte-identical on re-run except meta.elapsed_sec, confirmed twice), outputs/grid_kernel_orbit_generators_complement_verify.log (stdout summary)
+upstream: research/experiments/grid-pairwise-ann-tight-0730z-20261225 (K3244 kit, arithmetic core inherited: factor_xn1, crt_idem, pmod/pmul/pdivmod/pinv_mod, case space TUPLES)
