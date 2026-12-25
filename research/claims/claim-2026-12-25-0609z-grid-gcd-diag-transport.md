@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0609z-grid-gcd-diag-transport
 session: 2026-12-25 0609z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3241]
 ---
@@ -51,3 +51,16 @@ K3240設定（R・A・ψ・D・ρ・θ）でT = ⊗_r C_r:
   K3240（60886d92・修復64f697e5）・K3241は未使用。
 - 本件はK3240 open_questions (a)の直接の解決。偶数ケースのe_π閉形式は
   openとして継承（局所模型価値法の進展はcensus・READMEに記録）。
+
+## CLOSE（2026-12-25 0609zセッション・出版コミット ed38985e）
+
+- fetch-back verified 9/9 byte-exact（kit 6ファイル・K item・claim・log、
+  すべて出版時点のセッションstagingと一致・raw text照合）。
+- kit再実行ALL PASS・決定的（1096ケース+12補題スポット+7443補題全列挙・
+  77秒・JSON byte-identical・elapsed欄以外）。
+- 証明 T1-T10+テンソル交叉補題レビュー済み（TはAのイデアル・ψ = θ∘ρ・
+  Ann(A/T) = ψ^{-1}(T)・直和の共通項・単項列環associated graded・
+  F_{2^a}⊗F_{2^b} = F_{2^lcm}^{gcd}・Jordan-Hölder・μ_{2^a} = {1}）。
+- K3240 open(a)を解決。rad(g_T) = rad(g_char)によりK3240 T5は
+  「g_char | g_T」から「g_char = sqfree(g_T)」へ強化。
+- push直前の並走コミット27316c24（n11長期レーン・別ファイル）と衝突なし。
