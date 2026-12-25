@@ -621,3 +621,53 @@
   + 4 INDET-at-30M: 274934, 369389, 368339, 207215).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## addendum-27 (2200z, 2026-12-25 ~22:20Z)
+
+- Audited 12/12 PASS 0 FAIL across three kits:
+  - 14497 kit 30->34 (2125z takeover #2 keys ck1-ck3):
+    490068 gate 6,271,698 third 7,465,298 legal 115; 463287
+    3,461,929/4,001,879/97; 490179 7,155,464/8,407,692/112
+    (all LOSS(2) @15M standard clean); 490079
+    third-escalation (gate 12,625,118 @15M, A/B INDET
+    runlimit:cap 15,000,001 -> A30/B30 @30M 15,043,871
+    pair-identical clean, legal 113).
+  - 6126 kit 21->25 (1945z takeover keys ck21-ck23): 218781
+    8,307,971/9,687,817/111; 218676 9,845,200/11,855,065/112
+    (cold re-measure of the 20:46Z reset-lost key); 218846
+    8,478,799/10,184,475/104 (all LOSS(2) @15M standard
+    clean); 218234 LOSS(2) @30M battery (gate @15M INDET
+    node-exact at cap, b1-b4 @30M node-exact 17,348,859,
+    third A/B @30M pair-identical 21,079,183 clean, legal
+    111).
+  - 12741 kit 13->17 (2010z takeover #4 keys ck6-ck7): 436506
+    LOSS(2) via 30M gate battery + 60M third escalation
+    (gate pp@15M INDET at cap, b1-b4 @30M node-exact
+    25,319,661, third A/B+A30/B30 @30M INDET runlimit:cap ->
+    A60/B60 @60M 30,335,534 pair-identical clean, legal 113;
+    first in-kit 60M third resolution, 301307 was a separate
+    supplement); 323428 INDET-at-30M battery-exhausted (gate
+    pp@15M+b@30M all INDET node-exact at caps, third
+    A/B+A30/B30 runlimit:cap 30,000,001, legal 104) - 5th
+    INDET-at-30M cross-battery, 60M/200M lane candidate,
+    NOT a resolution; 436477 7,414,955/8,907,391/111 and
+    436479 8,399,945/10,081,537/113 LOSS(2) @15M standard
+    clean.
+- Method: 60 per-key files fetched via the GitHub contents
+  API and git-blob-sha1-verified (pure-JS SHA-1, self-tested)
+  against fresh main directory listings (60/60 exact) before
+  the invariant re-parse; no sliceMissing. All values match
+  the publishing sessions' commit messages.
+- Fresh 15-kit k18cal census: 252 gate + 126 third rows all
+  pin-exact (2,794,769 / 3,206,199); totals recounted
+  (replaces addendum-26's 246/123; new brackets: 12741
+  post-reset re-PASS 21:09:51Z, 11038 post-reset re-PASS
+  21:12:20Z, 14497 takeover #2 START 21:31:51Z).
+- audit-results.json updated (indent=1, no trailing
+  newline): 14497 kit 34, 6126 kit 25, 12741 kit 17,
+  totals 550->562, resolvedLoss2 541->552, indetAt30M 4->5.
+  Cumulative 562 done keys across 15 kits, 0 FAIL (552
+  LOSS(2) + 5 WIN(1) + 5 INDET-at-30M: 274934, 369389,
+  368339, 207215, 323428).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

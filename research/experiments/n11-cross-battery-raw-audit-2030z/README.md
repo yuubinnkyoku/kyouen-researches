@@ -727,3 +727,67 @@ run by the 2030z long-lane session. No new measurements; audit only.
   368339, 207215 - 60M/200M lane candidates, NOT
   resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-27 (2200z, 2026-12-25 ~22:20Z)
+
+- New keys published by the parallel battery sessions audited
+  12/12 PASS, 0 FAIL across three kits:
+  - 14497 kit (4 new keys, snapshot at 34/62 done; the 2125z
+    takeover #2 keys ck1-ck3): 490068 (gate node-exact
+    6,271,698, third A/B pair-identical 7,465,298, legal 115),
+    463287 (3,461,929 / 4,001,879 / 97), 490179 (7,155,464 /
+    8,407,692 / 112) all LOSS(2) @15M standard clean; 490079
+    third-escalation (gate 4/4 node-exact 12,625,118 @15M,
+    A/B INDET runlimit:cap 15,000,001 pair-identical ->
+    A30/B30 @30M LOSS(2) 15,043,871 pair-identical clean,
+    legal 113, the 458154/490288 pattern).
+  - 6126 kit (4 new keys, snapshot at 25/62 done; the 1945z
+    takeover keys ck21-ck23): 218781 (8,307,971 / 9,687,817 /
+    111), 218676 (9,845,200 / 11,855,065 / 112; cold
+    re-measure of the 20:46Z reset-lost in-flight key, done
+    21:05:16Z), 218846 (8,478,799 / 10,184,475 / 104) all
+    LOSS(2) @15M standard clean; 218234 LOSS(2) @30M battery
+    (gate pp1-pp4 @15M INDET node-exact at cap, b1-b4 @30M
+    node-exact 17,348,859, third A/B @30M pair-identical
+    21,079,183 clean, legal 111).
+  - 12741 kit (4 new keys, snapshot at 17/62 done; the 2010z
+    takeover #4 keys ck6-ck7): 436506 LOSS(2) via 30M gate
+    battery + 60M third escalation (gate pp1-pp4 @15M INDET
+    node-exact at cap, b1-b4 @30M node-exact 25,319,661,
+    third A/B + A30/B30 @30M INDET runlimit:cap 30,000,001
+    pair-identical -> A60/B60 @60M LOSS(2) 30,335,534
+    pair-identical clean, legal 113) - the first battery-key
+    third resolution at 60M inside a kit's own raw file
+    (301307 was a separate 60M supplement publication); 323428
+    INDET-at-30M battery-exhausted (gate pp1-pp4 @15M +
+    b1-b4 @30M all INDET node-exact at caps, third A/B +
+    A30/B30 @30M INDET runlimit:cap 30,000,001
+    pair-identical, legal 104, done capres=30000000 res15=0)
+    - the 5th INDET-at-30M cross-battery (after 274934,
+    369389, 368339, 207215), 60M/200M lane candidate, NOT a
+    resolution; 436477 (7,414,955 / 8,907,391 / 111) and
+    436479 (8,399,945 / 10,081,537 / 113) LOSS(2) @15M
+    standard clean.
+- Method: all 60 per-key files fetched via the GitHub
+  contents API and git-blob-sha1-verified (pure-JS SHA-1,
+  self-tested) against fresh main directory listings (60/60
+  exact) before the invariant re-parse (gate node-exact at
+  the resolving cap with pinned flags stones=5 is_or=0
+  budget=cap, third A/B pair-identical clean or the
+  documented escalation/battery/INDET variants, legal
+  consistent across gate/third/legal/slice, slice LEGAL
+  derived==expected, slice KEY_DONE == done marker; no
+  sliceMissing). All values match the publishing sessions'
+  commit messages (cross-host determinism; independent
+  re-parse on a fourth host).
+- Fresh 15-kit k18cal census: 252 gate + 126 third rows,
+  every row pin-exact (2,794,769 / 3,206,199 / ttOv 66,792);
+  totals recounted to the census (replaces addendum-26's
+  246/123; new brackets: 12741 post-reset re-PASS 21:09:51Z,
+  11038 post-reset re-PASS 21:12:20Z, 14497 takeover #2
+  START 21:31:51Z).
+- Cumulative: 562 done keys across 15 kits, 0 FAIL (552
+  LOSS(2) + 5 WIN(1) + 5 INDET-at-30M: 274934, 369389,
+  368339, 207215, 323428 - 60M/200M lane candidates, NOT
+  resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
