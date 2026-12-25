@@ -57,3 +57,16 @@ per-key 5-file immediate publication, adoption-pending scratch.
   convention) -> closure docs (9492 closure f57bd59aee template).
 - Epistemic state: 11x11 empty board UNKNOWN, verdicts NOT consumed,
   all rows adoption-pending scratch.
+
+## Closure (0115z, 2026-12-25)
+
+- **STOP_AT_WIN terminal 21/62**: WIN child 396906 (gate 4/4 WIN
+  node-exact 4,181,300 @15M, third A/B pair-identical WIN
+  4,794,080 clean, legal 78, stop marker 02:52:33Z) + 20 LOSS(2)
+  (18 plain @15M + 396885/396883 via 30M third escalation); 41
+  unmeasured (completeness not claimed).
+- costchild-verdict-11309.csv 21 rows 0 mismatches; k18cal
+  START/END pins matched; closure-side WIN-validation PASS (8910
+  convention).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
