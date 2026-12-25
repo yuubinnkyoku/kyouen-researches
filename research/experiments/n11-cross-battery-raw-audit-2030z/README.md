@@ -410,3 +410,35 @@ run by the 2030z long-lane session. No new measurements; audit only.
   2 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M/200M
   lane candidates, NOT resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-19 (0950z, 2026-12-25 ~11:2xZ)
+
+- New published keys audited 23/23 PASS, 0 FAIL:
+  - 12741 kit (0830z battery, ck1-ck5, 13 keys): 142892, 223349,
+    249898, 348089, 436467, 436468, 436473, 436474, 436478,
+    436484, 436490, 436500, 436505.
+  - 10583 kit ck37 (372498, 372499, 372500) + ck38/ck39 (372489,
+    372488, 372482, 360541), 7 keys.
+  - 10502 kit ck27 (335513, 340228, 344674), 3 keys.
+- All 23 resolved LOSS(2) @15M with the standard clean pattern:
+  gate pp1-pp4 node-exact, third A/B pair-identical clean with
+  result==done res15=2, legal counts (86-113) consistent across
+  gate, third, legal probe and slice log; slice LEGAL
+  derived==expected; slice KEY_DONE lines byte-identical to the
+  done markers (capres=15000000 res15=2).
+- All 115 per-key files fetched from main via the GitHub app
+  contents API and blob-sha1-verified against a fresh directory
+  listing before parsing (independent-host re-parse, audit19.py
+  following the 2030z template invariants; the 10 done markers
+  for 10583/10502 keys were re-verified from the blob-sha1
+  verified local bridge copies).
+- audit-results.json updated (round-trip-stable re-serialization,
+  indent=1 no-trailing-newline): new 12741 kit entry (13 audited
+  keys), 10583 kit 53, 10502 kit 32. Cumulative: 450 done keys
+  across 12 kits, 0 FAIL (445 LOSS(2) + 2 WIN(1) + 3 INDET-at-30M:
+  274934, 369389, 368339 - 60M/200M lane candidates, NOT
+  resolutions).
+- 12741 k18cal bracket rows were not re-verified in this
+  addendum (owner-side START PASS at battery launch; the two
+  raw-k18cal files exist in the kit raw dir).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

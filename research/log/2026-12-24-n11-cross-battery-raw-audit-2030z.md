@@ -383,3 +383,19 @@
   keys 0 FAIL (422 LOSS(2) + 2 WIN(1) + 3 INDET@30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## 2026-12-25 11:2xZ (0950z host): addendum-19
+
+- 23 newly published keys audited 23/23 PASS, 0 FAIL: 12741 kit
+  ck1-ck5 (13 keys), 10583 kit ck37-ck39 (7 keys), 10502 kit
+  ck27 (3 keys). All LOSS(2) @15M standard clean pattern.
+- Method: all 115 per-key files fetched from main and
+  blob-sha1-verified against a fresh directory listing before
+  parsing (audit19.py, 2030z template invariants). Two audit19
+  parser bugs found and fixed during the run (legal-probe
+  regex for the -1 field and the status field capture); both
+  were false-FAIL only, no raw data affected.
+- audit-results.json updated: 12741 kit entry added (13 keys),
+  10583 kit 53, 10502 kit 32. Cumulative 450 done keys, 0 FAIL
+  (445 LOSS(2) + 2 WIN(1) + 3 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
