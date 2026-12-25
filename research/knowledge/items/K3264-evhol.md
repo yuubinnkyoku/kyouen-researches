@@ -17,12 +17,18 @@ relations:
   - type: extends
     target: K3262
     note: "K3262 open「1+p^jZ ⊆ E_{p^k} の軌道論的な意味（Hol ∩ A の多軌道構造）は未整理」を解決する。包含は sf-被覆タイプの軌道がちょうど 2 分裂することの表現である。"
+  - type: related
+    target: K3277
+    note: "[2026-12-25 2030z 補記] K3277 THM-HOL-A（1930z・19:25Z 出版）は本項目の THM-EVHOL 2-4 の独立再導出だった（当時互いを参照せず）。分裂規則の表現は異なるが同値（sf-被覆 ⟺ 全 translation 型素冪成分の指数偶）で、数値は完全一致（N=27 の {1,1,1,3,3}・ratio 18 等・K3277 hol_a_census は奇 N 3..81 の 40 値）。相互証拠として位置づける。"
+  - type: related
+    target: K3278
+    note: "open「leak 家族 Aut(E_m×E_n) ∩ A への本枠組みの適用」を (m,n)=(4,·) 族について解決: LEM-HN-SIGN で H_n の符号 = sign(A)^n・奇 n で H_n∩A は指数 2・偶 n で G_n ≤ A_{4n}・R は 4n 偶で常に ∅。一般 (m,n) は open 継続。"
 artifacts:
   - research/experiments/evhol-1315z-20261225/README.md
   - research/experiments/evhol-1315z-20261225/scripts/evhol_verify.py
   - research/experiments/evhol-1315z-20261225/outputs/evhol_verify.json
   - research/experiments/evhol-1315z-20261225/outputs/evhol_verify.log
-open_questions: "一般の G ≤ A_N（Hol∩A 以外）での im mu^G と E_N の関係: im mu^G ≤ E_N は K3261 COR-ALTN-LB の証明そのものであるが、等号に近い群の特徴づけは未整理。leak 家族 Aut(E_m×E_n) ∩ A への本枠組みの適用（K3260 open #1）。d 次元版（Z/dZ 上のアフィン群の偶成分）への拡張。"
+open_questions: "一般の G ≤ A_N（Hol∩A 以外）での im mu^G と E_N の関係: im mu^G ≤ E_N は K3261 COR-ALTN-LB の証明そのものであるが、等号に近い群の特徴づけは未整理。[2026-12-25 2030z 更新: leak 家族への適用は K3278 が (4,·) 族で解決（H_n∩A 指数 2・G_n ≤ A_{4n}・R=∅）。一般 (m,n) の Aut ∩ A（正方の転置符号を含む）は open 継続。] d 次元版（Z/dZ 上のアフィン群の偶成分）への拡張。"
 date: 2026-12-25
 session: 2026-12-25 1315z fastlane
 ---

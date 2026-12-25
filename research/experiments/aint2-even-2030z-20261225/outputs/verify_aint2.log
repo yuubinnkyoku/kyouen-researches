@@ -1,0 +1,42 @@
+verify_aint2.py — A-INTERSECT-2 kit (K3278: aint2-even-leak-a)
+python 3.12.14
+--- check hn_sign_n3 ---
+check hn_sign_n3: PASS
+  n=3 complete |H_3| = 2304: sign formula violations = 0
+  #full = 192 (K3275 published 192)
+  full signs = [-1] (REMARK-EVEN-TRIVIAL: all odd)
+  ord(A) of fulls = [2] (K3275 THM-HN-FULL)
+  |H_3 cap A_12| = 1152 = 3*4^3*3! (COR-HN-A-ODD)
+--- check hn_sign_factors ---
+check hn_sign_factors: PASS
+  n=5: t_h even (all 4^5=1024): bad=0; sigma_tau even (all 5!=120): bad=0; sign(m_A)=sign(A)^n (6 A): bad=0; decomposition identity (3000 samples): bad=0; direct sign vs formula (2000+0 samples): bad=0
+  n=6: t_h even (all 4^6=4096): bad=0; sigma_tau even (all 6!=720): bad=0; sign(m_A)=sign(A)^n (6 A): bad=0; decomposition identity (3000 samples): bad=0; direct sign vs formula (2000+62 samples): bad=0
+  n=7: t_h even (all 4^7=16384): bad=0; sigma_tau even (all 7!=5040): bad=0; sign(m_A)=sign(A)^n (6 A): bad=0; decomposition identity (3000 samples): bad=0; direct sign vs formula (2000+0 samples): bad=0
+  n=8: t_h even (all 4^8=65536): bad=0; sigma_tau even (all 8!=40320): bad=0; sign(m_A)=sign(A)^n (6 A): bad=0; decomposition identity (3000 samples): bad=0; direct sign vs formula (2000+62 samples): bad=0
+--- check hn_fulls ---
+check hn_fulls: PASS
+  n=5: #full (criterion set) = 36864 (K3275 published 36864), signs = [-1] (all odd)
+  n=5 necessity: fulls with ord(A)!=2 = 0, fulls with (A+I)G=0 = 0 (both must be 0)
+  n=7: criterion-passing (A,g) pairs = 24576 (expected 3*4^7/2 = 24576), all full with tau_0: 24576
+  n=7 #full arithmetic: 24576*(n-1)! = 17694720 = 3*(n-1)!*4^n/2 (K3275)
+--- check gn_even ---
+check gn_even: PASS
+  n=6: |G_n| = 4423680 (K3273 published); G_n sample signs (6144 elements): violations = 0 (COR-GN-EVEN: G_n <= A_24)
+  n=8: |G_n| = 3963617280 (K3273 published); G_n sample signs (6144 elements): violations = 0 (COR-GN-EVEN: G_n <= A_32)
+  n=6: G_6 cap (ord-2 A, 6-cycle tau) complete sweep: 368640 triples, fulls = 0 (K3273 COR-NO4N regression; XOR g = 0 => (A+I)G = 0 kills the criterion)
+--- check even_trivial ---
+check even_trivial: PASS
+  Hol(C_N) N even 4..80 (39 values) complete census: fulls with even sign = 0, #full(N) != prod #full(q^k) = 0 (all fulls odd: REMARK-EVEN-TRIVIAL; K3264 THM-EVHOL 1 R(Hol cap A)=empty incl. N<=20; CRT multiplicativity)
+  grid (2,3): #full = 2 (expected (m-1)!(n-1)! = 2), odd = 2, even = 0 (all odd: one side even)
+  grid (2,5): #full = 24 (expected (m-1)!(n-1)! = 24), odd = 24, even = 0 (all odd: one side even)
+  grid (3,4): #full = 12 (expected (m-1)!(n-1)! = 12), odd = 12, even = 0 (all odd: one side even)
+  grid (5,4): #full = 144 (expected (m-1)!(n-1)! = 144), odd = 144, even = 0 (all odd: one side even)
+  grid (3,8): #full = 10080 (expected (m-1)!(n-1)! = 10080), odd = 10080, even = 0 (all odd: one side even)
+  grid (5,6): #full = 2880 (expected (m-1)!(n-1)! = 2880), odd = 2880, even = 0 (all odd: one side even)
+--- check regressions ---
+check regressions: PASS
+  K3275 #full: n=3 192 (check 1), n=5 36864 (check 3) - both matched published values
+  K3273 |Aut(E_4 x E_n)|: n=3 2304, n=5 737280, n=6 4423680 (published 2304 / 737280 / 4423680)
+  emxenreconcile (K3297): (3,4) |Aut|=2304, #full=|Aut|/12=192; (4,5) |Aut|=737280, #full=|Aut|/20=36864; (4,6) |Aut|=4423680 (single-class counting consistent with checks 1,3)
+  K3264 THM-EVHOL 1 even_n regression: N=4..20 even included in check 5 census (all fulls odd => R(Hol cap A) = empty)
+RESULT: 6/6 checks PASS (ALL PASS)

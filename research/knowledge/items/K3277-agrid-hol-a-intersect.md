@@ -8,9 +8,12 @@ relations:
   - type: resolves-open
     target: K3261
     note: "open「COR-ALTN-LB の等号特徴づけ（grid 群の A_N 内埋め込み可能性との接続）」を解決: 等号の無限族 (S_m×S_n)∩A_{mn}（m,n ≥ 3 奇互いに素、全て ratio ちょうど 2・類数 2）を供給し、grid の A_N 埋め込みの類構造を Lerch 符号で完全決定（軌道 1+[N 平方]・im μ = E_N・分裂規則）。等号群の完全特徴づけは open のまま残す。"
-  - type: resolves-open
+  - type: related
     target: K3262
-    note: "open「1+p^jZ ⊆ E_{p^k} の軌道論的な意味（Hol ∩ A の多軌道構造）は未整理」を解決: THM-HOL-A が N 奇の Hol(C_N)∩A_N の類構造を完全決定（R 不変性・per-orbit 分裂規則・ratio 2 倍化・im μ_{G'} = im μ_O ∩ E_N）。包含 1+p^jZ ⊆ E の正体は非 translation 軌道の分裂安全性。"
+    note: "[2026-12-25 2030z 訂正] open「1+p^jZ ⊆ E_{p^k} の軌道論的な意味（Hol ∩ A の多軌道構造）は未整理」の解決の優先権は K3264 THM-EVHOL（1315z・13:49Z 出版・当項目の約 6 時間前）にある。当項目の THM-HOL-A は同一内容（R 不変性・per-orbit 分裂規則・ratio 倍化・im μ = im μ ∩ E_N）の独立再導出だった。分裂規則の表現は異なるが同値（sf-被覆 ⟺ 全 translation 型素冪成分の指数偶）。数値は完全一致（N=27 の {1,1,1,3,3}・ratio 18 等）で相互証拠。"
+  - type: related
+    target: K3264
+    note: "THM-HOL-A は THM-EVHOL 2-4 の独立再導出（優先権は K3264）。当項目の hol_a_census（奇 N 3..81 完全センサス・40 値）は K3264 census_evenhol（奇 3..49 + {63,75,81,125}）と重複範囲で完全一致。K3264 独自の資産は N=675 類空間ルート・当項目独自の資産は grid 側（THM-GRID-A・COR-GRID-A-D・LEM-FIBER・(9,25) 27000 元全偶実測）。"
   - type: depends_on
     target: K3260
     note: "THM-COUNT（#full = (|G|/N)Σφ/|im μ|）・EQUAL-CHAR・LEM-MU・COR-POW・COR-ALTN（m=1 回収）・R の定義を継承する。"
@@ -34,7 +37,7 @@ artifacts:
   - research/experiments/agrid-hola-1930z-20261225/scripts/verify_agrid.py
   - research/experiments/agrid-hola-1930z-20261225/outputs/verify_agrid.json
   - research/experiments/agrid-hola-1930z-20261225/outputs/verify_agrid.log
-open_questions: "ratio = 2 in A_N の等号群の完全特徴づけ（A_N・grid∩A_{mn}・Hol∩A の ratio(Hol)=1 cases（N=15,21,33,35,...）以外に存在するか）。N 偶での A_N 交叉族: 並進 t_b の符号 (−1)^{N−gcd(b,N)} が奇になりうるため R(Hol∩A) ⊊ R(Hol) になり、E_N = {a ≡ 1 mod 4}（4|N）の軌道論は未整理。leak 族（Aut(E_4×E_n) = H_n 等・K3273/K3275）の A_N 交叉の類構造。grid∩A_{m,n} の 11×11 接続: G_{m,n} ≤ Aut(E_m×E_n) の部分群として重量枚挙子に与える制約。"
+open_questions: "ratio = 2 in A_N の等号群の完全特徴づけ（A_N・grid∩A_{mn}・Hol∩A の ratio(Hol)=1 cases（N=15,21,33,35,...）以外に存在するか）。grid∩A_{m,n} の 11×11 接続: G_{m,n} ≤ Aut(E_m×E_n) の部分群として重量枚挙子に与える制約。[2026-12-25 2030z 更新: 「N 偶での A_N 交叉族」と「leak 族の A_N 交叉の類構造」は K3278 で解決（N 偶は REMARK-EVEN-TRIVIAL・L 偶の full cycle は常に奇なので交叉は空。E_N = {a ≡ 1 mod 4}（4|N）の軌道論は存在しない。leak は LEM-HN-SIGN で奇 n の H_n∩A が指数 2・偶 n で G_n ≤ A_{4n}・R は ∅）。THM-HOL-A の優先権は K3264（relation 訂正済み）。]"
 date: 2026-12-25
 session: 2026-12-25 1930z fastlane
 ---
@@ -91,6 +94,11 @@ d = 2, m = 1 は COR-ALTN。例 (3,5,7): N = 105・#full = 34560・
 |G| = 259200・ratio 2・im μ = E_105。
 
 ### THM-HOL-A（Hol∩A の類構造・N 奇）
+
+（2026-12-25 2030z 開示: 本節は K3264 THM-EVHOL 2-4（1315z 出版・先行）
+の独立再導出である。数値は完全一致で相互証拠。解決優先権の詳細は
+relations の K3262/K3264 訂正ノートを参照。）
+
 N ≥ 3 奇・G' := Hol(C_N)∩A_N とする。
 
 1. **R(G') = R(Hol(C_N))**: Hol の full N-cycle m_{a,b} は

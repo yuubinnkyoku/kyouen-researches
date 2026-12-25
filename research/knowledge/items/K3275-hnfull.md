@@ -15,8 +15,11 @@ relations:
     target: K3258
     note: "K3258 の観測「全 cyclic ケースで #full-cycles = |Aut|/N」の (4, 奇 n) leak 族での全称裏付け（n=3: 192・n=5: 36864 は K3258 DFS 値と一致）。一般 grid 族（S_m×S_n）への拡張は open のまま。"
   - type: related
-    target: K3277
-    note: "(4, 奇 n) の #full = |Aut|/(4n)・単一類は thread B が扱っていない結果（K3234 は #full を扱わない）で重複なし。K3277 R4 が (4,5) で独立に #full = 36,864・|C(c0)| = 20 を機械確認。merged open: k≥3 への #full 単一類理論の拡張。"
+    target: K3297
+    note: "(4, 奇 n) の #full = |Aut|/(4n)・単一類は thread B が扱っていない結果（K3234 は #full を扱わない）で重複なし。K3297 R4 が (4,5) で独立に #full = 36,864・|C(c0)| = 20 を機械確認（2026-12-25 2030z リナンバー: 旧 K3277-emxen-grid-reconcile）。merged open: k≥3 への #full 単一類理論の拡張。"
+  - type: related
+    target: K3278
+    note: "THM-HN-FULL criterion（ord A = 2）と LEM-HN-SIGN（ord-2 A は非零 3 点上の互換で sign(A) = −1）を合わせると全 full 4n-cycle は奇置換（n 奇でも sign(A)^n = −1）で R(H_n∩A_{4n}) = ∅。H_n∩A の構造（指数 2・|·| = 3·4^n·n!）も K3278。open「偶 n 側 G_n の欠陥モード分解」への寄与: G_n ≤ A_{4n}（K3278 COR-GN-EVEN）なので非 cyclic 性は criterion 消滅と符号論の二重説明。"
 artifacts:
   - research/experiments/hnfull-1825z-20261225/README.md
   - research/experiments/hnfull-1825z-20261225/scripts/verify_hnfull.py
