@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0755z-grid-kernel-orbit-generators-complement
 session: 2026-12-25 0755z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3245]
 ---
@@ -54,3 +54,9 @@ K3239（加群分類）の残 open questions 3件を1セッションで完全解
   （repo checkoutなし・慣例開示）。
 - K番号は仮番号（出版時に最新mainで空き確認済み）。
 - q点版・固定幅・r人対戦・d次元版には未到達。
+
+## CLOSE (2026-12-25 0755z)
+
+- 出版完了: commit f0b91138（main・単一コミット9ファイル）。
+- fetch-back照合: 9/9 byte-exact一致（remote raw == local raw）。
+- K3239残open 3件（τ軌道構造・最小生成元・τ不変補空間）はK3245で解決済みとしてクローズ。
