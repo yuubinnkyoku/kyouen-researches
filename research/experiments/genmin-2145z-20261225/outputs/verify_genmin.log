@@ -1,0 +1,86 @@
+genmin verify start
+  genmin (3, 3): enum min=4 formula=4 OK
+  genmin (3, 5): enum min=6 formula=6 OK
+  genmin (5, 5): enum min=8 formula=8 OK
+  genmin (3, 7): enum min=6 formula=6 OK
+  genmin (5, 7): enum min=10 formula=10 OK
+  genmin (3, 3, 3): enum min=12 formula=12 OK
+  genmin (3, 3, 5): enum min=18 formula=18 OK
+  genmin (3, 5, 5): enum min=24 formula=24 OK
+  genmin (3, 5, 7): enum min=30 formula=30 OK
+  genmin (5, 5, 7): enum min=50 formula=50 OK
+  genmin (3, 3, 6): enum min=18 formula=18 OK
+  genmin (3, 6, 5): enum min=18 formula=18 OK
+  genmin (6, 8, 3): enum min=36 formula=36 OK
+  genmin (3, 4, 5): enum min=12 formula=12 OK
+  genmin (6, 6, 3): enum min=36 formula=36 OK
+  genmin (3, 3, 3, 3): enum min=36 formula=36 OK
+  genmin (3, 3, 3, 5): enum min=54 formula=54 OK
+  genmin (3, 3, 5, 5): enum min=72 formula=72 OK
+  genmin (3, 5, 5, 5): enum min=120 formula=120 OK
+  genmin (3, 3, 3, 6): enum min=54 formula=54 OK
+  genmin (3, 3, 6, 6): enum min=108 formula=108 OK
+  genmin (3, 5, 6, 8): enum min=144 formula=144 OK
+  genmin (3, 3, 3, 3, 3): enum min=108 formula=108 OK
+  genmin (3, 3, 3, 3, 5): enum min=162 formula=162 OK
+  genmin: 24 cases 204920 words OK
+  xval (3, 6, 5): M*=54 enum=18 formula=18 OK
+  xval (6, 8, 3): M*=72 enum=36 formula=36 OK
+  xval (3, 4, 5): M*=36 enum=12 formula=12 OK
+  xval (6, 6, 3): M*=36 enum=36 formula=36 OK
+  xval (4, 6, 8): M*=96 enum=48 formula=48 OK
+  xval (3, 8, 5): M*=72 enum=24 formula=24 OK
+  xval (6, 10, 3): M*=108 enum=36 formula=36 OK
+  xval (3, 6, 7): M*=90 enum=18 formula=18 OK
+  xval (8, 6, 5): M*=144 enum=48 formula=48 OK
+  xval (3, 10, 5): M*=90 enum=30 formula=30 OK
+  xval (6, 6, 5): M*=108 enum=36 formula=36 OK
+  xval (3, 3, 6): M*=18 enum=18 formula=18 OK
+  xval (5, 6, 5): M*=90 enum=30 formula=30 OK
+  xval (10, 10, 3): M*=180 enum=60 formula=60 OK
+  xval (3, 6, 3): M*=18 enum=18 formula=18 OK
+  xval (3, 3, 3, 6): M*=54 enum=54 formula=54 OK
+  xval (3, 3, 5, 6): M*=162 enum=54 formula=54 OK
+  xval (3, 3, 6, 6): M*=108 enum=108 formula=108 OK
+  xval (3, 5, 6, 8): M*=432 enum=144 formula=144 OK
+  xval (3, 5, 6, 10): M*=540 enum=180 formula=180 OK
+  xval (3, 3, 7, 6): M*=270 enum=54 formula=54 OK
+  xval (5, 5, 6, 8): M*=720 enum=240 formula=240 OK
+  xval (3, 3, 3, 4): M*=36 enum=36 formula=36 OK
+  xval (3, 3, 4, 4): M*=48 enum=48 formula=48 OK
+  xval (3, 4, 5, 6): M*=216 enum=72 formula=72 OK
+  xval (3, 7, 6, 6): M*=540 enum=108 formula=108 OK
+  xval (5, 5, 4, 6): M*=360 enum=120 formula=120 OK
+  xval: 27 cases OK
+  oddcen (3, 3): min=4/4 words=9/9 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (3, 5): min=6/6 words=25/25 slice-tuples=1 mixed-tuples=1 OK
+  oddcen (5, 5): min=8/8 words=25/25 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (3, 7): min=6/6 words=21/21 slice-tuples=1 mixed-tuples=0 OK
+  oddcen (5, 7): min=10/10 words=56/56 slice-tuples=1 mixed-tuples=1 OK
+  oddcen (7, 7): min=12/12 words=49/49 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (3, 3, 3): min=12/12 words=27/27 slice-tuples=0 mixed-tuples=3 OK
+  oddcen (3, 3, 5): min=18/18 words=40/40 slice-tuples=1 mixed-tuples=2 OK
+  oddcen (3, 3, 7): min=18/18 words=21/21 slice-tuples=1 mixed-tuples=0 OK
+  oddcen (3, 5, 5): min=24/24 words=25/25 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (3, 5, 7): min=30/30 words=56/56 slice-tuples=1 mixed-tuples=1 OK
+  oddcen (5, 5, 7): min=50/50 words=91/91 slice-tuples=1 mixed-tuples=2 OK
+  oddcen (3, 7, 7): min=36/36 words=49/49 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (5, 5, 5): min=40/40 words=75/75 slice-tuples=0 mixed-tuples=3 OK
+  oddcen (3, 3, 9): min=18/18 words=36/36 slice-tuples=1 mixed-tuples=0 OK
+  oddcen (5, 7, 7): min=60/60 words=49/49 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (3, 5, 9): min=30/30 words=36/36 slice-tuples=1 mixed-tuples=0 OK
+  oddcen (3, 3, 3, 3): min=36/36 words=54/54 slice-tuples=0 mixed-tuples=6 OK
+  oddcen (3, 3, 3, 5): min=54/54 words=55/55 slice-tuples=1 mixed-tuples=3 OK
+  oddcen (3, 3, 5, 5): min=72/72 words=25/25 slice-tuples=0 mixed-tuples=1 OK
+  oddcen (3, 5, 5, 5): min=120/120 words=75/75 slice-tuples=0 mixed-tuples=3 OK
+  oddcen (3, 3, 3, 7): min=54/54 words=21/21 slice-tuples=1 mixed-tuples=0 OK
+  oddcen (3, 3, 3, 3, 3): min=108/108 words=90/90 slice-tuples=0 mixed-tuples=10 OK
+  oddcen (3, 3, 3, 3, 5): min=162/162 words=70/70 slice-tuples=1 mixed-tuples=4 OK
+  oddcen: 24 cases OK
+  obsreg (3, 3, 3): min=12/12 tot=27/27 slice=0/0 mixed=27/27 OK
+  obsreg (3, 5, 5): min=24/24 tot=25/25 slice=0/0 mixed=25/25 OK
+  obsreg (3, 3, 5): min=18/18 tot=40/40 slice=10/10 mixed=30/30 OK
+  obsreg (3, 5, 7): min=30/30 tot=56/56 slice=21/21 mixed=35/35 OK
+  obsreg (5, 5, 7): min=50/50 tot=91/91 slice=21/21 mixed=70/70 OK
+  obsreg (3, 3, 3, 3): min=36/36 tot=54/54 slice=0/0 mixed=54/54 OK
+  obsreg: 6 cases OK

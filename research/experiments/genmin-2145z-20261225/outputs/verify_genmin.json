@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "genmin": {
+   "detail": {
+    "n_cases": 24,
+    "n_words": 204920
+   },
+   "pass": true
+  },
+  "obsreg": {
+   "detail": {
+    "n_cases": 6
+   },
+   "pass": true
+  },
+  "oddcen": {
+   "detail": {
+    "n_cases": 24
+   },
+   "pass": true
+  },
+  "xval": {
+   "detail": {
+    "n_cases": 27
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 14.03,
+  "k_numbers": [
+   "K3290 (new)",
+   "K3289 (LEM-KWP, cited)",
+   "K3288 (LEM-E3MIN observations, derived)",
+   "K3235 (all-odd regime, derived)"
+  ],
+  "kit": "genmin-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}
