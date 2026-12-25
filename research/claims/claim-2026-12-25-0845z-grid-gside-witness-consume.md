@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0845z-grid-gside-witness-consume
 session: 2026-12-25 0845z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3248]
 ---
@@ -58,3 +58,13 @@ K3244 open「TIGHTのwitness集合のより閉じた特徴づけ（どのg_rの�
   B2/B3（予算式・位数公式）はK3247 ORDの帰属として明示（本キットは
   独立再証明 + 216直接アンカー）。GSIDE/TOPPAIR/MONO/REPAIR/CLASS-INVは
   K3247と重複なし。
+
+## CLOSE (2026-12-25 0845z)
+
+- 出版完了: commit 13797060（main・単一コミット9ファイル）。
+- fetch-back照合: 9/9 byte-exact一致（remote raw == local raw）。
+- K3244 open「TIGHT witness喪失のg側特徴づけ」はK3248
+  （TOPPAIR/GSIDE-2/GSIDE-ODD/GSIDE-TIGHT/MONO/REPAIR）で、
+  K3246 open「衝突クラスでのTIGHT挙動」はCLASS-INVで解決済みとしてクローズ。
+- 再採番: K3247→K3248（並走0905zセッションがK3247 ORD/PINTを出版済み・
+  B2/B3はK3247帰属・GSIDE等本体主張は重複なし）。
