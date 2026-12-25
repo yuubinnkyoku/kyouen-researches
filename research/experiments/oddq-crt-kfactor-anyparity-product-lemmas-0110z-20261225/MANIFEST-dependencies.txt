@@ -1,0 +1,11 @@
+Dependencies of oddq-crt-kfactor-anyparity-product-lemmas-0110z-20261225 (sha256 verified):
+
+None. This kit has no external data dependencies.
+
+kfactor_anyparity_verify.py is deterministic pure Python 3 (standard
+library only: json, os, sys, time). All cyclic codes (including
+repeated-root cases x^n+1 with n even), grid/tensor products, the CRT
+relabel, trial factorization of x^n+1, ranks, span memberships, and
+the E_2/zero-2 collapse closed forms are constructed from first
+principles in-script. No input files, no reference values from other
+kits.

@@ -1,0 +1,124 @@
+{
+ "summary": {
+  "combos_checked": 720,
+  "Ap1_grid_shift": "720/720",
+  "Ap2_grid_gcd_form": "720/720",
+  "Bp1_tensor_shift": "720/720",
+  "Bp2_tensor_gcd_dim": "720/720",
+  "dim_formula_k3229_matches": "512/720",
+  "dim_formula_k3229_mismatches": 208,
+  "E2_collapse": "200/200",
+  "Z2_collapse": "200/200",
+  "boundary_counterexample": {
+   "ns": [
+    3,
+    4
+   ],
+   "gs": [
+    "0x7",
+    "0x5"
+   ],
+   "dim_actual": 2,
+   "dim_formula_k3229": 3,
+   "gA": "0x555"
+  },
+  "time_s": 0.2
+ },
+ "tuples": [
+  {
+   "ns": [
+    3,
+    2
+   ],
+   "combos": 12,
+   "dim_mismatch": 2,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    5,
+    2
+   ],
+   "combos": 12,
+   "dim_mismatch": 2,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    7,
+    2
+   ],
+   "combos": 24,
+   "dim_mismatch": 4,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    9,
+    2
+   ],
+   "combos": 24,
+   "dim_mismatch": 4,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    5,
+    4
+   ],
+   "combos": 20,
+   "dim_mismatch": 6,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    3,
+    4
+   ],
+   "combos": 20,
+   "dim_mismatch": 6,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    3,
+    2,
+    5
+   ],
+   "combos": 48,
+   "dim_mismatch": 12,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    3,
+    2,
+    7
+   ],
+   "combos": 96,
+   "dim_mismatch": 24,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    5,
+    4,
+    3
+   ],
+   "combos": 80,
+   "dim_mismatch": 36,
+   "all_ok": true
+  },
+  {
+   "ns": [
+    3,
+    2,
+    5,
+    7
+   ],
+   "combos": 384,
+   "dim_mismatch": 112,
+   "all_ok": true
+  }
+ ]
+}

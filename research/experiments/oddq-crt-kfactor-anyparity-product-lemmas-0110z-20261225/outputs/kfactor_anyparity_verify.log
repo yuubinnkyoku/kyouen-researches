@@ -1,0 +1,36 @@
+tuple [3, 2]: 12 generator combos, N=6
+tuple [5, 2]: 12 generator combos, N=10
+tuple [7, 2]: 24 generator combos, N=14
+tuple [9, 2]: 24 generator combos, N=18
+tuple [5, 4]: 20 generator combos, N=20
+tuple [3, 4]: 20 generator combos, N=12
+tuple [3, 2, 5]: 48 generator combos, N=30
+tuple [3, 2, 7]: 96 generator combos, N=42
+tuple [5, 4, 3]: 80 generator combos, N=60
+tuple [3, 2, 5, 7]: 384 generator combos, N=210
+{
+ "combos_checked": 720,
+ "Ap1_grid_shift": "720/720",
+ "Ap2_grid_gcd_form": "720/720",
+ "Bp1_tensor_shift": "720/720",
+ "Bp2_tensor_gcd_dim": "720/720",
+ "dim_formula_k3229_matches": "512/720",
+ "dim_formula_k3229_mismatches": 208,
+ "E2_collapse": "200/200",
+ "Z2_collapse": "200/200",
+ "boundary_counterexample": {
+  "ns": [
+   3,
+   4
+  ],
+  "gs": [
+   "0x7",
+   "0x5"
+  ],
+  "dim_actual": 2,
+  "dim_formula_k3229": 3,
+  "gA": "0x555"
+ },
+ "time_s": 0.2
+}
+ALL: PASS
