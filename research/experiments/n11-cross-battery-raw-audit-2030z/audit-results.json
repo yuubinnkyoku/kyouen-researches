@@ -4,9 +4,9 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 301,
-  "resolvedLoss2": 299,
-  "indetAt30M": 1,
+  "doneKeysAudited": 313,
+  "resolvedLoss2": 309,
+  "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 8,
   "k18calGateRows": 156,
@@ -1437,8 +1437,8 @@
    ]
   },
   "n11-12146-battery-1949z-20261223": {
-   "done": 61,
-   "pass": 61,
+   "done": 62,
+   "pass": 62,
    "keys": [
     {
      "k": "168558",
@@ -2049,6 +2049,16 @@
      "ta": 15000000,
      "l": 101,
      "f": ""
+    },
+    {
+     "k": "368339",
+     "cap": 30000000,
+     "res": 0,
+     "gn": 15000000,
+     "tn": 30000001,
+     "ta": 30000000,
+     "l": 102,
+     "f": "indet30,addendum-6"
     }
    ]
   },
@@ -3096,6 +3106,130 @@
      "ta": 30000000,
      "l": 99,
      "f": "terminal-addendum-4"
+    }
+   ]
+  },
+  "n11-10583-battery-1522z-20261223": {
+   "done": 8,
+   "pass": 8,
+   "sliceMissing": [],
+   "keys": [
+    {
+     "k": "372506",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3197864,
+     "tn": 3668622,
+     "ta": 15000000,
+     "l": 112,
+     "f": "addendum-6"
+    },
+    {
+     "k": "372479",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5258845,
+     "tn": 6111837,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-6"
+    },
+    {
+     "k": "166839",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 18880094,
+     "ta": 30000000,
+     "l": 100,
+     "f": "b30n=15669849,addendum-6"
+    },
+    {
+     "k": "372503",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4929977,
+     "tn": 5792341,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-6"
+    },
+    {
+     "k": "372504",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3011194,
+     "tn": 3459042,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-6"
+    },
+    {
+     "k": "372507",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2075291,
+     "tn": 2366471,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-6"
+    },
+    {
+     "k": "372508",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4792547,
+     "tn": 5570613,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-6"
+    },
+    {
+     "k": "372505",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 20499247,
+     "ta": 30000000,
+     "l": 113,
+     "f": "b30n=17280292,addendum-6"
+    }
+   ]
+  },
+  "n11-10502-battery-1523z-20261223": {
+   "done": 3,
+   "pass": 3,
+   "sliceMissing": [],
+   "keys": [
+    {
+     "k": "369375",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 12092626,
+     "tn": 14448777,
+     "ta": 15000000,
+     "l": 112,
+     "f": "addendum-6"
+    },
+    {
+     "k": "369379",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4507051,
+     "tn": 5254681,
+     "ta": 15000000,
+     "l": 99,
+     "f": "addendum-6"
+    },
+    {
+     "k": "369389",
+     "cap": 30000000,
+     "res": 0,
+     "gn": 15000000,
+     "tn": 30000001,
+     "ta": 30000000,
+     "l": 104,
+     "f": "indet30,addendum-6"
     }
    ]
   }

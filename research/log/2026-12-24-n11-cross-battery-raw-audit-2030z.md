@@ -135,3 +135,22 @@
   pair-identical INDET runlimit:cap at 60M) - the key remains
   unresolved (commit d7cfe6c40).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-6 (0040z, 2026-12-25 01:1xZ)
+
+- 12/12 PASS: 10583 ck14-20 keys (372506/372479/166839/372503/
+  372504/372507/372508/372505 - 6 LOSS(2) @15M + 2 LOSS(2) via
+  30M battery), 10502 ck13-15 keys (369375/369379 LOSS(2) @15M,
+  369389 INDET-at-30M), 12146 ck-final key (368339 INDET-at-30M).
+- Method unchanged: per-key 5-file fetch from raw CDN, git blob
+  sha1 byte-verification against fresh directory listings,
+  invariant re-parse (gate node-exact, third pair-identical,
+  legal/bounds/slice consistency). Two audit-side parser bugs
+  found and fixed before data PASS (legal-probe field index 4
+  not 5; third status runlimit:cap is the correct INDET-at-cap
+  status, clean only required for resolved rows) - data
+  invariants passed on first parse, per the 2140z lesson.
+- Cumulative 313 done keys, 0 FAIL. 3 INDET-at-30M keys now
+  (274934, 369389, 368339): 60M lane candidates, NOT
+  resolutions; verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).

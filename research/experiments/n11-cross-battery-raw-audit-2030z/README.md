@@ -80,3 +80,26 @@ run by the 2030z long-lane session. No new measurements; audit only.
   pair-identical INDET runlimit:cap at 60M) - the key remains
   unresolved; see the 7626 closure xcheck addendum commit d7cfe6c40.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-6 (0040z, 2026-12-25 01:1xZ)
+
+- New keys published after addendum-5 audited 12/12 PASS across
+  three kits: 10583 ck14-20 (372506, 372479, 166839 30M-battery
+  b30n=15669849, 372503, 372504, 372507, 372508, 372505 30M-battery
+  b30n=17280292) - all LOSS(2); 10502 ck13-15 (369375, 369379
+  LOSS(2) @15M; 369389 INDET-at-30M battery-exhausted); 12146
+  ck-final (368339 INDET-at-30M battery-exhausted, gate pp1-4 +
+  b1-b4 all INDET node-exact, third A/B + A30/B30 all
+  runlimit:cap 30000001).
+- All values match the publishing sessions' commit messages
+  (cross-host determinism; independent re-parse on a third host).
+- Cumulative: 313 done keys, 0 FAIL (309 LOSS(2) + 1 WIN(1) +
+  3 INDET-at-30M: 274934, 369389, 368339 - all 60M lane
+  candidates, NOT resolutions).
+- audit-results.json updated: 10583 and 10502 kits added (8 + 3
+  keys, per-key addendum-6 flags), 12146 kit 61 -> 62.
+- Backlog note: the 10583 (13 pre-takeover keys) and 10502 (12
+  pre-takeover keys) done sets predate this addendum and remain
+  unaudited by this series (owner-session fixed audits cover
+  them); left for a future addendum.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
