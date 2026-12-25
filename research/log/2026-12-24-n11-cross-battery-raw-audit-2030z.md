@@ -671,3 +671,13 @@
   368339, 207215, 323428).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## addendum-27 note (2200z, 2026-12-25 ~22:30Z)
+
+- Independent cross-check of the 12741 verdict CSV (owner
+  claim in addendum-1 commit 48a8513b): 17/17 rows
+  0 mismatches against the audited raws (4 keys directly
+  vs gate/third/legal raws incl. key_lo:hi, 13 keys vs this
+  series' per-key records); CSV key set == 17 done keys.
+  Owner's "17 rows 0 mismatches" confirmed by independent
+  re-parse. 11x11 UNKNOWN, verdicts not consumed.

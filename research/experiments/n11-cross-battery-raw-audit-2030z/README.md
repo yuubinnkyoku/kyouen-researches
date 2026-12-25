@@ -791,3 +791,23 @@ run by the 2030z long-lane session. No new measurements; audit only.
   368339, 207215, 323428 - 60M/200M lane candidates, NOT
   resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-27 note (2200z, 2026-12-25 ~22:30Z)
+
+- Independent cross-check of the 12741 kit's rebuilt verdict
+  CSV (the 2010z takeover #4 addendum-1 publication, commit
+  48a8513b): all 17 rows of
+  output/costchild-verdict-12741.csv re-parsed (CRLF) and
+  compared field-by-field against the audited raws - the 4
+  addendum-27 keys directly against their gate/third/legal
+  raws (including key_lo:key_hi from the legal files:
+  436506 1152921504608946208:65536, 323428 :262144,
+  436477 :16777216, 436479 :33554432) and the other 13 keys
+  against this audit series' per-key records. 17/17 rows
+  0 mismatches (key, key_lo:hi, legal, cap, verdict, gate
+  nodes at the resolving cap, third_verdict, third_nodes,
+  third_cap, third_pair=identical), and the CSV key set
+  exactly equals the 17 done keys on main. Confirms the
+  owner's "verdict CSV rebuilt 17 rows 0 mismatches" claim
+  by independent re-parse.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
