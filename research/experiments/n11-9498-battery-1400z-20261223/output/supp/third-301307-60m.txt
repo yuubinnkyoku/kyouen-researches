@@ -1,0 +1,19 @@
+# 301307 third-lane 60M supplement (addendum-1, 2355z-lineage session, 2026-12-25)
+# Invocation: the kit's third_run equivalent (measure_one_9498.sh line 47-52),
+#   node scripts/third_impl.js --lo=5766876915033964544 --hi=4 --stones=5 \
+#     --legal=101 --row=301307 --cap=60000000 --memo-power=22
+#   run twice in parallel (A60/B60 tags; engine deterministic, pair verifies
+#   determinism), 01:53Z-01:57Z, wall 222.19s / 221.30s.
+# Result: pair-identical LOSS (result=2) @ 33,820,974 nodes (within the 60M
+#   cap), ttHits 17,136,224, ttOverwrites 29,626,670, clean, quads=95670.
+# Effect: the 301307 third lane resolves to LOSS at 60M, consistent with the
+#   gate lane (battery b1-b4 LOSS node-exact 28,524,058 @30M). The verdict CSV
+#   row becomes gate=2 @28,524,058 (cap 30M) + third=2 @33,820,974 (cap 60M),
+#   pair identical, 0 mismatches across all 62 rows.
+# The fixed audit's 301307 flag (A30-result-vs-gate 0 vs 2) is unchanged and
+#   expected: the audit script's escalation rule reads only the A30/B30 pair
+#   and has no 60M-supplement category. Script unchanged (sha-pinned).
+# Projection only, not a verdict; adjudication is the chain owner's alone.
+# 11x11 empty board UNKNOWN (unchanged); verdicts NOT consumed.
+301307,60000000,A60,third,301307,5,101,101,2,33820974,17136224,222.19,5766876915033964544,4,clean,quads=95670,ttOverwrites=29626670,memoPower=22
+301307,60000000,B60,third,301307,5,101,101,2,33820974,17136224,221.30,5766876915033964544,4,clean,quads=95670,ttOverwrites=29626670,memoPower=22
