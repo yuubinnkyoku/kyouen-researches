@@ -1,0 +1,32 @@
+== thirdparty xcheck of oddq-newfam-isomorphism-0030z (run 0050z) ==
+--- 929: grid decomposition + phi-matching + full 93 relabel (iso929_full.py) ---
+|R_K| = 1024 dim check: True
+weight-10 blocks: R_K 31 R_class 31
+pair-intersection multiset R_K: {2: 155, 3: 155, 4: 155}
+shift-difference multiset f: {2: 10, 3: 10, 4: 10}
+multisets equal: False
+psi solutions found (capped at 4): 4
+psi[0]: point map OK
+psi[0]: phi(R_K) == R_class: True
+phi (sig-col -> Z_31): [24, 30, 29, 25, 3, 20, 8, 15, 13, 10, 18, 5, 23, 0, 28, 26, 2, 21, 7, 16, 12, 11, 17, 6, 22, 1, 27, 4, 19, 9, 14]
+row bijection (0, 1, 2) : K_atom(929) == class93 word-by-word: True
+row bijection (0, 2, 1) : K_atom(929) == class93 word-by-word: True
+row bijection (1, 0, 2) : K_atom(929) == class93 word-by-word: True
+row bijection (1, 2, 0) : K_atom(929) == class93 word-by-word: True
+row bijection (2, 0, 1) : K_atom(929) == class93 word-by-word: True
+row bijection (2, 1, 0) : K_atom(929) == class93 word-by-word: True
+SUCCESS
+label93: [55, 61, 60, 56, 65, 51, 70, 46, 75, 41, 80, 36, 85, 31, 90, 26, 2, 21, 7, 16, 12, 11, 17, 6, 22, 1, 27, 89, 32, 84, 37, 79, 42, 74, 47, 69, 52, 64, 57, 59, 62, 54, 67, 49, 72, 44, 77, 39, 82, 34, 87, 29, 92, 24, 4, 19, 9, 14, 66, 50, 71, 45, 76, 40, 81, 35, 86, 30, 91, 25, 3, 20, 8, 15, 13, 10, 18, 5, 23, 0, 28, 88, 33, 83, 38, 78, 43, 73, 48, 68, 53, 63, 58]
+exit=0
+--- 929/593: anchored orbit search pipeline sanity + 593 run (orbit_anchor.py / orbit593.py) ---
+--- sanity on 929 (v0=79 per saved labeling) ---
+solutions: 1 time 9.1s
+full word-by-word verify: True
+exit=0
+class33 generator degree: 21 -> dim 12
+class W == K_atom(593) W: True
+v0=0: orbit found, full word-by-word verify: True
+time 0.3s
+orbit: [0, 2, 4, 6, 8, 10, 9, 7, 5, 3, 1, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 32, 30, 28, 26, 24, 22, 20, 18, 16, 14, 12]
+RESULT: K_atom(593) == class {C0,C1,C3} constructively (word-by-word)
+exit=0

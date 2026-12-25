@@ -1,0 +1,6 @@
+依存 (本キットには同梱しない):
+- research/experiments/oddq-census-ext-501-1000-2240z-20261224/scripts/light_cprime.py
+  (K_atom 再抽出 katom_newfam_extract.py が使用。2240z kit 出版版と同一 sha256 想定)
+- 検証対象: research/experiments/oddq-newfam-isomorphism-0030z-20261225/
+  (claim-2026-12-25-0030z-oddq-newfam-isomorphism.md の主張 3・4 = K3226)
+標準ライブラリのみ。外部データなし (outputs/katom_newfam.json は再抽出結果の同梱)。
