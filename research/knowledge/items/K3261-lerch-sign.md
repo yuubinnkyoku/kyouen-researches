@@ -14,12 +14,15 @@ relations:
   - type: related
     target: K3258
     note: "leak 家族（Aut(E_m×E_4) 等）の E_N 参照値（APP-LEAK-REF: E_12 = {1,5}・E_20 = {1,9,13,17}・E_24 = {1,5,13,17}）を供給する。leak Aut 群自体の決定は K3260 open #1 として残る。"
+  - type: related
+    target: K3277
+    note: "open「COR-ALTN-LB の等号特徴づけ・grid 群の A_N 内埋め込み」を K3277 THM-GRID-A が解決（等号無限族 grid∩A_{mn}: 全ての奇互いに素 m,n で ratio ちょうど 2・類数 2・軌道 1+[N 平方]・im μ = E_N）。"
 artifacts:
   - research/experiments/lerch-sign-1315z-20261225/README.md
   - research/experiments/lerch-sign-1315z-20261225/scripts/lerch_sign_verify.py
   - research/experiments/lerch-sign-1315z-20261225/outputs/lerch_sign_verify.json
   - research/experiments/lerch-sign-1315z-20261225/outputs/lerch_sign_verify.log
-open_questions: "E_N の leak Aut 群への直接適用: Aut(E_m×E_4) m≥7 と Aut(E_4×E_6) の im μ が E_m / E_6 の部分群に一致するか（K3260 open #1 は未解決のまま。本項目は E_N の閉形式と参照値のみを供給）。COR-ALTN-LB の等号特徴づけ: N 奇非平方で ratio = 2 を達成する G ≤ A_N の群論的特徴づけ（grid 群の A_N 内埋め込み可能性との接続）。N 平方における下界の一般形（Hol(C_9) ratio 3・Hol(C_25) ratio 5 は K3262-holc-pk-orbits の COR-PK で類数 p^{k-1} と決定済み）。"
+open_questions: "E_N の leak Aut 群への直接適用: Aut(E_m×E_4) m≥7 と Aut(E_4×E_6) の im μ が E_m / E_6 の部分群に一致するか（K3260 open #1 は未解決のまま。本項目は E_N の閉形式と参照値のみを供給）。COR-ALTN-LB の等号特徴づけ: 【K3277 で部分的に解決】等号の無限族 (S_m×S_n)∩A_{mn}（m,n ≥ 3 奇互いに素・ratio ちょうど 2・類数 2）と grid の A_N 埋め込みの完全類構造（軌道 1+[N 平方]・im μ = E_N）が決定。等号群の完全特徴づけは K3277 open として継続。N 平方における下界の一般形（Hol(C_9) ratio 3・Hol(C_25) ratio 5 は K3262-holc-pk-orbits の COR-PK で類数 p^{k-1} と決定済み）。"
 date: 2026-12-25
 session: 2026-12-25 1315z fastlane
 ---

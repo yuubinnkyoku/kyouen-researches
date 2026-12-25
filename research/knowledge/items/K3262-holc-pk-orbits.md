@@ -14,12 +14,15 @@ relations:
   - type: related
     target: K3261
     note: "K3260 open #3 を Hol(C_N) 族内で完全に解決する。一般推移群での軌道数の組合せ論は open のまま。"
+  - type: related
+    target: K3277
+    note: "open「1+p^jZ ⊆ E_{p^k} の軌道論的意味（Hol ∩ A の多軌道構造）」を K3277 THM-HOL-A が解決（N 奇の Hol(C_N)∩A_N 完全決定: per-orbit 分裂規則・ratio 2 倍化・im μ_{G'} = im μ_O ∩ E_N）。"
 artifacts:
   - research/experiments/holc-pk-orbits-1315z-20261225/README.md
   - research/experiments/holc-pk-orbits-1315z-20261225/scripts/holc_pk_orbits_verify.py
   - research/experiments/holc-pk-orbits-1315z-20261225/outputs/holc_pk_orbits_verify.json
   - research/experiments/holc-pk-orbits-1315z-20261225/outputs/holc_pk_orbits_verify.log
-open_questions: "一般の推移群 G（Hol(C_N) 以外）での #orbits(R(G)) の上界・下界の組合せ論（K3260 open #3 の一般部）。leak 家族 Aut(E_m×E_n) の正規化群の乗数構造への COR-PK 型解析の適用（K3260 open #1）。Hol(C_{p^k}) の im μ_j = 1+p^jZ と K3261 の E_{p^k}（符号核）の交わりの一般則: 1+p^jZ ⊆ E_{p^k} は常に成り立つ（k 偶で E = U、k 奇で (a/p) = +1）が、この包含の軌道論的な意味（Hol ∩ A の多軌道構造）は未整理。"
+open_questions: "一般の推移群 G（Hol(C_N) 以外）での #orbits(R(G)) の上界・下界の組合せ論（K3260 open #3 の一般部）。leak 家族 Aut(E_m×E_n) の正規化群の乗数構造への COR-PK 型解析の適用（K3260 open #1）。Hol(C_{p^k}) の im μ_j = 1+p^jZ と K3261 の E_{p^k}（符号核）の交わりの一般則: 1+p^jZ ⊆ E_{p^k} は常に成り立つ（k 偶で E = U、k 奇で (a/p) = +1）。【K3277 で解決】この包含の軌道論的な意味は Hol∩A の非 translation 軌道の分裂安全性であり、Hol(C_N)∩A_N（N 奇）の多軌道構造は K3277 THM-HOL-A で完全決定（分裂 ⟺ N 非平方 ∧ im μ_O ⊆ E_N ⟺ 全 translation 型素冪成分の指数偶・ratio(Hol∩A) = ratio(Hol)·(1+[N 非平方])）。"
 date: 2026-12-25
 session: 2026-12-25 1315z fastlane
 ---

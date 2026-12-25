@@ -1,0 +1,74 @@
+verify_agrid.py start (A-INTERSECT: grid cap A, Hol cap A)
+check grid_a_small:
+  (1,3): N=3 #full=2 |G|=3 cls=2 sizes=[1, 1] orbits=[1] im_mu=[[1]] -> OK
+  (1,5): N=5 #full=24 |G|=60 cls=2 sizes=[12, 12] orbits=[6] im_mu=[[1, 4]] -> OK
+  (1,7): N=7 #full=720 |G|=2520 cls=2 sizes=[360, 360] orbits=[120] im_mu=[[1, 2, 4]] -> OK
+  (1,9): N=9 #full=40320 |G|=181440 cls=2 sizes=[20160, 20160] orbits=[3360, 3360] im_mu=[[1, 2, 4, 5, 7, 8], [1, 2, 4, 5, 7, 8]] -> OK
+  (3,5): N=15 #full=48 |G|=360 cls=2 sizes=[24, 24] orbits=[6] im_mu=[[1, 2, 4, 8]] -> OK
+  (3,7): N=21 #full=1440 |G|=15120 cls=2 sizes=[720, 720] orbits=[120] im_mu=[[1, 4, 5, 16, 17, 20]] -> OK
+check grid_a_structural:
+  (3, 5): N=15 |N_Gamma|=120 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (3, 7): N=21 |N_Gamma|=252 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (5, 7): N=35 |N_Gamma|=840 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (5, 9): N=45 |N_Gamma|=1080 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (7, 9): N=63 |N_Gamma|=2268 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (3, 25): N=75 |N_Gamma|=3000 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (9, 25): N=225 |N_Gamma|=27000 fiber_const=True lerch=True im_mu_G=E:True in_A=True(pred True) ratio=2 cls=2 -> OK
+  (1, 9): N=9 |N_Gamma|=54 fiber_const=True lerch=True im_mu_G=E:True in_A=True(pred True) ratio=2 cls=2 -> OK
+  (1, 15): N=15 |N_Gamma|=120 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (1, 21): N=21 |N_Gamma|=252 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (3, 5, 7): N=105 |N_Gamma|=5040 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+  (1, 3, 25): N=75 |N_Gamma|=3000 fiber_const=True lerch=True im_mu_G=E:True in_A=False(pred False) ratio=2 cls=2 -> OK
+check hol_a_census:
+  N=3: |Hol|=6 |G'|=3 #full=2 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=5: |Hol|=20 |G'|=10 #full=4 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=7: |Hol|=42 |G'|=21 #full=6 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=9: |Hol|=54 |G'|=54 #full=18 even=True oH=[1, 2] oG=[1, 2] rH=3 rG=3 cls=3 sq=True -> OK
+  N=11: |Hol|=110 |G'|=55 #full=10 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=13: |Hol|=156 |G'|=78 #full=12 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=15: |Hol|=120 |G'|=60 #full=8 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=17: |Hol|=272 |G'|=136 #full=16 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=19: |Hol|=342 |G'|=171 #full=18 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=21: |Hol|=252 |G'|=126 #full=12 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=23: |Hol|=506 |G'|=253 #full=22 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=25: |Hol|=500 |G'|=500 #full=100 even=True oH=[1, 4] oG=[1, 4] rH=5 rG=5 cls=5 sq=True -> OK
+  N=27: |Hol|=486 |G'|=243 #full=162 even=True oH=[1, 2, 6] oG=[1, 1, 1, 3, 3] rH=9 rG=18 cls=18 sq=False -> OK
+  N=29: |Hol|=812 |G'|=406 #full=28 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=31: |Hol|=930 |G'|=465 #full=30 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=33: |Hol|=660 |G'|=330 #full=20 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=35: |Hol|=840 |G'|=420 #full=24 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=37: |Hol|=1332 |G'|=666 #full=36 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=39: |Hol|=936 |G'|=468 #full=24 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=41: |Hol|=1640 |G'|=820 #full=40 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=43: |Hol|=1806 |G'|=903 #full=42 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=45: |Hol|=1080 |G'|=540 #full=72 even=True oH=[1, 2] oG=[1, 2] rH=3 rG=6 cls=6 sq=False -> OK
+  N=47: |Hol|=2162 |G'|=1081 #full=46 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=49: |Hol|=2058 |G'|=2058 #full=294 even=True oH=[1, 6] oG=[1, 6] rH=7 rG=7 cls=7 sq=True -> OK
+  N=51: |Hol|=1632 |G'|=816 #full=32 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=53: |Hol|=2756 |G'|=1378 #full=52 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=55: |Hol|=2200 |G'|=1100 #full=40 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=57: |Hol|=2052 |G'|=1026 #full=36 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=59: |Hol|=3422 |G'|=1711 #full=58 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=61: |Hol|=3660 |G'|=1830 #full=60 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=63: |Hol|=2268 |G'|=1134 #full=108 even=True oH=[1, 2] oG=[1, 2] rH=3 rG=6 cls=6 sq=False -> OK
+  N=65: |Hol|=3120 |G'|=1560 #full=48 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=67: |Hol|=4422 |G'|=2211 #full=66 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=69: |Hol|=3036 |G'|=1518 #full=44 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=71: |Hol|=4970 |G'|=2485 #full=70 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=73: |Hol|=5256 |G'|=2628 #full=72 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=75: |Hol|=3000 |G'|=1500 #full=200 even=True oH=[1, 4] oG=[1, 4] rH=5 rG=10 cls=10 sq=False -> OK
+  N=77: |Hol|=4620 |G'|=2310 #full=60 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=79: |Hol|=6162 |G'|=3081 #full=78 even=True oH=[1] oG=[1] rH=1 rG=2 cls=2 sq=False -> OK
+  N=81: |Hol|=4374 |G'|=4374 #full=1458 even=True oH=[1, 2, 6, 18] oG=[1, 2, 6, 18] rH=27 rG=27 cls=27 sq=True -> OK
+check lerch_cross:
+  lerch: 1572 pairs OK=True; grid sign formula: 433578 pairs OK=True
+check regressions:
+  A_9: orbits=[3360, 3360] #full=40320 cls=2 |N(c)|=54 -> OK
+  Hol(C_9): oH=[1, 2] rH=3 oG=[1, 2] rG=3 -> OK
+  Hol(C_25): oH=[1, 4] rH=5 oG=[1, 4] rG=5 -> OK
+  Hol(C_27): oH=[1, 2, 6] rH=9 oG=[1, 1, 1, 3, 3] rG=18 -> OK
+  Hol(C_27)capA per-orbit: [(1, False), (6, True), (2, True)] -> OK
+  A_3: #full=2 cls=2 -> OK
+  A_5: #full=24 cls=2 -> OK
+  A_7: #full=720 cls=2 -> OK
+ALL PASS (8.9s)
