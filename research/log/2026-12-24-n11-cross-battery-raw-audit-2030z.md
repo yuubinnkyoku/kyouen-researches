@@ -716,3 +716,15 @@
 - Ledger: 9498 58->62; totals 566 records / 560 unique /
   556 LOSS(2) + 5 WIN(1) + 5 INDET-at-30M, 0 FAIL.
   11x11 UNKNOWN, verdicts not consumed.
+
+## addendum-29 (2200z, 2026-12-25 ~23:15Z)
+
+- 14497 ck4 key 490150 audited: LOSS(2) @15M standard
+  clean (gate 4/4 node-exact 9,231,873, third A/B
+  pair-identical 10,940,106, legal 112, worklist match);
+  4/4 blob-sha verified. Cold re-measurement by runner r3
+  after the 22:07Z env reset (original run lost
+  unpublished, owner-disclosed). 6126/12741/11038
+  re-polled: no change. Ledger: 14497 34->35, totals 567
+  records / 561 unique / 0 FAIL. 11x11 UNKNOWN, verdicts
+  not consumed.

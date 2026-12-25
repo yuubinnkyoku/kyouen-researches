@@ -876,3 +876,27 @@ run by the 2030z long-lane session. No new measurements; audit only.
   0 FAIL (556 LOSS(2) + 5 WIN(1) + 5 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-29 (2200z, 2026-12-25 ~23:15Z)
+
+- 14497 ck4 (699a29a4, 22:29:27Z) new key audited:
+  490150 LOSS(2) @15M standard clean - done marker
+  capres=15000000 res15=2 (22:25:17Z); gate pp1-4 4/4
+  node-exact gn=9,231,873; third A/B pair-identical
+  tn=10,940,106 ta=15M clean; legal 112 and
+  key_lo:key_hi 1152921504640405504:134217730 match the
+  worklist line. 4/4 files (done/gate/third/legal)
+  git-blob-sha1 verified vs fresh listing.
+- Provenance note: this is runner r3's cold re-measurement
+  after the ~22:07Z env reset (the original 490150 run
+  completed LOSS(2) 22:00:22Z but was lost unpublished;
+  ck4 republished the re-measured raws - no contradiction
+  on main, the reset loss was disclosed by the owner in
+  c1e5f23a).
+- Other batteries re-polled at ~23:12Z: 6126 25, 12741 17,
+  11038 19 done files - no change vs ledger.
+- audit-results.json updated: 14497 kit 34->35, totals
+  567 records / 561 unique / 557 LOSS(2) + 5 WIN(1) + 5
+  INDET-at-30M, 0 FAIL.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
