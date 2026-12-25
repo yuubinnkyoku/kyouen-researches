@@ -107,3 +107,16 @@
   (x_p−x_q)+(y_p+y_q) ≤ 2·max(X, Y+y_(2)) − 6 の全称証明。
   等号類 M=325 の構造（最幅ペアの端点が U_full の端でない・
   x_p−x_q = X・y_p+y_q = y_(2)+y_3）がケース分析の起点。
+
+## 障害記録（result 2/3 の一時的破損と復元・23:24Z）
+
+- result 2/3 の出版 6 コミット（349e333c・4e7ac4f0・7cf8163c・8c3acc5d・
+  dd14a6b0・cea1cf26）は、実行環境リセットで file_system.bash の
+  戻り値形状が変化したことにより、12 ファイルの内容がプレースホルダ
+  「[object Object]」として main に反映されていた（22:26-23:24Z の窓）。
+- 23:24Z に d48b5a1c で全 12 ファイル（claims 2・K3318・log・kit
+  README/MANIFEST・analyze_k3.js・k3slack.js・k3/k3slack outputs 4）を
+  正しい内容で復元し、取得し直して全マーカー検証済み（OK）。
+- 教訓: 環境リセット後は push 前に読み取りヘルパーの戻り値形状を
+  再検証すること（probe read + 文頭確認）。並走セッションが当該
+  窓でこれらのファイルを読んだ場合は、d48b5a1c 以降を正とすること。
