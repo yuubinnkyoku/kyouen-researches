@@ -126,13 +126,18 @@ is not the same as non-projectively-equivalent**.
 
 Structural invariants observed (detail in JSON): every one of the 48 covers has
 a 24-regular 200-vertex line-collinearity graph, 2400 edges, 1600 triangles,
-adjacent lines always have 2 common neighbours, skew common-neighbour
-histogram `{0:525,1:1325,2:5325,3:5175,4:3200,5:1600,6:350}`. The 200-line graph
-spectrum separates the 12 Singer covers into three classes of four:
-`{c00,c06,c07,c08}`, `{c01,c02,c09,c10}`, `{c03,c04,c05,c11}` (exactly the
-rank-8/7/6 classes of K3291). Each new image has identically the rounded
-spectrum of its named source (max deviation 0.0 at 6 dp). These are invariants,
-not a proof of projective orbit classification.
+and adjacent lines always have 2 common neighbours. **Correction (round3):**
+the skew common-neighbour histogram is NOT the same for all 48; it has three
+profiles, one for each rank class:
+
+* `{c00,c06,c07,c08}` (rank 8): `{0:525,1:1325,2:5325,3:5175,4:3200,5:1600,6:350}`;
+* `{c01,c02,c09,c10}` (rank 7): `{0:500,1:1275,2:5675,3:4950,4:2950,5:1775,6:375}`;
+* `{c03,c04,c05,c11}` (rank 6): `{0:475,1:1400,2:5325,3:5175,4:3200,5:1525,6:400}`.
+
+Each of the 36 new images has the profile and rounded spectrum of its named
+source (max deviation 0.0 at 6 dp). The 200-line graph spectrum separates the
+12 Singer covers into the same three classes of four (K3291 rank classes).
+These are invariants, not a proof of projective orbit classification.
 
 ## 3. Split tests for every explicit cover
 

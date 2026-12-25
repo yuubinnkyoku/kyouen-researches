@@ -1,0 +1,449 @@
+{
+ "geometry": "wplane.build(7), 400 points, 400 isotropic lines",
+ "singer12_common_invariants": {
+  "number_of_distinct_profiles": 3,
+  "profiles": [
+   {
+    "0": 475,
+    "1": 1400,
+    "2": 5325,
+    "3": 5175,
+    "4": 3200,
+    "5": 1525,
+    "6": 400
+   },
+   {
+    "0": 500,
+    "1": 1275,
+    "2": 5675,
+    "3": 4950,
+    "4": 2950,
+    "5": 1775,
+    "6": 375
+   },
+   {
+    "0": 525,
+    "1": 1325,
+    "2": 5325,
+    "3": 5175,
+    "4": 3200,
+    "5": 1600,
+    "6": 350
+   }
+  ]
+ },
+ "covers": {
+  "B_pseudo": {
+   "name": "B_pseudo",
+   "matrix": [
+    [
+     0,
+     0,
+     6,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     6
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ]
+   ],
+   "projective_order": 2,
+   "similitude_scalar": 1,
+   "invariant_under_stored_matrix": true,
+   "size": 200,
+   "distinct_lines": 200,
+   "point_loads": {
+    "4": 400
+   },
+   "overlap_Y0": 58,
+   "contains_Y0": false,
+   "overlap_seed1": 48,
+   "overlap_seed2": 54,
+   "graph_C": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 388,
+     "1": 1816,
+     "2": 4516,
+     "3": 5628,
+     "4": 3546,
+     "5": 1216,
+     "6": 336,
+     "7": 44,
+     "8": 10
+    }
+   },
+   "graph_D": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 420,
+     "1": 1960,
+     "2": 4138,
+     "3": 5720,
+     "4": 3656,
+     "5": 1288,
+     "6": 290,
+     "7": 24,
+     "8": 4
+    }
+   },
+   "new_not_in_singer_spectrum_orbit": true,
+   "split_C": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.079
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.055
+    }
+   },
+   "split_D": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.066
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.014
+    }
+   }
+  },
+  "p3_00": {
+   "name": "p3_00",
+   "matrix": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "projective_order": 3,
+   "similitude_scalar": 1,
+   "invariant_under_stored_matrix": true,
+   "size": 200,
+   "distinct_lines": 200,
+   "point_loads": {
+    "4": 400
+   },
+   "overlap_Y0": 57,
+   "contains_Y0": false,
+   "overlap_seed1": 46,
+   "overlap_seed2": 48,
+   "graph_C": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 382,
+     "1": 2010,
+     "2": 4194,
+     "3": 5508,
+     "4": 3777,
+     "5": 1422,
+     "6": 192,
+     "7": 12,
+     "8": 3
+    }
+   },
+   "graph_D": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 375,
+     "1": 1716,
+     "2": 4860,
+     "3": 5174,
+     "4": 3807,
+     "5": 1236,
+     "6": 290,
+     "7": 42
+    }
+   },
+   "new_not_in_singer_spectrum_orbit": true,
+   "split_C": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.046
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.016
+    }
+   },
+   "split_D": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.08
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.017
+    }
+   }
+  },
+  "p3_01": {
+   "name": "p3_01",
+   "matrix": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "projective_order": 3,
+   "similitude_scalar": 1,
+   "invariant_under_stored_matrix": true,
+   "size": 200,
+   "distinct_lines": 200,
+   "point_loads": {
+    "4": 400
+   },
+   "overlap_Y0": 51,
+   "contains_Y0": false,
+   "overlap_seed1": 48,
+   "overlap_seed2": 55,
+   "graph_C": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 332,
+     "1": 2061,
+     "2": 4548,
+     "3": 5221,
+     "4": 3567,
+     "5": 1389,
+     "6": 316,
+     "7": 57,
+     "8": 9
+    }
+   },
+   "graph_D": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 311,
+     "1": 2076,
+     "2": 4542,
+     "3": 5338,
+     "4": 3432,
+     "5": 1374,
+     "6": 364,
+     "7": 60,
+     "8": 3
+    }
+   },
+   "new_not_in_singer_spectrum_orbit": true,
+   "split_C": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.075
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.009
+    }
+   },
+   "split_D": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.079
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.015
+    }
+   }
+  },
+  "p5_02": {
+   "name": "p5_02",
+   "matrix": [
+    [
+     0,
+     0,
+     6,
+     1
+    ],
+    [
+     6,
+     6,
+     0,
+     6
+    ],
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "projective_order": 5,
+   "similitude_scalar": 1,
+   "invariant_under_stored_matrix": true,
+   "size": 200,
+   "distinct_lines": 200,
+   "point_loads": {
+    "4": 400
+   },
+   "overlap_Y0": 56,
+   "contains_Y0": false,
+   "overlap_seed1": 43,
+   "overlap_seed2": 55,
+   "graph_C": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 295,
+     "1": 1990,
+     "2": 4905,
+     "3": 5000,
+     "4": 3365,
+     "5": 1530,
+     "6": 415
+    }
+   },
+   "graph_D": {
+    "edges": 2400,
+    "degrees": [
+     24
+    ],
+    "triangles": 1600,
+    "skew_common_neighbor_hist": {
+     "0": 295,
+     "1": 1990,
+     "2": 4905,
+     "3": 5000,
+     "4": 3365,
+     "5": 1530,
+     "6": 415
+    }
+   },
+   "new_not_in_singer_spectrum_orbit": true,
+   "split_C": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.068
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.008
+    }
+   },
+   "split_D": {
+    "highs": {
+     "status_code": 2,
+     "status": "infeasible",
+     "seconds": 0.062
+    },
+    "cadical195_direct": {
+     "sat": false,
+     "variables": 200,
+     "clauses": 4000,
+     "seconds": 0.015
+    }
+   }
+  }
+ },
+ "conclusion": "Four explicit g-invariant m=4 line covers, each with exact common-neighbour histogram different from the Singer/GSp orbit, hence in new projective orbit(s). Each C and its complement D is unsplittable by both HiGHS and direct CaDiCaL195. None contains Y0 or its complements."
+}

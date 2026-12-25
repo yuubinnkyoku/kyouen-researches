@@ -1,0 +1,134 @@
+{
+ "field": 7,
+ "model": {
+  "basis": [
+   "z",
+   "e0",
+   "f0",
+   "x",
+   "y"
+  ],
+  "G_diag_blocks": [
+   [
+    [
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     2
+    ]
+   ]
+  ],
+  "beta(z,z)=1, beta(e0,f0)=1, beta(x,x)=beta(y,y)=2, other pairs 0": true,
+  "kappa(v)=beta(v,v)/2=4z^2+e0*f0+x^2+y^2 mod 7": true,
+  "U=<x,y> anisotropic_since_minus1_nonsquare": true,
+  "W=<z,e0,f0>": true,
+  "B=Omega(W)_acting_identity_on_U": true,
+  "tau=diag(-1,1,1,1,1)": [
+   6,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "A=<B,tau>": true
+ },
+ "orders": {
+  "O(W)": 672,
+  "SO(W)": 336,
+  "B=Omega(W)": 168,
+  "A=<B,tau>": 336
+ },
+ "order_distributions": {
+  "O(W)": {
+   "1": 1,
+   "2": 99,
+   "3": 56,
+   "4": 84,
+   "6": 168,
+   "7": 48,
+   "8": 168,
+   "14": 48
+  },
+  "SO(W)": {
+   "1": 1,
+   "2": 49,
+   "3": 56,
+   "4": 42,
+   "6": 56,
+   "7": 48,
+   "8": 84
+  },
+  "B=Omega(W)": {
+   "1": 1,
+   "2": 21,
+   "3": 56,
+   "4": 42,
+   "7": 48
+  },
+  "A=<B,tau>": {
+   "1": 1,
+   "2": 49,
+   "3": 56,
+   "4": 42,
+   "6": 56,
+   "7": 48,
+   "8": 84
+  }
+ },
+ "checks": {
+  "all_O_W_preserve_G_W": true,
+  "B_normal_in_SO_W": true,
+  "B_normal_in_A": true,
+  "tau_order_2_det_minus1": true,
+  "tau_not_in_B": true,
+  "A_is_B_union_tauB": true,
+  "embedded_action_preserves_kappa": true
+ },
+ "PSL2_7_order_signature": {
+  "1": 1,
+  "2": 21,
+  "3": 56,
+  "4": 42,
+  "7": 48
+ },
+ "B_order_signature_matches_PSL2_7": true
+}

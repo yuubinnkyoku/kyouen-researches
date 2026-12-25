@@ -1,0 +1,192 @@
+{
+ "independent_model": {
+  "quadratic_form": "kappa'(v)=4z^2+e0*f0+3x^2+3y^2 mod 7 (U-plane scaled by 3)",
+  "projective_normalisation": "last nonzero coordinate equals 1",
+  "points": 400,
+  "lines": 400
+ },
+ "independent_group_construction": {
+  "method": "SL(2,7) symmetric-square action on symmetric 2x2 matrices, conjugated to W basis by R=[[0,1,0],[1,0,0],[0,0,3]]",
+  "generators_gS_gT": {
+   "gS": [
+    6,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    3,
+    0
+   ],
+   "gT": [
+    1,
+    0,
+    5,
+    2,
+    1,
+    5,
+    0,
+    0,
+    1
+   ]
+  },
+  "B_order": 168,
+  "B_element_order_distribution": {
+   "1": 1,
+   "2": 21,
+   "3": 56,
+   "4": 42,
+   "7": 48
+  },
+  "A_order": 336,
+  "B0_equals_geometry_py_B_exact_matrix_set": true,
+  "A0_equals_geometry_py_A_exact_matrix_set": true
+ },
+ "independent_orbit_sizes": {
+  "point_B_and_A": [
+   8,
+   56,
+   56,
+   56,
+   56,
+   42,
+   42,
+   42,
+   42
+  ],
+  "point_partitions_equal": true,
+  "line_B": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   168,
+   168
+  ],
+  "line_A": [
+   16,
+   16,
+   16,
+   16,
+   336
+  ],
+  "A_pairs_of_B_line_orbits": [
+   [
+    0,
+    6
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    3,
+    5
+   ],
+   [
+    8,
+    9
+   ]
+  ],
+  "tau_in_same_B_point_orbit_all_400": true,
+  "tau_outside_B_line_orbit_all_400": true
+ },
+ "independent_invariant_movoid_census": {
+  "orbit_row_types": [
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   [
+    1,
+    7,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  ],
+  "row_type_multiplicities": [
+   16,
+   16,
+   16,
+   16,
+   336
+  ],
+  "counts_by_m": {
+   "0": 1,
+   "1": 4,
+   "7": 4,
+   "8": 1
+  },
+  "matches_main_output": true,
+  "sizes_m1_m7_are_50_350": true
+ },
+ "independent_LS_reproduction": {
+  "B_invariant_hemisystems": 32,
+  "all_are_AB_choices": true,
+  "all_have_size_200_and_every_point_load_4": true,
+  "complement_pairs": 16,
+  "A_invariant_hemisystems": 0,
+  "matches_main_output": true
+ },
+ "main_output_sha256": {
+  "groups.json": "02c4fc86683cfd399d0241c2de73deb0c0c15bd1101d5d3a78df51cd01d1756a",
+  "orbits.json": "24e27a41e70cc0e73e82aab897f76db35f99fd858290e98a9b97057d8e509513",
+  "ls_hemisystems.json": "3b149c1cc29b4d4f508705eb6a9aab3ae1efb307570ddad6215e38af18e008c3",
+  "invariant_movoids.json": "f6fcb8a1c1e2e488fba06e1ecc3d30ce3b224ce817448d685c9aac26147f2fac"
+ },
+ "all_independent_checks_passed": true
+}
