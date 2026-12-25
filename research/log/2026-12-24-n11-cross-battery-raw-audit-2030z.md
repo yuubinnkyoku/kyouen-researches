@@ -186,3 +186,21 @@
 - Cumulative 340 done keys, 0 FAIL (336 LOSS(2) + 1 WIN(1) + 3
   INDET-at-30M). Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-9 (0040z, 2026-12-25 02:0xZ)
+
+- 9498 closure keys 86833 + 301307 audited 2/2 PASS, 0 FAIL.
+  86833 LOSS(2) @15M (gate pp1-4 node-exact 12,457,685, third
+  A/B pair-identical 14,813,346 clean, legal 108). 301307
+  resolved LOSS(2) via 30M battery (b1-b4 node-exact 28,524,058)
+  + 60M third supplement (A60/B60 pair-identical 33,820,974
+  clean), consistent with addendum-1 (e025e4ea) and the closure
+  docs (33304f2b); gate pp1-4 INDET node-exact 15,000,000,
+  third 30M lane pair-identical INDET runlimit:cap 30,000,001,
+  legal 101, done marker capres=30000000 res15=0.
+- All per-key files blob-sha1-verified before parsing; slice
+  LEGAL derived==expected and KEY_DONE == done markers for both
+  keys.
+- Cumulative 342 done keys across 10 kits, 0 FAIL (338 LOSS(2) +
+  1 WIN(1) + 3 INDET-at-30M). Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).

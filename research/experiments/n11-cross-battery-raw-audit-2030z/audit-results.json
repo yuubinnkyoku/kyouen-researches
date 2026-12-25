@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 340,
-  "resolvedLoss2": 336,
+  "doneKeysAudited": 342,
+  "resolvedLoss2": 338,
   "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 8,
@@ -694,9 +694,9 @@
    ]
   },
   "n11-9498-battery-1400z-20261223": {
-   "done": 56,
-   "pass": 56,
-   "note": "32 keys in the initial 2030z pass; ck22-ck26 (addenda 1-3), ck27/28/29 (addendum-4), ck30/ck31 keys 244631/323902/323207/321486/318268 (addendum-5), all PASS, addendum-8 keys 249468/23494 (cross-reset determinism reproductions, audited on a third host), all PASS",
+   "done": 58,
+   "pass": 58,
+   "note": "32 keys in the initial 2030z pass; ck22-ck26 (addenda 1-3), ck27/28/29 (addendum-4), ck30/ck31 keys 244631/323902/323207/321486/318268 (addendum-5), all PASS, addendum-8 keys 249468/23494 (cross-reset determinism reproductions, audited on a third host), all PASS, addendum-9 closure keys 86833/301307 (301307 resolved LOSS via 30M battery b30n=28524058 + 60M third supplement 33820974), all PASS",
    "keys": [
     {
      "k": "137762",
@@ -1257,6 +1257,26 @@
      "ta": 15000000,
      "l": 100,
      "f": "addendum-8"
+    },
+    {
+     "k": "86833",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 12457685,
+     "tn": 14813346,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-9"
+    },
+    {
+     "k": "301307",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 33820974,
+     "ta": 60000000,
+     "l": 101,
+     "f": "b30n=28524058,60m-supp,addendum-9"
     }
    ]
   },

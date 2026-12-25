@@ -144,3 +144,33 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - audit-results.json updated: 9498 kit 56 audited keys (per-key
   addendum-8 flags).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-9 (0040z, 2026-12-25 02:0xZ)
+
+- 9498 closure keys 86833 and 301307 audited 2/2 PASS, 0 FAIL.
+  These are the final two keys of the 9498 battery (62/62 CLOSED
+  by the 2355z lineage; closure docs commit 33304f2b).
+- 86833: LOSS(2) @15M. Gate pp1-pp4 node-exact 12,457,685 with
+  pinned flags (stones=5, is_or=0, budget=15M); third A/B
+  pair-identical 14,813,346 clean (ttOv 10,619,042); legal 108
+  consistent across gate/third/legal/slice; slice LEGAL
+  derived==expected; KEY_DONE capres=15000000 res15=2 == done
+  marker; quads 95,670.
+- 301307: resolved LOSS(2) via escalation, consistent with the
+  addendum-1 60M supplement (commit e025e4ea). Gate pp1-pp4 INDET
+  node-exact 15,000,000 @15M; battery b1-b4 LOSS(2) node-exact
+  28,524,058 @30M; third A/B + A30/B30 pair-identical INDET
+  runlimit:cap 30,000,001 @30M; 60M supplement A60/B60
+  pair-identical LOSS(2) 33,820,974 clean (ttOv 29,626,670);
+  legal 101; done marker capres=30000000 res15=0 == slice
+  KEY_DONE. The fixed audit's A30-vs-gate flag is expected
+  (escalation rule reads only the 30M pair; script sha-pinned).
+- All 12 per-key files byte-verified against git blob sha1 from
+  the fetch status line before parsing.
+- Cumulative: 342 done keys across 10 kits, 0 FAIL (338 LOSS(2) +
+  1 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M lane
+  candidates, NOT resolutions).
+- audit-results.json updated: 9498 kit 58 audited keys (per-key
+  addendum-9 flags; 301307 recorded res=2 with b30n + 60m-supp
+  flags, tn/ta carry the resolving 60M lane).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
