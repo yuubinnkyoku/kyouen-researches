@@ -1,6 +1,6 @@
 # Claim: 2026-12-25 0050z — CRT 積補題の任意 cyclic 因子への一般化 (grid 積: 生成多項式閉形式 gcd(g_1h_1, g_2h_2, x^N+1)・dim 公式 dim_1+dim_2−1+e_1+e_2−e_1e_2・零点集合 3 節公式) + テンソル積補題 (dim T = dim_1·dim_2・Z(T) = {t : s_1∈Z_1 ∨ s_2∈Z_2}) (K3227)
 
-## Status: OPEN
+## Status: CLOSE
 
 ## セッション
 
