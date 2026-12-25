@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0050z-oddq-grid-gcd-parity
 session: 2026-12-25 0050z fastlane (3rd half)
-status: OPEN
+status: CLOSE
 created: 2026-12-25
 items: [K3231]
 ---
