@@ -513,3 +513,38 @@ run by the 2030z long-lane session. No new measurements; audit only.
   4 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M/200M
   lane candidates, NOT resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-22 (1410z, 2026-12-25 ~15:10Z)
+
+- New keys published by the parallel battery sessions audited
+  25/25 PASS, 0 FAIL across two kits:
+  - 10502 kit (16 new keys, snapshot at 50/62 done): 354703
+    30M battery LOSS(2) (b1-b4 @30M node-exact 15075351,
+    third A/B @30M pair-identical 17914855 clean, legal 100);
+    325747, 330649, 362123, 365299, 368804, 368927, 369006,
+    369082, 369382, 369383, 369384, 369385, 369392, 369393,
+    369394 all LOSS(2) @15M standard clean (legal 95-113).
+  - 9496 kit (9 new keys, snapshot at 54/62 done): 298991
+    60M-supplement - gate pp1-pp4 INDET @15M, b1-b4 @30M
+    LOSS(2) node-exact 26155326, third A/B + A30/B30 INDET
+    runlimit:cap @30M -> A60/B60 @60M LOSS(2) pair-identical
+    30611852 clean, done marker THIRD60_SUPPLEMENT line
+    consistent (first audited 60m-supp key in 9496); 244486,
+    268195, 286523, 318183, 321431, 323180, 323895, 324033
+    all LOSS(2) @15M standard clean.
+- Method: all 125 per-key files fetched via the GitHub contents
+  API and blob-sha1-verified (pure-JS SHA-1, self-tested)
+  against fresh directory listings before the invariant
+  re-parse (gate node-exact at the resolving cap with pinned
+  flags, third A/B pair-identical clean incl. the 60m-supp
+  escalation variant, legal/key-range consistent, slice
+  LEGAL/KEY_DONE lines consistent where the slice log exists).
+- Findings: slice logs absent for 10 of the 16 new 10502 keys
+  (post-reset recovery keys; measurement files complete and
+  verified, slice cross-checks skipped); third-362123.txt
+  republished on main mid-audit with identical measurement
+  values, re-verified against the fresh listing.
+- Cumulative: 500 done keys across 14 kits, 0 FAIL (494
+  LOSS(2) + 4 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339
+  - 60M/200M lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

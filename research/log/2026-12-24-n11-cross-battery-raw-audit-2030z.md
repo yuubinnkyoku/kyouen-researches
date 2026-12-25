@@ -462,3 +462,26 @@
   14. Cumulative 475 done keys across 14 kits, 0 FAIL (469
   LOSS(2) + 4 WIN(1) + 3 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## addendum-22 (1410z, 2026-12-25 ~15:10Z)
+
+- Audited 25/25 PASS 0 FAIL (parallel-session publishes):
+  10502 kit 34->50 (16 new: 354703 30M battery b30n=15075351
+  third 17914855 @30M; 15 standard LOSS(2) @15M); 9496 kit
+  45->54 (9 new: 298991 60m-supp b30n=26155326, third A/B +
+  A30/B30 INDET @30M -> A60/B60 @60M LOSS(2) pair-identical
+  30611852 clean, done THIRD60_SUPPLEMENT line consistent;
+  8 standard LOSS(2) @15M).
+- All 125 files blob-sha1-verified against fresh directory
+  listings (pure-JS SHA-1 in-sandbox, self-tested) before the
+  invariant re-parse; 60m-supp escalation variant added to the
+  verifier (298991 initially flagged, resolved as consistent
+  60M supplement resolution, not a FAIL).
+- Findings: 10 of 16 new 10502 keys lack slice logs
+  (post-reset recovery; done/gate/third/legal complete and
+  verified); third-362123.txt republished mid-audit with
+  identical values (parallel session), re-verified.
+- audit-results.json updated (indent=1, no trailing newline):
+  10502 kit 50, 9496 kit 54. Cumulative 500 done keys across
+  14 kits, 0 FAIL (494 LOSS(2) + 4 WIN(1) + 3 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

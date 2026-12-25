@@ -4,8 +4,8 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 475,
-  "resolvedLoss2": 469,
+  "doneKeysAudited": 500,
+  "resolvedLoss2": 494,
   "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 9,
@@ -30,7 +30,10 @@
   "321936 (13170): first WIN(1) witness for class 13170, STOP_FIRST_WIN terminal 11:41:53Z (dual-service 9274+13170). Gate 4/4 WIN node-exact 8108252, third A/B pair-identical WIN 9633110 clean, legal 86, stop-first-win.txt present. Battery STOP_AT_WIN terminal (in-flight 453644/453632 to be published as ck2). Verdicts NOT consumed.",
   "k18cal third append-merge (6126, 9496): repo raw-k18cal-third.txt ended without a trailing newline, so the post-reset k18cal START appends (1030z re-bridge takeovers fdf3184d/74d8771b) merged the new third row into the previous row; 1 merged line split back into 2 rows per kit at publish time. Same corruption class as the 0950z k18cal append incident (8958072d/ad2fc1c3). Recommend future k18cal publishers ensure a trailing newline before append.",
   "Addendum-21 (1410z, 2026-12-25 ~14:55Z): 16/16 PASS 0 FAIL. New 14204 kit entry (1125z battery closure, 4 keys): 199727 WIN(1) @15M STOP_FIRST_WIN witness (gate 4/4 WIN node-exact 5800791, third A/B pair-identical WIN 6797666 clean, legal 88, stop-first-win consistent), 484178/484379/484570 LOSS(2) @15M standard clean. 13170 completed 7/7: 143353/250354/348522/453632 LOSS(2) @15M, 453644 30M battery LOSS(2) (b1-b4 @30M node-exact 15035903, third A/B @30M pair-identical 18146176 clean, legal 108, done marker capres=30000000 res15=0). 10583 completed 62/62 (closed battery): 372481/372485/43102/263381/156891/53194 all LOSS(2) @15M standard clean. 6126 218451 third-esc: gate 4/4 LOSS(2) @15M node-exact 14825163, third A/B runlimit:cap INDET @15M -> A30/B30 @30M LOSS(2) pair-identical 17916798 clean, legal 108. Cumulative 475 done keys across 14 kits, 0 FAIL (469 LOSS(2) + 4 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M/200M lane candidates, NOT resolutions).",
-  "k18cal third append-merge recurred on 6126 at the 1410z re-bridge takeover: the repo raw-k18cal-third.txt was left without a trailing newline by the 1030z repair, so this host's new third row merged into the previous row (same corruption class as the 0950z/1030z incidents); 1 merged line split back into 2 rows and a trailing newline added as root-cause fix, both k18cal raws republished (77235a34)."
+  "k18cal third append-merge recurred on 6126 at the 1410z re-bridge takeover: the repo raw-k18cal-third.txt was left without a trailing newline by the 1030z repair, so this host's new third row merged into the previous row (same corruption class as the 0950z/1030z incidents); 1 merged line split back into 2 rows and a trailing newline added as root-cause fix, both k18cal raws republished (77235a34).",
+  "Addendum-22 (1410z, 2026-12-25 ~15:10Z): 25/25 PASS 0 FAIL. 10502 kit 34->50 (16 new keys, snapshot at 50/62 done ~15:04Z): 354703 30M battery LOSS(2) (b1-b4 @30M node-exact 15075351, third A/B @30M pair-identical 17914855 clean, legal 100); the other 15 all LOSS(2) @15M standard clean (gate pp1-pp4 node-exact, third A/B pair-identical clean, legal counts 95-113 consistent). 9496 kit 45->54 (9 new keys, snapshot at 54/62 done): 298991 60M-supplement - gate pp1-pp4 INDET @15M, b1-b4 @30M LOSS(2) node-exact 26155326, third A/B + A30/B30 all INDET runlimit:cap @30M (nodes 30000001) -> A60/B60 @60M LOSS(2) pair-identical 30611852 clean, done marker THIRD60_SUPPLEMENT line consistent (first audited 60m-supp key in 9496); the other 8 all LOSS(2) @15M standard clean. All 125 fetched files blob-sha1-verified against fresh directory listings (pure-JS SHA-1, self-tested). Cumulative 500 done keys across 14 kits, 0 FAIL (494 LOSS(2) + 4 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M/200M lane candidates, NOT resolutions).",
+  "Slice logs absent for 10 of the 16 new 10502 keys (354703, 362123, 365299, 368804, 368927, 369006, 369082, 369392, 369393, 369394) - post-reset recovery keys; the four measurement files (done/gate/third/legal) are complete and blob-sha1-verified, slice LEGAL/KEY_DONE cross-checks skipped for these. Extends the earlier absent-slice-log finding (6126: 185847, 218829; 9496: 199231).",
+  "third-362123.txt (10502) was republished on main mid-audit (blob sha 0356916442493f5a.. -> 0356916443493f5a.., ~15:04-15:08Z) with identical measurement values (A/B pair-identical clean result=2 nodes 9528607); re-fetched and re-verified against the fresh directory listing. Parallel-session republish, no measurement change."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
@@ -460,8 +463,8 @@
    ]
   },
   "n11-9496-battery-1423z-20261223": {
-   "done": 45,
-   "pass": 45,
+   "done": 54,
+   "pass": 54,
    "sliceMissing": [
     "199231"
    ],
@@ -915,6 +918,96 @@
      "ta": 15000000,
      "l": 104,
      "f": "addendum-11"
+    },
+    {
+     "k": "244486",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 11600020,
+     "tn": 13853547,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-22"
+    },
+    {
+     "k": "268195",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6302518,
+     "tn": 7629634,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-22"
+    },
+    {
+     "k": "286523",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5718900,
+     "tn": 6695362,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-22"
+    },
+    {
+     "k": "298991",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 30611852,
+     "ta": 60000000,
+     "l": 105,
+     "f": "b30n=26155326,60m-supp,addendum-22"
+    },
+    {
+     "k": "318183",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4877325,
+     "tn": 5688914,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-22"
+    },
+    {
+     "k": "321431",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4574282,
+     "tn": 5342847,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-22"
+    },
+    {
+     "k": "323180",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5224172,
+     "tn": 6061396,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-22"
+    },
+    {
+     "k": "323895",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6954209,
+     "tn": 8188671,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-22"
+    },
+    {
+     "k": "324033",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5189077,
+     "tn": 6014682,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-22"
     }
    ]
   },
@@ -4065,8 +4158,8 @@
    ]
   },
   "n11-10502-battery-1523z-20261223": {
-   "done": 34,
-   "pass": 34,
+   "done": 50,
+   "pass": 50,
    "sliceMissing": [
     "166805",
     "272612"
@@ -4411,6 +4504,166 @@
      "ta": 15000000,
      "l": 105,
      "f": "addendum-20"
+    },
+    {
+     "k": "325747",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5609501,
+     "tn": 6621652,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-22"
+    },
+    {
+     "k": "330649",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6760417,
+     "tn": 7956730,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-22"
+    },
+    {
+     "k": "354703",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 17914855,
+     "ta": 30000000,
+     "l": 100,
+     "f": "b30n=15075351,addendum-22"
+    },
+    {
+     "k": "362123",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8007259,
+     "tn": 9528607,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-22"
+    },
+    {
+     "k": "365299",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5568463,
+     "tn": 6591427,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-22"
+    },
+    {
+     "k": "368804",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8333572,
+     "tn": 9813858,
+     "ta": 15000000,
+     "l": 103,
+     "f": "addendum-22"
+    },
+    {
+     "k": "368927",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3828490,
+     "tn": 4433947,
+     "ta": 15000000,
+     "l": 95,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369006",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5127750,
+     "tn": 5966035,
+     "ta": 15000000,
+     "l": 98,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369082",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4018500,
+     "tn": 4692869,
+     "ta": 15000000,
+     "l": 96,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369382",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7556399,
+     "tn": 9017747,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369383",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10927277,
+     "tn": 12879406,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369384",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9869689,
+     "tn": 11872048,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369385",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5135912,
+     "tn": 6019544,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369392",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6270253,
+     "tn": 7431309,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369393",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2409372,
+     "tn": 2759986,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-22"
+    },
+    {
+     "k": "369394",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3884372,
+     "tn": 4520569,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-22"
     }
    ]
   },
