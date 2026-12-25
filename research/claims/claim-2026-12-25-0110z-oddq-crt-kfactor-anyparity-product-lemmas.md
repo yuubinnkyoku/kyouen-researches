@@ -1,6 +1,6 @@
 # Claim: 2026-12-25 0110z — CRT 積補題の任意パリティ k 因子版 (grid 積: 生成多項式閉形式 gcd(g_1h_1,…,g_kh_k, x^N+1)・dim G = N−deg g_G・パリティ不問) + テンソル積 (dim T = ∏dim_r) + K3229 dim 公式の混合パリティ反例 (grid(cyclic_3(x²+x+1), cyclic_4((x+1)²)): 公式 3 に対し実測 dim 2) + E_2 コラプス閉形式 (K3225 の E_2×E_n 公式を系として含む) (K3230)
 
-## Status: OPEN
+## Status: CLOSE
 
 ## セッション
 
