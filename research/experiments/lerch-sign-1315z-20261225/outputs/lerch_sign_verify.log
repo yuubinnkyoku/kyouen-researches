@@ -1,0 +1,28 @@
+lerch_sign_verify.py — K3261 LERCH-SIGN
+python=3.12.14
+  three_routes: N=2..240 units=17543 bad=0
+[PASS] three_routes
+  quotient_parity: primes=19 cases=2194 bad=0
+[PASS] quotient_parity
+  twopower: e0=1..9 cases=511 bad=0
+[PASS] twopower
+  translation_sign: N=2..80 cases=3239 bad=0 odd_all_even=True
+[PASS] translation_sign
+  e_index: N=3..240 cases=238 bad=0 idx_hist=[(1, 7), (2, 112)]
+[PASS] e_index
+  N=3: |class(c)|=1 |class(h2)|=1 #full=2 orbits_R=1 |orb|=1/1 |N_A(c)|=3 |E|=1/2 ok=True
+  N=5: |class(c)|=12 |class(h2)|=12 #full=24 orbits_R=1 |orb|=6/6 |N_A(c)|=10 |E|=2/4 ok=True
+  N=7: |class(c)|=360 |class(h2)|=360 #full=720 orbits_R=1 |orb|=120/120 |N_A(c)|=21 |E|=3/6 ok=True
+  N=9: #full=40320 orbits_R=2 sizes=(3360, 3360) |N_A(c)|=54 |E_9|=6 ratio=2 ok=True
+  altn_structure: odd N=3..121 affine-count bad=0
+[PASS] altn_structure
+  conj_completeness: N=3..7 cases=21 bad=0
+[PASS] conj_completeness
+  N=3: |class(c)|=1 |class(h2)|=1 #full=2 orbits_R=1 |orb|=1/1 |N_A(c)|=3 |E|=1/2 ok=True
+  N=5: |class(c)|=12 |class(h2)|=12 #full=24 orbits_R=1 |orb|=6/6 |N_A(c)|=10 |E|=2/4 ok=True
+  N=7: |class(c)|=360 |class(h2)|=360 #full=720 orbits_R=1 |orb|=120/120 |N_A(c)|=21 |E|=3/6 ok=True
+  N=9: #full=40320 orbits_R=2 sizes=(3360, 3360) |N_A(c)|=54 |E_9|=6 ratio=2 ok=True
+  k3260_regression: E-anchors ok=True tradeoff_bad=0 lb_bad=0
+  altn_lb ratios (odd N<=49): {3: 2, 5: 2, 7: 2, 9: 3, 11: 2, 13: 2, 15: 2, 17: 2, 19: 2, 21: 2, 23: 2, 25: 5, 27: 18, 29: 2, 31: 2, 33: 2, 35: 2, 37: 2, 39: 2, 41: 2, 43: 2, 45: 6, 47: 2, 49: 7}
+[PASS] k3260_regression
+ALL PASS
