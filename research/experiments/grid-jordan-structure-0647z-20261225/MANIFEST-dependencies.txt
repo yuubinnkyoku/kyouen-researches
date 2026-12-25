@@ -1,0 +1,10 @@
+Runtime: Python 3 (stdlib only; no third-party packages).
+Inputs: none (all case lists are hardcoded in scripts/grid_jordan_verify.py).
+External data: none. Network: none. Randomness: none (deterministic).
+Reproduce: python3 scripts/grid_jordan_verify.py outputs/grid_jordan_verify.json
+  -> exit 0, stdout "cases=1533 pass=1533 fail=0 jordan_pi=2256 e_pi=2559 l1=37/37 worked=True" + "RESULT: ALL PASS";
+  rerun -> byte-identical JSON except elapsed_seconds.
+Inherits (definitions only, re-verified independently here): K3240 setup
+  (psi, D, g_T | x^D+1), K3241 T3 (g_T = minpoly of X-bar on A/T, computed
+  independently on the direct side), K3241 bad-character criterion
+  (re-derived from per-factor factorization, not imported).
