@@ -1,0 +1,8 @@
+Dependencies: none (Python 3 stdlib only; json, sys, time, math.gcd,
+collections.defaultdict). No network, no repo checkout, no external data.
+Case space: self-contained tuple grid identical to the K3243/K3244/K3245/
+K3246/K3248 core (3728 cases) + ext (2072 cases).
+Arithmetic: F2[x] with integer bit encoding, x^n+1 factorization via
+cyclotomic Phi_d (ord2_mod / phi_d / irreducibles_deg), inherited from the
+K3243-K3248 kit lineage (regression-compatible).
+Polynomial integer encoding: bit j = coefficient of x^j.
