@@ -1,6 +1,6 @@
 # claim 2026-12-25 1825z: aut4n-complete
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1825z fastlane
 - lane: emxen Aut（K3256 残 open「Aut(E_4×E_6) の完全同定」・K3258 open「AUT-M4 予想の m≥7 上界」・K3260 open#1「leak 家族の ratio」・1725z 並走は emxen dim25 heavy + A78-LEM を claim 済みで無衝突）
 
@@ -50,4 +50,21 @@ UNKNOWN 不変・verdicts 不消費・check.py/build.py は repo checkout なし
 
 ## 結果（CLOSE 時点）
 
-- (進行中)
+- **出版完了（commit a3fe57a4・fetch-back照合 10/10 git blob SHA-1 一致）**:
+  K3273-aut4n-complete（定理パッケージ）+ kit
+  `research/experiments/aut4n-complete-1825z-20261225/`（README・
+  verify_aut4n_complete.py・outputs 2・MANIFEST-sha256）+ K3256/K3258/K3260
+  の最小差分更新 + log。
+- **検証**: 10 checks ALL PASS・約10.7秒・stdlib のみ・決定的
+  （別 cwd 再実行で log byte-identical・JSON は meta.elapsed_sec 以外
+  byte-identical）。核の完全列挙 n ∈ {3,5,6,7,8}・pairwise
+  compatibility 576 対完全・no-4n-cycle n=6,8 完全。
+- **判定**: K3256 主 open（|Aut(E_4×E_6)| = 4,423,680 = |G_6|・
+  下界 = 上界・n ≥ 8 側の差も 0）・K3258 AUT-M4（m 奇 ≥ 3 全称）・
+  K3260 open#1（偶 0・奇 n=3,5 は 1）すべて解決。
+  COR-NO4N で全偶数 n ≥ 6 で cyclic 不可能を確定。
+  新規確定値: |Aut(E_4×E_7)| = 495,452,160・|Aut(E_4×E_8)| =
+  3,963,617,280・n ∈ {3,5,7,8} の dim/ヒストグラム/最小類。
+- **残 open（K3273 open_questions に記録）**: 奇 n ≥ 7 の単一類
+  （EQUAL-CHAR (i)+(ii) の H_n での充足）・両側偶 m,n ≥ 6 非正方
+  （(6,8) 型）の Aut 分類・n=4 正方。
