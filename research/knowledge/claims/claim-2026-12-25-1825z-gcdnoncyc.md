@@ -1,6 +1,6 @@
 # claim 2026-12-25 1825z: gcdnoncyc
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1825z fastlane（第4課題・hnfull CLOSE 後に着手）
 - lane: emxen cyclic 分類の完成（K3263 主 open「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic」全称予想・K3254/K3255/K3253/K3258 から移管された open・K3276 予定）
 
@@ -33,4 +33,13 @@ repo checkout なし運用の慣例開示。
 
 ## 結果（CLOSE 時点）
 
-- (進行中)
+完了（2026-12-25 1825z task 4）。
+
+- **出版コミット**: 7203cbaf720ff05004bd07bac12d7f43b001f34a（main・12 ファイル・fetch-back 12/12 blob SHA 照合一致）
+- **判定**:
+  - THM-GCD-NONCYC（全称・アセンブリ証明）: m,n ≥ 3 ∧ gcd>1 ⟹ E_m×E_n 非 cyclic。**K3263 主 open 解決**。
+  - COR-CYC-CLASS: cyclic ⟺ gcd=1（K3225 と合わせ）。E_m×E_n（m,n ≥ 3）の cyclic 分類が完全決定。
+  - COR-SINGLE-UNIV: gcd=1 ⟹ 単一共役類・#full = |Aut|/(mn)。K3258 の観測が一般則に。full-cycle 構造の完全決定（gcd>1 は #full=0）。
+- **検証**: verify_gcdnoncyc.py 7/7 ALL PASS（決定的・約 8.6 秒・別 cwd 再実行で log byte-identical）。K3265 掃引領域 36 ケース独立再現・K3255 m=5 位数ヒストグラム完全一致・AGL(4,2) 322560 元再計算を含む。
+- **K 項目**: K3276 新規 + K3263（主 open 閉鎖・body/epistemic 更新）+ K3254/K3255/K3253/K3258（移管 open 閉鎖・relation 追加）。
+- **残 open**: CYC-OBS/DIM-OBS の独立 Aut-free ルート一般化（分類には不要・独立証明としての価値）・m ≤ 2 境界の統合分類・11×11 枝刈り接続。claim 自体の残 open なし。
