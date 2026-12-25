@@ -1,0 +1,26 @@
+[PASS] xmin_odd_m3: {"class_equals_cross": true, "dim": 4, "hist": {"0": 1, "4": 9, "6": 6}, "hist_matches_formula": true, "min_class_size": 9, "min_weight": 4, "|C|": 16}
+[PASS] xmin_odd_m5: {"class_equals_cross": true, "dim": 8, "hist": {"0": 1, "10": 20, "12": 100, "14": 100, "20": 10, "8": 25}, "hist_matches_formula": true, "min_class_size": 25, "min_weight": 8, "|C|": 256}
+[PASS] xmin_odd_m7: {"class_equals_cross": true, "dim": 12, "hist": {"0": 1, "12": 49, "14": 42, "20": 441, "22": 490, "24": 1225, "26": 1470, "28": 70, "32": 294, "42": 14}, "hist_matches_formula": true, "min_class_size": 49, "min_weight": 12, "|C|": 4096}
+[PASS] xmin_odd_m9: {"class_equals_cross": true, "dim": 16, "hist": {"0": 1, "16": 81, "18": 72, "28": 1296, "30": 1512, "36": 7308, "38": 9072, "40": 15876, "42": 21168, "44": 2268, "48": 6048, "54": 168, "58": 648, "72": 18}, "hist_matches_formula": true, "min_class_size": 81, "min_weight": 16, "|C|": 65536}
+[PASS] xmin_even_m6: {"class_equals_pairs": true, "dim": 9, "hist": {"0": 1, "12": 30, "16": 225, "20": 225, "24": 30, "36": 1}, "hist_matches_formula": true, "min_class_size": 30, "min_weight": 12, "|C|": 512}
+[PASS] xmin_even_m8: {"class_equals_pairs": true, "dim": 13, "hist": {"0": 1, "16": 56, "24": 784, "32": 6510, "40": 784, "48": 56, "64": 1}, "hist_matches_formula": true, "min_class_size": 56, "min_weight": 16, "|C|": 8192}
+[PASS] xmin_even_m10: {"class_equals_pairs": true, "dim": 17, "hist": {"0": 1, "100": 1, "20": 90, "32": 2025, "40": 420, "44": 18900, "48": 44100, "52": 44100, "56": 18900, "60": 420, "68": 2025, "80": 90}, "hist_matches_formula": true, "min_class_size": 90, "min_weight": 20, "|C|": 131072}
+[PASS] m4_rm14_anchor: {"C_equals_RM14": true, "dim": 5, "hist": {"0": 1, "16": 1, "8": 30}, "note": "Aut = AGL(4,2) (order 322560) is K3254 (exhaustive), regression only here", "|C|": 32}
+[PASS] rook_structure_m3: {"clique_inter_values": [0, 1], "distinct_point_patterns": 9, "each_word_in_2_cliques": true, "families": 2, "max_cliques": 6}
+[PASS] rook_structure_m5: {"clique_inter_values": [0, 1], "distinct_point_patterns": 25, "each_word_in_2_cliques": true, "families": 2, "max_cliques": 10}
+[PASS] rook_structure_m7: {"clique_inter_values": [0, 1], "distinct_point_patterns": 49, "each_word_in_2_cliques": true, "families": 2, "max_cliques": 14}
+[PASS] lk_aut_m3: {"aut_LK": 6, "expected": 6, "note": "Whitney aut(L(K_m)) = S_m; exhaustive DFS"}
+[PASS] lk_aut_m5: {"aut_LK": 120, "expected": 120, "note": "Whitney aut(L(K_m)) = S_m; exhaustive DFS"}
+[PASS] lk_aut_m6: {"aut_LK": 720, "expected": 720, "note": "Whitney aut(L(K_m)) = S_m; exhaustive DFS"}
+[PASS] pair_structure_m6: {"clique_size": 5, "cross_family_inter": [4], "distinct_point_patterns": 36, "each_vertex_in_2": true, "lk_max_cliques": 6, "within_family_inter": [0, 6]}
+[PASS] pair_structure_m8: {"clique_size": 7, "cross_family_inter": [4], "distinct_point_patterns": 64, "each_vertex_in_2": true, "lk_max_cliques": 8, "within_family_inter": [0, 8]}
+[PASS] s9_exhaustive_m3: {"aut_count": 72, "expected": 72, "full_9_cycles": 0, "note": "K3223 anchor: Aut(E_3xE_3)=72, 9-cycle 0", "order_hist": {"1": 1, "2": 21, "3": 8, "4": 18, "6": 24}}
+[PASS] realization_m5: {"all_preserve_C": true, "distinct": true, "full_25_cycles": 0, "n": 28800, "order_hist": {"1": 1, "10": 4080, "12": 4800, "15": 960, "2": 795, "20": 1440, "3": 440, "30": 960, "4": 5460, "5": 624, "6": 5640, "8": 3600}, "order_hist_matches": true}
+[PASS] realization_sample_m6: {"all_preserve_C": true, "n_sample": 6000, "note": "first 6000 in enumeration order; membership is universal-proven"}
+[PASS] realization_sample_m7: {"all_preserve_C": true, "n_sample": 6000, "note": "first 6000 in enumeration order; membership is universal-proven"}
+[PASS] trans_cyc_m2: {"expected": [2, 0], "grid_full_cycles": 0, "transpose_full_cycles": 2}
+[PASS] trans_cyc_m3: {"expected": [0, 0], "grid_full_cycles": 0, "transpose_full_cycles": 0}
+[PASS] trans_cyc_m4: {"expected": [0, 0], "grid_full_cycles": 0, "transpose_full_cycles": 0}
+[PASS] trans_cyc_m5: {"expected": [0, 0], "grid_full_cycles": 0, "transpose_full_cycles": 0}
+[PASS] grid_cyc_sample_m6: {"full_36_cycles": 0, "n_sample": 5000}
+ALL PASS (25 checks, 3.4s)
