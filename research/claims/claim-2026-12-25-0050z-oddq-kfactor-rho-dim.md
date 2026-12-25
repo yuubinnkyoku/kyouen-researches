@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0050z-oddq-kfactor-rho-dim
 session: 2026-12-25 0050z fastlane (4th half)
-status: OPEN
+status: CLOSE
 created: 2026-12-25
 items: [K3232]
 ---
