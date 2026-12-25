@@ -15,7 +15,7 @@ aliases:
 - Lemma SQ (proved, universal): slack(C) = -2 iff ndiagMin(C) = 2*span*. In that case EVERY span-argmin 5-subset S* has W=H=span* AND contains a diagonal corner pair {SW,NE} (v-range = W+H, "v-saturation") or an anti-diagonal corner pair {NW,SE} (u-range = W+H, "u-saturation") - exactly the case-3 signature of K2563/K2606. Proof: nd(S*) >= ndiagMin = 2*span* and nd(S*) <= W+H <= 2*span* force equality throughout; v-range = W+H iff SW and NE are both present, u-range = W+H iff NW and SE are both present
 - Theorem OM (odd-M floor, proved, new): for every primitive class C with >=5 points, ODD M, and ANY q0 >= 3: slack(C) >= -1, i.e. ndiagMin(C) <= 2*ncut5(C)-3. Proof: by Lemma F, slack >= -2; if slack = -2 then by Lemma SQ a span-argmin subset carries the case-3 signature (u-saturation reduces to v-saturation by the y-flip (x,y)->(x,-y), an isometry of Z^2 mapping the class to the primitive class with w0y -> -w0y mod q0, same M, same ncut5/ndiagMin, and swapping the roles of the u/v ranges); but K2606 Theorem A / Corollary A1 (proved there for all q0 >= 3) states that case-3 saturation of a primitive class with odd M is impossible at EVERY q0. Contradiction. Tightness: at even q0, odd-M classes realize slack = -1 exactly (K2606 case-2 complete enumeration, 532 saturations, 32 with odd M, smallest M=86,138,405); at odd q0 the stronger L4 (K2563, slack >= 0) holds and is tight at M=883745
 - Corollary (parity dichotomy of the floor, proved): slack(C) = -2 => M even. At odd q0 slack is even (uniform u-parity, K2567), so odd q0 + odd M => slack >= 0 (consistent with K2563's L4); odd q0 + even M admits exactly the observed -2; even q0 admits -1 (case-2, any M parity with the K2606 parametrization) and -2 (case-3, M even only)
-- Conjecture 2s2 (open, 56/56 finite support): slack(C) = -2 => M = 2*s^2 (equivalently v2(M) odd). All 40 slack=-2 classes of the 1705z even census (odd q0=3,5,7; 10 distinct M values: 84050=2*205^2, 336200=2*410^2 (v2=3), 638450=2*565^2, 1344800=2*820^2 (v2=5), 1801202=2*949^2, 2150738=2*1037^2, 2553800=2*1130^2 (v2=3), 2622050=2*1145^2, 3447938=2*1313^2, 3511250=2*1325^2) and all 16 published even-q0 case-3 classes (K2606: 84050, 638450, 791282=2*629^2, 949442=2*689^2) are exactly 2*s^2. Reduction: with a = q0*x0-w0x, b = q0*y0-w0y for the SW corner, the corner-pair condition is a+b = -q0*t, so M = a^2+b^2 = ((q0*t)^2+d^2)/2 with d = a-b; M = 2s^2 iff (q0*t)^2 + d^2 = (2s)^2, a Pythagorean condition that should follow from the Theorem-A tau machinery (next task)
+- Conjecture 2s2 (PROVED in K3272, same session, shortly after this item was first published): slack(C) = -2 => M = 2*s^2 (equivalently v2(M) odd). All 40 slack=-2 classes of the 1705z even census (odd q0=3,5,7; 10 distinct M values: 84050=2*205^2, 336200=2*410^2 (v2=3), 638450=2*565^2, 1344800=2*820^2 (v2=5), 1801202=2*949^2, 2150738=2*1037^2, 2553800=2*1130^2 (v2=3), 2622050=2*1145^2, 3447938=2*1313^2, 3511250=2*1325^2) and all 16 published even-q0 case-3 classes (K2606: 84050, 638450, 791282=2*629^2, 949442=2*689^2) are exactly 2*s^2. Reduction: with a = q0*x0-w0x, b = q0*y0-w0y for the SW corner, the corner-pair condition is a+b = -q0*t, so M = a^2+b^2 = ((q0*t)^2+d^2)/2 with d = a-b; M = 2s^2 iff (q0*t)^2 + d^2 = (2s)^2, a Pythagorean condition that should follow from the Theorem-A tau machinery (next task)
 - slack-0 routes (finite observation, 832 detail records): slack = 0 is realized by exactly two span-argmin geometries. Route A (|W-H| = 2, corner-saturated, AR equality): all 16 odd-M slack-0 classes (8 v-sat + 8 u-sat) and 16 of 24 even-M ones. Route B (W = H = span*, NOT saturated, nd(S*) = 2*span*-2 by uniform parity): 8 of 24 even-M slack-0 classes, 0 of 16 odd-M ones. Route B is precisely the non-kill branch of the K2563 L4 proof (square span-argmin without a corner pair => both u/v ranges <= 2*span*-2 by parity => slack >= 0); its realization by even-M classes only is an observed bias, not an exclusion (Route B is compatible with odd M)
 - machine verification: verify_neg2_structure.js rebuilds all 40 slack=-2 classes from (M,q0,w0) and re-derives ncut5/ndiagMin/slack by FULL C(size,5) enumeration (no pruning, independent of the census early-exit search): 40/40 PASS, every class has a UNIQUE span-argmin 5-subset (1 per class), square, corner-saturated (v/u alternating within each conjugate family, matching the y-flip pairing); analyze_slack_floor.py recomputes W/H/span from the stored argmin subsets of all 832 detail records (632 odd + 200 even): field-consistency, span=n-1, slack identity, Lemma AR (0 violations), slack-0 route classification; both scripts deterministic (neg2-structure.jsonl byte-identical across reruns)
 relations:
@@ -53,7 +53,7 @@ artifacts:
 - path: research/experiments/slack-symmetry-ext-1705z-20261225/outputs/census-even-details.jsonl
   role: data
   note: 偶数 200 明細（入力）
-scope: 床補題・縦横比補題・SQ 補題は定義のみから初等証明（全 M・全 q0・全称）。定理 OM は K2606 の定理A（同項で証明済み・全 q0）との合成で全称。2s² は予想（56/56 有限支持・反例なし）。slack 0 の 2 経路・Route B の偶数 M 偏りは有限観測。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+scope: 床補題・縦横比補題・SQ 補題は定義のみから初等証明（全 M・全 q0・全称）。定理 OM は K2606 の定理A（同項で証明済み・全 q0）との合成で全称。2s² は K3272 で証明済み（本項公開時は予想だったが同一セッションで解決）。slack 0 の 2 経路・Route B の偶数 M 偏りは有限観測。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
 evidence: universal_elementary_proofs_lemma_F_floor_slack_ge_minus2_lemma_AR_aspect_ratio_lemma_SQ_neg2_implies_case3_signature_unique_square_saturated_span_argmin_theorem_OM_odd_M_slack_ge_minus1_all_q0_via_K2606_theorem_A_corollary_A1_yflip_reduction_tight_at_case2_86138405_machine_verified_full_enumeration_40_of_40_neg2_classes_unique_square_saturated_span_argmin_832_detail_records_lemma_AR_zero_violations_conjecture_2s2_56_of_56_deterministic_byte_identical_reruns
 ---
 
@@ -123,9 +123,10 @@ K2606 定理A の系A1（証明済み・全 q0 ≥ 3）はこれを禁止する�
 奇数 q0 では slack は偶数（K2567）なので、奇数 q0 × 奇数 M では
 slack ≥ 0（K2563 L4 と整合）。
 
-## 予想 2s²（未解決・56/56）
+## 予想 2s²（→ 同一セッションで証明済み・K3272）
 
 **slack = −2 ⟹ M = 2s²（v₂(M) 奇）。**
+（本項の公開直後に K3272 が初等証明を発見・本予想は定理になった。）
 
 - 本次偶数センサスの 40 類（奇数 q0 ∈ {3,5,7}）: 10 個の M 値が
   すべて正確に 2s²（v₂ ∈ {1,3,5}）: 84050=2·205²・336200=2·410²・
@@ -134,11 +135,11 @@ slack ≥ 0（K2563 L4 と整合）。
 - K2606 の 16 類（偶数 q0 ∈ {4,6}）: 84050・638450・791282=2·629²・
   949442=2·689²。出版データと照合済み。
 - 合計 56/56・反例なし。
-- 帰着: SW コーナー (x₀,y₀) に対し a = q0x₀−w0x・b = q0y₀−w0y とおくと
-  コーナー対条件は a+b = −q0t（t = 辺長）。よって
-  M = a²+b² = ((q0t)²+d²)/2（d = a−b）であり、
-  M = 2s² ⟺ (q0t)²+d² = (2s)²（ピタゴラス条件）。
-  定理A の τ 機構からこの条件を導くのが次課題。
+- 帰着（K3272 で不要になったが記録）: SW コーナー (x₀,y₀) に対し
+  a = q0x₀−w0x・b = q0y₀−w0y とおくとコーナー対条件は
+  a+b = −q0t（t = 辺長）。よって M = a²+b² = ((q0t)²+d²)/2
+  （d = a−b）であり、M = 2s² ⟺ (q0t)²+d² = (2s)²。
+  → K3272 が別経路（軸不動点での円方程式）で直接証明。
 
 ## slack 0 の 2 経路（有限観測・832 明細）
 
