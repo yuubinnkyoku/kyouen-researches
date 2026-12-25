@@ -1,0 +1,86 @@
+== Q(4,7) geometry ==
+[PASS] model: V=F7 x F7 x F49 x F7, f=x1*x2+y^8-z^2, GF(49)=GF(7)[t]/(t^2-3)
+[PASS] |Q(4,7)| = (q+1)(q^2+1) = 400   -> 400
+[PASS] |lines| = 400   -> 400
+[PASS] every line carries q+1 = 8 points
+[PASS] every point lies on q+1 = 8 lines
+[PASS] every point of every line lies on Q
+[PASS] two distinct points lie on at most one line (all 400*8*7/2=11200 pairs distinct)   -> 11200
+[PASS] collinear point pairs = 400 * C(8,2) = 11200
+
+== group A = <H, sigma, tau> ==
+[PASS] |H| = 24, H acts faithfully   -> 24
+[PASS] |<H,sigma,tau>| = 96   -> 96
+[PASS] every element of A is an isometry of f (M^T A_f M = A_f)
+[PASS] A permutes the 400 points of Q
+[PASS] all 96 matrices give bijections of the 400 points
+[PASS] A permutes the 400 lines
+[PASS] A-orbits on Q points: 13 orbits, sizes {2:1,6:1,8:1,24:4,48:6}   -> [2, 6, 8, 24, 24, 24, 24, 48, 48, 48, 48, 48, 48]
+[PASS] point-orbit sizes sum to 400 and each divides |A|=96
+[PASS] A-orbits on Q lines: 6 orbits, sizes {16:1,48:2,96:3}   -> [16, 48, 48, 96, 96, 96]
+[PASS] line-orbit sizes sum to 400 and each divides 96
+[PASS] every line-orbit profile row sums to 8
+[PASS] the 6 line-orbit profiles are pairwise distinct (6 unique profiles)   -> [6, [1, 1, 1, 1, 1, 1]]
+[PASS] the profile row is literally constant on every line orbit (checked all 400 lines)
+
+== complete census of A-invariant m-ovoids (2^13 subsets) ==
+[PASS] total A-invariant subsets enumerated = 8192
+[PASS] total A-invariant subsets with constant line load = 12   -> 12
+[PASS] every constant-load subset has all 400 lines carrying its m (histogram {m:400})
+[PASS] size = 50m for every constant-load subset (8|S| = m*400)
+[PASS] census counts m=0..8 = 1,1,0,4,0,4,0,1,1   -> {0: 1, 1: 1, 2: 0, 3: 4, 4: 0, 5: 4, 6: 0, 7: 1, 8: 1}
+[PASS] m=2, m=4, m=6 have ZERO A-invariant solutions
+
+== HiGHS cross-check of the orbit-count MILP ==
+[PASS] HiGHS orbit MILP: m=1,3,5,7 feasible and m=0,2,4,6,8 status as expected   -> [(0, 0), (1, 0), (2, 2), (3, 0), (4, 2), (5, 0), (6, 2), (7, 0), (8, 0)]
+[PASS] every feasible HiGHS witness mask is in the enumerated census
+[PASS] HiGHS proves m=2,4,6 INFEASIBLE (status 2) on the 13-variable orbit system   -> [(2, 2, 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)'), (4, 2, 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)'), (6, 2, 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)')]
+
+== tracked FMX 3-ovoid and FMX parameter sweep at q=7 ==
+[PASS] tracked three_ovoid.json has 150 distinct Q points
+[PASS] tracked FMX M is one of the four A-invariant m=3 census solutions   -> 2378
+[PASS] tracked M consists of A-orbits [1,3,6,8,11] (sizes 6,24,24,48,48)   -> [1, 3, 6, 8, 11]
+[PASS] admissible a in F7* (1+a^2 square) are a=1 and a=6=-1   -> [1, 6]
+[PASS] there are exactly 8 admissible mu with mu^8=-1   -> 8
+[PASS] all 2*2*8 = 32 FMX (2.1) admissible parameter choices give a 3-ovoid   -> 32
+[PASS] the 32 FMX parameter choices give only 2 distinct point sets (a=1 and a=-1)   -> [2346, 2378]
+[PASS] every FMX sweep set is one of the four A-invariant m=3 census solutions
+[PASS] FMX a=1 gives exactly the tracked M; FMX a=6 gives one other A-invariant 3-ovoid
+[PASS] four A-invariant 3-ovoids named; two are FMX (2.1), two extra; all size 150, loads {3:400}
+[PASS] M2_extra_not_FMX2p1: A-invariant, |M|=150, every one of 400 lines meets M in 3
+[PASS] M3_extra_not_FMX2p1: A-invariant, |M|=150, every one of 400 lines meets M in 3
+[PASS] M1_FMX_a6: A-invariant, |M|=150, every one of 400 lines meets M in 3
+[PASS] M0_FMX_a1_tracked: A-invariant, |M|=150, every one of 400 lines meets M in 3
+
+== pairwise combinations of the four A-invariant 3-ovoids ==
+  M2_extra_not_FMX2p1 vs M3_extra_not_FMX2p1: |cap|=126, k_L hist={2: 192, 3: 208}, constant=False
+  M2_extra_not_FMX2p1 vs M1_FMX_a6: |cap|=102, k_L hist={0: 16, 2: 336, 3: 48}, constant=False
+  M2_extra_not_FMX2p1 vs M0_FMX_a1_tracked: |cap|=78, k_L hist={0: 16, 1: 144, 2: 240}, constant=False
+  M3_extra_not_FMX2p1 vs M1_FMX_a6: |cap|=78, k_L hist={0: 16, 1: 144, 2: 240}, constant=False
+  M3_extra_not_FMX2p1 vs M0_FMX_a1_tracked: |cap|=102, k_L hist={0: 16, 2: 336, 3: 48}, constant=False
+  M1_FMX_a6 vs M0_FMX_a1_tracked: |cap|=126, k_L hist={2: 192, 3: 208}, constant=False
+[PASS] all 6 pairs of A-invariant 3-ovoids have non-constant k_L (no constant overlap)
+[PASS] no intersection/union/difference/symmetric-difference of two A-invariant 3-ovoids is m2 or m4
+[PASS] pairwise intersection sizes are only 78, 102 or 126 (never a multiple of 50, ruling out constant k_L)   -> [78, 102, 126]
+
+== classical elliptic quadric 1-ovoids of Q(4,7) ==
+[PASS] PG(4,7) has 2801 hyperplanes (projective non-zero linear functionals)   -> 2801
+[PASS] hyperplane-section sizes: 50 (elliptic Q^-(3,7)) 1176, 57 (tangent cone) 400, 64 (hyperbolic Q^+(3,7)) 1225   -> {50: 1176, 64: 1225, 57: 400}
+[PASS] the 1176 elliptic hyperplane sections are 1176 distinct 50-point sets   -> 1176
+[PASS] every one of the 1176 elliptic hyperplane sections is a 1-ovoid ({1:400})
+[PASS] the unique A-invariant 1-ovoid is the elliptic section z=0 = orbits {0,3,4} (size 2+24+24=50)   -> [[0, 0, 0, 0, 1]]
+[PASS] the z=0 section equals the union of A-orbits 0,3,4 and is A-invariant
+[PASS] no two distinct classical elliptic ovoids are disjoint (no union-of-two-ovoids m=2)   -> min intersection 1
+  M2_extra_not_FMX2p1 vs 1176 elliptic ovoids: |cap| hist {3: 8, 10: 105, 17: 684, 24: 349, 31: 24, 38: 6}
+  M3_extra_not_FMX2p1 vs 1176 elliptic ovoids: |cap| hist {3: 8, 10: 105, 17: 684, 24: 349, 31: 24, 38: 6}
+  M1_FMX_a6 vs 1176 elliptic ovoids: |cap| hist {3: 8, 10: 105, 17: 684, 24: 349, 31: 24, 38: 6}
+  M0_FMX_a1_tracked vs 1176 elliptic ovoids: |cap| hist {3: 8, 10: 105, 17: 684, 24: 349, 31: 24, 38: 6}
+[PASS] for each A-invariant M3: elliptic ovoid intersections are 3 mod 7 only, never 0 or 50
+[PASS] no classical elliptic ovoid is contained in or disjoint from any A-invariant 3-ovoid
+[PASS] no M3/elliptic-ovoid pair yields a constant k_L, hence no m2/m4 from these pairs
+
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-fmx96-invariant-20261226\output\fmx96_census.json (254564 bytes)
+checks: 57/57 passed
+census counts m=0..8: [1, 1, 0, 4, 0, 4, 0, 1, 1]
+timings: {'geometry_s': 0.719, 'group_orbits_s': 1.465, 'enumeration_s': 0.239, 'milp_crosscheck_s': 0.033, 'fmx_sweep_s': 0.252, 'm3_pairs_s': 0.019, 'elliptic_ovoids_s': 3.723, 'elliptic_pairwise_s': 0.631, 'total_s': 6.56}
+ALL CHECKS PASSED

@@ -1,0 +1,92 @@
+{
+ "matrix": [
+  [
+   0,
+   0,
+   6,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   6
+  ],
+  [
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0
+  ]
+ ],
+ "matrix_order": 4,
+ "projective_order": 2,
+ "fixed_lines": [
+  180,
+  186,
+  223,
+  241,
+  272,
+  290,
+  327,
+  333
+ ],
+ "fixed_lines_selected": 0,
+ "pairs_under_involution": 100,
+ "invariant": true,
+ "parent_size": 200,
+ "loads_C": {
+  "4": 400
+ },
+ "loads_complement_D": {
+  "4": 400
+ },
+ "overlap_C_Y0": 59,
+ "overlap_D_Y0": 41,
+ "graph_C": {
+  "0": 332,
+  "1": 2034,
+  "2": 4493,
+  "3": 5256,
+  "4": 3636,
+  "5": 1442,
+  "6": 291,
+  "7": 16
+ },
+ "graph_D": {
+  "0": 301,
+  "1": 1992,
+  "2": 4651,
+  "3": 5282,
+  "4": 3489,
+  "5": 1428,
+  "6": 335,
+  "7": 22
+ },
+ "graph_C_new_vs_K3310_and_36_p5_profiles": true,
+ "split_C": {
+  "highs_status": 2,
+  "highs": "infeasible",
+  "cadical_sat": false,
+  "cnf_variables": 200,
+  "cnf_clauses": 4000
+ },
+ "split_D": {
+  "highs_status": 2,
+  "highs": "infeasible",
+  "cadical_sat": false,
+  "cnf_variables": 200,
+  "cnf_clauses": 4000
+ },
+ "swapped_half_CNF": {
+  "sat": false,
+  "variables": 100,
+  "clauses": 4000
+ }
+}

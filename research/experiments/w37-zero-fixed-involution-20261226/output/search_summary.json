@@ -1,0 +1,55 @@
+[
+ {
+  "name": "B_pseudo",
+  "projective_order": 2,
+  "nvars": 204,
+  "fixed_line_orbits_forced_zero": 8,
+  "free_pair_orbits": 196,
+  "status": "optimal",
+  "valid_parent": true,
+  "parent_size": 200,
+  "loads": {"4": 400},
+  "wall_s": 6.58
+ },
+ {
+  "name": "A_inner_diag_a",
+  "projective_order": 2,
+  "nvars": 232,
+  "fixed_line_orbits_forced_zero": 64,
+  "free_pair_orbits": 168,
+  "status": "root_contradiction",
+  "valid_parent": false,
+  "wall_s": 6.97
+ },
+ {
+  "name": "A_inner_diag_b",
+  "projective_order": 2,
+  "nvars": 232,
+  "fixed_line_orbits_forced_zero": 64,
+  "free_pair_orbits": 168,
+  "status": "root_contradiction",
+  "valid_parent": false,
+  "wall_s": 6.85
+ },
+ {
+  "name": "C_outer",
+  "projective_order": 2,
+  "nvars": 205,
+  "fixed_line_orbits_forced_zero": 10,
+  "free_pair_orbits": 195,
+  "status": "limit",
+  "valid_parent": null,
+  "wall_s": 126.64,
+  "time_limit_s": 120
+ },
+ {
+  "name": "D_class4",
+  "projective_order": 2,
+  "nvars": 225,
+  "fixed_line_orbits_forced_zero": 50,
+  "free_pair_orbits": 175,
+  "status": "infeasible",
+  "valid_parent": false,
+  "wall_s": 47.19
+ }
+]

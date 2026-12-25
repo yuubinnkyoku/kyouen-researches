@@ -1,0 +1,22 @@
+{
+ "cell": "C_outer",
+ "n_tested": 12,
+ "n_enumerated_C": 12,
+ "n_extra_complements": 0,
+ "all_tested_complements_also_tested": true,
+ "highs_status_counts": {
+  "infeasible": 12
+ },
+ "cadical_status_counts": {
+  "sat": 0,
+  "unsat": 12
+ },
+ "n_splits_found": 0,
+ "n_solver_disagreements": 0,
+ "max_highs_seconds": 0.1446,
+ "max_cadical_seconds": 0.0219,
+ "split_witnesses": [],
+ "candidates": [],
+ "wall_s": 7.95,
+ "detail_artifact": "output/C_outer_milp_splits_detail.tsv.gz"
+}

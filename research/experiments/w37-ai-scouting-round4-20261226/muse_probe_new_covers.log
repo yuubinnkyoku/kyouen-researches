@@ -1,0 +1,28 @@
+=== B_pseudo keys= ['cell', 'matrix', 'variables', 'chosen_vars', 'lines', 'load_hist', 'overlapY0']
+ matrix= [[0, 0, 6, 0], [0, 0, 0, 6], [1, 0, 0, 0], [0, 1, 0, 0]]
+ len(lines)= 200 first= [0, 1, 4, 7, 8, 10, 11, 15]
+ chosen_vars type= <class 'list'> len= 102 sample= [0, 1, 4, 7, 9]
+ variables type= <class 'list'> len= 204 sample= [[0, 57], [1, 8]]
+ load_hist= {'4': 400} overlapY0= 58
+=== p3_00 keys= ['cell', 'matrix', 'variables', 'chosen_vars', 'lines', 'load_hist', 'overlapY0']
+ matrix= [[2, 0, 0, 0], [0, 2, 0, 0], [0, 0, 4, 0], [0, 0, 0, 4]]
+ len(lines)= 200 first= [0, 4, 6, 7, 11, 13, 14, 18]
+ chosen_vars type= <class 'list'> len= 68 sample= [0, 3, 6, 9, 11]
+ variables type= <class 'list'> len= 140 sample= [[0], [1]]
+ load_hist= {'4': 400} overlapY0= 57
+=== p3_01 keys= ['cell', 'matrix', 'variables', 'chosen_vars', 'lines', 'load_hist', 'overlapY0']
+ matrix= [[1, 0, 0, 0], [0, 2, 0, 0], [0, 0, 1, 0], [0, 0, 0, 4]]
+ len(lines)= 200 first= [1, 2, 4, 7, 8, 9, 10, 12]
+ chosen_vars type= <class 'list'> len= 72 sample= [1, 2, 4, 7, 8]
+ variables type= <class 'list'> len= 144 sample= [[0], [1]]
+ load_hist= {'4': 400} overlapY0= 51
+=== p5_02 keys= ['cell', 'matrix', 'variables', 'chosen_vars', 'lines', 'load_hist', 'overlapY0']
+ matrix= [[0, 0, 6, 1], [6, 6, 0, 6], [1, 0, 0, 0], [1, 1, 0, 0]]
+ len(lines)= 200 first= [0, 1, 4, 7, 8, 9, 14, 15]
+ chosen_vars type= <class 'list'> len= 40 sample= [0, 3, 6, 9, 10]
+ variables type= <class 'list'> len= 80 sample= [[0, 1, 14, 57, 399], [2, 13, 64, 228, 398]]
+ load_hist= {'4': 400} overlapY0= 56
+B_pseudo min/max line idx 0 397 unique 200
+p3_00 min/max line idx 0 397 unique 200
+p3_01 min/max line idx 1 399 unique 200
+p5_02 min/max line idx 0 399 unique 200

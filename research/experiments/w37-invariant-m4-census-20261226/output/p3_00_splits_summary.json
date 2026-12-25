@@ -1,0 +1,22 @@
+{
+ "cell": "p3_00",
+ "n_tested": 5366,
+ "n_enumerated_C": 2683,
+ "n_extra_complements": 2683,
+ "all_tested_complements_also_tested": true,
+ "highs_status_counts": {
+  "infeasible": 5366
+ },
+ "cadical_status_counts": {
+  "sat": 0,
+  "unsat": 5366
+ },
+ "n_splits_found": 0,
+ "n_solver_disagreements": 0,
+ "max_highs_seconds": 0.9271,
+ "max_cadical_seconds": 0.1953,
+ "split_witnesses": [],
+ "candidates": [],
+ "wall_s": 210.9,
+ "detail_artifact": "output/p3_00_splits_detail.tsv.gz"
+}

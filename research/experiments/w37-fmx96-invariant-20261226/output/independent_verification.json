@@ -1,0 +1,220 @@
+{
+ "meta": {
+  "title": "Self-contained independent re-derivation of w37-fmx96-invariant-20261226",
+  "date": "2026-12-26",
+  "imports_tracked_fmx": false,
+  "imports_fmx96_census": false,
+  "reads_census_output_only_for_comparison": "research\\experiments\\w37-fmx96-invariant-20261226\\output\\fmx96_census.json",
+  "script": "scripts/independent_verify.py",
+  "run": "python scripts/independent_verify.py"
+ },
+ "summary": {
+  "point_orbit_sizes": [
+   2,
+   6,
+   8,
+   24,
+   24,
+   24,
+   24,
+   48,
+   48,
+   48,
+   48,
+   48,
+   48
+  ],
+  "line_orbit_sizes": [
+   16,
+   48,
+   48,
+   96,
+   96,
+   96
+  ],
+  "census_counts_m0_to_m8": [
+   1,
+   1,
+   0,
+   4,
+   0,
+   4,
+   0,
+   1,
+   1
+  ],
+  "fmx_distinct_sets": 2,
+  "elliptic_ovoids": 1176,
+  "checks_total": 33,
+  "checks_failed": 0,
+  "all_checks_passed": true,
+  "time_s": 5.048
+ },
+ "checks": [
+  {
+   "name": "GF(49): t^2=3, Frobenius/norm y^8=u^2-3v^2 is multiplicative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "GF(49): norm is onto F7*, kernel size 8; 8 roots of w^8=1 and 8 roots of mu^8=-1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "|PG(4,7)| = 2801",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "|Q(4,7)|=400 and independent point order equals census point_list",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B(x,y)=f(x+y)-f(x)-f(y) on all 25 basis pairs and all 20*20 Q point pairs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "400 distinct Q-lines, each 8 points; matches census line_list as a set",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "each point on 8 lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "|H|=24 distinct matrices, H is a group subset of A",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "|A|=|<H,sigma,tau>|=96",
+   "ok": true,
+   "detail": "96"
+  },
+  {
+   "name": "A_f Gram matrix reproduces f on all 2801 PG points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "every one of the 96 matrices preserves the polar form (M^T A_f M=A_f)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all 96 are bijections of the 400 Q points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent point orbits equal census: weights [2,6,8,24^4,48^6] and exact orbit sets",
+   "ok": true,
+   "detail": "[2, 6, 8, 24, 24, 24, 24, 48, 48, 48, 48, 48, 48]"
+  },
+  {
+   "name": "all 96 act as bijections on the 400 lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent line orbit sizes equal census: [16,48,48,96,96,96]; exact orbit lists equal",
+   "ok": true,
+   "detail": "[16, 48, 48, 96, 96, 96]"
+  },
+  {
+   "name": "independent 6x13 orbit incidence matrix R equals census R",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent census counts m=0..8 = [1,1,0,4,0,4,0,1,1]",
+   "ok": true,
+   "detail": "[1, 1, 0, 4, 0, 4, 0, 1, 1]"
+  },
+  {
+   "name": "independent solution masks equal census masks for every m=0..8",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independently: m=2, m=4, m=6 have no A-invariant solutions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all 12 enumerated A-invariant solutions independently verify loads {m:400} and size 50m",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "four named census m3 objects re-verified: 150 coords, loads {3:400}, all 96 symmetries preserve",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tracked three_ovoid.json M equals M0_FMX_a1_tracked point set (150 normalized coordinates)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "four m3 masks are [2218,2250,2346,2378] with orbit sets [1,3,5,7,11],[1,3,6,7,11],[1,3,5,8,11],[1,3,6,8,11]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent FMX (2.1) sweep: all 32 admissible (a,d,mu) give 3-ovoids of size 150, loads {3:400}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "independent FMX sweep gives exactly 2 distinct sets: a=1 -> M0, a=-1 -> M1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "FMX sweep distinct masks are exactly the census masks 2346 and 2378",
+   "ok": true,
+   "detail": "[2346, 2378]"
+  },
+  {
+   "name": "all 6 pairs: independent k_L hist nonconstant and equal census; all 30 set-operation histograms nonconstant",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "2801 projective hyperplanes enumerated independently",
+   "ok": true,
+   "detail": "2801"
+  },
+  {
+   "name": "section sizes: 1176 elliptic (50), 400 tangent cones (57), 1225 hyperbolic (64)",
+   "ok": true,
+   "detail": "{50: 1176, 64: 1225, 57: 400}"
+  },
+  {
+   "name": "all 1176 size-50 hyperplane sections are distinct and every one is a 1-ovoid {1:400}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "the unique A-invariant elliptic ovoid is the z=0 section = union of orbits [0,3,4]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "all four M3: elliptic intersection sizes exactly {3,10,17,24,31,38} (3 mod 7), never 0 or 50",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pairwise elliptic intersections: {1:176400, 8:514500}; no disjoint pair",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}

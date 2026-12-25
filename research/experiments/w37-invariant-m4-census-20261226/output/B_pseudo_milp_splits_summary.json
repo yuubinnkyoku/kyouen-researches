@@ -1,0 +1,22 @@
+{
+ "cell": "B_pseudo",
+ "n_tested": 10,
+ "n_enumerated_C": 10,
+ "n_extra_complements": 0,
+ "all_tested_complements_also_tested": true,
+ "highs_status_counts": {
+  "infeasible": 10
+ },
+ "cadical_status_counts": {
+  "sat": 0,
+  "unsat": 10
+ },
+ "n_splits_found": 0,
+ "n_solver_disagreements": 0,
+ "max_highs_seconds": 0.0943,
+ "max_cadical_seconds": 0.0162,
+ "split_witnesses": [],
+ "candidates": [],
+ "wall_s": 5.46,
+ "detail_artifact": "output/B_pseudo_milp_splits_detail.tsv.gz"
+}

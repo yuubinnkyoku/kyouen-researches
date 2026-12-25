@@ -1,0 +1,8 @@
+GLOBAL closed union=27426, sources={'B_pseudo/milp': {'enumerated_or_discovered': 10, 'extra_complements': 0, 'closed': 10}, 'C_outer/milp': {'enumerated_or_discovered': 12, 'extra_complements': 0, 'closed': 12}, 'p3_00/c': {'enumerated_or_discovered': 2683, 'extra_complements': 2683, 'closed': 5366}, 'p3_01/c': {'enumerated_or_discovered': 10583, 'extra_complements': 10583, 'closed': 21166}, 'p5_02/c': {'enumerated_or_discovered': 872, 'extra_complements': 0, 'closed': 872}}, duplicate masks across sources=0
+    pair scan GLOBAL: 5/30 blocks nonconst=114074973 const={0: 4571, 1: 0, 2: 0, 3: 0} elapsed=20.6s
+    pair scan GLOBAL: 10/30 blocks nonconst=208926697 const={0: 9142, 1: 0, 2: 0, 3: 0} elapsed=22.2s
+    pair scan GLOBAL: 15/30 blocks nonconst=261164084 const={0: 9143, 1: 0, 2: 0, 3: 0} elapsed=30.5s
+    pair scan GLOBAL: 20/30 blocks nonconst=334272659 const={0: 13713, 1: 0, 2: 0, 3: 0} elapsed=32.7s
+    pair scan GLOBAL: 25/30 blocks nonconst=345557361 const={0: 13713, 1: 0, 2: 0, 3: 0} elapsed=33.8s
+    pair scan GLOBAL: 30/30 blocks nonconst=376065312 const={0: 13713, 1: 0, 2: 0, 3: 0} elapsed=35.2s
+GLOBAL DONE unique=27426 pairs=376079025 nonconst=376065312 const_counts={'0': 13713, '1': 0, '2': 0, '3': 0} r0_ok=True r1/2/3=0/0/0 candidates=0 wall=37.6s -> C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-invariant-m4-census-20261226\output\pair_analysis_global.json

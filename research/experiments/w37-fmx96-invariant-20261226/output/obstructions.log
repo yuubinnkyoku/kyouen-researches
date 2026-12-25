@@ -1,0 +1,36 @@
+[M2_extra_not_FMX2p1] contained_m1: a 1-ovoid (50 points) contained in M3: |O cap L|=1 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.08s)   CP-SAT: INFEASIBLE (0.031s)   both_infeasible=True
+[M2_extra_not_FMX2p1] contained_m2: a 2-ovoid (100 points) contained in M3: |Z cap L|=2 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.053s)   CP-SAT: INFEASIBLE (0.089s)   both_infeasible=True
+[M2_extra_not_FMX2p1] disjoint_m1: a 1-ovoid disjoint from M3: |O cap L|=1 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (1.866s)   CP-SAT: INFEASIBLE (0.102s)   both_infeasible=True
+[M2_extra_not_FMX2p1] disjoint_m3: a 3-ovoid disjoint from M3: |M' cap L|=3 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (5.067s)   CP-SAT: INFEASIBLE (0.365s)   both_infeasible=True
+[M3_extra_not_FMX2p1] contained_m1: a 1-ovoid (50 points) contained in M3: |O cap L|=1 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.064s)   CP-SAT: INFEASIBLE (0.014s)   both_infeasible=True
+[M3_extra_not_FMX2p1] contained_m2: a 2-ovoid (100 points) contained in M3: |Z cap L|=2 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.066s)   CP-SAT: INFEASIBLE (0.273s)   both_infeasible=True
+[M3_extra_not_FMX2p1] disjoint_m1: a 1-ovoid disjoint from M3: |O cap L|=1 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (2.217s)   CP-SAT: INFEASIBLE (0.093s)   both_infeasible=True
+[M3_extra_not_FMX2p1] disjoint_m3: a 3-ovoid disjoint from M3: |M' cap L|=3 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (4.847s)   CP-SAT: INFEASIBLE (0.63s)   both_infeasible=True
+[M1_FMX_a6] contained_m1: a 1-ovoid (50 points) contained in M3: |O cap L|=1 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.061s)   CP-SAT: INFEASIBLE (0.02s)   both_infeasible=True
+[M1_FMX_a6] contained_m2: a 2-ovoid (100 points) contained in M3: |Z cap L|=2 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.078s)   CP-SAT: INFEASIBLE (0.095s)   both_infeasible=True
+[M1_FMX_a6] disjoint_m1: a 1-ovoid disjoint from M3: |O cap L|=1 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (1.728s)   CP-SAT: INFEASIBLE (0.256s)   both_infeasible=True
+[M1_FMX_a6] disjoint_m3: a 3-ovoid disjoint from M3: |M' cap L|=3 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (3.831s)   CP-SAT: INFEASIBLE (0.366s)   both_infeasible=True
+[M0_FMX_a1_tracked] contained_m1: a 1-ovoid (50 points) contained in M3: |O cap L|=1 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.05s)   CP-SAT: INFEASIBLE (0.02s)   both_infeasible=True
+[M0_FMX_a1_tracked] contained_m2: a 2-ovoid (100 points) contained in M3: |Z cap L|=2 for every line  (vars=150, each line offers 3)
+    HiGHS: infeasible (0.085s)   CP-SAT: INFEASIBLE (0.172s)   both_infeasible=True
+[M0_FMX_a1_tracked] disjoint_m1: a 1-ovoid disjoint from M3: |O cap L|=1 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (2.503s)   CP-SAT: INFEASIBLE (0.09s)   both_infeasible=True
+[M0_FMX_a1_tracked] disjoint_m3: a 3-ovoid disjoint from M3: |M' cap L|=3 for every line  (vars=250, each line offers 5)
+    HiGHS: infeasible (2.807s)   CP-SAT: INFEASIBLE (0.652s)   both_infeasible=True
+
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-fmx96-invariant-20261226\output\obstructions.json (17945 bytes)
+summary: {'cells': 16, 'hiGHS_infeasible': 16, 'cpsat_infeasible': 16, 'both_infeasible': 16, 'witnesses_found': 0, 'any_limit_or_unknown': False}
+ALL 16 CELLS PROVED INFEASIBLE BY BOTH SOLVERS; 0 WITNESSES

@@ -1,0 +1,25 @@
+quotient_search: nvars=225 ncons=201 terms=1825 forced=0
+# quotient_search C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-invariant-m4-census-20261226\output\systems\D_class4_lines_m4.txt
+# options heur=file branch=subset varpick=first nu=0 node_cap=0 time_limit=600 max_solutions=0 check_state=0
+nvars 225
+ncons 201
+terms 1825
+status time_limit
+solutions 0
+nodes 23061590
+entries 75859968
+conflicts 52798377
+forced 1132421511
+dp_calls -558104597
+nu_applied 0
+choose_calls 23061590
+prop_deaths 52798377
+dp_deaths 0
+dead_single 0
+max_depth 32
+capped 0
+limited 0
+timeout 1
+elapsed_s 600.006186
+nodes_per_s 38436
+# INCOMPLETE: search stopped early (time_limit); solution count is a lower bound only

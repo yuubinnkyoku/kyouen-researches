@@ -1,0 +1,10 @@
+known records 48 keys sample dict_keys(['id', 'source', 'ok', 'verification', 'complement', 'canonical_lines_sorted', 'hash', 'is_known_singer_cover', 'is_complement_of_known_singer_cover', 's_invariant', 's_orbit_intersection_counts', 's_orbit_intersection_histogram', 'overlap_with_g_powers_C', 'overlap_with_g_powers_histogram', 's_stabilizer_exponents', 'overlaps_with_known12', 'overlaps_with_known12_sorted', 'overlaps_with_known12_histogram', 'overlap_with_known2', 'line_intersection_graph', 'split_milp_presolve_on', 'split_milp_presolve_off', 'split_sat_cadical195'])
+total known m4 sets 56
+--- brute force all Boolean functions of 4 new C covers
+patterns realized 16 ['0b0', '0b1', '0b10', '0b11', '0b100', '0b101', '0b110', '0b111', '0b1000', '0b1001', '0b1010', '0b1011', '0b1100', '0b1101', '0b1110', '0b1111']
+2-cover truth tables among functions of 4 new C: []
+--- MILP Boolean function over selected cover families
+[4newC] k=4 patterns=16 status=2 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_s t=None
+[4newC+4newD] k=8 patterns=16 status=2 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_s t=None
+[8new+known12] k=20 patterns=160 status=2 msg=The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_s t=None
+[all52known] k=56 patterns=400 status=1 msg=Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal t=None

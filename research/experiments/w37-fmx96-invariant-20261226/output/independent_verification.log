@@ -1,0 +1,48 @@
+== independent geometry ==
+[PASS] GF(49): t^2=3, Frobenius/norm y^8=u^2-3v^2 is multiplicative
+[PASS] GF(49): norm is onto F7*, kernel size 8; 8 roots of w^8=1 and 8 roots of mu^8=-1
+[PASS] |PG(4,7)| = 2801
+[PASS] |Q(4,7)|=400 and independent point order equals census point_list
+[PASS] B(x,y)=f(x+y)-f(x)-f(y) on all 25 basis pairs and all 20*20 Q point pairs
+[PASS] 400 distinct Q-lines, each 8 points; matches census line_list as a set
+[PASS] each point on 8 lines
+
+== independent group ==
+[PASS] |H|=24 distinct matrices, H is a group subset of A
+[PASS] |A|=|<H,sigma,tau>|=96   -> 96
+[PASS] A_f Gram matrix reproduces f on all 2801 PG points
+[PASS] every one of the 96 matrices preserves the polar form (M^T A_f M=A_f)
+[PASS] all 96 are bijections of the 400 Q points
+[PASS] independent point orbits equal census: weights [2,6,8,24^4,48^6] and exact orbit sets   -> [2, 6, 8, 24, 24, 24, 24, 48, 48, 48, 48, 48, 48]
+[PASS] all 96 act as bijections on the 400 lines
+[PASS] independent line orbit sizes equal census: [16,48,48,96,96,96]; exact orbit lists equal   -> [16, 48, 48, 96, 96, 96]
+[PASS] independent 6x13 orbit incidence matrix R equals census R
+
+== independent exhaustive census ==
+[PASS] independent census counts m=0..8 = [1,1,0,4,0,4,0,1,1]   -> [1, 1, 0, 4, 0, 4, 0, 1, 1]
+[PASS] independent solution masks equal census masks for every m=0..8
+[PASS] independently: m=2, m=4, m=6 have no A-invariant solutions
+[PASS] all 12 enumerated A-invariant solutions independently verify loads {m:400} and size 50m
+
+== explicit m3 sets, tracked M and FMX sweep ==
+[PASS] four named census m3 objects re-verified: 150 coords, loads {3:400}, all 96 symmetries preserve
+[PASS] tracked three_ovoid.json M equals M0_FMX_a1_tracked point set (150 normalized coordinates)
+[PASS] four m3 masks are [2218,2250,2346,2378] with orbit sets [1,3,5,7,11],[1,3,6,7,11],[1,3,5,8,11],[1,3,6,8,11]
+[PASS] independent FMX (2.1) sweep: all 32 admissible (a,d,mu) give 3-ovoids of size 150, loads {3:400}
+[PASS] independent FMX sweep gives exactly 2 distinct sets: a=1 -> M0, a=-1 -> M1
+[PASS] FMX sweep distinct masks are exactly the census masks 2346 and 2378   -> [2346, 2378]
+
+== independent pairwise m3 overlaps ==
+[PASS] all 6 pairs: independent k_L hist nonconstant and equal census; all 30 set-operation histograms nonconstant
+
+== independent elliptic-ovoid census ==
+[PASS] 2801 projective hyperplanes enumerated independently   -> 2801
+[PASS] section sizes: 1176 elliptic (50), 400 tangent cones (57), 1225 hyperbolic (64)   -> {50: 1176, 64: 1225, 57: 400}
+[PASS] all 1176 size-50 hyperplane sections are distinct and every one is a 1-ovoid {1:400}
+[PASS] the unique A-invariant elliptic ovoid is the z=0 section = union of orbits [0,3,4]
+[PASS] all four M3: elliptic intersection sizes exactly {3,10,17,24,31,38} (3 mod 7), never 0 or 50
+[PASS] pairwise elliptic intersections: {1:176400, 8:514500}; no disjoint pair
+
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\research\experiments\w37-fmx96-invariant-20261226\output\independent_verification.json (5293 bytes)
+checks: 33/33 passed; time 5.048s
+ALL INDEPENDENT CHECKS PASSED
