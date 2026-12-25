@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0320z-oddq-grid-kernel-structure
 session: 2026-12-25 0320z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3237]
 ---
@@ -44,3 +44,13 @@ C_r = cyclic_{n_r}(g_r) のとき、grid積和写像 μ のカーネルは
   claim OPEN 中（gcd 境界系・本件とは対象が異なるため重複なし）。
 - 本件は K3232 の open_questions に明記された「k ≥ 3 カーネルの符号構造」で、
   2026-12-25 03:16Z 時点の claims 一覧で他セッションの claim はなし。
+
+## CLOSE（2026-12-25 0320z セッション・出版コミット 050cb32d）
+
+- fetch-back verified 9/9 byte-exact（README・MANIFEST×2・script・JSON・log・
+  K item・claim・log、すべて publish コミット時点と一致）。
+- kit 再実行 ALL PASS・決定的（2156/2156 組・JSON byte-identical・RREF修正済み）。
+- 証明 Lemma 1-6（座標局所化・像イデアル鎖・ペアカーネル単一ジョルダン塊・
+  星分解・互いに素性による min≤1 崩壊・偶パリティ all-ones 選択）レビュー済み。
+- 11×11 UNKNOWN 不変・verdicts 不消費（repo checkout なし・check.py/build.py
+  未実施の慣例開示は README・K item に明記済み）。
