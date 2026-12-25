@@ -1,0 +1,57 @@
+{
+ "checks": {
+  "arithmetic": {
+   "detail": [
+    "n=2: |Aut| = 24^2*2! = 1152, #full = 6*24^1*1! = 144, #full*4n = |Aut| ok = True",
+    "n=3: |Aut| = 24^3*3! = 82944, #full = 6*24^2*2! = 6912, #full*4n = |Aut| ok = True",
+    "n=4: |Aut| = 24^4*4! = 7962624, #full = 6*24^3*3! = 497664, #full*4n = |Aut| ok = True",
+    "n=5: |Aut| = 24^5*5! = 955514880, #full = 6*24^4*4! = 47775744, #full*4n = |Aut| ok = True",
+    "n=6: |Aut| = 24^6*6! = 137594142720, #full = 6*24^5*5! = 5733089280, #full*4n = |Aut| ok = True",
+    "n=7: |Aut| = 24^7*7! = 23115815976960, #full = 6*24^6*6! = 825564856320, #full*4n = |Aut| ok = True",
+    "n=8: |Aut| = 24^8*8! = 4438236667576320, #full = 6*24^7*7! = 138694895861760, #full*4n = |Aut| ok = True",
+    "criterion sample n=3 (4 tau x 8^3 sigs): violations = 0, fulls = 144 (full ⟺ tau n-cycle and cycle product 4-cycle)"
+   ],
+   "ok": true
+  },
+  "regressions": {
+   "detail": [
+    "K3281: COR-E2E2N（スライス定数・Aut = S_4 wreath S_n）の #full 閉式・単一類・符号を確定（K3281 open question の S_4 wreath S_n #full を解決）",
+    "K3279/K3280: N = 4n 偶なので full は全て奇置換で R(Aut cap A_{4n}) = empty（THM-PRODA-R「生存 ⟺ coprime ∧ 両奇」と整合・E_2 因子族は N 偶で A 内生存不可）",
+    "K3297: merged open 2 の E_2 x E_2 x E_n 境界族の full 計数まで完了"
+   ],
+   "ok": true
+  },
+  "rep222": {
+   "detail": [
+    "(2,2,2): repetition code, |Aut| = |S_8| = 40320, #full 8-cycles = 5040 (= 7! = 5040), all odd = True, single class = True"
+   ],
+   "ok": true
+  },
+  "wreath22": {
+   "detail": [
+    "S_4 wreath S_2: |G| = 1152 (= 24^2*2), #full 8-cycles = 144 (= 6*24*1 = 144), all odd = True, |C(c)| = 8 (= 4n = 8), single class = True"
+   ],
+   "ok": true
+  },
+  "wreath33": {
+   "detail": [
+    "S_4 wreath S_3: |G| = 82944 (= 24^3*6), #full 12-cycles = 6912 (= 6*24^2*2 = 6912), all odd = True, |C(c)| = 12 (= 4n = 12), single class = True (orbit = 6912)"
+   ],
+   "ok": true
+  }
+ },
+ "meta": {
+  "claims": [
+   "THM-E2E2N-FULL"
+  ],
+  "deterministic": true,
+  "kit": "e2e2n-full-2030z-20261225",
+  "stdlib_only": true,
+  "verifier": "scripts/verify_e22.py"
+ },
+ "summary": {
+  "all_pass": true,
+  "n_checks": 5,
+  "n_pass": 5
+ }
+}
