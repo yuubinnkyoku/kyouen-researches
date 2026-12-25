@@ -32,3 +32,16 @@ claim (1949z): class-12146 battery — u62-band viable_rank 164 =
   triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+closure (2355z session, 2026-12-25; orphan takeover lineage after the
+1830z/1725z host losses and the ~22:43Z/~23:44Z resets): 62/62
+terminal, no WIN row - 61 LOSS(2) @15M + 1 INDET@30M (368339: gate
+pp1-pp4 + battery b1-b4 all INDET node-exact 15M/30M, third A/B and
+escalated A30/B30 @30M pair-identical INDET runlimit:cap 30,000,001 /
+ttHits 15,343,023 / ttOverwrites 25,805,688, legal 102,
+third-INDET-at-gate-cap-escalated-30M note, 60M-lane candidate per
+the 274934 precedent). k18cal START (00:04:18Z) + END (00:33:53Z)
+pins matched; merged raws 252 gate / 126 third rows;
+costchild-verdict 62 rows 0 mismatches; fixed audit 62/62 PASS.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.
