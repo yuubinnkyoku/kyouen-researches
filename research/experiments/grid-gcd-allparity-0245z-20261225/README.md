@@ -1,1 +1,249 @@
-IyBQYXJpdHktZnJlZSAyLWZhY3RvciBncmlkIGdjZCBjbGFzc2lmaWNhdGlvbiAoSzMyMzQpCgpTZXNzaW9uOiAwMjQ1eiBmYXN0bGFuZSwgMjAyNi0xMi0yNS4gS25vd2xlZGdlIGl0ZW06ICoqSzMyMzQqKi4KQ29tcGFuaW9uIGtpdCBvZiB0aGUgc2FtZSBzZXNzaW9uOiBgZ3JpZDMtZ2NkLWszYCAoSzMyMzUsIGsgPSAzKS4KClRoaXMgY2xvc2VzIHRoZSAiZXZlbi1pbmNsdWRpbmcgZ2VuZXJhbCBjbGFzc2lmaWNhdGlvbiIgbGVmdCBvcGVuIGJ5CkszMjMzOiBmb3IgQUxMIG0sIG4gPj0gMywgYW55IHBhcml0eSwgdGhlIDItZmFjdG9yIGdyaWQgaXMKY3ljbGljLWVxdWl2YWxlbnQgZXhhY3RseSB3aGVuIGdjZChtLCBuKSA9IDEsIGFuZCBpdHMgYXV0b21vcnBoaXNtCmdyb3VwIGlzIGZ1bGx5IGRldGVybWluZWQuIE5ldyBzdWItcmVzdWx0cyBhbG9uZyB0aGUgd2F5OiB0aGUKVjQtZmxpcCBmYW1pbHkgKGZhY3RvciA0IGFkbWl0cyBwZXItY29sdW1uIGludm9sdXRpdmUgcm93IG1peGluZyksCnRoZSBpZGVudGlmaWNhdGlvbiBncmlkKEVfNCwgRV80KSA9IFJNKDEsNCkgd2l0aCBBdXQgPSBBR0woNCwyKSwgYW5kCnRoZSBjb3JyZWN0aW9uIG9mIEszMjMzJ3MgKDYsOCkvKDQsMTIpIGVudW1lcmF0aW9uIGluZmVhc2liaWxpdHkKKHheNDggKyAxIGhhcyBzbyBmZXcgZGl2aXNvcnMgdGhhdCBvbmx5IDYgcmVzcC4gNyBjYW5kaWRhdGUgY29kZXMKZXhpc3Q7IHRoZSB3ZWlnaHQtZGlzdHJpYnV0aW9uIHJvdXRlIGNsb3NlcyB0aGVtIGluc3RhbnRseSkuCgpWZXJpZmllcnM6IGBzY3JpcHRzL2dyaWRfZ2NkX2FsbHBhcml0eV92ZXJpZnkucHlgIChTMS1TMTEsIHN0ZGxpYgpvbmx5LCBkZXRlcm1pbmlzdGljLCB+MTcwIHMsIGV4aXQgMCBpZmYgQUxMIFBBU1MpLiBPdXRwdXRzOgpgb3V0cHV0cy9ncmlkX2djZF9hbGxwYXJpdHlfdmVyaWZ5Lmpzb25gLCBgb3V0cHV0cy9ydW4ubG9nYC4KCiMjIFNldHVwCgpFX24gPSBldmVuLXdlaWdodCBjb2RlIChkaW0gbi0xKS4gQ2VsbHMgPSBbbV0geCBbbl0sIE4gPSBtbi4KCi0gKipncmlkKiogRyA9IGdyaWQoRV9tLCBFX24pID0ge3YgKHgpIDEgKyAxICh4KSB3IDogdiBpbiBFX20sIHcgaW4gRV9ufSwKICBzcGFubmVkIGJ5IHRoZSB0d28tcm93LXNsaWNlIHdvcmRzIFJfezAsYX0gPSByb3dfMCArIHJvd19hCiAgKGEgPSAxLi5tLTEpIGFuZCB0aGUgdHdvLWNvbHVtbi1zbGljZSB3b3JkcyBDX3swLGJ9IChiID0gMS4ubi0xKS4KICBkaW0gRyA9IG0gKyBuIC0gMiAtIFttIGV2ZW5dW24gZXZlbl06IHdoZW4gbSwgbiBhcmUgYm90aCBldmVuIHRoZQogIHN1bSBvZiBBTEwgbStuLTIgZ2VuZXJhdG9ycyBpcyAwIChvbmUgcmVsYXRpb24pLCBlLmcuIGRpbSBHKDQsNCkgPSA1LAogIGRpbSBHKDYsOCkgPSAxMS4gW1MxXQotICoqSCoqID0gR15wZXJwID0ge3ggOiBhbGwgcm93IHN1bXMgc2hhcmUgb25lIHBhcml0eSBBTkQgYWxsIGNvbHVtbgogIHN1bXMgc2hhcmUgb25lIHBhcml0eX0gKHVudG91Y2hlZCByb3dzL2NvbHVtbnMgaW5jbHVkZWQsIHBhcml0eQogIHNlbnNlOyBmb3IgbSwgbiBib3RoIG9kZCB0aGlzIGlzIHRoZSBmYW1pbGlhciAiZXF1YWwgc3VtcyIgc3BhY2UsCiAgYW5kIEggPSBaICgrKSBzcGFue0p9IHdpdGggWiA9IHplcm8tcGFyaXR5IHNwYWNlKS4gW1MxXQotICoqSioqID0gYWxsLW9uZXMgd29yZC4gSiBpbiBHIGlmZiBtIG9yIG4gaXMgZXZlbjsgSiBpbiBaIGlmZiBib3RoCiAgZXZlbi4gW1MxXQoKQ3ljbGljLWVxdWl2YWxlbmNlIG9mIEcgbWVhbnM6IHNvbWUgY29vcmRpbmF0ZSBwZXJtdXRhdGlvbiBwaSB3aXRoCnBpKEcpID0gRyBpcyBhIHNpbmdsZSBOLWN5Y2xlICh0aGVuIHJlbGFiZWxpbmcgYnkgcGkgdHVybnMgRyBpbnRvIGEKc2hpZnQtaW52YXJpYW50LCBoZW5jZSBjeWNsaWMsIGNvZGU7IGNvbnZlcnNlbHkgYSBjeWNsaWMgY29kZSdzCnN0YW5kYXJkIHNoaWZ0IGlzIGFuIE4tY3ljbGUgaW4gQXV0KS4gU28gdGhlIHRoZW9yZW0gaXMgYSBzdGF0ZW1lbnQKYWJvdXQgTi1jeWNsZXMgaW4gQXV0KEcpID0gQXV0KEgpLgoKIyMgTWFpbiB0aGVvcmVtIChLMzIzNCwgcHJvdmVkKQoKKiooVCkqKiBGb3IgYWxsIG0sIG4gPj0gMywgYW55IHBhcml0eToKCiAgICBncmlkKEVfbSwgRV9uKSBpcyBjeWNsaWMtZXF1aXZhbGVudCAgPD0+ICBnY2QobSwgbikgPSAxLgoKTW9yZW92ZXIgQXV0KGdyaWQoRV9tLCBFX24pKSBpczoKCnwgY2FzZSB8IEF1dCB8CnwtLS18LS0tfAp8IG0sIG4gPj0gNSwgbSAhPSBuIHwgU19tIHggU19uIHwKfCBtID0gbiA+PSA1IHwgKFNfbSB4IFNfbSkgOiBDXzIgKHRyYW5zcG9zZSkgfAp8IG0gPSAzLCBuID49IDUgKG9yIHRyYW5zcG9zZWQpIHwgU18zIHggU19uIHwKfCBtID0gbiA9IDMgfCAoU18zIHggU18zKSA6IENfMiwgb3JkZXIgNzIgW0szMjMzXSB8Cnwge20sIG59ID0gezMsIDR9IHwgU18zIHggU180IHdpdGggVjQtZmxpcCBmYW1pbHksIG9yZGVyIDIzMDQgfAp8IG0gPSA0LCBuID49IDUgKG9yIHRyYW5zcG9zZWQpIHwgU180IHggU19uIHdpdGggVjQtZmxpcCBmYW1pbHksIG9yZGVyIDYqbiEqNF5uIChuIG9kZCksIDYqbiEqMl4oMm4tMikgKG4gZXZlbikgfAp8IG0gPSBuID0gNCB8IGdyaWQoNCw0KSA9IFJNKDEsNCksIEF1dCA9IEFHTCg0LDIpIHwKCiMjIFByb29mCgoqKkxlbW1hIDEgKGR1YWwsIGFsbCBwYXJpdGllcykuKiogSCA9IEdecGVycCB3aXRoIHRoZSBwYXJpdHkKY2hhcmFjdGVyaXphdGlvbiBhYm92ZSwgZGltIEggPSBOIC0gZGltIEcgaW4gZXZlcnkgcGFyaXR5IGNsYXNzLCBhbmQKdGhlIEotZmFjdHMgaG9sZC4gKlByb29mLiogeCBwZXJwIHYgKHgpIDEgZm9yIGFsbCB2IGluIEVfbSBpZmYgdGhlCnJvdy1zdW0gdmVjdG9yIG9mIHggbGllcyBpbiBFX21ecGVycCA9IHNwYW57MV9tfSwgaS5lLiBhbGwgcm93IHN1bXMKaGF2ZSBvbmUgY29tbW9uIHBhcml0eTsgc2FtZSBmb3IgY29sdW1ucy4gVGhlIGNvbnN0cmFpbnQgZnVuY3Rpb25hbHMKZl9pID0gcm93c3VtX2kgKyByb3dzdW1fMCAoaSA+PSAxKSBhbmQgZ19qID0gY29sc3VtX2ogKyBjb2xzdW1fMAooaiA+PSAxKSBhcmUgaW5kZXBlbmRlbnQgdW5sZXNzIG0sIG4gYXJlIGJvdGggZXZlbiwgaW4gd2hpY2ggY2FzZQpleGFjdGx5IG9uZSByZWxhdGlvbiAoc3VtIG9mIGFsbCBmX2kgPSBzdW0gb2YgYWxsIGdfaiA9IHRvdGFsKSBleGlzdHM7CnRoaXMgbWF0Y2hlcyBkaW0gRyBwZXIgcGFyaXR5LiBKIGluIEcgaWZmIG0gb3IgbiBldmVuIChKID0gc3VtIG9mIGFsbApyb3cgc2xpY2VzIHdoZW4gbSBldmVuLCBldGMuKTsgSiBpbiBaIGlmZiBib3RoIGV2ZW4uIE1hY2hpbmUtY2hlY2tlZApmb3IgYWxsIDMgPD0gbSwgbiA8PSA4IHBsdXMgbGFyZ2VyIHBhaXJzLiBbUzFdIFFFRAoKKipMZW1tYSAyICh3ZWlnaHQtNCB3b3JkcyBvZiBIKS4qKiBGb3IgbSwgbiA+PSAzIHRoZSB3ZWlnaHQtNCB3b3JkcwpvZiBIIGFyZSBleGFjdGx5OiBzcXVhcmVzIChhbHdheXMpOyAiMisyLWgiIHdvcmRzICgyIGNlbGxzIGluIG9uZSByb3csCjIgaW4gYW5vdGhlciwgZm91ciBkaXN0aW5jdCBjb2x1bW5zKSBhbmQgNC1pbi1yb3cgd29yZHMgaWZmIG4gPSA0OwoyKzItdiBhbmQgNC1pbi1jb2wgaWZmIG0gPSA0OyBwZXJtdXRhdGlvbiB3b3JkcyAoNCBkaXN0aW5jdCByb3dzIGFuZApjb2x1bW5zKSBpZmYgKG0sIG4pID0gKDQsIDQpLiBUaGVyZSBhcmUgTk8gMysxIHdvcmRzLiAqUHJvb2YuKiBBCndlaWdodC00IHdvcmQncyBwZXItYXhpcyB2YWx1ZSBjb3VudHMgbXVzdCBhbGwgc2hhcmUgYSBwYXJpdHkKKExlbW1hIDEpOyBhbiBvZGQgY291bnQgd291bGQgZm9yY2UgQUxMIG5fciA+PSAzIGh5cGVycGxhbmUgY291bnRzCm9kZCwgaW1wb3NzaWJsZSBmb3IgdG90YWwgNCwgc28gcGVyIGF4aXMgdGhlIHBhdHRlcm4gaXMgWzRdIG9yIFsyLDJdLgpTcXVhcmVzIGNvbWUgZnJvbSBbMiwyXSBvbiBib3RoIGF4ZXM7IGEgWzRdIHJvdy1wYXR0ZXJuIGZvcmNlcyB0aGUKY29sdW1uIHBhdHRlcm4gWzEsMSwxLDFdLCBhZG1pc3NpYmxlIG9ubHkgd2hlbiBuID0gNCAoYWxsIGNvbHVtbnMKdG91Y2hlZCk7IGNvbWJpbmluZyBbNF0gYW5kIFsyLDJdIGFjcm9zcyB0aGUgdHdvIGF4ZXMgZ2l2ZXMgZXhhY3RseQp0aGUgMisyLWgvNC1pbi1yb3cgZmFtaWxpZXMgaWZmIG4gPSA0IChhbmQgc3ltbWV0cmljYWxseSBtID0gNCk7Cls0XStbNF0gZ2l2ZXMgNC1pbi1yb3cgQU5EIDQtaW4tY29sIG9ubHkgYXQgKDQsNCksIHdoaWNoIGlzIGFsc28Kd2hlbiB0aGUgcGVybXV0YXRpb24gd29yZHMgKGFsbCBjb3VudHMgMSBvbiBib3RoIGF4ZXMpIGVudGVyLgpGdWxsIGJydXRlIGZvcmNlIGZvciAzIDw9IG0gPD0gbiA8PSA4LCBOIDw9IDY0IGNvbmZpcm1zIG5vdGhpbmcgZWxzZQpleGlzdHMuIFtTMl0gUUVECgoqKkxlbW1hIDMgKHBhaXIgY291bnRzKS4qKiBGb3IgdHdvIGNlbGxzIHggIT0geSBsZXQgYyh4LCB5KSA9IG51bWJlcgpvZiB3ZWlnaHQtNCBILXdvcmRzIGNvbnRhaW5pbmcgYm90aC4gVGhlbiwgd3JpdGluZyBBID0gc2FtZS1yb3csCkIgPSBzYW1lLWNvbHVtbiwgRCA9IGRpZmZlcmluZyBpbiBib3RoIGNvb3JkaW5hdGVzOgoKLSBnZW5lcmljICg0IG5vdCBpbiB7bSwgbn0pOiAoQSwgQiwgRCkgPSAobS0xLCBuLTEsIDEpOwotIG4gPSA0LCBtICE9IDQ6ICgybS0xLCAzLCAzKTsKLSBtID0gNCwgbiAhPSA0OiAoMywgMm4tMSwgMyk7Ci0gKDQsIDQpOiAoNywgNywgNykuCgoqUHJvb2YuKiBDb3VudCB0aGUgTGVtbWEtMiB3b3JkcyBjb250YWluaW5nIHRoZSBwYWlyIGluIGVhY2ggb2YgdGhlCnRocmVlIHBvc2l0aW9ucy4gQnJ1dGUgZm9yY2UgZm9yIDMgPD0gbSA8PSBuIDw9IDEyIHBsdXMgbGFyZ2VyIHBhaXJzCmNvbmZpcm1zIHRoZSBmb3JtdWxhcyBleGFjdGx5LiBbUzNdIFFFRAoKKipMZW1tYSA0IChkZWZpbmFiaWxpdHkgb2Ygcm93cy9jb2x1bW5zKS4qKiBBdXQoSCkgcHJlc2VydmVzIGMoeCwgeSksCmhlbmNlIHBlcm11dGVzIHRoZSBtYXhpbWFsIGNsaXF1ZXMgb2YgZWFjaCByZWxhdGlvbiAiYyA9IHZhbHVlIjoKCi0gZ2VuZXJpYyBtLCBuID49IDUgKGFsc28gezN9IHggWzUsIGluZikpOiB0aGUgdGhyZWUgdmFsdWVzIGFyZQogIHBhaXJ3aXNlIGRpc3RpbmN0IHVubGVzcyBtID0gbiwgc28gcm93cyBhbmQgY29sdW1ucyBhcmUgc2VwYXJhdGVseQogIGRlZmluYWJsZSAobSA9IG46IGRlZmluYWJsZSB1cCB0byB0aGUgdHJhbnNwb3NlKTsKLSBtID0gNCwgbiA+PSA1OiBjb2x1bW5zIGFyZSB0aGUgbWF4aW1hbCBjbGlxdWVzIG9mIGMgPSAybi0xICh0aGUKICB1bmlxdWUgbWF4aW11bSksIHNvIGV2ZXJ5IGF1dG9tb3JwaGlzbSBpcyBjb2x1bW53aXNlOgogIHBoaShpLCBqKSA9IChtdV9qKGkpLCBrYXBwYShqKSk7Ci0gezMsIDR9OiByb3dzIGFyZSB0aGUgbWF4aW1hbCBjbGlxdWVzIG9mIGMgPSA1ICh1bmlxdWUgbWF4aW11bSksIHNvCiAgZXZlcnkgYXV0b21vcnBoaXNtIGlzIHBoaShpLCBqKSA9IChyaG8oaSksIG51X2koaikpLgoKKlByb29mLiogYyBpcyBBdXQoSCktaW52YXJpYW50IGJlY2F1c2UgaXQgY291bnRzIHdlaWdodC00IHdvcmRzIG9mIEguCkNsaXF1ZXMgb2YgInNhbWUgcm93IiBhcmUgZXhhY3RseSByb3dzIChhIGNsaXF1ZSBpcyBwYWlyd2lzZSBzYW1lLXJvdyksCmFuZCB0aGUgdmFsdWUgaWRlbnRpZmljYXRpb25zIGZvbGxvdyBmcm9tIExlbW1hIDMuIFtTMywgUzEwYl0gUUVECgoqKkxlbW1hIDUgKFY0LWZsaXAgZmFtaWx5LCBmYWN0b3IgNCkuKiogTGV0ClY0ID0ge2lkLCAoMTIpKDM0KSwgKDEzKSgyNCksICgxNCkoMjMpfSA9IHtyaG8gaW4gU180IDogcmhvKFcpIGluCntXLCBXXmN9IGZvciBldmVyeSBldmVuLXNpemVkIFd9IFtTMTBhIGNsYXNzaWZpZXMgZXhhY3RseSB0aGVzZSBmb3VyXS4KCihhKSBGb3IgbSA9IDQsIG4gPj0gNTogYSBjb2x1bW53aXNlIHBoaSA9IChtdV9qLCBrYXBwYSkgbGllcyBpbiBBdXQKaWZmIG11X2ogPSByaG8gKiBsYW1iZGFfaiBmb3IgYSBTSU5HTEUgcmhvIGluIFNfNCBhbmQgbGFtYmRhX2ogaW4gVjQsCmFuZCAobiBldmVuKSB0aGUgbnVtYmVycyBvZiBjb2x1bW5zIGNhcnJ5aW5nIGVhY2ggb2YgdGhlIHRocmVlCm5vbi1pZGVudGl0eSBpbnZvbHV0aW9ucyBhcmUgY29uZ3J1ZW50IG1vZCAyLiBGb3IgbiBvZGQgdGhlcmUgaXMgbm8KcGFyaXR5IGNvbnN0cmFpbnQuCgooYikgRm9yIHszLCA0fTogcGhpID0gKHJobywgbnVfaSkgbGllcyBpbiBBdXQgaWZmIG51X2kgPSB0YXUqbGFtYmRhX2kKZm9yIGEgc2luZ2xlIHRhdSBpbiBTXzQgYW5kIGxhbWJkYV9pIGluIFY0IChubyBwYXJpdHkgY29uc3RyYWludCwKc2luY2UgdGhlIG0gPSAzIHNpZGUgaXMgb2RkKS4gfEF1dHwgPSAyMzA0IChleGFjdCBicnV0ZSBvdmVyIGFsbAo4Mjk0NCByb3ctcHJlc2VydmluZyBjYW5kaWRhdGVzKS4gW1MxMGJdCgoqUHJvb2Ygb2YgKGEpLiogcGhpIGluIEF1dCBpZmYgcGhpIG1hcHMgZXZlcnkgZ2VuZXJhdG9yIGludG8gRy4KcGhpKENfezAsYn0pID0gYSBjb2x1bW4gcmVsYWJlbGluZywgYWx3YXlzIGZpbmUuIENvbnNpZGVyClJfe2ksaSd9ID0gcm93cyB7aSwgaSd9LiBJdHMgaW1hZ2UgaXMgdGhlIHdvcmQKdycoeCwgaikgPSBbeCBpbiBtdV9qKHtpLCBpJ30pXS4gSWYgdycgaW4gRywgd3JpdGUgdycgPSB2ICh4KSAxICsKMSAoeCkgdzogcGVyIGNvbHVtbiBqIHRoZSBzdXBwb3J0IG9mIHcnKC4sIGopIGlzIHRoZSAyLXNldAptdV9qKHtpLCBpJ30pLCBzbyB2ICsgd19qIGlzIHRoZSBpbmRpY2F0b3Igb2YgdGhhdCAyLXNldDsgaGVuY2UgZm9yCmV2ZXJ5IGosIG11X2ooe2ksIGknfSkgaW4ge1MsIFNeY30gd2hlcmUgUyA9IHN1cHAodikgKHYgaGFzIHdlaWdodAoyLCBvciB3ZWlnaHQgMiBjb21wbGVtZW50KS4gSW4gcGFydGljdWxhciBtdV9qKHtpLGknfSkgaW4Ke211XzEoe2ksaSd9KSwgbXVfMSh7aSxpJ30pXmN9IGZvciBhbGwgcGFpcnMge2ksIGknfSwgc28KbXVfaiBtdV8xXnstMX0gbWFwcyBldmVyeSAyLXN1YnNldCB0byBpdHNlbGYgb3IgaXRzIGNvbXBsZW1lbnQ6CmJ5IHRoZSBTMTBhIGNsYXNzaWZpY2F0aW9uIG11X2ogbXVfMV57LTF9IGluIFY0LCBpLmUuIGFsbCBtdV9qIGxpZQppbiBvbmUgY29zZXQgcmhvKlY0LiBDb252ZXJzZWx5LCBpZiBtdV9qID0gcmhvKmxhbWJkYV9qIHdpdGgKbGFtYmRhX2ogaW4gVjQsIHRoZW4gcGhpKFJfe2ksaSd9KSA9IHNsaWNlX3tyaG97aSxpJ319ICsgMSAoeCkgRgp3aGVyZSBGID0ge2ogOiBsYW1iZGFfaiBmbGlwcyB7aSwgaSd9fTsgaGVyZSAxICh4KSBGID0gMV80ICh4KSBGCmxpZXMgaW4gRyBpZmYgKHYsIHcpID0gKDAsIEYpIHdvcmtzLCBpLmUuIEYgaW4gRV9uLCBvciB0aGUgc2hpZnRlZApkZWNvbXBvc2l0aW9uICgxXzQsIDFfbiArIEYpIHdvcmtzLCBwb3NzaWJsZSBleGFjdGx5IHdoZW4gbiBpcyBvZGQKKDFfbiArIEYgaW4gRV9uIGlmZiBuIC0gfEZ8IGV2ZW4pLiBGb3IgbiBldmVuIHdlIHRodXMgbmVlZCB8RnwgZXZlbgpmb3IgZXZlcnkgcGFpciB7aSwgaSd9OyB3cml0aW5nIGNfayA9IG51bWJlciBvZiBjb2x1bW5zIHdpdGgKbGFtYmRhX2ogPSBrLXRoIG5vbi1pZGVudGl0eSBpbnZvbHV0aW9uLCB0aGUgZmxpcCBzZXRzIGFyZSB0aGUKcGFpcndpc2Ugc3VtcyAoZS5nLiBGX3t7MCwyfX0gPSBjXzEgKyBjXzMgZXRjLiksIGFsbCBldmVuIGlmZgpjXzEgPSBjXzIgPSBjXzMgKG1vZCAyKS4gRm9yIG4gb2RkIGJvdGggcGFyaXRpZXMgb2YgfEZ8IGFyZQphYnNvcmJlZC4gVGhlIChyaG8sIGxhbWJkYSwga2FwcGEpIHBhcmFtZXRyaXphdGlvbiBpcyA0LXRvLTEKKChyaG8sIGxhbWJkYSkgYW5kIChyaG8qdiwgdl57LTF9IGxhbWJkYSkgZ2l2ZSB0aGUgc2FtZSBtYXA7Cm1hY2hpbmUtY2hlY2tlZDogMjQ1NzYgdHJpcGxlcyBnaXZlIDYxNDQgZGlzdGluY3QgbWFwcyBhdCAoNCw1KSksCnNvIHxBdXR8ID0gMjQgKiA0Xm4gKiBuISAvIDQgKG4gb2RkKSBhbmQgMjQgKiAyXigybi0yKSAqIG4hIC8gNAoobiBldmVuKS4gTWVtYmVyc2hpcCBwcmVkaWN0aW9ucyBhcmUgbWFjaGluZS1jaGVja2VkIGF0ICg0LDUpLAooNCw2KSwgKDQsNykgYW5kIHRoZSBmdWxsIFY0LWZhbWlseSBjZW5zdXMgaXMgRVhIQVVTVElWRSBhdCAoNCw1KQooMTAyNC8xMDI0IGluKSBhbmQgKDQsNikgKDEwMjQgb2YgNDA5NiBpbiwgZXhhY3RseSB0aGUgcGFyaXR5IHJ1bGUpOwpmb3IgbSBpbiB7MywgNSwgNn0gbm9udHJpdmlhbCBwZXItY29sdW1uIG1peGluZyBpcyBuZXZlciBpbiBBdXQKW1MxMGRdLCBzbyB0aGUgZmFtaWx5IGV4aXN0cyBwcmVjaXNlbHkgZm9yIGZhY3RvciA0OiBhIDItc3Vic2V0IGhhcwphIDItc3Vic2V0IGNvbXBsZW1lbnQgb25seSBhdCBzaXplIDQuIFFFRAoKKipMZW1tYSA2IChBdXQgYXNzZW1ibHkpLioqCgotIGdlbmVyaWMgbSwgbiA+PSA1LCBtICE9IG46IHJvd3MgYW5kIGNvbHVtbnMgYXJlIHNlcGFyYXRlbHkKICBkZWZpbmFibGUgKExlbW1hIDQpLCBzbyBBdXQgPSBTX20geCBTX24gKGJvdGggZmFjdG9ycyBjbGVhcmx5IGFjdCkuCi0gbSA9IG4gPj0gNTogZGVmaW5hYmxlIHVwIHRvIHRyYW5zcG9zZSwgYW5kIHRoZSB0cmFuc3Bvc2UgaXMgYW4KICBhdXRvbW9ycGhpc206IEF1dCA9IChTX20geCBTX20pIDogQ18yLgotIG0gPSAzLCBuID49IDU6IHZhbHVlcyAoMiwgbi0xLCAxKSBhcmUgZGlzdGluY3QsIEF1dCA9IFNfMyB4IFNfbi4KLSAoMywgMyk6IG9yZGVyIDcyIGJ5IGV4YWN0IGJydXRlIFtTNDsgSzMyMzNdLgotICgzLCA0KS8oNCwgMyk6IExlbW1hIDUoYik6IDIzMDQuCi0gbSA9IDQsIG4gPj0gNTogTGVtbWFzIDQgKyA1KGEpLgotICg0LCA0KTogaWRlbnRpZnkgaSBpbiBbNF0gd2l0aCBhIGluIEZfMl4yOyBFXzQgaXMgZXhhY3RseSB0aGUKICBhZmZpbmUgZnVuY3Rpb25zIG9mIGEsIHNvIEcgPSB7dihhKSArIHcoYil9ID0gc3BhbnsxLCBhXzEsIGFfMiwKICBiXzEsIGJfMn0gPSBSTSgxLCA0KSAoZGltIDUgPSA0ICsgNCAtIDM7IHRoZSBib3RoLWV2ZW4gcmVsYXRpb24gb2YKICBMZW1tYSAxKS4gV29yZC1zZXQgZXF1YWxpdHkgYW5kIHRoZSB3ZWlnaHQgZGlzdHJpYnV0aW9uCiAgezA6IDEsIDg6IDMwLCAxNjogMX0gYXJlIG1hY2hpbmUtY2hlY2tlZCBbUzddOyB0aGUgcGVybXV0YXRpb24KICBhdXRvbW9ycGhpc20gZ3JvdXAgb2YgUk0oMSw0KSBpcyBBR0woNCwgMikgKGFmZmluZSBmdW5jdGlvbnMKICBjb21wb3NlIHdpdGggYWZmaW5lIGJpamVjdGlvbnMpLCBvcmRlciAxNiAqIDIwMTYwLiBRRUQKCioqTGVtbWEgNyAoTi1jeWNsZSBkaWNob3RvbXkpLioqCgooPD0pIGdjZChtLCBuKSA9IDE6IHRoZSBDUlQgcmVsYWJlbGluZyAoaSwgaikgLT4gbippICsgaiBtb2QgbW4KY29uanVnYXRlcyBHIHRvIGEgc2hpZnQtaW52YXJpYW50IGNvZGU7IG1hY2hpbmUtY2hlY2tlZCBmb3IgY29wcmltZQpwYWlycyBvZiBhbGwgcGFyaXR5IGNsYXNzZXMuIFtTOV0KCig9PikgZ2NkKG0sIG4pID4gMTogbm8gZWxlbWVudCBvZiBBdXQgaXMgYW4gbW4tY3ljbGUuCgotIEdlbmVyaWMgQXV0ID0gKFNfbSB4IFNfbilbOkNfMl06IGEgcHVyZSAocmhvLCBrYXBwYSkgaXMgYSBzaW5nbGUKICBtbi1jeWNsZSBpZmYgcmhvLCBrYXBwYSBhcmUgZnVsbCBjeWNsZXMgYW5kIGxjbShtLCBuKSA9IG1uLCBpLmUuCiAgZ2NkID0gMSBbUzY6IGNlbnN1cyArIG9yYml0LWNvdW50IGZvcm11bGEgc3VtIGdjZChjLGQpXTsgYQogIHRyYW5zcG9zZS10eXBlIHNpZ21hID0gKHJobywga2FwcGEpIHRhdSBzYXRpc2ZpZXMgc2lnbWFeMiA9CiAgKHJobyBrYXBwYSwga2FwcGEgcmhvKSwgY29uanVnYXRlIHRvIChhbHBoYSwgYWxwaGEnKSB3aXRoCiAgYWxwaGEgfiBhbHBoYScgKHNhbWUgY3ljbGUgdHlwZSkgW1M1XTsgZXZlcnkgb3JiaXQgb2YgYSBwcm9kdWN0CiAgaGFzIHNpemUgbGNtIG9mIGN5Y2xlIGxlbmd0aHMgPD0gbGNtKG0sIG4pID0gbW4vZ2NkIDwgbW4sIGFuZCBmb3IKICBtID0gbiB0aGUgcmVxdWlyZWQgb3JiaXQgc2l6ZSBuXjIvMiAod2hlbiBuXjIgZXZlbikgbmVlZHMgYQogIHByaW1lLXBvd2VyIHBeezIgdl9wKG4pIC0gW3A9Ml19IGluIGEgY3ljbGUgbGVuZ3RoIDw9IG4sIHdoaWNoIGlzCiAgaW1wb3NzaWJsZTsgdGhlIG0gPSAzLi42IHRyYW5zcG9zZSBjZW5zdXMgZmluZHMgbm8gc2luZ2xlCiAgbV4yLWN5Y2xlIFtTNV0uIFNpbmNlIHRoZSB0cmFuc3Bvc2Ugb25seSBleGlzdHMgYXQgbSA9IG4gPj0gMywKICB3aGVyZSBnY2QgPSBtID4gMSwgdGhpcyBjbG9zZXMgYWxsIGdlbmVyaWMgY2FzZXMuCi0gbSA9IDQsIG4gZXZlbiA+PSA2IChnY2QgPj0gMik6IGFuIG1uLWN5Y2xlIHNpZ21hIGluIEF1dCBwcmVzZXJ2ZXMKICB0aGUgY29sdW1uIHBhcnRpdGlvbiAoTGVtbWEgNCksIHNvIHNpZ21hID0gKG11X2ogaW4gcmhvIFY0LAogIGthcHBhKTsga2FwcGEgbXVzdCBiZSBhbiBuLWN5Y2xlIGFuZCB0aGUgY29sdW1uIG1vbm9kcm9teQogIE1faiA9IG11X3trYXBwYV57bi0xfSBqfSAuLi4gbXVfaiBtdXN0IGJlIGEgNC1jeWNsZSBmb3Igc2lnbWFebgogIHRvIGJlIGEgNC1jeWNsZSBvbiBlYWNoIGNvbHVtbi4gQnV0IHRoZSBpbWFnZSBvZiBNX2ogaW4KICBTXzQvVjQgPSBTXzMgZXF1YWxzIGltYWdlKHJobylebiwgd2hpY2ggZm9yIGV2ZW4gbiBpcyBuZXZlciBhCiAgdHJhbnNwb3NpdGlvbiAob3JkZXJzIDEsIDMgaW4gU18zOyAzLWN5Y2xlcyBzcXVhcmVkIHN0YXkKICAzLWN5Y2xlcyksIHdoaWxlIDQtY3ljbGVzIG1hcCB0byB0cmFuc3Bvc2l0aW9ucyBbUzExXS4KICBDb250cmFkaWN0aW9uLiAobiBvZGQgaGFzIGdjZCg0LCBuKSA9IDEgYW5kIGlzIGNvdmVyZWQgYnkgKDw9KS4pCi0gKDQsIDQpOiBBR0woNCwgMikgaGFzIG5vIGVsZW1lbnQgb2Ygb3JkZXIgMTY6IHRyYW5zbGF0aW9ucyBoYXZlCiAgb3JkZXIgMiwgR0woNCwyKSA9IEFfOCBoYXMgbm8gZWxlbWVudCBvZiBvcmRlciA4ICg4LWN5Y2xlcyBhcmUKICBvZGQgcGVybXV0YXRpb25zKSwgYW5kICh0LCBBKSBoYXMgb3JkZXIgMmsgd2l0aCBrIGluCiAgezEsIDIsIDMsIDQsIDUsIDYsIDcsIDE1fS4gW1M3LCBTMTFdCi0gezMsIDR9OiBnY2QgPSAxLCBjb3ZlcmVkIGJ5ICg8PSkuCgpJbmRlcGVuZGVudCBjb3Jyb2JvcmF0aW9uIChub3QgcGFydCBvZiB0aGUgdW5pdmVyc2FsIHByb29mKTogZm9yIDIzCmdjZCA+IDEgcGFpcnMgaW52b2x2aW5nIGV2ZW4gZmFjdG9ycywgQUxMIGN5Y2xpYyBjb2RlcyBvZiBsZW5ndGggbW4KYW5kIGRpbSA9IGRpbSBHIChlbnVtZXJhdGVkIHZpYSBkaXZpc29ycyBvZiB4Xm1uICsgMSwgZmlsdGVyZWQgYnkKSi1tZW1iZXJzaGlwIGFuZCwgZm9yIGJvdGgtZXZlbiBwYWlycywgc2VsZi1vcnRob2dvbmFsaXR5KSBoYXZlIGEKZGlmZmVyZW50IHdlaWdodCBkaXN0cmlidXRpb24gZnJvbSBHIFtTOF0uIFRoaXMgaW5jbHVkZXMgKDYsIDgpIGFuZAooNCwgMTIpOiBLMzIzMydzIGxvZyBlc3RpbWF0ZWQgfjVNL34xOE0gY2FuZGlkYXRlIGNvZGVzIHRoZXJlLCBidXQKeF40OCArIDEgPSAoeCsxKV4xNiAoeF4yK3grMSleMTYgbGVhdmVzIG9ubHkgNiAocmVzcC4gNykgY2FuZGlkYXRlcwpvZiB0aGUgcmlnaHQgZGltZW5zaW9uLCBzbyB0aGUgcm91dGUgaXMgaW1tZWRpYXRlLiBRRUQKCkNvbWJpbmluZyBMZW1tYXMgMS03IGdpdmVzIChUKSBmb3IgYWxsIG0sIG4gPj0gMy4gCgojIyBFcGlzdGVtaWMgc3RhdHVzCgotIChUKSBhbmQgdGhlIEF1dCB0YWJsZSBhcmUgcHJvdmVkIGZvciBhbGwgbSwgbiA+PSAzIChwYXBlciBwcm9vZgogIGFib3ZlOyBldmVyeSBmaW5pdGUgaW5ncmVkaWVudCBtYWNoaW5lLWNoZWNrZWQgUzEtUzExLCBBTEwgUEFTUywKICBkZXRlcm1pbmlzdGljLCBKU09OIGJ5dGUtaWRlbnRpY2FsIGFjcm9zcyBydW5zIGV4Y2VwdCBlbGFwc2VkX3NlYykuCi0gUzggaXMgYW4gaW5kZXBlbmRlbnQgZmluaXRlIGNvbmZpcm1hdGlvbiBmb3IgMjMgc3BlY2lmaWMgcGFpcnMsCiAgbm90IGEgY29tcG9uZW50IG9mIHRoZSB1bml2ZXJzYWwgcHJvb2YuCi0gVGhlIDExeDExIGVtcHR5LWJvYXJkIHN0YXR1cyBpcyB1bnRvdWNoZWQgKFVOS05PV04gaW52YXJpYW50LAogIG5vIHZlcmRpY3RzIGNvbnN1bWVkKS4gY2hlY2sucHkvYnVpbGQucHkgbm90IHJ1biAobm8gcmVwbyBjaGVja291dDsKICBkaXNjbG9zZWQgcGVyIGNvbnZlbnRpb24pLgoKIyMgUmVsYXRpb25zCgotIGV4dGVuZHMgSzMyMzMgKG9kZCAyLWZhY3RvciBjbGFzc2lmaWNhdGlvbikgdG8gYWxsIHBhcml0aWVzOyBhbHNvCiAgY29ycmVjdHMgSzMyMzMncyAoNiw4KS8oNCwxMikgZmVhc2liaWxpdHkgZXN0aW1hdGUuCi0gVGhlIGsgPSAyIG9kZCBzcGVjaWFsIGNhc2UgaXMgc2hhcmVkIHdpdGggSzMyMzYncyBmcmFtZXdvcms7IHRoZQogIHByZXNlbnQgaXRlbSByZW1vdmVzIHRoZSBwYXJpdHkgcmVzdHJpY3Rpb24gZm9yIGsgPSAyLgotIENvbXBhbmlvbiBLMzIzNSAoc2FtZSBzZXNzaW9uKTogayA9IDMsIGFsbCBtdWx0aXBsaWNpdGllcy4K
+# Parity-free 2-factor grid gcd classification (K3234)
+
+Session: 0245z fastlane, 2026-12-25. Knowledge item: **K3234**.
+Companion kit of the same session: `grid3-gcd-k3` (K3235, k = 3).
+
+This closes the "even-including general classification" left open by
+K3233: for ALL m, n >= 3, any parity, the 2-factor grid is
+cyclic-equivalent exactly when gcd(m, n) = 1, and its automorphism
+group is fully determined. New sub-results along the way: the
+V4-flip family (factor 4 admits per-column involutive row mixing),
+the identification grid(E_4, E_4) = RM(1,4) with Aut = AGL(4,2), and
+the correction of K3233's (6,8)/(4,12) enumeration infeasibility
+(x^48 + 1 has so few divisors that only 6 resp. 7 candidate codes
+exist; the weight-distribution route closes them instantly).
+
+Verifiers: `scripts/grid_gcd_allparity_verify.py` (S1-S11, stdlib
+only, deterministic, ~170 s, exit 0 iff ALL PASS). Outputs:
+`outputs/grid_gcd_allparity_verify.json`, `outputs/run.log`.
+
+## Setup
+
+E_n = even-weight code (dim n-1). Cells = [m] x [n], N = mn.
+
+- **grid** G = grid(E_m, E_n) = {v (x) 1 + 1 (x) w : v in E_m, w in E_n},
+  spanned by the two-row-slice words R_{0,a} = row_0 + row_a
+  (a = 1..m-1) and the two-column-slice words C_{0,b} (b = 1..n-1).
+  dim G = m + n - 2 - [m even][n even]: when m, n are both even the
+  sum of ALL m+n-2 generators is 0 (one relation), e.g. dim G(4,4) = 5,
+  dim G(6,8) = 11. [S1]
+- **H** = G^perp = {x : all row sums share one parity AND all column
+  sums share one parity} (untouched rows/columns included, parity
+  sense; for m, n both odd this is the familiar "equal sums" space,
+  and H = Z (+) span{J} with Z = zero-parity space). [S1]
+- **J** = all-ones word. J in G iff m or n is even; J in Z iff both
+  even. [S1]
+
+Cyclic-equivalence of G means: some coordinate permutation pi with
+pi(G) = G is a single N-cycle (then relabeling by pi turns G into a
+shift-invariant, hence cyclic, code; conversely a cyclic code's
+standard shift is an N-cycle in Aut). So the theorem is a statement
+about N-cycles in Aut(G) = Aut(H).
+
+## Main theorem (K3234, proved)
+
+**(T)** For all m, n >= 3, any parity:
+
+    grid(E_m, E_n) is cyclic-equivalent  <=>  gcd(m, n) = 1.
+
+Moreover Aut(grid(E_m, E_n)) is:
+
+| case | Aut |
+|---|---|
+| m, n >= 5, m != n | S_m x S_n |
+| m = n >= 5 | (S_m x S_m) : C_2 (transpose) |
+| m = 3, n >= 5 (or transposed) | S_3 x S_n |
+| m = n = 3 | (S_3 x S_3) : C_2, order 72 [K3233] |
+| {m, n} = {3, 4} | S_3 x S_4 with V4-flip family, order 2304 |
+| m = 4, n >= 5 (or transposed) | S_4 x S_n with V4-flip family, order 6*n!*4^n (n odd), 6*n!*2^(2n-2) (n even) |
+| m = n = 4 | grid(4,4) = RM(1,4), Aut = AGL(4,2) |
+
+## Proof
+
+**Lemma 1 (dual, all parities).** H = G^perp with the parity
+characterization above, dim H = N - dim G in every parity class, and
+the J-facts hold. *Proof.* x perp v (x) 1 for all v in E_m iff the
+row-sum vector of x lies in E_m^perp = span{1_m}, i.e. all row sums
+have one common parity; same for columns. The constraint functionals
+f_i = rowsum_i + rowsum_0 (i >= 1) and g_j = colsum_j + colsum_0
+(j >= 1) are independent unless m, n are both even, in which case
+exactly one relation (sum of all f_i = sum of all g_j = total) exists;
+this matches dim G per parity. J in G iff m or n even (J = sum of all
+row slices when m even, etc.); J in Z iff both even. Machine-checked
+for all 3 <= m, n <= 8 plus larger pairs. [S1] QED
+
+**Lemma 2 (weight-4 words of H).** For m, n >= 3 the weight-4 words
+of H are exactly: squares (always); "2+2-h" words (2 cells in one row,
+2 in another, four distinct columns) and 4-in-row words iff n = 4;
+2+2-v and 4-in-col iff m = 4; permutation words (4 distinct rows and
+columns) iff (m, n) = (4, 4). There are NO 3+1 words. *Proof.* A
+weight-4 word's per-axis value counts must all share a parity
+(Lemma 1); an odd count would force ALL n_r >= 3 hyperplane counts
+odd, impossible for total 4, so per axis the pattern is [4] or [2,2].
+Squares come from [2,2] on both axes; a [4] row-pattern forces the
+column pattern [1,1,1,1], admissible only when n = 4 (all columns
+touched); combining [4] and [2,2] across the two axes gives exactly
+the 2+2-h/4-in-row families iff n = 4 (and symmetrically m = 4);
+[4]+[4] gives 4-in-row AND 4-in-col only at (4,4), which is also
+when the permutation words (all counts 1 on both axes) enter.
+Full brute force for 3 <= m <= n <= 8, N <= 64 confirms nothing else
+exists. [S2] QED
+
+**Lemma 3 (pair counts).** For two cells x != y let c(x, y) = number
+of weight-4 H-words containing both. Then, writing A = same-row,
+B = same-column, D = differing in both coordinates:
+
+- generic (4 not in {m, n}): (A, B, D) = (m-1, n-1, 1);
+- n = 4, m != 4: (2m-1, 3, 3);
+- m = 4, n != 4: (3, 2n-1, 3);
+- (4, 4): (7, 7, 7).
+
+*Proof.* Count the Lemma-2 words containing the pair in each of the
+three positions. Brute force for 3 <= m <= n <= 12 plus larger pairs
+confirms the formulas exactly. [S3] QED
+
+**Lemma 4 (definability of rows/columns).** Aut(H) preserves c(x, y),
+hence permutes the maximal cliques of each relation "c = value":
+
+- generic m, n >= 5 (also {3} x [5, inf)): the three values are
+  pairwise distinct unless m = n, so rows and columns are separately
+  definable (m = n: definable up to the transpose);
+- m = 4, n >= 5: columns are the maximal cliques of c = 2n-1 (the
+  unique maximum), so every automorphism is columnwise:
+  phi(i, j) = (mu_j(i), kappa(j));
+- {3, 4}: rows are the maximal cliques of c = 5 (unique maximum), so
+  every automorphism is phi(i, j) = (rho(i), nu_i(j)).
+
+*Proof.* c is Aut(H)-invariant because it counts weight-4 words of H.
+Cliques of "same row" are exactly rows (a clique is pairwise same-row),
+and the value identifications follow from Lemma 3. [S3, S10b] QED
+
+**Lemma 5 (V4-flip family, factor 4).** Let
+V4 = {id, (12)(34), (13)(24), (14)(23)} = {rho in S_4 : rho(W) in
+{W, W^c} for every even-sized W} [S10a classifies exactly these four].
+
+(a) For m = 4, n >= 5: a columnwise phi = (mu_j, kappa) lies in Aut
+iff mu_j = rho * lambda_j for a SINGLE rho in S_4 and lambda_j in V4,
+and (n even) the numbers of columns carrying each of the three
+non-identity involutions are congruent mod 2. For n odd there is no
+parity constraint.
+
+(b) For {3, 4}: phi = (rho, nu_i) lies in Aut iff nu_i = tau*lambda_i
+for a single tau in S_4 and lambda_i in V4 (no parity constraint,
+since the m = 3 side is odd). |Aut| = 2304 (exact brute over all
+82944 row-preserving candidates). [S10b]
+
+*Proof of (a).* phi in Aut iff phi maps every generator into G.
+phi(C_{0,b}) = a column relabeling, always fine. Consider
+R_{i,i'} = rows {i, i'}. Its image is the word
+w'(x, j) = [x in mu_j({i, i'})]. If w' in G, write w' = v (x) 1 +
+1 (x) w: per column j the support of w'(., j) is the 2-set
+mu_j({i, i'}), so v + w_j is the indicator of that 2-set; hence for
+every j, mu_j({i, i'}) in {S, S^c} where S = supp(v) (v has weight
+2, or weight 2 complement). In particular mu_j({i,i'}) in
+{mu_1({i,i'}), mu_1({i,i'})^c} for all pairs {i, i'}, so
+mu_j mu_1^{-1} maps every 2-subset to itself or its complement:
+by the S10a classification mu_j mu_1^{-1} in V4, i.e. all mu_j lie
+in one coset rho*V4. Conversely, if mu_j = rho*lambda_j with
+lambda_j in V4, then phi(R_{i,i'}) = slice_{rho{i,i'}} + 1 (x) F
+where F = {j : lambda_j flips {i, i'}}; here 1 (x) F = 1_4 (x) F
+lies in G iff (v, w) = (0, F) works, i.e. F in E_n, or the shifted
+decomposition (1_4, 1_n + F) works, possible exactly when n is odd
+(1_n + F in E_n iff n - |F| even). For n even we thus need |F| even
+for every pair {i, i'}; writing c_k = number of columns with
+lambda_j = k-th non-identity involution, the flip sets are the
+pairwise sums (e.g. F_{{0,2}} = c_1 + c_3 etc.), all even iff
+c_1 = c_2 = c_3 (mod 2). For n odd both parities of |F| are
+absorbed. The (rho, lambda, kappa) parametrization is 4-to-1
+((rho, lambda) and (rho*v, v^{-1} lambda) give the same map;
+machine-checked: 24576 triples give 6144 distinct maps at (4,5)),
+so |Aut| = 24 * 4^n * n! / 4 (n odd) and 24 * 2^(2n-2) * n! / 4
+(n even). Membership predictions are machine-checked at (4,5),
+(4,6), (4,7) and the full V4-family census is EXHAUSTIVE at (4,5)
+(1024/1024 in) and (4,6) (1024 of 4096 in, exactly the parity rule);
+for m in {3, 5, 6} nontrivial per-column mixing is never in Aut
+[S10d], so the family exists precisely for factor 4: a 2-subset has
+a 2-subset complement only at size 4. QED
+
+**Lemma 6 (Aut assembly).**
+
+- generic m, n >= 5, m != n: rows and columns are separately
+  definable (Lemma 4), so Aut = S_m x S_n (both factors clearly act).
+- m = n >= 5: definable up to transpose, and the transpose is an
+  automorphism: Aut = (S_m x S_m) : C_2.
+- m = 3, n >= 5: values (2, n-1, 1) are distinct, Aut = S_3 x S_n.
+- (3, 3): order 72 by exact brute [S4; K3233].
+- (3, 4)/(4, 3): Lemma 5(b): 2304.
+- m = 4, n >= 5: Lemmas 4 + 5(a).
+- (4, 4): identify i in [4] with a in F_2^2; E_4 is exactly the
+  affine functions of a, so G = {v(a) + w(b)} = span{1, a_1, a_2,
+  b_1, b_2} = RM(1, 4) (dim 5 = 4 + 4 - 3; the both-even relation of
+  Lemma 1). Word-set equality and the weight distribution
+  {0: 1, 8: 30, 16: 1} are machine-checked [S7]; the permutation
+  automorphism group of RM(1,4) is AGL(4, 2) (affine functions
+  compose with affine bijections), order 16 * 20160. QED
+
+**Lemma 7 (N-cycle dichotomy).**
+
+(<=) gcd(m, n) = 1: the CRT relabeling (i, j) -> n*i + j mod mn
+conjugates G to a shift-invariant code; machine-checked for coprime
+pairs of all parity classes. [S9]
+
+(=>) gcd(m, n) > 1: no element of Aut is an mn-cycle.
+
+- Generic Aut = (S_m x S_n)[:C_2]: a pure (rho, kappa) is a single
+  mn-cycle iff rho, kappa are full cycles and lcm(m, n) = mn, i.e.
+  gcd = 1 [S6: census + orbit-count formula sum gcd(c,d)]; a
+  transpose-type sigma = (rho, kappa) tau satisfies sigma^2 =
+  (rho kappa, kappa rho), conjugate to (alpha, alpha') with
+  alpha ~ alpha' (same cycle type) [S5]; every orbit of a product
+  has size lcm of cycle lengths <= lcm(m, n) = mn/gcd < mn, and for
+  m = n the required orbit size n^2/2 (when n^2 even) needs a
+  prime-power p^{2 v_p(n) - [p=2]} in a cycle length <= n, which is
+  impossible; the m = 3..6 transpose census finds no single
+  m^2-cycle [S5]. Since the transpose only exists at m = n >= 3,
+  where gcd = m > 1, this closes all generic cases.
+- m = 4, n even >= 6 (gcd >= 2): an mn-cycle sigma in Aut preserves
+  the column partition (Lemma 4), so sigma = (mu_j in rho V4,
+  kappa); kappa must be an n-cycle and the column monodromy
+  M_j = mu_{kappa^{n-1} j} ... mu_j must be a 4-cycle for sigma^n
+  to be a 4-cycle on each column. But the image of M_j in
+  S_4/V4 = S_3 equals image(rho)^n, which for even n is never a
+  transposition (orders 1, 3 in S_3; 3-cycles squared stay
+  3-cycles), while 4-cycles map to transpositions [S11].
+  Contradiction. (n odd has gcd(4, n) = 1 and is covered by (<=).)
+- (4, 4): AGL(4, 2) has no element of order 16: translations have
+  order 2, GL(4,2) = A_8 has no element of order 8 (8-cycles are
+  odd permutations), and (t, A) has order 2k with k in
+  {1, 2, 3, 4, 5, 6, 7, 15}. [S7, S11]
+- {3, 4}: gcd = 1, covered by (<=).
+
+Independent corroboration (not part of the universal proof): for 23
+gcd > 1 pairs involving even factors, ALL cyclic codes of length mn
+and dim = dim G (enumerated via divisors of x^mn + 1, filtered by
+J-membership and, for both-even pairs, self-orthogonality) have a
+different weight distribution from G [S8]. This includes (6, 8) and
+(4, 12): K3233's log estimated ~5M/~18M candidate codes there, but
+x^48 + 1 = (x+1)^16 (x^2+x+1)^16 leaves only 6 (resp. 7) candidates
+of the right dimension, so the route is immediate. QED
+
+Combining Lemmas 1-7 gives (T) for all m, n >= 3. 
+
+## Epistemic status
+
+- (T) and the Aut table are proved for all m, n >= 3 (paper proof
+  above; every finite ingredient machine-checked S1-S11, ALL PASS,
+  deterministic, JSON byte-identical across runs except elapsed_sec).
+- S8 is an independent finite confirmation for 23 specific pairs,
+  not a component of the universal proof.
+- The 11x11 empty-board status is untouched (UNKNOWN invariant,
+  no verdicts consumed). check.py/build.py not run (no repo checkout;
+  disclosed per convention).
+
+## Relations
+
+- extends K3233 (odd 2-factor classification) to all parities; also
+  corrects K3233's (6,8)/(4,12) feasibility estimate.
+- The k = 2 odd special case is shared with K3236's framework; the
+  present item removes the parity restriction for k = 2.
+- Companion K3235 (same session): k = 3, all multiplicities.

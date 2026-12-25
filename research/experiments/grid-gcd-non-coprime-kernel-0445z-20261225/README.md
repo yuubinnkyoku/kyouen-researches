@@ -1,1 +1,355 @@
-IyBOb24tY29wcmltZSBncmlkLXN1bSBtYXA6IHVuaXZlcnNhbCBpbWFnZSBhbmQga2VybmVsIHN0cnVjdHVyZSAoMDQ0NXoga2l0KQoKVmVyaWZpY2F0aW9uIGtpdCBmb3IgKipLMzIzOCoqICjku67nlarlj7cpLiBSZXNvbHZlcyB0aGUgb3BlbiBxdWVzdGlvbiByZWNvcmRlZCBpbgpLMzIzNzogdGhlIGtlcm5lbC9pbWFnZSBzdHJ1Y3R1cmUgb2YgdGhlIGdyaWQtc3VtIG1hcCDOvCB3aGVuIHRoZSBmYWN0b3IgbGVuZ3RocwphcmUgKipub3QqKiBwYWlyd2lzZSBjb3ByaW1lIChmaXJzdCB0YXJnZXQgRV8zw5dFXzMsIM+G4omgeCsxIGNvdXBsaW5nLCBhbmQgdGhlCm5vbi1jb3ByaW1lIGdlbmVyYWxpemF0aW9uIG9mIHRoZSBpbWFnZSBpZGVhbCBjaGFpbikuCgpFdmVyeXRoaW5nIGhlcmUgaXMgcHJvdmVkIHVuaXZlcnNhbGx5IChhbnkgayDiiaUgMiwgYW55IG5fciDiiaUgMiwgYW55IHBhcml0aWVzLAoqKm5vIGNvcHJpbWFsaXR5KiopIGJ5IGVsZW1lbnRhcnkgaWRlYWwgYXJpdGhtZXRpYyBpbiBGXzJbeF07IHRoZSBzY3JpcHQgaXMgYQpkZXRlcm1pbmlzdGljIGZpbml0ZSBjaGVjayAoMTM5NjcgY29tYm9zLCBBTEwgUEFTUywgYnl0ZS1pZGVudGljYWwgcmVydW5zKS4KCiMjIFNldHVwCgotIGsg4omlIDIsIG5fMSzigKYsbl9rIOKJpSAyLCBOID0g4oiPIG5fciwgUiA9IEZfMlt4XS8oeF5OKzEpLgotIGdfciB8IHhee25fcn0rMSBtb25pYzsgQ19yID0gaWRlYWwoZ19yKSDiioYgRl8yW3hdLyh4XntuX3J9KzEpCiAgKGN5Y2xpYyBjb2RlLCBkaW0gQ19yID0gbl9yIOKIkiBkZWcgZ19yKS4KLSBoX3IgPSAoeF5OKzEpLyh4XntuX3J9KzEpLgotICoqzrw6IENfMSDDlyDigKYgw5cgQ19rIOKGkiBSLCAoYV9yKSDihqYgzqNfciBhX3IgaF9yIG1vZCB4Xk4rMS4qKiAgRyA9IGltIM68LCBLID0ga2VyIM68LgotIGNvZl9yIDo9ICh4XntuX3J9KzEpL2dfciAodGhlICJjaGVjayBjb2ZhY3RvciIpLgotIM+EIDo9IG11bHRpcGxpY2F0aW9uIGJ5IHggb24gZXZlcnkgY29tcG9uZW50IChzaW11bHRhbmVvdXMgY3ljbGljIHNoaWZ0KTsKICBhbGwgc3BhY2VzIGJlbG93IGFyZSBGXzJbeF0tbW9kdWxlcyB3aXRoIHggYWN0aW5nIGFzIM+ELgotIEZhY3Rvcml6YXRpb25zOiB4XntuX3J9KzEgPSDiiI9fz4Ygz4Zee868X3vPhixyfX0sIHheTisxID0g4oiPX8+GIM+GXnttX8+GfSwKICBlX3vPhixyfSA9IHZhbF/PhihnX3IpLCAqKnZfe8+GLHJ9ID0gdmFsX8+GKGNvZl9yKSA9IM68X3vPhixyfSDiiJIgZV97z4Yscn0g4omlIDAqKi4KICBuX3IgfCBOIOKfuSDOvF97z4Yscn0g4omkIG1fz4YgZm9yIGFsbCByLCDPhi4KLSBMIDo9IGxjbShjb2ZfMSzigKYsY29mX2spLCBzbyB2YWxfz4YoTCkgPSBtYXhfciB2X3vPhixyfS4KCiMjIExlbW1hIDAgKGNvbXBvbmVudCBlbWJlZGRpbmcpCgpGb3IgZWFjaCByLCDOuV9yOiBGXzJbeF0vKHhee25fcn0rMSkg4oaSIFIsIGEg4oamIGHCt2hfciBtb2QgeF5OKzEsIGlzIGFuIGluamVjdGl2ZQpGXzJbeF0tbW9kdWxlIGhvbSwgYW5kIM65X3IoQ19yKSA9IGlkZWFsKGdfciBoX3IpIOKKhiBSLgoKKlByb29mLiogSWYgYSBoX3Ig4omhIDAgbW9kIHheTisxIHRoZW4gYSBoX3IgPSBxIGhfciAoeF57bl9yfSsxKSBpbiBGXzJbeF07CkZfMlt4XSBpcyBhIGRvbWFpbiBhbmQgaF9yIOKJoCAwLCBzbyBhID0gcSh4XntuX3J9KzEpLCBpLmUuIGEg4omhIDAuIEltYWdlIG9mCkNfciA9IHtnX3IgdSBoX3IgOiB1IOKIiCBGXzJbeF0vKHhee25fcn0rMSl9IOKKhiBpZGVhbChnX3IgaF9yKTsgY29udmVyc2VseSBhbgplbGVtZW50IGdfciBoX3IgYyAoYyDiiIggUikgZXF1YWxzIGdfciBoX3IgKGMgbW9kIHhee25fcn0rMSkgYmVjYXVzZQpnX3IgaF9yICh4XntuX3J9KzEpID0gZ19yICh4Xk4rMSkg4omhIDAsIGFuZCBnX3IgKGMgbW9kIHhee25fcn0rMSkg4oiIIENfci4g4oiOCgojIyBUaGVvcmVtIDEgKHVuaXZlcnNhbCBpbWFnZTsgbm8gY29wcmltYWxpdHkpCgoqKkcgPSBpZGVhbChnY2QoZ18xaF8xLOKApixnX2toX2ssIHheTisxKSkgPSBpZGVhbCgoeF5OKzEpL0wpLioqCgoqUHJvb2YuKiBHID0gzqNfciDOuV9yKENfcikgPSDOo19yIGlkZWFsKGdfciBoX3IpID0gaWRlYWwgb2YgdGhlIGdjZCB3aXRoIHRoZQptb2R1bHVzIChzdW0gb2YgaWRlYWxzIGluIHRoZSBQSVIgUikuIHZhbF/PhihnX3IgaF9yKSA9IGVfe8+GLHJ9ICsgbV/PhiDiiJIgzrxfe8+GLHJ9Cj0gbV/PhiDiiJIgdl97z4Yscn0sIHNvIHRoZSBnY2QgaGFzIHZhbF/PhiA9IG1fz4Yg4oiSIG1heF9yIHZfe8+GLHJ9ID0gdmFsX8+GKHheTisxKSDiiJIKdmFsX8+GKEwpOyBoZW5jZSBnY2QgPSAoeF5OKzEpL0wuIOKIjgoKSW4gdGhlIGNvcHJpbWUgY2FzZSB0aGlzIGlzIGV4YWN0bHkgdGhlIEszMjI5L0szMjMwIGdlbmVyYXRvciBmb3JtdWxhICh0aGVyZQpvYnRhaW5lZCB2aWEgQ1JUIHJlbGFiZWxpbmc7IGhlcmUgaXQgaXMgYW4gaWRlYWwgaWRlbnRpdHkgdGhhdCBuZWVkcyBubwpjb3ByaW1hbGl0eSkuIE5vdGUgY2FyZWZ1bGx5OiBhdCBnY2QgPiAxIHRoZXJlIGlzICoqbm8qKiBDUlQgcmVsYWJlbGluZyBvZiB0aGUKYXhpcy1zdW0gZ3JpZCBjb2RlIGJ5IGltIM68IChzZWUgIk5vdCBjbGFpbWVkIiBiZWxvdyk7IFRoZW9yZW0gMSBpcyBhIHN0YXRlbWVudAphYm91dCDOvCdzIGltYWdlIGluIHRoZSBwb2x5bm9taWFsIGZvcm1hbGlzbS4KCiMjIExlbW1hIDEgKGxvY2FsaXphdGlvbiBvdmVyIM+GKQoKQ1JUIGdpdmVzIEZfMlt4XS8oeF57bl9yfSsxKSA9IOKKlV/PhiBGXzJbeF0vKM+GXnvOvF97z4Yscn19KSBhbmQKQ19yID0g4oqVX8+GIENfcl7PhiB3aXRoIENfcl7PhiA9IGlkZWFsKM+GXntlX3vPhixyfX0pIOKKhiBGXzJbeF0vKM+GXnvOvF97z4Yscn19KTsKbGlrZXdpc2UgUiA9IOKKlV/PhiBSXs+GIHdpdGggUl7PhiA9IEZfMlt4XS8oz4Zee21fz4Z9KS4gzrwgZGVjb21wb3NlcyBhcwriipVfz4Ygzr1ez4YsIM69Xs+GOiDOoF9yIENfcl7PhiDihpIgUl7PhiwgKGNfcikg4oamIM6jX3IgY19yIGhfciBtb2Qgz4Zee21fz4Z9LiBIZW5jZQoqKksgPSDiipVfz4YgS17PhioqIChLXs+GIDo9IGtlciDOvV7PhikgYW5kIGRpbSBLID0gzqNfz4YgZGltIEtez4YuIOKIjgoKIyMgTGVtbWEgMiAocGVyLWNvbXBvbmVudCBpbWFnZSBpZGVhbCkKCkluIFJez4YgPSBGXzJbeF0vKM+GXnttX8+GfSksIHRoZSBpbWFnZSBvZiB0aGUgci10aCBzdW1tYW5kIG9mIM69Xs+GIGlzCioqaWRlYWwoz4Zee21fz4Yg4oiSIHZfe8+GLHJ9fSkqKiAoYW5kIGlzIDAgaWZmIHZfe8+GLHJ9ID0gMCkuCgoqUHJvb2YuKiBXcml0ZSBoX3IgPSDPhl57bV/PhuKIks68X3vPhixyfX0gaCdfciB3aXRoIGdjZChoJ19yLCDPhikgPSAxLiBGb3IKYyA9IM+GXntlfXUg4oiIIENfcl7PhiAodSDiiIggRl8yW3hdLyjPhl57zrziiJJlfSkpOiBjIGhfciA9IM+GXntlK23iiJLOvH0gKHUgaCdfcikgPQrPhl57beKIknZ9ICh1IGgnX3IpLiBBcyB1IHJhbmdlcyBvdmVyIEZfMlt4XS8oz4Zee3Z9KSAodiA9IM684oiSZSA9IHZfe8+GLHJ9KSwKdSBoJ19yIHJhbmdlcyBvdmVyIEZfMlt4XS8oz4Zee3Z9KSBzaW5jZSBoJ19yIGlzIGEgdW5pdDsgc28gdGhlIGltYWdlIGlzCs+GXntt4oiSdn3Ct0ZfMlt4XS8oz4Zee3Z9KSA9IGlkZWFsKM+GXntt4oiSdn0pLiDiiI4KCiMjIFRoZW9yZW0gMiAodW5pdmVyc2FsIGRpbWVuc2lvbikKCioqZGltIEcgPSDOo1/PhiBkZWcoz4YpwrdtYXhfciB2X3vPhixyfSA9IGRlZyBMKiosCioqZGltIEsgPSDOo19yIGRpbSBDX3Ig4oiSIGRlZyBMID0gZGVnKOKIj19yIGNvZl9yKSDiiJIgZGVnIEwKICAgICAgID0gzqNfz4YgZGVnKM+GKcK3KM6jX3Igdl97z4Yscn0g4oiSIG1heF9yIHZfe8+GLHJ9KS4qKgoKKlByb29mLiogSWRlYWxzIG9mIEZfMlt4XS8oz4Zee219KSBmb3JtIHRoZSBjaGFpbiAoz4ZeMCkg4oqDICjPhl4xKSDiioMg4oCmIOKKgyAoz4ZebSkgPSAwLApzbyBpbSDOvV7PhiA9IM6jX3IgaWRlYWwoz4Zee23iiJJ2X3vPhixyfX0pID0gaWRlYWwoz4Zee20g4oiSIG1heF9yIHZfe8+GLHJ9fSksIG9mCkZfMi1kaW1lbnNpb24gZGVnKM+GKcK3bWF4X3Igdl97z4Yscn0uIFN1bSBvdmVyIM+GIChMZW1tYSAxKSBhbmQgdXNlCnZhbF/PhihMKSA9IG1heF9yIHZfe8+GLHJ9IGZvciB0aGUgZmlyc3QgY2xhaW0uIFJhbmstbnVsbGl0eSBvbiDOvCBnaXZlcyB0aGUKc2Vjb25kOyBkZWco4oiPIGNvZl9yKSA9IM6jX8+GIGRlZyjPhikgzqNfciB2X3vPhixyfSBmb3IgdGhlIHRoaXJkIGZvcm0uIOKIjgoKVGhpcyBpcyB0aGUgbm9uLWNvcHJpbWUgZ2VuZXJhbGl6YXRpb24gb2YgdGhlICJpbWFnZSBpZGVhbCBjaGFpbiI6IGZvciBlYWNoIM+GCnRoZSBjb21wb25lbnQgaW1hZ2VzIGZvcm0gb25lIGNoYWluLCB0aGUgc3VtIGlzIHRoZSBsYXJnZXN0IHRlcm0sIGFuZCB0aGUKa2VybmVsIGxvc2VzICJ0aGUgbWF4IiBwZXIgz4YsIHdlaWdodGVkIGJ5IGRlZyjPhikuIENvcHJpbWFsaXR5IGlzIGV4YWN0bHkgdGhlCnN0YXRlbWVudCB0aGF0IG9ubHkgdGhlIHgrMS1jaGFpbiBldmVyIGhhcyB0d28gb3IgbW9yZSBjb250cmlidXRvcnMuCgojIyBUaGVvcmVtIDMgKGsgPSAyOiBrZXJuZWwgaXMgYSBjeWNsaWMgbW9kdWxlKQoKRm9yIGsgPSAyIGxldCAqKkFcKiA6PSBnY2QoY29mXzEsIGNvZl8yKSoqLiBUaGVuLCBhcyBGXzJbeF0tbW9kdWxlcyAoz4QgPSB4KSwKCioqSyDiiYUgRl8yW3hdLyhBXCopKiogKGN5Y2xpYyB3aXRoIGFubmloaWxhdG9yIChBXCopKSwgYW5kOgoKKGEpIGRpbSBLID0gZGVnIEFcKjsKKGIpIM+EfF9LID0gaWQg4p+6IEFcKiB8ICh4KzEpOwooYykgb3JkKM+EfF9LKSA9IG1pbntzIOKJpSAxIDogQVwqIHwgeF5zKzF9LCBhbmQgaXQgKipkaXZpZGVzIGdjZChuXzEsIG5fMikqKjsKKGQpIEsgPSAwIOKfuiBBXCogPSAxLgoKKlByb29mLiogQnkgTGVtbWEgMSwgSyA9IOKKlV/PhiBLXs+GLCBhbmQgS17PhiA9IDAgdW5sZXNzIM+GIGRpdmlkZXMgYm90aCBjb2ZhY3RvcnMKKGlmIHZfe8+GLDF9ID0gMCB0aGVuIHRoZSBmaXJzdCBzdW1tYW5kJ3MgaW1hZ2UgaXMgMCBhbmQgdGhlIHNlY29uZCBzdW1tYW5kIGlzCmluamVjdGl2ZTogY18yIGhfMiDiiaEgMCBtb2Qgz4ZebSDin7ogdmFsKGNfMikg4omlIM68X3vPhiwyfSDin7ogY18yID0gMCkuIFNvIG9ubHkKz4YgfCBBXCogY29udHJpYnV0ZS4gRml4IHN1Y2ggz4YsIHdyaXRlIM68X3IgPSDOvF97z4Yscn0sIGVfciA9IGVfe8+GLHJ9LAp2X3IgPSB2X3vPhixyfSA9IM68X3Ig4oiSIGVfciwgYW5kIGFzc3VtZSDOvF8xIOKJpCDOvF8yLCDOtCA9IM68XzIg4oiSIM68XzEg4omlIDAuIEZhY3RvcgrPhl57beKIks68XzJ9IG91dCBvZiDOvV7PhiAobSDiiaUgzrxfMik6CgogIM69Xs+GKGNfMSxjXzIpIOKJoSAwIG1vZCDPhl5tIOKfuiBjXzEgz4ZezrQgaCdfMSArIGNfMiBoJ18yIOKJoSAwIG1vZCDPhl57zrxfMn0uCgpTbyBLXs+GIGlzIHRoZSBncmFwaCB7KGNfMSwgY18xIM+GXs60IGgnXzEgaCdfMl57LTF9IG1vZCDPhl57zrxfMn0pfSBvdmVyIHRoZSBzZXQgb2YKdmFsaWQgY18xLCB3aGVyZSB2YWxpZCBtZWFucyBjXzEg4oiIIGlkZWFsKM+GXntlXzF9KSDiioYgRl8yW3hdLyjPhl57zrxfMX0pIGFuZAp2YWwoY18yKSDiiaUgZV8yLCBpLmUuIHZhbChjXzEpICsgzrQg4omlIGVfMiAodW5pdHMgZG8gbm90IGNoYW5nZSB2YWx1YXRpb25zOwpjXzIgPSAwIGlzIGFsbG93ZWQgYW5kIGNvcnJlc3BvbmRzIHRvIHZhbChjXzEpID0gzrxfMSkuIEhlbmNlIHZhbGlkIGNfMSBmb3JtCnRoZSBpZGVhbCAoz4Zee2VcKn0pIHdpdGggZVwqID0gbWF4KGVfMSwgZV8yIOKIkiDOtCksIGFuZAoKICBLXs+GIOKJhSBpZGVhbCjPhl57ZVwqfSkg4oqGIEZfMlt4XS8oz4Zee868XzF9KSDiiYUgRl8yW3hdLyjPhl57zrxfMSDiiJIgZVwqfSksCiAgzrxfMSDiiJIgZVwqID0gzrxfMSDiiJIgbWF4KGVfMSwgZV8y4oiSzrQpID0gbWluKHZfMSwgdl8yKSA9IHZhbF/PhihBXCopLgoKQWxsIG1hcHMgYXJlIHgtZXF1aXZhcmlhbnQgKG11bHRpcGxpY2F0aW9uIGJ5IM+GXs60wrd1bml0IGNvbW11dGVzIHdpdGggeCksIHNvCksg4omFIOKKlV97z4Z8QVwqfSBGXzJbeF0vKM+GXnt2YWxfz4YoQVwqKX0pIOKJhSBGXzJbeF0vKEFcKikgYnkgQ1JULiAoYSkgaXMgZGltOwooYik6IM+EID0gaWQg4p+6IHgg4omhIDEgbW9kIEFcKiDin7ogQVwqIHwgeCsxLiAoYyk6IHRoZSBvcmRlciBvZiB4IG1vZCBBXCo7CkFcKiB8IGNvZl9yIHwgeF57bl9yfSsxIGdpdmVzIHhee25fcn0g4omhIDEgbW9kIEFcKiBmb3IgciA9IDEsMiwgc28gdGhlIG9yZGVyCmxpZXMgaW4gdGhlIHN1Ymdyb3VwIGdlbmVyYXRlZCBieSBuXzEsIG5fMiwgaS5lLiBkaXZpZGVzIGdjZChuXzEsbl8yKS4KKGQpOiBGXzJbeF0vKEFcKikgPSAwIOKfuiBBXCogPSAxLiDiiI4KCiMjIFByb3Bvc2l0aW9uIDQgKGlkZW50aWNhbCBmYWN0b3JzLCBrIOKJpSAzKQoKSWYgKG5fciwgZ19yKSA9IChuLCBnKSBmb3IgYWxsIHIsIHRoZW4gKipLIOKJhSAoRl8yW3hdLyhjb2YpKV57a+KIkjF9Kiogd2l0aApjb2YgPSAoeF5uKzEpL2c7IGluIHBhcnRpY3VsYXIgYW5uKEspID0gKGNvZiksIGRpbSBLID0gKGviiJIxKcK3ZGVnIGNvZiwgYW5kCm9yZCjPhHxfSykgPSBvcmQoeCBtb2QgY29mKS4KCipQcm9vZi4qIEFsbCBoX3IgPSBoIGNvaW5jaWRlLCBzbyDOvChhKSA9IGjCt86jX3IgYV9yIGFuZCAoTGVtbWEgMCdzIGRvbWFpbgphcmd1bWVudCkgzrwoYSkgPSAwIOKfuiDOo19yIGFfciDiiaEgMCBtb2QgeF5uKzEuIFRoZSBtYXAgRl8yW3hdLyhjb2YpIOKGkiBDLAp1IOKGpiBnwrd1LCBpcyBhbiBGXzJbeF0tbW9kdWxlIGlzb21vcnBoaXNtIChnIHUg4omhIDAgbW9kIHhebisxIOKfuiBjb2YgfCB1KS4KU3Vic3RpdHV0aW5nIGFfciA9IGcgdV9yOiDOoyBhX3Ig4omhIDAg4p+6IGNvZiB8IM6jX3IgdV9yLiBTbwpLIOKJhSBrZXIozqM6IChGXzJbeF0vKGNvZikpXmsg4oaSIEZfMlt4XS8oY29mKSksIGFuZCB0aGUgc3VtIG1hcCBzcGxpdHMKKHUg4oamICh1LDAs4oCmLDApKSwgZ2l2aW5nIGtlcm5lbCDiiYUgKEZfMlt4XS8oY29mKSlee2viiJIxfS4g4oiOCgojIyBQcm9wb3NpdGlvbiA1IChjb3ByaW1lIHJlY292ZXJ5OyBzaGFycGVuZWQgY29sbGFwc2UgYm91bmRhcnkpCgpJZiB0aGUgbl9yIGFyZSBwYWlyd2lzZSBjb3ByaW1lIHRoZW4gZm9yIM+GIOKJoCB4KzEsIM+GIGRpdmlkZXMgYXQgbW9zdCBvbmUKeF57bl9yfSsxICjPhiB8IHhee25fcn0rMSDin7kgb3JkX8+GKHgpIHwgbl9yOyB0d28gZmFjdG9ycyB3b3VsZCBmb3JjZQpvcmRfz4YoeCkgfCBnY2QgPSAxLCBpLmUuIM+GID0geCsxKS4gSGVuY2UgaW4gVGhlb3JlbSAyIG9ubHkgz4YgPSB4KzEKY29udHJpYnV0ZXMsIHdpdGggdl97eCsxLHJ9ID0gz4FfciAoSzMyMzIncyDPgSksIHJlY292ZXJpbmcKZGltIEsgPSDOo8+BIOKIkiBtYXjPgSAoSzMyMzIvSzMyMzcpIGFuZCwgZm9yIGsgPSAyLCBBXCogPSAoeCsxKV57bWluKM+BXzEsz4FfMil9CndpdGggbWluIOKJpCAxIChjb3ByaW1hbGl0eSDin7kgYXQgbW9zdCBvbmUgZXZlbiBmYWN0b3IpLCBoZW5jZSDPhCA9IGlkIG9uIEsgYW5kCksgPSBldmVuLXBhcml0eSBhbGwtb25lcyBzZWxlY3Rpb24gKEszMjM3KS4KCioqU2hhcnBlbmluZy4qKiBGb3IgayA9IDIgdGhlIGNvbGxhcHNlIM+EID0gaWQgb24gSyBob2xkcyBpZmYgQVwqIHwgeCsxLgpDb3ByaW1hbGl0eSBpcyBzdWZmaWNpZW50IGJ1dCBub3QgbmVjZXNzYXJ5OiBlLmcuCihuXzEsbl8yKSA9ICgzLDYpLCBnXzEgPSB4wrIreCsxLCBnXzIgPSAoeOKBtisxKS8oeCsxKSBnaXZlcyBjb2ZfMSA9IGNvZl8yID0geCsxLApBXCogPSB4KzEsIEsgPSB7MCwgKDFfMywgMV82KX0gd2l0aCDPhCA9IGlkIGFsdGhvdWdoIGdjZCgzLDYpID0gMy4KQ2Vuc3VzOiA0OTYgY29tYm9zIG92ZXIgMjUgZ2NkPjEgcGFpcnMgcmVhbGl6ZSB0aGUgY29sbGFwc2Ugd2l0aCBLIOKJoCAwLgoKKiptaW4gz4Eg4omlIDIgcGFpciBrZXJuZWxzIGRvIGV4aXN0IGF0IGdjZCA+IDEqKiAoSzMyMzcgYXNrZWQgd2hldGhlciB0aGV5IGNhbgphcHBlYXIpOiAoNCw0KSwgZyA9IDE6IEFcKiA9ICh4KzEpXjQsIEsg4omFIEZfMlt4XS8oKHgrMSleNCksIGEgc2luZ2xlIEpvcmRhbgpibG9jayBvZiBzaXplIDQsIM+EIG9mIG9yZGVyIDQuICg2LDYpLCBnID0gMTogQVwqID0gKHgrMSnCsih4wrIreCsxKcKyLCBib3RoCs+GLXBhcnRzIHdpdGggbWluIHYgPSAyLiBUaGUgY29wcmltZSAiY29sbGFwc2UgdG8gcmVwZXRpdGlvbiBjb2RlcyIgaXMgdGh1cwpleGFjdGx5IHRoZSBjb3ByaW1lIHBoZW5vbWVub24sIG5vdCBhIGdlbmVyYWwgb25lLgoKIyMgRV8zIMOXIEVfMyAodGhlIG5hbWVkIGZpcnN0IHRhcmdldCBvZiB0aGUgSzMyMzcgb3BlbiBxdWVzdGlvbikKCkNfMSA9IENfMiA9IEVfMyA9IGN5Y2xpY18zKHgrMSkuIE4gPSA5LCBoID0geOKBtit4wrMrMSwgY29mXzEgPSBjb2ZfMiA9IHjCsit4KzEsCkFcKiA9IHjCsit4KzEuIFRoZW9yZW0gMzogZGltIEsgPSAyLCBLIOKJhSBGXzJbeF0vKHjCsit4KzEpLCBvcmQoz4R8X0spID0gMy4KRXhwbGljaXRseSBLID0geygoeCsxKWIsICh4KzEpYikgOiBiIOKIiCBGXzJbeF0vKHjCsit4KzEpfSA9CnsoMCwwKSwgKDEreCwxK3gpLCAoeCt4wrIseCt4wrIpLCAoMSt4wrIsMSt4wrIpfSBhbmQgz4QgY3ljbGljYWxseSBwZXJtdXRlcyB0aGUKdGhyZWUgbm9uemVybyBlbGVtZW50cyAoYSAzLW9yYml0KS4gVGhlIGtlcm5lbCBpcyAqKm5vdCoqIHBvaW50d2lzZSBmaXhlZCBieQrPhDogdGhlIEszMjM3IGNvbGxhcHNlIGZhaWxzIGF0IGdjZCA+IDEsIGFuZCB0aGUgY29ycmVjdCBpbnZhcmlhbnQgaXMgdGhlCm1vZHVsZSBzdHJ1Y3R1cmUgRl8yW3hdLyhBXCopLCBvZiB3aGljaCAiYWxsLW9uZXMgc2VsZWN0aW9uIiBpcyB0aGUgc3BlY2lhbApjYXNlIEFcKiB8IHgrMS4KCiMjIFZlcmlmaWNhdGlvbiAoY29tcHV0ZWQsIGZpbml0ZSkKCmBzY3JpcHRzL2dyaWRfZ2NkX2tlcm5lbF92ZXJpZnkucHlgIChzdGRsaWIgb25seSwgZGV0ZXJtaW5pc3RpYzsgSlNPTiBvdXRwdXQKYnl0ZS1pZGVudGljYWwgYWNyb3NzIHJlcnVucykuIDEzOTY3IGNvbWJvcyBBTEwgUEFTUyBpbiA1NyBzOgoKLSBrPTI6IDYwIHBhaXJzICg0NCB3aXRoIGdjZD4xLCAxNSBjb3ByaW1lIGNvbnRyb2xzICsgKDE1LDE2KSkgw5cgYWxsIGRpdmlzb3IKICBwYWlycyAoZ18xLGdfMikgb2YgKHhee25fMX0rMSwgeF57bl8yfSsxKSwgTiDiiaQgMjU2OiA4MjgxIGNvbWJvcy4KLSBr4omlMzogMjYgdHVwbGVzIChzaGFyZWQgZmFjdG9ycywgbWl4ZWQsIGNvcHJpbWUgY29udHJvbHMsIGs9NCksIDU2ODYgY29tYm9zLgotIENoZWNrczogWDEgZGltIEcgPSBkZWcgbGNtKGNvZik7IFgyIGRpbSBHID0gTiDiiJIgZGVnIGdjZChnX3IgaF9yKTsKICBYMmIgZ2VuZXJhdG9yIGlkZW50aXR5ICh4Xk4rMSkvZ2NkID0gbGNtOyBYMy9YM2IvWDNjIGRpbSBLIGJ5IHRoZSB0aHJlZQogIGZvcm1zIG9mIFRoZW9yZW0gMiAocmFuay1udWxsaXR5LCDiiI/iiJJsY20sIHBlci3PhiB2YWx1YXRpb25zKTsKICBYNCBrZXJuZWwgYmFzaXMgcmUtdmVyaWZpZWQgYnkgcG9seW5vbWlhbCBhcml0aG1ldGljIChpbmRlcGVuZGVudCBvZiB0aGUKICBsaW5lYXIgYWxnZWJyYSk7IFg1IGltYWdlIG1lbWJlcnNoaXAgc2FtcGxlOyBYNuKAk1g5IChrPTIpIGRpbSBLID0gZGVnIEFcKiwKICBleGlzdGVuY2Ugb2YgYSBnZW5lcmF0b3Igd2l0aCBhbm5paGlsYXRvciBleGFjdGx5IEFcKiAoY3ljbGljaXR5KSwKICDPhC1vcmRlciA9IG1pbntzIDogQVwqIHwgeF5zKzF9ID0gZ2VuZXJhdG9yIG9yYml0IHNpemUsIGFsbCBiYXNpcyBvcmJpdHMKICBkaXZpZGUgaXQsIGFuZCDPhCA9IGlkIOKfuiBBXCogfCB4KzEgKGJvdGggZGlyZWN0aW9ucywgY2Vuc3VzLXdpZGUpOwogIFIx4oCTUjMgY29wcmltZSByZWdyZXNzaW9uIChkaW0gSyA9IG1heCgwLCPOuuKIkjEpID0gzqPPgeKIkm1heM+BIGFuZCBmdWxsIGVxdWFsaXR5CiAgd2l0aCB0aGUgZXZlbi1wYXJpdHkgYWxsLW9uZXMgc2VsZWN0aW9uIHNldCwgSzMyMzEvSzMyMzIvSzMyMzcpOwogIFQ1YeKAk1Q1YyBpZGVudGljYWwtZmFjdG9yIG1vZHVsZSBjbGFpbXMgKGFubihLKSA9IGNvZiwKICBkaW0gSyA9IChr4oiSMSnCt2RlZyBjb2YsIM+ELW9yZGVyID0gb3JkKHggbW9kIGNvZikpLgotIE5vdGFibGUgY2Vuc3VzIGZhY3RzOiAzMzYwIGs9MiBjb21ib3Mgd2l0aCBnY2Q+MSBoYXZlIM+EID0gaWQgb24gSwogIChjb2xsYXBzZSBiZXlvbmQgY29wcmltYWxpdHkpOyA0NCBwYWlycyByZWFjaCBBXCogd2l0aCBkZWcg4omlIDIKICAoSm9yZGFuLXR5cGUgcGFpciBrZXJuZWxzIHdpdGggbWluIHYg4omlIDIsIGltcG9zc2libGUgaW4gdGhlIGNvcHJpbWUgd29ybGQpLgoKIyMgTm90IGNsYWltZWQgKGVwaXN0ZW1pYyBoeWdpZW5lKQoKMS4gQXQgZ2NkID4gMSB0aGVyZSBpcyBubyBDUlQgcmVsYWJlbGluZyBvZiB0aGUgYXhpcy1zdW0gZ3JpZCBjb2RlCiAgIENfMeKKl0Zee+KApn0r4oCmIGJ5IGltIM68IChkaW1lbnNpb25zIGFscmVhZHkgZGlmZmVyLCBlLmcuIEVfM8OXRV8zIGF4aXMtc3VtCiAgIGRpbSA4IHZzIGltIM68IGRpbSAyKS4gVGhlb3JlbSAxIGRlc2NyaWJlcyDOvCdzIGltYWdlIGluIHRoZSBwb2x5bm9taWFsCiAgIGZvcm1hbGlzbSBvbmx5OyBjeWNsaWNpdHkvYXV0b21vcnBoaXNtIHF1ZXN0aW9ucyBmb3IgdGhlIGF4aXMtc3VtIGdyaWQKICAgY29kZSAoSzMyMzQvSzMyMzUpIGFyZSB1bnRvdWNoZWQgYnkgdGhpcyBraXQuCjIuIGsg4omlIDMgbW9kdWxlIHN0cnVjdHVyZSBiZXlvbmQgaWRlbnRpY2FsIGZhY3RvcnM6IHBlciDPhiwgS17PhiBpcyB0aGUga2VybmVsCiAgIG9mIGEgdW5pdC13ZWlnaHRlZCBzdW0g4oqVX3IgRl8yW3hdLyjPhl57dl97z4Yscn19KSDihpIgRl8yW3hdLyjPhl57bWF4X3Igdn0pOwogICBpdHMgZGltZW5zaW9uIGlzIHVuaXZlcnNhbCAoVGhlb3JlbSAyKSBidXQgaXRzIG1vZHVsZSBpc29tb3JwaGlzbSB0eXBlCiAgIGRlcGVuZHMgb24gdGhlIHVuaXRzIGgnX3IuIFRoZSBjZW5zdXMgcmVjb3JkcyBhbm4oSykgYW5kIGVtcGlyaWNhbAogICDPhC1vcmRlcnM7IHRoZSBnZW5lcmFsIGludmFyaWFudC1mYWN0b3IgY2xhc3NpZmljYXRpb24gaXMgb3Blbi4KICAgKipbUkVTT0xWRUQgaW4gdGhlIDA1MTV6IGFkZGVuZHVtIGJlbG93OiB0aGUgaXNvbW9ycGhpc20gdHlwZSBpcyBpbiBmYWN0CiAgIHVuaXQtaW5kZXBlbmRlbnQg4oCUIFRoZW9yZW0gNi4gVGhpcyBpdGVtIGlzIGtlcHQgZm9yIHRoZSByZWNvcmQuXSoqCjMuIFRoZSB0aGVvcmVtcyBhcmUgdW5pdmVyc2FsOyB0aGUgY2Vuc3VzIGlzIGZpbml0ZSBzdXBwb3J0CiAgIChOIOKJpCAyNTYsIGsg4omkIDQsIDEzOTY3IGNvbWJvcykuCjQuIDExw5cxMSBlbXB0eSBib2FyZCByZW1haW5zIFVOS05PV047IHZlcmRpY3RzIG5vdCBjb25zdW1lZDsgY2hlY2sucHkgLwogICBidWlsZC5weSBub3QgcnVuIChubyByZXBvIGNoZWNrb3V0LCBwZXIgZmFzdGxhbmUgY29udmVudGlvbikuCgojIyBJbXBsZW1lbnRhdGlvbiBsZXNzb25zIChyZWNvcmRlZCBmb3IgZnV0dXJlIGtpdHMpCgotIEdGKDIpIFJSRUY6IGEgcGl2b3Qgcm93IG11c3QgYmUgcmVkdWNlZCBhZ2FpbnN0ICoqYWxsKiogZXhpc3RpbmcgcGl2b3QKICBjb2x1bW5zIGJlZm9yZSBpbnNlcnRpb24gKHNhbWUgbGVzc29uIGFzIHRoZSAwMzIweiBraXQsIGhpdCBhZ2FpbiBoZXJlOgogIGluc2VydGluZyB0aGUgdG9wLWJpdCByb3cgd2l0aG91dCBjbGVhcmluZyBsb3dlciBwaXZvdCBiaXRzIHByb2R1Y2VkIHdyb25nCiAgbnVsbHNwYWNlczsgdGhlIGluZGVwZW5kZW50IHBvbHlub21pYWwtYXJpdGhtZXRpYyBjaGVjayBYNCBjYXVnaHQgaXQpLgotIFRoZSBrZXJuZWwgb2YgdGhlIGRvbWFpbiBtYXAgaXMgdGhlICoqb3J0aG9nb25hbCBjb21wbGVtZW50IG9mIHRoZSBjb2x1bW4KICBzcGFjZSoqIGluIEZfMl57ZGltIGRvbWFpbn0sIG5vdCB0aGUgbnVsbHNwYWNlIGluIEZfMl5OLgotIGBwbGNtYCBtdXN0IHVzZSBwb2x5bm9taWFsIGRpdmlzaW9uIChwZGl2bW9kKSwgbmV2ZXIgaW50ZWdlciBgLy9gCiAgKGludGVnZXIgZGl2aXNpb24gc2lsZW50bHkgcHJvZHVjZXMgd3JvbmcgbGNtcyBleGFjdGx5IGluIHRoZQogIGdjZD4xIGNhc2VzIHRoaXMga2l0IHRhcmdldHMpLgotIERpdmlzaWJpbGl0eSBkaXJlY3Rpb25zIGFyZSBlYXN5IHRvIGludmVydCB1bmRlciB0aW1lIHByZXNzdXJlOgogICJBXCogfCB4XnMrMSIgaXMgcG1vZCh4XnMrMSwgQVwqKSA9PSAwOyAiQVwqIHwgeCsxIiBpcyBwbW9kKHgrMSwgQVwqKSA9PSAwLgogIFR3byBvZiB0aGUgZm91ciBidWdzIGZvdW5kIGR1cmluZyBkZXZlbG9wbWVudCB3ZXJlIGRpcmVjdGlvbiBpbnZlcnNpb25zLgoKIyMgQWRkZW5kdW0gKHNhbWUgc2Vzc2lvbiwgMDUxNXopOiBtb2R1bGUgY2xhc3NpZmljYXRpb24gZm9yIEFMTCBrIOKJpSAyCgpUaGlzIHJlc29sdmVzICJOb3QgY2xhaW1lZCIgaXRlbSAyIGFib3ZlLiBUaGUgayDiiaUgMyBtb2R1bGUgaXNvbW9ycGhpc20KdHlwZSBpcyAqKm5vdCoqIHVuaXQtZGVwZW5kZW50IGFmdGVyIGFsbDogdGhlIGludmFyaWFudCBmYWN0b3JzIG9mIEtez4YgYXJlCnRoZSB2YWx1YXRpb25zIHZfe8+GLHJ9IHdpdGggT05FIG1heGltdW0gcmVtb3ZlZCwgZm9yIGFyYml0cmFyeSB1bml0IHdlaWdodHMuClRoZW9yZW0gMidzICJzdW0gbWludXMgbWF4IiBkaW1lbnNpb24gZm9ybXVsYSBpcyB0aGUgZGltZW5zaW9uIHNoYWRvdyBvZiBhCm1vZHVsZS1sZXZlbCBzdGF0ZW1lbnQuCgojIyMgUmVkdWN0aW9uIHRvIGEgdW5pdC13ZWlnaHRlZCBrZXJuZWwgcHJvYmxlbQoKRml4IM+GLCB3cml0ZSB2X3IgPSB2X3vPhixyfSwgVyA9IG1heF9yIHZfciwgbSA9IG1fz4YsIGFuZCAoYXMgaW4gTGVtbWEgMikKaF9yID0gz4Zee23iiJLOvF9yfSBoJ19yIHdpdGggaCdfciBhIHVuaXQuIEZvciBjX3IgPSDPhl57ZV9yfSB1X3Ig4oiIIENfcl7PhgoodV9yIOKIiCBGXzJbeF0vKM+GXnt2X3J9KSkgdGhlIGtlcm5lbCBjb25kaXRpb24gzqNfciBjX3IgaF9yIOKJoSAwIChtb2Qgz4ZebSkKcmVhZHMgzqNfciDPhl57beKIknZfcn0gaCdfciB1X3Ig4omhIDAgKG1vZCDPhl5tKS4gRXZlcnkgdGVybSBpcyBkaXZpc2libGUgYnkKz4Zee23iiJJXfTsgZGl2aWRpbmcgdGhlIGNvbmdydWVuY2UgYnkgz4Zee23iiJJXfSAoYSBiaWplY3Rpb24gb24gc29sdXRpb24gc2V0cywKeC1lcXVpdmFyaWFudCBvbiBib3RoIHNpZGVzKToKCiAgS17PhiDiiYUgSyh3LCBoJykgOj0geyh1X3IpIOKIiCDiipVfciBGXzJbeF0vKM+GXnt2X3J9KSA6CiAgICAgICAgICAgICAgICAgICAgIM6jX3Igz4Zee1fiiJJ2X3J9IGgnX3IgdV9yIOKJoSAwIChtb2Qgz4ZeVyl9LAoKYSBrZXJuZWwgcHJvYmxlbSB3aXRoIGV4cG9uZW50IHZlY3RvciB3ID0gKHZfMSzigKYsdl9rKSBhbmQgKiphcmJpdHJhcnkKdW5pdHMqKiBoJ19yIChpbnZlcnRpYmxlIG1vZCDPhl5XIHNpbmNlIGdjZChoJ19yLCDPhikgPSAxKS4KCiMjIyBMZW1tYSBBICh1bmlxdWUtbWF4IHJlY3Vyc2lvbikKCklmIHdfMSA9IFcgPiB3X3IgZm9yIGFsbCByIOKJpSAyLCB0aGVuIGV2ZXJ5ICh1X3IpIOKIiCBLKHcsIGgnKSBoYXMKdmFsKHVfMSkg4omlIDEsIGFuZAoKICAodV8xLCB1XzIsIOKApiwgdV9rKSDihqYgKHVfMS/PhiwgdV8yLCDigKYsIHVfaykKCmlzIGFuIEZfMlt4XS1tb2R1bGUgaXNvbW9ycGhpc20gSyh3LCBoJykg4omFIEsodycsIGgnKSB3aXRoCncnID0gKFfiiJIxLCB3XzIsIOKApiwgd19rKSBhbmQgdGhlIFNBTUUgdW5pdHMuCgoqUHJvb2YuKiBUaGUgciA9IDEgdGVybSBvZiB0aGUgY29uZGl0aW9uIGhhcyB2YWx1YXRpb24gdmFsKHVfMSkgKyAwOyBldmVyeQpvdGhlciB0ZXJtIGhhcyB2YWx1YXRpb24g4omlIFcg4oiSIHdfciDiiaUgMS4gSWYgdmFsKHVfMSkgPSAwIHRoZSBzdW0gaGFzCnZhbHVhdGlvbiAwLCBpdHMgZGVncmVlLTAgcGFydCBiZWluZyBoJ18xwrcodW5pdCBwYXJ0IG9mIHVfMSkg4omiIDAgbW9kIM+GCihoJ18xIGlzIGEgdW5pdCkg4oCUIGNvbnRyYWRpY3Rpb24uIFNvIHVfMSA9IM+GYiB3aXRoIGIg4oiIIEZfMlt4XS8oz4Zee1fiiJIxfSkKKHdlbGwgZGVmaW5lZDogz4bCt0ZfMlt4XS8oz4ZeVykg4omFIEZfMlt4XS8oz4Zee1fiiJIxfSkgYXMgbW9kdWxlcykuIFN1YnN0aXR1dGluZwphbmQgZGl2aWRpbmcgdGhlIGNvbmdydWVuY2UgYnkgz4YgZ2l2ZXMgZXhhY3RseSB0aGUgSyh3JywgaCcpIGNvbmRpdGlvbgooY29tcG9uZW50IDEgbm93IGNhcnJpZXMgd2VpZ2h0IM+GXntXJ+KIkncnXzF9ID0gz4ZeMCwgdGhlIG90aGVycwrPhl57V+KIkjHiiJJ3X3J9KS4gVGhlIG1hcCBpcyB4LWVxdWl2YXJpYW50IGFuZCBiaWplY3RpdmUgKGludmVyc2UKKGIsIHVfMiwg4oCmKSDihqYgKM+GYiwgdV8yLCDigKYpKS4g4oiOCgojIyMgTGVtbWEgQiAodGllZC1tYXggYmFzZSBjYXNlKQoKSWYgd18xID0g4oCmID0gd19zID0gVyAocyDiiaUgMiB0aWVkIG1heGltYSwgYWZ0ZXIgcmVvcmRlcmluZykgdGhlbgoKICBLKHcsIGgnKSDiiYUgKEZfMlt4XS8oz4ZeVykpXntz4oiSMX0g4oqVIOKKlV97cj5zfSBGXzJbeF0vKM+GXnt3X3J9KS4KCipQcm9vZi4qIExldCBBID0gRl8yW3hdLyjPhl5XKS4gVGhlIHZhcmlhYmxlIGNoYW5nZQoodV8xLOKApix1X3MpIOKGpiAodiwgdV8yLCDigKYsIHVfcyksIHYgPSDOo197aeKJpHN9IGgnX2kgdV9pLCBpcyBhbiBBLW1vZHVsZQphdXRvbW9ycGhpc20gb2YgQV5zIChpbnZlcnNlIHVfMSA9IGgnXzFeey0xfSh2ICsgzqNfe2niiaUyfSBoJ19pIHVfaSk7IGgnXzEgaXMKYSB1bml0IG1vZCDPhl5XKS4gSW4gdGhlIG5ldyB2YXJpYWJsZXMgdGhlIGNvbmRpdGlvbiBiZWNvbWVzCnYgPSBUX3NtYWxsKHVfe3MrMX0s4oCmLHVfaykgd2l0aCBUX3NtYWxsID0gzqNfe3I+c30gz4Zee1fiiJJ3X3J9IGgnX3IgdV9yIGEKbW9kdWxlIG1hcCBpbnRvIEEuIEZvciBldmVyeSAodV8yLOKApix1X3MsIHVfe3MrMX0s4oCmLHVfaykgdGhlcmUgaXMgZXhhY3RseQpvbmUgdiwgYW5kIHRoZSBjb3JyZXNwb25kZW5jZSBpcyB4LWVxdWl2YXJpYW50LiBIZW5jZSBLIOKJhSBBXntz4oiSMX0g4oqVCuKKlV97cj5zfSBGXzJbeF0vKM+GXnt3X3J9KTogdGhlIHNtYWxsIGNvbXBvbmVudHMgY29udHJpYnV0ZSB0aGVpciBGVUxMIGN5Y2xpYwptb2R1bGVzLCB1bnJlc3RyaWN0ZWQuIOKIjgoKIyMjIFRoZW9yZW0gNiAobW9kdWxlIGNsYXNzaWZpY2F0aW9uLCBhbnkgayDiiaUgMiwgYW55IHVuaXRzKQoKKipLXs+GIOKJhSDiipVfe3Ig4omgIHIqfSBGXzJbeF0vKM+GXnt2X3J9KSoqLCB3aGVyZSByKiBpcyBBTlkgaW5kZXggYWNoaWV2aW5nCnRoZSBtYXhpbXVtIFcgKGVxdWl2YWxlbnRseTogdGhlIG11bHRpc2V0IG9mIGludmFyaWFudCBmYWN0b3JzIG9mIEtez4YgaXMKe3ZfMSzigKYsdl9rfSB3aXRoIG9uZSBtYXhpbXVtIGVudHJ5IHJlbW92ZWQpLiBHbG9iYWxseQoKICAqKksg4omFIOKKlV/PhiDiipVfe3Ig4omgIHIqKM+GKX0gRl8yW3hdLyjPhl57dl97z4Yscn19KS4qKgoKT25seSB1bml0LW5lc3Mgb2YgdGhlIHdlaWdodHMgaXMgdXNlZDsgdGhlIGlzb21vcnBoaXNtIHR5cGUgaXMgaW5kZXBlbmRlbnQKb2YgdGhlIHVuaXRzIGgnX3IuCgoqUHJvb2YuKiBJbmR1Y3Rpb24gb24gVy4gSWYgVyA9IDAgYWxsIHZfciA9IDAgYW5kIEtez4YgPSAwIChlbXB0eSBzdW0pLgpJZiB0aGUgbWF4aW11bSBpcyB0aWVkIChzIOKJpSAyKSwgTGVtbWEgQiBnaXZlcyBleGFjdGx5IHRoZSBjbGFpbWVkIG11bHRpc2V0Cih7V31ee3PiiJIxfSDiiKoge3dfciA6IHIgPiBzfSkuIElmIHRoZSBtYXhpbXVtIGlzIHVuaXF1ZSwgTGVtbWEgQSByZWR1Y2VzIHRvCncnIHdpdGggbWF4IFfiiJIxLCBhbmQgdGhlIG11bHRpc2V0ICJ3JyBtaW51cyBvbmUgbWF4IiBlcXVhbHMgIncgbWludXMgb25lCm1heCIgKHJlbW92aW5nIG9uZSBjb3B5IG9mIFfiiJIxIGZyb20ge1fiiJIxLCB3XzIs4oCmLHdfa30gbGVhdmVzCnt3XzIs4oCmLHdfa30gcGx1cywgaWYgc29tZSB3X3IgPSBX4oiSMSwgb25lIHN1cnZpdmluZyBjb3B5IOKAlCBpbiBib3RoIGNhc2VzCmV4YWN0bHkge3ZfMSzigKYsdl9rfSBtaW51cyB0aGUgdW5pcXVlIG1heGltdW0gVykuIOKIjgoKIyMjIENvcm9sbGFyaWVzIChhbGwgayDiiaUgMiwgbm8gY29wcmltYWxpdHkpCgpMZXQgdV/PhiA6PSB0aGUgc2Vjb25kLWxhcmdlc3QgdmFsdWUgb2YgdGhlIG11bHRpc2V0IHt2X3vPhixyfX1fcgooPSBtYXggb3ZlciByIOKJoCByKjsgdV/PhiA9IDAgaWYgZmV3ZXIgdGhhbiB0d28gZmFjdG9ycyBoYXZlIHYgPiAwKS4KCjEuICoqZGltKiogSyA9IM6jX8+GIGRlZyjPhikozqNfciB2X3vPhixyfSDiiJIgbWF4X3Igdl97z4Yscn0pIOKAlCBUaGVvcmVtIDIgaXMgbm93CiAgIGEgY29yb2xsYXJ5IG9mIHRoZSBtb2R1bGUgY2xhc3NpZmljYXRpb24uCjIuICoqYW5uKEspID0g4oiPX8+GIM+GXnt1X8+GfSoqIChwZXIgz4YsIHRoZSBsYXJnZXN0IHN1cnZpdmluZyBpbnZhcmlhbnQgZmFjdG9yKS4KMy4gKipvcmQoz4R8X0spID0gbGNtX8+GIG9yZCh4IG1vZCDPhl57dV/Phn0pKiouCjQuICoqSyBpcyBhIGN5Y2xpYyBGXzJbeF0tbW9kdWxlIOKfuiBmb3IgZXZlcnkgz4YsIGF0IG1vc3QgdHdvIGZhY3RvcnMgcgogICBoYXZlIHZfe8+GLHJ9ID4gMC4qKiAoQ3ljbGljIOKfuiBkaW0gSyA9IGRlZyBhbm4oSykgYnkgdGhlIHN0cnVjdHVyZQogICB0aGVvcmVtOyB0aGUgc3VtbWFuZHMgZm9yIGEgZml4ZWQgz4Ygc2hhcmUgdGhlIHByaW1lIM+GLikgRm9yIGsgPSAyIHRoaXMKICAgaXMgYXV0b21hdGljIGFuZCB1X8+GID0gbWluKHZfe8+GLDF9LCB2X3vPhiwyfSksIHNvIGFubihLKSA9IGdjZChjb2ZfMSwKICAgY29mXzIpID0gQVwqIGFuZCBUaGVvcmVtIDMgaXMgcmVjb3ZlcmVkIGFzIGEgY29yb2xsYXJ5LiBGb3IgayDiiaUgMwogICBpZGVudGljYWwgZmFjdG9ycyBpdCBmYWlscyAoayDiiaUgMyBub256ZXJvIHYncyksIGNvbnNpc3RlbnQgd2l0aAogICBQcm9wb3NpdGlvbiA0Lgo1LiAqKs+EID0gaWQgb24gSyDin7ogYW5uKEspIHwgKHgrMSkg4p+6IHVfe3grMX0g4omkIDEgYW5kIHVfz4YgPSAwIGZvcgogICDPhiDiiaAgeCsxKiog4oCUIHRoZSBrIOKJpSAzIGNvbGxhcHNlIGJvdW5kYXJ5IChsb2cgY2FuZGlkYXRlIChiKSkuCgojIyMgQWRkZW5kdW0gdmVyaWZpY2F0aW9uIChjb21wdXRlZCwgZmluaXRlKQoKYHNjcmlwdHMvZ3JpZF9nY2Rfa2VybmVsX21vZHVsZV92ZXJpZnkucHlgIChzdGRsaWIgb25seSwgZGV0ZXJtaW5pc3RpYywKYnl0ZS1pZGVudGljYWwgcmVydW5zOyByZXVzZXMgdGhlIHNpYmxpbmcgdmVyaWZpZXIncyBhcml0aG1ldGljKS4gQ2Vuc3VzCmV4cGFuZGVkIHRvIDMzNDA1IGNvbWJvcywgQUxMIFBBU1MgaW4gNjcgczoKCi0gaz0yOiAxNyBwYWlycyAoaW5jbC4gKDE2LDE2KSB3aXRoIG0gPSAxNiwgKDEyLDEyKSB3aXRoIG0gPSA0LCBjb3ByaW1lCiAgY29udHJvbHMpIMOXIGFsbCBkaXZpc29yIHBhaXJzOyBr4omlMzogNTMgdHVwbGVzIGluY2wuICgxNiw4LDQpLCAoOCw4LDgpLAogICgxMiwxMiwzKSwgKDYsNiwxMiksICg0LDQsMTYpICh1bmlxdWUtbWF4IGNoYWlucyBhbmQgdGllZCBtYXhpbWEgd2l0aAogIHNtYWxsIGNvbXBvbmVudHMpLCBrPTQgKDkgdHVwbGVzKSwgaz01ICgzIHR1cGxlcyksIGs9NiAoMiB0dXBsZXMpLgotIE0wOiBrZXJuZWwgYmFzaXMgaW4ga2VyIM68IEFORCBkaW0gSyA9IM6jIGRpbSBDX3Ig4oiSIGRlZyBMIChjb21wbGV0ZW5lc3MgYnkKICByYW5rLW51bGxpdHkgKyBUaGVvcmVtIDIpLgotIE0xOiBwZXItz4YgaW52YXJpYW50IGZhY3RvcnMgZnJvbSB0aGUgZW1waXJpY2FsIG9yZGVyIHNwZWN0cnVtCiAgZGlte2Mg4oiIIEsgOiDPhl5qIGMgPSAwfSA9IGRlZyjPhinCt86jX2kgbWluKGosIGNfaSkgKHJlY292ZXJlZCBieSBzZWNvbmQKICBkaWZmZXJlbmNlczogI3tjX2kg4omlIGp9ID0gKGRfaiDiiJIgZF97auKIkjF9KS9kZWcoz4YpKSBlcXVhbCB0aGUgcHJlZGljdGVkCiAgbXVsdGlzZXQge3Zfcn0gbWludXMgb25lIG1heCwgZm9yIGV2ZXJ5IM+GIG9mIGV2ZXJ5IGNvbWJvLgotIE0yOiBhbm4oSykgPSDiiI9fz4Ygz4Zee3Vfz4Z9IChhbm5paGlsYXRvcnMgY29tcHV0ZWQgZXhhY3RseSBmcm9tIHRoZSBiYXNpcykuCi0gTTM6IG9yZCjPhHxfSykgPSBsY21fz4Ygb3JkKHggbW9kIM+GXnt1X8+GfSksIGJvdGggc2lkZXMgZXhhY3QuCi0gTTQ6IGN5Y2xpYyDin7ogZGltIEsgPSBkZWcgYW5uKEspLCBtYXRjaGluZyB0aGUgcHJlZGljdGlvbiAicGVyIM+GIGF0IG1vc3QKICB0d28gbm9uemVybyB2IjsgYWxsIDExNDU5IGN5Y2xpYyBjb21ib3MgYW5kIGFsbCAxOTM3NCBub24tY3ljbGljIGNvbWJvcwogIGNsYXNzaWZpZWQgY29ycmVjdGx5OyBrPTIgbmV2ZXIgbm9uLWN5Y2xpYyAoVGhlb3JlbSAzIHJlZ3Jlc3Npb24pLgoKTm90IGNsYWltZWQgKGFkZGVuZHVtKTogdGhlIGNlbnN1cyBpcyBmaW5pdGUgc3VwcG9ydCAoTiDiiaQgNTQwLCBrIOKJpCA2LAptX8+GIOKJpCAxNik7IHRoZSB0aGVvcmVtcyBhcmUgdW5pdmVyc2FsIHdpdGggY29tcGxldGUgcHJvb2ZzIGFib3ZlLiBUaGUKdmFyaWFibGUgY2hhbmdlIGluIExlbW1hIEIgaXMgbm90IGNhbm9uaWNhbCAoaXQgZGVwZW5kcyBvbiBoJ18xKSwgc28gdGhlCmNsYXNzaWZpY2F0aW9uIGlzIGFuIGlzb21vcnBoaXNtIHR5cGUsIG5vdCBhIGNhbm9uaWNhbCBzcGxpdHRpbmc7IG5vCnN0YXRlbWVudCBpcyBtYWRlIGFib3V0IM+ELWludmFyaWFudCBjb21wbGVtZW50cyBvciB0aGUgb3JiaXQgc3RydWN0dXJlCmluc2lkZSBLIGJleW9uZCBvcmQoz4R8X0spLiAxMcOXMTEgZW1wdHkgYm9hcmQgcmVtYWlucyBVTktOT1dOOyB2ZXJkaWN0cwpub3QgY29uc3VtZWQ7IGNoZWNrLnB5IC8gYnVpbGQucHkgbm90IHJ1biAobm8gcmVwbyBjaGVja291dCwgZmFzdGxhbmUKY29udmVudGlvbikuCg==
+# Non-coprime grid-sum map: universal image and kernel structure (0445z kit)
+
+Verification kit for **K3238** (仮番号). Resolves the open question recorded in
+K3237: the kernel/image structure of the grid-sum map μ when the factor lengths
+are **not** pairwise coprime (first target E_3×E_3, φ≠x+1 coupling, and the
+non-coprime generalization of the image ideal chain).
+
+Everything here is proved universally (any k ≥ 2, any n_r ≥ 2, any parities,
+**no coprimality**) by elementary ideal arithmetic in F_2[x]; the script is a
+deterministic finite check (13967 combos, ALL PASS, byte-identical reruns).
+
+## Setup
+
+- k ≥ 2, n_1,…,n_k ≥ 2, N = ∏ n_r, R = F_2[x]/(x^N+1).
+- g_r | x^{n_r}+1 monic; C_r = ideal(g_r) ⊆ F_2[x]/(x^{n_r}+1)
+  (cyclic code, dim C_r = n_r − deg g_r).
+- h_r = (x^N+1)/(x^{n_r}+1).
+- **μ: C_1 × … × C_k → R, (a_r) ↦ Σ_r a_r h_r mod x^N+1.**  G = im μ, K = ker μ.
+- cof_r := (x^{n_r}+1)/g_r (the "check cofactor").
+- τ := multiplication by x on every component (simultaneous cyclic shift);
+  all spaces below are F_2[x]-modules with x acting as τ.
+- Factorizations: x^{n_r}+1 = ∏_φ φ^{μ_{φ,r}}, x^N+1 = ∏_φ φ^{m_φ},
+  e_{φ,r} = val_φ(g_r), **v_{φ,r} = val_φ(cof_r) = μ_{φ,r} − e_{φ,r} ≥ 0**.
+  n_r | N ⟹ μ_{φ,r} ≤ m_φ for all r, φ.
+- L := lcm(cof_1,…,cof_k), so val_φ(L) = max_r v_{φ,r}.
+
+## Lemma 0 (component embedding)
+
+For each r, ι_r: F_2[x]/(x^{n_r}+1) → R, a ↦ a·h_r mod x^N+1, is an injective
+F_2[x]-module hom, and ι_r(C_r) = ideal(g_r h_r) ⊆ R.
+
+*Proof.* If a h_r ≡ 0 mod x^N+1 then a h_r = q h_r (x^{n_r}+1) in F_2[x];
+F_2[x] is a domain and h_r ≠ 0, so a = q(x^{n_r}+1), i.e. a ≡ 0. Image of
+C_r = {g_r u h_r : u ∈ F_2[x]/(x^{n_r}+1)} ⊆ ideal(g_r h_r); conversely an
+element g_r h_r c (c ∈ R) equals g_r h_r (c mod x^{n_r}+1) because
+g_r h_r (x^{n_r}+1) = g_r (x^N+1) ≡ 0, and g_r (c mod x^{n_r}+1) ∈ C_r. ∎
+
+## Theorem 1 (universal image; no coprimality)
+
+**G = ideal(gcd(g_1h_1,…,g_kh_k, x^N+1)) = ideal((x^N+1)/L).**
+
+*Proof.* G = Σ_r ι_r(C_r) = Σ_r ideal(g_r h_r) = ideal of the gcd with the
+modulus (sum of ideals in the PIR R). val_φ(g_r h_r) = e_{φ,r} + m_φ − μ_{φ,r}
+= m_φ − v_{φ,r}, so the gcd has val_φ = m_φ − max_r v_{φ,r} = val_φ(x^N+1) −
+val_φ(L); hence gcd = (x^N+1)/L. ∎
+
+In the coprime case this is exactly the K3229/K3230 generator formula (there
+obtained via CRT relabeling; here it is an ideal identity that needs no
+coprimality). Note carefully: at gcd > 1 there is **no** CRT relabeling of the
+axis-sum grid code by im μ (see "Not claimed" below); Theorem 1 is a statement
+about μ's image in the polynomial formalism.
+
+## Lemma 1 (localization over φ)
+
+CRT gives F_2[x]/(x^{n_r}+1) = ⊕_φ F_2[x]/(φ^{μ_{φ,r}}) and
+C_r = ⊕_φ C_r^φ with C_r^φ = ideal(φ^{e_{φ,r}}) ⊆ F_2[x]/(φ^{μ_{φ,r}});
+likewise R = ⊕_φ R^φ with R^φ = F_2[x]/(φ^{m_φ}). μ decomposes as
+⊕_φ ν^φ, ν^φ: Π_r C_r^φ → R^φ, (c_r) ↦ Σ_r c_r h_r mod φ^{m_φ}. Hence
+**K = ⊕_φ K^φ** (K^φ := ker ν^φ) and dim K = Σ_φ dim K^φ. ∎
+
+## Lemma 2 (per-component image ideal)
+
+In R^φ = F_2[x]/(φ^{m_φ}), the image of the r-th summand of ν^φ is
+**ideal(φ^{m_φ − v_{φ,r}})** (and is 0 iff v_{φ,r} = 0).
+
+*Proof.* Write h_r = φ^{m_φ−μ_{φ,r}} h'_r with gcd(h'_r, φ) = 1. For
+c = φ^{e}u ∈ C_r^φ (u ∈ F_2[x]/(φ^{μ−e})): c h_r = φ^{e+m−μ} (u h'_r) =
+φ^{m−v} (u h'_r). As u ranges over F_2[x]/(φ^{v}) (v = μ−e = v_{φ,r}),
+u h'_r ranges over F_2[x]/(φ^{v}) since h'_r is a unit; so the image is
+φ^{m−v}·F_2[x]/(φ^{v}) = ideal(φ^{m−v}). ∎
+
+## Theorem 2 (universal dimension)
+
+**dim G = Σ_φ deg(φ)·max_r v_{φ,r} = deg L**,
+**dim K = Σ_r dim C_r − deg L = deg(∏_r cof_r) − deg L
+       = Σ_φ deg(φ)·(Σ_r v_{φ,r} − max_r v_{φ,r}).**
+
+*Proof.* Ideals of F_2[x]/(φ^{m}) form the chain (φ^0) ⊃ (φ^1) ⊃ … ⊃ (φ^m) = 0,
+so im ν^φ = Σ_r ideal(φ^{m−v_{φ,r}}) = ideal(φ^{m − max_r v_{φ,r}}), of
+F_2-dimension deg(φ)·max_r v_{φ,r}. Sum over φ (Lemma 1) and use
+val_φ(L) = max_r v_{φ,r} for the first claim. Rank-nullity on μ gives the
+second; deg(∏ cof_r) = Σ_φ deg(φ) Σ_r v_{φ,r} for the third form. ∎
+
+This is the non-coprime generalization of the "image ideal chain": for each φ
+the component images form one chain, the sum is the largest term, and the
+kernel loses "the max" per φ, weighted by deg(φ). Coprimality is exactly the
+statement that only the x+1-chain ever has two or more contributors.
+
+## Theorem 3 (k = 2: kernel is a cyclic module)
+
+For k = 2 let **A\* := gcd(cof_1, cof_2)**. Then, as F_2[x]-modules (τ = x),
+
+**K ≅ F_2[x]/(A\*)** (cyclic with annihilator (A\*)), and:
+
+(a) dim K = deg A\*;
+(b) τ|_K = id ⟺ A\* | (x+1);
+(c) ord(τ|_K) = min{s ≥ 1 : A\* | x^s+1}, and it **divides gcd(n_1, n_2)**;
+(d) K = 0 ⟺ A\* = 1.
+
+*Proof.* By Lemma 1, K = ⊕_φ K^φ, and K^φ = 0 unless φ divides both cofactors
+(if v_{φ,1} = 0 then the first summand's image is 0 and the second summand is
+injective: c_2 h_2 ≡ 0 mod φ^m ⟺ val(c_2) ≥ μ_{φ,2} ⟺ c_2 = 0). So only
+φ | A\* contribute. Fix such φ, write μ_r = μ_{φ,r}, e_r = e_{φ,r},
+v_r = v_{φ,r} = μ_r − e_r, and assume μ_1 ≤ μ_2, δ = μ_2 − μ_1 ≥ 0. Factor
+φ^{m−μ_2} out of ν^φ (m ≥ μ_2):
+
+  ν^φ(c_1,c_2) ≡ 0 mod φ^m ⟺ c_1 φ^δ h'_1 + c_2 h'_2 ≡ 0 mod φ^{μ_2}.
+
+So K^φ is the graph {(c_1, c_1 φ^δ h'_1 h'_2^{-1} mod φ^{μ_2})} over the set of
+valid c_1, where valid means c_1 ∈ ideal(φ^{e_1}) ⊆ F_2[x]/(φ^{μ_1}) and
+val(c_2) ≥ e_2, i.e. val(c_1) + δ ≥ e_2 (units do not change valuations;
+c_2 = 0 is allowed and corresponds to val(c_1) = μ_1). Hence valid c_1 form
+the ideal (φ^{e\*}) with e\* = max(e_1, e_2 − δ), and
+
+  K^φ ≅ ideal(φ^{e\*}) ⊆ F_2[x]/(φ^{μ_1}) ≅ F_2[x]/(φ^{μ_1 − e\*}),
+  μ_1 − e\* = μ_1 − max(e_1, e_2−δ) = min(v_1, v_2) = val_φ(A\*).
+
+All maps are x-equivariant (multiplication by φ^δ·unit commutes with x), so
+K ≅ ⊕_{φ|A\*} F_2[x]/(φ^{val_φ(A\*)}) ≅ F_2[x]/(A\*) by CRT. (a) is dim;
+(b): τ = id ⟺ x ≡ 1 mod A\* ⟺ A\* | x+1. (c): the order of x mod A\*;
+A\* | cof_r | x^{n_r}+1 gives x^{n_r} ≡ 1 mod A\* for r = 1,2, so the order
+lies in the subgroup generated by n_1, n_2, i.e. divides gcd(n_1,n_2).
+(d): F_2[x]/(A\*) = 0 ⟺ A\* = 1. ∎
+
+## Proposition 4 (identical factors, k ≥ 3)
+
+If (n_r, g_r) = (n, g) for all r, then **K ≅ (F_2[x]/(cof))^{k−1}** with
+cof = (x^n+1)/g; in particular ann(K) = (cof), dim K = (k−1)·deg cof, and
+ord(τ|_K) = ord(x mod cof).
+
+*Proof.* All h_r = h coincide, so μ(a) = h·Σ_r a_r and (Lemma 0's domain
+argument) μ(a) = 0 ⟺ Σ_r a_r ≡ 0 mod x^n+1. The map F_2[x]/(cof) → C,
+u ↦ g·u, is an F_2[x]-module isomorphism (g u ≡ 0 mod x^n+1 ⟺ cof | u).
+Substituting a_r = g u_r: Σ a_r ≡ 0 ⟺ cof | Σ_r u_r. So
+K ≅ ker(Σ: (F_2[x]/(cof))^k → F_2[x]/(cof)), and the sum map splits
+(u ↦ (u,0,…,0)), giving kernel ≅ (F_2[x]/(cof))^{k−1}. ∎
+
+## Proposition 5 (coprime recovery; sharpened collapse boundary)
+
+If the n_r are pairwise coprime then for φ ≠ x+1, φ divides at most one
+x^{n_r}+1 (φ | x^{n_r}+1 ⟹ ord_φ(x) | n_r; two factors would force
+ord_φ(x) | gcd = 1, i.e. φ = x+1). Hence in Theorem 2 only φ = x+1
+contributes, with v_{x+1,r} = ρ_r (K3232's ρ), recovering
+dim K = Σρ − maxρ (K3232/K3237) and, for k = 2, A\* = (x+1)^{min(ρ_1,ρ_2)}
+with min ≤ 1 (coprimality ⟹ at most one even factor), hence τ = id on K and
+K = even-parity all-ones selection (K3237).
+
+**Sharpening.** For k = 2 the collapse τ = id on K holds iff A\* | x+1.
+Coprimality is sufficient but not necessary: e.g.
+(n_1,n_2) = (3,6), g_1 = x²+x+1, g_2 = (x⁶+1)/(x+1) gives cof_1 = cof_2 = x+1,
+A\* = x+1, K = {0, (1_3, 1_6)} with τ = id although gcd(3,6) = 3.
+Census: 496 combos over 25 gcd>1 pairs realize the collapse with K ≠ 0.
+
+**min ρ ≥ 2 pair kernels do exist at gcd > 1** (K3237 asked whether they can
+appear): (4,4), g = 1: A\* = (x+1)^4, K ≅ F_2[x]/((x+1)^4), a single Jordan
+block of size 4, τ of order 4. (6,6), g = 1: A\* = (x+1)²(x²+x+1)², both
+φ-parts with min v = 2. The coprime "collapse to repetition codes" is thus
+exactly the coprime phenomenon, not a general one.
+
+## E_3 × E_3 (the named first target of the K3237 open question)
+
+C_1 = C_2 = E_3 = cyclic_3(x+1). N = 9, h = x⁶+x³+1, cof_1 = cof_2 = x²+x+1,
+A\* = x²+x+1. Theorem 3: dim K = 2, K ≅ F_2[x]/(x²+x+1), ord(τ|_K) = 3.
+Explicitly K = {((x+1)b, (x+1)b) : b ∈ F_2[x]/(x²+x+1)} =
+{(0,0), (1+x,1+x), (x+x²,x+x²), (1+x²,1+x²)} and τ cyclically permutes the
+three nonzero elements (a 3-orbit). The kernel is **not** pointwise fixed by
+τ: the K3237 collapse fails at gcd > 1, and the correct invariant is the
+module structure F_2[x]/(A\*), of which "all-ones selection" is the special
+case A\* | x+1.
+
+## Verification (computed, finite)
+
+`scripts/grid_gcd_kernel_verify.py` (stdlib only, deterministic; JSON output
+byte-identical across reruns). 13967 combos ALL PASS in 57 s:
+
+- k=2: 60 pairs (44 with gcd>1, 15 coprime controls + (15,16)) × all divisor
+  pairs (g_1,g_2) of (x^{n_1}+1, x^{n_2}+1), N ≤ 256: 8281 combos.
+- k≥3: 26 tuples (shared factors, mixed, coprime controls, k=4), 5686 combos.
+- Checks: X1 dim G = deg lcm(cof); X2 dim G = N − deg gcd(g_r h_r);
+  X2b generator identity (x^N+1)/gcd = lcm; X3/X3b/X3c dim K by the three
+  forms of Theorem 2 (rank-nullity, ∏−lcm, per-φ valuations);
+  X4 kernel basis re-verified by polynomial arithmetic (independent of the
+  linear algebra); X5 image membership sample; X6–X9 (k=2) dim K = deg A\*,
+  existence of a generator with annihilator exactly A\* (cyclicity),
+  τ-order = min{s : A\* | x^s+1} = generator orbit size, all basis orbits
+  divide it, and τ = id ⟺ A\* | x+1 (both directions, census-wide);
+  R1–R3 coprime regression (dim K = max(0,#κ−1) = Σρ−maxρ and full equality
+  with the even-parity all-ones selection set, K3231/K3232/K3237);
+  T5a–T5c identical-factor module claims (ann(K) = cof,
+  dim K = (k−1)·deg cof, τ-order = ord(x mod cof)).
+- Notable census facts: 3360 k=2 combos with gcd>1 have τ = id on K
+  (collapse beyond coprimality); 44 pairs reach A\* with deg ≥ 2
+  (Jordan-type pair kernels with min v ≥ 2, impossible in the coprime world).
+
+## Not claimed (epistemic hygiene)
+
+1. At gcd > 1 there is no CRT relabeling of the axis-sum grid code
+   C_1⊗F^{…}+… by im μ (dimensions already differ, e.g. E_3×E_3 axis-sum
+   dim 8 vs im μ dim 2). Theorem 1 describes μ's image in the polynomial
+   formalism only; cyclicity/automorphism questions for the axis-sum grid
+   code (K3234/K3235) are untouched by this kit.
+2. k ≥ 3 module structure beyond identical factors: per φ, K^φ is the kernel
+   of a unit-weighted sum ⊕_r F_2[x]/(φ^{v_{φ,r}}) → F_2[x]/(φ^{max_r v});
+   its dimension is universal (Theorem 2) but its module isomorphism type
+   depends on the units h'_r. The census records ann(K) and empirical
+   τ-orders; the general invariant-factor classification is open.
+   **[RESOLVED in the 0515z addendum below: the isomorphism type is in fact
+   unit-independent — Theorem 6. This item is kept for the record.]**
+3. The theorems are universal; the census is finite support
+   (N ≤ 256, k ≤ 4, 13967 combos).
+4. 11×11 empty board remains UNKNOWN; verdicts not consumed; check.py /
+   build.py not run (no repo checkout, per fastlane convention).
+
+## Implementation lessons (recorded for future kits)
+
+- GF(2) RREF: a pivot row must be reduced against **all** existing pivot
+  columns before insertion (same lesson as the 0320z kit, hit again here:
+  inserting the top-bit row without clearing lower pivot bits produced wrong
+  nullspaces; the independent polynomial-arithmetic check X4 caught it).
+- The kernel of the domain map is the **orthogonal complement of the column
+  space** in F_2^{dim domain}, not the nullspace in F_2^N.
+- `plcm` must use polynomial division (pdivmod), never integer `//`
+  (integer division silently produces wrong lcms exactly in the
+  gcd>1 cases this kit targets).
+- Divisibility directions are easy to invert under time pressure:
+  "A\* | x^s+1" is pmod(x^s+1, A\*) == 0; "A\* | x+1" is pmod(x+1, A\*) == 0.
+  Two of the four bugs found during development were direction inversions.
+
+## Addendum (same session, 0515z): module classification for ALL k ≥ 2
+
+This resolves "Not claimed" item 2 above. The k ≥ 3 module isomorphism
+type is **not** unit-dependent after all: the invariant factors of K^φ are
+the valuations v_{φ,r} with ONE maximum removed, for arbitrary unit weights.
+Theorem 2's "sum minus max" dimension formula is the dimension shadow of a
+module-level statement.
+
+### Reduction to a unit-weighted kernel problem
+
+Fix φ, write v_r = v_{φ,r}, W = max_r v_r, m = m_φ, and (as in Lemma 2)
+h_r = φ^{m−μ_r} h'_r with h'_r a unit. For c_r = φ^{e_r} u_r ∈ C_r^φ
+(u_r ∈ F_2[x]/(φ^{v_r})) the kernel condition Σ_r c_r h_r ≡ 0 (mod φ^m)
+reads Σ_r φ^{m−v_r} h'_r u_r ≡ 0 (mod φ^m). Every term is divisible by
+φ^{m−W}; dividing the congruence by φ^{m−W} (a bijection on solution sets,
+x-equivariant on both sides):
+
+  K^φ ≅ K(w, h') := {(u_r) ∈ ⊕_r F_2[x]/(φ^{v_r}) :
+                     Σ_r φ^{W−v_r} h'_r u_r ≡ 0 (mod φ^W)},
+
+a kernel problem with exponent vector w = (v_1,…,v_k) and **arbitrary
+units** h'_r (invertible mod φ^W since gcd(h'_r, φ) = 1).
+
+### Lemma A (unique-max recursion)
+
+If w_1 = W > w_r for all r ≥ 2, then every (u_r) ∈ K(w, h') has
+val(u_1) ≥ 1, and
+
+  (u_1, u_2, …, u_k) ↦ (u_1/φ, u_2, …, u_k)
+
+is an F_2[x]-module isomorphism K(w, h') ≅ K(w', h') with
+w' = (W−1, w_2, …, w_k) and the SAME units.
+
+*Proof.* The r = 1 term of the condition has valuation val(u_1) + 0; every
+other term has valuation ≥ W − w_r ≥ 1. If val(u_1) = 0 the sum has
+valuation 0, its degree-0 part being h'_1·(unit part of u_1) ≢ 0 mod φ
+(h'_1 is a unit) — contradiction. So u_1 = φb with b ∈ F_2[x]/(φ^{W−1})
+(well defined: φ·F_2[x]/(φ^W) ≅ F_2[x]/(φ^{W−1}) as modules). Substituting
+and dividing the congruence by φ gives exactly the K(w', h') condition
+(component 1 now carries weight φ^{W'−w'_1} = φ^0, the others
+φ^{W−1−w_r}). The map is x-equivariant and bijective (inverse
+(b, u_2, …) ↦ (φb, u_2, …)). ∎
+
+### Lemma B (tied-max base case)
+
+If w_1 = … = w_s = W (s ≥ 2 tied maxima, after reordering) then
+
+  K(w, h') ≅ (F_2[x]/(φ^W))^{s−1} ⊕ ⊕_{r>s} F_2[x]/(φ^{w_r}).
+
+*Proof.* Let A = F_2[x]/(φ^W). The variable change
+(u_1,…,u_s) ↦ (v, u_2, …, u_s), v = Σ_{i≤s} h'_i u_i, is an A-module
+automorphism of A^s (inverse u_1 = h'_1^{-1}(v + Σ_{i≥2} h'_i u_i); h'_1 is
+a unit mod φ^W). In the new variables the condition becomes
+v = T_small(u_{s+1},…,u_k) with T_small = Σ_{r>s} φ^{W−w_r} h'_r u_r a
+module map into A. For every (u_2,…,u_s, u_{s+1},…,u_k) there is exactly
+one v, and the correspondence is x-equivariant. Hence K ≅ A^{s−1} ⊕
+⊕_{r>s} F_2[x]/(φ^{w_r}): the small components contribute their FULL cyclic
+modules, unrestricted. ∎
+
+### Theorem 6 (module classification, any k ≥ 2, any units)
+
+**K^φ ≅ ⊕_{r ≠ r*} F_2[x]/(φ^{v_r})**, where r* is ANY index achieving
+the maximum W (equivalently: the multiset of invariant factors of K^φ is
+{v_1,…,v_k} with one maximum entry removed). Globally
+
+  **K ≅ ⊕_φ ⊕_{r ≠ r*(φ)} F_2[x]/(φ^{v_{φ,r}}).**
+
+Only unit-ness of the weights is used; the isomorphism type is independent
+of the units h'_r.
+
+*Proof.* Induction on W. If W = 0 all v_r = 0 and K^φ = 0 (empty sum).
+If the maximum is tied (s ≥ 2), Lemma B gives exactly the claimed multiset
+({W}^{s−1} ∪ {w_r : r > s}). If the maximum is unique, Lemma A reduces to
+w' with max W−1, and the multiset "w' minus one max" equals "w minus one
+max" (removing one copy of W−1 from {W−1, w_2,…,w_k} leaves
+{w_2,…,w_k} plus, if some w_r = W−1, one surviving copy — in both cases
+exactly {v_1,…,v_k} minus the unique maximum W). ∎
+
+### Corollaries (all k ≥ 2, no coprimality)
+
+Let u_φ := the second-largest value of the multiset {v_{φ,r}}_r
+(= max over r ≠ r*; u_φ = 0 if fewer than two factors have v > 0).
+
+1. **dim** K = Σ_φ deg(φ)(Σ_r v_{φ,r} − max_r v_{φ,r}) — Theorem 2 is now
+   a corollary of the module classification.
+2. **ann(K) = ∏_φ φ^{u_φ}** (per φ, the largest surviving invariant factor).
+3. **ord(τ|_K) = lcm_φ ord(x mod φ^{u_φ})**.
+4. **K is a cyclic F_2[x]-module ⟺ for every φ, at most two factors r
+   have v_{φ,r} > 0.** (Cyclic ⟺ dim K = deg ann(K) by the structure
+   theorem; the summands for a fixed φ share the prime φ.) For k = 2 this
+   is automatic and u_φ = min(v_{φ,1}, v_{φ,2}), so ann(K) = gcd(cof_1,
+   cof_2) = A\* and Theorem 3 is recovered as a corollary. For k ≥ 3
+   identical factors it fails (k ≥ 3 nonzero v's), consistent with
+   Proposition 4.
+5. **τ = id on K ⟺ ann(K) | (x+1) ⟺ u_{x+1} ≤ 1 and u_φ = 0 for
+   φ ≠ x+1** — the k ≥ 3 collapse boundary (log candidate (b)).
+
+### Addendum verification (computed, finite)
+
+`scripts/grid_gcd_kernel_module_verify.py` (stdlib only, deterministic,
+byte-identical reruns; reuses the sibling verifier's arithmetic). Census
+expanded to 33405 combos, ALL PASS in 67 s:
+
+- k=2: 17 pairs (incl. (16,16) with m = 16, (12,12) with m = 4, coprime
+  controls) × all divisor pairs; k≥3: 53 tuples incl. (16,8,4), (8,8,8),
+  (12,12,3), (6,6,12), (4,4,16) (unique-max chains and tied maxima with
+  small components), k=4 (9 tuples), k=5 (3 tuples), k=6 (2 tuples).
+- M0: kernel basis in ker μ AND dim K = Σ dim C_r − deg L (completeness by
+  rank-nullity + Theorem 2).
+- M1: per-φ invariant factors from the empirical order spectrum
+  dim{c ∈ K : φ^j c = 0} = deg(φ)·Σ_i min(j, c_i) (recovered by second
+  differences: #{c_i ≥ j} = (d_j − d_{j−1})/deg(φ)) equal the predicted
+  multiset {v_r} minus one max, for every φ of every combo.
+- M2: ann(K) = ∏_φ φ^{u_φ} (annihilators computed exactly from the basis).
+- M3: ord(τ|_K) = lcm_φ ord(x mod φ^{u_φ}), both sides exact.
+- M4: cyclic ⟺ dim K = deg ann(K), matching the prediction "per φ at most
+  two nonzero v"; all 11459 cyclic combos and all 19374 non-cyclic combos
+  classified correctly; k=2 never non-cyclic (Theorem 3 regression).
+
+Not claimed (addendum): the census is finite support (N ≤ 540, k ≤ 6,
+m_φ ≤ 16); the theorems are universal with complete proofs above. The
+variable change in Lemma B is not canonical (it depends on h'_1), so the
+classification is an isomorphism type, not a canonical splitting; no
+statement is made about τ-invariant complements or the orbit structure
+inside K beyond ord(τ|_K). 11×11 empty board remains UNKNOWN; verdicts
+not consumed; check.py / build.py not run (no repo checkout, fastlane
+convention).

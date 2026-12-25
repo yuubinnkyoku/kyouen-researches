@@ -1,1 +1,13 @@
-SzMyMzQgKHByb3Zpc2lvbmFsKSBwYXJpdHktZnJlZSAyLWZhY3RvciBncmlkIGdjZCBjbGFzc2lmaWNhdGlvbiB2ZXJpZmllciB2MwpTMSBzdHJ1Y3R1cmU6IFBBU1MgKDMxIHBhaXJzKQpTMiB3ZWlnaHQtNCBjbGFzc2lmaWNhdGlvbjogUEFTUyAoMjEgcGFpcnMsIGZ1bGwgYnJ1dGUpClMzIHBhaXIgY291bnRzOiBQQVNTICg2MSBwYWlycykKUzQgQXV0IGluY2x1c2lvbiArICgzLDMpIGJydXRlOiBQQVNTIChBdXQoMywzKT03MikKUzUgdHJhbnNwb3NlIGNlbnN1czogUEFTUwpTNiBwdXJlIGNlbnN1czogUEFTUwpTNyAoNCw0KT1STSgxLDQpOiBQQVNTClM4IGN5Y2xpYyBjb3Jyb2JvcmF0aW9uOiBQQVNTICgyMyBwYWlycykKUzkgY29uc3RydWN0aXZlIGNvcHJpbWUgY29udHJvbHM6IFBBU1MKUzEwIFY0LWZsaXAgc3RydWN0dXJlOiBQQVNTClMxMSBxdW90aWVudCBsZW1tYXM6IFBBU1MKUkVTVUxUOiBBTEwgUEFTUyAgZWxhcHNlZCAxNjguOXMK
+K3234 (provisional) parity-free 2-factor grid gcd classification verifier v3
+S1 structure: PASS (31 pairs)
+S2 weight-4 classification: PASS (21 pairs, full brute)
+S3 pair counts: PASS (61 pairs)
+S4 Aut inclusion + (3,3) brute: PASS (Aut(3,3)=72)
+S5 transpose census: PASS
+S6 pure census: PASS
+S7 (4,4)=RM(1,4): PASS
+S8 cyclic corroboration: PASS (23 pairs)
+S9 constructive coprime controls: PASS
+S10 V4-flip structure: PASS
+S11 quotient lemmas: PASS
+RESULT: ALL PASS  elapsed 168.9s

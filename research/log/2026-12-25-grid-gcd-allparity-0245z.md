@@ -1,1 +1,95 @@
-IyAyMDI2LTEyLTI1IDAyNDV6IGZhc3RsYW5lOiBLMzIzNCAy5Zug5a2QZ3JpZOOBruWFqOODkeODquODhuOCo2djZOWig+eVjCArIEszMjM1IGs9M+WFqOWkmumHjeW6pmdjZOWig+eVjAoKIyMg5a6f5pa95YaF5a65CgpLMzIzM++8iOWlh+aVsDLlm6DlrZDvvInjgahLMzIzNu+8iOWlh+aVsGvlm6DlrZDjg7vlpJrph43luqbiiaQy77yJ44GM5q6L44GX44GfMuOBpOOBrm9wZW7jgIEK44CM5YG25pWw44KS5ZCr44KAMuWboOWtkOOBruS4gOiIrOWIhumhnuOAjeOBqOOAjOWkmumHjeW6pj4y44Guaz0z44CN44KS5ZCM5pmC44Gr5YWo56ew5a6a55CG44Go44GX44GmCuino+axuuOBl+OBn+OAggoKMS4gKipLMzIzNO+8iDLlm6DlrZDjg7vlhajjg5Hjg6rjg4bjgqPvvIkqKjog5YWoIG0sbuKJpTMg5Lu75oSP44OR44Oq44OG44Kj44GnCiAgIGdyaWQoRV9tLEVfbikg44GMY3ljbGlj5ZCM5YCkIOKfuiBnY2QobSxuKT0x44CC6Ki85piO44OB44Kn44O844OzOgogICAtIOWPjOWvvuOBr+OAjOWQhOihjOWSjOOBjOWFsemAmuODkeODquODhuOCo+ODu+WQhOWIl+WSjOOBjOWFsemAmuODkeODquODhuOCo+OAjeOBq+S4gOiIrOWMlgogICAgIO+8iOS4oeWBtuaVsOOBp+OBryBkaW0gRyA9IG0rbuKIkjM6IOWFqOOCueODqeOCpOOCueeUn+aIkOWFg+OBruWSjD0w44Gu6Zai5L+C44GMCiAgICAg44Gh44KH44GG44GpMeacrO+8ieOAgkszMjMz44GubW9kLUrlvJXmlbDjgYzjgZ3jga7jgb7jgb7pgJrjgovjgIIKICAgLSDph43ph4806Kqe44Gu5a6M5YWo5YiG6aGeOiAzKzHoqp7jga/ku7vmhI/jg5Hjg6rjg4bjgqPjgaflrZjlnKjjgZfjgarjgYQKICAgICDvvIjlhajliJfmjJkgM+KJpG3iiaRu4omkOCDjgafnorroqo3vvInjgIIKICAgLSDjg5rjgqLoqIjmlbA05byP77yI5qmf5qKw5qSc6Ki877yJ4oaSIOihjC/liJfjga7lrprnvqnlj6/og73mgKcg4oaSIEF1dOe1hOOBv+eri+OBpuOAggogICAtICoqVjTjg5Xjg6rjg4Pjg5fml4/jga7nmbropovvvIjmnKzjgrvjg4Pjgrfjg6fjg7PmnIDlpKfjga7nmbropovvvIkqKjogbT0044Gn44GvCiAgICAgVjQ9e2lkLCgxMikoMzQpLCgxMykoMjQpLCgxNCkoMjMpfSDiioIgU180IOOBruWFg+OBq+OCiOOCi+WIl+OBlOOBqOOBrgogICAgIOihjOa3t+WQiOOBjEF1dOOBq+WFpeOCi++8iDTjgYzllK/kuIDjgIwyLemDqOWIhumbhuWQiOOBruijnOmbhuWQiOOBjDIt6YOo5YiG6ZuG5ZCI44CNCiAgICAg44Gr44Gq44KL44K144Kk44K677yJ44CCbuWBtuaVsOOBp+OBrzPjgaTjga7pnZ7oh6rmmI7lhYPjga7liJfmlbDjgYxtb2QgMuWQiOWQjAogICAgIO+8iOODkeODquODhuOCo+WItue0hO+8ieOAgW7lpYfmlbDjgafjga/liLbntITjgarjgZfvvIgoMV80LDFfbitGKeOCt+ODleODiOOBjOWQuOWPju+8ieOAggogICAgIG3iiIh7Myw1LDZ944Gn44Gv6Z2e6Ieq5piO44Gq5YiX5re35ZCI44Gv57W25a++44Gr5YWl44KJ44Gq44GE77yIUzEw5YiG6aGe77yJ44CCCiAgICAgfEF1dHwgPSA2wrduIcK3NF5u77yIbuWlh++8iS8gNsK3biHCtzJeezJu4oiSMn3vvIhu5YG277yJ44CCCiAgICAgKM+BLM67X2oszrop44OR44Op44Oh44OI44Op44Kk44K644GvNOWvvjHvvIgyNDU3Nue1hOKGkjYxNDTlhpnlg4/jgpLmqZ/morDnorroqo3vvInjgIIKICAgLSAoNCw0KTogZ3JpZCg0LDQpID0gUk0oMSw0Ke+8iOiqnumbhuWQiOS4gOiHtOODu3d0LWRpc3QgezA6MSw4OjMwLDE2OjF9CiAgICAg44O7QXV0ID0gQUdMKDQsMinjg7vkvY3mlbAxNuOBruWFg+OBquOBl+OBp+mdnmN5Y2xpY++8ieOAggogICAtICg0LOWBtuaVsG4p44Gu6Z2eY3ljbGljaXR5OiBtb25vZHJvbXnorbDoq5bvvIjOuuOBr24tY3ljbGXjgIFNX2rjga8KICAgICA0LWN5Y2xl5b+F6KaB44CB44GX44GL44GXIGltYWdlKE1faik9aW1hZ2Uoz4EpXm4g4oiIIFNfMyDjga9u5YG244Gq44KJCiAgICAg5rG644GX44GmdHJhbnNwb3NpdGlvbuOBq+OBquOCieOBquOBhOOAgTQtY3ljbGXihqZ0cmFuc3Bvc2l0aW9u44Gn55+b55u+77yJ44CCCiAgIC0gSzMyMzPjg63jgrDjga4oNiw4KSwoNCwxMinjgIx+NU0vfjE4TeespuWPt+OBp+WIl+aMmeS4jeiDveOAjeimi+epjeOCguOCiuS/ruatozoKICAgICB4XjQ4KzE9KHgrMSleMTYoeMKyK3grMSleMTYg44Gf44KB5qyh5YWD44Gu5ZCI44GGY3ljbGlj56ym5Y+344GvNi835YCL44Gu44G/44CBCiAgICAg6YeN6YeP5YiG5biD44Or44O844OIMjPjg5rjgqLvvIhK44O76Ieq5bex55u05Lqk44OV44Kj44Or44K/5LuY44GN77yJ44Gn55Sf5a2Y6ICFMOOAggoyLiAqKkszMjM177yIaz0z44O75YWo5aSa6YeN5bqm77yJKio6IOWlh+aVsCBuXzEsbl8yLG5fM+KJpTMg5Lu75oSP5aSa6YeN5bqm44GnCiAgIGdyaWRfMyDjgYxjeWNsaWPlkIzlgKQg4p+6IHBhaXJ3aXNlIGNvcHJpbWXjgIIKICAgQXV0ID0gKM6gU197bl9yfSnii4oo44K144Kk44K66aGe44GU44Go44GuU1/lpJrph43luqYp44CCSzMyMzbjga4y44Gk44Gub3BlbgogICDvvIjlpJrph43luqY+MuOBrms9M+ODu+W+qeWFg+ijnOmhjOOBruWkmumHjeW6puaLoeW8te+8ieOCkumWieOBmOOCi+OAggogICAtIOmHjemHjzToqp4gPSAyw5cyw5cy44Oc44OD44Kv44K55YaF44Gu44Ki44OV44Kj44OzRl8y5bmz6Z2i77yI5ZCE44Oc44OD44Kv44K5MTTlgIsKICAgICA9IOeuseW5s+mdojYr5a++6KeSOOOAgeWvvuinkuiqnuWQiOioiCA4wrfOoEMobl9yLDIp77yJ44CCCiAgIC0g44Oa44Ki6KiI5pWwOiDOtD0x44GvzqBfe3PiiaByfShuX3PiiJIxKeWAi++8iOWBtu+8ieOAgc60PTLjga8ybl904oiSMeWAi++8iOWlh++8ieOAgQogICAgIM60PTPjga8z5YCL77yI5aWH77yJ44CCSzMyMzYgTGVtbWEgNOOBqOS4gOiHtOOAggogICAtICoq6Lu45b6p5YWD44Gu5L+u5q2jKio6IOOAjOmdnuS6pOW3ruOCsOODqeODleOBrumAo+e1kOaIkOWIhj3ou7jpoZ7jgI3jga/oqqTjgooKICAgICDvvIjnlbDou7jjga7nt5rjgoLnrKwz5bqn5qiZ44GM55Ww44Gq44KM44Gw6Z2e5Lqk5beu77yJ44CC5q2j44GX44GE5LiN5aSJ6YeP44GvCiAgICAg44CM6Z2e5Lqk5beuIEFORCDlhbHpgJrkuqTlt67nt5rmlbDiiaAx44CN77yI5ZCM6Lu4OiAw5YCL44GLbl9y4omlM+WAi+OAgQogICAgIOeVsOi7uDog44Gh44KH44GG44GpMeWAi++8ieOAglLmiJDliIY96Lu46aGe44CCCiAgIC0gKirPg8KyL8+DwrPmgZLnrYnlvI/jga7kv67mraMqKjogz4PCsj0oz4HigoLPgeKCgSzPgeKCgc+B4oKCLM+B4oKDwrIp44CBCiAgICAgz4PCsz0oz4HigoLPgeKCg8+B4oKBLM+B4oKDz4HigoHPgeKCgizPgeKCgc+B4oKCz4HigoMp44Gu5q2j56K644Gq57SU56mN5YiG6Kej77yI5oGS562J5byP44Go44GX44GmCiAgICAg5qmf5qKw5qSc6Ki877yJK+i7jOmBk+OCteOCpOOCuuS4iueVjO+8iG1heCBvcmJpdDxO44CBCiAgICAgbWF4IG9yYml0PE4vZ2NkKDMsTinvvInjgadOLWN5Y2xl5o6S6Zmk44CCCiAgIC0gY2Vuc3VzOiAoMywzLDMpMTI5NuODuygzLDMsNSk4NjQw44O7KDUsNSwzKTE3MjgwMOODuygzLDMsNykzNjI4ODAKICAgICDjgafljZjkuIBOLWN5Y2xlIDDku7bjgIIKMy4gKirmqZ/morDmpJzoqLzjgYzmi77jgaPjgZ/ntJnliIbmnpDjga7oqqTjgorvvIjlrp/oo4XkuIrjga7mlZnoqJPvvIkqKjoKICAgLSDjg5rjgqLoqIjmlbDlhazlvI/jga7ntJnlsI7lh7rjgpIy5Zue6Kqk44KK77yIzrQ9MuOBrumHjeikh+ioiOS4iuODu860PTPjga7pgY7lsI/vvInjgIEKICAgICDjgYTjgZrjgozjgoLmqZ/morDjga7lhajliJfmjJnlr77nhafjgYzmpJzlh7rjgIIKICAgLSDou7jlvqnlhYPjga7jgIzpnZ7kuqTlt67miJDliIbjgI3kuLvlvLXjga9icnV0ZeWvvueFp+OBjOWPjeS+i+OCkuaPkOekugogICAgIO+8iOeVsOi7uOOBrumdnuS6pOW3rue3muODmuOCou+8ieOAguato+OBl+OBhOS4jeWkiemHj+OBq+e9ruOBjeaPm+OBiOOBpuWGjeaknOiovOOAggogICAtIOaXp+OAjM+DwrJ+KM6xLM6xLM6yKei7jOmBk+Wei+S4gOiHtOOAjeWFseW9ueS4u+W8teOBr+iqpOOCigogICAgIO+8iM+B4oKDwrLjgajPgeKCg+OBr+i7jOmBk+Wei+OBjOeVsOOBquOCi++8ieOAguato+eiuuOBquOBueOBjeaBkuetieW8j+OBuOe9ruaPm+OAggogICAtIHxBdXR844GuKM+BLM67X2oszrop44OR44Op44Oh44OI44Op44Kk44K644GvNOWvvjHvvIgyNDU3NuKGkjYxNDTvvInjgIIKICAgLSBCS+ODlOODnOODg+ODiOWun+ijheODkOOCsO+8iOi7uOmghuW6j+S+neWtmO+8ieOCkuS/ruato+OBl+mrmOmAnzTpm4blkIjjg4Hjgqfjg4Pjgq8KICAgICDjg7voqp7liJfmjJnjgq3jg6Pjg4Pjgrfjg6XjgpLlrp/oo4XjgIIKNC4gKirmpJzoqLzjgq3jg4Pjg4gqKjoga2l0Qe+8iFMxLVMxMeODu34xNzDnp5Ljg7tzdGRsaWLjga7jgb/jg7vmsbrlrprnmoTvvInjgagKICAga2l0Qu+8iFQxLVQ444O7fjIw56eS77yJ44Go44KCQUxMIFBBU1Pjg7tleGl0IDDjg7vlho3lrp/ooYzjgadKU09OCiAgIGJ5dGUtaWRlbnRpY2Fs77yIZWxhcHNlZF9zZWPjga7jgb/lpInli5XvvInjgIJNQU5JRkVTVC1zaGEyNTbjg7sKICAgTUFOSUZFU1QtZGVwZW5kZW5jaWVzLnR4dCDku5jjgY3jgIJTOO+8iOmHjemHj+WIhuW4g+ODq+ODvOODiDIz44Oa44Ki77yJ44GvCiAgIEF1dOWumueQhuS4jeS9v+eUqOOBrueLrOeri+ODq+ODvOODiOOAggo1LiAqKueVquWPt+OBrueiuuWumioqOiBLMzIzNuOBrnJlbGF0aW9uIG5vdGXjgYzkuojoqIDjgZfjgZ/jgajjgYrjgorjgIHmnKzjgrvjg4Pjgrfjg6fjg7MKICAg44Gu5Luu55Wq5Y+3SzMyMzQvSzMyMzXjgYzjgZ3jga7jgb7jgb7nnYDlnLDvvIhLMzIzNuOBrms9M+eJueauiuWMluOBruS4iuS9jeOBqOOBquOCiwogICDlpJrph43luqbmi6HlvLXjgpJLMzIzNeOBjOaLheOBhu+8ieOAgkszMjM244GuMuOBpOOBrm9wZW7jga9LMzIzNeOBp+ino+axuuOAggoKIyMg5oSP5ZGzCgotIGdjZOWig+eVjOOBrjLlm6DlrZDlgbTvvIjjg5Hjg6rjg4bjgqPliLbpmZDvvInjgahrPTPlgbTvvIjlpJrph43luqbliLbpmZDvvInjgYzkuKHmlrkKICDplonjgZjjgZ/jgIJDUlTnqY3jg5Xjg6zjg7zjg6Djg6/jg7zjgq/vvIhLMzIyNy1LMzIzMu+8ieOBruWlh+aVsOWBtOOBrwogIOWkmumHjeW6puKJpTPjga5r4omlNOOCkumZpOOBjemWieW9ouW8j+OAggotIFY044OV44Oq44OD44OX5peP44Gvaz0y5Zu65pyJ44Gu5paw54++6LGh44Gn44CBZ2NkPTHlgbTjga5BdXToqIjnrpfjgavlrp/os6rnmoQKICDjgarlvbHpn7/jga/jgarjgYTjgYzjgIFnY2Q+MeWBtOOBrk4tY3ljbGXorbDoq5bjgattb25vZHJvbXnjgajjgYTjgYbmlrDjgZfjgYQKICDpmaTlpJbjg5Hjgr/jg7zjg7PjgpLov73liqDjgZfjgZ/jgIIKLSBLMzIzM+ODreOCsOOBrig2LDgpLCg0LDEyKeWIl+aMmeS4jeiDveiouuaWreOBr+mBjuWkp+OBoOOBo+OBnzogcmVwZWF0ZWQtcm9vdAogIOOBrue0hOaVsOani+mAoO+8iHheNDgrMT0oeCsxKV4xNih4wrIreCsxKV4xNu+8ieOBq+OCiOOCimN5Y2xpY+espuWPt+OBrgogIOWAmeijnOaVsOOBr+S4gOahgeOBp+OAgemHjemHj+WIhuW4g+ODq+ODvOODiOOBp+WNs+W6p+OBq+mWieOBmOOCi+OAggoKIyMgb3BlbuWAmeijnO+8iOasoeWbnu+8iQoKLSDlgbbmlbBuX3LjgpLlkKvjgoBrPTPjgIFr4omlNOOBruWFqOWkmumHjeW6pu+8iGdjZOWig+eVjOOBruaui+OCiuixoemZkO+8ieOAggotIFY044OV44Oq44OD44OX5peP44Gua+KJpTPpoZ7kvLznianvvIhmYWN0b3IgNOOBjGviiaUz44Gu6Lu444Gr54++44KM44KL5aC05ZCI44GuCiAgcGVyLWF4aXPmt7flkIjjga7lj6/lkKbvvInjgIIKLSDlpJrph43luqY+MuOBrmviiaU05YWo56ew6Z2eY3ljbGljaXR577yISzMyMzbjga7mrovkvZnvvInjgIIKLSA1OTPlnovnm7TmjqVjeWNsaWPmpJzlh7rvvIjopoHmnIDmlrBtYWlu56K66KqN44O75Lim6LWw44Oq44K544Kv77yJ44CCCgojIyDjgqjjg5Tjgrnjg4bjg5/jg4Pjgq/nirbmhYsKCi0gSzMyMzQvSzMyMzXjgajjgoIgc3RhdHVzPXByb3ZlZDog6YeP5YyW5YWo5L2T44G444Gu5Yid562J6Ki85piO77yIa2l0IFJFQURNRQogIExlbW1hIDEtNyAvIFQxLVQ4ICsgQXNzZW1ibHnvvIkrIOaxuuWumueahOapn+aisOaknOiovCArIOeLrOeri+ODq+ODvOODiAogIO+8iOmHjemHj+WIhuW4g+ODu2JydXRl5a++54Wn77yJ44CC5pyJ6ZmQY2Vuc3Vz44Gv6Ki85piO44Gu6KOc5Yqp44Gn44GC44Gj44Gm5pys5L2T44Gn44Gv44Gq44GE44CCCi0gMTHDlzEx44GvVU5LTk9XTuS4jeWkieODu3ZlcmRpY3Rz5LiN5raI6LK744CCCg==
+# 2026-12-25 0245z fastlane: K3234 2因子gridの全パリティgcd境界 + K3235 k=3全多重度gcd境界
+
+## 実施内容
+
+K3233（奇数2因子）とK3236（奇数k因子・多重度≤2）が残した2つのopen、
+「偶数を含む2因子の一般分類」と「多重度>2のk=3」を同時に全称定理として
+解決した。
+
+1. **K3234（2因子・全パリティ）**: 全 m,n≥3 任意パリティで
+   grid(E_m,E_n) がcyclic同値 ⟺ gcd(m,n)=1。証明チェーン:
+   - 双対は「各行和が共通パリティ・各列和が共通パリティ」に一般化
+     （両偶数では dim G = m+n−3: 全スライス生成元の和=0の関係が
+     ちょうど1本）。K3233のmod-J引数がそのまま通る。
+   - 重量4語の完全分類: 3+1語は任意パリティで存在しない
+     （全列挙 3≤m≤n≤8 で確認）。
+   - ペア計数4式（機械検証）→ 行/列の定義可能性 → Aut組み立て。
+   - **V4フリップ族の発見（本セッション最大の発見）**: m=4では
+     V4={id,(12)(34),(13)(24),(14)(23)} ⊂ S_4 の元による列ごとの
+     行混合がAutに入る（4が唯一「2-部分集合の補集合が2-部分集合」
+     になるサイズ）。n偶数では3つの非自明元の列数がmod 2合同
+     （パリティ制約）、n奇数では制約なし（(1_4,1_n+F)シフトが吸収）。
+     m∈{3,5,6}では非自明な列混合は絶対に入らない（S10分類）。
+     |Aut| = 6·n!·4^n（n奇）/ 6·n!·2^{2n−2}（n偶）。
+     (ρ,λ_j,κ)パラメトライズは4対1（24576組→6144写像を機械確認）。
+   - (4,4): grid(4,4) = RM(1,4)（語集合一致・wt-dist {0:1,8:30,16:1}
+     ・Aut = AGL(4,2)・位数16の元なしで非cyclic）。
+   - (4,偶数n)の非cyclicity: monodromy議論（κはn-cycle、M_jは
+     4-cycle必要、しかし image(M_j)=image(ρ)^n ∈ S_3 はn偶なら
+     決してtranspositionにならない、4-cycle↦transpositionで矛盾）。
+   - K3233ログの(6,8),(4,12)「~5M/~18M符号で列挙不能」見積もり修正:
+     x^48+1=(x+1)^16(x²+x+1)^16 ため次元の合うcyclic符号は6/7個のみ、
+     重量分布ルート23ペア（J・自己直交フィルタ付き）で生存者0。
+2. **K3235（k=3・全多重度）**: 奇数 n_1,n_2,n_3≥3 任意多重度で
+   grid_3 がcyclic同値 ⟺ pairwise coprime。
+   Aut = (ΠS_{n_r})⋊(サイズ類ごとのS_多重度)。K3236の2つのopen
+   （多重度>2のk=3・復元補題の多重度拡張）を閉じる。
+   - 重量4語 = 2×2×2ボックス内のアフィンF_2平面（各ボックス14個
+     = 箱平面6+対角8、対角語合計 8·ΠC(n_r,2)）。
+   - ペア計数: δ=1はΠ_{s≠r}(n_s−1)個（偶）、δ=2は2n_t−1個（奇）、
+     δ=3は3個（奇）。K3236 Lemma 4と一致。
+   - **軸復元の修正**: 「非交差グラフの連結成分=軸類」は誤り
+     （異軸の線も第3座標が異なれば非交差）。正しい不変量は
+     「非交差 AND 共通交差線数≠1」（同軸: 0個かn_r≥3個、
+     異軸: ちょうど1個）。R成分=軸類。
+   - **σ²/σ³恒等式の修正**: σ²=(ρ₂ρ₁,ρ₁ρ₂,ρ₃²)、
+     σ³=(ρ₂ρ₃ρ₁,ρ₃ρ₁ρ₂,ρ₁ρ₂ρ₃)の正確な純積分解（恒等式として
+     機械検証）+軌道サイズ上界（max orbit<N、
+     max orbit<N/gcd(3,N)）でN-cycle排除。
+   - census: (3,3,3)1296・(3,3,5)8640・(5,5,3)172800・(3,3,7)362880
+     で単一N-cycle 0件。
+3. **機械検証が拾った紙分析の誤り（実装上の教訓）**:
+   - ペア計数公式の紙導出を2回誤り（δ=2の重複計上・δ=3の過小）、
+     いずれも機械の全列挙対照が検出。
+   - 軸復元の「非交差成分」主張はbrute対照が反例を提示
+     （異軸の非交差線ペア）。正しい不変量に置き換えて再検証。
+   - 旧「σ²~(α,α,β)軌道型一致」共役主張は誤り
+     （ρ₃²とρ₃は軌道型が異なる）。正確なべき恒等式へ置換。
+   - |Aut|の(ρ,λ_j,κ)パラメトライズは4対1（24576→6144）。
+   - BKピボット実装バグ（軸順序依存）を修正し高速4集合チェック
+     ・語列挙キャッシュを実装。
+4. **検証キット**: kitA（S1-S11・~170秒・stdlibのみ・決定的）と
+   kitB（T1-T8・~20秒）ともALL PASS・exit 0・再実行でJSON
+   byte-identical（elapsed_secのみ変動）。MANIFEST-sha256・
+   MANIFEST-dependencies.txt 付き。S8（重量分布ルート23ペア）は
+   Aut定理不使用の独立ルート。
+5. **番号の確定**: K3236のrelation noteが予言したとおり、本セッション
+   の仮番号K3234/K3235がそのまま着地（K3236のk=3特殊化の上位となる
+   多重度拡張をK3235が担う）。K3236の2つのopenはK3235で解決。
+
+## 意味
+
+- gcd境界の2因子側（パリティ制限）とk=3側（多重度制限）が両方
+  閉じた。CRT積フレームワーク（K3227-K3232）の奇数側は
+  多重度≥3のk≥4を除き閉形式。
+- V4フリップ族はk=2固有の新現象で、gcd=1側のAut計算に実質的
+  な影響はないが、gcd>1側のN-cycle議論にmonodromyという新しい
+  除外パターンを追加した。
+- K3233ログの(6,8),(4,12)列挙不能診断は過大だった: repeated-root
+  の約数構造（x^48+1=(x+1)^16(x²+x+1)^16）によりcyclic符号の
+  候補数は一桁で、重量分布ルートで即座に閉じる。
+
+## open候補（次回）
+
+- 偶数n_rを含むk=3、k≥4の全多重度（gcd境界の残り象限）。
+- V4フリップ族のk≥3類似物（factor 4がk≥3の軸に現れる場合の
+  per-axis混合の可否）。
+- 多重度>2のk≥4全称非cyclicity（K3236の残余）。
+- 593型直接cyclic検出（要最新main確認・並走リスク）。
+
+## エピステミック状態
+
+- K3234/K3235とも status=proved: 量化全体への初等証明（kit README
+  Lemma 1-7 / T1-T8 + Assembly）+ 決定的機械検証 + 独立ルート
+  （重量分布・brute対照）。有限censusは証明の補助であって本体ではない。
+- 11×11はUNKNOWN不変・verdicts不消費。

@@ -1,1 +1,84 @@
-LS0tCmNsYWltX2lkOiBjbGFpbS0yMDI2LTEyLTI1LTAyNDV6LW9kZHEtZ3JpZC1nY2QtYWxscGFyaXR5CnNlc3Npb246IDIwMjYtMTItMjUgMDI0NXogZmFzdGxhbmUKc3RhdHVzOiBDTE9TRQpjcmVhdGVkOiAyMDI2LTEyLTI1Cml0ZW1zOiBbSzMyMzQsIEszMjM1XQotLS0KCiMgY2xhaW06IOWBtuaVsOOCkuWQq+OCgGdjZD4x5aKD55WM44Gu5YWo56ew5YyWICsgaz0z5Zug5a2Q44Gu5a6a55CG5YyW77yIQ0xPU0XvvIkKCiMjIOWHuueJiOWGheWuuQoKKipLMzIzNOOAjDLlm6DlrZBncmlk44Gu44OR44Oq44OG44Kj5Yi257SE44Gq44GXZ2Nk5aKD55WM44Gu5YWo56ew5a6a55CG44CNKio6Ci0g5Li75by1OiDlhaggbSxu4omlMyDku7vmhI/jg5Hjg6rjg4bjgqPjgacgZ3JpZChFX20sRV9uKSDjgYxjeWNsaWPlkIzlgKQKICDin7ogZ2NkKG0sbik9Me+8iOiovOaYjuOBpOOBjeODu0xlbW1hIDEtNyArIEFzc2VtYmx577yJ44CCCi0gQXV05a6M5YWo5rG65a6aOiBtLG7iiaU144O7beKJoG4g44GvIFNfbcOXU19u44CBbT1u4omlNSDjga8KICAoU19tw5dTX20p4ouKQ18y44CBbT0zLG7iiaU1IOOBryBTXzPDl1NfbuOAgSgzLDMpIOOBryA3Mu+8iEszMjMz77yJ44CBCiAgezMsNH0g44GvIDIzMDTvvIjlhajliJfmjJnvvInjgIFtPTQsbuKJpTUg44GvIFY044OV44Oq44OD44OX5peP5LuY44GNCiAgfEF1dHw9NsK3biHCtzRebu+8iG7lpYfvvIkvNsK3biHCtzJeezJu4oiSMn3vvIhu5YG277yJ44CBCiAgKDQsNCkg44GvIGdyaWQoNCw0KT1STSgxLDQp44O7QXV0PUFHTCg0LDIp44CCCi0gVjTjg5Xjg6rjg4Pjg5fml486IDTjgYzllK/kuIDjgIwyLemDqOWIhumbhuWQiOOBruijnOmbhuWQiOOBjDIt6YOo5YiG6ZuG5ZCI44CN44Gr44Gq44KLCiAg44K144Kk44K644Gn44GC44KL44GT44Go44GM5YiX5re35ZCI44Gu5rqQ5rOJ44CCbuWBtuaVsOOBrzPpnZ7oh6rmmI7lhYPjga7liJfmlbDjgYwKICBtb2QgMuWQiOWQjOOAgW7lpYfmlbDjga/liLbntITjgarjgZfjgIJt4oiIezMsNSw2feOBp+OBr+a3t+WQiOS4jeioseWPr+OAggotIOS7mOmajzog5Lih5YG25pWw44GnIGRpbSBHPW0rbuKIkjPjgIEzKzHoqp7jgarjgZfvvIjku7vmhI/jg5Hjg6rjg4bjgqPvvInjgIEKICAoNCzlgbbmlbBuKeOBrm1vbm9kcm9teeOBq+OCiOOCi+mdnmN5Y2xpY2l0eeOAgUszMjMz44GuKDYsOCksKDQsMTIpCiAg6KaL56mN44KC44KK5L+u5q2j77yIeF40OCsxPSh4KzEpXjE2KHjCsit4KzEpXjE2IOOBp+WAmeijnDYvN+espuWPt+OBruOBv+ODuwogIOmHjemHj+WIhuW4g+ODq+ODvOODiDIz44Oa44Ki55Sf5a2Y6ICFMOODu1M444Gn5qmf5qKw56K66KqN77yJ44CCCgoqKkszMjM144CMaz0z5Zug5a2QZ3JpZOOBruWFqOWkmumHjeW6pmdjZOWig+eVjOOBruWFqOensOWumueQhuOAjSoqOgotIOS4u+W8tTog5aWH5pWwIG5fMSxuXzIsbl8z4omlMyDku7vmhI/lpJrph43luqbjgacgZ3JpZF8zIOOBjGN5Y2xpY+WQjOWApAogIOKfuiBwYWlyd2lzZSBjb3ByaW1l77yI6Ki85piO44Gk44GN44O7VDEtVDggKyBBc3NlbWJsee+8ieOAggotIEF1dCA9ICjOoFNfe25fcn0p4ouKKOOCteOCpOOCuumhnuOBlOOBqOOBrlNf5aSa6YeN5bqmKeOAgkszMjM244GuMuOBpOOBrm9wZW4KICDvvIjlpJrph43luqY+MuOBrms9M+ODu+W+qeWFg+ijnOmhjOOBruWkmumHjeW6puaLoeW8te+8ieOCkuino+axuuOAggotIOS7mOmajzog6YeN6YePNOiqnj0yw5cyw5cy44Oc44OD44Kv44K55YaF44Ki44OV44Kj44OzRl8y5bmz6Z2i77yI5a++6KeS6KqeCiAgOMK3zqBDKG5fciwyKe+8ieOAgeODmuOCouioiOaVsCDOtD0xLzIvMyDjga4z5byP44CB6Lu45b6p5YWD44Gu5q2j44GX44GE5LiN5aSJ6YePCiAg77yI6Z2e5Lqk5beuIEFORCDlhbHpgJrkuqTlt67nt5rmlbDiiaAx77yJ44CBz4PCsi/Pg8Kz44Gu5q2j56K644Gq44G544GN5oGS562J5byP44GoCiAg6LuM6YGT44K144Kk44K65LiK55WM44CBY2Vuc3VzIDTjgr/jg5fjg6vjgafljZjkuIBOLWN5Y2xlIDDku7bjgIIKCi0ga2l0QSBTMS1TMTEgQUxMIFBBU1Pjg7vmsbrlrprnmoTvvIh+MTcw56eS77yJ44O7a2l0QiBUMS1UOCBBTEwgUEFTU+ODuwogIOaxuuWumueahO+8iH4yMOenku+8ieODu+OBqOOCguOBq3N0ZGxpYuOBruOBv+ODu2V4aXQgMOODuwogIOWGjeWun+ihjOOBp0pTT04gYnl0ZS1pZGVudGljYWzvvIhlbGFwc2VkX3NlY+OBruOBv+WkieWLle+8ieOAggoKIyMgY2xhaW3mnKzmlofjgYvjgonjga7kv67mraPngrnvvIjnnYDlnLDmmYLjgavliKTmmI7vvIkKCi0gSzMyMzTjg6vjg7zjg4jjga5BdXToqJjov7DjgIwoU19tw5dTX24p4ouKW0NfMiBpZmYgbT1uXeODuyg0LDQp44Gu44G/5L6L5aSW44CN44GvCiAg5LiN5a6M5YWo44Gg44Gj44GfOiBtPTQsbuKJpTUg44GoIHszLDR9IOOBq1Y044OV44Oq44OD44OX5peP44GM5YWl44KL44CC5pyA57WC5a6a55CG44GvCiAga2l0IFJFQURNReOBruWujOWFqOaxuuWumuOBq+e9ruOBjeaPm+OBiOOBn+OAggotIEszMjM144Or44O844OI44Gu44CMz4PCsi/Pg8Kz44Gu5YWx5b256K2w6KuW44CN44Gv5LiN5q2j56K644Gg44Gj44GfOiDml6fkuLvlvLUKICDjgIzPg8KyfijOsSzOsSzOsinjga7ou4zpgZPlnovkuIDoh7TjgI3jga/oqqTjgorvvIjPgeKCg8Ky44Goz4HigoPjga/ou4zpgZPlnovjgYznlbDjgarjgovvvInjgIIKICDmraPnorrjgarjgbnjgY3mgZLnrYnlvI8gz4PCsj0oz4HigoLPgeKCgSzPgeKCgc+B4oKCLM+B4oKDwrIp44O7CiAgz4PCsz0oz4HigoLPgeKCg8+B4oKBLM+B4oKDz4HigoHPgeKCgizPgeKCgc+B4oKCz4HigoMpICsg6LuM6YGT44K144Kk44K65LiK55WM44Gr572u44GN5o+b44GI44Gf44CCCi0g44Oa44Ki6KiI5pWwIGNfciA9IM6gX3tz4omgcn1uX3PiiJIxIOOBrue1jOi3r+iomOi/sOOBr+ato+OBl+OBi+OBo+OBn+OBjOOAgQogIM60PTLvvIgybl904oiSMe+8ieOBqCDOtD0z77yIM++8ieOBruioiOaVsOOBr+e0meWwjuWHuuOCkjLlm57oqqTjgorjgIHmqZ/morDjga4KICDlhajliJfmjJnlr77nhafjgafnorrlrprjgZfjgZ/jgIIKCiMjIOaknOiovOaJi+mghgoKMS4gcmVzZWFyY2gvZXhwZXJpbWVudHMvZ3JpZC1nY2QtYWxscGFyaXR5LTAyNDV6LTIwMjYxMjI1LyDjga5raXTjgpIKICAg44Kv44Ot44O844Oz44GX44GmIG91dHB1dHMvIOOBpwogICBweXRob24zIC4uL3NjcmlwdHMvZ3JpZF9nY2RfYWxscGFyaXR5X3ZlcmlmeS5weSDjgpLlrp/ooYzjgIIKICAg5pyf5b6FOiBSRVNVTFQ6IEFMTCBQQVNT44O7ZXhpdCAw44O7fjE3MOenkuOAggoyLiByZXNlYXJjaC9leHBlcmltZW50cy9ncmlkMy1nY2QtazMtMDI0NXotMjAyNjEyMjUvIOOBrmtpdOOBpwogICBweXRob24zIC4uL3NjcmlwdHMvZ3JpZDNfZ2NkX2szX3ZlcmlmeS5weSDjgpLlrp/ooYzjgIIKICAg5pyf5b6FOiBSRVNVTFQ6IEFMTCBQQVNT44O7ZXhpdCAw44O7fjIw56eS44CCCjMuIOWQhG91dHB1dHMgSlNPTuOBjE1BTklGRVNULXNoYTI1NuOBqOS4gOiHtOOBmeOCi+OBk+OBqOOAggo0LiDoqLzmmI7vvIhraXQgUkVBRE1F44O7TGVtbWEgMS03IC8gVDEtVDjvvInjgpLni6znq4vjgavoqq3jgpPjgafmpJzoqLzjgIIKICAg54m544GrOiBWNOaXj+OBrlMxMOWIhumhnu+8iG3iiIh7Myw1LDZ95re35ZCI6Zmk5aSW44O7buWBtuaVsOOBrm1vZCAy5ZCI5ZCM77yJ44O7CiAgIG1vbm9kcm9teeitsOirlu+8iGltYWdlKE1faik9aW1hZ2Uoz4EpXm4g44GMbuWBtuOBp3RyYW5zcG9zaXRpb27jgasKICAg44Gq44KJ44Gq44GE44GT44Go77yJ44O76Lu45b6p5YWD44Gu5LiN5aSJ6YeP77yIYnJ1dGXlr77nhafku5jjgY3vvInjg7sKICAgz4PjgbnjgY3mgZLnrYnlvI/vvIjmgZLnrYnlvI/jgajjgZfjgabmqZ/morDmpJzoqLzmuIjjgb/vvInjgIIKCiMjIENMT1NFIOadoeS7tgoKLSDkuKFraXTjga7lho3lrp/ooYzjgYxBTEwgUEFTU+OBp+OAgUpTT04gc2hhMjU244GMTUFOSUZFU1TjgajkuIDoh7TjgZfjgIEKICDoqLzmmI5MZW1tYSAxLTcvVDEtVDjjgavjgq7jg6Pjg4Pjg5fjgYzjgarjgYTjgZPjgajjgILihpIg44GZ44G544Gm5rqA44Gf44GX44Gf44CCCgojIyDlgpnogIMKCi0gSzMyMzbvvIgwMTU1eu+8ieOBrnJlbGF0aW9uIG5vdGXjgYzkuojoqIDjgZfjgZ/jgajjgYrjgorjgIHku67nlarlj7dLMzIzNC9LMzIzNQogIOOBjOOBneOBruOBvuOBvuedgOWcsOOBl+OBn+OAgkszMjM144GvSzMyMzbjga5rPTPnibnmrorljJbjga7lpJrph43luqbmi6HlvLXjgajjgZfjgaYKICDkuIrkvY3jgavnq4vjgaHjgIFLMzIzNuOBrjLjgaTjga5vcGVu44KS6Kej5rG644GZ44KL44CCCi0gMTHDlzEx44Gu54q25oWL44GvVU5LTk9XTuOBruOBvuOBvu+8iHZlcmRpY3Rz44Gv5raI6LK744GX44Gm44GE44Gq44GE77yJ44CCCi0gb3BlbuOBqOOBl+OBpuaui+OCizog5YG25pWwbl9y44KS5ZCr44KAaz0z44CBa+KJpTTjga7lhajlpJrph43luqbjgIEKICBWNOODleODquODg+ODl+aXj+OBrmviiaUz6aGe5Ly854mp44CB5aSa6YeN5bqm4omlM+OBrmviiaU05YWo56ew77yISzMyMzbmrovkvZnvvInjgIIK
+---
+claim_id: claim-2026-12-25-0245z-oddq-grid-gcd-allparity
+session: 2026-12-25 0245z fastlane
+status: CLOSE
+created: 2026-12-25
+items: [K3234, K3235]
+---
+
+# claim: 偶数を含むgcd>1境界の全称化 + k=3因子の定理化（CLOSE）
+
+## 出版内容
+
+**K3234「2因子gridのパリティ制約なしgcd境界の全称定理」**:
+- 主張: 全 m,n≥3 任意パリティで grid(E_m,E_n) がcyclic同値
+  ⟺ gcd(m,n)=1（証明つき・Lemma 1-7 + Assembly）。
+- Aut完全決定: m,n≥5・m≠n は S_m×S_n、m=n≥5 は
+  (S_m×S_m)⋊C_2、m=3,n≥5 は S_3×S_n、(3,3) は 72（K3233）、
+  {3,4} は 2304（全列挙）、m=4,n≥5 は V4フリップ族付き
+  |Aut|=6·n!·4^n（n奇）/6·n!·2^{2n−2}（n偶）、
+  (4,4) は grid(4,4)=RM(1,4)・Aut=AGL(4,2)。
+- V4フリップ族: 4が唯一「2-部分集合の補集合が2-部分集合」になる
+  サイズであることが列混合の源泉。n偶数は3非自明元の列数が
+  mod 2合同、n奇数は制約なし。m∈{3,5,6}では混合不許可。
+- 付随: 両偶数で dim G=m+n−3、3+1語なし（任意パリティ）、
+  (4,偶数n)のmonodromyによる非cyclicity、K3233の(6,8),(4,12)
+  見積もり修正（x^48+1=(x+1)^16(x²+x+1)^16 で候補6/7符号のみ・
+  重量分布ルート23ペア生存者0・S8で機械確認）。
+
+**K3235「k=3因子gridの全多重度gcd境界の全称定理」**:
+- 主張: 奇数 n_1,n_2,n_3≥3 任意多重度で grid_3 がcyclic同値
+  ⟺ pairwise coprime（証明つき・T1-T8 + Assembly）。
+- Aut = (ΠS_{n_r})⋊(サイズ類ごとのS_多重度)。K3236の2つのopen
+  （多重度>2のk=3・復元補題の多重度拡張）を解決。
+- 付随: 重量4語=2×2×2ボックス内アフィンF_2平面（対角語
+  8·ΠC(n_r,2)）、ペア計数 δ=1/2/3 の3式、軸復元の正しい不変量
+  （非交差 AND 共通交差線数≠1）、σ²/σ³の正確なべき恒等式と
+  軌道サイズ上界、census 4タプルで単一N-cycle 0件。
+
+- kitA S1-S11 ALL PASS・決定的（~170秒）・kitB T1-T8 ALL PASS・
+  決定的（~20秒）・ともにstdlibのみ・exit 0・
+  再実行でJSON byte-identical（elapsed_secのみ変動）。
+
+## claim本文からの修正点（着地時に判明）
+
+- K3234ルートのAut記述「(S_m×S_n)⋊[C_2 iff m=n]・(4,4)のみ例外」は
+  不完全だった: m=4,n≥5 と {3,4} にV4フリップ族が入る。最終定理は
+  kit READMEの完全決定に置き換えた。
+- K3235ルートの「σ²/σ³の共役議論」は不正確だった: 旧主張
+  「σ²~(α,α,β)の軌道型一致」は誤り（ρ₃²とρ₃は軌道型が異なる）。
+  正確なべき恒等式 σ²=(ρ₂ρ₁,ρ₁ρ₂,ρ₃²)・
+  σ³=(ρ₂ρ₃ρ₁,ρ₃ρ₁ρ₂,ρ₁ρ₂ρ₃) + 軌道サイズ上界に置き換えた。
+- ペア計数 c_r = Π_{s≠r}n_s−1 の経路記述は正しかったが、
+  δ=2（2n_t−1）と δ=3（3）の計数は紙導出を2回誤り、機械の
+  全列挙対照で確定した。
+
+## 検証手順
+
+1. research/experiments/grid-gcd-allparity-0245z-20261225/ のkitを
+   クローンして outputs/ で
+   python3 ../scripts/grid_gcd_allparity_verify.py を実行。
+   期待: RESULT: ALL PASS・exit 0・~170秒。
+2. research/experiments/grid3-gcd-k3-0245z-20261225/ のkitで
+   python3 ../scripts/grid3_gcd_k3_verify.py を実行。
+   期待: RESULT: ALL PASS・exit 0・~20秒。
+3. 各outputs JSONがMANIFEST-sha256と一致すること。
+4. 証明（kit README・Lemma 1-7 / T1-T8）を独立に読んで検証。
+   特に: V4族のS10分類（m∈{3,5,6}混合除外・n偶数のmod 2合同）・
+   monodromy議論（image(M_j)=image(ρ)^n がn偶でtranspositionに
+   ならないこと）・軸復元の不変量（brute対照付き）・
+   σべき恒等式（恒等式として機械検証済み）。
+
+## CLOSE 条件
+
+- 両kitの再実行がALL PASSで、JSON sha256がMANIFESTと一致し、
+  証明Lemma 1-7/T1-T8にギャップがないこと。→ すべて満たした。
+
+## 備考
+
+- K3236（0155z）のrelation noteが予言したとおり、仮番号K3234/K3235
+  がそのまま着地した。K3235はK3236のk=3特殊化の多重度拡張として
+  上位に立ち、K3236の2つのopenを解決する。
+- 11×11の状態はUNKNOWNのまま（verdictsは消費していない）。
+- openとして残る: 偶数n_rを含むk=3、k≥4の全多重度、
+  V4フリップ族のk≥3類似物、多重度≥3のk≥4全称（K3236残余）。
