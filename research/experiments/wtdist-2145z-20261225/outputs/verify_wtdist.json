@@ -1,0 +1,41 @@
+{
+ "checks": {
+  "all4dist": {
+   "detail": {
+    "n_cases": 3
+   },
+   "pass": true
+  },
+  "obsreg5": {
+   "detail": {
+    "n_cases": 1
+   },
+   "pass": true
+  },
+  "totals": {
+   "detail": {
+    "n_cases": 10
+   },
+   "pass": true
+  },
+  "wtdist": {
+   "detail": {
+    "n_cases": 20,
+    "n_words": 46128
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 0.18,
+  "k_numbers": [
+   "K3294 (new)",
+   "K3293 (MIXCEN, all-shell extension)",
+   "K3292 (COR-HAD, distribution special case)",
+   "K3290 (GENMIN, foundation)"
+  ],
+  "kit": "wtdist-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}
