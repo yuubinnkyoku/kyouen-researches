@@ -1,6 +1,6 @@
 # claim 2026-12-25 1400z: emxen-cycobs-d23d24
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1400z fastlane（同一実行内第6キット）
 - kit: research/experiments/emxen-cycobs-d23d24-1400z-20261225/
 - K item: K3267-emxen-cycobs-d23d24（新規）・K3266-emxen-cycobs-d21d22（更新）
