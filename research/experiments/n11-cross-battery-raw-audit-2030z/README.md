@@ -548,3 +548,50 @@ run by the 2030z long-lane session. No new measurements; audit only.
   LOSS(2) + 4 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339
   - 60M/200M lane candidates, NOT resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-23 (1410z, 2026-12-25 ~15:55Z)
+
+- New keys published by the parallel closure / this session's
+  runners audited 7/7 PASS, 0 FAIL across two kits:
+  - 10502 kit (5 new keys from the 1330z closure b329ab7e,
+    snapshot at 55/62 done): 53162 WIN(1) @30M battery - the
+    5th WIN(1) witness (gate pp1-pp4 @15M cap-exact INDET
+    15000000, b1-b4 @30M node-exact 18069983 result=1,
+    third A/B @30M pair-identical clean 21670264 ttHits
+    11648128, legal 82, done capres=30000000 res15=0,
+    stop-first-win 15:09:56Z consistent); 369396, 369397,
+    369398, 369399 all LOSS(2) @15M standard clean (gate
+    node-exact 4406881/4763724/6440978/8531326, third
+    pair-identical 5143000/5552745/7542628/10119321, legal
+    110/110/102/109).
+  - 6126 kit (2 new keys): 218583 LOSS(2) @30M battery
+    (b1-b4 @30M node-exact 16329306, third A/B @30M
+    pair-identical clean 19482379, legal 110); 218700
+    LOSS(2) @15M standard clean (gate node-exact 9616445,
+    third pair-identical 11246329, legal 105; ck16 281f6dfa).
+- Method: per-key files fetched via the GitHub contents API
+  and byte-compared against the local bridge before the
+  invariant re-parse (blob-sha1 listing cross-check skipped:
+  directory listings returned stale results earlier in the
+  session); gate node-exact at the resolving cap with pinned
+  flags, third A/B pair-identical clean, legal/key-range
+  consistent, slice LEGAL/KEY_DONE consistent where the
+  slice log exists (218583/218700; the 5 new 10502 keys lack
+  slice logs - post-reset recovery pattern, measurement
+  files complete and verified).
+- Findings: resolvedLoss2 totals drift corrected (494 ->
+  recounted 493 at addendum-22; 499 after this addendum);
+  10502 closure 55-vs-56 resolved - the 56th merged-raws kid
+  is 369395, fully measured LOSS(2) @15M (gate node-exact
+  11950412, third pair-identical clean 14098964, legal 110)
+  but published without a done marker or per-key files
+  (left to the 1330z closure owner); 6126
+  raw-k18cal-gate.txt carried 2 mid-file merged comment
+  rows (same append-merge class as 77235a34; all 22 replay
+  rows intact pin-exact; split as repair in 1ad283ff, data
+  invariant); 12741 k18cal raws verified for the first time
+  (12 gate + 6 third rows pin-exact).
+- Cumulative: 507 done keys across 14 kits, 0 FAIL (499
+  LOSS(2) + 5 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

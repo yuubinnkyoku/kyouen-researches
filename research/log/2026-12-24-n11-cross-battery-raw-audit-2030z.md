@@ -485,3 +485,32 @@
   10502 kit 50, 9496 kit 54. Cumulative 500 done keys across
   14 kits, 0 FAIL (494 LOSS(2) + 4 WIN(1) + 3 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## addendum-23 (1410z, 2026-12-25 ~15:55Z)
+
+- Audited 7/7 PASS 0 FAIL: 10502 kit 50->55 (5 new keys
+  from the 1330z closure b329ab7e: 53162 WIN(1) @30M
+  battery - 5th WIN(1) witness, b1-b4 node-exact 18069983
+  result=1, third A/B pair-identical clean 21670264, legal
+  82, stop-first-win consistent; 369396/369397/369398/
+  369399 all LOSS(2) @15M standard clean); 6126 kit
+  14->16 (218583 30M battery b30n=16329306 third 19482379
+  legal 110; 218700 @15M standard node-exact 9616445 third
+  11246329 legal 105, ck16 281f6dfa).
+- Findings: resolvedLoss2 494->493 drift at addendum-22
+  corrected (recount from entries; 499 after this
+  addendum); 10502 closure 55-vs-56 resolved - 56th
+  merged-raws kid is 369395, fully measured LOSS(2) @15M
+  (node-exact 11950412, third pair-identical clean
+  14098964, legal 110) without a done marker or per-key
+  files (left to the 1330z closure owner); 6126 k18cal
+  gate 2 merged comment rows split as repair (1ad283ff,
+  data invariant, 22 replay rows pin-exact pre/post);
+  12741 k18cal raws first-count verified (12 gate + 6
+  third pin-exact; k18calKitsPass 9->10, gate rows
+  164->178, third rows 79->86).
+- audit-results.json updated (indent=1, no trailing
+  newline): 10502 kit 55, 6126 kit 16. Cumulative 507
+  done keys across 14 kits, 0 FAIL (499 LOSS(2) + 5 WIN(1)
+  + 3 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
