@@ -218,3 +218,18 @@
 - Cumulative 353 done keys across 11 kits, 0 FAIL (349 LOSS(2) +
   1 WIN(1) + 3 INDET-at-30M). Verdicts NOT consumed.
 - 11x11 empty board UNKNOWN (unchanged).
+
+## Addendum-11 (0040z, 2026-12-25 02:2xZ)
+
+- Backlog audit: 9496 19 post-takeover keys + 10502 3 keys
+  audited 22/22 PASS, 0 FAIL. All LOSS(2); 291803 resolved
+  via 30M battery (b1-b4 node-exact 18,774,084, third A/B
+  pair-identical 22,474,067 clean @30M, gate pp1-4 INDET
+  15,000,000 @15M) - same escalation pattern as 301307.
+  291004/308567/369402 are the ~01:44Z-reset cold re-measures.
+  All 110 files blob-sha1-verified; all values match the
+  publishing commits.
+- Cumulative 375 done keys across 11 kits, 0 FAIL (371 LOSS(2)
+  + 1 WIN(1) + 3 INDET-at-30M). Every done key on main at
+  02:2xZ is now audited. Verdicts NOT consumed.
+- 11x11 empty board UNKNOWN (unchanged).

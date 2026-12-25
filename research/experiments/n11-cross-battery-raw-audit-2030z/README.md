@@ -202,3 +202,26 @@ run by the 2030z long-lane session. No new measurements; audit only.
   + 1 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M
   lane candidates, NOT resolutions).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-11 (0040z, 2026-12-25 02:2xZ)
+
+- Backlog cleared: every done key currently on main is now
+  audited. 9496 post-takeover 19 keys (ck27-ck31 era) + 10502
+  3 keys (ck16/ck17) audited 22/22 PASS, 0 FAIL.
+- All LOSS(2): 21 resolved @15M (gate pp1-pp4 node-exact,
+  third A/B pair-identical clean); 291803 (9496) resolved
+  LOSS(2) via 30M battery (gate pp1-pp4 INDET node-exact
+  15,000,000 @15M, battery b1-b4 LOSS node-exact 18,774,084,
+  third A/B pair-identical 22,474,067 clean @30M) - the same
+  escalation pattern as 301307, recorded with b30n flag.
+- 291004 and 308567 are the ~01:44Z-reset cold re-measures;
+  369402 likewise. All values match the publishing commits
+  (ck29/ck16/ck30/ck31/ck17).
+- All 110 per-key files byte-verified against git blob sha1
+  from fresh directory listings before parsing.
+- Cumulative: 375 done keys across 11 kits, 0 FAIL (371 LOSS(2)
+  + 1 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 - 60M
+  lane candidates, NOT resolutions).
+- audit-results.json updated: 9496 kit 45 audited keys,
+  10502 kit 18.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
