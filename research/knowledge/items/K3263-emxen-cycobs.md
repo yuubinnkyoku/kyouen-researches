@@ -17,12 +17,19 @@ relations:
   - type: related
     target: K3259
     note: "K3259/K3260 の full N-cycle 論（C_G(c)=⟨c⟩・単一共役類・EQUAL-CHAR）の適用範囲が LEM-CYCEQ で特徴づけられる: full cycle を含む Aut ⟺ cyclic 同値符号。非 cyclic 同値符号（m,n ≥ 3・gcd > 1 の全掃引ケース）では #full = 0 で |Aut|/N 論は空しか適用されない。"
+  - type: related
+    target: K3265
+    note: "本項目の open_questions（未掃引ケース (3,15)・(5,15)・m,n ≥ 11 の最小例）は K3265（emxen-cycobs-ext）で解決: EDF（trace による Φ_7/Φ_15/Φ_45/Φ_49/Φ_75 の 2 分割）を実装し、dim ≤ 20 の全ケース（本項目の 15 + 新規 21 = 36）を掃引してすべて非 cyclic と確定。本項目の 15 ケースも K3265 検証器で独立再検証（ハードコード因子分解表と derive-from-scratch が一致）。"
 artifacts:
   - research/experiments/emxen-cycobs-1300z-20261225/README.md
   - research/experiments/emxen-cycobs-1300z-20261225/scripts/emxen_cycobs_verify.py
   - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.json
   - research/experiments/emxen-cycobs-1300z-20261225/outputs/emxen_cycobs_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（15 ケースの計算証拠あり・一般論なし。CYC-OBS の一般化には W_{E_m×E_n} と repeated-root cyclic 符号の重量枚挙子の一般比較が必要）。未掃引ケース: (3,15)（N=45・Φ_45 は 2 個の 12 次既約因子に分解され EDF が必要）・(5,15)（N=75・Φ_75 同様）・m,n ≥ 11 の大規模ケース。CYC-OBS が inconclusive になるケース（候補の重量枚挙子が一致するが非同値）の探索。|Aut(E_4×E_6)| の完全同定（K3256 から継続・G_6 = 4,423,680 は下界）。"
+  - research/experiments/emxen-cycobs-ext-1300z-20261225/README.md
+  - research/experiments/emxen-cycobs-ext-1300z-20261225/scripts/emxen_cycobs_ext_verify.py
+  - research/experiments/emxen-cycobs-ext-1300z-20261225/outputs/emxen_cycobs_ext_verify.json
+  - research/experiments/emxen-cycobs-ext-1300z-20261225/outputs/emxen_cycobs_ext_verify.log
+open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 20 の全 36 ケースまで計算証拠が揃い・K3265 で掃引完了。一般論なし。CYC-OBS の一般化には W_{E_m×E_n} と repeated-root cyclic 符号の重量枚挙子の一般比較が必要）。残る未掃引: dim ≥ 21 のケース（(4,20)・(6,18)・(8,16)・(10,14)・(12,12) など・候補数 × 2^21 語の重量枚挙子計算が必要）。CYC-OBS が inconclusive になるケース（候補の重量枚挙子が一致するが非同値）の探索。|Aut(E_4×E_6)| の完全同定（K3256 から継続・G_6 = 4,423,680 は下界）。"
 date: 2026-12-25
 session: 2026-12-25 1300z fastlane
 ---
@@ -32,6 +39,10 @@ session: 2026-12-25 1300z fastlane
 （出版時 K3261: 並走セッション（lerch-sign・1315z・0db774b4）が同一
 K番号を先に取得していたため K3263 に再掃番。内容は出版時と同一。
 K3252→K3254 前例と同じ手順。）
+
+（2026-12-25 同日更新: open_questions の未掃引ケースは K3265
+emxen-cycobs-ext で解決。dim ≤ 20 の全 36 ケースが非 cyclic と確定
+し、本項目の 15 ケースは同キットで独立再検証済み。）
 
 ## 主張（proved・全称論法 + 有限完全適用）
 
@@ -97,7 +108,8 @@ log byte-identical・JSON は meta.elapsed_sec 以外 byte-identical）が
 - **gcd = 1**: cyclic（任意パリティ・K3222/K3225・CRT 対角シフト）。
 - **min(m,n) = 2**: 全 n で cyclic（K3225・wreath）。
 - **m,n ≥ 3・gcd > 1**: 判定済み 15 ケースすべて**非 cyclic**
-  （本項目・Aut-free）。全称予想「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic」は
+  （本項目・Aut-free）。**K3265 で dim ≤ 20 の全ケース（36）に拡張
+  完了・すべて非 cyclic**。全称予想「m,n ≥ 3 ∧ gcd > 1 ⟹ 非 cyclic」は
   未証明（open_questions 参照）。
 
 ## エピステミック状態
@@ -105,5 +117,7 @@ log byte-identical・JSON は meta.elapsed_sec 以外 byte-identical）が
 LEM-CYCEQ・CYC-OBS・DIM-OBS は全称（初等・紙）。15 ケースへの適用は
 有限完全（因子分解機械検証 + 候補総当たり + 重量枚挙子直接比較）で、
 各「非 cyclic」判定は証明済み。正の witness は構成的。
-全称予想は計算証拠のみで未証明。|Aut(E_4×E_6)| 同定は open のまま。
+K3265 により計算証拠は dim ≤ 20 の全 36 ケースに拡大（うち 15 は
+独立再検証）。全称予想は計算証拠のみで未証明。
+|Aut(E_4×E_6)| 同定は open のまま。
 11×11 空盤の勝敗 UNKNOWN は不変・verdicts は不消費。

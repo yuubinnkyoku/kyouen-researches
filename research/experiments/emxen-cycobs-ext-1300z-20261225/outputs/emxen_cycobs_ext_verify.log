@@ -1,0 +1,86 @@
+  fac N=4: factors=1 irred=True prod=True orig=True
+  fac N=8: factors=1 irred=True prod=True orig=True
+  fac N=9: factors=3 irred=True prod=True orig=True
+  fac N=12: factors=2 irred=True prod=True orig=True
+  fac N=16: factors=1 irred=True prod=True orig=True
+  fac N=18: factors=3 irred=True prod=True orig=True
+  fac N=20: factors=2 irred=True prod=True orig=True
+  fac N=24: factors=2 irred=True prod=True orig=True
+  fac N=25: factors=3 irred=True prod=True orig=True
+  fac N=27: factors=4 irred=True prod=True orig=True
+  fac N=28: factors=3 irred=True prod=True orig=True
+  fac N=32: factors=1 irred=True prod=True orig=True
+  fac N=36: factors=3 irred=True prod=True orig=True
+  fac N=40: factors=2 irred=True prod=True orig=True
+  fac N=45: factors=8 irred=True prod=True orig=True
+  fac N=48: factors=2 irred=True prod=True orig=True
+  fac N=49: factors=5 irred=True prod=True orig=True
+  fac N=50: factors=3 irred=True prod=True orig=True
+  fac N=54: factors=4 irred=True prod=True orig=True
+  fac N=56: factors=3 irred=True prod=True orig=True
+  fac N=60: factors=5 irred=True prod=True orig=True
+  fac N=64: factors=1 irred=True prod=True orig=True
+  fac N=72: factors=3 irred=True prod=True orig=True
+  fac N=75: factors=8 irred=True prod=True orig=True
+  fac N=80: factors=2 irred=True prod=True orig=True
+  fac N=81: factors=5 irred=True prod=True orig=True
+  fac N=84: factors=6 irred=True prod=True orig=True
+  fac N=90: factors=8 irred=True prod=True orig=True
+  fac N=96: factors=2 irred=True prod=True orig=True
+  fac N=98: factors=5 irred=True prod=True orig=True
+  fac N=100: factors=3 irred=True prod=True orig=True
+  fac N=108: factors=4 irred=True prod=True orig=True
+  fac N=112: factors=3 irred=True prod=True orig=True
+  fac N=120: factors=5 irred=True prod=True orig=True
+  fac N=121: factors=3 irred=True prod=True orig=True
+[PASS] fac_verify
+  coverage: bound=36 listed=36 k3263=15 ext=21 equal=True
+[PASS] coverage_check
+  (3,3) N=9 k=4 k3263 cands=0 matches=0 PASS
+  (3,9) N=27 k=10 k3263 cands=0 matches=0 PASS
+  (5,10) N=50 k=13 k3263 cands=0 matches=0 PASS
+  (9,9) N=81 k=16 k3263 cands=0 matches=0 PASS
+  (4,4) N=16 k=5 k3263 cands=1 matches=0 PASS
+  (3,6) N=18 k=7 k3263 cands=1 matches=0 PASS
+  (4,6) N=24 k=7 k3263 cands=4 matches=0 PASS
+  (4,8) N=32 k=9 k3263 cands=1 matches=0 PASS
+  (6,6) N=36 k=9 k3263 cands=4 matches=0 PASS
+  (3,12) N=36 k=13 k3263 cands=3 matches=0 PASS
+  (6,8) N=48 k=11 k3263 cands=6 matches=0 PASS
+  (4,12) N=48 k=13 k3263 cands=7 matches=0 PASS
+  (4,10) N=40 k=11 k3263 cands=2 matches=0 PASS
+  (6,9) N=54 k=13 k3263 cands=1 matches=0 PASS
+  (8,8) N=64 k=13 k3263 cands=1 matches=0 PASS
+  (5,5) N=25 k=8 ext cands=0 matches=0 PASS
+  (7,7) N=49 k=12 ext cands=0 matches=0 PASS
+  (3,15) N=45 k=16 ext cands=9 matches=0 PASS
+  (3,18) N=54 k=19 ext cands=1 matches=0 PASS
+  (4,14) N=56 k=15 ext cands=15 matches=0 PASS
+  (4,16) N=64 k=17 ext cands=1 matches=0 PASS
+  (4,18) N=72 k=19 ext cands=12 matches=0 PASS
+  (5,15) N=75 k=18 ext cands=0 matches=0 PASS
+  (6,10) N=60 k=13 ext cands=28 matches=0 PASS
+  (6,12) N=72 k=15 ext cands=10 matches=0 PASS
+  (6,14) N=84 k=17 ext cands=93 matches=0 PASS
+  (6,15) N=90 k=19 ext cands=30 matches=0 PASS
+  (6,16) N=96 k=19 ext cands=10 matches=0 PASS
+  (7,14) N=98 k=19 ext cands=0 matches=0 PASS
+  (8,10) N=80 k=15 ext cands=4 matches=0 PASS
+  (8,12) N=96 k=17 ext cands=9 matches=0 PASS
+  (8,14) N=112 k=19 ext cands=27 matches=0 PASS
+  (9,12) N=108 k=19 ext cands=4 matches=0 PASS
+  (10,10) N=100 k=17 ext cands=1 matches=0 PASS
+  (10,12) N=120 k=19 ext cands=109 matches=0 PASS
+  (11,11) N=121 k=20 ext cands=0 matches=0 PASS
+[PASS] sweep_36
+  m2 (2,2): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,4): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,6): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,8): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,10): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,12): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,14): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,16): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,18): full=True preserves=True relabel=pred=True wmatch=pred=True
+  m2 (2,20): full=True preserves=True relabel=pred=True wmatch=pred=True
+[PASS] m2_wreath_recheck
