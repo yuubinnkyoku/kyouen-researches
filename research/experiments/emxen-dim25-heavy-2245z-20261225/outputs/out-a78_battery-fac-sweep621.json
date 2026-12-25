@@ -1,0 +1,173 @@
+{
+ "checks": {
+  "a78_battery": {
+   "detail": {
+    "a7_max": 31824,
+    "a7_positive_codes": 117,
+    "a8_max": 63090,
+    "a8_positive_codes": 505,
+    "mismatches": [],
+    "n_a2pos": 95,
+    "n_checked": 673,
+    "n_mismatches": 0,
+    "per_N": {
+     "10": 8,
+     "12": 24,
+     "14": 26,
+     "15": 31,
+     "18": 26,
+     "20": 22,
+     "21": 60,
+     "22": 5,
+     "24": 68,
+     "26": 5,
+     "28": 93,
+     "30": 176,
+     "33": 15,
+     "34": 17,
+     "35": 33,
+     "36": 64
+    }
+   },
+   "pass": true
+  },
+  "fac": {
+   "detail": {
+    "126": {
+     "anchor_63_match": true,
+     "factors_hex": [
+      "0x3",
+      "0x43",
+      "0x49",
+      "0x57",
+      "0x5b",
+      "0x61",
+      "0x67",
+      "0x6d",
+      "0x7",
+      "0x73",
+      "0x75",
+      "0xb",
+      "0xd"
+     ],
+     "mult": [
+      2
+     ],
+     "n_factors": 13,
+     "product_is_xNp1": true
+    },
+    "180": {
+     "factor_degs": [
+      1,
+      2,
+      4,
+      4,
+      4,
+      6,
+      12,
+      12
+     ],
+     "factors_hex": [
+      "0x1009",
+      "0x1201",
+      "0x13",
+      "0x19",
+      "0x1f",
+      "0x3",
+      "0x49",
+      "0x7"
+     ],
+     "mult": [
+      4
+     ],
+     "n_factors": 8,
+     "product_is_xNp1": true
+    },
+    "cands_(10,18)": {
+     "double_route": true,
+     "k3269_published": 255,
+     "n_candidates": 255,
+     "n_candidates_gf": 255
+    },
+    "cands_(12,15)": {
+     "double_route": true,
+     "k3269_published": 255,
+     "n_candidates": 255,
+     "n_candidates_gf": 255
+    },
+    "cands_(6,21)": {
+     "double_route": true,
+     "k3269_published": 1731,
+     "n_candidates": 1731,
+     "n_candidates_gf": 1731
+    }
+   },
+   "pass": true
+  },
+  "sweep621": {
+   "detail": {
+    "N": 126,
+    "a56_kill_A6_values": {
+     "0": 1729
+    },
+    "a56_kill_first_diff": {
+     "5": 0,
+     "6": 1729
+    },
+    "dim": 25,
+    "matches": 0,
+    "n_candidates": 1731,
+    "n_survivors": 2,
+    "non_cyclic": true,
+    "prefilter_a2_kills": 0,
+    "prefilter_a34_kills": 0,
+    "prefilter_a56_kills": 1729,
+    "survivors": [
+     {
+      "A3": 0,
+      "A4": 0,
+      "A5": 0,
+      "A6": 21,
+      "deg_g": 101,
+      "first_diff_w": 27,
+      "g_hex": "0x2c58b000000b162c000002c58b",
+      "gray_eq_packed": true,
+      "match": false,
+      "min_w": 6
+     },
+     {
+      "A3": 0,
+      "A4": 0,
+      "A5": 0,
+      "A6": 21,
+      "deg_g": 101,
+      "first_diff_w": 27,
+      "g_hex": "0x3468d000000d1a34000003468d",
+      "gray_eq_packed": true,
+      "match": false,
+      "min_w": 6
+     }
+    ],
+    "wc_A5": 0,
+    "wc_A6": 21,
+    "wc_form_packed": true,
+    "wc_min": 6
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 1167.39,
+  "k_numbers": [
+   "K3319 (new, provisional)"
+  ],
+  "kit": "emxen-dim25-heavy-2245z-20261225",
+  "session": "2026-12-25 2245z fastlane",
+  "stages_run": [
+   "a78_battery",
+   "fac",
+   "sweep621"
+  ]
+ }
+}

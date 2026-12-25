@@ -1,0 +1,37 @@
+emxen-dim25-heavy verify start (stages: fac,sweep621,a78)
+[fac] x^126+1 / x^180+1
+  fac 126: factors=13 mult=[2] anchor63=True
+  fac 180: factors=8 degs=[1, 2, 4, 4, 4, 6, 12, 12] mult=[4]
+  cands (6,21): enum=1731 gf=1731 k3269=1731 OK
+  cands (10,18): enum=255 gf=255 k3269=255 OK
+  cands (12,15): enum=255 gf=255 k3269=255 OK
+[sweep621] (6,21) N=126 1731 cands
+  sweep621 progress: 200/1731 (kills a2=0 a34=0 a56=198 surv=2) 112.3s
+  sweep621 progress: 400/1731 (kills a2=0 a34=0 a56=398 surv=2) 241.0s
+  sweep621 progress: 600/1731 (kills a2=0 a34=0 a56=598 surv=2) 368.8s
+  sweep621 progress: 800/1731 (kills a2=0 a34=0 a56=798 surv=2) 496.2s
+  sweep621 progress: 1000/1731 (kills a2=0 a34=0 a56=998 surv=2) 621.5s
+  sweep621 progress: 1200/1731 (kills a2=0 a34=0 a56=1198 surv=2) 748.7s
+  sweep621 progress: 1400/1731 (kills a2=0 a34=0 a56=1398 surv=2) 878.1s
+  sweep621 progress: 1600/1731 (kills a2=0 a34=0 a56=1598 surv=2) 1007.9s
+  sweep621 prefilter done: 1731 cands → a2kill=0 a34kill=0 a56kill=1729 (fd5=0 fd6=1729) survivors=2 1091.7s
+  sweep621 survivor 0x2c58b000000b162c000002c58b: match=False fdw=27 gray==packed True
+  sweep621 survivor 0x3468d000000d1a34000003468d: match=False fdw=27 gray==packed True
+[a78] A78-LEM battery (673 codes)
+  a78 N=10: 8 codes done (total 8)
+  a78 N=12: 24 codes done (total 32)
+  a78 N=14: 26 codes done (total 58)
+  a78 N=15: 31 codes done (total 89)
+  a78 N=18: 26 codes done (total 115)
+  a78 N=20: 22 codes done (total 137)
+  a78 N=21: 60 codes done (total 197)
+  a78 N=22: 5 codes done (total 202)
+  a78 N=24: 68 codes done (total 270)
+  a78 N=26: 5 codes done (total 275)
+  a78 N=28: 93 codes done (total 368)
+  a78 N=30: 176 codes done (total 544)
+  a78 N=33: 15 codes done (total 559)
+  a78 N=34: 17 codes done (total 576)
+  a78 N=35: 33 codes done (total 609)
+  a78 N=36: 64 codes done (total 673)
+  a78 battery: checked=673 (a2pos=95) mismatches=0 A7>0=117 (max 31824) A8>0=505 (max 63090)
