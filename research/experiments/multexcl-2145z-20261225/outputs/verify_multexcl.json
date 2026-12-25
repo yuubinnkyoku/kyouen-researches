@@ -1,0 +1,76 @@
+{
+ "checks": {
+  "arith": {
+   "detail": {
+    "n_checks": 838
+   },
+   "pass": true
+  },
+  "multexcl": {
+   "detail": {
+    "scans": [
+     [
+      "(3,3,3,3) mult=S_4",
+      29808,
+      0,
+      true
+     ],
+     [
+      "(3,3,3) mult=S_3",
+      1080,
+      0,
+      true
+     ],
+     [
+      "(3,3,5) mult=S_2",
+      4320,
+      0,
+      true
+     ],
+     [
+      "(3,3,3,5) transpositions",
+      77760,
+      0,
+      true
+     ],
+     [
+      "(3,3,3,5) 3-cycles",
+      40000,
+      0,
+      false
+     ],
+     [
+      "(3,3,5,5) sample",
+      18000,
+      0,
+      false
+     ]
+    ]
+   },
+   "pass": true
+  },
+  "nu4": {
+   "detail": {
+    "expect": 207360
+   },
+   "pass": true
+  },
+  "witness": {
+   "detail": {
+    "n_samples": 272
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 2.59,
+  "k_numbers": [
+   "K3295 (new)",
+   "K3289 (CONJ-MULT4, resolved; COR-K6GEN nu_4 upgraded to proved)",
+   "K3288 (k=3 mult exclusion, generalized)"
+  ],
+  "kit": "multexcl-2145z-20261225",
+  "session": "2026-12-25 2145z fastlane"
+ }
+}

@@ -1,0 +1,11 @@
+multexcl verify start
+  multexcl (3,3,3,3) mult=S_4: elements=29808 full=0 (complete)
+  multexcl (3,3,3) mult=S_3: elements=1080 full=0 (complete)
+  multexcl (3,3,5) mult=S_2: elements=4320 full=0 (complete)
+  multexcl (3,3,3,5) transpositions: elements=77760 full=0 (complete)
+  multexcl (3,3,3,5) 3-cycles: elements=40000 full=0 (sample)
+  multexcl (3,3,5,5) sample: elements=18000 full=0 (sample)
+  multexcl: 6 scans OK (0 full cycles everywhere)
+  witness: 272 samples OK
+  arith: 838 checks OK
+  nu4: count formula 207360, 50-sample N-cycle check OK
