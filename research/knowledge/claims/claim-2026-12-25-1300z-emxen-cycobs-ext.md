@@ -1,6 +1,6 @@
 # claim 2026-12-25 1300z: emxen-cycobs-ext
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1300z fastlane（同一実行内第4キット）
 - kit: research/experiments/emxen-cycobs-ext-1300z-20261225/
 - K item: K3265-emxen-cycobs-ext（新規）・K3263-emxen-cycobs（更新）
@@ -80,8 +80,15 @@ fac_verify・coverage_check・sweep_36・m2_wreath_recheck。
 
 ## CLOSE
 
-- 出版コミット: （記入）
-- fetch-back 照合: （記入）
+- 出版コミット: 7819e773（fastlane 1300z: emxen-cycobs-ext - dim<=20 complete
+  non-cyclic sweep of gcd>1 product codes - 8 ファイル: kit 4・K3265 item・
+  K3263 item 更新・claim・log）。
+- fetch-back 照合: **8/8 byte-exact**（get_file_contents の git blob SHA-1
+  が push 前ローカル計算値と全一致: README eb23342e・verify.py a9855866・
+  verify.json 8cd8ce5f・verify.log 7e38f843・K3265 48c1b6d1・
+  K3263 11f29147・claim 37fabc44・log 8a94ce01。文字数も全一致）。
+- 本 CLOSE コミット後に claim のみ再度 fetch-back 照合（blob SHA 一致を
+  記録）。
 - 検証: ALL PASS・4 checks・決定的（別 cwd 再実行で log
   byte-identical・JSON は meta.elapsed_sec 以外 byte-identical）・
   stdlib のみ・約 65 秒。
