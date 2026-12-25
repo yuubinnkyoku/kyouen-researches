@@ -1,6 +1,6 @@
 # claim 2026-12-25 1300z: leak54-singleclass
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1300z fastlane
 - kit: research/experiments/leak54-singleclass-1300z-20261225/
 - K item: K3259-fullcyc-class（更新）・K3260-regcyc-class（更新）
@@ -66,4 +66,16 @@ dfs34_collect・dfs54_collect・class54_direct・equal_char54・regression34。
 
 ## CLOSE
 
-- （出版・fetch-back 照合後に記入）
+- 出版コミット: c85ed666（8ファイル・1コミット・main）。
+- fetch-back 照合: 8/8 byte-exact（remote 取得内容 == local 生テキスト・
+  git blob SHA-1 全一致: kit README 0743919e・verify.py b6791a56・
+  verify.json b6b2340e・verify.log 8adcbcf9・K3259 item 55dcdd8d・
+  K3260 item 157dd89a・claim 0a6229dc・log 4f15e5bc）。
+- 検証: ALL PASS・5 checks・決定的（別 cwd 再実行で log byte-identical・
+  JSON は meta.elapsed_sec 以外 byte-identical）・stdlibのみ・約31秒。
+- 新規パス 6 件（kit 4・claim・log）は出版時点の最新 main で
+  取得 404 を確認後に push。K3259/K3260 は最新 main から取得した
+  現行テキストに最小差分編集を適用（構造検査: relations 3・
+  artifacts 8・主張番号すべて保持）。
+- 出版前 HEAD は c04ee9a7（n11 長期レーンの push を含む・
+  K3259/K3260 の同時更新なし・パス衝突なし）。
