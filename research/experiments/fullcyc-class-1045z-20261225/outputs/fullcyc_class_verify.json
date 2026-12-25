@@ -1,0 +1,198 @@
+{
+ "centralizer_34": {
+  "detail": {
+   "centralizer_eq_cyclic": true,
+   "centralizer_size": 12,
+   "full_count": 192,
+   "match": true
+  },
+  "pass": true
+ },
+ "class_34": {
+  "detail": {
+   "match": true,
+   "n_conjugates": 192,
+   "n_full": 192,
+   "ratio_equals_G_over_N": true,
+   "single_class": true
+  },
+  "pass": true
+ },
+ "counterexamples": {
+  "detail": {
+   "A4_on4": {
+    "G_over_N": 3,
+    "match": true,
+    "n_full": 0,
+    "order": 12,
+    "premise_fails": true
+   },
+   "C6_regular": {
+    "G_over_N": 1,
+    "equality_fails": true,
+    "match": true,
+    "n_full": 2,
+    "order": 6
+   },
+   "C8_regular": {
+    "G_over_N": 1,
+    "equality_fails": true,
+    "match": true,
+    "n_full": 4,
+    "order": 8
+   },
+   "D6_on6": {
+    "G_over_N": 2,
+    "match": true,
+    "n_full": 2,
+    "order": 12,
+    "single_class": true
+   }
+  },
+  "pass": true
+ },
+ "dfs_regression": {
+  "detail": {
+   "3x4": {
+    "aut": 2304,
+    "full": 192,
+    "match": true,
+    "ratio_N": 12
+   },
+   "3x5": {
+    "aut": 720,
+    "full": 48,
+    "match": true
+   },
+   "5x4": {
+    "aut": 737280,
+    "full": 36864,
+    "match": true,
+    "ratio_N": 20,
+    "single_class_derived": true
+   }
+  },
+  "pass": true
+ },
+ "grid_formula": {
+  "detail": {
+   "3x4": {
+    "expected": 12,
+    "gcd": 1,
+    "grid_size": 144,
+    "match": true,
+    "n_full": 12
+   },
+   "3x5": {
+    "expected": 48,
+    "gcd": 1,
+    "grid_size": 720,
+    "match": true,
+    "n_full": 48
+   },
+   "3x7": {
+    "expected": 1440,
+    "gcd": 1,
+    "grid_size": 30240,
+    "match": true,
+    "n_full": 1440
+   },
+   "3x8": {
+    "expected": 10080,
+    "gcd": 1,
+    "grid_size": 241920,
+    "match": true,
+    "n_full": 10080
+   },
+   "5x6": {
+    "expected": 2880,
+    "gcd": 1,
+    "grid_size": 86400,
+    "match": true,
+    "n_full": 2880
+   }
+  },
+  "pass": true
+ },
+ "grid_single_class": {
+  "detail": {
+   "3x5": {
+    "match": true,
+    "n_conjugates": 48,
+    "n_full": 48,
+    "single_class": true
+   },
+   "3x7": {
+    "match": true,
+    "n_conjugates": 1440,
+    "n_full": 1440,
+    "single_class": true
+   },
+   "5x6": {
+    "match": true,
+    "n_conjugates": 2880,
+    "n_full": 2880,
+    "single_class": true
+   }
+  },
+  "pass": true
+ },
+ "lemma_bound": {
+  "detail": {
+   "Aut(E_3xE_4)": {
+    "G_over_N": 192,
+    "N": 12,
+    "bound_holds": true,
+    "equality": true,
+    "n_full": 192,
+    "order": 2304
+   },
+   "C_6": {
+    "G_over_N": 1,
+    "N": 6,
+    "bound_holds": true,
+    "equality": false,
+    "n_full": 2,
+    "order": 6
+   },
+   "S_3xS_5": {
+    "G_over_N": 48,
+    "N": 15,
+    "bound_holds": true,
+    "equality": true,
+    "n_full": 48,
+    "order": 720
+   },
+   "S_3xS_7": {
+    "G_over_N": 1440,
+    "N": 21,
+    "bound_holds": true,
+    "equality": true,
+    "n_full": 1440,
+    "order": 30240
+   },
+   "S_5xS_6": {
+    "G_over_N": 2880,
+    "N": 30,
+    "bound_holds": true,
+    "equality": true,
+    "n_full": 2880,
+    "order": 86400
+   }
+  },
+  "pass": true
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 10.7,
+  "k_number": "K3259",
+  "kit": "fullcyc-class-1045z-20261225"
+ },
+ "stab_sanity": {
+  "detail": {
+   "stab_in_aut": true,
+   "stab_size": 2304
+  },
+  "pass": true
+ }
+}
