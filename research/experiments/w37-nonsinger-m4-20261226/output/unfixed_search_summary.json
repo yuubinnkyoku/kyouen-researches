@@ -1,0 +1,311 @@
+{
+ "experiment": "w37-nonsinger-m4-20261226",
+ "date": "2026-12-26 (Asia/Tokyo)",
+ "indexing": "wplane indexing (w37-3ovoid-plane-20261205/wplane.py), form J0",
+ "unfixed_m4_search_bounded_probes": [
+  {
+   "id": "cadical_direct_unfixed_probe0",
+   "engine": "pysat CaDiCaL195",
+   "encoding": "direct exactly-4-of-8 (112 width-5 clauses per point)",
+   "symmetry_break": "y0=1",
+   "status": "NO_ANSWER_BEFORE_KILL",
+   "notes": "initial unfixed feasibility probe; killed after >120 s with no result (output buffered/not retained); superseded by logged probes below"
+  },
+  {
+   "id": "glucose4_direct_randomphase",
+   "engine": "pysat Glucose4",
+   "encoding": "direct exactly-4-of-8",
+   "symmetry_break": "y0=1",
+   "seed": 1,
+   "random_phase": true,
+   "clauses": 44801,
+   "vars": 400,
+   "started_local": "04:09:50",
+   "stopped_local": "04:20:09",
+   "wall_s_approx": 619,
+   "status": "NO_ANSWER_BEFORE_KILL",
+   "log": "output/sat_g4_direct_s1.log",
+   "json": null
+  },
+  {
+   "id": "cadical_totalizer",
+   "engine": "pysat CaDiCaL195",
+   "encoding": "totalizer CardEnc.equals(=4) per point",
+   "vars": 19600,
+   "clauses": 42401,
+   "symmetry_break": "y0=1",
+   "seed": 1,
+   "shuffle_index": true,
+   "started_local": "04:09:51",
+   "stopped_local": "04:15:56",
+   "wall_s_approx": 365,
+   "status": "NO_ANSWER_BEFORE_KILL",
+   "log": "output/sat_cad_totalizer_s1.log",
+   "json": null
+  },
+  {
+   "id": "cadical_seqcounter",
+   "engine": "pysat CaDiCaL195",
+   "encoding": "seqcounter CardEnc.equals(=4) per point",
+   "vars": 13200,
+   "clauses": 25601,
+   "symmetry_break": "y0=1",
+   "seed": 2,
+   "shuffle_index": true,
+   "random_phase": true,
+   "started_local": "04:09:52",
+   "stopped_local": "04:15:56",
+   "wall_s_approx": 364,
+   "status": "NO_ANSWER_BEFORE_KILL",
+   "log": "output/sat_cad_seq_s2.log",
+   "json": null
+  },
+  {
+   "id": "cpsat_free_w4_30s",
+   "engine": "OR-Tools CP-SAT",
+   "workers": 4,
+   "seed": 1,
+   "time_limit_s": 30,
+   "status": "UNKNOWN",
+   "solve_wall_s": 30.098,
+   "solutions_found": 0,
+   "json": "output/cpsat_free_s1_w4_30.json",
+   "log": "output/cpsat_free_s1_w4_30.log"
+  },
+  {
+   "id": "cpsat_hintN000_w8_210s",
+   "engine": "OR-Tools CP-SAT",
+   "workers": 8,
+   "seed": 1,
+   "time_limit_s": 210,
+   "valid_hint_supplied": "output/hint_N000.json (GSp transport new_N000; itself a valid m4 cover)",
+   "status": "UNKNOWN",
+   "solve_wall_s": 210.426,
+   "solutions_found": 0,
+   "notes": "Even with a valid solution as AddHint, CP-SAT reported UNKNOWN and returned no solution inside the 210 s budget. This is a resource-limited UNKNOWN, not a proof of infeasibility.",
+   "json": "output/cpsat_hintN000_w8_210.json",
+   "log": "output/cpsat_hintN000_w8_210.log"
+  },
+  {
+   "id": "highs_zero_objective_20s",
+   "engine": "scipy.optimize.milp / HiGHS",
+   "objective": "zero",
+   "seed": 1,
+   "time_limit_s": 20,
+   "status_int": 1,
+   "status_text": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "solve_s": 20.397,
+   "primal_found": false,
+   "json": "output/milp_zero_s1_20.json",
+   "log": "output/milp_zero_s1_20.log"
+  },
+  {
+   "id": "highs_random_objective_20s",
+   "engine": "scipy.optimize.milp / HiGHS",
+   "objective": "random normal",
+   "seed": 1,
+   "time_limit_s": 20,
+   "status_int": 1,
+   "status_text": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "solve_s": 20.025,
+   "primal_found": false,
+   "json": "output/milp_rand_s1_20.json",
+   "log": "output/milp_rand_s1_20.log"
+  },
+  {
+   "id": "simulated_annealing_random_init",
+   "engine": "local_search.py corrected exact delta",
+   "init": "random, 7 restarts",
+   "wall_s": 30.001,
+   "solutions_found": 0,
+   "best_f_by_restart": [
+    {
+     "restart": 0,
+     "init": "random",
+     "best_f": 64,
+     "final_f": 64,
+     "steps": 80253,
+     "accepts": 16267,
+     "time_s": 4.0
+    },
+    {
+     "restart": 1,
+     "init": "random",
+     "best_f": 68,
+     "final_f": 68,
+     "steps": 73004,
+     "accepts": 12761,
+     "time_s": 4.0
+    },
+    {
+     "restart": 2,
+     "init": "random",
+     "best_f": 74,
+     "final_f": 74,
+     "steps": 67252,
+     "accepts": 13042,
+     "time_s": 4.0
+    },
+    {
+     "restart": 3,
+     "init": "random",
+     "best_f": 66,
+     "final_f": 66,
+     "steps": 69866,
+     "accepts": 12984,
+     "time_s": 4.0
+    },
+    {
+     "restart": 4,
+     "init": "random",
+     "best_f": 64,
+     "final_f": 64,
+     "steps": 76577,
+     "accepts": 14416,
+     "time_s": 4.0
+    },
+    {
+     "restart": 5,
+     "init": "random",
+     "best_f": 64,
+     "final_f": 64,
+     "steps": 71461,
+     "accepts": 12952,
+     "time_s": 4.0
+    },
+    {
+     "restart": 6,
+     "init": "random",
+     "best_f": 68,
+     "final_f": 68,
+     "steps": 68831,
+     "accepts": 13373,
+     "time_s": 3.68
+    }
+   ],
+   "json": "output/ls_probe_rand_30.json",
+   "log": "output/ls_probe_rand_30.log",
+   "notes": "objective f=sum_p(load_p-4)^2; f=0 iff m=4 cover. Best f=64; no cover."
+  },
+  {
+   "id": "simulated_annealing_singer_kernel_init",
+   "engine": "local_search.py corrected exact delta",
+   "init": "alternating singer(initial f=0 trivial) and kernel (Singer +25 random swaps)",
+   "wall_s": 30.0,
+   "solutions_found": 0,
+   "best_f_by_restart": [
+    {
+     "restart": 0,
+     "init": "singer",
+     "best_f": 0,
+     "final_f": 60,
+     "steps": 82893,
+     "accepts": 9488,
+     "time_s": 4.0
+    },
+    {
+     "restart": 1,
+     "init": "kernel",
+     "best_f": 62,
+     "final_f": 62,
+     "steps": 75121,
+     "accepts": 7001,
+     "time_s": 4.0
+    },
+    {
+     "restart": 2,
+     "init": "singer",
+     "best_f": 0,
+     "final_f": 62,
+     "steps": 68448,
+     "accepts": 8008,
+     "time_s": 4.0
+    },
+    {
+     "restart": 3,
+     "init": "kernel",
+     "best_f": 62,
+     "final_f": 62,
+     "steps": 73965,
+     "accepts": 7507,
+     "time_s": 4.0
+    },
+    {
+     "restart": 4,
+     "init": "singer",
+     "best_f": 0,
+     "final_f": 64,
+     "steps": 81521,
+     "accepts": 8173,
+     "time_s": 4.0
+    },
+    {
+     "restart": 5,
+     "init": "kernel",
+     "best_f": 56,
+     "final_f": 56,
+     "steps": 74729,
+     "accepts": 7505,
+     "time_s": 4.0
+    },
+    {
+     "restart": 6,
+     "init": "singer",
+     "best_f": 0,
+     "final_f": 70,
+     "steps": 74396,
+     "accepts": 8060,
+     "time_s": 3.72
+    }
+   ],
+   "json": "output/ls_probe_sing_30.json",
+   "log": "output/ls_probe_sing_30.log",
+   "notes": "No non-original f=0 state reached; best nontrivial f=56 (kernel restarts); singer restarts start at known f=0 then leave."
+  }
+ ],
+ "direct_unfixed_disjoint_pair_search": [
+  {
+   "id": "pair_cpsat_free_w4_210s",
+   "engine": "OR-Tools CP-SAT",
+   "vars": "800 booleans a_L,b_L",
+   "constraints": "a_L+b_L<=1 (400); each point sum_a=2, sum_b=2 (800 rows); a_0=1 WLOG",
+   "workers": 4,
+   "seed": 1,
+   "time_limit_s": 210,
+   "status": "UNKNOWN",
+   "wall_s": 214.036,
+   "solutions_found": 0,
+   "json": "output/pair_free_s1_w4_210.json",
+   "log": "output/pair_free_s1_w4_210.log",
+   "notes": "UNKNOWN at time limit; no pair found and no infeasibility claim."
+  }
+ ],
+ "gsp_orbit_transport_result": {
+  "engine": "orbit_images.py",
+  "new_non_S_invariant_images": 36,
+  "all_outer_GSp_coset": true,
+  "sampled_group_elements": 3,
+  "images_tested": 36,
+  "in_known12": 0,
+  "S_invariant": 0,
+  "distinct": 36,
+  "json": "output/orbit_psp_outer_sample.json",
+  "log": "output/orbit_psp_outer_sample.log",
+  "label": "GSp(4,7)-orbit transports of the 12 Singer covers; projectively equivalent to the Singer cluster, NOT genuinely new projective orbits."
+ },
+ "cover_analysis": {
+  "total": 48,
+  "known12": 12,
+  "new_GSp_images": 36,
+  "all_verified_load_hist": "{4:400}, 200 distinct isotropic lines",
+  "hashes_all_distinct": 48,
+  "s_invariant_count": 12,
+  "non_s_invariant_count": 36,
+  "split_milp_presolve_on_INFEASIBLE": 48,
+  "split_milp_presolve_off_INFEASIBLE": 48,
+  "split_sat_cadical195_UNSAT": 48,
+  "split_witnesses": 0,
+  "json": "output/cover_analysis.json",
+  "log": "output/analyze.log"
+ }
+}

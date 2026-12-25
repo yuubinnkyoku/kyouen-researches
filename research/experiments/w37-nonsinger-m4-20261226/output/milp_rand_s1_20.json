@@ -1,0 +1,23 @@
+{
+ "experiment": "w37-nonsinger-m4-20261226",
+ "tag": "rand_s1_20",
+ "engine": "scipy.optimize.milp / HiGHS",
+ "params": {
+  "tag": "rand_s1_20",
+  "time": 20.0,
+  "seed": 1,
+  "objective": "random",
+  "fix0": 1,
+  "presolve": "on",
+  "mip_heuristics": null,
+  "disp": false
+ },
+ "status": 1,
+ "status_text": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+ "mip_node_count": null,
+ "mip_gap": null,
+ "mip_dual_bound": null,
+ "solve_s": 20.025,
+ "wall_s": 23.418,
+ "solutions": []
+}

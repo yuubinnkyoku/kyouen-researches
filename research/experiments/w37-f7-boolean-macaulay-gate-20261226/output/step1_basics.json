@@ -1,0 +1,74 @@
+{
+ "w37_N_rank_F7": null,
+ "w37_p7_m3": {
+  "rank": 225,
+  "nullity": 175,
+  "rowsum": 8,
+  "c0": 3
+ },
+ "w37_p5_m3": {
+  "rank": 225,
+  "nullity": 175,
+  "rowsum": 8,
+  "c0": 1
+ },
+ "w37_p3_m3": {
+  "rank": 225,
+  "nullity": 175,
+  "rowsum": 8,
+  "c0": 0
+ },
+ "control_q7_m2_milp_plane.json": {
+  "m": 2,
+  "size": 100,
+  "loads": [
+   2
+  ],
+  "affine_dim": 175,
+  "q_nonzero": 0,
+  "z_sha": "9032f3a14f35465bc0a574af26e4d4ac5c9723571dbdeaf98ace6501dbd26f8f"
+ },
+ "control_q7_m4_milp_plane.json": {
+  "m": 4,
+  "size": 200,
+  "loads": [
+   4
+  ],
+  "affine_dim": 175,
+  "q_nonzero": 0,
+  "z_sha": "84892e4b77e03befe51cc2fe0ac1615981ef910a5bb8a312959486ce9141a259"
+ },
+ "w35_p7_m3": {
+  "n": 156,
+  "lines": 156,
+  "rank": 91,
+  "nullity": 65,
+  "c0": 4
+ },
+ "control_q5_q5_m3_milp_plane.json": {
+  "m": 3,
+  "size": 78,
+  "affine_dim": 65,
+  "q_nonzero": 0
+ },
+ "control_q5_q5_m3_dfs.json": {
+  "m": 3,
+  "size": 78,
+  "affine_dim": 65,
+  "q_nonzero": 0
+ },
+ "w33_p5_m2": {
+  "n": 40,
+  "lines": 40,
+  "rank": 25,
+  "nullity": 15,
+  "c0": 3
+ },
+ "control_q3_q3_m2_dfs.json": {
+  "m": 2,
+  "size": 20,
+  "affine_dim": 15,
+  "q_nonzero": 0
+ },
+ "elapsed_s": 5.34
+}

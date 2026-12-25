@@ -1,0 +1,19 @@
+loaded 16 stabilizer maps; faithful on lines; closed under composition
+point orbits: 25 sizes {16: 25}
+free-line orbits: 22 sizes {4: 1, 8: 5, 16: 16}
+M shape (25, 22) row sums b min/max 32 32 sum b 800
+col sums of M (points per line): [8]
+fractional uniform residual (M u - b) max abs: 3.552713678800501e-15
+full H orbit-count ILP: {'status': 0, 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'wall_s': 0.107, 'success': True}
+u = [1, 7, 3, 1, 8, 4, 0, 7, 1, 11, 5, 5, 3, 0, 3, 8, 7, 10, 3, 6, 3, 4] sum 100
+H-invariant ILP: {'status': 2, 'message': 'The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)', 'success': False}
+subgroup order 8 shape [50, 39] status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+subgroup order 4 shape [100, 78] status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+subgroup order 16 shape [25, 22] status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+subgroup order 4 shape [100, 78] status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+subgroup order 8 shape [50, 41] status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+subgroup order 4 shape [100, 79] status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+subgroup order 8 shape [50, 42] status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+subgroup order 4 shape [100, 79] status 0 Optimization terminated successfully. (HiGHS Status 7: Optimal)
+subgroup order 4 shape [100, 78] status 1 Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)
+DONE wall 27.33

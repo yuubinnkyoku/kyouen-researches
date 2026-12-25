@@ -1,0 +1,64 @@
+Reading the key K items to ground proposals in their exact orbit counts and exclusions — no writes, no code.
+K3290/K2947 loaded; the K3291/K3292 filenames in the prompt don't match disk. Reading their experiment READMEs (named in K2947) for the orbit matrix details.
+## 0. Bottom line
+
+Spend compute on **A2-1: partition all candidate disjoint $Z$ by Singer/C5 orbit-counts $\{u_k\}$ resp. $\{v_t\}$, enumerate feasible profiles exactly, then exact SAT per profile-cell.** It is the only proposal here that is complete in principle (a partition of the whole space, not a Hamming ball or a symmetry class), with a minutes-cheap feasibility gate. [SPECULATION] Rough odds: ~15–25% it decides A (finds $Z$, or all cells DRAT-UNSAT) within days; ~50% enumeration is feasible but some cells timeout, forcing the two-subgroup refinement in A2-2.
+
+## 1. Ranked proposals
+
+### A2-1. Orbit-lattice partition → per-cell DRAT SAT — **NEW**
+**Thesis:** Split the disjoint-$Z$ problem by the $S$-orbit line-counts $u_k=|Z\cap O_k|$ (refined by the $C_5\subset S$ counts $v_t$), enumerate all integer profiles satisfying the aggregated equations, and solve each cell exactly.
+**Why not excluded:** K3290 closes only projective images, K3291 only $S$-invariant covers (and counts inside them), K3292 only a Hamming ball around $M_2(Y_0)$. No prior result partitions *arbitrary* $Z$ this way.
+**Decisive experiment:** Work in census indexing (the Singer README warns indices differ across models and gives the transfer map — [VERIFIED, read]). For point-orbit $Q_j$, counting incidences with $Z$ gives [DEDUCED, double-count] $\sum_k u_k N[k][j]=50$, $N$ the $16\times16$ orbit matrix, with caps $0\le u_k\le 25-|Y_0\cap O_k|$. (i) Compute $N$, rank, Smith normal form; enumerate all integer $u$ (then $v$ for $C_5$: 80 orbits of size 5, [DEDUCED] free since $S$-orbits have size 25 [VERIFIED, Singer README]). Calibrations: uncapped lists must contain the profiles of $Y_0$, seed1, seed2 (all verified 2-covers in that README); record whether the same lattice with load 1 (a spread in the free lines, known UNSAT there by CP-SAT, K2947 [VERIFIED, read]) is empty. (ii) Per profile $u$: SAT with 300 vars, exactly-2-of-6 per point [VERIFIED encoding in K3292 README], plus 16 orbit-cardinality rows. SAT ⇒ verified $Z$, done. All cells DRAT-UNSAT ⇒ no disjoint $Z$, done.
+**Cost/kill:** Step (i) is minutes. Kill/escalate if enumeration $>10^6$ profiles, or $>$half of 20 sampled cells timeout at 60 s — that means the partition is too weak (go to A2-2). **Risk:** a timeout in a cell proves nothing; the plain point-only CNF already ran 60 min undecided (K2947 [VERIFIED]), so the pilot must show orbit rows actually change solver behaviour.
+
+### A1-1. $C_5$-(and small-$H$)-invariant ladder for $m=4$ and disjoint $Z$ — **NEW**
+**Thesis:** Enumerate covers invariant under $H=C_5\subset S$ (80 binary orbit-vars) — a strictly larger, generically non-$S$-invariant class — and test each for splitting/$Y_0$-containment; separately SAT-search $H$-invariant disjoint $Z$.
+**Why not excluded:** K3291 closes full $C_{25}$-invariance (12 covers, all unsplittable, HiGHS $<0.25$ s each [VERIFIED]) — not $C_5$.
+**Decisive experiment:** $m=4$: choose 40 of 80 orbits s.t. each $C_5$ point-orbit equation holds (load 4); enumerate with a cap, test split per cover first by the $S$-orbit integrality filter $\sum u_kN[k][j]=50$, $u_k\le|C\cap O_k|$ (the K3291 method, solver-independent), then raw split-SAT (200 vars) on survivors. Any split half disjoint from $Y_0$, or any cover containing $Y_0$ and splitting, is a witness. Complete enumeration, all unsplit ⇒ no $C_5$-invariant witness (only that). Disjoint-$Z$ version: only $C_5$-orbits disjoint from $Y_0$ may be chosen, 20 of them; SAT ⇒ solved, UNSAT ⇒ only kills that $H$.
+**Cost/kill:** One $H$ disjoint-SAT is seconds–minutes (80 vars); enumeration cap $10^4$–$10^5$ first. Kill the enumeration claim if it explodes (downgrade to sampling). **Risk:** a $C_5$-invariant mate may simply not exist; negatives are class-local only. Try several conjugate $H$ (orders 5, then 7, 8) — cheap tickets, low per-ticket odds [SPECULATION].
+
+### A1-2. Minimal-trade walk and random-objective $m=4$ sampling — **HYBRID/SPECULATIVE**
+**Thesis:** Generate non-invariant $m=4$ covers by swapping minimal trades inside the 12 known covers, and by SAT with random linear objectives; test each sampled cover decisively.
+**Why not excluded:** trades/sampling leave every closed class; I claim no completeness.
+**Decisive experiment (per sample):** cover $C$ contains $Y_0$? (check) and splits? (orbit filter, then 200-var SAT). A split $C\supset Y_0$ yields the disjoint mate $C\setminus Y_0$ if split halves are $Y_0$ and complement — directly checkable. Pilot: CP-SAT search for a trade $T^+\subset C^c$, $T^-\subset C$, $|T^+|=|T^-|=t\le 8$, $A(\mathbf 1_{T^+}-\mathbf 1_{T^-})=0$, in cover c00; if found, random walk $\sim$1000 steps, test every 50th.
+**Cost/kill:** trade search $\le$1 h. Kill if no trade $\le8$ is *found* (timeout $\ne$ proof of none), walk stays in the invariant set, or split tests all timeout. **Risk:** split-SAT on a generic cover may be as hard as the $Y_0$ extension (1500 s undecided [VERIFIED, K2947]); unsplit samples prove nothing in general.
+
+### A2-2. Joint two-subgroup refinement (escalation of A2-1) — **HYBRID**
+**Thesis:** If one subgroup's profiles are too numerous or cells timeout, conjoin a second conjugate Singer/$C_5$ subgroup $S'$ and partition by joint orbit intersections with both marginal systems imposed.
+**Why not excluded:** it refines a global partition; it is not raising the K3292 Hamming radius (whose no-proof times already grew $241\,{\rm s}\,(K{=}40)\to442\,{\rm s}\,(42)\to733\,{\rm s}\,(44)$ [VERIFIED, K3292 README]).
+**Decisive experiment:** joint cell counts $w_{kk'}\le|$free lines in $O_k\cap O'_{k'}|$, equations from point-orbits of both $S$ and $S'$; enumerate profiles (calibration: $Y_0$/seeds' profiles must appear), SAT per profile as in A2-1. SAT ⇒ witness; all DRAT-UNSAT ⇒ proof.
+**Cost/kill:** hours after A2-1 code exists. Kill if after two subgroups enumeration is still $>10^6$ or per-cell timeouts persist — conclude orbit aggregates are insufficient, stop. **Risk:** implementation of a second orbit system in consistent indexing is the main cost.
+
+### B1. Frame-fixed exact SAT for point-side $m=3$ (Q9.1) — **HYBRID, low odds**
+**Thesis:** For an existence search, fix $p\in Z$ and the triple $Z\cap L$ on one line through $p$ (valid by ambient transitivity — no stabiliser of $Z$ is assumed, so the trivial-stabiliser closure does not apply), then run exact CDCL SAT per frame case.
+**Why not excluded:** closures kill symmetry *ansätze*, local search, LP/SOS$\le3$; this is exact SAT with canonical fixing, a different animal. [SPECULATION/UNVERIFIED] that ${\rm Stab}(L)$ is transitive on triples of $L$ — the pilot's first job is to compute its triple-orbits; if several, enumerate those cases.
+**Decisive experiment:** 400 point-vars, each $W$-line exactly-3-of-8. Controls first: $q=5$ point-side $m=3$ exists (78 points [VERIFIED, supplied]) must SAT; $q=3$ does not (supplied) — measure UNSAT time. Then $q=7$ with the frame fixed: SAT ⇒ 150-point witness, done; all frame cases DRAT-UNSAT ⇒ nonexistence, done.
+**Cost/kill:** controls minutes–tens of minutes; $q=7$ fixed case timeboxed at 10 min initially. Kill if the $q=3$ control has not gone UNSAT in ~30 min, or the $q=7$ case shows negligible conflict propagation — then direct SAT is hopeless here. **Risk:** expected outcome is timeout = no evidence either way; an UNSAT proof, if needed in full, is likely very large [SPECULATION].
+
+### B2. Multi-subgroup orbit sieve for Q9.1 — **SPECULATIVE, demoted (kill-test only)**
+**Thesis:** Reuse A2-1 code: point-orbit counts under $S/C_5$ satisfy aggregated line equations for $m=3$; check whether integrality+bounds is already empty.
+**Why demoted:** the full linear/integer system is solvable even for $m=1$, which is impossible [VERIFIED, supplied]; an aggregated projection will very likely also be feasible, i.e. blind in the same way.
+**Decisive only as a falsifier:** compute the $m=1$ lattice first (minutes). If feasible (expected), B-orbit is dead the same day. Only if $m=1$ is empty *and* $m=3$ is empty would this prove Q9.1 negative; if $m=3$ profiles are few, per-cell SAT (B1 encoding) becomes a partition strategy worth revisiting.
+
+## 2. Do NOT do
+- **Raise $K$ in K3292.** Times already $\sim$doubling per $+4$; also only a local ball around $M_2$ [VERIFIED times above].
+- **More projective-orbit work.** Closed exhaustively by K3290 (valid maps $=$ GSp orbit, min overlap 2, none disjoint [VERIFIED, read]).
+- **More $S$-invariant covers.** Closed: 12 covers, all orbit-certified unsplittable [VERIFIED].
+- **Repeat point-only CNF / kernel $\{-1,2\}$ / plane-rows SAT for A.** All tried and undecided at 60 min / 280 s / 1500 s respectively (K2947 [VERIFIED]); plane rows are rank-225 combinations of point rows there.
+- **Max-overlap MILP for $Y_0$ in an $m=4$ cover.** LP optimum is trivially 100 [DEDUCED: $x=1$ on $Y_0$, $1/3$ on free lines gives load 4], so dual bounds start with no gap.
+- **For B: assume nontrivial stabiliser, LP/SNF/mod-$p$, spectral/SRG, SOS $\le$ degree 3, Pasch/quadrangle, Fourier averaging.** All closed in the supplied frontier; also no level-2 SOS claim without a pilot on $q=3$ vs $q=5$ first.
+- **Local search / annealing / MILP timeouts as evidence, for A or B.** Failed even on known $m=4$ (supplied; K2947 [VERIFIED]).
+
+## 3. Cheapest pilots today (in order)
+1. **Orbit matrices + enumeration (P1).** $N$ for $S$ and $C_5$, ranks/SNF, disjoint-$Z$ profile counts, $Y_0$/seed/spread calibrations. ~15–30 min. Save: matrices, rank, counts JSON.
+2. **$H$-invariant disjoint-$Z$ SAT, $C_5\subset S$ + 5 conjugates; $m=4$ enumeration cap test.** ~30 min. Save: statuses/witness, enumeration count so far.
+3. **Per-cell SAT sample:** 20 random feasible profiles from P1, 60 s each (DRAT if fast UNSAT). ~20 min. Save: per-cell status/conflicts.
+4. **Minimal trade search** $t\le8$ in c00 (CP-SAT). $\le$1 h. Save: trade lines or timeout log.
+5. **B controls:** $q=5$ SAT, $q=3$ SAT, ${\rm Stab}(L)$ triple-orbits, $q=7$ frame-fixed 10-min run. ~30–60 min. Save: statuses/conflicts, orbit count.
+
+## 4. Verification ledger
+**[VERIFIED — supplied frontier]:** geometry/counts, $Y_0$ setup, K1692/K1708 existence, Q9.1 closures (trivial stabiliser, rank-225 blindness, SRG/SOS$\le3$ blindness, $q=3$ no / $q=5$ yes / $q=7$ open), K3290–K3292 headlines as stated.
+**[VERIFIED — files actually read (6 reads, $\le$8; read-only, no code run, no writes)]:** K3290 item (GSp-orbit count, overlap histogram, stabiliser 16, $M_2$); K2947 item ($m=3$ extension DRAT-UNSAT 0.26 s, $m=4$ timeouts, plane-row/kernel/spread facts); Singer experiment README ($N$, ranks 8/7/6, forced $25/2$, HiGHS timings, index-map warning, $Y_0$ intersections 46–54); near-repair README ($Z_{\rm free98}$ defect 16, $r=6$ structural exclusion, K14–40 DRAT table, K42/44 solver-only). *Note:* the prompt's K3291/K3292 item filenames were not found on disk; I relied on their experiment READMEs + K2947's summary and do not claim to have read those items.
+**[DEDUCED]:** orbit-count equations (double-counting, sketched in A2-1); $C_5$ system implies $S$ system (orbits refine); partition completeness in A2-1/A2-2; LP max-overlap $=100$; fixing $p\in Z$ in B1 is legitimate for existence search (point-transitivity — to be re-confirmed by the pilot's orbit computation).
+**[SPECULATION/UNVERIFIED]:** all odds and timings; enumeration sizes; ${\rm Stab}(L)$ triple-transitivity; existence of trades $\le8$; per-cell SAT behaviour; existence of any $H$-invariant mate. No external citations are used beyond the K-items above.

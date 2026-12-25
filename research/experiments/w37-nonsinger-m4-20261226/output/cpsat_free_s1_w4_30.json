@@ -1,0 +1,30 @@
+{
+ "experiment": "w37-nonsinger-m4-20261226",
+ "tag": "free_s1_w4_30",
+ "engine": "ortools CP-SAT ortools.sat.python.cp_model",
+ "params": {
+  "tag": "free_s1_w4_30",
+  "time": 30.0,
+  "workers": 4,
+  "seed": 1,
+  "block_singer": false,
+  "block_hashes_file": null,
+  "fix_lines": null,
+  "exclude_lines": null,
+  "hint_file": null,
+  "max_sols": 10,
+  "log_search": false
+ },
+ "wall_s": 33.939,
+ "solve_wall_s": 30.098,
+ "num_distinct_found": 0,
+ "runs": [
+  {
+   "run": 0,
+   "status": "UNKNOWN",
+   "wall_s": 30.098,
+   "wall_from_start_s": 30.098
+  }
+ ],
+ "found": []
+}

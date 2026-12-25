@@ -1,0 +1,49 @@
+Adversarial self-review — reading the prior memo and the corrected K items only, no writes.
+Prior memo misstates the orbit equation scope. Now locating the five named Q9.1 items and the near-repair README — narrow globs only.
+## 1. FACTUAL AUDIT
+
+**Orbit equation and caps: essentially correct, normalization unstated.** K3291 defines, for a 2-cover $H\subset C$ inside an $S$-invariant $m=4$ cover, $u_k=|H\cap O_k|$, $N[k][j]$ the (per-line) number of points of a line in line-orbit $O_k$ lying in point-orbit $Q_j$, and $\sum_{k\in C}N[k][j]u_k=50$: summing load 2 over the 25 points of $Q_j$. The prior memo's $\sum_k u_kN[k][j]=50$ over all 16 line-orbits is correct **only** under that per-line definition (row/column sums 8); with total orbit–orbit incidences the RHS/normalization would differ. Caps $0\le u_k\le 25-|Y_0\cap O_k|$ are correct for disjoint $Z$ (all $S$-line-orbits have size 25; free lines total 300 per K3292).
+
+**Unproved enumeration claim.** The ranks 8/7/6 in K3291 are ranks of the $16\times8$ restrictions $M$ for the 12 invariant covers, *not* of the full $16\times16$ $N$. The prior memo never computed $\operatorname{rank}N$, nullity, or Smith form, yet called enumeration “minutes-cheap” and quoted 15–25% success odds. That is unsupported.
+
+**Spread calibration misattributed/ambiguous — cannot confirm.** K3291 states a unique $S$-invariant spread exists (orbits 3, 15; 50 lines). Hence the *uncapped* load-1 lattice ($\sum u_kN[k][j]=25$) is **nonempty**, with profile $u_3=u_{15}=25$. The prior memo's “spread in the free lines, known UNSAT by CP-SAT, K2947” is a different, capped statement; no file in the allowed read set confirms it. It must be treated as unconfirmed, not calibration.
+
+**$C_5\subset S$: correct.** K3291: $S=\langle g_1\rangle$ is cyclic of order 25, so it has a unique order-5 subgroup $\langle g_1^5\rangle$. Since $S$-line-orbits have size 25, line stabilisers in $S$ are trivial, so this $C_5$ acts freely on lines *if* the orbit computation confirms all $S$-orbits size 25 (K3291 says so).
+
+**A1-1 novelty: unconfirmed, and the analogue is already done on the point side.** No read file shows an A-side $C_5$-invariant line computation, but absence in nine files is not absence repo-wide. Methodologically it is a transposition: K1610 already closes the prime-order-5 Singer point class ($r=80$, infeasible) for Q9.1, and K1695 solved invariant problems for 45 cyclic subgroups of $\mathrm{Sp}(4,7)$ (44/45 complete, no invariant 3-ovoid). “NEW” was overstated.
+
+**B1 omissions.** K1656 already calibrates $q=3,5,7$ controls and shows CNF/totalizer encoding fails where cardinality-native Minicard succeeds ($(7,2)$: $>120$ s CNF vs 27.6 s Minicard; with polar-pair (K1579) constraints, 754 conflicts, ~2.5 s). K1695's fan measurement: fixing $P_0$ plus a full fan determines only $P_0^\perp$; the other 392 lines get one point each — no propagation, estimated $\ge3.78\times10^{16}$ nodes (cap-dependent estimate, not a proof). B1's partial fan-fixing inherits exactly this. The prior memo ignored both.
+
+Minor: K3292's $K{=}42,44$ times (442 s, 733 s) are solver-only observations, not DRAT-verified (K40 is the verified bound).
+
+## 2. TRIAGE
+
+- **A2-1 — KEEP (gate only).** Complete partition in principle, but profile count is unknown and could be astronomically large; 16 orbit rows on 300 vars are weak propagation. Keep solely to *measure* count + sampled cell times cheaply.
+- **A1-1 — KEEP (narrowed to disjoint-$Z$ $C_5$-SAT only).** One cheap class-local ticket; full $m=4$ enumeration of 80 orbit-vars will blow up and is likely moot (see §3).
+- **A1-2 — DROP.** Trade-walk sampling has no completeness, split-SAT on generic covers is the known hard problem, and non-timeout outcomes prove nothing general.
+- **A2-2 — DROP.** Joint refinement multiplies enumeration and implementation cost before A2-1's gate has even shown the base partition is small; revisit only if that gate passes.
+- **B1 — DROP.** A timeout machine: partial fan-fixing with an inferior CNF encoding, already bracketed by K1656/K1695; controls were already run there.
+- **B2 — DROP.** The aggregated lattice is already known blind: incidence rank 225 over $\mathbb{F}_2,\mathbb{F}_7$ with $(3/8)\mathbf 1$ feasible (K1695); the $m=1$ kill-test is effectively answered.
+
+## 3. EXECUTION-READY TOP 2
+
+### A2-1 pilot (gate; ~30–50 min)
+
+1. Build $N$ per K3291's per-line definition. Checks: 16 line-orbits × 25, 16 point-orbits × 25, row/col sums 8; $Y_0$, seed1, seed2 profiles satisfy $\sum_k u_kN[k][j]=50$; invariant-spread profile satisfies RHS 25; reproduce one $16\times8$ rank (8/7/6 type) from K3291.
+2. **Print:** $\operatorname{rank}_{\mathbb Q}N$, Smith invariants, nullity $d=16-\operatorname{rank}$, caps $c_k=25-|Y_0\cap O_k|$ (sum 300), and the **capped integer-solution count** $C_S$ for load 2 (abort enumeration at 200,000 profiles or 10 min, reporting “$>200{,}000$”). This single number settles viability: from the read items, full rank is *not* reported — only submatrix ranks 6–8 — so $C_S$ could honestly range from $O(1)$ (if $d\le1$) to $\gg10^6$ (if $d\ge5$). Also compute the capped load-1 count (free-spread calibration) instead of assuming it.
+3. If $C_S\le200{,}000$: sample 20 profiles; run the K3292 exactly-2-of-6 SAT (300 vars, 10,400 clauses) plus 16 orbit-cardinality rows, 60 s each. Record status/conflicts.
+4. **Go rule (full campaign)** only if $C_S\times t_{\text{med}}\le3$ days with $\ge80\%$ of sampled cells resolving $\le60$ s. **Stop** if enumeration aborts, or $>50\%$ sampled cells timeout. A stopped gate is a successful pilot: it kills A2-1/A2-2 cheaply.
+
+### A1-1 narrowed pilot (~10 min)
+
+1. Compute $C_5=\langle g_1^5\rangle$ orbits on the 400 lines. Print orbit-size histogram (expect all 5) and $F$ = number of orbits **wholly disjoint from $Y_0$**. (Heuristic only: a random 100-set would leave $\approx80\binom{300}{5}/\binom{400}{5}\approx19$ clean orbits — actual $F$ is printed, not assumed.) This also kills the $m=4$-enumeration sub-proposal: any $C_5$-invariant cover containing $Y_0$ must contain all $80-F$ orbits meeting $Y_0$, i.e. $5(80-F)$ lines; if $F<40$ that alone exceeds 200 lines.
+2. If $F<20$: stop — no $C_5$-invariant disjoint $Z$ exists for this $H$ (100 lines need 20 orbits). If $F\ge20$: one SAT/ILP instance, $F$ binary orbit-vars, choose exactly 20, with 80 representative point-orbit equations $\sum_t N_5[t][j]v_t=2$.
+3. Solve $\le5$ min. SAT ⇒ verify 100 lines, load 2 everywhere, disjoint from $Y_0$ (witness). UNSAT ⇒ kills only this $H$. Calibrate the orbit code on $S$: $C_5$-orbits must refine the 16 $S$-orbits into $5\times16$.
+
+## 4. Q9.1 ONE MORE TRY — OR HONEST CONCESSION
+
+**Concession: I see no high-leverage novel Q9.1 route, and recommend zero Q9.1 compute.** K1656's lever (cardinality-native + polar-pair) already collapses $(7,2)$ to 754 conflicts but produces no proof log and leaves $(7,3)$ untouched; K1695 shows cold-start search cannot even find known $(7,2)$/$(7,4)$ in 20 min and that fan-fixing has no propagation; K1690 shows local search fails on known $q=7$ objects; K1610 (with its stated corrections) closes nontrivial stabilisers; K1661 shows $q=7$ ILP/DFS stall completely. B1/B2 add nothing beyond these closures. [SPECULATION] A future route would need a *new proved* family of implied constraints beyond the polar-pair identity, or a proof-producing cardinality solver calibrated on a genuinely hard UNSAT instance — neither exists in the read record. A forced idea would be worse than stopping.
+
+## 5. REVISED BOTTOM LINE
+
+Run first, in order: the A2-1 enumeration gate (§3, prints $C_S$ and sampled cell times) and the A1-1 $F$-count plus single $C_5$-disjoint SAT — both are under an hour and each can kill its proposal outright. Never run: full $m=4$ orbit enumeration, trade-walks, A2-2, B1, B2, or any further Q9.1 search. Honest odds: A2-1 decides A (witness or all-cells-DRAT) in **<5%** — its likely outcome is a cheap, decisive “partition too fine/coarse to use”; the A1-1 ticket is a **~1–3% per-$H$** lottery [SPECULATION]; Q9.1 with current methods, **~0%**.

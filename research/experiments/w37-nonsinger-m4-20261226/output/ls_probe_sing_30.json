@@ -1,0 +1,88 @@
+{
+ "experiment": "w37-nonsinger-m4-20261226",
+ "tag": "probe_sing_30",
+ "params": {
+  "tag": "probe_sing_30",
+  "time": 30.0,
+  "seed": 2,
+  "init": "singer,kernel",
+  "perturb": 25,
+  "move": "random",
+  "samples": 32,
+  "t_start": 8.0,
+  "t_end": 0.2,
+  "restart_time": 4.0,
+  "max_steps": 0,
+  "max_sols": 30,
+  "verbose": true
+ },
+ "wall_s": 30.0,
+ "num_solutions": 0,
+ "num_distinct": 0,
+ "solutions": [],
+ "restarts": [
+  {
+   "restart": 0,
+   "init": "singer",
+   "best_f": 0,
+   "final_f": 60,
+   "steps": 82893,
+   "accepts": 9488,
+   "time_s": 4.0
+  },
+  {
+   "restart": 1,
+   "init": "kernel",
+   "best_f": 62,
+   "final_f": 62,
+   "steps": 75121,
+   "accepts": 7001,
+   "time_s": 4.0
+  },
+  {
+   "restart": 2,
+   "init": "singer",
+   "best_f": 0,
+   "final_f": 62,
+   "steps": 68448,
+   "accepts": 8008,
+   "time_s": 4.0
+  },
+  {
+   "restart": 3,
+   "init": "kernel",
+   "best_f": 62,
+   "final_f": 62,
+   "steps": 73965,
+   "accepts": 7507,
+   "time_s": 4.0
+  },
+  {
+   "restart": 4,
+   "init": "singer",
+   "best_f": 0,
+   "final_f": 64,
+   "steps": 81521,
+   "accepts": 8173,
+   "time_s": 4.0
+  },
+  {
+   "restart": 5,
+   "init": "kernel",
+   "best_f": 56,
+   "final_f": 56,
+   "steps": 74729,
+   "accepts": 7505,
+   "time_s": 4.0
+  },
+  {
+   "restart": 6,
+   "init": "singer",
+   "best_f": 0,
+   "final_f": 70,
+   "steps": 74396,
+   "accepts": 8060,
+   "time_s": 3.72
+  }
+ ]
+}

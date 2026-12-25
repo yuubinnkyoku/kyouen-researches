@@ -1,0 +1,185 @@
+{
+ "C": [
+  [
+   0,
+   0,
+   0,
+   6
+  ],
+  [
+   1,
+   0,
+   0,
+   5
+  ],
+  [
+   0,
+   1,
+   0,
+   3
+  ],
+  [
+   0,
+   0,
+   1,
+   5
+  ]
+ ],
+ "J": [
+  [
+   0,
+   0,
+   1,
+   5
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   6,
+   0,
+   0
+  ]
+ ],
+ "T": [
+  [
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "g_std": [
+  [
+   0,
+   0,
+   0,
+   6
+  ],
+  [
+   1,
+   0,
+   0,
+   5
+  ],
+  [
+   0,
+   1,
+   5,
+   3
+  ],
+  [
+   0,
+   0,
+   1,
+   0
+  ]
+ ],
+ "point_orbit_sizes": [
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25
+ ],
+ "line_orbit_sizes": [
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25,
+  25
+ ],
+ "num_point_orbits": 16,
+ "num_line_orbits": 16,
+ "monomials_exact_degree": {
+  "0": 1,
+  "1": 400,
+  "2": 80200,
+  "3": 10746800
+ },
+ "fixed_monomials_nonidentity": {
+  "1": 0,
+  "5": 0,
+  "10": 0,
+  "20": 0,
+  "24": 0
+ },
+ "invariant_exact_orbits": {
+  "0": 1,
+  "1": 16,
+  "2": 3208,
+  "3": 429872
+ },
+ "invariant_dim_upto": {
+  "0": 1,
+  "1": 17,
+  "2": 3225,
+  "3": 433097
+ },
+ "deepseek_claim_invariant_dim_upto3": 436321,
+ "deepseek_claim_error": 3224,
+ "invariant_domain_dim_degree3_certificate": 51872,
+ "invariant_domain_breakdown": {
+  "line_orbits_times_R_le2_inv": 51600,
+  "point_orbits_times_R_le1_inv": 272
+ },
+ "full_x_macaulay_dimensions_degree3": {
+  "ambient_rows": 10827401,
+  "columns_linear_generators": 32240400,
+  "columns_quadratic_generators": 160400
+ },
+ "full_affine_z_macaulay_dimensions_degree3": {
+  "ambient_rows": 924176,
+  "columns": 70400
+ }
+}

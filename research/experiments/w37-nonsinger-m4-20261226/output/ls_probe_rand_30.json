@@ -1,0 +1,88 @@
+{
+ "experiment": "w37-nonsinger-m4-20261226",
+ "tag": "probe_rand_30",
+ "params": {
+  "tag": "probe_rand_30",
+  "time": 30.0,
+  "seed": 1,
+  "init": "random",
+  "perturb": 20,
+  "move": "random",
+  "samples": 32,
+  "t_start": 20.0,
+  "t_end": 0.2,
+  "restart_time": 4.0,
+  "max_steps": 0,
+  "max_sols": 30,
+  "verbose": true
+ },
+ "wall_s": 30.001,
+ "num_solutions": 0,
+ "num_distinct": 0,
+ "solutions": [],
+ "restarts": [
+  {
+   "restart": 0,
+   "init": "random",
+   "best_f": 64,
+   "final_f": 64,
+   "steps": 80253,
+   "accepts": 16267,
+   "time_s": 4.0
+  },
+  {
+   "restart": 1,
+   "init": "random",
+   "best_f": 68,
+   "final_f": 68,
+   "steps": 73004,
+   "accepts": 12761,
+   "time_s": 4.0
+  },
+  {
+   "restart": 2,
+   "init": "random",
+   "best_f": 74,
+   "final_f": 74,
+   "steps": 67252,
+   "accepts": 13042,
+   "time_s": 4.0
+  },
+  {
+   "restart": 3,
+   "init": "random",
+   "best_f": 66,
+   "final_f": 66,
+   "steps": 69866,
+   "accepts": 12984,
+   "time_s": 4.0
+  },
+  {
+   "restart": 4,
+   "init": "random",
+   "best_f": 64,
+   "final_f": 64,
+   "steps": 76577,
+   "accepts": 14416,
+   "time_s": 4.0
+  },
+  {
+   "restart": 5,
+   "init": "random",
+   "best_f": 64,
+   "final_f": 64,
+   "steps": 71461,
+   "accepts": 12952,
+   "time_s": 4.0
+  },
+  {
+   "restart": 6,
+   "init": "random",
+   "best_f": 68,
+   "final_f": 68,
+   "steps": 68831,
+   "accepts": 13373,
+   "time_s": 3.68
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "task": "task-7 global large-neighborhood attack on disjoint 2-cover",
+ "outcome": "NO CANDIDATE FOUND",
+ "candidate_json_present": false,
+ "geometry_verified": {
+  "Y0_lines": 100,
+  "Y0_loads_all_2": true,
+  "free_lines": 300,
+  "free_lines_per_point": 6,
+  "rank_A_over_Q": 225,
+  "rank_A_free_over_Q": 225,
+  "Zfree_lines": 98,
+  "Zfree_load_hist": {"1": 16, "2": 384},
+  "D": [14, 16, 85, 86, 140, 143, 188, 200, 208, 236, 265, 284, 322, 332, 372, 380],
+  "E_overlap_lines": [103, 117]
+ },
+ "lp_probe": {
+  "feasible": true,
+  "random_objective_vertices": {"fractional_vars": 225, "zeros_or_ones": "70-75 vars at 0, 5-12 at 1", "sum_x": 100.0},
+  "min_edit_lp": {"status": "optimal", "fractional_edit_cost": 30.0, "integral_edit_constant": 98,
+                  "frac_vars": 154, "vars_at_0": 146, "vars_at_1": 0,
+                  "vertex": "x* = (6/7) Zfree + (2/7) B",
+                  "support_size": 154,
+                  "fractional_part_A_Zfree": {"count": 98, "weight": "6/7"},
+                  "fractional_part_B": {"count": 56, "weight": "2/7", "loads": {"1": 384, "4": 16}},
+                  "point_identity": "3*load_A(p) + load_B(p) = 7 for all 400 p",
+                  "robust_to_objective": "same vertex for any objective negative on Zfree and positive on U (tested lambda 2,5,10,20 and random edits)"},
+  "integral_lower_bound_from_K3292": ">=42 edits from Zfree (DRAT verified <=40 impossible)"
+ },
+ "lns_restricted_ground_set": {
+  "base_allowed": "Zfree union B (B from min-edit LP vertex)",
+  "base_size": 154,
+  "pool": "U minus B, size 146",
+  "support_only": {"sat": false, "solve_s": 0.015, "clauses": 1776, "solver": "cadical195"},
+  "extension_trials_total": 64,
+  "extension_wall_s": 55.1,
+  "extension_timeouts": 9,
+  "extension_sat": 0,
+  "extension_unsat": 55,
+  "per_k": [
+   {"k": 2, "trials": 12, "sat": 0, "unsat": 9, "timeout": 3},
+   {"k": 4, "trials": 12, "sat": 0, "unsat": 11, "timeout": 1},
+   {"k": 8, "trials": 12, "sat": 0, "unsat": 10, "timeout": 2},
+   {"k": 12, "trials": 12, "sat": 0, "unsat": 10, "timeout": 2},
+   {"k": 16, "trials": 12, "sat": 0, "unsat": 11, "timeout": 1},
+   {"k": 20, "trials": 4, "sat": 0, "unsat": 4, "timeout": 0}
+  ],
+  "per_instance_timeout_s": 1.0,
+  "not_run_k": [24, 32, 40],
+  "note": "heuristic random neighborhoods only; UNSAT/timeout per instance, no global non-existence claim"
+ },
+ "trade_min_enumeration": {
+  "definition": "d=+A-R, A,R disjoint line sets, |A|=|R|=a, A d=0 (every point equal incidence)",
+  "encoding": "pysat cadical195, 43552 vars, 442356 clauses, exact unary sequential counters for point counts + totalizer exactly-a",
+  "results": [
+   {"a": 3, "sat": false, "solve_s": 39.5},
+   {"a": 4, "sat": false, "solve_s": 57.94},
+   {"a": 5, "sat": false, "solve_s": 68.61},
+   {"a": 6, "sat": false, "solve_s": 74.79},
+   {"a": 7, "sat": false, "solve_s": 233.08}
+  ],
+  "conclusion": "every nonzero integer trade has support >=16 (a>=8); a=8 not tested; UNSAT for a=3..7",
+  "caveat": "earlier one-direction counter encoding admitted invalid model and was discarded; final exact version validated by checking returned models/clauses"
+ },
+ "cpsat_feasibility_hint": {
+  "solver": "OR-Tools CP-SAT 9.15.6755",
+  "variables": 300, "constraints": "400 point loads ==2 plus hint",
+  "workers": 8, "time_limit_s": 180, "wall_s": 180.13,
+  "status": "UNKNOWN",
+  "conflicts": 2369, "branches": 3581554, "propagations": 4630001,
+  "sat_witness": false,
+  "interpretation": "not SAT and not UNSAT; unresolved timeout"
+ },
+ "cpsat_l1_objective_hint": {
+  "solver": "OR-Tools CP-SAT 9.15.6755",
+  "objective": "minimize sum_p |load_p(x)-2| over binary x on 300 free lines",
+  "workers": 6, "time_limit_s": 180, "wall_s": 180.08,
+  "status": "FEASIBLE",
+  "best_obj": 16, "best_bound": 0.0,
+  "first_solution_time_s": 1.20,
+  "best_solution": "hint Zfree itself: 98 lines, loads {1:16,2:384}, edits_from_Zfree 0; not a 100-line cover",
+  "improved_over_16": false,
+  "interpretation": "no improvement in 180 s; NEITHER proof of optimality NOR non-existence of F=0"
+ },
+ "random_2cover_sampling_probe": {
+  "instance": "full 400-line exact-2-of-8 CNF, 25600 clauses, no Y0 restriction",
+  "method": "cadical195 random phases, fresh solver per sample, child-process hard timeout 2.0 s",
+  "trials": 10, "sat": 0, "timeouts": 10,
+  "note": "inconclusive feasibility probe; pysat in-process timer interrupt did not return for cadical195"
+ },
+ "timebox": "lead requested wrap within ~5-8 min of 2026-12-26T04:18Z; long direct SAT not duplicated (other teammates running); k>=24 LNS and a=8 trade not run"
+}

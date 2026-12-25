@@ -1,0 +1,27 @@
+{
+  "name": "critique1",
+  "command": [
+    "opencode",
+    "run",
+    "--standalone",
+    "--auto",
+    "-m",
+    "opencode/muse-ember-1.1-free#max",
+    "--format",
+    "default",
+    "<PROMPT>"
+  ],
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches",
+  "model": "opencode/muse-ember-1.1-free#max",
+  "started_utc": "2026-12-25T19:03:50.305851+00:00",
+  "elapsed_s": 116.5,
+  "timeout_s": 240.0,
+  "timed_out": false,
+  "kill_note": null,
+  "returncode": 0,
+  "stdout_bytes": 8219,
+  "stderr_bytes": 1179,
+  "stdout_sha256": "4f691796884fe7b18aefebf86917f321e10d098f8757848e081e7f68545ad39a",
+  "stderr_sha256": "1ef5acd7026420b1abcec2ba66b9a76e2b8d809d9398fbed042452166557ceb6",
+  "prompt_sha256": "d101f9ec1e5a368d684d38930a3e8b0b1ac9f8f93e3e39792558caea1d0a1d35"
+}

@@ -1,0 +1,88 @@
+## 1. Free-complement spread packing (and four-spread packing)
+
+1. **Name & core.** A spread is a 1-cover. Therefore two disjoint spreads contained in the 300 lines outside \(Y_0\) form a decomposable 2-cover \(Z\) disjoint from \(Y_0\), immediately settling (ii). Four mutually disjoint spreads anywhere form a 4-cover splitting into two 2-covers, giving a decomposable non-Singer 4-cover for (i).
+
+2. **Novelty vs (A)–(D).** (A) only excludes GSp images of \(Y_0\); (C) excludes edits \(\le 40\) around one pixel \(M_2(Y_0)\); neither tests spread-factorizable covers. (B) tests only Singer-invariant 4-covers and finds no split. A spread pair/packing constructs a decomposable object globally, not near a seed, and respects the known closure data. Honest limitation: it searches a structured subclass, not arbitrary 2-covers.
+
+3. **Smallest decisive experiment.** Encode each free line \(l\) by two Booleans \(r_l,b_l\) with \(r_l+b_l\le 1\). For every point \(p\), among its six free lines impose \(\sum r_l=1\) and \(\sum b_l=1\). This is 600 Booleans and 400 small exactly-one constraints, solvable by CP-SAT/CaDiCaL in seconds to minutes. For (i), use 400 four-valued/1600 Boolean line variables and impose, for each point and each of four colors, exactly one incident line of that color. Output is a certificate: the two spreads and direct verification of point degrees. UNSAT can be certified by DRAT for this restricted encoding.
+
+4. **Feasibility & risk.** Very high feasibility; low engineering cost. Success is decisive for (ii) if the two spreads lie outside \(Y_0\), and for existence of a split 4-cover if four coexist. Risk: spreads may be forced to intersect heavily; a spread pair outside \(Y_0\) may not exist.
+
+5. **Failure signal.** UNSAT proves only: “no spread-factorizable 2-cover in the complement of \(Y_0\)” (or no four disjoint spreads globally). It does not prove no arbitrary disjoint 2-cover. Stop this lane after exact UNSAT for the two-spread and four-spread instances; do not keep adding solver time.
+
+6. **Likely vacuous or already covered?** It is close to ordinary exact cover and may be the first thing one tries. Since \(Y_0\) is indecomposable, the authors may implicitly suspect every 2-cover is indecomposable; if two disjoint spreads are impossible, the route dies. It also says nothing about indecomposable non-Singer 4-covers.
+
+---
+
+## 2. Subgroup-lattice enumeration of non-Singer \(m=4\) line covers
+
+1. **Name & core.** Instead of the Singer group \(C_{25}\), impose invariance under other prime-order cyclic subgroups of \(\mathrm{Sp}(4,7)\): unipotent order \(7\), then orders \(5,3,2\), and semidirect extensions \(7{:}3\). Invariant 4-covers become small binary orbit-selection ILPs. Every solution can then be tested for decomposition into two 2-covers.
+
+2. **Novelty vs (A)–(D).** (B) used exactly one Singer subgroup \(S\) of order 25 and found 12 invariant covers, none split. This is a systematic sweep of different, non-Singer symmetry types for the line-side \(m=4\) problem. It does not duplicate the F7 Boolean Macaulay gate-test for point-side Q9.1. Honest qualification: it is a variant/scale-up of the orbit-ILP method in (B), not a new theory.
+
+3. **Smallest decisive experiment.** Start with an order-7 unipotent \(u=I+N\in\mathrm{Sp}(4,7)\). Compute its orbits on the 400 lines and 400 points (roughly 60 line orbits; fixed lines add a few). Introduce one binary variable per line orbit. For each point orbit, sum the orbit variables weighted by incidence at a representative point and require \(4\). Solve with HiGHS/OR-Tools; enumerate all solutions or at least 100 random ones. For each 4-cover \(C\), solve the decomposition MILP \(B y=2\mathbf 1\), \(0\le y\le C\), \(y\in\{0,1\}^{400}\), using the same orbit aggregation if \(C\) has symmetry. Then repeat for orders 5 and 3. Total laptop time: minutes for order 7, hours for 3/5 if solution counts stay manageable. Certificates are the selected orbit vector and, on success, the two 2-covers.
+
+4. **Feasibility & risk.** Matrix construction and ILP are straightforward. Main risk is solution explosion (hundreds of thousands of invariant covers), requiring randomized sampling or lexicographic enumeration. Another risk is that all invariant covers are already within the Singer family or are non-split.
+
+5. **Failure signal.** If every invariant 4-cover for a given subgroup is non-split, this proves a real nonexistence statement for that automorphism class. It does not rule out generic covers. Stop a subgroup class when enumeration exceeds a fixed budget (say \(10^5\) covers) without a split witness.
+
+6. **Likely vacuous or already covered?** Generic 4-covers almost certainly have trivial stabilizer, so symmetry cannot produce them. There may be very few order-7-invariant covers; the 12 Singer covers may be the only highly symmetric ones. It is plausible this yields only negative structural lemmas.
+
+---
+
+## 3. Nested point-side hemisystem decomposition for Q9.1
+
+1. **Name & core.** Seek a point-side 4-ovoid (hemisystem) \(H\) containing a point-side 1-ovoid \(O\). Then \(S=H\setminus O\) is a 150-point 3-ovoid, solving Q9.1. Equivalently, search for an ovoid inside a known or computed hemisystem of \(W(3,7)\).
+
+2. **Novelty vs (A)–(D).** (D) rules out symmetric 3-ovoids, LP, moment, SOS, and Fourier reductions, and another teammate is testing Boolean Macaulay. This route does not assume any symmetry of the final 3-ovoid; it builds it as a difference of two larger structured objects. It is a design-theoretic nested decomposition, not a relaxation of \(B x=3\mathbf 1\). Honest limitation: it only finds 3-ovoids that admit a disjoint 1-ovoid extension to a hemisystem.
+
+3. **Smallest decisive experiment.** First verify a point-side 1-ovoid exists and construct one or confirm known existence for \(W(3,7)\). Next obtain at least one point-side hemisystem \(H\) (Cossidente–Penttila construction for odd \(q\), or orbit-ILP under a suitable subgroup). Then solve the restricted exact cover: among the 200 points of \(H\), choose a binary vector \(o\) such that for every isotropic line \(L\), \(\sum_{p\in L\cap H}o_p=1\). Since \(|L\cap H|=4\), this is 200 variables and 400 exactly-one-of-four constraints. SAT/CP-SAT should run in seconds per \(H\). A SAT model yields \(O\) and \(S=H\setminus O\); verify every line has three \(S\)-points. Repeat over all known hemisystem orbits or a large sample. If point-side 1-ovoids or hemisystems do not exist, the route is void, which is itself a cheap check.
+
+4. **Feasibility & risk.** Very high implementation feasibility, low compute cost. Risk is mathematical: a random hemisystem may contain no ovoid; the intersection condition is extremely rigid. If the known 1-ovoids are themselves highly constrained, containment may fail in all known hemisystems.
+
+5. **Failure signal.** UNSAT for a hemisystem proves only that this \(H\) admits no decomposition \(3+1\). Even UNSAT over a finite classified family of hemisystems does not exclude a 3-ovoid outside those containers. Stop after exhaustively testing the available hemisystem orbits; do not extrapolate to global nonexistence.
+
+6. **Likely vacuous or already covered?** This may be vacuous if \(W(3,7)\) has no point-side 1-ovoid, or if every hemisystem is known to contain none. It is also logically just a search for a disjoint pair \((O,S)\) whose union is a 4-ovoid; the 4-ovoid restriction could be much stronger than Q9.1. Definitely not a proof route unless SAT succeeds.
+
+---
+
+## 4. Four-variable scalar-invariant polynomial ideal (moonshot)
+
+1. **Name & core.** Lift a point-side 3-ovoid to a function \(F:V=\mathbb F_7^4\to\mathbb F_7\) by \(F(v)=1\) for nonzero vectors on selected projective points, \(F(0)=0\), and \(0\) otherwise. Scalar invariance forces \(F\) to lie in the 401-dimensional algebra of \(\mathbb F_7^*\)-invariant functions on \(V\), whose reduced polynomial basis consists of monomials of total degree \(0,6,12,18,24\) (each exponent \(\le 6\)). The 400 line-sum equations become linear equations on these 401 coefficients, while binary-valuedness on projective points is the single polynomial identity \(F^2-F=0\) reduced modulo \(x_i^7-x_i\). Test this ideal over \(\mathbb F_7\).
+
+2. **Novelty vs (A)–(D).** This is not the 400-variable Boolean Macaulay degree-\(\le2\) computation currently gate-tested. It uses the geometry of the ambient vector space: only four polynomial variables, scalar-invariant grading, and the exact idempotence identity \(F^2=F\) rather than degree-2 Boolean monomial reduction in 400 independent coordinates. It is an exact algebraic characterization, not a moment/SOS relaxation. It is explicitly a moonshot and may collapse to an intractable commutative-algebra calculation.
+
+3. **Smallest decisive experiment.** Represent the 401 coefficients of \(F\) in the 2401-dimensional reduced ring \(R=\mathbb F_7[x_1,\dots,x_4]/(x_i^7-x_i)\). Build the \(400\times401\) linear matrix of line sums (each isotropic line receives sum \(3\)). Add the coefficients of \(F^2-F\) in \(R\). Use Singular/Magma/FLINT to attempt a Gröbner basis or a degree-bounded F4 elimination, first with a sparse order and with the ideal saturated by the scalar-invariant linear subspace. A certificate of infeasibility would be \(1\in I\); a feasible class would give \(F\) and hence \(x\in\{0,1\}^{400}\). Expected runtime is uncertain: minutes if the ideal collapses, otherwise memory blow-up. A safer sub-experiment is to compute the Hilbert function of the linear quotient by the line-sum equations in this grading before adding \(F^2-F\).
+
+4. **Feasibility & risk.** Algebraic encoding is exact and compact, but 401 quadratic equations in 401 unknowns over \(\mathbb F_7\) can be far harder than the original 400-variable problem. The reduced ring has only 2401 monomials, which keeps individual operations small, but Gröbner fill-in may still explode. High risk, possible high reward.
+
+5. **Failure signal.** If the Gröbner/F4 computation does not finish within a preset memory/time budget, that proves nothing; record the Hilbert-function bottleneck and stop. If it yields nonzero dimension but no solution, the algebraic variety contains non-binary points and the method is not decisive. A genuine failure certificate \(1\in I\) would settle nonexistence only if the encoding is proven complete.
+
+6. **Likely vacuous or already covered?** Very likely either too slow or equivalent to a high-degree Nullstellensatz computation whose first useful degree is inaccessible. Since every projective function lifts uniquely, a sufficiently complete Gröbner computation is equivalent to exhaustive solving, so only the special grading can provide leverage. Treat as a labeled moonshot, not the primary lane.
+
+---
+
+## Ranking by \(P(\text{breakthrough})\times\text{tractability}\)
+
+1. **Free-complement spread packing** — highest: cheap, fast, directly settles (ii) on success and gives a split-cover witness for (i).
+2. **Subgroup-lattice \(m=4\) enumeration** — moderate tractability, low breakout probability, but produces concrete non-Singer covers or subgroup-specific nonexistence.
+3. **Nested hemisystem decomposition** — very cheap per test, but depends on a rare containment event; speculative for Q9.1.
+4. **Four-variable polynomial ideal** — moonshot; lowest expected value unless the Hilbert-function precheck reveals a small quotient.
+
+## Cheap high-value pilot (<10 minutes)
+
+Run the **free-complement two-spread SAT** for (ii):
+
+1. Construct the \(400\times400\) point–line incidence of \(W(3,7)\) from the alternating form and label the 100 lines of \(Y_0\); free set \(F\) has 300 lines.
+2. Introduce Booleans \(r_l,b_l\) for \(l\in F\), add \(r_l+b_l\le1\).
+3. For each of the 400 points, add exactly-one \(\sum r_l=1\) and exactly-one \(\sum b_l=1\) over its six free incident lines.
+4. Solve with CaDiCaL/CP-SAT on 4 cores, 10-minute cap; optionally break by \(\operatorname{Stab}(Y_0)\) of order 16.
+5. On SAT, output \(S_r,S_b\), verify each is a spread and \(S_r\cup S_b\) is disjoint from \(Y_0\). On UNSAT, save the proof/log; then immediately run the one-spread exact-cover pilot to distinguish “no single disjoint spread” from “one spread exists but no disjoint pair.”
+
+## Predictions I am least confident about
+
+- Whether any two disjoint spreads lie outside \(Y_0\) (and whether four disjoint spreads exist at all).
+- Whether point-side 1-ovoids or hemisystems of \(W(3,7)\) have the containment needed for the \(4-1\) decomposition.
+- Whether order-7 invariant 4-covers exist beyond the Singer family and ever split.
+- Whether the four-variable idempotent ideal is computationally more tractable than generic Gröbner elimination; this could fail immediately on fill-in.
+- The implicit guess that Q9.1 is false: the closures are all negative, but no global obstruction was stated, so a constructive success remains genuinely possible.

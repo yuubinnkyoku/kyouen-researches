@@ -1,6 +1,6 @@
 ---
 id: K3291
-title: "W(3,7) の順序25 Singer 部分群 S に不変な直線側 4-cover は 5 類の代表が同じ S の 12 個に重複し、そのいずれも 2 つの 2-cover に分割できない。線軌道カウント M u=50·1 が座標 25/2 を強制する厳密な整数性障害が 12/12 を排除（rank 8/7/6 が各4個、任意の2-cover部分集合・不変でなくても不可）。Y0 は各 cover と 46–54 直線で交わり、含まれることも素であることもない"
+title: "W(3,7) の順序25 Singer 部分群 S に不変な直線側 4-cover は 5 類の代表が同じ S の 12 個に重複し、そのいずれも 2 つの 2-cover に分割できない。線軌道カウント M u=50·1 が座標 25/2 を強制する厳密な整数性障害が 12/12 を排除（rank 8/7/6 が各4個、任意の2-cover部分集合・不変でなくても不可）。Y0 は各 cover と 46–54 直線で交わり、含まれることも素であることもない。GSp(4,7) 移送で非 S 不変な明示 cover 36 個も得られるが同じ射影軌道内で全て不分割、Y0 と37–63交差し含む/素なし。非自己同型な unfixed 探索は有界負のみ"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -23,6 +23,12 @@ relations:
 - type: related
   target: K3290
   note: "もう一方の入れ物候補『Y0 の射影写像』も全て素にならない。本項は Singer 不変 4-cover 側の排除。両者とも任意の非射影同値 2-cover は排除しない"
+- type: related
+  target: K3293
+  note: "固定 Y0 と素な任意の2-coverは安定化群自明。本項のSinger不変GSp移送はすべて安定化群を持つので、そもそもY0と素になり得ない（交差37–63の観測と整合）"
+- type: related
+  target: K3294
+  note: "非Singerの直線側2-coverは擬対合不変族に実在する。非自己同型な4-coverや素な2-coverが対称性を持つとは限らないことの対照"
 artifacts:
 - path: research/experiments/w37-singer-m4-split-20261225/README.md
   role: source
@@ -51,7 +57,19 @@ artifacts:
 - path: research/experiments/w37-singer-m4-split-20261225/output/verification.log
   role: log
   note: "独立監査 483 項目全 PASS のログ"
-scope: "W(3,7)、順序 25 の巡回部分群 S=<g1> に不変な直線側 m=4 cover（5 類の代表が生成する S、相異なる 12 個）のみ。各 C の任意の 100 直線部分集合 H が 2-cover になり得るかを、H 自身の S 不変性を仮定せず完全に排除する。S 不変でない一般の 4-cover、Y0 固有の非射影 2-cover Z の存在、一般 q は対象外。既知 2-cover の完全分類ではない。"
+- path: research/experiments/w37-nonsinger-m4-20261226/README.md
+  role: source
+  note: "round2追記: census→wplane 移送、Singer 12個の再検証、GSp外側移送36個、48個のHiGHS/CaDiCaL分割試験、unfixed探索の有界負、自己同型でないことは非射影同値と別"
+- path: research/experiments/w37-nonsinger-m4-20261226/output/orbit_psp_outer_sample.json
+  role: data
+  note: "36個の明示GSp移送cover（200直線・g行列・出所Singer cover・全重なり）。各 g^T J g=λJ を検証済み"
+- path: research/experiments/w37-nonsinger-m4-20261226/output/cover_analysis.json
+  role: certificate
+  note: "48 coverの明示線集合・hash・S不変性・グラフスペクトル・分割solver状態。HiGHS presolve on/off 48/48 INFEASIBLE、CaDiCaL direct 48/48 UNSAT、timeout0"
+- path: research/experiments/w37-nonsinger-m4-20261226/output/unfixed_search_summary.json
+  role: data
+  note: "ブロック節なしのunfixed m4/pair探索の時間上限付き負。新規非自己同型cover0、disjoint pair0、UNKNOWN/timeoutのみ"
+scope: "W(3,7)、round1では順序25巡回部分群 S=<g1> に不変な直線側 m=4 cover（相異なる12個）の非分割と既知2-cover交差。round2追記では12個のGSp(4,7)移送36個（非S不変だが同一射影軌道）、それらの不分割とY0交差37–63、および非自己同型unfixed探索の有界負を加える。任意の非自己同型4-coverの存在・非存在、固定Y0を一般4-coverが含むか、既知2-cover完全分類、一般qは対象外。"
 evidence: |
   **(1) 12 個への重複解消** 5 つの順序25 生成元 a=1,2,3,6,9 を
   class_census.py と同じ手順で再生成し、特性多項式・不変形式解空間次元2・16×25 軌道・
@@ -109,6 +127,35 @@ evidence: |
   **限界** 明示抽出した同一 S に不変な 12 cover についての完全計算。S 不変でない
   4-cover や、既知 2-cover 集合の完全性は主張しない。K2947 の固定 Y0 m=4 拡張は
   この 12 個の入れ物では不可能と分かったが、非 S 不変 cover を含む一般判定は未決。
+
+  **(5) round2追記: GSp移送・非自己同型探索（2026-12-26）**
+  * 12個を census 添字から固定 wplane 添字へ明示等長写像 T で移送し直し、各200直線・
+    {4:400}・Singer g_w=Tg_1T^{-1}（位数25、16本の25元直線軌道）を独立再検証。
+    Y0/seed1/seed2 との交差も K3291 の元の値（Y0 46–54 等）を再現。
+  * `orbit_images.py` は symplectic transvection 積と外側 GSp coset D·Sp
+    （D=diag(1,1,3,3), D^T J0 D=3J0）で similitudes を生成。サンプル3元（全て外側）で
+    12×(3) の **36 個の相異なる明示 cover** を得た。各々 `g(C)` と行列 g を保存。
+    200直線・{4:400} を個別検証、既知12・補集合と不一致、互いに相異なる。
+  * 36個は **S 不変ではない**（S 軌道交差が0/25でなく6..19、|C∩g_w^e C|<200 for e=1..24）
+    が、明示的に g(C) なので **Singer 12個と同じ GSp 射影軌道の移送像**である。
+    「非S不変」は「新規射影軌道・非自己同型」と同義ではない。
+  * これら36個の非分割性は K3291 の元の整数性障害を g^{-1} で引き戻せば直ちに従う。
+    独立検算として HiGHS 生 200 binary/400等式: presolve on/off とも **48/48 INFEASIBLE**
+    （各0.07–0.40s、timeout0）、CaDiCaL195 direct exactly-2-of-4 CNF: **48/48 UNSAT**
+    （3,200節、各0.03–0.14s、451–812衝突、timeout0）。分割witness0。
+  * Y0との交差は36個で **37–63**、seed1 37–63、seed2 40–60。含む/素なし。
+    一般に GSp 像が Y0 を含むまたは素なら、移送で12個のどれかの2-cover分割が生じ、
+    K3291 と矛盾する。既知12との交差は75–125（0でも200でもない）。
+    200直線の共線グラフは24正則・2400辺・1600三角形。スペクトルは12個を4個ずつ
+    3クラス（rank8/7/6と一致）に分け、36移送像は各々の出所と同じスペクトル。
+  * **非自己同型 unfixed 探索**（既知coverへの blocking clause なし）:
+    Glucose4 direct ~619s、CaDiCaL195 totalizer ~365s、CaDiCaL195 seqcounter ~364sは
+    答なしでkill。CP-SAT free 30.1s・有効hint付き210.4sは UNKNOWN・解0。
+    HiGHS zero/random目的 20sは time limit・primalなし。SA(random/Singer始動)30sは
+    最良目的 f=56–64（f=0がcover）。unfixed disjoint pair CP-SAT 800 booleansは
+    210s UNKNOWN・解0。新規の非自己同型 cover も素な2-cover対も発見されず、
+    いずれも**時間上限付きの負観測で非存在証明ではない**。非自己同型な m=4 の
+    存在・非存在、固定 Y0 を含む一般 4-cover の判定は未決のまま。
 ---
 
 ## 意味
@@ -118,5 +165,11 @@ K1708 の 5 つの order-25 クラス代表は同じ巡回群 `S=<g1>` の生成
 どれも 2 つの 2-cover に分割できない。証明はソルバ非依存で、部分集合 H の S 不変性を
 仮定せず、16点軌道ごとの線本数 `u_k` に対する `M u=50·1` の実解空間が座標 `25/2`
 を強制することを使う。HiGHS による生の 200 変数モデルも全12 INFEASIBLE。
-固定 Y0 は各 cover と46–54本で交差し、含まれないし素でもない。非 S 不変 4-cover は
-未決。詳細は [実験 README](../experiments/w37-singer-m4-split-20261225/README.md)。
+固定 Y0 は各 cover と46–54本で交差し、含まれないし素でもない。
+
+round2 では GSp(4,7) 移送で **非 S 不変な明示 cover 36 個**も得たが、これらは
+元の12個と同じ射影軌道に属し、移送で非分割性が継承される。Y0 との交差は37–63で
+含む/素なし。非自己同型な unfixed 探索は有界な負観測に留まり、一般の非自己同型
+4-cover の存在・固定 Y0 を含むかは未決。
+詳細は [Singer実験 README](../experiments/w37-singer-m4-split-20261225/README.md) と
+[GSp移送・unfixed探索 README](../experiments/w37-nonsinger-m4-20261226/README.md)。

@@ -1,0 +1,31 @@
+{
+  "tag": "brainstorm",
+  "model": "opencode/deepseek-v4.1-flash-free#max",
+  "prompt_file": "prompt_brainstorm.md",
+  "prompt_chars": 7284,
+  "prompt_words": 1128,
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round2-deepseek",
+  "cmd_head": [
+    "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\opencode\\latest\\opencode.exe",
+    "run",
+    "--standalone",
+    "--auto",
+    "-m",
+    "opencode/deepseek-v4.1-flash-free#max",
+    "--format",
+    "default",
+    "--title",
+    "deepseek-round2-brainstorm"
+  ],
+  "timeout_s": 300,
+  "started_unix": 1798225176.6238103,
+  "started_local": "2026-12-26 03:59:36+0900",
+  "wall_s": 263.48,
+  "timed_out": false,
+  "returncode": 0,
+  "stdout_bytes": 12991,
+  "stderr_bytes": 94,
+  "stdout_sha256": "99dd7b2f2ae1298bb58e32b52eb6fc6d32eae07576c9bf96b028eda5bc01032d",
+  "stderr_sha256": "42d8f30a98390523c8589610d9c0e009d50a9216eb10ae04a77d8377988d8a17",
+  "finished_local": "2026-12-26 04:04:00+0900"
+}
