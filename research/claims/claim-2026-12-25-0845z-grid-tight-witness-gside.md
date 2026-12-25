@@ -1,7 +1,7 @@
 ---
 claim_id: claim-2026-12-25-0845z-grid-tight-witness-gside
 session: 2026-12-25 0845z fastlane
-status: OPEN
+status: CLOSED
 created: 2026-12-25
 items: [K3248]
 ---
@@ -62,3 +62,10 @@ K3247 ã®ä¸æ§è©ä¾¡å¤è£é¡ï¼M_Ï(n) = v_Ï(x
 - 11Ã11 ç©ºç¤ UNKNOWN ä¸å¤ã»verdicts ä¸æ¶è²»ã»check.py/build.py æªå®æ½
   ï¼repo checkout ãªãã»æ£ä¾éç¤ºï¼ã
 - Kçªå·ã¯ä»®çªå·ï¼åºçæã«ææ° main ã§ç©ºãç¢ºèªï¼ãqç¹çã»åºå®å¹ã«ã¯æªå°éã
+
+## CLOSE (2026-12-25)
+
+- 出版コミット: 3180af325d99fb24a2d627d44d3bf68de630f931 (main, 9ファイル単一コミット)
+- fetch-back照合: 9/9 byte-exact (remote raw == local raw)
+- K番号空き確認: 出版直前に最新main (HEAD b298cca6) で K3248 item path・claim path ともに404を確認済み
+- 検証: 6564ケース ALL PASS・fail 0・決定的 (byte-identical再実行2回+リセット後再構築で全カウンタ一致)・K3244出版census完全再現 (tight 3193/5800・core 1900・loss_hist 2:1632 3:849 5:247 7:78 11:38 13:12)
