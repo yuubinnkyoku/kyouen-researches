@@ -442,3 +442,38 @@ run by the 2030z long-lane session. No new measurements; audit only.
   addendum (owner-side START PASS at battery launch; the two
   raw-k18cal files exist in the kit raw dir).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+
+## Addendum-20 (1030z, 2026-12-25 12:0xZ)
+
+- New keys published after addendum-19 audited 9/9 PASS across
+  four kits: 6126 ck12/ck13 (198720 LOSS(2) via 30M battery
+  b30n=20826417, third A/B pair-identical 24840135 clean;
+  218318 LOSS(2) @15M); 10583 ck40-ck42 (372478, 372483, 372484
+  all LOSS(2) @15M); 10502 ck28/ck29 (350890, 358579 all LOSS(2)
+  @15M); 13170 ck1 (new kit entry: 453633 LOSS(2) @15M and
+  321936 WIN(1) @15M - first WIN witness for class 13170,
+  STOP_FIRST_WIN terminal, gate 4/4 WIN node-exact 8108252,
+  third A/B pair-identical WIN 9633110 clean, legal 86,
+  stop-first-win.txt present, dual-service 9274+13170).
+- Method this round: per-key done/gate/third/legal/slice fetched
+  via github get_file_contents, byte-verified against git blob
+  sha1 from fresh directory listings (45/45 blob-sha1 exact);
+  invariants per the 2030z template (gate node-exact at the
+  resolving cap with pinned flags, third A/B pair-identical
+  clean, legal/key-range consistent across all five files,
+  slice LEGAL and KEY_DONE lines consistent). All values match
+  the publishing sessions' commit messages (cross-host
+  determinism).
+- Two new k18cal START brackets counted (6126, 9496 post-reset
+  re-bridge takeovers fdf3184d/74d8771b): gate rows 164, third
+  rows 79, all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792).
+- Finding: k18cal third append-merge in both kits (repo
+  raw-k18cal-third.txt lacked a trailing newline; repaired at
+  publish time, 1 line split each) - same class as the 0950z
+  incident; future k18cal publishers should ensure a trailing
+  newline before append.
+- Cumulative: 459 done keys across 13 kits, 0 FAIL (453
+  LOSS(2) + 3 WIN(1) + 3 INDET-at-30M: 274934, 369389, 368339 -
+  60M/200M lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

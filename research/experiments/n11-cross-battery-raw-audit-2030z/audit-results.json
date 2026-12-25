@@ -4,14 +4,14 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 450,
-  "resolvedLoss2": 445,
+  "doneKeysAudited": 459,
+  "resolvedLoss2": 453,
   "indetAt30M": 3,
   "fail": 0,
   "k18calKitsPass": 9,
-  "k18calGateRows": 160,
-  "k18calThirdRows": 77,
-  "win1": 2
+  "k18calGateRows": 164,
+  "k18calThirdRows": 79,
+  "win1": 3
  },
  "findings": [
   "274934 (7626): INDET-at-30M. 15M gate INDET at budget (4/4 node-exact 15000000), 30M battery INDET at budget (b rows node-exact 30000000), third A/B/A30/B30 all runlimit:cap (nodes 30000001, ttHits 14747068, ttOverwrites 25805688), legal 106 consistent. done marker capres=30000000 res15=0 is a battery-exhausted marker, NOT a resolution. 60M lane candidate.",
@@ -26,12 +26,14 @@
   "Addendum-3 (21:3xZ): 9498 ck26 keys (323823/322957/320971) audited 3/3 PASS (all LOSS(2) @15M, gate 4/4 node-exact, third A/B pair-identical clean, values match the ck26 commit message). Cumulative: 288 done keys, 0 FAIL.",
   "56097 (7626): first audited WIN child. gate 4/4 WIN node-exact 5007531 @15M, third A/B pair-identical WIN 5814136 clean, legal 78, STOP_FIRST_WIN marker consistent, done res15=1. Battery terminal 47/62 (STOP_AT_WIN). Adoption-pending; verdicts not consumed.",
   "274524 (7626): third-escalation key. 15M third A/B runlimit:cap INDET (nodes 15000001) -> A30/B30 @30M LOSS(2) pair-identical 15209022 clean. Consistent with the terminal commit message.",
-  "Addendum-18 (0720z, 2026-12-25 ~08:0xZ): 10583 ck35/ck36 keys audited 4/4 PASS 0 FAIL (0658z publishes 5a5e10d0 + a15700e1). 372495/372497 standard LOSS(2) @15M (gate 4/4 node-exact 6373565 / 3014875, third A/B pair-identical clean 7314130 / 3450884, legal 105/101). 372496 third-esc (2nd 113636-pattern): gate LOSS(2) @15M node-exact 14466530, third A/B INDET runlimit:cap @15M -> A30/B30 @30M LOSS(2) pair-identical 17134542 clean, legal 108. 372210 30M battery: gate pp1-pp4 INDET @15M (nodes==cap), b1-b4 @30M LOSS(2) node-exact 15527501, third A/B @30M pair-identical 18255671 clean, legal 94, done marker capres=30000000 res15=0. Cumulative 427 done keys 0 FAIL."
+  "Addendum-18 (0720z, 2026-12-25 ~08:0xZ): 10583 ck35/ck36 keys audited 4/4 PASS 0 FAIL (0658z publishes 5a5e10d0 + a15700e1). 372495/372497 standard LOSS(2) @15M (gate 4/4 node-exact 6373565 / 3014875, third A/B pair-identical clean 7314130 / 3450884, legal 105/101). 372496 third-esc (2nd 113636-pattern): gate LOSS(2) @15M node-exact 14466530, third A/B INDET runlimit:cap @15M -> A30/B30 @30M LOSS(2) pair-identical 17134542 clean, legal 108. 372210 30M battery: gate pp1-pp4 INDET @15M (nodes==cap), b1-b4 @30M LOSS(2) node-exact 15527501, third A/B @30M pair-identical 18255671 clean, legal 94, done marker capres=30000000 res15=0. Cumulative 427 done keys 0 FAIL.",
+  "321936 (13170): first WIN(1) witness for class 13170, STOP_FIRST_WIN terminal 11:41:53Z (dual-service 9274+13170). Gate 4/4 WIN node-exact 8108252, third A/B pair-identical WIN 9633110 clean, legal 86, stop-first-win.txt present. Battery STOP_AT_WIN terminal (in-flight 453644/453632 to be published as ck2). Verdicts NOT consumed.",
+  "k18cal third append-merge (6126, 9496): repo raw-k18cal-third.txt ended without a trailing newline, so the post-reset k18cal START appends (1030z re-bridge takeovers fdf3184d/74d8771b) merged the new third row into the previous row; 1 merged line split back into 2 rows per kit at publish time. Same corruption class as the 0950z k18cal append incident (8958072d/ad2fc1c3). Recommend future k18cal publishers ensure a trailing newline before append."
  ],
  "kits": {
   "n11-6126-battery-0057z-20261223": {
-   "done": 11,
-   "pass": 11,
+   "done": 13,
+   "pass": 13,
    "sliceMissing": [
     "185847",
     "218829"
@@ -146,6 +148,26 @@
      "ta": 30000000,
      "l": 104,
      "f": "esc"
+    },
+    {
+     "k": "198720",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 24840135,
+     "ta": 30000000,
+     "l": 102,
+     "f": "b30n=20826417,addendum-20"
+    },
+    {
+     "k": "218318",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5695292,
+     "tn": 6752310,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-20"
     }
    ]
   },
@@ -3401,8 +3423,8 @@
    ]
   },
   "n11-10583-battery-1522z-20261223": {
-   "done": 53,
-   "pass": 53,
+   "done": 56,
+   "pass": 56,
    "sliceMissing": [
     "272644",
     "322347"
@@ -3937,12 +3959,42 @@
      "ta": 15000000,
      "l": 103,
      "f": "addendum-19"
+    },
+    {
+     "k": "372478",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5161442,
+     "tn": 6069809,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-20"
+    },
+    {
+     "k": "372483",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9726537,
+     "tn": 11519335,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-20"
+    },
+    {
+     "k": "372484",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8065956,
+     "tn": 9552942,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-20"
     }
    ]
   },
   "n11-10502-battery-1523z-20261223": {
-   "done": 32,
-   "pass": 32,
+   "done": 34,
+   "pass": 34,
    "sliceMissing": [
     "166805",
     "272612"
@@ -4267,6 +4319,26 @@
      "ta": 15000000,
      "l": 108,
      "f": "addendum-19"
+    },
+    {
+     "k": "350890",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4732015,
+     "tn": 5591665,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-20"
+    },
+    {
+     "k": "358579",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8653501,
+     "tn": 10145987,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-20"
     }
    ]
   },
@@ -4620,6 +4692,32 @@
      "ta": 15000000,
      "l": 113,
      "f": "addendum-19"
+    }
+   ]
+  },
+  "n11-13170-battery-1125z-20261225": {
+   "done": 2,
+   "pass": 2,
+   "keys": [
+    {
+     "k": "453633",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6686911,
+     "tn": 8008838,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-20"
+    },
+    {
+     "k": "321936",
+     "cap": 15000000,
+     "res": 1,
+     "gn": 8108252,
+     "tn": 9633110,
+     "ta": 15000000,
+     "l": 86,
+     "f": "terminal-win,stop-first-win,addendum-20"
     }
    ]
   }

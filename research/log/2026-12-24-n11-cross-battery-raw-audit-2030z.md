@@ -415,3 +415,24 @@
   reads and verify byte length before push_files; always
   fetch-back blob-sha1 verify after pushing large files.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## addendum-20 (1030z, 2026-12-25 ~12:05Z)
+
+- Audited 9/9 PASS: 6126 ck12/ck13 (198720 30M-battery
+  b30n=20826417 third 24840135; 218318 @15M gate node-exact
+  5695292 third 6752310), 10583 ck40-42 (372478/372483/372484
+  LOSS(2) @15M), 10502 ck28/29 (350890/358579 LOSS(2) @15M),
+  13170 ck1 new kit entry (453633 LOSS(2) @15M; 321936 WIN(1)
+  STOP_FIRST_WIN terminal - first WIN witness for class 13170,
+  dual-service 9274+13170, verdicts NOT consumed).
+- 45/45 files blob-sha1 verified against fresh directory
+  listings before the invariant re-parse; all node counts
+  match the publishing sessions' commit messages.
+- k18cal: two new post-reset START brackets (6126, 9496)
+  pin-exact; counted gate 164 / third 79. Recorded the
+  third-append trailing-newline merge finding (repaired
+  in-publish, both kits).
+- audit-results.json updated (indent=1, no trailing
+  newline): 6126 kit 13, 10583 kit 56, 10502 kit 34, new
+  13170 kit entry 2. Cumulative 459 done keys, 0 FAIL.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
