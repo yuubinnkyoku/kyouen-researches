@@ -1,6 +1,6 @@
 # claim 2026-12-25 1105z: emxen-xmingen
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1105z fastlane（第3キット）
 - kit: research/experiments/emxen-xmingen-1105z-20261225/
 - K item: K3257-emxen-xmingen
@@ -46,3 +46,15 @@ byte-identical 再実行2回）が 13 checks ALL PASS。
 - branch/PR は作らず main に直接反映（repo方針）。
 - K番号 K3257 は出版時点の最新 main で空き確認
   （search_commits K3257 → 0 件・同セッションで K3255/K3256 出版済み）。
+
+## CLOSE
+
+- 出版コミット: 172b3652（8ファイル・1コミット・main）。
+- fetch-back 照合: 8/8 byte-exact（remote raw == local raw・
+  claim ファイルは resource 形式で内容照合）。
+- 検証: ALL PASS・fail 0・決定的（byte-identical 再実行2回・
+  meta.elapsed_sec 以外）・stdlibのみ・約1.9秒。
+- K番号 K3257 は出版時点の最新 main で空き確認
+  （search_commits K3257 → 0 件・同セッション K3255/K3256 出版後）。
+- 同セッション合計: K3255（esq-square-aut）・K3256（emxen46-supergrid）・
+  K3257（emxen-xmingen）の3キット出版・全 claim CLOSED。
