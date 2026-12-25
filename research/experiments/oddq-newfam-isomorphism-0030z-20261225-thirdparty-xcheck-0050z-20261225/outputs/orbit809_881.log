@@ -1,0 +1,12 @@
+sanity 593 (v0=0): found=True verify=True time 0.3s
+--- 809: n=15 L=4 class gen deg 9 (dim 6) ---
+class |C|=64  K_atom |K|=64
+class W == K_atom W: True {0: 1, 6: 25, 8: 30, 10: 3, 12: 5}
+v0=0: orbit found, full word-by-word verify: True
+time 0.0s
+--- 881: n=21 L=6 class gen deg 13 (dim 8) ---
+class |C|=256  K_atom |K|=256
+class W == K_atom W: True {0: 1, 6: 21, 8: 21, 10: 105, 12: 98, 14: 3, 18: 7}
+v0=0: orbit found, full word-by-word verify: True
+time 0.2s
+RESULT: ALL PASS
