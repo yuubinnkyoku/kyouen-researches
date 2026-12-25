@@ -39,3 +39,13 @@ claim (2201z): class-12255 battery - u62-band viable_rank 167 =
   triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+closure (0600z, 2026-12-25): battery CLOSED, full-LOSS 62/62
+(all LOSS(2) @15M, 0 WIN rows, no STOP_AT_WIN terminal). Fixed
+audit 62/62 PASS, REMAINING 0. Closure data published and
+fetch-back sha1-verified: raw-gate-passes.txt (992 lines /
+87,683 bytes), raw-third.txt (128 lines / 17,851 bytes),
+costchild-verdict-12255.csv (62 rows, all verdict=2 /
+third_verdict=2 / pair=identical, 0 mismatch), k18cal gate/third
+START+END brackets (104 / 13 lines). 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch.

@@ -102,3 +102,23 @@ partner classes {9906, 6961, 3822, 6538, 9498}:
   closure docs (12253 closure 84c94bf0 template).
 - Env reset: rebuild kit from main (this stake + published per-key
   raws), k18cal START, fixed audit, runner resume.
+
+## Closure (0600z, 2026-12-25)
+
+- 62/62 keys done, all LOSS(2) @15M, 0 WIN rows, no STOP_AT_WIN
+  terminal: full-LOSS closure (contrast the 12253 STOP_AT_WIN
+  terminal 8/62, closure 84c94bf0).
+- k18cal END PASS (pins matched). merge_raw: 248 gate rows /
+  128 third rows. build_verdict: 62 rows, all verdict=2,
+  third_verdict=2, third_pair=identical, 0 mismatch; 328647 and
+  385583 third escalated 15M -> 30M (INDET -> LOSS(2)). Fixed
+  audit 62/62 PASS, REMAINING 0.
+- Closure data on main (fetch-back git blob sha1 verified):
+  output/raw/raw-gate-passes.txt (992 lines / 87,683 bytes, 62
+  keys in keys-12255.txt priority order), output/raw/
+  raw-third.txt (128 lines / 17,851 bytes), output/
+  costchild-verdict-12255.csv (63 lines / 5,178 bytes, CRLF),
+  output/raw/raw-k18cal-gate.txt (88 -> 104 lines),
+  output/raw/raw-k18cal-third.txt (11 -> 13 lines).
+- 11x11 empty board **UNKNOWN** (unchanged); verdicts NOT
+  consumed; all rows adoption-pending scratch.
