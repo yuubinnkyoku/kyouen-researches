@@ -93,7 +93,16 @@ JSON は meta.elapsed_sec 以外 byte-identical）が **3 checks ALL PASS**:
   （item 改名・id・K3254/K3256/README/検証器 meta/claim/log の参照
   更新・旧 K3261-emxen-cycobs.md の削除・検証器出力の再生成。
   出力変化は meta.k_numbers と meta.elapsed_sec のみ・log は
-  byte-identical）。再掃番コミットの fetch-back 照合は次コミットで記入。
+  byte-identical）。再掃番コミット 07260d60（8ファイル・verify.log は
+  不変のため再 push なし）+ 旧 item 削除コミット b22880f5。
+  再掃番の fetch-back 照合: 9/9 byte-exact・git blob SHA-1 全一致
+  （kit README 46edad9b・verify.py a64514bd・verify.json a4cb36e6・
+  verify.log bee7bee2（不変・再確認）・K3263 item 7c98cb8b・
+  K3254 item 7b772ac5・K3256 item 61a54934・claim c5308159・
+  log 747fe73f）・旧 K3261-emxen-cycobs.md の取得 404 を確認。
+  再掃番 push 直前の再確認: search_commits K3263 → 0 件・
+  K3254/K3256 の remote SHA が編集基底（d8422084・7bbee227）と
+  一致・並走による同時更新なし。
 - fetch-back 照合: 9/9 byte-exact（remote 取得内容 == local 生テキスト・
   git blob SHA-1 全一致: kit README 27ce8f0f・verify.py d5339912・
   verify.json 3b473ee8・verify.log bee7bee2・K3263 item 53a6e685・
@@ -107,5 +116,5 @@ JSON は meta.elapsed_sec 以外 byte-identical）が **3 checks ALL PASS**:
   上記開示参照）。K3254/K3256 は出版直前に再取得して SHA が編集基底と
   一致することを確認（1f386ebb・34d0e83c・並走による同時更新なし）。
 - 同一セッション合計: K3260（regcyc-class・2af143c3）・
-  leak54-singleclass（c85ed666）・emxen-cycobs（400ebaad・再掃番で
-  K3263）の 3 キット出版・全 claim CLOSED。
+  leak54-singleclass（c85ed666）・emxen-cycobs（400ebaad・再掃番
+  07260d60 + b22880f5 で K3263）の 3 キット出版・全 claim CLOSED。
