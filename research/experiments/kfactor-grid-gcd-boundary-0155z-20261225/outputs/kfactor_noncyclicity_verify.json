@@ -1,0 +1,365 @@
+{
+ "checks": {
+  "U1": {
+   "detail": "13 tuples: dim G_k = sum(n_r-1), generators independent, all even-weight",
+   "ok": true
+  },
+  "U2": {
+   "detail": "G_k^perp = Z_k (+) span{J} with Z_k = nullspace(hyperplanes) = hypergraph cycle space (ker boundary); rank(hyperplanes) = sum n_r - k + 1; Z_k even-weight; k=2 regression Z_2 = squares span (K3233 Lemma 1); verified at 7 tuples",
+   "ok": true
+  },
+  "U3": {
+   "detail": "min wt of Z_3(3,3,3) = 4; wt-4 elements = affine F_2-planes, 297 = 81 squares (2 split axes) + 216 tetrahedra (3 split axes); brute force == combinatorial construction",
+   "ok": true
+  },
+  "U3b": {
+   "detail": "pair-count c(x,y) = 2^(d-1)*prod(equal n_s)-1 at 4 tuples (full pair coverage); parity c even <=> d=1; d=1 values distinct per size; coordinate structure reconstructed from c at (3,5,7); slice components at (3,3,5)",
+   "ok": true
+  },
+  "U4": {
+   "detail": "cyclotomic factorization of x^N+1: irreducible degree multisets match phi(d)/ord_d(2) factors of ord_d(2) per d | N; all factors divide; N<=63 exact match with trial division",
+   "ok": true
+  },
+  "U5": {
+   "detail": "dimension route: no [N,dim G_k] cyclic code for ['(3, 3, 9)', '(5, 5, 5)'] (per-tuple complete non-cyclicity); coprime controls all reachable",
+   "ok": true
+  },
+  "U6": {
+   "detail": "wt-dist route: 0 matches at ['(3, 3, 3)', '(3, 3, 5)', '(3, 3, 7)', '(3, 5, 5)', '(3, 3, 15)', '(3, 3, 3, 3)', '(3, 3, 3, 5)', '(3, 3, 5, 5)'] (per-tuple complete); coprime controls matched at ['(3, 5)', '(3, 5, 7)', '(3, 5, 11)']",
+   "ok": true
+  },
+  "U7": {
+   "detail": "full coordinate cycles: single N-cycle iff pairwise coprime (orbit counts recorded); grid preservation verified at (3,5,7)",
+   "ok": true
+  },
+  "U8": {
+   "detail": "mixed-sigma census: 0 single N-cycles among all rho*sigma (sigma != 1 axis permutation) at (3,3,3): 1080, (3,3,5): 4320, (3,3,3,3): 29808 elements",
+   "ok": true
+  }
+ },
+ "meta": {
+  "lemma_U2": "G_k^perp = Z_k (+) span{J} for every k >= 2 (all-odd n_r), Z_k = nullspace(hyperplane sums) = hypergraph cycle space (ker boundary); mod-J argument generalizes verbatim",
+  "lemma_U3": "min wt of Z_k is 4; wt-4 elements = affine F_2-planes (every axis constant-or-2+2); census 297 = 81 squares + 216 tetrahedra at (3,3,3)",
+  "lemma_U3b": "pair-count c(x,y) = 2^(d-1)*prod(equal n_s) - 1; c even <=> d = 1; d=1 values N/n_s - 1 distinct per size; coordinate structure recoverable from c",
+  "open": "universal converse for values occurring >= 3 times (corroborated per-tuple at (3,3,3),(3,3,3,3),(3,3,3,5),(5,5,5) via U5/U6); Aut determination for repeated sizes; even-involving tuples",
+  "theorem": "all-odd n_r >= 3, k >= 2, no value occurring >= 3 times: grid_k(E) cyclic <=> n_r pairwise coprime; for distinct n_r additionally Aut(grid_k) = prod_r S_{n_r}"
+ },
+ "u1": {
+  "(3, 3, 15)": {
+   "N": 135,
+   "dimG": 18
+  },
+  "(3, 3, 3)": {
+   "N": 27,
+   "dimG": 6
+  },
+  "(3, 3, 3, 3)": {
+   "N": 81,
+   "dimG": 8
+  },
+  "(3, 3, 3, 5)": {
+   "N": 135,
+   "dimG": 10
+  },
+  "(3, 3, 5)": {
+   "N": 45,
+   "dimG": 8
+  },
+  "(3, 3, 5, 5)": {
+   "N": 225,
+   "dimG": 12
+  },
+  "(3, 3, 7)": {
+   "N": 63,
+   "dimG": 10
+  },
+  "(3, 3, 9)": {
+   "N": 81,
+   "dimG": 12
+  },
+  "(3, 5)": {
+   "N": 15,
+   "dimG": 6
+  },
+  "(3, 5, 11)": {
+   "N": 165,
+   "dimG": 16
+  },
+  "(3, 5, 5)": {
+   "N": 75,
+   "dimG": 10
+  },
+  "(3, 5, 7)": {
+   "N": 105,
+   "dimG": 12
+  },
+  "(5, 5, 5)": {
+   "N": 125,
+   "dimG": 12
+  }
+ },
+ "u2": {
+  "(3, 3, 3)": {
+   "dimZk": 20,
+   "rank_h": 7
+  },
+  "(3, 3, 3, 3)": {
+   "dimZk": 72,
+   "rank_h": 9
+  },
+  "(3, 3, 5)": {
+   "dimZk": 36,
+   "rank_h": 9
+  },
+  "(3, 5)": {
+   "dimZk": 8,
+   "k2_squares_regression": true,
+   "rank_h": 7
+  },
+  "(3, 5, 7)": {
+   "dimZk": 92,
+   "rank_h": 13
+  },
+  "(3, 7)": {
+   "dimZk": 12,
+   "k2_squares_regression": true,
+   "rank_h": 9
+  },
+  "(5, 7)": {
+   "dimZk": 24,
+   "k2_squares_regression": true,
+   "rank_h": 11
+  }
+ },
+ "u3": {
+  "minwt": 4,
+  "squares": 81,
+  "tetrahedra": 216,
+  "wt4_count": 297
+ },
+ "u3b": {
+  "(3, 3, 3)": {
+   "formula": "2^(d-1)*prod(equal n_s)-1",
+   "pairs": 351,
+   "planes": 297
+  },
+  "(3, 3, 3, 3)": {
+   "formula": "2^(d-1)*prod(equal n_s)-1",
+   "pairs": 3240,
+   "planes": 7290
+  },
+  "(3, 3, 5)": {
+   "formula": "2^(d-1)*prod(equal n_s)-1",
+   "pairs": 990,
+   "planes": 945
+  },
+  "(3, 5, 7)": {
+   "formula": "2^(d-1)*prod(equal n_s)-1",
+   "pairs": 5460,
+   "planes": 6195
+  },
+  "reconstruction_(3,5,7)": "axis equivalences recovered from c",
+  "slices_(3,3,5)": "C-components = 5 slices of 9 cells"
+ },
+ "u4": {
+  "(3, 3, 15)": {
+   "N": 135,
+   "n_factors": 11
+  },
+  "(3, 3, 3)": {
+   "N": 27,
+   "n_factors": 4
+  },
+  "(3, 3, 3, 3)": {
+   "N": 81,
+   "n_factors": 5
+  },
+  "(3, 3, 3, 5)": {
+   "N": 135,
+   "n_factors": 11
+  },
+  "(3, 3, 5)": {
+   "N": 45,
+   "n_factors": 8
+  },
+  "(3, 3, 5, 5)": {
+   "N": 225,
+   "n_factors": 13
+  },
+  "(3, 3, 7)": {
+   "N": 63,
+   "n_factors": 13
+  },
+  "(3, 3, 9)": {
+   "N": 81,
+   "n_factors": 5
+  },
+  "(3, 5)": {
+   "N": 15,
+   "n_factors": 5
+  },
+  "(3, 5, 11)": {
+   "N": 165,
+   "n_factors": 14
+  },
+  "(3, 5, 5)": {
+   "N": 75,
+   "n_factors": 8
+  },
+  "(3, 5, 7)": {
+   "N": 105,
+   "n_factors": 15
+  },
+  "(5, 5, 5)": {
+   "N": 125,
+   "n_factors": 4
+  }
+ },
+ "u5": {
+  "(3, 3, 15)": {
+   "N": 135,
+   "codes": 10,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 117,
+   "dimG": 18,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 3)": {
+   "N": 27,
+   "codes": 1,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 21,
+   "dimG": 6,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 3, 3)": {
+   "N": 81,
+   "codes": 1,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 73,
+   "dimG": 8,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 3, 5)": {
+   "N": 135,
+   "codes": 6,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 125,
+   "dimG": 10,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 5)": {
+   "N": 45,
+   "codes": 4,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 37,
+   "dimG": 8,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 5, 5)": {
+   "N": 225,
+   "codes": 6,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 213,
+   "dimG": 12,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 7)": {
+   "N": 63,
+   "codes": 18,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 53,
+   "dimG": 10,
+   "wt_dist_matches": 0
+  },
+  "(3, 3, 9)": {
+   "N": 81,
+   "coprime": false,
+   "cyclic_dim_exists": false,
+   "deg_g": 69,
+   "dimG": 12
+  },
+  "(3, 5)": {
+   "N": 15,
+   "codes": 3,
+   "coprime": true,
+   "cyclic_dim_exists": true,
+   "deg_g": 9,
+   "dimG": 6,
+   "wt_dist_matches": 1
+  },
+  "(3, 5, 11)": {
+   "N": 165,
+   "codes": 9,
+   "coprime": true,
+   "cyclic_dim_exists": true,
+   "deg_g": 149,
+   "dimG": 16,
+   "wt_dist_matches": 1
+  },
+  "(3, 5, 5)": {
+   "N": 75,
+   "codes": 3,
+   "coprime": false,
+   "cyclic_dim_exists": true,
+   "deg_g": 65,
+   "dimG": 10,
+   "wt_dist_matches": 0
+  },
+  "(3, 5, 7)": {
+   "N": 105,
+   "codes": 29,
+   "coprime": true,
+   "cyclic_dim_exists": true,
+   "deg_g": 93,
+   "dimG": 12,
+   "wt_dist_matches": 1
+  },
+  "(5, 5, 5)": {
+   "N": 125,
+   "coprime": false,
+   "cyclic_dim_exists": false,
+   "deg_g": 113,
+   "dimG": 12
+  }
+ },
+ "u7": {
+  "(3, 3, 15)": 9,
+  "(3, 3, 3)": 9,
+  "(3, 3, 3, 3)": 27,
+  "(3, 3, 3, 5)": 9,
+  "(3, 3, 5)": 3,
+  "(3, 3, 5, 5)": 15,
+  "(3, 3, 7)": 3,
+  "(3, 3, 9)": 9,
+  "(3, 5)": 1,
+  "(3, 5, 11)": 1,
+  "(3, 5, 5)": 5,
+  "(3, 5, 7)": 1,
+  "(5, 5, 5)": 25
+ },
+ "u8": {
+  "(3, 3, 3)": {
+   "elements_checked": 1080,
+   "sigma_nontrivial": 5,
+   "single_N_cycles": 0
+  },
+  "(3, 3, 3, 3)": {
+   "elements_checked": 29808,
+   "sigma_nontrivial": 23,
+   "single_N_cycles": 0
+  },
+  "(3, 3, 5)": {
+   "elements_checked": 4320,
+   "sigma_nontrivial": 1,
+   "single_N_cycles": 0
+  }
+ }
+}

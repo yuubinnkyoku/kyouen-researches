@@ -1,0 +1,11 @@
+[U1] PASS 13 tuples: dim G_k = sum(n_r-1), generators independent, all even-weight
+[U2] PASS G_k^perp = Z_k (+) span{J} with Z_k = nullspace(hyperplanes) = hypergraph cycle space (ker boundary); rank(hyperplanes) = sum n_r - k + 1; Z_k even-weight; k=2 regression Z_2 = squares span (K3233 Lemma 1); verified at 7 tuples
+[U3] PASS min wt of Z_3(3,3,3) = 4; wt-4 elements = affine F_2-planes, 297 = 81 squares (2 split axes) + 216 tetrahedra (3 split axes); brute force == combinatorial construction
+[U3b] PASS pair-count c(x,y) = 2^(d-1)*prod(equal n_s)-1 at 4 tuples (full pair coverage); parity c even <=> d=1; d=1 values distinct per size; coordinate structure reconstructed from c at (3,5,7); slice components at (3,3,5)
+[U4] PASS cyclotomic factorization of x^N+1: irreducible degree multisets match phi(d)/ord_d(2) factors of ord_d(2) per d | N; all factors divide; N<=63 exact match with trial division
+[U5] PASS dimension route: no [N,dim G_k] cyclic code for ['(3, 3, 9)', '(5, 5, 5)'] (per-tuple complete non-cyclicity); coprime controls all reachable
+[U6] PASS wt-dist route: 0 matches at ['(3, 3, 3)', '(3, 3, 5)', '(3, 3, 7)', '(3, 5, 5)', '(3, 3, 15)', '(3, 3, 3, 3)', '(3, 3, 3, 5)', '(3, 3, 5, 5)'] (per-tuple complete); coprime controls matched at ['(3, 5)', '(3, 5, 7)', '(3, 5, 11)']
+[U7] PASS full coordinate cycles: single N-cycle iff pairwise coprime (orbit counts recorded); grid preservation verified at (3,5,7)
+[U8] PASS mixed-sigma census: 0 single N-cycles among all rho*sigma (sigma != 1 axis permutation) at (3,3,3): 1080, (3,3,5): 4320, (3,3,3,3): 29808 elements
+[meta] runtime_s 4.99 (log only, excluded from JSON for byte-determinism)
+RESULT: ALL PASS
