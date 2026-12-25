@@ -1,6 +1,6 @@
 # claim 2026-12-25 1035z: esq-square-aut
 
-- **status: OPEN**
+- **status: CLOSED**
 - session: 2026-12-25 1035z fastlane
 - kit: research/experiments/esq-square-aut-1035z-20261225/
 - K item: K3255-esq-square-aut
@@ -49,3 +49,15 @@ byte-identical 再実行2回）が 25 checks ALL PASS。
 - branch/PR は作らず main に直接反映（repo方針）。
 - K番号 K3255 は出版時点の最新 main で空き確認
   （search_commits K3255 → 0 件・items 照合）。
+
+## CLOSE
+
+- 出版コミット: a0d89502（8ファイル・1コミット・main）。
+- fetch-back 照合: 8/8 byte-exact（remote raw == local raw）。
+- 検証: ALL PASS・fail 0・決定的（byte-identical 再実行2回・
+  meta.elapsed_sec 以外）・stdlibのみ・約3.4秒。
+- K番号 K3255 は出版時点の最新 main で空き確認
+  （search_commits K3255 → 0 件・直前 HEAD は 5a77d28a:
+  n11-6126 長期レーンの resume claim・K番号衝突なし）。
+- 同時刻に第2キット emxen46-supergrid（K3256）を同セッションで
+  出版予定（K3256 の空きも search_commits で確認済み）。
