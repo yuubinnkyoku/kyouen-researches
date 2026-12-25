@@ -700,3 +700,19 @@
   INDET-at-30M); totals now record uniqueDoneKeys=556,
   dupKeyPairs=6; per-record totals unchanged. 11x11
   UNKNOWN, verdicts not consumed.
+
+## addendum-28 (2200z, 2026-12-25 ~23:00Z)
+
+- 15-kit global recount: 14/15 ledger==actual; 9498 kit
+  had 62 done files vs 58 ledger records. 4 unaudited
+  keys (199966, 272151, 289342, 310250) audited from
+  raws: all LOSS(2) @15M standard clean (gate 4/4
+  node-exact, third A/B pair-identical, legal/key-range
+  match worklist, done capres=15000000 res15=2). 16/16
+  files blob-sha1 verified vs fresh listing.
+- Active-battery worklist check: 14497/6126/12741/11038
+  pairwise disjoint except 388535 (11038+14497, done
+  both, byte-identical); zero remaining-key overlap.
+- Ledger: 9498 58->62; totals 566 records / 560 unique /
+  556 LOSS(2) + 5 WIN(1) + 5 INDET-at-30M, 0 FAIL.
+  11x11 UNKNOWN, verdicts not consumed.

@@ -844,3 +844,35 @@ run by the 2030z long-lane session. No new measurements; audit only.
 - No WIN/LOSS conflict found anywhere in the ledger;
   verdicts unaffected. 11x11 empty board remains UNKNOWN.
   Verdicts NOT consumed.
+
+## Addendum-28 (2200z, 2026-12-25 ~23:00Z)
+
+- Trigger: 15-kit global recount (ledger per-kit done
+  counts vs actual done-* files in each kit's raw dir on
+  fresh main) - 14/15 kits exact;
+  n11-9498-battery-1400z-20261223 showed 62 done files vs
+  58 ledger records. The 4 unaudited keys: 199966, 272151,
+  289342, 310250.
+- All 4 audited from raws: LOSS(2) @15M standard clean -
+  done markers capres=15000000 res15=2; gate pp1-4 4/4
+  node-exact (gn 4,236,842 / 5,384,023 / 4,255,820 /
+  9,584,526); third A/B pair-identical (tn 4,957,387 /
+  6,283,606 / 4,980,404 / 11,354,259, ta 15M); legal
+  counts 106/107/103/104 and key_lo:key_hi match the 9498
+  worklist lines exactly; all 4 in keys-9498.txt.
+- 16/16 files (done/gate/third/legal x 4) git-blob-sha1
+  verified against a fresh main listing (pure-JS SHA-1,
+  self-test vectors pass).
+- Worklist-overlap check of the 4 active batteries
+  (14497/6126/12741/11038): 62-key worklists pairwise
+  disjoint except 11038-cap-14497 = {388535} (done on
+  both sides, byte-identical, see note 2); zero overlap
+  among remaining keys - no active double-compute risk;
+  no done key outside its own worklist in any of the 4.
+- audit-results.json updated: 9498 kit 58->62 (done/pass/
+  keys), totals doneKeysAudited 562->566, resolvedLoss2
+  552->556, uniqueDoneKeys 556->560, dupKeyPairs 6
+  unchanged. Cumulative 566 done-key records, 560 unique,
+  0 FAIL (556 LOSS(2) + 5 WIN(1) + 5 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

@@ -4,15 +4,15 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 562,
-  "resolvedLoss2": 552,
+  "doneKeysAudited": 566,
+  "resolvedLoss2": 556,
   "indetAt30M": 5,
   "fail": 0,
   "k18calKitsPass": 15,
   "k18calGateRows": 252,
   "k18calThirdRows": 126,
   "win1": 5,
-  "uniqueDoneKeys": 556,
+  "uniqueDoneKeys": 560,
   "dupKeyPairs": 6
  },
  "findings": [
@@ -5198,8 +5198,8 @@
    ]
   },
   "n11-9498-battery-1400z-20261223": {
-   "done": 58,
-   "pass": 58,
+   "done": 62,
+   "pass": 62,
    "note": "32 keys in the initial 2030z pass; ck22-ck26 (addenda 1-3), ck27/28/29 (addendum-4), ck30/ck31 keys 244631/323902/323207/321486/318268 (addendum-5), all PASS, addendum-8 keys 249468/23494 (cross-reset determinism reproductions, audited on a third host), all PASS, addendum-9 closure keys 86833/301307 (301307 resolved LOSS via 30M battery b30n=28524058 + 60M third supplement 33820974), all PASS",
    "keys": [
     {
@@ -5781,6 +5781,46 @@
      "ta": 60000000,
      "l": 101,
      "f": "b30n=28524058,60m-supp,addendum-9"
+    },
+    {
+     "k": "199966",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4236842,
+     "tn": 4957387,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-28"
+    },
+    {
+     "k": "272151",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5384023,
+     "tn": 6283606,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-28"
+    },
+    {
+     "k": "289342",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4255820,
+     "tn": 4980404,
+     "ta": 15000000,
+     "l": 103,
+     "f": "addendum-28"
+    },
+    {
+     "k": "310250",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9584526,
+     "tn": 11354259,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-28"
     }
    ]
   }
