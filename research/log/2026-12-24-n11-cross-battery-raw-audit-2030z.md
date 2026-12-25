@@ -557,3 +557,29 @@
   9496 kit 62. Cumulative 515 done keys across 14 kits, 0
   FAIL (507 LOSS(2) + 5 WIN(1) + 3 INDET-at-30M).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## addendum-25 (1905z, 2026-12-25 ~19:30Z)
+
+- 14497 kit incorporated 23/23 PASS 0 FAIL (21
+  pre-takeover keys + 438923/431321 from the 1905z
+  takeover runner r2, ck10 dcefa672 / ck11): all LOSS(2)
+  @15M; 490288 third-escalation (gate 13,776,312 @15M,
+  A/B INDET 7,977,209 -> A30/B30 @30M 16,062,282
+  pair-identical); 431321 heavy key gate 11,091,797 ==
+  the ck9 in-flight pp1 count (cross-host determinism
+  witness); 22 standard clean (gate 3,346,292-11,091,797,
+  third 3,868,044-12,910,014, legal 88-114).
+- Method: 107 pre-ck10 raws blob-sha1-verified against a
+  fresh main listing (107/107; a hand-transcribed copy of
+  the listing produced 9 spurious 1-char sha mismatches,
+  the tool-written listing rules them out - lesson:
+  never hand-transcribe sha listings); ck10/ck11 files
+  verified post-push; audit_14497.py 23/23 + slice checks
+  23/23, no sliceMissing.
+- audit-results.json updated (indent=1, no trailing
+  newline): new 14497 kit (23 keys, inserted in sorted
+  kit order), totals 515->538, resolvedLoss2 507->530.
+  Cumulative 538 done keys across 15 kits, 0 FAIL (530
+  LOSS(2) + 5 WIN(1) + 3 INDET-at-30M).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

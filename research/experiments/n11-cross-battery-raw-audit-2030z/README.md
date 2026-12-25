@@ -640,3 +640,40 @@ run by the 2030z long-lane session. No new measurements; audit only.
   pre-takeover keys of the 14497 kit are bridge-verified but
   not yet incorporated (addendum-25 candidate).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-25 (1905z, 2026-12-25 ~19:30Z)
+
+- 14497 kit incorporated: all 23 done keys audited 23/23
+  PASS, 0 FAIL (21 pre-takeover keys published ck1-ck9 by
+  the 1522z lineage + 438923 and 431321, the first two
+  keys completed by the 1905z takeover runner r2,
+  ck10/ck11): all LOSS(2) @15M. 490288 is a
+  third-escalation key (gate 4/4 node-exact 13,776,312
+  @15M, third A/B INDET runlimit:cap @15M pair-identical
+  7,977,209 -> A30/B30 @30M LOSS(2) pair-identical
+  16,062,282, the 274282 pattern); 431321 (the
+  ck9-disclosed heavy key) gate node-exact 11,091,797 -
+  identical to the ck9 in-flight pp1 count, a cross-host
+  determinism witness; the other 22 keys standard clean
+  (gate node-exact 3,346,292-11,091,797, third A/B
+  pair-identical 3,868,044-12,910,014, legal 88-114).
+- Method: the 107 pre-ck10 raws (21 keys x 5 files + 2
+  k18cal) blob-sha1-verified against a fresh main
+  directory listing (107/107 exact; the listing was
+  written tool-side - a hand-transcribed copy of the same
+  listing produced 9 spurious 1-char sha mismatches, all
+  ruled out by the tool-written listing; lesson: never
+  hand-transcribe sha listings); the 10 ck10/ck11 files
+  blob-sha1-verified against fresh listings after push;
+  invariants re-parsed with audit_14497.py (same
+  convention as the series, 23/23 PASS) plus slice LEGAL
+  derived==expected and slice KEY_DONE == done marker
+  (23/23, no sliceMissing).
+- The kit k18cal raws (START bracket, 6 gate + 3 third
+  rows) were already pin-exact in the addendum-24 census;
+  k18cal totals unchanged.
+- Cumulative: 538 done keys across 15 kits, 0 FAIL (530
+  LOSS(2) + 5 WIN(1) + 3 INDET-at-30M: 274934, 369389,
+  368339 - 60M/200M lane candidates, NOT resolutions).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
