@@ -1,0 +1,13 @@
+[S1] PASS 15 odd pairs: G=cut^even, G^perp=Z+span(J), dims ok
+[S2] PASS wt4(Z)=squares for ['3x3', '3x5', '3x7', '5x5', '3x9']
+[S3] PASS pair square-counts row=m-1 col=n-1 diag=1 (Lemma 4 input)
+[S4] PASS Aut(3,3)=72=(S3xS3):C2 exact, max orbit 6 < 9 (no 9-cycle)
+[S5] PASS single mn-cycle in (S_m x S_n)[:C_2] <=> gcd=1 for m,n>=3; (2,2) tau=True, (2,even) pure=False documented exceptions
+[S6] PASS k-factor pure product: single N-cycle <=> pairwise coprime (none for (3,3,3),(3,3,5),(3,5,5); constructive for (3,5,7))
+[S7] PASS no [mn, m+n-2] cyclic code for ['3x3', '3x9', '5x5', '7x7', '9x9', '5x15', '5x25'] (per-pair complete non-cyclicity by dimension alone)
+[S8] PASS wt-dist route: coprime controls match; (3,15) 9 codes / (3,21) 168 codes all differ from grid (per-pair complete)
+[S9] PASS no [9,4] cyclic code exists (dims [0, 1, 2, 3, 6, 7, 8, 9]); g=(x+1)^3*Phi_3 polynomial code (NOT cyclic) carries the grid(3,3) wt dist {0:1,4:9,6:6} - K3223 side-note corrected
+[S10] PASS full row/col cycles are single mn-cycles preserving the grid for (3,5),(3,7),(5,7) (cyclic via relabel)
+[S11] PASS mixed/even cut characterizations; per-pair non-cyclicity (4,4),(4,6) via wt-dist and (9,6),(6,9) via dimension; (6,8),(4,12) dim-reachable but not enumerated; m=2 grids cyclic at word level (K3225 re-confirmed)
+[meta] runtime_s 87.63 (log only, excluded from JSON for byte-determinism)
+RESULT: ALL PASS
