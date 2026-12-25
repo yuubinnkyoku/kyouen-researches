@@ -1,6 +1,6 @@
 # claim 2026-12-25 2125z: e3auteven
 
-- **status: OPEN**
+- **status: CLOSED (proved・K3288)**
 - session: 2026-12-25 2100z fastlane
 - lane: permutation-group / Aut（K3235 open「偶数因子を含む E-code 3 因子の
   Aut」・K3282 open_questions 繰越の直接解決 + k≥5 族 E_2^a×E_m×E_n×E_p の
@@ -54,4 +54,36 @@ verdicts 不消費。
 
 ## 結果（CLOSE 時点）
 
-- (進行中)
+- **K3288-e3aut-even (proved) として出版**。
+  kit: research/experiments/e3auteven-2125z-20261225/・
+  検証器 8 チェック ALL PASS (15.3s)・決定性確認
+  (別 cwd 再実行・log byte-identical・JSON 一致)。
+- **dim 公式を修正**: 機械検証が e = 1, 2 で反例を検出。
+  カーネル = F_2^e の偶数和定数トリプル (サイズ 2^{e−1}) で
+  **dim = m+n+p−3−max(e−1, 0)** が正しい (claim 旧案の
+  −[e≥1]−[e≥2] は e ∈ {0,3} でのみ一致)。k5 側も
+  dim(Q'') = m+n+p−2−e (e≥1) / m+n+p−2 (e=0) に修正。
+  (3,6,5): 11・(6,8,3): 13・(4,4,4): 7。
+- LEM-E3W: 31 案例・全 1,522,496 語で wt·2+α'β'γ' = mnp
+  (0 不一致)。
+- LEM-E3MIN: 19 偶数因子案例で min 語集合がスライス予測と
+  完全一致 (tie 例外の構造まで)。obs4: 4 を含む 6 案例でも
+  extra 0 (4 例外は Aut 側のみの現象と観察)。混合語非競合は
+  双線形角最小化で全称証明。
+- THM-E3AUT-EVEN: 対角化証明を完成: wt-2 分離語 u = e_a+e_b の
+  j 独立性 → σ_l{a,b} = σ_{l'}{a,b} → 対角。m = 4 のときのみ
+  補集合逃れ (XOR = 1_4) が存在し、4 例外の構造的原因を
+  証明内で直接特定。autgens・nondiag 負例・slicerecov で
+  前提を機械検証。
+- COR-K5GEN: k5cell 7 案例 (細胞正準性・細胞符号 = Q''・
+  重量分布・dim・Aut 生成元)。**mult 型 (τ ≠ 1) は full cycle
+  にならないことを証明 + 完全列挙検証** (π² = (σ², ρκ, κρ) の
+  軌道長上界 < N/2 (N 偶) / pairwise coprime 矛盾 (N 奇)・
+  216+4320+86400 個で 0 件)。ν = (m−1)!(n−1)!(p−1)!·
+  [pairwise coprime] (nu 計数 (3,4,5) = 288)。
+- 観察: 全奇の混合 min 語 ((3,3,3) 12 = 27 語・(3,5,5) 24 =
+  25 語がスライス予測 18/30 を下回る・(3,3,5)/(3,5,7)/(5,5,7)
+  に extra 30/35/70) は K3235 レジームの観察記録として item に
+  保存。K3235 の Aut 結果は引用のまま。
+- open 繰越: 4 ∈ {m,n,p} の H 型 Aut (K3275 引用)・全奇混合
+  min 語の一般則・E_2^a×E_m×E_n×E_p×E_q (k = a+4)。
