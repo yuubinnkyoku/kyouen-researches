@@ -1,0 +1,251 @@
+{
+ "mode": "proof",
+ "theorem": "KERNEL-Q6-D4: primitive k=3 class at q0=6 => kernel D >= 4",
+ "subcaseKills": [
+  {
+   "delta": 2,
+   "g": 1,
+   "s": 8,
+   "uv": 6,
+   "disc": 40,
+   "isSquare": false,
+   "passes": false
+  },
+  {
+   "delta": 2,
+   "g": 3,
+   "s": 14,
+   "uv": 28,
+   "disc": 84,
+   "isSquare": false,
+   "passes": false
+  }
+ ],
+ "subcaseAllDead": true,
+ "reduction": [
+  {
+   "m": 1,
+   "equation": "(aG+b)^2 - (cw)^2 = K with (a,b,c,K) = (1,-99,1,9860)",
+   "identityOK": true
+  },
+  {
+   "m": 5,
+   "equation": "(aG+b)^2 - (cw)^2 = K with (a,b,c,K) = (25,-63,5,5044)",
+   "identityOK": true
+  },
+  {
+   "m": 7,
+   "equation": "(aG+b)^2 - (cw)^2 = K with (a,b,c,K) = (49,-45,7,3740)",
+   "identityOK": true
+  }
+ ],
+ "reductionAllOK": true,
+ "candidates": [
+  {
+   "m": 1,
+   "G": 2565,
+   "g": 7695,
+   "tau": 7696,
+   "delta": 20520,
+   "A": [
+    -130841,
+    -130823,
+    7687
+   ],
+   "y": [
+    1232,
+    1284,
+    21804
+   ],
+   "kx": 1,
+   "M": 17174008945,
+   "shapeOK": true,
+   "xgapOK": true,
+   "classSize": 8,
+   "isK3": false
+  },
+  {
+   "m": 1,
+   "G": 597,
+   "g": 1791,
+   "tau": 1792,
+   "delta": 4776,
+   "A": [
+    -30473,
+    -30455,
+    1783
+   ],
+   "y": [
+    244,
+    300,
+    5076
+   ],
+   "kx": 1,
+   "M": 930747025,
+   "shapeOK": true,
+   "xgapOK": true,
+   "classSize": 24,
+   "isK3": false
+  },
+  {
+   "m": 1,
+   "G": 261,
+   "g": 783,
+   "tau": 784,
+   "delta": 2088,
+   "A": [
+    -13337,
+    -13319,
+    775
+   ],
+   "y": [
+    64,
+    132,
+    2220
+   ],
+   "kx": 1,
+   "M": 178023025,
+   "shapeOK": true,
+   "xgapOK": true,
+   "classSize": 12,
+   "isK3": false
+  },
+  {
+   "m": 1,
+   "G": 213,
+   "g": 639,
+   "tau": 640,
+   "delta": 1704,
+   "A": [
+    -10889,
+    -10871,
+    631
+   ],
+   "y": [
+    28,
+    108,
+    1812
+   ],
+   "kx": 1,
+   "M": 118598545,
+   "shapeOK": true,
+   "xgapOK": true,
+   "classSize": 8,
+   "isK3": false
+  },
+  {
+   "m": 5,
+   "G": 53,
+   "g": 159,
+   "tau": 160,
+   "delta": 212,
+   "A": [
+    -2089,
+    -2071,
+    791
+   ],
+   "y": [
+    126,
+    134,
+    346
+   ],
+   "kx": 5,
+   "M": 4935457,
+   "shapeOK": true,
+   "xgapOK": true,
+   "classSize": 4,
+   "isK3": false
+  }
+ ],
+ "nCandidates": 5,
+ "anyK3": false,
+ "allShapeXgapOK": true,
+ "mirrors": [
+  {
+   "M": 17174008945,
+   "kxMirror": 5,
+   "classSizeMirror": 8
+  },
+  {
+   "M": 930747025,
+   "kxMirror": 5,
+   "classSizeMirror": 24
+  },
+  {
+   "M": 178023025,
+   "kxMirror": 5,
+   "classSizeMirror": 12
+  },
+  {
+   "M": 118598545,
+   "kxMirror": 5,
+   "classSizeMirror": 8
+  },
+  {
+   "M": 4935457,
+   "kxMirror": 1,
+   "classSizeMirror": 4
+  }
+ ],
+ "mirrorSizesEqual": true,
+ "factorizations": [
+  {
+   "M": 17174008945,
+   "factors": [
+    5,
+    29,
+    149,
+    293,
+    2713
+   ],
+   "classSize": 8
+  },
+  {
+   "M": 930747025,
+   "factors": [
+    5,
+    5,
+    13,
+    17,
+    29,
+    37,
+    157
+   ],
+   "classSize": 24
+  },
+  {
+   "M": 178023025,
+   "factors": [
+    5,
+    5,
+    29,
+    41,
+    53,
+    113
+   ],
+   "classSize": 12
+  },
+  {
+   "M": 118598545,
+   "factors": [
+    5,
+    13,
+    17,
+    29,
+    3701
+   ],
+   "classSize": 8
+  },
+  {
+   "M": 4935457,
+   "factors": [
+    17,
+    41,
+    73,
+    97
+   ],
+   "classSize": 4
+  }
+ ],
+ "verdict": "KERNEL-Q6-D4 PROVED: no primitive k=3 class at q0=6 has kernel D<=3 (shape (-3,3,0) is carried only by k>=4 classes; exactly 5 triples up to mirror)"
+}
