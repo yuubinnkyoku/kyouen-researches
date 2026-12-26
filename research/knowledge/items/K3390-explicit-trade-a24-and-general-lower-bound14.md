@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。全トレード対象のCP-SAT双対下界27（目的値2aは偶数）⇒一般a≥14、部分spread型に限れば三重点数え上げでa≥15。既知14,162 m4 coverで適用可能0、片側固定m4再探索・a23探索はUNKNOWN"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9はa≥8j局所補題と三重点二重数え上げ56a+42I≤2C(a,3)で一般a≥15を厳密化、a15は部分spreadCP-SAT UNSATで消え一般a≥16（CP-SAT依存）、部分spread型はa15..19 UNSATでa≥20計算的。開範囲一般a16..23/部分spread a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -67,6 +67,15 @@ artifacts:
 - path: research/experiments/w37-trade-below24-round8-20261226/REPORT.md
   role: source
   note: "round8のa23固定partial-spread/general CP-SAT600秒UNKNOWN、既知差等の有界記録"
+- path: research/experiments/w37-trade-round9-20261226/README.md
+  role: source
+  note: "round9の厳密証明: a≥8j補題、56a+42I≤2C(a,3)でa≤14不可能、a15はpartialのみ→CP-SAT UNSAT、部分spread a15..19 INFEASIBLE、次数・パターン制約・全run台帳。REPORT.mdも同様"
+- path: research/experiments/w37-trade-round9-20261226/output/pattern_bounds.json
+  role: data
+  note: "k≤2の非partialパターン境界。n3=n4=0、n2上限 a16..23=3,5,8,11,14,18,22,26"
+- path: research/experiments/w37-trade-round9-20261226/output/runs_summary.json
+  role: log
+  note: "28 runs集約: any_found false、partial a15..19 INFEASIBLE、partial a20..23 UNKNOWN、nonpartial a16..17 UNKNOWN"
 scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、全トレードに対するCP-SAT下界a≥14、部分spread型に限る組合せ下界a≥15を主張。一般a=14..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。CP-SAT下界はソルバ報告で独立DRAT証明ではない。"
 evidence: |
   **(1) シード付き自由CP-SATがa=24を発見**
@@ -166,6 +175,39 @@ evidence: |
     両方向ともUNKNOWN・incumbentなし。LNS部分問題も限定的なINFEASIBLE/
     未完了に留まり、新m4 coverは未発見。m4 catalogの最大重なりはR20/24,A21/24で
     完全包含0。強制側の非存在は証明されていない。
+
+  **(7) round9追記: 一般下界a≥15厳密化・a≥16／部分spread型a≥20へ**
+  worker trade-round9の証明をrootが検討; 当初の「a≥8j」証明に疑義を付けたが
+  再証明は妥当（GQ公理でoutside R-neighbor集合が相異なるA_p直線間で互いに素）。
+  - **局所補題** 点pでk_p=j≥2なら、pを通るj本のA直線とj本のR直線がある。
+    各A直線a0はpでj本のR直線と交わり、他7点でも各少なくとも1本のR直線
+    （pを通らない）と交わる。pを通らない外部R隣接集合は異なるa0間で互いに素:
+    もし外部R直線mが2本のa0,a0'とp以外の異なる点x,yで交わると、xはa0'外の点で
+    a0経由でpに、m経由でyにcollinearとなり、GQ公理の一意性に反する。
+    よってa−j≥7j ⇒ **a≥8j**。adjacent linesのcommon neighborsがpを通る他6本
+    だけであることも全11,200隣接対で計算照合（bad0）。
+    従ってa≤23では **k_p∈{0,1,2}のみ**、a=15ではk2がa≥16を強制するので
+    **k_p∈{0,1}（部分spread型）に限る**。
+  - **一般トレードの三重点不等式（厳密）** R直線m上のincidence k_p=1+x_pとすると
+    Σx_p=r_m=deg_G(m)−8。mを通るpairwise-skew A-triple数は
+    e3(1+x)=56+21r_m+6e2+e3 ≥56+21r_m。R全直線で和すとΣ_m r_m=Σ_p k_p(k_p−1)=2I。
+    左辺はpair(m,T)（m∈Rがskew triple Tの共通transversal）数≥56a+42I。
+    各skew Tの全等方共通transversalはround7全数幾何より0か2本なので、
+    Rに属する本数≤2。よって **56a+42I≤2·C(a,3)**。a=14ではLHS≥784>RHS728で
+    **a=14不可能、一般a≥15が厳密**。以前のCP-SAT双対下界a≥14を幾何で更新。
+  - **a=15は全滅**: k2を許すとa≥8·2=16で矛盾。よって部分spread型k≤1しかない。
+    CP-SAT fixed a=15 partial（各点ΣP≤1、p0=1、完全模型）は **INFEASIBLE1.33秒**
+    （別encoding pattern_trade.pyでもINFEASIBLE16.96秒）。よってa15不存在。
+    **一般a≥16**（この除外はCP-SAT完全性に依存）。a≤14は幾何厳密、a8も別途。
+  - **部分spread型k≤1** CP-SAT固定a: a15..19全て **INFEASIBLE**
+    （1.33/2.26/19.33/35.31/46.33秒）。a20..23は90秒・180秒でUNKNOWN。
+    よって部分spread型は **a≥20（計算的）**。既知明示a24/a25はこの範囲。
+  - **非partial k≤2**: a16 n2=1..4、a17 n2=1..5は各150秒UNKNOWN、witnessなし。
+    精緻な必要不等式・パターン境界ではn3=n4=0、n2上限 a16..23=3,5,8,11,14,18,22,26。
+    これらは必要条件・計算的で非存在証明でない。
+  - したがって現在の未決: **一般a=16..23（非partial k2必須）**、
+    **部分spread型a=20..23**。a24は明示既約下界候補だが最小性は未証明。
+    a15..23の証人は得られていない。全ログ `w37-trade-round9-20261226`。
 ---
 
 ## 要約

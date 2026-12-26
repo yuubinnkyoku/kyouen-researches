@@ -1,0 +1,13 @@
+You are a research mathematician scouting concrete finite computations on W(3,7), the symplectic generalized quadrangle of order 7 (400 points, 400 isotropic lines, each line 8 points). A 2-cover is a 100-line set with every point on exactly 2 lines; an m4 cover has 200 lines and every point on 4 lines. Work only from these verified facts; do not re-derive them and do not propose already-dead generic routes.
+
+Verified frontier:
+- Only three 2-cover graph profiles are known: H_A, H_B, Y0-type. Every H_A/H_B 2-cover found so far is an Sp(4,7)-transport of one of 1428 covers fixed by a pseudo-involution. No disjoint pair of 2-covers is known.
+- An explicit indecomposable a=24 incidence trade t=+A-R has A,R disjoint sets of 24 pairwise-skew isotropic lines (partial spreads), each covering the same 192 points. For the first trade t1, CP-SAT on 352 free lines anchored to contain R and avoid A returns a valid 2-cover D_R almost instantly (0.3s); the opposite orientation, contain A avoid R, gives D_A. Their trade twins (D_R-R)+A and (D_A-A)+R are valid 2-covers too. Random anchored solutions found so far are all Sp transports of known 1428 masks, profiles H_A. Exact optimization of overlap with a fixed Y0 gives minimum 14 (R-in orientation) and 15 (A-in orientation), lower bound 10. A direct coupled CP-SAT asking for disjoint anchored 2-covers D_R and D_A simultaneously is INFEASIBLE in 0.26s. A second explicit a=24 trade t2 gives anchored 2-covers INFEASIBLE in 0.15s in both orientations. Anchored m4 covers (200 lines containing one trade side and avoiding the other) remain UNKNOWN after 300s.
+
+Questions:
+1. What concrete finite computations exploit the instantly feasible anchored 2-cover solution manifold of t1 to find a genuinely new graph profile, an asymmetric 2-cover, a disjoint partner, or a new m4 cover?
+2. Why might t1 admit anchored 2-covers while t2 does not, and how could that structural distinction steer a finite search? Smaller trades are interesting only if they are genuinely new.
+
+Avoid repeating: GSp orbit transport, generic tabu/local search, spread packings, Delsarte bounds, fixed pseudo-involution enumeration, standard Singer census.
+
+Return at most 4 ranked ideas. For each give: the exact finite objects/variables/constraints or invariant, expected computational cost, what a positive outcome would certify, and an honest probability of yielding something genuinely new within a few hours. No code, no long essay, at most 600 words.

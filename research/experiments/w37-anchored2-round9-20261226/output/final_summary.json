@@ -1,0 +1,248 @@
+{
+ "our_trials": {
+  "random_trial_records": 788,
+  "statuses": {
+   "FEASIBLE": 518,
+   "UNKNOWN": 267,
+   "OPTIMAL": 3
+  },
+  "feasible_trial_records": 521,
+  "enum_R_25s": {
+   "status": "FEASIBLE",
+   "wall": 24.98,
+   "n_solutions": 1
+  },
+  "batches": [
+   {
+    "file": "random_trials.jsonl",
+    "n": 24,
+    "statuses": {
+     "FEASIBLE": 18,
+     "UNKNOWN": 6
+    },
+    "feasible": 18,
+    "unique_covers": 24,
+    "labels_D": {
+     "H_A": 17,
+     "Y0_type": 1
+    },
+    "labels_twin": {
+     "H_A": 17,
+     "Y0_type": 1
+    },
+    "trial_min": 0,
+    "trial_max": 23
+   },
+   {
+    "file": "random_trials_batch2.jsonl",
+    "n": 168,
+    "statuses": {
+     "FEASIBLE": 167,
+     "OPTIMAL": 1
+    },
+    "feasible": 168,
+    "unique_covers": 52,
+    "labels_D": {
+     "H_A": 162,
+     "Y0_type": 6
+    },
+    "labels_twin": {
+     "H_A": 162,
+     "Y0_type": 6
+    },
+    "trial_min": 1000,
+    "trial_max": 1167
+   },
+   {
+    "file": "random_trials_block3.jsonl",
+    "n": 140,
+    "statuses": {
+     "UNKNOWN": 105,
+     "FEASIBLE": 35
+    },
+    "feasible": 35,
+    "unique_covers": 30,
+    "labels_D": {
+     "H_A": 24,
+     "Y0_type": 11
+    },
+    "labels_twin": {
+     "H_A": 24,
+     "Y0_type": 11
+    },
+    "trial_min": 2000,
+    "trial_max": 2139
+   },
+   {
+    "file": "random_trials_block4.jsonl",
+    "n": 168,
+    "statuses": {
+     "OPTIMAL": 2,
+     "FEASIBLE": 166
+    },
+    "feasible": 168,
+    "unique_covers": 20,
+    "labels_D": {
+     "Y0_type": 161,
+     "H_A": 7
+    },
+    "labels_twin": {
+     "Y0_type": 161,
+     "H_A": 7
+    },
+    "trial_min": 3000,
+    "trial_max": 3167
+   },
+   {
+    "file": "random_trials_block5.jsonl",
+    "n": 120,
+    "statuses": {
+     "FEASIBLE": 120
+    },
+    "feasible": 120,
+    "unique_covers": 8,
+    "labels_D": {
+     "H_A": 118,
+     "Y0_type": 2
+    },
+    "labels_twin": {
+     "H_A": 118,
+     "Y0_type": 2
+    },
+    "trial_min": 4000,
+    "trial_max": 4119
+   },
+   {
+    "file": "random_trials_block6.jsonl",
+    "n": 168,
+    "statuses": {
+     "UNKNOWN": 156,
+     "FEASIBLE": 12
+    },
+    "feasible": 12,
+    "unique_covers": 8,
+    "labels_D": {
+     "H_A": 12
+    },
+    "labels_twin": {
+     "H_A": 12
+    },
+    "trial_min": 5000,
+    "trial_max": 5167
+   }
+  ]
+ },
+ "our_unique_anchored_covers": {
+  "total": 118,
+  "bad_verification": [],
+  "anchored_R": 59,
+  "anchored_A": 59,
+  "profiles": {
+   "H_A": 94,
+   "Y0_type": 24
+  },
+  "twin_closed": true,
+  "twin_profile_preserved": true,
+  "twin_pairs": 59,
+  "adjacent_common_neighbor_hist_all_zero_400": true,
+  "nonadjacent_pair_counts_all_4550": true,
+  "overlapY0_by_profile": {
+   "H_A": {
+    "n": 94,
+    "ov_hist": {
+     "14": 1,
+     "15": 3,
+     "16": 4,
+     "17": 5,
+     "18": 9,
+     "19": 9,
+     "20": 6,
+     "21": 8,
+     "22": 7,
+     "23": 6,
+     "24": 8,
+     "25": 7,
+     "26": 5,
+     "27": 3,
+     "28": 4,
+     "29": 5,
+     "30": 3,
+     "31": 1
+    },
+    "min": 14,
+    "max": 31
+   },
+   "Y0_type": {
+    "n": 24,
+    "ov_hist": {
+     "14": 1,
+     "15": 2,
+     "16": 2,
+     "17": 3,
+     "18": 4,
+     "19": 2,
+     "20": 2,
+     "21": 3,
+     "22": 2,
+     "23": 1,
+     "26": 1,
+     "27": 1
+    },
+    "min": 14,
+    "max": 27
+   }
+  }
+ },
+ "combined_with_root_witnesses": {
+  "n_R": 60,
+  "n_A": 59,
+  "total": 119,
+  "profiles": {
+   "H_A": 95,
+   "Y0_type": 24
+  },
+  "orbit": {
+   "candidates": 119,
+   "hits": 119,
+   "misses": [],
+   "max_iter": 1500000,
+   "candidate_profile_to_hit_known_profile": {
+    "H_A->H_A": 95,
+    "Y0_type->Y0_type": 24
+   },
+   "hit_iterations_by_profile": {
+    "H_A": {
+     "n": 95,
+     "min": 99,
+     "median": 66779,
+     "max": 548630
+    },
+    "Y0_type": {
+     "n": 24,
+     "min": 1940,
+     "median": 34696.5,
+     "max": 127435
+    }
+   },
+   "distinct_known_indices": 110,
+   "candidate_labels": {
+    "H_A": 95,
+    "Y0_type": 24
+   }
+  }
+ },
+ "direct_membership_ours_in_known1428": 0,
+ "known1428_profile_counts": {
+  "H_B": 428,
+  "Y0_type": 414,
+  "H_A": 586
+ },
+ "coupled_opposite_anchored": {
+  "status": "INFEASIBLE",
+  "wall": 0.295,
+  "wall_solver": 0.253,
+  "conflicts": 0,
+  "branches": 1364
+ },
+ "forced_neutral_lines": []
+}
