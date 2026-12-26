@@ -1,6 +1,6 @@
 ---
 id: K3326
-title: "偶数 q0 レジームの発見と K3-RED 不等式の類レベル否認（EXIST-EQ・EQ-NEG・EQ-0/EQ-2/EQ-4・L-PAR-NEG・E-FULL-ODD）: k=3 type d 類空間は EQ-0（偶数 q0 ⟹ M ≡ 1 (mod 4)）により (i) M ≡ 1 (mod 4) & q0 奇（奇数帯・D ≥ 6 は K3325 で全称成立）・(ii) M ≡ 1 (mod 4) & q0 偶（**新レジーム**・M ≤ 1e7 で 70,364 類・**K3-RED 不等式 D ≥ 6 は否認**: D=4 違反 6 類 + D=5 違反 4 類・z 奇数 41,768 類 (59%) で L-PAR 崩壊・B1–B4 の外の形 (−5,5,0)/(−5,4,0) が実在）・(iii) M 偶 & q0 奇（repo 偶数帯・minD 10・未解決）の3レジームに完全分解。EQ-2: q0=2 では k = 2×非軸ペア数（常に偶数）⟹ k=3 不可能。EQ-4: q0=4 では M ≡ 5 (mod 8) ⟹ 両類空・M ≡ 1 (mod 8) ⟹ 両鏡映類とも k = 非軸ペア数 ⟹ k=3 ⟺ ペア数 3。従来 census（K3318/K3320/K3322）の q0 ループは奇数刻みで偶数 q0 を一度も数えていなかった"
+title: "偶数 q0 レジームの発見と K3-RED 不等式の類レベル否認（EXIST-EQ・EQ-NEG・EQ-0/EQ-2/EQ-4・L-PAR-NEG・E-FULL-ODD）: k=3 type d 類空間は EQ-0（偶数 q0 ⟹ M ≡ 1 (mod 4)）により (i) M ≡ 1 (mod 4) & q0 奇（奇数帯・D ≥ 6 は K3325 で全称成立）・(ii) M ≡ 1 (mod 4) & q0 偶（**新レジーム**・M ≤ 1e7 で 70,364 類・**K3-RED 不等式 D ≥ 6 は否認**: D=4 違反 6 類 + D=5 違反 4 類・z 奇数 41,768 類 (59%) で L-PAR 崩壊・B1–B4 の外の形 (−5,5,0)/(−5,4,0) が実在）・(iii) M 偶 & q0 奇（repo 偶数帯・D ≥ 6 は K3327 で証明済）の3レジームに完全分解。EQ-2: q0=2 では k = 2×非軸ペア数（常に偶数）⟹ k=3 不可能。EQ-4: q0=4 では M ≡ 5 (mod 8) ⟹ 両類空・M ≡ 1 (mod 8) ⟹ 両鏡映類とも k = 非軸ペア数 ⟹ k=3 ⟺ ペア数 3。従来 census（K3318/K3320/K3322）の q0 ループは奇数刻みで偶数 q0 を一度も数えていなかった"
 kind: proposition
 status: proved
 topics:
@@ -12,7 +12,7 @@ topics:
 - counterexample
 aliases:
 - EXIST-EQ (finite census, complete): even-q0 k=3 type d classes EXIST at a scale comparable to the odd band. Verbatim k3Classes enumeration (K3320 k3d_analysis.js) with the q0 loop extended from odd-only to all q0 in 2..48, M <= 1e7 (M = 1 mod 4 loop, which EQ-0 shows covers every even-q0 class): 141,318 classes total = 70,954 odd-q0 (exactly K3320's published k3d-odd.json count - verbatim-port cross-check) + 70,364 even-q0 across every even q0 in 4..48 (q0=2 impossible by EQ-2). The previous censuses (K3318/K3320/K3322) looped q0 = 3; q0 += 2 and never enumerated a single even-q0 class.
-- EQ-0 (proved, universal): even q0 forces w0x odd, hence q0*x - w0x is odd, so M = (q0x-w0x)^2 + (q0y)^2 = 1 (mod 4). Consequences: (a) the M = 1 (mod 4) census loop covers ALL even-q0 classes with no gap; (b) M even forces q0 odd; (c) the k=3 type d class space splits into exactly three regimes: (i) M = 1 (mod 4) & q0 odd [repo odd band: D >= 6 PROVED, K3325 chain, minD 6 tight at M=325], (ii) M = 1 (mod 4) & q0 even [this item: inequality FALSE], (iii) M even & q0 odd [repo even band: open, minD 10 observed, 0 violations]. M = 3 (mod 4) is not a sum of two squares, so no classes. The decomposition is complete.
+- EQ-0 (proved, universal): even q0 forces w0x odd, hence q0*x - w0x is odd, so M = (q0x-w0x)^2 + (q0y)^2 = 1 (mod 4). Consequences: (a) the M = 1 (mod 4) census loop covers ALL even-q0 classes with no gap; (b) M even forces q0 odd; (c) the k=3 type d class space splits into exactly three regimes: (i) M = 1 (mod 4) & q0 odd [repo odd band: D >= 6 PROVED, K3325 chain, minD 6 tight at M=325], (ii) M = 1 (mod 4) & q0 even [this item: inequality FALSE], (iii) M even & q0 odd [repo even band: D >= 6 PROVED by K3327]. M = 3 (mod 4) is not a sum of two squares, so no classes. The decomposition is complete.
 - EQ-2 (proved, universal): at q0 = 2 (w0x = 1), each non-axis representation pair {o,e} of M (o odd, e even, e > 0) contributes exactly the two upper-arc points ((1+o)/2, e/2) and ((1-o)/2, e/2), both to the single class kx = 1 (gcd(kx,2) = 1); axis pairs (e = 0) contribute nothing. Hence k = 2*(#non-axis pairs) is always EVEN and k = 3 is IMPOSSIBLE at q0 = 2. Machine-checked on all q0=2 classes of every M <= 1e7 in the loop (0 failures).
 - EQ-4 (proved, universal): at q0 = 4 (w0x in {1,3}), a pair {o,e} contributes iff e = 0 (mod 4). If M = 5 (mod 8) then e^2 = M - o^2 = 4 (mod 16), never a square, so BOTH mirror classes are empty. If M = 1 (mod 8) then o^2 = M (mod 16) is forced (the alternative e^2 = 8 (mod 16) is not a square mod 16), so every non-axis pair contributes exactly one point to each of the two mirror classes (exactly one of +-o has the residue -w0x mod 4 for each w0x in {1,3}); hence k = #non-axis pairs for BOTH classes and k = 3 iff exactly 3 non-axis pairs (M = p^2 q / p^5 type with representation-pair count 3 and M = 1 (mod 8)). Machine-checked on all M <= 1e7 (0 failures). The M=425 counterexample has exactly the 3 pairs {20,5}, {19,8}, {16,13}.
 - EQ-NEG (counterexample, class level, complete for M <= 1e7, q0 <= 48): the K3-RED inequality D >= 6 is FALSE on the even-q0 band. Exactly 10 violator classes (5 M-values x 2 mirror classes), each independently verified by exact integer arithmetic plus brute-force re-enumeration of the full class (k3evenq0-verify.py, 10/10 PASS): M=425 = 5^2*17 (q0=4, D=4, (z,Dx,Dy)=(2,0,3) - the B2 endpoint shape; shows ENDPT's N5 q0-odd hypothesis is essential: XGAP fails since 4 does not divide g1=6 or g2=2, and ME holds with d=2 and center 3/4 legitimate), M=12325 = 5^2*17*29 (q0=6, D=4, (-4,3,0) - the B4 kernel shape; Q3-C only forces q0 | 2g = 6, which q0=6 satisfies - K3321's q0=3 forcing needs q0 odd), M=166225 = 5^2*61*109 (q0=8, D=4, (-4,4,0)), M=331409 = 13^2*37*53 (q0=10, D=5, (-5,5,0) - z ODD), M=9968425 = 5^2*373*1069 (q0=8, D=5, (-5,4,0) - z ODD). Violations occur only at q0 in {4,6,8,10}; every even q0 >= 12 has viol=0 (minD 7 at q0=12, 8 at q0=14, 9 at q0=16). Unlike TRIPLE-NEG (K3320), these are genuine exactly-3 classes: the universal form of the K3-RED inequality is refuted at class level.
@@ -24,7 +24,7 @@ relations:
   note: D・z・D_x・D_y・恒等式・L-PAR・B1–B4 表の定義を継承。L-PAR のスコープ（q0 奇）を訂正し、B1–B4 還元の適用範囲を限定
 - type: related
   target: K3318
-  note: K3-RED 不等式の定義元。その全称形は本項目の反例で否認され、奇数帯形（K3325）が正しい定式化
+  note: K3-RED 不等式の定義元。その全称形は本項目の反例で否認され、K3-RED-FINAL（D ≥ 6 ⟺ q0 奇・K3325 + K3327）が正しい定式化
 - type: related
   target: K3325
   note: K3-RED-ODD（奇数帯 D ≥ 6）のチェーンは影響なし。反例 M=425 (2,0,3) は ENDPT の N5（q0 奇）仮説が本質的であることを示す実例
@@ -36,7 +36,10 @@ relations:
   note: B4 (−4,3,0) 違反 (q0=6) は Q3-C の q0|2g が q0=6 で自明に満たされることを示し、q0=3 強制の q0 奇依存を実例化
 - type: related
   target: K2569
-  note: Lemma CD の k=3 制限（= K3-RED 不等式）は奇数帯で成立・偶数 q0 帯で不成立・M 偶帯は未解決、と精緻化
+  note: Lemma CD の k=3 制限（= K3-RED 不等式）は q0 奇で成立（奇数帯 K3325・M 偶帯 K3327）・q0 偶で不成立、と二分法（K3-RED-FINAL）として決着
+- type: related
+  target: K3327
+  note: レジーム (iii)（M 偶 & q0 奇）の D ≥ 6 を証明。本項目の反例（q0 偶）と合わせて K3-RED-FINAL（D ≥ 6 ⟺ q0 奇）で K3-RED プログラムを決着
 artifacts:
 - path: research/experiments/k3evenq0-0240z-20261226/README.md
   role: experiment-report
@@ -53,7 +56,7 @@ artifacts:
 - path: research/experiments/k3evenq0-0240z-20261226/outputs/k3evenq0-verify.log
   role: data
   note: 検証器出力（10/10 PASS・EQ-2/EQ-4 標本 PASS・exit 0）
-scope: EQ-0/EQ-2/EQ-4 は全称・初等証明（機械確認付き）。EQ-NEG は決定的全数 census（M ≤ 1e7・q0 ≤ 48・M ≡ 1 (mod 4) ループは EQ-0 により偶数 q0 を素通しなくカバー）による有限完全反例で、K3-RED 不等式の全称形（すべての k=3 type d 類で D ≥ 6）の否認として十分（正規の exactly-3 類での反例）。EXIST-EQ・E-FULL-ODD は有限観測（ただし列挙は全数・因数分解制限なし）。レジーム (iii)（M 偶 & q0 奇）は未解決のまま。恒等式は全称のまま
+scope: EQ-0/EQ-2/EQ-4 は全称・初等証明（機械確認付き）。EQ-NEG は決定的全数 census（M ≤ 1e7・q0 ≤ 48・M ≡ 1 (mod 4) ループは EQ-0 により偶数 q0 を素通しなくカバー）による有限完全反例で、K3-RED 不等式の全称形（すべての k=3 type d 類で D ≥ 6）の否認として十分（正規の exactly-3 類での反例）。EXIST-EQ・E-FULL-ODD は有限観測（ただし列挙は全数・因数分解制限なし）。レジーム (iii)（M 偶 & q0 奇）は K3327 で D ≥ 6 が証明済み。恒等式は全称のまま
 evidence: 手証明（EQ-0/EQ-2/EQ-4）+ 決定的全数 census（k3Classes 逐語移植・q0 ループ拡張・8 秒）+ 独立 Python 検証器（厳密整数演算・brute-force・反例全件 PASS）+ K3320 k3d-odd.json の 70,954 との厳密一致交差検証 + q0=3 全数の独立 Python 全列挙一致（3,140）・決定的
 ---
 
@@ -83,7 +86,7 @@ k=3 type d 類は一度も列挙されていなかった。K3322 の「even band
 > **分解**: k=3 type d 類空間 = (i) M ≡ 1 (mod 4) & q0 奇 ∪
 > (ii) M ≡ 1 (mod 4) & q0 偶 ∪ (iii) M 偶 & q0 奇（互いに排反・完全）。
 > (i) は K3325 で D ≥ 6 全称成立。(ii) は本項目で**不等式否認**。
-> (iii) は未解決（minD 10・違反 0 観測・K3320 k3d-even.json 71,304 類）。
+> (iii) は K3327 で D ≥ 6 が証明済み（L-ODDGAP・EVEN-REDUCE・census minD 10 は K3320 k3d-even.json 71,304 類と一致）。
 
 ## 構造補題（EQ-2・EQ-4・証明）
 
@@ -200,6 +203,6 @@ EQ-0/EQ-2/EQ-4 は全称・初等証明。EQ-NEG は決定的全数 census に�
 有限完全反例で、**K3-RED 不等式の全称形の否認**として十分
 （TRIPLE-NEG と違い exactly-3 の正規類）。正しい定式化は
 「q0 奇 & M ≡ 1 (mod 4)（奇数帯）では D ≥ 6」（K3325・証明済）で
-あり、偶数 q0 帯では偽、M 偶帯（q0 奇）は未解決（minD 10）。
+あり、偶数 q0 帯では偽、M 偶帯（q0 奇）は K3327 で D ≥ 6 が証明済み（K3-RED-FINAL: D ≥ 6 ⟺ q0 奇）。
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。
