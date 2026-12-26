@@ -13,6 +13,7 @@ aliases:
 - XGAP-SPLIT (proved, universal): D_x = (x_max - x_p) + (x_q - x_min) with nonnegative integer parts; if D_x >= 1 then some part a >= 1 generates a pair at x-distance a, so q0 | a (same for b). Hence 0 < D_x < q0 is unrealizable, and D_x = q0 forces the split (q0, 0) or (0, q0) (the x-distance-q0 pair).
 - XGAP-BAD (proved, universal): applying XGAP-SPLIT to the K3320 bad-config table for odd-band k=3 type d classes: B4 (z=-4, D_x in 1..4, D_y=0) is FULLY CLOSED (D_x in {1,2,4} killed by XGAP since a+b = D_x with 3|a and 3|b is impossible when D_x is not a multiple of 3; D_x = 3 closed by K3321; q0 >= 5 killed since D_x <= 4 < q0). B3 (z=-2) reduces to (0,1) and (3,1) only ((1,0),(2,0),(1,1),(2,1) by XGAP, (3,0) by K3321, (0,0) by L-CONC). B2 (z=2) reduces to (0,1),(0,2),(0,3) only ((1,*) by XGAP, (0,0) by L-CONC). B1 (z=4, D_x=0) keeps (0,1)..(0,4) (symmetric branch already closed in K3320). The remaining K3-RED program is exactly: the D_x = 0 endpoint shapes and B3 (3,1) (which reduces to the same M = p^2 q kernel as K3321 via Q3-C, with a different shape condition).
 - E-XGAP (finite observation, independent check): all 2510 q0=3 k=3 classes with M = p^2*q <= 1e6 (p = 5 mod 12, q = 1 mod 12): every pairwise x-distance divisible by 3 (0 failures); realized D_x values are all multiples of 3 ({0: 1164, 3: 12, 6: 46, 9: 20, 12: 42, ...}); D_x in {1,2,4} occurs 0 times; badCfg 0 (min D = 6 attained by (z, D_x, D_y) = (2, 0, 4) at M = 325, consistent with K3320).
+- E-ENDPT (finite observation, addendum): survey of the remaining bad shapes over all 20,434 q0=3 k=3 classes with M <= 1e7: the B3 (3,1) shape (z = -2, D_x = 3, D_y = 1) occurs 0 times; the minimum realized D_y among D_x = 0 shapes is 4 for z = 2 (M = 325, D = 6 tight), 14 for z = 4, 8 for z = -2 (M = 2425, D = 18), 3 for z = -4 (M = 925, D = 10). So after XGAP-BAD the remaining program needs: B2 exclusion iff D_y >= 4 at (z=2, D_x=0), B1 iff D_y >= 5 at (z=4, D_x=0), B3 (0,1) iff D_y >= 2 at (z=-2, D_x=0), and B3 (3,1) never realized up to 1e7 (suggesting it may be excluded by the same M = p^2 q kernel grind as K3321 with a modified shape condition).
 relations:
 - type: depends_on
   target: K3320
@@ -42,6 +43,12 @@ artifacts:
 - path: research/experiments/k3xgap-0240z-20261226/outputs/dxdist-1m.json.txt
   role: data
   note: D_x 分布（0/3/6/9/12 のみ・{1,2,4} ゼロ）
+- path: research/experiments/k3xgap-0240z-20261226/scripts/k3endpt.js
+  role: computation
+  note: 残り bad 形のサーベイ（B3 (3,1) 出現ゼロ・D_x=0 形の min D_y）
+- path: research/experiments/k3xgap-0240z-20261226/outputs/endpt-1e7.json.txt
+  role: data
+  note: E-ENDPT 1e7 サーベイ（20434 クラス・shape31 ゼロ・dyMinAt0）
 - path: research/experiments/k3xgap-0240z-20261226/MANIFEST-sha256
   role: manifest
   note: キット全ファイルの SHA-256
@@ -121,6 +128,25 @@ q ≡ 1 mod 12・2510 クラス）で:
   **すべて 3 の倍数**、D_x ∈ {1, 2, 4} は出現 0。
 - badCfg 0（min D = 6 は (z, D_x, D_y) = (2, 0, 4) が M = 325 で
   緊達・K3320 の境界観測と整合）。
+
+## E-ENDPT（残り bad 形のサーベイ・追伸）
+
+M ≤ 1e7 の全 20,434 q0=3 k=3 クラスで残り bad 形の実現を調査:
+
+- **B3 (3,1) 形 (z = −2, D_x = 3, D_y = 1) は出現 0**。
+- D_x = 0 形の最小 D_y: **z = 2 で 4**（M = 325・D = 6 緊達）・
+  **z = 4 で 14**・**z = −2 で 8**（M = 2425・D = 18）・
+  **z = −4 で 3**（M = 925・D = 10）。
+- D < 20 の近傍は D = 6 (M=325)・10 (M=925)・12 (M=1525, z=8 は
+  bad 範囲外)・18 (M=2425) のみ。
+
+XGAP-BAD 後の残課題は次の D_y 下界問題に帰着: B2 排除 ⟺
+(z=2, D_x=0) で D_y ≥ 4、B1 排除 ⟺ (z=4, D_x=0) で D_y ≥ 5、
+B3 (0,1) 排除 ⟺ (z=−2, D_x=0) で D_y ≥ 2。いずれも実測下界
+（4, 14, 8）は必要下界（4, 5, 2）を上回っており、幾何（弦の
+高さの精密化・x_r − x_min ≥ q0）で閉じる見込み。B3 (3,1) は
+K3321 と同じ M = p²q カーネルの grind（shape 条件を D_y = 1 に
+差し替え）で処理できる。
 
 ## エピステミック状態
 

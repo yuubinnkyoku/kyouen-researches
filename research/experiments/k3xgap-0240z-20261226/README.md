@@ -59,12 +59,14 @@ M ≤ 1e6 の全 q0=3 k=3 クラス（M = p²q・p ≡ 5 mod 12・q ≡ 1 mod 12
 |---|---|
 | `scripts/k3xgap.js` | 全 k=3 クラスの XGAP 確認（全ペア x 距離 mod 3）+ shape 分布 |
 | `scripts/k3xgap2.js` | D_x 値分布の抽出（D_x ∈ {1,2,4} ゼロ確認） |
+| `scripts/k3endpt.js` | 残り bad 形のサーベイ（B3 (3,1) 出現ゼロ・D_x=0 形の min D_y） |
 
 ## 再現
 
 ```sh
 MMAX=1000000 node scripts/k3xgap.js   # classes 2510, xgapFail 0, badCfg 0
 MMAX=1000000 node scripts/k3xgap2.js # Dx values all multiples of 3
+MMAX=10000000 node scripts/k3endpt.js # 20434 classes, shape31 zero, dyMinAt0
 ```
 
 ## エピステミック状態
