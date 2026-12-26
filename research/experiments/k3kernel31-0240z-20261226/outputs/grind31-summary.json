@@ -1,0 +1,22 @@
+{
+  "kernel": "B3 (3,1): z=-2, D_x=3, D_y=1, odd-band k=3 type d classes",
+  "reduction": "XGAP-SPLIT (K3322): D_x=3 => split (3,0)/(0,3) => x-distance-3 pair (R-gap 9) => Q3-C q0=3 => AO M in {p^2q,p^5} => TYPE-LEM (K3321) p^5 and p=1 mod 3 excluded => M=p^2q, p=2 mod 3 (alpha=beta+d in {1,3,9} or alpha+beta in {3,9}), q=1 mod 3",
+  "shape_condition": "D_y=1 iff S_third = min(S_p,S_q)+3 (third-of-roles point's S exceeds the smaller role-S by exactly 3)",
+  "bounded_grind": {
+    "BMAX": 1195691,
+    "d1": {"elapsed_s": 109.2, "abTested": 1195694, "solves": 63293952, "integrality": 520, "domain": 32, "type": 8, "rmod3": 8, "sigmaCons": 4, "absCons": 4, "qprime": 4, "shape": 0, "survivors": 0},
+    "d3": {"elapsed_s": 215.0, "abTested": 1195694, "solves": 127036416, "survivors": 0},
+    "d9": {"elapsed_s": 210.6, "abTested": 1195694, "solves": 126669312, "survivors": 0}
+  },
+  "dependent_lines": {
+    "note": "superset check: no shape condition applied; emptiness closes (3,1) a fortiori",
+    "zt": -6,
+    "feasible": 144,
+    "skipped_invalid_alpha_beta": 80,
+    "lines_empty": 64,
+    "lines_with_passing_points": 0,
+    "TB": 150000
+  },
+  "numeric_check": "E-ENDPT (K3322 addendum): 0 occurrences of (z=-2,Dx=3,Dy=1) among 20,434 classes M<=1e7",
+  "conclusion": "B3 (3,1) shape universally excluded for odd-band k=3 type d classes. Remaining K3-RED bad shapes: B1 (0,1..4) / B2 (0,1..3) / B3 (0,1) endpoint shapes (D_x=0) + even band."
+}
