@@ -1,0 +1,21 @@
+{
+ "tag": "partial_a23_asis",
+ "mode": "partial",
+ "a": 23,
+ "hint": "scratch/trade-below24-round8/a24_hint.json",
+ "hint_mode": "asis",
+ "hint_a": 24,
+ "sym": null,
+ "workers": 8,
+ "time_limit": 600.0,
+ "seed": 1,
+ "status": "UNKNOWN",
+ "solve_walltime_logged_s": 600.316,
+ "conflicts": 967755,
+ "branches": 2180215,
+ "propagations": 173021205,
+ "restarts": 1496,
+ "note": "Reconstructed from runs/partial_a23_asis.json.log; solver returned UNKNOWN with no feasible solution. Wrapper script bug called solver.Value on UNKNOWN and exited before writing JSON (fixed for later runs); this is not a solver failure. stdout empty due Tee/exit handling.",
+ "log": "scratch/trade-below24-round8\\runs/partial_a23_asis.json.log",
+ "log_mtime": "2026-12-26T15:40:13.460226"
+}

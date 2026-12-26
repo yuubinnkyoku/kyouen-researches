@@ -1,0 +1,44 @@
+{
+ "args": {
+  "orient": "A",
+  "kold": 69,
+  "knew": 66,
+  "trials": 4,
+  "time": 20.0,
+  "workers": 4,
+  "seed0": 1,
+  "restarts_per_trial": 1,
+  "out": "scratch/a24-ext2-round8/lns_A_full.solution.json",
+  "log": "scratch/a24-ext2-round8/lns_A_full.log"
+ },
+ "results": [
+  {
+   "trial": 0,
+   "status": "INFEASIBLE",
+   "wall": 0.0056582,
+   "kold": 69,
+   "knew": 66
+  },
+  {
+   "trial": 1,
+   "status": "INFEASIBLE",
+   "wall": 0.0010177,
+   "kold": 69,
+   "knew": 66
+  },
+  {
+   "trial": 2,
+   "status": "INFEASIBLE",
+   "wall": 0.0012161000000000001,
+   "kold": 69,
+   "knew": 66
+  },
+  {
+   "trial": 3,
+   "status": "INFEASIBLE",
+   "wall": 0.0010688,
+   "kold": 69,
+   "knew": 66
+  }
+ ]
+}

@@ -78,3 +78,19 @@ wplane座標から交差ヒストグラム・3トレード・部分spread性・�
 既知catalog14,162個の全対交差最大はp5-p5の175、次にp3_01-p3_01の172で、
 175超は0。よってcatalog差からa<25のトレードはない。
 詳細は `w37-small-trades-round7-20261226/README.md` と `REPORT.md`。
+
+## Round8追記: 第二のa24と支持剛性
+
+- 部分spread型専用CP-SAT（各点ΣP≤1、p0=1、a24 hint、8workers600秒）が
+  **別の第二a24**を発見: objective48、best_bound30.0。
+  明示A,Rは `output/a24_second_trade.json`。独立検証で両辺部分spread・
+  同じ192点を各1回・二部グラフ24+24 8正則192辺単一成分 ⇒ 既約。
+- 第一・第二各a24のsupport U=A∪R（192点を各2回）について、Uに完全に含まれる
+  直線だけを使う24直線partial-spread分解をexact-cover全数列挙。
+  第一は候補48本・解2個、第二は候補54本・解2個で、どちらもA,R以外の第三分解なし。
+  `output/a24_{first,second}_decompositions.json`。
+- 既知14,162 m4 coverの高交差≥170全2,900対の差を点共有成分に分解すると
+  成分サイズ25,28,29,30のみで24未満0。catalog差から小トレードなし。
+- a23 partial/general CP-SATは各600秒UNKNOWN、a24のm4拡張は限定LNS
+  INFEASIBLE/大域UNKNOWN・局所探索E0なし（K3392）。
+  一般a14..23、部分spread型a15..23は依然未決。

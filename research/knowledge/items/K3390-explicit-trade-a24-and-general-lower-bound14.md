@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新。全トレード対象のCP-SAT双対下界27（目的値2aは偶数）⇒一般a≥14、部分spread型に限れば三重点数え上げでa≥15。既知14,162 m4 coverで適用可能0、片側固定m4再探索はUNKNOWN"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。全トレード対象のCP-SAT双対下界27（目的値2aは偶数）⇒一般a≥14、部分spread型に限れば三重点数え上げでa≥15。既知14,162 m4 coverで適用可能0、片側固定m4再探索・a23探索はUNKNOWN"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -55,6 +55,18 @@ artifacts:
 - path: research/experiments/w37-small-trades-round7-20261226/REPORT.md
   role: source
   note: "workerの幾何解析（分離可能トレードの条件、三重点共通transversal分布、a8不可能）、CP-SAT追加run、主張の限定と修正履歴"
+- path: research/experiments/w37-trades25-20261226/output/a24_second_trade.json
+  role: certificate
+  note: "round8に別の専用CP-SATが得た第二のa24トレード。A,R相異なる24直線、同じ192点を各1回、二部グラフ24+24・8正則192辺単一成分で既約。incidence {0:208,1:192}"
+- path: research/experiments/w37-trades25-20261226/output/a24_first_decompositions.json
+  role: certificate
+  note: "第一a24のsupport Uに完全に含まれる直線は48本=A∪Rのみ、Uの24直線partial-spread分解はA,Rの2解だけ（exact cover全数）"
+- path: research/experiments/w37-trades25-20261226/output/a24_second_decompositions.json
+  role: certificate
+  note: "第二a24ではU内候補54本だが完全分解はA,Rの2解だけ。よって両a24は支持U内でrigid"
+- path: research/experiments/w37-trade-below24-round8-20261226/REPORT.md
+  role: source
+  note: "round8のa23固定partial-spread/general CP-SAT600秒UNKNOWN、既知差等の有界記録"
 scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、全トレードに対するCP-SAT下界a≥14、部分spread型に限る組合せ下界a≥15を主張。一般a=14..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。CP-SAT下界はソルバ報告で独立DRAT証明ではない。"
 evidence: |
   **(1) シード付き自由CP-SATがa=24を発見**
@@ -123,6 +135,37 @@ evidence: |
   片側を強制したm4 cover探索（R⊂C,A∩C=∅ と A⊂C,R∩C=∅、各16workers180秒）は
   両方UNKNOWNで新coverなし。a24印加から新しい/非対称m4やsplittable coverはまだ
   得られていない。catalog閉集合の分割不能性・2-cover非存在も不変。
+
+  **(6) round8追記: 第二のa24、支持内の剛性、a23探索と拡張探索の有界負**
+  - rootは部分spread型専用CP-SAT（各点ΣP≤1、p0=1、a24 hint、8workers600.15秒）で
+    **別のa24トレード**を発見: objective48、best_bound30.0。
+    A=[0,77,83,94,100,117,122,153,199,234,246,269,280,282,288,300,305,313,346,352,
+    374,379,389,399]、R=[3,14,15,25,35,40,43,56,72,84,97,118,124,232,272,275,281,
+    294,306,312,351,378,382,387]。相異なる第一a24と同様、両辺部分spread・同じ192点
+    各1回・incidence `{0:208,1:192}`・二部グラフ24+24 8正則192辺**単一連結成分**
+    ⇒ 既約。`a24_second_trade.json`。下界30.0は偶数目的へ丸め2a≥30→部分spread型
+    a≥15で既に幾何定理と一致。
+  - **a24の支持剛性（DeepSeek rank1の計算）**: U=A∪Rは192点を各2回覆う。
+    Uに完全に含まれる直線を全列挙し、それを24本でUの完全被覆（各点1回）にする
+    exact-coverを全数解列挙。第一a24: 候補線はちょうど48本（A∪Rのみ）、解はA,Rの
+    2個だけ。第二a24: 候補線54本だが解はA,Rの2個だけ。**双方とも支持Uを別の
+    24直線partial-spreadへ分解できず、支持内に第三分解・より小さいトレードはない**。
+  - **既知m4 cover差の全成分分解（Muse rank3の計算）**: 14,162 coverの高交差≥170
+    全2,900対を点共有二部グラフで連結成分分解。全成分サイズは25が106、28が148、
+    29が2,332、30が314のみで**24未満の成分0**。高交差外も最大交差175で差の片側
+    ≥25。よって既知catalogの差からa<25トレードは出ず、最小差成分は既存a25、
+    次に第二a24独立証人。a24未満の新トレードはcatalog差からは得られない。
+  - **a23以下の探索**: fixed a=23 partial-spread CP-SAT8workers600.3秒 UNKNOWN
+    （967,755 conflicts、2,180,215 branches）、general a=23同600.3秒 UNKNOWN
+    （11,222 conflicts、2,827,889 branches）、feasible witnessなし。a15..22は未実行。
+    一般a14..23・部分spread型a15..23は依然未決。CP-SAT下界30は弱くUNKNOWNは非存在
+    証拠でない。workerの空min-mode誤結果は隔離・不使用。
+  - **a24をm4へ拡張する試み**: 既知catalogの最近接seed（p5 idx116: |C∩R|20・
+    禁止A3本含有、p3_01 idx2024: |C∩A|21・禁止R3本含有）からの最小編集C0を
+    作り、強制x_R=1/x_A=0のCP-SATをseed/C0 hintで各300秒16workers実行するも
+    両方向ともUNKNOWN・incumbentなし。LNS部分問題も限定的なINFEASIBLE/
+    未完了に留まり、新m4 coverは未発見。m4 catalogの最大重なりはR20/24,A21/24で
+    完全包含0。強制側の非存在は証明されていない。
 ---
 
 ## 要約
