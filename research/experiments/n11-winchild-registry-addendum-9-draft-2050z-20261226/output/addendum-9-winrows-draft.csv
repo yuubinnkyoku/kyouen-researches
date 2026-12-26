@@ -1,0 +1,30 @@
+kid,battery_class,verdict,cap,gate_nodes,third_nodes,legal,serves_classes,closure_commit,verification_level,notes
+198915,8910,WIN(1),15M,6498284,7590846,98,{5947;8910},9dae3cf2,commit-message,cross-host xcheck 52cfb24c+5b2b85be node-exact; ttHits 4010319 ttOv 3397058; first WIN witness both classes
+321506,9244,WIN(1),15M,13556779,INDET@15M-esc,,{9244;13811},36ccfd0e,commit-message,cross-host xcheck 4d76fc30 node-exact; second WIN witness for 13811 after 221274 (2250z)
+323909,9463,WIN(1),30M,15320492,18655895,92,{9463;13080},d4a9825d,commit-message,first WIN witness both classes
+199163,9492,WIN(1),15M,6054874,7155224,102,{9492;6532},f57bd59a,commit-message,first WIN witness both classes
+405812,11689,WIN(1),30M,21157387,25602350,100,{11689},fee3a71d,commit-message,single-service
+414320,12225,WIN(1),15M,11865777,14033081,88,{12225;13080},4af5e855,commit-message,second WIN witness for 13080
+414415,12253,WIN(1),30M,16274939,19193240,88,{12253;12549},84c94bf0,commit-message,first WIN witness both classes
+56097,7626,WIN(1),see-kit,see-kit,see-kit,,{7626},f3f99523,commit-message,47/62 closure; cross-host xcheck b9716981; 274934 INDET@30M supplement addenda 2140z-2240z
+396906,11309,WIN(1),15M,4181300,4794080,78,{11309},bc682047,commit-message,21/62 closure 41 unmeasured (completeness not claimed)
+321936,13170,WIN(1),15M,see-kit,see-kit,,{9274;13170},3706d5b6,commit-message,cross-host xcheck 0f33f9e9 node-exact; first WIN witness both classes
+199727,14204,WIN(1),15M,see-kit,see-kit,,{5343;14204},fce0f2e2,commit-message,first WIN witness both classes
+53162,10502,WIN(1),30M-battery,see-kit,see-kit,,{10502},b329ab7e,commit-message,cross-battery raw audit addendum-23 (4e8a671a) verified; 56/62 closure
+218867,6126,WIN(1),15M,see-kit,see-kit,,{6126},b9e556fa,commit-message,36/62 closure; 207215 INDET-at-30M
+471057,14497,WIN(1),15M-battery,see-kit,see-kit,,{14497},6fd26551,commit-message,59/62 closure; first WIN witness for 14497
+287074,14693,WIN(1),15M,8435964,9913510,,{7948;14693},8e32689c,commit-message,pair-identical; first WIN witness both classes
+145020,14788,WIN(1),60M,39004800,46936329,,{14788},1983a798,commit-message,gate60 4/4 node-exact; A60/B60 pair-identical; 13/62 closure
+500383,14950,WIN(1),15M,5592677,6576564,86,{14950;34796},db555d6f,commit-message,4/62 stop-first-win; first WIN witness 34796
+505766,15052,WIN(1),15M,5878861,6904346,92,{15052;17103},8374b9d7,commit-message,7/62 stop-first-win; first WIN witness 17103
+514033,15246,WIN(1),15M,6620495,7429411,90,{15246;16982},5a7550ff,commit-message,3/62; first WIN witness 16982
+529373,15666,WIN(1),15M,6809172,8081877,100,{15666;30158},6acdf638,verbatim-CSV,2045z kit win-kid-evidence verbatim; REMAINING-QUEUE citation candidate for 30158 (rank 199)
+529355,15666+17113,WIN(1),15M,10487122,12379707,102,{15666;17113},6acdf638+49624962,commit-message,same-engine cross-kit record: measured in BOTH batteries node-matching
+532041,15750,WIN(1),15M,6561837,7547997,86,{15750;32858},15265f02,commit-message,6/62; first WIN witness 32858
+546740,16562,WIN(1),15M,2928773,3404468,94,{16562;34297},3d218b2a,commit-message,3/62 two-WIN closure; first WIN witness 34297
+554782,16562,WIN(1),15M,3459090,4038385,90,{16562;34545},3d218b2a,commit-message,first WIN witness 34545
+556418,17081,WIN(1),15M+30M-esc,14310761,17319139,104,{17081;30613},8a6840a6,verbatim-CSV,2045z kit verbatim; REMAINING-QUEUE citation candidate for 30613 (rank 202)
+562542,17081,WIN(1),15M,6147244,7263745,,{17081;31157},8a6840a6,commit-message,first WIN witness 31157
+562551,17081,WIN(1),15M,6091602,7186673,,{17081;31542},8a6840a6,commit-message,launch-race completion; first WIN witness 31542
+562616,17093,WIN(1),15M,3865675,4450326,,{17093;32858},6e620286,commit-message,second WIN witness for 32858 (with 532041)
+556378,20111,WIN(1),15M,5612674,6569309,98,{17004;20111},8df6bbe8,verbatim-CSV+data-audit,2100z closure xcheck kit 18dd8d9f 16/16 PASS; first WIN witness 17004
