@@ -4,15 +4,15 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 693,
-  "resolvedLoss2": 678,
+  "doneKeysAudited": 695,
+  "resolvedLoss2": 680,
   "indetAt30M": 6,
   "fail": 0,
   "k18calKitsPass": 19,
-  "k18calGateRows": 306,
-  "k18calThirdRows": 153,
+  "k18calGateRows": 308,
+  "k18calThirdRows": 154,
   "win1": 8,
-  "uniqueDoneKeys": 685,
+  "uniqueDoneKeys": 687,
   "dupKeyPairs": 8
  },
  "findings": [
@@ -6850,50 +6850,10 @@
    ]
   },
   "n11-14791-battery-0300z-20261226": {
-   "done": 24,
-   "pass": 24,
+   "done": 26,
+   "pass": 26,
    "sliceMissing": [],
    "keys": [
-    {
-     "k": "252032",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 5008420,
-     "tn": 5884296,
-     "ta": 15000000,
-     "l": 108,
-     "f": "addendum-37"
-    },
-    {
-     "k": "350133",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 5120219,
-     "tn": 6029228,
-     "ta": 15000000,
-     "l": 108,
-     "f": "addendum-37"
-    },
-    {
-     "k": "339267",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 3432935,
-     "tn": 3938507,
-     "ta": 15000000,
-     "l": 96,
-     "f": "addendum-37"
-    },
-    {
-     "k": "427888",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 6017528,
-     "tn": 7012962,
-     "ta": 15000000,
-     "l": 92,
-     "f": "addendum-37"
-    },
     {
      "k": "132553",
      "cap": 15000000,
@@ -6915,26 +6875,6 @@
      "f": "addendum-38"
     },
     {
-     "k": "493384",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 5058859,
-     "tn": 5902313,
-     "ta": 15000000,
-     "l": 88,
-     "f": "addendum-38"
-    },
-    {
-     "k": "492979",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 6200201,
-     "tn": 7278950,
-     "ta": 15000000,
-     "l": 114,
-     "f": "addendum-39"
-    },
-    {
      "k": "240247",
      "cap": 30000000,
      "res": 2,
@@ -6945,53 +6885,73 @@
      "f": "battery30,addendum-39"
     },
     {
-     "k": "491687",
+     "k": "252032",
      "cap": 15000000,
      "res": 2,
-     "gn": 6264063,
-     "tn": 7387412,
+     "gn": 5008420,
+     "tn": 5884296,
      "ta": 15000000,
-     "l": 115,
-     "f": "addendum-39"
+     "l": 108,
+     "f": "addendum-37"
     },
     {
-     "k": "489102",
+     "k": "339267",
      "cap": 15000000,
      "res": 2,
-     "gn": 4465265,
-     "tn": 5221478,
+     "gn": 3432935,
+     "tn": 3938507,
+     "ta": 15000000,
+     "l": 96,
+     "f": "addendum-37"
+    },
+    {
+     "k": "350133",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5120219,
+     "tn": 6029228,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-37"
+    },
+    {
+     "k": "384560",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5130903,
+     "tn": 6025324,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-42"
+    },
+    {
+     "k": "418324",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5000801,
+     "tn": 5858738,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-41"
+    },
+    {
+     "k": "427888",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6017528,
+     "tn": 7012962,
+     "ta": 15000000,
+     "l": 92,
+     "f": "addendum-37"
+    },
+    {
+     "k": "439188",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6285474,
+     "tn": 7458472,
      "ta": 15000000,
      "l": 107,
-     "f": "addendum-39"
-    },
-    {
-     "k": "484673",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 6018003,
-     "tn": 7087497,
-     "ta": 15000000,
-     "l": 115,
-     "f": "addendum-40"
-    },
-    {
-     "k": "467444",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 5727689,
-     "tn": 6693117,
-     "ta": 15000000,
-     "l": 107,
-     "f": "addendum-40"
-    },
-    {
-     "k": "477765",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 4658200,
-     "tn": 5416138,
-     "ta": 15000000,
-     "l": 111,
      "f": "addendum-40"
     },
     {
@@ -7005,44 +6965,14 @@
      "f": "addendum-40"
     },
     {
-     "k": "439188",
+     "k": "467444",
      "cap": 15000000,
      "res": 2,
-     "gn": 6285474,
-     "tn": 7458472,
+     "gn": 5727689,
+     "tn": 6693117,
      "ta": 15000000,
      "l": 107,
      "f": "addendum-40"
-    },
-    {
-     "k": "418324",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 5000801,
-     "tn": 5858738,
-     "ta": 15000000,
-     "l": 109,
-     "f": "addendum-41"
-    },
-    {
-     "k": "493409",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 4371741,
-     "tn": 5096039,
-     "ta": 15000000,
-     "l": 106,
-     "f": "addendum-41"
-    },
-    {
-     "k": "384560",
-     "cap": 15000000,
-     "res": 2,
-     "gn": 5130903,
-     "tn": 6025324,
-     "ta": 15000000,
-     "l": 114,
-     "f": "addendum-42"
     },
     {
      "k": "468183",
@@ -7055,6 +6985,46 @@
      "f": "addendum-42"
     },
     {
+     "k": "470411",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6007750,
+     "tn": 7059793,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-44"
+    },
+    {
+     "k": "477765",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4658200,
+     "tn": 5416138,
+     "ta": 15000000,
+     "l": 111,
+     "f": "addendum-40"
+    },
+    {
+     "k": "479298",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5654213,
+     "tn": 6655306,
+     "ta": 15000000,
+     "l": 95,
+     "f": "addendum-44"
+    },
+    {
+     "k": "484673",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6018003,
+     "tn": 7087497,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-40"
+    },
+    {
      "k": "485743",
      "cap": 15000000,
      "res": 2,
@@ -7063,6 +7033,16 @@
      "ta": 15000000,
      "l": 108,
      "f": "addendum-42"
+    },
+    {
+     "k": "489102",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4465265,
+     "tn": 5221478,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-39"
     },
     {
      "k": "489758",
@@ -7075,6 +7055,16 @@
      "f": "addendum-42"
     },
     {
+     "k": "491687",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6264063,
+     "tn": 7387412,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-39"
+    },
+    {
      "k": "492042",
      "cap": 15000000,
      "res": 2,
@@ -7085,6 +7075,16 @@
      "f": "addendum-42"
     },
     {
+     "k": "492979",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6200201,
+     "tn": 7278950,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-39"
+    },
+    {
      "k": "493113",
      "cap": 15000000,
      "res": 2,
@@ -7093,6 +7093,26 @@
      "ta": 15000000,
      "l": 114,
      "f": "addendum-42"
+    },
+    {
+     "k": "493384",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5058859,
+     "tn": 5902313,
+     "ta": 15000000,
+     "l": 88,
+     "f": "addendum-38"
+    },
+    {
+     "k": "493409",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4371741,
+     "tn": 5096039,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-41"
     }
    ]
   },

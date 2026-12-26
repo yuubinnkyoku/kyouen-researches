@@ -1624,3 +1624,26 @@ run by the 2030z long-lane session. No new measurements; audit only.
   unique / 676 -> 678 LOSS(2) + 8 WIN(1) + 6 INDET-at-30M, 0 FAIL;
   dupKeyPairs 8 unchanged.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-44 (0640z, 2026-12-26)
+
+- 2 new keys audited 2/2 PASS 0 FAIL (14791 ck17, 0640z takeover #1):
+  479298 LOSS(2) @15M standard (gate 4/4 node-exact 5,654,213 @15M,
+  third A/B pair-identical 6,655,306 clean, legal 95); 470411 LOSS(2)
+  @15M standard (gate 4/4 node-exact 6,007,750 @15M, third A/B
+  pair-identical 7,059,793 clean, legal 113). Method: kit fixed audit
+  (audit_14791.py) 26/26 PASS on the takeover-bridged kit whose 135
+  files are git-blob-sha1 verified against main, plus fetch-back
+  blob verification of the newly published ck17 raws (11/11 exact).
+- Both keys new to the ledger (dup check vs 693 records: 0 hits);
+  dupKeyPairs unchanged at 8.
+- k18cal census: 308 gate / 154 third rows (the 14791 takeover #1
+  START bracket 07:44:11Z added 2 gate + 1 third, pin-exact: gate
+  `replay,0,5,88,0,15000000,2,2794769`, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Ledger: 14791 24 -> 26; totals 693 -> 695 records / 685 -> 687
+  unique / 678 -> 680 LOSS(2) + 8 WIN(1) + 6 INDET-at-30M, 0 FAIL.
+- 14791 battery status at audit time (observation only): 26/62
+  measured, runner r01 active (0640z takeover #1, 458438 + 442687
+  in flight), 0 WIN, 0 INDET rows so far.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
