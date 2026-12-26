@@ -1,30 +1,34 @@
 ---
 id: K3476
-title: "a=20 incidence trade nonpartial: 一般化Gamma-degree/class-count compact CP-SATが70 patterns×5 H8 reps=350/350 INFEASIBLE（solve0.147–64.559秒、driver wall740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational・nonpartial下界a≥21 conditional。但しpartial-spread a20はUNKNOWN open（round22にP0,N1,N13,N19のWLOG正規化を群位数で厳密化しCP-SAT/CaDiCaL a24正control合格もa20はUNKNOWN、round22 K3478でa21 nonpartial630負→nonpartial下界a≥22 conditional）のためgeneral all-trade下界はa≥20のまま"
+title: "a=20 incidence trade nonpartial: 一般化compact CP-SAT70 patterns×5=350/350 INFEASIBLE（solve0.147–64.559秒、driver740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational。Round23 K3482がnormalized exact backtrackingでpartial-spread a20も全16,807 tuples exhaustive computationalに消去→a20 trade不存在conditional computational・general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22消去済、a23未探索）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
 aliases:
 - all350 compact normalized a20 nonpartial trade cases infeasible
 - a20 nonpartial trades excluded conditional computationally
-- conditional nonpartial trade lower bound a>=21 but partial a20 open
+- conditional a20 trade nonexistent after exhaustive partial-spread exclusion and compact nonpartial exclusion
+- conditional general all-trade lower bound a>=21 with partial a21/a22 open
 relations:
 - type: depends_on
   target: K3473
   note: "round19のa19 compact35×5=175負の一般化。a20はOTHER18,maxdegree5,edgesum6,S4..8→70patterns×5=350負。a19同様H8還元・audit・CP-SAT依存"
 - type: depends_on
   target: K3390
-  note: "a≤23 k≤2、a20 nonpartial n2≤14 tracked pattern_bounds。partial a20 n2=0はround9 partial_a20/partialL_a20両UNKNOWNで本項も未解決"
+  note: "a≤23 k≤2、a20 nonpartial n2≤14 tracked pattern_bounds。partial a20 n2=0はround9 UNKNOWNだったがround23 K3482 normalized exact backtracking全16,807 tuplesでexhaustive computationalに消去。本項nonpartial負と合わせa20不存在conditional computational"
 - type: related
   target: K3474
   note: "同じround21の独立進展: balanced C8/C4新2cover探索は全負。trade nonpartial下界前進は非対称2cover/Y0非存在を意味しない"
 - type: related
+  target: K3482
+  note: "round23 normalized exact backtrackingがpartial-spread a20を全16,807 tuplesで消去。本項nonpartial a20消去と合わせa20 trade不存在conditional computational、general下界a≥21 conditionalへ更新"
+- type: related
   target: K3478
-  note: "round22 a21 nonpartial compact126×5=630/630 INFEASIBLE。a20 nonpartial350負と合わせnonpartial下界a≥22 conditional、partial a20/a21 openのためgeneralはa≥20のまま"
+  note: "round22 a21 nonpartial compact126×5=630/630 INFEASIBLE。a20 nonpartial350負と合わせnonpartial下界a≥22 conditional。round23 K3482のpartial a20消去と合わせgeneral下界a≥21 conditionalへ更新（partial a21/a22 open）"
 artifacts:
 - path: research/experiments/w37-a20-trade-round21-20261227/output/results_summary.json
   role: certificate
-  note: "全集約: a20 350/350 INFEASIBLE exact CP-SAT、audit/regression、timings、partial open・general lower≥20・nonpartial lower≥21 conditional"
+  note: "全集約: a20 350/350 INFEASIBLE exact CP-SAT、audit/regression、timings、round21 artifact当時のpartial open・general lower≥20・nonpartial lower≥21 conditional（現statusはK3482でpartial a20消去済）"
 - path: research/experiments/w37-a20-trade-round21-20261227/output/a20/cpsat/c120_w1_p8_summary.json
   role: certificate
   note: "350 cases全INFEASIBLE、driver wall740.56秒、FOUND0"
@@ -82,7 +86,7 @@ artifacts:
 - path: research/experiments/w37-kernel-weight-round23-20261227/cnf_model.py
   role: solver
   note: "direct shared-threshold11592vars306674clausesとtotalizer+reverse29192vars177874clausesの正しいCNF builder/decoder"
-scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/round22ともUNKNOWN（4 encodings/flag-normalized含む）でOPEN。Round23 verified signed-kernel CNFもS40 UNKNOWNで新下界なし。よってnonpartial a≥21（round22 K3478 a21負・round23 K3480 a22負と合わせnonpartial a≥23）conditional、general all-trade下界はa≥20のまま。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
+scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/22 CP-SAT UNKNOWNだったが、round23 K3482がnormalized exact backtracking全16,807 tuples found0でexhaustive computationalに消去（custom C++・到達不能bug argument＋affected全再実行・a24正control、formal proof/第二実装なし）。よってa20全体不存在conditional computational→general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22はK3476/K3478/K3480で消去、a23未探索）。nonpartial下界はa≥23 conditional。Round23 verified signed-kernel CNF S40 UNKNOWNは新下界なし。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) a20への一般化とaudit/回帰**
   Round19 compact a19 scriptsを一般化。a≤23 k_p≤2、H8 normalization同じ。
@@ -121,7 +125,7 @@ evidence: |
   上記正常JSON350を得た。Crash attemptは結果に不使用。rootも独立一般化実装で
   抽出scriptのaudit350とsmoke D1111_23 INFEASIBLE solve15.575秒を確認。
 
-  **(3) 帰結・partial a20はOPEN**
+  **(3) round21時点の帰結・partial a20は当時OPEN（後にK3482で消去）**
   Round9 partial n2=0: `partial_a20` UNKNOWN90秒、`partialL_a20` UNKNOWN180秒。
   Round21 direct `partial_a20`を2 encodingで再試行:
   - round9原encoding w8/450秒: UNKNOWN solve450.282、conflicts526,075、
@@ -129,7 +133,7 @@ evidence: |
   - round21 channel+implied Boolean coverage model w4/360秒: UNKNOWN solve360.282、
     conflicts744、branches170,451。Returned a24 partial hint positive controlは
     OPTIMAL1.86秒0conflicts・valid（hist{0:208,1:192}）。
-  いずれもtime limit UNKNOWNで負証拠でない。よって **a20 partial-spreadは未決**。
+  いずれもtime limit UNKNOWNで負証拠でない。よってround21時点で **a20 partial-spreadは未決**（後にround23 K3482で消去）。
   **(round22追記)** Worker partial-a20-satがWLOG正規化を厳密化。
   明示symplectic transvection 5本の生成群|G|=138,297,600（Sp index2）で
   line orbit400、ordered intersecting pair orbit22400=400×56。よって
@@ -151,7 +155,7 @@ evidence: |
   Time limit UNKNOWNで負でない。Round22独立 signed-kernel support≤40試行も
   CP-SAT v1/v2・HiGHS time limit・fixed CaDiCaL unfinishedで新boundsなし。
   不正totalizer prototypeが出したsupport1のbogus SATはverifyで即棄却・削除、
-  証拠不使用。よってpartial a20は依然OPEN、general下界a≥20のまま。
+  証拠不使用。よってround22時点でもpartial a20は依然OPEN、当時のgeneral下界a≥20のまま（後にround23 K3482で消去、下記追記）。
   Tracked `w37-partial-a20-norm-round22-20261227`0.12MB、
   `w37-partial-backtrack-round22-20261227`0.04MB（無効結果なし）。
   **(round23追記)** Worker kernel-weight23がsigned ternary kernel support≤40の
@@ -173,29 +177,41 @@ evidence: |
   - CaDiCaL195 proof-enabled2arms: solve中rc1でterminal result/proofなし
     （NO_RESULT_NATIVE_EXIT、有効timeoutとして主張しない）
   SAT witnessなし・UNSAT proofなし、**S40はUNKNOWNで新rigorous lower boundなし**。
-  Partial a20の存在・非存在は未決のまま。Encoding/controlsは今後の再挑戦資産。
+  Round23前半時点ではPartial a20未決。Encoding/controlsは今後の再挑戦資産。
   tracked `w37-kernel-weight-round23-20261227`0.07MB scripts/unit results/
   controls/portfolio summary/logs。
-  A20 nonpartial350負 ⇒ **a20 nonpartial不存在conditional computational**、
-  **nonpartial trade下界a≥21 conditional**。しかし
-  **全trade lower bound computationalはa≥20のまま**（partial a20が残る）。
-  一般open a20（partialのみ）・a21..23、partial open a20..23。厳密a≥15不変。
-  a21 compactはauditのみでsolver未実行。Direct full400 a20は未実行。
-  DRAT/独立SAT engine crosscheckなし。新2cover・固定Y0非存在を意味しない。
+  **(round23後半追記) K3482: partial-spread a20もexhaustive backtrackingで消去**
+  Worker partial-backtrack23がround22正規化P0=line0,N1,N13,N19の下、残り5本の
+  N交差lineを7^5=16,807 tuples全数探索。合計C-DFS nodes13,200,615,552、
+  C-covers54,306(k16:126,k18:8820,k19:45360)、completion tries54,306、
+  D-leaves161,532、exactCoverN calls0、capped0、found0。Custom C++の
+  exact backtrackingでearly rejectのみ到達、a24 positive controlは同一engine
+  parameterised版で実valid trade tuple7890を発見・独立verify。Bug監査で
+  exactCoverN pointer bug未到達(exactCalls0)・dmask未初期化影響の全1,890 tuples
+  を完全fixed binaryで再実行しDleaves増加を確認したsound mix certificate。
+  詳細は新K3482。これにより **partial-spread a20不存在exhaustive computational**、
+  本項nonpartial a20負と合わせ **a20 trade不存在conditional computational→
+  general all-trade computational lower bound a≥21 conditional**。
+  Nonpartial a≤22はK3476/K3478/K3480で消去済、partial a≤20はround9・K3482で
+  消去済。一般open a21..23はa21/a22はpartial型のみ・a23は両型未探索。
+  Partial-spread open a21..23。厳密a≥15不変。Direct full400 a20は未実行。
+  DRAT/独立SAT engine/formal proofなし。新2cover・固定Y0非存在は意味しない。
 ---
 
 ## 要約
 
-a19のcompact pattern還元をa20へ一般化しました。一般class-count式
-`none=a−12−S`、次数≤5、隣接和≤6、S=4..8から **70 patterns×5 reps=350ケース**。
-独立audit・a18/a19回帰一致を経て、OR-Tools CP-SATは **350/350 INFEASIBLE**
-（solve最大64.559秒、driver wall740.56秒、timeout0）。round9 partial a20既知UNKNOWNに
-加えround21も2 encodingsでUNKNOWN、round22は群位数で証明した強いWLOG正規化
-P0,N1,N13,N19の下でもnormalized CP-SAT full/channel両方UNKNOWNだったため
-partial-spread a20は依然OPENです。Round22 K3478ではa21 nonpartial630/630負により
-nonpartial下界はa≥22 conditionalへ前進しましたが、general all-trade下界は
-partial a20/a21のためa≥20のままです。不正なsigned-kernel SAT prototypeは
-独立検証で棄却・証拠不使用です。
-したがって **a20 nonpartial tradeはconditional computationalに不存在**、
-**nonpartial下界a≥21 conditional**ですが、**全trade下界はa≥20のまま**です。
-DRAT・direct full400 a20・a21 solverは未実施で、新2cover/Y0非存在は意味しません。
+a20 nonpartialを一般化compact還元（70 patterns×5=350）へ載せ、OR-Tools CP-SATは
+**350/350 INFEASIBLE**（solve最大64.559秒、driver wall740.56秒、timeout0、audit合格）。
+Round21時点ではpartial-spread a20がOPENでしたが、round23 K3482がround22の
+厳密WLOG正規化P0,N1,N13,N19の下で残り7^5=16,807 crosser tuplesをexact C++
+backtrackingで全数探索しfound0（nodes13.20B、C-covers54,306、D-leaves161,532、
+capped0）。Bug影響1,890 tuplesは完全fixed binaryで再実行し、a24正controlで
+engine発見能を確認しました。
+
+これにより **partial-spread a20もexhaustive computationalに不存在**。
+本項nonpartial消去と合わせ **a20 trade不存在conditional computational→
+general all-trade computational下界a≥21 conditional**へ前進しました。
+Nonpartial a≤22は全消去済、partial a≤20も消去済なので、openはa21/a22の
+partial-spread型とa23（nonpartial/partial両方）。nonpartial限定下界はa≥23 conditional。
+Custom C++ exhaustive/CP-SAT status依存でDRAT・formal proof・第二独立実装なし、
+厳密a≥15不変、新2cover/Y0非存在は意味しません。
