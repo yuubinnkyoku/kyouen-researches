@@ -6,6 +6,11 @@
   **1740Z 追加**: BAND-GCD-REDUCE（共通素数の quartic 局所化）・
   EXACT-PAIR・BAND-GCD-COMPOSITE・PELL-K-SPLIT・
   gcd(q₀,q₁) > 1 の非空虚 104 実例・Pell 末尾 HMAX = 10⁴⁵ 延伸。
+  **1820Z 追加**: 帯メンバー 42（h ≈ 2.10×10⁶³・p は Pocklington
+  証明済み素数）の全 102,878 候補 census で **{q,q'} 危険形 21 件を
+  初発見**（K3473・PRP 条件付き反例候補・R = 12 = 4R(Q) ちょうど）・
+  メンバー 1..46 の p-素数スキャン（p-prime は {1,3,15,42} のみ）・
+  QR 局所構造による素数過剰の定量的説明。
 - 前段: K3469（RICHNESS-FLOOR）・K3470（SHARED-SOURCE）・K3471（GAUSS-PAIR）。
   本 kit は **K3470 未解決 (2)「Q = p² 帯での R ≥ 16」** に直接攻撃する。
 - 入力: 出版済み sharedsource-1545z-20261226/scripts/ の lib-extra.js
@@ -239,6 +244,69 @@ R ≥ 16 の判定には影響しない。）
   4, 120, 4060, 137904, 4684660, 159140520）+ 偶数 m の負の
   コントロール（x₅−1 = 4·P₂·P₃ = 40）、全一致。
 
+## 1820Z 追加結果（K3473 QQ-FIRST・メンバー 42 の {q,q'} 初出現）
+
+19. **QQ-FIRST（有限計算・メンバー 42）**: 帯メンバー 42
+    （h = 2096425627751569850983773176133729634382949991742476812634833239
+    ≈ 2.10×10⁶³・64 桁、p = 2964793555272799671946653940160950323792169332712780937764687561
+    64 桁・**Pocklington 証明付き素数**）の famBand window 全候補
+    **102,878 件**（k = h+1 は 16 素因数・約数 442,368 個）を
+    census した結果:
+    - q₀ > p 102,878/102,878（BAND-KILL の構造的事実）。
+    - gcd(q₀,q₁) > 1 は 0 件（系 15 と整合）。
+    - {q,q²}/{q,q³} は 0 件（BAND-KILL 機械確認）。
+    - **{q,q'}（q₀, q₁ とも PRP）21 件** — 危険形の初出現。
+      最小 c = 13895196（q₀ 78 桁・q₁ 176 桁）、
+      最大 c = 6802491713284640365132140（q₀ 114 桁・q₁ 141 桁）。
+      21 件すべて gcd(q₀,q₁) = 1・q₀ < q₁・q₀ > p。
+    - 単側 PRP: q₀ 1,979 件・q₁ 1,233 件（素朴期待 457.3 / 289.8）。
+20. **帰結（q₀, q₁ の素数性の下で）**: M = p²q₀q₁・3 因子は互いに
+    素・すべて ≡ 1 (mod 4) より R(M) = 12 = 4R(Q) ちょうど・
+    shared-split。**K3469 未解決 (1)（shared-split R ≥ 16）の
+    PRP 条件付き反例候補**。R ≥ 4R(Q) 側は不破（境界 4R(Q) の
+    支持実例）。反例確定には q₀, q₁ の素数証明（ECPP 等）が必要。
+21. **メンバー 1..46 の p スキャン**（pellband-members.js）:
+    p が素数/PRP なのは **{1, 3, 15, 42} のみ**。1740Z の
+    h ≤ 10⁴⁵（30 メンバー・p-素数 3 個）を超える領域
+    （10⁴⁵ < h < 10⁶⁴）で j = 42 が唯一の p-素数メンバー。
+22. **QR 局所構造（delta-measure.js・102,878 候補実測）**:
+    恒等式 q₀ = p(c²+1)−2ck・q₁ = p(m²+1)−2mk（違反 0）。
+    ℓ ≡ 3 (mod 4), ℓ ∤ hp なる素数は q₀, q₁ を割り切らない
+    （δ_ℓ = 0・K3469 NO-INERT と整合）、ℓ ≡ 1 (mod 4) では
+    δ_ℓ ≈ 2/ℓ。局所補正 C₀(ℓ ≤ 97) = 4.24 が単側素数過剰
+    1979/457.3 = 4.33 をほぼ完全に説明し、QR 補正ペア予測
+    1.28 × 4.24² ≈ 23 件 vs 観測 21 件。**{q,q'} の発生は
+    QR 構造を持つ族の期待された Bunyakovsky 型事象。**
+
+## bandgcd4-census.js / verify-qq-m42.py / pocklington-m42.py /
+## pellband-members.js / delta-measure.js（1820Z）
+
+- **bandgcd4-census.js**: bandgcd-check.js v2 相当の実験系保全版
+  （v1 は 1755Z の一次資料なので書き換えない方針で新規名）。
+  メンバー 42 全候補 census + メンバー 1/3/15 回帰
+  （59 候補・1755Z/1740Z 結果と完全一致）。
+  fast path = sieve < 1000 + 12-base MR（合成数判定は常に確実
+  なので「危険形なし」結論は健全）。
+  出力: outputs/bandgcd4-m42.json・bandgcd4-h3.json・
+  bandgcd4-h4059.json・bandgcd4-newmember.json。
+  **正誤**: 1755Z 版 outputs/bandgcd-h3.json の p が誤って 3 と
+  記録されていた（正しくは 5。候補 0 件なので結果への影響なし。
+  bandgcd4-h3.json が修正版）。
+- **verify-qq-m42.py**（Python・lib-extra 非依存）: 21 インスタンス
+  を (h,p,c) から再導入し window 全条件・BAND-FORCE 恒等式・
+  M = p²q₀q₁・pairwise gcd を再検証 + MR 40 素数基底 + 強 Lucas
+  （BPSW）で独立再判定: **21/21 ALL OK**。強 Lucas 実装は
+  200000 未満で既知の強 Lucas 擬素数（5459, 5777, 10877, …）のみ
+  誤通過のセルフテスト済み。出力: outputs/verify-qq-m42.json。
+- **pocklington-m42.py**: p の素数性を Pocklington–Lehmer で証明
+  （p−1 の既分解部分 35 桁 > √p 32 桁・基底 23）。
+  証明書: outputs/pocklington-m42.json（再検証済み）。
+- **pellband-members.js**: Pell 再帰で j = 1..46 の (h, p) を
+  生成し p の素数性を 12-base MR でスキャン。
+  出力: outputs/pellband-members-46.json。
+- **delta-measure.js**: 102,878 候補の δ_ℓ（ℓ ≤ 97）・
+  恒等式違反・gcd(q₀,h) を測定。出力: outputs/delta-m42.json。
+
 ## スコープと注意
 
 - 主結果 1–9・11–18 は Family A・j=1・h ≡ 3 mod 4 での全称・初等証明付き
@@ -250,4 +318,8 @@ R ≥ 16 の判定には影響しない。）
   **危険形検出の健全性（偽陰性なし）には影響しない**。
 - 1740Z の Pell 末尾延伸は 28/30 メンバーの完全検証と 2 件の
   明示的 skip 記録からなる（skip メンバーを検証済みとは主張しない）。
+- 1820Z の QQ-FIRST は有限計算（メンバー 42 全候補 + メンバー
+  1..46 の p スキャン）であり、全称定理を主張しない。
+  q₀, q₁ の素数性は PRP（BPSW + MR40）で、**反例としての確定には
+  素数証明（ECPP 等）が必要**。p の素数性は決定的（Pocklington）。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。

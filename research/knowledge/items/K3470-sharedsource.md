@@ -28,6 +28,7 @@ relations:
   - depends_on K3469
   - partially_answers K3469 unres shared-split-R16
   - answers K3469 unres r1r2-ge-4
+  - updated_by K3473
 artifacts:
   - research/experiments/sharedsource-1545z-20261226/
 scope:
@@ -433,6 +434,7 @@ u Q-smooth を、D1・D2v・D3 の (2,0) 側は v Q-smooth を要求する。
    （α−β = π̄m）という S-unit 型構成に完全還元され、
    cross 構成は全称的に不可能。
 2. **Q = p² 帯での R ≥ 16**。→ **K3472（PELL-BAND）で全称還元と有限検証に分解**: p 合成数メンバーは未解決 (1) と同一の還元（COMPOSITE-FLOOR: R(Q) ≥ 5）、p 素数メンバーは**唯一の残り危険形 {q,q'}（q₀, q₁ ともに素数、R = 12 = 4R(Q) ちょうど）の非存在**に純化（{q,q²}/{q,q³} は BAND-KILL で全称排除・帯は R ≥ 4R(Q) の障害でない）、残りは Pell 末尾。h ≤ 10³⁹・26 メンバー・1,419,529 候補で危険形 0・D-class 0・新 p-素数メンバー（h ≈ 9.59×10²¹）を確認。
+   **1820Z 更新（K3473）**: メンバー 42（h ≈ 2.10×10⁶³）で {q,q'} 危険形 21 件を初発見（q₀, q₁ とも BPSW 素数、R = 12 = 4R(Q) ちょうど・shared-split）。よって「Q = p² 帯での R ≥ 16」は **PRP 条件付きで反例候補が実在**し、残る問いは R ≥ 4R(Q) 側（R = 12 は 4R(Q) = 12 を満たすため境界不破）と、q₀, q₁ の確定的素数性証明（ECPP）に純化された。
 3. **u Q-smooth 13 件の構造**: c ∈ {2×12, 8}。共通構造は
    r₁ 合成数 ∨ B ≥ 2（13/13）。u-smooth の無限性・密度は未解決。
 4. （K3469 から継続）失敗 ⟹ R ≥ 32、EXCESS-BEYOND 全称化。

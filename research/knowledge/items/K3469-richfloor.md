@@ -22,6 +22,7 @@ relations:
   - depends_on K3468
   - sharpens K3468 unres richness-correlation
   - partially_answers K3468 unres ray-excess-divisor-theory
+  - refuted_by K3473 unres 1 (1820Z, PRP条件付き: shared-split R = 12 < 16 の 21 候補)
 artifacts:
   - research/experiments/richfloor-1500z-20261226/
 scope:
@@ -264,6 +265,10 @@ g = 1（gcd = 1）かつ非平方で R = 16 なら roster(M) = 64 元は
 1. **shared-split（g > 1）での R ≥ 16**: OCTO-CLASS の証明は
    gcd = 1 で崩れる。観測では shared-split の最小 R = 20。
    twist（共有素数の指数交換）を許した積の個数の下界評価が必要。
+   **1820Z 更新（K3473）**: Q = p² 帯メンバー 42
+   （h ≈ 2.1×10⁶³）で shared-split かつ R = 12 の候補が
+   21 件（PRP 条件付き）見つかり、この予想の反例候補となった。
+   R = 12 = 4R(Q) なので R ≥ 4R(Q) 側の法則は破れない。
 2. **r₁ ≥ 4 / r₂ ≥ 4**: **解決**（K3470 系 6.1 として全称証明。
    Q-PARAM パラメタ化 F = cd で u = p² ⟺ q₀ = d は判別式
    Q − c²h² < 0、v = p² ⟺ q₁ = Q/d は判別式 c²(Qc² − k²h²) < 0
