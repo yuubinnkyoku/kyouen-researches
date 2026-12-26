@@ -427,6 +427,11 @@ u Q-smooth を、D1・D2v・D3 の (2,0) 側は v Q-smooth を要求する。
    13/13 — c = 2 パターンは h = 162575 で反例が出て廃棄）、
    (iii) D3x11 の排除（単一 shared 新素数 q・v_q(M) = 2・
    B < 4/3）、の 3 点に還元。いずれも h ≤ 299999 で 0 件。
+   **(iii) の内部構造は K3471（GAUSS-PAIR・D3x11-STRUCTURE）で
+   特徴付け済み**: D3x11 は same-side ガウスペアリング
+   （π | t+hi ∧ π | b+hi 強制）+ Q-smooth ノルムの α, β
+   （α−β = π̄m）という S-unit 型構成に完全還元され、
+   cross 構成は全称的に不可能。
 2. **Q = p² 帯での R ≥ 16**。
 3. **u Q-smooth 13 件の構造**: c ∈ {2×12, 8}。共通構造は
    r₁ 合成数 ∨ B ≥ 2（13/13）。u-smooth の無限性・密度は未解決。
@@ -444,3 +449,4 @@ u Q-smooth を、D1・D2v・D3 の (2,0) 側は v Q-smooth を要求する。
   機械 census（qparam-check.js）による — 有限計算を全称の根拠にはしていない。
   （Q-both 0 と W-source ⟹ t−b は系 4.1/4.2 として全称証明済み。）
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。
+
