@@ -1,4 +1,4 @@
----
+successfully downloaded text file (SHA: 76c9651efc7bfa4d5d731b2c248646902b088afa)---
 id: K3342
 title: "K63-FAM1-PAT（全称）: x²+9=y⁴ は正整数解なし（(y²−x)(y²+x)=9 の因子分解）・x²+9=p² ⟺ (p,x)=(5,4)・t 偶 3∤t ⟹ t²+9 ≡ 1 (mod 12)（I型素数の指数和は偶数）。これにより fam1 M=(t²+9)(b²+9) の k=3 パターンの (t,b) 分解構造が決定される: I4R1 (p⁴q, p≡5, q≡1 mod 12) ⟹ p=5, M=625q, {t²+9,b²+9}={25,25q}, {t,b}={4,s}, s²+9=25q, G∈{25,25q}・I1I5 (p⁵q 両≡5) ⟹ p=5, M=3125q, {t²+9,b²+9}={25,125q}, G∈{25,125q}・I1I1I2 (pqr² 全 I型) ⟹ G∈{r,25(r=5),pq,pr,qr,pr²,qr²}。系: Dx=3 クラスのパターンが I4R1/I1I5 なら 625|M（resp. 3125|M）が全称強制（25|M 観察の強化・I1I1I2 の r≠5 が v₅=0 反例の所在を説明）。機械検証 ≤10⁹: I4R1 104・I1I5 24・I1I1I2 1486 インスタンス違反 0・k=3 I4R1/I1I5 クラス 52/12 個すべて Dx=3 で canonical G（close pair のガウス gcd ノルム）はすべて 25"
 kind: proposition
@@ -20,7 +20,7 @@ relations:
   target: K3353
   note: k=3 の 14 形式分類（I4R1・I1I5・I1I1I2 を含む）を継承し、そのうち Dx=3 発生 3 形式の (t,b) 分解を決定
 - type: depends_on
-  target: K3341
+  target: K3343
   note: close pair の構造（A-gap 18・canonical G）と「Dx=3 ⟹ G I 型」観察の本定理による局所化
 - type: related
   target: K3340

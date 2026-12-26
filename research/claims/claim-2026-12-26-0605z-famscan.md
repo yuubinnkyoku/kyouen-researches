@@ -1,12 +1,12 @@
----
+successfully downloaded text file (SHA: 8fbc0f517b46d880c8d78f4999f479a10b193573)---
 claim_id: claim-2026-12-26-0605z-famscan
 session: 2026-12-26 0535z fastlane (compaction continuation)
 status: CLOSED
 created: 2026-12-26
-items: [K3341]
+items: [K3343]
 ---
 
-# claim: fam1 (t,b) 全列挙と K63-CLOSE-PAIR-GOOD 補題（K3341）
+# claim: fam1 (t,b) 全列挙と K63-CLOSE-PAIR-GOOD 補題（K3343）
 
 ## 目標
 
@@ -16,7 +16,7 @@ close pair の goodness がいつ自動かを全称で決定し、fam1 k=3
 
 ## 主張
 
-1. **K63-CLOSE-PAIR-GOOD（K3341・手証明・全称・t=b 例外つき）**:
+1. **K63-CLOSE-PAIR-GOOD（K3343・手証明・全称・t=b 例外つき）**:
    fam1 M（t,b 偶・3∤tb・INERT-FREE）で **t ≠ b なら close pair
    の両ペアが good**（6 | S₁,S₂・A₁ ≡ A₂ ≡ 3−tb (mod 6) が
    kx ≡ 3−tb クラスの合同条件を満たす）で、同クラスに生
@@ -43,7 +43,7 @@ close pair の goodness がいつ自動かを全称で決定し、fam1 k=3
 
 ## エピステミック状態
 
-- K3341 補題: 全称・手証明（K3332 の goodness⟺点対応に依存）。
+- K3343 補題: 全称・手証明（K3332 の goodness⟺点対応に依存）。
 - センサス・t=b 特性化: 有限・決定的（≤ 10⁹）であり全称主張
   ではない。「Dx=3 ⟹ G I 型」の全称証明は次課題。
 
@@ -51,3 +51,9 @@ close pair の goodness がいつ自動かを全称で決定し、fam1 k=3
 
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py は
 repo checkout なしのため未実施。
+
+## 再採番記録
+
+- 2026-12-26 0610z 保守: 0557z レーンの K3341-k63-kernel-dead（06:01:08Z）と
+  107 秒差の後着衝突のため、AGENTS.md の慣例（後着を再採番）に従い
+  K3341 → K3343 に再採番した。
