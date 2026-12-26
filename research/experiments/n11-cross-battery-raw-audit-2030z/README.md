@@ -1847,3 +1847,37 @@ run by the 2030z long-lane session. No new measurements; audit only.
   since), 14791 40/62 (1030z takeover #2 = this session, runner
   r02 active 492586 + 490868 in flight).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-53 (1230z, 2026-12-26)
+
+- 14 new keys audited 14/14 PASS 0 FAIL from 2 kits:
+  - 14767 (1230z takeover #3, ck26-ck33): 13 keys, all LOSS(2) @15M
+    standard clean - 304185, 482219, 474488, 463661, 449548, 493356,
+    431687, 492822, 491321, 488444, 201708 (ck26-ck32) + 483488,
+    476238 (ck33, cold re-measures of the ~13:26Z reset-lost r1
+    in-flight keys). Gate 4/4 node-exact, third A/B pair-identical
+    clean, legal derived==expected on every key.
+  - 14846 (1230z takeover #2 kit, first ledger entry): 1 key -
+    493434 LOSS(2) @15M standard clean (gate 4/4 node-exact
+    4,559,319, third A/B pair-identical 5,339,399 clean, legal 90).
+- Method: same as addendum-52. The 1230z r2 recovery re-bridged the
+  full 14767 kit from main (13 kit + 281 raw files, all byte-verified
+  against git blob sha1 from a fresh GitHub directory listing,
+  294/294 exact, 0 mismatch) and the 14846 kit (21/21 blob-exact);
+  the 14 records are extracted from those byte-verified files.
+- All 14 keys new to the ledger (dup check vs 757 records: 0 hits);
+  dupKeyPairs unchanged at 8; cross-kit WIN/LOSS conflict check 0.
+- k18cal census: 328 -> 334 gate rows / 164 -> 167 third rows
+  (+3 brackets: 14767 post-reset recovery START 13:40:18Z, 14846
+  takeover #2 START 13:02Z, 12741 env-reset recovery 12:32Z), all
+  pin-exact (gate 2,794,769 result=2, third 3,206,199 / 1,825,665 /
+  ttOv 66,792 clean), kits 19 -> 20/20 pass, 0 merged rows.
+- Ledger totals machine recount from records: 771 records / 763
+  unique / 756 LOSS(2) + 8 WIN(1) + 7 INDET-at-30M, 0 FAIL.
+- Ledger: 14767 44 -> 57; 14846 0 -> 1 (new kit).
+- Battery status at audit time (observation only): 14767 57/62
+  (1230z takeover #3 r2 active, ck33 + recovery evidence 13:4xZ),
+  14846 1/62 (kit published 13:02Z, runner pending), 12741 39/62
+  (1120z takeover #9 r20 active, ck24 13:22Z), 14791 47/62 (1030z
+  takeover #3 r03, ck28 12:19Z, ~90 min silent at audit time).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
