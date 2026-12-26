@@ -1,0 +1,532 @@
+{
+ "experiment": "w37-newtrades-round10 / task-42",
+ "scope": "new1670 m4 covers (round9) vs known maximal27480 m4 catalog, plus derived trade-switching closure",
+ "status": "COMPLETE; positives verified; no tracked edits",
+ "catalog_reconstruction": {
+  "known_maximal": 27480,
+  "new1670": 1670,
+  "known_groups": {
+   "known48": 48,
+   "p5_raw": 872,
+   "p5_closed": 872,
+   "p3_00_raw": 2683,
+   "p3_00_closed": 5366,
+   "p3_01_raw": 10583,
+   "p3_01_closed": 21166,
+   "B_raw": 10,
+   "B_closed": 10,
+   "C_raw": 12,
+   "C_closed": 12,
+   "tracked_invariant": 4,
+   "tracked_invariant_closed": 8,
+   "zero": 2
+  },
+  "new_overlap_known": 0,
+  "all_known_verified_loads4": true,
+  "all_new_verified_loads4": true,
+  "augmented_catalog_size": 29150
+ },
+ "intersections": {
+  "new_vs_new_unordered_distinct_pairs": 1393615,
+  "new_vs_known_ordered_cross_pairs": 45891600,
+  "max_new_new": 176,
+  "max_new_known": 176,
+  "counts_gt176_new_new": 0,
+  "counts_gt176_new_known": 0,
+  "counts_at_176_new_new": 16,
+  "counts_at_176_new_known": 1670,
+  "counts_at_150_new_new": 34,
+  "counts_at_150_new_known": 688,
+  "counts_at_100_new_new": 61128,
+  "counts_at_100_new_known": 1820852,
+  "counts_at_50_new_new": 34,
+  "counts_at_50_new_known": 688,
+  "counts_at_0_new_new_complement_pairs": 835,
+  "counts_at_0_new_known": 0,
+  "full_histograms_file": "hist_scan.json",
+  "high_pair_witnesses_files": [
+   "high_pairs_nn.jsonl.gz",
+   "high_pairs_nk.jsonl.gz"
+  ]
+ },
+ "trade_decomposition": {
+  "main_threshold_s_ge_150": {
+   "pairs_decomposed": 6264,
+   "all_differences_single_connected_component": true,
+   "components_sizes_counts": {
+    "50": 722,
+    "49": 450,
+    "48": 614,
+    "47": 304,
+    "46": 212,
+    "45": 346,
+    "44": 290,
+    "43": 626,
+    "42": 294,
+    "41": 260,
+    "40": 118,
+    "39": 88,
+    "38": 32,
+    "37": 16,
+    "36": 16,
+    "35": 84,
+    "34": 66,
+    "33": 10,
+    "32": 2,
+    "31": 6,
+    "28": 22,
+    "24": 1686
+   },
+   "distinct_component_trades": 2955,
+   "trade_size_histogram_distinct": {
+    "24": 729,
+    "28": 10,
+    "31": 2,
+    "32": 1,
+    "33": 5,
+    "34": 29,
+    "35": 42,
+    "36": 8,
+    "37": 7,
+    "38": 16,
+    "39": 44,
+    "40": 59,
+    "41": 129,
+    "42": 147,
+    "43": 313,
+    "44": 145,
+    "45": 171,
+    "46": 106,
+    "47": 152,
+    "48": 256,
+    "49": 225,
+    "50": 359
+   },
+   "min_component_size": 24,
+   "components_below24": 0,
+   "outside_catalog_intermediates": 0,
+   "note": "s=176 corresponds to side a=24; s=150..175 to a=25..50"
+  },
+  "sensitivity_s_140_to_149": {
+   "s_range": [
+    140,
+    149
+   ],
+   "pairs_decomposed": 34492,
+   "partitions": {
+    "60": 8168,
+    "59": 6182,
+    "58": 4368,
+    "57": 3772,
+    "56": 3424,
+    "55": 2526,
+    "54": 2038,
+    "53": 1640,
+    "52": 1436,
+    "51": 938
+   },
+   "min_component_size_hist": {
+    "51": 938,
+    "52": 1436,
+    "53": 1640,
+    "54": 2038,
+    "55": 2526,
+    "56": 3424,
+    "57": 3772,
+    "58": 4368,
+    "59": 6182,
+    "60": 8168
+   },
+   "disconnected_or_small_pairs": 0,
+   "outside_catalog_intermediates": 0,
+   "seconds": 149.7
+  },
+  "combined_s_ge_140_pairs": 40756,
+  "combined_all_connected": true
+ },
+ "trade_switching_on_augmented_catalog": {
+  "trades_applied": 2955,
+  "applicable_events": 12930,
+  "events_from_known_sources": 5038,
+  "events_from_new1670_sources": 7892,
+  "targets_in_known27480": 4990,
+  "targets_in_new1670": 7630,
+  "events_to_outside_catalog": 310,
+  "distinct_outside_catalog_covers": 162,
+  "per_size": {
+   "24": {
+    "events": 3624,
+    "target_outside": 252,
+    "target_new": 1702,
+    "target_known": 1670
+   },
+   "28": {
+    "events": 58,
+    "target_outside": 14,
+    "target_new": 24,
+    "target_known": 20
+   },
+   "31": {
+    "events": 26,
+    "target_known": 12,
+    "target_new": 12,
+    "target_outside": 2
+   },
+   "32": {
+    "events": 4,
+    "target_new": 4
+   },
+   "33": {
+    "events": 20,
+    "target_new": 10,
+    "target_known": 10
+   },
+   "34": {
+    "events": 132,
+    "target_new": 132
+   },
+   "35": {
+    "events": 168,
+    "target_new": 86,
+    "target_known": 82
+   },
+   "36": {
+    "events": 32,
+    "target_new": 16,
+    "target_known": 16
+   },
+   "37": {
+    "events": 76,
+    "target_known": 40,
+    "target_new": 32,
+    "target_outside": 4
+   },
+   "38": {
+    "events": 64,
+    "target_new": 38,
+    "target_known": 26
+   },
+   "39": {
+    "events": 176,
+    "target_new": 162,
+    "target_known": 14
+   },
+   "40": {
+    "events": 254,
+    "target_new": 212,
+    "target_outside": 18,
+    "target_known": 24
+   },
+   "41": {
+    "events": 520,
+    "target_new": 458,
+    "target_known": 62
+   },
+   "42": {
+    "events": 594,
+    "target_new": 470,
+    "target_known": 118,
+    "target_outside": 6
+   },
+   "43": {
+    "events": 1264,
+    "target_new": 884,
+    "target_known": 380
+   },
+   "44": {
+    "events": 580,
+    "target_new": 376,
+    "target_known": 204
+   },
+   "45": {
+    "events": 692,
+    "target_new": 454,
+    "target_known": 238
+   },
+   "46": {
+    "events": 426,
+    "target_new": 258,
+    "target_known": 166,
+    "target_outside": 2
+   },
+   "47": {
+    "events": 608,
+    "target_new": 342,
+    "target_known": 266
+   },
+   "48": {
+    "events": 1228,
+    "target_new": 734,
+    "target_known": 494
+   },
+   "49": {
+    "events": 900,
+    "target_new": 468,
+    "target_known": 432
+   },
+   "50": {
+    "events": 1484,
+    "target_known": 716,
+    "target_new": 756,
+    "target_outside": 12
+   }
+  },
+  "outside_covers_verification": {
+   "outside_catalog_distinct": 162,
+   "verified_bad": 0,
+   "all_loads4": true,
+   "all_not_in_catalog": true,
+   "complement_closed": true,
+   "complement_pairs": 81,
+   "trade_size_hist": {
+    "24": 126,
+    "28": 10,
+    "31": 2,
+    "37": 4,
+    "40": 6,
+    "42": 2,
+    "50": 12
+   },
+   "source_kind_hist": {
+    "known": 46,
+    "new": 116
+   },
+   "seconds": 2.16
+  },
+  "outside_profiles_and_Y0": {
+   "count": 162,
+   "bad": 0,
+   "distinct_skew_profiles": 53,
+   "overlapY0_hist": {
+    "35": 1,
+    "36": 2,
+    "37": 1,
+    "38": 4,
+    "40": 4,
+    "41": 2,
+    "42": 6,
+    "43": 9,
+    "44": 2,
+    "45": 3,
+    "46": 8,
+    "47": 5,
+    "48": 12,
+    "49": 13,
+    "50": 18,
+    "51": 13,
+    "52": 12,
+    "53": 5,
+    "54": 8,
+    "55": 3,
+    "56": 2,
+    "57": 9,
+    "58": 6,
+    "59": 2,
+    "60": 4,
+    "62": 4,
+    "63": 1,
+    "64": 2,
+    "65": 1
+   },
+   "overlapY0_min": 35,
+   "overlapY0_max": 65,
+   "overlapY0_100_containing_Y0": 0,
+   "profile_class_counts": {
+    "UNSEEN_profile_outside_known383_plus_round9new76": 100,
+    "round9_new_only_profile": 40,
+    "known_catalog_profile": 22
+   },
+   "round9_newprofile_matches": 40,
+   "known_profile_matches": 22,
+   "unseen_profile_covers": 100,
+   "seconds": 2.5
+  },
+  "root_reported_additional_verification": {
+   "direct_CaDiCaL_splits": "162/162 UNSAT (0 split witnesses)",
+   "overlapY0": "35..65, none100",
+   "unseen_profile_breakdown": "100 covers in 29 skew-profile classes new vs known383 U round9new76; 40 covers in 12 round9-profile classes; 22 covers in 12 known-profile classes"
+  }
+ },
+ "second_generation_closure": {
+  "method": "apply same 2,955 trades to the 162-cover frontier, then to newly found covers, iterate to saturation",
+  "waves": [
+   {
+    "wave": 1,
+    "frontier": 162,
+    "events": 406,
+    "outside_events": 16,
+    "new_distinct": 12,
+    "by_size": {
+     "24": 12
+    },
+    "wall": 0.25
+   },
+   {
+    "wave": 2,
+    "frontier": 12,
+    "events": 16,
+    "outside_events": 0,
+    "new_distinct": 0,
+    "by_size": {},
+    "wall": 0.27
+   }
+  ],
+  "extra_distinct_covers": 12,
+  "extra_verification": {
+   "extra_count": 12,
+   "verified_bad": 0,
+   "all_loads4": true,
+   "all_outside_known_new_base162": true,
+   "complement_closed": true,
+   "complement_pairs": 6,
+   "trade_size_hist": {
+    "24": 12
+   },
+   "trade_id_age_hist": {
+    "existing": 12
+   }
+  },
+  "total_outside_original_29150_catalog": 174,
+  "note": "12 extras are complement-closed 6 pairs, all from a24 trades; not independently profiled/split-tested in this task"
+ },
+ "constant_point_load_scan": {
+  "hits_constant_intersection_r1_r2_r3": 0,
+  "new_2covers_derived": 0,
+  "outside_catalog_m4_derived": 0,
+  "candidate_counts_at_s50_s100_s150": {
+   "nn": {
+    "s0": 835,
+    "s50": 34,
+    "s100": 61128,
+    "s150": 34
+   },
+   "nk": {
+    "s50": 688,
+    "s100": 1820852,
+    "s150": 688
+   }
+  },
+  "method": "all pairs at s in {50,100,150}; s=50*r necessary for constant intersection load r; r=2 intersection would be a 2cover, r=3 xor a 2cover, r=1 complement(xor) a 2cover",
+  "trivial_s0_new_new_complement_pairs": 835,
+  "new_vs_Y0": {
+   "overlap_hist": {
+    "28": 1,
+    "31": 3,
+    "33": 1,
+    "34": 3,
+    "35": 8,
+    "36": 5,
+    "37": 8,
+    "38": 16,
+    "39": 20,
+    "40": 34,
+    "41": 43,
+    "42": 49,
+    "43": 54,
+    "44": 60,
+    "45": 88,
+    "46": 89,
+    "47": 110,
+    "48": 99,
+    "49": 94,
+    "50": 100,
+    "51": 94,
+    "52": 99,
+    "53": 110,
+    "54": 89,
+    "55": 88,
+    "56": 60,
+    "57": 54,
+    "58": 49,
+    "59": 43,
+    "60": 34,
+    "61": 20,
+    "62": 16,
+    "63": 8,
+    "64": 5,
+    "65": 8,
+    "66": 3,
+    "67": 1,
+    "69": 3,
+    "72": 1
+   },
+   "min": 28,
+   "max": 72,
+   "count_s50_constant_hits_indices": []
+  },
+  "known_vs_Y0": {
+   "overlap_hist": {
+    "27": 1,
+    "29": 8,
+    "30": 7,
+    "31": 19,
+    "32": 21,
+    "33": 37,
+    "34": 54,
+    "35": 79,
+    "36": 116,
+    "37": 182,
+    "38": 293,
+    "39": 379,
+    "40": 507,
+    "41": 674,
+    "42": 783,
+    "43": 952,
+    "44": 1143,
+    "45": 1283,
+    "46": 1452,
+    "47": 1555,
+    "48": 1696,
+    "49": 1645,
+    "50": 1708,
+    "51": 1645,
+    "52": 1696,
+    "53": 1555,
+    "54": 1452,
+    "55": 1283,
+    "56": 1143,
+    "57": 952,
+    "58": 783,
+    "59": 674,
+    "60": 507,
+    "61": 379,
+    "62": 293,
+    "63": 182,
+    "64": 116,
+    "65": 79,
+    "66": 54,
+    "67": 37,
+    "68": 21,
+    "69": 19,
+    "70": 7,
+    "71": 8,
+    "73": 1
+   },
+   "min": 27,
+   "max": 73,
+   "count_s50_constant_hits_indices": []
+  },
+  "Y0_mask_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181",
+  "Y0_size": 100,
+  "Y0_loads_all": 2
+ },
+ "auxiliary_exploratory": {
+  "new162_vs_known_new_new162_intersection_scan": "max176, no s>176; high s>=150 counts ext-known474, ext-new322, ext-ext42; NOT decomposed or used for trade claims",
+  "files": [
+   "extra_scan_quick.json"
+  ]
+ },
+ "key_artifact_files": {
+  "all_174_outside_original_catalog_masks_gz": "outside174_masks.txt.gz",
+  "new_outside_catalog_base162_masks_gz": "trade_switch_outside_masks.txt.gz",
+  "new_outside_catalog_base162_witnesses": "trade_switch_outside.json",
+  "new_outside_catalog_base162_verification": "trade_switch_outside_verified.json",
+  "new162_profiles": "new162_profiles.json",
+  "second_wave_extra_covers": "closure_extra_covers.json",
+  "second_wave_extra_verification": "closure_extra_verified.json",
+  "all_distinct_trades": "distinct_trades.jsonl.gz",
+  "constant_load_results": "constant_load_results.json",
+  "catalog_known_masks_gz": "known27480_masks.txt.gz",
+  "catalog_new_masks_gz": "new1670_masks.txt.gz"
+ }
+}

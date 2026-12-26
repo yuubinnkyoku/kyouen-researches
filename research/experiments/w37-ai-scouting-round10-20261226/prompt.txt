@@ -1,0 +1,16 @@
+You are a research mathematician scouting concrete finite computations on W(3,7), the symplectic generalized quadrangle of order 7 (400 points, 400 isotropic lines, 8 points per line). A 2-cover is a 100-line set with every point on exactly 2 lines; an m4 cover is a 200-line set with every point on exactly 4 lines. Use only these verified facts; do not re-derive them or propose dead generic routes. Answer from this prompt alone; no tools.
+
+Verified frontier:
+- Explicit indecomposable a=24 incidence trade t=+A-R: A and R are disjoint partial spreads of 24 pairwise-skew isotropic lines, each covering the same 192 points.
+- Round9 breakthrough: 100,000 random Sp(4,7) automorphism images of t were tested as switches. They produced 1,714 valid m4 switches and 1,670 distinct m4 covers outside a maximal tracked catalog of 27,480 symmetric m4 covers (the old no-new-m4 frontier is closed).
+- Line-collinearity graph on the 200 lines (24-regular, 2400 edges): the known catalog has 383 exact graph profiles; the 1,670 new covers realize only 76 profiles, all absent from the known catalog. One new cover's graph Aut is nontrivial (one automorphism moves 196 vertices and fixes 4); a genuinely asymmetric cover is not yet proven.
+- All 1,670 new covers are unsplit: direct CaDiCaL exactly-2-of-4 constraints show no decomposition into two 2-covers. Their overlaps with a fixed known 2-cover Y0 range 28..72, and none contains Y0.
+- Earlier anchored search: the first trade t1 gives anchored 2-covers, but all sampled solutions are Sp transports of known H_A/Y0-type profiles (known catalog of 1,428 masks). The opposite orientation has minimum overlap with fixed Y0 of 10, yet its 190-line union admits no direct m4 completion. The second trade t2 admits no anchored 2-cover. For general trades, rigorous lower bounds are overlap >=15, a>=16; CP-SAT partial >=20.
+
+Questions (return at most 4 ranked ideas):
+1. Asymmetry: how can the 1,670 new covers yield a provably asymmetric m4 cover (trivial graph Aut) or a genuinely new 2-cover family? Give the exact first finite computation; flag pitfalls of concluding asymmetry from a 200-vertex graph or from sampled covers; honest odds within a few hours.
+2. Iteration/differences: can overlaps or symmetric differences between pairs of new covers yield smaller trades, new switching orbits, or iterated switches producing further profiles? Exact first computation, cost, pitfalls, odds.
+3. Split/near-2-cover: every new m4 is already unsplit by direct SAT; what sharper finite computation could give a split, a near-2-cover, or a new 2-cover from new m4 covers? Exact formulation, why it is not a repeat, odds.
+4. Fixed-Y0 extension: with overlap 28..72 and none containing Y0, how can the new covers be exploited for fixed-Y0 m4 extension or anchored 2-cover search? Exact first computation, cost, pitfalls, odds.
+
+For each idea give: exact finite objects, variables, constraints or invariant; first computation and expected computational cost; what a positive outcome would certify; an honest probability of a genuinely new result within a few hours. No code, no long essay, at most 500 words.

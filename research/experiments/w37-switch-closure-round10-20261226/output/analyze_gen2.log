@@ -1,0 +1,64 @@
+gen2_s20261227: events 2158 verified bad=0 new_unique=1898 cnew={'outside_aug': 1954, 'round9': 102, 'known': 102} src={'known': 1768, 'round9': 390}
+gen2_s20261228: events 2208 verified bad=0 new_unique=1894 cnew={'outside_aug': 1964, 'known': 122, 'round9': 122} src={'known': 1744, 'round9': 464}
+gen2_s20261229: events 2160 verified bad=0 new_unique=1826 cnew={'outside_aug': 1912, 'round9': 124, 'known': 124} src={'known': 1742, 'round9': 418}
+gen2_s20261230: events 2160 verified bad=0 new_unique=1848 cnew={'outside_aug': 1928, 'known': 116, 'round9': 116} src={'round9': 422, 'known': 1738}
+gen2_s20261231: events 2124 verified bad=0 new_unique=1804 cnew={'outside_aug': 1896, 'known': 110, 'round9': 118} src={'known': 1716, 'round9': 408}
+gen2_s20261232: events 2032 verified bad=0 new_unique=1776 cnew={'outside_aug': 1840, 'round9': 96, 'known': 96} src={'round9': 398, 'known': 1634}
+gen2_s20261233: events 2094 verified bad=0 new_unique=1804 cnew={'outside_aug': 1898, 'round9': 98, 'known': 98} src={'known': 1670, 'round9': 424}
+gen2_s20261234: events 2176 verified bad=0 new_unique=1900 cnew={'outside_aug': 1968, 'known': 104, 'round9': 104} src={'known': 1750, 'round9': 426}
+{
+ "total_samples": 800000,
+ "total_events_result": 17112,
+ "total_events_verified": 17112,
+ "total_bad": 0,
+ "cnew_region_total": {
+  "outside_aug": 15360,
+  "round9": 880,
+  "known": 872
+ },
+ "src_region_total": {
+  "known": 13762,
+  "round9": 3350
+ },
+ "by_trade": {
+  "2": 6462,
+  "1": 10650
+ },
+ "by_orient": {
+  "R_in_C": 8556,
+  "A_in_C": 8556
+ },
+ "by_key": {
+  "R2": 3231,
+  "A2": 3231,
+  "R1": 5325,
+  "A1": 5325
+ },
+ "by_pair": {
+  "known->outside_aug": 12890,
+  "known->round9": 872,
+  "round9->known": 872,
+  "round9->outside_aug": 2470,
+  "round9->round9": 8
+ },
+ "distinct_source_covers": {
+  "known": 2790,
+  "round9": 1284,
+  "extra": 0
+ },
+ "distinct_aug_rediscovered_masks": 1236,
+ "distinct_aug_rediscovered_known": 544,
+ "distinct_aug_rediscovered_round9": 692,
+ "new_unique_total": 11524,
+ "new_complement_closed": true,
+ "new_masks_in_multiple_seeds": 2850,
+ "new_events_total": 15360,
+ "new_event_multiplicity_of_masks": {
+  "1": 8312,
+  "2": 2674,
+  "4": 58,
+  "3": 466,
+  "5": 14
+ },
+ "elapsed_s": 37.17
+}

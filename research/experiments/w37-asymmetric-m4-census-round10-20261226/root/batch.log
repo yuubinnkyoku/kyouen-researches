@@ -1,0 +1,14 @@
+START 1 1 49
+ auto 1 moved 0 elapsed 0.03
+ auto 2 moved 196 elapsed 9.31
+RESULT 1 autos 2 elapsed 26.41 trivial? False
+START 2 44 45
+ auto 1 moved 0 elapsed 0.04
+RESULT 2 autos 1 elapsed 58.37 trivial? True
+START 100 24 50
+ auto 1 moved 0 elapsed 0.04
+RESULT 100 autos 1 elapsed 24.91 trivial? True
+START 500 18 47
+ auto 1 moved 0 elapsed 0.07
+ auto 2 moved 198 elapsed 51.5
+RESULT 500 autos 2 elapsed 392.98 trivial? False

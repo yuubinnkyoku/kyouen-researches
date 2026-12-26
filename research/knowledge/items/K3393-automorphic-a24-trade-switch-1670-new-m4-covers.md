@@ -115,6 +115,13 @@ evidence: |
   **(4) Y0・固定拡張** 新1,670個のY0重なりは最小28・最大72（39種）、
   overlap100=0。Y0を含む新containerなし、Y0と素でもない。全件分割不能なので
   Y0∪Z候補もない。固定Y0拡張・非対称2-cover問題は依然未決。
+
+  **(5) round10追記: complement-profile補正** skew-CN histogramは相補coverで
+  不変でない。round10が全mask個別計算で確認した（canonical835 pair0の
+  complement histはcanonicalと異なる）。round9 REPORT内の「complements preserve
+  this profile」等の表現は誤り。本項の1,670 masks/76 classes/全件NEW-ONLYは
+  各maskを個別計算した結果で影響なし。詳細はK3400と
+  `w37-switch-closure-round10-20261226/README.md`。
 ---
 
 ## 要約
