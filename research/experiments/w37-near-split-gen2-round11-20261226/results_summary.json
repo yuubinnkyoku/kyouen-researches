@@ -1,0 +1,109 @@
+{
+ "task": "task-45 near-split defect gen2 round11",
+ "status": "BOUNDED HEURISTIC UPPER BOUNDS ONLY; no repair completed; no new 2-cover found",
+ "scan": {
+  "method": "C xorshift SA fixed |H|=100 over C, swap moves; E=sum max(load-2,0), D=2E exact; 2 restarts x500000 steps per mask; 16 threads",
+  "r9": {
+   "masks": 1670,
+   "geometry_recompute_mismatch": 0,
+   "minE": 16,
+   "minD": 32,
+   "countE16": 10,
+   "E_hist": {
+    "16": 10,
+    "26": 1,
+    "30": 19,
+    "32": 96,
+    "33": 24,
+    "34": 123,
+    "35": 109,
+    "36": 232,
+    "37": 278,
+    "38": 280,
+    "39": 233,
+    "40": 152,
+    "41": 79,
+    "42": 28,
+    "43": 5,
+    "44": 1
+   }
+  },
+  "gen2": {
+   "masks": 11524,
+   "geometry_recompute_mismatch": 0,
+   "minE": 16,
+   "minD": 32,
+   "countE16": 146,
+   "E_hist": {
+    "16": 146,
+    "24": 6,
+    "26": 17,
+    "29": 1,
+    "30": 178,
+    "32": 622,
+    "33": 136,
+    "34": 753,
+    "35": 709,
+    "36": 1579,
+    "37": 1813,
+    "38": 1913,
+    "39": 1672,
+    "40": 1176,
+    "41": 541,
+    "42": 197,
+    "43": 59,
+    "44": 6
+   }
+  }
+ },
+ "candidates_E16": {
+  "r9": 10,
+  "gen2": 146,
+  "gen2_by_status": {
+   "NEW_ONLY_vs_known383_and_round9_76": 77,
+   "round9_profile_match": 69
+  },
+  "gen2_by_class": {
+   "111": 11,
+   "37": 69,
+   "60": 50,
+   "134": 6,
+   "116": 10
+  },
+  "r9_hex": [
+   "1cc7a0757565130f5723c57298a6b82eaa794396632755aca16e2a8e4fd21ac169d4d6ab492a9aca6d560fd1771b9b25e9f0",
+   "278789c9b5956139598f11f2a293e2b2b5954e1c478b5b88b590eb19abc553158770d3ad28aa5d496d5aa34f2dc78bb9695c",
+   "4fa4aeaa473969d471395a5cb563e154e07758d71acb60af2aa9f86a0f61d72aa1f368706de3686f21c9e4ab42ad1446961b",
+   "5349b0b575724a94d58b657145d8a6a53b6c81d4aba5c5b4c621d5d86d8e6584ada1b35730999d8673664798ef29771769b8",
+   "638789c1f5a5457159c718e2f0b1a6b2b1d94709cdc35b8aa5916b13b3c551959561f1aca9295b496d6aa32f35c3abb9695c",
+   "71178b88f585e139589f19aaa199e2b2b55547188fc35b8ca5986b313b4e51359662f1aca92a5b45755aa3693dc72bb9695c",
+   "75643b54dc265972d3907c83b8ae546ea25a877961f0d038eb5c4b2e4aa6a27b4978e82c7363c27b09c369678f85b9ad1796",
+   "d594e6964729a7d36351c65556ea6368e45e5a75166b25c56b47666a4ac796a3d847b1b1d2b5653694a5f12b219709a5160f",
+   "d8e874d26c729b9ac762a2d9669754770aae937515b4c56273b3713338a73533ab26aac2db36633b0c935b51c545439916a5",
+   "e039b43727718b86e5a56739a5196a987f2e30da3392e4f664b2879ce4cf89c47ca5335b54987f01f67867158d2876136899"
+  ],
+  "gen2_new_only_classes": [
+   60,
+   111,
+   116,
+   134
+  ],
+  "loads_all": [
+   0,
+   16,
+   368,
+   16,
+   0
+  ]
+ },
+ "repair": {
+  "cpsat": false,
+  "local_search": false,
+  "reason": "timebox exhausted by SA implementation and exporter verification bugfix; no repair attempted on D32 candidates in this task"
+ },
+ "limits": [
+  "All D=32 values are heuristic upper bounds, no optimality proof. E<16 not observed but not excluded.",
+  "Complement orientation already included for gen2 (both masks); r9 all1670 both members included.",
+  "E=24 count6 gen2 etc not exhaustively pushed; no free-size scan run."
+ ]
+}

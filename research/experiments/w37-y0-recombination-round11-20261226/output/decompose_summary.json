@@ -1,0 +1,71 @@
+{
+ "experiment": "round11 y0-recomb pair decomposition + forced-Y0 hybrid test",
+ "pairs": 73,
+ "hybrid_valid": 0,
+ "all_components_mixed_pairs": 73,
+ "any_mixed_pairs": 73,
+ "by_category": {
+  "k-k": {
+   "pairs": 2,
+   "hybrid_valid": 0,
+   "all_mixed": 2,
+   "max_comp_left": 162,
+   "min_ncomp": 1,
+   "max_ncomp": 1
+  },
+  "k-g": {
+   "pairs": 45,
+   "hybrid_valid": 0,
+   "all_mixed": 45,
+   "max_comp_left": 176,
+   "min_ncomp": 1,
+   "max_ncomp": 1
+  },
+  "k-r": {
+   "pairs": 7,
+   "hybrid_valid": 0,
+   "all_mixed": 7,
+   "max_comp_left": 176,
+   "min_ncomp": 1,
+   "max_ncomp": 1
+  },
+  "g-g": {
+   "pairs": 8,
+   "hybrid_valid": 0,
+   "all_mixed": 8,
+   "max_comp_left": 176,
+   "min_ncomp": 1,
+   "max_ncomp": 1
+  },
+  "g-r": {
+   "pairs": 11,
+   "hybrid_valid": 0,
+   "all_mixed": 11,
+   "max_comp_left": 176,
+   "min_ncomp": 1,
+   "max_ncomp": 1
+  }
+ },
+ "component_stats": {
+  "total_components": 73,
+  "min_components": 1,
+  "max_components": 1,
+  "ncomp_hist": {
+   "1": 73
+  },
+  "mixed_hist": {
+   "1": 73
+  },
+  "pYonly_hist": {
+   "0": 73
+  },
+  "qYonly_hist": {
+   "0": 73
+  },
+  "free_hist": {
+   "0": 73
+  }
+ },
+ "hybrids_valid": [],
+ "seconds": 0.21
+}

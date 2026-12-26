@@ -1,0 +1,86 @@
+{
+ "experiment": "round11 y0-recomb exhaustive OR-full pair scan",
+ "N": 40910,
+ "sets": {
+  "k": 27480,
+  "g": 11524,
+  "r": 1670,
+  "n": 236
+ },
+ "y0_lines": 100,
+ "y0_load_scheme": "m=2 cover: 100 lines, every point load 2",
+ "orfull_pairs": 20528,
+ "complement_pairs": 20455,
+ "noncomplement_pairs": 73,
+ "by_category": {
+  "k-k": {
+   "orfull": 13742,
+   "complement": 13740,
+   "noncomplement": 2
+  },
+  "k-g": {
+   "orfull": 45,
+   "complement": 0,
+   "noncomplement": 45
+  },
+  "k-r": {
+   "orfull": 7,
+   "complement": 0,
+   "noncomplement": 7
+  },
+  "k-n": {
+   "orfull": 0,
+   "complement": 0,
+   "noncomplement": 0
+  },
+  "g-g": {
+   "orfull": 5770,
+   "complement": 5762,
+   "noncomplement": 8
+  },
+  "g-r": {
+   "orfull": 11,
+   "complement": 0,
+   "noncomplement": 11
+  },
+  "g-n": {
+   "orfull": 0,
+   "complement": 0,
+   "noncomplement": 0
+  },
+  "r-r": {
+   "orfull": 835,
+   "complement": 835,
+   "noncomplement": 0
+  },
+  "r-n": {
+   "orfull": 0,
+   "complement": 0,
+   "noncomplement": 0
+  },
+  "n-n": {
+   "orfull": 118,
+   "complement": 118,
+   "noncomplement": 0
+  }
+ },
+ "genuine_inter_hist": {
+  "24": 66,
+  "34": 2,
+  "38": 1,
+  "41": 1,
+  "43": 1,
+  "44": 1,
+  "56": 1
+ },
+ "genuine_sym_hist": {
+  "288": 1,
+  "312": 1,
+  "314": 1,
+  "318": 1,
+  "324": 1,
+  "332": 2,
+  "352": 66
+ },
+ "seconds": 4.65
+}
