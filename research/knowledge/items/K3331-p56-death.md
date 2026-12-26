@@ -29,8 +29,8 @@ relations:
   target: K3329
   note: EQ-LOW プログラムの第 3 段階（K3329 が端点形・K3330 が K42c と構造理論）。本項目で q0=4 kernel 3 形が pq² 側に還元され、オープンコアは pq² 非標準パターンと K63 (q0=6) に純化
 - type: related
-  target: K3393
-  note: 本項目が強制した M = pq² 側を K3393 が全称排除し、EQ-LOW が合成証明確定。本項目の p56 結論は K3393 キットの 48 方程式版（i-mix 明示列挙・フレーバー一様性非依存）で独立相互検証済み
+  target: K3395
+  note: 本項目が強制した M = pq² 側を K3395 が全称排除し、EQ-LOW が合成証明確定。本項目の p56 結論は K3395 キットの 48 方程式版（i-mix 明示列挙・フレーバー一様性非依存）で独立相互検証済み
 artifacts:
 - path: research/experiments/k3p56death-0500z-20261226/README.md
   role: experiment-report
@@ -50,7 +50,7 @@ artifacts:
 - path: research/experiments/k3p56death-0500z-20261226/outputs/p56death-scan-5000.json
   role: data
   note: p ≤ 5000・5,264 クラス（3,920 k=3 + 1,344 k=0）・D_x=2 は 0 件・k0 内訳は補題と厳密一致
-scope: P56-DEATH・GOODNESS-UNIFORMITY は手証明（初等・全称・任意の p ≡ 1 (mod 4) 奇素数と任意 rep）。kill の列挙完全性は約数束縛（1 次因子 | 8・u² | c・(m−n)(m+n) = d の因数対全列挙）による。pq² 側の非標準点パターン・|s| ∈ {1,4} 族・(A,B)/(A,C) ペア型は K3393（PQ2-AC-DEATH・PQ2-FORM・FAM-KILL）で閉鎖済み。(−3,3,0)@q0=6 は K3341+K3344 で排除済み。よって EQ-LOW（偶 q0 帯で D ≥ 4）は K3393 により合成証明確定。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+scope: P56-DEATH・GOODNESS-UNIFORMITY は手証明（初等・全称・任意の p ≡ 1 (mod 4) 奇素数と任意 rep）。kill の列挙完全性は約数束縛（1 次因子 | 8・u² | c・(m−n)(m+n) = d の因数対全列挙）による。pq² 側の非標準点パターン・|s| ∈ {1,4} 族・(A,B)/(A,C) ペア型は K3395（PQ2-AC-DEATH・PQ2-FORM・FAM-KILL）で閉鎖済み。(−3,3,0)@q0=6 は K3341+K3344 で排除済み。よって EQ-LOW（偶 q0 帯で D ≥ 4）は K3395 により合成証明確定。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
 evidence: 手証明（P56-DEATH: 24 方程式の（1 次）×（4 次）= ±8 分解と約数束縛による完全列挙・GOODNESS-UNIFORMITY: 3 ペアの Im/Re ≡ n·奇, m·奇 (mod 4) の一斉性と p mod 8 剰余类・p⁶ の π̄² 起点遺伝）+ 数値相互検証（formulas 4,032 検査 0 不一致・brute B=60 0 hits・scan 5,264 クラスの k3/k0 個数が 161/168/329 素数個数と厳密一致）+ 決定的機械検証（kill ALL-DEAD・primeCandidateSolutions = 0・scan dx2 = 0・badk = 0）・決定的・stdlib のみ
 ---
 
@@ -127,8 +127,8 @@ q0=4 のクラス点は N(w) = M・Im ≡ 0 (mod 4)・Re ≡ kx ∈ {1,3}・Im >
 P56-DEATH・GOODNESS-UNIFORMITY は手証明（初等・全称）。0358z form scan の
 「全クラス k=3・badk=0」は点を持つクラスに関する限り正しく、
 GOODNESS-UNIFORMITY がその構造的理由（k=1,2 不存在）を与える。
-pq² 非標準パターン・|s| ∈ {1,4} 族・(A,B)/(A,C) ペア型は K3393 で閉鎖済み。
+pq² 非標準パターン・|s| ∈ {1,4} 族・(A,B)/(A,C) ペア型は K3395 で閉鎖済み。
 (−3,3,0)@q0=6 は K3341+K3344 で排除済み。
-EQ-LOW は K3393 により合成証明確定（13 形オープンコア空）。
+EQ-LOW は K3395 により合成証明確定（13 形オープンコア空）。
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。
