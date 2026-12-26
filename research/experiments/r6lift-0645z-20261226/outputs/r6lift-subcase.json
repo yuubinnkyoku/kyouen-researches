@@ -1,0 +1,115 @@
+{
+ "mode": "subcase",
+ "checks": [
+  {
+   "name": "L0: pi5^j pi5c^(K+2-j) = 5*pi5^(j-1) pi5c^(K-j+1) for (K,K+2) in {(2,4),(4,6),(6,8)}, all 1<=j<=K+1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "filter transfer: im(5w)=0 mod 6 iff im(w)=0 mod 6; re(5w)=kx6 iff re(w)=5*kx6 mod 6 (36 residues x 2 kx)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "O1 correspondence: K=6 orbits {1,3,5} have the same unique forced unit as K=4 {0,2,4} (kx swapped); lifted {2,4}<->{1,3} fail for all type R reps; new endpoints {0,6} fail",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gaussian gcd(5z,5w) = 5*gcd(z,w) up to unit; N scales by 25",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "borders 7a=24b / 24a=7b -> q=625t^2, 3a=4b -> q=25t^2, a=7b -> q=50b^2: never prime q",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "region implication a>7b => 7a>24b (so (a>7b,e=0) empty for (0,1), (a>7b,e=1) empty for (0,5): exactly 10 ground keys)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "grounding: smallest real instance per (rep,region,eps) satisfies the full theorem (10 keys grounded)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "all_ok": true,
+ "ground": [
+  {
+   "q": 37,
+   "key": "((0, 1), 'a<7b', 'e1')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 61,
+   "key": "((0, 5), 'a<7b', 'e1')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 157,
+   "key": "((5, 0), '3a>4b')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 193,
+   "key": "((0, 1), 'a<7b', 'e0')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 313,
+   "key": "((1, 0), '3a<4b')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 349,
+   "key": "((0, 5), 'a<7b', 'e0')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 397,
+   "key": "((1, 0), '3a>4b')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 577,
+   "key": "((0, 1), 'a>7b', 'e1')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 853,
+   "key": "((5, 0), '3a<4b')",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 1321,
+   "key": "((0, 5), 'a>7b', 'e0')",
+   "ok": true,
+   "detail": "ok"
+  }
+ ],
+ "ground_keys": [
+  "((0, 1), 'a<7b', 'e0')",
+  "((0, 1), 'a<7b', 'e1')",
+  "((0, 1), 'a>7b', 'e1')",
+  "((0, 5), 'a<7b', 'e0')",
+  "((0, 5), 'a<7b', 'e1')",
+  "((0, 5), 'a>7b', 'e0')",
+  "((1, 0), '3a<4b')",
+  "((1, 0), '3a>4b')",
+  "((5, 0), '3a<4b')",
+  "((5, 0), '3a>4b')"
+ ]
+}
