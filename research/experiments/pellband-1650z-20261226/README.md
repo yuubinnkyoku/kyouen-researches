@@ -1,8 +1,11 @@
-# pellband: PELL-BAND — Q=p² 帯の完全代数構造・BAND-FORCE・BAND-DANGER・h≤10³⁹ 全帯検証・新 p-素数メンバー発見
+# pellband: PELL-BAND — Q=p² 帯の完全代数構造・BAND-FORCE・BAND-DANGER・h≤10⁴⁵ 全帯検証・新 p-素数メンバー発見
 
 - 日時: 2026-12-26 1650Z（fastlane セッション・K3472）+
   **1755Z 追加**: BAND-KILL（{q,q²}/{q,q³} 全称排除）・
   BAND-4RQ（帯は R ≥ 4R(Q) の障害でない）・bandgcd-check.js。
+  **1740Z 追加**: BAND-GCD-REDUCE（共通素数の quartic 局所化）・
+  EXACT-PAIR・BAND-GCD-COMPOSITE・PELL-K-SPLIT・
+  gcd(q₀,q₁) > 1 の非空虚 104 実例・Pell 末尾 HMAX = 10⁴⁵ 延伸。
 - 前段: K3469（RICHNESS-FLOOR）・K3470（SHARED-SOURCE）・K3471（GAUSS-PAIR）。
   本 kit は **K3470 未解決 (2)「Q = p² 帯での R ≥ 16」** に直接攻撃する。
 - 入力: 出版済み sharedsource-1545z-20261226/scripts/ の lib-extra.js
@@ -163,13 +166,88 @@ R ≥ 16 の判定には影響しない。）
 - 出力: outputs/bandgcd-newmember.json・bandgcd-h4059.json・
   bandgcd-h3.json。
 
+## 1740Z 追加結果（証明は K3472 本文・定理 13–補題 16）
+
+14. **BAND-GCD-REDUCE（全称・証明済み・p は素数でも合成数でもよい）**:
+    d = p 候補で素数 q が q₀・q₁ の両方を割るとき、
+    q ∤ p（BAND-NOP-GEN: q | p ⟹ q | Q ⟹ q ∤ k = cm だが
+    q | q₀ ⟹ q | −2mc² ⟹ q | k で矛盾）・q ∤ k, h
+    （SHARED-SOURCE）・**q | m−c**（ゆえ q ≤ m−c < p < q₀ < q₁）・
+    q ∤ c(c²+1)(c²−1)（c²−1 除外は gcd(F−1,h) = 1 を使用）・
+    **q | 2c⁴+2c²+1（W の c-局所化）・q ≡ 1 (mod 4)**
+    （(2c²+1)² ≡ −1）・p(c²+1) ≡ 2c³ (mod q)。
+    導出: m ≡ c (mod q) で q₀ ≡ p(c²+1)−2c³、Pell 恒等式
+    p² = 2c²m²−2cm+1 ≡ 2c⁴−2c²+1 を組み合わせると
+    (c²−1)²(2c⁴+2c²+1) ≡ 0 (mod q)。
+15. **EXACT-PAIR（全称・証明済み）**: q ∤ c(c²+1) のとき
+    **q | gcd(q₀,q₁) ⟺ q | m−c ∧ p(c²+1) ≡ 2c³ (mod q)**
+    （m ≡ c で q₀ ≡ q₁ ≡ 同一式になることからの正確な同値）。
+    quartic 条件は必要だが十分でない（符号分岐）。
+16. **BAND-GCD-COMPOSITE（全称・証明済み・p 素数メンバー）**:
+    gcd(q₀,q₁) > 1 ⟹ q₀, q₁ ともに合成数（共通素数は
+    q ≤ m−c < p < q₀ の真の約数）。よって危険形 {q,q'} は必ず
+    gcd(q₀,q₁) = 1 を伴い、**gcd(q₀,q₁) > 1 は R ≥ 16 の
+    certificate** である（BAND-DANGER の逆否）。
+17. **PELL-K-SPLIT（全称・証明済み）**: x_{2m+1} − (−1)^m = 4·P_m·P_{m+1}
+    （P_n = Pell 数）。帯メンバーでは k = 2·P_{2j+1}·P_{2j+2}。
+    k の因数分解が常に軽い構造的理由（Pell 数は強 divisibility
+    sequence）。
+18. **K3472 未解決 (4)（gcd(q₀,q₁) > 1 の可能性）は解決**:
+    **実在する** — h ≤ 10³⁹ の 26 メンバーの d = p スライス
+    21,115 windowed + 37,572 relaxed 候補で **104 実例**
+    （windowed 54、すべて p 合成数メンバー、q | p は 0 件）。
+    定理 13 の全条件が 104/104 で違反 0、系 15 の両合成数も
+    104/104。共通素数: 41 (89), 457 (8), 2953 (3), 113 (2),
+    5897 (2)、すべて ≡ 1 (mod 4)。EXACT-PAIR の符号分岐も実例で
+    確定（104 plus / 119 minus）。
+
+## bandgcd2-check.js / bandgcd3-census.js（1740Z・定理 13–16 の機械検証）
+
+- **bandgcd2-check.js**: p 素数メンバー 3 個の全 59 候補で
+  定理 13・系 15 の条件を候補ごとに検証（q₀ > p・q₁ > q₀・
+  gcd(q₀,q₁,c²−1) = 1・危険形）: **違反 0/59**。
+  出力: outputs/bandgcd2-h3.json・bandgcd2-h4059.json・
+  bandgcd2-newmember.json。
+- **bandgcd3-census.js（W-SUPPORT census）**: 26 メンバーの
+  d = p スライス全候補で support G = gcd(m−c, 2c⁴+2c²+1) を
+  計算し（gcd のみ・分解不要）、G > 1 のとき各素因数 q について
+  q | q₀ ∧ q | q₁（congruence-plus）と定理 13 全条件を検証。
+  **104 実例すべて違反 0**。119 minus-branch 観測
+  （quartic は必要だが p-congruence が十分条件の選別をする）。
+  出力: outputs/bandgcd3-census-1e39.json・bandgcd3-census-1e39.log。
+- **Python 独立検証**: 代表 2 実例（h = 325692820333408821261503,
+  c = 32, q = 113 / h ≈ 6.67×10³⁸, c = 21646, q = 41）を
+  lib-extra 非依存の独立コードで全恒等式・window・定理条件を
+  再検証、全 PASS。
+
+## Pell 末尾延伸（pellband-check.js・HMAX = 10⁴⁵・1740Z）
+
+- 30 メンバー中 **28 を完全検証**（45.8 秒）: 全候補
+  **1,434,875 件**・恒等式違反 0・危険形 0・D-class 0・
+  crossCheck 一致。
+- 新規検証メンバー: h = 22643228011924840308557008285075363170939
+  （≈2.26×10⁴⁰・2,421 候補・p 合成数・R(Q) = 81）、
+  h = 26130265504231789982903833058610216366959379
+  （≈2.61×10⁴³・12,925 候補・p 合成数・R(Q) = 729）。
+- **新 p-素数メンバーなし**（h ≤ 10⁴⁵ で 3 個のまま:
+  h = 3, 4059, 9.59×10²¹）。
+- 2 メンバー（h ≈ 7.69×10⁴¹・h ≈ 8.88×10⁴⁴）は N = kQ の約数個
+  （201,553,920 / 134,369,280）が DIV_CAP を超え **skip と明示記録**
+  （検証済みとは主張しない。d-aware 列挙での再検証が次回課題）。
+- 出力: outputs/pellband-tail1e45-extract.json（完全出力からの抽出・旧 26 メンバーの重複候補リストを除く。candCount 合計 1,434,875 が summary と一致）・pellband-tail1e45.log。
+- PELL-K-SPLIT の Python 数値検証: j = 0..5（k = 2·P_{2j+1}·P_{2j+2}:
+  4, 120, 4060, 137904, 4684660, 159140520）+ 偶数 m の負の
+  コントロール（x₅−1 = 4·P₂·P₃ = 40）、全一致。
+
 ## スコープと注意
 
-- 主結果 1–9 は Family A・j=1・h ≡ 3 mod 4 での全称・初等証明付き
+- 主結果 1–9・11–18 は Family A・j=1・h ≡ 3 mod 4 での全称・初等証明付き
   （証明は K3472 本文）。機械検証は証明の転写ミスに対する独立検証
   であり、有限計算を全称の根拠にはしていない。
 - 素数判定は h ~ 2.3×10²²（p < 3.3×10²⁴）まで決定的 MR。
   それを超えるメンバーの p 素数判定は 28-base MR（確率的）。
   ただし「合成数」判定は常に確実で、真の素数は MR を必ず通るため
   **危険形検出の健全性（偽陰性なし）には影響しない**。
+- 1740Z の Pell 末尾延伸は 28/30 メンバーの完全検証と 2 件の
+  明示的 skip 記録からなる（skip メンバーを検証済みとは主張しない）。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。
