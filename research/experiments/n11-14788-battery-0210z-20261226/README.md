@@ -82,3 +82,21 @@ partner classes {12249, 9710, 3610, 6532, 9492}:
 - Env reset: rebuild kit from main (this stake + evidence +
   published per-key raws), k18cal START, fixed audit, runner
   resume.
+
+## Closure (0915z takeover #2, 2026-12-26): STOP_AT_WIN terminal 13/62
+
+- 12 LOSS(2) + 145020 WIN(1) @60M two-impl (first WIN witness
+  for class 14788; gate60 pp1-pp4 WIN node-exact 39,004,800,
+  third A60/B60 pair-identical WIN 46,936,329 clean, legal 104;
+  the 30M battery record stays INDET, escalated per the
+  build_verdict 60M-supp rule); 49 keys unmeasured, moot per
+  stop-first-win.txt (10:52:30Z; 468023 raced the marker touch
+  by seconds, disclosed, completed as the last key). Merge 56
+  gate / 30 third rows; verdict CSV 13 rows, 1 flagged (145020
+  gate-INDET-at-30M vs third-WIN-at-60M, two-impl confirmed in
+  supp); fixed audit 12 PASS + 1 known-limit FAIL (145020
+  WIN-third-row, the 12741 436506 60M-category precedent,
+  manually verified); k18cal START x2 + END PASS. Dual-service:
+  145020 serves 6532+14788 (cross-class adoption is the chain
+  owner's call). 11x11 UNKNOWN, verdicts not consumed;
+  adjudication is the chain owner's.

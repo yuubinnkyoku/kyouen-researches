@@ -4,15 +4,15 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 709,
-  "resolvedLoss2": 694,
-  "indetAt30M": 6,
+  "doneKeysAudited": 757,
+  "resolvedLoss2": 742,
+  "indetAt30M": 7,
   "fail": 0,
   "k18calKitsPass": 19,
-  "k18calGateRows": 308,
-  "k18calThirdRows": 154,
+  "k18calGateRows": 328,
+  "k18calThirdRows": 164,
   "win1": 8,
-  "uniqueDoneKeys": 701,
+  "uniqueDoneKeys": 749,
   "dupKeyPairs": 8
  },
  "findings": [
@@ -53,7 +53,8 @@
   "Addendum-38 (0300z session, 2026-12-26): 6 new keys audited 6/6 PASS 0 FAIL - 14791 ck3/ck4/ck5: 132553 LOSS(2) @15M standard clean (gate 4/4 node-exact 10,090,411, third A/B pair-identical 11,911,988 clean, legal 104, dual 3717+14791), 145097 LOSS(2) @15M cold re-measure (gate 5,008,119, third 5,874,899, legal 108, dual 6536+14791, = the 6536-kit registry pin node-exact, cross-host consistency record), 493384 LOSS(2) @15M first cold-start (gate 5,058,859, third 5,902,313, legal 88); 14788 ck1 (new kit): 350057 LOSS(2) @15M standard clean (gate 4,901,876, third A/B pair-identical 5,763,608 ttOv 1,598,787, legal 98, cross-host consistency vs the 12249 prior marker); 14767 ck4/ck5 (0300z takeover #1): 492988 LOSS(2) (gate 7,255,299, third 8,505,488, legal 106) and 493322 LOSS(2) (gate 10,557,833, third 12,487,830, legal 113), cold re-measures of the 0200z host-death in-flight keys, fixed audit 8/8 PASS on the measuring host. All 17 fetched per-key files git-blob-sha1 verified vs fresh listings; all values match the ck commit messages exactly. k18cal census: 4 new brackets since addendum-37 all pin-exact (6126/12741/14788 env-reset recovery START + 14767 takeover #1 START; 2,794,769 gate / 3,206,199 third / ttOv 66,792) -> counts 284 -> 292 gate / 142 -> 146 third, 19 kits pass unchanged. Ledger totals 623 -> 629 records / 615 -> 621 unique / 609 -> 615 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M / 0 FAIL. 11x11 UNKNOWN, verdicts not consumed.",
   "Addendum-39 (0300z session, 2026-12-26): 11 new keys audited 11/11 PASS 0 FAIL - 14791 ck6/ck7/ck8: 492979 LOSS(2) @15M (gate 6,200,201, third 7,278,950, legal 114), 240247 LOSS(2) @30M battery - the kit's first battery-type key (dual 6860+14791; gate pp1-4 @15M INDET node-exact 15,000,000, b1-b4 @30M node-exact 19,261,132, third A/B @30M pair-identical 22,893,232 clean, legal 106), 491687 LOSS(2) (gate 6,264,063, third 7,387,412, legal 115), 489102 LOSS(2) (gate 4,465,265, third 5,221,478, legal 107); all 7 dual-service keys of 14791 now measured, 7 LOSS(2), 0 WIN; 14788 ck2/ck3: 334590 LOSS(2) (gate 4,874,183, third 5,747,231, legal 106, dual 9710+14788) and 127165 LOSS(2) (gate 6,520,968, third 7,748,700, legal 106, dual 3610+14788); 6126 ck29: 218731 LOSS(2) (gate 11,150,740, third 13,121,177, legal 99) cold re-measure of the 03:07Z reset-lost r17 in-flight key; 12741 ck9: 436485 LOSS(2) (gate 12,146,745, third 14,548,905, legal 109) cold re-measure of the reset-lost r15 in-flight key; 14767 ck6/ck7 (0300z takeover #1): 491725 LOSS(2) (gate 5,174,921, third 6,012,798, legal 110), 489176 LOSS(2) (gate 6,660,274, third 7,854,315, legal 115), 484792 LOSS(2) (gate 6,124,859, third 7,175,414, legal 113), fixed audit 11/11 PASS on the measuring host, all 57 kit raws re-verified blob-sha1 vs main after the 04:02Z env reset. All 40 fetched per-key files git-blob-sha1 verified vs fresh listings; all values match the ck messages exactly. k18cal census: 1 new bracket (14767 env-reset recovery START 2bcd26cb) pin-exact -> 292 -> 294 gate / 146 -> 147 third, 19 kits pass unchanged. Ledger totals 629 -> 640 records / 621 -> 632 unique / 615 -> 626 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M / 0 FAIL. 11x11 UNKNOWN, verdicts not consumed.",
   "Addendum-40 (0300z session, 2026-12-26): 12 new keys audited 12/12 PASS 0 FAIL - 14791 ck9-ck12: 484673 LOSS(2) @15M (gate 6,018,003, third 7,087,497, legal 115, cold re-measure of the reset-lost r1 in-flight key), 467444 LOSS(2) (gate 5,727,689, third 6,693,117, legal 107), 477765 LOSS(2) (gate 4,658,200, third 5,416,138, legal 111), 455608 LOSS(2) (gate 4,863,371, third 5,746,958, legal 114), 439188 LOSS(2) (gate 6,285,474, third 7,458,472, legal 107); 11038 ck22/ck23 (0415z takeover #3): 355625 LOSS(2) (gate 2,900,845, third 3,333,943, legal 110), 351961 LOSS(2) (gate 6,962,380, third 8,202,990, legal 111, 0155z host-death in-flight cold re-measure), 359541 LOSS(2) (gate 2,639,924, third 2,974,186, legal 104, first cold-start); 14767 ck8/ck9 (0300z takeover #1): 478788 LOSS(2) (gate 5,895,321, third 6,892,259, legal 97), 477893 LOSS(2) (gate 7,021,177, third 8,344,566, legal 109), 468293 LOSS(2) (gate 4,851,170, third 5,588,834, legal 110), 455725 LOSS(2) (gate 3,483,936, third 4,048,857, legal 112), fixed audit 15/15 PASS on the measuring host, all 20 repo raws blob-sha1 identical to local. 274934 supp200 RESOLVED: the first cross-battery INDET-at-30M key to survive the 60M third lane falls at 200M - third A200/B200 @200M pair-identical LOSS(2) clean 89,673,482 nodes (inner 42,985,314, ttOv 85,479,178, wall 1263.71/1260.80s), published as n11-274934-supp200-0300z-20261226 (MANIFEST-sha256 verified), third-274934.txt 6 -> 8 rows, ledger flag appended with res=0 battery measurement unchanged (369389/368339 precedent), indetAt30M=6 unchanged. All 40 fetched per-key files git-blob-sha1 verified vs fresh listings; all values match the ck messages exactly. k18cal census: 1 new bracket (11038 takeover #3 START 49ec19e7) pin-exact (gate 30 rows all 2,794,769/legal 88, third 15 rows all 3,206,199/ttOv 66,792) -> 294 -> 296 gate / 147 -> 148 third, 19 kits pass unchanged. Ledger totals 640 -> 652 records / 632 -> 644 unique / 626 -> 638 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M / 0 FAIL. 11x11 UNKNOWN, verdicts not consumed.",
-  "Addendum-41 (0300z session, 2026-12-26): 10 new keys audited 10/10 PASS 0 FAIL - 14791 ck13: 418324 LOSS(2) @15M (gate 5,000,801, third 5,858,738, legal 109), 493409 LOSS(2) (gate 4,371,741, third 5,096,039, legal 106); 11038 ck24/ck25 (0415z takeover #3): 363019 LOSS(2) (gate 3,908,022, third 4,535,543, legal 108), 366322 LOSS(2) (gate 5,389,834, third 6,196,944, legal 99), 369754 LOSS(2) (gate 6,287,251, third 7,343,897, legal 108), 372857 LOSS(2) (gate 1,879,486, third 2,127,103, legal 111), 375695 LOSS(2) (gate 2,477,251, third 2,818,920, legal 104), fixed audit 32/32 PASS on the measuring host; 14767 ck10/ck11 (0300z takeover #1): 418439 LOSS(2) (gate 6,102,301, third 7,205,774, legal 108), 493330 LOSS(2) (gate 5,651,314, third 6,526,432, legal 115), 493122 LOSS(2) (gate 3,602,128, third 4,170,456, legal 96), fixed audit 18/18 PASS on the measuring host, all 15 repo raws blob-sha1 identical to local. All 35 fetched per-key files git-blob-sha1 verified vs fresh listings; all values match the ck messages exactly. k18cal census: no new brackets, 296 gate / 148 third / 19 kits unchanged. Ledger totals 652 -> 662 records / 644 -> 654 unique / 638 -> 648 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M / 0 FAIL. 11x11 UNKNOWN, verdicts not consumed."
+  "Addendum-41 (0300z session, 2026-12-26): 10 new keys audited 10/10 PASS 0 FAIL - 14791 ck13: 418324 LOSS(2) @15M (gate 5,000,801, third 5,858,738, legal 109), 493409 LOSS(2) (gate 4,371,741, third 5,096,039, legal 106); 11038 ck24/ck25 (0415z takeover #3): 363019 LOSS(2) (gate 3,908,022, third 4,535,543, legal 108), 366322 LOSS(2) (gate 5,389,834, third 6,196,944, legal 99), 369754 LOSS(2) (gate 6,287,251, third 7,343,897, legal 108), 372857 LOSS(2) (gate 1,879,486, third 2,127,103, legal 111), 375695 LOSS(2) (gate 2,477,251, third 2,818,920, legal 104), fixed audit 32/32 PASS on the measuring host; 14767 ck10/ck11 (0300z takeover #1): 418439 LOSS(2) (gate 6,102,301, third 7,205,774, legal 108), 493330 LOSS(2) (gate 5,651,314, third 6,526,432, legal 115), 493122 LOSS(2) (gate 3,602,128, third 4,170,456, legal 96), fixed audit 18/18 PASS on the measuring host, all 15 repo raws blob-sha1 identical to local. All 35 fetched per-key files git-blob-sha1 verified vs fresh listings; all values match the ck messages exactly. k18cal census: no new brackets, 296 gate / 148 third / 19 kits unchanged. Ledger totals 652 -> 662 records / 644 -> 654 unique / 638 -> 648 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M / 0 FAIL. 11x11 UNKNOWN, verdicts not consumed.",
+  "145020 (14788, dual-service 6532+14788): third-lane 60M supplement pair-identical WIN(1) clean 46936329 nodes (A60/B60 @60M). Done marker stays INDET @30M (gate 15M+30M budget-exact INDET, third A/B/A30/B30 runlimit:cap 30000001). WIN-signaled row pending the 0915z session's gate 60M two-impl 4-pass confirmation (launched 10:01:35Z); NOT adjudicated here - verdicts not consumed."
  ],
  "kits": {
   "n11-10502-battery-1523z-20261223": {
@@ -1252,8 +1253,8 @@
    ]
   },
   "n11-11038-battery-1649z-20261223": {
-   "done": 49,
-   "pass": 49,
+   "done": 62,
+   "pass": 62,
    "keys": [
     {
      "k": "273111",
@@ -1744,6 +1745,136 @@
      "ta": 15000000,
      "l": 98,
      "f": "addendum-42"
+    },
+    {
+     "k": "111491",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7017073,
+     "tn": 8280442,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-52"
+    },
+    {
+     "k": "180663",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5003457,
+     "tn": 5824693,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-52"
+    },
+    {
+     "k": "285610",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5438158,
+     "tn": 6327725,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-52"
+    },
+    {
+     "k": "379408",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5876767,
+     "tn": 6905367,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388532",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3670545,
+     "tn": 4213421,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388538",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5459615,
+     "tn": 6300382,
+     "ta": 15000000,
+     "l": 112,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388539",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 12090541,
+     "tn": 14120253,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388540",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4215276,
+     "tn": 4836035,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388542",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6950424,
+     "tn": 8122352,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388544",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10570154,
+     "tn": 12770389,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388545",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10111594,
+     "tn": 12065684,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-52"
+    },
+    {
+     "k": "388546",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15989402,
+     "tn": 18954266,
+     "ta": 30000000,
+     "l": 114,
+     "f": "battery30,addendum-52"
+    },
+    {
+     "k": "67670",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2789713,
+     "tn": 3176209,
+     "ta": 15000000,
+     "l": 103,
+     "f": "addendum-52"
     }
    ]
   },
@@ -6653,8 +6784,8 @@
    ]
   },
   "n11-14767-battery-0200z-20261226": {
-   "done": 19,
-   "pass": 19,
+   "done": 44,
+   "pass": 44,
    "sliceMissing": [],
    "keys": [
     {
@@ -6846,6 +6977,256 @@
      "ta": 15000000,
      "l": 115,
      "f": "addendum-42"
+    },
+    {
+     "k": "396979",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6142956,
+     "tn": 7143304,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-52"
+    },
+    {
+     "k": "423178",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7708519,
+     "tn": 9033102,
+     "ta": 15000000,
+     "l": 112,
+     "f": "addendum-52"
+    },
+    {
+     "k": "427343",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8395193,
+     "tn": 9965484,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-52"
+    },
+    {
+     "k": "439301",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 17372154,
+     "tn": 20785117,
+     "ta": 30000000,
+     "l": 112,
+     "f": "battery30,addendum-52"
+    },
+    {
+     "k": "442812",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3807541,
+     "tn": 4346816,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "446313",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4660227,
+     "tn": 5439475,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "458559",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4848219,
+     "tn": 5608029,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "461127",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9673556,
+     "tn": 11442738,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "470518",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9021171,
+     "tn": 10775843,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "472533",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7950388,
+     "tn": 9315002,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "479427",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7269141,
+     "tn": 8636973,
+     "ta": 15000000,
+     "l": 96,
+     "f": "addendum-52"
+    },
+    {
+     "k": "480891",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4262218,
+     "tn": 4901677,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "485854",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2365006,
+     "tn": 2667225,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-52"
+    },
+    {
+     "k": "486769",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2719976,
+     "tn": 3079193,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-52"
+    },
+    {
+     "k": "487645",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4584508,
+     "tn": 5308393,
+     "ta": 15000000,
+     "l": 105,
+     "f": "addendum-52"
+    },
+    {
+     "k": "489825",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3528842,
+     "tn": 4024500,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-52"
+    },
+    {
+     "k": "490411",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9355096,
+     "tn": 10989104,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "490925",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7697823,
+     "tn": 9027364,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-52"
+    },
+    {
+     "k": "492364",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7446942,
+     "tn": 8761229,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "492616",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4182935,
+     "tn": 4820842,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "493211",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4036548,
+     "tn": 4635537,
+     "ta": 15000000,
+     "l": 102,
+     "f": "addendum-52"
+    },
+    {
+     "k": "493292",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5300942,
+     "tn": 6231380,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-52"
+    },
+    {
+     "k": "493339",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4673392,
+     "tn": 5449464,
+     "ta": 15000000,
+     "l": 110,
+     "f": "addendum-52"
+    },
+    {
+     "k": "493348",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 9019912,
+     "tn": 10569013,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "89676",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3552529,
+     "tn": 4044922,
+     "ta": 15000000,
+     "l": 100,
+     "f": "addendum-52"
     }
    ]
   },
@@ -7257,8 +7638,8 @@
    ]
   },
   "n11-14788-battery-0210z-20261226": {
-   "done": 3,
-   "pass": 3,
+   "done": 13,
+   "pass": 13,
    "sliceMissing": [],
    "keys": [
     {
@@ -7290,6 +7671,106 @@
      "ta": 15000000,
      "l": 106,
      "f": "addendum-39"
+    },
+    {
+     "k": "145020",
+     "cap": 30000000,
+     "res": 0,
+     "gn": 15000000,
+     "tn": 30000001,
+     "ta": 30000000,
+     "l": 104,
+     "f": "indet30,addendum-52,supp60-third-WIN-46936329"
+    },
+    {
+     "k": "251956",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5653751,
+     "tn": 6720548,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-52"
+    },
+    {
+     "k": "454895",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 10779913,
+     "tn": 12630255,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-52"
+    },
+    {
+     "k": "468023",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7502835,
+     "tn": 9003434,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "477621",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5922837,
+     "tn": 7005999,
+     "ta": 15000000,
+     "l": 114,
+     "f": "addendum-52"
+    },
+    {
+     "k": "484521",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7067704,
+     "tn": 8363365,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-52"
+    },
+    {
+     "k": "489006",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6052126,
+     "tn": 7082518,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-52"
+    },
+    {
+     "k": "491634",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7104817,
+     "tn": 8418165,
+     "ta": 15000000,
+     "l": 107,
+     "f": "addendum-52"
+    },
+    {
+     "k": "492959",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8588595,
+     "tn": 10322800,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-52"
+    },
+    {
+     "k": "493381",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5445717,
+     "tn": 6386747,
+     "ta": 15000000,
+     "l": 99,
+     "f": "addendum-52"
     }
    ]
   }

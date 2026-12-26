@@ -1791,3 +1791,59 @@ run by the 2030z long-lane session. No new measurements; audit only.
   measured, runner r01 active (492586 + 490868 in flight), 0 WIN,
   0 INDET rows so far.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-52 (1030z, 2026-12-26)
+
+- 48 new keys audited 48/48 PASS 0 FAIL from 3 kits:
+  - 14767 (0850z takeover #2, ck13-ck25): 25 keys - 24 LOSS(2)
+    @15M standard + 439301 LOSS(2) @30M battery (reset-lost
+    in-flight cold re-measure; pp @15M budget-exact INDET, b1-b4
+    @30M node-exact 17,372,154, third A/B @30M pair-identical
+    20,785,117 clean, legal 112).
+  - 14788 (0915z takeover #2, ck4-ck10): 10 keys - 9 LOSS(2)
+    @15M standard (251956, 454895, 468023, 477621, 484521, 489006,
+    491634, 492959, 493381) + 145020 INDET @30M battery-exhausted
+    (dual-service 6532+14788; gate 15M+30M budget-exact INDET,
+    third A/B/A30/B30 runlimit:cap 30,000,001) carrying the 60M
+    third-lane supplement published by the 0915z session
+    (addendum-1, 10:01:49Z): A60/B60 @60M pair-identical WIN(1)
+    clean 46,936,329. WIN-signaled row, NOT adjudicated here; the
+    0915z session launched a gate 60M two-impl 4-pass confirmation
+    at 10:01:35Z. Ledger records it as indet30 with
+    supp60-third-WIN-46936329; verdicts NOT consumed.
+  - 11038 (0735z takeover #4, ck36-ck43 + TERMINAL CLOSURE
+    b56821ed): 13 keys - 12 LOSS(2) @15M standard + 388546 LOSS(2)
+    @30M battery (b1-b4 @30M node-exact 15,989,402, third A/B @30M
+    pair-identical 18,954,266 clean, legal 114). 11038 is now
+    fully audited 62/62 (TERMINAL CLOSURE 62/62 all LOSS(2),
+    WIN witness 0).
+- Method: every done key's done/gate/third/legal/slice file
+  fetched from main and byte-verified against git blob sha1 from
+  fresh GitHub directory listings (bash sha1sum), invariants per
+  the ledger method. One stale-listing artifact during the audit:
+  the first 14788 listing predated the 0915z session's
+  third-145020.txt update (628 -> 932 bytes); re-fetched and
+  re-verified byte-exact against the fresh listing (443fa10d...).
+  All 48 keys verified against fresh listings at push time.
+- All 48 keys new to the ledger (dup check vs 709 records:
+  0 hits); dupKeyPairs unchanged at 8; cross-kit WIN/LOSS
+  conflict check 0.
+- k18cal census: 308 -> 328 gate rows / 154 -> 164 third rows
+  (+10 brackets: 14767 post-reset recovery, 14788 takeover #2 +
+  post-reset recovery, 14791 takeover #2 START (this session),
+  11038 closure END, 12741 takeover #8 START, and others as
+  published), all pin-exact (gate 2,794,769 result=2, third
+  3,206,199 / 1,825,665 / ttOv 66,792 clean), 19/19 kits pass,
+  0 merged rows.
+- Ledger totals machine recount (addendum-23 drift class): the
+  pre-addendum-52 totals held resolvedLoss2=694 while the records
+  held 695 res=2 rows (+1 drift); all totals are now recounted
+  from records: 757 records / 749 unique / 742 LOSS(2) + 8 WIN(1)
+  + 7 INDET-at-30M, 0 FAIL.
+- Ledger: 14767 19 -> 44; 14788 3 -> 13; 11038 49 -> 62.
+- Battery status at audit time (observation only): 14767 44/62
+  (0850z r5 active, ck25 10:46Z), 14788 13/62 (0915z active, ck10
+  10:42Z), 12741 23/62 (0735z takeover #8 evidence 09:20Z, no ck
+  since), 14791 40/62 (1030z takeover #2 = this session, runner
+  r02 active 492586 + 490868 in flight).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
