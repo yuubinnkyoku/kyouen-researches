@@ -1578,3 +1578,29 @@ run by the 2030z long-lane session. No new measurements; audit only.
   12741 r16 (19/62, last ck 04:02Z).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-42 (0640z, 2026-12-26)
+
+- 29 new keys audited 29/29 PASS 0 FAIL: 14791 ck14-ck16 (384560,
+  468183 @30M battery, 485743, 489758, 492042, 493113), 14767 ck12
+  (492068), 11038 ck26-ck35 (167295, 378365, 381071, 383475, 385995,
+  388300, 388384, 388534, 388541, 388548, 388549, 388550, 388551,
+  388552, 388553, 388554, 53612), 12741 ck10/ck11 (114644, 436480,
+  436482, 436487), and 6126 ck30 (218867 WIN(1), the battery's
+  STOP_AT_WIN terminal child: gate 4/4 node-exact WIN 10,865,745 @15M,
+  third A/B pair-identical WIN 12,920,547 clean, legal 86,
+  stop-first-win marker consistent - adoption-pending projection
+  input only, verdict NOT consumed).
+- All 29 keys new to the ledger (dup check vs 662 records: 0 hits);
+  dupKeyPairs unchanged at 8.
+- k18cal census fresh recount at addendum-42: 19 kits, 304 gate rows /
+  152 third rows, all pin-exact (gate `replay,0,5,88,0,15000000,2,
+  2794769`, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean). The
+  +8/+4 delta vs addendum-41's 296/148 is exactly the 4 new START
+  brackets since that census: 14767 post-reset recovery (04:08:38Z),
+  14788 takeover #1 (05:56:26Z), 12741 takeover #7 (05:49:46Z), 6126
+  takeover #7 (06:51:35Z).
+- Ledger: 14791 18 -> 24, 14767 18 -> 19, 11038 32 -> 49, 12741
+  19 -> 23, 6126 33 -> 34; totals 662 -> 691 records / 654 -> 683
+  unique / 648 -> 676 LOSS(2) + 8 WIN(1) + 6 INDET-at-30M, 0 FAIL.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

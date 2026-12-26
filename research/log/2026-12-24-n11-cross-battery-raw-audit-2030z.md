@@ -1273,3 +1273,38 @@
   12741 r16 (19/62, last ck 04:02Z).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+
+## Addendum-42 (0640z session, 2026-12-26)
+
+- 29 new published keys audited 29/29 PASS 0 FAIL (fetch +
+  git-blob-sha1 verification against fresh listings, per-key invariant
+  re-parse: gate node-exactness at the resolving cap, third A/B
+  pair-identity, legal/key consistency, slice KEY_DONE == done
+  marker): 14791 ck14-ck16 6 keys (468183 is the 2nd 30M-battery
+  key of that kit: 15M pp1-pp4 INDET cap-exact 15,000,000 -> b1-b4
+  @30M 4/4 node-exact 19,580,404 LOSS(2), third A/B pair-identical
+  23,569,737 clean); 14767 ck12 492068; 11038 ck26-ck35 17 keys (all
+  LOSS(2) @15M standard clean); 12741 ck10/ck11 4 keys (all LOSS(2)
+  @15M, node counts match the ck messages and the 0537z knowledge
+  entry exactly - cross-host determinism).
+- 6126 ck30 218867 WIN(1) (0640z takeover #7 session, runner r19):
+  the battery's STOP_AT_WIN terminal child. gate 4/4 node-exact
+  WIN(1) 10,865,745 @15M, third A/B pair-identical WIN(1) 12,920,547
+  (ttHits 6,878,003) clean, legal 86, stop-first-win marker
+  consistent. Adoption-pending projection input under ifadopted_r6
+  only; verdict NOT consumed; WIN/LOSS adjudication is the chain
+  owner's alone.
+- k18cal census fresh recount: 304 gate / 152 third rows across the
+  19 kits, all pin-exact (bad=0); delta vs addendum-41 = the 4 new
+  START brackets (14767 recovery, 14788 takeover #1, 12741
+  takeover #7, 6126 takeover #7).
+- Ledger: 662 -> 691 records / 654 -> 683 unique / 648 -> 676
+  LOSS(2) + 7 -> 8 WIN(1) + 6 INDET-at-30M, 0 FAIL; dupKeyPairs 8
+  unchanged (all 29 keys new).
+- Battery status at audit time (observation only): 6126 STOP_AT_WIN
+  terminal pending in-flight completion (74775 30M battery + 212998
+  in flight on the takeover #7 host); 11038 r15 active 49/62; 12741
+  r17 (0537z lineage) 23/62; 14788 r3 (0537z lineage) 3/62; 14791
+  24/62 silent since 05:02Z; 14767 19/62 silent since 04:58Z.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
