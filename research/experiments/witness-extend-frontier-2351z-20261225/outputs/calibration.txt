@@ -1,0 +1,33 @@
+PASS census 5x12 q=6: 212 (expect 212) 193ms
+PASS census 5x15 q=5: 629 (expect 629) 270ms
+PASS census 5x23 q=6: 996 (expect 996) 519ms
+PASS census 5x27 q=5: 2355 (expect 2355) 1178ms
+PASS census 6x23 q=6: 1890 (expect 1890) 1116ms
+PASS census 6x24 q=6: 2088 (expect 2088) 982ms
+PASS census 6x25 q=6: 2302 (expect 2302) 1540ms
+PASS verify 6x29 q=5 size=23 rows=[4,4,4,4,3,4]
+PASS verify 6x22 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x19 q=6 size=29 rows=[5,5,5,4,5,5]
+PASS verify 6x21 q=6 size=29 rows=[5,5,5,5,4,5]
+PASS verify 6x30 q=5 size=23 rows=[4,4,4,4,3,4]
+PASS verify 6x30 q=5 size=23 rows=[4,4,4,4,3,4]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x23 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x20 q=7 size=35 rows=[6,6,5,6,6,6]
+PASS verify 6x21 q=7 size=35 rows=[6,6,5,6,6,6]
+PASS verify 6x22 q=7 size=35 rows=[6,6,5,6,6,6]
+PASS verify 5x20 q=6 size=24 rows=[4,5,5,5,5]
+PASS verify 5x21 q=6 size=24 rows=[4,5,5,5,5]
+PASS verify 5x22 q=6 size=24 rows=[4,5,5,5,5]
+PASS verify 6x25 q=6 size=29 rows=[5,5,4,5,5,5]
+PASS verify 6x24 q=6 size=29 rows=[5,4,5,5,5,5]
+PASS verify 6x24 q=6 size=29 rows=[5,5,4,5,5,5]
+PASS verify 6x18 q=8 size=41 rows=[7,6,7,7,7,7]
+PASS verify 6x31 q=5 size=23 rows=[4,4,4,4,4,3]
+ALL CALIBRATION PASS
