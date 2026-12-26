@@ -1,0 +1,153 @@
+{
+ "mode": "shape",
+ "identity": "D = 2*max(Dy, Dx+z) - z; L-CONC (Dx,Dy)!=(0,0); L-AUTO |z|<=5 for D<=5",
+ "eqconf": "kernel Dx<=5 at q0=2h forces Dx=h (h=2: Dx in {2,4}); Dx=1 impossible; q0>=12: no kernel Dx<=5",
+ "perQ0": [
+  {
+   "q0": 4,
+   "h": 2,
+   "nKernel": 17,
+   "nEndpoint": 23,
+   "kernelD45": [
+    "(z=-5,Dx=2,Dy=0)D=5",
+    "(z=-5,Dx=4,Dy=0)D=5",
+    "(z=-4,Dx=2,Dy=0)D=4",
+    "(z=-4,Dx=4,Dy=0)D=4",
+    "(z=-3,Dx=2,Dy=1)D=5",
+    "(z=-3,Dx=4,Dy=0)D=5",
+    "(z=-3,Dx=4,Dy=1)D=5",
+    "(z=-2,Dx=2,Dy=1)D=4",
+    "(z=-1,Dx=2,Dy=2)D=5",
+    "(z=1,Dx=2,Dy=0)D=5",
+    "(z=1,Dx=2,Dy=1)D=5",
+    "(z=1,Dx=2,Dy=2)D=5",
+    "(z=1,Dx=2,Dy=3)D=5"
+   ],
+   "kernelAll": [
+    "(z=-5,Dx=2,Dy=0)D=5",
+    "(z=-5,Dx=4,Dy=0)D=5",
+    "(z=-4,Dx=2,Dy=0)D=4",
+    "(z=-4,Dx=4,Dy=0)D=4",
+    "(z=-3,Dx=2,Dy=0)D=3",
+    "(z=-3,Dx=2,Dy=1)D=5",
+    "(z=-3,Dx=4,Dy=0)D=5",
+    "(z=-3,Dx=4,Dy=1)D=5",
+    "(z=-2,Dx=2,Dy=0)D=2",
+    "(z=-2,Dx=2,Dy=1)D=4",
+    "(z=-1,Dx=2,Dy=0)D=3",
+    "(z=-1,Dx=2,Dy=1)D=3",
+    "(z=-1,Dx=2,Dy=2)D=5",
+    "(z=1,Dx=2,Dy=0)D=5",
+    "(z=1,Dx=2,Dy=1)D=5",
+    "(z=1,Dx=2,Dy=2)D=5",
+    "(z=1,Dx=2,Dy=3)D=5"
+   ],
+   "d3Check": true,
+   "d3Missing": [],
+   "d3Extra": []
+  },
+  {
+   "q0": 6,
+   "h": 3,
+   "nKernel": 9,
+   "nEndpoint": 23,
+   "kernelD45": [
+    "(z=-5,Dx=3,Dy=0)D=5",
+    "(z=-4,Dx=3,Dy=0)D=4",
+    "(z=-3,Dx=3,Dy=1)D=5",
+    "(z=-2,Dx=3,Dy=0)D=4",
+    "(z=-2,Dx=3,Dy=1)D=4",
+    "(z=-1,Dx=3,Dy=0)D=5",
+    "(z=-1,Dx=3,Dy=1)D=5",
+    "(z=-1,Dx=3,Dy=2)D=5"
+   ],
+   "kernelAll": [
+    "(z=-5,Dx=3,Dy=0)D=5",
+    "(z=-4,Dx=3,Dy=0)D=4",
+    "(z=-3,Dx=3,Dy=0)D=3",
+    "(z=-3,Dx=3,Dy=1)D=5",
+    "(z=-2,Dx=3,Dy=0)D=4",
+    "(z=-2,Dx=3,Dy=1)D=4",
+    "(z=-1,Dx=3,Dy=0)D=5",
+    "(z=-1,Dx=3,Dy=1)D=5",
+    "(z=-1,Dx=3,Dy=2)D=5"
+   ],
+   "d3Check": true,
+   "d3Missing": [],
+   "d3Extra": []
+  },
+  {
+   "q0": 8,
+   "h": 4,
+   "nKernel": 4,
+   "nEndpoint": 23,
+   "kernelD45": [
+    "(z=-5,Dx=4,Dy=0)D=5",
+    "(z=-4,Dx=4,Dy=0)D=4",
+    "(z=-3,Dx=4,Dy=0)D=5",
+    "(z=-3,Dx=4,Dy=1)D=5"
+   ],
+   "kernelAll": [
+    "(z=-5,Dx=4,Dy=0)D=5",
+    "(z=-4,Dx=4,Dy=0)D=4",
+    "(z=-3,Dx=4,Dy=0)D=5",
+    "(z=-3,Dx=4,Dy=1)D=5"
+   ],
+   "d3Check": true,
+   "d3Missing": [],
+   "d3Extra": []
+  },
+  {
+   "q0": 10,
+   "h": 5,
+   "nKernel": 1,
+   "nEndpoint": 23,
+   "kernelD45": [
+    "(z=-5,Dx=5,Dy=0)D=5"
+   ],
+   "kernelAll": [
+    "(z=-5,Dx=5,Dy=0)D=5"
+   ],
+   "d3Check": true,
+   "d3Missing": [],
+   "d3Extra": []
+  },
+  {
+   "q0": 12,
+   "h": 6,
+   "nKernel": 0,
+   "nEndpoint": 23,
+   "kernelD45": [],
+   "kernelAll": [],
+   "d3Check": true,
+   "d3Missing": [],
+   "d3Extra": []
+  }
+ ],
+ "endpointIndependence": true,
+ "endpointAll": [
+  "(z=-3,Dx=0,Dy=1)D=5",
+  "(z=-2,Dx=0,Dy=1)D=4",
+  "(z=-1,Dx=0,Dy=1)D=3",
+  "(z=-1,Dx=0,Dy=2)D=5",
+  "(z=1,Dx=0,Dy=1)D=1",
+  "(z=1,Dx=0,Dy=2)D=3",
+  "(z=1,Dx=0,Dy=3)D=5",
+  "(z=2,Dx=0,Dy=1)D=2",
+  "(z=2,Dx=0,Dy=2)D=2",
+  "(z=2,Dx=0,Dy=3)D=4",
+  "(z=3,Dx=0,Dy=1)D=3",
+  "(z=3,Dx=0,Dy=2)D=3",
+  "(z=3,Dx=0,Dy=3)D=3",
+  "(z=3,Dx=0,Dy=4)D=5",
+  "(z=4,Dx=0,Dy=1)D=4",
+  "(z=4,Dx=0,Dy=2)D=4",
+  "(z=4,Dx=0,Dy=3)D=4",
+  "(z=4,Dx=0,Dy=4)D=4",
+  "(z=5,Dx=0,Dy=1)D=5",
+  "(z=5,Dx=0,Dy=2)D=5",
+  "(z=5,Dx=0,Dy=3)D=5",
+  "(z=5,Dx=0,Dy=4)D=5",
+  "(z=5,Dx=0,Dy=5)D=5"
+ ]
+}
