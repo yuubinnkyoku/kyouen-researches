@@ -1,0 +1,39 @@
+{
+ "mode": "verify",
+ "theorem": "K63-GAMMATYPE",
+ "checks": [
+  {
+   "name": "B1: R-family gamma = [a even]^[3|a]^((K/2)%2), K in {2,4,6,8}",
+   "ok": true,
+   "detail": "17888 instances, 0 bad"
+  },
+  {
+   "name": "B2: I-family gamma = 1^[a even]^[ell=3 or 1 mod 4 by K mod 4], K in {1,3,5,7}",
+   "ok": true,
+   "detail": "18016 instances, 0 bad"
+  },
+  {
+   "name": "B3: type R (K even) / type A (K odd) <=> gamma = floor(K/2) mod 2",
+   "ok": true,
+   "detail": "35904 instances, 0 bad, tally {\"(1, 'A')\": 2261, \"(1, 'B')\": 2243, \"(2, 'M')\": 2243, \"(2, 'R')\": 2229, \"(3, 'A')\": 2261, \"(3, 'B')\": 2243, \"(4, 'M')\": 2243, \"(4, 'R')\": 2229, \"(5, 'A')\": 2261, \"(5, 'B')\": 2243, \"(6, 'M')\": 2243, \"(6, 'R')\": 2229, \"(7, 'A')\": 2261, \"(7, 'B')\": 2243, \"(8, 'M')\": 2243, \"(8, 'R')\": 2229}"
+  },
+  {
+   "name": "B1b: four-regime case analysis (a^2,b^2) mod 12 -> type/x/gamma",
+   "ok": true,
+   "detail": "8 regimes, 0 bad"
+  },
+  {
+   "name": "B2b: eight-residue case analysis -> type/gamma (K=5)",
+   "ok": true,
+   "detail": "8 residues, 0 bad"
+  },
+  {
+   "name": "B5: brute-force class point counts = k predictions (K in {1..8}, q < 20000, both classes nonempty)",
+   "ok": true,
+   "detail": "8992 classes, 0 bad, stats {\"(1, 'A')\": 281, \"(1, 'B')\": 288, \"(2, 'M')\": 278, \"(2, 'R')\": 277, \"(3, 'A')\": 281, \"(3, 'B')\": 288, \"(4, 'M')\": 278, \"(4, 'R')\": 277, \"(5, 'A')\": 281, \"(5, 'B')\": 288, \"(6, 'M')\": 278, \"(6, 'R')\": 277, \"(7, 'A')\": 281, \"(7, 'B')\": 288, \"(8, 'M')\": 278, \"(8, 'R')\": 277}"
+  }
+ ],
+ "all_ok": true,
+ "qmax_sweep": 200000,
+ "qmax_enum": 20000
+}
