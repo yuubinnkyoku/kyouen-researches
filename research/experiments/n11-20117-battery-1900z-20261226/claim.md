@@ -1,0 +1,47 @@
+claim (1900z): class-20117 battery - u62-band viable_rank 188 =
+20117@62 from-scratch battery.
+
+- Queue state at stake: per-class-summary-r6-u62.csv rank 188 =
+  20117@62 (62 unknown, 0 winchild, groups_served 3); rank 187 =
+  20111 claimed by the 1845z session (stake 0bb07feb, 19:39:20Z,
+  active); rank 186 = 17113 CLOSED by this session (1900z
+  takeover #1, closure data 49624962 + docs 5c13feb0). Ranks
+  155-187 all claimed or closed. No 20117 claim, experiment
+  directory or battery commit existed at the pre-push re-check
+  (the only main-side 20117 mentions are the 20111 kit's
+  serves-closure list and the band-scan worklist CSVs).
+- Keys: 62 keys, 54th consecutive extraction (filter verified
+  byte-exact against the published keys-17113.txt AND the
+  published keys-20111.txt sha256
+  981d12d613ec3073142331efcbe163afd62bd9b101c364fb48341349001b8684),
+  sha256
+  14c63d8897ff5128b19f4d1939d4c7d79f1f996206c78011de5a7a046f01f6cf,
+  legal mean 104.403 (min 93 max 113), 0 dup s5_index, 0 dup
+  key, 0 winchild.
+- Serves-closure {20117, 20111, 16635, 17004, 17180, 18134,
+  18958, 19659}: 7 dual-service keys (556600/16635,
+  655219/19659, 665373/20111, 547201/17004, 566239/17180,
+  605912/18134, 634913/18958). No partner-class battery kits
+  exist for 16635/17004/17180/18134/18958/19659; the 20111 kit
+  (1845z) is measuring 665373 in-flight -> 665373 is
+  re-measured cold here for a cross-kit reproducibility record
+  (562112/562139 same-engine precedent). Registry
+  (published-winchild-registry.csv, 86 rows): 0 hits on all 62
+  keys.
+- Kit: sed 17113 -> 20117 from the published CLOSED 17113 kit
+  (closure docs 5c13feb0; 0 natural 20117 tokens in the 17113
+  originals, engine pins unchanged: jsreplay sha256 845856175d...
+  / third_impl 08ea958ff59c... / k18.csv ece228430fce...,
+  inverse roundtrip 6/6 byte-exact).
+- k18cal START PASS 19:47:12Z on this sandbox host (gate
+  pp1/pp2 node-exact 2,794,769, third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean); runner per
+  parallel_slice_20117.sh (maxpar 2, done-marker skip,
+  STOP_AT_WIN, budget 100000s, setsid detached).
+- 20117 measurement owned by this sandbox lane (1900z lineage,
+  long-term lane, same lineage as the 17113 takeover #1
+  closure); parallel instances should not duplicate; a foreign
+  publish on this kit triggers yield per the first-claim
+  precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
