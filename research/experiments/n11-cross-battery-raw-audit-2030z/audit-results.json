@@ -4,15 +4,15 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 706,
-  "resolvedLoss2": 691,
+  "doneKeysAudited": 709,
+  "resolvedLoss2": 694,
   "indetAt30M": 6,
   "fail": 0,
   "k18calKitsPass": 19,
   "k18calGateRows": 308,
   "k18calThirdRows": 154,
   "win1": 8,
-  "uniqueDoneKeys": 698,
+  "uniqueDoneKeys": 701,
   "dupKeyPairs": 8
  },
  "findings": [
@@ -6850,8 +6850,8 @@
    ]
   },
   "n11-14791-battery-0300z-20261226": {
-   "done": 37,
-   "pass": 37,
+   "done": 40,
+   "pass": 40,
    "sliceMissing": [],
    "keys": [
     {
@@ -6945,6 +6945,16 @@
      "f": "addendum-46"
     },
     {
+     "k": "427221",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4919295,
+     "tn": 5761210,
+     "ta": 15000000,
+     "l": 102,
+     "f": "addendum-51"
+    },
+    {
      "k": "427888",
      "cap": 15000000,
      "res": 2,
@@ -7003,6 +7013,16 @@
      "ta": 15000000,
      "l": 112,
      "f": "addendum-45"
+    },
+    {
+     "k": "461012",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 13294673,
+     "tn": 15509078,
+     "ta": 30000000,
+     "l": 103,
+     "f": "third-esc,addendum-51"
     },
     {
      "k": "467444",
@@ -7193,6 +7213,16 @@
      "ta": 15000000,
      "l": 101,
      "f": "addendum-47"
+    },
+    {
+     "k": "493284",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5341126,
+     "tn": 6313121,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-51"
     },
     {
      "k": "493384",
