@@ -1,0 +1,598 @@
+{
+ "mode": "subcase",
+ "checks": [
+  {
+   "name": "pi5 has order 8 mod 6 (pi5^4 = (5,0), pi5^8 = (1,0)); pi5^m in U6 iff m = 0 or 4 mod 8",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "5^2 = 1 mod 6 (involution); 5*U6 = U6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "B_j identity: pi5^j pi5c^(K-j) = 5^min(j,K-j) pi5^(2j-K) exact in Z[i] for K = 2..16, all j; 5 involution mod 6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "criterion table (8 reps x m mod 8, both eps): type R passes iff m = 0,4; type M iff m = 2,6 (mod 8); NO odd m passes for either type => odd-K vacuity (G5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "passing sets partition all orbits for even K = 2..16; k_R = K/2 + [4|K], k_M = K/2 + [K=2 mod 4]; k_R + k_M = K+1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "forced-unit uniqueness: exactly one unit per (rep, passing orbit, kx, aq) and zero per failing orbit, K in {4,6,8,10} (=> exactly one point per passing orbit per class)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "grounding: K in {4,6,8,10,12}, 3 smallest instances per type satisfy k + orbit set + 1-per-orbit + both kx (K=10 and K=12 are NEW predictions)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "odd-K vacuity: K in {3,5,7}, 3 smallest instances per type have k = 0 for both kx (C_1 = C_5 empty)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "all_ok": true,
+ "criterion_table": {
+  "(1, 0)_0": true,
+  "(1, 0)_1": false,
+  "(1, 0)_2": false,
+  "(1, 0)_3": false,
+  "(1, 0)_4": true,
+  "(1, 0)_5": false,
+  "(1, 0)_6": false,
+  "(1, 0)_7": false,
+  "(0, 1)_0": true,
+  "(0, 1)_1": false,
+  "(0, 1)_2": false,
+  "(0, 1)_3": false,
+  "(0, 1)_4": true,
+  "(0, 1)_5": false,
+  "(0, 1)_6": false,
+  "(0, 1)_7": false,
+  "(5, 0)_0": true,
+  "(5, 0)_1": false,
+  "(5, 0)_2": false,
+  "(5, 0)_3": false,
+  "(5, 0)_4": true,
+  "(5, 0)_5": false,
+  "(5, 0)_6": false,
+  "(5, 0)_7": false,
+  "(0, 5)_0": true,
+  "(0, 5)_1": false,
+  "(0, 5)_2": false,
+  "(0, 5)_3": false,
+  "(0, 5)_4": true,
+  "(0, 5)_5": false,
+  "(0, 5)_6": false,
+  "(0, 5)_7": false,
+  "(3, 2)_0": false,
+  "(3, 2)_1": false,
+  "(3, 2)_2": true,
+  "(3, 2)_3": false,
+  "(3, 2)_4": false,
+  "(3, 2)_5": false,
+  "(3, 2)_6": true,
+  "(3, 2)_7": false,
+  "(2, 3)_0": false,
+  "(2, 3)_1": false,
+  "(2, 3)_2": true,
+  "(2, 3)_3": false,
+  "(2, 3)_4": false,
+  "(2, 3)_5": false,
+  "(2, 3)_6": true,
+  "(2, 3)_7": false,
+  "(3, 4)_0": false,
+  "(3, 4)_1": false,
+  "(3, 4)_2": true,
+  "(3, 4)_3": false,
+  "(3, 4)_4": false,
+  "(3, 4)_5": false,
+  "(3, 4)_6": true,
+  "(3, 4)_7": false,
+  "(4, 3)_0": false,
+  "(4, 3)_1": false,
+  "(4, 3)_2": true,
+  "(4, 3)_3": false,
+  "(4, 3)_4": false,
+  "(4, 3)_5": false,
+  "(4, 3)_6": true,
+  "(4, 3)_7": false
+ },
+ "predicted": {
+  "K2": {
+   "R": [
+    1
+   ],
+   "M": [
+    0,
+    2
+   ],
+   "kR": 1,
+   "kM": 2
+  },
+  "K4": {
+   "R": [
+    0,
+    2,
+    4
+   ],
+   "M": [
+    1,
+    3
+   ],
+   "kR": 3,
+   "kM": 2
+  },
+  "K6": {
+   "R": [
+    1,
+    3,
+    5
+   ],
+   "M": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "kR": 3,
+   "kM": 4
+  },
+  "K8": {
+   "R": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "M": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "kR": 5,
+   "kM": 4
+  },
+  "K10": {
+   "R": [
+    1,
+    3,
+    5,
+    7,
+    9
+   ],
+   "M": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "kR": 5,
+   "kM": 6
+  },
+  "K12": {
+   "R": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12
+   ],
+   "M": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11
+   ],
+   "kR": 7,
+   "kM": 6
+  },
+  "K14": {
+   "R": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13
+   ],
+   "M": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+   ],
+   "kR": 7,
+   "kM": 8
+  },
+  "K16": {
+   "R": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+   ],
+   "M": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15
+   ],
+   "kR": 9,
+   "kM": 8
+  }
+ },
+ "ground": [
+  {
+   "K": 4,
+   "q": 13,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 4,
+   "q": 37,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 4,
+   "q": 61,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 4,
+   "q": 73,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 4,
+   "q": 97,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 4,
+   "q": 157,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 6,
+   "q": 13,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 6,
+   "q": 37,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 6,
+   "q": 61,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 6,
+   "q": 73,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 6,
+   "q": 97,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 6,
+   "q": 157,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 8,
+   "q": 13,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 8,
+   "q": 37,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 8,
+   "q": 61,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 8,
+   "q": 73,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 8,
+   "q": 97,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 8,
+   "q": 157,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 10,
+   "q": 13,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 10,
+   "q": 37,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 10,
+   "q": 61,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 10,
+   "q": 73,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 10,
+   "q": 97,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 10,
+   "q": 157,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 12,
+   "q": 13,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 12,
+   "q": 37,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 12,
+   "q": 61,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 12,
+   "q": 73,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 12,
+   "q": 97,
+   "typ": "M",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "K": 12,
+   "q": 157,
+   "typ": "R",
+   "ok": true,
+   "detail": "ok"
+  }
+ ],
+ "vacuity": [
+  {
+   "K": 3,
+   "q": 13,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 3,
+   "q": 37,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 3,
+   "q": 61,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 3,
+   "q": 73,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 3,
+   "q": 97,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 3,
+   "q": 157,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 5,
+   "q": 13,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 5,
+   "q": 37,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 5,
+   "q": 61,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 5,
+   "q": 73,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 5,
+   "q": 97,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 5,
+   "q": 157,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 7,
+   "q": 13,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 7,
+   "q": 37,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 7,
+   "q": 61,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 7,
+   "q": 73,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 7,
+   "q": 97,
+   "typ": "M",
+   "k1": 0,
+   "k5": 0
+  },
+  {
+   "K": 7,
+   "q": 157,
+   "typ": "R",
+   "k1": 0,
+   "k5": 0
+  }
+ ]
+}
