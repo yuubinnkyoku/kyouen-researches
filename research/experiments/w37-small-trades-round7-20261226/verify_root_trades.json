@@ -1,0 +1,41 @@
+{
+  "a28_root": {
+    "A_size": 28,
+    "R_size": 28,
+    "A_distinct": true,
+    "R_distinct": true,
+    "nonempty": true,
+    "disjoint": true,
+    "equal_sizes": true,
+    "expected_a": true,
+    "incidence_equal": true,
+    "load_hist": {
+      "0": 192,
+      "1": 192,
+      "2": 16
+    },
+    "partial_spread_A": false,
+    "partial_spread_R": false,
+    "support_size": 208,
+    "ok": true
+  },
+  "a24_root": {
+    "A_size": 24,
+    "R_size": 24,
+    "A_distinct": true,
+    "R_distinct": true,
+    "nonempty": true,
+    "disjoint": true,
+    "equal_sizes": true,
+    "expected_a": true,
+    "incidence_equal": true,
+    "load_hist": {
+      "0": 208,
+      "1": 192
+    },
+    "partial_spread_A": true,
+    "partial_spread_R": true,
+    "support_size": 192,
+    "ok": true
+  }
+}

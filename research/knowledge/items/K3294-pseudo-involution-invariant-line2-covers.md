@@ -1,6 +1,6 @@
 ---
 id: K3294
-title: "W(3,7) の直線側 2-cover は擬対合不変なものが実在する: 射影位数2・g²=−I・相似倍率+1 の g で不変な100直線を240秒打ち切りまでに1428個見つけ全件検証、Y0との重なりは最小9（0なし、部分列挙の下界）。一方、外部対合不変の直線側2-coverは全数0、Y0と素な擬対合不変2-coverは強制素の全数テストで0。位数3,5,7不変はK1749で既に全数0"
+title: "W(3,7) の直線側 2-cover は擬対合不変なものが実在する: round2で1428個を部分列挙、round7のcube全数探索でB疑似対合不変を少なくとも8894個（旧1428含む、新7466）に拡張。全件検証、profileは既知H_A/H_B/Y0型のみで最小Y0重なり5（旧1428では9）。一方、外部対合不変は全数0、Y0と素な擬対合不変2-coverは強制素の全数テストで0。A内部・D第4類は未決、位数3,5,7不変はK1749で全数0"
 kind: computation
 status: observed
 topics: [geometry, verification, search-methods]
@@ -45,7 +45,16 @@ artifacts:
 - path: research/experiments/w37-disjoint-2cover-trivial-stabilizer-20261226/output/outer_involution_unconstrained.log
   role: log
   note: "外部対合C不変の直線側m=2全数探索: status exhausted, solutions0, nodes1344285, capped0, elapsed26.6s"
-scope: "W(3,7) の直線側 m=2（100直線、各点2本）。擬対合B不変の全数は240秒で打ち切られ未完了（1428個は観測下界）。外部対合C不変は全数0。A内部・D第4類不変の全数個数は未決。Y0と素な擬対合不変解は強制素テストで全数0（K3293）。Y0重なり最小9は1428標本の観測値。"
+- path: research/experiments/w37-sym2-round7-20261226/REPORT.md
+  role: source
+  note: "round7: B_pseudo m2をx0,x1,x2の8 cubeに分割し7 cubeを完全探索、最小cube000はtimeout。8894 unique coversの検証/profiles/min overlap、A/D CP-SAT・HiGHS UNKNOWNの詳細"
+- path: research/experiments/w37-sym2-round7-20261226/output/B_fixed_census_union.json
+  role: certificate
+  note: "B疑似対合不変2-cover union8894個（6cube合計7280全exhausted+cube000 timeout1614）。旧1428全包含、新7466。profiles H_A3548,H_B2680,Y0type2666、min overlapY0=5"
+- path: research/experiments/w37-sym2-round7-20261226/output/systems_m2_summary.json
+  role: data
+  note: "A_a,A_b,B,C,Dのm2軌道商 system情報（C_outerは先行実験でexhausted0）"
+scope: "W(3,7) の直線側 m=2（100直線、各点2本）。round7でB疑似対合不変は少なくとも8894個（旧1428含む）と判明したがcube000 timeoutのため全数ではない。外部対合C不変は全数0。A内部・D第4類不変はCP-SAT210秒・HiGHS70秒ともincumbentなしのUNKNOWN。Y0と素な擬対合不変解は強制素テストで全数0（K3293）。Y0重なり最小5は観測値で非存在下限ではない。"
 evidence: |
   **(1) 擬対合の行列と直線軌道**
   `g=[[0,0,6,0],[0,0,0,6],[1,0,0,0],[0,1,0,0]] (mod7)`。
@@ -98,16 +107,41 @@ evidence: |
   **限界** 1428は240秒時点の下界で、全数・軌道数は未決。重なり最小9も
   部分列挙の観測。B族のY0と素な解が全数0であることだけが強制素テストで厳密。
   点側m=2のK1771（多数の対合不変2-ovoid）と直線側の対称性は異なる。
+
+  **(5) round7追記: B疑似対合不変censusを少なくとも8894個へ拡張（K3350・K3391参照）**
+  worker sym2-censusがold logとbit-for-bit一致する204変数系を再構築し、root変数
+  x0,x1,x2の8 cubeへ完全分割（root eq x0..x7=2、111の3 cubeは根でinfeasible）。
+  6 cube（001,010,011,100,101,110）を全数exhaustedし、解数1808,2128,512,2128,
+  512,192=7280。残るcube000は900秒timeoutで1614解・19,582,153 nodes。
+  ```
+    B_pseudo invariant 2-covers union >= 8894 distinct verified covers
+    内訳: 旧round2の1428を全て含む / 新たに7466 masks
+    全8894のprofile: H_A3548, H_B2680, Y0_type2666（第四型なし）
+    新7466のみ: H_A2962, H_B2252, Y0_type2252
+    min overlapY0: 全8894で5（cube000の新cover1個）。旧1428では9。
+                   cube minima 000:5,001:8,010:8,011:11,100:8
+  ```
+  既定C探索1200秒もtimeoutで4430解（旧1428含む）。Y0重なり2のround6証人は
+  固定B不変ではなくSp移送と同定済みなので、固定B族min5と矛盾しない。
+  よって1428はもはや単なる240秒下界ではなく、**既知B不変族は少なくとも8894個**。
+  しかし全解・全Aut軌道数は未決（cube000 timeout、総数はもっと多い可能性）。
+  A内部2類・D第4類: CP-SAT210秒2workers0解UNKNOWN、HiGHS70秒incumbentなし。
+  非存在は主張しない。C外部0は不変。
+
+  **更新された限界** B疑似族は少なくとも8894個で全数未決。重なり最小5は観測値。
+  他対称class A/Dは不明。非対称2-cover・Y0と素な一般解は未発見（round7の
+  two-colour直接探索も候補0）。
 ---
-+
-+## 要約
-+
-+`W(3,7)` の直線側 2-cover（すなわち Q(4,7) の 2-ovoid）は、Singer 不変では
-+存在しないが、擬対合 `g^2=-I` 不変なものは存在する。240秒の打ち切りまでに
-+1428個を全件検証し、`Y0` との重なりは最小9で、素なものは見つからなかった。
-+さらに強制素の全数テストで、擬対合不変族に `Y0` と素な解は無いことが分かる。
-+対照的に外部対合不変の直線側2-coverは全数0。1428は下界であり全数ではない。
-+
-+詳細・再現は
-+[実験 README](../experiments/w37-disjoint-2cover-trivial-stabilizer-20261226/README.md)。
-*** End Patch
+
+## 要約
+
+`W(3,7)` の直線側 2-cover（すなわち Q(4,7) の 2-ovoid）は、Singer 不変では
+存在しないが、擬対合 `g^2=-I` 不変なものは存在する。round2で1428個を部分検証し、
+round7のcube分割探索で**少なくとも8894個**（旧1428を含む、新7466）へ拡張した。
+8894個のprofileは既知 H_A/H_B/Y0型のみ、Y0重なり最小5（旧1428では9）で、
+強制素の全数テストにより擬対合不変族にY0と素な解は無い。
+対照的に外部対合不変は全数0。8894はcube000 timeoutを含む下界で全数ではない。
+
+詳細・再現は
+[round7 census](../experiments/w37-sym2-round7-20261226/REPORT.md) と
+[round2実験 README](../experiments/w37-disjoint-2cover-trivial-stabilizer-20261226/README.md)。

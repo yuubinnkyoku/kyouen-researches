@@ -1,0 +1,201 @@
+{
+ "objective": "B_pseudo-invariant line-side m=2 covers of W(3,7): exhaustive cube census",
+ "system": {
+  "nvars": 204,
+  "ncons": 201,
+  "terms": 1804,
+  "order": 4,
+  "source": "rebuilt from tracked quotient.py; bit-for-bit first-solution match with tracked pseudo_full_240.log"
+ },
+ "cube_partition": "force x0,x1,x2 in {0,1}^3; x0+x1+x2>2 infeasible from root line equation0 (requires exactly two of x0..x7), so 7 feasible cubes partition all solutions",
+ "cubes": [
+  {
+   "cube": "000",
+   "forced": "x0,x1,x2=000",
+   "status": "time_limit",
+   "complete": false,
+   "solutions": 1614,
+   "old_1428_in_cube": 0,
+   "new_beyond_old1428": 1614,
+   "new_profiles": {
+    "H_B": 504,
+    "Y0_type": 538,
+    "H_A": 572
+   },
+   "nodes": 19582153,
+   "entries": 49059840,
+   "conflicts": 29851200,
+   "elapsed_s": 900.118061,
+   "max_depth": 29,
+   "timeout": 1,
+   "sol_file": "logs/B_cube_000.sol"
+  },
+  {
+   "cube": "001",
+   "forced": "x0,x1,x2=001",
+   "status": "exhausted",
+   "complete": true,
+   "solutions": 1808,
+   "old_1428_in_cube": 0,
+   "new_beyond_old1428": 1808,
+   "new_profiles": {
+    "H_B": 512,
+    "H_A": 752,
+    "Y0_type": 544
+   },
+   "nodes": 15507218,
+   "entries": 38638236,
+   "conflicts": 23426538,
+   "elapsed_s": 798.314075,
+   "max_depth": 30,
+   "timeout": 0,
+   "sol_file": "logs/B_cube_001.sol"
+  },
+  {
+   "cube": "010",
+   "forced": "x0,x1,x2=010",
+   "status": "exhausted",
+   "complete": true,
+   "solutions": 2128,
+   "old_1428_in_cube": 0,
+   "new_beyond_old1428": 2128,
+   "new_profiles": {
+    "H_B": 624,
+    "H_A": 872,
+    "Y0_type": 632
+   },
+   "nodes": 17765117,
+   "entries": 44427804,
+   "conflicts": 27067000,
+   "elapsed_s": 851.210443,
+   "max_depth": 28,
+   "timeout": 0,
+   "sol_file": "logs/B_cube_010.sol"
+  },
+  {
+   "cube": "011",
+   "forced": "x0,x1,x2=011",
+   "status": "exhausted",
+   "complete": true,
+   "solutions": 512,
+   "old_1428_in_cube": 0,
+   "new_beyond_old1428": 512,
+   "new_profiles": {
+    "Y0_type": 136,
+    "H_A": 200,
+    "H_B": 176
+   },
+   "nodes": 3641400,
+   "entries": 9064824,
+   "conflicts": 5507115,
+   "elapsed_s": 190.732757,
+   "max_depth": 25,
+   "timeout": 0,
+   "sol_file": "logs/B_cube_011.sol"
+  },
+  {
+   "cube": "100",
+   "forced": "x0,x1,x2=100",
+   "status": "exhausted",
+   "complete": true,
+   "solutions": 2128,
+   "old_1428_in_cube": 724,
+   "new_beyond_old1428": 1404,
+   "new_profiles": {
+    "Y0_type": 402,
+    "H_B": 436,
+    "H_A": 566
+   },
+   "nodes": 17882604,
+   "entries": 44707824,
+   "conflicts": 27189052,
+   "elapsed_s": 827.39903,
+   "max_depth": 28,
+   "timeout": 0,
+   "sol_file": "logs/B_cube_100.sol"
+  },
+  {
+   "cube": "101",
+   "forced": "x0,x1,x2=101",
+   "status": "exhausted",
+   "complete": true,
+   "solutions": 512,
+   "old_1428_in_cube": 512,
+   "new_beyond_old1428": 0,
+   "new_profiles": {},
+   "nodes": 3694247,
+   "entries": 9199457,
+   "conflicts": 5580559,
+   "elapsed_s": 203.324052,
+   "max_depth": 27,
+   "timeout": 0,
+   "sol_file": "logs/B_cube_101.sol"
+  },
+  {
+   "cube": "110",
+   "forced": "x0,x1,x2=110",
+   "status": "exhausted",
+   "complete": true,
+   "solutions": 192,
+   "old_1428_in_cube": 192,
+   "new_beyond_old1428": 0,
+   "new_profiles": {},
+   "nodes": 1051665,
+   "entries": 2600710,
+   "conflicts": 1566463,
+   "elapsed_s": 20.828117,
+   "max_depth": 23,
+   "timeout": 0,
+   "sol_file": "logs/B_cube_110.sol"
+  }
+ ],
+ "exact_cubes_solutions": 7280,
+ "incomplete_cube": "000",
+ "incomplete_cube_lower_bound": 1614,
+ "total_distinct_verified_covers": 8894,
+ "total_is_lower_bound": true,
+ "proof_of_completeness": "six of seven cubes exhausted; only cube000 (x0=x1=x2=0) hit its 900s time limit, so >=8894 distinct fixed-B covers exist and only cube000 may contain more",
+ "old1428_all_contained": true,
+ "new_beyond_old1428": 7466,
+ "profile_totals_all_found": {
+  "H_B": 2680,
+  "Y0_type": 2666,
+  "H_A": 3548
+ },
+ "profile_totals_new_beyond_old1428": {
+  "H_B": 2252,
+  "Y0_type": 2252,
+  "H_A": 2962
+ },
+ "profile_totals_old1428": {
+  "H_B": 428,
+  "Y0_type": 414,
+  "H_A": 586
+ },
+ "profiles_only_known_three": true,
+ "min_Y0_overlap_per_cube_new": {
+  "000": 5,
+  "001": 8,
+  "010": 8,
+  "011": 11,
+  "100": 8,
+  "101": null,
+  "110": null
+ },
+ "min_Y0_overlap_overall": 5,
+ "baseline_default_1200": {
+  "status": "time_limit",
+  "solutions": 4430,
+  "nodes": 35723413,
+  "elapsed_s": 1200.005806,
+  "timeout": 1,
+  "all_solutions_in_cube_union": true,
+  "old1428_seen": 1428,
+  "new_beyond_old1428": 3002,
+  "new_profiles": {
+   "Y0_type": 870,
+   "H_B": 920,
+   "H_A": 1212
+  }
+ }
+}

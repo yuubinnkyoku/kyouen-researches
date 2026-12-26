@@ -53,3 +53,28 @@ CP-SAT予備探索（端点除外・30秒×3）はUNKNOWNで新cover未発見。
 wplane座標から交差ヒストグラム・3トレード・部分spread性・二部連結性・
 端点適用をassertし、`output/trades25_verified.json` を再生成する。
 `output/verification.log` は実行ログ。C/P空き容量節約のため中間scratchは削除。
+
+## Round7追記: a=24トレード発見、一時的な「最小25」更新
+
+`min_trade_cpsat.py` は任意の非零kernel tradeを正辺の直線上推移性で p0=1 に
+正規化し、Σ(p+n)=2a を最小化する。round7:
+
+- 最初のシードなし実行180.66秒: FEASIBLE a=28（目的56）、双対下界24.0。
+  このa28は incidence `{0:192,1:192,2:16}` で、**一般トレードは部分spreadに
+  限らない**ことを示す反例。`output/a28_trade.json`。
+- a25 hint実行300.84秒: 目的50→**48（a=24）**へ改善、下界25.0。
+  `output/min_trade_cpsat_seeded.json`。
+- a24 hint実行601.71秒: 同じa24を再確認、下界27.0。目的は整数偶数なので
+  任意の非零トレードで a≥14 のソルバ双対下界。`output/min_trade_cpsat_seeded_a24.json`。
+- 明示a24は `output/a24_normalized_hint.json`。独立検証 `verify_a24_trade.py`:
+  両辺24直線・部分spread・同じ192点を各1回・incidence `{0:208,1:192}`・
+  二部グラフ24+24頂点8正則192辺単一連結成分[24,24] ⇒ 既約。
+  既知14,162 m4 coverで片側包含の適用可能は0。
+- 片側を強制したm4 cover探索は両向き180秒ずつUNKNOWN、新coverなし。
+- 条件付き理論: 分離可能型（全被覆点k_p=1）だけならskew tripleの共通transversalが
+  高々2本である幾何（全6,722,800 tripleを列挙）から a≥15。
+  **一般トレードには適用不可**（a28反例）。一般の未決範囲はa=14..23。
+
+既知catalog14,162個の全対交差最大はp5-p5の175、次にp3_01-p3_01の172で、
+175超は0。よってcatalog差からa<25のトレードはない。
+詳細は `w37-small-trades-round7-20261226/README.md` と `REPORT.md`。

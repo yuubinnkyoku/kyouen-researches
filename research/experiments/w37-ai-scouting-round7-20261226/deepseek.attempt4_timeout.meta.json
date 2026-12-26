@@ -1,0 +1,33 @@
+{
+  "tag": "deepseek",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "command_head": [
+    "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\opencode\\latest\\opencode.exe",
+    "run",
+    "--auto",
+    "-m",
+    "opencode/deepseek-v4.1-flash-free",
+    "--format",
+    "json",
+    "--title",
+    "ai-round7-deepseek"
+  ],
+  "command_prompt_arg": "<PROMPT>",
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round7-ai",
+  "prompt_file": "prompt_deepseek.md",
+  "prompt_chars": 4253,
+  "prompt_words": 613,
+  "prompt_sha256": "4c5c3cdac702c408ee362e72d6a2943f0622ae9019bc13d0b30dd20872be4b42",
+  "started_utc": "2026-12-26T05:56:34.471060+00:00",
+  "started_local": "2026-12-26T14:56:34.471060+09:00",
+  "finished_utc": "2026-12-26T06:00:36.241018+00:00",
+  "timeout_s": 240.0,
+  "wall_s": 241.734,
+  "timed_out": true,
+  "kill_note": "taskkill exit 0",
+  "returncode": 1,
+  "stdout_bytes": 1027,
+  "stderr_bytes": 0,
+  "stdout_sha256": "36db0c98b0f2f80b81a69c1b0d7f5d3446176e9263322b7009deb62948192dda",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

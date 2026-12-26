@@ -1,0 +1,15 @@
+# Round 7: three fresh finite attacks on W(3,7) 2-covers and the Y0 extension
+
+Act as a finite geometer and coding/design theorist. No tools, no files, no web. Reply directly with exactly **3 ranked proposals**, total **<=550 words**. Be decisive: brief reasoning, no long derivations, no generic advice.
+
+**Setting.** W(3,7) is symplectic rank 2 over F7: 400 points and 400 isotropic lines, each line 8 points, each point 8 lines. A line-side m-cover S has every point on exactly m lines, |S|=50m. m=2 means 100 lines, m=4 means 200. Y0 is a fixed known 2-cover. Disjoint means line-disjoint from Y0. An m4 cover C contains Y0 iff C\Y0 is a 2-cover disjoint from Y0; C is splittable iff its 200 lines split into two disjoint 2-covers. Aut=PGSp(4,7); any Y0-disjoint 2-cover must have trivial stabilizer.
+
+**Frontier (use, do not re-derive).** All known valid 2-covers have only three nonadjacent-common-neighbour profiles, H_A, H_B, Y0-type. A logged 1428 pseudo-involution-fixed covers split 586/428/414 across them. Round-6 local search found 60 new valid covers, all these profiles. Overlap-2 H_B and Y0-type witnesses are proven Sp-transports of logged covers. Exact CP-SAT: any Y0-disjoint 2-cover lies at Hamming distance >=82 from an overlap-2 witness and from the best overlap-0 non-cover residual S0 (loads {1:8,2:384,3:8}; t=8..40 infeasible). The GSp orbit of Y0 has min overlap 2 and no disjoint pair.
+
+Unfixed swap local search for m4 (2.35 billion SA proposals + tabu/ILS) found no new m4 cover; it is trapped near I=2412 states with loads {3:12,4:376,5:12}. All tested 27426 closed symmetric m4 covers are unsplit; pairwise intersections have no constant r=1,2,3. All 1176 spreads were exhaustively enumerated: zero disjoint pairs. Explicit a=25 trades only permute the p5 family; a=3..7 are impossible; a=8..24 are open only as anchored trades. No invariant m2/m4 under FMX order 96; PSL2(7) gives 32 maximal-side hemisystems but no Q-point invariant m2/m4.
+
+**Already running, so NOT fresh:** coupled two-colour CP-SAT/local search for a disjoint pair; anchored trades a=8..24; longer involution census.
+
+**Goal.** Fresh, unconventional, cheap high-upside routes to a new/asymmetric 2-cover, a Y0-disjoint 2-cover, an asymmetric splittable m4 cover, or a genuine exact proof/classification step. Avoid more local-search tuning/warm halves/profiles, invariant orbit counts, a=25 trades, disjoint spreads, plain combinations of catalogued covers, or generic solver suggestions. Algebraic/coding/design constructions (1176 ovoids/spreads, new m4 graphs, incidence-kernel lattices, p-ary codes, hemisystems or scattered linear sets in odd characteristic), random varieties/character sums, exact-cover canonical augmentation or SAT proof methods, and spectral constraints are welcome.
+
+For each: (1) title and idea; (2) why it escapes the failed basins or what it proves; (3) exact finite computation with inputs, model/algorithm, positive certificate or negative verdict, and rough cost; (4) success criterion; (5) explicitly label speculation. End at <=550 words.

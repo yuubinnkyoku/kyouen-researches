@@ -1,0 +1,139 @@
+---
+id: K3390
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新。全トレード対象のCP-SAT双対下界27（目的値2aは偶数）⇒一般a≥14、部分spread型に限れば三重点数え上げでa≥15。既知14,162 m4 coverで適用可能0、片側固定m4再探索はUNKNOWN"
+kind: computation
+status: computed
+topics: [geometry, verification, search-methods]
+aliases:
+- new explicit incidence trade with 24 positive and 24 negative lines in W(3,7)
+- smallest explicitly constructed m=4 trade is a=24 partial-spread type
+- CP-SAT dual bound implies no nonzero trade with a<=13
+- triple transversal count excludes partial-spread trades of size at most14
+- a=28 trade with point incidence 2 shows general trades need not be partial spreads
+- catalog maximum cover intersection175 yields no catalog-difference trade below25
+relations:
+- type: depends_on
+  target: K3315
+  note: "K3315がround5に構成したa=25の3既約部分spreadトレードを、round7のシード付きCP-SATがa=24へ更新。同じく両辺部分spread・二部グラフ単一成分で既約。a25はなお有効な明示例"
+- type: depends_on
+  target: K3296
+  note: "K3296はa=3..7の全トレード不在。本項はCP-SAT下界でa≤13を除外し、a=24明示例を与える。a=14..23の非存在は未証明。a=8は別の幾何証明でも不可能"
+- type: related
+  target: K3314
+  note: "既知m4 catalog14,162個（相補含む）の交差を全数確認し最大はp5-p5の175。a24/a25トレードはどの既知coverにも片側包含で適用できず、新しいm4 coverは未生成。catalog closed27,426の分割不能性は不変"
+- type: related
+  target: K3351
+  note: "K3351はランダムm4局所探索が新exact解を出せない負結果。本項のa24 tradeは既知coverに適用できないため、新しいm4/非対称coverの構成には未到達。トレードは座標レベルの明示new object"
+- type: related
+  target: K3350
+  note: "本項のトレードはm4 cover間の差・ kernelベクトル。2-coverのrepair距離壁82とは別対象だが、シード付き大域整数最適化が既知boundを破る新証人を出した点で対照的"
+artifacts:
+- path: research/experiments/w37-trades25-20261226/min_trade_cpsat.py
+  role: solver
+  note: "任意の非零トレードは正辺の1本を対称群のline推移性でline0へ移せるのでp0=1,n0=0に正規化。p_l,n_l binaries,p+n<=1,各点Σ(p−n)=0,目的Σ(p+n)=2aを最小化。既知a24/a25をhint可"
+- path: research/experiments/w37-trades25-20261226/output/min_trade_cpsat_seeded.json
+  role: certificate
+  note: "a25 hint,300.841s,status FEASIBLE,a=24,objective48,best_bound25.0。A,Rの明示24直線ずつ"
+- path: research/experiments/w37-trades25-20261226/output/min_trade_cpsat_seeded_a24.json
+  role: certificate
+  note: "a24 hint,601.711s,FEASIBLEで同じa24,objective48,best_bound27.0。整数目的は偶数なのでa≥14のソルバ双対下界"
+- path: research/experiments/w37-trades25-20261226/output/a24_normalized_hint.json
+  role: certificate
+  note: "明示a24トレード。Aは0を含みRは含まない正規化。A=[0,70,90,94,143,154,158,167,169,182,191,231,240,267,287,290,307,312,343,351,371,373,382,390], R=[7,13,20,27,34,40,48,50,69,87,150,160,162,172,177,226,269,281,305,314,354,369,372,380]"
+- path: research/experiments/w37-trades25-20261226/verify_a24_trade.py
+  role: verifier
+  note: "wplane座標からa24の非交差・両辺同incidence・部分spread・二部グラフ8正則192辺単一成分[24,24]・既知14,162 coverで適用0を独立assert"
+- path: research/experiments/w37-trades25-20261226/output/a24_verification.json
+  role: certificate
+  note: "独立検証出力: incidence_hist{0:208,1:192}, support192, indecomposable true,catalog_applicable[]"
+- path: research/experiments/w37-trades25-20261226/output/a28_trade.json
+  role: data
+  note: "反例: CP-SAT最初の実行が得たa=28トレード。incidence hist{0:192,1:192,2:16}で、一般トレードは部分spreadに限らないことを示す"
+- path: research/experiments/w37-trades25-20261226/output/a25_normalized_hint.json
+  role: data
+  note: "round5 a25トレードをSp移送でline0∈正辺に正規化したhint"
+- path: research/experiments/w37-small-trades-round7-20261226/REPORT.md
+  role: source
+  note: "workerの幾何解析（分離可能トレードの条件、三重点共通transversal分布、a8不可能）、CP-SAT追加run、主張の限定と修正履歴"
+scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、全トレードに対するCP-SAT下界a≥14、部分spread型に限る組合せ下界a≥15を主張。一般a=14..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。CP-SAT下界はソルバ報告で独立DRAT証明ではない。"
+evidence: |
+  **(1) シード付き自由CP-SATがa=24を発見**
+  任意の非零トレードは正辺Aに直線を持つ。Aut(W(3,7))=PGSp(4,7)は400直線上
+  推移的（K3290のGSp計算）なので正辺の1本をline0へ移し、p_0=1,n_0=0と正規化
+  できる。400×2 binary p_l,n_l、p_l+n_l≤1、各点Σ_{l∋p}(p_l−n_l)=0、
+  目的Σ(p+n)=2aを最小化。零解はp0=1で排除。
+  ```
+    run/hint        time_s   status     objective  best_bound  a発見
+    unseeded        180.66   FEASIBLE      56          24        28
+    a25 normalized  300.84   FEASIBLE      48          25.0      24
+    a24 normalized  601.71   FEASIBLE      48          27.0      24
+  ```
+  最初の実行はa=28(目的56)、A=[0,3,45,...28本], R=[5,7,13,...28本]を発見。
+  incidence hist `{0:192,1:192,2:16}`で点に2本ずつ通る被覆点がある。
+  a25 hint実行は目的50から改善しa=24を発見、a24 hint実行も同じa24を再確認し
+  双対下界27.0を得た。目的は常に整数偶数なので、任意の非零トレードで
+  `2a ≥ ceil_even(27)=28` ⇒ **a≥14**。a≤13の全トレードをソルバ上界/双対で除外。
+  独立HiGHSは240秒time limitでprimal・boundとも得られず（証拠に不使用）。
+  CP-SAT下界はソルバ報告であり独立DRAT/LRAT証明書ではない。
+
+  **(2) 明示a=24トレードの独立検証**
+  A(正辺)=[0,70,90,94,143,154,158,167,169,182,191,231,240,267,287,290,307,312,
+  343,351,371,373,382,390]、R(負辺)=[7,13,20,27,34,40,48,50,69,87,150,160,162,172,
+  177,226,269,281,305,314,354,369,372,380]。
+  - |A|=|R|=24、A∩R=∅。
+  - 点別incidenceは完全一致しヒストグラム `{0:208,1:192}`: ちょうど192点が
+    両辺各1本に覆われ、残り208点はどちらにも覆われない。両辺とも点荷重0/1のみ。
+  - 各辺24直線は互いに素（部分spread）で、同じ192点集合を丁度1回ずつ覆う。
+  - Aの24直線とRの24直線を、共通被覆点を辺とする二部グラフにすると
+    両側24頂点・8正則・192辺（単純: W(3,7)の異なる2直線は高々1点共有）。
+    BFSで**連結成分は[24,24]の1個のみ**。a=25トレードの[50]と同じ議論で、
+    印加可能な部分トレードは成分合併に限られるため**a=24はインデコンポーザブル**。
+  - 検証器 `verify_a24_trade.py` が座標から全項目を独立assert。既知a25(round5)を
+    引き継ぐが**明示最小サイズを25→24へ更新**。
+
+  **(3) 分離可能トレードの組合せ下界（条件付きa≥15）**
+  W(3,7)の任意の3本のpairwise-skew isotropic直線τについて、共通transversal
+  となるisotropic直線数を全6,722,800 tripleで数え上げると `{0:2881200,2:3841600}`。
+  すなわち**共通transversalは存在すればちょうど2本**。skew pairは8本の共通
+  transversalを持つ（68,600対）。
+  トレードA,Rが分離可能な被覆をし、全被覆点でk_p=1（A,Rが同じsupportの
+  部分spread）なら、A-R交点二部グラフはa+a頂点・8正則（各直線は8点で
+  各点に相手辺1本）。各R直線の8本のA隣接直線はpairwise skewでRを共通
+  transversalに持つ。組(R直線,そのA隣接3本)を二重に数えると a·C(8,3)=56a。
+  逆にAの任意のskew tripleは共通transversalを高々2本しか持たず、Rに属する
+  ものはその中だけ。よって `56a ≤ 2·C(a,3)` ⇒ `(a−1)(a−2) ≥ 168`。
+  a=14では13·12=156<168、a=15では14·13=182≥168なので **a≥15**。
+  本項のa24とround5のa25は分離可能型なのでこの条件を満たし、分離可能型の
+  a≤14は厳密に不可能。a15..23の分離可能型は未決。
+  ※この議論を一般トレードへ適用してはならない。a28実例はk_p=2の点を持ち、
+  「全トレードが部分spread」という主張は偽である（a28が明示反例）。一般トレードの
+  排除範囲は(1)のCP-SAT下界a≥14のみ。a=14は分離可能型では不可能だが一般型は未決。
+  a=8のみ別証明で一般にも不可能: a=8なら各A直線は被覆する8点でk_p≥1なので
+  deg(l)=Σ_{p∈l}k_p≥8、かつdeg(l)≤a=8。よって全A直線が全R直線と交差し
+  k_p=1、K8,8が生じ各R直線が任意のskew tripleの共通transversalとなり
+  8本必要だが幾何は最大2本。矛盾。a1..7はK3296・自明。
+
+  **(4) 既知m4 coverへの適用と新cover探索**
+  既知catalog14,162個（p5 872,p3_00 2683,p3_01 10583,B closed10,C closed12,
+  zero-fixed C,D）の全pairs約1.004億の交差を計算。最大交差はp5-p5の175で、
+  次にp3_01-p3_01の172（a=28）。他は≤170で、175超の差トレードは0件。
+  よってcatalog差からa<25は出ない。
+  a24の片側を包含し他側を避ける既知coverは向きA→R/R→Aとも**0件**。したがって
+  a24は既知m4 coverの差ではない独立kernel trade。
+  片側を強制したm4 cover探索（R⊂C,A∩C=∅ と A⊂C,R∩C=∅、各16workers180秒）は
+  両方UNKNOWNで新coverなし。a24印加から新しい/非対称m4やsplittable coverはまだ
+  得られていない。catalog閉集合の分割不能性・2-cover非存在も不変。
+---
+
+## 要約
+
+シード付き自由CP-SATが、**片側24直線の明示トレード**を発見した。両辺は同じ192点を
+各1回ずつ覆う24直線の部分spreadで、二部交差グラフは24+24・8正則・単一連結成分。
+既知a=25トレードを更新する既約な新証人である。CP-SATの双対下界27.0は
+目的2aが偶数なので**一般トレードはa≥14**を与え、a≤13をソルバ上で排除。
+分離可能（k_p∈{0,1}）型に限れば三重点共通transversal数え上げで**a≥15**が厳密に
+成立（a28実例はk_p=2を持ち一般には適用不可）。既知14,162 m4 coverにはa24を
+適用できるものが0、新しいm4 cover生成は未到達。一般a14..23が残る未決範囲。
+
+詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
+[small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

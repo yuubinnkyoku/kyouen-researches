@@ -1,0 +1,138 @@
+{
+ "task": "task-24 direct coupled search and exact CP-SAT for disjoint 2-cover pairs",
+ "outcome": "NO CANDIDATE FOUND (no E=0, no verified disjoint pair); no non-existence claim",
+ "cpsat": {
+  "kind": "direct_coupled_cpsat",
+  "tag": "direct_x0",
+  "time_limit": 300.0,
+  "workers": 12,
+  "seed": 1,
+  "status": "UNKNOWN",
+  "walltime_s": 300.239,
+  "usertime_s": 300.239,
+  "deterministic_time": 779.553,
+  "conflicts": 921543,
+  "branches": 3407351,
+  "propagations": 103727820,
+  "restarts": 3055,
+  "variables": 800,
+  "booleans": 784,
+  "symmetry": "x0=1",
+  "model": "800 BoolVars; 400 sum_X=2;400 sum_Y=2;400 x_l+y_l<=1; redundant sumX=sumY=100; x0=1",
+  "solver": "OR-Tools CP-SAT 9.15.6755",
+  "log": "output/cpsat_direct_x0_console.log",
+  "candidate_found": false,
+  "verify_ok": null,
+  "existence_equivalence_note": "x0=1 is WLOG for EXISTENCE: Sp(4,7) transitivity on lines (orbit_size=400, output/transitivity.json) maps any selected line of a disjoint pair to line 0; colour swap then puts line0 in X."
+ },
+ "transitivity": {
+  "method": "BFS orbit of line 0 under 400 transvections tau_v(x)=x+<x,v>v over F7 on frame_data.txt",
+  "num_generators": 400,
+  "orbit_size": 400,
+  "transitive": true,
+  "all_generators_bijective": true
+ },
+ "local": {
+  "engine": "twocolor.c",
+  "energy": "sum_p[(LX-2)^2+(LY-2)^2]; E=0 iff disjoint 2-cover pair",
+  "min_energy_seen_anywhere": 16,
+  "min_balanced_energy_seen": 24,
+  "overlay_E16_smoke_runs": [
+   {
+    "run": "test_bal",
+    "recomputed_E": 16,
+    "saved_header": "# bestE=16",
+    "sizeX": 100,
+    "sizeY": 98,
+    "match": true
+   },
+   {
+    "run": "test_o01_bal",
+    "recomputed_E": 16,
+    "saved_header": "# bestE=16",
+    "sizeX": 99,
+    "sizeY": 99,
+    "match": true
+   },
+   {
+    "run": "test_o00_gen",
+    "recomputed_E": 16,
+    "saved_header": "# bestE=16",
+    "sizeX": 100,
+    "sizeY": 98,
+    "match": true
+   }
+  ],
+  "balanced_padded_pilot": {
+   "planned": 24,
+   "completed": 12,
+   "seconds_each": 25,
+   "concurrency": 12,
+   "tenure": 20,
+   "tenurevar": 8,
+   "bestE_values": [
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    28,
+    28
+   ],
+   "finalE_range": [
+    74,
+    102
+   ],
+   "iters_range": [
+    40320,
+    54912
+   ],
+   "improved_over_seed": 9
+  },
+  "saved_best_recompute_mismatches": 0
+ },
+ "anchored_single_colour": {
+  "engine": "ls_single.c (read-only copy of tracked round5 ls.c)",
+  "seconds_each": 25,
+  "jobs": 10,
+  "verified_solutions": 0,
+  "I_Y_values": [
+   414,
+   416,
+   417,
+   419,
+   420,
+   420,
+   424,
+   424,
+   425,
+   427
+  ],
+  "E_total_values": [
+   28,
+   32,
+   34,
+   38,
+   40,
+   40,
+   48,
+   48,
+   50,
+   54
+  ],
+  "best": {
+   "anchor": [
+    "general2_tabu_s3002_candidate"
+   ],
+   "I_Y": 414,
+   "E_total": 28
+  }
+ },
+ "candidate_count": 0,
+ "candidates_jsonl_present": false
+}
