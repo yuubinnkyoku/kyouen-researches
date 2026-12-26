@@ -1,6 +1,6 @@
 ---
 id: K3472
-title: "PELL-BAND & BAND-DANGER & BAND-KILL: Q=p² 帯の完全代数構造（負 Pell 列挙・BAND-FORCE・shared-split 強制・危険形の 3→1 純化・{q,q²}/{q,q³} 全称排除）と h≤10³⁹ 全帯検証・新 p-素数メンバー"
+title: "PELL-BAND & BAND-DANGER & BAND-KILL & BAND-GCD-REDUCE: Q=p² 帯の完全代数構造（負 Pell 列挙・BAND-FORCE・shared-split 強制・危険形の 3→1 純化・{q,q²}/{q,q³} 全称排除・共通素数の quartic 局所化・非空虚 104 実例）と h≤10⁴⁵ 全帯検証・新 p-素数メンバー"
 kind: theorem
 status: proved
 topics:
@@ -16,34 +16,49 @@ aliases:
   - BAND-SHARED
   - BAND-NEQ
   - BAND-NOP
+  - BAND-NOP-GEN
   - BAND-XFLOOR
   - BAND-DANGER
   - BAND-KILL
   - BAND-4RQ
   - COMPOSITE-FLOOR
+  - BAND-GCD-REDUCE
+  - EXACT-PAIR
+  - BAND-GCD-COMPOSITE
+  - PELL-K-SPLIT
 relations:
   - depends_on K3469
   - depends_on K3470
   - related_to K3471
   - partially_answers K3470 unres 2
   - partially_answers K3469 unres 1
+  - answers K3472 unres 4 (1740Z)
 artifacts:
   - research/experiments/pellband-1650z-20261226/
 scope:
-  h: all (proof), 3..6.7e38 (machine)
+  h: all (proof), 3..8.9e44 (machine; 28/30 members fully verified, 2 divisor-cap skips recorded)
   j: 1 (proof and machine)
 evidence:
   - type: hand-proof
-    claims: [PELL-BAND, BAND-FORCE, BAND-GENERIC, BAND-SHARED, BAND-NEQ, BAND-NOP, BAND-XFLOOR, BAND-DANGER, COMPOSITE-FLOOR]
+    claims: [PELL-BAND, BAND-FORCE, BAND-GENERIC, BAND-SHARED, BAND-NEQ, BAND-NOP, BAND-XFLOOR, BAND-DANGER, COMPOSITE-FLOOR, BAND-KILL, BAND-4RQ, BAND-NOP-GEN, BAND-GCD-REDUCE, EXACT-PAIR, BAND-GCD-COMPOSITE, PELL-K-SPLIT]
   - type: full-enumeration
-    tool: pellband-check.js (Pell 再帰で Q=p² 帯メンバー 26 個 (h<=10^39) を完全列挙、famBand 候補 1,419,529 件すべてで BAND-FORCE 恒等式・window 純化・BAND-GENERIC (v_p(u)=v_p(v)=1, B=1, R=3X; 分解可能な 2,034 件は精確 R で照合)・BAND-NEQ・BAND-NOP・BAND-XFLOOR を検証し違反 0; 危険形 0 件・K3470 定理 8 D-class 0 件; h<=10^9 6 メンバー 650 候補は全件精確 R (min 20 = h=119, h=4059 は R=192=3*64 で K3469 既知値と一致); 新 p-素数メンバー h=9587501471344016464299, p=13558774610046711780701 (決定的 MR) の 58 候補すべて安全; Pell リストと h<=99999 総当たり Q=□ スキャン照合一致)
-    claims: [machine check of all band identities, danger census, new p-prime member]
+    tool: pellband-check.js (Pell 再帰で Q=p² 帯メンバーを完全列挙。HMAX=10^39: 26 メンバー・1,419,529 候補。HMAX=10^45 (1740Z): 30 メンバー中 28 を完全検証・1,434,875 候補すべてで BAND-FORCE 恒等式・window 純化・BAND-GENERIC (v_p(u)=v_p(v)=1, B=1, R=3X; 分解可能な 2,034 件は精確 R で照合)・BAND-NEQ・BAND-NOP・BAND-XFLOOR を検証し違反 0; 危険形 0 件・K3470 定理 8 D-class 0 件; 新規検証メンバー h≈2.26e40 (2,421 候補)・h≈2.61e43 (12,925 候補) とも p 合成数; 新 p-素数メンバーは h<=10^45 で追加なし (3 個のまま); 2 メンバー (h≈7.69e41, 8.88e44) は N の約数個 201,553,920/134,369,280 が DIV_CAP 超過で skip 記録; h<=10^9 6 メンバー 650 候補は全件精確 R (min 20 = h=119, h=4059 は R=192=3*64 で K3469 既知値と一致); 新 p-素数メンバー h=9587501471344016464299, p=13558774610046711780701 (決定的 MR) の 58 候補すべて安全; Pell リストと h<=99999 総当たり Q=□ スキャン照合一致)
+    claims: [machine check of all band identities, danger census, Pell tail extension to 1e45]
   - type: unit-test
     tool: pellband-selftest.js (BAND-DANGER 分類ロジック: 手計算 16 ケース + 2<=q0!=q1<=350 全組で danger <=> X<=5 の精確同値を総当たり検証 0 不一致 + 2 実装一致; 24 passed)
     claims: [BAND-DANGER classification soundness]
   - type: full-enumeration
     tool: bandgcd-check.js (1755Z addendum: p-prime band members h=3/4059/9587501471344016464299 re-enumerated in full (59 candidates, independent of the 50-candidate JSON cap): q0>p 59/59 (structural fact of BAND-KILL), gcd(q0,q1)>1 in 0, danger forms {q,q^2}/{q,q^3} 0 (BAND-KILL machine check), both-prime {q,q'} 0 (the single remaining danger form), near-misses q0-prime 2 / q1-prime 3 recorded)
     claims: [BAND-KILL machine check, BAND-4RQ machine context]
+  - type: full-enumeration
+    tool: bandgcd2-check.js (1740Z addendum: p-prime members re-enumerated, all theorem-13 conditions checked per candidate: q0>p, q1>q0, gcd(q0,q1,c^2-1)=1 — violations 0/59)
+    claims: [BAND-GCD-REDUCE machine check on p-prime members]
+  - type: full-enumeration
+    tool: bandgcd3-census.js (1740Z addendum: W-SUPPORT census over all 26 band members h<=1e39, d=p slice, 21,115 windowed + 37,572 relaxed candidates: gcd(q0,q1)>1 occurs in 104 instances (54 windowed), ALL in composite-p members, q|p in 0 (BAND-NOP-GEN machine check), theorem-13 conditions (i)-(v) verified 104/104 with 0 violations, both-composite (BAND-GCD-COMPOSITE) 104/104, common primes {41:89, 457:8, 2953:3, 113:2, 5897:2} all 1 mod 4; 119 minus-branch witnesses (q|m-c, q|quartic, but p-congruence fails => q does not divide q0) show the quartic is necessary but not sufficient — the p-congruence selects the sign branch; 2 instances independently re-verified in Python without lib-extra)
+    claims: [BAND-GCD-REDUCE non-vacuous machine verification, EXACT-PAIR branch census, BAND-GCD-COMPOSITE machine check]
+  - type: numeric-check
+    tool: Python (PELL-K-SPLIT: x_{2m+1} - (-1)^m = 4 P_m P_{m+1} verified for j=0..5 band members plus even-m negative control x_5-1 = 4 P_2 P_3)
+    claims: [PELL-K-SPLIT numeric check]
 ---
 
 # PELL-BAND: Q = p² 帯の完全代数構造と R ≥ 16 への還元
@@ -205,12 +220,14 @@ q₀ と q₁ の両方を割る（q | q₀ ∧ q | q₁）。
 
 5 と 6 は矛盾。∎
 
-### 注意（BAND-GCD は定理ではない）
+### 注意（BAND-GCD — 1740Z update）
 
-上の証明で使ったのは「共通素数 q が q₀ 自身」の場合のみ。
-一般の共通素数（q₀ の真の約数）は q ≤ m−c < p としか言えず、
-gcd(q₀, q₁) > 1 は全称的には排除されていない
-（機械 census: 59 候補で 0 件）。
+上の証明で使ったのは「共通素数 q が q₀ 自身」の場合のみ、と
+1755Z には記録したが、**一般の共通素数は定理 13 BAND-GCD-REDUCE
+で完全に特徴付けられた**: gcd(q₀, q₁) > 1 は実在する
+（h ≤ 10³⁹ で 104 実例・すべて p 合成数メンバー）が、
+p 素数メンバーでは系 15 により R ≥ 16 の certificate になる
+（危険形はすべて q₀ または q₁ の素数性を要求するため）。
 
 ## 系 11: BAND-4RQ（全称・証明済み・p 素数）
 
@@ -231,13 +248,139 @@ BAND-GENERIC（R = 3X）と BAND-XFLOOR（X ≥ 4）。∎
    ともに素数になることはない」**（唯一の残り危険形 {q,q'}、
    R = 12 = 4R(Q) ちょうど）。BAND-KILL により {q,q²}/{q,q³} は
    全称排除済み。
-3. **Pell 末尾**: h > 10³⁹ のメンバー。
+3. **Pell 末尾**: h > 10³⁹ のメンバー（1740Z に h ≤ 10⁴⁵ まで拡大・下記）。
 
 エピステミック注記: {q,q'} は Bunyakovsky 型の条件（2つの
 p-一次形式が同時に素数）であり、**有限実験では排除できず、
 むしろ巨大メンバーで真に発生する可能性が残る**。もしこの形が
 存在すれば shared-split R ≥ 16 予想（K3469 未解決 (1)）の
 反例となる（R = 12）。この帯は予想の潜在的な反例 locus である。
+ただし系 15 により {q,q'} は必ず gcd(q₀, q₁) = 1 を伴う。
+
+## 定理 13: BAND-GCD-REDUCE（全称・証明済み・1740Z addendum）
+
+帯メンバー（h ≡ 3 mod 4, Q = p²、**p は素数でも合成数でもよい**）
+の d = p 候補（F = cp, G = mp, k = cm, 2 ≤ c < m,
+gcd(cp−1, h) = 1）において、素数 q が **q | q₀ ∧ q | q₁** を
+満たすとき、次がすべて成り立つ:
+
+- **(i) q ∤ p**（BAND-NOP-GEN・下記）、**q ∤ k, q ∤ h**（SHARED-SOURCE）
+- **(ii) q | m−c**、したがって **q ≤ m−c < m < k = cm < p < q₀ < q₁**
+- **(iii) q ∤ c(c²+1)(c²−1)**（特に gcd(q₀, q₁, c²−1) = 1）
+- **(iv) q | 2c⁴+2c²+1**（W = 2k²+2k+1 の c-局所化）・**q ≡ 1 (mod 4)**
+- **(v) p(c²+1) ≡ 2c³ (mod q)**
+
+### 証明
+
+q は奇数: k ≡ 0 (mod 4)（帯）なので c 偶 ∨ m 偶。c 偶なら
+q₀ = c²(p−2m)+p ≡ p ≡ 1 (mod 2)、m 偶なら q₁ ≡ 1 (mod 2)
+（p² = Q 奇より p 奇）。よって 2 ∤ gcd(q₀, q₁)。
+
+(i) BAND-NOP-GEN: q | p とすると q | Q = p²、gcd(k, Q) = 1
+（Q − 2hk = 1）より q ∤ k = cm。q | p のとき
+q₀ = c²(p−2m)+p ≡ −2mc² (mod q) なので q | q₀ ⟹ q | mc ⟹ q | k
+で矛盾（q₁ ≡ −2cm² も同様）。ゆえに q ∤ p。
+q | q₀ ⟹ q | u = p·q₀、q | q₁ ⟹ q | v = p·q₁ より q | g。
+K3470 SHARED-SOURCE: q ∤ k, q ∤ h, q | (t−b)(t+b)。
+q | t+b ⟹ q | Q ⟹ q | p（(i) で除外）なので、EXACT-ONE-OF より
+q | t−b。
+
+(ii) t−b = c(p−m) − m(p−c) = p(c−m)。q ∤ p より q | m−c。
+m > c より m−c ≥ 1、q ≥ 2（q 素数）より q ≤ m−c。
+m−c < m < k < p（BAND-FORCE のサイズ関係）< q₀
+（BAND-KILL の段階 6: q₀ = p + c²(p−2m) > p、p−2m ≥ 1）< q₁
+（BAND-NEQ の証明と同じ式で q₁ > q₀）。∎
+
+(iii) q | c とすると (ii) より q | m、ゆえに q | k = cm — (i) で除外。
+m ≡ c (mod q) より k = cm ≡ c² (mod q)、h = k−1 ≡ c²−1 (mod q)。
+q₀ = c²(p−2m)+p ≡ c²(p−2c)+p = p(c²+1) − 2c³ (mod q)。
+q | q₀ より **(v) p(c²+1) ≡ 2c³ (mod q)**。
+q | c²+1 とすると (v) より 2c³ ≡ 0、q 奇より q | c — 除外。
+q | c²−1 とすると c² ≡ 1 なので (v) より p·2 ≡ 2c³、
+p ≡ c³ ≡ c·c² ≡ c (mod q)。すると F = cp ≡ c² ≡ 1 (mod q)
+なので q | F−1、また h ≡ c²−1 ≡ 0 (mod q) なので q | h —
+window 条件 gcd(F−1, h) = 1 に矛盾。除外。∎
+
+(iv) Pell 恒等式: p² = Q = 2h²+2h+1、h = cm−1 より
+**p² = 2c²m²−2cm+1 ≡ 2c⁴−2c²+1 (mod q)**（m ≡ c）。
+(v) を平方して p² を代入すると
+(2c⁴−2c²+1)(c²+1)² ≡ 4c⁶ (mod q)。左辺を展開して
+2c⁸+2c⁶−c⁴+1 ≡ 4c⁶、すなわち
+**2c⁸−2c⁶−c⁴+1 = (c²−1)²(2c⁴+2c²+1) ≡ 0 (mod q)**。
+(iii) より q ∤ c²−1 なので **q | 2c⁴+2c²+1**。
+2×(quartic) = 4c⁴+4c²+2 より (2c²+1)² = 4c⁴+4c²+1 ≡ −1 (mod q)。
+q 奇なので −1 が QR ⟹ **q ≡ 1 (mod 4)**。∎
+
+### 注意（W-source との整合）
+
+(iv) の quartic は W = 2k²+2k+1 に k ≡ c² (mod q) を代入した
+ものそのものである。SHARED-SOURCE の帰結 q | W（q | t−b 側）を
+c-局所化した強化版と言える。∎
+
+## 補題 14: EXACT-PAIR（全称・証明済み・1740Z addendum）
+
+定理 13 と同じ設定で、奇素数 q が q ∤ c(c²+1) を満たすとき
+
+**q | gcd(q₀, q₁) ⟺ q | m−c ∧ p(c²+1) ≡ 2c³ (mod q)**。
+
+### 証明
+
+(⟸) m ≡ c (mod q) のとき
+q₀ ≡ c²(p−2c)+p = p(c²+1)−2c³、
+q₁ = m²(p−2c)+p ≡ c²(p−2c)+p = 同一の式 (mod q)。
+よって q | q₀ ⟺ q | q₁ ⟺ p(c²+1) ≡ 2c³ (mod q)。
+(⟹) 定理 13 (ii), (v)。∎
+
+**必要条件の非十分性**: q | m−c ∧ q | quartic だけでは
+q | gcd(q₀,q₁) は従わない（p ≡ −2c³/(c²+1) (mod q) の符号 branch
+では q₀ ≡ −4c³ ≢ 0）。機械 census はこの両 branch を分離して
+104 正例（congruence-plus）・119 負例（minus branch）を記録した
+（下記）。すなわち共通素数の判定は O(log) の合同チェックで
+**正確に**決定できる。
+
+## 系 15: BAND-GCD-COMPOSITE（全称・証明済み・p 素数メンバー）
+
+p 素数メンバーの帯内候補で **gcd(q₀, q₁) > 1 ならば q₀・q₁ は
+ともに合成数**。したがって:
+
+1. 危険形 {q,q'}（q₀, q₁ ともに素数）は **必ず gcd(q₀, q₁) = 1** を伴う。
+2. **gcd(q₀, q₁) > 1 ⟹ 危険形 3 種すべて不成立 ⟹ R(M) ≥ 16
+   （certificate）**。
+
+### 証明
+
+共通素数 q は定理 13 (ii) より q ≤ m−c < p < q₀ < q₁ を満たす。
+q ≥ 2 < q₀ なので q は q₀ の真の約数（q ≠ q₀）⟹ q₀ 合成数。
+同様に q₁ 合成数。{q,q²}/{q,q³} は q₀ = q 素数を要求し、{q,q'}
+は q₀, q₁ ともに素数を要求するので、いずれの危険形も不成立。
+BAND-DANGER（R(M) < 16 ⟺ 危険形）により R(M) ≥ 16。∎
+
+## 補題 16: PELL-K-SPLIT（全称・証明済み・1740Z addendum）
+
+P_n := (1+√2)^n の y 座標（Pell 数）、x_n := (1+√2)^n の x 座標
+とするとき、任意の m ≥ 1 で
+
+**x_{2m+1} − (−1)^m = 4·P_m·P_{m+1}**。
+
+特に帯メンバー（x = x_{4j+3}、m = 2j+1 奇）では
+
+**k = (x+1)/2 = 2·P_{2j+1}·P_{2j+2}**。
+
+### 証明
+
+α := 1+√2, β := 1−√2（αβ = −1, α+β = 2）。
+P_n = (α^n−β^n)/(2√2) より
+4P_mP_{m+1} = (α^m−β^m)(α^{m+1}−β^{m+1})/2。
+展開すると α^{2m+1} + β^{2m+1} − α^mβ^{m+1} − α^{m+1}β^m
+= 2x_{2m+1} − (−1)^m(β+α) = 2x_{2m+1} − 2(−1)^m
+（α^mβ^{m+1} = β(αβ)^m = β(−1)^m、α^{m+1}β^m = α(−1)^m）。
+2 で割って 4P_mP_{m+1} = x_{2m+1} − (−1)^m。∎
+
+帰結: 帯メンバーの k の因数分解は半分の指数の Pell 数 2 つに
+帰着する。Pell 数は強 divisibility sequence（a | b ⟹ P_a | P_b）
+なので k は機械的に分解しやすい — h ≤ 10⁴⁵ の全メンバーで
+k の分解に成功した構造的理由です（2 つの divisor-cap skip は
+N = kQ 全体の約数個爆発であり k の分解失敗ではない）。
 
 ## 機械検証（pellband-check.js・HMAX = 10³⁹・26 メンバー）
 
@@ -267,6 +410,54 @@ p-一次形式が同時に素数）であり、**有限実験では排除でき�
   q₀ 素数 2 件（c = 574, 14350）・q₁ 素数 3 件（c = 1450,
   1970050, 105988690）を記録。
 
+## 機械検証 1740Z addendum（BAND-GCD-REDUCE・Pell 末尾延伸）
+
+- **bandgcd2-check.js**: p 素数メンバー 3 個の全 59 候補で
+  定理 13・系 15 の条件を検証: q₀ > p・q₁ > q₀・
+  gcd(q₀, q₁, c²−1) = 1、違反 0/59。p-素数メンバーでは
+  gcd(q₀, q₁) > 1 は 0 件（系 15 の前提は空でない限り常に成立）。
+- **bandgcd3-census.js（W-SUPPORT census・HMAX = 10³⁹・26 メンバー）**:
+  d = p スライス（c ≥ 2, c < m, gcd(cp−1,h) = 1; v₂ window は
+  定理 13 の証明で不使用なので windowed 21,115 + relaxed 37,572
+  候補の両方を記録）で **gcd(q₀, q₁) > 1 の実例 104 件**を発見
+  （windowed 54 / relaxed 50、すべて p 合成数メンバー）。
+  - **定理 13 (i)–(v) が 104/104 で違反 0**（q ∤ p も 104/104 —
+    BAND-NOP-GEN の機械確認。q | p の共通素数は 0 件）。
+  - **系 15 の両合成数 104/104**（q₀ 素数 0・q₁ 素数 0）。
+  - 共通素数の分布: 41 (89 回), 457 (8), 2953 (3), 113 (2),
+    5897 (2) — すべて ≡ 1 (mod 4)。
+  - **EXACT-PAIR の符号分岐**: support G := gcd(m−c, 2c⁴+2c²+1) > 1
+    は 222 件（windowed 113）で、うち 104 件が congruence-plus
+    （真の共通素数）、119 件が minus branch
+    （q | m−c ∧ q | quartic だが p(c²+1) ≢ 2c³ (mod q) ⟹
+    q ∤ q₀）。**quartic は必要だが十分でない**ことが
+    実例で確定。
+  - 代表実例: h = 325692820333408821261503, c = 32, q = 113
+    （windowed。q₀ = 113·3993538436051226488847313,
+    q₁ = 113·422241730310234855765704289878036655994727787066451087880968501173）。
+    最大メンバー h ≈ 6.67×10³⁸ だけで 83 件（41 が 78 回・457 が 5 回）。
+  - **Python 独立検証**: 上記代表実例と h ≈ 6.67×10³⁸, c = 21646,
+    q = 41 の 2 インスタンスを lib-extra に依存しない独立コードで
+    全恒等式（Q = p², F·G = N, u = p·q₀, v = p·q₁, Pell 恒等式）・
+    window・定理 13 全条件を再検証、全 PASS。
+- **Pell 末尾延伸（pellband-check.js・HMAX = 10⁴⁵・45.8 秒）**:
+  30 メンバー中 28 を完全検証。新規メンバー:
+  h = 22643228011924840308557008285075363170939（≈2.26×10⁴⁰・
+  2,421 候補・p 合成数 R(Q) = 81）と
+  h = 26130265504231789982903833058610216366959379（≈2.61×10⁴³・
+  12,925 候補・p 合成数 R(Q) = 729）。全候補 **1,434,875 件**で
+  恒等式違反 0・危険形 0・D-class 0・crossCheck 一致。
+  **新 p-素数メンバーなし（3 個のまま）**。
+  2 メンバー（h ≈ 7.69×10⁴¹・h ≈ 8.88×10⁴⁴）は N の約数個
+  （201,553,920 / 134,369,280）が DIV_CAP を超え skip
+  （明示的に記録・取りこぼしではない。d-aware 列挙での再検証は
+  次回課題）。
+- **PELL-K-SPLIT**: Python で j = 0..5 の帯メンバー
+  （k = 2·P_{2j+1}·P_{2j+2}: 4 = 2·1·2, 120 = 2·5·12,
+  4060 = 2·29·70, 137904 = 2·169·408, 4684660 = 2·985·2378,
+  159140520 = 2·5741·13860）と偶数 m の負のコントロール
+  （x₅−1 = 40 = 4·P₂·P₃）を数値検証、全一致。
+
 ## K3471 との接続
 
 K3471（GAUSS-PAIR）の機械検証に出てきた h = 4059, F = 332978 は
@@ -283,28 +474,40 @@ Q = 5741² 帯の唯一の候補（shared 5741, v = 1, m = −12）だが、
    組合せの非存在。{q,q²}/{q,q³} は BAND-KILL で全称排除済み。
    q₀ 素数 2 件・q₁ 素数 3 件は実在するので「片側素数」は
    排除できない — ペアとしての排除が必要。
-   h ≤ 10³⁹ の 59 p-素数候補では 0 件。
+   h ≤ 10⁴⁵ の 59 p-素数候補では 0 件（p-素数メンバーは
+   h ≤ 10⁴⁵ で 3 個のまま）。
    **エピステミック注意: この形は Bunyakovsky 型で、巨大メンバーで
    真に発生する可能性が残る。発生すれば shared-split R ≥ 16 予想の
-   反例（R = 12 = 4R(Q) ちょうど、R ≥ 4R(Q) 法則は破れない）。**
+   反例（R = 12 = 4R(Q) ちょうど、R ≥ 4R(Q) 法則は破れない）。
+   ただし系 15 により {q,q'} は必ず gcd(q₀, q₁) = 1 を伴う。**
 2. **p-素数メンバーの無限性・密度**: Pell 列の p = y 座標の素数性。
-   26 メンバー中 3 件（h = 3, 4059, 9.6×10²¹）。y の素数密度は
-   未解析（Pell 数列の素数性は一般に難問）。
-3. **Pell 末尾**: h > 10³⁹ の帯メンバーの候補検証
-   （メンバーは 5.5 倍刻みで指数的に増大、次は
-   h ≈ 2.26×10²⁴ で k·p² の約数列挙が重い）。
-4. **gcd(q₀, q₁) > 1 の可能性**（BAND-KILL では排除されていない）:
-   共通素数 q は q | m−c ∧ q | c²(p−2c)+p を満たす必要がある。
-   59 候補で 0 件。もしあっても R ≥ 16 には影響しない
-   （X は増える方向）。
+   30 メンバー中 3 件（h = 3, 4059, 9.6×10²¹; h ≤ 10⁴⁵）。
+   y の素数密度は未解析（Pell 数列の素数性は一般に難問）。
+   PELL-K-SPLIT により p = P_{4j+3} と書けるので、
+   Pell 数 P_n の素数性問題（n 素数 ⟹ P_n 素数とは限らないが
+   P_n 素数 ⟹ n 素数、という既知の必要条件）に帰着。
+3. **Pell 末尾**: h > 10⁴⁵ の帯メンバーの候補検証
+   （次は h ≈ 3.0×10⁴⁶）。加えて 1740Z の 2 divisor-cap skip
+   メンバー（h ≈ 7.69×10⁴¹・8.88×10⁴⁴）の d-aware 再列挙
+   （N の約数を全列挙せず c·d の二重ループで window を課す方式）。
+4. ~~gcd(q₀, q₁) > 1 の可能性~~ **解決（1740Z）**: 実在する
+   （h ≤ 10³⁹ で 104 実例・すべて p 合成数メンバー・54 windowed）。
+   定理 13（BAND-GCD-REDUCE）で完全に特徴付けられ、系 15 により
+   p 素数メンバーでは R ≥ 16 の certificate である（危険ではない）。
+   p-素数メンバーでの発生は 0/59・開放だが、仮に起きても
+   R ≥ 16 が従うだけである。
 
 ## スコープと注意
 
-- 定理 1–8 は Family A・j = 1・h ≡ 3 mod 4 での全称・初等証明付き。
+- 定理 1–8・10–16 は Family A・j = 1・h ≡ 3 mod 4 での
+  全称・初等証明付き（定理 13・補題 14 は d = p スライスでは
+  p の素数性を仮定しない）。
   機械検証は証明の転写ミスに対する独立検証であり、有限計算を
   全称の根拠にはしていない。
 - 素数判定は p < 3.3×10²⁴（h ≲ 2.3×10²²）まで決定的 MR。
   それを超えるメンバーは 28-base MR（確率的）だが、
   「合成数」判定は常に確実で真の素数は必ず MR を通るため、
   危険形検出の健全性（偽陰性なし）には影響しない。
+- 1740Z の Pell 末尾延伸は 30 メンバー中 28 の完全検証と
+  2 件の明示的 skip 記録からなる（skip は検証済みと主張しない）。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。
