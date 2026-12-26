@@ -1,0 +1,32 @@
+{
+ "hmin": 2,
+ "hmax": 50,
+ "mode": "R2-COUNT crosscheck (mndirect vs divisor formula; sigscan when hmax<=sigscan-max)",
+ "mndirect_tot": {
+  "nSys": 2877,
+  "nR2": 2877,
+  "nR2only": 510
+ },
+ "divisor_tot": {
+  "n": 2877
+ },
+ "perKeyMismatches": 0,
+ "mismRows": [],
+ "mH2slice": {
+  "divisor": 77,
+  "mndirect": 77
+ },
+ "sigscanT_tot": {
+  "nSol": 3266,
+  "nSolTH": 2877,
+  "r2only": 618,
+  "r2onlyTH": 510,
+  "mIsH2": 77,
+  "smallT": 389
+ },
+ "threeWay": {
+  "hmaxSigscan": 50,
+  "perKeyMismatches": 0,
+  "mismRows": []
+ }
+}
