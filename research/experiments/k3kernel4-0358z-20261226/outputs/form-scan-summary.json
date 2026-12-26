@@ -1,0 +1,221 @@
+{
+ "mode": "form-scan-compact-summary",
+ "note": "aggregates of k3form5.js scan runs; dx2list capped at 5000 per run; family = (B,C)-Re-type |s|=2 family with |2*max(|m|,|n|)-r*min|=2, r odd, q=r^2+4; zPred(-branch)=-(r-2)(rN-1), zPred(+branch)=-r(r-2)N-2r",
+ "scans": {
+  "p50000-q200": {
+   "PMAX": 50000,
+   "QMAX": 200,
+   "classes": 874896,
+   "k3ok": 874896,
+   "badk": 0,
+   "dx2": 608,
+   "dx2listLen": 608,
+   "dx2byQ": {
+    "13": 576,
+    "29": 32
+   },
+   "dx2byForm": {
+    "pq2": 608
+   },
+   "distinctZ": [
+    -366,
+    -359,
+    -335,
+    -311,
+    -306,
+    -294,
+    -234,
+    -215,
+    -210,
+    -191,
+    -119,
+    -90,
+    -71,
+    -66,
+    -57,
+    -54,
+    -35,
+    -30,
+    -11
+   ],
+   "kernelHits": 0,
+   "familyOK": 608,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 2
+  },
+  "p20000-q1500": {
+   "PMAX": 20000,
+   "QMAX": 1500,
+   "classes": 2075560,
+   "k3ok": 2075560,
+   "badk": 0,
+   "dx2": 416,
+   "dx2listLen": 416,
+   "dx2byQ": {
+    "13": 384,
+    "29": 32
+   },
+   "dx2byForm": {
+    "pq2": 416
+   },
+   "distinctZ": [
+    -234,
+    -215,
+    -210,
+    -191,
+    -119,
+    -90,
+    -71,
+    -66,
+    -57,
+    -54,
+    -35,
+    -30,
+    -11
+   ],
+   "kernelHits": 0,
+   "familyOK": 416,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 5
+  },
+  "p50000-q5": {
+   "PMAX": 50000,
+   "QMAX": 5,
+   "classes": 70672,
+   "k3ok": 70672,
+   "badk": 0,
+   "dx2": 0,
+   "dx2listLen": 0,
+   "dx2byQ": {},
+   "dx2byForm": {},
+   "distinctZ": [],
+   "kernelHits": 0,
+   "familyOK": 0,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 0
+  },
+  "p50000-q29": {
+   "PMAX": 50000,
+   "QMAX": 29,
+   "classes": 191312,
+   "k3ok": 191312,
+   "badk": 0,
+   "dx2": 608,
+   "dx2listLen": 608,
+   "dx2byQ": {
+    "13": 576,
+    "29": 32
+   },
+   "dx2byForm": {
+    "pq2": 608
+   },
+   "distinctZ": [
+    -366,
+    -359,
+    -335,
+    -311,
+    -306,
+    -294,
+    -234,
+    -215,
+    -210,
+    -191,
+    -119,
+    -90,
+    -71,
+    -66,
+    -57,
+    -54,
+    -35,
+    -30,
+    -11
+   ],
+   "kernelHits": 0,
+   "familyOK": 608,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 1
+  },
+  "p1500-q1500": {
+   "PMAX": 1500,
+   "QMAX": 1500,
+   "classes": 203768,
+   "k3ok": 203768,
+   "badk": 0,
+   "dx2": 192,
+   "dx2listLen": 192,
+   "dx2byQ": {
+    "13": 160,
+    "29": 32
+   },
+   "dx2byForm": {
+    "pq2": 192
+   },
+   "distinctZ": [
+    -66,
+    -57,
+    -54,
+    -35,
+    -30,
+    -11
+   ],
+   "kernelHits": 0,
+   "familyOK": 192,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 1
+  },
+  "p400-q400": {
+   "PMAX": 400,
+   "QMAX": 400,
+   "classes": 17696,
+   "k3ok": 17696,
+   "badk": 0,
+   "dx2": 96,
+   "dx2listLen": 96,
+   "dx2byQ": {
+    "13": 64,
+    "29": 32
+   },
+   "dx2byForm": {
+    "pq2": 96
+   },
+   "distinctZ": [
+    -57,
+    -30,
+    -11
+   ],
+   "kernelHits": 0,
+   "familyOK": 96,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 0
+  },
+  "p60-q60": {
+   "PMAX": 60,
+   "QMAX": 60,
+   "classes": 456,
+   "k3ok": 456,
+   "badk": 0,
+   "dx2": 32,
+   "dx2listLen": 32,
+   "dx2byQ": {
+    "13": 32
+   },
+   "dx2byForm": {
+    "pq2": 32
+   },
+   "distinctZ": [
+    -11
+   ],
+   "kernelHits": 0,
+   "familyOK": 32,
+   "familyNot": 0,
+   "zFormulaMismatch": 0,
+   "elapsedSec": 0
+  }
+ }
+}
