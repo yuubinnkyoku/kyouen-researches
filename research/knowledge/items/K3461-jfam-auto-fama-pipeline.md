@@ -152,6 +152,10 @@ h = 223 では #{(W)∧(P)∧(X)} = 33・ladderFails = 6・mult = 27
 1. primitivity フィルタ (X) の除数論的特徴付け（2h の各素因子に
    対する F の合同条件への分解）。j = 1 で 74/428（h ≤ 399）を落とす
    実質的フィルタ。
+   → K3463 で解決: PRIM-CHAR-1。奇素数 p | h で A ≡ Q ≡ 1 (mod p) より
+   p | A1 ⟺ (F−1)² ≡ 0 (mod p) ⟺ F ≡ 1 (mod p)（二重根）。
+   primitivity ⟺ gcd(F−1, h) = 1（j=1・354 候補と完全一致）。
+   一般 j は p ∤ j で同型（p | gcd(j,h) の 13 例は別機構・未解決）。
 2. ラダー失敗（classSize+y3-int）の理論: 16/280（h ≤ 399）。
    classSize ≠ 3 の古典的意味は未解明。
 3. 多重度の非有界性（K3452 未解決 2）: MULT-STRUCT により

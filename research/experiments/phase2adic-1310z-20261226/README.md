@@ -47,6 +47,39 @@ node scripts/phase-diagram.js 8 4 240 > outputs/phase-diagram-240.json
 - `outputs/phase-diagram-240.json` — 16 セル表（予測・判定付き）
 - `MANIFEST-sha256` — 上記 2 ファイル（MANIFEST 自身を除く）の sha256
 
+## 追加（1330Z）: PRIM-CHAR（primitivity フィルタの除数論的特徴付け）
+
+**PRIM-CHAR-1（j=1・h ≡ 3 (mod 4)・証明済み）**: primitivity フィルタは
+
+  gcd(kx, 2h) = 1  ⟺  **gcd(F − 1, h) = 1**
+
+と同値（kx = A1 mod 2h）。証明: 奇素数 p | h に対し A ≡ 1 (mod p) より
+A1 = (F−A)(G−A) + h² ≡ (F−1)(G−1) = N − (F+G) + 1 (mod p)。N = AQ で
+Q = 2A²−2A+1 ≡ 1 (mod p) なので FG ≡ 1 (mod p)、よって
+p | A1 ⟺ F + G ≡ 2 (mod p) ⟺ (F−1)² ≡ 0 (mod p) ⟺ F ≡ 1 (mod p)。
+p = 2 は A1 奇で自動。∎（詳細は knowledge item 本文）
+
+**PRIM-CHAR-GENERAL（p | h・p ∤ j・証明済み）**: 一般 j でも同じ論法で
+k ≡ R ≡ 1 (mod p)・j² 可逆より p | A1 ⟺ F ≡ 1 (mod p)。
+
+**MULT-STRUCT-2（j=1・h ≡ 3 mod 4）**: Family A の band h の witness は
+
+  (W) 2(h+1) ≤ F < √N かつ (P) 1 ≤ v₂(F) ≤ v₂(h+1)−1 かつ
+  (X) gcd(F − 1, h) = 1
+
+を満たす N(h,1) の除数 F と 1:1 対応し、mult(h,1) = #{(W)(P)(X)} −
+ladderFails(h)。primitivity まで含めてすべての pre-ladder 条件が
+除数の明示的条件になった（K3461 MULT-STRUCT の精緻化）。
+
+**実測**: j=1・h ≡ 3 mod 4・h ≤ 399: parity+A1odd 通過 354 候補に
+対し予測と完全一致（agree 354・disagree 0・排除 74 = 74）。
+一般 j ∈ 1..8・h ≤ 240: 768 候補中 755 一致・13 不一致はすべて
+奇素数 p | gcd(j, h) のケース（定理のスコープ外・別機構）。
+
+追加ファイル: `scripts/prim-char-check.js`・
+`outputs/prim-char-j1-399.json`・`outputs/prim-char-j8-240.json`
+（MANIFEST は全 6 ファイルに更新）。
+
 ## 限度
 
 - PHASE-2ADIC の 3 障害補題と 2 許容構造は全称・初等証明付き
