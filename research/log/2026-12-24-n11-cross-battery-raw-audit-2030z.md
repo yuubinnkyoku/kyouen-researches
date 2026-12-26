@@ -1145,3 +1145,76 @@
   436480); 11038 r13 last seen 24/62 (addendum-36).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-40 (0300z, 2026-12-26 ~04:55Z)
+
+- 12 new keys audited 12/12 PASS, 0 FAIL, published
+  after the addendum-39 cutoff (~04:12Z): 14791
+  ck9-ck12 (1a5e0a26/5a374d9f/1eff55fa/0a248730),
+  11038 ck22/ck23 (b1e08352/aeb0c4a0, 0415z takeover
+  #3), 14767 ck8/ck9 (2ec80c24/1ab85f09, 0300z
+  takeover #1).
+- 274934 (7626) supp200 RESOLVED: the first
+  cross-battery INDET-at-30M key to survive the 60M
+  third lane (addendum-37 INDET 60,000,001) falls at
+  200M - third A200/B200 @200M pair-identical
+  LOSS(2) clean, nodes 89,673,482, inner 42,985,314,
+  ttOverwrites 85,479,178, wall 1263.71/1260.80s
+  (04:09-04:30:17Z, run200.sh engine sha-pinned).
+  Published as n11-274934-supp200-0300z-20261226
+  (MANIFEST-sha256 verified); third-274934.txt 6 ->
+  8 rows. Ledger flag appended; res=0 battery
+  measurement unchanged (369389/368339 precedent);
+  indetAt30M=6 unchanged.
+- 14791 (5): 484673 LOSS(2) @15M (gate 6,018,003,
+  third 7,087,497, legal 115, done 04:15:56Z, cold
+  re-measure of the reset-lost r1 in-flight key);
+  467444 LOSS(2) @15M (gate 5,727,689, third
+  6,693,117, legal 107, done 04:15:18Z); 477765
+  LOSS(2) @15M (gate 4,658,200, third 5,416,138,
+  legal 111, done 04:20:12Z); 455608 LOSS(2) @15M
+  (gate 4,863,371, third 5,746,958, legal 114, done
+  04:25:28Z); 439188 LOSS(2) @15M (gate 6,285,474,
+  third 7,458,472, legal 107, done 04:32:27Z).
+- 11038 (3, 0415z takeover #3): 355625 LOSS(2) @15M
+  (gate 2,900,845, third 3,333,943, legal 110, done
+  04:31:14Z, ck22); 351961 LOSS(2) @15M (gate
+  6,962,380, third 8,202,990, legal 111, done
+  04:36:05Z, ck23, 0155z host-death in-flight cold
+  re-measure); 359541 LOSS(2) @15M (gate 2,639,924,
+  third 2,974,186, legal 104, done 04:34:15Z, ck23,
+  first cold-start).
+- 14767 (4, own session keys): 478788 LOSS(2) @15M
+  (gate 5,895,321, third 6,892,259, legal 97, done
+  04:21:18Z), 477893 LOSS(2) @15M (gate 7,021,177,
+  third 8,344,566, legal 109, done 04:24:29Z),
+  468293 LOSS(2) @15M (gate 4,851,170, third
+  5,588,834, legal 110, done 04:31:11Z), 455725
+  LOSS(2) @15M (gate 3,483,936, third 4,048,857,
+  legal 112, done 04:31:09Z) - fixed audit 15/15
+  PASS on the measuring host; all 20 repo raws
+  blob-sha1 identical to the local measuring-host
+  copies.
+- All 40 fetched per-key files git-blob-sha1
+  verified vs fresh listings; all values match the
+  ck commit messages exactly (cross-host
+  determinism).
+- k18cal census: 1 new bracket since addendum-39
+  (11038 takeover #3 START 49ec19e7) pin-exact
+  (gate 30 rows all 2,794,769 / legal 88; third 15
+  rows all 3,206,199 / ttOv 66,792) -> counts 294 ->
+  296 gate / 147 -> 148 third; 19 kits pass
+  unchanged.
+- Ledger: 14791 11 -> 16, 11038 24 -> 27, 14767 11 ->
+  15; totals 640 -> 652 records / 632 -> 644 unique /
+  626 -> 638 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M, 0
+  FAIL; dupKeyPairs 8 unchanged (all 12 keys new to
+  the ledger).
+- Battery status at audit time (observation only):
+  14767 r3 active (15/62, 439301+493330 in flight);
+  14791 active (16/62, 468183 30M battery in
+  flight); 11038 r14 active (27/62, 363019+366322
+  in flight); 14788 r2 active (3/62); 6126 r18
+  active (33/62); 12741 r16 active (19/62).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
