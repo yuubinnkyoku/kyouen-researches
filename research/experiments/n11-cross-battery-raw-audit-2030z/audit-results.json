@@ -4,15 +4,15 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 578,
-  "resolvedLoss2": 568,
+  "doneKeysAudited": 582,
+  "resolvedLoss2": 572,
   "indetAt30M": 5,
   "fail": 0,
   "k18calKitsPass": 15,
-  "k18calGateRows": 252,
-  "k18calThirdRows": 126,
+  "k18calGateRows": 256,
+  "k18calThirdRows": 128,
   "win1": 5,
-  "uniqueDoneKeys": 572,
+  "uniqueDoneKeys": 576,
   "dupKeyPairs": 6
  },
  "findings": [
@@ -43,7 +43,9 @@
   "Slice logs absent for the 5 new 10502 keys (53162, 369396-369399; post-reset recovery publications) - extends the absent-slice-log pattern; done/gate/third/legal complete and verified, slice cross-checks skipped. 218583/218700 (6126) have slice logs published (ck15/ck16) and cross-checked in the 16/16 fixed audit.",
   "Method note: blob-sha1 cross-check vs directory listings skipped this addendum (listings returned stale results earlier in the session); replaced by per-file contents-API fetch + byte-compare against the local bridge + invariant re-parse.",
   "207215 (6126) is the 4th INDET-at-30M key cross-battery (gate pp1-pp4 @15M + b1-b4 @30M all INDET node-exact at cap, third A/B + A30/B30 @30M all runlimit:cap 30000001 pair-identical, done capres=30000000 res15=0) - 60M/200M lane candidate, NOT a resolution.",
-  "Fresh 15-kit k18cal census at addendum-26: 246 gate + 123 third rows all pin-exact (2,794,769 / 3,206,199); replaces the addendum-24 counts (238/119); new brackets since: 6126 post-reset re-PASS 20:54Z, 12741 takeover #4 START 20:19Z, 11038 2010z takeover START 20:32Z."
+  "Fresh 15-kit k18cal census at addendum-26: 246 gate + 123 third rows all pin-exact (2,794,769 / 3,206,199); replaces the addendum-24 counts (238/119); new brackets since: 6126 post-reset re-PASS 20:54Z, 12741 takeover #4 START 20:19Z, 11038 2010z takeover START 20:32Z.",
+  "Addendum-33: global recount 14/15 exact; 6126 drifted 25->29 (2315z takeover #5 ck24-ck26); 4 keys audited 4/4 PASS - 218526 LOSS(2) @15M third-esc (gate 4/4 14,795,555, third A/B INDET 15,000,001 runlimit:cap -> A30/B30 @30M pair-identical 17,512,707 clean, legal 107), 218647 LOSS(2) @15M standard (7,513,761 / 8,851,516 / 112), 218390 LOSS(2) @30M battery (pp1-4 @15M INDET cap-exact, b1-b4 @30M node-exact 17,232,988, third A/B @30M pair-identical 20,377,911 clean, legal 102), 218756 LOSS(2) @15M standard (7,001,765 / 8,336,176 / 106); 20/20 files blob-sha1 verified vs fresh listing; values match the ck24-ck26 commit messages; 218390/218526 are cold re-measures of the reset-lost r14 in-flight keys.",
+  "Fresh 15-kit k18cal census at addendum-33: 256 gate + 128 third rows all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792); replaces the addendum-27 counts (252/126); new brackets since: 14497 4th-host START 22:14:03Z, 6126 takeover #5 START (2315z)."
  ],
  "kits": {
   "n11-10502-battery-1523z-20261223": {
@@ -3676,8 +3678,8 @@
    ]
   },
   "n11-6126-battery-0057z-20261223": {
-   "done": 25,
-   "pass": 25,
+   "done": 29,
+   "pass": 29,
    "sliceMissing": [
     "185847",
     "218829"
@@ -3932,6 +3934,46 @@
      "ta": 30000000,
      "l": 111,
      "f": "b30n=17348859,addendum-27"
+    },
+    {
+     "k": "218526",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 14795555,
+     "tn": 17512707,
+     "ta": 30000000,
+     "l": 107,
+     "f": "third-esc,addendum-33"
+    },
+    {
+     "k": "218647",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7513761,
+     "tn": 8851516,
+     "ta": 15000000,
+     "l": 112,
+     "f": "addendum-33"
+    },
+    {
+     "k": "218390",
+     "cap": 30000000,
+     "res": 2,
+     "gn": 15000000,
+     "tn": 20377911,
+     "ta": 30000000,
+     "l": 102,
+     "f": "b30n=17232988,addendum-33"
+    },
+    {
+     "k": "218756",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7001765,
+     "tn": 8336176,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-33"
     }
    ]
   },

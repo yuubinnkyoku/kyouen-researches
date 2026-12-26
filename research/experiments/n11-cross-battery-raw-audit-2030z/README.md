@@ -1010,3 +1010,54 @@ run by the 2030z long-lane session. No new measurements; audit only.
   flight per runner-r14.log, last entry 21:37:37Z); 12741 silent
   since ck7 22:04:36Z; 11038 388543 in flight since 21:12:26Z.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+## Addendum-33 (0010z, 2026-12-26 ~00:20Z)
+
+- Global recount (fresh 15-kit output/raw listings vs ledger):
+  14/15 exact; only 6126 drifted 25 -> 29 done keys on main
+  (takeover #5 ck24-ck26 of the 2315z lineage). 14497/12741/
+  11038 re-confirmed 46/17/19 exact.
+- 6126 takeover #5 ck24-ck26 keys audited 4/4 PASS, 0 FAIL:
+  - 218526 LOSS(2) @15M third-escalation - gate pp1-4 4/4
+    node-exact gn=14,795,555 result=2; third A/B @15M INDET
+    15,000,001 runlimit:cap -> A30/B30 @30M pair-identical
+    17,512,707 clean; legal 107, key range
+    1152930309306580992:128 matches worklist; done
+    capres=15000000 res15=2 (23:51:43Z). Cold re-measure of
+    the reset-lost r14 in-flight key (launch 21:37:37Z,
+    never published).
+  - 218647 LOSS(2) @15M standard clean - gate 4/4 node-exact
+    7,513,761; third A/B pair-identical 8,851,516 clean;
+    legal 112; done 23:59:56Z.
+  - 218390 LOSS(2) @30M battery - gate pp1-4 @15M INDET
+    node-exact at cap 15,000,000; b1-b4 @30M node-exact
+    17,232,988 result=2; third A/B @30M pair-identical
+    20,377,911 clean; legal 102; done capres=30000000
+    res15=0 (00:03:43Z). Cold re-measure of the reset-lost
+    r14 in-flight key (original launch 21:12:51Z, never
+    published).
+  - 218756 LOSS(2) @15M standard clean - gate 4/4 node-exact
+    7,001,765; third A/B pair-identical 8,336,176 clean;
+    legal 106; done 00:07:42Z.
+- All values match the ck24-ck26 commit messages exactly
+  (cross-host determinism; independent re-parse on this host).
+- 20/20 per-key files (done/gate/third/legal/slice x 4)
+  git-blob-sha1 verified vs the fresh directory listing; slice
+  LEGAL derived==expected and slice KEY_DONE == done marker for
+  all 4; legal counts and key_lo/key_hi consistent across
+  gate/third/legal/slice; the 4 keys are disjoint from every
+  other kit's ledger (no cross-kit duplication).
+- Fresh 15-kit k18cal census: 256 gate + 128 third rows all
+  pin-exact (2,794,769 / 3,206,199 / ttOv 66,792), 0
+  violations; new brackets since the addendum-27 census:
+  14497 4th-host START 22:14:03Z, 6126 takeover #5 START.
+- audit-results.json updated: 6126 kit 25 -> 29, totals 582
+  records / 576 unique / 572 LOSS(2) + 5 WIN(1) + 5
+  INDET-at-30M, 0 FAIL; k18cal census totals 252/126 ->
+  256/128.
+- Battery status at audit time (observation only): 6126
+  takeover #5 runner r15 active (ck26 00:09:43Z, 29/62, 74775 +
+  218358 in flight); 14497 silent since ck9 23:03:16Z (~70 min,
+  approaching the 75-110 min takeover window); 12741 silent
+  since ck7 22:04:36Z; 11038 388543 still in flight since
+  21:12:26Z.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

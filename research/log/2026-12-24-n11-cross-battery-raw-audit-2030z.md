@@ -778,3 +778,27 @@
   ck6-ck9 commit messages. Ledger: 14497 37->46, totals
   578 records / 572 unique / 568 LOSS(2) + 5 WIN(1) + 5
   INDET-at-30M, 0 FAIL. 11x11 UNKNOWN, verdicts not consumed.
+## addendum-33 (0010z, 2026-12-26 ~00:20Z)
+
+- Global recount first: fresh 15-kit output/raw listings vs
+  ledger, 14/15 exact; 6126 drifted 25->29 (2315z takeover #5
+  ck24-ck26); 14497/12741/11038 re-confirmed exact.
+- 6126 ck24-ck26 keys audited 4/4 PASS, all LOSS(2): 218526
+  @15M third-esc (gate 4/4 14,795,555, third A/B INDET
+  15,000,001 -> A30/B30 @30M 17,512,707, legal 107), 218647
+  @15M standard (7,513,761/8,851,516/112), 218390 @30M battery
+  (pp1-4 INDET cap-exact, b1-b4 17,232,988, third A/B @30M
+  20,377,911, legal 102), 218756 @15M standard
+  (7,001,765/8,336,176/106). 20/20 blob-sha1 verified vs fresh
+  listing; slice LEGAL/KEY_DONE cross-checked; values match the
+  ck24-ck26 commit messages; 218390/218526 are cold re-measures
+  of the reset-lost r14 in-flight keys. The 4 keys are disjoint
+  from all other kits' ledgers.
+- Fresh 15-kit k18cal census: 256 gate + 128 third rows all
+  pin-exact (2,794,769 / 3,206,199 / ttOv 66,792); new brackets
+  since addendum-27: 14497 4th-host START 22:14:03Z, 6126
+  takeover #5 START.
+- Ledger: 6126 25->29, totals 582 records / 576 unique / 572
+  LOSS(2) + 5 WIN(1) + 5 INDET-at-30M, 0 FAIL; k18cal census
+  totals 252/126 -> 256/128. 11x11 UNKNOWN, verdicts not
+  consumed.
