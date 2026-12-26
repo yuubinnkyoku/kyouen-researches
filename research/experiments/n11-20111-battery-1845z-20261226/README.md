@@ -70,3 +70,35 @@ cap (third INDET at cap -> A30/B30 @30M), STOP_AT_WIN, per-key
   build_verdict -> fixed audit -> closure docs.
 - Env reset: rebuild kit from main (this stake + published per-key
   raws), k18cal START, fixed audit, runner resume.
+
+## Closure (1845z session, 2026-12-26)
+
+STOP_AT_WIN terminal 3/62 (P20111_SLICE_END 20:18:40Z, elapsed
+1566, runner r2 after the ~19:45Z env-reset re-bridge):
+
+- 556378 WIN(1) @15M two-impl (gate pp1-pp4 node-exact 5,612,674
+  4/4 result=1, third A/B pair-identical 6,569,309 / ttHits
+  3,563,200 / ttOv 2,381,894 clean, legal 98=98; dual-service
+  {17004, 20111}) - STOP_FIRST_WIN 19:58:33Z, the battery's
+  first WIN child, measured cold on the 2nd key.
+- 566234 LOSS(2) @15M standard clean (gate 11,453,227 4/4
+  node-exact, third A/B pair-identical 13,665,041 clean, legal
+  102=102; dual-service {17180, 20111}), in-flight completion
+  after the stop marker.
+- 665373 LOSS(2) @30M battery (gate pp1-pp4 @15M INDET
+  budget-exhausted 15,000,000, b1-b4 @30M node-exact 20,099,395
+  4/4 result=2, third A/B @30M pair-identical 24,284,372 clean,
+  legal 104=104; dual-service {20111, 20117}), in-flight
+  completion - the kit's first 30M battery.
+- merge_raw 16 gate / 6 third rows; build_verdict 3 rows 0
+  mismatch (costchild-verdict-20111.csv CRLF, 342 bytes, md5
+  88a5046ca7063ad9e5c5a78de8a112f3); fixed audit 2 PASS + 1
+  known-limit FAIL (556378 WIN rows, manually verified and
+  disclosed per the 145020/436506/529355 precedent); k18cal END
+  PASS 20:23:58Z (gate node-exact 2,794,769, third
+  3,206,199/1,825,665/66,792 clean).
+- 59 keys unmeasured (STOP_AT_WIN precedes them): the battery is
+  terminal as a partial sweep, not a full-LOSS closure.
+- 11x11 empty board UNKNOWN (unchanged); verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
