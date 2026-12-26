@@ -1110,3 +1110,68 @@ run by the 2030z long-lane session. No new measurements; audit only.
   still in flight since 21:12:26Z.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-35 (0155z, 2026-12-26 ~02:45Z)
+
+- Global recount first: fresh 17-kit output/raw listings vs
+  ledger. 14497 drifted 52 -> 59 (0010z takeover #3 ck15-ck18
+  + STOP_AT_WIN closure 6fd26551: 58 LOSS + 471057 WIN(1),
+  terminal 59/62, 3 keys never launched); 14693 NEW kit
+  (0100z lineage, STOP_AT_WIN closure 8e32689c: 8 LOSS +
+  287074 WIN(1), terminal 9/62, dual-service 7948+14693, 53
+  keys remain unmeasured); 14767 NEW kit (0200z lineage,
+  active at audit time, ck3 6/62). All other 14 kits
+  re-confirmed exact against the ledger.
+- 22 new keys audited 22/22 PASS, 0 FAIL - 20 LOSS(2) @15M
+  standard clean + 2 WIN(1) @15M WIN-flags-only
+  (8910/14204/10502 convention). 14497 (7): 490393
+  (7,110,299/8,426,104/113), 483105 (6,407,350/7,567,393/
+  109), 481835 (7,187,412/8,393,394/113), 462761
+  (6,486,585/7,702,748/99), 471057 WIN (7,792,260/
+  9,148,614/92), 67604 (2,158,804/2,449,323/102), 379364
+  (4,515,761/5,241,406/113). 14693 (9): 464022 (6,821,112/
+  8,024,068/96), 380765 (8,180,047/9,500,025/88), 492719
+  (3,970,681/4,617,211/99), 287074 WIN (8,435,964/
+  9,913,510/92), 491714 (6,360,580/7,427,898/106), 492701
+  (11,958,536/14,364,558/115), 145123 (6,755,988/
+  7,979,451/104), 252060 (4,116,413/4,751,503/106), 350161
+  (3,315,554/3,818,297/108). 14767 (6): 268808 (5,925,163/
+  6,987,688/106), 449908 (8,743,771/10,489,421/96), 162781
+  (4,013,658/4,601,300/104), 145128 (5,675,245/6,662,663/
+  106), 252065 (7,264,044/8,550,450/108), 350166
+  (7,333,712/8,589,692/108).
+- 471057 is the first WIN witness for class 14497; 287074
+  is the first WIN witness for class 14693 (dual-service
+  7948+14693). The 0157z-lineage WIN xcheck of 471057 was
+  published separately (931719fa). Both batteries closed
+  STOP_AT_WIN terminal; their unmeasured keys are NOT
+  resolved (no verdict claim).
+- 88/88 done/gate/third/legal files git-blob-sha1 verified
+  vs the fresh listings; all 22 slice logs confirmed
+  present in the listings (350161's slice fetched and
+  verified against the 12146 kit); all 22 values match the
+  ck15-ck18 / 0100z ck1+closure / 0200z ck1-ck3 commit
+  messages exactly (cross-host determinism, independent
+  re-parse on this host). Dup key pair #7: 350161 (14693
+  reuse of the 12146 kit raws) byte-identical across
+  done/gate/third/legal.
+- Fresh 17-kit k18cal census: 276 gate + 138 third rows
+  all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792), 0
+  violations; replaces the addendum-34 counts (262/131);
+  new brackets since: 14693 stake START 01:14:48Z + END
+  01:49:00Z, 14497 7th-host reset-recovery START 01:21:46Z
+  + END 01:42:29Z, 14767 stake START 01:51:56Z, 11038
+  takeover #2 START 02:06:30Z.
+- Ledger: 14497 52 -> 59, + 14693 (9), + 14767 (6), totals
+  590 -> 612 records / 584 -> 605 unique / 580 -> 600
+  LOSS(2) + 5 -> 7 WIN(1) + 5 INDET-at-30M, 0 FAIL;
+  dupKeyPairs 6 -> 7; k18cal census 262/131 -> 276/138.
+- Battery status at audit time (observation only): 14767
+  runner r1 active (ck3 02:05:38Z, 6/62, 493322/492988 in
+  flight); 11038 takeover #2 runner r13 up 02:06:40Z (19/62
+  done, 388543 resumed from the published snapshot + 336599
+  cold, maxpar 2); 6126 last publish ck27 00:42Z; 12741 r14
+  up 00:47Z (both silent ~2h at audit time, takeover
+  candidates for the next session).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.

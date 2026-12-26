@@ -4,16 +4,16 @@
  "session": "2030z",
  "method": "independent re-verification of published raws on main: every done key's done/gate/third/legal/slice file fetched from raw.githubusercontent.com (main), byte-verified against git blob sha1 from a fresh GitHub directory listing (pure-JS SHA-1, self-tested), invariants: gate pp1-pp4 (and b1-b4 for 30M keys) node-exact with pinned flags (stones=5,is_or=0,budget=cap), third A/B pair-identical clean result==finalRes (or A30/B30 escalation clean, or runlimit:cap INDET), legal count and key_lo/hi consistent across gate/third/legal/slice, slice LEGAL derived==expected, slice KEY_DONE line == done marker",
  "totals": {
-  "doneKeysAudited": 590,
-  "resolvedLoss2": 580,
+  "doneKeysAudited": 612,
+  "resolvedLoss2": 600,
   "indetAt30M": 5,
   "fail": 0,
-  "k18calKitsPass": 15,
-  "k18calGateRows": 262,
-  "k18calThirdRows": 131,
-  "win1": 5,
-  "uniqueDoneKeys": 584,
-  "dupKeyPairs": 6
+  "k18calKitsPass": 17,
+  "k18calGateRows": 276,
+  "k18calThirdRows": 138,
+  "win1": 7,
+  "uniqueDoneKeys": 605,
+  "dupKeyPairs": 7
  },
  "findings": [
   "274934 (7626): INDET-at-30M. 15M gate INDET at budget (4/4 node-exact 15000000), 30M battery INDET at budget (b rows node-exact 30000000), third A/B/A30/B30 all runlimit:cap (nodes 30000001, ttHits 14747068, ttOverwrites 25805688), legal 106 consistent. done marker capres=30000000 res15=0 is a battery-exhausted marker, NOT a resolution. 60M lane candidate.",
@@ -45,7 +45,9 @@
   "207215 (6126) is the 4th INDET-at-30M key cross-battery (gate pp1-pp4 @15M + b1-b4 @30M all INDET node-exact at cap, third A/B + A30/B30 @30M all runlimit:cap 30000001 pair-identical, done capres=30000000 res15=0) - 60M/200M lane candidate, NOT a resolution.",
   "Fresh 15-kit k18cal census at addendum-26: 246 gate + 123 third rows all pin-exact (2,794,769 / 3,206,199); replaces the addendum-24 counts (238/119); new brackets since: 6126 post-reset re-PASS 20:54Z, 12741 takeover #4 START 20:19Z, 11038 2010z takeover START 20:32Z.",
   "Addendum-33: global recount 14/15 exact; 6126 drifted 25->29 (2315z takeover #5 ck24-ck26); 4 keys audited 4/4 PASS - 218526 LOSS(2) @15M third-esc (gate 4/4 14,795,555, third A/B INDET 15,000,001 runlimit:cap -> A30/B30 @30M pair-identical 17,512,707 clean, legal 107), 218647 LOSS(2) @15M standard (7,513,761 / 8,851,516 / 112), 218390 LOSS(2) @30M battery (pp1-4 @15M INDET cap-exact, b1-b4 @30M node-exact 17,232,988, third A/B @30M pair-identical 20,377,911 clean, legal 102), 218756 LOSS(2) @15M standard (7,001,765 / 8,336,176 / 106); 20/20 files blob-sha1 verified vs fresh listing; values match the ck24-ck26 commit messages; 218390/218526 are cold re-measures of the reset-lost r14 in-flight keys.",
-  "Fresh 15-kit k18cal census at addendum-33: 256 gate + 128 third rows all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792); replaces the addendum-27 counts (252/126); new brackets since: 14497 4th-host START 22:14:03Z, 6126 takeover #5 START (2315z)."
+  "Fresh 15-kit k18cal census at addendum-33: 256 gate + 128 third rows all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792); replaces the addendum-27 counts (252/126); new brackets since: 14497 4th-host START 22:14:03Z, 6126 takeover #5 START (2315z).",
+  "Addendum-35: global recount 15->17 kits; 14497 drifted 52->59 (0010z takeover #3 ck15-ck18 + STOP_AT_WIN closure 6fd26551: 58 LOSS + 471057 WIN(1), terminal 59/62, 3 keys never launched), 14693 new kit (0100z, STOP_AT_WIN closure 8e32689c: 8 LOSS + 287074 WIN(1), terminal 9/62, dual-service 7948+14693, 53 keys remain unmeasured), 14767 new kit (0200z active, ck3 6/62); 22 new keys audited 22/22 PASS 0 FAIL - 20 LOSS(2) @15M standard clean + 2 WIN(1) @15M WIN-flags-only (8910/14204/10502 convention): 471057 first WIN witness for class 14497 (gate 4/4 WIN node-exact 7,792,260, third A/B pair-identical WIN 9,148,614, legal 92), 287074 first WIN witness for class 14693 (8,435,964 / 9,913,510 / 92); all 22 values match the ck15-ck18 / 0100z ck1+closure / 0200z ck1-ck3 commit messages exactly (cross-host determinism); 88/88 per-key files git-blob-sha1 verified vs fresh listings; dup key pair #7: 350161 (14693 reuse of the 12146 kit raws) byte-identical across done/gate/third/legal.",
+  "Fresh 17-kit k18cal census at addendum-35: 276 gate + 138 third rows all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792), 0 violations; replaces the addendum-34 counts (262/131); new brackets since: 14693 stake START 01:14:48Z + END 01:49:00Z, 14497 7th-host reset-recovery START 01:21:46Z + END 01:42:29Z, 14767 stake START 01:51:56Z, 11038 takeover #2 START 02:06:30Z."
  ],
  "kits": {
   "n11-10502-battery-1523z-20261223": {
@@ -3211,8 +3213,8 @@
    ]
   },
   "n11-14497-battery-1522z-20261225": {
-   "done": 52,
-   "pass": 52,
+   "done": 59,
+   "pass": 59,
    "sliceMissing": [],
    "keys": [
     {
@@ -3734,6 +3736,76 @@
      "ta": 15000000,
      "l": 112,
      "f": "addendum-34"
+    },
+    {
+     "k": "490393",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7110299,
+     "tn": 8426104,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-35"
+    },
+    {
+     "k": "483105",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6407350,
+     "tn": 7567393,
+     "ta": 15000000,
+     "l": 109,
+     "f": "addendum-35"
+    },
+    {
+     "k": "481835",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7187412,
+     "tn": 8393394,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-35"
+    },
+    {
+     "k": "462761",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6486585,
+     "tn": 7702748,
+     "ta": 15000000,
+     "l": 99,
+     "f": "addendum-35"
+    },
+    {
+     "k": "471057",
+     "cap": 15000000,
+     "res": 1,
+     "gn": 7792260,
+     "tn": 9148614,
+     "ta": 15000000,
+     "l": 92,
+     "f": "terminal-win,stop-first-win,addendum-35"
+    },
+    {
+     "k": "67604",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 2158804,
+     "tn": 2449323,
+     "ta": 15000000,
+     "l": 102,
+     "f": "addendum-35"
+    },
+    {
+     "k": "379364",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4515761,
+     "tn": 5241406,
+     "ta": 15000000,
+     "l": 113,
+     "f": "addendum-35"
     }
    ]
   },
@@ -6063,6 +6135,170 @@
      "ta": 15000000,
      "l": 104,
      "f": "addendum-28"
+    }
+   ]
+  },
+  "n11-14693-battery-0100z-20261226": {
+   "done": 9,
+   "pass": 9,
+   "sliceMissing": [],
+   "keys": [
+    {
+     "k": "464022",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6821112,
+     "tn": 8024068,
+     "ta": 15000000,
+     "l": 96,
+     "f": "addendum-35"
+    },
+    {
+     "k": "380765",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8180047,
+     "tn": 9500025,
+     "ta": 15000000,
+     "l": 88,
+     "f": "addendum-35"
+    },
+    {
+     "k": "492719",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3970681,
+     "tn": 4617211,
+     "ta": 15000000,
+     "l": 99,
+     "f": "addendum-35"
+    },
+    {
+     "k": "287074",
+     "cap": 15000000,
+     "res": 1,
+     "gn": 8435964,
+     "tn": 9913510,
+     "ta": 15000000,
+     "l": 92,
+     "f": "terminal-win,stop-first-win,addendum-35"
+    },
+    {
+     "k": "491714",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6360580,
+     "tn": 7427898,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-35"
+    },
+    {
+     "k": "492701",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 11958536,
+     "tn": 14364558,
+     "ta": 15000000,
+     "l": 115,
+     "f": "addendum-35"
+    },
+    {
+     "k": "145123",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 6755988,
+     "tn": 7979451,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-35"
+    },
+    {
+     "k": "252060",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4116413,
+     "tn": 4751503,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-35"
+    },
+    {
+     "k": "350161",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 3315554,
+     "tn": 3818297,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-35"
+    }
+   ]
+  },
+  "n11-14767-battery-0200z-20261226": {
+   "done": 6,
+   "pass": 6,
+   "sliceMissing": [],
+   "keys": [
+    {
+     "k": "268808",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5925163,
+     "tn": 6987688,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-35"
+    },
+    {
+     "k": "449908",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 8743771,
+     "tn": 10489421,
+     "ta": 15000000,
+     "l": 96,
+     "f": "addendum-35"
+    },
+    {
+     "k": "162781",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 4013658,
+     "tn": 4601300,
+     "ta": 15000000,
+     "l": 104,
+     "f": "addendum-35"
+    },
+    {
+     "k": "145128",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 5675245,
+     "tn": 6662663,
+     "ta": 15000000,
+     "l": 106,
+     "f": "addendum-35"
+    },
+    {
+     "k": "252065",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7264044,
+     "tn": 8550450,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-35"
+    },
+    {
+     "k": "350166",
+     "cap": 15000000,
+     "res": 2,
+     "gn": 7333712,
+     "tn": 8589692,
+     "ta": 15000000,
+     "l": 108,
+     "f": "addendum-35"
     }
    ]
   }
