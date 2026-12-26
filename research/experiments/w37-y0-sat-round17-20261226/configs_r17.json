@@ -1,0 +1,325 @@
+{
+ "max_parallel_default": 16,
+ "active_slots_planned": 16,
+ "note": "15 plain cubes first (complete partition at point0); 16th slot is the unmodified full-instance SB2 CaDiCaL195 default arm; remaining SB arms queued only for early-finished slots.",
+ "jobs": [
+  {
+   "id": "cube195_p0_01",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_02",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     2
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_03",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_04",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_05",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_12",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     2
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_13",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_14",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_15",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_23",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     3
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_24",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_25",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_34",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_35",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "cube195_p0_45",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     4,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "round17 primary: plain point-0 cube (no SB), CaDiCaL195 point+plane, dedicated wall budget"
+  },
+  {
+   "id": "sb2_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "note": "round17 active 16th slot: CaDiCaL195 point+plane, exact lex-min SB on 2 regular free-line orbits (32 bits) under all 15 nonidentity g in Stab_GSp(Y0), default configuration"
+  },
+  {
+   "id": "sb2_cad195_pp_seeded",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "seed": 1234567,
+    "phase": 0
+   },
+   "perm_seed": 2026122610,
+   "reorder_seed": 2026122611,
+   "phase_mode": "random_p0.35",
+   "phase_seed": 2026122612,
+   "note": "round17 queued SB: CaDiCaL195 point+plane + SB2, random var permutation/clause order/random phases, seed+phase config (round16 stable)"
+  },
+  {
+   "id": "sb2_cad195_pp_seeded2",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "seed": 424242,
+    "phase": 0
+   },
+   "perm_seed": 2026122640,
+   "reorder_seed": 2026122641,
+   "phase_mode": "random_p0.5",
+   "phase_seed": 2026122642,
+   "with_proof": false,
+   "note": "round17 queued SB: independent CaDiCaL195 point+plane + SB2 random permutation/reorder/phases (round16 stable)"
+  },
+  {
+   "id": "sb2_cad195_pp_rnd3",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "perm_seed": 2026122650,
+   "reorder_seed": 2026122651,
+   "phase_mode": "random_p0.5",
+   "phase_seed": 2026122652,
+   "with_proof": false,
+   "note": "round17 queued SB: CaDiCaL195 point+plane + SB2 random variable permutation/clause+literal reorder/random phases p+=0.5, no configure (round16 stable)"
+  },
+  {
+   "id": "sb3_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 3,
+   "note": "round17 queued SB: CaDiCaL195 point+plane, SB on 3 regular free-line orbits (48 bits), default"
+  },
+  {
+   "id": "sb2_cad195_po_default",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "sb": true,
+   "sb_orbits": 2,
+   "note": "round17 queued SB: CaDiCaL195 point-only + SB2 default"
+  },
+  {
+   "id": "sb2_cad300_pp_default",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "note": "round17 queued SB: CaDiCaL300 point+plane + SB2 default (unconfigured; round16 stable)"
+  },
+  {
+   "id": "sb2_glucose42_pp_rnd",
+   "solver": "glucose42",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "rnd-seed": 17,
+    "rnd-freq": 0.05,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122601,
+   "reorder_seed": 2026122602,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122603,
+   "note": "round17 queued SB: Glucose4.2 randomized point+plane + SB2 (round16 stable)"
+  },
+  {
+   "id": "sb2_maplechrono_pp_rnd",
+   "solver": "maplechrono",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "perm_seed": 2026122620,
+   "reorder_seed": 2026122621,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122622,
+   "note": "round17 queued SB: MapleChrono point+plane + SB2, random permutation/reorder/phases (round16 stable)"
+  }
+ ]
+}

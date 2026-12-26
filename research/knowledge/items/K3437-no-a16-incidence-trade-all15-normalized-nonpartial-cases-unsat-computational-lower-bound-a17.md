@@ -1,6 +1,6 @@
 ---
 id: K3437
-title: "a=16 incidence tradeの完全消去（有限計算）: nonpartial n2=1..3の全15正規化ケースがcompact CP-SAT 15/15 INFEASIBLE（≤0.166s）・独立CaDiCaL153 UNSAT15/15（DRAT15本保存・未外部検証）・Glucose4 UNSAT15/15。round9 partial a16 UNSATと合わせa=16 trade不存在がcomputationalに成立し一般下界a≥17（厳密組合せ下界a≥15は不変）。開範囲一般a17..23・partial a20..23"
+title: "a=16 incidence tradeの完全消去（有限計算）: nonpartial n2=1..3の全15正規化ケースがcompact CP-SAT 15/15 INFEASIBLE（≤0.166s）・独立CaDiCaL153 UNSAT15/15（DRAT15本保存・未外部検証）・Glucose4 UNSAT15/15。round9 partial a16 UNSATと合わせa=16 trade不存在computational。round17 K3445がa17全25正規化ケースINFEASIBLE→一般下界a≥18 computational（厳密下界a≥15不変）。開範囲一般a18..23・partial a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3435
   note: "a16trade消去は組合わせ/整数trade側、対称類排除は2cover stabilizer側の独立進展。どちらも新2cover非存在の大域証明ではない"
+- type: related
+  target: K3445
+  note: "round17がa17 nonpartial n2=1..5 × R-pair5 reps=25正規化ケースを全400-line CP-SATでINFEASIBLE。a16不存在と合わせ一般下界a≥18 computationalへ更新、a18..23未決"
 artifacts:
 - path: research/experiments/w37-trade-small-round16-20261226/README.md
   role: source
@@ -55,7 +58,7 @@ artifacts:
 - path: research/experiments/w37-trade-small-round16-20261226/symmetry_reps.py
   role: verifier
   note: "8 transvection symplectic H生成・orbit counting・5 R-pair representatives certify"
-scope: "有限計算によるa=16 nonpartial trade不存在（n2=1..3全15正規化cases）。明示symplectic orbit帰着＋compact必要条件十分条件のsoundness＋solver exactnessに依存し、手証明ではない。DRAT logsは未外部検証。a17..23は未探索、a<24新trade/新2cover非存在・固定Y0非存在は意味しない。厳密組合せ下界はa≥15のまま。"
+scope: "有限計算によるa=16 nonpartial trade不存在（n2=1..3全15正規化cases）。明示symplectic orbit帰着＋compact必要条件十分条件のsoundness＋solver exactnessに依存し、手証明ではない。DRAT logsは未外部検証。round17 K3445のa17全25正規化CP-SAT INFEASIBLEと合わせcomputational下界a≥18。a18..23は未探索、a<24新trade/新2cover非存在・固定Y0非存在は意味しない。厳密組合せ下界はa≥15のまま。"
 evidence: |
   **(1) 背景とa=16の形**
   K3390/round9: a≤23ならk_p∈{0,1,2}。a=16ではGamma_A,Gamma_Rが
@@ -113,6 +116,11 @@ evidence: |
   partial-spread型は既にa≥20 computational。未決は一般a17..23、
   partial a20..23。a17検索は未実行。a<24tradeが新2coverを生む可能性や
   固定Y0解不存在は本項から出ない。DRAT外部検証なし。
+  **(round17追記)** K3445がa17 nonpartial n2=1..5×R-pair5代表=25正規化
+  全400-line CP-SATケースを全数INFEASIBLE（短時間21件≤45s＋残4件80.31–
+  210.81s、timeout0）。round9 partial a17 UNSATと合わせ **a17不存在
+  computational→一般下界a≥18 computational**。厳密組合せ下界a≥15は不変、
+  未決一般a18..23・partial a20..23。
 ---
 
 ## 要約
@@ -121,6 +129,7 @@ W(3,7)のa=16 incidence tradeは、明示symplectic H対称性で全数を15正�
 （n2=1..3 × R-pair5代表）へ帰着し、compact必要十分モデルを **OR-Tools CP-SAT
 15/15 INFEASIBLE（0.063–0.166秒）**、独立な **CaDiCaL153 15/15 UNSAT**、
 **Glucose4 15/15 UNSAT** で消去しました。round9のpartial a16 UNSATと合わせ
-**a=16 trade不存在（有限計算）**、一般下界は**a≥17 computational**へ前進
-（厳密組合せ下界a≥15は不変）。DRAT logs15本は保存したが未外部検証です。
-a17..23は未探索で、新2cover・固定Y0の非存在は意味しません。
+**a=16 trade不存在（有限計算）**。round17のK3445がa17も全25正規化ケースで
+INFEASIBLEとし、一般下界は**a≥18 computational**へ前進（厳密組合せ下界a≥15は
+不変）。DRAT logs15本は保存したが未外部検証です。a18..23は未探索で、
+新2cover・固定Y0の非存在は意味しません。

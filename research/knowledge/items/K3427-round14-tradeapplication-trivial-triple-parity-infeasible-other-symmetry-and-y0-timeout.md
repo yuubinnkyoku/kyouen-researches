@@ -80,6 +80,9 @@ artifacts:
 - path: research/experiments/w37-y0-sat-round16-20261226/REPORT.md
   role: source
   note: "Stab(Y0)16元の抽出・semiregular性、lex-min symmetry breaking監査、portfolio結果、fixed-Y0 UNKNOWNの限界"
+- path: research/experiments/w37-y0-sat-round17-20261226/final_summary.json
+  role: log
+  note: "round17 16並列最終:15 plain p0 cubes+SB1本 all16 TIMEOUT/UNKNOWN,8未起動,SAT0/UNSAT0,hard deadline20:14:02"
 scope: "round14の有限pool/all-pair/triple-parity全数負と他symmetry solver status。trade適用・triple parityは指定集合の全数。other-sym solver INFEASIBLEは独立DRAT証明未確認、R order2はUNKNOWN。固定Y0 SATは10分timeoutのみ。新/asymmetric2cover・固定Y0非存在の一般証明ではない。"
 evidence: |
   **(1) 282,813大tradeのpool1621適用は全件端点往復のみ**
@@ -174,6 +177,14 @@ evidence: |
   cad300 seeded1件は4.96秒でcrash(no result)、14 not started。固定Y0は
   依然bounded UNKNOWNで非存在証明ではない。tracked
   `w37-y0-sat-round16-20261226/final_summary.json`。
+  **round17追記**: 16並列で全15 plain point+plane p0 cubes＋full-instance
+  Stab(Y0)-SB1本を同時稼働（19:59:31開始の短いabort試行2回の後、最終は
+  20:00:52開始・wall790秒→20:14:02 hard deadline）。**16/16 TIMEOUT=UNKNOWN**、
+  8 queued SB arms未起動、SAT0/UNSAT0/witness0/proof0、crashなし。初回round17
+  launcherはstatus telemetry atomic replace競合で234.88秒時に停止したが
+  原因修正・全worker clean kill後に再実行し、最終は完走。固定Y0は依然
+  bounded UNKNOWNで非存在証明でない。tracked
+  `w37-y0-sat-round17-20261226/final_summary.json`。
 ---
 
 ## 要約

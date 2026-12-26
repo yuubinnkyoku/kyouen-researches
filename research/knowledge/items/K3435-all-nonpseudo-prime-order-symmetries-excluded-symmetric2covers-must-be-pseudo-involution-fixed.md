@@ -1,6 +1,6 @@
 ---
 id: K3435
-title: "PGSp(4,7)全素数位数2,3,5,7の非pseudo共役類を不変2coverについて排除（solver-reported）: inner order5 {5:80}・order7 unipotent4類はCP-SAT+HiGHS両方INFEASIBLE、outer split involution2実装CP-SAT負・nonsplit root CP-SAT INFEASIBLE。非自明stabilizerを持つ2coverはpseudo-involution B固定族に限る。PGSp/PSp指数2のouter対称まで検査。非対称2cover・固定Y0は未排除"
+title: "PGSp(4,7)全素数位数2,3,5,7の非pseudo共役類を不変2coverについて排除（solver-reported）: inner order5 {5:80}・order7 unipotent4類はCP-SAT+HiGHS両方INFEASIBLE、outer split involution2実装CP-SAT負・nonsplit root CP-SAT INFEASIBLE。非自明stabilizerを持つ2coverはpseudo-involution B固定族に限る。PGSp/PSp指数2のouter対称まで検査。round17 K3446がB固定族全10080を既知orbitと確定→全対称2cover=既知pseudo orbit、新2coverは必ず非対称"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -15,7 +15,10 @@ relations:
   note: "round15でinner split reflection Rとdiagonal order3/6を排除。本項はorder5、order7 unipotent全類、outer PGSp involution split/nonsplitを追加し全非pseudo素数位数類を網羅"
 - type: related
   target: K3294
-  note: "pseudo-involution B固定2coversは実在し明示8894個以上（旧1428含む）。全非pseudo対称類が負でもB固定族は正で、非対称2coverは別。B固定族の全数性は未決"
+  note: "pseudo-involution B固定2coversは実在。round7は≥8894（旧1428含む）だったがK3446で完全census10080・全件既知pseudo orbit移送と確定"
+- type: related
+  target: K3446
+  note: "round17でB固定cube000を2800にexhaustし総数10080、明示normalizer N_Sp(<B>) order5376の旧1428 orbit closureも10080で完全一致。本項の非pseudo全負と合わせ非自明stabilizerを持つ2coverは全て既知pseudo orbit内"
 - type: related
   target: K3293
   note: "Y0-disjoint2coverはtrivial stabilizer。本項の対称類排除と合わせるとY0-disjoint解が存在するなら非対称でなければならない。非存在は未証明"
@@ -133,14 +136,17 @@ evidence: |
 
   **(5) 帰結と限界**
   inner order2: split RはK3431でCP-SAT+HiGHS INFEASIBLE、pseudo-involution Bは
-  K3294で正のB固定2covers≥8894（既知3 profile）。
+  K3294で正のB固定2coversが実在。round17 K3446がB固定完全census=10080
+  （新8652、profiles H_A4032/H_B3024/Y0type3024）かつ全件が明示normalizer
+  N_Sp(B) order5376による旧1428のsymplectic移送であることを確定。
   inner order3: K3427で対角semisimple類(order3 partitions)全CP-SAT INFEASIBLE、
   order6も同様。奇数位数5は本項、7は本項。
   以上より **非自明stabilizerを持つ有効2coverは、pseudo-involution class Bに
   固定されるものに限る**（solver-reported negatives＋共役類分類の下）。
-  新しいsymmetry orbitを探すならB固定族（少なくとも8894明示済み、全数未決）が
-  唯一の対称候補。新しい非対称2coverについては何も排除しない。固定Y0解が
-  存在するならK3293により非対称でなければならない。
+  よって **非自明stabilizerを持つ有効2coverは全て既知pseudo orbitに属する**。
+  対偶として **既知orbit外の新2coverは必ず非対称（trivial stabilizer）**。
+  非対称2coverについては何も排除せず、新発見の対象は非対称解のみ。
+  固定Y0解が存在するならK3293により非対称でなければならない。
   CP-SAT/HiGHS statusはsolver-reportedでDRAT証明なし。inner5/7は2独立solver、
   outer splitはroot分岐CP-SAT＋worker reduced CP-SATの2実装、outer nonsplitは
   root CP-SATのみが完走（worker generic/HiGHSはtimeout）。
@@ -152,6 +158,4 @@ PGSp(4,7)の素数位数元を全共役類検査し、pseudo-involution B以外�
 有効2-coverが不存在とsolver報告しました。inner order5 Singer torus `{5:80}`、
 inner order7 unipotent4類、outer PGSp二重cosetのsplit/nonsplit involution2類が
 すべてCP-SATでINFEASIBLE（inner5/7とsplitは独立実装/ソルバ確認、nonsplitはroot
-CP-SATのみ）、root独立30,000乱積・分岐solveも一致。よって**非自明stabilizerを持つ2coverはB固定族に限られ、新規非対称2coverは
-別問題**です。B固定族は既知3 profileで8894個以上明示済みですが全数未決、
-固定Y0 disjoint解はもし存在すれば非対称でなければなりません。
+CP-SATのみ）、root独立30,000乱積・分岐solveも一致。よって**非自明stabilizerを持つ2coverはB固定族に限られ**、round17 K3446がそのB固定族全10080を既知pseudo orbit移送と確定しました。統合結論として**対称2coverは全て既知pseudo orbit内、既知orbit外の新2coverは必ず非対称**です。非対称2coverは未取得・未排除、固定Y0 disjoint解はもし存在すれば非対称でなければなりません。

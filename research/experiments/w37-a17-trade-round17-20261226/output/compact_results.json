@@ -1,0 +1,436 @@
+{
+ "scope": "a=17 nonpartial trades, compact pattern reduction: 5 degree patterns x 5 H-orbit R-pair reps on normalized double point p0=0, A-pair line0,line1",
+ "workers": 8,
+ "internal_limit_s": 120.0,
+ "extra": [],
+ "total_wall_s": 588.19,
+ "cases": [
+  {
+   "pattern": "A",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 2.912,
+   "solve_s": 1.754,
+   "conflicts": 54,
+   "branches": 3263,
+   "nP": 294,
+   "nN": 294,
+   "shared": 196,
+   "nmodel_vars": 974,
+   "nmodel_constraints": 14126
+  },
+  {
+   "pattern": "A",
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 3.051,
+   "solve_s": 1.723,
+   "conflicts": 96,
+   "branches": 1167,
+   "nP": 294,
+   "nN": 294,
+   "shared": 196,
+   "nmodel_vars": 974,
+   "nmodel_constraints": 14126
+  },
+  {
+   "pattern": "A",
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 2.556,
+   "solve_s": 1.405,
+   "conflicts": 204,
+   "branches": 2046,
+   "nP": 294,
+   "nN": 294,
+   "shared": 196,
+   "nmodel_vars": 974,
+   "nmodel_constraints": 14126
+  },
+  {
+   "pattern": "A",
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 5.062,
+   "solve_s": 3.038,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 294,
+   "nN": 294,
+   "shared": 196,
+   "nmodel_vars": 974,
+   "nmodel_constraints": 14126
+  },
+  {
+   "pattern": "A",
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 4.262,
+   "solve_s": 2.281,
+   "conflicts": 64,
+   "branches": 3260,
+   "nP": 294,
+   "nN": 294,
+   "shared": 196,
+   "nmodel_vars": 974,
+   "nmodel_constraints": 14126
+  },
+  {
+   "pattern": "B",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.429,
+   "solve_s": 0.179,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "B",
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.378,
+   "solve_s": 0.171,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "B",
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.384,
+   "solve_s": 0.173,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "B",
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.426,
+   "solve_s": 0.204,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "B",
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.398,
+   "solve_s": 0.194,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "C",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.774,
+   "solve_s": 0.357,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "C",
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.375,
+   "solve_s": 0.182,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "C",
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.804,
+   "solve_s": 0.509,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "C",
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.415,
+   "solve_s": 0.18,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "C",
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.407,
+   "solve_s": 0.175,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 147,
+   "nN": 98,
+   "shared": 49,
+   "nmodel_vars": 610,
+   "nmodel_constraints": 3842
+  },
+  {
+   "pattern": "D",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.358,
+   "solve_s": 0.176,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "D",
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.622,
+   "solve_s": 0.3,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "D",
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.335,
+   "solve_s": 0.155,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "D",
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.379,
+   "solve_s": 0.183,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "D",
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.398,
+   "solve_s": 0.204,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "E",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.729,
+   "solve_s": 0.327,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "E",
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.997,
+   "solve_s": 0.583,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "E",
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.39,
+   "solve_s": 0.178,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "E",
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.425,
+   "solve_s": 0.228,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  },
+  {
+   "pattern": "E",
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.666,
+   "solve_s": 0.344,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 98,
+   "nN": 147,
+   "shared": 49,
+   "nmodel_vars": 603,
+   "nmodel_constraints": 3681
+  }
+ ],
+ "all_infeasible": true,
+ "any_found": false
+}

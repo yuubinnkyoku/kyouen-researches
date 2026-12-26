@@ -1,0 +1,271 @@
+[
+ {
+  "cell": "A_inner_diag_a",
+  "matrix": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "order": 2,
+  "point_order": 2,
+  "projective_order": 1,
+  "nvars": 232,
+  "ncons": 209,
+  "forced": 0,
+  "trivial_fail": false,
+  "unconstrained": [],
+  "equation_sizes": {
+   "8": 208,
+   "232": 1
+  },
+  "weights": {
+   "1": 1728,
+   "2": 168
+  },
+  "rhs": {
+   "2": 208,
+   "100": 1
+  },
+  "target_size": 100,
+  "point_orbits": 208,
+  "line_orbits": 232,
+  "point_orbit_sizes": [
+   1,
+   2
+  ],
+  "line_orbit_sizes": [
+   1,
+   2
+  ],
+  "terms": 1896,
+  "system_file": "systems/A_inner_diag_a_lines_m2.txt"
+ },
+ {
+  "cell": "A_inner_diag_b",
+  "matrix": [
+   6,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   1
+  ],
+  "order": 2,
+  "point_order": 2,
+  "projective_order": 1,
+  "nvars": 232,
+  "ncons": 209,
+  "forced": 0,
+  "trivial_fail": false,
+  "unconstrained": [],
+  "equation_sizes": {
+   "8": 208,
+   "232": 1
+  },
+  "weights": {
+   "1": 1728,
+   "2": 168
+  },
+  "rhs": {
+   "2": 208,
+   "100": 1
+  },
+  "target_size": 100,
+  "point_orbits": 208,
+  "line_orbits": 232,
+  "point_orbit_sizes": [
+   1,
+   2
+  ],
+  "line_orbit_sizes": [
+   1,
+   2
+  ],
+  "terms": 1896,
+  "system_file": "systems/A_inner_diag_b_lines_m2.txt"
+ },
+ {
+  "cell": "B_pseudo",
+  "matrix": [
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   6,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0
+  ],
+  "order": 4,
+  "point_order": 4,
+  "projective_order": 2,
+  "nvars": 204,
+  "ncons": 201,
+  "forced": 0,
+  "trivial_fail": false,
+  "unconstrained": [],
+  "equation_sizes": {
+   "8": 200,
+   "204": 1
+  },
+  "weights": {
+   "1": 1608,
+   "2": 196
+  },
+  "rhs": {
+   "2": 200,
+   "100": 1
+  },
+  "target_size": 100,
+  "point_orbits": 200,
+  "line_orbits": 204,
+  "point_orbit_sizes": [
+   2
+  ],
+  "line_orbit_sizes": [
+   1,
+   2
+  ],
+  "terms": 1804,
+  "system_file": "systems/B_pseudo_lines_m2.txt"
+ },
+ {
+  "cell": "C_outer",
+  "matrix": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0,
+   0,
+   6
+  ],
+  "order": 2,
+  "point_order": 2,
+  "projective_order": 1,
+  "nvars": 205,
+  "ncons": 209,
+  "forced": 0,
+  "trivial_fail": false,
+  "unconstrained": [],
+  "equation_sizes": {
+   "5": 16,
+   "8": 192,
+   "205": 1
+  },
+  "weights": {
+   "1": 1578,
+   "2": 243
+  },
+  "rhs": {
+   "2": 208,
+   "100": 1
+  },
+  "target_size": 100,
+  "point_orbits": 208,
+  "line_orbits": 205,
+  "point_orbit_sizes": [
+   1,
+   2
+  ],
+  "line_orbit_sizes": [
+   1,
+   2
+  ],
+  "terms": 1821,
+  "system_file": "systems/C_outer_lines_m2.txt"
+ },
+ {
+  "cell": "D_class4",
+  "matrix": [
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   6,
+   0,
+   0,
+   1,
+   0,
+   0,
+   6,
+   0,
+   0,
+   0
+  ],
+  "order": 4,
+  "point_order": 4,
+  "projective_order": 2,
+  "nvars": 225,
+  "ncons": 201,
+  "forced": 0,
+  "trivial_fail": false,
+  "unconstrained": [],
+  "equation_sizes": {
+   "8": 200,
+   "225": 1
+  },
+  "weights": {
+   "1": 1650,
+   "2": 175
+  },
+  "rhs": {
+   "2": 200,
+   "100": 1
+  },
+  "target_size": 100,
+  "point_orbits": 200,
+  "line_orbits": 225,
+  "point_orbit_sizes": [
+   2
+  ],
+  "line_orbit_sizes": [
+   1,
+   2
+  ],
+  "terms": 1825,
+  "system_file": "systems/D_class4_lines_m2.txt"
+ }
+]

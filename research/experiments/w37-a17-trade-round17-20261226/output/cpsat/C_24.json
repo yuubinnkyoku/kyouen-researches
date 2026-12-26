@@ -1,0 +1,44 @@
+{
+ "model": "compact_pattern_v1",
+ "a": 17,
+ "rep": [
+  2,
+  4
+ ],
+ "pattern": "C",
+ "status": "INFEASIBLE",
+ "workers": 8,
+ "internal_limit_s": 120.0,
+ "seed": 0,
+ "build_s": 0.188,
+ "wall_s": 0.375,
+ "solve_s": 0.182,
+ "conflicts": 0,
+ "branches": 0,
+ "timestamp": "2026-12-26 20:05:39",
+ "p": {
+  "r0": 1,
+  "r1d": 2,
+  "s1": 1,
+  "s2": 1
+ },
+ "Pc": {
+  "a0": 0,
+  "a1": 1,
+  "r1": 7,
+  "r2": 7,
+  "none": 0
+ },
+ "Nc": {
+  "a0": 7,
+  "a1": 8,
+  "r1": 0,
+  "r2": 0,
+  "none": 0
+ },
+ "nP": 147,
+ "nN": 98,
+ "shared": 49,
+ "nmodel_vars": 610,
+ "nmodel_constraints": 3842
+}

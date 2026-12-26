@@ -1,0 +1,42 @@
+{
+ "tag": "r17",
+ "phase": "finished",
+ "now_local": "2026-12-26T20:14:03+0900",
+ "now_epoch": 1798283643.13,
+ "start_epoch": 1798282852.3195024,
+ "deadline_epoch": 1798283642.3195024,
+ "wall_budget_s": 790.0,
+ "max_parallel": 16,
+ "elapsed_s": 790.81,
+ "remaining_s": 0.0,
+ "active": [],
+ "queued": [
+  "sb2_cad195_pp_seeded",
+  "sb2_cad195_pp_seeded2",
+  "sb2_cad195_pp_rnd3",
+  "sb3_cad195_pp_default",
+  "sb2_cad195_po_default",
+  "sb2_cad300_pp_default",
+  "sb2_glucose42_pp_rnd",
+  "sb2_maplechrono_pp_rnd"
+ ],
+ "finished_statuses": {
+  "cube195_p0_01": "TIMEOUT",
+  "cube195_p0_02": "TIMEOUT",
+  "cube195_p0_03": "TIMEOUT",
+  "cube195_p0_04": "TIMEOUT",
+  "cube195_p0_05": "TIMEOUT",
+  "cube195_p0_12": "TIMEOUT",
+  "cube195_p0_13": "TIMEOUT",
+  "cube195_p0_14": "TIMEOUT",
+  "cube195_p0_15": "TIMEOUT",
+  "cube195_p0_23": "TIMEOUT",
+  "cube195_p0_24": "TIMEOUT",
+  "cube195_p0_25": "TIMEOUT",
+  "cube195_p0_34": "TIMEOUT",
+  "cube195_p0_35": "TIMEOUT",
+  "cube195_p0_45": "TIMEOUT",
+  "sb2_cad195_pp_default": "TIMEOUT"
+ },
+ "sat_found": null
+}

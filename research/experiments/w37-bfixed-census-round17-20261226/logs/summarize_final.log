@@ -1,0 +1,97 @@
+{
+ "run_set_checks": {
+  "R1_count": 1614,
+  "R1_subset_of_R2": true,
+  "R2_to_R9_all_identical": true,
+  "R2_count": 2800,
+  "R2_minus_R1": 1186
+ },
+ "census": {
+  "round7_six_exact_cubes": 7280,
+  "round7_six_cube_breakdown": {
+   "001": 1808,
+   "010": 2128,
+   "011": 512,
+   "100": 2128,
+   "101": 512,
+   "110": 192
+  },
+  "cube000_exact": 2800,
+  "total_exact_B_pseudo_invariant_covers": 10080,
+  "old1428_contained": 1428,
+  "new_beyond_old1428": 8652,
+  "round7_incomplete_union_lower_bound": 8894,
+  "new_beyond_round7_union": 1186,
+  "completeness": "round7 exhausted 6/7 assignment-disjoint cubes (7280); this run exhausts the remaining cube000 at2800 across multiple independent exhaustive trees; union=10080 exact distinct bitstrings/masks, not a lower bound",
+  "profiles_total_10080": {
+   "H_B": 3024,
+   "Y0_type": 3024,
+   "H_A": 4032
+  },
+  "profiles_cube000_2800": {
+   "H_B": 848,
+   "Y0_type": 896,
+   "H_A": 1056
+  },
+  "profiles_round7_union_8894": {
+   "H_B": 2680,
+   "Y0_type": 2666,
+   "H_A": 3548
+  },
+  "profiles_beyond1614_1186": {
+   "H_A": 484,
+   "H_B": 344,
+   "Y0_type": 358
+  }
+ },
+ "orbit_membership": {
+  "tool": "scratch copy of tracked w37-m2-walk-round13 spwalk.c, patched only to raise cover capacity2048->200000; compiled gcc -O3 -march=native -fopenmp",
+  "transvections": {
+   "file": "transvections.bin",
+   "bytes": 1920000,
+   "shape": [
+    2400,
+    400
+   ],
+   "dtype": "<u2",
+   "sha256": "864964c94b0e574b616f2f30a38a2efd46e6e2f4c83568874ebf8989300417b1",
+   "wplane_lines": 400,
+   "note": "wplane iso_lines index order; verified identical mask convention to tracked pseudo1428_masks.json",
+   "elapsed_s": 28.64
+  },
+  "known_target": "tracked pseudo1428_masks.json (1428 masks; loaded n=1428)",
+  "result": "ALL walked covers hit known1428; zero no-hit covers; no walk-resistant candidate, no evidence of a new Sp-orbit beyond known1428",
+  "walks": {
+   "beyond1614_seed12345": {
+    "covers": 1186,
+    "hits": 1186,
+    "no_hit": 0,
+    "hit_step_min": 33,
+    "hit_step_median": 41080,
+    "hit_step_p90": 177349,
+    "hit_step_p99": 426087,
+    "hit_step_max": 711892,
+    "max_steps_cap": 20000000,
+    "seed": 12345,
+    "threads": 14
+   },
+   "beyond1614_seed12345_file": "logs/walk_beyond1614_20M.tsv",
+   "all2800_seed777": {
+    "covers": 2800,
+    "hits": 2800,
+    "no_hit": 0,
+    "hit_step_min": 8,
+    "hit_step_median": 40844,
+    "hit_step_p90": 177284,
+    "hit_step_p99": 455140,
+    "hit_step_max": 767639,
+    "max_steps_cap": 20000000,
+    "seed": 777,
+    "threads": 16
+   },
+   "all2800_seed777_file": "logs/walk_all2800_20M_seed777.tsv"
+  },
+  "caveat": "Positive hit at step t proves the start cover is the image of a known1428 member under an invertible product of symplectic transvections, hence in an existing Sp-orbit. Random walks are bounded positive evidence, not orbit exhaustion.",
+  "smoke": "first100 R1 covers, seed12345 cap200000, threads4: 95 hit, 5 no-hit within cap (those are covered by full walks)."
+ }
+}

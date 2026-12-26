@@ -1,0 +1,23 @@
+{
+ "model": "direct_normalized_cnf_v1",
+ "a": 17,
+ "n2": 1,
+ "rep": [
+  2,
+  4
+ ],
+ "solver": "cadical153",
+ "status": "UNSAT",
+ "encode_s": 1.147,
+ "solve_s": 6.182,
+ "wall_s": 7.329,
+ "cnf_vars": 45944,
+ "cnf_clauses": 181271,
+ "solver_stats": {
+  "restarts": 132,
+  "conflicts": 65656,
+  "decisions": 80595,
+  "propagations": 19008250
+ },
+ "timestamp": "2026-12-26 20:14:31"
+}

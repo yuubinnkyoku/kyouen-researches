@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16がnonpartial a16 n2=1..3全15正規化ケースをCP-SAT+CaDiCaL153+Glucose4でUNSAT（DRAT未外部検証）、partial a16もround9 UNSATなのでa=16不存在computational・一般下界a≥17計算的（厳密下界a≥15不変）。開範囲一般a17..23/部分spread a20..23"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16がa16不存在computational（nonpartial15正規化をCP-SAT+CaDiCaL+Glucose UNSAT、partial既知UNSAT）。round17 K3445がa17 nonpartial全25正規化ケースをCP-SAT INFEASIBLE、partial a17既知UNSAT→a17不存在computational・一般下界a≥18計算的（厳密下界a≥15不変）。開範囲一般a18..23/部分spread a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -30,6 +30,9 @@ relations:
 - type: related
   target: K3437
   note: "round16がa=16 nonpartial全15正規化ケースをCP-SAT15/15 INFEASIBLE＋独立CaDiCaL153/Glucose4 15/15 UNSATで消去。round9 partial a16 UNSATと合わせa16不存在computational、一般下界をa≥17へ更新。a17..23は未決"
+- type: related
+  target: K3445
+  note: "round17がa17 nonpartial n2=1..5×R-pair5代表=25ケースを全400-line CP-SATでINFEASIBLE（timeout0）。partial a17は既知UNSAT。a17不存在computational、一般下界a≥18へ更新、a18..23未決"
 artifacts:
 - path: research/experiments/w37-trades25-20261226/min_trade_cpsat.py
   role: solver
@@ -85,7 +88,13 @@ artifacts:
 - path: research/experiments/w37-trade-small-round16-20261226/output/results_summary.json
   role: certificate
   note: "CP-SAT15/15 INFEASIBLE≤0.166s, CaDiCaL153/Glucose4各15/15 UNSAT、DRAT15本total337207bytesは未drat-trim検証"
-scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、厳密な一般下界a≥15、round16有限計算によるa=16不存在・一般下界a≥17 computational（symmetry reductionとsolver exactness依存、DRAT未外部検証）、部分spread型a≥20計算的を主張。一般a=17..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。"
+- path: research/experiments/w37-a17-trade-round17-20261226/root/a17_normalized_all.log
+  role: certificate
+  note: "round17 a17 nonpartial正規化25ケースのうち21 INFEASIBLE≤45s（残4 UNKNOWN）ログ"
+- path: research/experiments/w37-a17-trade-round17-20261226/root/a17long_n4_rep46.json
+  role: certificate
+  note: "残4 hardケースの一つ。n2=4 rep{4,6} INFEASIBLE80.30s。他n4rep26 163.31s,n5rep26 108.10s,n5rep46 210.81sも同dir a17long_*.json"
+scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、厳密な一般下界a≥15、round16有限計算a=16不存在、round17有限計算a=17不存在→一般下界a≥18 computational（symmetry reductionとsolver exactness依存、DRAT未外部検証）、部分spread型a≥20計算的を主張。一般a=18..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。"
 evidence: |
   **(1) シード付き自由CP-SATがa=24を発見**
   任意の非零トレードは正辺Aに直線を持つ。Aut(W(3,7))=PGSp(4,7)は400直線上
@@ -227,6 +236,13 @@ evidence: |
   **一般下界a≥17（computational、DRAT外部検証なし）**へ更新。厳密組合せ下界
   a≥15は不変。未決範囲は一般 **a17..23**、partial-spread **a20..23**。
   a17検索は未実行。tracked `w37-trade-small-round16-20261226`。
+  **(round17追記) a17全25正規化ケースINFEASIBLE → 一般下界a≥18 computational**
+  round17 K3445: H8対称性で全400-line直接モデルを25正規化ケースに帰着。
+  n2=1..5 × Rpair5 reps。OR-Tools CP-SATで **25/25 INFEASIBLE**（21件≤45s、
+  残4件 n2=4/5のrep26,46は80.30–210.81秒で300秒上限前に完走、timeout0）。
+  partial a17はround9既知UNSAT。よって **a17不存在computational**、
+  **一般下界a≥18 computational**（厳密a≥15不変）。未決一般 **a18..23**、
+  partial **a20..23**。a18未探索、DRAT外部検証なし。
 ---
 
 ## 要約
@@ -239,8 +255,9 @@ evidence: |
 成立（a28実例はk_p=2を持ち一般には適用不可）。既知14,162 m4 coverにはa24を
 適用できるものが0、新しいm4 cover生成は未到達。round16でnonpartial a16全15
 正規化ケースを3ソルバ系がUNSATとし、partial a16も既知UNSATなので**a=16不存在
-（有限計算）**、一般下界は**a≥17 computational**へ更新。未決範囲は一般
-**a17..23**、partial-spread a20..23。a17..23の証人は得られていない。
+（有限計算）**。round17 K3445がa17 all25 normalized CP-SAT INFEASIBLEで
+**a17不存在computational**、一般下界は**a≥18 computational**へ更新。未決範囲は
+一般**a18..23**、partial-spread a20..23。a18..23の証人は得られていない。
 
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

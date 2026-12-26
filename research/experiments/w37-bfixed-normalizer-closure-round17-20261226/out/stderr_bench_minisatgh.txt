@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\alt-round17\src\sat_enum.py", line 112, in <module>
+    main()
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\alt-round17\src\sat_enum.py", line 67, in main
+    with Solver(name=args.solver, bootstrap_with=clauses) as s, \
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\pysat\solvers.py", line 426, in __init__
+    self.new(name, bootstrap_with, use_timer, **kwargs)
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\pysat\solvers.py", line 523, in new
+    raise(NoSuchSolverError(name))
+pysat.solvers.NoSuchSolverError: minisatgh

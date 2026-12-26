@@ -1,0 +1,151 @@
+run R1 parsed 1614 old 0 newdistinct 1614 elapsed 5.3
+run R2 parsed 2800 old 0 newdistinct 1186 elapsed 3.7
+run R3 parsed 2800 old 0 newdistinct 0 elapsed 0.1
+run R4 parsed 2800 old 0 newdistinct 0 elapsed 0.1
+run R5 parsed 2800 old 0 newdistinct 0 elapsed 0.1
+run R6 parsed 2800 old 0 newdistinct 0 elapsed 0.1
+run R7 parsed 2800 old 0 newdistinct 0 elapsed 0.1
+run R8 parsed 2800 old 0 newdistinct 0 elapsed 0.2
+run R9 parsed 2800 old 0 newdistinct 0 elapsed 0.1
+{
+ "tag": "final",
+ "n_distinct_masks_total": 2800,
+ "n_old1428_distinct": 0,
+ "n_novel_distinct": 2800,
+ "per_run": {
+  "R1": {
+   "file": "scratch/bfixed-round17/logs/R1_file_subset_nu0.sol",
+   "parsed": 1614,
+   "partial_lines": 0,
+   "distinct_bits": 1614,
+   "old_bits_in_run": 0,
+   "new_distinct": 1614
+  },
+  "R2": {
+   "file": "scratch/bfixed-round17/logs/R2_file_subset_nu0.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 1186
+  },
+  "R3": {
+   "file": "scratch/bfixed-round17/logs/R3_file_var_first.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  },
+  "R4": {
+   "file": "scratch/bfixed-round17/logs/R4_file_var_deg.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  },
+  "R5": {
+   "file": "scratch/bfixed-round17/logs/R5_file_var_wdeg.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  },
+  "R6": {
+   "file": "scratch/bfixed-round17/logs/R6_short_subset_nu0.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  },
+  "R7": {
+   "file": "scratch/bfixed-round17/logs/R7_short_var_first.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  },
+  "R8": {
+   "file": "scratch/bfixed-round17/logs/R8_short_var_deg.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  },
+  "R9": {
+   "file": "scratch/bfixed-round17/logs/R9_short_var_wdeg.sol",
+   "parsed": 2800,
+   "partial_lines": 0,
+   "distinct_bits": 2800,
+   "old_bits_in_run": 0,
+   "new_distinct": 0
+  }
+ },
+ "duplicate_bits_within_run": {},
+ "old1428_tracked_masks_covered": 0,
+ "old1428_bits_covered": 0,
+ "old_expanded_equals_tracked_json": true,
+ "novel_profile_label_counts": {
+  "H_B": 848,
+  "Y0_type": 896,
+  "H_A": 1056
+ },
+ "novel_hist_counts": {
+  "{\"0\": 2296, \"1\": 1744, \"2\": 476, \"3\": 32, \"4\": 2}": 848,
+  "{\"0\": 2422, \"1\": 1592, \"2\": 416, \"3\": 104, \"4\": 16}": 896,
+  "{\"0\": 2356, \"1\": 1664, \"2\": 456, \"3\": 72, \"4\": 2}": 1056
+ },
+ "novel_overlap_Y0_hist": {
+  "5": 1,
+  "7": 1,
+  "8": 1,
+  "9": 2,
+  "10": 6,
+  "11": 18,
+  "12": 14,
+  "13": 40,
+  "14": 43,
+  "15": 71,
+  "16": 87,
+  "17": 100,
+  "18": 144,
+  "19": 160,
+  "20": 148,
+  "21": 173,
+  "22": 186,
+  "23": 168,
+  "24": 194,
+  "25": 180,
+  "26": 161,
+  "27": 133,
+  "28": 120,
+  "29": 121,
+  "30": 99,
+  "31": 95,
+  "32": 56,
+  "33": 65,
+  "34": 67,
+  "35": 36,
+  "36": 28,
+  "37": 27,
+  "38": 19,
+  "39": 13,
+  "40": 9,
+  "41": 2,
+  "42": 3,
+  "43": 5,
+  "45": 4
+ },
+ "old_overlap_Y0_hist": {},
+ "novel_cube_prefix_counts": {
+  "000": 2800
+ },
+ "bad": [],
+ "elapsed_s": 13.487
+}
+sample novel: {"tag": "R1", "index": 0, "solution": "442201484450c24100889288a804100d0a2a10412030901d024801418290c60021180aa00d10103809501852089154243018", "overlap_Y0": 20, "profile_label": "H_B", "compact": {"0": 2296, "1": 1744, "2": 476, "3": 32, "4": 2}, "adjacent_hist": {"0": 400}, "degree_hist": {"8": 100}, "sha256": "c67d770c2c4609360805bcc328562ace053f857c5bfaa30c7095dc65961ab223"}

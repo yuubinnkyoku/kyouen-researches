@@ -1,0 +1,1096 @@
+{
+ "round": 17,
+ "launcher": {
+  "tag": "r17",
+  "wall_budget_s": 790.0,
+  "max_parallel": 16,
+  "n_jobs": 24,
+  "start_local": "2026-12-26T20:00:52+0900",
+  "end_local": "2026-12-26T20:14:03+0900",
+  "elapsed_s": 790.81,
+  "sat_found": null,
+  "queued_never_started": [
+   "sb2_cad195_pp_seeded",
+   "sb2_cad195_pp_seeded2",
+   "sb2_cad195_pp_rnd3",
+   "sb3_cad195_pp_default",
+   "sb2_cad195_po_default",
+   "sb2_cad300_pp_default",
+   "sb2_glucose42_pp_rnd",
+   "sb2_maplechrono_pp_rnd"
+  ],
+  "config_order": [
+   "cube195_p0_01",
+   "cube195_p0_02",
+   "cube195_p0_03",
+   "cube195_p0_04",
+   "cube195_p0_05",
+   "cube195_p0_12",
+   "cube195_p0_13",
+   "cube195_p0_14",
+   "cube195_p0_15",
+   "cube195_p0_23",
+   "cube195_p0_24",
+   "cube195_p0_25",
+   "cube195_p0_34",
+   "cube195_p0_35",
+   "cube195_p0_45",
+   "sb2_cad195_pp_default",
+   "sb2_cad195_pp_seeded",
+   "sb2_cad195_pp_seeded2",
+   "sb2_cad195_pp_rnd3",
+   "sb3_cad195_pp_default",
+   "sb2_cad195_po_default",
+   "sb2_cad300_pp_default",
+   "sb2_glucose42_pp_rnd",
+   "sb2_maplechrono_pp_rnd"
+  ],
+  "launcher_pid": 5576,
+  "watchdog_pid": 37264,
+  "watchdog_exit_code": 0,
+  "launcher_error": null
+ },
+ "status_counts": {
+  "TIMEOUT": 16,
+  "NOT_STARTED": 8
+ },
+ "cube_summary": {
+  "n": 15,
+  "timeout": [
+   "cube195_p0_01",
+   "cube195_p0_02",
+   "cube195_p0_03",
+   "cube195_p0_04",
+   "cube195_p0_05",
+   "cube195_p0_12",
+   "cube195_p0_13",
+   "cube195_p0_14",
+   "cube195_p0_15",
+   "cube195_p0_23",
+   "cube195_p0_24",
+   "cube195_p0_25",
+   "cube195_p0_34",
+   "cube195_p0_35",
+   "cube195_p0_45"
+  ],
+  "unsat": [],
+  "sat": []
+ },
+ "aggregate_timeout_samples": {
+  "n_timeout_with_sample": 16,
+  "sum_cpu_s_sampled": 8436.64,
+  "min_cpu_s": 503.64,
+  "max_cpu_s": 545.47,
+  "mean_cpu_s": 527.29,
+  "sum_wall_s_sampled": 12639.73,
+  "mean_avg_cores": 0.667,
+  "min_avg_cores": 0.637,
+  "max_avg_cores": 0.69
+ },
+ "rows": [
+  {
+   "id": "cube195_p0_01",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.99,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 523.95,
+    "kernel_s": 10.8,
+    "cpu_s": 534.75,
+    "rss_mb": 49.3,
+    "peak_rss_mb": 55.3
+   },
+   "sampled_peak_cpu_s": 534.75,
+   "sampled_peak_rss_mb": 55.3,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_01.json",
+   "avg_cores_used": 0.677,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_02",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     2
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.01,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 535.75,
+    "kernel_s": 9.72,
+    "cpu_s": 545.47,
+    "rss_mb": 50.8,
+    "peak_rss_mb": 56.1
+   },
+   "sampled_peak_cpu_s": 545.47,
+   "sampled_peak_rss_mb": 56.1,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_02.json",
+   "avg_cores_used": 0.69,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_03",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.01,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 524.92,
+    "kernel_s": 10.3,
+    "cpu_s": 535.22,
+    "rss_mb": 48.7,
+    "peak_rss_mb": 55.0
+   },
+   "sampled_peak_cpu_s": 535.22,
+   "sampled_peak_rss_mb": 55.0,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_03.json",
+   "avg_cores_used": 0.677,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_04",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.04,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 507.98,
+    "kernel_s": 11.05,
+    "cpu_s": 519.03,
+    "rss_mb": 42.3,
+    "peak_rss_mb": 55.3
+   },
+   "sampled_peak_cpu_s": 519.03,
+   "sampled_peak_rss_mb": 55.3,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_04.json",
+   "avg_cores_used": 0.657,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_05",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.04,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 491.69,
+    "kernel_s": 11.95,
+    "cpu_s": 503.64,
+    "rss_mb": 48.6,
+    "peak_rss_mb": 54.7
+   },
+   "sampled_peak_cpu_s": 503.64,
+   "sampled_peak_rss_mb": 54.7,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_05.json",
+   "avg_cores_used": 0.637,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_12",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     2
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.04,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 518.47,
+    "kernel_s": 12.05,
+    "cpu_s": 530.52,
+    "rss_mb": 48.9,
+    "peak_rss_mb": 55.4
+   },
+   "sampled_peak_cpu_s": 530.52,
+   "sampled_peak_rss_mb": 55.4,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_12.json",
+   "avg_cores_used": 0.672,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_13",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.05,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 523.47,
+    "kernel_s": 11.08,
+    "cpu_s": 534.55,
+    "rss_mb": 51.8,
+    "peak_rss_mb": 56.3
+   },
+   "sampled_peak_cpu_s": 534.55,
+   "sampled_peak_rss_mb": 56.3,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_13.json",
+   "avg_cores_used": 0.677,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_14",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 790.06,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 500.25,
+    "kernel_s": 11.22,
+    "cpu_s": 511.47,
+    "rss_mb": 49.9,
+    "peak_rss_mb": 55.3
+   },
+   "sampled_peak_cpu_s": 511.47,
+   "sampled_peak_rss_mb": 55.3,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_14.json",
+   "avg_cores_used": 0.647,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_15",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.97,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 502.06,
+    "kernel_s": 11.16,
+    "cpu_s": 513.22,
+    "rss_mb": 50.0,
+    "peak_rss_mb": 55.2
+   },
+   "sampled_peak_cpu_s": 513.22,
+   "sampled_peak_rss_mb": 55.2,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_15.json",
+   "avg_cores_used": 0.65,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_23",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     3
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.97,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 492.91,
+    "kernel_s": 11.95,
+    "cpu_s": 504.86,
+    "rss_mb": 49.5,
+    "peak_rss_mb": 54.7
+   },
+   "sampled_peak_cpu_s": 504.86,
+   "sampled_peak_rss_mb": 54.7,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_23.json",
+   "avg_cores_used": 0.639,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_24",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.96,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 519.42,
+    "kernel_s": 10.81,
+    "cpu_s": 530.23,
+    "rss_mb": 49.6,
+    "peak_rss_mb": 55.7
+   },
+   "sampled_peak_cpu_s": 530.23,
+   "sampled_peak_rss_mb": 55.7,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_24.json",
+   "avg_cores_used": 0.671,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_25",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.96,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 520.36,
+    "kernel_s": 11.5,
+    "cpu_s": 531.86,
+    "rss_mb": 48.6,
+    "peak_rss_mb": 55.0
+   },
+   "sampled_peak_cpu_s": 531.86,
+   "sampled_peak_rss_mb": 55.0,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_25.json",
+   "avg_cores_used": 0.673,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_34",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.96,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 533.22,
+    "kernel_s": 11.45,
+    "cpu_s": 544.67,
+    "rss_mb": 50.2,
+    "peak_rss_mb": 55.6
+   },
+   "sampled_peak_cpu_s": 544.67,
+   "sampled_peak_rss_mb": 55.6,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_34.json",
+   "avg_cores_used": 0.689,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_35",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.96,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 522.88,
+    "kernel_s": 9.59,
+    "cpu_s": 532.47,
+    "rss_mb": 50.3,
+    "peak_rss_mb": 55.3
+   },
+   "sampled_peak_cpu_s": 532.47,
+   "sampled_peak_rss_mb": 55.3,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_35.json",
+   "avg_cores_used": 0.674,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "cube195_p0_45",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     4,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.9,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 532.31,
+    "kernel_s": 11.64,
+    "cpu_s": 543.95,
+    "rss_mb": 49.4,
+    "peak_rss_mb": 55.1
+   },
+   "sampled_peak_cpu_s": 543.95,
+   "sampled_peak_rss_mb": 55.1,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\cube195_p0_45.json",
+   "avg_cores_used": 0.689,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "sb2_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": true,
+   "status": "TIMEOUT",
+   "wall_s": 789.81,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "error": null,
+   "process_sample_at_timeout": {
+    "user_s": 509.73,
+    "kernel_s": 11.0,
+    "cpu_s": 520.73,
+    "rss_mb": 51.7,
+    "peak_rss_mb": 57.3
+   },
+   "sampled_peak_cpu_s": 520.73,
+   "sampled_peak_rss_mb": 57.3,
+   "sample_count": 78,
+   "witness_file": null,
+   "result_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\y0-sat-round17\\results\\sb2_cad195_pp_default.json",
+   "avg_cores_used": 0.659,
+   "result_status": "TIMEOUT"
+  },
+  {
+   "id": "sb2_cad195_pp_seeded",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "seed": 1234567,
+    "phase": 0
+   },
+   "perm_seed": 2026122610,
+   "reorder_seed": 2026122611,
+   "phase_mode": "random_p0.35",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb2_cad195_pp_seeded2",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "seed": 424242,
+    "phase": 0
+   },
+   "perm_seed": 2026122640,
+   "reorder_seed": 2026122641,
+   "phase_mode": "random_p0.5",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb2_cad195_pp_rnd3",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 2026122650,
+   "reorder_seed": 2026122651,
+   "phase_mode": "random_p0.5",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb3_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 3,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb2_cad195_po_default",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb2_cad300_pp_default",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb2_glucose42_pp_rnd",
+   "solver": "glucose42",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "rnd-seed": 17,
+    "rnd-freq": 0.05,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122601,
+   "reorder_seed": 2026122602,
+   "phase_mode": "random_p0.4",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  },
+  {
+   "id": "sb2_maplechrono_pp_rnd",
+   "solver": "maplechrono",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 2026122620,
+   "reorder_seed": 2026122621,
+   "phase_mode": "random_p0.4",
+   "active_slot_planned": false,
+   "status": "NOT_STARTED"
+  }
+ ],
+ "sat_valid": [],
+ "unsat_solver_reported": [],
+ "witness_independent_verification": {
+  "y0": {
+   "size": 100,
+   "distinct": 100,
+   "point_loads": {
+    "2": 400
+   }
+  },
+  "witness_count": 0,
+  "witnesses": {},
+  "any_valid_witness": false
+ },
+ "aborted_attempts_before_final_run": {
+  "attempt1_aborted_launcher_bug": {
+   "start_local": "2026-12-26T19:54:19+0900",
+   "end_local": "2026-12-26T19:58:14+0900",
+   "elapsed_s": 234.88,
+   "launcher_error": "PermissionError: [WinError 5] \u30a2\u30af\u30bb\u30b9\u304c\u62d2\u5426\u3055\u308c\u307e\u3057\u305f\u3002: 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\y0-sat-round17\\\\status_r17.json.tmp' -> 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\y0-sat-round17\\\\status_r17.json'",
+   "cause": "status_r17.json atomic replace PermissionError caused by concurrent telemetry read; fixed by retry+fallback in run_portfolio.py",
+   "workers": 16,
+   "all_externally_killed_by_launcher_finally": true,
+   "sat_unsat_results": 0,
+   "cpu_s_sum_at_kill": 1160.17,
+   "cpu_s_min": 45.61,
+   "cpu_s_max": 111.4,
+   "cpu_s_mean": 72.51,
+   "rows": [
+    {
+     "id": "cube195_p0_01",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.03,
+     "process_sample_at_kill": {
+      "user_s": 68.36,
+      "kernel_s": 3.11,
+      "cpu_s": 71.47,
+      "rss_mb": 38.7,
+      "peak_rss_mb": 41.8
+     },
+     "avg_cores_used": 0.307
+    },
+    {
+     "id": "cube195_p0_02",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.05,
+     "process_sample_at_kill": {
+      "user_s": 105.95,
+      "kernel_s": 2.5,
+      "cpu_s": 108.45,
+      "rss_mb": 42.3,
+      "peak_rss_mb": 45.6
+     },
+     "avg_cores_used": 0.465
+    },
+    {
+     "id": "cube195_p0_03",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.05,
+     "process_sample_at_kill": {
+      "user_s": 61.81,
+      "kernel_s": 3.53,
+      "cpu_s": 65.34,
+      "rss_mb": 37.9,
+      "peak_rss_mb": 42.7
+     },
+     "avg_cores_used": 0.28
+    },
+    {
+     "id": "cube195_p0_04",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.05,
+     "process_sample_at_kill": {
+      "user_s": 108.84,
+      "kernel_s": 2.56,
+      "cpu_s": 111.4,
+      "rss_mb": 42.3,
+      "peak_rss_mb": 45.8
+     },
+     "avg_cores_used": 0.478
+    },
+    {
+     "id": "cube195_p0_05",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.05,
+     "process_sample_at_kill": {
+      "user_s": 73.75,
+      "kernel_s": 2.95,
+      "cpu_s": 76.7,
+      "rss_mb": 39.2,
+      "peak_rss_mb": 43.3
+     },
+     "avg_cores_used": 0.329
+    },
+    {
+     "id": "cube195_p0_12",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.24,
+     "process_sample_at_kill": {
+      "user_s": 55.84,
+      "kernel_s": 3.38,
+      "cpu_s": 59.22,
+      "rss_mb": 38.0,
+      "peak_rss_mb": 41.4
+     },
+     "avg_cores_used": 0.254
+    },
+    {
+     "id": "cube195_p0_13",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.51,
+     "process_sample_at_kill": {
+      "user_s": 55.53,
+      "kernel_s": 3.47,
+      "cpu_s": 59.0,
+      "rss_mb": 38.6,
+      "peak_rss_mb": 40.9
+     },
+     "avg_cores_used": 0.253
+    },
+    {
+     "id": "cube195_p0_14",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.43,
+     "process_sample_at_kill": {
+      "user_s": 48.95,
+      "kernel_s": 3.2,
+      "cpu_s": 52.15,
+      "rss_mb": 39.5,
+      "peak_rss_mb": 41.8
+     },
+     "avg_cores_used": 0.223
+    },
+    {
+     "id": "cube195_p0_15",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.44,
+     "process_sample_at_kill": {
+      "user_s": 66.7,
+      "kernel_s": 2.91,
+      "cpu_s": 69.61,
+      "rss_mb": 39.9,
+      "peak_rss_mb": 42.5
+     },
+     "avg_cores_used": 0.298
+    },
+    {
+     "id": "cube195_p0_23",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.44,
+     "process_sample_at_kill": {
+      "user_s": 83.41,
+      "kernel_s": 2.72,
+      "cpu_s": 86.13,
+      "rss_mb": 39.9,
+      "peak_rss_mb": 43.5
+     },
+     "avg_cores_used": 0.369
+    },
+    {
+     "id": "cube195_p0_24",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.49,
+     "process_sample_at_kill": {
+      "user_s": 49.03,
+      "kernel_s": 3.39,
+      "cpu_s": 52.42,
+      "rss_mb": 38.4,
+      "peak_rss_mb": 40.5
+     },
+     "avg_cores_used": 0.225
+    },
+    {
+     "id": "cube195_p0_25",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.55,
+     "process_sample_at_kill": {
+      "user_s": 85.19,
+      "kernel_s": 3.33,
+      "cpu_s": 88.52,
+      "rss_mb": 40.9,
+      "peak_rss_mb": 43.7
+     },
+     "avg_cores_used": 0.379
+    },
+    {
+     "id": "cube195_p0_34",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.59,
+     "process_sample_at_kill": {
+      "user_s": 42.08,
+      "kernel_s": 3.53,
+      "cpu_s": 45.61,
+      "rss_mb": 36.2,
+      "peak_rss_mb": 40.2
+     },
+     "avg_cores_used": 0.195
+    },
+    {
+     "id": "cube195_p0_35",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.62,
+     "process_sample_at_kill": {
+      "user_s": 60.08,
+      "kernel_s": 3.77,
+      "cpu_s": 63.85,
+      "rss_mb": 37.7,
+      "peak_rss_mb": 42.1
+     },
+     "avg_cores_used": 0.273
+    },
+    {
+     "id": "cube195_p0_45",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.57,
+     "process_sample_at_kill": {
+      "user_s": 83.62,
+      "kernel_s": 3.22,
+      "cpu_s": 86.84,
+      "rss_mb": 40.2,
+      "peak_rss_mb": 43.3
+     },
+     "avg_cores_used": 0.372
+    },
+    {
+     "id": "sb2_cad195_pp_default",
+     "status": "KILLED_LAUNCHER_FINALLY",
+     "wall_s": 233.56,
+     "process_sample_at_kill": {
+      "user_s": 60.48,
+      "kernel_s": 2.98,
+      "cpu_s": 63.46,
+      "rss_mb": 39.4,
+      "peak_rss_mb": 42.8
+     },
+     "avg_cores_used": 0.272
+    }
+   ]
+  },
+  "attempt2_killed_to_reset_deadline": {
+   "start_local": "2026-12-26T19:59:31+0900",
+   "launcher_pid": 23244,
+   "wall_observed_s": 72.7,
+   "note": "brief relaunch at wall=1050 stopped at 20:00:44 with taskkill /T /F (including watchdog+16 workers) so the final run could end at the lead's 20:14 hard deadline; no result; no per-worker sample table archived for this 73 s interval"
+  }
+ },
+ "verdict": "UNKNOWN (no SAT model, no UNSAT conclusion)"
+}
