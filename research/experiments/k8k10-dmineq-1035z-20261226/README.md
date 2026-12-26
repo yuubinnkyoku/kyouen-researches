@@ -4,6 +4,14 @@
 - 前段: K3418（EQ-GAP2-GEN・低帯域 census）・K3419（KERNEL-DMIN・高帯域 census・予想 KERNEL-DMIN-EQ）・K3421（KERNEL-Q6-D4 全称証明・(−3,3,0) 完全分類）
 - 本キットの検証器: `scripts/dmineq.js`（BigInt・決定的・4 モード）
 
+> **訂正（2026-12-26 12:30Z・K3424）**: 本 README の k3 witness 数と
+> 帯ごとの「k3 witness 全リスト」は、classSize の y-走査上限
+> （M > (2h·5×10⁶)² の候補が unknown）により過小計数でした。
+> 正確な名簿（h ∈ {4..24} で 87 witness・+15 個）と h ∈ {25..30} への
+> 拡大は K3424（experiments/k8k10-fastclass-1230z-20261226/）を参照。
+> 定理（DMIN-FINITE・KERNEL-DMIN-EQ の存在・DMIN-DICHOTOMY）と
+> 各帯の最小 witness はすべて不変です。
+
 ## 定理
 
 ### T1. DMIN-FINITE（全称・帯ごと）

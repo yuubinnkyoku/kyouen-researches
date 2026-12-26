@@ -4,6 +4,11 @@
 - 前段: K3418（GAP-FAM 構成的補題・十分性）・K3422（(−h,h,0) 帯ごと完全分類 DMIN-FINITE）
 - 本キットの検証器: `scripts/famident.js`（恒等式検証・485/485 PASS）・`scripts/famcheck.js`（族適合・Pollard rho 素因数分解）
 
+> **訂正（2026-12-26 12:30Z・K3424）**: T3 の「全 72 k3 witness」は
+> K3424 による名簿訂正で 87 個が正しい（classSize スキャン上限超えの
+> 15 個の追加 witness）。ただし族適合の機械検証は**全 485 候補**に
+> 対して実施済みなので、FAM-IDENTITY・FAM-NEC の定理は影響を受けない。
+
 ## 定理
 
 ### T1. FAM-IDENTITY（証明済み・全称・主場合・副場合の両方）
