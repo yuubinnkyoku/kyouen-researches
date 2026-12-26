@@ -1,0 +1,85 @@
+{
+  "item": "y23-universal-preflight (takeover declared 2026-12-26, long-lane)",
+  "k1258_status_after_this_run": "observed (unchanged; preflight does not promote)",
+  "P0_probe_replication": {
+    "pts": 126821,
+    "mismatch": 0,
+    "overlap": 0,
+    "hist": [62566, 52845, 11410]
+  },
+  "C1": {
+    "canonical": { "pts": 26790, "bad": 0, "sum": 14589, "tailPts": 8835, "tailBad": 0 },
+    "ordered": { "pts": 26790, "bad": 0, "sum": 14589, "tailPts": 8835, "tailBad": 0 },
+    "determinism": { "pts": 26790, "bad": 0, "sum": 14589, "tailPts": 8835, "tailBad": 0 },
+    "identical": true
+  },
+  "C3_choice_decomposition": { "pts": 26505, "badCand": 0, "badRaw": 0 },
+  "C2": { "pts": 246519, "bad": 0, "sum": 150719, "mergePts": 360, "mergeBad": 0, "tailPts": 52675, "tailBad": 0 },
+  "C11_census": {
+    "canonical": { "pts": 426240, "bad": 0, "sum": 290188, "mergePts": 71247, "mergeBad": 0, "tailPts": 3840, "tailBad": 0, "hist": [212173, 137946, 76121] },
+    "ordered": { "pts": 426240, "bad": 0, "sum": 290188, "mergePts": 71247, "mergeBad": 0, "tailPts": 3840, "tailBad": 0 }
+  },
+  "C12r": {
+    "blockA": { "zrange": [0, 40], "pts": 468097, "bad": 0, "sum": 280769, "mergePts": 0, "mergeBad": 0, "tailPts": 4018, "tailBad": 0 },
+    "blockB": { "zrange": [41, 70], "pts": 446880, "bad": 0, "sum": 308069, "mergePts": 35400, "mergeBad": 0, "tailPts": 2940, "tailBad": 0 },
+    "blockC": { "zrange": [71, 80], "pts": 168560, "bad": 0, "sum": 120225, "mergePts": 40760, "mergeBad": 0, "tailPts": 980, "tailBad": 0 }
+  },
+  "gates": [
+    { "gate": "P0 pts===126821", "pass": true },
+    { "gate": "P0 mismatch===0", "pass": true },
+    { "gate": "P0 overlap===0", "pass": true },
+    { "gate": "P0 hist===[62566,52845,11410]", "pass": true },
+    { "gate": "C1 canonical pts===26790", "pass": true },
+    { "gate": "C1 ordered pts===26790", "pass": true },
+    { "gate": "C1 canonical bad===0", "pass": true },
+    { "gate": "C1 ordered bad===0", "pass": true },
+    { "gate": "C1 tailPts===8835", "pass": true },
+    { "gate": "C1 tailBad===0", "pass": true },
+    { "gate": "C1 determinism identical", "pass": true },
+    { "gate": "C3 pts===26505", "pass": true },
+    { "gate": "C3 badCand===0", "pass": true },
+    { "gate": "C3 badRaw===0", "pass": true },
+    { "gate": "C2 pts===246519", "pass": true },
+    { "gate": "C2 bad===0", "pass": true },
+    { "gate": "C2 mergePts===360", "pass": true },
+    { "gate": "C2 mergeBad===0", "pass": true },
+    { "gate": "C2 tailPts===52675", "pass": true },
+    { "gate": "C2 tailBad===0", "pass": true },
+    { "gate": "C11 canonical pts===426240", "pass": true },
+    { "gate": "C11 ordered pts===426240", "pass": true },
+    { "gate": "C11 canonical bad===0", "pass": true },
+    { "gate": "C11 ordered bad===0", "pass": true },
+    { "gate": "C11 mergePts===71247/engine", "pass": true },
+    { "gate": "C11 mergeBad===0", "pass": true },
+    { "gate": "C11 tailPts===3840/engine", "pass": true },
+    { "gate": "C11 tailBad===0", "pass": true },
+    { "gate": "C11 cross-engine sum equal", "pass": true },
+    { "gate": "C12r A pts===468097", "pass": true },
+    { "gate": "C12r B pts===446880", "pass": true },
+    { "gate": "C12r C pts===168560", "pass": true },
+    { "gate": "C12r total pts===1083537", "pass": true },
+    { "gate": "C12r bad===0", "pass": true },
+    { "gate": "C12r merge A0/B35400/C40760", "pass": true },
+    { "gate": "C12r mergeBad===0", "pass": true },
+    { "gate": "C12r tail A4018/B2940/C980", "pass": true },
+    { "gate": "C12r tailBad===0", "pass": true }
+  ],
+  "all_gates_pass": true,
+  "totals": {
+    "cand_vs_raw_points": 2389442,
+    "cand_vs_raw_bad": 0,
+    "merge_corollary_points": 219014,
+    "merge_corollary_bad": 0,
+    "tail_corollary_points": 77128,
+    "tail_corollary_bad": 0
+  },
+  "notes": [
+    "cand23 is a verbatim transcription of the published cand23.py with Python modulo semantics restored (pmod/isOdd); the naive JS negative-modulo draft produced 242 spurious mismatches and was fixed before any result was recorded.",
+    "C12 is reduced to z=0..80 (C12r): the z>=81 blocks exceed the sandbox 16MiB cap (block C packed memo ~13.4MB is the practical limit). Full C12 z=0..120 (1,855,777 pts) belongs to the native full machine.",
+    "Tail corollary R>=x+z+24 => (x+23) mod 2 is proved universally as K3487 (2026-12-26); the tail comparisons here are raw-anchored transcription checks, not the proof.",
+    "Merge corollary x<=z-24 => S(x+23,z,R) is checked 3-way (raw = cand23 = K0832 single-token engine).",
+    "C4t prediction discrepancy (recorded, not adjudicated here): the 2026-11-23 declaration predicts clip47 first violation (60,108,108); the unified-window log records first (60,110,110) with violations=182. C4/C4t belong to the full machine.",
+    "Remaining full-machine checks: C4/C4t, C7 seed scatter, C8 boundary manifold (needs cand22 verbatim), C9 v-space shells, C1d published-slice anchors (z=8/9/10/15/16/17 closed forms), C11r third-implementation census consumption, fail-closed tamper battery, 3x byte-identical reruns.",
+    "Standard 11x11 empty board: UNKNOWN, unchanged. Verdicts not consumed. This run is residual-game closed-form verification, not a win/loss determination."
+  ]
+}
