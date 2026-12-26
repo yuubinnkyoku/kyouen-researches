@@ -1,0 +1,72 @@
+{
+  "experiment": "vertical-fiber-two-token-ladder-rows-20261226",
+  "date": "2026-12-26",
+  "lane": "fast",
+  "claim": "K3503 addendum 3 (Theorem 5): fit-chain identity ladder rows -y+1<=d<=y for all y>=3, z>=0, x>=y, R>=1, proved at descriptor level by complete case analysis",
+  "environment": "TS sandbox (deterministic), independent implementation from the hand proof; node port published but NOT run natively at publication time (lightweight env)",
+  "runs": [
+    {
+      "check": "descrLadder vs parametric unified body bodyY",
+      "yRange": "3..45",
+      "offRange": "1-z .. 2y+60",
+      "points": 1413840,
+      "bad": 0
+    },
+    {
+      "check": "bodyY vs cand25/26/23/24",
+      "pointsBreakdown": {
+        "cand25": 1770041,
+        "cand26": 1758120,
+        "cand23": 1289925,
+        "cand24": 1280691
+      },
+      "points": 6098777,
+      "bad": 0
+    },
+    {
+      "check": "ladder-row identity with real-body children (end-to-end census)",
+      "yRange": "3..10",
+      "points": 122340,
+      "bad": 0
+    },
+    {
+      "check": "ladder-row identity with real-body children (end-to-end census)",
+      "yRange": "11..40",
+      "points": 2800785,
+      "bad": 0
+    },
+    {
+      "check": "descriptor-level full identity sweep (diagonal/band children, pins, x=y confluence, z=0, R=1 included)",
+      "yRange": "3..60",
+      "zSampling": "zmin parity-adjusted and zmin+30 parity-adjusted per (y,d,zp)",
+      "offRange": "1-z .. 2y+60",
+      "points": 2867520,
+      "bad": 0,
+      "perClass": {
+        "bottom-zp0-Y0": 11774,
+        "bottom-zp0-Y1": 11542,
+        "bottom-zp1-Y0": 11716,
+        "bottom-zp1-Y1": 11484,
+        "gen-zp0-m0": 344520,
+        "gen-zp0-m1": 344520,
+        "gen-zp0-m2": 352698,
+        "gen-zp0-m3": 352698,
+        "gen-zp1-m0": 346260,
+        "gen-zp1-m1": 342780,
+        "gen-zp1-m2-evenY": 183976,
+        "gen-zp1-m2-oddY": 170520,
+        "gen-zp1-m3": 350900,
+        "top-zp0": 16008,
+        "top-zp1": 16124
+      },
+      "perClassBad": 0
+    }
+  ],
+  "notes": [
+    "mex uses set semantics (mex{0,0,0}=1)",
+    "par() normalizes JS negative remainder",
+    "domain: y>=3, z>=0, x>=y, R>=1; R=1 covered via off=1-z and the R-prime-0 lemma (descrFam returns 0 at R-prime=0, consistent with H(0)=0)",
+    "remaining identity cases: band rows d=y+1 incl. tail boundary row R=x+z+y+1, y=1/y=2 base rows",
+    "11x11 UNKNOWN, verdicts not consumed, adoption-pending"
+  ]
+}
