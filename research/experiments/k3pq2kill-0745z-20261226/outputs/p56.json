@@ -1,0 +1,1026 @@
+{
+ "mode": "p56",
+ "equations": 48,
+ "factCheckFails": 0,
+ "byGroup": {
+  "core-Re": {
+   "equations": 12,
+   "factFails": 0,
+   "noSolutions": 5,
+   "primeSolutions": 0,
+   "solutionKinds": {
+    "p2": 28
+   }
+  },
+  "core-Im": {
+   "equations": 12,
+   "factFails": 0,
+   "noSolutions": 5,
+   "primeSolutions": 0,
+   "solutionKinds": {
+    "p2": 28
+   }
+  },
+  "imix": {
+   "equations": 20,
+   "factFails": 0,
+   "noSolutions": 8,
+   "primeSolutions": 0,
+   "solutionKinds": {
+    "p2": 24
+   }
+  },
+  "imix-scoped": {
+   "equations": 4,
+   "factFails": 0,
+   "noSolutions": 4,
+   "primeSolutions": 0,
+   "solutionKinds": {}
+  }
+ },
+ "solutionClasses": {
+  "p2": 80
+ },
+ "allSolutions": [
+  {
+   "eq": "p5-01-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-resum",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-resum",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-resum",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-resum",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imsum",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imsum",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imsum",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imsum",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-resum",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-resum",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-resum",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-resum",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imsum",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imsum",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imsum",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-01-imsum",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-rediff",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-rediff",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imdiff",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imdiff",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-resum",
+   "group": "core-Re",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-resum",
+   "group": "core-Re",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-resum",
+   "group": "core-Re",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-resum",
+   "group": "core-Re",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imsum",
+   "group": "core-Im",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imsum",
+   "group": "core-Im",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imsum",
+   "group": "core-Im",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p6-12-imsum",
+   "group": "core-Im",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-a",
+   "group": "imix",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-a",
+   "group": "imix",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-b",
+   "group": "imix",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-b",
+   "group": "imix",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-c",
+   "group": "imix",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-c",
+   "group": "imix",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-d",
+   "group": "imix",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-01-imix-d",
+   "group": "imix",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-a",
+   "group": "imix",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-a",
+   "group": "imix",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-b",
+   "group": "imix",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-b",
+   "group": "imix",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-c",
+   "group": "imix",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-c",
+   "group": "imix",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-d",
+   "group": "imix",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-02-imix-d",
+   "group": "imix",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-a",
+   "group": "imix",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-a",
+   "group": "imix",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-b",
+   "group": "imix",
+   "m": -1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-b",
+   "group": "imix",
+   "m": 1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-c",
+   "group": "imix",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-c",
+   "group": "imix",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-d",
+   "group": "imix",
+   "m": -1,
+   "n": 1,
+   "p": 2,
+   "kind": "p2"
+  },
+  {
+   "eq": "p5-12-imix-d",
+   "group": "imix",
+   "m": 1,
+   "n": -1,
+   "p": 2,
+   "kind": "p2"
+  }
+ ],
+ "primeSolutions": [],
+ "perEquation": [
+  {
+   "id": "p5-01-rediff",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-01-imdiff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": 355
+  },
+  {
+   "id": "p5-01-resum",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": 355
+  },
+  {
+   "id": "p5-01-imsum",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-02-rediff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-02-imdiff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-02-resum",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": 109
+  },
+  {
+   "id": "p5-02-imsum",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": 109
+  },
+  {
+   "id": "p5-12-rediff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-12-imdiff",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-12-resum",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-12-imsum",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-01-rediff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": 13
+  },
+  {
+   "id": "p6-01-imdiff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": 1443
+  },
+  {
+   "id": "p6-01-resum",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": 85
+  },
+  {
+   "id": "p6-01-imsum",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": 1443
+  },
+  {
+   "id": "p6-02-rediff",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-02-imdiff",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-02-resum",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-02-imsum",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-rediff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-imdiff",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-resum",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-imsum",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 4,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-01-imix-a",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 1250
+  },
+  {
+   "id": "p5-01-imix-b",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 2242
+  },
+  {
+   "id": "p5-01-imix-c",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 1250
+  },
+  {
+   "id": "p5-01-imix-d",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 2242
+  },
+  {
+   "id": "p5-02-imix-a",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 964
+  },
+  {
+   "id": "p5-02-imix-b",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 628
+  },
+  {
+   "id": "p5-02-imix-c",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 964
+  },
+  {
+   "id": "p5-02-imix-d",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": 628
+  },
+  {
+   "id": "p5-12-imix-a",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-12-imix-b",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-12-imix-c",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": null
+  },
+  {
+   "id": "p5-12-imix-d",
+   "status": "HAS-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 2,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-01-imix-a",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": 10518
+  },
+  {
+   "id": "p6-01-imix-b",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": 286
+  },
+  {
+   "id": "p6-01-imix-c",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": 10518
+  },
+  {
+   "id": "p6-01-imix-d",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": 286
+  },
+  {
+   "id": "p6-02-imix-a",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-02-imix-b",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-02-imix-c",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-02-imix-d",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-imix-a",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-imix-b",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-imix-c",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  },
+  {
+   "id": "p6-12-imix-d",
+   "status": "NO-SOLUTIONS",
+   "factCheck": "PASS",
+   "n": 0,
+   "maxScanBound": null
+  }
+ ],
+ "verdict": "P56-DEATH: all factorizations verified; no equation has a solution with p = m^2+n^2 prime = 1 mod 4"
+}

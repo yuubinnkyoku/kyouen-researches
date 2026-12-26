@@ -1,0 +1,29 @@
+{
+ "mode": "famshape-scan",
+ "TMAX": 301,
+ "NMAX": 6000,
+ "params": 453000,
+ "k3": 452999,
+ "dx2": 3001,
+ "dx2nMod": {
+  "n/4 even": 1500,
+  "n/4 odd": 1501
+ },
+ "zHist": {
+  "z<=-11": 3001
+ },
+ "kernelHits": [],
+ "minZ": -18006,
+ "maxZ": -11,
+ "dHist": {
+  "D>=4": 3001
+ },
+ "dyHist": {
+  "0": 3001
+ },
+ "dx2zFormula": {
+  "match": 3001,
+  "total": 3001
+ },
+ "verdict": "PASS: 0 kernel-shape hits and z closed form exact over the whole family parameter space (t<=301 odd, |n|<=6000, n=0 mod 4)"
+}

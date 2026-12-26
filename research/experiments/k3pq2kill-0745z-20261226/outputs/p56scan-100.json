@@ -1,0 +1,90 @@
+{
+ "mode": "p56scan",
+ "B": 100,
+ "bruteSolutions": 80,
+ "subsetOfP56": 80,
+ "missedByP56": [],
+ "scopedOutBruteSolutions": [
+  {
+   "eq": "p6-02-imix-a",
+   "m": -1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-a",
+   "m": -1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-a",
+   "m": 1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-a",
+   "m": 1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-b",
+   "m": -1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-b",
+   "m": -1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-b",
+   "m": 1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-b",
+   "m": 1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-c",
+   "m": -1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-c",
+   "m": -1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-c",
+   "m": 1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-c",
+   "m": 1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-d",
+   "m": -1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-d",
+   "m": -1,
+   "n": 1
+  },
+  {
+   "eq": "p6-02-imix-d",
+   "m": 1,
+   "n": -1
+  },
+  {
+   "eq": "p6-02-imix-d",
+   "m": 1,
+   "n": 1
+  }
+ ],
+ "verdict": "PASS: every brute-force solution of the solved equations (|m|,|n| <= 100) is contained in the p56 solution set"
+}
