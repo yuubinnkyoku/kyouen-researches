@@ -1,0 +1,153 @@
+{
+ "mode": "kill",
+ "target": 18,
+ "equations": [
+  {
+   "id": "p5-re-d01",
+   "note": "Re(w0)-Re(w1) = -8 m n^2 (m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-re-d02",
+   "note": "Re(w0)-Re(w2) = -4 m n^2 (3m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-re-d12",
+   "note": "Re(w1)-Re(w2) = -4 p m n^2",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-re-s01",
+   "note": "Re(w0)+Re(w1) = 2 m (m^4-6m^2n^2+n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-re-s02",
+   "note": "Re(w0)+Re(w2) = 2 m (m^2-n^2)(m^2-3n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-re-s12",
+   "note": "Re(w1)+Re(w2) = 2 p m (m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-im-d01",
+   "note": "Im(w0)-Im(w1) = -2 n (m^4-6m^2n^2+n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-im-d02",
+   "note": "Im(w0)-Im(w2) = -4 m^2 n (m^2-3n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-im-d12",
+   "note": "Im(w1)-Im(w2) = -2 p n (m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-im-s01",
+   "note": "Im(w0)+Im(w1) = -8 m^2 n (m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-im-s02",
+   "note": "Im(w0)+Im(w2) = -2 n (m^2-n^2)(3m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p5-im-s12",
+   "note": "Im(w1)+Im(w2) = -4 p m^2 n",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-re-d01",
+   "note": "Re(w0)-Re(w1) = -2 n^2 (5m^4-10m^2n^2+n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-re-d02",
+   "note": "Re(w0)-Re(w2) = -16 m^2 n^2 (m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-re-d12",
+   "note": "Re(w1)-Re(w2) = -2 p n^2 (3m^2-n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-re-s01",
+   "note": "Re(w0)+Re(w1) = -2 m^2 (m^4-10m^2n^2+5n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-re-s02",
+   "note": "Re(w0)+Re(w2) = -2 (m^2-n^2)(m^4-6m^2n^2+n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-re-s12",
+   "note": "Re(w1)+Re(w2) = -2 p m^2 (m^2-3n^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-im-d01",
+   "note": "Im(w0)-Im(w1) = -2 m n (m^4-10m^2n^2+5n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-im-d02",
+   "note": "Im(w0)-Im(w2) = -4 m n (m^4-6m^2n^2+n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-im-d12",
+   "note": "Im(w1)-Im(w2) = -2 p m n (n^2-3m^2)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-im-s01",
+   "note": "Im(w0)+Im(w1) = -2 m n (5m^4-10m^2n^2+n^4)",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-im-s02",
+   "note": "Im(w0)+Im(w2) = -8 m n (m^2-n^2)^2",
+   "solutions": [],
+   "badVerification": []
+  },
+  {
+   "id": "p6-im-s12",
+   "note": "Im(w1)+Im(w2) = -2 p m n (n^2-3m^2)",
+   "solutions": [],
+   "badVerification": []
+  }
+ ],
+ "primeCandidateSolutions": 0,
+ "verdict": "ALL-DEAD (only small degeneracies / zero-coordinate)",
+ "elapsedSec": 0
+}
