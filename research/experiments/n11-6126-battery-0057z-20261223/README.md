@@ -108,3 +108,41 @@ research/experiments/n11-6126-battery-0057z-20261223/
 (MANIFEST-sha256 13 lines, self-line true-empty-hash convention;
 MANIFEST pins the stake-time state, closure additions are
 output-side only per the lane convention).
+
+## Closure (0640z takeover #7 session, 2026-12-26): STOP_AT_WIN terminal 36/62
+
+- Terminal event: **218867 WIN(1)** @15M standard clean (ck30 0f0219b3,
+  07:07:40Z) - gate 4/4 fresh-cold node-exact WIN 10,865,745, third A/B
+  pair-identical WIN 12,920,547 (ttHits 6,878,003) clean, legal 86,
+  stop-first-win marker consistent. First WIN child of this battery.
+  Adoption-pending projection input under ifadopted_r6 ONLY; verdict
+  NOT consumed; WIN/LOSS adjudication is the chain owner's alone.
+- In-flight completion (ck31 b3951d2e): 74775 LOSS(2) @30M battery
+  (15M pp1-pp4 INDET cap-exact 15,000,000 -> b1-b4 4/4 node-exact
+  21,369,858 -> third A/B pair-identical 27,463,107 clean) and
+  212998 LOSS(2) third-escalation (gate 4/4 node-exact 13,869,530,
+  third @15M runlimit:cap 15,000,001 pair -> A30/B30 @30M
+  pair-identical 16,394,050 clean). Runner r19 SLICE_END 07:28:19Z
+  done=36/62 elapsed=2190s.
+- Final tally (36 measured): 34 LOSS(2) + 1 WIN(1) + 1 INDET-at-30M
+  (207215 battery-exhausted, 60M lane candidate, NOT a resolution).
+  26 keys unmeasured (moot under the STOP_AT_WIN terminal).
+- k18cal END PASS 07:31:07Z: gate pp1/pp2 node-exact
+  `replay,0,5,88,0,15000000,2,2794769`; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites=66,792 clean (START 06:51:35Z + END
+  07:31:07Z brackets both pin-exact on this host).
+- merge_raw_6126.sh: 172 gate rows / 90 third rows (full rebuild in
+  published priority order). build_verdict_6126.py: 36 rows,
+  gate==third verdict match 36/36, third_pair identical 36/36,
+  0 BAD; 5 third-escalation notes (212998, 218451, 218526, 218620,
+  218829). costchild-verdict-6126.csv published.
+- Fixed audit (audit_6126.py): 35 PASS + 1 known-limit FAIL =
+  218867 (WIN-gate-row; WIN-third-row). The audit script's 0-WIN
+  invariant predates this battery's first WIN child; the WIN raws
+  are independently verified above and the cross-battery addendum
+  carries the WIN-aware record (56097/7626 precedent). Cosmetic
+  observation: build_verdict_6126.py's 60M-supp note string carries
+  a corrupted character ("thirj...") - unreachable for this battery
+  (no 60M supp keys), output-side only.
+- 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+  adoption-pending scratch.
