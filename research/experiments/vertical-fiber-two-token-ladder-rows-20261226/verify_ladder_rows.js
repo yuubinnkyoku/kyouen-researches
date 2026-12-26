@@ -1,12 +1,16 @@
 #!/usr/bin/env node
-// K3503 addendum 3: fit-chain identity ladder rows -y+1<=d<=y, descriptor-level check.
-// Self-contained node port of the TS sandbox verifier used for the proof run.
+// K3503 addendum 3 (+ addendum 4 bugfix): fit-chain identity ladder rows -y+1<=d<=y,
+// descriptor-level check. Self-contained node port of the TS sandbox verifier.
 // NOTE: at publication time this file has NOT been run natively (lightweight env);
 // the recorded numbers in output/audit.json come from the TS sandbox run.
-// Usage: node verify_ladder_rows.js [yMax]   (default yMax=60)
+// addendum 4 bugfix: the diagonal zp=0 branch used off % 2 === 1, which fails for
+// negative odd off in JS (negative remainder); normalized with par(). The TS sandbox
+// audit numbers were computed with par() from the start and are unaffected (port-only).
+// Usage: node verify_ladder_rows.js [yMax] [yMin]   (defaults yMax=60, yMin=2)
 
 'use strict';
 const yMax = parseInt(process.argv[2] || '60', 10);
+const yMin = parseInt(process.argv[3] || '2', 10);
 
 const par = (n) => ((n % 2) + 2) % 2;
 const bk = (off, k) => (1 <= off && off <= 2 * k - 1 && off % 2 === 1);
@@ -29,7 +33,7 @@ function descrFam(f, zp, d, off, x) {
       if (bk(off, kD) || off >= thD) return 1;
       return 0;
     } else {
-      if (off % 2 === 1 && (off <= -1 || (1 <= off && off <= cap))) return 2;
+      if (par(off) === 1 && (off <= -1 || (1 <= off && off <= cap))) return 2;
       return 0;
     }
   }
@@ -98,11 +102,11 @@ function cls(y, zp, d) {
   return 'gen-zp' + zp + '-m' + m;
 }
 
-// main sweep (mirrors the TS sandbox run: y=3..yMax, all ladder d, both zp,
+// main sweep (mirrors the TS sandbox run: y=yMin..yMax, all ladder d, both zp,
 // z in {zmin parity-adjusted, zmin+30 parity-adjusted}, off = 1-z .. 2y+60)
 const perClass = {};
 let total = 0, bad = 0;
-for (let y = 3; y <= yMax; y++) {
+for (let y = yMin; y <= yMax; y++) {
   for (let d = -y + 1; d <= y; d++) {
     for (const zp of [0, 1]) {
       const zmin = Math.max(0, y - d);
@@ -131,13 +135,14 @@ for (let y = 3; y <= yMax; y++) {
 
 const out = {
   check: 'K3503 addendum 3 descriptor-level ladder-row identity',
-  yMax,
+  yMax, yMin,
   total, bad,
   perClass,
   notes: [
     'mex uses set semantics (mex{0,0,0}=1)',
     'par() normalizes JS negative remainder',
-    'domain: y>=3, z>=0, x>=y, R>=1; off=R-z; R=1 covered via off=1-z and R-prime-0 lemma',
+    'addendum 4 bugfix: diagonal zp=0 branch used off % 2 === 1 (fails for negative odd off in JS); port-only, TS audit numbers unaffected',
+    'domain: y>=yMin (default 2; y=2 descriptor identity confirmed bad 0 in the addendum-4 band audit), z>=0, x>=y, R>=1; off=R-z; R=1 covered via off=1-z and R-prime-0 lemma',
     '11x11 UNKNOWN, verdicts not consumed, adoption-pending',
     'this node port was NOT run natively at publication time (lightweight env)',
   ],

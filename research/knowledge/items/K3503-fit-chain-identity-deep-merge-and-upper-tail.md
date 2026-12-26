@@ -1,11 +1,11 @@
 ---
 id: K3503
-title: "fit鎖恒等式のmerge領域・対角行・ラダー行と上側tail領域の記号証明 (全y・全z・全R、proved)"
+title: "fit鎖恒等式のmerge領域・対角行・ラダー行・band行と上側tail領域の記号証明 (全y・全z・全R、proved)"
 kind: proposition
 status: proved
 topics: [grundy, residual-games]
 aliases:
-  - "fit-chain identity symbolic cases (2026-12-26): (1) deep-merge rows x<=z-y-2 proved for all y>=1, z>=0, x>=y, R>=1 by finite case analysis on the S=x+y pattern P_S; the two token-decrement children coincide (A=B=P_{S-1}(R-1)) - the mechanism behind merge rows behaving like single tokens and a usable pruning; reduced statement mex{P_{S-1}(R-1), 1^P_S(R-1)}=P_S(R) confirmed S<=1000 R<=2000 (1,998,000 pts bad 0) and via body merge-branch values y=1..60 (15,997,860 pts bad 0); (2) boundary merge rows x=z-y-1 proved for all y, z>=2y+1, R: C child is the diagonal d=-Y at z'=S=x+y, diagonal closed form D_y(S,R') derived (S even: D in {0,2}, P-branch absent; S odd: D=2 for R' odd <=S or o even in range, D=1 for o odd in range or o>=y-threshold, else 0) and confirmed vs real bodies (370,880 pts bad 0); identity mex{P_{S-1}(R-1), 1^D}=P_S(R) by case analysis, end-to-end with real bodies 368,440 pts bad 0 -> merge region fully closed; (3) upper-tail R>=x+z+y+2 proved conditional on the proved |X|=2 tail rule K3487: all existing children (incl. x=y confluence and z=0 no-C case) equal 1^t so mex=t (1,842,950 pts bad 0); (4) diagonal rows d=-Y (x=z-y, z>=2y) proved for all y, R: A=B=P_{S-1}(R-1) via boundary-merge children (S=z), C child is the d=-Y+1 class with closed form E_y (T_E coincides exactly with the P_{S-1}=2 condition; P_E parity ranges per y,z parity), identity mex{P_{S-1}(R-1), 1^E}=D_y(S,R) by case analysis with E and D switching complementary (end-to-end real bodies 368,440 pts bad 0; E closed form vs real bodies 375,720 pts bad 0); (5) ladder rows -Y+1<=d<=Y proved for all y>=3, z>=0, x>=y, R>=1 at the descriptor level (addendum 3, complete case analysis: 9 generic cells + bottom 4 + top 2 sub-cases + pins + x=y confluence + z=0 + R=1); uniform row descriptor descrFam introduced (T-ladder/pin/bk/extension rules, k/th from m=d+3y mod 4 and y parity, diagonal and band rows included); machine: descriptor identity 2,867,520 pts bad 0 (y=3..60, 15 classes all bad 0), body census 2,923,125 pts bad 0 (y=3..40), descr-vs-body 1,413,840 pts bad 0 (y=3..45), body-vs-cand 6,098,777 pts bad 0; remaining: band rows d=y+1 incl. tail boundary row R=x+z+y+1, y=1/y=2 base rows"
+  - "fit-chain identity symbolic cases (2026-12-26): (1) deep-merge rows x<=z-y-2 proved for all y>=1, z>=0, x>=y, R>=1 by finite case analysis on the S=x+y pattern P_S; the two token-decrement children coincide (A=B=P_{S-1}(R-1)) - the mechanism behind merge rows behaving like single tokens and a usable pruning; reduced statement mex{P_{S-1}(R-1), 1^P_S(R-1)}=P_S(R) confirmed S<=1000 R<=2000 (1,998,000 pts bad 0) and via body merge-branch values y=1..60 (15,997,860 pts bad 0); (2) boundary merge rows x=z-y-1 proved for all y, z>=2y+1, R: C child is the diagonal d=-Y at z'=S=x+y, diagonal closed form D_y(S,R') derived (S even: D in {0,2}, P-branch absent; S odd: D=2 for R' odd <=S or o even in range, D=1 for o odd in range or o>=y-threshold, else 0) and confirmed vs real bodies (370,880 pts bad 0); identity mex{P_{S-1}(R-1), 1^D}=P_S(R) by case analysis, end-to-end with real bodies 368,440 pts bad 0 -> merge region fully closed; (3) upper-tail R>=x+z+y+2 proved conditional on the proved |X|=2 tail rule K3487: all existing children (incl. x=y confluence and z=0 no-C case) equal 1^t so mex=t (1,842,950 pts bad 0); (4) diagonal rows d=-Y (x=z-y, z>=2y) proved for all y, R: A=B=P_{S-1}(R-1) via boundary-merge children (S=z), C child is the d=-Y+1 class with closed form E_y (T_E coincides exactly with the P_{S-1}=2 condition; P_E parity ranges per y,z parity), identity mex{P_{S-1}(R-1), 1^E}=D_y(S,R) by case analysis with E and D switching complementary (end-to-end real bodies 368,440 pts bad 0; E closed form vs real bodies 375,720 pts bad 0); (5) ladder rows -Y+1<=d<=Y proved for all y>=3, z>=0, x>=y, R>=1 at the descriptor level (addendum 3, complete case analysis: 9 generic cells + bottom 4 + top 2 sub-cases + pins + x=y confluence + z=0 + R=1); uniform row descriptor descrFam introduced (T-ladder/pin/bk/extension rules, k/th from m=d+3y mod 4 and y parity, diagonal and band rows included); machine: descriptor identity 2,867,520 pts bad 0 (y=3..60, 15 classes all bad 0), body census 2,923,125 pts bad 0 (y=3..40), descr-vs-body 1,413,840 pts bad 0 (y=3..45), body-vs-cand 6,098,777 pts bad 0; y=1/y=2 base rows confirmed end-to-end with real bodies (addendum 4, finite: descrFam(1)/descrFam(2)=body 68,481/103,694 pts, ladder identity 34,485/70,422 pts, y=2 descriptor-level 149,142 pts, all bad 0); (6) band rows d=y+1 proved for all y>=1, z>=0, x>=y, R>=1 at the descriptor level (addendum 4, zone analysis: zp=1 11 zones + zp=0 8 zones + z=0 sub-case, no confluence since x=z+y+1>y; tail boundary row R=x+z+y+1 handled inside zones Z10/W8, independent of the tail rule K3487); first beyond-band row d=f+2 closed form descrBeyond derived from the K3490 body d>=Y+2 branch (P-band upper limit x+f for f odd zp=0; a first misderivation with x+f-1 was caught by direct body comparison) and confirmed vs real bodies f=0..14 (268,155 pts bad 0); machine: band identity descriptor-level y=1..40 (127,360 pts bad 0), end-to-end real bodies y=1..25 (224,175 pts bad 0), band form vs bodies f=1..15 (191,970 pts bad 0); all rows d<=y+1 and the upper tail now proved; remaining: beyond rows d>=y+2 (pre-tail R<=x+z+y+1), y=1/y=2 zone proofs"
 relations:
 - type: depends_on
   target: K3487
@@ -15,7 +15,7 @@ relations:
   note: ボディ定義 (merge・対角・tail分岐) の正本
 - type: supports
   target: K3502
-  note: 全y>=1予想の証明プログラム中核 (fit鎖恒等式) の5ケースを閉じ、merge領域・対角行・ラダー行 (y>=3) を解決
+  note: 全y>=1予想の証明プログラム中核 (fit鎖恒等式) の6ケースを閉じ、merge領域・対角行・ラダー行 (y>=3)・band行を解決
 - type: related
   target: K3501
   note: 恒等式の有限センスス (bad 0)。本項の証明はK3501の数値に依存せず、機械確認は独立実装
@@ -38,6 +38,15 @@ artifacts:
 - path: research/experiments/vertical-fiber-two-token-ladder-rows-20261226/output/audit.json
   role: data
   note: TSサンドボックス実測値の正本 (15クラス別集計込み)
+- path: research/experiments/vertical-fiber-two-token-band-rows-20261226/report.md
+  role: proof
+  note: 定理6の手証明全文 (descrBeyond導出、zp=1 11ゾーン+zp=0 8ゾーン+z=0サブケース)
+- path: research/experiments/vertical-fiber-two-token-band-rows-20261226/verify_band_rows.js
+  role: verifier
+  note: band行チェックのnode移植版 (実ボディつき、自己完結)。公開時点でネイティブ未実行
+- path: research/experiments/vertical-fiber-two-token-band-rows-20261226/output/audit.json
+  role: data
+  note: TSサンドボックス実測値の正本 (ladder y=1/y=2追試込み)
 - path: research/log/2026-12-26-identity-cases.md
   role: log
   note: 発見・実行・出版の記録
@@ -53,8 +62,11 @@ scope: >-
   (T-ladder・pin・bk・拡張、対角・バンド行を含む) を導出し、9ジェネリックセル+
   底行4サブケース+頂行2サブケース+pin+x=y合流+z=0の場合分析でmexを確認した。
   実ボディへの換算は descrFam=body (y<=45で1,413,840点 bad 0) を経由し、y<=40は
-  本体値censusでも直接確認済み。残るケースはband行 (d=y+1、tail境界行 R=x+z+y+1 を
-  含む) と y=1/y=2 基底行。全称閉形式 (K3502) は未証明の
+  本体値censusでも直接確認済み。band行 (d=y+1、tail境界行 R=x+z+y+1 を
+  含む) も記述子レベルで全y>=1・全z・全x・全R>=1で証明した (無条件、ゾーン分析、
+  tail則 K3487 に非依存)。beyond行 (d=f+2) の閉形式 descrBeyond を導出し実ボディと
+  照合した。y=1/y=2 基底行は実ボディend-to-endで機械確認済み (有限)。残るケースは
+  beyond行 (d>=y+2、pre-tail領域 R<=x+z+y+1) と y=1/y=2 のゾーン表化。全称閉形式 (K3502) は未証明の
   まま。標準11×11の空盤・二石rootは範囲外かつUNKNOWN。
 evidence: >-
   手証明: 帰着命題 (*) mex{P_{S-1}(R-1), 1^P_S(R-1)}=P_S(R) をS偶奇×R偶奇×大小の
@@ -75,11 +87,16 @@ evidence: >-
   計6,098,777点 bad 0。(10) ラダー行恒等式 (実ボディで子を評価) y=3..10
   計122,340点 + y=11..40 計2,800,785点 bad 0。(11) 記述子ベース全ケース確認
   (対角・バンド子、pin、x=y合流、z=0、R=1込み) y=3..60 計2,867,520点 bad 0
-  (15クラス別集計すべて bad 0)。node移植版 verifier 公開 (ネイティブ未実行、
-  軽量環境制約)。
+  (15クラス別集計すべて bad 0)。(12) descrBeyond (beyond行 d=f+2) vs 実ボディ f=0..14、
+  z=0..100、R=0..x+z+f+60 計268,155点 bad 0。(13) band記述子 (descrFam d=f+1) vs 実ボディ
+  f=1..15、z=0..80 計191,970点 bad 0。(14) band行恒等式 (記述子ベース) y=1..40
+  計127,360点 bad 0。(15) band行恒等式 (実ボディend-to-end) y=1..25 計224,175点 bad 0。
+  (16) 補助: descrFam(1)/descrFam(2) vs 実ボディ 68,481/103,694点、y=1/y=2ラダー行恒等式
+  (実ボディend-to-end) 34,485/70,422点、y=2記述子レベル 149,142点、すべて bad 0 (有限)。
+  node移植版 verifier 公開 (ネイティブ未実行、軽量環境制約)。
 ---
 
-# fit鎖恒等式のmerge領域・対角行・ラダー行と上側tail領域の記号証明
+# fit鎖恒等式のmerge領域・対角行・ラダー行・band行と上側tail領域の記号証明
 
 ## 主張
 
@@ -88,7 +105,8 @@ evidence: >-
 - 定理3 (境界merge行): x = z-y-1 で恒等式が成立 (全y>=1, 全z>=2y+1, 全R>=1、無条件)。
 - 定理4 (対角行): x = z-y (d=-Y) で恒等式が成立 (全y>=1, 全z>=2y, 全R>=1、無条件)。
 - 定理5 (ラダー行): -y+1 <= x-z <= y で恒等式が成立 (全y>=3, 全z>=0, 全x>=y, 全R>=1、無条件、記述子レベル)。
-- 系: merge領域 (x <= z-y-1)・対角行 (d=-Y)・ラダー行 (-Y+1<=d<=Y, y>=3) のすべての行で恒等式が成立。
+- 定理6 (band行): x-z = y+1 で恒等式が成立 (全y>=1, 全z>=0, 全x>=y, 全R>=1、無条件、記述子レベル、tail境界行 R=x+z+y+1 を含む)。
+- 系: d <= y+1 のすべての行 (merge領域・対角行・ラダー行 y>=3・band行) と上側tail領域で恒等式が成立。
 
 ## 証明の骨子
 
@@ -108,6 +126,12 @@ evidence: >-
   ゾーン表で mex を確認した。pin は行・子の各々でパラメトリックに常に存在し、
   x=y合流 (A:=B) は全pin点でmex不变、z=0は頂行zp=0のみでC不在、記述子はR'=0で
   0を返しH(0)=0と整合しゾーン表はR=1まで成立する。
+- band行では子が A=族y頂行 (T1/T2)・B=族y-1のbeyond行 (d=(y-1)+2)・C=1^族yの
+  beyond行 (d=y+2) になる (x=z+y+1>y で合流なし)。beyond行 (d=f+2) の閉形式
+  descrBeyond (T-ladder・単点 2f+(1-zp)・bk・帯・tail、P帯上限は zp=1かつf奇のみ
+  x+f-1、他は x+f、zp=0にtailなし) を導入し、zp=1 11ゾーン + zp=0 8ゾーン +
+  z=0サブケースの場合分析で mex を確認した。tail境界行 R=x+z+y+1 はゾーン Z10/W8
+  内で処理され、tail則 (K3487) には依らない。
 
 ## 意義
 
@@ -117,14 +141,19 @@ evidence: >-
   できる枝刈りとして11x11レーンの残余計算にも接続可能。
 - 対角閉形式 D_y(S,R')・d=-Y+1閉形式 E_y はラダー行ケース (次の課題、d帰納) の
   直接入力になる。
-- tail境界行 R=x+z+y+1 がtail則の適用外であることが確定し、band解析の帰属が明確化された。
-- ラダー行 (y>=3) が閉じ、恒等式のケース分解で残るのはband行とy=1/y=2基底のみと
-  なった。統一記述子 descrFam はband行の記述子を含み、次のband行ケースの直接入力になる。
+- tail境界行 R=x+z+y+1 がtail則 (K3487) に依らずband行ゾーン内で処理されることが確定し、
+  帰属が閉じた。
+- band行が閉じ、d<=y+1 の全行と上側tail領域で恒等式が証明された。残る本体はbeyond行
+  (d>=y+2、pre-tail領域) のみ。beyond行 (d=f+2) の閉形式 descrBeyond は一般beyond行
+  (d偶奇でP帯が分かれる) の直接入力になる。
 
 ## 限界・残ケース
 
-- band行 (d=y+1、tail境界行 R=x+z+y+1 を含む) と y=1/y=2 基底行は未解決。
-- 定理5は記述子レベルの全称証明。実ボディへの換算は descrFam=body (y<=45機械確認) を
-  経由する (y<=40は本体値censusでも直接確認済み)。
+- beyond行 (d>=y+2、pre-tail領域 R<=x+z+y+1) は未解決 (行・子ともbeyond領域の閉形式が
+  必要、d偶奇でP帯が分かれる)。y=1/y=2 は実ボディend-to-endで機械確認済み (有限) だが
+  ゾーン表による手証明は未完。
+- 定理5・6は記述子レベルの全称証明。実ボディへの換算は descrFam=body・descrBeyond=body
+  (機械確認) を経由する (ラダー行 y<=40 は本体値census、band行 y<=25 はend-to-endでも
+  直接確認済み)。
 - 定理2はK3487に条件付き (K3487自体は証明済み)。
 - 全称閉形式は未証明。11x11 rootはUNKNOWNのまま。
