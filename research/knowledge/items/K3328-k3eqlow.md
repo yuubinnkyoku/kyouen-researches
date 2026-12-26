@@ -1,6 +1,6 @@
 ---
 id: K3328
-title: "偶 q0 帯の真の下界プログラム（L-ABSID・EQ-GAP2・EQ-CONF・EQ-LEQ5・EQ-LOW-SPACE）: 新恒等式 D = |X − (Y₁+Y₂)| + D_x + D_y（U_full = v_p − u_q の端点分解・全称・任意 q0）により D_x, D_y ≤ D。Q3-C の q0 | 2g の偶 q0 版 (q0/2) | g から a, b ≥ q0/2 ≥ 2・X ≥ q0 ≥ 4（EQ-GAP2）で、x_p − x_q ∈ {X, a, b, 0, −a, −b, −X} の組合せにより **D_x = 1 は不可能・D_x = 2 ⟹ q0 = 4・D_x = 3 ⟹ q0 = 6（EQ-CONF・全称）**、さらに D ≤ 5 & D_x > 0 ⟹ q0 ≤ 10（EQ-LEQ5・違反の q0 ∈ {4,6,8,10} 集中の kernel 側を全称説明）。L-ABSID + L-AUTO + L-CONC + EQ-CONF により **D ≤ 3 の形状空間は 26 → 20 → 13 形に純化**（EQ-LOW-SPACE）: 8 端点形（全偶 q0）+ 4 形@q0=4（gap-2）+ 1 形@q0=6（gap-3）。**EQ-LOW（偶 q0 帯で D ≥ 4）⟺ 13 形の排除**。D=1 は端点形 (1,0,1) の 1 形のみ、D=2 は 3 形のみに純化。census M ≤ 2e7: 偶 q0 帯 141,946 類すべて D ≥ 4・D ∈ {4,5} は既知の 10 類のみ（1e7 超に新規なし）・奇 q0 帯 143,810 類すべて D ≥ 6（K3-RED-FINAL 相関の 2e7 拡張）"
+title: "偶 q0 帯の真の下界プログラム（L-ABSID・EQ-GAP2・EQ-CONF・EQ-LEQ5・EQ-LOW-SPACE）: 新恒等式 D = |X − (Y₁+Y₂)| + D_x + D_y（U_full = v_p − u_q の端点分解・全称・任意 q0）により D_x, D_y ≤ D。Q3-C の q0 | 2g の偶 q0 版 (q0/2) | g から a, b ≥ q0/2 ≥ 2・X ≥ q0 ≥ 4（EQ-GAP2）で、x_p − x_q ∈ {X, a, b, 0, −a, −b, −X} の組合せにより **D_x = 1 は不可能・D_x = 2 ⟹ q0 = 4・D_x = 3 ⟹ q0 = 6（EQ-CONF・全称）**、さらに D ≤ 5 & D_x > 0 ⟹ q0 ≤ 10（EQ-LEQ5・違反の q0 ∈ {4,6,8,10} 集中の kernel 側を全称説明）。L-ABSID + L-AUTO + L-CONC + EQ-CONF により **D ≤ 3 の形状空間は 26 → 20 → 13 形に純化**（EQ-LOW-SPACE）: 8 端点形（全偶 q0）+ 4 形@q0=4（gap-2）+ 1 形@q0=6（gap-3）。**EQ-LOW（偶 q0 帯で D ≥ 4）⟺ 13 形の排除**（8 端点形は K3329 で排除済み・残り 5 kernel 形）。D=1 は端点形 (1,0,1) の 1 形のみ、D=2 は 3 形のみに純化。census M ≤ 2e7: 偶 q0 帯 141,946 類すべて D ≥ 4・D ∈ {4,5} は既知の 10 類のみ（1e7 超に新規なし）・奇 q0 帯 143,810 類すべて D ≥ 6（K3-RED-FINAL 相関の 2e7 拡張）"
 kind: proposition
 status: proved
 topics:
@@ -15,7 +15,7 @@ aliases:
 - EQ-GAP2 (proved, universal): Q3-C (K3320) forces q0 | 2g for every pair of upper-arc points at x-distance g; on even q0 >= 4 this is (q0/2) | g, so the sorted x-gaps satisfy a, b >= q0/2 >= 2 and X = a+b >= q0 >= 4 (q0 = 2 has no k=3 class by K3326 EQ-2). On odd q0 this recovers XGAP (q0 | g, K3322). Machine-checked: 0 failures on all 285,756 classes of both parities.
 - EQ-CONF (proved, universal): the three upper-arc x-coordinates are distinct (equal x on the upper arc means the same point), so x_p - x_q in {X, a, b, 0, -a, -b, -X} and D_x = X - (x_p - x_q) in {0, b, a, X, X+a, X+b, 2X}. On even q0: D_x = 1 is IMPOSSIBLE (X-1 = a forces b = 1 < q0/2, etc., all cases contradict EQ-GAP2); D_x = 2 forces a gap-2 pair, hence q0 | 4, hence q0 = 4; D_x = 3 forces a gap-3 pair, hence q0 | 6, hence q0 = 6. Machine-checked on ALL 141,946 even-q0 classes (not only small D): 0 failures.
 - EQ-LEQ5 (proved, universal): D_x <= 5 forces D_x in {0, a, b, X} (the other candidates are >= X+2 >= 6); D_x in {a,b} gives q0/2 <= D_x <= 5, and D_x = X (i.e. p = q) gives q0 <= X = D_x <= 5 hence q0 = 4. So D <= 5 with D_x > 0 forces q0 <= 10. This universally explains why the K3326 violators' kernel shapes concentrate at q0 in {4,6,8,10} and why every even q0 >= 12 is clean on the kernel side (census minD 7 at q0=12); endpoint shapes (D_x = 0) at q0 >= 12 remain a finite observation.
-- EQ-LOW-SPACE (proved, universal): enumerating (z, D_x, D_y) with D <= 3 via L-ABSID (D_x, D_y <= 3) + L-AUTO (|z| <= 5) + the K3320 identity gives exactly 26 shapes; L-CONC ((D_x,D_y) != (0,0), strict concavity) removes 6; EQ-CONF removes the 7 shapes with D_x = 1; the remaining 13 shapes are the complete open core of EQ-LOW on the even-q0 band: 8 endpoint shapes (z,D_x,D_y) = (1,0,1)[D=1], (2,0,1)[D=2], (2,0,2)[D=2], (1,0,2)[D=3], (3,0,1)[D=3], (3,0,2)[D=3], (3,0,3)[D=3], (-1,0,1)[D=3] (any even q0); 4 shapes at q0 = 4 (gap-2 pair): (-2,2,0)[D=2], (-1,2,0)[D=3], (-1,2,1)[D=3], (-3,2,0)[D=3]; 1 shape at q0 = 6 (gap-3 pair): (-3,3,0)[D=3]. Hence EQ-LOW (D >= 4 on even q0) is EQUIVALENT to excluding these 13 shapes; D = 1 reduces to the single endpoint shape (1,0,1) and D = 2 to (2,0,1), (2,0,2) (endpoint, any even q0) plus (-2,2,0) (q0 = 4). Machine-checked: the shape-mode enumeration matches the expected sets exactly at each stage (26 raw / 20 post-L-CONC / 13 open).
+- EQ-LOW-SPACE (proved, universal): enumerating (z, D_x, D_y) with D <= 3 via L-ABSID (D_x, D_y <= 3) + L-AUTO (|z| <= 5) + the K3320 identity gives exactly 26 shapes; L-CONC ((D_x,D_y) != (0,0), strict concavity) removes 6; EQ-CONF removes the 7 shapes with D_x = 1; the remaining 13 shapes are the complete open core of EQ-LOW on the even-q0 band: 8 endpoint shapes (z,D_x,D_y) = (1,0,1)[D=1], (2,0,1)[D=2], (2,0,2)[D=2], (1,0,2)[D=3], (3,0,1)[D=3], (3,0,2)[D=3], (3,0,3)[D=3], (-1,0,1)[D=3] (any even q0); 4 shapes at q0 = 4 (gap-2 pair): (-2,2,0)[D=2], (-1,2,0)[D=3], (-1,2,1)[D=3], (-3,2,0)[D=3]; 1 shape at q0 = 6 (gap-3 pair): (-3,3,0)[D=3]. Hence EQ-LOW (D >= 4 on even q0) is EQUIVALENT to excluding these 13 shapes; D = 1 reduces to the single endpoint shape (1,0,1) and D = 2 to (2,0,1), (2,0,2) (endpoint, any even q0) plus (-2,2,0) (q0 = 4). Machine-checked: the shape-mode enumeration matches the expected sets exactly at each stage (26 raw / 20 post-L-CONC / 13 open). UPDATE (K3329): the 8 endpoint shapes are now PROVED unrealizable (EQ-LOW-ENDPT), so the open core is the 5 kernel shapes.
 - E-EQ-LOW (finite census, deterministic, M <= 2e7, q0 2..48): 285,756 k=3 type d classes (141,946 even q0 + 143,810 odd q0; the odd-q0 population extends K3326's 70,954 at 1e7). Both identities 0 failures; xgap2 0 failures; confinement 0 failures. Even-q0 band: D >= 4 (0 violations) and D in {4,5} exactly the 10 known K3326 violators (no new ones in 1e7 < M <= 2e7). Odd-q0 band: D >= 6 (0 violations), extending the K3-RED-FINAL correlation to 2e7. Structure of the 10 violators: 8 are kernel shapes (D_y = 0, z = -D) with MINIMAL x-gap g = q0/2 - (-4,3,0)@q0=6, (-4,4,0)@q0=8, (-5,5,0)@q0=10, (-5,4,0)@q0=8 - and 2 are the q0=4 B2 endpoint shape (2,0,3) at M=425.
 relations:
 - type: depends_on
@@ -33,6 +33,9 @@ relations:
 - type: related
   target: K3325
   note: 残る 13 形のうち 8 端点形は ENDPT の偶 q0 版（ME の q0 | 2X 化）が自然な次手法。q0=4 の 4 形は EQ-4 構造（k = ペア数）で攻め得る
+- type: related
+  target: K3329
+  note: 13 形オープンコアのうち 8 端点形を ME-EVEN（EQ-LOW-ENDPT）で全称排除。残りのオープンコアは 5 kernel 形（4 形@q0=4 + 1 形@q0=6）
 artifacts:
 - path: research/experiments/k3eqlow-0240z-20261226/README.md
   role: experiment-report
@@ -46,7 +49,7 @@ artifacts:
 - path: research/experiments/k3eqlow-0240z-20261226/outputs/k3eqlow-census.json
   role: data
   note: census 集計（M ≤ 2e7・285,756 類・全検査 0 失敗・違反 10 類の全明細）
-scope: L-ABSID・EQ-GAP2・EQ-CONF・EQ-LEQ5・EQ-LOW-SPACE は全称・初等証明（決定的機械確認付き）。EQ-LOW（D ≥ 4）自体は未証明の予想で、13 形の open core（8 端点形 + 4 形@q0=4 + 1 形@q0=6）の排除と同値。E-EQ-LOW は有限観測（M ≤ 2e7・決定的全数）で証明の代替ではない
+scope: L-ABSID・EQ-GAP2・EQ-CONF・EQ-LEQ5・EQ-LOW-SPACE は全称・初等証明（決定的機械確認付き）。EQ-LOW（D ≥ 4）自体は未証明の予想で、13 形の open core（8 端点形 + 4 形@q0=4 + 1 形@q0=6）の排除と同値だったが、8 端点形は K3329（EQ-LOW-ENDPT・全称）で排除済み。現在のオープンコアは 5 kernel 形（(−2,2,0), (−1,2,0), (−1,2,1), (−3,2,0)@q0=4 と (−3,3,0)@q0=6）で、EQ-LOW はこれら 5 形の排除と同値。E-EQ-LOW は有限観測（M ≤ 2e7・決定的全数）で証明の代替ではない
 evidence: 手証明（L-ABSID・EQ-GAP2・EQ-CONF・EQ-LEQ5・場合分け表）+ 決定的機械検証（shape モード: 期待集合と厳密一致・census: 285,756 類で両恒等式・xgap2・confinement 0 失敗・再実行で出力逐次一致）+ K3326 反例 10 類との完全一致・決定的
 ---
 
@@ -111,21 +114,22 @@ D_x, D_y ∈ [0,3]）。ここから:
 
 | # | 形 (z, D_x, D_y) | D | 制約 |
 |---|---|---|---|
-| 1 | (1,0,1) | 1 | 端点・全偶 q0 |
-| 2 | (2,0,1) | 2 | 端点・全偶 q0 |
-| 3 | (2,0,2) | 2 | 端点・全偶 q0 |
-| 4 | (1,0,2) | 3 | 端点・全偶 q0 |
-| 5 | (3,0,1) | 3 | 端点・全偶 q0 |
-| 6 | (3,0,2) | 3 | 端点・全偶 q0 |
-| 7 | (3,0,3) | 3 | 端点・全偶 q0 |
-| 8 | (−1,0,1) | 3 | 端点・全偶 q0 |
+| 1 | (1,0,1) | 1 | 端点・全偶 q0・**K3329 で排除済み** |
+| 2 | (2,0,1) | 2 | 端点・全偶 q0・**K3329 で排除済み** |
+| 3 | (2,0,2) | 2 | 端点・全偶 q0・**K3329 で排除済み** |
+| 4 | (1,0,2) | 3 | 端点・全偶 q0・**K3329 で排除済み** |
+| 5 | (3,0,1) | 3 | 端点・全偶 q0・**K3329 で排除済み** |
+| 6 | (3,0,2) | 3 | 端点・全偶 q0・**K3329 で排除済み** |
+| 7 | (3,0,3) | 3 | 端点・全偶 q0・**K3329 で排除済み** |
+| 8 | (−1,0,1) | 3 | 端点・全偶 q0・**K3329 で排除済み** |
 | 9 | (−2,2,0) | 2 | **q0 = 4**（gap-2） |
 | 10 | (−1,2,0) | 3 | **q0 = 4** |
 | 11 | (−1,2,1) | 3 | **q0 = 4** |
 | 12 | (−3,2,0) | 3 | **q0 = 4** |
 | 13 | (−3,3,0) | 3 | **q0 = 6**（gap-3） |
 
-> **EQ-LOW（偶 q0 帯で D ≥ 4）⟺ この 13 形の排除**。
+> **EQ-LOW（偶 q0 帯で D ≥ 4）⟺ この 13 形の排除**
+> （8 端点形は K3329 で排除済み ⟹ 残り 5 kernel 形）。
 > D=1 は (1,0,1) のみ、D=2 は (2,0,1), (2,0,2), (−2,2,0) のみ。∎
 
 奇 q0 帯では z 偶（L-PAR）なので 26 形のうち z ∈ {2,−2} のみが
@@ -148,17 +152,20 @@ M ≡ 1 (mod 4)（EQ-0 で偶 q0 を素通しなくカバー）・q0 = 2..48・�
 
 ## 次の一手
 
-- 8 端点形: ENDPT（K3325）の master equation ME を q0 | 2X（奇 q0 版
-  q0 | X の緩和）へ拡張するのが自然な攻め口。
+- ~~8 端点形: ENDPT（K3325）の master equation ME を q0 | 2X（奇 q0 版
+  q0 | X の緩和）へ拡張するのが自然な攻め口。~~ → **K3329 で解決**
+  （ME-EVEN・EQ-LOW-ENDPT・全称排除）。
 - q0=4 の 4 形: EQ-4 構造（k = 非軸ペア数・各ペアちょうど 1 点寄与・
   x = (±o + w0x)/4・y = e/4）で直接計算可能な見込み。
 - q0=6 の 1 形 (−3,3,0): 弦方程式 w0x = 6x_p − y_p² + y_r² + 9 の
   mod 論証で閉じる可能性。
+- 5 形が落ちれば EQ-LOW（偶 q0 帯で D ≥ 4）が全称定理になる。
 
 ## エピステミック状態
 
 L-ABSID・EQ-GAP2・EQ-CONF・EQ-LEQ5・EQ-LOW-SPACE は全称・初等証明
-（決定的機械確認付き）。EQ-LOW 自体は未証明の予想で 13 形の open core
-の排除と同値（census は M ≤ 2e7 の有限観測で証明の代替ではない）。
-11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
-（repo checkout なし・慣例開示）。
+（決定的機械確認付き）。EQ-LOW 自体は未証明の予想で、オープンコアは
+K3329 により 13 形 → 5 kernel 形（4 形@q0=4 + 1 形@q0=6）に純化済み。
+EQ-LOW はこの 5 形の排除と同値（census は M ≤ 2e7 の有限観測で証明の
+代替ではない）。11×11 空盤は UNKNOWN 不変・verdicts 不消費・
+check.py/build.py 未実施（repo checkout なし・慣例開示）。
