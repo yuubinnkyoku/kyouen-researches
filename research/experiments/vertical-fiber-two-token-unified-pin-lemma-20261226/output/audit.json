@@ -1,0 +1,40 @@
+{
+  "item": "K3492",
+  "what": "even-y body pin d-range restrictions are vacuous; unified pin rule for both parities",
+  "date": "2026-12-26",
+  "environment": "lightweight (no native Python/Node); TypeScript sandbox execution; node port not natively executed at publication time",
+  "hand_proof": {
+    "claim": "For even Y, every d satisfying the pin condition ((d+3Y)%4==0 z-odd / ==2 z-even, op=(d+3Y)/2 in [Y+1,2Y]) automatically lies in the published even-y restriction ranges (z-odd d in [-Y+4,Y], z-even d in [-Y+2,Y-2]); hence the restrictions remove nothing.",
+    "z_odd": "class d≡Y (mod 4); op-range gives d in [-Y+2,Y]. d=-Y+2 is in the class iff 2Y≡2 (mod 4) iff Y odd: false for even Y, so in-range class members start at -Y+4. Upper: d=Y is in class; d=Y+4 gives op=2Y+2>2Y. So pins ⊆ [-Y+4,Y].",
+    "z_even": "class d≡Y+2 (mod 4). d=-Y+2 is in the class iff -2Y≡0 (mod 4): true for even Y, and the restriction is d>=-Y+2 (inclusive) so allowed. Upper: d=Y not in class (differs by 2); largest class member <=Y is Y-2; d=Y+2 gives op=2Y+1>2Y. So pins ⊆ [-Y+2,Y-2].",
+    "odd_y": "the odd-y body already uses the unified form (no d restriction); the class/op-range arithmetic is identical. So the pin rule is literally identical in form for both parities.",
+    "status": "elementary hand proof (mod-4 arithmetic); no computation needed for the equivalence itself"
+  },
+  "machine_confirmation": {
+    "body": "y=26 even-y body with the two pin d-range restrictions DELETED (unified form)",
+    "box1": {
+      "z": "0..14",
+      "x": "26..40",
+      "R_max": "x+z+50",
+      "points": 20475,
+      "engine_bad": 0
+    },
+    "box2": {
+      "z": "15..30",
+      "x": "26..46",
+      "R_max": "x+z+40",
+      "points": 33432,
+      "engine_bad": 0
+    },
+    "targeted_scan": {
+      "points": 323,
+      "note": "boundary-row windows (d=-Y+2 z-odd, d=Y z-even, R windows around the would-be pin offsets): both forms agree with the engine on all points; as the proof predicts these rows are non-pin for Y=26 (class mismatch), so the scan is consistent-with-but-not-decisive; the decisive evidence is the hand proof plus the full box runs"
+    }
+  },
+  "significance": "K3490's body_difference_note (pin d-range asymmetry as a proof obstacle) is superseded: the asymmetry is cosmetic. The two bodies of the general-y conjecture share a literally identical pin rule: (d+3Y)≡0 (z-odd)/≡2 (z-even) (mod 4), op=(d+3Y)/2 in [Y+1,2Y], R=z+op. This simplifies the K3490 proof strategy (one pin case instead of two).",
+  "caveats": [
+    "the lemma is about the T-side pin rule only; other body differences (band/tail parity structure) remain as published",
+    "machine confirmation is TS-sandbox only",
+    "11x11 root remains UNKNOWN; verdicts not consumed, adoption-pending"
+  ]
+}
