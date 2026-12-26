@@ -1,6 +1,8 @@
-# sharedsource: SHARED-SOURCE — Q|M 付値三分法・R ≥ 2R(Q)・shared 素数の Q/W 起源分類・R ≥ 4R(Q) 有限法則・h≤99999 census
+# sharedsource: SHARED-SOURCE — Q|M 付値三分法・R ≥ 2R(Q)・shared 素数の Q/W 起源分類・R ≥ 4R(Q) 有限法則・NO-QQ・r₁r₂ ≥ 4・h≤99999 census
 
-- 日時: 2026-12-26 1545Z（fastlane セッション・K3470）
+- 日時: 2026-12-26 1545Z（fastlane セッション・K3470）+
+  **1630Z 追加**: Q-PARAM / NO-QQ / 系 6.1 (r₁r₂ ≥ 4) / 定理 8
+  （R ≥ 4R(Q) 危険ケース完全分類）と qparam-check.js・qparam-eq.js。
 - 前段: K3469（RICHNESS-FLOOR）。本 kit は K3469 未解決 (1)
   shared-split での R ≥ 16 に直接攻撃する。
 - 入力: 出版済み richfloor-1500z-20261226/scripts/ の
@@ -59,8 +61,47 @@
    v = (Q/d)q, d | Q, d² < Q < dq）の合同系は
    (2h²+4h+1)² + 4(h+1)² = W·Q という恒等式より q | W·Q に帰着し
    自動充足 — W-source 代数そのものであり初等合同式では排除不可。
-   排除には指数構造（v_q(u) = v_q(v) = 1・他に新素数なし・boost なし）
-   が必要。
+   **1630Z: この危険ケースは NO-QQ（結果 9）で全称排除された。**
+
+## 1630Z 追加結果（証明は K3470 本文・定理 6–8）
+
+9. **Q-PARAM（全称・証明済み）**: F = cd（c | k, d | Q,
+   gcd(c,d) = 1）と一意に書け、恒等式
+   u = d·q₀（q₀ = c²d−2kc+Q/d ≥ 2）、
+   v = (Q/d)·q₁（q₁ = (k²/c²)(Q/d)−2k²/c+d ≥ 2）、
+   **M = Q·q₀·q₁** が成り立つ（q₀ ≥ 2 は u > Q ≥ d、
+   q₁ ≥ 2 は v > Q ≥ Q/d から）。
+10. **NO-QQ（全称・証明済み）**: どの素数 q についても
+    M ≠ Q·q²。M = Q·q² なら q₀ = q₁ = q ⟹ q | u ∧ q | v ⟹
+    t ≡ ±b (mod q)。M の二平方和表示 A₁² + (2hy₁)²
+    （A₁ = tb+h²）と B₁² + (2hy₂)²（B₁ = tb−h²）で
+    q | y₁（または y₂）から q² | A₁²（B₁²）⟹ A₁'² + 4h²y₁'² = Q、
+    4h² > Q（h ≥ 2）で矛盾。**危険ケース M = Q·q² の完全排除。**
+11. **r₁ ≥ 4・r₂ ≥ 4（全称・証明済み、K3469 未解決 (2) の解決）**:
+    u = p² ⟺ q₀ = d は判別式 Q − c²h² < 0（c ≥ 2）で実解なし、
+    v = p² ⟺ q₁ = Q/d は判別式 c²(Qc² − k²h²) < 0（c ≤ k/2）
+    で実解なし。u, v はともに 2 つの ≥2 因子の積なので
+    素数でも素数平方でもない ⟹ r₁, r₂ ≥ 4。
+12. **R-GE-4RQ-REDUCTION（全称・証明済み）**: R(M) < 4R(Q) なら
+    (D1) u, v とも Q-smooth かつ boost 積 B < 4、
+    (D2) Q 外素数 q ただ一つ・v_q(M) = 1・B < 2、
+    (D3) Q 外素数 q ただ一つ・v_q(M) = 2・B < 4/3、のいずれか。
+    v-new 補題で D1・D2v・D3(2,0) が一挙に排除され、残るは
+    D2u / D3x02（u-smooth 依存）と D3x11（shared 単一新素数）。
+
+## qparam census（qparam-check.js、h ≤ 99999・312176 候補）
+
+- 恒等式 M = Q·q₀·q₁・q₀, q₁ ≥ 2・F = cd・c | k・d | Q・
+  gcd(c,d) = 1・q₀ ≠ d・q₁ ≠ Q/d: **違反 0**。
+- q₀ = q₁: **0 件**（NO-QQ 機械確認）。q₀ Q-smooth: **8 件**
+  （uNew1 と完全一致、**すべて c = 2**）。q₁ Q-smooth: **0 件**
+  （v-new 独立実装で再確認）。
+- 危険クラス D1 / D2u / D2v / D3x02 / D3x11: **すべて 0 件**。
+  D3x11 の構造的前提（q₀ と q₁ の新素数部分が等しい）自体が 0 件。
+- min q₀ = 89、min q₁ = 169。
+- qparam-eq.js（window 外を含む全約数で q₀ = q₁ を探索、
+  25000 帯）: 解は h = 3, F = 10, c = 2, d = 5, q = 9 の 1 件のみ
+  （自明族 c² = k = 4, d² = Q = 25、F² = N で window が排除）。
 
 ## 検証チャンク（sharedsource-check.js HMIN HMAX OUT）
 
@@ -85,6 +126,8 @@ node scripts/sharedsource-check.js 30003 49999 outputs/ss-30003-49999.json
 node scripts/sharedsource-check.js 50003 69999 outputs/ss-50003-69999.json
 node scripts/sharedsource-check.js 70003 89999 outputs/ss-70003-89999.json
 node scripts/sharedsource-check.js 90003 99999 outputs/ss-90003-99999.json
+node scripts/qparam-check.js 3 99999 outputs/qp-99999.json
+node scripts/qparam-eq.js 3 99999 outputs/qe-99999.json
 ```
 
 ## ファイル
@@ -93,18 +136,26 @@ node scripts/sharedsource-check.js 90003 99999 outputs/ss-90003-99999.json
   biconditional・帯方程式・R ≥ R(Q)/2R(Q)・SHARED-SOURCE・dichotomy・
   W-coro・NO-INERT recheck・R ≥ 4R(Q)・u/v-new・boost 分類・
   shared-split 素剖検（R ≤ 28 全記録））
+- `scripts/qparam-check.js` — 1630Z 追加（Q-PARAM 恒等式・q₀/q₁ ≥ 2・
+  q₀ ≠ d・q₁ ≠ Q/d・q₀ = q₁・q₀/q₁ Q-smooth・危険クラス
+  D1/D2u/D2v/D3x02/D3x11 の census）
+- `scripts/qparam-eq.js` — 1630Z 追加（window 外を含む全約数での
+  q₀ = q₁ Diophantine 方程式の census）
 - `scripts/conic-class.js` / `scripts/lib-extra.js` /
   `scripts/ksmall-lib.js` — richfloor-1500z kit から無変更転用
   （blob sha1 照合済）
 - `outputs/ss-9999.json` … `outputs/ss-90003-99999.json` — 6 チャンク
   （各: viol・R(Q) 分布・R/RQ 比分布・boost 分類・shared 素剖検・
   min 記録・smallR 全件）
+- `outputs/qp-99999.json` / `outputs/qe-99999.json` — 1630Z 追加
+  （qparam census・全約数 q₀ = q₁ census）
 - `MANIFEST-sha256` — 全ファイルの sha256（MANIFEST 自身を除く）
 
 ## スコープと注意
 
 - BAND-EQ / Q-DIV-M / R-GE-2RQ / RQ-GE-3 / SHARED-SOURCE /
-  EXACT-ONE-OF / W-COROLLARY は**全称・初等証明付き**（K3470 本文）。
+  EXACT-ONE-OF / W-COROLLARY / Q-PARAM / NO-QQ / R12-GE-4 /
+  R-GE-4RQ-REDUCTION は**全称・初等証明付き**（K3470 本文）。
   機械検証は証明の転写ミスに対する独立検証であり、有限計算を
   全称の根拠にはしていない。
 - R ≥ 4R(Q)・v-new・boost 端のみ・R(Q) 分布は h ≤ 99999 全数による

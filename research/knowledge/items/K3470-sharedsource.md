@@ -1,6 +1,6 @@
 ---
 id: K3470
-title: "SHARED-SOURCE: Q|M の付値三分法 (Q-DIV-M)・R ≥ 2R(Q)・shared 素数の Q/W 起源分類・R(Q) ≥ 3・R ≥ 4R(Q) 有限法則・shared-split R ≥ 16 問題の構造的還元"
+title: "SHARED-SOURCE: Q|M の付値三分法 (Q-DIV-M)・R ≥ 2R(Q)・shared 素数の Q/W 起源分類・R(Q) ≥ 3・M = Q·q² 排除 (NO-QQ)・r₁r₂ ≥ 4 (Q-PARAM)・R ≥ 4R(Q) 有限法則と危険ケース完全分類・shared-split R ≥ 16 問題の構造的還元"
 kind: theorem
 status: proved
 topics:
@@ -17,12 +17,17 @@ aliases:
   - SHARED-SOURCE
   - EXACT-ONE-OF
   - W-COROLLARY
+  - Q-PARAM
+  - NO-QQ
+  - R12-GE-4
+  - R-GE-4RQ-REDUCTION
   - R-GE-4RQ-FINITE
 relations:
   - depends_on K3466
   - depends_on K3467
   - depends_on K3469
   - partially_answers K3469 unres shared-split-R16
+  - answers K3469 unres r1r2-ge-4
 artifacts:
   - research/experiments/sharedsource-1545z-20261226/
 scope:
@@ -37,6 +42,14 @@ evidence:
   - type: full-enumeration
     tool: sharedsource-check.js (finite laws h<=99999: R>=4R(Q) in 312176/312176, sharp at h=15 (non-shared, R=16=4*RQ) and h=119 (shared, R=20=4*RQ); R=2R(Q) 0 cases; v=b^2+h^2 always has a prime outside Q (0 exceptions); u=t^2+h^2 Q-smooth in 8 cases only; boosts only at phi-edges; R(Q)=2 in 0 candidates (RQ-GE-3), R(Q)=3 in 1 candidate (h=4059, Q=p^2, R=192); shared-split source anatomy: prime sources Q 83221 / W 17829, dichotomy Q-t+b 54765 / Q-t-b 28456 / Q-both 0 / W-t-b 17829, min shared R=20 (h=119, g=169), min shared R(Q)=3, W-source min R=48 (h=67))
     claims: [R-GE-4RQ-FINITE, V-NEW finite law, source anatomy]
+  - type: hand-proof
+    claims: [Q-PARAM, NO-QQ, R12-GE-4, R-GE-4RQ-REDUCTION]
+  - type: full-enumeration
+    tool: qparam-check.js (h≡3 mod 4, h<=99999: 312176 candidates, violations 0 for F=cd with c|k, d|Q, gcd(c,d)=1, u=d*q0, v=(Q/d)*q1, M=Q*q0*q1, q0>=2, q1>=2, q0!=d, q1!=Q/d; q0=q1 in 0 candidates (NO-QQ machine check); q0 Q-smooth in 8 (identical to the uNew1 census — cross-verification), all with c=2; q1 Q-smooth in 0 (v-new recheck, independent implementation); danger classes D1/D2u/D2v/D3x02/D3x11 all 0; min q0=89, min q1=169)
+    claims: [Q-PARAM machine check, NO-QQ machine check, R12-GE-4 machine check, danger-class census]
+  - type: full-enumeration
+    tool: qparam-eq.js (all divisors F of N with F>k, window conditions NOT applied, h≡3 mod 4, h<=99999, 25000 bands: the Diophantine equation q0=q1 has exactly 1 solution, h=3, F=10, c=2, d=5, q0=q1=9 — the trivial family c²=k=4, d²=Q=25 with F²=N, excluded by the window F²<N and gcd(F−1,h)>1)
+    claims: [q0=q1 divisor-space census]
 ---
 
 # SHARED-SOURCE: Q の整除構造と shared 素数の起源分類
@@ -192,6 +205,124 @@ p | g, p ∤ Q のとき p | t+b なら (i) より p | Q で矛盾。
 **shared 素数が Q の外（⟹ W の内）なら v_p(M) ≥ 2 なので
 R(M) ≥ 3·R(Q)。**
 
+## 定理 6: Q-PARAM（全称・証明済み）
+
+gcd(k,Q) = 1（Q = 2hk+1）と F | N = kQ より、F は
+**F = c·d**（c | k, d | Q, gcd(c,d) = 1; d = F の Q-part、
+c = 2^{v₂(F)}·(F の奇数 k'-part)）と一意に書ける。
+このとき次の恒等式が成り立つ:
+
+- **u = t²+h² = d·q₀**、q₀ := c²d − 2kc + Q/d
+- **v = b²+h² = (Q/d)·q₁**、q₁ := (k²/c²)(Q/d) − 2k²/c + d
+- **M = uv = Q·q₀·q₁**
+- **q₀ ≥ 2 かつ q₁ ≥ 2**
+
+### 証明
+
+u = F²−2kF+Q = c²d²−2kcd+Q = d(c²d−2kc+Q/d)（d | Q）。
+G = kQ/F = (k/c)(Q/d)（c | k, d | Q）より
+v = G²−2kG+Q = (Q/d)·((k²/c²)(Q/d) − 2k²/c + d)。
+積は d·q₀·(Q/d)·q₁ = Q·q₀·q₁。
+
+q₀ ≥ 2: t > k（定理 2）より u > Q。d | Q（v_p(F) ≤ v_p(FG) = e）
+より d ≤ Q < u、よって q₀ = u/d > 1。
+q₁ ≥ 2: v > u > Q ≥ Q/d より q₁ = v·d/Q > d ≥ 1。∎
+
+### 系 6.1: r₁ ≥ 4・r₂ ≥ 4（全称・証明済み — K3469 未解決 (2) の解決）
+
+**r₁ = R(u) ≥ 4 かつ r₂ = R(v) ≥ 4。**
+（r₁ = 2 ⟺ u 素数、r₁ = 3 ⟺ u = p²。）
+
+### 証明
+
+u = d·q₀ で d ≥ 4（F ≥ 2k、c ≤ k/2 — v₂ window — より
+d = F/c ≥ 4）、q₀ ≥ 2。よって u は合成数（r₁ ≠ 2）。
+u = p² なら {d, q₀} = {p, p}（d ≥ 4 > 1、q₀ ≥ 2 > 1 で
+(1, p²), (p², 1) は除外）⟹ q₀ = d。
+q₀ = d ⟺ c²d − 2kc + Q/d = d ⟺ **(c²−1)d² − 2kcd + Q = 0**（d 倍）。
+d の二次方程式の判別式は
+Δ/4 = k²c² − (c²−1)Q = c²(k²−Q) + Q = **Q − c²h²**。
+c ≥ 2（v₂(F) ≥ 1）より c²h² ≥ 4h² > 2h²+2h+1 = Q（h ≥ 2）
+⟹ Δ < 0 ⟹ 実解なし ⟹ u ≠ p²。よって r₁ ≥ 4。
+
+v = (Q/d)·q₁ で Q/d ≥ 2（d < Q: F² < N ⟹ c²d² < kQ ⟹
+d < √(kQ)/2 < Q）、q₁ ≥ 2 ⟹ v 合成数。v = p² なら
+Q/d = q₁ = p（Q/d = p² ⟹ q₁ = 1 は除外）。
+q₁ = Q/d ⟺ (k²/c²)(Q/d) − 2k²/c + d = Q/d ⟺
+**c²d² − 2k²cd + Q(k²−c²) = 0**（c²d 倍）。判別式は
+Δ/4 = k⁴c² − c²Q(k²−c²) = c²(Qc² − k²h²)。
+c ≤ k/2 より c²Q ≤ (k²/4)(2h²+2h+1) < k²h²（h ≥ 2）⟹ Δ < 0
+⟹ v ≠ p²。よって r₂ ≥ 4。∎
+
+## 定理 7: NO-QQ（全称・証明済み）
+
+**どの素数 q についても M ≠ Q·q²。**
+（危険ケース M = Q·q² の完全排除 — 下の還元で唯一の
+boost なし・単一新素数ケースだったもの。）
+
+### 証明
+
+M = Q·q² と仮定。定理 6 より M = Q·q₀·q₁、q₀, q₁ ≥ 2 なので
+q₀·q₁ = q² ⟹ q₀ = q₁ = q（q 素数）。よって q | u かつ q | v。
+u, v 奇（t, b 偶、h 奇）より q は奇素数（q = 2 なら M 奇で矛盾）。
+
+t² ≡ −h² ≡ b² (mod q) ⟹ t ≡ ±b (mod q)。
+
+M の二つの二平方和表示（y₁ = (b−t)/2 ≥ 1, y₂ = (t+b)/2 ≥ 1、
+b > t > 0 に注意）:
+
+- **M = A₁² + (2hy₁)²**、A₁ = tb+h²
+  （(tb+h²)² + h²(b−t)² = (t²+h²)(b²+h²)）
+- **M = B₁² + (2hy₂)²**、B₁ = tb−h²
+  （(tb−h²)² + h²(t+b)² = (t²+h²)(b²+h²)）
+
+(i) q | t−b = −2y₁ のとき: q | y₁。q² | M = Qq² かつ
+q² | (2hy₁)² より A₁² = M − (2hy₁)² は q² で割り切れる
+⟹ q | A₁。A₁ = qA₁', y₁ = qy₁' とおくと
+**A₁'² + 4h²y₁'² = Q**。y₁' ≥ 1 なら 4h²y₁'² ≥ 4h² > Q
+（h ≥ 2）で矛盾。y₁' = 0 なら y₁ = 0 ⟹ t = b だが
+F < G（F² < N = FG）より t < b で矛盾。
+
+(ii) q | t+b = 2y₂ のとき: 同様に q | y₂、q² | B₁² ⟹ q | B₁、
+B₁ = qB₁', y₂ = qy₂' として **B₁'² + 4h²y₂'² = Q**。
+y₂' ≥ 1 なら同じサイズ矛盾、y₂' = 0 なら t+b = 0 で矛盾
+（t, b > 0）。∎
+
+## 定理 8: R-GE-4RQ-REDUCTION（全称・証明済み）
+
+定理 2 の分解 R(M)/R(Q) = X·B（X = Q 外素数積、B = boost 積）
+に対し、**R(M) < 4R(Q) なら次のいずれかが成り立つ**:
+
+- **(D1)** X = 1（u, v とも Q-smooth）かつ B < 4
+- **(D2)** X = 2（Q 外素数は q ただ一つ、v_q(M) = 1）かつ B < 2。
+  このとき q ∈ q₀ xor q₁ で、もう一方は Q-smooth
+  （u-smooth 方向か v-smooth 方向のいずれか）。
+- **(D3)** X = 3（Q 外素数は q ただ一つ、v_q(M) = 2）かつ B < 4/3。
+  (v_q(q₀), v_q(q₁)) ∈ {(2,0), (0,2), (1,1)}。(2,0)/(0,2) は
+  もう一方が Q-smooth、(1,1) は q が shared。
+
+**NO-QQ は D3 の (1,1)・B = 1・両 Q-part なしのサブケース
+（M = Q·q²）を排除する。** また D1 と D2/D3 の v-smooth 方向は
+すべて「v = b²+h² が Q-smooth」を要求するので、v-new 補題
+（v は常に Q 外素因数を持つ、有限法則 312176/312176）の
+全称化により一挙に排除される。残るのは:
+
+- **(D2u)** u Q-smooth ∧ q₁ の新素数部分が素数 q¹ ∧ B < 2
+- **(D3x02)** u Q-smooth ∧ q₁ の新素数部分が q² ∧ B < 4/3
+- **(D3x11)** 単一 shared 新素数 q（v_q(M) = 2）∧ B < 4/3
+
+の 3 シナリオ（いずれも h ≤ 99999 で 0 件、下記 census）。
+
+### 証明
+
+X ≥ 4（Q 外素数が 2 個以上、または 1 個で v_q(M) ≥ 3）なら
+R(M)/R(Q) = X·B ≥ 4。X ≤ 3 は Q 外素数が q ただ一つで
+v_q(M) ∈ {0, 1, 2}。v_q(M) = 0 は X = 1（D1）、
+v_q(M) = 1 は X = 2（D2）、v_q(M) = 2 は X = 3（D3）。
+q₀·q₁ = M/Q なので v_q(M) = v_q(q₀)+v_q(q₁) であり、
+指数の分配として (D2) では (1,0)/(0,1)、(D3) では
+(2,0)/(1,1)/(0,2) のみ可能。∎
+
 ## 有限法則（h ≤ 99999、312176 候補の全数列挙）
 
 - **R ≥ 4R(Q) everywhere**（違反 0）。sharp: h = 15（非 shared、
@@ -214,6 +345,24 @@ R(M) ≥ 3·R(Q)。**
   （h = 67, F = 442, t = 374, b = 1334, RQ = 4）。
 - **R(Q) = 2 は 0 件**（定理 3 の機械確認）、**R(Q) = 3 は 1 件のみ**
   （h = 4059）。R(Q) ≥ 4 は 312175/312176。
+- **Q-PARAM 恒等式**（qparam-check.js、独立実装）: F = cd
+  （c | k, d | Q, gcd(c,d) = 1）・u = d·q₀・v = (Q/d)·q₁・
+  M = Q·q₀·q₁・q₀ ≥ 2・q₁ ≥ 2・q₀ ≠ d・q₁ ≠ Q/d:
+  **312176 候補すべてで違反 0**（定理 6・系 6.1 の機械確認）。
+  min q₀ = 89、min q₁ = 169。
+- **q₀ = q₁ は 0 件**（NO-QQ の機械確認）。さらに
+  qparam-eq.js で window 条件を外した全約数探索（F | N, F > k、
+  25000 帯）でも解は h = 3, F = 10, c = 2, d = 5, q₀ = q₁ = 9 の
+  1 件のみ — これは自明族 c² = k = 4, d² = Q = 25（F² = N）で、
+  window の F² < N と gcd(F−1,h) = 1 の両方で排除される。
+- **q₀ Q-smooth（⟺ u Q-smooth）は 8 件**（uNew1 census と
+  完全一致 — 相互検証）。**8 件すべて c = 2**（F = 2d、
+  v₂(F) = 1 かつ F の奇数部分がすべて Q に含まれる）。
+  q₁ Q-smooth（⟺ v Q-smooth）は **0 件**（v-new の独立実装による
+  再確認）。
+- **危険クラス D1 / D2u / D2v / D3x02 / D3x11 はすべて 0 件**
+  （定理 8 の機械確認）。D3x11 の構造的前提（q₀ と q₁ の
+  新素数部分が等しい）自体が 0 件。
 
 ## shared-split R ≥ 16 問題の構造的還元
 
@@ -232,22 +381,34 @@ u = dq, v = (Q/d)q（d | Q, d² < Q < dq）。
 **q | W·Q に帰着し自動的に充足される**（(2h²+4h+1)² + 4(h+1)² =
 W·Q という恒等式による）— すなわち W-source shared 素数の
 代数そのものであり、初等合同式では排除できない。
-排除には指数構造（v_q(u) = v_q(v) = 1・他に新素数なし・
-boost なし・d | Q の割り当て）が必要。
+**この危険ケースは定理 7 (NO-QQ) により全称的に排除された。**
+排除に用いたのはまさに予言通り指数構造（A₁/B₁ 二平方和表示で
+q² | A₁²（または B₁²）から A₁'² + 4h²y₁'² = Q を導き、
+4h² > Q のサイズ比較で矛盾させる）。
+
+これにより R ≥ 4R(Q) の全称化は定理 8 の 3 シナリオ
+（D2u / D3x02 / D3x11）の排除に還元され、うち D2u/D3x02 は
+u Q-smooth を、D1・D2v・D3 の (2,0) 側は v Q-smooth を要求する。
 
 ## 未解決
 
-1. **R ≥ 4R(Q) の全称証明**（上記の還元の主柱）。
-   v-new 補題（v は常に Q 外素因数を持つ）の全称化が一つの路。
+1. **R ≥ 4R(Q) の全称証明**（還元の主柱）。定理 8 により
+   (i) v-new 補題の全称化（D1・D2v・D3(2,0) を一挙に排除）、
+   (ii) D2u/D3x02 の排除（u Q-smooth ⟹ c = 2 という
+   有限パターン 8/8 の全称化が一つの路）、
+   (iii) D3x11 の排除（単一 shared 新素数 q・v_q(M) = 2・
+   B < 4/3）、の 3 点に還元。いずれも h ≤ 99999 で 0 件。
 2. **Q = p² 帯での R ≥ 16**。
-3. **u の Q-smooth 8 件の構造**（boost 型のみか、無限にあるか）。
-4. （K3469 から継続）r₁ ≥ 4、失敗 ⟹ R ≥ 32、EXCESS-BEYOND 全称化。
+3. **u の Q-smooth 8 件の構造**: すべて c = 2（F = 2d）。
+   「u Q-smooth ⟹ c = 2」は全称か（8/8）。
+4. （K3469 から継続）失敗 ⟹ R ≥ 32、EXCESS-BEYOND 全称化。
+   ~~r₁ ≥ 4 / r₂ ≥ 4~~ は系 6.1 として解決済み。
 
 ## スコープと注意
 
-- 補題 1・定理 1–5 は Family A・j=1・h ≡ 3 mod 4 での全称・初等証明付き。
-  機械検証（sharedsource-check.js、312176 候補・違反 0）は証明の
-  転写ミスに対する独立検証であり、有限計算を全称の根拠にはしていない。
+- 補題 1・定理 1–8 は Family A・j=1・h ≡ 3 mod 4 での全称・初等証明付き。
+  機械検証（sharedsource-check.js・qparam-check.js、312176 候補・違反 0）は
+  証明の転写ミスに対する独立検証であり、有限計算を全称の根拠にはしていない。
 - R ≥ 4R(Q)・v-new・boost 端のみ・Q-both 0 などの有限法則は
   h ≤ 99999 全数による強い有限証拠であって全称ではない
   （ただし Q-both 0 と W-source ⟹ t−b は系 4.1/4.2 として全称証明済み）。
