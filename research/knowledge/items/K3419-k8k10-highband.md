@@ -1,6 +1,6 @@
 ---
 id: K3419
-title: "KERNEL-DMIN（全称・初等証明: q0=2h の kernel 側は D ≥ h・EQ-GAP2-GEN の系）+ HIGHBAND-CENSUS（q0∈{12,14,16,18,20,22,24}・M≤10⁹・2,190,868 k3クラス）+ KERNEL-DMIN-SHARP（minKerD=h が h∈{6..12} の全7帯で達成・全 witness が GAP-FAM 族インスタンスで形状 (−h,h,0)・D=−z=h。h∈{4,5} を含めると h∈{4..12} の9帯で sharp）+ EQ-LEQ5-GEN の機械確認（高帯域 kernel D≤5 は 0 件）+ 予想 KERNEL-DMIN-EQ・KERNEL-Q6-D4（(−3,3,0)@6 不実現）"
+title: "KERNEL-DMIN（全称・初等証明: q0=2h の kernel 側は D ≥ h・EQ-GAP2-GEN の系）+ HIGHBAND-CENSUS（q0∈{12,14,16,18,20,22,24}・M≤10⁹・2,190,868 k3クラス）+ KERNEL-DMIN-SHARP（minKerD=h が h∈{6..12} の全7帯で達成・全 witness が GAP-FAM 族インスタンスで形状 (−h,h,0)・D=−z=h。h∈{4,5} を含めると h∈{4..12} の9帯で sharp）+ EQ-LEQ5-GEN の機械確認（高帯域 kernel D≤5 は 0 件）+ 予想 KERNEL-DMIN-EQ（KERNEL-Q6-D4 は K3421 で全称証明済み・(−3,3,0)@6 不可能）"
 kind: computation
 status: computed
 topics:
@@ -16,7 +16,7 @@ aliases:
 - HIGHBAND-CENSUS (finite computation): focused census of all M <= 10^9 at q0 in {12, 14, 16, 18, 20, 22, 24} (h in {6..12}), 2,190,868 k=3 classes (q0=12: 453,750, 14: 577,114, 16: 548,908, 18: 207,066, 20: 117,380, 22: 203,164, 24: 83,486). Results: minD = minKerD = h at ALL 7 bands (the global minimum D is kernel-side; endpoint D <= 5 is 0 at all 7 bands); kernel D <= 5 is 0 at all 7 bands (machine confirmation of K3418 EQ-LEQ5-GEN: no kernel D <= 5 at q0 >= 12); idfail = xgapFail = modFail = 0 over all 2,190,868 classes (EQ-GAP2-GEN and EQ-MOD2Q0 cross-validated at 7 new bands); kernel D <= 15 roster: 176 classes, ALL with Dy = 0 and Dx = 0 mod h (same pattern as the low bands in K3418).
 - KERNEL-DMIN-SHARP (witness-proved existence, finite): minKerD = h is ACHIEVED at every h in {6..12}: M = 83,190,025 @q0=12 shape (-6,6,0) D=6, M = 210,983,425 @14 (-7,7,0) D=7, M = 42,079,297 @16 (-8,8,0) D=8, M = 12,855,961 @18 (-9,9,0) D=9, M = 9,965,009 @20 (-10,10,0) D=10, M = 3,985,865 @22 (-11,11,0) D=11, M = 126,926,785 @24 (-12,12,0) D=12; each x 2 mirror classes. All witnesses are GAP-FAM family instances M = (t^2+h^2)(b^2+h^2) with (t,b) = (13,637), (36,396), (25,247), (50,70), (33,91), (18,94), (49,223) respectively, with D = -z = Dx = h, Dy = 0. Combined with K3418's h=4 (M=166225) and h=5 (M=331409) witnesses, minKerD = h holds for ALL h in {4,...,12} (9 bands, M <= 10^9): the KERNEL-DMIN bound is sharp for h >= 4 in the census range. In contrast h = 2 (q0=4) has minKerD = 11 and h = 3 (q0=6) has minKerD = 4: the D = h shapes (-2,2,0)@4 and (-3,3,0)@6 (K3328 D <= 3 open-core kernel forms) are unrealized up to M = 10^9 (50x extension of the K3341 2e7 census).
 - KERNEL-DMIN-EQ (conjecture, OPEN): for every h >= 4 there exists a kernel-side k = 3 class with D = h. Witnessed for h in {4..12}; h >= 13 unexplored.
-- KERNEL-Q6-D4 (conjecture, OPEN): every q0 = 6 kernel-side k = 3 class has D >= 4, i.e. the open-core shape (-3,3,0) with D = 3 is impossible at q0 = 6. Evidence: 0 realizations among 1,049,154 k=3 classes at M <= 10^9 (K3418 census). Strengthens KERNEL-DMIN (D >= 3) at q0 = 6.
+- KERNEL-Q6-D4 (PROVED in K3421, universal): every q0 = 6 kernel-side k = 3 class has D >= 4, i.e. the open-core shape (-3,3,0) with D = 3 is impossible at q0 = 6 (any M). Conjectured here on the evidence of 0 realizations among 1,049,154 k=3 classes at M <= 10^9 (K3418 census); proved in K3421 by the R1-R7 reduction to three difference-of-squares equations with exactly 5 candidate triples, all of class size k >= 4. Strengthens KERNEL-DMIN (D >= 3) at q0 = 6, sharply (minKerD = 4 achieved).
 relations:
 - type: depends_on
   target: K3418
@@ -33,6 +33,9 @@ relations:
 - type: related
   target: K3341
   note: 2e7 census を高帯域に拡張。決定性・回帰手法は同一
+- type: related
+  target: K3421
+  note: 予想 KERNEL-Q6-D4 は K3421 で全称証明（平方差帰着 R1–R7・候補 5 組はすべて k ≥ 4）。本 item の conjecture 行は proved に更新済み
 artifacts:
 - path: research/experiments/k8k10-hb-0905z-20261226/README.md
   role: experiment-report
@@ -46,7 +49,7 @@ artifacts:
 - path: research/experiments/k8k10-hb-0905z-20261226/MANIFEST-sha256
   role: manifest
   note: 上記ファイルの sha256
-scope: KERNEL-DMIN は手証明（全称・初等・K3418 の系）。HIGHBAND-CENSUS・KERNEL-DMIN-SHARP は有限計算（M ≤ 10⁹・witness は存在命題として証明済み）。sharpness の h ≥ 13 への外挿・3 予想（KERNEL-DMIN-EQ・KERNEL-Q6-D4・KERNEL-Q4-D11 強化）は全称主張しない。決定性は別 cwd 再実行で byte-identical（elapsedSec 除外）。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+scope: KERNEL-DMIN は手証明（全称・初等・K3418 の系）。HIGHBAND-CENSUS・KERNEL-DMIN-SHARP は有限計算（M ≤ 10⁹・witness は存在命題として証明済み）。sharpness の h ≥ 13 への外挿・2 予想（KERNEL-DMIN-EQ・KERNEL-Q4-D11 強化）は全称主張しない（予想 KERNEL-Q6-D4 は K3421 で全称証明済み）。決定性は別 cwd 再実行で byte-identical（elapsedSec 除外）。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
 evidence: 手証明 1 本（KERNEL-DMIN）+ 高帯域 1e9 census（2,190,868 k=3 クラス・minD=minKerD=h が 7 帯で一致・kernel D≤5 は 0 件・全 law 検査 0 違反）+ minKerD=h witness 7 本（全 GAP-FAM 族内・D=−z=Dx=h）+ 決定性（byte-identical）
 ---
 
@@ -64,7 +67,8 @@ minKerD = h は h ∈ {4,…,12} の 9 帯で成立する。
 
 一方 h = 2, 3 では D = h は達成されない（minKerD = 11, 4）。
 D = h の形状は K3328 の D ≤ 3 open core kernel 形
-（(−2,2,0)@4・(−3,3,0)@6）と一致し、M ≤ 10⁹ で不実現。
+（(−2,2,0)@4・(−3,3,0)@6）と一致し、M ≤ 10⁹ で不実現
+（(−3,3,0)@6 の全称不可能性は K3421 で確定済み）。
 
 ## KERNEL-DMIN の証明
 
@@ -89,5 +93,5 @@ EQ-GAP2-GEN より kernel 側 Dx ≥ h。∎
 ## 未解決（次課題）
 
 - KERNEL-DMIN-EQ（h ≥ 13 での D = h witness 探索・または一般構成）。
-- KERNEL-Q6-D4（(−3,3,0)@6 の不可能性）の構造証明。
+- KERNEL-Q6-D4（(−3,3,0)@6 の不可能性）: K3421 で全称証明（帰着 R1–R7 + 平方差有限列挙・候補 5 組はすべて k ≥ 4）。
 - 高帯域 kernel D ≤ 15 名簿の M 因数分解パターンの理論化。
