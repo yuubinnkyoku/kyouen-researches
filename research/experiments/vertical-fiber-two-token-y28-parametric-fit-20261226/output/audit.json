@@ -1,0 +1,66 @@
+{
+  "item": "K3493",
+  "what": "2-token residual game H(R;(x,28);z) closed-form fit cand28 (even-y body Y=28)",
+  "date": "2026-12-26",
+  "environment": "lightweight (no native Python/Node); TypeScript sandbox execution; cand28.js is a node port, not natively executed at publication time",
+  "discovery": "PREDICTION-TESTED fit #2 (after y=27/K3491): the general-y conjecture (K3490) fixes the body in advance (even-y body Y=28, B-child = cand27); the full battery was run without any y=28-specific exploration and passed with bad 0. No pre-declared battery for the full run (honest record); the body was fixed in advance by the conjecture.",
+  "engine_vs_cand28_total_points": 62046,
+  "battery": {
+    "box1": {
+      "z": "0..14",
+      "x": "28..40",
+      "R_max": "x+z+50",
+      "points": 17940,
+      "engine_bad": 0,
+      "identity_bad": 0,
+      "identity_points": 17940,
+      "tail_points": 4290,
+      "tail_bad": 0
+    },
+    "box2": {
+      "z": "15..30",
+      "x": "28..46",
+      "R_max": "x+z+40",
+      "points": 30552,
+      "bad": 0
+    },
+    "box3": {
+      "z": "53..64",
+      "x": "28..35",
+      "R_max": "x+z+30",
+      "points": 11616,
+      "bad": 0,
+      "merge_points": 4428,
+      "merge_bad": 0,
+      "merge_rule": "x<=z-29 -> single_token(x+28,z,R)",
+      "split_note": "box3a z=53..58 (5664 pts, merge 351) + box3b z=59..64 (5952 pts, merge 4077); merge single_token needs a<=63 hence engine memo AS=64"
+    },
+    "far_lcg": {
+      "seed": 20261238,
+      "draws": 2000,
+      "points": 1938,
+      "bad": 0,
+      "skipped_R_gt_150": 62,
+      "tail_points": 625,
+      "tail_bad": 0,
+      "modes": "mode0 R=1+nxt(x+z+26), mode1 R=x+z+26+-3, mode2 R=1+nxt(150), mode3 R=x+z+26+nxt(50); z=nxt(61), x=28+nxt(27); engine memo AS=55 (x<=54)"
+    }
+  },
+  "opts28": "A=(x==28 ? cand27(z,28,R-1) : cand28(z,x-1,R-1)); B=cand27(z,x,R-1); C=1 xor cand28(z-1,x,R-1); x=28: A confluences to cand27(z,28,R-1) (sort(27,28)=(28,27))",
+  "tail_assert": "R>=x+z+29 -> value (x+28) mod 2, checked 4915 points bad 0 (4290 box1 + 625 far LCG)",
+  "pin_mod4": "y=28: z odd d≡0 (mod 4), z even d≡2 (mod 4); follows the K3490 uniform rule d≡Y/d≡Y+2 (mod 4); the even-y d-range restrictions are vacuous per K3492",
+  "fit_chain": "y=28 B-child = cand27 (K3491) -> fit-on-fit dependency level 5 (28 -> 27 -> 26 -> 25 -> 24 -> published cand23)",
+  "totals": {
+    "engine_vs_cand28": 62046,
+    "identity": 17940,
+    "merge_single_token": 4428,
+    "tail": 4915,
+    "all_bad": 0
+  },
+  "caveats": [
+    "fit-level (observed); universal claim over all z,x,R NOT proved",
+    "TS sandbox only; node port not natively executed",
+    "no machine-translation byte-identity check (native task)",
+    "standard 11x11 empty-board two-stone root is out of scope and remains UNKNOWN; verdicts not consumed, adoption-pending"
+  ]
+}
