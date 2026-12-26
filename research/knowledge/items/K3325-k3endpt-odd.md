@@ -1,6 +1,6 @@
 ---
 id: K3325
-title: "D_x = 0 端点形 bad config の全称排除（ENDPT）と奇数帯 K3-RED 不等式の完成（K3-RED-ODD）: 主方程式 ME: d·[X·D_y + g·(X−z)] = X·[D_y·(D_y+X−z) − g₁g₂]（d = |y_p−y_q|、g は Case A で g₁・Case B 鏡映で g₂）と必要条件群（C1: D_y ≤ g・C3: D_y−d ≤ g'・CONC: dg < D_yX 厳密・パリティ d ≡ X−z・中心 c = frac(X/2 + d(X−z)/(2X)) の分母 = q0・XGAP: q0 | g₁,g₂）により、K3-RED 残課題の最後の奇数帯ブロック B1 (z=4, D_x=0, D_y 1..4)・B2 (z=2, D_x=0, D_y 1..3)・B3 (z=−2, D_x=0, D_y=1) が全称排除される。キー不等式 (g₁−D_y)(g₂−D_y) ≤ D_y(2D_y−z) が候補空間を有界族（g ≤ D_y+K ≤ 20・機械全数閉包・q0 フィルタなしスーパーセット 8.0M ペア 0 サバイバー）と非有界族 F1/F2/F3（g = 3 側・閉形式で d 非整数封印）に純化し、(4,1),(4,2),(2,1) は不等式即死・(−2,1) は (3,3) ⟹ d=0 ⟹ c=0・(2,2) は d=3/4 ∉ ℤ と c=1/2 ⟹ q0=2 偶。K3320 RED-BAD・K3321 (3,0)・K3322 XGAP・K3324 (3,1) との合わせ技で**奇数帯 k=3 type d 類の D ≥ 6（K3-RED 不等式）が全称成立**。残る未証明は偶数帯（q0 偶・XGAP 不適用・minD 10 観測）のみ"
+title: "D_x = 0 端点形 bad config の全称排除（ENDPT）と奇数帯 K3-RED 不等式の完成（K3-RED-ODD）: 主方程式 ME: d·[X·D_y + g·(X−z)] = X·[D_y·(D_y+X−z) − g₁g₂]（d = |y_p−y_q|、g は Case A で g₁・Case B 鏡映で g₂）と必要条件群（C1: D_y ≤ g・C3: D_y−d ≤ g'・CONC: dg < D_yX 厳密・パリティ d ≡ X−z・中心 c = frac(X/2 + d(X−z)/(2X)) の分母 = q0・XGAP: q0 | g₁,g₂）により、K3-RED 残課題の最後の奇数帯ブロック B1 (z=4, D_x=0, D_y 1..4)・B2 (z=2, D_x=0, D_y 1..3)・B3 (z=−2, D_x=0, D_y=1) が全称排除される。キー不等式 (g₁−D_y)(g₂−D_y) ≤ D_y(2D_y−z) が候補空間を有界族（g ≤ D_y+K ≤ 20・機械全数閉包・q0 フィルタなしスーパーセット 8.0M ペア 0 サバイバー）と非有界族 F1/F2/F3（g = 3 側・閉形式で d 非整数封印）に純化し、(4,1),(4,2),(2,1) は不等式即死・(−2,1) は (3,3) ⟹ d=0 ⟹ c=0・(2,2) は d=3/4 ∉ ℤ と c=1/2 ⟹ q0=2 偶。K3320 RED-BAD・K3321 (3,0)・K3322 XGAP・K3324 (3,1) との合わせ技で**奇数帯 k=3 type d 類の D ≥ 6（K3-RED 不等式）が全称成立**。残る未解決は M 偶 & q0 奇帯（カーネル形・minD 10 観測）と偶数 q0 帯（K3326 で否認）"
 kind: proposition
 status: proved
 topics:
@@ -12,7 +12,7 @@ topics:
 - chord-equation
 aliases:
 - ENDPT (proved, universal): for odd-band k=3 type d classes, no bad config with D_x = 0 exists. Setup: D_x = 0 forces p = x-max, q = x-min, r strictly between (x-coordinates pairwise distinct on the upper arc); L-CONC gives y_r > min(y_p,y_q) hence D_y = y_r - min(y_p,y_q) >= 1 and z = X - (y_p+y_q); write g1 = x_r - x_min, g2 = x_max - x_r, X = g1+g2. MASTER EQUATION (Case A, y_p >= y_q, d = y_p - y_q >= 0): the center (c,0) lies on the perpendicular bisector of chord qp, c - x_min = X/2 + d(X-z)/(2X); requiring r on the same circle and eliminating the radius gives ME-A: d*[X*D_y + g1*(X-z)] = X*[D_y*(D_y+X-z) - g1*g2]. Case B (y_q > y_p) is the mirror x -> -x of Case A with (g1,g2) swapped (z, D_y, X invariant). Necessary conditions N1-N5: N1 ME; N2 parity d = X-z mod 2, y_low = (X-z-d)/2 >= 1, d <= X; N3 C1 (u_q <= u_r) D_y <= g_case, C3 (v_p >= v_r) D_y - d <= g_other; N4 CONC (arc strictly above chord) d*g_case < D_y*X; N5 center c = frac(X/2 + d(X-z)/(2X)) in (0,1) with denom(c) = q0 odd >= 3 and q0 | g1, g2 (XGAP). Key inequality (d >= 0): D_y*(D_y+X-z) >= g1*g2, equivalently (g1-D_y)(g2-D_y) <= D_y*(2D_y-z) =: K. Case analysis with g1,g2 >= q0 >= 3: (4,1),(4,2),(2,1) die immediately (factors >= 2 resp. >= 1 vs K in {-2,0,0}); (-2,1): K=4 forces (g1,g2)=(3,3), ME gives d=0, c = frac(3) = 0 not in (0,1); (2,2): K=4 forces {(3,3),(3,6),(6,3)}: d=3/4 non-integer, or d=0 giving c=1/2 hence q0=2 even; (2,3),(4,3),(4,4): bounded part (g <= D_y + K <= 20) closed by exhaustive machine check over the SUPERSET without the q0 filter (all (g1,g2) >= 3 satisfying the key inequality, GMAX = 1e6, 8,000,086 pairs, 40 ME-integer candidates all dying on parity / c=0 / non-integer d, 0 survivors), unbounded families (g = 3 side, the only g <= D_y possible since q0 | g, q0 odd >= 3, D_y <= 4) sealed in closed form: F1 (D_y=3, g_case=3): d = X(6-z)/(2X-z) = 2+2/(X-1) in (2,2.4] for z=2 resp. 1+2/(X-2) in (1,1.5] for z=4, X >= 6, never an integer; F2 (D_y=3, g_other=3, g_case=3h >= 6): d = 3X(6-z)/[3X+g_case(X-z)], d >= 1 forces g_case <= 10 (z=2, explicit 36/23, 8/7) resp. <= 5.6 (z=4, none), otherwise 0 < d < 1; F3 (D_y=4, g_other=3, g_case=3h >= 6): d = (g1+3)(g1+12)/[4(g1+3)+g1(g1-1)], 1 < d < 2 for g1 >= 12, explicit 27/11, 21/10 for g1 in {6,9}; D_y=4 with g_case=3 dies on C1, g=4 impossible (no odd q0 >= 3 divides 4).
-- K3-RED-ODD (proved, via chain): combining ENDPT with K3320 (RED-BAD: D < 6 iff bad configs B1-B4 via L-PAR z even, L-Z0 z != 0, L-CONC (0,0) excluded, L-AUTO |z| >= 6 automatic), K3321 (B3/B4 (3,0) shapes), K3322 (XGAP: B4 all D_x in 1..4, B3 (1,·),(2,·), B2 (1,·), and all D_x >= 1 shapes for q0 >= 5), K3324 (B3 (3,1)), every bad shape of the odd band is excluded, hence D >= 6 for EVERY odd-band k=3 type d class. Remaining open: the even band only (q0 even, XGAP inapplicable since q0 | 2g does not give q0 | g, minD 10 observed).
+- K3-RED-ODD (proved, via chain): combining ENDPT with K3320 (RED-BAD: D < 6 iff bad configs B1-B4 via L-PAR z even, L-Z0 z != 0, L-CONC (0,0) excluded, L-AUTO |z| >= 6 automatic), K3321 (B3/B4 (3,0) shapes), K3322 (XGAP: B4 all D_x in 1..4, B3 (1,·),(2,·), B2 (1,·), and all D_x >= 1 shapes for q0 >= 5), K3324 (B3 (3,1)), every bad shape of the odd band is excluded, hence D >= 6 for EVERY odd-band (M = 1 mod 4, q0 odd, the repo band definition) k=3 type d class. ENDPT itself holds for every q0-odd class of both M parities (its proof uses only q0 odd >= 3 and XGAP). Remaining open: (a) M even & q0 odd (repo even band): endpoint shapes are excluded here, but the kernel shapes B3 (3,0), B3 (3,1), B4 (3,0) remain (the K3321/K3324 reductions use AO which needs M odd; minD 10 observed, 0 violations); (b) q0 even: the inequality is FALSE (K3326: 10 violator classes with D in {4,5} at M <= 1e7, including odd-z shapes beyond B1-B4).
 - E-ENDPT2 (finite observation): census over all odd-band k=3 classes M <= 4e6, q0 <= 49: 27,868 classes, identity failures 0, D < 6 violations 0, minD 6; among the 14,960 D_x = 0 classes the realized min D_y is 3 at z=-4, 8 at z=-2, 4 at z=2 (M=325, D=6 tight - the exact K3-RED boundary), 7 at z=4; mecheck mode validates ME and all necessary conditions on every one of the 14,960 real endpoint classes (0 failures).
 relations:
 - type: depends_on
@@ -33,6 +33,9 @@ relations:
 - type: related
   target: K3318
   note: K3-RED 不等式・D・X・Y₁+Y₂・type d 記法の定義元。M=325 の緊達例 (2,0,4) は ENDPT の境界 (D_y = 4) と一致
+- type: related
+  target: K3326
+  note: 偶数 q0 帯で K3-RED 不等式が否認（D=4/5 違反 10 類）。反例 M=425 (2,0,3) は ENDPT の N5（q0 奇）仮説が本質的であることを示す実例
 artifacts:
 - path: research/experiments/k3endpt-0240z-20261226/README.md
   role: experiment-report
@@ -52,7 +55,7 @@ artifacts:
 - path: research/experiments/k3endpt-0240z-20261226/MANIFEST-sha256
   role: manifest
   note: キット全ファイルの SHA-256
-scope: ENDPT は全称定理（必要条件群は手証明・非有界族の閉形式封印は手証明・有界族の有限閉包は決定的機械検証）。K3-RED-ODD は既存定理との合わせ技による全称定理。スコープは奇数帯（q0 奇 ≥ 3）k=3 type d 類。偶数帯（q0 偶）の K3-RED 不等式は未証明のまま。E-ENDPT2 は有限観測
+scope: ENDPT は全称定理（必要条件群は手証明・非有界族の閉形式封印は手証明・有界族の有限閉包は決定的機械検証）。K3-RED-ODD は既存定理との合わせ技による全称定理。スコープは奇数帯（repo 定義: M ≡ 1 (mod 4) & q0 奇）k=3 type d 類。ENDPT 自体は q0 奇全類（M 偶含む）に成立。M 偶 & q0 奇（repo 偶数帯）はカーネル形 B3 (3,0)/(3,1)・B4 (3,0) が残り未証明（minD 10 観測）。偶数 q0 帯は K3326 で不等式が否認済み。E-ENDPT2 は有限観測
 evidence: 手証明（ME・必要条件・キー不等式・閉形式封印）+ 決定的機械検証（q0 フィルタなしスーパーセット 8.0M ペア 0 サバイバー・実クラス 14,960 個で ME と必要条件 0 違反・census minD 6）・決定的
 ---
 
@@ -61,7 +64,7 @@ evidence: 手証明（ME・必要条件・キー不等式・閉形式封印）+ 
 ## 設定（E0）
 
 K3320 の記法を継承。k=3 type d 類: 中心 (c, 0)・c = w0x/q0 ∈ (0,1) 既約・
-半径² ρ² の上半円弧上の 3 つの格子点。奇数帯: q0 奇（type d より
+半径² ρ² の上半円弧上の 3 つの格子点。奇数帯: M ≡ 1 (mod 4) & q0 奇（repo 定義。type d より
 q0 ≥ 2、奇 ⟹ **q0 ≥ 3**）。p = argmax(x+y)・q = argmin(x−y)・r = 残り。
 
 D_x = 0 ⟺ x_p = x_max かつ x_q = x_min。上弧では同じ x ⟹ 同じ点なので
@@ -180,7 +183,12 @@ bad config B1–B4（(0,0) は L-CONC）。奇数帯で各形の排除:
 ENDPT は全称定理: 必要条件群・キー不等式・閉形式封印は手証明、
 有界族の有限閉包は決定的機械検証。K3-RED-ODD は
 K3320+K3321+K3322+K3324+K3325 の合わせ技で全称成立。
-**偶数帯（q0 偶）は未証明のまま**: XGAP が使えず（q0 | 2g から
-q0 | g が出ない）、別の手法が必要（minD 10 観測）。
+**残る未解決は 2 レジーム**（K3326 の 3 レジーム分解）:
+(a) M 偶 & q0 奇（repo 偶数帯）: ENDPT・XGAP は q0 奇なので
+適用可能で端点形は排除済み。残りはカーネル形 B3 (3,0)/(3,1)・
+B4 (3,0) のみ（K3321/K3324 の還元は AO で M 奇を要求するため
+未適用・minD 10 観測・違反 0）。
+(b) 偶数 q0 帯（M ≡ 1 (mod 4) & q0 偶）: **K3326 で K3-RED 不等式が
+否認**（D=4/5 違反 10 類・z 奇数で L-PAR 崩壊・B1–B4 の外の形）。
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。
