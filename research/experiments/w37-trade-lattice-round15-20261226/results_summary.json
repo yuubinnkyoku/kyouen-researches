@@ -1,0 +1,74 @@
+{
+  "task": "task-66 round15 integer trade lattice K_Z vs known-difference span L",
+  "status": "COMPLETE: exact index [K_Z:L] = 1 proved",
+  "headline": "L = K_Z as integer lattices: the 1620 known 2-cover differences generate the full integer kernel ker_Z(A); D^T is primitive (all 175 nonzero Smith invariant factors of D^T equal 1).",
+  "inputs": {
+    "geometry": "research/experiments/w37-3ovoid-plane-20261205/wplane.py build(7), iso_lines sorted tuples, same line order as hyb_common.py",
+    "pools": "research/experiments/w37-m2-hybrids-round13-20261226/among186/pools.json.gz",
+    "pool_counts": {"A": 186, "B": 1428, "E": 7, "total": 1621},
+    "A_shape": [400, 400],
+    "A_entries": "0/1 incidence point rows x line cols; row sums 8, col sums 8, total 3200",
+    "masks_validated": "all 1621 are distinct valid 2-covers: exactly 100 lines, A*m = 2*1_400 (loads {2:400})",
+    "base_record": {"pool_group": "A", "idx": 0, "cid": "gen2_853", "profile_label": "H_B", "overlap_Y0": 29, "hex": "8021212190488280620a4184420212520a8a04024414c04c1200a0c412c06402030c4242140c006a0c4428490e0224986044"},
+    "D_shape": [1620, 400],
+    "D_definition": "rows i=1..1620 are m_i - m_0 in {-1,0,1}^400 (m_0 = pools A idx 0)",
+    "ADt_zero_exact": true,
+    "D_rank_over_Q_and_mod_all_tested_primes": 175
+  },
+  "lattice_reduction": {
+    "K_Z": "{t in Z^400 : A t = 0}, rank 175, primitive (kernel of a Z-linear map Z^400 -> Z^400)",
+    "L": "row_Z(D) subset K_Z, rank 175",
+    "identity": "[K_Z:L] = |tors(Z^400/L)| = product of the 175 nonzero Smith invariant factors of D^T (400x1620) = gcd of all 175x175 maximal minors of D^T",
+    "proof_of_identity": "L subset K_Z and K_Z primitive, so torsion subgroup of Z^400/L equals K_Z/L; SNF of generator matrix D^T of L gives torsion order equal to product of nonzero invariant factors, which equals the determinantal divisor (gcd of all rank-size minors).",
+    "conclusion_if_d_equal_1": "L is primitive in Z^400; since L subset K_Z, rank both 175, and K_Z primitive/saturated, L = K_Z; equivalently all 175 nonzero Smith invariants of D^T are 1."
+  },
+  "exact_minors": {
+    "method": "GMP C++ Bareiss exact determinant; 175 independent rows of D selected greedily over F_1000003 and verified rank175 mod 1000003; each 175-column subset verified rank175 mod 1000003 before exact determinant",
+    "note_random_row_subset": "uniformly random 175 rows of D were usually dependent (mod-1000003 rank 105..108), hence explicit greedy row basis was used; row indices are stored in minors_gcd_seed20261226.json",
+    "file": "minors_gcd_seed20261226.json",
+    "determinants_digits": [51, 50, 49, 51, 52, 51],
+    "gcd_of_6_minors_G": "11260921191492538648198114957579310560205790",
+    "G_bits": 144,
+    "G_digits": 44,
+    "G_factorization": {"2": 1, "3": 1, "5": 1, "7": 1, "13": 1, "257": 1, "36847": 1, "22859": 1, "8682694078311553": 1, "2194645036631": 1},
+    "factor_product_equals_G": true,
+    "G_is_multiple_of_full_index_d": "d | G because G is gcd of a subset of maximal minors and d is gcd of all maximal minors",
+    "independent_mod_check": "first exact determinant mod 1000003 = 306495; independent numpy modular Gaussian determinant of same 175x175 submatrix mod 1000003 = 306495 (match)"
+  },
+  "rank_mod_prime_of_D_transpose": {
+    "tool": "lattice_tool.exe rankmod data/DT.txt p (GMP int64 entries, __int128 modular arithmetic, Gaussian elimination over F_p)",
+    "results": {
+      "2": 175,
+      "3": 175,
+      "5": 175,
+      "7": 175,
+      "13": 175,
+      "257": 175,
+      "22859": 175,
+      "36847": 175,
+      "2194645036631": 175,
+      "8682694078311553": 175
+    },
+    "meaning": "p divides d=gcd(all maximal minors) iff rank(D^T mod p) < 175. Every prime factor of G gives full rank 175, so no prime divides d."
+  },
+  "index_proof": [
+    "d := gcd of all 175x175 minors of D^T. d divides G (G is gcd of six explicit such minors).",
+    "Every prime p dividing d must divide G. For each of the 10 prime factors p of G, rank(D^T mod p)=175, so p does not divide d.",
+    "Hence d has no prime divisor; d=1; [K_Z:L]=d=1; L=K_Z as integer lattices."
+  ],
+  "consequences": [
+    "D^T (400x1620) is primitive; SNF rank-175 invariant factors are all 1.",
+    "For every t in Z^400 with A t=0 there exist integer coefficients c_i with t = sum_i c_i D_i (1620 known differences relative to base cover). No integer-kernel vector lies outside L; there is no torsion/new Z-lattice direction.",
+    "Every balanced integer trade on W(3,7) lines is an integral linear combination of the 1620 explicit known 2-cover differences."
+  ],
+  "non_claims": [
+    "Does NOT assert coefficient vectors c_i in {-1,0,1} or small support; no statement about minimal support a<24 trades or new {0,1} 2-covers.",
+    "Does NOT decide fixed-Y0 extension or existence of asymmetric/new-profile 2-covers / m4 splits.",
+    "No LLL/short-vector or CP-SAT search was run in the final timebox after the exact index proof; task's optional low-weight search not performed."
+  ],
+  "abandoned_hnf_attempts": {
+    "sympy_hermite_normal_form_DT": "Sympy hermite_normal_form(Matrix(D.T)) 400x1620 converted in 1.01s but did not finish; after ~1m CPU grew to ~1GB and was killed to protect memory. No B_L/output.",
+    "gmp_row_hnf_D": "lattice_tool.exe hnf D.txt: row operations reached pivot 39 (col 44) at 85.45s and ~6.2GB RSS due to coefficient blowup; killed before completion. row_hnf.log contains progress only; no B_L.txt produced.",
+    "note": "Neither HNF/SNF transform was needed for the final exact index proof."
+  }
+}

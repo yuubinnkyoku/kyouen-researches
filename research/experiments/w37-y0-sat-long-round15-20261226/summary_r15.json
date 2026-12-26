@@ -1,0 +1,672 @@
+{
+ "tag": "r15",
+ "launch_time_local": "2026-12-26 18:57:23 +0900",
+ "hard_cutoff_local": "2026-12-26 19:07:38 +0900",
+ "elapsed_wall_s": 615.0,
+ "counts": {
+  "TIMEOUT_HARDCUT": 22,
+  "NOT_STARTED": 14
+ },
+ "entries": {
+  "cube195_p0_01": {
+   "id": "cube195_p0_01",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.2,
+   "stats": null,
+   "VALID": null,
+   "pid": 12524,
+   "cpu_s": 136.41,
+   "rss_mb": 41.6,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_02": {
+   "id": "cube195_p0_02",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.1,
+   "stats": null,
+   "VALID": null,
+   "pid": 27128,
+   "cpu_s": 172.55,
+   "rss_mb": 43.3,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     2
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_03": {
+   "id": "cube195_p0_03",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.1,
+   "stats": null,
+   "VALID": null,
+   "pid": 27656,
+   "cpu_s": 228.17,
+   "rss_mb": 44.9,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_04": {
+   "id": "cube195_p0_04",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.1,
+   "stats": null,
+   "VALID": null,
+   "pid": 3192,
+   "cpu_s": 208.52,
+   "rss_mb": 45.8,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_05": {
+   "id": "cube195_p0_05",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.0,
+   "stats": null,
+   "VALID": null,
+   "pid": 15196,
+   "cpu_s": 182.05,
+   "rss_mb": 43.6,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_12": {
+   "id": "cube195_p0_12",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.0,
+   "stats": null,
+   "VALID": null,
+   "pid": 37580,
+   "cpu_s": 163.22,
+   "rss_mb": 43.4,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     2
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_13": {
+   "id": "cube195_p0_13",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.0,
+   "stats": null,
+   "VALID": null,
+   "pid": 31152,
+   "cpu_s": 161.09,
+   "rss_mb": 43.4,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_14": {
+   "id": "cube195_p0_14",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.0,
+   "stats": null,
+   "VALID": null,
+   "pid": 3556,
+   "cpu_s": 203.03,
+   "rss_mb": 43.9,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_15": {
+   "id": "cube195_p0_15",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 614.0,
+   "stats": null,
+   "VALID": null,
+   "pid": 30760,
+   "cpu_s": 187.16,
+   "rss_mb": 43.0,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_23": {
+   "id": "cube195_p0_23",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.9,
+   "stats": null,
+   "VALID": null,
+   "pid": 9992,
+   "cpu_s": 229.31,
+   "rss_mb": 45.5,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     3
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_24": {
+   "id": "cube195_p0_24",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.9,
+   "stats": null,
+   "VALID": null,
+   "pid": 6568,
+   "cpu_s": 170.36,
+   "rss_mb": 39.6,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_25": {
+   "id": "cube195_p0_25",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.9,
+   "stats": null,
+   "VALID": null,
+   "pid": 24100,
+   "cpu_s": 157.39,
+   "rss_mb": 43.0,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_34": {
+   "id": "cube195_p0_34",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.9,
+   "stats": null,
+   "VALID": null,
+   "pid": 37884,
+   "cpu_s": null,
+   "rss_mb": 0.0,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     4
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_35": {
+   "id": "cube195_p0_35",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.8,
+   "stats": null,
+   "VALID": null,
+   "pid": 25248,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "cube195_p0_45": {
+   "id": "cube195_p0_45",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.8,
+   "stats": null,
+   "VALID": null,
+   "pid": 16040,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": {
+    "point": 0,
+    "pair": [
+     4,
+     5
+    ]
+   },
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P01_cadical195_pp_default": {
+   "id": "P01_cadical195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.6,
+   "stats": null,
+   "VALID": null,
+   "pid": 30752,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P02_cadical300_pp_default": {
+   "id": "P02_cadical300_pp_default",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.6,
+   "stats": null,
+   "VALID": null,
+   "pid": 10084,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P03_cadical300_po_default": {
+   "id": "P03_cadical300_po_default",
+   "solver": "cadical300",
+   "variant": "point_only",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.5,
+   "stats": null,
+   "VALID": null,
+   "pid": 30828,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P04_cadical195_po_default": {
+   "id": "P04_cadical195_po_default",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.5,
+   "stats": null,
+   "VALID": null,
+   "pid": 26900,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 0,
+   "reorder_seed": 0,
+   "phase_mode": "none",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P05_glucose42_pp_rndseed17": {
+   "id": "P05_glucose42_pp_rndseed17",
+   "solver": "glucose42",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.4,
+   "stats": null,
+   "VALID": null,
+   "pid": 11328,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {
+    "rnd-seed": 17,
+    "rnd-freq": 0.05,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122601,
+   "reorder_seed": 2026122602,
+   "phase_mode": "random_p0.4",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P06_maplechrono_pp_rndperm": {
+   "id": "P06_maplechrono_pp_rndperm",
+   "solver": "maplechrono",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.4,
+   "stats": null,
+   "VALID": null,
+   "pid": 29048,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {},
+   "perm_seed": 2026122610,
+   "reorder_seed": 2026122611,
+   "phase_mode": "random_p0.4",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P07_cadical195_pp_seed_permphase": {
+   "id": "P07_cadical195_pp_seed_permphase",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "TIMEOUT_HARDCUT",
+   "wall_s": 613.3,
+   "stats": null,
+   "VALID": null,
+   "pid": 34708,
+   "cpu_s": null,
+   "rss_mb": null,
+   "configure": {
+    "seed": 1234567,
+    "phase": 0
+   },
+   "perm_seed": 2026122620,
+   "reorder_seed": 2026122621,
+   "phase_mode": "random_p0.35",
+   "cube": null,
+   "with_proof": false,
+   "note": "live at hard cutoff; killed by root; no SAT/UNSAT result from solver; UNKNOWN, not UNSAT; live conflicts not exposed"
+  },
+  "P08_cadical153_pp_default": {
+   "id": "P08_cadical153_pp_default",
+   "solver": "cadical153",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P09_glucose4_pp_rndperm": {
+   "id": "P09_glucose4_pp_rndperm",
+   "solver": "glucose4",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P10_cadical195_pp_allfalse": {
+   "id": "P10_cadical195_pp_allfalse",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P11_glucose42_po_rndseed29": {
+   "id": "P11_glucose42_po_rndseed29",
+   "solver": "glucose42",
+   "variant": "point_only",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P12_cadical300_pp_seed_permphase": {
+   "id": "P12_cadical300_pp_seed_permphase",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P13_mergesat3_pp_rndperm": {
+   "id": "P13_mergesat3_pp_rndperm",
+   "solver": "mergesat3",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P14_lingeling_pp_rndperm": {
+   "id": "P14_lingeling_pp_rndperm",
+   "solver": "lingeling",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P15_glucose4_po_rndperm": {
+   "id": "P15_glucose4_po_rndperm",
+   "solver": "glucose4",
+   "variant": "point_only",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P16_maplechrono_po_default": {
+   "id": "P16_maplechrono_po_default",
+   "solver": "maplechrono",
+   "variant": "point_only",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P17_cadical195_po_seed_permphase": {
+   "id": "P17_cadical195_po_seed_permphase",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P18_minisat22_pp_rndperm": {
+   "id": "P18_minisat22_pp_rndperm",
+   "solver": "minisat22",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P19_cadical195_pp_randomperm_only": {
+   "id": "P19_cadical195_pp_randomperm_only",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P20_cadical195_pp_proof_default": {
+   "id": "P20_cadical195_pp_proof_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  },
+  "P21_cadical195_cube_proof_spare": {
+   "id": "P21_cadical195_cube_proof_spare",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "status": "NOT_STARTED",
+   "wall_s": 0.0,
+   "stats": null,
+   "VALID": null,
+   "note": "queued behind 22-way concurrency cap; never launched before hard cutoff"
+  }
+ },
+ "sat_models_found": 0,
+ "unsat_results": 0,
+ "verdict": "UNKNOWN (bounded wall-clock multi-solver/cube timeout); no SAT model and no UNSAT proof",
+ "note": "TIMEOUT_HARDCUT/NOT_STARTED are UNKNOWN, never UNSAT. cpu_s/rss_mb are Get-Process samples taken while root force-stopped processes at ~19:07:38; where null the sample was lost during stop. Conflicts unavailable for killed live processes. No witnesses."
+}

@@ -1,0 +1,42 @@
+{
+ "original_orbit_equations_checked": 400,
+ "all_original_coeffs_0_1": true,
+ "reduced_equations_208_all_exactly_2_of_8": true,
+ "fixed_lines": 64,
+ "pair_orbits": 168,
+ "fixed_points": 16,
+ "nonfixed_point_pairs": 192,
+ "K88_verified": true,
+ "bipartition_sizes": [
+  8,
+  8
+ ],
+ "symmetry_edges": [
+  0,
+  1,
+  8
+ ],
+ "symmetry_u0": 0,
+ "symmetry_v0": 1,
+ "symmetry_v1": 9,
+ "symmetry_u1": 2,
+ "symmetry_break_witness_hamiltonian_cycle_edges": [
+  1,
+  0,
+  8,
+  16,
+  23,
+  24,
+  31,
+  32,
+  39,
+  40,
+  47,
+  48,
+  55,
+  56,
+  63,
+  57
+ ],
+ "conclusion": "Reduced 232-variable/208-equation model is exactly equivalent to R-invariant 2-cover feasibility. Symmetry-breaking units y_e1=y_e2=y_e3=1 are WLOG by sound centralizer PGL2(7)xPGL2(7) normalization; a Hamiltonian 2-factor containing them exists."
+}

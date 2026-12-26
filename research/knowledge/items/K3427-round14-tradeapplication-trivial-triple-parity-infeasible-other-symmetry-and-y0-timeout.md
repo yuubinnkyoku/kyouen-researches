@@ -68,6 +68,12 @@ artifacts:
 - path: research/experiments/w37-m2-random-round14-20261226/root/sat_y0.log
   role: log
   note: "root固定Y0残差exact2of6:300vars10400clauses,Cadical195約10分モデルなしで停止。UNKNOWN bounded timeoutで非存在証明でない"
+- path: research/experiments/w37-y0-sat-long-round15-20261226/summary_r15.json
+  role: log
+  note: "round15強化CNF20,800節・15cubes+7diversified計22workersを615秒稼働、全TIMEOUT_HARDCUT=UNKNOWN、SAT0/UNSAT0/witness0/proof0"
+- path: research/experiments/w37-y0-sat-long-round15-20261226/REPORT.md
+  role: source
+  note: "固定Y0残差の点+平面CNF監査、cube分割、ポートフォリオ、hard cutoff記録と限界"
 scope: "round14の有限pool/all-pair/triple-parity全数負と他symmetry solver status。trade適用・triple parityは指定集合の全数。other-sym solver INFEASIBLEは独立DRAT証明未確認、R order2はUNKNOWN。固定Y0 SATは10分timeoutのみ。新/asymmetric2cover・固定Y0非存在の一般証明ではない。"
 evidence: |
   **(1) 282,813大tradeのpool1621適用は全件端点往復のみ**
@@ -145,6 +151,13 @@ evidence: |
   選ぶexact2of6 CNF（300vars、各点 at most2 C(6,3)=20節＋at least2 6節、
   合計10,400節）をCadical195で直接solve。約10分間モデルなしで停止。
   SAT modelなしは有界timeoutで、UNSAT/非存在の証明ではない。固定Y0未解決。
+  **round15追記**: Y0を除く300vars・各点exact2of6に、400点行に加え400平面行
+  （各planeの自由6本からexact2本）を加えた20,800節の強化CNFも構築・監査
+  （Y0が各plane2本、自由6本）。15 complete cubes（点0の6自由直線から2本選ぶ
+  全C(6,2)=15通り）＋7 diversified solvers（CaDiCaL195/300, Glucose42,
+  MapleChrono等）計22実workerを615秒並列稼働。0 SAT・0 UNSAT・witness0・
+  proof0、22/22 hard cutoff timeout（残14 configs未起動）。したがって有界
+  UNKNOWNのまま。tracked `w37-y0-sat-long-round15-20261226/summary_r15.json`。
 ---
 
 ## 要約

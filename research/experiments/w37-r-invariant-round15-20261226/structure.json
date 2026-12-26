@@ -1,0 +1,15 @@
+{
+ "fixed_points": 16,
+ "fixed_lines": 64,
+ "pair_orbs": 168,
+ "nonfixed_point_pairs": 192,
+ "line_orbit_sizes": {
+  "1": 64,
+  "2": 168
+ },
+ "point_orbit_sizes": {
+  "1": 16,
+  "2": 192
+ },
+ "derivation": "R fixes 16 points (8 per eigenspace PG(1,7)); every isotropic line through a fixed point is fixed, so pair orbits hit only non-fixed points. Fixed lines each contain 2 fixed points + 6 non-fixed points = 3 point-pairs. Fixed-point load equations force selected fixed lines to be a 2-factor of K_{8,8} (degree 2 each) hence 16 edges; total lines 100 gives 42 pair orbits; 16*3 + 42*8 = 384 = 192*2 hits on non-fixed point pairs."
+}

@@ -1,0 +1,53 @@
+{
+  "task": "task-67",
+  "element": "R=diag(1,-1,1,-1) mod 7 = diag(1,6,1,6)",
+  "question": "Does W(3,7) have a 100-line line-side 2-cover (every point on exactly 2) invariant under R?",
+  "verdict": "NO (solver-reported INFEASIBLE by two independent solvers on exact reduced model with sound WLOG symmetry breaking); no valid witness; no new orbit/profile",
+  "model_reduction": {
+    "original_line_orbits": 232,
+    "fixed_lines": 64,
+    "pair_orbits": 168,
+    "fixed_points": 16,
+    "nonfixed_point_pairs": 192,
+    "reduced_variables": {"fixed_line_y": 64, "pair_orbit_x": 168, "total": 232},
+    "reduced_equations": {"nonfixed_point_pairs": 192, "fixed_point_degrees": 16, "total": 208},
+    "equation_form": "each of 208 equations is exactly-2-of-8 orbit Booleans",
+    "structural_derivation": "selected fixed lines must form a 2-factor of K_{8,8} between 16 fixed points -> 16 fixed lines; total 100 lines -> 42 nonfixed pair-orbits (84 lines); M 192x168 row sum7 col sum8, B 192x64 row sum1 col sum3, D 16x64 row sum8 col sum2",
+    "audit": "verify_reduction.json: all 400 original point-orbit equations matched reduced rows; all original coefficients 0/1; K8,8 and normalization witness verified"
+  },
+  "symmetry_breaking": {
+    "group": "centralizer Sp(E+) x Sp(E-) = SL(2,7)^2; projective action PGL(2,7)^2 on the two 8-point sides of K8,8, sharply 3-transitive on 8 points",
+    "fixed_y_indices": [0, 1, 8],
+    "normalized_path_vertices": {"u0": 0, "v0": 1, "v1": 9, "u1": 2},
+    "soundness": "any 2-factor can be mapped by independent 2-transitive/stabilizer actions to contain the 3-edge path (u0,v0),(u0,v1),(u1,v0); Hamiltonian 2-factor containing it exhibited in verify_reduction.json; only removes centralizer-equivalent copies of solutions",
+    "unbroken_confirmation": "UNKNOWN timeout at 600.97s (0 conflicts, 1880 branches); negative conclusion explicitly relies on this written soundness proof plus two solver reports"
+  },
+  "solvers": [
+    {"name": "OR-Tools CP-SAT 9.15.6755", "mode": "reduced model with 3 WLOG fixed edges", "workers": 16, "seed": 20261226, "time_limit_s": 600, "status": "INFEASIBLE", "elapsed_s": 122.592, "wall_time_s": 122.528, "conflicts": 7467, "branches": 1979060, "artifact": "cpsat_reduced_sym.json"},
+    {"name": "SciPy 1.18.0 / HiGHS 1.12.0 MILP", "mode": "reduced model with same 3 WLOG fixed edges, feasibility c=0", "time_limit_s": 600, "status": "Infeasible", "scipy_status": 2, "highs_status": "model_status is Infeasible", "elapsed_s": 251.725, "highs_timing_s": 251.69, "nodes": 27145, "tree_explored_percent": 100.0, "lp_iterations": 1144784, "incumbent": null, "artifact": "highs_reduced_sym.json"},
+    {"name": "OR-Tools CP-SAT 9.15.6755", "mode": "reduced model WITHOUT manual fixed edges (confirmation)", "workers": 12, "seed": 20261227, "time_limit_s": 600, "status": "UNKNOWN", "elapsed_s": 600.968, "wall_time_s": 600.947, "conflicts": 0, "branches": 1880, "note": "timeout; not an independent negative proof", "artifact": "cpsat_reduced_nosym.json"}
+  ],
+  "sat_attempts": {
+    "encoding": "direct CNF, no auxiliaries: per exactly-2-of-8 equation 56 ternary at-most-2 clauses + 8 seven-literal at-least-2 clauses; 13312 clauses unbroken, 13315 with 3 symmetry units",
+    "kissat404": "failed before producing CNF result (no artifact), unavailable/failed solver binary",
+    "cadical195_sym": "interrupted after running without SAT/UNSAT answer; no artifact",
+    "cadical195_nosym": "interrupted without answer; no artifact",
+    "glucose42_nosym": "interrupted without answer; no artifact",
+    "minisat22_sym": "interrupted without answer; no artifact",
+    "proof_logging_cadical195": "launched with with_proof=True, 900s limit; heavily CPU-starved by concurrent round15 portfolio, stopped during wrap-up before UNSAT; no DRUP proof/artifact",
+    "note": "an initial 0.02s UNSAT in an early draft encoding was a local encoding bug (pairwise at-most-2 is at-most-1); corrected to triple clauses; invalid result JSONs deleted. No SAT conclusion is claimed."
+  },
+  "linear_algebra": {
+    "rank_M_GF2": 96, "left_null_dim_GF2": 96,
+    "rank_M_GFp_p_3_5_7_11_13": 114, "left_null_dim_GFp": 78,
+    "necessary_y_only_mod2_mod3": "SAT (feasible 2-factor y found 0.11s; deg_ok true, n_y 16, all mod constraints ok)",
+    "interpretation": "no simple mod-2/mod-3 parity obstruction on fixed part; infeasibility is integral/coupled"
+  },
+  "artifacts": ["prep_reduced.py", "verify_reduction.py", "verify_reduction.json", "reduced_model.npz", "structure.json", "analyze_linear.py", "y_only.py", "y_only_p23.json", "run_cpsat_reduced.py", "run_highs.py", "sat_direct.py", "sat_proof.py", "cpsat_reduced_sym.json", "highs_reduced_sym.json", "cpsat_reduced_nosym.json", "REPORT.md", "README.md", "results_summary.json"],
+  "caveats": [
+    "No DRAT/DRUP proof was produced; CP-SAT and HiGHS statuses are solver-reported, HiGHS completed full B&B tree.",
+    "Negative verdict depends on soundness of 3-edge centralizer symmetry breaking (proved in REPORT and audited in verify_reduction.py).",
+    "Only R was solved here; optional non-diagonal semisimple conjugacy classes (orders e.g. 8/10/12/16/48), unipotent/noncyclic subgroups were not searched due timebox/CPU contention and remain open.",
+    "Scratch only; no commits, no tracked edits; all background jobs stopped."
+  ]
+}
