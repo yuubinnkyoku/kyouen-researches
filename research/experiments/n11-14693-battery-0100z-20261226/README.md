@@ -50,9 +50,9 @@ per-key 5-file immediate publication, adoption-pending scratch.
   0 is_1500z_winchild keys.
 - **Serves-classes closure: {6419, 7948, 9378, 10814, 12146, 13469,
   14693}** (serves-driven pre-stake sweep): 6 dual-service keys, one
-  per partner class: 145123 (6419, legal 109), 287074 (7948, legal
-  104), 252060 (9378, legal 109), 380765 (10814, legal 103),
-  350161 (12146, legal 109), 464022 (13469, legal 104). **A WIN on
+  per partner class: 145123 (6419, legal 104), 287074 (7948, legal
+  92), 252060 (9378, legal 106), 380765 (10814, legal 88),
+  350161 (12146, legal 108), 464022 (13469, legal 96). **A WIN on
   any of them would close a second class.**
 
 ## Registry cross-check (targeted dual-service intersection)
