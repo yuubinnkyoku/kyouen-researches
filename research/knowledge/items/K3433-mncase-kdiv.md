@@ -63,7 +63,7 @@ artifacts:
 - path: research/experiments/mncase-1100z-20261226/MANIFEST-sha256
   role: manifest
   note: キット全ファイルの sha256
-scope: CASEB-EMPTY と K-DIV は全称定理（手証明。前提は K3418 EQ-GAP2-GEN・K3422/K3423/K3432 の標準配置帰着・master identity・MN-REDUCE の各全称定理。恒等式・根公式は 1831 witness で機械確認。K-DIV はクラスサイズ 3 を仮定せず (−h,h,0) 原始三点点組すべてに適用可）。ROSTER-EXACT は全称系（完全列挙の根拠 = CASEB-EMPTY + CASEA-WINDOW + 出版時全 witness 完全検証。計数の有限データは JSON 出力が権威）。box・gscanx は有限計算（独立確認）で全称主張の根拠ではない。KERNEL-DMIN-EQ の全 h≥4 全称構成は OPEN（k は非有界・kscan 方程式 V_k = kh²(2k²−2k+1) の因数分解解析が次の道）。k の下界は K3447 K-2ADIC で全称強化: k ≥ 4（h 偶なら k ≥ 5）・k ≡ 2,3 (mod 4) は大域的に不可能（h ≤ 2000 で残存 k ∈ {4,5,8,9} の witness なし・観測 k ≥ 12 は不変）。決定性は再実行で byte-identical。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+scope: CASEB-EMPTY と K-DIV は全称定理（手証明。前提は K3418 EQ-GAP2-GEN・K3422/K3423/K3432 の標準配置帰着・master identity・MN-REDUCE の各全称定理。恒等式・根公式は 1831 witness で機械確認。K-DIV はクラスサイズ 3 を仮定せず (−h,h,0) 原始三点点組すべてに適用可）。ROSTER-EXACT は全称系（完全列挙の根拠 = CASEB-EMPTY + CASEA-WINDOW + 出版時全 witness 完全検証。計数の有限データは JSON 出力が権威）。box・gscanx は有限計算（独立確認）で全称主張の根拠ではない。KERNEL-DMIN-EQ の全 h≥4 全称構成は OPEN（k は非有界・kscan 方程式 V_k = kh²(2k²−2k+1) の因数分解解析が次の道）。k の下界は全称確定: K3447 K-2ADIC + K3448 K-DIV-H（k = jh+1）により全 witness で k ≥ 12（k ≡ 2,3 mod 4 は大域不可能・k ≤ 11 は 27 対の完全列挙で全滅・最小 k=12 は Family A 帯 h=11 に構造特定）。決定性は再実行で byte-identical。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
 evidence: 手証明 2 本（CASEB-EMPTY・K-DIV・初等）+ 1831/1831 witness 全件構造再検証（BigInt・19 項目・負根の全称確認を含む）+ CASEB-EMPTY 直接有限検査 2 ボックス（302+881 平方 disc 解全て Case A・違反 0）+ 出版 mscan 再現 9/9 + 構造仮定なし gscan 交差検査 9/9（差 0）+ K3424 名簿 87 との計数一致 + 決定性 byte-identical
 ---
 

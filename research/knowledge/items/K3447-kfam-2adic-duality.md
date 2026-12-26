@@ -68,7 +68,7 @@ artifacts:
   note: 非 witness 反例 5 件（Family A 4 件 + (2,5,9)）の失敗段階 = classSize
 - path: research/experiments/kfam-1113z-20261226/outputs/klow-4-2000.json
   note: k ∈ {2..11}・h ∈ {4..2000} 幾何生存者 0
-scope: 定理 K-2ADIC（4 構成定理 K-EVPAR/K-EVEN2MOD4/K-CONG3MOD4/K-C0MOD4-hEVEN を含む）・KSCAN-EQUIV・FAMA-STRUCT・FAMA-NEC は全称（初等証明・前提は K3418/K3422/K3423/K3432/K3433 の出版済み全称定理のみ・クラスサイズ 3 は不問）。FAMA-COVERAGE・KLOW-EMPIRICAL・kstage・kmod は有限計算で全称主張ではない。k ∈ {4,5,8,9} の全称撃滅と k ≥ 12 の全称化は OPEN。Family A の h > 200 被覆と h ∈ {121..200} の witness 完全性は未調査（33 新 witness は存在定理として範囲 h ≤ 191 を拡大するのみ）。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+scope: 定理 K-2ADIC（4 構成定理 K-EVPAR/K-EVEN2MOD4/K-CONG3MOD4/K-C0MOD4-hEVEN を含む）・KSCAN-EQUIV・FAMA-STRUCT・FAMA-NEC は全称（初等証明・前提は K3418/K3422/K3423/K3432/K3433 の出版済み全称定理のみ・クラスサイズ 3 は不問）。FAMA-COVERAGE・KLOW-EMPIRICAL・kstage・kmod は有限計算で全称主張ではない。k ∈ {4,5,8,9} の全称撃滅と k ≥ 12 の全称化は K3448 で解決（K-DIV-H: k = jh+1・27 対の完全列挙で k ≤ 11 全滅・全 witness で k ≥ 12）。Family A の h > 200 被覆と h ∈ {121..200} の witness 完全性は未調査（33 新 witness は存在定理として範囲 h ≤ 191 を拡大するのみ）。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
 evidence: 手証明 7 本（KSCAN-EQUIV・K-EVPAR・K-EVEN2MOD4・K-CONG3MOD4・K-C0MOD4-hEVEN・FAMA-STRUCT・FAMA-NEC・すべて初等）+ 1831 witness 双対性違反 0 + KSCAN-EQUIV 両方向機械一致（h ∈ {2..60}・BigInt）+ モジュラー撃滅 6 ケース EMPTY（M = 16,24,48,168,80,440・手証明と独立）+ kstage 段階表（S2=0 が撃滅 6 ケースで定理どおり）+ Family A 84 witness（うち 33 新規）と 4 非 witness 反例の whyTB 診断 + fama-roster 完全一致（51/51）+ (2,5,9) の特定とクラスサイズ説明 + 決定性（乱数不使用）
 ---
 
@@ -115,9 +115,9 @@ evidence: 手証明 7 本（KSCAN-EQUIV・K-EVPAR・K-EVEN2MOD4・K-CONG3MOD4・
 
 ## 未解決（次課題）
 
-1. k ∈ {4,5,8,9} の全称撃滅（k ≥ 12 全称化の最後の壁）。
-   k=4,8 は h 奇・k=5,9 は h 偶に限ることが確定済みで、残るは
-   原始性・クラスサイズレベルの解析。
+1. （K3448 で解決済み）k ∈ {4,5,8,9} の全称撃滅と k ≥ 12 の全称化は
+   K-DIV-H（h | k−1・k = jh+1）+ 27 対完全列挙で完了。残るは
+   (h,j) 平面の被覆構造と j ≥ 2 の族の帯構造（K3448 の未解決参照）。
 2. Family A の h > 200 被覆（被覆帯の密度・Number theory of
    N_h = (h+1)(h²+(h+1)²) の near-square 因子）。
 3. h ∈ {121..200} の witness 完全性（mscan 延長 or Family A 以外の

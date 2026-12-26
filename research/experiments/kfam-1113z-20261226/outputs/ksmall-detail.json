@@ -1,0 +1,58 @@
+{
+ "mode": "ksmall-detail",
+ "pairs": [
+  {
+   "mode": "ksmall-pair",
+   "h": 3,
+   "k": 7,
+   "nCands": 1,
+   "detail": [
+    {
+     "t": 5,
+     "b": 14,
+     "P": 51,
+     "Q": 105,
+     "N": 5355,
+     "stage": "parity"
+    }
+   ]
+  },
+  {
+   "mode": "ksmall-pair",
+   "h": 6,
+   "k": 7,
+   "nCands": 1,
+   "detail": [
+    {
+     "t": 10,
+     "b": 28,
+     "P": 102,
+     "Q": 210,
+     "N": 21420,
+     "stage": "A1odd",
+     "A1": 316
+    }
+   ]
+  },
+  {
+   "mode": "ksmall-pair",
+   "h": 2,
+   "k": 9,
+   "nCands": 1,
+   "detail": [
+    {
+     "t": 5,
+     "b": 9,
+     "P": 58,
+     "Q": 90,
+     "N": 5220,
+     "stage": "classSize:verifyTB",
+     "A1": 49,
+     "kx": 1,
+     "m": 5,
+     "n": 72
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,4 @@
-# kfam: K-2ADIC（h 奇偶と k mod 4 の完全双対）+ KSCAN-EQUIV（kscan 方程式の同値化）+ FAMA（Family A = k=h+1 の構造定理と被覆 h ≤ 200）
+# kfam: K-2ADIC（h 奇偶と k mod 4 の完全双対）+ KSCAN-EQUIV（kscan 方程式の同値化）+ FAMA（Family A = k=h+1 の構造定理と被覆 h ≤ 200）+ K-DIV-H（h | k−1・k = jh+1）と k ≥ 12 全称化
 
 - 日時: 2026-12-26 1113Z（fastlane 高速レーン・単独セッション）
 - 前段: K3418（EQ-GAP2-GEN）・K3422（DMIN-DICHOTOMY）・K3432（MN-REDUCE・CASEA-WINDOW・mscan 完全列挙・1831 witness）・K3433（CASEB-EMPTY・K-DIV・ROSTER-EXACT・commit 0491554e）
@@ -30,6 +30,16 @@ K3433 の K-DIV で確定した kscan 方程式を土台に、**k の 2 進構�
    k ∈ {4,8}（h 奇のみ）・k ∈ {5,9}（h 偶のみ）の 4 タイプのみで、
    完全幾何生存者は h ∈ {2..2000} 全域で **(h,t,b,k) = (2,5,9,9) の 1 個のみ**
    （クラスサイズ 4 で非 witness・h=2 空名簿と整合）。
+5. **K-DIV-H（全称・初等）**: 原始 kscan 解は **h | k−1、k = jh+1**。
+   線形恒等式 (k−1)A1 + kh(t+b) = (2k²−1)h² と原始性 gcd(A1,2h)=1 から
+   3 行で従う。系 J-FAM-REDUCE: kscan 方程式は
+   (jt+jh+1)(jb+jh+1) = (jh+1)((jh+1)²+(jh)²) に簡約（FAMA-STRUCT の
+   j=1 特殊化を含む全 family の帰着）。1831 witness 全件で 0 違反。
+6. **k ≥ 12 の全称化**: K-DIV-H で k ≤ 11 は 27 対 (h,k) に還元し、
+   各対で kscan 方程式の全解を完全列挙して**全滅**を確認。
+   **全 witness で k ≥ 12**（roster kmin = 12 が全称定理に昇格）。
+   最小 k=12 は h | 11 より h=11・j=1、すなわち Family A 最小被覆帯と
+   構造的に特定される。
 
 ## 記号と前提（すべて K3432/K3433 出版済み）
 
@@ -259,6 +269,66 @@ k=4: R3=0、k=5: R3=0、k=8: R3=0、k=9: R4=1。）
   残存 k ∈ {4,5,8,9} は M = 112, 640, 224, 504 で残留合同解あり
   （h=1,2 の縮退・t=b クラスなど窓で消えるもの）で OPEN と整合。
 
+## 定理 8: MASTER-LIN と K-DIV-H（全称）: k = jh+1
+
+出版済み kscan 方程式（K3433 K-DIV・クラスサイズ不問）
+
+```
+((k−1)t + kh)((k−1)b + kh) = k·h²·(2k²−2k+1)
+```
+
+を展開して (k−1) で割り、(k−1)h² を加えると**線形恒等式**
+
+```
+(k−1)·A1 + kh·(t+b) = (2k²−1)·h²        (A1 = tb + h²)
+```
+
+が従う（MASTER-LIN）。mod h で見ると (k−1)A1 ≡ 0 (mod h)、すなわち
+h/gcd(h,k−1) | A1。ここで原始性フィルタ gcd(A1, 2h) = 1（K3432 mscan・
+K3438 R2-PRIM と同じ条件・全 1831 witness が満たす）を課すと
+h/gcd(h,k−1) | h かつ h/gcd(h,k−1) | A1 なので h/gcd(h,k−1) = 1、すなわち
+
+**K-DIV-H: 原始 kscan 解はすべて h | k−1、つまり k = jh+1 (j ≥ 1)。**
+
+機械検証（`outputs/klinear-1831.json`・BigInt）: 全 1831 witness で
+線形恒等式 0 違反・h | k−1 0 違反。j 分布: j=1（Family A）51 個、
+j=2 が 19 個、…、j>16 が 1539 個（最大 j ≈ 2.16e12）。
+
+**系 J-FAM-REDUCE（全称）**: k = jh+1 を kscan 方程式に代入すると
+P' = (k−1)t+kh = h(jt+jh+1) なので h² が約分されて
+
+```
+(jt + jh + 1)(jb + jh + 1) = (jh+1)·((jh+1)² + (jh)²)
+```
+
+j=1 は FAMA-STRUCT（(t+h+1)(b+h+1) = (h+1)(h²+(h+1)²)）に一致。
+機械検証: 全 1831 witness で 0 違反。witness の (t,b) は各 (h,j) で
+N(h,j) = (jh+1)((jh+1)²+(jh)²) の除数分裂として完全に特徴付けられる。
+
+## 定理 9: k ≥ 12 の全称化（K-DIV-H + 27 対の完全列挙）
+
+K-DIV-H により k ≤ 11 の witness は h | k−1、つまり 27 個の対
+(h,k)（h ∈ divisors(k−1), h ≥ 1）に制限される。各対で kscan 方程式の
+**全解**を除数分裂 P'Q' = k·h²·C_k（P' ≡ Q' ≡ kh mod (k−1)・窓 t > h・b > t）
+として完全列挙し、出版済みの全フィルタ（パリティ・A1 奇・原始性・k | tb・
+MN 復元・クラスサイズ 3 = verifyTB）に通す（`scripts/ksmall.js`・
+`outputs/ksmall-27pairs.json`・`outputs/ksmall-detail.json`）。
+
+結果: **27 対すべて撃滅**。
+
+- 24 対は kscan+窓の段階で候補 0（そもそも整数解なし）。
+- (h,k) = (3,7): 唯一の候補 (t,b) = (5,14) がパリティで死亡。
+- (h,k) = (6,7): 唯一の候補 (t,b) = (10,28) が A1 = 316 偶で死亡
+  （FAMA-NEC の h 偶ケースそのもの・h=6 は Family A 非被覆帯の実例）。
+- (h,k) = (2,9): 唯一の候補 (t,b) = (5,9) が完全幾何を通過し
+  クラスサイズ 4 で死亡（KLOW-EMPIRICAL の (2,5,9) と同一・整合）。
+
+よって（出版済み全称前提 K3418/K3422/K3423/K3432/K3433 + K-DIV-H のもとで）
+**k ≤ 11 の witness は h ≥ 1 のどこにも存在しない。全 witness で k ≥ 12。**
+観測されていた k ≥ 12（roster kmin = 12）は全称定理に昇格した。
+最小値の構造も確定: k = 12 ⟹ h | 11 ⟹ h ∈ {1,11} だが h=1 は死亡済みなので
+h = 11・j = 1、すなわち **最小 k witness は Family A の最小被覆帯 h = 11**。
+
 ## 再現
 
 ```
@@ -275,6 +345,10 @@ node scripts/famacross.js outputs/fama-2-200.json <4つの mscan JSON> > outputs
 for pair in "127 848 4136" "127 1824 2004" "163 206 23534" "163 414 15006" "2 5 9"; do
   node scripts/whyks.js why $pair
 done                                             > outputs/nonwitness-why.json
+node scripts/klinear.js <4つの mscan JSON>        > outputs/klinear-1831.json
+node scripts/ksmall.js                           > outputs/ksmall-27pairs.json
+{ node scripts/ksmall.js 7 3; node scripts/ksmall.js 7 6; node scripts/ksmall.js 9 2; } > /tmp/ksmall-pairs.ndjson
+# outputs/ksmall-detail.json は上記 3 出力を {mode:"ksmall-detail",pairs:[…]} にマージしたもの
 ```
 
 いずれも決定的（乱数・時刻不使用・BigInt 検算）。`kfam.js fama` の
@@ -285,8 +359,13 @@ verify 段は published ksolve.js（K3432 キット）の verifyTB を
 
 - 定理 1–7 と系 K-2ADIC は**全称**（初等証明・前提は K3418/K3422/K3423/
   K3432/K3433 の出版済み全称定理のみ）。
-- FAMA-COVERAGE・kstage・klow は**有限計算**で全称主張ではない。
-  特に k ∈ {4,5,8,9} の全称撃滅と k ≥ 12 の全称化は OPEN。
+- 定理 8（MASTER-LIN・K-DIV-H・J-FAM-REDUCE）は**全称**（初等証明。
+  K-DIV-H は原始性フィルタを仮定に使う点のみ条件付き）。
+- 定理 9 の k ≥ 12 全称化は K-DIV-H（全称）+ 27 対の**有限完全列挙**の
+  合成。列挙は各対で kscan 方程式の全整数解を尽くすので対ごとの証明は
+  完全（verifyTB は出版済み ksolve.js v2 と同一ロジック）。
+- FAMA-COVERAGE・kstage・klow は**有限計算**で全称主張ではない
+  （klow の h ≤ 2000 は定理 9 で全称化された）。
 - Family A の h > 200 の被覆・h ∈ {121..200} の完全性は未調査。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
   repo checkout なしのため未実施（慣例開示）。
