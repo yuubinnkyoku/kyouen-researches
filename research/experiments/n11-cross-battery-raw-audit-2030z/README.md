@@ -1267,3 +1267,62 @@ run by the 2030z long-lane session. No new measurements; audit only.
   yet).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-37 (0300z, 2026-12-26 ~03:28Z)
+
+- 274934 (7626, closed battery) 60M third supplement
+  published: A60/B60 @60M pair-identical INDET
+  runlimit:cap 60,000,001 nodes, inner 29,155,412, ttOv
+  55,805,686, legal 106, wall 410.08/406.42s
+  (03:11-03:17:55Z). 274934 is the first cross-battery
+  INDET-at-30M key to survive the 60M third lane
+  (369389/368339 both resolved LOSS(2) at 60M); it stays
+  INDET - NOT a resolution - and becomes a 200M lane
+  candidate. Experiment dir n11-274934-supp60-0300z-20261226
+  (README/run60.sh/A60/B60 raws/run60.log/MANIFEST-sha256);
+  2 rows appended to the 7626 kit third-274934.txt
+  (original 4 rows byte-identical, blob cbfe35eb verified
+  before append). Ledger flag indet30 ->
+  indet30,supp60-third-INDET-60000001; no totals change for
+  this item.
+- 14791 kit first census (stake 468ef9f2, bridge 1dd6945,
+  ck1 4eb261ae, ck2 5f5873dd): 4 done keys audited 4/4
+  PASS 0 FAIL; all 22 raw-dir files git-blob-sha1
+  verified vs a fresh listing.
+- 339267 LOSS(2) @15M standard clean: gate 4/4
+  node-exact 3,432,935, third A/B pair-identical
+  3,938,507 clean, legal 96, done 03:17:08Z; dual
+  9809+14791 (9809 kit had no raws); matches ck1
+  exactly.
+- 427888 LOSS(2) @15M standard clean: gate 4/4
+  node-exact 6,017,528, third A/B pair-identical
+  7,012,962 clean, legal 92, done 03:19:58Z; dual
+  12549+14791 (12549 kit had legal probe only);
+  matches ck2 exactly.
+- 350133 LOSS(2) @15M standard clean (pre-measured
+  reuse): gate 4/4 node-exact 5,120,219, third A/B
+  pair-identical 6,029,228 clean, legal 108, done
+  22:12:51Z; new to the ledger.
+- 252032 LOSS(2) @15M (pre-measured reuse) is a
+  cross-kit duplicate of the 9496 record: gate 4/4
+  node-exact 5,008,420, third A/B pair-identical
+  5,884,296 clean, legal 108, done 14:45:34Z; every
+  value identical to the 9496 raws (cross-host
+  determinism, independent cold re-measure) ->
+  dupKeyPairs 7 -> 8.
+- k18cal census: 14791 stake START bracket 2 gate rows
+  (pp1/pp2 nodes 2,794,769, legal 88) + 1 third row
+  (3,206,199, ttOv 66,792, clean) all pin-exact ->
+  19 kits pass, counts 282 -> 284 gate / 141 -> 142
+  third.
+- Ledger: new kit 14791 (done 4 / pass 4); totals
+  619 -> 623 records / 612 -> 615 unique /
+  606 -> 609 LOSS(2) + 7 WIN(1) + 6 INDET-at-30M,
+  0 FAIL.
+- Battery status at audit time (observation only):
+  14767 silent since ck3 02:05:38Z (~85 min, 493322/
+  492988 in flight at last publication); 14791 active
+  (4/62, ck2 03:22:00Z); 11038/6126/12741 active per
+  addendum-36; 14788 staked 02:59Z, no keys yet.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
