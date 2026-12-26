@@ -1,0 +1,45 @@
+{
+  "check": "C12r-blockD",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c12r_blockD.js",
+  "date": "2026-12-26T22:04:00Z",
+  "zrange": [
+    81,
+    82
+  ],
+  "scope": "x=23..120, R=0..x+z+24",
+  "engine": {
+    "AM": 120,
+    "BM": 23,
+    "ZM": 83,
+    "RM": 226,
+    "NS": 55373472,
+    "packed_MB": 13.2
+  },
+  "single_engine": {
+    "VM": 143,
+    "ZM": 82,
+    "RM": 226
+  },
+  "pts": 34888,
+  "bad": 0,
+  "sum": 25012,
+  "perZ": {
+    "81": {
+      "pts": 17395,
+      "bad": 0
+    },
+    "82": {
+      "pts": 17493,
+      "bad": 0
+    }
+  },
+  "point_count_arithmetic": "z=81: 7007+98*106=17395; z=82: 7007+98*107=17493 (98 rows x=23..120, sum_x=7007)",
+  "mergePts": 10420,
+  "mergeBad": 0,
+  "merge_arithmetic": "z=81: x=23..57 (1400+35*106=5110); z=82: x=23..58 (1458+36*107=5310)",
+  "tailPts": 196,
+  "tailBad": 0,
+  "gates_all_pass": true,
+  "notes": "Extends C12r coverage from z=0..80 to z=0..82. First run mis-gated on a hand-arithmetic slip (34928 vs correct 34888); the loop count itself matched the correct declaration arithmetic exactly on first execution. K1258 stays observed. 11x11 UNKNOWN."
+}
