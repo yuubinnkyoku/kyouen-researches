@@ -1,6 +1,6 @@
 ---
 id: K3472
-title: "PELL-BAND & BAND-DANGER: Q=p² 帯の完全代数構造（負 Pell 列挙・BAND-FORCE・shared-split 強制・危険 3 形への全称還元）と h≤10³⁹ 全帯検証・新 p-素数メンバー"
+title: "PELL-BAND & BAND-DANGER & BAND-KILL: Q=p² 帯の完全代数構造（負 Pell 列挙・BAND-FORCE・shared-split 強制・危険形の 3→1 純化・{q,q²}/{q,q³} 全称排除）と h≤10³⁹ 全帯検証・新 p-素数メンバー"
 kind: theorem
 status: proved
 topics:
@@ -18,6 +18,8 @@ aliases:
   - BAND-NOP
   - BAND-XFLOOR
   - BAND-DANGER
+  - BAND-KILL
+  - BAND-4RQ
   - COMPOSITE-FLOOR
 relations:
   - depends_on K3469
@@ -39,6 +41,9 @@ evidence:
   - type: unit-test
     tool: pellband-selftest.js (BAND-DANGER 分類ロジック: 手計算 16 ケース + 2<=q0!=q1<=350 全組で danger <=> X<=5 の精確同値を総当たり検証 0 不一致 + 2 実装一致; 24 passed)
     claims: [BAND-DANGER classification soundness]
+  - type: full-enumeration
+    tool: bandgcd-check.js (1755Z addendum: p-prime band members h=3/4059/9587501471344016464299 re-enumerated in full (59 candidates, independent of the 50-candidate JSON cap): q0>p 59/59 (structural fact of BAND-KILL), gcd(q0,q1)>1 in 0, danger forms {q,q^2}/{q,q^3} 0 (BAND-KILL machine check), both-prime {q,q'} 0 (the single remaining danger form), near-misses q0-prime 2 / q1-prime 3 recorded)
+    claims: [BAND-KILL machine check, BAND-4RQ machine context]
 ---
 
 # PELL-BAND: Q = p² 帯の完全代数構造と R ≥ 16 への還元
@@ -176,17 +181,63 @@ Q = p² = ∏ℓᵢ^2aᵢ より R(Q) = ∏(2aᵢ+1)。p 合成数なら
 単一素べき ℓ^a (a ≥ 2) のとき R = 2a+1 ≥ 5、
 素因数 ≥ 2 個のとき R ≥ 3·3 = 9。∎
 
-## 系 9: K3470 未解決 (2) の完全分解
+## 定理 10: BAND-KILL（全称・証明済み・1755Z addendum・p 素数）
 
-**Q = p² 帯での R ≥ 16 は次に完全分解される:**
+**帯内候補で (q₀, q₁) = (q, q²) または (q, q³)（q 素数）は不可能。**
+したがって **R(M) < 16 ⟹ R(M) = 12 ⟹ q₀, q₁ がともに素数**
+（互いに異なる。BAND-NEQ）。R = 15 は全称的に起こらない。
 
-1. **p 合成数メンバー** ⟶ R ≥ 4R(Q) ≥ 20（K3470 未解決 (1) と同一の
-   還元。D-class census が空である限り）。
-2. **p 素数メンバー** ⟶ BAND-DANGER の 3 危険形
-   （q₀ = c²(p−2m)+p, q₁ = m²(p−2c)+p の具体的組の
-   {q,q'}, {q,q²}, {q,q³} 非存在）。
-   一般の D-class より**はるかに狭い**新しい標的。
-3. **Pell 末尾**: h > 10³⁹ のメンバー（Pell 再帰で無限に続く）。
+### 証明
+
+BAND-NEQ より q₀ < q₁ なので、危険形 {q,q²}/{q,q³} では
+q₀ = q（素数）、q₁ ∈ {q², q³} と定まる。このとき素数 q は
+q₀ と q₁ の両方を割る（q | q₀ ∧ q | q₁）。
+
+1. q ≠ p: BAND-NOP（p ∤ q₀q₁）。q = p なら p | q₀ で矛盾。
+2. u = p·q₀, v = p·q₁ より q | u ∧ q | v、すなわち **q | g**。
+3. K3470 SHARED-SOURCE: q ∤ k, q ∤ h, q | (t−b)(t+b)。
+   q | t+b なら q | Q = p² ⟹ q = p（除外）なので q ∤ t+b、
+   EXACT-ONE-OF より **q | t−b**。
+4. t−b = c(p−m) − m(p−c) = p(c−m)。q ∤ p より **q | m−c**。
+5. m > c ⟹ m−c ≥ 1、q 素数 ≥ 2 より **q ≤ m−c < m < k = cm < p**。
+6. 一方 q = q₀ = c²(p−2m)+p = p + c²(p−2m)。p > k = cm ≥ 2m より
+   p−2m ≥ 1、c ≥ 2 より **q > p**。
+
+5 と 6 は矛盾。∎
+
+### 注意（BAND-GCD は定理ではない）
+
+上の証明で使ったのは「共通素数 q が q₀ 自身」の場合のみ。
+一般の共通素数（q₀ の真の約数）は q ≤ m−c < p としか言えず、
+gcd(q₀, q₁) > 1 は全称的には排除されていない
+（機械 census: 59 候補で 0 件）。
+
+## 系 11: BAND-4RQ（全称・証明済み・p 素数）
+
+**R(M) = 3X ≥ 12 = 4R(Q)。すなわち Q = p² 帯（p 素数）は
+R ≥ 4R(Q) の全称化（K3470 未解決 (1)）に対する障害ではない。**
+（p 合成数は COMPOSITE-FLOOR により同じ還元を共有。）
+
+### 証明
+
+BAND-GENERIC（R = 3X）と BAND-XFLOOR（X ≥ 4）。∎
+
+## 系 12: K3470 未解決 (2) の最終純化（1755Z addendum）
+
+**Q = p² 帯での R ≥ 16 は次に純化される:**
+
+1. **p 合成数メンバー** ⟶ K3470 未解決 (1) と同一（COMPOSITE-FLOOR）。
+2. **p 素数メンバー** ⟶ **「q₀ = c²(p−2m)+p と q₁ = m²(p−2c)+p が
+   ともに素数になることはない」**（唯一の残り危険形 {q,q'}、
+   R = 12 = 4R(Q) ちょうど）。BAND-KILL により {q,q²}/{q,q³} は
+   全称排除済み。
+3. **Pell 末尾**: h > 10³⁹ のメンバー。
+
+エピステミック注記: {q,q'} は Bunyakovsky 型の条件（2つの
+p-一次形式が同時に素数）であり、**有限実験では排除できず、
+むしろ巨大メンバーで真に発生する可能性が残る**。もしこの形が
+存在すれば shared-split R ≥ 16 予想（K3469 未解決 (1)）の
+反例となる（R = 12）。この帯は予想の潜在的な反例 locus である。
 
 ## 機械検証（pellband-check.js・HMAX = 10³⁹・26 メンバー）
 
@@ -207,6 +258,14 @@ Q = p² = ∏ℓᵢ^2aᵢ より R(Q) = ∏(2aᵢ+1)。p 合成数なら
 - Pell リストと h ≤ 99999 総当たり Q = □ スキャンが完全一致。
 - pellband-selftest.js: BAND-DANGER 分類の単体テスト 24 件
   （2 ≤ q₀ ≠ q₁ ≤ 350 全組の danger ⟺ X ≤ 5 精確同値を含む）全 PASS。
+- **bandgcd-check.js（1755Z addendum）**: p 素数メンバー 3 個
+  （h = 3 / 4059 / 9587501471344016464299）の候補を JSON 上限
+  （50 件）に依らず再全列挙（59 件）し、
+  **q₀ > p 59/59**（BAND-KILL の構造的事実）、
+  gcd(q₀, q₁) > 1 が 0 件、{q,q²}/{q,q³} 0 件（BAND-KILL 機械確認）、
+  {q,q'} 両素数 0 件（唯一の残り危険形）、ニアミス
+  q₀ 素数 2 件（c = 574, 14350）・q₁ 素数 3 件（c = 1450,
+  1970050, 105988690）を記録。
 
 ## K3471 との接続
 
@@ -219,18 +278,25 @@ Q = 5741² 帯の唯一の候補（shared 5741, v = 1, m = −12）だが、
 
 ## 未解決
 
-1. **危険 3 形の全称排除**（p 素数メンバー）:
-   q₀ = c²(p−2m)+p が素数・素数平方・素数立方になる組合せの
-   非存在、または対 (q₀, q₁) としての非存在。
-   q₀ の素数 2 件・q₁ の素数 3 件は実在するので
-   「片側素数」は排除できない — ペアとしての排除が必要。
+1. **{q,q'} の全称排除（唯一の残り危険形・p 素数メンバー）**:
+   q₀ = c²(p−2m)+p と q₁ = m²(p−2c)+p がともに素数になる
+   組合せの非存在。{q,q²}/{q,q³} は BAND-KILL で全称排除済み。
+   q₀ 素数 2 件・q₁ 素数 3 件は実在するので「片側素数」は
+   排除できない — ペアとしての排除が必要。
    h ≤ 10³⁹ の 59 p-素数候補では 0 件。
+   **エピステミック注意: この形は Bunyakovsky 型で、巨大メンバーで
+   真に発生する可能性が残る。発生すれば shared-split R ≥ 16 予想の
+   反例（R = 12 = 4R(Q) ちょうど、R ≥ 4R(Q) 法則は破れない）。**
 2. **p-素数メンバーの無限性・密度**: Pell 列の p = y 座標の素数性。
    26 メンバー中 3 件（h = 3, 4059, 9.6×10²¹）。y の素数密度は
    未解析（Pell 数列の素数性は一般に難問）。
 3. **Pell 末尾**: h > 10³⁹ の帯メンバーの候補検証
    （メンバーは 5.5 倍刻みで指数的に増大、次は
    h ≈ 2.26×10²⁴ で k·p² の約数列挙が重い）。
+4. **gcd(q₀, q₁) > 1 の可能性**（BAND-KILL では排除されていない）:
+   共通素数 q は q | m−c ∧ q | c²(p−2c)+p を満たす必要がある。
+   59 候補で 0 件。もしあっても R ≥ 16 には影響しない
+   （X は増える方向）。
 
 ## スコープと注意
 

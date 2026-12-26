@@ -1,6 +1,8 @@
 # pellband: PELL-BAND — Q=p² 帯の完全代数構造・BAND-FORCE・BAND-DANGER・h≤10³⁹ 全帯検証・新 p-素数メンバー発見
 
-- 日時: 2026-12-26 1650Z（fastlane セッション・K3472）。
+- 日時: 2026-12-26 1650Z（fastlane セッション・K3472）+
+  **1755Z 追加**: BAND-KILL（{q,q²}/{q,q³} 全称排除）・
+  BAND-4RQ（帯は R ≥ 4R(Q) の障害でない）・bandgcd-check.js。
 - 前段: K3469（RICHNESS-FLOOR）・K3470（SHARED-SOURCE）・K3471（GAUSS-PAIR）。
   本 kit は **K3470 未解決 (2)「Q = p² 帯での R ≥ 16」** に直接攻撃する。
 - 入力: 出版済み sharedsource-1545z-20261226/scripts/ の lib-extra.js
@@ -126,6 +128,40 @@ R ≥ 16 の判定には影響しない。）
 - 2 実装（平方根検出版・乗法転写版 = pellband-check.js 本体と
   同一述語）の一致検証 0 不一致。
 - **24 passed, 0 failed**（pellband-selftest.log）。
+
+## 1755Z 追加結果（証明は K3472 本文・定理 10–系 12）
+
+11. **BAND-KILL（全称・証明済み・p 素数）**: 危険形 {q,q²}・{q,q³} は
+    全称的に不可能。証明: q₀ < q₁（BAND-NEQ）より q₀ = q（素数）、
+    q₁ ∈ {q², q³} と定まり、q は q₀・q₁ の両方を割る ⟹ q | g。
+    SHARED-SOURCE + EXACT-ONE-OF で q | t+b ⟹ q | Q = p² ⟹ q = p
+    （BAND-NOP で除外）なので q | t−b = p(c−m) ⟹ **q | m−c** ⟹
+    q ≤ m−c < m < k = cm < p。一方 q = q₀ = p + c²(p−2m) で
+    p−2m ≥ 1（p > k = cm ≥ 2m）より **q > p**。矛盾。
+    したがって **R(M) < 16 ⟹ R(M) = 12 ⟹ q₀, q₁ ともに素数**
+    （R = 15 は全称的に起こらない）。
+12. **BAND-4RQ（全称・証明済み）**: R(M) = 3X ≥ 12 = 4R(Q)。
+    **Q = p² 帯は R ≥ 4R(Q) 全称化（K3470 未解決 (1)）の障害ではない**
+    （p 合成数は COMPOSITE-FLOOR で同一還元）。
+13. **最終純化**: 帯の R ≥ 16 は「q₀ = c²(p−2m)+p と
+    q₁ = m²(p−2c)+p がともに素数になることはない」（唯一の残り
+    危険形 {q,q'}、R = 12 = 4R(Q) ちょうど）+ Pell 末尾に純化。
+    エピステミック注記: {q,q'} は Bunyakovsky 型条件で、巨大
+    メンバーで真に発生する可能性が残る。発生すれば shared-split
+    R ≥ 16 予想の反例（R = 12）。
+
+## bandgcd-check.js（1755Z・p 素数メンバー全候補再列挙）
+
+- h = 3 / 4059 / 9587501471344016464299 の 3 メンバー・全 59 候補を
+  JSON 上限（50 件）に依らず再列挙:
+  **q₀ > p 59/59**（BAND-KILL の構造的事実）、gcd(q₀,q₁) > 1 が
+  0 件、{q,q²}/{q,q³} 0 件、{q,q'} 両素数 0 件。
+- ニアミス: q₀ 素数 2 件（c = 574: q₀ = 4456297930505257526469006977、
+  c = 14350: q₀ = 2791781616903891043435588043201）・
+  q₁ 素数 3 件（c = 1450, 1970050, 105988690）。
+  両方同時は 0 件。
+- 出力: outputs/bandgcd-newmember.json・bandgcd-h4059.json・
+  bandgcd-h3.json。
 
 ## スコープと注意
 
