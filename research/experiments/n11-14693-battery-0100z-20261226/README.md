@@ -141,6 +141,34 @@ partner classes {6419, 7948, 9378, 10814, 12146, 13469}:
   11x11 empty board **UNKNOWN** (unchanged); verdicts NOT consumed;
   all rows adoption-pending scratch.
 
+## STOP_AT_WIN terminal (0100z closure state)
+
+- Runner r1 stopped at the first WIN: **287074 WIN(1) @15M**
+  (gate pp1-pp4 node-exact 8,435,964 result 1, third A/B
+  pair-identical 9,913,510 (inner 5,249,363) clean, legal 92 =
+  expected, done 01:37:56Z) - **first WIN witness for class
+  14693**, on a dual-service key also serving 7948. Terminal
+  9/62: 8 LOSS(2) + 287074 WIN(1); the 2 in-flight workers
+  (492701, 491714) ran to completion (both LOSS(2)), slice end
+  01:47:14Z elapsed 1673 s.
+- The 62-key set was NOT completed: 53 keys remain unmeasured;
+  the terminal state is the STOP_AT_WIN convention (10502
+  precedent, 56/62 terminal).
+- k18cal END PASS 01:49:00Z (gate 2,794,769 result 2, third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean - pins
+  matched).
+- merge_raw: 36 gate rows, 18 third rows (priority-order full
+  rebuild). Verdict CSV (costchild-verdict-14693.csv): 9 rows,
+  0 gate==third verdict mismatches, all third_pair identical.
+- Fixed audit over the full done set: **8 PASS + 287074
+  WIN-flags only** (WIN-gate-row; WIN-third-row - the expected
+  flags for a WIN key, no structural problem; 8910/14204/10502
+  convention).
+- WIN/LOSS adjudication and any registry closure delta (14693,
+  and the dual-service partner 7948) are the chain owner's call
+  alone. 11x11 empty board **UNKNOWN** (unchanged); verdicts NOT
+  consumed; all rows adoption-pending scratch.
+
 ## Next (resume plan)
 
 - Done-marker check -> verify (gate 4/4 node-exact, third A/B

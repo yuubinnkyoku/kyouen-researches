@@ -52,3 +52,17 @@ claim (0100z): class-14693 battery - u62-band viable_rank 172 =
   yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## STOP_AT_WIN terminal (0100z)
+
+- Terminal 9/62: 8 LOSS(2) + 287074 WIN(1) @15M (gate pp1-pp4
+  node-exact 8,435,964 result 1, third A/B pair-identical
+  9,913,510 clean, legal 92) - first WIN witness for class
+  14693, dual-service key also serving 7948. 53 keys remain
+  unmeasured (STOP_AT_WIN convention, 10502 precedent).
+- k18cal END PASS 01:49:00Z; merge 36/18 rows; verdict CSV 9
+  rows, 0 mismatches, all pairs identical; fixed audit 8 PASS +
+  287074 WIN-flags only (8910/14204/10502 convention).
+- Adjudication and registry closure delta (14693, 7948) are the
+  chain owner's alone. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch.
