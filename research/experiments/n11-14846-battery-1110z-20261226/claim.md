@@ -66,3 +66,28 @@ publisher line, 14788 takeover #2 owner).
   this host, fixed audit 1/1, runner after the 14767 runner drains
   (2-core host, no oversubscription). 11x11 empty board UNKNOWN;
   verdicts NOT consumed.
+
+claim (1650z): class-14846 battery takeover #3 - orphan claim, ownership
+moves to the 1650z long-term-lane session (14791 takeover #5 host,
+path-bug-fix publisher line).
+
+- Silence basis: ck2 (77a9d4b7, 14:25:26Z, keys 5/62 - 495367/495500
+  both LOSS(2) @15M) is the last 14846 measurement publish; the 1230z
+  takeover #2 lineage then went silent, no runner-log, no ck publish,
+  no further 14846 activity for ~175 min at the 17:2xZ pre-push
+  re-check (search_commits 14846: only this session's path-bug
+  hygiene republishes since), past the ~90-110 min takeover
+  threshold. Runner r1 died with the 1230z host env reset.
+- Path-bug fix first (this session): the 1230z session's ck2 raws
+  (495367/495500 5-file sets + runner r1 log) had been pushed to a
+  stray root n11-14846/ dir instead of the kit raw dir; republished
+  byte-exact to the kit path (git blob sha1 preserved per file,
+  fetch-back verified 11/11) and the stray root copies removed.
+- Protocol: kit re-bridge from main (13 kit files + 29 published
+  raws, git blob sha1 verified per file against a fresh directory
+  listing), k18cal START on this host, fixed audit over the 5 done
+  keys, runner r2 after the 14791 r05 runner drains (2-core host,
+  no oversubscription; this host also owns 14791 takeover #5).
+  57 keys remain.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
