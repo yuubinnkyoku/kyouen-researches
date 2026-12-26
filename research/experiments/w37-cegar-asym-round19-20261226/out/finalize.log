@@ -1,0 +1,69 @@
+{
+ "bottom_line": {
+  "models_total": 2,
+  "models_valid": 2,
+  "profiles": {
+   "H_A": 2
+  },
+  "aut_line_orders": {
+   "4": 2
+  },
+  "aut_bip_orders": {
+   "4": 2
+  },
+  "aut_all_complete": true,
+  "aut_trivial_count": 0,
+  "walk_hits_known1428": 2,
+  "literal_in_old1428": 0,
+  "literal_in_known1621": 0,
+  "literal_in_known10080": 0,
+  "new_orbit_candidates": 0,
+  "fixed_Y0_disjoint": 0,
+  "fixed_Y0_container": 0,
+  "note": "2 explicit valid models; both H_A, exact Aut order4/4 complete, both random-walk transport into known1428 with recovered explicit stabilizing h=g B g^-1. No Aut1/asymmetric, no new orbit/profile, no Y0-disjoint/container. Bounded sampling/CEGAR, not exhaustive."
+ },
+ "cegar": {
+  "idea": "Forbid h-invariance of found models: OR over 196 pairs {L,h(L)} of (x_L XOR x_{h(L)}) = 1. Tseitin z_pair=a XOR b (4 clauses/aux per pair), plus one 196-literal positive disjunction over z_pair. Each h constraint costs 196 aux vars + 785 clauses; exact no-good additionally blocks found 100-line model.",
+  "wave1_launched": 5,
+  "extra_launched": 3,
+  "total_workers_launched": 8,
+  "workers_with_model": 1,
+  "models_found": 1,
+  "iterations_completed": 1,
+  "initial_constraints_for_model0_worker": {
+   "base_clauses": 25600,
+   "blockers": 10091,
+   "blocker_pool": 10080,
+   "round18_blockers": 11,
+   "init_round18_stabilizers": 11,
+   "init_nvars": 2556,
+   "init_h_clauses": 8635,
+   "clauses_initial": 44326
+  },
+  "model0_cegar_step": {
+   "exact_nogood_clauses": 1,
+   "stabilizer_NAE_gadgets": 784,
+   "stabilizer_NAE_big_or": 1,
+   "total_clauses_added": 786,
+   "aux_vars_added": 196,
+   "nvars_after": 2752,
+   "clauses_after": 45112
+  },
+  "worker5101_after_step": "Second solve (idx=1) started with accumulated no-good+NAE clauses, nvars=2752, clauses=45112. No second model persisted; log ends at MODEL idx0 (last write 21:18:27 JST) with no INTERRUPT/DONE line. Process was lost in the ~21:20 session interruption, so second solve is censored, not a reported timeout/UNSAT.",
+  "extra_arms_note": "Three extra Glucose42 arms launched 21:20:07 JST (incl. one baseline without initial h clauses, nvars400/25611 clauses) only reached solver_built (last log writes 21:20:17 JST); no model rows or DONE lines persisted before session interruption. Censored.",
+  "interpretation": "The pipeline works end-to-end on model0: valid exact2of8 model -> literal walk path to known1428 -> verified h=gBg^-1 stabilizing D -> model violates NAE clause -> clause added incrementally -> solver resumed. Only one CEGAR iteration completed in the surviving run, far too few to exclude millions of known-orbit transports; negative result is bounded/implementation-level only."
+ },
+ "xor_hash": {
+  "idea": "Round18 startup bug (ps.Glucose41 absent) fixed in src/xor_worker.py. Random parity equations on line indicators encoded by Tseitin XOR chains and conjoined with exact-2of8 CNF; random targets; incremental solver; per-model exact no-goods.",
+  "workers_launched": 8,
+  "models_found": 1,
+  "solver_reported_done": 3,
+  "censored_no_done": 5,
+  "finite_runs_note": "Only three Glucose42 arms reached their own 780s maxtime and logged DONE: g42 h1 sz200 poolnone produced one model at solve_elapsed=242.33s (idx0), then idx1 ran 535.81s and was interrupted at total780.06s; g42 h2 sz128 pool1621 zero models, idx0 interrupted after778.88s total781.02s; g42 h3 sz96 pool10080 zero models, idx0 interrupted after808.86s total811.45s (interrupt latency). Five Cadical195/Cadical153/Cadical300 arms logged only startup/solver_built (last writes 21:04:31-34 JST), no model row and no INTERRUPT/DONE line; they are censored at session interruption, not UNSAT/timeout evidence.",
+  "xor_model_hash_parity_verified": true,
+  "interpretation": "One valid XOR-hash model found, independent parity check passed, but it is a known-orbit H_A transport (exact Aut4/4; independent Python walk hit known1428 at step5266 in the first quick_check and step24673 in the final rerun). Zero Aut1. Zero-model cells are censored/bounded and no evidence about infeasibility."
+ }
+}
+wrote results.jsonl, results_summary.json, summary.json
+MODEL 0 8815808068842819 cegar_g42_pool10080_s5101 H_A Aut 4 4 complete True ovY0 23 walk 66219
+MODEL 1 22a0944482014824 xor_g42_h1_sz200_none_s4105 H_A Aut 4 4 complete True ovY0 33 walk 24673

@@ -1,0 +1,38 @@
+{
+  "scope": "a=19 nonpartial normalized direct full-400-line CP-SAT (round19 scratch)",
+  "tag": "long240_w4_p2",
+  "timeout_s": 240.0,
+  "workers_per_case": 4,
+  "parallel_processes": 2,
+  "seed": 2026122619,
+  "fix_fiber_zero": false,
+  "n_cases": 1,
+  "total_wall_s": null,
+  "status_counts": {
+    "INFEASIBLE": 1
+  },
+  "all_infeasible": true,
+  "any_found": false,
+  "interrupted": true,
+  "interruption_note": "Environment gap terminated the orchestrator after n1_r24 solved; n1_r23 and n1_r26 child logs had no result. Only persisted JSON is n1_r24; not a complete stage.",
+  "cases": [
+    {
+      "n2": 1,
+      "rep": [
+        2,
+        4
+      ],
+      "status": "INFEASIBLE",
+      "wall": 9.46,
+      "process_wall_measured": 9.46,
+      "conflicts": 774,
+      "branches": 57407,
+      "workers": 4,
+      "timeout": 240.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "long240_w4_p2"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 id: K3458
-title: "Round18 非対称解のみを標的とした探索も既知pseudo orbitのみ: 完全未seed randomリスタートtabuが297 distinct新explicit2covers（H_A206/H_B50/Y0type41）、297/297がknown10080へSp walk命中（2M cap,min12/median9224/max103407）・terminal literal297。ランダム化PySAT列挙も11 distinct新explicitモデル全件H_A8/H_B1/Y0type2・Aut完全分類order4×8/order16×3・walk11/11既知1428命中・trivial Aut0。asymmetric/new profile候補0"
+title: "Round18-19 非対称解のみを標的とした探索も既知pseudo orbitのみ: 完全未seed random297 distinct新explicit（H_A206/H_B50/Y0type41）全件known10080へSp walk命中・terminal literal297。ランダム化PySAT11 distinct新explicit全件Aut order4×8/order16×3・walk既知1428命中。Round19 CEGAR stabilizer NAE＋XOR-hash SATは2 distinct新explicit H_A・exact Aut4・walk既知1428・明示stabilizer gBg^-1回収、round18 11モデルのstabilizerも全回収。trivial Aut・asymmetric・new profile候補は一貫して0"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -49,7 +49,22 @@ artifacts:
 - path: research/experiments/w37-asym-sat-round18-20261226/src/ir_aut_m2.c
   role: verifier
   note: "exact Aut line/coloured bip C実装。全11でcomplete"
-scope: "bounded heuristic samplingとsolver列挙。random297/SAT11の全件が既知orbit・非自明Autと正の移送/walkで確定したが、非対称2coverが存在しない証明ではない。固定Y0・a<24trade・新profile非存在は意味しない。"
+- path: research/experiments/w37-cegar-asym-round19-20261226/results_summary.json
+  role: certificate
+  note: "round19 CEGAR/XOR:2 distinct valid models H_A each exact Aut line/bip order4 complete,walk known1428 hit, recovered stabilizer h=gBg^-1 verified; Aut1=0"
+- path: research/experiments/w37-cegar-asym-round19-20261226/out/round18_transports.json
+  role: certificate
+  note: "round18 11モデル各 walk経路・transporter g・h=gBg^-1 permutation、11/11 h(D)=D/h²±I/8fixed/196pairs"
+- path: research/experiments/w37-cegar-asym-round19-20261226/REPORT.md
+  role: source
+  note: "詳細: NAE clause196aux/785clauses per h、CEGAR1 iteration、XOR-hash solver results/censored logs、限界"
+- path: research/experiments/w37-cegar-asym-round19-20261226/src/cegar_worker.py
+  role: solver
+  note: "CEGAR SAT worker: exact2of8+XOR hash+blockers+NAE stabilizer avoidance"
+- path: research/experiments/w37-cegar-asym-round19-20261226/out/quick_check.json
+  role: log
+  note: "2 model独立validation/Aut/walk/stabilizer recovery"
+scope: "bounded heuristic samplingとsolver列挙（round18 random/SAT、round19 CEGAR/XOR-hash）。random297/SAT11/CEGAR・XOR各1の全件が既知orbit・非自明Autと正の移送/walk・stabilizer回収で確定したが、非対称2coverが存在しない証明ではない。固定Y0・a<24trade・新profile非存在は意味しない。"
 evidence: |
   **(1) 完全未seed random multistartで新explicit297個、全件known10080移送**
   worker asym-random18はround14 randwalkをrestart付きrtabu等に拡張。完全random
@@ -86,6 +101,27 @@ evidence: |
     coversがすべて既知orbitに落ちる経験的証拠が蓄積。K3446分類と整合するが、
     非対称2cover非存在の証明ではない。探索はbounded、既知orbitが巨大で
     solverが近傍を返しやすいbiasも残る。
+  **(3) round19追記: CEGAR stabilizer avoidance＋XOR-hash SATも2新explicit既知orbit**
+  worker cegar19はround18の11モデル各についてtransvection walk経路を記録し、
+  行列積transporter gから h=gB_pseudo g^-1を明示回収。11/11でh(D)=D、
+  h²=±I、fixed lines8/pairs196、Dの具体的stabilizerを検証した。
+  これをNAE clause（h軌道pair196のXOR gadget196 aux+785 clauses per h）で
+  禁止し、round18の11 stabilizer constraints付きでSAT再探索（CEGAR）。
+  - XOR-hash SAT（Glucose42ランダムparity hash付きexact2of8）が
+    **新explicitモデル1個**、100linesloads2、profile H_A、overlapY0=33、
+    既知1428/1621/10080 literal非member。exact Aut line/bip complete order4。
+    random walk既知1428 hit（step5266/24673）、h回収検証済。
+  - CEGAR SAT（Glucose42、pool10080 block、NAE constraints）が
+    **新explicitモデル1個**、H_A、overlapY0=23、Aut line/bip order4 complete。
+    walk known1428 hit step80324/66219、h回収検証済。
+    model0をexact no-good＋h NAEでblockしclauses45112へ更新後継続したが
+    追加モデルなし（session interruptionでcensored、UNSATでない）。
+  - 8 CEGAR arms中モデル生成1、他はDONE行なしcensored。XOR8 arms中
+    Glucose42 3 armsが自己780秒到達（h1×200が上記1モデル、他2 zero-model）、
+    他5 Cadical armsはstartupのみでcensored。XOR parity独立再検証pass。
+  - よってround19もAut1/asymmetric/neworbit/Y0-disjoint候補0。CEGARは
+    1 stabilizer subsetを除外しただけで既知orbit全体のごく一部、bounded evidence。
+    tracked `w37-cegar-asym-round19-20261226`2.38MB。
 ---
 
 ## 要約
@@ -97,4 +133,6 @@ Round17分類で残る新2-cover標的は非対称解のみとなりました。
 exact Autがorder4×8・order16×3の非自明対称性持ちでした。新profile・
 trivial Aut・orbit外候補は0。非対称解のみを狙った広範なbounded探索でも
 既知pseudo orbit海に留まる経験的証拠が強まりましたが、非対称2coverの
-非存在証明ではありません。
+非存在証明ではありません。Round19はCEGARでround18 11モデルの明示stabilizer
+h=gBg^-1をNAE禁止し、XOR-hash SATと合わせて更に2つの新explicit H_Aモデルを
+得ましたが、両方exact Aut4・walk既知1428命中・h回収済みで、やはり候補0でした。

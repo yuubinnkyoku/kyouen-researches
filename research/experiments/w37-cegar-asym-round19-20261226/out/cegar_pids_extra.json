@@ -1,0 +1,35 @@
+[
+  {
+    "tag": "cegar_g42_pool10080_s5201",
+    "pid": 3488,
+    "solver": "glucose42",
+    "seed": 5201,
+    "perm": 0,
+    "rndphase": 1,
+    "shuffle": 1,
+    "pool": "10080",
+    "init_h": 1
+  },
+  {
+    "tag": "cegar_g42_poolnone_s5202",
+    "pid": 21652,
+    "solver": "glucose42",
+    "seed": 5202,
+    "perm": 1,
+    "rndphase": 0,
+    "shuffle": 1,
+    "pool": "none",
+    "init_h": 0
+  },
+  {
+    "tag": "cegar_g42_poolnone_s5203",
+    "pid": 27564,
+    "solver": "glucose42",
+    "seed": 5203,
+    "perm": 1,
+    "rndphase": 1,
+    "shuffle": 0,
+    "pool": "none",
+    "init_h": 1
+  }
+]

@@ -1,0 +1,179 @@
+{
+ "experiment": "w37-asym-round19-cegar (task-89)",
+ "generated_at": 1798302853.5796058,
+ "generated_at_jst": "2026-12-27T01:30+09:00",
+ "scratch_only": true,
+ "tracked_edits": 0,
+ "commits": 0,
+ "bottom_line": {
+  "models_total": 2,
+  "models_valid": 2,
+  "profiles": {
+   "H_A": 2
+  },
+  "aut_line_orders": {
+   "4": 2
+  },
+  "aut_bip_orders": {
+   "4": 2
+  },
+  "aut_all_complete": true,
+  "aut_trivial_count": 0,
+  "walk_hits_known1428": 2,
+  "literal_in_old1428": 0,
+  "literal_in_known1621": 0,
+  "literal_in_known10080": 0,
+  "new_orbit_candidates": 0,
+  "fixed_Y0_disjoint": 0,
+  "fixed_Y0_container": 0,
+  "note": "2 explicit valid models; both H_A, exact Aut order4/4 complete, both random-walk transport into known1428 with recovered explicit stabilizing h=g B g^-1. No Aut1/asymmetric, no new orbit/profile, no Y0-disjoint/container. Bounded sampling/CEGAR, not exhaustive."
+ },
+ "models": [
+  {
+   "idx": 0,
+   "hex": "881580806884281940083480940c82088a40490509048680414864200c4420c61090090a0a0b00a21406041908a1461409a0",
+   "tag": "cegar_g42_pool10080_s5101",
+   "solver": "glucose42",
+   "profile_label": "H_A",
+   "overlap_Y0": 23,
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_line_complete": true,
+   "aut_bip_complete": true,
+   "asymmetric_trivial_aut": false,
+   "in_old1428": false,
+   "in_known1621": false,
+   "in_known10080": false,
+   "walk_known1428": {
+    "hit_step": 66219,
+    "max_steps": 3000000,
+    "terminal_in_known1428": true,
+    "recovered_stabilizer": true
+   },
+   "existing_known_orbit_evidence": "walk_recovered_stabilizer_h=gBg^-1"
+  },
+  {
+   "idx": 1,
+   "hex": "22a09444820148248888c4010c0c61081a00844524510880460501a884104425044a221010318c0c03011142218834060382",
+   "tag": "xor_g42_h1_sz200_none_s4105",
+   "solver": "glucose42",
+   "profile_label": "H_A",
+   "overlap_Y0": 33,
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_line_complete": true,
+   "aut_bip_complete": true,
+   "asymmetric_trivial_aut": false,
+   "in_old1428": false,
+   "in_known1621": false,
+   "in_known10080": false,
+   "walk_known1428": {
+    "hit_step": 24673,
+    "max_steps": 3000000,
+    "terminal_in_known1428": true,
+    "recovered_stabilizer": true
+   },
+   "existing_known_orbit_evidence": "walk_recovered_stabilizer_h=gBg^-1"
+  }
+ ],
+ "round18_transport_preload": {
+  "models": 11,
+  "all_success": true,
+  "all_stabilize_D": true,
+  "hit_steps": [
+   15196,
+   96813,
+   74689,
+   25923,
+   92045,
+   6113,
+   223800,
+   12171,
+   41041,
+   317491,
+   102647
+  ],
+  "line_fixed": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "line_pairs": [
+   196,
+   196,
+   196,
+   196,
+   196,
+   196,
+   196,
+   196,
+   196,
+   196,
+   196
+  ],
+  "note": "For each of the 11 tracked round18 SAT models, recorded transvection walk path D->known1428; g=prod T_r^-1 maps K to D, h=g B_pseudo g^-1 stabilizes D; independent line-perm check h(D)=D, h^2=+-I, 8 fixed lines/196 pairs. h_perm stored in out/round18_transports.json."
+ },
+ "cegar": {
+  "idea": "Forbid h-invariance of found models: OR over 196 pairs {L,h(L)} of (x_L XOR x_{h(L)}) = 1. Tseitin z_pair=a XOR b (4 clauses/aux per pair), plus one 196-literal positive disjunction over z_pair. Each h constraint costs 196 aux vars + 785 clauses; exact no-good additionally blocks found 100-line model.",
+  "wave1_launched": 5,
+  "extra_launched": 3,
+  "total_workers_launched": 8,
+  "workers_with_model": 1,
+  "models_found": 1,
+  "iterations_completed": 1,
+  "initial_constraints_for_model0_worker": {
+   "base_clauses": 25600,
+   "blockers": 10091,
+   "blocker_pool": 10080,
+   "round18_blockers": 11,
+   "init_round18_stabilizers": 11,
+   "init_nvars": 2556,
+   "init_h_clauses": 8635,
+   "clauses_initial": 44326
+  },
+  "model0_cegar_step": {
+   "exact_nogood_clauses": 1,
+   "stabilizer_NAE_gadgets": 784,
+   "stabilizer_NAE_big_or": 1,
+   "total_clauses_added": 786,
+   "aux_vars_added": 196,
+   "nvars_after": 2752,
+   "clauses_after": 45112
+  },
+  "worker5101_after_step": "Second solve (idx=1) started with accumulated no-good+NAE clauses, nvars=2752, clauses=45112. No second model persisted; log ends at MODEL idx0 (last write 21:18:27 JST) with no INTERRUPT/DONE line. Process was lost in the ~21:20 session interruption, so second solve is censored, not a reported timeout/UNSAT.",
+  "extra_arms_note": "Three extra Glucose42 arms launched 21:20:07 JST (incl. one baseline without initial h clauses, nvars400/25611 clauses) only reached solver_built (last log writes 21:20:17 JST); no model rows or DONE lines persisted before session interruption. Censored.",
+  "interpretation": "The pipeline works end-to-end on model0: valid exact2of8 model -> literal walk path to known1428 -> verified h=gBg^-1 stabilizing D -> model violates NAE clause -> clause added incrementally -> solver resumed. Only one CEGAR iteration completed in the surviving run, far too few to exclude millions of known-orbit transports; negative result is bounded/implementation-level only."
+ },
+ "xor_hash": {
+  "idea": "Round18 startup bug (ps.Glucose41 absent) fixed in src/xor_worker.py. Random parity equations on line indicators encoded by Tseitin XOR chains and conjoined with exact-2of8 CNF; random targets; incremental solver; per-model exact no-goods.",
+  "workers_launched": 8,
+  "models_found": 1,
+  "solver_reported_done": 3,
+  "censored_no_done": 5,
+  "finite_runs_note": "Only three Glucose42 arms reached their own 780s maxtime and logged DONE: g42 h1 sz200 poolnone produced one model at solve_elapsed=242.33s (idx0), then idx1 ran 535.81s and was interrupted at total780.06s; g42 h2 sz128 pool1621 zero models, idx0 interrupted after778.88s total781.02s; g42 h3 sz96 pool10080 zero models, idx0 interrupted after808.86s total811.45s (interrupt latency). Five Cadical195/Cadical153/Cadical300 arms logged only startup/solver_built (last writes 21:04:31-34 JST), no model row and no INTERRUPT/DONE line; they are censored at session interruption, not UNSAT/timeout evidence.",
+  "xor_model_hash_parity_verified": true,
+  "interpretation": "One valid XOR-hash model found, independent parity check passed, but it is a known-orbit H_A transport (exact Aut4/4; independent Python walk hit known1428 at step5266 in the first quick_check and step24673 in the final rerun). Zero Aut1. Zero-model cells are censored/bounded and no evidence about infeasibility."
+ },
+ "honest_limits": [
+  "No trivial-stabilizer/asymmetric 2-cover, no new orbit/profile, no Y0-disjoint cover and no Y0-containing m4 was found; this is NOT a non-existence proof.",
+  "Both models have exact complete Aut order4 on line and colored bipartite graphs and positive literal walks into known1428; both are existing pseudo-involution orbit transports.",
+  "Only one round19 CEGAR model/iteration completed. Eight CEGAR workers launched; seven produced no model row and are censored (no persisted DONE/UNSAT). Two finite Glucose42 XOR arms with zero models are censored interrupts at maxtime, not UNSAT; five other XOR arms are censored without terminal lines.",
+  "CEGAR excluded only 11 round18 stabilizers initially plus model0's recovered h. Each h-invariance exclusion removes at most Fix(h), a tiny fraction of the huge known orbit; one iteration cannot exhaust or strongly sample the symmetric basin.",
+  "Search times were 21:04-21:20 JST 2026-12-26 in a shared CPU environment and ended at an infrastructure/session interruption, not solver-proven exhaustion."
+ ],
+ "reproduce": {
+  "prep": "python -u src/prep_transvections.py",
+  "round18_transports": "python -u src/extract_round18.py",
+  "xor": "python -u src/xor_worker.py --solver glucose42 --tag <tag> --seed 4105 --perm 1 --rndphase 1 --shuffle 1 --pool none --hashes 1 --hash_size 200 --maxtime 780  (see workers table for all arms)",
+  "cegar": "python -u src/cegar_worker.py --solver glucose42 --tag cegar_g42_pool10080_s5101 --seed 5101 --perm 1 --rndphase 1 --shuffle 1 --pool 10080 --maxtime 840 --walksteps 3000000  (see workers table for all arms)",
+  "validation": "python -u src/quick_check.py; bin/ir_aut_m2.exe out/geometry.txt out/tasks.bin out/aut_results.jsonl 4 4096; python -u src/finalize.py"
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "audit": "compact a19 structural arithmetic audit",
+ "timestamp": "2026-12-27 01:29:36",
+ "wall_s": 1.54,
+ "patterns": 35,
+ "patterns_brute_equal_derived": true,
+ "degree_tuple_set": [
+  [
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   1,
+   1,
+   2
+  ],
+  [
+   1,
+   1,
+   1,
+   3
+  ],
+  [
+   1,
+   1,
+   1,
+   4
+  ],
+  [
+   1,
+   1,
+   2,
+   1
+  ],
+  [
+   1,
+   1,
+   2,
+   2
+  ],
+  [
+   1,
+   1,
+   2,
+   3
+  ],
+  [
+   1,
+   1,
+   3,
+   1
+  ],
+  [
+   1,
+   1,
+   3,
+   2
+  ],
+  [
+   1,
+   1,
+   4,
+   1
+  ],
+  [
+   1,
+   2,
+   1,
+   1
+  ],
+  [
+   1,
+   2,
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   1,
+   3
+  ],
+  [
+   1,
+   2,
+   2,
+   1
+  ],
+  [
+   1,
+   2,
+   2,
+   2
+  ],
+  [
+   1,
+   2,
+   3,
+   1
+  ],
+  [
+   1,
+   3,
+   1,
+   1
+  ],
+  [
+   1,
+   3,
+   1,
+   2
+  ],
+  [
+   1,
+   3,
+   2,
+   1
+  ],
+  [
+   1,
+   4,
+   1,
+   1
+  ],
+  [
+   2,
+   1,
+   1,
+   1
+  ],
+  [
+   2,
+   1,
+   1,
+   2
+  ],
+  [
+   2,
+   1,
+   1,
+   3
+  ],
+  [
+   2,
+   1,
+   2,
+   1
+  ],
+  [
+   2,
+   1,
+   2,
+   2
+  ],
+  [
+   2,
+   1,
+   3,
+   1
+  ],
+  [
+   2,
+   2,
+   1,
+   1
+  ],
+  [
+   2,
+   2,
+   1,
+   2
+  ],
+  [
+   2,
+   2,
+   2,
+   1
+  ],
+  [
+   2,
+   3,
+   1,
+   1
+  ],
+  [
+   3,
+   1,
+   1,
+   1
+  ],
+  [
+   3,
+   1,
+   1,
+   2
+  ],
+  [
+   3,
+   1,
+   2,
+   1
+  ],
+  [
+   3,
+   2,
+   1,
+   1
+  ],
+  [
+   4,
+   1,
+   1,
+   1
+  ]
+ ],
+ "degree_set_size": 35,
+ "S_distribution": {
+  "4": 1,
+  "5": 4,
+  "6": 10,
+  "7": 20
+ },
+ "all_patterns_pass_counts_capacity": true,
+ "reps": [
+  {
+   "rep": [
+    2,
+    3
+   ],
+   "n_patterns": 35,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "max_shared": 294,
+   "max_vars": 0,
+   "max_cons": 0
+  },
+  {
+   "rep": [
+    2,
+    4
+   ],
+   "n_patterns": 35,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "max_shared": 294,
+   "max_vars": 0,
+   "max_cons": 0
+  },
+  {
+   "rep": [
+    2,
+    6
+   ],
+   "n_patterns": 35,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "max_shared": 294,
+   "max_vars": 0,
+   "max_cons": 0
+  },
+  {
+   "rep": [
+    2,
+    7
+   ],
+   "n_patterns": 35,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "max_shared": 294,
+   "max_vars": 0,
+   "max_cons": 0
+  },
+  {
+   "rep": [
+    4,
+    6
+   ],
+   "n_patterns": 35,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "max_shared": 294,
+   "max_vars": 0,
+   "max_cons": 0
+  }
+ ],
+ "note": "Geometry class sizes and candidate universes checked for all 35 patterns x 5 reps; fixed lines through p0=0 and no candidate through p0 asserted."
+}

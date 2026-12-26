@@ -1,0 +1,400 @@
+{
+ "task": "task-90",
+ "question": "Does a 2-cover disjoint from Y0 exist? Escape attempt from round18 fixed-Y0 low-energy basins.",
+ "witness_found": false,
+ "validated_hits_E0": 0,
+ "all_task_best_masks_validated": 536,
+ "all_distinct_VISIT_masks_validated": 3424,
+ "runs": {
+  "gls_main.tsv": {
+   "mode": "gls",
+   "tasks": 64,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 10,
+    "24": 49,
+    "26": 5
+   },
+   "minE": 16,
+   "total_steps": 1407869,
+   "total_task_ms": 641893.0,
+   "validated_tasks": 64,
+   "distinct_best_masks": 34,
+   "visit_rows": 27312
+  },
+  "kick_plateau.tsv": {
+   "mode": "kick",
+   "tasks": 96,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 2,
+    "24": 94
+   },
+   "minE": 16,
+   "total_steps": 4797336,
+   "total_task_ms": 482322.0,
+   "validated_tasks": 96,
+   "distinct_best_masks": 96,
+   "visit_rows": 3247
+  },
+  "kick_plateau_strong.tsv": {
+   "mode": "kick",
+   "tasks": 64,
+   "hits": 0,
+   "bestE_hist": {
+    "24": 64
+   },
+   "minE": 24,
+   "total_steps": 2480928,
+   "total_task_ms": 257212.0,
+   "validated_tasks": 64,
+   "distinct_best_masks": 64,
+   "visit_rows": 1217
+  },
+  "kopt2_seeds.tsv": {
+   "mode": "kopt2",
+   "tasks": 36,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 6,
+    "24": 27,
+    "26": 3
+   },
+   "minE": 16,
+   "total_steps": 36,
+   "total_task_ms": 14300.0,
+   "validated_tasks": 36,
+   "distinct_best_masks": 34,
+   "visit_rows": 0
+  },
+  "smoke_gls.tsv": {
+   "mode": "gls",
+   "tasks": 16,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 2,
+    "24": 13,
+    "26": 1
+   },
+   "minE": 16,
+   "total_steps": 90407,
+   "total_task_ms": 32004.0,
+   "validated_tasks": 16,
+   "distinct_best_masks": 16,
+   "visit_rows": 953
+  },
+  "smoke_kick.tsv": {
+   "mode": "kick",
+   "tasks": 4,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 1,
+    "24": 3
+   },
+   "minE": 16,
+   "total_steps": 124576,
+   "total_task_ms": 8003.0,
+   "validated_tasks": 4,
+   "distinct_best_masks": 4,
+   "visit_rows": 64
+  },
+  "smoke_wtabu_rand.tsv": {
+   "mode": "wtabu",
+   "tasks": 16,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 2,
+    "24": 13,
+    "26": 1
+   },
+   "minE": 16,
+   "total_steps": 144256,
+   "total_task_ms": 32085.0,
+   "validated_tasks": 16,
+   "distinct_best_masks": 16,
+   "visit_rows": 170
+  },
+  "wtabu_children.tsv": {
+   "mode": "wtabu",
+   "tasks": 240,
+   "hits": 0,
+   "bestE_hist": {
+    "16": 95,
+    "24": 130,
+    "32": 1,
+    "38": 1,
+    "40": 2,
+    "46": 3,
+    "48": 1,
+    "50": 2,
+    "52": 3,
+    "54": 1,
+    "58": 1
+   },
+   "minE": 16,
+   "total_steps": 1786752,
+   "total_task_ms": 367343.0,
+   "validated_tasks": 240,
+   "distinct_best_masks": 146,
+   "visit_rows": 1188
+  }
+ },
+ "overall_task_best_minE": 16,
+ "overall_task_best_hist": {
+  "16": 118,
+  "24": 393,
+  "26": 10,
+  "32": 1,
+  "38": 1,
+  "40": 2,
+  "46": 3,
+  "48": 1,
+  "50": 2,
+  "52": 3,
+  "54": 1,
+  "58": 1
+ },
+ "visit_rows_by_E": {
+  "16": 280,
+  "24": 24392,
+  "26": 79,
+  "28": 77,
+  "30": 4708,
+  "32": 4615
+ },
+ "visit_distinct_masks_by_E": {
+  "16": 4,
+  "24": 2937,
+  "26": 64,
+  "28": 75,
+  "30": 212,
+  "32": 117
+ },
+ "visit_by_file_E": {
+  "gls_main.tsv": {
+   "16": 60,
+   "24": 17812,
+   "26": 40,
+   "28": 77,
+   "30": 4708,
+   "32": 4615
+  },
+  "kick_plateau.tsv": {
+   "16": 33,
+   "24": 3214
+  },
+  "kick_plateau_strong.tsv": {
+   "24": 1217
+  },
+  "smoke_gls.tsv": {
+   "16": 16,
+   "24": 929,
+   "26": 8
+  },
+  "smoke_kick.tsv": {
+   "16": 16,
+   "24": 48
+  },
+  "smoke_wtabu_rand.tsv": {
+   "16": 1,
+   "24": 138,
+   "26": 31
+  },
+  "wtabu_children.tsv": {
+   "16": 154,
+   "24": 1034
+  }
+ },
+ "E16": {
+  "distinct_masks_total": 4,
+  "round18_masks": 4,
+  "new_masks_beyond_round18": 0,
+  "load_histograms": {
+   "((1, 8), (2, 384), (3, 8))": 4
+  },
+  "states": [
+   {
+    "hex": "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+    "in_r18": true,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "high": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "low_is_D": true,
+    "supports_subset_D": true
+   },
+   {
+    "hex": "0c412600340491200d208c110610608a0410a8484888109218812812402508520c08c0c82808485802282306250889122414",
+    "in_r18": true,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "high": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "low_is_D": true,
+    "supports_subset_D": true
+   },
+   {
+    "hex": "4404c508411448801981104a0c4042630020d8080a128a014a00a43042086308018c2282600a0158280218442c8900c4a20a",
+    "in_r18": true,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "high": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "low_is_D": true,
+    "supports_subset_D": true
+   },
+   {
+    "hex": "8404620065241110882410d2050242228440aa00c402189488208a01c03050904908448661001150028a89042e0c09282860",
+    "in_r18": true,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "high": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "low_is_D": true,
+    "supports_subset_D": true
+   }
+  ]
+ },
+ "E24_plateau": {
+  "distinct_visited_masks": 2937,
+  "round18_E24_best_masks": 27,
+  "exact_matches_round18": 27,
+  "new_vs_round18": 2910,
+  "load_histograms": {
+   "((1, 12), (2, 376), (3, 12))": 2937
+  },
+  "distinct_defect_supports_low_high": 1662,
+  "support_completely_disjoint_from_D": 1835,
+  "low_in_D_hist": {
+   "0": 2854,
+   "1": 32,
+   "2": 4,
+   "12": 47
+  },
+  "high_in_D_hist": {
+   "0": 1918,
+   "2": 900,
+   "4": 119
+  },
+  "note": "E24 plateau masks are visited states (local minima of weighted GLS descent), not necessarily round18-style best masks; every distinct mask was re-verified from tracked geometry."
+ },
+ "kopt2": {
+  "kopt2_seeds.tsv": {
+   "rows": 36,
+   "lastD_hist": {
+    "0": 27,
+    "6": 3,
+    "16": 6
+   },
+   "rows_with_negative_2swap": 0,
+   "twoSteps_total": 0,
+   "oneSteps_total": 0,
+   "min_lastD": 0,
+   "startE_hist": {
+    "16": 6,
+    "24": 27,
+    "26": 3
+   }
+  },
+  "kopt2_gls24.tsv": {
+   "rows": 547,
+   "lastD_hist": {
+    "0": 543,
+    "16": 4
+   },
+   "rows_with_negative_2swap": 0,
+   "twoSteps_total": 0,
+   "oneSteps_total": 0,
+   "min_lastD": 0,
+   "startE_hist": {
+    "16": 4,
+    "24": 543
+   }
+  }
+ },
+ "hits": []
+}

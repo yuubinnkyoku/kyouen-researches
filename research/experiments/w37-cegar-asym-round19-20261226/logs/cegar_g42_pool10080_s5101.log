@@ -1,0 +1,5 @@
+START tag=cegar_g42_pool10080_s5101 solver=glucose42 seed=5101 perm=1 rndphase=1 shuffle=1 pool=10080(10080) blockers_plus_r18=10091 base=25600 total_clauses_initial=44326 nvars_initial=2556 init_h=11 init_h_clauses=8635 maxtime=840.0 walksteps=3000000
+set_phases ok
+solver_built elapsed=5.32
+CEGAR_ADD idx=0 hex=0x881580806884281940083480940c82088a40490509048680414864200c4420c61090090a0a0b00a21406041908a1461409a0 profile=H_A walk_hit=80324 h_fixed=8 h_pairs=196 added_clauses=786 nvars_now=2752 h_added_total=1
+MODEL idx=0 valid=True profile=H_A solve_elapsed=235.89 total=249.94 hex=0x881580806884281940083480940c82088a40490509048680414864200c4420c61090090a0a0b00a21406041908a1461409a0

@@ -1,0 +1,6586 @@
+{
+ "task": "task-87 a19 normalized direct CP-SAT + compact pattern cross-check, round19 (scratch only; no tracked edits/commits)",
+ "generated": "2026-12-27 01:41:04",
+ "scope": "W(3,7) a=19 nonpartial incidence trades; direct normalized full-400-line CP-SAT (55 cases = n2 1..11 x 5 H8 R-pair reps) and independent compact Gamma-degree/pattern CP-SAT (35 patterns x 5 reps = 175 cases).",
+ "tracked_inputs_checked": {
+  "pattern_bounds_a19": {
+   "path": "research/experiments/w37-trade-round9-20261226/output/pattern_bounds.json",
+   "allowed_n2_nonpartial": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "max_n2": 11,
+   "n3": 0,
+   "n4": 0,
+   "k2_bound": "a<=23 => k_p<=2",
+   "note": "a<=23 => k_p<=2 (n3=n4=0); nonpartial n2>=1 restricted by k<=2 inequality; partial n2=0"
+  },
+  "round9_partial_a19": {
+   "path": "research/experiments/w37-trade-round9-20261226/output/runs_summary.json",
+   "row": {
+    "file": "partial_a19.json",
+    "tag": "partial_a19",
+    "a": 19,
+    "n2": 0,
+    "partial": true,
+    "workers": 2,
+    "time_limit": 90.0,
+    "status": "INFEASIBLE",
+    "wall_s": 46.326,
+    "solve_s": 46.02,
+    "conflicts": 739,
+    "branches": 10268,
+    "found": false,
+    "verification_ok": null
+   },
+   "note": "tracked partial-spread a=19 (n2=0) already INFEASIBLE in round9; not re-run here"
+  },
+  "normalization_H8": {
+   "path_tracked_round17_rerun": "research/experiments/w37-a17-trade-round17-20261226/output/symmetry_orbits.json",
+   "reps": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     4,
+     6
+    ]
+   ],
+   "note": "H8 certificate inherited unchanged from tracked round16/round17; not re-run by this worker. Reps (2,3),(2,4),(2,6),(2,7),(4,6) are the five R-pair orbits in the fibre p0=0,A-pair=(line0,line1); these are the pairs abbreviated 23/24/26/27/46 in tracked round17 filenames/README."
+  },
+  "common_py": {
+   "sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+   "tracked_round18_copy_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+   "note": "byte-identical copy of tracked round18 common.py (itself tracked round16/17 verifier copy)."
+  }
+ },
+ "direct_model": {
+  "script": "scratch/a19-trade-round19/run_one_a19.py",
+  "encoding": "P,N Bool over 400 canonical lines; sum P=sum N=19; P_l+N_l<=1; P0=P1=1 and N_r0=N_r1=1 for each of five H8 R-pair reps; kp,kn IntVar(0,2) equal incidence sums and kp=kn; z Bool with kp<=1+z, kp>=2z (z iff k_p=2); sum z=n2. No extra constraint in any reported attempt (fix_fiber_zero=false everywhere). 2000 vars, 2407 constraints per case.",
+  "attempts": [
+   {
+    "tag": "quick45_w1",
+    "summary": {
+     "tag": "quick45_w1",
+     "timeout_s": 45.0,
+     "workers_per_case": 1,
+     "parallel_processes": 8,
+     "seed": 2026122619,
+     "fix_fiber_zero": false,
+     "n_cases": 55,
+     "total_wall_s": 458.44,
+     "status_counts": {
+      "EXTERNAL_TIMEOUT": 10,
+      "INFEASIBLE": 1,
+      "UNKNOWN": 44
+     },
+     "all_infeasible": false,
+     "any_found": false,
+     "interrupted": null,
+     "interruption_note": null,
+     "summary_file": "quick45_w1_summary.json",
+     "cases_in_summary": 55
+    },
+    "persisted_case_json": 45,
+    "attempted_cases": 55,
+    "status_counts": {
+     "UNKNOWN": 44,
+     "INFEASIBLE": 1,
+     "EXTERNAL_TIMEOUT": 10
+    },
+    "any_found": false,
+    "note": null
+   },
+   {
+    "tag": "long240_w4_p2",
+    "summary": {
+     "tag": "long240_w4_p2",
+     "timeout_s": 240.0,
+     "workers_per_case": 4,
+     "parallel_processes": 2,
+     "seed": 2026122619,
+     "fix_fiber_zero": false,
+     "n_cases": 1,
+     "total_wall_s": 54.23,
+     "status_counts": {
+      "INFEASIBLE": 1
+     },
+     "all_infeasible": true,
+     "any_found": false,
+     "interrupted": true,
+     "interruption_note": "Environment gap terminated the orchestrator (job reported killed before exit) after n1_r24 solved; n1_r23 and n1_r26 child logs had no result. Only persisted JSON is n1_r24 (solve wall 9.46 s, measured external process wall 54.23 s); not a complete stage.",
+     "summary_file": "long240_w4_p2_partial_summary.json",
+     "cases_in_summary": 1
+    },
+    "persisted_case_json": 1,
+    "attempted_cases": 1,
+    "status_counts": {
+     "INFEASIBLE": 1
+    },
+    "any_found": false,
+    "note": "interrupted orchestrator after n1_r24 solved; only persisted rows included; n1_r23 and n1_r26 child logs had no result"
+   },
+   {
+    "tag": "rep180_w8_p1_n1",
+    "summary": {
+     "tag": "rep180_w8_p1_n1",
+     "timeout_s": 180.0,
+     "workers_per_case": 8,
+     "parallel_processes": 1,
+     "seed": 2026122619,
+     "fix_fiber_zero": false,
+     "n_cases": 4,
+     "total_wall_s": 97.98,
+     "status_counts": {
+      "INFEASIBLE": 4
+     },
+     "all_infeasible": true,
+     "any_found": false,
+     "interrupted": null,
+     "interruption_note": null,
+     "summary_file": "rep180_w8_p1_n1_summary.json",
+     "cases_in_summary": 4
+    },
+    "persisted_case_json": 4,
+    "attempted_cases": 4,
+    "status_counts": {
+     "INFEASIBLE": 4
+    },
+    "any_found": false,
+    "note": null
+   },
+   {
+    "tag": "rep180_w8_p2_n2",
+    "summary": {
+     "tag": "rep180_w8_p2_n2",
+     "timeout_s": 180.0,
+     "workers_per_case": 8,
+     "parallel_processes": 2,
+     "seed": 2026122619,
+     "fix_fiber_zero": false,
+     "n_cases": 5,
+     "total_wall_s": 396.95,
+     "status_counts": {
+      "INFEASIBLE": 3,
+      "NO_RESULT": 1,
+      "UNKNOWN": 1
+     },
+     "all_infeasible": false,
+     "any_found": false,
+     "interrupted": null,
+     "interruption_note": null,
+     "summary_file": "rep180_w8_p2_n2_summary.json",
+     "cases_in_summary": 5
+    },
+    "persisted_case_json": 4,
+    "attempted_cases": 5,
+    "status_counts": {
+     "UNKNOWN": 1,
+     "INFEASIBLE": 3,
+     "NO_RESULT": 1
+    },
+    "any_found": false,
+    "note": "n2=2 reps only: r23 UNKNOWN at 180.18s; r24/r26/r27 INFEASIBLE; r46 (4,6) child stopped at wrap after 119.63s external wall with NO_RESULT persisted in this summary (counted UNKNOWN, not INF)"
+   }
+  ],
+  "n_cases_expected": 55,
+  "final_status_counts": {
+   "INFEASIBLE": 8,
+   "UNKNOWN": 47
+  },
+  "n_infeasible": 8,
+  "n_unknown": 47,
+  "all_55_infeasible": false,
+  "any_found": false,
+  "unknown": [
+   [
+    2,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    2,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    3,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    3,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    3,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    3,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    3,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    4,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    4,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    4,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    4,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    4,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    5,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    5,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    5,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    5,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    5,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    6,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    6,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    6,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    6,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    6,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    7,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    7,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    7,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    7,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    7,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    8,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    8,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    8,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    8,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    8,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    9,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    9,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    9,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    9,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    9,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    10,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    10,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    10,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    10,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    10,
+    [
+     4,
+     6
+    ]
+   ],
+   [
+    11,
+    [
+     2,
+     3
+    ]
+   ],
+   [
+    11,
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    11,
+    [
+     2,
+     6
+    ]
+   ],
+   [
+    11,
+    [
+     2,
+     7
+    ]
+   ],
+   [
+    11,
+    [
+     4,
+     6
+    ]
+   ]
+  ],
+  "wall_stats_s_infeasible": {
+   "min": 2.18,
+   "max": 154.05,
+   "median": 34.54,
+   "sum": 511.67
+  },
+  "cases": [
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "rep180_w8_p1_n1",
+    "wall_s": 36.67,
+    "process_wall_s": 41.01,
+    "conflicts": 117214,
+    "branches": 359611,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 53.8,
+      "conflicts": 86071,
+      "branches": 302899,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 36.67,
+      "process_wall_measured": 41.01,
+      "conflicts": 117214,
+      "branches": 359611,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p1_n1"
+     }
+    ]
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "long240_w4_p2",
+    "wall_s": 9.46,
+    "process_wall_s": 54.23,
+    "conflicts": 774,
+    "branches": 57407,
+    "workers": 4,
+    "timeout_s": 240.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.17,
+      "process_wall_measured": 53.28,
+      "conflicts": 78541,
+      "branches": 268604,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 9.46,
+      "process_wall_measured": 54.23,
+      "conflicts": 774,
+      "branches": 57407,
+      "workers": 4,
+      "timeout": 240.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "long240_w4_p2"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 4.08,
+      "process_wall_measured": 10.85,
+      "conflicts": 372,
+      "branches": 34229,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p1_n1"
+     }
+    ]
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "rep180_w8_p1_n1",
+    "wall_s": 2.18,
+    "process_wall_s": 8.15,
+    "conflicts": 154,
+    "branches": 12658,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.03,
+      "process_wall_measured": 52.96,
+      "conflicts": 97030,
+      "branches": 291002,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 2.18,
+      "process_wall_measured": 8.15,
+      "conflicts": 154,
+      "branches": 12658,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p1_n1"
+     }
+    ]
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "quick45_w1",
+    "wall_s": 17.89,
+    "process_wall_s": 26.44,
+    "conflicts": 40362,
+    "branches": 149395,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "INFEASIBLE",
+      "wall": 17.89,
+      "process_wall_measured": 26.44,
+      "conflicts": 40362,
+      "branches": 149395,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 1,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "rep180_w8_p1_n1",
+    "wall_s": 32.41,
+    "process_wall_s": 37.89,
+    "conflicts": 102632,
+    "branches": 302031,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 52.96,
+      "conflicts": 100875,
+      "branches": 307286,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 32.41,
+      "process_wall_measured": 37.89,
+      "conflicts": 102632,
+      "branches": 302031,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p1_n1"
+     }
+    ]
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "rep180_w8_p2_n2",
+    "wall_s": 180.18,
+    "process_wall_s": 183.29,
+    "conflicts": 41549,
+    "branches": 618238,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 52.77,
+      "conflicts": 47101,
+      "branches": 206015,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "UNKNOWN",
+      "wall": 180.18,
+      "process_wall_measured": 183.29,
+      "conflicts": 41549,
+      "branches": 618238,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p2_n2"
+     }
+    ]
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "rep180_w8_p2_n2",
+    "wall_s": 132.15,
+    "process_wall_s": 135.73,
+    "conflicts": 145902,
+    "branches": 1031151,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.04,
+      "process_wall_measured": 52.54,
+      "conflicts": 56325,
+      "branches": 240117,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 132.15,
+      "process_wall_measured": 135.73,
+      "conflicts": 145902,
+      "branches": 1031151,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p2_n2"
+     }
+    ]
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "rep180_w8_p2_n2",
+    "wall_s": 126.86,
+    "process_wall_s": 141.52,
+    "conflicts": 329435,
+    "branches": 907497,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 52.59,
+      "conflicts": 58985,
+      "branches": 246166,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 126.86,
+      "process_wall_measured": 141.52,
+      "conflicts": 329435,
+      "branches": 907497,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p2_n2"
+     }
+    ]
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "INFEASIBLE",
+    "solved_in": "rep180_w8_p2_n2",
+    "wall_s": 154.05,
+    "process_wall_s": 159.44,
+    "conflicts": 9344,
+    "branches": 469894,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.16,
+      "process_wall_measured": 67.46,
+      "conflicts": 50897,
+      "branches": 235198,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "INFEASIBLE",
+      "wall": 154.05,
+      "process_wall_measured": 159.44,
+      "conflicts": 9344,
+      "branches": 469894,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p2_n2"
+     }
+    ]
+   },
+   {
+    "n2": 2,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "rep180_w8_p2_n2",
+    "wall_s": null,
+    "process_wall_s": 119.63,
+    "conflicts": null,
+    "branches": null,
+    "workers": 8,
+    "timeout_s": 180.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 58.04,
+      "conflicts": 47652,
+      "branches": 213033,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     },
+     {
+      "status": "NO_RESULT",
+      "wall": null,
+      "process_wall_measured": 119.63,
+      "conflicts": null,
+      "branches": null,
+      "workers": 8,
+      "timeout": 180.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "rep180_w8_p2_n2"
+     }
+    ]
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 59.3,
+    "conflicts": 268,
+    "branches": 9968,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 59.3,
+      "conflicts": 268,
+      "branches": 9968,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 58.96,
+    "conflicts": 208,
+    "branches": 10134,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 58.96,
+      "conflicts": 208,
+      "branches": 10134,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 60.53,
+    "conflicts": 229,
+    "branches": 9312,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 60.53,
+      "conflicts": 229,
+      "branches": 9312,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 44.93,
+    "process_wall_s": 58.66,
+    "conflicts": 196,
+    "branches": 9168,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 44.93,
+      "process_wall_measured": 58.66,
+      "conflicts": 196,
+      "branches": 9168,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 3,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 58.18,
+    "conflicts": 243,
+    "branches": 13833,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 58.18,
+      "conflicts": 243,
+      "branches": 13833,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 4,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.0,
+    "process_wall_s": 59.0,
+    "conflicts": 188,
+    "branches": 11970,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.0,
+      "process_wall_measured": 59.0,
+      "conflicts": 188,
+      "branches": 11970,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 4,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 60.43,
+    "conflicts": 164,
+    "branches": 11617,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 60.43,
+      "conflicts": 164,
+      "branches": 11617,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 4,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 54.22,
+    "conflicts": 224,
+    "branches": 8672,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 54.22,
+      "conflicts": 224,
+      "branches": 8672,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 4,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.0,
+    "process_wall_s": 54.39,
+    "conflicts": 210,
+    "branches": 12361,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.0,
+      "process_wall_measured": 54.39,
+      "conflicts": 210,
+      "branches": 12361,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 4,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 53.19,
+    "conflicts": 175,
+    "branches": 16326,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 53.19,
+      "conflicts": 175,
+      "branches": 16326,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 5,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 53.18,
+    "conflicts": 225,
+    "branches": 11927,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 53.18,
+      "conflicts": 225,
+      "branches": 11927,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 5,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 53.88,
+    "conflicts": 243,
+    "branches": 11618,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 53.88,
+      "conflicts": 243,
+      "branches": 11618,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 5,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 55.07,
+    "conflicts": 254,
+    "branches": 28495,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 55.07,
+      "conflicts": 254,
+      "branches": 28495,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 5,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.05,
+    "process_wall_s": 57.18,
+    "conflicts": 128,
+    "branches": 13405,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.05,
+      "process_wall_measured": 57.18,
+      "conflicts": 128,
+      "branches": 13405,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 5,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.0,
+    "process_wall_s": 58.9,
+    "conflicts": 148,
+    "branches": 9336,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.0,
+      "process_wall_measured": 58.9,
+      "conflicts": 148,
+      "branches": 9336,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 6,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 55.56,
+    "conflicts": 104,
+    "branches": 13391,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 55.56,
+      "conflicts": 104,
+      "branches": 13391,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 6,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 54.58,
+    "conflicts": 157,
+    "branches": 11889,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 54.58,
+      "conflicts": 157,
+      "branches": 11889,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 6,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 54.29,
+    "conflicts": 114,
+    "branches": 13010,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 54.29,
+      "conflicts": 114,
+      "branches": 13010,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 6,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 54.5,
+    "conflicts": 133,
+    "branches": 12887,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 54.5,
+      "conflicts": 133,
+      "branches": 12887,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 6,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.04,
+    "process_wall_s": 57.8,
+    "conflicts": 102,
+    "branches": 14898,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.04,
+      "process_wall_measured": 57.8,
+      "conflicts": 102,
+      "branches": 14898,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 7,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 67.39,
+    "conflicts": 105,
+    "branches": 13457,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 67.39,
+      "conflicts": 105,
+      "branches": 13457,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 7,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.04,
+    "process_wall_s": 73.97,
+    "conflicts": 50,
+    "branches": 5866,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.04,
+      "process_wall_measured": 73.97,
+      "conflicts": 50,
+      "branches": 5866,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 7,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 44.97,
+    "process_wall_s": 62.47,
+    "conflicts": 205,
+    "branches": 16227,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 44.97,
+      "process_wall_measured": 62.47,
+      "conflicts": 205,
+      "branches": 16227,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 7,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 58.94,
+    "conflicts": 140,
+    "branches": 14732,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 58.94,
+      "conflicts": 140,
+      "branches": 14732,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 7,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 57.99,
+    "conflicts": 163,
+    "branches": 12558,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 57.99,
+      "conflicts": 163,
+      "branches": 12558,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 8,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 56.39,
+    "conflicts": 93,
+    "branches": 11099,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 56.39,
+      "conflicts": 93,
+      "branches": 11099,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 8,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 57.09,
+    "conflicts": 124,
+    "branches": 11872,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 57.09,
+      "conflicts": 124,
+      "branches": 11872,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 8,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.02,
+    "process_wall_s": 58.37,
+    "conflicts": 159,
+    "branches": 14618,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.02,
+      "process_wall_measured": 58.37,
+      "conflicts": 159,
+      "branches": 14618,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 8,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.01,
+    "process_wall_s": 72.52,
+    "conflicts": 105,
+    "branches": 13878,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.01,
+      "process_wall_measured": 72.52,
+      "conflicts": 105,
+      "branches": 13878,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 8,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.52,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.52,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 9,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 43.75,
+    "process_wall_s": 67.09,
+    "conflicts": 51,
+    "branches": 5380,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 43.75,
+      "process_wall_measured": 67.09,
+      "conflicts": 51,
+      "branches": 5380,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 9,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.1,
+    "process_wall_s": 69.32,
+    "conflicts": 52,
+    "branches": 12606,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.1,
+      "process_wall_measured": 69.32,
+      "conflicts": 52,
+      "branches": 12606,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 9,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 44.97,
+    "process_wall_s": 67.16,
+    "conflicts": 51,
+    "branches": 13048,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 44.97,
+      "process_wall_measured": 67.16,
+      "conflicts": 51,
+      "branches": 13048,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 9,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 44.46,
+    "process_wall_s": 68.14,
+    "conflicts": 28,
+    "branches": 6279,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 44.46,
+      "process_wall_measured": 68.14,
+      "conflicts": 28,
+      "branches": 6279,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 9,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 44.85,
+    "process_wall_s": 65.06,
+    "conflicts": 50,
+    "branches": 11298,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 44.85,
+      "process_wall_measured": 65.06,
+      "conflicts": 50,
+      "branches": 11298,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 10,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": 45.07,
+    "process_wall_s": 67.21,
+    "conflicts": 37,
+    "branches": 7302,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "UNKNOWN",
+      "wall": 45.07,
+      "process_wall_measured": 67.21,
+      "conflicts": 37,
+      "branches": 7302,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 10,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.17,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.17,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 10,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.47,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.47,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 10,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.19,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.19,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 10,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.7,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.7,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 11,
+    "rep": [
+     2,
+     3
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.15,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.15,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 11,
+    "rep": [
+     2,
+     4
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.18,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.18,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 11,
+    "rep": [
+     2,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.46,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.46,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 11,
+    "rep": [
+     2,
+     7
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.14,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.14,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   },
+   {
+    "n2": 11,
+    "rep": [
+     4,
+     6
+    ],
+    "final_status": "UNKNOWN",
+    "solved_in": "quick45_w1",
+    "wall_s": null,
+    "process_wall_s": 75.3,
+    "conflicts": null,
+    "branches": null,
+    "workers": 1,
+    "timeout_s": 45.0,
+    "attempts": [
+     {
+      "status": "EXTERNAL_TIMEOUT",
+      "wall": null,
+      "process_wall_measured": 75.3,
+      "conflicts": null,
+      "branches": null,
+      "workers": 1,
+      "timeout": 45.0,
+      "seed": 2026122619,
+      "fix_fiber_zero": false,
+      "FOUND": null,
+      "tag": "quick45_w1"
+     }
+    ]
+   }
+  ]
+ },
+ "compact_model": {
+  "scripts": [
+   "scratch/a19-trade-round19/structure19.py",
+   "scratch/a19-trade-round19/pattern_model19.py",
+   "scratch/a19-trade-round19/run_compact_suite19.py",
+   "scratch/a19-trade-round19/audit_compact19.py"
+  ],
+  "encoding": "35 Gamma-degree patterns (r0,r1d,s1,s2) in {1,2,3,4}^4 with r0+r1d<=5, s1+s2<=5, 4<=S<=7; OTHER=17 selected lines per side; exact class counts P a0=r0-1,a1=r1d-1,r1=6+s1,r2=6+s2,none=7-S; N a0=6+r0,a1=6+r1d,r1=s1-1,r2=s2-1,none=7-S; fixed-line degrees exact; selected-line Gamma degree<=4; adjacent selected same-side line degree sum<=5; equal incidence and k<=2 at all400 points; x_p iff k_p=2; n2=sum x_p <=11 (tracked round9 bound), n2 NOT fixed.",
+  "tags": [
+   {
+    "tag": "c120_w1_p8",
+    "per_case_json": 175,
+    "summary_exists": true
+   }
+  ],
+  "n_cases": 175,
+  "final_status_counts": {
+   "INFEASIBLE": 175
+  },
+  "all_175_infeasible": true,
+  "any_found": false,
+  "solve_s_stats": {
+   "min": 0.165,
+   "max": 12.381,
+   "median": 0.579,
+   "sum": 355.86
+  },
+  "wall_s_stats": {
+   "min": 0.393,
+   "max": 13.974,
+   "median": 1.163,
+   "sum": 541.32
+  },
+  "cases": [
+   {
+    "pattern": "D1111",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 13.974,
+    "solve_s": 12.381,
+    "build_s": 1.589,
+    "conflicts": 6,
+    "branches": 4614,
+    "nP": 294,
+    "nN": 294,
+    "shared": 196,
+    "nmodel_vars": 974,
+    "nmodel_constraints": 14127,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1111",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.035,
+    "solve_s": 7.18,
+    "build_s": 1.848,
+    "conflicts": 2,
+    "branches": 4437,
+    "nP": 294,
+    "nN": 294,
+    "shared": 196,
+    "nmodel_vars": 974,
+    "nmodel_constraints": 14127,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1111",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 10.195,
+    "solve_s": 8.968,
+    "build_s": 1.221,
+    "conflicts": 4,
+    "branches": 6432,
+    "nP": 294,
+    "nN": 294,
+    "shared": 196,
+    "nmodel_vars": 974,
+    "nmodel_constraints": 14127,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1111",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 12.886,
+    "solve_s": 11.529,
+    "build_s": 1.35,
+    "conflicts": 6,
+    "branches": 4593,
+    "nP": 294,
+    "nN": 294,
+    "shared": 196,
+    "nmodel_vars": 974,
+    "nmodel_constraints": 14127,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1111",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 10.875,
+    "solve_s": 8.144,
+    "build_s": 2.726,
+    "conflicts": 12,
+    "branches": 4618,
+    "nP": 294,
+    "nN": 294,
+    "shared": 196,
+    "nmodel_vars": 974,
+    "nmodel_constraints": 14127,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1112",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 11.505,
+    "solve_s": 7.873,
+    "build_s": 3.627,
+    "conflicts": 2,
+    "branches": 4381,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1112",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 8.951,
+    "solve_s": 6.65,
+    "build_s": 2.296,
+    "conflicts": 1,
+    "branches": 4385,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1112",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 10.44,
+    "solve_s": 8.976,
+    "build_s": 1.451,
+    "conflicts": 1,
+    "branches": 4255,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1112",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 11.035,
+    "solve_s": 9.096,
+    "build_s": 1.934,
+    "conflicts": 5,
+    "branches": 4396,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1112",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 13.033,
+    "solve_s": 11.251,
+    "build_s": 1.771,
+    "conflicts": 0,
+    "branches": 4353,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1113",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.033,
+    "solve_s": 2.309,
+    "build_s": 1.719,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1113",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.439,
+    "solve_s": 1.665,
+    "build_s": 2.769,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1113",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.282,
+    "solve_s": 1.638,
+    "build_s": 2.638,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1113",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.572,
+    "solve_s": 2.104,
+    "build_s": 3.462,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1113",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.38,
+    "solve_s": 2.492,
+    "build_s": 1.879,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1114",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.735,
+    "solve_s": 0.244,
+    "build_s": 0.486,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1114",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.484,
+    "solve_s": 0.203,
+    "build_s": 0.277,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1114",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.909,
+    "solve_s": 0.575,
+    "build_s": 0.328,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1114",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.913,
+    "solve_s": 0.533,
+    "build_s": 0.374,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1114",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.576,
+    "solve_s": 0.228,
+    "build_s": 0.341,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1121",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.718,
+    "solve_s": 7.379,
+    "build_s": 2.331,
+    "conflicts": 6,
+    "branches": 4599,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1121",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.225,
+    "solve_s": 7.631,
+    "build_s": 1.589,
+    "conflicts": 1,
+    "branches": 4591,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1121",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.04,
+    "solve_s": 7.063,
+    "build_s": 1.967,
+    "conflicts": 1,
+    "branches": 4391,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1121",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.115,
+    "solve_s": 7.484,
+    "build_s": 1.626,
+    "conflicts": 2,
+    "branches": 4453,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1121",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 8.852,
+    "solve_s": 7.32,
+    "build_s": 1.527,
+    "conflicts": 15,
+    "branches": 4653,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1122",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.18,
+    "solve_s": 3.349,
+    "build_s": 1.823,
+    "conflicts": 5,
+    "branches": 4886,
+    "nP": 294,
+    "nN": 392,
+    "shared": 294,
+    "nmodel_vars": 1072,
+    "nmodel_constraints": 19274,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1122",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.283,
+    "solve_s": 3.231,
+    "build_s": 2.045,
+    "conflicts": 18,
+    "branches": 4981,
+    "nP": 294,
+    "nN": 392,
+    "shared": 294,
+    "nmodel_vars": 1072,
+    "nmodel_constraints": 19274,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1122",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.702,
+    "solve_s": 3.915,
+    "build_s": 1.781,
+    "conflicts": 14,
+    "branches": 4937,
+    "nP": 294,
+    "nN": 392,
+    "shared": 294,
+    "nmodel_vars": 1072,
+    "nmodel_constraints": 19274,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1122",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.342,
+    "solve_s": 2.998,
+    "build_s": 2.337,
+    "conflicts": 217,
+    "branches": 3758,
+    "nP": 294,
+    "nN": 392,
+    "shared": 294,
+    "nmodel_vars": 1072,
+    "nmodel_constraints": 19274,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1122",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.823,
+    "solve_s": 3.577,
+    "build_s": 2.239,
+    "conflicts": 7,
+    "branches": 5102,
+    "nP": 294,
+    "nN": 392,
+    "shared": 294,
+    "nmodel_vars": 1072,
+    "nmodel_constraints": 19274,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1123",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.726,
+    "solve_s": 0.335,
+    "build_s": 0.386,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1123",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.717,
+    "solve_s": 0.366,
+    "build_s": 0.347,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1123",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.163,
+    "solve_s": 0.639,
+    "build_s": 0.52,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1123",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.814,
+    "solve_s": 0.371,
+    "build_s": 0.44,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1123",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.762,
+    "solve_s": 0.311,
+    "build_s": 0.448,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1131",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.092,
+    "solve_s": 1.596,
+    "build_s": 1.488,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1131",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.128,
+    "solve_s": 2.605,
+    "build_s": 1.517,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1131",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.074,
+    "solve_s": 1.613,
+    "build_s": 1.454,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1131",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.037,
+    "solve_s": 2.419,
+    "build_s": 1.613,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1131",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.862,
+    "solve_s": 2.299,
+    "build_s": 1.556,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 294,
+    "nN": 343,
+    "shared": 245,
+    "nmodel_vars": 1023,
+    "nmodel_constraints": 16529,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1132",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.744,
+    "solve_s": 0.317,
+    "build_s": 0.395,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1132",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.767,
+    "solve_s": 0.41,
+    "build_s": 0.35,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1132",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.818,
+    "solve_s": 0.318,
+    "build_s": 0.496,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1132",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.202,
+    "solve_s": 0.524,
+    "build_s": 0.67,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1132",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.29,
+    "solve_s": 0.834,
+    "build_s": 0.447,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 196,
+    "shared": 98,
+    "nmodel_vars": 652,
+    "nmodel_constraints": 5104,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1141",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.555,
+    "solve_s": 0.292,
+    "build_s": 0.257,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1141",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.522,
+    "solve_s": 0.22,
+    "build_s": 0.298,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1141",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.497,
+    "solve_s": 0.24,
+    "build_s": 0.253,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1141",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.723,
+    "solve_s": 0.354,
+    "build_s": 0.365,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1141",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.934,
+    "solve_s": 1.356,
+    "build_s": 1.575,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 98,
+    "nN": 147,
+    "shared": 49,
+    "nmodel_vars": 603,
+    "nmodel_constraints": 3731,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1211",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 8.96,
+    "solve_s": 7.188,
+    "build_s": 1.767,
+    "conflicts": 3,
+    "branches": 4613,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1211",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.726,
+    "solve_s": 7.846,
+    "build_s": 1.875,
+    "conflicts": 1,
+    "branches": 4621,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1211",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.382,
+    "solve_s": 7.282,
+    "build_s": 2.09,
+    "conflicts": 3,
+    "branches": 4667,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1211",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 9.055,
+    "solve_s": 6.698,
+    "build_s": 2.351,
+    "conflicts": 1,
+    "branches": 4184,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1211",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 8.433,
+    "solve_s": 6.735,
+    "build_s": 1.66,
+    "conflicts": 1,
+    "branches": 4501,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1212",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.257,
+    "solve_s": 2.576,
+    "build_s": 1.674,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1212",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.854,
+    "solve_s": 3.035,
+    "build_s": 1.812,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1212",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.668,
+    "solve_s": 2.781,
+    "build_s": 1.866,
+    "conflicts": 12,
+    "branches": 35,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1212",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.689,
+    "solve_s": 2.993,
+    "build_s": 1.689,
+    "conflicts": 14,
+    "branches": 50,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1212",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.307,
+    "solve_s": 3.245,
+    "build_s": 2.056,
+    "conflicts": 10,
+    "branches": 56,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1213",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.653,
+    "solve_s": 0.301,
+    "build_s": 0.348,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1213",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.701,
+    "solve_s": 0.355,
+    "build_s": 0.342,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1213",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.593,
+    "solve_s": 0.277,
+    "build_s": 0.312,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1213",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.887,
+    "solve_s": 0.353,
+    "build_s": 0.53,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1213",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.038,
+    "solve_s": 0.579,
+    "build_s": 0.454,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1221",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.839,
+    "solve_s": 3.016,
+    "build_s": 1.811,
+    "conflicts": 7,
+    "branches": 39,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1221",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.395,
+    "solve_s": 3.612,
+    "build_s": 2.777,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1221",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 7.934,
+    "solve_s": 4.371,
+    "build_s": 3.537,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1221",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.362,
+    "solve_s": 4.222,
+    "build_s": 2.132,
+    "conflicts": 17,
+    "branches": 136,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1221",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.22,
+    "solve_s": 3.346,
+    "build_s": 2.867,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1222",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.092,
+    "solve_s": 0.486,
+    "build_s": 0.601,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1222",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.374,
+    "solve_s": 0.804,
+    "build_s": 0.565,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1222",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.733,
+    "solve_s": 0.831,
+    "build_s": 0.891,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1222",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.483,
+    "solve_s": 1.802,
+    "build_s": 0.675,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1222",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.333,
+    "solve_s": 0.659,
+    "build_s": 0.648,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1231",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.677,
+    "solve_s": 0.328,
+    "build_s": 0.345,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1231",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.749,
+    "solve_s": 0.307,
+    "build_s": 0.435,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1231",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.759,
+    "solve_s": 0.377,
+    "build_s": 0.377,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1231",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.594,
+    "solve_s": 1.224,
+    "build_s": 0.367,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1231",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.73,
+    "solve_s": 0.376,
+    "build_s": 0.349,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1311",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.848,
+    "solve_s": 1.422,
+    "build_s": 1.421,
+    "conflicts": 44,
+    "branches": 1444,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1311",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.867,
+    "solve_s": 1.422,
+    "build_s": 1.441,
+    "conflicts": 89,
+    "branches": 1535,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1311",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.839,
+    "solve_s": 1.42,
+    "build_s": 1.415,
+    "conflicts": 43,
+    "branches": 1416,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1311",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.408,
+    "solve_s": 0.988,
+    "build_s": 1.417,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1311",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 2.845,
+    "solve_s": 1.427,
+    "build_s": 1.413,
+    "conflicts": 46,
+    "branches": 1447,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1312",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.55,
+    "solve_s": 0.24,
+    "build_s": 0.307,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1312",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.549,
+    "solve_s": 0.238,
+    "build_s": 0.308,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1312",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.554,
+    "solve_s": 0.24,
+    "build_s": 0.311,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1312",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.599,
+    "solve_s": 0.249,
+    "build_s": 0.345,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1312",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.6,
+    "solve_s": 0.245,
+    "build_s": 0.352,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1321",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.595,
+    "solve_s": 0.245,
+    "build_s": 0.347,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1321",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.556,
+    "solve_s": 0.249,
+    "build_s": 0.305,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1321",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.584,
+    "solve_s": 0.261,
+    "build_s": 0.32,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1321",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.581,
+    "solve_s": 0.256,
+    "build_s": 0.321,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1321",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.567,
+    "solve_s": 0.258,
+    "build_s": 0.305,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1411",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.439,
+    "solve_s": 0.193,
+    "build_s": 0.242,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1411",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.429,
+    "solve_s": 0.189,
+    "build_s": 0.237,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1411",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.419,
+    "solve_s": 0.186,
+    "build_s": 0.231,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1411",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.431,
+    "solve_s": 0.191,
+    "build_s": 0.238,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D1411",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.393,
+    "solve_s": 0.165,
+    "build_s": 0.226,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2111",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.626,
+    "solve_s": 5.379,
+    "build_s": 1.242,
+    "conflicts": 2,
+    "branches": 4618,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2111",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.711,
+    "solve_s": 5.448,
+    "build_s": 1.259,
+    "conflicts": 2,
+    "branches": 4727,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2111",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.701,
+    "solve_s": 5.439,
+    "build_s": 1.257,
+    "conflicts": 2,
+    "branches": 4698,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2111",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 6.886,
+    "solve_s": 5.608,
+    "build_s": 1.272,
+    "conflicts": 1,
+    "branches": 4184,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2111",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 7.179,
+    "solve_s": 5.772,
+    "build_s": 1.403,
+    "conflicts": 4,
+    "branches": 4663,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2112",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.789,
+    "solve_s": 2.18,
+    "build_s": 1.605,
+    "conflicts": 8,
+    "branches": 8,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2112",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.631,
+    "solve_s": 2.014,
+    "build_s": 1.611,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2112",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.97,
+    "solve_s": 2.339,
+    "build_s": 1.625,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2112",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.912,
+    "solve_s": 2.212,
+    "build_s": 1.694,
+    "conflicts": 14,
+    "branches": 424,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2112",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.748,
+    "solve_s": 2.056,
+    "build_s": 1.687,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2113",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.589,
+    "solve_s": 0.257,
+    "build_s": 0.328,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2113",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.598,
+    "solve_s": 0.263,
+    "build_s": 0.332,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2113",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.585,
+    "solve_s": 0.261,
+    "build_s": 0.321,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2113",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.626,
+    "solve_s": 0.266,
+    "build_s": 0.357,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2113",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.599,
+    "solve_s": 0.261,
+    "build_s": 0.336,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2121",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.784,
+    "solve_s": 2.137,
+    "build_s": 1.64,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2121",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.571,
+    "solve_s": 1.921,
+    "build_s": 1.644,
+    "conflicts": 8,
+    "branches": 8,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2121",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.649,
+    "solve_s": 2.02,
+    "build_s": 1.622,
+    "conflicts": 13,
+    "branches": 447,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2121",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.534,
+    "solve_s": 1.935,
+    "build_s": 1.594,
+    "conflicts": 8,
+    "branches": 8,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2121",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.551,
+    "solve_s": 1.964,
+    "build_s": 1.581,
+    "conflicts": 8,
+    "branches": 8,
+    "nP": 343,
+    "nN": 343,
+    "shared": 294,
+    "nmodel_vars": 1079,
+    "nmodel_constraints": 19092,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2122",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.781,
+    "solve_s": 0.402,
+    "build_s": 0.375,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2122",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.79,
+    "solve_s": 0.399,
+    "build_s": 0.389,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2122",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.769,
+    "solve_s": 0.388,
+    "build_s": 0.379,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2122",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.372,
+    "solve_s": 0.777,
+    "build_s": 0.591,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2122",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.102,
+    "solve_s": 0.561,
+    "build_s": 0.537,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 196,
+    "shared": 147,
+    "nmodel_vars": 708,
+    "nmodel_constraints": 6295,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2131",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.618,
+    "solve_s": 0.264,
+    "build_s": 0.349,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2131",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.98,
+    "solve_s": 0.251,
+    "build_s": 0.726,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2131",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.917,
+    "solve_s": 0.33,
+    "build_s": 0.583,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2131",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.628,
+    "solve_s": 0.284,
+    "build_s": 0.341,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2131",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.72,
+    "solve_s": 0.38,
+    "build_s": 0.337,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2211",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.567,
+    "solve_s": 3.192,
+    "build_s": 2.368,
+    "conflicts": 4,
+    "branches": 3910,
+    "nP": 392,
+    "nN": 294,
+    "shared": 294,
+    "nmodel_vars": 1086,
+    "nmodel_constraints": 19596,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2211",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.09,
+    "solve_s": 3.116,
+    "build_s": 1.968,
+    "conflicts": 4,
+    "branches": 3853,
+    "nP": 392,
+    "nN": 294,
+    "shared": 294,
+    "nmodel_vars": 1086,
+    "nmodel_constraints": 19596,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2211",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.539,
+    "solve_s": 3.641,
+    "build_s": 1.89,
+    "conflicts": 1,
+    "branches": 3901,
+    "nP": 392,
+    "nN": 294,
+    "shared": 294,
+    "nmodel_vars": 1086,
+    "nmodel_constraints": 19596,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2211",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.686,
+    "solve_s": 3.627,
+    "build_s": 2.054,
+    "conflicts": 5,
+    "branches": 3897,
+    "nP": 392,
+    "nN": 294,
+    "shared": 294,
+    "nmodel_vars": 1086,
+    "nmodel_constraints": 19596,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2211",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 5.238,
+    "solve_s": 3.16,
+    "build_s": 2.072,
+    "conflicts": 3,
+    "branches": 3968,
+    "nP": 392,
+    "nN": 294,
+    "shared": 294,
+    "nmodel_vars": 1086,
+    "nmodel_constraints": 19596,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2212",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.958,
+    "solve_s": 0.467,
+    "build_s": 0.487,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2212",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.602,
+    "solve_s": 0.99,
+    "build_s": 0.488,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2212",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.072,
+    "solve_s": 0.458,
+    "build_s": 0.609,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2212",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.076,
+    "solve_s": 0.472,
+    "build_s": 0.6,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2212",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.986,
+    "solve_s": 0.43,
+    "build_s": 0.548,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2221",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.205,
+    "solve_s": 0.585,
+    "build_s": 0.617,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2221",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.07,
+    "solve_s": 0.513,
+    "build_s": 0.553,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2221",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.062,
+    "solve_s": 0.525,
+    "build_s": 0.533,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2221",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.013,
+    "solve_s": 0.457,
+    "build_s": 0.552,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2221",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 1.425,
+    "solve_s": 0.751,
+    "build_s": 0.665,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 147,
+    "shared": 147,
+    "nmodel_vars": 715,
+    "nmodel_constraints": 6456,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2311",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.856,
+    "solve_s": 0.353,
+    "build_s": 0.499,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2311",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.789,
+    "solve_s": 0.321,
+    "build_s": 0.464,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2311",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.835,
+    "solve_s": 0.338,
+    "build_s": 0.494,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2311",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.892,
+    "solve_s": 0.338,
+    "build_s": 0.55,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D2311",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.979,
+    "solve_s": 0.305,
+    "build_s": 0.67,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3111",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.931,
+    "solve_s": 1.882,
+    "build_s": 2.039,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3111",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 4.126,
+    "solve_s": 1.884,
+    "build_s": 2.235,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3111",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.625,
+    "solve_s": 1.823,
+    "build_s": 1.796,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3111",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.092,
+    "solve_s": 1.378,
+    "build_s": 1.709,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3111",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 3.275,
+    "solve_s": 1.64,
+    "build_s": 1.629,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 343,
+    "nN": 294,
+    "shared": 245,
+    "nmodel_vars": 1030,
+    "nmodel_constraints": 16690,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3112",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.685,
+    "solve_s": 0.274,
+    "build_s": 0.407,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3112",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.698,
+    "solve_s": 0.274,
+    "build_s": 0.42,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3112",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.66,
+    "solve_s": 0.27,
+    "build_s": 0.387,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3112",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.8,
+    "solve_s": 0.301,
+    "build_s": 0.495,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3112",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.69,
+    "solve_s": 0.303,
+    "build_s": 0.384,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3121",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.833,
+    "solve_s": 0.367,
+    "build_s": 0.462,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3121",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.915,
+    "solve_s": 0.278,
+    "build_s": 0.634,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3121",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.716,
+    "solve_s": 0.298,
+    "build_s": 0.415,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3121",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.7,
+    "solve_s": 0.3,
+    "build_s": 0.396,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3121",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.727,
+    "solve_s": 0.291,
+    "build_s": 0.432,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 147,
+    "shared": 98,
+    "nmodel_vars": 659,
+    "nmodel_constraints": 4922,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3211",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.723,
+    "solve_s": 0.302,
+    "build_s": 0.418,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3211",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.791,
+    "solve_s": 0.312,
+    "build_s": 0.474,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3211",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.841,
+    "solve_s": 0.361,
+    "build_s": 0.476,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3211",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.842,
+    "solve_s": 0.347,
+    "build_s": 0.492,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D3211",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.829,
+    "solve_s": 0.394,
+    "build_s": 0.433,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 196,
+    "nN": 98,
+    "shared": 98,
+    "nmodel_vars": 666,
+    "nmodel_constraints": 5426,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D4111",
+    "rep": [
+     2,
+     3
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.601,
+    "solve_s": 0.278,
+    "build_s": 0.318,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D4111",
+    "rep": [
+     2,
+     4
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.562,
+    "solve_s": 0.222,
+    "build_s": 0.336,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D4111",
+    "rep": [
+     2,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.511,
+    "solve_s": 0.237,
+    "build_s": 0.27,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D4111",
+    "rep": [
+     2,
+     7
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.704,
+    "solve_s": 0.314,
+    "build_s": 0.38,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   },
+   {
+    "pattern": "D4111",
+    "rep": [
+     4,
+     6
+    ],
+    "status": "INFEASIBLE",
+    "wall_s": 0.499,
+    "solve_s": 0.227,
+    "build_s": 0.269,
+    "conflicts": 0,
+    "branches": 0,
+    "nP": 147,
+    "nN": 98,
+    "shared": 49,
+    "nmodel_vars": 610,
+    "nmodel_constraints": 3892,
+    "process_wall_measured": null,
+    "FOUND": null,
+    "model_x_count": null,
+    "tag": null,
+    "hex_A": null,
+    "hex_R": null
+   }
+  ]
+ },
+ "conclusion": {
+  "a19_partial_spread_n2_0": "INFEASIBLE already tracked round9 (partial_a19, 46.326 s wall)",
+  "a19_nonpartial_n2_1_11_direct": "partial: 8/55 INFEASIBLE, 47 UNKNOWN; no FOUND",
+  "a19_nonpartial_n2_1_11_compact": "175/175 INFEASIBLE",
+  "a19_trade": "none computationally conditional on H8 normalization, tracked k<=2/n2<=11 bounds, compact derivation/audit and exact CP-SAT statuses; no DRAT proof checked",
+  "general_lower_bound_computational": "a>=20 conditional on the above (a=18 already eliminated round18; a=19 excluded here)",
+  "rigorous_combinatorial_lower_bound": "a>=15 (unchanged; not established here)",
+  "still_open_conditional_on_exclusion": {
+   "general": "a=20..23",
+   "partial_spread": "a=20..23"
+  },
+  "note": "Finite computation; direct coverage incomplete unless all55 INFEASIBLE. Compact model is a separate necessary-condition formulation; its completeness depends on the derived Gamma-degree/class-count reduction and structure audit. No DRAT/LRAT proof checking."
+ }
+}

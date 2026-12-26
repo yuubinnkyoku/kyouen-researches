@@ -1,0 +1,12 @@
+Act as a skeptical research mathematician. Scout genuinely fresh, concrete finite attacks on W(3,7), the symplectic generalized quadrangle of order 7: 400 points, 400 isotropic lines, 8 points per line. A 2-cover is a set of 100 lines meeting every point exactly twice. Answer from this prompt alone; no tools, no code.
+
+Verified frontier (2026-12-26, round 18):
+- K3457: every a=18 trade is eliminated, so the general lower bound a>=19 is computational only. Explicit asymmetric m4 covers exist, but all tested ones are unsplit.
+- K3458: asymmetric-only random search (297 runs) found new explicit 2-covers, all GSp-transports of known 10,080 fixed covers; randomized SAT found 11 new explicit covers, all in the known orbit with Aut orders 4 or 16. There is still no trivial-Aut or new-profile 2-cover.
+- Y0 residual local search found no E=0 solution; minimum E=16 forms a structured basin tied to Y0 lines 103/117 deficit support, with E=24 supersets.
+- All known explicit 2-covers lie in one PGSp(4,7) orbit. Y0 extends to an m4 cover iff a 2-cover Z disjoint from Y0 exists.
+- Round19 active work: a=19 trade elimination; balanced C8 slice choosing 2 of each of 49 long orbits plus 2 short lines; CEGAR stabilizer avoidance; Y0 basin escape.
+
+Already dead or low-yield (do not repropose): generic random/local search; randomized SAT using only known-orbit stabilizers; disjoint spreads (no two exist); cross-splitting unions of known pairs (likely no disjoint pairs).
+
+Question: give at most 4 ranked, genuinely fresh concrete directions targeting either (A) an explicit asymmetric/trivial-Aut or new-profile 2-cover, or (B) a proof that Y0 extends to an m4 cover / that a Y0-disjoint 2-cover exists. For each, state the exact finite object, first computation (sizes, expected cost, certificate), what a positive or negative result proves, pitfalls, and calibrated odds in compute-hours. Prefer structural, orbit-level, or alternative-construction ideas over generic search. Be concise: <=350 words total.

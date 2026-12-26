@@ -1,0 +1,93 @@
+{
+ "task": "task-90",
+ "round": "y0-escape-round19",
+ "question": "Can fixed-Y0 residual local search escape the round18 E16 basin / find a 2-cover disjoint from Y0?",
+ "witness_found": false,
+ "validated_hits_E0": 0,
+ "conclusion": "No E0 witness and no state with E<16 observed. Overall minimum remains E=16. New result: GLS escapes the D=L103 union H117 defect support and visits a large E24 plateau with new defect supports outside D.",
+ "bounded_heuristic_warning": "Bounded stochastic heuristic, not UNSAT / non-existence proof. No SAT/CP-SAT run.",
+ "audit": {
+  "geometry_source": "tracked research/experiments/w37-frame-pgl-orbit-20261225/input/frame_data.txt (read-only); scratch free_to_orig verified equal to frame free list",
+  "hit_rows": 0,
+  "validated_task_best_rows_main": 536,
+  "note_kopt2_gls24": "kopt2_gls24.tsv has 547 repeat scan rows over 512 distinct seeds; every seed mask is already a validated smoke_gls.tsv VISIT mask",
+  "distinct_validated_masks_task_best_or_VISIT": 3424,
+  "all_task_best_recomputed_E_equal_reported": true,
+  "task_best_minE": 16,
+  "task_best_hist_536_rows": {"16": 118, "24": 393, "26": 10, "32": 1, "38": 1, "40": 2, "46": 3, "48": 1, "50": 2, "52": 3, "54": 1, "58": 1},
+  "total_accepted_moves_excluding_kopt2_scans": 10832124,
+  "sum_per_task_wall_ms_s": 1835.2,
+  "sum_run_wall_s_approx": 140.4
+ },
+ "visit_distinct_masks_by_E": {"16": 4, "24": 2937, "26": 64, "28": 75, "30": 212, "32": 117},
+ "visit_rows_by_E": {"16": 280, "24": 24392, "26": 79, "28": 77, "30": 4708, "32": 4615},
+ "E16": {
+  "distinct_masks_round19": 4,
+  "distinct_masks_round18_raw_rows_6": 4,
+  "new_masks_beyond_round18": 0,
+  "load_histogram_all": "{1:8, 2:384, 3:8}",
+  "note": "Round18 raw TSV has 6 E16 best rows but only 4 distinct masks (two masks each reached twice); orientations distinct: 3 forward low=L103/high=H117, 1 reverse. All round19 E16 states (task best or VISIT) are exact copies of these 4 masks. No new E16 support was observed."
+ },
+ "E24_plateau": {
+  "distinct_visited_masks_overall": 2937,
+  "round18_best_E24_masks": 27,
+  "exact_matches_round18": 27,
+  "new_vs_round18": 2910,
+  "load_histogram_all": "{1:12, 2:376, 3:12}",
+  "distinct_ordered_defect_supports_low_high": 1662,
+  "masks_with_all_24_defects_outside_D": 1835,
+  "low_points_in_D_hist": {"0": 2854, "1": 32, "2": 4, "12": 47},
+  "high_points_in_D_hist": {"0": 1918, "2": 900, "4": 119},
+  "gls_only_smoke_plus_main": {"distinct": 2008, "new_vs_round18": 1981, "new_and_disjoint_from_D": 1253},
+  "additional_masks_not_in_GLS_union": 929,
+  "new_example_E24": {
+   "source": "gls_main.tsv task0 iteration1 VISIT",
+   "hex": "8204a0a241140910988d00908502826220149041440c8481822109219022114025240a410520131109029104c28422502250",
+   "low_points": [2, 57, 65, 73, 89, 105, 351, 353, 354, 355, 356, 357],
+   "high_points": [47, 78, 79, 80, 82, 83, 84, 129, 168, 249, 281, 320],
+   "defect_support_disjoint_from_D": true
+  }
+ },
+ "kopt2": {
+  "mode": "exhaustive best two-swap scan; negative delta means improving 2-swap",
+  "round18_36_low_seeds": {"rows": 36, "E16_rows": 6, "E24_rows": 27, "E26_rows": 3, "negative_2swap_rows": 0, "best2swap_delta_by_startE": {"16": 16, "24": 0, "26": 6}, "applied_improving_2swaps": 0},
+  "gls_smoke_512_distinct_seeds": {"rows": 547, "distinct_seed_masks": 512, "E16_distinct": 2, "E24_distinct": 510, "negative_2swap_rows": 0, "best2swap_delta_by_startE": {"16": 16, "24": 0}, "note": "510 of 547 E24 smoke_gls VISIT masks and both E16 masks scanned; 37 E24 masks not scanned"},
+  "interpretation": "Observed E16 masks are strict 2-opt local minima (best 2-swap +16); observed E24 plateau masks are 2-opt local minima with zero-delta 2-swap plateau moves. Higher-order motion needed to leave either."
+ },
+ "runs": {
+  "kopt2_seeds.tsv": {"mode": "kopt2", "tasks": 36, "hits": 0, "minE": 16, "wall_s": 1.072},
+  "kopt2_gls24.tsv": {"mode": "kopt2", "repeat_rows": 547, "distinct_seeds": 512, "hits": 0, "minE": 16, "wall_s": 18.958},
+  "smoke_kick.tsv": {"mode": "kick pilot", "tasks": 4, "secs_per_task": 2, "kick": "5-15", "hits": 0, "minE": 16, "wall_s": 2.006},
+  "smoke_gls.tsv": {"mode": "gls pilot", "tasks": 16, "secs_per_task": 2, "lambda": 1, "upd": 0, "hits": 0, "minE": 16, "wall_s": 2.015},
+  "smoke_wtabu_rand.tsv": {"mode": "wtabu fixed random point weights 1..5 warm", "tasks": 16, "secs_per_task": 2, "hits": 0, "minE": 16, "wall_s": 2.037, "note": "all bestE equal initial seed E; no lowering"},
+  "gls_main.tsv": {"mode": "gls lambda=1 upd=0 warm low seeds", "tasks": 64, "secs_per_task": 10, "hits": 0, "minE": 16, "accepted_weighted_descent_swaps": 1407869, "gls_penalty_iterations": 2391695, "distinct_best_masks": 34, "bestE_hist": {"16": 10, "24": 49, "26": 5}, "wall_s": 42.012},
+  "kick_plateau.tsv": {"mode": "kick ILS from E24 plateau seeds", "tasks": 96, "secs_per_task": 5, "kick": "6-18", "seg": 1500, "hits": 0, "minE": 16, "accepted_swaps": 4797336, "task_best_hist": {"16": 2, "24": 94}, "minSegE_hist": {"16": 2, "24": 94}, "distinct_E24_visited": 1599, "wall_s": 31.367, "note": "94 tasks returned only to E24 in every segment; 2 descended to old E16 masks; no segment below16"},
+  "kick_plateau_strong.tsv": {"mode": "kick ILS strong from E24 plateau seeds", "tasks": 64, "secs_per_task": 4, "kick": "20-50", "seg": 2000, "hits": 0, "minE": 24, "accepted_swaps": 2480928, "task_best_hist": {"24": 64}, "minSegE_hist": {"24": 64}, "distinct_E24_visited": 883, "wall_s": 16.537, "note": "all tasks/segs remained E24; 292 visited E24 masks not in GLS union; zero E16/E<24 segments"},
+  "wtabu_children.tsv": {"mode": "warm tabu uniform from 240 recombined children", "tasks": 240, "secs_per_task": 1.5, "tmin": 8, "tmax": 12, "hits": 0, "minE": 16, "accepted_swaps": 1786752, "improved_from_child": 210, "task_best_hist": {"16": 95, "24": 130, "32": 1, "38": 1, "40": 2, "46": 3, "48": 1, "50": 2, "52": 3, "54": 1, "58": 1}, "distinct_best_masks": 146, "bestE16_distinct_masks": 4, "bestE24_distinct_masks": 127, "wall_s": 24.408}
+ },
+ "recombination": {
+  "script": "recombine.py",
+  "parents": {"round18_E16_rows": 6, "round18_E16_distinct_masks": 4, "round18_E24_masks": 27, "gls_plateau_E24": 2008},
+  "child_count": 240,
+  "design": "common lines of both parents + uniform random split of the two symmetric differences (exactly 100 lines), 0 mutations with prob0.7 else 1 or2 swaps; kinds e16xe16 64, e16xe24 64, e24xe24 112",
+  "child_E_hist": {"16": 12, "24": 18, "26": 1, "30": 2, "32": 4, "34": 1, "38": 1, "42": 2, "46": 1, "48": 1, "52": 2, "54": 1, "56": 1, "60": 1, "62": 1, "66": 2, "68": 1, "72": 1, "74": 2, "76": 1, "78": 3, "82": 1, "84": 1, "86": 1, "88": 2, "90": 1, "92": 2, "94": 1, "98": 2, "100": 2, "102": 3, "106": 1, "110": 2, "114": 2, "116": 1, "118": 1, "122": 1, "132": 1, "134": 2, "136": 1, "140": 1, "142": 1, "144": 1, "148": 1, "150": 3, "152": 2, "154": 2, "156": 1, "160": 1, "162": 1, "164": 2, "166": 2, "168": 1, "170": 1, "172": 1, "176": 1, "178": 2, "180": 1, "182": 4, "184": 3, "186": 3, "188": 7, "190": 2, "192": 1, "194": 1, "196": 2, "198": 2, "200": 2, "202": 4, "204": 3, "206": 3, "208": 2, "210": 3, "212": 5, "214": 2, "216": 3, "218": 1, "220": 6, "222": 2, "224": 1, "226": 2, "230": 3, "232": 2, "234": 6, "236": 4, "238": 2, "240": 2, "242": 1, "244": 2, "246": 1, "248": 2, "250": 1, "252": 4, "254": 3, "256": 1, "258": 2, "260": 3, "262": 2, "266": 1, "272": 2, "280": 1, "282": 1, "284": 2, "286": 2, "288": 1, "290": 1, "294": 3, "302": 1, "306": 2, "308": 1, "312": 1, "314": 1, "316": 1, "320": 2},
+  "min_child_E": 16,
+  "children_below_E16": 0
+ },
+ "limits": [
+  "Bounded stochastic heuristic; no E0 found does not prove non-existence.",
+  "E16/E24 statements concern observed masks and VISIT states, not an exhaustive census.",
+  "No SAT, CP-SAT, exact cover or DRAT proof was run in this round.",
+  "kopt2 2-swap exhaustion covered 36 low seeds and 512 of 549 distinct smoke GLS-visited low-E masks; not all 2937 plateau masks.",
+  "All runs use fixed-Y0 residual free ground set; every output mask is disjoint from Y0 by construction and independently revalidated."
+ ],
+ "files": {
+  "engine": ["escape.c", "escape.exe", "ls_round18_ref.c (tracked round18 copy, reference only)"],
+  "inputs_audited": ["prepare.py", "problem.txt", "free_to_orig.txt", "free_to_orig.json"],
+  "scripts": ["extract_seeds.py", "collect_visits.py", "recombine.py", "analyze.py"],
+  "raw_results": ["kopt2_seeds.tsv", "kopt2_gls24.tsv", "smoke_kick.tsv", "smoke_gls.tsv", "smoke_wtabu_rand.tsv", "gls_main.tsv", "kick_plateau.tsv", "kick_plateau_strong.tsv", "wtabu_children.tsv"],
+  "aggregates": ["results.json", "results_summary.json", "recombine_stats.json", "analyze_out.txt", "REPORT.md", "README.md"],
+  "scratch_size_bytes_at_finalize": 7333318,
+  "tracked_edits": "none; no commits"
+ }
+}

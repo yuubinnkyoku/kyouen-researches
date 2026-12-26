@@ -1,0 +1,38 @@
+# Round19 AI scouting — asymmetric 2-cover / Y0 frontier (scratch, task-91)
+
+Untracked scratch only. No tracked edits and no commits. No mathematical search code was written or run here; the only computation was two model CLI calls plus metadata/hash extraction. The two pre-existing tracked modifications (`research/experiments/n11-14788-battery-0210z-20261226/output/costchild-verdict-14788.csv`, `...n11-14791.../costchild-verdict-14791.csv`) were present at start and at end, and were not touched. Every new file is under `scratch/opencode-round19-ai/`.
+
+## Transport and artifacts
+
+`run_one.ps1` is a verbatim scratch copy of tracked `research/experiments/w37-ai-scouting-round17-20261226/run_one.ps1` (4,118 bytes, SHA-256 `d7437fc0b7f0022bea8696b529fc7262d5b31ab8fba95337eede45a0b1f14d0c`). A scratch copy was used so that its `$base`/`work` stayed outside tracked directories. It runs `opencode run --standalone --auto -m <model> --format json`, sends the UTF-8 prompt on stdin, kills on the per-call timeout, and extracts only textual `text` events.
+
+Prompt: `prompt.txt`, 2,012 characters / 311 whitespace words, SHA-256 `9d1888ef043de45532bc7dc94e03643827c0143d757cf0898c13c3a35c314d84`. It carried the round18 frontier and round19 active list supplied by lead and asked for <=4 ranked fresh finite directions toward asymmetric/new-profile 2-covers or Y0 existence, with exact object, first computation, certificate, pitfalls and calibrated odds.
+
+Both models were launched once, in parallel, at local `2026-12-26T21:03:08+09:00`, with a 240 s timeout each.
+
+| tag | model | timeout | outcome | wall | answer | raw stdout | stderr |
+|---|---|---:|---|---:|---|---|---|
+| `muse` | `opencode/muse-ember-1.1-free#max` | 240 s | exit 0, no timeout | **39.29 s** | `muse.answer.md`, 2,037 bytes / 2,006 chars / **292 words**, one text event | `muse.raw.stdout.jsonl`, 3,064 bytes, 3 NDJSON lines (`step_start`, `text`, `step_finish`), SHA-256 `cdd4871a…dc7c` | 0 bytes |
+| `deepseek` | `opencode/deepseek-v4.1-flash-free` | 240 s | **timed out**, exit 1, no text | 241.04 s | `deepseek.answer.md`, **0 bytes** | `deepseek.raw.stdout.jsonl`, 305 bytes, 1 line (`step_start` only), SHA-256 `70d3d08e…ad18` | 0 bytes |
+
+Metas `muse.meta.json` and `deepseek.meta.json` record hashes, timestamps, timeouts and counts. Muse `errors=[]`; DeepSeek `timed_out:true`, `exit_code:1`, `text_events:0`, `errors:[]` (no error event was emitted before the kill). The empty answer file is intentional. No retry was made for either model: each got its single permitted round19 attempt. DeepSeek has now produced no proposal in three consecutive calls (two round18, one round19); these are budget/transport failures, not negative mathematical evidence. Raw streams and CLI caches stay under `work/`.
+
+## Muse proposals (unverified model text, 292 words; full text in `muse.answer.md`)
+
+1. **Exact branching on the Y0-deficit separator.** Let S be the deficit points supported by lines 103/117 in the E16 basin. DLX-enumerate non-Y0 lines through S giving each S point count 2, then SAT-solve the residual point equations. Muse's go/no-go: compute |S| and lines-through-S, abort if >70 free lines. Positive: Z, hence Y0 extends to m4. Exhaustive negative: no Y0-disjoint Z. Muse odds 15% Z, 25% nonexistence proof, 10–200 CPU-h.
+2. **Minimal internal trades.** Fix known C; seek A⊂C, B∩C=∅, |A|=|B|=k=20–36, M1_A=M1_B. SAT/ILP minimise k, forbid Aut(C)-images, hash against the known orbit. Positive: C−A+B is a 2-cover; new orbit/trivial Aut solves (A). Negative to 36: only C is switch-rigid <=36. Muse odds 20% new profile, 20–100 CPU-h.
+3. **Order-48 torus slice ("Singer torus", effective C24).** Orbit-union ILP for Mx=2. Positive: invariant cover outside known orbit, Aut>=24, new profile. Negative only for this slice. Muse odds 7% new, <2 CPU-h.
+4. **Fractional Farkas test for Y0.** LP Mx=2·1, 0<=x<=1, x_Y0=0; a rational dual infeasibility certificate would prove no disjoint Z. Negative fractional feasibility only guides branching. Muse odds 4% decisive, <1 CPU-h.
+
+## Scout assessment (lead-facing; calibrated guesses, not measurements)
+
+No cover, trade, proof or certificate was produced here. Muse's probabilities are uncalibrated model claims.
+
+1. **Fractional Farkas test (#4) — impossible as stated; discard.** Y0 is a 2-cover, so every point lies on exactly two Y0 lines and six of the 300 free lines. Setting `x_l = 1/3` for all 300 free lines gives point sums `6*(1/3)=2` and satisfies `0<=x<=1`. Thus the LP is always feasible and no Farkas infeasibility certificate can exist. The claimed 4% decisive outcome is mathematically void; an integral branch-and-bound over this LP is just fixed-Y0 search again.
+2. **Order-48 torus / C24 slice (#3) — already excluded by the frontier; not a new-cover route.** Any effective C24-invariant cover is fixed by a Cauchy subgroup of order 3, a non-pseudo prime-order stabilizer class already excluded in round17; if its involution is pseudo, it also falls in the B-fixed census. A new invariant cover would contradict that solver-reported classification, not open a new profile. Negative value is only rechecking a tiny slice. Also verify terminology/class: the standard Sp(4,7) Singer cycle has order q^2+1=50, so an order-48 torus is a different maximal torus. Odds of new cover: <1% (and then suspect the exclusion). Do not run as an asymmetric bet.
+3. **Minimal internal trades (#2) — the only proposal worth a bounded probe.** It is a clean cover-to-cover switch with an explicit certificate. However any other known-orbit cover C' gives such an internal trade from C, so minimizing k will likely return a known neighbour; blocking only Aut(C)-images does not remove the huge known orbit. k=19 is already inside active a19 trade work; k=20–36 enumeration is likely dominated by symmetric/known solutions, and a negative only proves switch-rigidity of that one C. Run only as a cheap k-minimization/early canonical-hash enumeration with an orbit-aware budget, or skip to avoid duplicating a19. Odds of genuinely new/orbit-external cover within tens of CPU-h: ~5–10% (not 20%); exhaustive negative <=36: <10%.
+4. **Y0 separator branching (#1) — exact and structurally motivated, but first counts are unfavourable.** If S is the full 16-point support D=L103∪H117, each point has six free lines; if the two Y0 lines are skew there are eight transversal free lines meeting both, giving `16*6=96` incidences; the eight transversals are counted twice, so **96-8=88 distinct free lines through S**, above Muse's own 70-line abort threshold. If S is only one 8-point Y0 line, there are 48 free lines, but the bare local choices are `C(6,2)^8 = 15^8 = 2,562,890,625` before outside-point propagation. Enumerating only S choices near the heuristic E16 state is not complete; every S-consistent assignment must be covered for a negative certificate, and the E16 basin is empirical, not a theorem. With strong outside-S load propagation or assumption SAT it is a legitimate bounded experiment, but odds of a Y0 witness or complete negative proof within tens of CPU-h are ~2–5%, and it does not clearly beat the already-active Y0 basin-escape work.
+
+## Bottom line
+
+Muse succeeded once in 39.29 s with 292 words; DeepSeek timed out at 240 s with no text. Artifacts are saved without tracked edits. Muse's #4 is trivially feasible, #3 is already excluded, #1 exceeds its own first-computation abort threshold in the 16-point reading (and has a 2.56e9 local branching factor in the 8-point reading), and only #2 merits at most a small bounded probe, with lower odds than claimed and overlap with the active a19 cover-switch direction. No new mathematical evidence was produced.

@@ -1,6 +1,6 @@
 ---
 id: K3457
-title: "a=18 incidence tradeも完全消去computational: H8正規化direct全400-line CP-SAT 40/40 INFEASIBLE（hard2件212.88/232.32秒、全timeout0）＋独立compact Gamma次数pattern 15×5 reps=75/75 INFEASIBLE（≤13.909秒）。round9 partial a18既知UNSATと合わせa18不存在→一般下界a≥19 computational（厳密a≥15不変、a19..23未探索）"
+title: "a=18 incidence tradeも完全消去computational: H8正規化direct全400-line CP-SAT 40/40 INFEASIBLE（hard2件212.88/232.32秒、全timeout0）＋独立compact Gamma次数pattern 15×5 reps=75/75 INFEASIBLE（≤13.909秒）。round9 partial a18既知UNSATと合わせa18不存在→一般下界a≥19 computational（厳密a≥15不変）。round19 K3473がa19 compact pattern175/175 INFEASIBLE→a19不存在conditional computational・一般下界a≥20 conditional（direct8/55のみ、open a20..23）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3446
   note: "同じround18のtrade下界a≥19computと対称2cover完全分類は独立。a18不存在は新2cover/Y0非存在を意味しない"
+- type: related
+  target: K3473
+  note: "round19 compact a19 35 patterns×5 reps=175/175 INFEASIBLE（audit合格、direct8/55 partial）→conditional一般下界a≥20、open a20..23"
 artifacts:
 - path: research/experiments/w37-a18-trade-round18-20261226/output/results_summary.json
   role: certificate
@@ -46,7 +49,7 @@ artifacts:
 - path: research/experiments/w37-a18-trade-round18-20261226/run_compact_suite18.py
   role: solver
   note: "75 compact cases実行器"
-scope: "OR-Tools CP-SAT9.15によるround18有限計算: direct full400-line normalized40/40 INFEASIBLE＋独立compact pattern75/75 INFEASIBLE。timeoutなし、FOUND0。DRAT/独立SAT solver crosscheckなし。a18不存在→a≥19computationalはH8 normalized reduction・tracked k≤2/n2≤8 bounds・CP-SAT完全性に依存。厳密組合せ下界a≥15は不変、a19..23未探索、partial opena20..23。新2cover/Y0非存在は意味しない。"
+scope: "OR-Tools CP-SAT9.15によるround18有限計算: direct full400-line normalized40/40 INFEASIBLE＋独立compact pattern75/75 INFEASIBLE。timeoutなし、FOUND0。DRAT/独立SAT solver crosscheckなし。a18不存在→a≥19computationalはH8 normalized reduction・tracked k≤2/n2≤8 bounds・CP-SAT完全性に依存。厳密組合せ下界a≥15は不変。round19 K3473のcompact a19全175負によりconditional一般下界a≥20（direct全数未確認）、open a20..23。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) a18の必須条件と正規化**
   K3390/round9よりa≤23でk_p≤2。tracked
@@ -94,6 +97,7 @@ evidence: |
   合わせ **一般下界a≥19 computational**。厳密組合せ下界a≥15は不変。
   Partial-spread型はround9でa15..19 INFなのでpartial openはa20..23のみ。
   未決一般 **a19..23**。a19未探索。新2cover・固定Y0の非存在は意味しない。
+  **(round19追記)** K3473 compact a19全35patterns×5reps=175/175 INFEASIBLE、partial a19既知UNSAT→a19不存在conditional computational、**一般下界a≥20 conditional computational**。Direct full400は8/55 INFのみで独立全数確認なし、厳密a≥15不変、open a20..23。
 ---
 
 ## 要約
@@ -103,5 +107,5 @@ n2=1..8×R-pair5代表=40通りへ正規化し、全400直線を含むdirect CP-
 **40/40 INFEASIBLE**（最長232.32秒、全件420秒上限内、timeout0）。
 独立なGamma-degree-pattern compactモデルも**75/75 INFEASIBLE**（最大13.909秒）
 で一致しました。round9 partial a18 UNSATと合わせ**a18 trade不存在computational**、
-一般下界は**a≥19 computational**へ前進（厳密a≥15不変）。open一般a19..23、
+一般下界は**a≥19 computational**。round19 K3473のcompact a19全175負で**a≥20 conditional computational**へ更新（厳密a≥15不変）。open一般a20..23、
 partial a20..23。新2cover・固定Y0の非存在を意味しません。

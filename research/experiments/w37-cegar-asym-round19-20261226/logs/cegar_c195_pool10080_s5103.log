@@ -1,0 +1,4 @@
+START tag=cegar_c195_pool10080_s5103 solver=cadical195 seed=5103 perm=1 rndphase=1 shuffle=1 pool=10080(10080) blockers_plus_r18=10091 base=25600 total_clauses_initial=44326 nvars_initial=2556 init_h=11 init_h_clauses=8635 maxtime=840.0 walksteps=3000000
+configure {'seed': 5103, 'lucky': 0, 'shuffle': 1}
+set_phases ok
+solver_built elapsed=5.85
