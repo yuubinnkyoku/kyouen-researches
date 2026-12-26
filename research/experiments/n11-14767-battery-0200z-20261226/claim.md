@@ -45,3 +45,36 @@ closure publisher).
   triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+- Takeover #3 (1230z): orphan claim - ~100 min silence since ck25
+  (9b4350af, 10:46:07Z, 44/62 complete raws) by the 0850z takeover
+  #2 lineage; no commits on this battery path since 10:47Z at the
+  12:2xZ pre-push re-check (list_commits path filter 0 hits).
+  Concurrent-lane scan at the same re-check: 14791 active (1030z
+  takeover #3, r03, ck28 47/62 at 12:19:46Z), 12741 active (1120z
+  takeover #9, r19, ck17 31/62 at 12:19:36Z), 14846 staked by the
+  1110z session at 11:09Z (77 min, below the ~90 min threshold,
+  not touched), 14788 CLOSED (1983a798). 14767 measurement
+  ownership moves to the 1230z long-term-lane session; protocol:
+  kit re-bridge from main (claim + README + scripts + input +
+  224 published raws, git blob sha1 verified per file), k18cal
+  START, fixed audit over the 44 done keys, runner resume with
+  done-marker skip (STOP_AT_WIN, maxpar 2). 18 keys remain.
+  11x11 empty board UNKNOWN; verdicts NOT consumed.
+
+claim (1230z r2): class-14767 battery CLOSED - full-LOSS 62/62.
+
+- Drained 14:04:33Z (30731 14:02:35Z, 465991 14:04:33Z); no
+  stop-first-win marker; all 62 keys LOSS(2): 60 @15M standard +
+  2 @30M battery (439301, 465991).
+- Closure data published and fetch-back blob-sha1 verified:
+  k18cal END 8th bracket pins exact 14:05:43Z, merge 256 gate /
+  124 third rows, costchild-verdict CSV 62 rows all verdict=2
+  0 mismatch (md5 8e506cd0e6a701068eee0ae0ee31f4dc), fixed audit
+  62/62 PASS 0 FAIL.
+- Ownership lineage: 0200z stake -> 0300z takeover #1 -> 0850z
+  takeover #2 -> 1230z takeover #3 (r1 + post-reset r2, this
+  session). Kit CLOSED; no further measurement on this class by
+  this lane.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

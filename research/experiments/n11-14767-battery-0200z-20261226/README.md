@@ -104,3 +104,26 @@ k18.csv ece228430fce...).
   build_verdict -> fixed audit (WIN keys WIN-flags only) ->
   closure docs (10583 full-LOSS closure template or 10502/14497
   STOP_AT_WIN template).
+
+## Closure (1230z, 2026-12-26)
+
+- COMPLETE: full-LOSS 62/62, no STOP_AT_WIN terminal (no WIN rows
+  in any gate/third raw; no stop-first-win marker ever created).
+- Timeline: 0200z stake (3 pre-measured) -> 0300z takeover #1 (11)
+  -> 0850z takeover #2 (44, ck25) -> 1230z takeover #3 (55, ck32)
+  -> 1230z r2 post-reset recovery (57, ck33) -> ck34-ck37 (62/62,
+  runner r2 drained 14:04:33Z).
+- Closure data (published, fetch-back blob-sha1 verified 9/9):
+  k18cal END 14:05:43Z (8th bracket, pins exact: gate 2,794,769
+  node-exact, third 3,206,199 / 1,825,665 / ttOv 66,792 clean),
+  merge 256 gate / 124 third rows, costchild-verdict-14767.csv 62
+  rows all verdict=2 all pairs identical 0 mismatch (md5
+  8e506cd0e6a701068eee0ae0ee31f4dc), fixed audit 62/62 PASS 0
+  FAIL REMAINING 0.
+- 30M battery keys: 439301 (0850z) and 465991 (1230z r2), both
+  LOSS(2) (gate 4/4 budget-exact INDET @15M -> b1-b4 node-exact
+  @30M -> third A/B pair-identical clean @30M).
+- All 62 rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain-owner's exclusive right; this closure publishes raws
+  and the deterministic verdict CSV only.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

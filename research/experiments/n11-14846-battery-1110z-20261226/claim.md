@@ -45,3 +45,24 @@ publisher line, 14788 takeover #2 owner).
   on this kit triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+- Takeover #2 (1230z): orphan claim - ~115 min silence since the stake
+  (6fe4cd52, 11:09:12Z) with no evidence commit, no kit files and no
+  ck publishes on this battery path (dir listing claim.md only at
+  the 13:0xZ pre-push re-check; list_commits path filter 1 hit = the
+  stake itself). The 1110z session's locally-built kit was reset-lost;
+  the published claim carries the full state (k18cal START PASS
+  11:08:18Z on the lost host, keys-14846.txt sha256 pin
+  95da22d8f4ec5fe664b541c42734db615fad807bb77ae8ef2e56116e1ff2bad1).
+  Concurrent-lane scan at the same re-check: 14791 active (1030z
+  takeover #3 ck28 47/62), 12741 active (1120z takeover #9 ck18
+  32/62), 14767 active on this host (1230z takeover #3, ck27 47/62).
+  14846 measurement ownership moves to the 1230z long-term-lane
+  session; protocol: kit rebuild from main (sed 14788 -> 14846 from
+  the published 0210z 14788 kit, inverse roundtrip byte-exact),
+  keys re-extraction from the published u62 worklist (43rd
+  consecutive, filter reproduces keys-14788.txt byte-exact, sha256
+  pin match), 493434 raws reuse from the 34922 kit, k18cal START on
+  this host, fixed audit 1/1, runner after the 14767 runner drains
+  (2-core host, no oversubscription). 11x11 empty board UNKNOWN;
+  verdicts NOT consumed.
