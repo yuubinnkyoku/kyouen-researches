@@ -1,4 +1,4 @@
-# root-1 受理の自動性・GCD 精密化・スケーリング構造・OQ2 反例 (K3443)
+# root-1 受理の自動性・GCD 精密化・スケーリング構造・OQ2 反例・p 進精確恒等式 (K3443/K3444/K3450/K3453)
 
 実験 ID: r2div-census-1115z-20261226 (fastlane 高速レーン・単独セッション)
 対象: K3438 open questions（m=h² 族の個数公式・非原始 witness の
@@ -46,6 +46,10 @@
    混入側とは逆方向のギャップ）。
 7. **M-H2-COUNT-ALT**: K3439 公式の同値な簡潔形
    N(h) = (d((h/2)²)−1)/2 と等価証明。
+8. **TB-EXACT / EXACT-FAIL / FAIL-LOCUS / AUTO-DIV（全称・K3453）**:
+   v_p(tb) = v_p(h) + v_p(σ) − v_p(2h−σ) + v_p(t+b−σ+h)。
+   h | tb の失敗の完全局所化と gcd(tb,h)=h 支配性（93.6%）の
+   定量分解（K3450 open 1 に回答）。
 
 記号は K3432 MN-REDUCE / K3434 / K3438 を引き継ぐ:
 h ≥ 2、正準母集団 b > t > h、t ≡ b (mod 2)、MN 系
@@ -346,6 +350,76 @@ h=2..200 の census 総数 45,634 は K3440 r2count-2-200 の出版値と
 完全一致（第 3 の独立実装による相互検証）・σ = h スライス 547 は
 K3439 と一致。h=2..120 では 17,201 = K3443 P2 と一致。
 
+## 定理 TB-EXACT（全称・手証明・K3453・gcd(tb,h)=h 支配性の理論化）
+
+K3450 GCD-DOMINANCE が残した open question「e ≥ 2 でも h₁ = 1 が
+94.0%」に構造的に回答する。(C) 恒等式 g·tb = σh(t+b−σ+h) を
+p 進で読むとすべてが落ちる。
+
+**TB-EXACT（全称）**: h | m（m = hσ・Case A なので g = 2h−σ ≥ 1）を
+満たす MN-解（正準・PNEG・積分性・原始性を問わない）に対し、任意の
+素数 p で
+
+```
+v_p(tb) = v_p(h) + v_p(σ) − v_p(2h−σ) + v_p(t+b−σ+h)
+```
+
+**証明**: (C) の両辺の p 進付値。t+b−σ+h ≠ 0 は g·tb > 0 から従う。∎
+
+**EXACT-FAIL（全称）**: p^a ∥ h とすると
+
+**p^a ∤ tb ⟺ v_p(2h−σ) > v_p(σ) + v_p(t+b−σ+h)**
+
+（TB-EXACT の言い換え。）h | tb の失敗は「σ が 2h を超える p 濃度で
+合同（v_p(2h−σ) > v_p(σ)）」かつ「補償項 t+b−σ+h がその差を埋め
+ない」場合に限る。
+
+**FAIL-LOCUS（全称）**: p^a ∥ h で p^a ∤ tb なら
+
+- p 奇: **p^a | σ**（h の p 部分の全べきが σ を割る）
+- p = 2: **2^(a+1) | σ**
+
+**証明**: p 奇・v_p(σ) < a なら v_p(2h) = a > v_p(σ) より
+v_p(2h−σ) = v_p(σ) で EXACT-FAIL の右辺が不成立。p = 2・
+v_2(σ) < a も同様。p = 2・v_2(σ) = a のとき h = 2^a·u（u 奇）・
+σ = 2^a·s（s 奇）より 2h−σ = 2^a(2u−s) は奇倍で v_2(2h−σ) = a ≤
+v_2(σ) + v_2(t+b−σ+h) が常に成立。∎
+
+**AUTO-DIV（全称・系）**: どの p | h も FAIL-LOCUS の条件を満たさ
+ないなら **h | tb（d = h）が自動**。GCD-SIGMA の系 (a)
+（gcd(σ,h)=1 ⟹ d=h）と σ=h 族（M-H2-EXACT・v_p(2h−σ)=v_p(σ) で
+自動）を構造的に復元し、さらに強い: GCD-SIGMA は
+d ∈ {(h/e)j : j | e} しか絞らないが、AUTO-DIV は例えば
+(h,σ)=(8,12)（e=4・GCD-SIGMA は d ∈ {2,4,8} を許す）で d=8 ちょうど
+を強制する（実測: 8 解すべて d=8）。(h,σ)=(4,6)・(6,10) も同様
+（e=2 で d=h を強制・実測 4+4 解）。h=2..120 で e ≥ 2 かつ locus 空
+の解は 6,599 個あり、e=1 経路では到達できない AUTO-DIV 適用例である。
+
+**DOMINANCE-DECOMP（有限・h=2..200）**: 93.64% の d=h 支配性の定量
+分解。失敗（d<h・2,903 個）はすべて「合同可能類」
+M = {∃p: locus ∧ v_p(2h−σ) > v_p(σ)}（8,665 個・19.0%）の中で、
+類内失敗率 33.5%（残り 5,762 個は補償項 v_p(t+b−σ+h) が救う）。
+locus 空類（19,036 個・41.7%）は 0/19,036 で失敗なし（AUTO-DIV）。
+すなわち **失敗率 6.36% = 19.0% × 33.5%** で、K3450 の
+「e=1 では説明不能（e=1 は 6.6%）」を超える完全な局所化:
+失敗には (i) p^a | σ（p 奇）/ 2^(a+1) | σ（p=2）の全べき割り切り、
+(ii) v_p(2h−σ) > v_p(σ) の高次合同、(iii) 解が補償類を外れること、
+の 3 条件の積が必要。失敗素数の分布: 2 (1,537)・3 (978)・5 (288)・
+7 (107)・11 (3)。正準母集団では S = t+b−σ+h が偶数（t ≡ b・σ 偶・
+h 偶）のため p=2 の失敗は v_2(g) − v_2(σ) ≥ 2 を要求する
+（実測 1,537/1,537・分布 {2:926, 3:470, 4:115, 5:25, 6:1}）。
+(h,σ) ペア単位では解を持つ 5,117 ペア中 locus 非空 2,390・
+合同可能 984・実際に失敗するのは 539 ペア。
+h=2..500 拡張でも同一構造（T=241,382・locus 空 86,710 で失敗 0・
+M=53,878・Mfail=19,923・失敗素数は 13 (130)・17 (5) まで延びる）。
+
+**検証（tbexact.js）**: 正準 h=2..200 の 45,634 解（= K3440 出版値）
+と h=2..500 の 241,382 解、PNEG h ≤ 500（312 解）と h ≤ 1000
+（1,079 解）の全行で (1) 恒等式・(2) ⟺・(3) FAIL-LOCUS・
+(4) AUTO-DIV の違反 0（全行 BigInt MN 再検証・決定的）。
+(h/d) | e（TB-DIV/GCD-SIGMA 等価形）も違反 0。σ=h 族は h ≤ 500 で
+1,832 解すべて自動（v_p(g)=v_p(σ)）かつ d=h。
+
 ## 機械検証（すべて決定的・byte-identical 再現）
 
 1. **L1 除数 census**: P1（scan と同母集団）= 3,266 件で
@@ -379,6 +453,10 @@ K3439 と一致。h=2..120 では 17,201 = K3443 P2 と一致。
     h ≤ 500（312 = 312・miss 0・extra 0）・h ≤ 1000（1,079 = 1,079）で
     集合完全一致。全行 BigInt で MN 系・root-2 積分を再検証。
     r2div.js の censusNeg（Pneg 掃引）とも 312 行完全一致。
+11. **TB-EXACT（tbexact.js）**: 正準 h=2..200 の 45,634 解（K3440
+    出版値と一致）・h=2..500 の 241,382 解・PNEG 312 解（h≤500）・
+    1,079 解（h≤1000）の全行で恒等式・⟺・FAIL-LOCUS・AUTO-DIV の
+    違反 0・(h/d) | e の違反 0（全行 BigInt MN 再検証・決定的）。
 
 ## 再現
 
@@ -393,10 +471,14 @@ node scripts/mscan-xcheck.js /tmp/witset-2-120.json \
   <K3432-kit>/outputs/mscan-91-120.json > outputs/mscan-xcheck-4-120.json
 node scripts/pnegcensus.js 2 500 dump > outputs/pnegcensus-2-500.json
 node scripts/pnegcensus.js 2 1000 > outputs/pnegcensus-2-1000.json
+node scripts/tbexact.js 2 200 outputs/pnegcensus-2-500.json > outputs/tbexact-2-200.json
+node scripts/pnegcensus.js 2 1000 dump > /tmp/pneg1000-dump.json
+node scripts/tbexact.js 2 500 /tmp/pneg1000-dump.json > outputs/tbexact-2-500.json
 ```
 
 - r2div.js 2 120: 約 34 秒（L1 除数 census + L2 厳密 σ-走査 + L3 m-走査 + 全チェック）。
 - pnegcensus.js 2 1000: 約 2 分（10.7 億候補の窓走査込み・決定的）。
+- tbexact.js 2 500: 約 3 秒（合同ステップ列挙・PNEG h≤1000 行検証込み）。
 - K3432 kit（research/experiments/dmin-mnscan-1015z-20261226/outputs/）の
   mscan 出力は参照のみ（本キットに複製なし・K3434 と同じ規約）。
 - witset-2-120.json（160KB・6,497 witness 行）は witdump モードで
@@ -406,8 +488,10 @@ node scripts/pnegcensus.js 2 1000 > outputs/pnegcensus-2-1000.json
 
 - **全称定理（手証明・本キット独自）**: ACCEPT-AUTO・Y3-POS・
   GCD-REFINE・DESCENT・INT-ASCENT・ASCENT-PRIM・M-H2-EXACT・
-  PNEG-CENSUS・COMPLETE-CENSUS。
-  いずれも初等（合同・gcd・有理根定理・不等式）で CASEB-EMPTY に依存しない。
+  PNEG-CENSUS・COMPLETE-CENSUS・TB-EXACT・EXACT-FAIL・FAIL-LOCUS・
+  AUTO-DIV。
+  いずれも初等（合同・gcd・有理根定理・不等式・p 進付値）で
+  CASEB-EMPTY に依存しない。
 - **独立再発見（出版済み・新規主張なし）**: DIV-CENSUS（= K3440
   R2-COUNT）・M-H2-COUNT（= K3439・同値形 M-H2-COUNT-ALT）。
   2 セッションの独立した導出・実装が同じ計数に到達したことを
@@ -428,9 +512,11 @@ node scripts/pnegcensus.js 2 1000 > outputs/pnegcensus-2-1000.json
    (h,σ) ごとの約数対の有限列挙に落ちたが、個数 N⁻(h,σ) の閉形式・
    漸近は未解決。稀少性の源泉は合同・整除条件（窓は 99.2% で非空・
    候補の通過率 ~5×10⁻⁷）。g ≥ 10（h ≤ 500）の理論的説明も未解決。
-2. **gcd(tb,h) = h の普遍性**: root-2 積分解の 94.7%（h=2..120・P2 で
-   16,284/17,201）が gcd(tb,h) = h ちょうど。GCD-REFINE の s = 1
-   （m = h²/d）が支配的である理由の理論化は未解決。
+2. **gcd(tb,h) = h の普遍性**: TB-EXACT/FAIL-LOCUS/AUTO-DIV（K3453）
+   で失敗の完全局所化は完了（失敗は 3 条件の積でのみ発生・
+   DOMINANCE-DECOMP で 6.36% = 19.0% × 33.5% と定量分解）。
+   残る標的は合同可能類内の失敗率 33.5%（補償項 v_p(t+b−σ+h) の
+   分布）の理論化。
 3. **k の構造特徴付け（K3433/K3434 と共有・並走注意）**:
    DIV-CENSUS は root-2 側の鏡像として kscan 方程式の因数対解析に
    形式的に対応するが、witness 側の族の問題には本キットでは寄与しない。
@@ -444,5 +530,6 @@ node scripts/pnegcensus.js 2 1000 > outputs/pnegcensus-2-1000.json
 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
 repo checkout なしのため未実施（次回統合時に実施）。
 K 番号は push 時点の最新 main と照合して決定（K3439-K3442 は
-1050z セッションが使用済みを確認済み・本キットは K3443 と
-PNEG-CENSUS 部分の K3444 の 2 項目）。
+1050z セッション・K3445/K3446 は w37・K3447-K3452 は 1113z
+セッションが使用済みを確認済み・本キットは K3443・K3444・K3450・
+K3453 の 4 項目）。
