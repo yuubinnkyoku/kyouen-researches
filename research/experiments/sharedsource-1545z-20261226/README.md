@@ -103,6 +103,30 @@
   25000 帯）: 解は h = 3, F = 10, c = 2, d = 5, q = 9 の 1 件のみ
   （自明族 c² = k = 4, d² = Q = 25、F² = N で window が排除）。
 
+## 1700Z 範囲拡張（h ≤ 299999・1146855 候補）
+
+定理 12（R-GE-4RQ-REDUCTION、証明済み）により、危険クラス
+census が空なら R ≥ 4R(Q) が従う。qparam-check.js を
+100003–299999 に拡張（834679 候補、4.1–4.5 秒/10万）:
+
+| HMIN–HMAX | 候補 | viol | q0eq1 | q0smooth | q1smooth | D-class | 出力 |
+|---|---|---|---|---|---|---|---|
+| 3–99999 | 312176 | {} | 0 | 8 | 0 | 0 | qp-99999.json |
+| 100003–199999 | 396007 | {} | 0 | 3 | 0 | 0 | qp-199999.json |
+| 200003–299999 | 438672 | {} | 0 | 2 | 0 | 0 | qp-299999.json |
+| 計 | 1146855 | {} | 0 | 13 | 0 | 0 | （全範囲 D1/D2u/D2v/D3x02/D3x11 空） |
+
+- **R ≥ 4R(Q) は h ≤ 299999（1146855 候補）に拡大**
+  （h ≤ 99999 は直接 R 計算とも一致、拡張分は還元+census 経由）。
+- qparam-eq.js も 100003–299999（50000 帯）に拡張:
+  q₀ = q₁ の解は引き続き h = 3 の自明族のみ（qe-199999.json・
+  qe-299999.json）。
+- **u Q-smooth は 13 件**（+148903, 162575, 190511, 227011,
+  273383）。**「u-smooth ⟹ c = 2」は h = 162575（c = 8,
+  u = 13²·89²·41801, B = 4, R = 512 = 32·RQ）で反例が出て廃棄**。
+  13 件すべて r₁ 合成数 ∨ B ≥ 2 で安全（境界例 h = 227011 は
+  B = 2 ちょうど、h = 190511 は u = 5¹¹·525001 の巨大 boost 型）。
+
 ## 検証チャンク（sharedsource-check.js HMIN HMAX OUT）
 
 | HMIN–HMAX | 候補 | 失敗 | shared | minR(shared) | viol | 出力 |
@@ -127,7 +151,11 @@ node scripts/sharedsource-check.js 50003 69999 outputs/ss-50003-69999.json
 node scripts/sharedsource-check.js 70003 89999 outputs/ss-70003-89999.json
 node scripts/sharedsource-check.js 90003 99999 outputs/ss-90003-99999.json
 node scripts/qparam-check.js 3 99999 outputs/qp-99999.json
+node scripts/qparam-check.js 100003 199999 outputs/qp-199999.json
+node scripts/qparam-check.js 200003 299999 outputs/qp-299999.json
 node scripts/qparam-eq.js 3 99999 outputs/qe-99999.json
+node scripts/qparam-eq.js 100003 199999 outputs/qe-199999.json
+node scripts/qparam-eq.js 200003 299999 outputs/qe-299999.json
 ```
 
 ## ファイル
@@ -136,9 +164,10 @@ node scripts/qparam-eq.js 3 99999 outputs/qe-99999.json
   biconditional・帯方程式・R ≥ R(Q)/2R(Q)・SHARED-SOURCE・dichotomy・
   W-coro・NO-INERT recheck・R ≥ 4R(Q)・u/v-new・boost 分類・
   shared-split 素剖検（R ≤ 28 全記録））
-- `scripts/qparam-check.js` — 1630Z 追加（Q-PARAM 恒等式・q₀/q₁ ≥ 2・
-  q₀ ≠ d・q₁ ≠ Q/d・q₀ = q₁・q₀/q₁ Q-smooth・危険クラス
-  D1/D2u/D2v/D3x02/D3x11 の census）
+- `scripts/qparam-check.js` — 1630Z 追加・1700Z isqrt を Newton 法に
+  修正（巨大 r₁ での D3x02 判定的高速化、判定結果は不変）
+  （Q-PARAM 恒等式・q₀/q₁ ≥ 2・q₀ ≠ d・q₁ ≠ Q/d・q₀ = q₁・
+  q₀/q₁ Q-smooth・危険クラス D1/D2u/D2v/D3x02/D3x11 の census）
 - `scripts/qparam-eq.js` — 1630Z 追加（window 外を含む全約数での
   q₀ = q₁ Diophantine 方程式の census）
 - `scripts/conic-class.js` / `scripts/lib-extra.js` /
@@ -147,8 +176,10 @@ node scripts/qparam-eq.js 3 99999 outputs/qe-99999.json
 - `outputs/ss-9999.json` … `outputs/ss-90003-99999.json` — 6 チャンク
   （各: viol・R(Q) 分布・R/RQ 比分布・boost 分類・shared 素剖検・
   min 記録・smallR 全件）
-- `outputs/qp-99999.json` / `outputs/qe-99999.json` — 1630Z 追加
-  （qparam census・全約数 q₀ = q₁ census）
+- `outputs/qp-99999.json` / `outputs/qp-199999.json` /
+  `outputs/qp-299999.json` / `outputs/qe-99999.json` /
+  `outputs/qe-199999.json` / `outputs/qe-299999.json` —
+  1630Z 追加 + 1700Z 範囲拡張（qparam census・全約数 q₀ = q₁ census）
 - `MANIFEST-sha256` — 全ファイルの sha256（MANIFEST 自身を除く）
 
 ## スコープと注意

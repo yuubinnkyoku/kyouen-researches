@@ -31,7 +31,7 @@ relations:
 artifacts:
   - research/experiments/sharedsource-1545z-20261226/
 scope:
-  h: all (proof), 3..99999 (machine)
+  h: all (proof), 3..299999 (machine)
   j: 1 (proof and machine)
 evidence:
   - type: hand-proof
@@ -50,6 +50,9 @@ evidence:
   - type: full-enumeration
     tool: qparam-eq.js (all divisors F of N with F>k, window conditions NOT applied, h≡3 mod 4, h<=99999, 25000 bands: the Diophantine equation q0=q1 has exactly 1 solution, h=3, F=10, c=2, d=5, q0=q1=9 — the trivial family c²=k=4, d²=Q=25 with F²=N, excluded by the window F²<N and gcd(F−1,h)>1)
     claims: [q0=q1 divisor-space census]
+  - type: full-enumeration
+    tool: qparam-check.js extension (h=100003..299999, 834679 candidates: identities violations 0, q0=q1 0, q1 Q-smooth 0 (v-new), danger classes D1/D2u/D2v/D3x02/D3x11 all 0, r0=r1 0; combined with the proven reduction theorem 8 this extends R>=4R(Q) to h<=299999, 1146855 candidates; qparam-eq.js 100003..299999: q0=q1 still only the h=3 trivial family, 50000 bands)
+    claims: [R-GE-4RQ extension to h<=299999 via reduction, V-NEW extension, NO-QQ extension]
 ---
 
 # SHARED-SOURCE: Q の整除構造と shared 素数の起源分類
@@ -364,6 +367,32 @@ q₀·q₁ = M/Q なので v_q(M) = v_q(q₀)+v_q(q₁) であり、
   （定理 8 の機械確認）。D3x11 の構造的前提（q₀ と q₁ の
   新素数部分が等しい）自体が 0 件。
 
+## 範囲拡張（h ≤ 299999、1146855 候補・1700Z 追加）
+
+qparam-check.js を 100003–199999（396007 候補）と
+200003–299999（438672 候補）に拡張:
+
+- 恒等式違反 0・q₀ = q₁ 0 件・q₁ Q-smooth 0 件・危険クラス
+  D1/D2u/D2v/D3x02/D3x11 すべて 0 件・r₀ = r₁ 0 件。
+- **定理 8（証明済み還元）と合わせて R ≥ 4R(Q) は h ≤ 299999
+  （1146855 候補）に拡大**。h ≤ 99999 は直接 R 計算
+  （sharedsource-check.js、ratio min = 4）と census 経由の
+  両方で確認済み。拡張分は census 経由（還元定理 + D 条件の
+  機械確認）であり、直接 R 計算とは独立の経路である点に注意。
+- qparam-eq.js（全約数 q₀ = q₁ 探索）も 100003–299999
+  （50000 帯）に拡張: 解は引き続き h = 3 の自明族のみ。
+- **u Q-smooth は 13 件に増加**（+h = 148903, 162575, 190511,
+  227011, 273383）。
+  **「u Q-smooth ⟹ c = 2」は反例が出て廃棄**: h = 162575
+  （F = 334408 = 8·41801, c = 8, u = 13²·89²·41801,
+  Q = 13·89·1093·41801, B = 4, R = 512 = 32·RQ）。
+  13 件すべて r₁（q₁ の新素数部分）合成数 ∨ B ≥ 2 で安全
+  （D2u/D3x02 不成立）。境界例: h = 227011 は B = 2 ちょうど
+  （r₁ 合成数のため安全）、h = 127 は B = 5/2。
+  h = 190511 は u = 5¹¹·525001（単一素数の巨大 boost 型）。
+  新規 5 件は直接 R 計算でも検証（ratio = 16, 32, 48, 8, 96、
+  すべて ≥ 4）— census 経路の繊細なケースでの直接照合。
+
 ## shared-split R ≥ 16 問題の構造的還元
 
 K3469 未解決 (1) は次の 2 つに還元される:
@@ -394,22 +423,24 @@ u Q-smooth を、D1・D2v・D3 の (2,0) 側は v Q-smooth を要求する。
 
 1. **R ≥ 4R(Q) の全称証明**（還元の主柱）。定理 8 により
    (i) v-new 補題の全称化（D1・D2v・D3(2,0) を一挙に排除）、
-   (ii) D2u/D3x02 の排除（u Q-smooth ⟹ c = 2 という
-   有限パターン 8/8 の全称化が一つの路）、
+   (ii) D2u/D3x02 の排除（u Q-smooth ⟹ r₁ 合成数 ∨ B ≥ 2、
+   13/13 — c = 2 パターンは h = 162575 で反例が出て廃棄）、
    (iii) D3x11 の排除（単一 shared 新素数 q・v_q(M) = 2・
-   B < 4/3）、の 3 点に還元。いずれも h ≤ 99999 で 0 件。
+   B < 4/3）、の 3 点に還元。いずれも h ≤ 299999 で 0 件。
 2. **Q = p² 帯での R ≥ 16**。
-3. **u の Q-smooth 8 件の構造**: すべて c = 2（F = 2d）。
-   「u Q-smooth ⟹ c = 2」は全称か（8/8）。
+3. **u Q-smooth 13 件の構造**: c ∈ {2×12, 8}。共通構造は
+   r₁ 合成数 ∨ B ≥ 2（13/13）。u-smooth の無限性・密度は未解決。
 4. （K3469 から継続）失敗 ⟹ R ≥ 32、EXCESS-BEYOND 全称化。
    ~~r₁ ≥ 4 / r₂ ≥ 4~~ は系 6.1 として解決済み。
 
 ## スコープと注意
 
 - 補題 1・定理 1–8 は Family A・j=1・h ≡ 3 mod 4 での全称・初等証明付き。
-  機械検証（sharedsource-check.js・qparam-check.js、312176 候補・違反 0）は
+  機械検証（sharedsource-check.js・qparam-check.js）は
   証明の転写ミスに対する独立検証であり、有限計算を全称の根拠にはしていない。
 - R ≥ 4R(Q)・v-new・boost 端のみ・Q-both 0 などの有限法則は
-  h ≤ 99999 全数による強い有限証拠であって全称ではない
-  （ただし Q-both 0 と W-source ⟹ t−b は系 4.1/4.2 として全称証明済み）。
+  h ≤ 99999 では直接 R 計算（sharedsource-check.js）による。
+  h ≤ 299999 への拡張は証明済み還元（定理 8）+ D 条件の
+  機械 census（qparam-check.js）による — 有限計算を全称の根拠にはしていない。
+  （Q-both 0 と W-source ⟹ t−b は系 4.1/4.2 として全称証明済み。）
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。

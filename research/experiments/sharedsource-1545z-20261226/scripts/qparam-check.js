@@ -114,8 +114,9 @@ for (let h = HMIN; h <= HMAX; h += 4) {
       bNum *= BigInt(e) + j0 + j1 + 1n;
       bDen *= BigInt(e) + 1n;
     }
-    const isPrimeBig = (n) => n >= 2n && millerRabin(n); // deterministic for n < 2^64 with these bases
-    const isSqOfPrime = (n) => { if (n < 4n) return false; let s = 1n; while (s * s < n) s++; if (s * s !== n) return false; return isPrimeBig(s); };
+    const isPrimeBig = (n) => n >= 2n && millerRabin(n); // deterministic for n < 3.3e24 with these bases
+    const isqrt = (n) => { if (n < 2n) return n; let x = 1n << (BigInt(n.toString(2).length) / 2n + 1n); while (true) { const y = (x + n / x) >> 1n; if (y >= x) break; x = y; } return x; };
+    const isSqOfPrime = (n) => { if (n < 4n) return false; const s = isqrt(n); if (s * s !== n) return false; return isPrimeBig(s); };
     // ---- full danger taxonomy for R >= 4R(Q) (ratio = B*X < 4) ----
     // D1: X=1 (both smooth), B < 4
     if (r0 === 1n && r1 === 1n) { stats.D1 = (stats.D1 || 0) + 1; if (bNum < 4n * bDen) { stats.D1danger = (stats.D1danger || 0) + 1; } }
