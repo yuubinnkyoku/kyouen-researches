@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\bminus-round24\02_direct_cpsat.py", line 95, in <module>
+    st = solver.Solve(model, cb)
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\ortools\sat\python\cp_model.py", line 203, in deprecated_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\ortools\sat\python\cp_model.py", line 2021, in Solve
+    return self.solve(model, callback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\ortools\sat\python\cp_model.py", line 1771, in solve
+    self.__response = self.__solve_wrapper.solve(model.proto)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\site-packages\ortools\sat\python\cp_model.py", line 2115, in OnSolutionCallback
+    self.on_solution_callback()
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\bminus-round24\02_direct_cpsat.py", line 70, in on_solution_callback
+    ok_load = all(int(N @ np.array(xs)) == 2 for _ in [0]) if True else False
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\bminus-round24\02_direct_cpsat.py", line 70, in <genexpr>
+    ok_load = all(int(N @ np.array(xs)) == 2 for _ in [0]) if True else False
+                  ^^^^^^^^^^^^^^^^^^^^^
+TypeError: only 0-dimensional arrays can be converted to Python scalars

@@ -1,6 +1,6 @@
 ---
 id: K3476
-title: "a=20 incidence trade nonpartial: 一般化compact CP-SAT70 patterns×5=350/350 INFEASIBLE（solve0.147–64.559秒、driver740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational。Round23 K3482がnormalized exact backtrackingでpartial-spread a20も全16,807 tuples exhaustive computationalに消去→a20 trade不存在conditional computational・general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22消去済、a23未探索）"
+title: "a=20 incidence trade nonpartial: 一般化compact CP-SAT70 patterns×5=350/350 INFEASIBLE（solve0.147–64.559秒、driver740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational。Round23 K3482がnormalized exact backtrackingでpartial-spread a20も全16,807 tuples exhaustive computationalに消去→a20 trade不存在conditional computational・general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22消去済、a23未探索）（後続round24 K3483/K3484: general a≥23・partial a≥23・nonpartial a≥24 conditional）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -86,7 +86,7 @@ artifacts:
 - path: research/experiments/w37-kernel-weight-round23-20261227/cnf_model.py
   role: solver
   note: "direct shared-threshold11592vars306674clausesとtotalizer+reverse29192vars177874clausesの正しいCNF builder/decoder"
-scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/22 CP-SAT UNKNOWNだったが、round23 K3482がnormalized exact backtracking全16,807 tuples found0でexhaustive computationalに消去（custom C++・到達不能bug argument＋affected全再実行・a24正control、formal proof/第二実装なし）。よってa20全体不存在conditional computational→general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22はK3476/K3478/K3480で消去、a23未探索）。nonpartial下界はa≥23 conditional。Round23 verified signed-kernel CNF S40 UNKNOWNは新下界なし。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
+scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/22 CP-SAT UNKNOWNだったが、round23 K3482がnormalized exact backtracking全16,807 tuples found0でexhaustive computationalに消去（custom C++・到達不能bug argument＋affected全再実行・a24正control、formal proof/第二実装なし）。よってa20全体不存在conditional computational→当時general all-trade下界a≥21 conditional（後続round24 K3483/K3484でgeneral a≥23・partial a≥23・nonpartial a≥24へ更新）（partial a21/a22 open、nonpartial a≤22はK3476/K3478/K3480で消去、a23未探索）。nonpartial下界はa≥23 conditional。Round23 verified signed-kernel CNF S40 UNKNOWNは新下界なし。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) a20への一般化とaudit/回帰**
   Round19 compact a19 scriptsを一般化。a≤23 k_p≤2、H8 normalization同じ。

@@ -1,6 +1,6 @@
 ---
 id: K3480
-title: "a=22 incidence trade nonpartial: 一般化compact CP-SATが210 patterns×5 H8 reps=1050/1050 INFEASIBLE（persistent16-process poolで初回508.33秒・1049 INF+1 UNKNOWN、唯一D1111_23をw4/600秒で84.508秒INFEASIBLEに解決）→a22 nonpartial不存在conditional computational・nonpartial下界a≥23 conditional。Partial a20..22はOPENのためgeneral all-trade下界はa≥20のまま"
+title: "a=22 incidence trade nonpartial: 一般化compact CP-SATが210 patterns×5 H8 reps=1050/1050 INFEASIBLE（persistent16-process poolで初回508.33秒・1049 INF+1 UNKNOWN、唯一D1111_23をw4/600秒で84.508秒INFEASIBLEに解決）→a22 nonpartial不存在conditional computational・nonpartial下界a≥23 conditional。Partial a20..22はOPENのためgeneral all-trade下界はa≥20のまま（後続round24 K3483: nonpartial a≥24・partial a≥23・general a≥23 conditional）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

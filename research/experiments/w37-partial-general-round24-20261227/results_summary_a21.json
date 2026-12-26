@@ -1,0 +1,65 @@
+{
+ "target_tag": "a21",
+ "target_a": 21,
+ "NN": 13,
+ "tuples_expected": 16807,
+ "tuples_completed": 16807,
+ "missing_count": 0,
+ "missing": [],
+ "run_complete": true,
+ "status": "COMPLETE homogeneous fully-fixed run",
+ "homogeneous": true,
+ "run_source": "pback_general.exe a21 TARGET=21 NN=13 homogeneous fully-fixed single binary",
+ "binary": "pback_general.exe",
+ "binary_sha256": "18e3a1eaf6ceed9db0a3835eb6a0567b410bdb3b52ff632decd8929bf124b966",
+ "source_file": "pback_general.cpp",
+ "source_sha256": "4b2c6ef3b792cdee99af80c53c8c76f30e97f1df4793098e98d264866ecb3dd4",
+ "raw_progress_file": "progress_a21.tsv",
+ "raw_progress_sha256": "519c977f0848f4054c04e6027229306d318111dbdac498d8c6566cdc43e9a787",
+ "run_log": "run_a21.log",
+ "threads": 16,
+ "elapsed_seconds_wall": 1008.82,
+ "decomposition": {
+  "P": "line0 + C (k lines, covers Z0 56 points) + D (d=a-1-k lines in C12, pairwise skew, disjoint from NC)",
+  "N": "8 crossers (1,13,19 + one of 7 lines through each of points 3..7) + NN=a-8 N-extra lines",
+  "NC_size": "8k-56",
+  "R_size": "8d",
+  "Z1_size": "8(a-8)=8*NN",
+  "exact_cover_N": "NN=a-8 C12 lines excluding D, exact partition of Z1"
+ },
+ "all_rows_invariants_ok": true,
+ "invariant_violations": [],
+ "total_nodes": 14270914021,
+ "leaves_by_k": {
+  "16": 126,
+  "18": 8820,
+  "19": 45360,
+  "20": 215712
+ },
+ "total_leaves": 270018,
+ "completionsTried": 270018,
+ "Dleaves_final": 2050902,
+ "d0_leaves_k_eq_a_minus_1": 215712,
+ "exactCoverN_invocations_total": 2266614,
+ "exactCalls": 0,
+ "exactNodes": 0,
+ "tuples_capped": 0,
+ "found_count": 0,
+ "found_indices": [],
+ "rows_with_leaves": 11046,
+ "rows_with_klt_a_minus_1_leaves": 6342,
+ "rows_with_Dleaves": 6342,
+ "max_nodes_tuple": [
+  1854350,
+  9219
+ ],
+ "min_nodes_tuple": [
+  789639,
+  6320
+ ],
+ "source_counts": {
+  "pback_general.exe a21 TARGET=21 NN=13 homogeneous fully-fixed single binary": 16807
+ },
+ "final_progress_file": "progress_final.tsv",
+ "final_progress_sha256": "7acc56b6f126ba4413196c673280e9e6f60c6dc393703fe47464d1df118689e2"
+}

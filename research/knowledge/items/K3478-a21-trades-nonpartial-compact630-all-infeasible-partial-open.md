@@ -1,6 +1,6 @@
 ---
 id: K3478
-title: "a=21 incidence trade nonpartial: 一般化compact Gamma-degree/class-count CP-SATが126 patterns×5 H8 reps=630/630 INFEASIBLE（solve0.169–34.146秒、driver wall1223.04秒、audit/regression合格）→a21 nonpartial不存在conditional computational・nonpartial下界a≥22 conditional。Partial-spread a20/a21ともOPENのためgeneral all-trade下界はa≥20のまま"
+title: "a=21 incidence trade nonpartial: 一般化compact Gamma-degree/class-count CP-SATが126 patterns×5 H8 reps=630/630 INFEASIBLE（solve0.169–34.146秒、driver wall1223.04秒、audit/regression合格）→a21 nonpartial不存在conditional computational・nonpartial下界a≥22 conditional。Partial-spread a20/a21ともOPENのためgeneral all-trade下界はa≥20のまま（後続round24 K3483/K3484: nonpartial a≥24・partial a≥23・general a≥23 conditional）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

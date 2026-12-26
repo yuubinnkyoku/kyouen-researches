@@ -1,0 +1,40 @@
+{
+ "ok": true,
+ "protocol_ok": true,
+ "resolution_protocol_ok": true,
+ "all_resolved_infeasible": true,
+ "found_records": [],
+ "summary": {
+  "patterns": 330,
+  "sdist": {
+   "4": 1,
+   "5": 4,
+   "6": 10,
+   "7": 20,
+   "8": 35,
+   "9": 56,
+   "10": 84,
+   "11": 120
+  },
+  "expected_cases": 1650,
+  "primary_raw": 1650,
+  "primary_statuses": {
+   "INFEASIBLE": 1649,
+   "UNKNOWN": 1
+  },
+  "non_infeasible_primary": 1,
+  "resolution_tags": [
+   "c600_w4_p4"
+  ],
+  "resolved_by_tag": {
+   "resolution:c600_w4_p4": 1,
+   "primary": 1649
+  },
+  "unresolved": 0,
+  "all_resolved_inf": true,
+  "found": 0
+ },
+ "errors": [],
+ "warnings": [],
+ "wall_s": 1.47
+}

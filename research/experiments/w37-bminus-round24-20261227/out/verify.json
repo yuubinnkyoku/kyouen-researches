@@ -1,0 +1,52 @@
+{
+ "ternary": {
+  "k_abs_sum": 24,
+  "support": 24,
+  "M0x_zero": true,
+  "max_abs_M0x": 0,
+  "entries": [
+   -1,
+   0,
+   1
+  ],
+  "mod2_M0x": 0
+ },
+ "ternary_all_solutions": [
+  {
+   "k": 28,
+   "M0x_zero": true
+  },
+  {
+   "k": 24,
+   "M0x_zero": true
+  }
+ ],
+ "candidates": [
+  {
+   "name": "CANDIDATE_maxmix_fix2_s1.json",
+   "size": 100,
+   "all_load2": true,
+   "load_min": 2,
+   "load_max": 2,
+   "Hw=-8w": true,
+   "Nw=0": true,
+   "Nw_plus=0": true,
+   "Ne=0": true,
+   "k_mixed_pairs": 82,
+   "e_entries": [
+    -1,
+    0,
+    1
+   ],
+   "B_fixed": false,
+   "norm_w": 1200,
+   "in_known10080": false,
+   "overlap_Y0_first": 32,
+   "source_file": "CANDIDATE_maxmix_fix2_s1.json"
+  }
+ ],
+ "known_Y0_check": {
+  "B_fixed": true,
+  "k": 0
+ }
+}

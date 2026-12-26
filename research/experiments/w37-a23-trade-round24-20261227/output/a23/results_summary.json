@@ -1,0 +1,995 @@
+{
+ "a": 23,
+ "tag": "c120_w1_p16",
+ "summary_path": "output/a23/cpsat/c120_w1_p16_summary.json",
+ "per_case_dir": "output/a23/cpsat/c120_w1_p16",
+ "completion": "summary present",
+ "n_cases_expected": 1650,
+ "n_cases_raw": 1650,
+ "summary_n_cases": 1650,
+ "summary_matches_raw": true,
+ "errors": [],
+ "extra_json": [],
+ "tags": [
+  "c120_w1_p16"
+ ],
+ "final_status_counts": {
+  "INFEASIBLE": 1649,
+  "UNKNOWN": 1
+ },
+ "summary_status_counts": {
+  "INFEASIBLE": 1649,
+  "UNKNOWN": 1
+ },
+ "all_infeasible": false,
+ "n_infeasible": 1649,
+ "n_feasible_or_optimal": 0,
+ "any_found": false,
+ "found": [],
+ "non_infeasible": [
+  {
+   "pattern": "D1111",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "solve_s": 120.018,
+   "wall_s": 121.632,
+   "process_wall_measured": 131.58
+  }
+ ],
+ "encoding": {
+  "patterns": 330,
+  "reps": [
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ],
+   [
+    4,
+    6
+   ]
+  ],
+  "OTHER": 21,
+  "MAX_DEG": 8,
+  "EDGE_SUM": 9,
+  "MAX_S": 11,
+  "MIN_S": 4,
+  "Pc": "a0=r0-1,a1=r1d-1,r1=6+s1,r2=6+s2,none=a-12-S",
+  "Nc": "a0=6+r0,a1=6+r1d,r1=s1-1,r2=s2-1,none=a-12-S",
+  "n2_upper": 26,
+  "n2_fixed": null,
+  "constraints": "equal incidence k<=2 at all400 points; x_p iff k_p=2; exact class counts/totals; disjoint candidate lines; selected Gamma degree<=a-15; exact fixed-line degrees; adjacent selected same-side degree sum<=a-14; sum x_p<=n2_upper"
+ },
+ "internal_limit_s": 120.0,
+ "workers_per_case": 1,
+ "parallel_processes": 16,
+ "seed": 2026122620,
+ "solver": "OR-Tools CP-SAT (ortools 9.15.6755)",
+ "driver_total_wall_s": 1569.31,
+ "raw_process_wall_s": {
+  "n": 1650,
+  "min": 31.41,
+  "max": 1566.65,
+  "median": 594.465,
+  "sum": 1144173.38
+ },
+ "raw_build_s": {
+  "n": 1650,
+  "min": 0.304,
+  "max": 18.595,
+  "median": 2.579,
+  "sum": 6538.657
+ },
+ "raw_wall_s": {
+  "n": 1650,
+  "min": 0.519,
+  "max": 121.632,
+  "median": 9.8,
+  "sum": 24861.82
+ },
+ "raw_solve_s": {
+  "n": 1650,
+  "min": 0.206,
+  "max": 120.018,
+  "median": 5.929,
+  "sum": 18317.895
+ },
+ "raw_conflicts": {
+  "n": 1650,
+  "min": 0,
+  "max": 1452,
+  "median": 4.0,
+  "sum": 154185
+ },
+ "raw_branches": {
+  "n": 1650,
+  "min": 0,
+  "max": 32925,
+  "median": 4964.5,
+  "sum": 7570594
+ },
+ "infeasible_solve_s": {
+  "n": 1649,
+  "min": 0.206,
+  "max": 109.885,
+  "median": 5.922,
+  "sum": 18197.877
+ },
+ "infeasible_build_s": {
+  "n": 1649,
+  "min": 0.304,
+  "max": 18.595,
+  "median": 2.579,
+  "sum": 6537.048
+ },
+ "infeasible_wall_s": {
+  "n": 1649,
+  "min": 0.519,
+  "max": 111.913,
+  "median": 9.788,
+  "sum": 24740.188
+ },
+ "infeasible_process_wall_s": {
+  "n": 1649,
+  "min": 31.41,
+  "max": 1566.65,
+  "median": 594.78,
+  "sum": 1144041.8
+ },
+ "slowest_infeasible": [
+  {
+   "pattern": "D1131",
+   "rep": [
+    2,
+    7
+   ],
+   "solve_s": 109.885,
+   "wall_s": 111.913,
+   "build_s": 2.024,
+   "process_wall_measured": 229.63,
+   "conflicts": 565,
+   "branches": 18683
+  },
+  {
+   "pattern": "D1113",
+   "rep": [
+    4,
+    6
+   ],
+   "solve_s": 108.218,
+   "wall_s": 110.356,
+   "build_s": 2.134,
+   "process_wall_measured": 122.9,
+   "conflicts": 1071,
+   "branches": 28369
+  },
+  {
+   "pattern": "D1111",
+   "rep": [
+    2,
+    6
+   ],
+   "solve_s": 103.876,
+   "wall_s": 105.716,
+   "build_s": 1.835,
+   "process_wall_measured": 116.05,
+   "conflicts": 1255,
+   "branches": 15651
+  },
+  {
+   "pattern": "D1111",
+   "rep": [
+    4,
+    6
+   ],
+   "solve_s": 100.568,
+   "wall_s": 102.242,
+   "build_s": 1.669,
+   "process_wall_measured": 112.58,
+   "conflicts": 1318,
+   "branches": 20403
+  },
+  {
+   "pattern": "D1111",
+   "rep": [
+    2,
+    4
+   ],
+   "solve_s": 96.723,
+   "wall_s": 98.538,
+   "build_s": 1.808,
+   "process_wall_measured": 108.65,
+   "conflicts": 1144,
+   "branches": 20925
+  },
+  {
+   "pattern": "D1111",
+   "rep": [
+    2,
+    7
+   ],
+   "solve_s": 81.944,
+   "wall_s": 83.705,
+   "build_s": 1.755,
+   "process_wall_measured": 94.04,
+   "conflicts": 1088,
+   "branches": 25043
+  },
+  {
+   "pattern": "D3221",
+   "rep": [
+    4,
+    6
+   ],
+   "solve_s": 59.088,
+   "wall_s": 73.839,
+   "build_s": 14.75,
+   "process_wall_measured": 936.75,
+   "conflicts": 38,
+   "branches": 7099
+  },
+  {
+   "pattern": "D3222",
+   "rep": [
+    2,
+    7
+   ],
+   "solve_s": 59.088,
+   "wall_s": 76.974,
+   "build_s": 17.885,
+   "process_wall_measured": 948.97,
+   "conflicts": 4,
+   "branches": 5966
+  },
+  {
+   "pattern": "D3222",
+   "rep": [
+    2,
+    3
+   ],
+   "solve_s": 57.896,
+   "wall_s": 75.444,
+   "build_s": 17.548,
+   "process_wall_measured": 939.45,
+   "conflicts": 3,
+   "branches": 5959
+  },
+  {
+   "pattern": "D3222",
+   "rep": [
+    4,
+    6
+   ],
+   "solve_s": 56.867,
+   "wall_s": 74.319,
+   "build_s": 17.45,
+   "process_wall_measured": 946.7,
+   "conflicts": 3,
+   "branches": 5956
+  }
+ ],
+ "nP_range": [
+  98,
+  392
+ ],
+ "nN_range": [
+  98,
+  392
+ ],
+ "shared_range": [
+  49,
+  392
+ ],
+ "nmodel_vars_range": [
+  603,
+  1184
+ ],
+ "nmodel_constraints_range": [
+  3731,
+  24743
+ ],
+ "audit": {
+  "a": 23,
+  "patterns": 330,
+  "patterns_brute_equal_derived": true,
+  "max_degree_entry_in_patterns": 8,
+  "max_pair_sum_in_patterns": 9,
+  "S_distribution": {
+   "4": 1,
+   "5": 4,
+   "6": 10,
+   "7": 20,
+   "8": 35,
+   "9": 56,
+   "10": 84,
+   "11": 120
+  },
+  "zero_class_counts": {
+   "N:none": 120,
+   "N:r1": 120,
+   "N:r2": 120,
+   "P:a0": 120,
+   "P:a1": 120,
+   "P:none": 120
+  },
+  "allowed_zero_classes": {
+   "P": [
+    "a0",
+    "a1",
+    "none"
+   ],
+   "N": [
+    "none",
+    "r1",
+    "r2"
+   ]
+  },
+  "zero_none_boundary": {
+   "rule": "S=a-12 => none=0 allowed for both P and N",
+   "S": 11,
+   "n_patterns": 120,
+   "patterns": [
+    "D1118",
+    "D1127",
+    "D1136",
+    "D1145",
+    "D1154",
+    "D1163",
+    "D1172",
+    "D1181",
+    "D1217",
+    "D1226",
+    "D1235",
+    "D1244",
+    "D1253",
+    "D1262",
+    "D1271",
+    "D1316",
+    "D1325",
+    "D1334",
+    "D1343",
+    "D1352",
+    "D1361",
+    "D1415",
+    "D1424",
+    "D1433",
+    "D1442",
+    "D1451",
+    "D1514",
+    "D1523",
+    "D1532",
+    "D1541",
+    "D1613",
+    "D1622",
+    "D1631",
+    "D1712",
+    "D1721",
+    "D1811",
+    "D2117",
+    "D2126",
+    "D2135",
+    "D2144",
+    "D2153",
+    "D2162",
+    "D2171",
+    "D2216",
+    "D2225",
+    "D2234",
+    "D2243",
+    "D2252",
+    "D2261",
+    "D2315",
+    "D2324",
+    "D2333",
+    "D2342",
+    "D2351",
+    "D2414",
+    "D2423",
+    "D2432",
+    "D2441",
+    "D2513",
+    "D2522",
+    "D2531",
+    "D2612",
+    "D2621",
+    "D2711",
+    "D3116",
+    "D3125",
+    "D3134",
+    "D3143",
+    "D3152",
+    "D3161",
+    "D3215",
+    "D3224",
+    "D3233",
+    "D3242",
+    "D3251",
+    "D3314",
+    "D3323",
+    "D3332",
+    "D3341",
+    "D3413",
+    "D3422",
+    "D3431",
+    "D3512",
+    "D3521",
+    "D3611",
+    "D4115",
+    "D4124",
+    "D4133",
+    "D4142",
+    "D4151",
+    "D4214",
+    "D4223",
+    "D4232",
+    "D4241",
+    "D4313",
+    "D4322",
+    "D4331",
+    "D4412",
+    "D4421",
+    "D4511",
+    "D5114",
+    "D5123",
+    "D5132",
+    "D5141",
+    "D5213",
+    "D5222",
+    "D5231",
+    "D5312",
+    "D5321",
+    "D5411",
+    "D6113",
+    "D6122",
+    "D6131",
+    "D6212",
+    "D6221",
+    "D6311",
+    "D7112",
+    "D7121",
+    "D7211",
+    "D8111"
+   ]
+  },
+  "count_checks": 3300,
+  "all_patterns_pass_counts_capacity": true,
+  "n_geometry_cases": 1650,
+  "reps": [
+   {
+    "rep": [
+     2,
+     3
+    ],
+    "n_patterns": 330,
+    "min_Puniv": 98,
+    "max_Puniv": 392,
+    "min_Nuniv": 98,
+    "max_Nuniv": 392,
+    "min_shared": 49,
+    "max_shared": 392
+   },
+   {
+    "rep": [
+     2,
+     4
+    ],
+    "n_patterns": 330,
+    "min_Puniv": 98,
+    "max_Puniv": 392,
+    "min_Nuniv": 98,
+    "max_Nuniv": 392,
+    "min_shared": 49,
+    "max_shared": 392
+   },
+   {
+    "rep": [
+     2,
+     6
+    ],
+    "n_patterns": 330,
+    "min_Puniv": 98,
+    "max_Puniv": 392,
+    "min_Nuniv": 98,
+    "max_Nuniv": 392,
+    "min_shared": 49,
+    "max_shared": 392
+   },
+   {
+    "rep": [
+     2,
+     7
+    ],
+    "n_patterns": 330,
+    "min_Puniv": 98,
+    "max_Puniv": 392,
+    "min_Nuniv": 98,
+    "max_Nuniv": 392,
+    "min_shared": 49,
+    "max_shared": 392
+   },
+   {
+    "rep": [
+     4,
+     6
+    ],
+    "n_patterns": 330,
+    "min_Puniv": 98,
+    "max_Puniv": 392,
+    "min_Nuniv": 98,
+    "max_Nuniv": 392,
+    "min_shared": 49,
+    "max_shared": 392
+   }
+  ],
+  "wall_s": 10.33
+ },
+ "audit_pass": true,
+ "all_infeasible_and_audited": false,
+ "combined": {
+  "resolved_infeasible": 1650,
+  "expected": 1650,
+  "unresolved": [],
+  "all_resolved_infeasible": true,
+  "resolved_nonprimary": 1,
+  "any_found": false
+ },
+ "resolutions": [
+  {
+   "tag": "c600_w4_p4",
+   "summary_missing": false,
+   "workers": 4,
+   "internal_limit_s": 600.0,
+   "parallel_processes": 1,
+   "seed": 2026122620,
+   "n2_upper": 26,
+   "n_cases": 1,
+   "total_wall_s": 97.74,
+   "status_counts": {
+    "INFEASIBLE": 1
+   },
+   "timebox_hit": false,
+   "targets": [
+    "D1111_23"
+   ],
+   "targets_that_were_primary_infeasible": [],
+   "protocol_errors": []
+  }
+ ],
+ "conclusion": {
+  "a23_nonpartial_n2_1_26_compact": "all 1650/1650 cases resolved INFEASIBLE: 1649/1650 primary c120_w1_p16 (w1, 120 s, seed 2026122620, n2_upper=26, pool 16) plus 1 primary UNKNOWN(s) resolved INFEASIBLE by separate resolution runs: c600_w4_p4 (4 workers, 600 s, targets D1111_23, statuses {\"INFEASIBLE\": 1}); no FOUND/FEASIBLE/OPTIMAL/workflow errors",
+  "a23_nonpartial": "a=23 nonpartial trades (n2=1..26) excluded computationally, conditional on tracked H8 normalization certificate; tracked round9 a<=23 => k_p<=2 and a23 n2<=26 bounds; derived Gamma-degree/class-count necessary-condition reduction; independent arithmetic+geometry audit PASS; OR-Tools CP-SAT exactness; primary summary/raw cross-check PASS; and resolution of every primary UNKNOWN by a separate exact INFEASIBLE run",
+  "nonpartial_lower_computational": "a>=24 conditional: a<=19 excluded tracked earlier; a=20 nonpartial 350/350 INFEASIBLE tracked round21 (tag c120_w1_p8, n2_upper=14); a=21 nonpartial 630/630 INFEASIBLE tracked round22 (tag c120_w1_p16, n2_upper=18); a=22 nonpartial all 1050 resolved INFEASIBLE tracked round23 (1049 c120_w1_p16 + D1111_23 c600_w4_p4, n2_upper=22); a=23 nonpartial all 1650 resolved INFEASIBLE here (n2_upper=26, primary c120_w1_p16 + separate resolutions). All conditional on the same normalization/bounds/reduction/CP-SAT assumptions. Tracked a=24 trade examples exist (not re-verified here), so this conditional nonpartial lower bound is a>=24.",
+  "general_all_trade_lower_computational": "NOT raised to a>=24 by this suite. This task covers ONLY nonpartial a=23 (n2 in 1..26). Partial-spread a=21, a=22 and a=23 remain OPEN (tracked round9 partial_a21/partialL_a21, partial_a22/partialL_a22, partial_a23/partialL_a23 all UNKNOWN at 90 s/180 s; not rerun here); a=20 partial is likewise not addressed here. Tracked round23 general all-trades computational lower bound a>=20 therefore is not raised to 24 by these a23 nonpartial results; do not state an unconditional/all-trades a>=24 bound.",
+  "a23_partial_spread_n2_0": "OPEN: tracked round9 partial_a23 UNKNOWN at 90 s and partialL_a23 UNKNOWN at 180 s; not addressed by this suite (nonpartial n2 in 1..26 only)",
+  "still_open": {
+   "partial_spread": "a21,a22,a23 open (tracked round9 UNKNOWN); a20 partial also not addressed here",
+   "nonpartial_after_this": "a>=24 nonpartial not addressed by this task (a24 examples tracked); all nonpartial sizes below 24 are conditionally excluded across rounds21-24",
+   "direct_full400_confirmation": "a23 direct full-400-line model not run; compact necessary-condition model only",
+   "independent_sat_engine_or_DRAT": "not performed; one exact solver engine OR-Tools CP-SAT used"
+  },
+  "rigorous_combinatorial_lower_bound": "a>=15 unchanged (tracked); compact exclusions are computational and conditional",
+  "scope_note": "a23 compact INFEASIBLE is a finite exact-solver computation on a NECESSARY-condition model. Do not state an unconditional/all-trades lower bound a>=24. The general all-trades lower bound depends on partial-spread cases, which remain open for a21/a22/a23."
+ },
+ "regression_ok": true,
+ "encoding_equal": true,
+ "per_rep": {
+  "2,3": {
+   "n_done": 330,
+   "primary_statuses": {
+    "INFEASIBLE": 329,
+    "UNKNOWN": 1
+   },
+   "solve_s": {
+    "n": 330,
+    "min": 0.21,
+    "median": 6.052,
+    "max": 120.018,
+    "sum": 3692.097
+   },
+   "build_s": {
+    "n": 330,
+    "min": 0.304,
+    "median": 2.556,
+    "max": 18.595,
+    "sum": 1230.5
+   }
+  },
+  "2,4": {
+   "n_done": 330,
+   "primary_statuses": {
+    "INFEASIBLE": 330
+   },
+   "solve_s": {
+    "n": 330,
+    "min": 0.217,
+    "median": 6.219,
+    "max": 96.723,
+    "sum": 3548.52
+   },
+   "build_s": {
+    "n": 330,
+    "min": 0.357,
+    "median": 2.579,
+    "max": 16.935,
+    "sum": 1346.371
+   }
+  },
+  "2,6": {
+   "n_done": 330,
+   "primary_statuses": {
+    "INFEASIBLE": 330
+   },
+   "solve_s": {
+    "n": 330,
+    "min": 0.206,
+    "median": 6.533,
+    "max": 103.876,
+    "sum": 3441.226
+   },
+   "build_s": {
+    "n": 330,
+    "min": 0.326,
+    "median": 2.598,
+    "max": 17.94,
+    "sum": 1310.283
+   }
+  },
+  "2,7": {
+   "n_done": 330,
+   "primary_statuses": {
+    "INFEASIBLE": 330
+   },
+   "solve_s": {
+    "n": 330,
+    "min": 0.234,
+    "median": 5.998,
+    "max": 109.885,
+    "sum": 3833.469
+   },
+   "build_s": {
+    "n": 330,
+    "min": 0.319,
+    "median": 2.569,
+    "max": 17.885,
+    "sum": 1329.286
+   }
+  },
+  "4,6": {
+   "n_done": 330,
+   "primary_statuses": {
+    "INFEASIBLE": 330
+   },
+   "solve_s": {
+    "n": 330,
+    "min": 0.215,
+    "median": 5.3,
+    "max": 108.218,
+    "sum": 3802.583
+   },
+   "build_s": {
+    "n": 330,
+    "min": 0.304,
+    "median": 2.643,
+    "max": 18.014,
+    "sum": 1322.217
+   }
+  }
+ },
+ "timing": {
+  "solve_s": {
+   "n": 1650,
+   "min": 0.206,
+   "median": 5.929,
+   "max": 120.018,
+   "sum": 18317.895
+  },
+  "build_s": {
+   "n": 1650,
+   "min": 0.304,
+   "median": 2.579,
+   "max": 18.595,
+   "sum": 6538.657
+  },
+  "wall_s": {
+   "n": 1650,
+   "min": 0.519,
+   "median": 9.8,
+   "max": 121.632,
+   "sum": 24861.82
+  },
+  "process_wall_s": {
+   "n": 1650,
+   "min": 31.41,
+   "median": 594.465,
+   "max": 1566.65,
+   "sum": 1144173.38
+  },
+  "conflicts": {
+   "n": 1650,
+   "min": 0,
+   "median": 4.0,
+   "max": 1452,
+   "sum": 154185
+  },
+  "branches": {
+   "n": 1650,
+   "min": 0,
+   "median": 4964.0,
+   "max": 32925,
+   "sum": 7570594
+  }
+ },
+ "timing_primary_infeasible": {
+  "solve_s": {
+   "n": 1649,
+   "min": 0.206,
+   "median": 5.922,
+   "max": 109.885,
+   "sum": 18197.877
+  },
+  "build_s": {
+   "n": 1649,
+   "min": 0.304,
+   "median": 2.579,
+   "max": 18.595,
+   "sum": 6537.048
+  },
+  "wall_s": {
+   "n": 1649,
+   "min": 0.519,
+   "median": 9.788,
+   "max": 111.913,
+   "sum": 24740.188
+  },
+  "conflicts": {
+   "n": 1649,
+   "min": 0,
+   "median": 4,
+   "max": 1318,
+   "sum": 152733
+  },
+  "branches": {
+   "n": 1649,
+   "min": 0,
+   "median": 4964,
+   "max": 32925,
+   "sum": 7557534
+  }
+ },
+ "final_primary_status_counts": {
+  "INFEASIBLE": 1649,
+  "UNKNOWN": 1
+ },
+ "primary_protocol_errors": [],
+ "resolution_protocol_errors": [],
+ "independent_checks": {
+  "check": "independent raw/summary/audit/provenance/combined-resolution checks (round24 a=23)",
+  "timestamp": "2026-12-27 05:04:40",
+  "wall_s": 1.47,
+  "ok": true,
+  "protocol_ok": true,
+  "resolution_protocol_ok": true,
+  "all_resolved_infeasible": true,
+  "found_records": [],
+  "brute": {
+   "patterns": 330,
+   "S_distribution": {
+    "4": 1,
+    "5": 4,
+    "6": 10,
+    "7": 20,
+    "8": 35,
+    "9": 56,
+    "10": 84,
+    "11": 120
+   },
+   "max_entry": 8,
+   "max_pair_sum": 9,
+   "S11_boundary": 120,
+   "expected_cases": 1650
+  },
+  "audit": {
+   "a": 23,
+   "patterns": 330,
+   "S_distribution": {
+    "4": 1,
+    "5": 4,
+    "6": 10,
+    "7": 20,
+    "8": 35,
+    "9": 56,
+    "10": 84,
+    "11": 120
+   },
+   "count_checks": 3300,
+   "n_geometry_cases": 1650,
+   "zero_none": 120,
+   "zero_class_counts": {
+    "N:none": 120,
+    "N:r1": 120,
+    "N:r2": 120,
+    "P:a0": 120,
+    "P:a1": 120,
+    "P:none": 120
+   },
+   "wall_s": 10.33
+  },
+  "regression": {
+   "ok": true,
+   "rows": [
+    {
+     "a": 18,
+     "n_patterns": 15,
+     "n_reps": 5,
+     "n_stats_equal": 75
+    },
+    {
+     "a": 19,
+     "n_patterns": 35,
+     "n_reps": 5,
+     "n_stats_equal": 175
+    }
+   ]
+  },
+  "provenance": {
+   "common.py": {
+    "scratch_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+    "tracked_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+    "identical": true
+   },
+   "structure.py": {
+    "scratch_sha256": "63af1468edae41b8b0a77ef4f3fcb86978a1bf1495b3648d7320d6a4fcf5355d",
+    "tracked_sha256": "63af1468edae41b8b0a77ef4f3fcb86978a1bf1495b3648d7320d6a4fcf5355d",
+    "identical": true
+   },
+   "pattern_model.py": {
+    "scratch_sha256": "ecb4518aac7e66b22a8fde1130a8924d1c2c18cf0c170c51b37cabfd96024c44",
+    "tracked_sha256": "ecb4518aac7e66b22a8fde1130a8924d1c2c18cf0c170c51b37cabfd96024c44",
+    "identical": true
+   },
+   "run_compact_suite.py": {
+    "scratch_sha256": "e819a0013095f97eec5c3fc9eb6f49b9a3394ce395c9b26c90a9247633221b72",
+    "tracked_sha256": "e819a0013095f97eec5c3fc9eb6f49b9a3394ce395c9b26c90a9247633221b72",
+    "identical": true
+   },
+   "audit_compact.py": {
+    "scratch_sha256": "00e101b71b700a9cf6f13bab298ead3308f85c1363cc1c04e14ed0831a0330eb",
+    "tracked_sha256": "00e101b71b700a9cf6f13bab298ead3308f85c1363cc1c04e14ed0831a0330eb",
+    "identical": true
+   },
+   "regress_tracked.py": {
+    "scratch_sha256": "c412d68db8430814f11b2639508f7952e84c8d865e259a9dbf7ea58670a6ef4a",
+    "tracked_sha256": "c412d68db8430814f11b2639508f7952e84c8d865e259a9dbf7ea58670a6ef4a",
+    "identical": true
+   },
+   "aggregate_results.py": {
+    "scratch_sha256": "9f9f56837207b9cc9bded98b1ff13ce5a599888ce4ac86dcd59259f288f4b617",
+    "tracked_sha256": "9f9f56837207b9cc9bded98b1ff13ce5a599888ce4ac86dcd59259f288f4b617",
+    "identical": true
+   },
+   "run_pooled.py": {
+    "scratch_sha256": "67b51ed26ac2a89b53e80a9f3ef3783009e7cb5303f349607aab32f6d28943cf",
+    "tracked_sha256": "67b51ed26ac2a89b53e80a9f3ef3783009e7cb5303f349607aab32f6d28943cf",
+    "identical": true
+   }
+  },
+  "all_core_scripts_identical_to_tracked": true,
+  "primary": {
+   "raw_count": 1650,
+   "expected": 1650,
+   "status_counts": {
+    "INFEASIBLE": 1649,
+    "UNKNOWN": 1
+   },
+   "non_infeasible": [
+    {
+     "name": "D1111_23",
+     "status": "UNKNOWN",
+     "solve_s": 120.018,
+     "build_s": 1.609,
+     "wall_s": 121.632,
+     "conflicts": 1452,
+     "branches": 13060,
+     "worker_pid": 11588
+    }
+   ],
+   "distinct_worker_pids": 16,
+   "worker_pid_case_counts": {
+    "11588": 108,
+    "13084": 110,
+    "15184": 86,
+    "15376": 91,
+    "2040": 93,
+    "22100": 94,
+    "22192": 96,
+    "22940": 127,
+    "26540": 85,
+    "27980": 101,
+    "29152": 116,
+    "3608": 121,
+    "4932": 120,
+    "5368": 107,
+    "6204": 96,
+    "8828": 99
+   },
+   "total_wall_s": 1569.31,
+   "summary_matches_raw": true,
+   "have_found": false
+  },
+  "resolutions": [
+   {
+    "tag": "c600_w4_p4",
+    "summary_missing": false,
+    "workers": 4,
+    "internal_limit_s": 600.0,
+    "parallel_processes": 1,
+    "seed": 2026122620,
+    "n2_upper": 26,
+    "n_cases": 1,
+    "total_wall_s": 97.74,
+    "status_counts": {
+     "INFEASIBLE": 1
+    },
+    "timebox_hit": false,
+    "targets": [
+     "D1111_23"
+    ],
+    "targets_that_were_primary_infeasible": []
+   }
+  ],
+  "combined": {
+   "resolved_by_tag": {
+    "resolution:c600_w4_p4": 1,
+    "primary": 1649
+   },
+   "unresolved": [],
+   "all_resolved_infeasible": true
+  },
+  "errors": [],
+  "warnings": [],
+  "summary": {
+   "patterns": 330,
+   "sdist": {
+    "4": 1,
+    "5": 4,
+    "6": 10,
+    "7": 20,
+    "8": 35,
+    "9": 56,
+    "10": 84,
+    "11": 120
+   },
+   "expected_cases": 1650,
+   "primary_raw": 1650,
+   "primary_statuses": {
+    "INFEASIBLE": 1649,
+    "UNKNOWN": 1
+   },
+   "non_infeasible_primary": 1,
+   "resolution_tags": [
+    "c600_w4_p4"
+   ],
+   "resolved_by_tag": {
+    "resolution:c600_w4_p4": 1,
+    "primary": 1649
+   },
+   "unresolved": 0,
+   "all_resolved_inf": true,
+   "found": 0
+  }
+ }
+}

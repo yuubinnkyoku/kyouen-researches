@@ -1,0 +1,28 @@
+{
+  "round": "round24-y0-cover-alt",
+  "task": "task-111",
+  "input_file": "input_free300.txt",
+  "input_sha256": "c1fed7cc62b4c363c5a0dc399f84ecf1595e371e1519653fb433314c5ff1fabe",
+  "solver": "solve_cover.cpp -> solve_cover.exe (g++ 15.2.0 -O3 -march=native -std=c++17)",
+  "time_limit_per_process_s": 99.0,
+  "n_processes": 14,
+  "total_nodes": 58281984,
+  "total_deadends": 24183663,
+  "total_prop_failures": 117365001,
+  "total_branch_attempts": 175654336,
+  "max_selected_depth": 40,
+  "max_selected_depth_by_mode": {
+    "0": 38,
+    "1": 39,
+    "2": 40,
+    "3": 34,
+    "4": 38,
+    "5": 39,
+    "6": 39
+  },
+  "total_restarts": 167,
+  "found_any": false,
+  "status": "BOUNDED_NO_WITNESS_NO_PROOF"
+}
+per-run best depth: {'h0_s101': 38, 'h0_s202': 38, 'h1_s303': 38, 'h1_s404': 39, 'h2_s505': 40, 'h2_s606': 40, 'h3_s707': 33, 'h3_s808': 34, 'h4_s1010': 37, 'h4_s909': 38, 'h5_s1111': 37, 'h5_s1212': 39, 'h6_s1313': 38, 'h6_s1414': 39}
+merged deadend depth histogram: {10: 1, 11: 2, 12: 345, 13: 160, 14: 18611, 15: 4396, 16: 155421, 17: 48007, 18: 640938, 19: 306976, 20: 1862602, 21: 1147891, 22: 3705779, 23: 2257700, 24: 4513739, 25: 2389861, 26: 3243299, 27: 1472534, 28: 1355611, 29: 528341, 30: 338187, 31: 115709, 32: 53602, 33: 16080, 34: 5738, 35: 1550, 36: 448, 37: 100, 38: 28, 39: 4, 40: 3}

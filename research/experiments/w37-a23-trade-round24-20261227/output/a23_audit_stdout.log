@@ -1,0 +1,123 @@
+{
+ "audit": "independent generalized compact structure arithmetic+geometry audit",
+ "a": 23,
+ "timestamp": "2026-12-27 04:33:33",
+ "wall_s": 10.33,
+ "constants": {
+  "OTHER": 21,
+  "MAX_DEG": 8,
+  "EDGE_SUM": 9,
+  "MIN_S": 4,
+  "MAX_S": 11,
+  "OTHER_formula": "a-2",
+  "MAX_DEG_formula": "a-15",
+  "EDGE_SUM_formula": "a-14",
+  "MAX_S_formula": "a-12"
+ },
+ "patterns": 330,
+ "patterns_brute_equal_derived": true,
+ "degree_set_size": 330,
+ "max_degree_entry_in_patterns": 8,
+ "max_pair_sum_in_patterns": 9,
+ "S_distribution": {
+  "4": 1,
+  "5": 4,
+  "6": 10,
+  "7": 20,
+  "8": 35,
+  "9": 56,
+  "10": 84,
+  "11": 120
+ },
+ "zero_class_counts": {
+  "N:none": 120,
+  "N:r1": 120,
+  "N:r2": 120,
+  "P:a0": 120,
+  "P:a1": 120,
+  "P:none": 120
+ },
+ "allowed_zero_classes": {
+  "P": [
+   "a0",
+   "a1",
+   "none"
+  ],
+  "N": [
+   "none",
+   "r1",
+   "r2"
+  ]
+ },
+ "count_checks": 3300,
+ "all_patterns_pass_counts_capacity": true,
+ "reps": [
+  {
+   "rep": [
+    2,
+    3
+   ],
+   "n_patterns": 330,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    2,
+    4
+   ],
+   "n_patterns": 330,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    2,
+    6
+   ],
+   "n_patterns": 330,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    2,
+    7
+   ],
+   "n_patterns": 330,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    4,
+    6
+   ],
+   "n_patterns": 330,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  }
+ ],
+ "n_geometry_cases": 1650,
+ "note": "Brute enumeration over positive integer tuples; independent Pc/Nc recomputation; exact capacities 49/49/49/49/196; none=0 accepted at S=a-12 for both sides; raw line-set partition and all candidate universes/class sizes checked for every pattern x rep."
+}

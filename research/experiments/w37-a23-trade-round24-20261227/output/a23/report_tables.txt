@@ -1,0 +1,60 @@
+REPORT TABLES — task-109 round24 a=23 persistent-pool compact CP-SAT
+generated 2026-12-27 05:04:43
+primary tag c120_w1_p16: expected=1650 raw=1650 invalid=0 extra=0 missing=0 statuses={"INFEASIBLE": 1649, "UNKNOWN": 1}
+primary all_infeasible=False any_found=False timebox_hit=False total_wall_s=1569.31
+resolution tag c600_w4_p4: workers=4 limit=600.0 parallel=1 seed=2026122620 n2_upper=26 n=1 statuses={"INFEASIBLE": 1} wall=97.74 timebox_hit=False targets=D1111_23 protocol_errors=0
+combined: 1650/1650 resolved INFEASIBLE; unresolved=[]
+
+== TIMING (primary raw, all cases) ==
+solve_s: {"n": 1650, "min": 0.206, "median": 5.929, "max": 120.018, "sum": 18317.895}
+build_s: {"n": 1650, "min": 0.304, "median": 2.579, "max": 18.595, "sum": 6538.657}
+wall_s: {"n": 1650, "min": 0.519, "median": 9.8, "max": 121.632, "sum": 24861.82}
+process_wall_s: {"n": 1650, "min": 31.41, "median": 594.465, "max": 1566.65, "sum": 1144173.38}
+conflicts: {"n": 1650, "min": 0, "median": 4.0, "max": 1452, "sum": 154185}
+branches: {"n": 1650, "min": 0, "median": 4964.0, "max": 32925, "sum": 7570594}
+
+== TIMING (primary INFEASIBLE only) ==
+solve_s: {"n": 1649, "min": 0.206, "median": 5.922, "max": 109.885, "sum": 18197.877}
+build_s: {"n": 1649, "min": 0.304, "median": 2.579, "max": 18.595, "sum": 6537.048}
+wall_s: {"n": 1649, "min": 0.519, "median": 9.788, "max": 111.913, "sum": 24740.188}
+conflicts: {"n": 1649, "min": 0, "median": 4, "max": 1318, "sum": 152733}
+branches: {"n": 1649, "min": 0, "median": 4964, "max": 32925, "sum": 7557534}
+
+== PER REP (primary raw) ==
+rep=(2,3) n_done=330 statuses={"INFEASIBLE": 329, "UNKNOWN": 1} solve_s={"n": 330, "min": 0.21, "median": 6.052, "max": 120.018, "sum": 3692.097} build_s={"n": 330, "min": 0.304, "median": 2.556, "max": 18.595, "sum": 1230.5}
+rep=(2,4) n_done=330 statuses={"INFEASIBLE": 330} solve_s={"n": 330, "min": 0.217, "median": 6.219, "max": 96.723, "sum": 3548.52} build_s={"n": 330, "min": 0.357, "median": 2.579, "max": 16.935, "sum": 1346.371}
+rep=(2,6) n_done=330 statuses={"INFEASIBLE": 330} solve_s={"n": 330, "min": 0.206, "median": 6.533, "max": 103.876, "sum": 3441.226} build_s={"n": 330, "min": 0.326, "median": 2.598, "max": 17.94, "sum": 1310.283}
+rep=(2,7) n_done=330 statuses={"INFEASIBLE": 330} solve_s={"n": 330, "min": 0.234, "median": 5.998, "max": 109.885, "sum": 3833.469} build_s={"n": 330, "min": 0.319, "median": 2.569, "max": 17.885, "sum": 1329.286}
+rep=(4,6) n_done=330 statuses={"INFEASIBLE": 330} solve_s={"n": 330, "min": 0.215, "median": 5.3, "max": 108.218, "sum": 3802.583} build_s={"n": 330, "min": 0.304, "median": 2.643, "max": 18.014, "sum": 1322.217}
+
+== SLOWEST 20 BY PRIMARY solve_s ==
+D1111_23 UNKNOWN solve=120.018 build=1.609 wall=121.632 conflicts=1452 branches=13060 pid=11588
+D1131_27 INFEASIBLE solve=109.885 build=2.024 wall=111.913 conflicts=565 branches=18683 pid=22192
+D1113_46 INFEASIBLE solve=108.218 build=2.134 wall=110.356 conflicts=1071 branches=28369 pid=15376
+D1111_26 INFEASIBLE solve=103.876 build=1.835 wall=105.716 conflicts=1255 branches=15651 pid=6204
+D1111_46 INFEASIBLE solve=100.568 build=1.669 wall=102.242 conflicts=1318 branches=20403 pid=15184
+D1111_24 INFEASIBLE solve=96.723 build=1.808 wall=98.538 conflicts=1144 branches=20925 pid=4932
+D1111_27 INFEASIBLE solve=81.944 build=1.755 wall=83.705 conflicts=1088 branches=25043 pid=22940
+D3221_46 INFEASIBLE solve=59.088 build=14.75 wall=73.839 conflicts=38 branches=7099 pid=4932
+D3222_27 INFEASIBLE solve=59.088 build=17.885 wall=76.974 conflicts=4 branches=5966 pid=5368
+D3222_23 INFEASIBLE solve=57.896 build=17.548 wall=75.444 conflicts=3 branches=5959 pid=27980
+D3222_46 INFEASIBLE solve=56.867 build=17.45 wall=74.319 conflicts=3 branches=5956 pid=2040
+D3221_27 INFEASIBLE solve=56.444 build=14.857 wall=71.301 conflicts=10 branches=9773 pid=13084
+D3212_23 INFEASIBLE solve=55.373 build=14.841 wall=70.215 conflicts=11 branches=4962 pid=2040
+D3212_27 INFEASIBLE solve=55.359 build=15.015 wall=70.375 conflicts=107 branches=7927 pid=22100
+D3221_23 INFEASIBLE solve=53.985 build=11.545 wall=65.532 conflicts=12 branches=4957 pid=15184
+D3321_46 INFEASIBLE solve=53.804 build=14.434 wall=68.239 conflicts=6 branches=5033 pid=15184
+D3221_24 INFEASIBLE solve=53.228 build=15.106 wall=68.336 conflicts=10 branches=4963 pid=22940
+D4212_23 INFEASIBLE solve=53.207 build=16.05 wall=69.258 conflicts=4 branches=4959 pid=22940
+D4122_27 INFEASIBLE solve=53.166 build=14.537 wall=67.703 conflicts=10 branches=4864 pid=13084
+D3221_26 INFEASIBLE solve=53.085 build=15.291 wall=68.423 conflicts=6 branches=4949 pid=15376
+
+== RESOLUTIONS ==
+D1111_23 primary=UNKNOWN solve=120.018 -> resolved_by=resolution:c600_w4_p4 status=INFEASIBLE solve=90.505 build=1.366 conflicts=1513 branches=21461 pid=30180 attempts=c600_w4_p4:INFEASIBLE:90.505
+
+== AUDIT / REGRESSION / ENCODING ==
+audit_pass=True patterns=330 Sdist={"4": 1, "5": 4, "6": 10, "7": 20, "8": 35, "9": 56, "10": 84, "11": 120} count_checks=3300 geometry_cases=1650 zero_none=120
+regression_ok=True common_sha=12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048
+encoding_probe_equal_main_pool=True enc_vs_primary=True enc_vs_res={"c600_w4_p4": true}
+independent_checks_ok=True all_core_scripts_identical_to_tracked=True
+independent_checks_summary={"patterns": 330, "sdist": {"4": 1, "5": 4, "6": 10, "7": 20, "8": 35, "9": 56, "10": 84, "11": 120}, "expected_cases": 1650, "primary_raw": 1650, "primary_statuses": {"INFEASIBLE": 1649, "UNKNOWN": 1}, "non_infeasible_primary": 1, "resolution_tags": ["c600_w4_p4"], "resolved_by_tag": {"resolution:c600_w4_p4": 1, "primary": 1649}, "unresolved": 0, "all_resolved_inf": true, "found": 0}

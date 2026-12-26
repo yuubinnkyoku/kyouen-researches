@@ -1,0 +1,153 @@
+{
+  "round": "round24-bminus",
+  "scope": "scratch/bminus-round24 only; no commits, no tracked edits",
+  "correction": {
+    "status": "CANDIDATE IS A KNOWN-ORBIT COVER, NOT NEW",
+    "summary": "Direct CP-SAT found a valid non-B-fixed 2-cover, but root's tracked spwalk membership test hit tracked known1428 at step34540. Hence candidate is an Sp-transport of known1428, same known orbit; no new orbit/profile/breakthrough.",
+    "membership_test": {
+      "source": "root tracked spwalk on candidate hex",
+      "candidate_hex": "4449088901028a0d80221202610c60052080630521031101248a05100a061421231003209088c50801828940294281620aa0",
+      "target": "tracked known1428",
+      "transvections": 2400,
+      "max_steps": 20000000,
+      "seed": 180300,
+      "threads": 16,
+      "hit_step": 34540,
+      "wall_seconds": 0.014,
+      "conclusion": "Sp-transport of known1428, same known orbit"
+    },
+    "graph_aut_interpretation": "abstract line-graph Aut order4 (id + 3 nonidentity each moved96/fixed4) is consistent with geometric conjugate pseudo-involution h=gBg^-1 (8 fixed lines on400, 4 selected), not an abstract anomaly",
+    "implications": [
+      "e!=0 (nonzero B-anti component) does NOT imply outside known Sp orbit; K3481 corrected reading",
+      "tracked known10080 is a B-fixed census and misses non-B-fixed transports of the same known orbit",
+      "B-minus search alone cannot certify novelty; walk-membership/orbit test is required",
+      "earlier breakthrough/new-orbit claims retracted"
+    ]
+  },
+  "geometry": "W(3,7) line-side canonical quotient.geometry(7): 400 points, 400 lines, point degree 8, line size 8",
+  "B_pseudo_involution": {
+    "matrix_row_major": [0, 0, 6, 0, 0, 0, 0, 6, 1, 0, 0, 0, 0, 1, 0, 0],
+    "point_fixed": 0,
+    "point_transpositions": 200,
+    "line_fixed": 8,
+    "line_fixed_indices": [180, 186, 223, 241, 272, 290, 327, 333],
+    "line_transpositions": 196
+  },
+  "known10080_reverified": {
+    "source": "research/experiments/w37-bfixed-normalizer-closure-round17-20261226/out/orbit_closure.json mask_hex",
+    "count": 10080,
+    "distinct": 10080,
+    "all_size100_load2": true,
+    "all_B_fixed": true,
+    "scope_note": "B-fixed census only; not the whole known Sp orbit"
+  },
+  "reduced_systems": {
+    "M0": {
+      "meaning": "200x196 signed incidence for pair-coordinate x in Z^196; e_l=x_P, e_Bl=-x_P, e=0 on fixed lines; Ne=0 iff M0x=0",
+      "shape": [200, 196],
+      "real_rank": 112,
+      "real_nullity": 84,
+      "sv_gap": [3.741657386773939, 2.565912127147173e-15],
+      "modular_rank": {"2": 112, "3": 112, "5": 112, "7": 112, "1000003": 112, "1000033": 112, "1000037": 112, "998244353": 112},
+      "exact_Q_rank": 112,
+      "exact_Q_nullity": 84
+    },
+    "K": {
+      "meaning": "200x204 B-invariant w_+ coordinate system (196 pairs + 8 fixed lines); (N w_+)_p=(K z)_p; row sums 8; pair cols sum 8, fixed cols sum 4",
+      "shape": [200, 204],
+      "real_rank": 113,
+      "real_nullity": 91,
+      "sv_gap": [3.1622776601683786, 3.890648369892405e-15],
+      "modular_rank": {"2": 113, "3": 113, "5": 113, "7": 113, "1000003": 113, "1000033": 113, "1000037": 113, "998244353": 113},
+      "exact_Q_rank": 113,
+      "exact_Q_nullity": 91
+    },
+    "N_mod_1000003_rank": 225
+  },
+  "ternary_M0_kernel_CP_SAT": {
+    "model": "196 pairs x=p-n in {-1,0,1}, M0x=0, sum(p+n)>=2, minimize support",
+    "run": "05_ternary_cpsat.py min 100 1, 8 workers, 100 s",
+    "status": "FEASIBLE",
+    "objective_best": 24,
+    "best_bound": 9,
+    "optimality_proven": false,
+    "incumbents_support": [28, 24],
+    "verified": "both entries in {-1,0,1}, M0x=0 exactly max_abs 0 (out/verify.json)",
+    "lift_tested": "not tested for these two short vectors; candidate gives a liftable kernel vector at k=82, which is a known-orbit cover"
+  },
+  "direct_CP_SAT": {
+    "model": "400 Bool x_l; 400 point load==2; sum x=100; 196 m_P=x_l XOR x_Bl via AddBoolXOr; sum m in [2,100]; fixed selected in {0,2,4,6,8}; objective maximize sum m",
+    "model_scope_note": "non-B-fixed relative to tracked B; excludes B-fixed known10080 masks but does NOT exclude non-B-fixed known-orbit transports; cannot certify novelty",
+    "runs": {
+      "maxmix_s1": {"secs": 420, "workers": 8, "seed": 1, "status": "RUNTIME_ERROR_IN_CALLBACK", "note": "solution was produced but bogus validation line int(N @ xs) raised TypeError at about t=103 s before saving; no certificate; err_maxmix_s1.txt; not a negative"},
+      "maxmix_fix_s1": {"secs": 45, "workers": 8, "seed": 1, "status": "UNKNOWN", "solutions": 0},
+      "maxmix_fix2_s1": {"secs": 180, "workers": 8, "seed": 1, "status": "FEASIBLE", "wall": 180.218, "solutions": 1, "first_solution_time": 72.1086, "k": 82, "bound_at_solution": 100},
+      "feas_s11": {"status": "NEVER_LAUNCHED", "note": "PowerShell Start-Process argument error"},
+      "minmix_s2": {"status": "NEVER_LAUNCHED", "note": "PowerShell Start-Process argument error"},
+      "feas_s12": {"status": "NEVER_LAUNCHED", "note": "PowerShell Start-Process argument error"}
+    }
+  },
+  "candidate_representative": {
+    "novelty": "NOT NEW: Sp-transport of tracked known1428, same known orbit",
+    "certificate_file": "scratch/bminus-round24/out/CANDIDATE_maxmix_fix2_s1.json",
+    "lines": [5, 7, 9, 11, 17, 21, 22, 24, 31, 33, 38, 40, 43, 45, 54, 56, 59, 63, 65, 71, 72, 83, 88, 90, 94, 95, 99, 103, 108, 111, 117, 120, 121, 132, 136, 137, 141, 144, 149, 154, 156, 161, 162, 169, 171, 180, 184, 186, 193, 195, 199, 202, 205, 208, 216, 220, 224, 225, 232, 237, 240, 242, 248, 249, 253, 254, 263, 269, 272, 274, 285, 286, 290, 291, 296, 301, 302, 305, 313, 316, 321, 325, 335, 336, 338, 339, 345, 347, 351, 353, 360, 368, 371, 375, 379, 384, 387, 390, 394, 398],
+    "mask_hex": "4449088901028a0d80221202610c60052080630521031101248a05100a061421231003209088c50801828940294281620aa0",
+    "independent_verdict": "VALID_NON_B_FIXED_2_COVER_KNOWN_ORBIT",
+    "independent_check_file": "scratch/bminus-round24/out/independent_check.json",
+    "size": 100,
+    "distinct_lines": 100,
+    "point_loads": {"2": 400},
+    "Nw_zero_direct": true,
+    "Hw_eq_minus8w_direct": true,
+    "w_entry_counts": {"-1": 300, "3": 100},
+    "norm_w_sq": 1200,
+    "B_fixed": false,
+    "selected_fixed_lines": 4,
+    "selected_fixed_line_indices": [180, 186, 272, 290],
+    "pair_states": {"mixed": 82, "both_selected": 7, "neither_selected": 107},
+    "k_mixed_pairs": 82,
+    "e_entries_on_lines": {"+1": 82, "-1": 82, "0": 236},
+    "e_pair_coordinate_support": 82,
+    "M0x_zero_exact": true,
+    "Kz_zero_exact": true,
+    "wplus_entry_counts": {"-1": 218, "1": 164, "3": 18},
+    "norm_wplus_sq": 544,
+    "norm_identity": "1200 = 544 + 8*82",
+    "literal_in_tracked_known10080": false,
+    "literal_membership_implication": "not novelty: B-fixed census omits non-B-fixed transports; membership walk hit known1428",
+    "walk_membership": {"source": "root tracked spwalk", "target": "tracked known1428", "hit_step": 34540, "wall_seconds": 0.014, "result": "SAME KNOWN ORBIT"},
+    "overlap_with_tracked_known10080": {"min": 8, "max": 45, "with_known_first_Y0": 32},
+    "disjoint_from_known10080_member": false,
+    "induced_line_graph": {
+      "vertices": 100,
+      "edges": 400,
+      "connected": true,
+      "degree_hist": {"8": 100},
+      "skew_pairs": 4550,
+      "skew_CN_hist": {"0": 2356, "1": 1664, "2": 456, "3": 72, "4": 2},
+      "matches_known_HA_profile_histogram": true
+    },
+    "abstract_graph_Aut": {
+      "source": "root NetworkX exact computation; run 95.23 s",
+      "order": 4,
+      "identity": 1,
+      "nonidentity": 3,
+      "nonidentity_each_moved_vertices": 96,
+      "nonidentity_each_fixed_vertices": 4,
+      "interpretation": "consistent with geometric conjugate pseudo-involution h=gBg^-1 (8 fixed lines on400, 4 selected); known-orbit transport, not abstract anomaly",
+      "geometric_stabilizer_resolution": "root interprets Aut4 as conjugate pseudo-involution h; earlier non-geometric/asymmetric speculation retracted"
+    }
+  },
+  "pysat": {
+    "cadical_s1": {"status": "INVALID_ENCODING_UNSAT_DISCARDED", "vars": 620, "clauses": 19985, "wall": 0.1189, "bugs": ["aux top_id reused at 400 for every point", "wrong XOR clause signs"]},
+    "cadical_fixed_s1": {"status": "NO_VERDICT_TERMINATED", "vars": 10196, "clauses": 19985, "note": "aux ids fixed, XOR signs still wrong; terminated >150 s; known-model check failed under that encoding"},
+    "cadical_fixedv2_s1": {"status": "NO_VERDICT_TERMINATED", "vars": 10196, "clauses": 19985, "note": "both bugs fixed; known cover with m=0 satisfies CNF (0 bad clauses); 60 s run did not interrupt CaDiCaL and was terminated at >60 s wall, no result"},
+    "encoding_validation": "08_pysat_debug.py: corrected CNF 10196 vars, known cover with m=0 SAT in 0.003 s, 0 bad clauses"
+  },
+  "not_done": [
+    "no new orbit/profile/cover: candidate membership resolved as known1428 transport",
+    "proving k=24 minimal or liftability of k=24/k=28 incumbents",
+    "search completion for non-B-fixed covers or optimality of k=82 incumbent",
+    "disjoint cover from Y0: candidate overlaps tracked known10080 covers >=8, Y0 itself 32"
+  ]
+}

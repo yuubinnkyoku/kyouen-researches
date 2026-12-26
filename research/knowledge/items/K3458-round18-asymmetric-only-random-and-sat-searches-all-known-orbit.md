@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3479
   note: "round22の新規代数構成quadrics242450 formsは単一tangency type100本の候補自体0。CEGAR8既知orbitと合わせても非対称2cover非存在の証明ではない"
+- type: related
+  target: K3481
+  note: "round24 B-minus探索がvalid nonBfixed k82 coverを発見したがSp walk step34540でknown1428命中=既知orbit transport。非B-fixedはknown Sp orbit外の十分条件でないことを示す追加明示例"
 artifacts:
 - path: research/experiments/w37-asym-random-round18-20261226/README.md
   role: source
@@ -79,7 +82,16 @@ artifacts:
 - path: research/experiments/w37-asym-round22-20261227/src/cegar_worker.py
   role: solver
   note: "round22 CEGAR multi-iteration worker: exact no-good+785 NAE clauses per recovered stabilizer"
-scope: "bounded heuristic samplingとsolver列挙（round18 random/SAT、round19 CEGAR/XOR-hash、round22 CEGAR8 models）。random297/SAT11/CEGAR・XOR各1/round22 8の全件が既知orbit・非自明Autと正の移送/walk・stabilizer回収で確定したが、非対称2coverが存在しない証明ではない。固定Y0・a<24trade・新profile非存在は意味しない。"
+- path: research/experiments/w37-bminus-round24-20261227/REPORT.md
+  role: source
+  note: "round24 corrected report: nonBfixed k82 candidateはknown1428 Sp transport、root walk hit step34540、no new orbit/profile。Reduced M0 rank112/null84、K rank113/null91、ternary e k24/k28 incumbents"
+- path: research/experiments/w37-bminus-round24-20261227/root_check/spwalk_candidate.tsv
+  role: log
+  note: "root independent tracked spwalk candidate→known1428 hit_step34540 cap20M seed180300 threads16、terminal literal known1428確認"
+- path: research/experiments/w37-bminus-round24-20261227/out/CANDIDATE_maxmix_fix2_s1.json
+  role: data
+  note: "valid nonBfixed known-orbit transport candidate100 lines k82、direct CP maxmix72.1秒。Aut4 complete moved96/fixed4、Y0 overlap32、profile H_A。新orbitではない"
+scope: "bounded heuristic samplingとsolver列挙（round18 random/SAT、round19 CEGAR/XOR-hash、round22 CEGAR8 models、round24 B-minus1 candidate）。random297/SAT11/CEGAR・XOR各1/round22 8/round24 nonBfixed1の全件が既知orbit・非自明Autと正の移送/walkで確定したが、非対称2coverが存在しない証明ではない。固定Y0・a<24trade・新profile非存在は意味しない。"
 evidence: |
   **(1) 完全未seed random multistartで新explicit297個、全件known10080移送**
   worker asym-random18はround14 randwalkをrestart付きrtabu等に拡張。完全random
@@ -158,6 +170,23 @@ evidence: |
     16×3）、round19 CEGAR1+XOR1（各Aut4）、round22 CEGAR8（Aut16×5/Aut4×3）。
     計318件で、いずれも既知pseudo orbit・非自明Aut。TrivialAut/asymmetricは
     依然0。Round22 tracked `w37-asym-round22-20261227`0.22MB。
+  **(5) round24追記: B-minus探索のnonBfixed k82候補も既知orbit transport**
+  Worker bminus24が固定BでnonB-fixedな条件を課したdirect CP-SAT maxmixで
+  valid100-line2coverを発見（solve72.1秒）。Root独立検証:
+  - loads全2、connected8-regular line graph400edges、selected fixed4・mixed B-pairs82・
+    both-selected7・neither107（4+14+82=100）、e=s−Bsは+1:82/−1:82/0:236。
+    Y0 overlap32、literal known10080 nonmember。
+  - しかしroot tracked spwalk（2400 transvections,cap20M,seed180300,threads16）が
+    **step34,540でliteral known1428へ命中**、terminal maskもroot再parseで
+    known1428と確認。よってknown-orbit transport g(K)であり新orbit/profileでない。
+  - Exact line-graph Autはroot NetworkX completeでorder4（id+3各moved96/fixed4、
+    95.23s）。known transportのconjugate pseudo-involution gBg^-1とconsistent、
+    Aut1/asymmetry witnessでない。Skew-CN histogramは既知H_Aと完全一致。
+  - 教訓: literal B-fixed10080の外＝nonBfixedでもknown Sp orbit内transportは
+    普通にnonBfixed。現時点で明示検証した新規cache外モデルは累計**319件**
+    （318+本round1）、全件既知orbitへpositive transport/walk、trivialAut0。
+    B-minus系のrank/ternary結果はK3481参照。新非対称候補・新profileは依然0。
+    tracked `w37-bminus-round24-20261227` corrected REPORTとroot_check logs。
 ---
 
 ## 要約
@@ -174,4 +203,8 @@ h=gBg^-1をNAE禁止し、XOR-hash SATと合わせて更に2つの新explicit H_
 得ましたが、両方exact Aut4・walk既知1428命中・h回収済みで、やはり候補0でした。
 Round22 CEGARを複数iterationへ拡張し8 distinct新explicitモデル（Y0_type Aut16×5、
 H_A Aut4×3）を追加しましたが、全件walkで既知1428へ移送・h回収・非自明Autで、
-trivialAut/asymmetric候補はやはり0でした。
+trivialAut/asymmetric候補はやはり0でした。Round24はB-fixedでないことを条件に
+direct CP-SATが新explicit H_A k82モデルを返しましたが、rootのSp walkが
+step34,540でknown1428へ命中し、これも既知orbit transportと確定。NonB-fixedは
+known Sp orbit外の十分条件ではないことが明示的に確認されました。明示検証累計
+319件すべて既知orbit、trivialAut/asymmetry候補は依然0です。

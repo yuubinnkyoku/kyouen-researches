@@ -1,0 +1,44 @@
+DBG mode=control24 TARGET=24 NN=16 ncap=0 lcap=0 ecap=0 end=7891
+DBG exactCoverN reached nc=16 Z1pop=128
+DBG   rec depth=0 pop=128 bestp=10 cnt=1 firstcands 73
+DBG    pick l=73 Lmaskpop=8 rem2pop=120 rem=128 inCand73=1
+DBG   rec depth=1 pop=120 bestp=12 cnt=1 firstcands 88
+DBG    pick l=88 Lmaskpop=8 rem2pop=112 rem=120 inCand73=1
+DBG   rec depth=2 pop=112 bestp=16 cnt=1 firstcands 115
+DBG    pick l=115 Lmaskpop=8 rem2pop=104 rem=112 inCand73=1
+DBG   rec depth=3 pop=104 bestp=18 cnt=1 firstcands 128
+DBG    pick l=128 Lmaskpop=8 rem2pop=96 rem=104 inCand73=1
+DBG   rec depth=4 pop=96 bestp=23 cnt=1 firstcands 163
+DBG    pick l=163 Lmaskpop=8 rem2pop=88 rem=96 inCand73=1
+DBG   rec depth=5 pop=88 bestp=26 cnt=1 firstcands 188
+DBG    pick l=188 Lmaskpop=8 rem2pop=80 rem=88 inCand73=1
+DBG   rec depth=6 pop=80 bestp=28 cnt=1 firstcands 201
+DBG    pick l=201 Lmaskpop=8 rem2pop=72 rem=80 inCand73=1
+DBG   rec depth=7 pop=72 bestp=31 cnt=1 firstcands 221
+DBG    pick l=221 Lmaskpop=8 rem2pop=64 rem=72 inCand73=1
+DBG   rec depth=8 pop=64 bestp=39 cnt=1 firstcands 280
+DBG    pick l=280 Lmaskpop=8 rem2pop=56 rem=64 inCand73=1
+DBG   rec depth=9 pop=56 bestp=40 cnt=1 firstcands 285
+DBG    pick l=285 Lmaskpop=8 rem2pop=48 rem=56 inCand73=1
+DBG   rec depth=10 pop=48 bestp=42 cnt=1 firstcands 297
+DBG    pick l=297 Lmaskpop=8 rem2pop=40 rem=48 inCand73=1
+DBG   rec depth=11 pop=40 bestp=44 cnt=1 firstcands 312
+DBG    pick l=312 Lmaskpop=8 rem2pop=32 rem=40 inCand73=1
+DBG   rec depth=12 pop=32 bestp=46 cnt=1 firstcands 328
+DBG    pick l=328 Lmaskpop=8 rem2pop=24 rem=32 inCand73=1
+DBG   rec depth=13 pop=24 bestp=50 cnt=1 firstcands 355
+DBG    pick l=355 Lmaskpop=8 rem2pop=16 rem=24 inCand73=1
+DBG   rec depth=14 pop=16 bestp=52 cnt=1 firstcands 370
+DBG    pick l=370 Lmaskpop=8 rem2pop=8 rem=16 inCand73=1
+DBG   rec depth=15 pop=8 bestp=56 cnt=1 firstcands 394
+DBG    pick l=394 Lmaskpop=8 rem2pop=0 rem=8 inCand73=1
+DBG exact success depth=16 nodes=16
+DBG exactCoverN result ok=1 calls=1 nodes=16
+FOUND tuple index 7890
+crossers 1 13 19 25 31 36 43 51
+P 92 202 281 391 74 352 141 301 242 337 114 191 278 218 314 290 129 393 369 183 326 87 166 0
+N 1 13 19 25 31 36 43 51 73 88 115 128 163 188 201 221 280 285 297 312 328 355 370 394
+mode control24 range 7890..7891 threads 1 elapsed 0.0339999 s
+nodes 45617 tuplesCapped 0
+leaves by k: k20:4 k21:14 k22:47 k23:75
+completionsTried 140 Dleaves 8593 exactCalls 1 exactNodes 16

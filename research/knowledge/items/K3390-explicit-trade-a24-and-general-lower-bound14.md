@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457 a18不存在computational・一般下界a≥19計算的、round19 K3473 a19不存在conditional・一般下界a≥20 conditional（direct round21に14/55、厳密a≥15不変）。round21 K3476 a20 nonpartial350/350 INFEASIBLE、round22 K3478 a21 nonpartial630/630 INFEASIBLE、round23 K3480 a22 nonpartial1050/1050 resolved INFEASIBLE→nonpartial下界a≥23 conditional。round23 K3482がpartial-spread a20をnormalized exact backtracking全16,807 tuplesでexhaustive computationalに消去（found0,capped0,a24正control,bug影響全再実行）→a20全体不存在conditional computational・general all-trade下界a≥21 conditional（厳密a≥15不変）。Openはa21/a22のpartial型・a23の両型、partial-spread open a21..23"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457 a18不存在computational・一般下界a≥19計算的、round19 K3473 a19不存在conditional・一般下界a≥20 conditional（direct round21に14/55、厳密a≥15不変）。round21 K3476 a20 nonpartial350/350 INFEASIBLE、round22 K3478 a21 nonpartial630/630 INFEASIBLE、round23 K3480 a22 nonpartial1050/1050 resolved INFEASIBLE→nonpartial下界a≥23 conditional。round23 K3482がpartial-spread a20をexhaustive computationalに消去→general下界a≥21 conditional。round24 K3484がpartial-spread a21/a22をhomogeneous fully-fixed exact backtracking各16,807 tuples found0で消去、K3483がa23 nonpartial1650全解決INFEASIBLE→partial-spread下界a≥23・nonpartial下界a≥24・general all-trade下界a≥23 conditional computational（厳密a≥15不変）。a24未満で残るはpartial-spread a23のみ、a24以上未探索"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -304,7 +304,29 @@ evidence: |
   Partial-spread open a21..23。a23 solver未実行、direct full400 a22なし、
   formal proof/DRAT/第二独立実装なし。Verified signed-kernel CNF S40 UNKNOWNは
   新boundなし。
+  **(round24追記) partial a21/a22も全16,807 tuples homogeneous exact消去＋a23 nonpartial全1650解決**
+  - K3484: Round22 WLOG P0,N1,N13,N19の下、一般TARGET a=21 NN13・a=22 NN14で
+    各7^5=16,807 tuplesを単一fully-fixed pback_general.exeで全数探索。
+    a21: elapsed1008.82秒,nodes14,270,914,021,leaves270,018
+    (k16:126,k18:8820,k19:45360,k20:215712),D-leaves2,050,902。
+    a22: elapsed892.773秒,nodes15,270,782,727,leaves1,345,806
+    (a21分＋k21:1,075,788),D-leaves14,218,344。
+    両者exactCalls/exactNodes0,capped0,found0、missing0。fresh a24 control tuple7890
+    FOUND valid、a20回帰・single/multi-thread determinism・audit合格。
+    Partial-spread a15..19 round9＋a20 K3482＋a21/a22本項⇒partial-spread下界a≥23 conditional。
+  - K3483: a23 nonpartial compact330patterns×5=1650。Persistent16 pool primary
+    c120_w1_p16 wall1569.31秒で1649INF+1UNKNOWN D1111_23(w1/120秒到達)。
+    Same encoding/seed w4/600秒retry c600_w4_p4でINFEASIBLE solve90.505秒
+    (pool wall97.74秒)。全1650 resolved、audit330patterns/1650geometry・
+    a18/a19回帰・independent raw checks合格。Nonpartial a20..23全消去⇒
+    **nonpartial下界a≥24 conditional**（a24実例既知）。
+  - 帰結: **general all-trade computational下界a≥23 conditional**。
+    a24未満で唯一残る可能型は**partial-spread a23**（round9 partial_a23/
+    partialL_a23 UNKNOWN、未探索）。nonpartial a23は消去済。a24以上は探索範囲外。
+    Custom C++ exhaustiveはnormalization/pruning/実装依存・DRAT/独立第二実装なし。
+    Strict combinatorial下界a≥15不変。新2cover/Y0非存在は意味しない。
 ---
+
 
 ## 要約
 
@@ -319,7 +341,7 @@ evidence: |
 （有限計算）**。round17 K3445がa17 all25 normalized CP-SAT INFEASIBLEで
 **a17不存在computational**、round18 K3457がa18 direct40/40＋compact75/75
 INFEASIBLEで**a18不存在computational**、一般下界は**a≥19 computational**へ更新。
-round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。round21 K3476がa20 nonpartial compact350/350負→**nonpartial下界a≥21 conditional**、round22 K3478がa21 nonpartial compact630/630負→**nonpartial下界a≥22 conditional**、round23 K3480がa22 nonpartial1050/1050 resolved負→**nonpartial下界a≥23 conditional**へ前進したが、round23後半K3482がpartial-spread a20をnormalized exact backtracking全16,807 tuplesでexhaustive computationalに消去（custom C++・bug影響全再実行・a24正control、formal proofなし）→**a20全体不存在conditional computational・一般下界a≥21 conditional**。Nonpartial closed a≤22、partial closed a≤20。未決範囲はa21/a22のpartial型、a23の両型（partial-spread open a21..23）。具体的witnessは得られていない。
+round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。round21 K3476がa20 nonpartial compact350/350負→**nonpartial下界a≥21 conditional**、round22 K3478がa21 nonpartial compact630/630負→**nonpartial下界a≥22 conditional**、round23 K3480がa22 nonpartial1050/1050 resolved負→**nonpartial下界a≥23 conditional**へ前進したが、round23後半K3482がpartial-spread a20をexhaustive computationalに消去→一般下界a≥21 conditional。round24 K3483がa23 nonpartial全1650解決負→**nonpartial下界a≥24 conditional**、K3484がpartial-spread a21/a22を各16,807 tuplesのhomogeneous fully-fixed exact backtrackingでfound0消去→**partial-spread下界a≥23、general all-trade computational下界a≥23 conditional**へ前進。Nonpartial closed a≤23、partial closed a≤22。**a24未満で唯一残るのはpartial-spread a23のみ**。a24以上は未探索。DRAT/formal proof/第二独立実装なし、strict a≥15不変、具体的witness未取得。
 
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

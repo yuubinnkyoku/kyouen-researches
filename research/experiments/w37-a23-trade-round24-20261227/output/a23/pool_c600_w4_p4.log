@@ -1,0 +1,7 @@
+2026-12-27 05:02:28 POOL START a=23 tag=c600_w4_p4 mode=only_case cases=1 total_planned=1650 timeout=600.0 workers=4 parallel=1 seed=2026122620 n2_upper=26 outdir=C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\a23-trade-round24\output\a23\cpsat\c600_w4_p4 pid=36920
+2026-12-27 05:02:48 HEARTBEAT done=0/1 elapsed=20.21s counts={} active_workers~1
+2026-12-27 05:03:09 HEARTBEAT done=0/1 elapsed=40.43s counts={} active_workers~1
+2026-12-27 05:03:29 HEARTBEAT done=0/1 elapsed=60.66s counts={} active_workers~1
+2026-12-27 05:03:49 HEARTBEAT done=0/1 elapsed=80.86s counts={} active_workers~1
+2026-12-27 05:04:06 [1/1] a=23 D1111_23 INFEASIBLE solve=90.505 build=1.366 wall=91.877 conflicts=1513 branches=21461 extwall=97.51 pid=30180
+2026-12-27 05:04:06 POOL SUMMARY {"a": 23, "tag": "c600_w4_p4", "n_cases": 1, "total_wall_s": 97.74, "status_counts": {"INFEASIBLE": 1}, "all_infeasible": true, "any_found": false, "timebox_hit": false}

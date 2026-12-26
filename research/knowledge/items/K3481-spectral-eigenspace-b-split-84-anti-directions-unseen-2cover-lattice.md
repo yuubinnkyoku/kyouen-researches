@@ -1,6 +1,6 @@
 ---
 id: K3481
-title: "2-coverのexact eigenspace/lattice同値とB-anti 84次元未踏方向: 直線交差srg(400,56,6,8) HのE_-8=ker(H+8I)=ker(N)=ker(N^T N)、Nw=0⇔load全2、w=4s−1∈{−1,3}・norm²1200。既知10080全件exact Nw=0/Hw=−8w検証、mod2 rank(A)=50・mod7=141で既知差分spanは全mod・実でrank91。疑似involution Bのminus eigenspace84次元に既知10080のspanはzero、非B-fixed新coverは196 trio変数e=s−Bs∈L∩E_-^84の未探索系"
+title: "2-coverのexact eigenspace/lattice同値とB-anti 84次元方向: 直線交差srg(400,56,6,8) HのE_-8=ker(H+8I)=ker(N)=ker(N^T N)、Nw=0⇔load全2、w=4s−1∈{−1,3}・norm²1200。既知10080全件exact Nw=0/Hw=−8w検証、mod2 rank(A)=50・mod7=141で既知差分spanは全mod・実でrank91。疑似involution Bのminus eigenspace84次元に既知10080のspanはzero。Round24 reduced系M0 rank112/null84・K rank113/null91を計算、非B-fixed候補k82を発見したがSp walkがstep34,540でknown1428へ命中し既知orbit transportと判明（e≠0はliteral B-fixed10080外の必要条件だがSp orbit外の十分条件でない）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -43,7 +43,25 @@ artifacts:
 - path: research/experiments/w37-eigen-round23-20261227/03_B_eigenspace_rank.py
   role: verifier
   note: "B作用の直線/点permutation、E±次元・射影・known span階数"
-scope: "W(3,7)直線交差srgと点-直線incidenceのexact整数/有理/flat modp計算、既知10080の検証、explicit BによるE_-8のorthogonal 91+84分解。no new cover found、no nonexistence proof、full SNF/p-adic valuations・saturated Z-basis・LLL/min-support・196変数system solverは未実行。既知Wがspanするのは実/B-plus91次元のみでB-minus探索は今後の課題。"
+- path: research/experiments/w37-bminus-round24-20261227/ROOT_MEMBERSHIP_CORRECTION.md
+  role: verifier
+  note: "Round24 candidate root独立検証: loads2/100lines、nonBfixed k82(e±1:82)、graphAut4 complete、Sp transvection walkがstep34540でliteral known1428命中→known-orbit transport。非Bfixedは新orbitの証拠でない"
+- path: research/experiments/w37-bminus-round24-20261227/out/ranks.json
+  role: certificate
+  note: "reduced M0(200×196) real/modular rank112/null84、K(200×204) rank113/null91; E_-84/E_+91次元と一致"
+- path: research/experiments/w37-bminus-round24-20261227/out/ternary_min_s1.json
+  role: certificate
+  note: "nonzero ternary e k24/k28 (M0e=0 exact) CP-SAT feasible incumbents bound9、lift可能性未検証。候補k82がlift実例"
+- path: research/experiments/w37-bminus-round24-20261227/out/CANDIDATE_maxmix_fix2_s1.json
+  role: data
+  note: "valid nonBfixed known-orbit transport100 lines k82、CP-SAT direct maxmix elapsed72.1秒。新orbitではない"
+- path: research/experiments/w37-bminus-round24-20261227/root_check/spwalk_candidate.tsv
+  role: log
+  note: "tracked spwalk2400 transvections、cap20M、hit known1428 at step34540、terminal literal maskもroot検証でknown1428に一致"
+- path: research/experiments/w37-bminus-round24-20261227/root_check/lead-r24-candidate-aut.log
+  role: log
+  note: "root NetworkX exact line-graph Aut order4 complete: identity+3 each moved96/fixed4、elapsed95.23s。Aut1でない"
+scope: "W(3,7)直線交差srgと点-直線incidenceのexact整数/有理/flat modp計算、既知10080の検証、explicit BによるE_-8のorthogonal91+84分解。Round24でreduced M0/K rankと非zero ternary e incumbents k24/k28を計算、direct CPがnonBfixed k82 coverを返したがSp walkでknown1428へstep34540命中し既知orbit transportと確定。no new-orbit/new-profile/asymmetric discovery、no nonexistence proof。非Bfixed=literal B-fixed10080外だがknown Sp orbit内のtransportを多く含む。Full SNF/p-adic valuations・Z-basis/LLL/min-support certificationなし。"
 evidence: |
   **(1) 強正則グラフとincidence作用素**
   W(3,7) line-side 400直線。Hは交差adjacency（対角0）、
@@ -108,6 +126,43 @@ evidence: |
   B-plusとB-minusの混成構成は今後の探索課題。新2cover発見・非存在・
   asymmetric1不存在はいずれも未証明。tracked `w37-eigen-round23-20261227`
   REPORT/results/scripts/out JSON。
+
+  **(7) Round24追記: reduced系の探索と「非B-fixed≠新orbit」の実例**
+  Worker bminus24がexplicit Bを再構成（固定直線[180,186,223,241,272,290,327,333]、
+  196 line pairs、200 point pairs）しreduced matrixを作成。
+  - M0は200×196 signed系（Ne=0）で実rank112・nullity84（E_-84と一致）。
+    Kは200×204 B-invariant w_+系で実rank113・nullity91。複数mod primes
+    (2,3,5,7,1,000,003等)でも同じrank。SVD gap M0 3.74 vs2.6e-15、
+    K3.16 vs3.9e-15。
+  - CP-SAT ternary minimization: nonzero e∈{-1,0,1}^196 with M0e=0が
+    k24とk28でFEASIBLE（rootが保存M0,best_xでM0e=0・support24/28を再確認）、
+    bound9で最小性未証明・lift未検証。K同様。
+  - Direct CP-SAT `maxmix_fix2_s1`: 8workers、72.1秒でvalid cover candidate
+    k=82 mixed pairs発見。Root独立検証:100 distinct lines、loads全2、line graph
+    connected8-regular400edges。Fixed B: selected fixed4・mixed82・both7・
+    neither107、size4+2×7+82=100。e=s−Bsは+1:82,−1:82,0:236でantisymmetric、
+    w_+ norm²544=1200−8×82。Literal known10080およびY0とは別、Y0 overlap32。
+  - **しかしSp membership**: Rootがtracked spwalk.c＋tracked orbit_search
+    2400 transvections＋tracked known1428（pools.json.gz keyB）で独立walk。
+    cap20M/seed180300/16threadsで **step34,540にknown1428へ命中**。
+    Terminal 100-line maskもrootが再parseしliteral known1428と確認。
+    よってcandidateはknown1428/known orbitのSp transport g(K)であり、
+    新orbit・新profile・非対称発見ではない。
+  - Abstract line-graph Autはroot NetworkX exact completeで**order4**
+    （identity＋3非identity各moved96/fixed4、95.23s）。既知orbit transportsが
+    持つconjugate pseudo-involution gBg^-1のselected linesへの制限とconsistent。
+    Aut1/asymmetric witnessではない。Skew-CN histogramはknown H_A
+    `{0:2356,1:1664,2:456,3:72,4:2}`と一致（profile H_A）。
+  - **重要な教訓**: 固定Bに関する非B-fixed/e≠0はliteral B-fixed census10080の
+    外であることを示すが、known Sp orbit全体の外であることを意味しない。
+    Known cover Kをgeneric gでtransportしたD=g(K)は通常Dを固定しないBに対して
+    nonB-fixedになる。Orbit membershipはknown targetへの正のwalk transportや
+    orbit invariantで判定すべき。B-minus84次元は既知orbit transportsを含むため、
+    それ自体は新orbitの十分証拠でない。新orbit/非対称候補は依然0。
+  - Run status: maxmix初回callback TypeError~103秒、fix1 UNKNOWN45秒、
+    fix2 FEASIBLE180秒incumbent k82 t72.1秒。PySAT初回encoding bugは破棄、
+    修正版はverdictなし/hung。詳細tracked ROOT_MEMBERSHIP_CORRECTION.md/
+    root_check/spwalk・Aut logs/out/ranks/ternary/candidate profiles。
 ---
 
 ## 要約
@@ -118,5 +173,10 @@ evidence: |
 全整数kernel格子L（rank175）を尽くしません。さらに明示疑似involution Bで
 `E_−8=E_+^91⊕E_-^84`、**既知10080のspanはちょうどB-plus91次元全体**で、
 **B-minus84次元は完全に未踏**と判明。既知外coverは必ず`e=s−Bs∈L∩E_-`非零を持ち、
-196三元変数×200独立signed式の新reduced系に帰着します。これは新探索方向の
-確立であり、新cover発見や非存在証明ではありません。
+196三元変数×200独立signed式の新reduced系に帰着します。Round24ではこの系の
+rank/nullity（M0 rank112/null84、K rank113/null91）と非零ternary e解を計算し、
+direct CPがnonBfixed k82 coverを実際に見つけましたが、Sp walkがstep34,540で
+known1428へ命中し**既知orbitのtransport**と判明しました。抽象graphAut4・
+profile H_Aも既知族と一致。非B-fixedはliteral B-fixed10080の外を意味しても
+known Sp orbitの外を意味しない、という重要な識別例です。新orbit・非対称解・
+非存在証明は得られていません。

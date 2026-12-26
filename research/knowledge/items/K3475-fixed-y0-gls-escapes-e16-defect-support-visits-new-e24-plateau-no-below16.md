@@ -66,7 +66,19 @@ artifacts:
 - path: research/experiments/w37-y0-global-round23-20261227/audit.txt
   role: log
   note: "独立geometry/hints/result hex roundtrip/E再計算audit"
-scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒。E0 witnessなし、観測最低E16。Round23 global runはFEASIBLE E16・dual boundは自明I400/Q0/E0のみで1200秒未閉、大域最適性/E<16非存在は証明しない。LP relaxation minI400 Q0は attained x=1/3でintegrality gap。E24 plateauは観測された有限sampleで大域分類でない。固定Y0存在/非存在は未決。"
+- path: research/experiments/w37-y0-cover-round24-20261227/REPORT.md
+  role: source
+  note: "round24 independent exact Algorithm-X capacity2 cover C++ bounded portfolio:14 processes×99s、58,281,984 nodes/24,183,663 deadends/117,365,001 propagation failures/167 restarts/best depth40 of100、foundfalse・no proof"
+- path: research/experiments/w37-y0-cover-round24-20261227/results_summary.json
+  role: data
+  note: "per-heuristic/restart busc counts, GF2/modp ranks225 nullity75, known masks全件Y0 overlap5..51でdisjoint0、validator controls"
+- path: research/experiments/w37-y0-cover-round24-20261227/solve_cover.cpp
+  role: solver
+  note: "custom C++ generalized Algorithm-X capacity2: need/avail propagation、点need-subset branching、7heuristics×random restarts"
+- path: research/experiments/w37-y0-cover-round24-20261227/REPORT.md
+  role: source
+  note: "round24 bounded search詳細、GF2/modp probe、表中 depths、limits。No E0 witness/no proof"
+scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒＋round24 capacity2 exact-cover backtracking bounded portfolio。E0 witnessなし、観測最低E16。Round23 global run FEASIBLE E16・dual bound自明I400/Q0/E0止まり、round24はtime-truncated restart searchで非網羅・UNSAT証明なし。LP relaxation minI400(Q0) attained x=1/3でintegrality gap。E24 plateauは有限sample。固定Y0存在/非存在は未決。"
 evidence: |
   **(1) 独立監査**
   Worker y0-escape19がtracked round18 `ls.c`/raw TSVs/geometryから再出発。
@@ -170,6 +182,30 @@ evidence: |
     証拠に不使用）。追加long runなし。
   - tracked `w37-y0-global-round23-20261227`0.15MB REPORT/README/results/
     solve_full.py/audit/logs。
+  **(8) round24追記: independent capacity-2 exact cover branchingもwitnessなし**
+  Worker y0-cover24がOR-Tools/CP-SATとは別のcustom C++ generalized Algorithm-X
+  capacity2 solverを実装。各line free/selected/forbidden、各point need/avail
+  propagation（need>avail fail、need0→free forbid、0<need=avail→force all）、
+  positive-need pointでneed-subset of free lines branch（need1 k children,
+  need2 C(k,2)≤15）、7 heuristics×randomized restarts。
+  14 processes×99秒wall（1,386 CPU-s）のbounded portfolio:
+  ```
+    nodes                 58,281,984
+    deadends              24,183,663
+    propagation failures  117,365,001
+    branch attempts       175,654,336
+    restarts              167
+    max selected depth    40 /100 lines
+    found                  false (all14)
+  ```
+  Per-heuristic best depths h0 38,h1 39,h2 40,h3 34,h4 38,h5 39,h6 39。
+  Time-truncated restartsで非網羅・UNSAT証明でなく、E0 witnessなし。
+  GF2 incidence free300×400 rank225/nullity75、p=2,3,5,7,11,13,1009でも
+  rank225でmodular contradictionなし。Tracked known10080全件loads2だが
+  Y0 overlap5..51、disjoint/insidefree0（既知orbitからはE0 witness得られず）。
+  Validator positive controls（Y0/known valid）、negative control E652 PASS。
+  tracked `w37-y0-cover-round24-20261227`0.09MB REPORT/README/results/table/
+  source/logs/validate。E0は依然open。
 ---
 
 ## 要約
@@ -188,4 +224,7 @@ infeasible、E24 17 seeds touch近傍で24が最適と証明し、新E24 masks3�
 Round23はfull global問題を1200秒w16で直接最適化しましたが、返ったのは既知E16
 （I408,Q8）と自明dual bound I400/Q0/E0のみで、38M branches・3.89M conflictsを
 使ってもbound改善なし。LP緩和はminI400（x=1/3）で整数最適16とのintegrality gap。
-したがってE0/E<16非存在は依然未証明、固定Y0はopenです。
+したがってE0/E<16非存在は依然未証明、固定Y0はopenです。Round24では独立な
+capacity2 exact-cover C++分岐探索を14プロセス×99秒で走らせ、58.28M nodes・
+24.18M deadends・117.37M propagation failuresを探索しましたが、best depth40/100・
+found0。Time-truncated非網羅でUNSAT証明でなく、E0 witnessは依然ありません。

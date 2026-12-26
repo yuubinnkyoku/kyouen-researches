@@ -1,0 +1,15 @@
+{
+  "correction": "candidate is NOT new; it is in the known orbit",
+  "source": "root tracked spwalk membership test on candidate hex",
+  "candidate_hex": "4449088901028a0d80221202610c60052080630521031101248a05100a061421231003209088c50801828940294281620aa0",
+  "target_family": "tracked known1428",
+  "algorithm": "tracked spwalk",
+  "transvections": 2400,
+  "max_steps": 20000000,
+  "seed": 180300,
+  "threads": 16,
+  "hit_step": 34540,
+  "wall_seconds": 0.014,
+  "conclusion": "Sp-transport of known1428, same known orbit; literal non-membership in B-fixed known10080 census does not imply novelty",
+  "graph_aut_interpretation": "abstract line-graph Aut order4 (id + 3 nonidentity each moved96/fixed4) is consistent with geometric conjugate pseudo-involution h=gBg^-1 (8 fixed lines on400, 4 selected), not an abstract anomaly"
+}

@@ -1,0 +1,66 @@
+{
+ "target_tag": "a22",
+ "target_a": 22,
+ "NN": 14,
+ "tuples_expected": 16807,
+ "tuples_completed": 16807,
+ "missing_count": 0,
+ "missing": [],
+ "run_complete": true,
+ "status": "COMPLETE homogeneous fully-fixed run",
+ "homogeneous": true,
+ "run_source": "pback_general.exe a22 TARGET=22 NN=14 homogeneous fully-fixed single binary",
+ "binary": "pback_general.exe",
+ "binary_sha256": "18e3a1eaf6ceed9db0a3835eb6a0567b410bdb3b52ff632decd8929bf124b966",
+ "source_file": "pback_general.cpp",
+ "source_sha256": "4b2c6ef3b792cdee99af80c53c8c76f30e97f1df4793098e98d264866ecb3dd4",
+ "raw_progress_file": "progress_a22.tsv",
+ "raw_progress_sha256": "a91c54b8f79ac29390704bd258e0d7033cd70edb3d8828fc84e289561829f147",
+ "run_log": "run_a22.log",
+ "threads": 16,
+ "elapsed_seconds_wall": 892.773,
+ "decomposition": {
+  "P": "line0 + C (k lines, covers Z0 56 points) + D (d=a-1-k lines in C12, pairwise skew, disjoint from NC)",
+  "N": "8 crossers (1,13,19 + one of 7 lines through each of points 3..7) + NN=a-8 N-extra lines",
+  "NC_size": "8k-56",
+  "R_size": "8d",
+  "Z1_size": "8(a-8)=8*NN",
+  "exact_cover_N": "NN=a-8 C12 lines excluding D, exact partition of Z1"
+ },
+ "all_rows_invariants_ok": true,
+ "invariant_violations": [],
+ "total_nodes": 15270782727,
+ "leaves_by_k": {
+  "16": 126,
+  "18": 8820,
+  "19": 45360,
+  "20": 215712,
+  "21": 1075788
+ },
+ "total_leaves": 1345806,
+ "completionsTried": 1345806,
+ "Dleaves_final": 14218344,
+ "d0_leaves_k_eq_a_minus_1": 1075788,
+ "exactCoverN_invocations_total": 15294132,
+ "exactCalls": 0,
+ "exactNodes": 0,
+ "tuples_capped": 0,
+ "found_count": 0,
+ "found_indices": [],
+ "rows_with_leaves": 16758,
+ "rows_with_klt_a_minus_1_leaves": 11046,
+ "rows_with_Dleaves": 11046,
+ "max_nodes_tuple": [
+  2321980,
+  9219
+ ],
+ "min_nodes_tuple": [
+  844862,
+  6320
+ ],
+ "source_counts": {
+  "pback_general.exe a22 TARGET=22 NN=14 homogeneous fully-fixed single binary": 16807
+ },
+ "final_progress_file": "progress_a22_final.tsv",
+ "final_progress_sha256": "ce74adc26df6b5a7bfda32beab77c63a6ff02a1aa331278b3774b536c1664736"
+}

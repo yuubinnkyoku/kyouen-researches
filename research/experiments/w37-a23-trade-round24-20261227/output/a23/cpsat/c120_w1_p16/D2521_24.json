@@ -1,0 +1,56 @@
+{
+ "model": "compact_pattern_general_v1",
+ "rep": [
+  2,
+  4
+ ],
+ "pattern": "D2521",
+ "status": "INFEASIBLE",
+ "workers": 1,
+ "internal_limit_s": 120.0,
+ "seed": 2026122620,
+ "build_s": 2.84,
+ "wall_s": 7.046,
+ "solve_s": 4.205,
+ "conflicts": 576,
+ "branches": 7058,
+ "timestamp": "2026-12-27 04:44:56",
+ "a": 23,
+ "p": {
+  "r0": 2,
+  "r1d": 5,
+  "s1": 2,
+  "s2": 1
+ },
+ "Pc": {
+  "a0": 1,
+  "a1": 4,
+  "r1": 8,
+  "r2": 7,
+  "none": 1
+ },
+ "Nc": {
+  "a0": 8,
+  "a1": 11,
+  "r1": 1,
+  "r2": 0,
+  "none": 1
+ },
+ "nP": 392,
+ "nN": 343,
+ "shared": 343,
+ "nmodel_vars": 1135,
+ "nmodel_constraints": 21998,
+ "OTHER": 21,
+ "MAX_DEG": 8,
+ "EDGE_SUM": 9,
+ "MAX_S": 11,
+ "fixed_n2": null,
+ "n2_upper": 26,
+ "add_edge": true,
+ "add_class_degree_lb": true,
+ "tag": "c120_w1_p16",
+ "worker_pid": 15184,
+ "FOUND": false,
+ "process_wall_measured": 667.96
+}

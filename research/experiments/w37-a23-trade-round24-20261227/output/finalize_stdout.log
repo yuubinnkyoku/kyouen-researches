@@ -1,0 +1,102 @@
+{
+ "primary_statuses": {
+  "INFEASIBLE": 1649,
+  "UNKNOWN": 1
+ },
+ "primary_summary_matches_raw": true,
+ "primary_errors": [],
+ "resolutions": [
+  {
+   "tag": "c600_w4_p4",
+   "summary_missing": false,
+   "workers": 4,
+   "internal_limit_s": 600.0,
+   "parallel_processes": 1,
+   "seed": 2026122620,
+   "n2_upper": 26,
+   "n_cases": 1,
+   "total_wall_s": 97.74,
+   "status_counts": {
+    "INFEASIBLE": 1
+   },
+   "timebox_hit": false,
+   "targets": [
+    "D1111_23"
+   ],
+   "targets_that_were_primary_infeasible": [],
+   "protocol_errors": []
+  }
+ ],
+ "combined": {
+  "resolved_infeasible": 1650,
+  "expected": 1650,
+  "unresolved": [],
+  "all_resolved_infeasible": true,
+  "resolved_nonprimary": 1,
+  "any_found": false
+ },
+ "audit_pass": true,
+ "regression_ok": true,
+ "encoding_equal": true,
+ "independent_ok": true,
+ "all_core_scripts_identical_to_tracked": true,
+ "timing": {
+  "solve_s": {
+   "n": 1650,
+   "min": 0.206,
+   "median": 5.929,
+   "max": 120.018,
+   "sum": 18317.895
+  },
+  "build_s": {
+   "n": 1650,
+   "min": 0.304,
+   "median": 2.579,
+   "max": 18.595,
+   "sum": 6538.657
+  },
+  "wall_s": {
+   "n": 1650,
+   "min": 0.519,
+   "median": 9.8,
+   "max": 121.632,
+   "sum": 24861.82
+  },
+  "process_wall_s": {
+   "n": 1650,
+   "min": 31.41,
+   "median": 594.465,
+   "max": 1566.65,
+   "sum": 1144173.38
+  },
+  "conflicts": {
+   "n": 1650,
+   "min": 0,
+   "median": 4.0,
+   "max": 1452,
+   "sum": 154185
+  },
+  "branches": {
+   "n": 1650,
+   "min": 0,
+   "median": 4964.0,
+   "max": 32925,
+   "sum": 7570594
+  }
+ },
+ "conclusion": {
+  "a23_nonpartial_n2_1_26_compact": "all 1650/1650 cases resolved INFEASIBLE: 1649/1650 primary c120_w1_p16 (w1, 120 s, seed 2026122620, n2_upper=26, pool 16) plus 1 primary UNKNOWN(s) resolved INFEASIBLE by separate resolution runs: c600_w4_p4 (4 workers, 600 s, targets D1111_23, statuses {\"INFEASIBLE\": 1}); no FOUND/FEASIBLE/OPTIMAL/workflow errors",
+  "a23_nonpartial": "a=23 nonpartial trades (n2=1..26) excluded computationally, conditional on tracked H8 normalization certificate; tracked round9 a<=23 => k_p<=2 and a23 n2<=26 bounds; derived Gamma-degree/class-count necessary-condition reduction; independent arithmetic+geometry audit PASS; OR-Tools CP-SAT exactness; primary summary/raw cross-check PASS; and resolution of every primary UNKNOWN by a separate exact INFEASIBLE run",
+  "nonpartial_lower_computational": "a>=24 conditional: a<=19 excluded tracked earlier; a=20 nonpartial 350/350 INFEASIBLE tracked round21 (tag c120_w1_p8, n2_upper=14); a=21 nonpartial 630/630 INFEASIBLE tracked round22 (tag c120_w1_p16, n2_upper=18); a=22 nonpartial all 1050 resolved INFEASIBLE tracked round23 (1049 c120_w1_p16 + D1111_23 c600_w4_p4, n2_upper=22); a=23 nonpartial all 1650 resolved INFEASIBLE here (n2_upper=26, primary c120_w1_p16 + separate resolutions). All conditional on the same normalization/bounds/reduction/CP-SAT assumptions. Tracked a=24 trade examples exist (not re-verified here), so this conditional nonpartial lower bound is a>=24.",
+  "general_all_trade_lower_computational": "NOT raised to a>=24 by this suite. This task covers ONLY nonpartial a=23 (n2 in 1..26). Partial-spread a=21, a=22 and a=23 remain OPEN (tracked round9 partial_a21/partialL_a21, partial_a22/partialL_a22, partial_a23/partialL_a23 all UNKNOWN at 90 s/180 s; not rerun here); a=20 partial is likewise not addressed here. Tracked round23 general all-trades computational lower bound a>=20 therefore is not raised to 24 by these a23 nonpartial results; do not state an unconditional/all-trades a>=24 bound.",
+  "a23_partial_spread_n2_0": "OPEN: tracked round9 partial_a23 UNKNOWN at 90 s and partialL_a23 UNKNOWN at 180 s; not addressed by this suite (nonpartial n2 in 1..26 only)",
+  "still_open": {
+   "partial_spread": "a21,a22,a23 open (tracked round9 UNKNOWN); a20 partial also not addressed here",
+   "nonpartial_after_this": "a>=24 nonpartial not addressed by this task (a24 examples tracked); all nonpartial sizes below 24 are conditionally excluded across rounds21-24",
+   "direct_full400_confirmation": "a23 direct full-400-line model not run; compact necessary-condition model only",
+   "independent_sat_engine_or_DRAT": "not performed; one exact solver engine OR-Tools CP-SAT used"
+  },
+  "rigorous_combinatorial_lower_bound": "a>=15 unchanged (tracked); compact exclusions are computational and conditional",
+  "scope_note": "a23 compact INFEASIBLE is a finite exact-solver computation on a NECESSARY-condition model. Do not state an unconditional/all-trades lower bound a>=24. The general all-trades lower bound depends on partial-spread cases, which remain open for a21/a22/a23."
+ }
+}
