@@ -1604,3 +1604,23 @@ run by the 2030z long-lane session. No new measurements; audit only.
   19 -> 23, 6126 33 -> 34; totals 662 -> 691 records / 654 -> 683
   unique / 648 -> 676 LOSS(2) + 8 WIN(1) + 6 INDET-at-30M, 0 FAIL.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-43 (0640z, 2026-12-26)
+
+- 2 new keys audited 2/2 PASS 0 FAIL (6126 ck31, the STOP_AT_WIN
+  terminal battery's in-flight completions): 74775 LOSS(2) @30M
+  battery (15M pp1-pp4 INDET cap-exact 15,000,000 -> b1-b4 4/4
+  node-exact 21,369,858 -> third A/B pair-identical 27,463,107
+  clean, legal 102); 212998 LOSS(2) third-escalation (gate 4/4
+  node-exact 13,869,530 @15M, third A/B runlimit:cap 15,000,001
+  pair -> A30/B30 @30M pair-identical 16,394,050 clean, legal 110).
+- 6126 battery CLOSED (STOP_AT_WIN terminal 36/62): 34 LOSS(2) +
+  1 WIN(1) (218867, terminal child, adoption-pending projection
+  input under ifadopted_r6 ONLY, verdict NOT consumed) + 1
+  INDET-at-30M (207215). Kit note added to the ledger.
+- k18cal census: 306 gate / 153 third rows (the 6126 END bracket
+  07:31:07Z added 2 gate + 1 third, pin-exact).
+- Ledger: 6126 34 -> 36; totals 691 -> 693 records / 683 -> 685
+  unique / 676 -> 678 LOSS(2) + 8 WIN(1) + 6 INDET-at-30M, 0 FAIL;
+  dupKeyPairs 8 unchanged.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.

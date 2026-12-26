@@ -1308,3 +1308,19 @@
   r17 (0537z lineage) 23/62; 14788 r3 (0537z lineage) 3/62; 14791
   24/62 silent since 05:02Z; 14767 19/62 silent since 04:58Z.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+
+## Addendum-43 (0640z session)
+
+- 6126 ck31 in-flight completions audited 2/2 PASS: 74775 (30M
+  battery LOSS(2): b1-b4 node-exact 21,369,858, third pair
+  27,463,107 clean) and 212998 (third-escalation LOSS(2): gate
+  13,869,530, A30/B30 @30M pair-identical 16,394,050 clean).
+- 6126 battery CLOSED (STOP_AT_WIN terminal 36/62) per the closure
+  commit b9e556fa: k18cal END PASS, merge_raw 172 gate / 90 third
+  rows, build_verdict 36 rows 0 mismatch, fixed audit 35 PASS +
+  218867 known-limit (the pre-WIN audit script's 0-WIN invariant;
+  WIN raws independently verified and carried in addendum-42).
+- Ledger: 691 -> 693 records / 685 unique / 678 LOSS(2) + 8 WIN(1)
+  + 6 INDET-at-30M, 0 FAIL. k18cal census 306 gate / 153 third.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
