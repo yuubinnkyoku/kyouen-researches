@@ -1383,3 +1383,70 @@ run by the 2030z long-lane session. No new measurements; audit only.
   (addendum-36).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-39 (0300z, 2026-12-26 ~04:20Z)
+
+- 11 new keys audited 11/11 PASS, 0 FAIL, published
+  after the addendum-38 cutoff (~03:52Z): 14791
+  ck6/ck7/ck8 (63f2b64f/f831a612/81c49cdb), 14788
+  ck2/ck3 (0d3ac46b/1854a6f0), 6126 ck29 (2820827d),
+  12741 ck9 (d4241063), 14767 ck6/ck7
+  (4dcdeef4/0d780538).
+- 14791 (4): 492979 LOSS(2) @15M (gate 6,200,201,
+  third 7,278,950, legal 114, done 03:48:58Z);
+  240247 LOSS(2) @30M battery - the kit's first
+  battery-type key (dual 6860+14791; gate pp1-4 @15M
+  INDET node-exact 15,000,000, b1-b4 @30M
+  node-exact 19,261,132, third A/B @30M
+  pair-identical 22,893,232 clean, legal 106, done
+  03:51:50Z); 491687 LOSS(2) @15M (gate 6,264,063,
+  third 7,387,412, legal 115, done 03:56:03Z);
+  489102 LOSS(2) @15M (gate 4,465,265, third
+  5,221,478, legal 107, done 03:56:39Z). All 7
+  dual-service keys of the kit now measured: 7
+  LOSS(2), 0 WIN.
+- 14788 (2): 334590 LOSS(2) @15M (gate 4,874,183,
+  third 5,747,231, legal 106, done 03:49:59Z, dual
+  9710+14788) and 127165 LOSS(2) @15M (gate
+  6,520,968, third 7,748,700, legal 106, done
+  04:05:03Z, dual 3610+14788), both first
+  cold-starts.
+- 6126 (1): 218731 LOSS(2) @15M (gate 11,150,740,
+  third 13,121,177, legal 99, done 03:53:30Z) -
+  cold re-measure of the 03:07Z reset-lost r17
+  in-flight key.
+- 12741 (1): 436485 LOSS(2) @15M (gate 12,146,745,
+  third 14,548,905, legal 109, done 03:57:38Z) -
+  cold re-measure of the 03:07Z reset-lost r15
+  in-flight key.
+- 14767 (3, own session keys): 491725 LOSS(2) @15M
+  (gate 5,174,921, third 6,012,798, legal 110,
+  done 03:47:09Z), 489176 LOSS(2) @15M (gate
+  6,660,274, third 7,854,315, legal 115, done
+  03:57:44Z), 484792 LOSS(2) @15M (gate 6,124,859,
+  third 7,175,414, legal 113, done 03:59:36Z) -
+  fixed audit 11/11 PASS on the measuring host;
+  all 57 kit raws re-verified blob-sha1 vs main
+  after the 04:02Z env reset (recovery 2bcd26cb).
+- All 40 fetched per-key files git-blob-sha1 verified
+  vs fresh listings; all values match the ck commit
+  messages exactly (cross-host determinism).
+- k18cal census: 1 new bracket since addendum-38
+  (14767 env-reset recovery START 2bcd26cb)
+  pin-exact -> counts 292 -> 294 gate / 146 -> 147
+  third; 19 kits pass unchanged.
+- Ledger: 14791 7 -> 11, 14788 1 -> 3, 6126 32 -> 33,
+  12741 18 -> 19, 14767 8 -> 11; totals 629 -> 640
+  records / 621 -> 632 unique / 615 -> 626 LOSS(2) +
+  7 WIN(1) + 6 INDET-at-30M, 0 FAIL; dupKeyPairs 8
+  unchanged (all 11 keys new to the ledger).
+- Battery status at audit time (observation only):
+  14767 r3 active post-reset (11/62, 478788+477893
+  cold re-measures in flight; the 274934 200M third
+  pair relaunched 04:09Z on this host); 14791
+  active (11/62); 14788 r2 active (3/62, 145020 in
+  flight); 6126 r18 active (33/62, 74775 30M
+  battery + 218867); 12741 r16 active (19/62,
+  436480); 11038 r13 last seen 24/62 (addendum-36).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
