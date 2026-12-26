@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// k8k10.js — the q0 in {4,6,8,10} kernel-side D in {4,5} program (K3415).
+// k8k10.js — the q0 in {4,6,8,10} kernel-side D in {4,5} program (K3418).
 //
 // Background (K3320/K3326/K3328): a k=3 type d class at level q0 (center
 // c = w0x/q0, radius^2 M/q0^2) has shape invariants (z, Dx, Dy) and
