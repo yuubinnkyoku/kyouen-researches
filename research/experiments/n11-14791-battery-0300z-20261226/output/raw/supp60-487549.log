@@ -1,0 +1,20 @@
+# supp60 escalation record for 487549 (1750z sandbox lane s01, Vibe sandbox)
+# State: gate resolved LOSS(2) at the 30M resolving cap (pp1-pp4 INDET budget-exact
+# @15M 15000000, b1-b4 node-exact 29393903 @30M); third A/B INDET runlimit:cap @30M
+# (30000001 nodes), A30/B30 same-cap rerun INDET (measure_one_14791.sh escalation
+# path for a 30M-battery key re-runs the same 30M cap). Per the build_verdict_14791
+# supp convention (third-INDET-at-30M-escalated-60M-supp), two fresh-cold third
+# runs at cap=60M were appended to third-487549.txt with tags A60/B60:
+#   node scripts/third_impl.js --lo=1152921650635735040 --hi=8194 --stones=5 --legal=104 --row=487549 --cap=60000000 --memo-power=22 | sed "s/^/487549,60000000,A60,/"
+#   node scripts/third_impl.js --lo=1152921650635735040 --hi=8194 --stones=5 --legal=104 --row=487549 --cap=60000000 --memo-power=22 | sed "s/^/487549,60000000,B60,/"
+# engine sha256 pin verified: 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+# Results: A60/B60 both result=2 nodes=34952725 ttHits=17526318 pair-identical clean @60M.
+# Raw runner stderr of the two runs follows.
+--- A60 run stderr ---
+(node:18010) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+--- B60 run stderr ---
+(node:18020) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
