@@ -418,3 +418,15 @@ verify 段は published ksolve.js（K3432 キット）の verifyTB を
 - Family A の h > 200 の被覆・h ∈ {121..200} の完全性は未調査。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
   repo checkout なしのため未実施（慣例開示）。
+
+## 追加（1205Z）: j ≤ 8 族被覆の h ∈ {201..240} 延長
+
+出版済み jfam.js（無変更・`node scripts/jfam.js J 201 240 verify`）で
+j = 1..8・h ∈ {201..240} の族被覆を走査した。結果
+（新 witness / 被覆帯）: j=1: 57/8・j=2: 20/5・j=3: 17/7・j=4: 29/17・
+j=5: 10/4・j=6: 1/1・j=7: 6/2・j=8: 9/7。計 **149 witness・51 (h,j) 帯**。
+出力 `outputs/jfam-j{1..8}-201-240.json`。この 149 個は
+mscan240-1205z-20261226 キットの h ∈ {201..240} 完全名簿の j ≤ 8
+スライスと (h,t,b,k) 双方向完全一致（三経路一致の h ≤ 240 への拡大。
+J-COVERAGE の j=1 行は Family A h ≤ 240 被覆: 84 + 57 = 141 witness・
+27 + 8 = 35 帯）。
