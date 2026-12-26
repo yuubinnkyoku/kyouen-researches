@@ -107,6 +107,11 @@ primitivity まで含めて pre-ladder 条件がすべて除数の明示的条�
    （XOR 普遍的不在）・F ≡ 1 (mod p) は強制。13 例はすべてこの機構。
 2. 幾何ラダー失敗（classSize+y3-int・16/280）の理論（K3461
    未解決 2 と共通）。MULT-STRUCT-2 によりこれが最後の謎。
+   → K3466 で解決: LADDER-CLASS。失敗はすべてクラス過剰
+   （inClass ∈ {4,5,6}・h ≤ 9999 の 19011 候補全数検証）で
+   witness ⟺ inClass = 3。mult(h,1) = #{(W)(P)(X)} −
+   #{inClass ≠ 3} に完全還元。残るのはクラス過剰の除数論的
+   特徴付け。
 3. 多重度の非有界性（K3452 未解決 2）: MULT-STRUCT-2 で数える
    対象は明示された。ラダー失敗の下界制御が鍵。
 4. 11×11 空盤は UNKNOWN 不変・verdicts 不消費。
