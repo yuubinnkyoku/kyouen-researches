@@ -19,7 +19,7 @@
   35,904 インスタンス・ケース解析 4+8・全列挙 8,992 クラス違反 0）。
 - **artifacts**: research/experiments/gtype-0645z-20261226/（README・
   scripts/gtype.py・outputs/gtype-verify.json・MANIFEST-sha256）、
-  K3399 item、log。
+  K3404 item、log。
 - **scope**: M = 5^K q（q 素数・q ≠ 5・R-family は K 偶数かつ
   q ≡ 1 mod 12・I-family は K 奇数かつ q ≡ 5 mod 12）限定。
   K 奇数 + q ≡ 1 mod 12（E_I 奇数・M ≡ 2 mod 3）は K3354 の
@@ -27,4 +27,4 @@
   11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py
   未実施（repo checkout なし・慣例開示）。
 - **session**: 0645z fastlane 2026-12-26 compaction 継続
-  （K3397 出版に続く第7成果）。
+  （K3403 出版に続く第7成果）。項目番号は K3399 → K3404 に改番（2026-12-26 0815z・w37 round10 の K3399 先着使用との衝突解消・後着改番規約）。
