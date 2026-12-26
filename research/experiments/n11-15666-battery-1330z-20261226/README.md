@@ -57,3 +57,42 @@ closures db555d6f, 8374b9d7 and 5a7550ff).
   adoption-pending scratch. WIN(1) rows are measurement
   records; class-closure adjudication is the chain owner's
   exclusive right.
+
+## Closure (1330z, STOP_AT_WIN terminal 6/62, 2 WIN children)
+
+- P15666_SLICE_END 15:20:55Z done=6/62 elapsed=1528; runner r1
+  (maxpar 2, budget 100000s) stopped at STOP_FIRST_WIN 529373
+  15:14:26Z; 529355 and 529364 already in flight ran to
+  completion (529355 is itself a WIN; its measure appended a
+  second STOP_FIRST_WIN line to stop-first-win.txt, both
+  published); 56 keys unmeasured, moot per stop-first-win.
+- Verdicts (adoption-pending scratch, NOT consumed): 4
+  LOSS(2) @15M standard clean (494148: gate 4/4 node-exact
+  9,613,963, third A/B pair-identical 11,361,674, legal 94;
+  527680: 5,215,873 / 6,117,810, legal 90; 529352: 4,148,149 /
+  4,805,306, legal 90; 529364: 6,677,310 / 7,943,386, legal
+  106) + 2 WIN(1) @15M two-impl (529373: gate 4/4 node-exact
+  6,809,172, third A/B pair-identical 8,081,877, legal 100;
+  529355: gate 4/4 node-exact 10,487,122, third A/B
+  pair-identical 12,379,707, legal 102). 0 INDET rows.
+- CROSS-VERSION REPRODUCIBILITY RECORD: 529352's cold
+  re-measurement under the current engines reproduces the
+  34217 kit's published older-engine-build values exactly
+  (gate nodes 4,148,149, third nodes 4,805,306, ttHits
+  2,649,649, ttOv 770,007, legal 90, verdict 2) - the engine
+  changes between 2026-12-20 and now did not alter search or
+  node counts for this key.
+- merge_raw: 24 gate rows / 12 third rows; build_verdict 6
+  rows, 0 gate-vs-third mismatches, all third_pair identical.
+- Fixed audit: 4 PASS + 2 known-limit FAILs (529373 and
+  529355 WIN-gate-row; WIN-third-row - the audit's by-design
+  0-WIN-row invariant, 145020/14788 + 436506/12741 + 500383/
+  14950 + 505766/15052 + 514033/15246 precedent; manually
+  verified: node-exact 4/4, pair-identical, legal match).
+- k18cal START 14:54:05Z + END 15:22:43Z both PASS (gate
+  node-exact 2,794,769, third 3,206,199/1,825,665/ttOv
+  66,792).
+- Dual-service records: 529373 serves {15666, 30158} and
+  529355 serves {15666, 17113}; both WIN(1)s are recorded as
+  raw facts, class-closure adjudication is the chain owner's
+  alone. 11x11 empty board UNKNOWN.
