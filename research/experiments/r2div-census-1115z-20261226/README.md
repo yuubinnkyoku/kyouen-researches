@@ -277,6 +277,51 @@ P1−P2 = 389 はこれと完全一致する（独立実装による相互確認
 root-2-only 510 個**（h=2..50・K3440 SIGMA-DOMAIN の訂正値と一致）。
 全称定理（R2-PRIM 等）への影響はない。
 
+## 定理 PNEG-CENSUS（全称・手証明・K3444・SCAN-GAP の理論化）
+
+SCAN-GAP の den<0 側の解集合を全称定理化する。K3440 R2-COUNT
+（X > 0 側）の鏡像で、合わせて簡約系の解集合の完全分割
+（COMPLETE-CENSUS）が得られる。
+
+h ≥ 2 と偶数 σ（h < σ ≤ 2h−2）を固定し、g := 2h−σ（偶数・正）・
+C := hσ((σ−h)²+h²) とおく。このとき
+
+**m = hσ・root-2 積分・b > t ≥ 1・t ≡ b (mod 2)・t < σ−h を満たす
+MN-解（den<0 領域: X = gt−σh < 0）⟺ C の約数対 (X′, Y′)
+（X′Y′ = C・X′ ≡ Y′ ≡ σh (mod g)・X′ ≡ Y′ (mod 2g)・
+σh−g(σ−h) < X′ ≤ σh−g・X′ > Y′）**
+
+が一対一対応する（t = (σh−X′)/g・b = (σh−Y′)/g）。
+
+**証明**: DIV-CENSUS と同じ完成平方 ((2h−σ)t−σh)((2h−σ)b−σh) = C で
+X = gt−σh = −X′・Y = gb−σh = −Y′ と置く。領域 t < σ−h では
+分子 hσ(t+h−σ) < 0 と b > 0 より X < 0（den<0）で、X·Y = C > 0 より
+Y < 0、すなわち X′, Y′ > 0。条件の翻訳:
+t 整数 ⟺ X′ ≡ σh (mod g)・b 整数 ⟺ Y′ ≡ σh (mod g)・
+t ≡ b (mod 2) ⟺ X′ ≡ Y′ (mod 2g)・t ≥ 1 ⟺ X′ ≤ σh−g・
+t < σ−h（b > 0）⟺ X′ > σh−g(σ−h)・b > t ⟺ Y′ < X′。
+b ≥ 1 は自動（Y′ < X′ ≤ σh−g）。逆方向は DIV-CENSUS と同様に
+恒等式から (C)・MN 系・n = 2htb/σ の正整数性（σ | 2htb は (C) の
+mod σ 読みで自動）・root-2 積分（σ 偶数・t ≡ b）が復元される。∎
+
+**系 COMPLETE-CENSUS（全称）**: 偶数 σ ∈ [2, 2h−2] に対し、簡約系の
+正整数解（b > t ≥ 1・t ≡ b mod 2・root-2 積分）は
+(a) X > 0 側 = K3440 R2-COUNT の約数対（正準 t > h を含む。
+σ < h では t ≤ h の非正準解も混入し得る）と
+(b) X < 0 側 = PNEG-CENSUS の約数対（σ > h でのみ非空）の
+直和で完全に尽くされる。σ ≤ h では X < 0 ⟹ b < 0 で解なし・
+σ > h では t > h ⟹ X > 0（pole > h）なので正準解はすべて (a) 側。
+
+**有限観測（pnegcensus）**: 候補窓（√C < X′ ≤ σh−g・
+X′ > σh−g(σ−h)）は (h,σ) の 99.2%（62,001/62,475・h ≤ 500）で
+非空だが、X′ | C と合同条件を通過するのは 6.67 億候補中 312 個
+（h ≤ 500）・10.7 億候補中 1,079 個（h ≤ 1000）。
+稀少性は窓の空ではなく合同・整除条件にある。t,b は同奇偶
+（312/312・1,079/1,079・うち両奇 25 個・h ≤ 500）。170/312（h ≤ 500）・
+570/1,079（h ≤ 1000）は root-1 も積分。g の最小値は 10（h ≤ 500）。
+独立実装（約数窓 census と t-走査 scan）が h ≤ 500・h ≤ 1000 で
+集合完全一致（miss 0・extra 0・全行 BigInt 検証）。
+
 ## 機械検証（すべて決定的・byte-identical 再現）
 
 1. **L1 除数 census**: P1（scan と同母集団）= 3,266 件で
@@ -306,6 +351,10 @@ root-2-only 510 個**（h=2..50・K3440 SIGMA-DOMAIN の訂正値と一致）。
 8. **スケーリング**: DESCENT（g² | m, n・core MN）15,159/15,159・
    ASCENT-PRIM（g | kx）15,159/15,159（root-2 側・h=2..120）。
 9. **決定性**: 全出力 2 回実行で byte-identical（壁時計フィールドなし）。
+10. **PNEG-CENSUS（pnegcensus.js）**: 約数窓 census と独立 t-走査が
+    h ≤ 500（312 = 312・miss 0・extra 0）・h ≤ 1000（1,079 = 1,079）で
+    集合完全一致。全行 BigInt で MN 系・root-2 積分を再検証。
+    r2div.js の censusNeg（Pneg 掃引）とも 312 行完全一致。
 
 ## 再現
 
@@ -318,9 +367,12 @@ node scripts/mscan-xcheck.js /tmp/witset-2-120.json \
   <K3432-kit>/outputs/mscan-4-60.json \
   <K3432-kit>/outputs/mscan-61-90.json \
   <K3432-kit>/outputs/mscan-91-120.json > outputs/mscan-xcheck-4-120.json
+node scripts/pnegcensus.js 2 500 dump > outputs/pnegcensus-2-500.json
+node scripts/pnegcensus.js 2 1000 > outputs/pnegcensus-2-1000.json
 ```
 
 - r2div.js 2 120: 約 34 秒（L1 除数 census + L2 厳密 σ-走査 + L3 m-走査 + 全チェック）。
+- pnegcensus.js 2 1000: 約 2 分（10.7 億候補の窓走査込み・決定的）。
 - K3432 kit（research/experiments/dmin-mnscan-1015z-20261226/outputs/）の
   mscan 出力は参照のみ（本キットに複製なし・K3434 と同じ規約）。
 - witset-2-120.json（160KB・6,497 witness 行）は witdump モードで
@@ -329,7 +381,8 @@ node scripts/mscan-xcheck.js /tmp/witset-2-120.json \
 ## エピステミック区分
 
 - **全称定理（手証明・本キット独自）**: ACCEPT-AUTO・Y3-POS・
-  GCD-REFINE・DESCENT・INT-ASCENT・ASCENT-PRIM・M-H2-EXACT。
+  GCD-REFINE・DESCENT・INT-ASCENT・ASCENT-PRIM・M-H2-EXACT・
+  PNEG-CENSUS・COMPLETE-CENSUS。
   いずれも初等（合同・gcd・有理根定理・不等式）で CASEB-EMPTY に依存しない。
 - **独立再発見（出版済み・新規主張なし）**: DIV-CENSUS（= K3440
   R2-COUNT）・M-H2-COUNT（= K3439・同値形 M-H2-COUNT-ALT）。
@@ -347,9 +400,10 @@ node scripts/mscan-xcheck.js /tmp/witset-2-120.json \
 
 ## open questions（次課題）
 
-1. **Pneg（den<0 側）の理論化**: t < σ−h < h 領域の解 312 個
-   （h ≤ 500）は幾何学的には正準配置の外だが、MN 系としては本物。
-   個数の漸近・h の特徴付け（h が 3 の倍数・奇数を多く含む観測）は未解析。
+1. **Pneg（den<0 側）の個数理論**: PNEG-CENSUS（K3444）で解集合は
+   (h,σ) ごとの約数対の有限列挙に落ちたが、個数 N⁻(h,σ) の閉形式・
+   漸近は未解決。稀少性の源泉は合同・整除条件（窓は 99.2% で非空・
+   候補の通過率 ~5×10⁻⁷）。g ≥ 10（h ≤ 500）の理論的説明も未解決。
 2. **gcd(tb,h) = h の普遍性**: root-2 積分解の 94.7%（h=2..120・P2 で
    16,284/17,201）が gcd(tb,h) = h ちょうど。GCD-REFINE の s = 1
    （m = h²/d）が支配的である理由の理論化は未解決。
@@ -365,5 +419,6 @@ node scripts/mscan-xcheck.js /tmp/witset-2-120.json \
 
 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
 repo checkout なしのため未実施（次回統合時に実施）。
-K 番号は push 時点の最新 main と照合して決定（仮番号 K3443・
-K3439-K3442 は 1050z セッションが使用済みを確認済み）。
+K 番号は push 時点の最新 main と照合して決定（K3439-K3442 は
+1050z セッションが使用済みを確認済み・本キットは K3443 と
+PNEG-CENSUS 部分の K3444 の 2 項目）。
