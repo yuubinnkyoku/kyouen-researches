@@ -93,3 +93,25 @@ Same n11 lane protocol as the 10502/11038/12225/12741/14497/14693/
   build_verdict -> fixed audit (WIN keys WIN-flags only) ->
   closure docs (10583 full-LOSS closure template or 10502/14497/
   14788 STOP_AT_WIN template).
+
+## Closure (1330z, STOP_AT_WIN terminal 4/62)
+
+- P14950_SLICE_END 13:53:08Z done=4/62 elapsed=643; runner r1
+  (maxpar 2, budget 100000s) stopped at STOP_FIRST_WIN 500383
+  13:48:17Z; 501056/501081 already in flight ran to completion;
+  58 keys unmeasured, moot per stop-first-win.
+- Verdicts (adoption-pending scratch, NOT consumed): 3 LOSS(2)
+  @15M standard clean (493545 / 501056 / 501081) + 500383
+  WIN(1) @15M two-impl (gate 4/4 node-exact 5,592,677, third
+  A/B pair-identical 6,576,564, legal 86=86). 0 INDET rows.
+- merge_raw: 16 gate rows / 8 third rows; build_verdict 4 rows,
+  0 gate-vs-third mismatches, all third_pair identical.
+- Fixed audit: 3 PASS + 1 known-limit FAIL (500383
+  WIN-gate-row; WIN-third-row - the audit's by-design 0-WIN-row
+  invariant, 145020/14788 and 436506/12741 precedent; manually
+  verified: node-exact 4/4, pair-identical, legal match).
+- k18cal START 13:41:28Z + END 13:55:12Z both PASS (gate
+  node-exact 2,794,769, third 3,206,199/1,825,665/ttOv 66,792).
+- Dual-service record: 500383 serves {14950, 34796}; the WIN(1)
+  is recorded as raw fact, class-closure adjudication is the
+  chain owner's alone. 11x11 empty board UNKNOWN.
