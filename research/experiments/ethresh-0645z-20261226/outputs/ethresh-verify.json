@@ -1,0 +1,39 @@
+{
+ "mode": "verify",
+ "theorem": "K63-ETHRESH",
+ "checks": [
+  {
+   "name": "E1/E2/E3 symbolic identity (K<=16, all j, units, both bases)",
+   "ok": true,
+   "detail": "1216 cases, 0 bad {}"
+  },
+  {
+   "name": "E4: 5^K q never a square for prime q != 5 (q<3000, K<=16)",
+   "ok": true,
+   "detail": "211 primes x 16 K, 0 bad"
+  },
+  {
+   "name": "E5: published thresholds are pi5^m coefficient ratios (K3348 3/4, K3349 2/1+2/11+38/41, K3395 7/24)",
+   "ok": true,
+   "detail": "5 thresholds, 0 bad"
+  },
+  {
+   "name": "E6a: K=4 grounding (q=37,61,193,349,577,1321) eps0 matches the pi5^4-ratio threshold rule of K3395",
+   "ok": true,
+   "detail": "6 instances, 0 bad"
+  },
+  {
+   "name": "E6: all 12 published K3349 free forms are +-(Aa-Bb)/+-(Ab+Ba) of the orbit base with pi5^m ratio, m=|5-2j|",
+   "ok": true,
+   "detail": "12 forms, 0 bad"
+  },
+  {
+   "name": "E7: K=6 threshold prediction pi5^6 = -117+44i (ratio 44:117, m=6)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "all_ok": true,
+ "kmax": 16,
+ "n_identity_cases": 1216
+}
