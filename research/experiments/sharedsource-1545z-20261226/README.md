@@ -3,6 +3,8 @@
 - 日時: 2026-12-26 1545Z（fastlane セッション・K3470）+
   **1630Z 追加**: Q-PARAM / NO-QQ / 系 6.1 (r₁r₂ ≥ 4) / 定理 8
   （R ≥ 4R(Q) 危険ケース完全分類）と qparam-check.js・qparam-eq.js。
+  **1730Z 追加**: AB-DICHOTOMY / GAUSS-PAIR / D3x11-STRUCTURE
+  （K3471・shared 素数のガウス素ペアリング）と gausspair-check.js。
 - 前段: K3469（RICHNESS-FLOOR）。本 kit は K3469 未解決 (1)
   shared-split での R ≥ 16 に直接攻撃する。
 - 入力: 出版済み richfloor-1500z-20261226/scripts/ の
@@ -127,6 +129,50 @@ census が空なら R ≥ 4R(Q) が従う。qparam-check.js を
   13 件すべて r₁ 合成数 ∨ B ≥ 2 で安全（境界例 h = 227011 は
   B = 2 ちょうど、h = 190511 は u = 5¹¹·525001 の巨大 boost 型）。
 
+## 1730Z 追加結果（証明は K3471 本文）
+
+13. **AB-DICHOTOMY（全称・証明済み）**: shared 素数 p | g は
+    二つの二平方和表現 M = A₁²+(2hy₁)² = B₁²+(2hy₂)²
+    （A₁ = tb+h², B₁ = tb−h², y₁ = (b−t)/2, y₂ = (t+b)/2）の
+    実部をちょうど一方のみ割る: **p | t−b ⟹ p | A₁ ∧ p ∤ B₁**、
+    **p | t+b ⟹ p | B₁ ∧ p ∤ A₁**（y 側も同期: p | y₁ xor p | y₂）。
+    W-source は t−b 側固定なので **p | A₁, p ∤ B₁**。
+14. **GAUSS-PAIR（全称・証明済み・v_p(u) = v_p(v) = 1）**:
+    p = ππ̄ と分解し π | t+hi に向きを定めると、
+    **p | t−b なら π | b+hi が強制**（cross の π | b−hi は
+    p | A₁ ∧ p | y₁ と矛盾して全称的に不可能）——same-side
+    ペアリング。よって π² | B₁+2hy₂i で A₁+2hy₁i = p·w
+    （w は p と Z[i] で互い素）。**p | t+b なら逆に π | b−hi が
+    強制**（cross）で π² | A₁+2hy₁i、B₁+2hy₂i = p·w'。
+15. **D3x11-STRUCTURE（全称・証明済み）**: 危険シナリオ D3x11
+    （単一 shared 新素数 q・v_q(M) = 2・B < 4/3）は
+    α = (t+hi)/π, β = (b+hi)/π の系に完全還元される:
+    Norm(α) = u/q = d·s₀・Norm(β) = v/q = (Q/d)·s₁ がともに
+    Q-smooth、α−β = π̄·m（m = (t−b)/q ≠ 0）、π² | B₁+2hy₂i。
+    K3470 未解決 (1)(iii) の排除対象はこの S-unit 型構成の非存在に純化。
+
+## gausspair census（gausspair-check.js、h ≤ 299999・1146855 候補）
+
+BigInt 厳密ガウス整数演算（Cornacchia・π | x+yi ⟺ p | xa+yc ∧ p | ya−xc・
+π² | z ⟺ p² | z·π̄² 両成分・α·π = t+hi・Norm(α) = u/p・α−β = π̄m の恒等式）:
+
+| HMIN–HMAX | 候補 | shared | 素数inst | (1,1)inst | viol/gviol | 出力 |
+|---|---|---|---|---|---|---|
+| 3–99999 | 312176 | 93089 | 101050 | 71988 | {}/{} | gp-99999.json |
+| 100003–199999 | 396007 | 117241 | 127430 | 91463 | {}/{} | gp-199999.json |
+| 200003–299999 | 438672 | 129289 | 140350 | 102243 | {}/{} | gp-299999.json |
+| 計 | 1146855 | 339619 | 368830 | 265694 | {}/{} | （全チェック違反 0） |
+
+- shared-coverage（g の素因数 ⊆ primes(Q) ∪ primes(W) の候補ごと検証）・
+  EXACT-ONE-OF・p ∤ h・p ∤ k・W-source ⟹ t−b・t+b ⟹ Q: 違反 0。
+- AB-DICHOTOMY 368830 inst（t−b 側 167533 = Q-t−b 102401 + W-t−b 65132・
+  t+b 側 201297）違反 0。GAUSS-PAIR 265694 inst
+  （same-side 強制 121893・cross 強制 143801・W-source 49060）違反 0。
+- **h ≤ 99999 の計数は K3469 census と完全一致**（3 実装目の独立一致）。
+- 代表例: h=67, F=442, p=5（W-source）: α = 163−48i, β = 547−240i,
+  m = −192。h=4059, F=332978（Q = 5741² 帯唯一の候補・shared 5741）:
+  m = −12（全 (1,1) t−b inst で最小 |m|）。
+
 ## 検証チャンク（sharedsource-check.js HMIN HMAX OUT）
 
 | HMIN–HMAX | 候補 | 失敗 | shared | minR(shared) | viol | 出力 |
@@ -156,6 +202,9 @@ node scripts/qparam-check.js 200003 299999 outputs/qp-299999.json
 node scripts/qparam-eq.js 3 99999 outputs/qe-99999.json
 node scripts/qparam-eq.js 100003 199999 outputs/qe-199999.json
 node scripts/qparam-eq.js 200003 299999 outputs/qe-299999.json
+node scripts/gausspair-check.js 3 99999 outputs/gp-99999.json
+node scripts/gausspair-check.js 100003 199999 outputs/gp-199999.json
+node scripts/gausspair-check.js 200003 299999 outputs/gp-299999.json
 ```
 
 ## ファイル
@@ -170,6 +219,9 @@ node scripts/qparam-eq.js 200003 299999 outputs/qe-299999.json
   q₀/q₁ Q-smooth・危険クラス D1/D2u/D2v/D3x02/D3x11 の census）
 - `scripts/qparam-eq.js` — 1630Z 追加（window 外を含む全約数での
   q₀ = q₁ Diophantine 方程式の census）
+- `scripts/gausspair-check.js` — 1730Z 追加（AB-DICHOTOMY・GAUSS-PAIR・
+  D3x11-STRUCTURE の機械検証: Cornacchia・厳密ガウス整数演算・
+  shared-coverage・α/β/m 恒等式）
 - `scripts/conic-class.js` / `scripts/lib-extra.js` /
   `scripts/ksmall-lib.js` — richfloor-1500z kit から無変更転用
   （blob sha1 照合済）
@@ -180,6 +232,9 @@ node scripts/qparam-eq.js 200003 299999 outputs/qe-299999.json
   `outputs/qp-299999.json` / `outputs/qe-99999.json` /
   `outputs/qe-199999.json` / `outputs/qe-299999.json` —
   1630Z 追加 + 1700Z 範囲拡張（qparam census・全約数 q₀ = q₁ census）
+- `outputs/gp-99999.json` / `outputs/gp-199999.json` /
+  `outputs/gp-299999.json` — 1730Z 追加（gausspair census・
+  代表例 α/β/m・min |m| 記録）
 - `MANIFEST-sha256` — 全ファイルの sha256（MANIFEST 自身を除く）
 
 ## スコープと注意
@@ -187,6 +242,8 @@ node scripts/qparam-eq.js 200003 299999 outputs/qe-299999.json
 - BAND-EQ / Q-DIV-M / R-GE-2RQ / RQ-GE-3 / SHARED-SOURCE /
   EXACT-ONE-OF / W-COROLLARY / Q-PARAM / NO-QQ / R12-GE-4 /
   R-GE-4RQ-REDUCTION は**全称・初等証明付き**（K3470 本文）。
+  AB-DICHOTOMY / GAUSS-PAIR / D3x11-STRUCTURE も**全称・初等証明付き**
+  （K3471 本文）。
   機械検証は証明の転写ミスに対する独立検証であり、有限計算を
   全称の根拠にはしていない。
 - R ≥ 4R(Q)・v-new・boost 端のみ・R(Q) 分布は h ≤ 99999 全数による
@@ -194,3 +251,4 @@ node scripts/qparam-eq.js 200003 299999 outputs/qe-299999.json
   系として全称証明済み。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
   repo checkout なしのため未実施（慣例開示）。
+

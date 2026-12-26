@@ -145,3 +145,55 @@ classPointsConic・factorBig を転用）で h ≡ 3 mod 4, h ≤ 99999 の
   拡張は安価にできるので予想の記録前に広げておくべきだった。
 
 11×11 空盤は UNKNOWN 不変・verdicts 不消費。
+
+## 1730Z 追加: AB-DICHOTOMY / GAUSS-PAIR（K3471・D3x11 の構造定理）
+
+### 発見経緯
+
+1. NO-QQ の証明で使った二平方和表示 M = A₁²+(2hy₁)² = B₁²+(2hy₂)²
+   （A₁ = tb+h², B₁ = tb−h², y₁ = (b−t)/2, y₂ = (t+b)/2）を
+   shared 素数一般に適用してみた。p | g ⟹ v_p(M) ≥ 2 と
+   EXACT-ONE-OF（p | y₁ xor p | y₂）を組み合わせると、
+   A₁² = M−(2hy₁)² と B₁² = M−(2hy₂)² の付値比較で
+   **p | A₁ と p | B₁ の厳密 xor**（AB-DICHOTOMY）が直ちに出た。
+   W-source は t−b 側固定なので常に p | A₁ 側。
+2. D3x11（単一 shared 新素数）を Z[i] で分解すると p = ππ̄ の
+   どちらのガウス素数が t±hi・b±hi を割るかが問題になる。
+   v_p(u) = v_p(v) = 1 と gcd(t+hi, t−hi) = 1（u 奇・gcd(t,h) = 1）
+   から π, π̄ の exactly one が t+hi を 1 回割る。ここで
+   cross（π | t+hi ∧ π | b−hi）を仮定すると
+   v_π̄((t+hi)(b−hi)) = 0 となり、AB-DICHOTOMY の p | A₁ ∧ p | y₁
+   （= π̄ | A₁+2hy₁i）と矛盾 — **cross は全称的に不可能**。
+   t+b 側は逆に same-side が不可能で cross 強制。完全に対称。
+3. これで D3x11 は α = (t+hi)/π, β = (b+hi)/π（Norm(α) = u/q,
+   Norm(β) = v/q）の系に落ちる: α−β = π̄·m（m = (t−b)/q）、
+   π² | B₁+2hy₂i、A₁+2hy₁i = q·αβ̄（αβ̄ は q と互い素）。
+   **D3x11 ⟺ Q-smooth ノルムの α, β ≠ α+π̄m 型構成** —
+   S-unit 型問題に純化（K3470 未解決 (1)(iii) の最初の構造定理）。
+4. 検証器 gausspair-check.js を新規作成（Cornacchia で π を構成し
+   BigInt 厳密ガウス演算で π | z ⟺ p | 成分・π² | z ⟺ p² | z·π̄²
+   成分・α·π = t+hi・Norm(α) = u/p・α−β = π̄m を全部検証）。
+   h ≤ 299999・1146855 候補: shared 339619・素数 inst 368830・
+   (1,1) inst 265694 すべて違反 0。h ≤ 99999 の計数は K3469 census
+   と完全一致（3 実装目の独立一致）。
+5. 副産物: h = 4059（Q = 5741² 帯の唯一の候補）の shared 5741 は
+   Q-source t−b 側で m = −12（全 (1,1) t−b inst で最小 |m|）。
+   Q = p² 帯の解剖データとして未解決 (2) に接続。
+
+### 判断・失敗メモ
+
+- D3x11 の完全排除には至らず。q | W の合同系は自動充足される
+  （既知）上に、Q-smooth ノルムの非存在は S-unit 型で初等手法の
+  範囲外。ただし「cross 構成の全称的不可能性」は D3x11 の探索空間
+  を半分に割ったことと同じ意味を持つ。
+- 高付値版（v_p(u) = v_p(v) ≥ 2、例 h = 119 の g = 13²）の
+  ペアリングは π の配分 (a,0) vs (a−1,1) が自明でなく未解決化。
+
+### 成果
+
+- K3471 AB-DICHOTOMY / GAUSS-PAIR / D3x11-STRUCTURE
+  （全称・手証明 + 1146855 候補の機械検証・違反 0）。
+- kit に gausspair-check.js・gp-99999/199999/299999.json を追加。
+- K3470 未解決 (1)(iii) に構造的還元を明記。
+
+11×11 空盤は UNKNOWN 不変・verdicts 不消費。
