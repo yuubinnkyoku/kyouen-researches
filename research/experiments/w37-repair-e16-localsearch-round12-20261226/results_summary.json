@@ -1,0 +1,391 @@
+{
+ "task": "task-52 round12 repair of E16 near-halves by local search over all 400 W(3,7) lines",
+ "status": "NO NEW 2-COVER ORBIT/PROFILE FOUND. All 186 distinct repaired valid 2-covers have a known profile (H_A/H_B/Y0_type) and every one is an Sp-transport of the reconstructed known1428 pseudo-involution family (random transvection walk hit).",
+ "inputs": {
+  "r9_E16": 10,
+  "gen2_E16": 146,
+  "gen2_E16_NEW_ONLY": 77,
+  "gen2_E16_round9_profile_match": 69,
+  "total_candidates": 156,
+  "verification": "all H0 100 distinct lines in C, loads{1:16,2:368,3:16}, P=32,D=32,E_pos=16; C valid m4 cover loads{4:400}"
+ },
+ "energy": {
+  "definition": "P=sum_p(load_p-2)^2 on fixed |S|=100; P=2*I-800 with I=sum_p C(load_p,2); P=0 iff valid 2-cover",
+  "H0_P": 32,
+  "H0_D": 32,
+  "H0_E_pos": 16,
+  "landscape": "H0 is strict single-swap local minimum for all 156 candidates: best dP=+8 with 288 ties; no improving single swap. Greedy steepest descent terminates at P=32 with 0 steps."
+ },
+ "method": {
+  "engine": "scratch/repair-e16-localsearch-round12/repair_ls.c; full-neighbourhood tabu search on I with O(1) incremental swap delta, fixed |S|=100 over all 400 lines, 16 OpenMP threads",
+  "move": "remove selected line a, add unselected line b; P=sum(load-2)^2; I=(P+800)/2",
+  "pilot": {
+   "candidates": 8,
+   "restarts": 2,
+   "secs_per_task": 25,
+   "tenures": [
+    8,
+    12,
+    16,
+    20
+   ],
+   "stag_iters": 5000000,
+   "perturbs": [
+    0,
+    8
+   ],
+   "seed": 20261226,
+   "threads": 16,
+   "wall_s": 25.54,
+   "tasks": 16,
+   "found_tasks": 8,
+   "distinct_valid2covers": 8
+  },
+  "mass1": {
+   "candidates": 156,
+   "restarts": 2,
+   "secs_per_task": 20,
+   "tenures": [
+    8,
+    12,
+    16,
+    20
+   ],
+   "stag_iters": 5000000,
+   "perturbs": [
+    0,
+    8
+   ],
+   "seed": 2026122701,
+   "threads": 16,
+   "wall_s": 268.32,
+   "tasks": 312,
+   "found_tasks": 178,
+   "distinct_valid2covers": 178
+  },
+  "total": {
+   "tasks": 328,
+   "found_tasks": 186,
+   "candidates": 156,
+   "distinct_valid2covers": 186,
+   "pilot_mass_mask_overlap": 0
+  },
+  "mass1_by_run": {
+   "run0_found": 95,
+   "run1_found": 83
+  },
+  "mass1_nonfound_bestP_hist": {
+   "14": 22,
+   "24": 102,
+   "32": 10
+  },
+  "mass1_found_iters": {
+   "min": 234,
+   "median": 55106.0,
+   "max": 160840
+  },
+  "found_elapsed_s": {
+   "pilot_min": 0.131,
+   "pilot_max": 21.761,
+   "mass_min": 0.027,
+   "mass_max": 19.844
+  },
+  "candidates_with_ge1_hit": 134
+ },
+ "by_candidate_group": {
+  "r9": {
+   "candidates": 10,
+   "candidates_with_ge1_valid2cover": 8,
+   "found_tasks_mass1": 12,
+   "distinct_valid2covers_from_group": 12,
+   "candidates_no_hit": [
+    "r9_622",
+    "r9_77"
+   ]
+  },
+  "gen2_NEW_ONLY": {
+   "candidates": 77,
+   "candidates_with_ge1_valid2cover": 67,
+   "found_tasks_mass1": 89,
+   "distinct_valid2covers_from_group": 97,
+   "candidates_no_hit": [
+    "gen2_10139",
+    "gen2_1633",
+    "gen2_2891",
+    "gen2_4356",
+    "gen2_5078",
+    "gen2_5307",
+    "gen2_5521",
+    "gen2_7666",
+    "gen2_8273",
+    "gen2_9266"
+   ]
+  },
+  "gen2_round9_profile_match_class37": {
+   "candidates": 69,
+   "candidates_with_ge1_valid2cover": 59,
+   "found_tasks_mass1": 77,
+   "distinct_valid2covers_from_group": 77,
+   "candidates_no_hit": [
+    "gen2_1728",
+    "gen2_198",
+    "gen2_3550",
+    "gen2_3704",
+    "gen2_4598",
+    "gen2_5993",
+    "gen2_6082",
+    "gen2_7075",
+    "gen2_7924",
+    "gen2_9936"
+   ]
+  }
+ },
+ "verification": {
+  "all_records": 186,
+  "distinct_masks": 186,
+  "valid_2cover_all": true,
+  "loads_all": "{2:400}",
+  "distinct_lines": 100,
+  "line_graph": "8-regular, 400 edges (degree 8 on all 100 vertices)"
+ },
+ "profiles": {
+  "known_profiles": {
+   "H_A": {
+    "0": 2356,
+    "1": 1664,
+    "2": 456,
+    "3": 72,
+    "4": 2
+   },
+   "H_B": {
+    "0": 2296,
+    "1": 1744,
+    "2": 476,
+    "3": 32,
+    "4": 2
+   },
+   "Y0_type": {
+    "0": 2422,
+    "1": 1592,
+    "2": 416,
+    "3": 104,
+    "4": 16
+   }
+  },
+  "counts": {
+   "H_A": 136,
+   "H_B": 30,
+   "Y0_type": 20,
+   "other_or_new": 0
+  },
+  "by_profile": {
+   "H_A": {
+    "n": 136,
+    "overlapY0_min": 13,
+    "overlapY0_max": 40,
+    "overlapY0_hist": {
+     "13": 1,
+     "14": 2,
+     "15": 2,
+     "16": 3,
+     "17": 2,
+     "18": 4,
+     "19": 6,
+     "20": 7,
+     "21": 7,
+     "22": 7,
+     "23": 7,
+     "24": 7,
+     "25": 11,
+     "26": 13,
+     "27": 10,
+     "28": 6,
+     "29": 8,
+     "30": 7,
+     "31": 4,
+     "32": 10,
+     "33": 3,
+     "34": 1,
+     "35": 5,
+     "38": 1,
+     "39": 1,
+     "40": 1
+    },
+    "overlap_C_min": 31,
+    "overlap_C_max": 64,
+    "added_outside_C_min": 36,
+    "added_outside_C_max": 69,
+    "overlap_H0_min": 12,
+    "overlap_H0_max": 39,
+    "sp_hit_step_min": 1766,
+    "sp_hit_step_median": 94659.0,
+    "sp_hit_step_max": 827518,
+    "direct_in_known1428": 0
+   },
+   "H_B": {
+    "n": 30,
+    "overlapY0_min": 14,
+    "overlapY0_max": 38,
+    "overlapY0_hist": {
+     "14": 1,
+     "18": 1,
+     "19": 1,
+     "20": 1,
+     "22": 1,
+     "23": 3,
+     "24": 3,
+     "25": 3,
+     "26": 5,
+     "27": 3,
+     "29": 3,
+     "30": 1,
+     "33": 1,
+     "34": 2,
+     "38": 1
+    },
+    "overlap_C_min": 34,
+    "overlap_C_max": 63,
+    "added_outside_C_min": 37,
+    "added_outside_C_max": 66,
+    "overlap_H0_min": 14,
+    "overlap_H0_max": 39,
+    "sp_hit_step_min": 47,
+    "sp_hit_step_median": 26975.5,
+    "sp_hit_step_max": 168167,
+    "direct_in_known1428": 0
+   },
+   "Y0_type": {
+    "n": 20,
+    "overlapY0_min": 16,
+    "overlapY0_max": 40,
+    "overlapY0_hist": {
+     "16": 1,
+     "17": 1,
+     "18": 1,
+     "21": 3,
+     "23": 3,
+     "25": 2,
+     "26": 2,
+     "28": 1,
+     "29": 1,
+     "30": 2,
+     "35": 2,
+     "40": 1
+    },
+    "overlap_C_min": 41,
+    "overlap_C_max": 75,
+    "added_outside_C_min": 25,
+    "added_outside_C_max": 59,
+    "overlap_H0_min": 16,
+    "overlap_H0_max": 41,
+    "sp_hit_step_min": 2804,
+    "sp_hit_step_median": 15057.5,
+    "sp_hit_step_max": 189885,
+    "direct_in_known1428": 0
+   }
+  },
+  "overall": {
+   "overlapY0_min": 13,
+   "overlapY0_max": 40,
+   "overlapY0_le3": 0,
+   "overlapY0_eq0": 0,
+   "overlap_Y0_direct": 0
+  },
+  "mass_only_178_version": {
+   "H_A": 132,
+   "H_B": 27,
+   "Y0_type": 19,
+   "note": "mass1 alone (178 distinct); orbit_membership.json was briefly this version when root inspected; final includes 8 distinct pilot covers."
+  }
+ },
+ "orbit_membership": {
+  "known1428_reconstruction": {
+   "source": "tracked w37-disjoint-2cover-trivial-stabilizer-20261226/output/pseudo_full_240.log expanded with tracked quotient.model_for(B_pseudo); path-adapted copy reconstruct_known1428.py",
+   "n": 1428,
+   "unique": 1428,
+   "all_verified": true,
+   "ordering_identical": true,
+   "profile_label_counts": {
+    "H_B": 428,
+    "Y0_type": 414,
+    "H_A": 586
+   },
+   "overlapY0_hist": {
+    "9": 2,
+    "10": 3,
+    "11": 4,
+    "12": 4,
+    "13": 13,
+    "14": 21,
+    "15": 26,
+    "16": 31,
+    "17": 43,
+    "18": 60,
+    "19": 72,
+    "20": 100,
+    "21": 73,
+    "22": 86,
+    "23": 95,
+    "24": 91,
+    "25": 90,
+    "26": 97,
+    "27": 72,
+    "28": 83,
+    "29": 66,
+    "30": 61,
+    "31": 38,
+    "32": 43,
+    "33": 37,
+    "34": 20,
+    "35": 24,
+    "36": 16,
+    "37": 16,
+    "38": 12,
+    "39": 10,
+    "40": 6,
+    "41": 3,
+    "42": 4,
+    "43": 4,
+    "44": 1,
+    "45": 1
+   }
+  },
+  "direct_membership": {
+   "in_known1428": 0,
+   "of": 186
+  },
+  "sp_random_walk": {
+   "method": "spwalk.c: random product of symplectic transvections (uniform over 2400 T_{v,t}) applied to each cover; exact 400-bit membership test against known1428 hash table; verified transvection table built by tracked orbit_search.build_orbit_tools()",
+   "seed": 20261227,
+   "steps_budget_per_cover": 2000000,
+   "threads": 16,
+   "hits": 186,
+   "of": 186,
+   "no_hit": 0,
+   "hit_step_min": 47,
+   "hit_step_p10": 9312,
+   "hit_step_median": 68301.5,
+   "hit_step_p90": 236426,
+   "hit_step_max": 827518,
+   "hits_le_100k": 118,
+   "hits_gt_500k": 2,
+   "final_masks_verified_in_known1428": 186,
+   "negative_controls": {
+    "random_noncover_100_line_sets": 12,
+    "steps": 2000000,
+    "hits": 0
+   }
+  },
+  "conclusion": "Each repaired cover H satisfies g(H)=K for some symplectic transvection product g and K in known1428 (1428 B_pseudo-invariant covers). Hence H lies in the Sp-orbit family of the known pseudo-involution covers: existing, not a new orbit. H is invariant under the conjugate g^-1 B_pseudo g, so its stabilizer is nontrivial and H is not asymmetric."
+ },
+ "limits": [
+  "Bounded heuristic search; no exhaustive claim over all 2-covers or all repairs.",
+  "Tabu runs were short (<=20s; median found at ~55k iterations); 134/156 candidates had at least one hit across pilot+mass, 22 had none in these runs (some nonfound best P were 14/24/32).",
+  "No new-profile cover, no asymmetric cover, no Y0 overlap <=3, no Y0-disjoint cover; all 186 found covers are known-orbit transports with overlapY0 13..40 and 25..69 lines changed from source cover C (overlap H0 12..41).",
+  "Sp-walk hit is positive evidence of existing orbit; no-hit would not have proven new."
+ ],
+ "artifacts": {
+  "found_witnesses": "all_found.json (186 records cid,run,source,iters,elapsed,H); validated_covers.json (enriched with profile, overlaps, mask_hex); orbit_membership.json (186 unique covers with sp_hit_step)"
+ },
+ "tracked_files_edited": 0
+}

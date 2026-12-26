@@ -1,0 +1,42 @@
+sample: 36 masks = one per (round11 class, C Aut order); procs=12 cap=64
+[ 1/36] cls 0 idx  0 order C= 1 Py= 1 nodes Py=201/201 agree=True/True t=1.19+3.15s
+[ 2/36] cls 4 idx 34 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.19+3.33s
+[ 3/36] cls 3 idx 19 order C= 4 Py= 4 nodes Py=201/201 agree=True/True t=1.28+3.31s
+[ 4/36] cls 1 idx  4 order C= 1 Py= 1 nodes Py=201/201 agree=True/True t=1.24+3.41s
+[ 5/36] cls 7 idx 92 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.10+3.22s
+[ 6/36] cls 2 idx 35 order C= 4 Py= 4 nodes Py=201/201 agree=True/True t=1.32+3.36s
+[ 7/36] cls10 idx 58 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=0.98+3.34s
+[ 8/36] cls 9 idx 26 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.01+3.37s
+[ 9/36] cls11 idx 59 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=0.96+3.27s
+[10/36] cls 6 idx  2 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.15+3.49s
+[11/36] cls 8 idx 75 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.09+3.47s
+[12/36] cls 5 idx129 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.20+3.69s
+[13/36] cls20 idx100 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=0.97+3.12s
+[14/36] cls16 idx132 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.00+3.30s
+[15/36] cls17 idx 14 order C= 1 Py= 1 nodes Py=201/201 agree=True/True t=1.07+3.23s
+[16/36] cls19 idx 33 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=0.98+3.27s
+[17/36] cls12 idx 23 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.48+3.29s
+[18/36] cls18 idx184 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.12+3.24s
+[19/36] cls13 idx150 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.25+3.54s
+[20/36] cls22 idx 54 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.21+3.33s
+[21/36] cls23 idx174 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.15+3.48s
+[22/36] cls21 idx 21 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.23+3.64s
+[23/36] cls15 idx168 order C= 1 Py= 1 nodes Py=201/201 agree=True/True t=0.97+4.11s
+[24/36] cls14 idx 32 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.08+4.07s
+[25/36] cls24 idx190 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.14+3.39s
+[26/36] cls26 idx180 order C= 1 Py= 1 nodes Py=201/201 agree=True/True t=1.18+3.35s
+[27/36] cls31 idx208 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.13+3.11s
+[28/36] cls25 idx217 order C= 4 Py= 4 nodes Py=201/201 agree=True/True t=1.13+3.62s
+[29/36] cls32 idx 27 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.09+3.13s
+[30/36] cls29 idx 45 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.32+3.47s
+[31/36] cls30 idx111 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.19+3.37s
+[32/36] cls28 idx 55 order C= 1 Py= 1 nodes Py=201/201 agree=True/True t=1.06+3.97s
+[33/36] cls27 idx 18 order C= 4 Py= 4 nodes Py=205/205 agree=True/True t=1.24+4.06s
+[34/36] cls33 idx124 order C= 2 Py= 2 nodes Py=201/201 agree=True/True t=1.19+3.49s
+[35/36] cls34 idx 42 order C=24 Py=24 nodes Py=201/201 agree=True/True t=1.69+4.14s
+[36/36] cls35 idx193 order C=24 Py=24 nodes Py=201/201 agree=True/True t=1.97+3.90s
+DONE sample=36 wall=19.02s
+agree count+complete+nodes line: 36 / 36
+agree count+complete+nodes bip : 36 / 36
+orders (Python line == Python bip == C): [(1, 1, 1), (2, 2, 2), (4, 4, 4), (24, 24, 24)]
+all complete Python: True

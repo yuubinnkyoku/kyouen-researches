@@ -1,0 +1,44 @@
+{
+ "known1428_n": 1428,
+ "our_label_counts": {
+  "H_A": 586,
+  "H_B": 428,
+  "Y0_type": 414
+ },
+ "independent_common_py_label_counts": {
+  "H_B": 428,
+  "Y0_type": 414,
+  "H_A": 586
+ },
+ "labels_match_independent_reconstruction": true,
+ "profile_compact_counts": {
+  "H_A {\"0\": 2356, \"1\": 1664, \"2\": 456, \"3\": 72, \"4\": 2}": 586,
+  "H_B {\"0\": 2296, \"1\": 1744, \"2\": 476, \"3\": 32, \"4\": 2}": 428,
+  "Y0_type {\"0\": 2422, \"1\": 1592, \"2\": 416, \"3\": 104, \"4\": 16}": 414
+ },
+ "known_profiles": {
+  "H_A": {
+   "0": 2356,
+   "1": 1664,
+   "2": 456,
+   "3": 72,
+   "4": 2
+  },
+  "H_B": {
+   "0": 2296,
+   "1": 1744,
+   "2": 476,
+   "3": 32,
+   "4": 2
+  },
+  "Y0_type": {
+   "0": 2422,
+   "1": 1592,
+   "2": 416,
+   "3": 104,
+   "4": 16
+  }
+ },
+ "invariants": "all 1428: degree histogram {'8':100}; adjacent pairs 400 with common-neighbour histogram {'0':400}; skew pairs 4550",
+ "elapsed_s": 19.82
+}

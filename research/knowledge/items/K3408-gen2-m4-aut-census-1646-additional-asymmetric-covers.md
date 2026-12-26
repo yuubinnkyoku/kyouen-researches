@@ -1,6 +1,6 @@
 ---
 id: K3408
-title: "Round10第2世代gen2新m4 cover全11,524個の自己同型を完全分類: 位数1（trivial stabilizer=非対称）が1,646個=823相補対、位数2が8,382・4が1,296・6が54・8が146。line graphとcolored incidence graphの位数は11,524/11,524一致、全件exhaustive完走。trivialは24 classes（うち14 classes=598 masksはgen2 NEW-ONLY profile）。Round9の164個と合わせ非対称m4 cover 1,810個を明示"
+title: "Round10第2世代gen2新m4 cover全11,524個の自己同型を完全分類: 位数1（trivial stabilizer=非対称）が1,646個=823相補対、位数2が8,382・4が1,296・6が54・8が146。line graphとcolored incidence graphの位数は11,524/11,524一致、全件exhaustive完走。trivialは24 classes（うち14 classes=598 masksはgen2 NEW-ONLY profile）。Round9の164個と合わせ非対称m4 cover1,810個。round12はround11新236個（trivial136）と未分類r10-only82個（trivial16,位数3/6/24/60出現）も全数分類→明示非対称合計1,962個、既知24 classes外の新trivial classなし"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -65,6 +65,21 @@ artifacts:
 - path: research/experiments/w37-asymmetric-gen2-census-round11-20261226/root/gen2_witness0_nx.json
   role: log
   note: "root独立NetworkX full enumeration: gen2 mask0 e1f41b6b... Aut count1 identityのみ110.95秒、trivial graph Aut true"
+- path: research/experiments/w37-asymmetric-new236-round12-20261226/README.md
+  role: source
+  note: "round12追加census: round11新236を両graph完全分類。orders{1:136,2:72,4:26,24:2}、trivial136=68相補対"
+- path: research/experiments/w37-asymmetric-new236-round12-20261226/census_summary.json
+  role: certificate
+  note: "236全行complete,line/bip一致236,trivial136 pairs68,trivial classes6=gen2既知{22,23,56,57,125,126}のみ,新trivial class0,order24新最高"
+- path: research/experiments/w37-asymmetric-new236-round12-20261226/trivial_new236_aut.jsonl.gz
+  role: certificate
+  note: "trivial136のmachine-readable Aut証人"
+- path: research/experiments/w37-asymmetric-new236-round12-20261226/witnesses/index.json
+  role: certificate
+  note: "trivial6 round11 classes代表およびorder24代表 witness index"
+- path: research/experiments/w37-asymmetric-new236-round12-20261226/r10only82/summary_r10only82.json
+  role: certificate
+  note: "optional r10-only82完全census: line/bip82一致完走、orders{1:16,2:34,3:4,4:6,6:2,24:10,60:10}、trivial16=8対は全てbase162由来・既知24 classes内、新最高order60"
 scope: "round10 gen2新m4 cover全11,524のline graph/colored incidence graph自己同型完全分類。C exact portをround9既存censusと1510 Python双方で検証。非自明位数6/8の自己同型が幾何collineation由来かは未解析。trivial stabilizerのみが非対称m4の厳密証明。gen2全件分割不能・新2cover未取得。"
 evidence: |
   **(1) 全数結果（exhaustive complete, cap未達0）**
@@ -123,6 +138,44 @@ evidence: |
     mask0はNEW-ONLY true class23（total class22/23各105 masks）。
   - 自己同型位数2/4/6/8の非自明元が幾何collineation由来かは別途。非対称性には
     位数1のgraph trivialityで十分。新しい2cover・固定Y0拡張は本項から未取得。
+
+  **(4) round12追記: round11新236個のAut census、非対称136追加・合計1,946**
+  round11のtrade-derived新236（全件loads4、相補閉）を同じC exact portと
+  tracked Pythonで両graph分類。全236完走・未完了0、line/bip位数236/236一致。
+  ```
+    |Aut|   masks  complement pairs
+      1       136         68
+      2        72         36
+      4        26         13
+     24         2          1
+  ```
+  全118相補対で両員同位。**trivial stabilizer 136 masks=68対**は
+  round11 histogram classes {0,1,15,17,26,28}に属し、既知gen2 trivial classes
+  {22,23,56,57,125,126}へ写る。すなわちtrivial個体は既知24 classesの範囲内で、
+  **新trivial profile classは0**。136のうち134がbrand-new、2はround10 base162の
+  再発見。trivialのovY0は33..67、0/100なし。
+  - 新最高位数 **order24** の2 masks=1相補対が出現。brand-new222のknown383-profile
+    classes pair42、canonical `0x3abb896d...` ovY055、complement `0xc5447692...`
+    ovY045。両graph完全enumerationでcount24,complete,node201。既存シリーズの
+    最高orderはround9 max4,gen2 max8だったので新しい自己同型型。
+  - 他status: extra12-only2 classes12 masksはorder2、round9-profile48は
+    order2が24・order4が24、known383-profile2はorder24。trivial0。
+  - 検証: 新規compile C exeをgen2 tracked C結果と25 held-out masks
+    （orders1,2,4,6,8各5）で完全一致確認。tracked Python IRが36/36 masks
+    （36 hist classes各代表）で一致、trivial6 class代表も直接identity確認。
+  - よって不交な明示集合Round9 164＋gen2 1,646＋round11新236の136
+    = **非対称exact m4 cover 1,946個=973相補対**。round10 trade由来の
+    未分類base/extra82個は含めていない。
+  - **optional r10-only82も追加分類**（round10 outside174からgen2・r11newを除く
+    82=base162由来72+extra12由来10）。同じC exact portで全82完走・line/bip一致、
+    位数 `{1:16,2:34,3:4,4:6,6:2,24:10,60:10}`。trivial16 masks=8対は全て
+    base162由来で既知gen2 trivial classes {22,23,50,51,56,57}内、新trivial
+    class0。order3/6/24/60は新最高型で、order60の10 masks=5対がcompleteで
+    count60（cap64未到達）。optional82はC portのみで個別Python再列挙は未実行
+    （同一Cは既にheld-out gen2・r11newで検証済み）。以上を足すと4つの不交な
+    明示集合で **非対称m4 cover 1,962個=981相補対**（Round9 164＋gen2 1,646＋
+    r11new236の136＋r10only82の16）。trivial profile classは依然既知24 classes
+    のみで、新規trivial classは0。非自明order60等の幾何実現は未解析。
 ---
 
 ## 要約

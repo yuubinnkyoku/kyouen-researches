@@ -1,0 +1,268 @@
+{
+ "task": "task-51 exact CP-SAT bounded repair from verified E16 near-halves (round12)",
+ "inputs": {
+  "geom_lines": 400,
+  "gen2_E16": 146,
+  "r9_E16": 10,
+  "gen2_E16_NEW_ONLY": 77,
+  "total_validated": 156,
+  "known1428_reconstructed": 1428,
+  "known1428_profile_counts": {
+   "H_A": 586,
+   "H_B": 428,
+   "Y0_type": 414
+  },
+  "known1428_overlapY0_range": [
+   9,
+   45
+  ]
+ },
+ "known1428_distance_to_H0": {
+  "note": "t = 100 - |H0 cap Z| over all 156 H0 and all 1428 fixed known masks",
+  "minimum": 44,
+  "min44_candidates": [
+   "gen2_4598"
+  ],
+  "min46_candidates": [
+   "gen2_1633",
+   "gen2_4356",
+   "gen2_8934",
+   "gen2_10139"
+  ],
+  "histogram": {
+   "44": 1,
+   "46": 4,
+   "48": 2,
+   "49": 2,
+   "50": 4,
+   "51": 12,
+   "52": 12,
+   "53": 12,
+   "54": 17,
+   "55": 14,
+   "56": 15,
+   "57": 24,
+   "58": 9,
+   "59": 10,
+   "60": 14,
+   "61": 1,
+   "62": 1,
+   "64": 1,
+   "65": 1
+  }
+ },
+ "runs": [
+  {
+   "file": "pilot.jsonl",
+   "id": "gen2_404",
+   "t": 70,
+   "status": "FEASIBLE",
+   "obj_bound": 21.0,
+   "workers": 8,
+   "timelimit": 30.0,
+   "hint": "H0",
+   "profile_label": "H_A",
+   "compact": {
+    "0": 2356,
+    "1": 1664,
+    "2": 456,
+    "3": 72,
+    "4": 2
+   },
+   "overlap_H0": 30,
+   "overlap_Y0": 30,
+   "mask_hex": "18c1082852028c0705024252282118061241461222022624284630040a884e015402030aa108984824140c22002020408821",
+   "direct_in_known1428": false,
+   "nearest_known_t": 59,
+   "returned_nearest_hint": false,
+   "walk": {
+    "seed": 20261226,
+    "hit_iter": 63421,
+    "elapsed_s": 4.36
+   },
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchA_validhint.jsonl",
+   "id": "gen2_1633",
+   "t": 46,
+   "status": "FEASIBLE",
+   "obj_bound": 21.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "H_A",
+   "compact": {
+    "0": 2356,
+    "1": 1664,
+    "2": 456,
+    "3": 72,
+    "4": 2
+   },
+   "overlap_H0": 54,
+   "overlap_Y0": 33,
+   "mask_hex": "311301102194128230c40488523089041181218a6082404a84226214110981442a20c0243302430144128301020020410405",
+   "direct_in_known1428": true,
+   "nearest_known_t": 46,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchA_validhint.jsonl",
+   "id": "gen2_4356",
+   "t": 46,
+   "status": "FEASIBLE",
+   "obj_bound": 21.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "H_A",
+   "compact": {
+    "0": 2356,
+    "1": 1664,
+    "2": 456,
+    "3": 72,
+    "4": 2
+   },
+   "overlap_H0": 54,
+   "overlap_Y0": 33,
+   "mask_hex": "311301102194128230c40488523089041181218a6082404a84226214110981442a20c0243302430144128301020020410405",
+   "direct_in_known1428": true,
+   "nearest_known_t": 46,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchA_validhint.jsonl",
+   "id": "gen2_8934",
+   "t": 46,
+   "status": "FEASIBLE",
+   "obj_bound": 18.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "H_A",
+   "compact": {
+    "0": 2356,
+    "1": 1664,
+    "2": 456,
+    "3": 72,
+    "4": 2
+   },
+   "overlap_H0": 54,
+   "overlap_Y0": 25,
+   "mask_hex": "61204c404908d00aa05108292844420c4301920a412211422072209440612245104a02904526024242188204440048008405",
+   "direct_in_known1428": true,
+   "nearest_known_t": 46,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchA_validhint.jsonl",
+   "id": "gen2_10139",
+   "t": 46,
+   "status": "FEASIBLE",
+   "obj_bound": 21.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "H_B",
+   "compact": {
+    "0": 2296,
+    "1": 1744,
+    "2": 476,
+    "3": 32,
+    "4": 2
+   },
+   "overlap_H0": 54,
+   "overlap_Y0": 25,
+   "mask_hex": "c0180d00661422222244242528600288c03190a40422a01b00780450121982842088c2905280909411221208208208041009",
+   "direct_in_known1428": true,
+   "nearest_known_t": 46,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchB_validhint.jsonl",
+   "id": "gen2_404",
+   "t": 59,
+   "status": "FEASIBLE",
+   "obj_bound": 21.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "H_B",
+   "compact": {
+    "0": 2296,
+    "1": 1744,
+    "2": 476,
+    "3": 32,
+    "4": 2
+   },
+   "overlap_H0": 41,
+   "overlap_Y0": 28,
+   "mask_hex": "4284848154032843028121415142025145012612400780492252008a82918482808921138281141105221240820208201009",
+   "direct_in_known1428": true,
+   "nearest_known_t": 59,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchB_validhint.jsonl",
+   "id": "gen2_4598",
+   "t": 44,
+   "status": "FEASIBLE",
+   "obj_bound": 20.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "Y0_type",
+   "compact": {
+    "0": 2422,
+    "1": 1592,
+    "2": 416,
+    "3": 104,
+    "4": 16
+   },
+   "overlap_H0": 56,
+   "overlap_Y0": 16,
+   "mask_hex": "0c63003a0802948484a090582211188700225114300a481410c4a41188810b084928030824886908a8200a22002041020211",
+   "direct_in_known1428": true,
+   "nearest_known_t": 44,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  },
+  {
+   "file": "batchB_validhint.jsonl",
+   "id": "gen2_5025",
+   "t": 48,
+   "status": "FEASIBLE",
+   "obj_bound": 18.0,
+   "workers": 8,
+   "timelimit": 60.0,
+   "hint": "valid",
+   "profile_label": "H_A",
+   "compact": {
+    "0": 2356,
+    "1": 1664,
+    "2": 456,
+    "3": 72,
+    "4": 2
+   },
+   "overlap_H0": 52,
+   "overlap_Y0": 24,
+   "mask_hex": "18c0848820d1218208a283108c05208a0c250846402380512451008a23414282222822821b04104a0a121280410084011009",
+   "direct_in_known1428": true,
+   "nearest_known_t": 48,
+   "returned_nearest_hint": true,
+   "known_orbit_member": true
+  }
+ ],
+ "verdict": {
+  "valid_2covers_found": 8,
+  "new_profile": 0,
+  "new_orbit_candidates": 0,
+  "all_existing_known_orbit": true,
+  "note": "Every found witness is verified 100 distinct lines loads{2:400}; 7 are direct members of fixed known1428 and our pilot t70 H_A hit known1428 at iter63421 by random Sp transvection walk (root's separate t48 Y0_type witness hit at iter133207 in our walk). No repair solution with t<44 was obtained; CP-SAT FEASIBLE incumbents are not optimality claims; obj_bound is solver-reported lower bound on t (not independently audited)."
+ }
+}

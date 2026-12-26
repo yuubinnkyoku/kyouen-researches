@@ -1,0 +1,549 @@
+{
+ "task": "task-53 round12 constant-load intersection / XOR yields from m4 cover pools",
+ "conclusion": "NEGATIVE: across all 840,151,536 unordered pairs of the 40,992 distinct tracked m4 covers, 84,692 pairs have |A cap B|=150, but none has pointwise intersection load constantly 3 (190 distinct nonconstant load signatures, all containing >=2 load values). Therefore no new 2-cover arises as H=A xor B (nor as intersection or either difference) from any tracked-pool pair. Global maximum intersection size is 176; there are no pairs with s>176 (no trade smaller than 24).",
+ "universe": {
+  "n": 40992,
+  "partition_classes_disjoint": {
+   "gen2": 11524,
+   "known": 27480,
+   "r10out_extra": 82,
+   "r11new": 236,
+   "r9new": 1670
+  },
+  "membership_categories": {
+   "gen2+r10out174+r10tradeout+y0recomb": 78,
+   "gen2+y0recomb": 11446,
+   "known+y0recomb": 27480,
+   "r10out_extra+r10out174+r10extra12": 10,
+   "r10out_extra+r10out174+r10tradeout": 72,
+   "r11new+r10out174+r10extra12+y0recomb": 2,
+   "r11new+r10out174+r10tradeout+y0recomb": 12,
+   "r11new+y0recomb": 222,
+   "r9new+r10new1670+y0recomb": 1670
+  },
+  "all_masks_validated_bit_count_200_loads4_on_400_points": true,
+  "masks_bin_sha256": "5036aa04887d8fcdf553db42dee3fa45718778268b9e3db7399fe51ef120ef79",
+  "raw_pools": {
+   "gen2": {
+    "count": 11524,
+    "path": "w37-switch-closure-round10-20261226/output/gen2_unique_masks_all.txt.gz",
+    "sha256_gz": "0dfd836a441e93c2af3cc1ae1e0b91979b5b338168f69a591ecb96e13da5683b"
+   },
+   "known": {
+    "count": 27480,
+    "path": "w37-newtrades-round10-20261226/known27480_masks.txt.gz",
+    "sha256_gz": "bf0f4c9aa77352028388577a8d7a0d81c343eed4ff230aac5e7da4c4c3b63472"
+   },
+   "r10extra12": {
+    "count": 12,
+    "path": "w37-newtrades-round10-20261226/closure_extra_masks.txt.gz",
+    "sha256_gz": "e158dcdcc16daf5ed9557d858d8880840981a3677eaf2e3385428242fc6e12a6"
+   },
+   "r10new1670": {
+    "count": 1670,
+    "path": "w37-newtrades-round10-20261226/new1670_masks.txt.gz",
+    "sha256_gz": "1c839979c775dddf89814885c2e10c41dea23f31b56489ed21da4d19f913ce86"
+   },
+   "r10out174": {
+    "count": 174,
+    "path": "w37-newtrades-round10-20261226/outside174_masks.txt.gz",
+    "sha256_gz": "a255276e50184eb6df3748333d5268cf275b4815967759132ec3b306acc788ce"
+   },
+   "r10tradeout": {
+    "count": 162,
+    "path": "w37-newtrades-round10-20261226/trade_switch_outside_masks.txt.gz",
+    "sha256_gz": "4f8bc15f3ce7359020a9a3822452f0807c45702daa08bd3481173e76eb81fdea"
+   },
+   "r11new": {
+    "count": 236,
+    "path": "w37-trade-apply-gen2-round11-20261226/output/outside_masks.txt.gz",
+    "sha256_gz": "846bdff92bb5830d94fa7fd6148581b659f06e0f9b3f11e1146a1c2dd2d2fae2"
+   },
+   "r9new": {
+    "count": 1670,
+    "path": "w37-automorphic-switch-round9-20261226/output/new_covers_all1670_masks.txt.gz",
+    "sha256_gz": "04da27428bb043631646fc232e5757f8ce3d1a0c136df9424d1f73761cd0624b"
+   },
+   "y0recomb": {
+    "count": 40910,
+    "path": "w37-y0-recombination-round11-20261226/output/all_masks_hex.txt.gz",
+    "sha256_gz": "96eeec8a627a37e4682a30091fc406a705087df1d2391624954592d612959b50"
+   }
+  }
+ },
+ "pair_scan": {
+  "engine": "scan_pairs.c gcc -O3 -march=native -fopenmp, 16 threads",
+  "pairs_total": 840151536,
+  "elapsed_s": 1.46,
+  "histogram_sum_equals_pairs_total": true,
+  "min_intersection": 0,
+  "max_intersection": 176,
+  "s_gt_176_pairs": 0,
+  "s_ge_150_pairs": 372082,
+  "histogram_selected_sizes": {
+   "0": 20496,
+   "50": 84692,
+   "100": 33322524,
+   "149": 48186,
+   "150": 84692,
+   "151": 21772,
+   "160": 7716,
+   "170": 628,
+   "175": 130,
+   "176": 15378
+  },
+  "histogram_all_sizes": {
+   "0": 20496,
+   "24": 15378,
+   "25": 130,
+   "28": 654,
+   "29": 4666,
+   "30": 628,
+   "31": 384,
+   "32": 1456,
+   "33": 34,
+   "34": 2602,
+   "35": 4584,
+   "36": 4310,
+   "37": 1650,
+   "38": 7918,
+   "39": 6774,
+   "40": 7716,
+   "41": 20808,
+   "42": 23886,
+   "43": 16488,
+   "44": 30052,
+   "45": 20540,
+   "46": 13638,
+   "47": 39360,
+   "48": 41962,
+   "49": 21772,
+   "50": 84692,
+   "51": 48186,
+   "52": 44238,
+   "53": 148760,
+   "54": 103392,
+   "55": 82002,
+   "56": 270082,
+   "57": 137280,
+   "58": 148800,
+   "59": 442178,
+   "60": 241802,
+   "61": 275408,
+   "62": 737414,
+   "63": 365820,
+   "64": 475652,
+   "65": 1181800,
+   "66": 635028,
+   "67": 791452,
+   "68": 1845824,
+   "69": 893466,
+   "70": 1304272,
+   "71": 2682158,
+   "72": 1422374,
+   "73": 2097180,
+   "74": 3863126,
+   "75": 2211890,
+   "76": 3217572,
+   "77": 5478998,
+   "78": 3319974,
+   "79": 4937724,
+   "80": 7534772,
+   "81": 4925250,
+   "82": 7358404,
+   "83": 10092258,
+   "84": 7642656,
+   "85": 10736860,
+   "86": 13867958,
+   "87": 11493730,
+   "88": 15358138,
+   "89": 18225900,
+   "90": 16416566,
+   "91": 20855496,
+   "92": 23223420,
+   "93": 22501506,
+   "94": 26518458,
+   "95": 27727838,
+   "96": 27293642,
+   "97": 30754750,
+   "98": 30516518,
+   "99": 30584204,
+   "100": 33322524,
+   "101": 30584204,
+   "102": 30516518,
+   "103": 30754750,
+   "104": 27293642,
+   "105": 27727838,
+   "106": 26518458,
+   "107": 22501506,
+   "108": 23223420,
+   "109": 20855496,
+   "110": 16416566,
+   "111": 18225900,
+   "112": 15358138,
+   "113": 11493730,
+   "114": 13867958,
+   "115": 10736860,
+   "116": 7642656,
+   "117": 10092258,
+   "118": 7358404,
+   "119": 4925250,
+   "120": 7534772,
+   "121": 4937724,
+   "122": 3319974,
+   "123": 5478998,
+   "124": 3217572,
+   "125": 2211890,
+   "126": 3863126,
+   "127": 2097180,
+   "128": 1422374,
+   "129": 2682158,
+   "130": 1304272,
+   "131": 893466,
+   "132": 1845824,
+   "133": 791452,
+   "134": 635028,
+   "135": 1181800,
+   "136": 475652,
+   "137": 365820,
+   "138": 737414,
+   "139": 275408,
+   "140": 241802,
+   "141": 442178,
+   "142": 148800,
+   "143": 137280,
+   "144": 270082,
+   "145": 82002,
+   "146": 103392,
+   "147": 148760,
+   "148": 44238,
+   "149": 48186,
+   "150": 84692,
+   "151": 21772,
+   "152": 41962,
+   "153": 39360,
+   "154": 13638,
+   "155": 20540,
+   "156": 30052,
+   "157": 16488,
+   "158": 23886,
+   "159": 20808,
+   "160": 7716,
+   "161": 6774,
+   "162": 7918,
+   "163": 1650,
+   "164": 4310,
+   "165": 4584,
+   "166": 2602,
+   "167": 34,
+   "168": 1456,
+   "169": 384,
+   "170": 628,
+   "171": 4666,
+   "172": 654,
+   "175": 130,
+   "176": 15378
+  }
+ },
+ "s150_intersection_load_check": {
+  "pairs": 84692,
+  "all_400_point_loads_checked_exact": true,
+  "constant_load3_pairs": 0,
+  "verified_new_2covers_from_xor": 0,
+  "distinct_load_signatures": 190,
+  "constant_signatures": 0,
+  "by_partition_class_pair": {
+   "known x known": 78918,
+   "known x r9new": 688,
+   "known x gen2": 4070,
+   "known x r11new": 22,
+   "known x r10out_extra": 148,
+   "r9new x r9new": 34,
+   "r9new x gen2": 170,
+   "r9new x r11new": 14,
+   "r9new x r10out_extra": 14,
+   "gen2 x gen2": 540,
+   "gen2 x r11new": 42,
+   "gen2 x r10out_extra": 30,
+   "r10out_extra x r10out_extra": 2
+  },
+  "raw_pool_pair_counts": {
+   "gen2 x gen2": 540,
+   "gen2 x known": 4070,
+   "gen2 x r10extra12": 18,
+   "gen2 x r10new1670": 170,
+   "gen2 x r10out174": 30,
+   "gen2 x r10tradeout": 12,
+   "gen2 x r11new": 42,
+   "gen2 x r9new": 170,
+   "gen2 x y0recomb": 4822,
+   "known x known": 78918,
+   "known x r10extra12": 36,
+   "known x r10new1670": 688,
+   "known x r10out174": 148,
+   "known x r10tradeout": 112,
+   "known x r11new": 22,
+   "known x r9new": 688,
+   "known x y0recomb": 83698,
+   "r10extra12 x r10new1670": 2,
+   "r10extra12 x r9new": 2,
+   "r10extra12 x y0recomb": 56,
+   "r10new1670 x r10new1670": 34,
+   "r10new1670 x r10out174": 14,
+   "r10new1670 x r10tradeout": 12,
+   "r10new1670 x r11new": 14,
+   "r10new1670 x r9new": 34,
+   "r10new1670 x y0recomb": 906,
+   "r10out174 x r10out174": 2,
+   "r10out174 x r10tradeout": 2,
+   "r10out174 x r11new": 2,
+   "r10out174 x r9new": 14,
+   "r10out174 x y0recomb": 194,
+   "r10tradeout x r10tradeout": 2,
+   "r10tradeout x r11new": 2,
+   "r10tradeout x r9new": 12,
+   "r10tradeout x y0recomb": 138,
+   "r11new x r9new": 14,
+   "r11new x y0recomb": 78,
+   "r9new x r9new": 34,
+   "r9new x y0recomb": 906,
+   "y0recomb x y0recomb": 84498
+  },
+  "raw_pool_pairs_sge150_r11new": {
+   "gen2 x r11new": 446,
+   "known x r11new": 270,
+   "r10extra12 x r11new": 10,
+   "r10new1670 x r11new": 200,
+   "r10out174 x r11new": 96,
+   "r10tradeout x r11new": 86,
+   "r11new x r11new": 84,
+   "r11new x r9new": 200,
+   "r11new x y0recomb": 1000
+  },
+  "note": "For every pair, load(p)=|A_p cap B_p| was computed on all 400 points from the tracked geometry; sum(load)=8*s=1200 guarantees mean c=3. A constant-3 pair would yield |A\\B|=|B\\A|=50 with loads1 and H=A xor B of 100 lines with loads2 (valid 2-cover). Zero pairs have all 400 loads equal to 3; every observed signature has at least two distinct loads."
+ },
+ "r11new_auxiliary": {
+  "s150_by_partition_class": {
+   "gen2 x r11new": 42,
+   "known x r11new": 22,
+   "r9new x r11new": 14
+  },
+  "sge150_by_partition_class": {
+   "gen2 x r11new": 446,
+   "known x r11new": 270,
+   "r11new x r10out_extra": 58,
+   "r11new x r11new": 84,
+   "r9new x r11new": 200
+  },
+  "s176_by_partition_class": {
+   "gen2 x r11new": 214,
+   "known x r11new": 2,
+   "r11new x r10out_extra": 40,
+   "r11new x r11new": 2,
+   "r9new x r11new": 24
+  },
+  "s_gt_176_by_partition_class": {},
+  "s150_raw_pool_pair_counts": {
+   "gen2 x r11new": 42,
+   "known x r11new": 22,
+   "r10new1670 x r11new": 14,
+   "r10out174 x r11new": 2,
+   "r10tradeout x r11new": 2,
+   "r11new x r9new": 14,
+   "r11new x y0recomb": 78
+  },
+  "sge150_raw_pool_pair_counts": {
+   "gen2 x r11new": 446,
+   "known x r11new": 270,
+   "r10extra12 x r11new": 10,
+   "r10new1670 x r11new": 200,
+   "r10out174 x r11new": 96,
+   "r10tradeout x r11new": 86,
+   "r11new x r11new": 84,
+   "r11new x r9new": 200,
+   "r11new x y0recomb": 1000
+  },
+  "note": "No r11new pair anywhere has intersection >176; all pairs involving r11new have s<=176. s176 corresponds to |A\\B|=|B\\A|=24 with both difference sides sharing point load vector 4-c_p, i.e. an a24 trade witness; no intersection larger than 176 exists anywhere, so no trade with fewer than 24 lines per side can be read off from any pair."
+ },
+ "known1428_reconstruction": {
+  "source": "research\\experiments\\w37-disjoint-2cover-trivial-stabilizer-20261226\\output\\pseudo_full_240.log",
+  "n": 1428,
+  "unique": 1428,
+  "all_verified": true,
+  "ordering_identical_to_wplane": true,
+  "profile_label_counts": {
+   "H_B": 428,
+   "Y0_type": 414,
+   "H_A": 586
+  },
+  "direct_membership_tested_automatically_for_every_positive": true,
+  "positives_to_test": 0
+ },
+ "profile_selftest": {
+  "all_1428_known1428_profiled_by_candidate_profile_function": true,
+  "our_label_counts": {
+   "H_A": 586,
+   "H_B": 428,
+   "Y0_type": 414
+  },
+  "matches_independent_common_py_reconstruction": true,
+  "invariants": "all 1428: degree histogram {'8':100}; adjacent pairs 400 with common-neighbour histogram {'0':400}; skew pairs 4550"
+ },
+ "audit": {
+  "pure_python_recheck": "audit_scan.py re-read original tracked gz pools and recomputed selected intersections with int.bit_count()",
+  "checks": [
+   {
+    "check": "r11new_self_pairs_total",
+    "got": 27730,
+    "expected": 27730,
+    "ok": true
+   },
+   {
+    "check": "r11new_self_hist_sge150_total",
+    "got": 84,
+    "expected": 84,
+    "ok": true
+   },
+   {
+    "check": "r11new_self_s150",
+    "got": 0,
+    "expected": 0,
+    "ok": true
+   },
+   {
+    "check": "r11new_self_max_s",
+    "got": 176,
+    "expected": 176,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_r9new_pairs_total",
+    "got": 394120,
+    "expected": 394120,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_r9new_sge150",
+    "got": 200,
+    "expected": 200,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_r9new_s150",
+    "got": 14,
+    "expected": 14,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_r9new_max_s",
+    "got": 176,
+    "expected": 176,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_gen2_pairs_total",
+    "got": 2719664,
+    "expected": 2719664,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_gen2_sge150",
+    "got": 446,
+    "expected": 446,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_gen2_s150",
+    "got": 42,
+    "expected": 42,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_gen2_max_s",
+    "got": 176,
+    "expected": 176,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_known_pairs_total",
+    "got": 6485280,
+    "expected": 6485280,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_known_sge150",
+    "got": 270,
+    "expected": 270,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_known_s150",
+    "got": 22,
+    "expected": 22,
+    "ok": true
+   },
+   {
+    "check": "r11new_x_known_max_s",
+    "got": 176,
+    "expected": 176,
+    "ok": true
+   },
+   {
+    "check": "r9new_self_pairs_total",
+    "got": 1393615,
+    "expected": 1393615,
+    "ok": true
+   },
+   {
+    "check": "r9new_self_sge150",
+    "got": 1366,
+    "expected": 1366,
+    "ok": true
+   },
+   {
+    "check": "r9new_self_s150",
+    "got": 34,
+    "expected": 34,
+    "ok": true
+   },
+   {
+    "check": "r9new_x_gen2_pairs_total",
+    "got": 19245080,
+    "expected": 19245080,
+    "ok": true
+   },
+   {
+    "check": "r9new_x_gen2_sge150",
+    "got": 16504,
+    "expected": 16504,
+    "ok": true
+   },
+   {
+    "check": "r9new_x_gen2_s150",
+    "got": 170,
+    "expected": 170,
+    "ok": true
+   },
+   {
+    "check": "r9new_x_gen2_max_s",
+    "got": 176,
+    "expected": 176,
+    "ok": true
+   }
+  ],
+  "all_ok": true,
+  "elapsed_s": 28.22
+ },
+ "artifact_files": [
+  "output/scan_summary.json",
+  "output/pairs_sge150.bin",
+  "output/candidate_results.json",
+  "output/positives.jsonl",
+  "output/known1428_masks.json",
+  "output/profile_selftest.json",
+  "output/scan_audit.json",
+  "output/pools.json",
+  "output/masks.bin",
+  "output/masks_hex.txt.gz"
+ ]
+}

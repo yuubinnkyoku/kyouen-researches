@@ -1,0 +1,419 @@
+{
+ "experiment": "optional r10-only82 extension of asym-new236-round12 (task-54 follow-up)",
+ "derivation": "outside174_masks.txt.gz minus gen2_profiles_all.jsonl.gz masks minus r11 outside_masks.txt.gz masks",
+ "universe": {
+  "outside174": 174,
+  "of_which_r11new236": 14,
+  "of_which_gen2": 78,
+  "of_which_both": 0,
+  "r10_only82": 82
+ },
+ "breakdown": {
+  "base162": 72,
+  "closure_extra12": 10
+ },
+ "input_audit": {
+  "distinct_masks": 82,
+  "complement_pairs": 41,
+  "complement_closed": true,
+  "all_exact_m4_loads4": true,
+  "all_outside_known27480_r9_gen2_r11new": true,
+  "skew_and_overlap_recomputed": "all82; matches tracked new162_profiles on72/72 base162 masks; overlap range35..65; none0/100"
+ },
+ "engine": {
+  "C": "scratch/asym-new236-round12/ir_aut.exe freshly compiled from verbatim tracked ir_aut.c, same exe as236 census",
+  "run": "tasks_r10only82.bin -> results_c_r10only82.jsonl threads12 cap64",
+  "wall_reported_s": 1.64,
+  "failures": 0,
+  "all_rows_complete_line": true,
+  "all_rows_complete_bip": true,
+  "cap_reached": false
+ },
+ "line_order_counts_all": {
+  "1": 16,
+  "2": 34,
+  "3": 4,
+  "4": 6,
+  "6": 2,
+  "24": 10,
+  "60": 10
+ },
+ "bip_order_counts_all": {
+  "1": 16,
+  "2": 34,
+  "3": 4,
+  "4": 6,
+  "6": 2,
+  "24": 10,
+  "60": 10
+ },
+ "line_vs_bip_order_agreement": 82,
+ "line_nodes_equal_bip_nodes_rows": 82,
+ "pair_order_counts_line": {
+  "1+1": 8,
+  "2+2": 17,
+  "3+3": 2,
+  "4+4": 3,
+  "6+6": 1,
+  "24+24": 5,
+  "60+60": 5
+ },
+ "complement_pairs_same_order_both_graphs": 41,
+ "by_order": {
+  "1": {
+   "masks": 16,
+   "pairs": 8,
+   "origins": {
+    "base162": 16
+   },
+   "gen2_hist_matches": 16,
+   "trivial_masks": 16,
+   "line_nodes": {
+    "201": 16
+   },
+   "bip_nodes": {
+    "201": 16
+   },
+   "gen2_classes": [
+    22,
+    23,
+    50,
+    51,
+    56,
+    57
+   ]
+  },
+  "2": {
+   "masks": 34,
+   "pairs": 17,
+   "origins": {
+    "base162": 34
+   },
+   "gen2_hist_matches": 28,
+   "trivial_masks": 0,
+   "line_nodes": {
+    "201": 30,
+    "203": 4
+   },
+   "bip_nodes": {
+    "201": 30,
+    "203": 4
+   },
+   "gen2_classes": [
+    0,
+    1,
+    2,
+    3,
+    52,
+    53,
+    93,
+    94,
+    109,
+    110,
+    121,
+    124,
+    139,
+    140
+   ]
+  },
+  "3": {
+   "masks": 4,
+   "pairs": 2,
+   "origins": {
+    "base162": 4
+   },
+   "gen2_hist_matches": 0,
+   "trivial_masks": 0,
+   "line_nodes": {
+    "204": 4
+   },
+   "bip_nodes": {
+    "204": 4
+   },
+   "gen2_classes": []
+  },
+  "4": {
+   "masks": 6,
+   "pairs": 3,
+   "origins": {
+    "base162": 4,
+    "closure_extra12": 2
+   },
+   "gen2_hist_matches": 6,
+   "trivial_masks": 0,
+   "line_nodes": {
+    "201": 5,
+    "205": 1
+   },
+   "bip_nodes": {
+    "201": 5,
+    "205": 1
+   },
+   "gen2_classes": [
+    14,
+    15,
+    36,
+    37
+   ]
+  },
+  "6": {
+   "masks": 2,
+   "pairs": 1,
+   "origins": {
+    "base162": 2
+   },
+   "gen2_hist_matches": 0,
+   "trivial_masks": 0,
+   "line_nodes": {
+    "207": 2
+   },
+   "bip_nodes": {
+    "207": 2
+   },
+   "gen2_classes": []
+  },
+  "24": {
+   "masks": 10,
+   "pairs": 5,
+   "origins": {
+    "base162": 8,
+    "closure_extra12": 2
+   },
+   "gen2_hist_matches": 0,
+   "trivial_masks": 0,
+   "line_nodes": {
+    "225": 10
+   },
+   "bip_nodes": {
+    "225": 10
+   },
+   "gen2_classes": []
+  },
+  "60": {
+   "masks": 10,
+   "pairs": 5,
+   "origins": {
+    "closure_extra12": 6,
+    "base162": 4
+   },
+   "gen2_hist_matches": 0,
+   "trivial_masks": 0,
+   "line_nodes": {
+    "261": 7,
+    "281": 3
+   },
+   "bip_nodes": {
+    "261": 7,
+    "281": 3
+   },
+   "gen2_classes": []
+  }
+ },
+ "trivial_stabilizer_masks": 16,
+ "trivial_stabilizer_pairs": 8,
+ "trivial_profile_classes_prior_gen2": [
+  22,
+  23,
+  50,
+  51,
+  56,
+  57
+ ],
+ "trivial_prior_gen2_classes_all_in_prior24": true,
+ "trivial_new_profile_classes_beyond_prior24": [],
+ "trivial_origins": {
+  "base162": 16
+ },
+ "trivial_overlapY0": {
+  "min": 35,
+  "max": 65,
+  "hist": {
+   "35": 1,
+   "37": 1,
+   "40": 1,
+   "42": 1,
+   "43": 1,
+   "48": 1,
+   "49": 1,
+   "50": 2,
+   "51": 1,
+   "52": 1,
+   "57": 1,
+   "58": 1,
+   "60": 1,
+   "63": 1,
+   "65": 1
+  }
+ },
+ "trivial_pair_ids": [
+  1,
+  4,
+  14,
+  17,
+  18,
+  20,
+  24,
+  37
+ ],
+ "trivial_class_pair_counts": {
+  "22+23": 4,
+  "50+51": 2,
+  "56+57": 2
+ },
+ "trivial_masks_by_prior_class": {
+  "22": [
+   24,
+   37,
+   63,
+   64
+  ],
+  "23": [
+   17,
+   18,
+   44,
+   57
+  ],
+  "50": [
+   20,
+   77
+  ],
+  "51": [
+   4,
+   61
+  ],
+  "56": [
+   1,
+   67
+  ],
+  "57": [
+   14,
+   80
+  ]
+ },
+ "notable_high_orders": {
+  "orders_beyond_prior_gen2_max8_and_r11new24": [
+   3,
+   6,
+   60
+  ],
+  "order60": {
+   "masks": 10,
+   "pairs": 5,
+   "origins": {
+    "closure_extra12": 6,
+    "base162": 4
+   },
+   "nodes": {
+    "261": 7,
+    "281": 3
+   },
+   "all_nontrivial": true
+  },
+  "order24": {
+   "masks": 10,
+   "pairs": 5,
+   "origins": {
+    "base162": 8,
+    "closure_extra12": 2
+   },
+   "nodes": {
+    "225": 10
+   },
+   "all_nontrivial": true
+  },
+  "order3": {
+   "masks": 4,
+   "pairs": 2,
+   "origins": {
+    "base162": 4
+   },
+   "nodes": {
+    "204": 4
+   },
+   "all_nontrivial": true
+  },
+  "order6": {
+   "masks": 2,
+   "pairs": 1,
+   "origins": {
+    "base162": 2
+   },
+   "nodes": {
+    "207": 2
+   },
+   "all_nontrivial": true
+  },
+  "note": "Exact complete graph Aut orders both graphs; max60<cap64 so cap not reached. No direct Python run on these optional82 after lead stop; same C validated earlier on25 tracked gen2 +36 r11new masks. Not investigated whether graph automorphisms are geometric collineations."
+ },
+ "profile_mapping": {
+  "gen2_histogram_class_match": {
+   "masks": 50,
+   "all_have_order_equal_to_prior_gen2_class_order": true,
+   "trivial_among_them": 16,
+   "statuses": {
+    "NEW_ONLY_vs_known383_and_round9_76": 26,
+    "round9_profile_match": 24
+   }
+  },
+  "no_gen2_histogram_match": {
+   "masks": 32,
+   "origins": {
+    "base162": 24,
+    "closure_extra12": 8
+   },
+   "tracked_new162_coarse": {
+    "UNSEEN_profile_outside_known383_plus_round9new76": 6,
+    "None": 8,
+    "known_catalog_profile": 18
+   },
+   "r11_histogram_matches": [
+    {
+     "idx": 26,
+     "r11_classes_status": [
+      [
+       34,
+       "known383_profile"
+      ]
+     ]
+    },
+    {
+     "idx": 55,
+     "r11_classes_status": [
+      [
+       35,
+       "known383_profile"
+      ]
+     ]
+    }
+   ],
+   "orders": {
+    "2": 6,
+    "3": 4,
+    "6": 2,
+    "24": 10,
+    "60": 10
+   },
+   "none_trivial": true
+  },
+  "all_trivial_masks_gen2_matched": true,
+  "note": "Profile matching is exact skew-CN histogram equality vs gen2 147-class census and r11new236 36-class profiles only; coarse tracked base162 labels from new162_profiles.json are relative to known383 U round9newonly76."
+ },
+ "updated_asym_counts": {
+  "prior_round9_trivial_masks": 164,
+  "prior_round9_trivial_pairs": 82,
+  "prior_gen2_trivial_masks": 1646,
+  "prior_gen2_trivial_pairs": 823,
+  "r11new236_trivial_masks": 136,
+  "r11new236_trivial_pairs": 68,
+  "r10only82_trivial_masks": 16,
+  "r10only82_trivial_pairs": 8,
+  "tested_sets_total_trivial_masks": 1962,
+  "tested_sets_total_trivial_pairs": 981,
+  "profile_classes_status": "No new trivial profile class beyond prior24 gen2 classes. r11new236 hit six of prior24 {22,23,56,57,125,126}; r10only82 hit six of prior24 {22,23,50,51,56,57}; union still subset of prior24."
+ },
+ "limits": [
+  "Optional extension computed after original236 report; no direct Python verification of optional82 due lead time cutoff; C is same executable validated on held-out tracked gen2 and on one-per-class r11new236 sample.",
+  "All82 were prior round10 explicit base162/extra12 covers, not brand-new; none is in known27480, round9new1670, gen2new11524 or r11new236.",
+  "Profile matching by histogram equality is an invariant check; no new trivial/asymmetric class is claimed beyond the prior24, and no claim is made that nontrivial graph Aut groups are geometric."
+ ]
+}
