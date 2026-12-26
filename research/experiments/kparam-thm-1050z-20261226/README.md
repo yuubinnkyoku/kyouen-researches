@@ -298,9 +298,14 @@ gcd(kx, 2h)=1 ⟹ gcd(kx, h)=1。よって補題 A と合わせて
 補題 A の証明は「root-2 積分 + gcd(tb,h)=1」が m = h² に帰着することを
 示す。逆に m = h² を満たす root-2 積分解は (t−h)(b−h) = h²・
 tb = h(t+b) を満たし、gcd(tb, h) ≥ h で非原始。これらは
-root-1 も積分（h 奇のとき tb = h(t+b) は偶で 2h | tb+h²−m = tb を
-満たす; h 偶のとき t,b 奇で (t−h)(b−h) = h² は奇=偶矛盾で解なし）。
-h=2..50 で 77 実例、全て族方程式を満たす（r2prim-2-50.json）。
+**root-1 も積分**（2h | tb+h²−m = tb = h(t+b)、t ≡ b (mod 2) より
+2 | t+b）。**m = h² 型は h 偶のみに存在する**（h 奇では σ = m/h = h
+が奇で、t ≡ b (mod 2) ⟹ t+b 偶 ⟹ root-2 積分条件 σ ≡ t+b (mod 2)
+が不成立）。h 偶の実例は t, b も偶で
+kx = (tb+h²) mod 2h = h·((t+b+h) mod 2) = **0 ちょうど**
+（t+b+h 偶）すなわち原始性の定義 kx ≠ 0 の段階で自明に非原始。
+h=2..50 で 77 実例（すべて h 偶・root-1 積分・kx=0・gcd(tb,h) ≥ h）、
+全て族方程式を満たす（r2prim-2-50.json・追加検証 mh2check）。
 
 ## ROOT2-EXCLUSION への含意（第三の独立ルート）
 

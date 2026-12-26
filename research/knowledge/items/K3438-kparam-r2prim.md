@@ -14,7 +14,7 @@ topics:
 aliases:
 - R2-PRIM (proved, universal): h >= 2, Case A (m < 2h^2), b > t > h, t = b (mod 2) の (m,n) 系 m+n=(t+h)(b+h), mn=2h^2tb の正整数解で原始性 gcd(kx, 2h)=1 (kx=(tb+h^2) mod 2h) を満たすものは root-2 積分性 2h | m−h(t+b) を満たし得ない。証明: kx ≡ A1 = tb+h^2 (mod h) より gcd(kx,h) = gcd(tb,h)、原始性 ⟹ gcd(tb,h)=1。root-2 積分 ⟹ h|m・m=hσ・σn=2h·tb。m+n への代入を σ 倍して mod h で読むと σ·tb ≡ 0 (mod h)、gcd(tb,h)=1 ⟹ h|σ ⟹ m=h²s、Case A ⟹ s=1 ⟹ m=h² ⟹ n=2tb ⟹ tb=h(t+b) ⟹ gcd(tb,h) = h·gcd(t+b,h) ≥ h ≥ 2 > 1 で矛盾。
 - R2-GCD (proved, universal): Case-A root-2 積分解はすべて gcd(tb, h) >= 2（R2-PRIM の補題 A を原始性なしで適用: gcd(tb,h)=1 と仮定すると同じ鎖で矛盾）。
-- M-H2-FAM (proved, universal + 77 witnessed instances): 補題 A の証明は「root-2 積分 + gcd(tb,h)=1」が m=h² に帰着することを示す。m=h² の root-2 積分解は (t−h)(b−h)=h²・tb=h(t+b) を満たし gcd(tb,h) ≥ h で非原始。root-1 も積分（h 奇: tb=h(t+b) 偶で 2h | tb+h²−m = tb; h 偶: t,b 奇で (t−h)(b−h)=h² は奇=偶矛盾で解なし）。h=2..50 で 77 実例すべて族方程式を満たす（r2prim-2-50.json・mIsH2FamOk=77=mIsH2）。
+- M-H2-FAM (proved, universal + 77 witnessed instances): 補題 A の証明は「root-2 積分 + gcd(tb,h)=1」が m=h² に帰着することを示す。m=h² の root-2 積分解は (t−h)(b−h)=h²・tb=h(t+b) を満たし gcd(tb,h) ≥ h で非原始。root-1 も積分（2h | tb+h²−m = tb = h(t+b)、t ≡ b (mod 2) より 2 | t+b）。m=h² 型は h 偶のみに存在（h 奇では σ=m/h=h が奇で t ≡ b (mod 2) ⟹ t+b 偶 ⟹ root-2 積分条件 σ ≡ t+b (mod 2) 不成立）。h 偶の実例は t,b も偶で kx = h·((t+b+h) mod 2) = 0 ちょうど（自明に非原始）。h=2..50 で 77 実例（すべて h 偶・root-1 積分・kx=0・族方程式を満たす・r2prim-2-50.json mIsH2FamOk=77=mIsH2 + 追加検証）。
 - ROOT2-EXCLUSION-3RD (proved, universal): Case-A witness（原始）の root-2 受理排除の第三の独立ルート。(a) K3434 ROOT2-EXCLUSION-A（A 値順序・m>2h²）、(b) K3433 K-DIV の y3−<0（CASEB-EMPTY 経由）に対し、(c) R2-PRIM は root-2 積分性自体が原始性と両立しないことを示す。witness 受理条件・A 値順序・CASEB-EMPTY のいずれも不要で、積分性の段階での排除として最も強い。K3434 R2ONLY-STRUCTURE の有限観測（root-2-only 618 件 h=2..50 すべて非原始）の全称説明。
 relations:
 - type: extends
