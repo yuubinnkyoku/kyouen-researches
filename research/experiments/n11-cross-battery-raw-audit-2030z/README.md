@@ -1061,3 +1061,52 @@ run by the 2030z long-lane session. No new measurements; audit only.
   since ck7 22:04:36Z; 11038 388543 still in flight since
   21:12:26Z.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-34 (0100z, 2026-12-26 ~01:20Z)
+
+- Global recount (fresh 15-kit output/raw listings vs
+  ledger): 13/15 exact; drift: 14497 46 -> 52 done keys on
+  main (0010z takeover #3 ck10-ck14), 6126 29 -> 31 (2315z
+  takeover #5 ck27). All other 13 kits re-confirmed exact.
+- 14497 ck10-ck14 keys audited 6/6 PASS, 0 FAIL - all
+  LOSS(2) @15M standard clean: 477492 (gate 4/4 node-exact
+  9,813,070, third A/B pair-identical 11,485,297, legal
+  109), 475891 (12,333,967 / 14,484,851 / 104), 479028
+  (4,653,660 / 5,395,492 / 109), 490431 (8,922,604 /
+  10,771,964 / 110), 490414 (5,200,323 / 6,059,559 / 110),
+  480502 (3,791,049 / 4,328,147 / 112). 477492 and 475891
+  are runner r4 cold re-measures of the reset-lost r3
+  in-flight keys (owner-disclosed in the ck10/ck11
+  messages).
+- 6126 ck27 keys audited 2/2 PASS, 0 FAIL - both LOSS(2)
+  @15M standard clean: 218358 (5,631,716 / 6,668,144 /
+  103), 218495 (5,901,184 / 6,906,469 / 97).
+- All values match the ck10-ck14 / ck27 commit messages
+  exactly (cross-host determinism; independent re-parse on
+  this host). 40/40 per-key files (done/gate/third/legal/
+  slice x 8) git-blob-sha1 verified vs the fresh directory
+  listings; slice LEGAL derived==expected and slice
+  KEY_DONE == done marker for all 8; legal counts and
+  key_lo/key_hi consistent across gate/third/legal/slice
+  and matching the u62 worklist rows (serves 14497 / 6126);
+  the 8 keys are disjoint from every other kit's ledger
+  (no cross-kit duplication).
+- Fresh 15-kit k18cal census: 262 gate + 131 third rows
+  all pin-exact (2,794,769 / 3,206,199 / ttOv 66,792),
+  0 violations; new brackets since addendum-33: 14497
+  next lineage START (0010z takeover #3), 6126 r16 START
+  (2315z reset recovery), 12741 11th-host START (0035z
+  takeover #5).
+- audit-results.json updated: 14497 kit 46 -> 52, 6126 kit
+  29 -> 31, totals 590 records / 584 unique / 580 LOSS(2)
+  + 5 WIN(1) + 5 INDET-at-30M, 0 FAIL; k18cal census
+  totals 256/128 -> 262/131.
+- Battery status at audit time (observation only): 14497
+  runner r4 active (ck14 01:01:06Z, 52/62, 490393 + 481835
+  in flight); 6126 runner r16 active (ck27 00:42:38Z,
+  31/62, 74775 30M-battery + 218620 in flight); 12741
+  runner r14 active (takeover #5 evidence 00:47:49Z,
+  17/62, 436481 cold re-measure in flight); 11038 388543
+  still in flight since 21:12:26Z.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
