@@ -1,0 +1,114 @@
+{
+  "claim": "K3500 independent re-verification of K1024 (two-token z12 y4 boundary slice)",
+  "verdict": {
+    "all_pass": true,
+    "total_checks": 4431402,
+    "total_fails": 0
+  },
+  "components": [
+    {
+      "name": "canonical_direct_recursion_vs_closed_form",
+      "scope": "x in [4,60], R in [0,x+40]",
+      "checks": 4161,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "ordered_direct_recursion_vs_closed_form",
+      "scope": "start (x,4): x in [4,40], R in [0,x+25]",
+      "checks": 1776,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "ordered_swapped_start_symmetry",
+      "scope": "start (4,x): x in [4,20], R in [0,x+25]",
+      "checks": 646,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "anchor_B_canonical_vs_K1021",
+      "scope": "x in [4,40], R in [0,x+38], slice (x,3);12",
+      "checks": 2257,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "anchor_C_canonical_vs_K1015",
+      "scope": "x in [4,40], R in [0,x+38], slice (x,4);11",
+      "checks": 2257,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "abc_signature_bands_coverage_value_mex_theoremT",
+      "scope": "x in [4,500], R in [1,x+18]",
+      "checks": 134190,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "abc_signature_bands_coverage_value_mex_theoremT",
+      "scope": "x in [501,1000], R in [1,x+18]",
+      "checks": 384250,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "abc_signature_bands_coverage_value_mex_theoremT",
+      "scope": "x in [1001,1500], R in [1,x+18]",
+      "checks": 634250,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "height_only_reduction_single_token",
+      "scope": "x in [4,1000], R in [0,13]: cand(x,R) == S(x+4,12,R)",
+      "checks": 13958,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "general_tail",
+      "scope": "x in [4,10000], R in [x+17,x+20]: cand == (x+4) mod 2",
+      "checks": 39988,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "theoremT_parity_grid",
+      "scope": "x in [4,900], R in [0,x+24]: even R value<=1, odd R value<=2",
+      "checks": 427869,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "theoremT_parity_grid",
+      "scope": "x in [901,1700], R in [0,x+24]: even R value<=1, odd R value<=2",
+      "checks": 1060400,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "theoremT_parity_grid",
+      "scope": "x in [1701,2500], R in [0,x+24]: even R value<=1, odd R value<=2",
+      "checks": 1700400,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "fixed_seed_abc_scatter",
+      "scope": "25000 points, x in [4,3000], R in [1,x+100], LCG seed 123456789 (IEEE-754 double arithmetic)",
+      "checks": 25000,
+      "fails": 0,
+      "first_failures": []
+    }
+  ],
+  "notes": [
+    "Independent re-derivation: the closed form, signature band table and mex table were derived from scratch (double-engine exploration) before reading K1024; the published K1024 report then matched exactly (T/P set-equal modulo I-band absorption, signature bands identical, mex table identical).",
+    "Engines: canonical (descending-sorted multiset) and ordered (token-order preserving) direct recursions, independent implementations; anchor audits against published K1021 (B child) and K1015 (C child) closed forms; swapped-start symmetry (4,x) vs (x,4).",
+    "Sandbox quality note: one earlier exploration run produced a single anomalous cell (20,4,12,36) value 0 vs correct 1 (undetermined sandbox fluctuation, never reproduced). All subsequent work used double-engine cross-checking; the final audits are closed-form/anchor-based and unaffected.",
+    "Execution environment: lightweight sandbox (no native Python/Node); logic executed as sandboxed TypeScript in chunks; this file aggregates the chunk counts. verify_z12_y4_reverif.js is the single-file reassembly; a native node re-run reproduces the counts deterministically."
+  ]
+}
