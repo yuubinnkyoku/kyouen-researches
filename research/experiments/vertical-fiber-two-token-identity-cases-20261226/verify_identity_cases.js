@@ -4,7 +4,7 @@
 // 使い方: node verify_identity_cases.js
 // 期待値は output/audit.json の実測値 (TSサンドボックス 2026-12-26)。
 // 手証明 (report.md) が全パラメータをカバーするため、本スクリプトは確認用。
-// check 4/5 はrepo実ボディ (makeOdd/makeEven, verify_all_y_census.js と同一) で子を評価する。
+// check 4-7 はrepo実ボディ (makeOdd/makeEven, verify_all_y_census.js と同一) で子を評価する。
 
 'use strict';
 
@@ -242,12 +242,60 @@ function checkDiagonalClosedForm() {
   return { points, bad };
 }
 
+// check 6: 対角行 (x=z-y) の恒等式。実ボディで子を評価 (end-to-end)
+function checkDiagonalRows() {
+  let points = 0, bad = 0;
+  for (let y = 1; y <= 40; y++) {
+    const body = bodyFor(y), prev = bodyFor(y - 1);
+    for (let z = 2 * y; z <= 2 * y + 60; z++) {
+      const x = z - y;
+      for (let R = 1; R <= z + 80; R++) {
+        points++;
+        const A = (x === y) ? prev(z, y, R - 1) : body(z, x - 1, R - 1);
+        const B = prev(z, x, R - 1);
+        const opts = [A, B, 1 ^ body(z - 1, x, R - 1)];
+        if (mex(opts) !== body(z, x, R)) bad++;
+      }
+    }
+  }
+  return { points, bad };
+}
+
+// check 7: d=-Y+1 閉形式 E_y(z',R') (report.md定理4) の実ボディ照合
+function checkEClosedForm() {
+  let points = 0, bad = 0;
+  for (let y = 1; y <= 40; y++) {
+    const body = bodyFor(y);
+    for (let z2 = 2 * y - 1; z2 <= 2 * y + 60; z2++) {
+      const x = z2 - y + 1;
+      for (let R2 = 0; R2 <= z2 + 80; R2++) {
+        points++;
+        const off = R2 - z2;
+        const T = odd(R2) && R2 <= z2 - (odd(z2) ? 0 : 1);
+        let Pv = false;
+        if (odd(y)) {
+          if (odd(z2)) Pv = odd(off) && 1 <= off && off <= y;
+          else Pv = (odd(off) && 1 <= off && off <= y - 2) || off >= y;
+        } else {
+          if (odd(z2)) Pv = odd(off) && 1 <= off && off <= y - 1;
+          else Pv = (odd(off) && 1 <= off && off <= y - 1) || off >= y + 1;
+        }
+        const E = T ? 2 : (Pv ? 1 : 0);
+        if (E !== body(z2, x, R2)) bad++;
+      }
+    }
+  }
+  return { points, bad };
+}
+
 const EXPECTED = {
   reduced_lemma: { points: 1998000, bad: 0 },
   deep_merge_full: { points: 15997860, bad: 0 },
   upper_tail_fragment: { points: 1842950, bad: 0 },
   boundary_merge_identity: { points: 368440, bad: 0 },
   diagonal_closed_form: { points: 370880, bad: 0 },
+  diagonal_rows_identity: { points: 368440, bad: 0 },
+  e_closed_form: { points: 375720, bad: 0 },
 };
 
 const results = {
@@ -256,6 +304,8 @@ const results = {
   upper_tail_fragment: checkUpperTail(),
   boundary_merge_identity: checkBoundaryMerge(),
   diagonal_closed_form: checkDiagonalClosedForm(),
+  diagonal_rows_identity: checkDiagonalRows(),
+  e_closed_form: checkEClosedForm(),
 };
 
 let ok = true;
