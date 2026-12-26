@@ -26,6 +26,9 @@ relations:
 - type: related
   target: K2563
   note: L4 証明の鏡映構成（タイトケースから鏡映を強制し不動点で矛盾）の延長として提唱されたが、ニアタイト構成は中心の格子線上配置を強制しないことが反例で確定。L4 自体は拡張センサス 622,388 類でも違反 0
+- type: related
+  target: K3327
+  note: Lemma CD の k=3 制限（= K3-RED 不等式）が K3-RED-FINAL として決着（q0 奇で全称成立・q0 偶で K3326 が否認）。k ≥ 4 の族は未解決のまま
 artifacts:
 - path: research/experiments/slack-symmetry-ext-1705z-20261225/README.md
   role: proof
@@ -57,7 +60,7 @@ artifacts:
 - path: research/experiments/l4-tightness-refutation-0730z-20261217/outputs/dgap0.json
   role: data
   note: dgap ≤ 0 分類出力（28 類の明細）
-scope: 奇数側・偶数側とも反証確定（各反例は有限計算で完結・2 実装一致・鏡映非存在は初等論証）。c/d ⟹ slack ≥ 4（Lemma CD）と「最適類 ⟹ slack ≥ 4」は有限観測で全称未証明。11×11 空盤は UNKNOWN 不変・verdicts 不消費
+scope: 奇数側・偶数側とも反証確定（各反例は有限計算で完結・2 実装一致・鏡映非存在は初等論証）。c/d ⟹ slack ≥ 4（Lemma CD）と「最適類 ⟹ slack ≥ 4」は有限観測で全称未証明（ただし Lemma CD の k=3 制限（= K3-RED 不等式）は K3-RED-FINAL（K3327）として決着: q0 奇で全称成立・q0 偶で K3326 が否認）。11×11 空盤は UNKNOWN 不変・verdicts 不消費
 evidence: refuted_by_counterexample_M3265445_q0_11_w0_2_5_slack0_asymmetric_two_implementations_agree_reflection_families_enumerated_88_asym_slack_le_4_in_11_orbits_odd_extension_census_622388_odd_classes_even_side_also_refuted_32_asym_in_4_orbits_min_M3272650_q0_9_even_census_505864_classes_published_band_reproduced_old_census_true_only_on_M_le_1e6_q0_le_33_determinism_3x_byte_identical
 ---
 

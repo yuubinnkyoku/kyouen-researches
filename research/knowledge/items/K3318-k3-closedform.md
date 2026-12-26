@@ -1,6 +1,6 @@
 ---
 id: K3318
-title: "k=3（6 点）鏡映類の ncut5 閉形式と nd の 1 次元還元（K3-EXH・K3-ND・K3-NCUT・K3-RED）: ちょうど 3 つの鏡映ペアからなる type c/d 類では全 5 点部分集合が 2 フルペア+1 単点型（組合せ論的必然）で、ndiagMin が u 端点のみの 1 次元最小化と厳密一致し、ncut5 が中心 range と上位 2 半幅の閉形式で書ける（全称・初等証明）。系として Lemma CD の k=3 制限は 3 区間端点の有限次元不等式 min_m max(range(A_m∪{a_m}), range(A_m∪{b_m})) ≤ 2·max(X, Y+y_(2)) − 6 と同値（不等式自体は全称未証明・両帯 112,176 類で違反 0・k=3 は c/d 類の約 28%）"
+title: "k=3（6 点）鏡映類の ncut5 閉形式と nd の 1 次元還元（K3-EXH・K3-ND・K3-NCUT・K3-RED）: ちょうど 3 つの鏡映ペアからなる type c/d 類では全 5 点部分集合が 2 フルペア+1 単点型（組合せ論的必然）で、ndiagMin が u 端点のみの 1 次元最小化と厳密一致し、ncut5 が中心 range と上位 2 半幅の閉形式で書ける（全称・初等証明）。系として Lemma CD の k=3 制限は 3 区間端点の有限次元不等式 min_m max(range(A_m∪{a_m}), range(A_m∪{b_m})) ≤ 2·max(X, Y+y_(2)) − 6 と同値（不等式は K3-RED-FINAL として決着: q0 奇で全称成立（K3325+K3327）・q0 偶で否認（K3326）・k=3 は c/d 類の約 28%）"
 kind: proposition
 status: proved
 topics:
@@ -13,7 +13,7 @@ aliases:
 - K3-EXH (proved, universal): if a type c or d mirror class C (6 points) is partitioned by its reflection into exactly 3 pairs P_i = {p_i, sigma p_i} (no fixed points), then every 5-subset of C consists of 2 full pairs plus 1 singleton of the third pair (5 = 2+2+1 is the only composition of 5 into 3 parts each <= 2).
 - K3-ND (proved, universal): hence for k=3 classes ndiagMin(C) = min over m of max(range(A_m union {a_m}), range(A_m union {b_m})) with A_m = E(P_i) union E(P_j), {i,j} = complement of m, {a_m, b_m} = E(P_m) — the LEM-3PAIR formula is exhaustive over ALL 5-subsets. Machine-checked exact equality on all 112,176 k=3 c/d classes of both bands (0 failures).
 - K3-NCUT (proved, universal): ncut5 closed form. Type d (pairs (x_i, +-y_i)): ncut5 = 1 + max(X, Y + y2) where X = range(x_1,x_2,x_3) (center range), Y = max half-width, y2 = second-largest half-width; the minimum is attained by removing a point of the widest pair. Type c (pairs (+-x_i, y_i)): ncut5 = 1 + max(X+ + x2, Yr) where X+ = max x, x2 = second-largest x, Yr = range(y_1,y_2,y_3). Machine-checked against census ncut5 on all 112,176 classes (0 failures).
-- K3-RED (proved, universal): for k=3 classes minTriple = U_full (only one orbit triple) and Lemma CD is EQUIVALENT to the finite-dimensional endpoint inequality min_m max(range(A_m union {a_m}), range(A_m union {b_m})) <= 2*max(X, Y+y2) - 6 (type d; type c is the mirror). The inequality itself is unproved; machine-verified 0 violations on 112,176 classes. In-band observation: no k=3 class appears among the 3-pair route violators (1,984/1,236) or hard classes (1,796/1,124), so U_full = minTriple <= 2n-8 holds for every k=3 c/d class in both bands and all H2 violators (c/d side) have k >= 4. Tightness (addendum 2): the stronger-looking H2-k3 form U_full <= 2*max(X, Y+y2) - 6 holds with EQUALITY at M=325 (q0=3, 4 classes, upper arc {(-5,2),(1,6),(4,5)}, center (2/3,0)): the constant -6 is optimal and any proof must be exact there. Even band minimum h2slack is 4. All slacks/h2slacks are even (uniform parity: every point of every class satisfies u = M - w0x - w0y mod 2, the even-M extension of K2563 L1 via the same circle-mod-2 argument).
+- K3-RED (proved, universal): for k=3 classes minTriple = U_full (only one orbit triple) and Lemma CD is EQUIVALENT to the finite-dimensional endpoint inequality min_m max(range(A_m union {a_m}), range(A_m union {b_m})) <= 2*max(X, Y+y2) - 6 (type d; type c is the mirror). The inequality itself is now SETTLED as the K3-RED-FINAL dichotomy (K3327): D >= 6 holds universally for q0 odd (odd band by the K3325 chain, M-even band by K3327 L-ODDGAP + EVEN-REDUCE) and fails for q0 even (K3326 counterexamples, D in {4,5}); machine-verified 0 violations on 112,176 classes (all q0 odd). In-band observation: no k=3 class appears among the 3-pair route violators (1,984/1,236) or hard classes (1,796/1,124), so U_full = minTriple <= 2n-8 holds for every k=3 c/d class in both bands and all H2 violators (c/d side) have k >= 4. Tightness (addendum 2): the stronger-looking H2-k3 form U_full <= 2*max(X, Y+y2) - 6 holds with EQUALITY at M=325 (q0=3, 4 classes, upper arc {(-5,2),(1,6),(4,5)}, center (2/3,0)): the constant -6 is optimal and any proof must be exact there. Even band minimum h2slack is 4. All slacks/h2slacks are even (uniform parity: every point of every class satisfies u = M - w0x - w0y mod 2, the even-M extension of K2563 L1 via the same circle-mod-2 argument).
 relations:
 - type: depends_on
   target: K3317
@@ -23,10 +23,13 @@ relations:
   note: 類・ncut5・ndiagMin・鏡映型の定義は K2563 の枠組みを使用
 - type: related
   target: K2569
-  note: Lemma CD 残枝の k=3 制限が 3 区間端点の有限次元不等式に還元（c/d 類の約 28% を占める族）
+  note: Lemma CD 残枝の k=3 制限が 3 区間端点の有限次元不等式に還元（c/d 類の約 28% を占める族）。還元先の不等式は K3-RED-FINAL（K3327）として決着（q0 奇で全称成立・q0 偶で K3326 が否認）
 - type: related
   target: K3317
   note: k=3 では 3 ペア経路（minTriple）= H2（U_full）と一致し、K3317 の H2 棄却の違反類はすべて k >= 4 であることと整合
+- type: related
+  target: K3327
+  note: K3-RED 不等式を K3-RED-FINAL（D ≥ 6 ⟺ q0 奇）として決着。奇数帯は K3325 チェーン・M 偶帯は L-ODDGAP + EVEN-REDUCE・q0 偶は K3326 の反例
 artifacts:
 - path: research/experiments/cd-structural-2235z-20261225/README.md
   role: experiment-report
@@ -174,10 +177,12 @@ k=3 類の slack（= 2n−4−nd）と H2-k3 の隙間（h2slack = 2n−8−U_fu
 
 K3-EXH・K3-ND・K3-NCUT・K3-RED は全称・初等証明（本文）。機械確認は
 独立実装による数値確認で証明の代替ではない。K3-RED 右辺の不等式
-（= Lemma CD の k=3 制限）は**全称未証明**（両帯 112,176 類で違反 0・
+（= Lemma CD の k=3 制限）は**K3-RED-FINAL（K3327）として決着**:
+q0 奇で全称成立（奇数帯 K3325 チェーン + M 偶帯 K3327）・q0 偶で
+K3326 の反例により否認（両帯 112,176 類はすべて q0 奇で違反 0・
 H2-k3 形式は M=325 で等号なので定数 −6 は最適）。
 k=3 類は c/d 類の約 28%（112,176/401,688）を占めるので、この族の
-不等式証明が得られれば Lemma CD は当該 28% で全称成立する
-（残りは k ≥ 4 の族で、ハード類の片側弧経路が独立に必要）。
+不等式証明は q0 奇で得られた（K3-RED-FINAL）ので Lemma CD は当該 28% の
+q0 奇側で全称成立する（残りは k ≥ 4 の族と q0 偶側で、ハード類の片側弧経路が独立に必要）。
 11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施
 （repo checkout なし・慣例開示）。
