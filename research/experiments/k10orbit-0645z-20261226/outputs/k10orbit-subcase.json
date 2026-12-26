@@ -1,0 +1,540 @@
+{
+ "mode": "subcase",
+ "checks": [
+  {
+   "name": "O1: type R passes {1,3,5,7,9} / fails {0,2,4,6,8,10}; type M passes {0,2,4,6,8,10} / fails {1,3,5,7,9}; exactly one forced unit per (rep, passing orbit, kx, aq)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "conjugation lemma: aq=0 candidate im form = -(aq=1 form) for all (type, rep, orbit, kx)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "eps forms: free orbits per rep as predicted (R: O_1/O_3; M: (3,2)/(3,4) O_8, (2,3)/(4,3) O_6+O_10 - TWO free orbits for (2,3)/(4,3), a first); kx mirror negation; exact forms incl. NEW m=10 endpoint forms (-237,3116)/(237,-3116)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "m=10 endpoint sign structure: (3,2)/(3,4) endpoints FIXED (always neg/pos); (2,3)/(4,3) O_10 FREE with |ca+cb| = 2879; canonical ordering a>=b forces 3116a-237b > 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "BRANCH EXCLUSION: thresholds ordered 4/3 < 3116/237, so (2,3) never realizes (e6,e10)=(0,0) and (4,3) never (1,1); three realizable branches per rep (18 grounding keys total)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "borders: 237a=3116b -> q=5^10 t^2; 336a=527b -> 5^8 t^2; 7a=24b -> 625t^2; 44a=117b -> 5^6 t^2; 3a=4b -> 25t^2 (never prime)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "L0 lift: pi5^j pi5c^(10-j) = 5*pi5^(j-1) pi5c^(9-j) for all j in 1..9 (K3406)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "gap divisibility (symbolic, 6-lattice): all re-gap linear forms divisible by the claimed constants for every (type, rep, branch, pair) incl. NEW 1422 | gap(0,10)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Gt structure (LEMMA G): R Gt in {25,15625} (25 = 25x K=8 Gt=1 branches); M Gt=1 returns for (3,2)/(3,4) always and (2,3) e10=1 / (4,3) e10=0, else 25; G(O_0,O_10) = 5^10 (9765625, NEW largest) iff eps(O_0)=1,eps(O_10)=0, else q",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "grounding: smallest real instance per (type, rep, eps-branch) satisfies the full theorem (18/18 keys; 2 of 20 nominal branches excluded by check 4b)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "all_ok": true,
+ "forms": {
+  "R(1, 0)_O1": {
+   "im_form": [
+    -1680,
+    2635
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "R(1, 0)_O3": {
+   "im_form": [
+    -3000,
+    -875
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(1, 0)_O5": {
+   "im_form": [
+    0,
+    -3125
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(1, 0)_O7": {
+   "im_form": [
+    3000,
+    -875
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(1, 0)_O9": {
+   "im_form": [
+    1680,
+    2635
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(0, 1)_O1": {
+   "im_form": [
+    -2635,
+    -1680
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(0, 1)_O3": {
+   "im_form": [
+    875,
+    -3000
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "R(0, 1)_O5": {
+   "im_form": [
+    3125,
+    0
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(0, 1)_O7": {
+   "im_form": [
+    875,
+    3000
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(0, 1)_O9": {
+   "im_form": [
+    -2635,
+    1680
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(5, 0)_O1": {
+   "im_form": [
+    1680,
+    -2635
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "R(5, 0)_O3": {
+   "im_form": [
+    3000,
+    875
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(5, 0)_O5": {
+   "im_form": [
+    0,
+    3125
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(5, 0)_O7": {
+   "im_form": [
+    -3000,
+    875
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(5, 0)_O9": {
+   "im_form": [
+    -1680,
+    -2635
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(0, 5)_O1": {
+   "im_form": [
+    2635,
+    1680
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "R(0, 5)_O3": {
+   "im_form": [
+    -875,
+    3000
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "R(0, 5)_O5": {
+   "im_form": [
+    -3125,
+    0
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(0, 5)_O7": {
+   "im_form": [
+    -875,
+    -3000
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "R(0, 5)_O9": {
+   "im_form": [
+    2635,
+    -1680
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(3, 2)_O0": {
+   "im_form": [
+    -3116,
+    237
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(3, 2)_O2": {
+   "im_form": [
+    -1100,
+    -2925
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(3, 2)_O4": {
+   "im_form": [
+    2500,
+    -1875
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(3, 2)_O6": {
+   "im_form": [
+    2500,
+    1875
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(3, 2)_O8": {
+   "im_form": [
+    -1100,
+    2925
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "M(3, 2)_O10": {
+   "im_form": [
+    -3116,
+    -237
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(2, 3)_O0": {
+   "im_form": [
+    237,
+    3116
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(2, 3)_O2": {
+   "im_form": [
+    -2925,
+    1100
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(2, 3)_O4": {
+   "im_form": [
+    -1875,
+    -2500
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(2, 3)_O6": {
+   "im_form": [
+    1875,
+    -2500
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "M(2, 3)_O8": {
+   "im_form": [
+    2925,
+    1100
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(2, 3)_O10": {
+   "im_form": [
+    -237,
+    3116
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "M(3, 4)_O0": {
+   "im_form": [
+    3116,
+    -237
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(3, 4)_O2": {
+   "im_form": [
+    1100,
+    2925
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(3, 4)_O4": {
+   "im_form": [
+    -2500,
+    1875
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(3, 4)_O6": {
+   "im_form": [
+    -2500,
+    -1875
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(3, 4)_O8": {
+   "im_form": [
+    1100,
+    -2925
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "M(3, 4)_O10": {
+   "im_form": [
+    3116,
+    237
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(4, 3)_O0": {
+   "im_form": [
+    -237,
+    -3116
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(4, 3)_O2": {
+   "im_form": [
+    2925,
+    -1100
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(4, 3)_O4": {
+   "im_form": [
+    1875,
+    2500
+   ],
+   "class_kx1": "pos",
+   "class_kx5": "neg"
+  },
+  "M(4, 3)_O6": {
+   "im_form": [
+    -1875,
+    2500
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  },
+  "M(4, 3)_O8": {
+   "im_form": [
+    -2925,
+    -1100
+   ],
+   "class_kx1": "neg",
+   "class_kx5": "pos"
+  },
+  "M(4, 3)_O10": {
+   "im_form": [
+    237,
+    -3116
+   ],
+   "class_kx1": "free",
+   "class_kx5": "free"
+  }
+ },
+ "ground": [
+  {
+   "q": 13,
+   "key": "('M', (3, 2), (0, 0, 1, 1, 1, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 37,
+   "key": "('R', (0, 1), (0, 1, 1, 1, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 61,
+   "key": "('R', (0, 5), (1, 1, 0, 0, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 73,
+   "key": "('M', (2, 3), (1, 0, 0, 1, 1, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 97,
+   "key": "('M', (3, 4), (1, 1, 0, 0, 0, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 109,
+   "key": "('M', (4, 3), (0, 1, 1, 0, 0, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 157,
+   "key": "('R', (5, 0), (1, 1, 1, 0, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 181,
+   "key": "('M', (4, 3), (0, 1, 1, 1, 0, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 193,
+   "key": "('R', (0, 1), (0, 0, 1, 1, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 229,
+   "key": "('M', (3, 2), (0, 0, 1, 1, 0, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 241,
+   "key": "('M', (3, 4), (1, 1, 0, 0, 1, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 313,
+   "key": "('R', (1, 0), (1, 0, 0, 1, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 349,
+   "key": "('R', (0, 5), (1, 0, 0, 0, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 397,
+   "key": "('R', (1, 0), (0, 0, 0, 1, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 433,
+   "key": "('R', (5, 0), (0, 1, 1, 0, 0))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 1117,
+   "key": "('M', (2, 3), (1, 0, 0, 0, 1, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 1609,
+   "key": "('M', (4, 3), (0, 1, 1, 0, 0, 1))",
+   "ok": true,
+   "detail": "ok"
+  },
+  {
+   "q": 3853,
+   "key": "('M', (2, 3), (1, 0, 0, 1, 1, 0))",
+   "ok": true,
+   "detail": "ok"
+  }
+ ],
+ "ground_keys": [
+  "('M', (2, 3), (1, 0, 0, 0, 1, 1))",
+  "('M', (2, 3), (1, 0, 0, 1, 1, 0))",
+  "('M', (2, 3), (1, 0, 0, 1, 1, 1))",
+  "('M', (3, 2), (0, 0, 1, 1, 0, 0))",
+  "('M', (3, 2), (0, 0, 1, 1, 1, 0))",
+  "('M', (3, 4), (1, 1, 0, 0, 0, 1))",
+  "('M', (3, 4), (1, 1, 0, 0, 1, 1))",
+  "('M', (4, 3), (0, 1, 1, 0, 0, 0))",
+  "('M', (4, 3), (0, 1, 1, 0, 0, 1))",
+  "('M', (4, 3), (0, 1, 1, 1, 0, 0))",
+  "('R', (0, 1), (0, 0, 1, 1, 0))",
+  "('R', (0, 1), (0, 1, 1, 1, 0))",
+  "('R', (0, 5), (1, 0, 0, 0, 1))",
+  "('R', (0, 5), (1, 1, 0, 0, 1))",
+  "('R', (1, 0), (0, 0, 0, 1, 1))",
+  "('R', (1, 0), (1, 0, 0, 1, 1))",
+  "('R', (5, 0), (0, 1, 1, 0, 0))",
+  "('R', (5, 0), (1, 1, 1, 0, 0))"
+ ]
+}
