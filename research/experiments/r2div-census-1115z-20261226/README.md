@@ -1,4 +1,4 @@
-# root-1 受理の自動性・GCD 精密化・スケーリング構造・OQ2 反例・p 進精確恒等式 (K3443/K3444/K3450/K3453)
+# root-1 受理の自動性・GCD 精密化・スケーリング構造・OQ2 反例・p 進精確恒等式・奇数σ 4 分割 (K3443/K3444/K3450/K3453/K3454)
 
 実験 ID: r2div-census-1115z-20261226 (fastlane 高速レーン・単独セッション)
 対象: K3438 open questions（m=h² 族の個数公式・非原始 witness の
@@ -50,6 +50,13 @@
    v_p(tb) = v_p(h) + v_p(σ) − v_p(2h−σ) + v_p(t+b−σ+h)。
    h | tb の失敗の完全局所化と gcd(tb,h)=h 支配性（93.6%）の
    定量分解（K3450 open 1 に回答）。
+9. **R2-ODD-CENSUS / ODD-H-EXCLUSION / COMPLETE-CENSUS-4WAY
+   （全称・K3454）**: 出版済み全 census が偶数 σ のみを走査して
+   いた盲点を発見。奇数 σ（root-2 積分 ⟺ t+b 奇）の約数双射を
+   両側で定式化し、h 奇での空集合（ODD-H-EXCLUSION）を手証明。
+   Case-A root-2 積分 MN-解（h | m・b > t ≥ 1）の完全 4 分割。
+   census: 奇数 σ den<0 側 214 解・den>0 側 313,092 解（h ≤ 1000）・
+   SMALLG-60K・TB-EXACT 新母集団交叉検証（違反 0）。
 
 記号は K3432 MN-REDUCE / K3434 / K3438 を引き継ぐ:
 h ≥ 2、正準母集団 b > t > h、t ≡ b (mod 2)、MN 系
@@ -420,6 +427,83 @@ M=53,878・Mfail=19,923・失敗素数は 13 (130)・17 (5) まで延びる）�
 (h/d) | e（TB-DIV/GCD-SIGMA 等価形）も違反 0。σ=h 族は h ≤ 500 で
 1,832 解すべて自動（v_p(g)=v_p(σ)）かつ d=h。
 
+## 定理 R2-ODD-CENSUS・ODD-H-EXCLUSION（全称・手証明・K3454・奇数σ 母集団の発見と 4 分割完了）
+
+**盲点の発見**: 出版済みの全 census（K3440 R2-COUNT・K3444
+PNEG-CENSUS・本キットの正準 census）は偶数 σ のみを走査してきた
+（実装上 `sig % 2 !== 0 continue` / `sig += 2`）。これは
+R2ONLY-STRUCTURE（K3434）の「正準母集団では t+b 偶 ⟹ σ 偶」の
+帰結であり正準 census としては正しいが、**MN-解空間としては
+奇数 σ 側（root-2 積分 ⟺ t+b 奇）が完全に未走査**だった。
+奇数 σ では root-2 積分性 2h | m−h(t+b)（m = hσ）は 2 | σ−t−b、
+すなわち t+b 奇と同値になる。本節はこの母集団を定義・走査・定理化する。
+
+**定理 R2-ODD-CENSUS（全称）**: DIV-CENSUS / PNEG-CENSUS の約数双射は
+奇数 σ にも拡張される。h ≥ 2 と奇数 σ（1 ≤ σ ≤ 2h−1）を固定し、
+g := 2h−σ（奇数・正）・C := hσ((σ−h)²+h²) とおく。このとき
+
+- **den>0 側（X = gt−σh > 0）**: b > t ≥ 1・t+b 奇・X > 0 を満たす
+  root-2 積分 MN-解 ⟺ C の約数対 (X, Y)（XY = C・X ≡ Y ≡ −σh
+  (mod g)・X+Y ≡ g−2σh (mod 2g)・X < Y・X ≥ g−σh）が一対一対応
+  （t = (X+σh)/g・b = (Y+σh)/g・b > 0 は pole > σ−h から自動）。
+- **den<0 側（X = gt−σh < 0）**: b > t ≥ 1・t+b 奇・t < σ−h を満たす
+  root-2 積分 MN-解 ⟺ C の約数対 (X′, Y′)（X′Y′ = C・
+  X′ ≡ Y′ ≡ σh (mod g)・X′+Y′ ≡ 2σh−g (mod 2g)・
+  σh−g(σ−h) < X′ ≤ σh−g・X′ > Y′）が一対一対応
+  （t = (σh−X′)/g・b = (σh−Y′)/g）。
+
+**証明**: 完成平方 (gt−σh)(gb−σh) = C と整数性条件の翻訳は
+DIV-CENSUS / PNEG-CENSUS と同一。違いは同奇偶条件の置換のみ:
+t+b = (X+Y+2σh)/g（den>0 側）が奇 ⟺ X+Y ≡ g−2σh (mod 2g)・
+t+b = (2σh−X′−Y′)/g（den<0 側）が奇 ⟺ X′+Y′ ≡ 2σh−g (mod 2g)。
+逆方向で n = 2htb/σ の正整数性は (C) の mod σ 読みで自動
+（2h = σ+g なので σ | 2htb ⟺ σ | gtb・(C) より gtb = σhS）。
+root-2 積分は σ−t−b 偶（σ 奇・t+b 奇）で自動。∎
+
+手照合（h=2・σ=3・g=1・C=30）: 約数対 (1,30),(2,15),(3,10),(5,6) は
+すべて X+Y 奇を満たし (t,b) = (7,36),(8,21),(9,16),(11,12) に対応
+（4 解・全行 MN 系 BigInt 検証済み・m = 6・n = 336）。
+
+**定理 ODD-H-EXCLUSION（全称）**: h 奇なら奇数 σ の root-2 積分
+MN-解は存在しない（den>0・den<0 両側）。
+**証明**: (C) g·tb = σhS（S = t+b−σ+h）を mod 2 で読む。
+h 奇・σ 奇 ⟹ g = 2h−σ 奇・k = σ−h 偶。root-2 積分より
+t+b 奇 ⟹ S = t+b−k 奇。g・σ・h・S すべて奇なので
+tb ≡ 1 (mod 2) ⟹ t, b とも奇 ⟹ t+b 偶で矛盾。∎
+実測: den<0 側で h 奇 499 帯（h ≤ 1000）0 解・den>0 側 313,092 解中
+h 奇 0（観測全解 214 + 313,092 がすべて h 偶）。
+
+**系 COMPLETE-CENSUS-4WAY（全称）**: h ≥ 2 に対し、Case-A root-2 積分
+MN-解で h | m・b > t ≥ 1 のものは、σ の偶奇と X = gt−σh の符号で
+4 領域に**完全分割**される: (1) 偶数 σ・X > 0（K3440 R2-COUNT・
+正準解を含む）・(2) 偶数 σ・X < 0（K3444 PNEG-CENSUS）・
+(3) 奇数 σ・X > 0・(4) 奇数 σ・X < 0（いずれも R2-ODD-CENSUS）。
+X = 0 は den = 0 で解なし・σ = 2h は Case A（m < 2h²）で不可。
+各領域は C の約数対の有限列挙に落ちる。正準母集団の定義
+（t ≡ b mod 2）上、領域 (3)(4) の解は正準外であり、witness の
+定義・受理条件（K3434 系）への影響はない（t > h の解も
+t+b 奇なので正準母集団には属さない）。
+
+**census 数値（有限・決定的・全行 BigInt MN 検証）**:
+- 奇数 σ den<0 側: h ≤ 1000 で **214 解**（83,208,250 候補）。
+  最小例 (h,σ,t,b) = (90,135,20,27)・m = 12,150・n = 720・g = 45。
+  g はすべて奇数（最小 17・gDist は pnegodd-2-1000.json）。
+- 奇数 σ den>0 側: h ≤ 1000 で **313,092 解**（2,498,517,825 候補）。
+  うち t > h は 290,509（92.8%・ただし正準母集団の条件 t ≡ b
+  (mod 2) は満たさない）。最小例 (2,3,7,36)・m = 6・n = 336・g = 1。
+  偶数 σ の census では原理的に列挙できなかった大母集団である。
+- **SMALLG-60K**: den<0 側の小 g 空集合性を 60 倍拡張。
+  偶数 g ∈ {2,4,6,8,12,16}: h ≤ 60,000（1.08×10¹⁰ 候補）で空。
+  奇数 g ∈ {1,3,…,15}: h ≤ 60,000（8.10×10⁹ 候補・h 偶のみ）で空。
+  最小 g は 17（7 ヒット・h ≤ 60,000・すべて 17 | h）。
+  g = 1 は den>0 側では到達可能（h = 2）なので、空集合性は
+  den<0 固有の現象。
+
+**TB-EXACT 交叉検証（有限）**: K3453 の母集団非依存定理群を、
+出版時に未知だった母集団で検証した。新 214 行 + g=17 の 7 行の
+すべてで恒等式・⟺・FAIL-LOCUS・AUTO-DIV の違反 0・
+d = h は 125/214・7/7。rad(g) | h は 188/214（有限観測・非全称）。
+
 ## 機械検証（すべて決定的・byte-identical 再現）
 
 1. **L1 除数 census**: P1（scan と同母集団）= 3,266 件で
@@ -457,6 +541,14 @@ M=53,878・Mfail=19,923・失敗素数は 13 (130)・17 (5) まで延びる）�
     出版値と一致）・h=2..500 の 241,382 解・PNEG 312 解（h≤500）・
     1,079 解（h≤1000）の全行で恒等式・⟺・FAIL-LOCUS・AUTO-DIV の
     違反 0・(h/d) | e の違反 0（全行 BigInt MN 再検証・決定的）。
+12. **PNEG-ODD（pnegodd.js / pnegoddp.js / pnegsmallg.js）**:
+    奇数 σ den<0 census 214 解（h≤1000）と den>0 count 313,092 解
+    （h≤1000）・小 g 空集合 scan（偶数 g・奇数 g・h≤60,000）。
+    全ヒット行で MN 系・root-2 積分・Case A を BigInt 再検証。
+    ODD-H-EXCLUSION の実測（h 奇 0 解）。TB-EXACT 交叉検証は
+    pnegodd.js 内蔵（214 + 7 行で違反 0）。決定性: 全出力
+    2 回実行で byte-identical（pnegodd small は tbx ブロック
+    統合後に再採取・両回一致）。
 
 ## 再現
 
@@ -474,11 +566,18 @@ node scripts/pnegcensus.js 2 1000 > outputs/pnegcensus-2-1000.json
 node scripts/tbexact.js 2 200 outputs/pnegcensus-2-500.json > outputs/tbexact-2-200.json
 node scripts/pnegcensus.js 2 1000 dump > /tmp/pneg1000-dump.json
 node scripts/tbexact.js 2 500 /tmp/pneg1000-dump.json > outputs/tbexact-2-500.json
+node scripts/pnegodd.js 2 1000 census > outputs/pnegodd-2-1000.json
+node scripts/pnegoddp.js 2 1000 count > outputs/pnegoddp-count-2-1000.json
+node scripts/pnegodd.js 2 60000 small > outputs/pnegodd-small-2-60000.json
+node scripts/pnegsmallg.js 2 60000 > outputs/pnsg-2-60000.json
 ```
 
 - r2div.js 2 120: 約 34 秒（L1 除数 census + L2 厳密 σ-走査 + L3 m-走査 + 全チェック）。
 - pnegcensus.js 2 1000: 約 2 分（10.7 億候補の窓走査込み・決定的）。
 - tbexact.js 2 500: 約 3 秒（合同ステップ列挙・PNEG h≤1000 行検証込み）。
+- pnegodd.js 2 1000 census: 約 1 秒・pnegoddp.js 2 1000 count: 約 27 秒・
+  pnegodd.js 2 60000 small: 約 1 分 40 秒・pnegsmallg.js 2 60000:
+  約 2 分（すべて決定的・候補数は各出力の candidates フィールド）。
 - K3432 kit（research/experiments/dmin-mnscan-1015z-20261226/outputs/）の
   mscan 出力は参照のみ（本キットに複製なし・K3434 と同じ規約）。
 - witset-2-120.json（160KB・6,497 witness 行）は witdump モードで
@@ -489,7 +588,7 @@ node scripts/tbexact.js 2 500 /tmp/pneg1000-dump.json > outputs/tbexact-2-500.js
 - **全称定理（手証明・本キット独自）**: ACCEPT-AUTO・Y3-POS・
   GCD-REFINE・DESCENT・INT-ASCENT・ASCENT-PRIM・M-H2-EXACT・
   PNEG-CENSUS・COMPLETE-CENSUS・TB-EXACT・EXACT-FAIL・FAIL-LOCUS・
-  AUTO-DIV。
+  AUTO-DIV・R2-ODD-CENSUS・ODD-H-EXCLUSION・COMPLETE-CENSUS-4WAY。
   いずれも初等（合同・gcd・有理根定理・不等式・p 進付値）で
   CASEB-EMPTY に依存しない。
 - **独立再発見（出版済み・新規主張なし）**: DIV-CENSUS（= K3440
@@ -505,6 +604,12 @@ node scripts/tbexact.js 2 500 /tmp/pneg1000-dump.json > outputs/tbexact-2-500.js
 - **母集団の区別**: published 3,266/618（h=2..50）は den>0 母集団
   （t > h を含まない）で、正準母集団の厳密値は 2,877/510
   （K3440 SIGMA-DOMAIN と一致）。全称定理への影響なし（SCAN-GAP 節）。
+- **奇数σ 母集団の位置づけ（K3454）**: 214 + 313,092 解
+  （h≤1000）は本物の Case-A root-2 積分 MN-解だが、正準母集団の
+  定義（t ≡ b mod 2）の外にある（t+b 奇）。census 数値は有限計算。
+  COMPLETE-CENSUS-4WAY の分割構造は全称。SMALLG-60K の空集合性は
+  有限観測（h≤60,000）。rad(g) | h（188/214）も有限観測・非全称。
+  witness の定義・受理条件への影響なし（正準母集団外のため）。
 
 ## open questions（次課題）
 
@@ -524,12 +629,19 @@ node scripts/tbexact.js 2 500 /tmp/pneg1000-dump.json > outputs/tbexact-2-500.js
    2 次の合同方程式になり DIV-CENSUS のような線形化はできない。
    非原始 witness の完全分類（OQ2 の全称版）には root-1 側の
    core 積分性 2h' | X1' の構造解析が必要。
+5. **奇数σ 側の構造（K3454 新規）**: den<0 側で g ≥ 17 が必要な
+   理論的説明（偶数 σ 側の g ≥ 10 と対になる現象か）・
+   17 | h の強制（7/7 ヒット・rad(g) | h は 188/214）が全称か・
+   den>0 側 313,092 解（h≤1000）の密度・漸近・kx primitivity
+   （奇数σ 解は kx = (tb+h²) mod 2h の定義域外の母集団で
+   原始性の拡張定義が必要）。
 
 ## 慣例開示
 
 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
 repo checkout なしのため未実施（次回統合時に実施）。
 K 番号は push 時点の最新 main と照合して決定（K3439-K3442 は
-1050z セッション・K3445/K3446 は w37・K3447-K3452 は 1113z
-セッションが使用済みを確認済み・本キットは K3443・K3444・K3450・
-K3453 の 4 項目）。
+1050z セッション・K3445/K3446 は w37・K3447-K3452・K3457-K3459・
+K3460-K3464 は 1113z 等の並走セッションが使用済みを確認済み・
+K3454-K3456 は空きを確認して本キットが使用・本キットは K3443・
+K3444・K3450・K3453・K3454 の 5 項目）。
