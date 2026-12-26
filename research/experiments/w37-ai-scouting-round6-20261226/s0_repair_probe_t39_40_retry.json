@@ -1,0 +1,52 @@
+{
+  "kind": "bounded_s0_exact_repair_pilot",
+  "note": "UNKNOWN/timeout is not evidence of non-existence; UNSAT is scoped to the fixed t model.",
+  "seed": "S0 near_disjoint_I408.json, 100 lines outside Y0, loads {1:8,2:384,3:8}, I=408",
+  "lower_bound_note": "Each line meets at most one deficit point (all 8 deficits lie on line 103) and at most one excess point (all 8 excesses lie on line 117); sum of point load equations over deficits gives A_D - R_D = 8, hence t >= 8.",
+  "deficit_points": [
+    14,
+    85,
+    140,
+    188,
+    236,
+    284,
+    332,
+    380
+  ],
+  "excess_points": [
+    16,
+    86,
+    143,
+    200,
+    208,
+    265,
+    322,
+    372
+  ],
+  "rem_candidates": 100,
+  "add_candidates": 200,
+  "per_t_cap_s": 15.0,
+  "workers": 4,
+  "results": [
+    {
+      "t": 39,
+      "status": "INFEASIBLE",
+      "wall_s": 5.146,
+      "conflicts": 359,
+      "branches": 5669,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 40,
+      "status": "INFEASIBLE",
+      "wall_s": 6.73,
+      "conflicts": 577,
+      "branches": 3903,
+      "removed": [],
+      "added": [],
+      "verification": null
+    }
+  ]
+}

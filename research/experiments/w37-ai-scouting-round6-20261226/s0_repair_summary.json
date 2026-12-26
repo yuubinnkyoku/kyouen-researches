@@ -1,0 +1,417 @@
+{
+  "kind": "s0_exact_repair_pilot_summary",
+  "seed": "S0 near_disjoint_I408.json: 100 lines outside Y0, loads {1:8,2:384,3:8}, I=408; not a cover",
+  "t_definition": "t = |S0 \\ Z| = |Z \\ S0| = removals = additions; Hamming/symmetric-difference edit distance = 2t",
+  "exact_model": "rem_L (L in S0), add_L (L outside S0 union Y0), sum rem=sum add=t, per-point load equation =2",
+  "proven_lower_bound_one_sided_t": 41,
+  "proven_lower_bound_total_edits": 82,
+  "proof_scope": "t=8..40 all CP-SAT INFEASIBLE with wall<=15s; t=41..80 returned UNKNOWN at cap4s, so no claim there.",
+  "highs_crosscheck": {
+    "35": "INFEASIBLE",
+    "36": "INFEASIBLE",
+    "37": "INFEASIBLE",
+    "38": "TIME_LIMIT",
+    "39": "TIME_LIMIT",
+    "40": "TIME_LIMIT"
+  },
+  "verdict_by_t": {
+    "0": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "1": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "2": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "3": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "4": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "5": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "6": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "7": {
+      "status": "INFEASIBLE",
+      "basis": "elementary incidence bound t>=8 (each usable line meets at most one of the 8 deficits on Y0 line 103)"
+    },
+    "8": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.131
+    },
+    "9": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.126
+    },
+    "10": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.14
+    },
+    "11": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.14
+    },
+    "12": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.139
+    },
+    "13": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.14
+    },
+    "14": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.142
+    },
+    "15": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.125
+    },
+    "16": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.138
+    },
+    "17": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.124
+    },
+    "18": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.141
+    },
+    "19": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.123
+    },
+    "20": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.154
+    },
+    "21": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.199
+    },
+    "22": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.341
+    },
+    "23": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.601
+    },
+    "24": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.58
+    },
+    "25": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.628
+    },
+    "26": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.31
+    },
+    "27": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.785
+    },
+    "28": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.743
+    },
+    "29": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.685
+    },
+    "30": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.621
+    },
+    "31": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 0.957
+    },
+    "32": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 1.236
+    },
+    "33": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 1.634
+    },
+    "34": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 1.463
+    },
+    "35": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 2.18
+    },
+    "36": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 2.129
+    },
+    "37": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT cap10 (t<=20) or cap3 (t21..37)",
+      "cp_sat_wall_s": 2.558
+    },
+    "38": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT retry cap15",
+      "cp_sat_wall_s": 9.909
+    },
+    "39": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT retry cap15",
+      "cp_sat_wall_s": 5.146
+    },
+    "40": {
+      "status": "INFEASIBLE",
+      "basis": "CP-SAT retry cap15",
+      "cp_sat_wall_s": 6.73
+    },
+    "41": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.072
+    },
+    "42": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.132
+    },
+    "43": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.221
+    },
+    "44": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.134
+    },
+    "45": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.105
+    },
+    "46": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.112
+    },
+    "47": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.199
+    },
+    "48": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.203
+    },
+    "49": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.29
+    },
+    "50": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.249
+    },
+    "51": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.296
+    },
+    "52": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.186
+    },
+    "53": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.443
+    },
+    "54": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.236
+    },
+    "55": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.129
+    },
+    "56": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.094
+    },
+    "57": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.216
+    },
+    "58": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.191
+    },
+    "59": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.265
+    },
+    "60": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.17
+    },
+    "61": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.169
+    },
+    "62": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.2
+    },
+    "63": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.237
+    },
+    "64": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.187
+    },
+    "65": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.09
+    },
+    "66": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.071
+    },
+    "67": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.069
+    },
+    "68": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.07
+    },
+    "69": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.082
+    },
+    "70": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.053
+    },
+    "71": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.059
+    },
+    "72": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.05
+    },
+    "73": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.031
+    },
+    "74": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.051
+    },
+    "75": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.078
+    },
+    "76": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.066
+    },
+    "77": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.047
+    },
+    "78": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.065
+    },
+    "79": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.073
+    },
+    "80": {
+      "status": "UNKNOWN",
+      "basis": "CP-SAT cap4 timeout",
+      "cp_sat_wall_s": 4.064
+    }
+  },
+  "certificate_found": false
+}

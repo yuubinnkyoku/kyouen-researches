@@ -70,3 +70,28 @@ Y0と素にはなれない（素なら安定化群自明でなければならな
   CP-SAT30秒UNKNOWN。少なくともHtabu0,Hils0は既知族への移送一致で非新軌道。
 - 重なり5のcoverは対称なのでK3293により素ではあり得ない。非対称一般の
   非存在・存在は本実験で何も決まらない。
+
+## Round6追記: 重なり2移送証人とexact repair距離境界
+
+別実験 `w37-new2covers-round6-20261226` の random-start weighted penalty tabuが
+Y0重なり2の有効2-coverを発見した。rootが独立検証し、Sp移送の既知1428 mask一致を
+確認:
+
+- H_B型 ov2: `output/round6_HB_ov2_in_pseudo_orbit.json`（反復832）
+- Y0-type ov2: `output/round6_Y0type_ov2_in_pseudo_orbit.json`（反復37,716）
+- Y0-type ov3、H_A ov4も一致（反復86,132、24,100）。
+
+よって観測最小重なりは5から2へ下がったが、証人は全て既知pseudo族の移送で
+共役位数2安定化群を持つ。K3293によりこの種のcoverはY0と素になれない。
+
+`repair_distance_bound.py` は重なりrの有効2-cover Hから素なZへのHamming距離
+`r+2a`を固定a CP-SATで判定する。出力:
+
+- `repair_overlap2_distance_bound.json`: H_B ov2中心でa=1..39 INFEASIBLE
+  → **Hamming≤80の近傍に素2-coverなし**、次点82（a40）はUNKNOWN。
+- `repair_overlap3_distance_bound.json`: Y0-type ov3中心でa=1..36 INFEASIBLE（≤75）。
+- `repair_overlap5_distance_bound.json`: round5 H_B ov5中心でa=1..35 INFEASIBLE（≤75）。
+- 残差S0（重なり0非cover I408）は `w37-ai-scouting-round6-20261226` の
+  exact repairでt=8..40全INFEASIBLE → **距離≥82**。詳細はK3350。
+
+これらは各中心の局所有界。大域的な素2-cover非存在や固定Y0拡張の非解決。

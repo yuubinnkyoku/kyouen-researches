@@ -1,0 +1,50 @@
+{
+  "kind": "highs_crosscheck_s0_exact_repair",
+  "solver": "scipy.optimize.milp/HiGHS",
+  "cap_s": 8.0,
+  "note": "INFEASIBLE is exact for fixed t; TIME_LIMIT is UNKNOWN, not negative.",
+  "results": [
+    {
+      "t": 35,
+      "status": "INFEASIBLE",
+      "raw_status": 2,
+      "wall_s": 6.658,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "t": 36,
+      "status": "INFEASIBLE",
+      "raw_status": 2,
+      "wall_s": 7.406,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "t": 37,
+      "status": "INFEASIBLE",
+      "raw_status": 2,
+      "wall_s": 6.422,
+      "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+    },
+    {
+      "t": 38,
+      "status": "TIME_LIMIT",
+      "raw_status": 1,
+      "wall_s": 8.009,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+    },
+    {
+      "t": 39,
+      "status": "TIME_LIMIT",
+      "raw_status": 1,
+      "wall_s": 8.03,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+    },
+    {
+      "t": 40,
+      "status": "TIME_LIMIT",
+      "raw_status": 1,
+      "wall_s": 8.013,
+      "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)"
+    }
+  ]
+}

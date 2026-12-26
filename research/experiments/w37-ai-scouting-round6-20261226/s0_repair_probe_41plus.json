@@ -1,0 +1,432 @@
+{
+  "kind": "bounded_s0_exact_repair_pilot",
+  "note": "UNKNOWN/timeout is not evidence of non-existence; UNSAT is scoped to the fixed t model.",
+  "seed": "S0 near_disjoint_I408.json, 100 lines outside Y0, loads {1:8,2:384,3:8}, I=408",
+  "lower_bound_note": "Each line meets at most one deficit point (all 8 deficits lie on line 103) and at most one excess point (all 8 excesses lie on line 117); sum of point load equations over deficits gives A_D - R_D = 8, hence t >= 8.",
+  "deficit_points": [
+    14,
+    85,
+    140,
+    188,
+    236,
+    284,
+    332,
+    380
+  ],
+  "excess_points": [
+    16,
+    86,
+    143,
+    200,
+    208,
+    265,
+    322,
+    372
+  ],
+  "rem_candidates": 100,
+  "add_candidates": 200,
+  "per_t_cap_s": 4.0,
+  "workers": 4,
+  "results": [
+    {
+      "t": 41,
+      "status": "UNKNOWN",
+      "wall_s": 4.072,
+      "conflicts": 266,
+      "branches": 4168,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 42,
+      "status": "UNKNOWN",
+      "wall_s": 4.132,
+      "conflicts": 441,
+      "branches": 2283,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 43,
+      "status": "UNKNOWN",
+      "wall_s": 4.221,
+      "conflicts": 378,
+      "branches": 2210,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 44,
+      "status": "UNKNOWN",
+      "wall_s": 4.134,
+      "conflicts": 347,
+      "branches": 2854,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 45,
+      "status": "UNKNOWN",
+      "wall_s": 4.105,
+      "conflicts": 54347,
+      "branches": 178018,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 46,
+      "status": "UNKNOWN",
+      "wall_s": 4.112,
+      "conflicts": 371,
+      "branches": 2200,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 47,
+      "status": "UNKNOWN",
+      "wall_s": 4.199,
+      "conflicts": 80,
+      "branches": 1915,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 48,
+      "status": "UNKNOWN",
+      "wall_s": 4.203,
+      "conflicts": 804,
+      "branches": 6947,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 49,
+      "status": "UNKNOWN",
+      "wall_s": 4.29,
+      "conflicts": 57,
+      "branches": 1888,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 50,
+      "status": "UNKNOWN",
+      "wall_s": 4.249,
+      "conflicts": 1268,
+      "branches": 6675,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 51,
+      "status": "UNKNOWN",
+      "wall_s": 4.296,
+      "conflicts": 63,
+      "branches": 1893,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 52,
+      "status": "UNKNOWN",
+      "wall_s": 4.186,
+      "conflicts": 2558,
+      "branches": 19460,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 53,
+      "status": "UNKNOWN",
+      "wall_s": 4.443,
+      "conflicts": 9701,
+      "branches": 59088,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 54,
+      "status": "UNKNOWN",
+      "wall_s": 4.236,
+      "conflicts": 391,
+      "branches": 2232,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 55,
+      "status": "UNKNOWN",
+      "wall_s": 4.129,
+      "conflicts": 6246,
+      "branches": 26625,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 56,
+      "status": "UNKNOWN",
+      "wall_s": 4.094,
+      "conflicts": 276,
+      "branches": 2721,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 57,
+      "status": "UNKNOWN",
+      "wall_s": 4.216,
+      "conflicts": 69,
+      "branches": 1898,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 58,
+      "status": "UNKNOWN",
+      "wall_s": 4.191,
+      "conflicts": 351,
+      "branches": 2802,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 59,
+      "status": "UNKNOWN",
+      "wall_s": 4.265,
+      "conflicts": 75,
+      "branches": 1901,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 60,
+      "status": "UNKNOWN",
+      "wall_s": 4.17,
+      "conflicts": 268,
+      "branches": 3314,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 61,
+      "status": "UNKNOWN",
+      "wall_s": 4.169,
+      "conflicts": 56,
+      "branches": 1888,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 62,
+      "status": "UNKNOWN",
+      "wall_s": 4.2,
+      "conflicts": 30851,
+      "branches": 146079,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 63,
+      "status": "UNKNOWN",
+      "wall_s": 4.237,
+      "conflicts": 156,
+      "branches": 2607,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 64,
+      "status": "UNKNOWN",
+      "wall_s": 4.187,
+      "conflicts": 432,
+      "branches": 2884,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 65,
+      "status": "UNKNOWN",
+      "wall_s": 4.09,
+      "conflicts": 5305,
+      "branches": 41938,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 66,
+      "status": "UNKNOWN",
+      "wall_s": 4.071,
+      "conflicts": 533,
+      "branches": 2387,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 67,
+      "status": "UNKNOWN",
+      "wall_s": 4.069,
+      "conflicts": 516,
+      "branches": 2359,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 68,
+      "status": "UNKNOWN",
+      "wall_s": 4.07,
+      "conflicts": 356,
+      "branches": 4543,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 69,
+      "status": "UNKNOWN",
+      "wall_s": 4.082,
+      "conflicts": 351,
+      "branches": 4900,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 70,
+      "status": "UNKNOWN",
+      "wall_s": 4.053,
+      "conflicts": 596,
+      "branches": 3042,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 71,
+      "status": "UNKNOWN",
+      "wall_s": 4.059,
+      "conflicts": 320,
+      "branches": 4633,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 72,
+      "status": "UNKNOWN",
+      "wall_s": 4.05,
+      "conflicts": 382,
+      "branches": 4691,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 73,
+      "status": "UNKNOWN",
+      "wall_s": 4.031,
+      "conflicts": 54923,
+      "branches": 246177,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 74,
+      "status": "UNKNOWN",
+      "wall_s": 4.051,
+      "conflicts": 428,
+      "branches": 4182,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 75,
+      "status": "UNKNOWN",
+      "wall_s": 4.078,
+      "conflicts": 54067,
+      "branches": 231079,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 76,
+      "status": "UNKNOWN",
+      "wall_s": 4.066,
+      "conflicts": 414,
+      "branches": 2857,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 77,
+      "status": "UNKNOWN",
+      "wall_s": 4.047,
+      "conflicts": 44904,
+      "branches": 196451,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 78,
+      "status": "UNKNOWN",
+      "wall_s": 4.065,
+      "conflicts": 6304,
+      "branches": 81473,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 79,
+      "status": "UNKNOWN",
+      "wall_s": 4.073,
+      "conflicts": 484,
+      "branches": 2923,
+      "removed": [],
+      "added": [],
+      "verification": null
+    },
+    {
+      "t": 80,
+      "status": "UNKNOWN",
+      "wall_s": 4.064,
+      "conflicts": 278,
+      "branches": 4721,
+      "removed": [],
+      "added": [],
+      "verification": null
+    }
+  ]
+}

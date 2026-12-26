@@ -1,6 +1,6 @@
 ---
 id: K3316
-title: "2-cover局所探索の新候補14個は既知pseudo_involution不変族のsymplectic移送だった: 最初の2個はランダムSp移送で既知1428 maskに完全一致、グラフprofileも既知3型のみ。移送でY0重なりを固定族の最小9から5まで下げる明示2-coverを得たが、対称安定化群を持つためK3293により素にはなり得ない。重なり0の非cover残差I=408（100直線・荷重{1:8,2:384,3:8}）も記録"
+title: "2-cover局所探索の新候補は既知pseudo_involution不変族のsymplectic移送だった: 最初の2個はランダムSp移送で既知1428 maskに完全一致、グラフprofileも既知3型のみ。round5移送でY0重なり5、round6は重み付き罰則tabuが重なり2のH_B型・Y0型証人を発見したが同じく既知族移送。対称安定化群を持つためK3293により素にはなり得ない。重なり0の非cover残差I=408（100直線・荷重{1:8,2:384,3:8}）も記録"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -64,7 +64,10 @@ artifacts:
 - path: research/experiments/w37-local-2covers-round5-20261226/candidates/probe_tabu_0_candidate.json
   role: certificate
   note: "最初の有効C局所探索2-cover。loads{2:400}、Y0重なり17、H_B profile。既知族移送とrootが照合"
-scope: "W(3,7)直線側2-coverのC局所探索14有効証明書と、固定pseudo族1428のSp移送サンプリング。2.65M samplesは全軌道でなく、最小重なり5は観測値で非存在下限ではない。重なり5証人は既知族移送なのでK3293により素になり得ない。非対称一般2-cover、新Aut軌道、固定Y0の拡張、near-disjoint残差の完成は主張しない。"
+- path: research/experiments/w37-new2covers-round6-20261226/README.md
+  role: source
+  note: "round6: ランダムm4半分seed・wpenなどで60個の新規生成有効2-cover、全て既知3 profile H_A41/H_B9/Y0-type10。最小重なりはH_B・Y0型とも2。第4profile・素解・非対称新軌道0"
+scope: "W(3,7)直線側2-coverのC局所探索有効証明書と、固定pseudo族1428のSp移送同定・round6 wpen探索。round5の2.65M samples最小5は移送サンプリングの観測値で非存在下限ではなく、round6はより低い重なり2証人を得たが同じ既知族移送。重なり2/3/4/5証人は既知族移送なのでK3293により素になり得ない。非対称一般2-cover、新Aut軌道、固定Y0の拡張、near-disjoint残差の完成は主張しない。"
 evidence: |
   **(1) 局所探索が有効2-coverを多数生成**
   C実装 `ls.c` は100直線部分集合Sに対し
@@ -124,6 +127,28 @@ evidence: |
   **有効2-coverではない**。I=400がcover条件なのでI408は近傍残差。warm restricted
   tabu8×150秒では改善せず、純Y0-complement tabu8×120秒も有効解0（best I412..420）。
   MILP HiGHS min-overlap30s/random20sはprimalなしtime limit。全局探索の非存在証明なし。
+
+  **(6) round6追記: 観測最小は重なり5→2へ、ただし全証人既知族移送（詳細K3350）**
+  worker new2coversは既知m4 coverのランダム100直線半分からwarm tabu/kick、および
+  random-start weighted penalty tabu `J=I+λ|S∩Y0|`を実行。新しい有効2-cover
+  60個（他5は既知再発見）を得たが、profileは**H_A41・H_B9・Y0-type10のみ**で
+  第4profile0・非対称新軌道0・素解0。round5がH_A/H_Bのみだったのに対し新basinは
+  Y0-typeも生成したが、既知3型の枠を出ない。最小Y0重なり:
+  ```
+    ovY0  profile     wpen証人
+    2     H_B         lam5_r1_ten12_bestJ
+    2     Y0-type     lam5_r7_ten12_bestJ
+    3     H_A         lam2_r4_ten12_bestJ
+    3     Y0-type     y0_lam2_r3_bestJ
+    4     H_A         y0_lam4_r2_bestJ
+  ```
+  rootは重なり2 H_B/Y0-type、重なり3 Y0-type、重なり4 H_Aの証人を独立に
+  100等方直線loads2・profile一致で検証し、ランダムSp移送が既知固定1428 maskに
+  一致することを確認（反復832、37,716、86,132、24,100）。従ってov2証人も
+  既知pseudo不変族の移送であり新軌道・非対称ではなく、K3293より素になり得ない。
+  移送で観測最小は2に達し、K3290のY0自身の移送軌道の最小2と同じ水準。
+  これらの近傍のexact repair距離下限（重なり2証人でHamming≤80内に素な解なし、
+  残差S0から距離≥82）はK3350。
 ---
 
 ## 要約
@@ -135,7 +160,8 @@ evidence: |
 2-coverが19件見つかった（4以下は0件、観測最小）。これは固定B疑似族の最小9を改善する
 が、移送族は共役位数2安定化群を持つのでK3293により素にはなり得ない。
 重なり0の100直線残差はloads `{1:8,2:384,3:8}`・I=408で有効coverではない。
-真に非対称な新2-coverは未発見。
+真に非対称な新2-coverは未発見。round6も新しい生成60個は全て同じ既知3型で、
+wpenが重なり2のH_B/Y0型移送証人まで下げたが、やはり既知族移送（K3350）。
 
 詳細は [orbit README](../experiments/w37-orbit-local2cover-20261226/README.md) と
 [local search README](../experiments/w37-local-2covers-round5-20261226/README.md)。

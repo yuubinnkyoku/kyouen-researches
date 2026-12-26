@@ -1,0 +1,44 @@
+{
+ "k2_full_no_symmetry": {
+  "run": "k2_full_no_symmetry",
+  "k": 2,
+  "symmetry_x00": false,
+  "time_limit_s": 180,
+  "workers": 16,
+  "status": "INFEASIBLE",
+  "wall_seconds": 24.04,
+  "solver_wall_seconds": 23.928582000000002,
+  "num_branches": 220713,
+  "num_conflicts": 53410,
+  "num_booleans": 800,
+  "num_constraints": 1200
+ },
+ "k2_x00": {
+  "run": "k2_x00",
+  "k": 2,
+  "symmetry_x00": true,
+  "time_limit_s": 90,
+  "workers": 16,
+  "status": "INFEASIBLE",
+  "wall_seconds": 11.05,
+  "solver_wall_seconds": 10.9609304,
+  "num_branches": 121653,
+  "num_conflicts": 33518,
+  "num_booleans": 800,
+  "num_constraints": 1200
+ },
+ "k4_x00": {
+  "run": "k4_x00",
+  "k": 4,
+  "symmetry_x00": true,
+  "time_limit_s": 45,
+  "workers": 16,
+  "status": "INFEASIBLE",
+  "wall_seconds": 13.163,
+  "solver_wall_seconds": 13.023394300000001,
+  "num_branches": 201404,
+  "num_conflicts": 54624,
+  "num_booleans": 1600,
+  "num_constraints": 2000
+ }
+}

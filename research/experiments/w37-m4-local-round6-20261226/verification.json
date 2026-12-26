@@ -1,0 +1,103 @@
+{
+ "hit_records_total": 32,
+ "verification_errors": 0,
+ "unique_valid_m4_masks": 8,
+ "unique_masks_in_known_catalog_incl_complements": 8,
+ "unique_masks_new_not_in_catalog": 0,
+ "new_masks": [],
+ "catalog_sizes": {
+  "known48_wplane": 48,
+  "p5_02_exact": 872,
+  "p3_00_partial_raw": 2683,
+  "p3_00_partial_closed": 5366,
+  "p3_01_partial_raw": 10583,
+  "p3_01_partial_closed": 21166,
+  "B_pseudo_milp_closed": 10,
+  "C_outer_milp_closed": 12,
+  "tracked_invariant": 4
+ },
+ "catalog_union_incl_complements": 27478,
+ "unique_hit_records": [
+  {
+   "mask": "0e5b4c7f095c46714d3b5d0347511fd1e61479162be83e8938ac5d2d9d492d8623db69c81ccc6ccf1cc34aeb29bcd55ce3b4",
+   "mode": "basin",
+   "seed": 1,
+   "iters": 16,
+   "time": 0.0053,
+   "is_known_mask": true,
+   "known_group": "known48_wplane",
+   "overlap_Y0": 55
+  },
+  {
+   "mask": "86db51d3791a54753b1b526b295356f1b259950eab6d9711ae1999adb4703b45759e47e02ccdaccd75164b50e4c5588cc393",
+   "mode": "basin",
+   "seed": 10,
+   "iters": 26,
+   "time": 0.0019,
+   "is_known_mask": true,
+   "known_group": "p5_02_exact",
+   "overlap_Y0": 56
+  },
+  {
+   "mask": "1e3fa31274b43667a62d21a69cae8f258d22d3b63927453133bcb90d0e4f43a66772580f0ecf1790c98e4cdb2aea6b8d8fd8",
+   "mode": "basin",
+   "seed": 11,
+   "iters": 17,
+   "time": 0.0036,
+   "is_known_mask": true,
+   "known_group": "p5_02_exact",
+   "overlap_Y0": 54
+  },
+  {
+   "mask": "0f2b4a7b1d1ac9e0e938eab9630b3bc5672cb1666a6a555f286e13d58bb1d460eafa25f16711c5ba4b53cae0b1a1746c6435",
+   "mode": "basin",
+   "seed": 12,
+   "iters": 26,
+   "time": 0.0024,
+   "is_known_mask": true,
+   "known_group": "B_pseudo_milp_closed",
+   "overlap_Y0": 53
+  },
+  {
+   "mask": "179acaee47289696f395c4724ad6b58dce81c58ec7b5a94f08aea73ca7a09b89dd0de6a22f13a7276e46870ccc3330ccc34b",
+   "mode": "basin",
+   "seed": 13,
+   "iters": 19,
+   "time": 0.0018,
+   "is_known_mask": true,
+   "known_group": "C_outer_milp_closed",
+   "overlap_Y0": 48
+  },
+  {
+   "mask": "0e4d6f0b9693aa2bc83e6b276293a6d1e4e565663c278d7532b19d0b3b9b89a63683f44f34e521e999d5d25b4162c58b68d1",
+   "mode": "basin",
+   "seed": 14,
+   "iters": 26,
+   "time": 0.0066,
+   "is_known_mask": true,
+   "known_group": "p3_00_partial_raw",
+   "overlap_Y0": 45
+  },
+  {
+   "mask": "1e5e2f8d09ad17f0987c5d16ad2ea8adc458fe07e82e9a2da5769c2e8b523ae5716d54711f66c27b09939ca6495c21c99663",
+   "mode": "basin",
+   "seed": 15,
+   "iters": 22,
+   "time": 0.002,
+   "is_known_mask": true,
+   "known_group": "p3_01_partial_raw",
+   "overlap_Y0": 49
+  },
+  {
+   "mask": "278d88f393b64a73153b437387631b54d27f097487a730f3a1cb4b0fa5a78b4d34638e3caf40f585e535a71ac1ac8e0cd4e1",
+   "mode": "basin",
+   "seed": 16,
+   "iters": 20,
+   "time": 0.0018,
+   "is_known_mask": true,
+   "known_group": "known48_wplane",
+   "overlap_Y0": 51
+  }
+ ],
+ "errors": []
+}
