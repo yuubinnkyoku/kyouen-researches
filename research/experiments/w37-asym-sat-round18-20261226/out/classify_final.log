@@ -1,0 +1,61 @@
+{
+ "generated_at": 1798285934.7727914,
+ "n_distinct": 11,
+ "n_valid": 11,
+ "profiles": {
+  "Y0_type": 2,
+  "H_A": 8,
+  "H_B": 1
+ },
+ "aut_order_line": {
+  "16": 3,
+  "4": 8
+ },
+ "aut_order_bip": {
+  "16": 3,
+  "4": 8
+ },
+ "aut_all_complete": true,
+ "asymmetric_trivial_aut": [],
+ "candidate_outside_known_orbit": [],
+ "membership": {
+  "in_A186": 0,
+  "in_old1428": 0,
+  "in_E7": 0,
+  "in_known1621": 0,
+  "in_known1428": 0,
+  "in_known10080": 0
+ },
+ "walk_hits": 11,
+ "walk_hit_steps": [
+  4855,
+  25699,
+  31416,
+  36477,
+  37522,
+  42732,
+  81405,
+  105252,
+  126770,
+  141829,
+  150162
+ ],
+ "overlapY0_range": [
+  21,
+  35
+ ],
+ "invalid_hexes": [],
+ "worker_consistency_all": true,
+ "classified_elapsed_s": 0.32
+}
+MODEL 0226114c049020 ok=True prof=Y0_type A=16/16 complete=True in1621=False in10080=False walkHit=36477 existing=walk_hit_known1428 asym=False ovY0=21 sources=['g42_pool10080_s1101']
+MODEL 05120092288a01 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=42732 existing=walk_hit_known1428 asym=False ovY0=25 sources=['maplesat_pool10080_s1502']
+MODEL 10c09410825240 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=126770 existing=walk_hit_known1428 asym=False ovY0=35 sources=['c153_pool1621_s1201']
+MODEL 128a21288c00b0 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=25699 existing=walk_hit_known1428 asym=False ovY0=32 sources=['g42_pool1621_s1102']
+MODEL 12908088486224 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=150162 existing=walk_hit_known1428 asym=False ovY0=31 sources=['maplesat_pool1621_s1501']
+MODEL 240ca201382250 ok=True prof=H_B A=16/16 complete=True in1621=False in10080=False walkHit=4855 existing=walk_hit_known1428 asym=False ovY0=27 sources=['g42_pool1621_s1102']
+MODEL 28270124908085 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=105252 existing=walk_hit_known1428 asym=False ovY0=31 sources=['c153_pool10080_s1202']
+MODEL 4208a4210a0a11 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=31416 existing=walk_hit_known1428 asym=False ovY0=31 sources=['maplesat_pool1621_s1505']
+MODEL 4424a0a8900089 ok=True prof=Y0_type A=16/16 complete=True in1621=False in10080=False walkHit=37522 existing=walk_hit_known1428 asym=False ovY0=24 sources=['g42_pool10080_s1101']
+MODEL 44624110c84242 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=141829 existing=walk_hit_known1428 asym=False ovY0=29 sources=['maplecm_pool10080_s1504']
+MODEL 6014a221026014 ok=True prof=H_A A=4/4 complete=True in1621=False in10080=False walkHit=81405 existing=walk_hit_known1428 asym=False ovY0=25 sources=['g42_pool1621_s1102']

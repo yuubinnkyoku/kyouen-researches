@@ -1,0 +1,325 @@
+{
+ "scope": "a=18 nonpartial normalized direct full-400-line CP-SAT (round18 scratch)",
+ "tag": "long240_w2_p6",
+ "timeout_s": 240.0,
+ "workers_per_case": 2,
+ "parallel_processes": 6,
+ "seed": 2026122618,
+ "fix_fiber_zero": false,
+ "n_cases": 18,
+ "total_wall_s": 483.76,
+ "status_counts": {
+  "INFEASIBLE": 16,
+  "UNKNOWN": 2
+ },
+ "all_infeasible": false,
+ "any_found": false,
+ "cases": [
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 54.2,
+   "process_wall_measured": 63.86,
+   "conflicts": 202,
+   "branches": 7018,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 72.34,
+   "process_wall_measured": 83.06,
+   "conflicts": 275,
+   "branches": 11983,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 75.32,
+   "process_wall_measured": 85.56,
+   "conflicts": 371,
+   "branches": 21825,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 124.49,
+   "process_wall_measured": 133.74,
+   "conflicts": 358,
+   "branches": 13731,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 102.4,
+   "process_wall_measured": 112.43,
+   "conflicts": 439,
+   "branches": 15588,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 98.59,
+   "process_wall_measured": 109.09,
+   "conflicts": 312,
+   "branches": 17869,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 125.59,
+   "process_wall_measured": 142.56,
+   "conflicts": 871,
+   "branches": 89049,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 65.74,
+   "process_wall_measured": 86.94,
+   "conflicts": 268,
+   "branches": 9094,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 80.36,
+   "process_wall_measured": 103.97,
+   "conflicts": 269,
+   "branches": 22764,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 94.81,
+   "process_wall_measured": 116.32,
+   "conflicts": 589,
+   "branches": 101427,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 93.0,
+   "process_wall_measured": 113.08,
+   "conflicts": 344,
+   "branches": 14147,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 240.02,
+   "process_wall_measured": 263.68,
+   "conflicts": 1161,
+   "branches": 24376,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 14.4,
+   "process_wall_measured": 36.49,
+   "conflicts": 58,
+   "branches": 10666,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 201.51,
+   "process_wall_measured": 222.37,
+   "conflicts": 795,
+   "branches": 82638,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 154.06,
+   "process_wall_measured": 173.34,
+   "conflicts": 462,
+   "branches": 25403,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 95.96,
+   "process_wall_measured": 114.88,
+   "conflicts": 439,
+   "branches": 53375,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 240.02,
+   "process_wall_measured": 258.24,
+   "conflicts": 621,
+   "branches": 36362,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 105.4,
+   "process_wall_measured": 125.12,
+   "conflicts": 193,
+   "branches": 22521,
+   "workers": 2,
+   "timeout": 240.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long240_w2_p6"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 ---
 id: K3445
-title: "a=17 incidence tradeも全25正規化ケースでCP-SAT INFEASIBLE: nonpartial n2=1..5 × R-pair5代表、全400-line P/NモデルをH8対称性で正規化し残り全数25/25負（短時間21件≤45s＋残4件80–211s）。round9 partial a17 UNSATと合わせa17不存在computational→一般下界a≥18 computational（厳密下界a≥15不変、a18..23未探索）"
+title: "a=17 incidence tradeも全25正規化ケースでCP-SAT INFEASIBLE: nonpartial n2=1..5 × R-pair5代表、全400-line P/NモデルをH8対称性で正規化し残り全数25/25負（短時間21件≤45s＋残4件80–211s）。round9 partial a17 UNSATと合わせa17不存在computational。round18 K3457がa18 direct40/40＋compact75/75 INFEASIBLE→一般下界a≥19 computational（厳密下界a≥15不変、a19..23未探索）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3435
   note: "trade下界前進は対称2cover分類とは独立。a17不存在は新2cover非存在・固定Y0非存在を意味しない"
+- type: related
+  target: K3457
+  note: "round18がa18 direct40/40＋compact75/75 INFEASIBLE。a17不存在と合わせcomputational一般下界a≥19へ更新、open a19..23"
 artifacts:
 - path: research/experiments/w37-a17-trade-round17-20261226/root/a17_normalized_all.log
   role: log
@@ -61,7 +64,7 @@ artifacts:
 - path: research/experiments/w37-a17-trade-round17-20261226/output/cnf/n1_24.json
   role: certificate
   note: "独立PySAT CaDiCaL153 direct normalized CNF n2=1 UNSAT3.3–6.2s,45944vars/181271clauses; n1_26/27/46/pilot23も同結果"
-scope: "OR-Tools CP-SAT9.15によるroot direct normalized25/25 INFEASIBLE＋worker独立compact pattern reduction25/25 INFEASIBLE、worker direct n2=1再現・独立CaDiCaL153 n2=1 UNSAT。DRAT/独立proof checkerなし。round9 partial a17 CP-SAT UNSATと合わせたa17不在はsolver exactnessとH8 normalized reductionのsoundnessに依存するcomputational結果。厳密組合せ下界a≥15は不変。a18..23未探索、新2cover/Y0非存在は意味しない。"
+scope: "OR-Tools CP-SAT9.15によるroot direct normalized25/25 INFEASIBLE＋worker独立compact pattern reduction25/25 INFEASIBLE、worker direct n2=1再現・独立CaDiCaL153 n2=1 UNSAT。DRAT/独立proof checkerなし。round9 partial a17 CP-SAT UNSATと合わせたa17不在はsolver exactnessとH8 normalized reductionのsoundnessに依存するcomputational結果。round18 K3457のa18消去と合わせcomputational下界a≥19。厳密組合せ下界a≥15は不変。a19..23未探索、新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) 対象と必須条件**
   K3390/round9よりa≤23でk_p∈{0,1,2}、a=17ではk_p=2な点の数n2≤5。
@@ -125,6 +128,9 @@ evidence: |
   **一般下界a≥18（computational）**。厳密組合せ下界a≥15は不変。
   partial-spread型はK3390のa≥20computationalのまま。
   未決一般a18..23、partial a20..23。a18未探索。
+  **(round18追記)** K3457がa18 direct40/40・compact75/75 INFEASIBLE。
+  a17不存在と合わせ **computational一般下界a≥19**、未決一般a19..23、
+  partial a20..23、厳密a≥15不変。
   DRAT等の独立proof checker出力はなく、a17不在はCP-SAT完全性と
   H8 reductionのsoundnessに依存。新2cover・固定Y0の非存在ではない。
   **(6) worker独立compact reductionとcross-check**
@@ -148,6 +154,6 @@ W(3,7)のa=17 incidence tradeについて、H8 symplectic対称性で任意のtr
 OR-Tools CP-SATで全数検査しました。**nonpartial n2=1..5 ×5 R-pair=25/25ケースが
 INFEASIBLE**（21件は45秒以内、残るn2=4/5のrep26,46は80.3–210.8秒で300秒上限前に
 完走、timeout0）。round9のpartial a17 UNSATと合わせ**a=17 trade不存在
-（有限計算）**、一般下界は**a≥18 computational**へ前進しました。厳密下界a≥15は
-不変、未決は一般a18..23・partial a20..23です。CP-SAT status依存でDRAT証明なし、
+（有限計算）**。round18 K3457のa18消去と合わせ一般下界は**a≥19 computational**
+へ前進しました。厳密下界a≥15は不変、未決は一般a19..23・partial a20..23です。CP-SAT status依存でDRAT証明なし、
 新2cover・固定Y0の非存在は意味しません。

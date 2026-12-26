@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16がa16不存在computational（nonpartial15正規化をCP-SAT+CaDiCaL+Glucose UNSAT、partial既知UNSAT）。round17 K3445がa17 nonpartial全25正規化ケースをCP-SAT INFEASIBLE、partial a17既知UNSAT→a17不存在computational・一般下界a≥18計算的（厳密下界a≥15不変）。開範囲一般a18..23/部分spread a20..23"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457がa18 direct40/40＋compact75/75 INFEASIBLE→a18不存在computational・一般下界a≥19計算的（厳密下界a≥15不変）。開範囲一般a19..23/部分spread a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -33,6 +33,9 @@ relations:
 - type: related
   target: K3445
   note: "round17がa17 nonpartial n2=1..5×R-pair5代表=25ケースを全400-line CP-SATでINFEASIBLE（timeout0）。partial a17は既知UNSAT。a17不存在computational、一般下界a≥18へ更新、a18..23未決"
+- type: related
+  target: K3457
+  note: "round18がa18 nonpartial direct40/40 INFEASIBLE＋独立compact Gamma-degree pattern75/75 INFEASIBLE。partial a18はround9既知UNSAT。a18不存在computational、一般下界a≥19へ更新、open a19..23"
 artifacts:
 - path: research/experiments/w37-trades25-20261226/min_trade_cpsat.py
   role: solver
@@ -94,7 +97,7 @@ artifacts:
 - path: research/experiments/w37-a17-trade-round17-20261226/root/a17long_n4_rep46.json
   role: certificate
   note: "残4 hardケースの一つ。n2=4 rep{4,6} INFEASIBLE80.30s。他n4rep26 163.31s,n5rep26 108.10s,n5rep46 210.81sも同dir a17long_*.json"
-scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、厳密な一般下界a≥15、round16有限計算a=16不存在、round17有限計算a=17不存在→一般下界a≥18 computational（symmetry reductionとsolver exactness依存、DRAT未外部検証）、部分spread型a≥20計算的を主張。一般a=18..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。"
+scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、厳密な一般下界a≥15、round16 a16不存在、round17 a17不存在、round18 K3457 a18不存在→一般下界a≥19 computational（symmetry reductionとsolver exactness依存、DRAT未外部検証）、部分spread型a≥20計算的を主張。一般a=19..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。"
 evidence: |
   **(1) シード付き自由CP-SATがa=24を発見**
   任意の非零トレードは正辺Aに直線を持つ。Aut(W(3,7))=PGSp(4,7)は400直線上
@@ -243,6 +246,12 @@ evidence: |
   partial a17はround9既知UNSAT。よって **a17不存在computational**、
   **一般下界a≥18 computational**（厳密a≥15不変）。未決一般 **a18..23**、
   partial **a20..23**。a18未探索、DRAT外部検証なし。
+  **(round18追記) a18 direct40/40＋compact75/75 INFEASIBLE → 一般下界a≥19 computational**
+  K3457: a18 H8正規化nonpartial n2=1..8×5reps=40 direct CP-SAT全件
+  INFEASIBLE（max232.32秒、timeout0）、独立compact Gamma-degree pattern
+  15×5=75件も全件INFEASIBLE（max13.909秒）。partial a18はround9既知INF。
+  **a18不存在computational→一般下界a≥19 computational**（厳密a≥15不変）。
+  未決一般a19..23、partial a20..23。
 ---
 
 ## 要約
@@ -256,8 +265,9 @@ evidence: |
 適用できるものが0、新しいm4 cover生成は未到達。round16でnonpartial a16全15
 正規化ケースを3ソルバ系がUNSATとし、partial a16も既知UNSATなので**a=16不存在
 （有限計算）**。round17 K3445がa17 all25 normalized CP-SAT INFEASIBLEで
-**a17不存在computational**、一般下界は**a≥18 computational**へ更新。未決範囲は
-一般**a18..23**、partial-spread a20..23。a18..23の証人は得られていない。
+**a17不存在computational**、round18 K3457がa18 direct40/40＋compact75/75
+INFEASIBLEで**a18不存在computational**、一般下界は**a≥19 computational**へ更新。
+未決範囲は一般**a19..23**、partial-spread a20..23。証人は得られていない。
 
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

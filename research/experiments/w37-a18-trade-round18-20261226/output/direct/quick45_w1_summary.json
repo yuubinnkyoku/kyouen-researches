@@ -1,0 +1,699 @@
+{
+ "scope": "a=18 nonpartial normalized direct full-400-line CP-SAT (round18 scratch)",
+ "tag": "quick45_w1",
+ "timeout_s": 45.0,
+ "workers_per_case": 1,
+ "parallel_processes": 8,
+ "seed": 2026122618,
+ "fix_fiber_zero": false,
+ "n_cases": 40,
+ "total_wall_s": 234.91,
+ "status_counts": {
+  "INFEASIBLE": 22,
+  "UNKNOWN": 18
+ },
+ "all_infeasible": false,
+ "any_found": false,
+ "cases": [
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 8.82,
+   "process_wall_measured": 13.33,
+   "conflicts": 33552,
+   "branches": 129221,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 6.02,
+   "process_wall_measured": 10.48,
+   "conflicts": 28159,
+   "branches": 100687,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 9.65,
+   "process_wall_measured": 14.13,
+   "conflicts": 35489,
+   "branches": 132429,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 0.25,
+   "process_wall_measured": 4.6,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 11.09,
+   "process_wall_measured": 15.52,
+   "conflicts": 44762,
+   "branches": 147038,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 37.31,
+   "process_wall_measured": 41.75,
+   "conflicts": 74246,
+   "branches": 262444,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 31.43,
+   "process_wall_measured": 35.77,
+   "conflicts": 57450,
+   "branches": 226140,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 38.82,
+   "process_wall_measured": 43.33,
+   "conflicts": 80300,
+   "branches": 291316,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 30.16,
+   "process_wall_measured": 35.25,
+   "conflicts": 57788,
+   "branches": 222805,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 2,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 37.65,
+   "process_wall_measured": 43.33,
+   "conflicts": 74276,
+   "branches": 297763,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 54.02,
+   "conflicts": 266,
+   "branches": 11865,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 4.02,
+   "process_wall_measured": 13.25,
+   "conflicts": 26,
+   "branches": 4618,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 9.83,
+   "process_wall_measured": 20.35,
+   "conflicts": 60,
+   "branches": 15763,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 24.98,
+   "process_wall_measured": 29.31,
+   "conflicts": 138,
+   "branches": 13549,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 49.21,
+   "conflicts": 253,
+   "branches": 7739,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.02,
+   "process_wall_measured": 49.45,
+   "conflicts": 273,
+   "branches": 36525,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 3.62,
+   "process_wall_measured": 8.92,
+   "conflicts": 17,
+   "branches": 5149,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 12.69,
+   "process_wall_measured": 18.94,
+   "conflicts": 249,
+   "branches": 17959,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.0,
+   "process_wall_measured": 52.31,
+   "conflicts": 398,
+   "branches": 18553,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 4,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 51.31,
+   "conflicts": 234,
+   "branches": 20341,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.0,
+   "process_wall_measured": 49.97,
+   "conflicts": 202,
+   "branches": 24355,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 49.82,
+   "conflicts": 259,
+   "branches": 54249,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 17.03,
+   "process_wall_measured": 22.33,
+   "conflicts": 76,
+   "branches": 10280,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 43.38,
+   "process_wall_measured": 48.68,
+   "conflicts": 168,
+   "branches": 8307,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 5,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.02,
+   "process_wall_measured": 55.64,
+   "conflicts": 161,
+   "branches": 20897,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 44.98,
+   "process_wall_measured": 53.85,
+   "conflicts": 116,
+   "branches": 23926,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.02,
+   "process_wall_measured": 53.57,
+   "conflicts": 203,
+   "branches": 25661,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 18.63,
+   "process_wall_measured": 23.79,
+   "conflicts": 96,
+   "branches": 9968,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 4.67,
+   "process_wall_measured": 12.82,
+   "conflicts": 20,
+   "branches": 5356,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 6,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 51.77,
+   "conflicts": 120,
+   "branches": 12644,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 51.54,
+   "conflicts": 106,
+   "branches": 20007,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 50.93,
+   "conflicts": 129,
+   "branches": 15537,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 51.61,
+   "conflicts": 269,
+   "branches": 37938,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.0,
+   "process_wall_measured": 50.54,
+   "conflicts": 148,
+   "branches": 19373,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 7,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.01,
+   "process_wall_measured": 64.46,
+   "conflicts": 155,
+   "branches": 14084,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall": 45.0,
+   "process_wall_measured": 64.26,
+   "conflicts": 118,
+   "branches": 15361,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall": 21.9,
+   "process_wall_measured": 40.23,
+   "conflicts": 105,
+   "branches": 20040,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall": 11.02,
+   "process_wall_measured": 38.1,
+   "conflicts": 38,
+   "branches": 5547,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall": 37.56,
+   "process_wall_measured": 61.53,
+   "conflicts": 119,
+   "branches": 16890,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "wall": 44.98,
+   "process_wall_measured": 70.87,
+   "conflicts": 104,
+   "branches": 19263,
+   "workers": 1,
+   "timeout": 45.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "quick45_w1"
+  }
+ ]
+}

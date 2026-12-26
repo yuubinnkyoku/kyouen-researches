@@ -1,0 +1,320 @@
+[
+ {
+  "tag": "g42_pool10080_s1101",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "glucose42",
+  "config": "seed=1101 perm=1 rndphase=1 shuffle=1 pool=10080",
+  "pid": 36392,
+  "models": 2,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "135.33",
+    "total_elapsed": "147.12",
+    "hex": "0x4424a0a89000898829211800a1410a61404051030a50440c0060e4484840248282832180044860651440802a10aa06240360"
+   },
+   {
+    "idx": "1",
+    "solve_elapsed": "441.68",
+    "total_elapsed": "588.97",
+    "hex": "0x0226114c04902088491092300803238222804060924580a088015118250502023120a8240a03024301c1410b014124854118"
+   }
+  ],
+  "status": "2 model(s) at 135.33s (total 147.12s), 441.68s (total 588.97s); stopped while continuing"
+ },
+ {
+  "tag": "g42_pool1621_s1102",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "glucose42",
+  "config": "seed=1102 perm=0 rndphase=1 shuffle=1 pool=1621",
+  "pid": 35604,
+  "models": 3,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "147.64",
+    "total_elapsed": "157.52",
+    "hex": "0x240ca201382250a0a0203480c30c2443021834114104906110c19410c10488345200e0285280a48809058204202400500811"
+   },
+   {
+    "idx": "1",
+    "solve_elapsed": "320.31",
+    "total_elapsed": "477.83",
+    "hex": "0x128a21288c00b0c0482869004a05124b022809240306c22102507006288444224150b090110d042603068080240802080111"
+   },
+   {
+    "idx": "2",
+    "solve_elapsed": "686.01",
+    "total_elapsed": "1163.85",
+    "hex": "0x6014a221026014062622060206242425011800d4441241210422a2182015021c050c020a2088528a202804442c28814a0584"
+   }
+  ],
+  "status": "3 model(s) at 147.64s (total 157.52s), 320.31s (total 477.83s), 686.01s (total 1163.85s); stopped while continuing"
+ },
+ {
+  "tag": "g4_pool10080_s1103",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "glucose4",
+  "config": "seed=1103 perm=1 rndphase=1 shuffle=1 pool=10080",
+  "pid": 26872,
+  "models": 0,
+  "model_times": [],
+  "status": "0 models; first-model solve still running at forced stop"
+ },
+ {
+  "tag": "c153_pool1621_s1201",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "cadical153",
+  "config": "seed=1201 perm=1 rndphase=1 shuffle=1 pool=1621",
+  "pid": 14992,
+  "models": 1,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "468.19",
+    "total_elapsed": "479.05",
+    "hex": "0x10c094108252402290602602480c430410c60086303005241218018540606104321208065008a49404114861092c14064484"
+   }
+  ],
+  "status": "1 model(s) at 468.19s (total 479.05s); stopped while continuing"
+ },
+ {
+  "tag": "c153_pool10080_s1202",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "cadical153",
+  "config": "seed=1202 perm=1 rndphase=1 shuffle=1 pool=10080",
+  "pid": 10100,
+  "models": 1,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "918.59",
+    "total_elapsed": "931.52",
+    "hex": "0x28270124908085a0603604405206244700980508c845101a00d202a26140086a0a08c442091442484c440300140020a00111"
+   }
+  ],
+  "status": "1 model(s) at 918.59s (total 931.52s); stopped while continuing"
+ },
+ {
+  "tag": "c195_pool1428_s1301",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "cadical195",
+  "config": "seed=1301 perm=0 rndphase=1 shuffle=1 pool=1428",
+  "pid": 24100,
+  "models": 0,
+  "model_times": [],
+  "status": "0 models; first-model solve still running at forced stop"
+ },
+ {
+  "tag": "c300_pool10080_s1401",
+  "wave": "W1 baseline",
+  "kind": "PySAT incr",
+  "solver": "cadical300",
+  "config": "seed=1401 perm=1 rndphase=1 shuffle=1 pool=10080",
+  "pid": 9984,
+  "models": 0,
+  "model_times": [],
+  "status": "0 models; first-model solve still running at forced stop"
+ },
+ {
+  "tag": "maplesat_pool1621_s1501",
+  "wave": "W1 baseline",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplesat",
+  "config": "seed=1501 perm=1 rndphase=0 shuffle=1 pool=1621",
+  "pid": 16968,
+  "models": 1,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "42.42",
+    "total_elapsed": "50.97",
+    "hex": "0x129080884862241502009288510c801209843104a0098049248148209104550421200c12882d008824221231228314029824"
+   }
+  ],
+  "status": "1 model(s) at 42.42s (total 50.97s); stopped while continuing"
+ },
+ {
+  "tag": "cpsat_randobj_pool1621_s2101",
+  "wave": "W2 extra",
+  "kind": "CP-SAT",
+  "solver": "ortools 9.15.6755",
+  "config": "random linear obj weights[-100,100], per-attempt 40s, 1 worker, pool=1621",
+  "pid": 24828,
+  "models": 0,
+  "model_times": [],
+  "status": "17 attempts, all UNKNOWN (0 models)",
+  "attempts": 17,
+  "attempt_status": {
+   "UNKNOWN": 17
+  },
+  "attempt_solve_s": [
+   39.81,
+   40.08
+  ]
+ },
+ {
+  "tag": "cpsat_feas_poolnone_s2102",
+  "wave": "W2 extra",
+  "kind": "CP-SAT",
+  "solver": "ortools 9.15.6755",
+  "config": "pure feasibility, per-attempt 40s, 1 worker, pool=none",
+  "pid": 24676,
+  "models": 0,
+  "model_times": [],
+  "status": "18 attempts, all UNKNOWN (0 models)",
+  "attempts": 18,
+  "attempt_status": {
+   "UNKNOWN": 18
+  },
+  "attempt_solve_s": [
+   39.73,
+   40.72
+  ]
+ },
+ {
+  "tag": "cpsat_randobj_pool10080_s2103",
+  "wave": "W2 extra",
+  "kind": "CP-SAT",
+  "solver": "ortools 9.15.6755",
+  "config": "random linear obj weights[-100,100], per-attempt 40s, 1 worker, pool=10080",
+  "pid": 30028,
+  "models": 0,
+  "model_times": [],
+  "status": "13 attempts, all UNKNOWN (0 models)",
+  "attempts": 13,
+  "attempt_status": {
+   "UNKNOWN": 13
+  },
+  "attempt_solve_s": [
+   33.85,
+   40.05
+  ]
+ },
+ {
+  "tag": "maplesat_pool10080_s1502",
+  "wave": "W2 extra",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplesat",
+  "config": "seed=1502 perm=1 rndphase=1 shuffle=1 pool=10080",
+  "pid": 6492,
+  "models": 1,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "257.20",
+    "total_elapsed": "261.74",
+    "hex": "0x05120092288a01150222124502120580c0582128101505086810420a280d81028230420a0c22208444d085408914460c5050"
+   }
+  ],
+  "status": "1 model(s) at 257.20s (total 261.74s); stopped while continuing"
+ },
+ {
+  "tag": "maplesat_pool1428_s1503",
+  "wave": "W2 extra",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplesat",
+  "config": "seed=1503 perm=1 rndphase=1 shuffle=1 pool=1428",
+  "pid": 29900,
+  "models": 0,
+  "model_times": [],
+  "status": "0 models; first-model solve still running at forced stop"
+ },
+ {
+  "tag": "maplecm_pool10080_s1504",
+  "wave": "W2 extra",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplecm",
+  "config": "seed=1504 perm=1 rndphase=1 shuffle=1 pool=10080",
+  "pid": 21856,
+  "models": 1,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "664.68",
+    "total_elapsed": "669.34",
+    "hex": "0x44624110c842423018c214804a60486018310c028c8261102141581190882055014960242120a82a09110806020080808181"
+   }
+  ],
+  "status": "1 model(s) at 664.68s (total 669.34s); stopped while continuing"
+ },
+ {
+  "tag": "maplesat_pool1621_s1505",
+  "wave": "W3 extra",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplesat",
+  "config": "seed=1505 perm=1 rndphase=0 shuffle=1 pool=1621",
+  "pid": 27612,
+  "models": 1,
+  "model_times": [
+   {
+    "idx": "0",
+    "solve_elapsed": "200.10",
+    "total_elapsed": "214.99",
+    "hex": "0x4208a4210a0a118031104308830406c0428a1082211410c3044214440250960041861030854026030203a0a04c260450a482"
+   }
+  ],
+  "status": "1 model(s) at 200.10s (total 214.99s); stopped while continuing"
+ },
+ {
+  "tag": "maplesat_pool1621_s1506",
+  "wave": "W3 extra",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplesat",
+  "config": "seed=1506 perm=1 rndphase=1 shuffle=0 pool=1621",
+  "pid": 37556,
+  "models": 0,
+  "model_times": [],
+  "status": "0 models; first-model solve still running at forced stop"
+ },
+ {
+  "tag": "maplesat_poolnone_s1507",
+  "wave": "W3 extra",
+  "kind": "PySAT nonincr-rebuild",
+  "solver": "maplesat",
+  "config": "seed=1507 perm=1 rndphase=1 shuffle=1 pool=none",
+  "pid": 10032,
+  "models": 0,
+  "model_times": [],
+  "status": "0 models; first-model solve still running at forced stop"
+ },
+ {
+  "tag": "xor_c153_h2_pool1621_s3101",
+  "wave": "W4 XOR",
+  "kind": "PySAT XOR",
+  "solver": "cadical153",
+  "config": "seed=3101 perm=1 rndphase=1 shuffle=1 pool=1621 hashes=2 size=128 nvars=654 clauses=28239",
+  "pid": 37660,
+  "models": 0,
+  "model_times": [],
+  "status": "BUILD_FAIL before solving: AttributeError: module 'pysat.solvers' has no attribute 'Glucose41'. Did you mean: 'Glucose4'?"
+ },
+ {
+  "tag": "xor_g42_h1_pool10080_s3102",
+  "wave": "W4 XOR",
+  "kind": "PySAT XOR",
+  "solver": "glucose42",
+  "config": "seed=3102 perm=1 rndphase=1 shuffle=1 pool=10080 hashes=1 size=200 nvars=599 clauses=36477",
+  "pid": 6964,
+  "models": 0,
+  "model_times": [],
+  "status": "BUILD_FAIL before solving: AttributeError: module 'pysat.solvers' has no attribute 'Glucose41'. Did you mean: 'Glucose4'?"
+ },
+ {
+  "tag": "xor_c195_h4_pool1428_s3103",
+  "wave": "W4 XOR",
+  "kind": "PySAT XOR",
+  "solver": "cadical195",
+  "config": "seed=3103 perm=1 rndphase=1 shuffle=1 pool=1428 hashes=4 size=96 nvars=780 clauses=28552",
+  "pid": 15596,
+  "models": 0,
+  "model_times": [],
+  "status": "BUILD_FAIL before solving: AttributeError: module 'pysat.solvers' has no attribute 'Glucose41'. Did you mean: 'Glucose4'?"
+ }
+]

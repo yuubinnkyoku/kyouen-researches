@@ -1,0 +1,19 @@
+geom written; build t=1.5
+masks loaded old1428 subset10080; t=1.5
+all 10080 known masks valid 2covers under geom ordering; Y0 overlap range 5 51
+{
+ "geom_sha256": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+ "known10080_sha256": "62c253a40f88530024de2c62bd99da060009b67d5dde74f327bf637962cbd73a",
+ "known1428_sha256": "ebfdd53164d26310529f1af699ebc40c2fc8e1ec29c996a7e947fbf05d82594b",
+ "y0_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181",
+ "n_geom_lines": 400,
+ "n_known10080": 10080,
+ "n_known1428": 1428,
+ "old1428_subset_10080": true,
+ "all_known_valid_under_geom": true,
+ "bad": 0,
+ "y0_overlap_known10080_min": 5,
+ "y0_overlap_known10080_max": 51,
+ "mask_convention": "format(int, '0100x'): bit l = line l; wplane line ordering",
+ "elapsed_s": 2.47
+}

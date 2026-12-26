@@ -1,0 +1,169 @@
+DIRECT TABLE
+| 1 | {2,3} | INFEASIBLE | quick45_w1 | 8.82 | 33552 | 129221 | 1 | 45.0 | quick45_w1:INFEASIBLE@8.82s/w1 |
+| 1 | {2,4} | INFEASIBLE | quick45_w1 | 6.02 | 28159 | 100687 | 1 | 45.0 | quick45_w1:INFEASIBLE@6.02s/w1 |
+| 1 | {2,6} | INFEASIBLE | quick45_w1 | 9.65 | 35489 | 132429 | 1 | 45.0 | quick45_w1:INFEASIBLE@9.65s/w1 |
+| 1 | {2,7} | INFEASIBLE | quick45_w1 | 0.25 | 0 | 0 | 1 | 45.0 | quick45_w1:INFEASIBLE@0.25s/w1 |
+| 1 | {4,6} | INFEASIBLE | quick45_w1 | 11.09 | 44762 | 147038 | 1 | 45.0 | quick45_w1:INFEASIBLE@11.09s/w1 |
+| 2 | {2,3} | INFEASIBLE | quick45_w1 | 37.31 | 74246 | 262444 | 1 | 45.0 | quick45_w1:INFEASIBLE@37.31s/w1 |
+| 2 | {2,4} | INFEASIBLE | quick45_w1 | 31.43 | 57450 | 226140 | 1 | 45.0 | quick45_w1:INFEASIBLE@31.43s/w1 |
+| 2 | {2,6} | INFEASIBLE | quick45_w1 | 38.82 | 80300 | 291316 | 1 | 45.0 | quick45_w1:INFEASIBLE@38.82s/w1 |
+| 2 | {2,7} | INFEASIBLE | quick45_w1 | 30.16 | 57788 | 222805 | 1 | 45.0 | quick45_w1:INFEASIBLE@30.16s/w1 |
+| 2 | {4,6} | INFEASIBLE | quick45_w1 | 37.65 | 74276 | 297763 | 1 | 45.0 | quick45_w1:INFEASIBLE@37.65s/w1 |
+| 3 | {2,3} | INFEASIBLE | long240_w2_p6 | 54.2 | 202 | 7018 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@54.2s/w2 |
+| 3 | {2,4} | INFEASIBLE | quick45_w1 | 4.02 | 26 | 4618 | 1 | 45.0 | quick45_w1:INFEASIBLE@4.02s/w1 |
+| 3 | {2,6} | INFEASIBLE | quick45_w1 | 9.83 | 60 | 15763 | 1 | 45.0 | quick45_w1:INFEASIBLE@9.83s/w1 |
+| 3 | {2,7} | INFEASIBLE | quick45_w1 | 24.98 | 138 | 13549 | 1 | 45.0 | quick45_w1:INFEASIBLE@24.98s/w1 |
+| 3 | {4,6} | INFEASIBLE | long240_w2_p6 | 72.34 | 275 | 11983 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@72.34s/w2 |
+| 4 | {2,3} | INFEASIBLE | long240_w2_p6 | 75.32 | 371 | 21825 | 2 | 240.0 | quick45_w1:UNKNOWN@45.02s/w1; long240_w2_p6:INFEASIBLE@75.32s/w2 |
+| 4 | {2,4} | INFEASIBLE | quick45_w1 | 3.62 | 17 | 5149 | 1 | 45.0 | quick45_w1:INFEASIBLE@3.62s/w1 |
+| 4 | {2,6} | INFEASIBLE | quick45_w1 | 12.69 | 249 | 17959 | 1 | 45.0 | quick45_w1:INFEASIBLE@12.69s/w1 |
+| 4 | {2,7} | INFEASIBLE | long240_w2_p6 | 124.49 | 358 | 13731 | 2 | 240.0 | quick45_w1:UNKNOWN@45.0s/w1; long240_w2_p6:INFEASIBLE@124.49s/w2 |
+| 4 | {4,6} | INFEASIBLE | long240_w2_p6 | 102.4 | 439 | 15588 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@102.4s/w2 |
+| 5 | {2,3} | INFEASIBLE | long240_w2_p6 | 98.59 | 312 | 17869 | 2 | 240.0 | quick45_w1:UNKNOWN@45.0s/w1; long240_w2_p6:INFEASIBLE@98.59s/w2 |
+| 5 | {2,4} | INFEASIBLE | long240_w2_p6 | 125.59 | 871 | 89049 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@125.59s/w2 |
+| 5 | {2,6} | INFEASIBLE | quick45_w1 | 17.03 | 76 | 10280 | 1 | 45.0 | quick45_w1:INFEASIBLE@17.03s/w1 |
+| 5 | {2,7} | INFEASIBLE | quick45_w1 | 43.38 | 168 | 8307 | 1 | 45.0 | quick45_w1:INFEASIBLE@43.38s/w1 |
+| 5 | {4,6} | INFEASIBLE | long240_w2_p6 | 65.74 | 268 | 9094 | 2 | 240.0 | quick45_w1:UNKNOWN@45.02s/w1; long240_w2_p6:INFEASIBLE@65.74s/w2 |
+| 6 | {2,3} | INFEASIBLE | long240_w2_p6 | 80.36 | 269 | 22764 | 2 | 240.0 | quick45_w1:UNKNOWN@44.98s/w1; long240_w2_p6:INFEASIBLE@80.36s/w2 |
+| 6 | {2,4} | INFEASIBLE | long240_w2_p6 | 94.81 | 589 | 101427 | 2 | 240.0 | quick45_w1:UNKNOWN@45.02s/w1; long240_w2_p6:INFEASIBLE@94.81s/w2 |
+| 6 | {2,6} | INFEASIBLE | quick45_w1 | 18.63 | 96 | 9968 | 1 | 45.0 | quick45_w1:INFEASIBLE@18.63s/w1 |
+| 6 | {2,7} | INFEASIBLE | quick45_w1 | 4.67 | 20 | 5356 | 1 | 45.0 | quick45_w1:INFEASIBLE@4.67s/w1 |
+| 6 | {4,6} | INFEASIBLE | long240_w2_p6 | 93.0 | 344 | 14147 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@93.0s/w2 |
+| 7 | {2,3} | INFEASIBLE | long420_w8_p2 | 232.32 | 294 | 45701 | 8 | 420.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:UNKNOWN@240.02s/w2; long420_w8_p2:INFEASIBLE@232.32s/w8 |
+| 7 | {2,4} | INFEASIBLE | long240_w2_p6 | 14.4 | 58 | 10666 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@14.4s/w2 |
+| 7 | {2,6} | INFEASIBLE | long240_w2_p6 | 201.51 | 795 | 82638 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@201.51s/w2 |
+| 7 | {2,7} | INFEASIBLE | long240_w2_p6 | 154.06 | 462 | 25403 | 2 | 240.0 | quick45_w1:UNKNOWN@45.0s/w1; long240_w2_p6:INFEASIBLE@154.06s/w2 |
+| 7 | {4,6} | INFEASIBLE | long240_w2_p6 | 95.96 | 439 | 53375 | 2 | 240.0 | quick45_w1:UNKNOWN@45.01s/w1; long240_w2_p6:INFEASIBLE@95.96s/w2 |
+| 8 | {2,3} | INFEASIBLE | long420_w8_p2 | 212.88 | 234 | 55090 | 8 | 420.0 | quick45_w1:UNKNOWN@45.0s/w1; long240_w2_p6:UNKNOWN@240.02s/w2; long420_w8_p2:INFEASIBLE@212.88s/w8 |
+| 8 | {2,4} | INFEASIBLE | quick45_w1 | 21.9 | 105 | 20040 | 1 | 45.0 | quick45_w1:INFEASIBLE@21.9s/w1 |
+| 8 | {2,6} | INFEASIBLE | quick45_w1 | 11.02 | 38 | 5547 | 1 | 45.0 | quick45_w1:INFEASIBLE@11.02s/w1 |
+| 8 | {2,7} | INFEASIBLE | quick45_w1 | 37.56 | 119 | 16890 | 1 | 45.0 | quick45_w1:INFEASIBLE@37.56s/w1 |
+| 8 | {4,6} | INFEASIBLE | long240_w2_p6 | 105.4 | 193 | 22521 | 2 | 240.0 | quick45_w1:UNKNOWN@44.98s/w1; long240_w2_p6:INFEASIBLE@105.4s/w2 |
+
+COMPACT TABLE
+| D1111 | {2,3} | INFEASIBLE | 5.487 | 7.609 | 1006 | 12403 | 294/294/196 | 974/14127 |
+| D1111 | {2,4} | INFEASIBLE | 8.894 | 12.243 | 1093 | 12537 | 294/294/196 | 974/14127 |
+| D1111 | {2,6} | INFEASIBLE | 7.548 | 8.953 | 1062 | 12430 | 294/294/196 | 974/14127 |
+| D1111 | {2,7} | INFEASIBLE | 7.644 | 10.818 | 893 | 12006 | 294/294/196 | 974/14127 |
+| D1111 | {4,6} | INFEASIBLE | 13.909 | 16.732 | 999 | 12070 | 294/294/196 | 974/14127 |
+| D1112 | {2,3} | INFEASIBLE | 1.883 | 4.036 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1112 | {2,4} | INFEASIBLE | 1.938 | 3.539 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1112 | {2,6} | INFEASIBLE | 4.607 | 7.654 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1112 | {2,7} | INFEASIBLE | 4.097 | 7.94 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1112 | {4,6} | INFEASIBLE | 4.079 | 7.759 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1113 | {2,3} | INFEASIBLE | 0.53 | 1.211 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1113 | {2,4} | INFEASIBLE | 0.434 | 0.88 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1113 | {2,6} | INFEASIBLE | 0.218 | 0.439 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1113 | {2,7} | INFEASIBLE | 0.263 | 0.563 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1113 | {4,6} | INFEASIBLE | 0.408 | 1.018 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1121 | {2,3} | INFEASIBLE | 3.284 | 6.541 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1121 | {2,4} | INFEASIBLE | 1.828 | 3.379 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1121 | {2,6} | INFEASIBLE | 2.643 | 5.334 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1121 | {2,7} | INFEASIBLE | 1.777 | 3.35 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1121 | {4,6} | INFEASIBLE | 2.524 | 3.899 | 0 | 0 | 294/343/245 | 1023/16529 |
+| D1122 | {2,3} | INFEASIBLE | 0.522 | 1.043 | 0 | 0 | 98/196/98 | 652/5104 |
+| D1122 | {2,4} | INFEASIBLE | 0.396 | 0.756 | 0 | 0 | 98/196/98 | 652/5104 |
+| D1122 | {2,6} | INFEASIBLE | 0.292 | 0.643 | 0 | 0 | 98/196/98 | 652/5104 |
+| D1122 | {2,7} | INFEASIBLE | 0.265 | 1.212 | 0 | 0 | 98/196/98 | 652/5104 |
+| D1122 | {4,6} | INFEASIBLE | 0.775 | 2.043 | 0 | 0 | 98/196/98 | 652/5104 |
+| D1131 | {2,3} | INFEASIBLE | 0.829 | 1.923 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1131 | {2,4} | INFEASIBLE | 0.718 | 1.888 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1131 | {2,6} | INFEASIBLE | 0.93 | 2.361 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1131 | {2,7} | INFEASIBLE | 1.079 | 2.637 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1131 | {4,6} | INFEASIBLE | 1.046 | 2.152 | 0 | 0 | 98/147/49 | 603/3731 |
+| D1211 | {2,3} | INFEASIBLE | 7.634 | 15.297 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D1211 | {2,4} | INFEASIBLE | 3.351 | 8.917 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D1211 | {2,6} | INFEASIBLE | 1.549 | 2.83 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D1211 | {2,7} | INFEASIBLE | 4.155 | 7.094 | 131 | 2702 | 343/294/245 | 1030/16690 |
+| D1211 | {4,6} | INFEASIBLE | 1.576 | 3.01 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D1212 | {2,3} | INFEASIBLE | 0.439 | 0.919 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1212 | {2,4} | INFEASIBLE | 0.372 | 0.85 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1212 | {2,6} | INFEASIBLE | 0.411 | 1.051 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1212 | {2,7} | INFEASIBLE | 0.253 | 0.542 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1212 | {4,6} | INFEASIBLE | 0.262 | 0.599 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1221 | {2,3} | INFEASIBLE | 0.413 | 0.863 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1221 | {2,4} | INFEASIBLE | 0.972 | 2.395 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1221 | {2,6} | INFEASIBLE | 0.5 | 1.293 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1221 | {2,7} | INFEASIBLE | 0.525 | 1.014 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1221 | {4,6} | INFEASIBLE | 0.692 | 1.696 | 0 | 0 | 147/147/98 | 659/4922 |
+| D1311 | {2,3} | INFEASIBLE | 0.317 | 0.724 | 0 | 0 | 147/98/49 | 610/3892 |
+| D1311 | {2,4} | INFEASIBLE | 0.484 | 1.193 | 0 | 0 | 147/98/49 | 610/3892 |
+| D1311 | {2,6} | INFEASIBLE | 0.694 | 1.471 | 0 | 0 | 147/98/49 | 610/3892 |
+| D1311 | {2,7} | INFEASIBLE | 0.35 | 0.751 | 0 | 0 | 147/98/49 | 610/3892 |
+| D1311 | {4,6} | INFEASIBLE | 0.394 | 0.99 | 0 | 0 | 147/98/49 | 610/3892 |
+| D2111 | {2,3} | INFEASIBLE | 2.757 | 5.29 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D2111 | {2,4} | INFEASIBLE | 1.547 | 2.891 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D2111 | {2,6} | INFEASIBLE | 1.75 | 3.321 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D2111 | {2,7} | INFEASIBLE | 1.784 | 3.149 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D2111 | {4,6} | INFEASIBLE | 1.775 | 3.454 | 0 | 0 | 343/294/245 | 1030/16690 |
+| D2112 | {2,3} | INFEASIBLE | 0.353 | 0.649 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2112 | {2,4} | INFEASIBLE | 0.246 | 0.594 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2112 | {2,6} | INFEASIBLE | 0.279 | 0.639 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2112 | {2,7} | INFEASIBLE | 0.356 | 0.744 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2112 | {4,6} | INFEASIBLE | 0.248 | 0.593 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2121 | {2,3} | INFEASIBLE | 0.286 | 0.644 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2121 | {2,4} | INFEASIBLE | 0.35 | 0.679 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2121 | {2,6} | INFEASIBLE | 0.259 | 0.618 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2121 | {2,7} | INFEASIBLE | 0.342 | 0.777 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2121 | {4,6} | INFEASIBLE | 0.395 | 0.85 | 0 | 0 | 147/147/98 | 659/4922 |
+| D2211 | {2,3} | INFEASIBLE | 0.283 | 0.709 | 0 | 0 | 196/98/98 | 666/5426 |
+| D2211 | {2,4} | INFEASIBLE | 0.32 | 0.855 | 0 | 0 | 196/98/98 | 666/5426 |
+| D2211 | {2,6} | INFEASIBLE | 0.305 | 0.648 | 0 | 0 | 196/98/98 | 666/5426 |
+| D2211 | {2,7} | INFEASIBLE | 0.334 | 0.874 | 0 | 0 | 196/98/98 | 666/5426 |
+| D2211 | {4,6} | INFEASIBLE | 0.445 | 1.151 | 0 | 0 | 196/98/98 | 666/5426 |
+| D3111 | {2,3} | INFEASIBLE | 0.204 | 0.591 | 0 | 0 | 147/98/49 | 610/3892 |
+| D3111 | {2,4} | INFEASIBLE | 0.323 | 0.753 | 0 | 0 | 147/98/49 | 610/3892 |
+| D3111 | {2,6} | INFEASIBLE | 0.178 | 0.382 | 0 | 0 | 147/98/49 | 610/3892 |
+| D3111 | {2,7} | INFEASIBLE | 1.454 | 2.676 | 0 | 0 | 147/98/49 | 610/3892 |
+| D3111 | {4,6} | INFEASIBLE | 0.289 | 0.648 | 0 | 0 | 147/98/49 | 610/3892 |
+
+ATTEMPTS [
+ {
+  "tag": "quick45_w1",
+  "timeout_s": 45.0,
+  "workers_per_case": 1,
+  "parallel_processes": 8,
+  "seed": 2026122618,
+  "fix_fiber_zero": false,
+  "n_cases": 40,
+  "total_wall_s": 234.91,
+  "status_counts": {
+   "INFEASIBLE": 22,
+   "UNKNOWN": 18
+  },
+  "all_infeasible": false,
+  "any_found": false
+ },
+ {
+  "tag": "long240_w2_p6",
+  "timeout_s": 240.0,
+  "workers_per_case": 2,
+  "parallel_processes": 6,
+  "seed": 2026122618,
+  "fix_fiber_zero": false,
+  "n_cases": 18,
+  "total_wall_s": 483.76,
+  "status_counts": {
+   "INFEASIBLE": 16,
+   "UNKNOWN": 2
+  },
+  "all_infeasible": false,
+  "any_found": false
+ },
+ {
+  "tag": "long420_w8_p2",
+  "timeout_s": 420.0,
+  "workers_per_case": 8,
+  "parallel_processes": 2,
+  "seed": 2026122618,
+  "fix_fiber_zero": false,
+  "n_cases": 2,
+  "total_wall_s": 246.52,
+  "status_counts": {
+   "INFEASIBLE": 2
+  },
+  "all_infeasible": true,
+  "any_found": false
+ }
+]
+SOLVE STATS {'min': 0.178, 'max': 13.909, 'median': 0.522, 'sum': 123.05} {'min': 0.382, 'max': 16.732, 'median': 1.211, 'sum': 218.23}

@@ -1,0 +1,52 @@
+{
+ "scope": "a=18 nonpartial normalized direct full-400-line CP-SAT (round18 scratch)",
+ "tag": "long420_w8_p2",
+ "timeout_s": 420.0,
+ "workers_per_case": 8,
+ "parallel_processes": 2,
+ "seed": 2026122618,
+ "fix_fiber_zero": false,
+ "n_cases": 2,
+ "total_wall_s": 246.52,
+ "status_counts": {
+  "INFEASIBLE": 2
+ },
+ "all_infeasible": true,
+ "any_found": false,
+ "cases": [
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 232.32,
+   "process_wall_measured": 246.46,
+   "conflicts": 294,
+   "branches": 45701,
+   "workers": 8,
+   "timeout": 420.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long420_w8_p2"
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall": 212.88,
+   "process_wall_measured": 227.99,
+   "conflicts": 234,
+   "branches": 55090,
+   "workers": 8,
+   "timeout": 420.0,
+   "seed": 2026122618,
+   "FOUND": null,
+   "tag": "long420_w8_p2"
+  }
+ ]
+}

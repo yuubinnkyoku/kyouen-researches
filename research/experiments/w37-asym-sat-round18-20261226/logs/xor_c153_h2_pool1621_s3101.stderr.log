@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\asym-sat-round18\src\xor_worker.py", line 140, in <module>
+    main()
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\asym-sat-round18\src\xor_worker.py", line 76, in main
+    "glucose42": ps.Glucose42, "glucose41": ps.Glucose41, "glucose4": ps.Glucose4, "glucose3": ps.Glucose3}
+                                            ^^^^^^^^^^^^
+AttributeError: module 'pysat.solvers' has no attribute 'Glucose41'. Did you mean: 'Glucose4'?

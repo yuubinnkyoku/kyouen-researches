@@ -1,0 +1,10 @@
+START tag=g42_pool1621_s1102 solver=glucose42 seed=1102 perm=0 rndphase=1 shuffle=1 pool=1621(1621) base=25600 total=27221 maxtime=1350.0
+tuned set_rnd_seed 1102
+tuned set_rnd_pol True
+tuned set_rnd_init_act True
+tuned set_rnd_freq 0.03
+set_phases ok
+solver_built elapsed=9.88
+MODEL idx=0 valid=True size=100 loads={'2': 400} solve_elapsed=147.64 total_elapsed=157.52 hex=0x240ca201382250a0a0203480c30c2443021834114104906110c19410c10488345200e0285280a48809058204202400500811
+MODEL idx=1 valid=True size=100 loads={'2': 400} solve_elapsed=320.31 total_elapsed=477.83 hex=0x128a21288c00b0c0482869004a05124b022809240306c22102507006288444224150b090110d042603068080240802080111
+MODEL idx=2 valid=True size=100 loads={'2': 400} solve_elapsed=686.01 total_elapsed=1163.85 hex=0x6014a221026014062622060206242425011800d4441241210422a2182015021c050c020a2088528a202804442c28814a0584

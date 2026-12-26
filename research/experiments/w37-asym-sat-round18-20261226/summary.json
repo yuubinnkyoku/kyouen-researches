@@ -1,0 +1,250 @@
+{
+ "generated_at": 1798285934.7727914,
+ "n_distinct": 11,
+ "n_valid": 11,
+ "profiles": {
+  "Y0_type": 2,
+  "H_A": 8,
+  "H_B": 1
+ },
+ "aut_order_line": {
+  "16": 3,
+  "4": 8
+ },
+ "aut_order_bip": {
+  "16": 3,
+  "4": 8
+ },
+ "aut_all_complete": true,
+ "asymmetric_trivial_aut": [],
+ "candidate_outside_known_orbit": [],
+ "membership": {
+  "in_A186": 0,
+  "in_old1428": 0,
+  "in_E7": 0,
+  "in_known1621": 0,
+  "in_known1428": 0,
+  "in_known10080": 0
+ },
+ "walk_hits": 11,
+ "walk_hit_steps": [
+  4855,
+  25699,
+  31416,
+  36477,
+  37522,
+  42732,
+  81405,
+  105252,
+  126770,
+  141829,
+  150162
+ ],
+ "overlapY0_range": [
+  21,
+  35
+ ],
+ "invalid_hexes": [],
+ "worker_consistency_all": true,
+ "classified_elapsed_s": 0.32,
+ "records": [
+  {
+   "hex": "0226114c04902088491092300803238222804060924580a088015118250502023120a8240a03024301c1410b014124854118",
+   "profile_label": "Y0_type",
+   "aut_line": 16,
+   "aut_bip": 16,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 21,
+   "walk_hit_step": 36477,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "g42_pool10080_s1101:1"
+   ]
+  },
+  {
+   "hex": "05120092288a01150222124502120580c0582128101505086810420a280d81028230420a0c22208444d085408914460c5050",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 25,
+   "walk_hit_step": 42732,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "maplesat_pool10080_s1502:0"
+   ]
+  },
+  {
+   "hex": "10c094108252402290602602480c430410c60086303005241218018540606104321208065008a49404114861092c14064484",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 35,
+   "walk_hit_step": 126770,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "c153_pool1621_s1201:0"
+   ]
+  },
+  {
+   "hex": "128a21288c00b0c0482869004a05124b022809240306c22102507006288444224150b090110d042603068080240802080111",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 32,
+   "walk_hit_step": 25699,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "g42_pool1621_s1102:1"
+   ]
+  },
+  {
+   "hex": "129080884862241502009288510c801209843104a0098049248148209104550421200c12882d008824221231228314029824",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 31,
+   "walk_hit_step": 150162,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "maplesat_pool1621_s1501:0"
+   ]
+  },
+  {
+   "hex": "240ca201382250a0a0203480c30c2443021834114104906110c19410c10488345200e0285280a48809058204202400500811",
+   "profile_label": "H_B",
+   "aut_line": 16,
+   "aut_bip": 16,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 27,
+   "walk_hit_step": 4855,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "g42_pool1621_s1102:0"
+   ]
+  },
+  {
+   "hex": "28270124908085a0603604405206244700980508c845101a00d202a26140086a0a08c442091442484c440300140020a00111",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 31,
+   "walk_hit_step": 105252,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "c153_pool10080_s1202:0"
+   ]
+  },
+  {
+   "hex": "4208a4210a0a118031104308830406c0428a1082211410c3044214440250960041861030854026030203a0a04c260450a482",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 31,
+   "walk_hit_step": 31416,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "maplesat_pool1621_s1505:0"
+   ]
+  },
+  {
+   "hex": "4424a0a89000898829211800a1410a61404051030a50440c0060e4484840248282832180044860651440802a10aa06240360",
+   "profile_label": "Y0_type",
+   "aut_line": 16,
+   "aut_bip": 16,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 24,
+   "walk_hit_step": 37522,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "g42_pool10080_s1101:0"
+   ]
+  },
+  {
+   "hex": "44624110c842423018c214804a60486018310c028c8261102141581190882055014960242120a82a09110806020080808181",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 29,
+   "walk_hit_step": 141829,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "maplecm_pool10080_s1504:0"
+   ]
+  },
+  {
+   "hex": "6014a221026014062622060206242425011800d4441241210422a2182015021c050c020a2088528a202804442c28814a0584",
+   "profile_label": "H_A",
+   "aut_line": 4,
+   "aut_bip": 4,
+   "aut_complete": true,
+   "in_known1621": false,
+   "in_known10080": false,
+   "overlap_Y0": 25,
+   "walk_hit_step": 81405,
+   "terminal_in_known1428": true,
+   "existing_known_orbit_evidence": "walk_hit_known1428",
+   "candidate_outside_known_orbit": false,
+   "asymmetric_trivial_aut": false,
+   "sources": [
+    "g42_pool1621_s1102:2"
+   ]
+  }
+ ]
+}

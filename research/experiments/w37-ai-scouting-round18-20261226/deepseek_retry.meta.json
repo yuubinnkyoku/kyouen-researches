@@ -1,0 +1,27 @@
+{
+  "tag": "deepseek_retry",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "e83dcca020b4e7a74254148bf024118a7cb19f6e63ce69e6acff1f9876b3a26c",
+  "prompt_chars": 2094,
+  "command": "opencode run --standalone --auto -m \"opencode/deepseek-v4.1-flash-free\" --format json <prompt via stdin>",
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round18-ai\\work",
+  "timeout_sec": 240,
+  "timed_out": true,
+  "exit_code": 1,
+  "started": "2026-12-26T20:28:58.5590087+09:00",
+  "ended": "2026-12-26T20:33:02.2781582+09:00",
+  "wall_sec": 243.72,
+  "stdout_bytes": 579,
+  "stderr_bytes": 0,
+  "raw_lines": 2,
+  "text_events": 0,
+  "errors": [
+    "Transport: ECONNRESET: The socket connection was closed unexpectedly. For more information, pass `verbose: true` in the second argument to fetch()"
+  ],
+  "answer_file": "deepseek_retry.answer.md",
+  "answer_chars": 0,
+  "answer_words": 0,
+  "raw_stdout": "deepseek_retry.raw.stdout.jsonl",
+  "raw_stderr": "deepseek_retry.raw.stderr.txt"
+}

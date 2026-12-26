@@ -1,0 +1,5 @@
+START tag=c153_pool1621_s1201 solver=cadical153 seed=1201 perm=1 rndphase=1 shuffle=1 pool=1621(1621) base=25600 total=27221 maxtime=1350.0
+configure {'seed': 1201}
+set_phases ok
+solver_built elapsed=10.86
+MODEL idx=0 valid=True size=100 loads={'2': 400} solve_elapsed=468.19 total_elapsed=479.05 hex=0x10c094108252402290602602480c430410c60086303005241218018540606104321208065008a49404114861092c14064484
