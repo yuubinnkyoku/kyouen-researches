@@ -61,3 +61,20 @@ closure publisher).
   START, fixed audit over the 44 done keys, runner resume with
   done-marker skip (STOP_AT_WIN, maxpar 2). 18 keys remain.
   11x11 empty board UNKNOWN; verdicts NOT consumed.
+
+claim (1230z r2): class-14767 battery CLOSED - full-LOSS 62/62.
+
+- Drained 14:04:33Z (30731 14:02:35Z, 465991 14:04:33Z); no
+  stop-first-win marker; all 62 keys LOSS(2): 60 @15M standard +
+  2 @30M battery (439301, 465991).
+- Closure data published and fetch-back blob-sha1 verified:
+  k18cal END 8th bracket pins exact 14:05:43Z, merge 256 gate /
+  124 third rows, costchild-verdict CSV 62 rows all verdict=2
+  0 mismatch (md5 8e506cd0e6a701068eee0ae0ee31f4dc), fixed audit
+  62/62 PASS 0 FAIL.
+- Ownership lineage: 0200z stake -> 0300z takeover #1 -> 0850z
+  takeover #2 -> 1230z takeover #3 (r1 + post-reset r2, this
+  session). Kit CLOSED; no further measurement on this class by
+  this lane.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
