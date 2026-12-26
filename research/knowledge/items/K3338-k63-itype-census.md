@@ -26,6 +26,9 @@ relations:
 - type: related
   target: K3335
   note: R型排除完了後の残課題「I型 k=3 での (−3,3,0)@q0=6 実現可能性」への実証マップ。M ≤ 2×10⁶ では kernel 非実現・Dx=3 は 25|M 型のみ
+- type: related
+  target: K3340
+  note: 本項目の観察「Dx=3 ⟹ 25|M」の全称読みは K3340 で反証（M ≤ 10⁸ で12反例・うち9件は v₅=0）。M ≤ 2×10⁶ での観察（19件すべて 25|M）自体は正しいまま
 artifacts:
 - path: research/experiments/k63itype-0521z-20261226/README.md
   role: experiment-report

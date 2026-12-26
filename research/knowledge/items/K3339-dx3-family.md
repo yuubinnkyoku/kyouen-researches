@@ -23,7 +23,7 @@ relations:
   target: K3335
   note: K3335 は R型の D_x=3 を M 形式レベルで全滅させた。本定理は型を問かず全 INERT-FREE に D_x=3 ⟹ M 形式を課す。合わせて D_x=3 クラスの M は fam1 形式に純化
 - type: related
-  target: K3338
+  target: K3340
   note: 25|M 観察の反例は本定理の fam1 形式の t=16・t=22 型。25|M は小 M での t=4 型の支配による副次現象
 - type: related
   target: K3337
