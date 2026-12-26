@@ -100,6 +100,11 @@ primitivity まで含めて pre-ladder 条件がすべて除数の明示的条�
 
 1. p | gcd(j, h) のときの primitivity の機構（13 例・j ≤ 8・
    h ≤ 240）。t = (F−k)/j の p 付値が F mod p 単独で決まらない。
+   → K3464 で解決: PRIM-CHAR-2。A1 = tb + h² より p | A1 ⟺ p | tb
+   （定理 A・1 行証明）で primitivity ⟺ A1 奇 ∧ gcd(tb, odd(h)) = 1
+   （全 j・閉形式）。TB-SUM 恒等式 t + b ≡ h (mod j) より
+   p | gcd(j,h) では t ≡ −b (mod p) で p | t ⟺ p | b
+   （XOR 普遍的不在）・F ≡ 1 (mod p) は強制。13 例はすべてこの機構。
 2. 幾何ラダー失敗（classSize+y3-int・16/280）の理論（K3461
    未解決 2 と共通）。MULT-STRUCT-2 によりこれが最後の謎。
 3. 多重度の非有界性（K3452 未解決 2）: MULT-STRUCT-2 で数える
