@@ -26,6 +26,32 @@ WIN(1) dual-service children total).
 - Runner: parallel_slice_17113.sh, maxpar 2, budget 100000s,
   STOP_AT_WIN, done-marker skip, setsid detached.
 
+## Closure
+- CLOSED by the 1900z takeover #1 sandbox lane (STOP_AT_WIN
+  terminal 7/62, closure data commit 49624962): 6 LOSS(2)
+  @15M standard clean (562684 3,339,015 / 562679 8,381,964 /
+  562667 2,614,686 / 562477 4,565,312 / 511567 11,670,686 /
+  536522 8,443,809 launch-race in-flight completion, all
+  third A/B pair-identical) + 529355 WIN(1) @15M two-impl
+  (gate pp1-pp4 node-exact 10,487,122 4/4, third A/B
+  pair-identical 12,379,707, legal 102, dual-service
+  {17113, 15666}).
+- Reproducibility records: 562667 cross-version (exact match
+  vs the 34217 kit 0040z-20261220 published gate 2,614,686 /
+  third 2,978,991 / legal 94 / LOSS(2), older engine build);
+  529355 same-engine cross-kit (exact match vs the 15666
+  battery closure 6acdf638 published WIN(1) row).
+- 55 keys remain unmeasured (terminal at the first WIN per
+  the STOP_AT_WIN policy; not a full sweep).
+- k18cal START PASS 16:36:56Z (1445z host) and 19:07:04Z
+  (sandbox takeover bracket); k18cal END PASS 19:42:25Z
+  (sandbox, gate node-exact 2,794,769, third
+  3,206,199 / 1,825,665 / 66,792 clean).
+- build_verdict 7 rows 0 mismatch (costchild-verdict-17113.csv
+  CRLF, md5 977a9c93751c2a5895e1741cc3630922); fixed audit
+  6 PASS + 1 known-limit FAIL (529355 WIN rows, manually
+  verified and disclosed per the 145020/436506 precedent).
+
 ## Layout
 - claim.md - stake claim (queue position, keys extraction,
   registry cross-check, prior-measurement disclosures, kit

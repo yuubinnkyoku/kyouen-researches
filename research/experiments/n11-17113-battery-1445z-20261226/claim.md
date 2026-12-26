@@ -88,3 +88,17 @@ evidence commit. STOP_AT_WIN applies from key 1. If the 1445z
 lineage resumes and publishes, this lane yields per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch.
+
+claim (1900z): CLOSURE - STOP_AT_WIN terminal 7/62 (closure data
+49624962): 6 LOSS(2) @15M standard clean + 529355 WIN(1) @15M
+two-impl (STOP_FIRST_WIN 19:32:11Z, dual-service {17113, 15666}).
+Reproducibility records: 562667 cross-version (34217 kit values
+reproduced node-exactly), 529355 same-engine cross-kit (15666
+battery closure 6acdf638 WIN row reproduced node-exactly).
+merge_raw 28 gate / 14 third rows, build_verdict 7 rows 0
+mismatch, fixed audit 6 PASS + 1 known-limit FAIL (WIN row,
+manually verified per the 145020/436506 precedent), k18cal END
+PASS 19:42:25Z. 55 keys remain unmeasured (STOP_AT_WIN terminal
+policy, not a full sweep). 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
