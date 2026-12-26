@@ -1,0 +1,212 @@
+{
+ "mode": "control",
+ "cases": [
+  {
+   "M": 25,
+   "note": "I-type q^2 (K3332: k=0)",
+   "expect": 0,
+   "kTheory": 0,
+   "kDirect_w0x1": 0,
+   "kDirect_w0x5": 0,
+   "gamma": 1,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 625,
+   "note": "I-type q^4 (K3332: k=1)",
+   "expect": 1,
+   "kTheory": 1,
+   "kDirect_w0x1": 1,
+   "kDirect_w0x5": 1,
+   "gamma": 0,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 15625,
+   "note": "I-type q^6 (K3332: k=1)",
+   "expect": 1,
+   "kTheory": 1,
+   "kDirect_w0x1": 1,
+   "kDirect_w0x5": 1,
+   "gamma": 1,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 9765625,
+   "note": "I-type q^10 (gamma forced 1 => k=2; void entry)",
+   "expect": 2,
+   "kTheory": 2,
+   "kDirect_w0x1": 2,
+   "kDirect_w0x5": 2,
+   "gamma": 1,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 244140625,
+   "note": "I-type q^12 (NEW: always k=3)",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 0,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 6103515625,
+   "note": "I-type q^14 (NEW: always k=3)",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 1,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 34225,
+   "note": "5^2*37^2 (K3332: k=1)",
+   "expect": 1,
+   "kTheory": 1,
+   "kDirect_w0x1": 1,
+   "kDirect_w0x5": 1,
+   "gamma": 1,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 855625,
+   "note": "5^4*37^2 (K3332: k=4)",
+   "expect": 4,
+   "kTheory": 4,
+   "kDirect_w0x1": 4,
+   "kDirect_w0x5": 4,
+   "gamma": 0,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 9891025,
+   "note": "5^2*17^2*37^2 (K3332: k=7)",
+   "expect": 7,
+   "kTheory": 7,
+   "kDirect_w0x1": 7,
+   "kDirect_w0x5": 7,
+   "gamma": 0,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 614125,
+   "note": "5^3*17^3 (K3332: k=4)",
+   "expect": 4,
+   "kTheory": 4,
+   "kDirect_w0x1": 4,
+   "kDirect_w0x5": 4,
+   "gamma": 0,
+   "case": 1,
+   "ok": true
+  },
+  {
+   "M": 116365,
+   "note": "5*17*37^2 (K3332: k=3, I-containing example)",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 0,
+   "case": 1,
+   "ok": true
+  },
+  {
+   "M": 12325,
+   "note": "5^2*17*29 kernel (-4,3,0)",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 1,
+   "case": 1,
+   "ok": true
+  },
+  {
+   "M": 371293,
+   "note": "13^5 R p^5, eps(13)=1 => k=0 (K63-FORM)",
+   "expect": 0,
+   "kTheory": 0,
+   "kDirect_w0x1": 0,
+   "kDirect_w0x5": 0,
+   "gamma": 1,
+   "case": 0,
+   "ok": true
+  },
+  {
+   "M": 69343957,
+   "note": "37^5 R p^5, eps(37)=0 => k=3 (K63-FORM)",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 0,
+   "case": 0,
+   "ok": true
+  },
+  {
+   "M": 4826809,
+   "note": "13^6 R p^6 always k=3 (K3332 K63-FORM)",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 0,
+   "case": 0,
+   "ok": true
+  },
+  {
+   "M": 3090277,
+   "note": "37*17^4 = R1I4 form, eps(37)=0 => k=3",
+   "expect": 3,
+   "kTheory": 3,
+   "kDirect_w0x1": 3,
+   "kDirect_w0x5": 3,
+   "gamma": 0,
+   "case": 2,
+   "ok": true
+  },
+  {
+   "M": 1085773,
+   "note": "13*17^4 = R1I4, eps(13)=1 => k=2",
+   "expect": 2,
+   "kTheory": 2,
+   "kDirect_w0x1": 2,
+   "kDirect_w0x5": 2,
+   "gamma": 1,
+   "case": 2,
+   "ok": true
+  }
+ ],
+ "pass": true,
+ "shape12325_w0x1": {
+  "k": 3,
+  "X": 27,
+  "T": 28,
+  "Dx": 3,
+  "Dy": 0,
+  "z": -4,
+  "ok": true
+ },
+ "shape12325_w0x5": {
+  "k": 3,
+  "X": 27,
+  "T": 28,
+  "Dx": 3,
+  "Dy": 0,
+  "z": -4,
+  "ok": true
+ },
+ "elapsedSec": 0
+}
