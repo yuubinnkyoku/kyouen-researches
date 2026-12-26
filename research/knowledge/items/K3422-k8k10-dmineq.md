@@ -30,6 +30,9 @@ relations:
 - type: related
   target: K3423
   note: 分類パラメータ化に GAP-FAM 族恒等式（FAM-IDENTITY: A_q = h²−uv・M = (u²+h²)(v²+h²)）が埋め込まれていることが判明し、族の必要性（FAM-NEC）が確定。本 item の次課題 (2) は K3423 で解決
+- type: related
+  target: K3424
+  note: classSize スキャン上限により k3 名簿が過小計数だったことが判明し、FAST-CLASS で訂正（72→87）+ h ∈ {25..30} に拡大。本 item の定理はすべて存続
 artifacts:
 - path: research/experiments/k8k10-dmineq-1035z-20261226/README.md
   role: experiment-report
@@ -50,7 +53,7 @@ artifacts:
   role: manifest
   note: キット全ファイルの sha256
 scope: DMIN-FINITE は手帰着（恒等式は機械検証）+ 平方差方程式の有限完全列挙で、帯ごとの全称主張として厳密（M 上限なし）。KERNEL-DMIN-EQ は h∈{4..24} の完全列挙 witness による全称的存在証明。DMIN-DICHOTOMY の h∈{2,3} 非存在も完全列挙による全称主張。h ≥ 25 は OPEN（拡張は原理的に可能だが未実施・一般 h 構成も未解決）。bf 1e9 は独立確認であり全称主張の根拠ではない。決定性は別 cwd 再実行で byte-identical。11×11 空盤は UNKNOWN 不変・verdicts 不消費（repo checkout なし・慣例開示）
-evidence: 一般化帰着（K3421 R1–R7 の h 一般化・恒等式機械検証）+ 帯ごと完全列挙（h=2..24・候補総数 485 鏡像ペア）+ witness 72 k3（h∈{4..24} 全 21 帯で ≥1）+ 独立 bruteforce 21 帯 M≤1e9 予言完全一致（allMatch=true）+ census 計数 9 帯正確一致（鏡像 2 倍が K3418/K3419 計数と一致）+ K3421 h=3 完全再現 + 決定性 byte-identical
+evidence: 一般化帰着（K3421 R1–R7 の h 一般化・恒等式機械検証）+ 帯ごと完全列挙（h=2..24・候補総数 485 鏡像ペア）+ witness 87 k3（h∈{4..24} 全 21 帯で ≥1・公表時は 72 と過小計数→K3424 で訂正）+ 独立 bruteforce 21 帯 M≤1e9 予言完全一致（allMatch=true）+ census 計数 9 帯正確一致（鏡像 2 倍が K3418/K3419 計数と一致）+ K3421 h=3 完全再現 + 決定性 byte-identical
 ---
 
 # K3422: (−h,h,0) 形の完全分類と KERNEL-DMIN-EQ の解決（h ∈ {4..24}）
@@ -111,8 +114,9 @@ K_m = h⁴(6m − 8h²)² − 4m²h²(4m − 7h²)
 
 ## 未解決（次課題）
 
-- h ≥ 25 への拡張（sweep は h=24 で約 26 秒。K_m 試除の計算量増大に
-  注意しつつ h ≈ 30 まで可能と見積もり）。
+- h ≥ 25 への拡張: h ∈ {25..30} は K3424 で解決（全帯で k3 witness 存在・
+  KERNEL-DMIN-EQ は h ∈ {4..30} の 27 帯で証明済み・k3 名簿も 87 に訂正）。
+  h ≥ 31 は OPEN。
 - witness の (t,b) 族的構造: K3423 で解決（FAM-IDENTITY・FAM-NEC。
   分類の全候補が GAP-FAM 族インスタンスであることが恒等式で証明され、
   (t,b) = (v,−u) が明示的な分解。族は (−h,h,0) 形に対して
