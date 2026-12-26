@@ -46,3 +46,19 @@ long-term-lane session.
   on this kit triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+claim (1230z): class-14791 battery takeover #4 - orphan claim, ownership
+moves to the 1230z long-term-lane session (1230z r2 host, 14767
+closure publisher).
+
+- Silence basis: ck28 (3582ca68, 12:19:46Z, 47/62 complete raws) is
+  the last 14791 publish; ~113 min silence at the 14:1xZ pre-push
+  re-check, past the ~90-110 min takeover threshold; no runner-log
+  or evidence publish since (1030z takeover #3 lineage, r03).
+- Protocol: kit re-bridge from main (claim + README + MANIFEST +
+  scripts + input + 242 published raws, git blob sha1 verified per
+  file against a fresh directory listing), k18cal START, fixed
+  audit over the 47 done keys, runner resume with done-marker skip
+  (STOP_AT_WIN, maxpar 2). 15 keys remain.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
