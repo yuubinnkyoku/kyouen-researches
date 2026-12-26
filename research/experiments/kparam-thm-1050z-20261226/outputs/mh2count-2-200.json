@@ -1,0 +1,12 @@
+{
+ "hmin": 2,
+ "hmax": 200,
+ "mode": "mh2-count crosscheck (sigma-scan enumeration vs divisor-pair formula)",
+ "formula": "N(h) = 0 (h odd); N(h) = #{(e,f) : 1 <= e <= 2a-1, f | u^2, 2^e*f < 2^a*u} where h = 2^a*u, u odd",
+ "result": {
+  "totScan": 547,
+  "totFormula": 547,
+  "mismatches": 0
+ },
+ "note": "scan side: direct sigma-scan enumeration of m=h^2 root-2-integral solutions per even h (sigma=h). formula side: d=t-h=2^e*f even divisor of h^2 with d<h and v2(d) in [1,2a-1] (parity of t=b mod 2 and sigma=t+b mod 2 coincide at even h and force d and h^2/d both even). h=2..50 subset totals 77 (matches K3438 r2prim-2-50 mIsH2=77)."
+}
