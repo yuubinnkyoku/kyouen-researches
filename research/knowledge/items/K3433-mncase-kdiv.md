@@ -32,6 +32,9 @@ relations:
 - type: related
   target: K3424
   note: K3424 訂正名簿 87（h∈{4..24}）と mscan 名簿の合計が完全一致（ROSTER-EXACT の回帰アンカー）
+- type: related
+  target: K3447
+  note: K-DIV の k の完全 mod 4 合同特徴付け（h 奇 ⟺ k ≡ 0・h 偶 ⟺ k ≡ 1 mod 4）・kscan 方程式と MN 系の完全同値（KSCAN-EQUIV）・Family A の全解決（FAMA）を K3447 が供給。scope 行の k 下界記述は同項で更新
 artifacts:
 - path: research/experiments/mncase-1100z-20261226/README.md
   role: experiment-report
@@ -60,7 +63,7 @@ artifacts:
 - path: research/experiments/mncase-1100z-20261226/MANIFEST-sha256
   role: manifest
   note: キット全ファイルの sha256
-scope: CASEB-EMPTY と K-DIV は全称定理（手証明。前提は K3418 EQ-GAP2-GEN・K3422/K3423/K3432 の標準配置帰着・master identity・MN-REDUCE の各全称定理。恒等式・根公式は 1831 witness で機械確認。K-DIV はクラスサイズ 3 を仮定せず (−h,h,0) 原始三点点組すべてに適用可）。ROSTER-EXACT は全称系（完全列挙の根拠 = CASEB-EMPTY + CASEA-WINDOW + 出版時全 witness 完全検証。計数の有限データは JSON 出力が権威）。box・gscanx は有限計算（独立確認）で全称主張の根拠ではない。KERNEL-DMIN-EQ の全 h≥4 全称構成は OPEN（k は非有界・kscan 方程式 V_k = kh²(2k²−2k+1) の因数分解解析が次の道）。k ≥ 12 観測下界は未証明（k ≥ 2 のみ証明済み）。決定性は再実行で byte-identical。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
+scope: CASEB-EMPTY と K-DIV は全称定理（手証明。前提は K3418 EQ-GAP2-GEN・K3422/K3423/K3432 の標準配置帰着・master identity・MN-REDUCE の各全称定理。恒等式・根公式は 1831 witness で機械確認。K-DIV はクラスサイズ 3 を仮定せず (−h,h,0) 原始三点点組すべてに適用可）。ROSTER-EXACT は全称系（完全列挙の根拠 = CASEB-EMPTY + CASEA-WINDOW + 出版時全 witness 完全検証。計数の有限データは JSON 出力が権威）。box・gscanx は有限計算（独立確認）で全称主張の根拠ではない。KERNEL-DMIN-EQ の全 h≥4 全称構成は OPEN（k は非有界・kscan 方程式 V_k = kh²(2k²−2k+1) の因数分解解析が次の道）。k の下界は K3447 K-2ADIC で全称強化: k ≥ 4（h 偶なら k ≥ 5）・k ≡ 2,3 (mod 4) は大域的に不可能（h ≤ 2000 で残存 k ∈ {4,5,8,9} の witness なし・観測 k ≥ 12 は不変）。決定性は再実行で byte-identical。11×11 空盤は UNKNOWN 不変・verdicts 不消費・check.py/build.py 未実施（repo checkout なし・慣例開示）
 evidence: 手証明 2 本（CASEB-EMPTY・K-DIV・初等）+ 1831/1831 witness 全件構造再検証（BigInt・19 項目・負根の全称確認を含む）+ CASEB-EMPTY 直接有限検査 2 ボックス（302+881 平方 disc 解全て Case A・違反 0）+ 出版 mscan 再現 9/9 + 構造仮定なし gscan 交差検査 9/9（差 0）+ K3424 名簿 87 との計数一致 + 決定性 byte-identical
 ---
 
