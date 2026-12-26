@@ -1,0 +1,18 @@
+{
+ "mode": "eq16",
+ "B": 64,
+ "solutions": 9600,
+ "byEq": {
+  "e3": 2144,
+  "e1": 2144,
+  "e2": 2144,
+  "e4": 2144,
+  "e5": 1024
+ },
+ "nMod4Tally": {
+  "2": 9600
+ },
+ "solutionsWithN0Mod4": 0,
+ "nonOddReCount": 0,
+ "verdict": "PASS: every |e_i|=16 solution has n = 2 mod 4; all Re odd"
+}
