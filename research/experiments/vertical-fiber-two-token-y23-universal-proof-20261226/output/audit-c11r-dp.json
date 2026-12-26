@@ -1,0 +1,27 @@
+{
+  "item": "y23 C11r-equivalent third-implementation census (bottom-up layered DP)",
+  "k1258_status_after_this_run": "observed (unchanged)",
+  "rows": 3840,
+  "pts": 430080,
+  "bad": 0,
+  "mergePts": 71808,
+  "mergeBad": 0,
+  "tailPts": 7680,
+  "tailBad": 0,
+  "dp_states": 24750600,
+  "gates": [
+    { "gate": "rows===3840", "pass": true },
+    { "gate": "pts===430080 (declaration prediction)", "pass": true },
+    { "gate": "bad===0", "pass": true },
+    { "gate": "mergeBad===0", "pass": true },
+    { "gate": "tailBad===0", "pass": true }
+  ],
+  "all_gates_pass": true,
+  "notes": [
+    "Third implementation by algorithm class: forward R-layered DP (no recursion, options read only from the completed R-1 layer) vs the preflight's memoized top-down engines. Same game semantics as verify_tail_corollary.js.",
+    "NOT the published census_rows.py structure; the native full machine still owns census_rows.py ledger consumption (C11r proper).",
+    "Grid extends the C11 census by one R line (R=x+z+25): new tail-corollary points 3,840 and new merge points 561, all bad 0.",
+    "Merge corollary checked against the K0832 single-token engine S(x+23,z,R); tail corollary R>=x+z+24 => (x+23) mod 2 is K3487 (proved), compared here as a raw anchor.",
+    "Standard 11x11 empty board: UNKNOWN, unchanged. Verdicts not consumed."
+  ]
+}
