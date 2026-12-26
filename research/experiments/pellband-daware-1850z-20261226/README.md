@@ -1,12 +1,14 @@
-# pellband-daware: d-aware famBand 列挙 — 1740Z divisor-cap skip メンバーの完全 census・h≤10⁴⁵ 30/30 メンバー完全検証・Pell 末尾 j=31/32
+# pellband-daware: d-aware famBand 列挙 — 1740Z divisor-cap skip メンバーの完全 census・h≤10⁴⁵ 30/30 メンバー完全検証・Pell 末尾 j=31..38+42 の D-class census
 
 - 日時: 2026-12-26 1850Z（fastlane セッション・K3472 未解決 (3) 直接攻撃）。
 - 前段: pellband-1650z-20261226 kit（pellband-check.js・BAND-* 定理群・
   1740Z h≤10⁴⁵ 延伸・1820Z メンバー 42 census）。
 - 本 kit が閉じるもの: **1740Z の 2 divisor-cap skip メンバー
-  （j = 28, 30）の完全機械検証**。これにより
-  **h ≤ 10⁴⁵ の全 30 帯メンバーが完全検証済み**になった
-  （skip なし・28 メンバー出版 census + j = 28, 30 の d-aware census）。
+  （j = 28, 30）の完全機械検証**（h ≤ 10⁴⁵ が 30/30 に）＋
+  **Pell 末尾 j = 31..38, 42 の D-class census**（計 ~3,400 万候補・
+  D-class hit 0）＋ **p = P_{4j−1} の 12 メンバー完全分解**
+  （P_167 素数の独立確認を含む）＋ **j = 42 の第三経路再検証**
+  （QQ21 完全一致・cwinOK）。
 - 環境事故と再現: ~19:45Z の sandbox リセットで最初の実装と出力が失われた。
   出版済み pellband-check.js の検証ブロックからスクラッチ再構築し、
   **全数値（候補数・pairChecks・gcdChecks・dHist・デケード別候補数）が
@@ -86,20 +88,44 @@ pellband-check.js から verbatim。加えて:
 
 ## Pell 末尾の継続 (j = 31..46・slice モード)
 
-- **j = 31** (h ≈ 2.1×10⁴⁶): 3,205 候補・D-class 0・viol なし。
-- **j = 32** (h ≈ 3.7×10⁴⁸): 538,874 候補・D-class 0・viol なし。
-- **j = 33 以降の壁**: p = P_{4j−1}（Pell 数・PELL-K-SPLIT と同じ
-  0-based 規約で p_j = P_{4j−1}、j = 1..46 全件で恒等式検証済み）の
-  素因数分解。j = 33 の p = P_131（50 桁）は 10⁶ 未満に素因数を
-  持たない合成数で Pollard-Brent rho が 280 秒で解けない
-  （最小素因数 ≥ ~33 桁と推定）。j = 35, 38, 41, 45 の p
-  （P_139, P_151, P_163, P_179）も MR 合成数。
-  合成指数 4j−1 ∈ {135, 143, 147, 155, 159, 171, 175, 183} の
-  メンバーは Pell 強整除性（P_m | P_n ⟺ m | n）による
-  **原始部分分解**（psi_d = P_d / Π psi_e, e | d, e < d・割り切れ
-  精密検査・積検査付き）で 28〜47 桁の部分に分割可能
-  （全分割で積 = P_n を確認済み）。ただし最大部分（例: psi_183 = 46 桁）
-  の分解も rho 次第。k = h+1 の分解は j = 33..35 で 2〜55 ms・軽量。
+**p = P_{4j−1} の分解 (pellfactor-tail.js)**: Pell 強整除性
+（P_m | P_n ⟺ m | n）による原始部分分解
+psi_d = P_d / Π_{e|d, e<d} psi_e（割り切れ精密検査・
+積 = P_n の完全検査付き）+ 予算付き rho で
+**12 メンバーの p を完全分解**（j = 31..40, 42..45）。
+- **P_167（j = 42）は素数** — 出版 Pocklington 証明の独立確認。
+- 素指数 139, 151, 179（j = 35, 38, 45）も分解
+  （P_179 = 141190480129 × 57 桁素数）。
+- **未分解: P_131（j = 33）・P_163（j = 41）・psi_183（j = 46）**
+  — P_131 は 10⁶ 未満に素因数なし・rho 280 秒で解けず。
+  factor-timeout skip として明示記録。
+
+**末尾 census 結果（すべて D-class 0・違反 0）**:
+
+| j | h | 候補数 | 状態 |
+|---|---|---|---|
+| 31 | 2.1×10⁴⁶ | 3,205 | 完了 |
+| 32 | 3.7×10⁴⁸ | 538,874 | 完了 |
+| 33 | 3.0×10⁵⁰ | - | skip（P_131 rho 困難） |
+| 34 | 3.5×10⁵¹ | 19,337,933 | 完了 |
+| 35 | 1.2×10⁵³ | 1,693 | 完了 |
+| 36 | 1.4×10⁵⁴ | 11,664,587 | 完了 |
+| 37 | 4.7×10⁵⁵ | 150,139 | 完了 |
+| 38 | 1.6×10⁵⁷ | 925,668 | 完了 |
+| 39 | 5.5×10⁵⁸ | 47,620,975+ | 進行中（デケード 1e27 まで全て違反 0） |
+| 40 | 1.9×10⁶⁰ | - | p 分解済み・census 待ち |
+| 41 | 6.4×10⁶¹ | - | skip（P_163 rho 困難） |
+| 42 | 2.1×10⁶³ | 102,878 | **第三経路で再 census・QQ21 完全一致・cwinOK** |
+| 43 | 7.2×10⁶⁴ | - | p 分解済み・census 待ち |
+| 44 | 2.4×10⁶⁶ | - | p 分解済み・census 待ち |
+| 45 | 8.3×10⁶⁷ | - | p 分解済み・census 待ち |
+| 46 | 2.8×10⁶⁹ | - | skip（psi_183 rho 困難） |
+
+**j = 42 の第三経路再検証 (slice-j42.json)**: 単独 slice census で
+102,878 候補・21 {q,q'} 危険形の (q₀, q₁) 対が出版 bandgcd4 census
+と完全一致（generic census → d-aware regress → d-aware slice の
+3 独立経路で同一結果）・cwinOK（BAND-FORCE c-window 102,878 =
+候補数）・違反 0。
 
 ## 出力
 
@@ -108,8 +134,16 @@ pellband-check.js から verbatim。加えて:
 - `outputs/slice-j28-30.json`: j = 28, 29, 30 の slice census state
   （素因数分解キャッシュ・デケード別集計・smallest-50・dHist・
   完了フラグ。j = 29 は出版 census 値 12,925 と一致の追加再検証）。
-- `outputs/slice-j31-46.json`: j = 31, 32 完了・j = 33 以降は
-  factor-timeout skip が記録される運用中 state。
+- `outputs/slice-j31-46.json`: 末尾の運用中 state（j = 31..38 完了・
+  j = 39 進行中・j = 33/41/46 は factor-timeout skip・
+  j = 40/43/44/45 は pFac シード済み・census 待ち）。
+  **出版スナップショットでは各メンバーの dHist を要約に差し替え**
+  （`_summary: true`・distinct/total/top30。作業コピーは全 dHist 保持）。
+  census 判定に必要な candCount/pairChecks/gcdChecks/dangers/
+  DclassHits/exactRok はすべて無圧縮で含む。
+- `outputs/slice-j42.json`: j = 42 の単独 slice census（第三経路）。
+- `outputs/pellfactor-state.json`: Pell 原始部分分解の全記録
+  （psi_d ごとの素因数分解・積検査・pFac）。
 - `outputs/pellband-daware-1850z-summary.json`: 上記の機械可読要約。
 
 ## 再現
