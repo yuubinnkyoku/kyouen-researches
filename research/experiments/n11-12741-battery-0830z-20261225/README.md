@@ -92,3 +92,32 @@ partner classes {6439, 10056, 7118, 3984}:
   closure docs (12255 full-LOSS closure template).
 - Env reset: rebuild kit from main (this stake + published per-key
   raws), k18cal START, fixed audit, runner resume.
+
+## Closure (62/62 terminal, 1845z session, 2026-12-26)
+
+- Takeover #11 (stake a6e97241, evidence 0202b540) closed the
+  battery: kit re-bridged 305/305 output/raw files git-blob-sha1
+  verified byte-exact, k18cal START PASS 18:51:53Z, fixed audit
+  58 done = 57 PASS + 1 known-limit FAIL (436506), runner r23 up
+  19:03:49Z (maxpar 2, STOP_AT_WIN=1, budget 100000s).
+- ck37 10fc43d1 (+332673 +10151), ck38 509bf688 (+233212),
+  ck39 e14abf66 (+124946): all four remaining keys LOSS(2) @15M
+  standard clean, gate 4/4 node-exact, third A/B pair-identical.
+- P12741_SLICE_END 19:23:04Z done=62/62 elapsed=1155 (no
+  STOP_AT_WIN; WIN 0).
+- Closure pipeline: merge_raw 264 gate / 134 third rows;
+  build_verdict 62 rows, 0 gate-vs-third verdict mismatches, all
+  third_pair identical; fixed audit 62 done = 61 PASS + 1
+  known-limit FAIL (436506 A30-result-vs-gate 0 vs 2, 60M
+  category, 145020/436506 precedent, manually verified in the
+  0830z/0915z sessions); k18cal END PASS 19:26:16Z (gate
+  2,794,769 node-exact, third 3,206,199 / ttOv 66,792 clean).
+- Final verdict distribution (adoption-pending scratch, NOT
+  consumed): 61 LOSS(2) (56 @15M standard + 4 @30M battery
+  {419442, 435967, 436472, 436475} + 436506 resolved @60M supp)
+  + 323428 INDET-at-30M battery-exhausted terminal (60M lane
+  candidate); WIN 0.
+- Epistemic state: 62/62 done, battery CLOSED. 11x11 empty
+  board **UNKNOWN** (unchanged); verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's alone.
