@@ -35,10 +35,12 @@ relations:
   - answers K3472 unres 4 (1740Z)
   - answers K3472 unres 1 (1820Z, via K3473, PRP条件付き・否定的: {q,q'} は実在する)
   - refutes K3469 unres 1 (1820Z, via K3473, PRP条件付き: shared-split R = 12 < 16)
+  - partially_answers K3472 unres 3 (1850Z: 1740Z skip 2 メンバーを d-aware 完全検証・h≤10^45 30/30・末尾 j=31/32 検証)
 artifacts:
   - research/experiments/pellband-1650z-20261226/
+  - research/experiments/pellband-daware-1850z-20261226/
 scope:
-  h: all (proof), 3..8.9e44 (machine; 28/30 members fully verified, 2 divisor-cap skips recorded)
+  h: all (proof), 3..3.7e48 (machine; 30/30 members h<=1e45 fully verified as of 1850Z — 28 generic + 2 d-aware — plus tail j=31,32 d-aware)
   j: 1 (proof and machine)
 evidence:
   - type: hand-proof
@@ -61,6 +63,9 @@ evidence:
   - type: numeric-check
     tool: Python (PELL-K-SPLIT: x_{2m+1} - (-1)^m = 4 P_m P_{m+1} verified for j=0..5 band members plus even-m negative control x_5-1 = 4 P_2 P_3)
     claims: [PELL-K-SPLIT numeric check]
+  - type: full-enumeration
+    tool: pellband-daware.js (1850Z addendum: d-aware famBand enumeration F = c*d with c|k, d|p^2 — no N-divisor materialization, window-exact; regress vs the published generic enumeration on j=1..27,29,42: F-set equality, per-candidate record SHA-1 equality, 9 aggregate counters equal, viol 0 — 1,421,950+12,925+102,878 candidates; the 21 {q,q'} danger instances of j=42 reproduced with (q0,q1) pairs exactly matching bandgcd4-m42.json; slice census of the two 1740Z divisor-cap skip members: j=28 (h≈7.69e41, D_N=201,553,920) 43,425,865 candidates and j=30 (h≈8.88e44, D_N=134,369,280) 17,516,375 candidates, both p-composite, D-class hits 0, danger 0, all identity/window/d-rederivation checks pass with 0 violations — h<=1e45 band now 30/30 fully verified; tail j=31 (3,205) and j=32 (538,874) censused with D-class 0; j>=33 blocked by p=P_{4j-1} factorization, P_131 has no factor <1e6 and is rho-hard; Pell primitive-part split verified for composite indices 4j-1 with exact product checks)
+    claims: [d-aware enumeration equivalence, skip-member complete census, h<=1e45 30/30 machine verification, Pell tail j=31/32]
 ---
 
 # PELL-BAND: Q = p² 帯の完全代数構造と R ≥ 16 への還元
@@ -494,6 +499,42 @@ N = kQ 全体の約数個爆発であり k の分解失敗ではない）。
   候補 0 件なので census 結果への影響なし）。
   bandgcd4-h3.json が修正版。
 
+## 機械検証 1850Z addendum（d-aware 列挙・skip メンバー完全検証）
+
+- **pellband-daware.js**: N = k·p² の約数を材料化しない
+  d-aware famBand 列挙。F = c·d（c | k・d | p²・gcd(k,p) = 1 から
+  一意分解）を直接走り、window（F ≥ 2k・F² < N・
+  1 ≤ v₂(F) ≤ v₂(k)−1・gcd(F−1,h) = 1）を正確に課す。
+  gcd 検査は h の 10⁶ 未満素因数のモジュラー濾過 + cofactor
+  BigInt gcd（ヒューリスティックなし）。検証ブロックは出版
+  pellband-check.js から verbatim + d の F からの再導出照合 +
+  window 再検査。
+- **regress（完全一致）**: j = 1..27, 29, 42 の 29 メンバーで
+  出版 generic 列挙と d-aware を全候補で比較。
+  F-集合・レコード SHA-1・集計 9 項目すべて一致・違反 0。
+  j = 42 の 21 {q,q'} 危険形は (q₀, q₁) 対が bandgcd4-m42.json
+  と完全一致（K3473 の独立確認）。
+- **skip メンバー完全 census**: 1740Z の 2 divisor-cap skip を
+  slice モード（c-デケード・チェックポイント型）で完全検証:
+  **j = 28（h ≈ 7.69×10⁴¹・D_N = 201,553,920）:
+  43,425,865 候補**、**j = 30（h ≈ 8.88×10⁴⁴・
+  D_N = 134,369,280）: 17,516,375 候補**。両メンバーとも
+  p 合成数で **K3470 定理 8 D-class hit 0 件**・危険形 0・
+  恒等式/window/d 再導出すべて違反 0。
+  **これにより h ≤ 10⁴⁵ の帯 30 メンバーは 30/30 完全検証済み**
+  （計 ~6,240 万候補・R < 16 候補 0 件）。
+- **Pell 末尾開始**: j = 31（3,205 候補）・j = 32（538,874 候補）
+  を census（D-class 0・違反 0）。j = 33 以降は
+  p = P_{4j−1} の素因数分解が壁: P_131（j = 33・50 桁）は
+  10⁶ 未満に素因数を持たない合成数で rho が 280 秒で解けない。
+  合成指数 4j−1 のメンバーは Pell 強整除性による原始部分分解
+  （割り切れ・積の完全検査付き）で 28〜47 桁に分割可能。
+- **環境事故と再現**: ~19:45Z の sandbox リセットで最初の
+  実装を喪失。スクラッチ再構築後に**全数値がリセット前と
+  完全一致**（regress 29 メンバー・j = 28/30/31/32 の
+  候補数・pairChecks・gcdChecks・dHist・デケード別候補数）。
+  独立実装 2 回・同一結果は列挙の健全性に対する追加証拠。
+
 ## K3471 との接続
 
 K3471（GAUSS-PAIR）の機械検証に出てきた h = 4059, F = 332978 は
@@ -529,11 +570,15 @@ Q = 5741² 帯の唯一の候補（shared 5741, v = 1, m = −12）だが、
    P_n 素数 ⟹ n 素数、という既知の必要条件）に帰着。
 3. **Pell 末尾**: h > 10⁴⁵ の帯メンバーの候補検証
    （次は h ≈ 3.0×10⁴⁶）。j = 42（h ≈ 2.1×10⁶³）は
-   1820Z に全候補 census 済み（K3473）。ただし j = 31..41, 43..46
-   の p 合成数メンバーは D-class 検査未実施（k の完全分解が
-   必要・DIV_CAP 問題）。加えて 1740Z の 2 divisor-cap skip
-   メンバー（h ≈ 7.69×10⁴¹・8.88×10⁴⁴）の d-aware 再列挙
-   （N の約数を全列挙せず c·d の二重ループで window を課す方式）。
+   1820Z に全候補 census 済み（K3473）。
+   **1850Z 進展**: 1740Z の 2 divisor-cap skip メンバー
+   （h ≈ 7.69×10⁴¹・8.88×10⁴⁴）は d-aware 列挙で完全検証済み
+   （43,425,865 + 17,516,375 候補・D-class 0）。
+   h ≤ 10⁴⁵ は 30/30 完全検証。末尾は j = 31（3,205 候補）・
+   j = 32（538,874 候補）まで検証済み。**残り: j = 33..41, 43..46
+   の p 合成数メンバー**（壁は p = P_{4j−1} の素因数分解。
+   P_131 は 10⁶ 未満に素因数なし・rho 困難。合成指数は
+   Pell 原始部分分解で小片化可能・最大部分 28〜47 桁）。
 4. ~~gcd(q₀, q₁) > 1 の可能性~~ **解決（1740Z）**: 実在する
    （h ≤ 10³⁹ で 104 実例・すべて p 合成数メンバー・54 windowed）。
    定理 13（BAND-GCD-REDUCE）で完全に特徴付けられ、系 15 により
@@ -554,6 +599,10 @@ Q = 5741² 帯の唯一の候補（shared 5741, v = 1, m = −12）だが、
   危険形検出の健全性（偽陰性なし）には影響しない。
 - 1740Z の Pell 末尾延伸は 30 メンバー中 28 の完全検証と
   2 件の明示的 skip 記録からなる（skip は検証済みと主張しない）。
+  **1850Z にこの 2 skip は d-aware census で完全検証され、
+  h ≤ 10⁴⁵ は 30/30 完全検証となった**（ただし d-aware は
+  generic 列挙と異なるコード経路であり、両者の同値性は
+  29 メンバーの regress 完全一致で支えられる）。
 - 1820Z のメンバー 42 census で p は Pocklington 証明済みだが、
   {q,q'} 21 インスタンスの q₀, q₁ は BPSW+MR40 の PRP であり
   素数証明ではない（K3473 のエピステミック状態を参照）。
