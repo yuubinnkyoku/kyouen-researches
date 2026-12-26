@@ -1,1 +1,24 @@
-{"path":"/home/user/work/emxen-dim26-a910/outputs/out-a910_battery-coverage-fac147-sweep721.log","content":"emxen-dim26-a910 verify start (stages: all)\n[fac147] x^147+1\n  fac 147: factors=10 degs=[1, 2, 3, 3, 6, 6, 21, 21, 42, 42] mult=[1] sub21=True rest=[21, 21, 42, 42]\n  cands (7,21): enum=4 gf=4 hand=4 OK\n[a910] A910-LEM battery (673 codes)\n  a910 progress: 100/673 (0.0s)\n  a910 progress: 200/673 (0.0s)\n  a910 progress: 300/673 (0.0s)\n  a910 progress: 400/673 (0.0s)\n  a910 progress:
+emxen-dim26-a910 verify start (stages: all)
+[fac147] x^147+1
+  fac 147: factors=10 degs=[1, 2, 3, 3, 6, 6, 21, 21, 42, 42] mult=[1] sub21=True rest=[21, 21, 42, 42]
+  cands (7,21): enum=4 gf=4 hand=4 OK
+[a910] A910-LEM battery (673 codes)
+  a910 progress: 100/673 (0.0s)
+  a910 progress: 200/673 (0.0s)
+  a910 progress: 300/673 (0.0s)
+  a910 progress: 400/673 (0.0s)
+  a910 progress: 500/673 (0.0s)
+  a910 progress: 600/673 (0.0s)
+  a910 battery: checked=673 (a2pos=95) mismatches=0 A9>0=125 (max 48620) A10>0=403 (max 92252) 0.0s
+[sweep721] (7,21) N=147 dim 26
+  sweep721 cand#0: survivor (0.5s)
+  sweep721 cand#1: survivor (1.1s)
+  sweep721 cand#2: survivor (1.6s)
+  sweep721 cand#3: survivor (2.1s)
+  sweep721 prefilter done: 4 cands → {'survivor': 4} survivors=4 0.0s
+  sweep721 survivor 0x236d3a76db6da76df08db6db656d95f: match=False fdw=12 gray==packed True
+  sweep721 survivor 0x232b6cadb6db7c236d3b6db6d3a76df: match=False fdw=12 gray==packed True
+  sweep721 survivor 0x3edb972db6db72db10fb6db6d4db531: match=False fdw=12 gray==packed True
+  sweep721 survivor 0x3ea6da9b6db6c43edb96db6db972db1: match=False fdw=12 gray==packed True
+[coverage]
+  coverage: dim<=26 cases=62 (d<=25=61 d26=[(7, 21)]) swept=62

@@ -1,1 +1,210 @@
-{"path":"/home/user/work/emxen-dim26-a910/outputs/out-a910_battery-coverage-fac147-sweep721.json","content":"{\n \"checks\": {\n  \"a910_battery\": {\n   \"detail\": {\n    \"a10_max\": 92252,\n    \"a10_positive_codes\": 403,\n    \"a9_max\": 48620,\n    \"a9_positive_codes\": 125,\n    \"mismatches\": [],\n    \"n_a2pos\": 95,\n    \"n_checked\": 673,\n    \"n_mismatches\": 0,\n    \"per_N\": {\n     \"10\": 8,\n     \"12\": 24,\n     \"14\": 26,\n     \"15\": 31,\n     \"18\": 26,\n     \"20\
+{
+ "checks": {
+  "a910_battery": {
+   "detail": {
+    "a10_max": 92252,
+    "a10_positive_codes": 403,
+    "a9_max": 48620,
+    "a9_positive_codes": 125,
+    "mismatches": [],
+    "n_a2pos": 95,
+    "n_checked": 673,
+    "n_mismatches": 0,
+    "per_N": {
+     "10": 8,
+     "12": 24,
+     "14": 26,
+     "15": 31,
+     "18": 26,
+     "20": 22,
+     "21": 60,
+     "22": 5,
+     "24": 68,
+     "26": 5,
+     "28": 93,
+     "30": 176,
+     "33": 15,
+     "34": 17,
+     "35": 33,
+     "36": 64
+    }
+   },
+   "pass": true
+  },
+  "coverage": {
+   "detail": {
+    "dim26_cases": [
+     [
+      7,
+      21
+     ]
+    ],
+    "finite_statement": "gcd>1 \u2227 dim \u2264 26 \u27f9 non-cyclic (62/62\u30fbCYC-OBS \u72ec\u7acb\u30eb\u30fc\u30c8)",
+    "n_bound_cases": 62,
+    "n_dim25_or_less": 61,
+    "n_swept": 62
+   },
+   "pass": true
+  },
+  "fac147": {
+   "detail": {
+    "147": {
+     "factor_degs": [
+      1,
+      2,
+      3,
+      3,
+      6,
+      6,
+      21,
+      21,
+      42,
+      42
+     ],
+     "factors_hex": [
+      "0x200081",
+      "0x204001",
+      "0x3",
+      "0x40010004081",
+      "0x40810004001",
+      "0x57",
+      "0x7",
+      "0x75",
+      "0xb",
+      "0xd"
+     ],
+     "mult": [
+      1
+     ],
+     "n_factors": 10,
+     "product_is_xNp1": true,
+     "rest_degs_after_21": [
+      21,
+      21,
+      42,
+      42
+     ],
+     "substructure_21": true
+    },
+    "cands_(7,21)": {
+     "double_route": true,
+     "hand_count_4": true,
+     "n_candidates": 4,
+     "n_candidates_gf": 4
+    }
+   },
+   "pass": true
+  },
+  "sweep721": {
+   "detail": {
+    "N": 147,
+    "dim": 26,
+    "matches": 0,
+    "n_candidates": 4,
+    "n_survivors": 4,
+    "non_cyclic": true,
+    "prefilter_kills": {
+     "survivor": 4
+    },
+    "survivor_first_diff_w": {
+     "12": 4
+    },
+    "survivors": [
+     {
+      "A10": 0,
+      "A3": 0,
+      "A4": 0,
+      "A5": 0,
+      "A6": 0,
+      "A7": 0,
+      "A8": 0,
+      "A9": 0,
+      "deg_g": 121,
+      "first_diff_w": 12,
+      "g_hex": "0x236d3a76db6da76df08db6db656d95f",
+      "gray_eq_packed": true,
+      "match": false,
+      "min_w": 12
+     },
+     {
+      "A10": 0,
+      "A3": 0,
+      "A4": 0,
+      "A5": 0,
+      "A6": 0,
+      "A7": 0,
+      "A8": 0,
+      "A9": 0,
+      "deg_g": 121,
+      "first_diff_w": 12,
+      "g_hex": "0x232b6cadb6db7c236d3b6db6d3a76df",
+      "gray_eq_packed": true,
+      "match": false,
+      "min_w": 12
+     },
+     {
+      "A10": 0,
+      "A3": 0,
+      "A4": 0,
+      "A5": 0,
+      "A6": 0,
+      "A7": 0,
+      "A8": 0,
+      "A9": 0,
+      "deg_g": 121,
+      "first_diff_w": 12,
+      "g_hex": "0x3edb972db6db72db10fb6db6d4db531",
+      "gray_eq_packed": true,
+      "match": false,
+      "min_w": 12
+     },
+     {
+      "A10": 0,
+      "A3": 0,
+      "A4": 0,
+      "A5": 0,
+      "A6": 0,
+      "A7": 0,
+      "A8": 0,
+      "A9": 0,
+      "deg_g": 121,
+      "first_diff_w": 12,
+      "g_hex": "0x3ea6da9b6db6c43edb96db6db972db1",
+      "gray_eq_packed": true,
+      "match": false,
+      "min_w": 12
+     }
+    ],
+    "wc_A2_A10": {
+     "2": 0,
+     "3": 0,
+     "4": 0,
+     "5": 0,
+     "6": 0,
+     "7": 0,
+     "8": 0,
+     "9": 0,
+     "10": 0
+    },
+    "wc_form_packed": true,
+    "wc_min": 14
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 69.46,
+  "k_numbers": [
+   "K3323 (new, provisional)"
+  ],
+  "kit": "emxen-dim26-a910-0230z-20261226",
+  "session": "2026-12-26 0230z fastlane",
+  "stages_run": [
+   "a910_battery",
+   "coverage",
+   "fac147",
+   "sweep721"
+  ]
+ }
+}
