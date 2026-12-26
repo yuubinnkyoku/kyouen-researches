@@ -1,0 +1,17 @@
+{
+  "element": "R=diag(1,-1,1,-1) mod 7",
+  "symplectic_verified": true,
+  "linear_order": 2,
+  "projective_order": 2,
+  "line_orbits": {"total": 232, "size1": 64, "size2": 168},
+  "point_fixed_points": 16,
+  "feasibility_cpsat": [
+    {"time_limit_s": 10, "workers": 8, "status": "UNKNOWN", "solutions": 0, "elapsed_s": 10.34, "note": "from diagonal_results.json id1"},
+    {"time_limit_s": 45, "workers": 8, "seed": 20261226, "status": "UNKNOWN", "solutions": 0, "elapsed_s": 46.14, "conflicts": 332926, "branches": 978064, "note": "run_R.py feas45s; JSON not saved because later typo, stdout captured"},
+    {"time_limit_s": 120, "workers": 8, "seed": 20261227, "status": "UNKNOWN", "solutions": 0, "elapsed_s": 120.32, "conflicts": 0, "branches": 1399, "note": "run_R.py feas120s; concurrent with other CPU-heavy jobs; stdout captured"}
+  ],
+  "defect_cpsat": {"time_limit_s": 10, "workers": 8, "status": "FEASIBLE", "best_L1": 62, "solver_bound": 0, "note": "upper bound incumbent only; not a valid cover; optimality open"},
+  "sat_attempt": {"encoding": "PySAT CardEnc.totalizer exactly-2 point equations plus F=16,T=42", "cnf_vars": 22712, "cnf_clauses": 77772, "result": "interrupted during first solver (cadical195) before any SAT/UNSAT result; no conclusion"},
+  "valid_R_invariant_2covers_found": 0,
+  "verdict": "UNKNOWN (timeout), not proven infeasible; no valid witness"
+}

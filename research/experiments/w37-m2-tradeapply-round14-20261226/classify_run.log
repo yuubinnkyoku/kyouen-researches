@@ -1,0 +1,14 @@
+[1] loaded 1621 pool covers A/B/E = 186/1428/7; elapsed 0.01s
+[2] revalidated 1621/1621 pool covers from wplane geometry: 100 lines, loads {2:400}; elapsed 2.66s
+[3] trades.bin: 282813 distinct signed trades 44..95, histogram matches tracked; bijective with A-A 17205 + A-B 265608 pair differences; elapsed 8.65s
+[4] decoded 565626 unique packed events: forward(dir0)=282813 reverse(dir1)=282813; elapsed 9.53s
+[5] all 565626 events satisfy exact source containment/disjointness by independent numpy mask check; elapsed 9.98s
+[6] targets: inside pool1621=565626 events, outside=0 events, distinct outside masks=0; elapsed 12.77s
+[7] per-trade: every trade has exactly 1 forward hit + 1 reverse hit; endpoints_only (forward target=reverse source and reverse target=forward source)=True
+[7b] independent direct-mask brute force: 565626 events, event set identical to bitset engine=True
+    event transitions: {'A->A': 34410, 'A->B': 265608, 'B->A': 265608}
+    source group counts: {'A': 300018, 'B': 265608}; target group counts: {'A': 300018, 'B': 265608}
+    distinct source covers by group: {'A': 186, 'B': 1428, 'E': 0}; distinct target covers by group: {'A': 186, 'B': 1428, 'E': 0}
+    endpoint source pairs are bijective with all 282813 originating A-A + A-B pairs
+[8] outside masks: NONE -> no new target to profile/validate; all generated targets are explicit pool members already validated in [2]
+[9] wrote results_summary.json; elapsed 17.55s

@@ -1,0 +1,42 @@
+
+Starting CP-SAT solver v9.15.6755
+Parameters: random_seed: 0 max_time_in_seconds: 5 log_search_progress: true num_search_workers: 1
+
+Initial satisfaction model '': (model_fingerprint: 0xeb9fe97d5d09fab5)
+#Variables: 400 (219 primary variables)
+  - 400 Booleans in [0,1]
+#kLinear2: 78
+#kLinearN: 722 (#terms: 4'612)
+
+Starting presolve at 0.01s
+INFEASIBLE: 'linear: never in domain'
+Unsat after presolving constraint #79 (warning, dump might be inconsistent): linear { domain: 1 domain: 2 }
+  1.78e-03s  0.00e+00d  [operations_research::sat::CpModelPresolver::PresolveToFixPoint] 
+
+Presolve summary:
+  - 9 affine relations were detected.
+  - rule 'affine: new relation' was applied 9 times.
+  - rule 'linear: empty' was applied 83 times.
+  - rule 'linear: fixed or dup variables' was applied 145 times.
+  - rule 'linear: positive equal one' was applied 4 times.
+  - rule 'linear: reduced variable domains' was applied 83 times.
+  - rule 'presolve: iteration' was applied 1 time.
+Problem closed by presolve.
+CpSolverResponse summary:
+status: INFEASIBLE
+objective: NA
+best_bound: NA
+integers: 0
+booleans: 0
+conflicts: 0
+branches: 0
+propagations: 0
+integer_propagations: 0
+restarts: 0
+lp_iterations: 0
+walltime: 0.0122698
+usertime: 0.0122699
+deterministic_time: 0
+gap_integral: 0
+
+0 168 868 INFEASIBLE 0.015 

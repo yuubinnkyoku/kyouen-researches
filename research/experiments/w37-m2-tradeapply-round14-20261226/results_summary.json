@@ -1,0 +1,193 @@
+{
+ "task": "task-62",
+ "round": 14,
+ "title": "Exhaustive application of all 282,813 large m2 difference trades to the explicit 1,621-cover pool",
+ "verdict": "NEGATIVE: across all 282,813 canonical signed trades x 1,621 covers x 2 orientations (916,879,746 directed applicability tests), exactly 565,626 applications exist: one forward + one reverse per trade, and every target is the opposite originating endpoint in the explicit pool. 0 additional inside-pool events, 0 outside targets, 0 new covers/profiles.",
+ "inputs": {
+  "pools_path": "research/experiments/w37-m2-hybrids-round13-20261226/among186/pools.json.gz",
+  "pools_sha256": "3241dcfe809f032758846831274dae370e218a54055020a99ed25c176c4d213d",
+  "pool_counts": {
+   "A": 186,
+   "B": 1428,
+   "E": 7,
+   "total": 1621,
+   "distinct": 1621
+  },
+  "trades_summary_path": "research/experiments/w37-m2-walk-round13-20261226/trades_summary.json",
+  "trades_summary_sha256": "38cfe89e6b345645a174e017f73d0039f0a3bafaa5c44814c933f2b5caf34378",
+  "pool_bin_sha256": "6f22b0e7e280ff4e2eae5c1dbb725e976474b52cfb445ae50b874a02b6c104cb",
+  "trades_bin_sha256": "9c2f97193b1608b5d46b9ca069895ac14faab26128e0a99616b9ea81879ba545",
+  "events_bin_sha256": "f4f9234af1bc5663fdbba280a608ff75ce9322dba87f2ba79503ebba1bfff80a",
+  "apply_run_log": [
+   "pool_n=1621 words=26 trades=282813 directed_checks=916879746",
+   "threads=16 forward_hits=282813 reverse_hits=282813 total_events=565626",
+   "thread[0] forward=11904 reverse=11904 events=23808",
+   "thread[1] forward=22912 reverse=22912 events=45824",
+   "thread[2] forward=19136 reverse=19136 events=38272",
+   "thread[3] forward=14912 reverse=14912 events=29824",
+   "thread[4] forward=18240 reverse=18240 events=36480",
+   "thread[5] forward=23808 reverse=23808 events=47616",
+   "thread[6] forward=9856 reverse=9856 events=19712",
+   "thread[7] forward=24384 reverse=24384 events=48768",
+   "thread[8] forward=16637 reverse=16637 events=33274",
+   "thread[9] forward=14272 reverse=14272 events=28544",
+   "thread[10] forward=15936 reverse=15936 events=31872",
+   "thread[11] forward=22400 reverse=22400 events=44800",
+   "thread[12] forward=21952 reverse=21952 events=43904",
+   "thread[13] forward=15552 reverse=15552 events=31104",
+   "thread[14] forward=14400 reverse=14400 events=28800",
+   "thread[15] forward=16512 reverse=16512 events=33024",
+   "wrote ./events.bin (2262508 bytes)",
+   "wall_seconds=0.638"
+  ]
+ },
+ "regeneration": {
+  "pair_groups": {
+   "A_A": 17205,
+   "A_B": 265608,
+   "total": 282813
+  },
+  "unique_canonical_signed_trades": 282813,
+  "duplicates_across_pairs": 0,
+  "size_hist": {
+   "44": 1,
+   "46": 4,
+   "47": 1,
+   "48": 5,
+   "49": 10,
+   "50": 6,
+   "51": 17,
+   "52": 34,
+   "53": 58,
+   "54": 77,
+   "55": 115,
+   "56": 168,
+   "57": 267,
+   "58": 386,
+   "59": 571,
+   "60": 820,
+   "61": 1148,
+   "62": 1686,
+   "63": 2391,
+   "64": 3130,
+   "65": 4103,
+   "66": 5241,
+   "67": 6936,
+   "68": 8326,
+   "69": 10145,
+   "70": 12296,
+   "71": 14207,
+   "72": 15949,
+   "73": 17751,
+   "74": 19206,
+   "75": 19789,
+   "76": 20163,
+   "77": 19746,
+   "78": 18817,
+   "79": 16925,
+   "80": 14894,
+   "81": 12645,
+   "82": 10042,
+   "83": 8013,
+   "84": 5951,
+   "85": 4116,
+   "86": 2794,
+   "87": 1782,
+   "88": 1032,
+   "89": 558,
+   "90": 270,
+   "91": 128,
+   "92": 54,
+   "93": 23,
+   "94": 12,
+   "95": 4
+  },
+  "min_side": 44,
+  "max_side": 95,
+  "matches_tracked_trades_summary": true,
+  "bijective_with_origin_pair_differences": true,
+  "orientation": "P=D1\\D2, N=D2\\D1; stored once as unordered canonical {P,N}; both directions applied to every cover."
+ },
+ "exhaustive_application": {
+  "method": "C/OpenMP; 26 uint64 words per cover-line containment bitset; AND contain[l] over in-side, OR contain[l] over out-side",
+  "pool_n": 1621,
+  "trades_nt": 282813,
+  "orientations": 2,
+  "directed_applicability_tests": 916879746,
+  "forward_dir0_hits": 282813,
+  "reverse_dir1_hits": 282813,
+  "total_events": 565626,
+  "expected_trivial_endpoint_events": 565626,
+  "extra_events_beyond_endpoints": 0
+ },
+ "event_audit": {
+  "unique_packed_events": 565626,
+  "every_source_satisfies_containment_and_disjointness": true,
+  "every_trade_has_exactly_one_forward_and_one_reverse_hit": true,
+  "every_forward_target_equals_its_reverse_source": true,
+  "every_reverse_target_equals_its_forward_source": true,
+  "endpoints_only": true,
+  "inside_pool_events": 565626,
+  "outside_pool_events": 0,
+  "distinct_outside_targets": 0,
+  "inside_event_transitions": {
+   "A->A": 34410,
+   "A->B": 265608,
+   "B->A": 265608
+  },
+  "inside_event_transitions_by_dir": {
+   "A->A|dir0": 17205,
+   "A->A|dir1": 17205,
+   "A->B|dir0": 140985,
+   "A->B|dir1": 124623,
+   "B->A|dir0": 124623,
+   "B->A|dir1": 140985
+  },
+  "source_group_event_counts": {
+   "A": 300018,
+   "B": 265608
+  },
+  "target_group_event_counts": {
+   "A": 300018,
+   "B": 265608
+  },
+  "distinct_source_covers_by_group": {
+   "A": 186,
+   "B": 1428,
+   "E": 0
+  },
+  "distinct_target_covers_by_group": {
+   "A": 186,
+   "B": 1428,
+   "E": 0
+  },
+  "endpoint_source_pairs": 282813,
+  "endpoint_source_pairs_equal_all_origin_pairs": true
+ },
+ "independent_direct_crosscheck": {
+  "run": true,
+  "program": "verify_direct.c -> verify_direct.exe",
+  "method": "direct 400-bit mask predicates (C&P)==P,(C&N)==0 / (C&N)==N,(C&P)==0 for every trade-cover pair; no containment bitsets",
+  "directed_tests": 916879746,
+  "events": 565626,
+  "event_sets_identical": true,
+  "direct_events_bin_sha256": "96d67a15e61af1779f538fec6941211c41346a75b63aa3aa9a34d2733bf93793",
+  "direct_run_log": [
+   "direct_check pool_n=1621 trades=282813 directed_tests=916879746",
+   "threads=16 forward_hits=282813 reverse_hits=282813 total_events=565626",
+   "wrote ./direct_events.bin (2262508 bytes)",
+   "wall_seconds=0.545"
+  ]
+ },
+ "outside_targets": {
+  "count": 0,
+  "records": []
+ },
+ "conclusions": {
+  "new_outside_2cover_found": false,
+  "new_asymmetric_or_walk_resistant_2cover_found": false,
+  "reason": "All valid applications are trivial endpoint swaps of the pair D1<->D2 that generated the trade; no third cover in the explicit pool and no cover outside it contains either side while avoiding the other.",
+  "scope": "Finite exhaustive statement over the explicit 1,621-cover pool A186+B1428+E7 and all 282,813 distinct canonical pairwise difference trades among A-A and A-B. It is not a statement about all 2-covers of W(3,7), nor about other trades. The pool E covers are not endpoints of any generating pair and receive zero nontrivial applications."
+ },
+ "elapsed_seconds": 17.55
+}

@@ -1,0 +1,84 @@
+{
+ "main": {
+  "source_counts": [
+   {
+    "name": "round9_asym164",
+    "rows": 164
+   },
+   {
+    "name": "gen2_trivial1646",
+    "rows": 1646
+   },
+   {
+    "name": "new236_trivial136",
+    "rows": 136
+   },
+   {
+    "name": "r10only82_trivial16",
+    "rows": 16
+   }
+  ],
+  "total_masks": 1962,
+  "unique_masks": 1962,
+  "pairs_total": 1923741,
+  "eligible_r_in_123": 28,
+  "invalid": 1923713,
+  "invalid_reason_counts": {
+   "only_r0": 76595,
+   "only_r4": 75614,
+   "both_r0_and_r4": 1771504,
+   "has_r0": 1848099,
+   "has_r4": 1847118
+  },
+  "min_bad_points_among_invalid": 1,
+  "max_bad_points": 400,
+  "median_bad_points": 12,
+  "eligible_all_from_gen2_trivial1646": true,
+  "cpsat": {
+   "status_counts": {
+    "INFEASIBLE": 28
+   },
+   "max_elapsed_s": 0.006
+  },
+  "cnf_unsat_cadical153": 28,
+  "cnf_unsat_glucose42": 28,
+  "lp_infeasible_highs": 28
+ },
+ "cross": {
+  "scope": "asymmetric/trivial-stabilizer covers (1962) x every other explicit m4 cover (39030), full union of known27480 + round9new1670 + gen2new11524 + r11new236 + r10only82 = 40992 distinct",
+  "n_asym": 1962,
+  "n_other": 39030,
+  "pairs_total": 76576860,
+  "eligible_r_in_123": 460,
+  "invalid": 76576400,
+  "invalid_first_bad_r0": 38288200,
+  "invalid_first_bad_r4": 38288200,
+  "distinct_asym_A_involved": 206,
+  "distinct_other_B_involved": 220,
+  "A_sources_breakdown_pairs": {
+   "round9_asym164": 44,
+   "gen2_trivial1646": 368,
+   "new236_trivial136": 48
+  },
+  "B_group_breakdown_pairs": {
+   "gen2new11524": 164,
+   "known27480": 280,
+   "r9new1670": 16
+  },
+  "cpsat": {
+   "status_counts": {
+    "INFEASIBLE": 460
+   },
+   "max_elapsed_s": 0.028
+  },
+  "lp_infeasible_highs": 460,
+  "cnf_unsat_cadical153": 460,
+  "cnf_unsat_glucose42": 460,
+  "positives": 0,
+  "r_vectors_recomputed_independently": 460,
+  "random_invalid_pairs_recomputed": 500
+ },
+ "grand_total_pairs_with_at_least_one_asymmetric_member": 78500601,
+ "grand_total_eligible": 488,
+ "grand_total_positives": 0
+}
