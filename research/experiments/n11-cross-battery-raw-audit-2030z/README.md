@@ -1523,3 +1523,58 @@ run by the 2030z long-lane session. No new measurements; audit only.
   active (33/62); 12741 r16 active (19/62).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-41 (0300z, 2026-12-26 ~05:05Z)
+
+- 10 new keys audited 10/10 PASS, 0 FAIL, published
+  after the addendum-40 cutoff (~04:48Z): 14791 ck13
+  (caeda780), 11038 ck24/ck25 (13be7f49/22c93221,
+  0415z takeover #3), 14767 ck10/ck11
+  (73335a0f/241a2ad0, 0300z takeover #1).
+- 14791 (2): 418324 LOSS(2) @15M (gate 5,000,801,
+  third 5,858,738, legal 109, done 04:37:58Z, first
+  cold-start); 493409 LOSS(2) @15M (gate 4,371,741,
+  third 5,096,039, legal 106, done 04:42:34Z, first
+  cold-start). 468183 30M battery at b3 at audit
+  time.
+- 11038 (5, 0415z takeover #3): 363019 LOSS(2) @15M
+  (gate 3,908,022, third 4,535,543, legal 108,
+  done 04:38:34Z); 366322 LOSS(2) @15M (gate
+  5,389,834, third 6,196,944, legal 99, done
+  04:42:05Z); 369754 LOSS(2) @15M (gate 6,287,251,
+  third 7,343,897, legal 108, done 04:45:38Z);
+  372857 LOSS(2) @15M (gate 1,879,486, third
+  2,127,103, legal 111, done 04:44:14Z); 375695
+  LOSS(2) @15M (gate 2,477,251, third 2,818,920,
+  legal 104, done 04:46:53Z) - all standard clean;
+  fixed audit 32/32 PASS on the measuring host.
+- 14767 (3, own session keys): 418439 LOSS(2) @15M
+  (gate 6,102,301, third 7,205,774, legal 108,
+  done 04:37:47Z), 493330 LOSS(2) @15M (gate
+  5,651,314, third 6,526,432, legal 115, done
+  04:44:00Z), 493122 LOSS(2) @15M (gate 3,602,128,
+  third 4,170,456, legal 96, done 04:47:53Z) -
+  fixed audit 18/18 PASS on the measuring host; all
+  15 repo raws blob-sha1 identical to the local
+  measuring-host copies.
+- All 35 fetched per-key files git-blob-sha1
+  verified vs fresh listings; all values match the
+  ck commit messages exactly (cross-host
+  determinism).
+- k18cal census: no new brackets since addendum-40;
+  counts unchanged at 296 gate / 148 third, 19 kits
+  pass.
+- Ledger: 14791 16 -> 18, 11038 27 -> 32, 14767 15
+  -> 18; totals 652 -> 662 records / 644 -> 654
+  unique / 638 -> 648 LOSS(2) + 7 WIN(1) + 6
+  INDET-at-30M, 0 FAIL; dupKeyPairs 8 unchanged
+  (all 10 keys new to the ledger).
+- Battery status at audit time (observation only):
+  14767 r3 active (18/62, 439301 30M battery +
+  492068 in flight); 14791 active (18/62, 468183
+  30M battery at b3); 11038 r14 active (32/62,
+  378365+381071 in flight); 14788 r2 (3/62, last
+  ck 04:08Z); 6126 r18 (33/62, last ck 03:57Z);
+  12741 r16 (19/62, last ck 04:02Z).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
