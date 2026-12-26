@@ -62,3 +62,27 @@ closure publisher).
   (STOP_AT_WIN, maxpar 2). 15 keys remain.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+claim (1650z): class-14791 battery takeover #5 - orphan claim, ownership
+moves to the 1650z long-term-lane session (path-bug-fix publisher line).
+
+- Silence basis: takeover #4 (1230z lineage) published its evidence at
+  14:23:32Z (kit re-bridge 255 files, k18cal START takeover4, fixed
+  audit 47/47, runner r04 up) and then went silent; no runner-log, no
+  ck publish, no further 14791 activity for ~158 min at the 17:0xZ
+  pre-push re-check (last key publish ck28 3582ca68 12:19:46Z,
+  47/62), past the ~90-110 min takeover threshold. r04 died with the
+  1230z host env reset (no evidence of life since).
+- Path-bug fix first (this session): the 1230z session's takeover #4
+  evidence and 14846 ck2 raws had been pushed to stray root
+  n11-14791/ and n11-14846/ dirs instead of the kit raw dirs;
+  republished byte-exact to the kit paths (git blob sha1 preserved
+  per file, fetch-back verified 5/5 and 11/11) and the stray root
+  copies removed.
+- Protocol: kit re-bridge from main (claim + README + MANIFEST +
+  scripts + input + 247 published raws, git blob sha1 verified per
+  file against a fresh directory listing), k18cal START on this
+  host, fixed audit over the 47 done keys, runner resume with
+  done-marker skip (STOP_AT_WIN, maxpar 2). 15 keys remain.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
