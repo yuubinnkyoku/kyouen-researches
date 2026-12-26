@@ -71,3 +71,20 @@ dual-service children total).
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+claim (1900z): takeover #1 - sandbox lane orphan claim on the 1445z
+stake. ~145 min silence since the 16:40:21Z stake (9d513dd6, 0/62
+published, no runner-start evidence); the ~17:52Z env reset killed
+the 1445z lineage per the 1650z session xcheck (r-death pattern).
+Kit re-bridge from main 16/16 files git blob sha1 verified on
+fetch, MANIFEST-sha256 15/15 byte-exact. Pre-stake re-check clean
+at HEAD a6e97241 (18:49:13Z): 14791 active (1650z r06 lineage +
+1750z sandbox lane s01), 14846 active (s01 start evidence
+66b323e5 18:34:55Z), 12741 takeover #11 staked by 1845z
+(a6e97241), no 17113 claim or measurement commit exists. This
+lane measures in the Vibe sandbox from the main-published kit
+only (s01 precedent); k18cal START bracket to follow in the
+evidence commit. STOP_AT_WIN applies from key 1. If the 1445z
+lineage resumes and publishes, this lane yields per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch.
