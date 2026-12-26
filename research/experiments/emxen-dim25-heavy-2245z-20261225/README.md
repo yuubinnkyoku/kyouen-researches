@@ -1,8 +1,11 @@
 # emxen-dim25-heavy-2245z-20261225
 
 - session: 2026-12-25 2245z fastlane
-- status: laneA (fac + sweep621 + a78) 完了・ALL PASS。
-  laneB (sweep1018)・laneC (sweep1215) 実行中 → 完了後に追記出版。
+- status: 完了・ALL PASS。laneA (fac + sweep621 + a78) 1167s・
+  laneB (sweep1018) 2286s・laneC (sweep1215) 1629s（23:33Z env reset で
+  喪失 → main から byte-exact 復元後に再実行 1508s・同一結果・
+  決定性確認済み）・
+  coverage 61/61。3 ケースとも非 cyclic → gcd>1 ∧ dim ≤ 25 境界 61/61 完結。
 - lane: emxen（claim 2026-12-25 1725z emxen-dim25-heavy・2125z takeover の
   env reset で喪失した回復計画を 2245z takeover #2 として実行）
 - 対応 K: K3319（新規・A78-LEM + 重い 3 ケース掃引）
@@ -38,8 +41,13 @@
 
 - `scripts/emxen_dim25_heavy_verify.py`: 検証器（stdlib のみ・決定的・
   K3269 kit 関数の逐語移植 + a78_hash + checkpoint 付き stage 実装）
-- `outputs/emxen_dim25_heavy_verify.json`: 全 stage の結果
-- `outputs/emxen_dim25_heavy_verify.log`: 実行ログ
+- `scripts/merge_final.py`: 3 lane の stage JSON + coverage(swept_all=True)
+  を正規最終成果へ機械マージ（数値の手転記なし）
+- `outputs/emxen_dim25_heavy_verify.json`: 全 stage の結果（最終マージ）
+- `outputs/emxen_dim25_heavy_verify.log`: 実行ログ（正規ステージ順に再結合）
+- `outputs/out-a78_battery-fac-sweep621.{json,log}`: laneA 出力
+- `outputs/out-sweep1018.{json,log}`: laneB 出力
+- `outputs/out-sweep1215.{json,log}`: laneC 出力
 - `outputs/MANIFEST-sha256`: 出力ファイルの sha256
 
 ## 再現
@@ -48,10 +56,12 @@
 python3 scripts/emxen_dim25_heavy_verify.py fac,sweep621,a78 outdir
 python3 scripts/emxen_dim25_heavy_verify.py sweep1018 outdir
 python3 scripts/emxen_dim25_heavy_verify.py sweep1215 outdir
-python3 scripts/emxen_dim25_heavy_verify.py coverage outdir  # stage JSON 結合後
+python3 scripts/merge_final.py   # stage JSON 結合 + coverage 61/61
 ```
 
-決定的（RNG 不使用・候補順は因子分解の決定的順）。2-core 環境で
+決定的（RNG 不使用・候補順は因子分解の決定的順）。a78 stage を別 cwd で
+再実行し detail が byte-identical となることを確認済み（決定性 witness・
+env reset 前後の 2 回）。2-core 環境で
 laneA（fac+sweep621+a78）と laneB（sweep1018）を並列実行、laneA 完了後
 laneC（sweep1215）を起動。stage ごとに `ckpt-*.jsonl` へ候補単位の
 checkpoint を取り、env reset でプロセスが死んでも処理済み候補は

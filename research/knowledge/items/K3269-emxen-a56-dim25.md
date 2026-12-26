@@ -18,6 +18,9 @@ relations:
     target: K3263
     note: "CYC-OBS の dim 25 軽い 7 ケースへの適用。(3,24) は初めてプレフィルタのみ（A34-LEM 5 本 + A56-LEM 7 本 = 全 12 候補）で決着したケース（全語列挙 0 回）。W_C の A_6 = 276 > 0（min 6）が A56-LEM プレフィルタを決定的にした最初のケース。"
   - type: related
+    target: K3319
+    note: "本項目の open_questions（残る重い 3 ケースの掃引・A56-LEM の w ≥ 7 拡張）を K3319 が解決: (6,21)/(10,18)/(12,15) とも非 cyclic で境界 61/61 完結・A78-LEM（w = 7, 8・全称・証明つき）を確立。"
+  - type: related
     target: K3225
     note: "境界の有限陈述を更新: gcd > 1 ∧ dim ≤ 24 ⟹ 非 cyclic（51/51・K3268）に加え、dim 25 は 7/10 掃引済み（本項目）で dim ≤ 25 境界は 58/61。⟸（min(m,n) = 2 なら cyclic）は引き続き K3225 全称定理。"
 artifacts:
@@ -25,7 +28,7 @@ artifacts:
   - research/experiments/emxen-a56-dim25-1650z-20261225/scripts/emxen_a56_dim25_verify.py
   - research/experiments/emxen-a56-dim25-1650z-20261225/outputs/emxen_a56_dim25_verify.json
   - research/experiments/emxen-a56-dim25-1650z-20261225/outputs/emxen_a56_dim25_verify.log
-open_questions: "「m,n ≥ 3 ∧ gcd(m,n) > 1 ⟹ 非 cyclic」の全称証明（dim ≤ 25 で 58/61 ケースまで計算証拠・一般論なし）。残る未掃引: dim 25 の (6,21)（1731 候補・プロジェクト最大・全候補 A_2 = 0・a34 kill 0）・(10,18)・(12,15)（255 候補・N=180 共有・a34 kill 0）の W 比較。A56-LEM の w ≥ 7 拡張（3-和×4-和 MITM・O(N^4)）。|Aut(E_4×E_6)| の完全同定（K3256 から継続）。"
+open_questions: "（2026-12-25 2245z 更新: 本項目の open はすべて解決済み）全称証明は THM-GCD-NONCYC（K3276）が完了。残る 3 ケース (6,21)/(10,18)/(12,15) の掃引は K3319 が完了（境界 61/61・CYC-OBS 独立ルート確認）。A56-LEM の w ≥ 7 拡張は A78-LEM（K3319）が完了。|Aut(E_4×E_6)| は K3273 で解決済み。"
 date: 2026-12-25
 session: 2026-12-25 1650z fastlane
 ---
