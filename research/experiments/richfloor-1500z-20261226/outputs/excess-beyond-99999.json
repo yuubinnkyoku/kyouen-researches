@@ -1,0 +1,73 @@
+{
+  "scope": "h<=99999 g=1 failures",
+  "chunks": [
+    {
+      "HMIN": 3,
+      "HMAX": 9999,
+      "failG1": 115,
+      "excessPts": 117,
+      "inA": 11,
+      "inB": 3,
+      "both": 0,
+      "neither": 103
+    },
+    {
+      "HMIN": 10003,
+      "HMAX": 29999,
+      "failG1": 113,
+      "excessPts": 114,
+      "inA": 6,
+      "inB": 4,
+      "both": 0,
+      "neither": 104
+    },
+    {
+      "HMIN": 30003,
+      "HMAX": 49999,
+      "failG1": 85,
+      "excessPts": 86,
+      "inA": 5,
+      "inB": 3,
+      "both": 0,
+      "neither": 78
+    },
+    {
+      "HMIN": 50003,
+      "HMAX": 69999,
+      "failG1": 68,
+      "excessPts": 68,
+      "inA": 3,
+      "inB": 0,
+      "both": 0,
+      "neither": 65
+    },
+    {
+      "HMIN": 70003,
+      "HMAX": 89999,
+      "failG1": 51,
+      "excessPts": 51,
+      "inA": 1,
+      "inB": 0,
+      "both": 0,
+      "neither": 50
+    },
+    {
+      "HMIN": 90003,
+      "HMAX": 99999,
+      "failG1": 31,
+      "excessPts": 31,
+      "inA": 2,
+      "inB": 1,
+      "both": 0,
+      "neither": 28
+    }
+  ],
+  "totals": {
+    "failG1": 463,
+    "excessPts": 467,
+    "inA": 28,
+    "inB": 11,
+    "both": 0,
+    "neither": 428
+  }
+}
