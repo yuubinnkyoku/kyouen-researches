@@ -10,7 +10,7 @@ topics:
 - number-theory
 - sum-of-two-squares
 aliases:
-- RED-BAD (proved, universal): for k=3 type d classes the deficit identity D = 2*max(D_y, D_x + z) - z holds (z = u_p - v_q for p = argmax v, q = argmin u; D_x, D_y >= 0 are the x/y endpoint deficits), and D < 6 iff one of four bad configs occurs: B1 (z=4, D_x=0, D_y in 1..4), B2 (z=2, D_x in 0..1, D_y in 0..3), B3 (z=-2, D_x in 0..3, D_y in 0..1), B4 (z=-4, D_x in 1..4, D_y=0); (0,0) excluded by strict concavity. Hence the universal proof of the K3-RED inequality reduces to excluding B1-B4. Identity machine-checked on all k=3 classes (142,258) and 4.59M compatible triples (0 failures).
+- RED-BAD (proved; the identity is universal, the B1-B4 reduction requires q0 odd - for even q0 see K3326): for k=3 type d classes the deficit identity D = 2*max(D_y, D_x + z) - z holds (z = u_p - v_q for p = argmax v, q = argmin u; D_x, D_y >= 0 are the x/y endpoint deficits), and D < 6 iff one of four bad configs occurs: B1 (z=4, D_x=0, D_y in 1..4), B2 (z=2, D_x in 0..1, D_y in 0..3), B3 (z=-2, D_x in 0..3, D_y in 0..1), B4 (z=-4, D_x in 1..4, D_y=0); (0,0) excluded by strict concavity. Hence the universal proof of the K3-RED inequality reduces to excluding B1-B4 (for q0 odd; for even q0, L-PAR fails - odd-z classes exist - and the D < 6 shape space extends beyond B1-B4: K3326). Identity machine-checked on all k=3 classes (142,258) and 4.59M compatible triples (0 failures).
 - Q3-C (proved, universal): if two integer points at x-distance g = 2..3 lie on a level-q0 upper arc with center c = w0x/q0 in lowest terms, the chord equation c = [2g*x_p - y_p^2 + y_r^2 + g^2]/(2g) forces q0 | 2g (q0 odd => q0 | g). In particular g = 3 forces c in (0,1) with odd denominator 3 only, i.e. c = 1/3 or 2/3 and q0 = 3. This is why every observed D<6 triple has q0 = 3, and pairs B1's symmetric-branch contradiction (c in Z) with a positive forcing statement.
 - AO (proved, universal): for M odd, 3∤M, M ≡ 1 (mod 3), M a sum of two squares, each representation pair {A,B} of M has exactly one member ≡ 0 mod 3, and each pair contributes exactly one point to each of the two q0=3 classes; hence class size = P(M) (number of representation pairs) and k=3 (class size 3) iff P(M) = 3 iff M = p^2*q or p^5. Machine-checked on 89,772 such M ≤ 2e6 (0 failures). The 14 TRIPLE-NEG examples have P(M) in {4,6,8} > 3, confirming (3,0)-shape triples cannot occur with exactly 3.
 - TRIPLE-NEG (counterexample, finite): dropping the exactly-3 condition, the inequality is FALSE at triple level: exactly 14 compatible triples (odd band only, M ≤ 1e7, q0 ≤ 149) have D = 4 < 6, all of shape (z, D_x, D_y) = (-2 or -4, 3, 0) with q0 = 3, upperCount in {4,6,8}, P(M) in {4,6,8}; representative M = 3145 = 5*17*37, c = 2/3, class points (-18,1), (-9,16), (15,12), (18,7), triple = class minus its R-minimal point. The exactly-3 hypothesis is essential; the identity itself still holds on all 4.59M triples (0 idfail).
@@ -25,6 +25,9 @@ relations:
 - type: related
   target: K2569
   note: B1–B4 排除が済めば Lemma CD の k=3 制限（= K3-RED 不等式）が全称成立し、K2569 残枝の 28% 族が閉じる
+- type: related
+  target: K3326
+  note: L-PAR の q0 奇依存が実例化され、B1–B4 還元の適用範囲が q0 奇に限定された。恒等式は全称のまま（偶数 q0 を含む 141,318 類で 0 違反・K3326 の全数 census）
 - type: related
   target: K3317
   note: トリプルレベル反例は K3317 の 3 ペア経路・minTriple 解析の外挿先として「ちょうど 3」条件の役割を特定
@@ -56,7 +59,7 @@ artifacts:
 - path: research/experiments/k3red-badconfig-0045z-20261226/outputs/k3q3-verify-2m.json
   role: data
   note: E-AO（M ≤ 2e6・89,772 個・0 失敗）・E-FACT（104 クラス・0 例外）・E-KER（z ≤ −50 脱出）
-scope: RED-BAD・Q3-C・AO・FACT は全称・初等証明（任意のレベル・任意の半径）。TRIPLE-NEG は有限反例の列挙（M ≤ 1e7・q0 ≤ 149）で全称定理ではない。K3-RED 不等式そのもの（D ≥ 6）は B1–B4 の全称排除が残っており未証明のまま
+scope: RED-BAD の恒等式・Q3-C・AO・FACT は全称・初等証明（任意のレベル・任意の半径）。RED-BAD の B1–B4 還元は L-PAR を経由するため q0 奇のみ（偶数 q0 では z 奇数の D<6 類が実在: K3326）。TRIPLE-NEG は有限反例の列挙（M ≤ 1e7・q0 ≤ 149）で全称定理ではない。K3-RED 不等式そのもの（D ≥ 6）は奇数帯で K3321/K3322/K3324/K3325 のチェーンにより全称成立・偶数 q0 帯で K3326 により否認・M 偶 & q0 奇帯は未解決（2026-12-26 現在）
 evidence: 証明本文（初等・代数 + 弦方程式 + ℤ[i] の mod-3 算術）+ census 逐語移植による全類・全トリプル機械確認（恒等式 0 失敗・D 分布・境界表）+ 因数分解ベース独立実装（E-AO/E-FACT/E-KER）・決定的
 ---
 
@@ -80,8 +83,12 @@ D_y = (Y₁+Y₂) − (y_p+y_q) ≥ 0（0 ⟺ {y_p, y_q} が上位 2 y）。
 
 補題:
 
-- **L-PAR**: type d の円方程式 (bx−a)² + (by)² = M を mod 2 で展開すると
-  全端点 uᵢ ≡ M + w0x (mod 2) ⟹ **z 偶数**（D は偶数値のみ）。
+- **L-PAR（q0 奇が必要）**: type d の円方程式 (bx−a)² + (by)² = M を mod 2 で
+  展開すると q0·(x+y) ≡ M + w0x (mod 2)。**q0 奇のときのみ**各点の x+y の
+  パリティが固定され（u ≡ v (mod 2) より全端点同パリティ）⟹ **z 偶数**
+  （D は偶数値のみ）。q0 偶のときは M ≡ w0x (mod 2) のみを強制し点の
+  パリティは自由（K3326: 偶数 q0 帯では z 奇数の類が実在し、B1–B4 還元は
+  偶数 q0 に拡張されない）。
 - **L-Z0**: z = 0 ⟺ 中心角 Δ = π/2 ⟺ rep ベクトル直交
   (R_p, S_p) = ±(−S_q, R_q) ⟹ R_p ≡ ∓S_q ≡ 0 (mod q0) ⟹ ρx ≡ 0
   (mod q0) で原始性と矛盾 ⟹ **z ≠ 0**。
@@ -166,10 +173,12 @@ argmax/argmin 割当・z ∈ {−2, −4}）」に純化される。∎
 
 ## エピステミック状態
 
-RED-BAD・Q3-C・AO・FACT は全称・初等証明（本文）。TRIPLE-NEG は
+RED-BAD（恒等式は全称・B1–B4 還元は q0 奇のみ）・Q3-C・AO・FACT は初等証明（本文）。TRIPLE-NEG は
 有限列挙による反例の発見（全称主張ではない）。機械確認は独立実装
-による数値確認で証明の代替ではない。**K3-RED 不等式（D ≥ 6）自体は
-未証明のまま**: 残るのは B1–B4 の全称排除、とくに (3,0) カーネルの
+による数値確認で証明の代替ではない。**K3-RED 不等式（D ≥ 6）の状態（2026-12-26 更新）**: 奇数帯は
+K3321/K3322/K3324/K3325 のチェーンで全称成立、偶数 q0 帯は K3326 で
+否認、M 偶 & q0 奇帯のみ未解決。以下は執筆時点の歴史的メモ
+（奇数帯向け、当時は未証明）: 残るのは B1–B4 の全称排除、とくに (3,0) カーネルの
 FACT 族 grind（強い脱出 z ≤ −50 が実測されているので到達可能見込み）・
 B1 非対称枝の Diophantine 系 v(W−v) = e(2m+e)・B2 の (z=2, D_x=1)
 未観測予想。B1/B2（z > 0 形）はトリプルレベルでも出現ゼロなので
