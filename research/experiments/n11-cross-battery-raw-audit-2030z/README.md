@@ -1175,3 +1175,31 @@ run by the 2030z long-lane session. No new measurements; audit only.
   candidates for the next session).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-35 note (0210z, 2026-12-26 ~02:55Z)
+
+- Independent re-audit cross-check of the published addendum-35: the same
+  22 keys were re-fetched on this host, git-blob-sha1 verified (88/88
+  done/gate/third/legal files) and re-parsed with the 2030z template
+  invariants - 22/22 PASS with values identical to the published ledger
+  records and README prose (14497: 490393 7,110,299/8,426,104/113,
+  483105 6,407,350/7,567,393/109, 481835 7,187,412/8,393,394/113,
+  462761 6,486,585/7,702,748/99, 471057 WIN 7,792,260/9,148,614/92,
+  67604 2,158,804/2,449,323/102, 379364 4,515,761/5,241,406/113;
+  14693 and 14767 keys all matching). The parallel addendum-35
+  publication is confirmed by an independent re-parse; ledger totals
+  re-verified from the published JSON (612 records / 605 unique / 600
+  LOSS(2) + 7 WIN(1) + 5 INDET-at-30M, 0 FAIL, 17 kits).
+- One prose correction to the publishing commits: ck17 (f50187b1,
+  14497 kit) quotes 462761 as "gate 4/4 node-exact 7187412... see
+  raws, legal 113" - those are 481835's values (the adjacent key in
+  the same message); the raws and the ledger carry the correct 462761
+  values (gate 6,486,585, third A/B pair-identical 7,702,748, legal 99,
+  done 01:36:09Z). The message itself hedges with "see raws"; no data
+  impact - ledger, README and verdicts unaffected. All other ck15-ck18 /
+  0100z / 0200z message values match the raws exactly.
+- 14693/14767 k18cal brackets spot-verified pin-exact on this host
+  (14693: 4 gate + 2 third rows; 14767: 2 gate + 1 third; every row
+  2,794,769 / 3,206,199 / ttOv 66,792), consistent with the published
+  17-kit census 276/138.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
