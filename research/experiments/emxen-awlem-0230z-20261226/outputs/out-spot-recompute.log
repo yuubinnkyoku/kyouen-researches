@@ -1,0 +1,14 @@
+spot idx=0 N=10 k=10 route=dp dual=None match=True
+spot idx=200 N=22 k=1 route=bucket dual=None match=True
+spot idx=400 N=30 k=8 route=bucket dual=None match=True
+spot idx=600 N=35 k=6 route=bucket dual=None match=True
+spot idx=672 N=36 k=6 route=bucket dual=None match=True
+SPOT ALL MATCH
+spot2 idx=0 N=10 k=10 d=0 route=dp dual=None match=True
+spot2 idx=1 N=10 k=6 d=4 route=dp dual=None match=True
+SPOT2 ALL MATCH
+n dual codes: 61 first: [2, 7, 11]
+spot3 idx=2 N=10 k=2 d=8 route=dp dual=bucket-dual match=True
+spot3 idx=99 N=18 k=11 d=7 route=dp dual=bucket-dual match=True
+spot3 idx=262 N=24 k=16 d=8 route=dp dual=bucket-dual match=True
+SPOT3 ALL MATCH

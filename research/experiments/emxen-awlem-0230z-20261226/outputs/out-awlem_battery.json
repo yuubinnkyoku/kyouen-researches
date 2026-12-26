@@ -1,0 +1,37 @@
+{
+ "checks": {
+  "awlem_battery": {
+   "detail": {
+    "a11_max": 44310,
+    "a11_positive_codes": 110,
+    "a12_max": 88796,
+    "a12_positive_codes": 557,
+    "mismatches": [],
+    "n_checked": 673,
+    "n_mismatches": 0,
+    "route_agreement": {
+     "a10_t4_vs_t5": 673,
+     "a8_t3_vs_t4": 673
+    },
+    "route_counts": {
+     "bucket": 557,
+     "dp": 55,
+     "dp+dual": 61
+    }
+   },
+   "pass": true
+  }
+ },
+ "meta": {
+  "all_pass": true,
+  "elapsed_sec": 1814.72,
+  "k_numbers": [
+   "K3326 (new, provisional)"
+  ],
+  "kit": "emxen-awlem-0230z-20261226",
+  "session": "2026-12-26 0230z fastlane",
+  "stages_run": [
+   "awlem_battery"
+  ]
+ }
+}
