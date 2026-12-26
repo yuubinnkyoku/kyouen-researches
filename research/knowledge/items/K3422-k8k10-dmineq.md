@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K3405
   note: h=2（q0=4）の非 sharp 性は K3405 KERNEL-Q4-D6（D ≥ 6）と整合（(−2,2,0) は如何なる M でも k=3 不可の全称証明を新規に追加）
+- type: related
+  target: K3423
+  note: 分類パラメータ化に GAP-FAM 族恒等式（FAM-IDENTITY: A_q = h²−uv・M = (u²+h²)(v²+h²)）が埋め込まれていることが判明し、族の必要性（FAM-NEC）が確定。本 item の次課題 (2) は K3423 で解決
 artifacts:
 - path: research/experiments/k8k10-dmineq-1035z-20261226/README.md
   role: experiment-report
@@ -110,7 +113,8 @@ K_m = h⁴(6m − 8h²)² − 4m²h²(4m − 7h²)
 
 - h ≥ 25 への拡張（sweep は h=24 で約 26 秒。K_m 試除の計算量増大に
   注意しつつ h ≈ 30 まで可能と見積もり）。
-- witness の (t,b) 族的構造（GAP-FAM 族 M = (t²+h²)(b²+h²) との
-  関係）の理論化。h ∈ {4..12} の witness は族インスタンスだが、
-  高帯域の新 witness の族適合は未調査。
+- witness の (t,b) 族的構造: K3423 で解決（FAM-IDENTITY・FAM-NEC。
+  分類の全候補が GAP-FAM 族インスタンスであることが恒等式で証明され、
+  (t,b) = (v,−u) が明示的な分解。族は (−h,h,0) 形に対して
+  ちょうど正しいクラス）。残るのは (u,v) 座標での k=3 条件の特徴付け。
 - 一般 h に対する KERNEL-DMIN-EQ の構成的証明（予想は h ≥ 4 全称）。
