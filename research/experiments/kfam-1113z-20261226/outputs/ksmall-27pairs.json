@@ -1,0 +1,245 @@
+{
+ "mode": "ksmall",
+ "theorem": "K-DIV-H: h | k-1 for primitive kscan solutions",
+ "nPairs": 27,
+ "pairs": "1|k=2 1|k=3 2|k=3 1|k=4 3|k=4 1|k=5 2|k=5 4|k=5 1|k=6 5|k=6 1|k=7 2|k=7 3|k=7 6|k=7 1|k=8 7|k=8 1|k=9 2|k=9 4|k=9 8|k=9 1|k=10 3|k=10 9|k=10 1|k=11 2|k=11 5|k=11 10|k=11",
+ "perPair": [
+  {
+   "h": 1,
+   "k": 2,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 3,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 2,
+   "k": 3,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 4,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 3,
+   "k": 4,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 5,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 2,
+   "k": 5,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 4,
+   "k": 5,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 6,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 5,
+   "k": 6,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 7,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 2,
+   "k": 7,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 3,
+   "k": 7,
+   "nCands": 1,
+   "stageCounts": {
+    "parity": 1
+   },
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 6,
+   "k": 7,
+   "nCands": 1,
+   "stageCounts": {
+    "A1odd": 1
+   },
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 8,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 7,
+   "k": 8,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 9,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 2,
+   "k": 9,
+   "nCands": 1,
+   "stageCounts": {
+    "classSize:verifyTB": 1
+   },
+   "witnesses": [],
+   "deepest": [
+    {
+     "t": 5,
+     "b": 9,
+     "kx": 1,
+     "m": 5,
+     "n": 72,
+     "why": "classSize:verifyTB"
+    }
+   ]
+  },
+  {
+   "h": 4,
+   "k": 9,
+   "nCands": 1,
+   "stageCounts": {
+    "A1odd": 1
+   },
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 8,
+   "k": 9,
+   "nCands": 1,
+   "stageCounts": {
+    "A1odd": 1
+   },
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 10,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 3,
+   "k": 10,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 9,
+   "k": 10,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 1,
+   "k": 11,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 2,
+   "k": 11,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 5,
+   "k": 11,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  },
+  {
+   "h": 10,
+   "k": 11,
+   "nCands": 0,
+   "stageCounts": {},
+   "witnesses": [],
+   "deepest": []
+  }
+ ],
+ "allKilled": true,
+ "verdict": "NO k<=11 witness exists at ANY h>=1 (universal given published prerequisites)"
+}

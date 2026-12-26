@@ -17,7 +17,7 @@ aliases:
 - CASEA-WINDOW (proved, universal): m を固定すると b=m(h(t+h)−m)/((2h²−m)t−mh) に一意決定。Case A（分母>0 ⟺ m<2h²t/(t+h)<2h²）で b>t>h は t の二次不等式 (2h²−m)t²−2mht−mh²+m²<0 と同値で、その根は t±=[mh±√(m((m−h²)²+h⁴))]/(2h²−m)（判別式恒正）。よって各 m∈{1..2h²−1} の admissible な t は明示的有限窓に入り、各帯 h の Case-A 探索は M 上限なしで終止する有限手続き。h=120 まで実測数十 ms〜数 s/帯。Case B（m>h(t+h)）は K3433 CASEB-EMPTY により全称的に空（正の解は b>0・t>h ですべて Case A・実数上で成立）。よって mscan は候補の完全列挙（K3433 ROSTER-EXACT）。
 - KERNEL-DMIN-EQ-W25-120 (computed, witnessed): h∈{25..120} の全 96 帯に kernel 側 k=3・D=h クラスの witness を構成（合計 1831 witness、各帯 ≥1、各 witness は円方程式 3 本・master identity・クラス合同・原始性・形状 (z,Dx,Dy)=(−h,h,0)・Dpred=Dabs=D・ガウス素因数分解による表現完全列挙で k=3 ちょうどを機械検証した明示的証明書）。K3422 の完全列挙証明（h∈{4..24}）と合わせ、KERNEL-DMIN-EQ（K3419 予想）の evidenced 範囲は {4..120} に。全 h≥4 の全称は OPEN のまま。
 - K3422-BIGM-15 (computed): K3422 の完全分類 k3 リスト（72 witness・h∈{4..24}）にない追加 k=3 witness 15 個（h=12×2, 13×2, 17×1, 18×2, 19×3, 22×1, 23×2, 24×2）。すべて M>4.4e15（K3422 がクラスサイズ検証を完了していた最大 M）で、同 kit sweep 出力の nUnknown（クラスサイズ未確定候補）バケットに対応すると推定（公開出力からは確定不能）。代表 h=13・M=12,379,191,167,773,205 は因数分解非依存の総当たり o-走査で独立確認（good pair 3 対・クラス kx=23 ちょうど 3 点）。K3422 の存在定理・minMK3 表（21/21 帯で本 scan と一致）は影響なし。k=3 計数は h=12:1→3, 13:2→4, 17:8→9, 18:3→5, 19:5→8, 22:6→7, 23:11→13, 24:6→8 に修正。
-- K-PARAM (PROVED in K3433 as K-DIV; 本行は 2026-12-26 1100Z に更新): 全 1831 witness（h=4..120・出版 JSON の権威範囲は M ∈ [1.66e5, 5.03e37]・k ∈ [12, 254,811,235,736,709]・旧記述の「約 3.5e29・6.5e13」は過少だった）で m | tb が成立し k:=tb/m が整数。K3433 により全称定理化: k = (y2+y3)/h = X/h = T/h（EQ-GAP2-GEN で強制）・y3 = kh−y2・n = 2kh²・m·k = tb・((k−1)t+kh)((k−1)b+kh)=k·h²·(2k²−2k+1) は原始 (−h,h,0) 三点点組すべて（クラスサイズ不問）に成立。Family A（k=h+1）は h∈{11,15,23,55,59,…} を部分カバー。
+- K-PARAM (PROVED in K3433 as K-DIV; 本行は 2026-12-26 1100Z に更新): 全 1831 witness（h=4..120・出版 JSON の権威範囲は M ∈ [1.66e5, 5.03e37]・k ∈ [12, 254,811,235,736,709]・旧記述の「約 3.5e29・6.5e13」は過少だった）で m | tb が成立し k:=tb/m が整数。K3433 により全称定理化: k = (y2+y3)/h = X/h = T/h（EQ-GAP2-GEN で強制）・y3 = kh−y2・n = 2kh²・m·k = tb・((k−1)t+kh)((k−1)b+kh)=k·h²·(2k²−2k+1) は原始 (−h,h,0) 三点点組すべて（クラスサイズ不問）に成立。Family A（k=h+1）の完全特徴付けは K3447 に移譲（FAMA-STRUCT: ⟺ (t+h+1)(b+h+1)=(h+1)(2h²+2h+1)・FAMA-NEC: witness は h ≡ 3 (mod 4) が必要・FAMA-COVERAGE: h ≤ 200 で被覆帯 27・witness 84・うち 33 個は h ∈ {127..191} の roster 外新 witness）。
 - H23-CASEA-EMPTY (computed): h∈{2,3} で Case-A スキャン（M 上限なし）は候補 4・14 個すべて棄却し k=3 witness なし。K3422 DMIN-DICHOTOMY と整合する独立支持データ（非存在の全称再証明ではない・Case B は範囲外）。
 relations:
 - type: depends_on
@@ -41,6 +41,9 @@ relations:
 - type: related
   target: K3433
   note: K-PARAM 予想は K3433 K-DIV で全称解決され、Case B は CASEB-EMPTY で全称空と確定。これにより本項目の mscan（BCAP=0）は h∈{4..120} の完全列挙（ROSTER-EXACT）になった。K-PARAM エイリアスの範囲記述も K3433 で機械抽出値に訂正
+- type: related
+  target: K3447
+  note: Family A (k=h+1) の完全特徴付け（FAMA-STRUCT）・必要条件 h ≡ 3 (mod 4)（FAMA-NEC）・h ≤ 200 の被覆帯と roster 外新 witness 33 個（FAMA-COVERAGE）が K3447 に移譲。K-PARAM エイリアス行と本未解決リストの Family A 記述を K3447 参照に更新
 artifacts:
 - path: research/experiments/dmin-mnscan-1015z-20261226/README.md
   role: experiment-report
@@ -116,7 +119,7 @@ K-PARAM 予想として提起した（→ K3433 K-DIV で全称証明・k = (y2+
 
 1. **K-PARAM（m | tb）の全称証明または反例**: → **K3433 で解決**
    （K-DIV・k = (y2+y3)/h = X/h・kscan 方程式の定理化）。残るは
-   Family A（k=h+1）以外の h ごとの k の構造特徴付け。
+   Family A（k=h+1）以外の h ごとの k の構造特徴付け（Family A 自体の特徴付けと k の mod 4 合同制約 h 奇 ⟺ k ≡ 0・h 偶 ⟺ k ≡ 1 は K3447 で解決済み）。
 2. **Case B の探索**: → **K3433 CASEB-EMPTY で解決**（全称的に空・
    実数上で成立）。これにより mscan は完全分類であることが確定
    （ROSTER-EXACT）。
