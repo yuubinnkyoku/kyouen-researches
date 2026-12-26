@@ -1,0 +1,153 @@
+{
+ "mode": "phase-diagram",
+ "JMAX": 8,
+ "HMIN": 4,
+ "HMAX": 240,
+ "cells": {
+  "h0j1": {
+   "win": 142,
+   "par": 142,
+   "killedA1": 142,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "A1ODD-even-forced",
+   "verdict": "OK-a1odd-kills-all"
+  },
+  "h1j1": {
+   "win": 306,
+   "par": 0,
+   "killedA1": 0,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "PARITY-empty-interior",
+   "verdict": "OK-parity-kills-all"
+  },
+  "h2j1": {
+   "win": 149,
+   "par": 149,
+   "killedA1": 149,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "A1ODD-even-forced",
+   "verdict": "OK-a1odd-kills-all"
+  },
+  "h3j1": {
+   "win": 464,
+   "par": 244,
+   "killedA1": 0,
+   "killedKx": 55,
+   "wit": 174,
+   "predict": "ALLOWED-interior",
+   "verdict": "OK-allowed-with-witness"
+  },
+  "h0j2": {
+   "win": 217,
+   "par": 217,
+   "killedA1": 157,
+   "killedKx": 9,
+   "wit": 44,
+   "predict": "ALLOWED-exact-valuation",
+   "verdict": "OK-allowed-with-witness"
+  },
+  "h1j2": {
+   "win": 205,
+   "par": 0,
+   "killedA1": 0,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "PARITY-valuation-contradiction",
+   "verdict": "OK-parity-kills-all"
+  },
+  "h2j2": {
+   "win": 236,
+   "par": 236,
+   "killedA1": 165,
+   "killedKx": 16,
+   "wit": 47,
+   "predict": "ALLOWED-exact-valuation",
+   "verdict": "OK-allowed-with-witness"
+  },
+  "h3j2": {
+   "win": 234,
+   "par": 0,
+   "killedA1": 0,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "PARITY-valuation-contradiction",
+   "verdict": "OK-parity-kills-all"
+  },
+  "h0j3": {
+   "win": 104,
+   "par": 104,
+   "killedA1": 104,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "A1ODD-even-forced",
+   "verdict": "OK-a1odd-kills-all"
+  },
+  "h1j3": {
+   "win": 320,
+   "par": 168,
+   "killedA1": 0,
+   "killedKx": 30,
+   "wit": 114,
+   "predict": "ALLOWED-interior",
+   "verdict": "OK-allowed-with-witness"
+  },
+  "h2j3": {
+   "win": 90,
+   "par": 90,
+   "killedA1": 90,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "A1ODD-even-forced",
+   "verdict": "OK-a1odd-kills-all"
+  },
+  "h3j3": {
+   "win": 193,
+   "par": 0,
+   "killedA1": 0,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "PARITY-empty-interior",
+   "verdict": "OK-parity-kills-all"
+  },
+  "h0j0": {
+   "win": 212,
+   "par": 212,
+   "killedA1": 89,
+   "killedKx": 24,
+   "wit": 90,
+   "predict": "ALLOWED-exact-valuation",
+   "verdict": "OK-allowed-with-witness"
+  },
+  "h1j0": {
+   "win": 200,
+   "par": 0,
+   "killedA1": 0,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "PARITY-valuation-contradiction",
+   "verdict": "OK-parity-kills-all"
+  },
+  "h2j0": {
+   "win": 187,
+   "par": 187,
+   "killedA1": 85,
+   "killedKx": 19,
+   "wit": 71,
+   "predict": "ALLOWED-exact-valuation",
+   "verdict": "OK-allowed-with-witness"
+  },
+  "h3j0": {
+   "win": 200,
+   "par": 0,
+   "killedA1": 0,
+   "killedKx": 0,
+   "wit": 0,
+   "predict": "PARITY-valuation-contradiction",
+   "verdict": "OK-parity-kills-all"
+  }
+ },
+ "theoryOK": true
+}
