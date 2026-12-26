@@ -1,0 +1,583 @@
+{
+ "solvers": [
+  "kissat404"
+ ],
+ "n2": [
+  1,
+  2,
+  3
+ ],
+ "wall_s": 13.6,
+ "rows": [
+  {
+   "tag": "sat_a16_n1_rep23_kissat404",
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,3",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep23_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 31796,
+    "returncode": 3221225477,
+    "elapsed_s": 8.237,
+    "peak_rss_tree_mb": 24.5,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep23_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep23_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:49"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep24_kissat404",
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,4",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep24_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 32712,
+    "returncode": 3221225477,
+    "elapsed_s": 6.83,
+    "peak_rss_tree_mb": 26.24,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep24_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep24_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:48"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep26_kissat404",
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,6",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep26_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 1820,
+    "returncode": 3221225477,
+    "elapsed_s": 7.696,
+    "peak_rss_tree_mb": 24.62,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep26_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep26_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:49"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep27_kissat404",
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,7",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep27_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 22100,
+    "returncode": 3221225477,
+    "elapsed_s": 6.812,
+    "peak_rss_tree_mb": 24.43,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep27_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep27_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:48"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep46_kissat404",
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "4,6",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep46_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 10740,
+    "returncode": 3221225477,
+    "elapsed_s": 7.11,
+    "peak_rss_tree_mb": 24.63,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep46_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep46_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:48"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep23_kissat404",
+   "n2": 2,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,3",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep23_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 21864,
+    "returncode": 3221225477,
+    "elapsed_s": 5.872,
+    "peak_rss_tree_mb": 26.71,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep23_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep23_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:47"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep24_kissat404",
+   "n2": 2,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,4",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep24_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 2960,
+    "returncode": 3221225477,
+    "elapsed_s": 6.584,
+    "peak_rss_tree_mb": 27.6,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep24_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep24_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:48"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep26_kissat404",
+   "n2": 2,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,6",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep26_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 18216,
+    "returncode": 3221225477,
+    "elapsed_s": 8.067,
+    "peak_rss_tree_mb": 24.43,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep26_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep26_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:49"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep27_kissat404",
+   "n2": 2,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,7",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep27_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 6008,
+    "returncode": 3221225477,
+    "elapsed_s": 6.372,
+    "peak_rss_tree_mb": 24.43,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep27_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep27_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:53"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep46_kissat404",
+   "n2": 2,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "4,6",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep46_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 15832,
+    "returncode": 3221225477,
+    "elapsed_s": 6.402,
+    "peak_rss_tree_mb": 24.64,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep46_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep46_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:54"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep23_kissat404",
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,3",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep23_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 21404,
+    "returncode": 3221225477,
+    "elapsed_s": 6.099,
+    "peak_rss_tree_mb": 28.42,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep23_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep23_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:54"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep24_kissat404",
+   "n2": 3,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,4",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep24_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 30680,
+    "returncode": 3221225477,
+    "elapsed_s": 5.922,
+    "peak_rss_tree_mb": 26.19,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep24_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep24_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:54"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep26_kissat404",
+   "n2": 3,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,6",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep26_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 32564,
+    "returncode": 3221225477,
+    "elapsed_s": 5.939,
+    "peak_rss_tree_mb": 24.41,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep26_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep26_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:54"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep27_kissat404",
+   "n2": 3,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,7",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep27_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 4644,
+    "returncode": 3221225477,
+    "elapsed_s": 5.859,
+    "peak_rss_tree_mb": 24.51,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep27_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep27_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:55"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep46_kissat404",
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "kissat404",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "4,6",
+     "--solver",
+     "kissat404",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep46_kissat404.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 29276,
+    "returncode": 3221225477,
+    "elapsed_s": 5.355,
+    "peak_rss_tree_mb": 24.64,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep46_kissat404.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep46_kissat404.stderr",
+    "timestamp": "2026-12-26 19:34:55"
+   },
+   "result": {
+    "status": "NO_RESULT"
+   }
+  }
+ ]
+}

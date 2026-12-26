@@ -1,0 +1,776 @@
+{
+ "launchers": {
+  "summary_r16.json": {
+   "wall_budget_s": 805.0,
+   "max_parallel": 8,
+   "n_jobs": 23,
+   "elapsed_s": 805.49,
+   "sat_found": null,
+   "queued_never_started": [
+    "cube195_p0_02",
+    "cube195_p0_03",
+    "cube195_p0_04",
+    "cube195_p0_05",
+    "cube195_p0_12",
+    "cube195_p0_13",
+    "cube195_p0_14",
+    "cube195_p0_15",
+    "cube195_p0_23",
+    "cube195_p0_24",
+    "cube195_p0_25",
+    "cube195_p0_34",
+    "cube195_p0_35",
+    "cube195_p0_45"
+   ],
+   "config_order": [
+    "sb2_cad195_pp_default",
+    "sb3_cad195_pp_default",
+    "sb2_cad300_pp_default",
+    "sb2_cad195_po_default",
+    "sb2_cad195_pp_seeded",
+    "sb2_glucose42_pp_rnd",
+    "sb2_maplechrono_pp_rnd",
+    "sb2_cad300_pp_seeded",
+    "cube195_p0_01",
+    "cube195_p0_02",
+    "cube195_p0_03",
+    "cube195_p0_04",
+    "cube195_p0_05",
+    "cube195_p0_12",
+    "cube195_p0_13",
+    "cube195_p0_14",
+    "cube195_p0_15",
+    "cube195_p0_23",
+    "cube195_p0_24",
+    "cube195_p0_25",
+    "cube195_p0_34",
+    "cube195_p0_35",
+    "cube195_p0_45"
+   ],
+   "verdict_note": "SAT only if VALID true and independently reverified from witnesses. UNSAT solver-reported unless proof verification present. TIMEOUT/CRASH are UNKNOWN."
+  },
+  "summary_r16b.json": {
+   "wall_budget_s": 760.0,
+   "max_parallel": 1,
+   "n_jobs": 1,
+   "elapsed_s": 760.23,
+   "sat_found": null,
+   "queued_never_started": [],
+   "config_order": [
+    "sb2_cad195_pp_seeded2"
+   ],
+   "verdict_note": "SAT only if VALID true and independently reverified from witnesses. UNSAT solver-reported unless proof verification present. TIMEOUT/CRASH are UNKNOWN."
+  },
+  "summary_r16c.json": {
+   "wall_budget_s": 645.0,
+   "max_parallel": 1,
+   "n_jobs": 1,
+   "elapsed_s": 645.26,
+   "sat_found": null,
+   "queued_never_started": [],
+   "config_order": [
+    "sb2_cad195_pp_rnd3"
+   ],
+   "verdict_note": "SAT only if VALID true and independently reverified from witnesses. UNSAT solver-reported unless proof verification present. TIMEOUT/CRASH are UNKNOWN."
+  }
+ },
+ "status_counts": {
+  "CRASH_NO_RESULT": 1,
+  "TIMEOUT": 10,
+  "NOT_STARTED": 14
+ },
+ "rows": [
+  {
+   "id": "sb2_cad300_pp_seeded",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "seed": 987654321,
+    "phase": 0
+   },
+   "perm_seed": 2026122630,
+   "phase_mode": "random_p0.35",
+   "launcher": "summary_r16.json",
+   "status": "CRASH_NO_RESULT",
+   "wall_s": 4.96,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": 3221226356,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.17,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 564.7,
+    "kernel_s": 19.73,
+    "cpu_s": 584.43,
+    "rss_mb": 48.4,
+    "peak_rss_mb": 58.8
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb3_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 3,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.24,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 560.59,
+    "kernel_s": 20.72,
+    "cpu_s": 581.31,
+    "rss_mb": 50.1,
+    "peak_rss_mb": 58.7
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_cad300_pp_default",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 547.34,
+    "kernel_s": 21.06,
+    "cpu_s": 568.4,
+    "rss_mb": 68.3,
+    "peak_rss_mb": 94.4
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_cad195_po_default",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 598.3,
+    "kernel_s": 18.83,
+    "cpu_s": 617.13,
+    "rss_mb": 50.2,
+    "peak_rss_mb": 56.3
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_cad195_pp_seeded",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "seed": 1234567,
+    "phase": 0
+   },
+   "perm_seed": 2026122610,
+   "phase_mode": "random_p0.35",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 529.16,
+    "kernel_s": 23.08,
+    "cpu_s": 552.24,
+    "rss_mb": 51.2,
+    "peak_rss_mb": 57.2
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_glucose42_pp_rnd",
+   "solver": "glucose42",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "rnd-seed": 17,
+    "rnd-freq": 0.05,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122601,
+   "phase_mode": "random_p0.4",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.25,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 578.09,
+    "kernel_s": 18.06,
+    "cpu_s": 596.15,
+    "rss_mb": 42.5,
+    "peak_rss_mb": 49.9
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_maplechrono_pp_rnd",
+   "solver": "maplechrono",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 2026122620,
+   "phase_mode": "random_p0.4",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 546.55,
+    "kernel_s": 22.02,
+    "cpu_s": 568.57,
+    "rss_mb": 49.3,
+    "peak_rss_mb": 54.1
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_01",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "TIMEOUT",
+   "wall_s": 800.03,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 575.97,
+    "kernel_s": 19.14,
+    "cpu_s": 595.11,
+    "rss_mb": 50.1,
+    "peak_rss_mb": 56.9
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_02",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     2
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_03",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_04",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_05",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_12",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     2
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_13",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_14",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_15",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_23",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     3
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_24",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_25",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_34",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     4
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_35",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "cube195_p0_45",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": false,
+   "sb_orbits": null,
+   "cube": {
+    "point": 0,
+    "pair": [
+     4,
+     5
+    ]
+   },
+   "configure": {},
+   "perm_seed": 0,
+   "phase_mode": "none",
+   "launcher": "summary_r16.json",
+   "status": "NOT_STARTED",
+   "wall_s": null,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": null,
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_cad195_pp_seeded2",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {
+    "seed": 424242,
+    "phase": 0
+   },
+   "perm_seed": 2026122640,
+   "phase_mode": "random_p0.5",
+   "launcher": "summary_r16b.json",
+   "status": "TIMEOUT",
+   "wall_s": 760.19,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 567.5,
+    "kernel_s": 16.58,
+    "cpu_s": 584.08,
+    "rss_mb": 52.3,
+    "peak_rss_mb": 58.0
+   },
+   "error": null,
+   "witness_file": null
+  },
+  {
+   "id": "sb2_cad195_pp_rnd3",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "cube": null,
+   "configure": {},
+   "perm_seed": 2026122650,
+   "phase_mode": "random_p0.5",
+   "launcher": "summary_r16c.json",
+   "status": "TIMEOUT",
+   "wall_s": 645.13,
+   "solve_wall_s": null,
+   "stats": null,
+   "VALID": null,
+   "rc": null,
+   "process_sample_at_timeout": {
+    "user_s": 427.67,
+    "kernel_s": 16.12,
+    "cpu_s": 443.79,
+    "rss_mb": 49.9,
+    "peak_rss_mb": 56.2
+   },
+   "error": null,
+   "witness_file": null
+  }
+ ],
+ "sat_valid": [],
+ "unsat": [],
+ "verdict": "UNKNOWN (no SAT model, no UNSAT conclusion)"
+}

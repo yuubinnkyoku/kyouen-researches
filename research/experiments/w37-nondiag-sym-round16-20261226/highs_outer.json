@@ -1,0 +1,148 @@
+{
+ "tag": "highs_outer",
+ "solver": "SciPy 1.18 milp / HiGHS 1.12.0",
+ "time_limit_s": 180.0,
+ "runs": {
+  "outer2_split_diag_2255": {
+   "name": "outer2_split_diag_2255",
+   "partition_id": "7939f0a9700eaddd",
+   "n_orbits": 205,
+   "orbit_sizes": {
+    "1": 10,
+    "2": 195
+   },
+   "matrix": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     5
+    ]
+   ],
+   "linear_order": 6,
+   "projective_order": 2,
+   "fixed_lines": 10,
+   "fixed_points": 16,
+   "scipy_status": 1,
+   "scipy_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "elapsed_s": 180.024,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "outer2_split_diag_2552": {
+   "name": "outer2_split_diag_2552",
+   "partition_id": "62003c93b241d62a",
+   "n_orbits": 205,
+   "orbit_sizes": {
+    "1": 10,
+    "2": 195
+   },
+   "matrix": [
+    [
+     2,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     5,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     2
+    ]
+   ],
+   "linear_order": 6,
+   "projective_order": 2,
+   "fixed_lines": 10,
+   "fixed_points": 16,
+   "scipy_status": 1,
+   "scipy_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "elapsed_s": 180.049,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "outer2_nonsplit_diag_AA": {
+   "name": "outer2_nonsplit_diag_AA",
+   "partition_id": "6a9d23e0716f8cd6",
+   "n_orbits": 225,
+   "orbit_sizes": {
+    "1": 50,
+    "2": 175
+   },
+   "matrix": [
+    [
+     1,
+     3,
+     0,
+     0
+    ],
+    [
+     3,
+     6,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     0,
+     3,
+     6
+    ]
+   ],
+   "linear_order": 12,
+   "projective_order": 2,
+   "fixed_lines": 50,
+   "fixed_points": 0,
+   "scipy_status": 1,
+   "scipy_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+   "elapsed_s": 180.053,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  }
+ }
+}

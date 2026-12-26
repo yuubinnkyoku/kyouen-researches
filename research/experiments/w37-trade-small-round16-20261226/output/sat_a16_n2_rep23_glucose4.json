@@ -1,0 +1,23 @@
+{
+ "model": "independent_cnf_v1",
+ "a": 16,
+ "n2": 2,
+ "rep": [
+  2,
+  3
+ ],
+ "solver": "glucose4",
+ "status": "UNSAT",
+ "wall_s": 0.036,
+ "encode_s": 0.016,
+ "solve_s": 0.02,
+ "cnf_vars": 881,
+ "cnf_clauses": 10217,
+ "solver_stats": {
+  "restarts": 1,
+  "conflicts": 331,
+  "decisions": 474,
+  "propagations": 27288
+ },
+ "timestamp": "2026-12-26 19:35:19"
+}

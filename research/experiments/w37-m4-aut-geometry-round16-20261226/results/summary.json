@@ -1,0 +1,125 @@
+{
+ "scope": {
+  "r10only82_high_order_masks": 20,
+  "r11new236_high_order_masks": 2,
+  "total_masks": 22,
+  "complement_pairs": 11,
+  "all_masks_are_exact_m4_covers_loads4": true
+ },
+ "geometric_realization": {
+  "total_group_elements_checked": 888,
+  "elements_realized_in_PGL(4,7)": 888,
+  "elements_in_GSp(4,7)": 888,
+  "elements_in_PSp_up_to_scalar": 888,
+  "elements_not_geometric": 0,
+  "all_groups_fully_geometric": true,
+  "unique_projective_matrix_per_element": true,
+  "conclusion": "For every one of the 22 high-order covers, the full abstract Aut graph H is induced by projective matrices in PGSp(4,7); in fact all elements are PSp(4,7) up to scalar (lambda in squares {1,2,4}). Thus Aut_graph(C)=Stab_PGSp(C) and no exotic abstract automorphism occurs in this high-order range.",
+  "note_PGSp_vs_GSp": "lambda square means each projective class has a representative in Sp(4,7); lambda may be 1,2,4 depending on the reconstructed scalar normalization, but all are squares. Normalized generator matrices in generators_and_groups.json satisfy M^T J M = lambda J."
+ },
+ "by_group": {
+  "A5": {
+   "masks": 10,
+   "complement_pairs": 5,
+   "aut_order": 60,
+   "perm_order_histogram": {
+    "1": 1,
+    "2": 15,
+    "3": 20,
+    "5": 24
+   },
+   "sources": {
+    "r10only82": 10
+   },
+   "origins": {
+    "closure_extra12": 6,
+    "base162": 4
+   },
+   "all_elements_realized": true,
+   "lambda_values_seen": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_multiset_on_400_lines": {
+    "14": 10
+   },
+   "orbit_sizes": {
+    "(20, 5, 20, 20, 5, 20, 20, 20, 60, 60, 30, 60, 30, 30)": 2,
+    "(20, 5, 20, 20, 5, 20, 20, 20, 60, 60, 60, 30, 30, 30)": 2,
+    "(20, 20, 5, 5, 20, 20, 20, 20, 30, 60, 60, 60, 30, 30)": 2,
+    "(20, 20, 5, 5, 20, 20, 20, 20, 60, 60, 30, 60, 30, 30)": 2,
+    "(20, 20, 5, 5, 20, 20, 20, 20, 60, 60, 60, 30, 30, 30)": 2
+   },
+   "cover_orbits_occupied": {
+    "7": 10
+   }
+  },
+  "S4": {
+   "masks": 12,
+   "complement_pairs": 6,
+   "aut_order": 24,
+   "perm_order_histogram": {
+    "1": 1,
+    "2": 9,
+    "3": 8,
+    "4": 6
+   },
+   "sources": {
+    "r10only82": 10,
+    "r11new236": 2
+   },
+   "origins": {
+    "base162": 8,
+    "closure_extra12": 2,
+    "r11new236:known383_profile:class34": 1,
+    "r11new236:known383_profile:class35": 1
+   },
+   "all_elements_realized": true,
+   "lambda_values_seen": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_multiset_on_400_lines": {
+    "25": 12
+   },
+   "orbit_sizes": {
+    "(8, 2, 8, 8, 8, 8, 8, 8, 24, 24, 24, 24, 24, 24, 12, 24, 24, 6, 24, 24, 12, 24, 24, 12, 12)": 2,
+    "(8, 8, 8, 2, 8, 8, 8, 8, 24, 24, 24, 24, 24, 24, 12, 6, 24, 24, 24, 24, 24, 12, 24, 12, 12)": 2,
+    "(8, 8, 8, 8, 8, 2, 8, 8, 12, 24, 12, 24, 24, 24, 24, 24, 24, 12, 24, 24, 24, 24, 12, 24, 6)": 2,
+    "(8, 8, 8, 8, 8, 8, 8, 2, 24, 12, 24, 24, 24, 24, 12, 24, 24, 24, 12, 24, 24, 24, 12, 6, 24)": 2,
+    "(8, 8, 8, 8, 8, 8, 8, 2, 24, 24, 12, 24, 24, 24, 12, 24, 12, 24, 24, 24, 24, 24, 12, 24, 6)": 2,
+    "(24, 24, 24, 8, 24, 12, 12, 24, 8, 24, 24, 24, 24, 8, 24, 24, 24, 8, 6, 12, 12, 8, 8, 2, 8)": 2
+   },
+   "cover_orbits_occupied": {
+    "12": 6,
+    "13": 6
+   }
+  }
+ },
+ "H_invariant_2covers": {
+  "models_solved": 22,
+  "valid_exact_2covers_found": 0,
+  "all_feasibility_searches_INFEASIBLE_exhaustive": true,
+  "min_sum_abs_load_minus_2": {
+   "80": 22
+  },
+  "min_defect_status": {
+   "OPTIMAL": 22
+  },
+  "independent_checks": "All 10 A5 rows: brute force over all 2^14 orbit subsets independently gives min defect 80 and 0 exact 2covers. All 22 reported min-defect subsets directly recomputed from lines: defect 80. S4 rows: CP-SAT proof (25 orbit vars, INFEASIBLE for exact==2; OPTIMAL objective80).",
+  "conclusion": "No H-invariant line-side 2-cover exists for any of the 22 geometric high-order groups (10 A5, 12 S4). The closest H-invariant line subsets have defect 80 (loads not all 2); no positive 2cover to report."
+ },
+ "deliverable_files": [
+  "scripts: common.py, analyze_high.py, analyze_new236_high.py, orbit_2cover.py, summarize_results.py",
+  "results/high_order_summary.tsv",
+  "results/generators_and_groups.json",
+  "results/summary.json",
+  "work/high_order_geometry.json (all 888 projective matrices & point permutations)",
+  "work/high_order_geometry_new236.json",
+  "work/orbit_2cover_results.json",
+  "work/analyze.log",
+  "work/orbit.log"
+ ]
+}

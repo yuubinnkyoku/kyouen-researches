@@ -1,0 +1,883 @@
+{
+ "solvers": [
+  "glucose4"
+ ],
+ "n2": [
+  1,
+  2,
+  3
+ ],
+ "wall_s": 9.51,
+ "rows": [
+  {
+   "tag": "sat_a16_n1_rep23_glucose4",
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,3",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep23_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 35804,
+    "returncode": 0,
+    "elapsed_s": 4.66,
+    "peak_rss_tree_mb": 24.43,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep23_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep23_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     3
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.014,
+    "encode_s": 0.006,
+    "solve_s": 0.009,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 106,
+     "decisions": 202,
+     "propagations": 3271
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep24_glucose4",
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,4",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep24_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 25296,
+    "returncode": 0,
+    "elapsed_s": 4.66,
+    "peak_rss_tree_mb": 24.78,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep24_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep24_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     4
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.013,
+    "encode_s": 0.006,
+    "solve_s": 0.007,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 101,
+     "decisions": 182,
+     "propagations": 2937
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep26_glucose4",
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,6",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep26_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 27744,
+    "returncode": 0,
+    "elapsed_s": 4.566,
+    "peak_rss_tree_mb": 24.54,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep26_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep26_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     6
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.013,
+    "encode_s": 0.006,
+    "solve_s": 0.007,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 108,
+     "decisions": 214,
+     "propagations": 3055
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep27_glucose4",
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,7",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep27_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 22140,
+    "returncode": 0,
+    "elapsed_s": 4.666,
+    "peak_rss_tree_mb": 26.58,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep27_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep27_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     7
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.012,
+    "encode_s": 0.006,
+    "solve_s": 0.006,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 103,
+     "decisions": 199,
+     "propagations": 3188
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep46_glucose4",
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "4,6",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep46_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 14804,
+    "returncode": 0,
+    "elapsed_s": 4.427,
+    "peak_rss_tree_mb": 24.58,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep46_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep46_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     4,
+     6
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.015,
+    "encode_s": 0.007,
+    "solve_s": 0.008,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 110,
+     "decisions": 218,
+     "propagations": 3686
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep23_glucose4",
+   "n2": 2,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,3",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep23_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 37820,
+    "returncode": 0,
+    "elapsed_s": 4.656,
+    "peak_rss_tree_mb": 24.43,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep23_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep23_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     3
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.036,
+    "encode_s": 0.016,
+    "solve_s": 0.02,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 331,
+     "decisions": 474,
+     "propagations": 27288
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep24_glucose4",
+   "n2": 2,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,4",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep24_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 17792,
+    "returncode": 0,
+    "elapsed_s": 4.765,
+    "peak_rss_tree_mb": 114.34,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep24_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep24_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     4
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "encode_s": 0.01,
+    "solve_s": 0.016,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 300,
+     "decisions": 538,
+     "propagations": 23953
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep26_glucose4",
+   "n2": 2,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,6",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep26_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 34140,
+    "returncode": 0,
+    "elapsed_s": 4.499,
+    "peak_rss_tree_mb": 24.53,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep26_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep26_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     6
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "encode_s": 0.011,
+    "solve_s": 0.015,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 270,
+     "decisions": 367,
+     "propagations": 20127
+    },
+    "timestamp": "2026-12-26 19:35:19"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep27_glucose4",
+   "n2": 2,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,7",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep27_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 3024,
+    "returncode": 0,
+    "elapsed_s": 4.924,
+    "peak_rss_tree_mb": 24.53,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep27_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep27_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     7
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.023,
+    "encode_s": 0.009,
+    "solve_s": 0.014,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 229,
+     "decisions": 328,
+     "propagations": 19050
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep46_glucose4",
+   "n2": 2,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "4,6",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep46_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 9476,
+    "returncode": 0,
+    "elapsed_s": 4.846,
+    "peak_rss_tree_mb": 28.05,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep46_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep46_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     4,
+     6
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.023,
+    "encode_s": 0.01,
+    "solve_s": 0.013,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 219,
+     "decisions": 279,
+     "propagations": 18922
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep23_glucose4",
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,3",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep23_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 14392,
+    "returncode": 0,
+    "elapsed_s": 4.758,
+    "peak_rss_tree_mb": 24.68,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep23_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep23_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     3
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.024,
+    "encode_s": 0.009,
+    "solve_s": 0.015,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 244,
+     "decisions": 353,
+     "propagations": 21829
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep24_glucose4",
+   "n2": 3,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,4",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep24_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 29992,
+    "returncode": 0,
+    "elapsed_s": 4.824,
+    "peak_rss_tree_mb": 24.66,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep24_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep24_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     4
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.021,
+    "encode_s": 0.007,
+    "solve_s": 0.014,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 2,
+     "conflicts": 252,
+     "decisions": 471,
+     "propagations": 23433
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep26_glucose4",
+   "n2": 3,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,6",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep26_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 1508,
+    "returncode": 0,
+    "elapsed_s": 4.826,
+    "peak_rss_tree_mb": 24.55,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep26_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep26_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     6
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.024,
+    "encode_s": 0.008,
+    "solve_s": 0.016,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 250,
+     "decisions": 352,
+     "propagations": 22163
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep27_glucose4",
+   "n2": 3,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,7",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep27_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 3456,
+    "returncode": 0,
+    "elapsed_s": 4.649,
+    "peak_rss_tree_mb": 24.62,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep27_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep27_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     7
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "encode_s": 0.011,
+    "solve_s": 0.015,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 1,
+     "conflicts": 221,
+     "decisions": 335,
+     "propagations": 18886
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep46_glucose4",
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "glucose4",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "4,6",
+     "--solver",
+     "glucose4",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep46_glucose4.json"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 8716,
+    "returncode": 0,
+    "elapsed_s": 4.641,
+    "peak_rss_tree_mb": 24.47,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep46_glucose4.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep46_glucose4.stderr",
+    "timestamp": "2026-12-26 19:35:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     4,
+     6
+    ],
+    "solver": "glucose4",
+    "status": "UNSAT",
+    "wall_s": 0.028,
+    "encode_s": 0.011,
+    "solve_s": 0.017,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 2,
+     "conflicts": 280,
+     "decisions": 419,
+     "propagations": 23980
+    },
+    "timestamp": "2026-12-26 19:35:24"
+   }
+  }
+ ]
+}

@@ -1,0 +1,4777 @@
+{
+ "method": "analyze_high.py + analyze_new236_high.py geometric check; orbit_2cover.py CP-SAT; summarize_results.py",
+ "wplane_scale": 7,
+ "field": 7,
+ "symplectic_form_J": [
+  [
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   6,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   6,
+   0,
+   0
+  ]
+ ],
+ "matrix_convention": "rows row-major; point vectors are canonical reps from wplane.points_lex(7); M acts as v -> M v mod 7; M^T J M = lambda J",
+ "rows": [
+  {
+   "source": "r10only82",
+   "idx": 7,
+   "pair_id": 7,
+   "member": "canonical",
+   "origin": "closure_extra12",
+   "mask_hex": "0x2acbc19571e632331caf85730cd8aac93ea1a64aab651fc4c64653d8d5546d865a8cd54e364c96d25b3633378f157355e9cc",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    5,
+    20,
+    20,
+    5,
+    20,
+    20,
+    20,
+    60,
+    60,
+    30,
+    60,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       4,
+       1,
+       1
+      ],
+      [
+       3,
+       6,
+       1,
+       2
+      ],
+      [
+       1,
+       3,
+       6,
+       4
+      ],
+      [
+       3,
+       4,
+       3,
+       1
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       4,
+       1,
+       1
+      ],
+      [
+       3,
+       6,
+       1,
+       2
+      ],
+      [
+       1,
+       3,
+       6,
+       4
+      ],
+      [
+       3,
+       4,
+       3,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 12,
+   "pair_id": 12,
+   "member": "canonical",
+   "origin": "closure_extra12",
+   "mask_hex": "0x338a6aa9ad696254d4ccd9b4a1c9d499a9db0a8ccdc4d66d24d0dac93baac494c761ea6b614a9aca6b5692d4df18f355e96c",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    20,
+    5,
+    5,
+    20,
+    20,
+    20,
+    20,
+    30,
+    60,
+    60,
+    60,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       1,
+       5,
+       5
+      ],
+      [
+       2,
+       6,
+       5,
+       0
+      ],
+      [
+       0,
+       0,
+       6,
+       5
+      ],
+      [
+       0,
+       0,
+       6,
+       1
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       1,
+       5,
+       5
+      ],
+      [
+       2,
+       6,
+       5,
+       0
+      ],
+      [
+       0,
+       0,
+       6,
+       5
+      ],
+      [
+       0,
+       0,
+       6,
+       1
+      ]
+     ]
+    },
+    {
+     "h_index": 12,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 15,
+   "pair_id": 15,
+   "member": "canonical",
+   "origin": "closure_extra12",
+   "mask_hex": "0x3894de1b339925c338e1bb2c92acb34aa9b5584e594b38db2a496aac376552ca46d2d9aaaa4c96d25b3633c972bb9c66e9cc",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    20,
+    5,
+    5,
+    20,
+    20,
+    20,
+    20,
+    60,
+    60,
+    30,
+    60,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       2,
+       3,
+       1
+      ],
+      [
+       6,
+       4,
+       1,
+       0
+      ],
+      [
+       5,
+       6,
+       6,
+       1
+      ],
+      [
+       6,
+       0,
+       5,
+       3
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       2,
+       3,
+       1
+      ],
+      [
+       6,
+       4,
+       1,
+       0
+      ],
+      [
+       5,
+       6,
+       6,
+       1
+      ],
+      [
+       6,
+       0,
+       5,
+       3
+      ]
+     ]
+    },
+    {
+     "h_index": 12,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 19,
+   "pair_id": 19,
+   "member": "canonical",
+   "origin": "base162",
+   "mask_hex": "0x4f34ae6556394dcd6139555cb36aa935c0767993aa9b60af29b99c6a0f519ea9a1f35470cdb3692da4c9ccaa62ae1c261633",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    5,
+    20,
+    20,
+    5,
+    20,
+    20,
+    20,
+    60,
+    60,
+    60,
+    30,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 20, \"2\": 320, \"3\": 60}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 5,
+     "M": [
+      [
+       1,
+       6,
+       1,
+       3
+      ],
+      [
+       1,
+       3,
+       5,
+       2
+      ],
+      [
+       1,
+       1,
+       6,
+       5
+      ],
+      [
+       2,
+       4,
+       2,
+       2
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 5,
+     "M_rows_in_row_major": [
+      [
+       1,
+       6,
+       1,
+       3
+      ],
+      [
+       1,
+       3,
+       5,
+       2
+      ],
+      [
+       1,
+       1,
+       6,
+       5
+      ],
+      [
+       2,
+       4,
+       2,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 21,
+   "pair_id": 21,
+   "member": "canonical",
+   "origin": "base162",
+   "mask_hex": "0x52a8e939dd28aa27d149d9d449e25a5b49db04d4ce55d0ed12c4f4e23ab6c622c749add3624c96d25b36326e3ad6b8ece9cc",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    8,
+    8,
+    12,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    6
+   ],
+   "cover_orbits_occupied": 12,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 32, \"2\": 320, \"3\": 48}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       3,
+       4,
+       3
+      ],
+      [
+       4,
+       6,
+       6,
+       0
+      ],
+      [
+       2,
+       4,
+       6,
+       5
+      ],
+      [
+       2,
+       0,
+       2,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       3,
+       4,
+       3
+      ],
+      [
+       4,
+       6,
+       6,
+       0
+      ],
+      [
+       2,
+       4,
+       6,
+       5
+      ],
+      [
+       2,
+       0,
+       2,
+       2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 22,
+   "pair_id": 22,
+   "member": "canonical",
+   "origin": "base162",
+   "mask_hex": "0x5948da5b3555524b5561bb2ab09cb29671b6495659a554daa4b8671c376591c4a6f0d99cca4c96d25b3632cc7baabd2769cc",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    20,
+    5,
+    5,
+    20,
+    20,
+    20,
+    20,
+    60,
+    60,
+    60,
+    30,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 20, \"2\": 320, \"3\": 60}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       6,
+       3,
+       5
+      ],
+      [
+       4,
+       1,
+       3,
+       0
+      ],
+      [
+       5,
+       4,
+       6,
+       5
+      ],
+      [
+       2,
+       0,
+       4,
+       5
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       6,
+       3,
+       5
+      ],
+      [
+       4,
+       1,
+       3,
+       0
+      ],
+      [
+       5,
+       4,
+       6,
+       5
+      ],
+      [
+       2,
+       0,
+       4,
+       5
+      ]
+     ]
+    },
+    {
+     "h_index": 12,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 26,
+   "pair_id": 26,
+   "member": "canonical",
+   "origin": "base162",
+   "mask_hex": "0x5cb653aa8c63ad74c574aa91da9bc939329b4e97545ac65479cd531b5392d1b9ca5ae44d6b56a2ba8a955c2e2b16314596a3",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    2,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    6,
+    24,
+    24,
+    12,
+    24,
+    24,
+    12,
+    12
+   ],
+   "cover_orbits_occupied": 13,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 48, \"2\": 336, \"4\": 16}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       3,
+       4,
+       1
+      ],
+      [
+       0,
+       2,
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       6,
+       0
+      ],
+      [
+       1,
+       0,
+       2,
+       3
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       3,
+       4,
+       1
+      ],
+      [
+       0,
+       2,
+       2,
+       0
+      ],
+      [
+       0,
+       2,
+       6,
+       0
+      ],
+      [
+       1,
+       0,
+       2,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 29,
+   "pair_id": 29,
+   "member": "canonical",
+   "origin": "base162",
+   "mask_hex": "0x62a7a469bc85a98dc98f49a2ea239667335d1198cd53cba0b33533236b2f42332d6a4bcda12a5b496d5ac2bae5ce4bb9693c",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    2,
+    8,
+    8,
+    8,
+    8,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    6,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    12,
+    12
+   ],
+   "cover_orbits_occupied": 13,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 48, \"2\": 336, \"4\": 16}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 4,
+     "M": [
+      [
+       1,
+       6,
+       4,
+       4
+      ],
+      [
+       1,
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       5,
+       6,
+       3
+      ],
+      [
+       6,
+       2,
+       4,
+       0
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 4,
+     "M_rows_in_row_major": [
+      [
+       1,
+       6,
+       4,
+       4
+      ],
+      [
+       1,
+       0,
+       1,
+       4
+      ],
+      [
+       0,
+       5,
+       6,
+       3
+      ],
+      [
+       6,
+       2,
+       4,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 32,
+   "pair_id": 32,
+   "member": "canonical",
+   "origin": "closure_extra12",
+   "mask_hex": "0x6770d2d2b8a75c5b8999a2b38eb927b23525cb5995b988d4ed876339a44d739d948e938cbad5a4b692a53c2e2966258b16c3",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    12,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    6
+   ],
+   "cover_orbits_occupied": 13,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 8, \"2\": 320, \"3\": 72}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       5,
+       5,
+       4
+      ],
+      [
+       4,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       3,
+       6,
+       3
+      ],
+      [
+       3,
+       0,
+       2,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       5,
+       5,
+       4
+      ],
+      [
+       4,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       3,
+       6,
+       3
+      ],
+      [
+       3,
+       0,
+       2,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 38,
+   "pair_id": 38,
+   "member": "canonical",
+   "origin": "base162",
+   "mask_hex": "0x75d2627c514df44f15d4cc46d3f44baa94c369dd62e91661bd49e9749894df4d5313a5a46db3692da4c9cd63131591459633",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    12,
+    6,
+    24
+   ],
+   "cover_orbits_occupied": 12,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 8, \"1\": 24, \"2\": 328, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       6,
+       4,
+       2
+      ],
+      [
+       1,
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       3,
+       6,
+       5
+      ],
+      [
+       6,
+       0,
+       2,
+       6
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       6,
+       4,
+       2
+      ],
+      [
+       1,
+       2,
+       1,
+       0
+      ],
+      [
+       2,
+       3,
+       6,
+       5
+      ],
+      [
+       6,
+       0,
+       2,
+       6
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 43,
+   "pair_id": 38,
+   "member": "complement",
+   "origin": "base162",
+   "mask_hex": "0x8a2d9d83aeb20bb0ea2b33b92c0bb4556b3c96229d16e99e42b6168b676b20b2acec5a5b924c96d25b36329cecea6eba69cc",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    12,
+    6,
+    24
+   ],
+   "cover_orbits_occupied": 13,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 8, \"1\": 48, \"2\": 328, \"3\": 16}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 4,
+     "M": [
+      [
+       1,
+       4,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       1,
+       5
+      ],
+      [
+       3,
+       3,
+       6,
+       1
+      ],
+      [
+       6,
+       3,
+       6,
+       0
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 4,
+     "M_rows_in_row_major": [
+      [
+       1,
+       4,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       1,
+       5
+      ],
+      [
+       3,
+       3,
+       6,
+       1
+      ],
+      [
+       6,
+       3,
+       6,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 49,
+   "pair_id": 32,
+   "member": "complement",
+   "origin": "closure_extra12",
+   "mask_hex": "0x988f2d2d4758a3a476665d4c7146d84dcada34a66a46772b12789cc65bb28c626b716c73452a5b496d5ac3d1d699da74e93c",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    12,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    6
+   ],
+   "cover_orbits_occupied": 12,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 32, \"2\": 320, \"3\": 48}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       5,
+       5,
+       4
+      ],
+      [
+       4,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       3,
+       6,
+       3
+      ],
+      [
+       3,
+       0,
+       2,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       5,
+       5,
+       4
+      ],
+      [
+       4,
+       3,
+       4,
+       0
+      ],
+      [
+       3,
+       3,
+       6,
+       3
+      ],
+      [
+       3,
+       0,
+       2,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 52,
+   "pair_id": 29,
+   "member": "complement",
+   "origin": "base162",
+   "mask_hex": "0x9d585b96437a56723670b65d15dc6998cca2ee6732ac345f4ccaccdc94d0bdccd295b4325ed5a4b692a53d451a31b44696c3",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    2,
+    8,
+    8,
+    8,
+    8,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    6,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    12,
+    12
+   ],
+   "cover_orbits_occupied": 12,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 40, \"2\": 320, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       3,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       3,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       5,
+       4,
+       2
+      ],
+      [
+       2,
+       0,
+       2,
+       4
+      ],
+      [
+       0,
+       3,
+       6,
+       5
+      ],
+      [
+       3,
+       2,
+       2,
+       0
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       5,
+       4,
+       2
+      ],
+      [
+       2,
+       0,
+       2,
+       4
+      ],
+      [
+       0,
+       3,
+       6,
+       5
+      ],
+      [
+       3,
+       2,
+       2,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 55,
+   "pair_id": 26,
+   "member": "complement",
+   "origin": "base162",
+   "mask_hex": "0xa349ac55739c528b3a8b556e256436c6cd64b168aba539ab8632ace4ac6d2e4635a51bb294a95d45756aa3d1d4e9ceba695c",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    2,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    6,
+    24,
+    24,
+    12,
+    24,
+    24,
+    12,
+    12
+   ],
+   "cover_orbits_occupied": 12,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 32, \"2\": 320, \"3\": 48}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ],
+      [
+       3,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 4,
+     "M": [
+      [
+       1,
+       1,
+       5,
+       1
+      ],
+      [
+       2,
+       0,
+       4,
+       6
+      ],
+      [
+       3,
+       0,
+       6,
+       3
+      ],
+      [
+       0,
+       5,
+       5,
+       0
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 4,
+     "M_rows_in_row_major": [
+      [
+       1,
+       1,
+       5,
+       1
+      ],
+      [
+       2,
+       0,
+       4,
+       6
+      ],
+      [
+       3,
+       0,
+       6,
+       3
+      ],
+      [
+       0,
+       5,
+       5,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 59,
+   "pair_id": 22,
+   "member": "complement",
+   "origin": "base162",
+   "mask_hex": "0xa6b725a4caaaadb4aa9e44d54f634d698e49b6a9a65aab255b4798e3c89a6e3b590f266335b3692da4c9cd33845542d89633",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    20,
+    5,
+    5,
+    20,
+    20,
+    20,
+    20,
+    60,
+    60,
+    60,
+    30,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 3,
+     "M": [
+      [
+       0,
+       1,
+       5,
+       2
+      ],
+      [
+       1,
+       0,
+       2,
+       5
+      ],
+      [
+       6,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       6,
+       1,
+       0
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       0,
+       1,
+       5,
+       2
+      ],
+      [
+       1,
+       0,
+       2,
+       5
+      ],
+      [
+       6,
+       2,
+       1,
+       0
+      ],
+      [
+       6,
+       6,
+       1,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 60,
+   "pair_id": 21,
+   "member": "complement",
+   "origin": "base162",
+   "mask_hex": "0xad5716c622d755d82eb6262bb61da5a4b624fb2b31aa2f12ed3b0b1dc54939dd38b6522c9db3692da4c9cd91c52947131633",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    2,
+    8,
+    8,
+    12,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    24,
+    24,
+    24,
+    12,
+    24,
+    6
+   ],
+   "cover_orbits_occupied": 13,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 8, \"1\": 48, \"2\": 328, \"3\": 16}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       4,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       3,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       3,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 4,
+     "M": [
+      [
+       1,
+       5,
+       0,
+       4
+      ],
+      [
+       2,
+       0,
+       2,
+       1
+      ],
+      [
+       3,
+       6,
+       6,
+       3
+      ],
+      [
+       5,
+       1,
+       4,
+       0
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 4,
+     "M_rows_in_row_major": [
+      [
+       1,
+       5,
+       0,
+       4
+      ],
+      [
+       2,
+       0,
+       2,
+       1
+      ],
+      [
+       3,
+       6,
+       6,
+       3
+      ],
+      [
+       5,
+       1,
+       4,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 62,
+   "pair_id": 19,
+   "member": "complement",
+   "origin": "base162",
+   "mask_hex": "0xb0cb519aa9c6b2329ec6aaa34c9556ca3f89866c55649f50d6466395f0ae61565e0cab8f324c96d25b3633559d51e3d9e9cc",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    5,
+    20,
+    20,
+    5,
+    20,
+    20,
+    20,
+    60,
+    60,
+    60,
+    30,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       6,
+       1,
+       3
+      ],
+      [
+       2,
+       6,
+       3,
+       4
+      ],
+      [
+       1,
+       1,
+       6,
+       5
+      ],
+      [
+       1,
+       2,
+       1,
+       1
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       6,
+       1,
+       3
+      ],
+      [
+       2,
+       6,
+       3,
+       4
+      ],
+      [
+       1,
+       1,
+       6,
+       5
+      ],
+      [
+       1,
+       2,
+       1,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 66,
+   "pair_id": 15,
+   "member": "complement",
+   "origin": "closure_extra12",
+   "mask_hex": "0xc76b21e4cc66da3cc71e44d36d534cb5564aa7b1a6b4c724d5b69553c89aad35b92d265555b3692da4c9cc368d4463991633",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    20,
+    5,
+    5,
+    20,
+    20,
+    20,
+    20,
+    60,
+    60,
+    30,
+    60,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 3,
+     "M": [
+      [
+       0,
+       1,
+       4,
+       1
+      ],
+      [
+       4,
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       2,
+       5,
+       0
+      ],
+      [
+       6,
+       4,
+       1,
+       0
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       0,
+       1,
+       4,
+       1
+      ],
+      [
+       4,
+       0,
+       1,
+       2
+      ],
+      [
+       2,
+       2,
+       5,
+       0
+      ],
+      [
+       6,
+       4,
+       1,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 69,
+   "pair_id": 12,
+   "member": "complement",
+   "origin": "closure_extra12",
+   "mask_hex": "0xcc75955652969dab2b33264b5e362b665624f573323b2992db2f2536c4553b6b389e15949eb5653594a96d2b20e70caa1693",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    20,
+    5,
+    5,
+    20,
+    20,
+    20,
+    20,
+    30,
+    60,
+    60,
+    60,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 20, \"2\": 340, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       2,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       3
+      ],
+      [
+       2,
+       2,
+       6,
+       0
+      ],
+      [
+       4,
+       3,
+       6,
+       6
+      ],
+      [
+       5,
+       0,
+       0,
+       3
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       3
+      ],
+      [
+       2,
+       2,
+       6,
+       0
+      ],
+      [
+       4,
+       3,
+       6,
+       6
+      ],
+      [
+       5,
+       0,
+       0,
+       3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r10only82",
+   "idx": 74,
+   "pair_id": 7,
+   "member": "complement",
+   "origin": "closure_extra12",
+   "mask_hex": "0xd5343e6a8e19cdcce3507a8cf3275536c15e59b5549ae03b39b9ac272aab9279a5732ab1c9b3692da4c9ccc870ea8caa1633",
+   "aut_order": 60,
+   "abstract_group": "A5",
+   "perm_order_hist": "{\"1\": 1, \"2\": 15, \"3\": 20, \"5\": 24}",
+   "pgl_elements": 60,
+   "gsp_elements": 60,
+   "psp_scalar_elements": 60,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 14,
+   "orbit_size_list": [
+    20,
+    5,
+    20,
+    20,
+    5,
+    20,
+    20,
+    20,
+    60,
+    60,
+    30,
+    60,
+    30,
+    30
+   ],
+   "cover_orbits_occupied": 7,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 20, \"2\": 320, \"3\": 60}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       4,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ],
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ]
+     ]
+    },
+    {
+     "h_index": 6,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       3,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       5,
+       3,
+       6,
+       5
+      ],
+      [
+       3,
+       0,
+       4,
+       4
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       3,
+       3,
+       4
+      ],
+      [
+       2,
+       3,
+       4,
+       0
+      ],
+      [
+       5,
+       3,
+       6,
+       5
+      ],
+      [
+       3,
+       0,
+       4,
+       4
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r11new236",
+   "idx": 42,
+   "pair_id": 42,
+   "member": "canonical",
+   "origin": "r11new236:known383_profile:class34",
+   "mask_hex": "0x3abb896d4e22ba67386f43984f66f115d15531de3c167b8612f653e83cb38717959a4b523aa8fe435e7054564c92c54e0b87",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    24,
+    24,
+    24,
+    8,
+    24,
+    12,
+    12,
+    24,
+    8,
+    24,
+    24,
+    24,
+    24,
+    8,
+    24,
+    24,
+    24,
+    8,
+    6,
+    12,
+    12,
+    8,
+    8,
+    2,
+    8
+   ],
+   "cover_orbits_occupied": 13,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"0\": 8, \"1\": 48, \"2\": 328, \"3\": 16}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 4,
+     "M": [
+      [
+       1,
+       6,
+       1,
+       1
+      ],
+      [
+       3,
+       4,
+       0,
+       0
+      ],
+      [
+       4,
+       6,
+       1,
+       1
+      ],
+      [
+       0,
+       6,
+       0,
+       1
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 4,
+     "M_rows_in_row_major": [
+      [
+       1,
+       6,
+       1,
+       1
+      ],
+      [
+       3,
+       4,
+       0,
+       0
+      ],
+      [
+       4,
+       6,
+       1,
+       1
+      ],
+      [
+       0,
+       6,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "h_index": 2,
+     "perm_order": 3,
+     "M": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       1
+      ],
+      [
+       2,
+       6,
+       1,
+       1
+      ],
+      [
+       1,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 1,
+     "lambda_square": true,
+     "proj_order": 3,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       1
+      ],
+      [
+       2,
+       6,
+       1,
+       1
+      ],
+      [
+       1,
+       6,
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "source": "r11new236",
+   "idx": 193,
+   "pair_id": 42,
+   "member": "complement",
+   "origin": "r11new236:known383_profile:class35",
+   "mask_hex": "0xc5447692b1dd4598c790bc67b0990eea2eaace21c3e98479ed09ac17c34c78e86a65b4adc55701bca18faba9b36d3ab1f478",
+   "aut_order": 24,
+   "abstract_group": "S4",
+   "perm_order_hist": "{\"1\": 1, \"2\": 9, \"3\": 8, \"4\": 6}",
+   "pgl_elements": 24,
+   "gsp_elements": 24,
+   "psp_scalar_elements": 24,
+   "all_elements_geometric": true,
+   "matrix_unique_per_element": true,
+   "lambda_values": [
+    1,
+    2,
+    4
+   ],
+   "orbit_count_on_400_lines": 25,
+   "orbit_size_list": [
+    24,
+    24,
+    24,
+    8,
+    24,
+    12,
+    12,
+    24,
+    8,
+    24,
+    24,
+    24,
+    24,
+    8,
+    24,
+    24,
+    24,
+    8,
+    6,
+    12,
+    12,
+    8,
+    8,
+    2,
+    8
+   ],
+   "cover_orbits_occupied": 12,
+   "h_invariant_2cover_solutions": 0,
+   "h_invariant_2cover_exhaustion": "exhausted",
+   "min_defect": 80,
+   "min_defect_status": "OPTIMAL",
+   "min_defect_load_hist": "{\"1\": 40, \"2\": 320, \"3\": 40}",
+   "generators": [
+    {
+     "h_index": 1,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       1,
+       2,
+       4
+      ],
+      [
+       3,
+       1,
+       4,
+       6
+      ],
+      [
+       3,
+       4,
+       6,
+       4
+      ],
+      [
+       4,
+       1,
+       6,
+       6
+      ]
+     ],
+     "gsp_lambda": 2,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       1,
+       2,
+       4
+      ],
+      [
+       3,
+       1,
+       4,
+       6
+      ],
+      [
+       3,
+       4,
+       6,
+       4
+      ],
+      [
+       4,
+       1,
+       6,
+       6
+      ]
+     ]
+    },
+    {
+     "h_index": 2,
+     "perm_order": 4,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       1,
+       1,
+       6,
+       0
+      ],
+      [
+       3,
+       0,
+       1,
+       3
+      ],
+      [
+       1,
+       1,
+       6,
+       4
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 4,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       1,
+       1,
+       6,
+       0
+      ],
+      [
+       3,
+       0,
+       1,
+       3
+      ],
+      [
+       1,
+       1,
+       6,
+       4
+      ]
+     ]
+    },
+    {
+     "h_index": 3,
+     "perm_order": 2,
+     "M": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       5,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ],
+     "gsp_lambda": 4,
+     "lambda_square": true,
+     "proj_order": 2,
+     "M_rows_in_row_major": [
+      [
+       1,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       4
+      ],
+      [
+       5,
+       0,
+       6,
+       0
+      ],
+      [
+       0,
+       6,
+       0,
+       0
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

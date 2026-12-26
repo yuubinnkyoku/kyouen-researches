@@ -1,0 +1,50 @@
+{
+ "matrix": [
+  [
+   0,
+   0,
+   6,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   6
+  ],
+  [
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0
+  ]
+ ],
+ "linear_order": 4,
+ "projective_order": 2,
+ "scalar": 6,
+ "n_orbits": 204,
+ "orbit_sizes": {
+  "1": 8,
+  "2": 196
+ },
+ "cpsat": {
+  "status": "OPTIMAL",
+  "elapsed": 2.024,
+  "n_solutions_returned": 1
+ },
+ "witness": {
+  "valid_2cover": true,
+  "loads_hist": {
+   "2": 400
+  },
+  "profile_label": "Y0_type",
+  "overlapY0": 23,
+  "sha256_csv": "edd96e2129e3d0874482b1827f912377129794412fc475eb6b2217c855e5f338"
+ }
+}

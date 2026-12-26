@@ -1,0 +1,309 @@
+{
+ "max_parallel_default": 8,
+ "jobs": [
+  {
+   "id": "sb2_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "note": "CaDiCaL195 point+plane, lex-min SB on 2 regular free-line orbits (32 bits) under all 15 nonidentity g in Stab_GSp(Y0)"
+  },
+  {
+   "id": "sb3_cad195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 3,
+   "note": "same, SB on 3 regular orbits (48 bits), near-complete canonicalization"
+  },
+  {
+   "id": "sb2_cad300_pp_default",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "note": "CaDiCaL300 point+plane + SB2"
+  },
+  {
+   "id": "sb2_cad195_po_default",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "sb": true,
+   "sb_orbits": 2,
+   "note": "CaDiCaL195 point-only + SB2"
+  },
+  {
+   "id": "sb2_cad195_pp_seeded",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "seed": 1234567,
+    "phase": 0
+   },
+   "perm_seed": 2026122610,
+   "reorder_seed": 2026122611,
+   "phase_mode": "random_p0.35",
+   "phase_seed": 2026122612,
+   "note": "CaDiCaL195 point+plane + SB2, random var permutation/clause order/random phases, seed+phase config"
+  },
+  {
+   "id": "sb2_glucose42_pp_rnd",
+   "solver": "glucose42",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "rnd-seed": 17,
+    "rnd-freq": 0.05,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122601,
+   "reorder_seed": 2026122602,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122603,
+   "note": "Glucose4.2 randomized point+plane + SB2"
+  },
+  {
+   "id": "sb2_maplechrono_pp_rnd",
+   "solver": "maplechrono",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "perm_seed": 2026122620,
+   "reorder_seed": 2026122621,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122622,
+   "note": "MapleChrono point+plane + SB2, random permutation/reorder/phases"
+  },
+  {
+   "id": "sb2_cad300_pp_seeded",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "seed": 987654321,
+    "phase": 0
+   },
+   "perm_seed": 2026122630,
+   "reorder_seed": 2026122631,
+   "phase_mode": "random_p0.35",
+   "phase_seed": 2026122632,
+   "note": "CaDiCaL300 point+plane + SB2, random permutation/reorder/phases, seed+phase config"
+  },
+  {
+   "id": "cube195_p0_01",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_02",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     2
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_03",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_04",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_05",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_12",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     2
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_13",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_14",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_15",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_23",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     3
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_24",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_25",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_34",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_35",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_45",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     4,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false (round16 backup; plain no SB)",
+   "with_proof": false
+  }
+ ]
+}

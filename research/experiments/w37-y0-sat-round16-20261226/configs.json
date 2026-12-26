@@ -1,0 +1,439 @@
+{
+ "max_parallel_default": 22,
+ "jobs": [
+  {
+   "id": "cube195_p0_01",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     1
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_02",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     2
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_03",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     3
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_04",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_05",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     0,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_12",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     2
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_13",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     3
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_14",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_15",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     1,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_23",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     3
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_24",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_25",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     2,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_34",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     4
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_35",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     3,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "cube195_p0_45",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "cube": {
+    "point": 0,
+    "pair": [
+     4,
+     5
+    ]
+   },
+   "note": "cube: point0 six free lines, chosen pair true / other four false",
+   "with_proof": false
+  },
+  {
+   "id": "P01_cadical195_pp_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "note": "compact direct point+plane CNF, CaDiCaL195 defaults",
+   "with_proof": false
+  },
+  {
+   "id": "P02_cadical300_pp_default",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "note": "compact direct point+plane CNF, CaDiCaL300 defaults",
+   "with_proof": false
+  },
+  {
+   "id": "P03_cadical300_po_default",
+   "solver": "cadical300",
+   "variant": "point_only",
+   "note": "round14-style point-only CNF, CaDiCaL300 defaults",
+   "with_proof": false
+  },
+  {
+   "id": "P04_cadical195_po_default",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "note": "round14-style point-only CNF, CaDiCaL195 defaults (longer rerun)",
+   "with_proof": false
+  },
+  {
+   "id": "P05_glucose42_pp_rndseed17",
+   "solver": "glucose42",
+   "variant": "point_plane",
+   "configure": {
+    "rnd-seed": 17,
+    "rnd-freq": 0.05,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122601,
+   "reorder_seed": 2026122602,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122603,
+   "note": "Glucose4.2.1 random polarity/activities/freq + permuted/reordered CNF + random phases",
+   "with_proof": false
+  },
+  {
+   "id": "P06_maplechrono_pp_rndperm",
+   "solver": "maplechrono",
+   "variant": "point_plane",
+   "perm_seed": 2026122610,
+   "reorder_seed": 2026122611,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122612,
+   "note": "MapleChrono randomized variable permutation, clause/literal reorder, phases",
+   "with_proof": false
+  },
+  {
+   "id": "P07_cadical195_pp_seed_permphase",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "configure": {
+    "seed": 1234567,
+    "phase": 0
+   },
+   "perm_seed": 2026122620,
+   "reorder_seed": 2026122621,
+   "phase_mode": "random_p0.35",
+   "phase_seed": 2026122622,
+   "note": "CaDiCaL195 seed + phase=0 default plus perm/reorder/random phases p+=0.35",
+   "with_proof": false
+  },
+  {
+   "id": "P08_cadical153_pp_default",
+   "solver": "cadical153",
+   "variant": "point_plane",
+   "note": "older CaDiCaL153 point+plane compact CNF defaults",
+   "with_proof": false
+  },
+  {
+   "id": "P09_glucose4_pp_rndperm",
+   "solver": "glucose4",
+   "variant": "point_plane",
+   "perm_seed": 2026122630,
+   "reorder_seed": 2026122631,
+   "phase_mode": "random50",
+   "phase_seed": 2026122632,
+   "note": "Glucose4 random perm/reorder/phases (set_phases random50)",
+   "with_proof": false
+  },
+  {
+   "id": "P10_cadical195_pp_allfalse",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "configure": {
+    "seed": 7654321
+   },
+   "perm_seed": 2026122640,
+   "reorder_seed": 2026122641,
+   "phase_mode": "all_false",
+   "note": "CaDiCaL195 seed + all-negative preferred phases + perm/reorder",
+   "with_proof": false
+  },
+  {
+   "id": "P11_glucose42_po_rndseed29",
+   "solver": "glucose42",
+   "variant": "point_only",
+   "configure": {
+    "rnd-seed": 29,
+    "rnd-freq": 0.08,
+    "rnd-pol": true,
+    "rnd-init-act": true
+   },
+   "perm_seed": 2026122650,
+   "reorder_seed": 2026122651,
+   "phase_mode": "random_p0.45",
+   "phase_seed": 2026122652,
+   "note": "Glucose4.2.1 random settings, point-only CNF, perm/reorder/phases",
+   "with_proof": false
+  },
+  {
+   "id": "P12_cadical300_pp_seed_permphase",
+   "solver": "cadical300",
+   "variant": "point_plane",
+   "configure": {
+    "seed": 424242,
+    "phase": 0
+   },
+   "perm_seed": 2026122660,
+   "reorder_seed": 2026122661,
+   "phase_mode": "random_p0.33",
+   "phase_seed": 2026122662,
+   "note": "CaDiCaL300 seed + phase=0 + perm/reorder/random phases p+=0.33",
+   "with_proof": false
+  },
+  {
+   "id": "P13_mergesat3_pp_rndperm",
+   "solver": "mergesat3",
+   "variant": "point_plane",
+   "perm_seed": 2026122670,
+   "reorder_seed": 2026122671,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122672,
+   "note": "MergeSat3 perm/reorder/random phases",
+   "with_proof": false
+  },
+  {
+   "id": "P14_lingeling_pp_rndperm",
+   "solver": "lingeling",
+   "variant": "point_plane",
+   "perm_seed": 2026122680,
+   "reorder_seed": 2026122681,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122682,
+   "note": "Lingeling perm/reorder/random phases",
+   "with_proof": false
+  },
+  {
+   "id": "P15_glucose4_po_rndperm",
+   "solver": "glucose4",
+   "variant": "point_only",
+   "perm_seed": 2026122690,
+   "reorder_seed": 2026122691,
+   "phase_mode": "random50",
+   "phase_seed": 2026122692,
+   "note": "Glucose4 point-only perm/reorder/random phases",
+   "with_proof": false
+  },
+  {
+   "id": "P16_maplechrono_po_default",
+   "solver": "maplechrono",
+   "variant": "point_only",
+   "note": "MapleChrono point-only defaults",
+   "with_proof": false
+  },
+  {
+   "id": "P17_cadical195_po_seed_permphase",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "configure": {
+    "seed": 314159,
+    "phase": 0
+   },
+   "perm_seed": 2026122700,
+   "reorder_seed": 2026122701,
+   "phase_mode": "random_p0.4",
+   "phase_seed": 2026122702,
+   "note": "CaDiCaL195 point-only seed + phase=0 + perm/reorder/random phases",
+   "with_proof": false
+  },
+  {
+   "id": "P18_minisat22_pp_rndperm",
+   "solver": "minisat22",
+   "variant": "point_plane",
+   "perm_seed": 2026122710,
+   "reorder_seed": 2026122711,
+   "phase_mode": "random50",
+   "phase_seed": 2026122712,
+   "note": "MiniSat22 point+plane random phases/perm/reorder",
+   "with_proof": false
+  },
+  {
+   "id": "P19_cadical195_pp_randomperm_only",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "perm_seed": 2026122720,
+   "reorder_seed": 2026122721,
+   "phase_mode": "none",
+   "note": "CaDiCaL195 defaults but permuted/reordered CNF (heuristic order diversity)",
+   "with_proof": false
+  },
+  {
+   "id": "P20_cadical195_pp_proof_default",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "with_proof": true,
+   "note": "CaDiCaL195 point+plane default WITH proof logging (certificate if UNSAT)"
+  },
+  {
+   "id": "P21_cadical195_cube_proof_spare",
+   "solver": "cadical195",
+   "variant": "point_only",
+   "with_proof": true,
+   "note": "reserve: point-only proof baseline (not launched in first wave)"
+  }
+ ]
+}

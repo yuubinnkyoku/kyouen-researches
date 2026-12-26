@@ -1,0 +1,18 @@
+{
+ "max_parallel_default": 1,
+ "jobs": [
+  {
+   "id": "sb2_cad195_pp_rnd3",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "perm_seed": 2026122650,
+   "reorder_seed": 2026122651,
+   "phase_mode": "random_p0.5",
+   "phase_seed": 2026122652,
+   "with_proof": false,
+   "note": "tenth worker: CaDiCaL195 point+plane + SB2, random variable permutation/clause+literal reorder/random preferred phases p+=0.5 (no configure)"
+  }
+ ]
+}

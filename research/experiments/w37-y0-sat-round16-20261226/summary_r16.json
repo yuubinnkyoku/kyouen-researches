@@ -1,0 +1,145 @@
+{
+ "wall_budget_s": 805.0,
+ "max_parallel": 8,
+ "n_jobs": 23,
+ "elapsed_s": 805.49,
+ "sat_found": null,
+ "finished": {
+  "sb2_cad300_pp_seeded": {
+   "status": "CRASH_NO_RESULT",
+   "rc": 3221226356,
+   "wall_s": 4.96
+  },
+  "sb2_cad195_pp_default": {
+   "status": "TIMEOUT",
+   "wall_s": 805.17,
+   "process_sample_at_timeout": {
+    "user_s": 564.7,
+    "kernel_s": 19.73,
+    "cpu_s": 584.43,
+    "rss_mb": 48.4,
+    "peak_rss_mb": 58.8
+   }
+  },
+  "sb3_cad195_pp_default": {
+   "status": "TIMEOUT",
+   "wall_s": 805.24,
+   "process_sample_at_timeout": {
+    "user_s": 560.59,
+    "kernel_s": 20.72,
+    "cpu_s": 581.31,
+    "rss_mb": 50.1,
+    "peak_rss_mb": 58.7
+   }
+  },
+  "sb2_cad300_pp_default": {
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "process_sample_at_timeout": {
+    "user_s": 547.34,
+    "kernel_s": 21.06,
+    "cpu_s": 568.4,
+    "rss_mb": 68.3,
+    "peak_rss_mb": 94.4
+   }
+  },
+  "sb2_cad195_po_default": {
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "process_sample_at_timeout": {
+    "user_s": 598.3,
+    "kernel_s": 18.83,
+    "cpu_s": 617.13,
+    "rss_mb": 50.2,
+    "peak_rss_mb": 56.3
+   }
+  },
+  "sb2_cad195_pp_seeded": {
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "process_sample_at_timeout": {
+    "user_s": 529.16,
+    "kernel_s": 23.08,
+    "cpu_s": 552.24,
+    "rss_mb": 51.2,
+    "peak_rss_mb": 57.2
+   }
+  },
+  "sb2_glucose42_pp_rnd": {
+   "status": "TIMEOUT",
+   "wall_s": 805.25,
+   "process_sample_at_timeout": {
+    "user_s": 578.09,
+    "kernel_s": 18.06,
+    "cpu_s": 596.15,
+    "rss_mb": 42.5,
+    "peak_rss_mb": 49.9
+   }
+  },
+  "sb2_maplechrono_pp_rnd": {
+   "status": "TIMEOUT",
+   "wall_s": 805.28,
+   "process_sample_at_timeout": {
+    "user_s": 546.55,
+    "kernel_s": 22.02,
+    "cpu_s": 568.57,
+    "rss_mb": 49.3,
+    "peak_rss_mb": 54.1
+   }
+  },
+  "cube195_p0_01": {
+   "status": "TIMEOUT",
+   "wall_s": 800.03,
+   "process_sample_at_timeout": {
+    "user_s": 575.97,
+    "kernel_s": 19.14,
+    "cpu_s": 595.11,
+    "rss_mb": 50.1,
+    "peak_rss_mb": 56.9
+   }
+  }
+ },
+ "killed_after_sat": {},
+ "queued_never_started": [
+  "cube195_p0_02",
+  "cube195_p0_03",
+  "cube195_p0_04",
+  "cube195_p0_05",
+  "cube195_p0_12",
+  "cube195_p0_13",
+  "cube195_p0_14",
+  "cube195_p0_15",
+  "cube195_p0_23",
+  "cube195_p0_24",
+  "cube195_p0_25",
+  "cube195_p0_34",
+  "cube195_p0_35",
+  "cube195_p0_45"
+ ],
+ "config_order": [
+  "sb2_cad195_pp_default",
+  "sb3_cad195_pp_default",
+  "sb2_cad300_pp_default",
+  "sb2_cad195_po_default",
+  "sb2_cad195_pp_seeded",
+  "sb2_glucose42_pp_rnd",
+  "sb2_maplechrono_pp_rnd",
+  "sb2_cad300_pp_seeded",
+  "cube195_p0_01",
+  "cube195_p0_02",
+  "cube195_p0_03",
+  "cube195_p0_04",
+  "cube195_p0_05",
+  "cube195_p0_12",
+  "cube195_p0_13",
+  "cube195_p0_14",
+  "cube195_p0_15",
+  "cube195_p0_23",
+  "cube195_p0_24",
+  "cube195_p0_25",
+  "cube195_p0_34",
+  "cube195_p0_35",
+  "cube195_p0_45"
+ ],
+ "verdict_note": "SAT only if VALID true and independently reverified from witnesses. UNSAT solver-reported unless proof verification present. TIMEOUT/CRASH are UNKNOWN."
+}

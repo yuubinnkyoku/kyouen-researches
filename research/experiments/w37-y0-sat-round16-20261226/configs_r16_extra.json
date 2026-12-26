@@ -1,0 +1,22 @@
+{
+ "max_parallel_default": 1,
+ "jobs": [
+  {
+   "id": "sb2_cad195_pp_seeded2",
+   "solver": "cadical195",
+   "variant": "point_plane",
+   "sb": true,
+   "sb_orbits": 2,
+   "configure": {
+    "seed": 424242,
+    "phase": 0
+   },
+   "perm_seed": 2026122640,
+   "reorder_seed": 2026122641,
+   "phase_mode": "random_p0.5",
+   "phase_seed": 2026122642,
+   "with_proof": false,
+   "note": "replacement ninth worker for crashed sb2_cad300_pp_seeded: independent CaDiCaL195 point+plane + SB2 random permutation/reorder/phases"
+  }
+ ]
+}

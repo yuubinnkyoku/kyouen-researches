@@ -1,0 +1,26 @@
+{
+ "model": "independent_cnf_v1",
+ "a": 16,
+ "n2": 1,
+ "rep": [
+  2,
+  3
+ ],
+ "solver": "cadical153",
+ "status": "UNSAT",
+ "wall_s": 0.039,
+ "encode_s": 0.013,
+ "solve_s": 0.026,
+ "cnf_vars": 539,
+ "cnf_clauses": 4732,
+ "solver_stats": {
+  "restarts": 12,
+  "conflicts": 156,
+  "decisions": 303,
+  "propagations": 6027
+ },
+ "timestamp": "2026-12-26 19:34:18",
+ "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n1_rep23_cadical153.drat",
+ "proof_bytes": 6721,
+ "proof_lines": 347
+}

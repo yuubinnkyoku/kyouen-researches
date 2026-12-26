@@ -74,6 +74,12 @@ artifacts:
 - path: research/experiments/w37-y0-sat-long-round15-20261226/REPORT.md
   role: source
   note: "固定Y0残差の点+平面CNF監査、cube分割、ポートフォリオ、hard cutoff記録と限界"
+- path: research/experiments/w37-y0-sat-round16-20261226/final_summary.json
+  role: log
+  note: "round16 Stab(Y0) order16対称性破砕付きSAT portfolio: wall805s,10 running TIMEOUT/UNKNOWN,1 crash,14 not_started,SAT0/UNSAT0/witness0"
+- path: research/experiments/w37-y0-sat-round16-20261226/REPORT.md
+  role: source
+  note: "Stab(Y0)16元の抽出・semiregular性、lex-min symmetry breaking監査、portfolio結果、fixed-Y0 UNKNOWNの限界"
 scope: "round14の有限pool/all-pair/triple-parity全数負と他symmetry solver status。trade適用・triple parityは指定集合の全数。other-sym solver INFEASIBLEは独立DRAT証明未確認、R order2はUNKNOWN。固定Y0 SATは10分timeoutのみ。新/asymmetric2cover・固定Y0非存在の一般証明ではない。"
 evidence: |
   **(1) 282,813大tradeのpool1621適用は全件端点往復のみ**
@@ -158,6 +164,16 @@ evidence: |
   MapleChrono等）計22実workerを615秒並列稼働。0 SAT・0 UNSAT・witness0・
   proof0、22/22 hard cutoff timeout（残14 configs未起動）。したがって有界
   UNKNOWNのまま。tracked `w37-y0-sat-long-round15-20261226/summary_r15.json`。
+  **round16追記**: tracked GSp軌道ヒストグラムから `Stab_GSp(Y0)` の明示16元を
+  抽出・監査（位数分布{1:1,2:9,4:2,8:4}、Y0を集合として保存）。点在400上
+  25 orbits全てsize16のsemiregular作用で点stabilizerは自明、free-line orbitsは
+  size16が16・size8が5・size4が1。任意解のG軌道16個から32bit lex-min代表を
+  取るexact symmetry breaking（480aux vars/2820節）を監査し、full-instance
+  SB付きarms＋plain cube計最大10同時実行を805秒（総CPU5,691秒）。結果
+  **SAT0・UNSAT0・witness0・proof0**、10 running TIMEOUT=UNKNOWN、
+  cad300 seeded1件は4.96秒でcrash(no result)、14 not started。固定Y0は
+  依然bounded UNKNOWNで非存在証明ではない。tracked
+  `w37-y0-sat-round16-20261226/final_summary.json`。
 ---
 
 ## 要約

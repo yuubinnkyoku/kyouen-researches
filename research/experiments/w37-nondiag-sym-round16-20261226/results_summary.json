@@ -1,0 +1,633 @@
+{
+ "task": "task-71",
+ "verdict": "no_new_witness_no_new_profile",
+ "tracked_edits": false,
+ "commits": false,
+ "inner_Sp": {
+  "order5": {
+   "classes": 1,
+   "note": "linear order 5 or 10 lifts projectively identical; one partition",
+   "runs": {
+    "order5_reg_irred": {
+     "partition_id": "73e825f8053525b3",
+     "orbit_sizes": {
+      "5": 80
+     },
+     "fixed_lines": 0,
+     "fixed_points": 0,
+     "matrix": [
+      [
+       0,
+       0,
+       0,
+       6
+      ],
+      [
+       1,
+       0,
+       0,
+       6
+      ],
+      [
+       0,
+       1,
+       6,
+       6
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     "linear_order": 5,
+     "projective_order": 5,
+     "cpsat": {
+      "status": "INFEASIBLE",
+      "elapsed": 0.059,
+      "conflict_count": 228,
+      "branches": 732
+     },
+     "highs": {
+      "scipy_status": 2,
+      "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "elapsed_s": 1.327
+     }
+    }
+   }
+  },
+  "order7": {
+   "classes": 4,
+   "note": "[2,1,1], [2,2] square det, [2,2] nonsquare det, [4]; [3,1] does not occur in Sp(4,7)",
+   "runs": {
+    "u7_211_transvection": {
+     "partition_id": "e2028b33826131c3",
+     "orbit_sizes": {
+      "1": 8,
+      "7": 56
+     },
+     "fixed_lines": 8,
+     "fixed_points": 57,
+     "matrix": [
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "linear_order": 7,
+     "projective_order": 7,
+     "cpsat": {
+      "status": "INFEASIBLE",
+      "elapsed": 0.002,
+      "conflict_count": 0,
+      "branches": 0
+     },
+     "highs": {
+      "scipy_status": 2,
+      "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "elapsed_s": 0.006
+     }
+    },
+    "u7_22_square_det": {
+     "partition_id": "d8b0c43069c57a8f",
+     "orbit_sizes": {
+      "1": 1,
+      "7": 57
+     },
+     "fixed_lines": 1,
+     "fixed_points": 8,
+     "matrix": [
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       1
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "linear_order": 7,
+     "projective_order": 7,
+     "cpsat": {
+      "status": "INFEASIBLE",
+      "elapsed": 0.002,
+      "conflict_count": 0,
+      "branches": 0
+     },
+     "highs": {
+      "scipy_status": 2,
+      "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "elapsed_s": 0.008
+     }
+    },
+    "u7_22_nonsquare_det": {
+     "partition_id": "00407647ccfdea88",
+     "orbit_sizes": {
+      "1": 15,
+      "7": 55
+     },
+     "fixed_lines": 15,
+     "fixed_points": 8,
+     "matrix": [
+      [
+       1,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0,
+       3
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ],
+     "linear_order": 7,
+     "projective_order": 7,
+     "cpsat": {
+      "status": "INFEASIBLE",
+      "elapsed": 0.002,
+      "conflict_count": 0,
+      "branches": 0
+     },
+     "highs": {
+      "scipy_status": 2,
+      "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "elapsed_s": 0.01
+     }
+    },
+    "u7_4_regular": {
+     "partition_id": "79e796c7c3670cdc",
+     "orbit_sizes": {
+      "1": 1,
+      "7": 57
+     },
+     "fixed_lines": 1,
+     "fixed_points": 1,
+     "matrix": [
+      [
+       0,
+       6,
+       0,
+       0
+      ],
+      [
+       1,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       6,
+       2,
+       6
+      ],
+      [
+       0,
+       0,
+       1,
+       0
+      ]
+     ],
+     "linear_order": 7,
+     "projective_order": 7,
+     "cpsat": {
+      "status": "INFEASIBLE",
+      "elapsed": 0.001,
+      "conflict_count": 0,
+      "branches": 0
+     },
+     "highs": {
+      "scipy_status": 2,
+      "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+      "elapsed_s": 0.006
+     }
+    }
+   }
+  }
+ },
+ "outer_PGSp_involutions": {
+  "types": [
+   "split",
+   "nonsplit"
+  ],
+  "note": "two projective classes; split g0=diag(1,1,6,6), M1=2g0, M2 conjugate; nonsplit M3=diag(A,A), A=[[1,3],[3,6]]",
+  "runs": {
+   "outer2_split_diag_2255": {
+    "partition_id": "7939f0a9700eaddd",
+    "orbit_sizes": {
+     "1": 10,
+     "2": 195
+    },
+    "fixed_lines": 10,
+    "fixed_points": 16,
+    "matrix": [
+     [
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      2,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      5
+     ]
+    ],
+    "multiplier": 3,
+    "linear_order": 6,
+    "projective_order": 2,
+    "type": "split",
+    "cpsat_generic_20s": {
+     "name": "outer2_split_diag_2255",
+     "partition_id": "7939f0a9700eaddd",
+     "n_orbits": 205,
+     "orbit_sizes": {
+      "1": 10,
+      "2": 195
+     },
+     "matrix": [
+      [
+       2,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       5,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       5
+      ]
+     ],
+     "linear_order": 6,
+     "projective_order": 2,
+     "proj_power_scalar": 4,
+     "fixed_lines": 10,
+     "fixed_points": 16,
+     "status": "UNKNOWN",
+     "elapsed": 20.2,
+     "n_solutions_returned": 0,
+     "objective": null,
+     "objective_bound": null,
+     "conflict_count": 0,
+     "branches": 550,
+     "wall_s": 31.85,
+     "witnesses": []
+    },
+    "cpsat_reduced": {
+     "status": "INFEASIBLE",
+     "elapsed": 95.091,
+     "conflict_count": 404061,
+     "branches": 903424
+    },
+    "highs_full_400eq": {
+     "scipy_status": 1,
+     "scipy_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+     "elapsed_s": 180.024
+    }
+   },
+   "outer2_split_diag_2552": {
+    "partition_id": "62003c93b241d62a",
+    "orbit_sizes": {
+     "1": 10,
+     "2": 195
+    },
+    "fixed_lines": 10,
+    "fixed_points": 16,
+    "matrix": [
+     [
+      2,
+      0,
+      0,
+      0
+     ],
+     [
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      5,
+      0
+     ],
+     [
+      0,
+      0,
+      0,
+      2
+     ]
+    ],
+    "multiplier": 3,
+    "linear_order": 6,
+    "projective_order": 2,
+    "type": "split",
+    "cpsat_generic_20s": {
+     "name": "outer2_split_diag_2552",
+     "partition_id": "62003c93b241d62a",
+     "n_orbits": 205,
+     "orbit_sizes": {
+      "1": 10,
+      "2": 195
+     },
+     "matrix": [
+      [
+       2,
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       5,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       5,
+       0
+      ],
+      [
+       0,
+       0,
+       0,
+       2
+      ]
+     ],
+     "linear_order": 6,
+     "projective_order": 2,
+     "proj_power_scalar": 4,
+     "fixed_lines": 10,
+     "fixed_points": 16,
+     "status": "UNKNOWN",
+     "elapsed": 20.308,
+     "n_solutions_returned": 0,
+     "objective": null,
+     "objective_bound": null,
+     "conflict_count": 1205,
+     "branches": 61128,
+     "wall_s": 20.386,
+     "witnesses": []
+    },
+    "cpsat_reduced": {
+     "status": "INFEASIBLE",
+     "elapsed": 122.584,
+     "conflict_count": 494454,
+     "branches": 1159989
+    },
+    "highs_full_400eq": {
+     "scipy_status": 1,
+     "scipy_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+     "elapsed_s": 180.049
+    }
+   },
+   "outer2_nonsplit_diag_AA": {
+    "partition_id": "6a9d23e0716f8cd6",
+    "orbit_sizes": {
+     "1": 50,
+     "2": 175
+    },
+    "fixed_lines": 50,
+    "fixed_points": 0,
+    "matrix": [
+     [
+      1,
+      3,
+      0,
+      0
+     ],
+     [
+      3,
+      6,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      1,
+      3
+     ],
+     [
+      0,
+      0,
+      3,
+      6
+     ]
+    ],
+    "multiplier": 3,
+    "linear_order": 12,
+    "projective_order": 2,
+    "type": "nonsplit",
+    "cpsat_generic_20s": {
+     "name": "outer2_nonsplit_diag_AA",
+     "partition_id": "6a9d23e0716f8cd6",
+     "n_orbits": 225,
+     "orbit_sizes": {
+      "1": 50,
+      "2": 175
+     },
+     "matrix": [
+      [
+       1,
+       3,
+       0,
+       0
+      ],
+      [
+       3,
+       6,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       1,
+       3
+      ],
+      [
+       0,
+       0,
+       3,
+       6
+      ]
+     ],
+     "linear_order": 12,
+     "projective_order": 2,
+     "proj_power_scalar": 3,
+     "fixed_lines": 50,
+     "fixed_points": 0,
+     "status": "UNKNOWN",
+     "elapsed": 20.124,
+     "n_solutions_returned": 0,
+     "objective": null,
+     "objective_bound": null,
+     "conflict_count": 1451,
+     "branches": 94353,
+     "wall_s": 20.212,
+     "witnesses": []
+    },
+    "cpsat_reduced": {
+     "status": "UNKNOWN",
+     "elapsed": 150.193,
+     "conflict_count": 821208,
+     "branches": 2339297
+    },
+    "highs_full_400eq": {
+     "scipy_status": 1,
+     "scipy_message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+     "elapsed_s": 180.053
+    }
+   }
+  }
+ },
+ "random_sampling": {
+  "total_samples": 17000,
+  "order5_hits": 441,
+  "order7_hits": 2538,
+  "order5_classes": {
+   "[5, [[5, 80]], 0, 0]": 125,
+   "[10, [[5, 80]], 0, 0]": 154
+  },
+  "order7_classes_merged": {
+   "[[2, 2], 1, [[1, 1], [7, 57]], 1, 8]": 133,
+   "[[4], 1, [[1, 1], [7, 57]], 1, 1]": 506,
+   "[[2, 2], 1, [[1, 15], [7, 55]], 15, 8]": 158,
+   "[[4], 6, [[1, 1], [7, 57]], 1, 1]": 219,
+   "[[2, 1, 1], 1, [[1, 8], [7, 56]], 8, 57]": 1519,
+   "[[2, 2], 6, [[1, 1], [7, 57]], 1, 8]": 2,
+   "[[2, 2], 6, [[1, 15], [7, 55]], 15, 8]": 1
+  }
+ },
+ "sanity_baseline": {
+  "matrix": [
+   [
+    0,
+    0,
+    6,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    6
+   ],
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0
+   ]
+  ],
+  "linear_order": 4,
+  "projective_order": 2,
+  "scalar": 6,
+  "n_orbits": 204,
+  "orbit_sizes": {
+   "1": 8,
+   "2": 196
+  },
+  "cpsat": {
+   "status": "OPTIMAL",
+   "elapsed": 2.024,
+   "n_solutions_returned": 1
+  },
+  "witness": {
+   "valid_2cover": true,
+   "loads_hist": {
+    "2": 400
+   },
+   "profile_label": "Y0_type",
+   "overlapY0": 23,
+   "sha256_csv": "edd96e2129e3d0874482b1827f912377129794412fc475eb6b2217c855e5f338"
+  }
+ }
+}

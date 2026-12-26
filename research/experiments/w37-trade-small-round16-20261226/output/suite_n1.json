@@ -1,0 +1,384 @@
+{
+ "suite": "n1",
+ "n2": [
+  1
+ ],
+ "reps": [
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   4,
+   6
+  ]
+ ],
+ "workers": 4,
+ "internal_s": 30.0,
+ "seed": 1,
+ "wall_s": 11.656,
+ "rows": [
+  {
+   "tag": "a16_n1_rep23_n1",
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "seed": 1,
+   "workers": 4,
+   "internal_s": 30.0,
+   "ext_timeout": 45.0,
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\compact_model.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,3",
+     "--workers",
+     "4",
+     "--seconds",
+     "30.0",
+     "--seed",
+     "1",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\a16_n1_rep23_n1.json",
+     "--log"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 23012,
+    "returncode": 0,
+    "elapsed_s": 6.092,
+    "peak_rss_tree_mb": 86.04,
+    "rss_cap_mb": 3072,
+    "external_timeout_s": 45.0,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep23_n1.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep23_n1.stderr",
+    "timestamp": "2026-12-26 19:26:02"
+   },
+   "result": {
+    "model": "compact_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     3
+    ],
+    "workers": 4,
+    "internal_limit_s": 30.0,
+    "seed": 1,
+    "status": "INFEASIBLE",
+    "wall_s": 0.063,
+    "solve_s": 0.041,
+    "conflicts": 0,
+    "branches": 0,
+    "deterministic_time": 0.0,
+    "timestamp": "2026-12-26 19:26:01",
+    "structural_stats": {
+     "Pc": 98,
+     "Nc": 98,
+     "rpoints": 14,
+     "apoints": 14,
+     "nonfixed": 343,
+     "uncovered": 28
+    }
+   }
+  },
+  {
+   "tag": "a16_n1_rep24_n1",
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "seed": 1,
+   "workers": 4,
+   "internal_s": 30.0,
+   "ext_timeout": 45.0,
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\compact_model.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,4",
+     "--workers",
+     "4",
+     "--seconds",
+     "30.0",
+     "--seed",
+     "1",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\a16_n1_rep24_n1.json",
+     "--log"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 15528,
+    "returncode": 0,
+    "elapsed_s": 6.214,
+    "peak_rss_tree_mb": 86.28,
+    "rss_cap_mb": 3072,
+    "external_timeout_s": 45.0,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep24_n1.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep24_n1.stderr",
+    "timestamp": "2026-12-26 19:26:02"
+   },
+   "result": {
+    "model": "compact_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     4
+    ],
+    "workers": 4,
+    "internal_limit_s": 30.0,
+    "seed": 1,
+    "status": "INFEASIBLE",
+    "wall_s": 0.074,
+    "solve_s": 0.049,
+    "conflicts": 0,
+    "branches": 0,
+    "deterministic_time": 0.0,
+    "timestamp": "2026-12-26 19:26:01",
+    "structural_stats": {
+     "Pc": 98,
+     "Nc": 98,
+     "rpoints": 14,
+     "apoints": 14,
+     "nonfixed": 343,
+     "uncovered": 28
+    }
+   }
+  },
+  {
+   "tag": "a16_n1_rep26_n1",
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "seed": 1,
+   "workers": 4,
+   "internal_s": 30.0,
+   "ext_timeout": 45.0,
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\compact_model.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,6",
+     "--workers",
+     "4",
+     "--seconds",
+     "30.0",
+     "--seed",
+     "1",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\a16_n1_rep26_n1.json",
+     "--log"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 18816,
+    "returncode": 0,
+    "elapsed_s": 6.29,
+    "peak_rss_tree_mb": 86.12,
+    "rss_cap_mb": 3072,
+    "external_timeout_s": 45.0,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep26_n1.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep26_n1.stderr",
+    "timestamp": "2026-12-26 19:26:02"
+   },
+   "result": {
+    "model": "compact_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     6
+    ],
+    "workers": 4,
+    "internal_limit_s": 30.0,
+    "seed": 1,
+    "status": "INFEASIBLE",
+    "wall_s": 0.068,
+    "solve_s": 0.041,
+    "conflicts": 0,
+    "branches": 0,
+    "deterministic_time": 0.0,
+    "timestamp": "2026-12-26 19:26:02",
+    "structural_stats": {
+     "Pc": 98,
+     "Nc": 98,
+     "rpoints": 14,
+     "apoints": 14,
+     "nonfixed": 343,
+     "uncovered": 28
+    }
+   }
+  },
+  {
+   "tag": "a16_n1_rep27_n1",
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "seed": 1,
+   "workers": 4,
+   "internal_s": 30.0,
+   "ext_timeout": 45.0,
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\compact_model.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,7",
+     "--workers",
+     "4",
+     "--seconds",
+     "30.0",
+     "--seed",
+     "1",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\a16_n1_rep27_n1.json",
+     "--log"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 32272,
+    "returncode": 0,
+    "elapsed_s": 5.779,
+    "peak_rss_tree_mb": 84.9,
+    "rss_cap_mb": 3072,
+    "external_timeout_s": 45.0,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep27_n1.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep27_n1.stderr",
+    "timestamp": "2026-12-26 19:26:01"
+   },
+   "result": {
+    "model": "compact_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     7
+    ],
+    "workers": 4,
+    "internal_limit_s": 30.0,
+    "seed": 1,
+    "status": "INFEASIBLE",
+    "wall_s": 0.065,
+    "solve_s": 0.04,
+    "conflicts": 0,
+    "branches": 0,
+    "deterministic_time": 0.0,
+    "timestamp": "2026-12-26 19:26:01",
+    "structural_stats": {
+     "Pc": 98,
+     "Nc": 98,
+     "rpoints": 14,
+     "apoints": 14,
+     "nonfixed": 343,
+     "uncovered": 28
+    }
+   }
+  },
+  {
+   "tag": "a16_n1_rep46_n1",
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "seed": 1,
+   "workers": 4,
+   "internal_s": 30.0,
+   "ext_timeout": 45.0,
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\compact_model.py",
+     "--n2",
+     "1",
+     "--rep",
+     "4,6",
+     "--workers",
+     "4",
+     "--seconds",
+     "30.0",
+     "--seed",
+     "1",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\a16_n1_rep46_n1.json",
+     "--log"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 19828,
+    "returncode": 0,
+    "elapsed_s": 5.814,
+    "peak_rss_tree_mb": 85.1,
+    "rss_cap_mb": 3072,
+    "external_timeout_s": 45.0,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep46_n1.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\a16_n1_rep46_n1.stderr",
+    "timestamp": "2026-12-26 19:26:07"
+   },
+   "result": {
+    "model": "compact_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     4,
+     6
+    ],
+    "workers": 4,
+    "internal_limit_s": 30.0,
+    "seed": 1,
+    "status": "INFEASIBLE",
+    "wall_s": 0.063,
+    "solve_s": 0.039,
+    "conflicts": 0,
+    "branches": 0,
+    "deterministic_time": 0.0,
+    "timestamp": "2026-12-26 19:26:07",
+    "structural_stats": {
+     "Pc": 98,
+     "Nc": 98,
+     "rpoints": 14,
+     "apoints": 14,
+     "nonfixed": 343,
+     "uncovered": 28
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "tag": "highs_classes",
+ "solver": "SciPy 1.18 milp / HiGHS 1.12.0",
+ "time_limit_s": 120.0,
+ "runs": {
+  "order5_reg_irred": {
+   "name": "order5_reg_irred",
+   "partition_id": "73e825f8053525b3",
+   "n_orbits": 80,
+   "orbit_sizes": {
+    "5": 80
+   },
+   "matrix": [
+    [
+     0,
+     0,
+     0,
+     6
+    ],
+    [
+     1,
+     0,
+     0,
+     6
+    ],
+    [
+     0,
+     1,
+     6,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "linear_order": 5,
+   "projective_order": 5,
+   "fixed_lines": 0,
+   "fixed_points": 0,
+   "scipy_status": 2,
+   "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "elapsed_s": 1.327,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "order5_reg_irred_neg_lift": {
+   "name": "order5_reg_irred_neg_lift",
+   "partition_id": "73e825f8053525b3",
+   "n_orbits": 80,
+   "orbit_sizes": {
+    "5": 80
+   },
+   "matrix": [
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     6,
+     0,
+     0,
+     1
+    ],
+    [
+     0,
+     6,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     6,
+     0
+    ]
+   ],
+   "linear_order": 10,
+   "projective_order": 5,
+   "fixed_lines": 0,
+   "fixed_points": 0,
+   "scipy_status": 2,
+   "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "elapsed_s": 1.37,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "u7_211_transvection": {
+   "name": "u7_211_transvection",
+   "partition_id": "e2028b33826131c3",
+   "n_orbits": 64,
+   "orbit_sizes": {
+    "1": 8,
+    "7": 56
+   },
+   "matrix": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "fixed_lines": 8,
+   "fixed_points": 57,
+   "allowed_fixed_line_counts_if_pgroup": [
+    2
+   ],
+   "scipy_status": 2,
+   "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "elapsed_s": 0.006,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "u7_22_square_det": {
+   "name": "u7_22_square_det",
+   "partition_id": "d8b0c43069c57a8f",
+   "n_orbits": 58,
+   "orbit_sizes": {
+    "1": 1,
+    "7": 57
+   },
+   "matrix": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "fixed_lines": 1,
+   "fixed_points": 8,
+   "allowed_fixed_line_counts_if_pgroup": [],
+   "elementary_obstruction": "all nonfixed line orbits have size 7; sum sizes=100 requires selected fixed lines f = 100 mod 7 = 2 mod 7, but only 1 fixed lines exist (f<= 1); impossible",
+   "scipy_status": 2,
+   "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "elapsed_s": 0.008,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "u7_22_nonsquare_det": {
+   "name": "u7_22_nonsquare_det",
+   "partition_id": "00407647ccfdea88",
+   "n_orbits": 70,
+   "orbit_sizes": {
+    "1": 15,
+    "7": 55
+   },
+   "matrix": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "fixed_lines": 15,
+   "fixed_points": 8,
+   "allowed_fixed_line_counts_if_pgroup": [
+    2,
+    9
+   ],
+   "scipy_status": 2,
+   "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "elapsed_s": 0.01,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  },
+  "u7_4_regular": {
+   "name": "u7_4_regular",
+   "partition_id": "79e796c7c3670cdc",
+   "n_orbits": 58,
+   "orbit_sizes": {
+    "1": 1,
+    "7": 57
+   },
+   "matrix": [
+    [
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     2,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "fixed_lines": 1,
+   "fixed_points": 1,
+   "allowed_fixed_line_counts_if_pgroup": [],
+   "elementary_obstruction": "all nonfixed line orbits have size 7; sum sizes=100 requires selected fixed lines f = 100 mod 7 = 2 mod 7, but only 1 fixed lines exist (f<= 1); impossible",
+   "scipy_status": 2,
+   "scipy_message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+   "elapsed_s": 0.006,
+   "mip_node_count": null,
+   "mip_dual_bound": null,
+   "mip_gap": null,
+   "fun": null,
+   "witnesses": []
+  }
+ }
+}

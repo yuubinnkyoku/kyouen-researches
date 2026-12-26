@@ -1,0 +1,621 @@
+{
+ "scope": "W(3,7) a=16 nonpartial trades, n2=1..3, all five symmetric orbit reps",
+ "cpsat": [
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.063,
+   "solve_s": 0.041,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.074,
+   "solve_s": 0.049,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.068,
+   "solve_s": 0.041,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.065,
+   "solve_s": 0.04,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.063,
+   "solve_s": 0.039,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.125,
+   "solve_s": 0.08,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.109,
+   "solve_s": 0.065,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.123,
+   "solve_s": 0.086,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.158,
+   "solve_s": 0.115,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 2,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.126,
+   "solve_s": 0.077,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.156,
+   "solve_s": 0.109,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.14,
+   "solve_s": 0.101,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.109,
+   "solve_s": 0.066,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.1,
+   "solve_s": 0.059,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  },
+  {
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "wall_s": 0.095,
+   "solve_s": 0.06,
+   "conflicts": 0,
+   "branches": 0,
+   "workers": 4
+  }
+ ],
+ "independent_cnf": {
+  "cadical153": [
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     3
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.039,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": 6721,
+    "proof_lines": 347
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     4
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.034,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": 5724,
+    "proof_lines": 272
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.028,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": 4512,
+    "proof_lines": 236
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     7
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.03,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": 4522,
+    "proof_lines": 274
+   },
+   {
+    "n2": 1,
+    "rep": [
+     4,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": 3443,
+    "proof_lines": 192
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     3
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.055,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": 36888,
+    "proof_lines": 1992
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     4
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.051,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": 35461,
+    "proof_lines": 1470
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.143,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": 55566,
+    "proof_lines": 2710
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     7
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.041,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": 11767,
+    "proof_lines": 615
+   },
+   {
+    "n2": 2,
+    "rep": [
+     4,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.073,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": 38025,
+    "proof_lines": 1762
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     3
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.078,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": 47076,
+    "proof_lines": 2614
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     4
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.058,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": 9702,
+    "proof_lines": 607
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.056,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": 28242,
+    "proof_lines": 1579
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     7
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.056,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": 29763,
+    "proof_lines": 1794
+   },
+   {
+    "n2": 3,
+    "rep": [
+     4,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.053,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": 19795,
+    "proof_lines": 1079
+   }
+  ],
+  "glucose4": [
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     3
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.014,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     4
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.013,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.013,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 1,
+    "rep": [
+     2,
+     7
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.012,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 1,
+    "rep": [
+     4,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.015,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     3
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.036,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     4
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 2,
+    "rep": [
+     2,
+     7
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.023,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 2,
+    "rep": [
+     4,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.023,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     3
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.024,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     4
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.021,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.024,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 3,
+    "rep": [
+     2,
+     7
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": null,
+    "proof_lines": null
+   },
+   {
+    "n2": 3,
+    "rep": [
+     4,
+     6
+    ],
+    "status": "UNSAT",
+    "wall_s": 0.028,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "proof_bytes": null,
+    "proof_lines": null
+   }
+  ]
+ },
+ "proofs": {
+  "count": 15,
+  "total_bytes": 337207,
+  "min_bytes": 3443,
+  "max_bytes": 55566,
+  "independently_checked_with_drat_trim": false
+ },
+ "guard_selftest": {
+  "elapsed_s": 2.405,
+  "termination_reason": "external_timeout",
+  "externally_killed": true,
+  "returncode": 1,
+  "pid": 28212,
+  "rss_after_kill_mb": 0.0,
+  "pass_external_kill": true
+ },
+ "symmetry": {
+  "points": 400,
+  "lines": 400,
+  "flags": 3200,
+  "ordered_A_pair": 22400,
+  "local_config": 336000
+ },
+ "all_cp_unsat": true,
+ "all_sat_unsat": true
+}

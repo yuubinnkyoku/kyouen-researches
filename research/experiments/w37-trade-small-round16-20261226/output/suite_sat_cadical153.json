@@ -1,0 +1,943 @@
+{
+ "solvers": [
+  "cadical153"
+ ],
+ "n2": [
+  1,
+  2,
+  3
+ ],
+ "wall_s": 16.81,
+ "rows": [
+  {
+   "tag": "sat_a16_n1_rep23_cadical153",
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,3",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep23_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 9664,
+    "returncode": 0,
+    "elapsed_s": 8.203,
+    "peak_rss_tree_mb": 27.74,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep23_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep23_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     3
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.039,
+    "encode_s": 0.013,
+    "solve_s": 0.026,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 12,
+     "conflicts": 156,
+     "decisions": 303,
+     "propagations": 6027
+    },
+    "timestamp": "2026-12-26 19:34:18",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n1_rep23_cadical153.drat",
+    "proof_bytes": 6721,
+    "proof_lines": 347
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep24_cadical153",
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,4",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep24_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 13536,
+    "returncode": 0,
+    "elapsed_s": 8.776,
+    "peak_rss_tree_mb": 28.36,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep24_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep24_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     4
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.034,
+    "encode_s": 0.009,
+    "solve_s": 0.026,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 9,
+     "conflicts": 135,
+     "decisions": 231,
+     "propagations": 4214
+    },
+    "timestamp": "2026-12-26 19:34:19",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n1_rep24_cadical153.drat",
+    "proof_bytes": 5724,
+    "proof_lines": 272
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep26_cadical153",
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,6",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep26_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 9660,
+    "returncode": 0,
+    "elapsed_s": 7.106,
+    "peak_rss_tree_mb": 28.39,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep26_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep26_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:17"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     6
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.028,
+    "encode_s": 0.007,
+    "solve_s": 0.021,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 9,
+     "conflicts": 119,
+     "decisions": 210,
+     "propagations": 3696
+    },
+    "timestamp": "2026-12-26 19:34:17",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n1_rep26_cadical153.drat",
+    "proof_bytes": 4512,
+    "proof_lines": 236
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep27_cadical153",
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "2,7",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep27_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 29288,
+    "returncode": 0,
+    "elapsed_s": 9.192,
+    "peak_rss_tree_mb": 27.53,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep27_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep27_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:20"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     2,
+     7
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.03,
+    "encode_s": 0.007,
+    "solve_s": 0.024,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 10,
+     "conflicts": 111,
+     "decisions": 180,
+     "propagations": 4231
+    },
+    "timestamp": "2026-12-26 19:34:19",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n1_rep27_cadical153.drat",
+    "proof_bytes": 4522,
+    "proof_lines": 274
+   }
+  },
+  {
+   "tag": "sat_a16_n1_rep46_cadical153",
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "1",
+     "--rep",
+     "4,6",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n1_rep46_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 30640,
+    "returncode": 0,
+    "elapsed_s": 6.596,
+    "peak_rss_tree_mb": 27.44,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep46_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n1_rep46_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:17"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 1,
+    "rep": [
+     4,
+     6
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.026,
+    "encode_s": 0.007,
+    "solve_s": 0.019,
+    "cnf_vars": 539,
+    "cnf_clauses": 4732,
+    "solver_stats": {
+     "restarts": 4,
+     "conflicts": 85,
+     "decisions": 105,
+     "propagations": 3448
+    },
+    "timestamp": "2026-12-26 19:34:17",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n1_rep46_cadical153.drat",
+    "proof_bytes": 3443,
+    "proof_lines": 192
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep23_cadical153",
+   "n2": 2,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,3",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep23_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 27440,
+    "returncode": 0,
+    "elapsed_s": 9.033,
+    "peak_rss_tree_mb": 25.3,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep23_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep23_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:19"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     3
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.055,
+    "encode_s": 0.011,
+    "solve_s": 0.044,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 8,
+     "conflicts": 330,
+     "decisions": 2020,
+     "propagations": 25950
+    },
+    "timestamp": "2026-12-26 19:34:19",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n2_rep23_cadical153.drat",
+    "proof_bytes": 36888,
+    "proof_lines": 1992
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep24_cadical153",
+   "n2": 2,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,4",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep24_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 19228,
+    "returncode": 0,
+    "elapsed_s": 6.301,
+    "peak_rss_tree_mb": 26.71,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep24_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep24_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:17"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     4
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.051,
+    "encode_s": 0.011,
+    "solve_s": 0.04,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 9,
+     "conflicts": 351,
+     "decisions": 1476,
+     "propagations": 25364
+    },
+    "timestamp": "2026-12-26 19:34:16",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n2_rep24_cadical153.drat",
+    "proof_bytes": 35461,
+    "proof_lines": 1470
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep26_cadical153",
+   "n2": 2,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,6",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep26_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 31480,
+    "returncode": 0,
+    "elapsed_s": 6.129,
+    "peak_rss_tree_mb": 26.95,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep26_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep26_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:16"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     6
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.143,
+    "encode_s": 0.011,
+    "solve_s": 0.133,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 6,
+     "conflicts": 343,
+     "decisions": 1149,
+     "propagations": 25901
+    },
+    "timestamp": "2026-12-26 19:34:16",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n2_rep26_cadical153.drat",
+    "proof_bytes": 55566,
+    "proof_lines": 2710
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep27_cadical153",
+   "n2": 2,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "2,7",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep27_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 35396,
+    "returncode": 0,
+    "elapsed_s": 7.793,
+    "peak_rss_tree_mb": 26.63,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep27_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep27_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     2,
+     7
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.041,
+    "encode_s": 0.011,
+    "solve_s": 0.03,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 9,
+     "conflicts": 297,
+     "decisions": 689,
+     "propagations": 21452
+    },
+    "timestamp": "2026-12-26 19:34:24",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n2_rep27_cadical153.drat",
+    "proof_bytes": 11767,
+    "proof_lines": 615
+   }
+  },
+  {
+   "tag": "sat_a16_n2_rep46_cadical153",
+   "n2": 2,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "2",
+     "--rep",
+     "4,6",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n2_rep46_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 22920,
+    "returncode": 0,
+    "elapsed_s": 7.632,
+    "peak_rss_tree_mb": 24.43,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep46_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n2_rep46_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:24"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 2,
+    "rep": [
+     4,
+     6
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.073,
+    "encode_s": 0.011,
+    "solve_s": 0.062,
+    "cnf_vars": 881,
+    "cnf_clauses": 10217,
+    "solver_stats": {
+     "restarts": 7,
+     "conflicts": 363,
+     "decisions": 1009,
+     "propagations": 27300
+    },
+    "timestamp": "2026-12-26 19:34:24",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n2_rep46_cadical153.drat",
+    "proof_bytes": 38025,
+    "proof_lines": 1762
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep23_cadical153",
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,3",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep23_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 37144,
+    "returncode": 0,
+    "elapsed_s": 8.57,
+    "peak_rss_tree_mb": 26.64,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep23_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep23_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:26"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     3
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.078,
+    "encode_s": 0.021,
+    "solve_s": 0.057,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 37,
+     "conflicts": 333,
+     "decisions": 1172,
+     "propagations": 29460
+    },
+    "timestamp": "2026-12-26 19:34:25",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n3_rep23_cadical153.drat",
+    "proof_bytes": 47076,
+    "proof_lines": 2614
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep24_cadical153",
+   "n2": 3,
+   "rep": [
+    2,
+    4
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,4",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep24_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 5724,
+    "returncode": 0,
+    "elapsed_s": 7.107,
+    "peak_rss_tree_mb": 27.83,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep24_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep24_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:25"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     4
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.058,
+    "encode_s": 0.014,
+    "solve_s": 0.044,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 10,
+     "conflicts": 286,
+     "decisions": 1054,
+     "propagations": 27854
+    },
+    "timestamp": "2026-12-26 19:34:24",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n3_rep24_cadical153.drat",
+    "proof_bytes": 9702,
+    "proof_lines": 607
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep26_cadical153",
+   "n2": 3,
+   "rep": [
+    2,
+    6
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,6",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep26_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 31352,
+    "returncode": 0,
+    "elapsed_s": 7.506,
+    "peak_rss_tree_mb": 24.39,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep26_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep26_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:26"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     6
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.056,
+    "encode_s": 0.01,
+    "solve_s": 0.046,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 18,
+     "conflicts": 381,
+     "decisions": 1217,
+     "propagations": 34506
+    },
+    "timestamp": "2026-12-26 19:34:26",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n3_rep26_cadical153.drat",
+    "proof_bytes": 28242,
+    "proof_lines": 1579
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep27_cadical153",
+   "n2": 3,
+   "rep": [
+    2,
+    7
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "2,7",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep27_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 22624,
+    "returncode": 0,
+    "elapsed_s": 7.737,
+    "peak_rss_tree_mb": 24.72,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep27_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep27_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:27"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     2,
+     7
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.056,
+    "encode_s": 0.011,
+    "solve_s": 0.045,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 24,
+     "conflicts": 317,
+     "decisions": 1109,
+     "propagations": 30519
+    },
+    "timestamp": "2026-12-26 19:34:27",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n3_rep27_cadical153.drat",
+    "proof_bytes": 29763,
+    "proof_lines": 1794
+   }
+  },
+  {
+   "tag": "sat_a16_n3_rep46_cadical153",
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "solver": "cadical153",
+   "guard": {
+    "cmd": [
+     "C:\\Users\\yuubi\\AppData\\Local\\mise\\installs\\python\\3.12.13\\python.exe",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\sat_crosscheck.py",
+     "--n2",
+     "3",
+     "--rep",
+     "4,6",
+     "--solver",
+     "cadical153",
+     "--out",
+     "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\output\\sat_a16_n3_rep46_cadical153.json",
+     "--proof"
+    ],
+    "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16",
+    "pid": 21400,
+    "returncode": 0,
+    "elapsed_s": 7.739,
+    "peak_rss_tree_mb": 24.5,
+    "rss_cap_mb": 2048,
+    "external_timeout_s": 60,
+    "termination_reason": "exit",
+    "externally_killed": false,
+    "stdout_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep46_cadical153.stdout",
+    "stderr_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\logs\\sat_a16_n3_rep46_cadical153.stderr",
+    "timestamp": "2026-12-26 19:34:27"
+   },
+   "result": {
+    "model": "independent_cnf_v1",
+    "a": 16,
+    "n2": 3,
+    "rep": [
+     4,
+     6
+    ],
+    "solver": "cadical153",
+    "status": "UNSAT",
+    "wall_s": 0.053,
+    "encode_s": 0.01,
+    "solve_s": 0.043,
+    "cnf_vars": 1903,
+    "cnf_clauses": 11919,
+    "solver_stats": {
+     "restarts": 17,
+     "conflicts": 333,
+     "decisions": 1151,
+     "propagations": 31229
+    },
+    "timestamp": "2026-12-26 19:34:27",
+    "proof_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\trade-small-round16\\proofs\\a16_n3_rep46_cadical153.drat",
+    "proof_bytes": 19795,
+    "proof_lines": 1079
+   }
+  }
+ ]
+}

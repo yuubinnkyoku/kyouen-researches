@@ -1,0 +1,79 @@
+{
+ "tag": "cpsat_reduced_outer",
+ "solver": "OR-Tools CP-SAT 9.15.6755 reduced point-orbit model",
+ "time_limit_s": 150.0,
+ "workers": 8,
+ "seed": 20261226,
+ "runs": {
+  "outer2_split_diag_2255": {
+   "name": "outer2_split_diag_2255",
+   "partition_id": "7939f0a9700eaddd",
+   "n_orbits": 205,
+   "orbit_sizes": {
+    "1": 10,
+    "2": 195
+   },
+   "point_orbits": 208,
+   "point_orbit_sizes": {
+    "1": 16,
+    "2": 192
+   },
+   "row_patterns": {
+    "(5, (1, 1, 2, 2, 2))": 16,
+    "(8, (1, 1, 1, 1, 1, 1, 1, 1))": 192
+   },
+   "status": "INFEASIBLE",
+   "elapsed": 95.091,
+   "n_solutions_returned": 0,
+   "conflict_count": 404061,
+   "branches": 903424,
+   "witnesses": []
+  },
+  "outer2_split_diag_2552": {
+   "name": "outer2_split_diag_2552",
+   "partition_id": "62003c93b241d62a",
+   "n_orbits": 205,
+   "orbit_sizes": {
+    "1": 10,
+    "2": 195
+   },
+   "point_orbits": 208,
+   "point_orbit_sizes": {
+    "1": 16,
+    "2": 192
+   },
+   "row_patterns": {
+    "(5, (1, 1, 2, 2, 2))": 16,
+    "(8, (1, 1, 1, 1, 1, 1, 1, 1))": 192
+   },
+   "status": "INFEASIBLE",
+   "elapsed": 122.584,
+   "n_solutions_returned": 0,
+   "conflict_count": 494454,
+   "branches": 1159989,
+   "witnesses": []
+  },
+  "outer2_nonsplit_diag_AA": {
+   "name": "outer2_nonsplit_diag_AA",
+   "partition_id": "6a9d23e0716f8cd6",
+   "n_orbits": 225,
+   "orbit_sizes": {
+    "1": 50,
+    "2": 175
+   },
+   "point_orbits": 200,
+   "point_orbit_sizes": {
+    "2": 200
+   },
+   "row_patterns": {
+    "(8, (1, 1, 1, 1, 1, 1, 1, 1))": 200
+   },
+   "status": "UNKNOWN",
+   "elapsed": 150.193,
+   "n_solutions_returned": 0,
+   "conflict_count": 821208,
+   "branches": 2339297,
+   "witnesses": []
+  }
+ }
+}

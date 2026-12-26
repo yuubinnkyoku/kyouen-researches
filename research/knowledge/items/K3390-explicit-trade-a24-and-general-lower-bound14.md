@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9はa≥8j局所補題と三重点二重数え上げ56a+42I≤2C(a,3)で一般a≥15を厳密化、a15は部分spreadCP-SAT UNSATで消え一般a≥16（CP-SAT依存）、部分spread型はa15..19 UNSATでa≥20計算的。開範囲一般a16..23/部分spread a20..23"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16がnonpartial a16 n2=1..3全15正規化ケースをCP-SAT+CaDiCaL153+Glucose4でUNSAT（DRAT未外部検証）、partial a16もround9 UNSATなのでa=16不存在computational・一般下界a≥17計算的（厳密下界a≥15不変）。開範囲一般a17..23/部分spread a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K3350
   note: "本項のトレードはm4 cover間の差・ kernelベクトル。2-coverのrepair距離壁82とは別対象だが、シード付き大域整数最適化が既知boundを破る新証人を出した点で対照的"
+- type: related
+  target: K3437
+  note: "round16がa=16 nonpartial全15正規化ケースをCP-SAT15/15 INFEASIBLE＋独立CaDiCaL153/Glucose4 15/15 UNSATで消去。round9 partial a16 UNSATと合わせa16不存在computational、一般下界をa≥17へ更新。a17..23は未決"
 artifacts:
 - path: research/experiments/w37-trades25-20261226/min_trade_cpsat.py
   role: solver
@@ -76,7 +79,13 @@ artifacts:
 - path: research/experiments/w37-trade-round9-20261226/output/runs_summary.json
   role: log
   note: "28 runs集約: any_found false、partial a15..19 INFEASIBLE、partial a20..23 UNKNOWN、nonpartial a16..17 UNKNOWN"
-scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、全トレードに対するCP-SAT下界a≥14、部分spread型に限る組合せ下界a≥15を主張。一般a=14..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。CP-SAT下界はソルバ報告で独立DRAT証明ではない。"
+- path: research/experiments/w37-trade-small-round16-20261226/README.md
+  role: source
+  note: "round16 a16消去の完全記録: symplectic H帰着15 cases、compact CP-SAT/SAT結果、DRAT logs未外部検証注意、a17..23未探索"
+- path: research/experiments/w37-trade-small-round16-20261226/output/results_summary.json
+  role: certificate
+  note: "CP-SAT15/15 INFEASIBLE≤0.166s, CaDiCaL153/Glucose4各15/15 UNSAT、DRAT15本total337207bytesは未drat-trim検証"
+scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、厳密な一般下界a≥15、round16有限計算によるa=16不存在・一般下界a≥17 computational（symmetry reductionとsolver exactness依存、DRAT未外部検証）、部分spread型a≥20計算的を主張。一般a=17..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。"
 evidence: |
   **(1) シード付き自由CP-SATがa=24を発見**
   任意の非零トレードは正辺Aに直線を持つ。Aut(W(3,7))=PGSp(4,7)は400直線上
@@ -208,6 +217,16 @@ evidence: |
   - したがって現在の未決: **一般a=16..23（非partial k2必須）**、
     **部分spread型a=20..23**。a24は明示既約下界候補だが最小性は未証明。
     a15..23の証人は得られていない。全ログ `w37-trade-round9-20261226`。
+  **(round16追記) a=16完全消去 → 一般下界a≥17 computational**
+  round16 K3437が8 transvection symplectic H対称性でnonpartial a16
+  n2=1..3 ×5 R-pair代表=15正規化ケースを全数化。compact CP-SAT
+  **15/15 INFEASIBLE（0.063–0.166秒、conflicts0）**、独立CaDiCaL153
+  **15/15 UNSAT**、独立Glucose4 **15/15 UNSAT**。CaDiCaL DRAT proof logs15本
+  （337,207bytes）保存だがdrat-trim未外部検証。partial-spread a16はround9が
+  既にCP-SAT UNSATなので、**a=16 trade不存在（有限計算）**。よって
+  **一般下界a≥17（computational、DRAT外部検証なし）**へ更新。厳密組合せ下界
+  a≥15は不変。未決範囲は一般 **a17..23**、partial-spread **a20..23**。
+  a17検索は未実行。tracked `w37-trade-small-round16-20261226`。
 ---
 
 ## 要約
@@ -218,7 +237,10 @@ evidence: |
 目的2aが偶数なので**一般トレードはa≥14**を与え、a≤13をソルバ上で排除。
 分離可能（k_p∈{0,1}）型に限れば三重点共通transversal数え上げで**a≥15**が厳密に
 成立（a28実例はk_p=2を持ち一般には適用不可）。既知14,162 m4 coverにはa24を
-適用できるものが0、新しいm4 cover生成は未到達。一般a14..23が残る未決範囲。
+適用できるものが0、新しいm4 cover生成は未到達。round16でnonpartial a16全15
+正規化ケースを3ソルバ系がUNSATとし、partial a16も既知UNSATなので**a=16不存在
+（有限計算）**、一般下界は**a≥17 computational**へ更新。未決範囲は一般
+**a17..23**、partial-spread a20..23。a17..23の証人は得られていない。
 
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

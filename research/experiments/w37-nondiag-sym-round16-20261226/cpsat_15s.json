@@ -1,0 +1,259 @@
+{
+ "tag": "cpsat_15s",
+ "solver": "OR-Tools CP-SAT 9.15.6755",
+ "time_limit_s": 15.0,
+ "workers": 8,
+ "seed": 20261226,
+ "started": "2026-12-26 19:20:55",
+ "runs": {
+  "order5_reg_irred": {
+   "name": "order5_reg_irred",
+   "partition_id": "73e825f8053525b3",
+   "n_orbits": 80,
+   "orbit_sizes": {
+    "5": 80
+   },
+   "matrix": [
+    [
+     0,
+     0,
+     0,
+     6
+    ],
+    [
+     1,
+     0,
+     0,
+     6
+    ],
+    [
+     0,
+     1,
+     6,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "linear_order": 5,
+   "projective_order": 5,
+   "proj_power_scalar": 1,
+   "fixed_lines": 0,
+   "fixed_points": 0,
+   "status": "INFEASIBLE",
+   "elapsed": 0.059,
+   "n_solutions_returned": 0,
+   "objective": null,
+   "objective_bound": null,
+   "conflict_count": 228,
+   "branches": 732,
+   "wall_s": 1.796,
+   "witnesses": []
+  },
+  "order5_reg_irred_neg_lift": {
+   "skipped_duplicate_partition_of": "order5_reg_irred",
+   "partition_id": "73e825f8053525b3"
+  },
+  "u7_211_transvection": {
+   "name": "u7_211_transvection",
+   "partition_id": "e2028b33826131c3",
+   "n_orbits": 64,
+   "orbit_sizes": {
+    "1": 8,
+    "7": 56
+   },
+   "matrix": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "proj_power_scalar": 1,
+   "fixed_lines": 8,
+   "fixed_points": 57,
+   "status": "INFEASIBLE",
+   "elapsed": 0.002,
+   "n_solutions_returned": 0,
+   "objective": null,
+   "objective_bound": null,
+   "conflict_count": 0,
+   "branches": 0,
+   "wall_s": 0.029,
+   "witnesses": []
+  },
+  "u7_22_square_det": {
+   "name": "u7_22_square_det",
+   "partition_id": "d8b0c43069c57a8f",
+   "n_orbits": 58,
+   "orbit_sizes": {
+    "1": 1,
+    "7": 57
+   },
+   "matrix": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     1
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "proj_power_scalar": 1,
+   "fixed_lines": 1,
+   "fixed_points": 8,
+   "status": "INFEASIBLE",
+   "elapsed": 0.002,
+   "n_solutions_returned": 0,
+   "objective": null,
+   "objective_bound": null,
+   "conflict_count": 0,
+   "branches": 0,
+   "wall_s": 0.025,
+   "witnesses": []
+  },
+  "u7_22_nonsquare_det": {
+   "name": "u7_22_nonsquare_det",
+   "partition_id": "00407647ccfdea88",
+   "n_orbits": 70,
+   "orbit_sizes": {
+    "1": 15,
+    "7": 55
+   },
+   "matrix": [
+    [
+     1,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     3
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "proj_power_scalar": 1,
+   "fixed_lines": 15,
+   "fixed_points": 8,
+   "status": "INFEASIBLE",
+   "elapsed": 0.002,
+   "n_solutions_returned": 0,
+   "objective": null,
+   "objective_bound": null,
+   "conflict_count": 0,
+   "branches": 0,
+   "wall_s": 0.027,
+   "witnesses": []
+  },
+  "u7_4_regular": {
+   "name": "u7_4_regular",
+   "partition_id": "79e796c7c3670cdc",
+   "n_orbits": 58,
+   "orbit_sizes": {
+    "1": 1,
+    "7": 57
+   },
+   "matrix": [
+    [
+     0,
+     6,
+     0,
+     0
+    ],
+    [
+     1,
+     2,
+     0,
+     0
+    ],
+    [
+     0,
+     6,
+     2,
+     6
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ]
+   ],
+   "linear_order": 7,
+   "projective_order": 7,
+   "proj_power_scalar": 1,
+   "fixed_lines": 1,
+   "fixed_points": 1,
+   "status": "INFEASIBLE",
+   "elapsed": 0.001,
+   "n_solutions_returned": 0,
+   "objective": null,
+   "objective_bound": null,
+   "conflict_count": 0,
+   "branches": 0,
+   "wall_s": 0.027,
+   "witnesses": []
+  }
+ },
+ "finished": "2026-12-26 19:20:57"
+}
