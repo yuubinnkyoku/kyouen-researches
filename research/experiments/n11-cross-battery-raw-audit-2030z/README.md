@@ -1728,3 +1728,23 @@ run by the 2030z long-lane session. No new measurements; audit only.
   measured, runner r01 active (480773 + 472417 in flight), 0 WIN,
   0 INDET rows so far.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-49 (0640z, 2026-12-26)
+
+- 2 new keys audited 2/2 PASS 0 FAIL (14791 ck22, 0640z takeover #1):
+  480773 LOSS(2) @15M standard (gate 4/4 node-exact 5,071,833 @15M,
+  third A/B pair-identical 5,892,738 clean, legal 114); 472417 LOSS(2)
+  @15M standard (gate 4/4 node-exact 4,061,895 @15M, third A/B
+  pair-identical 4,725,229 clean, legal 110). Method: kit fixed audit
+  (audit_14791.py) 36/36 PASS on the blob-verified bridged kit, ck22
+  raws push-verified by construction (read-file blob sha1 checked
+  before push).
+- Both keys new to the ledger (dup check vs 703 records: 0 hits);
+  dupKeyPairs unchanged at 8.
+- k18cal census: unchanged at 308 gate / 154 third rows.
+- Ledger: 14791 34 -> 36; totals 703 -> 705 records / 695 -> 697
+  unique / 688 -> 690 LOSS(2) + 8 WIN(1) + 6 INDET-at-30M, 0 FAIL.
+- 14791 battery status at audit time (observation only): 36/62
+  measured, runner r01 active (461012 + 446200 in flight), 0 WIN,
+  0 INDET rows so far.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
