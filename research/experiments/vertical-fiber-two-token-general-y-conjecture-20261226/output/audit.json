@@ -1,0 +1,56 @@
+{
+  "item": "K3490",
+  "what": "general-y two-token closed-form conjecture: formalization + y=27 prediction spot-check + uniform structural rules",
+  "date": "2026-12-26",
+  "environment": "lightweight (no native Python/Node); TypeScript sandbox execution",
+  "conjecture": "for every integer y>=21, H(R;(x,y);z) = B_{y mod 2}(Y=y) exactly (B_even = even-y body of cand22/cand24/cand26, B_odd = odd-y body of cand21/cand23/cand25; both parametric in Y, code files are the definitive spec)",
+  "uniform_rules": {
+    "pin_classes": "z-odd: d ≡ Y (mod 4); z-even: d ≡ Y+2 (mod 4); identical formula for BOTH bodies (derived from (d+3Y)%4==0 / ==2; the per-y sequence y=21:1/3, 22:2/0, 23:3/1, 24:0/2, 25:1/3, 26:2/0, 27:3/1 is just Y mod 4 / (Y+2) mod 4)",
+    "diagonal_cap": "d==-Y row: o-cap = Y if (Y+z) odd, Y-1 if (Y+z) even; uniform across both bodies (even-y body: z-odd Y / z-even Y-1; odd-y body: z-odd Y-1 / z-even Y)",
+    "tail": "R>=x+z+Y+1 -> value (x+Y) mod 2 (verified y=24..28: 263,655 pts bad 0 in K3487 aux evidence + every fit battery tail)",
+    "merge": "x<=z-Y-1 -> single_token(x+Y,z,R) (verified y=24..26: 117,360 pts bad 0 in K3487 aux evidence + fit merges 8,970+7,722+6,545)",
+    "fit_chain": "B-child of the y-family is the (y-1)-family body; A-child at x=y conflences to the (y-1)-family at x=y (sort(y-1,y)=(y,y-1)); verified in identity batteries y=23..27"
+  },
+  "body_difference_note": "even-y body restricts the pin d-range to [-Y+4, Y] (as published in cand22 and carried through cand24/cand26, all batteries pass with it); odd-y body needs no d-range restriction (op range [Y+1,2Y] suffices). Any universal proof must handle this asymmetry.",
+  "evidence_inventory": {
+    "y21": "proved universal (K1255, native single-owner verifier)",
+    "y22": "proved universal (K1257, native single-owner verifier)",
+    "y23": "fit (K1258) + 2026-12-26 preflight vs both raw engine types 131,028 pts x2 bad 0; native 14-check battery pending (single-owner declared)",
+    "y24": "fit K3487: engine 85,560 bad 0",
+    "y25": "fit K3488: engine 81,706 bad 0",
+    "y26": "fit K3489: engine 77,812 bad 0",
+    "y27": "prediction spot-check (this record): box1 19,215 pts bad 0 + far LCG seed 20261236 1,936 pts bad 0 (full battery pending)"
+  },
+  "y27_prediction_spot_check": {
+    "rationale": "the conjecture was stated first; its sharpest immediate prediction is that the y=27 family (odd-y body Y=27, B-child = cand26) matches the raw engine; tested BEFORE any y=27-specific exploration",
+    "box1": {
+      "z": "0..14",
+      "x": "27..40",
+      "R_max": "x+z+50",
+      "points": 19215,
+      "engine_bad": 0,
+      "identity_bad": 0,
+      "identity_points": 19215,
+      "tail_points": 4830,
+      "tail_bad": 0
+    },
+    "far_lcg": {
+      "seed": 20261236,
+      "points": 1936,
+      "bad": 0,
+      "skipped_R_gt_150": 64,
+      "tail_points": 742,
+      "tail_bad": 0,
+      "modes": "same 4-mode scheme as K3487/K3488/K3489; z=nxt(61), x=27+nxt(27); engine memo AS=54 (x<=53, per the K3489 memo-sizing rule)"
+    },
+    "verdict": "prediction holds; y=27 full fit battery is future work (would be K3491 if published)"
+  },
+  "falsifiability": "any single (z,x,R,y>=21) where the raw engine differs from the parity-selected body falsifies the conjecture; conversely a universal proof reduces to verifying the recursion identity mex(opts_y)==body_y for all (z,x,R) by case analysis over the body's arithmetic cases (finite case structure, uniform in Y)",
+  "proof_strategy": "induction on R (children always have R-1) with the fit chain as the y-induction: if body_{y-1} is exact and body_y satisfies the identity against body_{y-1} (A/B children) and body_y (C child, z-1), then body_y is exact. The identity was verified pointwise on ~1.2M+ points across y=23..27 (all fit identity batteries + preflight). Remaining: symbolic case analysis over merge/diagonal/pin/band/ladder/tail x z-parity x body-parity.",
+  "caveats": [
+    "conjecture (open); NOT a theorem",
+    "y<=20 universal closed forms exist (K1249 and earlier complete y=1..20) but whether they coincide with the two parametric bodies is a separate open sub-question (type-machine streak y=5..20 and clip 2y+2 suggest parametric structure from small y)",
+    "11x11 empty-board two-stone root remains UNKNOWN; verdicts not consumed, adoption-pending",
+    "TS sandbox only; no native execution"
+  ]
+}
