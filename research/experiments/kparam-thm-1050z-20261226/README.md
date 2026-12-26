@@ -1,0 +1,251 @@
+# K-PARAM の独立第二証明・p-付値ルート (K3434)
+
+実験 ID: kparam-thm-1050z-20261226 (fastlane 高速レーン・単独セッション)
+対象: K3432 open question 1「K-PARAM (m | tb) の全称証明または反例」
+
+## 概要
+
+K3432 が予想として残した K-PARAM（全 1831 witness で m | tb・反例なし）は、
+並走 1100z セッションが K3433 K-DIV（x-gap ルート: X = y2+y3 が原始類の
+x-gap で EQ-GAP2-GEN により h | X・k = X/h）として 2026-12-26 10:53:22Z に
+全称解決した。本キットは**独立の第二証明**を与える。主定理は次の 2 段構成:
+
+- **T2 ROOT2-EXCLUSION-A**: Case-A witness はすべて root-1 受理
+  （root-2 根の A 値 tb+h²−m が A2 = tb−h² 未満であるには m > 2h² が必要で
+  Case A と矛盾・K3433 の y3− < 0 の A 値版で CASEB-EMPTY 非依存）。
+- **T3 THM-KPARAM-ALG**: root-1 積分性 + 原始性 ⟹ m | tb
+  （p-付値ルート・クラス実現を仮定しない）。
+
+これらと K3432 MN-REDUCE・CASEA-WINDOW を組み合わせると
+**原始 Case-A witness ⟹ m | tb**（系 C1・K-PARAM）が従い、
+さらに **K-HEIGHT 恒等式** k = (y2+y3)/h と
+**KSCAN-COMPLETENESS**（k-パラメータ化の witness に対する完全性）を得る
+（両者は K3433 K-DIV と同時独立の再導出・同値の恒等式）。
+
+手証明 5 本（全称・初等）を、独立の機械検証 4 層
+（(m,n) 系全解の場合分け被覆 h=2..200・probe h=2..120・
+witness 1831 件の恒等式検証・σ-走査 h=2..50）で補強した。
+
+## K-DIV (K3433) との関係
+
+| | K-DIV (K3433) | THM-KPARAM-ALG (本キット) |
+|---|---|---|
+| ルート | x-gap 構造（EQ-GAP2-GEN） | (m,n) 系の p-付値解析 |
+| 仮定 | 原始 (−h,h,0) 三点点組（クラス実現） | root-1 積分性 + gcd(kx, 2h)=1（クラス実現不要） |
+| 結論 | k ∈ ℤ≥2・k = X/h = T/h（正体まで） | m \| tb（k の正体は与えない） |
+| root-2 排除 | y3− < 0（CASEB-EMPTY 経由） | A3' < A2 ⟺ m > 2h²（A 値版・Case A 内自足） |
+
+両者で K-PARAM が独立の機構により二重に全称証明される。
+THM-KPARAM-ALG はクラス実現を仮定しないため、witness でない
+(m,n) 系の解（probe の 80,706 件など）にも適用できる。
+
+## 記号と前提（K3418 GAP-FAM / K3422 / K3432 MN-REDUCE を引き継ぐ）
+
+h ≥ 2、q0 = 2h。kernel 形 (−h, h, 0) の原始三点点組は標準配置で
+(t, b)（t = y2−y1 > h、b = y2+y1 > t、t ≡ b mod 2）と書かれ、
+A1 = tb+h²、A2 = tb−h²、M = (t²+h²)(b²+h²)。
+原始性は kx = A1 mod 2h、gcd(kx, 2h) = 1（K3422 クラス原始性）。
+
+master quadratic（第 3 点の y3）:
+
+```
+2h·y3² + (2h·y2 − tb − h²)·y3 + h·tb − y2·(tb+h²) = 0、  y2 = (t+b)/2
+```
+
+判別式 disc = [(t+h)(b+h)]² − 8h²·tb、これが MN-REDUCE の (m,n) 系
+
+```
+m + n = (t+h)(b+h)、  mn = 2h²·tb
+```
+
+に帰着する（K3432）。2 根は
+
+```
+y3  = (tb + h² − m)/(2h)   (root-1)
+y3' = (m − h(t+b))/(2h)    (root-2)
+```
+
+で、y3 + y3' = (tb+h²−h(t+b))/(2h)。各根に対応する第 3 点の A 値は
+A 値 = A1 − 2h·(y2 + 根) より
+
+```
+A3(root-1)  = m − h(t+b)
+A3'(root-2) = tb + h² − m
+```
+
+witness の受理条件（K3422・K3432 と同じ）は第 3 点の A 値 < A2 = tb−h²。
+Case A は m < 2h²（CASEA-WINDOW・分母 2h²−m > 0）。
+
+## 補題 L1（k = n/2h²）
+
+k := tb/m（有理数）とおくと mn = 2h²·tb より n = 2h²·k。
+特に **K-PARAM（m | tb ⟺ k ∈ ℤ）⟺ 2h² | n**。
+
+## 補題 L2（root-1 積分性 ⟺ 2h | n）
+
+```
+n = (t+h)(b+h) − m = (tb + h² − m) + h(t+b) = (tb+h²−m) + 2h·y2
+```
+
+t ≡ b (mod 2) より y2 ∈ ℤ。ゆえに **2h | tb+h²−m ⟺ 2h | n**。
+成立時は y3 = ν − y2（ν := n/2h）。
+
+## 定理 T1（K-HEIGHT 恒等式・全称）
+
+root-1 積分性の下で n = 2h(y2+y3)、ゆえに **k = n/(2h²) = (y2+y3)/h**。
+（k が整数かどうかに依らず A 値の恒等式として成立。整数性は C1 から従う。）
+
+## 定理 T2（ROOT2-EXCLUSION-A・全称）
+
+root-2 受理 witness は A3' = tb+h²−m < A2 = tb−h² を要求するが、
+これは 2h² < m と同値であり、Case A（m < 2h²）と矛盾する。
+ゆえに **全 Case-A witness は root-1 受理である**。
+
+## 定理 T3（THM-KPARAM-ALG・全称）
+
+**主張**: 2h | tb+h²−m（root-1 積分性）かつ gcd(kx, 2h) = 1（原始性）ならば
+m | tb。
+
+**証明（短縮形）**: root-1 積分性より tb+h² ≡ m (mod 2h)、ゆえに
+kx = (tb+h²) mod 2h = m mod 2h、したがって gcd(m, 2h) = 1。
+m ∤ tb と仮定するとある素数 p で v_p(m) > v_p(tb)。p | m と
+gcd(m, 2h) = 1 より p ∤ 2h、特に v_p(h) = 0（p = 2 なら 2 ∤ m で
+v_2(m) = 0、bad になり得ない）。mn = 2h²·tb の p-付値比較で
+
+```
+v_p(m) + v_p(n) = 2·v_p(h) + v_p(tb) = v_p(tb)
+```
+
+ゆえに v_p(m) ≤ v_p(tb) となり矛盾。∎
+
+**証明（場合分け形・機械検証の対象）**: 同じ結論を bad 素数ごとの場合分け
+でも得られる。m ∤ tb に対し bad 素数 p（v_p(m) > v_p(tb)）を取る。
+
+- **M1（p 奇素数）**: mn = 2h²tb の付値比較より v_p(m) ≤ 2v_p(h)+v_p(tb)、
+  v_p(m) > v_p(tb) より η := v_p(h) ≥ 1（p | h）。root-1 積分性
+  2h | tb+h²−m を mod p で読むと p | h²・p | m より p | tb（τ := v_p(tb) ≥ 1）。
+  τ < 2η なら v_p(tb+h²) = τ で v_p(m) = μ > τ より
+  v_p(tb+h²−m) = τ、2h | tb+h²−m より τ ≥ η。τ ≥ 2η なら当然 τ ≥ η。
+  いずれの場合も v_p(tb+h²) ≥ min(τ, 2η) ≥ η かつ v_p(2h·q) ≥ η なので
+  kx = (tb+h²) − 2h·q は p^η で割り切れ、p | kx かつ p | 2h で非原始。
+- **X1（p = 2、t, b 奇）**: bad より m 偶。h 偶なら tb+h²−m は奇で
+  2h | 奇 不成立（積分性矛盾）。h 奇なら v_2(m)+v_2(n) = 1+0+0 = 1 より
+  {v_2(m), v_2(n)} = {1, 0}、m ≡ 2 (mod 4)・n 奇で m+n 奇。一方
+  m+n = (t+h)(b+h) は (t+h), (b+h) とも偶で偶。矛盾。
+- **X2（p = 2、t, b 偶、h 奇）**: bad より m 偶。tb ≡ 0 (mod 4)・h² 奇より
+  tb+h²−m は奇で 2h | 奇 不成立（積分性矛盾）。
+- **M2（p = 2、t, b, h すべて偶）**: A1 = tb+h² ≡ 0 (mod 4) かつ
+  2h ≡ 0 (mod 4) より kx ≡ 0 (mod 4)、gcd(kx, 2h) ≥ 4 で非原始。
+
+いずれの場合も bad は原始性と両立しない。∎
+
+## 系 C1（K-PARAM・全称・独立第二証明）
+
+原始 Case-A witness は T2 より root-1 受理であり、T3 より m | tb。
+K-PARAM は K3433 K-DIV（x-gap ルート・10:53:22Z 先着）と本キットの
+p-付値ルートで独立に全称証明される（仮定の相補は上表）。
+
+## 系 C2（KSCAN-COMPLETENESS・全称）
+
+k ∈ ℤ（C1）のとき m = tb/k、n = 2h²k。m+n = (t+h)(b+h) への代入を
+変形すると
+
+```
+(k−1)·tb + k·h·(t+b) = k·h²·(2k−1)
+```
+
+両辺に (k−1) を掛けて k²h² を加えると
+
+```
+((k−1)t + kh)((k−1)b + kh) = k·h²·(2k²−2k+1)
+```
+
+（展開: 左辺 = (k−1)²tb + kh(k−1)(t+b) + k²h² = (k−1)[(k−1)tb+kh(t+b)] + k²h²
+= (k−1)kh²(2k−1) + k²h² = kh²(2k²−2k+1)。）
+
+よって **全原始 Case-A witness はこの k-パラメータ化方程式の正整数解として
+過不足なく表れる**。kscan（((k−1)t+kh) | kh²(2k²−2k+1) の除数走査・K3432）
+は漏れのない探索器である（k の上限は運用上の制約で数学的なものではない）。
+
+## R2ONLY-STRUCTURE（root-2-only 解の構造）
+
+root-2 積分性 2h | m−h(t+b) は h | m と σ := m/h の偶奇条件
+σ ≡ t+b (mod 2) に同値。t ≡ b (mod 2) より σ は常に偶数。
+m = hσ をシステムに代入すると
+
+```
+h(σ² + 2tb) = σ(t+h)(b+h)、  b = hσ(t+h−σ) / (t(2h−σ) − σh)
+```
+
+（σ < 2h が Case A m = hσ < 2h²）。σ-走査（scan3.js）は
+この式の整数解を直接列挙する独立探索器である。
+
+## 機械検証（4 層・すべて決定的）
+
+1. **kparam-verify**（h = 2..200・(m,n) 系全解）: Case-A の全整数解
+   257,720 件（b > t > h・t ≡ b mod 2）を列挙。root いずれかで積分な解
+   215,801 件、うち m ∤ tb（bad）75,682 件（root-1 bad 66,883・
+   root-2-only bad 8,799）。全 root-1 bad を場合分けで分類:
+   **M1 = 38,466、M2 = 34,014、X1 = 0、X2 = 0、原始 bad = 0、
+   uncovered = 0**。root-2-only bad 8,799 件は全て m < 2h²
+   （r2onlyMle2h2 = r2onlyTotal = 8,799）で T2 の A3<A2 witness
+   argument がすべてを除外する（X1/X2 の理論予測 0 と実測 0 が一致）。
+2. **probe**（h = 2..120・witness/roster フィルタなし）: 積分解 80,706 件中
+   m ∤ tb 26,358 件、**原始 bad 0 件**（mNotDivPrim = 0）。
+3. **kident-verify**（K3432 kit の全 1831 witness）: k = (y2+y3)/h
+   （T1）・k-パラメータ化式（C2）・root-1 積分性 + A3 < A2・Case A を
+   BigInt で検証し **1831/1831 PASS**（nBad = 0）。
+   K3432 kit（research/experiments/dmin-mnscan-1015z-20261226/outputs/）
+   の mscan 出力を第 1 引数のディレクトリから読む（重複コピーなし）。
+4. **scan3**（σ-走査・h = 2..50）: root-2 積分解 3,266 件・root-2-only
+   618 件を直接列挙し、**全て非原始**（r2onlyPrim = 0）。
+   σ は常に偶数・m = hσ を確認。
+
+## エピステミック区分
+
+- **全称定理（手証明）**: L1・L2・T1・T2・T3・C1・C2・R2ONLY-STRUCTURE
+  の積分性部分。
+- **有限計算（補強）**: kparam-verify h=2..200・probe h=2..120・
+  scan3 h=2..50 の各数値。証明の必要条件ではなく独立確認
+  （T3 の場合分けの完全被覆・X1/X2 の不発生・原始 bad の不在）。
+- **適用範囲**: T3 は「root-1 積分性 + kx 原始性を持つ (m,n) 系の解」
+  でクラス実現を仮定しない。C1 は「原始 Case-A witness」経由。
+  非原始 witness（スケーリングで得られるもの）は T3 の対象外。
+  k ≥ 2 は kscan の運用制約。
+
+## open questions（次課題）
+
+1. **k の構造特徴付け**: C2 により witness 探索は
+   ((k−1)t+kh) | kh²(2k²−2k+1) の除数問題に帰着。Family A（k = h+1）
+   以外の族の存在と h ごとの最小 k の評価式（K3433 open question と共有）。
+2. **非原始 witness のスケーリング構造**: 原始 witness の定数倍で
+   あることの証明（T3 の原始性仮定を外した場合の分類・M1/M2 の
+   bad 素数のスケーリングでの挙動）。
+3. **σ-走査の h > 50 延長と root-2-only 非原始の理論説明**:
+   R2ONLY-STRUCTURE の原始 bad 不存在の証明は未完（618 件は有限確認）。
+4. **2h² | n の直接理論**: L1 より K-PARAM ⟺ 2h² | n。witness の
+   n = 2h²k の k への構造的到達（K-HEIGHT 経由の y2+y3 の h-整除）の
+   別証明の有無。
+
+## 再現
+
+```
+node scripts/kparam-verify.js 2 200 > outputs/kparam-verify-2-200.json
+node scripts/probe.js 2 120 > outputs/probe-2-120.json
+node scripts/scan3.js 2 50 caseA > outputs/scan3-2-50.json
+node scripts/kident-verify.js <K3432-kit-outputs-dir> > outputs/kident-summary.json
+```
+
+- kparam-verify.js: h=2..200 で約 6 分（単一 Node.js プロセス・決定的）。
+- probe.js: h=2..120 で約 30 秒。
+- scan3.js: h=2..50 で約 20 秒。
+- kident-verify.js: K3432 kit の outputs ディレクトリ
+  （mscan-4-60.json・mscan-61-90.json・mscan-91-120.json）を第 1 引数で
+  指定。mscan-2-3.json は witness 0 件のため対象外。
+- 出力 JSON は jq で pretty-print 済み（単行 64KB 超過対策）。
+
+## 慣例開示
+
+11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
+repo checkout なしのため未実施。K3432 kit の mscan 出力は本キットに
+複製せず参照のみ。
