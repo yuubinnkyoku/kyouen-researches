@@ -1,0 +1,44 @@
+{
+  "task": "task-57 m2-hybrids-cross-round13",
+  "status": "negative for pairwise hybrids; no positive witness",
+  "baseline": {
+    "known1428_reconstructed": 1428,
+    "repaired186": 186,
+    "Y0": 1,
+    "tracked_root_extra_explicit": 6,
+    "tracked_root_extra_breakdown": {"m2_trade_closure_new": 2, "cp_sat_repair_more": 3, "cp_sat_repair_idx404": 1},
+    "total_explicit_pairwise_scanned": 1621,
+    "overlaps": {"known1428_vs_repaired186": 0, "Y0_in_known1428": false, "Y0_in_repaired186": false, "extra6_in_known1428_or_186": 0}
+  },
+  "component_scans": {
+    "all_pairs_single_connected": true,
+    "total_unordered_pairs_scanned": 1313010,
+    "expected_C_1621_2": 1313010,
+    "by_category": {
+      "D186_vs_Y0": {"pairs": 186, "k_hist": {"1": 186}},
+      "D186_vs_D186": {"pairs": 17205, "k_hist": {"1": 17205}},
+      "D186_vs_K1428": {"pairs": 265608, "k_hist": {"1": 265608}},
+      "Y0_vs_K1428": {"pairs": 1428, "k_hist": {"1": 1428}},
+      "K1428_vs_K1428": {"pairs": 1018878, "k_hist": {"1": 1018878}},
+      "extra6_vs_all_others": {"oriented_checks": 9720, "unique_unordered_pairs": 9705, "k_hist": {"1": 9705}}
+    },
+    "multi_component_pairs": 0
+  },
+  "hybrids": {
+    "proper_nonendpoint_hybrids_found": 0,
+    "reason": "For every scanned pair the symmetric difference is one connected balanced trade; the only balanced subsets are empty and full, giving endpoints D and K only (which are already explicit covers, not novel).",
+    "Y0_disjoint_H_from_D_Y0_hybrid_impossible": "D cap Y0 is fixed at >=13 lines; connected trade leaves no proper hybrids anyway.",
+    "aut_tests_run": 0,
+    "novel_candidates": 0
+  },
+  "trade_extraction": {
+    "finding": "Every pairwise difference among the 1621 explicit covers is a single connected large trade, so there are no proper component trade masks to split off; the component mask pair is just (A\\B, B\\A) with both sides size 100-overlap.",
+    "D186_vs_known1428_p_side_size_range": [44, 95],
+    "D186_vs_known1428_overlap_range": [5, 56],
+    "D186_vs_known1428_overlap_hist": {"5":4,"6":12,"7":22,"8":52,"9":123,"10":253,"11":527,"12":969,"13":1676,"14":2656,"15":3852,"16":5613,"17":7533,"18":9446,"19":11923,"20":14019,"21":15853,"22":17738,"23":18542,"24":18958,"25":18595,"26":17988,"27":16651,"28":14963,"29":13350,"30":11526,"31":9495,"32":7823,"33":6463,"34":4924,"35":3859,"36":2925,"37":2228,"38":1601,"39":1074,"40":770,"41":536,"42":348,"43":250,"44":161,"45":106,"46":72,"47":57,"48":32,"49":14,"50":6,"51":10,"52":5,"53":1,"54":3,"56":1},
+    "our_new_trade_application_experiment_run": false,
+    "note": "Timeboxed out. Tracked root m2_trade_closure already applied old2955 trades to known1428: wave1 found 2 new Y0_type covers, wave2 0 new; these 2 plus root CP-SAT/repair_more witnesses are included above. Our 1621 pairwise set is closed under pairwise switching in the sense that no pairwise switching produces a non-endpoint cover."
+  },
+  "tracked_files_modified": 0,
+  "commits": 0
+}

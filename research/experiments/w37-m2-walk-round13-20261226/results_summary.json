@@ -1,0 +1,27 @@
+{
+ "n_distinct_hits": 233,
+ "n_in_repaired186": 99,
+ "n_direct_known1428": 0,
+ "n_novel_outside_repaired_and_known": 134,
+ "novel_profiles": {
+  "H_A": 89,
+  "H_B": 25,
+  "Y0_type": 20
+ },
+ "walk_budget": 20000000,
+ "n_walk_hit": 134,
+ "n_walk_no_hit": 0,
+ "hit_steps_min": 691,
+ "hit_steps_p10": 9036,
+ "hit_steps_median": 61591.0,
+ "hit_steps_p90": 219600,
+ "hit_steps_max": 524387,
+ "hit_steps_mean": 95748.6,
+ "all_walk_terminal_masks_in_known1428": true,
+ "profiles_all_hits": {
+  "H_A": 158,
+  "H_B": 43,
+  "Y0_type": 32
+ },
+ "note": "134 novel masks are existing-orbit members (positive Sp walk terminal masks are in known1428), not new orbits."
+}
