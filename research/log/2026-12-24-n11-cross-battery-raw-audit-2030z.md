@@ -898,3 +898,67 @@
   candidates for the next session).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-36 (0300z, 2026-12-26 ~03:15Z)
+
+- 7 new keys audited 7/7 PASS, 0 FAIL, published after the
+  addendum-35 census cutoff (02:35Z): 11038 ck20/ck21
+  (6fb72715/773b797c), 6126 ck28 (08ed192c), 12741 ck8
+  (9b073877 + FIX 6b7c6e70).
+- 11038 (5): 336599 (5,494,032/6,462,441/112), 341277
+  (10,372,643/12,083,076/114), 345653 (4,534,409/
+  5,293,174/107), 348996 (4,789,902/5,554,764/94) all
+  LOSS(2) @15M standard clean; 388543 INDET-at-30M
+  battery-exhausted terminal (cross-host resumed key: gate
+  pp1-4 @15M + b1-b4 @30M all INDET node-exact
+  15,000,000/30,000,000, third A/B/A30/B30 @30M
+  pair-identical INDET runlimit:cap 30,000,001 ttOv
+  25,805,687, legal 98, done capres=30000000 res15=0
+  02:44:04Z) - NOT a resolution, 6th cross-battery
+  INDET-at-30M (274934 pattern), 60M lane candidate.
+- 6126 (1): 218620 LOSS(2) @15M third-escalation (gate
+  4/4 node-exact 12,822,682, third A/B @15M INDET
+  runlimit:cap 15,000,001 pair-identical -> A30/B30 @30M
+  pair-identical 15,176,002 clean, legal 95, done
+  02:44:32Z; the 218526/218451 pattern).
+- 12741 (1): 436481 LOSS(2) @15M standard clean (gate
+  4/4 node-exact 8,694,835, third A/B pair-identical
+  10,396,384 clean, legal 113, done 02:50:05Z; cold
+  re-measure of the reset-lost r14 in-flight key).
+  Audited on the post-FIX blobs (6b7c6e70): the original
+  ck8 push corrupted gate-436481/slice-436481 in transit
+  (budget 15000000->1500000, comment garbling, one merged
+  newline); repushed byte-exact by the 0225z session, same
+  in-transit corruption class as the 2030z-audited
+  gate-323395 pp4 budget typo. Measurement values were
+  never wrong in the message.
+- All 35 per-key files git-blob-sha1 verified vs fresh
+  listings; all 7 values match the ck20/ck21/ck28/ck8
+  commit messages exactly (cross-host determinism,
+  independent re-parse on this host); slice LEGAL
+  derived==expected and slice KEY_DONE == done marker on
+  all 7.
+- k18cal spot-census of the 4 kits with post-addendum-35
+  brackets (11038/6126/12741/14788): 86 gate + 43 third
+  rows all pin-exact (2,794,769 / 3,206,199 / ttOv
+  66,792), 0 violations. New brackets since the
+  addendum-35 census: 6126 takeover #6 START, 12741
+  takeover #6 START, 14788 stake START -> 18 kits pass,
+  counts 276 -> 282 gate / 138 -> 141 third.
+- Ledger: 11038 19 -> 24, 6126 31 -> 32, 12741 17 -> 18;
+  totals 612 -> 619 records / 605 -> 612 unique /
+  600 -> 606 LOSS(2) + 7 WIN(1) + 5 -> 6 INDET-at-30M,
+  0 FAIL; dupKeyPairs 7 unchanged (all 7 keys new to the
+  ledger, no cross-kit duplicates).
+- Battery status at audit time (observation only): 14767
+  silent since ck3 02:05:38Z (~70 min, 493322/492988 were
+  in flight at last publication - heavy-key possibility
+  vs host death, takeover decision is the next session's
+  call at the 85-95 min convention); 11038 r13 active
+  (24/62, 351961+355625 in flight); 6126 r17 active
+  (32/62, 74775 30M battery + 218731 in flight); 12741
+  r15 active (18/62, 436485 in flight); 14788 staked
+  02:59Z by the 0210z session (evidence 01f406bd, no keys
+  yet).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
