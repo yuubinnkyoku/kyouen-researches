@@ -1,0 +1,47 @@
+{
+  "check": "C1b-y23",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c1b.js",
+  "date": "2026-12-26T22:42:00Z",
+  "part1_single_token_vs_raw": {
+    "scope": "z=0..20, x=1..20, R=0..x+z+20",
+    "engine": {
+      "AM": 20,
+      "BM": 0,
+      "ZM": 21,
+      "RM": 60
+    },
+    "pts": 17430,
+    "bad": 0
+  },
+  "part2_cand22_anchor": {
+    "scope": "z=0..24, x=22..35, R=0..x+z+36",
+    "engine": {
+      "AM": 35,
+      "BM": 22,
+      "ZM": 26,
+      "RM": 95
+    },
+    "pts": 27125,
+    "bad": 0
+  },
+  "part3_merger": {
+    "scope": "z=0..30, R=1..z+50: H(22,23)==H(23,22)==cand22(z,23,R-1)",
+    "engine": {
+      "AM": 23,
+      "BM": 23,
+      "ZM": 32,
+      "RM": 80,
+      "NS": 1539648
+    },
+    "pts": 2015,
+    "bad": 0,
+    "engine_note": "first run used BM=22 while querying (22,23): 176 index-collision mismatches (b=23 out of BM range), root-caused to engine dims; fixed with BM=23"
+  },
+  "total": {
+    "pts": 46570,
+    "bad": 0
+  },
+  "gates_all_pass": true,
+  "notes": "K1258 stays observed. 11x11 UNKNOWN."
+}
