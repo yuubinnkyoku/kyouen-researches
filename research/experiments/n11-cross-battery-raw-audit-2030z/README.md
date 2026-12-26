@@ -1881,3 +1881,50 @@ run by the 2030z long-lane session. No new measurements; audit only.
   (1120z takeover #9 r20 active, ck24 13:22Z), 14791 47/62 (1030z
   takeover #3 r03, ck28 12:19Z, ~90 min silent at audit time).
 - 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
+
+## Addendum-54 (1650z, 2026-12-26)
+
+- 85 new keys audited 85/85 PASS 0 FAIL from 11 kits (3 existing + 8
+  first ledger entries):
+  - 12741 (1705z recovery r22, ck25-ck36): 35 keys - 34 LOSS(2) @15M
+    standard clean incl. third-esc 435967 (gate 12,852,926 @15M,
+    third 15,116,557 @30M) and 436475 (gate 14,442,524 @15M, third
+    17,538,899 @30M), plus 436472 LOSS(2) @30M battery30 (15M gate
+    4/4 budget-exact INDET -> 30M b1-b4 node-exact 21,661,758,
+    third A/B pair-identical 26,042,171 @30M).
+  - 14791 (1650z takeover #5 r05, ck29-ck31 + gap fills): 10 keys,
+    all LOSS(2) - 474374 third-esc (gate 12,945,407 @15M, third
+    15,250,491 @30M), 493346 (gate 6,687,129, third 7,963,660,
+    legal 114), 493427 (gate 6,774,498, third 7,951,317), and
+    431578, 449426, 463547, 482102, 290805, 490868, 492586
+    standard clean.
+  - 14846 (1110z takeover #3): 4 keys, all LOSS(2) @15M standard
+    clean (496068, 496085, 495367, 495500).
+  - 8 new kits, first ledger entries: 14950 x4 (500383 WIN(1)),
+    15052 x7 (505766 WIN(1)), 15246 x3 (514033 WIN(1)), 15666 x6
+    (529355, 529373 WIN(1)), 15750 x6 (532041, 532507 WIN(1)),
+    16562 x3 (546740, 554782 WIN(1)), 17081 x3 (556418 WIN(1)
+    third-esc gate 14,310,761 @15M third 17,319,139 @30M, 562542,
+    562551 WIN(1)), 17093 x4 (562616 WIN(1)).
+- 13 WIN(1) (all terminal-win stop-first-win) + 72 LOSS(2); every key
+  gate node-exact 4/4, third A/B pair-identical clean, legal
+  derived==expected.
+- Method: same as addendum-52/53. All raws fetched from main and
+  byte-verified against git blob sha1 from fresh GitHub directory
+  listings (14791/14846 kit re-bridges 258+42 files blob-exact this
+  session; 12741 and the 8 new kits fetched per-key with done/gate/
+  third/legal/slice all present, sliceMissing 0).
+- Dup check vs 771 existing records: 0 hits; cross-kit WIN/LOSS
+  conflict check: 0; dupKeyPairs unchanged at 8.
+- k18cal census: 334 -> 402 gate rows / 167 -> 201 third rows,
+  kits 20 -> 30/30 pin-exact (17025/17113 bracket-only, 0 keys,
+  left unregistered).
+- Ledger totals machine recount from records: 771 -> 856 records /
+  763 -> 848 unique / 756 -> 828 LOSS(2) + 8 -> 21 WIN(1) +
+  7 INDET-at-30M, 0 FAIL.
+- Ledger: 12741 23 -> 58; 14791 40 -> 50; 14846 1 -> 5; +8 new kits.
+- Battery status at audit time (observation only): 12741 58/62
+  (1705z recovery r22 active, ck36 17:40Z), 14791 50/62 (1650z
+  takeover #5 r05 active, ck31 17:44Z), 14846 5/62 (1650z takeover
+  #3, runner r2 pending 14791 drain), 14767 62/62 CLOSED.
+- 11x11 empty board remains UNKNOWN. Verdicts NOT consumed.
