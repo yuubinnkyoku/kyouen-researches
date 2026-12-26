@@ -1021,3 +1021,60 @@
   addendum-36; 14788 staked 02:59Z, no keys yet.
 - 11x11 empty board remains UNKNOWN. Verdicts NOT
   consumed.
+
+## Addendum-38 (0300z, 2026-12-26 ~03:52Z)
+
+- 6 new keys audited 6/6 PASS, 0 FAIL, published after
+  the addendum-37 cutoff (03:27Z): 14791 ck3/ck4/ck5
+  (5e4a6b79/d7215ae8/85c46f7a), 14788 ck1 (ff55700d),
+  14767 ck4/ck5 (619349c7/ece8fd86).
+- 14791 (3): 132553 LOSS(2) @15M standard clean (gate
+  4/4 node-exact 10,090,411, third A/B pair-identical
+  11,911,988 clean, legal 104, dual 3717+14791, done
+  03:31:11Z); 145097 LOSS(2) @15M cold re-measure
+  (gate 5,008,119, third 5,874,899, legal 108, dual
+  6536+14791, done 03:36:40Z) = the 6536-kit registry
+  pin node-exact (cross-host consistency record,
+  380765/10814 precedent); 493384 LOSS(2) @15M first
+  cold-start (gate 5,058,859, third 5,902,313, legal
+  88, done 03:42:07Z).
+- 14788 (1, new kit): 350057 LOSS(2) @15M standard
+  clean (gate 4/4 node-exact 4,901,876, third A/B
+  pair-identical 5,763,608 ttOv 1,598,787, legal 98,
+  done 03:38:46Z) - cross-host consistency vs the
+  12249 kit prior marker (verdict + legal
+  node-consistent); first 14788 measurement, the
+  reset-lost r1 in-flight key cold re-measured by the
+  recovery runner r2.
+- 14767 (2): 492988 LOSS(2) @15M (gate 7,255,299,
+  third 8,505,488, legal 106, done 03:41:23Z) and
+  493322 LOSS(2) @15M (gate 10,557,833, third
+  12,487,830, legal 113, done 03:45:13Z) - the 0200z
+  host-death in-flight keys, cold re-measured by the
+  0300z takeover #1 runner r2; fixed audit 8/8 PASS on
+  the measuring host; both match the ck4/ck5 messages
+  exactly.
+- All 17 fetched per-key files git-blob-sha1 verified
+  vs fresh listings; values match the ck commit
+  messages exactly (cross-host determinism).
+- k18cal census: 4 new brackets since addendum-37, all
+  pin-exact (6126/12741/14788 env-reset recovery
+  START 0147f223 + 14767 takeover #1 START 40621ccc;
+  gate pp1/pp2 2,794,769, third 3,206,199, ttOv
+  66,792) -> counts 284 -> 292 gate / 142 -> 146
+  third; 19 kits pass unchanged.
+- Ledger: 14791 4 -> 7, 14767 6 -> 8, new kit 14788
+  (done 1 / pass 1); totals 623 -> 629 records /
+  615 -> 621 unique / 609 -> 615 LOSS(2) + 7 WIN(1) +
+  6 INDET-at-30M, 0 FAIL; dupKeyPairs 8 unchanged
+  (all 6 keys new to the ledger).
+- Battery status at audit time (observation only):
+  14767 r2 active (8/62, 491725+489176 in flight,
+  0300z takeover #1); 14791 active (7/62, 240247 in
+  30M battery at b3); 14788 r2 active (1/62, 334590
+  in flight); 6126 r18 active (32/62, 74775 30M
+  battery + 218731 cold re-measures); 12741 r16
+  active (18/62, 436485); 11038 r13 last seen 24/62
+  (addendum-36).
+- 11x11 empty board remains UNKNOWN. Verdicts NOT
+  consumed.
