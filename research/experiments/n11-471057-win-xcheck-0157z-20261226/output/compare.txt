@@ -1,0 +1,12 @@
+XCHECK 471057 (0100z host, fresh-cold, 01:52:57Z-01:57:02Z) vs published 14497 kit raws (0010z host, done 01:38:21Z)
+gate pp1: xcheck 15000000,7792260,1 == published 15000000,7792260,1  MATCH
+gate pp2: xcheck 15000000,7792260,1 == published 15000000,7792260,1  MATCH
+gate pp3: xcheck 15000000,7792260,1 == published 15000000,7792260,1  MATCH
+gate pp4: xcheck 15000000,7792260,1 == published 15000000,7792260,1  MATCH
+third A: nodes 9148614 inner 4897436 result 1 clean ttOverwrites 4954315 == published  MATCH (wall 29.72 vs 61.99)
+third B: nodes 9148614 inner 4897436 result 1 clean ttOverwrites 4954315 == published  MATCH (wall 28.90 vs 62.10)
+third pair: A/B pair-identical (all fields except wallS)  MATCH
+legal: derived 92 == expected 92 (keys-14497.txt)  MATCH
+done: capres=15000000 res15=1 == published capres=15000000 res15=1  MATCH
+verdict: WIN(1) @15M reproduced node-exact on a second host (cross-host WIN reproduction)
+compare 8/8 MATCH, 0 MISMATCH
