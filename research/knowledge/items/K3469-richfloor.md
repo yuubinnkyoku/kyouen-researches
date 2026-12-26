@@ -1,6 +1,6 @@
 ---
 id: K3469
-title: "RICHNESS-FLOOR: ガウスroster軌道注入 2·inClass ≤ R・Z3因子構造 (Z3-FACTOR-FREE / Z3-REDISTRIBUTE)・OCTO-CLASS R ≥ 16・R=16⟹witness・h≤9999 census"
+title: "RICHNESS-FLOOR: ガウスroster軌道注入 2·inClass ≤ R・Z3因子構造 (Z3-FACTOR-FREE / Z3-REDISTRIBUTE)・OCTO-CLASS R ≥ 16・R=16⟹witness・h≤99999 census"
 kind: theorem
 status: proved
 topics:
@@ -25,22 +25,22 @@ relations:
 artifacts:
   - research/experiments/richfloor-1500z-20261226/
 scope:
-  h: all (proof), 3..9999 (machine)
+  h: all (proof), 3..99999 (machine)
   j: 1 (proof and machine)
 evidence:
   - type: hand-proof
     claims: [FILTER-BOUND, Z3-FACTOR-FREE, Z3-REDISTRIBUTE, OCTO-CLASS]
   - type: full-enumeration
-    tool: richness-floor.js (h≡3 mod 4, h<=9999: 19011 candidates, theorem violations 0, min R=16, R=16 => witness 119/119, failure => R>=32, filter-full 0, r1,r2>=4, gcd profile g1/gSplit/gInert = 13186/5825/0)
+    tool: richness-floor.js (h≡3 mod 4, h<=99999: 312176 candidates, theorem violations 0, min R=16, R=16 => witness 784/784 all g=1 (r1,r2)=(4,4), failure => R>=32 (R=32 only h=5615, rest >=64), R in {6..14} absent, filter-full 0, r1,r2>=4, t^2+h^2 square 4 cases all witnesses, gcd g1/gSplit/gInert = 219087/93089/0, shared-split min R=20; failure ic-dist {4:883,5:13,6:1} identical to K3468 CONIC-99999)
     claims: [FILTER-BOUND machine check, finite laws]
   - type: full-enumeration
-    tool: z3free-check.js (h<=9999: 19011 candidates, actual Gaussian divisibility of Z3 by t±hi, b±hi false everywhere AND the four hand-proof punchlines false everywhere, mismatch 0)
+    tool: z3free-check.js (h<=9999 and 10003..99999: 312176 candidates, actual Gaussian divisibility of Z3 by t±hi, b±hi false everywhere AND the four hand-proof punchlines false everywhere, mismatch 0)
     claims: [Z3-FACTOR-FREE machine check]
   - type: constructive-verification
-    tool: z3redist-verify.js (h<=9999: 19011 candidates, X built by greedy exponent assignment, X*Y = Z3 exact, N(X)=t^2+h^2, N(Y)=b^2+h^2, X not associate to t±hi, Y not to b±hi, violations 0)
+    tool: z3redist-verify.js (h<=9999 and 10003..99999: 312176 candidates, X built by greedy exponent assignment, X*Y = Z3 exact, N(X)=t^2+h^2, N(Y)=b^2+h^2, X not associate to t±hi, Y not to b±hi, violations 0)
     claims: [Z3-REDISTRIBUTE machine check]
   - type: full-enumeration
-    tool: excess-beyond.js (h<=9999: g=1 failures 115, excess points 117, structural-product matches both=0, inA-only 11, inB-only 3, neither 103)
+    tool: excess-beyond.js (h<=99999: g=1 failures 463, excess points 467, structural-product matches both=0, inA-only 28, inB-only 11, neither 428)
     claims: [EXCESS-BEYOND finite law]
 ---
 
@@ -231,26 +231,33 @@ A_i ~ A_i' ∧ B_j ~ B_j' を強制し、(1)(2) より (i,j) = (i',j')。∎
 
 g = 1（gcd = 1）かつ非平方で R = 16 なら roster(M) = 64 元は
 ちょうど 16 積の同伴類で埋まる。すなわち**すべてのクラス要素は
-構造積 A_i·B_j の同伴**である。h ≤ 9999 では R = 16 の 119 候補は
+構造積 A_i·B_j の同伴**である。h ≤ 99999 では R = 16 の 784 候補は
 すべて g = 1・(r₁,r₂) = (4,4)（4 = (e+1) の形から非平方は自動）
 で、EXCESS-BEYOND（下記）と合わせて witness であることが
 構造的に説明される。
 
-## 有限法則（h ≤ 9999、19011 候補の全数列挙）
+## 有限法則（h ≤ 99999、312176 候補の全数列挙）
 
 - **R ≥ 16 everywhere**（最小 h=15, F=74, t=58, b=88）。
-  R ∈ {6,8,10,12,14} は不在。**R = 16 ⟹ witness（119/119）**。
+  R ∈ {6,8,10,12,14} は不在。**R = 16 ⟹ witness（784/784）**、
+  すべて g = 1・(r₁,r₂) = (4,4)。
 - **失敗 ⟹ R ≥ 32**（最小かつ唯一の R=32: h=5615, F=42072,
-  t=36456, b=8413002, ic=4, r=(4,8), g=1）。
-- **r₁ ≥ 4, r₂ ≥ 4 everywhere**。t²+h² = □ は 2 件のみ
-  （h=2783 t=7056, h=7279 t=31080、いずれも witness、r₁ = 27）。
-- **filter full（2·inClass = R）は 0 件**（19011/19011 で 2ic < R）。
-- gcd(t²+h², b²+h²) の分布: g = 1 が 13186、shared split 素数を
-  含むもの 5825（30.6%）、**inert 0 件**（補題 0 で自動）。
+  t=36456, b=8413002, ic=4, r=(4,8), g=1。残り 896 失敗は
+  R ≥ 64）。失敗の ic 分布 {4:883, 5:13, 6:1} は K3468 の
+  CONIC-99999 と完全一致（独立実装の相互検証）。
+- **r₁ ≥ 4, r₂ ≥ 4 everywhere**。t²+h² = □ は 4 件のみ
+  （h=2783 t=7056, h=7279 t=31080, h=20943 t=1297576,
+  h=27839 t=229680、いずれも witness、r₁ = 27, 27, 27, 25）、
+  b²+h² = □ は 0 件。r₁ = 3（⟺ t²+h² = p²）は不在。
+- **filter full（2·inClass = R）は 0 件**（312176/312176 で 2ic < R）。
+- gcd(t²+h², b²+h²) の分布: g = 1 が 219087、shared split 素数を
+  含むもの 93089（29.8%）、**inert 0 件**（補題 0 で自動）。
   shared-split の最小 R = 20（h=119, g=169）。
-- **EXCESS-BEYOND**: g = 1 の失敗 115 候補の過剰点 117 個の
+- **EXCESS-BEYOND**: g = 1 の失敗 463 候補の過剰点 467 個の
   うち、構造積（A 側 4 代表 × B 側 4 代表の同伴）に一致する
-  ものは **0 個**（both = 0。inA-only 11, inB-only 3, neither 103）。
+  ものは **0 個**（both = 0。inA-only 28, inB-only 11, neither 428）。
+- Z3-FACTOR-FREE（整除 0 件・punchline 0 件・不一致 0）と
+  Z3-REDISTRIBUTE（構成検証 viol = 0）も h ≤ 99999 全数で再確認。
 
 ## 未解決
 
@@ -258,9 +265,9 @@ g = 1（gcd = 1）かつ非平方で R = 16 なら roster(M) = 64 元は
    gcd = 1 で崩れる。観測では shared-split の最小 R = 20。
    twist（共有素数の指数交換）を許した積の個数の下界評価が必要。
 2. **r₁ ≥ 4 / r₂ ≥ 4**: r₁ = 3 ⟺ t²+h² = p²（Pythagorean pair）の
-   famBand 内での排除は未証明（h ≤ 9999 で 0 件）。
+   famBand 内での排除は未証明（h ≤ 99999 で 0 件）。
 3. **失敗 ⟹ R ≥ 32**: 証明済みは R ≥ 8（定理 1 の系）。
-   h ≤ 9999 では 32 が最小かつ 1 件のみ。EXCESS-BEYOND の
+   h ≤ 99999 では 32 が最小かつ 1 件のみ。EXCESS-BEYOND の
    全称化（下記 4）と「R = 8..30 での失敗不存在」に分解される。
 4. **EXCESS-BEYOND の全称定理化**: 過剰点が構造積の同伴に
    ならないことの証明。g = 1 では過剰点の A 側・B 側 profile の
@@ -275,6 +282,6 @@ g = 1（gcd = 1）かつ非平方で R = 16 なら roster(M) = 64 元は
   全称・初等証明付き。機械検証は証明の転写ミスに対する独立検証
   であり、有限計算を全称の根拠にはしていない。
 - 有限法則（R = 16 ⟹ witness、失敗 ⟹ R ≥ 32、r₁ ≥ 4、
-  EXCESS-BEYOND、filter full 0 件）は h ≤ 9999 全数による
+  EXCESS-BEYOND、filter full 0 件）は h ≤ 99999 全数による
   強い有限証拠であって全称ではない。
 - 11×11 空盤は UNKNOWN 不変・verdicts 不消費。

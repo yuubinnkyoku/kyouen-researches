@@ -50,15 +50,54 @@
    t²+h² = □ は 2 件のみ = h=2783 t=7056, h=7279 t=31080、
    いずれも witness）、gInert = 0（coprimality で自動）、
    shared-split 5825 件（30.6%）の最小 R = 20。
+8. **h≤99999 拡張（同日 1500z 後半）**: 312176 候補・897 失敗
+   （ic 分布 {4:883, 5:13, 6:1}、K3468 CONIC-99999 と失敗数・
+   ic 分布が完全一致 — 独立実装の相互検証）。
+   上記の有限法則はすべて 16 倍帯でも不変:
+   R ≥ 16 everywhere、**R = 16 ⟹ witness（784/784、
+   すべて g=1・(r1,r2)=(4,4)）**、R ∈ {6,…,14} 不在、
+   **失敗 ⟹ R ≥ 32**（R=32 は h=5615 の 1 件のみ、残り 896 件は
+   R ≥ 64）、filter full 0 件、r1 ≥ 4（t²+h² = □ は計 4 件 =
+   h=2783, 7279, 20943, 27839、いずれも witness、r1 ∈ {27,27,27,25}、
+   b²+h² = □ は 0 件）、gInert = 0、shared-split 93089 件（29.8%）
+   の最小 R = 20。**EXCESS-BEYOND も拡張**: g=1 失敗 463 件の
+   過剰点 467 個、構造積一致 both = 0。Z3-FACTOR-FREE（整除・
+   punchline とも 0 件・不一致 0）と Z3-REDISTRIBUTE（構成検証
+   viol = 0）も 293165 候補で再確認。
+
+## 検証チャンク（richness-floor.js HMIN HMAX OUT）
+
+| HMIN–HMAX | 候補 | 失敗 | minR | minRfail | 出力 |
+|---|---|---|---|---|---|
+| 3–9999 | 19011 | 226 | 16 | 32 | rf-9999.json |
+| 10003–29999 | 54065 | 223 | 16 | 128 | rf-10003-29999.json |
+| 30003–49999 | 62727 | 159 | 16 | 96 | rf-30003-49999.json |
+| 50003–69999 | 66608 | 129 | 16 | 128 | rf-50003-69999.json |
+| 70003–89999 | 70969 | 96 | 16 | 160 | rf-70003-89999.json |
+| 90003–99999 | 38796 | 64 | 16 | 128 | rf-90003-99999.json |
+| 計 | 312176 | 897 | 16 | 32 | （viol は全チャンク空） |
+
+（rf-999.json は h ≤ 999 部分集合の明細用で総計には含めない。）
 
 ## 再現手順
 
 ```sh
 node scripts/richness-floor.js 3 999 outputs/rf-999.json
 node scripts/richness-floor.js 3 9999 outputs/rf-9999.json
+node scripts/richness-floor.js 10003 29999 outputs/rf-10003-29999.json
+node scripts/richness-floor.js 30003 49999 outputs/rf-30003-49999.json
+node scripts/richness-floor.js 50003 69999 outputs/rf-50003-69999.json
+node scripts/richness-floor.js 70003 89999 outputs/rf-70003-89999.json
+node scripts/richness-floor.js 90003 99999 outputs/rf-90003-99999.json
 node scripts/z3free-check.js 3 9999 outputs/z3free-9999.json
+node scripts/z3free-check.js 10003 99999 outputs/z3free-99999.json
 node scripts/z3redist-verify.js 3 9999 outputs/z3redist-9999.json
+node scripts/z3redist-verify.js 10003 99999 outputs/z3redist-99999.json
 node scripts/excess-beyond.js 3 9999 outputs/excess-beyond-9999.json
+# excess-beyond-99999.json は 5 チャンク + h≤9999 の統合
+# （チャンク実行: excess-beyond.js HMIN HMAX OUT、HMIN ∈
+#  {10003, 30003, 50003, 70003, 90003}、統合は jq。実行時間の
+#  都合で 300 秒チャンク分割が必要）。
 node scripts/z3-structure.js 999 outputs/z3-999.json   # 探索用（Z3 twist profile サンプル）
 ```
 
@@ -78,9 +117,15 @@ node scripts/z3-structure.js 999 outputs/z3-999.json   # 探索用（Z3 twist pr
 - `outputs/rf-999.json` — h ≤ 999 全数（992 候補・50 失敗）
 - `outputs/rf-9999.json` — h ≤ 9999 全数（19011 候補・226 失敗・
   smallR ≤ 32 全件・失敗全件・R ヒストグラム・gcd 分布）
-- `outputs/z3free-9999.json` — 4 同値関係の全件照合結果
-- `outputs/z3redist-9999.json` — 構成検証結果（違反 0）
-- `outputs/excess-beyond-9999.json` — 過剰点分類結果
+- `outputs/rf-10003-29999.json` … `outputs/rf-90003-99999.json` —
+  h ≤ 99999 の 5 チャンク（合計 293165 候補・671 失敗）
+- `outputs/z3free-9999.json` / `outputs/z3free-99999.json` —
+  4 punchline と実際の整除の全件照合結果
+- `outputs/z3redist-9999.json` / `outputs/z3redist-99999.json` —
+  構成検証結果（違反 0）
+- `outputs/excess-beyond-9999.json` — h ≤ 9999 の過剰点分類結果
+- `outputs/excess-beyond-99999.json` — h ≤ 99999 の統合
+  （463 失敗・467 過剰点・both = 0）
 - `outputs/z3-999.json` — h ≤ 999 の Z3 twist profile（探索データ）
 - `MANIFEST-sha256` — 全ファイルの sha256（MANIFEST 自身を除く）
 
@@ -90,7 +135,7 @@ node scripts/z3-structure.js 999 outputs/z3-999.json   # 探索用（Z3 twist pr
   **全称・初等証明付き**（K3469 本文）。機械検証は証明の転写ミスに
   対する独立検証であり、有限計算を全称の根拠にはしていない。
 - R = 16 ⟹ witness・失敗 ⟹ R ≥ 32・r1 ≥ 4・EXCESS-BEYOND は
-  h ≤ 9999 全数による**有限法則**（全称ではない）。
+  h ≤ 99999 全数（312176 候補）による**有限法則**（全称ではない）。
   失敗 ⟹ R ≥ 32 の証明済み下界は R ≥ 8（FILTER-BOUND + ic ≥ 4）。
 - 未解決: (1) shared-split（g > 1）での R ≥ 16（観測最小 20）、
   (2) r1 ≥ 4（r1 = 3 ⟺ t²+h² = p² の排除）、
