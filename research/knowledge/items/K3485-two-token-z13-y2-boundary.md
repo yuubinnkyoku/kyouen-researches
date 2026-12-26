@@ -2,7 +2,7 @@
 id: K3485
 title: 2トークン残余ゲーム z=13・y=2境界切片の全Grundy分類
 kind: proposition
-status: proved
+status: superseded
 topics: [grundy, residual-games]
 aliases: [two-token z13 y2 boundary slice]
 relations:
@@ -15,6 +15,9 @@ relations:
 - type: depends_on
   target: K1019
   note: C子の評価にz=12,y=2境界切片を使用する
+- type: related
+  target: K1025
+  note: 同一命題の先行公開 (2026-11-19)。本項は先行成果の確認漏れによる重複再発見であり、正本はK1025 (さらにK1099 y=2全z全称表の特殊例)。是正記録は research/log/2026-12-26-fastlane-duplicate-k3485-k3486-remediation.md
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-z13-y2-boundary-20261226/report.md
   role: proof
