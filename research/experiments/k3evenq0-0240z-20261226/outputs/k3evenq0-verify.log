@@ -1,0 +1,15 @@
+violators recorded: 10
+PASS M=425 q0=4 kx=1: D=4 z=2 (z even) Dx=0 Dy=3 M%8=1 factors={5: 2, 17: 1} pts=[(2, 5), (-4, 2), (4, 4)]
+PASS M=425 q0=4 kx=3: D=4 z=2 (z even) Dx=0 Dy=3 M%8=1 factors={5: 2, 17: 1} pts=[(-1, 5), (5, 2), (-3, 4)]
+PASS M=12325 q0=6 kx=1: D=4 z=-4 (z even) Dx=3 Dy=0 M%8=5 factors={5: 2, 17: 1, 29: 1} pts=[(17, 9), (-10, 15), (14, 13)]
+PASS M=12325 q0=6 kx=5: D=4 z=-4 (z even) Dx=3 Dy=0 M%8=5 factors={5: 2, 17: 1, 29: 1} pts=[(-16, 9), (11, 15), (-13, 13)]
+PASS M=166225 q0=8 kx=7: D=4 z=-4 (z even) Dx=4 Dy=0 M%8=1 factors={5: 2, 61: 1, 109: 1} pts=[(51, 3), (-17, 48), (47, 20)]
+PASS M=166225 q0=8 kx=1: D=4 z=-4 (z even) Dx=4 Dy=0 M%8=1 factors={5: 2, 61: 1, 109: 1} pts=[(-50, 3), (18, 48), (-46, 20)]
+PASS M=331409 q0=10 kx=3: D=5 z=-5 (z ODD) Dx=5 Dy=0 M%8=1 factors={13: 2, 37: 1, 53: 1} pts=[(56, 16), (-24, 52), (51, 28)]
+PASS M=331409 q0=10 kx=7: D=5 z=-5 (z ODD) Dx=5 Dy=0 M%8=1 factors={13: 2, 37: 1, 53: 1} pts=[(-55, 16), (25, 52), (-50, 28)]
+PASS M=9968425 q0=8 kx=3: D=5 z=-5 (z ODD) Dx=4 Dy=0 M%8=1 factors={5: 2, 373: 1, 1069: 1} pts=[(395, 15), (-53, 391), (391, 58)]
+PASS M=9968425 q0=8 kx=5: D=5 z=-5 (z ODD) Dx=4 Dy=0 M%8=1 factors={5: 2, 373: 1, 1069: 1} pts=[(-394, 15), (54, 391), (-390, 58)]
+EQ-2 (q0=2 => k even) sample check: PASS
+EQ-4 (q0=4, M%8=5 => empty) sample check: PASS
+unique violator classes verified: 10, failures: 0
+exit=0
