@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3473
   note: "同じround19の独立進展: a19 trade compact消去。balanced C8負は新2cover非存在を意味しない"
+- type: related
+  target: K3477
+  note: "round21でC4版完了: 明示order4 8元素×28choices=224/224 CP-SAT・HiGHS両方INFEASIBLE、known10080 balanced0 each。C8/C4とも新規候補0"
 artifacts:
 - path: research/experiments/w37-balanced-c8-round19-20261226/README.md
   role: source

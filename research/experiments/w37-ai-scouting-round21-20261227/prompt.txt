@@ -1,0 +1,11 @@
+Act as a skeptical research mathematician. Scout genuinely fresh, concrete finite attacks on W(3,7): 400 points, 400 isotropic lines, 8 points per line. A 2-cover is 100 lines meeting each point exactly twice. Answer from this prompt alone; no tools or code.
+
+Verified frontier (round 20/21):
+- Trade bounds: a=19 compact Gamma-degree pattern enumeration gave 175/175 INF, conditional on nonpartial structure; direct full-400 model only 8/55 INF, 47 unresolved. So a>=20 is conditional; partial-spread a20 is open. At a=20 compact gives 350 cases; a=21..23 pattern counts explode. a18 and partial a15..19 are excluded.
+- Symmetry: all known explicit 2-covers lie in one PGSp(4,7) orbit; any new one is asymmetric. Balanced C8 slice (choose 2 from each of 49 long orbits plus 2 short lines): all 140 short choices negative; known 10,080 covers have zero balanced weightings. C4 repair slice (98 size-4 orbits, choose 1 each plus 2 of 16 short lines) untested.
+- Fixed Y0: guided local search escapes the old E=16 basin into an E=24 zero-energy-change plateau (2937 masks); no E<16 or E=0 found. Exact local-neighborhood exploration is active, not exhausted. Y0 extends to an m4 cover iff a 2-cover disjoint from Y0 exists; any such cover must be asymmetric.
+- CEGAR stabilizer avoidance and randomized XOR/SAT returned only known-orbit models.
+
+Dead/low-yield: generic random/local search; plain SAT; disjoint spreads; m2 pair hybrids/trades; balanced C8; symmetric classes.
+
+Give at most 4 ranked, genuinely fresh finite directions, each tagged (A) first trivial-Aut asymmetric/new-profile 2-cover, (B) Y0 existence proof/exclusion or a proved energy descent, or (C) trade lower bound beyond compact patterns. For each: exact finite object; first computation with sizes/cost/certificate; what positive or negative proves; pitfalls; calibrated compute-hour odds. Prefer structural, algebraic, or alternative encodings over generic search. Total answer <=350 words.

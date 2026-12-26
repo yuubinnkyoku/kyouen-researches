@@ -1,0 +1,27 @@
+{
+  "tag": "deepseek",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "4b64851c04280995a7f7f58cd9d0822803dc37d5b42c8a14268486f8a576b5ff",
+  "prompt_chars": 1964,
+  "command": "opencode run --standalone --auto -m \"opencode/deepseek-v4.1-flash-free\" --format json <prompt via stdin>",
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round21-ai\\deepseek\\work",
+  "timeout_sec": 210,
+  "timed_out": false,
+  "exit_code": 1,
+  "started": "2026-12-27T01:54:46.3452278+09:00",
+  "ended": "2026-12-27T01:55:04.8247916+09:00",
+  "wall_sec": 18.48,
+  "stdout_bytes": 178,
+  "stderr_bytes": 0,
+  "raw_lines": 1,
+  "text_events": 0,
+  "errors": [
+    "Transport: ETIMEDOUT: Unable to connect. Is the computer able to access the url?"
+  ],
+  "answer_file": "deepseek.answer.md",
+  "answer_chars": 0,
+  "answer_words": 0,
+  "raw_stdout": "deepseek.raw.stdout.jsonl",
+  "raw_stderr": "deepseek.raw.stderr.txt"
+}

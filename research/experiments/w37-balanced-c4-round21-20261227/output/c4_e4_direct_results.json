@@ -1,0 +1,959 @@
+{
+ "tag": "e4_direct",
+ "element_index": 4,
+ "seed": 1,
+ "time_limit": 15.0,
+ "workers": 2,
+ "procs": 8,
+ "max_solutions": 1,
+ "symbreak": "none",
+ "extra_params": {},
+ "elapsed": 95.66,
+ "element_meta": {
+  "index": 4,
+  "seed": 5120,
+  "M": [
+   [
+    6,
+    2,
+    5,
+    3
+   ],
+   [
+    4,
+    6,
+    5,
+    4
+   ],
+   [
+    1,
+    3,
+    0,
+    4
+   ],
+   [
+    2,
+    6,
+    4,
+    2
+   ]
+  ],
+  "symplectic": true,
+  "projective_order": 4,
+  "scalar": 6,
+  "point_cycle_type": {
+   "4": 100
+  },
+  "line_cycle_type": {
+   "2": 4,
+   "4": 98
+  },
+  "stored_line_orbits_match": true,
+  "long_line_orbits": 98,
+  "long_lines": 392,
+  "short_orbits": [
+   [
+    89,
+    302
+   ],
+   [
+    98,
+    358
+   ],
+   [
+    145,
+    356
+   ],
+   [
+    217,
+    237
+   ]
+  ],
+  "short_lines": [
+   89,
+   98,
+   145,
+   217,
+   237,
+   302,
+   356,
+   358
+  ],
+  "short_line_pool_size": 8,
+  "short_choice_count": 28,
+  "short_pair_intersection_hist": {
+   "0": 28
+  },
+  "short_pair_intersections_all_zero": true,
+  "point_short_degree_hist": {
+   "0": 336,
+   "1": 64
+  },
+  "short_point_count": 64,
+  "whole_short_point_orbits": 16,
+  "partial_short_point_orbits": 0,
+  "t_short_line_perm": [
+   5,
+   7,
+   6,
+   4,
+   3,
+   0,
+   2,
+   1
+  ],
+  "t_short_line_cycles": [
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    7
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    3,
+    4
+   ]
+  ],
+  "t_choice_perm": [
+   26,
+   25,
+   22,
+   19,
+   4,
+   15,
+   10,
+   27,
+   24,
+   21,
+   6,
+   17,
+   12,
+   23,
+   20,
+   5,
+   16,
+   11,
+   18,
+   3,
+   14,
+   9,
+   2,
+   13,
+   8,
+   1,
+   0,
+   7
+  ],
+  "t_choice_cycles": [
+   [
+    0,
+    26
+   ],
+   [
+    1,
+    25
+   ],
+   [
+    2,
+    22
+   ],
+   [
+    3,
+    19
+   ],
+   [
+    4
+   ],
+   [
+    5,
+    15
+   ],
+   [
+    6,
+    10
+   ],
+   [
+    7,
+    27
+   ],
+   [
+    8,
+    24
+   ],
+   [
+    9,
+    21
+   ],
+   [
+    11,
+    17
+   ],
+   [
+    12
+   ],
+   [
+    13,
+    23
+   ],
+   [
+    14,
+    20
+   ],
+   [
+    16
+   ],
+   [
+    18
+   ]
+  ],
+  "t_choice_orbit_count": 16,
+  "t_long_line_perm": [
+   258,
+   90,
+   195,
+   314,
+   203,
+   369,
+   139,
+   19,
+   386,
+   91,
+   218,
+   55,
+   298,
+   138,
+   178,
+   350,
+   147,
+   30,
+   82,
+   166,
+   325,
+   239,
+   99,
+   37,
+   129,
+   357,
+   229,
+   336,
+   158,
+   257,
+   261,
+   260,
+   256,
+   255,
+   259,
+   9,
+   279,
+   251,
+   4,
+   265,
+   286,
+   293,
+   272,
+   27,
+   58,
+   182,
+   317,
+   247,
+   382,
+   123,
+   105,
+   373,
+   221,
+   344,
+   191,
+   76,
+   47,
+   22,
+   262,
+   328,
+   204,
+   193,
+   69,
+   127,
+   359,
+   116,
+   342,
+   202,
+   32,
+   275,
+   183,
+   225,
+   232,
+   5,
+   205,
+   212,
+   245,
+   238,
+   159,
+   80,
+   335,
+   207,
+   119,
+   374,
+   295,
+   301,
+   299,
+   300,
+   8,
+   297,
+   302,
+   284,
+   45,
+   321,
+   206,
+   100,
+   168,
+   148,
+   384,
+   307,
+   201,
+   278,
+   42,
+   72,
+   388,
+   14,
+   391,
+   385,
+   390,
+   389,
+   387,
+   120,
+   198,
+   40,
+   327,
+   355,
+   249,
+   227,
+   303,
+   200,
+   285,
+   126,
+   376,
+   34,
+   60,
+   235,
+   196,
+   107,
+   68,
+   362,
+   323,
+   276,
+   43,
+   194,
+   79,
+   268,
+   383,
+   231,
+   115,
+   273,
+   197,
+   208,
+   24,
+   73,
+   332,
+   157,
+   199,
+   185,
+   192,
+   6,
+   164,
+   171,
+   170,
+   282,
+   59,
+   331,
+   114,
+   226,
+   20,
+   211,
+   322,
+   146,
+   377,
+   154,
+   266,
+   17,
+   378,
+   106,
+   274,
+   162,
+   330,
+   98,
+   15,
+   53,
+   54,
+   52,
+   51,
+   56,
+   50,
+   0,
+   130,
+   234,
+   353,
+   291,
+   75,
+   186,
+   16,
+   250,
+   361,
+   187,
+   83,
+   242,
+   306,
+   21,
+   339,
+   67,
+   233,
+   122,
+   283,
+   347,
+   18,
+   351,
+   2,
+   372,
+   379,
+   365,
+   358,
+   346,
+   108,
+   167,
+   23,
+   309,
+   367,
+   292,
+   334,
+   181,
+   248,
+   150,
+   370,
+   44,
+   66,
+   241,
+   153,
+   113,
+   74,
+   368,
+   329,
+   289,
+   33,
+   188,
+   102,
+   280,
+   364,
+   121,
+   267,
+   160,
+   237,
+   41,
+   366,
+   61,
+   338,
+   175,
+   174,
+   179,
+   173,
+   11,
+   176,
+   177,
+   39,
+   287,
+   316,
+   210,
+   180,
+   81,
+   109,
+   349,
+   128,
+   311,
+   243,
+   49,
+   281,
+   165,
+   219,
+   220,
+   10,
+   216,
+   217,
+   215,
+   214,
+   190,
+   62,
+   310,
+   230,
+   149,
+   356,
+   270,
+   319,
+   305,
+   312,
+   3,
+   333,
+   340,
+   326,
+   290,
+   35,
+   315,
+   223,
+   65,
+   156,
+   381,
+   112,
+   371,
+   313,
+   236,
+   254,
+   25,
+   101,
+   271,
+   155,
+   46,
+   240,
+   118,
+   308,
+   85,
+   71,
+   64,
+   97,
+   57,
+   1,
+   78,
+   89,
+   348,
+   296,
+   318,
+   36,
+   111,
+   189,
+   86,
+   213,
+   380,
+   172,
+   341,
+   125,
+   252,
+   88,
+   28,
+   222,
+   288,
+   163,
+   145,
+   363,
+   12,
+   136,
+   137,
+   135,
+   134,
+   132,
+   133,
+   87,
+   337,
+   31,
+   354,
+   263,
+   104,
+   244,
+   77,
+   253,
+   161,
+   29,
+   228,
+   320,
+   95,
+   94,
+   92,
+   93,
+   13,
+   96,
+   84,
+   352,
+   277,
+   343,
+   26,
+   142,
+   152,
+   103,
+   224,
+   345,
+   184,
+   304,
+   143,
+   264,
+   70,
+   38,
+   246,
+   269,
+   169,
+   140,
+   375,
+   7,
+   124,
+   131,
+   117,
+   110,
+   144,
+   151,
+   63,
+   324,
+   48,
+   360,
+   294,
+   141,
+   209
+  ],
+  "o0_sequence": [
+   0,
+   258,
+   243,
+   179
+  ]
+ },
+ "statuses": {
+  "INFEASIBLE": 28
+ },
+ "results": [
+  {
+   "choice_index": 0,
+   "choice": [
+    0,
+    1
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.85,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 1,
+   "choice": [
+    0,
+    2
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.332,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 2,
+   "choice": [
+    0,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.637,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 3,
+   "choice": [
+    0,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.392,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 4,
+   "choice": [
+    0,
+    5
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.901,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 5,
+   "choice": [
+    0,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.223,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 6,
+   "choice": [
+    0,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.837,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 7,
+   "choice": [
+    1,
+    2
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.34,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 8,
+   "choice": [
+    1,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.057,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 9,
+   "choice": [
+    1,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.365,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 10,
+   "choice": [
+    1,
+    5
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.962,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 11,
+   "choice": [
+    1,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.577,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 12,
+   "choice": [
+    1,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.831,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 13,
+   "choice": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.23,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 14,
+   "choice": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.146,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 15,
+   "choice": [
+    2,
+    5
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.617,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 16,
+   "choice": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.137,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 17,
+   "choice": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.112,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 18,
+   "choice": [
+    3,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.303,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 19,
+   "choice": [
+    3,
+    5
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.956,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 20,
+   "choice": [
+    3,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.333,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 21,
+   "choice": [
+    3,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.203,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 22,
+   "choice": [
+    4,
+    5
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.226,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 23,
+   "choice": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.859,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 24,
+   "choice": [
+    4,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.768,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 25,
+   "choice": [
+    5,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.759,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 26,
+   "choice": [
+    5,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 1.064,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  },
+  {
+   "choice_index": 27,
+   "choice": [
+    6,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "elapsed": 0.739,
+   "solutions": [],
+   "model_stats": {},
+   "symbreak": []
+  }
+ ],
+ "solutions_validated": []
+}

@@ -1,6 +1,6 @@
 ---
 id: K3475
-title: "固定Y0残差のGLS動的penalty/多親探索はE16 support basinを脱出し新E24 plateauを発見: 2937 distinct E24 masks（2910新、loads{1:12,2:376,3:12}、1662 ordered defect supports、1835はdefect全てD外）・GLS alone2008 distinct E24。但しE<16観測0・E0なし、E16は旧4 masksのみ・2-opt厳密+16、全探索・recombination/warm tabuも新floorなし。有界heuristic負"
+title: "固定Y0残差のGLS動的penalty/多親探索はE16 support basinを脱出し新E24 plateauを発見: 2937 distinct E24 masks（2910新、loads{1:12,2:376,3:12}、1662 ordered defect supports、1835はdefect全てD外）・GLS alone2008 distinct E24。round21 exact CP-SAT局所再最適化はE16全4 masksでtouch k28（k≤68 neighborhoods含む）OPTIMAL16・E0 INFEASIBLE、E24 17 seeds touch OPTIMAL24、新E24 masks3個発見（≥2940観測）。E<16/E0は依然観測0、bounded/local-only"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -42,7 +42,16 @@ artifacts:
 - path: research/experiments/w37-y0-escape-round19-20261226/gls_main.tsv
   role: data
   note: "GLS main raw VISIT/TASK rows。2008 distinct E24 masks等の証拠"
-scope: "有界heuristic局所探索。E0 witnessなし、観測最低E16。E24 plateauは観測された有限sampleで大域分類でない。SAT/CP-SAT/exact cover/DRATなし、固定Y0存在/非存在を証明しない。"
+- path: research/experiments/w37-y0-plateau-round21-20261227/results_summary.json
+  role: certificate
+  note: "round21 exact局所CP-SAT: E16 touch k28–68等OPTIMAL16、E0 INFEASIBLE4 seeds、E24 17 seeds OPTIMAL24、新E24 masks3・distinct≥2940、statuses/bounds/limits"
+- path: research/experiments/w37-y0-plateau-round21-20261227/REPORT.md
+  role: source
+  note: "詳細: tangent linearization energy exact、fixedF/exchange neighborhoods、全46 valid rows、OPTIMAL/FEASIBLE/INFEASIBLE/UNKNOWN内訳、限界"
+- path: research/experiments/w37-y0-plateau-round21-20261227/cpsat_local.py
+  role: solver
+  note: "E16/E24 fixedF/exchange局所再最適化CP-SAT、独立hex再計算検証"
+scope: "round19有界heuristic＋round21限定近傍exact CP-SAT。E0 witnessなし、観測最低E16。E24 plateauは観測された有限sampleで大域分類でない。Round21のexact最適性は明示局所近傍のみ（E16 touch k≤68等、E24 17 seeds touch）で、全問題k100 E16:0はFEASIBLE16/bound0・E24 exchange k3..6はUNKNOWN。Global E<16/E0非存在は証明しない。固定Y0存在/非存在は未決。"
 evidence: |
   **(1) 独立監査**
   Worker y0-escape19がtracked round18 `ls.c`/raw TSVs/geometryから再出発。
@@ -97,6 +106,35 @@ evidence: |
   あるがE0/E<16は一度も観測されず、固定Y0 disjoint解は未取得。
   Bounded stochastic heuristicであり大域下限・非存在証明ではない。SAT/CP-SAT/
   exact cover/DRATはround19実行していない。固定Y0は未解決のまま。
+  **(6) round21追記: 限定近傍のexact CP-SAT再最適化**
+  OR-Tools CP-SAT9.15.6755、energy exact linearization load∈0..6で
+  Σep=(load−2)² exact。fixedF=seed SからF本外し、残りを固定し候補C全体から
+  |F|本選び直す近傍。exchange=selectedからt本除きunselectedからt本追加する
+  full t-swap ball。全戻りhex独立decode・E再計算一致。valid46 rows:
+  OPTIMAL31・FEASIBLE5・INFEASIBLE5・UNKNOWN5、solver wall合計1210.2秒、
+  max70.655秒、E0 hit0、minE16。
+  - **E16全4 distinct masks**: touch F（k=28、defect点に触れるselected lines）
+    で各々 **OPTIMAL objective=bound=16**（元seedを返す）。同じ近傍で
+    **E=0 decision INFEASIBLE4/4**（0.23–0.41秒）、E≤14 decision INFEASIBLE
+    （1.87秒）。
+  - E16:0 wider fixedF touch+extras n=2,4,8,16,24,32,40（k=30..68、最大でも
+    32 lines固定）全て **OPTIMAL16/bound16**。n=48,56,64,72（k=76..100）は
+    FEASIBLE incumbent16、dual bounds10,0,0,0で28秒以内に未証明。
+    **k=100は全問題**でOPTIMALではない。exchange full ball k=3,6,10
+    OPTIMAL16/16、k=8はFEASIBLE16/bound4でinconclusive。
+  - **E24 17 seeds**（round19 D外例1＋round18系8＋GLS outside-D8）で
+    touch fixedF k=29..43: **17/17 OPTIMAL24/bound24**、近傍内E<24なし。
+    E24 exchange k=3..6でE≤22 decision 4 rows UNKNOWN70秒、改善未発見。
+  - **副産物**: exact再最適化が14 alternate E24 masksを返し、そのうち
+    **3 masksはround19 2937 censusに無い新観測**（0-delta 1-line swap2・
+    2-line swap1）。再計算E24・hist{1:12,2:376,3:12}。
+    例 `0c248886013009129015009404d260824040b2019402908608248c201282218129202403422b014108a0900e430131040a04`。
+    よって観測E24 distinct **≥2940**（大域分類でなく観測下界）。
+  - Rank probe: full/free incidence rank225 over GF(2)・mod6 primes、
+    kernel dims175/75。単純linear uniquenessではE0を排除できず未決。
+  - 従ってround21はE16 valley局所最適性をexactに強め、E24 plateauに新しい
+    観測点を加えたが **E<16/E0は依然0、global非存在は未証明**。
+    tracked `w37-y0-plateau-round21-20261227`0.3MB raw/results/report。
 ---
 
 ## 要約
@@ -107,4 +145,8 @@ D=L103∪H117 support basinを脱出し、**2937 distinct E24 masks**（2910新�
 loads{1:12,2:376,3:12}、1662 ordered defect supports、1835 masksは欠損点が
 全てD外）を訪問しました。Kicked ILS・recombination・warm tabuも試しましたが、
 **E0なし・E<16は観測0**、観測最低Eは依然16。固定Y0 disjoint解は未取得で、
-これは有界heuristic負であり非存在証明ではありません。
+これは有界heuristic負であり非存在証明ではありません。Round21のexact CP-SATは
+E16全4 masksのtouch近傍（k28、拡張k≤68の多く）でE=16が局所最適・E0/≤14
+infeasible、E24 17 seeds touch近傍で24が最適と証明し、新E24 masks3個を追加
+（観測≥2940）。ただしfull problem k100や広いexchangeは未証明・UNKNOWNで、
+大域的なE<16/E0非存在は依然未解決です。

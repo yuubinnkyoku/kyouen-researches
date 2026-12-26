@@ -1,0 +1,52 @@
+{
+ "model": "compact_pattern_general_v1",
+ "rep": [
+  4,
+  6
+ ],
+ "pattern": "D2213",
+ "status": "INFEASIBLE",
+ "workers": 1,
+ "internal_limit_s": 120.0,
+ "seed": 2026122620,
+ "build_s": 0.437,
+ "wall_s": 1.039,
+ "solve_s": 0.598,
+ "conflicts": 0,
+ "branches": 0,
+ "timestamp": "2026-12-27 02:21:27",
+ "a": 20,
+ "p": {
+  "r0": 2,
+  "r1d": 2,
+  "s1": 1,
+  "s2": 3
+ },
+ "Pc": {
+  "a0": 1,
+  "a1": 1,
+  "r1": 7,
+  "r2": 9,
+  "none": 0
+ },
+ "Nc": {
+  "a0": 8,
+  "a1": 8,
+  "r1": 0,
+  "r2": 2,
+  "none": 0
+ },
+ "nP": 196,
+ "nN": 147,
+ "shared": 147,
+ "nmodel_vars": 715,
+ "nmodel_constraints": 6456,
+ "OTHER": 18,
+ "MAX_DEG": 5,
+ "EDGE_SUM": 6,
+ "MAX_S": 8,
+ "fixed_n2": null,
+ "n2_upper": 14,
+ "add_edge": true,
+ "add_class_degree_lb": true
+}

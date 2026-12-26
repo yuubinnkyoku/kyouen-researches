@@ -1,0 +1,954 @@
+{
+ "scope": "a=19 nonpartial direct full-400-line CP-SAT: tracked round19 final + round21 scratch confirmations",
+ "n_cases": 55,
+ "status_counts": {
+  "INFEASIBLE": 14,
+  "UNKNOWN": 41
+ },
+ "all_55_infeasible": false,
+ "any_found": false,
+ "by_n2": {
+  "1": {
+   "r23": "INFEASIBLE",
+   "r24": "INFEASIBLE",
+   "r26": "INFEASIBLE",
+   "r27": "INFEASIBLE",
+   "r46": "INFEASIBLE"
+  },
+  "2": {
+   "r23": "INFEASIBLE",
+   "r24": "INFEASIBLE",
+   "r26": "INFEASIBLE",
+   "r27": "INFEASIBLE",
+   "r46": "INFEASIBLE"
+  },
+  "3": {
+   "r23": "INFEASIBLE",
+   "r24": "INFEASIBLE",
+   "r26": "INFEASIBLE",
+   "r27": "UNKNOWN",
+   "r46": "INFEASIBLE"
+  },
+  "4": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "5": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "6": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "7": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "8": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "9": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "10": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  },
+  "11": {
+   "r23": "UNKNOWN",
+   "r24": "UNKNOWN",
+   "r26": "UNKNOWN",
+   "r27": "UNKNOWN",
+   "r46": "UNKNOWN"
+  }
+ },
+ "round21_history": [
+  {
+   "case": "n3_r23",
+   "previous": "UNKNOWN",
+   "new": "INFEASIBLE",
+   "wall": 126.72,
+   "conflicts": 1019,
+   "branches": 78264,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p1_n3",
+   "file": "output/direct/confirm300_w8_p1_n3/n3_r23.json"
+  },
+  {
+   "case": "n3_r24",
+   "previous": "UNKNOWN",
+   "new": "INFEASIBLE",
+   "wall": 243.42,
+   "conflicts": 3080,
+   "branches": 653674,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p1_n3",
+   "file": "output/direct/confirm300_w8_p1_n3/n3_r24.json"
+  },
+  {
+   "case": "n3_r26",
+   "previous": "UNKNOWN",
+   "new": "INFEASIBLE",
+   "wall": 121.74,
+   "conflicts": 1761,
+   "branches": 61216,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p1_n3",
+   "file": "output/direct/confirm300_w8_p1_n3/n3_r26.json"
+  },
+  {
+   "case": "n3_r27",
+   "previous": "UNKNOWN",
+   "new": "UNKNOWN",
+   "wall": 300.59,
+   "conflicts": 1639,
+   "branches": 365668,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p1_n3",
+   "file": "output/direct/confirm300_w8_p1_n3/n3_r27.json"
+  },
+  {
+   "case": "n3_r46",
+   "previous": "UNKNOWN",
+   "new": "INFEASIBLE",
+   "wall": 288.5,
+   "conflicts": 2128,
+   "branches": 88912,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p1_n3",
+   "file": "output/direct/confirm300_w8_p1_n3/n3_r46.json"
+  },
+  {
+   "case": "n2_r23",
+   "previous": "UNKNOWN",
+   "new": "INFEASIBLE",
+   "wall": 168.46,
+   "conflicts": 7773,
+   "branches": 580711,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p2_n2",
+   "file": "output/direct/confirm300_w8_p2_n2/n2_r23.json"
+  },
+  {
+   "case": "n2_r46",
+   "previous": "UNKNOWN",
+   "new": "INFEASIBLE",
+   "wall": 151.26,
+   "conflicts": 6995,
+   "branches": 553004,
+   "timeout": 300.0,
+   "workers": 8,
+   "seed": 2026122619,
+   "tag": "confirm300_w8_p2_n2",
+   "file": "output/direct/confirm300_w8_p2_n2/n2_r46.json"
+  }
+ ],
+ "cases": [
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 36.67,
+   "conflicts": 117214,
+   "branches": 359611,
+   "timeout": 180.0,
+   "workers": 8
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 9.46,
+   "conflicts": 774,
+   "branches": 57407,
+   "timeout": 240.0,
+   "workers": 4
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 2.18,
+   "conflicts": 154,
+   "branches": 12658,
+   "timeout": 180.0,
+   "workers": 8
+  },
+  {
+   "n2": 1,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 17.89,
+   "conflicts": 40362,
+   "branches": 149395,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 1,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 32.41,
+   "conflicts": 102632,
+   "branches": 302031,
+   "timeout": 180.0,
+   "workers": 8
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "source": "round21_scratch",
+   "wall": 168.46,
+   "conflicts": 7773,
+   "branches": 580711,
+   "timeout": 300.0,
+   "workers": 8
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 132.15,
+   "conflicts": 145902,
+   "branches": 1031151,
+   "timeout": 180.0,
+   "workers": 8
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 126.86,
+   "conflicts": 329435,
+   "branches": 907497,
+   "timeout": 180.0,
+   "workers": 8
+  },
+  {
+   "n2": 2,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "INFEASIBLE",
+   "source": "tracked_round19_final",
+   "wall": 154.05,
+   "conflicts": 9344,
+   "branches": 469894,
+   "timeout": 180.0,
+   "workers": 8
+  },
+  {
+   "n2": 2,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "source": "round21_scratch",
+   "wall": 151.26,
+   "conflicts": 6995,
+   "branches": 553004,
+   "timeout": 300.0,
+   "workers": 8
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "INFEASIBLE",
+   "source": "round21_scratch",
+   "wall": 126.72,
+   "conflicts": 1019,
+   "branches": 78264,
+   "timeout": 300.0,
+   "workers": 8
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "INFEASIBLE",
+   "source": "round21_scratch",
+   "wall": 243.42,
+   "conflicts": 3080,
+   "branches": 653674,
+   "timeout": 300.0,
+   "workers": 8
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "source": "round21_scratch",
+   "wall": 121.74,
+   "conflicts": 1761,
+   "branches": 61216,
+   "timeout": 300.0,
+   "workers": 8
+  },
+  {
+   "n2": 3,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 44.93,
+   "conflicts": 196,
+   "branches": 9168,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 3,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "INFEASIBLE",
+   "source": "round21_scratch",
+   "wall": 288.5,
+   "conflicts": 2128,
+   "branches": 88912,
+   "timeout": 300.0,
+   "workers": 8
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.0,
+   "conflicts": 188,
+   "branches": 11970,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 164,
+   "branches": 11617,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 224,
+   "branches": 8672,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 4,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.0,
+   "conflicts": 210,
+   "branches": 12361,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 4,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.02,
+   "conflicts": 175,
+   "branches": 16326,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 225,
+   "branches": 11927,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.02,
+   "conflicts": 243,
+   "branches": 11618,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 254,
+   "branches": 28495,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 5,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.05,
+   "conflicts": 128,
+   "branches": 13405,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 5,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.0,
+   "conflicts": 148,
+   "branches": 9336,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 104,
+   "branches": 13391,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 157,
+   "branches": 11889,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 114,
+   "branches": 13010,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 6,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.02,
+   "conflicts": 133,
+   "branches": 12887,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 6,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.04,
+   "conflicts": 102,
+   "branches": 14898,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 105,
+   "branches": 13457,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.04,
+   "conflicts": 50,
+   "branches": 5866,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 44.97,
+   "conflicts": 205,
+   "branches": 16227,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 7,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.02,
+   "conflicts": 140,
+   "branches": 14732,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 7,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 163,
+   "branches": 12558,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.02,
+   "conflicts": 93,
+   "branches": 11099,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 124,
+   "branches": 11872,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.02,
+   "conflicts": 159,
+   "branches": 14618,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 8,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.01,
+   "conflicts": 105,
+   "branches": 13878,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 8,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 9,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 43.75,
+   "conflicts": 51,
+   "branches": 5380,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 9,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.1,
+   "conflicts": 52,
+   "branches": 12606,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 9,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 44.97,
+   "conflicts": 51,
+   "branches": 13048,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 9,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 44.46,
+   "conflicts": 28,
+   "branches": 6279,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 9,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 44.85,
+   "conflicts": 50,
+   "branches": 11298,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 10,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": 45.07,
+   "conflicts": 37,
+   "branches": 7302,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 10,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 10,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 10,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 10,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 11,
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 11,
+   "rep": [
+    2,
+    4
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 11,
+   "rep": [
+    2,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 11,
+   "rep": [
+    2,
+    7
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  },
+  {
+   "n2": 11,
+   "rep": [
+    4,
+    6
+   ],
+   "status": "UNKNOWN",
+   "source": "tracked_round19_final",
+   "wall": null,
+   "conflicts": null,
+   "branches": null,
+   "timeout": 45.0,
+   "workers": 1
+  }
+ ]
+}

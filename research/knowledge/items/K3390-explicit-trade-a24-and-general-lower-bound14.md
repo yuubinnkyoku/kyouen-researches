@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457がa18 direct40/40＋compact75/75 INFEASIBLE→a18不存在computational・一般下界a≥19計算的、round19 K3473 compact a19 175/175 INFEASIBLE→a19不存在conditional computational・一般下界a≥20 conditional（direct8/55のみ、厳密下界a≥15不変）。開範囲一般a20..23/部分spread a20..23"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457がa18 direct40/40＋compact75/75 INFEASIBLE→a18不存在computational・一般下界a≥19計算的、round19 K3473 compact a19 175/175 INFEASIBLE→a19不存在conditional computational・一般下界a≥20 conditional（direct8/55、round21に14/55へ前進、厳密下界a≥15不変）。round21 K3476 a20 nonpartial compact70patterns×5=350/350 INFEASIBLE→nonpartial下界a≥21 conditional、partial-spread a20はUNKNOWN openのためgeneral下界a≥20のまま。開範囲一般partial a20・a21..23/部分spread a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -263,6 +263,15 @@ evidence: |
   一般下界a≥20 conditional computational**（厳密a≥15不変）。Direct full400独立
   モデルは8/55 INFのみで全数確認は未完、DRATなし。未決一般a20..23、
   partial a20..23。
+  **(round21追記) a20 nonpartial compact350/350 INFEASIBLE→nonpartial下界a≥21 conditional**
+  K3476: a20非partialを一般class-count式 `none=a−12−S`、次数≤5、edge sum≤6、
+  S=4..8で **70 patterns×5 reps=350/350 CP-SAT INFEASIBLE**（solve max64.559秒、
+  driver wall740.56秒、audit/regression合格）。よって **a20 nonpartial不存在
+  conditional computational→nonpartial下界a≥21 conditional**。ただし
+  partial-spread a20はround9 UNKNOWNに加えround21 2 encodingsともUNKNOWNで
+  **OPEN**。従って全trade general下界は **a≥20 conditional computationalのまま**。
+  Direct a19 full400はround21に14/55 INF（n2≤3全15件）へ前進、残り41UNKNOWN。
+  DRATなし。厳密a≥15不変。未決一般partial a20・a21..23、partial a20..23。
 ---
 
 ## 要約
@@ -278,7 +287,7 @@ evidence: |
 （有限計算）**。round17 K3445がa17 all25 normalized CP-SAT INFEASIBLEで
 **a17不存在computational**、round18 K3457がa18 direct40/40＋compact75/75
 INFEASIBLEで**a18不存在computational**、一般下界は**a≥19 computational**へ更新。
-round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。未決範囲は一般**a20..23**、partial-spread a20..23。証人は得られていない。
+round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。round21 K3476がa20 nonpartial compact350/350負→**nonpartial下界a≥21 conditional**へ前進したが、partial-spread a20は2 encodingsともUNKNOWNでopenのため**全trade一般下界はa≥20 conditionalのまま**。未決範囲は一般partial a20・a21..23、partial-spread a20..23。証人は得られていない。
 
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

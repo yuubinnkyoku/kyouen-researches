@@ -1,6 +1,6 @@
 ---
 id: K3473
-title: "a=19 incidence trade: compact Gamma-degree/class-count pattern CP-SATが35 patterns×5 H8 reps=175/175 INFEASIBLE（≤12.381秒、監査合格）→a19不存在computational・一般下界a≥20 conditional（厳密a≥15不変）。Direct full400-line CP-SATは別途n1全5＋n2の3件=8/55 INFEASIBLE・残りUNKNOWN/timeoutで独立direct全数確認は未完"
+title: "a=19 incidence trade: compact Gamma-degree/class-count pattern CP-SATが35 patterns×5 H8 reps=175/175 INFEASIBLE（≤12.381秒、監査合格）→a19不存在computational・一般下界a≥20 conditional（厳密a≥15不変）。Round21 direct full400-line CP-SATはn2≤3全15件を含む14/55 INFEASIBLEへ前進、残り41 UNKNOWNで独立direct全数確認は未完。partial a20はround21もUNKNOWN open"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -46,7 +46,13 @@ artifacts:
 - path: research/experiments/w37-a19-trade-round19-20261226/output/report_tables.txt
   role: data
   note: "compact/direct集計表（worker生成）"
-scope: "compact175/175 INFEASIBLEはOR-Tools CP-SAT statusとGamma-degree/class-count還元・演算監査に依存。Direct full400独立モデルは8/55 INFのみで残りUNKNOWN/EXTERNAL_TIMEOUT、全数direct確認ではない。DRAT/独立SAT engine crosscheckなし。a19不存在→a≥20はconditional computational、厳密a≥15不変、open a20..23。新2cover/Y0非存在は意味しない。"
+- path: research/experiments/w37-direct-trade-round21-20261227/output/direct_round21_summary.json
+  role: certificate
+  note: "round21 direct a19追試: 最終14/55 INFEASIBLE・41UNKNOWN・FOUND0。n2≤3全15件INF、n4..11全40件とn3r27がUNKNOWN"
+- path: research/experiments/w37-direct-trade-round21-20261227/REPORT.md
+  role: source
+  note: "direct a19追加6件の内訳・時間、partial a20 2encodings UNKNOWNと正control、限界"
+scope: "compact175/175 INFEASIBLEはOR-Tools CP-SAT statusとGamma-degree/class-count還元・演算監査に依存。Direct full400独立モデルはround21で14/55 INF（n2≤3全15件）へ前進したが残り41 UNKNOWN、全数direct確認ではない。DRAT/独立SAT engine crosscheckなし。a19不存在→a≥20はconditional computational、厳密a≥15不変、open a20..23。partial a20はround21もUNKNOWNでopen、新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) 対象とH8正規化**
   K3390/round9: a≤23でk_p≤2、tracked pattern_bounds a19 nonpartial
@@ -94,14 +100,27 @@ evidence: |
   n2 r24 132.15,r26 126.86,r27 154.05秒等を追加。集約時点で
   **direct8/55 INFEASIBLE、残りUNKNOWN/timeout**、FOUND0。
   Direct full400全数確認は未完だが、compact全175負と矛盾しない。
+  **(round21追記)** Direct full400を追加確認: w8/300秒中心に6件追加解決
+  （n2r23 INF168.46秒,n2r46 INF151.26秒,n3r23 INF126.72秒,
+  n3r24 INF243.42秒,n3r26 INF121.74秒,n3r46 INF288.50秒）。
+  最終 **14/55 INFEASIBLE、41 UNKNOWN、FOUND0**。**n2≤3の全15件が
+  direct INFEASIBLE**（n2全5＋n3のr27以外4）。残りはn3r27 UNKNOWN300.59秒と
+  n4..n11の40件。Direct全数確認は依然未完でcompact結論への依存は変わらない。
+  Partial a20 n2=0はround9 UNKNOWNに加えround21原encoding w8/450秒UNKNOWN
+  （526,075 conflicts/3,810,019 branches）、channel+implied w4/360秒UNKNOWN
+  （744/170,451）、a24 partial hint正control OPTIMAL1.86秒valid。
+  Time limit UNKNOWNは負でなく、partial a20はopen。全trade一般下界a≥20のまま。
 
   **(5) 帰結・限界**
   partial a19既知UNSAT＋compact nonpartial175/175負 ⇒ **a19不存在
   computational（compact reduction依存）**、K3457 a18不存在と合わせ
   **一般下界a≥20 conditional computational**。厳密組合せ下界a≥15不変。
   partial-spread a15..19既知UNSATなのでopenは一般 **a20..23**、
-  partial **a20..23**。a20未探索。DRATなし、direct全数未確認、
-  新2cover・固定Y0非存在は意味しない。
+  partial **a20..23**。DRATなし、direct全数未確認、
+  新2cover・固定Y0非存在は意味しない。round21 directは14/55 INFへ前進、
+  partial a20は2encodingsともUNKNOWNでopenのまま。round21 K3476は
+  a20 nonpartial compact350/350負→nonpartial下界a≥21 conditionalだが
+  general all-trade下界はpartial a20残留のためa≥20のまま。
 ---
 
 ## 要約
@@ -111,5 +130,8 @@ a=19 nonpartial tradeをH8正規化し、Gamma次数/class-countから35パタ�
 timeout0）、独立演算監査も合格。partial a17/a18/a19既知UNSATと合わせ、
 **a19トレード不存在computational→一般下界a≥20 conditional computational**
 （厳密a≥15不変、open一般/partialともa20..23）。ただし独立なdirect full400-line
-モデルは8/55 INFEASIBLEにとどまり全数確認は未完で、結論はcompact還元と
-CP-SAT statusに依存します。DRAT証明なし、新2cover/Y0非存在は意味しません。
+モデルはround21で14/55 INFEASIBLE（n2≤3全15件）へ前進しましたが全数確認は
+未完で、結論はcompact還元とCP-SAT statusに依存します。Round21 K3476は
+a20 nonpartial compact350/350負でしたがpartial a20はUNKNOWNのため、
+general all-trade下界はa≥20のままです。DRAT証明なし、新2cover/Y0非存在は
+意味しません。

@@ -1,0 +1,54 @@
+{
+ "task": "task-94 part2: partial-spread trades a=20 (n2=0, k<=1)",
+ "scope": "W(3,7) canonical ordering; P,N disjoint lines, |P|=|N|=a, equal point loads k_p in {0,1}; WLOG P0=1,N0=0",
+ "found": false,
+ "infeasible": false,
+ "status": "UNKNOWN",
+ "runs": {
+  "r9_original_encoding": {
+   "tag": "r9style_a20_w8_450",
+   "model": null,
+   "a": 20,
+   "n2": 0,
+   "partial": true,
+   "workers": 8,
+   "time_limit": 450.0,
+   "seed": 0,
+   "status": "UNKNOWN",
+   "wall_s": 450.613,
+   "solve_s": 450.282,
+   "conflicts": 526075,
+   "branches": 3810019,
+   "timestamp": "2026-12-27 02:16:34"
+  },
+  "round21_channel_plus_implied": {
+   "model": "direct_partial_trade_round21_v1",
+   "a": 20,
+   "partial": true,
+   "status": "UNKNOWN",
+   "wall": 360.282,
+   "process_wall": 360.293,
+   "conflicts": 744,
+   "branches": 170451,
+   "workers": 4,
+   "timeout": 360.0,
+   "seed": 2026122720,
+   "extra_implied_constraints": true,
+   "nvars": 1200,
+   "ncons": 4405,
+   "tag": "partial_a20_extra_w4_360",
+   "timestamp": "2026-12-27 02:15:28"
+  }
+ },
+ "positive_control": {
+  "a": 24,
+  "status": "OPTIMAL",
+  "wall": 1.86,
+  "conflicts": 0,
+  "branches": 0,
+  "workers": 8,
+  "certificate_valid": true,
+  "FOUND": false
+ },
+ "verdict": "partial a20 remains UNKNOWN; no FOUND, no INFEASIBLE; not a negative result"
+}

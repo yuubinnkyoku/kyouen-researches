@@ -1,0 +1,43 @@
+{
+ "a": 20,
+ "completion": "summary present",
+ "n_cases_raw": 350,
+ "final_status_counts": {
+  "INFEASIBLE": 350
+ },
+ "all_infeasible": true,
+ "all_infeasible_and_audited": true,
+ "any_found": false,
+ "driver_total_wall_s": 740.56,
+ "infeasible_solve_s": {
+  "n": 350,
+  "min": 0.147,
+  "max": 64.559,
+  "median": 1.41,
+  "sum": 1453.045
+ },
+ "infeasible_build_s": {
+  "n": 350,
+  "min": 0.174,
+  "max": 12.145,
+  "median": 1.337,
+  "sum": 545.658
+ },
+ "infeasible_process_wall_s": null,
+ "summary_matches_raw": true,
+ "errors": []
+}
+CONCLUSION {
+ "a20_nonpartial_n2_1_14_compact": "350/350 INFEASIBLE (exact CP-SAT, tag c120_w1_p8)",
+ "a20_nonpartial": "excluded computationally conditional on H8 normalization, tracked a<=23=>k_p<=2 and n2<=14 bounds, derived Gamma-degree/class-count necessary-condition reduction, its independent audit and CP-SAT exactness",
+ "a20_partial_spread_n2_0": "OPEN: tracked round9 partial_a20 UNKNOWN at90s and partialL_a20 UNKNOWN at180s; not rerun by this task",
+ "general_all_trade_lower_computational": "a>=20 remains (a<=19 excluded round19/earlier; a20 partial-spread open); a20 nonpartial exclusion does not raise it",
+ "nonpartial_lower_computational": "a>=21 conditional on above (a20 nonpartial excluded)",
+ "a21_nonpartial": "NOT RUN: no a21 CP-SAT case was launched in this task; generalized structure/audit for a21 (126 patterns x5=630) is prepared and passes arithmetic/geometry audit, but no solver result exists, so a21 remains OPEN",
+ "still_open": {
+  "partial_spread": "a20..23 (tracked round9 UNKNOWN; not addressed here)",
+  "general_nonpartial_after_this": "a21..23 (a20 nonpartial excluded here; a21 not run; a22..23 untouched)",
+  "direct_full400_a20_a21": "not run by this task"
+ },
+ "rigorous_combinatorial_lower_bound": "a>=15 unchanged"
+}
