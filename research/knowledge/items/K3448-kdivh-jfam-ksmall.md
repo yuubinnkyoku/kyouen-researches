@@ -115,6 +115,6 @@ k ≥ 12**（roster kmin = 12 の全称化）。さらに k = 12 ⟹ h | 11・h=
 
 1. j-族ごとの (h,j) 平面の被覆構造: どの (h,j) が witness を持つか
    （N(h,j) の near-square 因子構造とクラスサイズ条件の一般理論）。
-2. Family A 以外の j ≥ 2 の族の帯構造（FAMA-COVERAGE の j=2,3,… 版）。
+2. Family A 以外の j ≥ 2 の族の帯構造 — j ≤ 8・h ≤ 200 の初期地図は K3449 J-COVERAGE（213 帯・391 witness・名簿完全一致 196）。一般被覆理論は OPEN。
 3. h ∈ {121..200} の witness 完全性（mscan 延長）。
 4. クラスサイズ > 3 になる (h,j) 分裂の特徴付け（(2,5,9) 型の一般化）。

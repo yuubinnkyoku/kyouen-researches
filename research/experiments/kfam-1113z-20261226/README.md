@@ -1,4 +1,4 @@
-# kfam: K-2ADIC（h 奇偶と k mod 4 の完全双対）+ KSCAN-EQUIV（kscan 方程式の同値化）+ FAMA（Family A = k=h+1 の構造定理と被覆 h ≤ 200）+ K-DIV-H（h | k−1・k = jh+1）と k ≥ 12 全称化
+# kfam: K-2ADIC（h 奇偶と k mod 4 の完全双対）+ KSCAN-EQUIV + FAMA + K-DIV-H（h | k−1・k = jh+1）+ k ≥ 12 全称化 + J-PARITY-NEC/J-COVERAGE（j ≤ 8 族の被覆）
 
 - 日時: 2026-12-26 1113Z（fastlane 高速レーン・単独セッション）
 - 前段: K3418（EQ-GAP2-GEN）・K3422（DMIN-DICHOTOMY）・K3432（MN-REDUCE・CASEA-WINDOW・mscan 完全列挙・1831 witness）・K3433（CASEB-EMPTY・K-DIV・ROSTER-EXACT・commit 0491554e）
@@ -40,6 +40,11 @@ K3433 の K-DIV で確定した kscan 方程式を土台に、**k の 2 進構�
    **全 witness で k ≥ 12**（roster kmin = 12 が全称定理に昇格）。
    最小 k=12 は h | 11 より h=11・j=1、すなわち Family A 最小被覆帯と
    構造的に特定される。
+7. **J-PARITY-NEC（全称系）+ J-COVERAGE（j ≤ 8・h ≤ 200）**:
+   h 奇 ⟹ j奇 かつ jh ≡ 3 (mod 4)、j 偶 ⟹ h 偶（FAMA-NEC の一般化）。
+   j ≤ 8 の族被覆走査で 391 witness（うち名簿と完全一致の 196・
+   h ∈ {121..200} の新 195）・J-FAM-REDUCE の独立検証として
+   名簿 j ≤ 8 スライスの完全再現を確認。
 
 ## 記号と前提（すべて K3432/K3433 出版済み）
 
@@ -329,6 +334,42 @@ MN 復元・クラスサイズ 3 = verifyTB）に通す（`scripts/ksmall.js`・
 最小値の構造も確定: k = 12 ⟹ h | 11 ⟹ h ∈ {1,11} だが h=1 は死亡済みなので
 h = 11・j = 1、すなわち **最小 k witness は Family A の最小被覆帯 h = 11**。
 
+## 定理 10: J-PARITY-NEC（全称）と J-COVERAGE（j ≤ 8・h ≤ 200・有限）
+
+**J-PARITY-NEC（全称・K3447 K-2ADIC + K3448 K-DIV-H の系）**:
+k = jh+1 と K-2ADIC を組み合わせると
+
+- **h 奇 ⟹ j奇 かつ jh ≡ 3 (mod 4)**（k = jh+1 が ≡ 0 mod 4 であるために必要）
+- **j 偶 ⟹ h 偶**（j 偶で h 奇なら k = jh+1 が偶で ≡ 1 or 2 mod 4・不可）
+
+j=1 は FAMA-NEC（h ≡ 3 mod 4）を回復する。機械検証: 1831 witness 全件
++ j ≤ 8・h ≤ 200 の走査 witness 391 個で違反 0（`outputs/jparity-1831.json`）。
+
+**J-COVERAGE（有限計算・`scripts/jfam.js`）**: j ∈ {1..8}・h ∈ {2..200} で
+J-FAM-REDUCE の除数分裂 (jt+jh+1)(jb+jh+1) = N(h,j) を完全列挙し全
+フィルタ + verifyTB に通した:
+
+| j | 被覆帯 | witness | 名簿内 (h ≤ 120) | 新 (121..200) |
+|---|---|---|---|---|
+| 1 | 27 | 84 | 51 | 33 |
+| 2 | 20 | 48 | 19 | 29 |
+| 3 | 32 | 68 | 34 | 34 |
+| 4 | 60 | 87 | 41 | 46 |
+| 5 | 16 | 23 | 12 | 11 |
+| 6 | 13 | 22 | 11 | 11 |
+| 7 | 18 | 23 | 13 | 10 |
+| 8 | 27 | 36 | 15 | 21 |
+| 計 | 213 | 391 | 196 | 195 |
+
+相互検証（`scripts/jcross.js`・`outputs/jcross-1831.json`）: h ≤ 120 の
+196 個は published 完全名簿と (h,t,b,k) 完全一致・不一致 0・欠落 0。
+j 別の個数 51/19/34/41/12/11/13/15 は名簿の j 分布（`klinear-1831.json`）
+と完全一致 — J-FAM-REDUCE + K-DIV-H が mscan とは独立に名簿の
+j ≤ 8 スライスを完全再現することの強い独立検証。195 個の新 witness は
+h ∈ {121..200}（最大 h=200・j=4・k=801・(t,b)=(223,151389)）で
+KERNEL-DMIN-EQ の witness 範囲を h=200 に拡大する（存在のみ・
+h ∈ {121..200} の完全性は主張しない）。
+
 ## 再現
 
 ```
@@ -349,6 +390,10 @@ node scripts/klinear.js <4つの mscan JSON>        > outputs/klinear-1831.json
 node scripts/ksmall.js                           > outputs/ksmall-27pairs.json
 { node scripts/ksmall.js 7 3; node scripts/ksmall.js 7 6; node scripts/ksmall.js 9 2; } > /tmp/ksmall-pairs.ndjson
 # outputs/ksmall-detail.json は上記 3 出力を {mode:"ksmall-detail",pairs:[…]} にマージしたもの
+node scripts/jfam.js parity <4つの mscan JSON>     > outputs/jparity-1831.json
+for j in 1 2 3 4 5 6 7 8; do node scripts/jfam.js $j 2 200 verify; done > /dev/null
+#    各出力を outputs/jfam-j$j-2-200.json として保存
+node scripts/jcross.js <4つの mscan JSON> outputs/jfam-j*-2-200.json > outputs/jcross-1831.json
 ```
 
 いずれも決定的（乱数・時刻不使用・BigInt 検算）。`kfam.js fama` の
@@ -364,6 +409,10 @@ verify 段は published ksolve.js（K3432 キット）の verifyTB を
 - 定理 9 の k ≥ 12 全称化は K-DIV-H（全称）+ 27 対の**有限完全列挙**の
   合成。列挙は各対で kscan 方程式の全整数解を尽くすので対ごとの証明は
   完全（verifyTB は出版済み ksolve.js v2 と同一ロジック）。
+- J-PARITY-NEC は**全称**（K-2ADIC + K-DIV-H の初等系）。J-COVERAGE は
+  **有限計算**（j ≤ 8・h ≤ 200）。195 新 witness は存在定理として
+  witness 範囲を h=200 に拡大するのみで h ∈ {121..200} の完全性は
+  主張しない（j > 8 と h > 200 は未走査）。
 - FAMA-COVERAGE・kstage・klow は**有限計算**で全称主張ではない
   （klow の h ≤ 2000 は定理 9 で全称化された）。
 - Family A の h > 200 の被覆・h ∈ {121..200} の完全性は未調査。
