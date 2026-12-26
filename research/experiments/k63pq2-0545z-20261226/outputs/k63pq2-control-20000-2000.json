@@ -1,0 +1,37 @@
+{
+ "mode": "control",
+ "M": 12325,
+ "expect": "k=3, (X,T,Dx,Dy,z) = (27,28,3,0,-4) at both w0x",
+ "results": [
+  {
+   "w0x": 1,
+   "k": 3,
+   "analyze": {
+    "X": 27,
+    "T": 28,
+    "Dx": 3,
+    "Dy": 0,
+    "z": -4,
+    "pi": 2,
+    "qi": 1
+   },
+   "ok": true
+  },
+  {
+   "w0x": 5,
+   "k": 3,
+   "analyze": {
+    "X": 27,
+    "T": 28,
+    "Dx": 3,
+    "Dy": 0,
+    "z": -4,
+    "pi": 1,
+    "qi": 0
+   },
+   "ok": true
+  }
+ ],
+ "pass": true,
+ "elapsedSec": 0
+}
