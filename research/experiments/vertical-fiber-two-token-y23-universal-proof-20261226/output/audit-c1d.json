@@ -1,0 +1,63 @@
+{
+  "check": "C1d",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c1d.js",
+  "date": "2026-12-26T21:57:00Z",
+  "engine_raw": {
+    "AM": 159,
+    "BM": 23,
+    "ZM": 19,
+    "RM": 220,
+    "NS": 16972800,
+    "packed_bytes": 4243200
+  },
+  "engine_single": {
+    "VM": 182,
+    "ZM": 17,
+    "RM": 23
+  },
+  "rawVsA": {
+    "pts": 124944,
+    "bad": 0,
+    "perZ": [
+      20824,
+      20824,
+      20824,
+      20824,
+      20824,
+      20824
+    ]
+  },
+  "AvsCand": {
+    "pts": 124944,
+    "bad": 0
+  },
+  "preflight_subbox": {
+    "scope": "x=23..48, R<=x+z0+30",
+    "pts": [
+      1911,
+      1937,
+      1963,
+      2093,
+      2119,
+      2145
+    ],
+    "bad": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "declaration_exact": true
+  },
+  "lowR": {
+    "scope": "z0 in {15,16,17}, x=23..159, R=1..z0+6",
+    "pts": 9042,
+    "bad": 0,
+    "reference": "single-token game engine S(x+23,z0,R) (K0832 game level; y=22 machine used closed-form single_token fn)"
+  },
+  "gates_all_pass": true,
+  "notes": "3-way raw=A=cand23 on full anchor box extends y=22 machine's sub-box-only preflight to full scope. K1258 stays observed. 11x11 UNKNOWN."
+}
