@@ -1,4 +1,4 @@
-# root-1 受理の自動性・GCD 精密化・スケーリング構造・OQ2 反例・p 進精確恒等式・奇数σ 4 分割 (K3443/K3444/K3450/K3453/K3454)
+# root-1 受理の自動性・GCD 精密化・スケーリング構造・OQ2 反例・p 進精確恒等式・奇数σ 4 分割・g=1 スライス閉形式 (K3443/K3444/K3450/K3453/K3454/K3455)
 
 実験 ID: r2div-census-1115z-20261226 (fastlane 高速レーン・単独セッション)
 対象: K3438 open questions（m=h² 族の個数公式・非原始 witness の
@@ -57,6 +57,13 @@
    Case-A root-2 積分 MN-解（h | m・b > t ≥ 1）の完全 4 分割。
    census: 奇数 σ den<0 側 214 解・den>0 側 313,092 解（h ≤ 1000）・
    SMALLG-60K・TB-EXACT 新母集団交叉検証（違反 0）。
+10. **ODD-R1-EXCLUSION / G1-SLICE（全称・K3455）**: 奇数 σ 解は
+   root-1 積分になり得ない（v₂ 論証・奇数 σ 母集団は root-2-only
+   であることが全称的に確定・witness 側への二重排除）。
+   σ = 2h−1 スライス（g=1）の完全閉形式:
+   N(h) = 0（h 奇）・d(h/2^v₂(h))·d(2h−1)·d(2h²−2h+1)（h 偶）。
+   3 方式一致検証（閉形式・約数対列挙・独立 t-走査・h ≤ 1000
+   全帯一致・総 38,486 解）。
 
 記号は K3432 MN-REDUCE / K3434 / K3438 を引き継ぐ:
 h ≥ 2、正準母集団 b > t > h、t ≡ b (mod 2)、MN 系
@@ -504,6 +511,62 @@ t+b 奇なので正準母集団には属さない）。
 すべてで恒等式・⟺・FAIL-LOCUS・AUTO-DIV の違反 0・
 d = h は 125/214・7/7。rad(g) | h は 188/214（有限観測・非全称）。
 
+## 定理 ODD-R1-EXCLUSION・G1-SLICE（全称・手証明・K3455・奇数σ 母集団の root-2-only 性と g=1 スライス閉形式）
+
+**定理 ODD-R1-EXCLUSION（全称）**: 奇数 σ の root-2 積分 MN-解は
+root-1 積分になり得ない（den>0・den<0 両側）。
+**証明**: root-1 積分性は 2h | tb + h² − m = tb − hk
+（m = hσ・k = σ−h・K3444 と同じ定義）。奇数 σ 解では h 偶
+（ODD-H-EXCLUSION）・k 奇・t+b 奇（root-2）⟹ S = t+b−k 偶。
+(C) g·tb = σhS で g・σ は奇なので v₂(tb) = v₂(h) + v₂(S) ≥
+v₂(h)+1。一方 v₂(hk) = v₂(h)（k 奇）。2 進付値が不等なので
+v₂(tb−hk) = min(v₂(tb), v₂(hk)) = v₂(h) < v₂(h)+1 ⟹ 2h ∤ tb−hk。∎
+
+**系 ODD-R2ONLY（全称）**: 奇数 σ 母集団の解はすべて root-2-only。
+witness は正準母集団（t ≡ b mod 2）・Case A・root-1 積分・原始を
+要求するので、奇数 σ 解は (i) 正準の定義外（K3454）に加えて
+(ii) root-1 積分性でも排除され、**witness 側に一切寄与しないことが
+全称的に確定**した（K3454 の「影響なし」の注記の強化）。
+実測: den>0 313,092 解・den<0 214 解（h ≤ 1000）で root-1 積分
+ヒット 0（oddr1.js・全ヒット行 BigInt MN 再検証・pnegoddp/pnegodd
+との独立再計数も一致）。
+
+**定理 G1-SLICE（全称）**: σ = 2h−1（g=1）スライスの den>0 解数は
+
+```
+N(h) = 0                                        (h 奇)
+N(h) = d(ho)·d(2h−1)·d(W)                       (h 偶)
+  ho = h / 2^v₂(h)・W = 2h²−2h+1
+```
+
+**証明**: R2-ODD-CENSUS で g=1 は合同条件が自明化し、解 ⟺ C の
+約数対 (X, Y)（XY = C・X < Y・X+Y 奇・t = X+σh・b = Y+σh・窓条件は
+すべて自明）。h 奇なら C 奇 ⟹ X+Y 偶で 0 解。h 偶なら
+v₂(C) = v₂(h) ≥ 1 なので、X+Y 奇 ⟺ ペアの片方だけ奇 ⟺
+**奇数メンバーで数える**と各ペアをちょうど 1 回数える。
+C の奇数部は ho·(2h−1)·W（3 因子は互いに素:
+gcd(h,2h−1) = gcd(h,W) = gcd(2h−1,W) = 1）なので
+N(h) = d(ho)·d(2h−1)·d(W)。∎
+
+**注意（閉形式の罠）**: 素朴な floor(d(C)/2) は**過大計数**する。
+v₂(C) = v₂(h) の 2 冪は X と Y の間で分割でき（例: h=4・C=700 で
+X=10・Y=70 は両偶）、両偶ペアは X+Y 奇で排除される。h ≤ 1000 で
+両偶ペアは 16,029 個（偶奇ペア 38,486 個に対して）。奇数メンバー
+による数え上げが正確。
+
+**系 G1-NONEMPTY（全称）**: h 偶 ≥ 2 なら N(h) ≥ 4
+（d(2h−1) ≥ 2・d(W) ≥ 2・d(ho) ≥ 1）。**すべての偶数 h ≥ 2 が
+このスライスだけで少なくとも 4 個の奇数 σ den>0 解を持つ**
+（実測も min N = 4・h = 2^a 型で達成）。
+
+**検証（g1slice.js・3 方式一致・h ≤ 1000 の 500 偶数帯全て）**:
+(a) 閉形式（3 因子の素因数分解から積の約数関数）・
+(b) 約数対列挙（C の全約数対を構成し全ヒットを BigInt で MN 系・
+root-2・Case A・den>0・b > t で再検証）・(c) 独立 t-走査
+（pnegoddp と同じループ形状）が全帯で一致。総数 38,486 =
+sum of N(h)（h 偶 ≤ 1000）= den>0 census 313,092 の 12.3%。
+最大 N = 576。ODD-R1-EXCLUSION の違反も 0。
+
 ## 機械検証（すべて決定的・byte-identical 再現）
 
 1. **L1 除数 census**: P1（scan と同母集団）= 3,266 件で
@@ -549,6 +612,13 @@ d = h は 125/214・7/7。rad(g) | h は 188/214（有限観測・非全称）�
     pnegodd.js 内蔵（214 + 7 行で違反 0）。決定性: 全出力
     2 回実行で byte-identical（pnegodd small は tbx ブロック
     統合後に再採取・両回一致）。
+13. **G1-SLICE / ODD-R1（g1slice.js / oddr1.js）**: σ=2h−1 スライス
+    の 3 方式一致（閉形式・約数対列挙・独立 t-走査・h ≤ 1000 の
+    500 偶数帯全て・総 38,486 解・全ヒット BigInt MN 再検証・
+    両偶ペア 16,029 個の排除も明示）。ODD-R1-EXCLUSION の全領域
+    検証: den>0 313,092 解・den<0 214 解で root-1 積分ヒット 0
+    （oddr1.js は pnegoddp/pnegodd との独立再計数を兼ね、
+    ヒット数は出版値と完全一致）。
 
 ## 再現
 
@@ -570,6 +640,9 @@ node scripts/pnegodd.js 2 1000 census > outputs/pnegodd-2-1000.json
 node scripts/pnegoddp.js 2 1000 count > outputs/pnegoddp-count-2-1000.json
 node scripts/pnegodd.js 2 60000 small > outputs/pnegodd-small-2-60000.json
 node scripts/pnegsmallg.js 2 60000 > outputs/pnsg-2-60000.json
+node scripts/g1slice.js 2 1000 > outputs/g1-2-1000.json
+node scripts/oddr1.js 2 1000 denpos > outputs/oddr1-denpos-2-1000.json
+node scripts/oddr1.js 2 1000 denneg > outputs/oddr1-denneg-2-1000.json
 ```
 
 - r2div.js 2 120: 約 34 秒（L1 除数 census + L2 厳密 σ-走査 + L3 m-走査 + 全チェック）。
@@ -578,6 +651,8 @@ node scripts/pnegsmallg.js 2 60000 > outputs/pnsg-2-60000.json
 - pnegodd.js 2 1000 census: 約 1 秒・pnegoddp.js 2 1000 count: 約 27 秒・
   pnegodd.js 2 60000 small: 約 1 分 40 秒・pnegsmallg.js 2 60000:
   約 2 分（すべて決定的・候補数は各出力の candidates フィールド）。
+- g1slice.js 2 1000: 約 40 秒（素因数分解・約数対列挙・t-走査込み）・
+  oddr1.js 2 1000 denpos: 約 27 秒・denneg: 約 1 秒（決定的）。
 - K3432 kit（research/experiments/dmin-mnscan-1015z-20261226/outputs/）の
   mscan 出力は参照のみ（本キットに複製なし・K3434 と同じ規約）。
 - witset-2-120.json（160KB・6,497 witness 行）は witdump モードで
@@ -588,7 +663,8 @@ node scripts/pnegsmallg.js 2 60000 > outputs/pnsg-2-60000.json
 - **全称定理（手証明・本キット独自）**: ACCEPT-AUTO・Y3-POS・
   GCD-REFINE・DESCENT・INT-ASCENT・ASCENT-PRIM・M-H2-EXACT・
   PNEG-CENSUS・COMPLETE-CENSUS・TB-EXACT・EXACT-FAIL・FAIL-LOCUS・
-  AUTO-DIV・R2-ODD-CENSUS・ODD-H-EXCLUSION・COMPLETE-CENSUS-4WAY。
+  AUTO-DIV・R2-ODD-CENSUS・ODD-H-EXCLUSION・COMPLETE-CENSUS-4WAY・
+  ODD-R1-EXCLUSION・ODD-R2ONLY・G1-SLICE・G1-NONEMPTY。
   いずれも初等（合同・gcd・有理根定理・不等式・p 進付値）で
   CASEB-EMPTY に依存しない。
 - **独立再発見（出版済み・新規主張なし）**: DIV-CENSUS（= K3440
@@ -629,12 +705,13 @@ node scripts/pnegsmallg.js 2 60000 > outputs/pnsg-2-60000.json
    2 次の合同方程式になり DIV-CENSUS のような線形化はできない。
    非原始 witness の完全分類（OQ2 の全称版）には root-1 側の
    core 積分性 2h' | X1' の構造解析が必要。
-5. **奇数σ 側の構造（K3454 新規）**: den<0 側で g ≥ 17 が必要な
-   理論的説明（偶数 σ 側の g ≥ 10 と対になる現象か）・
-   17 | h の強制（7/7 ヒット・rad(g) | h は 188/214）が全称か・
-   den>0 側 313,092 解（h≤1000）の密度・漸近・kx primitivity
-   （奇数σ 解は kx = (tb+h²) mod 2h の定義域外の母集団で
-   原始性の拡張定義が必要）。
+5. **奇数σ 側の構造（K3454・K3455 で部分的に解決）**: g=1
+   スライスは閉形式で完全解決（G1-SLICE）。残り: g ≥ 3 の奇数
+   スライス（合同条件 X ≡ −σh (mod g) が残るため単純な約数計数に
+   落ちない）・den<0 側で g ≥ 17 が必要な理論的説明・17 | h の強制
+   （7/7・rad(g) | h は 188/214）が全称か・den>0 側の密度・漸近。
+   kx primitivity は奇数σ 解では root-1 積分性が常に不成立
+   （ODD-R1-EXCLUSION）のため witness 側の関心からは閉じた。
 
 ## 慣例開示
 
@@ -642,6 +719,6 @@ node scripts/pnegsmallg.js 2 60000 > outputs/pnsg-2-60000.json
 repo checkout なしのため未実施（次回統合時に実施）。
 K 番号は push 時点の最新 main と照合して決定（K3439-K3442 は
 1050z セッション・K3445/K3446 は w37・K3447-K3452・K3457-K3459・
-K3460-K3464 は 1113z 等の並走セッションが使用済みを確認済み・
-K3454-K3456 は空きを確認して本キットが使用・本キットは K3443・
-K3444・K3450・K3453・K3454 の 5 項目）。
+K3460-K3465 は 1113z 等の並走セッションが使用済みを確認済み・
+K3454・K3455 は空きを確認して本キットが使用・本キットは K3443・
+K3444・K3450・K3453・K3454・K3455 の 6 項目）。
