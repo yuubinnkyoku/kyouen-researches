@@ -1,0 +1,184 @@
+{
+ "audit": "independent generalized compact structure arithmetic+geometry audit",
+ "a": 21,
+ "timestamp": "2026-12-27 02:38:48",
+ "wall_s": 13.46,
+ "constants": {
+  "OTHER": 19,
+  "MAX_DEG": 6,
+  "EDGE_SUM": 7,
+  "MIN_S": 4,
+  "MAX_S": 9,
+  "OTHER_formula": "a-2",
+  "MAX_DEG_formula": "a-15",
+  "EDGE_SUM_formula": "a-14",
+  "MAX_S_formula": "a-12"
+ },
+ "patterns": 126,
+ "patterns_brute_equal_derived": true,
+ "degree_set_size": 126,
+ "max_degree_entry_in_patterns": 6,
+ "max_pair_sum_in_patterns": 7,
+ "S_distribution": {
+  "4": 1,
+  "5": 4,
+  "6": 10,
+  "7": 20,
+  "8": 35,
+  "9": 56
+ },
+ "zero_none_boundary": {
+  "rule": "S=a-12 => none=0 allowed for both P and N",
+  "S": 9,
+  "n_patterns": 56,
+  "patterns": [
+   "D1116",
+   "D1125",
+   "D1134",
+   "D1143",
+   "D1152",
+   "D1161",
+   "D1215",
+   "D1224",
+   "D1233",
+   "D1242",
+   "D1251",
+   "D1314",
+   "D1323",
+   "D1332",
+   "D1341",
+   "D1413",
+   "D1422",
+   "D1431",
+   "D1512",
+   "D1521",
+   "D1611",
+   "D2115",
+   "D2124",
+   "D2133",
+   "D2142",
+   "D2151",
+   "D2214",
+   "D2223",
+   "D2232",
+   "D2241",
+   "D2313",
+   "D2322",
+   "D2331",
+   "D2412",
+   "D2421",
+   "D2511",
+   "D3114",
+   "D3123",
+   "D3132",
+   "D3141",
+   "D3213",
+   "D3222",
+   "D3231",
+   "D3312",
+   "D3321",
+   "D3411",
+   "D4113",
+   "D4122",
+   "D4131",
+   "D4212",
+   "D4221",
+   "D4311",
+   "D5112",
+   "D5121",
+   "D5211",
+   "D6111"
+  ]
+ },
+ "zero_class_counts": {
+  "N:none": 56,
+  "N:r1": 56,
+  "N:r2": 56,
+  "P:a0": 56,
+  "P:a1": 56,
+  "P:none": 56
+ },
+ "allowed_zero_classes": {
+  "P": [
+   "a0",
+   "a1",
+   "none"
+  ],
+  "N": [
+   "none",
+   "r1",
+   "r2"
+  ]
+ },
+ "count_checks": 1260,
+ "all_patterns_pass_counts_capacity": true,
+ "reps": [
+  {
+   "rep": [
+    2,
+    3
+   ],
+   "n_patterns": 126,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    2,
+    4
+   ],
+   "n_patterns": 126,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    2,
+    6
+   ],
+   "n_patterns": 126,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    2,
+    7
+   ],
+   "n_patterns": 126,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  },
+  {
+   "rep": [
+    4,
+    6
+   ],
+   "n_patterns": 126,
+   "min_Puniv": 98,
+   "max_Puniv": 392,
+   "min_Nuniv": 98,
+   "max_Nuniv": 392,
+   "min_shared": 49,
+   "max_shared": 392
+  }
+ ],
+ "n_geometry_cases": 630,
+ "note": "Brute enumeration over positive integer tuples; independent Pc/Nc recomputation; exact capacities 49/49/49/49/196; none=0 accepted at S=a-12 for both sides; raw line-set partition and all candidate universes/class sizes checked for every pattern x rep."
+}

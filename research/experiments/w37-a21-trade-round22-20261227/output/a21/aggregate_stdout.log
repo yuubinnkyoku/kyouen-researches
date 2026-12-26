@@ -1,0 +1,97 @@
+{
+ "a": 21,
+ "tag": "c120_w1_p16",
+ "completion": "summary present",
+ "n_cases_expected": 630,
+ "n_cases_raw_valid": null,
+ "n_cases_raw": 630,
+ "invalid_or_incomplete_raw_files": null,
+ "missing_count": null,
+ "final_status_counts": {
+  "INFEASIBLE": 630
+ },
+ "all_infeasible": true,
+ "all_infeasible_and_audited": true,
+ "any_found": false,
+ "audit_pass": true,
+ "summary_matches_raw": true,
+ "driver_total_wall_s": 1223.04,
+ "raw_solve_s": {
+  "n": 630,
+  "min": 0.169,
+  "max": 34.146,
+  "median": 2.683,
+  "sum": 3049.539
+ },
+ "raw_build_s": {
+  "n": 630,
+  "min": 0.222,
+  "max": 15.634,
+  "median": 1.641,
+  "sum": 1209.319
+ },
+ "raw_wall_s": {
+  "n": 630,
+  "min": 0.395,
+  "max": 41.546,
+  "median": 4.668,
+  "sum": 4264.942
+ },
+ "raw_process_wall_s": {
+  "n": 630,
+  "min": 7.0,
+  "max": 80.43,
+  "median": 26.49,
+  "sum": 19498.51
+ },
+ "boxed_run": {
+  "driver_pid": 31532,
+  "driver_returncode": 0,
+  "start_time": "2026-12-27 02:44:17",
+  "end_time": "2026-12-27 03:04:47",
+  "elapsed_s": 1227.11,
+  "killed_by_timebox": false,
+  "kill_reason": null,
+  "in_final_wave_grace": false,
+  "grace_used_s": 0.0,
+  "raw_case_json_count": 630,
+  "raw_status_counts": {
+   "INFEASIBLE": 630
+  },
+  "remaining_count": 0,
+  "driver_summary_present": true,
+  "all_cases_complete": true,
+  "solve_s_summary": {
+   "n": 630,
+   "min": 0.169,
+   "max": 34.146,
+   "median": 2.683,
+   "sum": 3049.539
+  },
+  "process_wall_measured_summary": {
+   "n": 630,
+   "min": 7.0,
+   "max": 80.43,
+   "median": 26.49,
+   "sum": 19498.51
+  },
+  "driver_log": "driver_c120_w1_p16.log",
+  "monitor_log": "monitor_c120_w1_p16.log"
+ }
+}
+CONCLUSION {
+ "a21_nonpartial_n2_1_18_compact": "630/630 INFEASIBLE (exact CP-SAT, tag c120_w1_p16, 126 patterns x 5 reps)",
+ "a21_nonpartial": "excluded computationally conditional on: tracked H8 normalization certificate; tracked round9 a<=23 => k_p<=2 and a21 n2<=18 bounds; derived Gamma-degree/class-count necessary-condition reduction; its independent arithmetic+geometry audit PASS; OR-Tools CP-SAT exactness; and the completeness of all 630 cases (no FOUND/FEASIBLE/OPTIMAL/UNKNOWN/timeout/anomaly)",
+ "nonpartial_lower_computational": "a>=22 conditional: a=20 nonpartial 350/350 INFEASIBLE in tracked round21 (tag c120_w1_p8) and a=21 nonpartial 630/630 INFEASIBLE in this task-97 round22 run (tag c120_w1_p16), both conditional on the same reduction/CP-SAT assumptions; a=22,23 nonpartial untouched",
+ "general_all_trade_lower_computational": "a>=20 remains: a<=19 excluded in tracked round19/earlier; a20 and a21 NONPARTIAL are excluded conditionally (tracked round21 and this run), BUT partial-spread a=20 (n2=0) and partial-spread a=21 (n2=0) are still OPEN (tracked round9 UNKNOWN at 90s/180s; not rerun here); a=22,23 nonpartial and partial untouched",
+ "a21_partial_spread_n2_0": "OPEN: tracked round9 partial_a21 UNKNOWN at 90s and partialL_a21 UNKNOWN at 180s; NOT addressed by this task (this suite is nonpartial n2 in 1..18 only)",
+ "a20_partial_spread_n2_0": "OPEN: tracked round9 partial_a20 UNKNOWN at 90s and partialL_a20 UNKNOWN at 180s; tracked round21 did not rerun it",
+ "still_open": {
+  "partial_spread": "a20,a21 (and a22..23) open; tracked round9 UNKNOWN, not rerun here",
+  "general_nonpartial_after_this": "a22..23 nonpartial untouched (a20 excluded tracked round21; a21 excluded here)",
+  "direct_full400_confirmation": "a21 direct full-400-line model not run by this task; compact necessary-condition model only",
+  "independent_sat_engine_or_DRAT": "not performed; one exact solver engine OR-Tools CP-SAT used"
+ },
+ "rigorous_combinatorial_lower_bound": "a>=15 unchanged (tracked); compact exclusions are computational and conditional",
+ "scope_note": "a21 compact INFEASIBLE is a finite exact-solver computation on a NECESSARY-condition model. Do not state an unconditional/all-trades lower bound a>=22."
+}

@@ -1,0 +1,34 @@
+{
+ "regression": "generalized structure matches tracked round18/round19 specializations",
+ "timestamp": "2026-12-27 02:39:20",
+ "wall_s": 9.15,
+ "common_py_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+ "tracked_common_sha256": {
+  "18": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+  "19": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048"
+ },
+ "rows": [
+  {
+   "a": 18,
+   "tracked_dir": "research/experiments/w37-a18-trade-round18-20261226",
+   "n_patterns": 15,
+   "n_reps": 5,
+   "n_stats_equal": 75,
+   "patterns_equal": true,
+   "counts_equal": true,
+   "universes_equal": true,
+   "geometry_equal": true
+  },
+  {
+   "a": 19,
+   "tracked_dir": "research/experiments/w37-a19-trade-round19-20261226",
+   "n_patterns": 35,
+   "n_reps": 5,
+   "n_stats_equal": 175,
+   "patterns_equal": true,
+   "counts_equal": true,
+   "universes_equal": true,
+   "geometry_equal": true
+  }
+ ]
+}

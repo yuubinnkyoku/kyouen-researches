@@ -1,0 +1,49 @@
+{
+ "model": "direct_partial_trade_round22_v2",
+ "a": 19,
+ "partial": true,
+ "status": "UNKNOWN",
+ "wall": 80.125,
+ "process_wall": 80.131,
+ "conflicts": 390,
+ "branches": 90227,
+ "workers": 6,
+ "timeout": 80.0,
+ "seed": 2026122722,
+ "variant": "full",
+ "nvars": 1200,
+ "ncons": 4469,
+ "fixes": {
+  "P0": 1,
+  "N0": 0,
+  "N1": 1,
+  "P1": 0,
+  "p0": 0,
+  "P_zero_through_p0": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "N_zero_through_p0": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "extra_N": [
+   13,
+   19
+  ]
+ },
+ "no_flag_fix": false,
+ "hint": null,
+ "tag": "control_a19_v2_full_norm4_w6_80",
+ "timestamp": "2026-12-27 03:06:10"
+}

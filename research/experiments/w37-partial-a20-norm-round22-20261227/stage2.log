@@ -1,0 +1,11 @@
+original hint verify ok True {'0': 208, '1': 192}
+hint R lines crossing line0 (r,point): [(7, 0), (13, 1), (20, 2), (27, 3), (34, 4), (40, 5), (48, 6), (50, 7)]
+conjugated hint word [2] verify ok True {'0': 208, '1': 192} fixcheck True True True True
+conjugated R1 crossing line0 (r,point): [(1, 0), (13, 1), (19, 2), (25, 3), (31, 4), (36, 5), (43, 6), (51, 7)]
+extra normalized N-fix candidates Rstar,Rstar2: 13 19
+sympy |G| = 138297600 time 1.96
+stab after fixing [0] order 345744 time 17.59
+stab after fixing [0, 1] order 6174 time 68.81
+stab after fixing [0, 1, 13] order 126 time 17.47
+stab after fixing [0, 1, 13, 19] order 3 time 0.37
+K2 order 126 orbit of Rstar2 42 of 42

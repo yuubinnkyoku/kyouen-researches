@@ -1,0 +1,19 @@
+{
+ "group": "G=<5 symplectic transvections> subset PSp(4,7) acting on 400 lines",
+ "orderG": 138297600,
+ "stab_order_line0": 345744,
+ "stab_order_line0_line1": 6174,
+ "stab_order_line0_line1_Rstar13": 126,
+ "stab_order_line0_line1_Rstar13_Rstar2_19": 3,
+ "orbit_lines": 400,
+ "orbit_ordered_intersecting_pairs": 22400,
+ "orbit_triples_line0_line1_R2": 1097600,
+ "C1_size": 49,
+ "C2_size": 42,
+ "K1_order": 6174,
+ "K1_orbit_R2": 49,
+ "K2_order": 126,
+ "K2_orbit_Rstar2": 42,
+ "conclusion": "stabilizer chain is transitive on each flagged candidate set; fixing P0=line0,N contains line1,Rstar=13,Rstar2=19 is WLOG",
+ "source": "sympy 1.14.0 PermutationGroup orders from stage2.py; stage2.log"
+}

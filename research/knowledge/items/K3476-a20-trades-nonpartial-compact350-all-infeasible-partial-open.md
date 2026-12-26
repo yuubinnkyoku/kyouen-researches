@@ -1,6 +1,6 @@
 ---
 id: K3476
-title: "a=20 incidence trade nonpartial: 一般化Gamma-degree/class-count compact CP-SATが70 patterns×5 H8 reps=350/350 INFEASIBLE（solve0.147–64.559秒、driver wall740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational・nonpartial下界a≥21 conditional。但しpartial-spread a20はUNKNOWN openのためgeneral all-trade下界はa≥20のまま"
+title: "a=20 incidence trade nonpartial: 一般化Gamma-degree/class-count compact CP-SATが70 patterns×5 H8 reps=350/350 INFEASIBLE（solve0.147–64.559秒、driver wall740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational・nonpartial下界a≥21 conditional。但しpartial-spread a20はUNKNOWN open（round22にP0,N1,N13,N19のWLOG正規化を群位数で厳密化しCP-SAT/CaDiCaL a24正control合格もa20はUNKNOWN、round22 K3478でa21 nonpartial630負→nonpartial下界a≥22 conditional）のためgeneral all-trade下界はa≥20のまま"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3474
   note: "同じround21の独立進展: balanced C8/C4新2cover探索は全負。trade nonpartial下界前進は非対称2cover/Y0非存在を意味しない"
+- type: related
+  target: K3478
+  note: "round22 a21 nonpartial compact126×5=630/630 INFEASIBLE。a20 nonpartial350負と合わせnonpartial下界a≥22 conditional、partial a20/a21 openのためgeneralはa≥20のまま"
 artifacts:
 - path: research/experiments/w37-a20-trade-round21-20261227/output/results_summary.json
   role: certificate
@@ -40,7 +43,31 @@ artifacts:
 - path: research/experiments/w37-a20-trade-round21-20261227/regress_tracked.py
   role: verifier
   note: "一般化がtracked a18 15patterns/a19 35patternsのcounts/universes/geometryと完全一致回帰"
-scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21もUNKNOWN（2 encodings）でOPEN。よってnonpartial a≥21 conditionalのみ、general all-trade下界はa≥20のまま。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/README.md
+  role: source
+  note: "round22 partial normalized: 群位数でWLOG P0,N1,N13,N19固定を証明、CP-SAT/CaDiCaL正control a24受理、a20両encoding UNKNOWN/time-limit、限界"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/symmetry_stage1.json
+  role: certificate
+  note: "5 transvection generators、|G|=138,297,600、line orbit400、ordered pair22400、triple1,097,600=22400×49"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/symmetry_stage2.json
+  role: certificate
+  note: "stabilizer orders345744→6174→126→3、K2 orbit Rstar2=42/42でN13,N19へWLOG固定"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/output/a20_v2_full_norm4_w10_420.json
+  role: log
+  note: "normalized CP-SAT a20 UNKNOWN420.384秒・conflicts0・branches4554。負でない"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/output/a20_v2_channel_norm4_w6_150.json
+  role: log
+  note: "channel variant a20 UNKNOWN150.111秒・conflicts513・branches582169"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/output/control_a24_norm_full.json
+  role: certificate
+  note: "正control a24 normalized full CP-SAT OPTIMAL26.83秒・certificate_valid・verify ok hist{0:208,1:192}"
+- path: research/experiments/w37-partial-a20-norm-round22-20261227/output/control_a24_cnf_cadical.json
+  role: certificate
+  note: "独立PySAT/CaDiCaL CNF正control a24 SAT61.41秒・certificate_valid・verify ok"
+- path: research/experiments/w37-partial-backtrack-round22-20261227/REPORT.md
+  role: source
+  note: "round22 signed ternary kernel support≤40試行: CP-SAT v1 v2・HiGHS time limit・fixed CNF unfinished、不正SAT prototypeは反例検出で削除、新rigorous boundなし"
+scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/round22ともUNKNOWN（4 encodings/flag-normalized含む）でOPEN。よってnonpartial a≥21（round22 K3478のa21負と合わせnonpartial a≥22）conditional、general all-trade下界はa≥20のまま。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) a20への一般化とaudit/回帰**
   Round19 compact a19 scriptsを一般化。a≤23 k_p≤2、H8 normalization同じ。
@@ -57,7 +84,7 @@ evidence: |
   独立audit: patterns_brute_equal_derived true、700 class-count checks、
   350/350 geometry universes合格（nP,nN 98..392、vars603..1135、
   constraints3731..21998）。a21用一般化structure/auditも126patterns×5=630
-  合格（ただしa21 solver未実行）。一般化をtracked a18/a19へ特殊化し
+  合格（round21時点ではa21 solver未実行、round22 K3478で630全負）。一般化をtracked a18/a19へ特殊化し
   patterns/counts/universes/geometry全一致回帰（wall7.94秒）。
 
   **(2) Compact CP-SAT 350/350 INFEASIBLE**
@@ -88,6 +115,30 @@ evidence: |
     conflicts744、branches170,451。Returned a24 partial hint positive controlは
     OPTIMAL1.86秒0conflicts・valid（hist{0:208,1:192}）。
   いずれもtime limit UNKNOWNで負証拠でない。よって **a20 partial-spreadは未決**。
+  **(round22追記)** Worker partial-a20-satがWLOG正規化を厳密化。
+  明示symplectic transvection 5本の生成群|G|=138,297,600（Sp index2）で
+  line orbit400、ordered intersecting pair orbit22400=400×56。よって
+  P0=line0、line0にp0で交差するN-lineをline1へ移せる。
+  K1=Stab(line0,line1)位数6174、K1のline13 orbit49=7points×7lines候補全体
+  →2本目のN交差lineをline13へ。K2=Stab(line0,line1,line13)位数126、
+  K2のline19 orbit42=6×7候補全体→3本目をline19へ。残りStab位数3。
+  従って任意partial tradeを **P0=line0、N1・N13・N19を固定**
+  （P0=1,N1=N13=N19=1、P1=P13=P19=N0=0、各pencilの他line0）へWLOG正規化可能。
+  Tracked a24 hintを1 transvectionで正規化し、CP-SAT full norm4 w8/60秒
+  **OPTIMAL26.83秒**（conflicts49,960/br173,645,certificate_valid,
+  histogram{0:208,1:192}）、独立PySAT/CaDiCaL CNF 8workers **SAT61.41秒**
+  （certificate_valid,verify ok）。正control両方受理で過拘束でない。
+  しかし a20 normalized:
+  - full norm4 w10/420秒 **UNKNOWN** solve420.384、conflicts0、branches4,554
+  - channel norm4 w6/150秒 **UNKNOWN** solve150.111、conflicts513、
+    branches582,169
+  - a19 norm4 w6/80秒 controlもUNKNOWN80.125（shared load）。
+  Time limit UNKNOWNで負でない。Round22独立 signed-kernel support≤40試行も
+  CP-SAT v1/v2・HiGHS time limit・fixed CaDiCaL unfinishedで新boundsなし。
+  不正totalizer prototypeが出したsupport1のbogus SATはverifyで即棄却・削除、
+  証拠不使用。よってpartial a20は依然OPEN、general下界a≥20のまま。
+  Tracked `w37-partial-a20-norm-round22-20261227`0.12MB、
+  `w37-partial-backtrack-round22-20261227`0.04MB（無効結果なし）。
   A20 nonpartial350負 ⇒ **a20 nonpartial不存在conditional computational**、
   **nonpartial trade下界a≥21 conditional**。しかし
   **全trade lower bound computationalはa≥20のまま**（partial a20が残る）。
@@ -102,7 +153,12 @@ a19のcompact pattern還元をa20へ一般化しました。一般class-count式
 `none=a−12−S`、次数≤5、隣接和≤6、S=4..8から **70 patterns×5 reps=350ケース**。
 独立audit・a18/a19回帰一致を経て、OR-Tools CP-SATは **350/350 INFEASIBLE**
 （solve最大64.559秒、driver wall740.56秒、timeout0）。round9 partial a20既知UNKNOWNに
-加えround21も2 encodingsでUNKNOWNだったためpartial-spread a20はOPENです。
+加えround21も2 encodingsでUNKNOWN、round22は群位数で証明した強いWLOG正規化
+P0,N1,N13,N19の下でもnormalized CP-SAT full/channel両方UNKNOWNだったため
+partial-spread a20は依然OPENです。Round22 K3478ではa21 nonpartial630/630負により
+nonpartial下界はa≥22 conditionalへ前進しましたが、general all-trade下界は
+partial a20/a21のためa≥20のままです。不正なsigned-kernel SAT prototypeは
+独立検証で棄却・証拠不使用です。
 したがって **a20 nonpartial tradeはconditional computationalに不存在**、
 **nonpartial下界a≥21 conditional**ですが、**全trade下界はa≥20のまま**です。
 DRAT・direct full400 a20・a21 solverは未実施で、新2cover/Y0非存在は意味しません。

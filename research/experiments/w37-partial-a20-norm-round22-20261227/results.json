@@ -1,0 +1,455 @@
+{
+ "symmetry_stage1": {
+  "line0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "line1": [
+   0,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "p0": 0,
+  "inter01": [
+   0
+  ],
+  "n_crossing_line0": 56,
+  "crossing": [
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    0
+   ],
+   [
+    3,
+    0
+   ],
+   [
+    4,
+    0
+   ],
+   [
+    5,
+    0
+   ],
+   [
+    6,
+    0
+   ],
+   [
+    7,
+    0
+   ],
+   [
+    8,
+    1
+   ],
+   [
+    9,
+    1
+   ],
+   [
+    10,
+    1
+   ],
+   [
+    11,
+    1
+   ],
+   [
+    12,
+    1
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    14,
+    1
+   ],
+   [
+    15,
+    2
+   ],
+   [
+    16,
+    2
+   ],
+   [
+    17,
+    2
+   ],
+   [
+    18,
+    2
+   ],
+   [
+    19,
+    2
+   ],
+   [
+    20,
+    2
+   ],
+   [
+    21,
+    2
+   ],
+   [
+    22,
+    3
+   ],
+   [
+    23,
+    3
+   ],
+   [
+    24,
+    3
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    26,
+    3
+   ],
+   [
+    27,
+    3
+   ],
+   [
+    28,
+    3
+   ],
+   [
+    29,
+    4
+   ],
+   [
+    30,
+    4
+   ],
+   [
+    31,
+    4
+   ],
+   [
+    32,
+    4
+   ],
+   [
+    33,
+    4
+   ],
+   [
+    34,
+    4
+   ],
+   [
+    35,
+    4
+   ],
+   [
+    36,
+    5
+   ],
+   [
+    37,
+    5
+   ],
+   [
+    38,
+    5
+   ],
+   [
+    39,
+    5
+   ],
+   [
+    40,
+    5
+   ],
+   [
+    41,
+    5
+   ],
+   [
+    42,
+    5
+   ],
+   [
+    43,
+    6
+   ],
+   [
+    44,
+    6
+   ],
+   [
+    45,
+    6
+   ],
+   [
+    46,
+    6
+   ],
+   [
+    47,
+    6
+   ],
+   [
+    48,
+    6
+   ],
+   [
+    49,
+    6
+   ],
+   [
+    50,
+    7
+   ],
+   [
+    51,
+    7
+   ],
+   [
+    52,
+    7
+   ],
+   [
+    53,
+    7
+   ],
+   [
+    54,
+    7
+   ],
+   [
+    55,
+    7
+   ],
+   [
+    56,
+    7
+   ]
+  ],
+  "cand1": [
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   52,
+   53,
+   54,
+   55,
+   56
+  ],
+  "n_gens": 5,
+  "orbit_pairs": 22400,
+  "orbit_lines": 400,
+  "Rstar": 8,
+  "orbit_triple": 1097600,
+  "expected_triple": 1097600
+ },
+ "symmetry_stage2": {
+  "group": "G=<5 symplectic transvections> subset PSp(4,7) acting on 400 lines",
+  "orderG": 138297600,
+  "stab_order_line0": 345744,
+  "stab_order_line0_line1": 6174,
+  "stab_order_line0_line1_Rstar13": 126,
+  "stab_order_line0_line1_Rstar13_Rstar2_19": 3,
+  "orbit_lines": 400,
+  "orbit_ordered_intersecting_pairs": 22400,
+  "orbit_triples_line0_line1_R2": 1097600,
+  "C1_size": 49,
+  "C2_size": 42,
+  "K1_order": 6174,
+  "K1_orbit_R2": 49,
+  "K2_order": 126,
+  "K2_orbit_Rstar2": 42,
+  "conclusion": "stabilizer chain is transitive on each flagged candidate set; fixing P0=line0,N contains line1,Rstar=13,Rstar2=19 is WLOG",
+  "source": "sympy 1.14.0 PermutationGroup orders from stage2.py; stage2.log"
+ },
+ "runs": {
+  "a20_v2_full_norm4_w10_420": {
+   "model": "direct_partial_trade_round22_v2",
+   "a": 20,
+   "variant": "full",
+   "status": "UNKNOWN",
+   "wall": 420.384,
+   "process_wall": 420.395,
+   "conflicts": 0,
+   "branches": 4554,
+   "workers": 10,
+   "timeout": 420.0,
+   "seed": 2026122722,
+   "nvars": 1200,
+   "ncons": 4469,
+   "tag": "a20_v2_full_norm4_w10_420"
+  },
+  "a20_v2_channel_norm4_w6_150": {
+   "model": "direct_partial_trade_round22_v2",
+   "a": 20,
+   "variant": "channel",
+   "status": "UNKNOWN",
+   "wall": 150.111,
+   "process_wall": 150.116,
+   "conflicts": 513,
+   "branches": 582169,
+   "workers": 6,
+   "timeout": 150.0,
+   "seed": 2026122723,
+   "nvars": 1200,
+   "ncons": 2069,
+   "tag": "a20_v2_channel_norm4_w6_150"
+  },
+  "control_a19_v2_full_norm4_w6_80": {
+   "model": "direct_partial_trade_round22_v2",
+   "a": 19,
+   "variant": "full",
+   "status": "UNKNOWN",
+   "wall": 80.125,
+   "process_wall": 80.131,
+   "conflicts": 390,
+   "branches": 90227,
+   "workers": 6,
+   "timeout": 80.0,
+   "seed": 2026122722,
+   "nvars": 1200,
+   "ncons": 4469,
+   "tag": "control_a19_v2_full_norm4_w6_80"
+  },
+  "control_a24_norm_full": {
+   "model": "direct_partial_trade_round22_v2",
+   "a": 24,
+   "variant": "full",
+   "status": "OPTIMAL",
+   "wall": 26.83,
+   "process_wall": 26.842,
+   "conflicts": 49960,
+   "branches": 173645,
+   "workers": 8,
+   "timeout": 60.0,
+   "seed": 2026122722,
+   "nvars": 1200,
+   "ncons": 4469,
+   "certificate_valid": true,
+   "FOUND": false,
+   "hex_A": "4020000000600080041000000040200500200020000000080080404000000400208000000000100020001000000000000001",
+   "hex_R": "80000000080400000a0000000000410011000000000002000800000400000020100000000000000004008004404020882002",
+   "tag": "control_a24_norm_full",
+   "verify_ok": true,
+   "incidence_hist": {
+    "0": 208,
+    "1": 192
+   },
+   "partial_spread": true,
+   "sizes": [
+    24,
+    24
+   ],
+   "disjoint": true
+  },
+  "control_a24_cnf_cadical": {
+   "model": "partial_a20_round22_cnf_v2",
+   "a": 24,
+   "solver": "cadical195",
+   "status": "SAT",
+   "wall": 61.414,
+   "nvars": 15152,
+   "nclauses": 363216,
+   "certificate_valid": true,
+   "FOUND": false,
+   "hex_A": "0020080000000280004010001040080000120001001010080008000100000000210000200100100000008000000000000001",
+   "hex_R": "0000400000000800020020000200200004040000000808400000002000000000040000080200000000004004090101082002",
+   "tag": "control_a24_cnf_cadical",
+   "verify_ok": true,
+   "incidence_hist": {
+    "0": 208,
+    "1": 192
+   },
+   "partial_spread": true,
+   "sizes": [
+    24,
+    24
+   ],
+   "disjoint": true
+  }
+ },
+ "a20_cnf_cadical_aborted": {
+  "status": "ABORTED_NO_RESULT",
+  "solver": "cadical195",
+  "a": 20,
+  "encoding": "totalizer",
+  "extra_n_lines": [
+   13,
+   19
+  ],
+  "seconds_intended": 330,
+  "started_local": "2026-12-27 03:02:23",
+  "terminated_local": "2026-12-27 03:09:12",
+  "note": "timer interrupt did not return within deadline; process terminated by driver before status; no JSON/CNF model artifact; not counted as evidence"
+ },
+ "headline": {
+  "a20": "UNKNOWN in all completed runs; no FOUND; no INFEASIBLE; no bound",
+  "normalization": "P0=line0, N1=N13=N19=1 rigorous WLOG via verified stabilizer chain; G order 138297600"
+ }
+}

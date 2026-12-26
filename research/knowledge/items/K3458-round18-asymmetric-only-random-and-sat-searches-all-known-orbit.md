@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3445
   note: "round18の非対称探索と並行してa18 tradeを消去→一般下界a≥19computational。非対称2cover非存在・固定Y0非存在は本項から出ない"
+- type: related
+  target: K3479
+  note: "round22の新規代数構成quadrics242450 formsは単一tangency type100本の候補自体0。CEGAR8既知orbitと合わせても非対称2cover非存在の証明ではない"
 artifacts:
 - path: research/experiments/w37-asym-random-round18-20261226/README.md
   role: source
@@ -64,7 +67,19 @@ artifacts:
 - path: research/experiments/w37-cegar-asym-round19-20261226/out/quick_check.json
   role: log
   note: "2 model独立validation/Aut/walk/stabilizer recovery"
-scope: "bounded heuristic samplingとsolver列挙（round18 random/SAT、round19 CEGAR/XOR-hash）。random297/SAT11/CEGAR・XOR各1の全件が既知orbit・非自明Autと正の移送/walk・stabilizer回収で確定したが、非対称2coverが存在しない証明ではない。固定Y0・a<24trade・新profile非存在は意味しない。"
+- path: research/experiments/w37-asym-round22-20261227/REPORT.md
+  role: source
+  note: "round22 CEGAR multi-iteration:8 distinct models全既知orbit、Y0_type Aut16×5・H_A Aut4×3、2 arms各2 iterations完了、quadrics別項"
+- path: research/experiments/w37-asym-round22-20261227/results/results.json
+  role: certificate
+  note: "8各hex/lines/profile/exact Aut16 or4/stabilizer h²=-I/8fixed/196pairs用walk transport steps等"
+- path: research/experiments/w37-asym-round22-20261227/results/arms.json
+  role: log
+  note: "17 launched configs・6 active cap・arm別solve時間/status/censored・DONE interrupted3"
+- path: research/experiments/w37-asym-round22-20261227/src/cegar_worker.py
+  role: solver
+  note: "round22 CEGAR multi-iteration worker: exact no-good+785 NAE clauses per recovered stabilizer"
+scope: "bounded heuristic samplingとsolver列挙（round18 random/SAT、round19 CEGAR/XOR-hash、round22 CEGAR8 models）。random297/SAT11/CEGAR・XOR各1/round22 8の全件が既知orbit・非自明Autと正の移送/walk・stabilizer回収で確定したが、非対称2coverが存在しない証明ではない。固定Y0・a<24trade・新profile非存在は意味しない。"
 evidence: |
   **(1) 完全未seed random multistartで新explicit297個、全件known10080移送**
   worker asym-random18はround14 randwalkをrestart付きrtabu等に拡張。完全random
@@ -122,6 +137,27 @@ evidence: |
   - よってround19もAut1/asymmetric/neworbit/Y0-disjoint候補0。CEGARは
     1 stabilizer subsetを除外しただけで既知orbit全体のごく一部、bounded evidence。
     tracked `w37-cegar-asym-round19-20261226`2.38MB。
+  **(4) round22追記: CEGAR multi-iterationで8 distinct、なお全件既知orbit**
+  worker asym-round22がGlucose42/CaDiCaL153/MapleSAT計17 configsを起動
+  （active<=6に調整、init_h=0/1等）。**8 distinct valid100-line 2covers**、
+  loads全て{2:400}、既知1428/10080 literal非member。
+  - Exact complete ir_aut_m2 line/bip両方: **Y0_type Aut16が5モデル、
+    H_A Aut4が3モデル**。trivial Aut1=0、新profile/orbit=0、Y0-disjoint0。
+  - 全8のrandom transvection walkがknown1428へ命中（steps18267,132418,
+    481620,12800,29570,84687,38354,65992）、各transportからh=gBg^-1を
+    回収し独立検証: h²=-I mod7、h_perm=行列、h(D)=D、8fixed lines/196pairs。
+  - 2 armsが各2 CEGAR iterations完走: s6109 solves56.4秒・558.7秒（2nd modelも
+    Y0_type Aut16系）、s6110 solves65.1秒・270.6秒。各iterationで復元stabilizerの
+    exact no-good+785 NAE clauses（+196 aux）を追加。他productive arms s6111
+    231.8秒、s6112 360.4秒、s6103 687.8秒、s6104 866.8秒。
+  - 3 arms own1200秒deadline interrupted、zero-model arms externally stopped/
+    censored、UNSATを返したarmは0。Bounded sampling negative。
+    6 model-producing armsは全てinit_h=0だが因果とは限らない。
+  - 新explicit検証の内訳（各round内distinct）: round18 random297（全件Sp walkで
+    known10080移送、Aut個別不要）、round18 randomized SAT11（exact Aut4×8/
+    16×3）、round19 CEGAR1+XOR1（各Aut4）、round22 CEGAR8（Aut16×5/Aut4×3）。
+    計318件で、いずれも既知pseudo orbit・非自明Aut。TrivialAut/asymmetricは
+    依然0。Round22 tracked `w37-asym-round22-20261227`0.22MB。
 ---
 
 ## 要約
@@ -136,3 +172,6 @@ trivial Aut・orbit外候補は0。非対称解のみを狙った広範なbounde
 非存在証明ではありません。Round19はCEGARでround18 11モデルの明示stabilizer
 h=gBg^-1をNAE禁止し、XOR-hash SATと合わせて更に2つの新explicit H_Aモデルを
 得ましたが、両方exact Aut4・walk既知1428命中・h回収済みで、やはり候補0でした。
+Round22 CEGARを複数iterationへ拡張し8 distinct新explicitモデル（Y0_type Aut16×5、
+H_A Aut4×3）を追加しましたが、全件walkで既知1428へ移送・h回収・非自明Autで、
+trivialAut/asymmetric候補はやはり0でした。

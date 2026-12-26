@@ -1,0 +1,10 @@
+Act as a skeptical research mathematician. Scout genuinely fresh, concrete finite attacks on W(3,7): 400 points, 400 isotropic lines, 8 points per line, a 2-cover is 100 lines meeting each point twice. Answer from this prompt alone; no tools or code.
+
+Verified frontier (round 22):
+- Trades: nonpartial a=20 compact enumeration gave 350/350 INFEASIBLE, so the conditional nonpartial lower bound is a>=21. Partial-spread a=20 remains OPEN: round9 UNKNOWN; round21 two CP-SAT encodings UNKNOWN at 450s and 360s. Active: a=21 compact 630 cases; stronger normalized partial-a20 CP-SAT; exact backtracking. A partial-spread trade has sides A,B each 20 pairwise-skew lines with every point of the 160-point support on one A-line and one B-line (8-regular bipartite A-B intersection graph).
+- 2-covers: all known explicit 2-covers lie in one PGSp(4,7) orbit; any new one is asymmetric/trivial stabilizer. Balanced C8 and C4 slices are now negative on all sampled cases. CEGAR stabilizer avoidance and randomized XOR/SAT returned only known-orbit models.
+- Fixed Y0: guided local search escaped E=16 into an E=24 plateau; exact local optimization reached E=16/E=24 bounds (E=sum_p (load_p-2)^2), but no E<16 or E=0 found. Y0 extends to an m4 cover iff a 2-cover disjoint from Y0 exists.
+
+Already proposed in round21, do not repeat: plain Stab(A1) backtracking, symmetric-form quadrics S_t, Y0 Weisfeiler-Leman pair-LP, C4 character meet-in-the-middle. Dead/low-yield: generic random/local search, plain SAT, disjoint spreads, m2 hybrids/trades, symmetric classes, CEGAR.
+
+Give at most 4 ranked, genuinely fresh finite directions targeting (A) first asymmetric/new-profile 2-cover, (B) Y0 existence, exclusion, or proved energy descent below 16, or (C) partial-spread a=20 exclusion/existence or a21 lower bound. For each: exact finite object; first computation with sizes/cost/certificate; what positive and negative prove; pitfalls; honest calibrated odds. Prefer structural, algebraic, or alternative exact encodings over generic search. Total answer <=350 words.

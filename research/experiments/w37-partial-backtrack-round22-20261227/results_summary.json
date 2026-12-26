@@ -1,0 +1,20 @@
+{
+ "task": "task-99 partial-backtrack-round22",
+ "scope": "scratch/partial-backtrack-round22 only; no commits/tracked edits",
+ "partial_a20_n2_0": "UNKNOWN",
+ "signed_kernel_support_le_40": "UNKNOWN",
+ "rigorous_new_negative": false,
+ "positive_witness": false,
+ "rank_M_mod_p": {"2":225,"3":225,"5":225,"7":225,"11":225,"13":225},
+ "nullity": 175,
+ "runs": {
+  "signed_cpsat_v1": {"tag":"signed_S40_w8_120","limit_s":120,"status":"UNKNOWN","conflicts":2016,"branches":21573},
+  "signed_cpsat_v2": {"tag":"v2_S40_w8_240","limit_s":240,"status":"UNKNOWN","conflicts":2001,"branches":11541},
+  "signed_highs_milp": {"tag":"highs_S40_210","limit_s":210,"status":"UNKNOWN_TIME_LIMIT","primal":null,"message":"Time limit reached. (HiGHS Status 13; primal_status None)"},
+  "signed_sat_fixed": {"tag":"satfix_S40_150","limit_s":150,"status":"NOT_COMPLETED_KILLED_AT_TIMEBOX","clauses":157326},
+  "binary_minweight_cpsat": {"limit_s":60,"status":"FEASIBLE","objective":48,"best_bound":16,"support_load_hist":{"0":208,"2":192},"note":"known a24 hint recovered; upper bound only"},
+  "binary_weight40_cpsat": {"limit_s":45,"status":"UNKNOWN","conflicts":135,"branches":3623}
+ },
+ "invalid_excluded": "Initial unsound totalizer CNF produced bogus support1 pos{0} neg{}; artifacts deleted, not evidence.",
+ "verdict": "Bounded UNKNOWN only; no strengthened lower bound completed."
+}
