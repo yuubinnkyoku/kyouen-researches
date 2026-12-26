@@ -1,0 +1,40 @@
+{
+  "item": "K3487",
+  "check": "two-token tail regime corollary",
+  "date": "2026-12-26",
+  "environment": "lightweight sandboxed TS runtime, chunked; single-file JS verifier published for native re-run",
+  "A1_canonical_tail": [
+    {"zrange": [0, 8], "pts": 8928, "bad": 0, "badList": []},
+    {"zrange": [9, 16], "pts": 7936, "bad": 0, "badList": []},
+    {"zrange": [17, 24], "pts": 7936, "bad": 0, "badList": []}
+  ],
+  "A1_canonical_tail_grid": "z in [0,24], y in [1,8], x in [y,y+30], R in [x+y+z+1, x+y+z+4]",
+  "A1_deep_x": {"cases": [[13,3],[14,2],[24,8],[0,1],[5,5],[30,1]], "xrange": "[y, y+150]", "pts": 2718, "bad": 0, "badList": []},
+  "A2_ordered_swapped": {"grid": "z in [0,12], y in [1,6], x in [y,y+15], R in [tail,tail+2], normal+swapped starts", "pts": 4992, "bad": 0, "badList": []},
+  "A3_published_forms_tail": {
+    "forms": ["K3485 f132 (z=13,y=2)", "K1021 f123 (z=12,y=3)", "K3486 cand3 (z=13,y=3)"],
+    "grid": "x in [y,80], R in [tail, tail+34]",
+    "pts": 8147, "bad": 0, "badList": []
+  },
+  "A4_pretail_line_census": {
+    "grid": "R = x+y+z (one below tail start), z in [0,20], y in [1,8], x in [y,y+25]",
+    "pts": 4368, "deviations_from_parity": 2520, "dist": {"0": 2184, "1": 2016, "2": 168},
+    "min_witness": "(x,y,z,R)=(2,1,0,3) H=2",
+    "note": "sharpness data, not a theorem check"
+  },
+  "A5_single_token_tail": {"grid": "v in [1,55], z in [0,55], R in [v+z, v+z+3]", "pts": 7516, "bad": 0, "badList": []},
+  "A5b_empty_game": {"grid": "z in [0,60], R in [0,63]", "pts": 3904, "bad": 0},
+  "A7_all_ones_tail": {"grid": "k in [0,22], z in [0,40], R in [2k+z-1, 2k+z+2]", "pts": 3771, "bad": 0, "badList": []},
+  "A6_determinism": {"region": "z in [0,4], y in [1,8], x in [y,y+30], R in [tail,tail+4]", "r1": {"pts": 4960, "bad": 0, "sum": 2400}, "r2": {"pts": 4960, "bad": 0, "sum": 2400}, "identical": true},
+  "total_theorem_points": 55848,
+  "total_bad": 0,
+  "a4_census_points": 4368,
+  "notes": [
+    "Universality rests on K0832's proved regime lemma (all-t theorem component 5) with play-length lemma P; the finite audits are transcription/implementation checks.",
+    "A4 is a sharpness census one step below the tail start: deviations from the parity value are expected there and are data, not failures.",
+    "Audit-side incident (fixed): the published makeSingle pattern (opts[0]=true for v<=1) is invalid at v=0 (the empty state has no token move), causing 223 spurious mismatches in the first A5 pass. The published verify_z13_y3.js only queries v>=2, so no published result is affected. This verifier guards v>=1 and checks the empty state separately (A5b).",
+    "Corollary specialization: |X|=2 gives L-1 = x+y+z+1 and L-n = x+y, matching the tail rule listed as unsolved in K3486 report/log of 2026-12-26; that listing is corrected by K3487.",
+    "K3485/K3486 were remediated as superseded duplicates of canonical K1025/K1026 (commit facbf2e, 2026-12-26 21:27Z) just before this push; the A3 transcription sources are the 20261226 duplicate-experiment JS verifiers, which implement the same propositions as the canonical items. K3487's relations point to the canonical K1025/K1026.",
+    "11x11 empty board: UNKNOWN unchanged, verdicts not consumed."
+  ]
+}
