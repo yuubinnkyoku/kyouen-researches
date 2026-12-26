@@ -1,0 +1,129 @@
+{
+ "hint": {
+  "path": "research\\experiments\\w37-trades25-20261226\\output\\a24_normalized_hint.json",
+  "verification": {
+   "distinct_ranges": true,
+   "disjoint": true,
+   "equal_loads": true,
+   "Mx_zero": true,
+   "support": 48,
+   "possize": 24,
+   "negsize": 24,
+   "load_hist": {
+    "0": 208,
+    "1": 192
+   },
+   "normalized": true,
+   "ok": true
+  }
+ },
+ "encodings": {
+  "direct": {
+   "controls": [
+    {
+     "S": 48,
+     "kind": "direct",
+     "nvars": 11976,
+     "nclauses": 316106,
+     "build_s": 0.785,
+     "solve_s": 0.049,
+     "forced_a24_hint_status": "SAT",
+     "expected": "SAT",
+     "ok": true,
+     "model_verification": {
+      "distinct_ranges": true,
+      "disjoint": true,
+      "equal_loads": true,
+      "Mx_zero": true,
+      "support": 48,
+      "possize": 24,
+      "negsize": 24,
+      "load_hist": {
+       "0": 208,
+       "1": 192
+      },
+      "normalized": true,
+      "ok": true
+     }
+    },
+    {
+     "S": 47,
+     "kind": "direct",
+     "nvars": 11904,
+     "nclauses": 314533,
+     "build_s": 1.018,
+     "solve_s": 0.039,
+     "forced_a24_hint_status": "UNSAT",
+     "expected": "UNSAT",
+     "ok": true
+    },
+    {
+     "S": 40,
+     "kind": "direct",
+     "nvars": 11592,
+     "nclauses": 306674,
+     "build_s": 1.116,
+     "solve_s": 0.044,
+     "forced_a24_hint_status": "UNSAT",
+     "expected": "UNSAT",
+     "ok": true
+    }
+   ],
+   "all_ok": true
+  },
+  "totalizer": {
+   "controls": [
+    {
+     "S": 48,
+     "kind": "totalizer",
+     "nvars": 29576,
+     "nclauses": 187306,
+     "build_s": 0.551,
+     "solve_s": 0.057,
+     "forced_a24_hint_status": "SAT",
+     "expected": "SAT",
+     "ok": true,
+     "model_verification": {
+      "distinct_ranges": true,
+      "disjoint": true,
+      "equal_loads": true,
+      "Mx_zero": true,
+      "support": 48,
+      "possize": 24,
+      "negsize": 24,
+      "load_hist": {
+       "0": 208,
+       "1": 192
+      },
+      "normalized": true,
+      "ok": true
+     }
+    },
+    {
+     "S": 47,
+     "kind": "totalizer",
+     "nvars": 29504,
+     "nclauses": 185733,
+     "build_s": 0.543,
+     "solve_s": 0.038,
+     "forced_a24_hint_status": "UNSAT",
+     "expected": "UNSAT",
+     "ok": true
+    },
+    {
+     "S": 40,
+     "kind": "totalizer",
+     "nvars": 29192,
+     "nclauses": 177874,
+     "build_s": 0.562,
+     "solve_s": 0.09,
+     "forced_a24_hint_status": "UNSAT",
+     "expected": "UNSAT",
+     "ok": true
+    }
+   ],
+   "all_ok": true
+  }
+ },
+ "all_ok": true
+}

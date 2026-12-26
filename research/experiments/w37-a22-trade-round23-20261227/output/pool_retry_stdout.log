@@ -1,0 +1,13 @@
+2026-12-27 03:42:17 RESUME reusing 1049 existing INFEASIBLE json; running 1 missing
+2026-12-27 03:42:17 POOL START a=22 tag=c120_w1_p16 mode=full cases=1 total_planned=1050 timeout=120.0 workers=1 parallel=16 seed=2026122620 n2_upper=22 outdir=C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\a22-trade-round23\output\a22\cpsat\c120_w1_p16 pid=32692
+2026-12-27 03:42:38 HEARTBEAT done=1049/1050 elapsed=22.53s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:42:59 HEARTBEAT done=1049/1050 elapsed=43.07s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:43:19 HEARTBEAT done=1049/1050 elapsed=63.09s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:43:39 HEARTBEAT done=1049/1050 elapsed=83.10s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:43:59 HEARTBEAT done=1049/1050 elapsed=103.13s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:44:19 HEARTBEAT done=1049/1050 elapsed=123.16s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:44:39 HEARTBEAT done=1049/1050 elapsed=143.19s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:44:59 HEARTBEAT done=1049/1050 elapsed=163.23s counts={'INFEASIBLE': 1049} active_workers~16
+2026-12-27 03:44:59 [1050/1050] a=22 D1111_23 UNKNOWN solve=120.031 build=10.499 wall=130.537 conflicts=574 branches=19932 extwall=162.09 pid=26332
+2026-12-27 03:44:59 !!! ANOMALY/NON-INF !!! D1111 [2, 3] status=UNKNOWN ANOMALY=None err=None
+2026-12-27 03:45:01 POOL SUMMARY {"a": 22, "tag": "c120_w1_p16", "n_cases": 1050, "total_wall_s": 164.6, "status_counts": {"INFEASIBLE": 1049, "UNKNOWN": 1}, "all_infeasible": false, "any_found": false, "timebox_hit": false}

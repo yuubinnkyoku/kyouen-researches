@@ -1,6 +1,6 @@
 ---
 id: K3390
-title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457がa18 direct40/40＋compact75/75 INFEASIBLE→a18不存在computational・一般下界a≥19計算的、round19 K3473 compact a19 175/175 INFEASIBLE→a19不存在conditional computational・一般下界a≥20 conditional（direct round21に14/55、厳密下界a≥15不変）。round21 K3476 a20 nonpartial compact70patterns×5=350/350 INFEASIBLE、round22 K3478 a21 nonpartial126patterns×5=630/630 INFEASIBLE→nonpartial下界a≥22 conditional。partial-spread a20/a21はUNKNOWN openのためgeneral下界a≥20のまま。開範囲一般partial a20,a21・a22..23/部分spread a20..23"
+title: "W(3,7)の初の明示a=24 incidenceトレード: CP-SATがシード付き探索で発見し、両辺24直線は同じ192点を各1回覆う部分spread、二部交差グラフ24+24・8正則・単一連結成分で既約。a25を更新、round8に第二の独立a24も発見し両方とも支持U内の24-spread分解はA,Rの2解のみでrigid。round9は一般a≥15を厳密化・a15 CP-SAT UNSAT・部分spread a15..19 UNSATでa≥20計算的。round16 a16不存在computational、round17 a17不存在computational、round18 K3457 a18不存在computational・一般下界a≥19計算的、round19 K3473 a19不存在conditional・一般下界a≥20 conditional（direct round21に14/55、厳密a≥15不変）。round21 K3476 a20 nonpartial350/350 INFEASIBLE、round22 K3478 a21 nonpartial630/630 INFEASIBLE、round23 K3480 a22 nonpartial1050/1050 resolved INFEASIBLE→nonpartial下界a≥23 conditional。partial-spread a20/a21/a22はUNKNOWN openのためgeneral下界a≥20のまま。開範囲一般partial a20..22・a23/部分spread a20..23"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -281,6 +281,17 @@ evidence: |
   群位数で証明したWLOG正規化P0,N13,N19下のCP-SATもUNKNOWN、a24正controls
   CP-SAT OPTIMAL・CaDiCaL SAT）。よって **general all-trade下界はa≥20 conditionalのまま**。
   a22/a23 nonpartial・partialとも未探索、DRATなし、厳密a≥15不変。
+  **(round23追記) a22 nonpartial全1050解決INFEASIBLE→nonpartial下界a≥23 conditional**
+  K3480: a22一般還元210patterns×5=1050。Persistent16-process poolで
+  初回508.33秒:1049 INFEASIBLE+唯一D1111_23 UNKNOWN（w1/120秒到達）。
+  同encoding/seedのretry c600_w4_p4でD1111_23 INFEASIBLE solve84.508秒
+  （pool wall112.19秒）。全1050 resolved INFEASIBLE、audit210patterns・
+  1050geometry・a18/a19回帰合格。よって **a22 nonpartial不存在conditional
+  computational→nonpartial下界a≥23 conditional**。
+  Partial-spread a20/21/22ともround9 UNKNOWNのままOPEN（round23 verified
+  signed-kernel CNF S40もUNKNOWNで新boundなし）。よって
+  **general all-trade computational下界はa≥20 conditionalのまま**。
+  a23 nonpartial/partial未探索、direct full400 a22なし、DRATなし、厳密a≥15不変。
 ---
 
 ## 要約
@@ -296,7 +307,7 @@ evidence: |
 （有限計算）**。round17 K3445がa17 all25 normalized CP-SAT INFEASIBLEで
 **a17不存在computational**、round18 K3457がa18 direct40/40＋compact75/75
 INFEASIBLEで**a18不存在computational**、一般下界は**a≥19 computational**へ更新。
-round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。round21 K3476がa20 nonpartial compact350/350負→**nonpartial下界a≥21 conditional**、round22 K3478がa21 nonpartial compact630/630負→**nonpartial下界a≥22 conditional**へ前進したが、partial-spread a20/a21はUNKNOWNでopenのため**全trade一般下界はa≥20 conditionalのまま**。未決範囲は一般partial a20,a21・a22..23、partial-spread a20..23。証人は得られていない。
+round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。round21 K3476がa20 nonpartial compact350/350負→**nonpartial下界a≥21 conditional**、round22 K3478がa21 nonpartial compact630/630負→**nonpartial下界a≥22 conditional**、round23 K3480がa22 nonpartial1050/1050 resolved負→**nonpartial下界a≥23 conditional**へ前進したが、partial-spread a20/a21/a22はUNKNOWNでopenのため**全trade一般下界はa≥20 conditionalのまま**。未決範囲は一般partial a20..22・a23、partial-spread a20..23。証人は得られていない。
 
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

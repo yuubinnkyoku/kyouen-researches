@@ -67,7 +67,22 @@ artifacts:
 - path: research/experiments/w37-partial-backtrack-round22-20261227/REPORT.md
   role: source
   note: "round22 signed ternary kernel support≤40試行: CP-SAT v1 v2・HiGHS time limit・fixed CNF unfinished、不正SAT prototypeは反例検出で削除、新rigorous boundなし"
-scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/round22ともUNKNOWN（4 encodings/flag-normalized含む）でOPEN。よってnonpartial a≥21（round22 K3478のa21負と合わせnonpartial a≥22）conditional、general all-trade下界はa≥20のまま。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
+- path: research/experiments/w37-kernel-weight-round23-20261227/REPORT.md
+  role: source
+  note: "round23 verified CNF: direct shared-thresholdとtotalizer+reverseの2独立encodingをtiny hypergraphsでexhaustive equivalent test、a24 hint controls S48 SAT/S47,40 forced UNSAT、S40 portfolio4armsもUNKNOWN/NO_RESULTで証明なし"
+- path: research/experiments/w37-kernel-weight-round23-20261227/unit_tests.json
+  role: certificate
+  note: "28 encoding-instance checks/21,708 assumption solves/zero mismatches, regular+nonregular tiny cases+degree8 count5 boundary"
+- path: research/experiments/w37-kernel-weight-round23-20261227/controls.json
+  role: certificate
+  note: "両encodingでtracked a24 hint support48をSAT受理・decoded model independent verify Mx=0、S47/S40 forced hint UNSAT、all_ok true"
+- path: research/experiments/w37-kernel-weight-round23-20261227/portfolio_summary.json
+  role: log
+  note: "S40 four 600s arms: glucose direct UNKNOWN602.279秒494,464 conflicts、maple totalizer UNKNOWN600.028秒232,737 conflicts、cadical2arms NO_RESULT_NATIVE_EXIT、SAT/UNSAT証拠なし"
+- path: research/experiments/w37-kernel-weight-round23-20261227/cnf_model.py
+  role: solver
+  note: "direct shared-threshold11592vars306674clausesとtotalizer+reverse29192vars177874clausesの正しいCNF builder/decoder"
+scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/round22ともUNKNOWN（4 encodings/flag-normalized含む）でOPEN。Round23 verified signed-kernel CNFもS40 UNKNOWNで新下界なし。よってnonpartial a≥21（round22 K3478 a21負・round23 K3480 a22負と合わせnonpartial a≥23）conditional、general all-trade下界はa≥20のまま。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) a20への一般化とaudit/回帰**
   Round19 compact a19 scriptsを一般化。a≤23 k_p≤2、H8 normalization同じ。
@@ -139,6 +154,28 @@ evidence: |
   証拠不使用。よってpartial a20は依然OPEN、general下界a≥20のまま。
   Tracked `w37-partial-a20-norm-round22-20261227`0.12MB、
   `w37-partial-backtrack-round22-20261227`0.04MB（無効結果なし）。
+  **(round23追記)** Worker kernel-weight23がsigned ternary kernel support≤40の
+  CNFを正しく再実装・検証した。P_l,N_lでx_l=P_l−N_l∈{-1,0,1}、Mx=0、
+  P0=1,N0=0、Σ(P+N)≤S。任意trade x=1_A−1_Bがsupport2a=Sの解になる。
+  2独立encoding:
+  - direct shared-threshold: 各点K=4共有unary k_{p,i}を両signのexact countsに
+    強制、K+1禁止、個別ΣP,ΣN≤20とglobal atmost totalizer。
+  - PySAT ITotalizer+reverse implications: forward totalizerは過大評価可能なので
+    `rhs[i]→count≥i+1`を全subset clauseで追加、P/N threshold一致、K+1禁止。
+  Exhaustive投影等価テスト: tiny arbitrary regular/nonregular hypergraphsで
+  **28 encoding-instance checks・21,708 assumption solves・mismatch0**。
+  Degree8境界count5 vs4も明示検査。Full geometry controls: 両encodingとも
+  tracked a24 hint support48をS48でSAT受理（decoded exactly A/R,Mx=0独立verify）、
+  S47・S40 forced hint UNSAT、all_ok true。したがってencodingは少なくとも
+  制御上正しい。S40 portfolio4arms×600秒:
+  - Glucose42 direct: UNKNOWN solve602.279秒・494,464 conflicts・805,183 decisions
+  - MapleCM totalizer: UNKNOWN solve600.028秒・232,737 conflicts
+  - CaDiCaL195 proof-enabled2arms: solve中rc1でterminal result/proofなし
+    （NO_RESULT_NATIVE_EXIT、有効timeoutとして主張しない）
+  SAT witnessなし・UNSAT proofなし、**S40はUNKNOWNで新rigorous lower boundなし**。
+  Partial a20の存在・非存在は未決のまま。Encoding/controlsは今後の再挑戦資産。
+  tracked `w37-kernel-weight-round23-20261227`0.07MB scripts/unit results/
+  controls/portfolio summary/logs。
   A20 nonpartial350負 ⇒ **a20 nonpartial不存在conditional computational**、
   **nonpartial trade下界a≥21 conditional**。しかし
   **全trade lower bound computationalはa≥20のまま**（partial a20が残る）。

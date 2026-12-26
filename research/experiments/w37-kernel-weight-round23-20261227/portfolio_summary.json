@@ -1,0 +1,68 @@
+{
+ "started_epoch": 1798310731.6659842,
+ "limit_s": 600.0,
+ "elapsed_s": 645.162,
+ "arms": [
+  {
+   "tag": "S40_direct_cadical195",
+   "rc": 1,
+   "status": "solving",
+   "wall": null,
+   "solve_s": null,
+   "stats": null,
+   "proof_path": null,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving"
+  },
+  {
+   "tag": "S40_totalizer_cadical195",
+   "rc": 1,
+   "status": "solving",
+   "wall": null,
+   "solve_s": null,
+   "stats": null,
+   "proof_path": null,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving"
+  },
+  {
+   "tag": "S40_totalizer_maplecm",
+   "rc": 3221226505,
+   "status": "UNKNOWN",
+   "wall": 608.488,
+   "solve_s": 600.028,
+   "stats": {
+    "restarts": 570,
+    "conflicts": 232737,
+    "decisions": 360005,
+    "propagations": 0
+   },
+   "proof_path": null,
+   "outcome": "UNKNOWN_BOUNDED_TIMEOUT",
+   "state": "finished"
+  },
+  {
+   "tag": "S40_direct_glucose42",
+   "rc": 3221226505,
+   "status": "UNKNOWN",
+   "wall": 609.702,
+   "solve_s": 602.279,
+   "stats": {
+    "restarts": 1333,
+    "conflicts": 494464,
+    "decisions": 805183,
+    "propagations": 232794904
+   },
+   "proof_path": null,
+   "outcome": "UNKNOWN_BOUNDED_TIMEOUT",
+   "state": "finished"
+  }
+ ],
+ "outcomes": {
+  "S40_direct_cadical195": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+  "S40_totalizer_cadical195": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+  "S40_totalizer_maplecm": "UNKNOWN_BOUNDED_TIMEOUT",
+  "S40_direct_glucose42": "UNKNOWN_BOUNDED_TIMEOUT"
+ },
+ "note": "Two glucose/maple arms completed bounded solve with UNKNOWN and wrote finished status before nonzero process exit during teardown. Two cadical195 proof arms exited rc=1 during solve and have NO_RESULT. No SAT/UNSAT claim for any S40 arm."
+}

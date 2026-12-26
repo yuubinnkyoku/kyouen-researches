@@ -1,0 +1,30 @@
+2026-12-27 03:22:58 POOL START a=22 tag=c120_w1_p16_pilot mode=sample24 cases=24 total_planned=1050 timeout=120.0 workers=1 parallel=16 seed=2026122620 n2_upper=22 outdir=scratch\a22-trade-round23\output\pilot\cpsat\c120_w1_p16_pilot pid=11248
+2026-12-27 03:23:09 [1/24] a=22 D1171_26 INFEASIBLE solve=0.278 build=0.338 wall=0.62 conflicts=0 branches=0 extwall=10.94 pid=11804
+2026-12-27 03:23:10 [2/24] a=22 D1441_23 INFEASIBLE solve=0.403 build=0.485 wall=0.891 conflicts=0 branches=0 extwall=11.86 pid=8436
+2026-12-27 03:23:10 [3/24] a=22 D1243_27 INFEASIBLE solve=0.717 build=0.794 wall=1.515 conflicts=0 branches=0 extwall=11.99 pid=36500
+2026-12-27 03:23:10 [4/24] a=22 D1351_46 INFEASIBLE solve=0.693 build=0.477 wall=1.171 conflicts=0 branches=0 extwall=12.11 pid=11804
+2026-12-27 03:23:10 [5/24] a=22 D1621_23 INFEASIBLE solve=0.441 build=0.496 wall=0.946 conflicts=0 branches=0 extwall=12.22 pid=27656
+2026-12-27 03:23:11 [6/24] a=22 D2215_26 INFEASIBLE solve=0.952 build=0.719 wall=1.672 conflicts=0 branches=0 extwall=13.67 pid=36500
+2026-12-27 03:23:13 [7/24] a=22 D3241_24 INFEASIBLE solve=0.836 build=0.71 wall=1.547 conflicts=0 branches=0 extwall=15.22 pid=36500
+2026-12-27 03:23:14 [8/24] a=22 D5131_27 INFEASIBLE solve=0.763 build=0.483 wall=1.246 conflicts=0 branches=0 extwall=16.47 pid=36500
+2026-12-27 03:23:15 [9/24] a=22 D7111_46 INFEASIBLE solve=0.247 build=0.334 wall=0.582 conflicts=0 branches=0 extwall=17.05 pid=36500
+2026-12-27 03:23:15 [10/24] a=22 D3421_26 INFEASIBLE solve=1.535 build=1.479 wall=3.019 conflicts=93 branches=1725 extwall=17.14 pid=17376
+2026-12-27 03:23:15 [11/24] a=22 D2242_27 INFEASIBLE solve=3.748 build=1.939 wall=5.693 conflicts=1372 branches=9738 extwall=17.77 pid=37880
+2026-12-27 03:23:17 [12/24] a=22 D2511_46 INFEASIBLE solve=4.167 build=2.513 wall=6.683 conflicts=503 branches=5742 extwall=18.9 pid=27656
+2026-12-27 03:23:17 [13/24] a=22 D2331_46 INFEASIBLE solve=4.403 build=2.955 wall=7.364 conflicts=453 branches=9696 extwall=19.47 pid=11804
+2026-12-27 03:23:18 [14/24] a=22 D2142_26 INFEASIBLE solve=5.193 build=3.296 wall=8.504 conflicts=596 branches=8485 extwall=20.36 pid=8436
+2026-12-27 03:23:19 [15/24] a=22 D4131_26 INFEASIBLE solve=3.662 build=3.006 wall=6.674 conflicts=581 branches=9611 extwall=21.27 pid=11864
+2026-12-27 03:23:20 [16/24] a=22 D4311_27 INFEASIBLE solve=3.576 build=3.776 wall=7.358 conflicts=400 branches=5353 extwall=22.37 pid=31272
+2026-12-27 03:23:20 [17/24] a=22 D1321_46 INFEASIBLE solve=9.782 build=2.267 wall=12.056 conflicts=56 branches=12345 extwall=22.58 pid=32760
+2026-12-27 03:23:21 [18/24] a=22 D1123_24 INFEASIBLE solve=10.876 build=2.349 wall=13.235 conflicts=55 branches=13043 extwall=23.15 pid=15936
+2026-12-27 03:23:21 [19/24] a=22 D1223_26 INFEASIBLE solve=10.493 build=2.727 wall=13.229 conflicts=53 branches=13236 extwall=23.61 pid=13216
+2026-12-27 03:23:22 [20/24] a=22 D1141_24 INFEASIBLE solve=10.461 build=3.665 wall=14.131 conflicts=52 branches=12957 extwall=24.21 pid=33188
+2026-12-27 03:23:22 [21/24] a=22 D2122_24 INFEASIBLE solve=10.19 build=2.593 wall=12.79 conflicts=3 branches=12321 extwall=24.52 pid=33080
+2026-12-27 03:23:23 [22/24] a=22 D3122_23 INFEASIBLE solve=10.031 build=3.048 wall=13.085 conflicts=62 branches=12469 extwall=25.36 pid=35352
+2026-12-27 03:23:24 [23/24] a=22 D3211_23 INFEASIBLE solve=8.643 build=5.032 wall=13.681 conflicts=61 branches=12440 extwall=26.13 pid=21140
+2026-12-27 03:23:29 HEARTBEAT done=23/24 elapsed=31.14s counts={'INFEASIBLE': 23} active_workers~16
+2026-12-27 03:23:49 HEARTBEAT done=23/24 elapsed=51.17s counts={'INFEASIBLE': 23} active_workers~16
+2026-12-27 03:24:09 HEARTBEAT done=23/24 elapsed=71.19s counts={'INFEASIBLE': 23} active_workers~16
+2026-12-27 03:24:29 HEARTBEAT done=23/24 elapsed=91.29s counts={'INFEASIBLE': 23} active_workers~16
+2026-12-27 03:24:48 [24/24] a=22 D1111_23 INFEASIBLE solve=99.058 build=1.613 wall=100.676 conflicts=730 branches=45106 extwall=110.59 pid=36368
+2026-12-27 03:24:49 POOL SUMMARY {"a": 22, "tag": "c120_w1_p16_pilot", "n_cases": 24, "total_wall_s": 111.1, "status_counts": {"INFEASIBLE": 24}, "all_infeasible": true, "any_found": false, "timebox_hit": false}

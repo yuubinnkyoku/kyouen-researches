@@ -51,7 +51,22 @@ artifacts:
 - path: research/experiments/w37-y0-plateau-round21-20261227/cpsat_local.py
   role: solver
   note: "E16/E24 fixedF/exchange局所再最適化CP-SAT、独立hex再計算検証"
-scope: "round19有界heuristic＋round21限定近傍exact CP-SAT。E0 witnessなし、観測最低E16。E24 plateauは観測された有限sampleで大域分類でない。Round21のexact最適性は明示局所近傍のみ（E16 touch k≤68等、E24 17 seeds touch）で、全問題k100 E16:0はFEASIBLE16/bound0・E24 exchange k3..6はUNKNOWN。Global E<16/E0非存在は証明しない。固定Y0存在/非存在は未決。"
+- path: research/experiments/w37-y0-global-round23-20261227/REPORT.md
+  role: source
+  note: "round23 full global CP-SAT: compact chord model w16/seed1/1200秒 FEASIBLE E16(I408,Q8),bound I400/Q0/E0不変、no global proof、LP relaxation I400 attained x=1/3 integrality gap、audit"
+- path: research/experiments/w37-y0-global-round23-20261227/main_compact_w16_seed1.json
+  role: certificate
+  note: "main global run status FEASIBLE, raw_objective408, raw_best_bound400→E lower0, E16/hex same hint, independent audit true, 1200.561秒"
+- path: research/experiments/w37-y0-global-round23-20261227/results_summary.json
+  role: data
+  note: "LP probes全variant、worker stats38.0M branches/3.89M conflicts、bottom_line/honest_limits"
+- path: research/experiments/w37-y0-global-round23-20261227/solve_full.py
+  role: solver
+  note: "300 free line Bool choose100全問題、loads/L_p, exact squared objective; hints from tracked E16/E24"
+- path: research/experiments/w37-y0-global-round23-20261227/audit.txt
+  role: log
+  note: "独立geometry/hints/result hex roundtrip/E再計算audit"
+scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒。E0 witnessなし、観測最低E16。Round23 global runはFEASIBLE E16・dual boundは自明I400/Q0/E0のみで1200秒未閉、大域最適性/E<16非存在は証明しない。LP relaxation minI400 Q0は attained x=1/3でintegrality gap。E24 plateauは観測された有限sampleで大域分類でない。固定Y0存在/非存在は未決。"
 evidence: |
   **(1) 独立監査**
   Worker y0-escape19がtracked round18 `ls.c`/raw TSVs/geometryから再出発。
@@ -135,6 +150,26 @@ evidence: |
   - 従ってround21はE16 valley局所最適性をexactに強め、E24 plateauに新しい
     観測点を加えたが **E<16/E0は依然0、global非存在は未証明**。
     tracked `w37-y0-plateau-round21-20261227`0.3MB raw/results/report。
+  **(7) round23追記: full global CP-SAT1200秒でもE16/自明boundのまま**
+  固定F/exchange近傍ではなく、自由300直線全てのBool x_l、Σx=100、
+  load_p=Σ through x_l∈0..6、I=Σ C(load_p,2)、E=2(I−400)=Σ(load−2)²
+  を直接最小化するfull global compact chord modelをOR-Tools CP-SAT w16 seed1、
+  E16:0 hint、max_time1200秒で実行。
+  - **status FEASIBLE（time limit、gap未閉）**、objective I=408,Q=8,E=16。
+    Hexは供給E16:0 hintとbyte-identical、独立audit loads{1:8,2:384,3:8}・
+    100 distinct free lines・roundtrip PASS。新E16 maskではない。
+  - **raw best bound 400.0** ⇒ I≥400,Q≥0,E≥0の自明Cauchy boundのみ。
+    1.43秒以降bound/incumbent改善なし。branches約38.0M、conflicts約3.89Mを
+    workers合計で消費したが1200.561秒でOPTIMAL証明に至らず。
+  - よってE0/E<16/new E16改善なし、**global E<16不存在は依然未証明**。
+    FixedF局所exact結果(K round21)とは別に、full problemは未解決。
+  - LP relaxation probes: root LP min I=400(Q=0)、uniform x_l=1/3が達成。
+    chord+pair AND補強やQ≥0cutでもmin I=400。整数最適16との全体ギャップは
+    integrality gapで、LP Farkas/relaxationではE0を排除できない。
+  - Pilots compact+element w16/8秒 UNKNOWN、combined w16/8秒 UNKNOWN（setupのみ、
+    証拠に不使用）。追加long runなし。
+  - tracked `w37-y0-global-round23-20261227`0.15MB REPORT/README/results/
+    solve_full.py/audit/logs。
 ---
 
 ## 要約
@@ -150,3 +185,7 @@ E16全4 masksのtouch近傍（k28、拡張k≤68の多く）でE=16が局所最�
 infeasible、E24 17 seeds touch近傍で24が最適と証明し、新E24 masks3個を追加
 （観測≥2940）。ただしfull problem k100や広いexchangeは未証明・UNKNOWNで、
 大域的なE<16/E0非存在は依然未解決です。
+Round23はfull global問題を1200秒w16で直接最適化しましたが、返ったのは既知E16
+（I408,Q8）と自明dual bound I400/Q0/E0のみで、38M branches・3.89M conflictsを
+使ってもbound改善なし。LP緩和はminI400（x=1/3）で整数最適16とのintegrality gap。
+したがってE0/E<16非存在は依然未証明、固定Y0はopenです。

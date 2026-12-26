@@ -1,0 +1,834 @@
+{
+ "ok": true,
+ "n_instance_checks": 28,
+ "total_assignments_checked": 21708,
+ "elapsed_s": 0.477,
+ "records": [
+  {
+   "name": "kernel_S4_ok",
+   "kind": "direct",
+   "L": 4,
+   "S": 4,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 47,
+   "nclauses": 113,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 81,
+   "brute_valid": 1,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "kernel_S3_no",
+   "kind": "direct",
+   "L": 4,
+   "S": 3,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 44,
+   "nclauses": 105,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 1,
+    "N": 1
+   },
+   "assignments_checked": 81,
+   "brute_valid": 0,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "kernel_S4_nonorm",
+   "kind": "direct",
+   "L": 4,
+   "S": 4,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 47,
+   "nclauses": 111,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 81,
+   "brute_valid": 3,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "kernel_S4_ok",
+   "kind": "totalizer",
+   "L": 4,
+   "S": 4,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 59,
+   "nclauses": 129,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 81,
+   "brute_valid": 1,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "kernel_S3_no",
+   "kind": "totalizer",
+   "L": 4,
+   "S": 3,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 56,
+   "nclauses": 121,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 1,
+    "N": 1
+   },
+   "assignments_checked": 81,
+   "brute_valid": 0,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "kernel_S4_nonorm",
+   "kind": "totalizer",
+   "L": 4,
+   "S": 4,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     3
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 59,
+   "nclauses": 127,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 81,
+   "brute_valid": 3,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand0_build_direct_L3_S4_norm0",
+   "kind": "direct",
+   "L": 3,
+   "S": 4,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "nvars": 32,
+   "nclauses": 68,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 27,
+   "brute_valid": 2,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand0_build_totalizer_L3_S4_norm0",
+   "kind": "totalizer",
+   "L": 3,
+   "S": 4,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "nvars": 41,
+   "nclauses": 76,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 27,
+   "brute_valid": 2,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand1_build_direct_L3_S4_normNone",
+   "kind": "direct",
+   "L": 3,
+   "S": 4,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "nvars": 33,
+   "nclauses": 80,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 27,
+   "brute_valid": 7,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand1_build_totalizer_L3_S4_normNone",
+   "kind": "totalizer",
+   "L": 3,
+   "S": 4,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "nvars": 51,
+   "nclauses": 96,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 2,
+    "N": 2
+   },
+   "assignments_checked": 27,
+   "brute_valid": 7,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand2_build_direct_L6_S5_normNone",
+   "kind": "direct",
+   "L": 6,
+   "S": 5,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "nvars": 55,
+   "nclauses": 350,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 21,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand2_build_totalizer_L6_S5_normNone",
+   "kind": "totalizer",
+   "L": 6,
+   "S": 5,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     1,
+     3,
+     4
+    ],
+    [
+     0,
+     2,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "nvars": 120,
+   "nclauses": 314,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 21,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand3_build_direct_L6_S10_norm0",
+   "kind": "direct",
+   "L": 6,
+   "S": 10,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ],
+   "nvars": 61,
+   "nclauses": 280,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 0,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand3_build_totalizer_L6_S10_norm0",
+   "kind": "totalizer",
+   "L": 6,
+   "S": 10,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     1,
+     3,
+     4,
+     5
+    ],
+    [
+     0,
+     1,
+     2,
+     3,
+     5
+    ],
+    [
+     1,
+     2,
+     3,
+     5
+    ]
+   ],
+   "nvars": 119,
+   "nclauses": 286,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 0,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand4_build_direct_L6_S1_normNone",
+   "kind": "direct",
+   "L": 6,
+   "S": 1,
+   "normalize_line": null,
+   "points": [
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 35,
+   "nclauses": 58,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 9,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand4_build_totalizer_L6_S1_normNone",
+   "kind": "totalizer",
+   "L": 6,
+   "S": 1,
+   "normalize_line": null,
+   "points": [
+    [
+     1,
+     3
+    ]
+   ],
+   "nvars": 38,
+   "nclauses": 62,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 9,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand5_build_direct_L6_S6_normNone",
+   "kind": "direct",
+   "L": 6,
+   "S": 6,
+   "normalize_line": null,
+   "points": [
+    [
+     1,
+     5
+    ]
+   ],
+   "nvars": 51,
+   "nclauses": 109,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 243,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand5_build_totalizer_L6_S6_normNone",
+   "kind": "totalizer",
+   "L": 6,
+   "S": 6,
+   "normalize_line": null,
+   "points": [
+    [
+     1,
+     5
+    ]
+   ],
+   "nvars": 54,
+   "nclauses": 113,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 243,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand6_build_direct_L6_S3_norm0",
+   "kind": "direct",
+   "L": 6,
+   "S": 3,
+   "normalize_line": 0,
+   "points": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     4
+    ]
+   ],
+   "nvars": 47,
+   "nclauses": 121,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 1,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand6_build_totalizer_L6_S3_norm0",
+   "kind": "totalizer",
+   "L": 6,
+   "S": 3,
+   "normalize_line": 0,
+   "points": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     0,
+     1,
+     3
+    ],
+    [
+     0,
+     1,
+     4
+    ]
+   ],
+   "nvars": 74,
+   "nclauses": 145,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 729,
+   "brute_valid": 1,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand7_build_direct_L4_S2_normNone",
+   "kind": "direct",
+   "L": 4,
+   "S": 2,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "nvars": 39,
+   "nclauses": 102,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 1,
+    "N": 1
+   },
+   "assignments_checked": 81,
+   "brute_valid": 13,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand7_build_totalizer_L4_S2_normNone",
+   "kind": "totalizer",
+   "L": 4,
+   "S": 2,
+   "normalize_line": null,
+   "points": [
+    [
+     0,
+     1,
+     2,
+     3
+    ]
+   ],
+   "nvars": 53,
+   "nclauses": 108,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 1,
+    "N": 1
+   },
+   "assignments_checked": 81,
+   "brute_valid": 13,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand8_build_direct_L5_S2_norm0",
+   "kind": "direct",
+   "L": 5,
+   "S": 2,
+   "normalize_line": 0,
+   "points": [
+    [
+     2
+    ],
+    [
+     0,
+     2,
+     4
+    ]
+   ],
+   "nvars": 33,
+   "nclauses": 70,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 243,
+   "brute_valid": 1,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand8_build_totalizer_L5_S2_norm0",
+   "kind": "totalizer",
+   "L": 5,
+   "S": 2,
+   "normalize_line": 0,
+   "points": [
+    [
+     2
+    ],
+    [
+     0,
+     2,
+     4
+    ]
+   ],
+   "nvars": 42,
+   "nclauses": 78,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 243,
+   "brute_valid": 1,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand9_build_direct_L3_S3_norm0",
+   "kind": "direct",
+   "L": 3,
+   "S": 3,
+   "normalize_line": 0,
+   "points": [
+    [
+     1
+    ]
+   ],
+   "nvars": 20,
+   "nclauses": 36,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 27,
+   "brute_valid": 3,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "rand9_build_totalizer_L3_S3_norm0",
+   "kind": "totalizer",
+   "L": 3,
+   "S": 3,
+   "normalize_line": 0,
+   "points": [
+    [
+     1
+    ]
+   ],
+   "nvars": 20,
+   "nclauses": 36,
+   "regular": false,
+   "individual_bounds_used": {},
+   "assignments_checked": 27,
+   "brute_valid": 3,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "degree8_boundary",
+   "kind": "direct",
+   "L": 8,
+   "S": 40,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   ],
+   "nvars": 20,
+   "nclauses": 632,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 20,
+    "N": 20
+   },
+   "assignments_checked": 6561,
+   "brute_valid": 357,
+   "mismatches": [],
+   "ok": true
+  },
+  {
+   "name": "degree8_boundary",
+   "kind": "totalizer",
+   "L": 8,
+   "S": 40,
+   "normalize_line": 0,
+   "points": [
+    [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   ],
+   "nvars": 64,
+   "nclauses": 310,
+   "regular": true,
+   "individual_bounds_used": {
+    "P": 20,
+    "N": 20
+   },
+   "assignments_checked": 6561,
+   "brute_valid": 357,
+   "mismatches": [],
+   "ok": true
+  }
+ ]
+}

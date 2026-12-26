@@ -1,0 +1,21 @@
+geometry: 400 points, 300 free lines, 400 total lines, Y0=100 lines
+
+== tracked hints ==
+e16:0 E=16 I=408 hist={1: 8, 2: 384, 3: 8} low=8 high=8 other=0
+e16:1 E=16 I=408 hist={1: 8, 2: 384, 3: 8} low=8 high=8 other=0
+e16:2 E=16 I=408 hist={1: 8, 2: 384, 3: 8} low=8 high=8 other=0
+e16:3 E=16 I=408 hist={1: 8, 2: 384, 3: 8} low=8 high=8 other=0
+e24:0 E=24 I=412 hist={1: 12, 2: 376, 3: 12} low=12 high=12 other=0
+e24:1 E=24 I=412 hist={1: 12, 2: 376, 3: 12} low=12 high=12 other=0
+e24:2 E=24 I=412 hist={1: 12, 2: 376, 3: 12} low=12 high=12 other=0
+
+== result JSONs ==
+{"file": "pilot_combined.json", "tag": "pilot_combined", "model": "combined", "status": "UNKNOWN", "wall_s": 7.991, "raw_objective": null, "raw_best_bound": 0.0, "E_lower_bound_even": -800}
+{"file": "pilot_compact_element.json", "tag": "pilot_compact_element", "model": "compact", "status": "UNKNOWN", "wall_s": 6.446, "raw_objective": null, "raw_best_bound": 0.0, "E_lower_bound_even": -800}
+
+== LP relaxation probes ==
+chords_only: success=True min_sumI=399.99999999998977 Q_lp=-1.02318e-11
+pair_AND_only_noQcut: success=True min_sumI=0.0 Q_lp=-400
+pair_AND_only_with_Qge0cut: success=True min_sumI=400.0000000000059 Q_lp=5.91172e-12
+combined_chords_pairAND_noQcut: success=True min_sumI=400.00000000000153 Q_lp=1.53477e-12
+combined_chords_pairAND_Qge0cut: success=True min_sumI=400.0000000000001 Q_lp=1.13687e-13

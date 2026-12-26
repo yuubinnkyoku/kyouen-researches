@@ -1,0 +1,46 @@
+REPORT TABLES — task-102 round23 a=22 persistent-pool compact CP-SAT
+generated 2026-12-27 03:55:19
+primary tag c120_w1_p16: expected=1050 raw=1050 invalid=0 extra=0 missing=0 statuses={"INFEASIBLE": 1049, "UNKNOWN": 1}
+primary all_infeasible=False; sole non-INFEASIBLE: D1111_23 UNKNOWN (final same-protocol retry solve=120.031); first attempt archived solve=119.976
+resolution tag c600_w4_p4: D1111_23 status=INFEASIBLE solve=84.508 build=2.578 conflicts=549 branches=38532 workers=4 internal_limit=600.0
+combined: 1050/1050 resolved INFEASIBLE; unresolved=[]
+pilot same-protocol D1111_23: status=INFEASIBLE solve=99.058 workers=1 limit=120.0 (24/24 pilot INFEASIBLE)
+
+== TIMING (final primary raw; 1049 from first full pass + 1 retry) ==
+solve_s: {"n": 1050, "min": 0.225, "median": 3.734, "max": 120.031, "sum": 5918.573}
+build_s: {"n": 1050, "min": 0.327, "median": 2.255, "max": 10.499, "sum": 1997.043}
+wall_s: {"n": 1050, "min": 0.573, "median": 6.435, "max": 130.537, "sum": 7917.85}
+conflicts: {"n": 1050, "min": 0, "median": 52.0, "max": 1649, "sum": 201366}
+branches: {"n": 1050, "min": 0, "median": 7439.0, "max": 77679, "sum": 8026716}
+
+== PER REP (primary raw) ==
+rep=(2,3) n_done=210 statuses={"INFEASIBLE": 209, "UNKNOWN": 1} solve_s={"n": 210, "min": 0.225, "median": 3.641, "max": 120.031, "sum": 1304.234} build_s={"n": 210, "min": 0.35, "median": 2.225, "max": 10.499, "sum": 413.536}
+rep=(2,4) n_done=210 statuses={"INFEASIBLE": 210} solve_s={"n": 210, "min": 0.242, "median": 3.822, "max": 46.676, "sum": 1121.442} build_s={"n": 210, "min": 0.341, "median": 2.288, "max": 4.229, "sum": 396.633}
+rep=(2,6) n_done=210 statuses={"INFEASIBLE": 210} solve_s={"n": 210, "min": 0.232, "median": 3.765, "max": 46.812, "sum": 1122.281} build_s={"n": 210, "min": 0.327, "median": 2.216, "max": 4.26, "sum": 395.461}
+rep=(2,7) n_done=210 statuses={"INFEASIBLE": 210} solve_s={"n": 210, "min": 0.252, "median": 3.721, "max": 37.399, "sum": 1116.633} build_s={"n": 210, "min": 0.329, "median": 2.232, "max": 3.906, "sum": 389.953}
+rep=(4,6) n_done=210 statuses={"INFEASIBLE": 210} solve_s={"n": 210, "min": 0.235, "median": 3.718, "max": 70.178, "sum": 1253.983} build_s={"n": 210, "min": 0.333, "median": 2.296, "max": 4.575, "sum": 401.46}
+
+== SLOWEST 15 BY PRIMARY solve_s ==
+D1111_23 UNKNOWN solve=120.031 build=10.499 wall=130.537 conflicts=574 branches=19932 pid=26332
+D1111_46 INFEASIBLE solve=70.178 build=1.721 wall=71.903 conflicts=666 branches=54729 pid=26052
+D1131_23 INFEASIBLE solve=53.949 build=1.765 wall=55.719 conflicts=317 branches=24184 pid=2412
+D1111_26 INFEASIBLE solve=46.812 build=2.249 wall=49.11 conflicts=415 branches=61561 pid=13644
+D1111_24 INFEASIBLE solve=46.676 build=1.71 wall=48.391 conflicts=413 branches=77679 pid=33740
+D1113_23 INFEASIBLE solve=43.334 build=2.175 wall=45.515 conflicts=249 branches=34226 pid=24168
+D1131_46 INFEASIBLE solve=40.443 build=3.429 wall=43.876 conflicts=350 branches=34599 pid=13644
+D1111_27 INFEASIBLE solve=37.399 build=2.753 wall=40.164 conflicts=398 branches=36538 pid=20664
+D2112_46 INFEASIBLE solve=35.916 build=2.34 wall=38.256 conflicts=244 branches=37561 pid=33740
+D1114_23 INFEASIBLE solve=34.564 build=2.138 wall=36.708 conflicts=284 branches=53515 pid=21428
+D1114_46 INFEASIBLE solve=33.306 build=2.125 wall=35.434 conflicts=241 branches=72857 pid=16288
+D1113_46 INFEASIBLE solve=28.038 build=2.121 wall=30.166 conflicts=217 branches=34525 pid=1960
+D1141_46 INFEASIBLE solve=26.069 build=2.536 wall=28.607 conflicts=218 branches=53809 pid=24168
+D1131_24 INFEASIBLE solve=25.87 build=2.018 wall=27.891 conflicts=209 branches=62893 pid=12640
+D1211_46 INFEASIBLE solve=25.173 build=2.019 wall=27.194 conflicts=228 branches=28443 pid=21428
+
+== RESOLUTION ==
+{"pattern": "D1111", "rep": [2, 3], "status": "INFEASIBLE", "workers": 4, "internal_limit_s": 600.0, "seed": 2026122620, "solve_s": 84.508, "build_s": 2.578, "conflicts": 549, "branches": 38532, "nmodel_vars": 974, "nmodel_constraints": 14127, "n2_upper": 22, "FOUND": false}
+
+== AUDIT / REGRESSION / ENCODING ==
+audit_pass=True patterns=210 Sdist={"4": 1, "5": 4, "6": 10, "7": 20, "8": 35, "9": 56, "10": 84} count_checks=2100 geometry_cases=1050 zero_none=84
+regression_ok=True
+encoding_probe_equal_main_pool_resolution=True

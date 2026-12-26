@@ -1,0 +1,58 @@
+{
+ "scope": "a=22 nonpartial compact pattern reduction: 210 Gamma-degree patterns x 5 H8-orbit R-pair reps (persistent worker pool)",
+ "a": 22,
+ "tag": "pilot_smoke",
+ "mode": "only_case",
+ "internal_limit_s": 2.0,
+ "workers_per_case": 1,
+ "parallel_processes": 2,
+ "seed": 2026122620,
+ "n2": null,
+ "n2_upper": 22,
+ "no_edge": false,
+ "no_class_degree_lb": false,
+ "n_patterns": 210,
+ "OTHER": 20,
+ "MAX_DEG": 7,
+ "EDGE_SUM": 8,
+ "MAX_S": 10,
+ "n_cases": 1,
+ "n_cases_scheduled": 1,
+ "total_wall_s": 8.99,
+ "status_counts": {
+  "UNKNOWN": 1
+ },
+ "all_infeasible": false,
+ "any_found": false,
+ "timebox_hit": false,
+ "max_wall": null,
+ "execution": "persistent multiprocessing spawn pool; each worker imports ortools and loads geometry once; fresh CpModel/CpSolver per case",
+ "process_wall_measured_definition": "parent enqueue timestamp to worker result receipt (includes pool startup/queue wait and worker build+solve)",
+ "cases": [
+  {
+   "pattern": "D1111",
+   "rep": [
+    2,
+    3
+   ],
+   "status": "UNKNOWN",
+   "wall_s": 3.403,
+   "solve_s": 2.031,
+   "build_s": 1.368,
+   "conflicts": 0,
+   "branches": 0,
+   "nP": 294,
+   "nN": 294,
+   "shared": 196,
+   "nmodel_vars": 974,
+   "nmodel_constraints": 14127,
+   "process_wall_measured": 8.8,
+   "FOUND": false,
+   "model_x_count": null,
+   "tag": "pilot_smoke",
+   "a": 22,
+   "worker_pid": 20240,
+   "returncode": 0
+  }
+ ]
+}

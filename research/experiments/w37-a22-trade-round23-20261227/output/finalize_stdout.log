@@ -1,0 +1,111 @@
+{
+ "primary_statuses": {
+  "INFEASIBLE": 1049,
+  "UNKNOWN": 1
+ },
+ "primary_summary_matches_raw": true,
+ "primary_errors": [],
+ "resolution": {
+  "tag": "c600_w4_p4",
+  "case": {
+   "pattern": "D1111",
+   "rep": [
+    2,
+    3
+   ]
+  },
+  "status": "INFEASIBLE",
+  "workers": 4,
+  "internal_limit_s": 600.0,
+  "seed": 2026122620,
+  "n2_upper": 22,
+  "solve_s": 84.508,
+  "build_s": 2.578,
+  "wall_s": 87.093,
+  "conflicts": 549,
+  "branches": 38532,
+  "FOUND": false,
+  "protocol_errors": [],
+  "same_encoding_sizes": [
+   974,
+   14127,
+   294,
+   294,
+   196
+  ],
+  "raw": "output/a22/cpsat/c600_w4_p4/D1111_23.json"
+ },
+ "pilot": {
+  "tag": "c120_w1_p16_pilot",
+  "n_cases": 24,
+  "status_counts": {
+   "INFEASIBLE": 24
+  },
+  "d1111_23_status": "INFEASIBLE",
+  "d1111_23_solve_s": 99.058,
+  "d1111_23_workers": 1,
+  "d1111_23_limit": 120.0,
+  "raw": "output/pilot/cpsat/c120_w1_p16_pilot/D1111_23.json"
+ },
+ "combined": {
+  "resolved_infeasible": 1050,
+  "expected": 1050,
+  "unresolved": [],
+  "all_resolved_infeasible": true
+ },
+ "audit_pass": true,
+ "regression_ok": true,
+ "encoding_equal": true,
+ "timing": {
+  "solve_s": {
+   "n": 1050,
+   "min": 0.225,
+   "median": 3.734,
+   "max": 120.031,
+   "sum": 5918.573
+  },
+  "build_s": {
+   "n": 1050,
+   "min": 0.327,
+   "median": 2.255,
+   "max": 10.499,
+   "sum": 1997.043
+  },
+  "wall_s": {
+   "n": 1050,
+   "min": 0.573,
+   "median": 6.435,
+   "max": 130.537,
+   "sum": 7917.85
+  },
+  "conflicts": {
+   "n": 1050,
+   "min": 0,
+   "median": 52.0,
+   "max": 1649,
+   "sum": 201366
+  },
+  "branches": {
+   "n": 1050,
+   "min": 0,
+   "median": 7439.0,
+   "max": 77679,
+   "sum": 8026716
+  }
+ },
+ "conclusion": {
+  "a22_nonpartial_n2_1_22_compact": "all 1050 cases resolved INFEASIBLE: 1049/1050 primary c120_w1_p16 (w1, 120 s, seed 2026122620, n2_upper=22) plus D1111_23 sole UNKNOWN resolved INFEASIBLE by w4, 600 s, same encoding/seed/n2_upper in tag c600_w4_p4; pilot c120_w1_p16_pilot additionally proved D1111_23 INFEASIBLE at w1/120 in 99.058 s; no FOUND/FEASIBLE/OPTIMAL",
+  "a22_nonpartial": "excluded computationally conditional on: tracked H8 normalization certificate; tracked round9 a<=23 => k_p<=2 and a22 n2<=22 bounds; derived Gamma-degree/class-count necessary-condition reduction; independent arithmetic+geometry audit PASS; OR-Tools CP-SAT exactness; primary summary/raw cross-check PASS; and the single D1111_23 UNKNOWN resolved by c600_w4_p4 INFEASIBLE (not a timeout)",
+  "nonpartial_lower_computational": "a>=23 conditional: a<=19 excluded tracked earlier; a=20 nonpartial 350/350 INFEASIBLE tracked round21 (tag c120_w1_p8, n2_upper=14); a=21 nonpartial 630/630 INFEASIBLE tracked round22 (tag c120_w1_p16, n2_upper=18); a=22 nonpartial all 1050 resolved INFEASIBLE here (1049 at c120_w1_p16 + D1111_23 at c600_w4_p4, n2_upper=22), all conditional on the same normalization/bounds/reduction/CP-SAT assumptions; a=23 nonpartial untouched/open",
+  "general_all_trade_lower_computational": "a>=20 remains: a<=19 excluded tracked earlier; a=20,21,22 NONPARTIAL excluded conditionally (tracked round21, tracked round22, this run), BUT partial-spread a=20, a=21, a=22 (n2=0) remain OPEN (tracked round9 partial_a20/partialL_a20, partial_a21/partialL_a21, partial_a22/partialL_a22 all UNKNOWN at 90 s/180 s; not rerun here); a=23 nonpartial and partial untouched. Do not raise the general all-trades bound above a>=20.",
+  "a22_partial_spread_n2_0": "OPEN: tracked round9 partial_a22 UNKNOWN at 90 s and partialL_a22 UNKNOWN at 180 s; not addressed by this suite (nonpartial n2 in 1..22 only)",
+  "still_open": {
+   "partial_spread": "a20,a21,a22 (and a23) open; tracked round9 UNKNOWN, not rerun here",
+   "general_nonpartial_after_this": "a23 nonpartial untouched (a20 tracked round21; a21 tracked round22; a22 here conditionally excluded)",
+   "direct_full400_confirmation": "a22 direct full-400-line model not run; compact necessary-condition model only",
+   "independent_sat_engine_or_DRAT": "not performed; one exact solver engine OR-Tools CP-SAT used"
+  },
+  "rigorous_combinatorial_lower_bound": "a>=15 unchanged (tracked); compact exclusions are computational and conditional",
+  "scope_note": "a22 compact INFEASIBLE is a finite exact-solver computation on a NECESSARY-condition model. Do not state an unconditional/all-trades lower bound a>=23. The primary c120 suite itself has 1049 INFEASIBLE + 1 UNKNOWN; the all-1050 claim includes the c600_w4_p4 resolution and is not a 1050/1050 single-pass c120 result."
+ }
+}

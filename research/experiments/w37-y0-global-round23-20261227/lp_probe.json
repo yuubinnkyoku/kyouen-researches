@@ -1,0 +1,55 @@
+{
+ "pairs": 6000,
+ "variants": [
+  {
+   "name": "chords_only",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 399.99999999998977,
+   "Q_lp": -1.0231815394945443e-11,
+   "x_min": 0.0,
+   "x_max": 1.0
+  },
+  {
+   "name": "pair_AND_only_noQcut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 0.0,
+   "Q_lp": -400.0,
+   "x_min": 0.0,
+   "x_max": 0.5
+  },
+  {
+   "name": "pair_AND_only_with_Qge0cut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 400.0000000000059,
+   "Q_lp": 5.9117155615240335e-12,
+   "x_min": -0.0,
+   "x_max": 0.39128004471772637
+  },
+  {
+   "name": "combined_chords_pairAND_noQcut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 400.00000000000153,
+   "Q_lp": 1.5347723092418164e-12,
+   "x_min": 0.3333333333331048,
+   "x_max": 0.33333333333354676
+  },
+  {
+   "name": "combined_chords_pairAND_Qge0cut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 400.0000000000001,
+   "Q_lp": 1.1368683772161603e-13,
+   "x_min": 0.3333333333330421,
+   "x_max": 0.3333333333335965
+  }
+ ]
+}

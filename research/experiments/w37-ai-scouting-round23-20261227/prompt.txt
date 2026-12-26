@@ -1,0 +1,7 @@
+You are research scout for W(3,7) line-side covers. Give at most 4 fresh, concrete, finite computations for round23. Reply with only ranked ideas; each needs exact object, first computation, certificate or proof value, pitfalls. Total answer <=350 words. Do not use tools or write an essay.
+
+Facts: a 2-cover is 100 isotropic lines with each point load 2; an m4 cover is 200 lines load 4; Y0 is a fixed 2-cover. An a-trade is disjoint line sets R,A of size a with equal point-incidence vectors. Prior rounds: automorphic switching produced many asymmetric m4 covers, all unsplit; no Y0-disjoint 2-cover found; no trade with a<24; Y0 global search remains open.
+
+Round22 results: nonpartial a21 compact 630/630 cases INFEASIBLE, implying conditional nonpartial lower bound >=22. Partial a20 normalized WLOG P0,N1,N13,N19: both CP-SAT (full 420s/channel 150s) UNKNOWN; a24 positive controls accepted. Signed-kernel support<=40 inconclusive. CEGAR8 found only known orbit, total 318 verified. Quadrics 242450 forms gave zero. Round23 active: a22 compact1050 persistent pool; partial a20 exact backtracking over 7^5 crosser tuples; verified-CNF kernel weight; Y0 full global CP-SAT; eigen reformulation.
+
+Avoid generic SAT/local-search repeats or dead ideas. Prioritize what can decide partial a20, close a22, constrain the signed kernel, or resolve Y0. Give honest odds.

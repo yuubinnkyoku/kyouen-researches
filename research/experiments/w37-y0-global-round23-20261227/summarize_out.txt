@@ -1,0 +1,23 @@
+{
+ "totals": {
+  "conflicts": 3887640,
+  "branches": 38018373,
+  "restarts": 42333,
+  "bool_propagations": 943353047,
+  "integer_propagations": 992820937
+ },
+ "bottom_line": {
+  "status": "FEASIBLE",
+  "incumbent_E": 16,
+  "incumbent_I": 408,
+  "best_bound_I_raw": 400.0,
+  "rigorous_lower_bound_I": 400,
+  "rigorous_lower_bound_Q": 0,
+  "rigorous_lower_bound_E_even": 0,
+  "proved_optimal": false,
+  "proved_no_E_below_16": false,
+  "E0_witness_found": false,
+  "new_E16_mask_found": false,
+  "summary": "Time-limited FEASIBLE incumbent E=16 (the E16:0 hint itself); dual bound never improved beyond the trivial I>=400 (Q>=0, E>=0). No global nonexistence proof and no E0/E<16 witness. Status at 1200s is FEASIBLE (gap unclosed), equivalently timeout-UnKNOWN with incumbent."
+ }
+}

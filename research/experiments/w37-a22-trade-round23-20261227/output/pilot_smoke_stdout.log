@@ -1,0 +1,4 @@
+2026-12-27 03:22:35 POOL START a=22 tag=pilot_smoke mode=only_case cases=1 total_planned=1050 timeout=2.0 workers=1 parallel=2 seed=2026122620 n2_upper=22 outdir=scratch\a22-trade-round23\output\pilot\cpsat\pilot_smoke pid=15264
+2026-12-27 03:22:44 [1/1] a=22 D1111_23 UNKNOWN solve=2.031 build=1.368 wall=3.403 conflicts=0 branches=0 extwall=8.8 pid=20240
+2026-12-27 03:22:44 !!! ANOMALY/NON-INF !!! D1111 [2, 3] status=UNKNOWN ANOMALY=None err=None
+2026-12-27 03:22:44 POOL SUMMARY {"a": 22, "tag": "pilot_smoke", "n_cases": 1, "total_wall_s": 8.99, "status_counts": {"UNKNOWN": 1}, "all_infeasible": false, "any_found": false, "timebox_hit": false}

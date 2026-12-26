@@ -1,0 +1,89 @@
+{
+  "round": "round23-eigen-lattice",
+  "scope": "scratch/eigen-round23 only; no tracked edits; no new cover found",
+  "geometry": "W(3,7) line-side, quotient.geometry(7) canonical ordering; 400 points, 400 lines, line size 8, point degree 8",
+  "H": {
+    "definition": "line-intersection adjacency, 0/1 symmetric zero diagonal",
+    "srg": [400, 56, 6, 8],
+    "H_squared_relation": "H^2 = 48I + 8J - 2H",
+    "spectrum": {"56": 1, "6": 224, "-8": 175},
+    "projector": "P=(H-6I)(H-56I)=896*Proj_{E_-8}; P^2=896P; rank(P)=175"
+  },
+  "N_A": {
+    "incidence": "N point-by-line 0/1; N^T N = H + 8I =: A",
+    "spectrum_A": {"64": 1, "14": 224, "0": 175},
+    "rank_N_real": 225,
+    "rank_A_real": 225,
+    "identities": ["A(A-14I)(A-64I)=0", "ker_R(A)=ker_R(N)=E_-8", "ker_Z(A)=ker_Z(N)=:L saturated primitive rank175"]
+  },
+  "reformulation": {
+    "w": "w=4s-1 entries 3 on S, -1 outside; ||w||^2=1200; sum w=0; w orthogonal to E_56",
+    "loads": "l=Ns; Nw=4(l-2*1); e(S)=sum C(l_p,2); E=sum(l_p-2)^2=2e(S)-800",
+    "exact_identity": "w^T A w = 16E = 14||w_6||^2, so E=(7/8)||w_6||^2",
+    "equivalences": [
+      "S is 2-cover (every load 2)",
+      "E=0 and e(S)=400 (Hoffman bound attained)",
+      "Nw=0",
+      "Aw=0",
+      "Hw=-8w (w in E_-8)"
+    ],
+    "integer_characterization": "covers are exactly w in E_-8 ∩ Z^400 with w_i in {-1,3} for all i (equiv w_i ≡ -1 mod4, ||w||^2=1200, and box entries; box alone with congruence and Nw=0 already gives binary s)"
+  },
+  "known10080_verified": {
+    "source": "w37-bfixed-normalizer-closure-round17-20261226/out/orbit_closure.json mask_hex",
+    "count": 10080,
+    "distinct": 10080,
+    "all_100_lines_and_load2": true,
+    "all_Nw_zero_exact": true,
+    "all_Hw_eq_minus8w_exact": true,
+    "all_entries_minus1_or_3": true,
+    "all_norm_sq_1200": true,
+    "all_sum_w_zero": true,
+    "inner_product_formula": "wS.wT = 16|S cap T| - 400",
+    "sampled_pair_identity_verified": true
+  },
+  "modular_ranks": {
+    "p2": {"rankN": 225, "nullN": 175, "rankA": 50, "nullA": 350, "rank_known_diff_R": 91},
+    "p3": {"rankN": 225, "nullN": 175, "rankA": 225, "nullA": 175, "rank_known_diff_R": 91},
+    "p5": {"rankN": 225, "nullN": 175, "rankA": 225, "nullA": 175, "rank_known_diff_R": 91},
+    "p7": {"rankN": 225, "nullN": 175, "rankA": 141, "nullA": 259, "rank_known_diff_R": 91},
+    "p11": {"rankN": 225, "rankA": 225, "rank_known_diff_R": 91},
+    "p13": {"rankN": 225, "rankA": 225, "rank_known_diff_R": 91},
+    "p17": {"rankN": 225, "rankA": 225, "rank_known_diff_R": 91},
+    "p19": {"rankN": 225, "rankA": 225, "rank_known_diff_R": 91},
+    "p23_p31": "extra rows may be read in out/02_modp_ranks.json",
+    "snf_consequence": "A rational rank225: 175 of 225 nonzero SNF invariant factors divisible by 2; 84 divisible by 7; full SNF and valuations NOT computed. N rank225 mod every tested prime => no tested prime divides a nonzero Smith invariant of N. L is primitive: dim L mod p=175 always while dim ker_Fp(A)=175+a_p (a_p=#nonzero SNF factors divisible by p; a_2=175, a_7=84).",
+    "rank_R_exact_evidence": "real SVD rank 91 with gap 158.39 vs 2.0e-12; rank 91 mod p for every tested p=2..19"
+  },
+  "B_split": {
+    "B_matrix_row_major": [0, 0, 6, 0, 0, 0, 0, 6, 1, 0, 0, 0, 0, 1, 0, 0],
+    "B_involution": true,
+    "B_point_fixed": 0,
+    "B_point_2cycles": 200,
+    "B_line_fixed": 8,
+    "B_line_2cycles": 196,
+    "relations": ["PP N = N PB", "PB H = H PB", "PB^2=PP^2=I"],
+    "all_known10080_W_B_fixed": true,
+    "E_minus8_dims": {"B_plus": 91, "B_minus": 84},
+    "known_W_span_dim": 91,
+    "known_difference_span_dim": 91,
+    "known_W_lies_in_B_plus": true,
+    "max_known_W_projection_on_B_minus_abs": 1.4960255256823984e-14,
+    "conclusion": "span_Q(known 10080 W) = span_Q(known differences) = E_+ (91-dim B-fixed subspace); 84-dim E_- unseen"
+  },
+  "new_cover_reduced_formulation": {
+    "e": "e := s-Bs = (w-Bw)/4 in L cap E_-, entries +1/-1 on mixed B line-pairs, 0 on pure pairs and 8 fixed lines; Be=-e",
+    "k": "#mixed B-line-pairs = ||e||^2/2",
+    "w_plus": "w_+ = (w+Bw)/2 = 2(s+Bs)-1 in L cap E_+, integer; entries +1 on every coordinate of mixed pairs (exactly 2k coords), 3 on together-selected/fixed-selected, -1 on together-unselected/fixed-unselected",
+    "decomposition": "w = w_+ + 2e orthogonal; ||w_+||^2 = 1200 - 8k; ||2e||^2=8k",
+    "known_case": "e=0 (B-fixed) exactly recovers known orbit by K3446 complete B-fixed census; any non-known cover has e != 0 and nonzero E_- component",
+    "reduced_skew_system": "196 ternary variables x_P in {-1,0,1} for B line-pairs; 400 equations Ne=0 reducing to 200 independent point-pair signed equations; e in 84-dim lattice L_-"
+  },
+  "not_done": [
+    "no new cover found or nonexistence proof",
+    "no full SNF of A or N; no p-adic valuations beyond mod p",
+    "no explicit saturated Z-basis/Howell basis of L, L_+, L_-",
+    "no LLL/short-vector/min-support enumeration or CP-SAT on the 196-variable L_- system",
+    "no group-theoretic module decomposition claim for E_+ under Sp(4,7)"
+  ]
+}

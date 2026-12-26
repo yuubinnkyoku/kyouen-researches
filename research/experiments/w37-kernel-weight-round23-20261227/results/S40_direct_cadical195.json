@@ -1,0 +1,19 @@
+{
+ "tag": "S40_direct_cadical195",
+ "encoding": "direct",
+ "solver": "cadical195",
+ "S": 40,
+ "limit_s": 600.0,
+ "nvars": 11592,
+ "nclauses": 306674,
+ "aux": {
+  "P": 20,
+  "N": 20
+ },
+ "regular": true,
+ "build_s": 8.274,
+ "state": "solving",
+ "process_exit_code": 1,
+ "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+ "note": "Proof-enabled PySAT cadical195 process exited abnormally with rc=1 during solve; no terminal solver status and no proof were produced. This arm is not evidence."
+}

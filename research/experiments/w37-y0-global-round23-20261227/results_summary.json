@@ -1,0 +1,336 @@
+{
+ "task": "task-105",
+ "round": 23,
+ "scratch": "scratch/y0-global-round23",
+ "question": "Global minimum of E=sum_p(load_p-2)^2 over 100 free lines from the 300 lines outside fixed Y0 in W(3,7); E=0 would be a valid 2-cover disjoint from Y0.",
+ "inputs": {
+  "geometry": "research/experiments/w37-frame-pgl-orbit-20261225/input/frame_data.txt",
+  "hints": "research/experiments/w37-y0-plateau-round21-20261227/results_summary.json (E16.all_four_distinct_masks_hex; E24_new_masks[].hex)",
+  "geom_sha256": "07bbe155d54718cb7c238a3b1ebdbb720eaee41ea5ca1834b0cfd3502eba2826"
+ },
+ "observations": {
+  "NP": 400,
+  "NFREE": 300,
+  "free_incidence_degree_per_point": 6,
+  "lines_per_free_line": 8,
+  "total_incidences_selected": 800,
+  "intersecting_free_pairs": 6000,
+  "free_collinearity_graph": "40-regular on 300 vertices"
+ },
+ "formulation": {
+  "variables": "x_l Bool for 300 free lines, sum x=100; L_p IntVar 0..6 = sum of 6 incident x; I_p IntVar 0..15; objective minimize sum_p I_p = I (integer)",
+  "cost": "I_p = C(L_p,2); integer convex-hull chord inequalities I_p >= a*L_p - a(a+1)/2, a=1..5, tight at every integer L_p in 0..6",
+  "identity": "E = 2*I - 800 = 2*(I-400) = 2*Q; Q=I-400 is a nonnegative integer for every feasible 100-line mask",
+  "valid_cut": "sum I_p >= 400 (Cauchy-Schwarz/incidence count)",
+  "hint": "E16:0 (E=16, I=408) complete feasible hint; E16:1..3 and E24:0..2 independently validated as tracked hints (E24 unused in main run)",
+  "no_fixed_lines": true,
+  "neighborhood_restrictions": "none"
+ },
+ "lp_probes": [
+  {
+   "name": "chords_only",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 399.99999999998977,
+   "Q_lp": -1.0231815394945443e-11,
+   "x_min": 0.0,
+   "x_max": 1.0
+  },
+  {
+   "name": "pair_AND_only_noQcut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 0.0,
+   "Q_lp": -400.0,
+   "x_min": 0.0,
+   "x_max": 0.5
+  },
+  {
+   "name": "pair_AND_only_with_Qge0cut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 400.0000000000059,
+   "Q_lp": 5.9117155615240335e-12,
+   "x_min": -0.0,
+   "x_max": 0.39128004471772637
+  },
+  {
+   "name": "combined_chords_pairAND_noQcut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 400.00000000000153,
+   "Q_lp": 1.5347723092418164e-12,
+   "x_min": 0.3333333333331048,
+   "x_max": 0.33333333333354676
+  },
+  {
+   "name": "combined_chords_pairAND_Qge0cut",
+   "success": true,
+   "status": 0,
+   "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "fun": 400.0000000000001,
+   "Q_lp": 1.1368683772161603e-13,
+   "x_min": 0.3333333333330421,
+   "x_max": 0.3333333333335965
+  }
+ ],
+ "lp_note": "All LP relaxations (HiGHS, continuous) have optimal objective I=400 (Q=0) or weaker; the pair-AND relaxation without the valid Q>=0 cut goes to Q=-400. LP alone gives no positive lower bound on E.",
+ "main_run": {
+  "task": "task-105",
+  "round": 23,
+  "tag": "main_compact_w16_seed1",
+  "model": "compact",
+  "element": false,
+  "linearization_level": null,
+  "workers": 16,
+  "seed": 1,
+  "time_limit": 1200.0,
+  "hint": {
+   "kind": "e16",
+   "idx": 0,
+   "hex": "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+   "E": 16
+  },
+  "status": "FEASIBLE",
+  "wall_s": 1200.561,
+  "build_s": 0.117,
+  "solver_wall_s": 1200.526,
+  "num_branches": 0,
+  "num_conflicts": 0,
+  "num_integer_propagations": null,
+  "raw_objective": 408.0,
+  "raw_best_bound": 400.0,
+  "I": 408,
+  "Q": 8,
+  "E": 16,
+  "hex": "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+  "hist": {
+   "1": 8,
+   "2": 384,
+   "3": 8
+  },
+  "I_recomputed": 408,
+  "E_recomputed": 16,
+  "independent_hex_roundtrip_ok": true,
+  "y0_overlap": 0,
+  "I_lower_bound_int": 400,
+  "Q_lower_bound_int": 0,
+  "E_lower_bound_even": 0
+ },
+ "main_progress_log_lines": [
+  "The solution hint is complete and is feasible. Its objective value is 408.",
+  "#Bound   1.43s best:inf   next:[400,6000] initial_domain",
+  "#1       1.43s best:408   next:[400,407]  complete_hint",
+  "#Model   1.44s var:1100/1100 constraints:2401/2401",
+  "Starting search at 1.44s with 16 workers.",
+  "status: FEASIBLE",
+  "objective: 408",
+  "best_bound: 400",
+  "walltime: 1200.53"
+ ],
+ "main_worker_stats": {
+  "core": {
+   "bools": 4942,
+   "conflicts": 1591794,
+   "branches": 6266490,
+   "restarts": 9300,
+   "backtrack_to_root": 50195,
+   "backtrack": 1671663,
+   "bool_propagations": 923677529,
+   "integer_propagations": 367979996
+  },
+  "default_lp": {
+   "bools": 300,
+   "conflicts": 7328,
+   "branches": 50035,
+   "restarts": 61,
+   "backtrack_to_root": 38865,
+   "backtrack": 45907,
+   "bool_propagations": 73818,
+   "integer_propagations": 455201
+  },
+  "fs_random": {
+   "bools": 0,
+   "conflicts": 0,
+   "branches": 0,
+   "restarts": 0,
+   "backtrack_to_root": 0,
+   "backtrack": 0,
+   "bool_propagations": 0,
+   "integer_propagations": 0
+  },
+  "fs_random_no_lp": {
+   "bools": 0,
+   "conflicts": 0,
+   "branches": 0,
+   "restarts": 0,
+   "backtrack_to_root": 0,
+   "backtrack": 0,
+   "bool_propagations": 0,
+   "integer_propagations": 0
+  },
+  "fs_random_quick_restart_no_lp": {
+   "bools": 0,
+   "conflicts": 0,
+   "branches": 0,
+   "restarts": 0,
+   "backtrack_to_root": 0,
+   "backtrack": 0,
+   "bool_propagations": 0,
+   "integer_propagations": 0
+  },
+  "lb_tree_search": {
+   "bools": 700,
+   "conflicts": 0,
+   "branches": 58622,
+   "restarts": 0,
+   "backtrack_to_root": 15123,
+   "backtrack": 30931,
+   "bool_propagations": 2211,
+   "integer_propagations": 323565
+  },
+  "max_lp_sym": {
+   "bools": 300,
+   "conflicts": 988311,
+   "branches": 1445696,
+   "restarts": 287,
+   "backtrack_to_root": 208492,
+   "backtrack": 1180811,
+   "bool_propagations": 3277340,
+   "integer_propagations": 73675369
+  },
+  "no_lp": {
+   "bools": 300,
+   "conflicts": 953182,
+   "branches": 20546993,
+   "restarts": 2484,
+   "backtrack_to_root": 1510530,
+   "backtrack": 2092658,
+   "bool_propagations": 7651934,
+   "integer_propagations": 340781997
+  },
+  "objective_lb_search": {
+   "bools": 304,
+   "conflicts": 6003,
+   "branches": 62536,
+   "restarts": 64,
+   "backtrack_to_root": 44058,
+   "backtrack": 50729,
+   "bool_propagations": 36979,
+   "integer_propagations": 294259
+  },
+  "probing": {
+   "bools": 1542,
+   "conflicts": 116,
+   "branches": 3036,
+   "restarts": 0,
+   "backtrack_to_root": 2983,
+   "backtrack": 2992,
+   "bool_propagations": 3303,
+   "integer_propagations": 24252
+  },
+  "pseudo_costs": {
+   "bools": 300,
+   "conflicts": 6709,
+   "branches": 38779,
+   "restarts": 46,
+   "backtrack_to_root": 28081,
+   "backtrack": 34573,
+   "bool_propagations": 68909,
+   "integer_propagations": 458639
+  },
+  "quick_restart": {
+   "bools": 300,
+   "conflicts": 3000,
+   "branches": 182681,
+   "restarts": 268,
+   "backtrack_to_root": 168411,
+   "backtrack": 171467,
+   "bool_propagations": 29430,
+   "integer_propagations": 659622
+  },
+  "quick_restart_no_lp": {
+   "bools": 300,
+   "conflicts": 322408,
+   "branches": 9311348,
+   "restarts": 29761,
+   "backtrack_to_root": 3323560,
+   "backtrack": 3640568,
+   "bool_propagations": 8422121,
+   "integer_propagations": 207611251
+  },
+  "reduced_costs": {
+   "bools": 304,
+   "conflicts": 8789,
+   "branches": 52157,
+   "restarts": 62,
+   "backtrack_to_root": 38597,
+   "backtrack": 47292,
+   "bool_propagations": 109473,
+   "integer_propagations": 556786
+  }
+ },
+ "main_worker_totals": {
+  "conflicts": 3887640,
+  "branches": 38018373,
+  "restarts": 42333,
+  "bool_propagations": 943353047,
+  "integer_propagations": 992820937
+ },
+ "pilot_runs": [
+  {
+   "tag": "pilot_compact_element",
+   "model": "compact",
+   "element": true,
+   "status": "UNKNOWN",
+   "wall_s": 6.446,
+   "raw_objective": null,
+   "raw_best_bound": 0.0,
+   "hint": {
+    "kind": "e16",
+    "idx": 0,
+    "hex": "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+    "E": 16
+   }
+  },
+  {
+   "tag": "pilot_combined",
+   "model": "combined",
+   "element": false,
+   "status": "UNKNOWN",
+   "wall_s": 7.991,
+   "raw_objective": null,
+   "raw_best_bound": 0.0,
+   "hint": {
+    "kind": "e16",
+    "idx": 0,
+    "hex": "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+    "E": 16
+   }
+  }
+ ],
+ "bottom_line": {
+  "status": "FEASIBLE",
+  "incumbent_E": 16,
+  "incumbent_I": 408,
+  "best_bound_I_raw": 400.0,
+  "rigorous_lower_bound_I": 400,
+  "rigorous_lower_bound_Q": 0,
+  "rigorous_lower_bound_E_even": 0,
+  "proved_optimal": false,
+  "proved_no_E_below_16": false,
+  "E0_witness_found": false,
+  "new_E16_mask_found": false,
+  "summary": "Time-limited FEASIBLE incumbent E=16 (the E16:0 hint itself); dual bound never improved beyond the trivial I>=400 (Q>=0, E>=0). No global nonexistence proof and no E0/E<16 witness. Status at 1200s is FEASIBLE (gap unclosed), equivalently timeout-UnKNOWN with incumbent."
+ },
+ "honest_limits": [
+  "The run proves nothing beyond the trivial E>=0. It is not a global non-existence proof for E<16 and not a proof of E>=16.",
+  "No E0 and no E<16 mask was returned; the only incumbent is the supplied tracked E16:0 hint, independently revalidated.",
+  "Pilot runs of the element-table compact variant and the combined pair-AND variant did not reach search start within their 8s budget; their UNKNOWN/raw-bound-0 rows carry no useful E bound and were not used for claims.",
+  "Single long run: w16, seed1, OR-Tools CP-SAT 9.15.6755, deterministic time limit 1200s, compact chord model. No second long run or decision-form (E<=14/E<=7) refutation run was completed within the ~35 min timebox."
+ ]
+}
