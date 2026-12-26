@@ -249,3 +249,82 @@ node scripts/kident-verify.js <K3432-kit-outputs-dir> > outputs/kident-summary.j
 11×11 空盤は UNKNOWN 不変・verdicts 不消費。check.py/build.py は
 repo checkout なしのため未実施。K3432 kit の mscan 出力は本キットに
 複製せず参照のみ。
+
+---
+
+# R2-PRIM / R2-GCD: root-2 積分解の非原始性 (K3438)
+
+K3434 の R2ONLY-STRUCTURE で有限観測した「root-2-only 618 件すべて非原始」
+(h=2..50) を**全称定理化**する。
+
+## 補題 A（root-2 積分 + gcd(tb,h)=1 の不可能性・全称）
+
+**主張**: h ≥ 2、Case A (m < 2h²)、b > t > h、t ≡ b (mod 2)、
+(m,n) 系 m+n=(t+h)(b+h), mn=2h²tb の正整数解で root-2 積分性
+2h | m−h(t+b) を満たすものは gcd(tb, h) = 1 であり得ない。
+
+**証明**: gcd(tb, h) = 1 と仮定する。root-2 積分性より h | m
+（h | h(t+b) なので h | m）。m = hσ とおく。mn = 2h²tb より σn = 2h·tb。
+m+n = (t+h)(b+h) に n = 2h·tb/σ を代入して両辺 σ 倍:
+
+```
+hσ² + 2h·tb = σ(t+h)(b+h) = σ·tb + σh(t+b) + σh²
+```
+
+mod h で読むと σ·tb ≡ 0 (mod h)。gcd(tb, h) = 1 より **h | σ**。
+σ = hs とおくと m = h²s。Case A より h²s < 2h² すなわち s < 2、
+s ≥ 1 より s = 1、**m = h²**。このとき mn = 2h²tb より n = 2tb、
+m+n = h²+2tb = tb+h(t+b)+h² より **tb = h(t+b)**。すると
+
+```
+gcd(tb, h) = gcd(h(t+b), h) = h·gcd(t+b, h) ≥ h ≥ 2 > 1
+```
+
+で仮定に矛盾。∎
+
+## 系 R2-GCD（全称）
+
+Case-A root-2 積分解はすべて gcd(tb, h) ≥ 2 を満たす。
+
+## 系 R2-PRIM（全称）
+
+原始性（gcd(kx, 2h) = 1・kx = (tb+h²) mod 2h）は gcd(tb, h) = 1 を含意
+する: kx ≡ A1 = tb+h² (mod h) より gcd(kx, h) = gcd(A1, h) = gcd(tb, h)、
+gcd(kx, 2h)=1 ⟹ gcd(kx, h)=1。よって補題 A と合わせて
+**Case-A 原始解は root-2 積分になり得ない**。
+
+## M-H2-FAM（m = h² 型の族構造）
+
+補題 A の証明は「root-2 積分 + gcd(tb,h)=1」が m = h² に帰着することを
+示す。逆に m = h² を満たす root-2 積分解は (t−h)(b−h) = h²・
+tb = h(t+b) を満たし、gcd(tb, h) ≥ h で非原始。これらは
+root-1 も積分（h 奇のとき tb = h(t+b) は偶で 2h | tb+h²−m = tb を
+満たす; h 偶のとき t,b 奇で (t−h)(b−h) = h² は奇=偶矛盾で解なし）。
+h=2..50 で 77 実例、全て族方程式を満たす（r2prim-2-50.json）。
+
+## ROOT2-EXCLUSION への含意（第三の独立ルート）
+
+Case-A witness（原始）は root-2 受理になり得ない。その理由は
+(a) K3434 ROOT2-EXCLUSION-A: root-2 根の A 値 tb+h²−m < A2 は
+m > 2h² を要求し Case A と矛盾、(b) K3433 K-DIV: y3− < 0
+（CASEB-EMPTY 経由）、に加えて (c) **R2-PRIM: root-2 積分性自体が
+原始性と両立しない**。(c) は witness 受理条件・A 値順序・CASEB-EMPTY
+のいずれも使わない、積分性の段階での排除で最も強い。
+
+## 機械検証（r2prim-check・h=2..50）
+
+σ-走査（σ 偶数・2 ≤ σ ≤ 2h−2・Case A）で root-2 積分解を全列挙:
+
+- root-2 積分解 **3,266 件**（scan3 の nSol と一致・独立実装）。
+- **原始 0 件**（primR2 = 0）。R2-PRIM の予測どおり。
+- **gcd(tb, h) = 1 の解 0 件**。R2-GCD の予測どおり。
+- m = h² 型 **77 件**、全て (t−h)(b−h) = h² かつ tb = h(t+b) を満たす
+  （M-H2-FAM の確認）。
+
+## 再現（追加分）
+
+```
+node scripts/r2prim-check.js 2 50 > outputs/r2prim-2-50.json
+```
+
+約 9 秒・決定的。
