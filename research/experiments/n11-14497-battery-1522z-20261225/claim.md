@@ -45,3 +45,35 @@ claim (1522z): class-14497 battery - u62-band viable_rank 171 =
   triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0010z takeover #3 lineage, 2026-12-26)
+
+- The 2125z takeover #2 lineage stayed silent (orphan stake
+  ec45ad2b ~00:27Z); this session re-bridged the kit
+  (evidence 7ba8bb01, 153 files blob-sha1 exact), k18cal
+  START PASS 00:28:51Z (6th host), fixed audit 46/46, and
+  ran runners r4/r5 through a ~01:11Z env reset (recovery
+  59e13654: re-bridge 161 raws verified, k18cal START
+  01:21:46Z 7th host, fixed audit 53/53) to the STOP_AT_WIN
+  terminal. Closure is a scope extension of the takeover #3
+  measurement stake, disclosed here.
+- Terminal state: 59/62 measured - 58 LOSS(2) + 471057
+  WIN(1) @15M battery (gate pp1-pp4 WIN node-exact
+  7,792,260, third A/B pair-identical WIN 9,148,614 clean,
+  legal 92) - the first WIN witness for class 14497.
+  3 keys unmeasured (78469, 285571, 180623), moot per
+  stop-first-win.txt (STOP_FIRST_WIN 471057 01:38:21Z).
+- Closure pipeline on the full done set: merge_raw 236
+  gate / 126 third rows (priority-order full rebuild);
+  build_verdict 59 rows, 0 flagged rows, 0 gate==third
+  mismatches or pair mismatches, 4 third-escalation keys
+  (458154/490079/490256/490288, all resolved LOSS(2) @30M
+  A30/B30 pairs); fixed audit 58 PASS + 471057 WIN-flags
+  only (WIN-gate-row / WIN-third-row, the 8910/14204
+  convention; all other 471057 invariants hold); k18cal
+  START 00:28:51Z / 01:21:46Z + END 01:42:29Z PASS (all
+  brackets gate 2,794,769 / third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 node-exact).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's alone.

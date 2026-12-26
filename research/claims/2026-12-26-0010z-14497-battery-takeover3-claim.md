@@ -39,3 +39,17 @@ addendum-33 publisher).
   consistency records.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure disclosure (0010z, 2026-12-26)
+
+- This takeover #3 lineage carried the battery to its
+  STOP_AT_WIN terminal 59/62 (58 LOSS(2) + 471057 WIN(1)
+  @15M, first WIN witness for class 14497; 3 keys unmeasured,
+  moot per stop-first-win.txt) and executed the closure
+  pipeline (merge_raw 236/126 rows, build_verdict 59 rows
+  0 flagged, fixed audit 58 PASS + WIN-flags only, k18cal
+  END PASS 01:42:29Z). Closure is a scope extension of this
+  measurement takeover, disclosed here and in the kit
+  claim.md / README closure sections.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

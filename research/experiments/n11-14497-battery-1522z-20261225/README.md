@@ -151,3 +151,17 @@ partner classes {8176, 9176, 11038, 11941}:
   template).
 - Env reset: rebuild kit from main (this stake + published per-key
   raws), k18cal START, fixed audit, runner resume.
+
+## Closure (0010z lineage, 2026-12-26): STOP_AT_WIN terminal 59/62
+
+- 58 LOSS(2) + 471057 WIN(1) @15M battery (first WIN witness
+  for class 14497; gate pp1-pp4 WIN node-exact 7,792,260,
+  third A/B pair-identical WIN 9,148,614 clean, legal 92);
+  3 keys unmeasured (78469, 285571, 180623), moot per
+  stop-first-win.txt (STOP_FIRST_WIN 01:38:21Z). Merge 236
+  gate / 126 third rows; verdict CSV 59 rows, 0 flagged, 4
+  third-escalation keys (458154/490079/490256/490288 @30M);
+  fixed audit 58 PASS + 471057 WIN-flags only (8910/14204
+  convention); k18cal START 00:28:51Z / 01:21:46Z + END
+  01:42:29Z PASS. 11x11 UNKNOWN, verdicts not consumed;
+  adjudication is the chain owner's.
