@@ -135,3 +135,10 @@
   PASS). r1-death in-flight key cold re-measured by r2 (0926z
   session end, no done marker on main - resume-safe). 14/62
   LOSS(2), WIN 0. 945227 (r1-death in-flight) + 945228 in flight.
+- 11:35:48Z 945227 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,299,547 4/4 result=2, third A/B
+  pair-identical 11,087,051 / ttHits 5,560,596 / ttOv 6,892,747
+  clean result=2 - gate/third verdict concordant; legal 113=113
+  PASS). Second r1-death in-flight key cold re-measured by r2 -
+  both lost in-flight keys recovered with zero evidence loss.
+  15/62 LOSS(2), WIN 0. 945228 + 931131 in flight.
