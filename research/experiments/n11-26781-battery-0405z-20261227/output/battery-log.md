@@ -320,3 +320,11 @@
 - 39/62 done, 39 LOSS(2), WIN 0; runner r9 continues (810161
   30M battery re-run in flight, b2 done 19:01:53Z), STOP_AT_WIN
   active.
+- 19:10:35Z KEY_DONE 818759 LOSS(2) @15M standard clean
+  (runner r9 fourth key). Gate pp1-pp4 node-exact 9,083,725
+  4/4 result=2; third A/B pair-identical 10,590,830 /
+  ttHits 5,380,821 clean; legal 107=107. Fixed audit 40/40
+  PASS 0 FAIL (audit-ck24-1730z.log).
+- 40/62 done, 40 LOSS(2), WIN 0; runner r9 continues (810161
+  30M battery re-run in flight, b3 done 19:08:39Z), STOP_AT_WIN
+  active.
