@@ -34,6 +34,10 @@ K3509のk>=3部分がconjectureのまま残っていた。有限実験 (V1-V3, 1
    改ざん電池3種 (far+2/2s-thresh-2/merge-thresh+2) 全検知)。
    開発時にtail偶奇反転tamper (12,428違反) と大wプローブ (w〜400,
    100,288点 bad 0) も確認済み。
+7. 続行課題としてz=0行の独立明示形を導出 (手場合分け: 子行 (k-1,1) は
+   j=0固定で単純化)。k偶数は R ≡ 1 (mod 4) かつ R<=2k-3 で1、k奇数は
+   3分割 (R偶数はk-1/k+1境、R≡3 mod 4は2k-3/2k+1境)。z0.jsで
+   112,200点機械照合 bad 0。
 
 ## 判断・教訓
 
@@ -54,7 +58,7 @@ K3509のk>=3部分がconjectureのまま残っていた。有限実験 (V1-V3, 1
 
 - 実験: research/experiments/vertical-fiber-all-ones-universal-proof-20261227/
   (cf.js・engine.js [ともに既存実験dirからbyte一致コピー・git blob SHA照合]・
-  universal.js・report.md・output/audit.json)
+  universal.js・report.md・z0.js・output/audit.json)
 - K3509をconjecture→provedに昇格 (同一命題は同一K項目更新)。
 - 11×11空盤UNKNOWN不変・verdicts不消費・check.py/build.py未実行 (慣例開示)。
 
@@ -62,5 +66,4 @@ K3509のk>=3部分がconjectureのまま残っていた。有限実験 (V1-V3, 1
 
 - 一般X (混合トークン|X|>=3) の残余閉形式。全1族のCFと型機械の枠組み
   (閾値族→セル分解→(FP)全称) が再利用候補。
-- z=0行の独立明示形。
 - 固定幅・q点版の真の安定化長、4×m・q=8、3×m・q=5/q=4、s_n・K_n。

@@ -59,6 +59,9 @@ artifacts:
 - path: research/experiments/vertical-fiber-all-ones-universal-proof-20261227/output/audit.json
   role: data
   note: 型機械の実測値正本 (ALL-PASS・agreement 32,160一致0衝突・engine交差・spot 300,000点)
+- path: research/experiments/vertical-fiber-all-ones-universal-proof-20261227/z0.js
+  role: verifier
+  note: z=0行の独立明示形の導出実装と検証器 (CF vs 導出形 112,200点 bad 0)
 - path: research/log/2026-12-27-all-ones-residual-closed-form.md
   role: log
   note: 実行記録 (選定・閉形式抽出プロセス・境界錯誤の修正・出版記録)
@@ -97,7 +100,9 @@ evidence: >-
   tail余裕>=57)。実測: 掃引82,128点 (FP)違反0・パターン破壊0・cross-member
   (セグメント,R mod 4)→値 一致32,160件衝突0・engine交差7,847点 bad 0・
   ランダムspot 300,000点 (w〜2,992) bad 0・改ざん電池3種全検知
-  (298/54/32違反)・決定性byte-identical。補題A/Bは手証明 (再帰恒等・R帰納法)
+  (298/54/32違反)・決定性byte-identical。(9) z0: z=0行の独立明示形
+  (手場合分け・k偶数はR≡1 mod 4かつR<=2k-3で1、k奇数は3分割) を
+  CFと照合 k=1..300・遠方込み112,200点 bad 0。補題A/Bは手証明 (再帰恒等・R帰納法)
   であり有限実験に依存しない。check.py/build.py未実行 (慣例開示)。
 ---
 
@@ -130,6 +135,10 @@ evidence: >-
 1. 2s法則 (遠方の2 R=2k-z+1 を含む)。
 2. merge閾値は厳密に z=k+1 (z>=k+1で単一トークンx=kの値と一致、z=kでdiverge)。
 3. tail法則 (最終定数 k mod 2・行型別閾値)。
+4. z=0行の独立明示形 (z0.js): k=1は全R>=1で1。k偶数は
+   R ≡ 1 (mod 4) かつ R <= 2k-3 のとき1、他0。k奇数 (k>=3) は
+   R偶数が R<=k-1で0・R>=k+1で1、R ≡ 1 (mod 4) は1、
+   R ≡ 3 (mod 4) は R<=2k-3で0・R>=2k+1で1 (手場合分け+112,200点機械照合)。
 
 ## 検証
 
