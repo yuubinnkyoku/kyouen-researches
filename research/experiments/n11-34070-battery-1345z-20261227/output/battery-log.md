@@ -77,3 +77,39 @@
   INDET 0 @15M budget-exact 15,000,000 x4 -> BATTERY30M b1-b4
   started, first 30M-battery key of this kit) + 852645 in
   flight.
+- 14:58:50Z KEY_DONE 852645: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,145,127 4/4 result=2; third A/B
+  pair-identical 6,171,251 / ttHits 3,252,805 clean; legal
+  109=109. Non-dual. 8/62 done, 8 LOSS(2), WIN 0; fixed
+  audit 8/8 PASS 0 FAIL. NOTE: ~14:45Z env reset killed runner
+  r1 mid-flight (947460 30M battery + 852645 gate in progress,
+  no done markers -> resume-safe cold); kit re-bridged from main
+  (52/52 files, MANIFEST engine pins intact, fixed audit 7/7
+  PASS on the bridged state) and runner r2 relaunched 14:52:05Z
+  maxpar 2; the cold 852645 gate reproduced the pre-reset
+  pp1-pp4 node count 5,145,127 exactly (same-engine
+  determinism across the reset). 947460 (30M battery, cold
+  gate redo in progress) + 949829 in flight.
+- 15:06:27Z KEY_DONE 949829: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,131,350 4/4 result=2; third A/B
+  pair-identical 4,849,376 / ttHits 2,648,170 clean; legal
+  105=105. Non-dual. 9/62 done, 9 LOSS(2), WIN 0; fixed
+  audit 9/9 PASS 0 FAIL. 947460 (30M battery: cold gate redo
+  pp1-pp4 INDET 0 budget-exact 15,000,000 x4, BATTERY30M b1-b4
+  next) + 956052 in flight.
+- 15:13:24Z KEY_DONE 956052: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,011,380 4/4 result=2; third A/B
+  pair-identical 3,507,777 / ttHits 1,922,454 clean; legal
+  99=99. Non-dual. 10/62 done, 10 LOSS(2), WIN 0; fixed
+  audit 10/10 PASS 0 FAIL. ANOMALY NOTE: every counter is
+  identical to key 955799 (done 13:59Z, points {0,1,11,24,60}
+  vs {1,8,11,24,60}) despite different legal counts (94 vs
+  99) - resolved 15:14Z as the 29762-kit precedent mechanism
+  (anomaly-955799-956052-resolution.md): both AND roots'
+  first child is the same 6-stone position {0,1,8,11,24,60}
+  (canonical 0x1000903, the union), first-loss cutoff makes
+  the measurement the shared refutation subtree; instrumented
+  cap-20k solve() traces differ only in the root entry and
+  are byte-identical from entry 2 onward. NOT a measurement
+  bug; both LOSS(2) proofs stand. 947460 (30M battery b1-b4)
+  + 956067 in flight.
