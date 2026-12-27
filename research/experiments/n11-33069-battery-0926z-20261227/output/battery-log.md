@@ -152,3 +152,10 @@
   pair-identical 9,732,143 / ttHits 4,982,416 / ttOv 5,537,839
   clean result=2 - gate/third verdict concordant; legal 108=108
   PASS). 17/62 LOSS(2), WIN 0. 932277 + 933364 in flight.
+- 12:34:01Z HOST DEATH RE-STAKE (1104z lane, host 3): sandbox reset
+  ~12:06Z wiped the kit with r2 mid-flight (932277 gate pp4 done
+  11:59:33Z, 933364 gate pp1 done 11:58:39Z; no done markers on
+  main). Full kit rebuilt from published main (104 files
+  blob-sha exact), k18cal START takeover2 bracket PASS 12:28:44Z,
+  fixed audit 17/17 PASS. Runner r3 relaunched 12:34:01Z; 932277 +
+  933364 cold re-measured. 17/62 LOSS(2), WIN 0 unchanged.
