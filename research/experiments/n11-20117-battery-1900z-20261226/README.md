@@ -62,3 +62,37 @@ immediately before, STOP_AT_WIN terminal 7/62, closure
   adoption-pending scratch. WIN(1) rows are measurement
   records; class-closure adjudication is the chain owner's
   exclusive right.
+
+## Closure (0305z session, 2026-12-27)
+
+STOP_AT_WIN terminal 3/62 (P20117_SLICE_END 03:29:21Z, elapsed
+1181, runner r0 after the 0305z orphan-takeover re-bridge; the
+1900z stake runner died with its sandbox at 0/62):
+
+- 556600 WIN(1) @15M two-impl (gate pp1-pp4 node-exact 4,008,846 4/4
+  result=1, third A/B pair-identical 4,695,724 / ttHits 2,424,407 /
+  ttOv 694,326 clean, legal 94=94; dual-service {16635, 20117}) -
+  the battery's first WIN child, measured cold on the 1st key,
+  STOP_FIRST_WIN 03:13:41Z (7s after 655219's marker).
+- 655219 WIN(1) @15M two-impl (gate pp1-pp4 node-exact 3,883,305 4/4
+  result=1, third A/B pair-identical 4,493,144 / ttHits 2,433,898 /
+  ttOv 563,581 clean, legal 94=94; dual-service {19659, 20117}) -
+  STOP_FIRST_WIN 03:13:34Z, measured cold on the 2nd key.
+- 665373 LOSS(2) @30M battery (gate pp1-pp4 @15M INDET
+  budget-exhausted 15,000,000, b1-b4 @30M node-exact 20,099,395 4/4
+  result=2, third A/B @30M pair-identical 24,284,372 clean, legal
+  104=104; dual-service {20111, 20117}), in-flight completion -
+  cross-kit node-exact reproduction of the 20111 kit's 665373
+  (all fields equal except wall_s).
+- merge_raw 16 gate / 6 third rows; build_verdict 3 rows 0 mismatch
+  (costchild-verdict-20117.csv CRLF, 341 bytes, md5
+  d6b265fea57a1517c213409e94e7fb28); fixed audit 1 PASS + 2
+  known-limit FAIL (556600/655219 WIN rows, manually verified and
+  disclosed per the 145020/436506/529355 precedent); k18cal END PASS
+  03:32:10Z (gate node-exact 2,794,769, third
+  3,206,199/1,825,665/66,792 clean).
+- 59 keys unmeasured (STOP_AT_WIN precedes them): the battery is
+  terminal as a partial sweep, not a full-LOSS closure.
+- 11x11 empty board UNKNOWN (unchanged); verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

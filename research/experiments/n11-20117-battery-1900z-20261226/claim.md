@@ -72,3 +72,21 @@ claim (1900z): class-20117 battery - u62-band viable_rank 188 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0305z, 2026-12-27): STOP_AT_WIN terminal 3/62
+
+- 556600 WIN(1) @15M two-impl (dual-service {16635, 20117},
+  STOP_FIRST_WIN 03:13:41Z, 1st key cold-start), 655219 WIN(1)
+  @15M two-impl (dual-service {19659, 20117}, STOP_FIRST_WIN
+  03:13:34Z, 2nd key cold-start), 665373 LOSS(2) @30M battery
+  (dual-service {20111, 20117}, in-flight completion, cross-kit
+  node-exact reproduction of the 20111 kit's measurement).
+- merge_raw 16 gate / 6 third rows, build_verdict 3 rows 0 mismatch
+  (CSV CRLF md5 d6b265fea57a1517c213409e94e7fb28), fixed audit 1
+  PASS + 2 known-limit FAIL (556600/655219 WIN rows, manually
+  verified and disclosed per the 145020/436506/529355 precedent),
+  k18cal END PASS 03:32:10Z. 59 keys unmeasured (STOP_AT_WIN
+  terminal partial sweep, not a full-LOSS closure).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
