@@ -1,0 +1,38 @@
+{
+  "check": "C11r-pysem-full",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c11r_pysem_full.js",
+  "date": "2026-12-27T00:35:00Z",
+  "execution": "sandbox TS chunk execution (lightweight environment): 2 independent sandbox executions byte-identical; native run pending (full machine)",
+  "scope": "z=0..79, x=23..70, R=0..x+z+25 (full census geometry, 3,840 rows / 430,080 points)",
+  "engine": {
+    "semantics": "verbatim census_rows.py H (ordered tuples, no normalization, removal of value-1 token increments z, decrement of value>1 token, C option 1^H, mex over the set of option values)",
+    "packing": "2-bit packed memo2/memo1/memo0",
+    "packed_bytes": 6448489,
+    "state_value_fail_closed": "throw on state value >=3 (observed max 2, 0 throws); option value 3 (=1^2) allowed, opt3Count=2,094,935 both runs"
+  },
+  "rows": 3840,
+  "points": 430080,
+  "zeros": 214093,
+  "candBad": 0,
+  "tailPts": 7680,
+  "tailBad": 0,
+  "idxBad": 0,
+  "hist": [
+    214093,
+    139866,
+    76121
+  ],
+  "pyMisses": 11900276,
+  "pyMaxValue": 2,
+  "opt3Count": 2094935,
+  "lineLenSum": 785362,
+  "joinedLen": 789201,
+  "shaJoined": "5e32494c5abac9b2dd3020d89e83664d573f1630f4a90fbe9c5e34a3caa6ea62",
+  "shaUnjoined": "9c27763b7b3d5c6433c7fb7b295a1b5b4ce56218bcc2b9f22d33fa81e1540091",
+  "ledger_sha_note": "The pinned C11r ledger SHA-256 (5e32494c...) is reproduced ONLY from the LF-joined 789,201-byte form; the 785,362 figure quoted in research/log/2026-12-26-y23-c11r-census-ledger.md is the separator-free row-length sum (bookkeeping clarification, old log left as-is as a primary record)",
+  "state_count_note": "pyMisses = 11,900,276 exactly matches the published C11r box-engine distinct-state count; both engines compute the identical closure",
+  "repeats": "2 independent sandbox executions byte-identical (all counts, both SHA-256 values); in-verifier REPEATS=2 also byte-identical",
+  "gates_all_pass": true,
+  "notes": "Upgrades the pysem check from restricted geometry (z=0..9, research/log/2026-12-26-y23-c11r-census-ledger-addendum-pysem.md) to the full census geometry: the published Python generator semantics now reproduce the pinned ledger SHA on all 3,840 rows. The native census_rows.py run (LRU-bounded, recursion limit, census.txt output) remains owned by the full machine; Python-runtime-specific behavior is not covered by this TS re-implementation. K1258 stays observed. 11x11 UNKNOWN, verdicts not consumed."
+}
