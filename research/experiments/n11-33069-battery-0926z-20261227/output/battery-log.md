@@ -1,0 +1,100 @@
+# 33069 battery log (0926z session, 2026-12-27)
+
+- 09:2xZ stake prep: rank 205 = 33069@62 per
+  queue-prestage-r190-211.csv. keys-33069.txt fetched from the
+  2045z prestage (git blob
+  69af6f874862a6f102c3e1eb4639141583fbf29b byte-exact on fetch;
+  sha256
+  0da05f665031e0ca78eb1bcb43db15ae2fb731ee4498b74db26b050e9ee
+  e0f08 matches the committed LF file directly - no erratum),
+  legal mean 105.919 (min 86 max 115), 0 dup s5_index, 0 dup
+  key, 0 winchild (cross-check vs the post-addendum-8 WIN kids
+  list incl. 892850/900125/896783: 0 hits).
+  Serves-closure {16831 32518 32892 33069 33072},
+  dual_service_keys 4 per the queue row; 16831 1550z kit,
+  32518 in flight (0730z lane), 32892 2020z stake kit, 33072
+  CLOSED 1355z. Kit sed 32518 -> 33069 (inverse roundtrip 6/6,
+  engine pins unchanged: jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce).
+- Dual-service identity confirmation (pre-stake):
+  children-u62.csv lookup (0900z measure-order-validation kit
+  input, git blob 102d34da47e23eb3fdfb9a5799f7139e14914aef,
+  fetched byte-exact, re-verified vs the 32518 claim precedent
+  937848/{32518,33069}) confirms the 4 dual keys: 546969
+  serves {16831, 33069} (priority 20), 937848 serves {32518,
+  33069} (priority 21), 943586 serves {32892, 33069} (priority
+  73), 945226 serves {33069, 33072} (priority 176) - the first
+  four keys of this keyset; the runner's first wave (546969,
+  937848) is dual-heavy. 937848 was already measured LOSS(2)
+  @15M standard clean by the 0730z 32518 kit (ck1 07:52Z, gate
+  pp1-pp4 node-exact 7,490,627 4/4 result=2) - this battery
+  re-measures it from scratch as a cross-kit node-exact
+  reproducibility record (562112/562139 same-engine precedent).
+- 09:31:21Z k18cal START PASS (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 09:32:48Z runner r1 launched (parallel_slice_33069.sh,
+  maxpar 2, budget 100000s, STOP_AT_WIN, setsid detached).
+  First wave: 546969 + 937848 (both dual keys).
+- 09:41:20Z 937848 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,490,627 4/4 result=2, third A/B
+  pair-identical 8,854,804 / ttHits 4,524,213 / ttOv 4,660,515
+  clean result=2 - gate/third verdict concordant; legal 108=108
+  PASS). CROSS-KIT NODE-EXACT vs the 0730z 32518 kit ck1
+  (gate 7,490,627 / third 8,854,804 / ttHits 4,524,213 / ttOv
+  4,660,515 all identical) - same-engine determinism record on
+  the shared dual key {32518, 33069}; LOSS, no witness change
+  (32518 in-flight, 33069 this kit). 1st key measured,
+  cold-start.
+- 09:42:49Z 546969 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,937,685 4/4 result=2, third A/B
+  pair-identical 10,514,914 / ttHits 5,534,031 / ttOv 6,320,610
+  clean result=2 - gate/third verdict concordant; legal 104=104
+  PASS). Dual-service {16831, 33069}: LOSS, no witness for
+  16831 (1550z kit owner adjudication). 2nd key measured,
+  cold-start. First wave (both dual keys) complete: 2/62
+  LOSS(2), WIN 0. 943586 (dual {32892, 33069}) and 945226
+  (dual {33069, 33072}) in flight.
+- 09:44:23Z 943586 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 2,897,862 4/4 result=2, third A/B
+  pair-identical 3,292,659 / ttHits 1,883,942 / ttOv 76,181
+  clean result=2; legal 100=100 PASS). Dual-service {32892,
+  33069}: LOSS, no witness for 32892 (2020z stake kit owner
+  adjudication). 3rd key, cold-start.
+- 09:46:54Z 870640 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 2,361,216 4/4 result=2, third A/B
+  pair-identical 2,679,598 / ttHits 1,562,800 / ttOv 18,832
+  clean result=2; legal 109=109 PASS). Not dual. 4th key,
+  cold-start.
+- 09:48:21Z 945226 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,889,180 4/4 result=2, third A/B
+  pair-identical 5,685,505 / ttHits 3,122,557 / ttOv 1,525,785
+  clean result=2; legal 98=98 PASS). Dual-service {33069,
+  33072}: LOSS, no witness change (33072 already CLOSED 1355z).
+  5th key, cold-start. ALL 4 dual keys measured LOSS(2) @15M
+  standard clean: dual wave complete, 5/62 LOSS(2), WIN 0.
+  815787 + 738937 in flight.
+- 09:51:49Z 738937 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,114,762 4/4 result=2, third A/B
+  pair-identical 3,588,700 / ttHits 1,965,775 / ttOv 143,817
+  clean result=2; legal 104=104 PASS). Not dual. 6th key,
+  cold-start.
+- 09:53:36Z 815787 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,704,245 4/4 result=2, third A/B
+  pair-identical 6,662,578 / ttHits 3,605,159 / ttOv 2,473,066
+  clean result=2; legal 111=111 PASS). Not dual. 7th key,
+  cold-start.
+- 09:56:43Z 633969 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,178,279 4/4 result=2, third A/B
+  pair-identical 4,810,870 / ttHits 2,660,131 / ttOv 784,819
+  clean result=2; legal 102=102 PASS). Not dual. 8th key,
+  cold-start.
+- 10:02:51Z 945114 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,669,038 4/4 result=2, third A/B
+  pair-identical 7,771,773 / ttHits 4,187,171 / ttOv 3,577,761
+  clean result=2; legal 101=101 PASS). Not dual. 9th key,
+  cold-start. 9/62 LOSS(2), WIN 0. 943251 + 923735 in flight
+  (note: from ~10:03Z this host also runs the 29762 takeover
+  runner r4 at maxpar 2 - 4 node processes on 2 cores, within
+  the lane 4-parallel guideline; per-key wall time roughly
+  doubles, node counts unaffected).

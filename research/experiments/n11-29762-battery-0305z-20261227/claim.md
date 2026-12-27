@@ -50,3 +50,28 @@ claim (0305z): class-29762 battery - u62-band viable_rank 197 =
   precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+takeover (0926z lane): orphan takeover of the stalled 29762
+battery - last battery commit ck7 3dd65ab2 08:12:39Z, 110+ min
+silence at stake push vs the 75-95 min orphan bar (12741/23766/
+20117/26781 takeover precedents), runner r3 dead with its
+session sandbox (in-flight 887625 and the 496101 30M battery
+lost mid-flight, resume-safe cold re-measurement); published
+ground truth 12/62 done, 12 LOSS(2), WIN 0; bridge kit 64/64
+blob-sha1-exact (50 critical raw files + 14 kit files; the 21
+historical slice/runner/recovery logs already on main were not
+re-bridged - unmodified by the takeover, not needed for
+audit/merge/runner), engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce);
+k18cal START takeover brackets PASS 10:02:51Z and 10:05:26Z
+(gate 2,794,769 node-exact pp1/pp2, third 3,206,199 / ttHits
+1,825,665 / ttOv 66,792 clean - both brackets pin-exact, the
+second run's console captured in
+k18cal-start-takeover-0926z.log); fixed audit 12/12 PASS 0
+FAIL; runner relaunch parallel_slice_29762.sh r4 (maxpar 2,
+done-marker skip, STOP_AT_WIN, budget 100000s, setsid
+detached). Measurement ownership moves to the 0926z sandbox
+lineage, foreign publish triggers yield. 11x11 empty board
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.

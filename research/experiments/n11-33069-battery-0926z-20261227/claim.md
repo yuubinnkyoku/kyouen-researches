@@ -1,0 +1,81 @@
+claim (0926z): class-33069 battery - u62-band viable_rank 205 =
+33069@62 from-scratch battery.
+
+- Queue state at stake: rank 205 = 33069@62 per
+  queue-prestage-r190-211.csv (2045z citation-xcheck kit; 62
+  unknown, serves_closure {16831 32518 32892 33069 33072},
+  dual_service_keys 4, dual_with_claimed 3). Rank 190 = 24707
+  CLOSED (0215z, 8d88039c, WIN child 773819); rank 191 = 26226
+  CLOSED (0305z, 8f4b65a3, WIN child 561426); rank 192 = 26881
+  CLOSED (0305z, 2e456c48, WIN child 556254); rank 194 = 26781 in
+  flight by the 0805z takeover lane (ck13 25/62 at 09:00:05Z);
+  rank 196 = 29204 CLOSED (0305z, 971f4b93, WIN child 495269);
+  rank 197 = 29762 in flight by the 0305z lane (ck7 12/62 at
+  08:12:39Z); rank 198 = 29951 CLOSED (0600z, closure 1fbccee6,
+  STOP_AT_WIN terminal 3/62, WIN child 892850); rank 200 = 30316
+  CLOSED (0600z, closure b25f841f, STOP_AT_WIN terminal 3/62,
+  WIN children 900125/896783 -> fresh witnesses for 34297/34545);
+  rank 201 = 30541 in flight by the 0600z lane (ck2 4/62 at
+  07:52:41Z); rank 204 = 32518 in flight by the 0730z lane (ck1
+  2/62 at 07:52:32Z); ranks 193/195/199/202/203 NOT staked -
+  citation-closable (26779 via 816226, 29201 via 547154, 30158
+  via 529373, 30613 via 556418, 31765 per the 2045z
+  consume-the-registry recommendation, left for chain-owner
+  citation adjudication). No 33069 claim, experiment directory
+  or battery commit existed at the pre-push re-check (commit
+  search "33069" 0 stake hits; only the 32518 kit's
+  partner-status mentions).
+- Keys: 62 keys from the 2045z prestage keys-33069.txt (sha256
+  0da05f665031e0ca78eb1bcb43db15ae2fb731ee4498b74db26b050e9eee
+  0f08, git blob 69af6f874862a6f102c3e1eb4639141583fbf29b,
+  verified byte-exact on fetch; the committed prestage file is
+  the LF form and the pin matches it directly - no
+  30316-style pin erratum here), legal mean 105.919 (min 86 max
+  115), 0 dup s5_index, 0 dup key, 0 winchild (registry
+  cross-check: 0 hits vs the known WIN kids of the
+  post-addendum-8 closure set 556600/655219/561426/507434/
+  773819/556254/495269/556378/505766/514033/529373/529355/
+  532041/532507/546740/554782/500383/816226/547154/556418/
+  901588/923944/145020/892850/900125/896783 and the queue row's
+  0-winchild certification).
+- Serves-closure {16831 32518 32892 33069 33072}:
+  dual_service_keys 4 per the queue row. Dual key identities
+  CONFIRMED at stake via children-u62.csv (the 0900z
+  measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef fetched byte-exact;
+  worklist consistency re-verified against the 32518 claim
+  precedent 937848/{32518,33069}):
+  546969 serves {16831, 33069} (priority 20), 937848 serves
+  {32518, 33069} (priority 21), 943586 serves {32892, 33069}
+  (priority 73), 945226 serves {33069, 33072} (priority 176) -
+  the first four keys of this keyset, so the runner's first
+  wave measures 546969 and 937848. Partner statuses: 16831 has
+  a 1550z battery kit (2026-12-23); 32518 in flight by the
+  0730z lane (its ck1 already measured 937848 LOSS(2) @15M
+  standard clean, gate node-exact 7,490,627 - this battery's
+  from-scratch re-measurement of 937848 is a cross-kit
+  node-exact reproducibility record per the 562112/562139
+  same-engine precedent); 32892 has a 2020z stake kit
+  independently verified at 04b089fd; 33072 CLOSED 1355z (3/58
+  STOP_AT_WIN, 5dc6eda6). dual_with_claimed 3 per the queue
+  row. Any WIN on a dual key is adoption-pending either way;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
+- Kit: sed 32518 -> 33069 from the published 32518 kit stake
+  state (stake 9bd0224f; 0 natural 33069 tokens in the 32518
+  script/keys originals - the only natural 33069 mentions are
+  in README/claim/battery-log which are rewritten fresh for
+  this kit; inverse roundtrip 6/6 byte-exact, engine pins
+  unchanged: jsreplay 845856175d... / third_impl 08ea958ff59c...
+  / k18.csv ece228430fce...; the 32518 kit is itself a verified
+  sed descendant of the 30316 kit at closure b25f841f, lineage
+  26226 -> 26781 -> 29951 -> 30316 -> 32518 -> 33069).
+- k18cal START PASS on this sandbox host 09:31:21Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean); fixed audit 0/0 PASS
+  0 FAIL; runner per parallel_slice_33069.sh (maxpar 2,
+  done-marker skip, STOP_AT_WIN, budget 100000s, setsid
+  detached).
+- 33069 measurement owned by this sandbox lane (0926z session).
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
