@@ -11,3 +11,21 @@
 - 04:09:33Z k18cal START PASS (gate pp1/pp2 node-exact
   2,794,769 result=2 both passes; third 3,206,199 / ttHits
   1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 04:11Z runner incident (disclosed): the first launch attempt
+  backgrounded a duplicate runner tree (the log-path error in the
+  launching shell masked the successful start); two runner
+  instances ran 04:11:17-04:11:44Z with concurrent measure_one on
+  the same two keys. Both trees killed 04:11:44Z, zero done
+  markers at the time, the partial gate/legal files of both
+  first keys deleted, and a single clean runner r1 relaunched
+  04:11:49Z (pid 2399, maxpar 2). Lesson: verify the runner
+  instance count via /proc cmdline before walking away.
+- 04:11:49Z runner r1 up (maxpar 2, STOP_AT_WIN, budget 100000s,
+  first keys 831047 + 528746, legal probes 106/106 PASS both).
+- 04:24:34Z 831047 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 11,272,252 4/4 result=2, third A/B pair-identical
+  13,427,850 / ttHits 6,589,169 / ttOv 9,233,546 clean, legal
+  106; dual-service {26781, 26782}). Fixed audit 1/1 PASS.
+  831028 launched the same second (running=2, 528746 still
+  in-flight: 15M pp1-pp4 budget-exact INDET, 30M battery
+  started ~04:25Z).
