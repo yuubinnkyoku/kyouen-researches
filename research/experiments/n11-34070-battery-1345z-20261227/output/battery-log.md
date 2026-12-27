@@ -194,3 +194,17 @@
   evidence loss). 17/62 done, 16 LOSS(2) + 1 INDET-at-30M,
   WIN 0; fixed audit 17/17 PASS 0 FAIL. 792865 in flight
   (runner r4).
+- 20:54:33Z 947460 SUPP60 ADDENDUM: third A60/B60 @60M
+  pair-identical result=2 (LOSS) clean - nodes 44,721,403 /
+  ttHits 21,407,454 / ttOv 40,527,099, wall 651.63/637.03s
+  (sequential A-then-B, 0600z same-file clobber lesson
+  applied). The kit's only INDET-at-30M key now has a
+  third-side LOSS(2) resolution @60M. Gate side remains
+  INDET-at-30M (b1-b4 budget-exact 30,000,000 x4 result=0);
+  per the 323428 precedent the verdict CSV row stays
+  INDET-at-30M until a gate 60M battery resolves - a gate
+  60M battery (c1-c4 tags, audit-safe: not b*/pp* so the
+  fixed audit's row counts are unaffected) is launched this
+  session. NOT a two-impl verdict yet; adoption-pending
+  scratch; WIN/LOSS adjudication remains the chain owner's
+  exclusive right.
