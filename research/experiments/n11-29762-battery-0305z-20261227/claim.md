@@ -105,3 +105,20 @@ right.
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## merge_raw newline fix (1104z lane, 2026-12-27)
+
+- Closure-pipeline dry-run on the bridged state found a real defect:
+  the r0-era per-key raws for 887500/887522/887574 (gate/third/legal/
+  done) were published without trailing newlines, so the plain-cat
+  concatenation in merge_raw_29762.sh glued the last third data row
+  of one key onto the first row of the next (25 third rows instead
+  of 28; build_verdict failed with "missing third pair for 887522").
+- Fix: merge_raw_29762.sh now guarantees a newline between
+  concatenated files (append_nl guard). Published per-key raws are
+  untouched (still blob-pinned as published); only the derived
+  merge tool changed.
+- Post-fix dry-run: merge 56 gate / 28 third rows, build_verdict 14
+  rows, 0 gate-vs-third mismatches, all pairs identical - the
+  closure pipeline is de-risked for this battery. The 33069 kit
+  dry-ran clean as-is (52/26 rows, 13 verdict rows, 0 mismatch).
