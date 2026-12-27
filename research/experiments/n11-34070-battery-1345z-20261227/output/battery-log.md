@@ -172,3 +172,16 @@
   105=105. Non-dual. 16/62 done, 15 LOSS(2) + 1 INDET-at-30M,
   WIN 0; fixed audit 16/16 PASS 0 FAIL; 329805 + 792865 in
   flight (runner r3).
+- 20:31Z TAKEOVER 2 (2000z lane): second orphan takeover - the
+  1630z lane died after the 17:26:50Z ck6 (no publish for ~170
+  min; runner r3 was mid 329805 + 792865, no done markers -
+  resume-safe cold). Bridge 100/100 git-blob-exact (4
+  budget-trunc writes re-fetched), engine pins unchanged; fixed
+  audit 16/16 PASS 0 FAIL; k18cal TAKEOVER2 bracket PASS
+  20:31:54Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean; wall inflated by co-running
+  33069 runner). Runner r4 relaunched 20:32:01Z maxpar 1
+  (3 node procs / 2 cores with the 33069 runner, lane
+  guideline); 329805 cold first. 16/62 done, 15 LOSS(2) + 1
+  INDET-at-30M (947460 supp60 candidate), WIN 0 unchanged.
+  Ownership: 2000z lane (foreign publish triggers yield).
