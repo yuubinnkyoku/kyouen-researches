@@ -71,3 +71,16 @@
   0 FAIL; runner r2 relaunch next (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid detached); measurement ownership moves
   to the 1130z sandbox lineage, foreign publish triggers yield.
+- 11:36:19Z KEY_DONE 888708 (cold re-measure of the r1-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 10,442,317 4/4 result=2 (budget-exact); third A/B
+  pair-identical 12,625,651 / ttHits 6,222,552 / ttOv 8,431,347
+  clean; legal 114=114. Non-dual key.
+- 11:38:06Z KEY_DONE 890309 (cold re-measure of the r1-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 11,923,252 4/4 result=2 (budget-exact); third A/B
+  pair-identical 14,071,315 / ttHits 7,187,002 / ttOv 9,877,011
+  clean; legal 105=105. Non-dual key.
+- 6/62 done, 6 LOSS(2), WIN 0; fixed audit 6/6 PASS 0 FAIL;
+  runner r2 continues (369938 + 454092 launched 11:36-11:38Z),
+  STOP_AT_WIN active.
