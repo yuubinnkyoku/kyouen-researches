@@ -215,3 +215,11 @@
   audit 31/31 PASS 0 FAIL; runner r7 relaunch next (single
   instance, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
   detached) on 810161 + 806746 cold.
+- 13:15:57Z KEY_DONE 806746 (cold re-measure of the
+  r5/r6-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 10,277,041 4/4 result=2
+  (budget-exact); third A/B pair-identical 12,109,657 /
+  ttHits 6,216,023 clean; legal 109=109. Non-dual key.
+- 32/62 done, 32 LOSS(2), WIN 0; fixed audit 32/32 PASS
+  0 FAIL; runner r7 continues (810161 in flight + 805289
+  launched 13:15:57Z), STOP_AT_WIN active.
