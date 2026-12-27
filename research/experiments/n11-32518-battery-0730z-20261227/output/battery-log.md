@@ -37,3 +37,19 @@
   for unclaimed 33069; a WIN on 937853 would be a cross-kit
   record vs the CLOSED 1355z 33072 battery (adoption-pending;
   chain-owner adjudication).
+- 07:46:18Z 937853 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,659,392 4/4 result=2, third A/B
+  pair-identical 4,238,663 / ttHits 2,331,306 / ttOv 414,013
+  clean result=2 - gate/third verdict concordant; legal 94=94
+  PASS). Dual-service {32518, 33072}: LOSS, no witness (33072
+  already CLOSED 1355z). 1st key measured, cold-start.
+- 07:50:52Z 937848 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,490,627 4/4 result=2, third A/B
+  pair-identical 8,854,804 / ttHits 4,524,213 / ttOv 4,660,515
+  clean result=2 - gate/third verdict concordant; legal 108=108
+  PASS).
+  Dual-service {32518, 33069}: LOSS, no fresh witness for
+  unclaimed 33069. 2nd key measured, cold-start. First wave
+  (both dual keys) complete: 2/62 LOSS(2), WIN 0. 559646
+  (priority 3, dual {16831, 32518}) and 937647 (priority 4,
+  dual {32518, 32892}) in flight.
