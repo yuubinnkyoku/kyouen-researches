@@ -70,3 +70,19 @@ claim (0600z): class-30541 battery - u62-band viable_rank 201 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+Takeover addendum (1130z, 2026-12-27): orphan takeover of this
+battery - the 0600z lane's runner r1 died with its session
+sandbox after ck2 (07:52:41Z, 4/62); ~3h30m publish silence vs
+the ~120 min orphan bar (12741/23766/20117/26781/29762/33069
+precedents). Kit re-bridged 37/37 blob-sha1-exact from main
+(16 kit files + the 4 published per-key raw sets + runner-r1
+log + battery-log), engine pins unchanged, k18cal TAKEOVER
+bracket PASS 11:24:01Z (gate 2,794,769 node-exact pp1/pp2,
+third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean), fixed
+audit 4/4 PASS 0 FAIL. In-flight 890309 + 888708 resume-safe
+cold. Runner r2 (maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid detached) continues from 4/62; measurement ownership
+moves to the 1130z sandbox lineage, foreign publish triggers
+yield per the first-claim precedent. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch.

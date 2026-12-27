@@ -75,3 +75,50 @@ lineage, foreign publish triggers yield. 11x11 empty board
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+## Takeover 2 (1104z lane, 2026-12-27)
+
+- Orphan basis: the 0926z takeover lane ended with runner r4
+  mid-flight (496101 in its 15M gate phase per the 0926z session
+  record, 775031 in flight); last battery publish ck9 d02e3b27
+  10:28:16Z, 36+ min silent at the 11:04Z pre-stake re-check with
+  no further lane commits - the 0926z runner host (sandbox) is
+  gone. In-flight 496101/775031 have no done markers on main
+  (resume-safe cold re-measure, 474374 precedent).
+- Bridge: 72 files (14 core incl. shared engine blobs + 58 raw
+  incl. all 14 done-key raw sets) fetched from main and verified
+  git blob SHA-1 exact; engine pins unchanged (jsreplay
+  845856175d / third_impl 08ea958ff5 / k18.csv ece228430fce).
+  Historical slice-*/runner/audit/k18cal logs left unbridged
+  (immutable on main, disclosed here).
+- k18cal START takeover bracket PASS 11:13:16Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean). Fixed audit
+  14/14 PASS 0 FAIL - matches the ck9 published state exactly.
+- Runner r5 relaunch after this stake (parallel_slice_29762.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached);
+  496101/775031 cold re-measured first. 496101 resumes its 30M
+  battery pattern expectation (gate 15M 4/4 INDET -> b1-b4 @30M
+  -> third INDET -> A30/B30 escalation -> supp60 candidate per
+  the 0926z resume note).
+- 29762 measurement ownership moves to the 1104z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
+
+## merge_raw newline fix (1104z lane, 2026-12-27)
+
+- Closure-pipeline dry-run on the bridged state found a real defect:
+  the r0-era per-key raws for 887500/887522/887574 (gate/third/legal/
+  done) were published without trailing newlines, so the plain-cat
+  concatenation in merge_raw_29762.sh glued the last third data row
+  of one key onto the first row of the next (25 third rows instead
+  of 28; build_verdict failed with "missing third pair for 887522").
+- Fix: merge_raw_29762.sh now guarantees a newline between
+  concatenated files (append_nl guard). Published per-key raws are
+  untouched (still blob-pinned as published); only the derived
+  merge tool changed.
+- Post-fix dry-run: merge 56 gate / 28 third rows, build_verdict 14
+  rows, 0 gate-vs-third mismatches, all pairs identical - the
+  closure pipeline is de-risked for this battery. The 33069 kit
+  dry-ran clean as-is (52/26 rows, 13 verdict rows, 0 mismatch).

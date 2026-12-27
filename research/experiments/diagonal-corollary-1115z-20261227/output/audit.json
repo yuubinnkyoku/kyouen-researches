@@ -1,0 +1,69 @@
+{
+  "kit": "diagonal-corollary-1115z-20261227",
+  "batteries": {
+    "C0_engine_sanity": {
+      "pts": 2094,
+      "bad": 0
+    },
+    "C1_upattern_complete_s3_14": {
+      "pts": 43530,
+      "bad": 0,
+      "note": "DIAGONAL z<=s-1 + W1 z<=s-1, all multisets"
+    },
+    "C2_pmrow_complete_s3_14": {
+      "pts": 6520,
+      "bad": 0,
+      "note": "row z=s = PM on [0,M=q(s+1)], covers DIAGONAL z=s"
+    },
+    "C3_identity": {
+      "bad": 0,
+      "note": "M>=s and PM(s,t)=2(t%2) for t<=s, s=2..40"
+    },
+    "C4_w1_boundary_z_equals_s": {
+      "pts": 492,
+      "bad": 0,
+      "note": "H(s+1;X;s)=2 (s even) / 1 (s odd): W1 fails at z=s iff s even"
+    },
+    "C5_gap2_discharge": {
+      "fams": 126,
+      "counts": {
+        "two": 11,
+        "z0": 2,
+        "mixed": 113
+      },
+      "unique": 653,
+      "free": 2389,
+      "patterns": {
+        "w=0|kn={0}|v=2": 578,
+        "w=1|kn={2}|v=1": 74,
+        "w=1|kn={1}|v=2": 1
+      },
+      "closedByUW1": 651,
+      "isolated": [
+        "7:3,2,2:rr8:w0",
+        "8:3,3,2:rr10:w1"
+      ],
+      "note": "653 required C-child points: 651 supplied by proved U/W1, 2 isolated with engine-verified values"
+    },
+    "C6_tamper": {
+      "T1_upattern_odd_to_0": {
+        "bad": 1230
+      },
+      "T2_w1_to_0": {
+        "bad": 639
+      },
+      "T3_domain_overreach": {
+        "pts": 127,
+        "bad": 203
+      },
+      "T4_gap2_isolated_swap_undetected": 0,
+      "T5_pm_window_M_plus_2": {
+        "bad": 257
+      }
+    },
+    "C7_load_bearing": {
+      "flippedOccurs": 0
+    }
+  },
+  "pass": true
+}

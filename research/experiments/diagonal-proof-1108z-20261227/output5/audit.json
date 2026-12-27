@@ -1,0 +1,56 @@
+{
+  "kit": "diagonal-proof-1108z-20261227",
+  "batteries": {
+    "P1_master_direct": {
+      "points": 24995,
+      "bad": 0
+    },
+    "P2_w_extended": {
+      "points": 2411,
+      "bad": 0
+    },
+    "P3_master_step_rewrite": {
+      "steps": 21483,
+      "holes": 0,
+      "mismatches": 0
+    },
+    "P4_w_step_rewrite": {
+      "steps": 2411,
+      "holes": 0,
+      "mismatches": 0
+    },
+    "P5_sharpness": {
+      "violating_families": 92,
+      "only_at_diagonal": 92,
+      "below_diagonal": 0
+    },
+    "P5b_w_domain_sharp": {
+      "failing_families_at_rho_equals_s": {
+        "even": 144,
+        "odd": 0
+      },
+      "note": "even s: failures exist (sharp boundary); odd s: 0 failures (empirical extension, not proved)"
+    },
+    "P6_tamper": {
+      "odd-to-0": {
+        "pairs": 1612,
+        "flagged": 1478,
+        "beyond_sum_pairs": 402,
+        "beyond_flagged": 402
+      },
+      "even-to-1": {
+        "pairs": 1612,
+        "flagged": 1612,
+        "beyond_sum_pairs": 402,
+        "beyond_flagged": 402
+      },
+      "row-capped": {
+        "pairs": 1612,
+        "flagged": 402,
+        "beyond_sum_pairs": 402,
+        "beyond_flagged": 402
+      }
+    }
+  },
+  "pass": true
+}

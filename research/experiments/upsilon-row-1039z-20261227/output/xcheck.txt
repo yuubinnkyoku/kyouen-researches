@@ -1,0 +1,12 @@
+A engine-cross: rows=58 points=1062 bad=0
+B census t=6..16: checked=171 bad=0 exception_ok=True (expect 171/0/True)
+C spot t=17: checked=55 bad=0
+C spot t=18: checked=66 bad=0
+C spot t=19: checked=88 bad=0
+C spot t=20: checked=105 bad=0
+C spots t=17..20: total=314 bad=0
+D tamper S+2: checked=96 flagged=87
+D tamper E+2: checked=96 flagged=58
+D tamper swap: checked=96 flagged=87
+D tamper S-2: checked=96 flagged=96
+XCHECK PASS

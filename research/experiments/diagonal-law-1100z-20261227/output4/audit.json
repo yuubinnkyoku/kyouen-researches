@@ -1,0 +1,48 @@
+{
+  "kit": "diagonal-law-1100z-20261227",
+  "batteries": {
+    "S1_complete_s3_12": {
+      "pairs": 1921,
+      "points": 9079,
+      "diagonal_bad": 0,
+      "w1_pairs": 1921,
+      "w1_bad": 0
+    },
+    "S2_domain_probe": {
+      "bad_by_offset": {
+        "z=s+1": 124,
+        "z=s+2": 124
+      },
+      "note": "law holds for z<=s, breaks at z=s+1 (s<=10)"
+    },
+    "S3_single_token": {
+      "a_max": 8,
+      "z_max": 7,
+      "bad": 0,
+      "lemma": "diagonal values for rr<=a, first deviation at rr=a+1"
+    },
+    "S4_gap2_closure": {
+      "uniques": 653,
+      "closed_by_diagonal_or_w1": 651,
+      "isolated": [
+        "(3,2,2)s7 rr8 z2=1 req0 act0",
+        "(3,3,2)s8 rr10 z2=2 req1 act1"
+      ]
+    },
+    "S5_tamper": {
+      "odd-to-0": {
+        "pairs": 772,
+        "flagged": 648
+      },
+      "w1-to-0": {
+        "pairs": 772,
+        "flagged": 772
+      },
+      "even-to-1": {
+        "pairs": 772,
+        "flagged": 772
+      }
+    }
+  },
+  "pass": true
+}

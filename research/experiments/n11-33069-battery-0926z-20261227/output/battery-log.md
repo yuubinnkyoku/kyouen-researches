@@ -120,3 +120,11 @@
   clean result=2; legal 109=109 PASS). Not dual. 13th key,
   cold-start. 13/62 LOSS(2), WIN 0. 945215 + 945227 in
   flight.
+- 11:04Z takeover (1104z lane): the 0926z session ended with r1
+  mid-flight (945215/945227, no done markers on main - resume-safe
+  cold). Bridge 68/68 blob-exact from main (engine pins unchanged).
+  k18cal START takeover bracket PASS 11:12:26Z (gate 2,794,769
+  node-exact x2, third 3,206,199/1,825,665/66,792 clean). Fixed audit
+  13/13 PASS 0 FAIL. Runner r2 relaunched (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid); 945215/945227 cold re-measure first.
+  Ownership: 1104z lane (foreign publish triggers yield).
