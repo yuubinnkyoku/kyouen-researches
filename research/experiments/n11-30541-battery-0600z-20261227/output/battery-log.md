@@ -22,3 +22,20 @@
 - 07:35:00Z k18cal START PASS (gate pp1/pp2 node-exact
   2,794,769 result=2 both passes; third 3,206,199 / ttHits
   1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 07:44:42Z KEY_DONE 896978 (keyset priority 1, dual {30541,
+  34848}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 6,678,218 4/4 result=2 (budget-exact); third A/B
+  pair-identical 7,917,314 / ttHits 4,013,647 / ttOv 3,723,276
+  clean; legal 108=108. LOSS => no witness for 34848 from
+  this key.
+- 07:47:04Z KEY_DONE 887174 (keyset priority 2, dual {30541,
+  34849}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,764,747 4/4 result=2 (budget-exact); third A/B
+  pair-identical 10,478,769 / ttHits 5,228,176 / ttOv 6,284,467
+  clean; legal 108=108. LOSS => no witness for 34849 from
+  this key.
+- 07:44:42Z/07:47:04Z runner r1 launched the remaining dual
+  keys 902977 ({30541, 34812}, priority 3) and 902997
+  ({30541, 34138}, priority 4) - all four dual-service keys of
+  this keyset are in the first two waves as claimed. 2/62
+  done, 60 unmeasured, STOP_AT_WIN active.
