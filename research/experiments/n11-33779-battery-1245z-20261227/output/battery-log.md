@@ -146,3 +146,10 @@
   procs on 2 cores); node counts are the deterministic quantity.
 - 16/62 done, 16 LOSS(2), WIN 0; fixed audit 16/16 PASS 0 FAIL;
   runner r3 continues (781372 in flight), STOP_AT_WIN active.
+- 18:56:35Z KEY_DONE 781372 (cold re-measure of the r2-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 7,464,266 4/4 result=2 (budget-exact); third A/B
+  pair-identical 8,894,918 / ttHits 4,521,247 / ttOv 4,700,637
+  clean; legal 107=107. Non-dual key.
+- 17/62 done, 17 LOSS(2), WIN 0; fixed audit 17/17 PASS 0 FAIL;
+  runner r3 continues (340493 in flight), STOP_AT_WIN active.
