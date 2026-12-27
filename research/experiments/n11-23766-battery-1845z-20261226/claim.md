@@ -83,3 +83,34 @@ claim (1845z): class-23766 battery - u62-band viable_rank 189 =
   65415 283790 178894). 54 done, all LOSS(2), WIN 0 so far.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0215z, 2026-12-27): FULL 62/62 sweep, all LOSS(2), WIN 0
+
+- P23766_SLICE_END 03:36:50Z done=62/62 elapsed=1059 (runner r3).
+  Final key 178894 LOSS(2) @15M two-impl (gate 2,749,917 4/4
+  node-exact, third A/B pair-identical 3,136,508 clean).
+- Distribution: 62 LOSS(2), 0 WIN, 0 INDET. All 62 keys resolved
+  two-impl at the 15M resolving cap (no 30M gate battery, no third
+  escalation on any key).
+- merge_raw: 248 gate rows / 124 third rows (62 keys x 4 gate passes
+  + 2 third runs each, published priority order).
+- build_verdict: 62 rows, 0 gate-vs-third verdict mismatch, 0 pair
+  mismatch (costchild-verdict-23766.csv, CRLF, md5
+  9d21fdaf2cbab1e3a7da42e9268a31ac).
+- Fixed audit at closure: done-keys=62 PASS=62 FAIL=0 (0 WIN rows,
+  so no known-limit FAIL disclosures needed).
+- k18cal END PASS 03:41:05Z (gate pp1/pp2 node-exact 2,794,769,
+  third 3,206,199 / ttOv 66,792 clean; 4 brackets total on this
+  file: 1845z START, 0215z START, 0215z recovery START, 0215z END).
+- Bridge integrity at closure: all 62 done/gate/third local files
+  (226 files incl. both k18cal raws at their published states)
+  blob-sha1-verified against main; legal/slice raws remain
+  published-only (not needed for audit/verdict).
+- Session chain: stake db883c2d -> evidence 63cfb20e -> ck12
+  146d657a -> ck13 d6c60490 -> ck14 41266ce1 -> ck15 6e284621 ->
+  ck16 4198de5c -> ck17 b3fa414a -> ck18 23c8c341 -> recovery
+  f2399644 -> ck19 5a27895c -> ck20 71e36781 -> ck21 b930394f ->
+  ck22 baa30c0a -> ck23 23638a07 -> closure (this commit).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
