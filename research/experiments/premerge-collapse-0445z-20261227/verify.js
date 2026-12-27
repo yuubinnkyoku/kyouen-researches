@@ -22,6 +22,11 @@
 //  BAND (1-free only; complete per row here):
 //      PM-COLLAPSE also holds at rows z=s-1 and z=s-2 (s<=14 here).
 //      has-1 FAILS at row s-1 (recorded: exactly the all-ones families).
+//  ALL-ONES DEVIATION LEMMA (hand, PROVED from K3509 CF + K3502 body; E3b guards it):
+//      for every odd k>=3, H(k+2;(1^k);k-1)=2 (CF far-2: z=k-1 even, j=(k-1)/2,
+//      far=2k-2j+1=k+2) and H(k+2;(k-1,1);k-1)=1 (K3502 y=1 body: d=0, off=3
+//      -> P region). The has-1 row s-1 refutation sits exactly at R=s+2
+//      (NOT R=2s-3; that earlier reading coincides only at k=5 - ERRATUM).
 //  REDUCTION (hand, proved; E6 is direct evidence):
 //      row_s(X)=row_s(Y) => row_{s+1}(X)=row_{s+1}(Y) => ... all rows >= s+1,
 //      because for z>=s+1 every A-child is v(s-1,z,R-1) and every B-child is
@@ -105,7 +110,7 @@ function makeEngine2tok(AS, BS, ZS, RS) {
   return H2;
 }
 
-const audit = { meta: {}, E0: {}, E1: {}, E2: {}, E3: {}, E4: {}, E5: {}, E6: {}, E7: {}, TAMPER: {} };
+const audit = { meta: {}, E0: {}, E1: {}, E2: {}, E3: {}, E3b: {}, E4: {}, E5: {}, E6: {}, E7: {}, TAMPER: {} };
 let FAIL = false;
 function assert(name, cond, detail) {
   if (!cond) { FAIL = true; console.error('FAIL: ' + name + ' ' + (detail || '')); }
@@ -213,12 +218,49 @@ function assert(name, cond, detail) {
   audit.E3 = {
     row_s_minus_1: { fams: band[1].fams, pts: band[1].pts, bad: band[1].bad, badList: band[1].badList, note: '1-free PM-COLLAPSE at row z=s-1, complete per row, all partitions 6<=s<=14' },
     row_s_minus_2: { fams: band[2].fams, pts: band[2].pts, bad: band[2].bad, badList: band[2].badList, note: '1-free PM-COLLAPSE at row z=s-2, complete per row, all partitions 6<=s<=14' },
-    has1_row_s_minus_1: { fams: famsH, pts: ptsH, bad: badH, badList: badListH, allOnesPattern: badListH.length > 0 ? badListH.every(e => e.X.every(t => t === 1)) : null, note: 'has-1 row z=s-1 census (s<=12): FAILS (band is 1-free-specific); observed failures are all-ones families (1^odd) at R=2s-3 — recorded as a refutation of the band for has-1' }
+    has1_row_s_minus_1: { fams: famsH, pts: ptsH, bad: badH, badList: badListH, allOnesPattern: badListH.length > 0 ? badListH.every(e => e.X.every(t => t === 1)) : null, note: 'has-1 row z=s-1 census (s<=12): FAILS (band is 1-free-specific); observed failures are all-ones families (1^odd) at R=s+2 (position PROVED for all odd k>=3 in E3b; the R=2s-3 reading in the first publication was an erratum coinciding only at k=5)' }
   };
   audit.E4 = { fams: fams4, pts: pts4, bad: bad4, maxC: maxC4, badList: badList4, note: 'general far-2 count: 1-free pre-merge row = PM + far-2 block k=1..c, c=floor((m-1)/2)+[m even & s odd]; complete per X (R<=2s+n-2), all 1-free partitions s<=18. 2-token instance PROVED (E1/K3502); general case follows from PM-COLLAPSE (conjecture)' };
   assert('E2 collapse', bad1 === 0 && bad2 === 0);
   assert('E3 band', band[1].bad === 0 && band[2].bad === 0);
   assert('E4 general count', bad4 === 0);
+}
+
+// ---------------------------------------------------------------- E3b: all-ones has-1 row s-1 deviation lemma (machine guard of the hand proof)
+// LEMMA (hand, PROVED from proved components only):
+//   for every odd k>=3:
+//     H(k+2;(1^k);k-1) = 2   [K3509 CF: z=k-1 even -> j=(k-1)/2, far=2k-2j+1=k+2, R=far -> 2]
+//     H(k+2;(k-1,1);k-1) = 1 [K3502 odd-y body with Y=1: d=x-z=0, off=R-z=3 -> P region -> 1]
+//   hence the has-1 band refutation at row z=s-1 sits exactly at R=s+2 for the
+//   all-ones family (1^s), s odd >= 3. (b) uniqueness of the deviation point and
+//   even-k full equality, complete per X (R<=s+z+n-2; both tails s mod 2 by T-CSUM).
+{
+  const { H } = freshEngine();
+  let lemmaPts = 0, lemmaBad = 0; const lemmaBadList = [];
+  for (let k = 3; k <= 39; k += 2) {
+    const X = Array(k).fill(1), Y = [k - 1, 1], z = k - 1, R = k + 2;
+    lemmaPts += 3;
+    if (H(R, X, z) !== 2) { lemmaBad++; if (lemmaBadList.length < 10) lemmaBadList.push({ k, side: 'allOnesEngine', got: H(R, X, z), want: 2 }); }
+    if (H(R, Y, z) !== 1) { lemmaBad++; if (lemmaBadList.length < 10) lemmaBadList.push({ k, side: 'Yengine', got: H(R, Y, z), want: 1 }); }
+    if (CF(k, z, R) !== 2) { lemmaBad++; if (lemmaBadList.length < 10) lemmaBadList.push({ k, side: 'CF', got: CF(k, z, R), want: 2 }); }
+  }
+  let rowFams = 0, rowPts = 0, rowBad = 0; const rowBadList = []; const devList = [];
+  for (let k = 3; k <= 19; k++) {
+    const X = Array(k).fill(1), Y = [k - 1, 1], z = k - 1;
+    const cap = 3 * k - 3; // s+z+n-2 with s=k, z=k-1, n=k
+    const devs = [];
+    for (let R = 0; R <= cap; R++) { rowPts++; if (H(R, X, z) !== H(R, Y, z)) devs.push(R); }
+    rowFams++;
+    const want = (k % 2 === 1) ? [k + 2] : [];
+    if (JSON.stringify(devs) !== JSON.stringify(want)) { rowBad++; if (rowBadList.length < 10) rowBadList.push({ k, devs, want }); }
+    if (devs.length) devList.push({ k, devs });
+  }
+  audit.E3b = {
+    lemma: { pts: lemmaPts, bad: lemmaBad, badList: lemmaBadList, note: 'odd k=3..39: H(k+2;(1^k);k-1)=2 (engine and K3509 CF agree), H(k+2;(k-1,1);k-1)=1 (engine). Both sides PROVED symbolically from K3509 CF (far-2 at R=k+2) and the K3502 y=1 body (d=0, off=3 -> P); this battery is the machine guard of that hand proof' },
+    rowUniqueness: { fams: rowFams, pts: rowPts, bad: rowBad, badList: rowBadList, devList, note: 'full row z=k-1, (1^k) vs (k-1,1), complete per X (R<=3k-3, T-CSUM tails): odd k -> exactly one deviation, at R=k+2 (h=2 vs 1); even k -> zero deviations. Uniqueness machine-verified k<=19; the position itself is PROVED for all odd k>=3' },
+  };
+  assert('E3b lemma', lemmaBad === 0);
+  assert('E3b row uniqueness', rowBad === 0);
 }
 
 // ---------------------------------------------------------------- E5: structured extras (collapse + far-2 count, complete per X)
@@ -378,5 +420,5 @@ const fs = require('fs');
 fs.mkdirSync('output', { recursive: true });
 fs.writeFileSync('output/audit.json', JSON.stringify(audit, null, 1));
 console.log(FAIL ? 'FAIL' : 'ALL-PASS');
-console.log('E0=' + (audit.E0.singleVsV.pts + audit.E0.allOnesVsCF.pts + audit.E0.HvsHrawMixed.pts) + ' E1=' + (audit.E1.crossVsPublished.pts + audit.E1.countRule.pts) + ' E2=' + (audit.E2.oneFree.pts + audit.E2.has1.pts) + ' E3=' + (audit.E3.row_s_minus_1.pts + audit.E3.row_s_minus_2.pts + audit.E3.has1_row_s_minus_1.pts) + ' E4=' + audit.E4.pts + ' E5=' + (audit.E5.ptsCollapse + audit.E5.ptsFar) + ' E6=' + (audit.E6.rowsAbove.pts + audit.E6.childPremises.pts) + ' E7fams=' + audit.E7.fams);
+console.log('E0=' + (audit.E0.singleVsV.pts + audit.E0.allOnesVsCF.pts + audit.E0.HvsHrawMixed.pts) + ' E1=' + (audit.E1.crossVsPublished.pts + audit.E1.countRule.pts) + ' E2=' + (audit.E2.oneFree.pts + audit.E2.has1.pts) + ' E3=' + (audit.E3.row_s_minus_1.pts + audit.E3.row_s_minus_2.pts + audit.E3.has1_row_s_minus_1.pts) + ' E3b=' + (audit.E3b.lemma.pts + audit.E3b.rowUniqueness.pts) + ' E4=' + audit.E4.pts + ' E5=' + (audit.E5.ptsCollapse + audit.E5.ptsFar) + ' E6=' + (audit.E6.rowsAbove.pts + audit.E6.childPremises.pts) + ' E7fams=' + audit.E7.fams);
 if (FAIL) process.exit(1);

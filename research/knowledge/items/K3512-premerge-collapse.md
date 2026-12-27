@@ -5,7 +5,7 @@ kind: proposition
 status: conjectured
 topics: [grundy, residual-games]
 aliases:
-  - "INCREMENT to K3511 (simultaneous independent run 0445z; overlap adjudicated): (1) TWO-TOKEN FAR-2 COUNT RULE is PROVED (not conjectural) by extraction from the PROVED K3502 two-token closed form (d=-y T-region of the body, 4 symbolic cases in y; machine guard E1 y<=16 x<=44 540 fams 38,040 pts bad 0): the 2s of the pre-merge row z=s of (x,y), y<=x, are exactly PM's 2s (odd R<=M, M=q(s+1)) plus a CONTIGUOUS far-2 block at R=M+2k, k=1..c, c=floor((y-1)/2)+[y even and x odd]. Since c equals K3511's K=floor((m+(s mod 2)-1)/2) at m=y, and K3511's PRE-MERGE COMPLETE (conjecture) collapses the pre-merge row of ANY X to the two-token family (s-m,m), the GENERAL far-2 count rule of K3511/K3510 upgrades from conjecture to a THEOREM CONDITIONAL on PRE-MERGE COMPLETE. (2) BAND (1-free only; NEW, not in K3511): the collapse H(R;X;z)=H(R;(s-m,m);z) also holds at rows z=s-1 AND z=s-2 for 1-free X (complete per X, all partitions 6<=s<=14, 119 fams each row, bad 0) — has-1 FAILS at row s-1: exactly the all-ones families (1^5),(1^7),(1^9),(1^11) deviate at R=2s-3 (h=2 vs 1; consistent with K3511's D5 two-form law, s odd only). The band is direct input for K3511's descent program (L2(s) constraints live on row s-2). (3) ZSTAR CENSUS (NEW data; 1-free s<=12, 63 fams): collapse-band lower edge zstar(X) has dist=s-zstar distribution {2:1,3:1,4:29,5:1,6:6,7:3,8:4,9:3,10:5,11:5,12:5}; (2,2,2) narrowest band [s-2,s], (2,2,2,2) [s-3,s], and (5,3,3),(6,3,3),(5,4,3),(4,4,4) collapse all the way to z=0. (4) CROSS-VALIDATION: PM-COLLAPSE H(R;X;s)=H(R;(s-m,m);s) (weaker form of K3511's PRE-MERGE COMPLETE, obtained independently before K3511 was visible) verified completely per X for ALL partitions s<=18 (1-free 367 fams 12,144 pts, has-1 1208 fams 43,913 pts) + 213 structured extras on an independent battery/code path (typed-array two-token engine cross 198,680 pts vs published engine). REDUCTION THEOREM (hand, proved; functionally subsumed by K3511's R/F/N/G finer reduction to L1-descent, retained as an independent proof): row-s collapse for all sum-s families + MERGE-GENERAL below sum s implies MERGE-GENERAL at sum s (A-children v(s-1,z,R-1), B-children v(s-1,z+1,R-1), decomposition-independent; C-child chains the row; premises direct-enumerated E6 58,125 pts bad 0). Machine total: 504,886 pts bad 0, tamper 4/4 detected, deterministic byte-identical audit"
+  - "INCREMENT to K3511 (simultaneous independent run 0445z; overlap adjudicated): (1) TWO-TOKEN FAR-2 COUNT RULE is PROVED (not conjectural) by extraction from the PROVED K3502 two-token closed form (d=-y T-region of the body, 4 symbolic cases in y; machine guard E1 y<=16 x<=44 540 fams 38,040 pts bad 0): the 2s of the pre-merge row z=s of (x,y), y<=x, are exactly PM's 2s (odd R<=M, M=q(s+1)) plus a CONTIGUOUS far-2 block at R=M+2k, k=1..c, c=floor((y-1)/2)+[y even and x odd]. Since c equals K3511's K=floor((m+(s mod 2)-1)/2) at m=y, and K3511's PRE-MERGE COMPLETE (conjecture) collapses the pre-merge row of ANY X to the two-token family (s-m,m), the GENERAL far-2 count rule of K3511/K3510 upgrades from conjecture to a THEOREM CONDITIONAL on PRE-MERGE COMPLETE. (2) BAND (1-free only; NEW, not in K3511): the collapse H(R;X;z)=H(R;(s-m,m);z) also holds at rows z=s-1 AND z=s-2 for 1-free X (complete per X, all partitions 6<=s<=14, 119 fams each row, bad 0) — has-1 FAILS at row s-1: exactly the all-ones families deviate, at R=s+2 (h=2 vs 1), and the deviation POSITION IS PROVED for every odd k>=3: H(k+2;(1^k);k-1)=2 by the K3509 CF (z=k-1 even, j=(k-1)/2, far=2k-2j+1=k+2) and H(k+2;(k-1,1);k-1)=1 by the K3502 y=1 body (d=0, off=3 -> P region) — both sides from PROVED closed forms; uniqueness of the deviation point machine-verified complete per X k<=19 (odd k: exactly one deviation; even k: none; consistent with K3511's D5 two-form law, s odd only). ERRATUM vs the first publication of this item: the prose said R=2s-3, which coincides with s+2 only at k=5; the audit.json raw data was always correct. The band is direct input for K3511's descent program (L2(s) constraints live on row s-2). (3) ZSTAR CENSUS (NEW data; 1-free s<=12, 63 fams): collapse-band lower edge zstar(X) has dist=s-zstar distribution {2:1,3:1,4:29,5:1,6:6,7:3,8:4,9:3,10:5,11:5,12:5}; (2,2,2) narrowest band [s-2,s], (2,2,2,2) [s-3,s], and (5,3,3),(6,3,3),(5,4,3),(4,4,4) collapse all the way to z=0. (4) CROSS-VALIDATION: PM-COLLAPSE H(R;X;s)=H(R;(s-m,m);s) (weaker form of K3511's PRE-MERGE COMPLETE, obtained independently before K3511 was visible) verified completely per X for ALL partitions s<=18 (1-free 367 fams 12,144 pts, has-1 1208 fams 43,913 pts) + 213 structured extras on an independent battery/code path (typed-array two-token engine cross 198,680 pts vs published engine). REDUCTION THEOREM (hand, proved; functionally subsumed by K3511's R/F/N/G finer reduction to L1-descent, retained as an independent proof): row-s collapse for all sum-s families + MERGE-GENERAL below sum s implies MERGE-GENERAL at sum s (A-children v(s-1,z,R-1), B-children v(s-1,z+1,R-1), decomposition-independent; C-child chains the row; premises direct-enumerated E6 58,125 pts bad 0). Machine total: 505,470 pts bad 0 (2nd edition with E3b; 1st edition 504,886), tamper 4/4 detected, deterministic byte-identical audit"
 relations:
 - type: depends_on
   target: K3502
@@ -27,14 +27,14 @@ relations:
   note: 2トークンmerge (x<=z-y-1 -> single_token) の証明チェーン。還元定理で2トークン行>=s+1=vの根拠
 - type: related
   target: K3509
-  note: 全1族CF (proved)。has-1行s-1の反例がちょうど全1族 (1^奇数, R=2s-3)。K3511 D5の2形法則 (s奇で全1族=CF形) と整合
+  note: 全1族CF (proved)。has-1行s-1の反例がちょうど全1族 (1^奇数) で、逸脱位置R=s+2がCFのfar-2 (far=2k-2j+1=k+2) からPROVED。K3511 D5の2形法則 (s奇で全1族=CF形) と整合
 - type: related
   target: K1311
   note: T-DB境界行。pre-merge行のR=2s+n-2点と交差。接続は未調査
 artifacts:
 - path: research/experiments/premerge-collapse-0445z-20261227/verify.js
   role: verifier
-  note: 主検証器 (E0-E7・TAMPER・fail-closed・決定的)。504,886点 bad 0・改ざん4種全検知
+  note: 主検証器 (E0-E7+E3b・TAMPER・fail-closed・決定的)。505,470点 bad 0・改ざん4種全検知
 - path: research/experiments/premerge-collapse-0445z-20261227/report.md
   role: proof
   note: 正本記録 (K3511重複判定・K3502抽出の4場合分け・還元定理手証明・band・zstar census・教訓)
@@ -62,7 +62,8 @@ scope: >-
   K3502 (proved) bodyのd=-y領域からの抽出でPROVED (4場合分け・y記号的・E1が誤読ガード)。
   K3511のPRE-MERGE COMPLETE (予想) の下で一般個数規則K=floor((m+(s%2)-1)/2)は条件付き定理。
   (2) 1-free族のband: 崩壊は行s-1・s-2にも及ぶ (s<=14全分割・各X完全・bad 0)。
-  has-1は行s-1で反例 (ちょうど全1族 (1^奇数) のR=2s-3・K3511 D5と整合)。
+  has-1は行s-1で反例 (ちょうど全1族 (1^奇数)・逸脱位置R=s+2は全odd k>=3でPROVED:
+  K3509 CFのfar-2とK3502 y=1 bodyのP領域から。K3511 D5と整合)。
   (3) zstar census (1-free s<=12・63族・dist分布・z=0まで完全崩壊4族)。
   (4) PM-COLLAPSE (K3511 PRE-MERGE COMPLETEの弱形) の独立交叉検証: s<=18全分割+
   追加族213族で各X完全 bad 0 (独立バッテリ・型付き配列エンジン交差198,680点)。
@@ -76,13 +77,16 @@ evidence: >-
   1-free 367族 12,144点・has-1 1208族 43,913点 bad 0 (各X完全: R<=2s+n-2、tailは
   K1312 T-CSUMで両側 s mod 2)。E3: 1-free band 行s-1 (119族 2,960点)・行s-2 (119族
   2,841点) bad 0 (s<=14)。has-1行s-1 census 191族 4,433点: 反例4点 = (1^5),(1^7),(1^9),
-  (1^11) の R=2s-3 (h=2 vs 1) を記録 (bandの1-free固有性)。E4: 一般far-2個数
+  (1^11) の R=s+2 (h=2 vs 1) を記録 (bandの1-free固有性)。E3b: 全1族逸脱補題の機械
+  ガード - odd k=3..39で H(k+2;(1^k);k-1)=2 (engine+CF)・H(k+2;(k-1,1);k-1)=1
+  (engine) 57点 bad 0、行z=k-1完全比較 (k=3..19, R<=3k-3) 17族 527点 bad 0
+  (odd kは逸脱1点ちょうど・even kは0)。位置は両側証明済み閉形式からPROVED。E4: 一般far-2個数
   c(m,s)、s<=18全1-free分割 367族 12,144点 bad 0。E5: 追加族213族 ((1^a,x) a<=14 x<=12,
   (2^n) n<=12, (2^a,x), (3^a,x), (w^a)) 崩壊7,187点・far-2 1,566点 bad 0。
   E6: 還元定理の前提の直接列挙: 行s+1/s+2で H(R;X;z)=H(R;Y;z) 492族 28,522点 bad 0、
   A子=v(s-1,z,R-1)・B子=v(s-1,z+1,R-1) 258族 29,603点 bad 0。E7: zstar census 63族。
   TAMPER: 第二最小トークン崩壊 (26違反)・c+1 (121)・ブロックシフト (148)・ボーナスy奇数化
-  (236) 全検知・fail-closed。決定性: audit.json 2回実行 byte-identical (sha256 00d84ca4...)。
+  (236) 全検知・fail-closed。決定性: audit.json 2回実行 byte-identical (第2版 sha256 ab07e18c...・第1版 00d84ca4...)。
   手証明: 個数規則のK3502 d=-y領域抽出 (4場合分け・y記号的・report §2)、還元定理
   (A/B子のmerge値の分解非依存性とC子の行連鎖・report §3)。K3511のD2/census-ext
   (s<=18全1,085族) と本キットE2 (s<=18全分割の独立バッテリ) が同範囲で一致。
@@ -118,8 +122,19 @@ PRE-MERGE COMPLETEのみに保留される。
 
 1-free X では崩壊 H(R;X;z)=H(R;(s-m,m);z) は行 z=s-1 と z=s-2 でも成立する
 （s≤14全分割・各行119族・各X完全・bad 0）。has-1 は行 s-1 で反例:
-census 191族中ちょうど全1族 (1^5),(1^7),(1^9),(1^11) が R=2s-3 で h=2 vs 1
-（4点。s奇のみで、K3511 D5の2形法則と整合）。
+census 191族中ちょうど全1族が逸脱し、その位置と値は**証明済み**:
+
+**補題（PROVED・E3b）**: 全odd k≥3 で
+H(k+2;(1^k);k-1) = 2（K3509 CF: z=k-1偶 → j=(k-1)/2, far=2k-2j+1=k+2, R=far）
+かつ H(k+2;(k-1,1);k-1) = 1（K3502 y=1奇body: d=0, off=3 → P領域）。
+両側とも証明済み閉形式のみからの手証明。逸脱点の一意性は k≤19 で各X完全検証
+（odd k: 逸脱ちょうど1点・even k: 0点）。
+
+**ERRATUM**: 初版本文は反例位置を「R=2s-3」と記載していたが、k=5でのみ R=s+2 と
+一致する誤読（audit.jsonのbadList実データ R=7,9,11,13 = k+2 は初版から正しい）。
+正しくは **R=s+2**。census範囲外だった (1^3) にも成立（E3bで確認）。
+
+K3511 D5の2形法則と整合（s奇でのみ2形・s偶で単一形）。
 
 降下プログラム接続: K3511の L2(s) 制約は行 s-2 に生きる。bandは
 「1-free族では行 s-2 まで2トークンbodyが一般マルチセットを支配する」ことの
@@ -148,7 +163,7 @@ L1降下に局所化するため、本還元は機能的に包含される独立
 
 ## 検証
 
-504,886点 bad 0（E0-E7）・改ざん4種全検知・決定的 byte-identical。
+505,470点 bad 0（E0-E7+E3b・第2版）・改ざん4種全検知・決定的 byte-identical。
 正本は [実験report](../../experiments/premerge-collapse-0445z-20261227/report.md) と audit.json。
 
 ## 限界

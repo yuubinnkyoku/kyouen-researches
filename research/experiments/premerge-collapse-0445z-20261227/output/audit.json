@@ -136,7 +136,78 @@
     }
    ],
    "allOnesPattern": true,
-   "note": "has-1 row z=s-1 census (s<=12): FAILS (band is 1-free-specific); observed failures are all-ones families (1^odd) at R=2s-3 — recorded as a refutation of the band for has-1"
+   "note": "has-1 row z=s-1 census (s<=12): FAILS (band is 1-free-specific); observed failures are all-ones families (1^odd) at R=s+2 (position PROVED for all odd k>=3 in E3b; the R=2s-3 reading in the first publication was an erratum coinciding only at k=5)"
+  }
+ },
+ "E3b": {
+  "lemma": {
+   "pts": 57,
+   "bad": 0,
+   "badList": [],
+   "note": "odd k=3..39: H(k+2;(1^k);k-1)=2 (engine and K3509 CF agree), H(k+2;(k-1,1);k-1)=1 (engine). Both sides PROVED symbolically from K3509 CF (far-2 at R=k+2) and the K3502 y=1 body (d=0, off=3 -> P); this battery is the machine guard of that hand proof"
+  },
+  "rowUniqueness": {
+   "fams": 17,
+   "pts": 527,
+   "bad": 0,
+   "badList": [],
+   "devList": [
+    {
+     "k": 3,
+     "devs": [
+      5
+     ]
+    },
+    {
+     "k": 5,
+     "devs": [
+      7
+     ]
+    },
+    {
+     "k": 7,
+     "devs": [
+      9
+     ]
+    },
+    {
+     "k": 9,
+     "devs": [
+      11
+     ]
+    },
+    {
+     "k": 11,
+     "devs": [
+      13
+     ]
+    },
+    {
+     "k": 13,
+     "devs": [
+      15
+     ]
+    },
+    {
+     "k": 15,
+     "devs": [
+      17
+     ]
+    },
+    {
+     "k": 17,
+     "devs": [
+      19
+     ]
+    },
+    {
+     "k": 19,
+     "devs": [
+      21
+     ]
+    }
+   ],
+   "note": "full row z=k-1, (1^k) vs (k-1,1), complete per X (R<=3k-3, T-CSUM tails): odd k -> exactly one deviation, at R=k+2 (h=2 vs 1); even k -> zero deviations. Uniqueness machine-verified k<=19; the position itself is PROVED for all odd k>=3"
   }
  },
  "E4": {
