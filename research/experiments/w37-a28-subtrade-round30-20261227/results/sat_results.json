@@ -1,0 +1,549 @@
+{
+ "generated_by": "solve_sat.py",
+ "pysat_version": "1.9.dev27",
+ "trade_path": "research\\experiments\\w37-trades25-20261226\\output\\a28_trade.json",
+ "encoding": "direct truth-table incidence clauses + totalizer equals on x and y",
+ "base_cnf_clauses": 544,
+ "base_row_hist": {
+  "double_2_2": 16,
+  "single_1_1": 192,
+  "0_0": 192
+ },
+ "results": [
+  {
+   "k": 1,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.003851,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 2,
+    "decisions": 1,
+    "propagations": 147
+   },
+   "n_clauses_including_cardinality": 1576,
+   "aux_top_var": 328
+  },
+  {
+   "k": 2,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004969,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 4,
+    "decisions": 3,
+    "propagations": 1235
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 3,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004769,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 5,
+    "decisions": 5,
+    "propagations": 1266
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 4,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004577,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 5,
+    "decisions": 8,
+    "propagations": 1077
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 5,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.006941,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 5,
+    "propagations": 547
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 6,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.00465,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 5,
+    "propagations": 576
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 7,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004873,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 4,
+    "decisions": 11,
+    "propagations": 897
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 8,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.005046,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 15,
+    "decisions": 19,
+    "propagations": 2423
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 9,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004809,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 14,
+    "decisions": 18,
+    "propagations": 2686
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 10,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004714,
+   "stats": {
+    "restarts": 1,
+    "conflicts": 7,
+    "decisions": 34,
+    "propagations": 1821
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 11,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004885,
+   "stats": {
+    "restarts": 1,
+    "conflicts": 7,
+    "decisions": 41,
+    "propagations": 1928
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 12,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004812,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 12,
+    "propagations": 706
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 13,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004825,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 12,
+    "propagations": 702
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 14,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.005033,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 4,
+    "decisions": 25,
+    "propagations": 977
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 0,
+   "solver": "cadical195",
+   "status": "SAT",
+   "seconds_wall": 0.003707,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 0,
+    "propagations": 56
+   },
+   "n_clauses_including_cardinality": 600,
+   "aux_top_var": 56,
+   "model_positive_vars_among_56": [],
+   "x_indices": [],
+   "y_indices": [],
+   "sizes": [
+    0,
+    0
+   ]
+  },
+  {
+   "k": 28,
+   "solver": "cadical195",
+   "status": "SAT",
+   "seconds_wall": 0.003078,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 0,
+    "decisions": 0,
+    "propagations": 56
+   },
+   "n_clauses_including_cardinality": 600,
+   "aux_top_var": 56,
+   "model_positive_vars_among_56": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ],
+   "x_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "y_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "sizes": [
+    28,
+    28
+   ]
+  },
+  {
+   "k": 15,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.005209,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 10,
+    "decisions": 16,
+    "propagations": 1713
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 16,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.007615,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 11,
+    "decisions": 17,
+    "propagations": 1627
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 17,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.009794,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 17,
+    "propagations": 700
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 18,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.007269,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 17,
+    "propagations": 703
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 19,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004708,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 19,
+    "propagations": 705
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 20,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.005384,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 19,
+    "propagations": 724
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 21,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.005077,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 4,
+    "decisions": 39,
+    "propagations": 957
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 22,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.007097,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 12,
+    "decisions": 22,
+    "propagations": 1951
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 23,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004923,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 11,
+    "decisions": 24,
+    "propagations": 1460
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 24,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.005258,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 3,
+    "decisions": 24,
+    "propagations": 757
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 25,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004765,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 2,
+    "decisions": 24,
+    "propagations": 503
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 26,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.004856,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 2,
+    "decisions": 26,
+    "propagations": 474
+   },
+   "n_clauses_including_cardinality": 2604,
+   "aux_top_var": 600
+  },
+  {
+   "k": 27,
+   "solver": "cadical195",
+   "status": "UNSAT",
+   "seconds_wall": 0.00381,
+   "stats": {
+    "restarts": 0,
+    "conflicts": 2,
+    "decisions": 1,
+    "propagations": 136
+   },
+   "n_clauses_including_cardinality": 1576,
+   "aux_top_var": 328
+  }
+ ]
+}

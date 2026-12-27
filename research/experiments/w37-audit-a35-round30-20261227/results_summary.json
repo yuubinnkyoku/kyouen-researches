@@ -1,0 +1,365 @@
+{
+ "audit_task": "task-145",
+ "auditor": "audit-a35-30",
+ "scope": "restricted S0-contained equal-incidence partial-spread trades of K3527/K3530, a=35",
+ "field_model": {
+  "definition": "F49=F7[z]/(z^2-5), independent theta=5 field model",
+  "theta": 5,
+  "mu8": [
+   [
+    0,
+    2
+   ],
+   [
+    0,
+    5
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    6,
+    0
+   ]
+  ]
+ },
+ "histograms": {
+  "definition": "m_s>0 for s in B, sum m_s=5, actual class size |A_s|=7*m_s",
+  "total": 252,
+  "counts_by_k": {
+   "1": 6,
+   "2": 60,
+   "3": 120,
+   "4": 60,
+   "5": 6
+  }
+ },
+ "status": "FINAL CORRECTED independent audit after fixing factor-7 row-sum bug",
+ "solver_results": {
+  "highs_milp": {
+   "per_k": {
+    "1": {
+     "n": 6,
+     "statuses": {
+      "2": 6
+     },
+     "max_time": 0.004195451736450195,
+     "sum_time": 0.01312398910522461
+    },
+    "2": {
+     "n": 60,
+     "statuses": {
+      "2": 60
+     },
+     "max_time": 0.004546642303466797,
+     "sum_time": 0.1683206558227539
+    },
+    "3": {
+     "n": 120,
+     "statuses": {
+      "2": 120
+     },
+     "max_time": 0.04639768600463867,
+     "sum_time": 2.895911693572998
+    },
+    "4": {
+     "n": 60,
+     "statuses": {
+      "2": 60
+     },
+     "max_time": 0.04693412780761719,
+     "sum_time": 2.226034641265869
+    },
+    "5": {
+     "n": 6,
+     "statuses": {
+      "2": 6
+     },
+     "max_time": 2.69541335105896,
+     "sum_time": 8.96104621887207
+    }
+   },
+   "total": 252,
+   "counts": {
+    "2": 252
+   }
+  },
+  "own_cpsat": {
+   "per_k": {
+    "1": {
+     "n": 6,
+     "statuses": {
+      "INFEASIBLE": 6
+     },
+     "max_time": 0.0013029,
+     "sum_time": 0.0048556,
+     "max_conflicts": 0,
+     "max_branches": 0
+    },
+    "2": {
+     "n": 60,
+     "statuses": {
+      "INFEASIBLE": 60
+     },
+     "max_time": 0.0030125,
+     "sum_time": 0.1030827,
+     "max_conflicts": 0,
+     "max_branches": 0
+    },
+    "3": {
+     "n": 120,
+     "statuses": {
+      "INFEASIBLE": 120
+     },
+     "max_time": 0.07083700000000001,
+     "sum_time": 4.5517029,
+     "max_conflicts": 12,
+     "max_branches": 2492
+    },
+    "4": {
+     "n": 60,
+     "statuses": {
+      "INFEASIBLE": 60
+     },
+     "max_time": 0.12727280000000002,
+     "sum_time": 3.6652808,
+     "max_conflicts": 22,
+     "max_branches": 3354
+    },
+    "5": {
+     "n": 6,
+     "statuses": {
+      "INFEASIBLE": 6
+     },
+     "max_time": 0.12418030000000001,
+     "sum_time": 0.4721347,
+     "max_conflicts": 18,
+     "max_branches": 4192
+    }
+   },
+   "total": 252,
+   "counts": {
+    "INFEASIBLE": 252
+   }
+  }
+ },
+ "lp_results": {
+  "description": "HiGHS linprog LP relaxation 0<=x,y<=1, sum y=35, class sums 7*m_s",
+  "counts_by_k": {
+   "1": {
+    "status=2 success=False": 6
+   },
+   "2": {
+    "status=2 success=False": 60
+   },
+   "3": {
+    "status=2 success=False": 120
+   },
+   "4": {
+    "status=2 success=False": 60
+   },
+   "5": {
+    "status=0 success=True": 6
+   }
+  }
+ },
+ "positive_controls": [
+  {
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 2
+   },
+   "us": "single_u_1",
+   "status": 0,
+   "time": 0.011578798294067383,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 2
+   },
+   "us": "two_u_plusminus1",
+   "status": 0,
+   "time": 0.008550405502319336,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "us": "single_u_1",
+   "status": 0,
+   "time": 0.007053852081298828,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "us": "two_u_plusminus1",
+   "status": 0,
+   "time": 0.008138179779052734,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "1": 1,
+    "2": 4
+   },
+   "us": "single_u_1",
+   "status": 0,
+   "time": 0.008191108703613281,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "1": 1,
+    "2": 4
+   },
+   "us": "two_u_plusminus1",
+   "status": 0,
+   "time": 0.011848926544189453,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "1": 5
+   },
+   "us": "single_u_1",
+   "status": 0,
+   "time": 0.0030622482299804688,
+   "validated_on_us": true,
+   "selected_x_count": 35
+  },
+  {
+   "m": {
+    "1": 5
+   },
+   "us": "two_u_plusminus1",
+   "status": 2,
+   "time": 0.0015070438385009766
+  }
+ ],
+ "analytic_counterexample": {
+  "field": "F49=F7[w]/(w^2-3)",
+  "c": [
+   1,
+   1
+  ],
+  "B": [
+   1,
+   2,
+   3,
+   5
+  ],
+  "Z": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "rank_M": 4,
+  "nullity": 1,
+  "G_support": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "G_coeffs_numeric": [
+   1.0,
+   2.2469796,
+   2.80193774,
+   2.2469796,
+   1.0
+  ],
+  "P=G*(X-g1)_support": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "P_coeffs_degree0..6_numeric": [
+   -2.2469796,
+   -4.04891734,
+   -4.04891734,
+   -2.2469796,
+   0.0,
+   1.0,
+   0.0
+  ],
+  "null_relation_coeff_on_s1_s2_s3_s5": [
+   "(-4.04891734+0j)",
+   "(-4.04891734+0j)",
+   "(-2.2469796+0j)",
+   "(1+0j)"
+  ],
+  "nonzero_X5_coefficient": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "conclusion": "(F) for c in D leaves (tau,-alpha_s) proportional to this null vector; coefficient on alpha_c^(5) is nonzero (X^5 coeff 1). alpha_c^(5) is NOT forced to 0. Old Step1 inference is invalid; B={1,2,3,4} not established."
+ },
+ "corrections": {
+  "own_initial_bug": "First own audit_a35.py used class rows sum x=m_s (1/2) while hardcoding sum y=35 -> total x=5 vs y=35, trivially infeasible. All interim 'all252 INFEASIBLE' and 'LP all infeasible' messages from that run were VOID and retracted. Patched to sum x=7*m_s; all numbers in this summary are from the corrected run.",
+  "worker_bug": "Worker a35_ilp.py line40 and certificate.py line189/221 initially used class sums m_s=1/2 with total5; after certificate.py line192 was changed to sum y=35 the ILP became trivially inconsistent. Worker fixed to 7*m[s] at 19:29-19:30; corrected certificate.out shows 66/66 CP-SAT INFEASIBLE, 66/66 HiGHS infeasible, k4 LP infeasible60, k5 LP feasible6, matching this audit.",
+  "worker_analytic_overclaim": "Earlier REPORT/certificate analytic_k4_reduction claimed B_forced={1,2,3,4}, m_forced etc. Step1 null-relation inference is invalid: explicit counterexample B={1,2,3,5}, c=(1,1) direction D. Worker corrected REPORT \u00a74 to conditional only at19:27 and certificate.json at19:30. Final verdict must not rely on analytic k4 reduction or k5 Fourier table.",
+  "worker_lp_claim": "After fixing my bug, corrected LP confirms worker REPORT: k4 all60 infeasible, k5 all6 feasible fractional, k<=3 all infeasible. Earlier UPDATE2 claiming k5 LP infeasible is retracted."
+ },
+ "verdict": {
+  "a35": "No restricted S0-contained trade with a=35: all 6 k5 and all 60 k4 histograms infeasible in own corrected CP-SAT (exact integer) and HiGHS MILP; k<=3 analytic (round29 R1) and also computationally infeasible. No witness found.",
+  "consequence": "With K3527 7|a and K3530 a=7,14,21,28 excluded, every nonempty restricted S0-contained trade has a>=42 (existence at42 not asserted/decided).",
+  "proof_status": "computational (solver INFEASIBLE statuses from two independent engines/own theta=5 implementation) + inherited analytic k<=3. No DRAT/LRAT exported; no reliance on contested analytic k4 reduction. LP infeasibility for k<=4 not used for theorem; rational Farkas vector not extracted."
+ },
+ "sha256": {
+  "own_highs_results.json": "37784ef0969bdad4b9da5dd8a214a66e5deefd98bd9af4336b1d902dde126404",
+  "own_cpsat_results.json": "1f3f7c7cec0b613ef7b28cd6af209e79397c817d4dc83f410bbbf5d3bf00f9f1",
+  "own_lp_results.json": "ffac3cc240212c60e42a33bd4beefdd500623c3432013836e0c148f800d67627",
+  "counterexample_controls_results.json": "1f02c39cb616609a5c912fbc9eef9b2b784858f7bc4518ee1a682be8825c1176",
+  "audit_a35.py": "0e70bd421ccdc6bb1a107ba5ee8869f3b1cb583298622853938784dd2ec9a853",
+  "counterexample_and_controls.py": "6981b1aab965d8401fbc0997a6f3302c0b8c2fdc83cd9ba844e513677eec55c8"
+ },
+ "generated_utc": "2026-12-27T10:32:08.903745+00:00"
+}

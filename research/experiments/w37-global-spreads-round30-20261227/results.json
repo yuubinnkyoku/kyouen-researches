@@ -1,0 +1,478 @@
+{
+ "task": "task-140",
+ "title": "Independent audit of complete W(3,7) spread census (1176) and no two disjoint spreads",
+ "verdict": {
+  "tracked_round6_claim_verified": true,
+  "all_1176_tracked_spreads_valid": true,
+  "pair_histogram": {
+   "intersection_1": 176400,
+   "intersection_8": 514500,
+   "total_pairs": 690900,
+   "disjoint": 0
+  },
+  "global_enumeration_complete": true,
+  "explicit_transitivity_certificate": true,
+  "local_spreads_per_skew_pair": 21,
+  "double_count": "68600*21/1225 = 1176",
+  "no_disjoint_spread_pair": true,
+  "no_spread_decomposable_2cover": true,
+  "gaps_found_in_tracked_mathematical_claim": []
+ },
+ "geometry_clean_room": {
+  "n_points": 400,
+  "n_lines": 400,
+  "line_sizes": [
+   8
+  ],
+  "lines_per_point": [
+   8
+  ],
+  "tracked_equality": {
+   "points_equal": true,
+   "lines_equal": true,
+   "through_equal": true,
+   "perp_equal": true
+  },
+  "geometry_sha256": "41b2bac835417f764bb2efa44f8193d15df1f05603f6c19d73deb86c4d36a442",
+  "seconds": 2.779
+ },
+ "tracked_pack_audit": {
+  "pack_file": {
+   "path": "research/experiments/w37-spread-pack-round6-20261226/exactcover_all.json",
+   "file_sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9",
+   "size_bytes": 464111,
+   "report_sha256_sorted_spreads": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+   "round29_recorded_pack_sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9"
+  },
+  "pack_metadata": {
+   "mode": "all",
+   "node_cap": 20000000,
+   "hit_cap": false,
+   "nodes": 1425967,
+   "seconds": 21.211,
+   "n_spreads_found": 1176,
+   "all_verified_spreads": true,
+   "all_sizes_50": true,
+   "pairs_checked": 690900,
+   "pairwise_intersection_size_histogram": {
+    "8": 514500,
+    "1": 176400
+   },
+   "disjoint_pair_count": 0,
+   "disjoint_pairs": [],
+   "enumeration_complete": true,
+   "sha256_sorted_spreads": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+   "recorded_n_spreads_found_equals_len": true
+  },
+  "per_spread_checks": {
+   "n_records": 1176,
+   "valid_spreads": 1176,
+   "all_50_distinct_indices": true,
+   "all_pairwise_point_disjoint_and_cover_400_once": true,
+   "load_histogram_set": [
+    [
+     [
+      "1",
+      400
+     ]
+    ]
+   ],
+   "distinct_as_sets": 1176,
+   "json_spreads_already_sorted": false,
+   "recomputed_sha256_sorted_flattened": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+   "recomputed_sha256_concatenated_sorted_spreads": "b4d23618fd21ecd0db2b1f73495cffe8d233b0b1c4ecad3f44febae9e5c4a644",
+   "hash_note": "tracked sha256_lines() sorts its flattened input globally; REPORT wording means that hash",
+   "sha256_matches_recorded": true,
+   "sha256_matches_report_be36": true
+  },
+  "pairwise_checks": {
+   "n_spreads": 1176,
+   "pairs_checked": 690900,
+   "expected_pairs": 690900,
+   "intersection_size_histogram": {
+    "8": 514500,
+    "1": 176400
+   },
+   "reported_histogram": {
+    "8": 514500,
+    "1": 176400
+   },
+   "histogram_matches_recorded": true,
+   "histogram_matches_report": true,
+   "histogram_total_equals_pairs": true,
+   "disjoint_pair_count_recomputed": 0,
+   "disjoint_pairs_examples": [],
+   "per_spread_partner_histograms": [
+    {
+     "1": 300,
+     "8": 875
+    }
+   ],
+   "all_spreads_have_300_at_1_and_875_at_8": true,
+   "max_intersection_size": 8,
+   "min_intersection_size": 1
+  },
+  "local_skew_pair_census": {
+   "lines": 400,
+   "geometric_skew_per_line_set": [
+    343
+   ],
+   "unordered_skew_pairs": 68600,
+   "expected_unordered_skew_pairs_400_times_343_over_2": 68600,
+   "polynomial_spreads_times_1225": 1440600,
+   "total_pair_incidences_in_spreads": 1440600,
+   "local_count_histogram_over_all_skew_pairs": {
+    "21": 68600
+   },
+   "all_skew_pairs_have_local_count_21": true,
+   "skew_pairs_with_zero_spreads_missing_from_counts": 0,
+   "min_local_count": 21,
+   "max_local_count": 21,
+   "sum_local_counts_equals_n_times_1225": true,
+   "double_count_68600_times_21_over_1225": 1176,
+   "line_frequency_histogram": {
+    "147": 400
+   },
+   "each_line_in_147_spreads": true
+  },
+  "fixed_pair_0_57": {
+   "skew_in_clean_room_geometry": true,
+   "tracked_indices_containing_both": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "count": 21
+  },
+  "round29_cross_check": {
+   "cliques": 21,
+   "tracked_pack_indices_recorded": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "recorded_is_0_to_20": true,
+   "each_recorded_index_lines_equal_tracked_spread": true,
+   "clique_sets_equal_tracked_spreads_0_to_20": true,
+   "all_cliques_contain_0_and_57": true,
+   "fixed_pair_indices_equal_cliques_tracked_indices": true,
+   "results_exact_cover_recorded": {
+    "column_degree_histogram": {
+     "6": 336,
+     "7": 48
+    },
+    "columns": 384,
+    "cpp_capped": false,
+    "cpp_deadEnds": 1627,
+    "cpp_nodes": 25957,
+    "cpp_seconds_reported": 0.011,
+    "cpp_solutions": 21,
+    "cpp_timedout": false,
+    "python_deadEnds": 1627,
+    "python_nodes": 25957,
+    "python_seconds": 0.545,
+    "python_solutions": 21,
+    "row_degree": 8,
+    "rows": 294
+   },
+   "results_double_count_recorded": {
+    "implied_total_spreads": 1176,
+    "lines": 400,
+    "lines_meeting_fixed_line": 57,
+    "lines_skew_to_fixed_line": 343,
+    "skew_pairs_per_spread": 1225,
+    "spreads_per_skew_pair_local_count": 21,
+    "tracked_exhaustive_total": 1176,
+    "unordered_skew_line_pairs": 68600
+   }
+  },
+  "elapsed_seconds": 3.057
+ },
+ "independent_enumeration": {
+  "n_spreads": 1176,
+  "nodes": 1425967,
+  "hit_cap": false,
+  "seconds": 13.19,
+  "all_distinct": true,
+  "all_loads_1": true,
+  "sha256_sorted_spreads": "b4d23618fd21ecd0db2b1f73495cffe8d233b0b1c4ecad3f44febae9e5c4a644",
+  "full_spread_list_file": "out_enumeration.json (1176 sorted 50-line lists)"
+ },
+ "independent_vs_tracked": {
+  "independent_n": 1176,
+  "tracked_n": 1176,
+  "sets_equal": true,
+  "sorted_lists_equal": true,
+  "symmetric_difference_size": 0,
+  "independent_nodes": 1425967,
+  "tracked_nodes": 1425967,
+  "nodes_equal": true,
+  "independent_hit_cap": false,
+  "tracked_hit_cap": false,
+  "independent_seconds": 13.19,
+  "independent_hash_tracked_style": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+  "independent_hash_equals_tracked_recorded": true,
+  "independent_enumeration_all_loads_1": true,
+  "independent_fixed_pair_0_57": {
+   "count": 21,
+   "nodes": 25868,
+   "hit_cap": false,
+   "sets_equal_tracked_indices_0_to_20": true
+  }
+ },
+ "independent_fixed_pair_0_57": {
+  "skew": true,
+  "count": 21,
+  "nodes": 25868,
+  "hit_cap": false,
+  "seconds": 0.313
+ },
+ "group_transitivity": {
+  "generator_vectors": [
+   [
+    1,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    1,
+    1,
+    0,
+    0
+   ]
+  ],
+  "each_generator_preserves_B_all_160000_point_pairs": [
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "generator_point_perm_orders": [
+   {
+    "1": 57,
+    "7": 49
+   },
+   {
+    "1": 57,
+    "7": 49
+   },
+   {
+    "1": 57,
+    "7": 49
+   },
+   {
+    "1": 57,
+    "7": 49
+   },
+   {
+    "1": 57,
+    "7": 49
+   }
+  ],
+  "generator_line_perm_orders": [
+   {
+    "1": 8,
+    "7": 56
+   },
+   {
+    "1": 8,
+    "7": 56
+   },
+   {
+    "1": 8,
+    "7": 56
+   },
+   {
+    "1": 8,
+    "7": 56
+   },
+   {
+    "1": 8,
+    "7": 56
+   }
+  ],
+  "point_orbit_from_point0": 400,
+  "line_orbit_from_line0": 400,
+  "base_pair": {
+   "lines": [
+    0,
+    57
+   ],
+   "skew": true,
+   "intersection_size": 0,
+   "identified_in_round29_as": "L_inf=0, L0=57"
+  },
+  "all_unordered_skew_pairs_geometric": 68600,
+  "pair_orbit_seconds": 0.131,
+  "pair_orbit_size_from_base_0_57": 68600,
+  "pair_orbit_equals_all_geometric_skew_pairs": true,
+  "sampled_500_skew_pairs_per_generator_mapped_to_skew": true,
+  "transitive_on_unordered_skew_pairs": true,
+  "group_order_arithmetic": {
+   "Sp47_order_q4(q2-1)(q4-1)": 276595200,
+   "PSp47_order_half": 138297600,
+   "unordered_skew_pairs": 68600,
+   "Sp_stabilizer_order": 4032,
+   "PSp_stabilizer_order": 2016,
+   "divisibility_exact": true
+  },
+  "elapsed_seconds": 3.1
+ },
+ "supplemental_tracked_files_inspected_not_rerun": {
+  "known_scan": {
+   "total_catalog_entries": 15047,
+   "sum_group_n": 15047,
+   "sum_valid_2covers": 15,
+   "unique_valid_2covers": 15,
+   "unique_bipartite": 0,
+   "unique_profiles": {
+    "Y0_type": 1,
+    "H_A": 8,
+    "H_B": 6
+   },
+   "group_n": {
+    "Y0": 1,
+    "p5": 872,
+    "p5_02": 872,
+    "p3_00": 2683,
+    "p3_01": 10583,
+    "B_pseudo": 10,
+    "C_outer": 12,
+    "round5": 14
+   }
+  },
+  "cpsat_results_recorded": {
+   "k2_full_no_symmetry": {
+    "status": "INFEASIBLE",
+    "wall_seconds": 24.04,
+    "num_branches": 220713,
+    "num_conflicts": 53410,
+    "time_limit_s": 180,
+    "workers": 16,
+    "symmetry_x00": false
+   },
+   "k2_x00": {
+    "status": "INFEASIBLE",
+    "wall_seconds": 11.05,
+    "num_branches": 121653,
+    "num_conflicts": 33518,
+    "time_limit_s": 90,
+    "workers": 16,
+    "symmetry_x00": true
+   },
+   "k4_x00": {
+    "status": "INFEASIBLE",
+    "wall_seconds": 13.163,
+    "num_branches": 201404,
+    "num_conflicts": 54624,
+    "time_limit_s": 45,
+    "workers": 16,
+    "symmetry_x00": true
+   }
+  },
+  "cpsat_logs_tail_statuses": {
+   "k2_full.log": "k2_full_no_symmetry: k=2 status=INFEASIBLE wall=24.04s",
+   "k2_sym.log": "k2_x00: k=2 status=INFEASIBLE wall=11.05s",
+   "k4.log": "k4_x00: k=4 status=INFEASIBLE wall=13.163s"
+  },
+  "k3525_round28_summary_tracked": {
+   "total_covers": 10080,
+   "bipartite_covers": 0,
+   "decomposable_covers": 0,
+   "total_internal_spreads_S": 0,
+   "conclusion": "10080/10080 induced line-intersection graphs are connected, simple 8-regular, triangle-free with an explicit odd 5-cycle; therefore 0 bipartite covers, 0 internal spreads, 0 spread pairs, 0 extra covers."
+  },
+  "note": "These tracked files were read and arithmetic/status consistency checked only; this task did not re-run CP-SAT or the known10080 census."
+ },
+ "corollary_proof": [
+  "A line spread S of W(3,7) has 50 pairwise skew isotropic lines and covers each of the 400 points exactly once.",
+  "If S,T are spreads and S union T is a 2-cover (each point load 2), then every point lies on two distinct lines of S union T, so the line through p in S differs from the line through p in T; hence S intersection T is empty. Thus Z=S union T with |Z|=100 is a 2-cover iff S,T are disjoint spreads.",
+  "The exhaustive census proves no two distinct spreads are disjoint, so no union of two spreads is a 2-cover and no spread-decomposable 2-cover exists.",
+  "This is a statement about spread-decomposable 2-covers only; general 2-covers (H_A, H_B, Y0_type) do exist. It also rules out any k-packing of spreads for k>=2 and any m4 cover that is a union of four pairwise disjoint spreads."
+ ],
+ "documentation_nits_in_tracked_report": [
+  "REPORT says sha256 of 'sorted, flattened' 1176x50 list; exactcover.py calls common.sha256_lines(), which sorts the flattened input globally. Recorded be36bd1... equals the globally sorted multiset hash (recomputed by us); per-spread-sorted concatenation hashes differently (b4d236...). No data issue.",
+  "REPORT says exactcover_all.json is '525 KB'; actual tracked file is 464,111 bytes (~453 KiB). No data issue.",
+  "REPORT mentions two identical full-enumeration runs (33.647s and 21.211s); only exactcover_all.log for the 21.211s run is tracked. We independently reran from scratch and reproduced the same count and node count 1,425,967 in 13.19s.",
+  "CP-SAT INFEASIBLE statuses and known_scan/known10080 summaries were inspected in tracked logs/JSON only, not independently re-executed; the complete exact-cover enumeration + explicit group transitivity already prove the no-disjoint-spreads conclusion without CP-SAT."
+ ],
+ "limits": [
+  "Computational certificate (Python bitset exhaustive search + explicit finite group orbit), not a Lean/formal proof and not a literature theorem proof.",
+  "Transitivity is proved for the explicit subgroup of Sp(4,7) generated by five transvections via its action on all 68,600 unordered skew line pairs; no claim is made here about group orders beyond arithmetic orbit-stabilizer consistency.",
+  "Global no-disjoint-spreads conclusion depends on the clean-room geometry model matching W(3,7): 400 points, 400 maximal totally isotropic projective lines (each 8 points, 8 per point), verified equal to tracked wplane geometry and closed under the full orthogonal-pair span construction.",
+  "Combined with K3525 (tracked, inspected only), every one of the known 10080 B-fixed 2-covers is already non-spread-decomposable; our theorem makes any hypothetical new 2-cover also non-spread-decomposable, so spread-union constructions cannot yield a disjoint-from-Y0 2-cover either."
+ ],
+ "files": [
+  "README.md",
+  "REPORT.md",
+  "results.json",
+  "geom30.py",
+  "enumerate_spreads.py",
+  "audit_tracked.py",
+  "group_transitivity.py",
+  "compare_independent.py",
+  "build_results.py",
+  "out_geometry.json",
+  "out_enumeration.json",
+  "out_tracked_audit.json",
+  "out_group_transitivity.json",
+  "out_comparison.json",
+  "out_supplemental.json"
+ ]
+}

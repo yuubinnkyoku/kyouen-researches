@@ -1,6 +1,6 @@
 ---
 id: K3530
-title: "Rigorous restricted a28 nonexistence: S0-contained equal-incidence tradeのA-sideをmultiset {a_i+b_i u}=T（全u∈μ8）とし、additive Fourier＋exact modular rankでk=|B|≤3はFourier係数全消失→uniform contradiction、k=4は7点classesがD-slope affine F7-lines→全4本parallel→quotient F7でS1=Σs=S2=Σs²=0が必要だがF7*の4-subsetに不可能。全126 b-histograms消去。K3527 7|aと合わせ同restricted nonempty tradeはa≥35（存在未主張）。独立auditor7 primesでrank再現・論理gapなし"
+title: "Rigorous restricted a28 nonexistence: S0-contained equal-incidence tradeのA-sideをmultiset {a_i+b_i u}=T（全u∈μ8）とし、additive Fourier＋exact modular rankでk=|B|≤3はFourier係数全消失→uniform contradiction、k=4は7点classesがD-slope affine F7-lines→全4本parallel→quotient F7でS1=Σs=S2=Σs²=0が必要だがF7*の4-subsetに不可能。全126 b-histograms消去。K3527 7|aと合わせ同restricted nonempty tradeはa≥35（存在未主張）。独立auditor7 primesでrank再現・論理gapなし（round30 K3534: a35全66 histogramsもcorrected CP-SAT/HiGHS両engine INFEASIBLE→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。a42存在未主張、DRAT/Leanなし）"
 kind: proposition
 status: proved
 topics: [geometry, certificates]
@@ -18,6 +18,10 @@ relations:
 - type: related
   target: K3529
   note: "Round29別成果。同じF49 self-adjoint mapモデルの固定軸48-clique censusは既知21のみ。本項はS0-contained trade exclusionのrigorous theory"
+- type: related
+  target: K3534
+  note: "Round30 K3534がa35全66 histogramsをcorrected integer CP-SAT/HiGHS両engine INFEASIBLE・独立audit corrected own全252両engine再現→restricted最小可能a≥42 conditional computational。a42存在未主張"
+
 artifacts:
 - path: research/experiments/w37-a28-impossibility-round29-20261227/REPORT.md
   role: proof
@@ -49,7 +53,7 @@ artifacts:
 - path: research/experiments/w37-a28-impossibility-round29-20261227/rref_linear.txt
   role: data
   note: "Exploratory exact moment RREF rank168 nullity126 forcedzero89。Main proof uses Fourier/geometry not linear relaxation; kept for audit"
-scope: "K3527と同一のrestricted model: standard Desarguesian S0={graphs y=t x}に片側R⊂S0を持つnonempty disjoint equal-incidence partial-spread tradeのみ。a=28全126 histograms不存在、a=7,14,21不存在、7|aと合わせ最小可能a≥35（a35存在未主張）。F49 additive-character Fourierとexact modular-rank finite lemmas+5040 permutation enumeration+quotient power-sum contradiction。他spread orbits・非Desarguesian・非partial/general trades・a≥35・新2cover/Y0非存在は対象外。"
+scope: "K3527と同一のrestricted model: standard Desarguesian S0={graphs y=t x}に片側R⊂S0を持つnonempty disjoint equal-incidence partial-spread tradeのみ。a=28全126 histograms不存在、a=7,14,21不存在、7|aと合わせ最小可能a≥35（a35存在未主張）。F49 additive-character Fourierとexact modular-rank finite lemmas+5040 permutation enumeration+quotient power-sum contradiction。他spread orbits・非Desarguesian・非partial/general trades・a≥35・新2cover/Y0非存在は対象外。 Round30 Round30 K3534がa35全66 histogramsをcorrected integer CP-SAT/HiGHS両engine INFEASIBLE・独立audit corrected own全252両engine再現→restricted最小可能a≥42 conditional computational。a42存在未主張。"
 evidence: |
   **(1) Inherited reduction (K3527)**
   S0 standard Desarguesian graphs y=t x。R={L_t:t∈T}⊂S0、|T|=a、

@@ -1,0 +1,246 @@
+{
+ "generated_by": "summarize.py",
+ "verdict": "NO_PROPER_SUBTRADE",
+ "k_tested_primary": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "cpsat": {
+  "solver": "OR-Tools CP-SAT (cp_model.CpSolver)",
+  "ortools_version": "9.15.6755",
+  "primary_status_by_k": {
+   "1": "INFEASIBLE",
+   "2": "INFEASIBLE",
+   "3": "INFEASIBLE",
+   "4": "INFEASIBLE",
+   "5": "INFEASIBLE",
+   "6": "INFEASIBLE",
+   "7": "INFEASIBLE",
+   "8": "INFEASIBLE",
+   "9": "INFEASIBLE",
+   "10": "INFEASIBLE",
+   "11": "INFEASIBLE",
+   "12": "INFEASIBLE",
+   "13": "INFEASIBLE",
+   "14": "INFEASIBLE"
+  },
+  "primary_all_infeasible": true,
+  "primary_total_seconds_wall": 0.014694,
+  "primary_max_seconds_wall": 0.00394,
+  "primary_branches_by_k": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 0,
+   "11": 0,
+   "12": 0,
+   "13": 0,
+   "14": 0
+  },
+  "primary_conflicts_by_k": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0,
+   "10": 0,
+   "11": 0,
+   "12": 0,
+   "13": 0,
+   "14": 0
+  },
+  "aggregate_1_to_14_status": "INFEASIBLE",
+  "aggregate_seconds_wall": 0.001041,
+  "controls": {
+   "0": {
+    "status": "OPTIMAL",
+    "seconds_wall": 0.023254,
+    "sizes": [
+     0,
+     0
+    ]
+   },
+   "28": {
+    "status": "OPTIMAL",
+    "seconds_wall": 0.009793,
+    "sizes": [
+     28,
+     28
+    ]
+   }
+  },
+  "extension_15_to_27_status": {
+   "15": "INFEASIBLE",
+   "16": "INFEASIBLE",
+   "17": "INFEASIBLE",
+   "18": "INFEASIBLE",
+   "19": "INFEASIBLE",
+   "20": "INFEASIBLE",
+   "21": "INFEASIBLE",
+   "22": "INFEASIBLE",
+   "23": "INFEASIBLE",
+   "24": "INFEASIBLE",
+   "25": "INFEASIBLE",
+   "26": "INFEASIBLE",
+   "27": "INFEASIBLE"
+  }
+ },
+ "sat": {
+  "solver": "PySAT CaDiCaL 1.95",
+  "pysat_version": "1.9.dev27",
+  "base_cnf_clauses": 544,
+  "row_hist": {
+   "double_2_2": 16,
+   "single_1_1": 192,
+   "0_0": 192
+  },
+  "primary_status_by_k": {
+   "1": "UNSAT",
+   "2": "UNSAT",
+   "3": "UNSAT",
+   "4": "UNSAT",
+   "5": "UNSAT",
+   "6": "UNSAT",
+   "7": "UNSAT",
+   "8": "UNSAT",
+   "9": "UNSAT",
+   "10": "UNSAT",
+   "11": "UNSAT",
+   "12": "UNSAT",
+   "13": "UNSAT",
+   "14": "UNSAT"
+  },
+  "primary_all_unsat": true,
+  "primary_total_seconds_wall": 0.068754,
+  "primary_max_seconds_wall": 0.006941,
+  "controls": {
+   "0": {
+    "status": "SAT",
+    "sizes": [
+     0,
+     0
+    ]
+   },
+   "28": {
+    "status": "SAT",
+    "sizes": [
+     28,
+     28
+    ]
+   }
+  },
+  "extension_15_to_27_status": {
+   "15": "UNSAT",
+   "16": "UNSAT",
+   "17": "UNSAT",
+   "18": "UNSAT",
+   "19": "UNSAT",
+   "20": "UNSAT",
+   "21": "UNSAT",
+   "22": "UNSAT",
+   "23": "UNSAT",
+   "24": "UNSAT",
+   "25": "UNSAT",
+   "26": "UNSAT",
+   "27": "UNSAT"
+  }
+ },
+ "milp": {
+  "solver": "SciPy milp -> HiGHS",
+  "scipy_version": "1.18.0",
+  "primary_status_by_k": {
+   "1": "INFEASIBLE",
+   "2": "INFEASIBLE",
+   "3": "INFEASIBLE",
+   "4": "INFEASIBLE",
+   "5": "INFEASIBLE",
+   "6": "INFEASIBLE",
+   "7": "INFEASIBLE",
+   "8": "INFEASIBLE",
+   "9": "INFEASIBLE",
+   "10": "INFEASIBLE",
+   "11": "INFEASIBLE",
+   "12": "INFEASIBLE",
+   "13": "INFEASIBLE",
+   "14": "INFEASIBLE"
+  },
+  "primary_all_infeasible": true,
+  "primary_total_seconds_wall": 0.10484,
+  "primary_max_seconds_wall": 0.022981,
+  "controls": {
+   "0": {
+    "status": "OPTIMAL",
+    "sizes": [
+     0,
+     0
+    ],
+    "incidence_equal": true
+   },
+   "28": {
+    "status": "OPTIMAL",
+    "sizes": [
+     28,
+     28
+    ],
+    "incidence_equal": true
+   }
+  },
+  "extension_15_to_27_status": {
+   "15": "INFEASIBLE",
+   "16": "INFEASIBLE",
+   "17": "INFEASIBLE",
+   "18": "INFEASIBLE",
+   "19": "INFEASIBLE",
+   "20": "INFEASIBLE",
+   "21": "INFEASIBLE",
+   "22": "INFEASIBLE",
+   "23": "INFEASIBLE",
+   "24": "INFEASIBLE",
+   "25": "INFEASIBLE",
+   "26": "INFEASIBLE",
+   "27": "INFEASIBLE"
+  }
+ },
+ "elementary_certificate": {
+  "single_points": 192,
+  "double_points": 16,
+  "G1_vertices": 56,
+  "G1_edges": 192,
+  "G1_degree_hist": {
+   "6": 8,
+   "7": 48
+  },
+  "G1_connected": true,
+  "spanning_tree_edges": 55,
+  "conclusion": "All 56 line-selection bits x_A[0..27], y_R[0..27] are equal (connectivity through the 55 recorded equalities). Therefore the only subsets with equal incidence vectors are the empty pair (k=0) and the full pair (k=28). No nonempty proper subtrade exists for k=1..27."
+ },
+ "input_hashes_sha256": {
+  "a28_trade.json": "6f93031c504e9744a3af32179960950afc221a8825c76ebf17f2cc65af52a4d4",
+  "geom30.py": "4f670989febd0851ce89a8bc5f3601aa8a36c666df1ca9b820e02b320b12a87f",
+  "common.py (unchanged tracked copy)": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+  "tracked common.py": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048"
+ },
+ "all_assertions_passed": true
+}

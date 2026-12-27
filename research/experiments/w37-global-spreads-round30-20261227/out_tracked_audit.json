@@ -1,0 +1,188 @@
+{
+ "pack_file": {
+  "path": "research/experiments/w37-spread-pack-round6-20261226/exactcover_all.json",
+  "file_sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9",
+  "size_bytes": 464111,
+  "report_sha256_sorted_spreads": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+  "round29_recorded_pack_sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9"
+ },
+ "pack_metadata": {
+  "mode": "all",
+  "node_cap": 20000000,
+  "hit_cap": false,
+  "nodes": 1425967,
+  "seconds": 21.211,
+  "n_spreads_found": 1176,
+  "all_verified_spreads": true,
+  "all_sizes_50": true,
+  "pairs_checked": 690900,
+  "pairwise_intersection_size_histogram": {
+   "8": 514500,
+   "1": 176400
+  },
+  "disjoint_pair_count": 0,
+  "disjoint_pairs": [],
+  "enumeration_complete": true,
+  "sha256_sorted_spreads": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+  "recorded_n_spreads_found_equals_len": true
+ },
+ "per_spread_checks": {
+  "n_records": 1176,
+  "valid_spreads": 1176,
+  "all_50_distinct_indices": true,
+  "all_pairwise_point_disjoint_and_cover_400_once": true,
+  "load_histogram_set": [
+   [
+    [
+     "1",
+     400
+    ]
+   ]
+  ],
+  "distinct_as_sets": 1176,
+  "json_spreads_already_sorted": false,
+  "recomputed_sha256_sorted_flattened": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+  "recomputed_sha256_concatenated_sorted_spreads": "b4d23618fd21ecd0db2b1f73495cffe8d233b0b1c4ecad3f44febae9e5c4a644",
+  "hash_note": "tracked sha256_lines() sorts its flattened input globally; REPORT wording means that hash",
+  "sha256_matches_recorded": true,
+  "sha256_matches_report_be36": true
+ },
+ "pairwise_checks": {
+  "n_spreads": 1176,
+  "pairs_checked": 690900,
+  "expected_pairs": 690900,
+  "intersection_size_histogram": {
+   "8": 514500,
+   "1": 176400
+  },
+  "reported_histogram": {
+   "8": 514500,
+   "1": 176400
+  },
+  "histogram_matches_recorded": true,
+  "histogram_matches_report": true,
+  "histogram_total_equals_pairs": true,
+  "disjoint_pair_count_recomputed": 0,
+  "disjoint_pairs_examples": [],
+  "per_spread_partner_histograms": [
+   {
+    "1": 300,
+    "8": 875
+   }
+  ],
+  "all_spreads_have_300_at_1_and_875_at_8": true,
+  "max_intersection_size": 8,
+  "min_intersection_size": 1
+ },
+ "local_skew_pair_census": {
+  "lines": 400,
+  "geometric_skew_per_line_set": [
+   343
+  ],
+  "unordered_skew_pairs": 68600,
+  "expected_unordered_skew_pairs_400_times_343_over_2": 68600,
+  "polynomial_spreads_times_1225": 1440600,
+  "total_pair_incidences_in_spreads": 1440600,
+  "local_count_histogram_over_all_skew_pairs": {
+   "21": 68600
+  },
+  "all_skew_pairs_have_local_count_21": true,
+  "skew_pairs_with_zero_spreads_missing_from_counts": 0,
+  "min_local_count": 21,
+  "max_local_count": 21,
+  "sum_local_counts_equals_n_times_1225": true,
+  "double_count_68600_times_21_over_1225": 1176,
+  "line_frequency_histogram": {
+   "147": 400
+  },
+  "each_line_in_147_spreads": true
+ },
+ "fixed_pair_0_57": {
+  "skew_in_clean_room_geometry": true,
+  "tracked_indices_containing_both": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "count": 21
+ },
+ "round29_cross_check": {
+  "cliques": 21,
+  "tracked_pack_indices_recorded": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "recorded_is_0_to_20": true,
+  "each_recorded_index_lines_equal_tracked_spread": true,
+  "clique_sets_equal_tracked_spreads_0_to_20": true,
+  "all_cliques_contain_0_and_57": true,
+  "fixed_pair_indices_equal_cliques_tracked_indices": true,
+  "results_exact_cover_recorded": {
+   "column_degree_histogram": {
+    "6": 336,
+    "7": 48
+   },
+   "columns": 384,
+   "cpp_capped": false,
+   "cpp_deadEnds": 1627,
+   "cpp_nodes": 25957,
+   "cpp_seconds_reported": 0.011,
+   "cpp_solutions": 21,
+   "cpp_timedout": false,
+   "python_deadEnds": 1627,
+   "python_nodes": 25957,
+   "python_seconds": 0.545,
+   "python_solutions": 21,
+   "row_degree": 8,
+   "rows": 294
+  },
+  "results_double_count_recorded": {
+   "implied_total_spreads": 1176,
+   "lines": 400,
+   "lines_meeting_fixed_line": 57,
+   "lines_skew_to_fixed_line": 343,
+   "skew_pairs_per_spread": 1225,
+   "spreads_per_skew_pair_local_count": 21,
+   "tracked_exhaustive_total": 1176,
+   "unordered_skew_line_pairs": 68600
+  }
+ },
+ "elapsed_seconds": 3.057
+}

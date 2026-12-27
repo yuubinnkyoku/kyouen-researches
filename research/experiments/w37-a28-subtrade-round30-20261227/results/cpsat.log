@@ -1,0 +1,32 @@
+k= 1 status=INFEASIBLE wall=0.0039s branches=0 conflicts=0
+k= 2 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+k= 3 status=INFEASIBLE wall=0.0010s branches=0 conflicts=0
+k= 4 status=INFEASIBLE wall=0.0012s branches=0 conflicts=0
+k= 5 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+k= 6 status=INFEASIBLE wall=0.0009s branches=0 conflicts=0
+k= 7 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+k= 8 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+k= 9 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+k=10 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+k=11 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+k=12 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+k=13 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+k=14 status=INFEASIBLE wall=0.0009s branches=0 conflicts=0
+aggregate 1<=k<=14 status=INFEASIBLE wall=0.0010s branches=0 conflicts=0
+control k= 0 status=OPTIMAL    wall=0.0233s verified={'sizes': [0, 0], 'k_matches': True, 'A_subset_A': True, 'R_subset_R': True, 'disjoint': True, 'incidence_equal': True}
+control k=28 status=OPTIMAL    wall=0.0098s verified={'sizes': [28, 28], 'k_matches': True, 'A_subset_A': True, 'R_subset_R': True, 'disjoint': True, 'incidence_equal': True}
+extension k=15 status=INFEASIBLE wall=0.0010s branches=0 conflicts=0
+extension k=16 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+extension k=17 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+extension k=18 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+extension k=19 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+extension k=20 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+extension k=21 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+extension k=22 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+extension k=23 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+extension k=24 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+extension k=25 status=INFEASIBLE wall=0.0012s branches=0 conflicts=0
+extension k=26 status=INFEASIBLE wall=0.0008s branches=0 conflicts=0
+extension k=27 status=INFEASIBLE wall=0.0007s branches=0 conflicts=0
+total seconds 2.140251
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\a28-subtrade-round30\results\cpsat_results.json

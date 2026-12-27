@@ -1,0 +1,66 @@
+{
+ "known_scan": {
+  "total_catalog_entries": 15047,
+  "sum_group_n": 15047,
+  "sum_valid_2covers": 15,
+  "unique_valid_2covers": 15,
+  "unique_bipartite": 0,
+  "unique_profiles": {
+   "Y0_type": 1,
+   "H_A": 8,
+   "H_B": 6
+  },
+  "group_n": {
+   "Y0": 1,
+   "p5": 872,
+   "p5_02": 872,
+   "p3_00": 2683,
+   "p3_01": 10583,
+   "B_pseudo": 10,
+   "C_outer": 12,
+   "round5": 14
+  }
+ },
+ "cpsat_results_recorded": {
+  "k2_full_no_symmetry": {
+   "status": "INFEASIBLE",
+   "wall_seconds": 24.04,
+   "num_branches": 220713,
+   "num_conflicts": 53410,
+   "time_limit_s": 180,
+   "workers": 16,
+   "symmetry_x00": false
+  },
+  "k2_x00": {
+   "status": "INFEASIBLE",
+   "wall_seconds": 11.05,
+   "num_branches": 121653,
+   "num_conflicts": 33518,
+   "time_limit_s": 90,
+   "workers": 16,
+   "symmetry_x00": true
+  },
+  "k4_x00": {
+   "status": "INFEASIBLE",
+   "wall_seconds": 13.163,
+   "num_branches": 201404,
+   "num_conflicts": 54624,
+   "time_limit_s": 45,
+   "workers": 16,
+   "symmetry_x00": true
+  }
+ },
+ "cpsat_logs_tail_statuses": {
+  "k2_full.log": "k2_full_no_symmetry: k=2 status=INFEASIBLE wall=24.04s",
+  "k2_sym.log": "k2_x00: k=2 status=INFEASIBLE wall=11.05s",
+  "k4.log": "k4_x00: k=4 status=INFEASIBLE wall=13.163s"
+ },
+ "k3525_round28_summary_tracked": {
+  "total_covers": 10080,
+  "bipartite_covers": 0,
+  "decomposable_covers": 0,
+  "total_internal_spreads_S": 0,
+  "conclusion": "10080/10080 induced line-intersection graphs are connected, simple 8-regular, triangle-free with an explicit odd 5-cycle; therefore 0 bipartite covers, 0 internal spreads, 0 spread pairs, 0 extra covers."
+ },
+ "note": "These tracked files were read and arithmetic/status consistency checked only; this task did not re-run CP-SAT or the known10080 census."
+}

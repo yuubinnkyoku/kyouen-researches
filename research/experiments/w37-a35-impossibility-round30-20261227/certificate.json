@@ -1,0 +1,2485 @@
+{
+ "G_coefficients": {
+  "D": {
+   "(1, 2, 5, 6)": [
+    1.0,
+    -0.8019377358048386,
+    1.4450418679126291,
+    -0.8019377358048386,
+    1.0
+   ],
+   "(1, 3, 4, 6)": [
+    1.0,
+    0.5549581320873709,
+    -0.24697960371746774,
+    0.5549581320873709,
+    1.0
+   ],
+   "(2, 3, 4, 5)": [
+    1.0,
+    2.2469796037174676,
+    2.8019377358048385,
+    2.2469796037174676,
+    1.0
+   ]
+  },
+  "I": {
+   "(0, 1, 2, 5, 6)": [
+    -1.0,
+    1.8019377358048385,
+    -2.2469796037174676,
+    2.2469796037174676,
+    -1.8019377358048385,
+    1.0
+   ],
+   "(0, 1, 3, 4, 6)": [
+    -1.0,
+    0.44504186791262906,
+    0.8019377358048386,
+    -0.8019377358048386,
+    -0.44504186791262906,
+    1.0
+   ],
+   "(0, 2, 3, 4, 5)": [
+    -1.0,
+    -1.2469796037174676,
+    -0.5549581320873709,
+    0.5549581320873709,
+    1.2469796037174676,
+    1.0
+   ]
+  },
+  "note": "D: G=1+g1 X+g2 X^2+g1 X^3+X^4 with g1,g2 nonzero; I: degree5 anti-palindromic with all coefficients nonzero; exact cyclotomic integral vectors verified nonzero in code"
+ },
+ "Z_c": {
+  "D_sets": [
+   [
+    1,
+    2,
+    5,
+    6
+   ],
+   [
+    1,
+    3,
+    4,
+    6
+   ],
+   [
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  "I_sets": [
+   [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   [
+    0,
+    1,
+    3,
+    4,
+    6
+   ],
+   [
+    0,
+    2,
+    3,
+    4,
+    5
+   ]
+  ],
+  "counts": {
+   "(0, 1, 2, 5, 6)": 8,
+   "(0, 1, 3, 4, 6)": 8,
+   "(0, 2, 3, 4, 5)": 8,
+   "(1, 2, 5, 6)": 8,
+   "(1, 3, 4, 6)": 8,
+   "(2, 3, 4, 5)": 8
+  }
+ },
+ "analytic_k4_reduction": {
+  "conditional_assumption": "B={1,2,3,4}",
+  "conditional_consequences": [
+   "for c in I: alpha_c^s=0 for s in B and tau_c=0 (full column rank 5)",
+   "for c in D: unique null relation is a multiple of G_Z because P=tau-sum alpha_s X^s has degree<=4 and vanishes on the 4-point K, so P=lambda*G_Z; all g0..g4 are nonzero",
+   "under B={1,2,3,4}: alpha_c^4=-lambda_c, tau_c=lambda_c for c in D, both zero for c in I",
+   "under B={1,2,3,4}: Parseval gives N4(49-N4)=490 with N4=7m4 in {7,14}, hence N4=14, m4=2, m1=m2=m3=1",
+   "under B={1,2,3,4}: g3=g1 and alpha_c^1=alpha_c^3 for all c, so A1=A3 as sets",
+   "under B={1,2,3,4}: tau_c=-alpha_c^4 for all c!=0, hence by inverse Fourier A4=F49\\T (|C|=14, 0 in C)"
+  ],
+  "counterexample_to_unconditional_relation": {
+   "B": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "coefficient_at_5": "a*g4 = a != 0",
+   "missing_exponents": [
+    4,
+    6
+   ],
+   "quotient": "aX+b with a*g1+b=0, i.e. proportional to X-g1",
+   "support_of_P": [
+    0,
+    1,
+    2,
+    3,
+    5
+   ]
+  },
+  "not_valid_unconditionally": "The claim that B must be {1,2,3,4} or that a class with s in {5,6} has alpha_c^s=0 on D was a null-relation error. For B={1,2,3,5}, missing exponents are 4 and 6; P=a*G_Z(X)*(X-g1) (i.e. G_Z(X)(aX+b) with b=-a*g1) has support {0,1,2,3,5} and nonzero coefficient a at s=5. P is not forced to be a multiple of G_Z alone. All supports other than {1,2,3,4} are therefore handled only by the exact 0-1 model / LP.",
+  "note": "The conditional Parseval reduction is genuine but is not a contradiction and does not cover supports other than {1,2,3,4}. Final elimination of all 60 k4 mixed histograms is by the exact 0-1 model: CP-SAT and HiGHS MILP INFEASIBLE for 60/60, and the LP relaxation itself is infeasible for all 60 k4 mixed histograms; the six k5 LP relaxations are feasible and need integrality.",
+  "status": "CONDITIONAL / exploratory only; NOT used to force B or to eliminate any histogram"
+ },
+ "artifact_sha256": null,
+ "exact_ranks": {
+  "k4_S_size4": {
+   "all_equal_absZ": true,
+   "matrices_checked": 1440
+  },
+  "k5_S_size5": {
+   "all_equal_absZ": true,
+   "matrices_checked": 576
+  },
+  "primes": [
+   29,
+   43
+  ],
+  "upper_bound_reason": "rows u with same z=Tr(cu) are identical; #distinct z = |Z_c|"
+ },
+ "field": {
+  "D_dirs": [
+   1,
+   2,
+   5,
+   6
+  ],
+  "I_dirs": [
+   0,
+   3,
+   4,
+   "inf"
+  ],
+  "model": "F49=F7[w]/(w^2-3)",
+  "mu8": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    0
+   ]
+  ]
+ },
+ "ilp_model": {
+  "constraints": [
+   "sum_a x[s,a] = 7 m_s (7 for every k5 class; 14 for the doubled k4 class and 7 for the other three)",
+   "sum_t y[t] = 35",
+   "for every t in F49*, u in mu8: sum_{s in B} x[s, t - s*u] = y[t]"
+  ],
+  "equivalence": "LHS is the multiplicity of t in the multiset {a+s u: a in A_s, s in B}; equality to y[t] independent of u is exactly (R)",
+  "t0_note": "t=0 equations reduce to x[s,-s*u]=0, identical to forbidden nonsingular cells since -mu8=mu8",
+  "variables": "x[s,a] binary for s in B, a in F49 \\ s*mu8 (41 cells/class); y[t] binary t in F49*, y[0]=0"
+ },
+ "results": [
+  {
+   "B": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "cpsat": {
+    "booleans": 253,
+    "branches": 4133,
+    "conflicts": 14,
+    "status": "INFEASIBLE",
+    "wall_time": 0.1708142
+   },
+   "highs_lp_relaxation": {
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": 0
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 1.4863851070404053
+   },
+   "kind": "k5",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "cpsat": {
+    "booleans": 253,
+    "branches": 4130,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0665003
+   },
+   "highs_lp_relaxation": {
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": 0
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 1.4187614917755127
+   },
+   "kind": "k5",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "cpsat": {
+    "booleans": 253,
+    "branches": 4116,
+    "conflicts": 14,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0719587
+   },
+   "highs_lp_relaxation": {
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": 0
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 1.988516092300415
+   },
+   "kind": "k5",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "cpsat": {
+    "booleans": 253,
+    "branches": 4122,
+    "conflicts": 19,
+    "status": "INFEASIBLE",
+    "wall_time": 0.08467390000000001
+   },
+   "highs_lp_relaxation": {
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": 0
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 1.8856773376464844
+   },
+   "kind": "k5",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "cpsat": {
+    "booleans": 253,
+    "branches": 4132,
+    "conflicts": 9,
+    "status": "INFEASIBLE",
+    "wall_time": 0.1327188
+   },
+   "highs_lp_relaxation": {
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": 0
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 2.2524847984313965
+   },
+   "kind": "k5",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "cpsat": {
+    "booleans": 253,
+    "branches": 4151,
+    "conflicts": 23,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0923456
+   },
+   "highs_lp_relaxation": {
+    "feasible": true,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "status": 0
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 1.725691318511963
+   },
+   "kind": "k5",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3286,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.047943900000000005
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03276562690734863
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "4": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3282,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0499688
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.033267974853515625
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 2,
+    "3": 1,
+    "4": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3283,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.050855300000000006
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03137540817260742
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3284,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.06113420000000001
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03594565391540527
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3314,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.053306400000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03110647201538086
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3314,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.052161000000000006
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028356552124023438
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 2,
+    "3": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3314,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.051369700000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03675699234008789
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3313,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0521017
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03073430061340332
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "5": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3315,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0578337
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03547048568725586
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "2": 1,
+    "3": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3330,
+    "conflicts": 9,
+    "status": "INFEASIBLE",
+    "wall_time": 0.057838
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03162860870361328
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 2,
+    "3": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3318,
+    "conflicts": 8,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0547754
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03985428810119629
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3318,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.054682600000000005
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028514623641967773
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3301,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0429212
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.029377460479736328
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "2": 1,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3305,
+    "conflicts": 9,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0433643
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028863191604614258
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 2,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3304,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0424434
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02711176872253418
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "4": 2,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3302,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0412498
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.026478290557861328
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "4": 1,
+    "5": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3305,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0472737
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02727532386779785
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "2": 1,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3304,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0459158
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03305387496948242
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 2,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3310,
+    "conflicts": 9,
+    "status": "INFEASIBLE",
+    "wall_time": 0.1015678
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.040239810943603516
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "4": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3302,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.040303200000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.0295560359954834
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "4": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3279,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0418631
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.027348041534423828
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "2": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3278,
+    "conflicts": 3,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0417955
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02548813819885254
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3278,
+    "conflicts": 3,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0413171
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.029627561569213867
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "5": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3281,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.044437500000000005
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.025942087173461914
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "2": 1,
+    "5": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3304,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.041134000000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028630733489990234
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3300,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0401427
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.025880098342895508
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 2,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3298,
+    "conflicts": 3,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0437617
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02740788459777832
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "4": 2,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3301,
+    "conflicts": 8,
+    "status": "INFEASIBLE",
+    "wall_time": 0.041706900000000005
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028816938400268555
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3280,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0413511
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.025923967361450195
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3275,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0419184
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02822732925415039
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 2,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3273,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0807405
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028029203414916992
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "4": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3276,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0414481
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.027519702911376953
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "4": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3277,
+    "conflicts": 3,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0401721
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.029680728912353516
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "3": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3279,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.043638100000000006
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02670145034790039
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3280,
+    "conflicts": 9,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0417596
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02774977684020996
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "5": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3279,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.045923700000000005
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02850961685180664
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "3": 1,
+    "5": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 1,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3313,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.040925500000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.027172088623046875
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3320,
+    "conflicts": 12,
+    "status": "INFEASIBLE",
+    "wall_time": 0.043795600000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028443098068237305
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3315,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0407621
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.027031660079956055
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3312,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.040866700000000006
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028692007064819336
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "1": 1,
+    "4": 1,
+    "5": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3267,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.041176700000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028034210205078125
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3265,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0410762
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02621603012084961
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3267,
+    "conflicts": 10,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0423214
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.027132272720336914
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "5": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3264,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0580986
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.026179075241088867
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 2
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3292,
+    "conflicts": 10,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0420748
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03015875816345215
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 2,
+    "3": 1,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3282,
+    "conflicts": 8,
+    "status": "INFEASIBLE",
+    "wall_time": 0.045781300000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03789353370666504
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 2,
+    "4": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3275,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.043040300000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.029186487197875977
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3278,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0401624
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.029755353927612305
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3285,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0427196
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028844833374023438
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 2,
+    "3": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3283,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0427871
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.028545856475830078
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3286,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.044394
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.030335664749145508
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "5": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    3,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3287,
+    "conflicts": 8,
+    "status": "INFEASIBLE",
+    "wall_time": 0.050015300000000006
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.031914710998535156
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "3": 1,
+    "5": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 2,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3266,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0511099
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.031824350357055664
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3267,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.045969300000000005
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.033840179443359375
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3270,
+    "conflicts": 6,
+    "status": "INFEASIBLE",
+    "wall_time": 0.053284200000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.027907609939575195
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    2,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3268,
+    "conflicts": 3,
+    "status": "INFEASIBLE",
+    "wall_time": 0.09609690000000001
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.029150962829589844
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "2": 1,
+    "4": 1,
+    "5": 1,
+    "6": 2
+   }
+  },
+  {
+   "B": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 3,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3270,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0474199
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.034517765045166016
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "3": 2,
+    "4": 1,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 4,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3269,
+    "conflicts": 4,
+    "status": "INFEASIBLE",
+    "wall_time": 0.055238300000000004
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.02781510353088379
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "3": 1,
+    "4": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 5,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3269,
+    "conflicts": 5,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0517441
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.032611846923828125
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "3": 1,
+    "4": 1,
+    "5": 2,
+    "6": 1
+   }
+  },
+  {
+   "B": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "a": 35,
+   "big": 6,
+   "cpsat": {
+    "booleans": 212,
+    "branches": 3270,
+    "conflicts": 7,
+    "status": "INFEASIBLE",
+    "wall_time": 0.0546588
+   },
+   "highs_lp_relaxation": {
+    "feasible": false,
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2
+   },
+   "highs_milp": {
+    "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)",
+    "status": 2,
+    "wall_time": 0.03885054588317871
+   },
+   "kind": "k4_mixed",
+   "m": {
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 2
+   }
+  }
+ ],
+ "scope": "restricted S0-contained equal-incidence partial-spread trades; inherited round28 reduction (R) and n_s=7m_s, b_i!=0",
+ "summary": {
+  "a": 35,
+  "all_k4_lp_infeasible_only": true,
+  "corrected_model_note": "class row sums are |A_s|=7*m_s (7 or14), y sums to |T|=35; an intermediate draft used only m_s=1/2 as row sums and summed y to 5, making INFEASIBLE vacuous; final certificate uses corrected |A_s|=7*m_s and sum y=35",
+  "cpsat_all_infeasible": true,
+  "highs_milp_all_infeasible": true,
+  "histograms_total": 66,
+  "k4_mixed_histograms": 60,
+  "k4_mixed_lp_infeasible_all": 60,
+  "k5_histograms": 6,
+  "k5_lp_feasible_all": 6,
+  "k_le_3": "excluded analytically by rounds 28/29 (|B|<=3 Fourier rank -> uniform noninteger multiplicity)",
+  "total_wall_time": 19.112099409103394
+ },
+ "verdict": "No restricted S0-contained trade with a=35 exists. Combined with 7|a and a=7,14,21,28 exclusions, every nonempty restricted S0-contained trade has a>=42 (existence at 42 not asserted)."
+}
