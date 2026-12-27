@@ -192,3 +192,19 @@
   102=102. Non-dual. 19/62 done, 19 LOSS(2), WIN 0; fixed
   audit 19/19 PASS 0 FAIL; 935558 + 934658 in flight (runner
   r5, 1907z recovery lane).
+- 22:44Z inheritance takeover 3 (2220z lane, same long-term lane
+  as the dead 1907z owner): last battery publish ck11 36c9ba01
+  20:59:38Z (19/62); runner r5 (relaunched 20:23:03Z) killed
+  mid-flight with the 1907z session sandbox on 935558 + 934658
+  (resume-safe cold, no done markers published); published ground
+  truth 19/62 done, 19 LOSS(2), WIN 0; bridge 116/116
+  git-blob-exact; engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-32518
+  2b4f7df3); k18cal TAKEOVER3 bracket PASS 22:44:16Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean; wall_s
+  inflated by the co-hosted 33779 maxpar-2 runner); fixed audit
+  19/19 PASS 0 FAIL; runner r6 relaunch next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached); measurement
+  ownership moves to the 2220z sandbox lineage, foreign publish
+  triggers yield.

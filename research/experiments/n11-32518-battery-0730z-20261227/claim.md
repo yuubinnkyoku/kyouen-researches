@@ -146,3 +146,29 @@ moves to the 1907z sandbox lineage, foreign publish triggers
 yield per the first-claim precedent. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover addendum 3 (2220z, 2026-12-27): inheritance takeover of
+this battery - the 1907z lane (the direct predecessor session of
+this same long-term lane) died with its session sandbox after
+ck11 (36c9ba01 20:59:38Z, 19/62); runner r5 (relaunched 20:23:03Z)
+killed mid-flight on 935558 + 934658 (no done markers published,
+resume-safe cold). ~120 min publish silence at the stake push vs
+the ~120 min orphan bar (12741/23766/20117/26781/29762/33069/
+30541/32518/33779 takeover precedents); the 1907z session's own
+resume note designated this battery for same-lane re-takeover.
+Pre-stake re-check clean: no commit mentioning 32518 between
+21:00Z and the stake push. Kit re-bridged 116/116 git-blob-exact
+from main (19 kit files incl. the 19 published per-key raw sets
+x5 + battery-log + raw-k18cal pair + runner-r1..r5 logs), engine
+pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal TAKEOVER3
+bracket PASS 22:44:16Z (gate pp1/pp2 node-exact 2,794,769
+result=2 both passes; third 3,206,199 / ttHits 1,825,665 / ttOv
+66,792 clean; wall_s 51-52s inflated by the co-hosted 33779
+maxpar-2 runner, node counts unchanged), fixed audit 19/19 PASS 0
+FAIL. Runner r6 (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) continues from 19/62 on 935558 + 934658 cold;
+measurement ownership moves to the 2220z sandbox lineage,
+foreign publish triggers yield per the first-claim precedent.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.
