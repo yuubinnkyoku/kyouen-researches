@@ -44,3 +44,18 @@
   reproduction of costchild-verdict-29892.csv (gate 2,437,629 /
   third 2,797,416). 3/62 done, 3 LOSS(2), WIN 0; fixed audit
   3/3 PASS 0 FAIL; 562655 + 505222 in flight (both dual).
+- 13:07:51Z KEY_DONE 505222 (priority 5, dual {15052,
+  33779}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,991,140 4/4 result=2; third A/B pair-identical
+  7,057,338 / ttHits 3,668,690 clean; legal 102=102.
+  Cross-kit NODE-EXACT reproduction of
+  costchild-verdict-15052.csv (gate 5,991,140 / third
+  7,057,338).
+- 13:10:08Z KEY_DONE 562655 (priority 4, dual {17103,
+  33779}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,545,278 4/4 result=2; third A/B pair-identical
+  10,183,607 / ttHits 5,450,082 clean; legal 86=86. Cold key
+  (absent from the 17103 terminal verdict); LOSS => no witness
+  for 17103 from this key. All 5 dual-service keys done, all
+  LOSS(2); 5/62 done, 5 LOSS(2), WIN 0; fixed audit 5/5 PASS
+  0 FAIL; 947761 + 948524 in flight.
