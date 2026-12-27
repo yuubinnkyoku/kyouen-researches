@@ -386,3 +386,11 @@
 - 44/62 done, 44 LOSS(2), WIN 0; runner r11 continues (810161
   30M battery b-phase in flight + 829604 launched 23:21:12Z),
   STOP_AT_WIN active.
+- 23:37:58Z KEY_DONE 829604 (runner r11 second key): LOSS(2)
+  @15M standard clean. Gate pp1-pp4 node-exact 6,474,100 4/4
+  result=2; third A/B pair-identical 7,635,929 / ttHits
+  3,914,624 clean; legal 115=115. Fixed audit 45/45 PASS 0
+  FAIL (audit-ck28-2300z.log).
+- 45/62 done, 45 LOSS(2), WIN 0; runner r11 continues (810161
+  30M battery in flight + 828848 launched 23:37:58Z), STOP_AT_WIN
+  active.
