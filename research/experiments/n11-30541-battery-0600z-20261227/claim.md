@@ -86,3 +86,15 @@ setsid detached) continues from 4/62; measurement ownership
 moves to the 1130z sandbox lineage, foreign publish triggers
 yield per the first-claim precedent. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch.
+
+Recovery addendum (1130z, 2026-12-27, ~12:18Z reset): env
+reset killed runner r2 with the session sandbox. One
+completed key (747716, LOSS(2) @15M standard clean, KEY_DONE
+12:16:44Z) was lost unpublished - cold re-measure is an exact
+reproduction (deterministic engines, resume-safe). In-flight
+822211 + 875564 resume-safe cold. Kit re-bridged 68/68
+blob-sha1-exact, engine pins unchanged, k18cal RECOVERY
+bracket PASS 12:25:50Z, fixed audit 10/10 PASS 0 FAIL. Runner
+r3 relaunches on the same protocol (maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached). 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch.

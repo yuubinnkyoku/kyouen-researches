@@ -111,3 +111,20 @@
 - 10/62 done, 10 LOSS(2), WIN 0; fixed audit 10/10 PASS
   0 FAIL; runner r2 continues (747716 + 822211 launched
   12:00-12:07Z), STOP_AT_WIN active.
+- ~12:18Z env reset killed runner r2 mid-flight with its
+  session sandbox - completed-but-unpublished 747716
+  (KEY_DONE 12:16:44Z, LOSS(2) @15M standard clean observed
+  locally: gate 4/4 node-exact 9,276,678, third A/B
+  pair-identical 10,902,219, legal 104) lost its raws before
+  the ck6 publish; deterministic engines make the cold
+  re-measure an exact reproduction (resume-safe). In-flight
+  822211 (third phase) + 875564 (gate phase) also lost,
+  resume-safe cold. Published ground truth unaffected
+  (ck5 1d6f3b8d, 10/62). Recovery: kit re-bridged 68/68
+  blob-sha1-exact (16 kit + 10 published per-key raw sets x5
+  + runner-r1/r2 logs + raw-k18cal pair), engine pins
+  unchanged, k18cal RECOVERY bracket PASS 12:25:50Z (gate
+  2,794,769 node-exact pp1/pp2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean), fixed audit 10/10 PASS
+  0 FAIL; runner r3 relaunch next on 747716 (cold
+  re-measure) + 822211.
