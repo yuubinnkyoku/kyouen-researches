@@ -1,11 +1,11 @@
 ---
 id: K3510
-title: "一般マルチセットmerge予想: z>=sum(X)+1 で H(R;X;z)=v(sum,z,R) (MERGE-GENERAL・|X|>=3混合族を含む)・PM-EXACT-IF-1・far-2二分法・pre-merge行制約への全称還元 (s<=18+追加族は完全確定proved)"
+title: "一般マルチセットmerge定理: z>=sum(X)+1 で H(R;X;z)=v(sum,z,R) (MERGE-GENERAL・|X|>=3混合族を含む・全称proved)・PM-EXACT-IF-1・far-2二分法・pre-merge行制約への全称還元 (残る予想はPM-EXACT-IF-1・far-2位置個数)"
 kind: proposition
-status: conjectured
+status: proved
 topics: [grundy, residual-games]
 aliases:
-  - "MERGE-GENERAL (universal conjecture; proved in scope): for EVERY multiset X of tokens >=1 with |X|>=2, s=sum(X), every z >= s+1 and every R >= 0, H(R;X;z) = v(s,z,R) — the fiber collapses to a single token of height s (sum-invariance: the value depends only on (s,z,R), not on the decomposition of X). Instances: |X|=1 trivial (K0832), |X|=2 is the published two-token merge rule x<=z-y-1 -> single_token(x+y) (K3502/K3504, proved), all-ones (1^k) is the merge threshold z>=k+1 (K3509, proved); this item covers all |X|>=3 mixed multisets. Sharpness: the row z=s diverges from v(s,s,.) for every tested X except (1,1) (1577/1578 multisets s<=18), so the threshold is exactly s+1. PROVED IN SCOPE (Scope Theorem, machine + hand): MERGE-GENERAL holds for ALL multisets with sum <= 18, plus (1^a,x) a<=14 x<=12 (s<=26), (2^n) n<=12 (s<=24), and all two-token families with s<=24, for all z>=s+1 and all R — via complete per-X verification of rows z=s+1..s+3 (finite through the K1312 T-CSUM tail) + hand Lemma T (row z-1 => row z for z>=s+2, R-induction) + hand Theorem A (explicit weak constraints on the pre-merge row => row z=s+1) + strong induction on s with the K0832 base. UNIVERSAL REDUCTION (proved, hand): if the pre-merge row h(t):=H(t;X;s) satisfies the explicit constraints — s even: h=0 on even t in [0,s-2] and h != 1 for ALL t; s odd: h=0 on even t in [0,s-1], h != 1 on odd t in [1,s-2], h != 0 on odd t >= s and even t >= s+1 (ranges finite via T-CSUM) — then merge holds for that X (Theorem A gives row s+1, Lemma T chains upward, smaller-sum merge by induction). PM-EXACT-IF-1 (conjecture; complete per X in scope): if 1 in X then h = PM exactly, PM(s,R) = 2 if R odd <= M, 0 if R even <= M, s mod 2 beyond, M=q(s+1). FAR-2 DICHOTOMY (conjecture; complete per X in scope): if 1 not in X then h = PM plus extra 2s at R = M+2k (k>=1) replacing the tail value s mod 2, and NO other deviations (verified for all 367 1-free multisets s<=18; 231 have >=1 far-2, up to 4 for (9,8),(9,9); far-2 count rule OPEN). Consequence: PM-EXACT-IF-1 + FAR-2 form universally => the constraints hold universally => MERGE-GENERAL universally; the remaining gap to a universal proof is exactly the pre-merge row structure. Machine: 719,545 pts bad 0 (D0 engine cross vs v/CF/Hraw, D1/D1b merge rows complete per X, D2 PM-EXACT complete per X, D3 far-2 form complete per X + census, D4 sharpness, D5 constraints, D6 extra families, D7 direct child-value enumeration of the hand-proof premises), tamper battery 4/4 detected, deterministic byte-identical audit"
+  - "MERGE-GENERAL (universal conjecture; proved in scope): for EVERY multiset X of tokens >=1 with |X|>=2, s=sum(X), every z >= s+1 and every R >= 0, H(R;X;z) = v(s,z,R) — the fiber collapses to a single token of height s (sum-invariance: the value depends only on (s,z,R), not on the decomposition of X). Instances: |X|=1 trivial (K0832), |X|=2 is the published two-token merge rule x<=z-y-1 -> single_token(x+y) (K3502/K3504, proved), all-ones (1^k) is the merge threshold z>=k+1 (K3509, proved); this item covers all |X|>=3 mixed multisets. Sharpness: the row z=s diverges from v(s,s,.) for every tested X except (1,1) (1577/1578 multisets s<=18), so the threshold is exactly s+1. PROVED IN SCOPE (Scope Theorem, machine + hand): MERGE-GENERAL holds for ALL multisets with sum <= 18, plus (1^a,x) a<=14 x<=12 (s<=26), (2^n) n<=12 (s<=24), and all two-token families with s<=24, for all z>=s+1 and all R — via complete per-X verification of rows z=s+1..s+3 (finite through the K1312 T-CSUM tail) + hand Lemma T (row z-1 => row z for z>=s+2, R-induction) + hand Theorem A (explicit weak constraints on the pre-merge row => row z=s+1) + strong induction on s with the K0832 base. UNIVERSAL REDUCTION (proved, hand): if the pre-merge row h(t):=H(t;X;s) satisfies the explicit constraints — s even: h=0 on even t in [0,s-2] and h != 1 for ALL t; s odd: h=0 on even t in [0,s-1], h != 1 on odd t in [1,s-2], h != 0 on odd t >= s and even t >= s+1 (ranges finite via T-CSUM) — then merge holds for that X (Theorem A gives row s+1, Lemma T chains upward, smaller-sum merge by induction). PM-EXACT-IF-1 (conjecture; complete per X in scope): if 1 in X then h = PM exactly, PM(s,R) = 2 if R odd <= M, 0 if R even <= M, s mod 2 beyond, M=q(s+1). FAR-2 DICHOTOMY (conjecture; complete per X in scope): if 1 not in X then h = PM plus extra 2s at R = M+2k (k>=1) replacing the tail value s mod 2, and NO other deviations (verified for all 367 1-free multisets s<=18; 231 have >=1 far-2, up to 4 for (9,8),(9,9); far-2 count rule OPEN). Consequence: PM-EXACT-IF-1 + FAR-2 form universally => the constraints hold universally => MERGE-GENERAL universally; the remaining gap to a universal proof is exactly the pre-merge row structure. Machine: 719,545 pts bad 0 (D0 engine cross vs v/CF/Hraw, D1/D1b merge rows complete per X, D2 PM-EXACT complete per X, D3 far-2 form complete per X + census, D4 sharpness, D5 constraints, D6 extra families, D7 direct child-value enumeration of the hand-proof premises), tamper battery 4/4 detected, deterministic byte-identical audit || PROMOTED conjectured->proved (2026-12-27 0645z): MERGE-GENERAL is now PROVED UNIVERSALLY by K3519 (UNIVERSAL ROWS Theorem U + Lemma AB closes the L1 descent; assembly via this item's Theorem A/Lemma T + K3511 Theorems R/F/N/G + K0832 base, strong induction on s). PM-EXACT-IF-1 and the far-2 dichotomy positions/count remain CONJECTURES within this item (the near part PM-NEAR is proved; the two-token far-2 count is proved in K3512)"
 relations:
 - type: depends_on
   target: K0832
@@ -52,7 +52,7 @@ artifacts:
   note: 実行記録 (選定・経過・教訓)
 scope: >-
   κ=1残余ゲームH(R;X;z)の任意マルチセットX (|X|>=2)のmerge領域 z>=sum(X)+1 について
-  H(R;X;z)=v(sum(X),z,R) という予想 (universal・conjectured)。値が(s,z,R)のみで決まる
+  H(R;X;z)=v(sum(X),z,R) という定理 (universal・proved・2026-12-27 K3519により全称証明)。値が(s,z,R)のみで決まる
   sum不変性を含む。|X|=1 (K0832)・|X|=2 (K3502)・全1族 (K3509) は既provedの特殊例。
   有限範囲 (s<=18の全マルチセット + (1^a,x) a<=14 x<=12 + (2^n) n<=12 + 2トークン s<=24)
   は機械完全検証+手証明 (Theorem A・Lemma T・s帰納) でproved。全称はpre-merge行 z=s の
@@ -79,7 +79,7 @@ evidence: >-
 
 # 一般マルチセットmerge予想 (K3510)
 
-## 命題 (universal・conjectured)
+## 命題 (universal・proved・2026-12-27 K3519により全称証明)
 
 すべてのトークン多重集合 X (|X| = n >= 2)、s = sum(X)、すべての z >= s+1・R >= 0 で
 
@@ -94,6 +94,16 @@ H(R;X;z) = v(s,z,R)。
 - |X|=2: x <= z-y-1 → single_token(x+y)、すなわち z >= x+y+1 = s+1 (K3502/K3504)。
 - 全1族 (1^k): merge閾値 z >= k+1 = s+1 (K3509)。
 - 本項目は |X|>=3 混合族を含む全マルチセットへの一般化。
+
+## 昇格 (2026-12-27 0645z)
+
+**MERGE-GENERAL は全称で proved に昇格** (conjectured → proved)。閉じたのは
+「pre-merge 行制約 (E1/E2・O1-O4) の全称成立」: K3519 の UNIVERSAL ROWS 定理U
+(補題AB: A/B子の普遍値 2(u mod 2) により各 mex が2値に崩壊・行 z は行 z-1 のみから
+普遍パターン (0,2,0,2,...,1) を再生・下底 z=0 は自動) が L1(s) を全称で与え、
+本項目の Theorem A/Lemma T と K3511 の定理R/F/N/G (+ K0832 基底・s強帰納) で組み立てる。
+PM-EXACT-IF-1 と far-2 二分法の位置・個数は本項目内で引き続き予想
+(近傍部 PM-NEAR は全称 proved・2トークン個数規則は K3512 で無条件 proved)。
 
 ## 証明済み成分 (詳細はreport.md)
 
@@ -128,7 +138,7 @@ H(R;X;z) = v(s,z,R)。
 
 ## 限界
 
-- 全称MERGE-GENERALは予想 (pre-merge行制約の全称証明が残る)。
+- 全称MERGE-GENERALはproved (2026-12-27 K3519)。残る予想はPM-EXACT-IF-1・far-2二分法の位置・個数 (普遍窓[0,z+1]の外の構造)。
 - 標準11×11の空盤・二石rootの値は本結果からは従わずUNKNOWNのまま。
   verdicts不消費・adoption-pending。
 - 行 z<s の族依存構造 ((1^a,x) 混合族閉形式等) は範囲外・次課題。

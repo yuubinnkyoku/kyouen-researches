@@ -1,0 +1,80 @@
+{
+ "battery": {
+  "U0-engine-cross": {
+   "points": 770,
+   "bad": 0
+  },
+  "U1-universal-rows": {
+   "points": 225011,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U1-spot-s19-20": {
+   "points": 2822,
+   "bad": 0
+  },
+  "U2-ab-child-law": {
+   "points": 35507,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U2b-symbolic-ingredients": {
+   "points": 13110,
+   "bad": 0
+  },
+  "U3-mex-step": {
+   "points": 14360,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U4-L1-corollary": {
+   "points": 24891,
+   "bad": 0
+  },
+  "U5-pm-near": {
+   "points": 26468,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U5-spot-s19-20": {
+   "points": 166,
+   "bad": 0
+  },
+  "U6-merge-rows-spot-s19-20": {
+   "points": 1140,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U7-all-ones-cf-cross": {
+   "points": 1743,
+   "bad": 0,
+   "failExamples": []
+  }
+ },
+ "all": "PASS",
+ "tamper": {
+  "T1_anchor_to_0": {
+   "violations": 9,
+   "detected": true
+  },
+  "T2_parity_swap": {
+   "violations": 45,
+   "detected": true
+  },
+  "T3_anchor_shift": {
+   "violations": 9,
+   "detected": true
+  },
+  "T4_anchor_2": {
+   "violations": 9,
+   "detected": true
+  },
+  "T5_range_shrink": {
+   "violations": 9,
+   "detected": true
+  }
+ },
+ "counts": {},
+ "badTotal": 0,
+ "generatedAt": "DETERMINISTIC-RUN"
+}
