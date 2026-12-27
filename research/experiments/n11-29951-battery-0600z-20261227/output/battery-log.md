@@ -34,3 +34,23 @@
   (512719/532516/566234 precedent). 886726 30M battery in
   progress (15M pp1-pp4 budget-exact INDET, b1 started
   06:20:56Z).
+- 06:39:28Z 886726 KEY_DONE LOSS(2) @30M battery, third-esc
+  INDET-at-30M (gate pp1-pp4 @15M budget-exact INDET, b1-b4
+  @30M node-exact 29,563,052 4/4 result=2, third A/B @30M
+  runlimit:cap INDET 30,000,001, escalation A30/B30 @30M
+  pair-identical runlimit:cap INDET - third side unresolved at
+  the 30M cap; gate-side LOSS(2) record stands; 60M third-only
+  lane candidate, 323428/461012 precedent). Legal 94=94.
+  P29951_SLICE_END 06:39:28Z done=3/62 elapsed=1933 (runner
+  exit after in-flight completions; 59 keys unmeasured -
+  STOP_AT_WIN terminal partial sweep, not a full-LOSS closure).
+- 06:40Z closure pipeline: merge_raw 16 gate / 8 third rows;
+  build_verdict 3 rows, 1 flagged (886726 third-INDET note,
+  gate-vs-third verdict mismatch by design of the record);
+  fixed audit 3 done keys = 1 PASS + 2 known-limit FAILs
+  (892850 WIN-gate-row/WIN-third-row - manually verified: gate
+  4/4 node-exact result=1, third A/B pair-identical result=1,
+  two-impl WIN; 886726 A30-result-vs-gate(0 vs 2) - third-esc
+  INDET-at-30M, manually verified above). k18cal END PASS
+  06:41:40Z (2 brackets; gate 2,794,769 node-exact, third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean).
