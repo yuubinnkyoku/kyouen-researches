@@ -224,3 +224,15 @@
   by r7 (no raws were on main - full cold, zero evidence
   loss). 20/62 done, 20 LOSS(2), WIN 0; fixed audit 20/20
   PASS 0 FAIL. 862244 + 449223 in flight (runner r7).
+- 20:37:31Z 449223 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,554,901 4/4 result=2, third A/B
+  pair-identical 5,279,824 / ttHits 2,888,706 / ttOv
+  1,160,770 clean result=2 - gate/third verdict concordant;
+  legal 110=110 PASS). 21/62 LOSS(2), WIN 0.
+- 20:38:17Z 862244 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,953,798 4/4 result=2, third A/B
+  pair-identical 11,680,539 / ttHits 6,091,110 / ttOv
+  7,486,235 clean result=2 - gate/third verdict concordant;
+  legal 110=110 PASS). 22/62 done, 22 LOSS(2), WIN 0; fixed
+  audit 22/22 PASS 0 FAIL. 863765 + 935392 in flight
+  (runner r7).
