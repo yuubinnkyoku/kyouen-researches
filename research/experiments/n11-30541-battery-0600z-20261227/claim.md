@@ -98,3 +98,22 @@ bracket PASS 12:25:50Z, fixed audit 10/10 PASS 0 FAIL. Runner
 r3 relaunches on the same protocol (maxpar 2, STOP_AT_WIN,
 budget 100000s, setsid detached). 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch.
+
+Takeover addendum 2 (1800z, 2026-12-27): orphan takeover of this
+battery - the 1130z recovery lane's runner r3 died with its session
+sandbox after ck7 (7ab96284 13:12:01Z, 16/62); ~5h publish silence
+vs the ~120 min orphan bar (12741/23766/20117/26781/29762/33069/
+32518/33779 takeover precedents). Kit re-bridged 99/99
+git-blob-exact from main (13 kit files + the 16 published per-key
+raw sets x5 + battery-log + raw-k18cal pair + runner-r1/r2/r3
+logs), engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce), k18cal TAKEOVER3 bracket
+PASS 18:14:43Z (gate pp1/pp2 node-exact 2,794,769 result=2 both
+passes; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean),
+fixed audit 16/16 PASS 0 FAIL. In-flight 897764 + 901402
+resume-safe cold (no done markers published). Runner r4 (maxpar
+2, STOP_AT_WIN, budget 100000s, setsid detached) continues from
+16/62; measurement ownership moves to the 1800z sandbox lineage,
+foreign publish triggers yield per the first-claim precedent.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.
