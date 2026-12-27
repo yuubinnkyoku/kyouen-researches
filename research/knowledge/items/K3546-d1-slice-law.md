@@ -16,6 +16,9 @@ relations:
   - type: related
     target: K3511
     note: d=2 スライス (D1 証明の障害) は行 s-2 の窓構造であり、far-2個数規則・帯プログラムの直接の対象
+  - type: related
+    target: K3547
+    note: D1含意定理 (K3547) により主張1は {D2 law, OFF0(d=2)} に条件付き帰着し、has-1/all-ones 部分は入力が全て既証明のため無条件証明化 (K3547 の系)。K3548 の D2含意定理でさらに {D3 law, OFF0(d=2), OFF0(d=3)} に帰着
 artifacts:
   - path: research/experiments/d1-slice-1330z-20261227/verify_d1.js
     role: verifier
@@ -69,6 +72,10 @@ K3545 が残した次課題「列 (e) の正確な値法則」に、行 σ-1 (d=
 - 列 (e) 厳密値則 (主張3): D1 law **条件付き** 定理。
 - 障害: D1 点の C子 は d=2 スライスを参照し、位置単一帰納で閉じない。
   d=2 の構造 ([4,4]@8 の k=1:1・k=3:2 など) が次標的。
+- その後の更新 (2026-12-27 1400z/1500z): K3547 の D1含意定理により has-1/all-ones
+  部分は無条件証明済みに昇格 (1-free 部分は 1-free D2 law 条件付き)。
+  K3548 の D2含意定理により全体はさらに {D3 law, OFF0(d=2), OFF0(d=3)} に帰着
+  (タワー崩壊)。
 
 ## 検証
 
