@@ -335,3 +335,19 @@
   41/41 PASS 0 FAIL (audit-ck25-1730z.log).
 - 41/62 done, 41 LOSS(2), WIN 0; runner r9 continues (810161
   30M battery third A/B in flight), STOP_AT_WIN active.
+- 22:05Z orphan takeover2 (2150z lane): last battery publish ck25
+  65b861ff 19:22:13Z, ~2h40m silence vs the ~120 min orphan bar
+  (12741/23766/20117/29762/33069/30541/33779/32518 takeover
+  precedents); runner r9 dead with the 1730z session sandbox,
+  in-flight 810161 (30M battery third A/B, no done marker)
+  resume-safe cold; published ground truth 41/62 done, 41 LOSS(2),
+  WIN 0; bridge 231/231 git blob SHA-1 exact (13 kit files + 41
+  published per-key raw sets x5 + battery-log + raw-k18cal pair
+  + runner-r9.log + 4 output-level audit logs), engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4); k18cal TAKEOVER2
+  bracket PASS 22:03:36Z (gate pp1/pp2 node-exact 2,794,769
+  result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean);
+  fixed audit 41/41 PASS 0 FAIL (audit-takeover2-2150z.log);
+  runner r10 next (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) on 810161 + 50900 cold.
