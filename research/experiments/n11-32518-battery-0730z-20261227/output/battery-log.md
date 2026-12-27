@@ -75,3 +75,15 @@
   key; LOSS => no witness for 16831. All 4 dual-service keys
   complete, all LOSS(2); 4/62 done, 4 LOSS(2), WIN 0; fixed
   audit 4/4 PASS 0 FAIL; 937729 + 937837 in flight.
+- ~13:45Z env reset killed the takeover runner r2 mid-flight
+  with its session sandbox (same failure class as the ~12:18Z
+  reset on the 1130z lane; the 33779 runner r1 on this host
+  died with it) - in-flight 937729 + 937837 resume-safe cold
+  (no done markers, no completed-but-unpublished keys;
+  measured-evidence loss ZERO for this battery). Recovery:
+  kit re-bridged 38/38 blob-sha1-exact, engine pins unchanged,
+  k18cal RECOVERY2 bracket PASS 13:55:21Z (gate 2,794,769
+  node-exact pp1/pp2, third 3,206,199/ttHits 1,825,665/ttOv
+  66,792 clean), fixed audit 4/4 PASS 0 FAIL; runner r3
+  relaunch 13:56:28Z (single instance, maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached) on 937729 + 937837 cold.

@@ -106,3 +106,21 @@ detached); measurement ownership moves to the 1245z sandbox
 lineage, foreign publish triggers yield per the first-claim
 precedent. 11x11 empty board UNKNOWN; verdicts NOT consumed;
 all rows adoption-pending scratch.
+
+Recovery addendum (1245z, 2026-12-27, ~13:45Z reset): env
+reset killed the takeover runner r2 (launched 13:19:08Z) with
+its session sandbox (same failure class as the ~12:18Z reset
+on the 1130z lane; the 33779 runner r1 on this host died with
+it). In-flight 937729 + 937837 resume-safe cold (no done
+markers); zero completed-but-unpublished keys - all 4 done
+keys were published at ck2, measured-evidence loss zero. Kit
+re-bridged 38/38 blob-sha1-exact from main, engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal
+RECOVERY2 bracket PASS 13:55:21Z (gate pp1/pp2 node-exact
+2,794,769 result=2, third 3,206,199/ttHits 1,825,665/ttOv
+66,792 clean), fixed audit 4/4 PASS 0 FAIL. Runner r3
+relaunches on the same protocol (maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) from 4/62 (4 LOSS(2), WIN 0)
+on 937729 + 937837 cold. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch.
