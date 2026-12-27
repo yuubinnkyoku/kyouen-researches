@@ -18,6 +18,10 @@ relations:
 - type: related
   target: K3482
   note: "Round23 a20で発見したexact backtracking bug群を受け、round25–27で別実装full再列挙とDRAT proof loggingを重ねた。本項はa23全tupleのみ、a20/a21/a22 DRATは未実施"
+- type: related
+  target: K3531
+  note: "Round29 a20全16807 DRATも完遂→a20–a23全67,228 tuples machine-verified closure"
+
 artifacts:
 - path: research/experiments/w37-lrat-a23-round27-20261227/README.md
   role: source

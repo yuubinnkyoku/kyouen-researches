@@ -1,6 +1,6 @@
 ---
 id: K3527
-title: "Rigorous restricted extendable-trade theorem: standard Desarguesian spread S0（F49^2 graphs y=t x）に一方R⊂S0を持つdisjoint equal-incidence partial-spread tradeは、選択L0,L∞∉Rのlinearized graph φ_i(x)=a_i x+b_i x^7 (b_i∈F7)でj=1..6 power-sum/Vandermondeによりn_s≡0 mod7(s≠0), n0=0⇒7|a。故にS0-extendable trade volume25,26,27,29..34,36..等は不存在、a28は126 b-histogramsまで縮約（存在未決）。Unqualified『全extendable partial spread⇒7|a』はfalse（tracked spread#231 base24 ordinary partial spreadで7∤24）、a24 trade sidesは1176 tracked spreadsに不含で本定理の仮説外"
+title: "Rigorous restricted extendable-trade theorem: standard Desarguesian spread S0（F49^2 graphs y=t x）に一方R⊂S0を持つdisjoint equal-incidence partial-spread tradeは、選択L0,L∞∉Rのlinearized graph φ_i(x)=a_i x+b_i x^7 (b_i∈F7)でj=1..6 power-sum/Vandermondeによりn_s≡0 mod7(s≠0), n0=0⇒7|a。故にS0-extendable trade volume25,26,27,29..34,36..等は不存在、a28は126 b-histogramsまで縮約。Round29 K3530がFourier/exact modular rankでa28不存在・a7/14/21も排除→restricted nonempty tradeはa≥35（存在未主張）。Unqualified『全extendable partial spread⇒7|a』はfalse（tracked spread#231 base24 ordinary partial spreadで7∤24）、a24 trade sidesは1176 tracked spreadsに不含で本定理の仮説外"
 kind: proposition
 status: proved
 topics: [geometry, certificates]
@@ -12,6 +12,9 @@ relations:
 - type: related
   target: K3517
   note: "Trade最小volume24conditionalの次段。S0-contained extendable tradeは7の倍数のみ、volume24そのものは仮説外で既知a24はトラックスプレッドに不含。25..27,29..等のS0延長可能クラスを排除"
+- type: related
+  target: K3530
+  note: "Round29 Fourier/exact modular rank proofがa28全126 histograms消去、k≤3論法でa7/14/21も排除→restricted nonempty trade最小可能a≥35（存在未主張）"
 - type: related
   target: K3526
   note: "明示a24 first/second A/R sidesはfull spread completion不能（1176 tracked spreadsにも不含）。Unqualified extendability⇒7|a反例はordinary partial spread base24でありtrade sideでないと区別。Restricted theoremと整合"
@@ -31,7 +34,7 @@ artifacts:
 - path: research/experiments/w37-extendable-moments-round28-20261227/README.md
   role: source
   note: "verdict要約・scope・files"
-scope: "標準Desarguesian spread S0={graphs y=t x,t∈F49}∪{vertical line}とそのR⊂S0（L0,L∞∉R選択）を含み、disjoint partial spread AがRと同じ点incidence vectorを持つtradeに限定したhuman-checkable algebra proof。S0-contained symmetric self-adjoint map parametrization、n0=0 genuine trade条件、a<49等を確認。任意のspread orbit/非Desarguesian spreads・S0を片側に含まない一般trade・a28存在・新2cover/Y0非存在は含まない。Finite checks補助、computer-assisted theoremではない。"
+scope: "標準Desarguesian spread S0={graphs y=t x,t∈F49}∪{vertical line}とそのR⊂S0（L0,L∞∉R選択）を含み、disjoint partial spread AがRと同じ点incidence vectorを持つtradeに限定したhuman-checkable algebra proof。S0-contained symmetric self-adjoint map parametrization、n0=0 genuine trade条件、a<49等を確認。任意のspread orbit/非Desarguesian spreads・S0を片側に含まない一般trade・a28存在・新2cover/Y0非存在は含まない。Finite checks補助、computer-assisted theoremではない。 Round29 K3530によりa28不在・a7/14/21不在が追加証明され、本定理と合わせrestricted nonempty tradeはa≥35（存在未主張）。"
 evidence: |
   **(1) 対象と自己随伴linearized mapsのexact parametrization**
   W(3,7) symplectic trace model V=F49²、β((x,y),(x',y'))=Tr(x y'−x' y)。

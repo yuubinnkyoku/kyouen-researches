@@ -100,6 +100,12 @@ artifacts:
 - path: research/experiments/w37-a17-trade-round17-20261226/root/a17long_n4_rep46.json
   role: certificate
   note: "残4 hardケースの一つ。n2=4 rep{4,6} INFEASIBLE80.30s。他n4rep26 163.31s,n5rep26 108.10s,n5rep46 210.81sも同dir a17long_*.json"
+- path: research/experiments/w37-beyond24-audit-round29-20261227/README.md
+  role: verifier
+  note: "round29 independent audit: a25 P,N genuine indecomposable partial-spread trade volume25, common.verify ok; zero completion candidate lines each side, not in1176 tracked spreads/S0。a28 A,R genuine nonpartial trade volume28 hist{0:192,1:192,2:16},16 internal intersecting pairs each side, common.verify ok partial_spreadfalse。Both known tracked, not new"
+- path: research/experiments/w37-beyond24-audit-round29-20261227/results/summary.json
+  role: certificate
+  note: "explicit arrays/masks/hashes a25 P/N matches tracked round5 T0/T1; a28 byte-identical round8 copy; provenance"
 scope: "W(3,7)直線のincidence kernelトレード d=1_A−1_R（A,R disjoint,|A|=|R|=a,点別incidence等しい）。a=24の明示既約部分spreadトレードとその検証、厳密な一般下界a≥15、round16 a16不存在、round17 a17不存在、round18 K3457 a18不存在→一般下界a≥19 computational（symmetry reductionとsolver exactness依存、DRAT未外部検証）、部分spread型a≥20計算的を主張。一般a=20..23の存在・非存在、既知catalog外の新cover生成、2-cover/fixedY0解決は未決。"
 evidence: |
   **(1) シード付き自由CP-SATがa=24を発見**
@@ -341,6 +347,28 @@ evidence: |
   下界を達成。Strict combinatorial lower a≥15は不変、custom C++ exhaustive/
   CP-SAT status依存でDRAT/Lean/独立第二実装/formal proofなし。
   New2cover/Y0非存在は意味しない。
+  **(round29追記) Beyond-24既知実例の独立再監査**
+  Tracked a25/a28 hintを独立geometry/common.verify/1176 spreadsで再監査。
+  - **a25** (`a25_normalized_hint.json` P,N): 両側25本distinct pairwise-skew
+    lines、同一200点を各1回被覆、incidence hist{0:200,1:200}、disjoint・
+    signed L1=0、P-N bipartite50vertices200edges8-regular単一成分[50]、
+    common.verify ok・partial_spread true・indecomposable true。Genuine
+    valid partial-spread volume25 trade。Round5既知a25のSp正規化hintで
+    tracked round5 certificate trade T0/T1とgraph同型一致（T2でない）。
+    1176 tracked spreadsにもS0にも不含、各side skew candidate lines **0本**
+    （remaining200点すべて零候補）→延長不能のmaximal partial spreads。
+    K3527のS0含有仮説も当然満たさず、a25存在と矛盾しない。
+  - **a28** (`a28_trade.json` A,R): 両側28本distinct disjoint lines、同一208点
+    incidence hist{0:192,1:192,2:16}（load2点16）、support208/total incidences224、
+    signed L1=0、common.verify ok・**partial_spread false**・n2=16・indecomposable。
+    各side16本の同側交差pair（degree hist{1:24,2:4}）を持ち、quotient/wplane
+    両orderで同じ結果（line-order bugでない）。Genuine valid general
+    non-partial volume28 trade。Round7 first seedless CP-SAT FEASIBLE objective56
+    の既知実例、round8 copyはbyte-identical、新規でない。Min a=24と整合。
+  - 他の明示>24 hintなし。K3527はS0-contained partial-spread sides限定、
+    a25は延長不能partial spreads、a28は非partialなので定理範囲外。
+    Tracked `w37-beyond24-audit-round29-20261227`110KB audit.py/REPORT/README/
+    results summary+raw。
 ---
 
 
@@ -359,5 +387,7 @@ evidence: |
 INFEASIBLEで**a18不存在computational**、一般下界は**a≥19 computational**へ更新。
 round19 K3473がcompact a19全175負で**a19不存在conditional computational**、一般下界は**a≥20 conditional computational**へ更新。round21 K3476がa20 nonpartial compact350/350負→**nonpartial下界a≥21 conditional**、round22 K3478がa21 nonpartial compact630/630負→**nonpartial下界a≥22 conditional**、round23 K3480がa22 nonpartial1050/1050 resolved負→**nonpartial下界a≥23 conditional**へ前進したが、round23後半K3482がpartial-spread a20をexhaustive computationalに消去→一般下界a≥21 conditional。round24 K3483 a23 nonpartial1650全解決・K3484 partial a21/a22各16,807 tuples homogeneous exact found0消去→nonpartial下界a≥24・partial-spread下界a≥23・general a≥23 conditional。round25 K3517が最後のpartial-spread a23を単一fully-fixed exact backtracking全16,807 tuples（581.982秒、nodes16,191,092,792、D-leaves67,606,812、found0/capped0、control/regression/audit合格）で消去→**partial-spread下界a≥24、全trade a<24不存在、既知明示a24実例と合わせminimum trade volume exactly24 conditional computational**。Strict combinatorial下界a≥15は不変、custom C++ exhaustive/CP-SAT status依存、DRAT/Lean/第二独立実装/formal proofなし。新2cover/非対称2cover/固定Y0非存在は意味しない。
 
+
+**Round26–29最終検証状況**：partial-spread a20–a23全4 target各16,807 tuples（合計**67,228 tuples**）は、①構造の異なる別C++ enumeratorが全行完全独立再現（zero mismatches、Round26–27）、②各tuple exact direct-selection CNFをproof-logged CaDiCaL195→deletion-free DRAT→独立drat-trimで全件VERIFIED（RAT core0、Round27–29 K3524/K3528/K3531）の二系統で確認済み。A20 sound mixの8294+1890+6623やD-leaves増加も独立再現。DRATは符号化/WLOG/checkerにconditionalなmachine-checked UNSATでLean end-to-end formalizationではない。Rigorous理論側ではRound28 K3527がS0-contained tradeに7|a、Round29 K3530がFourier/exact modular rankでa28・a7/14/21を排除し、同restricted nonempty tradeは**a≥35**（存在未主張）。一般tradeの既知実例はa24 minimum、a25 partial-spread、a28 nonpartialで、K3527/K3530のS0-restricted仮説とは別。**Minimum trade volume exactly24 conditional computationalは不変**。Round29 K3529は固定軸spread clique全21既知、a25/a28既知実例の独立監査はK3390本文へ追記。
 詳細・検証・座標は [trades25 README](../experiments/w37-trades25-20261226/README.md)、
 [small-trades記録](../experiments/w37-small-trades-round7-20261226/REPORT.md)。

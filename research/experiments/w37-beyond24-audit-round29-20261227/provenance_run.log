@@ -1,0 +1,31 @@
+{
+ "hint_graph": {
+  "vertices": 50,
+  "edges": 200,
+  "degree_histogram": {
+   "8": 50
+  },
+  "color_preserving_automorphism_count_capped_10000": 50
+ },
+ "certificate_trade_isomorphism": [
+  {
+   "trade": 0,
+   "isomorphic_color_preserving": true,
+   "certificate_edges": 200,
+   "hint_edges": 200
+  },
+  {
+   "trade": 1,
+   "isomorphic_color_preserving": true,
+   "certificate_edges": 200,
+   "hint_edges": 200
+  },
+  {
+   "trade": 2,
+   "isomorphic_color_preserving": false,
+   "certificate_edges": 200,
+   "hint_edges": 200
+  }
+ ],
+ "note": "Graph isomorphism is a necessary consistency check for Sp-equivalence (Sp acts on lines preserving incidence), not a proof of a specific Sp transport. The tracked provenance is documented in K3390 and min_trade_cpsat.py."
+}

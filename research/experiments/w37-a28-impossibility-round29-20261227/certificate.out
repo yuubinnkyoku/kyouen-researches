@@ -1,0 +1,9 @@
+mu8 [(0, 3), (0, 4), (1, 0), (2, 1), (2, 6), (5, 1), (5, 6), (6, 0)]
+orthogonality D/I: {'0': 'inf', '1': 2, '2': 1, '3': 3, '4': 4, '5': 6, '6': 5, 'inf': 0}
+line lemma valid: 28 of 5040
+small S rank checks: 7872 all full
+size4 rank checks: 2880 I full 1440 D dep 1440
+Z by c: {'(1, 1)': [2, 3, 4, 5], '(1, 2)': [1, 2, 5, 6], '(1, 5)': [1, 2, 5, 6], '(1, 6)': [2, 3, 4, 5]}
+strip solutions: 0 configs 144060
+moment rank/nullity/forced: 168 126 89
+VERDICT: restricted a=28 S0-contained trade does not exist (a=7,14,21 also excluded by the same |B|<=3 Fourier rank step)

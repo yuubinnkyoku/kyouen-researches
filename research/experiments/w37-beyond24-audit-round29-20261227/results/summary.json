@@ -1,0 +1,1248 @@
+{
+ "task": "task-137 beyond24-audit-round29",
+ "verdict": {
+  "a25_normalized_hint": {
+   "valid_genuine_incidence_trade": true,
+   "volume_a": 25,
+   "type": "partial-spread / separable; both sides 25 skew lines, identical point-incidence {0:200,1:200}",
+   "violations": [],
+   "provenance": "normalized solver HINT only (arrays P,N, no status/objective); tracked K3390 and min_trade_cpsat.py identify it as round5 known a25 trade Sp-transported so line0 is in positive side; input hint for round7 seeded CP-SAT which found a=24; not a CP-SAT output, not a28 reduction",
+   "new_object": false,
+   "reason_not_new": "already-known K3315 round5 p5-difference a25 trade class; independent color-preserving bipartite graph isomorphism matches certificate trades T0 and T1 (not T2); Sp-image provenance documented in K3390, explicit Sp matrix not tracked and not reconstructed here",
+   "containment": "not in any of 1176 tracked spreads and not in S0(pack index8); stronger: each side has ZERO candidate completion lines (0 lines skew to all 25 side lines), so it admits no full-spread completion at all; K3527 restriction not met (and 7 does not divide25)",
+   "contradicts_known_min_a24": false,
+   "already_tracked": "K3315 (explicit round5 a25); K3390 (normalized hint provenance)"
+  },
+  "a28_trade": {
+   "valid_genuine_incidence_trade": true,
+   "volume_a": 28,
+   "type": "general non-partial / non-separable; each side 28 distinct lines, identical incidence {0:192,1:192,2:16}; 16 double points on each side",
+   "violations": [
+    "partial_spread predicate only: false on both A and R because each side has 16 points of point-load2 and 16 same-side intersecting pairs",
+    "no violation of disjointness, distinctness, size equality, or signed incidence equality; signed L1=0"
+   ],
+   "provenance": "seedless min_trade_cpsat run FEASIBLE objective56 (a=28) at 180.66s, solver dual bound24.0; JSON carries status/objective/bound and A,R; independently recorded in tracked README and K3390 as first CP-SAT run, non-partial counterexample",
+   "new_object": false,
+   "reason_not_new": "already tracked in K3390 as non-partial a28 counterexample showing general trades need not be partial spreads; its byte-identical copy is in w37-trade-below24-round8",
+   "containment": "not contained in any of 1176 tracked spreads; partial-spread completion candidate count not applicable because sides are non-partial; K3527 restricted partial-spread theorem not applicable",
+   "contradicts_known_min_a24": false,
+   "already_tracked": "K3390; w37-trades25 README Round7 and Round8 note"
+  }
+ },
+ "geometry": {
+  "quotient_import": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-quotient-exact-20261206\\quotient.py",
+  "quotient_module_sha256": "90395c686167ba2d1c4f98b01804b0b8e839da4229b8a49f97c136763ad61c4d",
+  "wplane_import": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-3ovoid-plane-20261205\\wplane.py",
+  "wplane_module_sha256": "1b853576d621eb184eade523bad82195e8a15bdea5ead425289b2c018861c4d6",
+  "n_points_quotient": 400,
+  "n_lines_quotient": 400,
+  "n_lines_wplane": 400,
+  "line_order_quotient_equals_wplane": true,
+  "all_lines_size8": true,
+  "all_lines_in_range": true,
+  "distinct_lines": 400,
+  "pairwise_line_intersection_hist": {
+   "0": 68600,
+   "1": 11200
+  },
+  "point_line_degrees_hist": {
+   "8": 400
+  },
+  "wplane_keys": [
+   "iso_lines",
+   "lines_through",
+   "n",
+   "perp",
+   "pts",
+   "q"
+  ],
+  "common_get_geom_lines_equal": true,
+  "common_verify_source_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+  "common_verify_source": "research/experiments/w37-trade24-census-round26-20261227/common.py"
+ },
+ "tracked_spreads": {
+  "path": "research/experiments/w37-spread-pack-round6-20261226/exactcover_all.json",
+  "sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9",
+  "count": 1176,
+  "all_verified": true,
+  "sha256_sorted_spreads_recorded": "be36bd1ca1eaa22c99d25d5ddd59a48642823866ac0ec816246a108fd4794cbc",
+  "enumeration_complete": true,
+  "pairwise_intersection_hist_recorded": null
+ },
+ "a25_normalized_hint": {
+  "source_path": "research/experiments/w37-trades25-20261226/output/a25_normalized_hint.json",
+  "source_sha256": "06551a8c2f2ff90b5e11d2cd0d7f5d31b220f9a3b737105a984dec0e1a29184f",
+  "source_original_keys": [
+   "N",
+   "P"
+  ],
+  "original_non_side_fields": {},
+  "alias_mapping": "P->P, N->N",
+  "P_len": 25,
+  "N_len": 25,
+  "P_distinct": true,
+  "N_distinct": true,
+  "P_range_ok": true,
+  "N_range_ok": true,
+  "disjoint": true,
+  "sizes_equal": true,
+  "hist_P": {
+   "0": 200,
+   "1": 200
+  },
+  "hist_N": {
+   "0": 200,
+   "1": 200
+  },
+  "signed_incidence_l1": 0,
+  "n_points_incidence_differs": 0,
+  "max_abs_point_load": 1,
+  "equal_incidence": true,
+  "support_size_P": 200,
+  "support_size_N": 200,
+  "same_support": true,
+  "sum_load_P": 200,
+  "sum_load_N": 200,
+  "partial_spread_P": true,
+  "partial_spread_N": true,
+  "P_internal_intersecting_pairs_count": 0,
+  "N_internal_intersecting_pairs_count": 0,
+  "P_internal_intersecting_pairs": [],
+  "N_internal_intersecting_pairs": [],
+  "P_internal_degree_hist": {
+   "0": 25
+  },
+  "N_internal_degree_hist": {
+   "0": 25
+  },
+  "partial_spread_violations": [
+   {
+    "side": "P",
+    "partial_spread": true,
+    "max_point_load": 1,
+    "points_with_load_ge_2": [],
+    "internal_intersecting_line_pair_count": 0,
+    "internal_intersecting_pairs": [],
+    "line_internal_degree_hist": {
+     "0": 25
+    }
+   },
+   {
+    "side": "N",
+    "partial_spread": true,
+    "max_point_load": 1,
+    "points_with_load_ge_2": [],
+    "internal_intersecting_line_pair_count": 0,
+    "internal_intersecting_pairs": [],
+    "line_internal_degree_hist": {
+     "0": 25
+    }
+   }
+  ],
+  "cross_intersecting_pair_count": 200,
+  "cross_degree_P_hist": {
+   "8": 25
+  },
+  "cross_degree_N_hist": {
+   "8": 25
+  },
+  "bipartite_simple_no_duplicate_edge": true,
+  "bipartite_edges_distinct_pairs": 200,
+  "bipartite_edges_with_multiplicity_points": 200,
+  "bipartite_degrees_P": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "bipartite_degrees_N": [
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ],
+  "bipartite_components": [
+   {
+    "P_vertices": 25,
+    "N_vertices": 25,
+    "total_vertices": 50,
+    "edges": 200
+   }
+  ],
+  "bipartite_component_sizes_total": [
+   50
+  ],
+  "genuine_equal_incidence_trade": true,
+  "indecomposable_as_bipartite_single_component": true,
+  "P_sha256_json": "931b11ffbc9e09b39e2d871b3e3c0f37e735bac0a1c97e83611bdbc2912d9690",
+  "N_sha256_json": "99be68fcd3e7be96e0bceef1ea27bf8920c00da3248a6ef8cd0c907dda0dd0c5",
+  "P_mask_hex": "80010080240008000a0002002010042000008040400000008020200000000100000000010080000040008000000000000001",
+  "N_mask_hex": "0000090402000000401001000004100800020000080000001000008000000000000000004000000400000221002084044080",
+  "P_contained_in_tracked_spreads": [],
+  "N_contained_in_tracked_spreads": [],
+  "P_contained_in_S0_index8": false,
+  "N_contained_in_S0_index8": false,
+  "P_completion_candidate_count": 0,
+  "N_completion_candidate_count": 0,
+  "P_completion_candidate_lines": [],
+  "N_completion_candidate_lines": [],
+  "P_completion_candidate_remaining_point_load_hist": {
+   "0": 200
+  },
+  "N_completion_candidate_remaining_point_load_hist": {
+   "0": 200
+  },
+  "P_remaining_points_with_zero_candidates": 200,
+  "N_remaining_points_with_zero_candidates": 200,
+  "P_remaining_points_covered_by_candidates": 0,
+  "N_remaining_points_covered_by_candidates": 0,
+  "P_remaining_points": 200,
+  "N_remaining_points": 200,
+  "common_verify_ok": true,
+  "common_verify_partial_spread": true,
+  "common_verify_indecomposable_label": true,
+  "common_verify_gamma_A_degrees_sorted": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "common_verify_gamma_R_degrees_sorted": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "P_lines": [
+   0,
+   63,
+   78,
+   103,
+   112,
+   152,
+   189,
+   197,
+   207,
+   238,
+   246,
+   255,
+   277,
+   282,
+   292,
+   301,
+   313,
+   329,
+   331,
+   347,
+   362,
+   365,
+   375,
+   384,
+   399
+  ],
+  "N_lines": [
+   7,
+   14,
+   18,
+   26,
+   31,
+   37,
+   48,
+   53,
+   57,
+   82,
+   110,
+   183,
+   204,
+   235,
+   257,
+   275,
+   284,
+   290,
+   312,
+   324,
+   334,
+   361,
+   370,
+   376,
+   379
+  ],
+  "raw_sha256": "06551a8c2f2ff90b5e11d2cd0d7f5d31b220f9a3b737105a984dec0e1a29184f"
+ },
+ "a28_trade": {
+  "source_path": "research/experiments/w37-trades25-20261226/output/a28_trade.json",
+  "source_sha256": "6f93031c504e9744a3af32179960950afc221a8825c76ebf17f2cc65af52a4d4",
+  "source_original_keys": [
+   "A",
+   "R",
+   "bound",
+   "objective",
+   "status"
+  ],
+  "original_non_side_fields": {
+   "status": "FEASIBLE",
+   "objective": 56,
+   "bound": 24.0
+  },
+  "alias_mapping": "A->P, R->N",
+  "P_len": 28,
+  "N_len": 28,
+  "P_distinct": true,
+  "N_distinct": true,
+  "P_range_ok": true,
+  "N_range_ok": true,
+  "disjoint": true,
+  "sizes_equal": true,
+  "hist_P": {
+   "0": 192,
+   "1": 192,
+   "2": 16
+  },
+  "hist_N": {
+   "0": 192,
+   "1": 192,
+   "2": 16
+  },
+  "signed_incidence_l1": 0,
+  "n_points_incidence_differs": 0,
+  "max_abs_point_load": 2,
+  "equal_incidence": true,
+  "support_size_P": 208,
+  "support_size_N": 208,
+  "same_support": true,
+  "sum_load_P": 224,
+  "sum_load_N": 224,
+  "partial_spread_P": false,
+  "partial_spread_N": false,
+  "P_internal_intersecting_pairs_count": 16,
+  "N_internal_intersecting_pairs_count": 16,
+  "P_internal_intersecting_pairs": [
+   [
+    0,
+    3,
+    0
+   ],
+   [
+    0,
+    45,
+    6
+   ],
+   [
+    3,
+    241,
+    74
+   ],
+   [
+    45,
+    241,
+    255
+   ],
+   [
+    78,
+    390,
+    258
+   ],
+   [
+    89,
+    119,
+    336
+   ],
+   [
+    98,
+    230,
+    348
+   ],
+   [
+    131,
+    336,
+    207
+   ],
+   [
+    144,
+    151,
+    79
+   ],
+   [
+    168,
+    286,
+    259
+   ],
+   [
+    190,
+    194,
+    27
+   ],
+   [
+    210,
+    341,
+    123
+   ],
+   [
+    215,
+    302,
+    181
+   ],
+   [
+    280,
+    321,
+    127
+   ],
+   [
+    292,
+    357,
+    357
+   ],
+   [
+    324,
+    345,
+    69
+   ]
+  ],
+  "N_internal_intersecting_pairs": [
+   [
+    5,
+    7,
+    0
+   ],
+   [
+    13,
+    192,
+    27
+   ],
+   [
+    21,
+    349,
+    357
+   ],
+   [
+    25,
+    209,
+    207
+   ],
+   [
+    32,
+    283,
+    181
+   ],
+   [
+    37,
+    332,
+    348
+   ],
+   [
+    46,
+    47,
+    6
+   ],
+   [
+    53,
+    150,
+    127
+   ],
+   [
+    80,
+    162,
+    123
+   ],
+   [
+    85,
+    279,
+    255
+   ],
+   [
+    116,
+    130,
+    79
+   ],
+   [
+    116,
+    303,
+    258
+   ],
+   [
+    130,
+    317,
+    259
+   ],
+   [
+    213,
+    227,
+    74
+   ],
+   [
+    303,
+    317,
+    69
+   ],
+   [
+    323,
+    353,
+    336
+   ]
+  ],
+  "P_internal_degree_hist": {
+   "1": 24,
+   "2": 4
+  },
+  "N_internal_degree_hist": {
+   "1": 24,
+   "2": 4
+  },
+  "partial_spread_violations": [
+   {
+    "side": "P",
+    "partial_spread": false,
+    "max_point_load": 2,
+    "points_with_load_ge_2": [
+     {
+      "point": 0,
+      "load": 2
+     },
+     {
+      "point": 6,
+      "load": 2
+     },
+     {
+      "point": 27,
+      "load": 2
+     },
+     {
+      "point": 69,
+      "load": 2
+     },
+     {
+      "point": 74,
+      "load": 2
+     },
+     {
+      "point": 79,
+      "load": 2
+     },
+     {
+      "point": 123,
+      "load": 2
+     },
+     {
+      "point": 127,
+      "load": 2
+     },
+     {
+      "point": 181,
+      "load": 2
+     },
+     {
+      "point": 207,
+      "load": 2
+     },
+     {
+      "point": 255,
+      "load": 2
+     },
+     {
+      "point": 258,
+      "load": 2
+     },
+     {
+      "point": 259,
+      "load": 2
+     },
+     {
+      "point": 336,
+      "load": 2
+     },
+     {
+      "point": 348,
+      "load": 2
+     },
+     {
+      "point": 357,
+      "load": 2
+     }
+    ],
+    "internal_intersecting_line_pair_count": 16,
+    "internal_intersecting_pairs": [
+     [
+      0,
+      3,
+      0
+     ],
+     [
+      0,
+      45,
+      6
+     ],
+     [
+      3,
+      241,
+      74
+     ],
+     [
+      45,
+      241,
+      255
+     ],
+     [
+      78,
+      390,
+      258
+     ],
+     [
+      89,
+      119,
+      336
+     ],
+     [
+      98,
+      230,
+      348
+     ],
+     [
+      131,
+      336,
+      207
+     ],
+     [
+      144,
+      151,
+      79
+     ],
+     [
+      168,
+      286,
+      259
+     ],
+     [
+      190,
+      194,
+      27
+     ],
+     [
+      210,
+      341,
+      123
+     ],
+     [
+      215,
+      302,
+      181
+     ],
+     [
+      280,
+      321,
+      127
+     ],
+     [
+      292,
+      357,
+      357
+     ],
+     [
+      324,
+      345,
+      69
+     ]
+    ],
+    "line_internal_degree_hist": {
+     "1": 24,
+     "2": 4
+    }
+   },
+   {
+    "side": "N",
+    "partial_spread": false,
+    "max_point_load": 2,
+    "points_with_load_ge_2": [
+     {
+      "point": 0,
+      "load": 2
+     },
+     {
+      "point": 6,
+      "load": 2
+     },
+     {
+      "point": 27,
+      "load": 2
+     },
+     {
+      "point": 69,
+      "load": 2
+     },
+     {
+      "point": 74,
+      "load": 2
+     },
+     {
+      "point": 79,
+      "load": 2
+     },
+     {
+      "point": 123,
+      "load": 2
+     },
+     {
+      "point": 127,
+      "load": 2
+     },
+     {
+      "point": 181,
+      "load": 2
+     },
+     {
+      "point": 207,
+      "load": 2
+     },
+     {
+      "point": 255,
+      "load": 2
+     },
+     {
+      "point": 258,
+      "load": 2
+     },
+     {
+      "point": 259,
+      "load": 2
+     },
+     {
+      "point": 336,
+      "load": 2
+     },
+     {
+      "point": 348,
+      "load": 2
+     },
+     {
+      "point": 357,
+      "load": 2
+     }
+    ],
+    "internal_intersecting_line_pair_count": 16,
+    "internal_intersecting_pairs": [
+     [
+      5,
+      7,
+      0
+     ],
+     [
+      13,
+      192,
+      27
+     ],
+     [
+      21,
+      349,
+      357
+     ],
+     [
+      25,
+      209,
+      207
+     ],
+     [
+      32,
+      283,
+      181
+     ],
+     [
+      37,
+      332,
+      348
+     ],
+     [
+      46,
+      47,
+      6
+     ],
+     [
+      53,
+      150,
+      127
+     ],
+     [
+      80,
+      162,
+      123
+     ],
+     [
+      85,
+      279,
+      255
+     ],
+     [
+      116,
+      130,
+      79
+     ],
+     [
+      116,
+      303,
+      258
+     ],
+     [
+      130,
+      317,
+      259
+     ],
+     [
+      213,
+      227,
+      74
+     ],
+     [
+      303,
+      317,
+      69
+     ],
+     [
+      323,
+      353,
+      336
+     ]
+    ],
+    "line_internal_degree_hist": {
+     "1": 24,
+     "2": 4
+    }
+   }
+  ],
+  "cross_intersecting_pair_count": 256,
+  "cross_degree_P_hist": {
+   "9": 24,
+   "10": 4
+  },
+  "cross_degree_N_hist": {
+   "9": 24,
+   "10": 4
+  },
+  "bipartite_simple_no_duplicate_edge": true,
+  "bipartite_edges_distinct_pairs": 256,
+  "bipartite_edges_with_multiplicity_points": 256,
+  "bipartite_degrees_P": [
+   10,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "bipartite_degrees_N": [
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   10,
+   10,
+   9,
+   9,
+   9,
+   9
+  ],
+  "bipartite_components": [
+   {
+    "P_vertices": 28,
+    "N_vertices": 28,
+    "total_vertices": 56,
+    "edges": 256
+   }
+  ],
+  "bipartite_component_sizes_total": [
+   56
+  ],
+  "genuine_equal_incidence_trade": true,
+  "indecomposable_as_bipartite_single_component": true,
+  "P_sha256_json": "223a6c5db2becce6178b7f4e984d794bb051fcde83b5ed89de8ebcc1325b31f6",
+  "N_sha256_json": "f52a5f3efd7f8c37cda4a609c83195ea4113717ad39b20cfeeef9251ec5dbe8f",
+  "P_mask_hex": "0040000000200221001200004010410000000002004000840004400001000081000800800004020040000000200000000009",
+  "N_mask_hex": "0000000000022000100820008000088000000000000800220001000000040040000400100000002100000020c021022020a0",
+  "P_contained_in_tracked_spreads": [],
+  "N_contained_in_tracked_spreads": [],
+  "P_contained_in_S0_index8": false,
+  "N_contained_in_S0_index8": false,
+  "P_completion_candidate_count": null,
+  "N_completion_candidate_count": null,
+  "P_completion_candidate_lines": null,
+  "N_completion_candidate_lines": null,
+  "common_verify_ok": true,
+  "common_verify_partial_spread": false,
+  "common_verify_indecomposable_label": true,
+  "common_verify_gamma_A_degrees_sorted": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "common_verify_gamma_R_degrees_sorted": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   2
+  ],
+  "P_lines": [
+   0,
+   3,
+   45,
+   78,
+   89,
+   98,
+   119,
+   131,
+   144,
+   151,
+   168,
+   190,
+   194,
+   210,
+   215,
+   230,
+   241,
+   280,
+   286,
+   292,
+   302,
+   321,
+   324,
+   336,
+   341,
+   345,
+   357,
+   390
+  ],
+  "N_lines": [
+   5,
+   7,
+   13,
+   21,
+   25,
+   32,
+   37,
+   46,
+   47,
+   53,
+   80,
+   85,
+   116,
+   130,
+   150,
+   162,
+   192,
+   209,
+   213,
+   227,
+   279,
+   283,
+   303,
+   317,
+   323,
+   332,
+   349,
+   353
+  ],
+  "raw_sha256": "6f93031c504e9744a3af32179960950afc221a8825c76ebf17f2cc65af52a4d4"
+ },
+ "a25_bipartite_graph_isomorphism": {
+  "hint_graph": {
+   "vertices": 50,
+   "edges": 200,
+   "degree_histogram": {
+    "8": 50
+   },
+   "color_preserving_automorphism_count_capped_10000": 50
+  },
+  "certificate_trade_isomorphism": [
+   {
+    "trade": 0,
+    "isomorphic_color_preserving": true,
+    "certificate_edges": 200,
+    "hint_edges": 200
+   },
+   {
+    "trade": 1,
+    "isomorphic_color_preserving": true,
+    "certificate_edges": 200,
+    "hint_edges": 200
+   },
+   {
+    "trade": 2,
+    "isomorphic_color_preserving": false,
+    "certificate_edges": 200,
+    "hint_edges": 200
+   }
+  ],
+  "note": "Graph isomorphism is a necessary consistency check for Sp-equivalence (Sp acts on lines preserving incidence), not a proof of a specific Sp transport. The tracked provenance is documented in K3390 and min_trade_cpsat.py."
+ },
+ "a25_hint_vs_p5_certificate_trades": [
+  {
+   "trade": 0,
+   "exact_P_match": false,
+   "exact_N_match": false,
+   "exact_P_match_swapped": false,
+   "exact_N_match_swapped": false,
+   "raw_intersection_P_with_certP": 1,
+   "raw_intersection_P_with_certN": 4,
+   "certificate_P_sha256": "3aa187ea28ddc6b9a454d8bf83073b685670a5e1c19d78473d58f64e5dd30203",
+   "independent_certificate_P_list_sha256": "3aa187ea28ddc6b9a454d8bf83073b685670a5e1c19d78473d58f64e5dd30203",
+   "certificate_N_sha256": "e1d44aac28a36399b8e10c9a2e0cdcf0e059ebd5b8e1c455ad45866a9a44c20a",
+   "independent_certificate_N_list_sha256": "e1d44aac28a36399b8e10c9a2e0cdcf0e059ebd5b8e1c455ad45866a9a44c20a"
+  },
+  {
+   "trade": 1,
+   "exact_P_match": false,
+   "exact_N_match": false,
+   "exact_P_match_swapped": false,
+   "exact_N_match_swapped": false,
+   "raw_intersection_P_with_certP": 1,
+   "raw_intersection_P_with_certN": 2,
+   "certificate_P_sha256": "c77b36d46900fbb8ca864805189a672decc3c435348e0b814669df516b316b40",
+   "independent_certificate_P_list_sha256": "c77b36d46900fbb8ca864805189a672decc3c435348e0b814669df516b316b40",
+   "certificate_N_sha256": "4ac478419a30aab55212051a96f3c3a503053d9143cd8ae8dc88cf9eac737806",
+   "independent_certificate_N_list_sha256": "4ac478419a30aab55212051a96f3c3a503053d9143cd8ae8dc88cf9eac737806"
+  },
+  {
+   "trade": 2,
+   "exact_P_match": false,
+   "exact_N_match": false,
+   "exact_P_match_swapped": false,
+   "exact_N_match_swapped": false,
+   "raw_intersection_P_with_certP": 1,
+   "raw_intersection_P_with_certN": 2,
+   "certificate_P_sha256": "59b0dc8788d1841593e69038747dcfb41f23b0c12222bfade932d8e426604db8",
+   "independent_certificate_P_list_sha256": "59b0dc8788d1841593e69038747dcfb41f23b0c12222bfade932d8e426604db8",
+   "certificate_N_sha256": "1004bcbe3ec9fb23e09300d843754bdbc5228b4df05159b238f294eb775a9758",
+   "independent_certificate_N_list_sha256": "1004bcbe3ec9fb23e09300d843754bdbc5228b4df05159b238f294eb775a9758"
+  }
+ ],
+ "other_tracked_beyond24_hints_search": {
+  "method": "git ls-files under research/experiments/w37-* for a25..a30 trade/hint names; git grep a25/a28/a26/a27/a29/a30 trade/hint mentions in w37 experiments, round26+ K items and round28 reports",
+  "explicit_beyond24_side_arrays_found_in_w37_trades25_outputs": [
+   "a25_normalized_hint.json",
+   "a28_trade.json"
+  ],
+  "other_files": [
+   {
+    "path": "research/experiments/w37-trade-below24-round8-20261226/a28_trade.json",
+    "sha256": "6f93031c504e9744a3af32179960950afc221a8825c76ebf17f2cc65af52a4d4",
+    "same_as_a28": true,
+    "note": "read-only duplicate copy"
+   },
+   {
+    "path": "research/experiments/w37-trade-below24-round8-20261226/a24_hint.json",
+    "sha256": "ae5910e087fa483bbad741f1a49f9eecfe9984f78b6f9243420747df752fb2b2",
+    "note": "a24, not >24"
+   }
+  ],
+  "conclusion": "No other explicit tracked incidence-trade certificate/hint with volume >24 (a=26,27,29,30,...) was found beyond the already-known a25 normalized hint and a28 nonpartial witness. Titles/notes about a25/a28 are not additional objects; output min_trade_cpsat_seeded*.json have a=24."
+ },
+ "provenance_sources": {
+  "w37_trades25_README": {
+   "path": "research/experiments/w37-trades25-20261226/README.md",
+   "sha256": "a6b4b315a8d69eb8e8a2037d9117d98f38a8cfd2116e4e2d32b4437c1df2612c",
+   "lines": "8-38 p5 a25 derivation; 57-76 round7 seeded CP-SAT a28 then a25 hint -> a24; 84-95 round8 second a24"
+  },
+  "min_trade_cpsat": {
+   "path": "research/experiments/w37-trades25-20261226/min_trade_cpsat.py",
+   "sha256": "33ee5a28b8923af7ce620e357edfccd3ef48649990332482c5c38a9c896bf3ac",
+   "lines": "4-7 docstring known a25 trade normalized by random symplectic transvections; 29 default --hint a25_normalized_hint.json"
+  },
+  "K3390": {
+   "path": "research/knowledge/items/K3390-explicit-trade-a24-and-general-lower-bound14.md",
+   "sha256": "95c5c2250afa5d6bf13dac98f10ffc9943a1580bb17bd76bc183a6b250ffbb6b",
+   "lines": "45-66 provenance: a25 normalized by Sp line0; a28 CP-SAT first run; 111-118 hint ledger"
+  },
+  "K3315": {
+   "path": "research/knowledge/items/K3315-explicit-indecomposable-trades-size25.md",
+   "sha256": "c489e061e9f3e86db5b851dcd552f33a0427335a818c3b2fb14e0f90269875a7"
+  },
+  "round28_extendable_moments_REPORT": {
+   "path": "research/experiments/w37-extendable-moments-round28-20261227/REPORT.md",
+   "sha256": "2646b2ca65719a4c27ca5ad20a0dbcff5e8cf2d181fdee62eb40eba57345656d",
+   "lines": "94-99 independent containment audit a25 partial both, containment[], a28 partial_spread false containment[]; scope limited"
+  },
+  "round28_extendable_moments_certificate": {
+   "path": "research/experiments/w37-extendable-moments-round28-20261227/certificate.json",
+   "sha256": "a76374f52db8e5e609a2e3c56cd43b7d03a8b540167b7abc2b2d21905c0d502d"
+  },
+  "w37_trade_below24_round8_REPORT": {
+   "path": "research/experiments/w37-trade-below24-round8-20261226/REPORT.md",
+   "sha256": "864870de7f9859477da4e6265f44e49b2df1d54807ad7b182674ba359546a46e",
+   "lines": "65-68 a28 nonpartial example already known"
+  },
+  "w37_trades25_git_commit_adding_a25_hint": "856f769bc5 (2026-12-26 15:10:20 +0900 round7); a25 file first added there per git log -p"
+ },
+ "scripts": {
+  "audit.py": "3fc4656d1f90fcb2502b19dfac7662e0ed699e1ea5ac20fdbb12467556738ad0",
+  "provenance.py": "4454fc9f7dc5010cbab812545c995b74e4353082ea822ca76dfb3f431c2a8e3f"
+ }
+}

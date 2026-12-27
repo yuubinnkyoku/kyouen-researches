@@ -21,6 +21,10 @@ relations:
 - type: related
   target: K3527
   note: "Round28別成果: S0-contained extendable tradesの7|a rigorous restricted theorem。DRAT機械検証とは独立"
+- type: related
+  target: K3531
+  note: "Round29 a20全16807追加→4target67,228 tuples DRAT closure。K3528はa21/a22部分"
+
 artifacts:
 - path: research/experiments/w37-drat-a21-round28-20261227/README.md
   role: source

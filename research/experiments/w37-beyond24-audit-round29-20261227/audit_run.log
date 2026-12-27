@@ -1,0 +1,56 @@
+geometry OK: quotient==wplane order, 400 lines, pairwise intersection {0: 68600, 1: 11200}
+spreads OK: 1176 verified full spreads
+=== a25_normalized_hint (P->P, N->N) raw_keys=['N', 'P']
+  P_len: 25
+  N_len: 25
+  disjoint: True
+  hist_P: {'0': 200, '1': 200}
+  hist_N: {'0': 200, '1': 200}
+  signed_incidence_l1: 0
+  equal_incidence: True
+  partial_spread_P: True
+  partial_spread_N: True
+  genuine_equal_incidence_trade: True
+  P_internal_intersecting_pairs_count: 0
+  N_internal_intersecting_pairs_count: 0
+  bipartite_edges_distinct_pairs: 200
+  bipartite_edges_with_multiplicity_points: 200
+  bipartite_degrees_P: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  bipartite_degrees_N: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+  bipartite_component_sizes_total: [50]
+  common_verify_ok: None
+  P_contained_in_tracked_spreads: []
+  N_contained_in_tracked_spreads: []
+  P_completion_candidate_count: 0
+  N_completion_candidate_count: 0
+  source_sha256: 06551a8c2f2ff90b5e11d2cd0d7f5d31b220f9a3b737105a984dec0e1a29184f
+  common.verify summary: {'a': 25, 'sizes': [25, 25], 'distinct_each': True, 'disjoint': True, 'equal_incidence': True, 'incidence_hist': {'0': 200, '1': 200}, 'partial_spread': True, 'ok': True, 'n2': 0, 'gamma_A_degrees_sorted': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'gamma_R_degrees_sorted': [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], 'gamma_A_matching': True, 'gamma_R_matching': True, 'double_point_lines_ok': True, 'bipartite_edges': 200, 'component_sizes': [[25, 25]], 'indecomposable': True, 'a16_structure': None}
+  common.verify.P/A retained and equal to canonical raw: True True
+=== a28_trade (A->P, R->N) raw_keys=['A', 'R', 'bound', 'objective', 'status']
+  P_len: 28
+  N_len: 28
+  disjoint: True
+  hist_P: {'0': 192, '1': 192, '2': 16}
+  hist_N: {'0': 192, '1': 192, '2': 16}
+  signed_incidence_l1: 0
+  equal_incidence: True
+  partial_spread_P: False
+  partial_spread_N: False
+  genuine_equal_incidence_trade: True
+  P_internal_intersecting_pairs_count: 16
+  N_internal_intersecting_pairs_count: 16
+  bipartite_edges_distinct_pairs: 256
+  bipartite_edges_with_multiplicity_points: 256
+  bipartite_degrees_P: [10, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9]
+  bipartite_degrees_N: [9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 9, 9, 9, 9, 9, 9, 9, 9, 10, 10, 9, 9, 9, 9]
+  bipartite_component_sizes_total: [56]
+  common_verify_ok: None
+  P_contained_in_tracked_spreads: []
+  N_contained_in_tracked_spreads: []
+  P_completion_candidate_count: None
+  N_completion_candidate_count: None
+  source_sha256: 6f93031c504e9744a3af32179960950afc221a8825c76ebf17f2cc65af52a4d4
+  common.verify summary: {'a': 28, 'sizes': [28, 28], 'distinct_each': True, 'disjoint': True, 'equal_incidence': True, 'incidence_hist': {'0': 192, '1': 192, '2': 16}, 'partial_spread': False, 'ok': True, 'n2': 16, 'gamma_A_degrees_sorted': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2], 'gamma_R_degrees_sorted': [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2], 'gamma_A_matching': False, 'gamma_R_matching': False, 'double_point_lines_ok': True, 'bipartite_edges': 256, 'component_sizes': [[28, 28]], 'indecomposable': True, 'a16_structure': None}
+  common.verify.P/A retained and equal to canonical raw: True True
+hint vs tracked p5 certificate trades: [{'trade': 0, 'exact_P_match': False, 'exact_N_match': False, 'exact_P_match_swapped': False, 'exact_N_match_swapped': False, 'raw_intersection_P_with_certP': 1, 'raw_intersection_P_with_certN': 4, 'certificate_P_sha256': '3aa187ea28ddc6b9a454d8bf83073b685670a5e1c19d78473d58f64e5dd30203', 'independent_certificate_P_list_sha256': '3aa187ea28ddc6b9a454d8bf83073b685670a5e1c19d78473d58f64e5dd30203', 'certificate_N_sha256': 'e1d44aac28a36399b8e10c9a2e0cdcf0e059ebd5b8e1c455ad45866a9a44c20a', 'independent_certificate_N_list_sha256': 'e1d44aac28a36399b8e10c9a2e0cdcf0e059ebd5b8e1c455ad45866a9a44c20a'}, {'trade': 1, 'exact_P_match': False, 'exact_N_match': False, 'exact_P_match_swapped': False, 'exact_N_match_swapped': False, 'raw_intersection_P_with_certP': 1, 'raw_intersection_P_with_certN': 2, 'certificate_P_sha256': 'c77b36d46900fbb8ca864805189a672decc3c435348e0b814669df516b316b40', 'independent_certificate_P_list_sha256': 'c77b36d46900fbb8ca864805189a672decc3c435348e0b814669df516b316b40', 'certificate_N_sha256': '4ac478419a30aab55212051a96f3c3a503053d9143cd8ae8dc88cf9eac737806', 'independent_certificate_N_list_sha256': '4ac478419a30aab55212051a96f3c3a503053d9143cd8ae8dc88cf9eac737806'}, {'trade': 2, 'exact_P_match': False, 'exact_N_match': False, 'exact_P_match_swapped': False, 'exact_N_match_swapped': False, 'raw_intersection_P_with_certP': 1, 'raw_intersection_P_with_certN': 2, 'certificate_P_sha256': '59b0dc8788d1841593e69038747dcfb41f23b0c12222bfade932d8e426604db8', 'independent_certificate_P_list_sha256': '59b0dc8788d1841593e69038747dcfb41f23b0c12222bfade932d8e426604db8', 'certificate_N_sha256': '1004bcbe3ec9fb23e09300d843754bdbc5228b4df05159b238f294eb775a9758', 'independent_certificate_N_list_sha256': '1004bcbe3ec9fb23e09300d843754bdbc5228b4df05159b238f294eb775a9758'}]
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\beyond24-audit-round29\results\audit_results.json

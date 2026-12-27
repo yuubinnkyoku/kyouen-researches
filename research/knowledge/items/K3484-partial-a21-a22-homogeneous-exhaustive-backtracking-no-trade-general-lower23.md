@@ -19,6 +19,10 @@ relations:
 - type: related
   target: K3481
   note: "同じround24のB-minus84次元未踏代数方向・Y0別探索とは独立。trade下界a≥23は新2cover非存在を意味しない"
+- type: related
+  target: K3531
+  note: "Round29 K3531がa20–a23全67,228 tuplesのDRAT machine verification closureを記録"
+
 artifacts:
 - path: research/experiments/w37-partial-general-round24-20261227/results_summary_a21.json
   role: certificate

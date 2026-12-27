@@ -1,0 +1,542 @@
+{
+ "artifact_sha256": null,
+ "field": {
+  "D_preserved_by_orthogonality": true,
+  "D_slopes": [
+   "1",
+   "2",
+   "5",
+   "6"
+  ],
+  "I_slopes": [
+   "0",
+   "3",
+   "4",
+   "inf"
+  ],
+  "model": "F49=F7[w]/(w^2-3)",
+  "mu8": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "orthogonality_on_directions": {
+   "0": "inf",
+   "1": 2,
+   "2": 1,
+   "3": 3,
+   "4": 4,
+   "5": 6,
+   "6": 5,
+   "inf": 0
+  },
+  "trace": "Tr(a,b)=2a"
+ },
+ "line_lemma": {
+  "permutations_tested": 5040,
+  "valid_all_affine_slope_D": true,
+  "valid_count": 28,
+  "valid_permutations": [
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   [
+    0,
+    2,
+    4,
+    6,
+    1,
+    3,
+    5
+   ],
+   [
+    0,
+    5,
+    3,
+    1,
+    6,
+    4,
+    2
+   ],
+   [
+    0,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+   ],
+   [
+    1,
+    0,
+    6,
+    5,
+    4,
+    3,
+    2
+   ],
+   [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    0
+   ],
+   [
+    1,
+    3,
+    5,
+    0,
+    2,
+    4,
+    6
+   ],
+   [
+    1,
+    6,
+    4,
+    2,
+    0,
+    5,
+    3
+   ],
+   [
+    2,
+    0,
+    5,
+    3,
+    1,
+    6,
+    4
+   ],
+   [
+    2,
+    1,
+    0,
+    6,
+    5,
+    4,
+    3
+   ],
+   [
+    2,
+    3,
+    4,
+    5,
+    6,
+    0,
+    1
+   ],
+   [
+    2,
+    4,
+    6,
+    1,
+    3,
+    5,
+    0
+   ],
+   [
+    3,
+    1,
+    6,
+    4,
+    2,
+    0,
+    5
+   ],
+   [
+    3,
+    2,
+    1,
+    0,
+    6,
+    5,
+    4
+   ],
+   [
+    3,
+    4,
+    5,
+    6,
+    0,
+    1,
+    2
+   ],
+   [
+    3,
+    5,
+    0,
+    2,
+    4,
+    6,
+    1
+   ],
+   [
+    4,
+    2,
+    0,
+    5,
+    3,
+    1,
+    6
+   ],
+   [
+    4,
+    3,
+    2,
+    1,
+    0,
+    6,
+    5
+   ],
+   [
+    4,
+    5,
+    6,
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    6,
+    1,
+    3,
+    5,
+    0,
+    2
+   ],
+   [
+    5,
+    0,
+    2,
+    4,
+    6,
+    1,
+    3
+   ],
+   [
+    5,
+    3,
+    1,
+    6,
+    4,
+    2,
+    0
+   ],
+   [
+    5,
+    4,
+    3,
+    2,
+    1,
+    0,
+    6
+   ],
+   [
+    5,
+    6,
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   [
+    6,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   [
+    6,
+    1,
+    3,
+    5,
+    0,
+    2,
+    4
+   ],
+   [
+    6,
+    4,
+    2,
+    0,
+    5,
+    3,
+    1
+   ],
+   [
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+   ]
+  ]
+ },
+ "moment_linear_relaxation": {
+  "M_1c_zero_all_c": true,
+  "M_7c_zero_all_c": true,
+  "equations": "(j,rho=1..7) coefficients of u^rho in sum_i(a_i+b_i u)^j - p_j(T) mod (u^8-1), j=1..48",
+  "forced_zero_count": 89,
+  "note": "linear relaxation alone does NOT contradict a=28; it is superseded by the Fourier/geometry proof",
+  "nullity": 126,
+  "rank": 168,
+  "variables": "M_{r,c}=sum_i a_i^r b_i^c, r=0..48, c mod 6"
+ },
+ "rank_lemmas": {
+  "primes": [
+   29,
+   43,
+   71,
+   113
+  ],
+  "size4_by_character_direction": {
+   "matrices_checked": 2880,
+   "monotone_bound_used": true,
+   "rank4_cases_c_direction_in_D": 1440,
+   "rank5_cases_c_direction_in_I": 1440
+  },
+  "small_S_independent": {
+   "all_full_rank": true,
+   "claim": "for every c in F49*, every S subset F7* with |S|<=3: functions 1 and u->zeta^{Tr(c s u)} on mu8 are linearly independent",
+   "matrices_checked": 7872
+  }
+ },
+ "strip_obstruction": {
+  "Z_by_character": {
+   "(1, 1)": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "(1, 2)": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "(1, 5)": [
+    1,
+    2,
+    5,
+    6
+   ],
+   "(1, 6)": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "Z_sizes": {
+   "(1, 1)": 4,
+   "(1, 2)": 4,
+   "(1, 5)": 4,
+   "(1, 6)": 4
+  },
+  "exhaustive_configs_tested": 144060,
+  "no_B_with_sum_s_and_sum_s2_zero": true,
+  "power_sum_rows": [
+   {
+    "B": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "sum_s": 3,
+    "sum_s2": 2
+   },
+   {
+    "B": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "sum_s": 4,
+    "sum_s2": 4
+   },
+   {
+    "B": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "sum_s": 5,
+    "sum_s2": 1
+   },
+   {
+    "B": [
+     1,
+     2,
+     4,
+     5
+    ],
+    "sum_s": 5,
+    "sum_s2": 4
+   },
+   {
+    "B": [
+     1,
+     2,
+     4,
+     6
+    ],
+    "sum_s": 6,
+    "sum_s2": 1
+   },
+   {
+    "B": [
+     1,
+     2,
+     5,
+     6
+    ],
+    "sum_s": 0,
+    "sum_s2": 3
+   },
+   {
+    "B": [
+     1,
+     3,
+     4,
+     5
+    ],
+    "sum_s": 6,
+    "sum_s2": 2
+   },
+   {
+    "B": [
+     1,
+     3,
+     4,
+     6
+    ],
+    "sum_s": 0,
+    "sum_s2": 6
+   },
+   {
+    "B": [
+     1,
+     3,
+     5,
+     6
+    ],
+    "sum_s": 1,
+    "sum_s2": 1
+   },
+   {
+    "B": [
+     1,
+     4,
+     5,
+     6
+    ],
+    "sum_s": 2,
+    "sum_s2": 1
+   },
+   {
+    "B": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "sum_s": 0,
+    "sum_s2": 5
+   },
+   {
+    "B": [
+     2,
+     3,
+     4,
+     6
+    ],
+    "sum_s": 1,
+    "sum_s2": 2
+   },
+   {
+    "B": [
+     2,
+     3,
+     5,
+     6
+    ],
+    "sum_s": 2,
+    "sum_s2": 4
+   },
+   {
+    "B": [
+     2,
+     4,
+     5,
+     6
+    ],
+    "sum_s": 3,
+    "sum_s2": 4
+   },
+   {
+    "B": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "sum_s": 4,
+    "sum_s2": 2
+   }
+  ],
+  "strip_solutions": []
+ },
+ "verdict": "restricted a=28 S0-contained trade does not exist (a=7,14,21 also excluded by the same |B|<=3 Fourier rank step)"
+}
