@@ -172,3 +172,22 @@ relaunched 18:31:18Z (single instance verified via /proc
 cmdline, maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on
 810161 + 822332 cold. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch.
+
+Takeover2 addendum (2150z lane, 2026-12-27, 22:05Z): orphan
+takeover2 - last battery publish ck25 65b861ff 19:22:13Z (~2h40m
+silence vs the ~120 min orphan bar); runner r9 died with the
+1730z session sandbox; in-flight 810161 (30M battery third A/B,
+no done marker) resume-safe cold. Published ground truth 41/62
+done, 41 LOSS(2), WIN 0. Kit re-bridged 231/231 git blob SHA-1
+exact from main; engine pins unchanged (jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce / keys-26781
+62aad7b4). k18cal TAKEOVER2 bracket PASS 22:03:36Z (gate pp1/pp2
+node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean). Fixed audit 41/41 PASS 0 FAIL
+(audit-takeover2-2150z.log). Runner r10 next (single instance
+via /proc cmdline check, maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid detached) on 810161 + 50900 cold. Measurement ownership
+moves to the 2150z sandbox lineage; a foreign publish on this
+kit triggers yield per the first-claim precedent. 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch.
