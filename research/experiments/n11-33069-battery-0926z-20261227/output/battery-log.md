@@ -98,3 +98,25 @@
   runner r4 at maxpar 2 - 4 node processes on 2 cores, within
   the lane 4-parallel guideline; per-key wall time roughly
   doubles, node counts unaffected).
+- 10:09:55Z 943251 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,204,375 4/4 result=2, third A/B
+  pair-identical 9,542,817 / ttHits 5,150,281 / ttOv 5,348,524
+  clean result=2; legal 92=92 PASS). Not dual. 10th key,
+  cold-start.
+- 10:15:21Z 923735 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,191,813 4/4 result=2, third A/B
+  pair-identical 7,087,110 / ttHits 3,919,900 / ttOv 2,894,647
+  clean result=2; legal 98=98 PASS). Not dual. 11th key,
+  cold-start. 11/62 LOSS(2), WIN 0. 901428 + 945215 in flight.
+- 10:18:25Z 901428 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,633,963 4/4 result=2, third A/B
+  pair-identical 4,165,543 / ttHits 2,343,567 / ttOv 365,817
+  clean result=2; legal 98=98 PASS). Not dual. 12th key,
+  cold-start. 12/62 LOSS(2), WIN 0. 945215 + 945224 in
+  flight.
+- 10:26:39Z 945224 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,600,547 4/4 result=2, third A/B
+  pair-identical 4,128,764 / ttHits 2,341,763 / ttOv 352,050
+  clean result=2; legal 109=109 PASS). Not dual. 13th key,
+  cold-start. 13/62 LOSS(2), WIN 0. 945215 + 945227 in
+  flight.
