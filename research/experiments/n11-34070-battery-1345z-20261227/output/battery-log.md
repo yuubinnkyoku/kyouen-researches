@@ -218,3 +218,17 @@
   @60M resolved by the supp60 addendum 4f1ae2d9, gate 60M
   battery c1-c4 in flight), WIN 0; fixed audit 18/18 PASS
   0 FAIL. 936578 in flight (runner r4).
+- ~21:08-21:11Z ENV RESET (8th wave) recovery: container
+  re-provisioning killed runner r4 mid-flight (936578 partial,
+  no raws) and the gate60 battery for 947460 (c1 @60M ~15 min
+  in, lost; the 8 stale c1-c4 header lines from the first
+  ENOENT launch were truncated locally pre-reset and never
+  published - main gate-947460.txt is clean, 8 replay rows
+  pp1-pp4 @15M + b1-b4 @30M). Kit rebuilt from main: 12 core
+  files + 18 keys x 4 raws bridged (length-verified 84/84,
+  engine pins verified, fixed audit 18/18 PASS 0 FAIL;
+  third-947460.txt includes the published supp60 A60/B60 @60M
+  rows). Runner r5 maxpar 1 relaunched 21:27:39Z (936578 cold
+  re-measurement in flight) + gate60 battery restarted
+  (c1-c4 @60M, skip-grep resume, 21:27:39Z). Published tally
+  stays 18/62, 17 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.

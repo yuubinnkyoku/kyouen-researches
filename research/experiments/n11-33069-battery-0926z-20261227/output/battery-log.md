@@ -266,3 +266,16 @@
   3,117,009 clean result=2 - gate/third verdict concordant;
   legal 114=114 PASS). 27/62 done, 27 LOSS(2), WIN 0; fixed
   audit 27/27 PASS 0 FAIL. Next pair launching (runner r7).
+- ~21:08-21:11Z ENV RESET (8th wave) recovery: the sandbox
+  container was re-provisioned (boot 21:07:47Z; tool switch
+  ~21:11Z) and killed runner r7 mid-flight. Lost unpublished:
+  939307 (fully measured LOSS(2) @15M standard clean pre-reset
+  at 21:10:16Z - gate 1,634,971 4/4 result=2, third 1,853,087
+  / ttHits 1,084,640 / ttOv 730 pair-identical, legal 99=99 -
+  raws lost before the ck18 push), 940025 + 804486 (partial,
+  no raws). Kit rebuilt from main: 12 core files + 27 keys x 4
+  raws bridged (length-verified 120/120, engine pins sha256
+  845856175d.../08ea958ff59c... verified, fixed audit 27/27
+  PASS 0 FAIL). Runner r8 maxpar 2 relaunched 21:27:39Z;
+  939307 + 940025 cold re-measurement in flight. Published
+  tally stays 27/62, 27 LOSS(2), WIN 0.
