@@ -27,6 +27,9 @@ relations:
 - type: related
   target: K3567
   note: "Boolean lift bounded phase-hint models literal known1428 andY0 both known; Y0 isO1 seed; no new orbit model found"
+- type: related
+  target: K3569
+  note: "Round37 explicit outer M4 swaps O1↔O2,O3↔O5,O4↔O6; known six-orbit union is PGSp-invariant and equals three PGSp orbits sizes17,287,200,17,287,200,69,148,800. No new PSp orbit from outer twist; outside six still open"
 artifacts:
 - path: research/experiments/w37-full-known-orbit-round36-20261227/root_census_summary.json
   role: certificate

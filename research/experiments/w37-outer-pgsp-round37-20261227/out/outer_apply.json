@@ -1,0 +1,157 @@
+{
+ "task": "task-175 outer PGSp twist on six round36 PSp orbits",
+ "g_matrix_M4": [
+  [
+   4,
+   0,
+   6,
+   1
+  ],
+  [
+   4,
+   4,
+   0,
+   0
+  ],
+  [
+   4,
+   4,
+   6,
+   1
+  ],
+  [
+   5,
+   1,
+   6,
+   0
+  ]
+ ],
+ "det": 2,
+ "symp_scalar_c": 3,
+ "c_is_square": false,
+ "outer_coset": true,
+ "g2_symp_scalar": 2,
+ "g_projectively_order": 14,
+ "g2_projectively_order": 7,
+ "g2_in_PSp": true,
+ "line_perm_sha256": "b63e5b3f66062877aa239d2dbf9b58d87257ed677b78e99fcb21d587f206a40a",
+ "tracked_y0_matches_round36": true,
+ "seed_images": {
+  "O1_Y0": {
+   "seed_desc": "Y0 tracked dual_q7_m2",
+   "seed_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181",
+   "image_hex": "c1042186008289c0808c2085089280a2204434110428840c8a05012182806111282206414121203808c0182a4211230a1214",
+   "image_u64_file": "start_gO1_Y0.u64",
+   "overlap_y0": 4,
+   "is_valid_2cover_loads2": true,
+   "target_row": -1,
+   "target_orbit_flags": []
+  },
+  "O2_lit1": {
+   "seed_desc": "literal known10080 index 1",
+   "seed_hex": "0204606a0a180110c090c88844042414c60428201418a088308084a4a0a08840244524318020412c180984902830a0ca6084",
+   "image_hex": "842220312412090908298410a202422a21012880899018250890062222201a2801848c034028291104826044a44511212260",
+   "image_u64_file": "start_gO2_lit1.u64",
+   "overlap_y0": 12,
+   "is_valid_2cover_loads2": true,
+   "target_row": -1,
+   "target_orbit_flags": []
+  },
+  "O3_lit7": {
+   "seed_desc": "literal known10080 index 7",
+   "seed_hex": "020a422318028820a01c2c016002426140683001601884511044144482a0184050980951048080b0a121501490a43050e028",
+   "image_hex": "24212094540230082510a88430082449209082a0180c9109028810d0182810a40184b0290052082509241051106132112182",
+   "image_u64_file": "start_gO3_lit7.u64",
+   "overlap_y0": 25,
+   "is_valid_2cover_loads2": true,
+   "target_row": -1,
+   "target_orbit_flags": []
+  },
+  "O4_K3550A1": {
+   "seed_desc": "K3550 candidate[0]",
+   "seed_hex": "02105219141204111112182610028233009288020a908621181014300a30182805140543220201380605241680c820d16024",
+   "image_hex": "445028341404120b8090450050d00c0c41440190e0301019042c034410480a24218884a02180582501221049222491018590",
+   "image_u64_file": "start_gO4_K3550A1.u64",
+   "overlap_y0": 24,
+   "is_valid_2cover_loads2": true,
+   "target_row": -1,
+   "target_orbit_flags": []
+  },
+  "O5_lit34": {
+   "seed_desc": "literal known10080 index 34",
+   "seed_hex": "021680890492400a4884848240c2290141412082e010504d0046060143128400630805318100c1900191a092091428614844",
+   "image_hex": "04892180306802430b01018450421249014820a0988481094201a82211050c0601818843400d00b21022243114491802c418",
+   "image_u64_file": "start_gO5_lit34.u64",
+   "overlap_y0": 22,
+   "is_valid_2cover_loads2": true,
+   "target_row": -1,
+   "target_orbit_flags": []
+  },
+  "O6_lit12": {
+   "seed_desc": "literal known10080 index 12",
+   "seed_hex": "020d14461406402225844441824406c08e0144140625120a10340524849088424504a18582012c090c030b02002108084011",
+   "image_hex": "4208660124224202630051092084c051402138022119200924804a488221148101924120846014512401611124861208a224",
+   "image_u64_file": "start_gO6_lit12.u64",
+   "overlap_y0": 27,
+   "is_valid_2cover_loads2": true,
+   "target_row": -1,
+   "target_orbit_flags": []
+  }
+ },
+ "overlap_image_rows_vs_seed_cols": {
+  "O1_Y0": {
+   "O1_Y0": 4,
+   "O2_lit1": 28,
+   "O3_lit7": 28,
+   "O4_K3550A1": 20,
+   "O5_lit34": 26,
+   "O6_lit12": 28
+  },
+  "O2_lit1": {
+   "O1_Y0": 12,
+   "O2_lit1": 21,
+   "O3_lit7": 31,
+   "O4_K3550A1": 41,
+   "O5_lit34": 33,
+   "O6_lit12": 22
+  },
+  "O3_lit7": {
+   "O1_Y0": 25,
+   "O2_lit1": 27,
+   "O3_lit7": 29,
+   "O4_K3550A1": 34,
+   "O5_lit34": 19,
+   "O6_lit12": 23
+  },
+  "O4_K3550A1": {
+   "O1_Y0": 24,
+   "O2_lit1": 25,
+   "O3_lit7": 28,
+   "O4_K3550A1": 16,
+   "O5_lit34": 33,
+   "O6_lit12": 27
+  },
+  "O5_lit34": {
+   "O1_Y0": 22,
+   "O2_lit1": 20,
+   "O3_lit7": 27,
+   "O4_K3550A1": 26,
+   "O5_lit34": 25,
+   "O6_lit12": 22
+  },
+  "O6_lit12": {
+   "O1_Y0": 27,
+   "O2_lit1": 28,
+   "O3_lit7": 40,
+   "O4_K3550A1": 30,
+   "O5_lit34": 30,
+   "O6_lit12": 26
+  }
+ },
+ "g2_Y0": {
+  "g2_Y0_hex": "12809440b20106050521882221081815841042a0094252202188028a2506005402465084084840d4242202c1250a18282160",
+  "overlap_with_Y0": 33,
+  "overlap_with_gY0": 4
+ },
+ "elapsed_s": 1.889
+}
