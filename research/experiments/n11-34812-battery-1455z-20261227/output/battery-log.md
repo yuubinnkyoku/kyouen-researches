@@ -60,3 +60,11 @@
   (r1 gate pp1-pp3 was unpublished). 6/62 done, 6 LOSS(2),
   WIN 0; fixed audit 6/6 PASS 0 FAIL; 555813 + 648719 in
   flight (runner r2).
+- 16:24:39Z KEY_DONE 648719: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,928,891 4/4 result=2; third A/B
+  pair-identical 9,363,841 / ttHits 4,733,587 clean; legal
+  115=115. Non-dual. 7/62 done, 7 LOSS(2), WIN 0; fixed
+  audit 7/7 PASS 0 FAIL; 555813 (30M battery: gate pp1-pp4
+  INDET 0 @15M budget-exact 15,000,000 x4 -> BATTERY30M b1-b4
+  started, first 30M-battery key of this kit) + 748301 in
+  flight (runner r2).
