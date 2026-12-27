@@ -56,3 +56,18 @@
   from this battery's dual wave. 4/62 done, 58 unmeasured,
   STOP_AT_WIN active; runner r1 on non-dual keys (890309,
   888708 launched 07:51Z).
+- 11:24:01Z orphan takeover (1130z lane): last battery publish ck2
+  3a82ec31 07:52:41Z, ~3h30m silence vs the ~120 min orphan bar
+  (12741/23766/20117/26781/29762/33069 takeover precedents);
+  runner r1 dead with the 0600z session sandbox, in-flight
+  890309 + 888708 resume-safe cold (no done markers published);
+  published ground truth 4/62 done, 4 LOSS(2), WIN 0; bridge
+  37/37 blob-sha1-exact (16 kit files + 21 published
+  raw/log/battery-log files); engine pins unchanged (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce);
+  k18cal TAKEOVER bracket PASS 11:24:01Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOv 66,792 clean); fixed audit 4/4 PASS
+  0 FAIL; runner r2 relaunch next (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached); measurement ownership moves
+  to the 1130z sandbox lineage, foreign publish triggers yield.
