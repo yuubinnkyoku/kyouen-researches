@@ -1,0 +1,111 @@
+{
+  "kit": "pm-exact-universal-0745z-20261227",
+  "batteries": [
+    {
+      "name": "P0a-engine-cross",
+      "pts": 7281,
+      "bad": 0
+    },
+    {
+      "name": "P0b-vtoken-cross",
+      "pts": 3224,
+      "bad": 0
+    },
+    {
+      "name": "P0c-cpm-identity",
+      "pts": 6726,
+      "bad": 0,
+      "exception_points_checked": 29
+    },
+    {
+      "name": "P1-bchild-row-complete",
+      "pts": 44800,
+      "bad": 0,
+      "families": 1230
+    },
+    {
+      "name": "P1-bchild-far-forbidden",
+      "pts": 25268,
+      "bad": 0
+    },
+    {
+      "name": "P3-row-s-equals-PM",
+      "pts": 44800,
+      "bad": 0,
+      "spots_s19_20": 20
+    },
+    {
+      "name": "P4-rho-far-avoidance",
+      "pts": 25268,
+      "bad": 0
+    },
+    {
+      "name": "P5-uniform-formula-even",
+      "pts": 14390,
+      "bad": 0
+    },
+    {
+      "name": "P6-sigma-avoid1-observation",
+      "pts": 15087,
+      "bad": 0,
+      "rho_far_census": {
+        "0": 14390
+      },
+      "sigma_census": {
+        "0": 15078,
+        "2": 9
+      },
+      "note": "observation (unproved); equivalent to rho(u)=0 for u>=s+1"
+    },
+    {
+      "name": "P7-remaining-class-chain",
+      "pts": 5920,
+      "bad": 0,
+      "remaining_families": 159
+    },
+    {
+      "name": "P2-mex-fact",
+      "pts": 8,
+      "bad": 0
+    },
+    {
+      "name": "T1-parity-swapped-far-condition",
+      "pts": 5874,
+      "violations": 5869,
+      "required": ">0",
+      "ok": true
+    },
+    {
+      "name": "T2-cpm-no-exception-claim",
+      "pts": 19,
+      "violations": 19,
+      "required": ">0",
+      "ok": true
+    },
+    {
+      "name": "T3-wrong-PM-boundary",
+      "pts": 10409,
+      "violations": 10197,
+      "required": ">0",
+      "ok": true
+    },
+    {
+      "name": "T4-bchild-all-ones-removed",
+      "pts": 7850,
+      "violations": 3366,
+      "required": ">0",
+      "ok": true
+    },
+    {
+      "name": "T5-uniform-with-tau",
+      "pts": 3372,
+      "violations": 3367,
+      "required": ">0",
+      "ok": true
+    }
+  ],
+  "all_pass": true,
+  "families_scanned": 1230,
+  "remaining_class_families": 159,
+  "generated_at": "2026-12-27T07:45Z-fast-lane"
+}
