@@ -1,0 +1,11 @@
+{"event":"START","tag":"e2_g42_hint1428_blk_s204","args":{"tag":"e2_g42_hint1428_blk_s204","variant":"e2_weight","solver":"glucose42","seed":204,"maxtime":70.0,"perm":1,"shuffle":1,"rndphase":1,"block":"1428","hint":"known1428:0","card":"mtotalizer","max_models":0},"variant":"e2_weight","nvars":12800,"nclauses":56050,"gate_info":{"nvars_before_card":8400,"clauses_before_card":29600,"stats":{"xor":20800,"clauses_total":29600,"aux_XOR":5200,"and":8400,"aux_AND":2800,"unit_e2_eq1":400}},"weight":{"encoding":"7","bound":100,"nvars_after":12800,"clauses_added":26450,"aux_added":4400},"build_seconds":0.091,"blocked":1428}
+tune_FAIL set_rnd_seed AttributeError("'Solver' object has no attribute 'set_rnd_seed'")
+tune_FAIL set_rnd_pol AttributeError("'Solver' object has no attribute 'set_rnd_pol'")
+tune_FAIL set_rnd_init_act AttributeError("'Solver' object has no attribute 'set_rnd_init_act'")
+tune_FAIL set_rnd_freq AttributeError("'Solver' object has no attribute 'set_rnd_freq'")
+glucose_tuned seed 204
+hint_phases from known1428:0; gate+x assigned=8400 card/other random
+set_phases(hint) ok
+built+configured elapsed=0.65 incremental=True
+INTERRUPT_OR_NONE idx=0 solve_elapsed=69.367 total=70.014
+DONE {"tag":"e2_g42_hint1428_blk_s204","status":"interrupted_or_unknown","nmodels":0,"total_elapsed":70.024,"solve_time_sum":69.367,"nvars":12800,"nclauses":57478,"blocked_pre":1428,"args":{"tag":"e2_g42_hint1428_blk_s204","variant":"e2_weight","solver":"glucose42","seed":204,"maxtime":70.0,"perm":1,"shuffle":1,"rndphase":1,"block":"1428","hint":"known1428:0","card":"mtotalizer","max_models":0}}

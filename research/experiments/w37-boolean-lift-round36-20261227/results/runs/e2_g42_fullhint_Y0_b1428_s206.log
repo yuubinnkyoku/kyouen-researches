@@ -1,0 +1,14 @@
+{"event":"START","tag":"e2_g42_fullhint_Y0_b1428_s206","args":{"tag":"e2_g42_fullhint_Y0_b1428_s206","variant":"e2_weight","solver":"glucose42","seed":206,"maxtime":65.0,"perm":1,"shuffle":1,"rndphase":1,"block":"1428","hint":"Y0","card":"mtotalizer","max_models":0},"variant":"e2_weight","nvars":12800,"nclauses":56050,"gate_info":{"nvars_before_card":8400,"clauses_before_card":29600,"stats":{"xor":20800,"clauses_total":29600,"aux_XOR":5200,"and":8400,"aux_AND":2800,"unit_e2_eq1":400}},"weight":{"encoding":"7","bound":100,"nvars_after":12800,"clauses_added":26450,"aux_added":4400},"build_seconds":0.096,"blocked":1428}
+tune_FAIL set_rnd_seed AttributeError("'Solver' object has no attribute 'set_rnd_seed'")
+tune_FAIL set_rnd_pol AttributeError("'Solver' object has no attribute 'set_rnd_pol'")
+tune_FAIL set_rnd_init_act AttributeError("'Solver' object has no attribute 'set_rnd_init_act'")
+tune_FAIL set_rnd_freq AttributeError("'Solver' object has no attribute 'set_rnd_freq'")
+glucose_tuned seed 206
+hint_aux_solve sat=True elapsed=0.223
+hint_phases from Y0; complete assigned=12800/12800
+set_phases(hint) ok
+built+configured elapsed=1.24 incremental=True
+MODEL idx=0 valid=True label=Y0_type ovY0=100 in1428=False in10080=False inOrbit39000=False solve_elapsed=0.055 total=1.312 hex=0x308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181
+blocked model 0, continuing incremental
+INTERRUPT_OR_NONE idx=1 solve_elapsed=64.165 total=65.493
+DONE {"tag":"e2_g42_fullhint_Y0_b1428_s206","status":"interrupted_or_unknown","nmodels":1,"total_elapsed":65.504,"solve_time_sum":64.22,"nvars":12800,"nclauses":57478,"blocked_pre":1428,"args":{"tag":"e2_g42_fullhint_Y0_b1428_s206","variant":"e2_weight","solver":"glucose42","seed":206,"maxtime":65.0,"perm":1,"shuffle":1,"rndphase":1,"block":"1428","hint":"Y0","card":"mtotalizer","max_models":0}}

@@ -1,0 +1,10 @@
+{"event":"START","tag":"full_g42_s101","args":{"tag":"full_g42_s101","variant":"full","solver":"glucose42","seed":101,"maxtime":110.0,"perm":1,"shuffle":1,"rndphase":1,"block":"none","card":"mtotalizer","max_models":0},"variant":"full","nvars":20800,"nclauses":84450,"gate_info":{"nvars_before_card":16400,"clauses_before_card":58000,"stats":{"xor":35200,"clauses_total":58000,"aux_XOR":8800,"and":21600,"aux_AND":7200,"unit_e1_eq0":400,"unit_e2_eq1":400,"unit_e4_eq0":400}},"weight":{"encoding":"7","bound":100,"nvars_after":20800,"clauses_added":26450,"aux_added":4400},"build_seconds":0.213,"blocked":0}
+tune_FAIL set_rnd_seed AttributeError("'Solver' object has no attribute 'set_rnd_seed'")
+tune_FAIL set_rnd_pol AttributeError("'Solver' object has no attribute 'set_rnd_pol'")
+tune_FAIL set_rnd_init_act AttributeError("'Solver' object has no attribute 'set_rnd_init_act'")
+tune_FAIL set_rnd_freq AttributeError("'Solver' object has no attribute 'set_rnd_freq'")
+glucose_tuned seed 101
+set_phases ok
+built+configured elapsed=0.82 incremental=True
+INTERRUPT_OR_NONE idx=0 solve_elapsed=109.271 total=110.093
+DONE {"tag":"full_g42_s101","status":"interrupted_or_unknown","nmodels":0,"total_elapsed":110.111,"solve_time_sum":109.271,"nvars":20800,"nclauses":84450,"blocked_pre":0,"args":{"tag":"full_g42_s101","variant":"full","solver":"glucose42","seed":101,"maxtime":110.0,"perm":1,"shuffle":1,"rndphase":1,"block":"none","card":"mtotalizer","max_models":0}}

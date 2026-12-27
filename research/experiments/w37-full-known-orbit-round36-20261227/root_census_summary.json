@@ -1,0 +1,133 @@
+{
+ "scope": "five PSp(4,7) transvection generators from K3554; complete BFS closure of known 2-covers modulo PSp action",
+ "psp_order": 138297600,
+ "orbits": [
+  {
+   "id": "O1",
+   "seed": "Y0",
+   "size": 8643600,
+   "stabilizer_order_psp": 16,
+   "raw_sha256": "5c9233bd266daa16ad274270235cc7f4d09070ccf8c4d1cea0f7c1b4aa7d4719",
+   "target_rows_found": 7298,
+   "membership_by_group": {
+    "literal_known10080": 1512,
+    "orbit39000_distinct": 5781,
+    "K3550_three": 0,
+    "K3558_thirty": 4,
+    "K3561_eightyone": 0,
+    "start_Y0": 1
+   }
+  },
+  {
+   "id": "O2",
+   "seed": "literal_row1",
+   "size": 8643600,
+   "stabilizer_order_psp": 16,
+   "raw_sha256": "2bf067ed713f330b006fb18a5ea4377dd4b9372d92bb4d1aa287108874ec406d",
+   "target_rows_found": 7424,
+   "membership_by_group": {
+    "literal_known10080": 1512,
+    "orbit39000_distinct": 5906,
+    "K3550_three": 0,
+    "K3558_thirty": 6,
+    "K3561_eightyone": 0,
+    "start_Y0": 0
+   }
+  },
+  {
+   "id": "O3",
+   "seed": "literal_row7",
+   "size": 8643600,
+   "stabilizer_order_psp": 16,
+   "raw_sha256": "6a8f97b6e3acdd90ee61bea31c2b8acb53e88eec170ee751dce2963491b19899",
+   "target_rows_found": 7332,
+   "membership_by_group": {
+    "literal_known10080": 1512,
+    "orbit39000_distinct": 5820,
+    "K3550_three": 0,
+    "K3558_thirty": 0,
+    "K3561_eightyone": 0,
+    "start_Y0": 0
+   }
+  },
+  {
+   "id": "O4",
+   "seed": "K3550_A1_row49076",
+   "size": 34574400,
+   "stabilizer_order_psp": 4,
+   "raw_sha256": "5b4a6cc0cb5255b168d57a84689b0385f1157df7bc8fe5987d2b29ed54743598",
+   "target_rows_found": 9877,
+   "membership_by_group": {
+    "literal_known10080": 2016,
+    "orbit39000_distinct": 7810,
+    "K3550_three": 2,
+    "K3558_thirty": 10,
+    "K3561_eightyone": 39,
+    "start_Y0": 0
+   }
+  },
+  {
+   "id": "O5",
+   "seed": "literal_row34_HB",
+   "size": 8643600,
+   "stabilizer_order_psp": 16,
+   "raw_sha256": "bd7281acebce18f9b19bd0c577ff4dce594b0e1cb10c378c1d259504865dc3d2",
+   "target_rows_found": 7345,
+   "membership_by_group": {
+    "literal_known10080": 1512,
+    "orbit39000_distinct": 5833,
+    "K3550_three": 0,
+    "K3558_thirty": 0,
+    "K3561_eightyone": 0,
+    "start_Y0": 0
+   }
+  },
+  {
+   "id": "O6",
+   "seed": "literal_row12",
+   "size": 34574400,
+   "stabilizer_order_psp": 4,
+   "raw_sha256": "a0772cf8dd2f275560eda6771f4b463e33a73ea6541d68dd269f0c4fc6204000",
+   "target_rows_found": 9915,
+   "membership_by_group": {
+    "literal_known10080": 2016,
+    "orbit39000_distinct": 7846,
+    "K3550_three": 1,
+    "K3558_thirty": 10,
+    "K3561_eightyone": 42,
+    "start_Y0": 0
+   }
+  }
+ ],
+ "orbit_sizes_sum": 103723200,
+ "pairwise_target_flag_intersections_all_zero": true,
+ "pairwise_intersections": {
+  "O1\u2229O2": 0,
+  "O1\u2229O3": 0,
+  "O1\u2229O4": 0,
+  "O1\u2229O5": 0,
+  "O1\u2229O6": 0,
+  "O2\u2229O3": 0,
+  "O2\u2229O4": 0,
+  "O2\u2229O5": 0,
+  "O2\u2229O6": 0,
+  "O3\u2229O4": 0,
+  "O3\u2229O5": 0,
+  "O3\u2229O6": 0,
+  "O4\u2229O5": 0,
+  "O4\u2229O6": 0,
+  "O5\u2229O6": 0
+ },
+ "union_target_rows_found": 49191,
+ "total_target_rows": 49191,
+ "union_missing_rows": 0,
+ "union_membership_by_group": {
+  "literal_known10080": 10080,
+  "orbit39000_distinct": 38996,
+  "K3550_three": 3,
+  "K3558_thirty": 30,
+  "K3561_eightyone": 81,
+  "start_Y0": 1
+ },
+ "raw_outputs_sha256_not_retained_after_hash": "orbit_masks_56.bin each 56*size bytes, deleted after SHA256 and membership; see REPORT"
+}

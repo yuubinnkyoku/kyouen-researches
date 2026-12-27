@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3550
   note: "K3550 A1-A3 fingerprints distinct from sampled known literals/orbit39000 values, but all are known-orbit transports by spwalk; fingerprint distinguishes sampled sets not orbit membership"
+- type: related
+  target: K3566
+  note: "Round36 known union comprises six disjoint PSp orbits total103,723,200 covers; fingerprints of sampled/known covers inject sampled sets only, known membership positive incl O4/O6 larger orbits"
 artifacts:
 - path: research/experiments/w37-f7-module-round34-20261227/results/dual_fingerprints.json
   role: certificate

@@ -1,0 +1,41 @@
+{
+ "verified": true,
+ "script": "verify_low36.py",
+ "clean_room_geometry": "tracked wplane.build(7)",
+ "scan_exact_match_tracked_round34": {
+  "scan_hist.tsv": "0a05120d9674856b99ee1802a6144c456b4830da1d451c467ae3b99bcd0a9161",
+  "scan_OO_top.tsv": "d0c0898b4c72c6bbe0015b1f080bd761aa95da26da81a811c1abc7d04d06c722",
+  "scan_OK_top.tsv": "e517a7e83e73a53204818f5a37ae1dc80caee52d041d6baae56c6e5c4b10f79f"
+ },
+ "by_overlap": {
+  "c48": {
+   "records": 117360,
+   "status": {
+    "INFEASIBLE": 117262,
+    "OPTIMAL": 98
+   },
+   "rawOO": 77572,
+   "rawOK": 39931,
+   "dropped_OK_both_literal": 143,
+   "additional_occurrences": 120,
+   "unique_additional": 120,
+   "literal_occurrences": 3,
+   "outside_unique": 117,
+   "outside_occurrences": 117,
+   "outside_profile_counts": {
+    "H_A": 97,
+    "Y0_type": 20
+   },
+   "all_outside_non_B_fixed": true,
+   "spwalk_hits": 117,
+   "spwalk_misses": 0,
+   "duplicates": {},
+   "max_elapsed_s": 0.352
+  }
+ },
+ "total_solved": 117360,
+ "total_additional_occurrences": 120,
+ "total_outside_occurrences": 117,
+ "total_outside_unique": 117,
+ "total_spwalk_hits": 117
+}

@@ -1,0 +1,344 @@
+{
+ "local_exhaustive_assignments": 256,
+ "truth_table": [
+  {
+   "d": 0,
+   "e1": 0,
+   "e2": 0,
+   "e4": 0,
+   "assignments": 1,
+   "C(d,1)%2": 0,
+   "C(d,2)%2": 0,
+   "C(d,4)%2": 0,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 1,
+   "e1": 1,
+   "e2": 0,
+   "e4": 0,
+   "assignments": 8,
+   "C(d,1)%2": 1,
+   "C(d,2)%2": 0,
+   "C(d,4)%2": 0,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 2,
+   "e1": 0,
+   "e2": 1,
+   "e4": 0,
+   "assignments": 28,
+   "C(d,1)%2": 0,
+   "C(d,2)%2": 1,
+   "C(d,4)%2": 0,
+   "satisfies_e1=0_e2=1_e4=0": true
+  },
+  {
+   "d": 3,
+   "e1": 1,
+   "e2": 1,
+   "e4": 0,
+   "assignments": 56,
+   "C(d,1)%2": 1,
+   "C(d,2)%2": 1,
+   "C(d,4)%2": 0,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 4,
+   "e1": 0,
+   "e2": 0,
+   "e4": 1,
+   "assignments": 70,
+   "C(d,1)%2": 0,
+   "C(d,2)%2": 0,
+   "C(d,4)%2": 1,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 5,
+   "e1": 1,
+   "e2": 0,
+   "e4": 1,
+   "assignments": 56,
+   "C(d,1)%2": 1,
+   "C(d,2)%2": 0,
+   "C(d,4)%2": 1,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 6,
+   "e1": 0,
+   "e2": 1,
+   "e4": 1,
+   "assignments": 28,
+   "C(d,1)%2": 0,
+   "C(d,2)%2": 1,
+   "C(d,4)%2": 1,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 7,
+   "e1": 1,
+   "e2": 1,
+   "e4": 1,
+   "assignments": 8,
+   "C(d,1)%2": 1,
+   "C(d,2)%2": 1,
+   "C(d,4)%2": 1,
+   "satisfies_e1=0_e2=1_e4=0": false
+  },
+  {
+   "d": 8,
+   "e1": 0,
+   "e2": 0,
+   "e4": 0,
+   "assignments": 1,
+   "C(d,1)%2": 0,
+   "C(d,2)%2": 0,
+   "C(d,4)%2": 0,
+   "satisfies_e1=0_e2=1_e4=0": false
+  }
+ ],
+ "tuple_to_degrees": {
+  "(0, 0, 0)": [
+   0,
+   8
+  ],
+  "(0, 0, 1)": [
+   4
+  ],
+  "(0, 1, 0)": [
+   2
+  ],
+  "(0, 1, 1)": [
+   6
+  ],
+  "(1, 0, 0)": [
+   1
+  ],
+  "(1, 0, 1)": [
+   5
+  ],
+  "(1, 1, 0)": [
+   3
+  ],
+  "(1, 1, 1)": [
+   7
+  ]
+ },
+ "logical_redundancy": {
+  "none": {
+   "allowed_degrees": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "exact_with_weight100": false
+  },
+  "e1=0": {
+   "allowed_degrees": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [
+    0,
+    4,
+    6,
+    8
+   ],
+   "exact_with_weight100": false
+  },
+  "e2=1": {
+   "allowed_degrees": [
+    2,
+    3,
+    6,
+    7
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [],
+   "exact_with_weight100": true
+  },
+  "e4=0": {
+   "allowed_degrees": [
+    0,
+    1,
+    2,
+    3,
+    8
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [
+    0,
+    1,
+    3,
+    8
+   ],
+   "exact_with_weight100": false
+  },
+  "e1=0&e2=1": {
+   "allowed_degrees": [
+    2,
+    6
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [],
+   "exact_with_weight100": true
+  },
+  "e1=0&e4=0": {
+   "allowed_degrees": [
+    0,
+    2,
+    8
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [
+    0,
+    8
+   ],
+   "exact_with_weight100": false
+  },
+  "e2=1&e4=0": {
+   "allowed_degrees": [
+    2,
+    3
+   ],
+   "exact_without_weight": false,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [],
+   "exact_with_weight100": true
+  },
+  "e1=0&e2=1&e4=0": {
+   "allowed_degrees": [
+    2
+   ],
+   "exact_without_weight": true,
+   "sum800_reachable_with_weight": true,
+   "non2_patterns_at_sum800": [],
+   "exact_with_weight100": true
+  }
+ },
+ "identity_sum_p_d_p_equals_8_weight": "sum_p d_p = 8*|x| for every x (each line has 8 points)",
+ "known_cover_fingerprints": {
+  "known1428": {
+   "count": 1428,
+   "distinct": 1428,
+   "bitcounts": {
+    "100": 1428
+   },
+   "e_tuple_histogram": {
+    "(((0, 1, 0), 400),)": 1428
+   },
+   "total_e_violations": 0
+  },
+  "known10080": {
+   "count": 10080,
+   "distinct": 10080,
+   "bitcounts": {
+    "100": 10080
+   },
+   "e_tuple_histogram": {
+    "(((0, 1, 0), 400),)": 10080
+   },
+   "total_e_violations": 0
+  },
+  "Y0": {
+   "count": 1,
+   "distinct": 1,
+   "bitcounts": {
+    "100": 1
+   },
+   "e_tuple_histogram": {
+    "(((0, 1, 0), 400),)": 1
+   },
+   "total_e_violations": 0
+  },
+  "membership": {
+   "known1428_subset_known10080": 1428,
+   "Y0_in_known1428": false,
+   "Y0_in_known10080": false,
+   "Y0_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181"
+  }
+ },
+ "witness_non_covers": {
+  "zero_selection": {
+   "bitcount": 0,
+   "point_degrees": {
+    "0": 400
+   },
+   "e_tuple_histogram": {
+    "(0, 0, 0)": 400
+   }
+  },
+  "single_line": {
+   "bitcount": 1,
+   "point_degrees": {
+    "1": 8,
+    "0": 392
+   },
+   "e_tuple_histogram": {
+    "(1, 0, 0)": 8,
+    "(0, 0, 0)": 392
+   }
+  },
+  "known1428_0_without_line0": {
+   "bitcount": 99,
+   "point_degrees": {
+    "1": 8,
+    "2": 392
+   },
+   "e_tuple_histogram": {
+    "(1, 0, 0)": 8,
+    "(0, 1, 0)": 392
+   },
+   "num_e_violations": 8
+  },
+  "known1428_0_plus_one_line": {
+   "bitcount": 101,
+   "point_degrees": {
+    "3": 8,
+    "2": 392
+   },
+   "e_tuple_histogram": {
+    "(1, 1, 0)": 8,
+    "(0, 1, 0)": 392
+   },
+   "num_e_violations": 8
+  }
+ },
+ "geometry": {
+  "lines": 400,
+  "points": 400,
+  "incidence_ones": 3200,
+  "N_equals_tracked": true
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "rank_N_mod2": 225,
+ "rank_NT_mod2": 225,
+ "ker_N_mod2_dim": 175,
+ "e1_equation": "N x = 0 over F2; linear, rank225, nullity175",
+ "e2_degree": "quadratic Boolean ANF (C(d,2) mod2); restricted to ker e1, equals d/2 mod2",
+ "e4_degree": "quartic Boolean ANF (C(d,4) mod2)",
+ "all_quartic_monomials_per_point": 70,
+ "all_quadratic_monomials_per_point": 28,
+ "recurrence_aux_gates_full_per_point": {
+  "AND": 18,
+  "XOR": 22,
+  "check": "7+13+11+9=40 aux vars/point (e1,e2,e3,e4 partial chains)"
+ },
+ "encoding_stats": {
+  "full": {
+   "nvars": 20800,
+   "nclauses": 84450,
+   "before_card": {
+    "nvars_before_card": 16400,
+    "clauses_before_card": 58000,
+    "stats": {
+     "xor": 35200,
+     "clauses_total": 58000,
+     "aux_XOR": 8800,
+     "and": 21600,
+     "aux_AND": 7200,
+     "unit_e1_eq0": 400,
+     "unit_e2_eq1": 400,
+     "unit_e4_eq0": 400
+    }
+   },
+   "weight": {
+    "encoding": "7",
+    "bound": 100,
+    "nvars_after": 20800,
+    "clauses_added": 26450,
+    "aux_added": 4400
+   }
+  },
+  "full_no_weight": {
+   "nvars": 16400,
+   "nclauses": 58000,
+   "before_card": {
+    "nvars_before_card": 16400,
+    "clauses_before_card": 58000,
+    "stats": {
+     "xor": 35200,
+     "clauses_total": 58000,
+     "aux_XOR": 8800,
+     "and": 21600,
+     "aux_AND": 7200,
+     "unit_e1_eq0": 400,
+     "unit_e2_eq1": 400,
+     "unit_e4_eq0": 400
+    }
+   },
+   "weight": null
+  },
+  "e2_weight": {
+   "nvars": 12800,
+   "nclauses": 56050,
+   "before_card": {
+    "nvars_before_card": 8400,
+    "clauses_before_card": 29600,
+    "stats": {
+     "xor": 20800,
+     "clauses_total": 29600,
+     "aux_XOR": 5200,
+     "and": 8400,
+     "aux_AND": 2800,
+     "unit_e2_eq1": 400
+    }
+   },
+   "weight": {
+    "encoding": "7",
+    "bound": 100,
+    "nvars_after": 12800,
+    "clauses_added": 26450,
+    "aux_added": 4400
+   }
+  },
+  "e2_e4_weight": {
+   "nvars": 20800,
+   "nclauses": 84050,
+   "before_card": {
+    "nvars_before_card": 16400,
+    "clauses_before_card": 57600,
+    "stats": {
+     "xor": 35200,
+     "clauses_total": 57600,
+     "aux_XOR": 8800,
+     "and": 21600,
+     "aux_AND": 7200,
+     "unit_e2_eq1": 400,
+     "unit_e4_eq0": 400
+    }
+   },
+   "weight": {
+    "encoding": "7",
+    "bound": 100,
+    "nvars_after": 20800,
+    "clauses_added": 26450,
+    "aux_added": 4400
+   }
+  }
+ },
+ "witnesses": {
+  "known1428_0": {
+   "bitcount": 100,
+   "loads_hist": {
+    "2": 400
+   },
+   "valid_2cover": true,
+   "all_e1_zero": true,
+   "all_e2_one": true,
+   "all_e4_zero": true
+  },
+  "complement_of_known1428_0": {
+   "bitcount": 300,
+   "loads_hist": {
+    "6": 400
+   },
+   "valid_2cover": false,
+   "all_e1_zero": true,
+   "all_e2_one": true,
+   "all_e4_zero": false
+  },
+  "complement_hex": "fdf27b7b6bf9bfd7dabafbde7db77d3ef67f3df9ed9fe9f1ffcdf3fa3f6f6fbafafb6e7a7fbebae7f6fa7cfdfbf7f7fdbffa",
+  "comment": "Complement has degree6 every point: e1=0,e2=1,e4=1, weight300. It satisfies e2=1 and e1=0&e2=1 but is not a 2-cover; with weight100 such degree6 points cannot occur because mean degree is 800/400=2."
+ }
+}

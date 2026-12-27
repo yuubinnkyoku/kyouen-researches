@@ -1,0 +1,14 @@
+{"event":"START","tag":"full_g42_fullhint_Y0_blk10080_s208","args":{"tag":"full_g42_fullhint_Y0_blk10080_s208","variant":"full","solver":"glucose42","seed":208,"maxtime":55.0,"perm":1,"shuffle":1,"rndphase":1,"block":"10080","hint":"Y0","card":"mtotalizer","max_models":0},"variant":"full","nvars":20800,"nclauses":84450,"gate_info":{"nvars_before_card":16400,"clauses_before_card":58000,"stats":{"xor":35200,"clauses_total":58000,"aux_XOR":8800,"and":21600,"aux_AND":7200,"unit_e1_eq0":400,"unit_e2_eq1":400,"unit_e4_eq0":400}},"weight":{"encoding":"7","bound":100,"nvars_after":20800,"clauses_added":26450,"aux_added":4400},"build_seconds":0.174,"blocked":10080}
+tune_FAIL set_rnd_seed AttributeError("'Solver' object has no attribute 'set_rnd_seed'")
+tune_FAIL set_rnd_pol AttributeError("'Solver' object has no attribute 'set_rnd_pol'")
+tune_FAIL set_rnd_init_act AttributeError("'Solver' object has no attribute 'set_rnd_init_act'")
+tune_FAIL set_rnd_freq AttributeError("'Solver' object has no attribute 'set_rnd_freq'")
+glucose_tuned seed 208
+hint_aux_solve sat=True elapsed=0.388
+hint_phases from Y0; complete assigned=20800/20800
+set_phases(hint) ok
+built+configured elapsed=2.17 incremental=True
+MODEL idx=0 valid=True label=Y0_type ovY0=100 in1428=False in10080=False inOrbit39000=False solve_elapsed=0.036 total=2.218 hex=0x308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181
+blocked model 0, continuing incremental
+INTERRUPT_OR_NONE idx=1 solve_elapsed=52.769 total=55.041
+DONE {"tag":"full_g42_fullhint_Y0_blk10080_s208","status":"interrupted_or_unknown","nmodels":1,"total_elapsed":55.054,"solve_time_sum":52.805,"nvars":20800,"nclauses":94530,"blocked_pre":10080,"args":{"tag":"full_g42_fullhint_Y0_blk10080_s208","variant":"full","solver":"glucose42","seed":208,"maxtime":55.0,"perm":1,"shuffle":1,"rndphase":1,"block":"10080","hint":"Y0","card":"mtotalizer","max_models":0}}

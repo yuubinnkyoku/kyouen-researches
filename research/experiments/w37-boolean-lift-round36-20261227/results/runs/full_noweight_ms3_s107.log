@@ -1,0 +1,6 @@
+{"event":"START","tag":"full_noweight_ms3_s107","args":{"tag":"full_noweight_ms3_s107","variant":"full_no_weight","solver":"mergesat3","seed":107,"maxtime":100.0,"perm":1,"shuffle":1,"rndphase":1,"block":"none","card":"mtotalizer","max_models":0},"variant":"full_no_weight","nvars":16400,"nclauses":58000,"gate_info":{"nvars_before_card":16400,"clauses_before_card":58000,"stats":{"xor":35200,"clauses_total":58000,"aux_XOR":8800,"and":21600,"aux_AND":7200,"unit_e1_eq0":400,"unit_e2_eq1":400,"unit_e4_eq0":400}},"weight":null,"build_seconds":0.115,"blocked":0}
+mergesat_configure seed 107
+set_phases ok
+built+configured elapsed=1.12 incremental=True
+INTERRUPT_OR_NONE idx=0 solve_elapsed=98.887 total=100.030
+DONE {"tag":"full_noweight_ms3_s107","status":"interrupted_or_unknown","nmodels":0,"total_elapsed":100.042,"solve_time_sum":98.887,"nvars":16400,"nclauses":58000,"blocked_pre":0,"args":{"tag":"full_noweight_ms3_s107","variant":"full_no_weight","solver":"mergesat3","seed":107,"maxtime":100.0,"perm":1,"shuffle":1,"rndphase":1,"block":"none","card":"mtotalizer","max_models":0}}

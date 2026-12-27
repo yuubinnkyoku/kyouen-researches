@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3558
   note: "Round34 extends high-overlap third-completion census to orbit39000 nonB transports: all c>=53 endpoints only, c52 additional37 all known orbit,30 outside sampled transports (20H_A+10Y0_type)"
+- type: related
+  target: K3566
+  note: "Round36 full BFS census: K3550 A1,A2 in O4 size34,574,400 stabilizer4; A3 in O6 same size. Known PSp orbits, not new/asymmetric; positive spwalk known hits consistent. Earlier known orbit wording corrected to one of six disjoint PSp orbits"
 artifacts:
 - path: research/experiments/w37-core-completion-round32-20261227/README.md
   role: source

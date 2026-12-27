@@ -1,0 +1,109 @@
+{
+ "task": "task-173 direct full PSp(4,7) orbit BFS from Y0",
+ "mask_convention": "int(hex,16); bit l = tracked wplane line l; seven little-endian uint64 words",
+ "generator_vectors": [
+  [
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   1,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   0
+  ]
+ ],
+ "generator_line_perm_sha256": "68d4f5776f7eceb0f60c659f0ca39c389bf7bb7063d5ad5e0594e3336de241a5",
+ "generator_rows_in_tracked_2400_table": [
+  342,
+  48,
+  6,
+  0,
+  636
+ ],
+ "tracked_transvection_table_sha256": "864964c94b0e574b616f2f30a38a2efd46e6e2f4c83568874ebf8989300417b1",
+ "tracked_orbit_closure_sha256": "648acaececa0226a1100d6ed3939003a1bed5b78a93ed769c3fd376275488efd",
+ "tracked_orbit39000_validation_sha256": "48545bcb1ca7dcc6287dabade45f2835aa608f1f4e0f3424ee4483e339ada28d",
+ "k3550_source_sha256": "642a4dba2df78c97ecc53af5794c064375a1fb1f9a4752f97f068eb84767ab9d",
+ "k3558_source_sha256": "2be9681fd5c294ba468880acd69ea71ee67cea012904968b2baef89e76607f3d",
+ "k3561_sources": {
+  "51": {
+   "path": "research\\experiments\\w37-orbit-exit-low-round35-20261227\\c51_outside_candidates.json",
+   "count": 11
+  },
+  "50": {
+   "path": "research\\experiments\\w37-orbit-exit-low-round35-20261227\\c50_outside_candidates.json",
+   "count": 54
+  },
+  "49": {
+   "path": "research\\experiments\\w37-orbit-exit-low-round35-20261227\\c49_outside_candidates.json",
+   "count": 16
+  }
+ },
+ "y0_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181",
+ "targets_bin_sha256": "de633b938ec146038321b78f393a6d4d011d188efe104988f890021fe30b1eff",
+ "target_rows": 49191,
+ "groups": [
+  {
+   "name": "literal_known10080",
+   "offset": 0,
+   "count": 10080,
+   "unique": 10080
+  },
+  {
+   "name": "orbit39000_distinct",
+   "offset": 10080,
+   "count": 38996,
+   "unique": 38996
+  },
+  {
+   "name": "K3550_three",
+   "offset": 49076,
+   "count": 3,
+   "unique": 3
+  },
+  {
+   "name": "K3558_thirty",
+   "offset": 49079,
+   "count": 30,
+   "unique": 30
+  },
+  {
+   "name": "K3561_eightyone",
+   "offset": 49109,
+   "count": 81,
+   "unique": 81
+  },
+  {
+   "name": "start_Y0",
+   "offset": 49190,
+   "count": 1,
+   "unique": 1
+  }
+ ],
+ "all_targets_popcount100_and_loads2": true,
+ "orbit39000_occurrences": 39000,
+ "orbit39000_distinct": 38996,
+ "orbit39000_literal_known10080_hits": 7,
+ "elapsed_s": 67.193
+}

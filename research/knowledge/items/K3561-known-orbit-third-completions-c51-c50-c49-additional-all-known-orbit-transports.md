@@ -1,6 +1,6 @@
 ---
 id: K3561
-title: "Known-orbit recombination below overlap52: BOTH少なくとも片側nonliteralのc51全29,175 cores（INF29,159+OPT16）、c50全45,996（INF45,939+OPT57）、c49全74,432（INF74,413+OPT19）をCP-SAT exact列挙。追加はc51 16件(5literal+11outside sampled)、c50 57件(3literal+54outside)、c49 occurrences19=unique18(2literal+16outside)→合計unique outside-sampled known-orbit transports81件、全てprofile H_A。Tracked spwalkはc51 11/11・c50 54/54・c49 16/16 hit known1428（steps331..658868）→全て既知Sp-orbit transports、new orbit/asymmetric0"
+title: "Known-orbit recombination below overlap52: BOTH少なくとも片側nonliteralのc51全29,175 cores（INF29,159+OPT16）、c50全45,996（INF45,939+OPT57）、c49全74,432（INF74,413+OPT19）をCP-SAT exact列挙。追加はc51 16件(5literal+11outside sampled)、c50 57件(3literal+54outside)、c49 occurrences19=unique18(2literal+16outside)→合計unique outside-sampled known-orbit transports81件、全てprofile H_A。Tracked spwalkはc51 11/11・c50 54/54・c49 16/16 hit known1428（steps331..658868）→全て既知Sp-orbit transports、new orbit/asymmetric0。Round36 c48追加:全117,360 cores=INF117,262+OPT98（76×1+22×2=120追加distinct）、3literal+117 outside sampled、97 H_A+20 Y0_type、spwalk117/117 hit known1428→c52–48のoutside transports合計228（H_A188+Y0_type30）。K3566の通りknown1428自体は複数PSp軌道に跨るためtransportは各hit seedのPSp軌道内"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3554
   note: "Single exchange sides globally no2cover contains. 本項はknown-orbit covers recombination third completionsの負の新orbit探索; all known orbit transports"
+- type: related
+  target: K3566
+  note: "Round36 six-orbit census: c48 and earlier outside transports all known; 81 H_A transports split O4:39,O6:42. Known1428 spans multiple PSp orbits; spwalk positive hit classifies membership in hit seed orbit, not one common orbit"
 artifacts:
 - path: research/experiments/w37-orbit-exit-low-round35-20261227/root_lower_overlap_summary.json
   role: certificate
@@ -82,7 +85,39 @@ artifacts:
 - path: research/experiments/w37-orbit-exit-low-round35-20261227/scan_hist.tsv
   role: data
   note: "Known-orbit39000 vs literal10080 full overlap histogram reused from round34"
-scope: "Known-orbit sample orbit39000 occurrences vs literal known10080, pairs BOTH with at least one nonliteral source. Exact CP-SAT residual enums c51,c50,c49 only; all solved statuses INF or OPTIMAL each with1 additional (no timeout observed). Outside-sampled candidates all H_A and spwalk-positive known1428 => known Sp-orbit transports, not new orbit/asymmetric. c48以下・other pairs未検査, DRAT未export, Y0/new2cover orbit未解決。"
+
+- path: research/experiments/w37-orbit-exit-low36-20261227/root_c48_summary.json
+  role: certificate
+  note: "Round36 c48 exact:117360 cores INF117262 OPT98 (76x1+22x2=120 occurrences); OO77572=77495INF+77OPT, OK39788=39767INF+21OPT; raw class3 literal known10080+117 outside sampled; all120 distinct; outside117 profiles97 H_A+20 Y0_type,spwalk all117 hit known1428 steps2275..561530 median70350 wall.67s; wall534.7s max core.352"
+- path: research/experiments/w37-orbit-exit-low36-20261227/REPORT.md
+  role: source
+  note: "Final c48 detailed report counts/validation/profiles/spwalk/independent audit/limitations"
+- path: research/experiments/w37-orbit-exit-low36-20261227/summary.json
+  role: certificate
+  note: "Compact worker machine summary c48 full counts/timings/per-core/profiles/spwalk"
+- path: research/experiments/w37-orbit-exit-low36-20261227/independent_verification.json
+  role: certificate
+  note: "verify_low36 verifiedtrue: replay117360 raw records/120 occurrences/117 outside unique/117 spwalk hits, cleanroom endpoints/residual/profiles"
+- path: research/experiments/w37-orbit-exit-low36-20261227/c48_all_additional.json
+  role: data
+  note: "120 occurrences/unique additional full masks,checks,classification"
+- path: research/experiments/w37-orbit-exit-low36-20261227/c48_outside_candidates.json
+  role: data
+  note: "117 unique outside-sampled candidates full hex/masks/SHA/profile/skew pairs/B diagnostics"
+- path: research/experiments/w37-orbit-exit-low36-20261227/spwalk_membership_c48.json
+  role: certificate
+  note: "117/117 hit known1428 allhit true misses0 steps2275..561530 median70350 wall.67s, profiles97 H_A+20 Y0_type, sourcesOK18 OO99"
+- path: research/experiments/w37-orbit-exit-low36-20261227/all_additional_occurrences.tsv
+  role: data
+  note: "120 flattened addition rows"
+- path: research/experiments/w37-orbit-exit-low36-20261227/outside_candidates_membership.tsv
+  role: data
+  note: "117 outside candidates with spwalk hit steps/profile/terminal membership"
+- path: research/experiments/w37-orbit-exit-low36-20261227/verify_low36.py
+  role: verifier
+  note: "Independent replay/audit script"
+
+scope: "Known-orbit sample orbit39000 occurrences vs literal known10080, pairs BOTH with at least one nonliteral source. Exact CP-SAT residual enums c51,c50,c49 (round35) and c48 (round36); all solved statuses INF or OPTIMAL with additional solutions, max core<0.4s no timeout. Outside-sampled candidates spwalk-positive known1428 => known-seed Sp-orbit transports (each within PSp orbit of its hit seed; known1428 itself spans multiple PSp orbits per K3566), not new orbit/asymmetric. c47以下・other pairs未検査, DRAT未export, Y0/new2cover orbit未解決。"
 evidence: |
   **(1) Extension below overlap52**
   K3558のround34 model・same orbit39000/literal inputsをtracked scriptsから再構成。
@@ -127,6 +162,23 @@ evidence: |
   c51.336秒/c50.112秒/c49.106秒、limit_hit=false/UNKNOWN0。Solved pairsはraw
   histogramからboth-literal OK pairs（c51:72,c50:80,c49:68）を除外。
   c49 duplicate mask prefix400920a2…がOK[7233,649]とOO[2364,7233]の2coresから。
+  
+  **(3b) Round36 c48 extension**
+  Same model/cap5s16workers. c48 raw OO77,572+OK39,931=117,503、both-literal
+  OK143除外→**117,360 cores**。**INF117,262＋OPT98**（OO77,495/77、
+  OK39,767/21）、UNKNOWN0/limit_hit0、max core elapsed0.352秒、
+  sum solver867.885秒、driver wall534.7秒。OPT98内76 cores×1＋22×2→
+  **追加120 occurrences・120 distinct covers**。Classification：**3 literal
+  known10080**（OK cores pairs[714,5816],[4988,9674],[37781,1458]）＋
+  **117 outside sampled**（OK18+OO99）。Outside117 unique全non-B-fixed、
+  profiles **97 H_A＋20 Y0_type**、H_B/unmatched0。Tracked spwalk
+  **117/117 positive hit known1428**、steps2,275–561,530、median70,350、
+  wall0.670秒、misses0。Independent verify_low36.py **verified:true**全120
+  occurrences/117 unique/117 hits再play。故にc48までoutside-sampled
+  transportsは**228 unique covers**（c52 30 + c51–49 81 + c48 117；
+  H_A c52 20 + c51–49 81 + c48 97 =198、Y0_type c52 10+c48 20=30）。
+  （Round36 K3566によりknown1428自体は
+  複数PSp軌道に跨るが、各spwalk positiveはhit seedのPSp軌道内transport。）
   
   **(4) 意味・限界**
   Known-orbit high-overlap recombinationはc≥53 endpoints only、c52追加37件

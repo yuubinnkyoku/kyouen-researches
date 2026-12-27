@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3554
   note: "Single exchange trade sidesはどの2coverにも含まれない。本項は既知orbit coversの高overlap third-completion recombinationで、得たcoversも全て既知orbit。新2cover orbitなし"
+- type: related
+  target: K3566
+  note: "Round36 six-orbit census: 30 outside transports split O1:4,O2:6(Y0_type10),O4:10,O6:10(H_A20). Positive spwalk known1428 hits mean membership in one of six disjoint known PSp orbits, not one common orbit; new orbit0 conclusion unchanged"
 artifacts:
 - path: research/experiments/w37-orbit-exit-round34-20261227/root_orbit_exit_summary.json
   role: certificate

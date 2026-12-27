@@ -1,0 +1,51 @@
+{
+ "overlap": 48,
+ "scope": "known-orbit39000 vs literal10080, BOTH at least one nonliteral",
+ "cores": 117360,
+ "status": {
+  "INFEASIBLE": 117262,
+  "OPTIMAL": 98
+ },
+ "by_source_status": {
+  "OO:INFEASIBLE": 77495,
+  "OO:OPTIMAL": 77,
+  "OK:INFEASIBLE": 39767,
+  "OK:OPTIMAL": 21
+ },
+ "opt_cores": 98,
+ "solution_len_hist": {
+  "1": 76,
+  "2": 22
+ },
+ "additional_occurrences": 120,
+ "unique_additional": 120,
+ "classification_occurrences": {
+  "literal_known10080": 3,
+  "OUTSIDE_sampled_orbit_and_literal": 117
+ },
+ "outside_candidates_count": 117,
+ "outside_profiles": {
+  "H_A": 97,
+  "Y0_type": 20
+ },
+ "spwalk_all_hit": true,
+ "spwalk_counts": {
+  "covers": 117,
+  "classified_known_orbit": 117,
+  "misses": 0
+ },
+ "hit_step_min": 2275,
+ "hit_step_max": 561530,
+ "hit_step_median": 70350,
+ "classification_sources": {
+  "OK": 18,
+  "OO": 99
+ },
+ "wall_s": 0.67,
+ "driver_wall_s": 534.7,
+ "max_core_elapsed_s": 0.352,
+ "sum_solver_elapsed_s": 867.885,
+ "cap_s": 5,
+ "workers": 16,
+ "limit_hits": 0
+}
