@@ -97,3 +97,17 @@
 - 8/62 done, 8 LOSS(2), WIN 0; fixed audit 8/8 PASS 0 FAIL;
   runner r2 continues (555062 + 647683 launched 11:45-11:50Z),
   STOP_AT_WIN active.
+- 12:00:26Z KEY_DONE 647683: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,279,825 4/4 result=2
+  (budget-exact); third A/B pair-identical 9,905,485 /
+  ttHits 5,177,952 / ttOv 5,711,181 clean; legal 109=109.
+  Non-dual key.
+- 12:06:55Z KEY_DONE 555062: LOSS(2) @15M third-esc
+  (218829/660015/185861 pattern). Gate pp1-pp4 node-exact
+  13,225,382 4/4 result=2 (budget-exact); third A/B @15M
+  INDET runlimit:cap pair-identical 15,000,001; escalated
+  A30/B30 @30M pair-identical 15,770,350 / ttHits 8,057,563
+  result=2 = gate clean; legal 106=106. Non-dual key.
+- 10/62 done, 10 LOSS(2), WIN 0; fixed audit 10/10 PASS
+  0 FAIL; runner r2 continues (747716 + 822211 launched
+  12:00-12:07Z), STOP_AT_WIN active.
