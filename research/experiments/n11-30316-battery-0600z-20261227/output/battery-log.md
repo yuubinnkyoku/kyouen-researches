@@ -37,3 +37,15 @@
   a second witness for already-CLOSED 16562; a WIN on 900125
   or 896783 would be a fresh WIN witness for 34297 or 34545
   (adoption-pending; chain-owner adjudication).
+- 06:51:05Z 900125 KEY_DONE WIN(1) @15M two-impl (gate pp1-pp4
+  node-exact 2,568,054 4/4 result=1, third A/B pair-identical
+  2,964,365 / ttHits 1,614,899 / ttOv 31,093 clean, legal 86=86
+  PASS). STOP_FIRST_WIN 06:51:05Z - the battery's first WIN
+  child, 2nd key measured, cold-start. Dual-service
+  {30316, 34297} (confirmed pre-stake via children-u62.csv):
+  fresh WIN witness for class 34297 (adoption-pending;
+  chain-owner adjudication). 554893 (priority 1, dual
+  {16562, 30316}) in flight from the first wave; 896783
+  (priority 3, dual {30316, 34545}) launched the same second
+  the stop marker appeared (launch race, 512719/532516/566234
+  precedent - in-flight completions, will be published).
