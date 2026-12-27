@@ -180,3 +180,12 @@
 - 19/62 done, 19 LOSS(2), WIN 0; fixed audit 19/19 PASS 0
   FAIL; runner r4 continues (935096 in flight), STOP_AT_WIN
   active.
+- 19:47:29Z KEY_DONE 935096: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,068,967 4/4 result=2
+  (budget-exact); third A/B pair-identical 10,683,512 /
+  ttHits 5,540,633 / ttOv 6,489,208 clean; legal 112=112.
+  Non-dual key.
+- 20/62 done, 20 LOSS(2), WIN 0; fixed audit 20/20 PASS 0
+  FAIL. Runner r4 killed between launches for host
+  capacity rebalance (30541 battery closed terminal);
+  relaunch r5 maxpar 2, STOP_AT_WIN active.
