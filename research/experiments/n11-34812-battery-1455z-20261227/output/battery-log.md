@@ -47,3 +47,32 @@
   2,794,769 result=2; third 3,206,199/1,825,665/66,792
   clean). Runner r2 relaunched (maxpar 2, STOP_AT_WIN, budget
   100000s, setsid detached); 371126 + 455201 cold first.
+- 16:12:13Z KEY_DONE 455201: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,034,680 4/4 result=2; third A/B
+  pair-identical 8,340,950 / ttHits 4,233,390 clean; legal
+  114=114. Non-dual. Cold re-measure after the env-reset loss
+  (r1 gate pp1-pp4 was unpublished). 5/62 done, 5 LOSS(2),
+  WIN 0.
+- 16:14:00Z KEY_DONE 371126: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,152,574 4/4 result=2; third A/B
+  pair-identical 9,605,163 / ttHits 5,008,673 clean; legal
+  101=101. Non-dual. Cold re-measure after the env-reset loss
+  (r1 gate pp1-pp3 was unpublished). 6/62 done, 6 LOSS(2),
+  WIN 0; fixed audit 6/6 PASS 0 FAIL; 555813 + 648719 in
+  flight (runner r2).
+- 16:24:39Z KEY_DONE 648719: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,928,891 4/4 result=2; third A/B
+  pair-identical 9,363,841 / ttHits 4,733,587 clean; legal
+  115=115. Non-dual. 7/62 done, 7 LOSS(2), WIN 0; fixed
+  audit 7/7 PASS 0 FAIL; 555813 (30M battery: gate pp1-pp4
+  INDET 0 @15M budget-exact 15,000,000 x4 -> BATTERY30M b1-b4
+  started, first 30M-battery key of this kit) + 748301 in
+  flight (runner r2).
+- 16:46:23Z KEY_DONE 748301: LOSS(2) @15M with third
+  escalation. Gate pp1-pp4 node-exact 13,039,269 4/4
+  result=2 (heavy); third A/B @15M INDET runlimit:cap
+  pair-identical 15,000,001 -> A30/B30 @30M pair-identical
+  15,684,046 result=2 (accepted escalation pattern); legal
+  113=113. Non-dual. 8/62 done, 8 LOSS(2), WIN 0; fixed
+  audit 8/8 PASS 0 FAIL; 555813 (BATTERY30M b3 done, b4 in
+  flight) + 822618 in flight (runner r2).

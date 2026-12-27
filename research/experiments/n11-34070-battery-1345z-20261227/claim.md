@@ -97,3 +97,37 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover (1630z lane, 2026-12-27 16:38Z)
+
+- Orphan takeover of the 1345z battery. The owning lane's last
+  publish is the 15:41:43Z in-flight snapshot (3d8029e2); the
+  ~15:57Z env-reset wave (4th documented wave, per the 1455z
+  34812 recovery e067acfb) killed its sandbox with runners r2
+  (34070) / r5 (33069) / r8 (29762); no recovery publish followed
+  for 41+ min (the same lane recovered from the 14:45Z wave in 17
+  min), so the lane is dead per the orphan precedent
+  (12741/23766/20117/26781/29762/33069/30541/32518).
+- Bridge: 73/73 kit files re-fetched from main, every file
+  git-blob-sha1-exact against the main listing. Engine pins
+  intact (jsreplay 845856175d..., third_impl 08ea958ff59c...,
+  k18.csv ece228430fce..., keys-34070 aec2d424... prestage pin).
+  Fixed audit 10/10 PASS 0 FAIL on the bridged state (root-level
+  copy invocation, disclosed in the battery log). k18cal TAKEOVER
+  bracket PASS 16:38:28Z (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOv 66,792 clean).
+- Runner r3 relaunched 16:38:39Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached). In-flight resume per the 15:41:43Z
+  snapshot: 947460 resumes at BATTERY30M b3 (snapshot partials
+  preserved: gate pp1-pp4 INDET 0 @15M budget-exact x4 + b1/b2
+  INDET 0 @30M budget-exact, skip-grep resume, no done marker -
+  NOT a verdict); 956067 third A/B cold from the snapshot gate
+  (pp1-pp4 node-exact 13,862,535 result=2 @15M). 10/62 done,
+  10 LOSS(2), WIN 0 unchanged.
+- 34070 measurement owned by this sandbox lane (1630z lineage,
+  long-term lane) from this commit; a foreign publish on this kit
+  triggers yield per the first-claim precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

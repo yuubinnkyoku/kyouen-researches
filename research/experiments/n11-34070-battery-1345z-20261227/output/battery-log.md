@@ -113,3 +113,20 @@
   are byte-identical from entry 2 onward. NOT a measurement
   bug; both LOSS(2) proofs stand. 947460 (30M battery b1-b4)
   + 956067 in flight.
+- 16:38Z TAKEOVER (1630z lane): orphan takeover after the ~15:57Z
+  env-reset wave killed the 1345z sandbox (last publish 15:41:43Z
+  snapshot 3d8029e2; no recovery for 41+ min vs the lane's own
+  17-min recovery precedent after the 14:45Z wave). Kit re-bridged
+  from main 73/73 files, all git blob sha1-exact vs the main
+  listing; engine pins intact (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce / keys aec2d424); fixed
+  audit 10/10 PASS 0 FAIL (root-level copy invocation); k18cal
+  TAKEOVER bracket PASS 16:38:28Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199 / ttHits 1,825,665 / ttOv
+  66,792 clean). Runner r3 relaunched 16:38:39Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached): 947460 resumed at
+  BATTERY30M b3 via the snapshot partials (gate pp1-pp4 INDET 0
+  @15M budget-exact x4 + b1/b2 INDET 0 @30M budget-exact,
+  skip-grep resume, no done marker - NOT a verdict) + 956067 third
+  A/B cold (gate pp1-pp4 13,862,535 result=2 from the snapshot).
+  10/62 done, 10 LOSS(2), WIN 0 unchanged.
