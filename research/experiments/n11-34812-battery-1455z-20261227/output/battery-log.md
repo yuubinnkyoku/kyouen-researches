@@ -47,3 +47,16 @@
   2,794,769 result=2; third 3,206,199/1,825,665/66,792
   clean). Runner r2 relaunched (maxpar 2, STOP_AT_WIN, budget
   100000s, setsid detached); 371126 + 455201 cold first.
+- 16:12:13Z KEY_DONE 455201: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,034,680 4/4 result=2; third A/B
+  pair-identical 8,340,950 / ttHits 4,233,390 clean; legal
+  114=114. Non-dual. Cold re-measure after the env-reset loss
+  (r1 gate pp1-pp4 was unpublished). 5/62 done, 5 LOSS(2),
+  WIN 0.
+- 16:14:00Z KEY_DONE 371126: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,152,574 4/4 result=2; third A/B
+  pair-identical 9,605,163 / ttHits 5,008,673 clean; legal
+  101=101. Non-dual. Cold re-measure after the env-reset loss
+  (r1 gate pp1-pp3 was unpublished). 6/62 done, 6 LOSS(2),
+  WIN 0; fixed audit 6/6 PASS 0 FAIL; 555813 + 648719 in
+  flight (runner r2).
