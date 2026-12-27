@@ -128,3 +128,10 @@
   13/13 PASS 0 FAIL. Runner r2 relaunched (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid); 945215/945227 cold re-measure first.
   Ownership: 1104z lane (foreign publish triggers yield).
+- 11:31:53Z 945215 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,989,438 4/4 result=2, third A/B
+  pair-identical 9,326,971 / ttHits 4,690,698 / ttOv 5,132,673
+  clean result=2 - gate/third verdict concordant; legal 112=112
+  PASS). r1-death in-flight key cold re-measured by r2 (0926z
+  session end, no done marker on main - resume-safe). 14/62
+  LOSS(2), WIN 0. 945227 (r1-death in-flight) + 945228 in flight.
