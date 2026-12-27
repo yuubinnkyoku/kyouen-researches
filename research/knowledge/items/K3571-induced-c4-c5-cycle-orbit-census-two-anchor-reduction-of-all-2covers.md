@@ -63,10 +63,13 @@ artifacts:
   note: "Independent clean-room anchored C4 residual: anchor [0,7,329,16] inside Y0, saturated points,372 candidates,96 residual lines, demands"
 - path: research/experiments/w37-c4-anchor-round37-20261227/enum_c4.cpp
   role: solver
-  note: "Exploratory independent propagation backtracker; bounded progress reached36,491,602 nodes with0 solutions output, not completed or validated exhaustive count; not used as result"
+  note: "Exploratory independent propagation backtracker. Earlier zero-solution runs invalid: truncated aval memcpy then stale rem within a forcing pass; fixed restart propagation immediately found first valid Y0 solution depth19 nodes207. Process killed at final stop after nodes911984 sol1; no exhaustive count/orbit breakdown, not used as completeness result"
 - path: research/experiments/w37-c4-anchor-round37-20261227/enum_progress.log
   role: log
-  note: "Partial C++ enumeration progress nodes up to36,491,602 sol0; interrupted/relaunched exploratory runs only, no all-solution count"
+  note: "Final fixed enumerator: HINT pop96, root pivot point1 rem1 avail7 branches7 threads16, sol1 depth19 nodes207, PROGRESS nodes911984 sol1; killed per stop, no complete enumeration. Earlier36M-node sol0 runs were buggy and not valid evidence"
+- path: research/experiments/w37-c4-anchor-round37-20261227/enum_all.tsv
+  role: log
+  note: "Only flushed solution: index0 Y0 hex308a1051…4010181 depth19, valid known cover; no outside candidate"
 scope: "Exact finite geometry/cycle census and orbit transitivity under five tracked PSp generators. Moore-bound cycle-existence lemma rigorous. Conditional anchored completion counts exact IF all covers lie in known six orbits; not enumeration results or completeness proof. Bounded CP-SAT/hint controls no new candidate. C4-free covers containing C5 not ruled out. No claim seventh orbit absent, E0 absent outside six, or all2covers classified. Earlier buggy intermediate per-cover counts516/522 etc deleted and not used; final values independently corroborated for C4 by c4-anchor clean-room counts."
 evidence: |
   **(1) Triangle-free 8-regular selected graph**
@@ -133,9 +136,18 @@ evidence: |
   Moore bound＋二つのcycle orbit全数同定により、全2cover分類問題は
   **たった二つのfixed anchor completion問題**（C4代表・C5代表）へ厳密に還元。
   Conditional known解数はC4 37,296・C5 6,260と有限で、exhaustive enumerationの
-  具体的目標を与える。Largest independent C4 C++ propagation enumerationは
-  scratchで進行したが本round完了報告なし（進捗root確認のみ、結果未確定・K結論に
-  不算入）。したがってcompleteness未達、第七orbit/asymmetric/E0非存在は未解決。
+  具体的目標を与える。Independent c4-anchor37のclean-room C4 residual：
+  anchor[0,7,329,16] insideY0、saturated[0,2,104,360]、372 candidatesから96本、
+  demands{0:4,1:24,2:372}、C4 per orbit412/292/342確認、conditional target
+  37,296を独立算出。CP-SATはY0 hintでも20秒UNKNOWN。C++ propagation
+  backtracker初期zero-solution runsはtruncated aval memcpy・forcing後のstale
+  rem未再起動というworker側bugで**invalid evidence**。修正後最初のvalid
+  solutionがnodes207・depth19で即座にY0 hex
+  `308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181`
+  と一致（known valid cover）。Final stop時点nodes911,984・sol1、kill。
+  全数count・orbit breakdown・outside候補なし。K3571のexact cycle census・
+  conditional targetには不採用。したがってcompleteness未達、
+  第七orbit/asymmetric/E0非存在は未解決。
   Tracked `w37-cycle-anchor-round37-20261227`~77KB REPORT/summary/scripts/results。
 ---
 

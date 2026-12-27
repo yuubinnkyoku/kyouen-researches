@@ -26,8 +26,8 @@ static bool propagate(uint64_t sel[W]){
     for(int w=0;w<W;w++) forbidden[w]=~forbidden[w];
     for(int p=0;p<NP;p++){ if(d[p]==0||rem[p]==0) continue; int cnt=0; uint64_t av[W];
       for(int w=0;w<W;w++){ av[w]=pmask[p][w]&~sel[w]&forbidden[w]; cnt+=pc(av[w]); }
-      if(cnt<rem[p]) return false;
-      if(cnt==rem[p]){ for(int w=0;w<W;w++) if(av[w]){sel[w]|=av[w]; changed=true;} }
+      if(cnt<rem[p]){ if(DBG){ fprintf(stderr,"PROPFAIL p=%d rp=%d cnt=%d selbits=",p,rem[p],cnt); for(int jj=0;jj<N;jj++) if((sel[jj>>6]>>(jj&63))&1) fprintf(stderr,"%d,",jj); fprintf(stderr," pmwords="); for(int ww=0;ww<W;ww++) fprintf(stderr,"[%d:%llx/%llx] ",ww,(unsigned long long)pmask[p][ww],(unsigned long long)(sel[ww]&pmask[p][ww])); fprintf(stderr,"\n"); } return false; }
+      if(cnt==rem[p]){ for(int w=0;w<W;w++) if(av[w]){sel[w]|=av[w]; changed=true;} break; }
     }
     if(!changed) break;
   }
@@ -56,6 +56,7 @@ static void emit(uint64_t sel[W], int depth){
   // build hex string 100 chars from high nibble to low
   char buf[128]; for(int i=0;i<100;i++){ int bit=4*(99-i); int nib=0; for(int b=0;b<4;b++){ int idx=bit+b; if(idx<400 && ((m[idx>>6]>>(idx&63))&1)) nib|=1<<b; } buf[i]=nib<10?'0'+nib:'a'+nib-10; } buf[100]=0;
   fprintf(outf,"%llu\t%s\t%d\n",(unsigned long long)solCount,buf,depth); solCount++; nSols++;
+  fflush(outf);
   hist1[depth]++;
   if(verbose && (solCount<=5 || solCount%5000==0)){ fprintf(stderr,"sol %llu depth %d nodes %llu\n",(unsigned long long)solCount,depth,(unsigned long long)nNodes); }
   }
@@ -63,13 +64,15 @@ static void emit(uint64_t sel[W], int depth){
 static void dfs(uint64_t sel[W], int depth){
   nNodes++;
   gNodes.fetch_add(1,std::memory_order_relaxed);
-  if(!propagate(sel)) return;
+  bool okp=propagate(sel);
+  if(DBG && depth<=12 && !okp){ fprintf(stderr,"FAILPROP d=%d nodes=%llu selcount=%d\n",depth,(unsigned long long)nNodes,({int zz=0; for(int ww=0;ww<W;ww++) zz+=pc(sel[ww]); zz;})); }
+  if(!okp) return;
   int bp,br,ba; uint64_t av[W];
   if(!findPivot(sel,bp,br,ba,av)){ emit(sel,depth); return; }
   int widx[16], bpos[16], nb=0;
   // Y0-hint candidates first (value ordering only; prunes no branch)
   for(int pass=0;pass<2;pass++) for(int w=0;w<W;w++){ uint64_t x=av[w]; while(x){ int b=__builtin_ctzll(x); if((((HINT[w]>>b)&1ULL)?0:1)==pass){ widx[nb]=w; bpos[nb]=b; nb++; } x&=x-1; } }
-  if(DBG && depth<=30){ fprintf(stderr,"DBG d=%d nodes=%llu p=%d rem=%d nb=%d first=(%d,%d) hint=%d\n",depth,(unsigned long long)nNodes,bp,br,nb,widx[0],bpos[0],(int)((HINT[widx[0]]>>bpos[0])&1ULL)); }
+  if(DBG && depth<=12){ fprintf(stderr,"DBG d=%d nodes=%llu p=%d rem=%d nb=%d first=(%d,%d) hint=%d\n",depth,(unsigned long long)nNodes,bp,br,nb,widx[0],bpos[0],(int)((HINT[widx[0]]>>bpos[0])&1ULL)); }
   if(br==1){ for(int i=0;i<nb;i++){ uint64_t ns[W]; memcpy(ns,sel,sizeof(ns)); ns[widx[i]]|=1ULL<<bpos[i]; dfs(ns,depth+1); } }
   else if(br==2){ for(int i=0;i<nb;i++) for(int k=i+1;k<nb;k++){ uint64_t ns[W]; memcpy(ns,sel,sizeof(ns)); ns[widx[i]]|=1ULL<<bpos[i]; ns[widx[k]]|=1ULL<<bpos[k]; dfs(ns,depth+1); } }
   else { fprintf(stderr,"unexpected rem %d\n",br); exit(2); }

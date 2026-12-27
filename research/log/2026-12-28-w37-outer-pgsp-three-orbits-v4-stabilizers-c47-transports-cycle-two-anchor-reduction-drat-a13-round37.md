@@ -144,9 +144,15 @@ Worker cycle-anchor37（task-178、AI DeepSeek round37#1）。新規理論的突
 - **Independent c4-anchor37**（root追加task-179、別実装）：tracked Y0内の
   induced C4 [0,7,329,16]をclean-room抽出、anchor_stats/c4_per_orbitで
   O1/O2=412,O3/O5=292,O4/O6=342確認、expected completions37,296を独立算出。
-  CP-SAT hint Y0でも20秒UNKNOWN。C++ propagation backtracking enumを試作・
-  relaunchしたが本round完了結果なし（partial nodes/sol0、bounded exploratoryのみ）。
-  K3571結論には採用せず、completeness未達を明記。
+  CP-SAT hint Y0でも20秒UNKNOWN。C++ propagation backtracking enumを試作：
+  初期zero-solution runsはtruncated aval memcpy・forcing後のstale rem未再起動
+  というworker側bugで**invalid evidence**。修正後最初のvalid solutionが
+  nodes207・depth19で即座にY0 hex
+  `308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181`
+  と一致（known valid cover）。Final stop時点nodes911,984・sol1、kill、全数
+  count・orbit breakdown・outside候補なし。K3571結論には不採用、completeness
+  未達を明記。Tracked `w37-c4-anchor-round37-20261227`clean-room counts・
+  anchor stats・最終enum status。
 - 意味：全2cover分類は二つのfixed anchor completion（C4代表・C5代表）へ厳密に
   還元。既知解conditional targetはC4 37,296・C5 6,260と有限で、完全列挙の
   具体的目的を与える。ただし全数anchor enumeration未完了、outside-six候補0、
