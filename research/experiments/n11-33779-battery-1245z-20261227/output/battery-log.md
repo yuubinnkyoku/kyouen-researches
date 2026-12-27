@@ -137,3 +137,12 @@
   detached; host also runs 30541 at maxpar 2); measurement
   ownership moves to the 1800z sandbox lineage, foreign publish
   triggers yield.
+- 18:43:23Z KEY_DONE 934096 (cold re-measure of the r2-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,765,107 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,713,079 / ttHits 3,676,450 / ttOv 2,523,933
+  clean; legal 105=105. Non-dual key. Wall_s ~100s/gate pass -
+  the host runs the co-hosted 30541 battery at maxpar 2 (3 node
+  procs on 2 cores); node counts are the deterministic quantity.
+- 16/62 done, 16 LOSS(2), WIN 0; fixed audit 16/16 PASS 0 FAIL;
+  runner r3 continues (781372 in flight), STOP_AT_WIN active.
