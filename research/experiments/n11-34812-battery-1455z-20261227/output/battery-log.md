@@ -114,3 +114,18 @@
   14s/10.2s), fixed audit 10/10 PASS 0 FAIL. Runner r4
   relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
   detached) on 555813 + 925763 cold.
+- 22:07Z takeover3 (2157z lane): orphan takeover after ~2h11m
+  publish silence (last publish ck6 dd27b827 19:56Z, 10/62; the
+  20:23Z r4 relaunch of the 7th-wave recovery produced no
+  further publishes in 1h44m - the 1907z session sandbox died
+  with r4, typical key cadence 10-25 min). Kit re-bridged 71/71
+  git-blob-SHA-1-exact from main, engine pins unchanged
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34812 ab5e7c19); k18cal TAKEOVER3 bracket
+  PASS 22:07:33Z (gate pp1/pp2 node-exact 2,794,769 result=2
+  both passes, solo wall 14s; third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean, wall 10.3s); fixed audit 10/10
+  PASS 0 FAIL (audit-takeover3-2157z.log). In-flight 555813
+  (30M battery, partial rows never published) + 925763
+  resume-safe cold (no done markers on main). Runner r5 next
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached).
