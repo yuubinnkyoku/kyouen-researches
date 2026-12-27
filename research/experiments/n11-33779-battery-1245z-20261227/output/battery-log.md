@@ -83,3 +83,17 @@
   pair-identical 3,737,980 clean; legal 104=104. Non-dual.
   10/62 done, 10 LOSS(2), WIN 0; fixed audit 10/10 PASS 0
   FAIL; 948996 + 949533 in flight.
+- ~13:45Z env reset killed runner r1 mid-flight with its
+  session sandbox (same failure class as the ~12:18Z reset on
+  the 1130z lane; the 32518-takeover runner r2 on this host
+  died with it) - in-flight 948996 + 949533 resume-safe cold
+  (no done markers, no completed-but-unpublished keys;
+  measured-evidence loss ZERO for this battery). Recovery:
+  kit re-bridged 67/67 blob-sha1-exact, engine pins unchanged
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce), k18cal RECOVERY bracket PASS 13:54:39Z (gate
+  2,794,769 node-exact pp1/pp2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean), fixed audit 10/10 PASS 0
+  FAIL; runner r2 relaunch 13:56:26Z (single instance, maxpar
+  2, STOP_AT_WIN, budget 100000s, setsid detached) on 948996
+  + 949533 cold.

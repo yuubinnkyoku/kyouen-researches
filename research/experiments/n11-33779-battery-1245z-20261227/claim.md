@@ -91,3 +91,21 @@ claim (1245z): class-33779 battery - u62-band viable_rank 206 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+Recovery addendum (1245z, 2026-12-27, ~13:45Z reset): env
+reset killed runner r1 (launched 12:54:49Z with the stake) and
+the 32518-takeover runner r2 sharing this host, with the
+session sandbox (same failure class as the ~12:18Z reset on
+the 1130z lane). In-flight 948996 + 949533 resume-safe cold
+(no done markers); zero completed-but-unpublished keys - all
+10 done keys were published as-you-go (ck1-ck4), measured-
+evidence loss zero. Kit re-bridged 67/67 blob-sha1-exact from
+main, engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce), k18cal RECOVERY bracket
+PASS 13:54:39Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean), fixed
+audit 10/10 PASS 0 FAIL. Runner r2 relaunches on the same
+protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) from 10/62 (10 LOSS(2), WIN 0) on 948996 + 949533
+cold. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch.
