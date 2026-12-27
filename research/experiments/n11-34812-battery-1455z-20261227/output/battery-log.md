@@ -164,3 +164,52 @@
   (audit-recovery4-2300z.log). Runner r6 relaunch (maxpar 2,
   STOP_AT_WIN, budget 100000s, setsid detached) on 944268 +
   954846 cold.
+- 23:13:06Z KEY_DONE 954846: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,114,242 4/4 result=2; third A/B
+  pair-identical 3,181,882 clean; legal 114=114. Non-dual.
+  Cold re-measure of the r5-death in-flight key (resume-safe,
+  r6 first completion). 13/62 done, 13 LOSS(2), WIN 0.
+- 23:22:55Z KEY_DONE 944268: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 10,343,825 4/4 result=2; third A/B
+  pair-identical 6,121,121 clean; legal 107=107. Non-dual.
+  Cold re-measure of the r5-death in-flight key (resume-safe).
+  14/62 done, 14 LOSS(2), WIN 0.
+- 23:24:28Z KEY_DONE 958297: WIN(1) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,106,456 4/4 result=1; third A/B
+  pair-identical 3,917,223 clean result=1 (two-impl WIN,
+  gate+third agree); legal 86=86. Single-service key (absent
+  from children-u62.csv - no dual, no cross-class witness
+  implication). STOP_FIRST_WIN marker written 23:24:28Z;
+  runner r6 launch loop: the already-read next lines
+  (961118 read ~23:13Z, 962223 read 23:22:55Z - both
+  pre-marker, the loop checks the marker per-line at read
+  time) still launched as slots freed; both ran to
+  completion within the call (see their entries below); the
+  961970 line then hit STOP_AT_WIN_PRESENT and the loop
+  broke. 15/62 done at this timestamp, 14 LOSS(2) + 1
+  WIN(1). TERMINAL: STOP_AT_WIN.
+- 23:29:59Z k18cal END PASS (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean).
+- 23:47:16Z KEY_DONE 962223: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,500,325 4/4 result=2; third A/B
+  pair-identical 5,762,544 clean; legal 106=106. Non-dual.
+  Read into the launch loop at 23:22:55Z (pre-marker; the
+  loop checks the stop marker per-line at read time, not at
+  launch time), launched 23:24:28Z when the 958297 slot
+  freed; completed within the runner call. The next line
+  (961970) hit the STOP_AT_WIN_PRESENT check and the loop
+  broke - no further keys launched. 17/62 done, 16 LOSS(2)
+  + 1 WIN(1). Runner r6 SLICE_END 23:47:17Z done=17/62
+  elapsed=2399 - battery TERMINAL (STOP_AT_WIN), no further
+  measurement.
+- 23:43:40Z KEY_DONE 961118: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,134,471 4/4 result=2; third A/B
+  pair-identical 4,965,118 clean; legal 105=105. Non-dual. Launched
+  23:22:55Z pre-marker (the launch loop checks the stop
+  marker per-line at read time, not at launch time - 961118
+  was read into the loop before 958297's STOP_FIRST_WIN
+  marker existed, so it launched when the 944268 slot
+  freed at 23:22:55Z, one launch before the WIN); completed
+  within the runner call. 16/62 done at that point, 15
+  LOSS(2) + 1 WIN(1).
