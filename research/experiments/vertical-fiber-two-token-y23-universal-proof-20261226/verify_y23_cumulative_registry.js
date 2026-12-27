@@ -508,9 +508,9 @@ function main() {
   // (C) C4t anchors (clip47 machine makeClip(47,48), per published C4t audit)
   var clip47 = makeClip(47, 48);
   var anchors = [
-    { z: 60, x: 108, R: 108, v: 1, opts: [0, 0, 2], ts: "0,0,0,0,0,48,0,48,-48,-48,-12" },
+    { z: 60, x: 108, R: 108, v: 1, opts: [2, 0, 0], ts: "0,0,0,0,0,48,0,48,-48,-48,-12" },
     { z: 60, x: 110, R: 110, v: 1, opts: [0, 0, 0], ts: "0,0,0,0,0,48,0,48,-48,-48,-10" },
-    { z: 58, x: 106, R: 106, v: 1, opts: [0, 0, 2], ts: "0,0,0,0,0,48,0,48,-48,-48,-10" }
+    { z: 58, x: 106, R: 106, v: 1, opts: [2, 0, 0], ts: "0,0,0,0,0,48,0,48,-48,-48,-10" }
   ];
   var anchorBad = 0;
   for (var ai = 0; ai < anchors.length; ai++) {
