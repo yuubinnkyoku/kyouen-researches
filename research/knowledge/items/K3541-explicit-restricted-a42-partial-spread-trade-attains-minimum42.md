@@ -1,6 +1,6 @@
 ---
 id: K3541
-title: "EXPLICIT a=42 restricted S0-contained partial-spread trade EXISTS analytically & computationally: F49のlinear functional λ(x0+x1w)=x0+x1、H=kerλ、T=F49\\H、A_s={a:λ(a)=cs}(s∈F7*)がc∈{0,2,5}の各々でnonsingular42 graphs・全8u multiset exact・R=T graphs⊂S0とcommon.verify valid→solver非依存に少なくとも3つのdistinct A sides/same R。Further corrected direct model全462 histogramsはCP-SAT/HiGHS両engineで唯一feasible k6 all-one m=(1,1,1,1,1,1)（他461両engine INFEASIBLE）。R/A各42 pairwise-skew partial spreads同一336点・hist{0:64,1:336}・indecomposable。K3534 a≥42 conditional computational boundはsharpでrestricted最小volume exactly42 attained（存在はunconditional analytic/explicit、no-smaller exclusionはconditional computational）"
+title: "EXPLICIT a=42 restricted S0-contained partial-spread trade EXISTS analytically & computationally: F49のlinear functional λ(x0+x1w)=x0+x1、H=kerλ、T=F49\\H、A_s={a:λ(a)=cs}(s∈F7*)がc∈{0,2,5}の各々でnonsingular42 graphs・全8u multiset exact・R=T graphs⊂S0とcommon.verify valid→solver非依存に少なくとも3つのdistinct A sides/same R。Further corrected direct model全462 histogramsはCP-SAT/HiGHS両engineで唯一feasible k6 all-one m=(1,1,1,1,1,1)（他461両engine INFEASIBLE）。R/A各42 pairwise-skew partial spreads同一336点・hist{0:64,1:336}・indecomposable。K3534 a≥42 conditional computational boundはsharpでrestricted最小volume exactly42 attained（存在はunconditional analytic/explicit、no-smaller exclusionはconditional computational）（round32 K3553: c=0,2,5はtracked spreads V13,V4,V2とのspread exchangeそのもの。任意restricted partial-spread tradeはexact a42/a49のみと完全分類）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -22,6 +22,9 @@ relations:
 - type: related
   target: K3390
   note: "既知explicit tradeはa24 partial-spread最小、a25 partial-spread、a28 nonpartial。本項a42は新規explicit restricted S0-contained partial-spread tradeで既知最大volume記録を更新。New orbit/asymmetric2cover発見ではない"
+- type: related
+  target: K3553
+  note: "Round32 exact spread-exchange classification: canonical c0,2,5 are V13,V4,V2 exchanges from S0; all restricted trades volumes42 or49 only"
 artifacts:
 - path: research/experiments/w37-a42-restricted-trade-round31-20261227/witness_lines.json
   role: data

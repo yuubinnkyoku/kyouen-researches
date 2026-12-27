@@ -1,6 +1,6 @@
 ---
 id: K3527
-title: "Rigorous restricted extendable-trade theorem: standard Desarguesian spread S0（F49^2 graphs y=t x）に一方R⊂S0を持つdisjoint equal-incidence partial-spread tradeは、選択L0,L∞∉Rのlinearized graph φ_i(x)=a_i x+b_i x^7 (b_i∈F7)でj=1..6 power-sum/Vandermondeによりn_s≡0 mod7(s≠0), n0=0⇒7|a。故にS0-extendable trade volume25,26,27,29..34,36..等は不存在、a28は126 b-histogramsまで縮約。Round29 K3530がFourier/exact modular rankでa28不存在・a7/14/21も排除→restricted nonempty tradeはa≥35（存在未主張）。Unqualified『全extendable partial spread⇒7|a』はfalse（tracked spread#231 base24 ordinary partial spreadで7∤24）、a24 trade sidesは1176 tracked spreadsに不含で本定理の仮説外（round30 K3534: a35 corrected computational排除→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。round31 K3541がsolver非依存analytic a42 explicit witnesses3件→bound sharp・restricted exact minimum42 attained、DRAT/Leanなし）"
+title: "Rigorous restricted extendable-trade theorem: standard Desarguesian spread S0（F49^2 graphs y=t x）に一方R⊂S0を持つdisjoint equal-incidence partial-spread tradeは、選択L0,L∞∉Rのlinearized graph φ_i(x)=a_i x+b_i x^7 (b_i∈F7)でj=1..6 power-sum/Vandermondeによりn_s≡0 mod7(s≠0), n0=0⇒7|a。故にS0-extendable trade volume25,26,27,29..34,36..等は不存在、a28は126 b-histogramsまで縮約。Round29 K3530がFourier/exact modular rankでa28不存在・a7/14/21も排除→restricted nonempty tradeはa≥35（存在未主張）。Unqualified『全extendable partial spread⇒7|a』はfalse（tracked spread#231 base24 ordinary partial spreadで7∤24）、a24 trade sidesは1176 tracked spreadsに不含で本定理の仮説外（round30 K3534: a35 corrected computational排除→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。round31 K3541がsolver非依存analytic a42 explicit witnesses3件→bound sharp・restricted exact minimum42 attained、DRAT/Leanなし）（round32 K3553: 全restricted S0-contained partial-spread tradeをspread exchangeで完全分類しnonempty volumeはexact42/49のみと判明。両方実在、a49は軸2本選択仮説の外だが本分類に含まれる）"
 kind: proposition
 status: proved
 topics: [geometry, certificates]
@@ -28,6 +28,9 @@ relations:
   target: K3541
   note: "Round31 analytic c=0,2,5 family yields3 explicit restricted a42 trades; a≥42 bound sharp and minimum42 attained."
 
+- type: related
+  target: K3553
+  note: "Round32 exact structural classification gives only a42/a49 restricted trades, both existing; explains and strengthens earlier exclusions and includes a49 outside axis-selection hypothesis"
 artifacts:
 - path: research/experiments/w37-extendable-moments-round28-20261227/REPORT.md
   role: source

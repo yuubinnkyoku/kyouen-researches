@@ -1,0 +1,19 @@
+tracked spreads: 1176 S0 idx8 size50; R(T) reconstructed ok; D = [0, 57, 126, 188, 250, 263, 325, 387]
+all tracked V containing D: [2, 4, 8, 13] | non-S0 class: [2, 4, 13]
+  V 2 interS0 size 8 |A| 42 analytic c [5]
+  V 4 interS0 size 8 |A| 42 analytic c [2]
+  V 8 interS0 size 50 |A| 0 analytic c []
+  V 13 interS0 size 8 |A| 42 analytic c [0]
+  c 0 A lines match stored True A U D -> tracked 13 common.verify ok True partial True hist {'0': 64, '1': 336}
+  c 2 A lines match stored True A U D -> tracked 4 common.verify ok True partial True hist {'0': 64, '1': 336}
+  c 5 A lines match stored True A U D -> tracked 2 common.verify ok True partial True hist {'0': 64, '1': 336}
+all other 1175 by intersection with S0: sizes {8: 350, 1: 50} distinct 400 multiplicity {2: 175, 3: 175, 6: 50}
+875 int8 partners: distinct D 350 class size hist {2: 175, 3: 175}
+300 int1 partners: distinct singleton D 50 class size hist {6: 50}
+global pair hist {1: 176400, 8: 514500} ordered int8 1029000 distinct 42-sides 411600 distinct unordered side pairs 514500
+  CP-SAT solution 0 c 5 -> tracked V 2 A==V\S0 True common.verify ok True
+  CP-SAT solution 1 c 2 -> tracked V 4 A==V\S0 True common.verify ok True
+  CP-SAT solution 2 c 0 -> tracked V 13 A==V\S0 True common.verify ok True
+solver A sets == tracked V\S0 sets: True extras 0
+elapsed seconds: 9.609
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\a42-classify-round32\results\tracked_classification.json

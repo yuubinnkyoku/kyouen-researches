@@ -1,6 +1,6 @@
 ---
 id: K3534
-title: "Restricted S0-contained a35不存在（corrected computational）: a35全66 histograms（k4 mixed(2,1,1,1)60 + k5 all1 six）をdirect 0-1 multiset modelでOR-Tools CP-SAT・HiGHS MILP両engine 66/66 INFEASIBLE（各class sum=7m_s,total35）。Independent auditor別F49 modelでk1..5全252 histogramsも両integer engine INFEASIBLE 252/252。途中factor-7 bug（class sum=m_s→total5 vs y35のvacuous INF）をauditorが検出・両者修正済み。K3527 7|a・K3530 a≤28排除と合わせrestricted nonempty S0-contained tradeはa≥42 conditional computational（round31 K3541がsolver非依存analytic family c=0,2,5×3 distinct A sides・common.verify validのexplicit a42 tradeを発見、bound sharp・restricted exact minimum42 attained。No-smaller exclusionはconditional computational、DRAT/Farkas/Lean proofなし）"
+title: "Restricted S0-contained a35不存在（corrected computational）: a35全66 histograms（k4 mixed(2,1,1,1)60 + k5 all1 six）をdirect 0-1 multiset modelでOR-Tools CP-SAT・HiGHS MILP両engine 66/66 INFEASIBLE（各class sum=7m_s,total35）。Independent auditor別F49 modelでk1..5全252 histogramsも両integer engine INFEASIBLE 252/252。途中factor-7 bug（class sum=m_s→total5 vs y35のvacuous INF）をauditorが検出・両者修正済み。K3527 7|a・K3530 a≤28排除と合わせrestricted nonempty S0-contained tradeはa≥42 conditional computational（round31 K3541がsolver非依存analytic family c=0,2,5×3 distinct A sides・common.verify validのexplicit a42 tradeを発見、bound sharp・restricted exact minimum42 attained。No-smaller exclusionはconditional computational、DRAT/Farkas/Lean proofなし）（round32 K3553: spread-exchange完全分類によりnonempty restricted tradeはexact a42/a49のみと構造的に判明→a35以下不存在はsolver statusesに依らず従う。a42・a49とも実在）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -22,6 +22,9 @@ relations:
   target: K3541
   note: "Round31 explicit analytic a42 witnesses c=0,2,5 attain a≥42 bound; exact restricted minimum volume42 achieved."
 
+- type: related
+  target: K3553
+  note: "Round32 structural classification supersedes the computational lower exclusion: restricted nonempty trades exactly a42 or49, both explicitly existing"
 artifacts:
 - path: research/experiments/w37-a35-impossibility-round30-20261227/README.md
   role: source

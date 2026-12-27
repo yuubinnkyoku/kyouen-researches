@@ -1,0 +1,609 @@
+{
+ "task": "task-151 / round32 spread-exchange a42 and a49",
+ "verdict": {
+  "theorem_verified": true,
+  "new_2cover_found": false,
+  "new_2cover_reason": "No known/tracked-orbit 2cover contains either side of any exchange trade (both orientations), and no 2cover at all contains any fixed-S0 a42 or a49 R-side under exact CaDiCaL UNSAT; hence no single-exchange switch or anchored residual completion produces a 2cover for the tested sides."
+ },
+ "exchange": {
+  "global_pairs": {
+   "unordered_pairs_checked": 690900,
+   "intersection_hist": {
+    "1": 176400,
+    "8": 514500
+   },
+   "disjoint_pairs": 0,
+   "pairs_intersection8": 514500,
+   "pairs_intersection1": 176400
+  },
+  "global_intersection8_trades": {
+   "ordered_pairs": 1029000,
+   "distinct_oriented_trades_RA": 1029000,
+   "distinct_unordered_trades": 514500,
+   "distinct_side_masks": 411600,
+   "side_mask_sizes": {
+    "42": 2058000
+   }
+  },
+  "global_intersection1_trades": {
+   "ordered_pairs": 352800,
+   "distinct_oriented_trades_RA": 352800,
+   "distinct_unordered_trades": 176400,
+   "distinct_side_masks": 58800,
+   "side_mask_sizes": {
+    "49": 705600
+   }
+  },
+  "S0_index8": {
+   "partner_intersection_hist_excluding_self": {
+    "1": 300,
+    "8": 875
+   },
+   "n_partners_intersection8": 875,
+   "n_partners_intersection1": 300
+  },
+  "a42_fixedS0_structure": {
+   "distinct_R": 350,
+   "distinct_D": 350,
+   "distinct_A": 875,
+   "partners_per_D_hist": {
+    "2": 175,
+    "3": 175
+   },
+   "spreads_containing_D_incl_S0_hist": {
+    "3": 175,
+    "4": 175
+   },
+   "R_size": 42,
+   "A_size": 42,
+   "D_size": 8,
+   "support_points": 336,
+   "outside_points": 64,
+   "loads_hist": {
+    "0": 64,
+    "1": 336
+   },
+   "all_875_common_verify_ok": true,
+   "all_875_pairwise_skew_both_sides": true,
+   "all_875_S0_R_union_D_and_T_A_union_D": true,
+   "witness_D": [
+    0,
+    57,
+    126,
+    188,
+    250,
+    263,
+    325,
+    387
+   ],
+   "witness_R": [
+    67,
+    77,
+    80,
+    90,
+    93,
+    103,
+    106,
+    116,
+    129,
+    139,
+    142,
+    152,
+    155,
+    165,
+    175,
+    178,
+    191,
+    201,
+    204,
+    214,
+    224,
+    227,
+    237,
+    240,
+    253,
+    273,
+    276,
+    286,
+    289,
+    299,
+    302,
+    312,
+    322,
+    335,
+    338,
+    348,
+    351,
+    361,
+    371,
+    374,
+    384,
+    397
+   ],
+   "spreads_containing_witness_D": [
+    2,
+    4,
+    8,
+    13
+   ]
+  },
+  "a42_partners_verified": 875,
+  "a42_partner_checks_all_ok": true,
+  "a49_fixedS0_structure": {
+   "partners_verified": 300,
+   "all_300_common_verify_ok": true,
+   "all_300_pairwise_skew_both_sides": true,
+   "distinct_shared_lines": 50,
+   "partners_per_shared_line_hist": {
+    "6": 50
+   },
+   "distinct_R": 50,
+   "distinct_A": 300,
+   "R_size": 49,
+   "A_size": 49,
+   "D_size": 1,
+   "support_points": 392,
+   "outside_points": 8,
+   "loads_hist": {
+    "0": 8,
+    "1": 392
+   }
+  },
+  "a49_example_index0_index25": {
+   "shared_line": [
+    0
+   ],
+   "R": [
+    57,
+    65,
+    73,
+    81,
+    89,
+    97,
+    105,
+    107,
+    115,
+    123,
+    131,
+    139,
+    147,
+    148,
+    157,
+    165,
+    173,
+    181,
+    189,
+    190,
+    198,
+    207,
+    215,
+    223,
+    231,
+    232,
+    240,
+    248,
+    257,
+    265,
+    273,
+    274,
+    282,
+    290,
+    298,
+    307,
+    315,
+    316,
+    324,
+    332,
+    340,
+    348,
+    357,
+    358,
+    366,
+    374,
+    382,
+    390,
+    398
+   ],
+   "A": [
+    58,
+    66,
+    74,
+    82,
+    90,
+    98,
+    99,
+    108,
+    116,
+    124,
+    132,
+    140,
+    141,
+    149,
+    158,
+    166,
+    174,
+    182,
+    183,
+    191,
+    199,
+    208,
+    216,
+    224,
+    225,
+    233,
+    241,
+    249,
+    258,
+    266,
+    267,
+    275,
+    283,
+    291,
+    299,
+    308,
+    309,
+    317,
+    325,
+    333,
+    341,
+    349,
+    351,
+    359,
+    367,
+    375,
+    383,
+    391,
+    399
+   ],
+   "U": 0,
+   "V": 25,
+   "common_verify_ok": true,
+   "incidence_hist": {
+    "0": 8,
+    "1": 392
+   },
+   "edges": 392,
+   "indecomposable": true,
+   "component_sizes": [
+    [
+     49,
+     49
+    ]
+   ]
+  },
+  "a49_example_matches_lead_lists": true,
+  "analytic_family_matches": {
+   "0": {
+    "T": 13,
+    "A_equals_partner": true,
+    "R_equals_witness": true,
+    "D": [
+     0,
+     57,
+     126,
+     188,
+     250,
+     263,
+     325,
+     387
+    ],
+    "spread_containing_A": [
+     13
+    ]
+   },
+   "2": {
+    "T": 4,
+    "A_equals_partner": true,
+    "R_equals_witness": true,
+    "D": [
+     0,
+     57,
+     126,
+     188,
+     250,
+     263,
+     325,
+     387
+    ],
+    "spread_containing_A": [
+     4
+    ]
+   },
+   "5": {
+    "T": 2,
+    "A_equals_partner": true,
+    "R_equals_witness": true,
+    "D": [
+     0,
+     57,
+     126,
+     188,
+     250,
+     263,
+     325,
+     387
+    ],
+    "spread_containing_A": [
+     2
+    ]
+   }
+  },
+  "timings": {
+   "global": 9.079655647277832,
+   "a42_fixedS0": 11.38979172706604,
+   "a49_fixedS0": 4.28354024887085,
+   "total": 32.0818817615509
+  }
+ },
+ "known_containment_scan": {
+  "sources": {
+   "literal10080": 10080,
+   "orbit39000": 39000,
+   "orbit_distinct": 38996,
+   "union_distinct": 49069
+  },
+  "orientation": "both R and A as contained side with the other side disjoint",
+  "hits_total": 0,
+  "hits_valid": 0,
+  "a42": {
+   "label": "a42",
+   "n_pairs": 875,
+   "sum_contain_R_lit": 0,
+   "sum_contain_A_lit": 0,
+   "sum_contain_R_orb": 0,
+   "sum_contain_A_orb": 0,
+   "max_overlap_R_lit": 23,
+   "max_overlap_A_lit": 29,
+   "max_overlap_R_orb": 29,
+   "max_overlap_A_orb": 29
+  },
+  "a42_contain_R_lit_dist": {
+   "0": 875
+  },
+  "a42_contain_A_lit_dist": {
+   "0": 875
+  },
+  "a49": {
+   "label": "a49",
+   "n_pairs": 300,
+   "sum_contain_R_lit": 0,
+   "sum_contain_A_lit": 0,
+   "sum_contain_R_orb": 0,
+   "sum_contain_A_orb": 0,
+   "max_overlap_R_lit": 23,
+   "max_overlap_A_lit": 30,
+   "max_overlap_R_orb": 30,
+   "max_overlap_A_orb": 30
+  },
+  "a49_contain_R_lit_dist": {
+   "0": 300
+  },
+  "a49_contain_A_lit_dist": {
+   "0": 300
+  },
+  "a49_pair0_25_hits": 0
+ },
+ "residual_a42": {
+  "distinct_R_tested": 350,
+  "fixes": "R42=S0\\D, D ranging over all 350 distinct intersection-8 D; 875 partners collapse to 350 R",
+  "solver": "PySAT 1.9.dev27 CaDiCaL195, lean CNF (pairwise at-most + at-least clauses per point; redundant totalizer omitted)",
+  "status_hist": {
+   "UNSAT": 350
+  },
+  "wall_seconds_min_mean_max": [
+   2.22110652923584,
+   3.8933204657690865,
+   8.344740867614746
+  ],
+  "clauses_per_instance": [
+   11488
+  ],
+  "n_solutions": 0,
+  "all_unsat": true
+ },
+ "residual_a49": {
+  "distinct_R_tested": 50,
+  "fixes": "R49=S0-{line}, all 50 lines of S0=index8",
+  "solver": "same CaDiCaL195 lean CNF",
+  "status_hist": {
+   "UNSAT": 50
+  },
+  "wall_seconds_min_mean_max": [
+   0.9317722320556641,
+   1.3705879640579224,
+   2.2450695037841797
+  ],
+  "clauses_per_instance": [
+   9136
+  ],
+  "all_unsat": true,
+  "lead_pair_U0_V25_R49": {
+   "status": "UNSAT",
+   "wall": 1.2289981842041016,
+   "clauses": 9136
+  },
+  "process_total_wall": 17.14846444129944
+ },
+ "residual_cross_checks": {
+  "cpsat_sample": {
+   "3": {
+    "status": "INFEASIBLE",
+    "wall": 13.664795398712158,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "0": {
+    "status": "INFEASIBLE",
+    "wall": 18.997889041900635,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "1": {
+    "status": "UNKNOWN",
+    "wall": 20.008771896362305,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "9": {
+    "status": "UNKNOWN",
+    "wall": 20.108242511749268,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "2": {
+    "status": "UNKNOWN",
+    "wall": 20.01490068435669,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "4": {
+    "status": "UNKNOWN",
+    "wall": 20.000307083129883,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "11": {
+    "status": "UNKNOWN",
+    "wall": 20.020947694778442,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "14": {
+    "status": "UNKNOWN",
+    "wall": 20.0148708820343,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "25": {
+    "status": "INFEASIBLE",
+    "wall": 9.157065629959106,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "21": {
+    "status": "UNKNOWN",
+    "wall": 20.08090853691101,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "22": {
+    "status": "UNKNOWN",
+    "wall": 20.134267330169678,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "23": {
+    "status": "UNKNOWN",
+    "wall": 20.01650094985962,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "24": {
+    "status": "UNKNOWN",
+    "wall": 20.033591508865356,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "26": {
+    "status": "UNKNOWN",
+    "wall": 20.01617693901062,
+    "workers": 2,
+    "time_limit": 20.0
+   },
+   "27": {
+    "status": "UNKNOWN",
+    "wall": 20.01195740699768,
+    "workers": 2,
+    "time_limit": 20.0
+   }
+  },
+  "sat_sample": {
+   "0": {
+    "status": "UNSAT",
+    "wall": 3.393798589706421
+   },
+   "2": {
+    "status": "UNSAT",
+    "wall": 3.757190227508545
+   },
+   "3": {
+    "status": "UNSAT",
+    "wall": 3.3341479301452637
+   },
+   "4": {
+    "status": "UNSAT",
+    "wall": 3.7935879230499268
+   },
+   "1": {
+    "status": "UNSAT",
+    "wall": 6.1688315868377686
+   },
+   "14": {
+    "status": "UNSAT",
+    "wall": 2.9850268363952637
+   },
+   "9": {
+    "status": "UNSAT",
+    "wall": 3.3697869777679443
+   },
+   "22": {
+    "status": "UNSAT",
+    "wall": 3.363729953765869
+   },
+   "11": {
+    "status": "UNSAT",
+    "wall": 4.8287482261657715
+   },
+   "21": {
+    "status": "UNSAT",
+    "wall": 3.2470479011535645
+   },
+   "25": {
+    "status": "UNSAT",
+    "wall": 2.6509745121002197
+   },
+   "27": {
+    "status": "UNSAT",
+    "wall": 3.487410545349121
+   },
+   "26": {
+    "status": "UNSAT",
+    "wall": 2.9802002906799316
+   },
+   "24": {
+    "status": "UNSAT",
+    "wall": 3.403949737548828
+   },
+   "23": {
+    "status": "UNSAT",
+    "wall": 4.028452396392822
+   }
+  },
+  "cpsat_k2": {
+   "status": "INFEASIBLE",
+   "wall": 1.4938087463378906,
+   "workers": 8
+  },
+  "highs_k2": {
+   "status": "2",
+   "wall": 49.292097330093384,
+   "message": "The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None)"
+  }
+ },
+ "artifact_sha256": {
+  "build_summary.out": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "exchange_results.json": "722cf4ffbc60822c22aaf9991ece97026cc12306003be281cc34913b2c8909a5",
+  "known_containment_scan.json": "5796d0b84edc027270eeeb5f6c11ba3b97d8440b5b3641d4b67b1d8526c1c2bf",
+  "known_containment_scan.out": "f936838802106ef2e1fffb3ecd1883f9d9e3f7f23cd602553f3dff16b441af28",
+  "partner_witness_lists.json": "05b0cfb94b89947c63b0116a54aebdf9c24f52eda56281cb41f3b58ee874cc9f",
+  "residual_a42_sat_all350.jsonl": "3b21dc5d7cd494ebdf667546b47bf04294d4f47103238ebecbe3813c7c567409",
+  "residual_a42_sat_all350.log": "b73b51344ca693a350f248e21279aff049f074524e066dbf834152a3fa1c698b",
+  "residual_a49_sat.json": "05cc83ffa829327bded8395f14f60dec9877d25ce410393393cf4a7785853391",
+  "residual_a49_sat.log": "52d211ddd8107f88e390154649d7511edf312d3a5fabe1d975097a3909e723d2",
+  "residual_sample_cpsat.jsonl": "ef35818725c0fb13e0983ee462e7d231c2cbad26b255b9474fd50c757e4d6cb7",
+  "residual_sample_sat.jsonl": "80ec543545c59f88a2b875fe930dc6ce0f029c8cbbf61a6d50fd6d16f5367b4d",
+  "residual_sat_k2.jsonl": "0234f0e8283cca1f17ac45c23978e8e64c6d02299bb130f07baa0b42fa391b03",
+  "summary.json": "9b936f73d6dae32976a55d6d550de366c4df23d5f21d566c91be3cc4f367c4fa",
+  "verify_exchange.out": "249eea54d7e561210e04bc377e8488504df11e6b53d4d0777696ea28336be86f"
+ }
+}

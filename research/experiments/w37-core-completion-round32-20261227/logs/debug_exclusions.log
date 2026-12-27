@@ -1,0 +1,60 @@
+=== c 76
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0084s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0026s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0026s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0013s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.0400s branches=1 conflicts=1
+=== c 72
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0041s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0030s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0028s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0015s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.0558s branches=1 conflicts=1
+=== c 68
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0057s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0047s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0044s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0028s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1142s branches=1 conflicts=1
+=== c 67
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rt', 'Rs'] elapsed=0.0044s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0032s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0033s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0019s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1150s branches=1 conflicts=1
+=== c 65
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0048s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0034s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0033s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0018s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1421s branches=2 conflicts=2
+=== c 64
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rt', 'Rs'] elapsed=0.0057s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0033s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0032s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0016s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1440s branches=1 conflicts=1
+=== c 63
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0052s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0053s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0039s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0047s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1949s branches=1 conflicts=1
+=== c 62
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0054s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0031s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0033s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0019s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1571s branches=1 conflicts=1
+=== c 61
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0055s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0040s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0038s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0020s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.1973s branches=1 conflicts=1
+=== c 60
+  none             presolve=True status=OPTIMAL    sols=2 kinds=['Rs', 'Rt'] elapsed=0.0047s branches=5 conflicts=0
+  exclude_Rs(N)    presolve=True status=OPTIMAL    sols=1 kinds=['Rt'] elapsed=0.0038s branches=0 conflicts=0
+  exclude_Rt(P)    presolve=True status=OPTIMAL    sols=1 kinds=['Rs'] elapsed=0.0123s branches=0 conflicts=0
+  exclude_both     presolve=True status=INFEASIBLE sols=0 kinds=[] elapsed=0.0020s branches=0 conflicts=0
+  exclude_both     presolve=False status=INFEASIBLE sols=0 kinds=[] elapsed=0.2221s branches=2 conflicts=2

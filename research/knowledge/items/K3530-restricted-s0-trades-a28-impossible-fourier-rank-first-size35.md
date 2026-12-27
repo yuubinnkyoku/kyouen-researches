@@ -1,6 +1,6 @@
 ---
 id: K3530
-title: "Rigorous restricted a28 nonexistence: S0-contained equal-incidence tradeのA-sideをmultiset {a_i+b_i u}=T（全u∈μ8）とし、additive Fourier＋exact modular rankでk=|B|≤3はFourier係数全消失→uniform contradiction、k=4は7点classesがD-slope affine F7-lines→全4本parallel→quotient F7でS1=Σs=S2=Σs²=0が必要だがF7*の4-subsetに不可能。全126 b-histograms消去。K3527 7|aと合わせ同restricted nonempty tradeはa≥35（存在未主張）。独立auditor7 primesでrank再現・論理gapなし（round30 K3534: a35全66 histogramsもcorrected CP-SAT/HiGHS両engine INFEASIBLE→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。round31 K3541がsolver非依存analytic a42 explicit witnesses3件→bound sharp・restricted exact minimum42 attained、DRAT/Leanなし）"
+title: "Rigorous restricted a28 nonexistence: S0-contained equal-incidence tradeのA-sideをmultiset {a_i+b_i u}=T（全u∈μ8）とし、additive Fourier＋exact modular rankでk=|B|≤3はFourier係数全消失→uniform contradiction、k=4は7点classesがD-slope affine F7-lines→全4本parallel→quotient F7でS1=Σs=S2=Σs²=0が必要だがF7*の4-subsetに不可能。全126 b-histograms消去。K3527 7|aと合わせ同restricted nonempty tradeはa≥35（存在未主張）。独立auditor7 primesでrank再現・論理gapなし（round30 K3534: a35全66 histogramsもcorrected CP-SAT/HiGHS両engine INFEASIBLE→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。round31 K3541がsolver非依存analytic a42 explicit witnesses3件→bound sharp・restricted exact minimum42 attained、DRAT/Leanなし）（round32 K3553: 全restricted S0-contained partial-spread tradeをspread exchangeで完全分類しnonempty volumeはexact42/49のみと判明。両方実在、a49は軸2本選択仮説の外だが本分類に含まれる）"
 kind: proposition
 status: proved
 topics: [geometry, certificates]
@@ -25,6 +25,9 @@ relations:
   target: K3541
   note: "Round31 analytic c=0,2,5 family yields3 explicit restricted a42 trades; a≥42 bound sharp and minimum42 attained."
 
+- type: related
+  target: K3553
+  note: "Round32 exact structural classification gives only a42/a49 restricted trades, both existing; explains and strengthens earlier exclusions and includes a49 outside axis-selection hypothesis"
 artifacts:
 - path: research/experiments/w37-a28-impossibility-round29-20261227/REPORT.md
   role: proof

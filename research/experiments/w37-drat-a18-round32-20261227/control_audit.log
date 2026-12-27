@@ -1,0 +1,20 @@
+byte regressions: target19 vs tracked round31; target23/24 vs tracked round27, target22 vs tracked round28, target20 vs corrected tracked round29: identical DIMACS bytes on 5 samples each
+diagnostic only: tracked round27 on-disk CNFs are earlier pilot-layout files; target23/24 encoder-output byte regressions above are exact
+fresh target18 x block bound=17 aux=3692 clauses=20705 top=4035
+target18 m= 96 idx=   16 nv=4985 clauses=36003 base=12116 x(3692,20705) y(854,3182) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m= 98 idx=    8 nv=5003 clauses=36099 base=12146 x(3692,20705) y(870,3248) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m= 99 idx=    3 nv=5014 clauses=36189 base=12201 x(3692,20705) y(880,3283) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=100 idx=    1 nv=5051 clauses=36498 base=12201 x(3692,20705) y(916,3592) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=101 idx=    4 nv=5060 clauses=36551 base=12221 x(3692,20705) y(924,3625) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=102 idx=   56 nv=5069 clauses=36629 base=12266 x(3692,20705) y(932,3658) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=103 idx=    0 nv=5078 clauses=36681 base=12285 x(3692,20705) y(940,3691) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=104 idx=   60 nv=5087 clauses=36719 base=12290 x(3692,20705) y(948,3724) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=111 idx=  632 nv=5152 clauses=37137 base=12452 x(3692,20705) y(1006,3980) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+target18 m=126 idx= 9219 nv=5317 clauses=38329 base=12782 x(3692,20705) y(1156,4842) x:17 SAT/16,18 UNSAT y:10 SAT/9,11 UNSAT joint OK
+a24 control idx7890 m 101 nv 5060 clauses 36534
+a24 solve True wall 0.6119 stats {'restarts': 66, 'conflicts': 4566, 'decisions': 5518, 'propagations': 1040720}
+P [0, 64, 91, 95, 144, 148, 159, 168, 170, 176, 192, 225, 241, 268, 281, 291, 308, 313, 337, 352, 365, 374, 383, 391]
+N [1, 13, 19, 25, 31, 36, 43, 51, 70, 88, 151, 161, 163, 173, 178, 227, 270, 282, 306, 315, 355, 370, 373, 381]
+a24 decoded model accepted by tracked verify_found.py; P/N sizes 24 24
+tracked round25 a24 FOUND witness accepted under forced x/y projection; equals tracked sets
+CONTROL AUDIT OK 37 checks elapsed 52.26 s

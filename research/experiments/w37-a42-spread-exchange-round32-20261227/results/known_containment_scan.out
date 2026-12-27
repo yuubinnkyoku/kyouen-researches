@@ -1,0 +1,87 @@
+literal 10080 orbit 39000 orbit_uniq 38996 union 49069
+literal load failures 0 orbit load failures 0
+a42 done 81.6049530506134 hits 0
+a49 done 99.20768451690674 hits 0
+{
+ "sources": {
+  "literal10080": 10080,
+  "orbit39000": 39000,
+  "orbit_distinct": 38996,
+  "union_distinct": 49069
+ },
+ "hits_total": 0,
+ "hits_valid": 0,
+ "a42": {
+  "label": "a42",
+  "n_pairs": 875,
+  "sum_contain_R_lit": 0,
+  "sum_contain_A_lit": 0,
+  "sum_contain_R_orb": 0,
+  "sum_contain_A_orb": 0,
+  "max_overlap_R_lit": 23,
+  "max_overlap_A_lit": 29,
+  "max_overlap_R_orb": 29,
+  "max_overlap_A_orb": 29,
+  "contain_R_lit_dist": {
+   "0": 875
+  },
+  "contain_A_lit_dist": {
+   "0": 875
+  },
+  "max_R_lit_hist": {
+   "0": 5440,
+   "1": 65280,
+   "2": 167280,
+   "3": 992,
+   "4": 11424,
+   "5": 111360,
+   "6": 559968,
+   "7": 1393536,
+   "8": 1798272,
+   "9": 831808,
+   "10": 27776,
+   "11": 177920,
+   "12": 607296,
+   "13": 996192,
+   "14": 1123648,
+   "15": 609664,
+   "16": 111344,
+   "17": 13024,
+   "18": 46400,
+   "19": 58912,
+   "20": 59072,
+   "21": 36320,
+   "22": 6016,
+   "23": 1056
+  }
+ },
+ "a49": {
+  "label": "a49",
+  "n_pairs": 300,
+  "sum_contain_R_lit": 0,
+  "sum_contain_A_lit": 0,
+  "sum_contain_R_orb": 0,
+  "sum_contain_A_orb": 0,
+  "max_overlap_R_lit": 23,
+  "max_overlap_A_lit": 30,
+  "max_overlap_R_orb": 30,
+  "max_overlap_A_orb": 30,
+  "contain_R_lit_dist": {
+   "0": 300
+  },
+  "contain_A_lit_dist": {
+   "0": 300
+  },
+  "max_R_lit_hist": {
+   "1": 3264,
+   "2": 78336,
+   "8": 290304,
+   "9": 1322496,
+   "15": 400896,
+   "16": 851904,
+   "22": 35328,
+   "23": 41472
+  }
+ }
+}
+wall 99.22276091575623

@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3390
   note: "Round6 spread pack1176 exhaustive claimを独立検証。Spread対S∪T由来のvolume50 trade/new2cover構成は不存在。Trade最小24の既知a24/a25等とは別"
+- type: related
+  target: K3553
+  note: "Round32 spread-exchange theorem uses global spread pair intersection{1,8}: removing common D gives all restricted a42/a49 trades; counts514500/176400 unordered"
 artifacts:
 - path: research/experiments/w37-global-spreads-round30-20261227/README.md
   role: source

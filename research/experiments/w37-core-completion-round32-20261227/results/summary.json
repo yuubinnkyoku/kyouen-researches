@@ -1,0 +1,41 @@
+{
+  "task": "task-152",
+  "scope": "third completions of lex-first known10080 pair cores via exact residual solving",
+  "tracked_edits": false,
+  "commits": false,
+  "requested_top10_overlaps": [76,72,68,67,65,64,63,62,61,60],
+  "top10_result": "each has exactly two completions s,t; excluded-both CP-SAT INFEASIBLE; c=76 also direct connected-bipartite proof",
+  "all69_extension": {
+    "status_counts": {"INFEASIBLE": 43, "OPTIMAL": 6, "FEASIBLE": 2, "UNKNOWN": 18},
+    "exact_status_cores": 49,
+    "bounded_or_unknown_cores": 20,
+    "cores_with_additional_completions": [52,35,32,28,25,23,21,8],
+    "additional_completions_found": 12,
+    "additional_literal_known10080": 9,
+    "additional_outside_literal_known10080": 3
+  },
+  "outside_known10080_candidates": {
+    "count": 3,
+    "all_valid_100line_load2": true,
+    "all_non_B_fixed": true,
+    "all_profile_H_A": true,
+    "all_known1428_orbit_hits": true,
+    "not_new_orbit_or_asymmetric": true,
+    "candidates": [
+      {"id":"A1","core_c":23,"lex_pair":[0,68],"hit_step":42888,"mask_sha256":"4d8fb36941db84ec70720c5c5f3c1942592784b7150a1602b3f34c3ac6fc6a6f"},
+      {"id":"A2","core_c":23,"lex_pair":[0,68],"hit_step":82018,"mask_sha256":"6a48c6bd7ca646c616efe5374aa55f2b3f16d275074540f88a774895005dbcd2"},
+      {"id":"A3","core_c":8,"lex_pair":[0,2522],"hit_step":177752,"mask_sha256":"7505fb9be1704fcc136b3a86042be00954169b262b8592b324b5db5019b63fa4"}
+    ]
+  },
+  "artifacts": {
+    "report": "scratch/core-completion-round32/REPORT.md",
+    "readme": "scratch/core-completion-round32/README.md",
+    "status_table": "scratch/core-completion-round32/results/status_by_core.tsv",
+    "candidates": "scratch/core-completion-round32/results/candidates_new_explicit.json",
+    "known_other_completions": "scratch/core-completion-round32/results/additional_known10080_completions.json",
+    "independent_verification": "scratch/core-completion-round32/results/independent_verification.json",
+    "walk": "scratch/core-completion-round32/results/spwalk_membership.tsv",
+    "scripts": "scratch/core-completion-round32/scripts/"
+  },
+  "verdict": "No new orbit/profile/asymmetric cover. Exact negatives for top ten cores. Outside-known covers are valid non-B-fixed known-orbit transports."
+}

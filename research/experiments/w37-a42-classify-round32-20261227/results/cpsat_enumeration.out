@@ -1,0 +1,9 @@
+CP-SAT model built: 246 x vars (246 expected), 384 t,u rows, 6 class rows; rhs histogram {1: 42, 0: 6}; eq length histogram {5: 336, 6: 48}
+ortools version 9.15.6755; enumerate_all_solutions=True, workers=1, seed=1, time_limit=120.0, max_solutions=100000
+solution idx=0 t=0.082s matches_c=5 valid=True
+solution idx=1 t=0.085s matches_c=2 valid=True
+solution idx=2 t=0.087s matches_c=0 valid=True
+status: OPTIMAL solutions: 3 known: 3 by_c: {5: 1, 2: 1, 0: 1} extras: 0 distinct: 3 all_valid: True
+wall seconds: 0.102 solver wall: 0.08 conflicts: 1 branches: 1852
+VERDICT: CP-SAT SearchForAllSolutions COMPLETE: status OPTIMAL, exactly 3 x solutions for fixed y=T; 3 match analytic c=0,2,5, 0 extras; all validations ok=True.
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\a42-classify-round32\results\cpsat_enumeration.json
