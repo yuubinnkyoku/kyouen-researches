@@ -194,3 +194,15 @@
   authoritative); b3/b4 done 16,228,238 result=2, third A
   result=2 clean 18,994,006 / ttHits 9,614,217 (B in flight).
   18/62 done, 18 LOSS(2), WIN 0 unchanged.
+- 20:19Z TAKEOVER 5 (2000z lane): third orphan takeover - the
+  1630z lane died after the 17:23:34Z takeover4 stake (no
+  publish for ~165 min; runner r6 was mid-933364 third B).
+  Bridge 119/119 git-blob-exact, engine pins unchanged; fixed
+  audit 18/18 PASS 0 FAIL; k18cal TAKEOVER5 bracket PASS
+  20:19:05Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean). Runner r7 relaunched
+  maxpar 2 (solo host, 2 node procs / 2 cores, lane guideline).
+  933364 resumes at third B (gate b1-b4 + third A published by
+  the 1630z stake); 934423 cold. 18/62 done, 18 LOSS(2), WIN 0
+  unchanged. Ownership: 2000z lane (foreign publish triggers
+  yield).
