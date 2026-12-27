@@ -129,3 +129,21 @@
   (30M battery, partial rows never published) + 925763
   resume-safe cold (no done markers on main). Runner r5 next
   (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached).
+- 22:49:02Z KEY_DONE 925763 (r5): LOSS(2) @30M battery
+  standard clean. Gate pp1-pp4 @15M INDET budget-exact
+  15,000,000 x4 -> BATTERY30M b1-b4 node-exact 22,662,737 4/4
+  result=2; third A/B @30M pair-identical 27,802,825 / ttHits
+  13,851,400 clean result=2; legal 108=108. Non-dual. Cold
+  re-measure of the r4-death in-flight key (no done marker at
+  takeover3); LOSS => no witness. 11/62 done, 11 LOSS(2),
+  WIN 0.
+- 22:50:34Z KEY_DONE 555813 (r5): LOSS(2) @30M battery
+  standard clean. Gate pp1-pp4 @15M INDET budget-exact
+  15,000,000 x4 -> BATTERY30M b1-b4 node-exact 22,760,975 4/4
+  result=2; third A/B @30M pair-identical 27,206,183 / ttHits
+  13,565,905 clean result=2; legal 106=106. Non-dual. Cold
+  re-measure of the r3/r4-death in-flight key (the kit's
+  second 30M-battery key, partial rows never published);
+  LOSS => no witness. 12/62 done, 12 LOSS(2), WIN 0; fixed
+  audit 12/12 PASS 0 FAIL; 944268 + 954846 in flight (runner
+  r5, 2157z takeover3 lane).
