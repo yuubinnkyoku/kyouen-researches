@@ -213,3 +213,16 @@
   (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached);
   measurement ownership moves to the 2220z sandbox lineage,
   foreign publish triggers yield.
+- 22:39:48Z KEY_DONE 952958 (r6, cold re-measure of the r5-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,635,022 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,583,080 / ttHits 3,550,571 / ttOv 2,395,839
+  clean; legal 107=107. Non-dual key.
+- 22:40:24Z KEY_DONE 953295 (r6, cold re-measure of the r5-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,974,397 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,987,336 / ttHits 3,730,477 / ttOv 2,795,968
+  clean; legal 111=111. Non-dual key.
+- 23/62 done, 23 LOSS(2), WIN 0; fixed audit 23/23 PASS 0
+  FAIL; runner r6 continues (908930 + 692706 in flight),
+  STOP_AT_WIN active.
