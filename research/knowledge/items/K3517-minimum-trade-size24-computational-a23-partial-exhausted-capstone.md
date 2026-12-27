@@ -59,10 +59,28 @@ artifacts:
 - path: research/experiments/w37-audit-backtrack-round25-20261227/normalization_check_result.json
   role: certificate
   note: "独立geometry/transvection再計算: G order138,297,600、stabilizers345744→6174→126→3、orbits400/22400、C1 size49=K1orbit13、C2 size42=K2orbit19"
+- path: research/experiments/w37-audit-full-round26-20261227/full_independent_a23_comparison.json
+  role: certificate
+  note: "round26 full independent re-enumeration a23: tracked16807 vs independent16807 rows, mismatches0 all_fields_equal true, aggregates/extrema/classes/hash一致"
+- path: research/experiments/w37-audit-full-round26-20261227/progress_all_a23.tsv
+  role: data
+  note: "separate unmodified tracked indep_enumerator.cpp compiled independentlyが出力したa23全16,807行、sha256 4318903e…f42"
+- path: research/experiments/w37-audit-full-round26-20261227/compare_a23.log
+  role: log
+  note: "wall326.359秒16workers(all exit0 err空)、worker wall sum5112.32秒、zero mismatches、independent totals equal"
+- path: research/experiments/w37-audit-full-round26-20261227/full_independent_a21_comparison.json
+  role: certificate
+  note: "同じ独立実装でa21も全16807行 zero mismatches。wall303.264秒16workers"
+- path: research/experiments/w37-audit-full-round26-20261227/full_independent_a22_comparison.json
+  role: certificate
+  note: "同じ独立実装でa22も全16807行 zero mismatches。3target計50,421行完全再現"
+- path: research/experiments/w37-audit-full-round26-20261227/results_full_round26.json
+  role: certificate
+  note: "全集約: a23/a21/a22各16807=50,421行全8fields+capped zero mismatches、totals exact、wall a23326.359秒/a21303.264秒/a22追加"
 - path: research/experiments/w37-partial-general-round24-20261227/REPORT.md
   role: source
   note: "一般TARGET分解の完全性証明とa21/a22前段exact negatives、round23 bug修正監査の詳細"
-scope: "Round22でcomputationalに確立したWLOG P0=line0,N1,N13,N19下のcustom C++ exact crosser-backtracking computer-assisted exclusion。a23 homogeneous fully-fixed single binary全16807 tuples found0/capped0、a24正control・a20–22回帰・single/multi-thread determinism・audit合格。Normalization/GQ decomposition/early necessary pruning/C++実装正しさに依存しDRAT/Lean/第二独立実装によるformal proofなし。A≤23 nonpartialはcompact CP-SAT conditional、partialはexhaustive conditional。よって全trade a<24不存在・最小volume exactly24はconditional computational。Strict combinatorial下界a≥15不変。新2cover/非対称2cover/固定Y0非存在を意味しない。"
+scope: "Round22でcomputationalに確立したWLOG P0=line0,N1,N13,N19下のcustom C++ exact crosser-backtracking computer-assisted exclusion。a23 homogeneous fully-fixed single binary全16807 tuples found0/capped0、a24正control・a20–22回帰・single/multi-thread determinism・audit合格。Round26は別実装indep_enumerator.cppでa23・a21・a22各全16,807行を完全独立再列挙し全50,421行zero mismatches。Normalization/GQ decomposition/early necessary pruning/C++実装正しさに依存しDRAT/Lean/formal proofなし。A≤23 nonpartialはcompact CP-SAT conditional、partialはexhaustive conditional。よって全trade a<24不存在・最小volume exactly24はconditional computational。Strict combinatorial下界a≥15不変。新2cover/非対称2cover/固定Y0非存在を意味しない。"
 evidence: |
   **(1) TARGET23 NN15 homogeneous run**
   Round24 generalized solverの一般分解（a=23）:
@@ -136,6 +154,30 @@ evidence: |
   computational certificate、binary byte-identical recompileなし。Disjoint-side
   partial-spread tradeが対象で、overlap-allowed一般tradeは共通line cancellationで
   より小さいdisjoint tradeに帰着し、global boundはprior a≤20 exclusionsを併用。
+  **(2c) Round26 full independent re-enumeration — a23全16,807行zero mismatches**
+  Worker audit-full26がtracked `indep_enumerator.cpp`を一切patchせずcompile
+  （exe sha63b39a45…9b25、source sha9bc623c7…0e22、geom sha2678e285…d88）。
+  各workerに明示idx listを渡す16process poolで**a23全16,807 tuples**を
+  独立実装により再列挙。Wall **326.359秒**、worker wall合計5112.316秒、
+  全exit0・stderr空。
+  - Tracked16807行 vs independent16807行: **mismatches0、
+    all_fields_equal true、col0–9 text mismatches0、tuple mismatch0**。
+  - Independent aggregate: nodes16,191,092,792、leaves
+    k16:126,k18:8820,k19:45360,k20:215712,k21:1075788,k22:3053484
+    total4,399,290、Dleaves67,606,812、invocations70,660,296、
+    exactCalls/Nodes0、found0、capped0、rows_with_leaves16,806。
+    Summary/log/extrema/row-leaf-distribution全一致。Independent output
+    sha4318903e…f42。
+  - 同じunmodified独立実装で**a21も全16,807行zero mismatches**（wall303.264秒、
+    nodes14,270,914,021等）、さらに**a22も全16,807行zero mismatches**。
+    3 target合計 **50,421/50,421 rows all equal、mismatch0**、
+    combined nodes45,732,789,540、leaves6,015,114、D-leaves83,876,058、
+    invocations88,221,042、found/capped/exactCalls/exactNodes0。
+    results_full_round26.json/3 comparison JSON/compare logs/hashes保持。
+  - これによりcapstoneのa23否定はtrusted custom backtrackingだけでなく、
+    構造の異なる別実装のfull再列挙とも完全一致。ただしbinary/sourceは
+    mathematical proofやDRATではなく、両実装が共有し得るWLOG/GQ分解の
+    数学的前提・geometry/hash系は依然conditional/computational。
 
   **(3) Capstone: all a<24 excluded → minimum volume exactly24 conditional computational**
   Round24 K3484までにpartial-spread a15..22消去（a15..19 round9 CP-SAT、
@@ -169,7 +211,10 @@ tuples完走、elapsed581.982秒、nodes16,191,092,792、leaves4,399,290
 （k16:126,k18:8,820,k19:45,360,k20:215,712,k21:1,075,788,k22:3,053,484）、
 D-leaves67,606,812、capped0、found0**。Recursive exactCalls/exactNodesは全行0。
 Fresh a24 positive control tuple7890はvalid tradeをFOUND、a20/a21/a22回帰・
-single-thread determinism・independent auditすべて合格しました。
+single-thread determinism・independent auditすべて合格しました。さらにround26は
+構造の異なる独立実装（unmodified tracked indep_enumerator.cpp）で**a23・a21・a22
+各全16,807行＝計50,421行を完全再列挙し、tracked全行とzero mismatches**
+（a23 wall326.359秒16workers、a21 wall303.264秒、a22もfull一致）。
 
 これでpartial-spread a≤23（a15–19 round9、a20 K3482、a21–22 K3484、a23本項）と
 nonpartial a≤23（K3476/K3478/K3480/K3483）がすべてconditional computationalに

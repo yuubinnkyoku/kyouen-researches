@@ -1,0 +1,117 @@
+{
+ "started_epoch": 1798354139.1233065,
+ "finished_epoch": 1798354965.0662944,
+ "elapsed_s": 825.943,
+ "limit_s": 780.0,
+ "arms_requested": [
+  {
+   "tag": "S40_cadical300_totalizer",
+   "encoding": "totalizer",
+   "solver": "cadical300",
+   "S": 40,
+   "mode": "plain"
+  },
+  {
+   "tag": "S40_cadical195_direct",
+   "encoding": "direct",
+   "solver": "cadical195",
+   "S": 40,
+   "mode": "plain"
+  },
+  {
+   "tag": "S40_glucose42_direct_seed20261227",
+   "encoding": "direct",
+   "solver": "glucose42",
+   "S": 40,
+   "mode": "timer",
+   "seed": 20261227
+  },
+  {
+   "tag": "S40_maplecm_totalizer",
+   "encoding": "totalizer",
+   "solver": "maplecm",
+   "S": 40,
+   "mode": "timer"
+  }
+ ],
+ "arms": [
+  {
+   "tag": "S40_cadical300_totalizer",
+   "pid": 28256,
+   "rc": 1,
+   "outcome": "UNKNOWN_WALL_TIMEOUT_KILLED_BY_DRIVER",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": null,
+   "last_heartbeat": null,
+   "error": null,
+   "log": "logs\\S40_cadical300_totalizer.log"
+  },
+  {
+   "tag": "S40_cadical195_direct",
+   "pid": 26688,
+   "rc": 1,
+   "outcome": "UNKNOWN_WALL_TIMEOUT_KILLED_BY_DRIVER",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": null,
+   "last_heartbeat": null,
+   "error": null,
+   "log": "logs\\S40_cadical195_direct.log"
+  },
+  {
+   "tag": "S40_glucose42_direct_seed20261227",
+   "pid": 26756,
+   "rc": 0,
+   "outcome": "UNKNOWN",
+   "state": "finished",
+   "status": "UNKNOWN",
+   "solve_s": 780.019,
+   "total_s": 784.215,
+   "stats": {
+    "restarts": 2590,
+    "conflicts": 1304742,
+    "decisions": 1942053,
+    "propagations": 623394498
+   },
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": "timer",
+   "last_heartbeat": "{\"ts\": 1798354894.2477937, \"elapsed_s\": 754.5}",
+   "error": null,
+   "log": "logs\\S40_glucose42_direct_seed20261227.log"
+  },
+  {
+   "tag": "S40_maplecm_totalizer",
+   "pid": 28356,
+   "rc": 0,
+   "outcome": "UNKNOWN",
+   "state": "finished",
+   "status": "UNKNOWN",
+   "solve_s": 780.003,
+   "total_s": 784.169,
+   "stats": {
+    "restarts": 1534,
+    "conflicts": 691163,
+    "decisions": 973052,
+    "propagations": 0
+   },
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": "timer",
+   "last_heartbeat": "{\"ts\": 1798354894.3104033, \"elapsed_s\": 754.5}",
+   "error": null,
+   "log": "logs\\S40_maplecm_totalizer.log"
+  }
+ ]
+}

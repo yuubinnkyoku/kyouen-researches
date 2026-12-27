@@ -1,0 +1,37 @@
+{
+ "tag": "S40_maplecm_totalizer",
+ "encoding": "totalizer",
+ "solver": "maplecm",
+ "S": 40,
+ "limit_s": 780.0,
+ "proof_requested": false,
+ "seed": null,
+ "config": null,
+ "mode": "timer",
+ "conf_budget": null,
+ "started_epoch": 1798354139.8088748,
+ "state": "finished",
+ "nvars": 29192,
+ "nclauses": 177874,
+ "aux": {
+  "P": 20,
+  "N": 20
+ },
+ "regular": true,
+ "build_s": 3.691,
+ "matches_tracked_round23_counts": true,
+ "cnf_clause_sha256": "aeaf408916f770ea7126ed8640995cc2d31cf0979bbcaa8002052ea636f83559",
+ "solve_start_epoch": 1798354143.9405847,
+ "effective_mode": "timer",
+ "solve_s": 780.003,
+ "total_s": 784.169,
+ "status": "UNKNOWN",
+ "stats": {
+  "restarts": 1534,
+  "conflicts": 691163,
+  "decisions": 973052,
+  "propagations": 0
+ },
+ "finished_epoch": 1798354923.9785438,
+ "process_note": "runner exits via os._exit(0) after final JSON write; no native teardown crash expected"
+}

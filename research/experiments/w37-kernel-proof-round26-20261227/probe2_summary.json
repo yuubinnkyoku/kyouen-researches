@@ -1,0 +1,109 @@
+{
+ "started_epoch": 1798354092.9010339,
+ "finished_epoch": 1798354105.3472102,
+ "elapsed_s": 12.446,
+ "limit_s": 8.0,
+ "arms_requested": [
+  {
+   "tag": "probe2_kissat404_totalizer",
+   "encoding": "totalizer",
+   "solver": "kissat404",
+   "S": 40,
+   "mode": "plain"
+  },
+  {
+   "tag": "probe2_cadical300_totalizer",
+   "encoding": "totalizer",
+   "solver": "cadical300",
+   "S": 40,
+   "mode": "budget",
+   "conf_budget": 30000
+  },
+  {
+   "tag": "probe2_cadical195_direct",
+   "encoding": "direct",
+   "solver": "cadical195",
+   "S": 40,
+   "mode": "budget",
+   "conf_budget": 30000
+  },
+  {
+   "tag": "probe2_glucose42_totalizer",
+   "encoding": "totalizer",
+   "solver": "glucose42",
+   "S": 40,
+   "mode": "timer",
+   "seed": 20261227
+  }
+ ],
+ "arms": [
+  {
+   "tag": "probe2_kissat404_totalizer",
+   "pid": 26728,
+   "rc": 3221225477,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": null,
+   "last_heartbeat": null,
+   "error": null,
+   "log": "logs\\probe2_kissat404_totalizer.log"
+  },
+  {
+   "tag": "probe2_cadical300_totalizer",
+   "pid": 2368,
+   "rc": 1,
+   "outcome": "UNKNOWN_WALL_TIMEOUT_KILLED_BY_DRIVER",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": null,
+   "last_heartbeat": null,
+   "error": null,
+   "log": "logs\\probe2_cadical300_totalizer.log"
+  },
+  {
+   "tag": "probe2_cadical195_direct",
+   "pid": 15160,
+   "rc": 1,
+   "outcome": "UNKNOWN_WALL_TIMEOUT_KILLED_BY_DRIVER",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": null,
+   "last_heartbeat": null,
+   "error": null,
+   "log": "logs\\probe2_cadical195_direct.log"
+  },
+  {
+   "tag": "probe2_glucose42_totalizer",
+   "pid": 31020,
+   "rc": 1,
+   "outcome": "UNKNOWN_WALL_TIMEOUT_KILLED_BY_DRIVER",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "effective_mode": null,
+   "last_heartbeat": null,
+   "error": null,
+   "log": "logs\\probe2_glucose42_totalizer.log"
+  }
+ ]
+}

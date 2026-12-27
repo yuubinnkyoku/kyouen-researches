@@ -1,0 +1,6 @@
+[
+ {"tag": "probe2_kissat404_totalizer", "encoding": "totalizer", "solver": "kissat404", "S": 40, "mode": "plain"},
+ {"tag": "probe2_cadical300_totalizer", "encoding": "totalizer", "solver": "cadical300", "S": 40, "mode": "budget", "conf_budget": 30000},
+ {"tag": "probe2_cadical195_direct", "encoding": "direct", "solver": "cadical195", "S": 40, "mode": "budget", "conf_budget": 30000},
+ {"tag": "probe2_glucose42_totalizer", "encoding": "totalizer", "solver": "glucose42", "S": 40, "mode": "timer", "seed": 20261227}
+]

@@ -1,0 +1,142 @@
+trade24-census-round26 start 2026-12-27 15:55:10
+common.py SHA256 12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048
+geometry: pts=400 lines=400 inter_gt1=0
+
+=== first (primary) from research\experiments\w37-trades25-20261226\output\a24_normalized_hint.json
+  input a24: manual_ok=True common_ok=True hist={'0': 208, '1': 192} support=192 partial_manual=True common_partial=True equal_inc_manual=True equal_inc_common=True comps=[[24, 24]] indecomp=True
+  U24 support=192 contained_lines=48 ids=[0, 7, 13, 20, 27, 34, 40, 48, 50, 69, 70, 87, 90, 94, 143, 150, 154, 158, 160, 162, 167, 169, 172, 177, 182, 191, 226, 231, 240, 267, 269, 281, 287, 290, 305, 307, 312, 314, 343, 351, 354, 369, 371, 372, 373, 380, 382, 390]
+  DLX[first:U24:DLX] status=COMPLETE solutions=2 nodes=49 rows_tried=48 dead=0 t=0.003595s
+  BITMASK[first:U24:BITMASK] status=COMPLETE solutions=2 nodes=49 branches=48 dead=0 t=0.002009s
+  prior tracked decomposition comparison: {'prior_path': 'research\\experiments\\w37-trades25-20261226\\output\\a24_first_decompositions.json', 'prior_candidate_count': 48, 'prior_num_solutions': 2, 'candidate_lines_match': True, 'solutions_match': True}
+  U24 partitions=2 pairs_total=1 pairs_by_a={'24': 1} distinct_trades=1
+    trade a=24 pairs=[[0, 1]] P=[0, 70, 90, 94, 143, 154, 158, 167, 169, 182, 191, 231, 240, 267, 287, 290, 307, 312, 343, 351, 371, 373, 382, 390] N=[7, 13, 20, 27, 34, 40, 48, 50, 69, 87, 150, 160, 162, 172, 177, 226, 269, 281, 305, 314, 354, 369, 372, 380] all_ok=True hist={'0': 208, '1': 192} comps=[[24, 24]] indecomp=True known=first
+  U23 subunions: |R|=24
+  U23 aggregate: subunions=24 contained_dist={39: 24} solution_dist={1: 24} extras=0 dlx_nodes=576 bit_nodes=576 dlx_t=0.088511s
+  wrote scratch\trade24-census-round26\output\census_first.json (54229 bytes) elapsed=0.3337s
+
+=== second (primary) from research\experiments\w37-trades25-20261226\output\a24_second_trade.json
+  input a24: manual_ok=True common_ok=True hist={'0': 208, '1': 192} support=192 partial_manual=True common_partial=True equal_inc_manual=True equal_inc_common=True comps=[[24, 24]] indecomp=True
+  U24 support=192 contained_lines=54 ids=[0, 3, 14, 15, 25, 26, 35, 40, 41, 43, 56, 72, 77, 83, 84, 94, 97, 100, 117, 118, 122, 124, 153, 199, 232, 234, 246, 269, 272, 275, 280, 281, 282, 288, 294, 300, 305, 306, 311, 312, 313, 346, 348, 351, 352, 353, 374, 378, 379, 382, 387, 389, 396, 399]
+  DLX[second:U24:DLX] status=COMPLETE solutions=2 nodes=49 rows_tried=48 dead=0 t=0.003593s
+  BITMASK[second:U24:BITMASK] status=COMPLETE solutions=2 nodes=49 branches=48 dead=0 t=0.002541s
+  prior tracked decomposition comparison: {'prior_path': 'research\\experiments\\w37-trades25-20261226\\output\\a24_second_decompositions.json', 'prior_candidate_count': 54, 'prior_num_solutions': 2, 'candidate_lines_match': True, 'solutions_match': True}
+  U24 partitions=2 pairs_total=1 pairs_by_a={'24': 1} distinct_trades=1
+    trade a=24 pairs=[[0, 1]] P=[0, 77, 83, 94, 100, 117, 122, 153, 199, 234, 246, 269, 280, 282, 288, 300, 305, 313, 346, 352, 374, 379, 389, 399] N=[3, 14, 15, 25, 35, 40, 43, 56, 72, 84, 97, 118, 124, 232, 272, 275, 281, 294, 306, 312, 351, 378, 382, 387] all_ok=True hist={'0': 208, '1': 192} comps=[[24, 24]] indecomp=True known=second
+  U23 subunions: |R|=24
+  U23 aggregate: subunions=24 contained_dist={43: 24} solution_dist={1: 24} extras=0 dlx_nodes=576 bit_nodes=576 dlx_t=0.088149s
+  wrote scratch\trade24-census-round26\output\census_second.json (55229 bytes) elapsed=0.230581s
+
+=== first_conjugated (control) from research\experiments\w37-partial-a20-norm-round22-20261227\a24_hint_normalized.json
+  input a24: manual_ok=True common_ok=True hist={'0': 208, '1': 192} support=192 partial_manual=True common_partial=True equal_inc_manual=True equal_inc_common=True comps=[[24, 24]] indecomp=True
+  U24 support=192 contained_lines=48 ids=[0, 1, 13, 19, 25, 31, 36, 43, 51, 64, 70, 88, 91, 95, 144, 148, 151, 159, 161, 163, 168, 170, 173, 176, 178, 192, 225, 227, 241, 268, 270, 281, 282, 291, 306, 308, 313, 315, 337, 352, 355, 365, 370, 373, 374, 381, 383, 391]
+  DLX[first_conjugated:U24:DLX] status=COMPLETE solutions=2 nodes=49 rows_tried=48 dead=0 t=0.003557s
+  BITMASK[first_conjugated:U24:BITMASK] status=COMPLETE solutions=2 nodes=49 branches=48 dead=0 t=0.002224s
+  U24 partitions=2 pairs_total=1 pairs_by_a={'24': 1} distinct_trades=1
+    trade a=24 pairs=[[0, 1]] P=[0, 64, 91, 95, 144, 148, 159, 168, 170, 176, 192, 225, 241, 268, 281, 291, 308, 313, 337, 352, 365, 374, 383, 391] N=[1, 13, 19, 25, 31, 36, 43, 51, 70, 88, 151, 161, 163, 173, 178, 227, 270, 282, 306, 315, 355, 370, 373, 381] all_ok=True hist={'0': 208, '1': 192} comps=[[24, 24]] indecomp=True known=first_conjugated
+  U23 subunions: |R|=24
+  U23 aggregate: subunions=24 contained_dist={39: 24} solution_dist={1: 24} extras=0 dlx_nodes=576 bit_nodes=576 dlx_t=0.147278s
+  wrote scratch\trade24-census-round26\output\census_first_conjugated.json (54080 bytes) elapsed=0.382908s
+
+SUMMARY wrote scratch\trade24-census-round26\output\summary.json
+{
+ "task": "task-117",
+ "generated_local": "2026-12-27 15:55:14",
+ "common_py_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+ "alerts": [],
+ "any_positive_alert": false,
+ "per_trade": [
+  {
+   "name": "first",
+   "kind": "primary",
+   "input_a": 24,
+   "input_valid": true,
+   "U24_contained_lines": 48,
+   "U24_partitions": 2,
+   "U24_pairs": 1,
+   "U24_distinct_trades": 1,
+   "U24_trade_sizes": [
+    24
+   ],
+   "U24_trade_known": [
+    "first"
+   ],
+   "U24_extra_partitions": [],
+   "U23_subunions": 24,
+   "U23_contained_dist": {
+    "39": 24
+   },
+   "U23_solution_dist": {
+    "1": 24
+   },
+   "U23_total_solutions": 24,
+   "U23_known_solutions": 24,
+   "U23_extra_solutions": 0,
+   "U23_dlx_nodes": 576,
+   "U23_bitmask_nodes": 576,
+   "elapsed_s": 0.3337,
+   "alerts": 0
+  },
+  {
+   "name": "second",
+   "kind": "primary",
+   "input_a": 24,
+   "input_valid": true,
+   "U24_contained_lines": 54,
+   "U24_partitions": 2,
+   "U24_pairs": 1,
+   "U24_distinct_trades": 1,
+   "U24_trade_sizes": [
+    24
+   ],
+   "U24_trade_known": [
+    "second"
+   ],
+   "U24_extra_partitions": [],
+   "U23_subunions": 24,
+   "U23_contained_dist": {
+    "43": 24
+   },
+   "U23_solution_dist": {
+    "1": 24
+   },
+   "U23_total_solutions": 24,
+   "U23_known_solutions": 24,
+   "U23_extra_solutions": 0,
+   "U23_dlx_nodes": 576,
+   "U23_bitmask_nodes": 576,
+   "elapsed_s": 0.230581,
+   "alerts": 0
+  },
+  {
+   "name": "first_conjugated",
+   "kind": "control",
+   "input_a": 24,
+   "input_valid": true,
+   "U24_contained_lines": 48,
+   "U24_partitions": 2,
+   "U24_pairs": 1,
+   "U24_distinct_trades": 1,
+   "U24_trade_sizes": [
+    24
+   ],
+   "U24_trade_known": [
+    "first_conjugated"
+   ],
+   "U24_extra_partitions": [],
+   "U23_subunions": 24,
+   "U23_contained_dist": {
+    "39": 24
+   },
+   "U23_solution_dist": {
+    "1": 24
+   },
+   "U23_total_solutions": 24,
+   "U23_known_solutions": 24,
+   "U23_extra_solutions": 0,
+   "U23_dlx_nodes": 576,
+   "U23_bitmask_nodes": 576,
+   "elapsed_s": 0.382908,
+   "alerts": 0
+  }
+ ]
+}

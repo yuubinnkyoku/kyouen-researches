@@ -65,7 +65,13 @@ artifacts:
 - path: research/experiments/w37-partial-general-round24-20261227/results_summary.json
   role: certificate
   note: "combined final: a21+a22 totals nodes29,541,696,748、Dleaves16,269,246、exactCoverN invocations2,266,614/15,294,132、exactCalls/exactNodes0、capped/found0"
-scope: "Round22でcomputationalに検証したWLOG P0=line0,N1,N13,N19の下、a=21/22各自16807 tuplesを単一fully-fixed pback_general.exeでhomogeneousに全数探索したcomputer-assisted exhaustive exclusion。a21/22ともfound0/capped0/exactCalls0、正control a24発見、a20回帰一致。Normalization/GQ decomposition/early pruning/code実装正しさに依存し、DRAT/Lean/第二独立実装なし。Partial a20 K3482は二段sound mixだったがa21/22はhomogeneous。Strict combinatorial lower a≥15不変。General all-trade a≥23 conditional computational、nonpartial a≥24 conditional。a24未満の残る型はpartial-spread a23のみ。新2cover/Y0非存在は意味しない。"
+- path: research/experiments/w37-audit-full-round26-20261227/full_independent_a21_comparison.json
+  role: certificate
+  note: "round26別実装indep_enumerator.cppがa21全16807行独立再列挙、all_fields_equal true mismatches0、wall303.264秒16workers、totals/extrema一致"
+- path: research/experiments/w37-audit-full-round26-20261227/full_independent_a22_comparison.json
+  role: certificate
+  note: "同独立実装がa22全16807行完全再現 mismatches0。a21/a22/a23合計50,421行zero mismatches"
+scope: "Round22でcomputationalに検証したWLOG P0=line0,N1,N13,N19の下、a=21/22各自16807 tuplesを単一fully-fixed pback_general.exeでhomogeneousに全数探索したcomputer-assisted exhaustive exclusion。a21/22ともfound0/capped0/exactCalls0、正control a24発見、a20回帰一致。Round26は別実装indep_enumerator.cppがa21/a22各全16807行を完全独立再列挙しzero mismatches（a23とも合計50,421行zero mismatches）。Normalization/GQ decomposition/early pruning/code実装正しさに依存し、DRAT/Lean/formal proofなし。Partial a20 K3482は二段sound mixだったがa21/22はhomogeneous。Strict combinatorial lower a≥15不変。後続K3517で最後のpartial a23も消去→minimum trade24 conditional computational。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) 一般aへの分解と完全性**
   Round22 WLOG flags P0=line0,N1,N13,N19。partial trade両side a本が
@@ -138,6 +144,13 @@ evidence: |
   - Round23で発見・修正したdmask.zero、exactCoverN remainder pointer、
     foundP line0等をsourceに反映済。本roundはhomogeneous single binaryで
     affected rerun混成は不要。全16807行same binary/source。
+  - **Round26 full independent reproduction**: round25の別実装auditを拡張し、
+    unmodified tracked indep_enumerator.cpp（別source/algorithm、sha9bc623c7…0e22）
+    を独立compileし16process poolで両target全数再列挙。a21 wall303.264秒・
+    a22も全16807行を比較し、**各全8fields+cappedが完全一致、mismatch0**、
+    totals/extrema/leaf distribution/summary/log一致。a23 K3517とも合わせ
+    3 target50,421行zero mismatches。Computational独立再現でありformal proof
+    ではないが、信頼を単一worker実装から構造の異なる2実装一致へ強化。
 
   **(5) 帰結 — general下界a≥23 conditional**
   Partial-spread: a15..19 round9 CP-SAT UNSAT、a20 K3482 exhaustive excluded、

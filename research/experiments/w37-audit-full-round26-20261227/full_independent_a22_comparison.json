@@ -1,0 +1,853 @@
+{
+ "mode": "a22",
+ "target_a": 22,
+ "NN": 14,
+ "n_tuples_expected": 16807,
+ "tracked_rows": 16807,
+ "indep_rows": 16807,
+ "rows_compared": 16807,
+ "fields_compared": [
+  "crossers",
+  "nodes",
+  "leavesByK",
+  "completionsTried",
+  "Dleaves",
+  "exactCalls",
+  "exactNodes",
+  "found",
+  "capped"
+ ],
+ "mismatches": [],
+ "mismatch_count": 0,
+ "all_fields_equal": true,
+ "normalized_col0_9_exact_text_mismatch_count": 0,
+ "normalized_col0_9_exact_text_mismatches": [],
+ "indep_invariant_violations": [],
+ "indep_invariant_violation_count": 0,
+ "indep_zero_field_violations": [],
+ "indep_zero_field_violation_count": 0,
+ "tuple_formula_mismatch_count": 0,
+ "problems": [],
+ "problem_count": 0,
+ "workers": [
+  {
+   "worker": 0,
+   "log": "worker_00.tsv",
+   "rows": 1051,
+   "lo": 0,
+   "hi": 1050,
+   "contiguous": true,
+   "log_sha256": "5738039c4be6235b74142f7a6b6fdb5dbf3e69be88f2c6284c05360a3ed00ad6"
+  },
+  {
+   "worker": 1,
+   "log": "worker_01.tsv",
+   "rows": 1051,
+   "lo": 1051,
+   "hi": 2101,
+   "contiguous": true,
+   "log_sha256": "114e04a2e8eb19f8544af04ef3f9262f28f7a948261f1a540968f9e3cfc4c9c6"
+  },
+  {
+   "worker": 2,
+   "log": "worker_02.tsv",
+   "rows": 1051,
+   "lo": 2102,
+   "hi": 3152,
+   "contiguous": true,
+   "log_sha256": "330de2a9de9c1676127e6ad67f809e4acb8e9a8ba257b4df7ebb317ecee2d234"
+  },
+  {
+   "worker": 3,
+   "log": "worker_03.tsv",
+   "rows": 1051,
+   "lo": 3153,
+   "hi": 4203,
+   "contiguous": true,
+   "log_sha256": "6be8f0886d14ef66f9deba9178a8dbd51f8d6a29160be595d7590f1cbd5a7580"
+  },
+  {
+   "worker": 4,
+   "log": "worker_04.tsv",
+   "rows": 1051,
+   "lo": 4204,
+   "hi": 5254,
+   "contiguous": true,
+   "log_sha256": "4143e844cca658b309bcaa01fe454ec969df708d28ec93ea2ab19a2156d2a012"
+  },
+  {
+   "worker": 5,
+   "log": "worker_05.tsv",
+   "rows": 1051,
+   "lo": 5255,
+   "hi": 6305,
+   "contiguous": true,
+   "log_sha256": "258b4926230e57f95bd43cbea9ed3c8f12d97f3575165e775f0fc2270c70fd85"
+  },
+  {
+   "worker": 6,
+   "log": "worker_06.tsv",
+   "rows": 1051,
+   "lo": 6306,
+   "hi": 7356,
+   "contiguous": true,
+   "log_sha256": "dc5173506c3bf559782bd3fdf0b401f2619956dc4d01995601e5ba638079825d"
+  },
+  {
+   "worker": 7,
+   "log": "worker_07.tsv",
+   "rows": 1050,
+   "lo": 7357,
+   "hi": 8406,
+   "contiguous": true,
+   "log_sha256": "1bf6463a6e5f4fad1c6c9c06a4b2b17e2315618b06c5d57ea0b3e2c8beaecc84"
+  },
+  {
+   "worker": 8,
+   "log": "worker_08.tsv",
+   "rows": 1050,
+   "lo": 8407,
+   "hi": 9456,
+   "contiguous": true,
+   "log_sha256": "19156eee79ee1d4277c076778e4aa88a1a4f9f36ccf8cfdb78e9c4cb74c19dca"
+  },
+  {
+   "worker": 9,
+   "log": "worker_09.tsv",
+   "rows": 1050,
+   "lo": 9457,
+   "hi": 10506,
+   "contiguous": true,
+   "log_sha256": "f2cb710e49b5b1897c3fad857a14c21f22482023da62d1d3fb4495712f620628"
+  },
+  {
+   "worker": 10,
+   "log": "worker_10.tsv",
+   "rows": 1050,
+   "lo": 10507,
+   "hi": 11556,
+   "contiguous": true,
+   "log_sha256": "6271883fe23ca39d1d2f34b64ead517499f714168f0d3e40a57bc0bc72a8953a"
+  },
+  {
+   "worker": 11,
+   "log": "worker_11.tsv",
+   "rows": 1050,
+   "lo": 11557,
+   "hi": 12606,
+   "contiguous": true,
+   "log_sha256": "eecf10bc85a64bb04bac13bbb9020096f7f2e7b7d4add1e8a1fcabc2f5904435"
+  },
+  {
+   "worker": 12,
+   "log": "worker_12.tsv",
+   "rows": 1050,
+   "lo": 12607,
+   "hi": 13656,
+   "contiguous": true,
+   "log_sha256": "e7accacf582f78cb3df3164d1cd6876885e8b38e684eebfef69ce94c259a6d4c"
+  },
+  {
+   "worker": 13,
+   "log": "worker_13.tsv",
+   "rows": 1050,
+   "lo": 13657,
+   "hi": 14706,
+   "contiguous": true,
+   "log_sha256": "b49137b68cfe784e4d470948197b9f0f3fdb8c7e9d134bfab291fecbc64ab61e"
+  },
+  {
+   "worker": 14,
+   "log": "worker_14.tsv",
+   "rows": 1050,
+   "lo": 14707,
+   "hi": 15756,
+   "contiguous": true,
+   "log_sha256": "54261edd082d75f71f96d7ec77583e433c28997270eb8d351541ee76a4a5433c"
+  },
+  {
+   "worker": 15,
+   "log": "worker_15.tsv",
+   "rows": 1050,
+   "lo": 15757,
+   "hi": 16806,
+   "contiguous": true,
+   "log_sha256": "780b1423ee7451e15676ba4dbb772f233a4d33cd7884b5bbfe33f24a88c09ba4"
+  }
+ ],
+ "worker_ranges": [
+  [
+   0,
+   1050,
+   1051,
+   1051,
+   true
+  ],
+  [
+   1051,
+   2101,
+   1051,
+   1051,
+   true
+  ],
+  [
+   2102,
+   3152,
+   1051,
+   1051,
+   true
+  ],
+  [
+   3153,
+   4203,
+   1051,
+   1051,
+   true
+  ],
+  [
+   4204,
+   5254,
+   1051,
+   1051,
+   true
+  ],
+  [
+   5255,
+   6305,
+   1051,
+   1051,
+   true
+  ],
+  [
+   6306,
+   7356,
+   1051,
+   1051,
+   true
+  ],
+  [
+   7357,
+   8406,
+   1050,
+   1050,
+   true
+  ],
+  [
+   8407,
+   9456,
+   1050,
+   1050,
+   true
+  ],
+  [
+   9457,
+   10506,
+   1050,
+   1050,
+   true
+  ],
+  [
+   10507,
+   11556,
+   1050,
+   1050,
+   true
+  ],
+  [
+   11557,
+   12606,
+   1050,
+   1050,
+   true
+  ],
+  [
+   12607,
+   13656,
+   1050,
+   1050,
+   true
+  ],
+  [
+   13657,
+   14706,
+   1050,
+   1050,
+   true
+  ],
+  [
+   14707,
+   15756,
+   1050,
+   1050,
+   true
+  ],
+  [
+   15757,
+   16806,
+   1050,
+   1050,
+   true
+  ]
+ ],
+ "aggregate_tracked": {
+  "total_nodes": 15270782727,
+  "leaves_by_k": {
+   "16": 126,
+   "18": 8820,
+   "19": 45360,
+   "20": 215712,
+   "21": 1075788
+  },
+  "total_leaves": 1345806,
+  "tried": 1345806,
+  "dleaves": 14218344,
+  "invocations": null,
+  "exactCalls": 0,
+  "exactNodes": 0,
+  "found": 0,
+  "capped": 0,
+  "rows_with_leaves": 16758
+ },
+ "aggregate_indep": {
+  "total_nodes": 15270782727,
+  "leaves_by_k": {
+   "16": 126,
+   "18": 8820,
+   "19": 45360,
+   "20": 215712,
+   "21": 1075788
+  },
+  "total_leaves": 1345806,
+  "tried": 1345806,
+  "dleaves": 14218344,
+  "invocations": 15294132,
+  "exactCalls": 0,
+  "exactNodes": 0,
+  "found": 0,
+  "capped": 0,
+  "rows_with_leaves": 16758
+ },
+ "aggregate_mismatches": [],
+ "summary_crosscheck": {
+  "total_nodes": true,
+  "leaves_by_k": {
+   "16": true,
+   "18": true,
+   "19": true,
+   "20": true,
+   "21": true
+  },
+  "total_leaves": true,
+  "completionsTried": true,
+  "Dleaves": true,
+  "exactCoverN_invocations": true,
+  "exactCalls": true,
+  "exactNodes": true,
+  "found": true,
+  "capped": true,
+  "leaves_by_k_exact_keys": true,
+  "rows_with_leaves": true,
+  "rows_with_klt_a_minus_1_leaves": true,
+  "rows_with_Dleaves": true,
+  "d0_leaves_k_eq_a_minus_1": true,
+  "max_nodes_tuple": true,
+  "min_nodes_tuple": true,
+  "tuples_completed": true,
+  "run_complete": true
+ },
+ "summary_crosscheck_all_ok": true,
+ "extrema": {
+  "max_nodes": {
+   "idx": 9219,
+   "nodes": 2321980
+  },
+  "min_nodes": {
+   "idx": 6320,
+   "nodes": 844862
+  },
+  "max_Dleaves": {
+   "idx": 149,
+   "Dleaves": 51960
+  },
+  "max_total_leaves": {
+   "idx": 149,
+   "leaves": 1420,
+   "leaves_by_k": {
+    "18": 26,
+    "19": 108,
+    "20": 366,
+    "21": 920
+   }
+  }
+ },
+ "row_classes": {
+  "rows_with_leaves": 16758,
+  "rows_with_klt_a_minus_1_leaves": 11046,
+  "rows_with_Dleaves": 11046,
+  "rows_only_k_a_minus_1_leaves": 5712,
+  "rows_with_no_leaf": 49,
+  "leaf_key_patterns": {
+   "none": 49,
+   "16+18+19+20+21": 126,
+   "18+19+20+21": 1764,
+   "19+20+21": 4452,
+   "20": 672,
+   "20+21": 4032,
+   "21": 5712
+  }
+ },
+ "leaf_by_k_distribution": {
+  "16": {
+   "rows": 126,
+   "total": 126,
+   "min_per_row": 1,
+   "max_per_row": 1,
+   "common": {
+    "1": 126
+   }
+  },
+  "18": {
+   "rows": 1890,
+   "total": 8820,
+   "min_per_row": 1,
+   "max_per_row": 26,
+   "common": {
+    "1": 1008,
+    "2": 630,
+    "26": 252
+   }
+  },
+  "19": {
+   "rows": 6342,
+   "total": 45360,
+   "min_per_row": 1,
+   "max_per_row": 108,
+   "common": {
+    "1": 3024,
+    "2": 1008,
+    "4": 1008,
+    "3": 504,
+    "8": 252,
+    "108": 252,
+    "6": 168,
+    "36": 126
+   }
+  },
+  "20": {
+   "rows": 11046,
+   "total": 215712,
+   "min_per_row": 1,
+   "max_per_row": 366,
+   "common": {
+    "1": 3528,
+    "8": 2016,
+    "2": 1008,
+    "5": 1008,
+    "13": 1008,
+    "20": 504,
+    "38": 504,
+    "76": 504
+   }
+  },
+  "21": {
+   "rows": 16086,
+   "total": 1075788,
+   "min_per_row": 6,
+   "max_per_row": 920,
+   "common": {
+    "12": 2016,
+    "13": 2016,
+    "19": 2016,
+    "6": 1680,
+    "11": 1008,
+    "22": 1008,
+    "45": 1008,
+    "73": 1008
+   }
+  }
+ },
+ "run_metadata": {
+  "mode": "a22",
+  "n_tuples": 16807,
+  "workers": 16,
+  "exe": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\indep_unmodified.exe",
+  "exe_sha256": "63b39a45493679aee77422d711ac967543650ddb896c28f1222dfd10b9e8cc15",
+  "geom": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\geom.txt",
+  "geom_sha256": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+  "source_note": "unmodified tracked indep_enumerator.cpp compiled into scratch; explicit index args per worker; no patch",
+  "utc_start": "2026-12-27T06:42:37Z",
+  "utc_end": "2026-12-27T06:47:48Z",
+  "wall_seconds": 311.43078180000884,
+  "worker_wall_seconds_sum": 4868.085356700001,
+  "max_worker_wall_seconds": 311.3917907999712,
+  "min_worker_wall_seconds": 296.01090750005096,
+  "all_exit_zero": true,
+  "all_err_empty": true,
+  "workers_detail": [
+   {
+    "worker": 0,
+    "lo": 0,
+    "hi": 1051,
+    "idx_count": 1051,
+    "pid": 37036,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_00.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_00.err.log",
+    "exit_code": 0,
+    "wall_s": 298.8828654999961,
+    "out_bytes": 81593,
+    "err_bytes": 0
+   },
+   {
+    "worker": 1,
+    "lo": 1051,
+    "hi": 2102,
+    "idx_count": 1051,
+    "pid": 30556,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_01.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_01.err.log",
+    "exit_code": 0,
+    "wall_s": 296.01090750005096,
+    "out_bytes": 82054,
+    "err_bytes": 0
+   },
+   {
+    "worker": 2,
+    "lo": 2102,
+    "hi": 3153,
+    "idx_count": 1051,
+    "pid": 4968,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_02.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_02.err.log",
+    "exit_code": 0,
+    "wall_s": 305.89233399997465,
+    "out_bytes": 83846,
+    "err_bytes": 0
+   },
+   {
+    "worker": 3,
+    "lo": 3153,
+    "hi": 4204,
+    "idx_count": 1051,
+    "pid": 32708,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_03.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_03.err.log",
+    "exit_code": 0,
+    "wall_s": 311.3917907999712,
+    "out_bytes": 82152,
+    "err_bytes": 0
+   },
+   {
+    "worker": 4,
+    "lo": 4204,
+    "hi": 5255,
+    "idx_count": 1051,
+    "pid": 15624,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_04.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_04.err.log",
+    "exit_code": 0,
+    "wall_s": 301.1064897000324,
+    "out_bytes": 81477,
+    "err_bytes": 0
+   },
+   {
+    "worker": 5,
+    "lo": 5255,
+    "hi": 6306,
+    "idx_count": 1051,
+    "pid": 13976,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_05.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_05.err.log",
+    "exit_code": 0,
+    "wall_s": 302.8500781999901,
+    "out_bytes": 82454,
+    "err_bytes": 0
+   },
+   {
+    "worker": 6,
+    "lo": 6306,
+    "hi": 7357,
+    "idx_count": 1051,
+    "pid": 12420,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_06.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_06.err.log",
+    "exit_code": 0,
+    "wall_s": 308.097067900002,
+    "out_bytes": 83902,
+    "err_bytes": 0
+   },
+   {
+    "worker": 7,
+    "lo": 7357,
+    "hi": 8407,
+    "idx_count": 1050,
+    "pid": 29392,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_07.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_07.err.log",
+    "exit_code": 0,
+    "wall_s": 297.7828393999953,
+    "out_bytes": 83615,
+    "err_bytes": 0
+   },
+   {
+    "worker": 8,
+    "lo": 8407,
+    "hi": 9457,
+    "idx_count": 1050,
+    "pid": 3688,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_08.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_08.err.log",
+    "exit_code": 0,
+    "wall_s": 302.8052877999726,
+    "out_bytes": 84966,
+    "err_bytes": 0
+   },
+   {
+    "worker": 9,
+    "lo": 9457,
+    "hi": 10507,
+    "idx_count": 1050,
+    "pid": 21188,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_09.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_09.err.log",
+    "exit_code": 0,
+    "wall_s": 306.7959537000279,
+    "out_bytes": 83178,
+    "err_bytes": 0
+   },
+   {
+    "worker": 10,
+    "lo": 10507,
+    "hi": 11557,
+    "idx_count": 1050,
+    "pid": 6416,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_10.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_10.err.log",
+    "exit_code": 0,
+    "wall_s": 308.28311399999075,
+    "out_bytes": 83411,
+    "err_bytes": 0
+   },
+   {
+    "worker": 11,
+    "lo": 11557,
+    "hi": 12607,
+    "idx_count": 1050,
+    "pid": 37396,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_11.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_11.err.log",
+    "exit_code": 0,
+    "wall_s": 309.76053630001843,
+    "out_bytes": 83740,
+    "err_bytes": 0
+   },
+   {
+    "worker": 12,
+    "lo": 12607,
+    "hi": 13657,
+    "idx_count": 1050,
+    "pid": 35484,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_12.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_12.err.log",
+    "exit_code": 0,
+    "wall_s": 307.73918149998644,
+    "out_bytes": 83970,
+    "err_bytes": 0
+   },
+   {
+    "worker": 13,
+    "lo": 13657,
+    "hi": 14707,
+    "idx_count": 1050,
+    "pid": 32792,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_13.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_13.err.log",
+    "exit_code": 0,
+    "wall_s": 296.0896776000154,
+    "out_bytes": 82853,
+    "err_bytes": 0
+   },
+   {
+    "worker": 14,
+    "lo": 14707,
+    "hi": 15757,
+    "idx_count": 1050,
+    "pid": 24984,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_14.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_14.err.log",
+    "exit_code": 0,
+    "wall_s": 309.93762219999917,
+    "out_bytes": 83879,
+    "err_bytes": 0
+   },
+   {
+    "worker": 15,
+    "lo": 15757,
+    "hi": 16807,
+    "idx_count": 1050,
+    "pid": 26012,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_15.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-full-round26\\runs_a22\\worker_15.err.log",
+    "exit_code": 0,
+    "wall_s": 304.6596105999779,
+    "out_bytes": 83784,
+    "err_bytes": 0
+   }
+  ]
+ },
+ "hashes": {
+  "tracked_source_cpp": "9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22",
+  "scratch_source_copy": "9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22",
+  "scratch_exe": "63b39a45493679aee77422d711ac967543650ddb896c28f1222dfd10b9e8cc15",
+  "geom": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+  "tracked_progress_final": "ce74adc26df6b5a7bfda32beab77c63a6ff02a1aa331278b3774b536c1664736",
+  "indep_rows_all": "7b01a079708c78fc059e792aaf292b82d4364618d6bee933d4b6d0501f24f4cf",
+  "indep_progress_all": "089db78c531b9a18ffeea40a2908b069484bb10fe701ca5413f337c01e313ce3",
+  "workers_logs": [
+   {
+    "worker": 0,
+    "log": "worker_00.tsv",
+    "rows": 1051,
+    "lo": 0,
+    "hi": 1050,
+    "contiguous": true,
+    "log_sha256": "5738039c4be6235b74142f7a6b6fdb5dbf3e69be88f2c6284c05360a3ed00ad6"
+   },
+   {
+    "worker": 1,
+    "log": "worker_01.tsv",
+    "rows": 1051,
+    "lo": 1051,
+    "hi": 2101,
+    "contiguous": true,
+    "log_sha256": "114e04a2e8eb19f8544af04ef3f9262f28f7a948261f1a540968f9e3cfc4c9c6"
+   },
+   {
+    "worker": 2,
+    "log": "worker_02.tsv",
+    "rows": 1051,
+    "lo": 2102,
+    "hi": 3152,
+    "contiguous": true,
+    "log_sha256": "330de2a9de9c1676127e6ad67f809e4acb8e9a8ba257b4df7ebb317ecee2d234"
+   },
+   {
+    "worker": 3,
+    "log": "worker_03.tsv",
+    "rows": 1051,
+    "lo": 3153,
+    "hi": 4203,
+    "contiguous": true,
+    "log_sha256": "6be8f0886d14ef66f9deba9178a8dbd51f8d6a29160be595d7590f1cbd5a7580"
+   },
+   {
+    "worker": 4,
+    "log": "worker_04.tsv",
+    "rows": 1051,
+    "lo": 4204,
+    "hi": 5254,
+    "contiguous": true,
+    "log_sha256": "4143e844cca658b309bcaa01fe454ec969df708d28ec93ea2ab19a2156d2a012"
+   },
+   {
+    "worker": 5,
+    "log": "worker_05.tsv",
+    "rows": 1051,
+    "lo": 5255,
+    "hi": 6305,
+    "contiguous": true,
+    "log_sha256": "258b4926230e57f95bd43cbea9ed3c8f12d97f3575165e775f0fc2270c70fd85"
+   },
+   {
+    "worker": 6,
+    "log": "worker_06.tsv",
+    "rows": 1051,
+    "lo": 6306,
+    "hi": 7356,
+    "contiguous": true,
+    "log_sha256": "dc5173506c3bf559782bd3fdf0b401f2619956dc4d01995601e5ba638079825d"
+   },
+   {
+    "worker": 7,
+    "log": "worker_07.tsv",
+    "rows": 1050,
+    "lo": 7357,
+    "hi": 8406,
+    "contiguous": true,
+    "log_sha256": "1bf6463a6e5f4fad1c6c9c06a4b2b17e2315618b06c5d57ea0b3e2c8beaecc84"
+   },
+   {
+    "worker": 8,
+    "log": "worker_08.tsv",
+    "rows": 1050,
+    "lo": 8407,
+    "hi": 9456,
+    "contiguous": true,
+    "log_sha256": "19156eee79ee1d4277c076778e4aa88a1a4f9f36ccf8cfdb78e9c4cb74c19dca"
+   },
+   {
+    "worker": 9,
+    "log": "worker_09.tsv",
+    "rows": 1050,
+    "lo": 9457,
+    "hi": 10506,
+    "contiguous": true,
+    "log_sha256": "f2cb710e49b5b1897c3fad857a14c21f22482023da62d1d3fb4495712f620628"
+   },
+   {
+    "worker": 10,
+    "log": "worker_10.tsv",
+    "rows": 1050,
+    "lo": 10507,
+    "hi": 11556,
+    "contiguous": true,
+    "log_sha256": "6271883fe23ca39d1d2f34b64ead517499f714168f0d3e40a57bc0bc72a8953a"
+   },
+   {
+    "worker": 11,
+    "log": "worker_11.tsv",
+    "rows": 1050,
+    "lo": 11557,
+    "hi": 12606,
+    "contiguous": true,
+    "log_sha256": "eecf10bc85a64bb04bac13bbb9020096f7f2e7b7d4add1e8a1fcabc2f5904435"
+   },
+   {
+    "worker": 12,
+    "log": "worker_12.tsv",
+    "rows": 1050,
+    "lo": 12607,
+    "hi": 13656,
+    "contiguous": true,
+    "log_sha256": "e7accacf582f78cb3df3164d1cd6876885e8b38e684eebfef69ce94c259a6d4c"
+   },
+   {
+    "worker": 13,
+    "log": "worker_13.tsv",
+    "rows": 1050,
+    "lo": 13657,
+    "hi": 14706,
+    "contiguous": true,
+    "log_sha256": "b49137b68cfe784e4d470948197b9f0f3fdb8c7e9d134bfab291fecbc64ab61e"
+   },
+   {
+    "worker": 14,
+    "log": "worker_14.tsv",
+    "rows": 1050,
+    "lo": 14707,
+    "hi": 15756,
+    "contiguous": true,
+    "log_sha256": "54261edd082d75f71f96d7ec77583e433c28997270eb8d351541ee76a4a5433c"
+   },
+   {
+    "worker": 15,
+    "log": "worker_15.tsv",
+    "rows": 1050,
+    "lo": 15757,
+    "hi": 16806,
+    "contiguous": true,
+    "log_sha256": "780b1423ee7451e15676ba4dbb772f233a4d33cd7884b5bbfe33f24a88c09ba4"
+   }
+  ]
+ },
+ "elapsed_import_seconds": 9.905163899995387
+}

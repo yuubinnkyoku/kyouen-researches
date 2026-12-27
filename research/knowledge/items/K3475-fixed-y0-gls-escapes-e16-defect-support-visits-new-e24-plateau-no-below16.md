@@ -78,7 +78,22 @@ artifacts:
 - path: research/experiments/w37-y0-cover-round24-20261227/REPORT.md
   role: source
   note: "round24 bounded search詳細、GF2/modp probe、表中 depths、limits。No E0 witness/no proof"
-scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒＋round24 capacity2 exact-cover backtracking bounded portfolio。E0 witnessなし、観測最低E16。Round23 global run FEASIBLE E16・dual bound自明I400/Q0/E0止まり、round24はtime-truncated restart searchで非網羅・UNSAT証明なし。LP relaxation minI400(Q0) attained x=1/3でintegrality gap。E24 plateauは有限sample。固定Y0存在/非存在は未決。"
+- path: research/experiments/w37-y0-orbital-round26-20261227/validation_python.json
+  role: certificate
+  note: "round26 orbital branching solver synthetic sympy/permutation group validation:12 instances brute solutions/orbits vs orbital leaves/orbits一致、E16 trace、C++ sat/unsat controls"
+- path: research/experiments/w37-y0-orbital-round26-20261227/results_summary.json
+  role: certificate
+  note: "final18 runs: total nodes422,805,504 (orbital85+point422,805,401), maxdepth50, found0, status TIMEOUT18, validation Python12 synthetic+C++sat/unsat+E16 trace, invariant violations0"
+- path: research/experiments/w37-y0-orbital-round26-20261227/orbital_cover.cpp
+  role: solver
+  note: "H=D16 orbital branching C++ exact cover: stabilizer-aware orbit branching + need/avail propagation、check invariant/validation modes"
+- path: research/experiments/w37-y0-orbital-round26-20261227/runs/p1_m6_o0_c48_p1_s808.json
+  role: log
+  note: "round26 10-process360s portfolio代表（最大depth50）: nodes29,113,344, deadends11,052,969, prop failures39,670,919, foundfalse TIMEOUT。全runs JSON同dir"
+- path: research/experiments/w37-y0-orbital-round26-20261227/run_portfolio.ps1
+  role: log
+  note: "orbital runs portfolio（p1 10×360秒、p2 8×240秒）。詳細はresults_summary/REPORT"
+scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒＋round24 capacity2 exact cover branching＋round26 H=D16 orbital branching bounded portfolio。E0 witnessなし、観測最低E16。Round23 global run FEASIBLE E16・dual bound自明I400/Q0/E0止まり、round24/26はtime-truncated非網羅・UNSAT証明なし。LP relaxation minI400(Q0) attained x=1/3でintegrality gap。E24 plateauは有限sample。固定Y0存在/非存在は未決。"
 evidence: |
   **(1) 独立監査**
   Worker y0-escape19がtracked round18 `ls.c`/raw TSVs/geometryから再出発。
@@ -206,6 +221,34 @@ evidence: |
   Validator positive controls（Y0/known valid）、negative control E652 PASS。
   tracked `w37-y0-cover-round24-20261227`0.09MB REPORT/README/results/table/
   source/logs/validate。E0は依然open。
+  **(9) round26追記: H=D16 orbital branching C++もboundedでwitnessなし**
+  Round25 stabilizer H/22 free orbitsを用い、stabilizer-aware orbital branchingと
+  capacity2 need/avail propagationを組み合わせた独立C++ `orbital_cover.cpp`を実装。
+  Synthetic小instance群（sympy group/permutationと独立brute照合、12 instances）で
+  orbital leaves/orbitsとbrute solutions/orbits一致、C++ SAT/UNSAT controls合格、
+  実geometry invariants/validate Python検査PASS。E16 H-orbit2つsize4も
+  symbolic traceで正しく扱うことを確認。
+  最終portfolio **18 runs**（p1 10×360秒＋p2 8×240秒、合計5,520 CPU-run-s、
+  評価mode/order/cap/minG/pointmode多様）:
+  ```
+    total nodes                  422,805,504 (orbital_nodes85 + point_nodes422,805,401)
+    max selected depth           50 /100 lines
+    found                        false (all18 TIMEOUT)
+  ```
+  P1 best depths 38,35,38,40,38,39,39,49,38,50、p2 best45。
+  Orbital branching nodesはわずか85（G=16:82,G=2:3）。Free300中256 linesが
+  size16 orbitsで、代表1本選ぶとstabilizerが小さくなり通常exact coverに戻るため
+  削減効果は限定的。Soundness: H-equivariant propagation、G exact setwise
+  stabilizer、各G-orbitのcompletionはA(forbid O)かB(select rep r, G←Stab_G(r))
+  のtranslateを持つ帰納法で全H-orbitを被覆、feasible Zを除外しない。
+  Synthetic12 instancesでorbital leaves/orbitsとbrute solutions/orbits完全一致、
+  parameterized C++ SAT instance18 leaves/8 orbits=brute36/8、UNSAT instance
+  EXHAUSTED_UNSAT。Real E16 traceは8 masks=2 orbits size4を両方被覆。
+  Orbital branchingはlex-leaderでなく、E16 lex-min repが直接leafになるとは
+  主張しない（orbitsのみ被覆）。
+  Prior round24 capacity2 bounded58.28M nodesから約7.25倍nodesを探索したがE0なし。
+  Time-truncated非網羅でUNSAT証明でなく、固定Y0は依然open。
+  tracked `w37-y0-orbital-round26-20261227`0.45MB source/runs/logs/validation。
 ---
 
 ## 要約
@@ -227,4 +270,7 @@ Round23はfull global問題を1200秒w16で直接最適化しましたが、返�
 したがってE0/E<16非存在は依然未証明、固定Y0はopenです。Round24では独立な
 capacity2 exact-cover C++分岐探索を14プロセス×99秒で走らせ、58.28M nodes・
 24.18M deadends・117.37M propagation failuresを探索しましたが、best depth40/100・
-found0。Time-truncated非網羅でUNSAT証明でなく、E0 witnessは依然ありません。
+found0。Round26はH=D16 orbital branching C++で最終18runs（5,520 CPU-run-s）、
+total422,805,504 nodes、max depth50/100まで探索しましたがfound0。
+Orbital nodesは85のみで対称削減は限定的。いずれもtime-truncated非網羅でUNSAT証明でなく、
+E0 witnessは依然ありません。

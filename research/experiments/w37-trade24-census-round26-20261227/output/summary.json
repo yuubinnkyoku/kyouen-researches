@@ -1,0 +1,129 @@
+{
+ "task": "task-117",
+ "generated_local": "2026-12-27 15:55:14",
+ "geometry": {
+  "points": 400,
+  "lines": 400,
+  "each_line_points": 8,
+  "pairwise_line_intersection_max": 1,
+  "source": "tracked w37-quotient-exact-20261206/quotient.py geometry(7) via byte-identical tracked common.py copy"
+ },
+ "common_py_sha256": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+ "sources": [
+  {
+   "name": "first",
+   "kind": "primary",
+   "file": "research\\experiments\\w37-trades25-20261226\\output\\a24_normalized_hint.json",
+   "sha256": "ae5910e087fa483bbad741f1a49f9eecfe9984f78b6f9243420747df752fb2b2"
+  },
+  {
+   "name": "second",
+   "kind": "primary",
+   "file": "research\\experiments\\w37-trades25-20261226\\output\\a24_second_trade.json",
+   "sha256": "b317696a82c713ece2ebe09926dc226ee2777acd9b557a4c022db7fd0544a0f5"
+  },
+  {
+   "name": "first_conjugated",
+   "kind": "control",
+   "file": "research\\experiments\\w37-partial-a20-norm-round22-20261227\\a24_hint_normalized.json",
+   "sha256": "b572cba9bb0144e2e7a9877870bc45b8889310502961a8ac4a108e3bed95d937"
+  }
+ ],
+ "alerts": [],
+ "any_positive_alert": false,
+ "per_trade": [
+  {
+   "name": "first",
+   "kind": "primary",
+   "input_a": 24,
+   "input_valid": true,
+   "U24_contained_lines": 48,
+   "U24_partitions": 2,
+   "U24_pairs": 1,
+   "U24_distinct_trades": 1,
+   "U24_trade_sizes": [
+    24
+   ],
+   "U24_trade_known": [
+    "first"
+   ],
+   "U24_extra_partitions": [],
+   "U23_subunions": 24,
+   "U23_contained_dist": {
+    "39": 24
+   },
+   "U23_solution_dist": {
+    "1": 24
+   },
+   "U23_total_solutions": 24,
+   "U23_known_solutions": 24,
+   "U23_extra_solutions": 0,
+   "U23_dlx_nodes": 576,
+   "U23_bitmask_nodes": 576,
+   "elapsed_s": 0.3337,
+   "alerts": 0
+  },
+  {
+   "name": "second",
+   "kind": "primary",
+   "input_a": 24,
+   "input_valid": true,
+   "U24_contained_lines": 54,
+   "U24_partitions": 2,
+   "U24_pairs": 1,
+   "U24_distinct_trades": 1,
+   "U24_trade_sizes": [
+    24
+   ],
+   "U24_trade_known": [
+    "second"
+   ],
+   "U24_extra_partitions": [],
+   "U23_subunions": 24,
+   "U23_contained_dist": {
+    "43": 24
+   },
+   "U23_solution_dist": {
+    "1": 24
+   },
+   "U23_total_solutions": 24,
+   "U23_known_solutions": 24,
+   "U23_extra_solutions": 0,
+   "U23_dlx_nodes": 576,
+   "U23_bitmask_nodes": 576,
+   "elapsed_s": 0.230581,
+   "alerts": 0
+  },
+  {
+   "name": "first_conjugated",
+   "kind": "control",
+   "input_a": 24,
+   "input_valid": true,
+   "U24_contained_lines": 48,
+   "U24_partitions": 2,
+   "U24_pairs": 1,
+   "U24_distinct_trades": 1,
+   "U24_trade_sizes": [
+    24
+   ],
+   "U24_trade_known": [
+    "first_conjugated"
+   ],
+   "U24_extra_partitions": [],
+   "U23_subunions": 24,
+   "U23_contained_dist": {
+    "39": 24
+   },
+   "U23_solution_dist": {
+    "1": 24
+   },
+   "U23_total_solutions": 24,
+   "U23_known_solutions": 24,
+   "U23_extra_solutions": 0,
+   "U23_dlx_nodes": 576,
+   "U23_bitmask_nodes": 576,
+   "elapsed_s": 0.382908,
+   "alerts": 0
+  }
+ ]
+}

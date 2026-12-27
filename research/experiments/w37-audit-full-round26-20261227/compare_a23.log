@@ -1,0 +1,18 @@
+mode a23: tracked_rows=16807 indep_rows=16807 rows_compared=16807
+mismatches=0 all_fields_equal=True col0_9_text_mismatches=0 tuple_mismatch=0 problems=0 inv_bad=0 zero_bad=0
+indep aggregate: {"total_nodes": 16191092792, "leaves_by_k": {"16": 126, "18": 8820, "19": 45360, "20": 215712, "21": 1075788, "22": 3053484}, "total_leaves": 4399290, "tried": 4399290, "dleaves": 67606812, "invocations": 70660296, "exactCalls": 0, "exactNodes": 0, "found": 0, "capped": 0, "rows_with_leaves": 16806}
+aggregate mismatches: []
+summary crosscheck: {'total_nodes': True, 'leaves_by_k': {'16': True, '18': True, '19': True, '20': True, '21': True, '22': True}, 'total_leaves': True, 'completionsTried': True, 'Dleaves': True, 'exactCoverN_invocations': True, 'exactCalls': True, 'exactNodes': True, 'found': True, 'capped': True, 'leaves_by_k_exact_keys': True, 'rows_with_leaves': True, 'rows_with_klt_a_minus_1_leaves': True, 'rows_with_Dleaves': True, 'd0_leaves_k_eq_a_minus_1': True, 'max_nodes_tuple': True, 'min_nodes_tuple': True, 'tuples_completed': True, 'run_complete': True}
+extrema: {'max_nodes': {'idx': 9219, 'nodes': 2983765}, 'min_nodes': {'idx': 6320, 'nodes': 895789}, 'max_Dleaves': {'idx': 149, 'Dleaves': 231106}, 'max_total_leaves': {'idx': 149, 'leaves': 3222, 'leaves_by_k': {18: 26, 19: 108, 20: 366, 21: 920, 22: 1802}}}
+row classes: {'rows_with_leaves': 16806, 'rows_with_klt_a_minus_1_leaves': 16758, 'rows_with_Dleaves': 16758, 'rows_only_k_a_minus_1_leaves': 48, 'rows_with_no_leaf': 1, 'leaf_key_patterns': {'none': 1, '16+18+19+20+21+22': 126, '18+19+20+21+22': 1764, '19+20+21+22': 4452, '20+21+22': 4032, '20+22': 672, '21+22': 5712, '22': 48}}
+leaf distribution: {"16": {"rows": 126, "total": 126, "min_per_row": 1, "max_per_row": 1, "common": {"1": 126}}, "18": {"rows": 1890, "total": 8820, "min_per_row": 1, "max_per_row": 26, "common": {"1": 1008, "2": 630, "26": 252}}, "19": {"rows": 6342, "total": 45360, "min_per_row": 1, "max_per_row": 108, "common": {"1": 3024, "2": 1008, "4": 1008, "3": 504, "8": 252, "108": 252, "6": 168, "36": 126}}, "20": {"rows": 11046, "total": 215712, "min_per_row": 1, "max_per_row": 366, "common": {"1": 3528, "8": 2016, "2": 1008, "5": 1008, "13": 1008, "20": 504, "38": 504, "76": 504}}, "21": {"rows": 16086, "total": 1075788, "min_per_row": 6, "max_per_row": 920, "common": {"12": 2016, "13": 2016, "19": 2016, "6": 1680, "11": 1008, "22": 1008, "45": 1008, "73": 1008}}, "22": {"rows": 16806, "total": 3053484, "min_per_row": 2, "max_per_row": 1802, "common": {"66": 2016, "89": 2016, "27": 1008, "45": 1008, "47": 1008, "64": 1008, "71": 1008, "183": 1008}}}
+wall_seconds=326.3591395000112 workers=16 worker_wall_sum=5112.315683299967 all_exit_zero=True
+hashes:
+  tracked_source_cpp: 9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22
+  scratch_source_copy: 9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22
+  scratch_exe: 63b39a45493679aee77422d711ac967543650ddb896c28f1222dfd10b9e8cc15
+  geom: 2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88
+  tracked_progress_final: ac34c4fba7916097e4b35bb00217603c871b3d9d739847115713590c0a1528e9
+  indep_rows_all: 654dde47e2e4a973bec9b906a1eca9fa2f4ab8cb59842da7d9700e9745dd9b25
+  indep_progress_all: 4318903e011fa911171df7692070e71b29ab45590bb3c291bc26bbe1f5532f42
+json -> C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\audit-full-round26\full_independent_a23_comparison.json

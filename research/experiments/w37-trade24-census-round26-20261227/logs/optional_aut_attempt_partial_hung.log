@@ -1,0 +1,12 @@
+trade24-census-round26 start 2026-12-27 15:49:22
+common.py SHA256 12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048
+geometry: pts=400 lines=400 inter_gt1=0
+
+=== first (primary) from research\experiments\w37-trades25-20261226\output\a24_normalized_hint.json
+  input a24: manual_ok=True common_ok=True hist={'0': 208, '1': 192} support=192 partial_manual=True common_partial=True equal_inc_manual=True equal_inc_common=True comps=[[24, 24]] indecomp=True
+  U24 support=192 contained_lines=48 ids=[0, 7, 13, 20, 27, 34, 40, 48, 50, 69, 70, 87, 90, 94, 143, 150, 154, 158, 160, 162, 167, 169, 172, 177, 182, 191, 226, 231, 240, 267, 269, 281, 287, 290, 305, 307, 312, 314, 343, 351, 354, 369, 371, 372, 373, 380, 382, 390]
+  DLX[first:U24:DLX] status=COMPLETE solutions=2 nodes=49 rows_tried=48 dead=0 t=0.003445s
+  BITMASK[first:U24:BITMASK] status=COMPLETE solutions=2 nodes=49 branches=48 dead=0 t=0.002097s
+  prior tracked decomposition comparison: {'prior_path': 'research\\experiments\\w37-trades25-20261226\\output\\a24_first_decompositions.json', 'prior_candidate_count': 48, 'prior_num_solutions': 2, 'candidate_lines_match': True, 'solutions_match': True}
+  U24 partitions=2 pairs_total=1 pairs_by_a={'24': 1} distinct_trades=1
+  computing bipartite automorphism order for first trade P[0..]...

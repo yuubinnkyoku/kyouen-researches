@@ -1,0 +1,96 @@
+{
+ "started_epoch": 1798353367.032987,
+ "finished_epoch": 1798353419.1736112,
+ "elapsed_s": 52.141,
+ "limit_s": 12.0,
+ "arms_requested": [
+  {
+   "tag": "probe_kissat404_totalizer",
+   "encoding": "totalizer",
+   "solver": "kissat404",
+   "S": 40
+  },
+  {
+   "tag": "probe_cadical300_totalizer",
+   "encoding": "totalizer",
+   "solver": "cadical300",
+   "S": 40
+  },
+  {
+   "tag": "probe_cadical195_direct",
+   "encoding": "direct",
+   "solver": "cadical195",
+   "S": 40
+  },
+  {
+   "tag": "probe_cadical195_totalizer_proof",
+   "encoding": "totalizer",
+   "solver": "cadical195",
+   "S": 40,
+   "proof": true
+  }
+ ],
+ "arms": [
+  {
+   "tag": "probe_kissat404_totalizer",
+   "pid": 13608,
+   "rc": 3221225477,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "error": null,
+   "log": "logs\\probe_kissat404_totalizer.log"
+  },
+  {
+   "tag": "probe_cadical300_totalizer",
+   "pid": 4692,
+   "rc": 1,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "error": null,
+   "log": "logs\\probe_cadical300_totalizer.log"
+  },
+  {
+   "tag": "probe_cadical195_direct",
+   "pid": 34772,
+   "rc": 1,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "error": null,
+   "log": "logs\\probe_cadical195_direct.log"
+  },
+  {
+   "tag": "probe_cadical195_totalizer_proof",
+   "pid": 6668,
+   "rc": 1,
+   "outcome": "NO_RESULT_NATIVE_EXIT_DURING_SOLVE",
+   "state": "solving",
+   "status": null,
+   "solve_s": null,
+   "total_s": null,
+   "stats": null,
+   "proof_path": null,
+   "verification": null,
+   "error": null,
+   "log": "logs\\probe_cadical195_totalizer_proof.log"
+  }
+ ],
+ "note": "Probe only. The initial driver reported cadical kills under NO_RESULT_NATIVE_EXIT because of an outcome-precedence bug; inspected elapsed 52.141=12+40 grace and standalone CaDiCaL plain-solve persistence show these were still running and killed by the external deadline. Only kissat404 gave a native access violation (0xC0000005). Not S40 evidence."
+}

@@ -1,0 +1,14 @@
+Round26 build/provenance notes
+Compiled by: audit-full26 teammate on 2026-12-27 (Asia/Tokyo)
+Compiler: g++.exe (Rev8, Built by MSYS2 project) 15.2.0
+Compile command: g++ -O3 -std=c++17 -march=native -Wall -Wextra -o indep_unmodified.exe indep_enumerator_tracked.cpp
+Compile stderr bytes: 0
+Source: byte-identical copy of tracked research/experiments/w37-audit-backtrack-round25-20261227/indep_enumerator.cpp
+Source SHA256: 9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22
+Exe SHA256: 63b39a45493679aee77422d711ac967543650ddb896c28f1222dfd10b9e8cc15
+Geometry: copy of tracked research/experiments/w37-partial-a23-round25-20261227/geom.txt
+Geometry SHA256: 2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88
+Source patched: NO (explicit idx CLI args used for all rows)
+Python: Python 3.12.13
+Host CPU: AMD Ryzen 7 5800HS with Radeon Graphics         , logical processors 16
+Note: raw worker stdout is CRLF (C++ Windows text mode); merged rows/progress artifacts are LF.

@@ -86,6 +86,15 @@ artifacts:
 - path: research/experiments/w37-kernel-weight-round23-20261227/cnf_model.py
   role: solver
   note: "direct shared-threshold11592vars306674clausesとtotalizer+reverse29192vars177874clausesの正しいCNF builder/decoder"
+- path: research/experiments/w37-kernel-proof-round26-20261227/portfolio_final.json
+  role: log
+  note: "round26 verified CNF4最終arms780秒: glucose42 direct UNKNOWN780.019s/1,304,742conflicts, maplecm totalizer UNKNOWN780.003s/691,163conflicts, cadical195 direct/cadical300 totalizerは外部watchdog killでterminal resultなし。SAT/UNSAT証拠なし"
+- path: research/experiments/w37-kernel-proof-round26-20261227/REPORT.md
+  role: source
+  note: "round26: PySAT1.9.dev27 cadical195/kissat interrupt NotImplementedでround23 rc1原因判明、kissat native crash、plain cadical watchdog kill、longer timer arms UNKNOWN、controls/unit tests全再合格、new boundなし"
+- path: research/experiments/w37-kernel-proof-round26-20261227/controls.json
+  role: certificate
+  note: "round26 rerun controls all_ok: 両verified encoding S48 hint SAT, S47/S40 forced UNSAT"
 scope: "a20 nonpartial n2=1..14 compact CP-SAT350/350 INFEASIBLEはH8正規化・k≤2/n2≤14 bounds・一般Gamma-degree/class-count必要条件還元・audit・CP-SAT exactnessに依存。Direct full400 a20未実行、DRAT/独立SAT engineなし。Partial-spread a20はround21/22 CP-SAT UNKNOWNだったが、round23 K3482がnormalized exact backtracking全16,807 tuples found0でexhaustive computationalに消去（custom C++・到達不能bug argument＋affected全再実行・a24正control、formal proof/第二実装なし）。よってa20全体不存在conditional computational→当時general all-trade下界a≥21 conditional（後続round24 K3483/K3484でgeneral a≥23・partial a≥23・nonpartial a≥24へ更新）（partial a21/a22 open、nonpartial a≤22はK3476/K3478/K3480で消去、a23未探索）。nonpartial下界はa≥23 conditional。Round23 verified signed-kernel CNF S40 UNKNOWNは新下界なし。厳密組合せ下界a≥15不変。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) a20への一般化とaudit/回帰**
@@ -180,6 +189,23 @@ evidence: |
   Round23前半時点ではPartial a20未決。Encoding/controlsは今後の再挑戦資産。
   tracked `w37-kernel-weight-round23-20261227`0.07MB scripts/unit results/
   controls/portfolio summary/logs。
+  **(round26追記)** Verified signed-kernel CNF S40をさらに追試。原因判明:
+  PySAT1.9.dev27のCaDiCaL195/Kissat404 `.interrupt()`はNotImplementedErrorで、
+  round23のrc1はproof loggingではなくtimer interrupt不能→driver watchdog kill
+  だった。Kissat404はnative0xC0000005でも unusable。Verified builderをbyte copyし
+  unit tests28checks/21,708 solves・controls all_ok再確認（CNF clause SHAは
+  round23と一致）。最終4arms780秒:
+  - glucose42 direct seed20261227: **UNKNOWN** solve780.019秒、
+    conflicts1,304,742/decisions1,942,053/propagations623,394,498
+  - maplecm totalizer: **UNKNOWN** solve780.003秒、conflicts691,163/
+    decisions973,052
+  - cadical195 direct plain・cadical300 totalizer plain: interrupt不能のため
+    外部watchdogが780秒超でkill、terminal status/proofなし
+    （UNKNOWN_WALL_TIMEOUT_KILLED_BY_DRIVER、正当なtimeout結果とは別扱い）
+  SAT witness/UNSAT proofなし。**S40は未決で新rigorous boundなし**。
+  Round25 capstoneでa20 computational消去は完了したが、strict rigorous
+  no-weight≤40 theoremは依然得られていない。tracked
+  `w37-kernel-proof-round26-20261227`0.09MB REPORT/README/portfolio/results/logs。
   **(round23後半追記) K3482: partial-spread a20もexhaustive backtrackingで消去**
   Worker partial-backtrack23がround22正規化P0=line0,N1,N13,N19の下、残り5本の
   N交差lineを7^5=16,807 tuples全数探索。合計C-DFS nodes13,200,615,552、
