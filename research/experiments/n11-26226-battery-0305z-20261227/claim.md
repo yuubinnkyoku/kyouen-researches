@@ -43,3 +43,20 @@ claim (0305z): class-26226 battery - u62-band viable_rank 191 =
   this kit triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0305z, 2026-12-27): STOP_AT_WIN terminal 3/62
+
+- 561426 WIN(1) @15M two-impl (dual-service {16957, 26226},
+  STOP_FIRST_WIN 03:41:07Z, 1st key cold-start), 820235 LOSS(2)
+  @15M standard clean (dual-service {26226, 26881}, in-flight
+  completion), 397575 LOSS(2) @15M standard clean (in-flight
+  completion, launch-race window).
+- merge_raw 12 gate / 6 third rows, build_verdict 3 rows 0
+  mismatch (CSV CRLF md5 bb95a2deaf8bb62c226d851b31c79cdc),
+  fixed audit 2 PASS + 1 known-limit FAIL (561426 WIN rows,
+  manually verified and disclosed per the 145020/436506/529355
+  precedent), k18cal END PASS 03:51:30Z. 59 keys unmeasured
+  (STOP_AT_WIN terminal partial sweep, not a full-LOSS closure).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
