@@ -1,0 +1,114 @@
+{
+  "check": "C12r-dp-full",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c12r_dp_full.js",
+  "date": "2026-12-27T00:09:00Z",
+  "execution": "sandbox TS chunk execution (lightweight environment): 2 independent sandbox executions byte-identical + in-verifier REPEATS=2; native run pending (full machine)",
+  "scope": "z=0..120, x=23..120, R=0..x+z+24 (full declared C12 geometry)",
+  "engine": {
+    "algorithm": "bottom-up layered DP (R-layer forward fill, no recursion)",
+    "grid": "a=0..120, b=0..23, z=0..122",
+    "layers": "R=0..264, two live layers",
+    "bytes_per_layer": 357192,
+    "live_bytes": 714384,
+    "semantics": "canonical descending two-token, identical to makePackedCanonical family"
+  },
+  "pts": 1855777,
+  "bad": 0,
+  "sum": 1263181,
+  "mergePts": 466200,
+  "mergeBad": 0,
+  "mergeExp_z93_120": 314860,
+  "tailPts": 11858,
+  "tailBad": 0,
+  "rootGe3": 0,
+  "cellMax": 2,
+  "cellGe3": 0,
+  "hist": [
+    925160,
+    598053,
+    332564
+  ],
+  "hFnv": 4077601916,
+  "hPoly": 2842244625,
+  "blocks": {
+    "A": {
+      "z": [
+        0,
+        40
+      ],
+      "pts": 468097,
+      "sum": 280769,
+      "bad": 0
+    },
+    "B": {
+      "z": [
+        41,
+        70
+      ],
+      "pts": 446880,
+      "sum": 308069,
+      "bad": 0
+    },
+    "C": {
+      "z": [
+        71,
+        80
+      ],
+      "pts": 168560,
+      "sum": 120225,
+      "bad": 0
+    },
+    "D": {
+      "z": [
+        81,
+        82
+      ],
+      "pts": 34888,
+      "sum": 25012,
+      "bad": 0
+    },
+    "E": {
+      "z": [
+        83,
+        85
+      ],
+      "pts": 53067,
+      "sum": 38133,
+      "bad": 0
+    },
+    "F": {
+      "z": [
+        86,
+        90
+      ],
+      "pts": 90405,
+      "sum": 65005,
+      "bad": 0
+    },
+    "G": {
+      "z": [
+        91,
+        92
+      ],
+      "pts": 36848,
+      "sum": 26537,
+      "bad": 0
+    },
+    "H": {
+      "z": [
+        93,
+        120
+      ],
+      "pts": 557032,
+      "sum": 399431,
+      "bad": 0
+    }
+  },
+  "point_count_arithmetic": "pts(z)=7007+98*(z+25) for all z=0..120 (98 rows x=23..120, sum_x=7007); total 1,855,777 = declared C12 prediction; z=93..120 subtotal 557,032",
+  "merge_arithmetic": "per (z, x<=z-24): x+z+25 points; z=0..92 published 151,340 + z=93..120 derived 314,860 = 466,200",
+  "cross_validation": "blocks A..G (z=0..92) reproduce the published top-down packed-canonical block values (pts+sum) exactly; E/F/G from research/log/2026-12-26-y23-c12r-deep-blocks.md, D from output/audit-c12r-blockD.json, A/B/C from the preflight report",
+  "repeats": "2 independent sandbox executions byte-identical (all counts, per-z arrays, FNV-1a 32-bit and polynomial rolling hashes of the root value stream: hFnv=4077601916, hPoly=2842244625); in-verifier REPEATS=2 also byte-identical",
+  "gates_all_pass": true,
+  "notes": "Supersedes the z>=93 native-only designation for VALUE coverage: the R-layered DP needs 0.68 MiB (two live layers) where the top-down packed canonical engine OOMs at z=93 (H alone 15.42 MiB + single 0.50 MiB vs the 16 MiB sandbox cap). Remaining native-only items unchanged: cumulative registry (C4->C7->C8->C9), full 14-check 3x byte-identical, census_rows.py ledger consumption, K1258 promotion judgment. K1258 stays observed. 11x11 UNKNOWN, verdicts not consumed."
+}
