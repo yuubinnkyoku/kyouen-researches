@@ -1,0 +1,140 @@
+{
+ "scope": "known-orbit nonB transports39000 rows vs literal10080, third-completion extension below c52 on pairs BOTH at least one nonliteral source",
+ "results": {
+  "51": {
+   "cores": 29175,
+   "status": {
+    "INFEASIBLE": 29159,
+    "OPTIMAL": 16
+   },
+   "by_source_status": {
+    "OK:INFEASIBLE": 9935,
+    "OK:OPTIMAL": 6,
+    "OO:INFEASIBLE": 19224,
+    "OO:OPTIMAL": 10
+   },
+   "opt_cores": 16,
+   "solution_len_hist": {
+    "1": 16
+   }
+  },
+  "50": {
+   "cores": 45996,
+   "status": {
+    "INFEASIBLE": 45939,
+    "OPTIMAL": 57
+   },
+   "by_source_status": {
+    "OK:INFEASIBLE": 15448,
+    "OK:OPTIMAL": 17,
+    "OO:INFEASIBLE": 30491,
+    "OO:OPTIMAL": 40
+   },
+   "opt_cores": 57,
+   "solution_len_hist": {
+    "1": 57
+   }
+  },
+  "49": {
+   "cores": 74432,
+   "status": {
+    "INFEASIBLE": 74413,
+    "OPTIMAL": 19
+   },
+   "by_source_status": {
+    "OK:INFEASIBLE": 25090,
+    "OK:OPTIMAL": 8,
+    "OO:INFEASIBLE": 49323,
+    "OO:OPTIMAL": 11
+   },
+   "opt_cores": 19,
+   "solution_len_hist": {
+    "1": 19
+   }
+  }
+ },
+ "additional": {
+  "51": {
+   "additional_occurrences": 16,
+   "unique_additional_covers": 16,
+   "classification_occurrences": {
+    "literal_known10080": 5,
+    "OUTSIDE_sampled_orbit_and_literal": 11
+   },
+   "outside_candidates_count": 11,
+   "spwalk_all_hit": true,
+   "spwalk_counts": {
+    "covers": 11,
+    "classified_known_orbit": 11,
+    "misses": 0
+   },
+   "hit_step_min": 331,
+   "hit_step_max": 465628,
+   "hit_step_median": 58548,
+   "profile_counts": {
+    "H_A": 11
+   },
+   "classification_sources": {
+    "OK": 1,
+    "OO": 10
+   },
+   "wall_s": 0.932,
+   "max_steps_cap": 5000000
+  },
+  "50": {
+   "additional_occurrences": 57,
+   "unique_additional_covers": 57,
+   "classification_occurrences": {
+    "literal_known10080": 3,
+    "OUTSIDE_sampled_orbit_and_literal": 54
+   },
+   "outside_candidates_count": 54,
+   "spwalk_all_hit": true,
+   "spwalk_counts": {
+    "covers": 54,
+    "classified_known_orbit": 54,
+    "misses": 0
+   },
+   "hit_step_min": 1303,
+   "hit_step_max": 658868,
+   "hit_step_median": 89592,
+   "profile_counts": {
+    "H_A": 54
+   },
+   "classification_sources": {
+    "OK": 14,
+    "OO": 40
+   },
+   "wall_s": 0.375,
+   "max_steps_cap": 5000000
+  },
+  "49": {
+   "additional_occurrences": 19,
+   "unique_additional_covers": 18,
+   "classification_occurrences": {
+    "OUTSIDE_sampled_orbit_and_literal": 17,
+    "literal_known10080": 2
+   },
+   "outside_candidates_count": 16,
+   "spwalk_all_hit": true,
+   "spwalk_counts": {
+    "covers": 16,
+    "classified_known_orbit": 16,
+    "misses": 0
+   },
+   "hit_step_min": 2729,
+   "hit_step_max": 291497,
+   "hit_step_median": 102141,
+   "profile_counts": {
+    "H_A": 16
+   },
+   "classification_sources": {
+    "OK": 6,
+    "OO": 10
+   },
+   "wall_s": 0.292,
+   "max_steps_cap": 5000000
+  }
+ },
+ "note": "All statuses expected exact INFEASIBLE/OPTIMAL; c49 19 occurrences=18 unique covers;16 unique outside-sampled candidates all spwalk hit known1428; all outside profiles H_A."
+}

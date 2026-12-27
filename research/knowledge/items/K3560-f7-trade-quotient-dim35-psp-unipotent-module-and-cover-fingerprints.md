@@ -1,6 +1,6 @@
 ---
 id: K3560
-title: "Exchange span EのF7商K/E（dim35）のPSp(4,7)加群とdual fingerprints: E rank140⊂K=kerN dim175⊂E⊥dim260、rowspace(N)=K⊥ dim225、E⊥=K+K⊥、E=K∩K⊥=rad(K) totally isotropic。全w∈E⊥は全tracked spreads上constant（c rank1,kernel259）、w25はK⊥非liftでsupport158のlift部分とD成分に分解。PSp五generatorsはK/E上order7 unipotent trace0・Jordan partition {5¹,4²,3³,2⁴,1⁵}、invariants/coinvariants/dual invariants0、cyclic vectors全35、生成algebra=M35(F7) dim1225。D座標fingerprint35はliteral10080全10080・orbit39000 distinct38996で各集合内injective、K3550三件は既知collectionと別fingerprint。K3430 D rows1620 distinct nonzero classesがspan35、known diffs span19でclass overlap0"
+title: "Exchange span EのF7商K/E（dim35）のPSp(4,7)加群とdual fingerprints: E rank140⊂K=kerN dim175⊂E⊥dim260、rowspace(N)=K⊥ dim225、E⊥=K+K⊥、E=K∩K⊥=rad(K) totally isotropic。全w∈E⊥は全tracked spreads上constant（c rank1,kernel259）、w25はK⊥非liftでsupport158のlift部分とD成分に分解。PSp五generatorsはK/E上order7 unipotent trace0・Jordan partition {5¹,4²,3³,2⁴,1⁵}、invariants/coinvariants/dual invariants0、cyclic vectors全35、生成algebra=M35(F7) dim1225。D座標fingerprint35はliteral10080全10080・orbit39000 distinct38996で各集合内injective、K3550三件は既知collectionと別fingerprint。K3430 D rows1620 distinct nonzero classesがspan35、known diffs span19でclass overlap0（round35: K3558 new30件も30/30 distinct・既知sampleとhit0）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -46,6 +46,14 @@ artifacts:
 - path: research/experiments/w37-f7-module-round34-20261227/REPORT.md
   role: source
   note: "Detailed report of F7 linear algebra/module/fingerprint computations and scope"
+
+- path: research/experiments/w37-snf-lattice-round35-20261227/results/c52_f7_fingerprints.json
+  role: certificate
+  note: "Round35 extends F7^35 fingerprints to K3558 30 outside-sampled transports:30/30 distinct,0 hits literal10080/orbit39000/K3550 fingerprint sets or mask sets; w25 values hist{0:6,1:7,2:3,3:1,4:4,5:4,6:5}; combined known+orbit49069, +K3550 three=49072, +new30 all distinct sets"
+- path: research/experiments/w37-snf-lattice-round35-20261227/scripts/01_fingerprints_c52.py
+  role: verifier
+  note: "Recomputes tracked F7 basis fingerprints and validates30 candidate masks size100/loads2"
+
 scope: "Exact F7 linear algebra and computed matrices on line-coefficient space V=F7^400, E exchange span, K=kerN, dual E⊥. Fingerprints distinguish every cover in sampled sets literal10080/orbit39000 occurrences and K3550 three; not global injectivity theorem or orbit-membership classifier. Quotient module results from five generating transvections; full algebra=M35 proves irreducibility overF7, cyclic full samples not every vector exhaustive. No new trade/cover/SNF; fixedY0 open."
 evidence: |
   **(1) F7 dimensions and constant functionals**
@@ -88,6 +96,11 @@ evidence: |
   - K3550 A1,A2,A3：3 distinct fingerprints、known/orbit sampleいずれにも不在。
     （但しspwalkで既知orbit transportと既に判明。Fingerprint35はsampled
     集合を分離するがorbit membership完全分類子ではない。）
+  - **Round35 extension**：K3558のoutside-sampled known-orbit transports30件も
+    fingerprints **30/30 distinct**、literal10080/orbit39000/K3550の何れの
+    fingerprint集合・mask集合にもhit0。30件のw25値hist
+    `{0:6,1:7,2:3,3:1,4:4,5:4,6:5}`。Known∪orbit distinct49069、＋K3550 three
+    49072、＋new30でそれらと別fingerprint。Finite sampled set分離の拡張。
   - w25単独の`w25·1_C` mod7分布：
     literal10080 `{0:1420,1:1492,2:1423,3:1423,4:1492,5:1420,6:1410}`、
     orbit39000 `{0:5468,1:5691,2:5717,3:5521,4:5635,5:5602,6:5366}`、

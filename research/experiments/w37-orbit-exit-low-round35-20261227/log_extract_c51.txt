@@ -1,0 +1,21 @@
+files [{'file': 'results_c51.json', 'total': 29175, 'status': {'INFEASIBLE': 29159, 'OPTIMAL': 16}, 'cores_with_solutions': 16, 'additional_solutions': 16, 'time_cap_s': 5.0, 'workers': 16, 'seed': 20261228, 'max_solutions': 100, 'max_elapsed_s': 0.336, 'total_solver_elapsed_s': 115.408, 'limit_hits': 0, 'enumeration_complete': 16}]
+total additional occurrences 16 unique 16
+classification occurrences {'literal_known10080': 5, 'OUTSIDE_sampled_orbit_and_literal': 11}
+classification unique {'literal_known10080': 5, 'OUTSIDE_sampled_orbit_and_literal': 11}
+orbit-only outside literal 0 outside both 11
+outside profiles {'{"0": 2356, "1": 1664, "2": 456, "3": 72, "4": 2}': 11}
+outside profile matches {('H_A',): 11}
+outside B fixed {False: 11}
+orbit-only profile matches {}
+OUTSIDE OK [13067, 4191] 1219844028a81824901c00b8 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 42, 'both_selected_pairs': 27, 'neither_pairs': 127, 'b_fixed': False}
+OUTSIDE OO [1880, 5758] c1808110c286300c12860122 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 87, 'both_selected_pairs': 6, 'neither_pairs': 103, 'b_fixed': False}
+OUTSIDE OO [5229, 27159] 0d8140621208a230630040d0 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 76, 'both_selected_pairs': 11, 'neither_pairs': 109, 'b_fixed': False}
+OUTSIDE OO [6940, 27354] c0a240228148249060230820 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 72, 'both_selected_pairs': 13, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [10945, 29873] 0c10c411309841802430a28c nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 83, 'both_selected_pairs': 8, 'neither_pairs': 105, 'b_fixed': False}
+OUTSIDE OO [11491, 24488] 034223044204a0074280510a nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 70, 'both_selected_pairs': 13, 'neither_pairs': 113, 'b_fixed': False}
+OUTSIDE OO [12160, 34784] 118029141405084310490c04 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 73, 'both_selected_pairs': 12, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [12830, 29053] 040454430918208051114142 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 53, 'both_selected_pairs': 22, 'neither_pairs': 121, 'b_fixed': False}
+OUTSIDE OO [13711, 16583] 90888200a620c2a02008c608 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 76, 'both_selected_pairs': 11, 'neither_pairs': 109, 'b_fixed': False}
+OUTSIDE OO [16297, 17107] 0805818070864010142b0144 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 66, 'both_selected_pairs': 15, 'neither_pairs': 115, 'b_fixed': False}
+OUTSIDE OO [31189, 31358] 02a1044a060320150120c234 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 61, 'both_selected_pairs': 18, 'neither_pairs': 117, 'b_fixed': False}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\orbit-exit-low-round35\c51_outside_candidates.json and c51_nonliteral_candidates.json

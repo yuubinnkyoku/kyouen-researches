@@ -1,0 +1,378 @@
+{
+ "tag": "c49",
+ "all_hit": true,
+ "counts": {
+  "covers": 16,
+  "classified_known_orbit": 16,
+  "misses": 0
+ },
+ "max_steps_cap": 5000000,
+ "seed": 180302,
+ "threads": 16,
+ "wall_s": 0.292,
+ "hit_step_min": 2729,
+ "hit_step_max": 291497,
+ "hit_step_median": 102141,
+ "profile_counts": {
+  "H_A": 16
+ },
+ "classification_sources": {
+  "OK": 6,
+  "OO": 10
+ },
+ "records": [
+  {
+   "ci": 0,
+   "source": "OK",
+   "pair": [
+    1443,
+    666
+   ],
+   "overlap": 49,
+   "candidate_hex": "0481111192280880511601248802914120944082308520c21021180a84a282010470120d20108311115043121242890c600a",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 137814,
+   "max_steps": 5000000,
+   "walk_ms": 64.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "601444444620a41500885a0a01a88014a28a00ca0442a2848a105011181940988405504885211402a2188220081804081005",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 1,
+   "source": "OK",
+   "pair": [
+    7233,
+    649
+   ],
+   "overlap": 49,
+   "candidate_hex": "400920a222620121205210c9040484145304210124902580340101a88228a40028862128288029090621063120a3051260a0",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 85837,
+   "max_steps": 5000000,
+   "walk_ms": 33.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "194180903111181310a40448522484460181215209a10180a60260b0090864222a1210823301848144128220820810200405",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 2,
+   "source": "OK",
+   "pair": [
+    7612,
+    1365
+   ],
+   "overlap": 49,
+   "candidate_hex": "4808c03c0420c221212120284910c0184c04304822a0310038808930828049103092601048a02428a440221428990502a218",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 54800,
+   "max_steps": 5000000,
+   "walk_ms": 21.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "240c4a0298242122a2012882a0a414408c251208c402885300a48c20130b00984280e028c246024808861204102201008809",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 3,
+   "source": "OK",
+   "pair": [
+    11448,
+    1360
+   ],
+   "overlap": 49,
+   "candidate_hex": "084a08a5105802a00d2485044460a04920906824110c63003208509219221082229242c04602807098111900081800444009",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 2729,
+   "max_steps": 5000000,
+   "walk_ms": 1.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "41054410c50c4012608a48490218428494490054444218c500510c11829141091048a40ca0224308a8098301040401084005",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 4,
+   "source": "OK",
+   "pair": [
+    22440,
+    7490
+   ],
+   "overlap": 49,
+   "candidate_hex": "220f00808c241149801109024894822102884928110209448502680209410899088210a085430220600c85801c4a03110c0c",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 131714,
+   "max_steps": 5000000,
+   "walk_ms": 51.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "40909488444490422614844508444288c41140944423804920582098063182031108a2900c822a1105211242040208044009",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 5,
+   "source": "OK",
+   "pair": [
+    26014,
+    5738
+   ],
+   "overlap": 49,
+   "candidate_hex": "50408888508289800d014a0281882842441440c2424046418224054048261140540403c02608414218118462409424582848",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 291497,
+   "max_steps": 5000000,
+   "walk_ms": 125.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "028a84848446042463044422409485814180a1062231060b00320a288290910309108591081145090c418212040210084005",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 6,
+   "source": "OO",
+   "pair": [
+    113,
+    21202
+   ],
+   "overlap": 49,
+   "candidate_hex": "22a0a60050445030190c0422142282600c4200e4286100884a0268214030144c04580806212111522021203304488c04850c",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 119361,
+   "max_steps": 5000000,
+   "walk_ms": 86.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "06049185182203808b01118620821941403612009212c2124124061284870210452403318280413809221212010202022009",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 7,
+   "source": "OO",
+   "pair": [
+    2136,
+    28438
+   ],
+   "overlap": 49,
+   "candidate_hex": "450141809088e0042492090530081888803a01a009150183018401d0108b042805111050250828940428244911284a08a40a",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 172852,
+   "max_steps": 5000000,
+   "walk_ms": 75.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "50108c80cc20d002a01c460308844288c44900c444229145045028110a314211110a229045210422a2188222040404082005",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 8,
+   "source": "OO",
+   "pair": [
+    8934,
+    28554
+   ],
+   "overlap": 49,
+   "candidate_hex": "88511090482448425240204910c4152080444164300c2016014168224022230842a2011090486892101044301e0143240622",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 250857,
+   "max_steps": 5000000,
+   "walk_ms": 130.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "1109848221510822308e0450822124a08c2900540ca18019241101b01308c022261460821900a888a8111280802110104009",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 9,
+   "source": "OO",
+   "pair": [
+    15068,
+    21162
+   ],
+   "overlap": 49,
+   "candidate_hex": "140623084404d0021888a80a0888300f0400ca00c224300d0a10051442084c20244c600431090072090490842c1821a42248",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 20554,
+   "max_steps": 5000000,
+   "walk_ms": 8.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "488a8180606222a104630080e80c60190c007202b04308212281819882830096112121201888691809200a82004101020211",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 10,
+   "source": "OO",
+   "pair": [
+    16294,
+    18759
+   ],
+   "overlap": 49,
+   "candidate_hex": "481584004249410a510023088a092501005442511209008a4149092002168119014220248912422208410ca0491510a20c90",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 82195,
+   "max_steps": 5000000,
+   "walk_ms": 31.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "48a21500c248229120a300a08928a0190c808603214520a40311180984882482816128600833061203480282004042200103",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 11,
+   "source": "OO",
+   "pair": [
+    17695,
+    33162
+   ],
+   "overlap": 49,
+   "candidate_hex": "900d82229004a8a0443280308348228680844244d045082300aa0192610240c610449241088a831043208500110200820209",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 100462,
+   "max_steps": 5000000,
+   "walk_ms": 37.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "128a1504240612280e44140a2094c0845082540630140e021434241844101b04540483111088691809201211010201020209",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 12,
+   "source": "OO",
+   "pair": [
+    18838,
+    36523
+   ],
+   "overlap": 49,
+   "candidate_hex": "4110905446209025050c414900c448281d06004a2283209248045144280d420824a211149024151402924420081024044011",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 60001,
+   "max_steps": 5000000,
+   "walk_ms": 24.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "301454248c200c84c08a29010918828920c800cc50488a404c1118121414411184a4444480630610a10c0300840401020103",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 13,
+   "source": "OO",
+   "pair": [
+    20853,
+    29223
+   ],
+   "overlap": 49,
+   "candidate_hex": "044984418064022425244114024828888888442444063101208191189100881602a442085200a8888a1013082c2886114242",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 124457,
+   "max_steps": 5000000,
+   "walk_ms": 46.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "9090a0a82c01308884c0a0d011118831848044b0440cc0488480e1185110818482a160221184284306300208220100900103",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 14,
+   "source": "OO",
+   "pair": [
+    23795,
+    26350
+   ],
+   "overlap": 49,
+   "candidate_hex": "40612500d04502181b05050442124862141504109889805061019230904a08150c0a44150810a2292860188202020080c003",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 10544,
+   "max_steps": 5000000,
+   "walk_ms": 4.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "1306130181184212508e040310862290c4090c04a485108095014c1484820c422445241180298484b0088280120082200205",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  },
+  {
+   "ci": 15,
+   "source": "OO",
+   "pair": [
+    29564,
+    35147
+   ],
+   "overlap": 49,
+   "candidate_hex": "0c41003823304180086242288c0241822030a84802441644407000944580630080a0a4842418441803482380a11902853030",
+   "profile_matches_known": [
+    "H_A"
+   ],
+   "b_fixed": false,
+   "hit_step": 102141,
+   "max_steps": 5000000,
+   "walk_ms": 73.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "90281c00ac180524a0841510b011882018a610434820c0521434180215104920625048c05304414808921209020050100809",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true
+  }
+ ],
+ "misses": []
+}

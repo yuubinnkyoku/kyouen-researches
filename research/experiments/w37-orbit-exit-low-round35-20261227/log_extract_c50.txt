@@ -1,0 +1,64 @@
+files [{'file': 'results_c50.json', 'total': 45996, 'status': {'INFEASIBLE': 45939, 'OPTIMAL': 57}, 'cores_with_solutions': 57, 'additional_solutions': 57, 'time_cap_s': 5.0, 'workers': 16, 'seed': 20261228, 'max_solutions': 100, 'max_elapsed_s': 0.112, 'total_solver_elapsed_s': 177.839, 'limit_hits': 0, 'enumeration_complete': 57}]
+total additional occurrences 57 unique 57
+classification occurrences {'literal_known10080': 3, 'OUTSIDE_sampled_orbit_and_literal': 54}
+classification unique {'literal_known10080': 3, 'OUTSIDE_sampled_orbit_and_literal': 54}
+orbit-only outside literal 0 outside both 54
+outside profiles {'{"0": 2356, "1": 1664, "2": 456, "3": 72, "4": 2}': 54}
+outside profile matches {('H_A',): 54}
+outside B fixed {False: 54}
+orbit-only profile matches {}
+OUTSIDE OK [1730, 6694] 48208a80d0a0e00224342505 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 5, 'mixed_pairs': 37, 'both_selected_pairs': 29, 'neither_pairs': 130, 'b_fixed': False}
+OUTSIDE OK [2357, 4317] 230810860164182300142482 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 38, 'both_selected_pairs': 31, 'neither_pairs': 127, 'b_fixed': False}
+OUTSIDE OK [4776, 4645] 14802c082486210832009844 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 56, 'both_selected_pairs': 20, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [9044, 750] 850182808308a80462820881 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 5, 'mixed_pairs': 37, 'both_selected_pairs': 29, 'neither_pairs': 130, 'b_fixed': False}
+OUTSIDE OK [11486, 1714] 0920c11c0901888848a28828 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 5, 'mixed_pairs': 37, 'both_selected_pairs': 29, 'neither_pairs': 130, 'b_fixed': False}
+OUTSIDE OK [12338, 120] 20480c449204c06004314132 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 38, 'both_selected_pairs': 31, 'neither_pairs': 127, 'b_fixed': False}
+OUTSIDE OK [18078, 2446] 102a0a20a508018430894500 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 56, 'both_selected_pairs': 20, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [18319, 1195] 0aa2211400a106880d40180c nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 56, 'both_selected_pairs': 21, 'neither_pairs': 119, 'b_fixed': False}
+OUTSIDE OK [24346, 4926] 2805130900a441114120a208 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 40, 'both_selected_pairs': 29, 'neither_pairs': 127, 'b_fixed': False}
+OUTSIDE OK [25417, 9731] 601601206114220a08c50401 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 5, 'mixed_pairs': 37, 'both_selected_pairs': 29, 'neither_pairs': 130, 'b_fixed': False}
+OUTSIDE OK [30192, 5807] 409215006404904226842401 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 5, 'mixed_pairs': 37, 'both_selected_pairs': 29, 'neither_pairs': 130, 'b_fixed': False}
+OUTSIDE OK [30999, 4110] 202a083889081090883110b0 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 38, 'both_selected_pairs': 31, 'neither_pairs': 127, 'b_fixed': False}
+OUTSIDE OK [31883, 4367] 2380110121860a0a41044242 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 38, 'both_selected_pairs': 31, 'neither_pairs': 127, 'b_fixed': False}
+OUTSIDE OK [38104, 7951] 100494151092018090c42442 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 56, 'both_selected_pairs': 20, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OO [911, 2103] 308090390822098180928201 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 66, 'both_selected_pairs': 16, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [2635, 11811] 188600623014421805828090 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 74, 'both_selected_pairs': 12, 'neither_pairs': 110, 'b_fixed': False}
+OUTSIDE OO [2894, 29948] 90084b0445008640288a8a00 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 5, 'mixed_pairs': 71, 'both_selected_pairs': 12, 'neither_pairs': 113, 'b_fixed': False}
+OUTSIDE OO [3064, 7010] 611080113092418880211504 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 84, 'both_selected_pairs': 8, 'neither_pairs': 104, 'b_fixed': False}
+OUTSIDE OO [3101, 21094] 282822090490a4484010a134 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 73, 'both_selected_pairs': 12, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [3152, 33597] 282008515830484101203301 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 57, 'both_selected_pairs': 21, 'neither_pairs': 118, 'b_fixed': False}
+OUTSIDE OO [3351, 3903] 066104409209125012804842 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 84, 'both_selected_pairs': 7, 'neither_pairs': 105, 'b_fixed': False}
+OUTSIDE OO [3381, 22800] 234100c062a2482812109444 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 66, 'both_selected_pairs': 17, 'neither_pairs': 113, 'b_fixed': False}
+OUTSIDE OO [6310, 30723] 9140924042501242c2104902 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 71, 'both_selected_pairs': 13, 'neither_pairs': 112, 'b_fixed': False}
+OUTSIDE OO [6432, 24130] 851110842406282908228800 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 72, 'both_selected_pairs': 13, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [6893, 33500] 0b0a0300c250214212144300 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 79, 'both_selected_pairs': 10, 'neither_pairs': 107, 'b_fixed': False}
+OUTSIDE OO [8810, 31741] 13008a80c1a044100c1d0482 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 57, 'both_selected_pairs': 20, 'neither_pairs': 119, 'b_fixed': False}
+OUTSIDE OO [9172, 38537] 0c808a2303200a0292222304 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 78, 'both_selected_pairs': 11, 'neither_pairs': 107, 'b_fixed': False}
+OUTSIDE OO [9448, 14239] 4050621840848106c0622092 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 80, 'both_selected_pairs': 9, 'neither_pairs': 107, 'b_fixed': False}
+OUTSIDE OO [10807, 12168] 440e0182831094c020a03500 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 74, 'both_selected_pairs': 11, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [11081, 23611] 201b01813003109018330110 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 78, 'both_selected_pairs': 10, 'neither_pairs': 108, 'b_fixed': False}
+OUTSIDE OO [11152, 32924] 0d090842282421c01a00c044 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 72, 'both_selected_pairs': 14, 'neither_pairs': 110, 'b_fixed': False}
+OUTSIDE OO [13894, 23580] 080d80c804b020130a210288 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 64, 'both_selected_pairs': 18, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [14297, 36726] a0482c008a050a85808040a6 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 72, 'both_selected_pairs': 13, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [14537, 24623] 022984024320880662014430 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 64, 'both_selected_pairs': 17, 'neither_pairs': 115, 'b_fixed': False}
+OUTSIDE OO [15174, 27706] 900c60242412092829021051 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 51, 'both_selected_pairs': 24, 'neither_pairs': 121, 'b_fixed': False}
+OUTSIDE OO [15981, 19467] a0492041304450072020c424 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 79, 'both_selected_pairs': 10, 'neither_pairs': 107, 'b_fixed': False}
+OUTSIDE OO [16303, 25809] 1048121a0846015004924846 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 66, 'both_selected_pairs': 16, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [16331, 37987] 1500c14061500610288d00a8 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 80, 'both_selected_pairs': 8, 'neither_pairs': 108, 'b_fixed': False}
+OUTSIDE OO [17583, 19202] 0840524434048202618480a9 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 66, 'both_selected_pairs': 15, 'neither_pairs': 115, 'b_fixed': False}
+OUTSIDE OO [17861, 29270] 480b0412410c424014c14808 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 75, 'both_selected_pairs': 12, 'neither_pairs': 109, 'b_fixed': False}
+OUTSIDE OO [18190, 24671] 511080542601603040305128 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 72, 'both_selected_pairs': 14, 'neither_pairs': 110, 'b_fixed': False}
+OUTSIDE OO [19971, 28594] 1250188218030914c0201845 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 65, 'both_selected_pairs': 17, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [20996, 37996] 07808c8241060c0711092114 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 74, 'both_selected_pairs': 12, 'neither_pairs': 110, 'b_fixed': False}
+OUTSIDE OO [21195, 28048] 40088c8886114080c120a144 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 71, 'both_selected_pairs': 14, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [21197, 22554] a04a40944900d00c88489610 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 64, 'both_selected_pairs': 17, 'neither_pairs': 115, 'b_fixed': False}
+OUTSIDE OO [21386, 32096] 301a11842860414428c50480 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 62, 'both_selected_pairs': 18, 'neither_pairs': 116, 'b_fixed': False}
+OUTSIDE OO [21418, 37693] 800910c42628400461405258 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 66, 'both_selected_pairs': 16, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [23223, 25244] 1016202a0a11011430860849 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 63, 'both_selected_pairs': 17, 'neither_pairs': 116, 'b_fixed': False}
+OUTSIDE OO [24359, 35812] 11048a060283086044228070 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 68, 'both_selected_pairs': 16, 'neither_pairs': 112, 'b_fixed': False}
+OUTSIDE OO [26192, 27838] a03021114051425010a09200 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 68, 'both_selected_pairs': 15, 'neither_pairs': 113, 'b_fixed': False}
+OUTSIDE OO [27090, 33424] a00443088194602021086311 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 72, 'both_selected_pairs': 13, 'neither_pairs': 111, 'b_fixed': False}
+OUTSIDE OO [29028, 33198] 890482806211229022221024 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 67, 'both_selected_pairs': 15, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [30275, 38697] 600c0a4843040a1211822880 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 68, 'both_selected_pairs': 15, 'neither_pairs': 113, 'b_fixed': False}
+OUTSIDE OO [30323, 33183] 0a220a824928034106814503 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 83, 'both_selected_pairs': 8, 'neither_pairs': 105, 'b_fixed': False}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\orbit-exit-low-round35\c50_outside_candidates.json and c50_nonliteral_candidates.json

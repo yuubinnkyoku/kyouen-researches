@@ -1,6 +1,6 @@
 ---
 id: K3555
-title: "Spread-exchange trade vectors z=1_R−1_A=1_U−1_Vの線形span: incidence N400×400はmod primes2,3,5,7,11,13,~10⁶,998244353及びSVDでrank225・kernel dim175。Exchange vectorsはF2・F3・F5・F13・F257でrank175=full kernel（pair1029で到達）、modular rank boundよりover Qもfull175。一方F7では全690,900 pairs完全streamでspan rank exactly140・codim35、support25 dual wが全exchange vectors直交・全tracked spreadでw·1_U≡3・w·D_row0≡4。Known10080 diffs10079/10080・tracked K3430 D rows1620/1620がF7 span外。整数latticeもL_ex⊊K_Zで7^35|[K_Z:L_ex]（exact index未計算）⇒D_row0はexchange familyの整数結合でないexplicit integer trade。任意tradeは有理係数でexchange vectorsの線形結合、F2 known masks全てspan内。F7 obstructionは非負/conformal生成や新coverを示さない"
+title: "Spread-exchange trade vectors z=1_R−1_A=1_U−1_Vの線形span: incidence N400×400はmod primes2,3,5,7,11,13,~10⁶,998244353及びSVDでrank225・kernel dim175。Exchange vectorsはF2・F3・F5・F13・F257でrank175=full kernel（pair1029で到達）、modular rank boundよりover Qもfull175。一方F7では全690,900 pairs完全streamでspan rank exactly140・codim35、support25 dual wが全exchange vectors直交・全tracked spreadでw·1_U≡3・w·D_row0≡4。Known10080 diffs10079/10080・tracked K3430 D rows1620/1620がF7 span外。整数latticeはround35でexact解決：**L_ex⊊K_Z, [K_Z:L_ex]=7^35=378818692265664781682717625943、K_Z/L_ex≅(Z/7)^35、1175×400 spread-difference generator Rのnonzero Smith invariants=1^140,7^35（zero225）、7·K_Z⊆L_ex**。D_row0はexchange familyの整数結合でないexplicit integer trade。任意tradeは有理係数でexchange vectorsの線形結合、F2 known masks全てspan内。F7 obstructionは非負/conformal生成や新coverを示さない"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -73,7 +73,22 @@ artifacts:
 - path: research/experiments/w37-kernel-circuits-round33-20261227/scripts/05_f7_full_span.py
   role: solver
   note: "Exact full F7 all690900-pair span via seed echelon plus streamed BLAS residual check"
-scope: "Linear/field span and integer sublattice L_ex=row_Z(V_ex) of signed exchange vectors v=1_R−1_A in Z^400; incidence rank/kernel. Computed full spans F2,F3,F5,F13,F257,Q, proper F7 span140, L_ex⊊K_Z with7^35 dividing index (exact SNF/index not computed), explicit D0 integer trade outside L_ex. Does not claim nonnegative/conformal generation by exchange trades or existence of new covers; D0 already known tracked K3430 trade, not new. F11 etc not probed. Proof computational linear algebra, not Lean."
+- path: research/experiments/w37-snf-lattice-round35-20261227/results/index_snf_certificate.json
+  role: certificate
+  note: "Round35 exact index/SNF: R1175×400 spread-difference generator rank175,N R^T0; explicit175minor Δ=-2^2*3^2*5^3*7^35*13*119993*66694912729; modular ranks fullR q7=140, other primes2,3,5,13,119993,66694912729,1000003 all175 => d=gcd minors7^35 exact; nonzero Smith invariants1^140,7^35,zero225; quotient(Z/7)^35,7K_Z subset L_ex"
+- path: research/experiments/w37-snf-lattice-round35-20261227/results/sampled_minors_seed20261228.json
+  role: certificate
+  note: "12 random exact175 minors v7 min35 max36 (11at35,one36), gcd2*7^35; first greedy minor7^70; corroborating weaker than single-minor+ranks proof"
+- path: research/experiments/w37-snf-lattice-round35-20261227/scripts/04_build_certificate.py
+  role: verifier
+  note: "Builds/validates R,N R^T0,rank,exact GMP Bareiss minor,modular ranks all prime factors,SNF conclusion"
+- path: research/experiments/w37-snf-lattice-round35-20261227/REPORT.md
+  role: source
+  note: "Full exact index/SNF proof chain and scope; also F7 fingerprints30 candidates"
+- path: research/experiments/w37-snf-lattice-round35-20261227/README.md
+  role: source
+  note: "Final summary exact index7^35 quotient (Z/7)^35 Smith invariants1^140,7^35,candidate fingerprints30 distinct"
+scope: "Linear/field span and integer sublattice L_ex=row_Z(V_ex) of signed exchange vectors v=1_R−1_A in Z^400; incidence rank/kernel. Computed full spans F2,F3,F5,F13,F257,Q, proper F7 span140. Round35 exact integer lattice: L_ex⊊K_Z, [K_Z:L_ex]=7^35 exactly, K_Z/L_ex≅(Z/7)^35, nonzero Smith invariants of R are1^140,7^35, zero225, 7·K_Z⊆L_ex; explicit D0 integer trade outside L_ex. Does not claim nonnegative/conformal generation by exchange trades or existence of new covers; D0 already known tracked K3430 trade, not new. F11 etc not probed. Proof computational linear algebra (GMP Bareiss exact determinant＋modular ranks), not Lean."
 evidence: |
   **(1) Incidence N rank225・kernel dim175**
   Tracked `w37-bminus-round24/out/N.npy` sha5c409e6d…, H sha e534635d…、
@@ -131,17 +146,32 @@ evidence: |
   characteristic≠7の検査fieldではambient trade kernelを完全生成、F7では
   35次元欠落しknown diffs10079/10080・tracked D rows1620/1620を分離する
   dual wが存在する特徴依存obstructionを示す。更に整数sublattice
-  `L_ex=row_Z(V_ex)`はrank175だが`K_Z=ker_Z(N)`にstrict包含で、
-  mod7 codim35より**7^35がindex [K_Z:L_ex]を割り切る**（exact SNF/indexは
-  未計算）。またmod2,3,5,13,257 full ranksよりこれらのprimeはindexを割らない。
+  `L_ex=row_Z(V_ex)`はrank175、`K_Z=ker_Z(N)`にstrict包含。**Round35でexact
+  index/SNFを確定**：1175×400 integer generator
+  `R[i]=1_{spread i+1}−1_{spread0}`（rowsが全exchange differences L_exを生成、
+  `N R^T=0`,rank mod1000003=175⇒rank_Q175）。`d=gcd(all175 minors of R)`は
+  `|tors(Z^400/L_ex)|=[K_Z:L_ex]`（K_Z primitive）。Explicit sampled175-minorの
+  GMP Bareiss exact determinant
+  `Δ=−177351916805817681374485757301340217669878940953500`
+  `=−2²·3²·5³·7³⁵·13·119993·66694912729`。故`d|Δ`、
+  `v7(d)≤35`、他prime候補は2,3,5,13,119993,66694912729に限定。
+  Full Rのexact modular ranks：q=7→**140**、q=2,3,5,13,119993,66694912729
+  （and1000003）→**175**。他primeはdを割らず、rank mod7=140は
+  最低35個のSmith factorsが7で割れる⇒`v7(d)≥35`、上界と合わせ`v7(d)=35`、
+  **d=7^35=378818692265664781682717625943** exactly。
+  Exactly35 factors divisible7で7-valuations合計35⇒各7、残り140は7と互いに素で
+  積が7^35を割る⇒各1。**Rのnonzero Smith invariants=`1×140,7×35`（zero225）、
+  `K_Z/L_ex≅(Z/7)^35`、`7·K_Z⊆L_ex`**。Corroboration random12 minors v7∈{35,36}
+  （11 at35,1 at36）gcd2·7^35；first greedy minorは7^70で上界改善が必要だった。
   よってtracked K3430 D[0]は**exchange tradesの整数線形結合で表せないexplicit
   integer trade**。ただしD[0]は既知tracked tradeで新規trade/circuitではない。
   これは**linear/lattice spanの話**であり、arbitrary integer tradeがexchangeの
   非負/conformal整数結合で書けること、新しいcoverの存在、F7 dual invariantが
   cover構成を妨げることは主張しない。Rational span fullはZ-lattice equalityや
   非負coneを意味しない。
-  F11等未検査、F7 rank140の原因分解/dual basis明示は今後の課題。
-  Tracked `w37-kernel-circuits-round33-20261227`results/scripts/README/REPORT。
+  F11等未検査、F7 rank140のdual構造/fingerprintはK3560で展開。
+  Tracked `w37-kernel-circuits-round33-20261227`results/scripts/README/REPORT、
+  round35 exact lattice certificate `w37-snf-lattice-round35-20261227`。
 ---
 
 ## 要約
@@ -152,5 +182,8 @@ fixedS0 partner exchangeだけでも **F2・F3・F5・F13・F257でrank175=full 
 Q上もrank175でfull rational kernelを張ります。F2ではknown10080 masksも全て
 kernel内なのでexchange vectorsのF2 spanに含まれます。一方**F7では全690,900
 spread pairsをstreamしてもspan rank exactly140**、kernel内codim35という
-特徴依存の欠落を示しました。これは線形span/rankの計算であり、整数非負生成・
+特徴依存の欠落を示しました。Round35で整数latticeも完全確定：
+**`[K_Z:L_ex]=7^35` exactly、`K_Z/L_ex≅(Z/7)^35`、nonzero Smith invariants
+`1^140,7^35`（zero225）、`7·K_Z⊆L_ex`**。F7 fingerprint/dual構造はK3560で展開。
+これは線形span/rank/latticeの計算であり、整数非負生成・
 新circuit/trade/coverの発見やF7 invariantによるcover非存在を主張しません。

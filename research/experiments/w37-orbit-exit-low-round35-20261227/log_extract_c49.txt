@@ -1,0 +1,26 @@
+files [{'file': 'results_c49.json', 'total': 74432, 'status': {'INFEASIBLE': 74413, 'OPTIMAL': 19}, 'cores_with_solutions': 19, 'additional_solutions': 19, 'time_cap_s': 5.0, 'workers': 16, 'seed': 20261228, 'max_solutions': 100, 'max_elapsed_s': 0.106, 'total_solver_elapsed_s': 317.325, 'limit_hits': 0, 'enumeration_complete': 19}]
+total additional occurrences 19 unique 18
+classification occurrences {'OUTSIDE_sampled_orbit_and_literal': 17, 'literal_known10080': 2}
+classification unique {'OUTSIDE_sampled_orbit_and_literal': 16, 'literal_known10080': 2}
+orbit-only outside literal 0 outside both 16
+outside profiles {'{"0": 2356, "1": 1664, "2": 456, "3": 72, "4": 2}': 16}
+outside profile matches {('H_A',): 16}
+outside B fixed {False: 16}
+orbit-only profile matches {}
+OUTSIDE OK [1443, 666] 048111119228088051160124 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 54, 'both_selected_pairs': 22, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [7233, 649] 400920a222620121205210c9 nocc 2 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 54, 'both_selected_pairs': 22, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [7612, 1365] 4808c03c0420c22121212028 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 54, 'both_selected_pairs': 22, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [11448, 1360] 084a08a5105802a00d248504 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 54, 'both_selected_pairs': 22, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [22440, 7490] 220f00808c24114980110902 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 54, 'both_selected_pairs': 22, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OK [26014, 5738] 50408888508289800d014a02 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 54, 'both_selected_pairs': 22, 'neither_pairs': 120, 'b_fixed': False}
+OUTSIDE OO [113, 21202] 22a0a60050445030190c0422 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 0, 'mixed_pairs': 92, 'both_selected_pairs': 4, 'neither_pairs': 100, 'b_fixed': False}
+OUTSIDE OO [2136, 28438] 450141809088e00424920905 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 3, 'mixed_pairs': 81, 'both_selected_pairs': 8, 'neither_pairs': 107, 'b_fixed': False}
+OUTSIDE OO [8934, 28554] 885110904824484252402049 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 85, 'both_selected_pairs': 7, 'neither_pairs': 104, 'b_fixed': False}
+OUTSIDE OO [15068, 21162] 140623084404d0021888a80a nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 4, 'mixed_pairs': 62, 'both_selected_pairs': 17, 'neither_pairs': 117, 'b_fixed': False}
+OUTSIDE OO [16294, 18759] 481584004249410a51002308 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 61, 'both_selected_pairs': 19, 'neither_pairs': 116, 'b_fixed': False}
+OUTSIDE OO [17695, 33162] 900d82229004a8a044328030 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 65, 'both_selected_pairs': 17, 'neither_pairs': 114, 'b_fixed': False}
+OUTSIDE OO [18838, 36523] 4110905446209025050c4149 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 82, 'both_selected_pairs': 8, 'neither_pairs': 106, 'b_fixed': False}
+OUTSIDE OO [20853, 29223] 044984418064022425244114 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 70, 'both_selected_pairs': 14, 'neither_pairs': 112, 'b_fixed': False}
+OUTSIDE OO [23795, 26350] 40612500d04502181b050504 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 2, 'mixed_pairs': 68, 'both_selected_pairs': 15, 'neither_pairs': 113, 'b_fixed': False}
+OUTSIDE OO [29564, 35147] 0c4100382330418008624228 nocc 1 profile_match ['H_A'] bd {'selected_fixed_lines': 1, 'mixed_pairs': 77, 'both_selected_pairs': 11, 'neither_pairs': 108, 'b_fixed': False}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\orbit-exit-low-round35\c49_outside_candidates.json and c49_nonliteral_candidates.json

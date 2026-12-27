@@ -1,0 +1,22 @@
+c51 solved 29175 status {'INFEASIBLE': 29159, 'OPTIMAL': 16} extras 16 unique 16 outside 11 / occ 11 allhit True
+c50 solved 45996 status {'INFEASIBLE': 45939, 'OPTIMAL': 57} extras 57 unique 57 outside 54 / occ 54 allhit True
+c49 solved 74432 status {'INFEASIBLE': 74413, 'OPTIMAL': 19} extras 19 unique 18 outside 16 / occ 17 allhit True
+overall {
+ "total_solved": 149603,
+ "infeasible": 149511,
+ "optimal": 92,
+ "additional_occurrences": 92,
+ "literal_known10080_occurrences": 10,
+ "outside_unique": 81,
+ "outside_occurrences": 82,
+ "outside_profiles": {
+  "H_A": 81
+ },
+ "outside_all_non_B_fixed": true,
+ "outside_all_known_orbit_by_spwalk": true,
+ "spwalk_hit_step_min": 331,
+ "spwalk_hit_step_median": 89592,
+ "spwalk_hit_step_max": 658868,
+ "no_new_orbit_or_profile_or_asymmetric_or_Y0_disjoint_found": true
+}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\orbit-exit-low-round35\summary.json

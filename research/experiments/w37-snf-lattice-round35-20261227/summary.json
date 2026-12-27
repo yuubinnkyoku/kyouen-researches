@@ -1,0 +1,287 @@
+{
+ "task": "task-165",
+ "status": "complete exact proof + fingerprints",
+ "part1_f7_fingerprints": {
+  "candidate_count": 30,
+  "candidate_distinct": 30,
+  "literal10080_distinct": 10080,
+  "orbit39000_occurrences_distinct": 38996,
+  "orbit39000_distinct_masks": 38996,
+  "K3550_distinct": 3,
+  "candidate_hits_literal10080_fingerprints": 0,
+  "candidate_hits_orbit39000_fingerprints": 0,
+  "candidate_hits_K3550_fingerprints": 0,
+  "candidate_hits_literal_mask_set": 0,
+  "candidate_hits_orbit_mask_set": 0,
+  "known_union_orbit_distinct_fingerprints": 49069,
+  "known_union_orbit_union_K3550_distinct": 49072,
+  "all_candidates_new_distinct_fingerprints_vs_sampled_known_orbit_and_K3550": true,
+  "K3550_fingerprints": [
+   [
+    6,
+    1,
+    4,
+    1,
+    5,
+    5,
+    4,
+    6,
+    4,
+    1,
+    4,
+    5,
+    1,
+    3,
+    5,
+    2,
+    4,
+    4,
+    1,
+    5,
+    3,
+    1,
+    1,
+    4,
+    5,
+    1,
+    1,
+    5,
+    2,
+    6,
+    3,
+    2,
+    4,
+    6,
+    6
+   ],
+   [
+    0,
+    5,
+    0,
+    6,
+    5,
+    2,
+    0,
+    6,
+    1,
+    5,
+    4,
+    5,
+    6,
+    1,
+    3,
+    6,
+    4,
+    3,
+    6,
+    4,
+    4,
+    3,
+    5,
+    4,
+    5,
+    5,
+    5,
+    4,
+    0,
+    3,
+    2,
+    5,
+    3,
+    5,
+    6
+   ],
+   [
+    5,
+    3,
+    6,
+    5,
+    3,
+    0,
+    0,
+    3,
+    2,
+    0,
+    6,
+    1,
+    2,
+    1,
+    5,
+    5,
+    1,
+    6,
+    2,
+    0,
+    4,
+    5,
+    1,
+    4,
+    3,
+    1,
+    1,
+    3,
+    4,
+    3,
+    5,
+    3,
+    1,
+    6,
+    2
+   ]
+  ]
+ },
+ "part1_w25": {
+  "candidate_hist": {
+   "0": 6,
+   "1": 7,
+   "2": 3,
+   "3": 1,
+   "4": 4,
+   "5": 4,
+   "6": 5
+  },
+  "candidate_values": [
+   6,
+   0,
+   6,
+   4,
+   5,
+   4,
+   2,
+   0,
+   6,
+   1,
+   5,
+   1,
+   5,
+   0,
+   3,
+   1,
+   4,
+   0,
+   1,
+   0,
+   2,
+   1,
+   2,
+   1,
+   6,
+   1,
+   0,
+   5,
+   6,
+   4
+  ],
+  "literal10080_hist": {
+   "0": 1420,
+   "1": 1492,
+   "2": 1423,
+   "3": 1423,
+   "4": 1492,
+   "5": 1420,
+   "6": 1410
+  },
+  "orbit39000_hist": {
+   "0": 5468,
+   "1": 5691,
+   "2": 5717,
+   "3": 5521,
+   "4": 5635,
+   "5": 5602,
+   "6": 5366
+  },
+  "K3550_values": [
+   1,
+   3,
+   4
+  ]
+ },
+ "part2_exact_index": {
+  "index": "378818692265664781682717625943",
+  "factorization": {
+   "7": 35
+  },
+  "smith_nonzero": {
+   "1": 140,
+   "7": 35,
+   "zeros": 225
+  },
+  "quotient": "(Z/7)^35, i.e. 35-dimensional F7-vector space",
+  "corollary_7KZ_subset_Lex": true,
+  "explicit_minor_abs_det": "177351916805817681374485757301340217669878940953500",
+  "explicit_minor_factorization": {
+   "2": 2,
+   "3": 2,
+   "5": 3,
+   "7": 35,
+   "13": 1,
+   "119993": 1,
+   "66694912729": 1
+  },
+  "modular_ranks_full_R": {
+   "7": {
+    "rank": 140,
+    "cols": 400,
+    "prime": true
+   },
+   "2": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   },
+   "3": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   },
+   "5": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   },
+   "13": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   },
+   "119993": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   },
+   "66694912729": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   },
+   "1000003": {
+    "rank": 175,
+    "cols": 400,
+    "prime": true
+   }
+  },
+  "lower_bound_round33": "7^35 divides index (K3555)",
+  "upper_bound": "d divides Delta v7=35; all other prime factors of Delta give full rank175; q=7 rank140 gives v7(d)>=35",
+  "certificate": "results/index_snf_certificate.json"
+ },
+ "sampled_minors": {
+  "count": 12,
+  "gcd": {
+   "2": 1,
+   "7": 35
+  },
+  "min_v7": 35,
+  "max_v7": 36,
+  "first_greedy_minor": "7^70"
+ },
+ "files": [
+  "REPORT.md",
+  "README.md",
+  "results/c52_f7_fingerprints.json",
+  "results/index_snf_certificate.json",
+  "results/sampled_minors_seed20261228.json",
+  "scripts/01_fingerprints_c52.py",
+  "scripts/04_build_certificate.py"
+ ],
+ "no_tracked_edits": true
+}
