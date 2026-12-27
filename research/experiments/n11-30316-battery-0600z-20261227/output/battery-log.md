@@ -83,3 +83,19 @@
   546740/554782). In-flight wave complete: 3/62 measured
   (2 WIN + 1 LOSS), 59 keys unmeasured - STOP_AT_WIN
   terminal partial sweep, not a full-LOSS closure.
+- 07:21-07:22Z closure pipeline: merge_raw 16 gate / 6 third
+  rows; build_verdict 3 rows, 0 flagged (all rows gate/third
+  verdict-concordant, all third pairs identical - cleaner than
+  the 29951 closure's 1-flagged record); fixed audit 3 done
+  keys = 1 PASS (554893) + 2 known-limit FAILs (900125, 896783
+  WIN rows - manually verified two-impl WIN: gate 4/4
+  node-exact result=1, third A/B pair-identical result=1;
+  892850/145020 precedent). k18cal END PASS 07:22:17Z (3
+  brackets incl. RECOVERY; gate 2,794,769 node-exact, third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean).
+  costchild-verdict-30316.csv (CRLF, 353B) published.
+  TERMINAL: 3/62 measured - 2 WIN(1) + 1 LOSS(2); 59 keys
+  unmeasured (STOP_AT_WIN terminal partial sweep, not a
+  full-LOSS closure). 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
