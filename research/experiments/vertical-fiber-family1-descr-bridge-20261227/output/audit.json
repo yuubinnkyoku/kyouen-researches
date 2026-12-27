@@ -1,0 +1,33 @@
+{
+  "check": "K3505: family-1 descriptor=body bridge descrFam(1)=makeOdd(1) (all rows d in {-1,0,1,2}) + base y=1 assembly (Corollary A2)",
+  "date": "2026-12-27",
+  "runs": [
+    {
+      "id": "A1",
+      "desc": "descrFam(1,par(z),d,R-z,x) vs makeOdd(1)(z,x,R), dense sweep, all rows",
+      "params": "d in {-1,0,1,2}, z=zmin..zmin+250 (zmin=max(0,1-d)), R=0..x+z+150",
+      "points": 404612,
+      "bad": 0
+    },
+    {
+      "id": "A2",
+      "desc": "same identity, wide sparse sweep",
+      "params": "z=zmin+7i (i=0..100), R=0..x+z+200 step 3",
+      "points": 121739,
+      "bad": 0
+    },
+    {
+      "id": "A3",
+      "desc": "independent two-token recursion H2 (memoized re-implementation of the published move structure descrChildren) vs makeOdd(1)",
+      "params": "x=1..9, z=0..12, R=0..x+z+36",
+      "points": 5616,
+      "bad": 0
+    }
+  ],
+  "notes": [
+    "All checks executed in the TS sandbox (deterministic) on 2026-12-27 against verbatim slices of the published repo verifiers (descrFam/makeOdd/bodyFor: verify_ladder_y12.js; Hs: verify_family0_bridge.js), and re-run a second time against freshly fetched repo sources immediately before publication (all counts and bad 0 reproduced).",
+    "The universality of Theorem A1 rests on the hand proof (report.md section 2), not on these finite sweeps.",
+    "verify_family1_bridge.js is the node port with fixed expected values; native execution pending (lightweight env).",
+    "11x11 root: UNKNOWN, verdicts not consumed, adoption-pending."
+  ]
+}
