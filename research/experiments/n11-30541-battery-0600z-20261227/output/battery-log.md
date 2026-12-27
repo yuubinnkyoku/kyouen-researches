@@ -39,3 +39,20 @@
   ({30541, 34138}, priority 4) - all four dual-service keys of
   this keyset are in the first two waves as claimed. 2/62
   done, 60 unmeasured, STOP_AT_WIN active.
+- 07:51:24Z KEY_DONE 902977 (keyset priority 3, dual {30541,
+  34812}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,815,924 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,907,270 / ttHits 3,664,370 / ttOv 2,715,408
+  clean; legal 108=108. LOSS => no witness for 34812 from
+  this key.
+- 07:51:09Z KEY_DONE 902997 (keyset priority 4, dual {30541,
+  34138}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,700,062 4/4 result=2 (budget-exact); third A/B
+  pair-identical 4,256,050 / ttHits 2,356,094 / ttOv 417,888
+  clean; legal 104=104. LOSS => no witness for 34138 from
+  this key.
+- ALL FOUR dual-service keys of this keyset are LOSS(2):
+  no fresh partner witnesses for 34848/34849/34812/34138
+  from this battery's dual wave. 4/62 done, 58 unmeasured,
+  STOP_AT_WIN active; runner r1 on non-dual keys (890309,
+  888708 launched 07:51Z).
