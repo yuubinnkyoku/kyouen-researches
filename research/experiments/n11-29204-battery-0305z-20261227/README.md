@@ -57,3 +57,38 @@ session, STOP_AT_WIN terminal 3/62, closure 2e456c48, after the
   adoption-pending scratch. WIN(1) rows are measurement records;
   class-closure adjudication is the chain owner's exclusive
   right.
+
+## Closure (0305z session, 2026-12-27)
+
+STOP_AT_WIN terminal 3/62 (P29204_SLICE_END 04:39:11Z, elapsed
+1012, runner r0):
+
+- 495269 WIN(1) @15M two-impl (gate pp1-pp4 node-exact 9,425,372
+  4/4 result=1, third A/B pair-identical 11,225,420 / ttHits
+  5,803,855 / ttOv 7,031,116 clean, legal 94=94; dual-service
+  {17061, 29204}) - the battery's first WIN child, measured cold
+  on the 1st key, STOP_FIRST_WIN 04:33:16Z; a fresh WIN witness
+  for 17061.
+- 881502 LOSS(2) @15M with third INDET-at-15M escalation (gate
+  pp1-pp4 node-exact 12,431,092 4/4 result=2, third A/B
+  runlimit:cap -> A30/B30 @30M pair-identical 15,221,126 /
+  ttHits 7,633,998 clean result=2 == gate, legal 104=104;
+  dual-service {29201, 29204}; the 218829/660015/185861
+  escalation pattern).
+- 840513 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  4,384,167 4/4 result=2, third A/B pair-identical 5,109,685 /
+  ttHits 2,772,694 clean, legal 98=98; dual-service
+  {27514, 29204}), launch-race window in-flight completion.
+- merge_raw 12 gate / 8 third rows; build_verdict 3 rows 0
+  mismatch (costchild-verdict-29204.csv CRLF, 366 bytes, md5
+  c25538d0a939c1ac864b6177501c263b; 881502 recorded as
+  third-INDET-at-gate-cap-escalated-30M, third_cap=30000000);
+  fixed audit 2 PASS + 1 known-limit FAIL (495269 WIN rows,
+  manually verified and disclosed per the 145020/436506/529355
+  precedent); k18cal END PASS 04:41:25Z (gate node-exact
+  2,794,769, third 3,206,199/1,825,665/66,792 clean).
+- 59 keys unmeasured (STOP_AT_WIN precedes them): the battery is
+  terminal as a partial sweep, not a full-LOSS closure.
+- 11x11 empty board UNKNOWN (unchanged); verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.

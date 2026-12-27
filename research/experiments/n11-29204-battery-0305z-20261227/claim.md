@@ -52,3 +52,22 @@ claim (0305z): class-29204 battery - u62-band viable_rank 196 =
   precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0305z, 2026-12-27): STOP_AT_WIN terminal 3/62
+
+- 495269 WIN(1) @15M two-impl (dual-service {17061, 29204},
+  STOP_FIRST_WIN 04:33:16Z, 1st key cold-start, fresh WIN
+  witness for 17061), 881502 LOSS(2) @15M with third
+  INDET-at-15M escalation to A30/B30 @30M pair-identical
+  result=2 == gate (dual-service {29201, 29204}), 840513 LOSS(2)
+  @15M standard clean (dual-service {27514, 29204}, launch-race
+  window in-flight completion).
+- merge_raw 12 gate / 8 third rows, build_verdict 3 rows 0
+  mismatch (CSV CRLF md5 c25538d0a939c1ac864b6177501c263b), fixed
+  audit 2 PASS + 1 known-limit FAIL (495269 WIN rows, manually
+  verified and disclosed per the 145020/436506/529355
+  precedent), k18cal END PASS 04:41:25Z. 59 keys unmeasured
+  (STOP_AT_WIN terminal partial sweep, not a full-LOSS closure).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
