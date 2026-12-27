@@ -155,3 +155,20 @@ Measurement ownership moves to the 1730z sandbox lineage; a
 foreign publish on this kit triggers yield per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch.
+
+Recovery addendum 3 (1730z, 2026-12-27, ~18:25Z reset): the
+~18:25Z env-reset wave wiped this session's work tree with
+runner r8 mid-flight (810161 + 822332 resume-safe cold, no done
+markers, zero measured-evidence loss - ck17-ck20 were all
+published pre-reset). Kit re-bridged 190/190 blob-sha1-exact
+from main (essentials + 36 done markers first, runner relaunched
+only after the done-marker count matched the published 36/36 -
+the 0805z r4 incident protocol; then the 144 done-key raws;
+the 2 raw-k18cal files carry the new RECOVERY bracket rows).
+Engine pins unchanged. k18cal RECOVERY bracket PASS 18:30:53Z
+(gate pp1/pp2 node-exact 2,794,769 result=2, third
+3,206,199/ttHits 1,825,665/ttOv 66,792 clean). Runner r9
+relaunched 18:31:18Z (single instance verified via /proc
+cmdline, maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on
+810161 + 822332 cold. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch.
