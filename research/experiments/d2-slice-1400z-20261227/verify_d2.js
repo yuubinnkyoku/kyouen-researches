@@ -25,7 +25,7 @@ function d2claim(s, X, k) {
   if (mu === 1) return base;                               // has-1 non-all-ones: clean
   let T;
   if (X.length === 1) T = s - 3;
-  else T = mu - 1 - ((mu % 2 === s % 2) ? 0 : 1);         // largest k<=mu-1, k not â¡ s (mod 2)
+  else T = mu - 1 - ((mu % 2 === s % 2) ? 0 : 1);         // largest k<=mu-1, k not ≡ s (mod 2)
   if (k > T || k % 2 === s % 2) return base;
   return (k === mu - 1) ? 2 : (s % 2 === 1 ? 0 : 1);
 }
