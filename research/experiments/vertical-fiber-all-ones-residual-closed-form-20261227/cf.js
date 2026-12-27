@@ -54,7 +54,7 @@ function CF(k, z, R) {
       if (R <= 2 * j - 1) return 2;                               // near 2s
       if (R === far) return 2;                                    // far 2
       if (R <= 2 * k - 2 * j - 1) {
-        // alternating band [2j+1, 2k-2j-1]: 1 if R = 2j+1 mod 4
+        // alternating band [2j+1, 2k-2j-1]: 1 if R ≡ 2j+1 mod 4
         return ((R - (2 * j + 1)) % 4 === 0) ? 1 : 0;
       }
       return k % 2;                                               // tail beyond far

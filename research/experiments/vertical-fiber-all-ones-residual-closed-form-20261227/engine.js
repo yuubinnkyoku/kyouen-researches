@@ -1,4 +1,3 @@
-'use strict';
 // Raw residual game engine H(R;X;z), kappa=1 (all-t max theorem recursion).
 // X = sorted-descending tuple of tokens (multiset).
 // H(0;X;z)=0; moves (R>=1, each decrements R):
@@ -6,6 +5,7 @@
 //   B: token 1 -> remove, z -> z+1
 //   C: z>=1 -> z-1, value XOR 1   (kappa=1)
 // H = mex of child values.
+'use strict';
 const memo = new Map();
 function norm(X) { return X.slice().sort((a,b)=>b-a); }
 function mex(s) { let g = 0; while (s.has(g)) g++; return g; }
