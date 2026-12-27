@@ -118,3 +118,12 @@
   node-exact 4,912,787 4/4 result=2, third A/B pair-identical
   5,803,518 / ttHits 3,072,782 / ttOv 1,640,714 clean, legal
   112). Included in the 13/13 audit PASS above.
+- 05:37:39Z 830995 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,410,040 4/4 result=2, third A/B pair-identical
+  8,658,145 / ttHits 4,602,315 / ttOv 4,463,890 clean, legal
+  108).
+- 05:37:43Z 831004 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,994,822 4/4 result=2, third A/B pair-identical
+  7,095,973 / ttHits 3,710,796 / ttOv 2,904,336 clean, legal
+  112). Fixed audit 15/15 PASS (audit-ck8-0405z.log). Runner r2
+  continues: 831023 + 831030 in flight (15/62 done, WIN 0).
