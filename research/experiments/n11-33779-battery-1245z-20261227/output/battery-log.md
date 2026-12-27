@@ -97,3 +97,15 @@
   FAIL; runner r2 relaunch 13:56:26Z (single instance, maxpar
   2, STOP_AT_WIN, budget 100000s, setsid detached) on 948996
   + 949533 cold.
+- 14:05:18Z KEY_DONE 948996: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,962,171 4/4 result=2; third A/B
+  pair-identical 4,619,478 clean; legal 105=105. Non-dual.
+  Cold re-measure of the ~13:45Z reset-lost in-flight key
+  (r1-era, no done marker); LOSS => no witness.
+- 14:12:06Z KEY_DONE 949533: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,259,576 4/4 result=2; third A/B
+  pair-identical 7,280,122 clean; legal 105=105. Non-dual.
+  Cold re-measure of the ~13:45Z reset-lost in-flight key
+  (r1-era, no done marker); LOSS => no witness. 12/62 done,
+  12 LOSS(2), WIN 0; fixed audit 12/12 PASS 0 FAIL; 950137 +
+  950719 in flight.
