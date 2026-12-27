@@ -228,3 +228,44 @@ right.
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover 5 (2150z lane, 2026-12-27 22:21Z)
+
+- Orphan basis: the 1630z lane's last publish on this kit is the
+  17:23:51Z takeover4 stake 010b4712 (runner r9 launched 17:21:26Z,
+  496101 30M battery in flight); no recovery publish followed for
+  ~4h55m at the 22:21Z pre-stake re-check (vs the ~120 min orphan
+  bar; 12741/23766/20117/26781/33069/30541/33779/32518 takeover
+  precedents) - the 1630z sandbox is gone (its lane's last commit
+  anywhere is 17:26Z). In-flight 496101 has no done marker on
+  main (resume-safe: the published gate blob carries pp1-pp4
+  INDET 0 @15M budget-exact x4 from the 15:41Z snapshot 3d8029e2,
+  so the re-measure skips pp1-pp4 and restarts the 30M battery at
+  b1; no done marker, NOT a verdict).
+- Bridge: 107/107 kit files re-fetched from main, every file
+  git-blob-sha1-exact against the main listing (13 kit files +
+  16 done-key raw sets x5 + raw-k18cal pair + runner-r9.log +
+  anomaly resolution; historical audit/slice/runner logs left
+  unbridged per the 1104z/1630z precedent); engine pins unchanged
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-29762 beede47c); merge_raw newline fix
+  intact. Fixed audit 16/16 PASS 0 FAIL on the bridged state
+  (audit-takeover5-2150z.log).
+- k18cal TAKEOVER5 bracket PASS 22:21:22Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; wall_s inflated by the
+  co-running 26781 runner r10 + 2000z-lane 33069/34070 runners -
+  node counts unaffected).
+- Runner r10 relaunch after this stake (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached, single instance verified via
+  /proc cmdline); 496101 (30M battery from b1) + 792863 cold
+  re-measured first. 496101 escalation note (inherited from the
+  1104z/1345z/1630z lanes): third INDET at 30M -> A30/B30;
+  further INDET -> supp60 candidate (487549 corner, 301307
+  precedent caution, manual addendum needed - supp60 is outside
+  measure_one).
+- 29762 measurement ownership moves to the 2150z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
