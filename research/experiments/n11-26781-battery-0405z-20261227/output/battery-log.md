@@ -282,3 +282,41 @@
 - 36/62 done, 36 LOSS(2), WIN 0; runner r8 continues (810161
   30M battery b1/b2 budget-exact INDET - supp60 candidate
   profile + 822332 launched 18:18:14Z), STOP_AT_WIN active.
+- ~18:25Z env reset (5th documented wave) wiped the session work
+  tree with runner r8 mid-flight; in-flight 810161 + 822332
+  resume-safe cold (no done markers); measured-evidence loss
+  ZERO (ck17-ck20 all published pre-reset: 805289, 366880,
+  804092, 802111). Recovery: essentials + 36 done markers
+  re-bridged blob-exact first, runner r9 relaunched 18:31:18Z
+  only after the local done-marker count matched the published
+  36/36 (0805z r4 incident protocol), then the 144 done-key
+  raws re-bridged (190/190 total vs main, the 2 raw-k18cal
+  files excluded from the comparison because they carry the
+  new RECOVERY bracket rows). k18cal RECOVERY bracket PASS
+  18:30:53Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean), engine pins
+  unchanged.
+- 18:45:18Z KEY_DONE 822332 (cold re-measure of the reset-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,838,742 4/4 result=2; third A/B pair-identical
+  10,602,080 / ttHits 5,321,534 clean; legal 113=113. Fixed
+  audit 37/37 PASS 0 FAIL (audit-recovery2-1730z.log).
+- 37/62 done, 37 LOSS(2), WIN 0; runner r9 continues (810161
+  30M battery re-run in flight + 821204 launched 18:45:18Z),
+  STOP_AT_WIN active.
+- 18:54:35Z KEY_DONE 821204 LOSS(2) @15M standard clean
+  (runner r9 second key). Gate pp1-pp4 node-exact 7,848,382
+  4/4 result=2; third A/B pair-identical 9,077,144 /
+  ttHits 4,742,559 clean; legal 108=108. Fixed audit 38/38
+  PASS 0 FAIL (audit-ck22-1730z.log).
+- 38/62 done, 38 LOSS(2), WIN 0; runner r9 continues (810161
+  30M battery re-run in flight, b1 done 18:55:13Z), STOP_AT_WIN
+  active.
+- 19:00:06Z KEY_DONE 820013 LOSS(2) @15M standard clean
+  (runner r9 third key). Gate pp1-pp4 node-exact 4,956,905
+  4/4 result=2; third A/B pair-identical 5,863,748 /
+  ttHits 3,111,086 clean; legal 110=110. Fixed audit 39/39
+  PASS 0 FAIL (audit-ck23-1730z.log).
+- 39/62 done, 39 LOSS(2), WIN 0; runner r9 continues (810161
+  30M battery re-run in flight, b2 done 19:01:53Z), STOP_AT_WIN
+  active.

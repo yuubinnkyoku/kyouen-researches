@@ -179,3 +179,29 @@
   0 FAIL; runner r4 relaunch next (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid detached); measurement ownership moves
   to the 1800z sandbox lineage, foreign publish triggers yield.
+- 18:57:55Z KEY_DONE 897764 (cold re-measure of the r3-death
+  in-flight key): LOSS(2) @30M battery clean (15M INDET). Gate
+  pp1-pp4 @15M INDET 0 4/4 budget-exact; b1-b4 @30M node-exact
+  15,984,664 4/4 result=2; third A/B @30M pair-identical
+  18,959,154 / ttHits 9,601,237 / ttOv 14,764,850 clean; legal
+  103=103. Non-dual key. Heaviest key of the battery so far
+  (r3-era in-flight; ~42 min wall under the co-hosted 33779
+  maxpar-1 load, 3 node procs on 2 cores - node counts are the
+  deterministic quantity).
+- 18:59:34Z KEY_DONE 901402 (cold re-measure of the r3-death
+  in-flight key): LOSS(2) @30M battery clean (15M INDET). Gate
+  pp1-pp4 @15M INDET 0 4/4 budget-exact; b1-b4 @30M node-exact
+  16,552,454 4/4 result=2; third A/B @30M pair-identical
+  19,624,471 / ttHits 10,171,756 / ttOv 15,430,167 clean; legal
+  98=98. Non-dual key.
+- 18/62 done, 18 LOSS(2), WIN 0; fixed audit 18/18 PASS 0 FAIL;
+  runner r4 continues (902952 + 902947 in flight), STOP_AT_WIN
+  active.
+- Cross-kit re-verification (1800z lane, independent): dual key
+  902977 raws of this kit vs the 34812 kit (1455z lane ck1)
+  compared field-by-field from the published raws of both kits:
+  gate pp1-pp4 node-exact 5,815,924 4/4 result=2 in both kits,
+  third A/B pair-identical 6,907,270 / ttHits 3,664,370 / ttOv
+  2,715,408 in both kits, legal 108 both - all fields identical
+  except wall_s. The 34812 ck1 cross-kit node-exact claim is
+  independently confirmed from the published ground truth.
