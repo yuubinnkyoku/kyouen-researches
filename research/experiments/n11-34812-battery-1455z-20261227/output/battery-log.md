@@ -8,3 +8,42 @@
 - 15:23:24Z runner r1 launched (parallel_slice_34812.sh, maxpar
   2, STOP_AT_WIN, budget 100000s, setsid detached); 902977 +
   962220 cold first (dual keys priority 1-2).
+- 15:31:17Z KEY_DONE 902977: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,815,924 4/4 result=2; third A/B
+  pair-identical 6,907,270 / ttHits 3,664,370 clean; legal
+  108=108. Dual {30541, 34812} priority 1. CROSS-KIT NODE-EXACT
+  reproduction of the 30541 kit published raws (gate 5,815,924
+  4/4, third 6,907,270 / ttHits 3,664,370, done 07:51:24Z) -
+  same-engine cross-kit record. 1/62 done, 1 LOSS(2), WIN 0.
+- 15:38:39Z KEY_DONE 962222: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,728,110 4/4 result=2; third A/B
+  pair-identical 6,764,373 / ttHits 3,566,817 clean; legal
+  108=108. Dual {34812, 34849} priority 3, cold (partner
+  unclaimed). 2/62 done, 2 LOSS(2), WIN 0.
+- 15:46:27Z KEY_DONE 962220: LOSS(2) @15M with third
+  escalation. Gate pp1-pp4 node-exact 14,549,685 4/4
+  result=2 (heaviest key so far, 215-228s/pass); third A/B
+  @15M INDET runlimit:cap pair-identical 15,000,001 nodes ->
+  A30/B30 @30M pair-identical 17,119,685 result=2 (the
+  218829/660015/185861 accepted escalation pattern); legal
+  106=106. Dual {34812, 34848} priority 2, cold (partner
+  unclaimed). 3/62 done, 3 LOSS(2), WIN 0.
+- 15:46:34Z KEY_DONE 956917: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,925,020 4/4 result=2; third A/B
+  pair-identical 6,923,511 / ttHits 3,790,493 clean; legal
+  106=106. Dual {34138, 34812} priority 4, cold (absent from
+  the 34138 kit published raws). 4/62 done, 4 LOSS(2), WIN 0;
+  fixed audit 4/4 PASS 0 FAIL; all four dual-service keys
+  complete, all LOSS(2); 371126 + 455201 in flight.
+- ~15:57Z sandbox env-reset (4th documented occurrence:
+  12:06Z/12:18Z/13:45Z waves): work tree wiped, runner r1
+  died mid-flight. Lost unpublished: 371126 (gate pp1-pp3
+  local) + 455201 (gate pp1-pp4 local) - no done markers on
+  main, resume-safe cold. Zero published loss (stake 150cb811
+  + ck1 2eace661 on main).
+- 16:02:38Z k18cal RECOVERY bracket PASS after full re-bridge
+  (38 files from main, static shas exact, fixed audit 4/4
+  PASS matching ck1 published state; gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199/1,825,665/66,792
+  clean). Runner r2 relaunched (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached); 371126 + 455201 cold first.
