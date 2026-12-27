@@ -92,3 +92,15 @@
 - 05:10Z fixed audit 8/8 PASS (audit-recovery-0405z.log).
   Runner r2 launched on remaining 54 keys, head = 535367 +
   830987 cold re-measurement (done-marker skip verified).
+- 05:18:04Z 830987 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,469,496 4/4 result=2, third A/B pair-identical
+  8,824,608 / ttHits 4,564,315 / ttOv 4,630,347 clean, legal
+  114; cold re-measurement after env reset, first r2 key).
+- 05:19:08Z 535367 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 8,403,092 4/4 result=2, third A/B pair-identical
+  9,961,983 / ttHits 5,170,895 / ttOv 5,767,679 clean, legal
+  98; dual-service {15831, 26781}). ALL 9 DUAL-SERVICE KEYS NOW
+  MEASURED, ALL LOSS(2): 831047 528746 831028 831044 773825
+  800302 816230 826475 535367. Fixed audit 10/10 PASS
+  (audit-ck6-0405z.log). Runner r2 continues: 800722 + 717042
+  in flight (10/62 done, WIN 0).
