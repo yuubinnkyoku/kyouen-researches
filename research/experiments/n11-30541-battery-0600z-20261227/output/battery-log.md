@@ -205,3 +205,56 @@
   2,715,408 in both kits, legal 108 both - all fields identical
   except wall_s. The 34812 ck1 cross-kit node-exact claim is
   independently confirmed from the published ground truth.
+- ~19:02Z env reset (6th documented wave, same class as the
+  ~18:25Z wave that killed the 1730z lane's 26781 runner r8)
+  killed runner r4 and wiped the work tree mid-flight (902952 +
+  902947 in measurement, resume-safe cold). Zero
+  published-evidence loss (ck8 a73c7b04, 18/62). Recovery: kit
+  re-bridged 110/110 git-blob-exact from main, engine pins
+  unchanged, k18cal RECOVERY2 bracket PASS 19:38:16Z (gate
+  2,794,769 node-exact pp1/pp2, third 3,206,199/1,825,665/
+  66,792 clean), fixed audit 18/18 PASS 0 FAIL; runner r5
+  relaunch 19:07:14Z (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached) on 902952 + 902947 cold.
+- 19:23:53Z KEY_DONE 902947 (cold re-measure of the reset-lost
+  r4 in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,360,649 4/4 result=2 (budget-exact); third A/B
+  pair-identical 9,765,245 / ttHits 5,144,019 / ttOv 5,570,942
+  clean; legal 104=104. Non-dual key.
+- 19:31:41Z KEY_DONE 902952 (cold re-measure of the reset-lost
+  r4 in-flight key): WIN(1) @15M two-impl. Gate pp1-pp4
+  node-exact 12,304,583 4/4 result=1 (budget-exact); third A/B
+  pair-identical 14,604,344 / ttHits 7,706,626 / ttOv
+  10,410,040 clean result=1 - gate/third verdict concordant
+  WIN; legal 92=92 PASS. STOP_FIRST_WIN 19:31:41Z - the
+  battery's first WIN child, 20th key measured. Non-dual key:
+  WIN witness for class 30541 itself (adoption-pending;
+  chain-owner adjudication). Runner r5 launch loop stopped
+  (902923 + 902883 already-launched workers run to completion
+  per the launch-race precedent 512719/532516/566234/896783).
+- 19:37:51Z KEY_DONE 902923 (in-flight completion after
+  STOP_FIRST_WIN): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 6,217,143 4/4 result=2 (budget-exact); third A/B
+  pair-identical 7,450,374 / ttHits 3,969,612 / ttOv 3,256,758
+  clean; legal 107=107. Non-dual key.
+- 19:42:58Z KEY_DONE 902883 (in-flight completion after
+  STOP_FIRST_WIN): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,865,709 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,880,028 / ttHits 3,634,178 / ttOv 2,688,395
+  clean; legal 113=113. Non-dual key.
+- 19:45-19:47Z closure pipeline: merge_raw 96 gate / 46 third
+  rows; build_verdict 22 rows, 0 flagged (all rows gate/third
+  verdict-concordant, all third pairs identical; 555062
+  third-INDET-at-gate-cap-escalated-30M note); fixed audit 22
+  done keys = 21 PASS + 1 known-limit FAIL (902952 WIN row -
+  manually verified two-impl WIN: gate 4/4 node-exact
+  result=1, third A/B pair-identical result=1;
+  892850/900125/896783 precedent). k18cal END PASS 19:47:09Z
+  (6 brackets incl. TAKEOVER3/RECOVERY2; gate 2,794,769
+  node-exact, third 3,206,199/1,825,665/66,792 clean).
+  costchild-verdict-30541.csv (CRLF, 2,070B) published.
+- TERMINAL: 22/62 measured - 1 WIN(1) + 21 LOSS(2); 40 keys
+  unmeasured (STOP_AT_WIN terminal partial sweep, not a
+  full-LOSS closure). 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.

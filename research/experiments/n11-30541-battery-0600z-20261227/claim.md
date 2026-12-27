@@ -117,3 +117,23 @@ resume-safe cold (no done markers published). Runner r4 (maxpar
 foreign publish triggers yield per the first-claim precedent.
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch.
+
+Terminal addendum (1800z, 2026-12-27): STOP_AT_WIN terminal -
+WIN child 902952 (non-dual, WIN(1) @15M two-impl: gate pp1-pp4
+node-exact 12,304,583 4/4 result=1, third A/B pair-identical
+14,604,344 result=1 clean, legal 92) at 19:31:41Z, the
+battery's first WIN and a fresh WIN witness for class 30541
+itself (adoption-pending; chain-owner adjudication). Terminal
+partial sweep: 22/62 measured (1 WIN + 21 LOSS), 40 unmeasured;
+in-flight completions 902923 + 902883 published per the
+launch-race precedent. Closure pipeline: merge_raw 96 gate /
+46 third rows; build_verdict 22 rows 0 flagged; fixed audit 21
+PASS + 1 known-limit FAIL (the WIN row, manually verified
+two-impl); k18cal END PASS 19:47:09Z (6 brackets);
+costchild-verdict-30541.csv (CRLF) published. This session also
+survived a ~19:02Z env reset (6th wave) mid-battery: recovery
+bridge 110/110 git-blob-exact, k18cal RECOVERY2 PASS
+19:38:16Z, runner r5 cold re-measures reproduced the
+reset-lost in-flight keys deterministically. 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.
