@@ -223,3 +223,33 @@
 - 32/62 done, 32 LOSS(2), WIN 0; fixed audit 32/32 PASS
   0 FAIL; runner r7 continues (810161 in flight + 805289
   launched 13:15:57Z), STOP_AT_WIN active.
+- 17:44Z orphan takeover (1730z lane): last battery publish ck16
+  e041a1b2 13:17:04Z, ~4h30m silence vs the ~120 min orphan bar
+  (12741/23766/20117/29762/33069/30541 takeover precedents);
+  runner r7 dead with the 1130z session sandbox, in-flight
+  810161 + 805289 resume-safe cold (no done markers published);
+  published ground truth 32/62 done, 32 LOSS(2), WIN 0; bridge
+  177/177 blob-sha1-exact (16 kit files + 32 published per-key
+  raw sets x5 + battery-log + raw-k18cal pair + runner-r7.log;
+  20 historical audit/k18cal/runner logs already on main not
+  re-bridged); engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce); k18cal
+  TAKEOVER bracket PASS 17:45:00Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199/ttHits 1,825,665/ttOv
+  66,792 clean); fixed audit 32/32 PASS 0 FAIL
+  (audit-takeover-1730z.log).
+- Runner incident at relaunch (disclosed): two launch attempts
+  both backgrounded live runner trees (17:45:32Z, pids
+  14554/14682, ~3 min of concurrent measure_one on 810161 +
+  805289) because the launching shell's runner-log redirect is
+  asynchronously visible and masked the first start (same
+  failure class as the 04:11Z incident). Both trees killed
+  17:47Z, partial gate/legal/third/slice files of both keys
+  deleted, zero done markers touched, zero published files
+  affected. Lesson: count runner instances via /proc cmdline
+  (not the log file) before walking away. Clean runner r8
+  relaunched 17:48:08Z (pid 15186, single instance, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 810161 +
+  805289 cold.
+- 32/62 done, 32 LOSS(2), WIN 0; runner r8 in flight (810161 +
+  805289), STOP_AT_WIN active.

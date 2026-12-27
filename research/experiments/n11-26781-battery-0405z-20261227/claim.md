@@ -123,3 +123,35 @@ RECOVERY bracket PASS 12:51:09Z, fixed audit 31/31 PASS
 STOP_AT_WIN, budget 100000s, setsid detached). 11x11 empty
 board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch.
+
+Takeover addendum 2 (1730z, 2026-12-27): orphan takeover of
+this battery - the 1130z lane's runner r7 died with its
+session sandbox after ck16 (e041a1b2 13:17:04Z, 32/62);
+~4h30m publish silence vs the ~120 min orphan bar
+(12741/23766/20117/29762/33069/30541 takeover precedents).
+Kit re-bridged 177/177 blob-sha1-exact from main (16 kit
+files + 32 published per-key raw sets x5 + battery-log +
+raw-k18cal pair + runner-r7.log; 20 historical
+audit/k18cal/runner logs already on main not re-bridged per
+the 1130z precedent), engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce),
+k18cal TAKEOVER bracket PASS 17:45:00Z (gate 2,794,769
+node-exact pp1/pp2, third 3,206,199/ttHits 1,825,665/ttOv
+66,792 clean), fixed audit 32/32 PASS 0 FAIL
+(audit-takeover-1730z.log). In-flight 810161 + 805289
+resume-safe cold. Runner incident (disclosed): the first two
+relaunch attempts both backgrounded live runner trees
+(17:45:32Z, ~3 min of concurrent measure_one on the same two
+keys) because the launcher's log-file redirect is
+asynchronously visible and masked the first start (same
+class as the 04:11Z incident); both trees killed 17:47Z, all
+partial gate/legal/third/slice files of 810161 + 805289
+deleted, zero done markers touched, zero published files
+affected. Lesson: count runner instances via /proc cmdline,
+not the log file, before walking away. Clean runner r8
+relaunched 17:48:08Z (single instance, maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) on 810161 + 805289 cold.
+Measurement ownership moves to the 1730z sandbox lineage; a
+foreign publish on this kit triggers yield per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch.
