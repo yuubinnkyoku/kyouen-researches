@@ -1,5 +1,5 @@
 ---
-id: K3486
+id: K3518
 title: "固定Y0の幾何stabilizer H=Aut_geom(Y0)≅D16 order16（全PSp内）を明示: points25 orbits各16、lines31 orbits、Y0 9 orbits、free300 22 orbits。Lines103/117はHがswapするsize2 orbit、Dは単一H-orbit16点。Tracked E16 4 seedsのH-closureは8 valid E16 masks（2 orbits×4、新規4 masks N0,N1,N4,N5）、E24 tracked3 seedsは各trivial stabilizer自由orbit16→48 valid images（45新）。H-lex-leader全300-bit CP-SAT300秒はcanonical E16・bound E≥0止まりで改善なし。K3290のPGSp最小overlap2 histogram再現"
 kind: computation
 status: computed
@@ -19,7 +19,7 @@ relations:
   target: K3459
   note: "round18 E16観測4 masks（K3459）はH-closureの半分。残り4新masksはH画像。E16 basinが幾何対称構造を持つことを示す"
 - type: related
-  target: K3485
+  target: K3517
   note: "同じround25の独立成果: trade capstone min volume24 computational。固定Y0非存在/新2cover非存在は意味しない"
 artifacts:
 - path: research/experiments/w37-y0-orbits-round25-20261227/README.md

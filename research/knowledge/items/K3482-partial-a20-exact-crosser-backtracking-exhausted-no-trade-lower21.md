@@ -1,6 +1,6 @@
 ---
 id: K3482
-title: "Partial-spread a=20 tradeをnormalized exact crosser-backtrackingで全数消去: WLOG P0=line0,N1,N13,N19固定、残り5本のN交差lineは各7候補→7^5=16,807 tuplesを全数探索。C-side nodes13,200,615,552、C-covers54,306（k16:126,k18:8,820,k19:45,360）、completion tries54,306、D-leaves161,532、exactCalls0、capped0、found0。Custom C++ exhaustive computational（bug影響を全1,890 tuple再実行で修復、a24正control発見）。K3476 nonpartial消去と合わせa20 trade不存在conditional computational→general all-trade下界a≥21 conditional（round25 K3485 capstone: general a≥24・partial a≥24・nonpartial a≥24・minimum trade volume exactly24 conditional computational、strict a≥15不変）"
+title: "Partial-spread a=20 tradeをnormalized exact crosser-backtrackingで全数消去: WLOG P0=line0,N1,N13,N19固定、残り5本のN交差lineは各7候補→7^5=16,807 tuplesを全数探索。C-side nodes13,200,615,552、C-covers54,306（k16:126,k18:8,820,k19:45,360）、completion tries54,306、D-leaves161,532、exactCalls0、capped0、found0。Custom C++ exhaustive computational（bug影響を全1,890 tuple再実行で修復、a24正control発見）。K3476 nonpartial消去と合わせa20 trade不存在conditional computational→general all-trade下界a≥21 conditional（round25 K3517 capstone: general a≥24・partial a≥24・nonpartial a≥24・minimum trade volume exactly24 conditional computational、strict a≥15不変）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

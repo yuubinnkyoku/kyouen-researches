@@ -1,5 +1,5 @@
 ---
-id: K3485
+id: K3517
 title: "CAPSTONE: partial-spread a=23も単一fully-fixed exact backtracking TARGET23 NN15でhomogeneous全16,807 tuples完走（581.982秒、nodes16,191,092,792、leaves4,399,290、D-leaves67,606,812、exactCalls0/capped0/found0、controls/regression/audit合格）→a≤23全trade conditional computationalに不存在。既知明示a24 trade実例と合わせ、W(3,7) incidence tradeの最小volumeはexactly24 conditional computational（strict組合せ下界a≥15は不変）"
 kind: computation
 status: computed

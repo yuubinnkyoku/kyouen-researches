@@ -1,15 +1,21 @@
 # log: CAPSTONE partial a23 homogeneous exact消去→全trade a<24不存在・最小volume exactly24 conditional computational、独立実装audit36/36一致、Y0 stabilizer D16とE16 closure8/E24 images48 — 2026-12-27 round25
 
-開始時 main 78e1b3854f。Round25新規 **K3485**（partial-spread a23を
+開始時 main 78e1b3854f。Round25新規 **K3517**（partial-spread a23を
 TARGET23 NN15 homogeneous fully-fixed exact backtracking全16,807 tuples found0、
 全trade a<24不存在→既知a24実例と合わせminimum trade volume exactly24
-conditional computational）、**K3486**（固定Y0幾何stabilizer H≅D16 order16、
+conditional computational）、**K3518**（固定Y0幾何stabilizer H≅D16 order16、
 points25×16/free22 orbits、E16 H-closure8 masks新4、E24 images48、H-lex CP-SAT
 300秒boundE0改善なし）。既存 **K3390** canonical capstone更新、K3473/K3476/
-K3478/K3480/K3482/K3483/K3484 titleへ後続最終下界注記。K3485へround25独立
+K3478/K3480/K3482/K3483/K3484 titleへ後続最終下界注記。K3517へround25独立
 audit結果追記。Teammate/AIはcommitせずrootが検証・curate。
 
-## 1. K3485 CAPSTONE: partial-spread a23 homogeneous exact消去
+注: round25成果は当初K3485・K3486としてcommit/pushしたが、originが同時期に
+別laneのK3485-two-token-z13-y2-boundary・K3486-two-token-z13-y3-boundaryを
+既に採用していたため重複を検出。既存main番号は変更せず、本laneの新規2項目を
+**K3517（capstone）・K3518（Y0 stabilizer）**へ再採番し、自身の参照・log・注記を
+更新した。Origin既存K3485/K3486はそのまま保持。
+
+## 1. K3517 CAPSTONE: partial-spread a23 homogeneous exact消去
 
 - Tracked round24 `w37-partial-general-round24-20261227/pback_general.cpp`
   （source sha4b2c6ef3…b3dd4）を保持参照し、a23 mode/dispatch `TARGET=23,NN=15`
@@ -89,7 +95,7 @@ audit結果追記。Teammate/AIはcommitせずrootが検証・curate。
   a23 summary/progress raw+final/audit/source/ref/diff/controls/regressions/logs、
   `w37-audit-backtrack-round25-20261227`0.05MB independent enumerator/audit/report。
 
-## 2. K3486: 固定Y0 stabilizer D16、orbit landscape、E16 closure8・E24 images48、H-lex CP-SAT
+## 2. K3518: 固定Y0 stabilizer D16、orbit landscape、E16 closure8・E24 images48、H-lex CP-SAT
 
 - Worker y0-orbits25がY0を集合として保つ幾何自己同型
   `H=Aut_geom(Y0)=Stab_PGSp(4,7)(Y0)` を明示列挙。 **order16、全員PSp内、
@@ -138,13 +144,13 @@ audit結果追記。Teammate/AIはcommitせずrootが検証・curate。
   DeepSeekは242.10秒でtimed_out=true exit1、raw stdout305B one step_startのみ・
   text0・error eventなし・answer空。Generation timeoutで数学的負でない。
   Muse提案: (1) known a24 pairの192点union U24と24個のU23 sub-unionsで
-  partial a23/a24 fixed-union exact-cover census、(2) Y0 orbital DLX（active K3486が
+  partial a23/a24 fixed-union exact-cover census、(2) Y0 orbital DLX（active K3518が
   stabilizer/orbits/lexを実施）、(3) B-minus short codewords ISD（ただしnonB-fixed
   completionは新orbit証拠でないとscout校正、k82はsupport size）、(4) spwalk
   move-difference lattice/cosets。未検証提案として保存、追加実装なし。
   tracked `w37-ai-scouting-round25-20261227`。
-- K3390/K3458/K3473/K3475/K3476/K3478/K3480/K3481/K3482/K3483/K3484/K3485/
-  K3486 validation err0/warn0、artifact欠落なし。
+- K3390/K3458/K3473/K3475/K3476/K3478/K3480/K3481/K3482/K3483/K3484/K3517/
+  K3518 validation err0/warn0、artifact欠落なし。
 - Round25の主成果: **trade minimum volume exactly24 conditional computational**
   （strict rigorous a≥15不変）、独立実装audit36/36一致。固定Y0はH対称性詳細化も
   E0未取得・global bound未改善。新非対称2cover候補依然0。
