@@ -242,3 +242,15 @@
   clean result=2 - gate/third verdict concordant; legal
   106=106 PASS). 23/62 done, 23 LOSS(2), WIN 0; fixed audit
   23/23 PASS 0 FAIL. 935392 + 936178 in flight (runner r7).
+- 20:53:30Z 936178 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,105,646 4/4 result=2, third A/B
+  pair-identical 5,924,087 / ttHits 3,153,445 / ttOv
+  1,752,446 clean result=2 - gate/third verdict concordant;
+  legal 105=105 PASS). 24/62 LOSS(2), WIN 0.
+- 20:55:06Z 935392 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,113,697 4/4 result=2, third A/B
+  pair-identical 8,447,624 / ttHits 4,343,397 / ttOv
+  4,253,367 clean result=2 - gate/third verdict concordant;
+  legal 115=115 PASS). 25/62 done, 25 LOSS(2), WIN 0; fixed
+  audit 25/25 PASS 0 FAIL. 937078 + 938612 in flight
+  (runner r7).
