@@ -1,0 +1,56 @@
+{
+ "target_tag": "a23",
+ "target_a": 23,
+ "NN": 15,
+ "tuples_expected": 16807,
+ "tuples_completed": 16807,
+ "missing_count": 0,
+ "run_complete": true,
+ "status": "COMPLETE homogeneous fully-fixed run",
+ "homogeneous": true,
+ "binary": "pback_general.exe",
+ "binary_sha256": "e78bbcc624d977d7cae939c0d2aae6001ad784e9cdf9b60903666d40375cdfee",
+ "source_file": "pback_general.cpp",
+ "source_sha256": "a47c4581bbea741cb91a3e9e310c3eb6a853ca130f616909aeed49fde43a7eb4",
+ "raw_progress_file": "progress_a23.tsv",
+ "raw_progress_sha256": "ca2316bba15681772c5fefec000f9d2698ee56a7191b8248e5b08c93e0962c0a",
+ "run_log": "run_a23.log",
+ "threads": 16,
+ "elapsed_seconds_wall": 581.982,
+ "all_rows_invariants_ok": true,
+ "invariant_violations": [],
+ "total_nodes": 16191092792,
+ "leaves_by_k": {
+  "16": 126,
+  "18": 8820,
+  "19": 45360,
+  "20": 215712,
+  "21": 1075788,
+  "22": 3053484
+ },
+ "total_leaves": 4399290,
+ "completionsTried": 4399290,
+ "Dleaves_final": 67606812,
+ "d0_leaves_k_eq_a_minus_1": 3053484,
+ "exactCoverN_invocations_total": 70660296,
+ "exactCalls": 0,
+ "exactNodes": 0,
+ "tuples_capped": 0,
+ "found_count": 0,
+ "found_indices": [],
+ "rows_with_leaves": 16806,
+ "rows_with_klt_a_minus_1_leaves": 16758,
+ "rows_with_Dleaves": 16758,
+ "max_nodes_tuple": [
+  2983765,
+  9219
+ ],
+ "min_nodes_tuple": [
+  895789,
+  6320
+ ],
+ "final_progress_file": "progress_final.tsv",
+ "final_progress_sha256": "ac34c4fba7916097e4b35bb00217603c871b3d9d739847115713590c0a1528e9"
+}
+wrote progress_final.tsv 2517634 bytes; summary results_summary_a23.json
+invariants_ok True violations []

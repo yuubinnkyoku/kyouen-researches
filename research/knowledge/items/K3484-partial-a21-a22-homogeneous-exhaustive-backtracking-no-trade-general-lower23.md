@@ -1,6 +1,6 @@
 ---
 id: K3484
-title: "Partial-spread a=21・22 tradesをgeneralized exact crosser-backtrackingで各16,807 tuples全数消去（単一fully-fixed pback_general.exeによるhomogeneous run）: a21 elapsed1008.82秒・nodes14,270,914,021・leaves270,018・D-leaves2,050,902、a22 elapsed892.773秒・nodes15,270,782,727・leaves1,345,806・D-leaves14,218,344、両方exactCalls0/capped0/found0。a20 K3482と合わせpartial-spread a≤22消去、nonpartial a≤23 K3483消去と合わせ全trade一般下界a≥23 conditional computational（a24未満で残るはpartial-spread a23のみ、nonpartial下界a≥24 conditional）"
+title: "Partial-spread a=21・22 tradesをgeneralized exact crosser-backtrackingで各16,807 tuples全数消去（単一fully-fixed pback_general.exeによるhomogeneous run）: a21 elapsed1008.82秒・nodes14,270,914,021・leaves270,018・D-leaves2,050,902、a22 elapsed892.773秒・nodes15,270,782,727・leaves1,345,806・D-leaves14,218,344、両方exactCalls0/capped0/found0。a20 K3482と合わせpartial-spread a≤22消去、nonpartial a≤23 K3483消去と合わせ全trade一般下界a≥23 conditional computational（a24未満で残るはpartial-spread a23のみ、nonpartial下界a≥24 conditional）（round25 K3485 capstone: general a≥24・partial a≥24・nonpartial a≥24・minimum trade volume exactly24 conditional computational、strict a≥15不変）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

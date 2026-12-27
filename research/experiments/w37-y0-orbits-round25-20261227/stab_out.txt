@@ -1,0 +1,31 @@
+stab analysis OK elapsed 0.13s
+group order 16 orders {1: 1, 2: 9, 4: 2, 8: 4} D16: D16 = <r,s | r^8=s^2=1, s r s = r^-1> r_idx 5 s_idx 1
+point orbits 25 Counter({16: 25})
+all-line orbits 31 {2: 2, 4: 1, 8: 7, 16: 21}
+Y0 line orbits 9 {2: 2, 8: 2, 16: 5} [[0, 58, 64, 128, 171, 193, 198, 221, 257, 293, 313, 321, 326, 372, 385, 397], [7, 16, 78, 108, 137, 149, 154, 178, 242, 263, 264, 329, 334, 342, 355, 374], [8, 33, 55, 132, 143, 170, 179, 202, 224, 283, 291, 301, 309, 318, 333, 380], [26, 76, 82, 87, 98, 100, 116, 124, 134, 168, 190, 241, 267, 338, 367, 391], [38, 66, 95, 166, 183, 229, 232, 358], [44, 159, 188, 237, 250, 276, 300, 396], [74, 90, 120, 205, 211, 213, 230, 247, 268, 274, 282, 345, 346, 363, 368, 387], [103, 117], [146, 302]]
+free orbits 22 {4: 1, 8: 5, 16: 16}
+line 103 inY0 True orbit_id 28 size 2 stab 8 [(1, 1), (2, 5), (4, 2)]
+line 117 inY0 True orbit_id 28 size 2 stab 8 [(1, 1), (2, 5), (4, 2)]
+line 137 inY0 True orbit_id 7 size 16 stab 1 [(1, 1)]
+line 302 inY0 True orbit_id 29 size 2 stab 8 [(1, 1), (2, 1), (4, 2), (8, 4)]
+103/117 same orbit: True orbit size 2 members [103, 117]
+D invariant: True orbits on D sizes [16] orbit ids [12]
+E16 tracked4 orbits: [4, 4] orbit size hist {4: 2} distinct H images 8 new outside tracked4 4
+  E16 tracked 0 117_low orbit_size 4 stab 4 [(1, 1), (2, 3)] stab idx [0, 2, 3, 11]
+  E16 tracked 1 103_low orbit_size 4 stab 4 [(1, 1), (2, 3)] stab idx [0, 3, 4, 8]
+  E16 tracked 2 103_low orbit_size 4 stab 4 [(1, 1), (2, 3)] stab idx [0, 3, 4, 8]
+  E16 tracked 3 103_low orbit_size 4 stab 4 [(1, 1), (2, 3)] stab idx [0, 3, 4, 8]
+   image tracked_idx None low_in_D True high_in_D True low103 False low117 True low [16, 86, 143] hex 02102c8c06112009...
+   image tracked_idx None low_in_D True high_in_D True low103 False low117 True low [16, 86, 143] hex 0340222252120128...
+   image tracked_idx 0 low_in_D True high_in_D True low103 False low117 True low [16, 86, 143] hex 0520c40421920188...
+   image tracked_idx 2 low_in_D True high_in_D True low103 True low117 False low [14, 85, 140] hex 0c41260034049120...
+   image tracked_idx None low_in_D True high_in_D True low103 True low117 False low [14, 85, 140] hex 410541205102a089...
+   image tracked_idx None low_in_D True high_in_D True low103 False low117 True low [16, 86, 143] hex 4204a10c02a43003...
+   image tracked_idx 1 low_in_D True high_in_D True low103 True low117 False low [14, 85, 140] hex 4404c50841144880...
+   image tracked_idx 3 low_in_D True high_in_D True low103 True low117 False low [14, 85, 140] hex 8404620065241110...
+E16 D actions summary: for each seed/element, image low in D count [16, 16, 16, 16]
+E24 images total 48 new outside tracked3 45
+  E24 0 orbit size 16 stab 1 [(1, 1)] low_in_D False high_in_D False
+  E24 1 orbit size 16 stab 1 [(1, 1)] low_in_D False high_in_D False
+  E24 2 orbit size 16 stab 1 [(1, 1)] low_in_D False high_in_D False
+files: stab_results.json 151313 bytes

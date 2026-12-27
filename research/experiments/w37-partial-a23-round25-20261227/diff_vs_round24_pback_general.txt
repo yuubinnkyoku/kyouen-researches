@@ -1,0 +1,23 @@
+diff --git a/scratch/partial-a23-round25/pback_general_round24_ref.cpp b/scratch/partial-a23-round25/pback_general.cpp
+index b83883aab9..b8f2560674 100644
+--- a/scratch/partial-a23-round25/pback_general_round24_ref.cpp
++++ b/scratch/partial-a23-round25/pback_general.cpp
+@@ -1,3 +1,5 @@
+-// Round24 general-a partial-spread exact backtracker (normalized crossers).
+-// Derived from tracked round23 pback_ctrl.cpp. W(3,7) geometry loaded from
+-// geom.txt (400 lines x 8 points). Mode selects TARGET a and NN=a-8:
++// Round25 general-a partial-spread exact backtracker (normalized crossers).
++// Derived from tracked round24 pback_general.cpp (pback_general_round24_ref.cpp
++// is the unmodified reference copy). W(3,7) geometry loaded from
++// scratch/partial-a23-round25/geom.txt (400 lines x 8 points). Mode selects
++// TARGET a and NN=a-8:
+@@ -4,0 +7 @@
++//   a23 -> a=23 NN=15 (round25 main target),
+@@ -326 +329 @@ int main(int argc,char**argv){
+-    loadGeom("scratch/partial-general-round24/geom.txt");
++    loadGeom("scratch/partial-a23-round25/geom.txt");
+@@ -336,0 +340 @@ int main(int argc,char**argv){
++    else if(mode=="a23"){ TARGET=23; NN=15; }
+@@ -338 +342 @@ int main(int argc,char**argv){
+-    else { cerr<<"unknown mode "<<mode<<" (use a20/a21/a22/a24)\n"; return 2; }
++    else { cerr<<"unknown mode "<<mode<<" (use a20/a21/a22/a23/a24)\n"; return 2; }

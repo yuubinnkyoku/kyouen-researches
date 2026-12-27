@@ -1,0 +1,10 @@
+start mode=a24 TARGET=24 NN=16 ncap=0 lcap=0 ecap=0 start=7890 end=7891
+FOUND tuple index 7890
+crossers 1 13 19 25 31 36 43 51
+P 92 202 281 391 74 352 141 301 242 337 114 191 278 218 314 290 129 393 369 183 326 87 166 0
+N 1 13 19 25 31 36 43 51 73 88 115 128 163 188 201 221 280 285 297 312 328 355 370 394
+mode a24 TARGET 24 NN 16 range 7890..7891 threads 1 elapsed 0.0190001 s
+nodes 45617 tuplesCapped 0
+leaves by k: k20:4 k21:14 k22:47 k23:75
+completionsTried 140 Dleaves 8593 exactCalls 1 exactNodes 16
+foundCount 1 completedTuples 1 tuplesCapped 0

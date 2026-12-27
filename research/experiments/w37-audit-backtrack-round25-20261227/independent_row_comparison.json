@@ -1,0 +1,166 @@
+{
+ "comparisons": {
+  "a21": {
+   "indices": [
+    0,
+    4,
+    7,
+    2264,
+    3917,
+    4079,
+    6278,
+    6320,
+    7323,
+    7890,
+    9219,
+    12042
+   ],
+   "count": 12,
+   "mismatches": [],
+   "all_fields_equal": true,
+   "fields": [
+    "crossers",
+    "nodes",
+    "leavesByK",
+    "completionsTried",
+    "Dleaves",
+    "exactCalls",
+    "exactNodes",
+    "found"
+   ]
+  },
+  "a22": {
+   "indices": [
+    0,
+    4,
+    7,
+    2264,
+    3917,
+    4079,
+    6278,
+    6320,
+    7323,
+    7890,
+    9219,
+    12042
+   ],
+   "count": 12,
+   "mismatches": [],
+   "all_fields_equal": true,
+   "fields": [
+    "crossers",
+    "nodes",
+    "leavesByK",
+    "completionsTried",
+    "Dleaves",
+    "exactCalls",
+    "exactNodes",
+    "found"
+   ]
+  },
+  "a23": {
+   "indices": [
+    0,
+    4,
+    7,
+    2264,
+    3917,
+    4079,
+    6278,
+    6320,
+    7323,
+    7890,
+    9219,
+    12042
+   ],
+   "count": 12,
+   "mismatches": [],
+   "all_fields_equal": true,
+   "fields": [
+    "crossers",
+    "nodes",
+    "leavesByK",
+    "completionsTried",
+    "Dleaves",
+    "exactCalls",
+    "exactNodes",
+    "found"
+   ]
+  },
+  "a21_noearly": {
+   "indices": [
+    0,
+    4,
+    7,
+    2264,
+    3917,
+    4079,
+    6278,
+    6320,
+    7323,
+    7890,
+    9219,
+    12042
+   ],
+   "rejected_invocations_passed_to_recursion": 8298,
+   "expansion_nodes_on_rejected_calls": 8904,
+   "solutions_on_rejected_calls": 0,
+   "early_rejections_never_hide_solution_on_sample": true
+  },
+  "a22_noearly": {
+   "indices": [
+    0,
+    4,
+    7,
+    2264,
+    3917,
+    4079,
+    6278,
+    6320,
+    7323,
+    7890,
+    9219,
+    12042
+   ],
+   "rejected_invocations_passed_to_recursion": 54292,
+   "expansion_nodes_on_rejected_calls": 58295,
+   "solutions_on_rejected_calls": 0,
+   "early_rejections_never_hide_solution_on_sample": true
+  },
+  "a24_control": {
+   "idx": 7890,
+   "counts_equal": true,
+   "P_lines_equal_including_line0": true,
+   "N_lines_equal": true,
+   "nodes": 45617,
+   "leaves": {
+    "k20": 4,
+    "k21": 14,
+    "k22": 47,
+    "k23": 75
+   },
+   "exactCalls": 1,
+   "exactNodes": 16
+  },
+  "a20_controls_vs_round23_tracked": {
+   "indices": [
+    4,
+    7,
+    7890
+   ],
+   "mismatches": [],
+   "all_fields_equal": true,
+   "nodes": {
+    "4": 826857,
+    "7": 820512,
+    "7890": 808803
+   },
+   "Dleaves": {
+    "4": 7,
+    "7": 7,
+    "7890": 588
+   }
+  }
+ },
+ "ok": true
+}

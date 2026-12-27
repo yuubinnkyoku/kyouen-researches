@@ -1,0 +1,23 @@
+scratch/partial-a23-round25/pback_general.cpp: In member function 'void Solver::completeLeaf(int)':
+scratch/partial-a23-round25/pback_general.cpp:205:12: warning: variable 'cm' set but not used [-Wunused-but-set-variable]
+  205 |         BS cm=line0Pts; // not needed
+      |            ^~
+scratch/partial-a23-round25/pback_general.cpp: In function 'int main(int, char**)':
+scratch/partial-a23-round25/pback_general.cpp:382:21: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+  382 |                     for(int j=0;j<TARGET;j++) fprintf(ff,"%d%s",r.foundP[j],j<TARGET-1?",":""); fprintf(ff,"],\"N\":[");
+      |                     ^~~
+scratch/partial-a23-round25/pback_general.cpp:382:97: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+  382 |                     for(int j=0;j<TARGET;j++) fprintf(ff,"%d%s",r.foundP[j],j<TARGET-1?",":""); fprintf(ff,"],\"N\":[");
+      |                                                                                                 ^~~~~~~
+scratch/partial-a23-round25/pback_general.cpp:383:21: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+  383 |                     for(int j=0;j<TARGET;j++) fprintf(ff,"%d%s",r.foundN[j],j<TARGET-1?",":""); fprintf(ff,"]}\n"); fclose(ff);
+      |                     ^~~
+scratch/partial-a23-round25/pback_general.cpp:383:97: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+  383 |                     for(int j=0;j<TARGET;j++) fprintf(ff,"%d%s",r.foundN[j],j<TARGET-1?",":""); fprintf(ff,"]}\n"); fclose(ff);
+      |                                                                                                 ^~~~~~~
+scratch/partial-a23-round25/pback_general.cpp:358:30: warning: unused variable 'globalLeaves' [-Wunused-variable]
+  358 |     long long globalNodes=0, globalLeaves[MAXT]={0}, globalCap=0, globalTried=0, globalDleaves=0, globalExactCalls=0, globalExactNodes=0, globalLeafCapHit=0, globalFound=0;
+      |                              ^~~~~~~~~~~~
+scratch/partial-a23-round25/pback_general.cpp:358:139: warning: unused variable 'globalLeafCapHit' [-Wunused-variable]
+  358 |     long long globalNodes=0, globalLeaves[MAXT]={0}, globalCap=0, globalTried=0, globalDleaves=0, globalExactCalls=0, globalExactNodes=0, globalLeafCapHit=0, globalFound=0;
+      |                                                                                                                                           ^~~~~~~~~~~~~~~~

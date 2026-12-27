@@ -1,6 +1,6 @@
 ---
 id: K3476
-title: "a=20 incidence trade nonpartial: 一般化compact CP-SAT70 patterns×5=350/350 INFEASIBLE（solve0.147–64.559秒、driver740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational。Round23 K3482がnormalized exact backtrackingでpartial-spread a20も全16,807 tuples exhaustive computationalに消去→a20 trade不存在conditional computational・general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22消去済、a23未探索）（後続round24 K3483/K3484: general a≥23・partial a≥23・nonpartial a≥24 conditional）"
+title: "a=20 incidence trade nonpartial: 一般化compact CP-SAT70 patterns×5=350/350 INFEASIBLE（solve0.147–64.559秒、driver740.56秒、audit合格、a18/a19回帰一致）→a20 nonpartial不存在conditional computational。Round23 K3482がnormalized exact backtrackingでpartial-spread a20も全16,807 tuples exhaustive computationalに消去→a20 trade不存在conditional computational・general all-trade下界a≥21 conditional（partial a21/a22 open、nonpartial a≤22消去済、a23未探索）（round25 K3485 capstone: general a≥24・partial a≥24・nonpartial a≥24・minimum trade volume exactly24 conditional computational、strict a≥15不変）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

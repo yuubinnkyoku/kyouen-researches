@@ -1,0 +1,1303 @@
+{
+ "task": "task-115",
+ "round": 25,
+ "headline": "Aut_geom(Y0)=Stab_PGSp(4,7)(Y0) has order 16, all in PSp, abstractly D16. Points: 25 regular orbits of 16. Lines: 31 orbits (21x16, 7x8, 1x4, 2x2); Y0=9 orbits (5x16,2x8,2x2); free300=22 orbits (16x16,5x8,1x4). H-closure of tracked E16 seeds gives 8 valid E16 masks in two orbits of4: 4 tracked + 4 new; each stabilizer V4. E24 seeds give three free orbits of16 (48 images, 45 outside tracked3). Lex-leader CP-SAT w16 300s: FEASIBLE canonical E16 E=16, raw bound400 (E>=0 only); no improvement, no E0.",
+ "group": {
+  "name": "H = Aut_geom(Y0) = Stab_PGSp(4,7)(Y0) = Stab_PSp(4,7)(Y0)",
+  "order": 16,
+  "abstract": {
+   "r_idx": 5,
+   "s_idx": 1,
+   "r_order": 8,
+   "s_order": 2,
+   "srs_equals_r_inv": true,
+   "r_power_orders": [
+    1,
+    8,
+    4,
+    8,
+    2,
+    8,
+    4,
+    8
+   ],
+   "generated_closure_size": 16,
+   "presentation": "D16 = <r,s | r^8=s^2=1, s r s = r^-1>"
+  },
+  "all_in_PSp": true,
+  "multiplier_c_counts": {
+   "1": 6,
+   "2": 2,
+   "4": 8
+  },
+  "projective_order_hist": {
+   "1": 1,
+   "2": 9,
+   "4": 2,
+   "8": 4
+  },
+  "exhaustive_full_PGSp_element_count": 276595200,
+  "exhaustive_hist_overlap100": 16,
+  "PGSp_orbit_size_of_Y0": 17287200,
+  "full_stab_order_from_exhaustive_hist": 17287200,
+  "min_overlap_in_exhaustive_hist": 2,
+  "outer_GSp_hist_overlap100": 0,
+  "PSp_hist_overlap100": 16,
+  "hist_repro_total_pairs": 276595200,
+  "hist_repro_sum_overlap": 6914880000,
+  "r_generator_H_index": 5,
+  "s_generator_H_index": 1,
+  "matrix_index_order_c": [
+   [
+    0,
+    1,
+    1,
+    true
+   ],
+   [
+    1,
+    2,
+    4,
+    true
+   ],
+   [
+    2,
+    2,
+    4,
+    true
+   ],
+   [
+    3,
+    2,
+    2,
+    true
+   ],
+   [
+    4,
+    2,
+    1,
+    true
+   ],
+   [
+    5,
+    8,
+    4,
+    true
+   ],
+   [
+    6,
+    2,
+    4,
+    true
+   ],
+   [
+    7,
+    4,
+    4,
+    true
+   ],
+   [
+    8,
+    2,
+    4,
+    true
+   ],
+   [
+    9,
+    2,
+    1,
+    true
+   ],
+   [
+    10,
+    2,
+    1,
+    true
+   ],
+   [
+    11,
+    2,
+    1,
+    true
+   ],
+   [
+    12,
+    8,
+    4,
+    true
+   ],
+   [
+    13,
+    8,
+    1,
+    true
+   ],
+   [
+    14,
+    4,
+    4,
+    true
+   ],
+   [
+    15,
+    8,
+    2,
+    true
+   ]
+  ]
+ },
+ "geometry_orbits": {
+  "points": {
+   "count": 25,
+   "size_hist": {
+    "16": 25
+   },
+   "semiregular": true
+  },
+  "all_400_lines": {
+   "count": 31,
+   "size_hist": {
+    "2": 2,
+    "4": 1,
+    "8": 7,
+    "16": 21
+   }
+  },
+  "Y0_100_lines": {
+   "count": 9,
+   "size_hist": {
+    "2": 2,
+    "8": 2,
+    "16": 5
+   },
+   "orbits": [
+    [
+     0,
+     58,
+     64,
+     128,
+     171,
+     193,
+     198,
+     221,
+     257,
+     293,
+     313,
+     321,
+     326,
+     372,
+     385,
+     397
+    ],
+    [
+     7,
+     16,
+     78,
+     108,
+     137,
+     149,
+     154,
+     178,
+     242,
+     263,
+     264,
+     329,
+     334,
+     342,
+     355,
+     374
+    ],
+    [
+     8,
+     33,
+     55,
+     132,
+     143,
+     170,
+     179,
+     202,
+     224,
+     283,
+     291,
+     301,
+     309,
+     318,
+     333,
+     380
+    ],
+    [
+     26,
+     76,
+     82,
+     87,
+     98,
+     100,
+     116,
+     124,
+     134,
+     168,
+     190,
+     241,
+     267,
+     338,
+     367,
+     391
+    ],
+    [
+     38,
+     66,
+     95,
+     166,
+     183,
+     229,
+     232,
+     358
+    ],
+    [
+     44,
+     159,
+     188,
+     237,
+     250,
+     276,
+     300,
+     396
+    ],
+    [
+     74,
+     90,
+     120,
+     205,
+     211,
+     213,
+     230,
+     247,
+     268,
+     274,
+     282,
+     345,
+     346,
+     363,
+     368,
+     387
+    ],
+    [
+     103,
+     117
+    ],
+    [
+     146,
+     302
+    ]
+   ]
+  },
+  "free_300_lines": {
+   "count": 22,
+   "size_hist": {
+    "4": 1,
+    "8": 5,
+    "16": 16
+   },
+   "orbits": [
+    [
+     0,
+     17,
+     32,
+     55,
+     61,
+     78,
+     98,
+     111,
+     128,
+     175,
+     205,
+     232,
+     247,
+     273,
+     279,
+     283
+    ],
+    [
+     1,
+     16,
+     22,
+     46,
+     69,
+     147,
+     157,
+     162,
+     163,
+     193,
+     215,
+     246,
+     261,
+     262,
+     282,
+     294
+    ],
+    [
+     2,
+     12,
+     73,
+     74,
+     105,
+     120,
+     130,
+     158,
+     217,
+     227,
+     245,
+     252,
+     257,
+     269,
+     280,
+     293
+    ],
+    [
+     3,
+     8,
+     13,
+     28,
+     48,
+     85,
+     135,
+     152,
+     171,
+     182,
+     191,
+     221,
+     237,
+     242,
+     274,
+     288
+    ],
+    [
+     4,
+     15,
+     79,
+     91,
+     142,
+     179,
+     248,
+     284
+    ],
+    [
+     5,
+     14,
+     38,
+     59,
+     95,
+     110,
+     122,
+     189,
+     203,
+     210,
+     223,
+     231,
+     244,
+     277,
+     281,
+     299
+    ],
+    [
+     6,
+     24,
+     34,
+     50,
+     77,
+     80,
+     104,
+     118,
+     132,
+     151,
+     167,
+     173,
+     219,
+     243,
+     260,
+     285
+    ],
+    [
+     7,
+     26,
+     52,
+     100,
+     153,
+     218,
+     236,
+     289
+    ],
+    [
+     9,
+     25,
+     53,
+     101,
+     133,
+     143,
+     154,
+     159,
+     170,
+     178,
+     222,
+     235,
+     240,
+     256,
+     265,
+     291
+    ],
+    [
+     10,
+     18,
+     27,
+     49,
+     68,
+     70,
+     102,
+     108,
+     129,
+     131,
+     155,
+     169,
+     230,
+     234,
+     239,
+     286
+    ],
+    [
+     11,
+     29,
+     36,
+     51,
+     94,
+     103,
+     123,
+     134,
+     165,
+     168,
+     201,
+     208,
+     220,
+     238,
+     241,
+     287
+    ],
+    [
+     19,
+     44,
+     65,
+     75,
+     89,
+     117,
+     125,
+     127,
+     136,
+     149,
+     166,
+     183,
+     195,
+     200,
+     224,
+     263
+    ],
+    [
+     20,
+     47,
+     60,
+     67,
+     84,
+     97,
+     138,
+     141,
+     145,
+     148,
+     180,
+     181,
+     184,
+     192,
+     204,
+     278
+    ],
+    [
+     21,
+     39,
+     64,
+     72,
+     83,
+     93,
+     107,
+     112,
+     150,
+     185,
+     188,
+     211,
+     228,
+     254,
+     292,
+     297
+    ],
+    [
+     23,
+     35,
+     37,
+     43,
+     54,
+     146,
+     196,
+     295
+    ],
+    [
+     30,
+     45,
+     56,
+     81,
+     88,
+     92,
+     113,
+     137,
+     156,
+     176,
+     197,
+     214,
+     229,
+     249,
+     264,
+     270
+    ],
+    [
+     31,
+     41,
+     57,
+     63,
+     99,
+     109,
+     115,
+     116,
+     198,
+     202,
+     206,
+     253,
+     258,
+     266,
+     275,
+     298
+    ],
+    [
+     33,
+     40,
+     58,
+     71,
+     106,
+     160,
+     174,
+     187,
+     212,
+     216,
+     250,
+     255,
+     267,
+     271,
+     290,
+     296
+    ],
+    [
+     42,
+     62,
+     82,
+     87,
+     90,
+     96,
+     121,
+     139,
+     161,
+     194,
+     207,
+     213,
+     226,
+     251,
+     268,
+     276
+    ],
+    [
+     66,
+     86,
+     140,
+     172,
+     186,
+     190,
+     209,
+     272
+    ],
+    [
+     76,
+     124,
+     126,
+     225
+    ],
+    [
+     114,
+     119,
+     144,
+     164,
+     177,
+     199,
+     233,
+     259
+    ]
+   ]
+  }
+ },
+ "special_lines": {
+  "103": {
+   "in_Y0": true,
+   "orbit_id_all_lines": 28,
+   "orbit_size": 2,
+   "orbit_members": [
+    103,
+    117
+   ],
+   "stab_order": 8,
+   "stab_H_indices": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    8,
+    11,
+    14
+   ],
+   "stab_element_orders": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  "117": {
+   "in_Y0": true,
+   "orbit_id_all_lines": 28,
+   "orbit_size": 2,
+   "orbit_members": [
+    103,
+    117
+   ],
+   "stab_order": 8,
+   "stab_H_indices": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    8,
+    11,
+    14
+   ],
+   "stab_element_orders": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     4,
+     2
+    ]
+   ]
+  },
+  "137": {
+   "in_Y0": true,
+   "orbit_id_all_lines": 7,
+   "orbit_size": 16,
+   "orbit_members": [
+    7,
+    16,
+    78,
+    108,
+    137,
+    149,
+    154,
+    178,
+    242,
+    263,
+    264,
+    329,
+    334,
+    342,
+    355,
+    374
+   ],
+   "stab_order": 1,
+   "stab_H_indices": [
+    0
+   ],
+   "stab_element_orders": [
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "302": {
+   "in_Y0": true,
+   "orbit_id_all_lines": 29,
+   "orbit_size": 2,
+   "orbit_members": [
+    146,
+    302
+   ],
+   "stab_order": 8,
+   "stab_H_indices": [
+    0,
+    3,
+    5,
+    7,
+    12,
+    13,
+    14,
+    15
+   ],
+   "stab_element_orders": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     8,
+     4
+    ]
+   ]
+  },
+  "146": {
+   "in_Y0": true,
+   "orbit_id_all_lines": 29,
+   "orbit_size": 2,
+   "orbit_members": [
+    146,
+    302
+   ],
+   "stab_order": 8,
+   "stab_H_indices": [
+    0,
+    3,
+    5,
+    7,
+    12,
+    13,
+    14,
+    15
+   ],
+   "stab_element_orders": [
+    [
+     1,
+     1
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     8,
+     4
+    ]
+   ]
+  }
+ },
+ "defect_D": {
+  "definition": "16 points on orig Y0 lines 103 and117",
+  "D": [
+   14,
+   16,
+   85,
+   86,
+   140,
+   143,
+   188,
+   200,
+   208,
+   236,
+   265,
+   284,
+   322,
+   332,
+   372,
+   380
+  ],
+  "size": 16,
+  "H_invariant": true,
+  "point_orbit_ids_touched": [
+   12
+  ],
+  "orbit_sizes_on_D": [
+   16
+  ],
+  "orbits_on_D": [
+   [
+    14,
+    16,
+    85,
+    86,
+    140,
+    143,
+    188,
+    200,
+    208,
+    236,
+    265,
+    284,
+    322,
+    332,
+    372,
+    380
+   ]
+  ],
+  "low_points_line103": [
+   14,
+   85,
+   140,
+   188,
+   236,
+   284,
+   332,
+   380
+  ],
+  "low_points_line117": [
+   16,
+   86,
+   143,
+   200,
+   208,
+   265,
+   322,
+   372
+  ]
+ },
+ "E16": {
+  "tracked_four_orbit_partition": [
+   [
+    "E16:0",
+    "E16:2",
+    "NEW:410541205102",
+    "NEW:4204a10c02a4"
+   ],
+   [
+    "NEW:02102c8c0611",
+    "NEW:034022225212",
+    "E16:1",
+    "E16:3"
+   ]
+  ],
+  "distinct_H_images": 8,
+  "orbit_size_hist": {
+   "4": 2
+  },
+  "any_H_invariant": [],
+  "all_energy_E": 16,
+  "all_I": 408,
+  "all_hist": {
+   "1": 8,
+   "2": 384,
+   "3": 8
+  },
+  "all_defects_supported_on_D": true,
+  "each_image_has_low_points_equals_one_Y0_line_103_or_117": true,
+  "stabilizer_of_every_image_order": 4,
+  "stabilizer_type": "V4 (Klein four), two conjugate subgroups",
+  "two_V4_subgroups_H_indices": [
+   [
+    0,
+    2,
+    3,
+    11
+   ],
+   [
+    0,
+    3,
+    4,
+    8
+   ]
+  ],
+  "tracked_four": [
+   {
+    "tracked_idx": 0,
+    "hex": "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+    "low_orientation": "117_low",
+    "orbit_hexes": [
+     "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+     "0c412600340491200d208c110610608a0410a8484888109218812812402508520c08c0c82808485802282306250889122414",
+     "410541205102a089049014430214832102206118428209405090a2120285420a1104a00e48024128a0420b4108a1814a4430",
+     "4204a10c02a43003110119028a015100c218504092109184890409208215421111084804854842222150602a091c0858280c"
+    ],
+    "stab_order": 4,
+    "stab_H_indices": [
+     0,
+     2,
+     3,
+     11
+    ]
+   },
+   {
+    "tracked_idx": 1,
+    "hex": "4404c508411448801981104a0c4042630020d8080a128a014a00a43042086308018c2282600a0158280218442c8900c4a20a",
+    "low_orientation": "103_low",
+    "orbit_hexes": [
+     "02102c8c0611200910189c0604048308c21480600a18158608080a6012301a0038060c03092208230948221b018150526024",
+     "03402222521201281180a8580094210a22250061100c51460085016022a2104848242404450920520a60280d412130685012",
+     "4404c508411448801981104a0c4042630020d8080a128a014a00a43042086308018c2282600a0158280218442c8900c4a20a",
+     "8404620065241110882410d2050242228440aa00c402189488208a01c03050904908448661001150028a89042e0c09282860"
+    ],
+    "stab_order": 4,
+    "stab_H_indices": [
+     0,
+     3,
+     4,
+     8
+    ]
+   },
+   {
+    "tracked_idx": 2,
+    "hex": "0c412600340491200d208c110610608a0410a8484888109218812812402508520c08c0c82808485802282306250889122414",
+    "low_orientation": "103_low",
+    "orbit_hexes": [
+     "0520c404219201888821815802053009442c10209808885241050340c025104848840c80864051500930486180351220c822",
+     "0c412600340491200d208c110610608a0410a8484888109218812812402508520c08c0c82808485802282306250889122414",
+     "410541205102a089049014430214832102206118428209405090a2120285420a1104a00e48024128a0420b4108a1814a4430",
+     "4204a10c02a43003110119028a015100c218504092109184890409208215421111084804854842222150602a091c0858280c"
+    ],
+    "stab_order": 4,
+    "stab_H_indices": [
+     0,
+     3,
+     4,
+     8
+    ]
+   },
+   {
+    "tracked_idx": 3,
+    "hex": "8404620065241110882410d2050242228440aa00c402189488208a01c03050904908448661001150028a89042e0c09282860",
+    "low_orientation": "103_low",
+    "orbit_hexes": [
+     "02102c8c0611200910189c0604048308c21480600a18158608080a6012301a0038060c03092208230948221b018150526024",
+     "03402222521201281180a8580094210a22250061100c51460085016022a2104848242404450920520a60280d412130685012",
+     "4404c508411448801981104a0c4042630020d8080a128a014a00a43042086308018c2282600a0158280218442c8900c4a20a",
+     "8404620065241110882410d2050242228440aa00c402189488208a01c03050904908448661001150028a89042e0c09282860"
+    ],
+    "stab_order": 4,
+    "stab_H_indices": [
+     0,
+     3,
+     4,
+     8
+    ]
+   }
+  ],
+  "new_four_outside_tracked": [
+   {
+    "hex": "02102c8c0611200910189c0604048308c21480600a18158608080a6012301a0038060c03092208230948221b018150526024",
+    "E": 16,
+    "I": 408,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "high": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "low_points_line103": false,
+    "low_points_line117": true,
+    "low_in_D": true,
+    "high_in_D": true
+   },
+   {
+    "hex": "03402222521201281180a8580094210a22250061100c51460085016022a2104848242404450920520a60280d412130685012",
+    "E": 16,
+    "I": 408,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "high": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "low_points_line103": false,
+    "low_points_line117": true,
+    "low_in_D": true,
+    "high_in_D": true
+   },
+   {
+    "hex": "410541205102a089049014430214832102206118428209405090a2120285420a1104a00e48024128a0420b4108a1814a4430",
+    "E": 16,
+    "I": 408,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "high": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "low_points_line103": true,
+    "low_points_line117": false,
+    "low_in_D": true,
+    "high_in_D": true
+   },
+   {
+    "hex": "4204a10c02a43003110119028a015100c218504092109184890409208215421111084804854842222150602a091c0858280c",
+    "E": 16,
+    "I": 408,
+    "hist": {
+     "1": 8,
+     "2": 384,
+     "3": 8
+    },
+    "low": [
+     16,
+     86,
+     143,
+     200,
+     208,
+     265,
+     322,
+     372
+    ],
+    "high": [
+     14,
+     85,
+     140,
+     188,
+     236,
+     284,
+     332,
+     380
+    ],
+    "low_points_line103": false,
+    "low_points_line117": true,
+    "low_in_D": true,
+    "high_in_D": true
+   }
+  ],
+  "new_four_present_in_preexisting_tracked_w37_y0_files": 0,
+  "canonical_lexmin_orbitA_hex": "410541205102a089049014430214832102206118428209405090a2120285420a1104a00e48024128a0420b4108a1814a4430",
+  "canonical_lexmin_global_tracked_E16_3_hex": "8404620065241110882410d2050242228440aa00c402189488208a01c03050904908448661001150028a89042e0c09282860"
+ },
+ "E24": {
+  "tracked_three": [
+   {
+    "tracked_idx": 0,
+    "orbit_size": 16,
+    "stab_order": 1,
+    "stab_element_orders": [
+     [
+      1,
+      1
+     ]
+    ],
+    "low_in_D": false,
+    "high_in_D": false
+   },
+   {
+    "tracked_idx": 1,
+    "orbit_size": 16,
+    "stab_order": 1,
+    "stab_element_orders": [
+     [
+      1,
+      1
+     ]
+    ],
+    "low_in_D": false,
+    "high_in_D": false
+   },
+   {
+    "tracked_idx": 2,
+    "orbit_size": 16,
+    "stab_order": 1,
+    "stab_element_orders": [
+     [
+      1,
+      1
+     ]
+    ],
+    "low_in_D": false,
+    "high_in_D": false
+   }
+  ],
+  "total_distinct_H_images_of_tracked3": 48,
+  "images_outside_tracked3": 45,
+  "of_those_already_in_preexisting_tracked_w37_y0_raw_outputs": 20,
+  "of_those_not_found_in_preexisting_tracked_w37_y0_text_outputs_scanned": 25,
+  "note": "Each tracked seed has orbit size16 and trivial stabilizer; the three orbits are disjoint. Every image recomputed valid E24 hist {1:12,2:376,3:12}. Defect sets are not contained in D."
+ },
+ "lex_cpsat": {
+  "tag": "sb_full300_w16_s1",
+  "status": "FEASIBLE",
+  "model": "compact+lexleader_full300",
+  "workers": 16,
+  "seed": 1,
+  "time_limit_s": 300.0,
+  "wall_s": 300.514,
+  "objective_I": 408,
+  "Q": 8,
+  "E": 16,
+  "E_recomputed": 16,
+  "I_recomputed": 408,
+  "raw_objective": 408.0,
+  "raw_best_bound": 400.0,
+  "I_lower_bound_int": 400,
+  "Q_lower_bound_int": 0,
+  "E_lower_bound_even": 0,
+  "hist": {
+   "1": 8,
+   "2": 384,
+   "3": 8
+  },
+  "y0_overlap": 0,
+  "hex": "8404620065241110882410d2050242228440aa00c402189488208a01c03050904908448661001150028a89042e0c09282860",
+  "low": [
+   14,
+   85,
+   140,
+   188,
+   236,
+   284,
+   332,
+   380
+  ],
+  "high": [
+   16,
+   86,
+   143,
+   200,
+   208,
+   265,
+   322,
+   372
+  ],
+  "is_canonical_lex_leader_under_H": true,
+  "canonical_equals_hint": true,
+  "lex_encoding": {
+   "length": 300,
+   "nonidentity_g": 15,
+   "aux_bool_vars": 4500,
+   "linear_constraints": 26940,
+   "description": "p_g(t) <=> prefixes equal; p_g(t) -> not(x_t=1 and (g.x)_t=0); p_0=1"
+  },
+  "lex_audit": {
+   "tests": 4912,
+   "tracked_image_ok_count": 19,
+   "random_free_orbit_rep_counts": {
+    "1": 300
+   },
+   "note": "On each random mask with full 16-element orbit exactly one distinct lex-min representative; forced aux satisfies all linear SB iff direct lex holds."
+  },
+  "aggregate_search_stats_from_log": {
+   "bools": 57154,
+   "conflicts": 849902,
+   "branches": 34072779,
+   "restarts": 12846,
+   "backtrack_to_root": 7958612,
+   "backtrack": 9784366,
+   "bool_propagations": 481410690,
+   "integer_propagations": 409689341
+  },
+  "num_workers_in_table": 14,
+  "improvement_over_round23_baseline": false,
+  "interpretation": "FEASIBLE at 300s time limit; incumbent E=16 is the canonical global lex-min E16 (tracked E16:3 hex 84046...); raw dual bound 400 gives only E>=0 (E even). No second solution, no bound improvement, no E<16/E0 witness. This is not a proof."
+ },
+ "limits": [
+  "Bounded 300s one-seed CP-SAT run only; no claim symmetry breaking helps or hurts (no matched unsym short control).",
+  "Exhaustive full-stabilizer statement relies on tracked PGSp orbit histogram, rerun fresh here (total pairs 276,595,200, hist[100]=16); the 16 matrices are then verified directly against frame_data geometry.",
+  "New E16/E24 images are valid same-energy states, not improvements; absence from pre-existing tracked text outputs is a textual search over 168 w37-y0-* files, not a claim about unrecorded scratch work."
+ ],
+ "artifacts": [
+  "REPORT.md",
+  "README.md",
+  "results_summary.json",
+  "stab.py",
+  "stab_results.json",
+  "stab_out.txt",
+  "solve_sb.py",
+  "sb_full300_w16_s1.json",
+  "logs/sb_full300_w16_s1.log",
+  "sb_search_stats.json",
+  "gsp_orbit_hist.exe",
+  "gsp_hist_repro.txt",
+  "gsp_hist_repro.txt.small",
+  "gsp_hist_repro.log"
+ ]
+}

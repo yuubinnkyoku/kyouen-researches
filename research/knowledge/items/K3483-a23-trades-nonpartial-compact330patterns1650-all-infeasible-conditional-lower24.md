@@ -1,6 +1,6 @@
 ---
 id: K3483
-title: "a=23 incidence trade nonpartial: 一般化compact CP-SATが330 patterns×5 H8 reps=1650全解決INFEASIBLE（persistent16 pool初回1569.31秒・1649 INF+1 UNKNOWN D1111_23、同encoding w4/600秒retry90.505秒で解決）→a23 nonpartial不存在conditional computational・nonpartial下界a≥24 conditional（全nonpartial a<24消去、a24実例あり）。Partial a23はopenのためgeneral下界はK3484でa≥23 conditional"
+title: "a=23 incidence trade nonpartial: 一般化compact CP-SATが330 patterns×5 H8 reps=1650全解決INFEASIBLE（persistent16 pool初回1569.31秒・1649 INF+1 UNKNOWN D1111_23、同encoding w4/600秒retry90.505秒で解決）→a23 nonpartial不存在conditional computational・nonpartial下界a≥24 conditional（全nonpartial a<24消去、a24実例あり）。Partial a23はopenのためgeneral下界はK3484でa≥23 conditional（round25 K3485 capstone: general a≥24・partial a≥24・nonpartial a≥24・minimum trade volume exactly24 conditional computational、strict a≥15不変）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

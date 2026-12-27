@@ -1,0 +1,168 @@
+{
+ "rows": [
+  {
+   "worker": "core",
+   "bools": 9348,
+   "conflicts": 518837,
+   "branches": 2525611,
+   "restarts": 3281,
+   "backtrack_to_root": 137495,
+   "backtrack": 695672,
+   "bool_propagations": 305951011,
+   "integer_propagations": 122033508
+  },
+  {
+   "worker": "default_lp",
+   "bools": 4708,
+   "conflicts": 1911,
+   "branches": 880278,
+   "restarts": 10,
+   "backtrack_to_root": 447282,
+   "backtrack": 508144,
+   "bool_propagations": 1028815,
+   "integer_propagations": 5724205
+  },
+  {
+   "worker": "fs_random",
+   "bools": 0,
+   "conflicts": 0,
+   "branches": 0,
+   "restarts": 0,
+   "backtrack_to_root": 0,
+   "backtrack": 0,
+   "bool_propagations": 0,
+   "integer_propagations": 0
+  },
+  {
+   "worker": "fs_random_no_lp",
+   "bools": 0,
+   "conflicts": 0,
+   "branches": 0,
+   "restarts": 0,
+   "backtrack_to_root": 0,
+   "backtrack": 0,
+   "bool_propagations": 0,
+   "integer_propagations": 0
+  },
+  {
+   "worker": "fs_random_quick_restart_no_lp",
+   "bools": 0,
+   "conflicts": 0,
+   "branches": 0,
+   "restarts": 0,
+   "backtrack_to_root": 0,
+   "backtrack": 0,
+   "bool_propagations": 0,
+   "integer_propagations": 0
+  },
+  {
+   "worker": "lb_tree_search",
+   "bools": 5108,
+   "conflicts": 14,
+   "branches": 1899041,
+   "restarts": 0,
+   "backtrack_to_root": 950789,
+   "backtrack": 1076563,
+   "bool_propagations": 2024363,
+   "integer_propagations": 13983829
+  },
+  {
+   "worker": "max_lp",
+   "bools": 4708,
+   "conflicts": 2836,
+   "branches": 1448837,
+   "restarts": 15,
+   "backtrack_to_root": 711040,
+   "backtrack": 799807,
+   "bool_propagations": 1980754,
+   "integer_propagations": 11311244
+  },
+  {
+   "worker": "no_lp",
+   "bools": 4708,
+   "conflicts": 201173,
+   "branches": 7252004,
+   "restarts": 762,
+   "backtrack_to_root": 962232,
+   "backtrack": 1217962,
+   "bool_propagations": 120362625,
+   "integer_propagations": 110788315
+  },
+  {
+   "worker": "objective_lb_search",
+   "bools": 4712,
+   "conflicts": 1695,
+   "branches": 2582862,
+   "restarts": 20,
+   "backtrack_to_root": 1279608,
+   "backtrack": 1442570,
+   "bool_propagations": 2936283,
+   "integer_propagations": 15138356
+  },
+  {
+   "worker": "probing",
+   "bools": 5030,
+   "conflicts": 195,
+   "branches": 9942,
+   "restarts": 0,
+   "backtrack_to_root": 9888,
+   "backtrack": 9899,
+   "bool_propagations": 4587,
+   "integer_propagations": 26625
+  },
+  {
+   "worker": "pseudo_costs",
+   "bools": 4708,
+   "conflicts": 9170,
+   "branches": 151228,
+   "restarts": 2,
+   "backtrack_to_root": 78134,
+   "backtrack": 98026,
+   "bool_propagations": 1598134,
+   "integer_propagations": 6195746
+  },
+  {
+   "worker": "quick_restart",
+   "bools": 4708,
+   "conflicts": 674,
+   "branches": 5223377,
+   "restarts": 59,
+   "backtrack_to_root": 2600597,
+   "backtrack": 2944182,
+   "bool_propagations": 5718185,
+   "integer_propagations": 31550130
+  },
+  {
+   "worker": "quick_restart_no_lp",
+   "bools": 4708,
+   "conflicts": 106653,
+   "branches": 12016683,
+   "restarts": 8696,
+   "backtrack_to_root": 738284,
+   "backtrack": 936204,
+   "bool_propagations": 38736851,
+   "integer_propagations": 88646006
+  },
+  {
+   "worker": "reduced_costs",
+   "bools": 4708,
+   "conflicts": 6744,
+   "branches": 82916,
+   "restarts": 1,
+   "backtrack_to_root": 43263,
+   "backtrack": 55337,
+   "bool_propagations": 1069082,
+   "integer_propagations": 4291377
+  }
+ ],
+ "totals": {
+  "bools": 57154,
+  "conflicts": 849902,
+  "branches": 34072779,
+  "restarts": 12846,
+  "backtrack_to_root": 7958612,
+  "backtrack": 9784366,
+  "bool_propagations": 481410690,
+  "integer_propagations": 409689341
+ }
+}

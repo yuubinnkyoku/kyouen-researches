@@ -1,0 +1,62 @@
+{
+ "geometry_from_symplectic_form": true,
+ "generators": 5,
+ "generators_symplectic_verified": true,
+ "group_order": 138297600,
+ "orbit_lines": 400,
+ "orbit_ordered_intersecting_pairs": 22400,
+ "ordered_intersecting_pairs_total": 22400,
+ "stab_order_line0": 345744,
+ "stab_order_line0_line1_K1": 6174,
+ "stab_order_line0_line1_line13_K2": 126,
+ "stab_order_line0_line1_line13_line19": 3,
+ "C1_size": 49,
+ "C1_equals_K1_orbit_13": true,
+ "C2_size": 42,
+ "C2_equals_K2_orbit_19": true,
+ "lines_0_1_13_19": {
+  "0": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "1": [
+   0,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63
+  ],
+  "13": [
+   1,
+   13,
+   20,
+   27,
+   34,
+   41,
+   48,
+   55
+  ],
+  "19": [
+   2,
+   355,
+   363,
+   371,
+   372,
+   380,
+   388,
+   396
+  ]
+ },
+ "conclusion": "G is transitive on lines, on ordered intersecting line pairs, and K1/K2 act transitively on the exact candidate sets C1/C2 for the second/third N-crossing lines; hence P0=line0 and N containing 1,13,19 at line0 points 0,1,2 is WLOG for every partial-spread trade with a>=8.",
+ "checked_expected_orders": true,
+ "elapsed_seconds": 138.63
+}

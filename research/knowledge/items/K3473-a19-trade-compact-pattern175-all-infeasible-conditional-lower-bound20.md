@@ -1,6 +1,6 @@
 ---
 id: K3473
-title: "a=19 incidence trade: compact Gamma-degree/class-count pattern CP-SATが35 patterns×5 H8 reps=175/175 INFEASIBLE（≤12.381秒、監査合格）→a19不存在computational・一般下界a≥20 conditional（厳密a≥15不変）。Round21 direct full400-line CP-SATはn2≤3全15件を含む14/55 INFEASIBLEへ前進、残り41 UNKNOWNで独立direct全数確認は未完。partial a20はround21もUNKNOWN open（後続round24 K3483/K3484までにconditional下界はgeneral a≥23・partial a≥23・nonpartial a≥24へ更新）"
+title: "a=19 incidence trade: compact Gamma-degree/class-count pattern CP-SATが35 patterns×5 H8 reps=175/175 INFEASIBLE（≤12.381秒、監査合格）→a19不存在computational・一般下界a≥20 conditional（厳密a≥15不変）。Round21 direct full400-line CP-SATはn2≤3全15件を含む14/55 INFEASIBLEへ前進、残り41 UNKNOWNで独立direct全数確認は未完。partial a20はround21もUNKNOWN open（round25 K3485 capstone: general a≥24・partial a≥24・nonpartial a≥24・minimum trade volume exactly24 conditional computational、strict a≥15不変）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]

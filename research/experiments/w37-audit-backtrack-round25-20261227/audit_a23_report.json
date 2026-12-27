@@ -1,0 +1,52 @@
+{
+ "a23_independent_aggregate": {
+  "rows": 16807,
+  "missing": [],
+  "total_nodes": 16191092792,
+  "leaves_by_k": {
+   "16": 126,
+   "18": 8820,
+   "19": 45360,
+   "20": 215712,
+   "21": 1075788,
+   "22": 3053484
+  },
+  "total_leaves": 4399290,
+  "completionsTried": 4399290,
+  "Dleaves": 67606812,
+  "d0_leaves": 3053484,
+  "exactCoverN_invocations": 70660296,
+  "exactCalls": 0,
+  "exactNodes": 0,
+  "tuples_capped": 0,
+  "found_count": 0,
+  "rows_with_leaves": 16806,
+  "rows_with_klt_a_minus_1_leaves": 16758,
+  "rows_with_Dleaves": 16758,
+  "rows_with_only_k22": 48,
+  "rows_with_no_leaves": 1,
+  "max_nodes_tuple": [
+   2983765,
+   9219
+  ],
+  "min_nodes_tuple": [
+   895789,
+   6320
+  ],
+  "invariant_violations": []
+ },
+ "summary_and_log_match": true,
+ "raw_final_exact": true,
+ "hashes": {
+  "pback_general.cpp": "a47c4581bbea741cb91a3e9e310c3eb6a853ca130f616909aeed49fde43a7eb4",
+  "pback_general.exe": "e78bbcc624d977d7cae939c0d2aae6001ad784e9cdf9b60903666d40375cdfee",
+  "progress_a23.tsv": "ca2316bba15681772c5fefec000f9d2698ee56a7191b8248e5b08c93e0962c0a",
+  "progress_final.tsv": "ac34c4fba7916097e4b35bb00217603c871b3d9d739847115713590c0a1528e9"
+ },
+ "source_diff_only_mode_path_comments": true,
+ "ref_source_equals_tracked_round24": true,
+ "found_inventory": [
+  "control24_progress.tsv.FOUND.json"
+ ],
+ "ok": true
+}

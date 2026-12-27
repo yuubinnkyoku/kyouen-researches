@@ -1,0 +1,407 @@
+{
+ "geometry": {
+  "regenerated_from_F7_symplectic_form": true,
+  "points": 400,
+  "lines": 400,
+  "line_size": 8,
+  "lines_per_point": 8,
+  "equals_tracked_geom_txt": true,
+  "lines_0_1_13_19": {
+   "0": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "1": [
+    0,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+   ],
+   "13": [
+    1,
+    13,
+    20,
+    27,
+    34,
+    41,
+    48,
+    55
+   ],
+   "19": [
+    2,
+    355,
+    363,
+    371,
+    372,
+    380,
+    388,
+    396
+   ]
+  },
+  "intersections_with_line0": {
+   "1": [
+    0
+   ],
+   "13": [
+    1
+   ],
+   "19": [
+    2
+   ]
+  },
+  "pairwise_skew_1_13_19": true,
+  "pencils_through_line0_points": {
+   "0": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "1": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "2": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "3": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+   ],
+   "4": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+   ],
+   "5": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42
+   ],
+   "6": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+   ],
+   "7": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+   ]
+  }
+ },
+ "normalization_tuple_set": {
+  "fixed_crossers_at_points_0_1_2": [
+   1,
+   13,
+   19
+  ],
+  "candidate_choices_per_remaining_point": 7,
+  "tuples": 16807,
+  "every_tuple_checked": true,
+  "all_crossers_pairwise_skew_and_meet_line0_at_0_through_7": true,
+  "mixed_radix_formula_matches_geometry": true,
+  "a24_hint_idx7890_crossers": [
+   1,
+   13,
+   19,
+   25,
+   31,
+   36,
+   43,
+   51
+  ]
+ },
+ "targets": {
+  "a21": {
+   "independent_aggregate": {
+    "rows": 16807,
+    "missing": [],
+    "tuples_completed": 16807,
+    "total_nodes": 14270914021,
+    "leaves_by_k": {
+     "16": 126,
+     "18": 8820,
+     "19": 45360,
+     "20": 215712
+    },
+    "total_leaves": 270018,
+    "completionsTried": 270018,
+    "Dleaves": 2050902,
+    "exactCoverN_invocations": 2266614,
+    "d0_leaves_k_eq_a_minus_1": 215712,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "tuples_capped": 0,
+    "found_count": 0,
+    "rows_with_leaves": 11046,
+    "rows_with_klt_a_minus_1_leaves": 6342,
+    "rows_with_Dleaves": 6342,
+    "max_nodes_tuple": [
+     1854350,
+     9219
+    ],
+    "min_nodes_tuple": [
+     789639,
+     6320
+    ],
+    "invariant_violations": []
+   },
+   "log_vs_abstract": {
+    "threads": 16,
+    "elapsed": 1008.82,
+    "nodes": 14270914021,
+    "tuplesCapped": 0,
+    "leaves_by_k": {
+     "16": 126,
+     "18": 8820,
+     "19": 45360,
+     "20": 215712
+    },
+    "completionsTried": 270018,
+    "Dleaves": 2050902,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "foundCount": 0,
+    "completedTuples": 16807,
+    "start_line": "start mode=a21 TARGET=21 NN=13 ncap=0 lcap=0 ecap=0 start=0 end=16807"
+   },
+   "summary_matches_independent_aggregate": true,
+   "raw_equals_final": true,
+   "raw_sha256": "519c977f0848f4054c04e6027229306d318111dbdac498d8c6566cdc43e9a787",
+   "final_sha256": "7acc56b6f126ba4413196c673280e9e6f60c6dc393703fe47464d1df118689e2",
+   "summary_raw_sha_matches": true,
+   "summary_final_sha_matches": true
+  },
+  "a22": {
+   "independent_aggregate": {
+    "rows": 16807,
+    "missing": [],
+    "tuples_completed": 16807,
+    "total_nodes": 15270782727,
+    "leaves_by_k": {
+     "16": 126,
+     "18": 8820,
+     "19": 45360,
+     "20": 215712,
+     "21": 1075788
+    },
+    "total_leaves": 1345806,
+    "completionsTried": 1345806,
+    "Dleaves": 14218344,
+    "exactCoverN_invocations": 15294132,
+    "d0_leaves_k_eq_a_minus_1": 1075788,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "tuples_capped": 0,
+    "found_count": 0,
+    "rows_with_leaves": 16758,
+    "rows_with_klt_a_minus_1_leaves": 11046,
+    "rows_with_Dleaves": 11046,
+    "max_nodes_tuple": [
+     2321980,
+     9219
+    ],
+    "min_nodes_tuple": [
+     844862,
+     6320
+    ],
+    "invariant_violations": []
+   },
+   "log_vs_abstract": {
+    "threads": 16,
+    "elapsed": 892.773,
+    "nodes": 15270782727,
+    "tuplesCapped": 0,
+    "leaves_by_k": {
+     "16": 126,
+     "18": 8820,
+     "19": 45360,
+     "20": 215712,
+     "21": 1075788
+    },
+    "completionsTried": 1345806,
+    "Dleaves": 14218344,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "foundCount": 0,
+    "completedTuples": 16807,
+    "start_line": "start mode=a22 TARGET=22 NN=14 ncap=0 lcap=0 ecap=0 start=0 end=16807"
+   },
+   "summary_matches_independent_aggregate": true,
+   "raw_equals_final": true,
+   "raw_sha256": "a91c54b8f79ac29390704bd258e0d7033cd70edb3d8828fc84e289561829f147",
+   "final_sha256": "ce74adc26df6b5a7bfda32beab77c63a6ff02a1aa331278b3774b536c1664736",
+   "summary_raw_sha_matches": true,
+   "summary_final_sha_matches": true
+  }
+ },
+ "combined_summary_consistent_with_independent_aggregates": true,
+ "artifact_hashes": {
+  "files_checked": 21,
+  "mismatches": {}
+ },
+ "headline_sha256_all_match": true,
+ "tracked_audit_report_sha_matches_combined_summary": true,
+ "a24_positive_control": {
+  "found_inventory": [
+   "control24_progress.tsv.FOUND.json"
+  ],
+  "certificate_independently_verified": true,
+  "sizes": [
+   24,
+   24
+  ],
+  "incidence_hist": {
+   "0": 208,
+   "1": 192
+  },
+  "pairwise_skew_P_N_and_cross": true,
+  "crossers_points": [
+   [
+    1,
+    0
+   ],
+   [
+    13,
+    1
+   ],
+   [
+    19,
+    2
+   ],
+   [
+    25,
+    3
+   ],
+   [
+    31,
+    4
+   ],
+   [
+    36,
+    5
+   ],
+   [
+    43,
+    6
+   ],
+   [
+    51,
+    7
+   ]
+  ],
+  "P_contains_line0": true,
+  "counts": {
+   "nodes": 45617,
+   "leaves": {
+    "20": 4,
+    "21": 14,
+    "22": 47,
+    "23": 75
+   },
+   "tried": 140,
+   "Dleaves": 8593,
+   "exactCalls": 1,
+   "exactNodes": 16,
+   "found": 1
+  }
+ },
+ "determinism_single_vs_multithread_rows": {
+  "a21": {
+   "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    7890
+   ],
+   "mismatches": []
+  },
+  "a22": {
+   "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    7890
+   ],
+   "mismatches": []
+  }
+ },
+ "cross_target_structure": {
+  "a21_adds_k20_over_a20_leaf_distribution": 215712,
+  "a22_preserves_k16_through_k20_and_adds_k21": 1075788,
+  "a21_rows_with_Dleaves": 6342,
+  "a21_rows_with_leaves": 11046,
+  "a22_rows_with_Dleaves": 11046,
+  "a22_rows_with_leaves": 16758
+ },
+ "round23_a20_tracked_certificate_recount": {
+  "16": 126,
+  "18": 8820,
+  "19": 45360
+ },
+ "ok": true
+}
