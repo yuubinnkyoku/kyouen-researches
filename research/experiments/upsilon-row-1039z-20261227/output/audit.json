@@ -1,0 +1,111 @@
+{
+  "kit": "upsilon-row-1039z-20261227",
+  "engine": "K3513-pinned (sha256 865b2f71...)",
+  "batteries": {
+    "S1_census_t6_16": {
+      "checked": 171,
+      "bad": 0,
+      "expected_checked": 171,
+      "expected_bad": 0
+    },
+    "S2_spots_t17_25": [
+      {
+        "t": 17,
+        "checked": 55,
+        "bad": 0
+      },
+      {
+        "t": 18,
+        "checked": 66,
+        "bad": 0
+      },
+      {
+        "t": 19,
+        "checked": 88,
+        "bad": 0
+      },
+      {
+        "t": 20,
+        "checked": 105,
+        "bad": 0
+      },
+      {
+        "t": 21,
+        "checked": 137,
+        "bad": 0
+      },
+      {
+        "t": 22,
+        "checked": 165,
+        "bad": 0
+      },
+      {
+        "t": 23,
+        "checked": 209,
+        "bad": 0
+      },
+      {
+        "t": 24,
+        "checked": 253,
+        "bad": 0
+      },
+      {
+        "t": 25,
+        "checked": 319,
+        "bad": 0
+      }
+    ],
+    "S3_tamper_t6_14": {
+      "S_plus2": {
+        "checked": 96,
+        "flagged": 87
+      },
+      "E_plus2": {
+        "checked": 96,
+        "flagged": 58
+      },
+      "value_swap": {
+        "checked": 96,
+        "flagged": 87
+      },
+      "S_minus2": {
+        "checked": 96,
+        "flagged": 96
+      }
+    },
+    "S4_exception": {
+      "diffs": [
+        {
+          "R": 8,
+          "a": 1,
+          "b": 0,
+          "inBlock": true
+        },
+        {
+          "R": 10,
+          "a": 1,
+          "b": 0,
+          "inBlock": true
+        },
+        {
+          "R": 11,
+          "a": 2,
+          "b": 1,
+          "inBlock": false
+        }
+      ],
+      "S": 8,
+      "E": 10,
+      "Rm": 12
+    },
+    "S5_whitelist_load_bearing": {
+      "flagged": 1
+    },
+    "S6_js_rows_dumped": {
+      "rows": 58
+    }
+  },
+  "pass": true,
+  "total_families_checked": 1568,
+  "summary": "UPSILON-ROW LAW: ones=1 has-1, row t-4 = (t-1,1) row outside even block [p(t+m2'), t+z]; inside block Z=t%2, Y1=(t+1)%2; sole exception (2,2,2,1)@t=7 with one extra point R=t+z+1 (2 vs 1). 1568 families verified, 0 violations."
+}
