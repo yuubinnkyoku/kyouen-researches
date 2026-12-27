@@ -279,3 +279,12 @@
   PASS 0 FAIL). Runner r8 maxpar 2 relaunched 21:27:39Z;
   939307 + 940025 cold re-measurement in flight. Published
   tally stays 27/62, 27 LOSS(2), WIN 0.
+- 21:31:27Z 939307 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 1,634,971 4/4 result=2, third A/B
+  pair-identical 1,853,087 / ttHits 1,084,640 / ttOv 730
+  clean result=2 - gate/third verdict concordant; legal
+  99=99 PASS). Cross-reset reproducibility: identical
+  node-for-node to the pre-reset r7 measurement lost in the
+  8th wave (same gate nodes, third nodes, ttHits, ttOv,
+  legal). 28/62 done, 28 LOSS(2), WIN 0; fixed audit 28/28
+  PASS 0 FAIL. 940025 + 804486 in flight (runner r8).
