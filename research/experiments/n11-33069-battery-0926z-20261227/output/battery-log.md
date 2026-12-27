@@ -260,3 +260,9 @@
   3,275,876 clean result=2 - gate/third verdict concordant;
   legal 110=110 PASS). 26/62 done, 26 LOSS(2), WIN 0; fixed
   audit 26/26 PASS 0 FAIL. 938612 in flight (runner r7).
+- 21:08:35Z 938612 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,137,872 4/4 result=2, third A/B
+  pair-identical 7,310,380 / ttHits 3,854,433 / ttOv
+  3,117,009 clean result=2 - gate/third verdict concordant;
+  legal 114=114 PASS). 27/62 done, 27 LOSS(2), WIN 0; fixed
+  audit 27/27 PASS 0 FAIL. Next pair launching (runner r7).
