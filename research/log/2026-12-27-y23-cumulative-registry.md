@@ -34,3 +34,9 @@
 
 - `verify_y23_cumulative_registry.js`: 単一ファイル検証器（全ゲート・7レンジ×REPEATS=2・ピン照合・exit 1）。
 - `output/audit-cumulative-registry.json`: 実測値・レンジ別表・集計・共有タイプ計測。
+
+## 6. 修正後追試（0045z、同一実行内）
+
+- **pin audit**: 検証器16ゲートの全数値ピンを監査JSONと機械全照合（構造定数は除外）。不一致0。アンカーopts順序の転写誤り以外に同種の誤りは残っていないことを確認。
+- **軽量ゲート全件の独立再実行**（修正後検証器から出版ライブラリを逐語抽出）: MT known-answer seed0/seed1 とも true、small-region 24,705点 bad 0、C4tアンカー3点 anchorBad 0、C7 verbatim 200,000点 idBad 0 confBad 0 newTypes 8,968、C8 tail 708列×3=2,124点 tailBad 0。すべて出版ピンと一致。
+- 重いゲート（7レンジ×REPEATS=2のレジストリ掃引・フィンガープリント）はアンカーoptsピンの修正の影響を受けず（effCodeはoptsをソート、レジストリ入力は不変）、本log前段の実測（byte-identical・全ピン一致）がそのまま有効。
