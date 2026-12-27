@@ -75,3 +75,15 @@ publication, adoption-pending scratch.
   build_verdict -> fixed audit -> closure docs.
 - Env reset: rebuild kit from main (this stake + published per-key
   raws), k18cal START, fixed audit, runner resume.
+
+## Closure (0215z, 2026-12-27): STOP_AT_WIN terminal 7/62
+
+- 773819 WIN(1) @15M two-impl (STOP_FIRST_WIN 04:03:19Z,
+  dual-service {24707, 26776}); 6 LOSS(2) keys: 772286, 773011,
+  773473, 494266, 562235, 773822. 55 keys unmeasured.
+- k18cal END PASS 04:11:46Z; merge_raw 28 gate / 14 third rows;
+  build_verdict 7 rows 0 mismatch (CSV CRLF md5 33bcea32...);
+  fixed audit 6 PASS + 1 known-limit FAIL (WIN rows disclosed).
+- Epistemic state: STOP_AT_WIN terminal partial sweep. 11x11
+  empty board **UNKNOWN** (unchanged); verdicts NOT consumed; all
+  rows adoption-pending scratch.

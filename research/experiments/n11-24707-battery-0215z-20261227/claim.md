@@ -32,3 +32,29 @@ claim (0215z): class-24707 battery - u62-band viable_rank 190 =
   publish on this kit triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0215z, 2026-12-27): STOP_AT_WIN terminal 7/62
+
+- STOP_FIRST_WIN 773819 WIN(1) @15M two-impl at 04:03:19Z (gate
+  pp1-pp4 node-exact 4,176,049 4/4 result=1, third A/B
+  pair-identical 4,835,900, legal 88, dual-service {24707, 26776})
+  - the battery's first WIN child, 5th key measured.
+- In-flight completions after the stop marker: 562235 LOSS(2)
+  (gate 4/4 node-exact 6,949,632, third A/B pair-identical
+  8,182,984, dual-service {17044}), 773822 LOSS(2) (gate 4/4
+  node-exact 9,170,630, third A/B pair-identical 11,155,302,
+  dual-service {26779}).
+- Terminal state: 7/62 measured - 1 WIN(1) + 6 LOSS(2); 55 keys
+  unmeasured (STOP_AT_WIN terminal partial sweep, not a full-LOSS
+  closure). ck1 0fd77e71, ck2 8c70ce0a, ck3 0566d2d2 (+ stop
+  marker), ck4 d15e90de.
+- k18cal END PASS 04:11:46Z (gate 2,794,769 node-exact, third
+  3,206,199/ttOv 66,792 clean; 2 brackets: 0215z START, 0215z
+  END). merge_raw 28 gate / 14 third rows, build_verdict 7 rows 0
+  mismatch (costchild-verdict-24707.csv CRLF md5
+  33bcea326987faff1b91e64c5e930c59), fixed audit 6 PASS + 1
+  known-limit FAIL (773819 WIN rows, manually verified and
+  disclosed per the 145020/436506/529355/556378 precedent).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
