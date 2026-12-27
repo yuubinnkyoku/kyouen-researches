@@ -1,0 +1,99 @@
+claim (1345z): class-34070 battery - u62-band viable_rank 207 =
+34070@62 from-scratch battery.
+
+- Queue state at stake: rank 207 = 34070@62 per
+  queue-prestage-r190-211.csv (2045z citation-xcheck kit; 62
+  unknown, serves_closure {14846 29762 34070 34885 34922},
+  dual_service_keys 4, dual_with_claimed 3). Rank 190 = 24707
+  CLOSED (0215z, terminal 7/62, WIN child 773819); 191 = 26226
+  CLOSED (0305z, 8f4b65a3, WIN child 561426); 192 = 26881
+  CLOSED (0305z, 2e456c48, WIN child 556254); 194 = 26781 in
+  flight by the 1130z takeover lane (ck16 32/62 at 13:17:04Z,
+  runner r7); 196 = 29204 CLOSED (0305z, 971f4b93, WIN child
+  495269); 197 = 29762 in flight by the 1104z lane (re-stake
+  d95194d2/4d8197fd, 16/62, runner r6); 198 = 29951 CLOSED
+  (0600z, closure 1fbccee6 + supp-60 addendum 2f879817,
+  STOP_AT_WIN terminal 3/62, WIN child 892850); 200 = 30316
+  CLOSED (0600z, closure b25f841f, STOP_AT_WIN terminal 3/62,
+  WIN children 900125/896783); 201 = 30541 in flight by the
+  1130z recovery lane (ck7 16/62 at 13:12:01Z, runner r3);
+  204 = 32518 in flight by the 1245z takeover lane (ck2 4/62
+  at 13:39:18Z); 205 = 33069 in flight by the 1104z lane
+  (ck11 18/62 at 13:00:27Z, runner r3); 206 = 33779 in flight
+  by the 1245z lane (ck4 10/62 at 13:39:04Z, runner r1);
+  ranks 193/195/199/202/203 NOT staked - citation-closable
+  (26779 via 816226, 29201 via 547154, 30158 via 529373,
+  30613 via 556418, 31765 via 901588+923944, left for
+  chain-owner citation adjudication per the 2045z
+  consume-the-registry recommendation); ranks 208-211
+  (34812/34848/34839/34849) unclaimed. No 34070 claim,
+  experiment directory or battery commit existed at the
+  pre-push re-check (code search "34070" 1 hit = the 2045z
+  prestage keys file; commit search 0 stake hits).
+- Keys: 62 keys from the 2045z prestage keys-34070.txt (sha256
+  aec2d42413090f6adb51525b7d79428f8cb891ad51c0bfcc771135c98ba
+  ead23, the prestage pin, verified on fetch byte-exact),
+  legal mean 105.484 (min 94 max 113), 0 dup s5_index, 0 dup
+  key, 0 winchild (registry cross-check: 0 hits vs the 0900z
+  published-winchild-registry.csv 80 unique WIN kids, vs the
+  post-registry closure WIN kids 532507/562542/556418/562551/
+  529355/556378/556254/561426/495269/773819/892850/900125/
+  896783, and vs the 15666/16562 closure verdict CSVs (WIN
+  kids 529355/529373/546740/554782): 0 hits; queue row
+  certifies 0 winchild).
+- Serves-closure {14846 29762 34070 34885 34922}:
+  dual_service_keys 4 per the queue row. Dual key identities
+  CONFIRMED at stake via children-u62.csv (the 0900z
+  measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef fetched byte-exact;
+  exactly 4 rows serve 34070, matching dual_service_keys 4):
+  955799 serves {34070, 34922} (keyset priority 1), 956119
+  serves {34070, 34885} (priority 2), 887633 serves {29762,
+  34070} (priority 3), 496085 serves {14846, 34070} (priority
+  4) - the first four keys of this keyset, so the runner's
+  first waves measure all four dual keys.
+- Prior-measurement disclosure (cross-kit sweep, all four
+  partner kits checked): 955799 LOSS(2) @15M in
+  costchild-verdict-34922.csv (verdict 2, nodes 3,011,380,
+  third verdict 2, third nodes 3,507,777, cap 15M, pair
+  identical; 34922 battery 2015z 2026-12-20); 887633 LOSS(2)
+  @15M standard clean in the 29762 kit raws on main (gate
+  pp1-pp4 node-exact 9,929,574 4/4 result=2, third A/B
+  pair-identical 11,895,197 / ttHits 5,903,179 clean, legal
+  98, done marker 04:59:10Z; 29762 battery in flight 16/62 by
+  the 1104z lane); 496085 LOSS(2) @15M standard clean in the
+  14846 kit raws on main (gate pp1-pp4 node-exact 4,059,173
+  4/4 result=2, third A/B pair-identical 4,759,850 / ttHits
+  2,520,140 clean, legal 102, done marker 14:11:17Z; 14846
+  battery 1110z 2026-12-26); 956119 present in the 34885 kit
+  keyset (2015z 2026-12-21, u59 band) but absent from its
+  published raws (kit stalled at 29 raw files) - cold start.
+  All prior rows are LOSS; no prior WIN row exists on this
+  keyset. The cold re-measurements of 955799/887633/496085
+  create same-engine cross-kit reproducibility records
+  (562112/562139 same-engine precedent; 820235/532507
+  cross-kit node-exact precedent; 937848 cross-kit node-exact
+  record 2026-12-27).
+- Kit: sed 33779 -> 34070 from the published 33779 kit state
+  at HEAD (0 natural 34070 tokens in the 33779 script/keys
+  originals - the only natural 34070 mention is claim.md line
+  28, which is rewritten fresh for this kit; inverse
+  roundtrip 9/9 byte-exact, engine pins unchanged: jsreplay
+  845856175d... / third_impl 08ea958ff59c... / k18.csv
+  ece228430fce...; the 33779 kit is a verified sed descendant
+  of the 30541 kit, lineage 26226 -> 26781 -> 29951 -> 30316
+  -> 30541 -> 33779 -> 34070).
+- k18cal START PASS on this sandbox host 13:52:55Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes, third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean);
+  fixed audit 0/0 PASS 0 FAIL (root-level copy invocation,
+  disclosed in the battery log); runner per
+  parallel_slice_34070.sh (maxpar 2, done-marker skip,
+  STOP_AT_WIN, budget 100000s, setsid detached).
+- 34070 measurement owned by this sandbox lane (1345z
+  lineage, long-term lane); parallel instances should not
+  duplicate; a foreign publish on this kit triggers yield
+  per the first-claim precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
