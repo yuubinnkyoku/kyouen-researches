@@ -236,3 +236,9 @@
   legal 110=110 PASS). 22/62 done, 22 LOSS(2), WIN 0; fixed
   audit 22/22 PASS 0 FAIL. 863765 + 935392 in flight
   (runner r7).
+- 20:41:40Z 863765 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 1,771,616 4/4 result=2, third A/B
+  pair-identical 2,013,605 / ttHits 1,166,339 / ttOv 1,322
+  clean result=2 - gate/third verdict concordant; legal
+  106=106 PASS). 23/62 done, 23 LOSS(2), WIN 0; fixed audit
+  23/23 PASS 0 FAIL. 935392 + 936178 in flight (runner r7).
