@@ -59,3 +59,14 @@
   for 17103 from this key. All 5 dual-service keys done, all
   LOSS(2); 5/62 done, 5 LOSS(2), WIN 0; fixed audit 5/5 PASS
   0 FAIL; 947761 + 948524 in flight.
+- 13:14:31Z KEY_DONE 948524: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,762,544 4/4 result=2; third A/B
+  pair-identical 4,328,825 clean; legal 108=108. Non-dual.
+- 13:22:28Z KEY_DONE 846601: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,755,822 4/4 result=2; third A/B
+  pair-identical 5,548,120 clean; legal 112=112. Non-dual.
+- 13:26:58Z KEY_DONE 947761: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 11,433,849 4/4 result=2; third A/B
+  pair-identical 13,532,311 clean; legal 112=112. Non-dual
+  (heaviest key so far). 8/62 done, 8 LOSS(2), WIN 0; fixed
+  audit 8/8 PASS 0 FAIL; 429142 + 849486 in flight.
