@@ -86,3 +86,11 @@
   r4, disclosed); fixed audit 8/8 PASS 0 FAIL. In-flight 555813
   + 822618 resume-safe cold. Runner r3 next (maxpar 2,
   STOP_AT_WIN, budget 100000s, setsid detached).
+- 19:39:58Z KEY_DONE 822618 (r3): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,619,172 4/4 result=2; third A/B
+  pair-identical 6,699,981 / ttHits 3,550,303 clean; legal
+  113=113. Non-dual. Cold re-measure of the r2-death in-flight
+  key (no done marker at takeover); LOSS => no witness.
+  9/62 done, 9 LOSS(2), WIN 0; fixed audit 9/9 PASS 0 FAIL;
+  555813 (30M battery, b-phase in progress) + 875788 in
+  flight (runner r3, 1907z takeover lane).
