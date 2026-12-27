@@ -25,3 +25,22 @@
 - 12:52:39Z k18cal START PASS (gate pp1/pp2 node-exact
   2,794,769 result=2 both passes; third 3,206,199 / ttHits
   1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 12:58:25Z KEY_DONE 947012 (keyset priority 1, dual {33301,
+  33779}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,166,309 4/4 result=2 (budget-exact); third A/B
+  pair-identical 3,666,986 / ttHits 2,033,033 / ttOv 177,586
+  clean; legal 94=94. Cross-kit record vs the 33301 battery
+  (1915z kit ck5 bc71146d): LOSS(2) two-impl @15M reproduced.
+- 13:00:19Z KEY_DONE 951661 (priority 2, dual {33576, 33779}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  4,866,521 4/4 result=2; third A/B pair-identical 5,702,138 /
+  ttHits 3,055,764 clean; legal 98=98. Cross-kit NODE-EXACT
+  reproduction of costchild-verdict-33576.csv (gate 4,866,521 /
+  third 5,702,138) - 820235/532507 precedent.
+- 13:01:02Z KEY_DONE 891144 (priority 3, dual {29892, 33779}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  2,437,629 4/4 result=2; third A/B pair-identical 2,797,416 /
+  ttHits 1,576,006 clean; legal 90=90. Cross-kit NODE-EXACT
+  reproduction of costchild-verdict-29892.csv (gate 2,437,629 /
+  third 2,797,416). 3/62 done, 3 LOSS(2), WIN 0; fixed audit
+  3/3 PASS 0 FAIL; 562655 + 505222 in flight (both dual).
