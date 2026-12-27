@@ -248,3 +248,8 @@
 - 29/62 done, 29 LOSS(2), WIN 0; fixed audit 29/29 PASS 0
   FAIL; runner r6 continues (954095 + 954068 in flight),
   STOP_AT_WIN active.
+- 23:14:53Z KEY_DONE 954095 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,104,295 4/4 result=2; third A/B
+  pair-identical 8,280,738 clean; legal 101=101. Non-dual key.
+- 30/62 done, 30 LOSS(2), WIN 0; runner r6 continues (954068 +
+  576537 in flight), STOP_AT_WIN active.
