@@ -182,3 +182,13 @@
   in-flight key (r4 death, no done marker); LOSS => no witness.
   17/62 done, 17 LOSS(2), WIN 0; fixed audit 17/17 PASS 0 FAIL;
   927110 + 936432 in flight (runner r5, 1907z recovery lane).
+- 20:52:26Z KEY_DONE 927110 (r5): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 2,765,300 4/4 result=2; third A/B
+  pair-identical 3,147,363 / ttHits 1,811,201 clean; legal
+  109=109. Non-dual. 18/62 done, 18 LOSS(2), WIN 0.
+- 20:57:09Z KEY_DONE 936432 (r5): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,816,384 4/4 result=2; third A/B
+  pair-identical 4,450,332 / ttHits 2,391,648 clean; legal
+  102=102. Non-dual. 19/62 done, 19 LOSS(2), WIN 0; fixed
+  audit 19/19 PASS 0 FAIL; 935558 + 934658 in flight (runner
+  r5, 1907z recovery lane).

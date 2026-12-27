@@ -194,3 +194,41 @@
   evidence loss). 17/62 done, 16 LOSS(2) + 1 INDET-at-30M,
   WIN 0; fixed audit 17/17 PASS 0 FAIL. 792865 in flight
   (runner r4).
+- 20:54:33Z 947460 SUPP60 ADDENDUM: third A60/B60 @60M
+  pair-identical result=2 (LOSS) clean - nodes 44,721,403 /
+  ttHits 21,407,454 / ttOv 40,527,099, wall 651.63/637.03s
+  (sequential A-then-B, 0600z same-file clobber lesson
+  applied). The kit's only INDET-at-30M key now has a
+  third-side LOSS(2) resolution @60M. Gate side remains
+  INDET-at-30M (b1-b4 budget-exact 30,000,000 x4 result=0);
+  per the 323428 precedent the verdict CSV row stays
+  INDET-at-30M until a gate 60M battery resolves - a gate
+  60M battery (c1-c4 tags, audit-safe: not b*/pp* so the
+  fixed audit's row counts are unaffected) is launched this
+  session. NOT a two-impl verdict yet; adoption-pending
+  scratch; WIN/LOSS adjudication remains the chain owner's
+  exclusive right.
+- 20:57:54Z 792865 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,243,930 4/4 result=2, third A/B
+  pair-identical 6,202,221 / ttHits 3,252,281 / ttOv
+  2,020,112 clean result=2 - gate/third verdict concordant;
+  legal 107=107 PASS). The 1630z r3 in-flight key cold
+  re-measured by r4 (no raws were on main). 18/62 done,
+  17 LOSS(2) + 1 INDET-at-30M (947460: third-side LOSS(2)
+  @60M resolved by the supp60 addendum 4f1ae2d9, gate 60M
+  battery c1-c4 in flight), WIN 0; fixed audit 18/18 PASS
+  0 FAIL. 936578 in flight (runner r4).
+- ~21:08-21:11Z ENV RESET (8th wave) recovery: container
+  re-provisioning killed runner r4 mid-flight (936578 partial,
+  no raws) and the gate60 battery for 947460 (c1 @60M ~15 min
+  in, lost; the 8 stale c1-c4 header lines from the first
+  ENOENT launch were truncated locally pre-reset and never
+  published - main gate-947460.txt is clean, 8 replay rows
+  pp1-pp4 @15M + b1-b4 @30M). Kit rebuilt from main: 12 core
+  files + 18 keys x 4 raws bridged (length-verified 84/84,
+  engine pins verified, fixed audit 18/18 PASS 0 FAIL;
+  third-947460.txt includes the published supp60 A60/B60 @60M
+  rows). Runner r5 maxpar 1 relaunched 21:27:39Z (936578 cold
+  re-measurement in flight) + gate60 battery restarted
+  (c1-c4 @60M, skip-grep resume, 21:27:39Z). Published tally
+  stays 18/62, 17 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.

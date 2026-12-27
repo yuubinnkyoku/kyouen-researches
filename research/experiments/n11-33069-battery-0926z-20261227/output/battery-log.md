@@ -242,3 +242,49 @@
   clean result=2 - gate/third verdict concordant; legal
   106=106 PASS). 23/62 done, 23 LOSS(2), WIN 0; fixed audit
   23/23 PASS 0 FAIL. 935392 + 936178 in flight (runner r7).
+- 20:53:30Z 936178 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,105,646 4/4 result=2, third A/B
+  pair-identical 5,924,087 / ttHits 3,153,445 / ttOv
+  1,752,446 clean result=2 - gate/third verdict concordant;
+  legal 105=105 PASS). 24/62 LOSS(2), WIN 0.
+- 20:55:06Z 935392 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,113,697 4/4 result=2, third A/B
+  pair-identical 8,447,624 / ttHits 4,343,397 / ttOv
+  4,253,367 clean result=2 - gate/third verdict concordant;
+  legal 115=115 PASS). 25/62 done, 25 LOSS(2), WIN 0; fixed
+  audit 25/25 PASS 0 FAIL. 937078 + 938612 in flight
+  (runner r7).
+- 21:06:32Z 937078 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,309,182 4/4 result=2, third A/B
+  pair-identical 7,469,467 / ttHits 3,970,165 / ttOv
+  3,275,876 clean result=2 - gate/third verdict concordant;
+  legal 110=110 PASS). 26/62 done, 26 LOSS(2), WIN 0; fixed
+  audit 26/26 PASS 0 FAIL. 938612 in flight (runner r7).
+- 21:08:35Z 938612 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,137,872 4/4 result=2, third A/B
+  pair-identical 7,310,380 / ttHits 3,854,433 / ttOv
+  3,117,009 clean result=2 - gate/third verdict concordant;
+  legal 114=114 PASS). 27/62 done, 27 LOSS(2), WIN 0; fixed
+  audit 27/27 PASS 0 FAIL. Next pair launching (runner r7).
+- ~21:08-21:11Z ENV RESET (8th wave) recovery: the sandbox
+  container was re-provisioned (boot 21:07:47Z; tool switch
+  ~21:11Z) and killed runner r7 mid-flight. Lost unpublished:
+  939307 (fully measured LOSS(2) @15M standard clean pre-reset
+  at 21:10:16Z - gate 1,634,971 4/4 result=2, third 1,853,087
+  / ttHits 1,084,640 / ttOv 730 pair-identical, legal 99=99 -
+  raws lost before the ck18 push), 940025 + 804486 (partial,
+  no raws). Kit rebuilt from main: 12 core files + 27 keys x 4
+  raws bridged (length-verified 120/120, engine pins sha256
+  845856175d.../08ea958ff59c... verified, fixed audit 27/27
+  PASS 0 FAIL). Runner r8 maxpar 2 relaunched 21:27:39Z;
+  939307 + 940025 cold re-measurement in flight. Published
+  tally stays 27/62, 27 LOSS(2), WIN 0.
+- 21:31:27Z 939307 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 1,634,971 4/4 result=2, third A/B
+  pair-identical 1,853,087 / ttHits 1,084,640 / ttOv 730
+  clean result=2 - gate/third verdict concordant; legal
+  99=99 PASS). Cross-reset reproducibility: identical
+  node-for-node to the pre-reset r7 measurement lost in the
+  8th wave (same gate nodes, third nodes, ttHits, ttOv,
+  legal). 28/62 done, 28 LOSS(2), WIN 0; fixed audit 28/28
+  PASS 0 FAIL. 940025 + 804486 in flight (runner r8).
