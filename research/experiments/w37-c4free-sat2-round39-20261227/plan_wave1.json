@@ -1,0 +1,14 @@
+[
+ {"tag":"w1_v0_cad195","solver":"cadical195","cnf":"cnf_v0.cnf","seed":1,"phase":"default"},
+ {"tag":"w1_v1_cad195","solver":"cadical195","cnf":"cnf_v1_anchor6.cnf","seed":2,"phase":"default"},
+ {"tag":"w1_v2_cad300","solver":"cadical300","cnf":"cnf_v2_deg.cnf","seed":3,"phase":"default"},
+ {"tag":"w1_v3_cad195","solver":"cadical195","cnf":"cnf_v3_anchor6_deg.cnf","seed":4,"phase":"default"},
+ {"tag":"w1_v3_cad195_rand","solver":"cadical195","cnf":"cnf_v3_anchor6_deg.cnf","seed":14,"phase":"rand1"},
+ {"tag":"w1_v4_cad195","solver":"cadical195","cnf":"cnf_v4_anchor6_global95_deg.cnf","seed":5,"phase":"default"},
+ {"tag":"w1_v3_cad300","solver":"cadical300","cnf":"cnf_v3_anchor6_deg.cnf","seed":6,"phase":"default"},
+ {"tag":"w1_v4_cad300","solver":"cadical300","cnf":"cnf_v4_anchor6_global95_deg.cnf","seed":7,"phase":"default"},
+ {"tag":"w1_v3_merge_rand","solver":"mergesat3","cnf":"cnf_v3_anchor6_deg.cnf","seed":8,"phase":"rand2"},
+ {"tag":"w1_v4_merge","solver":"mergesat3","cnf":"cnf_v4_anchor6_global95_deg.cnf","seed":9,"phase":"default"},
+ {"tag":"w1_v3_glucose_rand","solver":"glucose42","cnf":"cnf_v3_anchor6_deg.cnf","seed":10,"phase":"rand3"},
+ {"tag":"w1_v4_maplechrono","solver":"maplechrono","cnf":"cnf_v4_anchor6_global95_deg.cnf","seed":11,"phase":"default"}
+]

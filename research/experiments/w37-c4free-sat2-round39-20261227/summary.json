@@ -1,0 +1,282 @@
+{
+ "task": "task-188",
+ "worker": "c4free-sat2-39",
+ "outcome": "UNSAT_ANCHORED_C5_HARDENED",
+ "anchored_c5": {
+  "cyclic_order": [
+   0,
+   7,
+   301,
+   58,
+   8
+  ],
+  "sorted": [
+   0,
+   7,
+   8,
+   58,
+   301
+  ]
+ },
+ "anchor_stats": {
+  "forced_true": [
+   0,
+   7,
+   8,
+   58,
+   301
+  ],
+  "forced_false_count": 55,
+  "unknown_count": 340,
+  "up_rounds": 2,
+  "residual_c4_by_len": {
+   "sat_only_false": 437040,
+   "3": 12570,
+   "2": 695,
+   "4": 509445
+  },
+  "unknown_groups_by_adjacent_anchors": {
+   "0": 31,
+   "2": 31,
+   "3": 31,
+   "": 185,
+   "1": 31,
+   "4": 31
+  }
+ },
+ "variants": {
+  "v0": {
+   "nv": 340,
+   "nclauses": 539035,
+   "bytes": 11042415,
+   "sha256": "96779953880db1d57a5327d69ecb037ea30fcea5bfe391376c9fdd4fce688caf",
+   "build_s": 2.12
+  },
+  "v1_anchor6": {
+   "anchor6": true,
+   "name": "v1_anchor6",
+   "nv": 890,
+   "nclauses": 540540,
+   "bytes": 11062911,
+   "sha256": "f7b719923e48a5d3504189c2973745d7b457cb9c2f8a851fdfde3e59a8bbcad3",
+   "build_s": 13.44
+  },
+  "v2_deg": {
+   "degree": true,
+   "name": "v2_deg",
+   "nv": 63635,
+   "nclauses": 727950,
+   "bytes": 14507303,
+   "sha256": "1d4820d2dfedcfa0a5a32ca544e7e197d98ad3f72d6272a7155e71f944ffb2ff",
+   "build_s": 14.63
+  },
+  "v3_anchor6_deg": {
+   "anchor6": true,
+   "degree": true,
+   "name": "v3_anchor6_deg",
+   "nv": 64185,
+   "nclauses": 729455,
+   "bytes": 14535616,
+   "sha256": "ff655caa5babfc0beb63f4e1985855b3b3fa5db647d278a9a54decf3322fb928",
+   "build_s": 15.26
+  },
+  "v4_anchor6_global95_deg": {
+   "anchor6": true,
+   "global95": true,
+   "degree": true,
+   "name": "v4_anchor6_global95_deg",
+   "nv": 66649,
+   "nclauses": 759905,
+   "bytes": 15114955,
+   "sha256": "24e58171e34c8f98b458b80ae465db22c8aedbecb5b9e4deae92c35da5dd0832",
+   "build_s": 15.13
+  }
+ },
+ "base_clauses": 539035,
+ "portfolio": [
+  {
+   "tag": "w1_v0_cad195",
+   "solver": "cadical195",
+   "cnf": "cnf_v0.cnf",
+   "seed": 1,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 87.077,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "96779953880db1d57a5327d69ecb037ea30fcea5bfe391376c9fdd4fce688caf"
+  },
+  {
+   "tag": "w1_v1_cad195",
+   "solver": "cadical195",
+   "cnf": "cnf_v1_anchor6.cnf",
+   "seed": 2,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 72.223,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "f7b719923e48a5d3504189c2973745d7b457cb9c2f8a851fdfde3e59a8bbcad3"
+  },
+  {
+   "tag": "w1_v2_cad300",
+   "solver": "cadical300",
+   "cnf": "cnf_v2_deg.cnf",
+   "seed": 3,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 118.321,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "1d4820d2dfedcfa0a5a32ca544e7e197d98ad3f72d6272a7155e71f944ffb2ff"
+  },
+  {
+   "tag": "w1_v3_cad195",
+   "solver": "cadical195",
+   "cnf": "cnf_v3_anchor6_deg.cnf",
+   "seed": 4,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 130.503,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "ff655caa5babfc0beb63f4e1985855b3b3fa5db647d278a9a54decf3322fb928"
+  },
+  {
+   "tag": "w1_v3_cad195_rand",
+   "solver": "cadical195",
+   "cnf": "cnf_v3_anchor6_deg.cnf",
+   "seed": 14,
+   "phase": "rand1",
+   "status": "UNSAT",
+   "elapsed_s": 128.668,
+   "config": {
+    "seed": "ok",
+    "phase": "rand1"
+   },
+   "cnf_sha256": "ff655caa5babfc0beb63f4e1985855b3b3fa5db647d278a9a54decf3322fb928"
+  },
+  {
+   "tag": "w1_v3_cad300",
+   "solver": "cadical300",
+   "cnf": "cnf_v3_anchor6_deg.cnf",
+   "seed": 6,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 169.745,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "ff655caa5babfc0beb63f4e1985855b3b3fa5db647d278a9a54decf3322fb928"
+  },
+  {
+   "tag": "w1_v3_glucose_rand",
+   "solver": "glucose42",
+   "cnf": "cnf_v3_anchor6_deg.cnf",
+   "seed": 10,
+   "phase": "rand3",
+   "status": "UNSAT",
+   "elapsed_s": 119.307,
+   "config": {
+    "seed": "ok",
+    "phase": "rand3"
+   },
+   "cnf_sha256": "ff655caa5babfc0beb63f4e1985855b3b3fa5db647d278a9a54decf3322fb928"
+  },
+  {
+   "tag": "w1_v3_merge_rand",
+   "solver": "mergesat3",
+   "cnf": "cnf_v3_anchor6_deg.cnf",
+   "seed": 8,
+   "phase": "rand2",
+   "status": "UNSAT",
+   "elapsed_s": 215.061,
+   "config": {
+    "seed": "ok",
+    "phase": "rand2"
+   },
+   "cnf_sha256": "ff655caa5babfc0beb63f4e1985855b3b3fa5db647d278a9a54decf3322fb928"
+  },
+  {
+   "tag": "w1_v4_cad195",
+   "solver": "cadical195",
+   "cnf": "cnf_v4_anchor6_global95_deg.cnf",
+   "seed": 5,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 145.417,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "24e58171e34c8f98b458b80ae465db22c8aedbecb5b9e4deae92c35da5dd0832"
+  },
+  {
+   "tag": "w1_v4_cad300",
+   "solver": "cadical300",
+   "cnf": "cnf_v4_anchor6_global95_deg.cnf",
+   "seed": 7,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 141.377,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "24e58171e34c8f98b458b80ae465db22c8aedbecb5b9e4deae92c35da5dd0832"
+  },
+  {
+   "tag": "w1_v4_maplechrono",
+   "solver": "maplechrono",
+   "cnf": "cnf_v4_anchor6_global95_deg.cnf",
+   "seed": 11,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 183.591,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "24e58171e34c8f98b458b80ae465db22c8aedbecb5b9e4deae92c35da5dd0832"
+  },
+  {
+   "tag": "w1_v4_merge",
+   "solver": "mergesat3",
+   "cnf": "cnf_v4_anchor6_global95_deg.cnf",
+   "seed": 9,
+   "phase": "default",
+   "status": "UNSAT",
+   "elapsed_s": 177.425,
+   "config": {
+    "seed": "ok",
+    "phase": "default"
+   },
+   "cnf_sha256": "24e58171e34c8f98b458b80ae465db22c8aedbecb5b9e4deae92c35da5dd0832"
+  }
+ ],
+ "all_completed_unsat": true,
+ "n_unsat": 12,
+ "n_timeout": 0,
+ "sat_models": 0,
+ "proof_generated_by_this_worker": false,
+ "global_inference": {
+  "steps": [
+   "any C4-free 2-cover has selected graph 8-regular triangle-free on100 vertices",
+   "girth>=6 impossible by Moore bound 2(1+7+49)=114>100, so it contains an induced C5",
+   "all induced C5 form one PSp(4,7) orbit (tracked round37 exhaustive BFS), so a PSp image contains anchor (0,7,301,58,8)",
+   "anchored encoding is UNSAT by 12/12 completed solver workers in this worker and independently by c5-sieve full-CNF UNSAT",
+   "hence no C4-free 2-cover / no seventh orbit exists"
+  ],
+  "status": "rigorous conditional on tracked round37 triangle/concurrency and single-C5-orbit facts; anchored UNSAT itself machine-decided in multiple independent encodings/solvers"
+ },
+ "generated_jst": "2026-12-28 05:40:22"
+}

@@ -1,0 +1,255 @@
+{
+  "task": "task-186",
+  "result": "ANCHORED_UNSAT_NO_C4_FREE_2COVER",
+  "new_orbit_or_candidate": null,
+  "trust_scope": "Proves no C4-free 2-cover containing fixed induced C5 anchor (0,7,301,58,8). Global every-cover-contains-C4 additionally relies on C5 transitivity of PSp(4,7) and Moore bound; transitivity not independently audited here.",
+  "geometry_sha256": "41b2bac835417f764bb2efa44f8193d15df1f05603f6c19d73deb86c4d36a442",
+  "adjacency_sha256": "e911e6008c43ee903f41273db32b9ffbda81dda71aed30884039a34656b5e00a",
+  "sieve": {
+    "E_sizes": [
+      31,
+      31,
+      31,
+      31,
+      31
+    ],
+    "E_cliques": [
+      5,
+      5,
+      5,
+      5,
+      5,
+      6
+    ],
+    "F0": 185,
+    "MULTI_forced0": 25,
+    "saturated_point_lines_forced0": 30,
+    "free_cover_candidate_lines_incl_anchor": 345,
+    "internal_edges_E_each": 65,
+    "independence_polynomial": [
+      1,
+      31,
+      400,
+      2750,
+      10625,
+      21875,
+      18750
+    ],
+    "alpha_E": 6,
+    "independent_sets_E_total": 54432,
+    "max_independent_6sets_E": 18750,
+    "cross_E_edges_adjacent": 139,
+    "cross_E_edges_nonadjacent": 140,
+    "F0_internal_edges": 2355
+  },
+  "cnf": {
+    "cnf_sha256": "c9e368deef95f9488952ec98c3073bf1c9dec0cbce4d44e996b7b4c57a8ba4d3",
+    "nvars": 340,
+    "nclauses": 539035,
+    "exact_ordered_regeneration": true,
+    "signpatterns": {
+      "(2, (-1,))": 1020,
+      "(3, (-1,))": 25975,
+      "(4, (-1,))": 509445,
+      "(5, (1,))": 445,
+      "(6, (1,))": 1510,
+      "(7, (1,))": 640
+    },
+    "c4_full_count": 960400,
+    "c4_all_induced": true,
+    "c4_candidate_count": 522710,
+    "candidate_tuples_sha256": "37e9d4201c3d188c27f05cc04def828c109f55f54a1eb619edd7e7449510308d",
+    "multi_count": 25,
+    "multi_all_anchor_C4": true
+  },
+  "proof": {
+    "solver": "CaDiCaL103 via PySAT",
+    "drat_file": "proof_cadical103.drat",
+    "drat_sha256": "ead45ebbbf62d860755225558755c7a438f7ede0c169c292c21adfadba4bc6a6",
+    "drat_bytes": 5034149,
+    "drat_lines": 117334,
+    "drat_trim_exit": 0,
+    "drat_trim_status": "s VERIFIED",
+    "drat_trim_time_s": 27.586,
+    "checker_sha256": "3d23064dd13b9bbc26967974abb16bd10930d49a6828b55726d7f635ab26fbe3",
+    "drat_trim_log": "drat_verify.log"
+  },
+  "sat_portfolio": [
+    {
+      "tag": "cadical103_s11",
+      "solver": "cadical103",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 70.007,
+      "conflicts": 52270
+    },
+    {
+      "tag": "cadical153_s6",
+      "solver": "cadical153",
+      "seed": "6",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 75.356,
+      "conflicts": 50911
+    },
+    {
+      "tag": "cadical195_s0",
+      "solver": "cadical195",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 85.571,
+      "conflicts": 61631
+    },
+    {
+      "tag": "cadical195_s17",
+      "solver": "cadical195",
+      "seed": "17",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 77.692,
+      "conflicts": 53095
+    },
+    {
+      "tag": "cadical300_s1",
+      "solver": "cadical300",
+      "seed": "1",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 73.725,
+      "conflicts": 51062
+    },
+    {
+      "tag": "glucose42_s2",
+      "solver": "glucose42",
+      "seed": "2",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 50.021,
+      "conflicts": 54146
+    },
+    {
+      "tag": "glucose4_s8",
+      "solver": "glucose4",
+      "seed": "8",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 59.953,
+      "conflicts": 73636
+    },
+    {
+      "tag": "lingeling_s10",
+      "solver": "lingeling",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 148.089,
+      "conflicts": 144741
+    },
+    {
+      "tag": "maplechrono_s4",
+      "solver": "maplechrono",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 77.807,
+      "conflicts": 92230
+    },
+    {
+      "tag": "maplecm_s9",
+      "solver": "maplecm",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 181.218,
+      "conflicts": 75255
+    },
+    {
+      "tag": "maplesat_s3",
+      "solver": "maplesat",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 58.865,
+      "conflicts": 66022
+    },
+    {
+      "tag": "mergesat3_s5",
+      "solver": "mergesat3",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 114.789,
+      "conflicts": 116121
+    },
+    {
+      "tag": "minisat22_s7",
+      "solver": "minisat22",
+      "seed": "default",
+      "status": "UNSAT",
+      "sat_bool": false,
+      "elapsed_s": 32.577,
+      "conflicts": 42185
+    }
+  ],
+  "exhaustive_level1": {
+    "status": "OPTIMAL",
+    "valid_S35_count": 166796,
+    "max_statically_available": 65,
+    "avail_hist": {
+      "32": 10,
+      "33": 20,
+      "34": 90,
+      "35": 162,
+      "36": 450,
+      "37": 680,
+      "38": 1320,
+      "39": 2280,
+      "40": 3482,
+      "41": 5290,
+      "42": 7230,
+      "43": 10470,
+      "44": 13560,
+      "45": 15100,
+      "46": 16840,
+      "47": 16880,
+      "48": 15390,
+      "49": 13910,
+      "50": 11650,
+      "51": 9280,
+      "52": 6960,
+      "53": 5070,
+      "54": 3870,
+      "55": 2442,
+      "56": 1590,
+      "57": 1080,
+      "58": 850,
+      "59": 290,
+      "60": 280,
+      "61": 130,
+      "62": 60,
+      "63": 40,
+      "64": 20,
+      "65": 20
+    },
+    "avail65_count": 20,
+    "all_avail65_forced_extensions_invalid": true,
+    "verdict": "Every valid S35 has static available<=64, or =65 with all 65 forced lines failing load2/C4-free (also zeroav>0). No extension."
+  },
+  "root_invalid_S35": {
+    "file": "root_valid_S35.txt",
+    "valid": false,
+    "loads_hist": {
+      "0": 170,
+      "1": 187,
+      "2": 36,
+      "3": 7
+    },
+    "reason": "pairs selected from same anchor-point clique; root confirmed incidence-orientation bug in its check"
+  },
+  "files": {
+    "report": "REPORT.md",
+    "scratch_total_bytes_at_summary": 33562857
+  }
+}

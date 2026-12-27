@@ -1,0 +1,16 @@
+{
+ "tag": "w1_v3_merge_rand",
+ "solver": "mergesat3",
+ "cnf": "cnf_v3_anchor6_deg.cnf",
+ "seed": 8,
+ "phase": "rand2",
+ "time_limit": 1200.0,
+ "started": "2026-12-28 05:35:22",
+ "config": {
+  "seed": "ok",
+  "phase": "rand2"
+ },
+ "elapsed_s": 215.061,
+ "stats_err": "'Solver' object has no attribute 'get_stats'",
+ "status": "UNSAT"
+}

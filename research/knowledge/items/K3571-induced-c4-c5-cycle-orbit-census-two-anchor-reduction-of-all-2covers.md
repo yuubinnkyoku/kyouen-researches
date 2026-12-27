@@ -1,6 +1,6 @@
 ---
 id: K3571
-title: "2-coverの選択100直線collinearity graphは8-regular triangle-free：W(3,7) line graphはdegree56・triangle22,400全てconcurrent pencil、coverはload2なのでtriangleなし。Moore bound（girth≥6の8-regularは≥114頂点）より必ずinduced C4またはC5を含む。Exact全数：induced C4=960,400が **一つのPSp orbit**（stabilizer order144）、induced C5=27,659,520が **一つのPSp orbit**（stabilizer order5）。したがって全2-coverは高々2つのPSp cycle orbitのanchorで覆える。Per-cover cycle数はorbit不変：O1/O2 C4=412,C5=1488; O3/O5 C4=292,C5=1712; O4/O6 C4=342,C5=1704。Fixed anchor completionの既知六軌道conditional予測 **C4全37,296**（O1/O2 3708各,O3/O5 2628各,O4/O6 12,312各）、**C5全6,260**（465各,535各,2130各）。Bounded CP-SATはC4/C5ともUNKNOWN30秒・model0、valid-hint固定controlのみOPTIMAL0.02秒。全数anchor enumerationは未完了、outside-six候補0・分類未達。round38: naive C4 backtracking118/37296 emitted all既知・~4.4M nodes/solでexhaustive infeasible、C5 bounded14 all既知、C4-free direct SAT portfolio全timeout/UNKNOWN・SAT/UNSATなし"
+title: "2-coverの選択100直線collinearity graphは8-regular triangle-free：W(3,7) line graphはdegree56・triangle22,400全てconcurrent pencil、coverはload2なのでtriangleなし。Moore bound（girth≥6の8-regularは≥114頂点）より必ずinduced C4またはC5を含む。Exact全数：induced C4=960,400が **一つのPSp orbit**（stabilizer order144）、induced C5=27,659,520が **一つのPSp orbit**（stabilizer order5）。したがって全2-coverは高々2つのPSp cycle orbitのanchorで覆える。Per-cover cycle数はorbit不変：O1/O2 C4=412,C5=1488; O3/O5 C4=292,C5=1712; O4/O6 C4=342,C5=1704。Fixed anchor completionの既知六軌道conditional予測 **C4全37,296**（O1/O2 3708各,O3/O5 2628各,O4/O6 12,312各）、**C5全6,260**（465各,535各,2130各）。Bounded CP-SATはC4/C5ともUNKNOWN30秒・model0、valid-hint固定controlのみOPTIMAL0.02秒。全数anchor enumerationは未完了、outside-six候補0・分類未達。round38: naive C4 backtracking118/37296 emitted all既知・~4.4M nodes/solでexhaustive infeasible、C5 bounded14 all既知、C4-free direct SAT portfolio全timeout/UNKNOWN・SAT/UNSATなし。Round39 K3578: anchored C5 C4-free CNFを13 solvers UNSAT・CaDiCaL DRATをdrat-trim `s VERIFIED`・独立second encoding12/12 UNSAT→**C4-free2cover不存在、全2coverはinduced C4を必ず含む**。C5 anchor不要、固定C4 anchor一つへ完全還元。K3576: H order144 explicit・nonfree"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3536
   note: "Global spreads1176 no spread-decomposable2cover. Cycle structure selected-line graph triangle-free8regular different invariant; C4/C5 presence not spread decomposition"
+- type: related
+  target: K3578
+  note: "Round39 decisive: anchored C5 C4-free exact CNF UNSAT13solvers+DRAT verified+independent12/12 UNSAT→no C4-free2cover. Every2cover contains inducedC4, C5 anchor unnecessary; classification reduces solely to fixed C4 anchor enumeration target37296"
 artifacts:
 - path: research/experiments/w37-cycle-anchor-round37-20261227/REPORT.md
   role: source
@@ -219,6 +222,22 @@ evidence: |
   - Round38によってcompleteness・第七orbit/asymmetric/E0非存在は依然未解決。
     ただしnaive anchor DFSの現実的困難、C4-free direct SATの現状hardさ、
     小部分118+14=132 emitted known-onlyが定量的に記録された。
+
+
+  **(7) Round39 decisive follow-up：C4-free branch排除・C4 anchor一つのみへ完全還元**
+  K3578にて、C4-free2coverが存在しないことを証明。任意のC4-free coverは
+  Moore boundでinduced C5を含み、PSpがC5全体に単一推移（本K3571 exact census）
+  なので固定C5 anchor(0,7,301,58,8)を含む場合へ帰着。340 free vars・539,035
+  clausesのexact CNFを構築し、13独立SAT solvers全UNSAT、CaDiCaL103 DRAT proof
+  117,334行を独立drat-trimがexit0 `s VERIFIED`27.586秒。独立second encoding
+  v0–v4でも12/12 UNSAT。⇒**全2-coverはinduced C4を必ず含む**。
+  従ってC5 anchor conditional6260はcompletenessに不要、全分類は固定C4 anchor
+  **一つ**のexhaustive completion enumerationのみへ完全還元。既知六軌道
+  conditional known target **37,296**は不変。Any outside-six orbit must contain
+  C4 and contributes extra anchored completions beyond37,296。Exact enumeration
+  自体は未達（Round38 naive118/37296、Round39 H order144 explicit K3576だが
+  nonfreeでlex/canonical prototypes未決着、exact count/outside witnessなし）。
+  Outside-six C4含有orbit/asymmetric/E0非存在は依然未解決。
 
 ---
 

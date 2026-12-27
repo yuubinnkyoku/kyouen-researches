@@ -1,0 +1,535 @@
+{
+ "round": 39,
+ "task": "task-185",
+ "target_a": 11,
+ "nn": 10,
+ "bounds": {
+  "x_sum_exact": 10,
+  "y_sum_exact": 3
+ },
+ "tuples_expected": 16807,
+ "tuples_verified": 16807,
+ "indices_min": 0,
+ "indices_max": 16806,
+ "distinct_indices": 16807,
+ "all_unsat_verified": true,
+ "failed_rows": 0,
+ "status_counts": {
+  "UNSAT_VERIFIED": 16807
+ },
+ "results_columns": [
+  "idx",
+  "crossers",
+  "c12_count",
+  "nv",
+  "base_nv",
+  "nclauses",
+  "base_clauses",
+  "status",
+  "conflicts",
+  "decisions",
+  "propagations",
+  "restarts",
+  "solve_s",
+  "proof_total_lines",
+  "proof_add_lines",
+  "proof_del_lines",
+  "proof_mode",
+  "proof_raw_bytes",
+  "proof_xz_bytes",
+  "proof_raw_sha256",
+  "proof_xz_sha256",
+  "cnf_sha256",
+  "drat_status",
+  "drat_exit",
+  "drat_time_s",
+  "drat_core_clauses",
+  "drat_clauses",
+  "drat_core_lemmas",
+  "drat_lemmas",
+  "drat_res_steps",
+  "drat_rat_core",
+  "drat_redundant_lits",
+  "worker_wall_s",
+  "proof_file"
+ ],
+ "results_sorted_sha256": "758b0357a5bcf7b98058928c855604a335dc7e863d696f47e979d2b51acb4862",
+ "aggregate": {
+  "c12_count": {
+   "sum": 1679616.0,
+   "mean": 99.9355,
+   "median": 100.0,
+   "min": 96.0,
+   "max": 126.0,
+   "int_sum": 1679616
+  },
+  "nv": {
+   "sum": 84698737.0,
+   "mean": 5039.4917,
+   "median": 5051.0,
+   "min": 4985.0,
+   "max": 5317.0,
+   "int_sum": 84698737
+  },
+  "base_nv": {
+   "sum": 69495861.0,
+   "mean": 4134.9355,
+   "median": 4135.0,
+   "min": 4131.0,
+   "max": 4161.0,
+   "int_sum": 69495861
+  },
+  "nclauses": {
+   "sum": 611666783.0,
+   "mean": 36393.5731,
+   "median": 36496.0,
+   "min": 35991.0,
+   "max": 38339.0,
+   "int_sum": 611666783
+  },
+  "base_clauses": {
+   "sum": 205193024.0,
+   "mean": 12208.7835,
+   "median": 12208.0,
+   "min": 12104.0,
+   "max": 12782.0,
+   "int_sum": 205193024
+  },
+  "conflicts": {
+   "sum": 2716196.0,
+   "mean": 161.611,
+   "median": 147.0,
+   "min": 20.0,
+   "max": 665.0,
+   "int_sum": 2716196
+  },
+  "decisions": {
+   "sum": 3397015.0,
+   "mean": 202.1191,
+   "median": 179.0,
+   "min": 22.0,
+   "max": 909.0,
+   "int_sum": 3397015
+  },
+  "propagations": {
+   "sum": 899472456.0,
+   "mean": 53517.7281,
+   "median": 49120.0,
+   "min": 8348.0,
+   "max": 201932.0,
+   "int_sum": 899472456
+  },
+  "restarts": {
+   "sum": 44403.0,
+   "mean": 2.6419,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 44.0,
+   "int_sum": 44403
+  },
+  "proof_total_lines": {
+   "sum": 56471087.0,
+   "mean": 3359.9742,
+   "median": 2305.0,
+   "min": 584.0,
+   "max": 31971.0,
+   "int_sum": 56471087
+  },
+  "proof_add_lines": {
+   "sum": 35315378.0,
+   "mean": 2101.2303,
+   "median": 1861.0,
+   "min": 564.0,
+   "max": 9355.0,
+   "int_sum": 35315378
+  },
+  "proof_del_lines": {
+   "sum": 21155709.0,
+   "mean": 1258.7439,
+   "median": 492.0,
+   "min": 1.0,
+   "max": 23069.0,
+   "int_sum": 21155709
+  },
+  "proof_raw_bytes": {
+   "sum": 424711988.0,
+   "mean": 25269.9463,
+   "median": 20042.0,
+   "min": 5139.0,
+   "max": 149348.0,
+   "int_sum": 424711988
+  },
+  "proof_xz_bytes": {
+   "sum": 88012780.0,
+   "mean": 5236.674,
+   "median": 4588.0,
+   "min": 1036.0,
+   "max": 24008.0,
+   "int_sum": 88012780
+  },
+  "drat_core_clauses": {
+   "sum": 13804190.0,
+   "mean": 821.3358,
+   "median": 783.0,
+   "min": 253.0,
+   "max": 2270.0,
+   "int_sum": 13804190
+  },
+  "drat_clauses": {
+   "sum": 611666783.0,
+   "mean": 36393.5731,
+   "median": 36496.0,
+   "min": 35991.0,
+   "max": 38339.0,
+   "int_sum": 611666783
+  },
+  "drat_core_lemmas": {
+   "sum": 1848824.0,
+   "mean": 110.0032,
+   "median": 98.0,
+   "min": 5.0,
+   "max": 548.0,
+   "int_sum": 1848824
+  },
+  "drat_lemmas": {
+   "sum": 35332185.0,
+   "mean": 2102.2303,
+   "median": 1862.0,
+   "min": 565.0,
+   "max": 9356.0,
+   "int_sum": 35332185
+  },
+  "drat_res_steps": {
+   "sum": 117569525.0,
+   "mean": 6995.2713,
+   "median": 6383.0,
+   "min": 446.0,
+   "max": 27709.0,
+   "int_sum": 117569525
+  },
+  "drat_rat_core": {
+   "sum": 0.0,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "int_sum": 0
+  },
+  "drat_redundant_lits": {
+   "sum": 1441779.0,
+   "mean": 85.7844,
+   "median": 69.0,
+   "min": 0.0,
+   "max": 659.0,
+   "int_sum": 1441779
+  },
+  "solve_s": {
+   "sum": 636.8149,
+   "mean": 0.0379,
+   "median": 0.0311,
+   "min": 0.0097,
+   "max": 0.5759,
+   "int_sum": null
+  },
+  "drat_time_s": {
+   "sum": 7541.403,
+   "mean": 0.4487,
+   "median": 0.41,
+   "min": 0.209,
+   "max": 3.021,
+   "int_sum": null
+  },
+  "worker_wall_s": {
+   "sum": 20609.039,
+   "mean": 1.2262,
+   "median": 0.9782,
+   "min": 0.6133,
+   "max": 10.8642,
+   "int_sum": null
+  },
+  "c12_count_distribution": {
+   "96": 504,
+   "98": 2016,
+   "99": 3864,
+   "100": 5292,
+   "101": 3402,
+   "102": 672,
+   "103": 504,
+   "104": 504,
+   "111": 48,
+   "126": 1
+  },
+  "nv_distribution": {
+   "4985": 504,
+   "5003": 2016,
+   "5014": 3864,
+   "5051": 5292,
+   "5060": 3402,
+   "5069": 672,
+   "5078": 504,
+   "5087": 504,
+   "5152": 48,
+   "5317": 1
+  },
+  "proof_mode_counts": {
+   "deletion_free": 16807
+  },
+  "drat_status_counts": {
+   "VERIFIED": 16807
+  },
+  "drat_exit_counts": {
+   "0": 16807
+  },
+  "rat_core_positive_rows": 0,
+  "top_xz": [
+   [
+    7699,
+    24008,
+    308,
+    0.0866
+   ],
+   [
+    2475,
+    23936,
+    305,
+    0.0817
+   ],
+   [
+    2495,
+    23836,
+    308,
+    0.0723
+   ],
+   [
+    13704,
+    23836,
+    307,
+    0.0649
+   ],
+   [
+    4049,
+    23792,
+    317,
+    0.0686
+   ],
+   [
+    4657,
+    23764,
+    303,
+    0.0834
+   ],
+   [
+    7434,
+    23720,
+    316,
+    0.0942
+   ],
+   [
+    13562,
+    23712,
+    308,
+    0.0741
+   ],
+   [
+    13854,
+    23712,
+    303,
+    0.0829
+   ],
+   [
+    15656,
+    23656,
+    309,
+    0.0701
+   ]
+  ],
+  "top_solve_s": [
+   [
+    5273,
+    0.5759,
+    372,
+    13228
+   ],
+   [
+    5239,
+    0.5752,
+    362,
+    14176
+   ],
+   [
+    10428,
+    0.5614,
+    301,
+    5592
+   ],
+   [
+    10425,
+    0.4987,
+    437,
+    18904
+   ],
+   [
+    10605,
+    0.486,
+    347,
+    19404
+   ],
+   [
+    10431,
+    0.4447,
+    319,
+    16568
+   ],
+   [
+    5230,
+    0.4431,
+    158,
+    4692
+   ],
+   [
+    5271,
+    0.4175,
+    226,
+    4616
+   ],
+   [
+    5187,
+    0.3923,
+    250,
+    7152
+   ],
+   [
+    5280,
+    0.3902,
+    309,
+    18384
+   ]
+  ],
+  "top_conflicts": [
+   [
+    12826,
+    665,
+    0.1327,
+    15632
+   ],
+   [
+    13126,
+    626,
+    0.1158,
+    16252
+   ],
+   [
+    13874,
+    614,
+    0.1596,
+    18312
+   ],
+   [
+    7695,
+    610,
+    0.1079,
+    20076
+   ],
+   [
+    9549,
+    610,
+    0.1194,
+    19248
+   ],
+   [
+    8194,
+    588,
+    0.1018,
+    14292
+   ],
+   [
+    4796,
+    582,
+    0.1114,
+    21584
+   ],
+   [
+    9533,
+    582,
+    0.148,
+    16776
+   ],
+   [
+    4463,
+    569,
+    0.1271,
+    13496
+   ],
+   [
+    8217,
+    565,
+    0.1107,
+    16456
+   ]
+  ],
+  "top_drat_time_s": [
+   [
+    5162,
+    3.021,
+    4144
+   ],
+   [
+    5218,
+    2.706,
+    4240
+   ],
+   [
+    10332,
+    2.547,
+    5316
+   ],
+   [
+    5217,
+    2.507,
+    2636
+   ],
+   [
+    10326,
+    2.483,
+    4392
+   ],
+   [
+    10360,
+    2.406,
+    4044
+   ],
+   [
+    10331,
+    2.367,
+    4096
+   ],
+   [
+    10334,
+    2.344,
+    4196
+   ],
+   [
+    5157,
+    2.338,
+    2724
+   ],
+   [
+    5222,
+    2.337,
+    1996
+   ]
+  ],
+  "artifact_integrity": {
+   "checked": 16807,
+   "bad_count": 0,
+   "bad_first": [],
+   "all_xz_and_raw_sha_match": true,
+   "total_xz_bytes": 88012780,
+   "total_raw_bytes": 424711988,
+   "proof_files_count": 16807,
+   "expected_files": 16807,
+   "unexpected_files": []
+  }
+ },
+ "artifact_integrity_elapsed_s": 59.74
+}
