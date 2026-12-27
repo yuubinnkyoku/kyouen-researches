@@ -76,3 +76,13 @@
   113=113. Non-dual. 8/62 done, 8 LOSS(2), WIN 0; fixed
   audit 8/8 PASS 0 FAIL; 555813 (BATTERY30M b3 done, b4 in
   flight) + 822618 in flight (runner r2).
+- 19:26Z takeover (1907z lane): orphan takeover after ~2h35m
+  publish silence (last publish ck4 b121667b 16:50Z, 8/62;
+  runner r2 dead with the 1455z session sandbox). Kit re-bridge
+  60/60 blob-sha1-exact, engine pins unchanged; k18cal TAKEOVER
+  bracket PASS 19:25:50Z (gate pp1/pp2 node-exact 2,794,769
+  result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792
+  clean; wall inflated by host sharing with the 32518 runner
+  r4, disclosed); fixed audit 8/8 PASS 0 FAIL. In-flight 555813
+  + 822618 resume-safe cold. Runner r3 next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached).
