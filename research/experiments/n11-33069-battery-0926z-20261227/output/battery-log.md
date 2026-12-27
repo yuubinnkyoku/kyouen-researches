@@ -159,3 +159,10 @@
   blob-sha exact), k18cal START takeover2 bracket PASS 12:28:44Z,
   fixed audit 17/17 PASS. Runner r3 relaunched 12:34:01Z; 932277 +
   933364 cold re-measured. 17/62 LOSS(2), WIN 0 unchanged.
+- 12:59:17Z 932277 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,311,338 4/4 result=2, third A/B
+  pair-identical 12,264,292 / ttHits 6,159,488 / ttOv 8,069,988
+  clean result=2 - gate/third verdict concordant; legal 114=114
+  PASS). Host-death in-flight key cold re-measured by r3 (12:06Z
+  sandbox reset, no done marker on main - resume-safe). 18/62
+  LOSS(2), WIN 0. 933364 in flight.
