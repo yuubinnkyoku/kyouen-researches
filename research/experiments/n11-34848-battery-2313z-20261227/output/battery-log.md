@@ -5,3 +5,18 @@
   1,825,665 / ttOverwrites 66,792 clean). Kit sed 34812 ->
   34848, inverse roundtrip 6/6 byte-exact, engine pins
   unchanged. 0/62 done.
+- 23:34:47Z KEY_DONE 896978: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,678,218 4/4 result=2; third A/B
+  pair-identical 4,013,647 clean (ttOv 3,723,276); legal
+  108=108. Dual {30541, 34848} priority 1. CROSS-KIT
+  NODE-EXACT reproduction of the 30541 kit published raws
+  (gate 6,678,218 4/4, third 4,013,647, ttOv 3,723,276, done
+  07:44:42Z) - same-engine cross-kit record. 1/62 done,
+  1 LOSS(2), WIN 0.
+- 23:35:35Z KEY_DONE 962312: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,247,656 4/4 result=2; third A/B
+  pair-identical 4,473,107 clean; legal 108=108. Dual
+  {34848, 34849} priority 3, cold (partner 34849 unclaimed).
+  2/62 done, 2 LOSS(2), WIN 0; 962220 + 957064 in flight
+  (runner r1, dual keys priority 44/69 - all four duals
+  measured in the first two waves).
