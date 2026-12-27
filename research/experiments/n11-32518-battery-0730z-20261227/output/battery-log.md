@@ -53,3 +53,13 @@
   (both dual keys) complete: 2/62 LOSS(2), WIN 0. 559646
   (priority 3, dual {16831, 32518}) and 937647 (priority 4,
   dual {32518, 32892}) in flight.
+- 13:18:41Z takeover (1245z lane): orphan takeover after ~5h25m
+  publish silence (last publish ck1 19269484 07:52:32Z, 2/62;
+  runner r1 dead with the 0730z session sandbox). Kit re-bridge
+  27/27 blob-sha1-exact, engine pins unchanged; k18cal TAKEOVER
+  bracket PASS (gate pp1/pp2 node-exact 2,794,769, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean; wall inflated
+  by host sharing with the 33779 runner, disclosed); fixed
+  audit 2/2 PASS 0 FAIL. In-flight 559646 + 937647 (dual keys
+  3/4 and 4/4) resume-safe cold. Runner r2 next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached).

@@ -83,3 +83,26 @@ claim (0730z): class-32518 battery - u62-band viable_rank 204 =
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+Takeover addendum (1245z, 2026-12-27): orphan takeover of this
+battery - the 0730z lane's runner r1 died with its session
+sandbox after ck1 (07:52:32Z, 2/62); ~5h25m publish silence vs
+the ~120 min orphan bar (12741/23766/20117/26781/29762/33069/
+30541 takeover precedents). Kit re-bridged 27/27 git-blob-SHA-1
+-exact from main (16 kit files + 10 per-key raws for
+937848/937853 + battery-log + runner-r1.log), engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal TAKEOVER
+bracket PASS 13:18:41Z (gate pp1/pp2 node-exact 2,794,769
+result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean;
+wall x3-5 vs solo disclosed - the 33779 battery runner r1
+shares this 2-core host, 4 node processes total within the
+4-parallel guideline; node counts deterministic). Fixed audit
+2/2 PASS 0 FAIL. In-flight 559646 + 937647 (the remaining two
+dual keys, launched by r1 at 07:46:19Z/07:50:52Z, no done
+markers) resume-safe cold. Runner r2 relaunches on the same
+protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached); measurement ownership moves to the 1245z sandbox
+lineage, foreign publish triggers yield per the first-claim
+precedent. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch.
