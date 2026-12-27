@@ -147,3 +147,20 @@
   LOSS => no witness. 12/62 done, 12 LOSS(2), WIN 0; fixed
   audit 12/12 PASS 0 FAIL; 944268 + 954846 in flight (runner
   r5, 2157z takeover3 lane).
+- ~22:57Z env reset (9th wave) killed runner r5 mid-flight
+  with its session sandbox (work tree wiped). In-flight 944268
+  + 954846 resume-safe cold (launched 22:49:02Z/22:50:34Z, no
+  done markers, ~8 min of partial gate rows local-only); zero
+  completed-but-unpublished keys - both r5-era completions
+  (555813, 925763) were published at ck7 1eb9f48f
+  (measured-evidence loss ZERO). Recovery: kit re-bridged
+  84/84 git-blob-SHA-1-exact from main (mechanical listing
+  table), engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-34812
+  ab5e7c19), k18cal RECOVERY4 bracket PASS 23:07:12Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean, solo wall
+  15s/10.5s), fixed audit 12/12 PASS 0 FAIL
+  (audit-recovery4-2300z.log). Runner r6 relaunch (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 944268 +
+  954846 cold.
