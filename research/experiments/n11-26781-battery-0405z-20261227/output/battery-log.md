@@ -104,3 +104,17 @@
   800302 816230 826475 535367. Fixed audit 10/10 PASS
   (audit-ck6-0405z.log). Runner r2 continues: 800722 + 717042
   in flight (10/62 done, WIN 0).
+- 05:24:08Z 800722 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,561,116 4/4 result=2, third A/B pair-identical
+  6,476,419 / ttHits 3,439,046 / ttOv 2,290,700 clean, legal
+  106).
+- 05:31:03Z 717042 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 10,569,743 4/4 result=2, third A/B pair-identical
+  12,387,141 / ttHits 6,202,337 / ttOv 8,192,837 clean, legal
+  110). Fixed audit 12/12 PASS (audit-ck7-0405z.log). Runner r2
+  continues: 606215 + 830995 + 831004 in flight window (12/62
+  done, WIN 0).
+- 05:29:29Z 606215 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 4,912,787 4/4 result=2, third A/B pair-identical
+  5,803,518 / ttHits 3,072,782 / ttOv 1,640,714 clean, legal
+  112). Included in the 13/13 audit PASS above.
