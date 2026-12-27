@@ -361,3 +361,36 @@
 - 43/62 done, 43 LOSS(2), WIN 0; runner r10 continues (810161
   30M battery b-phase in flight + 817387 launched), STOP_AT_WIN
   active.
+- ~22:51Z env reset (9th wave) killed the 2150z sandbox: runner r10
+  dead, in-flight 810161 (30M battery b-phase, no done marker) +
+  817387 (completed 22:47:48Z but unpublished) + 829604+ not
+  started; published evidence loss zero (publish-as-you-go).
+  Kit re-bridged from main (KIT + DONE 43 + GATE/LEGAL/THIRD
+  129 + K18 pair + k18cal history logs; 194 files git blob
+  SHA-1 exact, 0 mismatch); engine pins unchanged (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-26781 62aad7b4).
+- k18cal RECOVERY2 bracket PASS 23:00:11Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean; wall_s inflated by co-running
+  29762 runner r11 - node counts unaffected).
+- Runner r11 relaunched 23:00:23Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached, single instance via /proc cmdline) on
+  810161 + 817387 cold.
+- 23:21:12Z KEY_DONE 817387 (runner r11 first key, cold
+  re-measure of the lost 22:47:48Z result): LOSS(2) @15M
+  standard clean. Gate pp1-pp4 node-exact 10,169,913 4/4
+  result=2; third A/B pair-identical 11,978,038 / ttHits
+  6,144,631 clean; legal 109=109. Fixed audit 44/44 PASS 0
+  FAIL (audit-recovery2-r11-2300z.log).
+- 44/62 done, 44 LOSS(2), WIN 0; runner r11 continues (810161
+  30M battery b-phase in flight + 829604 launched 23:21:12Z),
+  STOP_AT_WIN active.
+- 23:37:58Z KEY_DONE 829604 (runner r11 second key): LOSS(2)
+  @15M standard clean. Gate pp1-pp4 node-exact 6,474,100 4/4
+  result=2; third A/B pair-identical 7,635,929 / ttHits
+  3,914,624 clean; legal 115=115. Fixed audit 45/45 PASS 0
+  FAIL (audit-ck28-2300z.log).
+- 45/62 done, 45 LOSS(2), WIN 0; runner r11 continues (810161
+  30M battery in flight + 828848 launched 23:37:58Z), STOP_AT_WIN
+  active.

@@ -170,3 +170,19 @@ markers published). Runner r6 (maxpar 2, STOP_AT_WIN, budget
 lineage, foreign publish triggers yield per the first-claim
 precedent. 11x11 empty board UNKNOWN; verdicts NOT consumed;
 all rows adoption-pending scratch.
+
+Recovery addendum 4 (2220z, 2026-12-27, ~23:25Z reset): env reset
+(9th documented wave) wiped this sandbox's work tree and killed
+runner r6 mid-flight (in-flight 954068 + 576537, resume-safe
+cold - no done markers published; any key completed after ck14
+23:21Z was reset-lost mid-measurement, re-measured from scratch
+by r7). Zero published-evidence loss (ck14 ecfb517f, 30/62).
+Kit re-bridged 171/171 git-blob-exact from main, engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce), k18cal RECOVERY4 bracket PASS 23:39:50Z
+(gate pp1/pp2 node-exact 2,794,769 result=2; third 3,206,199 /
+ttHits 1,825,665 / ttOv 66,792 clean), fixed audit 30/30 PASS 0
+FAIL. Runner r7 (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) relaunched on 954068 + 576537 cold. 11x11 empty board
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch.

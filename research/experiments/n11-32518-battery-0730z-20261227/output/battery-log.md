@@ -192,3 +192,48 @@
   102=102. Non-dual. 19/62 done, 19 LOSS(2), WIN 0; fixed
   audit 19/19 PASS 0 FAIL; 935558 + 934658 in flight (runner
   r5, 1907z recovery lane).
+- 22:44Z inheritance takeover 3 (2220z lane, same long-term lane
+  as the dead 1907z owner): last battery publish ck11 36c9ba01
+  20:59:38Z (19/62); runner r5 (relaunched 20:23:03Z) killed
+  mid-flight with the 1907z session sandbox on 935558 + 934658
+  (resume-safe cold, no done markers published); published ground
+  truth 19/62 done, 19 LOSS(2), WIN 0; bridge 116/116
+  git-blob-exact; engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-32518
+  2b4f7df3); k18cal TAKEOVER3 bracket PASS 22:44:16Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean; wall_s
+  inflated by the co-hosted 33779 maxpar-2 runner); fixed audit
+  19/19 PASS 0 FAIL; runner r6 relaunch next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached); measurement
+  ownership moves to the 2220z sandbox lineage, foreign publish
+  triggers yield.
+- 23:08:19Z KEY_DONE 935558 (r6, cold re-measure of the r5-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,445,935 4/4 result=2 (budget-exact); third A/B
+  pair-identical 3,977,546 clean; legal 110=110. Non-dual key.
+- 23:08:59Z KEY_DONE 934658 (r6, cold re-measure of the r5-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,707,472 4/4 result=2; third A/B pair-identical
+  4,289,067 clean; legal 110=110. Non-dual key.
+- 21/62 done, 21 LOSS(2), WIN 0; fixed audit 21/21 PASS 0 FAIL;
+  runner r6 continues (839817 + 415747 in flight), STOP_AT_WIN
+  active.
+- 23:15:57Z KEY_DONE 415747 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,126,885 4/4 result=2; third A/B
+  pair-identical 3,601,475 clean; legal 102=102. Non-dual key.
+- 23:19:18Z KEY_DONE 839817 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,719,318 4/4 result=2; third A/B
+  pair-identical 5,526,611 clean; legal 111=111. Non-dual key.
+- 23/62 done, 23 LOSS(2), WIN 0; runner r6 continues (854840 +
+  933648 in flight), STOP_AT_WIN active.
+- ~23:25Z env reset (9th documented wave) killed runner r6
+  mid-flight with the session sandbox (in-flight 854840 +
+  933648 resume-safe cold; zero published-evidence loss, ck13
+  d2030023 23/62). Recovery: kit re-bridged 137/137
+  git-blob-exact, engine pins unchanged, k18cal RECOVERY4
+  bracket PASS 23:40:31Z (gate pp1/pp2 node-exact 2,794,769
+  result=2; third 3,206,199/ttHits 1,825,665/ttOv 66,792
+  clean), fixed audit 23/23 PASS 0 FAIL; runner r7 relaunch
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
+  854840 + 933648 cold.

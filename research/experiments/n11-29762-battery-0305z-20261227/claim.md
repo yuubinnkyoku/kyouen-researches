@@ -269,3 +269,30 @@ right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+Recovery2 addendum (2150z lane, 2026-12-27, ~23:07Z): ~22:51Z
+env reset (9th wave) killed the sandbox with runner r10
+mid-flight; published evidence loss zero (publish-as-you-go).
+Lost in-flight only, both resume-safe cold: 496101 (30M battery
+b-phase; the published gate blob carries the 15:41Z pp1-pp4
+INDET rows so the fresh-cold re-measure redoes pp1-pp4 then the
+30M battery) and 792863 (third A done 22:50:11Z, B in flight,
+no done marker - re-measured from scratch). Kit re-bridged from
+main: KIT + 16 DONE markers + 50 GATE/LEGAL/THIRD per-key raws +
+raw-k18cal pair + k18cal history logs; all git blob SHA-1 exact
+except gate-496101.txt which diverges only by the live r11
+appends (published prefix intact; audit 16/16 PASS on the
+bridged state). Engine pins unchanged (jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce / keys-29762
+beede47c). k18cal RECOVERY2 bracket PASS 23:07:29Z (gate
+pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean). Fixed audit 16/16 PASS 0 FAIL
+(audit-recovery2-r11-2310z.log). Runner r11 relaunched 23:07:34Z
+(single instance via /proc cmdline, maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) on 496101 + 792863 cold; 16/62
+done, 16 LOSS(2), WIN 0 unchanged. 496101 escalation note
+inherited: third INDET at 30M -> A30/B30; further INDET ->
+supp60 candidate (manual addendum needed). 11x11 empty board
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.

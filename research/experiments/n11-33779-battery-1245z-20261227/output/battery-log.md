@@ -226,3 +226,40 @@
 - 23/62 done, 23 LOSS(2), WIN 0; fixed audit 23/23 PASS 0
   FAIL; runner r6 continues (908930 + 692706 in flight),
   STOP_AT_WIN active.
+- 22:45:31Z KEY_DONE 908930 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,948,213 4/4 result=2 (budget-exact);
+  third A/B pair-identical 4,546,568 / ttHits 2,594,999 / ttOv
+  603,697 clean; legal 100=100. Non-dual key.
+- 22:47:40Z KEY_DONE 692706 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,356,750 4/4 result=2; third A/B
+  pair-identical 6,238,119 clean; legal 105=105. Non-dual key.
+- 22:55:40Z KEY_DONE 702166 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,000,159 4/4 result=2; third A/B
+  pair-identical 8,196,695 clean; legal 106=106. Non-dual key.
+- 22:55:42Z KEY_DONE 19640 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,685,452 4/4 result=2; third A/B
+  pair-identical 10,233,065 clean; legal 96=96. Non-dual key.
+- 22:59:16Z KEY_DONE 910414 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,229,437 4/4 result=2; third A/B
+  pair-identical 3,732,828 clean; legal 104=104. Non-dual key.
+- 23:03:31Z KEY_DONE 954123 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,518,206 4/4 result=2; third A/B
+  pair-identical 6,427,388 clean; legal 111=111. Non-dual key.
+- 29/62 done, 29 LOSS(2), WIN 0; fixed audit 29/29 PASS 0
+  FAIL; runner r6 continues (954095 + 954068 in flight),
+  STOP_AT_WIN active.
+- 23:14:53Z KEY_DONE 954095 (r6): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,104,295 4/4 result=2; third A/B
+  pair-identical 8,280,738 clean; legal 101=101. Non-dual key.
+- 30/62 done, 30 LOSS(2), WIN 0; runner r6 continues (954068 +
+  576537 in flight), STOP_AT_WIN active.
+- ~23:25Z env reset (9th documented wave) killed runner r6
+  mid-flight with the session sandbox (in-flight 954068 +
+  576537 resume-safe cold; zero published-evidence loss, ck14
+  ecfb517f 30/62). Recovery: kit re-bridged 171/171
+  git-blob-exact, engine pins unchanged, k18cal RECOVERY4
+  bracket PASS 23:39:50Z (gate pp1/pp2 node-exact 2,794,769
+  result=2; third 3,206,199/ttHits 1,825,665/ttOv 66,792
+  clean), fixed audit 30/30 PASS 0 FAIL; runner r7 relaunch
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
+  954068 + 576537 cold.

@@ -191,3 +191,27 @@ moves to the 2150z sandbox lineage; a foreign publish on this
 kit triggers yield per the first-claim precedent. 11x11 empty
 board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch.
+
+Recovery2 addendum (2150z lane, 2026-12-27, ~23:00Z): ~22:51Z
+env reset (9th wave) killed the sandbox with runner r10
+mid-flight; published evidence loss zero (publish-as-you-go).
+Lost in-flight only, all resume-safe cold: 810161 (30M battery
+b-phase, no done marker), 817387 (completed 22:47:48Z,
+unpublished - re-measured), 829604+ (not started). Kit
+re-bridged from main: KIT + 43 DONE markers + 129
+GATE/LEGAL/THIRD per-key raws + raw-k18cal pair + k18cal
+history logs, 194 files git blob SHA-1 exact, 0 mismatch;
+engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce / keys-26781 62aad7b4).
+k18cal RECOVERY2 bracket PASS 23:00:11Z (gate pp1/pp2
+node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean). Fixed audit 44/44 PASS 0 FAIL
+(audit-recovery2-r11-2300z.log). Runner r11 relaunched
+23:00:23Z (single instance via /proc cmdline, maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) on 810161 +
+817387 cold; 817387 re-measured LOSS(2) @15M standard clean
+23:21:12Z (gate 10,169,913 4/4 node-exact, third A/B
+11,978,038 pair-identical clean, legal 109=109) -> 44/62
+done, 44 LOSS(2), WIN 0. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
