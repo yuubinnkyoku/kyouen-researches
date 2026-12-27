@@ -114,3 +114,9 @@
   clean result=2; legal 98=98 PASS). Not dual. 12th key,
   cold-start. 12/62 LOSS(2), WIN 0. 945215 + 945224 in
   flight.
+- 10:26:39Z 945224 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,600,547 4/4 result=2, third A/B
+  pair-identical 4,128,764 / ttHits 2,341,763 / ttOv 352,050
+  clean result=2; legal 109=109 PASS). Not dual. 13th key,
+  cold-start. 13/62 LOSS(2), WIN 0. 945215 + 945227 in
+  flight.
