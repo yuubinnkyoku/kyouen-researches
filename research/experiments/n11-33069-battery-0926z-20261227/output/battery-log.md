@@ -55,3 +55,22 @@
   cold-start. First wave (both dual keys) complete: 2/62
   LOSS(2), WIN 0. 943586 (dual {32892, 33069}) and 945226
   (dual {33069, 33072}) in flight.
+- 09:44:23Z 943586 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 2,897,862 4/4 result=2, third A/B
+  pair-identical 3,292,659 / ttHits 1,883,942 / ttOv 76,181
+  clean result=2; legal 100=100 PASS). Dual-service {32892,
+  33069}: LOSS, no witness for 32892 (2020z stake kit owner
+  adjudication). 3rd key, cold-start.
+- 09:46:54Z 870640 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 2,361,216 4/4 result=2, third A/B
+  pair-identical 2,679,598 / ttHits 1,562,800 / ttOv 18,832
+  clean result=2; legal 109=109 PASS). Not dual. 4th key,
+  cold-start.
+- 09:48:21Z 945226 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,889,180 4/4 result=2, third A/B
+  pair-identical 5,685,505 / ttHits 3,122,557 / ttOv 1,525,785
+  clean result=2; legal 98=98 PASS). Dual-service {33069,
+  33072}: LOSS, no witness change (33072 already CLOSED 1355z).
+  5th key, cold-start. ALL 4 dual keys measured LOSS(2) @15M
+  standard clean: dual wave complete, 5/62 LOSS(2), WIN 0.
+  815787 + 738937 in flight.
