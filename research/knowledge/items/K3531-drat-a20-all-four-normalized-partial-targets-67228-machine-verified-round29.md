@@ -1,6 +1,6 @@
 ---
 id: K3531
-title: "Round29 DRAT a20 sound-mix全16,807 tuples: exact direct CNF x sum19,y sum12で全件UNSAT_VERIFIED・drat-trim VERIFIED exit0、RAT core0・0SAT/0fail/0missing。Integrity全16,807 bad0、fresh sample203/203、controls30checks。K3524(a23)・K3528(a21/a22)と合わせ **normalized partial-spread a20–a23全67,228 tuplesが個別DRAT機械検証済み**（4target solve合計12,365.8752秒・conflicts86,715,586・raw5.927GiB→xz1.393GiB・drat29,862.67秒）"
+title: "Round29 DRAT a20 sound-mix全16,807 tuples: exact direct CNF x sum19,y sum12で全件UNSAT_VERIFIED・drat-trim VERIFIED exit0、RAT core0・0SAT/0fail/0missing。Integrity全16,807 bad0、fresh sample203/203、controls30checks。K3524(a23)・K3528(a21/a22)と合わせ **normalized partial-spread a20–a23全67,228 tuplesが個別DRAT機械検証済み**（4target solve合計12,365.8752秒・conflicts86,715,586・raw5.927GiB→xz1.393GiB・drat29,862.67秒）（round31 K3543がtarget19全16,807もDRAT machine verification→五target a19–a23計84,035 tuples closureへ拡張。存在/境界はK3541参照）"
 kind: verification
 status: verified
 topics: [geometry, verification, search-methods]
@@ -21,6 +21,10 @@ relations:
 - type: related
   target: K3530
   note: "Round29別成果。DRATはnormalized partial-spread a20–a23のmachine-checked UNSAT、K3527/K3530はS0-contained tradeのrigorous bound a≥35 restricted。互いに独立"
+- type: related
+  target: K3543
+  note: "Round31 target19全16807 DRAT VERIFIEDを追加、a19–a23五target84,035 tuple closure。既存a20–a23は同内容で有効"
+
 artifacts:
 - path: research/experiments/w37-drat-a20-round29-20261227/README.md
   role: source

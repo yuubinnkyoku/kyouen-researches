@@ -1,6 +1,6 @@
 ---
 id: K3534
-title: "Restricted S0-contained a35不存在（corrected computational）: a35全66 histograms（k4 mixed(2,1,1,1)60 + k5 all1 six）をdirect 0-1 multiset modelでOR-Tools CP-SAT・HiGHS MILP両engine 66/66 INFEASIBLE（各class sum=7m_s,total35）。Independent auditor別F49 modelでk1..5全252 histogramsも両integer engine INFEASIBLE 252/252。途中factor-7 bug（class sum=m_s→total5 vs y35のvacuous INF）をauditorが検出・両者修正済み。K3527 7|a・K3530 a≤28排除と合わせrestricted nonempty S0-contained tradeはa≥42 conditional computational（a42存在未主張、DRAT/Lean proofなし）"
+title: "Restricted S0-contained a35不存在（corrected computational）: a35全66 histograms（k4 mixed(2,1,1,1)60 + k5 all1 six）をdirect 0-1 multiset modelでOR-Tools CP-SAT・HiGHS MILP両engine 66/66 INFEASIBLE（各class sum=7m_s,total35）。Independent auditor別F49 modelでk1..5全252 histogramsも両integer engine INFEASIBLE 252/252。途中factor-7 bug（class sum=m_s→total5 vs y35のvacuous INF）をauditorが検出・両者修正済み。K3527 7|a・K3530 a≤28排除と合わせrestricted nonempty S0-contained tradeはa≥42 conditional computational（round31 K3541がsolver非依存analytic family c=0,2,5×3 distinct A sides・common.verify validのexplicit a42 tradeを発見、bound sharp・restricted exact minimum42 attained。No-smaller exclusionはconditional computational、DRAT/Farkas/Lean proofなし）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,10 @@ relations:
 - type: related
   target: K3531
   note: "Round30並行成果: DRAT a20完遂でpartial a20–a23全67,228 tuples machine verified。Restricted a35 computational exclusionとは独立"
+- type: related
+  target: K3541
+  note: "Round31 explicit analytic a42 witnesses c=0,2,5 attain a≥42 bound; exact restricted minimum volume42 achieved."
+
 artifacts:
 - path: research/experiments/w37-a35-impossibility-round30-20261227/README.md
   role: source
@@ -52,7 +56,7 @@ artifacts:
 - path: research/experiments/w37-audit-a35-round30-20261227/counterexample_controls_results.json
   role: certificate
   note: "Analytic B-forcing counterexample B={1,2,3,5}, plus corrected-model positive controls dropping u directions feasible35 x validated"
-scope: "Round28/29 restricted model: standard S0に片側Rを含むnonempty disjoint equal-incidence partial-spread tradeのみ。k≤3 analytic K3530、a35 k4/k5全66はcorrected direct0-1 integer CP-SAT/HiGHS exact INFEASIBLE statusesにconditional computational。途中vacuous bug runとanalytic B_forced overclaimは撤回済み。DRAT/LRAT/Farkas/Lean proofなし。K3527/K3530と合わせnonempty restricted tradeはa≥42 conditional computational（a42存在・他spread orbits・general/nonpartial trades・既知a24–28実例・新2cover/Y0非存在は範囲外）。"
+scope: "Round28/29 restricted model: standard S0に片側Rを含むnonempty disjoint equal-incidence partial-spread tradeのみ。k≤3 analytic K3530、a35 k4/k5全66はcorrected direct0-1 integer CP-SAT/HiGHS exact INFEASIBLE statusesにconditional computational。途中vacuous bug runとanalytic B_forced overclaimは撤回済み。DRAT/LRAT/Farkas/Lean proofなし。K3527/K3530と合わせnonempty restricted tradeはa≥42 conditional computational（round31 K3541でa42 explicit analytic witness3件・restricted exact minimum42 achieved、bound sharp。他spread orbits・general/nonpartial trades・既知a24–28実例・新2cover/Y0非存在は範囲外）。"
 evidence: |
   **(1) a35 histograms・修正済みmodel**
   K3527: n0=0,n_s=7m_s(s≠0),Σm_s=a/7。a35でΣm_s=5、B={s:m_s>0},
@@ -117,8 +121,10 @@ evidence: |
   **(5) 帰結・scope**
   K3527 `7|a`、K3530 a7/14/21/28不存在、本項corrected computational a35不存在
   ⇒ restricted S0-contained nonempty tradeは **a≥42 conditional computational**。
-  a42の存在は主張しない。Exact integer solver statuses二engine＋independent
-  own-model全252再現だが、DRAT/LRAT・rational Farkas・Lean proofなし。
+  Round31 K3541がsolver非依存analytic family c=0,2,5でa42 trade3件を明示し
+  boundはsharp・restricted exact minimum42 attained。No-smaller exclusionは
+  exact integer solver statuses二engine＋independent own-model全252再現だが、
+  DRAT/LRAT・rational Farkas・Lean proofなし。
   他spread orbits・非Desarguesian・general/nonpartial trades・既知a24–28実例・
   新2cover/Y0非存在は対象外。K3534はkind computation/status computed
   （K3530 analytic propositionとはtrust baseを区別）。
@@ -137,5 +143,5 @@ k1..5全252 histogramsもown CP-SAT252/252・own HiGHS252/252 INFEASIBLEを再�
 途中class sum=m_sとするfactor-7 bugのvacuous初回runと、B_forced analytic
 overclaim（B={1,2,3,5}反例）は検出後撤回し、最終証拠は修正版integer statuses
 のみ。K3527・K3530と合わせ **restricted nonempty S0-contained tradeは
-a≥42 conditional computational**（a42存在未主張、DRAT/Farkas/Leanなし）。
+a≥42 conditional computational**（round31 K3541でa42 explicit analytic存在・bound sharp／exact minimum42 attained、no-smaller exclusionはDRAT/Farkas/Leanなし）。
 一般trade・既知a24–28実例・新2cover/Y0非存在とは別です。

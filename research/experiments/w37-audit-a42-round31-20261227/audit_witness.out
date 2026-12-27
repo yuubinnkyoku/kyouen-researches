@@ -1,0 +1,49 @@
+RAW sha256: dcf7cf28c0d4131ffd288fa6cebbea93cab6bf3495550ebbeec9d0ec0bf1c3cc
+geometry sha256 lines: 53a28a6d0304a06a9f3f5c3a542a88b974db54fa4d60e529dfab6f88d3e7cbb5 matches round28: True
+S0: {'size': 50, 'L0_line_index': 57, 'Linf_line_index': 0, 'is_spread_pairwise_skew_cover400': True, 'indices_match_round28_certificate': True, 'pack_index': 8, 'pack_spread_matches': True, 'tracked_spread_pack_count': 1176}
+--- cpsat ---
+raw meta: {'status': 'OPTIMAL', 'wall': 0.17901897430419922, 'cpsat_wall': 0.17728860000000002, 'conflicts': 40, 'branches': 4882, 'optimal': True}
+model class counts: {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7} m_s: {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} sum m_s: 6
+equations: {'rows_t_in_F49star_u_in_mu8': 384, 'rhs_one_rows': 336, 'rhs_zero_rows': 48, 'lhs_one_rows': 336, 'mismatches': 0} t0: {'rows': 48, 'x_hits': 0, 'y_at_zero': 0}
+per-u multiset checks:
+  u=0+3w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=0+4w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=1+0w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=2+1w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=2+6w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=5+1w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=5+6w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=6+0w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+A sorted: [66, 75, 84, 86, 95, 104, 108, 117, 128, 137, 146, 148, 159, 168, 170, 179, 190, 199, 210, 212, 221, 230, 232, 241, 254, 272, 274, 283, 292, 301, 305, 314, 316, 334, 343, 345, 356, 358, 367, 376, 385, 396]
+R sorted: [67, 77, 80, 90, 93, 103, 106, 116, 129, 139, 142, 152, 155, 165, 175, 178, 191, 201, 204, 214, 224, 227, 237, 240, 253, 273, 276, 286, 289, 299, 302, 312, 322, 335, 338, 348, 351, 361, 371, 374, 384, 397]
+A_hex: 1002010080500280400014022010080500004002014020140080400805008014020100201100805008040000000000000000
+R_hex: 2001004802009004800401004802401200002001200900401200800480200900480200100480240120080000000000000000
+A lines sha256: 1f18f308a2e8bde4f1f074923dfee30e5b62217fa42f3bf055e0e975685f009a
+R lines sha256: aa1e6fe275a42634bac496177ef65226b661265da70ab11623190c5e7378ddbe
+incidence hist A/R: {'0': 64, '1': 336} {'0': 64, '1': 336} support: 336 edges: 336 components: [[42, 42]]
+common.verify recomputed: ok=True a=True hist={'0': 64, '1': 336} partial=True edges=336 components=[[42, 42]] match_worker=True
+--- highs ---
+raw meta: {'status': 0, 'message': 'Optimization terminated successfully. (HiGHS Status 7: Optimal)', 'wall': 2.9721908569335938}
+model class counts: {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7} m_s: {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} sum m_s: 6
+equations: {'rows_t_in_F49star_u_in_mu8': 384, 'rhs_one_rows': 336, 'rhs_zero_rows': 48, 'lhs_one_rows': 336, 'mismatches': 0} t0: {'rows': 48, 'x_hits': 0, 'y_at_zero': 0}
+per-u multiset checks:
+  u=0+3w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=0+4w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=1+0w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=2+1w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=2+6w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=5+1w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=5+6w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+  u=6+0w distinct=42 mult1=True equalsT=True sha=15bfaa14f308a94f
+A sorted: [65, 73, 81, 89, 97, 105, 110, 118, 127, 135, 143, 151, 156, 164, 172, 180, 196, 197, 209, 217, 218, 226, 234, 242, 255, 271, 279, 287, 288, 296, 308, 309, 317, 333, 341, 349, 354, 362, 370, 378, 379, 395]
+R sorted: [67, 77, 80, 90, 93, 103, 106, 116, 129, 139, 142, 152, 155, 165, 175, 178, 191, 201, 204, 214, 224, 227, 237, 240, 253, 273, 276, 286, 289, 299, 302, 312, 322, 335, 338, 348, 351, 361, 371, 374, 384, 397]
+A_hex: 08000c0404042020200020300101808080008004040406020030001010101080808080404202020202020000000000000000
+R_hex: 2001004802009004800401004802401200002001200900401200800480200900480200100480240120080000000000000000
+A lines sha256: 4b0dd660eeb95b40107c6ff0298c9183159abb2213a0a05c12e68a5b23ed5c10
+R lines sha256: aa1e6fe275a42634bac496177ef65226b661265da70ab11623190c5e7378ddbe
+incidence hist A/R: {'0': 64, '1': 336} {'0': 64, '1': 336} support: 336 edges: 336 components: [[42, 42]]
+common.verify recomputed: ok=True a=True hist={'0': 64, '1': 336} partial=True edges=336 components=[[42, 42]] match_worker=True
+comparison: {'same_T': True, 'T_size': 42, 'T_sha256': '15bfaa14f308a94ff7c1af0644e7ad503376bd0d863679c81e32ff85820bd114', 'same_R_line_set': True, 'R_size': 42, 'R_lines_sha256': 'aa1e6fe275a42634bac496177ef65226b661265da70ab11623190c5e7378ddbe', 'R_hex': '2001004802009004800401004802401200002001200900401200800480200900480200100480240120080000000000000000', 'A_line_sets_equal': False, 'A_overlap_size_cpsat_highs': 0, 'A_symmetric_difference_size': 84, 'A_union_size': 84, 'raw_x_pair_overlap_size': 0, 'A_contains_S0_lines_both': 0, 'A_supports_equal_both': True, 'both_common_verify_ok': True}
+support sha256: 125c0cb8e1a03c8975e3118481362efca72fa2ee1d96a6368588eb1350ea5142 count 336
+AUDIT VERDICT: VALID - Both raw witnesses independently reconstruct to W(3,7) a=42 restricted S0-contained trades. CP-SAT and HiGHS yield different A sets of 42 lines and the same R set of 42 lines. Each side is a 42-line partial spread with support 336 points covered once; supports coincide; equal incidence hist {0:64,1:336}; line sets disjoint; common.verify ok=True for both; all 8-direction multisets equal T with multiplicity one.
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\audit-a42-round31\results.json wall 12.272 s

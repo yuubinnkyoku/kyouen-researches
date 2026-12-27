@@ -1,0 +1,32 @@
+Worker certificate sha256: 451470843d26844020c87302c9889be3b1a1164e392919e81f68cf03ead01d41 bytes 382304
+Worker structural audit: {'rows': 462, 'independent_enumeration_matches_worker_key_set': True, 'count_by_k_independent': {'1': 6, '2': 75, '3': 200, '4': 150, '5': 30, '6': 1}, 'raw_status_counts_cpsat': {'INFEASIBLE': 461, 'OPTIMAL': 1}, 'raw_status_counts_highs': {'2': 461, '0': 1}, 'feasible_keys': [[[1, 2, 3, 4, 5, 6], [1, 1, 1, 1, 1, 1]]], 'only_feasible_is_k6_all_one': True, 'all_summary_checks_pass': True, 'feasible_record_witness_equals_raw_probe': {'cpsat_x_equal': True, 'cpsat_y_equal': True, 'highs_x_equal': True, 'highs_y_equal': True, 'cpsat_branches_equal': True, 'cpsat_conflicts_equal': True}}
+Worker feasible witness == raw probe: {'cpsat_x_equal': True, 'cpsat_y_equal': True, 'highs_x_equal': True, 'highs_y_equal': True, 'cpsat_branches_equal': True, 'cpsat_conflicts_equal': True}
+own progress 25/462 elapsed 15.4s
+own progress 50/462 elapsed 15.6s
+own progress 75/462 elapsed 15.8s
+own progress 100/462 elapsed 16.6s
+own progress 125/462 elapsed 17.4s
+own progress 150/462 elapsed 18.1s
+own progress 175/462 elapsed 18.8s
+own progress 200/462 elapsed 19.5s
+own progress 225/462 elapsed 20.1s
+own progress 250/462 elapsed 20.8s
+own progress 275/462 elapsed 21.4s
+own progress 300/462 elapsed 22.2s
+own progress 325/462 elapsed 23.1s
+own progress 350/462 elapsed 24.0s
+own progress 375/462 elapsed 24.9s
+own progress 400/462 elapsed 25.8s
+own progress 425/462 elapsed 26.7s
+own progress 450/462 elapsed 31.9s
+OWN FEASIBLE/NONSTANDARD 461 {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} CP OPTIMAL HiGHS 0
+own progress 462/462 elapsed 39.0s
+Own counts CP: {'INFEASIBLE': 461, 'OPTIMAL': 1} HiGHS: {'2': 461, '0': 1}
+Own feasible: [(461, {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1})]
+Status disagreements: []
+Own feasible validation CP: {'ok': True, 'a': 42, 'n_x': 42, 'n_y': 42, 'class_counts': {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7}, 'histogram_expected_class_counts': {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7}, 'all_nonsingular': True, 'y_nonzero_set': True, 'equations_rows': 384, 'equation_mismatches': 0, 'directions_checked': 8, 'T_sha256': '15bfaa14f308a94ff7c1af0644e7ad503376bd0d863679c81e32ff85820bd114'}
+Own feasible x sha: e6d33c0e37e6bbde1a156b9227a77f3ada870f14603744292a56b862b87fb0fa y sha: 15bfaa14f308a94ff7c1af0644e7ad503376bd0d863679c81e32ff85820bd114
+Own feasible validation HiGHS: {'ok': True, 'a': 42, 'n_x': 42, 'n_y': 42, 'class_counts': {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7}, 'histogram_expected_class_counts': {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7}, 'all_nonsingular': True, 'y_nonzero_set': True, 'equations_rows': 384, 'equation_mismatches': 0, 'directions_checked': 8, 'T_sha256': '15bfaa14f308a94ff7c1af0644e7ad503376bd0d863679c81e32ff85820bd114'}
+Own feasible highs x sha: 2697bcfdd86ab8f1dd4d8d4477b5f2a8ebf052b40cc9609428c21532bbf1110c y sha: 15bfaa14f308a94ff7c1af0644e7ad503376bd0d863679c81e32ff85820bd114
+VERDICT: CONFIRMED - Worker full-scan summary independently confirmed. All 462 positive histograms (sum m_s=6) were independently enumerated and rerun in own CP-SAT and own SciPy/HiGHS: 461 both infeasible, exactly one feasible histogram k=6 all m_s=1 (m=(1,1,1,1,1,1)). No disagreements or nonstandard statuses; feasible solutions validated for all 8 directions. At a=42, up to the model equivalence, the all-one histogram is the unique feasible positive histogram.
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\audit-a42-round31\own_full_scan_results.json wall 41.089 s

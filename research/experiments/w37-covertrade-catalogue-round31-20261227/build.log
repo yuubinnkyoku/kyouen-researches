@@ -1,0 +1,19 @@
+geometry/assets OK; pair census matches round26: 50798160 pairs, 69 nonzero overlaps
+witnesses: 69 distinct endpoint pairs: 69
+volumes present: [24, 28, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99]
+volumes missing in 24..99: [25, 26, 27, 29, 30, 31, 34]
+overlap<=65: values 65 pairs 50776152 fraction 0.999566756
+overlap>65: values [67, 68, 72, 76] pairs 22008
+classification partial/general: 2 67 partial volumes [32, 24]
+general volumes: [99, 98, 97, 96, 95, 94, 93, 92, 91, 90, 89, 88, 87, 86, 85, 84, 83, 82, 81, 80, 79, 78, 77, 76, 75, 74, 73, 72, 71, 70, 69, 68, 67, 66, 65, 64, 63, 62, 61, 60, 59, 58, 57, 56, 55, 54, 53, 52, 51, 50, 49, 48, 47, 46, 45, 44, 43, 42, 41, 40, 39, 38, 37, 36, 35, 33, 28]
+m2 histogram: {0: 2, 8: 1, 14: 1, 20: 1, 22: 1, 24: 2, 32: 3, 40: 2, 48: 1, 50: 1, 60: 1, 64: 1, 66: 1, 70: 1, 74: 1, 76: 1, 80: 1, 88: 1, 94: 1, 96: 2, 102: 1, 110: 1, 116: 1, 118: 1, 120: 1, 130: 1, 146: 1, 148: 1, 154: 1, 160: 2, 168: 1, 178: 1, 188: 1, 190: 1, 198: 1, 204: 1, 206: 1, 210: 1, 222: 1, 226: 1, 238: 2, 244: 1, 258: 1, 262: 1, 272: 1, 280: 1, 282: 1, 292: 1, 300: 1, 306: 1, 320: 1, 322: 1, 328: 1, 336: 1, 348: 1, 356: 1, 360: 1, 368: 1, 376: 1, 384: 1, 392: 1} range [0, 392]
+all-support connected: True cross-sign connected: True B-stable: True
+known-trade exact matches: []
+ compare a24_first_A_R vol 24 {'catalogue_witnesses': 1, 'witness_overlap': 76, 'witness_s_index': 0, 'witness_t_index': 2, 'oriented_equal_P_T1_N_T2': False, 'swapped_equal_P_T2_N_T1': False, 'coincides_up_to_side_swap': False, 'max_abs_side_overlap': 3, 'difference_side_sizes': {'P_minus_T1': 24, 'N_minus_T2': 22}}
+ compare a24_second_A_R vol 24 {'catalogue_witnesses': 1, 'witness_overlap': 76, 'witness_s_index': 0, 'witness_t_index': 2, 'oriented_equal_P_T1_N_T2': False, 'swapped_equal_P_T2_N_T1': False, 'coincides_up_to_side_swap': False, 'max_abs_side_overlap': 4, 'difference_side_sizes': {'P_minus_T1': 22, 'N_minus_T2': 20}}
+ compare a25_hint_P_N vol 25 {'catalogue_witnesses': 0, 'reason': 'no witness: overlap 75 has pair_count 0 in round26 histogram', 'coincides': False}
+ compare a28_tracked_A_R vol 28 {'catalogue_witnesses': 1, 'witness_overlap': 72, 'witness_s_index': 0, 'witness_t_index': 27, 'oriented_equal_P_T1_N_T2': False, 'swapped_equal_P_T2_N_T1': False, 'coincides_up_to_side_swap': False, 'max_abs_side_overlap': 5, 'difference_side_sizes': {'P_minus_T1': 26, 'N_minus_T2': 23}}
+ compare a25_T0_P_N vol 25 {'catalogue_witnesses': 0, 'reason': 'no witness: overlap 75 has pair_count 0 in round26 histogram', 'coincides': False}
+ compare a25_T1_P_N vol 25 {'catalogue_witnesses': 0, 'reason': 'no witness: overlap 75 has pair_count 0 in round26 histogram', 'coincides': False}
+ compare a25_T2_P_N vol 25 {'catalogue_witnesses': 0, 'reason': 'no witness: overlap 75 has pair_count 0 in round26 histogram', 'coincides': False}
+timing: {'geometry_and_assets': 3.287, 'known10080_load_checks': 5.882, 'pair_census': 2.595, 'witness_selection': 0.003, 'witness_validation': 1.9, 'total': 13.7}

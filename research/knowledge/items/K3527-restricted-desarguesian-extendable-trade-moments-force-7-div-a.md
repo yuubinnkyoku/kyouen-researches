@@ -1,6 +1,6 @@
 ---
 id: K3527
-title: "Rigorous restricted extendable-trade theorem: standard Desarguesian spread S0（F49^2 graphs y=t x）に一方R⊂S0を持つdisjoint equal-incidence partial-spread tradeは、選択L0,L∞∉Rのlinearized graph φ_i(x)=a_i x+b_i x^7 (b_i∈F7)でj=1..6 power-sum/Vandermondeによりn_s≡0 mod7(s≠0), n0=0⇒7|a。故にS0-extendable trade volume25,26,27,29..34,36..等は不存在、a28は126 b-histogramsまで縮約。Round29 K3530がFourier/exact modular rankでa28不存在・a7/14/21も排除→restricted nonempty tradeはa≥35（存在未主張）。Unqualified『全extendable partial spread⇒7|a』はfalse（tracked spread#231 base24 ordinary partial spreadで7∤24）、a24 trade sidesは1176 tracked spreadsに不含で本定理の仮説外（round30 K3534: a35 corrected computational排除→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。a42存在未主張、DRAT/Leanなし）"
+title: "Rigorous restricted extendable-trade theorem: standard Desarguesian spread S0（F49^2 graphs y=t x）に一方R⊂S0を持つdisjoint equal-incidence partial-spread tradeは、選択L0,L∞∉Rのlinearized graph φ_i(x)=a_i x+b_i x^7 (b_i∈F7)でj=1..6 power-sum/Vandermondeによりn_s≡0 mod7(s≠0), n0=0⇒7|a。故にS0-extendable trade volume25,26,27,29..34,36..等は不存在、a28は126 b-histogramsまで縮約。Round29 K3530がFourier/exact modular rankでa28不存在・a7/14/21も排除→restricted nonempty tradeはa≥35（存在未主張）。Unqualified『全extendable partial spread⇒7|a』はfalse（tracked spread#231 base24 ordinary partial spreadで7∤24）、a24 trade sidesは1176 tracked spreadsに不含で本定理の仮説外（round30 K3534: a35 corrected computational排除→restricted nonempty trade最小可能a≥42 conditional computationalへ更新。round31 K3541がsolver非依存analytic a42 explicit witnesses3件→bound sharp・restricted exact minimum42 attained、DRAT/Leanなし）"
 kind: proposition
 status: proved
 topics: [geometry, certificates]
@@ -23,7 +23,10 @@ relations:
   note: "Known10080は内部spread S0を持たず、その意味でS0-contained trade side hypothesisを満たさない。Known spreads/tradeの一部のみ。"
 - type: related
   target: K3534
-  note: "Round30 K3534がa35全66 histogramsをcorrected integer CP-SAT/HiGHS両engine INFEASIBLE→最小可能a≥42 conditional computationalへ更新。a42存在未主張"
+  note: "Round30 K3534がa35全66 histogramsをcorrected integer CP-SAT/HiGHS両engine INFEASIBLE→最小可能a≥42 conditional computationalへ更新。Round31 K3541がanalytic c=0,2,5のexplicit a42 trades3件→bound sharp・exact minimum42 attained"
+- type: related
+  target: K3541
+  note: "Round31 analytic c=0,2,5 family yields3 explicit restricted a42 trades; a≥42 bound sharp and minimum42 attained."
 
 artifacts:
 - path: research/experiments/w37-extendable-moments-round28-20261227/REPORT.md
@@ -38,7 +41,7 @@ artifacts:
 - path: research/experiments/w37-extendable-moments-round28-20261227/README.md
   role: source
   note: "verdict要約・scope・files"
-scope: "標準Desarguesian spread S0={graphs y=t x,t∈F49}∪{vertical line}とそのR⊂S0（L0,L∞∉R選択）を含み、disjoint partial spread AがRと同じ点incidence vectorを持つtradeに限定したhuman-checkable algebra proof。S0-contained symmetric self-adjoint map parametrization、n0=0 genuine trade条件、a<49等を確認。任意のspread orbit/非Desarguesian spreads・S0を片側に含まない一般trade・a28存在・新2cover/Y0非存在は含まない。Finite checks補助、computer-assisted theoremではない。 Round29 K3530によりa28不在・a7/14/21不在が追加証明され、本定理と合わせrestricted nonempty tradeはa≥35（存在未主張）。 Round30 Round30 K3534がa35全66 histogramsをcorrected integer CP-SAT/HiGHS両engine INFEASIBLE→最小可能a≥42 conditional computationalへ更新。a42存在未主張。"
+scope: "標準Desarguesian spread S0={graphs y=t x,t∈F49}∪{vertical line}とそのR⊂S0（L0,L∞∉R選択）を含み、disjoint partial spread AがRと同じ点incidence vectorを持つtradeに限定したhuman-checkable algebra proof。S0-contained symmetric self-adjoint map parametrization、n0=0 genuine trade条件、a<49等を確認。任意のspread orbit/非Desarguesian spreads・S0を片側に含まない一般trade・a28存在・新2cover/Y0非存在は含まない。Finite checks補助、computer-assisted theoremではない。 Round29 K3530によりa28不在・a7/14/21不在が追加証明され、本定理と合わせrestricted nonempty tradeはa≥35（存在未主張）。 Round30 K3534がa35全66 histogramsをcorrected integer CP-SAT/HiGHS両engine INFEASIBLE→最小可能a≥42 conditional computationalへ更新。Round31 K3541がsolver非依存analytic c=0,2,5×3 distinct A sidesでa42 explicit tradeを構成→bound sharp・restricted exact minimum42 attained（存在はunconditional、no-smaller exclusionはconditional computational）。"
 evidence: |
   **(1) 対象と自己随伴linearized mapsのexact parametrization**
   W(3,7) symplectic trace model V=F49²、β((x,y),(x',y'))=Tr(x y'−x' y)。

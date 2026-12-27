@@ -1,0 +1,33 @@
+progress 25/462 elapsed 11.2s
+progress 50/462 elapsed 11.4s
+progress 75/462 elapsed 11.6s
+progress 100/462 elapsed 12.3s
+progress 125/462 elapsed 12.9s
+progress 150/462 elapsed 13.4s
+progress 175/462 elapsed 13.9s
+progress 200/462 elapsed 14.4s
+progress 225/462 elapsed 14.9s
+progress 250/462 elapsed 15.3s
+progress 275/462 elapsed 15.8s
+progress 300/462 elapsed 16.4s
+progress 325/462 elapsed 17.3s
+progress 350/462 elapsed 18.1s
+progress 375/462 elapsed 18.8s
+progress 400/462 elapsed 19.6s
+progress 425/462 elapsed 20.3s
+progress 450/462 elapsed 24.5s
+FEASIBLE-CANDIDATE 461 {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} CP OPTIMAL {'ok': True, 'a': 42, 'n_x': 42, 'n_y': 42, 'class_counts': {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7}, 'histogram_ok': True, 'all_nonsingular': True, 'y_nonzero_set': True, 'directions_checked': 8, 'per_u': [{'u': [0, 3], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [0, 4], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [1, 0], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [2, 1], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [2, 6], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [5, 1], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [5, 6], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [6, 0], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}], 'vehicle_status': 'OPTIMAL'} HiGHS 0 {'ok': True, 'a': 42, 'n_x': 42, 'n_y': 42, 'class_counts': {'1': 7, '2': 7, '3': 7, '4': 7, '5': 7, '6': 7}, 'histogram_ok': True, 'all_nonsingular': True, 'y_nonzero_set': True, 'directions_checked': 8, 'per_u': [{'u': [0, 3], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [0, 4], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [1, 0], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [2, 1], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [2, 6], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [5, 1], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [5, 6], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}, {'u': [6, 0], 'all_42_distinct': True, 'equals_T': True, 'zero_hits': 0}], 'max_integrality_deviation': 3.8757885789664215e-13, 'vehicle_status': 0}
+progress 462/462 elapsed 31.5s
+status counts CP-SAT: {'INFEASIBLE': 461, 'OPTIMAL': 1}
+status counts HiGHS: {'2': 461, '0': 1}
+feasible count: 1 indices: [461]
+  FEASIBLE idx 461 k 6 m {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1} profile [1, 1, 1, 1, 1, 1] CP OPTIMAL 0.39630699157714844 HiGHS 0 5.951036691665649 valid True True
+both infeasible: 461 / 462
+disagreements: [] nonstandard: [] validation_failures: []
+CONTROL k6_all_one_relax_u1 CP OPTIMAL nx 42 HiGHS 0 nx 42 valid True True full8 {'cpsat': 'OPTIMAL', 'highs_milp': 0}
+CONTROL k2_m3_3_relax_u1 CP OPTIMAL nx 42 HiGHS 0 nx 42 valid True True full8 {'cpsat': 'INFEASIBLE', 'highs_milp': 2}
+CONTROL k4_m3_1_1_1_relax_u1 CP OPTIMAL nx 42 HiGHS 0 nx 42 valid True True full8 {'cpsat': 'INFEASIBLE', 'highs_milp': 2}
+CONTROL k5_m2_1_1_1_1_relax_u1 CP OPTIMAL nx 42 HiGHS 0 nx 42 valid True True full8 {'cpsat': 'INFEASIBLE', 'highs_milp': 2}
+total wall seconds: 41.641
+VERDICT: a=42 restricted S0-contained trade EXISTS: the k=6 all-one histogram m=(1,1,1,1,1,1) is FEASIBLE/OPTIMAL in both CP-SAT and HiGHS MILP with exact 8-direction multiset validation. All feasible histograms are listed in summary.feasible_indices. Combined with inherited K3527/K3530/K3534 exclusions below 42, 42 is the exact minimum possible volume in this restricted model.
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\a42-restricted-round31\certificate.json
