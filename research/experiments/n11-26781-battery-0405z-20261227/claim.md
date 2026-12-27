@@ -111,3 +111,15 @@ impact disclosed); measurement ownership moves to the 1130z
 sandbox lineage, foreign publish triggers yield per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch.
+
+Recovery addendum 2 (1130z, 2026-12-27, ~12:18Z reset): the
+same env reset that killed the 30541 r2 runner also killed
+this battery's runner r6 (launched 12:06:40Z). In-flight
+810161 + 806746 resume-safe cold; zero completed-but-
+unpublished keys, measured-evidence loss zero. Kit re-bridged
+171/171 blob-sha1-exact, engine pins unchanged, k18cal
+RECOVERY bracket PASS 12:51:09Z, fixed audit 31/31 PASS
+0 FAIL. Runner r7 relaunches on the same protocol (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached). 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.

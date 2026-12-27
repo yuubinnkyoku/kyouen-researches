@@ -202,3 +202,16 @@
   STOP_AT_WIN, budget 100000s, setsid detached); measurement
   ownership moves to the 1130z sandbox lineage, foreign
   publish triggers yield.
+- ~12:18Z env reset killed runner r6 mid-flight with its
+  session sandbox (same reset as the 30541 r2 death, both
+  runners of the 1130z lane lost) - in-flight 810161 + 806746
+  resume-safe cold (no done markers, no completed-but-
+  unpublished keys; measured-evidence loss ZERO for this
+  battery). Recovery: kit re-bridged 171/171 blob-sha1-exact,
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce), k18cal RECOVERY
+  bracket PASS 12:51:09Z (gate 2,794,769 node-exact pp1/pp2,
+  third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean), fixed
+  audit 31/31 PASS 0 FAIL; runner r7 relaunch next (single
+  instance, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) on 810161 + 806746 cold.
