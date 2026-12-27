@@ -77,10 +77,16 @@ artifacts:
 - path: research/experiments/w37-audit-full-round26-20261227/results_full_round26.json
   role: certificate
   note: "全集約: a23/a21/a22各16807=50,421行全8fields+capped zero mismatches、totals exact、wall a23326.359秒/a21303.264秒/a22追加"
+- path: research/experiments/w37-audit-a20-round27-20261227/results_a20_round27.json
+  role: certificate
+  note: "round27 full independent a20:16807/16807 rows zero mismatches、nodes13,200,615,552/leaves54,306/Dleaves161,532/invocations206,892 exexact一致、sound mix provenanceも独立再現"
+- path: research/experiments/w37-audit-a20-round27-20261227/compare_a20.log
+  role: log
+  note: "wall292.516秒16workers、all_fields_equal true、raw provenance8294+1890+6623一致、Dleaves old111852→new161532"
 - path: research/experiments/w37-partial-general-round24-20261227/REPORT.md
   role: source
   note: "一般TARGET分解の完全性証明とa21/a22前段exact negatives、round23 bug修正監査の詳細"
-scope: "Round22でcomputationalに確立したWLOG P0=line0,N1,N13,N19下のcustom C++ exact crosser-backtracking computer-assisted exclusion。a23 homogeneous fully-fixed single binary全16807 tuples found0/capped0、a24正control・a20–22回帰・single/multi-thread determinism・audit合格。Round26は別実装indep_enumerator.cppでa23・a21・a22各全16,807行を完全独立再列挙し全50,421行zero mismatches。Normalization/GQ decomposition/early necessary pruning/C++実装正しさに依存しDRAT/Lean/formal proofなし。A≤23 nonpartialはcompact CP-SAT conditional、partialはexhaustive conditional。よって全trade a<24不存在・最小volume exactly24はconditional computational。Strict combinatorial下界a≥15不変。新2cover/非対称2cover/固定Y0非存在を意味しない。"
+scope: "Round22でcomputationalに確立したWLOG P0=line0,N1,N13,N19下のcustom C++ exact crosser-backtracking computer-assisted exclusion。a23 homogeneous fully-fixed single binary全16807 tuples found0/capped0、a24正control・a20–22回帰・single/multi-thread determinism・audit合格。Round26は別実装indep_enumerator.cppでa23・a21・a22各全16,807行、Round27は同別実装mode a20でa20全16,807行を完全独立再列挙し4 target合計67,228行zero mismatches（a20 sound mixの8294+1890+6623やDleaves増加まで一致）。Normalization/GQ decomposition/early necessary pruning/C++実装正しさに依存し、whole-tuple DRAT/Lean formal proofはRound27 pilot対象外の全数には未達。A≤23 nonpartialはcompact CP-SAT conditional、partialはexhaustive conditional。よって全trade a<24不存在・最小volume exactly24はconditional computational。Strict combinatorial下界a≥15不変。新2cover/非対称2cover/固定Y0非存在を意味しない。"
 evidence: |
   **(1) TARGET23 NN15 homogeneous run**
   Round24 generalized solverの一般分解（a=23）:
@@ -178,6 +184,17 @@ evidence: |
     構造の異なる別実装のfull再列挙とも完全一致。ただしbinary/sourceは
     mathematical proofやDRATではなく、両実装が共有し得るWLOG/GQ分解の
     数学的前提・geometry/hash系は依然conditional/computational。
+  **(2d) Round27 full independent a20 reproduction — 4 targets合計67,228行zero mismatches**
+  Round27はa20 sound-mix certificate（K3482）も同unmodified独立実装mode a20で
+  全16,807行再列挙。Wall292.516秒16workers、nodes13,200,615,552、
+  leaves54,306、Dleaves161,532、invocations206,892、exactCalls/found/capped0。
+  Tracked finalと全field zero mismatches、source mix
+  `{prefix exactCalls0_proven8294, fixed affected rerun1890, resume fixed6623}`、
+  affected Dleaves111,852→161,532（increased1721/equal169/decreased0）まで独立一致。
+  よってpartial-spread a20/a21/a22/a23 **全4 target・合計67,228行**が
+  構造の異なる独立実装により完全再現。Capstoneのcomputational基盤は
+  単一実装依存ではなくなった。依然DRAT/Lean/formal proofではなく、
+  共有されるWLOG/GQ分解の数学的前提はconditional。
 
   **(3) Capstone: all a<24 excluded → minimum volume exactly24 conditional computational**
   Round24 K3484までにpartial-spread a15..22消去（a15..19 round9 CP-SAT、

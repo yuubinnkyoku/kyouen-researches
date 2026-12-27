@@ -1,0 +1,40 @@
+{
+ "target_a": 23,
+ "tuples_expected": 16807,
+ "tuples_unsat_verified": 16807,
+ "sat": 0,
+ "proof_failures": 0,
+ "missing": 0,
+ "drat_verified": 16807,
+ "proof_mode": {
+  "deletion_free": 16807
+ },
+ "proof_files": 16807,
+ "proof_xz_bytes": 375222968,
+ "proof_raw_bytes": 1627356324,
+ "solve_s_sum": 2873.5125,
+ "conflicts_sum": 21999482,
+ "drat_time_s_sum": 6560.811,
+ "drat_res_steps_sum": 635122438,
+ "drat_rat_core_sum": 0,
+ "artifact_integrity": {
+  "checked": 16807,
+  "bad_count": 0,
+  "bad_first": [],
+  "all_xz_and_raw_sha_match": true,
+  "total_xz_bytes": 375222968,
+  "total_raw_bytes": 1627356324,
+  "proof_files_count": 16807,
+  "expected_files": 16807,
+  "unexpected_files": []
+ },
+ "reverify_sample": {
+  "ok": 209,
+  "selected": 209,
+  "bad": 0
+ },
+ "results_sorted_sha256": "f299553966bab9fe98344806d00054736290777b1be483e8ff68b4c9a3e668b9",
+ "ledger": "full/results_sorted.tsv",
+ "summary": "full/results_summary_all.json",
+ "proofs_dir": "full/proofs"
+}

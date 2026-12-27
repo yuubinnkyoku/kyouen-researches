@@ -1,0 +1,272 @@
+{
+ "a20": {
+  "exit": 0,
+  "stderr_bytes": 0,
+  "stdout_sha256": "e2e79e29d09334b5d861a746d32eaac564e284f376527dc90d57a841a1b5a262",
+  "rows": [
+   {
+    "idx": 0,
+    "mode": "a20",
+    "crossers": [
+     "1",
+     "13",
+     "19",
+     "22",
+     "29",
+     "36",
+     "43",
+     "50"
+    ],
+    "nodes": 855872,
+    "leaves_by_k": {
+     "19": 3
+    },
+    "completionsTried": 3,
+    "Dleaves": 0,
+    "invocations": 3,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "found": 0,
+    "recCallsAll": 0,
+    "recNodesAll": 0,
+    "recSolutionsAll": 0,
+    "tracked_final_fields": [
+     "0",
+     "1,13,19,22,29,36,43,50,",
+     "855872",
+     "0",
+     "k19:3,",
+     "3",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "compare_to_tracked_final": {
+     "crossers_equal": true,
+     "nodes_equal": true,
+     "capped_zero": true,
+     "leaves_equal": true,
+     "leaves_text_equal": true,
+     "tried_equal": true,
+     "Dleaves_equal": true,
+     "exactCalls_equal": true,
+     "exactNodes_equal": true,
+     "found_equal": true,
+     "source": "prefix_exactCalls0_proven"
+    },
+    "all_data_fields_equal": true
+   },
+   {
+    "idx": 4,
+    "mode": "a20",
+    "crossers": [
+     "1",
+     "13",
+     "19",
+     "22",
+     "29",
+     "36",
+     "43",
+     "54"
+    ],
+    "nodes": 826857,
+    "leaves_by_k": {
+     "18": 1,
+     "19": 2
+    },
+    "completionsTried": 3,
+    "Dleaves": 7,
+    "invocations": 9,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "found": 0,
+    "recCallsAll": 0,
+    "recNodesAll": 0,
+    "recSolutionsAll": 0,
+    "tracked_final_fields": [
+     "4",
+     "1,13,19,22,29,36,43,54,",
+     "826857",
+     "0",
+     "k18:1,k19:2,",
+     "3",
+     "7",
+     "0",
+     "0",
+     "0"
+    ],
+    "compare_to_tracked_final": {
+     "crossers_equal": true,
+     "nodes_equal": true,
+     "capped_zero": true,
+     "leaves_equal": true,
+     "leaves_text_equal": true,
+     "tried_equal": true,
+     "Dleaves_equal": true,
+     "exactCalls_equal": true,
+     "exactNodes_equal": true,
+     "found_equal": true,
+     "source": "pback_fixed.exe(dmask.zero) list rerun"
+    },
+    "all_data_fields_equal": true
+   },
+   {
+    "idx": 7,
+    "mode": "a20",
+    "crossers": [
+     "1",
+     "13",
+     "19",
+     "22",
+     "29",
+     "36",
+     "44",
+     "50"
+    ],
+    "nodes": 820512,
+    "leaves_by_k": {
+     "18": 1,
+     "19": 2
+    },
+    "completionsTried": 3,
+    "Dleaves": 7,
+    "invocations": 9,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "found": 0,
+    "recCallsAll": 0,
+    "recNodesAll": 0,
+    "recSolutionsAll": 0,
+    "tracked_final_fields": [
+     "7",
+     "1,13,19,22,29,36,44,50,",
+     "820512",
+     "0",
+     "k18:1,k19:2,",
+     "3",
+     "7",
+     "0",
+     "0",
+     "0"
+    ],
+    "compare_to_tracked_final": {
+     "crossers_equal": true,
+     "nodes_equal": true,
+     "capped_zero": true,
+     "leaves_equal": true,
+     "leaves_text_equal": true,
+     "tried_equal": true,
+     "Dleaves_equal": true,
+     "exactCalls_equal": true,
+     "exactNodes_equal": true,
+     "found_equal": true,
+     "source": "pback_fixed.exe(dmask.zero) list rerun"
+    },
+    "all_data_fields_equal": true
+   },
+   {
+    "idx": 7890,
+    "mode": "a20",
+    "crossers": [
+     "1",
+     "13",
+     "19",
+     "25",
+     "31",
+     "36",
+     "43",
+     "51"
+    ],
+    "nodes": 808803,
+    "leaves_by_k": {
+     "18": 26,
+     "19": 108
+    },
+    "completionsTried": 134,
+    "Dleaves": 588,
+    "invocations": 696,
+    "exactCalls": 0,
+    "exactNodes": 0,
+    "found": 0,
+    "recCallsAll": 0,
+    "recNodesAll": 0,
+    "recSolutionsAll": 0,
+    "tracked_final_fields": [
+     "7890",
+     "1,13,19,25,31,36,43,51,",
+     "808803",
+     "0",
+     "k18:26,k19:108,",
+     "134",
+     "588",
+     "0",
+     "0",
+     "0"
+    ],
+    "compare_to_tracked_final": {
+     "crossers_equal": true,
+     "nodes_equal": true,
+     "capped_zero": true,
+     "leaves_equal": true,
+     "leaves_text_equal": true,
+     "tried_equal": true,
+     "Dleaves_equal": true,
+     "exactCalls_equal": true,
+     "exactNodes_equal": true,
+     "found_equal": true,
+     "source": "pback_fixed.exe(dmask.zero) list rerun"
+    },
+    "all_data_fields_equal": true
+   }
+  ]
+ },
+ "a24": {
+  "exit": 0,
+  "stderr_bytes": 0,
+  "stdout_sha256": "b55bfaab2213c9adedd9f38526fcf5f72ad226500e43dcdafbee1e424d55ace8",
+  "rows": [
+   {
+    "idx": 7890,
+    "mode": "a24",
+    "crossers": [
+     "1",
+     "13",
+     "19",
+     "25",
+     "31",
+     "36",
+     "43",
+     "51"
+    ],
+    "nodes": 45617,
+    "leaves_by_k": {
+     "20": 4,
+     "21": 14,
+     "22": 47,
+     "23": 75
+    },
+    "completionsTried": 140,
+    "Dleaves": 8593,
+    "invocations": 8668,
+    "exactCalls": 1,
+    "exactNodes": 16,
+    "found": 1,
+    "recCallsAll": 1,
+    "recNodesAll": 0,
+    "recSolutionsAll": 0
+   }
+  ]
+ },
+ "a24_known_control_checks": {
+  "nodes": true,
+  "leaves": true,
+  "tried": true,
+  "Dleaves": true,
+  "exactCalls": true,
+  "exactNodes": true,
+  "found": true,
+  "invocations": true
+ },
+ "all_ok": true
+}

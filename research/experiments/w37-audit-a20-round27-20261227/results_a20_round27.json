@@ -1,0 +1,951 @@
+{
+ "mode": "a20",
+ "target_a": 20,
+ "NN": 12,
+ "n_tuples_expected": 16807,
+ "tracked_rows": 16807,
+ "indep_rows": 16807,
+ "rows_compared": 16807,
+ "fields_compared": [
+  "crossers",
+  "nodes",
+  "leavesByK",
+  "completionsTried",
+  "Dleaves",
+  "exactCalls",
+  "exactNodes",
+  "found",
+  "capped"
+ ],
+ "mismatches": [],
+ "mismatch_count": 0,
+ "all_fields_equal": true,
+ "normalized_col0_9_exact_text_mismatch_count": 0,
+ "normalized_col0_9_exact_text_mismatches": [],
+ "normalized_numeric_mismatch_count": 0,
+ "indep_invariant_violations": [],
+ "indep_invariant_violation_count": 0,
+ "indep_zero_field_violations": [],
+ "indep_zero_field_violation_count": 0,
+ "tuple_formula_mismatch_count": 0,
+ "problems": [],
+ "problem_count": 0,
+ "workers": [
+  {
+   "worker": 0,
+   "log": "worker_00.tsv",
+   "rows": 1051,
+   "lo": 0,
+   "hi": 1050,
+   "contiguous": true,
+   "log_bytes": 68086,
+   "log_sha256": "a7f3820f080633c7fad662e65dcb77106b747da7f141ce9cf843109b9f6af797"
+  },
+  {
+   "worker": 1,
+   "log": "worker_01.tsv",
+   "rows": 1051,
+   "lo": 1051,
+   "hi": 2101,
+   "contiguous": true,
+   "log_bytes": 68959,
+   "log_sha256": "a15e419642a412aba5f7d2eb3c1317f7e612bf49654befae0088c44bbadcc43e"
+  },
+  {
+   "worker": 2,
+   "log": "worker_02.tsv",
+   "rows": 1051,
+   "lo": 2102,
+   "hi": 3152,
+   "contiguous": true,
+   "log_bytes": 69555,
+   "log_sha256": "4c356a4d1fba3f007bd468a9f480320c385fa597f4ea6fc94778ecd3cd99e1aa"
+  },
+  {
+   "worker": 3,
+   "log": "worker_03.tsv",
+   "rows": 1051,
+   "lo": 3153,
+   "hi": 4203,
+   "contiguous": true,
+   "log_bytes": 69023,
+   "log_sha256": "d6865255914fe358c473fd3e0412b469f22b2ee8c927f762ba71519ff69d75f8"
+  },
+  {
+   "worker": 4,
+   "log": "worker_04.tsv",
+   "rows": 1051,
+   "lo": 4204,
+   "hi": 5254,
+   "contiguous": true,
+   "log_bytes": 68704,
+   "log_sha256": "8e4962d057a9e826d1d19a771abeb138b66e62a9d074e1a1113f3355c067da9b"
+  },
+  {
+   "worker": 5,
+   "log": "worker_05.tsv",
+   "rows": 1051,
+   "lo": 5255,
+   "hi": 6305,
+   "contiguous": true,
+   "log_bytes": 69055,
+   "log_sha256": "cb600acc5e1e63e9c8e059511b2c47caf03c49f2f4d66a527fefb59cde9690f1"
+  },
+  {
+   "worker": 6,
+   "log": "worker_06.tsv",
+   "rows": 1051,
+   "lo": 6306,
+   "hi": 7356,
+   "contiguous": true,
+   "log_bytes": 69695,
+   "log_sha256": "a52c86860aa6e45af571ac96328a2af877980340777075b3ef17a10c82fe5a05"
+  },
+  {
+   "worker": 7,
+   "log": "worker_07.tsv",
+   "rows": 1050,
+   "lo": 7357,
+   "hi": 8406,
+   "contiguous": true,
+   "log_bytes": 69391,
+   "log_sha256": "6974475c46f043f56a3281835182323a9cf2987317bbf14a3ffcc66a52a3b65e"
+  },
+  {
+   "worker": 8,
+   "log": "worker_08.tsv",
+   "rows": 1050,
+   "lo": 8407,
+   "hi": 9456,
+   "contiguous": true,
+   "log_bytes": 69823,
+   "log_sha256": "2d2a2d9e7870c7f1ec0075f0ce6d25eecde8ea41eca98ffd92363bc7c8ed8ba1"
+  },
+  {
+   "worker": 9,
+   "log": "worker_09.tsv",
+   "rows": 1050,
+   "lo": 9457,
+   "hi": 10506,
+   "contiguous": true,
+   "log_bytes": 69573,
+   "log_sha256": "4a756aad367d920bdda11e573f1acdc72f38858898d32beaf1311d3413429750"
+  },
+  {
+   "worker": 10,
+   "log": "worker_10.tsv",
+   "rows": 1050,
+   "lo": 10507,
+   "hi": 11556,
+   "contiguous": true,
+   "log_bytes": 70048,
+   "log_sha256": "b581546b7d4c94e093a508266a0fe05f5d739f32a8cc85342371ffdfb4f20353"
+  },
+  {
+   "worker": 11,
+   "log": "worker_11.tsv",
+   "rows": 1050,
+   "lo": 11557,
+   "hi": 12606,
+   "contiguous": true,
+   "log_bytes": 70296,
+   "log_sha256": "0b687dc1248a0f9265dcb5f2266f12a443bb5fa323302ab09723711af1dd1235"
+  },
+  {
+   "worker": 12,
+   "log": "worker_12.tsv",
+   "rows": 1050,
+   "lo": 12607,
+   "hi": 13656,
+   "contiguous": true,
+   "log_bytes": 70223,
+   "log_sha256": "3e730df8e992acec905590e3bac570561e0d0bbaf3ca00f6e24bcf521b9e6ace"
+  },
+  {
+   "worker": 13,
+   "log": "worker_13.tsv",
+   "rows": 1050,
+   "lo": 13657,
+   "hi": 14706,
+   "contiguous": true,
+   "log_bytes": 69886,
+   "log_sha256": "8f52aa7e448687495d45e36af9243078d2250b96cce99e517250817929f56f0c"
+  },
+  {
+   "worker": 14,
+   "log": "worker_14.tsv",
+   "rows": 1050,
+   "lo": 14707,
+   "hi": 15756,
+   "contiguous": true,
+   "log_bytes": 70249,
+   "log_sha256": "56540efe7825d3ff7c91dffc6a73707298d7181872ec3589b067d8cb6d99aee9"
+  },
+  {
+   "worker": 15,
+   "log": "worker_15.tsv",
+   "rows": 1050,
+   "lo": 15757,
+   "hi": 16806,
+   "contiguous": true,
+   "log_bytes": 70224,
+   "log_sha256": "063d452e217b9907c2c8dc17a053cac55238d127e3e4871bbeede8210c16e319"
+  }
+ ],
+ "worker_ranges": [
+  [
+   0,
+   1050,
+   1051,
+   1051,
+   true
+  ],
+  [
+   1051,
+   2101,
+   1051,
+   1051,
+   true
+  ],
+  [
+   2102,
+   3152,
+   1051,
+   1051,
+   true
+  ],
+  [
+   3153,
+   4203,
+   1051,
+   1051,
+   true
+  ],
+  [
+   4204,
+   5254,
+   1051,
+   1051,
+   true
+  ],
+  [
+   5255,
+   6305,
+   1051,
+   1051,
+   true
+  ],
+  [
+   6306,
+   7356,
+   1051,
+   1051,
+   true
+  ],
+  [
+   7357,
+   8406,
+   1050,
+   1050,
+   true
+  ],
+  [
+   8407,
+   9456,
+   1050,
+   1050,
+   true
+  ],
+  [
+   9457,
+   10506,
+   1050,
+   1050,
+   true
+  ],
+  [
+   10507,
+   11556,
+   1050,
+   1050,
+   true
+  ],
+  [
+   11557,
+   12606,
+   1050,
+   1050,
+   true
+  ],
+  [
+   12607,
+   13656,
+   1050,
+   1050,
+   true
+  ],
+  [
+   13657,
+   14706,
+   1050,
+   1050,
+   true
+  ],
+  [
+   14707,
+   15756,
+   1050,
+   1050,
+   true
+  ],
+  [
+   15757,
+   16806,
+   1050,
+   1050,
+   true
+  ]
+ ],
+ "tracked_line_endings": "CRLF",
+ "worker_log_line_endings": "CRLF",
+ "aggregate_tracked": {
+  "total_nodes": 13200615552,
+  "leaves_by_k": {
+   "16": 126,
+   "18": 8820,
+   "19": 45360
+  },
+  "total_leaves": 54306,
+  "tried": 54306,
+  "dleaves": 161532,
+  "invocations": null,
+  "exactCalls": 0,
+  "exactNodes": 0,
+  "found": 0,
+  "capped": 0,
+  "rows_with_leaves": 6342
+ },
+ "aggregate_indep": {
+  "total_nodes": 13200615552,
+  "leaves_by_k": {
+   "16": 126,
+   "18": 8820,
+   "19": 45360
+  },
+  "total_leaves": 54306,
+  "tried": 54306,
+  "dleaves": 161532,
+  "invocations": 206892,
+  "exactCalls": 0,
+  "exactNodes": 0,
+  "found": 0,
+  "capped": 0,
+  "rows_with_leaves": 6342
+ },
+ "tracked_implied_invocations": 206892,
+ "tracked_implied_invocations_equals_indep": true,
+ "aggregate_mismatches": [],
+ "summary_crosscheck": {
+  "row_and_total": {
+   "tuples_expected": true,
+   "tuples_completed": true,
+   "missing_empty": true,
+   "found_empty": true,
+   "total_nodes": true,
+   "leaves_by_k": true,
+   "total_leaves": true,
+   "completionsTried": true,
+   "Dleaves_final": true,
+   "exactCalls": true,
+   "exactNodes": true,
+   "tuples_capped": true,
+   "found_count": true,
+   "rows_with_leaves": true,
+   "rows_with_klt19_leaves": true,
+   "rows_with_Dleaves": true,
+   "max_nodes_tuple": true,
+   "min_nodes_tuple": true,
+   "source_counts": true
+  },
+  "sound_coverage": {
+   "prefix_0_9364_rows": true,
+   "prefix_all_exactCalls0": true,
+   "prefix_dmask_unaffected_rows_kept": true,
+   "resume_fixed_exactCover_rows_kept_unaffected_by_dmask": true,
+   "affected_rows_rerun_with_fully_fixed_binary": true,
+   "affected_fixed_binary_is_dmask_and_exactcover_fixed": true,
+   "invariance_checks_failed": true,
+   "Dleaves_old_sum_affected": true,
+   "Dleaves_new_sum_affected": true,
+   "affected_rows_Dleaves_increased": true,
+   "affected_rows_Dleaves_equal": true,
+   "affected_rows_Dleaves_decreased": true
+  }
+ },
+ "summary_crosscheck_all_ok": true,
+ "round24_a20_regression_crosscheck": {
+  "regression_present": true,
+  "matched_count": true,
+  "mismatches_empty": true,
+  "matched_indices_expected": true,
+  "matched_indices_all_agree": true,
+  "idx4_Dleaves": true,
+  "idx7_Dleaves": true,
+  "idx7890_nodes": true,
+  "idx7890_Dleaves": true,
+  "all_found0_capped0": true,
+  "round23_a20_leaves_equal": true
+ },
+ "round24_crosscheck_all_ok": true,
+ "extrema_tracked": {
+  "max_nodes": {
+   "idx": 9219,
+   "nodes": 1461072
+  },
+  "min_nodes": {
+   "idx": 6278,
+   "nodes": 730146
+  },
+  "max_Dleaves": {
+   "idx": 149,
+   "Dleaves": 588
+  },
+  "max_total_leaves": {
+   "idx": 149,
+   "leaves": 134,
+   "leaves_by_k": {
+    "18": 26,
+    "19": 108
+   }
+  }
+ },
+ "extrema_indep": {
+  "max_nodes": {
+   "idx": 9219,
+   "nodes": 1461072
+  },
+  "min_nodes": {
+   "idx": 6278,
+   "nodes": 730146
+  },
+  "max_Dleaves": {
+   "idx": 149,
+   "Dleaves": 588
+  },
+  "max_total_leaves": {
+   "idx": 149,
+   "leaves": 134,
+   "leaves_by_k": {
+    "18": 26,
+    "19": 108
+   }
+  }
+ },
+ "extrema_equal": true,
+ "row_classes": {
+  "rows_with_leaves": 6342,
+  "rows_with_klt19_leaves": 1890,
+  "rows_with_Dleaves": 1890,
+  "rows_only_k19_leaves": 4452,
+  "rows_with_no_leaf": 10465,
+  "leaf_key_patterns": {
+   "none": 10465,
+   "16+18+19": 126,
+   "18+19": 1764,
+   "19": 4452
+  }
+ },
+ "leaf_by_k_distribution": {
+  "16": {
+   "rows": 126,
+   "total": 126,
+   "min_per_row": 1,
+   "max_per_row": 1,
+   "common": {
+    "1": 126
+   }
+  },
+  "18": {
+   "rows": 1890,
+   "total": 8820,
+   "min_per_row": 1,
+   "max_per_row": 26,
+   "common": {
+    "1": 1008,
+    "2": 630,
+    "26": 252
+   }
+  },
+  "19": {
+   "rows": 6342,
+   "total": 45360,
+   "min_per_row": 1,
+   "max_per_row": 108,
+   "common": {
+    "1": 3024,
+    "2": 1008,
+    "4": 1008,
+    "3": 504,
+    "8": 252,
+    "108": 252,
+    "6": 168,
+    "36": 126
+   }
+  }
+ },
+ "all_rows_only_k16_k18_k19": true,
+ "raw_provenance": {
+  "structure": {
+   "prefix_rows": 9365,
+   "prefix_is_0_to_9364": true,
+   "resume_rows": 7442,
+   "resume_is_9365_to_16806": true,
+   "affected_rows": 1890,
+   "affected_unique": 1890,
+   "affected_all_in_prefix_or_resume": true,
+   "all_raw_rows_exactCalls0_exactNodes0_found0_capped0": true
+  },
+  "final_source_counts": {
+   "prefix_exactCalls0_proven": 8294,
+   "pback_fixed.exe(dmask.zero) list rerun": 1890,
+   "resume_fixed_exactCover": 6623
+  },
+  "final_source_counts_expected": {
+   "prefix_exactCalls0_proven": 8294,
+   "pback_fixed.exe(dmask.zero) list rerun": 1890,
+   "resume_fixed_exactCover": 6623
+  },
+  "source_counts_equal": true,
+  "final_rows_from_branch": {
+   "prefix": 8294,
+   "affected": 1890,
+   "resume": 6623
+  },
+  "affected_from": {
+   "prefix": 1071,
+   "resume": 819
+  },
+  "raw_vs_final_mismatch_count": 0,
+  "raw_vs_final_mismatches": [],
+  "affected_old_Dleaves_sum": 111852,
+  "affected_new_Dleaves_sum": 161532,
+  "affected_Dleaves_increased": 1721,
+  "affected_Dleaves_equal": 169,
+  "affected_Dleaves_decreased": 0,
+  "affected_old_vs_fixed_other_field_mismatch_count": 0,
+  "affected_old_vs_fixed_other_field_mismatches": []
+ },
+ "run_metadata": {
+  "mode": "a20",
+  "n_tuples": 16807,
+  "workers": 16,
+  "exe": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\indep_unmodified.exe",
+  "exe_sha256": "ead1f26429a0e64bcfdc817b1ac6a89dcb01a8bfe1158af27958d9b3cbc63b1b",
+  "geom": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\geom.txt",
+  "geom_sha256": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+  "source_note": "unmodified tracked indep_enumerator.cpp compiled into scratch; explicit index args per worker; no patch",
+  "utc_start": "2026-12-27T07:16:39Z",
+  "utc_end": "2026-12-27T07:21:32Z",
+  "wall_seconds": 292.5159851000062,
+  "worker_wall_seconds_sum": 4539.460218300112,
+  "max_worker_wall_seconds": 292.38122169999406,
+  "min_worker_wall_seconds": 272.8347212000517,
+  "all_exit_zero": true,
+  "all_err_empty": true,
+  "workers_detail": [
+   {
+    "worker": 0,
+    "lo": 0,
+    "hi": 1051,
+    "idx_count": 1051,
+    "pid": 20324,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_00.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_00.err.log",
+    "exit_code": 0,
+    "wall_s": 284.7339901999803,
+    "out_bytes": 68086,
+    "err_bytes": 0
+   },
+   {
+    "worker": 1,
+    "lo": 1051,
+    "hi": 2102,
+    "idx_count": 1051,
+    "pid": 37480,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_01.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_01.err.log",
+    "exit_code": 0,
+    "wall_s": 282.93748439999763,
+    "out_bytes": 68959,
+    "err_bytes": 0
+   },
+   {
+    "worker": 2,
+    "lo": 2102,
+    "hi": 3153,
+    "idx_count": 1051,
+    "pid": 34612,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_02.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_02.err.log",
+    "exit_code": 0,
+    "wall_s": 291.74059699999634,
+    "out_bytes": 69555,
+    "err_bytes": 0
+   },
+   {
+    "worker": 3,
+    "lo": 3153,
+    "hi": 4204,
+    "idx_count": 1051,
+    "pid": 31104,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_03.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_03.err.log",
+    "exit_code": 0,
+    "wall_s": 278.0679802999948,
+    "out_bytes": 69023,
+    "err_bytes": 0
+   },
+   {
+    "worker": 4,
+    "lo": 4204,
+    "hi": 5255,
+    "idx_count": 1051,
+    "pid": 36432,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_04.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_04.err.log",
+    "exit_code": 0,
+    "wall_s": 283.68293489998905,
+    "out_bytes": 68704,
+    "err_bytes": 0
+   },
+   {
+    "worker": 5,
+    "lo": 5255,
+    "hi": 6306,
+    "idx_count": 1051,
+    "pid": 18684,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_05.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_05.err.log",
+    "exit_code": 0,
+    "wall_s": 278.2972739000106,
+    "out_bytes": 69055,
+    "err_bytes": 0
+   },
+   {
+    "worker": 6,
+    "lo": 6306,
+    "hi": 7357,
+    "idx_count": 1051,
+    "pid": 36236,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_06.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_06.err.log",
+    "exit_code": 0,
+    "wall_s": 289.4331671000109,
+    "out_bytes": 69695,
+    "err_bytes": 0
+   },
+   {
+    "worker": 7,
+    "lo": 7357,
+    "hi": 8407,
+    "idx_count": 1050,
+    "pid": 37384,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_07.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_07.err.log",
+    "exit_code": 0,
+    "wall_s": 285.6514742000145,
+    "out_bytes": 69391,
+    "err_bytes": 0
+   },
+   {
+    "worker": 8,
+    "lo": 8407,
+    "hi": 9457,
+    "idx_count": 1050,
+    "pid": 23060,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_08.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_08.err.log",
+    "exit_code": 0,
+    "wall_s": 290.1567108000163,
+    "out_bytes": 69823,
+    "err_bytes": 0
+   },
+   {
+    "worker": 9,
+    "lo": 9457,
+    "hi": 10507,
+    "idx_count": 1050,
+    "pid": 7760,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_09.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_09.err.log",
+    "exit_code": 0,
+    "wall_s": 272.8347212000517,
+    "out_bytes": 69573,
+    "err_bytes": 0
+   },
+   {
+    "worker": 10,
+    "lo": 10507,
+    "hi": 11557,
+    "idx_count": 1050,
+    "pid": 30868,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_10.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_10.err.log",
+    "exit_code": 0,
+    "wall_s": 292.38122169999406,
+    "out_bytes": 70048,
+    "err_bytes": 0
+   },
+   {
+    "worker": 11,
+    "lo": 11557,
+    "hi": 12607,
+    "idx_count": 1050,
+    "pid": 24316,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_11.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_11.err.log",
+    "exit_code": 0,
+    "wall_s": 274.3501871000044,
+    "out_bytes": 70296,
+    "err_bytes": 0
+   },
+   {
+    "worker": 12,
+    "lo": 12607,
+    "hi": 13657,
+    "idx_count": 1050,
+    "pid": 22604,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_12.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_12.err.log",
+    "exit_code": 0,
+    "wall_s": 285.8245064000366,
+    "out_bytes": 70223,
+    "err_bytes": 0
+   },
+   {
+    "worker": 13,
+    "lo": 13657,
+    "hi": 14707,
+    "idx_count": 1050,
+    "pid": 11540,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_13.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_13.err.log",
+    "exit_code": 0,
+    "wall_s": 286.05422480002744,
+    "out_bytes": 69886,
+    "err_bytes": 0
+   },
+   {
+    "worker": 14,
+    "lo": 14707,
+    "hi": 15757,
+    "idx_count": 1050,
+    "pid": 37540,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_14.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_14.err.log",
+    "exit_code": 0,
+    "wall_s": 273.2765337000019,
+    "out_bytes": 70249,
+    "err_bytes": 0
+   },
+   {
+    "worker": 15,
+    "lo": 15757,
+    "hi": 16807,
+    "idx_count": 1050,
+    "pid": 796,
+    "out_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_15.tsv",
+    "err_path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\audit-a20-round27\\runs_a20\\worker_15.err.log",
+    "exit_code": 0,
+    "wall_s": 290.037210599985,
+    "out_bytes": 70224,
+    "err_bytes": 0
+   }
+  ]
+ },
+ "hashes": {
+  "tracked_source_cpp": "9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22",
+  "scratch_source_copy": "9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22",
+  "scratch_exe": "ead1f26429a0e64bcfdc817b1ac6a89dcb01a8bfe1158af27958d9b3cbc63b1b",
+  "geom": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+  "tracked_geom": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+  "tracked_progress_final": "a9a7d0d8450f3d39c2f5ded10796ee34c915550b465e8a2a674a417a0b19b9d0",
+  "tracked_results_summary": "696a6aad767736910bc0ab9516f1310cb7bc763d5046144311ec0eca736fca54",
+  "tracked_raw_prefix": "dffdda9045ab0bda8fd48da507000cf5159bf6df850dd89cdf48a8bc0c2211ef",
+  "tracked_raw_resume": "819cba5cd8b1e1c74defdf33cd61aa1cd4de46b5204afe94b5ef0db0809b2ed8",
+  "tracked_raw_affected": "a7e0965b925e709b5dcf7148c758153acb3051c6bd833c95f5e96f18f98cfe06",
+  "round24_results_summary": "48ce700c1c0af82ab609742ae41d8c9755c844a6ee3336eb1e301dc947352b6e",
+  "indep_rows_all": "58657bfc1a8f414e7c9d9be315de83ccd4a34ba35032ee76b2f2754047f6216a",
+  "indep_progress_all": "16d95fd61cdd9c105e7b1613d3403bcd895490b716563d2460fa4673c21b95da",
+  "workers_logs": [
+   {
+    "worker": 0,
+    "log": "worker_00.tsv",
+    "rows": 1051,
+    "lo": 0,
+    "hi": 1050,
+    "contiguous": true,
+    "log_bytes": 68086,
+    "log_sha256": "a7f3820f080633c7fad662e65dcb77106b747da7f141ce9cf843109b9f6af797"
+   },
+   {
+    "worker": 1,
+    "log": "worker_01.tsv",
+    "rows": 1051,
+    "lo": 1051,
+    "hi": 2101,
+    "contiguous": true,
+    "log_bytes": 68959,
+    "log_sha256": "a15e419642a412aba5f7d2eb3c1317f7e612bf49654befae0088c44bbadcc43e"
+   },
+   {
+    "worker": 2,
+    "log": "worker_02.tsv",
+    "rows": 1051,
+    "lo": 2102,
+    "hi": 3152,
+    "contiguous": true,
+    "log_bytes": 69555,
+    "log_sha256": "4c356a4d1fba3f007bd468a9f480320c385fa597f4ea6fc94778ecd3cd99e1aa"
+   },
+   {
+    "worker": 3,
+    "log": "worker_03.tsv",
+    "rows": 1051,
+    "lo": 3153,
+    "hi": 4203,
+    "contiguous": true,
+    "log_bytes": 69023,
+    "log_sha256": "d6865255914fe358c473fd3e0412b469f22b2ee8c927f762ba71519ff69d75f8"
+   },
+   {
+    "worker": 4,
+    "log": "worker_04.tsv",
+    "rows": 1051,
+    "lo": 4204,
+    "hi": 5254,
+    "contiguous": true,
+    "log_bytes": 68704,
+    "log_sha256": "8e4962d057a9e826d1d19a771abeb138b66e62a9d074e1a1113f3355c067da9b"
+   },
+   {
+    "worker": 5,
+    "log": "worker_05.tsv",
+    "rows": 1051,
+    "lo": 5255,
+    "hi": 6305,
+    "contiguous": true,
+    "log_bytes": 69055,
+    "log_sha256": "cb600acc5e1e63e9c8e059511b2c47caf03c49f2f4d66a527fefb59cde9690f1"
+   },
+   {
+    "worker": 6,
+    "log": "worker_06.tsv",
+    "rows": 1051,
+    "lo": 6306,
+    "hi": 7356,
+    "contiguous": true,
+    "log_bytes": 69695,
+    "log_sha256": "a52c86860aa6e45af571ac96328a2af877980340777075b3ef17a10c82fe5a05"
+   },
+   {
+    "worker": 7,
+    "log": "worker_07.tsv",
+    "rows": 1050,
+    "lo": 7357,
+    "hi": 8406,
+    "contiguous": true,
+    "log_bytes": 69391,
+    "log_sha256": "6974475c46f043f56a3281835182323a9cf2987317bbf14a3ffcc66a52a3b65e"
+   },
+   {
+    "worker": 8,
+    "log": "worker_08.tsv",
+    "rows": 1050,
+    "lo": 8407,
+    "hi": 9456,
+    "contiguous": true,
+    "log_bytes": 69823,
+    "log_sha256": "2d2a2d9e7870c7f1ec0075f0ce6d25eecde8ea41eca98ffd92363bc7c8ed8ba1"
+   },
+   {
+    "worker": 9,
+    "log": "worker_09.tsv",
+    "rows": 1050,
+    "lo": 9457,
+    "hi": 10506,
+    "contiguous": true,
+    "log_bytes": 69573,
+    "log_sha256": "4a756aad367d920bdda11e573f1acdc72f38858898d32beaf1311d3413429750"
+   },
+   {
+    "worker": 10,
+    "log": "worker_10.tsv",
+    "rows": 1050,
+    "lo": 10507,
+    "hi": 11556,
+    "contiguous": true,
+    "log_bytes": 70048,
+    "log_sha256": "b581546b7d4c94e093a508266a0fe05f5d739f32a8cc85342371ffdfb4f20353"
+   },
+   {
+    "worker": 11,
+    "log": "worker_11.tsv",
+    "rows": 1050,
+    "lo": 11557,
+    "hi": 12606,
+    "contiguous": true,
+    "log_bytes": 70296,
+    "log_sha256": "0b687dc1248a0f9265dcb5f2266f12a443bb5fa323302ab09723711af1dd1235"
+   },
+   {
+    "worker": 12,
+    "log": "worker_12.tsv",
+    "rows": 1050,
+    "lo": 12607,
+    "hi": 13656,
+    "contiguous": true,
+    "log_bytes": 70223,
+    "log_sha256": "3e730df8e992acec905590e3bac570561e0d0bbaf3ca00f6e24bcf521b9e6ace"
+   },
+   {
+    "worker": 13,
+    "log": "worker_13.tsv",
+    "rows": 1050,
+    "lo": 13657,
+    "hi": 14706,
+    "contiguous": true,
+    "log_bytes": 69886,
+    "log_sha256": "8f52aa7e448687495d45e36af9243078d2250b96cce99e517250817929f56f0c"
+   },
+   {
+    "worker": 14,
+    "log": "worker_14.tsv",
+    "rows": 1050,
+    "lo": 14707,
+    "hi": 15756,
+    "contiguous": true,
+    "log_bytes": 70249,
+    "log_sha256": "56540efe7825d3ff7c91dffc6a73707298d7181872ec3589b067d8cb6d99aee9"
+   },
+   {
+    "worker": 15,
+    "log": "worker_15.tsv",
+    "rows": 1050,
+    "lo": 15757,
+    "hi": 16806,
+    "contiguous": true,
+    "log_bytes": 70224,
+    "log_sha256": "063d452e217b9907c2c8dc17a053cac55238d127e3e4871bbeede8210c16e319"
+   }
+  ]
+ },
+ "hash_checks": {
+  "tracked_source_equals_expected": true,
+  "scratch_copy_byte_identical_to_tracked": true,
+  "geom_equals_tracked_and_expected": true,
+  "tracked_final_equals_round23_report_sha": true
+ },
+ "all_ok": true,
+ "elapsed_compare_seconds": 5.096895300026517
+}

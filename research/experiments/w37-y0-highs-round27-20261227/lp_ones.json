@@ -1,0 +1,21 @@
+{
+ "model": "LP relaxation: same A, b=2, 0<=x<=1, c=ones",
+ "c": "ones",
+ "success": true,
+ "status": 0,
+ "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "fun": 100.00000000000057,
+ "wall_seconds": 0.08351139997830614,
+ "nit": 1467,
+ "x_min": 0.0,
+ "x_max": 1.0,
+ "x_mean": 0.3333333333333353,
+ "x_sum": 100.0000000000006,
+ "max_dev_from_one_third": 0.6666666666666667,
+ "max_load_residual": 2.509104035652854e-13,
+ "num_x_below_0.01": 71,
+ "num_x_above_0.99": 7,
+ "num_fractional_0.01_0.99": 222,
+ "integral": false,
+ "all_x_exactly_one_third_within_1e-9": false
+}

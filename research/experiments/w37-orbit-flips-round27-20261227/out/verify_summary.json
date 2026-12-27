@@ -1,0 +1,227 @@
+{
+ "tag": "main",
+ "seed": 270127,
+ "elapsed_s": 36.46,
+ "covers": {
+  "orbit_covers": 39000,
+  "unique_masks": 38996,
+  "bad_loads": 0,
+  "role_counts": {
+   "A": 20000,
+   "B": 10000,
+   "C": 6000,
+   "D": 3000
+  },
+  "role_Bfixed": {
+   "A": 4,
+   "B": 1,
+   "C": 0,
+   "D": 2
+  },
+  "role_literal": {
+   "A": 4,
+   "B": 1,
+   "C": 0,
+   "D": 2
+  },
+  "B_fixed_total": 7,
+  "literal_total": 7,
+  "non_Bfixed_total": 38993,
+  "outside_literal_total": 38993,
+  "unique_literal": 7,
+  "unique_nonliteral": 38989,
+  "incidental_Bfixed_or_literal": [
+   [
+    2364,
+    "A_s",
+    "0488a0c222700130309210d804051414960601111490a088308181a8a0a088182c052828188069090c210611002100824081",
+    1,
+    1
+   ],
+   [
+    15817,
+    "A_t",
+    "5104120241620c8404141609304802052062510190418018cc0841040c26805a0820090c8a809080a0a2492092250c061830",
+    1,
+    1
+   ],
+   [
+    18453,
+    "A_t",
+    "8830150504410a90402c26010c060288c448048484158280415804142416044300a824120a121203064220188c1446241142",
+    1,
+    1
+   ],
+   [
+    18635,
+    "A_t",
+    "886221202090928824a02038301128260020d12121284010914461444040294068a80880148c4140e0202888628142910650",
+    1,
+    1
+   ],
+   [
+    22795,
+    "B_t",
+    "2218888508a20524c0442482448688809184288c0c02470061829090290510350282056142214508088a0621040082010881",
+    1,
+    1
+   ],
+   [
+    37157,
+    "D_t",
+    "0884c0a09051011829202a084124844440c4206203188180a080c8a841086400a2921012890480c144114414291c1420c4a0",
+    1,
+    1
+   ],
+   [
+    37963,
+    "D_t",
+    "0c88a0842220a860242060504505501184006c1205042600a180d088a08030919081304014492c01048444448c1882888aa0",
+    1,
+    1
+   ]
+  ]
+ },
+ "pairs": {
+  "total": 26000,
+  "checked": 26000,
+  "nc_all_hist": {
+   "1": 26000
+  },
+  "nc_cross_hist": {
+   "1": 26000
+  },
+  "cross_equal": 26000,
+  "whole_Bstable": 3,
+  "whole_nonstable": 25997,
+  "nbal_bad_total": 0,
+  "proper_components_total": 0,
+  "candidates_total": 0
+ },
+ "per_scheme": {
+  "A": {
+   "pairs": 10000,
+   "nc_hist": {
+    "1": 10000
+   },
+   "cross_equal": 10000,
+   "whole_Bstable": 0,
+   "whole_nonstable": 10000,
+   "overlap_min": 8,
+   "overlap_max": 51,
+   "overlap_sum": 250405,
+   "support_min": 98,
+   "support_max": 184,
+   "balanced_bad": 0,
+   "proper_comps": 0,
+   "candidates": 0,
+   "whole_flip_valid": 10000,
+   "overlap_mean": 25.0405
+  },
+  "B": {
+   "pairs": 10000,
+   "nc_hist": {
+    "1": 10000
+   },
+   "cross_equal": 10000,
+   "whole_Bstable": 1,
+   "whole_nonstable": 9999,
+   "overlap_min": 7,
+   "overlap_max": 48,
+   "overlap_sum": 249987,
+   "support_min": 104,
+   "support_max": 186,
+   "balanced_bad": 0,
+   "proper_comps": 0,
+   "candidates": 0,
+   "whole_flip_valid": 10000,
+   "overlap_mean": 24.9987
+  },
+  "C_same": {
+   "pairs": 1500,
+   "nc_hist": {
+    "1": 1500
+   },
+   "cross_equal": 1500,
+   "whole_Bstable": 0,
+   "whole_nonstable": 1500,
+   "overlap_min": 6,
+   "overlap_max": 44,
+   "overlap_sum": 35185,
+   "support_min": 112,
+   "support_max": 188,
+   "balanced_bad": 0,
+   "proper_comps": 0,
+   "candidates": 0,
+   "whole_flip_valid": 1500,
+   "overlap_mean": 23.4567
+  },
+  "C_diff": {
+   "pairs": 1500,
+   "nc_hist": {
+    "1": 1500
+   },
+   "cross_equal": 1500,
+   "whole_Bstable": 0,
+   "whole_nonstable": 1500,
+   "overlap_min": 9,
+   "overlap_max": 46,
+   "overlap_sum": 37615,
+   "support_min": 108,
+   "support_max": 182,
+   "balanced_bad": 0,
+   "proper_comps": 0,
+   "candidates": 0,
+   "whole_flip_valid": 1500,
+   "overlap_mean": 25.0767
+  },
+  "D_same": {
+   "pairs": 1500,
+   "nc_hist": {
+    "1": 1500
+   },
+   "cross_equal": 1500,
+   "whole_Bstable": 0,
+   "whole_nonstable": 1500,
+   "overlap_min": 8,
+   "overlap_max": 50,
+   "overlap_sum": 35562,
+   "support_min": 100,
+   "support_max": 184,
+   "balanced_bad": 0,
+   "proper_comps": 0,
+   "candidates": 0,
+   "whole_flip_valid": 1500,
+   "overlap_mean": 23.708
+  },
+  "D_diff": {
+   "pairs": 1500,
+   "nc_hist": {
+    "1": 1500
+   },
+   "cross_equal": 1500,
+   "whole_Bstable": 2,
+   "whole_nonstable": 1498,
+   "overlap_min": 9,
+   "overlap_max": 50,
+   "overlap_sum": 37527,
+   "support_min": 100,
+   "support_max": 182,
+   "balanced_bad": 0,
+   "proper_comps": 0,
+   "candidates": 0,
+   "whole_flip_valid": 1500,
+   "overlap_mean": 25.018
+  }
+ },
+ "checks": [
+  "every orbit cover recomputed size100 and loads{2:400} via point masks",
+  "every cover B-fixedness and literal known10080 membership recomputed",
+  "every pair recomputed all-support and cross-sign component partitions in Python bitsets",
+  "component signed balance recomputed from point-line incidence",
+  "whole-difference flip identity s^support==t and t^support==s validated loads2 for every connected pair",
+  "every pair_summary TSV field matched independent recomputation",
+  "candidates_main.tsv header-only (zero proper-component candidates)",
+  "aggregates_main.txt scheme totals match independent counts"
+ ]
+}

@@ -1,0 +1,35 @@
+mode a20: tracked_rows=16807 indep_rows=16807 tracked_line_endings=CRLF
+worker_logs=16 names_exact=True found_lines_in_logs=0
+worker ranges: [(0, 1050, 1051), (1051, 2101, 1051), (2102, 3152, 1051), (3153, 4203, 1051), (4204, 5254, 1051), (5255, 6305, 1051), (6306, 7356, 1051), (7357, 8406, 1050), (8407, 9456, 1050), (9457, 10506, 1050), (10507, 11556, 1050), (11557, 12606, 1050), (12607, 13656, 1050), (13657, 14706, 1050), (14707, 15756, 1050), (15757, 16806, 1050)]
+geometry: scratch/tracked geom sha equal=True tuple_formula_mismatches=0
+raw provenance: {'prefix_rows': 9365, 'prefix_is_0_to_9364': True, 'resume_rows': 7442, 'resume_is_9365_to_16806': True, 'affected_rows': 1890, 'affected_unique': 1890, 'affected_all_in_prefix_or_resume': True, 'all_raw_rows_exactCalls0_exactNodes0_found0_capped0': True}
+raw provenance: final source counts={'prefix_exactCalls0_proven': 8294, 'pback_fixed.exe(dmask.zero) list rerun': 1890, 'resume_fixed_exactCover': 6623} expected_match=True branches={'prefix': 8294, 'affected': 1890, 'resume': 6623} affected_from={'prefix': 1071, 'resume': 819} raw_vs_final_mismatches=0
+raw provenance: affected old Dleaves sum=111852 -> new=161532; increased=1721 equal=169 decreased=0; other-field mismatches old-vs-fixed=0
+mismatches=0 all_fields_equal=True col0_9_text_mismatches=0 normalized_numeric_mismatches=0 tuple_mismatch=0 problems=0 inv_bad=0 zero_bad=0
+indep aggregate: {"total_nodes": 13200615552, "leaves_by_k": {"16": 126, "18": 8820, "19": 45360}, "total_leaves": 54306, "tried": 54306, "dleaves": 161532, "invocations": 206892, "exactCalls": 0, "exactNodes": 0, "found": 0, "capped": 0, "rows_with_leaves": 6342}
+tracked aggregate: {"total_nodes": 13200615552, "leaves_by_k": {"16": 126, "18": 8820, "19": 45360}, "total_leaves": 54306, "tried": 54306, "dleaves": 161532, "invocations": null, "exactCalls": 0, "exactNodes": 0, "found": 0, "capped": 0, "rows_with_leaves": 6342}
+aggregate mismatches: []
+tracked implied invocations = leaves[k19]+Dleaves = 206892 equals indep invocations=True
+summary crosscheck: {"row_and_total": {"tuples_expected": true, "tuples_completed": true, "missing_empty": true, "found_empty": true, "total_nodes": true, "leaves_by_k": true, "total_leaves": true, "completionsTried": true, "Dleaves_final": true, "exactCalls": true, "exactNodes": true, "tuples_capped": true, "found_count": true, "rows_with_leaves": true, "rows_with_klt19_leaves": true, "rows_with_Dleaves": true, "max_nodes_tuple": true, "min_nodes_tuple": true, "source_counts": true}, "sound_coverage": {"prefix_0_9364_rows": true, "prefix_all_exactCalls0": true, "prefix_dmask_unaffected_rows_kept": true, "resume_fixed_exactCover_rows_kept_unaffected_by_dmask": true, "affected_rows_rerun_with_fully_fixed_binary": true, "affected_fixed_binary_is_dmask_and_exactcover_fixed": true, "invariance_checks_failed": true, "Dleaves_old_sum_affected": true, "Dleaves_new_sum_affected": true, "affected_rows_Dleaves_increased": true, "affected_rows_Dleaves_equal": true, "affected_rows_Dleaves_decreased": true}}
+round24 a20 regression crosscheck: {"regression_present": true, "matched_count": true, "mismatches_empty": true, "matched_indices_expected": true, "matched_indices_all_agree": true, "idx4_Dleaves": true, "idx7_Dleaves": true, "idx7890_nodes": true, "idx7890_Dleaves": true, "all_found0_capped0": true, "round23_a20_leaves_equal": true}
+extrema indep: {"max_nodes": {"idx": 9219, "nodes": 1461072}, "min_nodes": {"idx": 6278, "nodes": 730146}, "max_Dleaves": {"idx": 149, "Dleaves": 588}, "max_total_leaves": {"idx": 149, "leaves": 134, "leaves_by_k": {"18": 26, "19": 108}}}
+extrema tracked==indep: True
+row classes: {"rows_with_leaves": 6342, "rows_with_klt19_leaves": 1890, "rows_with_Dleaves": 1890, "rows_only_k19_leaves": 4452, "rows_with_no_leaf": 10465, "leaf_key_patterns": {"none": 10465, "16+18+19": 126, "18+19": 1764, "19": 4452}}
+leaf distribution: {"16": {"rows": 126, "total": 126, "min_per_row": 1, "max_per_row": 1, "common": {"1": 126}}, "18": {"rows": 1890, "total": 8820, "min_per_row": 1, "max_per_row": 26, "common": {"1": 1008, "2": 630, "26": 252}}, "19": {"rows": 6342, "total": 45360, "min_per_row": 1, "max_per_row": 108, "common": {"1": 3024, "2": 1008, "4": 1008, "3": 504, "8": 252, "108": 252, "6": 168, "36": 126}}}
+wall_seconds=292.5159851000062 workers=16 worker_wall_sum=4539.460218300112 max_worker_wall=292.38122169999406 min_worker_wall=272.8347212000517 all_exit_zero=True all_err_empty=True
+hash checks: {"tracked_source_equals_expected": true, "scratch_copy_byte_identical_to_tracked": true, "geom_equals_tracked_and_expected": true, "tracked_final_equals_round23_report_sha": true}
+hashes:
+  tracked_source_cpp: 9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22
+  scratch_source_copy: 9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22
+  scratch_exe: ead1f26429a0e64bcfdc817b1ac6a89dcb01a8bfe1158af27958d9b3cbc63b1b
+  geom: 2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88
+  tracked_geom: 2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88
+  tracked_progress_final: a9a7d0d8450f3d39c2f5ded10796ee34c915550b465e8a2a674a417a0b19b9d0
+  tracked_results_summary: 696a6aad767736910bc0ab9516f1310cb7bc763d5046144311ec0eca736fca54
+  tracked_raw_prefix: dffdda9045ab0bda8fd48da507000cf5159bf6df850dd89cdf48a8bc0c2211ef
+  tracked_raw_resume: 819cba5cd8b1e1c74defdf33cd61aa1cd4de46b5204afe94b5ef0db0809b2ed8
+  tracked_raw_affected: a7e0965b925e709b5dcf7148c758153acb3051c6bd833c95f5e96f18f98cfe06
+  round24_results_summary: 48ce700c1c0af82ab609742ae41d8c9755c844a6ee3336eb1e301dc947352b6e
+  indep_rows_all: 58657bfc1a8f414e7c9d9be315de83ccd4a34ba35032ee76b2f2754047f6216a
+  indep_progress_all: 16d95fd61cdd9c105e7b1613d3403bcd895490b716563d2460fa4673c21b95da
+all_ok=True json -> C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\audit-a20-round27\results_a20_round27.json

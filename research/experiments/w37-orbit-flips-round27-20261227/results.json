@@ -1,0 +1,330 @@
+{
+ "task": "task-124",
+ "round": 27,
+ "title": "Component-flip census on full known Sp orbit samples (non-B-fixed transports)",
+ "scope": "scratch/orbit-flips-round27 only; no tracked edits, no commits",
+ "generated_at": "2026-12-27T16:30:54+0900",
+ "headline": "All 26,000 sampled pairs of known Sp-orbit 2-covers have a single connected signed-difference support under both all-support and cross-sign adjacency; zero disconnected pairs, zero proper components, zero candidate flips. Whole-support flips only recover the known partner cover. 38,993/39,000 sampled covers are non-B-fixed and outside the literal known10080 census.",
+ "assets": {
+  "transvections_sha256": "864964c94b0e574b616f2f30a38a2efd46e6e2f4c83568874ebf8989300417b1",
+  "H400_bin_sha256": "d8254d87f3c05e066d01f91c82afb9c02c0e125fb720f286ea6e4ee06990e2ce",
+  "N400_bin_sha256": "d39e0c81e02143eb76fd9ad3625a7ef1731b98266c474f63aec314447e76c1e3",
+  "line_perm_B_bin_sha256": "e90bb5b7959f88c1ca1b09ffb02280d1de865e0311b71093f9ff0813d0c116a7",
+  "known10080_u64_bin_sha256": "69a20df05a0143c1455be0d5ccf8265a1503d8c1acb3196a5fc2d49775a73f15",
+  "known1428_hex_sha256": "ebfdd53164d26310529f1af699ebc40c2fc8e1ec29c996a7e947fbf05d82594b",
+  "asset_verification": "assets/asset_check.json"
+ },
+ "generation": {
+  "seed": 270127,
+  "script": "src/gen_covers.py",
+  "tag": "main",
+  "orbit_covers": 39000,
+  "pairs": 26000,
+  "unique_orbit_covers": 38996,
+  "all_size100": true,
+  "all_loads2": true,
+  "role_counts": {
+   "A": 20000,
+   "B": 10000,
+   "C": 6000,
+   "D": 3000
+  },
+  "B_fixed_count": 7,
+  "non_B_fixed_count": 38993,
+  "literal_known10080_count": 7,
+  "outside_literal_known10080": 38993,
+  "role_Bfixed": {
+   "A": 4,
+   "B": 1,
+   "C": 0,
+   "D": 2
+  },
+  "role_literal": {
+   "A": 4,
+   "B": 1,
+   "C": 0,
+   "D": 2
+  },
+  "elapsed_s": 38.7
+ },
+ "covers_verified_independently": {
+  "orbit_covers": 39000,
+  "unique_masks": 38996,
+  "bad_loads": 0,
+  "role_counts": {
+   "A": 20000,
+   "B": 10000,
+   "C": 6000,
+   "D": 3000
+  },
+  "role_Bfixed": {
+   "A": 4,
+   "B": 1,
+   "C": 0,
+   "D": 2
+  },
+  "role_literal": {
+   "A": 4,
+   "B": 1,
+   "C": 0,
+   "D": 2
+  },
+  "B_fixed_total": 7,
+  "literal_total": 7,
+  "non_Bfixed_total": 38993,
+  "outside_literal_total": 38993,
+  "unique_literal": 7,
+  "unique_nonliteral": 38989,
+  "incidental_Bfixed_or_literal": [
+   [
+    2364,
+    "A_s",
+    "0488a0c222700130309210d804051414960601111490a088308181a8a0a088182c052828188069090c210611002100824081",
+    1,
+    1
+   ],
+   [
+    15817,
+    "A_t",
+    "5104120241620c8404141609304802052062510190418018cc0841040c26805a0820090c8a809080a0a2492092250c061830",
+    1,
+    1
+   ],
+   [
+    18453,
+    "A_t",
+    "8830150504410a90402c26010c060288c448048484158280415804142416044300a824120a121203064220188c1446241142",
+    1,
+    1
+   ],
+   [
+    18635,
+    "A_t",
+    "886221202090928824a02038301128260020d12121284010914461444040294068a80880148c4140e0202888628142910650",
+    1,
+    1
+   ],
+   [
+    22795,
+    "B_t",
+    "2218888508a20524c0442482448688809184288c0c02470061829090290510350282056142214508088a0621040082010881",
+    1,
+    1
+   ],
+   [
+    37157,
+    "D_t",
+    "0884c0a09051011829202a084124844440c4206203188180a080c8a841086400a2921012890480c144114414291c1420c4a0",
+    1,
+    1
+   ],
+   [
+    37963,
+    "D_t",
+    "0c88a0842220a860242060504505501184006c1205042600a180d088a08030919081304014492c01048444448c1882888aa0",
+    1,
+    1
+   ]
+  ]
+ },
+ "pairs": {
+  "total": 26000,
+  "overlap_mean_overall": 24.857,
+  "nc_all_hist": {
+   "1": 26000
+  },
+  "nc_cross_hist": {
+   "1": 26000
+  },
+  "cross_equal": 26000,
+  "whole_Bstable": 3,
+  "whole_nonstable": 25997,
+  "nbal_bad_total": 0,
+  "proper_components_total": 0,
+  "candidate_flips_total": 0,
+  "whole_diff_flip_identity_checked": 26000,
+  "per_scheme": {
+   "A": {
+    "pairs": 10000,
+    "nc_hist": {
+     "1": 10000
+    },
+    "cross_equal": 10000,
+    "whole_Bstable": 0,
+    "whole_nonstable": 10000,
+    "overlap_min": 8,
+    "overlap_max": 51,
+    "overlap_sum": 250405,
+    "support_min": 98,
+    "support_max": 184,
+    "balanced_bad": 0,
+    "proper_comps": 0,
+    "candidates": 0,
+    "whole_flip_valid": 10000,
+    "overlap_mean": 25.0405,
+    "description": "two independent random known-orbit covers s=g1(K1), t=g2(K2); both g random products of L~Uniform{20..100} tracked transvections"
+   },
+   "B": {
+    "pairs": 10000,
+    "nc_hist": {
+     "1": 10000
+    },
+    "cross_equal": 10000,
+    "whole_Bstable": 1,
+    "whole_nonstable": 9999,
+    "overlap_min": 7,
+    "overlap_max": 48,
+    "overlap_sum": 249987,
+    "support_min": 104,
+    "support_max": 186,
+    "balanced_bad": 0,
+    "proper_comps": 0,
+    "candidates": 0,
+    "whole_flip_valid": 10000,
+    "overlap_mean": 24.9987,
+    "description": "literal tracked B-fixed known10080 K uniform, vs random known-orbit cover t=g(K') with L~Uniform{20..100}"
+   },
+   "C_same": {
+    "pairs": 1500,
+    "nc_hist": {
+     "1": 1500
+    },
+    "cross_equal": 1500,
+    "whole_Bstable": 0,
+    "whole_nonstable": 1500,
+    "overlap_min": 6,
+    "overlap_max": 44,
+    "overlap_sum": 35185,
+    "support_min": 112,
+    "support_max": 188,
+    "balanced_bad": 0,
+    "proper_comps": 0,
+    "candidates": 0,
+    "whole_flip_valid": 1500,
+    "overlap_mean": 23.4567,
+    "description": "targeted close pairs: shared random prefix g (Lg~Uniform{20..100}), s=g(K1), t=g(h(K2)) with K1=K2 and h random product of Lh~Uniform{1..6} transvections"
+   },
+   "C_diff": {
+    "pairs": 1500,
+    "nc_hist": {
+     "1": 1500
+    },
+    "cross_equal": 1500,
+    "whole_Bstable": 0,
+    "whole_nonstable": 1500,
+    "overlap_min": 9,
+    "overlap_max": 46,
+    "overlap_sum": 37615,
+    "support_min": 108,
+    "support_max": 182,
+    "balanced_bad": 0,
+    "proper_comps": 0,
+    "candidates": 0,
+    "whole_flip_valid": 1500,
+    "overlap_mean": 25.0767,
+    "description": "targeted close pairs: shared random prefix g (Lg~Uniform{20..100}), s=g(K1), t=g(h(K2)) with independent K1,K2 and h random product of Lh~Uniform{1..6} transvections"
+   },
+   "D_same": {
+    "pairs": 1500,
+    "nc_hist": {
+     "1": 1500
+    },
+    "cross_equal": 1500,
+    "whole_Bstable": 0,
+    "whole_nonstable": 1500,
+    "overlap_min": 8,
+    "overlap_max": 50,
+    "overlap_sum": 35562,
+    "support_min": 100,
+    "support_max": 184,
+    "balanced_bad": 0,
+    "proper_comps": 0,
+    "candidates": 0,
+    "whole_flip_valid": 1500,
+    "overlap_mean": 23.708,
+    "description": "targeted B-fixed literal K vs short transport t=h(K) of the same K, h random product of Lh~Uniform{1..6} transvections"
+   },
+   "D_diff": {
+    "pairs": 1500,
+    "nc_hist": {
+     "1": 1500
+    },
+    "cross_equal": 1500,
+    "whole_Bstable": 2,
+    "whole_nonstable": 1498,
+    "overlap_min": 9,
+    "overlap_max": 50,
+    "overlap_sum": 37527,
+    "support_min": 100,
+    "support_max": 182,
+    "balanced_bad": 0,
+    "proper_comps": 0,
+    "candidates": 0,
+    "whole_flip_valid": 1500,
+    "overlap_mean": 25.018,
+    "description": "targeted B-fixed literal K vs short transport t=h(K') with independent K', h random product of Lh~Uniform{1..6} transvections"
+   }
+  }
+ },
+ "candidate_testing": {
+  "candidates_emitted": 0,
+  "candidate_file": "out/candidates_main.tsv (header only)",
+  "spwalk_invoked": false,
+  "reason": "no proper component exists in any sampled pair; whole-support flip is literally the sampled partner t (or s), both known orbit covers",
+  "spwalk_binary": "src/spwalk.exe compiled from tracked w37-cegar-asym-round19-20261226/src/spwalk.c; not run",
+  "literal_census_check": "no candidates to check",
+  "graph_aut_tests": "none needed (no walk-resistant or non-partner candidate)"
+ },
+ "verification": {
+  "c_scan": "src/flip_scan.c -> flip_scan.exe; out/flip_scan_main.stdout/.err; wall ~1.95 s for 39000 covers/26000 pairs",
+  "independent_python": "src/verify.py (integer bitsets, separate BFS/balance/loads implementations); full 26000 pairs + 39000 covers in 36.46 s; all pair_summary fields matched",
+  "checks": [
+   "every orbit cover recomputed size100 and loads{2:400} via point masks",
+   "every cover B-fixedness and literal known10080 membership recomputed",
+   "every pair recomputed all-support and cross-sign component partitions in Python bitsets",
+   "component signed balance recomputed from point-line incidence",
+   "whole-difference flip identity s^support==t and t^support==s validated loads2 for every connected pair",
+   "every pair_summary TSV field matched independent recomputation",
+   "candidates_main.tsv header-only (zero proper-component candidates)",
+   "aggregates_main.txt scheme totals match independent counts"
+  ],
+  "status": "ALL PASS"
+ },
+ "conclusion": "Negative for the component-flip route on sampled full-orbit transports: extending round26 beyond literal B-fixed 10080 to non-B-fixed known-orbit covers (26,000 pairs incl. 10,000 independent random-orbit pairs and 10,000 B-fixed-vs-random transports, plus 6,000 targeted close pairs) still yields only one whole-support connected component. Whole-support B-stability fails for 25,997/26,000 pairs, but that only means the whole flip is the known partner and non-B-fixed, not a new cover. Zero proper-component flips, zero new explicit covers, zero walk-resistant candidates.",
+ "limits": [
+  "Sampled 26,000 pairs, not an exhaustive census of the full known Sp orbit; random g are products of L~Uniform{20..100} tracked transvections (and short h~Uniform{1..6} for targeted strata), not proven uniformly distributed on Sp(4,7).",
+  "All sampled covers are proven known-orbit images s=g(K) by construction (K in tracked B-fixed known10080; tracked transvections verified permutations/preserve incidence), and all verified valid 2-covers; result does not classify arbitrary 2-covers outside this orbit.",
+  "Connected incidence/cross-sign support rules out component-union flips for the sampled pairs; it does not rule out conformal balanced sub-trades not aligned with incidence components, nor m=4 covers, nor arbitrary other orbits.",
+  "Whole-support B-instability (25,997 pairs) is recorded for completeness; flipping the whole support returns the sampled partner exactly, so it never produces a new cover.",
+  "No walk/Aut claims: candidate list empty so spwalk/Aut were not triggered."
+ ],
+ "files": {
+  "readme": "README.md",
+  "report": "REPORT.md",
+  "results": "results.json",
+  "source": [
+   "src/build_assets.py",
+   "src/gen_covers.py",
+   "src/flip_scan.c",
+   "src/flip_scan.exe",
+   "src/spwalk.exe (compiled from tracked spwalk.c)",
+   "src/verify.py",
+   "src/summarize.py"
+  ],
+  "outputs": [
+   "out/asset_check.json",
+   "out/gen_summary_main.json",
+   "out/orbit_covers_main.u64.bin",
+   "out/orbit_covers_main_meta.tsv",
+   "out/orbit_covers_main_validation.tsv",
+   "out/pair_specs_main.tsv",
+   "out/pair_summary_main.tsv",
+   "out/candidates_main.tsv",
+   "out/aggregates_main.txt",
+   "out/flip_scan_main.stdout",
+   "out/verify_summary.json",
+   "out/verify_main.log",
+   "out/gen_main.log"
+  ]
+ }
+}

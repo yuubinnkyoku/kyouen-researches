@@ -1,0 +1,37 @@
+task-123 audit-a20-round27 build and run environment
+===================================================
+Host shell: PowerShell (Windows), repo C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches
+Compiler: MSYS2 g++ (Rev8, Built by MSYS2 project) 15.2.0, C:\msys64\ucrt64\bin\g++.exe
+Python: 3.12.13, C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\python.exe
+
+Tracked independent source:
+  research/experiments/w37-audit-backtrack-round25-20261227/indep_enumerator.cpp
+  SHA256 9bc623c74b99b3b94bc0394ab9d1829d82f23eb58c26fe369c729f9efa440e22
+  scratch copy indep_enumerator_tracked.cpp is byte-identical (15,716 bytes)
+Tracked geometry:
+  research/experiments/w37-partial-exhaustive-round23-20261227/geom.txt
+  SHA256 2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88
+  scratch copy geom.txt is byte-identical (12,320 bytes)
+
+Compile command (run in scratch/audit-a20-round27):
+  g++ -O3 -std=c++17 -march=native -Wall -Wextra -o indep_unmodified.exe indep_enumerator_tracked.cpp
+  exit code 0; stdout 0 bytes; stderr 0 bytes
+  indep_unmodified.exe SHA256 ead1f26429a0e64bcfdc817b1ac6a89dcb01a8bfe1158af27958d9b3cbc63b1b
+  indep_unmodified.exe size 190,742 bytes
+  Fresh rebuild of unmodified source; PE hash differs from round26 scratch exe.
+
+Run:
+  python scratch/audit-a20-round27/run_full.py a20 --workers 16
+  mode a20 TARGET 20 NN 12 tuples 16807 noEarly 0
+  wall 292.516 s; worker wall sum 4,539.460 s; slowest 292.381 s; fastest 272.835 s
+  all 16 exit codes 0; all 16 stderr logs 0 bytes; no FOUND lines
+  run_a20.json records ranges/PIDs/hashes/wall times
+
+Comparison:
+  python scratch/audit-a20-round27/compare_a20.py
+  all_ok=True; rows_compared=16807; mismatch_count=0
+
+Authority:
+  research/experiments/w37-partial-exhaustive-round23-20261227/progress_final.tsv
+  SHA256 a9a7d0d8450f3d39c2f5ded10796ee34c915550b465e8a2a674a417a0b19b9d0
+  raw byte format: 16,808 CRLF lines (16,807 data rows + header)

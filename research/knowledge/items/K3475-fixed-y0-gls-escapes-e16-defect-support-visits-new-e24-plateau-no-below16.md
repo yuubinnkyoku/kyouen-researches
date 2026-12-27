@@ -93,7 +93,16 @@ artifacts:
 - path: research/experiments/w37-y0-orbital-round26-20261227/run_portfolio.ps1
   role: log
   note: "orbital runs portfolio（p1 10×360秒、p2 8×240秒）。詳細はresults_summary/REPORT"
-scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒＋round24 capacity2 exact cover branching＋round26 H=D16 orbital branching bounded portfolio。E0 witnessなし、観測最低E16。Round23 global run FEASIBLE E16・dual bound自明I400/Q0/E0止まり、round24/26はtime-truncated非網羅・UNSAT証明なし。LP relaxation minI400(Q0) attained x=1/3でintegrality gap。E24 plateauは有限sample。固定Y0存在/非存在は未決。"
+- path: research/experiments/w37-y0-highs-round27-20261227/results_summary.json
+  role: certificate
+  note: "round27 direct HiGHS MILP:11 direct production runs(all status1 time limit no incumbent)+smoke、elastic auxiliary fun62 near-solution101 lines loads{1:27,2:338,3:35} notE0。totals/E0witnessfalse/infeasibilityfalse"
+- path: research/experiments/w37-y0-highs-round27-20261227/REPORT.md
+  role: source
+  note: "model300binary×400eq exact2、rank225/null75、LP fractional222、raw nodes/bounds、timeout not proof、elastic caveat、validation"
+- path: research/experiments/w37-y0-highs-round27-20261227/cover_milp.py
+  role: solver
+  note: "scipy.optimize.milp HiGHS1.12.0 sparse400×300 CSC2400nnz、zero/ones/weights1 objectives、logs/runs raw、elastic別script"
+scope: "round19有界heuristic＋round21限定近傍exact CP-SAT＋round23 full global CP-SAT1200秒＋round24 capacity2 exact cover branching＋round26 H=D16 orbital branching bounded portfolio＋round27 direct HiGHS MILP bounded portfolio。E0 witnessなし、観測最低E16。Round23 global run FEASIBLE E16・dual bound自明I400/Q0/E0止まり、round24/26/27はtime-truncated非網羅・UNSAT証明なし。LP relaxation minI400(Q0) attained x=1/3でintegrality gap。HiGHS LPもfractional vertex222、elastic fun62はnear-solutionでE0 witnessでない。E24 plateauは有限sample。固定Y0存在/非存在は未決。"
 evidence: |
   **(1) 独立監査**
   Worker y0-escape19がtracked round18 `ls.c`/raw TSVs/geometryから再出発。
@@ -249,6 +258,26 @@ evidence: |
   Prior round24 capacity2 bounded58.28M nodesから約7.25倍nodesを探索したがE0なし。
   Time-truncated非網羅でUNSAT証明でなく、固定Y0は依然open。
   tracked `w37-y0-orbital-round26-20261227`0.45MB source/runs/logs/validation。
+  **(10) round27追記: direct HiGHS MILP（300 binaries×400 exact-2 equalities）bounded、no incumbent**
+  SciPy1.18.0埋込HiGHS1.12.0(githash4f96ee8)をCP-SAT/custom branchとは別engineとして適用。
+  Residualを300 binary x_l（free lines）・400等式 Σ_{l∋p}x_l=2で直接表現。
+  Sparse400×300 CSC nnz2400（row degree6,col degree8）、sum x=100 implied、
+  rank_R(A)=225/nullity75。LP relaxationはHiGHSがx_min0/x_max1・
+  222 fractional variablesのfractional vertexを返す（mean1/3,sum100、一意でない）。
+  Direct MILP **11 production runs**（zero objective5:600/480/480/420/420秒、
+  ones3:540/480/480秒、weights1 3:540/480/420秒、合計time-limit budget
+  5,400秒）＋10秒smoke、全件SciPy status1=time limit・incumbentなし
+  （x=None,fun=None）。Zero主目的の600秒runはraw HiGHS nodes43,907、
+  `Primal bound inf, Dual bound0, Gap inf, Solution status -`。ones dual≈100、
+  weights1 final dual4229–4249。Presolve削減なし、symmetry detection2 generators。
+  Timeoutはinfeasibility proofでなく、固定Y0依然open。
+  - Optional auxiliary elastic L1-slack variant（slacks s±≥0で等式緩和、元の
+    feasibility modelと異なる）: elastic_420s status1 time limit、fun=62.
+    0、nodes10,592、gap1.0、dual0。Raw_x独立検証はbinary・chosen101 lines、
+    loads hist{1:27,2:338,3:35}、Y0とdisjoint、E=62、**valid_E0_2cover=false**。
+    Near-solutionのみで2cover/E0 witnessでない。
+  - Tracked `w37-y0-highs-round27-20261227`0.40MB README/REPORT/table/
+    results_summary/raw runs13/logs/scripts/validation。
 ---
 
 ## 要約
@@ -272,5 +301,8 @@ capacity2 exact-cover C++分岐探索を14プロセス×99秒で走らせ、58.2
 24.18M deadends・117.37M propagation failuresを探索しましたが、best depth40/100・
 found0。Round26はH=D16 orbital branching C++で最終18runs（5,520 CPU-run-s）、
 total422,805,504 nodes、max depth50/100まで探索しましたがfound0。
-Orbital nodesは85のみで対称削減は限定的。いずれもtime-truncated非網羅でUNSAT証明でなく、
-E0 witnessは依然ありません。
+Orbital nodesは85のみで対称削減は限定的。Round27は別engineのdirect HiGHS MILP
+300 binaries×400等式を11 production runs（budget5,400秒）走らせましたが、
+全件time limit・incumbentなし。Elastic slack variantのfun62はloads{1:27,2:338,3:35}
+のnear-solutionでE0 witnessではありません。いずれもtime-truncated非網羅で
+UNSAT証明でなく、E0 witnessは依然ありません。

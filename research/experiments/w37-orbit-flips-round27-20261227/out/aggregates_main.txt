@@ -1,0 +1,56 @@
+Round27 component-flip scan aggregates tag=main
+orbit_covers=39000 candidates_total=0 invalid_candidates=0
+
+SCHEME A pairs=10000
+  nc_hist: 1:10000
+  cross_equal=10000 cross_unequal=0
+  empty_diff=0 whole_Bstable=0 whole_nonstable=10000
+  proper_pairs=0 proper_comps=0 proper_comps_Bstable=0 proper_comps_nonstable=0
+  cand_emitted=0 cand_valid=0 cand_invalid=0 cand_Bfixed=0 cand_literal_known10080=0
+  overlap_hist: 8:2 9:6 10:13 11:16 12:27 13:73 14:93 15:149 16:188 17:283 18:326 19:412 20:550 21:630 22:654 23:698 24:693 25:731 26:663 27:584 28:583 29:475 30:456 31:393 32:309 33:246 34:199 35:158 36:118 37:93 38:55 39:41 40:28 41:15 42:15 43:11 44:5 45:4 46:1 47:2 48:1 51:1
+  support_hist: 98:1 104:1 106:2 108:1 110:4 112:5 114:11 116:15 118:15 120:28 122:41 124:55 126:93 128:118 130:158 132:199 134:246 136:309 138:393 140:456 142:475 144:583 146:584 148:663 150:731 152:693 154:698 156:654 158:630 160:550 162:412 164:326 166:283 168:188 170:149 172:93 174:73 176:27 178:16 180:13 182:6 184:2
+
+SCHEME B pairs=10000
+  nc_hist: 1:10000
+  cross_equal=10000 cross_unequal=0
+  empty_diff=0 whole_Bstable=1 whole_nonstable=9999
+  proper_pairs=0 proper_comps=0 proper_comps_Bstable=0 proper_comps_nonstable=0
+  cand_emitted=0 cand_valid=0 cand_invalid=0 cand_Bfixed=0 cand_literal_known10080=0
+  overlap_hist: 7:2 8:2 9:2 10:12 11:27 12:28 13:45 14:95 15:140 16:230 17:255 18:354 19:435 20:536 21:581 22:689 23:642 24:697 25:759 26:671 27:644 28:608 29:503 30:451 31:355 32:261 33:258 34:178 35:134 36:133 37:99 38:62 39:37 40:23 41:18 42:12 43:8 44:10 45:1 46:1 48:2
+  support_hist: 104:2 108:1 110:1 112:10 114:8 116:12 118:18 120:23 122:37 124:62 126:99 128:133 130:134 132:178 134:258 136:261 138:355 140:451 142:503 144:608 146:644 148:671 150:759 152:697 154:642 156:689 158:581 160:536 162:435 164:354 166:255 168:230 170:140 172:95 174:45 176:28 178:27 180:12 182:2 184:2 186:2
+
+SCHEME C_same pairs=1500
+  nc_hist: 1:1500
+  cross_equal=1500 cross_unequal=0
+  empty_diff=0 whole_Bstable=0 whole_nonstable=1500
+  proper_pairs=0 proper_comps=0 proper_comps_Bstable=0 proper_comps_nonstable=0
+  cand_emitted=0 cand_valid=0 cand_invalid=0 cand_Bfixed=0 cand_literal_known10080=0
+  overlap_hist: 6:1 9:4 10:5 11:15 12:25 13:25 14:19 15:50 16:75 17:74 18:71 19:58 20:67 21:93 22:112 23:87 24:82 25:82 26:88 27:72 28:68 29:63 30:55 31:44 32:45 33:34 34:21 35:15 36:15 37:14 38:7 39:4 40:3 41:2 42:3 43:1 44:1
+  support_hist: 112:1 114:1 116:3 118:2 120:3 122:4 124:7 126:14 128:15 130:15 132:21 134:34 136:45 138:44 140:55 142:63 144:68 146:72 148:88 150:82 152:82 154:87 156:112 158:93 160:67 162:58 164:71 166:74 168:75 170:50 172:19 174:25 176:25 178:15 180:5 182:4 188:1
+
+SCHEME C_diff pairs=1500
+  nc_hist: 1:1500
+  cross_equal=1500 cross_unequal=0
+  empty_diff=0 whole_Bstable=0 whole_nonstable=1500
+  proper_pairs=0 proper_comps=0 proper_comps_Bstable=0 proper_comps_nonstable=0
+  cand_emitted=0 cand_valid=0 cand_invalid=0 cand_Bfixed=0 cand_literal_known10080=0
+  overlap_hist: 9:1 10:1 11:4 12:3 13:6 14:12 15:23 16:33 17:50 18:50 19:66 20:84 21:90 22:95 23:108 24:102 25:95 26:109 27:83 28:81 29:102 30:62 31:36 32:40 33:30 34:31 35:29 36:19 37:15 38:14 39:12 40:11 41:1 44:1 46:1
+  support_hist: 108:1 112:1 118:1 120:11 122:12 124:14 126:15 128:19 130:29 132:31 134:30 136:40 138:36 140:62 142:102 144:81 146:83 148:109 150:95 152:102 154:108 156:95 158:90 160:84 162:66 164:50 166:50 168:33 170:23 172:12 174:6 176:3 178:4 180:1 182:1
+
+SCHEME D_same pairs=1500
+  nc_hist: 1:1500
+  cross_equal=1500 cross_unequal=0
+  empty_diff=0 whole_Bstable=0 whole_nonstable=1500
+  proper_pairs=0 proper_comps=0 proper_comps_Bstable=0 proper_comps_nonstable=0
+  cand_emitted=0 cand_valid=0 cand_invalid=0 cand_Bfixed=0 cand_literal_known10080=0
+  overlap_hist: 8:1 9:5 10:4 11:10 12:22 13:29 14:30 15:38 16:60 17:63 18:71 19:68 20:76 21:85 22:93 23:96 24:95 25:91 26:77 27:78 28:67 29:71 30:51 31:47 32:39 33:31 34:25 35:29 36:17 37:8 38:7 39:4 40:2 41:2 42:2 43:2 44:1 45:1 46:1 50:1
+  support_hist: 100:1 108:1 110:1 112:1 114:2 116:2 118:2 120:2 122:4 124:7 126:8 128:17 130:29 132:25 134:31 136:39 138:47 140:51 142:71 144:67 146:78 148:77 150:91 152:95 154:96 156:93 158:85 160:76 162:68 164:71 166:63 168:60 170:38 172:30 174:29 176:22 178:10 180:4 182:5 184:1
+
+SCHEME D_diff pairs=1500
+  nc_hist: 1:1500
+  cross_equal=1500 cross_unequal=0
+  empty_diff=0 whole_Bstable=2 whole_nonstable=1498
+  proper_pairs=0 proper_comps=0 proper_comps_Bstable=0 proper_comps_nonstable=0
+  cand_emitted=0 cand_valid=0 cand_invalid=0 cand_Bfixed=0 cand_literal_known10080=0
+  overlap_hist: 9:1 10:1 11:2 12:3 13:6 14:9 15:35 16:29 17:44 18:50 19:55 20:92 21:91 22:95 23:103 24:111 25:103 26:98 27:99 28:81 29:81 30:74 31:61 32:45 33:21 34:26 35:23 36:15 37:12 38:13 39:6 40:6 41:3 42:2 43:1 46:2 50:1
+  support_hist: 100:1 108:2 114:1 116:2 118:3 120:6 122:6 124:13 126:12 128:15 130:23 132:26 134:21 136:45 138:61 140:74 142:81 144:81 146:99 148:98 150:103 152:111 154:103 156:95 158:91 160:92 162:55 164:50 166:44 168:29 170:35 172:9 174:6 176:3 178:2 180:1 182:1

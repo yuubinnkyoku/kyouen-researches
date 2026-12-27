@@ -50,7 +50,19 @@ artifacts:
 - path: research/experiments/w37-partial-exhaustive-round23-20261227/verify_control24.py
   role: verifier
   note: "独立control24 P,N検証"
-scope: "WLOG正規化（round22で明示transvection群位数・orbit完全性からcomputationalに検証）の下でのcustom C++ exhaustive backtracking。16807 tuple全数、capped/found0、正control a24発見。ProofはBF完全性・GQ削減・early pruning soundness・C++実装正しさに依存するcomputer-assisted computational exclusionであり、DRAT/Lean/第二独立実装によるformal検証ではない。最終certificateは単一homogeneous fixed-binary runではなく、bug到達不能を証明した8294+6623行と全affected1890行のfixed再実行のsound mix。nonpartial a20はK3476 compact CP-SAT依存。よってa20不存在→general下界a≥21はconditional computational、厳密組合せ下界a≥15は不変。partial a21..23とnonpartial a23は未解決、新2cover/Y0非存在は意味しない。"
+- path: research/experiments/w37-audit-a20-round27-20261227/results_a20_round27.json
+  role: certificate
+  note: "round27別実装indep_enumerator.cppがa20全16807行独立再列挙。mismatches0 all_fields_equal true、nodes13,200,615,552 leaves54,306 Dleaves161,532 invocations206,892 exact一致"
+- path: research/experiments/w37-audit-a20-round27-20261227/compare_a20.log
+  role: log
+  note: "16worker wall292.516秒で全16807行zero mismatches、raw provenance8294+1890+6623独立再現、dmask old→new Dleaves111852→161532増加1721/equal169/decreased0"
+- path: research/experiments/w37-audit-a20-round27-20261227/progress_all_a20.tsv
+  role: data
+  note: "独立実装が出力したa20全16807行"
+- path: research/experiments/w37-audit-a20-round27-20261227/README.md
+  role: verifier
+  note: "round27独立full再現の要約・方法・scope（最終版）"
+scope: "WLOG正規化（round22で明示transvection群位数・orbit完全性からcomputationalに検証）の下でのcustom C++ exhaustive backtracking。16807 tuple全数、capped/found0、正control a24発見。ProofはBF完全性・GQ削減・early pruning soundness・C++実装正しさに依存するcomputer-assisted computational exclusion。最終certificateは単一homogeneous fixed-binary runではなく、bug到達不能を証明した8294+6623行と全affected1890行のfixed再実行のsound mix。Round27に構造の異なる別実装indep_enumerator.cppがa20全16,807行を独立再列挙しzero mismatches（sound mix各source count・D-leaves増加まで一致）。Custom backtrackingのDRAT/Lean/formal proofではなく、WLOG/GQ分解は共有数学的前提としてconditional。nonpartial a20はK3476 compact CP-SAT依存。Round25–26 K3517/K3484でpartial a21–23消去、nonpartial a20–23 K3476/K3478/K3480/K3483消去→minimum trade24 conditional computational。厳密組合せ下界a≥15は不変。新2cover/Y0非存在は意味しない。"
 evidence: |
   **(1) 正規化と完全性還元**
   Round22 K3476で明示symplectic transvection群|G|=138,297,600、
@@ -143,6 +155,31 @@ evidence: |
   DRAT/Lean/第二実装proof checkingなし。Normalization/GQ reduction/early pruning/
   implementation correctnessにconditional。新2cover・非対称2cover・固定Y0
   非存在を意味しない。tracked `w37-partial-exhaustive-round23-20261227`。
+  **(6) Round27追記: 別実装がa20全16,807行・sound mixを完全独立再現**
+  Worker audit-a20-27がtracked round25 `indep_enumerator.cpp`をunmodifiedで用い、
+  mode a20で16process explicit ranges全16,807行を再列挙。Wall **292.516秒**、
+  worker wall sum4539.460秒、全exit0・stderr空。
+  - Tracked progress_final16807行 vs independent16807行：**mismatches0、
+    all_fields_equal true、col0–9 text mismatches0、numeric mismatch0**。
+  - Independent aggregate: nodes **13,200,615,552**、leaves54,306
+    （k16:126,k18:8820,k19:45360）、completionsTried54,306、
+    Dleaves **161,532**、invocations **206,892**（=k19 leaves45,360+Dleaves161,532）、
+    exactCalls/exactNodes0、found0、capped0、rows_with_leaves6342。
+    Tracked totals/extrema/row classes/summaryと完全一致。
+  - **Sound mixの独立再現**: final source counts
+    `{prefix_exactCalls0_proven:8294, pback_fixed.exe(dmask.zero) list rerun:1890,
+    resume_fixed_exactCover:6623}`が前段prefix9365/resume7442/affected1890から
+    独立再構成一致。Affected old Dleaves合計111,852→new161,532、
+    increased1721/equal169/decreased0（他fields mismatch0）。
+    Independent early-reject bypass等ではなく、独立algorithmが修正済みfinalと
+    全行同じ結果。
+  - よってかつてweak linkだったa20 sound-mix certificateも、別実装が
+    全16,807行完全再現。Round26–27でpartial a20–a23全negativeが
+    構造の異なる2実装に完全独立再現された（総計67,228行=4×16,807）。
+    Trusted custom backtracking依存はさらに低減。もっともDRAT/Lean/formal
+    proofではなく、両実装が共有するWLOG/GQ分解の数学的前提はconditional。
+  - tracked `w37-audit-a20-round27-20261227`README/REPORT/results/
+    rows_all/progress_all/compare logs/run JSON/16worker logs。
 ---
 
 ## 要約

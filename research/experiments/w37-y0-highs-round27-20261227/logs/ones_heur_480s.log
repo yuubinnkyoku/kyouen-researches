@@ -1,0 +1,176 @@
+Running HiGHS 1.12.0 (git hash: 4f96ee8): Copyright (c) 2025 HiGHS under MIT licence terms
+MIP has 400 rows; 300 cols; 2400 nonzeros; 300 integer variables (300 binary)
+Coefficient ranges:
+  Matrix  [1e+00, 1e+00]
+  Cost    [1e+00, 1e+00]
+  Bound   [1e+00, 1e+00]
+  RHS     [2e+00, 2e+00]
+Presolving model
+400 rows, 300 cols, 2400 nonzeros  0s
+400 rows, 300 cols, 2400 nonzeros  0s
+Presolve reductions: rows 400(-0); columns 300(-0); nonzeros 2400(-0) - Not reduced
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   400 rows
+   300 cols (300 binary, 0 integer, 0 implied int., 0 continuous, 0 domain fixed)
+   2400 nonzeros
+
+Src: B => Branching; C => Central rounding; F => Feasibility pump; H => Heuristic;
+     I => Shifting; J => Feasibility jump; L => Sub-MIP; P => Empty MIP; R => Randomized rounding;
+     S => Solve LP; T => Evaluate node; U => Unbounded; X => User solution; Y => HiGHS solution;
+     Z => ZI Round; l => Trivial lower; p => Trivial point; u => Trivial upper; z => Trivial zero
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   0               inf                  inf        0      0      0         0     0.3s
+         0       0         0   0.00%   100             inf                  inf        0      0     14      1467     0.7s
+         0       0         0   0.00%   100             inf                  inf     9270     40    736      8899     7.2s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+       126       6        57   4.69%   100             inf                  inf     8565     30    866     26035    12.2s
+       309      13       146   5.37%   100             inf                  inf     9549     43   1163     44700    18.5s
+       482      15       230   6.25%   100             inf                  inf     9411      9   1419     61806    23.5s
+       643      28       306   6.60%   100             inf                  inf     8023     17   1608     78406    28.6s
+       824      31       392   7.16%   100             inf                  inf     8770     23   1788     96377    33.6s
+      1004      38       481   7.81%   100             inf                  inf     9559     11   2034    114821    38.9s
+
+Restarting search from the root node
+Model after restart has 400 rows, 300 cols (300 bin., 0 int., 0 impl., 0 cont., 0 dom.fix.), and 2400 nonzeros
+
+      1251       0         0   0.00%   100             inf                  inf       19      0      0    131974    42.6s
+      1251       0         0   0.00%   100             inf                  inf       19      0     14    131974    42.6s
+      1251       0         0   0.00%   100             inf                  inf     9404     39    677    135585    48.5s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+      1483      11       111   1.48%   100             inf                  inf     9879     54   1142    159226    53.9s
+      1775      16       252   2.53%   100             inf                  inf     9166     20   1688    179927    58.9s
+      2135      34       422   4.24%   100             inf                  inf     9011     14   2347    205588    63.9s
+      2413      44       557   5.05%   100             inf                  inf     9846     21   2892    227662    69.2s
+      2771      58       730   5.87%   100             inf                  inf     8440     13   3492    252035    74.2s
+      3092      61       886   6.42%   100             inf                  inf     8997     21   3922    277833    79.9s
+      3426      66      1055   6.93%   100             inf                  inf     8832     18   4471    302442    85.2s
+      3721      77      1197   7.85%   100             inf                  inf     8797     17   4919    323262    90.2s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+      3947      75      1309   8.37%   100             inf                  inf     8984     19   5270    348386    95.4s
+      4192      80      1431   9.37%   100             inf                  inf     9806     14   5647    367046   100.5s
+      4510      78      1589  10.43%   100             inf                  inf     9259     10   6099    389708   105.5s
+      4774      79      1724  10.88%   100             inf                  inf     8925     11   6510    411585   111.0s
+      4994      86      1829  11.25%   100             inf                  inf     9844     18   6860    429058   116.2s
+      5185      82      1928  11.42%   100             inf                  inf     9640      8   7170    444669   121.2s
+      5471      97      2063  11.68%   100             inf                  inf     9362     12   7584    467806   126.4s
+      5728     101      2188  11.83%   100             inf                  inf     9354      4   7941    492098   131.4s
+      5944     110      2291  12.05%   100             inf                  inf     9821     15   8232    515439   136.4s
+      6213     121      2419  12.30%   100             inf                  inf     9782     14   8715    535339   141.4s
+      6469     128      2543  12.52%   100             inf                  inf     9344     15   9127    559439   146.9s
+      6781     140      2697  12.73%   100             inf                  inf     9447     23   9657    583976   152.6s
+      7108     154      2853  12.89%   100             inf                  inf     9806     21   9353    607408   157.8s
+      7446     167      3014  13.08%   100             inf                  inf     9646     11   9837    634831   162.8s
+      7809     178      3190  13.23%   100             inf                  inf     9170      6   9817    659124   168.0s
+      8151     178      3360  13.33%   100             inf                  inf     9718     21   9789    683552   173.0s
+      8493     189      3527  13.66%   100             inf                  inf     8842     15   9991    707651   178.3s
+
+Restarting search from the root node
+Model after restart has 400 rows, 300 cols (300 bin., 0 int., 0 impl., 0 cont., 0 dom.fix.), and 2400 nonzeros
+
+      8701       0         0   0.00%   100             inf                  inf       10      0      0    727530   182.8s
+      8701       0         0   0.00%   100             inf                  inf       10      0     14    727530   182.8s
+      8701       0         0   0.00%   100             inf                  inf     9591     54    311    728450   187.8s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+      8701       0         0   0.00%   100             inf                  inf     8000     51    577    729081   193.0s
+      8701       0         0   0.00%   100             inf                  inf     7277     47    814    729934   198.1s
+
+Symmetry detection completed in 0.0s
+Found 2 generator(s)
+
+      8905      20        91   0.60%   100             inf                  inf     8665      6   1576    747180   203.5s
+      9168      27       219   1.03%   100             inf                  inf     9637     14   1969    766671   208.5s
+      9446      29       357   1.32%   100             inf                  inf     9394     10   2394    789143   213.5s
+      9730      38       495   1.98%   100             inf                  inf     8952     13   2860    813156   219.1s
+      9998      40       627   2.29%   100             inf                  inf     9913      8   3204    833053   224.1s
+     10235      42       743   2.94%   100             inf                  inf     9887     20   3566    853938   229.1s
+     10424      51       835   3.34%   100             inf                  inf     9560     13   3890    872836   234.2s
+     10587      52       918   3.54%   100             inf                  inf     9505      7   4078    888700   239.2s
+     10863      62      1051   4.26%   100             inf                  inf     9898      7   4527    910043   244.6s
+     11078      60      1157   4.72%   100             inf                  inf     9413      7   4908    929160   249.6s
+     11352      73      1289   5.14%   100             inf                  inf     9195      5   5313    955361   254.8s
+     11647      79      1434   5.59%   100             inf                  inf     9585     15   5828    977907   260.1s
+     11878      81      1545   6.16%   100             inf                  inf    10033      7   6175     1000k   265.2s
+     12104      86      1657   6.60%   100             inf                  inf     8649     14   6437     1024k   270.2s
+     12427      99      1813   6.88%   100             inf                  inf     8945     13   6886     1047k   275.2s
+     12721     113      1953   7.12%   100             inf                  inf     9229      6   7383     1070k   280.2s
+     12977     113      2082   7.22%   100             inf                  inf     9012      6   7747     1093k   285.3s
+     13310     124      2241   7.55%   100             inf                  inf     9093     12   8153     1116k   290.3s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+     13580     138      2370   7.71%   100             inf                  inf     9192     13   8602     1138k   295.6s
+     13852     147      2501   8.02%   100             inf                  inf     9188     11   8935     1159k   300.6s
+     14137     158      2637   8.19%   100             inf                  inf     9195      8   9307     1181k   306.0s
+     14481     167      2804   8.47%   100             inf                  inf     9036     15   9731     1207k   311.0s
+     14682     166      2906   8.52%   100             inf                  inf     8848      5   8704     1225k   316.2s
+     15016     179      3065   9.12%   100             inf                  inf     9218     19   9110     1250k   321.2s
+     15330     184      3219   9.34%   100             inf                  inf     9462     16   9482     1275k   326.3s
+     15626     195      3363   9.76%   100             inf                  inf     9527     10   9832     1296k   331.4s
+     15903     194      3501   9.86%   100             inf                  inf     9113     20   9932     1318k   336.4s
+     16161     199      3626   9.98%   100             inf                  inf     9687     15   9984     1337k   341.4s
+     16422     202      3757  10.17%   100             inf                  inf     9193     17   9931     1358k   346.7s
+     16632     204      3861  10.43%   100             inf                  inf     9803     24   9913     1379k   351.8s
+     16872     202      3982  10.52%   100             inf                  inf     9024     19   9971     1397k   356.8s
+     17112     208      4099  10.63%   100             inf                  inf     9602     16   9757     1418k   361.8s
+     17204     204      4145  10.73%   100             inf                  inf     9910     16   9914     1431k   367.1s
+     17531     217      4304  11.25%   100             inf                  inf     9517      8   9904     1456k   372.6s
+     17789     220      4430  11.40%   100             inf                  inf     9083      7   9981     1476k   377.8s
+     18076     224      4572  11.60%   100             inf                  inf     9058     19   9929     1499k   382.9s
+     18301     235      4678  11.71%   100             inf                  inf     8873      8   9816     1516k   388.2s
+     18600     245      4821  11.84%   100             inf                  inf     9203     10   9945     1537k   393.3s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+Src  Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+     18836     241      4942  11.91%   100             inf                  inf     9527     10   9993     1558k   398.3s
+     19128     252      5084  12.08%   100             inf                  inf     9835     11   9910     1580k   403.3s
+     19389     254      5210  12.13%   100             inf                  inf     9318      5   9787     1602k   408.3s
+     19714     267      5366  12.34%   100             inf                  inf     9720      8   9992     1627k   413.7s
+     20054     277      5532  12.50%   100             inf                  inf     9522     22   9904     1649k   418.8s
+     20304     281      5655  12.62%   100             inf                  inf     9933     23   9950     1670k   423.9s
+     20599     292      5798  12.80%   100             inf                  inf     9710     15   9878     1693k   428.9s
+     20794     289      5897  12.89%   100             inf                  inf     9881     16   9820     1711k   433.9s
+     21083     298      6039  13.03%   100             inf                  inf     9824     25   9848     1734k   439.1s
+     21309     298      6150  13.09%   100             inf                  inf     9328     16   9726     1757k   445.8s
+     21589     303      6288  13.17%   100             inf                  inf     9698     10   9983     1778k   450.8s
+     21797     305      6391  13.30%   100             inf                  inf     9950     19   9530     1797k   456.0s
+     22045     311      6512  13.41%   100             inf                  inf     9187     19   9427     1816k   461.6s
+     22349     316      6662  13.64%   100             inf                  inf     9602     18   9514     1836k   466.6s
+     22497     319      6734  13.66%   100             inf                  inf     9708     28   9240     1852k   472.1s
+     22739     317      6857  13.80%   100             inf                  inf     9247      7   9424     1875k   477.1s
+     22889     323      6931  13.90%   100             inf                  inf    10003     16   9570     1886k   480.0s
+
+Solving report
+  Status            Time limit reached
+  Primal bound      inf
+  Dual bound        100.000000004
+  Gap               inf
+  P-D integral      0
+  Solution status   -
+  Timing            480.04
+  Max sub-MIP depth 1
+  Nodes             22889
+  Repair LPs        0
+  LP iterations     1886295
+                    160913 (strong br.)
+                    21780 (separation)
+                    373069 (heuristics)
+MILP_DONE tag=ones_heur_480s wall=480.474 status=1 success=False fun=None nodes=None gap=None dual=None msg=Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)

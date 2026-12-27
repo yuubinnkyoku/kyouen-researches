@@ -1,0 +1,65 @@
+{
+ "task": "task-125",
+ "round": 27,
+ "engine": "scipy.optimize.milp -> embedded HiGHS",
+ "scipy_version": "1.18.0",
+ "numpy_version": "2.5.1",
+ "python_version": "3.12.13",
+ "platform": "Windows-11-10.0.26300-SP0",
+ "highs": {
+  "major": 1,
+  "minor": 12,
+  "patch": 0,
+  "version_string": "1.12.0",
+  "githash": "4f96ee8"
+ },
+ "model": {
+  "description": "x_l in {0,1}, l=0..299 free lines; for each p=0..399 sum_{l: p in L_l} x_l = 2",
+  "num_vars": 300,
+  "num_binary_vars": 300,
+  "num_rows": 400,
+  "nnz": 2400,
+  "row_degree": 6,
+  "col_degree": 8,
+  "bounds": {
+   "x_lb": 0.0,
+   "x_ub": 1.0
+  },
+  "constraint_bounds": {
+   "lb": 2.0,
+   "ub": 2.0
+  },
+  "integrality": "all 1 (integer, binary via bounds)",
+  "constraint_type": "scipy.optimize.LinearConstraint sparse csc_array",
+  "extra_rows": 0,
+  "note_implied_cardinality": "sum over all 400 rows gives 8*sum_l x_l=800 => sum_l x_l=100; not added as an extra row"
+ },
+ "objective": {
+  "name": "weights1",
+  "description": "minimize deterministic integer weights 1..100, numpy default_rng(20261227)",
+  "c_min": 1.0,
+  "c_max": 100.0,
+  "c_sum": 14651.0
+ },
+ "options": {
+  "time_limit": 420.0,
+  "mip_rel_gap": 0.0,
+  "presolve": true,
+  "threads": 4,
+  "parallel": true
+ },
+ "tag": "weights1_par4_420s",
+ "wall_seconds": 420.3062176000094,
+ "scipy_result": {
+  "status": 1,
+  "status_meaning": "iteration/time/node limit reached",
+  "success": false,
+  "message": "Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None)",
+  "fun": null,
+  "mip_node_count": null,
+  "mip_gap": null,
+  "mip_dual_bound": null,
+  "has_x": false
+ },
+ "raw_x": null
+}

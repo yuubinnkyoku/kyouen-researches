@@ -1,0 +1,11 @@
+idx 0 same_as_worker_snapshot True nv 5078 clauses 36672 m 103
+idx 1 same_as_worker_snapshot True nv 5051 clauses 36489 m 100
+idx 100 same_as_worker_snapshot True nv 5060 clauses 36558 m 101
+idx 7890 same_as_worker_snapshot True nv 5060 clauses 36534 m 101
+idx 16806 same_as_worker_snapshot True nv 5087 clauses 36710 m 104
+a24 control m 101 nv 5060 clauses 36534
+a24 solve True wall 0.32 stats {'restarts': 66, 'conflicts': 4566, 'decisions': 5518, 'propagations': 1040720}
+P [0, 64, 91, 95, 144, 148, 159, 168, 170, 176, 192, 225, 241, 268, 281, 291, 308, 313, 337, 352, 365, 374, 383, 391]
+N [1, 13, 19, 25, 31, 36, 43, 51, 70, 88, 151, 161, 163, 173, 178, 227, 270, 282, 306, 315, 355, 370, 373, 381]
+tracked round25 a24 witness accepted under forced projection: True
+projected equals tracked P,N sets: True True

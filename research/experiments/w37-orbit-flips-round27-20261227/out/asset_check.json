@@ -1,0 +1,55 @@
+{
+ "B": {
+  "fixed_lines": [
+   180,
+   186,
+   223,
+   241,
+   272,
+   290,
+   327,
+   333
+  ],
+  "involution": true,
+  "fixed_count": 8
+ },
+ "geometry_rebuild": "wplane.build(7) -> 400 lines x 8 points exactly matches tracked N.npy",
+ "known10080": {
+  "count": 10080,
+  "distinct": 10080,
+  "size": 100,
+  "loads": "{2:400}",
+  "matches_S_known": true,
+  "all_B_fixed": true,
+  "closure_sha256": "648acaececa0226a1100d6ed3939003a1bed5b78a93ed769c3fd376275488efd"
+ },
+ "known1428": {
+  "count": 1428,
+  "subset_of_known10080": true,
+  "all_B_fixed": true,
+  "pools_sha256": "3241dcfe809f032758846831274dae370e218a54055020a99ed25c176c4d213d",
+  "hex_sha256": "ebfdd53164d26310529f1af699ebc40c2fc8e1ec29c996a7e947fbf05d82594b",
+  "tracked_hex_sha256": "ebfdd53164d26310529f1af699ebc40c2fc8e1ec29c996a7e947fbf05d82594b",
+  "tracked_meta_sha256": "ebfdd53164d26310529f1af699ebc40c2fc8e1ec29c996a7e947fbf05d82594b"
+ },
+ "transvections": {
+  "shape": [
+   2400,
+   400
+  ],
+  "dtype": "<u2",
+  "sha256": "864964c94b0e574b616f2f30a38a2efd46e6e2f4c83568874ebf8989300417b1",
+  "matches_tracked_meta": true,
+  "all_rows_permutations": true,
+  "all_2400_matrices_symplectic_mod7": true,
+  "all_2400_line_perms_preserve_H": true
+ },
+ "assets": {
+  "H400_bin": "d8254d87f3c05e066d01f91c82afb9c02c0e125fb720f286ea6e4ee06990e2ce",
+  "N400_bin": "d39e0c81e02143eb76fd9ad3625a7ef1731b98266c474f63aec314447e76c1e3",
+  "line_perm_B_bin": "e90bb5b7959f88c1ca1b09ffb02280d1de865e0311b71093f9ff0813d0c116a7",
+  "transvections_bin": "864964c94b0e574b616f2f30a38a2efd46e6e2f4c83568874ebf8989300417b1",
+  "known10080_u64_bin": "69a20df05a0143c1455be0d5ccf8265a1503d8c1acb3196a5fc2d49775a73f15"
+ },
+ "elapsed_s": 16.1
+}

@@ -1,0 +1,57 @@
+--- encode_worker_snapshot.py
+
++++ encode.py
+
+@@ -52,18 +52,15 @@
+
+ #   after that      auxiliaries of the y-cardinality totalizer
+-_CARD_X = None
++_CARD_X = {}
+ _CARD_Y = {}
+-XTOP = None
+-YSTART = None
+-
+-
+-def _card_templates():
+-    global _CARD_X, XTOP, YSTART
++
++
++def _card_templates(target):
++    """Return (clauses, top) for the x-cardinality bound target-1, cached per target.
++    For target=23 this is the exact block used by the full run."""
+     from pysat.card import CardEnc, EncType
+-    if _CARD_X is None:
+-        c = CardEnc.equals(lits=list(range(1, 344)), bound=22, top_id=343,
++    if target not in _CARD_X:
++        c = CardEnc.equals(lits=list(range(1, 344)), bound=target - 1, top_id=343,
+                            encoding=EncType.mtotalizer)
+-        _CARD_X = ([list(cl) for cl in c.clauses], c.nv)
+-        XTOP = c.nv
+-        YSTART = XTOP + 1
+-    return _CARD_X
++        _CARD_X[target] = ([list(cl) for cl in c.clauses], c.nv)
++    return _CARD_X[target]
+ 
+@@ -118,3 +115,4 @@
+
+     from pysat.card import CardEnc, EncType
+-    xclauses, xtop = _card_templates()
++    assert target in (23, 24), "pilot controls are a23 (full run) and a24 (positive control)"
++    xclauses, xtop = _card_templates(target)
+     assert len(skew0) == 343
+@@ -172,10 +170,8 @@
+
+     assert encoding == "mtotalizer", "optimized layout currently caches mtotalizer only"
+-    assert target == 23, "pilot/full run target is a23"
+-    assert target - 1 == 22 and target - 8 == 15
+-    # B. exact |P|-1 = 22 x lines. Cached block, fixed variables.
++    # B. exact |P|-1 = target-1 x lines. Cached block, fixed variables.
+     clauses.extend([list(c) for c in xclauses])
+-    # E. exact 15 y lines among the m C12 lines; cached by m.
+-    key = (m, ystart, base_nv)
++    # E. exact target-8 y lines among the m C12 lines; cached by target,m.
++    key = (target, m, ystart, base_nv)
+     if key not in _CARD_Y:
+-        c2 = CardEnc.equals(lits=[yvar[l] for l in C12], bound=15,
++        c2 = CardEnc.equals(lits=[yvar[l] for l in C12], bound=target - 8,
+                             top_id=base_nv, encoding=EncType.mtotalizer)
