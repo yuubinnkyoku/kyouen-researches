@@ -179,3 +179,18 @@
   934423 cold re-measured first. 18/62 LOSS(2), WIN 0
   unchanged. Ownership: 1345z lane (foreign publish triggers
   yield).
+- 17:00Z TAKEOVER 4 (1630z lane): second orphan takeover - the
+  1345z lane died in the ~15:57Z env-reset wave (last publish
+  15:41:43Z snapshot, no recovery for 60+ min vs its own 17-min
+  precedent). Bridge 117/117 git-blob-exact, engine pins
+  unchanged; fixed audit 18/18 PASS 0 FAIL; k18cal TAKEOVER4
+  bracket PASS 17:00:25Z (gate 2,794,769 node-exact pp1/pp2,
+  third 3,206,199/1,825,665/66,792 clean). Runner r6 relaunched
+  17:00:37Z maxpar 1 (host also runs 34070 r3 maxpar 2 + 29762
+  r9 maxpar 1 = 4 procs / 2 cores, lane guideline). 933364
+  resumed at b3 via the snapshot partials (published blob:
+  pp1-pp4 INDET 0 @15M budget-exact + b1/b2 result=2 16,228,238
+  @30M - the snapshot message text was stale, blob is
+  authoritative); b3/b4 done 16,228,238 result=2, third A
+  result=2 clean 18,994,006 / ttHits 9,614,217 (B in flight).
+  18/62 done, 18 LOSS(2), WIN 0 unchanged.

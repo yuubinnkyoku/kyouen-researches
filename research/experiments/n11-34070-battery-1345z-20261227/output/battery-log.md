@@ -130,3 +130,45 @@
   skip-grep resume, no done marker - NOT a verdict) + 956067 third
   A/B cold (gate pp1-pp4 13,862,535 result=2 from the snapshot).
   10/62 done, 10 LOSS(2), WIN 0 unchanged.
+- 16:47:23Z KEY_DONE 956067: LOSS(2) via third-escalation @30M
+  (the 218829/660015/185861 pattern, 2200z ck2 precedent). Gate
+  pp1-pp4 node-exact 13,862,535 4/4 result=2 @15M (from the
+  15:41:43Z snapshot, not re-measured); third A/B @15M INDET
+  runlimit:cap pair-identical (15,000,001 / ttHits 7,188,460);
+  A30/B30 @30M pair-identical result=2 clean 16,683,226 / ttHits
+  8,004,203 == gate result; legal 105=105. Cold third (the
+  pre-reset third was never published). 11/62 done, 11 LOSS(2),
+  WIN 0.
+- 16:52:48Z KEY_DONE 956093: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 3,791,557 4/4 result=2; third A/B
+  pair-identical 4,434,025 / ttHits 2,394,653 clean; legal
+  106=106. Non-dual. 12/62.
+- 16:58:18Z KEY_DONE 956120: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 3,631,090 4/4 result=2; third A/B
+  pair-identical 4,243,787 / ttHits 2,290,807 clean; legal
+  104=104. Non-dual. 13/62.
+- 17:07:36Z KEY_DONE 931555: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 4,859,876 4/4 result=2; third A/B
+  pair-identical 5,697,988 / ttHits 3,077,116 clean; legal
+  101=101. Non-dual. 14/62.
+- 17:19:05Z KEY_DONE 947460: INDET at 30M - the first
+  fully-INDET-at-30M key of this kit. Gate pp1-pp4 INDET 0
+  budget-exact 15,000,000 x4 @15M; BATTERY30M b1-b4 INDET 0
+  budget-exact 30,000,000 x4; third A/B @30M INDET runlimit:cap
+  pair-identical (30,000,001 / ttHits 14,328,980); A30/B30
+  escalation @30M INDET runlimit:cap pair-identical (same
+  counters). The audit accepts it as a third-escalation record
+  (A30 result == gate resfin == 0), but the key is NOT resolved
+  at 30M -> supp60 candidate (487549 corner, 301307 precedent
+  caution, manual addendum needed - supp60 is outside
+  measure_one; 29951 supp-60 addendum precedent 2f879817). The
+  runner resumed from the 15:41:43Z snapshot partials (gate
+  pp1-pp4 + b1/b2 preserved, resumed at b3 - the skip-grep
+  resume saved 4x15M + 2x30M gate passes). legal 105=105.
+  15/62 done (14 LOSS(2) + 1 INDET-at-30M), WIN 0.
+- 17:21:41Z KEY_DONE 775073: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 6,348,236 4/4 result=2; third A/B
+  pair-identical 7,497,489 / ttHits 3,863,164 clean; legal
+  105=105. Non-dual. 16/62 done, 15 LOSS(2) + 1 INDET-at-30M,
+  WIN 0; fixed audit 16/16 PASS 0 FAIL; 329805 + 792865 in
+  flight (runner r3).
