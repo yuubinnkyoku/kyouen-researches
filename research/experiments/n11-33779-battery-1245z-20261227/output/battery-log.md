@@ -120,3 +120,20 @@
   pair-identical 6,994,773 clean; legal 104=104. Non-dual.
   15/62 done, 15 LOSS(2), WIN 0; fixed audit 15/15 PASS 0
   FAIL; 934096 + 781372 in flight.
+- 18:32:59Z orphan takeover (1800z lane): last battery publish ck6
+  f8248614 14:31:01Z (15/62), ~4h silence vs the ~120 min orphan
+  bar; runner r2 dead with the 1245z session sandbox, in-flight
+  934096 + 781372 resume-safe cold (no done markers published);
+  published ground truth 15/62 done, 15 LOSS(2), WIN 0; bridge
+  93/93 git-blob-exact (18 kit files incl. 15 published per-key
+  raw sets x5 + battery-log + raw-k18cal pair + runner-r1/r2
+  logs); engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce); k18cal TAKEOVER bracket
+  PASS 18:32:59Z (gate pp1/pp2 node-exact 2,794,769 result=2
+  both passes; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+  clean; wall_s 52/40s inflated by the co-hosted 30541 runners,
+  node counts unchanged); fixed audit 15/15 PASS 0 FAIL; runner
+  r3 relaunch next (maxpar 1, STOP_AT_WIN, budget 100000s, setsid
+  detached; host also runs 30541 at maxpar 2); measurement
+  ownership moves to the 1800z sandbox lineage, foreign publish
+  triggers yield.
