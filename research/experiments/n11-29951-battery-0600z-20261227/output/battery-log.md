@@ -34,3 +34,37 @@
   (512719/532516/566234 precedent). 886726 30M battery in
   progress (15M pp1-pp4 budget-exact INDET, b1 started
   06:20:56Z).
+- 06:39:28Z 886726 KEY_DONE LOSS(2) @30M battery, third-esc
+  INDET-at-30M (gate pp1-pp4 @15M budget-exact INDET, b1-b4
+  @30M node-exact 29,563,052 4/4 result=2, third A/B @30M
+  runlimit:cap INDET 30,000,001, escalation A30/B30 @30M
+  pair-identical runlimit:cap INDET - third side unresolved at
+  the 30M cap; gate-side LOSS(2) record stands; 60M third-only
+  lane candidate, 323428/461012 precedent). Legal 94=94.
+  P29951_SLICE_END 06:39:28Z done=3/62 elapsed=1933 (runner
+  exit after in-flight completions; 59 keys unmeasured -
+  STOP_AT_WIN terminal partial sweep, not a full-LOSS closure).
+- 06:40Z closure pipeline: merge_raw 16 gate / 8 third rows;
+  build_verdict 3 rows, 1 flagged (886726 third-INDET note,
+  gate-vs-third verdict mismatch by design of the record);
+  fixed audit 3 done keys = 1 PASS + 2 known-limit FAILs
+  (892850 WIN-gate-row/WIN-third-row - manually verified: gate
+  4/4 node-exact result=1, third A/B pair-identical result=1,
+  two-impl WIN; 886726 A30-result-vs-gate(0 vs 2) - third-esc
+  INDET-at-30M, manually verified above). k18cal END PASS
+  06:41:40Z (2 brackets; gate 2,794,769 node-exact, third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean).
+- 06:5xZ dual-service identity addendum: children-u62.csv
+  (0900z measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef, fetched byte-exact)
+  lookup confirms 892850 serves {29951, 30599} and 886726
+  serves {29951, 33511}. Worklist consistency re-verified
+  against the 26226 claim precedent (561426/{16957,26226},
+  820235/{26226,26881}) and this queue row's dual_service_keys
+  2 (exactly 2 rows serve 29951). Consequence: the closure's
+  WIN child 892850 is a fresh WIN witness for class 30599
+  (adoption-pending; 30599 citation-closable via 892850 per
+  the 2045z consume-the-registry recommendation); 886726 LOSS
+  gives no witness for 33511. 11x11 UNKNOWN; verdicts NOT
+  consumed; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

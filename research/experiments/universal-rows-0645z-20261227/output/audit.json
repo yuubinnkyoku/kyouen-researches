@@ -1,0 +1,146 @@
+{
+ "battery": {
+  "U0-engine-cross": {
+   "points": 770,
+   "bad": 0
+  },
+  "U1-universal-rows": {
+   "points": 225011,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U1-spot-s19-20": {
+   "points": 2822,
+   "bad": 0
+  },
+  "U2-ab-child-law": {
+   "points": 35507,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U2b-symbolic-ingredients": {
+   "points": 13110,
+   "bad": 0
+  },
+  "U3-mex-step": {
+   "points": 14360,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U4-L1-corollary": {
+   "points": 24891,
+   "bad": 0
+  },
+  "U5-pm-near": {
+   "points": 26468,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U5-spot-s19-20": {
+   "points": 166,
+   "bad": 0
+  },
+  "U6-merge-rows-spot-s19-20": {
+   "points": 1140,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U7-all-ones-cf-cross": {
+   "points": 1743,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U8-c-pm-identity": {
+   "points": 6726,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U9-has1-reduction": {
+   "points": 84369,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U9b-allones-unconditional": {
+   "points": 3431,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U9c-1free-specificity": {
+   "points": 7143,
+   "bad": 0,
+   "violations": 89,
+   "note": "violations>0 required (has-1 specificity)"
+  },
+  "U10-odd-exact": {
+   "points": 35686,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U11-even-exact-2ones": {
+   "points": 19987,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U12-one1-rows-pm": {
+   "points": 5345,
+   "bad": 0,
+   "failExamples": [],
+   "note": "open case (conjecture region): empirical, not proved"
+  },
+  "U12-one1-sigma-avoid1": {
+   "points": 4173,
+   "bad": 0,
+   "failExamples": [],
+   "note": "reduction condition verified empirically"
+  },
+  "U13-far-avoidance": {
+   "points": 35165,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U14-even-rho-formula": {
+   "points": 10199,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U15-child-ingredients": {
+   "points": 44616,
+   "bad": 0,
+   "failExamples": []
+  }
+ },
+ "all": "PASS",
+ "tamper": {
+  "T1_anchor_to_0": {
+   "violations": 9,
+   "detected": true
+  },
+  "T2_parity_swap": {
+   "violations": 45,
+   "detected": true
+  },
+  "T3_anchor_shift": {
+   "violations": 9,
+   "detected": true
+  },
+  "T4_anchor_2": {
+   "violations": 9,
+   "detected": true
+  },
+  "T5_range_shrink": {
+   "violations": 9,
+   "detected": true
+  },
+  "T6_far_avoid_even_wrong": {
+   "violations": 2406,
+   "detected": true
+  },
+  "T7_far_avoid_odd_wrong": {
+   "violations": 1665,
+   "detected": true
+  }
+ },
+ "counts": {},
+ "badTotal": 0,
+ "generatedAt": "DETERMINISTIC-RUN"
+}
