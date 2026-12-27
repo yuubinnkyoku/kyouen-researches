@@ -1,0 +1,49 @@
+{
+  "verifier": "verify_descr_body_universal.js",
+  "environment": "native node v22.23.5 (Vibe upgraded sandbox), 2026-12-27",
+  "wall_seconds": 19.3,
+  "definitions_origin": {
+    "descrFam_descrChildren": "verbatim slice of verify_family1_bridge.js (identical to verify_ladder_rows.js; diff-verified)",
+    "makeOdd_makeEven_bodyFor": "verbatim slice of verify_all_y_census.js (identical to verify_family1_bridge.js bodies; diff-verified)",
+    "makeEngine": "verbatim slice of verify_all_y_census.js (identical to published cand26.js engine)",
+    "par_mexOf": "verbatim slice of verify_family1_bridge.js"
+  },
+  "checks": {
+    "U1_dense_descr_vs_body": {
+      "scope": "f=1..60, all rows d=-f..f+1, z=zmin..zmin+13, R=0..x+z+60",
+      "points": 5054420,
+      "bad": 0
+    },
+    "U2_sparse_descr_vs_body": {
+      "scope": "f=1..100, all rows, z=zmin+7i i=0..40, R=0..x+z+80 step 5",
+      "points": 33601530,
+      "bad": 0
+    },
+    "U3_engine_end_to_end": {
+      "scope": "f=2..10, all rows, z=max(0,f-d)..+10 (x>=f), R=0..x+z+50, raw engine vs descrFam and vs bodyFor",
+      "points": 103323,
+      "descr_bad": 0,
+      "body_bad": 0
+    },
+    "U4_pin_range_lemma": {
+      "scope": "f=1..200, both zp: descrFam pin gate set == body pin gate set (makeOdd op-range / makeEven d-range restrictions resolved by the mod-4 congruence)",
+      "cases": 400,
+      "bad": 0
+    },
+    "U5_large_f_sampled": {
+      "scope": "f in {100,200,500,1000,2000,5000,10000}, all rows, z=zmin+11i i=0..7, R=0..x+z+120 step 7",
+      "points": 157640721,
+      "bad": 0
+    },
+    "U6_descriptor_identity_ladder": {
+      "scope": "y=2..16, ladder rows d=-y+1..y, z=zmin..zmin+8, R=1..x+z+40, mex(descrChildren)==bodyFor(y)",
+      "points": 169245,
+      "bad": 0
+    }
+  },
+  "totals": {
+    "comparison_points": 196569239,
+    "all_bad": 0
+  },
+  "verdict": "PASS"
+}
