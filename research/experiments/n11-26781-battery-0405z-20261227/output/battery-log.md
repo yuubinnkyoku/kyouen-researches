@@ -35,3 +35,16 @@
   96; dual-service {26776, 26781}). Fixed audit 2/2 PASS.
   831044 launched the same second; 528746 30M battery in
   progress (b1 LOSS(2) 16,913,411 @30M).
+- 04:43:36Z 528746 KEY_DONE LOSS(2) @30M battery (15M pp1-pp4
+  budget-exact INDET, b1-b4 @30M node-exact 16,913,411 4/4
+  result=2, third A/B @30M pair-identical 20,341,601 / ttHits
+  9,858,193 / ttOv 16,147,297 clean, legal 106; dual-service
+  {17044, 26781}). First 30M battery of this kit.
+- 04:45:20Z 831044 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 10,890,265 4/4 result=2, third A/B pair-identical
+  13,224,529 / ttHits 6,498,007 / ttOv 9,030,225 clean, legal
+  108; dual-service {26779, 26781}). Fixed audit 4/4 PASS.
+  773825 launched 04:43:36Z, 800302 (prior-measured dual key,
+  25487-26776 kit) launched 04:45:20Z for the cross-kit
+  node-exact reproduction (expected gate 2,988,960 / third
+  3,402,219 @15M per the published 25487-26776 verdict row).
