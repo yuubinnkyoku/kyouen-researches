@@ -77,3 +77,16 @@
   INDET 0 @15M budget-exact 15,000,000 x4 -> BATTERY30M b1-b4
   started, first 30M-battery key of this kit) + 852645 in
   flight.
+- 14:58:50Z KEY_DONE 852645: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,145,127 4/4 result=2; third A/B
+  pair-identical 6,171,251 / ttHits 3,252,805 clean; legal
+  109=109. Non-dual. 8/62 done, 8 LOSS(2), WIN 0; fixed
+  audit 8/8 PASS 0 FAIL. NOTE: ~14:45Z env reset killed runner
+  r1 mid-flight (947460 30M battery + 852645 gate in progress,
+  no done markers -> resume-safe cold); kit re-bridged from main
+  (52/52 files, MANIFEST engine pins intact, fixed audit 7/7
+  PASS on the bridged state) and runner r2 relaunched 14:52:05Z
+  maxpar 2; the cold 852645 gate reproduced the pre-reset
+  pp1-pp4 node count 5,145,127 exactly (same-engine
+  determinism across the reset). 947460 (30M battery, cold
+  gate redo in progress) + 949829 in flight.
