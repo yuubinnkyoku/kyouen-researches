@@ -206,3 +206,21 @@
   the 1630z stake); 934423 cold. 18/62 done, 18 LOSS(2), WIN 0
   unchanged. Ownership: 2000z lane (foreign publish triggers
   yield).
+- 20:21:56Z 933364 KEY_DONE LOSS(2) @30M battery (gate
+  pp1-pp4 INDET 0 @15M budget-exact + b1-b4 node-exact
+  16,228,238 4/4 result=2 @30M, third A/B pair-identical
+  18,994,006 / ttHits 9,614,217 / ttOv 14,799,702 clean
+  result=2 - gate/third verdict concordant two-impl LOSS(2);
+  legal 98=98 PASS). The 1630z r6 in-flight key completed by
+  r7 via skip-grep resume (only third B + done marker were
+  missing; b3/b4 + third A partials were published by the
+  1630z stake - zero duplicated compute). 19/62 LOSS(2),
+  WIN 0. 934423 in flight.
+- 20:28:46Z 934423 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,256,268 4/4 result=2, third A/B
+  pair-identical 8,547,315 / ttHits 4,429,450 / ttOv 4,353,075
+  clean result=2 - gate/third verdict concordant; legal
+  112=112 PASS). The 1345z r5 in-flight key cold re-measured
+  by r7 (no raws were on main - full cold, zero evidence
+  loss). 20/62 done, 20 LOSS(2), WIN 0; fixed audit 20/20
+  PASS 0 FAIL. 862244 + 449223 in flight (runner r7).
