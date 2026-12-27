@@ -45,3 +45,30 @@ claim (1900z): class-20117 battery - u62-band viable_rank 188 =
   precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover (0305z, 2026-12-27): orphan takeover of the stalled 1900z battery
+
+- Orphan evidence: last battery-path commit = stake evidence f05bd1df
+  at 19:47:42Z (list_commits path-filter at the pre-stake re-check
+  03:09Z: 0 hits since). Silence 7h22m+ vs the ~120 min orphan bar
+  (12741 takeover #10/#11 and 23766 0215z takeover precedents).
+  Published ground truth: 0/62 done keys (the raw dir holds only the
+  1900z stake-evidence k18cal bracket + audit log); 62 keys remain.
+- The 1900z runner (setsid detached in the 1900z sandbox) died with
+  that sandbox session; no key was ever measured. All 62 keys are
+  cold-starts here (665373 dual-service {20111, 20117} cold
+  re-measure per the claim's cross-kit convention).
+- Bridge: kit 11/11 sha256-exact vs MANIFEST-sha256 (8 scripts + 2
+  inputs + claim; engine pins 845856175d... / 08ea958ff59c... /
+  k18.csv ece228430fce... unchanged).
+- k18cal START PASS 03:08:29Z (3rd bracket): gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 / quads 95,670 clean (pins exact).
+- Fixed audit at takeover: done-keys=0 PASS=0 FAIL=0
+  (audit_20117.py re-parse; 0 done keys, 62 remain).
+- 20117 measurement ownership moves to this sandbox lane (0305z
+  lineage, same long-term lane); parallel instances should not
+  duplicate; a foreign publish on this kit triggers yield per the
+  first-claim precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
