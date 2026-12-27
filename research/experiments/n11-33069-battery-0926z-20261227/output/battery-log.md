@@ -288,3 +288,10 @@
   8th wave (same gate nodes, third nodes, ttHits, ttOv,
   legal). 28/62 done, 28 LOSS(2), WIN 0; fixed audit 28/28
   PASS 0 FAIL. 940025 + 804486 in flight (runner r8).
+- 21:45:06Z 804486 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,895,349 4/4 result=2, third A/B
+  pair-identical 6,894,621 / ttHits 3,629,444 / ttOv
+  2,703,487 clean result=2 - gate/third verdict concordant;
+  legal 113=113 PASS). 29/62 done, 29 LOSS(2), WIN 0; fixed
+  audit 29/29 PASS 0 FAIL. 940025 + 364541 in flight (runner
+  r8).
