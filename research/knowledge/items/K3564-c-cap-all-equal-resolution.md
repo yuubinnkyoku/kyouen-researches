@@ -5,7 +5,7 @@ kind: theorem
 status: machine-verified
 topics: [grundy, residual-games]
 aliases:
-  - "C-CAP ALL-EQUAL RESOLUTION (2026-12-27 1750z fast lane): kappa=1 residual game H(pi;X;rho), sigma=sum(X), Y=X∖1, R=Y∖2, n2=#2s in Y, mR=min(R), base=sigma%2. Class: r0 (1-free) |R|>=3 n2=2, D6 slice points H(sigma+k;X;sigma-6), KMAX=14. REFUTATION (rigorous, exact values from the game definition by raw recursion ported verbatim from xcheck_d6.py): the all-equal special formula C=max(j-3, 2q-5) (claims_d6.js v4, applied to [q^j] j>=4) is FALSE - 17 of the 25 all-equal families with j>=4, q>=3, s<=40 violate it: [3^7]@25 C=2 vs 4, [3^8]@28 C=3 vs 5, [3^9]@31 C=2 vs 6, [3^10]@34 C=3 vs 7, [3^11]@37 C=2 vs 8, [4^7]@32 C=3 vs 4, [4^8]@36 C=3 vs 5, [4^9]@40 C=3 vs 6, [5^5]@29 C=4 vs 5, [5^7]@39 C=4 vs 5, [6^4]@28 C=5 vs 7, [6^5]@34 C=5 vs 7, [6^6]@40 C=5 vs 7, [7^4]@32 C=7 vs 9, [7^5]@39 C=6 vs 9, [8^4]@36 C=7 vs 11, [9^4]@40 C=9 vs 13; it coincided with the unified formula only inside the verified range s<=24 (6 families) - a coincidental fit. RESOLUTION of the K3563 open anomaly: the apparent [3^j,2,2] 'C oscillation' 1,2,3,2,3 (j=4..8) is not an oscillation: mR=3 forces L=3 (sigma even) / 2 (sigma odd), sigma=3j+4, so for j>=5 C is pure sigma-parity (j odd -> 2, j even -> 3), confirmed through j=11; the j=4 value C=1 is the single-family exception. REVISED LAW (conjecture, machine-verified 40 families, exact measurement, NOT a universal proof): r0 |R|>=3 n2=2 value 2 exactly at k not congruent sigma with k <= C = min(sigma-13, L(mR)) (L = largest k <= mR with k not congruent sigma), for ALL families (all-equal or not), with the single exception [3^4,2,2]@16 (C=1); reproduces every previously verified value and all 40 new measurements; cap structure clean in all 40 families (k congruent sigma -> base, contiguous 2s at k not congruent sigma up to C, base beyond); j=3 all-equal families [q^3,2,2] q=3..11 (C=0,3,4,5,6,7,8,9,10) and non-all-equal spot checks ([7,6,6]@23 C=6, [8,7,7]@26 C=7, [9,5,5]@23 C=4, [9,8,8]@29 C=8, [7,7,5]@23 C=4, [10,6,6]@26 C=5) all follow the unified formula. STATUS: the refutation is rigorous (finite exact counterexamples); the revised unified formula remains a finite-verification conjecture (s<=40, k<=14; observed C<=10 and mR<=11 so every cap is fully determined within the window). K3563 verification totals (246,120 + 8,076 checks) unaffected: claims_d6.js v4 all-equal branch correct within s<=24, wrong beyond. 11x11 UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is the chain owner's exclusive right"
+  - "C-CAP ALL-EQUAL RESOLUTION (2026-12-27 1750z fast lane): kappa=1 residual game H(pi;X;rho), sigma=sum(X), Y=X∖1, R=Y∖2, n2=#2s in Y, mR=min(R), base=sigma%2. Class: r0 (1-free) |R|>=3 n2=2, D6 slice points H(sigma+k;X;sigma-6), KMAX=14. REFUTATION (rigorous, exact values from the game definition by raw recursion ported verbatim from xcheck_d6.py): the all-equal special formula C=max(j-3, 2q-5) (claims_d6.js v4, applied to [q^j] j>=4) is FALSE - 17 of the 25 all-equal families with j>=4, q>=3, s<=40 violate it: [3^7]@25 C=2 vs 4, [3^8]@28 C=3 vs 5, [3^9]@31 C=2 vs 6, [3^10]@34 C=3 vs 7, [3^11]@37 C=2 vs 8, [4^7]@32 C=3 vs 4, [4^8]@36 C=3 vs 5, [4^9]@40 C=3 vs 6, [5^5]@29 C=4 vs 5, [5^7]@39 C=4 vs 5, [6^4]@28 C=5 vs 7, [6^5]@34 C=5 vs 7, [6^6]@40 C=5 vs 7, [7^4]@32 C=7 vs 9, [7^5]@39 C=6 vs 9, [8^4]@36 C=7 vs 11, [9^4]@40 C=9 vs 13; it coincided with the unified formula only inside the verified range s<=24 (6 families) - a coincidental fit. RESOLUTION of the K3563 open anomaly: the apparent [3^j,2,2] 'C oscillation' 1,2,3,2,3 (j=4..8) is not an oscillation: mR=3 forces L=3 (sigma even) / 2 (sigma odd), sigma=3j+4, so for j>=5 C is pure sigma-parity (j odd -> 2, j even -> 3), confirmed through j=11; the j=4 value C=1 is the single-family exception. REVISED LAW (conjecture, machine-verified 40 families, exact measurement, NOT a universal proof): r0 |R|>=3 n2=2 value 2 exactly at k not congruent sigma with k <= C = min(sigma-13, L(mR)) (L = largest k <= mR with k not congruent sigma), for ALL families (all-equal or not), with the single exception [3^4,2,2]@16 (C=1); reproduces every previously verified value and all 40 new measurements; cap structure clean in all 40 families (k congruent sigma -> base, contiguous 2s at k not congruent sigma up to C, base beyond); j=3 all-equal families [q^3,2,2] q=3..11 (C=0,3,4,5,6,7,8,9,10) and non-all-equal spot checks ([7,6,6]@23 C=6, [8,7,7]@26 C=7, [9,5,5]@23 C=4, [9,8,8]@29 C=8, [7,7,5]@23 C=4, [10,6,6]@26 C=5) all follow the unified formula. STATUS: the refutation is rigorous (finite exact counterexamples); the revised unified formula remains a finite-verification conjecture (s<=40, k<=14; observed C<=10 and mR<=11 so every cap is fully determined within the window). K3563 verification totals (246,120 + 8,076 checks) unaffected: claims_d6.js v4 all-equal branch correct within s<=24, wrong beyond. ADDENDUM (mr3 probe + provable inequality): sigma = sum(R)+4 >= 3mR+4, so sigma-13 >= L(mR) whenever mR>=4 (the sigma-13 term never binds there; pure inequality, no game theory); it is needed only at [3^3,2,2]@13 (C=0) and [4,3,3,2,2]@14 (C=1, measured in the mr3 probe); the sigma=16 mR=3 families [6,3,3,2,2] and [5,4,3,2,2] follow the unified formula (C=3), isolating the C=1 exception to the all-3s family [3^4,2,2]@16. 11x11 UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is the chain owner's exclusive right"
 relations:
   - type: extends
     target: K3563
@@ -23,6 +23,12 @@ artifacts:
   - path: research/experiments/c-cap-alleq-1750z-20261227/report.md
     role: proof
     note: 正本記録 (手法・全40族データ表・反証17族・修正則・限界)
+  - path: research/experiments/c-cap-alleq-1750z-20261227/mr3_probe.py
+    role: code
+    note: 追加プローブ (σ−13項の役割・[3^4]例外の孤立・18族・sha256 c979cae9...)
+  - path: research/experiments/c-cap-alleq-1750z-20261227/output/mr3-probe.txt
+    role: data
+    note: 追加プローブ測定値正本 (18族・struct_ok 18/18・gen_HIT 17/18・sha256 dec5eda2...)
   - path: research/experiments/c-cap-alleq-1750z-20261227/MANIFEST-sha256
     role: data
     note: 全成果物のsha256正本
@@ -46,6 +52,17 @@ K3563 が記録したセンサス外異常「[3^j,2,2] の all-equal C 式の破
    全て統一式どおり。非 all-equal スポットチェック6族も全て一致。
 4. **cap構造は40族すべて清浄**: k≡σ→base、k≢σ で k<=C は連続値2、
    k>C は base。
+
+## 追加: σ−13項の役割と [3^4] 例外の孤立 (mr3 probe)
+
+σ=sum(R)+4 >= 3mR+4 より σ−13 >= 3mR−9 であり、mR>=4 では
+σ−13 >= L(mR) が純不等式で示ける（σ−13項は発動しない）。
+σ−13項が効くのは mR=3・σ∈{13,14} の2族のみ:
+[3^3,2,2]@13 C=0・[4,3,3,2,2]@14 C=1（mr3 probe で測定）。
+σ=16・mR=3 の [6,3,3,2,2]・[5,4,3,2,2] は C=3（統一式どおり）で、
+[3^4,2,2]@16 の C=1 は全3族内で孤立した例外。
+mr3 probe: 18族（mR=3中心+mR=4結びつきケース）・KMAX=14・
+struct_ok 18/18・gen_HIT 17/18（MISSは既知の[3^4]のみ）。
 
 ## 検証
 
