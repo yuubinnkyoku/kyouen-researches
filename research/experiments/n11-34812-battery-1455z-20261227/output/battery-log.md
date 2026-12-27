@@ -68,3 +68,11 @@
   INDET 0 @15M budget-exact 15,000,000 x4 -> BATTERY30M b1-b4
   started, first 30M-battery key of this kit) + 748301 in
   flight (runner r2).
+- 16:46:23Z KEY_DONE 748301: LOSS(2) @15M with third
+  escalation. Gate pp1-pp4 node-exact 13,039,269 4/4
+  result=2 (heavy); third A/B @15M INDET runlimit:cap
+  pair-identical 15,000,001 -> A30/B30 @30M pair-identical
+  15,684,046 result=2 (accepted escalation pattern); legal
+  113=113. Non-dual. 8/62 done, 8 LOSS(2), WIN 0; fixed
+  audit 8/8 PASS 0 FAIL; 555813 (BATTERY30M b3 done, b4 in
+  flight) + 822618 in flight (runner r2).
