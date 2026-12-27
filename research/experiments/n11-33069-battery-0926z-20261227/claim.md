@@ -79,3 +79,30 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover (1104z lane, 2026-12-27)
+
+- Orphan basis: the 0926z session ended with runner r1 mid-flight
+  (945215 launched 10:15:21Z, 945227 launched 10:26:39Z per the
+  published runner-r1.log); last battery publish ck6 d2fd6d9f
+  10:28:09Z, 36+ min silent at the 11:04Z pre-stake re-check with
+  both in-flight keys well past the normal 5-20 min completion
+  window and no further lane commits - the 0926z runner host
+  (sandbox) is gone. In-flight 945215/945227 have no done markers
+  on main (resume-safe cold re-measure, 474374 precedent).
+- Bridge: 68 files (14 core + 54 raw incl. all 13 done-key raw
+  sets) fetched from main and verified git blob SHA-1 exact;
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff5 / k18.csv ece228430fce). Historical slice-*/runner-r1
+  logs left unbridged (immutable on main, disclosed here).
+- k18cal START takeover bracket PASS 11:12:26Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean). Fixed audit
+  13/13 PASS 0 FAIL - matches the ck6 published state exactly.
+- Runner r2 relaunch after this stake (parallel_slice_33069.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached);
+  945215/945227 cold re-measured first.
+- 33069 measurement ownership moves to the 1104z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
