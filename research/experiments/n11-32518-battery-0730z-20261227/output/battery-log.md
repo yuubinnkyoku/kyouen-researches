@@ -63,3 +63,15 @@
   audit 2/2 PASS 0 FAIL. In-flight 559646 + 937647 (dual keys
   3/4 and 4/4) resume-safe cold. Runner r2 next (maxpar 2,
   STOP_AT_WIN, budget 100000s, setsid detached).
+- 13:31:17Z KEY_DONE 937647 (r2, dual 4/4 {32518, 32892}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  5,169,712 4/4 result=2; third A/B pair-identical 6,097,267
+  clean; legal 106=106. Cold re-measure of the r1 in-flight
+  key; LOSS => no witness for 32892.
+- 13:37:50Z KEY_DONE 559646 (r2, dual 3/4 {16831, 32518}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  7,819,001 4/4 result=2; third A/B pair-identical 9,197,518
+  clean; legal 108=108. Cold re-measure of the r1 in-flight
+  key; LOSS => no witness for 16831. All 4 dual-service keys
+  complete, all LOSS(2); 4/62 done, 4 LOSS(2), WIN 0; fixed
+  audit 4/4 PASS 0 FAIL; 937729 + 937837 in flight.
