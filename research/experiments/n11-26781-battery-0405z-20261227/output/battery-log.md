@@ -253,3 +253,11 @@
   805289 cold.
 - 32/62 done, 32 LOSS(2), WIN 0; runner r8 in flight (810161 +
   805289), STOP_AT_WIN active.
+- 17:56:40Z KEY_DONE 805289 (cold re-measure of the r7-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 7,551,295 4/4 result=2; third A/B pair-identical
+  8,856,015 / ttHits 4,602,645 clean; legal 105=105.
+  Fixed audit 33/33 PASS 0 FAIL (audit-ck17-1730z.log).
+- 33/62 done, 33 LOSS(2), WIN 0; runner r8 continues (810161
+  in flight: 15M pp1/pp2 budget-exact INDET, the heavy-key
+  profile that outlived r7), STOP_AT_WIN active.
