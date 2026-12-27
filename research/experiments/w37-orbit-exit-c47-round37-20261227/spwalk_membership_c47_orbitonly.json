@@ -1,0 +1,77 @@
+{
+ "tag": "c47_orbitonly",
+ "all_hit": true,
+ "counts": {
+  "covers": 1,
+  "classified_known_orbit": 1,
+  "misses": 0
+ },
+ "max_steps_cap": 5000000,
+ "seed": 180302,
+ "threads": 16,
+ "wall_s": 0.25,
+ "hit_step_min": 28746,
+ "hit_step_max": 28746,
+ "hit_step_median": 28746,
+ "profile_counts": {
+  "Y0_type": 1
+ },
+ "classification_sources": {
+  "OO": 1
+ },
+ "records": [
+  {
+   "ci": 0,
+   "source": "OO",
+   "pair": [
+    5782,
+    23797
+   ],
+   "overlap": 47,
+   "candidate_hex": "3088c0505042501490501280449482c010c050889118094040a190d0202840950521010c40c03141482480170060c46405c0",
+   "profile_matches_known": [
+    "Y0_type"
+   ],
+   "b_fixed": false,
+   "hit_step": 28746,
+   "max_steps": 5000000,
+   "walk_ms": 11.0,
+   "terminal_valid": true,
+   "terminal_cleanroom_load2": true,
+   "terminal_hex": "124a201504b02822484424904c03480b05012c02e0044640a4424490a0921094308824252213060104c21300810080810809",
+   "terminal_in_tracked_known1428": true,
+   "classified_known_orbit": true,
+   "terminal_orbit": "O2",
+   "terminal_orbit_column": "O2_literal_row1",
+   "terminal_seed_row_in_literal": 2575,
+   "orbit_profile_expected": "Y0_type",
+   "orbit_profile_consistent": true
+  }
+ ],
+ "misses": [],
+ "six_orbit_classification": {
+  "source": "tracked round36 full-known-orbit census union_membership_49191.tsv rows 0..10079",
+  "rule": "positive spwalk hit terminal is a literal known1428 member; candidate is in the PSp orbit of that terminal seed",
+  "orbit_counts": {
+   "O1": 0,
+   "O2": 1,
+   "O3": 0,
+   "O4": 0,
+   "O5": 0,
+   "O6": 0
+  },
+  "profile_orbit_counts": {
+   "O2:Y0_type": 1
+  },
+  "source_orbit_counts": {
+   "O2:OO": 1
+  },
+  "all_hits_classified_in_six_orbits": true,
+  "orbit_profile_mismatches": 0
+ },
+ "six_orbit_classification_sha256": {
+  "orbit_closure": "648acaececa0226a1100d6ed3939003a1bed5b78a93ed769c3fd376275488efd",
+  "union_membership_49191": "001124d93b25c5a603ff5cbbb2d3fcd41c5da0139d8ff4038be2a5407fbdfb3c",
+  "known1428_hex": "ebfdd53164d26310529f1af699ebc40c2fc8e1ec29c996a7e947fbf05d82594b"
+ }
+}

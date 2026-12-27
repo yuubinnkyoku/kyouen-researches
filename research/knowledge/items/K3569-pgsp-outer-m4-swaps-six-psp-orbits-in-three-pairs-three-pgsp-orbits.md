@@ -1,6 +1,6 @@
 ---
 id: K3569
-title: "GSp(4,7)外側similitude M4（multiplier3非平方、det2、projective order14、M4²∈PSp order7）はK3566六PSp軌道を三対に互換：g(O1)=O2, g(O2)=O1; g(O3)=O5, g(O5)=O3; g(O4)=O6, g(O6)=O4。各gOiは五PSp transvections完全BFS閉包で既知partnerと同一size・target flags row-identical。よってknown unionは **三つのPGSp軌道** O1∪O2 size17,287,200(stab16)、O3∪O5 size17,287,200(stab16)、O4∪O6 size69,148,800(stab4)、合計103,723,200でouter-twist不変。外側像に新PSp軌道なし（六軌道外は未分類）"
+title: "GSp(4,7)外側similitude M4（multiplier3非平方、det2、projective order14、M4²∈PSp order7）はK3566六PSp軌道を三対に互換：g(O1)=O2, g(O2)=O1; g(O3)=O5, g(O5)=O3; g(O4)=O6, g(O6)=O4。各gOiは五PSp transvections完全BFS閉包で既知partnerと同一size・target flags row-identical。よってknown unionは **三つのPGSp軌道** O1∪O2 size17,287,200(stab16)、O3∪O5 size17,287,200(stab16)、O4∪O6 size69,148,800(stab4)、合計103,723,200でouter-twist不変。外側像に新PSp軌道なし（六軌道外は未分類）。Large O4/O6のPSp stabilizerはexplicit stabilizer wordsで **V4=C2×C2** と確定（order16四軌道の抽象型は未確定）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -25,6 +25,27 @@ artifacts:
 - path: research/experiments/w37-outer-pgsp-round37-20261227/out/outer_apply.json
   role: certificate
   note: "Explicit M4 matrix,det2, c=3 nonsquare,outer coset,g² multiplier2∈PSp,g proj order14,g² proj order7,line perm SHA b63e5b3f…, tracked Y0 validation, six seed images hex/u64,overlaps,loads2"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/README.md
+  role: source
+  note: "Final summary outer mapping three PGSp orbits, stabilizer orders+V4 certificates, artifacts/reproduction"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/REPORT.md
+  role: source
+  note: "Detailed outer M4 verification, six full PSp closures/hist/target flags, PGSp census, V4 meet-in-middle words, order16 type unresolved, limits"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/out/results.json
+  role: certificate
+  note: "Machine summary outer mapping/closure counts/raw SHA/hist equality/stabilizer orders and V4 status"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/out/stabilizer_verify.txt
+  role: certificate
+  note: "Independent recheck O4 two distinct order2 words length18,19 product nonidentity order2 generates order4=|Stab|→V4; O6 words lengths6,19 similarly→V4"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/out/stab_words_O4_K3550A1_d9.json
+  role: certificate
+  note: "Exact PSp word certificates for two independent involutions stabilizing K3550A1 seed,O4 stabilizer V4"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/out/stab_words_O6_lit12_d9.json
+  role: certificate
+  note: "Exact PSp word certificates for two independent involutions stabilizing literal row12 seed,O6 stabilizer V4"
+- path: research/experiments/w37-outer-pgsp-round37-20261227/src/stab_words.py
+  role: verifier
+  note: "Meet-in-middle exact word search radius9 and stabilizer verification"
 - path: research/experiments/w37-outer-pgsp-round37-20261227/out/gO1_Y0.hex
   role: data
   note: "g(Y0) valid100-line2cover hex; belongsO2"
@@ -67,7 +88,7 @@ artifacts:
 - path: research/experiments/w37-outer-pgsp-round37-20261227/out/log_gO6.txt
   role: log
   note: "gO6 BFS END complete count34574400 targets found9877=O4"
-scope: "Explicit tracked outer PGSp element M4 applied to six seeds; each image closed completely under five PSp generators and matched by orbit size,target membership flags,overlap profiles. Establishes known six-orbit union is PGSp-invariant and splits into three PGSp orbits. Does NOT classify PGSp/PSp orbits outside known union; seventh orbit/asymmetric/E0 outside six remain open. Stabilizer abstract types beyond orders16/4 not determined here. Computational exact finite permutations/BFS, no Lean."
+scope: "Explicit tracked outer PGSp element M4 applied to six seeds; each image closed completely under five PSp generators and matched by orbit size,target membership flags,overlap profiles. Establishes known six-orbit union is PGSp-invariant and splits into three PGSp orbits. Does NOT classify PGSp/PSp orbits outside known union; seventh orbit/asymmetric/E0 outside six remain open. O4/O6 PSp stabilizers exactly V4=C2xC2 by explicit words; four order16 small-orbit stabilizer abstract types not determined. Computational exact finite permutations/BFS/words, no Lean."
 evidence: |
   **(1) Explicit outer similitude**
   Tracked K3290 `w37-frame-pgl-orbit-20261225` outer overlap4 witness：
@@ -128,7 +149,19 @@ evidence: |
   走査zero0だったので、PGSp known three orbitsにもY0-disjoint E0なし。
   ただしPGSpの全2cover軌道を分類したわけでなく、known union外の第七PSp軌道
   や更なるPGSp軌道、asymmetric/trivial-stabilizer cover、E0非存在は未解決。
-  K3566のstabilizer order4 large orbitの抽象群型(C4 vs V4等)は本項で未確定。
+  **Large O4/O6のstabilizer型V4確定**：outer workerがexplicit exact PSp
+  stabilizer wordsをradius9 meet-in-middleで取得。
+  - O4(K3550A1 seed): distinct nontrivial involutions h0 length18
+    `[2,4,4,3,3,1,4,2,3,3,4,4,1,3,3,3,1,1]`、h1 length19
+    `[0,0,0,0,1,1,4,2,2,3,3,4,4,4,1,1,3,0,2]`、both permutation order2
+    かつseed固定。積h0h1はnonidentity order2でh0,h1とdistinct、
+    生成部分群order4=|Stab|=|PSp|/orbit4 ⇒ **Stab_PSp(O4)≅V4=C2×C2**。
+  - O6(lit12 seed): h0 length6 `[1,3,0,2,1,0]`、h1 length19
+    `[0,0,0,0,1,3,4,4,2,3,4,4,3,3,4,1,3,2,2]`、同様に2独立involutions
+    product nonidentity order2→**Stab_PSp(O6)≅V4**。
+  - `out/stabilizer_verify.txt`で独立再確認。Large known orbitsは
+    asymmetric/trivial stabilizerでなくV4型非自明対称性を持つ。
+  - Small O1/O2/O3/O5 stabilizer order16の抽象型は未確定。
   Tracked `w37-outer-pgsp-round37-20261227`compact outer apply/hex/scan/BFS logs。
 ---
 
@@ -142,4 +175,4 @@ order7）をK3566の六PSp軌道全seedへ適用し、各outer像を五transvect
 固定軌道なし。よってknown union103,723,200はouter-twist不変で、PGSp軌道は
 **G12=O1∪O2 size17,287,200(stab16)、G35=O3∪O5 size17,287,200(stab16)、
 G46=O4∪O6 size69,148,800(stab4)**の三つ。Outer twistから新PSp軌道/E0は
-生じません。Known union外の第七軌道・asymmetric・E0非存在は未解決です。
+生じません。Large O4/O6のPSp stabilizerはexplicit stabilizer wordsで **V4=C2×C2** と確定（order16小軌道の抽象型は未確定）。Known union外の第七軌道・asymmetric・E0非存在は未解決です。

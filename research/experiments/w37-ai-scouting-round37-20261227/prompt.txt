@@ -1,0 +1,14 @@
+You are a research scout for computational finite geometry. Reply with ONLY <=350 words: exactly 4 ranked NEW, concrete, testable directions. For each: exact object; first finite computation (sizes, cost, certificate); what a positive result proves; key pitfall; rough calibrated odds. No essays, no tool calls.
+
+Setting: W(3,7) has 400 isotropic points and 400 isotropic lines. A 2-cover is a set of 100 lines meeting every point in exactly 2 lines; an m4 cover is 200 lines with every point load 4. PSp(4,7) has order 276,595,200; PGSp(4,7) has order 553,190,400 and acts on lines.
+
+Round36/37 frontier:
+- Known tested 2-covers are exactly SIX pairwise-disjoint PSp(4,7) orbits, covering all 49,191 tracked targets. Four small orbits O1=Y0, O2, O3, O5 each have size 8,643,600 and stabilizer order 16; two large orbits O4 (seed K3550 A1) and O6 (seed H_A literal row12) each have size 34,574,400 and stabilizer order 4. Total 103,723,200 covers. Literal profile counts: Y0_type 3024 = O1+O2; H_B 3024 = O3+O5; H_A 4032 = O4+O6. O2 is Y0's outer PSp partner; other outer pairings are unproven.
+- All six orbits were directly scanned against actual Y0: zero disjoint covers; overlap minima O1..O6 are 2,4,2,4,2,3. So no E0 is inside this union. No orbit outside the six is known; existence of a seventh PSp orbit, an asymmetric/trivial-stabilizer cover, or E0 outside the union is open.
+- K3567: exact Boolean e2 lift plus weight-100 bounded SAT, known-only so far. DRAT a14-a23 machine verified.
+
+Round37 already active (do NOT propose): outer PGSp twist action on the six orbits; stabilizer types; c47 orbit-exit; DRAT a13.
+
+Dead/repeat routes: generic tabu/SA/MaxSAT or plain CP-SAT timeouts, invariant m4 census, Singer/FMX/LS ansatze, Delsarte bounds, spread packings, plain overlap scans, single exchange switching, raw DRAT/core mining, general line-trade circuits, Schreier closure, mod-p dual fixed-Y0 certificates, order-7-invariant covers, 7-adic SNF/index, flag/pair frequency tables, PSp-invariant polynomials on F7^35, subgroup-invariant cover ILPs, F2 syndrome quotients, quadric/Lagrangian sections, mod-4 quadratic lifts, splitting known m4 covers, involution-quotient covers, incidence-code automorphism enlargement, lazy no-good SAT blocking, Plucker moment M2 targets, torus-eigenspace restriction on V=F7^35, pathwidth DP for E0, hypercube/eigenspace enumeration, double-coset E0, non-bipartite collinearity graph.
+
+Focus: what next after this six-orbit census? Give at most 4 ranked genuinely NEW concrete finite directions on: finding or constructing a 2-cover in a seventh PSp orbit; proving every 2-cover lies in the union of the six (classification/completeness); finding E0 outside the union; or exploiting the large stabilizer-order-4 orbits, the literal profiles, or F7 module structure. Avoid generic repeats. Flag any already-dead idea. Be concise: <=350 words total.

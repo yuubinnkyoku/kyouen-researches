@@ -1,0 +1,117 @@
+{
+ "tuples": 16807,
+ "geom_matches_tracked_round23_24_25": true,
+ "round23_a20_authoritative_progress_final": {
+  "file": "research/experiments/w37-partial-exhaustive-round23-20261227/progress_final.tsv",
+  "sha256": "a9a7d0d8450f3d39c2f5ded10796ee34c915550b465e8a2a674a417a0b19b9d0",
+  "rows": 16807,
+  "idx_contiguous_0_16806": true,
+  "crossers_mismatches": 0,
+  "all_found0": true,
+  "all_capped0": true,
+  "all_exactCalls0": true,
+  "source_counts": {
+   "prefix_exactCalls0_proven": 8294,
+   "pback_fixed.exe(dmask.zero) list rerun": 1890,
+   "resume_fixed_exactCover": 6623
+  },
+  "nodes_sum": 13200615552,
+  "Dleaves_sum": 161532,
+  "matches_tracked_results_summary": true
+ },
+ "other_tuple_maps": {
+  "round24_a21_progress_final": {
+   "file": "research/experiments/w37-partial-general-round24-20261227/progress_final.tsv",
+   "sha256": "7acc56b6f126ba4413196c673280e9e6f60c6dc393703fe47464d1df118689e2",
+   "rows": 16807,
+   "mismatches": 0
+  },
+  "round24_a22_progress_a22_final": {
+   "file": "research/experiments/w37-partial-general-round24-20261227/progress_a22_final.tsv",
+   "sha256": "ce74adc26df6b5a7bfda32beab77c63a6ff02a1aa331278b3774b536c1664736",
+   "rows": 16807,
+   "mismatches": 0
+  },
+  "round25_a23_progress_final": {
+   "file": "research/experiments/w37-partial-a23-round25-20261227/progress_final.tsv",
+   "sha256": "ac34c4fba7916097e4b35bb00217603c871b3d9d739847115713590c0a1528e9",
+   "rows": 16807,
+   "mismatches": 0
+  }
+ },
+ "round25_audit_regression_a20": {
+  "reference": "tracked round23 progress_final.tsv",
+  "matched_indices": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   7890
+  ],
+  "matched_count": 13,
+  "mismatches": [],
+  "idx4_Dleaves": 7,
+  "idx7_Dleaves": 7,
+  "idx7890_nodes": 808803,
+  "idx7890_Dleaves": 588,
+  "all_found0_capped0": true
+ },
+ "skew0": 343,
+ "Z0": 56,
+ "outside": 336,
+ "C12_count_distribution": {
+  "96": 504,
+  "98": 2016,
+  "99": 3864,
+  "100": 5292,
+  "101": 3402,
+  "102": 672,
+  "103": 504,
+  "104": 504,
+  "111": 48,
+  "126": 1
+ },
+ "pos_count_distribution": {
+  "217": 1,
+  "232": 48,
+  "239": 504,
+  "240": 504,
+  "241": 672,
+  "242": 3402,
+  "243": 5292,
+  "244": 3864,
+  "245": 2016,
+  "247": 504
+ },
+ "r_distribution": {
+  "1": 2239488,
+  "2": 1306368,
+  "3": 435456,
+  "4": 90720,
+  "5": 12096,
+  "6": 1008,
+  "7": 48,
+  "8": 1
+ },
+ "outside_points_with_zero_y_incidences": 34560,
+ "tuples_with_zero_y_point": 11220,
+ "per_tuple_checks": [
+  "crossers pairwise skew",
+  "line0 crossings exact points0..7 with1,13,19 at0,1,2",
+  "|Z0|=56",
+  "C12 == r0 candidates skew to line0 and all crossers",
+  "C12 avoids Z0/line0",
+  "every Z0 point has exactly7 positive candidates",
+  "every outside point has exactly7 x candidates",
+  "y incidences over outside points = 8*m per tuple"
+ ],
+ "elapsed_s": 22.05
+}

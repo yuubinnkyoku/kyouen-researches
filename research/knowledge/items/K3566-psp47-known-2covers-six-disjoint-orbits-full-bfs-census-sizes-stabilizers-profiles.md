@@ -30,6 +30,9 @@ relations:
 - type: related
   target: K3569
   note: "Round37 explicit outer M4 swaps O1↔O2,O3↔O5,O4↔O6; known six-orbit union is PGSp-invariant and equals three PGSp orbits sizes17,287,200,17,287,200,69,148,800. No new PSp orbit from outer twist; outside six still open"
+- type: related
+  target: K3571
+  note: "Round37 induced C4/C5 cycle census: every2cover contains unique-orbit C4 or C5. Per-cover counts invariant by orbit O1/O2=(412,1488),O3/O5=(292,1712),O4/O6=(342,1704); fixed-anchor conditional known completions C4=37,296,C5=6,260. Anchored exhaustive classification open"
 artifacts:
 - path: research/experiments/w37-full-known-orbit-round36-20261227/root_census_summary.json
   role: certificate
@@ -173,8 +176,7 @@ evidence: |
   故にknown10080のskew-profile分割はY0_type3024＋H_B3024＋H_A4032=10080。
   K3558 outside30のprofile（Y0_type10=O1/O2, H_A20=O4/O6）と完全一致。
   Small orbits stabilizer order16（D16 conjugates; O1 Y0 K3518と整合）。
-  Large O4/O6 stabilizer order4（orbit-stabilizer exact; subgroup typeは
-  未検証）。Large orbitsはasymmetric/trivial stabilizerでなく非自明C? order4。
+  Large O4/O6 stabilizer order4（orbit-stabilizer exact）。Round37 K3569でexplicit stabilizer wordsにより **Stab_PSp≅V4=C2×C2** と確定。Large orbitsはasymmetric/trivial stabilizerでなく非自明V4対称性を持つ。Small order16四軌道の抽象型は未確定。
   O4/O6 size same suggests outer pair like O1/O2,O3/O5 but outer-twist mapping
   not directly tested here; 主張しない。
   

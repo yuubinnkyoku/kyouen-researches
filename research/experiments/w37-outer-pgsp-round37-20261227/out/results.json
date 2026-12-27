@@ -1,0 +1,413 @@
+{
+ "task": "task-175 PGSp outer twist action on six round36 PSp orbits",
+ "date": "2026-12-28",
+ "scratch": "scratch/outer-pgsp-round37",
+ "outer_g_M4": [
+  [
+   4,
+   0,
+   6,
+   1
+  ],
+  [
+   4,
+   4,
+   0,
+   0
+  ],
+  [
+   4,
+   4,
+   6,
+   1
+  ],
+  [
+   5,
+   1,
+   6,
+   0
+  ]
+ ],
+ "det": 2,
+ "symp_scalar_c": 3,
+ "multiplier_nonsquare_outer": true,
+ "g2_symp_scalar": 2,
+ "g2_in_PSp": true,
+ "g_projective_order": 14,
+ "g2_projective_order": 7,
+ "tracked_source_M4": "K3290 outer-min-overlap4 witness; det2, M4^T J M4=3J; also cross-checked against K3290 outer_GSp histogram via g(Y0) closure=O2",
+ "line_perm": {
+  "file": "out/outer_M4_line_perm_400.u16",
+  "sha256": "b63e5b3f66062877aa239d2dbf9b58d87257ed677b78e99fcb21d587f206a40a",
+  "bijection_on_400_lines": true,
+  "order": 14
+ },
+ "generator_source": {
+  "path": "research\\experiments\\w37-full-known-orbit-round36-20261227\\src\\bfs_orbit.cpp",
+  "sha256": "13438474854f05edc6e50049475e1e9d98b38305b627b1a5aaa1737430c29a5e",
+  "compiled": "run/bfs_small.exe (HASH_BITS=24,MAX_POOL=9000000); run/bfs_big.exe (HASH_BITS=26,MAX_POOL=35000000)",
+  "threads": 4,
+  "chunk": 262144
+ },
+ "mapping": [
+  {
+   "seed_orbit": "O1_Y0",
+   "seed_desc": "Y0 tracked dual_q7_m2",
+   "seed_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181",
+   "outer_image_hex": "c1042186008289c0808c2085089280a2204434110428840c8a05012182806111282206414121203808c0182a4211230a1214",
+   "image_overlap_actualY0": 4,
+   "identified_Psp_orbit": "O2",
+   "closure_size": 8643600,
+   "psp_stabilizer_order": 16,
+   "actualY0_overlap_hist_exact_tracked": true,
+   "actualY0_min": 4,
+   "actualY0_max": 68,
+   "actualY0_zero_count": 0,
+   "actualY0_le1_count": 0,
+   "target_flags_row_identical_tracked": true,
+   "target_found": 7424,
+   "target_found_by_group": [
+    {
+     "name": "literal_known10080",
+     "run_found": 1512
+    },
+    {
+     "name": "orbit39000_distinct",
+     "run_found": 5906
+    },
+    {
+     "name": "K3550_three",
+     "run_found": 0
+    },
+    {
+     "name": "K3558_thirty",
+     "run_found": 6
+    },
+    {
+     "name": "K3561_eightyone",
+     "run_found": 0
+    },
+    {
+     "name": "start_Y0",
+     "run_found": 0
+    }
+   ],
+   "popcount_not_100": 0,
+   "bfs_log": "out/log_gO1.txt",
+   "raw_sha256": "7fd4f0d110bdd10adeba20100df8742f7cef0fc8cf5637b0b7626c6a9f322ff1",
+   "raw_deleted": true
+  },
+  {
+   "seed_orbit": "O2_lit1",
+   "seed_desc": "literal known10080 index 1",
+   "seed_hex": "0204606a0a180110c090c88844042414c60428201418a088308084a4a0a08840244524318020412c180984902830a0ca6084",
+   "outer_image_hex": "842220312412090908298410a202422a21012880899018250890062222201a2801848c034028291104826044a44511212260",
+   "image_overlap_actualY0": 12,
+   "identified_Psp_orbit": "O1",
+   "closure_size": 8643600,
+   "psp_stabilizer_order": 16,
+   "actualY0_overlap_hist_exact_tracked": true,
+   "actualY0_min": 2,
+   "actualY0_max": 100,
+   "actualY0_zero_count": 0,
+   "actualY0_le1_count": 0,
+   "target_flags_row_identical_tracked": true,
+   "target_found": 7298,
+   "target_found_by_group": [
+    {
+     "name": "literal_known10080",
+     "run_found": 1512
+    },
+    {
+     "name": "orbit39000_distinct",
+     "run_found": 5781
+    },
+    {
+     "name": "K3550_three",
+     "run_found": 0
+    },
+    {
+     "name": "K3558_thirty",
+     "run_found": 4
+    },
+    {
+     "name": "K3561_eightyone",
+     "run_found": 0
+    },
+    {
+     "name": "start_Y0",
+     "run_found": 1
+    }
+   ],
+   "popcount_not_100": 0,
+   "bfs_log": "out/log_gO2.txt",
+   "raw_sha256": "c04930e15170a478cfd04d7004c3e97899a7fdc8bd5f449b5728cc0746d11222",
+   "raw_deleted": true
+  },
+  {
+   "seed_orbit": "O3_lit7",
+   "seed_desc": "literal known10080 index 7",
+   "seed_hex": "020a422318028820a01c2c016002426140683001601884511044144482a0184050980951048080b0a121501490a43050e028",
+   "outer_image_hex": "24212094540230082510a88430082449209082a0180c9109028810d0182810a40184b0290052082509241051106132112182",
+   "image_overlap_actualY0": 25,
+   "identified_Psp_orbit": "O5",
+   "closure_size": 8643600,
+   "psp_stabilizer_order": 16,
+   "actualY0_overlap_hist_exact_tracked": true,
+   "actualY0_min": 2,
+   "actualY0_max": 58,
+   "actualY0_zero_count": 0,
+   "actualY0_le1_count": 0,
+   "target_flags_row_identical_tracked": true,
+   "target_found": 7345,
+   "target_found_by_group": [
+    {
+     "name": "literal_known10080",
+     "run_found": 1512
+    },
+    {
+     "name": "orbit39000_distinct",
+     "run_found": 5833
+    },
+    {
+     "name": "K3550_three",
+     "run_found": 0
+    },
+    {
+     "name": "K3558_thirty",
+     "run_found": 0
+    },
+    {
+     "name": "K3561_eightyone",
+     "run_found": 0
+    },
+    {
+     "name": "start_Y0",
+     "run_found": 0
+    }
+   ],
+   "popcount_not_100": 0,
+   "bfs_log": "out/log_gO3.txt",
+   "raw_sha256": "32bdf0373bb322f09156ea9ca78c487b139ec6685b0c74dc8180e9e70f71b9c6",
+   "raw_deleted": true
+  },
+  {
+   "seed_orbit": "O4_K3550A1",
+   "seed_desc": "K3550 candidate[0]",
+   "seed_hex": "02105219141204111112182610028233009288020a908621181014300a30182805140543220201380605241680c820d16024",
+   "outer_image_hex": "445028341404120b8090450050d00c0c41440190e0301019042c034410480a24218884a02180582501221049222491018590",
+   "image_overlap_actualY0": 24,
+   "identified_Psp_orbit": "O6",
+   "closure_size": 34574400,
+   "psp_stabilizer_order": 4,
+   "actualY0_overlap_hist_exact_tracked": true,
+   "actualY0_min": 3,
+   "actualY0_max": 66,
+   "actualY0_zero_count": 0,
+   "actualY0_le1_count": 0,
+   "target_flags_row_identical_tracked": true,
+   "target_found": 9915,
+   "target_found_by_group": [
+    {
+     "name": "literal_known10080",
+     "run_found": 2016
+    },
+    {
+     "name": "orbit39000_distinct",
+     "run_found": 7846
+    },
+    {
+     "name": "K3550_three",
+     "run_found": 1
+    },
+    {
+     "name": "K3558_thirty",
+     "run_found": 10
+    },
+    {
+     "name": "K3561_eightyone",
+     "run_found": 42
+    },
+    {
+     "name": "start_Y0",
+     "run_found": 0
+    }
+   ],
+   "popcount_not_100": 0,
+   "bfs_log": "out/log_gO4.txt",
+   "raw_sha256": "5b344a1ba9591278c8832b64e029c1969586d59fc970373c71f2a17913ea28c4",
+   "raw_deleted": true
+  },
+  {
+   "seed_orbit": "O5_lit34",
+   "seed_desc": "literal known10080 index 34",
+   "seed_hex": "021680890492400a4884848240c2290141412082e010504d0046060143128400630805318100c1900191a092091428614844",
+   "outer_image_hex": "04892180306802430b01018450421249014820a0988481094201a82211050c0601818843400d00b21022243114491802c418",
+   "image_overlap_actualY0": 22,
+   "identified_Psp_orbit": "O3",
+   "closure_size": 8643600,
+   "psp_stabilizer_order": 16,
+   "actualY0_overlap_hist_exact_tracked": true,
+   "actualY0_min": 2,
+   "actualY0_max": 57,
+   "actualY0_zero_count": 0,
+   "actualY0_le1_count": 0,
+   "target_flags_row_identical_tracked": true,
+   "target_found": 7332,
+   "target_found_by_group": [
+    {
+     "name": "literal_known10080",
+     "run_found": 1512
+    },
+    {
+     "name": "orbit39000_distinct",
+     "run_found": 5820
+    },
+    {
+     "name": "K3550_three",
+     "run_found": 0
+    },
+    {
+     "name": "K3558_thirty",
+     "run_found": 0
+    },
+    {
+     "name": "K3561_eightyone",
+     "run_found": 0
+    },
+    {
+     "name": "start_Y0",
+     "run_found": 0
+    }
+   ],
+   "popcount_not_100": 0,
+   "bfs_log": "out/log_gO5.txt",
+   "raw_sha256": "1e410f02fa3a0f07571250d00ae0b2d4181dee1490db98410e135a869ee34d26",
+   "raw_deleted": true
+  },
+  {
+   "seed_orbit": "O6_lit12",
+   "seed_desc": "literal known10080 index 12",
+   "seed_hex": "020d14461406402225844441824406c08e0144140625120a10340524849088424504a18582012c090c030b02002108084011",
+   "outer_image_hex": "4208660124224202630051092084c051402138022119200924804a488221148101924120846014512401611124861208a224",
+   "image_overlap_actualY0": 27,
+   "identified_Psp_orbit": "O4",
+   "closure_size": 34574400,
+   "psp_stabilizer_order": 4,
+   "actualY0_overlap_hist_exact_tracked": true,
+   "actualY0_min": 4,
+   "actualY0_max": 72,
+   "actualY0_zero_count": 0,
+   "actualY0_le1_count": 0,
+   "target_flags_row_identical_tracked": true,
+   "target_found": 9877,
+   "target_found_by_group": [
+    {
+     "name": "literal_known10080",
+     "run_found": 2016
+    },
+    {
+     "name": "orbit39000_distinct",
+     "run_found": 7810
+    },
+    {
+     "name": "K3550_three",
+     "run_found": 2
+    },
+    {
+     "name": "K3558_thirty",
+     "run_found": 10
+    },
+    {
+     "name": "K3561_eightyone",
+     "run_found": 39
+    },
+    {
+     "name": "start_Y0",
+     "run_found": 0
+    }
+   ],
+   "popcount_not_100": 0,
+   "bfs_log": "out/log_gO6.txt",
+   "raw_sha256": "02c787a804c0c339d9f0da2cddac33808dab9866e325f01c38174eca84bc00d2",
+   "raw_deleted": true
+  }
+ ],
+ "outer_permutation_on_six_PSp_orbits": "O1<->O2, O3<->O5, O4<->O6",
+ "new_Psp_orbits_outside_six": 0,
+ "pgsp_classification": [
+  {
+   "PGSp_orbit": "P1",
+   "PSp_orbits": [
+    "O1",
+    "O2"
+   ],
+   "size": 17287200,
+   "stabilizer_order_PGSp": 16,
+   "note": "equals GSp(4,7) orbit of Y0, 276595200/16=17287200"
+  },
+  {
+   "PGSp_orbit": "P2",
+   "PSp_orbits": [
+    "O3",
+    "O5"
+   ],
+   "size": 17287200,
+   "stabilizer_order_PGSp": 16,
+   "note": "H_B profile pair"
+  },
+  {
+   "PGSp_orbit": "P3",
+   "PSp_orbits": [
+    "O4",
+    "O6"
+   ],
+   "size": 69148800,
+   "stabilizer_order_PGSp": 4,
+   "note": "H_A profile pair"
+  }
+ ],
+ "pgsp_closure_total": 103723200,
+ "pgsp_order": 276595200,
+ "pgsp_outer_closure_complete_on_six": true,
+ "actualY0_E0_scan_on_outer_images": "all six outer-image orbits exhaustively scanned against actual tracked Y0: zero overlap-0 and zero overlap-1 in each; all raw-deleted",
+ "stabilizers": {
+  "order16_orbits": {
+   "O1_O2_O3_O5": {
+    "order": 16,
+    "type": "not determined in this task",
+    "basis": "|PSp(4,7)|/8,643,600=16 from full BFS sizes"
+   }
+  },
+  "order4_orbits": {
+   "O4_K3550A1": {
+    "order": 4,
+    "type": "V4 (C2 x C2)",
+    "evidence": "two distinct explicit order-2 elements h0,h1 in Stab; product h0*h1 nonidentity order2; generated subgroup has order4=|Stab|"
+   },
+   "O6_lit12": {
+    "order": 4,
+    "type": "V4 (C2 x C2)",
+    "evidence": "two distinct explicit order-2 elements h0,h1 in Stab; product h0*h1 nonidentity order2; generated subgroup has order4=|Stab|"
+   }
+  },
+  "word_convention": "word=[g1,...,gk] is operation sequence applying transvection generator g1, then g2, ..., gk to the seed; generators 0..4 are vectors e1,e2,e3,e4,(1,1,0,0) in round36 out/generators_5x400.u16",
+  "certificate_files": [
+   "out/stab_words_O4_K3550A1_d9.json",
+   "out/stab_words_O6_lit12_d9.json",
+   "out/stab_perms_O4_K3550A1_d9.npy",
+   "out/stab_perms_O6_lit12_d9.npy",
+   "out/stabilizer_verify.txt"
+  ]
+ },
+ "raw_audit": {
+  "all_six_raw_written_hashed_scanned_deleted": true,
+  "scratch_total_MB_after_cleanup": 8.7,
+  "raw_files_remaining": []
+ },
+ "limits": [
+  "PSp closure computed only for the six outer images; does not enumerate all PSp orbits on all 2-covers.",
+  "O1/O2/O3/O5 stabilizer abstract types not determined; only orders 16 by orbit-stabilizer.",
+  "O4/O6 V4 determination conditional on stabilizer orders 4 from complete BFS sizes and |PSp| order; explicit words independently verified."
+ ]
+}

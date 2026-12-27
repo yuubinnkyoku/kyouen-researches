@@ -1,0 +1,8 @@
+Round37 c47 exact solver aggregate timing log (scratch/orbit-exit-c47-round37)
+real_start=2026-12-28 03:19:05 real_merged=2026-12-28 03:42:06
+phase0_hung_tracked_ProcessPoolExecutor: wall=618.5s cores_solved=0 (killed; see log_hung_processpool.txt and report)
+phase1_original_sync_shards: start=03:19:05 checkpointed=94,400 cores at kill
+phase2_fast_equivalent_resume: session start=03:30:28 checkpointed to173,803 cores before 3 shards hit transient Windows sharing error on replace
+phase3_recovered_remaining_3_shards: start=03:38:26 end=03:41:05; recovered .tmp checkpoints +6,031 remaining cores
+merge_complete=03:42:06 records=180434 unique_pairs=180434 status_INFEASIBLE=180310 status_OPTIMAL=124 errors=0
+all done in 1381.1s

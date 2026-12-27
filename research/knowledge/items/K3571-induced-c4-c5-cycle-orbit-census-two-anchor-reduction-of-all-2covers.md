@@ -1,0 +1,154 @@
+---
+id: K3571
+title: "2-coverの選択100直線collinearity graphは8-regular triangle-free：W(3,7) line graphはdegree56・triangle22,400全てconcurrent pencil、coverはload2なのでtriangleなし。Moore bound（girth≥6の8-regularは≥114頂点）より必ずinduced C4またはC5を含む。Exact全数：induced C4=960,400が **一つのPSp orbit**（stabilizer order144）、induced C5=27,659,520が **一つのPSp orbit**（stabilizer order5）。したがって全2-coverは高々2つのPSp cycle orbitのanchorで覆える。Per-cover cycle数はorbit不変：O1/O2 C4=412,C5=1488; O3/O5 C4=292,C5=1712; O4/O6 C4=342,C5=1704。Fixed anchor completionの既知六軌道conditional予測 **C4全37,296**（O1/O2 3708各,O3/O5 2628各,O4/O6 12,312各）、**C5全6,260**（465各,535各,2130各）。Bounded CP-SATはC4/C5ともUNKNOWN30秒・model0、valid-hint固定controlのみOPTIMAL0.02秒。全数anchor enumerationは未完了、outside-six候補0・分類未達"
+kind: computation
+status: computed
+topics: [geometry, verification, search-methods]
+aliases:
+- induced C4 C5 unique PSp orbit two anchors all 2covers
+- line collinearity graph triangle-free Moore bound cover cycle reduction
+- conditional anchored completions 37296 C4 and 6260 C5
+relations:
+- type: related
+  target: K3566
+  note: "Six known PSp orbits sizes/profile. Per-cover C4/C5 counts constant by orbit; transitivity yields conditional known completion numbers37,296/6,260. If exhaustive anchor enumeration exceeds these excess is outside known six (potential seventh orbit)"
+- type: related
+  target: K3567
+  note: "Independent exact Boolean e2 lift of 2covers. Cycle anchor residual CP-SAT alternative structural route toward completeness; bounded attempts only, no all-solution count"
+- type: related
+  target: K3536
+  note: "Global spreads1176 no spread-decomposable2cover. Cycle structure selected-line graph triangle-free8regular different invariant; C4/C5 presence not spread decomposition"
+artifacts:
+- path: research/experiments/w37-cycle-anchor-round37-20261227/REPORT.md
+  role: source
+  note: "Final report triangle-free proof, cycle exact counts/PSp orbit closures, per-cover invariant counts, conditional completion targets, solver pilots/controls/limits"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/summary.json
+  role: certificate
+  note: "Geometry degree56 triangles22400 allconcurrent; C4 count960400 PSp orbit one stab144; C5 count27659520 one orbit stab5; per_cover_by_orbit412/1488,292/1712,342/1704; predicted completions C4total37296,C5total6260; pilots UNKNOWN/fixed-hintcontrol only"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/phase1_counts.json
+  role: certificate
+  note: "Exact cycle counts tri_total22400 tri_nonconcurrent0 known10080 triangle hist{0:10080}; c4=960400 unique;c5=27659520 unique"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/orbit_c5.log
+  role: log
+  note: "C5 generator BFS closure visited27659520 one orbit; C4 one orbit closure verified worker final"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/count_cycles.cpp
+  role: solver
+  note: "Exact C++ induced cycle enumeration"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/orbit_bfs.cpp
+  role: solver
+  note: "Generator closure on C4/C5 tuples confirming single orbit each"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/solve_anchor.py
+  role: solver
+  note: "Anchored CP-SAT exact residual model with optional complete known-cover hints; free/hinted30s UNKNOWN0 models"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/sat_test.py
+  role: verifier
+  note: "Fixed valid hint returns OPTIMAL one model equal hint; encoding control only"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/res_c4_test.json
+  role: log
+  note: "Free C4 anchor30s UNKNOWN0 models"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/res_c5_test.json
+  role: log
+  note: "Free C5 anchor30s UNKNOWN0 models"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/res_c4_hinttest.json
+  role: log
+  note: "Hinted C4 anchor30s UNKNOWN0 models"
+- path: research/experiments/w37-cycle-anchor-round37-20261227/res_c5_hinttest.json
+  role: log
+  note: "Hinted C5 anchor30s UNKNOWN0 models"
+- path: research/experiments/w37-c4-anchor-round37-20261227/c4_per_orbit.json
+  role: certificate
+  note: "Independent clean-room C4 counts on literal known10080 samples: O1/O2 all412 (1512 each), O3/O5 all292 (1512 each), O4/O6 all342 (2016 each), confirming orbit-invariant C4 counts"
+- path: research/experiments/w37-c4-anchor-round37-20261227/anchor_stats.json
+  role: data
+  note: "Independent clean-room anchored C4 residual: anchor [0,7,329,16] inside Y0, saturated points,372 candidates,96 residual lines, demands"
+- path: research/experiments/w37-c4-anchor-round37-20261227/enum_c4.cpp
+  role: solver
+  note: "Exploratory independent propagation backtracker; bounded progress reached36,491,602 nodes with0 solutions output, not completed or validated exhaustive count; not used as result"
+- path: research/experiments/w37-c4-anchor-round37-20261227/enum_progress.log
+  role: log
+  note: "Partial C++ enumeration progress nodes up to36,491,602 sol0; interrupted/relaunched exploratory runs only, no all-solution count"
+scope: "Exact finite geometry/cycle census and orbit transitivity under five tracked PSp generators. Moore-bound cycle-existence lemma rigorous. Conditional anchored completion counts exact IF all covers lie in known six orbits; not enumeration results or completeness proof. Bounded CP-SAT/hint controls no new candidate. C4-free covers containing C5 not ruled out. No claim seventh orbit absent, E0 absent outside six, or all2covers classified. Earlier buggy intermediate per-cover counts516/522 etc deleted and not used; final values independently corroborated for C4 by c4-anchor clean-room counts."
+evidence: |
+  **(1) Triangle-free 8-regular selected graph**
+  W(3,7) isotropic lines400 vertices collinearity graph degree56。Exact C++：
+  full line graph triangles **22,400**、全て同一pointを通る3-line pencil
+  （nonconcurrent0）。2-coverでは各点load exactly2なので同一pointの3本は
+  選ばれ得ない⇒選択100-line induced subgraphはtriangle-free。各selected lineは
+  8点各にload2の他のselected line1本と会う⇒degree**8**、100 vertices。
+  Known literal10080全件・orbit39000 distinct38,996非literal全てでinduced degree8・
+  triangle count0を独立検証。
+  Moore bound：girth≥6の8-regular graphは
+  `n≥2(1+(8−1)+(8−1)^2)=2(1+7+49)=114`。100<114なのでtriangle-freeなら
+  girth≤5、すなわちinduced C4 or C5を含む。
+  
+  **(2) Exact induced C4/C5 census・single PSp orbit each**
+  ```
+    cycle  exact induced count   PSp orbits (generator closure sizes)  stabilizer order
+    C4          960,400          [960,400] ONE orbit                  144 =138,297,600/960,400
+    C5       27,659,520          [27,659,520] ONE orbit                 5 =138,297,600/27,659,520
+  ```
+  C4/C5 tuples exact C++ enumeration后、五tracked PSp transvection generatorsで
+  BFS閉包、訪問数=全数⇒各々一つの軌道。C5_orbitsは5個ではなく1 orbit・
+  stabilizer order5。C4 stabilizer144。したがって**任意2-coverはただ二つの
+  PSp cycle orbit（C4一つ・C5一つ）の代表anchorにより被覆可能**。
+  
+  **(3) Per-cover cycle invariants・conditional anchored completion counts**
+  Induced cycle数はselected-line graphのPSp不変量⇒orbit上constant。Final集計：
+  ```
+    orbit pair  |O|        C4/cover  C5/cover
+    O1,O2       8,643,600   412       1488
+    O3,O5       8,643,600   292       1712
+    O4,O6      34,574,400   342       1704
+  ```
+  Independent c4-anchor clean-roomもliteral各orbitサンプル全件O1/O2=412,
+  O3/O5=292,O4/O6=342を確認。Cycle workerの以前のbuggy中間値
+  （516/522等）は削除済み・不使用。
+  PSp transitivity on cycle orbitより固定anchorを含むknown completions数
+  `m_O=|O|c_O/|cycle orbit|`。Conditional prediction（既知六軌道のみなら）：
+  ```
+    anchor             O1   O2   O3   O5   O4    O6    total
+    C4 [0,1,8,57]     3708 3708 2628 2628 12312 12312 37,296
+    C5 [0,1,8,64,112]  465  465  535  535  2130  2130  6,260
+  ```
+  C4: N/960,400=9 for O1/O2/O3/O5、36 for O4/O6。
+  C5: N/27,659,520=5/16 for small、5/4 for large。
+  これらは既知六軌道が全てならの**exact conditional target**であり、
+  実enumeration結果ではない。Exhaustive anchor enumerationがtargetを超えれば
+  超過分は六軌道外=第七orbitのexplicit証人。一致してもC4-free/C5 anchor側の
+  完全性が必要。
+  
+  **(4) Anchored solver pilots：bounded negative・encoding controls**
+  OR-Tools CP-SAT9.15 anchored residual model、8workers、30秒：
+  - C4 free anchor：UNKNOWN,0 solutions。 C4 complete valid known hint：UNKNOWN,0。
+  - C5 free anchor：UNKNOWN,0。 C5 complete hint：UNKNOWN,0。
+  - CaDiCaL195 exact2-of-8 anchored CNF C4：>90秒no modelでkill。
+  - Positive encoding controls：transported known covers to contain anchors
+    （C4 202 transvection steps、C5 19,535 steps）でvariablesをそのvalid hintに
+    fixするとCP-SAT OPTIMAL0.02秒でexactly hint1 model。これはencoding検証のみで
+    independent search modelではない。
+  - 全solution enumeration未完了、新規/asymmetric/Y0-disjoint候補0。
+    CP-SAT hintsは不完全/無視される可能性あり、bounded UNKNOWNは非存在証明でない。
+  
+  **(5) 意義・限界**
+  Moore bound＋二つのcycle orbit全数同定により、全2cover分類問題は
+  **たった二つのfixed anchor completion問題**（C4代表・C5代表）へ厳密に還元。
+  Conditional known解数はC4 37,296・C5 6,260と有限で、exhaustive enumerationの
+  具体的目標を与える。Largest independent C4 C++ propagation enumerationは
+  scratchで進行したが本round完了報告なし（進捗root確認のみ、結果未確定・K結論に
+  不算入）。したがってcompleteness未達、第七orbit/asymmetric/E0非存在は未解決。
+  Tracked `w37-cycle-anchor-round37-20261227`~77KB REPORT/summary/scripts/results。
+---
+
+## 要約
+
+任意の2-coverが選ぶ100直線のcollinearity graphは8-regular・triangle-free
+（W(3,7)の22,400 trianglesは全て同一点の3本pencilでload2に反する）。
+Moore bound114>100より必ずinduced C4またはC5を含みます。Exact全数と
+generator closureで **induced C4=960,400は一つのPSp orbit**（stab144）、
+**induced C5=27,659,520も一つのPSp orbit**（stab5）。よって全2-coverは
+高々二つのcycle orbit代表anchorで覆えます。Per-cover C4/C5数は
+O1/O2=(412,1488)、O3/O5=(292,1712)、O4/O6=(342,1704)。
+固定anchor既知completionsのconditional予測は **C4全37,296**、
+**C5全6,260**。Bounded CP-SAT/hinted/CaDiCaLはmodelなしUNKNOWN、
+valid-hint固定controlのみOPTIMAL0.02秒。全solution enumerationは未完了、
+outside-six候補0、classification/completeness・E0非存在は未解決です。

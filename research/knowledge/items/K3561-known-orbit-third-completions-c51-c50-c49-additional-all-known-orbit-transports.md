@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K3566
   note: "Round36 six-orbit census: c48 and earlier outside transports all known; 81 H_A transports split O4:39,O6:42. Known1428 spans multiple PSp orbits; spwalk positive hit classifies membership in hit seed orbit, not one common orbit"
+- type: related
+  target: K3570
+  note: "Round37 c47 extension:180434 cores INF180310+OPT124,122 unique extra covers=2 literal,1 orbit-only O2,119 outside all known six O1/O2/O4/O6, spwalk119/119. Cumulative outside transports347; all known, no seventh orbit"
 artifacts:
 - path: research/experiments/w37-orbit-exit-low-round35-20261227/root_lower_overlap_summary.json
   role: certificate

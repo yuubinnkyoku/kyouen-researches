@@ -1,0 +1,121 @@
+{
+ "geometry": "clean-room W(3,7) from tracked geom30.build; 400 isotropic points/lines; line graph degree56",
+ "triangle_free": {
+  "line_graph_triangles": 22400,
+  "nonconcurrent_triangles": 0,
+  "all_triangles_are_concurrent_pencils": true,
+  "concurrent_pencils": 22400,
+  "known_literal10080_validated": 10080,
+  "known_literal10080_triangle_histogram": {
+   "0": 10080
+  },
+  "nonliteral_orbit39000_distinct_validated": 38996,
+  "note": "Every triangle of line graph is 3 lines through one point; a 2-cover has load exactly2 so cannot contain one. Degree in selected100-vertex graph=8."
+ },
+ "cycles": {
+  "induced_C4_count": 960400,
+  "C4_PSp_orbits": [
+   960400
+  ],
+  "C4_stabilizer_order": 144,
+  "induced_C5_count": 27659520,
+  "C5_PSp_orbits": [
+   27659520
+  ],
+  "C5_stabilizer_order": 5,
+  "method": "exact C++ enumeration plus BFS closure under 5 tracked PSp generators; BFS visited count equals exhaustive enumeration count",
+  "per_cover_by_orbit": {
+   "O1": {
+    "C4": 412,
+    "C5": 1488
+   },
+   "O2": {
+    "C4": 412,
+    "C5": 1488
+   },
+   "O3": {
+    "C4": 292,
+    "C5": 1712
+   },
+   "O4": {
+    "C4": 342,
+    "C5": 1704
+   },
+   "O5": {
+    "C4": 292,
+    "C5": 1712
+   },
+   "O6": {
+    "C4": 342,
+    "C5": 1704
+   }
+  }
+ },
+ "psp_order": 138297600,
+ "orbit_sizes": {
+  "O1": 8643600,
+  "O2": 8643600,
+  "O3": 8643600,
+  "O4": 34574400,
+  "O5": 8643600,
+  "O6": 34574400
+ },
+ "anchors": {
+  "C4": {
+   "vertices_from_sorted_key": [
+    0,
+    1,
+    8,
+    57
+   ],
+   "key_hex": "1c8200200"
+  },
+  "C5": {
+   "vertices_from_sorted_key": [
+    0,
+    1,
+    8,
+    64,
+    112
+   ],
+   "key_hex": "70200200200"
+  }
+ },
+ "predicted_completions_if_only_six_orbits": {
+  "C4": {
+   "O1": 3708,
+   "O2": 3708,
+   "O3": 2628,
+   "O4": 12312,
+   "O5": 2628,
+   "O6": 12312,
+   "total": 37296
+  },
+  "C5": {
+   "O1": 465,
+   "O2": 465,
+   "O3": 535,
+   "O4": 2130,
+   "O5": 535,
+   "O6": 2130,
+   "total": 6260
+  }
+ },
+ "prediction_derivation": "PSp transitivity on cycle orbit => completions m_O=N_O*c_O/|cycle orbit|. N_O/960400=9 for O1,O2,O3,O5 and36 for O4,O6; N_O/27659520=5/16 for O1,O2,O3,O5 and5/4 for O4,O6.",
+ "solver_pilots": {
+  "C4": {
+   "free_CP-SAT_workers8_30s": "UNKNOWN 0 solutions",
+   "hinted_CP-SAT_workers8_30s": "UNKNOWN 0 solutions",
+   "CaDiCaL_195_anchored": ">90s no model (killed)",
+   "fixed_valid_hint_CP-SAT": "OPTIMAL 0.02s, exactly1 model=hint",
+   "hint": "known literal row0 transported by 202 tracked transvections to contain anchor"
+  },
+  "C5": {
+   "free_CP-SAT_workers8_30s": "UNKNOWN 0 solutions",
+   "hinted_CP-SAT_workers8_30s": "UNKNOWN 0 solutions",
+   "fixed_valid_hint_CP-SAT": "OPTIMAL 0.02s, exactly1 model=hint",
+   "hint": "known literal row0 transported by 19535 tracked transvections to contain anchor"
+  }
+ },
+ "limits": "No all-solutions enumeration and no new/outside candidate produced. Expected counts above are exact conditional on six-orbit census; anchored search unresolved. Fixed-hint models are validation controls only, not independent discoveries."
+}

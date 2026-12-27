@@ -1,0 +1,34 @@
+c47 solved 180434 status {'INFEASIBLE': 180310, 'OPTIMAL': 124} extras 124 unique 122 outside 119 occ 119 allhit True orbits {'O1': 6, 'O2': 8, 'O3': 0, 'O4': 42, 'O5': 0, 'O6': 63}
+overall {
+ "total_solved": 180434,
+ "infeasible": 180310,
+ "optimal": 124,
+ "additional_occurrences": 124,
+ "literal_known10080_occurrences": 4,
+ "orbit39000_nonliteral_unique": 1,
+ "outside_unique": 119,
+ "outside_occurrences": 119,
+ "outside_profiles": {
+  "H_A": 105,
+  "Y0_type": 14
+ },
+ "outside_all_non_B_fixed": true,
+ "outside_all_known_orbit_by_spwalk": true,
+ "spwalk_hit_step_min": 739,
+ "spwalk_hit_step_median": 68276,
+ "spwalk_hit_step_max": 674460,
+ "six_orbit_counts": {
+  "O1": 6,
+  "O2": 8,
+  "O3": 0,
+  "O4": 42,
+  "O5": 0,
+  "O6": 63
+ },
+ "all_hits_classified_in_six_orbits": true,
+ "no_spwalk_miss_or_unmatched_profile": true,
+ "known_sampled_orbit39000_only_extra_unique": 1,
+ "orbit39000_only_is_known_not_new_orbit": true,
+ "outside_all_known_six_orbit_by_positive_spwalk": true
+}
+wrote C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\orbit-exit-c47-round37\summary.json

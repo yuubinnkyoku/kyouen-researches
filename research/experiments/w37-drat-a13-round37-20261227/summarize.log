@@ -1,0 +1,90 @@
+summarize integrity pool workers=12 proofs=16807
+summarize integrity processed=2000 good=2000 bad=0 elapsed=14.1s
+summarize integrity processed=4000 good=4000 bad=0 elapsed=20.4s
+summarize integrity processed=6000 good=6000 bad=0 elapsed=25.0s
+summarize integrity processed=8000 good=8000 bad=0 elapsed=29.8s
+summarize integrity processed=10000 good=10000 bad=0 elapsed=35.7s
+summarize integrity processed=12000 good=12000 bad=0 elapsed=41.4s
+summarize integrity processed=14000 good=14000 bad=0 elapsed=46.7s
+summarize integrity processed=16000 good=16000 bad=0 elapsed=51.9s
+summarize integrity processed=16807 good=16807 bad=0 elapsed=53.6s
+SUMMARY OK tuples 16807 all UNSAT_VERIFIED; artifacts checked 16807 bad 0
+{
+ "conflicts": {
+  "sum": 16660407.0,
+  "mean": 991.2779,
+  "median": 940.0,
+  "min": 123.0,
+  "max": 4419.0,
+  "int_sum": 16660407
+ },
+ "solve_s": {
+  "sum": 3252.3752,
+  "mean": 0.1935,
+  "median": 0.1635,
+  "min": 0.0205,
+  "max": 2.7027,
+  "int_sum": null
+ },
+ "proof_raw_bytes": {
+  "sum": 2383911840.0,
+  "mean": 141840.4141,
+  "median": 140535.0,
+  "min": 13904.0,
+  "max": 351524.0,
+  "int_sum": 2383911840
+ },
+ "proof_xz_bytes": {
+  "sum": 393947064.0,
+  "mean": 23439.4636,
+  "median": 22948.0,
+  "min": 3052.0,
+  "max": 70752.0,
+  "int_sum": 393947064
+ },
+ "drat_time_s": {
+  "sum": 8409.559,
+  "mean": 0.5004,
+  "median": 0.438,
+  "min": 0.212,
+  "max": 3.256,
+  "int_sum": null
+ },
+ "drat_core_lemmas": {
+  "sum": 13207784.0,
+  "mean": 785.8502,
+  "median": 735.0,
+  "min": 52.0,
+  "max": 3778.0,
+  "int_sum": 13207784
+ },
+ "drat_lemmas": {
+  "sum": 136354927.0,
+  "mean": 8112.9843,
+  "median": 8112.0,
+  "min": 989.0,
+  "max": 14945.0,
+  "int_sum": 136354927
+ },
+ "drat_res_steps": {
+  "sum": 556916929.0,
+  "mean": 33136.0105,
+  "median": 30841.0,
+  "min": 2961.0,
+  "max": 160758.0,
+  "int_sum": 556916929
+ },
+ "drat_rat_core": {
+  "sum": 0.0,
+  "mean": 0.0,
+  "median": 0.0,
+  "min": 0.0,
+  "max": 0.0,
+  "int_sum": 0
+ }
+}
+artifact_integrity {"checked": 16807, "bad_count": 0, "bad_first": [], "all_xz_and_raw_sha_match": true, "total_xz_bytes": 393947064, "total_raw_bytes": 2383911840, "proof_files_count": 16807, "expected_files": 16807, "unexpected_files": []}
+c12 dist {96: 504, 98: 2016, 99: 3864, 100: 5292, 101: 3402, 102: 672, 103: 504, 104: 504, 111: 48, 126: 1}
+top_xz [(14021, 70752, 3036, 0.5294), (4417, 70168, 3089, 0.4511), (6818, 68416, 4419, 0.7061), (12175, 68316, 2482, 0.3301), (9226, 68212, 2623, 0.3778)]
+top_solve_s [(8036, 2.7027, 1229, 23440), (7986, 2.5739, 586, 16104), (8211, 2.4199, 2040, 35224), (8010, 2.377, 937, 29444), (8012, 2.3206, 431, 20908)]
+top_conflicts [(6818, 4419, 0.7061, 68416), (9742, 4303, 0.6346, 62916), (7847, 3704, 0.5712, 62092), (6947, 3586, 0.7364, 55724), (632, 3511, 0.4372, 53084)]
