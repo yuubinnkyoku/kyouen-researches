@@ -128,3 +128,9 @@
   key; LOSS => no witness. 10/62 done, 10 LOSS(2), WIN 0;
   fixed audit 10/10 PASS 0 FAIL; 387173 + 469808 in flight
   (runner r4, 1907z takeover lane).
+- 19:35:36Z KEY_DONE 387173 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,738,629 4/4 result=2; third A/B
+  pair-identical 6,674,750 / ttHits 3,610,357 clean; legal
+  111=111. Non-dual. 11/62 done, 11 LOSS(2), WIN 0; fixed
+  audit 11/11 PASS 0 FAIL; 469808 + 659832 in flight (runner
+  r4, 1907z takeover lane).
