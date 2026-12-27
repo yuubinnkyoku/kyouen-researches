@@ -268,3 +268,10 @@
 - 34/62 done, 34 LOSS(2), WIN 0; runner r8 continues (810161
   30M battery in flight after 15M pp1-pp4 budget-exact INDET +
   804092 launched 18:02:49Z), STOP_AT_WIN active.
+- 18:14:12Z KEY_DONE 804092: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 10,109,796 4/4 result=2; third A/B
+  pair-identical 11,846,869 / ttHits 6,036,072 clean; legal
+  110=110. Fixed audit 35/35 PASS 0 FAIL (audit-ck19-1730z.log).
+- 35/62 done, 35 LOSS(2), WIN 0; runner r8 continues (810161
+  30M battery in flight, b1 @30M budget-exact INDET + 802111
+  launched 18:14:12Z), STOP_AT_WIN active.
