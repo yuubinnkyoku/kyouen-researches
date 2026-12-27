@@ -28,3 +28,44 @@
   (audit_34070.py run from the kit root; the published script
   resolves ROOT from its own location, so the invocation is a
   root-level copy - disclosed here).
+- 13:59:26Z KEY_DONE 955799 (keyset priority 1, dual {34070,
+  34922}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,011,380 4/4 result=2 (budget-exact); third A/B
+  pair-identical 3,507,777 / ttHits 1,922,454 clean; legal
+  94=94. CROSS-KIT NODE-EXACT reproduction of
+  costchild-verdict-34922.csv (gate 3,011,380 / third
+  3,507,777) - 820235/532507 precedent.
+- 14:01:07Z KEY_DONE 956119 (priority 2, dual {34070, 34885}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  4,334,709 4/4 result=2; third A/B pair-identical 5,098,739 /
+  ttHits 2,716,619 clean; legal 94=94. Cold key (in the 34885
+  kit keyset but never measured there - kit stalled 2026-12-
+  21); first-ever measurement of this key.
+- 14:06:06Z KEY_DONE 496085 (priority 4, dual {14846, 34070}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  4,059,173 4/4 result=2; third A/B pair-identical 4,759,850 /
+  ttHits 2,520,140 clean; legal 102=102. CROSS-KIT NODE-EXACT
+  reproduction of the 14846 kit raws on main (gate 4,059,173 /
+  third 4,759,850, done 14:11:17Z in the 1110z kit).
+- 14:12:45Z KEY_DONE 887633 (priority 3, dual {29762, 34070}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  9,929,574 4/4 result=2; third A/B pair-identical 11,895,197 /
+  ttHits 5,903,179 clean; legal 98=98. CROSS-KIT NODE-EXACT
+  reproduction of the 29762 kit raws on main (gate 9,929,574 /
+  third 11,895,197, done 04:59:10Z in the 0305z kit) - the
+  same-engine determinism record extends to a third kit.
+  All four dual-service keys done, all LOSS(2); 4/62 done,
+  4 LOSS(2), WIN 0; fixed audit 4/4 PASS 0 FAIL.
+- 14:14:34Z KEY_DONE 956005: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,903,267 4/4 result=2; third A/B
+  pair-identical 6,993,832 / ttHits 3,651,718 clean; legal
+  105=105. Non-dual. 5th key.
+- 14:26:37Z KEY_DONE 841595: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,978,200 4/4 result=2; third A/B
+  pair-identical 7,070,314 / ttHits 3,723,990 clean; legal
+  101=101. Non-dual. 6/62 done, 6 LOSS(2), WIN 0; fixed
+  audit 6/6 PASS 0 FAIL; 947460 + 419424 in flight (note:
+  from 14:14Z this host also runs the 33069 takeover runner
+  r4 at maxpar 1 and the 29762 takeover runner r7 at maxpar 1
+  - 4 node processes on 2 cores, within the lane 4-parallel
+  guideline; per-key wall time roughly doubles from here).
