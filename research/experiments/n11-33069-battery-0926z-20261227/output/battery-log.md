@@ -128,3 +128,54 @@
   13/13 PASS 0 FAIL. Runner r2 relaunched (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid); 945215/945227 cold re-measure first.
   Ownership: 1104z lane (foreign publish triggers yield).
+- 11:31:53Z 945215 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,989,438 4/4 result=2, third A/B
+  pair-identical 9,326,971 / ttHits 4,690,698 / ttOv 5,132,673
+  clean result=2 - gate/third verdict concordant; legal 112=112
+  PASS). r1-death in-flight key cold re-measured by r2 (0926z
+  session end, no done marker on main - resume-safe). 14/62
+  LOSS(2), WIN 0. 945227 (r1-death in-flight) + 945228 in flight.
+- 11:35:48Z 945227 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,299,547 4/4 result=2, third A/B
+  pair-identical 11,087,051 / ttHits 5,560,596 / ttOv 6,892,747
+  clean result=2 - gate/third verdict concordant; legal 113=113
+  PASS). Second r1-death in-flight key cold re-measured by r2 -
+  both lost in-flight keys recovered with zero evidence loss.
+  15/62 LOSS(2), WIN 0. 945228 + 931131 in flight.
+- 11:40:34Z 931131 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 2,072,406 4/4 result=2, third A/B
+  pair-identical 2,368,752 / ttHits 1,336,356 / ttOv 6,213 clean
+  result=2 - gate/third verdict concordant; legal 106=106 PASS).
+  16/62 LOSS(2), WIN 0. 945228 + 932277 in flight.
+- 11:51:38Z 945228 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,204,188 4/4 result=2, third A/B
+  pair-identical 9,732,143 / ttHits 4,982,416 / ttOv 5,537,839
+  clean result=2 - gate/third verdict concordant; legal 108=108
+  PASS). 17/62 LOSS(2), WIN 0. 932277 + 933364 in flight.
+- 12:34:01Z HOST DEATH RE-STAKE (1104z lane, host 3): sandbox reset
+  ~12:06Z wiped the kit with r2 mid-flight (932277 gate pp4 done
+  11:59:33Z, 933364 gate pp1 done 11:58:39Z; no done markers on
+  main). Full kit rebuilt from published main (104 files
+  blob-sha exact), k18cal START takeover2 bracket PASS 12:28:44Z,
+  fixed audit 17/17 PASS. Runner r3 relaunched 12:34:01Z; 932277 +
+  933364 cold re-measured. 17/62 LOSS(2), WIN 0 unchanged.
+- 12:59:17Z 932277 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,311,338 4/4 result=2, third A/B
+  pair-identical 12,264,292 / ttHits 6,159,488 / ttOv 8,069,988
+  clean result=2 - gate/third verdict concordant; legal 114=114
+  PASS). Host-death in-flight key cold re-measured by r3 (12:06Z
+  sandbox reset, no done marker on main - resume-safe). 18/62
+  LOSS(2), WIN 0. 933364 in flight.
+- 14:15Z takeover (1345z lane): the 1104z host-3 sandbox died
+  after ck11 (13:00:27Z; in-flight 933364 + 934423, no done
+  markers on main - resume-safe cold). Bridge 113 files from
+  main, 111/113 blob-exact + the 2 k18cal raws carrying the
+  new bracket. k18cal TAKEOVER3 bracket PASS 14:12:49Z (gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792
+  clean). Fixed audit 18/18 PASS 0 FAIL. Runner r4 relaunched
+  (maxpar 1 - this host also runs the 1345z 34070 battery at
+  maxpar 2 and the 29762 takeover runner at maxpar 1; 4 node
+  processes on 2 cores within the lane guideline); 933364 +
+  934423 cold re-measured first. 18/62 LOSS(2), WIN 0
+  unchanged. Ownership: 1345z lane (foreign publish triggers
+  yield).

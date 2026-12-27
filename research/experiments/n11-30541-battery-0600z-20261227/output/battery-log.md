@@ -71,3 +71,96 @@
   0 FAIL; runner r2 relaunch next (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid detached); measurement ownership moves
   to the 1130z sandbox lineage, foreign publish triggers yield.
+- 11:36:19Z KEY_DONE 888708 (cold re-measure of the r1-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 10,442,317 4/4 result=2 (budget-exact); third A/B
+  pair-identical 12,625,651 / ttHits 6,222,552 / ttOv 8,431,347
+  clean; legal 114=114. Non-dual key.
+- 11:38:06Z KEY_DONE 890309 (cold re-measure of the r1-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 11,923,252 4/4 result=2 (budget-exact); third A/B
+  pair-identical 14,071,315 / ttHits 7,187,002 / ttOv 9,877,011
+  clean; legal 105=105. Non-dual key.
+- 6/62 done, 6 LOSS(2), WIN 0; fixed audit 6/6 PASS 0 FAIL;
+  runner r2 continues (369938 + 454092 launched 11:36-11:38Z),
+  STOP_AT_WIN active.
+- 11:45:05Z KEY_DONE 369938: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,495,028 4/4 result=2
+  (budget-exact); third A/B pair-identical 8,879,611 /
+  ttHits 4,656,910 / ttOv 4,685,324 clean; legal 104=104.
+  Non-dual key.
+- 11:50:15Z KEY_DONE 454092: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,984,575 4/4 result=2
+  (budget-exact); third A/B pair-identical 11,824,977 /
+  ttHits 5,973,790 / ttOv 7,630,673 clean; legal 109=109.
+  Non-dual key.
+- 8/62 done, 8 LOSS(2), WIN 0; fixed audit 8/8 PASS 0 FAIL;
+  runner r2 continues (555062 + 647683 launched 11:45-11:50Z),
+  STOP_AT_WIN active.
+- 12:00:26Z KEY_DONE 647683: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,279,825 4/4 result=2
+  (budget-exact); third A/B pair-identical 9,905,485 /
+  ttHits 5,177,952 / ttOv 5,711,181 clean; legal 109=109.
+  Non-dual key.
+- 12:06:55Z KEY_DONE 555062: LOSS(2) @15M third-esc
+  (218829/660015/185861 pattern). Gate pp1-pp4 node-exact
+  13,225,382 4/4 result=2 (budget-exact); third A/B @15M
+  INDET runlimit:cap pair-identical 15,000,001; escalated
+  A30/B30 @30M pair-identical 15,770,350 / ttHits 8,057,563
+  result=2 = gate clean; legal 106=106. Non-dual key.
+- 10/62 done, 10 LOSS(2), WIN 0; fixed audit 10/10 PASS
+  0 FAIL; runner r2 continues (747716 + 822211 launched
+  12:00-12:07Z), STOP_AT_WIN active.
+- ~12:18Z env reset killed runner r2 mid-flight with its
+  session sandbox - completed-but-unpublished 747716
+  (KEY_DONE 12:16:44Z, LOSS(2) @15M standard clean observed
+  locally: gate 4/4 node-exact 9,276,678, third A/B
+  pair-identical 10,902,219, legal 104) lost its raws before
+  the ck6 publish; deterministic engines make the cold
+  re-measure an exact reproduction (resume-safe). In-flight
+  822211 (third phase) + 875564 (gate phase) also lost,
+  resume-safe cold. Published ground truth unaffected
+  (ck5 1d6f3b8d, 10/62). Recovery: kit re-bridged 68/68
+  blob-sha1-exact (16 kit + 10 published per-key raw sets x5
+  + runner-r1/r2 logs + raw-k18cal pair), engine pins
+  unchanged, k18cal RECOVERY bracket PASS 12:25:50Z (gate
+  2,794,769 node-exact pp1/pp2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean), fixed audit 10/10 PASS
+  0 FAIL; runner r3 relaunch next on 747716 (cold
+  re-measure) + 822211.
+- 12:37:31Z KEY_DONE 747716 (cold re-measure of the
+  reset-lost r2 key): LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 9,276,678 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,902,219 / ttHits 5,680,166
+  clean; legal 104=104. The r3 cold re-measure reproduces the
+  pre-reset r2 local observation node-for-node (gate
+  9,276,678 / third 10,902,219) - cross-instances determinism
+  record for the reset-loss recovery.
+- 12:37:37Z KEY_DONE 822211 (cold re-measure of the
+  reset-lost r2 in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,981,757 4/4 result=2
+  (budget-exact); third A/B pair-identical 10,932,833 /
+  ttHits 5,399,669 clean; legal 111=111.
+- 12:45:15Z KEY_DONE 875564 (cold re-measure of the
+  reset-lost r2 in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,217,286 4/4 result=2
+  (budget-exact); third A/B pair-identical 7,367,930 /
+  ttHits 3,930,439 clean; legal 99=99.
+- 12:50:35Z KEY_DONE 901569: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,987,365 4/4 result=2
+  (budget-exact); third A/B pair-identical 11,795,427 /
+  ttHits 6,028,574 clean; legal 98=98.
+- 14/62 done, 14 LOSS(2), WIN 0; fixed audit 14/14 PASS
+  0 FAIL; runner r3 continues (898344 + 891333 in flight),
+  STOP_AT_WIN active.
+- 12:55:47Z KEY_DONE 898344: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,421,666 4/4 result=2
+  (budget-exact); third A/B pair-identical 7,626,385 /
+  ttHits 3,923,860 clean; legal 112=112. Non-dual key.
+- 13:08:48Z KEY_DONE 891333: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,136,799 4/4 result=2
+  (budget-exact); third A/B pair-identical 9,708,861 /
+  ttHits 4,892,560 clean; legal 111=111. Non-dual key.
+- 16/62 done, 16 LOSS(2), WIN 0; fixed audit 16/16 PASS
+  0 FAIL; runner r3 continues (897764 + 901402 in flight),
+  STOP_AT_WIN active.

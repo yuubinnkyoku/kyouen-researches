@@ -1,0 +1,256 @@
+{
+  "kit": "row-t4-collapse-1115z-20261227",
+  "batteries": {
+    "X0_engine_sanity": {
+      "pts": 2094,
+      "bad": 0
+    },
+    "R1_rowt4_census_t6_20": {
+      "fams": 367,
+      "cls": {
+        "alleq": 8,
+        "z0": 2,
+        "mixed": 357
+      },
+      "pts": 12511,
+      "perT": {
+        "6": 1,
+        "7": 1,
+        "8": 3,
+        "9": 3,
+        "10": 6,
+        "11": 7,
+        "12": 11,
+        "13": 13,
+        "14": 20,
+        "15": 23,
+        "16": 33,
+        "17": 40,
+        "18": 54,
+        "19": 65,
+        "20": 87
+      },
+      "exceptions": [
+        {
+          "t": 6,
+          "X": "2,2,2",
+          "cls": "alleq",
+          "R": 8,
+          "Xval": 1,
+          "bodyVal": 0
+        },
+        {
+          "t": 8,
+          "X": "2,2,2,2",
+          "cls": "alleq",
+          "R": 13,
+          "Xval": 2,
+          "bodyVal": 0
+        }
+      ],
+      "note": "row_{t-4}(X) = row_{t-4}((t-2,2)) on all of [0, T-CSUM] except exactly 2 recorded points"
+    },
+    "R2_exception_structure": {
+      "alleqTable": [
+        {
+          "k": 3,
+          "t": 6,
+          "row": 2,
+          "bad": 1,
+          "badR": 8
+        },
+        {
+          "k": 4,
+          "t": 8,
+          "row": 4,
+          "bad": 1,
+          "badR": 13
+        },
+        {
+          "k": 5,
+          "t": 10,
+          "row": 6,
+          "bad": 0,
+          "badR": null
+        },
+        {
+          "k": 6,
+          "t": 12,
+          "row": 8,
+          "bad": 0,
+          "badR": null
+        },
+        {
+          "k": 7,
+          "t": 14,
+          "row": 10,
+          "bad": 0,
+          "badR": null
+        },
+        {
+          "k": 8,
+          "t": 16,
+          "row": 12,
+          "bad": 0,
+          "badR": null
+        },
+        {
+          "k": 9,
+          "t": 18,
+          "row": 14,
+          "bad": 0,
+          "badR": null
+        },
+        {
+          "k": 10,
+          "t": 20,
+          "row": 16,
+          "bad": 0,
+          "badR": null
+        }
+      ],
+      "z0Clean": [
+        "3,2,2",
+        "3,3,2"
+      ],
+      "context": [
+        {
+          "X": "2,2,2",
+          "t": 6,
+          "around": [
+            "5:X1/b1",
+            "6:X0/b0",
+            "7:X0/b0",
+            "8:X1/b0",
+            "9:X0/b0",
+            "10:X0/b0",
+            "11:X0/b0"
+          ]
+        },
+        {
+          "X": "2,2,2,2",
+          "t": 8,
+          "around": [
+            "10:X0/b0",
+            "11:X0/b0",
+            "12:X0/b0",
+            "13:X2/b0",
+            "14:X0/b0",
+            "15:X0/b0",
+            "16:X0/b0"
+          ]
+        }
+      ]
+    },
+    "R3_mex_innocence": {
+      "point1": {
+        "parent": "3,2,2",
+        "s": 7,
+        "R": 9,
+        "trueI": {
+          "items": [
+            "i:1(true)",
+            "ii:0(blk)",
+            "iii:1"
+          ],
+          "mex": 2,
+          "v": 2
+        },
+        "bodyI": {
+          "items": [
+            "i:0(body)",
+            "ii:0(blk)",
+            "iii:1"
+          ],
+          "mex": 2,
+          "v": 2
+        }
+      },
+      "point2": {
+        "parent": "3,2,2,2",
+        "s": 9,
+        "R": 14,
+        "trueI": {
+          "items": [
+            "i:2(true)",
+            "ii:0",
+            "iii:3"
+          ],
+          "mex": 1,
+          "v": 1
+        },
+        "bodyI": {
+          "items": [
+            "i:0(body)",
+            "ii:0",
+            "iii:3"
+          ],
+          "mex": 1,
+          "v": 1
+        }
+      }
+    },
+    "R4_b2prime_s6_16": {
+      "fams": 126,
+      "counts": {
+        "two": 11,
+        "z0": 2,
+        "mixed": 113
+      },
+      "bad": 0,
+      "trueIDiffersFromBody": [
+        {
+          "s": 7,
+          "X": "3,2,2",
+          "R": 9,
+          "child": "2,2,2",
+          "rr": 8,
+          "trueVal": 1,
+          "bodyVal": 0
+        },
+        {
+          "s": 9,
+          "X": "3,2,2,2",
+          "R": 14,
+          "child": "2,2,2,2",
+          "rr": 13,
+          "trueVal": 2,
+          "bodyVal": 0
+        }
+      ]
+    },
+    "R5_b2prime_ext_s17_18": {
+      "fams": 95,
+      "counts": {
+        "two": 2,
+        "z0": 0,
+        "mixed": 93
+      },
+      "bad": 0,
+      "trueIDiffersFromBody": []
+    },
+    "R6_tamper": {
+      "ii-noblk": {
+        "n": 69,
+        "flagged": 59
+      },
+      "v-E+2": {
+        "n": 69,
+        "flagged": 58
+      },
+      "v-tailflip": {
+        "n": 69,
+        "flagged": 58
+      },
+      "i-xor": {
+        "n": 69,
+        "flagged": 69
+      },
+      "iii-xor": {
+        "n": 69,
+        "flagged": 69
+      }
+    }
+  },
+  "pass": true
+}

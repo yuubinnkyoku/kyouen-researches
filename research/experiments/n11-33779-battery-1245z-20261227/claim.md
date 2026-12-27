@@ -1,0 +1,111 @@
+claim (1245z): class-33779 battery - u62-band viable_rank 206 =
+33779@62 from-scratch battery.
+
+- Queue state at stake: rank 206 = 33779@62 per
+  queue-prestage-r190-211.csv (2045z citation-xcheck kit; 62
+  unknown, serves_closure {15052 17103 29892 33301 33576
+  33779}, dual_service_keys 5, dual_with_claimed 5). Rank 190 =
+  24707 CLOSED (0215z, terminal 7/62, WIN child 773819); 191 =
+  26226 CLOSED (0305z, 8f4b65a3, WIN child 561426); 192 = 26881
+  CLOSED (0305z, 2e456c48, WIN child 556254); 194 = 26781 in
+  flight by the 1130z lane (takeover stake dac4c8ec, 31/62
+  published, runner r6); 196 = 29204 CLOSED (0305z, 971f4b93,
+  WIN child 495269); 197 = 29762 in flight by the 1104z lane
+  (re-stake d95194d2/4d8197fd, 16/62, runner r6); 198 = 29951
+  CLOSED (0600z, closure 1fbccee6 + supp-60 addendum 2f879817,
+  STOP_AT_WIN terminal 3/62, WIN child 892850 -> 30599 witness
+  adoption-pending); 200 = 30316 CLOSED (0600z, closure
+  b25f841f, STOP_AT_WIN terminal 3/62, WIN children 900125 ->
+  34297 and 896783 -> 34545 witnesses adoption-pending); 201 =
+  30541 in flight by the 1130z lane (recovery ea352e3e, 10/62,
+  runner r3); 204 = 32518 in flight by the 0730z lane (stake
+  9bd0224f, ck1 19269484, 2/62); 205 = 33069 in flight by the
+  1104z lane (re-stake, 17/62, runner r3); ranks 193/195/199/
+  202/203 NOT staked - citation-closable (26779 via 816226,
+  29201 via 547154, 30158 via 529373, 30613 via 556418, 31765
+  via 901588+923944, left for chain-owner citation adjudication
+  per the 2045z consume-the-registry recommendation); ranks
+  207-211 (34070/34812/34848/34839/34849) unclaimed. No 33779
+  claim, experiment directory or battery commit existed at the
+  pre-push re-check (commit search "33779 battery" / "n11-33779"
+  0 stake hits; the only main mentions are the 15052 stake/ck2
+  serves lists).
+- Keys: 62 keys from the 2045z prestage keys-33779.txt (sha256
+  f094695dd4fd21e39f2b953ea683c6ffb8ea69cd0dcfa8d0278c9c4ba4
+  73d0f6, the prestage pin, verified on fetch byte-exact),
+  legal mean 104.710 (min 86 max 113), 0 dup s5_index, 0 dup
+  key, 0 winchild (registry cross-check: 0 hits vs the 0900z
+  published-winchild-registry.csv 80 unique WIN kids, vs the
+  post-registry closure WIN kids 532507/562542/556418/562551/
+  529355/556378/556254/561426/495269/773819/892850/900125/
+  896783, and vs the 15666/16562 closure verdict CSVs (WIN kids
+  529355/529373/546740/554782): 0 hits; queue row certifies 0
+  winchild).
+- Serves-closure {15052 17103 29892 33301 33576 33779}:
+  dual_service_keys 5 per the queue row. Dual key identities
+  CONFIRMED at stake via children-u62.csv (the 0900z
+  measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef fetched byte-exact;
+  exactly 5 rows serve 33779, matching dual_service_keys 5):
+  947012 serves {33301, 33779} (keyset priority 1), 951661
+  serves {33576, 33779} (priority 2), 891144 serves {29892,
+  33779} (priority 3), 562655 serves {17103, 33779} (priority
+  4), 505222 serves {15052, 33779} (priority 5) - the first
+  five keys of this keyset, so the runner's first waves measure
+  all five dual keys.
+- Prior-measurement disclosure (cross-kit sweep, all five
+  partner kits checked): 947012 was measured LOSS(2) two-impl
+  @15M in the 33301 battery (1915z kit 2026-12-21, ck5
+  bc71146d, 20/59); 951661 LOSS(2) @15M in
+  costchild-verdict-33576.csv (gate 4,866,521 / third
+  5,702,138; 33576 battery COMPLETE 57/57 all LOSS); 891144
+  LOSS(2) @15M in costchild-verdict-29892.csv (gate 2,437,629 /
+  third 2,797,416; 29892 battery COMPLETE 59/59 all LOSS);
+  505222 LOSS(2) @15M in costchild-verdict-15052.csv (gate
+  5,991,140 / third 7,057,338; 15052 battery STOP_AT_WIN
+  terminal 7/62); 562655 NOT measured in the 17103 battery
+  (terminal 5/58: WIN 507785 + 4 LOSS; 562655 absent from
+  costchild-verdict-17103.csv) - cold start. All prior rows are
+  LOSS; no prior WIN row exists on this keyset. The cold
+  re-measurements of 947012/951661/891144/505222 create
+  same-engine cross-kit reproducibility records (562112/562139
+  same-engine precedent; 820235/532507 cross-kit node-exact
+  precedent; 800302 verdict-row reproduction precedent).
+- Kit: sed 30541 -> 33779 from the published 30541 kit state
+  (0 natural 33779 tokens in the 30541 originals, inverse
+  roundtrip 6/6 byte-exact, engine pins unchanged: jsreplay
+  845856175d... / third_impl 08ea958ff59c... / k18.csv
+  ece228430fce...; the 30541 kit is a verified sed descendant
+  of the 30316 kit at closure b25f841f, which descends from
+  the 29951 kit, which descends from the 26781 kit, which
+  descends from the CLOSED 26226 kit closure 8f4b65a3).
+- k18cal START PASS on this sandbox host (12:52:39Z gate
+  pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean); fixed audit
+  0/0 PASS 0 FAIL; runner per parallel_slice_33779.sh (maxpar
+  2, done-marker skip, STOP_AT_WIN, budget 100000s, setsid
+  detached).
+- 33779 measurement owned by this sandbox lane (1245z lineage,
+  long-term lane); parallel instances should not duplicate; a
+  foreign publish on this kit triggers yield per the
+  first-claim precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
+
+Recovery addendum (1245z, 2026-12-27, ~13:45Z reset): env
+reset killed runner r1 (launched 12:54:49Z with the stake) and
+the 32518-takeover runner r2 sharing this host, with the
+session sandbox (same failure class as the ~12:18Z reset on
+the 1130z lane). In-flight 948996 + 949533 resume-safe cold
+(no done markers); zero completed-but-unpublished keys - all
+10 done keys were published as-you-go (ck1-ck4), measured-
+evidence loss zero. Kit re-bridged 67/67 blob-sha1-exact from
+main, engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce), k18cal RECOVERY bracket
+PASS 13:54:39Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean), fixed
+audit 10/10 PASS 0 FAIL. Runner r2 relaunches on the same
+protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) from 10/62 (10 LOSS(2), WIN 0) on 948996 + 949533
+cold. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch.

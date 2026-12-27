@@ -1,0 +1,122 @@
+# 33779 battery log (1245z session, 2026-12-27)
+
+- 12:4xZ stake prep: rank 206 = 33779@62 per
+  queue-prestage-r190-211.csv. keys-33779.txt fetched from the
+  2045z prestage (sha256 f094695d... pin verified on fetch
+  byte-exact), legal mean 104.710 (min 86 max 113), 0 dup
+  s5_index, 0 dup key, 0 winchild (cross-check vs the 0900z
+  published-winchild-registry 80 unique WIN kids, the
+  post-registry closure WIN kids, and the 15666/16562 closure
+  verdict CSVs: 0 hits). Serves-closure {15052 17103 29892
+  33301 33576 33779}, dual_service_keys 5 per the queue row;
+  dual identities confirmed via children-u62.csv (blob
+  102d34da): 947012/{33301, 33779} (priority 1), 951661/{33576,
+  33779} (priority 2), 891144/{29892, 33779} (priority 3),
+  562655/{17103, 33779} (priority 4), 505222/{15052, 33779}
+  (priority 5) - the first five keys of this keyset.
+  Prior-measurement sweep of all five partner kits: 947012
+  LOSS(2) in the 33301 battery (ck5 bc71146d), 951661 LOSS(2)
+  in costchild-verdict-33576.csv, 891144 LOSS(2) in
+  costchild-verdict-29892.csv, 505222 LOSS(2) in
+  costchild-verdict-15052.csv, 562655 absent from the 17103
+  terminal verdict (cold). Kit sed 30541 -> 33779 (inverse
+  roundtrip 6/6, engine pins unchanged: jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce).
+- 12:52:39Z k18cal START PASS (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 12:58:25Z KEY_DONE 947012 (keyset priority 1, dual {33301,
+  33779}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,166,309 4/4 result=2 (budget-exact); third A/B
+  pair-identical 3,666,986 / ttHits 2,033,033 / ttOv 177,586
+  clean; legal 94=94. Cross-kit record vs the 33301 battery
+  (1915z kit ck5 bc71146d): LOSS(2) two-impl @15M reproduced.
+- 13:00:19Z KEY_DONE 951661 (priority 2, dual {33576, 33779}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  4,866,521 4/4 result=2; third A/B pair-identical 5,702,138 /
+  ttHits 3,055,764 clean; legal 98=98. Cross-kit NODE-EXACT
+  reproduction of costchild-verdict-33576.csv (gate 4,866,521 /
+  third 5,702,138) - 820235/532507 precedent.
+- 13:01:02Z KEY_DONE 891144 (priority 3, dual {29892, 33779}):
+  LOSS(2) @15M standard clean. Gate pp1-pp4 node-exact
+  2,437,629 4/4 result=2; third A/B pair-identical 2,797,416 /
+  ttHits 1,576,006 clean; legal 90=90. Cross-kit NODE-EXACT
+  reproduction of costchild-verdict-29892.csv (gate 2,437,629 /
+  third 2,797,416). 3/62 done, 3 LOSS(2), WIN 0; fixed audit
+  3/3 PASS 0 FAIL; 562655 + 505222 in flight (both dual).
+- 13:07:51Z KEY_DONE 505222 (priority 5, dual {15052,
+  33779}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,991,140 4/4 result=2; third A/B pair-identical
+  7,057,338 / ttHits 3,668,690 clean; legal 102=102.
+  Cross-kit NODE-EXACT reproduction of
+  costchild-verdict-15052.csv (gate 5,991,140 / third
+  7,057,338).
+- 13:10:08Z KEY_DONE 562655 (priority 4, dual {17103,
+  33779}): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,545,278 4/4 result=2; third A/B pair-identical
+  10,183,607 / ttHits 5,450,082 clean; legal 86=86. Cold key
+  (absent from the 17103 terminal verdict); LOSS => no witness
+  for 17103 from this key. All 5 dual-service keys done, all
+  LOSS(2); 5/62 done, 5 LOSS(2), WIN 0; fixed audit 5/5 PASS
+  0 FAIL; 947761 + 948524 in flight.
+- 13:14:31Z KEY_DONE 948524: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,762,544 4/4 result=2; third A/B
+  pair-identical 4,328,825 clean; legal 108=108. Non-dual.
+- 13:22:28Z KEY_DONE 846601: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,755,822 4/4 result=2; third A/B
+  pair-identical 5,548,120 clean; legal 112=112. Non-dual.
+- 13:26:58Z KEY_DONE 947761: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 11,433,849 4/4 result=2; third A/B
+  pair-identical 13,532,311 clean; legal 112=112. Non-dual
+  (heaviest key so far). 8/62 done, 8 LOSS(2), WIN 0; fixed
+  audit 8/8 PASS 0 FAIL; 429142 + 849486 in flight.
+- 13:29:50Z KEY_DONE 429142: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,166,309 4/4 result=2; third A/B
+  pair-identical 3,666,986 clean; legal 101=101. Non-dual.
+  Observation: node counts identical to 947012 (different
+  key 1152921513213558824:0 vs ...8793:0, different legal
+  101 vs 94) - coincidental tree-size equality, different
+  boards (audit PASS: legal match, 4/4 node-exact, third
+  pair-identical).
+- 13:34:33Z KEY_DONE 849486: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,254,888 4/4 result=2; third A/B
+  pair-identical 3,737,980 clean; legal 104=104. Non-dual.
+  10/62 done, 10 LOSS(2), WIN 0; fixed audit 10/10 PASS 0
+  FAIL; 948996 + 949533 in flight.
+- ~13:45Z env reset killed runner r1 mid-flight with its
+  session sandbox (same failure class as the ~12:18Z reset on
+  the 1130z lane; the 32518-takeover runner r2 on this host
+  died with it) - in-flight 948996 + 949533 resume-safe cold
+  (no done markers, no completed-but-unpublished keys;
+  measured-evidence loss ZERO for this battery). Recovery:
+  kit re-bridged 67/67 blob-sha1-exact, engine pins unchanged
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce), k18cal RECOVERY bracket PASS 13:54:39Z (gate
+  2,794,769 node-exact pp1/pp2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean), fixed audit 10/10 PASS 0
+  FAIL; runner r2 relaunch 13:56:26Z (single instance, maxpar
+  2, STOP_AT_WIN, budget 100000s, setsid detached) on 948996
+  + 949533 cold.
+- 14:05:18Z KEY_DONE 948996: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,962,171 4/4 result=2; third A/B
+  pair-identical 4,619,478 clean; legal 105=105. Non-dual.
+  Cold re-measure of the ~13:45Z reset-lost in-flight key
+  (r1-era, no done marker); LOSS => no witness.
+- 14:12:06Z KEY_DONE 949533: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,259,576 4/4 result=2; third A/B
+  pair-identical 7,280,122 clean; legal 105=105. Non-dual.
+  Cold re-measure of the ~13:45Z reset-lost in-flight key
+  (r1-era, no done marker); LOSS => no witness. 12/62 done,
+  12 LOSS(2), WIN 0; fixed audit 12/12 PASS 0 FAIL; 950137 +
+  950719 in flight.
+- 14:17:52Z KEY_DONE 950137: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,210,264 4/4 result=2; third A/B
+  pair-identical 6,097,119 clean; legal 111=111. Non-dual.
+- 14:25:13Z KEY_DONE 952121: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,229,437 4/4 result=2; third A/B
+  pair-identical 3,732,828 clean; legal 98=98. Non-dual.
+- 14:26:09Z KEY_DONE 950719: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,950,365 4/4 result=2; third A/B
+  pair-identical 6,994,773 clean; legal 104=104. Non-dual.
+  15/62 done, 15 LOSS(2), WIN 0; fixed audit 15/15 PASS 0
+  FAIL; 934096 + 781372 in flight.

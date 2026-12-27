@@ -91,3 +91,35 @@ takeover bracket PASS 08:31:31Z (gate pp1/pp2 node-exact
 0805z sandbox lineage; a foreign publish on this kit triggers
 yield per the first-claim precedent. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch.
+
+Takeover addendum (1130z, 2026-12-27): orphan takeover of this
+battery - the 0805z lane's runner r5 died with its session
+sandbox after ck15 (09:53:24Z, 31/62); ~134 min publish silence
+vs the ~120 min orphan bar (12741/23766/20117/29762/33069/30541
+precedents). Kit re-bridged 171/171 blob-sha1-exact from main
+(16 kit files + 31 published per-key raw sets x5 + battery-log +
+raw-k18cal pair; 20 historical audit/k18cal/runner logs already
+on main not re-bridged), engine pins unchanged, k18cal TAKEOVER
+bracket PASS 12:06:03Z (gate 2,794,769 node-exact pp1/pp2,
+third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean), fixed
+audit 31/31 PASS 0 FAIL. In-flight 810161 + 806746 resume-safe
+cold. Runner r6 (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) continues from 31/62 (31 LOSS(2), WIN 0); this
+sandbox lane also owns the 30541 r2 runner (4 node processes
+on 2 cores total, within the 4-parallel guideline, wall-time
+impact disclosed); measurement ownership moves to the 1130z
+sandbox lineage, foreign publish triggers yield per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch.
+
+Recovery addendum 2 (1130z, 2026-12-27, ~12:18Z reset): the
+same env reset that killed the 30541 r2 runner also killed
+this battery's runner r6 (launched 12:06:40Z). In-flight
+810161 + 806746 resume-safe cold; zero completed-but-
+unpublished keys, measured-evidence loss zero. Kit re-bridged
+171/171 blob-sha1-exact, engine pins unchanged, k18cal
+RECOVERY bracket PASS 12:51:09Z, fixed audit 31/31 PASS
+0 FAIL. Runner r7 relaunches on the same protocol (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached). 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.

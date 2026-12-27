@@ -106,3 +106,70 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Re-stake after host death (1104z lane, host 3, 2026-12-27 12:15Z)
+
+- Orphan basis: the 1104z session's sandbox host died ~12:06Z with
+  runner r2 mid-flight (932277 launched 11:40:34Z, 933364 launched
+  11:51:38Z per the published runner-r2.log); last battery publish
+  ck10 be2e0cd9 11:56:07Z, ~40 min silent at the 12:35Z pre-stake
+  re-check; the host reset wiped the entire local kit (third host
+  death in the 0926z->1104z lineage). In-flight 932277/933364 have
+  no done markers on main (resume-safe cold re-measure).
+- Bridge: full kit rebuild from published main - 104 files (13 core
+  + 91 raw incl. all 17 done-key raw sets + battery-log) fetched and
+  verified git blob SHA-1 exact; name-set identical to main; engine
+  pins unchanged (jsreplay 845856175d / third_impl 08ea958ff5 /
+  k18.csv ece228430fce). Bridge method hardened: shas taken from the
+  directory listing in-tool (no hand transcription).
+- k18cal START takeover2 bracket PASS 12:28:44Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean). Fixed audit 17/17
+  PASS 0 FAIL - matches the ck10 published state exactly.
+- Runner r3 relaunch 12:34:01Z (parallel_slice_33069.sh, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached); 932277/933364 cold
+  re-measured first.
+- 33069 measurement ownership stays with the 1104z lane lineage
+  (host 3); a foreign publish on this battery triggers yield. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
+
+## Takeover (1345z lane, 2026-12-27)
+
+- Orphan basis: the 1104z lane host 3 last published ck11
+  8b856b0f 13:00:27Z (932277 KEY_DONE 12:59:17Z); 75+ min
+  silent at the 14:15Z pre-stake re-check with runner-r3
+  in-flight keys 933364 (launched 12:34:01Z, 100+ min vs the
+  ~25 min loaded completion norm on that host) and 934423
+  (launched 12:59:17Z, 75+ min) both far past the normal
+  completion window and no further lane commits - the host-3
+  sandbox is gone (the ~13:45Z env-reset wave that killed the
+  1245z runners per 2010ba8e/9d1d5b06 is the likely cause;
+  last host-3 activity 13:00:27Z). In-flight 933364/934423
+  have no done markers on main (resume-safe cold re-measure,
+  474374 precedent).
+- Bridge: 113 files fetched from main and verified git blob
+  SHA-1 exact (111/113 unchanged; the 2 k18cal raw files carry
+  the appended TAKEOVER3 bracket pushed with this stake);
+  core pins blob-exact (jsreplay 12eac695 / third_impl
+  75fe206a / k18.csv 4be52271 / keys-33069 69af6f87), engine
+  sha256 pins unchanged (845856175d / 08ea958ff59c /
+  ece228430fce).
+- k18cal TAKEOVER3 bracket PASS 14:12:49Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; wall_s inflated by
+  the co-running 34070 battery on this host - node counts
+  unaffected). Fixed audit 18/18 PASS 0 FAIL - matches the
+  ck11 published state exactly.
+- Runner r4 relaunch after this stake (parallel_slice_33069.sh,
+  maxpar 1, STOP_AT_WIN, budget 100000s, setsid detached;
+  maxpar 1 because this host also runs the 1345z 34070
+  battery at maxpar 2 and the 29762 takeover runner at maxpar
+  1 - 4 node processes on 2 cores, within the lane
+  4-parallel guideline); 933364 + 934423 cold re-measured
+  first.
+- 33069 measurement ownership moves to the 1345z lane; a
+  foreign publish on this battery triggers yield. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

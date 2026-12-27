@@ -1,0 +1,65 @@
+{
+ "FAIL": [],
+ "OK": true,
+ "battery": {
+  "B0": {
+   "bad": 0,
+   "pts": 81
+  },
+  "B1": {
+   "bad": 0,
+   "pts": 5319
+  },
+  "B2": {
+   "bad": 0,
+   "pts": 2646
+  },
+  "B3": {
+   "bad": 0,
+   "pts": 9756
+  },
+  "B4": {
+   "bad": 0,
+   "pts": 507
+  },
+  "B5": {
+   "bad": 0,
+   "pts": 1897
+  },
+  "B6": {
+   "cFull": 2898,
+   "cWeak": 552,
+   "dFull": 138,
+   "eWeak": 690,
+   "holes": 0,
+   "mism": 0,
+   "steps": 4278
+  },
+  "B8": {
+   "bad": 0,
+   "pts": 10360
+  },
+  "X0": {
+   "bad": 0,
+   "pts": 3456
+  }
+ },
+ "data": {
+  "columnValueDist": {
+   "even:v0": 1083,
+   "even:v2": 30,
+   "odd:v1": 743,
+   "odd:v2": 41
+  }
+ },
+ "tamper": {
+  "T1_ffOddTo0": 1792,
+  "T2_ffEvenTo1": 2544,
+  "T3_dEvenTo1": 294,
+  "T4_dOddTo2": 213,
+  "T5_colOddEq0": 560,
+  "T6_colEvenEq1": 795,
+  "T7_wFlip": 1106,
+  "T8_stepParityFlip": 138
+ }
+}

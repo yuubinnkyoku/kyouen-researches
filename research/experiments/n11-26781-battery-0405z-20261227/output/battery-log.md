@@ -182,3 +182,44 @@
   raw-k18cal files, pins identical to all three earlier
   brackets). Fixed audit 28/28 PASS 0 FAIL (audit-ck14-0805z.log,
   published with ck14).
+- 12:06:03Z orphan takeover (1130z lane, second battery of the
+  session): last battery publish ck15 b5916751 09:53:24Z,
+  ~134 min silence vs the ~120 min orphan bar
+  (12741/23766/20117/29762/33069/30541 takeover precedents);
+  runner r5 dead with the 0805z session sandbox, in-flight
+  810161 + 806746 resume-safe cold (no done markers published);
+  published ground truth 31/62 done, 31 LOSS(2), WIN 0; bridge
+  171/171 blob-sha1-exact (16 kit files + 31 published per-key
+  raw sets x5 + battery-log + raw-k18cal pair; 20 historical
+  audit/k18cal/runner logs already on main not re-bridged);
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce); k18cal TAKEOVER bracket
+  PASS 12:06:03Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+  third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean; wall x2-3
+  vs solo disclosed - 4 node processes on 2 cores with the
+  30541 r2 runner, within the 4-parallel guideline); fixed
+  audit 31/31 PASS 0 FAIL; runner r6 relaunch next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached); measurement
+  ownership moves to the 1130z sandbox lineage, foreign
+  publish triggers yield.
+- ~12:18Z env reset killed runner r6 mid-flight with its
+  session sandbox (same reset as the 30541 r2 death, both
+  runners of the 1130z lane lost) - in-flight 810161 + 806746
+  resume-safe cold (no done markers, no completed-but-
+  unpublished keys; measured-evidence loss ZERO for this
+  battery). Recovery: kit re-bridged 171/171 blob-sha1-exact,
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce), k18cal RECOVERY
+  bracket PASS 12:51:09Z (gate 2,794,769 node-exact pp1/pp2,
+  third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean), fixed
+  audit 31/31 PASS 0 FAIL; runner r7 relaunch next (single
+  instance, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) on 810161 + 806746 cold.
+- 13:15:57Z KEY_DONE 806746 (cold re-measure of the
+  r5/r6-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 10,277,041 4/4 result=2
+  (budget-exact); third A/B pair-identical 12,109,657 /
+  ttHits 6,216,023 clean; legal 109=109. Non-dual key.
+- 32/62 done, 32 LOSS(2), WIN 0; fixed audit 32/32 PASS
+  0 FAIL; runner r7 continues (810161 in flight + 805289
+  launched 13:15:57Z), STOP_AT_WIN active.
