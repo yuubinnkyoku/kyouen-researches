@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "kit": "K3514 band-m1-has1 (0445z fast lane)",
+  "date": "2026-12-27",
+  "engine": "published engine.js (K3512/K3513 kits, git blob 563e361f...)",
+  "cf": "K3509 all-ones CF (published cf.js, git blob 1e15a6bd...)",
+  "ladderRows": "lad1_0/lad1_1 transcribed from the K3503 Theorem 8 report (proved); cross vs engine in B0",
+  "completeness": "per X: R<=s+z+n-2 (K1312 T-CSUM); B6 spots cap+40",
+  "verdict": "ALL-PASS"
+ },
+ "B0": {
+  "singleVsV": {
+   "pts": 7380,
+   "bad": 0
+  },
+  "allOnesVsCF": {
+   "pts": 7259,
+   "bad": 0
+  },
+  "lad1_0VsEngine": {
+   "pts": 2886,
+   "bad": 0,
+   "note": "x=2..40, z=x (row d=0), R<=cap+30"
+  },
+  "lad1_1VsEngine": {
+   "pts": 2812,
+   "bad": 0,
+   "note": "x=3..40, z=x-1 (row d=1), R<=cap+30"
+  }
+ },
+ "B1": {
+  "bandM1RowSminus2": {
+   "fams": 1193,
+   "trivial2tok": 15,
+   "nontriv3plus": 1178,
+   "pts": 41047,
+   "badVsY": 0,
+   "badVsLad1_1": 0,
+   "badList": [],
+   "note": "has-1 non-all-ones, row z=s-2, X vs Y=(s-1,1) and vs lad1_1(s-2,s-1,R); complete per X (R<=s+z+n-2, K1312 T-CSUM; B6 spots beyond)"
+  }
+ },
+ "B2": {
+  "allOnesSingleDeviation": {
+   "fams": 38,
+   "pts": 3097,
+   "badDev": 0,
+   "badCFcross": 0,
+   "badLadCross": 0,
+   "lateBeyondCap": 0,
+   "badList": [],
+   "law": "k>=3: exactly one deviation at row z=k-2: k odd -> R=k+1 (0/1); k even -> R=k+3 (2/0); k=2 trivial (X=Y)",
+   "note": "PROVED by zone comparison K3509 CF vs K3502 body_1 lad1_1 (report.md); this is the machine guard, k=3..40, window cap+20"
+  }
+ },
+ "B3": {
+  "rowSminus1": {
+   "fams": 1193,
+   "pts": 42240,
+   "badVsY": 0,
+   "badVsLad1_0": 0,
+   "badList": [],
+   "note": "has-1 non-all-ones, row z=s-1 vs (s-1,1) and lad1_0; s<=14 = K3512 observation; here complete s=4..18 and identified with the PROVED body_1 d=0 row"
+  }
+ },
+ "B4": {
+  "oneFreeRowSminus2": {
+   "fams": 246,
+   "pts": 8553,
+   "bad": 0,
+   "badList": [],
+   "note": "1-free row z=s-2 vs (s-m,m), s=15..18 direct (K3512 E3b covered s<=14; K3513 zstar scan implies this for mixed families - independent direct check)"
+  }
+ },
+ "B5": {
+  "has1Z0classification": {
+   "fams3plus": 1178,
+   "pts": 6850,
+   "fullFiberFamilies": [
+    {
+     "X": [
+      2,
+      1,
+      1
+     ],
+     "s": 4
+    },
+    {
+     "X": [
+      2,
+      2,
+      1
+     ],
+     "s": 5
+    }
+   ],
+   "expected": [
+    {
+     "X": [
+      2,
+      1,
+      1
+     ],
+     "s": 4
+    },
+    {
+     "X": [
+      2,
+      2,
+      1
+     ],
+     "s": 5
+    }
+   ],
+   "match": true,
+   "note": "has-1 non-all-ones n>=3, s=4..18 complete: full-fiber collapse to (s-1,1) (ALL rows z=0..s) exactly for (2,1,1)@4 and (2,2,1)@5. Complement of K3513 Z0-CLASSIFICATION (1-free: 8 Z0-forms)"
+  }
+ },
+ "B6": {
+  "extendedCapSpot": {
+   "fams": 654,
+   "pts": 46141,
+   "lateBeyondCap": 0,
+   "note": "row s-2, s=4..16 n>=3, R<=cap+40: no deviations beyond the completeness cap"
+  }
+ },
+ "B7": {
+  "rowSisPMexact": {
+   "fams": 1193,
+   "pts": 43433,
+   "bad": 0,
+   "badList": [],
+   "note": "has-1 non-all-ones row z=s equals PM(s,R) EXACTLY (K=floor((m+s%2-1)/2)=0 at m=1: no far-2s). Machine s=4..18 complete; hand side: L1(s)+far-zone proved for lad1_0 (report.md) => ALL s conditional on row s-1 collapse + K3511 Thms N/F/G + MERGE-GENERAL at s-1"
+  }
+ },
+ "TAMPER": {
+  "T1_allOnesCollapse": {
+   "deviationsSeen": 15,
+   "detected": true
+  },
+  "T2_wrongPosition": {
+   "checked": 18,
+   "agreeAtWrongR": 18,
+   "detected": true
+  },
+  "T3_buggyLad": {
+   "mismatches": 190,
+   "detected": true
+  },
+  "T4_allCollapseAtSminus3": {
+   "familiesFailing": 171,
+   "detected": true
+  }
+ }
+}
