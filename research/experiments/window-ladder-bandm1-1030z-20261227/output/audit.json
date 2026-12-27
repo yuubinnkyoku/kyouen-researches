@@ -1,0 +1,110 @@
+{
+ "kit": "window-ladder-bandm1-1045z-20261227",
+ "pass": true,
+ "batteries": [
+  {
+   "name": "X0",
+   "pts": 7773,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "C0",
+   "pts": 17708,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B1",
+   "pts": 10253,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B2",
+   "pts": 7804,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B3",
+   "pts": 6366,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B4",
+   "pts": 525,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B5",
+   "pts": 49610,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B6",
+   "pts": 48482,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B7",
+   "pts": 1822,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B8",
+   "pts": 16076,
+   "bad": 0,
+   "firstBad": []
+  },
+  {
+   "name": "B9",
+   "pts": 728,
+   "bad": 0,
+   "firstBad": []
+  }
+ ],
+ "tampers": [
+  {
+   "name": "T1: W2 1-free pred 2(z%2)",
+   "viol": 562
+  },
+  {
+   "name": "T2: W3 all-ones pred 2((z+3)%2)",
+   "viol": 36
+  },
+  {
+   "name": "T3: W4 ones=1 pred 2((z+4)%2)",
+   "viol": 742
+  },
+  {
+   "name": "T4: sigma(s)=1 (s odd)",
+   "viol": 292
+  },
+  {
+   "name": "T5: rho far s odd pred 0",
+   "viol": 3728
+  },
+  {
+   "name": "T6: sigma row s odd pred 1 at R=s",
+   "viol": 286
+  },
+  {
+   "name": "T7: collapse incl all-ones",
+   "viol": 6
+  },
+  {
+   "name": "T8: AO tau(s) pred 2(s%2)",
+   "viol": 6
+  }
+ ],
+ "totals": {
+  "pts": 167147,
+  "bad": 0
+ }
+}
