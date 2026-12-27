@@ -128,3 +128,28 @@
   1,825,665/ttOv 66,792 clean), fixed audit 10/10 PASS
   0 FAIL; runner r3 relaunch next on 747716 (cold
   re-measure) + 822211.
+- 12:37:31Z KEY_DONE 747716 (cold re-measure of the
+  reset-lost r2 key): LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 9,276,678 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,902,219 / ttHits 5,680,166
+  clean; legal 104=104. The r3 cold re-measure reproduces the
+  pre-reset r2 local observation node-for-node (gate
+  9,276,678 / third 10,902,219) - cross-instances determinism
+  record for the reset-loss recovery.
+- 12:37:37Z KEY_DONE 822211 (cold re-measure of the
+  reset-lost r2 in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,981,757 4/4 result=2
+  (budget-exact); third A/B pair-identical 10,932,833 /
+  ttHits 5,399,669 clean; legal 111=111.
+- 12:45:15Z KEY_DONE 875564 (cold re-measure of the
+  reset-lost r2 in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,217,286 4/4 result=2
+  (budget-exact); third A/B pair-identical 7,367,930 /
+  ttHits 3,930,439 clean; legal 99=99.
+- 12:50:35Z KEY_DONE 901569: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,987,365 4/4 result=2
+  (budget-exact); third A/B pair-identical 11,795,427 /
+  ttHits 6,028,574 clean; legal 98=98.
+- 14/62 done, 14 LOSS(2), WIN 0; fixed audit 14/14 PASS
+  0 FAIL; runner r3 continues (898344 + 891333 in flight),
+  STOP_AT_WIN active.
