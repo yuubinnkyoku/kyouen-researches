@@ -140,3 +140,9 @@
   109=109. Non-dual. 12/62 done, 12 LOSS(2), WIN 0; fixed
   audit 12/12 PASS 0 FAIL; 659832 + 756619 in flight (runner
   r4, 1907z takeover lane).
+- 19:50:00Z KEY_DONE 659832 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,968,994 4/4 result=2; third A/B
+  pair-identical 7,030,451 / ttHits 3,614,217 clean; legal
+  107=107. Non-dual. 13/62 done, 13 LOSS(2), WIN 0; fixed
+  audit 13/13 PASS 0 FAIL; 756619 + 829032 in flight (runner
+  r4, 1907z takeover lane).
