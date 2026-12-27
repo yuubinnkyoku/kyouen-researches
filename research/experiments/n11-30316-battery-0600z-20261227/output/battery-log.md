@@ -73,3 +73,13 @@
   (adoption-pending; chain-owner adjudication). 554893
   (dual {16562, 30316}) 15M gate 4/4 INDET -> 30M battery
   escalation in flight.
+- 07:20:00Z 554893 KEY_DONE LOSS(2) @30M standard clean (gate
+  pp1-pp4 @15M budget-exact INDET, b1-b4 @30M node-exact
+  16,175,003 4/4 result=2, third A/B @30M pair-identical
+  18,970,155 / ttHits 9,554,185 / ttOv 14,775,851 clean
+  result=2 - gate/third verdict concordant, standard clean
+  record; legal 104=104 PASS). Dual-service {16562, 30316}:
+  LOSS, no witness for 16562 (already CLOSED 1445z WINs
+  546740/554782). In-flight wave complete: 3/62 measured
+  (2 WIN + 1 LOSS), 59 keys unmeasured - STOP_AT_WIN
+  terminal partial sweep, not a full-LOSS closure.
