@@ -1,0 +1,88 @@
+{
+ "fails": [
+  "V0ox s=25 X=[11,5,3,3,3] k=4 got=2 exp=1",
+  "V0ox s=25 X=[10,6,3,3,3] k=4 got=2 exp=1",
+  "V0ox s=25 X=[8,7,7,2,1] k=4 got=1 exp=0",
+  "V0ox s=25 X=[7,7,7,3,1] k=4 got=1 exp=2",
+  "V0ox s=25 X=[7,7,7,2,2] k=4 got=2 exp=0",
+  "V0ox s=25 X=[7,7,7,2,2] k=6 got=1 exp=2",
+  "V0ox s=25 X=[7,6,6,3,3] k=6 got=1 exp=2",
+  "V0ox s=25 X=[6,5,5,5,3,1] k=2 got=1 exp=2",
+  "V0ox s=25 X=[5,5,5,3,3,1,1,1,1] k=2 got=1 exp=2",
+  "V0ox s=25 X=[4,4,4,4,3,3,3] k=2 got=1 exp=2",
+  "V0ox s=25 X=[4,3,3,3,3,3,3,3] k=4 got=1 exp=2",
+  "V0ox s=25 X=[3,3,3,3,3,3,3,2,2] k=2 got=1 exp=2",
+  "V0ox s=26 X=[8,7,7,2,2] k=5 got=0 exp=1",
+  "V0ox s=26 X=[4,4,3,3,3,3,3,3] k=3 got=0 exp=2",
+  "V0ox s=26 X=[3,3,3,3,3,3,3,3,2] k=1 got=0 exp=2",
+  "V0ox s=26 X=[3,3,3,3,3,3,3,3,1,1] k=1 got=0 exp=2",
+  "V0ox s=26 X=[3,3,3,3,3,3,2,2,2,2] k=1 got=0 exp=2",
+  "V0od7 s=25 X=[3,3,3,3,3,3,3,2,2] k=3 got=0 exp=1"
+ ],
+ "x0": {
+  "x0": 1248
+ },
+ "v0a": {
+  "points": 47880,
+  "families": 1596
+ },
+ "v0x1": {
+  "points": 45816,
+  "families": 1909
+ },
+ "v0x2": {
+  "points": 54168,
+  "families": 2257
+ },
+ "v0x3": {
+  "points": 31500,
+  "families": 1575
+ },
+ "v0ox1": {
+  "points": 15664,
+  "families": 1958
+ },
+ "oos_probe_failures": 18,
+ "v0ox2": {
+  "points": 19488,
+  "families": 2436
+ },
+ "v0od7": {
+  "points": 15664,
+  "families": 1958
+ },
+ "v2": {
+  "v2": 8112
+ },
+ "v3": {
+  "v3": {
+   "steps": 8112,
+   "mismatches_claim": 0,
+   "mismatches_engine": 0
+  }
+ },
+ "v4": {
+  "v4": {
+   "steps": 8112,
+   "mismatches_claim": 0,
+   "mismatches_engine": 0
+  }
+ },
+ "v5": {
+  "v5": 2704
+ },
+ "v6": {
+  "v6": {
+   "T1-flip-base": 5638,
+   "T2-allones-no-defect": 19,
+   "T3-no-[m]-staircase": 9,
+   "T4-single-threshold-m-10": 5,
+   "T5-no-[m,1]-staircase": 12,
+   "T6-no-[3,1^r]-rule": 7,
+   "T7-no-r0-[a,3^j]-block": 1,
+   "T8-no-r4-[4^f,3^j,1^4]-rule": 2
+  }
+ },
+ "total_checks": 223884,
+ "bad": 0
+}
