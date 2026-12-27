@@ -107,3 +107,48 @@
   pair-identical 8,330,632 clean; legal 114=114. Non-dual.
   8/62 done, 8 LOSS(2), WIN 0; fixed audit 8/8 PASS 0 FAIL;
   937852 + 937851 in flight.
+- 19:16Z takeover (1907z lane): orphan takeover after ~4h45m
+  publish silence (last publish ck4 95c915e0 14:31Z, 8/62; runner
+  r3 dead with the 1245z session sandbox). Kit re-bridge 59/59
+  blob-sha1-exact, engine pins unchanged; k18cal TAKEOVER2
+  bracket PASS 19:14:05Z (gate pp1/pp2 node-exact 2,794,769
+  result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean;
+  solo-host wall 14s/10.5s); fixed audit 8/8 PASS 0 FAIL.
+  In-flight 937852 + 937851 resume-safe cold. Runner r4 next
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached).
+- 19:23:22Z KEY_DONE 937852 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,558,267 4/4 result=2; third A/B
+  pair-identical 7,891,134 / ttHits 4,116,049 clean; legal
+  115=115. Non-dual. Cold re-measure of the r3-death in-flight
+  key (no done marker at takeover); LOSS => no witness.
+- 19:26:30Z KEY_DONE 937851 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,454,825 4/4 result=2; third A/B
+  pair-identical 10,027,917 / ttHits 5,051,856 clean; legal
+  106=106. Non-dual. Cold re-measure of the r3-death in-flight
+  key; LOSS => no witness. 10/62 done, 10 LOSS(2), WIN 0;
+  fixed audit 10/10 PASS 0 FAIL; 387173 + 469808 in flight
+  (runner r4, 1907z takeover lane).
+- 19:35:36Z KEY_DONE 387173 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,738,629 4/4 result=2; third A/B
+  pair-identical 6,674,750 / ttHits 3,610,357 clean; legal
+  111=111. Non-dual. 11/62 done, 11 LOSS(2), WIN 0; fixed
+  audit 11/11 PASS 0 FAIL; 469808 + 659832 in flight (runner
+  r4, 1907z takeover lane).
+- 19:46:07Z KEY_DONE 469808 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,080,339 4/4 result=2; third A/B
+  pair-identical 9,529,417 / ttHits 4,910,285 clean; legal
+  109=109. Non-dual. 12/62 done, 12 LOSS(2), WIN 0; fixed
+  audit 12/12 PASS 0 FAIL; 659832 + 756619 in flight (runner
+  r4, 1907z takeover lane).
+- 19:50:00Z KEY_DONE 659832 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,968,994 4/4 result=2; third A/B
+  pair-identical 7,030,451 / ttHits 3,614,217 clean; legal
+  107=107. Non-dual. 13/62 done, 13 LOSS(2), WIN 0; fixed
+  audit 13/13 PASS 0 FAIL; 756619 + 829032 in flight (runner
+  r4, 1907z takeover lane).
+- 19:55:59Z KEY_DONE 756619 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,230,286 4/4 result=2; third A/B
+  pair-identical 4,899,943 / ttHits 2,665,184 clean; legal
+  104=104. Non-dual. 14/62 done, 14 LOSS(2), WIN 0; fixed
+  audit 14/14 PASS 0 FAIL; 829032 + 880502 in flight (runner
+  r4, 1907z takeover lane).

@@ -112,3 +112,28 @@ claim (1455z): class-34812 battery - u62-band viable_rank 208 =
   foreign publish on this battery triggers yield. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+Takeover addendum (1907z, 2026-12-27): orphan takeover of this
+battery - the 1455z lane's runner r2 died with its session
+sandbox after ck4 (16:50Z, 8/62); ~2h35m publish silence vs the
+~120 min orphan bar (12741/23766/20117/26781/29762/33069/30541/
+33779/32518 takeover precedents), pre-push re-check clean
+(commit search "34812" 0 hits since 16:51Z). Kit re-bridged
+60/60 git-blob-SHA-1-exact from main (15 kit files + 40
+per-key/k18cal raws + battery-log + runner logs), engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-34812 ab5e7c19), k18cal TAKEOVER
+bracket PASS 19:25:50Z (gate pp1/pp2 node-exact 2,794,769
+result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean;
+wall x3-6 vs solo disclosed - the 32518 runner r4 shares this
+2-core host, 4 node processes total within the ~4-parallel
+guideline, node counts deterministic), fixed audit 8/8 PASS
+0 FAIL. In-flight 555813 (30M-battery pattern, partial gate
+rows unpublished, no done marker) + 822618 resume-safe cold.
+Runner r3 relaunches on the same protocol (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) from 8/62 (8
+LOSS(2), WIN 0); measurement ownership moves to the 1907z
+sandbox lineage, foreign publish triggers yield per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.

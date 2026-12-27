@@ -76,3 +76,27 @@
   113=113. Non-dual. 8/62 done, 8 LOSS(2), WIN 0; fixed
   audit 8/8 PASS 0 FAIL; 555813 (BATTERY30M b3 done, b4 in
   flight) + 822618 in flight (runner r2).
+- 19:26Z takeover (1907z lane): orphan takeover after ~2h35m
+  publish silence (last publish ck4 b121667b 16:50Z, 8/62;
+  runner r2 dead with the 1455z session sandbox). Kit re-bridge
+  60/60 blob-sha1-exact, engine pins unchanged; k18cal TAKEOVER
+  bracket PASS 19:25:50Z (gate pp1/pp2 node-exact 2,794,769
+  result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792
+  clean; wall inflated by host sharing with the 32518 runner
+  r4, disclosed); fixed audit 8/8 PASS 0 FAIL. In-flight 555813
+  + 822618 resume-safe cold. Runner r3 next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached).
+- 19:39:58Z KEY_DONE 822618 (r3): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,619,172 4/4 result=2; third A/B
+  pair-identical 6,699,981 / ttHits 3,550,303 clean; legal
+  113=113. Non-dual. Cold re-measure of the r2-death in-flight
+  key (no done marker at takeover); LOSS => no witness.
+  9/62 done, 9 LOSS(2), WIN 0; fixed audit 9/9 PASS 0 FAIL;
+  555813 (30M battery, b-phase in progress) + 875788 in
+  flight (runner r3, 1907z takeover lane).
+- 19:54:17Z KEY_DONE 875788 (r3): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,049,927 4/4 result=2; third A/B
+  pair-identical 7,188,116 / ttHits 3,687,816 clean; legal
+  106=106. Non-dual. 10/62 done, 10 LOSS(2), WIN 0; fixed
+  audit 10/10 PASS 0 FAIL; 555813 (30M battery b-phase) +
+  925763 in flight (runner r3, 1907z takeover lane).

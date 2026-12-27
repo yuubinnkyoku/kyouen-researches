@@ -124,3 +124,25 @@ relaunches on the same protocol (maxpar 2, STOP_AT_WIN,
 budget 100000s, setsid detached) from 4/62 (4 LOSS(2), WIN 0)
 on 937729 + 937837 cold. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch.
+
+Takeover addendum (1907z, 2026-12-27): orphan takeover of this
+battery - the 1245z lineage's runner r3 died with its session
+sandbox after ck4 (14:31Z, 8/62); ~4h45m publish silence vs the
+~120 min orphan bar (12741/23766/20117/26781/29762/33069/30541/
+33779/34812 takeover precedents), pre-push re-check clean
+(commit search "32518" 0 hits since 14:32Z). Kit re-bridged 59/59
+git-blob-SHA-1-exact from main (16 kit files + 42 per-key and
+k18cal raws + battery-log + runner-r1/r2/r3 logs), engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal TAKEOVER2
+bracket PASS 19:14:05Z (gate pp1/pp2 node-exact 2,794,769
+result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean;
+solo-host wall 14s/10.5s), fixed audit 8/8 PASS 0 FAIL.
+In-flight 937852 + 937851 (launched by r3 after ck4, no done
+markers) resume-safe cold. Runner r4 relaunches on the same
+protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) from 8/62 (8 LOSS(2), WIN 0); measurement ownership
+moves to the 1907z sandbox lineage, foreign publish triggers
+yield per the first-claim precedent. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
