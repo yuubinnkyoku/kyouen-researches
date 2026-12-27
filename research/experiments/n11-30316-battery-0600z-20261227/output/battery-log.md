@@ -49,3 +49,27 @@
   (priority 3, dual {30316, 34545}) launched the same second
   the stop marker appeared (launch race, 512719/532516/566234
   precedent - in-flight completions, will be published).
+- 06:55-06:59Z env reset killed runner r1 mid-flight (554893
+  gate pp1, 896783 gate pp1-pp3 partial, both unpublished at
+  that point - zero published-evidence loss; 29762 recovery
+  precedent cddb3667, 26781 recovery precedent 4187e1c8).
+  Recovery bridge: all 23 published kit files re-fetched
+  byte-exact (git blob SHA-1 verified per file), engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce), scripts/input + scripts/output
+  symlinks recreated. k18cal RECOVERY PASS 07:00:37Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199 /
+  ttHits 1,825,665 / ttOv 66,792 clean).
+- 07:00-07:15Z in-flight wave re-measured to completion
+  (resume-safe skip-grep per-key files; both keys re-measured
+  from cold on the reset host, per-key raw files restarted
+  fresh): 896783 KEY_DONE WIN(1) @15M two-impl (gate pp1-pp4
+  node-exact 6,767,273 4/4 result=1, third A/B pair-identical
+  7,984,678 / ttHits 4,139,607 / ttOv 3,790,517 clean, legal
+  94=94 PASS) at 07:09:02Z - the battery's SECOND WIN child,
+  in-flight completion after STOP_FIRST_WIN (launch race
+  512719/532516/566234 precedent). Dual-service
+  {30316, 34545}: fresh WIN witness for class 34545
+  (adoption-pending; chain-owner adjudication). 554893
+  (dual {16562, 30316}) 15M gate 4/4 INDET -> 30M battery
+  escalation in flight.
