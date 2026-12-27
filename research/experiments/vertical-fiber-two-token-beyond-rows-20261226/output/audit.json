@@ -1,0 +1,66 @@
+{
+  "experiment": "vertical-fiber-two-token-beyond-rows-20261226",
+  "date": "2026-12-26",
+  "lane": "fast",
+  "claim": "K3503 addendum 5 (Theorem 7): fit-chain identity beyond rows d>=y+2 for all y>=1, z>=0, x>=y, R>=1, proved at descriptor level by zone analysis (4 generic tables zp x par(X=x+y) for d>=y+3 + 2 tables for d=y+2 + z=0; tail region and tail boundary row handled inside zones, independent of tail rule K3487). With Theorems 1-7 the identity is proved for ALL rows and ALL R>=1 for every y>=3.",
+  "universality": "descrBeyondGen: for all d>=f+2 the row value depends only on (zp, off, x=z+d); d enters only through x. Tail value (x+f) mod 2 unifies band top and tail visibility: x+f even -> band to x+f (tail value 0 = default); x+f odd -> band to x+f-1 plus tail off>=x+f+1 with value 1.",
+  "environment": "TS sandbox (deterministic), independent implementation from the hand proof; node port published but NOT run natively at publication time (lightweight env)",
+  "runs": [
+    {
+      "check": "descrBeyondGen vs real bodies (universality, all d>=f+2)",
+      "fRange": "0..16",
+      "dRange": "f+2..f+14",
+      "zRange": "0..60",
+      "rRange": "0..x+z+f+60",
+      "points": 1954745,
+      "bad": 0
+    },
+    {
+      "check": "beyond-row identity, descriptor level (A=band for d=y+2, else beyond; B=beyond(y-1); C=1^beyond(y) zp-flipped)",
+      "yRange": "1..25",
+      "dRange": "y+2..y+12",
+      "zSampling": "0,1,10,11,30,31,60,61,100,101 parity-adjusted per zp",
+      "offRange": "1-z .. x+y+60",
+      "points": 962500,
+      "bad": 0
+    },
+    {
+      "check": "beyond-row identity, end-to-end with real bodies",
+      "yRange": "1..12",
+      "dRange": "y+2..y+6",
+      "zRange": "0..40",
+      "rRange": "1..x+z+y+60",
+      "points": 287820,
+      "bad": 0
+    },
+    {
+      "check": "R'=0 lemma for descrBeyondGen",
+      "points": 462,
+      "bad": 0
+    },
+    {
+      "check": "preliminary (derivation stage): descrBeyondGen vs real bodies",
+      "fRange": "0..10",
+      "dRange": "f+2..f+10",
+      "zRange": "0..50",
+      "points": 641223,
+      "bad": 0
+    },
+    {
+      "check": "preliminary (derivation stage): beyond identity descriptor level",
+      "yRange": "1..15",
+      "dRange": "y+2..y+8",
+      "points": 154980,
+      "bad": 0
+    }
+  ],
+  "notes": [
+    "mex uses set semantics (mex{0,0,0}=1)",
+    "par() normalizes JS negative remainder",
+    "single-point coincidences govern key zones: zp=1 A single (off_A=2y) and C single (off=2y+1) coincide at off=2y+1; zp=0 B single (off=2y) and C single (off=2y) coincide",
+    "for d=y+2 only parity-consistent X parities occur (X=z+2y+2: zp=1 -> X odd, zp=0 -> X even), so only 2 of the 4 generic tables are needed",
+    "descrBeyond (addendum 4) is the d=f+2 special case of descrBeyondGen",
+    "remaining identity cases: y=1/y=2 ladder rows only (finite-confirmed end-to-end); K3502 completion piece",
+    "11x11 UNKNOWN, verdicts not consumed, adoption-pending"
+  ]
+}
