@@ -153,3 +153,14 @@
 - 14/62 done, 14 LOSS(2), WIN 0; fixed audit 14/14 PASS
   0 FAIL; runner r3 continues (898344 + 891333 in flight),
   STOP_AT_WIN active.
+- 12:55:47Z KEY_DONE 898344: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,421,666 4/4 result=2
+  (budget-exact); third A/B pair-identical 7,626,385 /
+  ttHits 3,923,860 clean; legal 112=112. Non-dual key.
+- 13:08:48Z KEY_DONE 891333: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,136,799 4/4 result=2
+  (budget-exact); third A/B pair-identical 9,708,861 /
+  ttHits 4,892,560 clean; legal 111=111. Non-dual key.
+- 16/62 done, 16 LOSS(2), WIN 0; fixed audit 16/16 PASS
+  0 FAIL; runner r3 continues (897764 + 901402 in flight),
+  STOP_AT_WIN active.
