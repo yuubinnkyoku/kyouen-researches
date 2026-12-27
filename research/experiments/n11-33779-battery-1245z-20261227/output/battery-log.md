@@ -70,3 +70,16 @@
   pair-identical 13,532,311 clean; legal 112=112. Non-dual
   (heaviest key so far). 8/62 done, 8 LOSS(2), WIN 0; fixed
   audit 8/8 PASS 0 FAIL; 429142 + 849486 in flight.
+- 13:29:50Z KEY_DONE 429142: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,166,309 4/4 result=2; third A/B
+  pair-identical 3,666,986 clean; legal 101=101. Non-dual.
+  Observation: node counts identical to 947012 (different
+  key 1152921513213558824:0 vs ...8793:0, different legal
+  101 vs 94) - coincidental tree-size equality, different
+  boards (audit PASS: legal match, 4/4 node-exact, third
+  pair-identical).
+- 13:34:33Z KEY_DONE 849486: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,254,888 4/4 result=2; third A/B
+  pair-identical 3,737,980 clean; legal 104=104. Non-dual.
+  10/62 done, 10 LOSS(2), WIN 0; fixed audit 10/10 PASS 0
+  FAIL; 948996 + 949533 in flight.
