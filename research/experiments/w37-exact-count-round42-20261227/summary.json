@@ -1,0 +1,18 @@
+{
+ "task": "task-203",
+ "status": "BOUNDED_NO_EXACT_TOTAL",
+ "exact_total": null,
+ "approx_estimate": null,
+ "known_explicit_models_verified": 37296,
+ "lower_bound_T": 37296,
+ "upper_bound_T": null,
+ "outside_known_orbit_witness": null,
+ "cnf_sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+ "nvars": 372,
+ "nclauses": 20712,
+ "custom_dpll_nocache_8s": {"nodes":317492,"leaves":0,"conflicts":179740,"forced":2152063,"comps":0,"maxDepth":30,"rate_nodes_per_s":39700},
+ "custom_dpll_cache_8s": {"nodes":283659,"leaves":0,"cacheHits":0,"cacheSize":123196,"comps":0,"maxDepth":30,"rate_nodes_per_s":35400},
+ "sharpsat_td": {"built": true, "probe_seconds": 15, "probe_completed": false, "probe_stdout_last": "PP: P 372 20712 0 0.5337588", "count_printed": null},
+ "pyapproxmc": {"installed": false, "failure": "MSVC CMake build failed after ~259s (sbva)"},
+ "notes": "Known 37296 masks all distinct, select 96 vars and satisfy every CNF clause; T>=37296. No exact T/completeness proof and no approximate interval within timebox."
+}

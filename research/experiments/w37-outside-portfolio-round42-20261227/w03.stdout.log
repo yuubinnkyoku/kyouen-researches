@@ -1,0 +1,6 @@
+[w03     1.74s] WORKER_START solver=Cadical300 proof=False config={"backbone": 1, "congruence": 1, "elim": 1, "elimrounds": 10, "factor": 1, "inprocessing": 1, "probe": 1, "probeeffort": 1, "proberounds": 10, "seed": 303, "subsume": 1, "sweep": 1, "sweepeffort": 1, "ternary": 1, "transred": 1, "vivify": 1} phases=inverse_y0 chunk_budget=300000
+[w03     4.83s] CONFIGURED config={"backbone": 1, "congruence": 1, "elim": 1, "elimrounds": 10, "factor": 1, "inprocessing": 1, "probe": 1, "probeeffort": 1, "proberounds": 10, "seed": 303, "subsume": 1, "sweep": 1, "sweepeffort": 1, "ternary": 1, "transred": 1, "vivify": 1}
+[w03     5.83s] LOADED clauses_loaded=58008 nof_clauses=58008 nvars=372 setup_s=1.008 cnf_sha256=c612d95ab858a14d5db508ec44d467b7f79686480c8d394cf64ee20896093afe
+[w03    11.76s] PHASES_SET phases=inverse_y0 n_positive=276 y0_agree=0
+[w03   279.57s] CHECKPOINT_UNKNOWN chunk_idx=1 chunk_wall_s=266.7749 total_solve_s=266.775 conflicts_total=300000 decisions_total=337133 restarts_total=1638 propagations_total=35307388 proof=False
+[w03   913.11s] CHECKPOINT_UNKNOWN chunk_idx=2 chunk_wall_s=633.5409 total_solve_s=900.317 conflicts_total=600003 decisions_total=716353 restarts_total=5034 propagations_total=83696492 proof=False

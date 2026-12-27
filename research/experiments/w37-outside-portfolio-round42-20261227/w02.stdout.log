@@ -1,0 +1,7 @@
+[w02     1.78s] WORKER_START solver=Cadical300 proof=False config={"chrono": 1, "chronoalways": 1, "lucky": 1, "otfs": 1, "restart": 1, "restartint": 1, "restartmargin": 5, "seed": 202, "shrink": 1, "shuffle": 1, "walk": 1, "warm": 1} phases=random chunk_budget=300000
+[w02     5.31s] CONFIGURED config={"chrono": 1, "chronoalways": 1, "lucky": 1, "otfs": 1, "restart": 1, "restartint": 1, "restartmargin": 5, "seed": 202, "shrink": 1, "shuffle": 1, "walk": 1, "warm": 1}
+[w02     6.47s] LOADED clauses_loaded=58008 nof_clauses=58008 nvars=372 setup_s=1.172 cnf_sha256=c612d95ab858a14d5db508ec44d467b7f79686480c8d394cf64ee20896093afe
+[w02    11.92s] PHASES_SET phases=random n_positive=101 y0_agree=227
+[w02   247.81s] CHECKPOINT_UNKNOWN chunk_idx=1 chunk_wall_s=234.8376 total_solve_s=234.838 conflicts_total=300001 decisions_total=348307 restarts_total=2684 propagations_total=16083477 proof=False
+[w02   705.13s] CHECKPOINT_UNKNOWN chunk_idx=2 chunk_wall_s=457.3172 total_solve_s=692.156 conflicts_total=600002 decisions_total=707752 restarts_total=6257 propagations_total=32132135 proof=False
+[w02  1284.85s] CHECKPOINT_UNKNOWN chunk_idx=3 chunk_wall_s=579.7208 total_solve_s=1271.877 conflicts_total=900002 decisions_total=1068272 restarts_total=9990 propagations_total=48005717 proof=False

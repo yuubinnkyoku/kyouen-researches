@@ -1,0 +1,27 @@
+{
+  "tag": "deepseek.retry1",
+  "model": "opencode/deepseek-v4.1-flash-free",
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "a2b9dcd20295c7b568ee76c152585feaf726c49731673d1abae2f96964a21c94",
+  "prompt_chars": 2109,
+  "command": "opencode run --standalone --auto -m \"opencode/deepseek-v4.1-flash-free\" --format json <prompt via stdin>",
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round42-ai\\work",
+  "timeout_sec": 180,
+  "timed_out": false,
+  "exit_code": 1,
+  "started": "2026-12-28T07:52:29.5689957+09:00",
+  "ended": "2026-12-28T07:52:37.7823365+09:00",
+  "wall_sec": 8.21,
+  "stdout_bytes": 894,
+  "stderr_bytes": 0,
+  "raw_lines": 2,
+  "text_events": 0,
+  "errors": [
+    "Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models."
+  ],
+  "answer_file": "deepseek.retry1.answer.md",
+  "answer_chars": 0,
+  "answer_words": 0,
+  "raw_stdout": "deepseek.retry1.raw.stdout.jsonl",
+  "raw_stderr": "deepseek.retry1.raw.stderr.txt"
+}

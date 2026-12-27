@@ -1,6 +1,6 @@
 ---
 id: K3583
-title: "Round41 DRAT a9全16,807 tuples: exact direct CNF x sum8,y sum1で全件UNSAT_VERIFIED・drat-trim VERIFIED exit0、RATcore0・0SAT/0fail/0missing。Integrity全16,807 bad0、fresh sample220/220、controls172checks。既存a10–a23と合わせ **normalized partial-spread a9–a23全15target252,105 tuplesが個別DRAT機械検証済み**（15target solve36,282.5224秒・conflicts234,745,404・raw24.949GiB→xz4.656GiB・drat119,001.80秒）"
+title: "Round41 DRAT a9全16,807 tuples: exact direct CNF x sum8,y sum1で全件UNSAT_VERIFIED・drat-trim VERIFIED exit0、RATcore0・0SAT/0fail/0missing。Integrity全16,807 bad0、fresh sample220/220、controls172checks。既存a10–a23と合わせ **normalized partial-spread a9–a23全15target252,105 tuplesが個別DRAT機械検証済み**（15target solve36,282.5224秒・conflicts234,745,404・raw24.949GiB→xz4.656GiB・drat119,001.80秒）（round42 K3587がtarget8全16,807もDRAT machine verification→十六target a8–a23計268,912 tuples closureへ拡張）"
 kind: verification
 status: verified
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,9 @@ relations:
 - type: depends_on
   target: K3484
   note: "Full independent C++ enumerator negatives partial a9–a23と別経路DRAT二系統。Target9直接CNF全16807 tuple machine-checked"
+- type: related
+  target: K3587
+  note: "Round42 target8全16807 DRAT VERIFIEDを追加、a8–a23十六target268,912 tuple closure。既存a9–a23は同内容で有効"
 artifacts:
 - path: research/experiments/w37-drat-a9-round41-20261227/README.md
   role: source

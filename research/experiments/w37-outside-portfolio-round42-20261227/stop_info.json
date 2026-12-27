@@ -1,0 +1,10 @@
+{
+ "stop_time": "2026-12-28T08:26:29.348+09:00",
+ "stop_epoch": 1798413989.348,
+ "wall_s": 1493.951,
+ "reason": "Lead urgent CPU stop for time-sensitive DRAT target8; all 17 still-running portfolio workers (w01-w17,w19) force-terminated via Stop-Process. w18 had already crashed at elapsed ~20.4s.",
+ "stop_method": "PowerShell Stop-Process -Force on PIDs parsed from our own events files; manager process also terminated, so manager_summary_raw.json was not written.",
+ "returncodes": {
+  "w18": 3221225477
+ }
+}

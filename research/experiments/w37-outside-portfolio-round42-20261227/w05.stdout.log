@@ -1,0 +1,12 @@
+[w05     2.81s] WORKER_START solver=Cadical195 proof=True config={"lucky": 1, "otfs": 1, "rephase": 1, "rephaseint": 1000, "restart": 1, "restartint": 1, "restartmargin": 5, "seed": 505, "shrink": 1, "walk": 1, "warm": 1} phases=y0 chunk_budget=200000
+[w05     6.17s] CONFIGURED config={"lucky": 1, "otfs": 1, "rephase": 1, "rephaseint": 1000, "restart": 1, "restartint": 1, "restartmargin": 5, "seed": 505, "shrink": 1, "walk": 1, "warm": 1}
+[w05     7.00s] LOADED clauses_loaded=58008 nof_clauses=58008 nvars=372 setup_s=0.843 cnf_sha256=c612d95ab858a14d5db508ec44d467b7f79686480c8d394cf64ee20896093afe
+[w05    10.41s] PHASES_SET phases=y0 n_positive=96 y0_agree=372
+[w05   115.81s] CHECKPOINT_UNKNOWN chunk_idx=1 chunk_wall_s=104.2734 total_solve_s=104.273 conflicts_total=200000 decisions_total=273740 restarts_total=7730 propagations_total=11612271 proof=True
+[w05   240.10s] CHECKPOINT_UNKNOWN chunk_idx=2 chunk_wall_s=124.2849 total_solve_s=228.559 conflicts_total=400004 decisions_total=551945 restarts_total=16145 propagations_total=23179003 proof=True
+[w05   404.21s] CHECKPOINT_UNKNOWN chunk_idx=3 chunk_wall_s=164.1182 total_solve_s=392.678 conflicts_total=600005 decisions_total=839480 restarts_total=25664 propagations_total=34760587 proof=True
+[w05   555.86s] CHECKPOINT_UNKNOWN chunk_idx=4 chunk_wall_s=151.6485 total_solve_s=544.327 conflicts_total=800006 decisions_total=1112067 restarts_total=33068 propagations_total=46333206 proof=True
+[w05   768.96s] CHECKPOINT_UNKNOWN chunk_idx=5 chunk_wall_s=213.0944 total_solve_s=757.421 conflicts_total=1000007 decisions_total=1402806 restarts_total=42846 propagations_total=58426498 proof=True
+[w05  1031.86s] CHECKPOINT_UNKNOWN chunk_idx=6 chunk_wall_s=262.901 total_solve_s=1020.322 conflicts_total=1200009 decisions_total=1690351 restarts_total=52310 propagations_total=70602782 proof=True
+[w05  1257.56s] CHECKPOINT_UNKNOWN chunk_idx=7 chunk_wall_s=225.7031 total_solve_s=1246.026 conflicts_total=1400009 decisions_total=1972380 restarts_total=61166 propagations_total=81513281 proof=True
+[w05  1460.91s] CHECKPOINT_UNKNOWN chunk_idx=8 chunk_wall_s=203.345 total_solve_s=1449.372 conflicts_total=1600012 decisions_total=2252479 restarts_total=69776 propagations_total=92281220 proof=True

@@ -1,0 +1,33 @@
+idx=7 k=4 mask=15 pairs='0,1,2,3' known=0 INFEASIBLE dt=18.52 branches=17878 conflicts=1118
+idx=10 k=4 mask=27 pairs='0,1,3,4' known=0 INFEASIBLE dt=28.03 branches=30489 conflicts=1359
+idx=6 k=3 mask=13 pairs='0,2,3' known=0 UNKNOWN dt=30.00 branches=18528 conflicts=1846
+idx=14 k=3 mask=67 pairs='0,1,6' known=0 UNKNOWN dt=30.02 branches=11246 conflicts=1935
+idx=9 k=4 mask=23 pairs='0,1,2,4' known=0 UNKNOWN dt=30.01 branches=22960 conflicts=1510
+idx=5 k=3 mask=7 pairs='0,1,2' known=0 UNKNOWN dt=30.01 branches=16373 conflicts=1849
+idx=8 k=3 mask=22 pairs='1,2,4' known=0 UNKNOWN dt=30.01 branches=23847 conflicts=1586
+idx=3 k=2 mask=5 pairs='0,2' known=0 UNKNOWN dt=30.01 branches=20704 conflicts=1387
+idx=15 k=3 mask=69 pairs='0,2,6' known=0 UNKNOWN dt=30.07 branches=19743 conflicts=1492
+idx=24 k=5 mask=87 pairs='0,1,2,4,6' known=0 INFEASIBLE dt=18.94 branches=15242 conflicts=922
+idx=22 k=5 mask=79 pairs='0,1,2,3,6' known=0 INFEASIBLE dt=25.99 branches=23658 conflicts=1388
+idx=17 k=4 mask=71 pairs='0,1,2,6' known=0 UNKNOWN dt=29.99 branches=23838 conflicts=1716
+idx=19 k=4 mask=75 pairs='0,1,3,6' known=0 UNKNOWN dt=30.00 branches=18961 conflicts=1424
+idx=20 k=4 mask=77 pairs='0,2,3,6' known=0 UNKNOWN dt=30.00 branches=13265 conflicts=2132
+idx=21 k=4 mask=78 pairs='1,2,3,6' known=0 UNKNOWN dt=30.01 branches=21675 conflicts=1844
+idx=23 k=4 mask=86 pairs='1,2,4,6' known=0 UNKNOWN dt=30.01 branches=25087 conflicts=1579
+idx=28 k=5 mask=107 pairs='0,1,3,5,6' known=0 INFEASIBLE dt=16.97 branches=14710 conflicts=926
+idx=27 k=4 mask=105 pairs='0,3,5,6' known=0 UNKNOWN dt=30.00 branches=26673 conflicts=1585
+idx=31 k=4 mask=195 pairs='0,1,6,7' known=0 UNKNOWN dt=30.01 branches=22385 conflicts=1513
+idx=32 k=4 mask=197 pairs='0,2,6,7' known=0 UNKNOWN dt=29.99 branches=14472 conflicts=1980
+idx=35 k=5 mask=205 pairs='0,2,3,6,7' known=0 INFEASIBLE dt=27.98 branches=25098 conflicts=1547
+idx=33 k=4 mask=198 pairs='1,2,6,7' known=0 UNKNOWN dt=30.00 branches=19740 conflicts=1746
+idx=34 k=5 mask=199 pairs='0,1,2,6,7' known=0 UNKNOWN dt=30.11 branches=26380 conflicts=1823
+idx=42 k=4 mask=323 pairs='0,1,6,8' known=0 UNKNOWN dt=30.01 branches=25472 conflicts=1596
+idx=43 k=4 mask=326 pairs='1,2,6,8' known=0 UNKNOWN dt=30.00 branches=24987 conflicts=1344
+idx=45 k=5 mask=331 pairs='0,1,3,6,8' known=0 INFEASIBLE dt=19.73 branches=18903 conflicts=833
+idx=46 k=5 mask=333 pairs='0,2,3,6,8' known=0 INFEASIBLE dt=17.38 branches=19249 conflicts=846
+idx=47 k=5 mask=334 pairs='1,2,3,6,8' known=0 INFEASIBLE dt=17.72 branches=15355 conflicts=1064
+SUMMARY Counter({'UNKNOWN': 19, 'INFEASIBLE': 9}) wall 122.2
+INFEASIBLE [(7, 4, 15, 18.52), (10, 4, 27, 28.03), (22, 5, 79, 25.99), (24, 5, 87, 18.94), (28, 5, 107, 16.97), (35, 5, 205, 27.98), (45, 5, 331, 19.73), (46, 5, 333, 17.38), (47, 5, 334, 17.72)]
+UNKNOWN [(3, 2, 5, 30.01), (5, 3, 7, 30.01), (6, 3, 13, 30.0), (8, 3, 22, 30.01), (9, 4, 23, 30.01), (14, 3, 67, 30.02), (15, 3, 69, 30.07), (17, 4, 71, 29.99), (19, 4, 75, 30.0), (20, 4, 77, 30.0), (21, 4, 78, 30.01), (23, 4, 86, 30.01), (27, 4, 105, 30.0), (31, 4, 195, 30.01), (32, 4, 197, 29.99), (33, 4, 198, 30.0), (34, 5, 199, 30.11), (42, 4, 323, 30.01), (43, 4, 326, 30.0)]
+OPTIMAL []
+FEASIBLE []

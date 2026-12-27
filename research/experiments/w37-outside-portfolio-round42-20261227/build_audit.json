@@ -1,0 +1,15 @@
+{
+ "status": "PASS",
+ "checks": [
+  "tracked residual.cnf SHA matches cnf_meta",
+  "37296 raw masks unique, label counts match census",
+  "286 canonical reps with weight hist 144:238,72:36,36:12 and stab hist 1:238,2:36,4:12",
+  "every raw mask has 100 lines, all 4 anchor lines, geometry loads exactly 2 at all 400 points, and maps bijectively to 96 residual vars",
+  "each block is exactly the negative of its 96 residual vars",
+  "sample of residual clauses satisfied by members including Y0",
+  "total 58008 clauses = 20712 residual + 37296 blocks"
+ ],
+ "full_cnf_sha256": "c612d95ab858a14d5db508ec44d467b7f79686480c8d394cf64ee20896093afe",
+ "full_cnf_bytes": 17496621,
+ "elapsed_s": 20.437
+}

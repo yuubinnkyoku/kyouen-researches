@@ -1,0 +1,52 @@
+{
+ "A_residual_only_y0_assumptions": {
+  "result": true,
+  "solve_s": 0.0034,
+  "y0_model_satisfies_all_residual": true,
+  "model_len": 372,
+  "stats": {
+   "restarts": 0,
+   "conflicts": 0,
+   "decisions": 0,
+   "propagations": 372
+  }
+ },
+ "B_full_with_y0_assumptions": {
+  "result": false,
+  "solve_s": 0.0042,
+  "stats": {
+   "restarts": 0,
+   "conflicts": 1,
+   "decisions": 0,
+   "propagations": 370
+  }
+ },
+ "C_residual_only_y0_phases": {
+  "result": true,
+  "solve_s": 0.0026,
+  "n_selected": 96,
+  "selected_is_y0": true,
+  "all_clauses_sat": true,
+  "stats": {
+   "restarts": 0,
+   "conflicts": 0,
+   "decisions": 47,
+   "propagations": 372
+  }
+ },
+ "D_full_minus_y0_block_y0_phases": {
+  "result": true,
+  "solve_s": 0.0025,
+  "n_selected": 96,
+  "model_is_y0": true,
+  "all_clauses_but_removed_sat": true,
+  "removed_block_satisfied_by_model": false,
+  "stats": {
+   "restarts": 0,
+   "conflicts": 0,
+   "decisions": 47,
+   "propagations": 372
+  }
+ },
+ "elapsed_s": 5.83
+}

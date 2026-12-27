@@ -1,0 +1,535 @@
+{
+ "round": 42,
+ "task": "task-200",
+ "target_a": 8,
+ "nn": 8,
+ "bounds": {
+  "x_sum_exact": 7,
+  "y_sum_exact": 0
+ },
+ "tuples_expected": 16807,
+ "tuples_verified": 16807,
+ "indices_min": 0,
+ "indices_max": 16806,
+ "distinct_indices": 16807,
+ "all_unsat_verified": true,
+ "failed_rows": 0,
+ "status_counts": {
+  "UNSAT_VERIFIED": 16807
+ },
+ "results_columns": [
+  "idx",
+  "crossers",
+  "c12_count",
+  "nv",
+  "base_nv",
+  "nclauses",
+  "base_clauses",
+  "status",
+  "conflicts",
+  "decisions",
+  "propagations",
+  "restarts",
+  "solve_s",
+  "proof_total_lines",
+  "proof_add_lines",
+  "proof_del_lines",
+  "proof_mode",
+  "proof_raw_bytes",
+  "proof_xz_bytes",
+  "proof_raw_sha256",
+  "proof_xz_sha256",
+  "cnf_sha256",
+  "drat_status",
+  "drat_exit",
+  "drat_time_s",
+  "drat_core_clauses",
+  "drat_clauses",
+  "drat_core_lemmas",
+  "drat_lemmas",
+  "drat_res_steps",
+  "drat_rat_core",
+  "drat_redundant_lits",
+  "worker_wall_s",
+  "proof_file"
+ ],
+ "results_sorted_sha256": "b45d9b9126f29f6c3ac064e83a150850ecb8ccee804be681ce901d4c0a4314ec",
+ "aggregate": {
+  "c12_count": {
+   "sum": 1679616.0,
+   "mean": 99.9355,
+   "median": 100.0,
+   "min": 96.0,
+   "max": 126.0,
+   "int_sum": 1679616
+  },
+  "nv": {
+   "sum": 69495861.0,
+   "mean": 4134.9355,
+   "median": 4135.0,
+   "min": 4131.0,
+   "max": 4161.0,
+   "int_sum": 69495861
+  },
+  "base_nv": {
+   "sum": 69495861.0,
+   "mean": 4134.9355,
+   "median": 4135.0,
+   "min": 4131.0,
+   "max": 4161.0,
+   "int_sum": 69495861
+  },
+  "nclauses": {
+   "sum": 554861575.0,
+   "mean": 33013.719,
+   "median": 33013.0,
+   "min": 32905.0,
+   "max": 33613.0,
+   "int_sum": 554861575
+  },
+  "base_clauses": {
+   "sum": 205193024.0,
+   "mean": 12208.7835,
+   "median": 12208.0,
+   "min": 12104.0,
+   "max": 12782.0,
+   "int_sum": 205193024
+  },
+  "conflicts": {
+   "sum": 16498.0,
+   "mean": 0.9816,
+   "median": 1.0,
+   "min": 0.0,
+   "max": 1.0,
+   "int_sum": 16498
+  },
+  "decisions": {
+   "sum": 0.0,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "int_sum": 0
+  },
+  "propagations": {
+   "sum": 27695727.0,
+   "mean": 1647.8686,
+   "median": 1634.0,
+   "min": 1018.0,
+   "max": 2471.0,
+   "int_sum": 27695727
+  },
+  "restarts": {
+   "sum": 0.0,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "int_sum": 0
+  },
+  "proof_total_lines": {
+   "sum": 43129191.0,
+   "mean": 2566.1445,
+   "median": 2344.0,
+   "min": 1223.0,
+   "max": 6689.0,
+   "int_sum": 43129191
+  },
+  "proof_add_lines": {
+   "sum": 32011011.0,
+   "mean": 1904.6237,
+   "median": 1862.0,
+   "min": 1137.0,
+   "max": 3368.0,
+   "int_sum": 32011011
+  },
+  "proof_del_lines": {
+   "sum": 11118180.0,
+   "mean": 661.5208,
+   "median": 506.0,
+   "min": 64.0,
+   "max": 3780.0,
+   "int_sum": 11118180
+  },
+  "proof_raw_bytes": {
+   "sum": 284763604.0,
+   "mean": 16943.1549,
+   "median": 15820.0,
+   "min": 8356.0,
+   "max": 41523.0,
+   "int_sum": 284763604
+  },
+  "proof_xz_bytes": {
+   "sum": 57573800.0,
+   "mean": 3425.5846,
+   "median": 3272.0,
+   "min": 1664.0,
+   "max": 7180.0,
+   "int_sum": 57573800
+  },
+  "drat_core_clauses": {
+   "sum": 419003.0,
+   "mean": 24.9303,
+   "median": 25.0,
+   "min": 19.0,
+   "max": 36.0,
+   "int_sum": 419003
+  },
+  "drat_clauses": {
+   "sum": 554861575.0,
+   "mean": 33013.719,
+   "median": 33013.0,
+   "min": 32905.0,
+   "max": 33613.0,
+   "int_sum": 554861575
+  },
+  "drat_core_lemmas": {
+   "sum": 16807.0,
+   "mean": 1.0,
+   "median": 1.0,
+   "min": 1.0,
+   "max": 1.0,
+   "int_sum": 16807
+  },
+  "drat_lemmas": {
+   "sum": 32027818.0,
+   "mean": 1905.6237,
+   "median": 1863.0,
+   "min": 1138.0,
+   "max": 3369.0,
+   "int_sum": 32027818
+  },
+  "drat_res_steps": {
+   "sum": 419003.0,
+   "mean": 24.9303,
+   "median": 25.0,
+   "min": 19.0,
+   "max": 36.0,
+   "int_sum": 419003
+  },
+  "drat_rat_core": {
+   "sum": 0.0,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "int_sum": 0
+  },
+  "drat_redundant_lits": {
+   "sum": 0.0,
+   "mean": 0.0,
+   "median": 0.0,
+   "min": 0.0,
+   "max": 0.0,
+   "int_sum": 0
+  },
+  "solve_s": {
+   "sum": 110.0241,
+   "mean": 0.0065,
+   "median": 0.003,
+   "min": 0.0015,
+   "max": 0.2912,
+   "int_sum": null
+  },
+  "drat_time_s": {
+   "sum": 11527.111,
+   "mean": 0.6859,
+   "median": 0.405,
+   "min": 0.187,
+   "max": 4.223,
+   "int_sum": null
+  },
+  "worker_wall_s": {
+   "sum": 30312.9661,
+   "mean": 1.8036,
+   "median": 0.9173,
+   "min": 0.464,
+   "max": 30.1971,
+   "int_sum": null
+  },
+  "c12_count_distribution": {
+   "96": 504,
+   "98": 2016,
+   "99": 3864,
+   "100": 5292,
+   "101": 3402,
+   "102": 672,
+   "103": 504,
+   "104": 504,
+   "111": 48,
+   "126": 1
+  },
+  "nv_distribution": {
+   "4131": 504,
+   "4133": 2016,
+   "4134": 3864,
+   "4135": 5292,
+   "4136": 3402,
+   "4137": 672,
+   "4138": 504,
+   "4139": 504,
+   "4146": 48,
+   "4161": 1
+  },
+  "proof_mode_counts": {
+   "deletion_free": 16807
+  },
+  "drat_status_counts": {
+   "VERIFIED": 16807
+  },
+  "drat_exit_counts": {
+   "0": 16807
+  },
+  "rat_core_positive_rows": 0,
+  "top_xz": [
+   [
+    8394,
+    7180,
+    1,
+    0.0031
+   ],
+   [
+    15118,
+    7156,
+    1,
+    0.003
+   ],
+   [
+    9742,
+    7152,
+    1,
+    0.0028
+   ],
+   [
+    2568,
+    6976,
+    1,
+    0.0043
+   ],
+   [
+    6008,
+    6928,
+    1,
+    0.0036
+   ],
+   [
+    632,
+    6924,
+    1,
+    0.0039
+   ],
+   [
+    11204,
+    6876,
+    1,
+    0.0036
+   ],
+   [
+    5732,
+    6832,
+    1,
+    0.0032
+   ],
+   [
+    15870,
+    6812,
+    1,
+    0.0028
+   ],
+   [
+    13133,
+    6792,
+    1,
+    0.0028
+   ]
+  ],
+  "top_solve_s": [
+   [
+    5374,
+    0.2912,
+    1,
+    3796
+   ],
+   [
+    3486,
+    0.29,
+    1,
+    3412
+   ],
+   [
+    3597,
+    0.2797,
+    1,
+    3068
+   ],
+   [
+    5237,
+    0.2756,
+    1,
+    3480
+   ],
+   [
+    5211,
+    0.2748,
+    1,
+    3892
+   ],
+   [
+    3479,
+    0.271,
+    1,
+    3436
+   ],
+   [
+    5244,
+    0.2627,
+    1,
+    3960
+   ],
+   [
+    3511,
+    0.2606,
+    1,
+    3064
+   ],
+   [
+    4502,
+    0.2564,
+    1,
+    3124
+   ],
+   [
+    5406,
+    0.2562,
+    1,
+    2380
+   ]
+  ],
+  "top_conflicts": [
+   [
+    0,
+    1,
+    0.0031,
+    2576
+   ],
+   [
+    1,
+    1,
+    0.003,
+    2776
+   ],
+   [
+    2,
+    1,
+    0.003,
+    3536
+   ],
+   [
+    3,
+    1,
+    0.0027,
+    2512
+   ],
+   [
+    4,
+    1,
+    0.0032,
+    3736
+   ],
+   [
+    5,
+    1,
+    0.0029,
+    3448
+   ],
+   [
+    6,
+    1,
+    0.0028,
+    4920
+   ],
+   [
+    7,
+    1,
+    0.0036,
+    3660
+   ],
+   [
+    8,
+    1,
+    0.0028,
+    2520
+   ],
+   [
+    9,
+    1,
+    0.0032,
+    2756
+   ]
+  ],
+  "top_drat_time_s": [
+   [
+    5241,
+    4.223,
+    5352
+   ],
+   [
+    5228,
+    3.606,
+    2764
+   ],
+   [
+    5230,
+    3.558,
+    3520
+   ],
+   [
+    5238,
+    3.452,
+    2980
+   ],
+   [
+    5261,
+    3.452,
+    2304
+   ],
+   [
+    5880,
+    3.448,
+    4072
+   ],
+   [
+    5255,
+    3.428,
+    3536
+   ],
+   [
+    5245,
+    3.423,
+    2904
+   ],
+   [
+    5948,
+    3.364,
+    3612
+   ],
+   [
+    5246,
+    3.347,
+    2428
+   ]
+  ],
+  "artifact_integrity": {
+   "checked": 16807,
+   "bad_count": 0,
+   "bad_first": [],
+   "all_xz_and_raw_sha_match": true,
+   "total_xz_bytes": 57573800,
+   "total_raw_bytes": 284763604,
+   "proof_files_count": 16807,
+   "expected_files": 16807,
+   "unexpected_files": []
+  }
+ },
+ "artifact_integrity_elapsed_s": 92.26
+}

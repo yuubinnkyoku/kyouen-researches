@@ -1,6 +1,6 @@
 ---
 id: K3584
-title: "Full-H lex-leader symmetry-breaking CNF for anchored-C4 completions：52,789vars（aux52,417）・230,380clauses。Known census37,296に対し**286 canonical reps全件が143 lex constraints全て充足、37,010 noncanonical全件が少なくとも1つ違反**（0すり抜け）、encoding truth tests5,620件0mismatch。All286 known H-orbits（37,296 raw）preblock後のoutside-known SATは14-worker多seed portfolioが~27.4分・18.5M reported conflictsで新model0・UNSAT0、lex-leader5 solversも各~1224秒0model0UNSAT、plain control281秒0。Bounded negative・outside非存在/completeness未証明"
+title: "Full-H lex-leader symmetry-breaking CNF for anchored-C4 completions：52,789vars（aux52,417）・230,380clauses。Known census37,296に対し**286 canonical reps全件が143 lex constraints全て充足、37,010 noncanonical全件が少なくとも1つ違反**（0すり抜け）、encoding truth tests5,620件0mismatch。All286 known H-orbits（37,296 raw）preblock後のoutside-known SATは14-worker多seed portfolioが~27.4分・18.5M reported conflictsで新model0・UNSAT0、lex-leader5 solversも各~1224秒0model0UNSAT、plain control281秒0。Bounded negative・outside非存在/completeness未証明。Round42 broader multi-family portfolio：13 families19workers（CaDiCaL/Glucose/Maple/MergeSat/Lingeling/Minisat/Kissat）08:01:35→08:26:29 1,493.951秒、52 UNKNOWN chunks・13.20M conflicts、Kissat404 access violation1crash、他は停止時UNKNOWN、SAToutside0/UNSAT0/proof0。Bounded negative継続"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -37,6 +37,12 @@ artifacts:
 - path: research/experiments/w37-orbit-symbreak-round41-20261227/lexcnf.py
   role: solver
   note: "Per-row prefix-equality compressed lex-leader encoding x <=lex h·x for143 nonidentity H rows"
+- path: research/experiments/w37-outside-portfolio-round42-20261227/REPORT.md
+  role: source
+  note: "Round42 broader multi-family outside-known portfolio:58,008-clause CNF audit/controls incl removed-Y0-block SAT,19 workers13 families,1,493.951s24.899min,52 UNKNOWN chunks13.2M conflicts,Kissat crash,0SAT/0UNSAT/0proof,honest stop"
+- path: research/experiments/w37-outside-portfolio-round42-20261227/summary.json
+  role: certificate
+  note: "Formula SHA c612d95a…,controls pass,totals0sat0unsat0proof,18unknown incl crash1,reported conflicts13,200,043 decisions16,437,021,wall1493.951s"
 - path: research/experiments/w37-orbit-portfolio-round41-20261227/REPORT.md
   role: source
   note: "14-worker seeded/phased incremental CaDiCaL195, each preloaded286 orbits37296 blocks;27.4min,167UNKNOWN chunks,0new models/UNSAT/alerts/anomalies; bounded negative"
@@ -95,6 +101,19 @@ evidence: |
   - Shared host oversubscribed（portfolio14＋lex5＋root1＋DRAT12等）affects wall
     only,not correctness。
   
+  **(3b) Round42 broader multi-family portfolio — bounded negative**
+  Full286-block58,008-clause formula SHA c612d95a…auditPASS、controls：fullから
+  Y0 block1つだけ除去でSAT returning exactY0。Round42 19 workers（18main＋
+  fallback w19）を起動、**13 families** CaDiCaL300/195/153/103,Glucose42/4,
+  MapleChrono/CM/Maplesat,MergeSat3,Lingeling,Minisat22,Kissat404。
+  08:01:35→08:26:29 actual wall**1,493.951秒（24.899分）**root urgent CPU stop。
+  w18 Kissat404は~20.36秒で0xC0000005 access violation crash。他17 runningは
+  停止時mid-solve/chunk unknown。10 chunked workers52 UNKNOWN chunks、reported
+  cumulative conflicts**13,200,043**・decisions16,437,021・restarts392,962、
+  completed-chunk wall12,552.039秒（in-flight/unbounded除外lower bound）。
+  Proof tracing w01/w05/w08/w19有効なるもproof出力0。**SAToutside0・UNSAT0・
+  DRAT proof0・alerts0・solutions0**。Bounded negativeでcompleteness未証明。
+
   **(4) Honest interpretation**
   全286 known completionsを明示blockしたにもかかわらず、いずれのSAT runも
   outside-known modelもUNSAT proofも返さず、期限kill/UNKNOWN。したがって

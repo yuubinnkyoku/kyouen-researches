@@ -1,0 +1,23 @@
+{
+ "attempt1": {
+  "pid": 33384,
+  "launched": "2026-12-28 07:52:59 JST",
+  "launch_method": "PowerShell Start-Process detached",
+  "verified_rows_committed": 984,
+  "interrupted_observed": "2026-12-28 07:54:37 JST",
+  "stderr_bytes": 0,
+  "run_summary_present": false,
+  "note": "Parent process vanished without traceback while pool generation 4 was running. Twelve orphan ProcessPoolExecutor workers created 07:54:26 were explicitly stopped; stale full/tmp was removed; proofs already written were retained and overwritten by the resumed run where necessary."
+ },
+ "attempt2": {
+  "launcher_pid": 8840,
+  "python_pid": 29864,
+  "launched": "2026-12-28 07:58:22 JST",
+  "launch_method": "Win32_Process.Create detached cmd.exe wrapper",
+  "mode": "run_all.py --resume",
+  "retained_verified_rows": 984,
+  "todo": 15823,
+  "workers": 12,
+  "chunk_size": 300
+ }
+}

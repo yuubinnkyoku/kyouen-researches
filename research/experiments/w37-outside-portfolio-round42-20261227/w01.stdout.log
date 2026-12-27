@@ -1,0 +1,6 @@
+[w01     1.67s] WORKER_START solver=Cadical300 proof=True config={"rephase": 1, "rephaseint": 1000, "restart": 1, "restartint": 2, "restartmargin": 10, "seed": 101, "walk": 1, "warm": 1} phases=y0 chunk_budget=300000
+[w01     4.01s] CONFIGURED config={"rephase": 1, "rephaseint": 1000, "restart": 1, "restartint": 2, "restartmargin": 10, "seed": 101, "walk": 1, "warm": 1}
+[w01     5.01s] LOADED clauses_loaded=58008 nof_clauses=58008 nvars=372 setup_s=1.012 cnf_sha256=c612d95ab858a14d5db508ec44d467b7f79686480c8d394cf64ee20896093afe
+[w01    10.46s] PHASES_SET phases=y0 n_positive=96 y0_agree=372
+[w01   410.12s] CHECKPOINT_UNKNOWN chunk_idx=1 chunk_wall_s=398.4254 total_solve_s=398.425 conflicts_total=300000 decisions_total=361878 restarts_total=4827 propagations_total=16164478 proof=True
+[w01  1260.66s] CHECKPOINT_UNKNOWN chunk_idx=2 chunk_wall_s=850.5422 total_solve_s=1248.968 conflicts_total=600000 decisions_total=739467 restarts_total=11591 propagations_total=32259754 proof=True

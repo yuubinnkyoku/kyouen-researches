@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K3584
   note: "Round41 full-H lex-leader CNF validation over this entire census:286 canonical reps pass all143 constraints,37010 noncanonical all violate. All286 orbits preblocked outside-known SAT portfolio/lex runs bounded no model/no UNSAT; completeness open"
+- type: related
+  target: K3585
+  note: "Round42 matching-pair decomposition of this census:12 pair-lines partial spread24 demand1 points, known completions occupy exactly8 H-orbits of112 pair-subset orbits with zero-mismatch structural count formula; excludes55 other orbit reps by CP-SAT INFEASIBLE,49UNKNOWN, completeness open"
 artifacts:
 - path: research/experiments/w37-known-anchor-census-round41-20261227/REPORT.md
   role: source
