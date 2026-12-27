@@ -69,3 +69,11 @@
   r4 at maxpar 1 and the 29762 takeover runner r7 at maxpar 1
   - 4 node processes on 2 cores, within the lane 4-parallel
   guideline; per-key wall time roughly doubles from here).
+- 14:35:22Z KEY_DONE 419424: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,111,290 4/4 result=2; third A/B
+  pair-identical 4,769,595 / ttHits 2,641,897 clean; legal
+  101=101. Non-dual. 7/62 done, 7 LOSS(2), WIN 0; fixed
+  audit 7/7 PASS 0 FAIL; 947460 (30M battery: gate pp1-pp4
+  INDET 0 @15M budget-exact 15,000,000 x4 -> BATTERY30M b1-b4
+  started, first 30M-battery key of this kit) + 852645 in
+  flight.
