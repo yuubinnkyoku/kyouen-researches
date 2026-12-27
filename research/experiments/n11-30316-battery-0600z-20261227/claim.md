@@ -82,3 +82,34 @@ claim (0600z): class-30316 battery - u62-band viable_rank 200 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Closure (0600z, 2026-12-27): STOP_AT_WIN terminal 3/62
+
+- 900125 WIN(1) @15M two-impl (dual-service {30316, 34297}
+  confirmed via children-u62.csv - fresh WIN witness for class
+  34297, adoption-pending), STOP_FIRST_WIN 06:51:05Z, 2nd key
+  measured, cold-start.
+- In-flight completions after the stop marker (launch race,
+  512719/532516/566234 precedent), bridged across an env reset
+  at 06:55-06:59Z (23 published files re-fetched byte-exact,
+  k18cal RECOVERY PASS 07:00:37Z, in-flight wave re-measured
+  cold): 896783 WIN(1) @15M two-impl (dual-service
+  {30316, 34545} - fresh WIN witness for class 34545,
+  adoption-pending) - the battery's SECOND WIN child;
+  554893 LOSS(2) @30M standard clean (dual-service
+  {16562, 30316} - no witness; 16562 already CLOSED 1445z).
+- Terminal state: 3/62 measured - 2 WIN(1) + 1 LOSS(2); 59
+  keys unmeasured (STOP_AT_WIN terminal partial sweep, not a
+  full-LOSS closure). ck1 eea80e37, ck2 5cdf2cc5, ck3 bc2ab633.
+- k18cal END PASS 07:22:17Z (3 brackets incl. RECOVERY; gate
+  2,794,769 node-exact, third 3,206,199 / ttHits 1,825,665 /
+  ttOv 66,792 clean). merge_raw 16 gate / 6 third rows,
+  build_verdict 3 rows, 0 flagged (all rows gate/third
+  verdict-concordant, all third pairs identical); fixed audit
+  3 done keys = 1 PASS + 2 known-limit FAILs (900125, 896783
+  WIN rows - manually verified two-impl WIN; 892850/145020
+  precedent). costchild-verdict-30316.csv (CRLF, 353B)
+  published.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

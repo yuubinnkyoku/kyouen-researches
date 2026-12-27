@@ -1,0 +1,32 @@
+P29762_RECOVERY_R3 0752z 2026-12-27
+- Discovery 0751Z: TWO parallel_slice runners alive after the
+  0735z re-bridge (pids 4769 + 4920, both started 07:42:49Z,
+  both stdout -> runner-r2.log; the second launch's >
+  redirection truncated the first's log lines, so runner-r2.log
+  shows only pid 4920's SLICE_START). Both launched measure_one
+  for 496101 + 887500 -> 4 workers, 2 per key, racing on the
+  same per-key files (gate/third/legal/slice + input CSVs).
+- Corruption observed (all pre-done-marker, nothing published):
+  gate-496101.txt pp1 rows x2 (both INDET, 15,000,000
+  node-identical), gate-887500.txt pp1-pp4 rows x2 (all LOSS(2)
+  5,349,565 node-identical), third-887500.txt created 0-byte,
+  slice-496101.log / slice-887500.log interleaved from both
+  workers. ck1-ck5 published evidence on main unaffected.
+- Action 07:52:1x-2xZ: killed both runner trees and workers
+  (parallel_slice 4769/4920; measure_one 4775/4777/4926/4928;
+  jsreplay children), verified zero survivors; deleted the
+  doubled partials (gate/legal/third/slice for 496101 and
+  887500 plus input/gate-*.csv); preserved the local
+  runner-r2.log as runner-r2-doublelaunch-evidence.log (the
+  main copy is unchanged).
+- Runner r3: single launch 07:52:39Z (pid 6300, budget 100000,
+  maxpar 2, STOP_AT_WIN, done-marker skip, setsid detached),
+  verified exactly ONE parallel_slice process alive; 496101 and
+  887500 restarted from scratch as clean cold re-measures
+  (887500 expected ~10 min; 496101 is a 30M battery key).
+- Lesson: verify runner uniqueness by counting parallel_slice
+  processes, not by reading the runner log (log truncation
+  hides double launches). The 0735z recovery r2 "runner r2
+  (pid 4920)" was in fact a double launch (4769 + 4920).
+- 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

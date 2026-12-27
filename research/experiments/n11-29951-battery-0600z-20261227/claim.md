@@ -74,6 +74,14 @@ claim (0600z): class-29951 battery - u62-band viable_rank 198 =
   result=2; third A/B and A30/B30 @30M pair-identical
   runlimit:cap INDET - third side unresolved at the 30M cap,
   60M third-only lane candidate, 323428/461012 precedent).
+  SUPP-60 ADDENDUM (07:26-07:31Z, 436506 precedent - the gate
+  had already resolved at 30M, so the 60M third completes a
+  two-impl record): third A60/B60 @60M pair-identical
+  result=2 (LOSS), nodes 36,745,733, ttHits 18,970,106, ttOv
+  32,551,429, clean - 886726 is now a TWO-IMPL LOSS(2); the
+  closure's single flagged row is resolved (build_verdict 0
+  gate==third mismatches; CSV republished with third_verdict=2
+  third_cap=60000000).
 - Terminal state: 3/62 measured - 1 WIN(1) + 2 LOSS(2); 59
   keys unmeasured (STOP_AT_WIN terminal partial sweep, not a
   full-LOSS closure). ck1 7a8549c6, ck2 e11ba450, ck3 1fd718c7.
