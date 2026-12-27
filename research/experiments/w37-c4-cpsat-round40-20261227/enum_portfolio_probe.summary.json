@@ -1,0 +1,47 @@
+{
+ "mode": "enum",
+ "tag": "portfolio_probe",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "num_candidates": 372,
+ "num_point_equalties": 396,
+ "total_constraint": true,
+ "hint": "y0",
+ "branch": "auto",
+ "workers": 1,
+ "seed": 19,
+ "time_limit": 15.0,
+ "presolve": "auto",
+ "search": "PORTFOLIO_SEARCH",
+ "status": "FEASIBLE",
+ "elapsed_solve_s": 15.006,
+ "wall_s": 15.278,
+ "emitted": 1,
+ "valid": 1,
+ "unique": 1,
+ "invalid": 0,
+ "iterations": null,
+ "expected_known": 37296,
+ "matches_expected": false,
+ "complete": false,
+ "exceeds_known": false,
+ "model_equals_y0": false,
+ "num_branches": 8463,
+ "num_conflicts": 633,
+ "rate_valid_per_s": 0.067,
+ "max_solutions": 5000,
+ "progress_tail": [
+  {
+   "n": 1,
+   "unique": 1,
+   "elapsed_s": 0.604,
+   "branches": 59,
+   "conflicts": 0
+  }
+ ],
+ "out": "enum_portfolio_probe.tsv"
+}

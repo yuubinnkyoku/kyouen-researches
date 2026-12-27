@@ -1,0 +1,5 @@
+START tag=ob_pre_y0 solver=cadical195 phases=y0 preblock_baseline=1 construct_s=0.055 cnf_sha=cf599b0d4d9824c3
+PREBLOCK baseline_orbits=87 raw_models=12132 clauses_added=12132 elapsed_s=6.126
+ORBIT idx=0 size=144 stab=1 raw_cumulative=12276 elapsed_s=11.103 solve_s=4.8986 rate_orbits=0.090/s rate_raw=1105.7/s conflicts=34123 decisions=38430 learned=None
+ORBIT idx=1 size=144 stab=1 raw_cumulative=12420 elapsed_s=19.958 solve_s=8.7929 rate_orbits=0.100/s rate_raw=622.3/s conflicts=81823 decisions=94359 learned=None
+END status=ORBIT_LIMIT new_orbits=2 preblocked_orbits=87 total_raw=12420 elapsed_s=19.960 rate_raw=622.3/s stats={'restarts': 806, 'conflicts': 81823, 'decisions': 94359, 'propagations': 4611520}

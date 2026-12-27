@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3566
   note: "H is stabilizer of induced cycle of lines, not full cover stabilizer. Baseline cover stabilizer intersections yield H-stabilizer orders1,2,4; known cover stabilizers order16/4 so nonfree plausible"
+- type: related
+  target: K3581
+  note: "Round40 K3581 orbit blocking using explicit H enumerates91 distinct H-orbits raw12708 known (baseline87+3 O6+1 O1), nonfree smaller orbits accounted. Exact exhaustive count still open"
 artifacts:
 - path: research/experiments/w37-c4-sym-round39-20261227/REPORT.md
   role: source

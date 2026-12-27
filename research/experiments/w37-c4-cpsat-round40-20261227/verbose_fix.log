@@ -1,0 +1,104 @@
+
+Starting CP-SAT solver v9.15.6755
+Parameters: random_seed: 1 max_time_in_seconds: 10 log_search_progress: true search_branching: FIXED_SEARCH cp_model_presolve: false enumerate_all_solutions: true num_search_workers: 1 symmetry_level: 0 log_to_stdout: true
+Forcing presolve to keep all feasible solution given that enumerate_all_solutions is true and that option is unset.
+
+Initial satisfaction model '': (model_fingerprint: 0x8f0f3cf34070225b)
+Search strategy: on 372 variables, CHOOSE_FIRST, SELECT_MAX_VALUE
+#Variables: 372 (180 primary variables)
+  - 372 Booleans in [0,1]
+#kLinearN: 397 (#terms: 3'348)
+
+Starting presolve at 0.01s
+The solution hint is complete and is feasible.
+
+Presolve summary:
+  - 0 affine relations were detected.
+
+Presolved satisfaction model '': (model_fingerprint: 0x8f0f3cf34070225b)
+Search strategy: on 372 variables, CHOOSE_FIRST, SELECT_MAX_VALUE
+#Variables: 372 (180 primary variables)
+  - 372 Booleans in [0,1]
+#kLinearN: 397 (#terms: 3'348)
+
+Preloading model.
+The solution hint is complete and is feasible.
+
+Starting search at 0.02s with 1 workers.
+1 full problem subsolver: [main]
+
+[Precedences] num_relations=0 num_clauses=24
+[Probing] deterministic_time: 0.00045763 (limit: 1) wall_time: 0.0039004 (372/372)
+[LinearRelaxationBeforeCliqueExpansion] #linear:397 #at_most_ones:0
+[FinalLinearRelaxation] #linear:397 #cut_generators:0
+Initial num_bool: 372
+
+Starting subsolver 'main' hint search at 0.12s
+#1       0.23s main [hint] (fixed_bools=0/372)
+SOL 1 308a10518848064462424220 elapsed 0.3248
+PROGRESS {"n": 1, "unique": 1, "elapsed_s": 0.325, "branches": 803, "conflicts": 0}
+Starting subsolver 'main' search at 0.24s
+
+Task timing           n [     min,      max]      avg      dev     time         n [     min,      max]      avg      dev    dtime
+      'main':         1 [   9.99s,    9.99s]    9.99s   0.00ns    9.99s         1 [   4.94s,    4.94s]    4.94s   0.00ns    4.94s
+
+Search stats    Bools  Conflicts  Branches  Restarts  BacktrackToRoot  Backtrack  BoolPropag  IntegerPropag
+       'main':    372        622     2'594         0            1'540      2'163       9'987         12'535
+
+SAT formula    Fixed  Equiv  Total  VarLeft  BinaryClauses  PermanentClauses  TemporaryClauses
+      'main':      0      0    372      372              0                25               533
+
+SAT stats    ClassicMinim  LitRemoved  LitRemovedBinary  LitLearned  LitForgotten  Subsumed
+    'main':           423       1'524             6'666      14'326             0        89
+
+Vivification    Clauses  Decisions  LitTrue  Subsumed  LitRemoved  DecisionReused  Conflicts
+       'main':       52        405        0         0           6               2          0
+
+Clause deletion    at_true  l_and_not(l)  to_binary  sub_conflict  sub_extra  sub_decisions  sub_eager  sub_vivify  sub_probing  sub_inpro  blocked  eliminated  forgotten  promoted  conflicts
+          'main':        0             0          0            84          0              0          5           0            0          0        0           0          0     1'223        622
+
+Lp stats    Component  Iterations  AddedCuts  OPTIMAL  DUAL_F.  DUAL_U.
+   'main':          1      68'554         30      599        0      619
+
+Lp dimension     Final dimension of first component
+       'main':  221 rows, 372 columns, 2027 entries
+
+Lp debug    CutPropag  CutEqPropag  Adjust  Overflow    Bad  BadScaling
+   'main':          0            0     619         0  4'724           0
+
+Lp pool    Constraints  Updates  Simplif  Merged  Shortened  Split  Strengthened  Cuts/Call
+  'main':          427        0        0       0          0      0             0      30/30
+
+Lp Cut          main
+        CG_FF:    12
+         CG_R:    12
+  ZERO_HALF_R:     6
+
+Solutions (1)    Num   Rank
+        'main':    1  [0,0]
+
+Solution repositories    Added  Queried  Synchro
+    'alternative_path':      0        0        0
+      'best_solutions':      1        0        1
+   'fj solution hints':      0        0        0
+
+LRAT_status: NA
+CpSolverResponse summary:
+status: FEASIBLE
+objective: NA
+best_bound: NA
+integers: 372
+booleans: 372
+conflicts: 622
+branches: 2594
+propagations: 9987
+integer_propagations: 12535
+restarts: 0
+lp_iterations: 68554
+walltime: 10.0124
+usertime: 10.0124
+deterministic_time: 4.94292
+gap_integral: 0
+solution_fingerprint: 0xf36f6f90591c86f3
+
+RESULT {"mode": "enum", "tag": "verbose_fix", "anchor": [0, 7, 329, 16], "num_candidates": 372, "num_point_equalties": 396, "total_constraint": true, "hint": "y0", "branch": "fixed", "workers": 1, "seed": 1, "time_limit": 10.0, "presolve": "off", "search": "FIXED_SEARCH", "status": "FEASIBLE", "elapsed_solve_s": 10.017, "wall_s": 10.102, "emitted": 1, "valid": 1, "unique": 1, "invalid": 0, "expected_known": 37296, "matches_expected": false, "complete": false, "exceeds_known": false, "model_equals_y0": false, "num_branches": 2594, "num_conflicts": 622, "rate_valid_per_s": 0.1, "max_solutions": 25, "progress_tail": [{"n": 1, "unique": 1, "elapsed_s": 0.325, "branches": 803, "conflicts": 0}], "out": "enum_verbose_fix.tsv"}

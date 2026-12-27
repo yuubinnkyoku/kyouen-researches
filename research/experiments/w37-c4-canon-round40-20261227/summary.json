@@ -1,0 +1,97 @@
+{
+  "task": "task-192",
+  "status": "bounded_incomplete_no_exact_total",
+  "baseline": {
+    "solutions": 118,
+    "valid": 118,
+    "emitted_orbit_sizes": {
+      "144": 113,
+      "72": 4,
+      "36": 1
+    },
+    "distinct_orbits": 87,
+    "orbit_multiplicity": {
+      "1": 63,
+      "3": 7,
+      "2": 17
+    },
+    "distinct_orbit_size_hist": {
+      "144": 82,
+      "72": 4,
+      "36": 1
+    },
+    "raw_union_size": 12132
+  },
+  "H_checks": {
+    "order": 144,
+    "closure": "exact (all 144x144 products in listed set)",
+    "inverse_closed": true,
+    "incidence_compatible": true,
+    "demand_preserving": true
+  },
+  "orbit_allsat": {
+    "method": "PySAT CaDiCaL195, exact residual CNF 372 vars/20712 clauses; phase hint baseline last mask; each model validated residual demands exactly; block complete H-orbit by <=144 full-assignment clauses",
+    "emitted_H_orbits": 3,
+    "emitted_raw_weight": 432,
+    "emitted": [
+      {
+        "idx": 0,
+        "hex": "31091180a842300c1a4096004191c090518080cc0544c24044909098180c84248284a4224281814190a40241004081010181",
+        "orbit_size": 144,
+        "stab": 1,
+        "valid": true,
+        "in_baseline_orbits": true,
+        "baseline_orbit_indices": [
+          117
+        ],
+        "overlapY0": 41,
+        "distinct_orbit_members": 144
+      },
+      {
+        "idx": 1,
+        "hex": "308855008842b0441a4042224192c090409280cc24068241429090a8101889248184a0134095050180a41240404081010481",
+        "orbit_size": 144,
+        "stab": 1,
+        "valid": true,
+        "in_baseline_orbits": false,
+        "baseline_orbit_indices": [],
+        "overlapY0": 39,
+        "distinct_orbit_members": 144
+      },
+      {
+        "idx": 2,
+        "hex": "311121806841300c1642824051116032109080e41444c048448290d0180c803482a42422409280c460a80840104100410181",
+        "orbit_size": 144,
+        "stab": 1,
+        "valid": true,
+        "in_baseline_orbits": true,
+        "baseline_orbit_indices": [
+          82
+        ],
+        "overlapY0": 41,
+        "distinct_orbit_members": 144
+      }
+    ],
+    "emitted_new_H_orbits_relative_to_baseline": 1,
+    "known_H_orbits_after_emission": 88,
+    "per_orbit_solve_seconds": [
+      0.0,
+      97.2445,
+      975.073
+    ],
+    "status": "stopped after third emitted orbit; solver did not return fourth model in >15 min, no UNSAT/completeness claim"
+  },
+  "limits": [
+    "No exhaustive count obtained.",
+    "37296 remains conditional six-orbit target only; neither confirmed nor exceeded.",
+    "orbit-blocking ALLSAT correctness is sound/complete as an algorithm, but plain phase-seeded CaDiCaL stalled after 3 orbits; not a decisive run.",
+    "No outside-six-orbit witness observed among 3 emitted orbits (1 new H-orbit relative to the 87 baseline H-orbits: emitted idx1), but PSp classification of that new H-orbit is not certified here."
+  ],
+  "files": {
+    "H_144x400": "copied tracked round39",
+    "Hcand_144x372": "copied tracked round39",
+    "base_out118": "copied tracked round38",
+    "anchor_stats": "copied tracked round38",
+    "enum_input": "copied tracked round38"
+  }
+}

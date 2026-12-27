@@ -1,0 +1,46 @@
+{
+ "mode": "enum",
+ "tag": "verbose_fix",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "num_candidates": 372,
+ "num_point_equalties": 396,
+ "total_constraint": true,
+ "hint": "y0",
+ "branch": "fixed",
+ "workers": 1,
+ "seed": 1,
+ "time_limit": 10.0,
+ "presolve": "off",
+ "search": "FIXED_SEARCH",
+ "status": "FEASIBLE",
+ "elapsed_solve_s": 10.017,
+ "wall_s": 10.102,
+ "emitted": 1,
+ "valid": 1,
+ "unique": 1,
+ "invalid": 0,
+ "expected_known": 37296,
+ "matches_expected": false,
+ "complete": false,
+ "exceeds_known": false,
+ "model_equals_y0": false,
+ "num_branches": 2594,
+ "num_conflicts": 622,
+ "rate_valid_per_s": 0.1,
+ "max_solutions": 25,
+ "progress_tail": [
+  {
+   "n": 1,
+   "unique": 1,
+   "elapsed_s": 0.325,
+   "branches": 803,
+   "conflicts": 0
+  }
+ ],
+ "out": "enum_verbose_fix.tsv"
+}

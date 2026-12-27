@@ -1,0 +1,46 @@
+{
+ "mode": "enum",
+ "tag": "probe100",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "num_candidates": 372,
+ "num_point_equalties": 396,
+ "total_constraint": true,
+ "hint": "y0",
+ "branch": "auto",
+ "workers": 1,
+ "seed": 1,
+ "time_limit": 30.0,
+ "presolve": "auto",
+ "search": "",
+ "status": "FEASIBLE",
+ "elapsed_solve_s": 30.01,
+ "wall_s": 30.159,
+ "emitted": 2,
+ "valid": 2,
+ "unique": 2,
+ "invalid": 0,
+ "expected_known": 37296,
+ "matches_expected": false,
+ "complete": false,
+ "exceeds_known": false,
+ "model_equals_y0": false,
+ "num_branches": 14079,
+ "num_conflicts": 1693,
+ "rate_valid_per_s": 0.067,
+ "max_solutions": 100,
+ "progress_tail": [
+  {
+   "n": 2,
+   "unique": 2,
+   "elapsed_s": 22.393,
+   "branches": 6882,
+   "conflicts": 1409
+  }
+ ],
+ "out": "enum_probe100.tsv"
+}

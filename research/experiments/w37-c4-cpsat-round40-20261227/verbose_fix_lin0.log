@@ -1,0 +1,83 @@
+
+Starting CP-SAT solver v9.15.6755
+Parameters: random_seed: 1 max_time_in_seconds: 25 log_search_progress: true search_branching: FIXED_SEARCH cp_model_presolve: false enumerate_all_solutions: true linearization_level: 0 num_search_workers: 1 cp_model_probing_level: 0 symmetry_level: 0 log_to_stdout: true
+Forcing presolve to keep all feasible solution given that enumerate_all_solutions is true and that option is unset.
+
+Initial satisfaction model '': (model_fingerprint: 0x8f0f3cf34070225b)
+Search strategy: on 372 variables, CHOOSE_FIRST, SELECT_MAX_VALUE
+#Variables: 372 (180 primary variables)
+  - 372 Booleans in [0,1]
+#kLinearN: 397 (#terms: 3'348)
+
+Starting presolve at 0.01s
+The solution hint is complete and is feasible.
+
+Presolve summary:
+  - 0 affine relations were detected.
+
+Presolved satisfaction model '': (model_fingerprint: 0x8f0f3cf34070225b)
+Search strategy: on 372 variables, CHOOSE_FIRST, SELECT_MAX_VALUE
+#Variables: 372 (180 primary variables)
+  - 372 Booleans in [0,1]
+#kLinearN: 397 (#terms: 3'348)
+
+Preloading model.
+The solution hint is complete and is feasible.
+
+Starting search at 0.03s with 1 workers.
+1 full problem subsolver: [main]
+
+[Precedences] num_relations=0 num_clauses=24
+Initial num_bool: 372
+
+Starting subsolver 'main' hint search at 0.04s
+#1       0.04s main [hint] (fixed_bools=0/372)
+SOL 1 308a10518848064462424220 elapsed 0.1594
+Starting subsolver 'main' search at 0.04s
+
+Task timing           n [     min,      max]      avg      dev     time         n [     min,      max]      avg      dev    dtime
+      'main':         1 [  24.97s,   24.97s]   24.97s   0.00ns   24.97s         1 [  16.54s,   16.54s]   16.54s   0.00ns   16.54s
+
+Search stats    Bools  Conflicts  Branches  Restarts  BacktrackToRoot  Backtrack  BoolPropag  IntegerPropag
+       'main':    372    187'204   199'092         0              796    187'632  13'829'609      1'306'452
+
+SAT formula    Fixed  Equiv  Total  VarLeft  BinaryClauses  PermanentClauses  TemporaryClauses
+      'main':      0      0    372      372              0               239            15'281
+
+SAT stats    ClassicMinim  LitRemoved  LitRemovedBinary  LitLearned  LitForgotten  Subsumed
+    'main':       134'519   1'617'539         1'380'977   5'531'526     4'741'282    19'350
+
+Vivification    Clauses  Decisions  LitTrue  Subsumed  LitRemoved  DecisionReused  Conflicts
+       'main':       52        403        0         0           6               2          0
+
+Clause deletion    at_true  l_and_not(l)  to_binary  sub_conflict  sub_extra  sub_decisions  sub_eager  sub_vivify  sub_probing  sub_inpro  blocked  eliminated  forgotten  promoted  conflicts
+          'main':        0             0          0        19'215        224            146        135           0            0          0        0           0    151'989   506'623    187'204
+
+Solutions (1)    Num   Rank
+        'main':    1  [0,0]
+
+Solution repositories    Added  Queried  Synchro
+    'alternative_path':      0        0        0
+      'best_solutions':      1        0        1
+   'fj solution hints':      0        0        0
+
+LRAT_status: NA
+CpSolverResponse summary:
+status: FEASIBLE
+objective: NA
+best_bound: NA
+integers: 372
+booleans: 372
+conflicts: 187204
+branches: 199092
+propagations: 13829609
+integer_propagations: 1306452
+restarts: 0
+lp_iterations: 0
+walltime: 25.0041
+usertime: 25.0041
+deterministic_time: 16.5367
+gap_integral: 0
+solution_fingerprint: 0xf36f6f90591c86f3
+
+RESULT {"mode": "enum", "tag": "fix_lin0_probe", "anchor": [0, 7, 329, 16], "num_candidates": 372, "num_point_equalties": 396, "total_constraint": true, "hint": "y0", "branch": "fixed", "workers": 1, "seed": 1, "time_limit": 25.0, "presolve": "off", "search": "FIXED_SEARCH", "status": "FEASIBLE", "elapsed_solve_s": 25.016, "wall_s": 25.123, "emitted": 1, "valid": 1, "unique": 1, "invalid": 0, "expected_known": 37296, "matches_expected": false, "complete": false, "exceeds_known": false, "model_equals_y0": false, "num_branches": 199092, "num_conflicts": 187204, "rate_valid_per_s": 0.04, "max_solutions": 100000, "progress_tail": [], "out": "enum_fix_lin0_probe.tsv"}

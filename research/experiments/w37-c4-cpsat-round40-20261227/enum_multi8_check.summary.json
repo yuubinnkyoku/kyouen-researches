@@ -1,0 +1,82 @@
+{
+ "mode": "enum",
+ "tag": "multi8_check",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "num_candidates": 372,
+ "num_point_equalties": 396,
+ "total_constraint": true,
+ "hint": "y0",
+ "branch": "auto",
+ "workers": 8,
+ "seed": 1,
+ "time_limit": 5.0,
+ "presolve": "auto",
+ "search": "",
+ "status": "FEASIBLE",
+ "elapsed_solve_s": 5.064,
+ "wall_s": 5.153,
+ "emitted": 6,
+ "valid": 6,
+ "unique": 1,
+ "invalid": 0,
+ "iterations": null,
+ "expected_known": 37296,
+ "matches_expected": false,
+ "complete": false,
+ "exceeds_known": false,
+ "model_equals_y0": false,
+ "num_branches": 0,
+ "num_conflicts": 0,
+ "rate_valid_per_s": 1.185,
+ "max_solutions": 20,
+ "progress_tail": [
+  {
+   "n": 1,
+   "unique": 1,
+   "elapsed_s": 0.31,
+   "branches": 803,
+   "conflicts": 0
+  },
+  {
+   "n": 2,
+   "unique": 1,
+   "elapsed_s": 0.319,
+   "branches": 803,
+   "conflicts": 0
+  },
+  {
+   "n": 3,
+   "unique": 1,
+   "elapsed_s": 0.498,
+   "branches": 803,
+   "conflicts": 0
+  },
+  {
+   "n": 4,
+   "unique": 1,
+   "elapsed_s": 0.499,
+   "branches": 803,
+   "conflicts": 0
+  },
+  {
+   "n": 5,
+   "unique": 1,
+   "elapsed_s": 0.51,
+   "branches": 803,
+   "conflicts": 0
+  },
+  {
+   "n": 6,
+   "unique": 1,
+   "elapsed_s": 0.783,
+   "branches": 803,
+   "conflicts": 0
+  }
+ ],
+ "out": "enum_multi8_check.tsv"
+}

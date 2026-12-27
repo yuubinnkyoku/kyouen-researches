@@ -1,0 +1,198 @@
+{
+ "task": "task-191 Round40 pure residual exact-cover CNF + incremental CDCL all-solutions",
+ "status": "BOUNDED_PARTIAL_STOPPED_AT_DEADLINE",
+ "completed": false,
+ "unsat_proven": false,
+ "outside_orbit_witness": null,
+ "generated_at": "2026-12-28T06:36:55",
+ "formula": {
+  "nvars": 372,
+  "nclauses": 20712,
+  "clause_kinds": {
+   "d1_amo_pair": 504,
+   "d1_alo": 24,
+   "d2_amo_triple": 17376,
+   "d2_alo2_omit": 2808
+  },
+  "cnf_sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+  "matches_round39_sha": true,
+  "y0_satisfies_all_clauses": true,
+  "no_c4free_clauses": true,
+  "no_symmetry_breaking_in_cnf": true
+ },
+ "symmetry": {
+  "H": "tracked Stab_PSp(4,7)(anchor C4), order 144",
+  "Hcand_file": "research/experiments/w37-c4-sym-round39-20261227/Hcand_144x372.u16",
+  "Hcand_sha256": "7007e12d717fcbf9b80de487be440e0069190315c07ae8f18076a45b8012fb02",
+  "base_out_sha256": "fb87e936b6454bc4bb9be371f1f0e6a309582591f6572da6d102af39a156e277"
+ },
+ "baseline_preblocked": {
+  "source": "tracked round38 base_out.tsv (118 validated models)",
+  "distinct_H_orbits": 87,
+  "raw_models_in_union": 12132,
+  "orbit_size_hist": {
+   "144": 82,
+   "72": 4,
+   "36": 1
+  },
+  "all_12132_orbit_members_geometry_validated": true
+ },
+ "main_run": {
+  "tag": "run_cad195_y0_pre",
+  "solver": "cadical195 (PySAT 1.9.dev27)",
+  "phases": "Y0 assignment hint",
+  "preblock_baseline": true,
+  "process_start": "2026-12-28 06:09:03 JST",
+  "stopped": "~2026-12-28 06:35:15 JST by deadline (SIGKILL)",
+  "checkpoint_elapsed_s": 33.32052683830261,
+  "checkpoint_status": "RUNNING",
+  "process_cpu_s_at_063437": 1227.56,
+  "new_orbits_found": 3,
+  "new_raw_models": 432,
+  "solve_s_each": [
+   5.058322906494141,
+   8.699338912963867,
+   13.156745433807373
+  ],
+  "sum_new_solve_s": 26.91440725326538,
+  "stalled_call": {
+   "orbit_index_attempted": 3,
+   "models_found": 0,
+   "wall_s_after_last_model_to_stop_approx": 1538.6794731616974,
+   "note": "solver never returned from solve() for orbit3; no conflict count readable mid-call"
+  },
+  "new_orbits": [
+   {
+    "orbit_idx": 0,
+    "orbit_size": 144,
+    "stab_order": 1,
+    "solve_s": 5.058322906494141,
+    "elapsed_s_at_completion": 11.316476583480835,
+    "raw_cumulative": 12276,
+    "overlap_y0_raw": 66,
+    "full_mask_hex": "301882412861240642424300f0240430198220c6203180292422808a291180a4821111231094108154184410104210011081",
+    "spwalk": {
+     "label": "O6",
+     "hit_step": 9802,
+     "max_steps": 3000000
+    }
+   },
+   {
+    "orbit_idx": 1,
+    "orbit_size": 144,
+    "stab_order": 1,
+    "solve_s": 8.699338912963867,
+    "elapsed_s_at_completion": 20.0994234085083,
+    "raw_cumulative": 12420,
+    "overlap_y0_raw": 54,
+    "full_mask_hex": "148031490450940262124128b00128185282250222a0a0483440488c1580a411015130243052006524056011004204012081",
+    "spwalk": {
+     "label": "O6",
+     "hit_step": 22692,
+     "max_steps": 3000000
+    }
+   },
+   {
+    "orbit_idx": 2,
+    "orbit_size": 144,
+    "stab_order": 1,
+    "solve_s": 13.156745433807373,
+    "elapsed_s_at_completion": 33.318493366241455,
+    "raw_cumulative": 12564,
+    "overlap_y0_raw": 54,
+    "full_mask_hex": "0a860182829106484208a3085085211053014c0601454018c443008c07418424820885308944808451052480204024011081",
+    "spwalk": {
+     "label": "O6",
+     "hit_step": 18436,
+     "max_steps": 3000000
+    }
+   }
+  ]
+ },
+ "counts": {
+  "distinct_H_orbits_accounted": 90,
+  "raw_models_accounted": 12564,
+  "target_if_all_known_six": 37296,
+  "fraction_of_target": 0.33687258687258687,
+  "remaining_raw_to_target": 24732,
+  "min_additional_H_orbits_to_target_if_all_size144": 172,
+  "exceeds_target": false
+ },
+ "rates": {
+  "at_checkpoint_33_32s_including_preblock_validation": {
+   "new_orbits_per_s": 0.09003459082620026,
+   "new_raw_per_s": 12.964981078972837,
+   "accounted_raw_per_s": 377.0648663801267
+  },
+  "new_orbit_solve_only": {
+   "raw_per_s": 16.05088293176465,
+   "orbits_per_s": 0.11146446480392118
+  },
+  "over_full_1572s_wall": {
+   "new_orbits_per_s": 0.0019083969465648854,
+   "new_raw_per_s": 0.2748091603053435,
+   "accounted_raw_per_s": 7.99236641221374
+  }
+ },
+ "classification": {
+  "classifier": "tracked classify_walk.c compiled g++ -O3 -march=native -fopenmp; transvections.bin tracked w37-cegar-asym-round19; targets10080_labeled tracked round37",
+  "command": "classify_walk.exe transvections.bin targets10080_labeled.txt new_reps_so_far.hex 3000000 20261228 8 classify_new_so_far.tsv",
+  "new_rep_labels": [
+   "O6",
+   "O6",
+   "O6"
+  ],
+  "new_rep_hit_steps": [
+   9802,
+   22692,
+   18436
+  ],
+  "misses": 0,
+  "outside_known_six": 0,
+  "baseline_labels_note": "tracked round38 REPORT: 118/118 baseline completions positively hit known O1..O6 targets (0 miss); their full H-orbits lie in the same PSp orbits."
+ },
+ "external_c4_canon_rep_classification": {
+  "source": "lead-provided hex from c4-canon-round40; tracked classify_walk same parameters (3,000,000 steps, seed20261228, 8 threads), output classify_canon_rep.tsv",
+  "mask_hex": "308855008842b0441a4042224192c090409280cc24068241429090a8101889248184a0134095050180a41240404081010481",
+  "label": "O1",
+  "hit_step": 3306,
+  "max_steps": 3000000,
+  "miss": false,
+  "popcount": 100,
+  "overlap_y0": 39,
+  "distinct_from_our_3_reps": true,
+  "disjoint_h_orbit_from_ours": true,
+  "note": "Lead reports c4-canon-round40 found this as its only new rep relative to baseline87 (its other two were baseline 117 and 82)."
+ },
+ "combined_with_c4_canon": {
+  "baseline_h_orbits": 87,
+  "our_new_h_orbits": 3,
+  "c4_canon_new_h_orbits": 1,
+  "distinct_h_orbits_accounted": 91,
+  "raw_models_accounted_if_all_new_size144": 12708,
+  "note": "Counts combined across workers; only raw total below 37296, still no UNSAT/completeness claim."
+ },
+ "negative_probes": [
+  "Plain incremental block-one-model (enum_solver.py), hard timeout 25s: Cadical195 none=0 models/timeout; Cadical195 y0=1 model(Y0) then timeout; Glucose42 none=0; Glucose42 y0=1 then timeout. No second raw model reached.",
+  "Orbit-blocking without baseline preblock (ob_nopre_y0): orbit0 Y0 size144 at0.112s; orbit1 size144 solve_s28.059 elapsed28.246s; hard-killed35s before orbit2. raw288.",
+  "Four other solvers with same baseline preblock+y0 phases, 90s hard timeout each: cadical300, glucose42, maplechrono, mergesat3 all 0 new models (PREBLOCK only).",
+  "CaDiCaL195 conflict-budget limited solves after baseline preblock (test_limited.py): 20 tries x10,000 conflicts=~200,009 cumulative conflicts in35s, random phases reset every budget, 0 models."
+ ],
+ "artifacts": {
+  "residual.cnf": {
+   "sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+   "bytes": 381906
+  },
+  "run_cad195_y0_pre_orbits.tsv": {
+   "sha256": "bcbe0952e1fed0cf3fb2622c7ae861229c2679510662f0972707b792adf6d464",
+   "rows": 3
+  },
+  "run_cad195_y0_pre_result.json": {
+   "sha256": "263697d88656dc1530bb0bddeb2b93adddf5cc1a2d978d687ac0da5da79a2845",
+   "note": "checkpoint after orbit2; status RUNNING because process was killed mid-solve3"
+  },
+  "classify_new_so_far.tsv": {
+   "sha256": "9862f602e8976a44acec40df2698750d029d732e9e6980e9804d9ea3d12f1b57"
+  }
+ }
+}

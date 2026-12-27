@@ -1,0 +1,46 @@
+{
+ "mode": "enum",
+ "tag": "fixrev_auto",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "num_candidates": 372,
+ "num_point_equalties": 396,
+ "total_constraint": true,
+ "hint": "y0",
+ "branch": "fixed_rev",
+ "workers": 1,
+ "seed": 1,
+ "time_limit": 25.0,
+ "presolve": "auto",
+ "search": "FIXED_SEARCH",
+ "status": "FEASIBLE",
+ "elapsed_solve_s": 25.01,
+ "wall_s": 25.09,
+ "emitted": 1,
+ "valid": 1,
+ "unique": 1,
+ "invalid": 0,
+ "expected_known": 37296,
+ "matches_expected": false,
+ "complete": false,
+ "exceeds_known": false,
+ "model_equals_y0": false,
+ "num_branches": 3924,
+ "num_conflicts": 1929,
+ "rate_valid_per_s": 0.04,
+ "max_solutions": 25,
+ "progress_tail": [
+  {
+   "n": 1,
+   "unique": 1,
+   "elapsed_s": 0.478,
+   "branches": 803,
+   "conflicts": 0
+  }
+ ],
+ "out": "enum_fixrev_auto.tsv"
+}

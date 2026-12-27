@@ -1,0 +1,54 @@
+{
+ "mode": "enum",
+ "tag": "long_auto_lin_nohint",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "num_candidates": 372,
+ "num_point_equalties": 396,
+ "total_constraint": true,
+ "hint": "none",
+ "branch": "auto",
+ "workers": 1,
+ "seed": 2,
+ "time_limit": 150.0,
+ "presolve": "auto",
+ "search": "",
+ "status": "FEASIBLE",
+ "elapsed_solve_s": 150.009,
+ "wall_s": 150.095,
+ "emitted": 2,
+ "valid": 2,
+ "unique": 2,
+ "invalid": 0,
+ "iterations": null,
+ "expected_known": 37296,
+ "matches_expected": false,
+ "complete": false,
+ "exceeds_known": false,
+ "model_equals_y0": false,
+ "num_branches": 51207,
+ "num_conflicts": 9188,
+ "rate_valid_per_s": 0.013,
+ "max_solutions": 5000,
+ "progress_tail": [
+  {
+   "n": 1,
+   "unique": 1,
+   "elapsed_s": 128.366,
+   "branches": 31181,
+   "conflicts": 8477
+  },
+  {
+   "n": 2,
+   "unique": 2,
+   "elapsed_s": 141.904,
+   "branches": 42768,
+   "conflicts": 8902
+  }
+ ],
+ "out": "enum_long_auto_lin_nohint.tsv"
+}

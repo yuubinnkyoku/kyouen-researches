@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3578
   note: "Round39 decisive: anchored C5 C4-free exact CNF UNSAT13solvers+DRAT verified+independent12/12 UNSAT→no C4-free2cover. Every2cover contains inducedC4, C5 anchor unnecessary; classification reduces solely to fixed C4 anchor enumeration target37296"
+- type: related
+  target: K3581
+  note: "Round40 K3581 H-orbit-blocking ALLSAT partial: baseline87 H-orbits raw12132 + c4sat3 new O6 + c4canon1 new O1 =91 distinct H-orbits raw12708=34.073% of conditional37296 all known. UNSAT/exact total not reached; remaining24588 raw"
 artifacts:
 - path: research/experiments/w37-cycle-anchor-round37-20261227/REPORT.md
   role: source

@@ -1,0 +1,5 @@
+START tag=run_cad195_y0_pre solver=cadical195 phases=y0 preblock_baseline=1 construct_s=0.078 cnf_sha=cf599b0d4d9824c3
+PREBLOCK baseline_orbits=87 raw_models=12132 clauses_added=12132 elapsed_s=6.199
+ORBIT idx=0 size=144 stab=1 raw_cumulative=12276 elapsed_s=11.318 solve_s=5.0583 rate_orbits=0.088/s rate_raw=1084.6/s conflicts=34123 decisions=38430 learned=None
+ORBIT idx=1 size=144 stab=1 raw_cumulative=12420 elapsed_s=20.099 solve_s=8.6993 rate_orbits=0.100/s rate_raw=617.9/s conflicts=81823 decisions=94359 learned=None
+ORBIT idx=2 size=144 stab=1 raw_cumulative=12564 elapsed_s=33.318 solve_s=13.1567 rate_orbits=0.090/s rate_raw=377.1/s conflicts=153235 decisions=178565 learned=None

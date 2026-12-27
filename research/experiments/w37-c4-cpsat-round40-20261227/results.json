@@ -1,0 +1,63 @@
+{
+ "audit_time_local": "2026-12-28T06:37:24+0900",
+ "included_single_worker_runs": 22,
+ "all_single_worker_emitted_rows_valid": true,
+ "invalid_rows": [],
+ "total_valid_emissions": 44,
+ "unique_valid_models": 24,
+ "y0_present": true,
+ "y0_emissions": 20,
+ "non_y0_unique": 23,
+ "expected_known": 37296,
+ "completion_observed": false,
+ "any_exceeds_expected": false,
+ "sum_single_worker_solve_s": 970.417,
+ "fleet_duration_approx_each_s": 850.0,
+ "fleet_total_compute_approx_s": 6800.0,
+ "fleet_valid_emissions": 20,
+ "fleet_unique_models": [
+  17,
+  17
+ ],
+ "completed_runs_unique_models": [
+  7,
+  6
+ ],
+ "completed_runs_unique_rate_per_s": 0.00721,
+ "completed_runs_non_y0_unique_rate_per_s": 0.00618,
+ "combined_single_worker_compute_approx_s": 7770.417,
+ "aggregate_unique_rate_per_s_including_fleet_approx": 0.00309,
+ "aggregate_non_y0_rate_per_s_including_fleet_approx": 0.00296,
+ "fleet_approx_unique_rate_new_per_s": 0.0025,
+ "multiworker_control": {
+  "file": "enum_multi8_check.tsv",
+  "rows": 6,
+  "unique": 1,
+  "all_rows_valid": true,
+  "sample": [
+   {
+    "index": 1,
+    "elapsed_s": 0.310062,
+    "valid": true,
+    "reason": "ok",
+    "hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181"
+   },
+   {
+    "index": 2,
+    "elapsed_s": 0.31863,
+    "valid": true,
+    "reason": "ok",
+    "hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181"
+   }
+  ],
+  "verdict": "unsound for counting: repeated identical model, status FEASIBLE with zero reported branches"
+ },
+ "conclusion": "bounded partial only; no OPTIMAL/free completion; exact count not obtained; all 44 single-worker emissions valid; 24 distinct valid models",
+ "fixed_y0_control": {
+  "status": "OPTIMAL",
+  "elapsed_s": 0.013,
+  "equals_y0": true
+ },
+ "report": "REPORT.md",
+ "union_models": "union_models.tsv"
+}
