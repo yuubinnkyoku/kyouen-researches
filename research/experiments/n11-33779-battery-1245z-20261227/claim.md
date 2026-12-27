@@ -131,3 +131,19 @@ STOP_AT_WIN, budget 100000s, setsid detached) continues from
 foreign publish triggers yield per the first-claim precedent.
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch.
+
+Recovery addendum (1800z, 2026-12-27, ~19:02Z reset): env reset
+(6th documented wave, same class as the ~18:25Z wave that killed
+the 1730z lane's 26781 runner r8) wiped this sandbox's work tree
+and killed runner r3 mid-flight (788893-era in-flight 340493 was
+reset-lost mid-measurement, resume-safe cold - re-measured from
+scratch by r4). Zero published-evidence loss (ck8 7732cadf,
+17/62). Kit re-bridged 104/104 git-blob-exact from main, engine
+pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce), k18cal RECOVERY2 bracket PASS 19:41:11Z
+(gate pp1/pp2 node-exact 2,794,769 result=2; third 3,206,199 /
+ttHits 1,825,665 / ttOv 66,792 clean), fixed audit 17/17 PASS 0
+FAIL. Runner r4 (maxpar 1, STOP_AT_WIN, budget 100000s, setsid
+detached) relaunched 19:11:24Z on 340493 cold. 11x11 empty board
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch.

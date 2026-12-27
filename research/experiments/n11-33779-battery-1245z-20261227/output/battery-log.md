@@ -153,3 +153,30 @@
   clean; legal 107=107. Non-dual key.
 - 17/62 done, 17 LOSS(2), WIN 0; fixed audit 17/17 PASS 0 FAIL;
   runner r3 continues (340493 in flight), STOP_AT_WIN active.
+- ~19:02Z env reset (6th documented wave) killed runner r3 and
+  wiped the work tree mid-flight (340493 in measurement,
+  resume-safe cold). Zero published-evidence loss (ck8
+  7732cadf, 17/62). Recovery: kit re-bridged 104/104
+  git-blob-exact, engine pins unchanged, k18cal RECOVERY2
+  bracket PASS 19:41:11Z (gate 2,794,769 node-exact pp1/pp2,
+  third 3,206,199/1,825,665/66,792 clean); fixed audit 17/17
+  PASS 0 FAIL; runner r4 relaunch 19:11:24Z (maxpar 1,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 340493
+  cold.
+- 19:22:23Z KEY_DONE 340493 (cold re-measure of the
+  reset-lost r3 in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,083,870 4/4 result=2
+  (budget-exact); third A/B pair-identical 5,973,157 / ttHits
+  3,225,190 / ttOv 1,804,922 clean; legal 102=102. Non-dual
+  key.
+- 18/62 done, 18 LOSS(2), WIN 0; fixed audit 18/18 PASS 0
+  FAIL; runner r4 continues (788893 in flight), STOP_AT_WIN
+  active.
+- 19:36:55Z KEY_DONE 788893 (cold re-measure of the r2-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 6,388,217 4/4 result=2 (budget-exact); third A/B
+  pair-identical 7,527,984 / ttHits 3,992,124 / ttOv 3,334,602
+  clean; legal 106=106. Non-dual key.
+- 19/62 done, 19 LOSS(2), WIN 0; fixed audit 19/19 PASS 0
+  FAIL; runner r4 continues (935096 in flight), STOP_AT_WIN
+  active.
