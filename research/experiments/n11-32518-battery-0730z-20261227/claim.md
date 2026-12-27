@@ -172,3 +172,18 @@ measurement ownership moves to the 2220z sandbox lineage,
 foreign publish triggers yield per the first-claim precedent.
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch.
+
+Recovery addendum 4 (2220z, 2026-12-27, ~23:25Z reset): env reset
+(9th documented wave, same event that killed the co-hosted 33779
+runner r6) wiped this sandbox's work tree and killed runner r6
+mid-flight (in-flight 854840 + 933648, resume-safe cold - no done
+markers published). Zero published-evidence loss (ck13 d2030023,
+23/62). Kit re-bridged 137/137 git-blob-exact from main, engine
+pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal RECOVERY4
+bracket PASS 23:40:31Z (gate pp1/pp2 node-exact 2,794,769
+result=2; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+clean), fixed audit 23/23 PASS 0 FAIL. Runner r7 (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
+854840 + 933648 cold. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch.
