@@ -38,3 +38,30 @@ claim (1845z): class-23766 battery - u62-band viable_rank 189 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover (0215z, 2026-12-27): orphan takeover of the stalled r1 battery
+
+- Orphan evidence: last battery publish = ck11 5d00ddb7 at 22:11:00Z
+  (keys "39/62" per message; main raw dir holds 38 complete 5-file key
+  sets = 192 raw files). No commit on the battery path since 22:11:30Z
+  (list_commits path-filter 0 hits at the pre-stake re-check 02:2xZ),
+  silence 4h+ vs the ~6-10 min/ck r1 cadence, far beyond the ~120 min
+  orphan bar (12741 takeover #10/#11 precedent).
+- r1 log ends at P23766_LAUNCH 743509 22:09:15Z (41 launches, 2
+  in-flight at env death: 745048, 743509 - resume-safe cold re-measure).
+  760128 (launched 21:15:51Z) has no published raws: crashed-or-lost
+  locally on the r1 host; cold re-measure here. Published ground truth
+  = 38 done keys, 24 remaining.
+- Bridge: kit 13/13 sha256-exact vs MANIFEST-sha256 (engine pins
+  845856175d... / 08ea958ff59c... unchanged); all 192 published raw
+  files re-fetched and git blob sha1 verified 192/192 byte-exact.
+- k18cal START PASS 02:26:09Z (3rd bracket): gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 / quads 95,670 clean (pins exact).
+- Fixed audit at takeover: done-keys=38 PASS=38 FAIL=0 (audit_23766.py
+  re-parse of the published raws; all 38 LOSS(2), 0 WIN rows).
+- 23766 measurement ownership moves to this host (0215z lineage, same
+  long-term lane); parallel instances should not duplicate; a foreign
+  publish on this kit triggers yield per the first-claim precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
