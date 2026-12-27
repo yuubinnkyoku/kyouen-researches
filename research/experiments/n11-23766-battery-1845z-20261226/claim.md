@@ -65,3 +65,21 @@ claim (1845z): class-23766 battery - u62-band viable_rank 189 =
   publish on this kit triggers yield per the first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Recovery (0215z, 2026-12-27 ~03:15Z env reset): r2 death, re-bridge, runner r3
+
+- Env reset ~03:15Z killed runner r2 (54/62 published at ck18 23c8c341
+  03:14Z). Lost: in-flight 644829 + 550806 (resume-safe cold
+  re-measure; the 474374 precedent). No unpublished done markers were
+  pending at the reset.
+- Re-bridge: kit 13/13 sha256-exact vs MANIFEST-sha256 (engine pins
+  unchanged); 54 published done markers + k18cal raws re-fetched.
+- k18cal START PASS 03:19:08Z (4th bracket): gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+  clean (pins exact).
+- Runner r3 launched 03:19:11Z (STOP_AT_WIN=1, maxpar 2, budget
+  100000s), first keys 644829 + 550806 (cold re-measures).
+- Remaining at recovery: 8 keys (644829 550806 183308 461271 377662
+  65415 283790 178894). 54 done, all LOSS(2), WIN 0 so far.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
