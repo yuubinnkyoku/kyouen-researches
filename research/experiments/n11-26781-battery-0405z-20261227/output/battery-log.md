@@ -149,3 +149,14 @@
   12,247,840 / ttHits 6,133,673 / ttOv 8,053,536 clean, legal
   112). Fixed audit 20/20 PASS (audit-ck10-0405z.log). Runner r2
   continues: 793961 + 791709 in flight (20/62 done, WIN 0).
+
+- 08:10-08:31Z TAKEOVER (0805z long-term lane): the 0405z lineage
+  orphaned (last commit ck10 05:57:28Z, runner r2 dead with the
+  session sandbox, 2h13m > 120 min orphan bar; in-flight 793961 +
+  791709 partials lost, resume-safe cold re-measurement). Kit
+  re-bridged from main 127/127 blob-sha1 exact, engine pins
+  unchanged, k18cal START takeover bracket PASS 08:31:31Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean), fixed audit 20/20 PASS 0 FAIL
+  (audit-takeover-0805z.log). Runner r3 launched on the remaining
+  42 keys, head = 793961 + 791709 cold (20/62 done, WIN 0).

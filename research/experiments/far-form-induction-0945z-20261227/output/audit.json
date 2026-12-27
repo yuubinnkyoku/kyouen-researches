@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "kit": "far-form-induction-0945z-20261227",
+  "generated": "2026-12-27T09:45Z"
+ },
+ "F": {
+  "pts": 74981,
+  "bad": 0,
+  "tags": {},
+  "fams": 1208,
+  "range": "s=4..18 complete (non-all-ones: i..vi; all has-1: vii,viii)"
+ },
+ "FS": {
+  "pts": 170744,
+  "bad": 0,
+  "tags": {},
+  "fams": 2290,
+  "range": "s=19..22 spots (R window s..s+24)"
+ },
+ "R": {
+  "pts": 111633,
+  "bad": 0,
+  "tags": {},
+  "range": "s=4..16 complete, cap=min(2s+n-2, s+14)"
+ },
+ "C0": {
+  "pts": 3648,
+  "bad": 0
+ },
+ "R15": {
+  "pts": 1206,
+  "bad": 0,
+  "tags": {}
+ },
+ "R17": {
+  "pts": 13736,
+  "bad": 0,
+  "tags": {},
+  "range": "s=5..15 odd complete, u in [s+2, cap]"
+ },
+ "R18": {
+  "pts": 455,
+  "bad": 0,
+  "tags": {}
+ },
+ "BASE": {
+  "pts": 90,
+  "bad": 0,
+  "tags": {},
+  "range": "s=3 layer + PE(4)/BE(4) base child values"
+ },
+ "X": {
+  "pts": 713,
+  "bad": 0
+ },
+ "TAMPER": {
+  "T1": {
+   "claim": "s even sigma==1 (tampered)",
+   "pts": 954,
+   "matches": 0,
+   "violations": 954
+  },
+  "T2": {
+   "claim": "s odd sigma==0 (tampered)",
+   "pts": 608,
+   "matches": 0,
+   "violations": 608
+  },
+  "T3": {
+   "claim": "s even tau==1 (tampered)",
+   "pts": 1060,
+   "matches": 0,
+   "violations": 1060
+  },
+  "T4": {
+   "claim": "s odd tau==0 (tampered)",
+   "pts": 684,
+   "matches": 0,
+   "violations": 684
+  },
+  "T5": {
+   "claim": "rho(s+1)==2 (tampered)",
+   "pts": 157,
+   "matches": 0,
+   "violations": 157
+  },
+  "T6": {
+   "claim": "uniform formula mex{0,...} (tampered)",
+   "pts": 848,
+   "matches": 0,
+   "violations": 848
+  },
+  "T7": {
+   "claim": "rho(s+1) A-child==0 (tampered)",
+   "pts": 113,
+   "matches": 0,
+   "violations": 113
+  },
+  "T8": {
+   "claim": "sigma==0 for ALL has-1 incl all-ones (overgeneralized)",
+   "pts": 999,
+   "matches": 994,
+   "violations": 5,
+   "violators": {
+    "1,1,1,1": 1,
+    "1,1,1,1,1,1": 1,
+    "1,1,1,1,1,1,1,1": 1,
+    "1,1,1,1,1,1,1,1,1,1": 1,
+    "1,1,1,1,1,1,1,1,1,1,1,1": 1
+   }
+  }
+ },
+ "FAIL": false
+}

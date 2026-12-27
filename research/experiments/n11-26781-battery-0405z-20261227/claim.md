@@ -67,3 +67,27 @@ claim (0405z): class-26781 battery - u62-band viable_rank 194 =
   first-claim precedent.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover (0805z long-term lane, 2026-12-27)
+
+Orphan takeover of the stalled 0405z battery per the
+12741/23766/20117 takeover precedents: last battery-path commit
+ck10 9b58d095 05:57:28Z, 2h13m+ silence vs the ~120 min orphan bar
+at the 08:10Z pre-takeover re-check (search_commits "26781" since
+05:57Z: 0 battery commits; the 0405z session sandbox is gone and
+runner r2 died with it; in-flight 793961 + 791709 partials lost
+with no done markers -> resume-safe cold re-measurement, 474374
+precedent). Published ground truth at takeover: 20/62 done, 20
+LOSS(2), WIN 0. Bridge kit 127/127 git blob sha1-exact vs fresh
+listings (engine pins unchanged: jsreplay 845856175d... /
+third_impl 08ea958ff59c... / k18.csv ece228430fce...; MANIFEST
+16/17 OK, expected drift only on battery-log.md and the two
+raw-k18cal files that take new bracket rows). k18cal START
+takeover bracket PASS 08:31:31Z (gate pp1/pp2 node-exact
+2,794,769 result=2, third 3,206,199 / ttHits 1,825,665 / ttOv
+66,792 clean - identical to both 0405z brackets). Fixed audit
+20/20 PASS 0 FAIL on the re-bridged raws
+(audit-takeover-0805z.log). Measurement ownership moves to the
+0805z sandbox lineage; a foreign publish on this kit triggers
+yield per the first-claim precedent. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch.
