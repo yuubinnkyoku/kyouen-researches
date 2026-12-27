@@ -54,8 +54,18 @@ claim (0600z): class-29951 battery - u62-band viable_rank 198 =
 
 ## Closure (0600z, 2026-12-27): STOP_AT_WIN terminal 3/62
 
-- 892850 WIN(1) @15M two-impl (dual-service identity pending
-  the worklist lookup; partners 30599/33511 per the queue row),
+- 892850 WIN(1) @15M two-impl (dual-service identity CONFIRMED
+  post-closure via children-u62.csv, the 0900z measure-order-
+  validation kit input, git blob 102d34da47e23eb3fdfb9a5799f713
+  9e14914aef fetched byte-exact; worklist consistency re-verified
+  against the 26226 claim precedent 561426/{16957,26226} and
+  820235/{26226,26881}, and against this queue row's
+  dual_service_keys 2: exactly 2 rows serve 29951):
+  892850 serves {29951, 30599} - the WIN(1) row is a fresh WIN
+  witness for class 30599 (adoption-pending; chain-owner
+  adjudication; 30599 citation-closable via 892850 per the 2045z
+  consume-the-registry recommendation); 886726 serves
+  {29951, 33511} - LOSS(2), no witness for 33511.
   STOP_FIRST_WIN 06:10:12Z, 1st key measured, cold-start.
 - In-flight completions after the stop marker: 385319 LOSS(2)
   @15M standard clean (launch race, 512719/532516/566234

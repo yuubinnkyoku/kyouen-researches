@@ -51,9 +51,17 @@ claim (0600z): class-30316 battery - u62-band viable_rank 200 =
   34297/34545 (commit search 0 hits at the pre-stake re-check),
   so all 3 dual keys are cold-starts here and a WIN on any of
   them would be a fresh WIN witness for the partner class.
-  Specific dual key identities pending the worklist
-  serves_classes lookup (children-u62.csv convention, 26226
-  claim precedent).
+  Dual key identities CONFIRMED at stake via children-u62.csv
+  (the 0900z measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef fetched byte-exact;
+  worklist consistency re-verified against the 26226 claim
+  precedent 561426/{16957,26226} and 820235/{26226,26881}, and
+  against this queue row's dual_service_keys 3: exactly 3 rows
+  serve 30316): 554893 serves {16562, 30316} (keyset priority
+  1), 900125 serves {30316, 34297} (priority 2), 896783 serves
+  {30316, 34545} (priority 3) - the first three keys of this
+  keyset, so the runner's first wave measures 554893 and
+  900125.
 - Kit: sed 29951 -> 30316 from the published 29951 kit state
   (stake c9c3dcd9; 0 natural 30316 tokens in the 29951
   originals, inverse roundtrip 6/6 byte-exact, engine pins

@@ -54,3 +54,17 @@
   INDET-at-30M, manually verified above). k18cal END PASS
   06:41:40Z (2 brackets; gate 2,794,769 node-exact, third
   3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean).
+- 06:5xZ dual-service identity addendum: children-u62.csv
+  (0900z measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef, fetched byte-exact)
+  lookup confirms 892850 serves {29951, 30599} and 886726
+  serves {29951, 33511}. Worklist consistency re-verified
+  against the 26226 claim precedent (561426/{16957,26226},
+  820235/{26226,26881}) and this queue row's dual_service_keys
+  2 (exactly 2 rows serve 29951). Consequence: the closure's
+  WIN child 892850 is a fresh WIN witness for class 30599
+  (adoption-pending; 30599 citation-closable via 892850 per
+  the 2045z consume-the-registry recommendation); 886726 LOSS
+  gives no witness for 33511. 11x11 UNKNOWN; verdicts NOT
+  consumed; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

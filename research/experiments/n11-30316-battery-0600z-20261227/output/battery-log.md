@@ -26,3 +26,14 @@
 - 06:46:47Z k18cal START PASS (gate pp1/pp2 node-exact
   2,794,769 result=2 both passes; third 3,206,199 / ttHits
   1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 06:5xZ dual-service identity confirmation (pre-first-harvest):
+  children-u62.csv lookup (0900z measure-order-validation kit
+  input, git blob 102d34da47e23eb3fdfb9a5799f7139e14914aef,
+  fetched byte-exact) confirms the 3 dual keys: 554893 serves
+  {16562, 30316} (priority 1), 900125 serves {30316, 34297}
+  (priority 2), 896783 serves {30316, 34545} (priority 3) -
+  the first three keys of this keyset; the runner's first
+  wave (554893, 900125) is in flight. A WIN on 554893 would be
+  a second witness for already-CLOSED 16562; a WIN on 900125
+  or 896783 would be a fresh WIN witness for 34297 or 34545
+  (adoption-pending; chain-owner adjudication).
