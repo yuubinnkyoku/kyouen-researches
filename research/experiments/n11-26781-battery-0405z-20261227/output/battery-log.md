@@ -160,3 +160,25 @@
   1,825,665 / ttOv 66,792 clean), fixed audit 20/20 PASS 0 FAIL
   (audit-takeover-0805z.log). Runner r3 launched on the remaining
   42 keys, head = 793961 + 791709 cold (20/62 done, WIN 0).
+
+- 09:07Z ENV RESET (sandbox restart, cause external): work tree
+  and runner r3 lost mid-flight (784650 + 782037 partials, no
+  done markers -> resume-safe cold re-measurement). Measured
+  evidence loss ZERO: ck11-ck13 (793961, 791709, 787067, 789459,
+  451457) were all published before the reset.
+- 09:08-09:14Z RECOVERY: kit re-bridged from repo main (158
+  files git blob sha1-exact vs fresh listings; engine pins
+  unchanged). Runner incident (disclosed): r4 was launched before
+  the done-marker bridge was complete (23/25) and started cold
+  re-measures of the already-published 793961 + 796123; killed at
+  once (ran 09:13:22-09:14Z), partial gate/legal/slice files
+  deleted, zero done markers touched, zero published files
+  affected. Lesson: verify the local done-marker count against
+  the published ck state before launching the runner. Runner r5
+  launched 09:14:08Z on the correct head (784650 + 782037 cold).
+- 09:41:46Z k18cal START recovery bracket PASS: gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean (rows appended to the
+  raw-k18cal files, pins identical to all three earlier
+  brackets). Fixed audit 28/28 PASS 0 FAIL (audit-ck14-0805z.log,
+  published with ck14).
