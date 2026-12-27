@@ -33,3 +33,25 @@
 - 09:31:21Z k18cal START PASS (gate pp1/pp2 node-exact
   2,794,769 result=2 both passes; third 3,206,199 / ttHits
   1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 09:32:48Z runner r1 launched (parallel_slice_33069.sh,
+  maxpar 2, budget 100000s, STOP_AT_WIN, setsid detached).
+  First wave: 546969 + 937848 (both dual keys).
+- 09:41:20Z 937848 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,490,627 4/4 result=2, third A/B
+  pair-identical 8,854,804 / ttHits 4,524,213 / ttOv 4,660,515
+  clean result=2 - gate/third verdict concordant; legal 108=108
+  PASS). CROSS-KIT NODE-EXACT vs the 0730z 32518 kit ck1
+  (gate 7,490,627 / third 8,854,804 / ttHits 4,524,213 / ttOv
+  4,660,515 all identical) - same-engine determinism record on
+  the shared dual key {32518, 33069}; LOSS, no witness change
+  (32518 in-flight, 33069 this kit). 1st key measured,
+  cold-start.
+- 09:42:49Z 546969 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,937,685 4/4 result=2, third A/B
+  pair-identical 10,514,914 / ttHits 5,534,031 / ttOv 6,320,610
+  clean result=2 - gate/third verdict concordant; legal 104=104
+  PASS). Dual-service {16831, 33069}: LOSS, no witness for
+  16831 (1550z kit owner adjudication). 2nd key measured,
+  cold-start. First wave (both dual keys) complete: 2/62
+  LOSS(2), WIN 0. 943586 (dual {32892, 33069}) and 945226
+  (dual {33069, 33072}) in flight.
