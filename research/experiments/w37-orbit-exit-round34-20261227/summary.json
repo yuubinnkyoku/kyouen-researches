@@ -1,0 +1,272 @@
+{
+ "task": "task-164",
+ "scope": "scratch/orbit-exit-round34 only; no tracked edits/commits",
+ "headline": "No new orbit/asymmetric cover. All pairs overlap>=53 have exactly the two defining endpoint completions; at c=52 additional completions appear, all either literal known10080 (7) or verified known Sp-orbit transports (30 outside sampled orbit39000 via spwalk hits in known1428).",
+ "inputs": {
+  "orbit_validation_tsv": "research/experiments/w37-orbit-flips-round27-20261227/out/orbit_covers_main_validation.tsv",
+  "orbit_rows": 39000,
+  "orbit_distinct": 38996,
+  "orbit_duplicate_occurrences": 4,
+  "orbit_literal_known10080": 7,
+  "orbit_nonliteral": 38989,
+  "literal_known10080": 10080
+ },
+ "scan": {
+  "pairs_orbit_orbit": 760324510,
+  "pairs_orbit_literal": 393079680,
+  "max_overlap_orbit_orbit": 76,
+  "max_overlap_orbit_literal_nonidentical": 76,
+  "identical_literal_hits": 7,
+  "pairs_ge48_orbit_orbit": 206921,
+  "pairs_ge48_orbit_literal": 106289,
+  "cpp_wall_s": 1.228,
+  "top_pairs": {
+   "OO": {
+    "76": 7,
+    "72": 24,
+    "70": 18,
+    "68": 10,
+    "67": 26,
+    "66": 45,
+    "65": 33,
+    "64": 52,
+    "63": 43,
+    "62": 25,
+    "61": 13,
+    "60": 152
+   },
+   "OK": {
+    "76": 8,
+    "72": 13,
+    "70": 6,
+    "69": 0,
+    "68": 10,
+    "67": 18,
+    "66": 25,
+    "65": 17,
+    "64": 28,
+    "63": 26,
+    "62": 14,
+    "61": 13,
+    "60": 86,
+    "100": 7
+   }
+  }
+ },
+ "cpsat": {
+  "model": "100-line load2 residual completion of core C=s&t: r=100-c candidates avoiding saturated points; 400 point-demand equations; exclude both endpoint residuals",
+  "status_counts": {
+   "INFEASIBLE": 45591,
+   "OPTIMAL": 31
+  },
+  "by_overlap": {
+   "52": {
+    "solved_total": 18860,
+    "OO": 12531,
+    "OK_nonliteral_literal": 6329,
+    "INFEASIBLE": 18829,
+    "OPTIMAL": 31
+   },
+   "53": {
+    "solved_total": 9278,
+    "OO": 6098,
+    "OK_nonliteral_literal": 3180,
+    "INFEASIBLE": 9278,
+    "OPTIMAL": 0
+   },
+   "54": {
+    "solved_total": 6205,
+    "OO": 4131,
+    "OK_nonliteral_literal": 2074,
+    "INFEASIBLE": 6205,
+    "OPTIMAL": 0
+   },
+   "55": {
+    "solved_total": 4424,
+    "OO": 2956,
+    "OK_nonliteral_literal": 1468,
+    "INFEASIBLE": 4424,
+    "OPTIMAL": 0
+   },
+   "56": {
+    "solved_total": 2607,
+    "OO": 1723,
+    "OK_nonliteral_literal": 884,
+    "INFEASIBLE": 2607,
+    "OPTIMAL": 0
+   },
+   "57": {
+    "solved_total": 1943,
+    "OO": 1278,
+    "OK_nonliteral_literal": 665,
+    "INFEASIBLE": 1943,
+    "OPTIMAL": 0
+   },
+   "58": {
+    "solved_total": 924,
+    "OO": 588,
+    "OK_nonliteral_literal": 336,
+    "INFEASIBLE": 924,
+    "OPTIMAL": 0
+   },
+   "59": {
+    "solved_total": 727,
+    "OO": 497,
+    "OK_nonliteral_literal": 230,
+    "INFEASIBLE": 727,
+    "OPTIMAL": 0
+   },
+   "60": {
+    "solved_total": 221,
+    "OO": 152,
+    "OK_nonliteral_literal": 69,
+    "INFEASIBLE": 221,
+    "OPTIMAL": 0
+   },
+   "61": {
+    "solved_total": 24,
+    "OO": 13,
+    "OK_nonliteral_literal": 11,
+    "INFEASIBLE": 24,
+    "OPTIMAL": 0
+   },
+   "62": {
+    "solved_total": 37,
+    "OO": 25,
+    "OK_nonliteral_literal": 12,
+    "INFEASIBLE": 37,
+    "OPTIMAL": 0
+   },
+   "63": {
+    "solved_total": 65,
+    "OO": 43,
+    "OK_nonliteral_literal": 22,
+    "INFEASIBLE": 65,
+    "OPTIMAL": 0
+   },
+   "64": {
+    "solved_total": 74,
+    "OO": 52,
+    "OK_nonliteral_literal": 22,
+    "INFEASIBLE": 74,
+    "OPTIMAL": 0
+   },
+   "65": {
+    "solved_total": 50,
+    "OO": 33,
+    "OK_nonliteral_literal": 17,
+    "INFEASIBLE": 50,
+    "OPTIMAL": 0
+   },
+   "66": {
+    "solved_total": 70,
+    "OO": 45,
+    "OK_nonliteral_literal": 25,
+    "INFEASIBLE": 70,
+    "OPTIMAL": 0
+   },
+   "67": {
+    "solved_total": 40,
+    "OO": 26,
+    "OK_nonliteral_literal": 14,
+    "INFEASIBLE": 40,
+    "OPTIMAL": 0
+   },
+   "68": {
+    "solved_total": 15,
+    "OO": 10,
+    "OK_nonliteral_literal": 5,
+    "INFEASIBLE": 15,
+    "OPTIMAL": 0
+   },
+   "70": {
+    "solved_total": 24,
+    "OO": 18,
+    "OK_nonliteral_literal": 6,
+    "INFEASIBLE": 24,
+    "OPTIMAL": 0
+   },
+   "72": {
+    "solved_total": 25,
+    "OO": 24,
+    "OK_nonliteral_literal": 1,
+    "INFEASIBLE": 25,
+    "OPTIMAL": 0
+   },
+   "76": {
+    "solved_total": 9,
+    "OO": 7,
+    "OK_nonliteral_literal": 2,
+    "INFEASIBLE": 9,
+    "OPTIMAL": 0
+   }
+  },
+  "pairs_ge53_total": 26762,
+  "pairs_ge53_status": {
+   "INFEASIBLE": 26762
+  },
+  "pairs_c52_total": 18860,
+  "pairs_c52_status": {
+   "INFEASIBLE": 18829,
+   "OPTIMAL": 31
+  },
+  "pairs_ge48_total": 45622,
+  "pairs_ge48_UNKNOWN_or_unsolved": 0,
+  "max_elapsed_s_per_core": 0.402,
+  "cores_with_solutions": 31,
+  "additional_solution_covers": 37,
+  "cores_one_extra": 25,
+  "cores_two_extras": 6,
+  "literal_known10080_extras": 7,
+  "outside_sampled_orbit39000": 30,
+  "time_cap": "5-30 s per core, enumerate_all solutions, 1 solver worker; limit_hit=false on all 45,622 records; no timeouts"
+ },
+ "candidates": {
+  "unique_outside": 30,
+  "sources": {
+   "OO": 24,
+   "OK": 6
+  },
+  "profiles": {
+   "H_A": 20,
+   "Y0_type": 10
+  },
+  "b_fixed": 0,
+  "all_cleanroom_load2": true,
+  "list": "c52_outside_candidates.json",
+  "hex": "c52_outside_hex.txt",
+  "spwalk": {
+   "binary": "compiled tracked w37-cegar-asym-round19-20261226/src/spwalk.c",
+   "cap": 5000000,
+   "seed": 180302,
+   "threads": 16,
+   "hits": 30,
+   "hit_step_min": 4106,
+   "hit_step_max": 435179,
+   "hit_step_median": 61004,
+   "wall_s": 0.338,
+   "all_terminal_in_tracked_known1428": true,
+   "all_terminal_cleanroom_load2": true,
+   "conclusion": "all 30 are known Sp-orbit transports; existing orbit family, not new orbit/profile/asymmetric"
+  }
+ },
+ "verification": {
+  "script": "verify_orbit_exit.py",
+  "verified": true,
+  "elapsed_s": 85.805,
+  "cleanroom_geometry": "wplane.build(7)",
+  "all_orbit_and_known_masks_load2": true,
+  "every_ge48_pair_recomputed_with_python_int_bit_count": true,
+  "main_records_checked": 45622,
+  "positive_controls": {
+   "cores": 433,
+   "result": "all OPTIMAL exactly endpoints s\\C and t\\C"
+  },
+  "spwalk_validation": "finalize_spwalk.py: all 30 hit_step>0; every terminal 100 distinct lines, clean-room loads2, hex literal in tracked known1428",
+  "caveats": [
+   "CP-SAT statuses are exact solver INFEASIBLE/OPTIMAL, no DRAT proof generated",
+   "OK stratum excludes pairs where BOTH endpoints are literal known10080; those literal-literal cores were partially studied in round32 and are not the orbit-involving focus here",
+   "Scan covers all pairs among the 38,996 distinct sampled orbit covers plus 10,080 literals; sampled orbit is not the full Sp(4,7) orbit, but every outside completion found is proven known-orbit by positive spwalk hit"
+  ]
+ }
+}

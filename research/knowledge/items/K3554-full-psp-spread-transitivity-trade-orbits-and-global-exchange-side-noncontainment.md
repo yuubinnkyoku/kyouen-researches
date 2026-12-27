@@ -18,6 +18,9 @@ relations:
 - type: depends_on
   target: K3536
   note: "All tracked1176 spreads complete global list; full PSp acts bijectively on them single orbit"
+- type: related
+  target: K3560
+  note: "Round34 exact F7 quotient module K/E dim35 PSp irreducible unipotent Jordan5+4^2+3^3+2^4+1^5; dual fingerprints separate sampled known covers; w25 decomposition constant+35 coords"
 artifacts:
 - path: research/experiments/w37-spread-orbits-round33-20261227/results/orbit_results.json
   role: certificate

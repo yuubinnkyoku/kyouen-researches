@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3554
   note: "Full PSp orbits on trades.本項は同じexchange vector生成空間の代数的構造; F2/F3/F5/F13/F257/Q full, F7 proper codim35"
+- type: related
+  target: K3560
+  note: "Round34 exact F7 quotient module K/E dim35 PSp irreducible unipotent Jordan5+4^2+3^3+2^4+1^5; dual fingerprints separate sampled known covers; w25 decomposition constant+35 coords"
 artifacts:
 - path: research/experiments/w37-kernel-circuits-round33-20261227/results/incidence_ranks.json
   role: certificate

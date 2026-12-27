@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3536
   note: "Global spreads1176/no spread-decomposable2coverとは独立。一般non-decomposable2coverは既知orbit内にもliteral B-fixed sample外が存在"
+- type: related
+  target: K3558
+  note: "Round34 extends high-overlap third-completion census to orbit39000 nonB transports: all c>=53 endpoints only, c52 additional37 all known orbit,30 outside sampled transports (20H_A+10Y0_type)"
 artifacts:
 - path: research/experiments/w37-core-completion-round32-20261227/README.md
   role: source

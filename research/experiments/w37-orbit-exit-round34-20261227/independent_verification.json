@@ -1,0 +1,79 @@
+{
+ "verified": true,
+ "elapsed_s": 85.805,
+ "geometry": "wplane.build(7) clean-room; 400 lines x8 points; incidence column/row sums8",
+ "orbit_distinct": 38996,
+ "orbit_original_rows": 39000,
+ "duplicate_occurrences": 4,
+ "orbit_literal_known10080": 7,
+ "orbit_nonliteral": 38989,
+ "all_orbit_masks_load2_cleanroom": true,
+ "all_known_masks_load2_cleanroom": true,
+ "full_ge48_OO_OK_pairs_recomputed_in_python": true,
+ "top500_OO_recomputed": true,
+ "top500_OK_recomputed": true,
+ "full_ge48_counts_match_cpp_hist": {
+  "OO": 206921,
+  "OK": 106289
+ },
+ "maxOO": 76,
+ "maxOK": 100,
+ "maxOK_identical_literal": 7,
+ "main_files": [
+  "results_c76.json",
+  "results_c61_72.json",
+  "results_c60.json",
+  "results_c59_full.json",
+  "results_c58.json",
+  "results_c57.json",
+  "results_c56.json",
+  "results_c55.json",
+  "results_c53_54.json",
+  "results_c52.json"
+ ],
+ "main_records": 45622,
+ "status_counts": {
+  "INFEASIBLE": 45591,
+  "OPTIMAL": 31
+ },
+ "by_source": {
+  "OK:INFEASIBLE": 15359,
+  "OO:INFEASIBLE": 30232,
+  "OK:OPTIMAL": 13,
+  "OO:OPTIMAL": 18
+ },
+ "by_overlap": {
+  "76:INFEASIBLE": 9,
+  "72:INFEASIBLE": 25,
+  "70:INFEASIBLE": 24,
+  "68:INFEASIBLE": 15,
+  "67:INFEASIBLE": 40,
+  "66:INFEASIBLE": 70,
+  "65:INFEASIBLE": 50,
+  "64:INFEASIBLE": 74,
+  "63:INFEASIBLE": 65,
+  "62:INFEASIBLE": 37,
+  "61:INFEASIBLE": 24,
+  "60:INFEASIBLE": 221,
+  "59:INFEASIBLE": 727,
+  "58:INFEASIBLE": 924,
+  "57:INFEASIBLE": 1943,
+  "56:INFEASIBLE": 2607,
+  "55:INFEASIBLE": 4424,
+  "54:INFEASIBLE": 6205,
+  "53:INFEASIBLE": 9278,
+  "52:INFEASIBLE": 18829,
+  "52:OPTIMAL": 31
+ },
+ "max_elapsed_s": 0.402,
+ "candidate_lines_min": 48,
+ "candidate_lines_max": 148,
+ "solution_records_found": 31,
+ "solution_class_counts": {
+  "results_c52.json:OUTSIDE_sampled_orbit_and_literal": 30,
+  "results_c52.json:literal_known10080": 7
+ },
+ "control_records": 433,
+ "control_verified": 433,
+ "control_summary": "all 433 cores (c=61..76, OO+OK nonliteral-literal-literal filtered) returned OPTIMAL with exactly two residuals = endpoints s\\C and t\\C"
+}

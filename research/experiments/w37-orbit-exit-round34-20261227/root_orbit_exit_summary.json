@@ -1,0 +1,274 @@
+{
+ "full_overlap_scan": {
+  "orbit_orbit_occurrence_pairs": 760324510,
+  "orbit_orbit_max_overlap": 76,
+  "orbit_orbit_pairs_at_max": 7,
+  "orbit_literal_pairs": 393079680,
+  "orbit_literal_identical_literal_hits": 7,
+  "orbit_literal_max_nonidentical_overlap": 76,
+  "orbit_literal_nonidentical_pairs_at_max": 8
+ },
+ "high_overlap_cpsat": {
+  "results_c76.json": {
+   "n": 9,
+   "by_overlap": {
+    "76": 9
+   },
+   "status": {
+    "INFEASIBLE": 9
+   }
+  },
+  "results_c61_72.json": {
+   "n": 424,
+   "by_overlap": {
+    "61": 24,
+    "62": 37,
+    "63": 65,
+    "64": 74,
+    "65": 50,
+    "66": 70,
+    "67": 40,
+    "68": 15,
+    "70": 24,
+    "72": 25
+   },
+   "status": {
+    "INFEASIBLE": 424
+   }
+  },
+  "results_c60.json": {
+   "n": 221,
+   "by_overlap": {
+    "60": 221
+   },
+   "status": {
+    "INFEASIBLE": 221
+   }
+  },
+  "results_c59_full.json": {
+   "n": 727,
+   "by_overlap": {
+    "59": 727
+   },
+   "status": {
+    "INFEASIBLE": 727
+   }
+  },
+  "results_c58.json": {
+   "n": 924,
+   "by_overlap": {
+    "58": 924
+   },
+   "status": {
+    "INFEASIBLE": 924
+   }
+  },
+  "results_c57.json": {
+   "n": 1943,
+   "by_overlap": {
+    "57": 1943
+   },
+   "status": {
+    "INFEASIBLE": 1943
+   }
+  },
+  "results_c56.json": {
+   "n": 2607,
+   "by_overlap": {
+    "56": 2607
+   },
+   "status": {
+    "INFEASIBLE": 2607
+   }
+  },
+  "results_c55.json": {
+   "n": 4424,
+   "by_overlap": {
+    "55": 4424
+   },
+   "status": {
+    "INFEASIBLE": 4424
+   }
+  },
+  "results_c53_54.json": {
+   "n": 15483,
+   "by_overlap": {
+    "53": 9278,
+    "54": 6205
+   },
+   "status": {
+    "INFEASIBLE": 15483
+   }
+  },
+  "results_c52.json": {
+   "n": 18860,
+   "by_overlap": {
+    "52": 18860
+   },
+   "status": {
+    "INFEASIBLE": 18829,
+    "OPTIMAL": 31
+   }
+  }
+ },
+ "c52_outside_candidates": 30,
+ "spwalk_known1428_hits": 30,
+ "profiles": {
+  "H_A": 20,
+  "Y0_type": 10
+ },
+ "hit_step_min": 4106,
+ "hit_step_max": 435179,
+ "spwalk_by_candidate_index": {
+  "9": {
+   "hit_step": 6467,
+   "cap": 5000000,
+   "wall_s": 2.0
+  },
+  "6": {
+   "hit_step": 15924,
+   "cap": 5000000,
+   "wall_s": 6.0
+  },
+  "8": {
+   "hit_step": 16084,
+   "cap": 5000000,
+   "wall_s": 6.0
+  },
+  "0": {
+   "hit_step": 40696,
+   "cap": 5000000,
+   "wall_s": 14.0
+  },
+  "14": {
+   "hit_step": 5283,
+   "cap": 5000000,
+   "wall_s": 2.0
+  },
+  "11": {
+   "hit_step": 43737,
+   "cap": 5000000,
+   "wall_s": 16.0
+  },
+  "3": {
+   "hit_step": 61004,
+   "cap": 5000000,
+   "wall_s": 22.0
+  },
+  "18": {
+   "hit_step": 14094,
+   "cap": 5000000,
+   "wall_s": 5.0
+  },
+  "20": {
+   "hit_step": 4106,
+   "cap": 5000000,
+   "wall_s": 1.0
+  },
+  "7": {
+   "hit_step": 83112,
+   "cap": 5000000,
+   "wall_s": 29.0
+  },
+  "5": {
+   "hit_step": 80590,
+   "cap": 5000000,
+   "wall_s": 29.0
+  },
+  "21": {
+   "hit_step": 6669,
+   "cap": 5000000,
+   "wall_s": 2.0
+  },
+  "23": {
+   "hit_step": 8223,
+   "cap": 5000000,
+   "wall_s": 3.0
+  },
+  "25": {
+   "hit_step": 6346,
+   "cap": 5000000,
+   "wall_s": 3.0
+  },
+  "17": {
+   "hit_step": 36952,
+   "cap": 5000000,
+   "wall_s": 15.0
+  },
+  "24": {
+   "hit_step": 11088,
+   "cap": 5000000,
+   "wall_s": 6.0
+  },
+  "12": {
+   "hit_step": 77258,
+   "cap": 5000000,
+   "wall_s": 33.0
+  },
+  "29": {
+   "hit_step": 37625,
+   "cap": 5000000,
+   "wall_s": 13.0
+  },
+  "26": {
+   "hit_step": 42223,
+   "cap": 5000000,
+   "wall_s": 14.0
+  },
+  "10": {
+   "hit_step": 115190,
+   "cap": 5000000,
+   "wall_s": 53.0
+  },
+  "4": {
+   "hit_step": 96739,
+   "cap": 5000000,
+   "wall_s": 55.0
+  },
+  "27": {
+   "hit_step": 93567,
+   "cap": 5000000,
+   "wall_s": 31.0
+  },
+  "16": {
+   "hit_step": 127675,
+   "cap": 5000000,
+   "wall_s": 49.0
+  },
+  "15": {
+   "hit_step": 71276,
+   "cap": 5000000,
+   "wall_s": 64.0
+  },
+  "19": {
+   "hit_step": 112971,
+   "cap": 5000000,
+   "wall_s": 63.0
+  },
+  "28": {
+   "hit_step": 192166,
+   "cap": 5000000,
+   "wall_s": 71.0
+  },
+  "13": {
+   "hit_step": 204283,
+   "cap": 5000000,
+   "wall_s": 97.0
+  },
+  "22": {
+   "hit_step": 164425,
+   "cap": 5000000,
+   "wall_s": 85.0
+  },
+  "2": {
+   "hit_step": 272482,
+   "cap": 5000000,
+   "wall_s": 131.0
+  },
+  "1": {
+   "hit_step": 435179,
+   "cap": 5000000,
+   "wall_s": 228.0
+  }
+ }
+}
