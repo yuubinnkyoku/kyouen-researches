@@ -351,3 +351,13 @@
   fixed audit 41/41 PASS 0 FAIL (audit-takeover2-2150z.log);
   runner r10 next (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
   detached) on 810161 + 50900 cold.
+- 22:14:33Z KEY_DONE 50900 (runner r10 first key): LOSS(2) @15M
+  standard clean. Gate pp1-pp4 node-exact 8,424,874 4/4 result=2;
+  third A/B pair-identical 9,928,927 / ttHits 5,183,907 clean;
+  legal 102=102. Non-dual key.
+- 22:22:39Z KEY_DONE 723357 (runner r10 second key): LOSS(2)
+  @15M standard clean. Fixed audit 43/43 PASS 0 FAIL
+  (audit-ck26-2150z.log).
+- 43/62 done, 43 LOSS(2), WIN 0; runner r10 continues (810161
+  30M battery b-phase in flight + 817387 launched), STOP_AT_WIN
+  active.
