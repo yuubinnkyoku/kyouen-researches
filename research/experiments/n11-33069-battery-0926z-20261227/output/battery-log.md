@@ -98,3 +98,13 @@
   runner r4 at maxpar 2 - 4 node processes on 2 cores, within
   the lane 4-parallel guideline; per-key wall time roughly
   doubles, node counts unaffected).
+- 10:09:55Z 943251 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,204,375 4/4 result=2, third A/B
+  pair-identical 9,542,817 / ttHits 5,150,281 / ttOv 5,348,524
+  clean result=2; legal 92=92 PASS). Not dual. 10th key,
+  cold-start.
+- 10:15:21Z 923735 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,191,813 4/4 result=2, third A/B
+  pair-identical 7,087,110 / ttHits 3,919,900 / ttOv 2,894,647
+  clean result=2; legal 98=98 PASS). Not dual. 11th key,
+  cold-start. 11/62 LOSS(2), WIN 0. 901428 + 945215 in flight.
