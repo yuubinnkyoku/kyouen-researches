@@ -197,3 +197,19 @@
 - 21/62 done, 21 LOSS(2), WIN 0; fixed audit 21/21 PASS 0
   FAIL. Runner r5 (maxpar 2) active since 19:54:12Z on
   952958 + 953295, STOP_AT_WIN active.
+- 22:2xZ orphan takeover 3 (2220z lane): last battery publish ck11
+  73f42ec8 19:54:52Z (21/62), ~156 min silence vs the ~120 min
+  orphan bar; runner r5 (relaunched 19:54:12Z on 952958 + 953295)
+  dead with the 1800z session sandbox, in-flight 952958 + 953295
+  resume-safe cold (no done markers published); published ground
+  truth 21/62 done, 21 LOSS(2), WIN 0; bridge 125/125
+  git-blob-exact (18 kit files incl. 21 published per-key raw
+  sets x5 + battery-log + raw-k18cal pair + runner-r1..r4 logs);
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce); k18cal TAKEOVER3 bracket
+  PASS 22:31:26Z (gate pp1/pp2 node-exact 2,794,769 result=2
+  both passes; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+  clean); fixed audit 21/21 PASS 0 FAIL; runner r6 relaunch next
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached);
+  measurement ownership moves to the 2220z sandbox lineage,
+  foreign publish triggers yield.

@@ -147,3 +147,26 @@ FAIL. Runner r4 (maxpar 1, STOP_AT_WIN, budget 100000s, setsid
 detached) relaunched 19:11:24Z on 340493 cold. 11x11 empty board
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch.
+
+Takeover addendum 3 (2220z, 2026-12-27): orphan takeover of this
+battery - the 1800z lane's runner r5 (relaunched 19:54:12Z on
+952958 + 953295) died with its session sandbox after ck11
+(73f42ec8 19:54:52Z, 21/62); ~156 min publish silence at the
+2220z pre-stake re-check vs the ~120 min orphan bar
+(12741/23766/20117/26781/29762/33069/30541/32518/33779
+takeover precedents). Pre-stake re-check clean: no commit
+mentioning 33779 between 19:55Z and the stake push. Kit
+re-bridged 125/125 git-blob-exact from main (18 kit files incl.
+the 21 published per-key raw sets x5 + battery-log + raw-k18cal
+pair + runner-r1..r4 logs), engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce),
+k18cal TAKEOVER3 bracket PASS 22:31:26Z (gate pp1/pp2
+node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+ttHits 1,825,665 / ttOv 66,792 clean), fixed audit 21/21 PASS 0
+FAIL. In-flight 952958 + 953295 resume-safe cold (no done
+markers published). Runner r6 (maxpar 2, STOP_AT_WIN, budget
+100000s, setsid detached) continues from 21/62 on 952958 +
+953295 cold; measurement ownership moves to the 2220z sandbox
+lineage, foreign publish triggers yield per the first-claim
+precedent. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch.
