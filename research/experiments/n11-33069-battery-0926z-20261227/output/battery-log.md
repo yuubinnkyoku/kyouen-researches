@@ -166,3 +166,16 @@
   PASS). Host-death in-flight key cold re-measured by r3 (12:06Z
   sandbox reset, no done marker on main - resume-safe). 18/62
   LOSS(2), WIN 0. 933364 in flight.
+- 14:15Z takeover (1345z lane): the 1104z host-3 sandbox died
+  after ck11 (13:00:27Z; in-flight 933364 + 934423, no done
+  markers on main - resume-safe cold). Bridge 113 files from
+  main, 111/113 blob-exact + the 2 k18cal raws carrying the
+  new bracket. k18cal TAKEOVER3 bracket PASS 14:12:49Z (gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792
+  clean). Fixed audit 18/18 PASS 0 FAIL. Runner r4 relaunched
+  (maxpar 1 - this host also runs the 1345z 34070 battery at
+  maxpar 2 and the 29762 takeover runner at maxpar 1; 4 node
+  processes on 2 cores within the lane guideline); 933364 +
+  934423 cold re-measured first. 18/62 LOSS(2), WIN 0
+  unchanged. Ownership: 1345z lane (foreign publish triggers
+  yield).
