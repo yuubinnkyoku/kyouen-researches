@@ -147,3 +147,8 @@
   pair-identical 2,368,752 / ttHits 1,336,356 / ttOv 6,213 clean
   result=2 - gate/third verdict concordant; legal 106=106 PASS).
   16/62 LOSS(2), WIN 0. 945228 + 932277 in flight.
+- 11:51:38Z 945228 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,204,188 4/4 result=2, third A/B
+  pair-identical 9,732,143 / ttHits 4,982,416 / ttOv 5,537,839
+  clean result=2 - gate/third verdict concordant; legal 108=108
+  PASS). 17/62 LOSS(2), WIN 0. 932277 + 933364 in flight.
