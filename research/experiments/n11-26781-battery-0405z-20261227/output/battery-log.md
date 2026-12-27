@@ -127,3 +127,12 @@
   7,095,973 / ttHits 3,710,796 / ttOv 2,904,336 clean, legal
   112). Fixed audit 15/15 PASS (audit-ck8-0405z.log). Runner r2
   continues: 831023 + 831030 in flight (15/62 done, WIN 0).
+- 05:43:19Z 831023 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,180,075 4/4 result=2, third A/B pair-identical
+  6,102,810 / ttHits 3,287,138 / ttOv 1,927,658 clean, legal
+  112).
+- 05:45:41Z 831030 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,191,832 4/4 result=2, third A/B pair-identical
+  8,652,616 / ttHits 4,440,981 / ttOv 4,458,354 clean, legal
+  106). Fixed audit 17/17 PASS (audit-ck9-0405z.log). Runner r2
+  continues: 831038 + 831045 in flight (17/62 done, WIN 0).
