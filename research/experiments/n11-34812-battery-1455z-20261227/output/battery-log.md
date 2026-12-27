@@ -94,3 +94,9 @@
   9/62 done, 9 LOSS(2), WIN 0; fixed audit 9/9 PASS 0 FAIL;
   555813 (30M battery, b-phase in progress) + 875788 in
   flight (runner r3, 1907z takeover lane).
+- 19:54:17Z KEY_DONE 875788 (r3): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,049,927 4/4 result=2; third A/B
+  pair-identical 7,188,116 / ttHits 3,687,816 clean; legal
+  106=106. Non-dual. 10/62 done, 10 LOSS(2), WIN 0; fixed
+  audit 10/10 PASS 0 FAIL; 555813 (30M battery b-phase) +
+  925763 in flight (runner r3, 1907z takeover lane).
