@@ -14,3 +14,16 @@
 - 06:01:38Z k18cal START PASS (gate pp1/pp2 node-exact
   2,794,769 result=2 both passes; third 3,206,199 / ttHits
   1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 06:07:15Z runner r1 up (pid 1694, maxpar 2, STOP_AT_WIN,
+  budget 100000s, first keys 892850 + 886726, legal probes
+  82/82 and 94/94 PASS both).
+- 06:10:12Z 892850 KEY_DONE WIN(1) @15M two-impl (gate pp1-pp4
+  node-exact 2,823,381 4/4 result=1, third A/B pair-identical
+  3,230,572 / ttHits 1,806,557 / ttOv 76,724 clean, legal
+  82). STOP_FIRST_WIN 06:10:12Z - the battery's first WIN
+  child, 1st key measured, cold-start. Dual-service identity
+  pending the worklist serves_classes lookup (partners
+  30599/33511 per the queue row). 385319 launched the same
+  second (launch race, 512719/532516/566234 precedent -
+  in-flight completion, will be published); 886726 in flight
+  from the first wave.
