@@ -253,3 +253,13 @@
   pair-identical 8,280,738 clean; legal 101=101. Non-dual key.
 - 30/62 done, 30 LOSS(2), WIN 0; runner r6 continues (954068 +
   576537 in flight), STOP_AT_WIN active.
+- ~23:25Z env reset (9th documented wave) killed runner r6
+  mid-flight with the session sandbox (in-flight 954068 +
+  576537 resume-safe cold; zero published-evidence loss, ck14
+  ecfb517f 30/62). Recovery: kit re-bridged 171/171
+  git-blob-exact, engine pins unchanged, k18cal RECOVERY4
+  bracket PASS 23:39:50Z (gate pp1/pp2 node-exact 2,794,769
+  result=2; third 3,206,199/ttHits 1,825,665/ttOv 66,792
+  clean), fixed audit 30/30 PASS 0 FAIL; runner r7 relaunch
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
+  954068 + 576537 cold.
