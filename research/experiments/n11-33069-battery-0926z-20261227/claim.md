@@ -173,3 +173,41 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   foreign publish on this battery triggers yield. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover 4 (1630z lane, 2026-12-27 17:00Z)
+
+- Second orphan takeover of this battery (1345z lane dead): the
+  1345z lane's last publish on this kit is the 14:14:02Z takeover
+  stake (8e701f4a; runner r5 933364 in flight at the 15:41:43Z
+  snapshot 3d8029e2); the ~15:57Z env-reset wave (4th documented
+  wave, per the 1455z 34812 recovery e067acfb) killed its sandbox
+  with runners r2/r5/r8; no recovery publish followed for 60+
+  min (the same lane recovered from the 14:45Z wave in 17 min).
+- Bridge: 117/117 kit files re-fetched from main, every file
+  git-blob-sha1-exact against the main listing; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-33069 0da05f66). Fixed audit 18/18
+  PASS 0 FAIL on the bridged state (root-level copy invocation).
+- k18cal TAKEOVER4 bracket PASS 17:00:25Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; wall_s 77/53 inflated
+  by the co-running 34070 + 29762 runners - node counts
+  unaffected).
+- Runner r6 relaunched 17:00:37Z (maxpar 1, STOP_AT_WIN, budget
+  100000s, setsid detached; this host also runs the 34070 runner
+  r3 at maxpar 2 and the 29762 runner r9 at maxpar 1 - 4 node
+  processes on 2 cores, within the lane guideline). 933364
+  resumed via the snapshot partials: the published gate file
+  carried pp1-pp4 INDET 0 @15M budget-exact x4 AND b1/b2
+  result=2 node-exact 16,228,238 @30M (the 3d8029e2 message text
+  "b1 INDET, b2 running" was stale relative to the published
+  blob - the blob is authoritative and the bridge is
+  blob-exact), so the runner resumed at b3; b3/b4 reproduced
+  16,228,238 result=2 4/4-consistent and third A completed
+  result=2 clean 18,994,006 / ttHits 9,614,217 (concordant with
+  the gate; B in flight at stake time - partial raws pushed
+  with this stake, no done marker, NOT a verdict).
+- 33069 measurement ownership moves to the 1630z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
