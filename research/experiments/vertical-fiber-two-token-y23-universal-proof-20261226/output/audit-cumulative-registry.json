@@ -1,0 +1,654 @@
+{
+  "item": "y23-cumulative-registry (long-lane 0005z, sandbox c0-partition execution x2 byte-identical)",
+  "k1258_status": "observed (unchanged; cumulative registry does not promote)",
+  "eleven_by_eleven": "UNKNOWN",
+  "verdicts": "not consumed",
+  "method": {
+    "registry": "single cumulative registry over saturated points of C4+C7+C8+C9; (tnum*240+effCode) packed in Float64Array; 50k-block sort -> origin-bitmask merge; final scan detects same-tnum different-effect with NO first-wins dedup",
+    "completeness": "tnum's top component c0=clip48w(x-z)+49 in [0,98]; same tnum => same c0, so 7 disjoint c0-partitions give complete conflict detection",
+    "partitions": [
+      "{0,98}",
+      "[1,16]",
+      "[17,32]",
+      "[33,48]",
+      "[49,64]",
+      "[65,80]",
+      "[81,97]"
+    ],
+    "interior_exclusion": "interior (non-saturated) types are injective in (v0,v1,v3) and cannot collide with saturated types (C4 argument)",
+    "effCode": "want*80 + (3-option: 16+o1*16+o2*4+o3 sorted / 2-option: lo*4+hi)"
+  },
+  "gates": {
+    "mt_known_answer": {
+      "seed0": true,
+      "seed1": true
+    },
+    "small_region": {
+      "points": 24705,
+      "bad": 0
+    },
+    "c4t_anchors": {
+      "checked": 3,
+      "bad": 0,
+      "a1": {
+        "z": 60,
+        "x": 108,
+        "R": 108,
+        "v": 1,
+        "opts": [
+          0,
+          0,
+          2
+        ],
+        "ts_clip47": "0,0,0,0,0,48,0,48,-48,-48,-12"
+      },
+      "a2": {
+        "z": 60,
+        "x": 110,
+        "R": 110,
+        "v": 1,
+        "opts": [
+          0,
+          0,
+          0
+        ],
+        "ts_clip47": "0,0,0,0,0,48,0,48,-48,-48,-10"
+      },
+      "a3": {
+        "z": 58,
+        "x": 106,
+        "R": 106,
+        "v": 1,
+        "opts": [
+          0,
+          0,
+          2
+        ],
+        "ts_clip47": "0,0,0,0,0,48,0,48,-48,-48,-10"
+      },
+      "clip47_collision_a2_a3": true,
+      "registry_tnum_separates": true,
+      "note": "a2/a3 collide under the clip47 machine (C4t tightness, 182 violations, first (60,110,110)); the registry tnum (clip48w sentinel) separates them via c0 98 vs 97"
+    },
+    "c7_verbatim": {
+      "seed": 20261232,
+      "points": 200000,
+      "idBad": 0,
+      "confBad": 0,
+      "newTypes": 8968
+    },
+    "c8_tail": {
+      "cols": 708,
+      "probes": 2124,
+      "tailBad": 0
+    }
+  },
+  "ranges": [
+    {
+      "ranges": [
+        [
+          0,
+          0
+        ],
+        [
+          98,
+          98
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 100055,
+          "interior": 0,
+          "saturated": 100055,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 100055,
+          "added": 74090
+        },
+        "C7": {
+          "fed": 145293,
+          "added": 5014
+        },
+        "C8": {
+          "points": 0,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 0,
+          "interior": 0,
+          "fed": 0,
+          "added": 0
+        },
+        "C9": {
+          "points": 549896,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 509709,
+          "interior": 0,
+          "fed": 549896,
+          "added": 113170
+        }
+      },
+      "reg": {
+        "pairs": 192274,
+        "distinct": 192274,
+        "conflicting": 0,
+        "perCheck": [
+          74090,
+          5359,
+          0,
+          124956
+        ],
+        "pop": {
+          "0": 0,
+          "1": 180478,
+          "2": 11461,
+          "3": 335,
+          "4": 0
+        },
+        "pairOv": {
+          "0-1": 345,
+          "0-3": 8032,
+          "1-3": 4089
+        },
+        "hFnv": 1581105848,
+        "hPoly": 2093034427
+      }
+    },
+    {
+      "ranges": [
+        [
+          1,
+          16
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 27080,
+          "interior": 70,
+          "saturated": 27010,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 27010,
+          "added": 27010
+        },
+        "C7": {
+          "fed": 741,
+          "added": 362
+        },
+        "C8": {
+          "points": 0,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 0,
+          "interior": 0,
+          "fed": 0,
+          "added": 0
+        },
+        "C9": {
+          "points": 44057,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 35088,
+          "interior": 0,
+          "fed": 44057,
+          "added": 22457
+        }
+      },
+      "reg": {
+        "pairs": 49829,
+        "distinct": 49829,
+        "conflicting": 0,
+        "perCheck": [
+          27010,
+          362,
+          0,
+          22688
+        ],
+        "pop": {
+          "0": 0,
+          "1": 49598,
+          "2": 231,
+          "3": 0,
+          "4": 0
+        },
+        "pairOv": {
+          "1-3": 231
+        },
+        "hFnv": 1301814784,
+        "hPoly": 976129354
+      }
+    },
+    {
+      "ranges": [
+        [
+          17,
+          32
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 43976,
+          "interior": 5880,
+          "saturated": 38096,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 38096,
+          "added": 38096
+        },
+        "C7": {
+          "fed": 13216,
+          "added": 710
+        },
+        "C8": {
+          "points": 284137,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 31661,
+          "interior": 567,
+          "fed": 283570,
+          "added": 6950
+        },
+        "C9": {
+          "points": 49181,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 35944,
+          "interior": 0,
+          "fed": 49181,
+          "added": 11653
+        }
+      },
+      "reg": {
+        "pairs": 57409,
+        "distinct": 57409,
+        "conflicting": 0,
+        "perCheck": [
+          38096,
+          714,
+          9485,
+          18553
+        ],
+        "pop": {
+          "0": 0,
+          "1": 48468,
+          "2": 8443,
+          "3": 498,
+          "4": 0
+        },
+        "pairOv": {
+          "0-1": 4,
+          "0-2": 1995,
+          "1-2": 541,
+          "1-3": 615,
+          "2-3": 6782
+        },
+        "hFnv": 3105747263,
+        "hPoly": 817832870
+      }
+    },
+    {
+      "ranges": [
+        [
+          33,
+          48
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 64660,
+          "interior": 27127,
+          "saturated": 37533,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 37533,
+          "added": 29953
+        },
+        "C7": {
+          "fed": 15224,
+          "added": 418
+        },
+        "C8": {
+          "points": 329303,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 34890,
+          "interior": 2688,
+          "fed": 326615,
+          "added": 2771
+        },
+        "C9": {
+          "points": 54000,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 33780,
+          "interior": 0,
+          "fed": 54000,
+          "added": 2349
+        }
+      },
+      "reg": {
+        "pairs": 35491,
+        "distinct": 35491,
+        "conflicting": 0,
+        "perCheck": [
+          29953,
+          733,
+          7996,
+          9047
+        ],
+        "pop": {
+          "0": 0,
+          "1": 27371,
+          "2": 4316,
+          "3": 3490,
+          "4": 314
+        },
+        "pairOv": {
+          "0-1": 315,
+          "0-2": 4937,
+          "0-3": 3515,
+          "1-2": 603,
+          "1-3": 732,
+          "2-3": 6568
+        },
+        "hFnv": 4171647892,
+        "hPoly": 3181218310
+      }
+    },
+    {
+      "ranges": [
+        [
+          49,
+          64
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 87764,
+          "interior": 36016,
+          "saturated": 51748,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 51748,
+          "added": 31708
+        },
+        "C7": {
+          "fed": 15519,
+          "added": 299
+        },
+        "C8": {
+          "points": 335152,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 38112,
+          "interior": 3552,
+          "fed": 331600,
+          "added": 1439
+        },
+        "C9": {
+          "points": 58608,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 35438,
+          "interior": 0,
+          "fed": 58608,
+          "added": 923
+        }
+      },
+      "reg": {
+        "pairs": 34369,
+        "distinct": 34369,
+        "conflicting": 0,
+        "perCheck": [
+          31708,
+          771,
+          8592,
+          7733
+        ],
+        "pop": {
+          "0": 0,
+          "1": 25428,
+          "2": 3893,
+          "3": 4602,
+          "4": 446
+        },
+        "pairOv": {
+          "0-1": 472,
+          "0-2": 6972,
+          "0-3": 5073,
+          "1-2": 628,
+          "1-3": 762,
+          "2-3": 6468
+        },
+        "hFnv": 829989000,
+        "hPoly": 397141399
+      }
+    },
+    {
+      "ranges": [
+        [
+          65,
+          80
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 109844,
+          "interior": 19395,
+          "saturated": 90449,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 90449,
+          "added": 72569
+        },
+        "C7": {
+          "fed": 9165,
+          "added": 351
+        },
+        "C8": {
+          "points": 170264,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 22512,
+          "interior": 1747,
+          "fed": 168517,
+          "added": 2229
+        },
+        "C9": {
+          "points": 62784,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 44400,
+          "interior": 0,
+          "fed": 62784,
+          "added": 8368
+        }
+      },
+      "reg": {
+        "pairs": 83517,
+        "distinct": 83517,
+        "conflicting": 0,
+        "perCheck": [
+          72569,
+          632,
+          6629,
+          14501
+        ],
+        "pop": {
+          "0": 0,
+          "1": 74692,
+          "2": 6986,
+          "3": 1689,
+          "4": 150
+        },
+        "pairOv": {
+          "0-1": 281,
+          "0-2": 4221,
+          "0-3": 3768,
+          "1-2": 331,
+          "1-3": 575,
+          "2-3": 3777
+        },
+        "hFnv": 2774501680,
+        "hPoly": 3750844099
+      }
+    },
+    {
+      "ranges": [
+        [
+          81,
+          97
+        ]
+      ],
+      "checks": {
+        "C4": {
+          "points": 123320,
+          "interior": 3417,
+          "saturated": 119903,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "fed": 119903,
+          "added": 100608
+        },
+        "C7": {
+          "fed": 829,
+          "added": 209
+        },
+        "C8": {
+          "points": 0,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 0,
+          "interior": 0,
+          "fed": 0,
+          "added": 0
+        },
+        "C9": {
+          "points": 68748,
+          "idBad": 0,
+          "tp23": 0,
+          "tp22": 0,
+          "pairsLen": 54986,
+          "interior": 0,
+          "fed": 68748,
+          "added": 16203
+        }
+      },
+      "reg": {
+        "pairs": 117020,
+        "distinct": 117020,
+        "conflicting": 0,
+        "perCheck": [
+          100608,
+          384,
+          0,
+          20415
+        ],
+        "pop": {
+          "0": 0,
+          "1": 112805,
+          "2": 4043,
+          "3": 172,
+          "4": 0
+        },
+        "pairOv": {
+          "0-1": 175,
+          "0-3": 4063,
+          "1-3": 321
+        },
+        "hFnv": 1612066160,
+        "hPoly": 197308162
+      }
+    }
+  ],
+  "aggregates": {
+    "C4": {
+      "points": 556699,
+      "interior": 91905,
+      "saturated": 464794,
+      "idBad": 0,
+      "tp23": 0,
+      "tp22": 0,
+      "fed": 464794
+    },
+    "C7": {
+      "fed": 199987
+    },
+    "C8": {
+      "points": 1118856,
+      "tail_probes": 2124,
+      "points_with_tail": 1120980,
+      "idBad": 0,
+      "tailBad": 0,
+      "pairsLen": 127175,
+      "interior": 8554,
+      "fed": 1110302
+    },
+    "C9": {
+      "points": 887274,
+      "idBad": 0,
+      "pairsLen": 749345,
+      "interior": 0,
+      "fed": 887274
+    },
+    "reg": {
+      "pairs": 569909,
+      "distinct": 569909,
+      "conflicting": 0,
+      "perCheck": [
+        374034,
+        8955,
+        32702,
+        217893
+      ],
+      "pop": {
+        "0": 0,
+        "1": 518840,
+        "2": 39373,
+        "3": 10786,
+        "4": 910
+      },
+      "pairOv": {
+        "0-1": 1592,
+        "0-2": 18125,
+        "0-3": 24451,
+        "1-2": 2103,
+        "1-3": 7325,
+        "2-3": 23595
+      }
+    }
+  },
+  "published_pin_cross_checks": {
+    "C4 saturated distinct types 374034 (audit-c4.json)": "=== perCheck[0] sum",
+    "C7 saturated feed types 8955 (audit-c7.json)": "=== perCheck[1] sum",
+    "C9 distinct 217893 (audit-c8c9.json)": "=== perCheck[3] sum",
+    "C8 pairs_len 127175 / points 1120980 with tail (audit-c8c9.json)": "=== sums",
+    "C9 pairs_len 749345 (audit-c8c9.json)": "=== sum"
+  },
+  "repeats": {
+    "runs": 2,
+    "byte_identical": true,
+    "note": "sandbox 2s-limit chunked execution; each range run twice with identical JSON (all counters + FNV/poly hashes)"
+  },
+  "overall": "PASS"
+}
