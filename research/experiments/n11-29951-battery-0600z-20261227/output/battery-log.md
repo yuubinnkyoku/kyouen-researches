@@ -27,3 +27,10 @@
   second (launch race, 512719/532516/566234 precedent -
   in-flight completion, will be published); 886726 in flight
   from the first wave.
+- 06:21:48Z 385319 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,187,591 4/4 result=2, third A/B
+  pair-identical 12,145,396 / ttHits 6,178,380 / ttOv 7,951,092
+  clean, legal 111). Launch-race in-flight completion
+  (512719/532516/566234 precedent). 886726 30M battery in
+  progress (15M pp1-pp4 budget-exact INDET, b1 started
+  06:20:56Z).
