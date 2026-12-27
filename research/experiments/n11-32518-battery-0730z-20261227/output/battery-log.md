@@ -99,3 +99,11 @@
   (r2-era, no done marker); LOSS => no witness. 6/62 done,
   6 LOSS(2), WIN 0; fixed audit 6/6 PASS 0 FAIL; 937850 +
   937849 in flight.
+- 14:22:52Z KEY_DONE 937850: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,676,050 4/4 result=2; third A/B
+  pair-identical 6,679,430 clean; legal 115=115. Non-dual.
+- 14:27:40Z KEY_DONE 937849: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,032,508 4/4 result=2; third A/B
+  pair-identical 8,330,632 clean; legal 114=114. Non-dual.
+  8/62 done, 8 LOSS(2), WIN 0; fixed audit 8/8 PASS 0 FAIL;
+  937852 + 937851 in flight.
