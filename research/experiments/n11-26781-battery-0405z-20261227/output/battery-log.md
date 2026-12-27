@@ -261,3 +261,10 @@
 - 33/62 done, 33 LOSS(2), WIN 0; runner r8 continues (810161
   in flight: 15M pp1/pp2 budget-exact INDET, the heavy-key
   profile that outlived r7), STOP_AT_WIN active.
+- 18:02:49Z KEY_DONE 366880: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,628,373 4/4 result=2; third A/B
+  pair-identical 6,557,577 / ttHits 3,523,713 clean; legal
+  104=104. Fixed audit 34/34 PASS 0 FAIL (audit-ck18-1730z.log).
+- 34/62 done, 34 LOSS(2), WIN 0; runner r8 continues (810161
+  30M battery in flight after 15M pp1-pp4 budget-exact INDET +
+  804092 launched 18:02:49Z), STOP_AT_WIN active.
