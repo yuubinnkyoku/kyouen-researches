@@ -1,0 +1,13 @@
+# D7-SLICE kit (fast lane 2026-12-27) sha256 manifest
+# engine.js is the K3513 pin (same blob as d1..d6 kits)
+# claims_d6.js is the K3564 kit blob (verify_d7.js imports d6claim/off0d7claim from it)
+865b2f7168e311792d9c49dd1e96a0ae7f30db6e372631a8d948493dca29b48d  engine.js
+dce94addbb8bbbaccc00d93ab55f851c0b203efa52f3c95408c4e787320cea99  claims_d6.js
+e43eee7eba69593903129bd0935d915c8542ba1455f47b5f3a3c0a9af5ceecbc  claims_d7.js
+af94c2eb8e61d910fed519225b0760305c27e14920840367cfb19fdba2a66648  verify_d7.js
+7c3155fd3432503e89d4676fac5bc7231a58669bffb39bcf7430b541e2ac0de7  check_d7.js
+e97539070f60e68fbd65f99f008d9b92abb378ce0e8e11a2c451b6479e870257  check_off0.js
+29f29037124385c4aa0b49efc8d498e361133613f84e2afa2c8adeeb88d80410  xcheck_d7.py
+7b75ce61d308b53a459d86bea0a410d955f558465c60d50c148e5c551895321a  report.md
+95310c5a01f00f759706ebfe8cd5e28c9e75d73e1f84ecd3c094b197e98209de  output/audit.json
+e0eed1cf1c34067189b41c3b38278df90692807d67b331ce8d4ce417e6e05a1f  output/xcheck.txt
