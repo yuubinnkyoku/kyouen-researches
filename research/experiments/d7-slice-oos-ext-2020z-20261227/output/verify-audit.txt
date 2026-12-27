@@ -1,0 +1,21 @@
+PASS P0 pin engine.js 865b2f7168e3
+PASS P0 pin claims_d7.js a475ab45e6c2
+PASS P0 H==Hraw s<=12 k<=20 tot=5420
+PASS P1 census s1-18 k1-30 tot=47880 bad=0
+PASS P2a census s19-21 k1-30 tot=57270 bad=0
+PASS P2b census s22-23 k1-30 tot=67710 bad=0
+PASS P2c census s24 k1-30 tot=47250 bad=0
+PASS P3 census s1-18 k1-40 tot=63840 bad=0
+PASS P4a census s19-21 k1-40 tot=76360 bad=0
+PASS P4b census s22-23 k1-40 tot=90280 bad=0
+PASS P4c census s24 k1-40 tot=63000 bad=0
+PASS P5 probes k1-40 tot=6400 bad=0
+PASS P6 probes TAMPER=1 tot=6400 bad=4
+PASS P6 probes TAMPER=2 tot=6400 bad=14
+PASS P6 probes TAMPER=3 tot=6400 bad=3
+PASS P6 probes TAMPER=4 tot=6400 bad=3
+PASS P6 probes TAMPER=5 tot=6400 bad=23
+PASS P6 probes TAMPER=6 tot=6400 bad=3
+PASS P6 census s1-18 TAMPER=1 tot=47880 bad=316
+PASS P6 census s1-18 TAMPER=2 tot=47880 bad=247
+RESULT ALL-PASS
