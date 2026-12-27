@@ -90,3 +90,10 @@
   pp1-pp4 node count 5,145,127 exactly (same-engine
   determinism across the reset). 947460 (30M battery, cold
   gate redo in progress) + 949829 in flight.
+- 15:06:27Z KEY_DONE 949829: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,131,350 4/4 result=2; third A/B
+  pair-identical 4,849,376 / ttHits 2,648,170 clean; legal
+  105=105. Non-dual. 9/62 done, 9 LOSS(2), WIN 0; fixed
+  audit 9/9 PASS 0 FAIL. 947460 (30M battery: cold gate redo
+  pp1-pp4 INDET 0 budget-exact 15,000,000 x4, BATTERY30M b1-b4
+  next) + 956052 in flight.
