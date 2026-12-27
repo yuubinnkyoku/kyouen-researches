@@ -1,0 +1,57 @@
+{
+  "check": "K3503 addendum 6 (Theorem 8): y=1/y=2 ladder rows, descriptor-level zone analysis (12 generic + 6 confluence tables)",
+  "date": "2026-12-26",
+  "runs": [
+    {
+      "id": "A",
+      "desc": "descriptor identity (6 cases, both zp, confluence z included)",
+      "params": "z=zmin..zmin+200 (zmin=max(0,y-d)), off=1-z..x+y+80",
+      "points": 343107,
+      "bad": 0
+    },
+    {
+      "id": "B1",
+      "desc": "R'=0 lemma: descrFam(f,zp,d,-z,x)=0",
+      "params": "f=0,1,2; d in abRows {0:[0,1],1:[-1,0,1,2],2:[-2,-1,0,1,2]}; both zp; z=(zp?1:2)+2i, i=0..30; x in {f,f+5,f+11}",
+      "points": 2046,
+      "bad": 0
+    },
+    {
+      "id": "B2",
+      "desc": "C-at-R=1 lemma: descrFam(y,1-zp,d+1,1-z,x)=0",
+      "params": "6 cases, z=max(1,y-d)..+61",
+      "points": 372,
+      "bad": 0
+    },
+    {
+      "id": "C",
+      "desc": "end-to-end real-body identity (repo makeOdd/makeEven bodies evaluate the children)",
+      "params": "z=zmin..zmin+80, R=1..x+z+y+60",
+      "points": 70227,
+      "bad": 0
+    },
+    {
+      "id": "D",
+      "desc": "descrFam=body for family 0/1/2 rows",
+      "params": "fam0 d in {0,1}; fam1 d in {-1,0,1,2}; fam2 d in {-2,-1,0,1,2,3}; z=z0..z0+60 (z0=max(0,f-d)); R=1..x+z+f+60",
+      "points": 90768,
+      "bad": 0
+    },
+    {
+      "id": "E",
+      "desc": "zone tables (12 generic + 6 confluence): partition (exactly one zone per point) + stated {A,B,C} triples + mex=Row",
+      "params": "generic: z=zstart..zstart+240 step 2, off=1-z..x+y+60; confluence: fixed z=y-d, off=1-z..x+y+60",
+      "points": 446877,
+      "bad": 0
+    }
+  ],
+  "notes": [
+    "mex uses set semantics (mex{0,0,0}=1); C is null at z=0 (only the confluence cases (1,1) and (2,2) have z=0)",
+    "confluence at x=y: A=B (family y-1 row d); generic tables exclude the confluence z, confluence tables cover it",
+    "R=1 handled by the R'=0 lemma (descrFam returns 0 at off=-z; parity of z matches zp so all 2-branches are inert) and the C-at-R=1 lemma; zone tables agree at off=1-z",
+    "initial hand derivation of the (1,1) zp=1 zone off-even-in-[4,x] had B=2 (wrong: B=band0(1)(off-1) is 0 for off even since u=off-1 is odd); check E flagged 7,260 mismatching points and the table was corrected to {0,0,0}",
+    "with Theorem 8 the fit-chain identity is proved at descriptor level for ALL y>=1, all rows, all R>=1 (K3503 Theorems 1..8); K3502 induction step complete at descriptor level; remaining for K3502: base y=1 (K0832 reduction + finite case analysis of body_1) and universal descriptor=body hand proof (currently finite machine-confirmed: ladder y<=40 + family 0/1/2 rows 90,768 pts, band f<=15, beyond f<=16)",
+    "11x11 UNKNOWN, verdicts not consumed, adoption-pending",
+    "TS sandbox run (deterministic); node port published but NOT run natively at publication time (lightweight env)"
+  ]
+}

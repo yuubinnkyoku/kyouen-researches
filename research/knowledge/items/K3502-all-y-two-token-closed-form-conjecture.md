@@ -5,7 +5,7 @@ kind: proposition
 status: conjectured
 topics: [grundy, residual-games]
 aliases:
-  - "all-y two-token closed-form conjecture (2026-12-26): for EVERY integer y>=1, H(R;(x,y);z) is given exactly by the parity-selected Y-parametric body of K3490 (even-y body if y even, odd-y body if y odd) for all x>=y, z>=0, R>=0. The y>=21 restriction of K3490 is an artifact of the exploration history: engine agreement now extends to y=1..24 (K3501), the fit-chain identity holds for y=1..60 on wide boxes and sampled to y=10000, and no observed boundary exists anywhere in y=1..10000. Proof strategy: base y=1 (B child is single_token(x, z+1), reduces to K0832 + finite case analysis of body_1) + symbolic proof of the fit-chain identity for all y>=2 (case structure uniform in Y, finite; the pin case is unified by K3492, the tail case is the |X|=2 specialization already proved as the canonical tail rule)"
+  - "all-y two-token closed-form conjecture (2026-12-26): for EVERY integer y>=1, H(R;(x,y);z) is given exactly by the parity-selected Y-parametric body of K3490 (even-y body if y even, odd-y body if y odd) for all x>=y, z>=0, R>=0. The y>=21 restriction of K3490 is an artifact of the exploration history: engine agreement now extends to y=1..24 (K3501), the fit-chain identity holds for y=1..60 on wide boxes and sampled to y=10000, and no observed boundary exists anywhere in y=1..10000. Proof strategy: base y=1 (B child is single_token(x, z+1), reduces to K0832 + finite case analysis of body_1) + symbolic proof of the fit-chain identity for all y>=2 (case structure uniform in Y, finite; the pin case is unified by K3492, the tail case is the |X|=2 specialization already proved as the canonical tail rule). Status 2026-12-26: the induction step (fit-chain identity) is now PROVED at the descriptor level for ALL y>=1, all rows, all R>=1 (K3503 Theorems 1-8: merge/diagonal/ladder/band/beyond rows + upper tail; y=1/y=2 ladder rows via 12 generic + 6 confluence zone tables). Remaining for K3502: (a) base y=1, (b) universal descriptor=body hand proof (currently finite machine-confirmed: ladder rows y<=40 plus family 0/1/2 rows 90,768 pts, band f<=15, beyond f<=16)"
 relations:
 - type: extends
   target: K3490
@@ -22,6 +22,9 @@ relations:
 - type: depends_on
   target: K3501
   note: 本予想の観測証拠の本体 (y=1..24エンジン一致・y=1..60恒等式・y<=10000サンプル、すべて bad 0)
+- type: depends_on
+  target: K3503
+  note: 帰納ステップ (fit鎖恒等式) はK3503定理1..8で全y>=1・全行・全R>=1の記述子レベル証明完了 (追記6でy=1/y=2ラダー行も閉じた)。残る: 基底y=1とdescriptor=bodyの全称化
 - type: related
   target: K1249
   note: y=1..20全称機体との記号一致は副課題 (観測上はy<=20でもエンジンと一致)
@@ -74,11 +77,16 @@ K3501 (全yセンスス): y=1..24 エンジン一致・y=1..60 恒等式・y<=10
    有限場合分析で body_1 = truth_1 を全称証明する。
 2. 帰納ステップ (y-1 -> y, y>=2): 恒等式 mex(A,B,C) = body_y の記号証明。
    ケース構造は Y について一様で有限。pinケースは K3492 で1つに統一済み、
-   tailケースは |X|=2 全称 tail 規則として証明済み、merge行とladderは構造が単純。
-   残る本体は band/対角/pin の盤面場合分析。
+   tailケースは |X|=2 全称 tail 規則として証明済み。
+   → 記述子レベルで完結 (K3503 定理1..8、2026-12-26)。全y>=1・全行・全R>=1。
+   実ボディへの換算は descrFam=body・descrBeyondGen=body (有限機械確認) 経由で、
+   その全称ハンド証明が残る。
 3. 帰納は domain 内の R 帰納と併用する (子はすべて R-1)。
 
 ## 限界
 
-予想 (open)。定理ではない。y<=20の全称機体 (K1249) とボディの記号一致は別課題。
-11x11 root は UNKNOWN のまま。
+予想 (open)。定理ではない。帰納ステップはK3503で記述子レベル完結したが、
+(a) 基底 y=1 (K0832帰着 + body_1有限場合分析) と (b) descriptor=body の全称証明
+(現状は有限機械確認: ladder f<=40・族0,1,2行 90,768点、band f<=15、beyond f<=16)
+が未完了のため status は conjectured のまま。y<=20の全称機体 (K1249) とボディの
+記号一致は別課題。11x11 root は UNKNOWN のまま。
