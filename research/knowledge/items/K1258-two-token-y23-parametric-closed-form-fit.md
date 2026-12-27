@@ -1,8 +1,8 @@
 ---
 id: K1258
-title: "2トークン残余ゲーム y=23族のパラメトリック閉形式fit（observed・有限box+box外spot 合計194,899点 bad 0・全称は未証明）"
+title: "2トークン残余ゲーム y=23族のパラメトリック閉形式（proved・cand23≡bodyFor(23)完全一致証明+K3502で全称確定・元fit電池194,899点 bad 0）"
 kind: proposition
-status: observed
+status: proved
 topics: [grundy, residual-games]
 aliases:
   - "two-token y=23 parametric closed-form fit, P23-fit"
@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K0917
   note: z=6,y=23証明済み切片（全称証明）との交差検証。宣言で補助的と事前登録し、実行では出版T_23(x)/P_23(x)表を監査生成器へ機械転写し、probe box内z=6切片（x=23..51・R<=x+54）全2,639点の三点照合（生probe値vs証明済み分類・cand23 vs証明済み分類）をfail-closed gateで実施しbad 0・転写修正0の一発全点一致。ラダー{1,3,5}・pin(23,6)@49〔d=17〕・(27,6)@51〔d=21〕・掃引x=30の{53,55,57,59}・定常R=53〔=z+2y+1〕・tail R>=x+30→(x+23) mod 2が宣言予想・K0917出版表・生値で完全一致（宣言の194,899点電池には含めない3方向独立整合・fit observedと全称証明スライスの相互補強の記録）
+- type: depends_on
+  target: K3508
+  note: 全称昇格の証明書 (2026-12-27)。cand_yとK3507ボディbodyFor(y)の完全一致（y=23は正規化AST構造一致・y=24..28はテキスト恒等 incl. wrapper・ガード付きpin除算等価は発火2回・改ざん電池検知）+ K3502（H=bodyFor(y)全y>=1全称・proved）によりcand_y=Hが全称確定。observed→proved昇格
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y23-parametric-fit-20261123/report.md
   role: proof
@@ -66,8 +69,9 @@ scope: >-
   （probe box z=0..30・x=23..z+45・R<=x+z+48 の126,821点＋box外spot 48,995点＋
   tail raw 78点＋merge回帰19,005比較）と、宣言外の補助照合である
   K0917 z=6,y=23証明済み切片との三点照合2,639点 bad 0。全z>=0・全x>=23・全R>=0の
-  全称は本項の範囲外で未証明（次段階verify_y23_universal.py・別の単一オーナー宣言）。
-  系としてx<=z-24の単一トークン一致マージ命題y=23版とtail R>=x+z+24の(x+23) mod 2も
+  全称はK3508（cand23.py≡bodyFor(23)正規化AST完全一致証明書）とK3502
+  （H=bodyFor(y)全y>=1全称・2026-12-27 proved）により確定し、本項は2026-12-27に
+  observed→proved昇格済み。系としてx<=z-24の単一トークン一致マージ命題y=23版とtail R>=x+z+24の(x+23) mod 2も
   fitレベル観測に留まる。標準11×11の空盤・二石root・S2 {59,60}・class 1/2/4は
   範囲外かつUNKNOWNのまま。3トークン以上・y>=24族・固定幅・q点版も範囲外。
 ---

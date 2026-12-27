@@ -1,8 +1,8 @@
 ---
 id: K3491
-title: "2トークン残余ゲーム y=27族のパラメトリック閉形式fit（observed・有限電池 68,494点 bad 0・一般y予想の予言テスト完結・全称は未証明）"
+title: "2トークン残余ゲーム y=27族のパラメトリック閉形式（proved・cand27≡bodyFor(27)テキスト完全一致+K3502で全称確定・予言テスト完結・元fit電池68,494点 bad 0）"
 kind: proposition
-status: observed
+status: proved
 topics: [grundy, residual-games]
 aliases:
   - "two-token y=27 parametric closed-form fit, P27-fit"
@@ -17,6 +17,9 @@ relations:
 - type: extends
   target: K3489
   note: y=26 fit。y=27のB子はcand26(z,x,R-1)・x=27のA子もcand26(z,27,R-1)に合流し、fit-on-fit依存レベル4
+- type: depends_on
+  target: K3508
+  note: 全称昇格の証明書 (2026-12-27)。cand_yとK3507ボディbodyFor(y)の完全一致（y=23は正規化AST構造一致・y=24..28はテキスト恒等 incl. wrapper・ガード付きpin除算等価は発火2回・改ざん電池検知）+ K3502（H=bodyFor(y)全y>=1全称・proved）によりcand_y=Hが全称確定。observed→proved昇格
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y27-parametric-fit-20261226/report.md
   role: proof
@@ -34,9 +37,9 @@ scope: >-
   κ=1残余ゲームH(R;X;z)の2トークン族X=(x,27)について、奇数y型パラメトリックT/P集合表
   （閉形式cand27・奇数y系ボディのY=27転写）がGrundy値0/1/2を分類するというfitレベルの命題
   （observed・有限範囲で確定）。証拠は生エンジンとの照合68,494点・不一致0、再帰恒等式
-  19,215点・不一致0、merge 5,445点・tail 6,505点。全z>=0・全x>=27・全R>=0の全称は
-  本項の範囲外で未証明（一般y予想K3490はopen）。標準11×11の空盤・二石rootは範囲外かつ
-  UNKNOWNのまま。
+  19,215点・不一致0、merge 5,445点・tail 6,505点。全z>=0・全x>=27・全R>=0の全称はK3508（cand27≡bodyFor(27)テキスト完全一致証明・
+  wrapper含む）とK3502（H=bodyFor(y)全称）により2026-12-27に確定し、本項は
+  observed→proved昇格済み（一般y予想K3490もK3502の系としてproved昇格済み）。
 evidence: >-
   予言テスト: 一般y予想（K3490）を先に立て、y=27固有の探索をせずに奇数y系ボディ Y=27
   （B子=cand26）を構成・テストし、予言スポットチェック（box1 19,215点+far LCG seed
@@ -55,7 +58,7 @@ evidence: >-
   （B子がK3489 fitに依存）。
 ---
 
-# 2トークン残余ゲーム y=27族のパラメトリック閉形式fit（observed・予言テスト完結）
+# 2トークン残余ゲーム y=27族のパラメトリック閉形式fit（observed→proved昇格済み・2026-12-27・予言テスト完結）
 
 ## 主張（fitレベル・有限確定）
 
@@ -73,7 +76,8 @@ fit鎖 (23→24→25→26→27) で最も強い発見記録となる。
 生エンジン照合 68,494点・恒等式 19,215点・merge 5,445点・tail 6,505点、すべて bad 0。
 詳細は artifacts の report.md と audit.json。
 
-## 限界
+## 限界と昇格（2026-12-27）
 
-全称は未証明 (K3490 は open)。ネイティブ再実行・機械翻訳byte同一検証は未実施。
-11×11 root は UNKNOWNのまま。
+全称はK3508（cand27≡bodyFor(27)テキスト完全一致・P1/P1b/P2/P3/P4電池）とK3502により確定、
+observed→proved昇格済み（K3490もK3502の系としてproved）。ネイティブ再実行はK3508電池
+（node v22・全PASS）で完了。11×11 root は UNKNOWNのまま。

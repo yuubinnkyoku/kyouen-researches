@@ -1,8 +1,8 @@
 ---
 id: K3487
-title: "2トークン残余ゲーム y=24族のパラメトリック閉形式fit（observed・有限電池 85,560点 bad 0・全称は未証明）"
+title: "2トークン残余ゲーム y=24族のパラメトリック閉形式（proved・cand24≡bodyFor(24)テキスト完全一致+K3502で全称確定・元fit電池85,560点 bad 0）"
 kind: proposition
-status: observed
+status: proved
 topics: [grundy, residual-games]
 aliases:
   - "two-token y=24 parametric closed-form fit, P24-fit"
@@ -17,6 +17,9 @@ relations:
 - type: extends
   target: K1258
   note: y=23 fit。y=24のB子はcand23(z,x,R-1)・x=24のA子はcand23(z,24,R-1)に合流し、y=23 fitが最初のfitレベル依存。cand23は本日のy=23 preflightで生エンジン両型と131,028点×2・不一致0で照合済み
+- type: depends_on
+  target: K3508
+  note: 全称昇格の証明書 (2026-12-27)。cand_yとK3507ボディbodyFor(y)の完全一致（y=23は正規化AST構造一致・y=24..28はテキスト恒等 incl. wrapper・ガード付きpin除算等価は発火2回・改ざん電池検知）+ K3502（H=bodyFor(y)全y>=1全称・proved）によりcand_y=Hが全称確定。observed→proved昇格
 artifacts:
 - path: research/experiments/vertical-fiber-two-token-y24-parametric-fit-20261226/report.md
   role: proof
@@ -34,8 +37,9 @@ scope: >-
   κ=1残余ゲームH(R;X;z)の2トークン族X=(x,24)について、偶数y型パラメトリックT/P集合表
   （閉形式cand24・偶数y系ボディのY=24転写）がGrundy値0/1/2を分類するというfitレベルの命題
   （observed・有限範囲で確定）。証拠は生エンジンとの照合85,560点・不一致0、再帰恒等式
-  22,950点・不一致0、tail・merge asserts・基底点探査。全z>=0・全x>=24・全R>=0の全称は
-  本項の範囲外で未証明。y=23全称（K1258次段階・単一オーナー宣言済み）が優先される。
+  22,950点・不一致0、tail・merge asserts・基底点探査。全z>=0・全x>=24・全R>=0の全称はK3508（cand24≡bodyFor(24)テキスト完全一致証明・
+  wrapper含む）とK3502（H=bodyFor(y)全称）により2026-12-27に確定し、本項は
+  observed→proved昇格済み。
   標準11×11の空盤・二石rootは範囲外かつUNKNOWNのまま。
 evidence: >-
   探索的発見: 一般y予想（tail R>=x+z+y+1→(x+y) mod 2・merge x<=z-y-1→single_token(x+y,z,R)）を
