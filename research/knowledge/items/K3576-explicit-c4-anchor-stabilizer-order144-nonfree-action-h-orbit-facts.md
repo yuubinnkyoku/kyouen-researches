@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3581
   note: "Round40 K3581 orbit blocking using explicit H enumerates91 distinct H-orbits raw12708 known (baseline87+3 O6+1 O1), nonfree smaller orbits accounted. Exact exhaustive count still open"
+- type: related
+  target: K3582
+  note: "Round41 K3582 uses explicit H to census known-six anchored completions:286 orbits weights144×238,72×36,36×12,raw37296; stabilizers1×238,2×36,4×12"
 artifacts:
 - path: research/experiments/w37-c4-sym-round39-20261227/REPORT.md
   role: source

@@ -1,0 +1,778 @@
+{
+ "task": "task-196 round41 multi-seed shared-orbit portfolio, pivoted to full286 known census",
+ "run_status": "BOUNDED_TIME_NO_NEW_ORBIT_NO_UNSAT",
+ "unsat_full_reported_workers": [],
+ "anomalies": 0,
+ "start_wall": "2026-12-28T07:06:53.596316+09:00",
+ "stop_wall": "2026-12-28T07:34:20+09:00",
+ "elapsed_planned_s": 1646.4036843776703,
+ "elapsed_actual_wall_s": 1651.4106760025024,
+ "known_census_preblocked": {
+  "n_H_orbits": 286,
+  "n_raw_models": 37296,
+  "orbit_size_hist": {
+   "36": 12,
+   "72": 36,
+   "144": 238
+  },
+  "stab_order_hist": {
+   "1": 238,
+   "2": 36,
+   "4": 12
+  },
+  "label_orbits": {
+   "O1": 29,
+   "O2": 29,
+   "O3": 23,
+   "O4": 91,
+   "O5": 23,
+   "O6": 91
+  },
+  "label_raw": {
+   "O1": 3708,
+   "O2": 3708,
+   "O3": 2628,
+   "O4": 12312,
+   "O5": 2628,
+   "O6": 12312
+  },
+  "independent_validation": {
+   "source_dir_readonly": "scratch\\known-anchor-gen-round41",
+   "n_orbits": 286,
+   "n_raw_members": 37296,
+   "orbit_size_hist": {
+    "36": 12,
+    "72": 36,
+    "144": 238
+   },
+   "stab_order_hist": {
+    "1": 238,
+    "2": 36,
+    "4": 12
+   },
+   "orbit_by_label": {
+    "O1": 29,
+    "O2": 29,
+    "O3": 23,
+    "O4": 91,
+    "O5": 23,
+    "O6": 91
+   },
+   "raw_by_label": {
+    "O1": 3708,
+    "O2": 3708,
+    "O3": 2628,
+    "O4": 12312,
+    "O5": 2628,
+    "O6": 12312
+   },
+   "exact_union_equals_generated_raw_masks": true,
+   "all_37296_members_geometry_validated": true,
+   "all_reps_are_H_numeric_min": true,
+   "label_agreement_members": 37296,
+   "weight_stab_all_match": true
+  },
+  "known91_subset": {
+   "known91_found_in_generated286": 91,
+   "known91_missing": 0,
+   "known91_raw_in_generated": 12708,
+   "known91_keys_all_present": true,
+   "generated_new_known_orbits_beyond91": 195
+  }
+ },
+ "new_orbits_outside_generated286": 0,
+ "new_raw_models_accounted": 0,
+ "accounted_total_orbits": 286,
+ "accounted_total_raw": 37296,
+ "rates": {
+  "observed_new_orbits_per_s_wall": 0.0,
+  "observed_new_raw_per_s_wall": 0.0,
+  "accounted_total_raw_per_s_wall_incl_preblocked": 22.653010530705682,
+  "new_orbits_per_worker": 0.0,
+  "note": "rates use planned wall window; new counts bounded by timeout/UNSAT, preblocked37296 is input not this run's discovery rate"
+ },
+ "solver_outcomes": {
+  "workers_launched": 14,
+  "workers_loaded": 14,
+  "workers_reported_unsat_full": 0,
+  "workers_with_sat_models": 0,
+  "total_chunks_unknown": 167,
+  "total_sat_models_validated": 0,
+  "total_duplicate_models_already_registered": 0,
+  "total_anomalies": 0,
+  "total_fatal": 0
+ },
+ "classification": {
+  "n_new_rows_classified": 0,
+  "n_new_rows_pending": 0,
+  "status_counts": {},
+  "label_counts": {},
+  "rows_with_direct_or_spwalk_miss": 0,
+  "alerts_count": 0,
+  "alerts": [],
+  "tools": "tracked classify_walk.c (targets10080_labels, max3M seed20261228) + tracked spwalk.c (known1428, max5M seed180302)"
+ },
+ "new_orbits": [],
+ "workers": [
+  {
+   "worker_id": "w01",
+   "spec": {
+    "worker_id": "w01",
+    "chunk_mode": "unbounded",
+    "budget": 0,
+    "phases": "y0",
+    "seed": 0,
+    "config": {
+     "seed": 0
+    }
+   },
+   "pid": 36708,
+   "loaded": true,
+   "setup_s": 6.165,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 0,
+   "max_chunk_wall_s": 0.0,
+   "max_conflicts_reported": 0,
+   "max_decisions_reported": 0,
+   "solve_wall_reported_s": 0.0,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "PHASES_SET",
+    "elapsed_s": 14.042,
+    "wall_time": "2026-12-28T07:07:07.637+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w01.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w01.stdout.log"
+  },
+  {
+   "worker_id": "w02",
+   "spec": {
+    "worker_id": "w02",
+    "chunk_mode": "unbounded",
+    "budget": 0,
+    "phases": "random",
+    "phase_p": 0.2,
+    "seed": 3,
+    "config": {
+     "seed": 3
+    }
+   },
+   "pid": 30024,
+   "loaded": true,
+   "setup_s": 6.454,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 0,
+   "max_chunk_wall_s": 0.0,
+   "max_conflicts_reported": 0,
+   "max_decisions_reported": 0,
+   "solve_wall_reported_s": 0.0,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "PHASES_SET",
+    "elapsed_s": 14.364,
+    "wall_time": "2026-12-28T07:07:07.960+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w02.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w02.stdout.log"
+  },
+  {
+   "worker_id": "w03",
+   "spec": {
+    "worker_id": "w03",
+    "chunk_mode": "unbounded",
+    "budget": 0,
+    "phases": "random",
+    "phase_p": 0.35,
+    "seed": 7,
+    "config": {
+     "seed": 7,
+     "shuffle": 1
+    }
+   },
+   "pid": 19920,
+   "loaded": true,
+   "setup_s": 9.472,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 0,
+   "max_chunk_wall_s": 0.0,
+   "max_conflicts_reported": 0,
+   "max_decisions_reported": 0,
+   "solve_wall_reported_s": 0.0,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "PHASES_SET",
+    "elapsed_s": 16.877,
+    "wall_time": "2026-12-28T07:07:10.472+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w03.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w03.stdout.log"
+  },
+  {
+   "worker_id": "w04",
+   "spec": {
+    "worker_id": "w04",
+    "chunk_mode": "unbounded",
+    "budget": 0,
+    "phases": "inverse_y0",
+    "seed": 11,
+    "config": {
+     "seed": 11,
+     "polarity": -1
+    }
+   },
+   "pid": 35296,
+   "loaded": true,
+   "setup_s": 4.944,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 0,
+   "max_chunk_wall_s": 0.0,
+   "max_conflicts_reported": 0,
+   "max_decisions_reported": 0,
+   "solve_wall_reported_s": 0.0,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "PHASES_SET",
+    "elapsed_s": 10.763,
+    "wall_time": "2026-12-28T07:07:04.358+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w04.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w04.stdout.log"
+  },
+  {
+   "worker_id": "w05",
+   "spec": {
+    "worker_id": "w05",
+    "chunk_mode": "unbounded",
+    "budget": 0,
+    "phases": "random_sign",
+    "seed": 23,
+    "config": {
+     "seed": 23,
+     "phase": 0
+    }
+   },
+   "pid": 10896,
+   "loaded": true,
+   "setup_s": 7.488,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 0,
+   "max_chunk_wall_s": 0.0,
+   "max_conflicts_reported": 0,
+   "max_decisions_reported": 0,
+   "solve_wall_reported_s": 0.0,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "PHASES_SET",
+    "elapsed_s": 15.636,
+    "wall_time": "2026-12-28T07:07:09.232+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w05.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w05.stdout.log"
+  },
+  {
+   "worker_id": "w06",
+   "spec": {
+    "worker_id": "w06",
+    "chunk_mode": "unbounded",
+    "budget": 0,
+    "phases": "random",
+    "phase_p": 0.1,
+    "seed": 101,
+    "config": {
+     "seed": 101,
+     "forcephase": 1,
+     "phase": 0
+    }
+   },
+   "pid": 20304,
+   "loaded": true,
+   "setup_s": 8.158,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 0,
+   "max_chunk_wall_s": 0.0,
+   "max_conflicts_reported": 0,
+   "max_decisions_reported": 0,
+   "solve_wall_reported_s": 0.0,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "PHASES_SET",
+    "elapsed_s": 16.345,
+    "wall_time": "2026-12-28T07:07:09.940+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w06.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w06.stdout.log"
+  },
+  {
+   "worker_id": "w07",
+   "spec": {
+    "worker_id": "w07",
+    "chunk_mode": "chunked",
+    "budget": 30000,
+    "phases": "y0",
+    "seed": 17,
+    "config": {
+     "seed": 17
+    }
+   },
+   "pid": 1724,
+   "loaded": true,
+   "setup_s": 5.426,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 64
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 64,
+   "max_chunk_wall_s": 60.9126,
+   "max_conflicts_reported": 1920050,
+   "max_decisions_reported": 2533760,
+   "solve_wall_reported_s": 1630.834,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1644.081,
+    "wall_time": "2026-12-28T07:34:17.677+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w07.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w07.stdout.log"
+  },
+  {
+   "worker_id": "w08",
+   "spec": {
+    "worker_id": "w08",
+    "chunk_mode": "chunked",
+    "budget": 100000,
+    "phases": "random",
+    "phase_p": 0.258,
+    "seed": 29,
+    "config": {
+     "seed": 29,
+     "shuffle": 1
+    }
+   },
+   "pid": 19236,
+   "loaded": true,
+   "setup_s": 5.313,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 25
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 25,
+   "max_chunk_wall_s": 108.084,
+   "max_conflicts_reported": 2500027,
+   "max_decisions_reported": 3179792,
+   "solve_wall_reported_s": 1611.265,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1625.666,
+    "wall_time": "2026-12-28T07:33:59.262+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w08.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w08.stdout.log"
+  },
+  {
+   "worker_id": "w09",
+   "spec": {
+    "worker_id": "w09",
+    "chunk_mode": "chunked",
+    "budget": 120000,
+    "phases": "inverse_y0",
+    "seed": 43,
+    "config": {
+     "seed": 43,
+     "polarity": 1,
+     "phase": 0
+    }
+   },
+   "pid": 2008,
+   "loaded": true,
+   "setup_s": 7.207,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 22
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 22,
+   "max_chunk_wall_s": 115.8539,
+   "max_conflicts_reported": 2640014,
+   "max_decisions_reported": 2983776,
+   "solve_wall_reported_s": 1574.771,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1590.865,
+    "wall_time": "2026-12-28T07:33:24.461+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w09.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w09.stdout.log"
+  },
+  {
+   "worker_id": "w10",
+   "spec": {
+    "worker_id": "w10",
+    "chunk_mode": "chunked",
+    "budget": 150000,
+    "phases": "random",
+    "phase_p": 0.1,
+    "seed": 59,
+    "config": {
+     "seed": 59,
+     "forcephase": 1,
+     "walk": 0
+    }
+   },
+   "pid": 6912,
+   "loaded": true,
+   "setup_s": 5.593,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 13
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 13,
+   "max_chunk_wall_s": 194.5165,
+   "max_conflicts_reported": 1950006,
+   "max_decisions_reported": 3498390,
+   "solve_wall_reported_s": 1607.392,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1620.778,
+    "wall_time": "2026-12-28T07:33:54.374+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w10.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w10.stdout.log"
+  },
+  {
+   "worker_id": "w11",
+   "spec": {
+    "worker_id": "w11",
+    "chunk_mode": "chunked",
+    "budget": 180000,
+    "phases": "random_sign",
+    "seed": 71,
+    "config": {
+     "seed": 71,
+     "warm": 1
+    }
+   },
+   "pid": 22400,
+   "loaded": true,
+   "setup_s": 5.9,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 14
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 14,
+   "max_chunk_wall_s": 162.8541,
+   "max_conflicts_reported": 2520008,
+   "max_decisions_reported": 2850379,
+   "solve_wall_reported_s": 1516.155,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1531.39,
+    "wall_time": "2026-12-28T07:32:24.986+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w11.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w11.stdout.log"
+  },
+  {
+   "worker_id": "w12",
+   "spec": {
+    "worker_id": "w12",
+    "chunk_mode": "chunked",
+    "budget": 200000,
+    "phases": "random",
+    "phase_p": 0.5,
+    "seed": 89,
+    "config": {
+     "seed": 89,
+     "walk": 1
+    }
+   },
+   "pid": 37556,
+   "loaded": true,
+   "setup_s": 8.74,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 13
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 13,
+   "max_chunk_wall_s": 186.9802,
+   "max_conflicts_reported": 2600007,
+   "max_decisions_reported": 2945265,
+   "solve_wall_reported_s": 1620.209,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1639.543,
+    "wall_time": "2026-12-28T07:34:13.139+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w12.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w12.stdout.log"
+  },
+  {
+   "worker_id": "w13",
+   "spec": {
+    "worker_id": "w13",
+    "chunk_mode": "chunked",
+    "budget": 250000,
+    "phases": "y0",
+    "seed": 131,
+    "config": {
+     "seed": 131,
+     "phase": 0
+    }
+   },
+   "pid": 2368,
+   "loaded": true,
+   "setup_s": 10.578,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 8
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 8,
+   "max_chunk_wall_s": 274.355,
+   "max_conflicts_reported": 2000005,
+   "max_decisions_reported": 2370972,
+   "solve_wall_reported_s": 1474.112,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1494.695,
+    "wall_time": "2026-12-28T07:31:48.291+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w13.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w13.stdout.log"
+  },
+  {
+   "worker_id": "w14",
+   "spec": {
+    "worker_id": "w14",
+    "chunk_mode": "chunked",
+    "budget": 300000,
+    "phases": "random",
+    "phase_p": 0.3,
+    "seed": 173,
+    "config": {
+     "seed": 173,
+     "shuffle": 1
+    },
+    "rephase_each": 1
+   },
+   "pid": 22076,
+   "loaded": true,
+   "setup_s": 8.172,
+   "cnf_clauses": 20712,
+   "known_member_blocks_preloaded": 37296,
+   "event_counts": {
+    "WORKER_START": 1,
+    "CONFIGURED": 1,
+    "LOADED": 1,
+    "PHASES_SET": 1,
+    "CHUNK_UNKNOWN": 8
+   },
+   "solve_attempts_sat_or_unsat": 0,
+   "sat_models_validated": 0,
+   "own_new_orbits_registered": 0,
+   "duplicate_models_already_registered": 0,
+   "unsat_full": 0,
+   "chunks_unknown": 8,
+   "max_chunk_wall_s": 256.6507,
+   "max_conflicts_reported": 2400007,
+   "max_decisions_reported": 2856181,
+   "solve_wall_reported_s": 1481.37,
+   "first_model_event_elapsed_s": null,
+   "blocked_refound_anomalies": 0,
+   "fatal": 0,
+   "last_event": {
+    "kind": "CHUNK_UNKNOWN",
+    "elapsed_s": 1500.53,
+    "wall_time": "2026-12-28T07:31:54.124+09:00"
+   },
+   "events_file": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\events_w14.jsonl",
+   "stdout_log": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\orbit-portfolio-round41\\run\\w14.stdout.log"
+  }
+ ],
+ "files_sha256": {
+  "registry.tsv": "06084a02f9487073111bb8a80477b7b9317b8d1106d3b82f40e561ef309d005d",
+  "registry_final.tsv": "6921d27c920b9441ff5ffa6e9e433170796f12512bf81d810c1925ece43d7f20",
+  "timeline.tsv": "6d63bc85c909595b055f6b08ec3de78cba6742fe814d48757fa510172b358f06",
+  "classification.tsv": null,
+  "known_orbits.tsv": "0e2af85c0d0e341836913a1e1849bc426c36a900a9b479540474e77e4c105042",
+  "known_members.tsv": "308b387151023997836c6644f03752fa6afdd2bc9b93b80e53422abcb8a979ab",
+  "known_summary.json": "d074d5e4ef811e4b70c6d7e218f95b7616b816cd0c45544a48e5a9435763b661",
+  "tracked_CNF": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+  "tracked_Hcand": "7007e12d717fcbf9b80de487be440e0069190315c07ae8f18076a45b8012fb02",
+  "classify_walk.exe": "149e4e021a69333f72d907cdffbad20488efdcc4013a3036fce6fa07b91e2ea0",
+  "spwalk.exe": "44d7d4fbc65063c343fefb951784b49011e18eff4daf2621cfc543f7eeced0e2"
+ },
+ "finalize_elapsed_s": 0.40947842597961426
+}

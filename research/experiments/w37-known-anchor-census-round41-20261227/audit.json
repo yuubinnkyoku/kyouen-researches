@@ -1,0 +1,252 @@
+{
+ "checks": {
+  "all_raw_valid_2covers_containing_anchor": true,
+  "raw_checked": 37296,
+  "anchor_PSp_tuple_orbit_size_from_tracked": 960400
+ },
+ "generated": {
+  "distinct_H_orbits": 286,
+  "orbit_weight_hist": {
+   "36": 12,
+   "72": 36,
+   "144": 238
+  },
+  "orbit_stab_hist": {
+   "1": 238,
+   "2": 36,
+   "4": 12
+  },
+  "weights_by_PSp_label": {
+   "O1": 3708,
+   "O2": 3708,
+   "O3": 2628,
+   "O4": 12312,
+   "O5": 2628,
+   "O6": 12312
+  },
+  "orbits_by_PSp_label": {
+   "O1": 29,
+   "O2": 29,
+   "O3": 23,
+   "O4": 91,
+   "O5": 23,
+   "O6": 91
+  },
+  "T_hits_total": 2092,
+  "raw_masks": 37296,
+  "H_orbit_partition_exact": true,
+  "all_raw_valid": true,
+  "multifree_raw": 3024,
+  "expectation_raw_if_all_known_six": 37296,
+  "delta_vs_37296": 0,
+  "raw_label_counts": {
+   "O1": 3708,
+   "O2": 3708,
+   "O3": 2628,
+   "O4": 12312,
+   "O5": 2628,
+   "O6": 12312
+  },
+  "per_label_hist": {
+   "O1": {
+    "orbits": 29,
+    "weight_hist": {
+     "36": 1,
+     "72": 5,
+     "144": 23
+    },
+    "raw_weight": 3708
+   },
+   "O2": {
+    "orbits": 29,
+    "weight_hist": {
+     "36": 1,
+     "72": 5,
+     "144": 23
+    },
+    "raw_weight": 3708
+   },
+   "O3": {
+    "orbits": 23,
+    "weight_hist": {
+     "36": 1,
+     "72": 8,
+     "144": 14
+    },
+    "raw_weight": 2628
+   },
+   "O4": {
+    "orbits": 91,
+    "weight_hist": {
+     "36": 4,
+     "72": 5,
+     "144": 82
+    },
+    "raw_weight": 12312
+   },
+   "O5": {
+    "orbits": 23,
+    "weight_hist": {
+     "36": 1,
+     "72": 8,
+     "144": 14
+    },
+    "raw_weight": 2628
+   },
+   "O6": {
+    "orbits": 91,
+    "weight_hist": {
+     "36": 4,
+     "72": 5,
+     "144": 82
+    },
+    "raw_weight": 12312
+   }
+  }
+ },
+ "existing": {
+  "baseline_raw": 118,
+  "baseline_distinct_H_orbits": 87,
+  "baseline_orbit_weight_hist": {
+   "36": 1,
+   "72": 4,
+   "144": 82
+  },
+  "baseline_raw_label_counts_from_generation": {
+   "O1": 15,
+   "O2": 13,
+   "O3": 10,
+   "O4": 41,
+   "O5": 5,
+   "O6": 34
+  },
+  "baseline_expected_round38_classification_counts": {
+   "O1": 15,
+   "O2": 13,
+   "O3": 10,
+   "O4": 41,
+   "O5": 5,
+   "O6": 34
+  },
+  "baseline_labels_match_round38": true,
+  "baseline_union_raw": 12132,
+  "round40_sat_new_orbits": 3,
+  "round40_sat_new_labels": [
+   "O6",
+   "O6",
+   "O6"
+  ],
+  "round40_canon_new_orbits": 1,
+  "round40_canon_new_label": "O1",
+  "stated91_distinct_H_orbits": 91,
+  "stated91_orbit_weight_hist": {
+   "36": 1,
+   "72": 4,
+   "144": 86
+  },
+  "stated91_orbit_labels": {
+   "O1": 11,
+   "O2": 11,
+   "O3": 8,
+   "O4": 28,
+   "O5": 2,
+   "O6": 31
+  },
+  "stated91_union_raw": 12708,
+  "stated91_raw_label_counts": {
+   "O1": 1512,
+   "O2": 1512,
+   "O3": 900,
+   "O4": 4032,
+   "O5": 288,
+   "O6": 4464
+  },
+  "all_stated91_orbits_in_round41_census": true,
+  "missing_stated91_orbits": 0,
+  "all_stated91_raw_in_round41_raw": true,
+  "raw_new_beyond_stated91": 24588,
+  "orbits_new_beyond_stated91": 195,
+  "cpsat_round40_distinct_models": 24,
+  "cpsat_round40_distinct_H_orbits": 23,
+  "cpsat_round40_orbits_in_baseline87": 8,
+  "cpsat_round40_orbits_in_stated91": 10,
+  "cpsat_round40_additional_orbits_outside_stated91": 13,
+  "cpsat_round40_additional_raw": 1872,
+  "cpsat_round40_all_in_round41_raw": true,
+  "cpsat_round40_label_counts": {
+   "O1": 3,
+   "O4": 8,
+   "O5": 1,
+   "O6": 12
+  },
+  "prior_known_union_including_cpsat_H_orbits": 104,
+  "prior_known_union_orbit_weight_hist": {
+   "36": 1,
+   "72": 4,
+   "144": 99
+  },
+  "prior_known_union_orbit_labels": {
+   "O1": 11,
+   "O2": 11,
+   "O3": 8,
+   "O4": 31,
+   "O5": 3,
+   "O6": 40
+  },
+  "prior_known_union_raw": 14580,
+  "prior_known_union_raw_label_counts": {
+   "O1": 1512,
+   "O2": 1512,
+   "O3": 900,
+   "O4": 4464,
+   "O5": 432,
+   "O6": 5760
+  },
+  "all_prior_known_orbits_in_round41_census": true,
+  "missing_prior_known_orbits": 0,
+  "all_prior_known_raw_in_round41_raw": true,
+  "raw_new_beyond_prior_known_union": 22716,
+  "orbits_new_beyond_prior_known_union": 182
+ },
+ "classifier_crosscheck": {
+  "tool": "tracked w37-c4-anchor-round37-20261227/classify_walk.c, transvections w37-cegar-asym-round19 out/transvections.bin, targets10080_labeled.txt",
+  "covers": 286,
+  "all_positive_hits": true,
+  "label_mismatches_vs_generation": 0,
+  "max_hit_step": 88998,
+  "min_hit_step": 36,
+  "hits_by_label": {
+   "O1": 29,
+   "O2": 29,
+   "O3": 23,
+   "O4": 91,
+   "O5": 23,
+   "O6": 91
+  },
+  "note": "all 286 anchored H-orbit reps positively hit same PSp orbit label as seed provenance"
+ },
+ "sha256": {
+  "census.cpp": "d1ddad5085690128caa3f02eb67cb3674d0cc3c400027ac18bf74b2f023f48ff",
+  "generated_orbits.tsv": "5976a03a5eaf2ea133e59c7595b939f80aa6a300e840ba526318b663285a3e5c",
+  "generated_raw_masks.tsv": "a684d41d64c320286308579b42e03ce063b513faf93bfcbdf488a89905742574",
+  "generated_summary.txt": "a1c5a1b93bea5ac6152a6629638f0e1049689cc381248e612a827eaf9e4e56cb",
+  "seeds.tsv": "5e5d616c448f8cf1038508527c30cb303427819ced2b4271cdabfd94c3cbd23c",
+  "lines_400x8.u16": "87e56dc18f105d86f99b7c542d2320d83a0176e6a70119593abe8f7bef0dcbb6",
+  "all286_orbit_reps.tsv": "5eae58fc0f2c4a6f05a460e6c1cd1c1e2e039f11101e47435e9887298a45862d",
+  "prior104_vs_remaining182.tsv": "5ca0ca4777a73439fae691f05fa805a5b7ff927ebffb2487ce61c38ae7eaae7a",
+  "classify_generated_reps.tsv": "d8b7b6538d3b22e35e9d8ff294c74bc5ad2b76ac933e8169ef7283ffd36aecde",
+  "audit.py": "fea0b65fcddbcedfe7ecae1925e39cf1bdf3c0fb2a3aeb14a6823c37661aab21",
+  "inputs/generators_5x400.u16": "68d4f5776f7eceb0f60c659f0ca39c389bf7bb7063d5ad5e0594e3336de241a5",
+  "inputs/H_144x400.u16": "03198e79e25c607d5081ca1ab9e85539febce0c3b163f089c91839ae647a3b46",
+  "inputs/anchor_stats.json": "87bd2de9aae5d2d93883a0d6e06a8e686e4a74cddbbf823b8ea0ae6109e506ce",
+  "inputs/targets10080_labeled.txt": "753ded3ff847b3e3022910211567c357a21785487b9a6f6b0f8fc777e2cd9247",
+  "inputs/base_out.tsv": "fb87e936b6454bc4bb9be371f1f0e6a309582591f6572da6d102af39a156e277"
+ },
+ "input_hashes_from_tracked": {
+  "generators_5x400.u16": "68d4f5776f7eceb0f60c659f0ca39c389bf7bb7063d5ad5e0594e3336de241a5",
+  "H_144x400.u16": "03198e79e25c607d5081ca1ab9e85539febce0c3b163f089c91839ae647a3b46",
+  "anchor_stats.json": "87bd2de9aae5d2d93883a0d6e06a8e686e4a74cddbbf823b8ea0ae6109e506ce",
+  "targets10080_labeled.txt": "753ded3ff847b3e3022910211567c357a21785487b9a6f6b0f8fc777e2cd9247",
+  "base_out.tsv": "fb87e936b6454bc4bb9be371f1f0e6a309582591f6572da6d102af39a156e277"
+ }
+}

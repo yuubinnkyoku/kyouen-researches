@@ -1,0 +1,107 @@
+loaded: raw 37296 raw hex unique 37296 orbit rows 286
+generated OK: {'distinct_H_orbits': 286, 'orbit_weight_hist': {'36': 12, '72': 36, '144': 238}, 'orbit_stab_hist': {'1': 238, '2': 36, '4': 12}, 'weights_by_PSp_label': {'O1': 3708, 'O2': 3708, 'O3': 2628, 'O4': 12312, 'O5': 2628, 'O6': 12312}, 'orbits_by_PSp_label': {'O1': 29, 'O2': 29, 'O3': 23, 'O4': 91, 'O5': 23, 'O6': 91}, 'T_hits_total': 2092, 'raw_masks': 37296, 'H_orbit_partition_exact': True, 'all_raw_valid': True, 'multifree_raw': 3024, 'expectation_raw_if_all_known_six': 37296, 'delta_vs_37296': 0}
+existing OK: {
+ "baseline_raw": 118,
+ "baseline_distinct_H_orbits": 87,
+ "baseline_orbit_weight_hist": {
+  "36": 1,
+  "72": 4,
+  "144": 82
+ },
+ "baseline_raw_label_counts_from_generation": {
+  "O1": 15,
+  "O2": 13,
+  "O3": 10,
+  "O4": 41,
+  "O5": 5,
+  "O6": 34
+ },
+ "baseline_expected_round38_classification_counts": {
+  "O1": 15,
+  "O2": 13,
+  "O3": 10,
+  "O4": 41,
+  "O5": 5,
+  "O6": 34
+ },
+ "baseline_labels_match_round38": true,
+ "baseline_union_raw": 12132,
+ "round40_sat_new_orbits": 3,
+ "round40_sat_new_labels": [
+  "O6",
+  "O6",
+  "O6"
+ ],
+ "round40_canon_new_orbits": 1,
+ "round40_canon_new_label": "O1",
+ "stated91_distinct_H_orbits": 91,
+ "stated91_orbit_weight_hist": {
+  "36": 1,
+  "72": 4,
+  "144": 86
+ },
+ "stated91_orbit_labels": {
+  "O1": 11,
+  "O2": 11,
+  "O3": 8,
+  "O4": 28,
+  "O5": 2,
+  "O6": 31
+ },
+ "stated91_union_raw": 12708,
+ "stated91_raw_label_counts": {
+  "O1": 1512,
+  "O2": 1512,
+  "O3": 900,
+  "O4": 4032,
+  "O5": 288,
+  "O6": 4464
+ },
+ "all_stated91_orbits_in_round41_census": true,
+ "missing_stated91_orbits": 0,
+ "all_stated91_raw_in_round41_raw": true,
+ "raw_new_beyond_stated91": 24588,
+ "orbits_new_beyond_stated91": 195,
+ "cpsat_round40_distinct_models": 24,
+ "cpsat_round40_distinct_H_orbits": 23,
+ "cpsat_round40_orbits_in_baseline87": 8,
+ "cpsat_round40_orbits_in_stated91": 10,
+ "cpsat_round40_additional_orbits_outside_stated91": 13,
+ "cpsat_round40_additional_raw": 1872,
+ "cpsat_round40_all_in_round41_raw": true,
+ "cpsat_round40_label_counts": {
+  "O1": 3,
+  "O4": 8,
+  "O5": 1,
+  "O6": 12
+ },
+ "prior_known_union_including_cpsat_H_orbits": 104,
+ "prior_known_union_orbit_weight_hist": {
+  "36": 1,
+  "72": 4,
+  "144": 99
+ },
+ "prior_known_union_orbit_labels": {
+  "O1": 11,
+  "O2": 11,
+  "O3": 8,
+  "O4": 31,
+  "O5": 3,
+  "O6": 40
+ },
+ "prior_known_union_raw": 14580,
+ "prior_known_union_raw_label_counts": {
+  "O1": 1512,
+  "O2": 1512,
+  "O3": 900,
+  "O4": 4464,
+  "O5": 432,
+  "O6": 5760
+ },
+ "all_prior_known_orbits_in_round41_census": true,
+ "missing_prior_known_orbits": 0,
+ "all_prior_known_raw_in_round41_raw": true,
+ "raw_new_beyond_prior_known_union": 22716,
+ "orbits_new_beyond_prior_known_union": 182
+}
+AUDIT PASS; wrote audit.json

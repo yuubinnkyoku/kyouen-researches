@@ -1,0 +1,74 @@
+{
+ "wall_time": "2026-12-28T07:00:18.260+09:00",
+ "known91": {
+  "n_orbits": 91,
+  "n_raw_members": 12708,
+  "orbit_size_hist": {
+   "144": 86,
+   "72": 4,
+   "36": 1
+  },
+  "sources": {
+   "tracked_round38_baseline87": 87,
+   "tracked_round40_c4sat_O6": 3,
+   "tracked_round40_c4canon_O1": 1
+  },
+  "raw_set_sha256": "e5066fa712dfd384ecb4f30e019484cb5c9f73f288df50e83e312d462b77790d"
+ },
+ "generated286": {
+  "source_dir_readonly": "scratch\\known-anchor-gen-round41",
+  "n_orbits": 286,
+  "n_raw_members": 37296,
+  "orbit_size_hist": {
+   "36": 12,
+   "72": 36,
+   "144": 238
+  },
+  "stab_order_hist": {
+   "1": 238,
+   "2": 36,
+   "4": 12
+  },
+  "orbit_by_label": {
+   "O1": 29,
+   "O2": 29,
+   "O3": 23,
+   "O4": 91,
+   "O5": 23,
+   "O6": 91
+  },
+  "raw_by_label": {
+   "O1": 3708,
+   "O2": 3708,
+   "O3": 2628,
+   "O4": 12312,
+   "O5": 2628,
+   "O6": 12312
+  },
+  "exact_union_equals_generated_raw_masks": true,
+  "all_37296_members_geometry_validated": true,
+  "all_reps_are_H_numeric_min": true,
+  "label_agreement_members": 37296,
+  "weight_stab_all_match": true
+ },
+ "subset": {
+  "known91_found_in_generated286": 91,
+  "known91_missing": 0,
+  "known91_raw_in_generated": 12708,
+  "known91_keys_all_present": true,
+  "generated_new_known_orbits_beyond91": 195
+ },
+ "registry_rows_initial": 286,
+ "known_members_lines": 37296,
+ "files_sha256": {
+  "known_orbits.tsv": "0e2af85c0d0e341836913a1e1849bc426c36a900a9b479540474e77e4c105042",
+  "known_members.tsv": "308b387151023997836c6644f03752fa6afdd2bc9b93b80e53422abcb8a979ab",
+  "known91_map_to_generated286.tsv": "f91147afec81ba976430f41603cbd921ab054f211e6a48b11c4ec0473b3c8034",
+  "registry.tsv": "06084a02f9487073111bb8a80477b7b9317b8d1106d3b82f40e561ef309d005d",
+  "tracked_CNF": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+  "tracked_Hcand": "7007e12d717fcbf9b80de487be440e0069190315c07ae8f18076a45b8012fb02",
+  "generated_orbits.tsv_source": "5976a03a5eaf2ea133e59c7595b939f80aa6a300e840ba526318b663285a3e5c",
+  "generated_raw_masks.tsv_source": "a684d41d64c320286308579b42e03ce063b513faf93bfcbdf488a89905742574"
+ },
+ "elapsed_s": 24.80920672416687
+}

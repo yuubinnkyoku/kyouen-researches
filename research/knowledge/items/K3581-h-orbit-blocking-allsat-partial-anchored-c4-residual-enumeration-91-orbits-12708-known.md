@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3566
   note: "All enumerated new H-orbit reps positively spwalk-classified into known PSp six: c4sat3=O6×3,c4canon1=O1. No outside-six/asymmetric witness. 91 H-orbits raw12708 all known"
+- type: related
+  target: K3582
+  note: "Round41 K3582 constructive complete known-six census: explicit286 H-orbits raw37296 includes previous91 (12708) as subset. The bounded enumeration orbit reps now fully accounted among known census; outside-known still open"
 artifacts:
 - path: research/experiments/w37-c4-sat-enum-round40-20261227/REPORT.md
   role: source
@@ -151,7 +154,7 @@ evidence: |
   models（Y0＋23 non-Y0）~7770秒 total compute≈0.0031 unique/s。Best sustained
   single run5 models/~677秒≈0.0074/s。multiworker `enumerate_all_solutions=True`
   repeated same Y0 six times in5.064秒 branches0→unsound for counting, excluded。
-  Bounded negative efficiency、no excess/outside。
+  Bounded negative efficiency、no excess/outside。**Round41 K3582 audit追記**：これらCP-SAT24 distinct modelsはH-orbit分類すると23 H-orbits（全weight144）。8はbaseline87内、10は当時stated91内、残り13（O4:3,O5:1,O6:9）はstated91外の既知anchored models。Prior-known unionはRound40時点で104 H-orbits/raw14580（baseline12132+432+144+CP-SAT追加1872）へ更新され、本Kの91/12708はそのsubsetのbounded accounting。All104はRound41 K3582 complete known-six census286/37296に包含。
   Tracked `w37-c4-sat-enum-round40-20261227`~448KB report/summary/CNF/meta/
   result/TSV/classify/probes、`w37-c4-canon-round40-20261227`~33KB report/
   summary/orbit_solutions/logs/scripts、`w37-c4-cpsat-round40-20261227`~71KB

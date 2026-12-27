@@ -22,6 +22,9 @@ relations:
 - type: related
   target: K3574
   note: "DRAT target12 routine proof technology; new CNF here is cover-level SAT, not partial-spread trade tuples. Proof independently verified same tracked drat-trim line."
+- type: related
+  target: K3582
+  note: "Round41 K3582 explicit known-six anchored census286 H-orbits raw37296 all valid. Known part now constructive; outside-known absence still needs SAT outside-known decision"
 artifacts:
 - path: research/experiments/w37-c5-sieve-round39-20261227/REPORT.md
   role: source

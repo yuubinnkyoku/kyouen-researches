@@ -1,0 +1,17 @@
+[   7.03s] round38 baseline raw models=118 -> distinct H-orbits=87 raw members=12132
+[   7.21s] after round40 c4sat3: orbits=90 raw=12564
+[   7.26s] after round40 c4canon1: orbits=91 raw=12708
+[   7.27s] known91 validated raw=12708 orbit_size_hist={144: 86, 72: 4, 36: 1}
+[   7.27s] parsed generated_orbits rows=286
+[   7.73s] parsed generated_raw_masks rows=37296
+[  10.54s] expanded+validated generated orbits 50/286 union_raw=6444
+[  13.21s] expanded+validated generated orbits 100/286 union_raw=12780
+[  16.28s] expanded+validated generated orbits 150/286 union_raw=19692
+[  19.25s] expanded+validated generated orbits 200/286 union_raw=25704
+[  22.21s] expanded+validated generated orbits 250/286 union_raw=32760
+[  24.18s] expanded+validated generated286: orbits=286 union_raw=37296 sum_weights=37296
+[  24.20s] EXACT partition check: union of 286 independently expanded H-orbits == generated_raw_masks (37296)
+[  24.28s] label agreement 37296/37296; orbit_by_label={'O1': 29, 'O2': 29, 'O3': 23, 'O4': 91, 'O5': 23, 'O6': 91} raw_by_label={'O1': 3708, 'O2': 3708, 'O3': 2628, 'O4': 12312, 'O5': 2628, 'O6': 12312}
+[  24.28s] weight_hist={36: 12, 72: 36, 144: 238} stab_hist={1: 238, 2: 36, 4: 12}
+[  24.29s] known91 subset generated286: 91/91 H-orbits, raw overlap=12708/12708; generated adds 195 known H-orbits
+[  24.81s] WROTE known_orbits.tsv(286) known_members.tsv(37296) registry.tsv(286) known_summary.json; total 24.81s
