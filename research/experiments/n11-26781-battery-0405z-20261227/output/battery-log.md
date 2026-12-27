@@ -60,3 +60,13 @@
   106; dual-service {24707, 26781}; cold-start - the 24707
   battery went terminal without measuring it). Fixed audit
   6/6 PASS. 816230 + 826475 in flight (both dual-service).
+- 04:56:44Z 826475 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 3,319,143 4/4 result=2, third A/B pair-identical
+  3,811,806 / ttHits 2,110,991 clean, legal 104; dual-service
+  {26516, 26781}).
+- 04:57:43Z 816230 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 8,288,067 4/4 result=2, third A/B pair-identical
+  9,910,754 / ttHits 5,192,242 clean, legal 96; dual-service
+  {26060, 26781}). Fixed audit 8/8 PASS. All 9 dual-service
+  keys measured or in flight: 8 done + 535367 (launched
+  04:56:44Z, last dual key). 830987 launched 04:57:43Z.
