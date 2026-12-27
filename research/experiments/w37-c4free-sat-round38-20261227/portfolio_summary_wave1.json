@@ -1,0 +1,111 @@
+{
+ "plan": [
+  "cadical195_exact2",
+  "cadical195_exact2_x0",
+  "cadical300_exact2",
+  "kissat404_exact2",
+  "kissat404_card100",
+  "glucose42_exact2",
+  "glucose42_exact2_x0",
+  "mergesat3_exact2",
+  "mergesat3_card100",
+  "maplechrono_exact2",
+  "maplesat_exact2",
+  "cadical195_card100",
+  "cadical195_exact2_pos",
+  "cadical195_exact2_rand50"
+ ],
+ "finished": {
+  "kissat404_card100": {
+   "status": "KILLED_OR_CRASH",
+   "wall": 3.13,
+   "elapsed": null
+  },
+  "kissat404_exact2": {
+   "status": "KILLED_OR_CRASH",
+   "wall": 5.53,
+   "elapsed": null
+  },
+  "cadical195_exact2": {
+   "status": "TIMEOUT",
+   "wall": 420.65,
+   "elapsed": null
+  },
+  "cadical195_exact2_x0": {
+   "status": "TIMEOUT",
+   "wall": 420.7,
+   "elapsed": null
+  },
+  "cadical300_exact2": {
+   "status": "TIMEOUT",
+   "wall": 420.74,
+   "elapsed": null
+  },
+  "glucose42_exact2": {
+   "status": "TIMEOUT",
+   "wall": 420.74,
+   "elapsed": null
+  },
+  "glucose42_exact2_x0": {
+   "status": "TIMEOUT",
+   "wall": 420.78,
+   "elapsed": null
+  },
+  "mergesat3_exact2": {
+   "status": "TIMEOUT",
+   "wall": 420.78,
+   "elapsed": null
+  },
+  "mergesat3_card100": {
+   "status": "TIMEOUT",
+   "wall": 420.81,
+   "elapsed": null
+  },
+  "maplechrono_exact2": {
+   "status": "TIMEOUT",
+   "wall": 420.84,
+   "elapsed": null
+  },
+  "maplesat_exact2": {
+   "status": "TIMEOUT",
+   "wall": 420.88,
+   "elapsed": null
+  },
+  "cadical195_card100": {
+   "status": "TIMEOUT",
+   "wall": 420.93,
+   "elapsed": null
+  },
+  "cadical195_exact2_pos": {
+   "status": "TIMEOUT",
+   "wall": 420.96,
+   "elapsed": null
+  },
+  "cadical195_exact2_rand50": {
+   "status": "TIMEOUT",
+   "wall": 420.99,
+   "elapsed": null
+  }
+ },
+ "sat_tags": [],
+ "unsat_tags": [],
+ "timeout_tags": [
+  "cadical195_exact2",
+  "cadical195_exact2_x0",
+  "cadical300_exact2",
+  "glucose42_exact2",
+  "glucose42_exact2_x0",
+  "mergesat3_exact2",
+  "mergesat3_card100",
+  "maplechrono_exact2",
+  "maplesat_exact2",
+  "cadical195_card100",
+  "cadical195_exact2_pos",
+  "cadical195_exact2_rand50"
+ ],
+ "other_tags": [
+  "kissat404_card100",
+  "kissat404_exact2"
+ ],
+ "wall_s": 421.35
+}

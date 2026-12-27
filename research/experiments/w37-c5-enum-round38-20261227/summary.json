@@ -1,0 +1,70 @@
+{
+ "task": "task-182 anchored induced-C5 exhaustive residual completion enumerator",
+ "scratch_dir": "scratch/c5-enum-round38",
+ "tracked_edits": false,
+ "commits": false,
+ "status": "bounded_only_not_exhaustive",
+ "geometry": {
+  "source": "tracked geom30.build cleanroom quadratic-form W(3,7)",
+  "lines": 400,
+  "points": 400,
+  "line_degree_collinearity": 56,
+  "y0_hex": "308a1051884806446242422070280c1419820486216120282442508c0d408424825111301094848454050480104204010181",
+  "y0_valid_loads_all_2": true,
+  "induced_c5_sets_inside_y0": 1488
+ },
+ "anchor": {
+  "cyclic_order": [0, 7, 301, 58, 8],
+  "sorted": [0, 7, 8, 58, 301],
+  "induced_c5_verified": true,
+  "saturated_points": [0, 103, 260, 8, 1],
+  "load1_points": 30,
+  "load0_points": 365,
+  "residual_candidates": 365,
+  "residual_lines_needed": 95,
+  "demand_histogram": {"1": 30, "2": 365, "0": 5},
+  "y0_residual_valid_checked": true,
+  "hint_pop": 95
+ },
+ "solver": {
+  "source": "enum_c5.cpp",
+  "method": "independent propagation backtracker, sound unit forcing; branch on point minimizing rp-subsets, enumerate all subsets; 16-thread root branches",
+  "runs": [
+   {"output": "test8.tsv", "threads": 1, "wall_s": 8.026, "nodes": 163841, "models": 1, "complete": false, "limit": "8s"},
+   {"output": "full16.tsv", "threads": 16, "wall_s": 200.003, "nodes": 68739073, "models": 14, "complete": false, "limit": "200s"}
+  ],
+  "expected_conditional_total_if_six_orbits_only": 6260,
+  "exhaustive_count_reached": null,
+  "exhaustive_claim": false,
+  "positive_control": "full16 model0 depth18 equals tracked Y0 hex exactly; hint pop95 ordered search branches only",
+  "outside_models": 0,
+  "spwalk_misses": 0
+ },
+ "models_full16": {
+  "count": 14,
+  "distinct": 14,
+  "all_valid_100_lines_loads2_anchor_included": true,
+  "c5_count_histogram": {"1488": 4, "1712": 1, "1704": 9},
+  "known_orbit_classification": {
+   "method": "tracked classify_walk.c + tracked transvections.bin + targets10080_labeled.txt, max 2000000 steps, wall 0.026s",
+   "hits": 14,
+   "misses": 0,
+   "labels": ["O1","O4","O5","O4","O6","O4","O4","O6","O2","O6","O1","O4","O1","O6"],
+   "steps": [4433,41682,3183,34524,11091,13197,10279,28618,2531,25139,3499,26342,4793,15068],
+   "counts": {"O1": 3, "O2": 1, "O3": 0, "O4": 5, "O5": 1, "O6": 4}
+  },
+  "literal_known10080_members": 0,
+  "known1428_members": 0,
+  "c47_sample_members": 0
+ },
+ "artifact_evidence": [
+  "REPORT.md",
+  "verify_results.py",
+  "verify_results.json",
+  "classify14.tsv",
+  "classify14.err",
+  "full16.log",
+  "full16.tsv.summary.txt"
+ ],
+ "limits": "Stopped by own 200s limit complete=0. 14 models are all inside known six; no outside witness, no spwalk miss. Does not enumerate all completions, does not prove absence of outside-six covers, and does not establish count6260."
+}

@@ -1,0 +1,5 @@
+LAUNCH cadical300_exact2_x0 Cadical300 cnf_exact2_x0.cnf pid=22120
+LAUNCH maplecm_exact2 MapleCM cnf_exact2.cnf pid=15668
+TIMEOUT cadical300_exact2_x0 wall=150.42
+TIMEOUT maplecm_exact2 wall=150.43
+SUMMARY {"plan": ["cadical300_exact2_x0", "maplecm_exact2"], "finished": {"cadical300_exact2_x0": {"status": "TIMEOUT", "wall": 150.41, "elapsed": null}, "maplecm_exact2": {"status": "TIMEOUT", "wall": 150.43, "elapsed": null}}, "sat_tags": [], "unsat_tags": [], "timeout_tags": ["cadical300_exact2_x0", "maplecm_exact2"], "other_tags": [], "wall_s": 150.54}

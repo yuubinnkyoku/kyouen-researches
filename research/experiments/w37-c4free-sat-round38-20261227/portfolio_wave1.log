@@ -1,0 +1,29 @@
+LAUNCH cadical195_exact2 Cadical195 cnf_exact2.cnf pid=27048
+LAUNCH cadical195_exact2_x0 Cadical195 cnf_exact2_x0.cnf pid=23460
+LAUNCH cadical300_exact2 Cadical300 cnf_exact2.cnf pid=37816
+LAUNCH kissat404_exact2 Kissat404 cnf_exact2.cnf pid=37084
+LAUNCH kissat404_card100 Kissat404 cnf_card100.cnf pid=13104
+LAUNCH glucose42_exact2 Glucose42 cnf_exact2.cnf pid=33524
+LAUNCH glucose42_exact2_x0 Glucose42 cnf_exact2_x0.cnf pid=28576
+LAUNCH mergesat3_exact2 Mergesat3 cnf_exact2.cnf pid=36404
+LAUNCH mergesat3_card100 Mergesat3 cnf_card100.cnf pid=15468
+LAUNCH maplechrono_exact2 MapleChrono cnf_exact2.cnf pid=32776
+LAUNCH maplesat_exact2 Maplesat cnf_exact2.cnf pid=34192
+LAUNCH cadical195_card100 Cadical195 cnf_card100.cnf pid=15196
+LAUNCH cadical195_exact2_pos Cadical195 cnf_exact2.cnf pid=14752
+LAUNCH cadical195_exact2_rand50 Cadical195 cnf_exact2.cnf pid=6240
+DONE kissat404_card100 status=KILLED_OR_CRASH wall=3.13 elapsed=None
+DONE kissat404_exact2 status=KILLED_OR_CRASH wall=5.53 elapsed=None
+TIMEOUT cadical195_exact2 wall=420.65
+TIMEOUT cadical195_exact2_x0 wall=420.7
+TIMEOUT cadical300_exact2 wall=420.74
+TIMEOUT glucose42_exact2 wall=420.75
+TIMEOUT glucose42_exact2_x0 wall=420.78
+TIMEOUT mergesat3_exact2 wall=420.78
+TIMEOUT mergesat3_card100 wall=420.81
+TIMEOUT maplechrono_exact2 wall=420.84
+TIMEOUT maplesat_exact2 wall=420.88
+TIMEOUT cadical195_card100 wall=420.93
+TIMEOUT cadical195_exact2_pos wall=420.96
+TIMEOUT cadical195_exact2_rand50 wall=420.99
+SUMMARY {"plan": ["cadical195_exact2", "cadical195_exact2_x0", "cadical300_exact2", "kissat404_exact2", "kissat404_card100", "glucose42_exact2", "glucose42_exact2_x0", "mergesat3_exact2", "mergesat3_card100", "maplechrono_exact2", "maplesat_exact2", "cadical195_card100", "cadical195_exact2_pos", "cadical195_exact2_rand50"], "finished": {"kissat404_card100": {"status": "KILLED_OR_CRASH", "wall": 3.13, "elapsed": null}, "kissat404_exact2": {"status": "KILLED_OR_CRASH", "wall": 5.53, "elapsed": null}, "cadical195_exact2": {"status": "TIMEOUT", "wall": 420.65, "elapsed": null}, "cadical195_exact2_x0": {"status": "TIMEOUT", "wall": 420.7, "elapsed": null}, "cadical300_exact2": {"status": "TIMEOUT", "wall": 420.74, "elapsed": null}, "glucose42_exact2": {"status": "TIMEOUT", "wall": 420.74, "elapsed": null}, "glucose42_exact2_x0": {"status": "TIMEOUT", "wall": 420.78, "elapsed": null}, "mergesat3_exact2": {"status": "TIMEOUT", "wall": 420.78, "elapsed": null}, "mergesat3_card100": {"status": "TIMEOUT", "wall": 420.81, "elapsed": null}, "maplechrono_exact2": {"status": "TIMEOUT", "wall": 420.84, "elapsed": null}, "maplesat_exact2": {"status": "TIMEOUT", "wall": 420.88, "elapsed": null}, "cadical195_card100": {"status": "TIMEOUT", "wall": 420.93, "elapsed": null}, "cadical195_exact2_pos": {"status": "TIMEOUT", "wall": 420.96, "elapsed": null}, "cadical195_exact2_rand50": {"status": "TIMEOUT", "wall": 420.99, "elapsed": null}}, "sat_tags": [], "unsat_tags": [], "timeout_tags": ["cadical195_exact2", "cadical195_exact2_x0", "cadical300_exact2", "glucose42_exact2", "glucose42_exact2_x0", "mergesat3_exact2", "mergesat3_card100", "maplechrono_exact2", "maplesat_exact2", "cadical195_card100", "cadical195_exact2_pos", "cadical195_exact2_rand50"], "other_tags": ["kissat404_card100", "kissat404_exact2"], "wall_s": 421.35}

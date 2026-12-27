@@ -1,0 +1,170 @@
+{
+ "task": "task-181",
+ "anchor": [
+  0,
+  7,
+  329,
+  16
+ ],
+ "solutions": 118,
+ "valid": 118,
+ "invalid": 0,
+ "duplicates": 0,
+ "all_known_six_orbits": true,
+ "outside": 0,
+ "spwalk_miss": 0,
+ "label_hist": {
+  "O1": 15,
+  "O2": 13,
+  "O3": 10,
+  "O4": 41,
+  "O5": 5,
+  "O6": 34
+ },
+ "per_label": {
+  "O1": {
+   "count": 15,
+   "min_overlapY0": 28,
+   "max_overlapY0": 100,
+   "mean_overlapY0": 43.33,
+   "max_walk_hit_step": 12712
+  },
+  "O2": {
+   "count": 13,
+   "min_overlapY0": 24,
+   "max_overlapY0": 52,
+   "mean_overlapY0": 39.15,
+   "max_walk_hit_step": 26320
+  },
+  "O3": {
+   "count": 10,
+   "min_overlapY0": 32,
+   "max_overlapY0": 49,
+   "mean_overlapY0": 39.3,
+   "max_walk_hit_step": 14648
+  },
+  "O4": {
+   "count": 41,
+   "min_overlapY0": 26,
+   "max_overlapY0": 72,
+   "mean_overlapY0": 40.17,
+   "max_walk_hit_step": 70089
+  },
+  "O5": {
+   "count": 5,
+   "min_overlapY0": 27,
+   "max_overlapY0": 50,
+   "mean_overlapY0": 42.4,
+   "max_walk_hit_step": 8543
+  },
+  "O6": {
+   "count": 34,
+   "min_overlapY0": 29,
+   "max_overlapY0": 52,
+   "mean_overlapY0": 39.32,
+   "max_walk_hit_step": 59117
+  }
+ },
+ "crosstab_root_branch_x_orbit": {
+  "8": {
+   "O1": 4,
+   "O2": 2,
+   "O4": 6,
+   "O5": 1,
+   "O6": 2
+  },
+  "9": {
+   "O1": 1,
+   "O2": 2,
+   "O4": 3,
+   "O6": 1
+  },
+  "10": {
+   "O1": 3,
+   "O2": 1,
+   "O3": 2,
+   "O4": 8,
+   "O5": 1,
+   "O6": 10
+  },
+  "11": {
+   "O1": 2,
+   "O2": 2,
+   "O3": 2,
+   "O4": 4,
+   "O5": 2
+  },
+  "12": {
+   "O1": 1,
+   "O2": 1,
+   "O3": 1,
+   "O4": 7,
+   "O5": 1,
+   "O6": 3
+  },
+  "13": {
+   "O1": 2,
+   "O2": 3,
+   "O3": 2,
+   "O4": 5,
+   "O6": 8
+  },
+  "14": {
+   "O1": 2,
+   "O2": 2,
+   "O3": 3,
+   "O4": 8,
+   "O6": 10
+  }
+ },
+ "classify_max_steps": 3000000,
+ "classify_max_hit_step": 70089,
+ "overlapY0_hist": {
+  "24": 1,
+  "26": 1,
+  "27": 1,
+  "28": 2,
+  "29": 2,
+  "30": 1,
+  "32": 6,
+  "33": 3,
+  "34": 7,
+  "35": 4,
+  "36": 7,
+  "37": 8,
+  "38": 8,
+  "39": 11,
+  "40": 6,
+  "41": 5,
+  "42": 7,
+  "43": 8,
+  "44": 5,
+  "45": 6,
+  "46": 3,
+  "47": 1,
+  "48": 3,
+  "49": 3,
+  "50": 4,
+  "52": 3,
+  "72": 1,
+  "100": 1
+ },
+ "depths": {
+  "17": 1,
+  "18": 1,
+  "19": 6,
+  "20": 7,
+  "21": 16,
+  "22": 26,
+  "23": 15,
+  "24": 13,
+  "25": 18,
+  "26": 6,
+  "27": 6,
+  "28": 1,
+  "29": 2
+ },
+ "nodes_at_stop": 520560653,
+ "stop_time_approx": "2026-12-28T04:54:01+09:00",
+ "start_time": "2026-12-28T04:12:09+09:00"
+}

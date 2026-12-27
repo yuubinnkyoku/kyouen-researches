@@ -1,6 +1,6 @@
 ---
 id: K3571
-title: "2-coverの選択100直線collinearity graphは8-regular triangle-free：W(3,7) line graphはdegree56・triangle22,400全てconcurrent pencil、coverはload2なのでtriangleなし。Moore bound（girth≥6の8-regularは≥114頂点）より必ずinduced C4またはC5を含む。Exact全数：induced C4=960,400が **一つのPSp orbit**（stabilizer order144）、induced C5=27,659,520が **一つのPSp orbit**（stabilizer order5）。したがって全2-coverは高々2つのPSp cycle orbitのanchorで覆える。Per-cover cycle数はorbit不変：O1/O2 C4=412,C5=1488; O3/O5 C4=292,C5=1712; O4/O6 C4=342,C5=1704。Fixed anchor completionの既知六軌道conditional予測 **C4全37,296**（O1/O2 3708各,O3/O5 2628各,O4/O6 12,312各）、**C5全6,260**（465各,535各,2130各）。Bounded CP-SATはC4/C5ともUNKNOWN30秒・model0、valid-hint固定controlのみOPTIMAL0.02秒。全数anchor enumerationは未完了、outside-six候補0・分類未達"
+title: "2-coverの選択100直線collinearity graphは8-regular triangle-free：W(3,7) line graphはdegree56・triangle22,400全てconcurrent pencil、coverはload2なのでtriangleなし。Moore bound（girth≥6の8-regularは≥114頂点）より必ずinduced C4またはC5を含む。Exact全数：induced C4=960,400が **一つのPSp orbit**（stabilizer order144）、induced C5=27,659,520が **一つのPSp orbit**（stabilizer order5）。したがって全2-coverは高々2つのPSp cycle orbitのanchorで覆える。Per-cover cycle数はorbit不変：O1/O2 C4=412,C5=1488; O3/O5 C4=292,C5=1712; O4/O6 C4=342,C5=1704。Fixed anchor completionの既知六軌道conditional予測 **C4全37,296**（O1/O2 3708各,O3/O5 2628各,O4/O6 12,312各）、**C5全6,260**（465各,535各,2130各）。Bounded CP-SATはC4/C5ともUNKNOWN30秒・model0、valid-hint固定controlのみOPTIMAL0.02秒。全数anchor enumerationは未完了、outside-six候補0・分類未達。round38: naive C4 backtracking118/37296 emitted all既知・~4.4M nodes/solでexhaustive infeasible、C5 bounded14 all既知、C4-free direct SAT portfolio全timeout/UNKNOWN・SAT/UNSATなし"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -70,6 +70,41 @@ artifacts:
 - path: research/experiments/w37-c4-anchor-round37-20261227/enum_all.tsv
   role: log
   note: "Only flushed solution: index0 Y0 hex308a1051…4010181 depth19, valid known cover; no outside candidate"
+
+- path: research/experiments/w37-c4-enum-round38-20261227/REPORT.md
+  role: source
+  note: "Round38 naive anchored-C4 enumerator audit/soundness/520.56M nodes118 solutions/rate infeasible extrapolation/symmetry suggestions/honest limits"
+- path: research/experiments/w37-c4-enum-round38-20261227/summary_partial.json
+  role: log
+  note: "Bounded partial C4 enumeration:520560653 nodes,118 emitted, all118 valid known positives;0 outside/miss; not exhaustive"
+- path: research/experiments/w37-c4-enum-round38-20261227/base_out.tsv
+  role: data
+  note: "118 emitted valid known masks hex, depth; 118/37296=0.316% conditional target only"
+- path: research/experiments/w37-c4-enum-round38-20261227/classify_base.tsv
+  role: certificate
+  note: "Positive spwalk classification all118 known:O1=15,O2=13,O3=10,O4=41,O5=5,O6=34,max hit step70089; outside0 miss0"
+- path: research/experiments/w37-c5-enum-round38-20261227/REPORT.md
+  role: source
+  note: "Round38 independent anchored-C5 bounded run: prepY01488C5/stats; full16 stopped200s complete0,14 valid distinct models,68.7M nodes;all14 known positive, no exhaustive count"
+- path: research/experiments/w37-c5-enum-round38-20261227/full16.tsv
+  role: data
+  note: "14 emitted valid models hex/depth from bounded C5 run"
+- path: research/experiments/w37-c5-enum-round38-20261227/classify14.tsv
+  role: certificate
+  note: "Tracked spwalk classification14/14 hits0miss: O1=3,O2=1,O4=5,O5=1,O6=4; C5 hist1488x4,1712x1,1704x9 perfectly matches; steps2531..41682"
+- path: research/experiments/w37-c4free-sat-round38-20261227/REPORT.md
+  role: source
+  note: "Round38 direct C4-free SAT exact CNF construction and bounded portfolio14timeouts2kissat crashes0SAT0UNSAT/diagnostic50000conflictsUNKNOWN/honest limits"
+- path: research/experiments/w37-c4free-sat-round38-20261227/cnf_build.json
+  role: data
+  note: "Exact CNF: exact2 400vars986000 clauses=22400AMO+3200atleast2+960400 C4-negative; card100 version7376vars1149378clauses; SHA256/sizes"
+- path: research/experiments/w37-c4free-sat-round38-20261227/portfolio_summary.json
+  role: log
+  note: "Wave1 12timeout420s,2kissat crashes; wave2150s2timeouts;0SAT/UNSAT/proof. Bounded only"
+- path: research/experiments/w37-c4free-sat-round38-20261227/results/cadical195_exact2.json
+  role: log
+  note: "Strong solver running status/timeout metadata (final stats unavailable when externally killed)"
+
 scope: "Exact finite geometry/cycle census and orbit transitivity under five tracked PSp generators. Moore-bound cycle-existence lemma rigorous. Conditional anchored completion counts exact IF all covers lie in known six orbits; not enumeration results or completeness proof. Bounded CP-SAT/hint controls no new candidate. C4-free covers containing C5 not ruled out. No claim seventh orbit absent, E0 absent outside six, or all2covers classified. Earlier buggy intermediate per-cover counts516/522 etc deleted and not used; final values independently corroborated for C4 by c4-anchor clean-room counts."
 evidence: |
   **(1) Triangle-free 8-regular selected graph**
@@ -149,6 +184,42 @@ evidence: |
   conditional targetには不採用。したがってcompleteness未達、
   第七orbit/asymmetric/E0非存在は未解決。
   Tracked `w37-cycle-anchor-round37-20261227`~77KB REPORT/summary/scripts/results。
+
+  **(6) Round38 follow-up attempts（すべてbounded・網羅未達）**
+  - **Naive C4 anchor backtracker**：tracked fixed enum_c4.cpp（sound/complete review、
+    pruning bugなし）を16threads指定で再実行。実際はroot residual branches7のため
+    7threadsのみ稼働、04:12:09–04:54:01 2512秒、**520,560,653 nodes・118 emitted**、
+    aggregate~207k nodes/s、~4.4M nodes/solution。全118独立validation合格
+    （100 distinct/loads2/anchor[0,7,329,16]含む/induced C4 chordなし/duplicate0）。
+    Tracked spwalk positive classification **118/118 known**、max hit70,089：
+    O1=15,O2=13,O3=10,O4=41,O5=5,O6=34、outside0/miss0。Root branches point1
+    counts{8:15,9:7,10:25,11:12,12:14,13:20,14:25}。Y0 index0 nodes207再現。
+    しかし**118/37296=0.316%**のみ、naive extrapolate~1.6e11 nodes infeasible。
+    Exhaustive count・outside不在証明でない。次はH stabilizer order144による
+    symmetry reduction/canonical augmentation、binary include-exclude＋強い
+    propagation等が必要。
+  - **Independent C5 anchor bounded run**：Y0内inducedC5 anchor cyclic
+    (0,7,301,58,8)、Y0 C5数1488確認、saturate5pts・30pts load1・365pts load2、
+    residual365候補・95本必要。CP-SAT/hint controlは不調、C++ backtracker
+    full16は200秒で**68,739,073 nodes・14 solutions**、complete0。全14 valid distinct、
+    tracked spwalk **14/14 positive known**（steps2,531–41,682、miss0/outside0）：
+    O1=3,O2=1,O4=5,O5=1,O6=4。C5 per-cover histも1488×4(O1/O2),1712×1(O5),
+    1704×9(O4/O6)で一致。Bounded14のみ、6260 known conditional targetに対し
+    全数countでない。
+  - **Direct C4-free 2cover SAT（decisive attempt）**：Clean-room W geometry/
+    inducedC4全960400再生成・独立verify。Exact CNF `exact2`400vars・**986,000
+    clauses**（22,400 atmost2＋3,200 atleast2＋960,400 four-negative C4）20.54MB、
+    `card100`7,376vars・**1,149,378 clauses**23.48MB（totalizer weight100）。
+    Any modelはload2/trianglefree/C4-freeで既知六軌道外必須＝第七orbit候補。
+    Portfolio wave1:12timeouts420s、Kissat4042crashes（5.5s/3.1s、答なし）。
+    Wave2:Cadical300/MapleCM timeout150s。**0 SAT/0 UNSAT/0 proof**。
+    Post diagnostic CaDiCaL195 seed42 conf_budget50000: UNKNOWN44.4s、
+    conflicts50,000/restarts268/decisions55,832/prop2,783,380。Nontrivialだが
+    bounded UNKNOWNのみでC4-free不存在も存在も証明せず、no outside candidate。
+  - Round38によってcompleteness・第七orbit/asymmetric/E0非存在は依然未解決。
+    ただしnaive anchor DFSの現実的困難、C4-free direct SATの現状hardさ、
+    小部分118+14=132 emitted known-onlyが定量的に記録された。
+
 ---
 
 ## 要約

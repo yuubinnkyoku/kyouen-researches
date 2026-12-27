@@ -1,0 +1,41 @@
+{
+  "exact2": {
+    "file": "cnf_exact2.cnf",
+    "nv": 400,
+    "nclauses": 986000,
+    "atleast2": true,
+    "unit_x0": false,
+    "bytes": 20544193,
+    "sha256": "4caa1f7801e02710003154e97350b4b287340fc7ae6b5638bf978bbed0ef6ae1"
+  },
+  "exact2_x0": {
+    "file": "cnf_exact2_x0.cnf",
+    "nv": 400,
+    "nclauses": 986001,
+    "atleast2": true,
+    "unit_x0": true,
+    "bytes": 20544197,
+    "sha256": "8bcca37099ce469b4bb207cb7cd130dc81f2fe1e81316a98932ca39d6b19450c"
+  },
+  "card100": {
+    "file": "cnf_card100.cnf",
+    "nv": 7376,
+    "nclauses": 1149378,
+    "atleast2": false,
+    "card_encoding": "totalizer",
+    "card_aux_vars": 6976,
+    "card_clauses": 166578,
+    "unit_x0": false,
+    "bytes": 23483524,
+    "sha256": "10dd8b7190b4590a625de85872190dae654b9b1f79dd4d51ffd5a4e21da05b96"
+  },
+  "common": {
+    "nvars": 400,
+    "points": 400,
+    "lines": 400,
+    "atmost2_clauses": 22400,
+    "atleast2_clauses": 3200,
+    "c4_clauses": 960400,
+    "c4_count": 960400
+  }
+}

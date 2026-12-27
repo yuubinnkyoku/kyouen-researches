@@ -1,0 +1,393 @@
+{
+ "task": "task-183",
+ "outcome": "BOUNDED_UNKNOWN",
+ "sat_found": false,
+ "unsat_found": false,
+ "proof_produced": false,
+ "candidate_files": [],
+ "geometry": {
+  "geometry_sha256": "41b2bac835417f764bb2efa44f8193d15df1f05603f6c19d73deb86c4d36a442",
+  "adj_sha256": "e911e6008c43ee903f41273db32b9ffbda81dda71aed30884039a34656b5e00a",
+  "adj_shape": [
+   400,
+   7
+  ],
+  "degree": [
+   56
+  ],
+  "edges": 11200,
+  "triangles": 22400,
+  "triangles_nonconcurrent": 0,
+  "tracked_adj_bitwise_equal": true,
+  "elapsed_s": 5.031
+ },
+ "c4_enumeration": {
+  "c4_count": 960400,
+  "events": 1920800,
+  "nonedge_pairs": 68600,
+  "unique": true,
+  "output_file_sorted": false,
+  "emit_s": 0.089
+ },
+ "c4_independent_verify": {
+  "c4_count_cpp": 960400,
+  "c4_count_python_pairs": 960400,
+  "events": 1920800,
+  "events_equals_2c4": true,
+  "cpp_set_equals_python_set": true,
+  "all_tuples_unique": true,
+  "sampled_induced_check": 2000,
+  "triangles": 22400,
+  "nonedges": 68600,
+  "adj_symmetric_degree56": true,
+  "adj_matches_geometry": true,
+  "elapsed_s": 10.138
+ },
+ "cnf": {
+  "exact2": {
+   "file": "cnf_exact2.cnf",
+   "nv": 400,
+   "nclauses": 986000,
+   "atleast2": true,
+   "unit_x0": false,
+   "bytes": 20544193,
+   "sha256": "4caa1f7801e02710003154e97350b4b287340fc7ae6b5638bf978bbed0ef6ae1"
+  },
+  "exact2_x0": {
+   "file": "cnf_exact2_x0.cnf",
+   "nv": 400,
+   "nclauses": 986001,
+   "atleast2": true,
+   "unit_x0": true,
+   "bytes": 20544197,
+   "sha256": "8bcca37099ce469b4bb207cb7cd130dc81f2fe1e81316a98932ca39d6b19450c"
+  },
+  "card100": {
+   "file": "cnf_card100.cnf",
+   "nv": 7376,
+   "nclauses": 1149378,
+   "atleast2": false,
+   "card_encoding": "totalizer",
+   "card_aux_vars": 6976,
+   "card_clauses": 166578,
+   "unit_x0": false,
+   "bytes": 23483524,
+   "sha256": "10dd8b7190b4590a625de85872190dae654b9b1f79dd4d51ffd5a4e21da05b96"
+  },
+  "common": {
+   "nvars": 400,
+   "points": 400,
+   "lines": 400,
+   "atmost2_clauses": 22400,
+   "atleast2_clauses": 3200,
+   "c4_clauses": 960400,
+   "c4_count": 960400
+  }
+ },
+ "portfolio": {
+  "wave1": {
+   "plan": [
+    "cadical195_exact2",
+    "cadical195_exact2_x0",
+    "cadical300_exact2",
+    "kissat404_exact2",
+    "kissat404_card100",
+    "glucose42_exact2",
+    "glucose42_exact2_x0",
+    "mergesat3_exact2",
+    "mergesat3_card100",
+    "maplechrono_exact2",
+    "maplesat_exact2",
+    "cadical195_card100",
+    "cadical195_exact2_pos",
+    "cadical195_exact2_rand50"
+   ],
+   "finished": {
+    "kissat404_card100": {
+     "status": "KILLED_OR_CRASH",
+     "wall": 3.13,
+     "elapsed": null
+    },
+    "kissat404_exact2": {
+     "status": "KILLED_OR_CRASH",
+     "wall": 5.53,
+     "elapsed": null
+    },
+    "cadical195_exact2": {
+     "status": "TIMEOUT",
+     "wall": 420.65,
+     "elapsed": null
+    },
+    "cadical195_exact2_x0": {
+     "status": "TIMEOUT",
+     "wall": 420.7,
+     "elapsed": null
+    },
+    "cadical300_exact2": {
+     "status": "TIMEOUT",
+     "wall": 420.74,
+     "elapsed": null
+    },
+    "glucose42_exact2": {
+     "status": "TIMEOUT",
+     "wall": 420.74,
+     "elapsed": null
+    },
+    "glucose42_exact2_x0": {
+     "status": "TIMEOUT",
+     "wall": 420.78,
+     "elapsed": null
+    },
+    "mergesat3_exact2": {
+     "status": "TIMEOUT",
+     "wall": 420.78,
+     "elapsed": null
+    },
+    "mergesat3_card100": {
+     "status": "TIMEOUT",
+     "wall": 420.81,
+     "elapsed": null
+    },
+    "maplechrono_exact2": {
+     "status": "TIMEOUT",
+     "wall": 420.84,
+     "elapsed": null
+    },
+    "maplesat_exact2": {
+     "status": "TIMEOUT",
+     "wall": 420.88,
+     "elapsed": null
+    },
+    "cadical195_card100": {
+     "status": "TIMEOUT",
+     "wall": 420.93,
+     "elapsed": null
+    },
+    "cadical195_exact2_pos": {
+     "status": "TIMEOUT",
+     "wall": 420.96,
+     "elapsed": null
+    },
+    "cadical195_exact2_rand50": {
+     "status": "TIMEOUT",
+     "wall": 420.99,
+     "elapsed": null
+    }
+   },
+   "sat_tags": [],
+   "unsat_tags": [],
+   "timeout_tags": [
+    "cadical195_exact2",
+    "cadical195_exact2_x0",
+    "cadical300_exact2",
+    "glucose42_exact2",
+    "glucose42_exact2_x0",
+    "mergesat3_exact2",
+    "mergesat3_card100",
+    "maplechrono_exact2",
+    "maplesat_exact2",
+    "cadical195_card100",
+    "cadical195_exact2_pos",
+    "cadical195_exact2_rand50"
+   ],
+   "other_tags": [
+    "kissat404_card100",
+    "kissat404_exact2"
+   ],
+   "wall_s": 421.35
+  },
+  "wave2": {
+   "plan": [
+    "cadical300_exact2_x0",
+    "maplecm_exact2"
+   ],
+   "finished": {
+    "cadical300_exact2_x0": {
+     "status": "TIMEOUT",
+     "wall": 150.41,
+     "elapsed": null
+    },
+    "maplecm_exact2": {
+     "status": "TIMEOUT",
+     "wall": 150.43,
+     "elapsed": null
+    }
+   },
+   "sat_tags": [],
+   "unsat_tags": [],
+   "timeout_tags": [
+    "cadical300_exact2_x0",
+    "maplecm_exact2"
+   ],
+   "other_tags": [],
+   "wall_s": 150.54
+  }
+ },
+ "bounded_conflict_diagnostic": {
+  "solver": "Cadical195",
+  "cnf": "cnf_exact2.cnf",
+  "budget": 50000,
+  "status": "UNKNOWN",
+  "elapsed_s": 44.433,
+  "stats": {
+   "restarts": 268,
+   "conflicts": 50000,
+   "decisions": 55852,
+   "propagations": 2783380
+  }
+ },
+ "result_files": {
+  "cadical195_card100": {
+   "status": "RUNNING",
+   "solver": "Cadical195",
+   "cnf": "cnf_card100.cnf",
+   "seed": 5,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "cadical195_exact2": {
+   "status": "RUNNING",
+   "solver": "Cadical195",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "cadical195_exact2_pos": {
+   "status": "RUNNING",
+   "solver": "Cadical195",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 7,
+   "phase": "pos",
+   "elapsed_s": null,
+   "error": null
+  },
+  "cadical195_exact2_rand50": {
+   "status": "RUNNING",
+   "solver": "Cadical195",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 13,
+   "phase": "rand50",
+   "elapsed_s": null,
+   "error": null
+  },
+  "cadical195_exact2_x0": {
+   "status": "RUNNING",
+   "solver": "Cadical195",
+   "cnf": "cnf_exact2_x0.cnf",
+   "seed": 3,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "cadical300_exact2": {
+   "status": "RUNNING",
+   "solver": "Cadical300",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 1,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "cadical300_exact2_x0": {
+   "status": "RUNNING",
+   "solver": "Cadical300",
+   "cnf": "cnf_exact2_x0.cnf",
+   "seed": 11,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "glucose42_exact2": {
+   "status": "RUNNING",
+   "solver": "Glucose42",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 1,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "glucose42_exact2_x0": {
+   "status": "RUNNING",
+   "solver": "Glucose42",
+   "cnf": "cnf_exact2_x0.cnf",
+   "seed": 2,
+   "phase": "rand100",
+   "elapsed_s": null,
+   "error": null
+  },
+  "kissat404_card100": {
+   "status": "STARTED",
+   "solver": "Kissat404",
+   "cnf": "cnf_card100.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "kissat404_exact2": {
+   "status": "RUNNING",
+   "solver": "Kissat404",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "maplechrono_exact2": {
+   "status": "RUNNING",
+   "solver": "MapleChrono",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "maplecm_exact2": {
+   "status": "RUNNING",
+   "solver": "MapleCM",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "maplesat_exact2": {
+   "status": "RUNNING",
+   "solver": "Maplesat",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "mergesat3_card100": {
+   "status": "RUNNING",
+   "solver": "Mergesat3",
+   "cnf": "cnf_card100.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  },
+  "mergesat3_exact2": {
+   "status": "RUNNING",
+   "solver": "Mergesat3",
+   "cnf": "cnf_exact2.cnf",
+   "seed": 0,
+   "phase": "default",
+   "elapsed_s": null,
+   "error": null
+  }
+ },
+ "scratch_dir": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\c4free-sat-round38",
+ "scratch_bytes": 72605882,
+ "claims": [
+  "No SAT model and no UNSAT result in any run; bounded UNKNOWN only.",
+  "C4 tuples complete exactly 960400 with independent verification.",
+  "Kissat404 both configs crashed/KILLED_OR_CRASH without solver answer; others timed out.",
+  "50k-conflict CaDiCaL195 diagnostic UNKNOWN in 44.433s with 268 restarts, 50000 conflicts, 55832 decisions, 2783380 propagations."
+ ]
+}
