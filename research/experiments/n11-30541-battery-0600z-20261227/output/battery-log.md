@@ -164,3 +164,18 @@
 - 16/62 done, 16 LOSS(2), WIN 0; fixed audit 16/16 PASS
   0 FAIL; runner r3 continues (897764 + 901402 in flight),
   STOP_AT_WIN active.
+- 18:14:43Z orphan takeover (1800z lane): last battery publish ck7
+  7ab96284 13:12:01Z (16/62), ~5h silence vs the ~120 min orphan
+  bar; runner r3 dead with the 1130z recovery session sandbox,
+  in-flight 897764 + 901402 resume-safe cold (no done markers
+  published); published ground truth 16/62 done, 16 LOSS(2),
+  WIN 0; bridge 99/99 git-blob-exact (13 kit files + 16
+  published per-key raw sets x5 + battery-log + raw-k18cal pair +
+  runner-r1/r2/r3 logs); engine pins unchanged (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce);
+  k18cal TAKEOVER3 bracket PASS 18:14:43Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOv 66,792 clean); fixed audit 16/16 PASS
+  0 FAIL; runner r4 relaunch next (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached); measurement ownership moves
+  to the 1800z sandbox lineage, foreign publish triggers yield.

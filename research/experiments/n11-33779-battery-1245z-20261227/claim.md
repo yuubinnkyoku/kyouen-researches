@@ -109,3 +109,25 @@ protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
 detached) from 10/62 (10 LOSS(2), WIN 0) on 948996 + 949533
 cold. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch.
+
+Takeover addendum (1800z, 2026-12-27): orphan takeover of this
+battery - the 1245z lane's runner r2 died with its session sandbox
+after ck6 (f8248614 14:31:01Z, 15/62); ~4h publish silence vs the
+~120 min orphan bar (12741/23766/20117/26781/29762/33069/30541/
+32518 takeover precedents). Kit re-bridged 93/93 git-blob-exact
+from main (18 kit files incl. the 15 published per-key raw sets
+x5 + battery-log + raw-k18cal pair + runner-r1/r2 logs), engine
+pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce), k18cal TAKEOVER bracket PASS 18:32:59Z
+(gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean; wall_s inflated
+to 52/40s by the co-hosted 30541 maxpar-2 runners, node counts
+unchanged), fixed audit 15/15 PASS 0 FAIL. In-flight 934096 +
+781372 resume-safe cold (no done markers published). Runner r3
+(maxpar 1 - this host also runs the 30541 battery at maxpar 2,
+3 node procs total on 2 cores within the lane guideline,
+STOP_AT_WIN, budget 100000s, setsid detached) continues from
+15/62; measurement ownership moves to the 1800z sandbox lineage,
+foreign publish triggers yield per the first-claim precedent.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch.
