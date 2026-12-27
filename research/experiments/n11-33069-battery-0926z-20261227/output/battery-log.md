@@ -74,3 +74,27 @@
   5th key, cold-start. ALL 4 dual keys measured LOSS(2) @15M
   standard clean: dual wave complete, 5/62 LOSS(2), WIN 0.
   815787 + 738937 in flight.
+- 09:51:49Z 738937 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,114,762 4/4 result=2, third A/B
+  pair-identical 3,588,700 / ttHits 1,965,775 / ttOv 143,817
+  clean result=2; legal 104=104 PASS). Not dual. 6th key,
+  cold-start.
+- 09:53:36Z 815787 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,704,245 4/4 result=2, third A/B
+  pair-identical 6,662,578 / ttHits 3,605,159 / ttOv 2,473,066
+  clean result=2; legal 111=111 PASS). Not dual. 7th key,
+  cold-start.
+- 09:56:43Z 633969 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,178,279 4/4 result=2, third A/B
+  pair-identical 4,810,870 / ttHits 2,660,131 / ttOv 784,819
+  clean result=2; legal 102=102 PASS). Not dual. 8th key,
+  cold-start.
+- 10:02:51Z 945114 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,669,038 4/4 result=2, third A/B
+  pair-identical 7,771,773 / ttHits 4,187,171 / ttOv 3,577,761
+  clean result=2; legal 101=101 PASS). Not dual. 9th key,
+  cold-start. 9/62 LOSS(2), WIN 0. 943251 + 923735 in flight
+  (note: from ~10:03Z this host also runs the 29762 takeover
+  runner r4 at maxpar 2 - 4 node processes on 2 cores, within
+  the lane 4-parallel guideline; per-key wall time roughly
+  doubles, node counts unaffected).
