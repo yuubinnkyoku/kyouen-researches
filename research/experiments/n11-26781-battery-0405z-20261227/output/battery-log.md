@@ -182,3 +182,23 @@
   raw-k18cal files, pins identical to all three earlier
   brackets). Fixed audit 28/28 PASS 0 FAIL (audit-ck14-0805z.log,
   published with ck14).
+- 12:06:03Z orphan takeover (1130z lane, second battery of the
+  session): last battery publish ck15 b5916751 09:53:24Z,
+  ~134 min silence vs the ~120 min orphan bar
+  (12741/23766/20117/29762/33069/30541 takeover precedents);
+  runner r5 dead with the 0805z session sandbox, in-flight
+  810161 + 806746 resume-safe cold (no done markers published);
+  published ground truth 31/62 done, 31 LOSS(2), WIN 0; bridge
+  171/171 blob-sha1-exact (16 kit files + 31 published per-key
+  raw sets x5 + battery-log + raw-k18cal pair; 20 historical
+  audit/k18cal/runner logs already on main not re-bridged);
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce); k18cal TAKEOVER bracket
+  PASS 12:06:03Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+  third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean; wall x2-3
+  vs solo disclosed - 4 node processes on 2 cores with the
+  30541 r2 runner, within the 4-parallel guideline); fixed
+  audit 31/31 PASS 0 FAIL; runner r6 relaunch next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached); measurement
+  ownership moves to the 1130z sandbox lineage, foreign
+  publish triggers yield.
