@@ -152,3 +152,16 @@
   104=104. Non-dual. 14/62 done, 14 LOSS(2), WIN 0; fixed
   audit 14/14 PASS 0 FAIL; 829032 + 880502 in flight (runner
   r4, 1907z takeover lane).
+- ~20:07Z env reset (7th wave) killed runner r4 mid-flight with
+  its session sandbox (same failure class as the ~13:45Z wave).
+  In-flight 829032 + 880502 resume-safe cold (no done markers);
+  zero completed-but-unpublished keys - all 6 r4-era keys were
+  published at ck5-ck9 (measured-evidence loss ZERO). Recovery:
+  kit re-bridged 90/90 blob-sha1-exact from main, engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal
+  RECOVERY3 bracket PASS 20:21:53Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199/ttHits 1,825,665/ttOv
+  66,792 clean; solo wall 14-15s), fixed audit 14/14 PASS
+  0 FAIL. Runner r5 relaunch (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached) on 829032 + 880502 cold.
