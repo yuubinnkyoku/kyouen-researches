@@ -296,8 +296,7 @@ function main() {
 
   audit.pass = true;
   const out = JSON.stringify(audit, null, 2);
-  require('fs').writeFileSync('output/audit.json', out + '
-');
+  require('fs').writeFileSync('output/audit.json', out + '\n');
   console.log(out);
   console.log('AUDIT PASS');
 }

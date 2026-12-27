@@ -79,3 +79,21 @@ K3539 S4 の数値を再現 (653/2389・3パターン {578,74,1}・位置含有)
 
 11×11空盤UNKNOWN不変・verdicts不消費・全row adoption-pending scratch・
 WIN/LOSS adjudicationはchain-owner専権・check.py/build.py未実行 (慣例開示)・PC到達不可。
+
+## fixup 4 (1115z): verify.js 再push (fixup 2版は構文エラー)
+
+- fixup 2 で push した verify.js とローカルのクリーン版 (audit.json を生成した版) の
+  1バイト差の正体を確定: 末尾付近の writeFileSync(..., out + '\n') の文字列リテラル中の
+  \n (backslash+n の2文字) が、push コードへのテンプレートリテラル転写で生の改行
+  (0x0A) 1文字に化けていた。単引用文字列内の生改行は JavaScript の構文エラーで、
+  fixup 2 版は node で実行不能だった (出版済み audit.json はローカルのクリーン版が
+  生成しており、この破損とは独立に有効)。
+- 対処: ローカルのクリーン版 (sha256 620e624e..., 12842 bytes, audit.json の
+  byte-identical 再現確認済み) を正本として再push し、MANIFEST-sha256 の verify.js 行を
+  実ファイルのハッシュに更新した。
+- lesson (公開運用lessonの強化): ファイル内容を push コードに埋め込む際、
+  バックスラッシュ列を含む内容をテンプレートリテラルに直接貼ってはならない。
+  今回は (1) 出版済みファイルを fetch し sha256+バイト長で同一性検証、
+  (2) 既知の1バイト差 (インデックス特定済み) をプログラム的に修復、
+  (3) 修復結果の sha256 をローカル実測と照合、の3段ガードを通ってから push した
+  (手転写を完全排除)。
