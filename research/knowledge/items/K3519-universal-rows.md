@@ -31,6 +31,9 @@ relations:
 - type: related
   target: K3513
   note: 1-free族のband (2トークンbody支配・全域R) と本定理の普遍窓 (低t限定・全族) は補完的。band内の行の値の普遍窓部分が本定理で説明される
+- type: related
+  target: K3520
+  note: 同日続編 (addendum)。c_s–PM恒等式 (1点例外・機械が検出)・HAS-1還元・FAR-EQUIV・ODD-EXACT (奇数和のPM-EXACT-IF-1全称証明)・EVEN-EXACT (偶数和・1が2個以上) が本定理を土台に証明された。例外点c_s(s)=0がODD-EXACTの証明の要
 artifacts:
 - path: research/experiments/universal-rows-0645z-20261227/verify.js
   role: verifier

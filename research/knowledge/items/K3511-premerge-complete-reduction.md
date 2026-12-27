@@ -25,6 +25,9 @@ relations:
 - type: related
   target: K3519
   note: 降下プログラムがK3519補題AB (A/B子普遍値2(u mod 2)) で完了 (レベルk制約ファミリーの一般形を経由せず直接閉じた)。L1(s)・PM-NEAR・MERGE-GENERAL還元がすべて無条件化しK3510主予想はproved昇格。本項目のfar-2個数規則 (一般族)・PM-EXACT-IF-1 (遠方を含む完全形) は普遍窓[0,z+1]の外で予想のまま (2トークン族の個数規則はK3512で無条件proved)
+- type: related
+  target: K3520
+  note: 本項目主命題のm=1スライス (K=0・PM-EXACT-IF-1) のうちs奇 (全称) とs偶・1が2個以上 (全称) がK3520 (ODD-EXACT/EVEN-EXACT・補題C-PM/HAS-1還元/FAR-EQUIV) でprovedに。残るm=1クラス (s偶・1ちょうど1個・|X|>=3) はsigma回避条件 (行s-2) に帰着済み。一般族 (min>=2) のfar-2個数規則は引き続き予想
 artifacts:
 - path: research/experiments/premerge-complete-reduction-0505z-20261227/verify.js
   role: verifier
@@ -148,5 +151,6 @@ A子 (sum s-1 のレベルk-1)・B子 (レベルk-2)・C子 (レベルk+1) に�
 
 - 全称は予想 (s<=18完全+s=19,20スポット)。定理R/F/N/Gは条件付き (s<=19で条件充足済み)。
 - 降下はK3519で完了し、定理R/F/N/Gの条件 (merge at sum s-1) は全称で充足 (K3510主予想はproved昇格)。本項目の主命題 (far-2個数を含む完全形) は引き続き予想。
+- 追記 (同日 0645z addendum・K3520): m=1スライス (K=0) のうちs奇とs偶・1が2個以上はK3520でproved。残るm=1クラス (s偶・1ちょうど1個・|X|>=3) は行s-2のsigma回避条件に帰着済み (s<=18実証)。
 - 標準11×11の空盤・二石rootは範囲外かつUNKNOWNのまま。verdicts不消費・adoption-pending。
 - 行 s-1 自身の閉形式 (rhō の明示形) は未導出。check.py/build.py未実行 (慣例開示)。

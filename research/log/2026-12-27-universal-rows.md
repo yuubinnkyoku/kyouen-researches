@@ -77,3 +77,83 @@ verify.js) を GitHub から取得し MANIFEST-sha256 で全照合 (865b2f71/0be
 4. 11×11 空盤 UNKNOWN 不変・verdicts不消費・全row adoption-pending scratch・
    WIN/LOSS adjudication は chain-owner 専権・check.py/build.py 未実行 (慣例開示)・
    PC到達不可 (scheduled task)。
+
+## Addendum (同日続編・同セッション): PM-EXACT-IF-1 崩壊 (前半)・K3520
+
+### 経緯
+
+1. **c_s 恒等式の調査**: 次レーン標的 PM-EXACT-IF-1 の攻略入力として
+   c_s(u) = v(s-1,s,u) (merge行の値) と PM(s-1,u) の関係を手計算したところ
+   「全点一致」に見えたが、機械照合が **u=s (s奇) の1点例外** (c_s=0, PM=2) を検出。
+   手計算の閉形式一致主張は機械照合まで信用しない教訓の再確認。
+   例外は定理Uの窓 (u<=s-1) の外で K3519 本体に影響なし。
+2. **HAS-1 還元の発見**: has-1 X の rho = H(·;X;s-1) の子は
+   A子 = IH (PM-EXACT-IF-1 at s-1) による PM 値・B子 = merge 行値 c_s (MERGE-GENERAL
+   proved)・C子 = 1⊕sigma (行s-2) で、C-PM 恒等式により mex が2項に崩壊。
+   全1族は A子がなく無条件 (sigma(s)=2 は K3509 CF)。1-free 族は A子の far-2 により
+   同式が破れる (特異性を fail-closed 電池で確認)。
+3. **FAR-EQUIV の発見**: 定理R (前提 merge at s-1 は K3519 で無条件化済み) を z=s で
+   使うと行 s = PM 全域が rho の遠方回避条件 (s偶: u>=s+1 で≠1・s奇: u>=s で≠0)
+   と同値になることを場合分けで発見。近傍側は定理Uで常に成立。
+4. **ODD-EXACT**: s奇では B子 c_s(u-1)=0 (u-1>=s-1・例外点込み) により遠方回避が
+   **自動**。PM-EXACT-IF-1 の奇数和半分が全称証明された。例外点 c_s(s)=0 が
+   u=s+1 で 0 を供給する要である (c_s が PM どおり 2 なら sigma(s)≠1 のとき
+   mex が 0 になり得る)。手計算の「誤り」を機械が訂正し、訂正後の真実がより
+   強い定理の部品になった好例。
+5. **EVEN-EXACT**: s偶では u>=s+1 で A/B子が全て 1 に崩壊 (A子 = 定理OE による
+   PM(s-1,u-1)=1・B子 = c_s=1) し、rho(u)=mex{1,1⊕sigma(u-1)}。遠方条件は
+   sigma(v)≠1 (v>=s) に帰着し、v=s は window edge (A子=1)・v>=s+1 は
+   X\{1} への定理OE 適用 (B子=1) で閉じる。1 を 2 個以上持つ族が全称証明された。
+6. **残るケースの正確な局所化**: s偶・1ちょうど1個・|X|>=3 のみ未解決
+   (2トークンは K3512 で proved)。sigma(v)≠1 (v>=s+1) の子は
+   A子 = has-1 奇数和族の rho 行の遠方・B子 = 1-free 奇数和族の pre-merge 行の遠方
+   (定理F で {1,2})・C子 = 行 s-3 (K3515/K3516 領域) で、K3513-K3516 の band 構造との
+   統合が次レーンの標的。
+
+### 検証結果 (addendum分・全PASS)
+
+- U8 C-PM: 6,726点。U9 HR: s=3..18 全 has-1 族 84,369点。U9b 全1族無条件: 3,431点。
+  U9c 1-free 特異性: 89違反 (>0 要求)。U10 ODD-EXACT 完全 (s奇3..19): 35,686点。
+  U11 EVEN-EXACT 完全 (s偶4..18・1>=2個): 19,987点。U12 残りケース (経験的):
+  5,345+4,173点。U13 far 回避: 35,165点。U14 偶数一様式: 10,199点。
+  U15 子値部品: 44,616点。TAMPL T6/T7 (far 回避偶奇反転): 2,406/1,665違反検知。
+- 独立Python (A1-A4: C-PM・ODD-EXACT・EVEN-EXACT・far回避): 24,213点 bad 0。
+- 決定性: audit.json 2回実行 byte-identical
+  (sha256 7d47ba49b213f09f4009568b4c382b2e9c2cd461ff2096bb831e2e6674700a2e)。
+- 実行時間: verify.js 約12秒 (addendum込み・node v22)。
+
+### 出版 (addendum・1コミット)
+
+- research/experiments/universal-rows-0645z-20261227/: report.md §8 追記・
+  verify.js U8-U15+T6/T7 拡張・xcheck.py A1-A4 拡張・output/audit.json・
+  output/xcheck.txt 更新・MANIFEST-sha256 再生成
+  (engine.js/vtoken.js/cf.js は不変・sha256 照合済み)。
+- research/knowledge/items/K3520-pm-exact-odd-and-two-ones.md (status: proved)。
+- K3510: 昇格節に追記 (PM-EXACT-IF-1 の s奇・s偶1>=2個 が proved に)。
+- K3511: relations に K3520 追記・限界節に追記 (m=1 スライスの進捗)。
+- K3519: relations に K3520 追記 (続編)。
+
+### 教訓 (addendum)
+
+- (e) **恒等式主張は例外点まで機械で掃く**: 「c_s = PM(s-1,·)」は 6,726 点中
+  1 点だけ違った。1点例外が後の ODD-EXACT の証明の要になったように、例外の
+  正確な位置と値は本質的情報。
+- (f) **還元の向きを逆にすると自動性が見える**: 「行 s = PM を示す」から
+  「行 s = PM ⟺ rho の遠方回避」に変えると、s奇では B子の構造だけで回避が
+  自動になる。同値形で書いて初めて証明負担が消える箇所が見える。
+- (g) **定理の適用先を子に下ろす**: 定理OE を「族 X の行」でなく
+  「A子 X_{x-1} の pre-merge 行」「sigma の B子 X\{1} の pre-merge 行」に適用する
+  ことで EVEN-EXACT が閉じた。証明済み定理の適用単位をファイバー分解で細かくする。
+
+### 次回レジューム (更新)
+
+1. **残るケース**: s偶・1ちょうど1個・|X|>=3 の sigma(v)≠1 (v>=s+1)。
+   入力: K3515 (行 s-3 偏差構造: 連続奇数Rブロック・端 R=2s-3)・K3516 (band-edge
+   START 規則: start=s+1+(s%2) 等)・K3513 (1-free band・2トークンbody支配)・
+   定理F (B子∈{1,2})。C子 = 1⊕H(v-1;X;s-3) が K3515 の偏差ブロックとどう噛み合うか。
+2. 一般族 (min>=2) の far-2 個数規則 K=floor((min+s%2-1)/2) は K3520 後も未解決
+   (PM-COLLAPSE 予想条件付き・K3512 線)。
+3. K番号は K3521 以降 (push直前に最新mainで再確認)。
+4. 11×11 空盤 UNKNOWN 不変・verdicts不消費・全row adoption-pending scratch・
+   WIN/LOSS adjudication は chain-owner 専権・check.py/build.py 未実行 (慣例開示)・
+   PC到達不可 (scheduled task)。

@@ -104,6 +104,10 @@ H(R;X;z) = v(s,z,R)。
 本項目の Theorem A/Lemma T と K3511 の定理R/F/N/G (+ K0832 基底・s強帰納) で組み立てる。
 PM-EXACT-IF-1 と far-2 二分法の位置・個数は本項目内で引き続き予想
 (近傍部 PM-NEAR は全称 proved・2トークン個数規則は K3512 で無条件 proved)。
+追記 (同日 0645z addendum・K3520): PM-EXACT-IF-1 のうち s 奇 (全称) と
+s 偶・1 が 2 個以上 (全称) が K3520 (ODD-EXACT/EVEN-EXACT) で proved に。
+残る予想は s 偶・1 ちょうど 1 個・|X|>=3 の 1 クラス (sigma 回避条件に帰着済み) と
+1-free 族の far-2 二分法。
 
 ## 証明済み成分 (詳細はreport.md)
 

@@ -49,6 +49,64 @@
    "points": 1743,
    "bad": 0,
    "failExamples": []
+  },
+  "U8-c-pm-identity": {
+   "points": 6726,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U9-has1-reduction": {
+   "points": 84369,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U9b-allones-unconditional": {
+   "points": 3431,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U9c-1free-specificity": {
+   "points": 7143,
+   "bad": 0,
+   "violations": 89,
+   "note": "violations>0 required (has-1 specificity)"
+  },
+  "U10-odd-exact": {
+   "points": 35686,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U11-even-exact-2ones": {
+   "points": 19987,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U12-one1-rows-pm": {
+   "points": 5345,
+   "bad": 0,
+   "failExamples": [],
+   "note": "open case (conjecture region): empirical, not proved"
+  },
+  "U12-one1-sigma-avoid1": {
+   "points": 4173,
+   "bad": 0,
+   "failExamples": [],
+   "note": "reduction condition verified empirically"
+  },
+  "U13-far-avoidance": {
+   "points": 35165,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U14-even-rho-formula": {
+   "points": 10199,
+   "bad": 0,
+   "failExamples": []
+  },
+  "U15-child-ingredients": {
+   "points": 44616,
+   "bad": 0,
+   "failExamples": []
   }
  },
  "all": "PASS",
@@ -71,6 +129,14 @@
   },
   "T5_range_shrink": {
    "violations": 9,
+   "detected": true
+  },
+  "T6_far_avoid_even_wrong": {
+   "violations": 2406,
+   "detected": true
+  },
+  "T7_far_avoid_odd_wrong": {
+   "violations": 1665,
    "detected": true
   }
  },

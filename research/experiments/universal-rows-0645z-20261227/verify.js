@@ -14,7 +14,22 @@
 //   U5  PM-NEAR: s=3..18 all multisets: row s === PM on [0,M]. + spots s=19,20.
 //   U6  MERGE rows spot: s=19,20 families: z=s+1..s+3, R<=s+z+n-2 (T-CSUM complete): H=v(s,z,R).
 //   U7  all-ones CF cross (K3509 proved): k=3..20, z<=k-1, t<=z+1: CF===pattern.
-//   TAMPL tamper battery T1-T5 (all must be DETECTED).
+// ADDENDUM (same session, part 2): c_s-PM identity, HAS-1 reduction, FAR-EQUIV, ODD-EXACT, EVEN-EXACT.
+//   U8  C-PM identity: c_s(u)=v(s-1,s,u)===PM(s-1,u) for all u except (s odd, u=s): c_s=0, PM=2. s<=60.
+//   U9  HAS-1 REDUCTION (Lemma HR): s=3..18 all has-1 families, t<=3s+24:
+//       rho(t)=mex{PM(s-1,t-1),1^sigma(t-1)}; t=s+1 (s odd): mex{0,2,1^sigma(s)}.
+//   U9b all-ones HR unconditional (no IH needed: no A-children) s=2..40 + sigma(s)=2 (s odd, CF cross).
+//   U9c 1-free specificity: 1-free families must VIOLATE the has-1 reduction (violations>0 required).
+//   U10 ODD-EXACT (proved): s odd 3..19 all has-1 families: row s === PM(s,.) COMPLETE (R<=2s+n-2,
+//       tail R>=2s+n-1 is s%2=PM far by K1312 T-CSUM).
+//   U11 EVEN-EXACT (proved): s even 4..18, families with >=2 ones: row s === PM complete.
+//   U12 ONE-1 open case (empirical): s even, exactly one 1, |X|>=3: row s === PM complete +
+//       sigma(v)!=1 for v>=s (the reduction condition; verified, not proved).
+//   U13 FAR-AVOIDANCE (FE far side): s=3..18 has-1: s even rho(u)!=1 (u>=s+1); s odd rho(u)!=0 (u>=s).
+//   U14 even-s uniform formula: rho(u)=mex{1,1^sigma(u-1)} for u>=s+1 (s even, has-1).
+//   U15 proof ingredients: s odd: B-children of (u;X;s-1), u>=s, all 0; s even: A-children (x>=2)
+//       and B-children of (u;X;s-1), u>=s+1, all 1.
+//   TAMPL tamper battery T1-T7 (all must be DETECTED; T6/T7 = far-avoidance parity swaps).
 // Determinism: audit JSON byte-identical across runs (caller runs twice).
 const { H, Hraw } = require('./engine.js');
 const { v, q } = require('./vtoken.js');
@@ -208,6 +223,213 @@ let u1pts = 0, u1bad = 0; const u1fail = [];
   rec('U7-all-ones-cf-cross', pts, bad, { failExamples: fails });
 }
 
+// ---------- U8: C-PM identity (addendum Lemma C-PM) ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 2; s <= 60; s++) for (let u = 0; u <= 3 * s + 20; u++) {
+    pts++;
+    const cs = v(s - 1, s, u), pm = PMv(s - 1, u);
+    const expectSame = !(s % 2 === 1 && u === s);
+    const ok = expectSame ? cs === pm : (cs === 0 && pm === 2);
+    if (!ok) { bad++; if (fails.length < 8) fails.push(`s=${s} u=${u} cs=${cs} pm=${pm}`); }
+  }
+  rec('U8-c-pm-identity', pts, bad, { failExamples: fails });
+}
+
+// ---------- U9: HAS-1 REDUCTION (addendum Lemma HR) ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 3; s <= 18; s++) {
+    for (const X of multisets(s, 2)) {
+      if (!X.includes(1)) continue;
+      const Rmax = 3 * s + 24;
+      for (let t = 1; t <= Rmax; t++) {
+        pts++;
+        const rho_t = H(t, X.slice(), s - 1);
+        const sig = H(t - 1, X.slice(), s - 2);
+        let pred;
+        if (s % 2 === 1 && t === s + 1) pred = mexOf(new Set([0, 2, 1 ^ sig]));
+        else pred = mexOf(new Set([PMv(s - 1, t - 1), 1 ^ sig]));
+        if (rho_t !== pred) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) t=${t} got=${rho_t} pred=${pred}`); }
+      }
+    }
+  }
+  rec('U9-has1-reduction', pts, bad, { failExamples: fails });
+}
+
+// ---------- U9b: all-ones HR unconditional + sigma(s)=2 (s odd) ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 2; s <= 40; s++) {
+    const X = new Array(s).fill(1);
+    const Rmax = 3 * s + 24;
+    for (let t = 1; t <= Rmax; t++) {
+      pts++;
+      const rho_t = H(t, X.slice(), s - 1);
+      const sig = H(t - 1, X.slice(), s - 2);
+      let pred;
+      if (s % 2 === 1 && t === s + 1) pred = mexOf(new Set([0, 2, 1 ^ sig]));
+      else pred = mexOf(new Set([PMv(s - 1, t - 1), 1 ^ sig]));
+      if (rho_t !== pred) { bad++; if (fails.length < 8) fails.push(`s=${s} t=${t} got=${rho_t} pred=${pred}`); }
+    }
+    if (s % 2 === 1) {
+      pts++; if (H(s, X.slice(), s - 2) !== 2) { bad++; fails.push(`engine sigma(s)!=2 s=${s}`); }
+      pts++; if (CF(s, s - 2, s) !== 2) { bad++; fails.push(`CF sigma(s)!=2 s=${s}`); }
+    }
+  }
+  rec('U9b-allones-unconditional', pts, bad, { failExamples: fails });
+}
+
+// ---------- U9c: 1-free specificity (violations REQUIRED) ----------
+{
+  let pts = 0, viol = 0;
+  for (let s = 3; s <= 14; s++) {
+    for (const X of multisets(s, 2)) {
+      if (X.includes(1)) continue;
+      const Rmax = 3 * s + 24;
+      for (let t = 1; t <= Rmax; t++) {
+        pts++;
+        const rho_t = H(t, X.slice(), s - 1);
+        const sig = H(t - 1, X.slice(), s - 2);
+        let pred;
+        if (s % 2 === 1 && t === s + 1) pred = mexOf(new Set([0, 2, 1 ^ sig]));
+        else pred = mexOf(new Set([PMv(s - 1, t - 1), 1 ^ sig]));
+        if (rho_t !== pred) viol++;
+      }
+    }
+  }
+  rec('U9c-1free-specificity', pts, viol === 0 ? 1 : 0, { violations: viol, note: 'violations>0 required (has-1 specificity)' });
+}
+
+// ---------- U10: ODD-EXACT complete (s odd 3..19) ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 3; s <= 19; s += 2) {
+    for (const X of multisets(s, 2)) {
+      if (!X.includes(1)) continue;
+      const n = X.length, Rmax = 2 * s + n - 2;
+      for (let R = 0; R <= Rmax; R++) {
+        pts++;
+        if (H(R, X.slice(), s) !== PMv(s, R)) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) R=${R} got=${H(R, X.slice(), s)} pm=${PMv(s, R)}`); }
+      }
+    }
+  }
+  rec('U10-odd-exact', pts, bad, { failExamples: fails });
+}
+
+// ---------- U11: EVEN-EXACT (>=2 ones) complete ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 4; s <= 18; s += 2) {
+    for (const X of multisets(s, 2)) {
+      let c1 = 0; for (const x of X) if (x === 1) c1++;
+      if (c1 < 2) continue;
+      const n = X.length, Rmax = 2 * s + n - 2;
+      for (let R = 0; R <= Rmax; R++) {
+        pts++;
+        if (H(R, X.slice(), s) !== PMv(s, R)) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) R=${R}`); }
+      }
+    }
+  }
+  rec('U11-even-exact-2ones', pts, bad, { failExamples: fails });
+}
+
+// ---------- U12: ONE-1 open case (empirical) ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  let sigPts = 0, sigBad = 0; const sigFails = [];
+  for (let s = 4; s <= 18; s += 2) {
+    for (const X of multisets(s, 2)) {
+      let c1 = 0; for (const x of X) if (x === 1) c1++;
+      if (c1 !== 1 || X.length < 3) continue;
+      const n = X.length, Rmax = 2 * s + n - 2;
+      for (let R = 0; R <= Rmax; R++) {
+        pts++;
+        if (H(R, X.slice(), s) !== PMv(s, R)) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) R=${R}`); }
+      }
+      for (let vv = s; vv <= 2 * s + n + 6; vv++) {
+        sigPts++;
+        if (H(vv, X.slice(), s - 2) === 1) { sigBad++; if (sigFails.length < 8) sigFails.push(`s=${s} X=(${X.join(',')}) v=${vv}`); }
+      }
+    }
+  }
+  rec('U12-one1-rows-pm', pts, bad, { failExamples: fails, note: 'open case (conjecture region): empirical, not proved' });
+  rec('U12-one1-sigma-avoid1', sigPts, sigBad, { failExamples: sigFails, note: 'reduction condition verified empirically' });
+}
+
+// ---------- U13: FAR-AVOIDANCE on rho ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 3; s <= 18; s++) {
+    for (const X of multisets(s, 2)) {
+      if (!X.includes(1)) continue;
+      const n = X.length;
+      for (let u = s; u <= 2 * s + n + 6; u++) {
+        pts++;
+        const r = H(u, X.slice(), s - 1);
+        const ok = s % 2 === 0 ? !(u >= s + 1 && r === 1) : r !== 0;
+        if (!ok) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) u=${u} rho=${r}`); }
+      }
+    }
+  }
+  rec('U13-far-avoidance', pts, bad, { failExamples: fails });
+}
+
+// ---------- U14: even-s uniform rho formula ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 4; s <= 16; s += 2) {
+    for (const X of multisets(s, 2)) {
+      if (!X.includes(1)) continue;
+      const n = X.length;
+      for (let u = s + 1; u <= 2 * s + n + 6; u++) {
+        pts++;
+        const sig = H(u - 1, X.slice(), s - 2);
+        const pred = mexOf(new Set([1, 1 ^ sig]));
+        if (H(u, X.slice(), s - 1) !== pred) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) u=${u} got=${H(u, X.slice(), s - 1)} pred=${pred}`); }
+      }
+    }
+  }
+  rec('U14-even-rho-formula', pts, bad, { failExamples: fails });
+}
+
+// ---------- U15: proof ingredients (child values) ----------
+{
+  let pts = 0, bad = 0; const fails = [];
+  for (let s = 3; s <= 17; s += 2) {
+    for (const X of multisets(s, 2)) {
+      if (!X.includes(1)) continue;
+      const n = X.length;
+      const Y = X.slice(); const i = Y.indexOf(1); Y.splice(i, 1); Y.sort((a, b) => b - a);
+      for (let u = s; u <= 2 * s + n + 6; u++) {
+        pts++;
+        if (H(u - 1, Y, s) !== 0) { bad++; if (fails.length < 8) fails.push(`s=${s} X=(${X.join(',')}) u=${u} Bchild=${H(u - 1, Y, s)}`); }
+      }
+    }
+  }
+  for (let s = 4; s <= 16; s += 2) {
+    for (const X of multisets(s, 2)) {
+      if (!X.includes(1)) continue;
+      const n = X.length;
+      const seen = new Set();
+      for (let i = 0; i < X.length; i++) {
+        const x = X[i]; if (x < 2 || seen.has(x)) continue; seen.add(x);
+        for (let u = s + 1; u <= 2 * s + n + 6; u++) {
+          pts++;
+          const Y = X.slice(0, i).concat([x - 1], X.slice(i + 1)).sort((a, b) => b - a);
+          if (H(u - 1, Y, s - 1) !== 1) { bad++; if (fails.length < 8) fails.push(`A s=${s} X=(${X.join(',')}) x=${x} u=${u} val=${H(u - 1, Y, s - 1)}`); }
+        }
+      }
+      const Y = X.slice(); const i2 = Y.indexOf(1); Y.splice(i2, 1); Y.sort((a, b) => b - a);
+      for (let u = s + 1; u <= 2 * s + n + 6; u++) {
+        pts++;
+        if (H(u - 1, Y, s) !== 1) { bad++; if (fails.length < 8) fails.push(`B s=${s} X=(${X.join(',')}) u=${u} val=${H(u - 1, Y, s)}`); }
+      }
+    }
+  }
+  rec('U15-child-ingredients', pts, bad, { failExamples: fails });
+}
+
 // ---------- TAMPL: tamper battery (must all be DETECTED) ----------
 {
   // family: s=9, X=(5,4). Rows z=0..8 must follow pattern; tampered predictors must violate.
@@ -220,7 +442,20 @@ let u1pts = 0, u1bad = 0; const u1fail = [];
   const t3 = viol((t, z) => t <= z + 1 ? 2 * (t % 2) : 1);                    // anchor moved to z+2 (pattern extended)
   const t4 = viol((t, z) => t <= z ? 2 * (t % 2) : 2 * ((z + 1) % 2));       // P2 anchor -> 2 if s odd... z+1 parity
   const t5 = viol((t, z) => t <= z - 1 ? 2 * (t % 2) : 1);                    // P1 range shrunk by 1
-  audit.tamper = { T1_anchor_to_0: { violations: t1, detected: t1 > 0 }, T2_parity_swap: { violations: t2, detected: t2 > 0 }, T3_anchor_shift: { violations: t3, detected: t3 > 0 }, T4_anchor_2: { violations: t4, detected: t4 > 0 }, T5_range_shrink: { violations: t5, detected: t5 > 0 } };
+  // T6/T7: far-avoidance parity swaps (addendum FE): wrong-parity avoid conditions must be violated.
+  const fams = [];
+  for (let s = 3; s <= 12; s++) for (const X of multisets(s, 2)) if (X.includes(1)) fams.push([s, X]);
+  let t6 = 0; // claim "s even: rho(u)!=0 for u>=s+1" (wrong: real condition is !=1) -> count rho==0
+  let t7 = 0; // claim "s odd: rho(u)!=1 for u>=s+1" (wrong: real condition is !=0) -> count rho==1
+  for (const [s, X] of fams) {
+    const n = X.length;
+    for (let u = s + 1; u <= 2 * s + n + 6; u++) {
+      const r = H(u, X.slice(), s - 1);
+      if (s % 2 === 0 && r === 0) t6++;
+      if (s % 2 === 1 && r === 1) t7++;
+    }
+  }
+  audit.tamper = { T1_anchor_to_0: { violations: t1, detected: t1 > 0 }, T2_parity_swap: { violations: t2, detected: t2 > 0 }, T3_anchor_shift: { violations: t3, detected: t3 > 0 }, T4_anchor_2: { violations: t4, detected: t4 > 0 }, T5_range_shrink: { violations: t5, detected: t5 > 0 }, T6_far_avoid_even_wrong: { violations: t6, detected: t6 > 0 }, T7_far_avoid_odd_wrong: { violations: t7, detected: t7 > 0 } };
   for (const k of Object.keys(audit.tamper)) if (!audit.tamper[k].detected) { audit.all = 'FAIL'; badTotal++; }
 }
 
