@@ -1,0 +1,325 @@
+{
+ "controls": [
+  {
+   "kind": "round27_regression",
+   "target": 23,
+   "idx": 0,
+   "identical_clauses_and_metadata": true,
+   "nv": 5078,
+   "nclauses": 36672,
+   "m": 103
+  },
+  {
+   "kind": "round27_regression",
+   "target": 24,
+   "idx": 0,
+   "identical_clauses_and_metadata": true,
+   "nv": 5078,
+   "nclauses": 36672,
+   "m": 103
+  },
+  {
+   "kind": "round27_regression",
+   "target": 23,
+   "idx": 1,
+   "identical_clauses_and_metadata": true,
+   "nv": 5051,
+   "nclauses": 36489,
+   "m": 100
+  },
+  {
+   "kind": "round27_regression",
+   "target": 24,
+   "idx": 1,
+   "identical_clauses_and_metadata": true,
+   "nv": 5051,
+   "nclauses": 36489,
+   "m": 100
+  },
+  {
+   "kind": "round27_regression",
+   "target": 23,
+   "idx": 100,
+   "identical_clauses_and_metadata": true,
+   "nv": 5060,
+   "nclauses": 36558,
+   "m": 101
+  },
+  {
+   "kind": "round27_regression",
+   "target": 24,
+   "idx": 100,
+   "identical_clauses_and_metadata": true,
+   "nv": 5060,
+   "nclauses": 36558,
+   "m": 101
+  },
+  {
+   "kind": "round27_regression",
+   "target": 23,
+   "idx": 7890,
+   "identical_clauses_and_metadata": true,
+   "nv": 5060,
+   "nclauses": 36534,
+   "m": 101
+  },
+  {
+   "kind": "round27_regression",
+   "target": 24,
+   "idx": 7890,
+   "identical_clauses_and_metadata": true,
+   "nv": 5060,
+   "nclauses": 36534,
+   "m": 101
+  },
+  {
+   "kind": "round27_regression",
+   "target": 23,
+   "idx": 16806,
+   "identical_clauses_and_metadata": true,
+   "nv": 5087,
+   "nclauses": 36710,
+   "m": 104
+  },
+  {
+   "kind": "round27_regression",
+   "target": 24,
+   "idx": 16806,
+   "identical_clauses_and_metadata": true,
+   "nv": 5087,
+   "nclauses": 36710,
+   "m": 104
+  },
+  {
+   "kind": "target22_smoke",
+   "idx": 0,
+   "crossers": [
+    1,
+    13,
+    19,
+    22,
+    29,
+    36,
+    43,
+    50
+   ],
+   "m": 103,
+   "nv": 5078,
+   "base_nv": 4138,
+   "nclauses": 36672,
+   "base_clauses": 12285,
+   "card_x": [
+    3692,
+    20705
+   ],
+   "card_y": [
+    940,
+    3682
+   ]
+  },
+  {
+   "kind": "target22_smoke",
+   "idx": 7890,
+   "crossers": [
+    1,
+    13,
+    19,
+    25,
+    31,
+    36,
+    43,
+    51
+   ],
+   "m": 101,
+   "nv": 5060,
+   "base_nv": 4136,
+   "nclauses": 36534,
+   "base_clauses": 12213,
+   "card_x": [
+    3692,
+    20705
+   ],
+   "card_y": [
+    924,
+    3616
+   ]
+  },
+  {
+   "kind": "target22_smoke",
+   "idx": 9219,
+   "crossers": [
+    1,
+    13,
+    19,
+    25,
+    34,
+    42,
+    44,
+    50
+   ],
+   "m": 126,
+   "nv": 5317,
+   "base_nv": 4161,
+   "nclauses": 38339,
+   "base_clauses": 12782,
+   "card_x": [
+    3692,
+    20705
+   ],
+   "card_y": [
+    1156,
+    4852
+   ]
+  },
+  {
+   "kind": "target22_smoke",
+   "idx": 16806,
+   "crossers": [
+    1,
+    13,
+    19,
+    28,
+    35,
+    42,
+    49,
+    56
+   ],
+   "m": 104,
+   "nv": 5087,
+   "base_nv": 4139,
+   "nclauses": 36719,
+   "base_clauses": 12290,
+   "card_x": [
+    3692,
+    20705
+   ],
+   "card_y": [
+    948,
+    3724
+   ]
+  },
+  {
+   "kind": "a24_positive_sat",
+   "idx": 7890,
+   "sat": true,
+   "wall_s": 0.2968,
+   "stats": {
+    "restarts": 66,
+    "conflicts": 4566,
+    "decisions": 5518,
+    "propagations": 1040720
+   },
+   "nv": 5060,
+   "nclauses": 36534,
+   "P": [
+    0,
+    64,
+    91,
+    95,
+    144,
+    148,
+    159,
+    168,
+    170,
+    176,
+    192,
+    225,
+    241,
+    268,
+    281,
+    291,
+    308,
+    313,
+    337,
+    352,
+    365,
+    374,
+    383,
+    391
+   ],
+   "N": [
+    1,
+    13,
+    19,
+    25,
+    31,
+    36,
+    43,
+    51,
+    70,
+    88,
+    151,
+    161,
+    163,
+    173,
+    178,
+    227,
+    270,
+    282,
+    306,
+    315,
+    355,
+    370,
+    373,
+    381
+   ]
+  },
+  {
+   "kind": "tracked_round25_a24_forced_projection",
+   "sat": true,
+   "projected_equals_tracked": true,
+   "P": [
+    0,
+    74,
+    87,
+    92,
+    114,
+    129,
+    141,
+    166,
+    183,
+    191,
+    202,
+    218,
+    242,
+    278,
+    281,
+    290,
+    301,
+    314,
+    326,
+    337,
+    352,
+    369,
+    391,
+    393
+   ],
+   "N": [
+    1,
+    13,
+    19,
+    25,
+    31,
+    36,
+    43,
+    51,
+    73,
+    88,
+    115,
+    128,
+    163,
+    188,
+    201,
+    221,
+    280,
+    285,
+    297,
+    312,
+    328,
+    355,
+    370,
+    394
+   ]
+  }
+ ]
+}

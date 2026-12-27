@@ -1,0 +1,79 @@
+{
+ "round": 28,
+ "task": "task-128",
+ "date_jst": "2026-12-27",
+ "target_a": 21,
+ "nn": 13,
+ "x_sum": 20,
+ "y_sum": 13,
+ "deliverable": "scratch/drat-a21-round28/ (scratch-only; no commits, no tracked edits)",
+ "tools": {
+  "python": "3.12.13",
+  "pysat": "1.9.dev27",
+  "solver": "pysat.solvers.Cadical195 (CaDiCaL 1.9.5 via PySAT 1.9.dev27), with_proof=True",
+  "gcc": "gcc (Rev8, Built by MSYS2 project) 15.2.0",
+  "xz_cli": "xz (XZ Utils) 5.8.1",
+  "lzma": "python stdlib lzma preset=6 (XZ container)",
+  "os": "Windows"
+ },
+ "scratch_scripts_sha256": {
+  "encode.py": "d695ac24ab54398f0bb3ababa1ca8c76d6f94085664e79a2a7984d5cb3ef98f0",
+  "encode_worker_snapshot_round28.py": "d695ac24ab54398f0bb3ababa1ca8c76d6f94085664e79a2a7984d5cb3ef98f0",
+  "run_all.py": "c0763c2dd4948baa39c5aa63e6f1e99e77e378f2474bfbe825dc37fc60685e3a",
+  "summarize.py": "eee60c94840720c7ed3455be54407c168cfe198d0773f361dfc420414d70de43",
+  "reverify_sample.py": "ce596cf00066e3b7450ff3a4018e6a9c7e89e9c3a05d87026310891f6af922f0",
+  "preflight_round28.py": "b640f5154c5a65f2c1f9ba19bf7dd57ae0ae23228b6ed55d833ee32f852e47ba",
+  "postaudit_round28.py": "5dbfb98a55c35cd4e1cb69d9205bb5825a906d6a8ccc6b242b936b3dad11e7ea",
+  "finalize_round28.py": "8a1f784901f2c26d0309d24eadde6acc29b5dde2d2ebd8ccc6a78c279e36f867",
+  "render_reports_round28.py": "730dbbe01025c3fbe8346feab72f08f1e9329437f278099549c9f1d494ca2643",
+  "audit_tuples.py": "b67f9dc809777ca7ffce1cde9c035f262cb2a279514525886e225e40397aa0dc",
+  "common.py": "12b0eff70eb61a6184d3fd31905e4c7d909ba52f5c9b2d61d128ee82379cf048",
+  "verify_found.py": "dc1f6386d220b044e1b0dca134534cae05e87851994fda4dc3ef2e650b30a019",
+  "drat-trim.c": "78026871882de3f2fee66034e549e9c1a0a9a5291abd817d06f611f9ba0f355d",
+  "drat-trim.exe": "7f0c9b242deee46926836e3e58993f13795e6229e105488866f2fb1ce6943ec9"
+ },
+ "scratch_evidence_sha256": {
+  "preflight_round28.json": "f265b6c7b67a4ad1d7f8944e3c505df5451a1fdd4944965ad03df943f1ed2c07",
+  "preflight_round28.log": "2614de69635860ba6a51b17205f850c27a70834eed56b3687440123bfd3e5a4b",
+  "audit_tuples.json": "fed366f35396400b3d30c469f328eaf0aca0c903eef7df2f7ffba246bfebf441",
+  "audit_tuples.log": "196dd48521205b505a68651a3697dce6662f22d5a2157fc55714e9edc0e026c7",
+  "postaudit_round28.json": "0d5313ef86766dd71ee401d9204db4fe461ecab057e6e3e5ac9a8ab1f5aace84",
+  "results_summary.json": "716673491f7b6761490bdb255d4a9821973d71dbb6a194ed274e4112c7480b67",
+  "control_a24_idx7890_verify_input.json": "f8f74f4471cf841a1e22352b48cfe382ac55d2ab15baf625ce7a41b1f006f8e3",
+  "control_verify.log": "6915acc5688dd80d417d55e2d7aea4f06eb2b232386ab2760a1e8895ad71241d",
+  "drat_trim_round27_pilot.log": "a0d1e0559221f6f935c78b8da12daf2966317b45302ca6fab6a05486fdf56983"
+ },
+ "outputs_sha256": {
+  "full/results.tsv": "dadb9115a246bb87b425b3fd51e84fee504ced4db5f1658276c8cb3681bbc937",
+  "full/results_sorted.tsv": "9f2672a009dfa3cb084f49af826bc1f0c09f28487ebe9c4f80ea84080520139d",
+  "full/results_summary_all.json": "9d258d428a2b49feb57345e2c1d06922f5e121352db965b72bdad9e9dbebe923",
+  "full/reverify_sample.json": "b77157737dcb99538c0f13c784168d384e5bd1eddd63616fc2799e2c431a6b81",
+  "full/run_round28.log": "4c8faf8ecbab6f0b364b018c962fc8d0835f54d2474483f9527431af52031dc8"
+ },
+ "tracked_inputs_sha256": {
+  "research/experiments/w37-lrat-a23-round27-20261227/full/results_sorted.tsv": "f299553966bab9fe98344806d00054736290777b1be483e8ff68b4c9a3e668b9",
+  "research/experiments/w37-lrat-a23-round27-20261227/encode.py": "e860a9434085941da34ef40ff8d319d8ec3dedfae622a6fcc3679a4d96d25f1d",
+  "research/experiments/w37-lrat-a23-round27-20261227/run_all.py": "19d43077594c9d5b660111fb992ba8c9d77bba7d733ad91ae7f5de721ab43804",
+  "research/experiments/w37-lrat-a23-round27-20261227/summarize.py": "64b25576b678b255eb46c3f6f414ba214adb3b0f89adbc9864db299c6d432b0f",
+  "research/experiments/w37-lrat-a23-round27-20261227/reverify_sample.py": "bba117dbe6d34f53b3d1f0c1c3cbcea7b1deb62ded3fcdb6027d7e5ec24029be",
+  "research/experiments/w37-partial-a23-round25-20261227/geom.txt": "2678e285910db2c48095f564863e23ef72d566c9ebb955ef51234c5c3fb63d88",
+  "research/experiments/w37-partial-a23-round25-20261227/progress_final.tsv": "ac34c4fba7916097e4b35bb00217603c871b3d9d739847115713590c0a1528e9",
+  "research/experiments/w37-partial-a23-round25-20261227/pback_general.cpp": "a47c4581bbea741cb91a3e9e310c3eb6a853ca130f616909aeed49fde43a7eb4",
+  "research/experiments/w37-partial-a23-round25-20261227/control24_progress.tsv.FOUND.json": "b80c4cd701060c8ae096e3fa796ddabd6ff3308b1f673ac8ea9f8f735a0ccc76",
+  "research/experiments/w37-partial-a23-round25-20261227/verify_found.py": "dc1f6386d220b044e1b0dca134534cae05e87851994fda4dc3ef2e650b30a019",
+  "research/experiments/parabola-drat-trim-20261109/vendor/drat-trim.c": "78026871882de3f2fee66034e549e9c1a0a9a5291abd817d06f611f9ba0f355d",
+  "research/experiments/w37-quotient-exact-20261206/quotient.py": "90395c686167ba2d1c4f98b01804b0b8e839da4229b8a49f97c136763ad61c4d",
+  "research/experiments/w37-lrat-a23-round27-20261227/drat-trim.c": "78026871882de3f2fee66034e549e9c1a0a9a5291abd817d06f611f9ba0f355d"
+ },
+ "tracked_reference_notes": {
+  "round24_a21_target": "tracked round25 pback_general.cpp dispatch mode a21 => TARGET=21, NN=13; tuple enumeration identical 16807 (a=22..28,b=29..35,c=36..42,d=43..49,e=50..56); round25 README regressions confirm a21 matches tracked round24",
+  "round22_normalization": "tracked prior input, not reproved here; same 8-crosser normalization and 16807 tuples as round27 a23",
+  "drat_trim_exe": "scratch-built from tracked round27 copy of vendor drat-trim.c; source SHA256 equals tracked vendor; exe hash differs from round27's locally built exe hash, smoke-verified on tracked round27 pilot"
+ },
+ "frozen_encoder": {
+  "encode_py_sha256": "d695ac24ab54398f0bb3ababa1ca8c76d6f94085664e79a2a7984d5cb3ef98f0",
+  "snapshot_sha256": "d695ac24ab54398f0bb3ababa1ca8c76d6f94085664e79a2a7984d5cb3ef98f0",
+  "identical": true
+ },
+ "generated_at_jst": "2026-12-27 18:18:28"
+}

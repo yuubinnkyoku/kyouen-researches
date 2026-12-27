@@ -1,0 +1,55 @@
+{
+ "tuples": 16807,
+ "geom_matches_tracked": true,
+ "tuple_mapping_mismatches_round25": 0,
+ "tuple_mapping_mismatches_round24_a22": 0,
+ "skew0": 343,
+ "Z0": 56,
+ "outside": 336,
+ "C12_count_distribution": {
+  "96": 504,
+  "98": 2016,
+  "99": 3864,
+  "100": 5292,
+  "101": 3402,
+  "102": 672,
+  "103": 504,
+  "104": 504,
+  "111": 48,
+  "126": 1
+ },
+ "pos_count_distribution": {
+  "217": 1,
+  "232": 48,
+  "239": 504,
+  "240": 504,
+  "241": 672,
+  "242": 3402,
+  "243": 5292,
+  "244": 3864,
+  "245": 2016,
+  "247": 504
+ },
+ "r_distribution": {
+  "1": 2239488,
+  "2": 1306368,
+  "3": 435456,
+  "4": 90720,
+  "5": 12096,
+  "6": 1008,
+  "7": 48,
+  "8": 1
+ },
+ "outside_points_with_zero_y_incidences": 34560,
+ "tuples_with_zero_y_point": 11220,
+ "per_tuple_checks": [
+  "crossers pairwise skew",
+  "line0 crossings exact points0..7 with1,13,19 at0,1,2",
+  "|Z0|=56",
+  "C12 == r0 candidates skew to line0 and all crossers",
+  "C12 avoids Z0/line0",
+  "every Z0 point has exactly7 positive candidates",
+  "every outside point has exactly7 x candidates"
+ ],
+ "elapsed_s": 39.56
+}

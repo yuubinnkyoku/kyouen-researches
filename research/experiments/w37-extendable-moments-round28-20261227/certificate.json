@@ -1,0 +1,244 @@
+{
+ "S0": {
+  "L0": 57,
+  "Linf": 0,
+  "indices": [
+   0,
+   57,
+   67,
+   77,
+   80,
+   90,
+   93,
+   103,
+   106,
+   116,
+   126,
+   129,
+   139,
+   142,
+   152,
+   155,
+   165,
+   175,
+   178,
+   188,
+   191,
+   201,
+   204,
+   214,
+   224,
+   227,
+   237,
+   240,
+   250,
+   253,
+   263,
+   273,
+   276,
+   286,
+   289,
+   299,
+   302,
+   312,
+   322,
+   325,
+   335,
+   338,
+   348,
+   351,
+   361,
+   371,
+   374,
+   384,
+   387,
+   397
+  ],
+  "is_spread": true,
+  "line_t_to_index": {
+   "[0, 0]": 57,
+   "[0, 1]": 253,
+   "[0, 2]": 106,
+   "[0, 3]": 302,
+   "[0, 4]": 155,
+   "[0, 5]": 351,
+   "[0, 6]": 204,
+   "[1, 0]": 103,
+   "[1, 1]": 299,
+   "[1, 2]": 152,
+   "[1, 3]": 348,
+   "[1, 4]": 201,
+   "[1, 5]": 397,
+   "[1, 6]": 250,
+   "[2, 0]": 93,
+   "[2, 1]": 289,
+   "[2, 2]": 142,
+   "[2, 3]": 338,
+   "[2, 4]": 191,
+   "[2, 5]": 387,
+   "[2, 6]": 240,
+   "[3, 0]": 90,
+   "[3, 1]": 286,
+   "[3, 2]": 139,
+   "[3, 3]": 335,
+   "[3, 4]": 188,
+   "[3, 5]": 384,
+   "[3, 6]": 237,
+   "[4, 0]": 80,
+   "[4, 1]": 276,
+   "[4, 2]": 129,
+   "[4, 3]": 325,
+   "[4, 4]": 178,
+   "[4, 5]": 374,
+   "[4, 6]": 227,
+   "[5, 0]": 77,
+   "[5, 1]": 273,
+   "[5, 2]": 126,
+   "[5, 3]": 322,
+   "[5, 4]": 175,
+   "[5, 5]": 371,
+   "[5, 6]": 224,
+   "[6, 0]": 67,
+   "[6, 1]": 263,
+   "[6, 2]": 116,
+   "[6, 3]": 312,
+   "[6, 4]": 165,
+   "[6, 5]": 361,
+   "[6, 6]": 214
+  },
+  "pack_index": 8,
+  "size": 50
+ },
+ "field": {
+  "irreducible": true,
+  "model": "F49=F7[w]/(w^2-3)",
+  "mu8": [
+   [
+    0,
+    3
+   ],
+   [
+    0,
+    4
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    5,
+    1
+   ],
+   [
+    5,
+    6
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "norm_one_equals_mu8": true,
+  "sixth_powers_equal_mu8": true
+ },
+ "geometry_sha256_lines": "53a28a6d0304a06a9f3f5c3a542a88b974db54fa4d60e529dfab6f88d3e7cbb5",
+ "linearized_maps": {
+  "all_b_histogram": {
+   "0": 49,
+   "1": 49,
+   "2": 49,
+   "3": 49,
+   "4": 49,
+   "5": 49,
+   "6": 49
+  },
+  "b_zero_lines_equal_S0_minus_Linf": true,
+  "b_zero_nonsingular": 48,
+  "b_zero_total": 49,
+  "nonsingular": 294,
+  "nonsingular_b_histogram": {
+   "0": 48,
+   "1": 41,
+   "2": 41,
+   "3": 41,
+   "4": 41,
+   "5": 41,
+   "6": 41
+  },
+  "nonsingular_lines_equal_skew_both": true,
+  "singular": 49,
+  "singular_nonzero": 48,
+  "skew_to_both_L0_Linf": 294,
+  "total": 343,
+  "zero_map_line": 57
+ },
+ "tracked_spreads": {
+  "S0_pack_index": 8,
+  "count": 1176,
+  "spreads_containing_base24": [
+   231
+  ],
+  "witness231_contains_base24": true,
+  "witness231_equals_base24_plus_extra26": true
+ },
+ "trade_side_containment": {
+  "a24_normalized_hint.json:A": {
+   "a": 24,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "a24_normalized_hint.json:R": {
+   "a": 24,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "a24_second_trade.json:A": {
+   "a": 24,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "a24_second_trade.json:R": {
+   "a": 24,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "a25_normalized_hint.json:N": {
+   "a": 25,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "a25_normalized_hint.json:P": {
+   "a": 25,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "a28_trade.json:A": {
+   "a": 28,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": false
+  },
+  "a28_trade.json:R": {
+   "a": 28,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": false
+  },
+  "min_trade_cpsat_seeded.json:A": {
+   "a": 24,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  },
+  "min_trade_cpsat_seeded.json:R": {
+   "a": 24,
+   "contains_in_tracked_spread_indices": [],
+   "partial_spread": true
+  }
+ }
+}

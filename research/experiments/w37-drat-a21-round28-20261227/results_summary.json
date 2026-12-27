@@ -1,0 +1,126 @@
+{
+ "round": 28,
+ "task": "task-128",
+ "target_a": 21,
+ "nn": 13,
+ "bounds": {
+  "x_sum": 20,
+  "y_sum": 13
+ },
+ "tuples_expected": 16807,
+ "tuples_unsat_verified": 16807,
+ "sat": 0,
+ "proof_failures": 0,
+ "missing": 0,
+ "drat_verified": 16807,
+ "status_counts": {
+  "UNSAT_VERIFIED": 16807
+ },
+ "proof_mode": {
+  "deletion_free": 16807
+ },
+ "drat_status_counts": {
+  "VERIFIED": 16807
+ },
+ "drat_exit_counts": {
+  "0": 16807
+ },
+ "proof_files": 16807,
+ "proof_xz_bytes": 407253428,
+ "proof_raw_bytes": 1720181349,
+ "solve_s_sum": 3517.4025,
+ "conflicts_sum": 23231358,
+ "drat_time_s_sum": 8403.383,
+ "drat_res_steps_sum": 634849627,
+ "drat_rat_core_sum": 0,
+ "rat_core_positive_rows": 0,
+ "c12_count_distribution": {
+  "96": 504,
+  "98": 2016,
+  "99": 3864,
+  "100": 5292,
+  "101": 3402,
+  "102": 672,
+  "103": 504,
+  "104": 504,
+  "111": 48,
+  "126": 1
+ },
+ "nv_distribution": {
+  "4985": 504,
+  "5003": 2016,
+  "5014": 3864,
+  "5051": 5292,
+  "5060": 3402,
+  "5069": 672,
+  "5078": 504,
+  "5087": 504,
+  "5152": 48,
+  "5317": 1
+ },
+ "artifact_integrity": {
+  "checked": 16807,
+  "bad_count": 0,
+  "bad_first": [],
+  "all_xz_and_raw_sha_match": true,
+  "total_xz_bytes": 407253428,
+  "total_raw_bytes": 1720181349,
+  "proof_files_count": 16807,
+  "expected_files": 16807,
+  "unexpected_files": []
+ },
+ "reverify_sample": {
+  "selected": 204,
+  "ok": 204,
+  "bad": 0
+ },
+ "preflight": {
+  "ok": true,
+  "target23_regression": 22,
+  "target21_m_values_tested": [
+   96,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103,
+   104,
+   111,
+   126
+  ],
+  "a24_control_verified": true,
+  "a24_forced_projection_target21_unsat": true
+ },
+ "postaudit": {
+  "ok": true,
+  "rows_checked": 16807,
+  "preflight_cnf_snapshot_rows": 184,
+  "preflight_cnf_snapshot_all_match_worker": true
+ },
+ "results_sorted_sha256": "9f2672a009dfa3cb084f49af826bc1f0c09f28487ebe9c4f80ea84080520139d",
+ "results_summary_all_sha256": "9d258d428a2b49feb57345e2c1d06922f5e121352db965b72bdad9e9dbebe923",
+ "reverify_sample_json_sha256": "b77157737dcb99538c0f13c784168d384e5bd1eddd63616fc2799e2c431a6b81",
+ "postaudit_json_sha256": "0d5313ef86766dd71ee401d9204db4fe461ecab057e6e3e5ac9a8ab1f5aace84",
+ "run_log_sha256": "4c8faf8ecbab6f0b364b018c962fc8d0835f54d2474483f9527431af52031dc8",
+ "run_start_time_jst": "2026-12-27 17:27:24",
+ "run_end_line": {
+  "todo": 16807,
+  "verified_this_run": 16807,
+  "bad_attempts": 0,
+  "bad_rows_count": 0,
+  "still_missing": [],
+  "still_missing_count": 0,
+  "elapsed_s": 2687.4976105690002,
+  "workers": 12,
+  "chunk_size": 300,
+  "stored_xz_bytes_this_run": 407253428,
+  "raw_bytes_this_run": 1720181349
+ },
+ "run_summary_files": {
+  "run_summary_20261227_181212.json": "641f263a7d5694291abb1e0fdf13a808c952200ca105ec65e8523b002237c0a3"
+ },
+ "ledger": "full/results_sorted.tsv",
+ "summary": "full/results_summary_all.json",
+ "proofs_dir": "full/proofs"
+}

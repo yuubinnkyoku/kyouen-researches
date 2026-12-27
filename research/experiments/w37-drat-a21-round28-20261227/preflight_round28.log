@@ -1,0 +1,51 @@
+== 1. tuple map vs tracked round25 progress_final.tsv ==
+tuple map mismatches: 0
+== 2. target23 byte-regression vs tracked round27 ledger ==
+  target23 idx00000 m=103 nv=5078 clauses=36672 SHA matches round27 worker CNF: True
+  target23 idx00001 m=100 nv=5051 clauses=36489 SHA matches round27 worker CNF: True
+  target23 idx00100 m=101 nv=5060 clauses=36558 SHA matches round27 worker CNF: True
+  target23 idx01000 m=99 nv=5014 clauses=36188 SHA matches round27 worker CNF: True
+  target23 idx02000 m=100 nv=5051 clauses=36489 SHA matches round27 worker CNF: True
+  target23 idx03000 m=100 nv=5051 clauses=36489 SHA matches round27 worker CNF: True
+  target23 idx04000 m=99 nv=5014 clauses=36189 SHA matches round27 worker CNF: True
+  target23 idx05000 m=98 nv=5003 clauses=36133 SHA matches round27 worker CNF: True
+  target23 idx06000 m=99 nv=5014 clauses=36189 SHA matches round27 worker CNF: True
+  target23 idx07000 m=103 nv=5078 clauses=36672 SHA matches round27 worker CNF: True
+  target23 idx07890 m=101 nv=5060 clauses=36534 SHA matches round27 worker CNF: True
+  target23 idx08000 m=100 nv=5051 clauses=36489 SHA matches round27 worker CNF: True
+  target23 idx09000 m=99 nv=5014 clauses=36185 SHA matches round27 worker CNF: True
+  target23 idx09219 m=126 nv=5317 clauses=38339 SHA matches round27 worker CNF: True
+  target23 idx10000 m=100 nv=5051 clauses=36489 SHA matches round27 worker CNF: True
+  target23 idx11000 m=98 nv=5003 clauses=36133 SHA matches round27 worker CNF: True
+  target23 idx12000 m=96 nv=4985 clauses=36003 SHA matches round27 worker CNF: True
+  target23 idx13000 m=100 nv=5051 clauses=36496 SHA matches round27 worker CNF: True
+  target23 idx14000 m=101 nv=5060 clauses=36542 SHA matches round27 worker CNF: True
+  target23 idx15000 m=100 nv=5051 clauses=36496 SHA matches round27 worker CNF: True
+  target23 idx16000 m=100 nv=5051 clauses=36496 SHA matches round27 worker CNF: True
+  target23 idx16806 m=104 nv=5087 clauses=36710 SHA matches round27 worker CNF: True
+== 3. target21 structural + semantic tests across all |C12| values ==
+found one representative for every m in [96, 98, 99, 100, 101, 102, 103, 104, 111, 126] after scanning 9220 indices
+  m=96 rep idx=16 nv=4985 clauses=36003 base=12116; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=98 rep idx=8 nv=5003 clauses=36099 base=12146; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=99 rep idx=3 nv=5014 clauses=36189 base=12201; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=100 rep idx=1 nv=5051 clauses=36489 base=12201; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=101 rep idx=4 nv=5060 clauses=36542 base=12221; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=102 rep idx=56 nv=5069 clauses=36620 base=12266; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=103 rep idx=0 nv=5078 clauses=36681 base=12285; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=104 rep idx=60 nv=5087 clauses=36719 base=12290; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=111 rep idx=632 nv=5152 clauses=37128 base=12452; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+  m=126 rep idx=9219 nv=5317 clauses=38339 base=12782; x bound20 tests={19: False, 20: True, 21: False}; y bound13 tests={12: False, 13: True, 14: False}
+== 4. target24 positive control idx7890 + target21 rejection ==
+  target24 idx7890: m=101 nv=5060 clauses=36534
+  target24 solve SAT wall=0.584s conflicts=4566; P(24)=[0, 64, 91, 95, 144, 148, 159, 168, 170, 176, 192, 225, 241, 268, 281, 291, 308, 313, 337, 352, 365, 374, 383, 391]; N(24)=[1, 13, 19, 25, 31, 36, 43, 51, 70, 88, 151, 161, 163, 173, 178, 227, 270, 282, 306, 315, 355, 370, 373, 381]
+  independent round25 verifier: VERIFIED a=24 sizes[24,24] hist{0:208,1:192}
+  tracked round25 a24 FOUND witness accepted under forced projection: True; projection exact: True
+  same forced a24 projection on target21 idx7890: UNSAT (correctly rejected by bounds 20/13)
+== 5. local drat-trim binary smoke on tracked round27 pilot ==
+  drat-trim.exe exit0 s VERIFIED on round27 pilot additions-only proof
+== 6. pre-run target21 CNF snapshot (177 deterministic indices) ==
+  snapshot 50/184 elapsed=8.3s
+  snapshot 100/184 elapsed=16.7s
+  snapshot 150/184 elapsed=25.3s
+  snapshot 184/184 elapsed=31.6s
+PREFLIGHT OK elapsed=53.4s snapshot=184 target23_regression=22 structural_m=10

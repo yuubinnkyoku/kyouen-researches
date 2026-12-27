@@ -1,0 +1,96 @@
+{
+ "crosscheck_passed": true,
+ "target_sides": 4,
+ "controls": 4,
+ "python_script_sha256": "b27a47b0b6c610036395af6c7dd99a3f94884875ffbeaad78f57692579ffce28",
+ "checks": [
+  {
+   "kind": "target",
+   "label": "first_A",
+   "candidate_count": 16,
+   "dlx_solutions": 0,
+   "bitmask_solutions": 0,
+   "dlx_nodes": 1,
+   "bitmask_nodes": 1,
+   "max_skew_subset": 14,
+   "max_skew_coverage": 112,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "target",
+   "label": "first_R",
+   "candidate_count": 16,
+   "dlx_solutions": 0,
+   "bitmask_solutions": 0,
+   "dlx_nodes": 1,
+   "bitmask_nodes": 1,
+   "max_skew_subset": 14,
+   "max_skew_coverage": 112,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "target",
+   "label": "second_A",
+   "candidate_count": 2,
+   "dlx_solutions": 0,
+   "bitmask_solutions": 0,
+   "dlx_nodes": 1,
+   "bitmask_nodes": 1,
+   "max_skew_subset": 2,
+   "max_skew_coverage": 16,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "target",
+   "label": "second_R",
+   "candidate_count": 2,
+   "dlx_solutions": 0,
+   "bitmask_solutions": 0,
+   "dlx_nodes": 1,
+   "bitmask_nodes": 1,
+   "max_skew_subset": 2,
+   "max_skew_coverage": 16,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "control",
+   "label": "CONTROL_cand26_spread231",
+   "spread_index": 231,
+   "candidate_count": 26,
+   "completions": 1,
+   "dlx_nodes": 27,
+   "bitmask_nodes": 27,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "control",
+   "label": "CONTROL_cand28_spread816",
+   "spread_index": 816,
+   "candidate_count": 28,
+   "completions": 1,
+   "dlx_nodes": 27,
+   "bitmask_nodes": 27,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "control",
+   "label": "CONTROL_cand30_spread327",
+   "spread_index": 327,
+   "candidate_count": 30,
+   "completions": 1,
+   "dlx_nodes": 27,
+   "bitmask_nodes": 27,
+   "python_cpp_identical_json_fields": true
+  },
+  {
+   "kind": "control",
+   "label": "CONTROL_cand32_spread1089",
+   "spread_index": 1089,
+   "candidate_count": 32,
+   "completions": 1,
+   "dlx_nodes": 27,
+   "bitmask_nodes": 27,
+   "python_cpp_identical_json_fields": true
+  }
+ ]
+}

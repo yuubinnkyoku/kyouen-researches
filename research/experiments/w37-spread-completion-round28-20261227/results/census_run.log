@@ -1,0 +1,12 @@
+geometry: 400 points, 400 lines; line-pair intersection-size histogram: {0: 68600, 1: 11200}
+trade first: verified disjoint=True hist={'0': 208, '1': 192} signed_L1=0 comps=[[24, 24]]
+  first_A: candidates=16 degree_hist={'0': 96, '1': 96, '2': 16} covered=112/208 DLX sols=0 nodes=1 bitmask sols=0 nodes=1 CP-SAT=INFEASIBLE_TRIVIAL_DEGREE_ZERO_COLUMN max_skew_subset=14 max_cov=112
+  first_R: candidates=16 degree_hist={'0': 96, '1': 96, '2': 16} covered=112/208 DLX sols=0 nodes=1 bitmask sols=0 nodes=1 CP-SAT=INFEASIBLE_TRIVIAL_DEGREE_ZERO_COLUMN max_skew_subset=14 max_cov=112
+trade second: verified disjoint=True hist={'0': 208, '1': 192} signed_L1=0 comps=[[24, 24]]
+  second_A: candidates=2 degree_hist={'0': 192, '1': 16} covered=16/208 DLX sols=0 nodes=1 bitmask sols=0 nodes=1 CP-SAT=INFEASIBLE_TRIVIAL_DEGREE_ZERO_COLUMN max_skew_subset=2 max_cov=16
+  second_R: candidates=2 degree_hist={'0': 192, '1': 16} covered=16/208 DLX sols=0 nodes=1 bitmask sols=0 nodes=1 CP-SAT=INFEASIBLE_TRIVIAL_DEGREE_ZERO_COLUMN max_skew_subset=2 max_cov=16
+control unique_candidate_26: spread#231 cand=26 completions=1 DLX={'nodes': 27, 'rows_tried': 26, 'dead_columns': 0, 'cap_hit': None, 'complete': True} bitmask={'nodes': 27, 'branches': 26, 'dead_points': 0, 'cap_hit': None, 'complete': True} found_seeded=True
+control multi_candidate_28: spread#816 cand=28 completions=1 DLX={'nodes': 27, 'rows_tried': 26, 'dead_columns': 0, 'cap_hit': None, 'complete': True} bitmask={'nodes': 27, 'branches': 26, 'dead_points': 0, 'cap_hit': None, 'complete': True} found_seeded=True
+control multi_candidate_30: spread#327 cand=30 completions=1 DLX={'nodes': 27, 'rows_tried': 26, 'dead_columns': 0, 'cap_hit': None, 'complete': True} bitmask={'nodes': 27, 'branches': 26, 'dead_points': 0, 'cap_hit': None, 'complete': True} found_seeded=True
+control multi_candidate_32: spread#1089 cand=32 completions=1 DLX={'nodes': 27, 'rows_tried': 26, 'dead_columns': 0, 'cap_hit': None, 'complete': True} bitmask={'nodes': 27, 'branches': 26, 'dead_points': 0, 'cap_hit': None, 'complete': True} found_seeded=True
+wrote results/census_results.json and results/summary.json; wall_s= 4.198

@@ -1,0 +1,78 @@
+{
+ "verified_covers": 10080,
+ "degree_hist": {
+  "8": 1008000
+ },
+ "edge_count_each_cover": 400,
+ "component_count_hist_bitset": {
+  "1": 10080
+ },
+ "witness_length_hist": {
+  "5": 10080
+ },
+ "triangle_count_hist": {
+  "0": 10080
+ },
+ "odd_girth": 5,
+ "bipartite_covers_bitset_color": 0,
+ "bipartite_covers_networkx": 0,
+ "old1428_verified_nonbipartite": 1428,
+ "new8652_verified_nonbipartite": 8652,
+ "sample_verified_cycles": [
+  {
+   "cover_idx": 0,
+   "mask_hex": "020450690c12080888928821480282292280a04118188924180111114430482025060945802080b8090945128141215260a0",
+   "cycle_lines": [
+    84,
+    7,
+    5,
+    138,
+    302
+   ],
+   "intersection_points": [
+    99,
+    0,
+    86,
+    146,
+    300
+   ]
+  },
+  {
+   "cover_idx": 1,
+   "mask_hex": "0204606a0a180110c090c88844042414c60428201418a088308084a4a0a08840244524318020412c180984902830a0ca6084",
+   "cycle_lines": [
+    112,
+    7,
+    2,
+    191,
+    111
+   ],
+   "intersection_points": [
+    100,
+    0,
+    66,
+    268,
+    15
+   ]
+  },
+  {
+   "cover_idx": 2,
+   "mask_hex": "020490c908924008889280a24082a0311280a40109149124110111114520282023030961802080b8090944930141225160a0",
+   "cycle_lines": [
+    84,
+    7,
+    5,
+    250,
+    52
+   ],
+   "intersection_points": [
+    99,
+    0,
+    88,
+    108,
+    151
+   ]
+  }
+ ],
+ "elapsed_sec": 33.83
+}

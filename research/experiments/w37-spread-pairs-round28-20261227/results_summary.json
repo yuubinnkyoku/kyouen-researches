@@ -1,0 +1,132 @@
+{
+ "task": "task-131 internal spread-pair census of known10080",
+ "verdict": "EXHAUSTIVE NEGATIVE: no tracked known10080 cover is spread-decomposable",
+ "census": {
+  "old1428_covers": 1428,
+  "old1428_bipartite": 0,
+  "old1428_nonbipartite": 1428,
+  "new8652_covers": 8652,
+  "new8652_bipartite": 0,
+  "new8652_nonbipartite": 8652,
+  "total_covers": 10080,
+  "all_vertices_degree_8": true,
+  "vertex_degree_hist_all_covers": {
+   "8": 1008000
+  },
+  "bipartite_covers": 0,
+  "nonbipartite_covers": 10080,
+  "decomposable_covers": 0,
+  "covers_with_all_components_bipartite": 0,
+  "covers_with_at_least_one_bip_component": 0,
+  "total_internal_spreads_S": 0,
+  "total_unordered_spread_partitions": 0,
+  "distinct_internal_spread_masks": 0,
+  "distinct_unordered_partitions": 0,
+  "component_count_hist_all_covers": {
+   "1": 10080
+  },
+  "bip_component_size_hist": {},
+  "nonbip_component_size_hist": {
+   "100": 10080
+  },
+  "bip_component_balance_hist": {},
+  "bip_components_per_cover_hist": {
+   "0": 10080
+  },
+  "nonbip_components_per_cover_hist": {
+   "1": 10080
+  },
+  "odd_cycle_witness_length_hist_nonbip_components": {
+   "5": 10080
+  },
+  "bip_cover_spread_count_hist": {},
+  "bip_cover_partition_count_hist": {},
+  "profile_by_bipartite": {
+   "H_A:False": 4032,
+   "H_B:False": 3024,
+   "Y0_type:False": 3024
+  },
+  "decomposable": [],
+  "elapsed_sec": 15.49
+ },
+ "independent_verify": {
+  "verified_covers": 10080,
+  "degree_hist": {
+   "8": 1008000
+  },
+  "edge_count_each_cover": 400,
+  "component_count_hist_bitset": {
+   "1": 10080
+  },
+  "witness_length_hist": {
+   "5": 10080
+  },
+  "triangle_count_hist": {
+   "0": 10080
+  },
+  "odd_girth": 5,
+  "bipartite_covers_bitset_color": 0,
+  "bipartite_covers_networkx": 0,
+  "old1428_verified_nonbipartite": 1428,
+  "new8652_verified_nonbipartite": 8652,
+  "sample_verified_cycles": [
+   {
+    "cover_idx": 0,
+    "mask_hex": "020450690c12080888928821480282292280a04118188924180111114430482025060945802080b8090945128141215260a0",
+    "cycle_lines": [
+     84,
+     7,
+     5,
+     138,
+     302
+    ],
+    "intersection_points": [
+     99,
+     0,
+     86,
+     146,
+     300
+    ]
+   },
+   {
+    "cover_idx": 1,
+    "mask_hex": "0204606a0a180110c090c88844042414c60428201418a088308084a4a0a08840244524318020412c180984902830a0ca6084",
+    "cycle_lines": [
+     112,
+     7,
+     2,
+     191,
+     111
+    ],
+    "intersection_points": [
+     100,
+     0,
+     66,
+     268,
+     15
+    ]
+   },
+   {
+    "cover_idx": 2,
+    "mask_hex": "020490c908924008889280a24082a0311280a40109149124110111114520282023030961802080b8090944930141225160a0",
+    "cycle_lines": [
+     84,
+     7,
+     5,
+     250,
+     52
+    ],
+    "intersection_points": [
+     99,
+     0,
+     88,
+     108,
+     151
+    ]
+   }
+  ],
+  "elapsed_sec": 33.83
+ },
+ "partner_search": "not applicable: zero internal spreads S found, so no disjoint partner spread enumeration was launched",
+ "conclusion": "10080/10080 induced line-intersection graphs are connected, simple 8-regular, triangle-free with an explicit odd 5-cycle; therefore 0 bipartite covers, 0 internal spreads, 0 spread pairs, 0 extra covers."
+}
