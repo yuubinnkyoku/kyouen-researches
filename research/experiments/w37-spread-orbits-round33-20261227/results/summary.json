@@ -1,0 +1,461 @@
+{
+ "round": "spread-orbits-round33",
+ "group_order": {
+  "generated_line_permutation_group_order_sympy": 138297600,
+  "Sp47_order_formula_q4(q2-1)(q4-1)": 276595200,
+  "PSp47_order_half": 138297600,
+  "generated_order_equals_full_PSp_order": true,
+  "conclusion": "the five explicit transvections generate the full PSp(4,7) action on the 400 isotropic lines; Sp(4,7) acts through the same quotient PSp on lines and on spreads",
+  "spread_orbit_size": 1176,
+  "PSp_stabilizer_order_of_a_spread": 117600,
+  "Sp_preimage_stabilizer_order_double": 235200,
+  "arithmetic": "138297600 = 1176 * 117600"
+ },
+ "spread_orbits": {
+  "group": "explicit generated G = PSp(4,7) on lines",
+  "number_of_orbits": 1,
+  "sizes": [
+   1176
+  ],
+  "size_histogram": {
+   "1176": 1
+  },
+  "representatives_start_indices": [
+   0
+  ],
+  "orbit_from_index8_equals_all_1176": true,
+  "transitive_on_all_tracked_spreads": true,
+  "BFS_witness_depth_from_index8": {
+   "0": 1,
+   "1": 5,
+   "2": 15,
+   "3": 40,
+   "4": 98,
+   "5": 212,
+   "6": 361,
+   "7": 346,
+   "8": 93,
+   "9": 5
+  }
+ },
+ "ordered_pair_orbits": {
+  "intersection8": {
+   "total": 1029000,
+   "orbit_sizes": [
+    411600,
+    411600,
+    205800
+   ],
+   "orbits": [
+    {
+     "orbit_id": "O8_0",
+     "ordered_pairs": 411600,
+     "representative_ordered_pair": [
+      0,
+      2
+     ],
+     "stabilizer_order_in_G": 336,
+     "fixed_S0_slice_partner_count": 350,
+     "fixed_S0_slice_D_distinct": 175,
+     "fixed_S0_slice_R_distinct_anchors": 175,
+     "pullback_distinct_anchors_hit": 175,
+     "pullback_anchor_hit_multiplicity_hist": {
+      "2352": 175
+     }
+    },
+    {
+     "orbit_id": "O8_1",
+     "ordered_pairs": 411600,
+     "representative_ordered_pair": [
+      0,
+      4
+     ],
+     "stabilizer_order_in_G": 336,
+     "fixed_S0_slice_partner_count": 350,
+     "fixed_S0_slice_D_distinct": 175,
+     "fixed_S0_slice_R_distinct_anchors": 175,
+     "pullback_distinct_anchors_hit": 175,
+     "pullback_anchor_hit_multiplicity_hist": {
+      "2352": 175
+     }
+    },
+    {
+     "orbit_id": "O8_2",
+     "ordered_pairs": 205800,
+     "representative_ordered_pair": [
+      0,
+      1
+     ],
+     "stabilizer_order_in_G": 672,
+     "fixed_S0_slice_partner_count": 175,
+     "fixed_S0_slice_D_distinct": 175,
+     "fixed_S0_slice_R_distinct_anchors": 175,
+     "pullback_distinct_anchors_hit": 175,
+     "pullback_anchor_hit_multiplicity_hist": {
+      "1176": 175
+     }
+    }
+   ],
+   "transpose_of_ordered_orbit": {
+    "O8_0": "O8_0",
+    "O8_1": "O8_1",
+    "O8_2": "O8_2"
+   }
+  },
+  "intersection1": {
+   "total": 352800,
+   "orbit_sizes": [
+    352800
+   ],
+   "orbits": [
+    {
+     "orbit_id": "O1_0",
+     "ordered_pairs": 352800,
+     "representative_ordered_pair": [
+      0,
+      25
+     ],
+     "stabilizer_order_in_G": 392,
+     "fixed_S0_slice_partner_count": 300,
+     "fixed_S0_slice_D_distinct": 50,
+     "fixed_S0_slice_R_distinct_anchors": 50,
+     "pullback_distinct_anchors_hit": 50,
+     "pullback_anchor_hit_multiplicity_hist": {
+      "7056": 50
+     }
+    }
+   ],
+   "transpose_of_ordered_orbit": {
+    "O1_0": "O1_0"
+   }
+  }
+ },
+ "unordered_side_pair_orbits": {
+  "intersection8": {
+   "total_unordered_trades": 514500,
+   "number_of_orbits": 3,
+   "orbit_sizes": [
+    205800,
+    205800,
+    102900
+   ],
+   "orbit_size_histogram": {
+    "102900": 1,
+    "205800": 2
+   },
+   "orbits": [
+    {
+     "type": "self_transpose_ordered_orbit",
+     "from_ordered_orbits": [
+      "O8_0"
+     ],
+     "size": 205800
+    },
+    {
+     "type": "self_transpose_ordered_orbit",
+     "from_ordered_orbits": [
+      "O8_1"
+     ],
+     "size": 205800
+    },
+    {
+     "type": "self_transpose_ordered_orbit",
+     "from_ordered_orbits": [
+      "O8_2"
+     ],
+     "size": 102900
+    }
+   ],
+   "note": "unordered side pair {R,A} = unordered spread pair {U,V} = one restricted trade; transpose of ordered pairs computed by explicit toS0 witness"
+  },
+  "intersection1": {
+   "total_unordered_trades": 176400,
+   "number_of_orbits": 1,
+   "orbit_sizes": [
+    176400
+   ],
+   "orbit_size_histogram": {
+    "176400": 1
+   },
+   "orbits": [
+    {
+     "type": "self_transpose_ordered_orbit",
+     "from_ordered_orbits": [
+      "O1_0"
+     ],
+     "size": 176400
+    }
+   ],
+   "note": "unordered side pair {R,A} = unordered spread pair {U,V} = one restricted trade; transpose of ordered pairs computed by explicit toS0 witness"
+  }
+ },
+ "anchored_rows": {
+  "sources": {
+   "a42": {
+    "path": "research\\experiments\\w37-a42-spread-exchange-round32-20261227\\results\\residual_a42_sat_all350.jsonl",
+    "sha256": "3b21dc5d7cd494ebdf667546b47bf04294d4f47103238ebecbe3813c7c567409",
+    "rows": 350,
+    "status_histogram": {
+     "UNSAT": 350
+    },
+    "clauses": [
+     11488
+    ],
+    "wall_min": 2.221,
+    "wall_max": 8.345
+   },
+   "a49": {
+    "path": "research\\experiments\\w37-a42-spread-exchange-round32-20261227\\results\\residual_a49_sat.json",
+    "sha256": "05cc83ffa829327bded8395f14f60dec9877d25ce410393393cf4a7785853391",
+    "rows": 50,
+    "status_histogram": {
+     "UNSAT": 50
+    },
+    "clauses": [
+     9136
+    ],
+    "wall_min": 0.932,
+    "wall_max": 2.245
+   }
+  },
+  "a42_row_R_sets_equal_all_350_anchored_R42": true,
+  "a49_row_R_sets_equal_all_50_anchored_R49": true,
+  "all_rows_status_UNSAT": true,
+  "note": "statuses read from tracked K3551 round32 residual result files; round33 did not rerun CaDiCaL"
+ },
+ "fixed_S0_anchors": {
+  "S0_index": 8,
+  "int8_partners": 875,
+  "distinct_anchored_R42": 350,
+  "int8_partners_per_distinct_R42_histogram": {
+   "2": 175,
+   "3": 175
+  },
+  "int1_partners": 300,
+  "distinct_anchored_R49": 50,
+  "int1_partners_per_distinct_R49_histogram": {
+   "6": 50
+  }
+ },
+ "global_pullback": {
+  "statement": "for every ordered pair (U,V) of tracked spreads, the explicit group element toS0[U] mapping U to S0 sends the side U\\(U&V) to an anchored R side S0\\g(V) of S0",
+  "ordered_exchange_pairs_total": 1381800,
+  "ordered_sides_checked_total": 1381800,
+  "a42": {
+   "kind": "a42",
+   "ordered_exchange_sides": 1029000,
+   "all_sides_mapped_to_anchored_R_side_of_S0": true,
+   "distinct_anchored_R_hit": 350,
+   "total_anchors_available": 350,
+   "every_anchor_hit_at_least_once": true,
+   "anchor_hit_multiplicity_min": 2352,
+   "anchor_hit_multiplicity_max": 3528,
+   "anchor_hit_multiplicity_histogram": {
+    "2352": 175,
+    "3528": 175
+   },
+   "sum_anchor_hits": 1029000
+  },
+  "a49": {
+   "kind": "a49",
+   "ordered_exchange_sides": 352800,
+   "all_sides_mapped_to_anchored_R_side_of_S0": true,
+   "distinct_anchored_R_hit": 50,
+   "total_anchors_available": 50,
+   "every_anchor_hit_at_least_once": true,
+   "anchor_hit_multiplicity_min": 7056,
+   "anchor_hit_multiplicity_max": 7056,
+   "anchor_hit_multiplicity_histogram": {
+    "7056": 50
+   },
+   "sum_anchor_hits": 352800
+  },
+  "all_1381800_ordered_sides_anchored": true,
+  "both_sides_of_every_unordered_trade_covered_because_all_ordered_pairs_iterated": true,
+  "direct_explicit_side_image_spotchecks": [
+   {
+    "ordered_pair": [
+     0,
+     1
+    ],
+    "kind": 8,
+    "image_of_U_minus_UcapV_is_S0_minus_image_of_V": true,
+    "size": 42
+   },
+   {
+    "ordered_pair": [
+     0,
+     25
+    ],
+    "kind": 1,
+    "image_of_U_minus_UcapV_is_S0_minus_image_of_V": true,
+    "size": 49
+   }
+  ],
+  "note": "each unordered tracked spread pair yields exactly one restricted trade with two sides; iterating all ordered pairs iterates both sides"
+ },
+ "corollary": {
+  "premises": [
+   "tracked pack1176 is all W(3,7) spreads (K3536) and every restricted trade is spread-exchange with D=S\u2229T of size 8 or 1 (K3553); hence both sides are U\\D and V\\D for a tracked spread pair",
+   "G generated by the five explicit transvections maps tracked spreads bijectively and is transitive on all 1176 (single orbit; actually G=PSp(4,7), order 138297600)",
+   "for every spread U choose g in G with g(U)=S0=spreads[8]; g is a bijection of the 400 lines preserving incidence and covers, so g(D)=S0\u2229g(V) and g(U\\D)=S0\\g(D) is one of the 350 R42 or 50 R49 anchors",
+   "K3551 recorded CaDiCaL195 exact UNSAT for the anchored residual completion CNF of every one of those 350 R42 and 50 R49 anchors: no 100-line 2cover contains that anchored R side"
+  ],
+  "argument": "if a 100-line 2cover C contained a side L (either U\\D or V\\D), choose g mapping the spread owning L to S0. Then g(C) is a 100-line 2cover containing g(L), which is one of the anchored R sides. Contradiction with the anchored UNSAT status.",
+  "conclusion": "no 100-line 2cover (known-orbit, other known, or unknown) contains either side of any restricted a42/a49 trade between any two tracked spreads; equivalently no 2cover contains any side, and fixed-S0 known-orbit containment0 is subsumed globally",
+  "covers_all_unordered_restricted_trades": "514500 a42 trades (1,029,000 ordered sides) plus 176400 a49 trades (352,800 ordered sides), total 690,900 trades / 1,381,800 ordered sides; ordered pair iteration counts each side once",
+  "not_claimed": [
+   "this does not assert non-existence of unrelated 2covers or of 2covers with other decompositions/trades",
+   "no new 2cover was constructed or excluded globally by this round; the universal negative is only about containing an exchange side",
+   "anchored UNSAT is K3551's recorded solver result, not rerun by round33; no DRAT/LRAT exported here",
+   "no claims about singletons/other graph structures beyond the exchange side containment corollary"
+  ]
+ },
+ "timings_sec": {
+  "build_cleanroom_geometry_sec": 3.801,
+  "pack_and_pairs_sec": 0.767,
+  "generators_sec": 2.271,
+  "spread_generator_actions_sec": 0.107,
+  "sympy_group_order_sec": 8.211,
+  "spread_orbits_sec": 0.01,
+  "pullback_perms_sec": 0.338,
+  "anchored_row_crosscheck_sec": 0.025,
+  "ordered_pair_orbits_and_pullback_sec": 33.59,
+  "total_sec": 52.394
+ },
+ "sources": {
+  "pack": {
+   "path": "research\\experiments\\w37-spread-pack-round6-20261226\\exactcover_all.json",
+   "sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9",
+   "n_spreads": 1176,
+   "all_size50_distinct_line_lists": true,
+   "all_400_point_loads_exactly1": true,
+   "all_spread_masks_distinct": true,
+   "unordered_pairs_checked": 690900,
+   "unordered_intersection_histogram": {
+    "8": 514500,
+    "1": 176400
+   },
+   "unordered_disjoint_pairs": 0,
+   "ordered_pairs_intersection8": 1029000,
+   "ordered_pairs_intersection1": 352800,
+   "each_spread_has_875_int8_partners_and_300_int1_partners": true
+  },
+  "generators": {
+   "vectors_t_v(x)=x+B(x,v)v": [
+    [
+     1,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     1
+    ],
+    [
+     1,
+     1,
+     0,
+     0
+    ]
+   ],
+   "per_generator_checks": [
+    {
+     "index": 0,
+     "vector": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "raw_preserves_B_all_point_pairs": true,
+     "point_pairs_checked": 79800,
+     "line_perm_is_bijection_of_400_lines": true,
+     "all_400_line_point_sets_mapped_to_image_line": true
+    },
+    {
+     "index": 1,
+     "vector": [
+      0,
+      1,
+      0,
+      0
+     ],
+     "raw_preserves_B_all_point_pairs": true,
+     "point_pairs_checked": 79800,
+     "line_perm_is_bijection_of_400_lines": true,
+     "all_400_line_point_sets_mapped_to_image_line": true
+    },
+    {
+     "index": 2,
+     "vector": [
+      0,
+      0,
+      1,
+      0
+     ],
+     "raw_preserves_B_all_point_pairs": true,
+     "point_pairs_checked": 79800,
+     "line_perm_is_bijection_of_400_lines": true,
+     "all_400_line_point_sets_mapped_to_image_line": true
+    },
+    {
+     "index": 3,
+     "vector": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "raw_preserves_B_all_point_pairs": true,
+     "point_pairs_checked": 79800,
+     "line_perm_is_bijection_of_400_lines": true,
+     "all_400_line_point_sets_mapped_to_image_line": true
+    },
+    {
+     "index": 4,
+     "vector": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "raw_preserves_B_all_point_pairs": true,
+     "point_pairs_checked": 79800,
+     "line_perm_is_bijection_of_400_lines": true,
+     "all_400_line_point_sets_mapped_to_image_line": true
+    }
+   ],
+   "all_400_line_pairs_incidence_preserved_by_every_generator": true,
+   "line_permutations_identical_to_tracked_round30_group_transitivity": true
+  },
+  "geometry": {
+   "n_points": 400,
+   "n_lines": 400,
+   "line_size": 8,
+   "n_lines_through_point": 8,
+   "cleanroom_equals_tracked_wplane_build7": {
+    "points_equal": true,
+    "lines_equal": true,
+    "through_equal": true,
+    "perp_equal": true
+   },
+   "line_ordering": "identical to tracked wplane.build(7) iso_lines order"
+  }
+ }
+}

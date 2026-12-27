@@ -1,0 +1,85 @@
+{
+ "geometry_equal": true,
+ "pack_n": 1176,
+ "group_order": 138297600,
+ "equals_PSp": true,
+ "stabilizer_PSp": 117600,
+ "spread_orbits": [
+  1176
+ ],
+ "ordered_pair_orbits_int8": [
+  411600,
+  411600,
+  205800
+ ],
+ "ordered_pair_orbits_int1": [
+  352800
+ ],
+ "transpose_int8": {
+  "O8_0": "O8_0",
+  "O8_1": "O8_1",
+  "O8_2": "O8_2"
+ },
+ "unordered_orbits_int8": [
+  205800,
+  205800,
+  102900
+ ],
+ "unordered_orbits_int1": [
+  176400
+ ],
+ "unordered_orbit_structures_int8": [
+  {
+   "type": "self_transpose_ordered_orbit",
+   "from_ordered_orbits": [
+    "O8_0"
+   ],
+   "size": 205800
+  },
+  {
+   "type": "self_transpose_ordered_orbit",
+   "from_ordered_orbits": [
+    "O8_1"
+   ],
+   "size": 205800
+  },
+  {
+   "type": "self_transpose_ordered_orbit",
+   "from_ordered_orbits": [
+    "O8_2"
+   ],
+   "size": 102900
+  }
+ ],
+ "slice_sizes_int8": [
+  350,
+  350,
+  175
+ ],
+ "slice_sizes_int1": [
+  300
+ ],
+ "anchors_a42_distinct": 350,
+ "a42_rows_UNSAT": 350,
+ "anchors_a49_distinct": 50,
+ "a49_rows_UNSAT": 50,
+ "pullback_sides_a42": 1029000,
+ "pullback_sides_a49": 352800,
+ "pullback_every_anchor_hit": [
+  true,
+  true
+ ],
+ "timings": {
+  "build_cleanroom_geometry_sec": 3.801,
+  "pack_and_pairs_sec": 0.767,
+  "generators_sec": 2.271,
+  "spread_generator_actions_sec": 0.107,
+  "sympy_group_order_sec": 8.211,
+  "spread_orbits_sec": 0.01,
+  "pullback_perms_sec": 0.338,
+  "anchored_row_crosscheck_sec": 0.025,
+  "ordered_pair_orbits_and_pullback_sec": 33.59,
+  "total_sec": 52.394
+ },
+ "out": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\spread-orbits-round33\\results\\orbit_results.json"
+}

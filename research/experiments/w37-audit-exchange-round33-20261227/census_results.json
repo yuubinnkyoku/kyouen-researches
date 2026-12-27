@@ -1,0 +1,102 @@
+{
+ "pack_sha256": "1a9720d0bc308764aa87daf88102d92608e9e1d356a4dcb408d77776dd1f11d9",
+ "pack_meta_ok": true,
+ "geometry": {
+  "wplane_lines": 400,
+  "quotient_lines": 400,
+  "identical_ordered_line_lists": true,
+  "identical_unordered_line_sets": true,
+  "all_size8": true,
+  "point_line_degree_hist": {
+   "8": 400
+  }
+ },
+ "all_1176_spreads_valid_in_cleanroom_geometry": true,
+ "all_1176_distinct_masks": true,
+ "pair_intersection_hist_unordered": {
+  "1": 176400,
+  "8": 514500
+ },
+ "total_unordered_pairs": 690900,
+ "by_intersection_size": {
+  "8": {
+   "trade_volume_a": 42,
+   "ordered_spread_pairs": 1029000,
+   "per_U_partner_count_histogram": {
+    "875": 1176
+   },
+   "distinct_oriented_trades_RA": 1029000,
+   "distinct_unordered_trades": 514500,
+   "distinct_trade_side_line_masks": 411600,
+   "constructed_all_valid_equal_incidence_partial_spread": true,
+   "support_point_count_histogram": {
+    "(336, 336)": 1029000
+   },
+   "fixed_U0_distinct_D_classes": 350,
+   "fixed_U0_class_size_histogram": {
+    "2": 175,
+    "3": 175
+   },
+   "fixed_U8_distinct_D_classes": 350,
+   "fixed_U8_class_size_histogram": {
+    "2": 175,
+    "3": 175
+   },
+   "fixed_U0_partners": 875,
+   "fixed_U8_partners": 875
+  },
+  "1": {
+   "trade_volume_a": 49,
+   "ordered_spread_pairs": 352800,
+   "per_U_partner_count_histogram": {
+    "300": 1176
+   },
+   "distinct_oriented_trades_RA": 352800,
+   "distinct_unordered_trades": 176400,
+   "distinct_trade_side_line_masks": 58800,
+   "constructed_all_valid_equal_incidence_partial_spread": true,
+   "support_point_count_histogram": {
+    "(392, 392)": 352800
+   },
+   "fixed_U0_distinct_D_classes": 50,
+   "fixed_U0_class_size_histogram": {
+    "6": 50
+   },
+   "fixed_U8_distinct_D_classes": 50,
+   "fixed_U8_class_size_histogram": {
+    "6": 50
+   },
+   "fixed_U0_partners": 300,
+   "fixed_U8_partners": 300
+  }
+ },
+ "tracked_common_verify_explicit_a49": {
+  "a": 49,
+  "sizes": [
+   49,
+   49
+  ],
+  "distinct_each": true,
+  "disjoint": true,
+  "equal_incidence": true,
+  "incidence_hist": {
+   "0": 8,
+   "1": 392
+  },
+  "partial_spread": true,
+  "ok": true,
+  "n2": 0,
+  "bipartite_edges": 392,
+  "component_sizes": [
+   [
+    49,
+    49
+   ]
+  ],
+  "indecomposable": true
+ },
+ "explicit_a49_union_is_tracked_spread25": true,
+ "explicit_a49_witness_matches_root_json": true,
+ "wall_seconds": 105.771,
+ "verdict": "VALID: independent census reproduces every K3553 count and validates every constructed exchange from clean-room geometry; explicit a49 common.verify ok."
+}

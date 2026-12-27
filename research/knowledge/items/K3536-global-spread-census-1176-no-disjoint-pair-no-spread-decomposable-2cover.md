@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3553
   note: "Round32 spread-exchange theorem uses global spread pair intersection{1,8}: removing common D gives all restricted a42/a49 trades; counts514500/176400 unordered"
+- type: related
+  target: K3554
+  note: "Round33 full PSp order138297600 single orbit on tracked1176 spreads; feeds global exchange-side noncontainment"
 artifacts:
 - path: research/experiments/w37-global-spreads-round30-20261227/README.md
   role: source

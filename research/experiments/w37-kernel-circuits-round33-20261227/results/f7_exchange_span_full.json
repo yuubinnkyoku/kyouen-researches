@@ -1,0 +1,30 @@
+{
+ "prime": 7,
+ "pairs_total": 690900,
+ "oriented_exchange_vectors_total": 1381800,
+ "seed_pairs_used_for_basis": 5000,
+ "rank_at_seed_checkpoints": {
+  "100": 72,
+  "250": 114,
+  "500": 133,
+  "1000": 139,
+  "1029": 140,
+  "2000": 140,
+  "3000": 140,
+  "5000": 140
+ },
+ "rank_F7_exchange_span_lower_bound": 140,
+ "rref_basis_shape": [
+  140,
+  400
+ ],
+ "full_stream_pairs_processed": 690900,
+ "residual_nonzero_rows_over_all_pairs": 0,
+ "residual_examples": [],
+ "float_rounding_max_abs_error_before_rint": 0.0,
+ "rank_F7_exchange_span_exact": 140,
+ "full_span_F7_equals_kernel175": false,
+ "codimension_in_kernel_F7": 35,
+ "exact_integer_trade_checks": 48,
+ "elapsed_seconds": 27.268221139907837
+}

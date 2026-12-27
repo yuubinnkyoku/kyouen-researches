@@ -22,6 +22,9 @@ relations:
 - type: related
   target: K3390
   note: "General trade minimum24 conditional computational unaffected. Restricted S0-contained partial-spread trades classified exactly volumes42 and49; a25/a28 general trades outside R⊂S0 model"
+- type: related
+  target: K3554
+  note: "Round33 full PSp orbits: spreads single orbit1176; ordered a42 trades3 orbits411600x2+205800,a49 one352800; all exchange sides pulled to anchored UNSAT anchors => no2cover contains any"
 artifacts:
 - path: research/experiments/w37-spread-exchange-round32-20261227/root_exchange_census.py
   role: solver
@@ -68,6 +71,27 @@ artifacts:
 - path: research/experiments/w37-a42-spread-exchange-round32-20261227/results/partner_witness_lists.json
   role: data
   note: "All875 a42 records(T,R,A,D) and300 a49 records verified partner lists"
+- path: research/experiments/w37-a42-spread-exchange-round32-20261227/results/known_containment_scan.json
+  role: certificate
+  note: "Known-orbit containment both orientations hits0 (see K3551)"
+- path: research/experiments/w37-audit-exchange-round33-20261227/README.md
+  role: verifier
+  note: "Independent adversarial audit VALID: line-by-line theorem review, own clean-room census all690900 pairs/constructs all1381800 exchanges, common.verify a49, fixedR solver-free exact cover exactly3, extra multiplicity m2→2 and a49 R→6 predicted sides, no gap/counterexample"
+- path: research/experiments/w37-audit-exchange-round33-20261227/REPORT.md
+  role: verifier
+  note: "Full independent proof audit, tables, attempted counterexamples, two packaging caveats (tracked worker scripts assume scratch depth; structural proof independent)"
+- path: research/experiments/w37-audit-exchange-round33-20261227/census_results.json
+  role: certificate
+  note: "Independent census reproduces every K3553 count, all exchange sides direct validity, explicit a49 union tracked spread25, common verify"
+- path: research/experiments/w37-audit-exchange-round33-20261227/direct_fixedR_results.json
+  role: certificate
+  note: "Model-free direct geometry exact cover fixedR over126 candidate lines inside336 support: exactly3 solutions in150 DFS nodes=V2,V4,V13 differences; second engine incidence CP-SAT OPTIMAL same3"
+- path: research/experiments/w37-audit-exchange-round33-20261227/boundary_a42_m2_results.json
+  role: certificate
+  note: "Extra a42 D-class m2 direct-geometry CP-SAT exactly2 predicted tracked sides, extras0"
+- path: research/experiments/w37-audit-exchange-round33-20261227/boundary_a49_results.json
+  role: certificate
+  note: "Explicit a49 R direct-geometry CP-SAT exactly6 predicted tracked sides, extras0"
 scope: "Restricted model: standard Desarguesian/spread subset side R⊂S0, |R|=a>0, A disjoint partial spread sizea equal 400-point incidence, and R side partial spread (all subset spread automatically). Requires K3536 global computation that all spreads are tracked1176 and pair intersections only1/8; then exact structural theorem all nonempty trades a∈{42,49}, no solver statuses/exclusions needed. Explicit tracked witnesses both volumes unconditional. FixedR(D0) all-solution enumeration covers canonical T only; general classification proof covers all. General trade min24 / non-S0 partial spreads / new2cover/Y0 unaffected."
 evidence: |
   **(1) Pure structural proof: trade → spread V=A∪D**
@@ -162,6 +186,18 @@ evidence: |
   all875 a42 partners・all300 a49 partnersが直接incidence/pairwise skew/
   common.verify全ok、fixedS0 a42 distinct R350/A875、a49 distinct R50/A300。
   これらを用いたknown-orbit containment0・anchored residual UNSATはK3551参照。
+  **Independent adversarial audit（audit-exchange33）: VALID、gap/counterexampleなし**。
+  定理をline-by-line精査、clean-room geometryで全690,900 pairs独立再計算・
+  constructed all1,381,800 exchanges直接validity確認、a49 common.verify再実行。
+  Canonical fixedR=T42ではモデル/ヒストグラム仮定なしの**direct geometry
+  exact cover**（336点support内の126候補isotropic lines）が150 DFS nodesで
+  **exactly3 solutions**を返し、tracked V2,V4,V13の差と一致。Second engine
+  direct point-line-incidence CP-SATも同3。Extra multiplicity classesも
+  a42 m2→predicted tracked sides exactly2、a49 explicit R→exactly6、extras0。
+  これらは一般定理を独立に補強。Packaging caveat：workerのtracked
+  round32 scriptsは旧scratch深さを仮定し直接trackedから実行するとROOT解決に
+  失敗するが、監査者がverbatim copyを正しい深さに置き再実行成功。Rootの
+  `w37-spread-exchange-round32-20261227/root_exchange_census.py`は直接実行成功。
 ---
 
 ## 要約

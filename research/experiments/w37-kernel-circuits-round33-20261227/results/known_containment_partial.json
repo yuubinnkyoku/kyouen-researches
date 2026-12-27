@@ -1,0 +1,13 @@
+{
+ "status": "PARTIAL_STDOUT_CERTIFICATE",
+ "note": "04_known_containment.py was killed for timebox after F5; values below are exact stdout from that run before kill. It scanned 5000 initial unordered pairs. JSON was not written by the killed process.",
+ "known_masks": 10080,
+ "exchange_prefix_pairs_scanned": 5000,
+ "prefix_ranks": {"2": 175, "3": 175, "5": 175, "7": 140, "13": 175, "257": 175},
+ "results": {
+  "2": {"exchange_basis_rank": 175, "known_diffs_in_span": 10080, "known_diffs_outside": 0, "rank_known_diffs": 91},
+  "3": {"exchange_basis_rank": 175, "known_diffs_in_span": 10080, "known_diffs_outside": 0, "rank_known_diffs": 91},
+  "5": {"exchange_basis_rank": 175, "known_diffs_in_span": 10080, "known_diffs_outside": 0, "rank_known_diffs": 91}
+ },
+ "F7_authoritative_replacement": "results/f7_known_vs_lattice.json (RREF residual over all 10080 differences; 10079 outside)"
+}

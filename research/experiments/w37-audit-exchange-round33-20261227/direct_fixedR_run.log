@@ -1,0 +1,42 @@
+{
+ "S0_tracked_index": 8,
+ "D": [
+  0,
+  57,
+  126,
+  188,
+  250,
+  263,
+  325,
+  387
+ ],
+ "R_matches_tracked_witness_lines": true,
+ "support_points": 336,
+ "candidate_lines_fully_inside_supp_excluding_R": 126,
+ "method": "direct point-incidence exact cover DFS over candidate lines (not the round31 F49 model)",
+ "node_cap": null,
+ "nodes": 150,
+ "dead_ends": 3,
+ "capped": false,
+ "tracked_spreads_containing_D": [
+  2,
+  4,
+  8,
+  13
+ ],
+ "solutions_equal_tracked_V_minus_S0": true,
+ "solution_count": 3,
+ "solution_source_by_tracked_V": {
+  "2": true,
+  "4": true,
+  "13": true
+ },
+ "wall_seconds": 11.882,
+ "verdict": "Direct solver-free geometry exact cover finds EXACTLY 3 disjoint A for fixed R=T42; identical to tracked V\\S0 for V in [2, 4, 13]: True."
+}
+SOLUTION A: [65, 73, 81, 89, 97, 105, 110, 118, 127, 135, 143, 151, 156, 164, 172, 180, 196, 197, 209, 217, 218, 226, 234, 242, 255, 271, 279, 287, 288, 296, 308, 309, 317, 333, 341, 349, 354, 362, 370, 378, 379, 395]
+  verifies: {'a': 42, 'sizes': [42, 42], 'ok': True, 'partial_spread': True, 'equal_incidence': True, 'incidence_hist': {'0': 64, '1': 336}, 'n2': 0, 'bipartite_edges': 336, 'component_sizes': [[42, 42]], 'indecomposable': True} V-index: 2 V=A|D: True
+SOLUTION A: [66, 75, 84, 86, 95, 104, 108, 117, 128, 137, 146, 148, 159, 168, 170, 179, 190, 199, 210, 212, 221, 230, 232, 241, 254, 272, 274, 283, 292, 301, 305, 314, 316, 334, 343, 345, 356, 358, 367, 376, 385, 396]
+  verifies: {'a': 42, 'sizes': [42, 42], 'ok': True, 'partial_spread': True, 'equal_incidence': True, 'incidence_hist': {'0': 64, '1': 336}, 'n2': 0, 'bipartite_edges': 336, 'component_sizes': [[42, 42]], 'indecomposable': True} V-index: 4 V=A|D: True
+SOLUTION A: [68, 72, 83, 87, 98, 102, 111, 115, 130, 134, 145, 149, 158, 162, 173, 177, 192, 203, 205, 216, 220, 231, 235, 239, 259, 267, 278, 282, 293, 297, 306, 310, 321, 336, 340, 344, 353, 364, 368, 372, 383, 398]
+  verifies: {'a': 42, 'sizes': [42, 42], 'ok': True, 'partial_spread': True, 'equal_incidence': True, 'incidence_hist': {'0': 64, '1': 336}, 'n2': 0, 'bipartite_edges': 336, 'component_sizes': [[42, 42]], 'indecomposable': True} V-index: 13 V=A|D: True

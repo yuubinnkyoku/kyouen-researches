@@ -1,0 +1,63 @@
+{
+ "task": "task-160",
+ "scratch_only": true,
+ "incidence": {
+  "shape": [400, 400],
+  "rank_mod_p": {"2": 225, "3": 225, "5": 225, "7": 225, "11": 225, "13": 225, "1000003": 225, "1000033": 225, "1000037": 225, "998244353": 225},
+  "kernel_dim_fp": 175,
+  "svd_rank": 225,
+  "rank_Q_conditional_on_K3430": 225,
+  "kernel_dim_Q": 175
+ },
+ "exchange_vectors": {
+  "spreads": 1176,
+  "unordered_pairs": 690900,
+  "oriented_vectors": 1381800,
+  "definition": "v(U,V)=1_U-1_V=1_R-1_A in {-1,0,1}^400",
+  "exact_integer_trades": true
+ },
+ "span_ranks": {
+  "F2": {"rank": 175, "kernel_dim": 175, "full": true, "full_at_unordered_pair": 1029},
+  "F3": {"rank": 175, "kernel_dim": 175, "full": true, "full_at_unordered_pair": 1029},
+  "F5": {"rank": 175, "kernel_dim": 175, "full": true, "full_at_unordered_pair": 1029},
+  "F7": {"rank": 140, "kernel_dim": 175, "full": false, "codimension": 35, "pairs_full_stream": 690900, "nonzero_residuals": 0},
+  "F13": {"rank": 175, "kernel_dim": 175, "full": true, "full_at_unordered_pair": 1029},
+  "F257": {"rank": 175, "kernel_dim": 175, "full": true, "full_at_unordered_pair": 1029},
+  "Q": {"rank": 175, "kernel_dim": 175, "full": true, "proof": "rank_Q(V)>=rank_F2(V)=175 and V subset ker_Q(N) dim175"}
+ },
+ "lattice": {
+  "inclusion": "L_ex=row_Z(V_ex) subset K_Z=ker_Z(N)",
+  "rank": 175,
+  "7_power_dividing_index_at_least": 35,
+  "primes_2_3_5_13_257_not_dividing_index": true,
+  "exact_index_or_SNF_computed": false,
+  "L_ex_equals_K_Z": false
+ },
+ "known10080_differences": {
+  "over_F2_all_in_span": true,
+  "over_F3_all_in_span": true,
+  "over_F5_all_in_span": true,
+  "over_F13_F257_Q_all_in_span_follows_full_span": true,
+  "rank_of_known_differences_F2": 91,
+  "rank_of_known_differences_F3": 91,
+  "rank_of_known_differences_F5": 91,
+  "over_F7_outside_exchange_span": 10079,
+  "over_F7_total": 10080
+ },
+ "tracked_K3430_D": {
+  "rows": 1620,
+  "rank_F7": 175,
+  "rows_outside_exchange_F7_span": 1620,
+  "rows_inside_exchange_F7_span": 0,
+  "example_row0_entries": {"+1": 77, "-1": 77, "0": 246},
+  "w_dot_row0_mod7": 4
+ },
+ "dual_invariant_F7": {
+  "w_support_size": 25,
+  "w_nonzero_columns_values": [[0,3],[1,6],[2,5],[3,4],[4,3],[5,2],[6,1],[8,4],[9,1],[10,5],[11,2],[12,6],[13,3],[15,1],[16,2],[17,3],[18,4],[19,5],[20,6],[22,6],[23,5],[24,4],[25,3],[26,2],[27,1]],
+  "annihilates_all_exchange_vectors_F7": true,
+  "all_spreads_have_w_weight_3_mod7": true,
+  "w_dot_D0_mod7": 4
+ },
+ "not_run": ["bounded search for simple integer combination/circuit outside family", "exact Smith normal form/index of L_ex", "full JSON rerun of 04_known_containment.py"]
+}

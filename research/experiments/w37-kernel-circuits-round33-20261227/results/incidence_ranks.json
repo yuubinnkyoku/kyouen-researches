@@ -1,0 +1,44 @@
+{
+ "N_path": "research/experiments/w37-bminus-round24-20261227/out/N.npy",
+ "N_sha256": "5c409e6d855b8adf5da60337106093d2bcaf9e02d9ad0085db6865017e5c8cd2",
+ "H_sha256": "e534635dc6263c02ee1a781d06d30d79942e5752511665f63bfd42c3d2cc77d8",
+ "N_shape": [
+  400,
+  400
+ ],
+ "N_row_col_sum": 8,
+ "N_nonzeros": 3200,
+ "H_recomputed_exact": true,
+ "rank_mod_p": {
+  "2": 225,
+  "3": 225,
+  "5": 225,
+  "7": 225,
+  "11": 225,
+  "13": 225,
+  "1000003": 225,
+  "1000033": 225,
+  "1000037": 225,
+  "998244353": 225
+ },
+ "kernel_dim_mod_p": {
+  "2": 175,
+  "3": 175,
+  "5": 175,
+  "7": 175,
+  "11": 175,
+  "13": 175,
+  "1000003": 175,
+  "1000033": 175,
+  "1000037": 175,
+  "998244353": 175
+ },
+ "rank_Q_lower_bound_from_mod_p": 225,
+ "rank_Q_known_upper_bound_K3430_round14": 225,
+ "rank_Q_equals_225_conditional_on_known_upper_bound": true,
+ "rank_Q_svd": 225,
+ "sv_gap": [
+  3.741657386773938,
+  1.2851471046155908e-14
+ ]
+}

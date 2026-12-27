@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3293
   note: "固定Y0解xがあればt=x−1_Y0は整数tradeだが、本項はその存在/非存在を判定しない。a16..23trade探索も別途未決"
+- type: related
+  target: K3555
+  note: "Round33 exchange-vector sublattice L_ex=row_Z(V_ex) is strictly inside saturated K_Z rank175; mod7 codim35=>7^35 divides index, tracked D[0] outside L_ex. Does not change K3430 saturation K_Z=ker_Z(N)"
 artifacts:
 - path: research/experiments/w37-trade-lattice-round15-20261226/README.md
   role: source

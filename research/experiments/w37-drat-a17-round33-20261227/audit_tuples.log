@@ -1,0 +1,11 @@
+geom.txt identical to quotient geometry ordered lines: round23/24/25 True
+tracked round23 tuple-map ledger rows=16807 sha256=a9a7d0d8450f3d39c2f5ded10796ee34c915550b465e8a2a674a417a0b19b9d0 found=0 capped=0 exactCalls=0 crossers mismatches=0 sources={'prefix_exactCalls0_proven': 8294, 'pback_fixed.exe(dmask.zero) list rerun': 1890, 'resume_fixed_exactCover': 6623} nodes=13200615552 Dleaves=161532
+crossers_for_idx mismatches vs tracked round24_a21_progress_final: 0
+crossers_for_idx mismatches vs tracked round24_a22_progress_a22_final: 0
+crossers_for_idx mismatches vs tracked round25_a23_progress_final: 0
+tracked round25 audit_report regression_a20 matched_count=13 mismatches=0 against round23 progress_final
+AUDIT OK all 16807 tuples; elapsed 22.24 s
+C12 count distribution (m: tuples) {96: 504, 98: 2016, 99: 3864, 100: 5292, 101: 3402, 102: 672, 103: 504, 104: 504, 111: 48, 126: 1}
+pos count distribution {217: 1, 232: 48, 239: 504, 240: 504, 241: 672, 242: 3402, 243: 5292, 244: 3864, 245: 2016, 247: 504}
+r distribution over positive candidates (r: line-tuple incidences) {1: 2239488, 2: 1306368, 3: 435456, 4: 90720, 5: 12096, 6: 1008, 7: 48, 8: 1}
+outside points with zero y candidates: point-tuple incidences 34560 tuples affected 11220

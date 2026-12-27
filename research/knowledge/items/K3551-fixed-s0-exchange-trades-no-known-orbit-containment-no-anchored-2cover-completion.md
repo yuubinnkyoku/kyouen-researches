@@ -1,6 +1,6 @@
 ---
 id: K3551
-title: "Fixed S0=index8 exchange a42/a49 tradesの2cover構成negative: 全875 a42(R42 350 distinct)・全300 a49(R49 50 distinct)を検証。Tracked known-orbit covers49,069件（literal B-fixed10080 ∪ round27 explicit known-Sp-orbit transports38,996 distinct）を両orientation走査しcontains-R-&-disjoint-A/逆ともhit0、max overlap a42 29・a49 30。Anchored residual completionをCaDiCaL195 exact UNSAT: all350 R42+all50 R49→如何なる2cover（known/unknown）も固定S0のこれらR-sideを含まない。Anchored completion/single-exchange switch via them不存在。No new2cover、DRATなし・fixedS0 scope"
+title: "Fixed S0=index8 exchange a42/a49 tradesの2cover構成negative: 全875 a42(R42 350 distinct)・全300 a49(R49 50 distinct)を検証。Tracked known-orbit covers49,069件（literal B-fixed10080 ∪ round27 explicit known-Sp-orbit transports38,996 distinct）を両orientation走査しcontains-R-&-disjoint-A/逆ともhit0、max overlap a42 29・a49 30。Anchored residual completionをCaDiCaL195 exact UNSAT: all350 R42+all50 R49→如何なる2cover（known/unknown）も固定S0のこれらR-sideを含まない。Anchored completion/single-exchange switch via them不存在。No new2cover、DRATなし・fixedS0 scope（round33 K3554: full PSpが1176 spreads single orbit→anchored UNSATを全spread basesの全exchange sidesへpullback、任意2coverが含まないことを全域化）"
 kind: computation
 status: computed
 topics: [geometry, verification, search-methods]
@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3536
   note: "Spread-decomposable2cover不存在とは別の一般2cover anchored incomplete negative。FixedS0 R-sidesを一つも含む2coverなし"
+- type: related
+  target: K3554
+  note: "Round33 PSp transitivity maps every ordered exchange side to fixedS0 anchored R; K3551 UNSAT therefore globalizes to no2cover contains either side of any exchange trade"
 artifacts:
 - path: research/experiments/w37-a42-spread-exchange-round32-20261227/README.md
   role: source
