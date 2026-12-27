@@ -29,3 +29,9 @@
   831028 launched the same second (running=2, 528746 still
   in-flight: 15M pp1-pp4 budget-exact INDET, 30M battery
   started ~04:25Z).
+- 04:32:55Z 831028 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,569,665 4/4 result=2, third A/B pair-identical
+  8,955,480 / ttHits 4,746,172 / ttOv 4,761,222 clean, legal
+  96; dual-service {26776, 26781}). Fixed audit 2/2 PASS.
+  831044 launched the same second; 528746 30M battery in
+  progress (b1 LOSS(2) 16,913,411 @30M).
