@@ -1,0 +1,70 @@
+{
+  "kit": "edge-m2-conditional-1053z-20261227",
+  "batteries": {
+    "B1_control": {
+      "fams": 126,
+      "counts": {
+        "two": 11,
+        "z0": 2,
+        "mixed": 113
+      },
+      "bad": 0
+    },
+    "B2_conditional": {
+      "bad": 0,
+      "assumes": "ZSTAR-2M(s-1) via (i)-collapse; K3537 via (ii); engine row z0-2 via (iii)"
+    },
+    "B3_constraint_profile": {
+      "unique": 653,
+      "free": 2389,
+      "patterns": {
+        "w=0|kn={0}|v=2": 578,
+        "w=1|kn={2}|v=1": 74,
+        "w=1|kn={1}|v=2": 1
+      }
+    },
+    "B4_positions": {
+      "type1_offsets": {
+        "0": 74,
+        "7": 1,
+        "-1": 52,
+        "-2": 73,
+        "-3": 50,
+        "-4": 70,
+        "-5": 46,
+        "-6": 64,
+        "-7": 38,
+        "-8": 53,
+        "-9": 24,
+        "-10": 33
+      },
+      "type2_offsets": {
+        "1": 74,
+        "8": 1
+      }
+    },
+    "B5_z0m2_structure": {
+      "evBad": 0,
+      "odBad": 0,
+      "alleqViol_dataonly": 34
+    },
+    "B6_tamper": {
+      "tamper-ii-noblk": {
+        "n": 69,
+        "flagged": 58
+      },
+      "tamper-v-E+2": {
+        "n": 69,
+        "flagged": 58
+      },
+      "tamper-v-tailflip": {
+        "n": 69,
+        "flagged": 58
+      }
+    },
+    "B7_load_bearing": {
+      "points_where_flipped_value_occurs": 0
+    }
+  },
+  "pass": true
+}
