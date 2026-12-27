@@ -86,3 +86,29 @@ claim (1455z): class-34812 battery - u62-band viable_rank 208 =
   on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Recovery (1455z lane, 2026-12-27)
+
+- ~15:57Z sandbox env-reset (4th documented occurrence in the
+  12:06Z/12:18Z/13:45Z wave series): work tree wiped, runner
+  r1 died mid-flight. Lost unpublished: 371126 (gate pp1-pp3
+  local) + 455201 (gate pp1-pp4 local) - no done markers on
+  main, resume-safe cold re-measure (474374 precedent). Zero
+  published loss (stake 150cb811 + ck1 2eace661 on main).
+- Re-bridge: 38 files fetched from main, static shas exact vs
+  MANIFEST-sha256 (only the 4 expected post-stake updates
+  differ: battery-log + the 2 k18cal raws + runner log);
+  fixed audit 4/4 PASS 0 FAIL matching the ck1 published
+  state exactly; engine pins unchanged (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce).
+- k18cal RECOVERY bracket PASS 16:02:38Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean).
+- Runner r2 relaunch 16:03:10Z (parallel_slice_34812.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached);
+  371126 + 455201 cold re-measured first.
+- 34812 measurement ownership stays with the 1455z lane; a
+  foreign publish on this battery triggers yield. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

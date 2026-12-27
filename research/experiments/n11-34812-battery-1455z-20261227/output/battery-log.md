@@ -35,3 +35,15 @@
   the 34138 kit published raws). 4/62 done, 4 LOSS(2), WIN 0;
   fixed audit 4/4 PASS 0 FAIL; all four dual-service keys
   complete, all LOSS(2); 371126 + 455201 in flight.
+- ~15:57Z sandbox env-reset (4th documented occurrence:
+  12:06Z/12:18Z/13:45Z waves): work tree wiped, runner r1
+  died mid-flight. Lost unpublished: 371126 (gate pp1-pp3
+  local) + 455201 (gate pp1-pp4 local) - no done markers on
+  main, resume-safe cold. Zero published loss (stake 150cb811
+  + ck1 2eace661 on main).
+- 16:02:38Z k18cal RECOVERY bracket PASS after full re-bridge
+  (38 files from main, static shas exact, fixed audit 4/4
+  PASS matching ck1 published state; gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199/1,825,665/66,792
+  clean). Runner r2 relaunched (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached); 371126 + 455201 cold first.
