@@ -39,6 +39,16 @@ artifacts:
   role: data
   note: 全成果物のsha256正本
 ---
+> **PROOF RECORD (2026-12-27 1115Z, fast lane)**: 本項目の予想は同日 **K3540
+> (MASTER DIAGONAL THEOREM, kind: theorem, status: proved)** として全称証明された。
+> 証明は位置πに関する単純帰納 (族・行を全称量化、行制約不要) で、法則の真の形は
+> **全行ρ>=0 (和超え行も含む)・位置π<=min(ρ,s)** に拡大される。本項目の
+> 「経験的残部 z=s-1, z=s」「z<=sが自然なドメイン」の記述は位置ベースに修正
+> 済み (K3540が正本)。W1も検証域ρ<=s-3から証明域ρ<=s-1へ延伸された。
+> 「z=s+1で破綻」は対角位置π=s+1のみに限定されることが確定 (92/92族)。
+> step-rewrite検証 (21,483ステップ, hole 0) 付き。正本・証明・検証キットは
+> K3540-diagonal-master.md と research/experiments/diagonal-proof-1108z-20261227/ を参照。
+
 # DIAGONAL LAW + W1 RUNG
 
 ## 法則 (machine-verified finite-complete、まだ証明ではない)
