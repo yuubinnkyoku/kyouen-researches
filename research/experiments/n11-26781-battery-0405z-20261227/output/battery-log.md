@@ -48,3 +48,15 @@
   25487-26776 kit) launched 04:45:20Z for the cross-kit
   node-exact reproduction (expected gate 2,988,960 / third
   3,402,219 @15M per the published 25487-26776 verdict row).
+- 04:48:33Z 800302 KEY_DONE LOSS(2) @15M two-impl - CROSS-KIT
+  NODE-EXACT REPRODUCTION of the published 25487-26776 verdict
+  row (2010z-20261218 kit): gate pp1-pp4 node-exact 2,988,960
+  4/4 result=2 (published 2,988,960), third A/B pair-identical
+  3,402,219 / ttHits 1,976,526 (published 3,402,219), legal 96,
+  all fields equal except wall_s. Confirms the 820235/532507
+  same-engine cross-kit precedent on a 9-day-old measurement.
+- 04:53:17Z 773825 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 4/4 result=2, third A/B pair-identical clean, legal
+  106; dual-service {24707, 26781}; cold-start - the 24707
+  battery went terminal without measuring it). Fixed audit
+  6/6 PASS. 816230 + 826475 in flight (both dual-service).
