@@ -185,3 +185,12 @@
   guideline); 329805 cold first. 16/62 done, 15 LOSS(2) + 1
   INDET-at-30M (947460 supp60 candidate), WIN 0 unchanged.
   Ownership: 2000z lane (foreign publish triggers yield).
+- 20:46:38Z 329805 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,185,072 4/4 result=2, third A/B
+  pair-identical 7,355,380 / ttHits 3,803,907 / ttOv
+  3,161,971 clean result=2 - gate/third verdict concordant;
+  legal 101=101 PASS). The 1630z r3 in-flight key cold
+  re-measured by r4 (no raws were on main - full cold, zero
+  evidence loss). 17/62 done, 16 LOSS(2) + 1 INDET-at-30M,
+  WIN 0; fixed audit 17/17 PASS 0 FAIL. 792865 in flight
+  (runner r4).
