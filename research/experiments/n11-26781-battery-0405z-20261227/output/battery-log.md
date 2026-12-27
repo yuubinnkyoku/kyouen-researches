@@ -70,3 +70,25 @@
   {26060, 26781}). Fixed audit 8/8 PASS. All 9 dual-service
   keys measured or in flight: 8 done + 535367 (launched
   04:56:44Z, last dual key). 830987 launched 04:57:43Z.
+- 05:05Z ENV RESET (sandbox restart, cause external): work tree
+  and runner r1 lost mid-flight. Loss audit: 8 completed keys
+  (831047 528746 831028 831044 773825 800302 816230 826475)
+  were all published (ck1-ck5) before the reset, so measured
+  evidence loss = ZERO; only 2 in-flight keys lost their
+  partial progress (535367, 830987, no done markers ->
+  resume-safe cold re-measurement, 474374 precedent).
+- 05:05-05:09Z RECOVERY: kit re-bridged from repo main (59
+  files), done markers x8 restored, engine pins re-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce). MANIFEST re-verified 16/17 OK (battery-log
+  expected drift vs stake-time pin; note: MANIFEST uses
+  single-space separators so `sha256sum -c` needs awk
+  normalization - parsing quirk only, hashes all match).
+- 05:09:41Z k18cal START recovery bracket PASS: gate pp1/pp2
+  node-exact 2,794,769 4/4 result=2 (all four passes incl.
+  pre-reset pair identical), third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean, wall 9.74/10.04s. Engine
+  state after reset = byte-identical to stake state.
+- 05:10Z fixed audit 8/8 PASS (audit-recovery-0405z.log).
+  Runner r2 launched on remaining 54 keys, head = 535367 +
+  830987 cold re-measurement (done-marker skip verified).
