@@ -68,3 +68,29 @@
   gives no witness for 33511. 11x11 UNKNOWN; verdicts NOT
   consumed; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+- 07:26-07:31Z supp-60 addendum (436506 precedent; 323428
+  contrast case): third A60/B60 @60M for 886726 (key
+  1152921573326323841:8192, legal 94, engine third_impl.js pin
+  08ea958ff59c same as the kit), A60 done 07:27Z / B60 done
+  07:30Z. Result: A60/B60 pair-identical (all fields except
+  wall_s), result=2 (LOSS), nodes 36,745,733, ttHits
+  18,970,106, ttOverwrites 32,551,429, clean. A60 wall_s
+  256.42s inflated by a parallel-launch write race (disclosed;
+  B60 re-run sequential wall_s 111.67s; pair-identity ignores
+  wall_s per the build_verdict convention). The gate side had
+  already resolved LOSS(2) at its 30M battery (b1-b4 node-exact
+  29,563,052 4/4), so this completes a TWO-IMPL LOSS(2) for
+  886726: the closure's single flagged row is resolved.
+  Rebuild: merge_raw 16 gate / 10 third rows; build_verdict 3
+  rows, 0 gate==third mismatches (was 1), 886726 note
+  third-INDET-at-30M-escalated-60M-supp, third_verdict=2
+  third_cap=60000000; fixed audit 1 PASS (385319) + 2
+  known-limit FAILs (892850 WIN rows - manually verified
+  two-impl WIN; 886726 A30-result-vs-gate - the audit's fixed
+  check reads the A30 row which remains INDET by record; the
+  A60 supp resolves the third side, manually verified
+  concordant). costchild-verdict-29951.csv (CRLF, 344B)
+  republished. Dual-service {29951, 33511}: LOSS, no witness
+  for 33511 (unchanged). 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
