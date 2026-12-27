@@ -84,3 +84,35 @@ P3 例外点値・(2^5)@t10 清潔・z0 清潔、すべて再現。
 11×11 空盤 UNKNOWN 不変・verdicts 不消費・全 row adoption-pending scratch・
 WIN/LOSS adjudication は chain-owner 専権・check.py/build.py 未実行。
 scheduled task 実行（PC 到達不可）。repo へは github_app connector 経由。
+
+
+## 拡張アドエンダム (1115z・ext.js + xcheck-ext.py)
+
+kit 3/3 出版後の同セッション拡張 (成果物: ext.js / xcheck-ext.py /
+output/ext-audit.json / output/ext-xcheck.txt):
+
+- E1: ROW-T4 census t=21..24 完全: 613族 (alleq 2 / z0 0 / mixed 611)、
+  28,433点、違反 0。per-t 族数 {21: 104, 22: 136, 23: 164, 24: 209}。
+  t=6..20 (本体) と合わせ ROW-T4 は t=6..24・980族・40,944点で機械検証済み、
+  例外は正確に従来の2点のみ。alleq (2^11)@t22・(2^12)@t24 は清潔
+  (k>=5 則が k=11,12 まで延長)。
+- E2: B2-prime (真値A子) s=19..22: 394族 {two 4 / z0 0 / mixed 390} bad 0、
+  真値≠body は 0 点 (既知の2点は s=7,9 で範囲外)。s=6..18 (本体) と合わせ
+  s=6..22・615族 bad 0。
+- E3: B2 (body仮定・出版済み形式) s=19..22: 394族 bad 0。
+- E4: GAP-2 プロファイル s=6..22 (body (i)・K3537 (ii)・v(R) EDGE-BLOCK 形式):
+  必要点 4,776 / 自由 17,161 / 矛盾 0、パターン3種 {w0v2: 4424, w1v1: 351,
+  w1v2: 1}、Theorem U 供給外は正確に従来の2点
+  ((3,2,2)@s7 R9 rr8 w=0・(3,3,2)@s8 R11 rr10 w=1)。
+  s=6..16 部分は出版値 (653/3042・{578,74,1}・2点) を正確に再現。
+  「2記録点」法則は s=6..22 で安定。
+
+独立検証: xcheck-ext.py (Python 生再帰・別コードパス): X1 census t=21..22 完全
+(240族 10,501点 例外 0)・X2 alleq (2^11)@t22・(2^12)@t24 清潔・X3 B2-prime
+s=19..20 (153族 bad 0・diff 0)・X4 2記録点の必要値再現 (known/v/wok 全一致)、
+すべて PASS。決定性: ext-audit.json 2回実行 byte-identical
+(sha256 4cbfceb4...)。
+
+教訓: 当初 E2-E4 は min>2 の族を含む広いドメインで走らせ bad=952 を出したが、
+これは K3538 の定理ドメイン (1-free min=2) の外の族によるもの。ドメインを
+出版済み verify.js (min===2 フィルタ) に揃えた後は全電池 bad 0。
