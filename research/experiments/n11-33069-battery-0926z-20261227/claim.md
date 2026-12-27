@@ -211,3 +211,37 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   foreign publish on this battery triggers yield. 11x11 empty
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover 5 (2000z lane, 2026-12-27 20:2xZ)
+
+- Third orphan takeover of this battery (1630z lane dead): the
+  1630z lane's last publish on this kit is the 17:23:34Z
+  takeover4 stake (a7035504); its runner r6 was mid-933364
+  (third B in flight per the battery log) and no publish
+  followed for ~165 min vs its own ck-cadence precedent of
+  minutes - the same hourly env-reset wave pattern that killed
+  the 1345z lane. The 1907z lane census already flagged the
+  1630z lane's three batteries (33069/29762/34070) as orphan
+  candidates at 19:50Z.
+- Bridge: 119/119 kit files re-fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c sha256-verified before the bracket).
+  Fixed audit 18/18 PASS 0 FAIL on the bridged state.
+- k18cal TAKEOVER5 bracket PASS 20:19:05Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; solo host, wall_s
+  15/14 gate, 10.28 third).
+- In-flight state at takeover: 933364 has gate pp1-pp4 INDET 0
+  @15M budget-exact + b1-b4 result=2 node-exact 16,228,238 @30M
+  (published by the 1630z stake) + third A result=2 clean
+  18,994,006 / ttHits 9,614,217 published; only third B and the
+  done marker remain - the runner resumes there (skip-grep).
+  934423 has no raws (cold). 18/62 done, 18 LOSS(2), WIN 0.
+- Runner r7 relaunched (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached; this host is otherwise idle - 2 node
+  processes on 2 cores, within the lane guideline).
+- 33069 measurement ownership moves to the 2000z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

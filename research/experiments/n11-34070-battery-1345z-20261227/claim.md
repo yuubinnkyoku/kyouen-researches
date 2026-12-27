@@ -131,3 +131,41 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover 2 (2000z lane, 2026-12-27 20:3xZ)
+
+- Second orphan takeover of this battery (1630z lane dead): the
+  1630z lane's last publish on this kit is ck6 at 17:26:50Z
+  (6b88c23e, +956067 LOSS(2) via third-escalation); its runner
+  r3 was mid 329805 + 792865 (no done markers on main -
+  resume-safe cold) and no publish followed for ~170 min vs its
+  own 9-48 min ck cadence - the same hourly env-reset wave
+  pattern that killed the 1345z lane. The 1907z lane census
+  already flagged the 1630z lane's three batteries
+  (33069/29762/34070) as orphan candidates at 19:50Z.
+- Bridge: 100/100 kit files re-fetched from main, every file
+  git-blob-sha1-exact against the main listing (4 budget-trunc
+  writes detected by the listing-sha diff and re-fetched -
+  zero-transfer-loss protocol held); engine pins unchanged
+  (jsreplay 845856175d / third_impl 08ea958ff59c sha256-verified
+  before the bracket). Fixed audit 16/16 PASS 0 FAIL on the
+  bridged state.
+- k18cal TAKEOVER2 bracket PASS 20:31:54Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean; wall_s 59/63 gate, 25.69 third
+  - inflated by the co-running 33069 runner r7 on this host,
+  node counts unaffected).
+- In-flight state at takeover: 329805 + 792865 were the r3
+  in-flight keys (no raws on main - full cold re-measure);
+  947460 is the kit's first INDET-at-30M key (supp60 candidate,
+  487549/301307 precedent caution - a supp60 addendum is
+  scheduled this session). 16/62 done, 15 LOSS(2) + 1
+  INDET-at-30M, WIN 0.
+- Runner r4 relaunched 20:32:01Z (maxpar 1, STOP_AT_WIN, budget
+  100000s, setsid detached; this host also runs the 33069
+  runner r7 at maxpar 2 - 3 node processes on 2 cores, within
+  the lane guideline).
+- 34070 measurement ownership moves to the 2000z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

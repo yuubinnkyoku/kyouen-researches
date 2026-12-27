@@ -194,3 +194,51 @@
   authoritative); b3/b4 done 16,228,238 result=2, third A
   result=2 clean 18,994,006 / ttHits 9,614,217 (B in flight).
   18/62 done, 18 LOSS(2), WIN 0 unchanged.
+- 20:19Z TAKEOVER 5 (2000z lane): third orphan takeover - the
+  1630z lane died after the 17:23:34Z takeover4 stake (no
+  publish for ~165 min; runner r6 was mid-933364 third B).
+  Bridge 119/119 git-blob-exact, engine pins unchanged; fixed
+  audit 18/18 PASS 0 FAIL; k18cal TAKEOVER5 bracket PASS
+  20:19:05Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean). Runner r7 relaunched
+  maxpar 2 (solo host, 2 node procs / 2 cores, lane guideline).
+  933364 resumes at third B (gate b1-b4 + third A published by
+  the 1630z stake); 934423 cold. 18/62 done, 18 LOSS(2), WIN 0
+  unchanged. Ownership: 2000z lane (foreign publish triggers
+  yield).
+- 20:21:56Z 933364 KEY_DONE LOSS(2) @30M battery (gate
+  pp1-pp4 INDET 0 @15M budget-exact + b1-b4 node-exact
+  16,228,238 4/4 result=2 @30M, third A/B pair-identical
+  18,994,006 / ttHits 9,614,217 / ttOv 14,799,702 clean
+  result=2 - gate/third verdict concordant two-impl LOSS(2);
+  legal 98=98 PASS). The 1630z r6 in-flight key completed by
+  r7 via skip-grep resume (only third B + done marker were
+  missing; b3/b4 + third A partials were published by the
+  1630z stake - zero duplicated compute). 19/62 LOSS(2),
+  WIN 0. 934423 in flight.
+- 20:28:46Z 934423 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,256,268 4/4 result=2, third A/B
+  pair-identical 8,547,315 / ttHits 4,429,450 / ttOv 4,353,075
+  clean result=2 - gate/third verdict concordant; legal
+  112=112 PASS). The 1345z r5 in-flight key cold re-measured
+  by r7 (no raws were on main - full cold, zero evidence
+  loss). 20/62 done, 20 LOSS(2), WIN 0; fixed audit 20/20
+  PASS 0 FAIL. 862244 + 449223 in flight (runner r7).
+- 20:37:31Z 449223 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,554,901 4/4 result=2, third A/B
+  pair-identical 5,279,824 / ttHits 2,888,706 / ttOv
+  1,160,770 clean result=2 - gate/third verdict concordant;
+  legal 110=110 PASS). 21/62 LOSS(2), WIN 0.
+- 20:38:17Z 862244 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,953,798 4/4 result=2, third A/B
+  pair-identical 11,680,539 / ttHits 6,091,110 / ttOv
+  7,486,235 clean result=2 - gate/third verdict concordant;
+  legal 110=110 PASS). 22/62 done, 22 LOSS(2), WIN 0; fixed
+  audit 22/22 PASS 0 FAIL. 863765 + 935392 in flight
+  (runner r7).
+- 20:41:40Z 863765 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 1,771,616 4/4 result=2, third A/B
+  pair-identical 2,013,605 / ttHits 1,166,339 / ttOv 1,322
+  clean result=2 - gate/third verdict concordant; legal
+  106=106 PASS). 23/62 done, 23 LOSS(2), WIN 0; fixed audit
+  23/23 PASS 0 FAIL. 935392 + 936178 in flight (runner r7).

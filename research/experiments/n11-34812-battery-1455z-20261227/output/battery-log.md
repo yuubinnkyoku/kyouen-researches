@@ -100,3 +100,17 @@
   106=106. Non-dual. 10/62 done, 10 LOSS(2), WIN 0; fixed
   audit 10/10 PASS 0 FAIL; 555813 (30M battery b-phase) +
   925763 in flight (runner r3, 1907z takeover lane).
+- ~20:07Z env reset (7th wave) killed runner r3 mid-flight with
+  its session sandbox. In-flight 555813 (30M battery, partial
+  15M gate + b1 @30M unpublished) + 925763 resume-safe cold
+  (no done markers); zero completed-but-unpublished keys -
+  both r3-era keys were published at ck5-ck6 (measured-evidence
+  loss ZERO). Recovery: kit re-bridged 71/71 blob-sha1-exact
+  from main, engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-34812
+  ab5e7c19), k18cal RECOVERY2 bracket PASS 20:22:39Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean; solo wall
+  14s/10.2s), fixed audit 10/10 PASS 0 FAIL. Runner r4
+  relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) on 555813 + 925763 cold.

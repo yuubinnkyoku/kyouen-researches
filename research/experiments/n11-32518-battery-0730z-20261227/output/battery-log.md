@@ -152,3 +152,33 @@
   104=104. Non-dual. 14/62 done, 14 LOSS(2), WIN 0; fixed
   audit 14/14 PASS 0 FAIL; 829032 + 880502 in flight (runner
   r4, 1907z takeover lane).
+- ~20:07Z env reset (7th wave) killed runner r4 mid-flight with
+  its session sandbox (same failure class as the ~13:45Z wave).
+  In-flight 829032 + 880502 resume-safe cold (no done markers);
+  zero completed-but-unpublished keys - all 6 r4-era keys were
+  published at ck5-ck9 (measured-evidence loss ZERO). Recovery:
+  kit re-bridged 90/90 blob-sha1-exact from main, engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-32518 2b4f7df3), k18cal
+  RECOVERY3 bracket PASS 20:21:53Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199/ttHits 1,825,665/ttOv
+  66,792 clean; solo wall 14-15s), fixed audit 14/14 PASS
+  0 FAIL. Runner r5 relaunch (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached) on 829032 + 880502 cold.
+- 20:35:49Z KEY_DONE 880502 (r5): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,568,741 4/4 result=2; third A/B
+  pair-identical 6,515,604 / ttHits 3,438,404 clean; legal
+  114=114. Non-dual. Cold re-measure of the ~20:07Z env-reset
+  in-flight key (r4 death, no done marker); LOSS => no witness.
+  15/62 done, 15 LOSS(2), WIN 0.
+- 20:46:05Z KEY_DONE 903290 (r5): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,459,484 4/4 result=2; third A/B
+  pair-identical 5,115,335 / ttHits 2,882,394 clean; legal
+  92=92. Non-dual. 16/62 done, 16 LOSS(2), WIN 0.
+- 20:48:18Z KEY_DONE 829032 (r5): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 10,502,029 4/4 result=2; third A/B
+  pair-identical 12,512,188 / ttHits 6,103,370 clean; legal
+  113=113. Non-dual. Cold re-measure of the ~20:07Z env-reset
+  in-flight key (r4 death, no done marker); LOSS => no witness.
+  17/62 done, 17 LOSS(2), WIN 0; fixed audit 17/17 PASS 0 FAIL;
+  927110 + 936432 in flight (runner r5, 1907z recovery lane).
