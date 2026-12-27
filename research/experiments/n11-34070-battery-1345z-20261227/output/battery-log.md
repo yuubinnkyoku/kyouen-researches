@@ -208,3 +208,13 @@
   session. NOT a two-impl verdict yet; adoption-pending
   scratch; WIN/LOSS adjudication remains the chain owner's
   exclusive right.
+- 20:57:54Z 792865 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,243,930 4/4 result=2, third A/B
+  pair-identical 6,202,221 / ttHits 3,252,281 / ttOv
+  2,020,112 clean result=2 - gate/third verdict concordant;
+  legal 107=107 PASS). The 1630z r3 in-flight key cold
+  re-measured by r4 (no raws were on main). 18/62 done,
+  17 LOSS(2) + 1 INDET-at-30M (947460: third-side LOSS(2)
+  @60M resolved by the supp60 addendum 4f1ae2d9, gate 60M
+  battery c1-c4 in flight), WIN 0; fixed audit 18/18 PASS
+  0 FAIL. 936578 in flight (runner r4).
