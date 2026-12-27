@@ -1,0 +1,206 @@
+{
+ "battery": {
+  "D0-engine-cross": {
+   "points": 1170,
+   "bad": 0
+  },
+  "D5-rho-forms-s3": {
+   "points": 1,
+   "bad": 0,
+   "forms": 2,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s4": {
+   "points": 1,
+   "bad": 0,
+   "forms": 1,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s5": {
+   "points": 1,
+   "bad": 0,
+   "forms": 2,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s6": {
+   "points": 1,
+   "bad": 0,
+   "forms": 1,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s7": {
+   "points": 1,
+   "bad": 0,
+   "forms": 2,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s8": {
+   "points": 1,
+   "bad": 0,
+   "forms": 1,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s9": {
+   "points": 1,
+   "bad": 0,
+   "forms": 2,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s10": {
+   "points": 1,
+   "bad": 0,
+   "forms": 1,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s11": {
+   "points": 1,
+   "bad": 0,
+   "forms": 2,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s12": {
+   "points": 1,
+   "bad": 0,
+   "forms": 1,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s13": {
+   "points": 1,
+   "bad": 0,
+   "forms": 2,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D5-rho-forms-s14": {
+   "points": 1,
+   "bad": 0,
+   "forms": 1,
+   "nonAllOnesForm": 1,
+   "allOnesForm": 1
+  },
+  "D1-row-recursion": {
+   "points": 310896,
+   "bad": 0
+  },
+  "D2-premerge-complete": {
+   "points": 29526,
+   "bad": 0,
+   "failExamples": []
+  },
+  "D3-far-zone-law": {
+   "points": 34080,
+   "bad": 0
+  },
+  "D4-L1-constraints": {
+   "points": 6028,
+   "bad": 0
+  },
+  "D7-near-equiv-branches": {
+   "points": 6028,
+   "bad": 0
+  },
+  "D8-bottom-lemmas": {
+   "points": 512,
+   "bad": 0
+  }
+ },
+ "all": "PASS",
+ "tamper": {
+  "T1_count_Kp1": {
+   "violations": 1,
+   "detected": true
+  },
+  "T2_position_shift": {
+   "violations": 2,
+   "detected": true
+  },
+  "T3_PM_threshold": {
+   "violations": 2,
+   "detected": true
+  },
+  "T4_near_branch_flip": {
+   "violations": 9,
+   "detected": true
+  },
+  "T5_far_zone_value": {
+   "violations": 41,
+   "detected": true
+  }
+ },
+ "counts": {
+  "rhoForms": {
+   "3": {
+    "forms": 2,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "4": {
+    "forms": 1,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "5": {
+    "forms": 2,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "6": {
+    "forms": 1,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "7": {
+    "forms": 2,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "8": {
+    "forms": 1,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "9": {
+    "forms": 2,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "10": {
+    "forms": 1,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "11": {
+    "forms": 2,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "12": {
+    "forms": 1,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "13": {
+    "forms": 2,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   },
+   "14": {
+    "forms": 1,
+    "nonAllOnesForm": 1,
+    "allOnesForm": 1
+   }
+  }
+ },
+ "badTotal": 0,
+ "generatedAt": "DETERMINISTIC-RUN"
+}
