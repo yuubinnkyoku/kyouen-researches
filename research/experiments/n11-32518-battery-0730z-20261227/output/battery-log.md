@@ -1,0 +1,39 @@
+# 32518 battery log (0730z session, 2026-12-27)
+
+- 07:3xZ stake prep: rank 204 = 32518@62 per
+  queue-prestage-r190-211.csv. keys-32518.txt fetched from the
+  2045z prestage (git blob
+  5087dec5fa2e0f36e46bfc7d20c5255dd7b1d3e8 byte-exact on fetch;
+  sha256
+  2b4f7df3a4bc4d9e2974868c3cb6efc08a5bbd835df90a45957f91e055
+  01eb8f matches the committed LF file directly - no erratum),
+  legal mean 107.355 (min 92 max 115), 0 dup s5_index, 0 dup
+  key, 0 winchild (cross-check vs the post-addendum-8 WIN kids
+  list incl. 892850/900125/896783: 0 hits).
+  Serves-closure {16831 32518 32892 33069 33072},
+  dual_service_keys 4 per the queue row; 33069 unclaimed (rank
+  205), 33072 CLOSED 1355z, 16831 1550z kit, 32892 2020z stake
+  kit. Kit sed 30316 -> 32518 (inverse roundtrip 7/7, engine
+  pins unchanged: jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce).
+- 30541 YIELD DISCLOSURE: this lane had prepared a full 30541
+  kit (sed from the same 30316 closure state, k18cal START PASS
+  07:38:05Z, pre-stake re-check clean at ~07:35Z) but detected
+  the parallel 0600z lane's stake d03d3056 (07:36:08Z) at
+  fetch-back and yielded without pushing anything (first-claim
+  precedent). Nothing of this lane exists in any 30541 path.
+- 07:40:09Z k18cal START PASS (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- Dual-service identity confirmation (pre-stake):
+  children-u62.csv lookup (0900z measure-order-validation kit
+  input, git blob 102d34da47e23eb3fdfb9a5799f7139e14914aef,
+  fetched byte-exact) confirms the 4 dual keys: 937848 serves
+  {32518, 33069} (priority 21), 937853 serves {32518, 33072}
+  (priority 22), 559646 serves {16831, 32518} (priority 35),
+  937647 serves {32518, 32892} (priority 61) - the first four
+  keys of this keyset; the runner's first wave (937848, 937853)
+  is dual-heavy. A WIN on 937848 would be a fresh WIN witness
+  for unclaimed 33069; a WIN on 937853 would be a cross-kit
+  record vs the CLOSED 1355z 33072 battery (adoption-pending;
+  chain-owner adjudication).

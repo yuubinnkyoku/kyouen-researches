@@ -1,0 +1,85 @@
+claim (0730z): class-32518 battery - u62-band viable_rank 204 =
+32518@62 from-scratch battery.
+
+- Queue state at stake: rank 204 = 32518@62 per
+  queue-prestage-r190-211.csv (2045z citation-xcheck kit; 62
+  unknown, serves_closure {16831 32518 32892 33069 33072},
+  dual_service_keys 4, dual_with_claimed 3). Rank 190 = 24707
+  CLOSED (0215z, 8d88039c, WIN child 773819); rank 191 = 26226
+  CLOSED (0305z, 8f4b65a3, WIN child 561426); rank 192 = 26881
+  CLOSED (0305z, 2e456c48, WIN child 556254); rank 194 = 26781 in
+  flight by the 0405z lane (20/62 published, orphan check
+  pending at this stake); rank 196 = 29204 CLOSED (0305z,
+  971f4b93, WIN child 495269); rank 197 = 29762 in flight by the
+  0305z lane (active, ck5 07:16:49Z); rank 198 = 29951 CLOSED
+  (0600z, closure 1fbccee6, STOP_AT_WIN terminal 3/62, WIN
+  child 892850, 886726 supp-60 two-impl LOSS addendum 2f879817);
+  rank 200 = 30316 CLOSED (0600z, closure b25f841f, STOP_AT_WIN
+  terminal 3/62, WIN children 900125/896783 -> fresh witnesses
+  for 34297/34545); rank 201 = 30541 staked by the parallel
+  0600z lane at d03d3056 (07:36:08Z) - this lane had completed
+  its own 30541 pre-stake re-check at ~07:35Z (0 hits), built the
+  kit and run k18cal START PASS 07:38:05Z, then detected the
+  parallel stake at fetch-back and YIELDED without pushing
+  anything (first-claim precedent, 17025 yield precedent);
+  ranks 193/195/199/202/203 NOT staked - citation-closable
+  (26779 via 816226, 29201 via 547154, 30158 via 529373, 30613
+  and 31765 per the 2045z consume-the-registry recommendation,
+  left for chain-owner citation adjudication). No 32518 claim,
+  experiment directory or battery commit existed at the
+  pre-push re-check (commit search "32518" 0 hits).
+- Keys: 62 keys from the 2045z prestage keys-32518.txt (sha256
+  2b4f7df3a4bc4d9e2974868c3cb6efc08a5bbd835df90a45957f91e055
+  01eb8f, git blob 5087dec5fa2e0f36e46bfc7d20c5255dd7b1d3e8,
+  verified byte-exact on fetch; the committed prestage file is
+  the LF form and the pin matches it directly - no 30316-style
+  pin erratum here), legal mean 107.355 (min 92 max 115),
+  0 dup s5_index, 0 dup key, 0 winchild (registry cross-check:
+  0 hits vs the known WIN kids of the post-addendum-8 closure
+  set 556600/655219/561426/507434/773819/556254/495269/556378/
+  505766/514033/529373/529355/532041/532507/546740/554782/
+  500383/816226/547154/556418/901588/923944/145020/892850/
+  900125/896783 and the queue row's 0-winchild certification).
+- Serves-closure {16831 32518 32892 33069 33072}:
+  dual_service_keys 4 per the queue row. Dual key identities
+  CONFIRMED at stake via children-u62.csv (the 0900z
+  measure-order-validation kit input, git blob
+  102d34da47e23eb3fdfb9a5799f7139e14914aef fetched byte-exact;
+  worklist consistency re-verified against the 26226 claim
+  precedent 561426/{16957,26226} and 820235/{26226,26881}):
+  937848 serves {32518, 33069} (priority 21), 937853 serves
+  {32518, 33072} (priority 22), 559646 serves {16831, 32518}
+  (priority 35), 937647 serves {32518, 32892} (priority 61) -
+  the first four keys of this keyset, so the runner's first
+  wave measures 937848 and 937853. Partner statuses: 33069
+  unclaimed (rank 205, commit search 0 hits) - a WIN on 937848
+  would be a fresh WIN witness for 33069; 33072 CLOSED 1355z
+  (3/58 STOP_AT_WIN, 5dc6eda6); 16831 has a 1550z battery kit
+  (2026-12-23); 32892 has a 2020z stake kit independently
+  verified at 04b089fd. dual_with_claimed 3 per the queue row
+  (partner-kit prior measurements exist for 3 of the 4 dual
+  keys; any WIN on a previously-measured dual key is a
+  cross-kit reproducibility record per the 562112/562139
+  same-engine precedent, any WIN on an unclaimed partner's key
+  is a fresh witness - adoption-pending either way).
+- Kit: sed 30316 -> 32518 from the published 30316 kit state
+  (closure b25f841f; the closure touched no scripts, so the
+  stake-state scripts are the closure-state scripts; 0 natural
+  32518 tokens in the 30316 originals, inverse roundtrip 7/7
+  byte-exact incl. input/k18.csv, engine pins unchanged:
+  jsreplay 845856175d... / third_impl 08ea958ff59c... / k18.csv
+  ece228430fce...; the 30316 kit is itself a verified sed
+  descendant of the 29951 kit at stake c9c3dcd9, which is a
+  verified sed descendant of the 26781 kit at HEAD 9b58d095,
+  which is a verified sed descendant of the CLOSED 26226 kit
+  closure 8f4b65a3).
+- k18cal START PASS on this sandbox host 07:40:09Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean); fixed audit 0/0 PASS
+  0 FAIL; runner per parallel_slice_32518.sh (maxpar 2,
+  done-marker skip, STOP_AT_WIN, budget 100000s, setsid
+  detached).
+- 32518 measurement owned by this sandbox lane (0730z session).
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
