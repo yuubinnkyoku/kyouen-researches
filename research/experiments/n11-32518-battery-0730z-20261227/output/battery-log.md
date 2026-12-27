@@ -116,3 +116,15 @@
   solo-host wall 14s/10.5s); fixed audit 8/8 PASS 0 FAIL.
   In-flight 937852 + 937851 resume-safe cold. Runner r4 next
   (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached).
+- 19:23:22Z KEY_DONE 937852 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,558,267 4/4 result=2; third A/B
+  pair-identical 7,891,134 / ttHits 4,116,049 clean; legal
+  115=115. Non-dual. Cold re-measure of the r3-death in-flight
+  key (no done marker at takeover); LOSS => no witness.
+- 19:26:30Z KEY_DONE 937851 (r4): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,454,825 4/4 result=2; third A/B
+  pair-identical 10,027,917 / ttHits 5,051,856 clean; legal
+  106=106. Non-dual. Cold re-measure of the r3-death in-flight
+  key; LOSS => no witness. 10/62 done, 10 LOSS(2), WIN 0;
+  fixed audit 10/10 PASS 0 FAIL; 387173 + 469808 in flight
+  (runner r4, 1907z takeover lane).
