@@ -232,3 +232,13 @@
   re-measurement in flight) + gate60 battery restarted
   (c1-c4 @60M, skip-grep resume, 21:27:39Z). Published tally
   stays 18/62, 17 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.
+- 21:49:56Z 936578 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,288,585 4/4 result=2, third A/B
+  pair-identical 11,108,623 / ttHits 5,564,702 / ttOv
+  6,914,319 clean result=2 - gate/third verdict concordant;
+  legal 108=108 PASS). The r4 in-flight copy was lost
+  unpublished in the 8th wave; re-measured cold by r5.
+  19/62 done, 18 LOSS(2) + 1 INDET-at-30M (947460: gate 60M
+  battery c1 done LOSS(2) @60M nodes 37,536,881, c2-c4 in
+  flight), WIN 0; fixed audit 19/19 PASS 0 FAIL. 956121 in
+  flight (runner r5).
