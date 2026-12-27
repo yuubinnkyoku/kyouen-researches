@@ -190,3 +190,41 @@ right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+## Takeover 4 (1630z lane, 2026-12-27 17:21Z)
+
+- Second orphan takeover of this battery (1345z lane dead): the
+  1345z lane's last publish on this kit is the 14:32:05Z
+  takeover stake (7af109a3; runner r8 496101 in flight at the
+  15:41:43Z snapshot 3d8029e2); the ~15:57Z env-reset wave (4th
+  documented wave, per the 1455z 34812 recovery e067acfb)
+  killed its sandbox with runners r2/r5/r8; no recovery publish
+  followed for 60+ min (the same lane recovered from the
+  14:45Z wave in 17 min).
+- Bridge: 117/117 kit files re-fetched from main, every file
+  git-blob-sha1-exact against the main listing; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-29762 beede47c); merge_raw newline
+  fix (bdaca1e0) intact. Fixed audit 16/16 PASS 0 FAIL on the
+  bridged state (root-level copy invocation).
+- k18cal TAKEOVER4 bracket PASS 17:21:22Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; wall_s inflated by the
+  co-running 34070 + 33069 runners - node counts unaffected).
+- Runner r9 relaunched 17:21:26Z (maxpar 1, STOP_AT_WIN, budget
+  100000s, setsid detached; this host also runs the 34070
+  runner r3 at maxpar 2 and the 33069 runner r6 at maxpar 1 -
+  4 node processes on 2 cores, within the lane guideline).
+  496101 resumed at BATTERY30M b1 via the snapshot partials
+  (published gate blob: pp1-pp4 INDET 0 @15M budget-exact x4
+  only - the in-flight b1 was never published, so the 30M
+  battery restarts from b1; no done marker, NOT a verdict).
+  496101 escalation note (inherited from the 1104z/1345z
+  lanes): third INDET at 30M -> A30/B30; further INDET ->
+  supp60 candidate (487549 corner, 301307 precedent caution,
+  manual addendum needed - supp60 is outside measure_one).
+- 29762 measurement ownership moves to the 1630z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
