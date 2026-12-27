@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "kit": "K3516 edge-m1 start rule (0445z fast lane)",
+  "date": "2026-12-27",
+  "engine": "published engine.js (git blob 563e361f...)",
+  "verdict": "ALL-PASS"
+ },
+ "C0": {
+  "crosses": {
+   "pts": 15098,
+   "bad": 0
+  }
+ },
+ "C1": {
+  "genericMaximal": {
+   "fams": 247,
+   "pts": 6536,
+   "ok": 247,
+   "badList": [],
+   "law": "generic has-1 (ones>=2 and (token>=3 or >=2 non-1)): row s-3 deviations vs (s-1,1) = EXACTLY [s+1+(s%2), s+3, ..., 2s-3] (maximal block; start = K3515 lower bound always attained)"
+  }
+ },
+ "C2": {
+  "threeOption": {
+   "pts": 6289,
+   "bad": 0,
+   "badList": [],
+   "law": "generic X, row z=s-3: H(R;X;s-3) = mex{ lad1_1(s-3,s-2,R-1) [A-children], lad1_0(s-2,s-2,R-1) [B-child], 1^H(R-1;X;s-4) [C-child] }"
+  }
+ },
+ "C2b": {
+  "pts": 153,
+  "bad": 0,
+  "law": "band1: H(R;(s-1,1);s-3) = mex{ lad1_1(s-3,s-2,R-1) [A], v(s-1,s-2,R-1) [B: single token], 1^H(R-1;(s-1,1);s-4) [C] }"
+ },
+ "C3": {
+  "bChild": {
+   "pts": 6289,
+   "bad": 0,
+   "badList": [],
+   "law": "generic X (ones>=2): the B-child option H(R-1;X-1;s-2) = lad1_0(s-2,s-2,R-1) (BAND-M1 at row s-2 of the sum-(s-1) class; body (s-2,1) d=0 row). CORRECTS the K3515 report §2 claim that the B-child equals lad1_1"
+  }
+ },
+ "C4": {
+  "aChildren": {
+   "pts": 10621,
+   "bad": 0,
+   "badList": [],
+   "law": "generic X: every A-child option H(R-1;X_a;s-3) = lad1_1(s-3,s-2,R-1) (BAND-M1 at row s-3 of the sum-(s-1) class). Extends K3515 C3 (s=6..12) to s=6..14"
+  }
+ },
+ "C5": {
+  "rowSm3Universal": {
+   "pts": 4891,
+   "bad": 0,
+   "badList": [],
+   "law": "U1: the FULL row s-3 (all R) is identical across all generic X of sum s (reference: the one-big-token family (S2,1^ones))"
+  }
+ },
+ "C6": {
+  "rowSm4EvenUniversal": {
+   "pts": 2735,
+   "bad": 0,
+   "badList": [],
+   "oddArgumentDisagreements": 748,
+   "law": "U2: row s-4 at EVEN arguments is identical across generic X of sum s; at ODD arguments it is family-sensitive (oddDis counterpoints)"
+  }
+ },
+ "C6b": {
+  "rowSm5Odd": {
+   "pts": 2476,
+   "counterpoints": 8,
+   "first": [
+    {
+     "X": "3,1,1,1,1",
+     "s": 7,
+     "R": 7,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "2,2,1,1,1",
+     "s": 7,
+     "R": 7,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "3,1,1,1,1,1,1",
+     "s": 9,
+     "R": 9,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "2,2,1,1,1,1,1",
+     "s": 9,
+     "R": 9,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "3,1,1,1,1,1,1,1,1",
+     "s": 11,
+     "R": 11,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "2,2,1,1,1,1,1,1,1",
+     "s": 11,
+     "R": 11,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "3,1,1,1,1,1,1,1,1,1,1",
+     "s": 13,
+     "R": 13,
+     "got": 2,
+     "ref": 1
+    },
+    {
+     "X": "2,2,1,1,1,1,1,1,1,1,1",
+     "s": 13,
+     "R": 13,
+     "got": 2,
+     "ref": 1
+    }
+   ],
+   "law": "U3 (data): row s-5 at odd arguments is NOT universal within the generic class (descent does not continue naively; the U2 universality is not explained by a naive one-step descent)"
+  }
+ },
+ "C7": {
+  "exceptionalStartRule": {
+   "fams": 96,
+   "pts": 2302,
+   "ok": 96,
+   "ones1": 87,
+   "two1k": 9,
+   "badList": [],
+   "law": "OTHER has-1 families (ones=1, or (2,1^k)): row s-3 deviations = EXACTLY [s+1+m-((m+s) mod 2), ..., 2s-3] with m = min non-1 token. (2,1^k) is the m=2 case; at odd s it coincides with the generic block"
+  }
+ },
+ "C8": {
+  "exceptionalRowUniversal": {
+   "pts": 2383,
+   "bad": 0,
+   "groups": 16,
+   "badList": [],
+   "law": "U4: the FULL row s-3 of OTHER families depends only on (s, m): families with the same (s, m) have identical rows (all R)"
+  }
+ },
+ "TAMPER": {
+  "T1_allGeneric": {
+   "checked": 96,
+   "violations": 67,
+   "detected": true
+  },
+  "T2_allExceptional": {
+   "checked": 247,
+   "violations": 196,
+   "detected": true
+  },
+  "T3_wrongEnd": {
+   "checked": 247,
+   "familiesWithEnd2sMinus5": 0,
+   "detected": true
+  },
+  "T4_rowSm4FullyUniversal": {
+   "counterpoints": 748,
+   "detected": true
+  },
+  "T5_noXor": {
+   "pts": 6289,
+   "mismatches": 4447,
+   "detected": true
+  }
+ }
+}

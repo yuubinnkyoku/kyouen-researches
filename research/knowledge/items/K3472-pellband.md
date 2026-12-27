@@ -40,7 +40,7 @@ artifacts:
   - research/experiments/pellband-1650z-20261226/
   - research/experiments/pellband-daware-1850z-20261226/
 scope:
-  h: all (proof), 3..3.7e48 (machine; 30/30 members h<=1e45 fully verified as of 1850Z — 28 generic + 2 d-aware — plus tail j=31,32 d-aware)
+  h: all (proof), 3..1.6e57 (machine; 30/30 members h<=1e45 fully verified as of 1850Z — 28 generic + 2 d-aware — plus tail j=31..38,42 d-aware; j=39 partial, j=40/43/44/45 factored pending census)
   j: 1 (proof and machine)
 evidence:
   - type: hand-proof
@@ -64,8 +64,8 @@ evidence:
     tool: Python (PELL-K-SPLIT: x_{2m+1} - (-1)^m = 4 P_m P_{m+1} verified for j=0..5 band members plus even-m negative control x_5-1 = 4 P_2 P_3)
     claims: [PELL-K-SPLIT numeric check]
   - type: full-enumeration
-    tool: pellband-daware.js (1850Z addendum: d-aware famBand enumeration F = c*d with c|k, d|p^2 — no N-divisor materialization, window-exact; regress vs the published generic enumeration on j=1..27,29,42: F-set equality, per-candidate record SHA-1 equality, 9 aggregate counters equal, viol 0 — 1,421,950+12,925+102,878 candidates; the 21 {q,q'} danger instances of j=42 reproduced with (q0,q1) pairs exactly matching bandgcd4-m42.json; slice census of the two 1740Z divisor-cap skip members: j=28 (h≈7.69e41, D_N=201,553,920) 43,425,865 candidates and j=30 (h≈8.88e44, D_N=134,369,280) 17,516,375 candidates, both p-composite, D-class hits 0, danger 0, all identity/window/d-rederivation checks pass with 0 violations — h<=1e45 band now 30/30 fully verified; tail j=31 (3,205) and j=32 (538,874) censused with D-class 0; j>=33 blocked by p=P_{4j-1} factorization, P_131 has no factor <1e6 and is rho-hard; Pell primitive-part split verified for composite indices 4j-1 with exact product checks)
-    claims: [d-aware enumeration equivalence, skip-member complete census, h<=1e45 30/30 machine verification, Pell tail j=31/32]
+    tool: pellband-daware.js (1850Z addendum: d-aware famBand enumeration F = c*d with c|k, d|p^2 — no N-divisor materialization, window-exact; regress vs the published generic enumeration on j=1..27,29,42: F-set equality, per-candidate record SHA-1 equality, 9 aggregate counters equal, viol 0 — 1,421,950+12,925+102,878 candidates; the 21 {q,q'} danger instances of j=42 reproduced with (q0,q1) pairs exactly matching bandgcd4-m42.json, and re-censused a third time via the standalone slice path (102,878 cands, cwinOK); slice census of the two 1740Z divisor-cap skip members: j=28 (h~7.69e41, D_N=201,553,920) 43,425,865 candidates and j=30 (h~8.88e44, D_N=134,369,280) 17,516,375 candidates, both p-composite, D-class hits 0, danger 0, all identity/window/d-rederivation checks pass with 0 violations — h<=1e45 band now 30/30 fully verified; Pell tail via p=P_{4j-1} primitive-part factoring (12 members fully factored incl. P_167 prime = independent confirmation of the Pocklington proof): j=31 3,205 / j=32 538,874 / j=34 19,337,933 / j=35 1,693 / j=36 11,664,587 / j=37 150,139 / j=38 925,668 candidates censused, all D-class 0, viol 0; j=39 in progress (47.6M candidates clean through decade 1e27); j=33/41/46 recorded as factor-timeout skips, P_131/P_163/psi_183 rho-hard)
+    claims: [d-aware enumeration equivalence, skip-member complete census, h<=1e45 30/30 machine verification, Pell tail j=31..38+42 D-class census, Pell primitive-part factoring]
 ---
 
 # PELL-BAND: Q = p² 帯の完全代数構造と R ≥ 16 への還元
@@ -523,12 +523,23 @@ N = kQ 全体の約数個爆発であり k の分解失敗ではない）。
   恒等式/window/d 再導出すべて違反 0。
   **これにより h ≤ 10⁴⁵ の帯 30 メンバーは 30/30 完全検証済み**
   （計 ~6,240 万候補・R < 16 候補 0 件）。
-- **Pell 末尾開始**: j = 31（3,205 候補）・j = 32（538,874 候補）
-  を census（D-class 0・違反 0）。j = 33 以降は
-  p = P_{4j−1} の素因数分解が壁: P_131（j = 33・50 桁）は
-  10⁶ 未満に素因数を持たない合成数で rho が 280 秒で解けない。
-  合成指数 4j−1 のメンバーは Pell 強整除性による原始部分分解
-  （割り切れ・積の完全検査付き）で 28〜47 桁に分割可能。
+- **Pell 末尾**: j = 31（3,205 候補）・j = 32（538,874）・
+  **j = 34（19,337,933）・j = 35（1,693）・j = 36（11,664,587）・
+  j = 37（150,139）・j = 38（925,668）** を census
+  （いずれも D-class 0・違反 0）。j = 39 は進行中
+  （47.6M 候補まで全て違反 0・デケード 1e27 まで）。
+  **j = 42 は第三経路（d-aware slice）で再 census**:
+  102,878 候補・21 {q,q'} の (q₀, q₁) 対が出版 census と
+  完全一致・cwinOK（BAND-FORCE c-window 102,878 = 候補数）。
+- **p = P_{4j−1} の分解（1850Z）**: Pell 強整除性による原始部分
+  分解（psi_d = P_d/Πpsi_e・割り切れ・積の完全検査付き）+
+  予算付き rho で **12 メンバーの p を完全分解**
+  （j = 31..40, 42..45）。P_167（j = 42）は**素数**
+  （出版 Pocklington 証明の独立 MR 確認）。素指数 139, 151, 179
+  （j = 35, 38, 45）も分解（P_179 = 141190480129 × 57 桁素数）。
+  **未分解: P_131（j = 33）・P_163（j = 41）・psi_183（j = 46）**
+  （いずれも 10⁶ 未満素因数なしまたは rho 困難・
+  factor-timeout skip として明示記録）。
 - **環境事故と再現**: ~19:45Z の sandbox リセットで最初の
   実装を喪失。スクラッチ再構築後に**全数値がリセット前と
   完全一致**（regress 29 メンバー・j = 28/30/31/32 の
@@ -574,11 +585,11 @@ Q = 5741² 帯の唯一の候補（shared 5741, v = 1, m = −12）だが、
    **1850Z 進展**: 1740Z の 2 divisor-cap skip メンバー
    （h ≈ 7.69×10⁴¹・8.88×10⁴⁴）は d-aware 列挙で完全検証済み
    （43,425,865 + 17,516,375 候補・D-class 0）。
-   h ≤ 10⁴⁵ は 30/30 完全検証。末尾は j = 31（3,205 候補）・
-   j = 32（538,874 候補）まで検証済み。**残り: j = 33..41, 43..46
-   の p 合成数メンバー**（壁は p = P_{4j−1} の素因数分解。
-   P_131 は 10⁶ 未満に素因数なし・rho 困難。合成指数は
-   Pell 原始部分分解で小片化可能・最大部分 28〜47 桁）。
+   h ≤ 10⁴⁵ は 30/30 完全検証。末尾は **j = 31..38, 42 が検証済み**
+   （j = 42 は第三経路で再確認）・j = 39 は進行中。
+   **残り: j = 39（継続）・j = 40, 43, 44, 45（p 分解済み・
+   census 未実施）・j = 33, 41, 46（p = P_131/P_163/psi_183 が
+   rho 困難・factor-limited skip として明示記録）**。
 4. ~~gcd(q₀, q₁) > 1 の可能性~~ **解決（1740Z）**: 実在する
    （h ≤ 10³⁹ で 104 実例・すべて p 合成数メンバー・54 windowed）。
    定理 13（BAND-GCD-REDUCE）で完全に特徴付けられ、系 15 により

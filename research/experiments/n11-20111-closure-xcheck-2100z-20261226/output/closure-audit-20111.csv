@@ -1,0 +1,16 @@
+check,kid,expected,published_raw_value,result
+gate_4of4_node_exact,556378,5612674 x4 result=1,pp1-pp4 all 5612674 result=1,PASS
+third_AB_pair_identical,556378,verdict 1 pair-identical,A=B verdict 1 nodes 6569309 ttHits 3563200 ttOv 2381894,PASS
+legal_match,556378,98,98=98,PASS
+gate_4of4_node_exact,566234,11453227 x4 result=2,pp1-pp4 all 11453227 result=2,PASS
+third_AB_pair_identical,566234,verdict 2 pair-identical,A=B verdict 2 nodes 13665041 ttHits 7151997,PASS
+legal_match,566234,102,102=102,PASS
+gate_15M_4of4_INDET,665373,result=0 budget-exhausted 15000000,pp1-pp4 all result=0 nodes=15000000,PASS
+gate_30M_4of4_node_exact,665373,20099395 x4 result=2,b1-b4 all 20099395 result=2,PASS
+third_AB_30M_pair_identical,665373,verdict 2 pair-identical,A=B verdict 2 nodes 24284372 ttHits 12247473,PASS
+legal_match,665373,104,104=104,PASS
+verdict_csv_consistency,all3,3 rows 0 mismatch third_pair identical,556378 v1/5612674+6569309@15M; 566234 v2/11453227+13665041@15M; 665373 v2/20099395+24284372@30M,PASS
+merged_raws,all3,16 gate / 6 third rows priority order,16 gate rows order 665373,556378,566234; 6 third rows,PASS
+k18cal_pins,kit,2794769 gate / 3206199 third / 1825665 ttHits,3 brackets (2 START + 1 END) all node-exact,PASS
+stop_first_win,556378,STOP_FIRST_WIN timestamp,STOP_FIRST_WIN 556378 19:58:33Z == done-556378 KEY_DONE 19:58:33Z,PASS
+keys_membership,all3,top-3 priority keys of keys-20111.txt,665373/556378/566234 are keys 1-3 in published priority order,PASS

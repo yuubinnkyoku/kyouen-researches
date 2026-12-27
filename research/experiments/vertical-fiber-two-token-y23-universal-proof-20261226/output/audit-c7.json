@@ -1,0 +1,53 @@
+{
+  "item": "y23-c7-seeded-far-probes (long-lane 2245z)",
+  "k1258_status_after_this_run": "observed (unchanged; C7 does not promote)",
+  "board_11x11_status": "UNKNOWN (unchanged)",
+  "mt19937_known_answer": {
+    "seed0_random53": 0.8444218515250481,
+    "seed1_random53": 0.13436424411240122,
+    "pass": true
+  },
+  "type_definition_incident": {
+    "summary": "Earlier TS draft of the type machine used only the 6 clip coordinates; the published type_of22 is an 11-tuple (x==y, z==0, z%2, x%2, R%2, clipw(x-z), clipw(R-x), clipw(R-z), clipw(R-x-z), clipw(R-2x), clipw(R-2z))",
+    "published_source": "verify_y22_universal.py L781-786 (vertical-fiber-two-token-y22-universal-proof-20261123, K1257)",
+    "why_the_5_leading_features_are_load_bearing": "in the merge region x<=z-y-1 the value is single_token_val(x+y,R), which depends on the parity of x and R; the 6 clip coordinates alone do not separate those parities once all six are sentinels",
+    "witness_pair": "(z,x,R)=(200,100,150) value 0 vs (200,101,151) value 1 share the 6-coordinate type (-47,47,-47,-47,-47,-47) but differ in the x/R parity features",
+    "spurious_confluence_violations_with_6_coordinate_draft": {
+      "y22_c7_seed20261222": 97586,
+      "y23_draft_seed20261232_with_buggy_probe_sequence": 99203
+    },
+    "resolution": "with the correct 11-feature type both are 0; the earlier y=23 'clip-48 type machine not confluent' observation is retracted as a transcription artifact"
+  },
+  "y22_c7_full_reproduction": {
+    "desc": "seeded far probes 200k, seed 20261222, z,x<=3000, R<=9000, y=22 geometry, clip 46/sentinel 47, 11-feature type, full effect (cand22 + sorted opts22 with cand21 B-child), empty registry",
+    "points": 200000,
+    "idBad": 0,
+    "confBad": 0,
+    "newTypes": 8685,
+    "matches_published_machine": "K1257 audit.json C7: points 200000 bad 0 (also reproduced with the value-only effect in verify_y23_c7.js: valueConfBad 0)"
+  },
+  "y23_c7": {
+    "desc": "seeded far probes 200k, seed 20261232 (series 20261192/20261202/20261212/20261222 continued), z,x<=3000, R<=9000, y=23 geometry (x>=23, tail window x+z+24), clip 2y+2=48 sentinel 49, 11-feature type, full effect (cand23 + sorted opts23 with cand22 B-child), empty registry",
+    "points": 200000,
+    "idBad": 0,
+    "confBad": 0,
+    "newTypes": 8968,
+    "first5_probes": [[2055, 2781, 3, 6613], [2496, 2755, 3, 7218], [1974, 351, 3, 8022], [2260, 2255, 2, 4470], [485, 1259, 0, 220]]
+  },
+  "gates": [
+    { "gate": "MT known-answer seed0+seed1", "pass": true },
+    { "gate": "y22 reproduction points === 200000", "pass": true },
+    { "gate": "y22 idBad === 0", "pass": true },
+    { "gate": "y22 confBad === 0 (full effect, cand21 B-child)", "pass": true },
+    { "gate": "y23 C7 points === 200000", "pass": true },
+    { "gate": "y23 C7 idBad === 0", "pass": true },
+    { "gate": "y23 C7 confBad === 0", "pass": true }
+  ],
+  "overall": "PASS",
+  "honest_record": [
+    "The y=22 full-effect reproduction (idBad=0, confBad=0 over 200,000 probes) ran in the session sandbox with the cand21 transcription (verbatim from the y=22 machine's TRANSCRIPTION-CAND21 block); the published verify_y23_c7.js re-runs the value half plus the y=23 full effect natively.",
+    "The C7 probe sequence and CPython randrange word consumption are now pinned by the y=22 reproduction: the same 200,000-point battery that the published K1257 machine ran (bad 0) reproduces exactly, which validates init_by_array, tempering, getrandbits(k)=genrand>>>(32-k), _randbelow(n) with k=n.bit_length() rejection, and the 1-argument randrange(4) equivalence.",
+    "K1258 remains observed: C7 idBad=0 adds 200,000 more identity spot checks on top of this lane's preflight/C1d/C12r/C2b/C1b, but no promotion claim is made here. The full 14-check native machine (C4/C4t box sweep, C8, C9, C1d native anchors, C11r census, fail-closed battery, 3x byte-identical reruns) remains future work.",
+    "The 11x11 empty board, two-stone roots {49,60}/{59,60}, S2 {59,60} and classes 1/2/4 remain UNKNOWN and are unrelated to this family."
+  ]
+}

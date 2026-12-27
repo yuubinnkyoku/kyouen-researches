@@ -1,0 +1,334 @@
+{
+ "meta": {
+  "date": "2026-12-27",
+  "engineBlob": "engine.js git blob 563e361faff9935ce7f96d607923a7c2905f5a5a (published all-ones kit, byte-identical); typed 2-token engine = published cand25-kit makeEngine pattern, cross-checked in E1.crossVsPublished",
+  "tailTheorem": "K1312 T-CSUM (proved): H = S mod 2 for R >= s+z+n-1; makes every per-family row comparison finite-complete",
+  "provedBase": "K3502 (proved): H(R;(x,y);z) = bodyFor(y)(z,x,R) for ALL y>=1, x>=y, z, R; 2-token merge rows z>=s+1 are v(s,z,R)",
+  "verdict": "ALL-PASS"
+ },
+ "E0": {
+  "singleVsV": {
+   "pts": 67704,
+   "bad": 0
+  },
+  "allOnesVsCF": {
+   "pts": 45136,
+   "bad": 0
+  },
+  "HvsHrawMixed": {
+   "pts": 10013,
+   "bad": 0
+  }
+ },
+ "E1": {
+  "crossVsPublished": {
+   "pts": 198680,
+   "bad": 0,
+   "note": "typed-array 2-token engine vs the published Map engine, y<=10 x<=20 z<=30 (R capped by dims)"
+  },
+  "countRule": {
+   "fams": 540,
+   "pts": 38040,
+   "bad": 0,
+   "maxC": 8,
+   "badList": [],
+   "note": "2-token pre-merge row z=s vs PM+far-2 block k=1..c, c=floor((y-1)/2)+[y even & x odd]; y<=16, x<=44 (s<=60), complete per family (R<=2s; T-CSUM beyond). PROVED by extraction from the K3502 proved bodies (see report); this is the machine guard of that extraction"
+  }
+ },
+ "E2": {
+  "oneFree": {
+   "fams": 367,
+   "pts": 12144,
+   "bad": 0,
+   "badList": []
+  },
+  "has1": {
+   "fams": 1208,
+   "pts": 43913,
+   "bad": 0,
+   "badList": []
+  },
+  "note": "PM-COLLAPSE row z=s: H(R;X;s)=H(R;(s-m,m);s), complete per X (R<=2s+n-2; both tails s mod 2 by T-CSUM), all partitions 4<=s<=18"
+ },
+ "E3": {
+  "row_s_minus_1": {
+   "fams": 119,
+   "pts": 2960,
+   "bad": 0,
+   "badList": [],
+   "note": "1-free PM-COLLAPSE at row z=s-1, complete per row, all partitions 6<=s<=14"
+  },
+  "row_s_minus_2": {
+   "fams": 119,
+   "pts": 2841,
+   "bad": 0,
+   "badList": [],
+   "note": "1-free PM-COLLAPSE at row z=s-2, complete per row, all partitions 6<=s<=14"
+  },
+  "has1_row_s_minus_1": {
+   "fams": 191,
+   "pts": 4433,
+   "bad": 4,
+   "badList": [
+    {
+     "X": [
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "z": 4,
+     "R": 7,
+     "hx": 2,
+     "hy": 1
+    },
+    {
+     "X": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "z": 6,
+     "R": 9,
+     "hx": 2,
+     "hy": 1
+    },
+    {
+     "X": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "z": 8,
+     "R": 11,
+     "hx": 2,
+     "hy": 1
+    },
+    {
+     "X": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+     ],
+     "z": 10,
+     "R": 13,
+     "hx": 2,
+     "hy": 1
+    }
+   ],
+   "allOnesPattern": true,
+   "note": "has-1 row z=s-1 census (s<=12): FAILS (band is 1-free-specific); observed failures are all-ones families (1^odd) at R=s+2 (position PROVED for all odd k>=3 in E3b; the R=2s-3 reading in the first publication was an erratum coinciding only at k=5)"
+  }
+ },
+ "E3b": {
+  "lemma": {
+   "pts": 57,
+   "bad": 0,
+   "badList": [],
+   "note": "odd k=3..39: H(k+2;(1^k);k-1)=2 (engine and K3509 CF agree), H(k+2;(k-1,1);k-1)=1 (engine). Both sides PROVED symbolically from K3509 CF (far-2 at R=k+2) and the K3502 y=1 body (d=0, off=3 -> P); this battery is the machine guard of that hand proof"
+  },
+  "rowUniqueness": {
+   "fams": 17,
+   "pts": 527,
+   "bad": 0,
+   "badList": [],
+   "devList": [
+    {
+     "k": 3,
+     "devs": [
+      5
+     ]
+    },
+    {
+     "k": 5,
+     "devs": [
+      7
+     ]
+    },
+    {
+     "k": 7,
+     "devs": [
+      9
+     ]
+    },
+    {
+     "k": 9,
+     "devs": [
+      11
+     ]
+    },
+    {
+     "k": 11,
+     "devs": [
+      13
+     ]
+    },
+    {
+     "k": 13,
+     "devs": [
+      15
+     ]
+    },
+    {
+     "k": 15,
+     "devs": [
+      17
+     ]
+    },
+    {
+     "k": 17,
+     "devs": [
+      19
+     ]
+    },
+    {
+     "k": 19,
+     "devs": [
+      21
+     ]
+    }
+   ],
+   "note": "full row z=k-1, (1^k) vs (k-1,1), complete per X (R<=3k-3, T-CSUM tails): odd k -> exactly one deviation, at R=k+2 (h=2 vs 1); even k -> zero deviations. Uniqueness machine-verified k<=19; the position itself is PROVED for all odd k>=3"
+  }
+ },
+ "E4": {
+  "fams": 367,
+  "pts": 12144,
+  "bad": 0,
+  "maxC": 4,
+  "badList": [],
+  "note": "general far-2 count: 1-free pre-merge row = PM + far-2 block k=1..c, c=floor((m-1)/2)+[m even & s odd]; complete per X (R<=2s+n-2), all 1-free partitions s<=18. 2-token instance PROVED (E1/K3502); general case follows from PM-COLLAPSE (conjecture)"
+ },
+ "E5": {
+  "fams": 213,
+  "ptsCollapse": 7187,
+  "badCollapse": 0,
+  "ptsFar": 1566,
+  "badFar": 0,
+  "badList": [],
+  "note": "structured extras beyond the s<=18 partition scan: (1^a,x) a<=14 x<=12 (s<=26), (2^n) n<=12 (s<=24), (2^a,x) a<=4 x<=10 (s<=18), (3^a,x) a<=3 x<=7 (s<=16), (w^a) w<=4 a<=3 (s<=12); PM-COLLAPSE row s (all) + far-2 count (1-free), complete per X"
+ },
+ "E6": {
+  "rowsAbove": {
+   "fams": 492,
+   "pts": 28522,
+   "bad": 0,
+   "badList": [],
+   "note": "rows z=s+1,s+2: H(R;X;z)=H(R;Y;z) — direct evidence of the hand reduction step (given row s equality, all rows above agree because A/B-children are merge values of sum s-1, identical for X and Y; rows of Y are v by the PROVED 2-token merge)"
+  },
+  "childPremises": {
+   "fams": 258,
+   "pts": 29603,
+   "bad": 0,
+   "badList": [],
+   "note": "direct enumeration of the reduction premises (s<=12, rows z=s+1..s+2): every A-child = v(s-1,z,R-1), every B-child = v(s-1,z+1,R-1) — merge of sum s-1 (K3510 scope)"
+  }
+ },
+ "E7": {
+  "fams": 63,
+  "zstar": {
+   "[4,2]": 0,
+   "[3,3]": 0,
+   "[2,2,2]": 4,
+   "[5,2]": 0,
+   "[4,3]": 0,
+   "[3,2,2]": 0,
+   "[6,2]": 0,
+   "[5,3]": 0,
+   "[4,4]": 0,
+   "[4,2,2]": 4,
+   "[3,3,2]": 0,
+   "[2,2,2,2]": 5,
+   "[7,2]": 0,
+   "[6,3]": 0,
+   "[5,4]": 0,
+   "[5,2,2]": 5,
+   "[4,3,2]": 5,
+   "[3,3,3]": 5,
+   "[3,2,2,2]": 5,
+   "[8,2]": 0,
+   "[7,3]": 0,
+   "[6,4]": 0,
+   "[6,2,2]": 6,
+   "[5,5]": 0,
+   "[5,3,2]": 6,
+   "[4,4,2]": 6,
+   "[4,3,3]": 0,
+   "[4,2,2,2]": 6,
+   "[3,3,2,2]": 6,
+   "[2,2,2,2,2]": 6,
+   "[9,2]": 0,
+   "[8,3]": 0,
+   "[7,4]": 0,
+   "[7,2,2]": 7,
+   "[6,5]": 0,
+   "[6,3,2]": 7,
+   "[5,4,2]": 7,
+   "[5,3,3]": 5,
+   "[5,2,2,2]": 7,
+   "[4,4,3]": 0,
+   "[4,3,2,2]": 7,
+   "[3,3,3,2]": 7,
+   "[3,2,2,2,2]": 7,
+   "[10,2]": 0,
+   "[9,3]": 0,
+   "[8,4]": 0,
+   "[8,2,2]": 8,
+   "[7,5]": 0,
+   "[7,3,2]": 8,
+   "[6,6]": 0,
+   "[6,4,2]": 8,
+   "[6,3,3]": 6,
+   "[6,2,2,2]": 8,
+   "[5,5,2]": 8,
+   "[5,4,3]": 6,
+   "[5,3,2,2]": 8,
+   "[4,4,4]": 6,
+   "[4,4,2,2]": 8,
+   "[4,3,3,2]": 8,
+   "[4,2,2,2,2]": 8,
+   "[3,3,3,3]": 7,
+   "[3,3,2,2,2]": 8,
+   "[2,2,2,2,2,2]": 8
+  },
+  "distSMinusZstar": {
+   "2": 1,
+   "3": 1,
+   "4": 29,
+   "5": 1,
+   "6": 6,
+   "7": 3,
+   "8": 4,
+   "9": 3,
+   "10": 5,
+   "11": 5,
+   "12": 5
+  },
+  "note": "zstar(X) = smallest z such that PM-COLLAPSE holds on the whole band [zstar, s] (scanned down from s to the first failing row; complete per row), 1-free partitions 6<=s<=12. dist = s - zstar = (band length - 1). 2-token families have Y=X, so collapse holds trivially down to z=0 (dist = s); small dist for a 3+-token family marks a genuine band edge. This census maps where the 2-token body still governs a general multiset"
+ },
+ "TAMPER": {
+  "T1_secondMinCollapse": 26,
+  "T2_countPlus1": 121,
+  "T3_blockShift": 148,
+  "T4_bonusOnOddY": 236
+ }
+}

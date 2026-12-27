@@ -1,0 +1,82 @@
+{
+  "item": "y23-c8-c9-tamper-battery (long-lane 2245z)",
+  "k1258_status_after_this_run": "observed (unchanged; tamper battery does not promote)",
+  "board_11x11_status": "UNKNOWN (unchanged)",
+  "note": "self-test of verifier fail-closedness; NOT new identity/confluence evidence",
+  "T0_control": {
+    "small_region": {
+      "points": 24705,
+      "bad": 0
+    },
+    "c8_restricted": {
+      "points": 9675,
+      "identity_bad": 0,
+      "distinct_types": 8965,
+      "confluence_bad": 0
+    },
+    "tail": {
+      "probes": 279,
+      "bad": 0
+    }
+  },
+  "T1_cand23_flip": {
+    "point": [
+      3,
+      30,
+      40
+    ],
+    "result": {
+      "points": 24705,
+      "bad": 1
+    }
+  },
+  "T2_type_regression_6coord": {
+    "result": {
+      "points": 9675,
+      "identity_bad": 0,
+      "distinct_types": 8135,
+      "confluence_bad": 819
+    },
+    "incident_class": "11-feature transcription incident (y22 C7 97,586 / y23 draft 99,203 spurious violations)"
+  },
+  "T3_gate_constant": {
+    "detected": true
+  },
+  "T4_tail_parity_shift": {
+    "result": {
+      "probes": 279,
+      "bad": 279
+    }
+  },
+  "gates": [
+    {
+      "gate": "T0 small-region 24705 pts bad 0",
+      "pass": true
+    },
+    {
+      "gate": "T0 C8-restricted 9675 pts idBad 0 confluence 0",
+      "pass": true
+    },
+    {
+      "gate": "T0 tail 279 probes bad 0",
+      "pass": true
+    },
+    {
+      "gate": "T1 cand23 flip DETECTED (bad > 0)",
+      "pass": true
+    },
+    {
+      "gate": "T2 6-coordinate regression DETECTED (confluence > 0)",
+      "pass": true
+    },
+    {
+      "gate": "T3 gate-constant tamper DETECTED",
+      "pass": true
+    },
+    {
+      "gate": "T4 tail parity shift DETECTED (bad > 0)",
+      "pass": true
+    }
+  ],
+  "overall": "PASS"
+}

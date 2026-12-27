@@ -1,0 +1,27 @@
+{
+  "check": "K3506: beyond-row descriptor=body universal descrBeyondGen(f)=bodyFor(f) (all f>=0, all d>=f+2)",
+  "date": "2026-12-27",
+  "runs": [
+    {
+      "id": "B1",
+      "desc": "descrBeyondGen(f,par(z),R-z,x) vs bodyFor(f)(z,x,R), dense sweep",
+      "params": "f=0..20, d=f+2..f+10, z=0..60, R=0..x+z+f+50",
+      "points": 1579473,
+      "bad": 0
+    },
+    {
+      "id": "B2",
+      "desc": "same identity, sparse wide sweep",
+      "params": "f=0..60, d=f+2..f+5, z=0..40 step 2, R=0..x+z+f+40 step 5",
+      "points": 150133,
+      "bad": 0
+    }
+  ],
+  "notes": [
+    "The published verify_beyond_rows.js check 1 already covers f<=16 with d up to f+14 and R up to x+z+f+60; B1 extends f to 20 (d=f+2..f+10) and B2 extends f to 60 (d=f+2..f+5, sparse in z and R).",
+    "All checks executed in the TS sandbox (deterministic) on 2026-12-27 against verbatim slices of the freshly fetched verify_beyond_rows.js (descrBeyondGen/bodyFor); all counts and bad 0 were reproduced on a second fetch immediately before publication.",
+    "The universality rests on the hand proof (report.md sections 1-3), not on these finite sweeps.",
+    "verify_beyond_universal.js is the node port with fixed expected values; native execution pending (lightweight env).",
+    "11x11 root: UNKNOWN, verdicts not consumed, adoption-pending."
+  ]
+}

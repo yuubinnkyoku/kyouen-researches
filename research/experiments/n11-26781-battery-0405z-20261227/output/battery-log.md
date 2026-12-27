@@ -1,0 +1,151 @@
+# 26781 battery log (0405z session, 2026-12-27)
+
+- 04:0xZ stake prep: keys-26781 fetched from the 2045z prestage
+  (sha256 62aad7b4... verified), extraction filter reproduction
+  4/4 (26781/26226/24707/26881), registry 0 hits (86-row
+  baseline + addendum-9 draft 29 + 556600/655219/561426/507434 +
+  773819/556254), 9 dual-service keys identified, 1 prior
+  measurement (800302, 25487-26776 kit) disclosed for cold
+  cross-kit re-measure. Kit sed 26226 -> 26781 (inverse
+  roundtrip 6/6, engine pins unchanged).
+- 04:09:33Z k18cal START PASS (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean). Fixed audit 0/0 PASS 0 FAIL.
+- 04:11Z runner incident (disclosed): the first launch attempt
+  backgrounded a duplicate runner tree (the log-path error in the
+  launching shell masked the successful start); two runner
+  instances ran 04:11:17-04:11:44Z with concurrent measure_one on
+  the same two keys. Both trees killed 04:11:44Z, zero done
+  markers at the time, the partial gate/legal files of both
+  first keys deleted, and a single clean runner r1 relaunched
+  04:11:49Z (pid 2399, maxpar 2). Lesson: verify the runner
+  instance count via /proc cmdline before walking away.
+- 04:11:49Z runner r1 up (maxpar 2, STOP_AT_WIN, budget 100000s,
+  first keys 831047 + 528746, legal probes 106/106 PASS both).
+- 04:24:34Z 831047 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 11,272,252 4/4 result=2, third A/B pair-identical
+  13,427,850 / ttHits 6,589,169 / ttOv 9,233,546 clean, legal
+  106; dual-service {26781, 26782}). Fixed audit 1/1 PASS.
+  831028 launched the same second (running=2, 528746 still
+  in-flight: 15M pp1-pp4 budget-exact INDET, 30M battery
+  started ~04:25Z).
+- 04:32:55Z 831028 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,569,665 4/4 result=2, third A/B pair-identical
+  8,955,480 / ttHits 4,746,172 / ttOv 4,761,222 clean, legal
+  96; dual-service {26776, 26781}). Fixed audit 2/2 PASS.
+  831044 launched the same second; 528746 30M battery in
+  progress (b1 LOSS(2) 16,913,411 @30M).
+- 04:43:36Z 528746 KEY_DONE LOSS(2) @30M battery (15M pp1-pp4
+  budget-exact INDET, b1-b4 @30M node-exact 16,913,411 4/4
+  result=2, third A/B @30M pair-identical 20,341,601 / ttHits
+  9,858,193 / ttOv 16,147,297 clean, legal 106; dual-service
+  {17044, 26781}). First 30M battery of this kit.
+- 04:45:20Z 831044 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 10,890,265 4/4 result=2, third A/B pair-identical
+  13,224,529 / ttHits 6,498,007 / ttOv 9,030,225 clean, legal
+  108; dual-service {26779, 26781}). Fixed audit 4/4 PASS.
+  773825 launched 04:43:36Z, 800302 (prior-measured dual key,
+  25487-26776 kit) launched 04:45:20Z for the cross-kit
+  node-exact reproduction (expected gate 2,988,960 / third
+  3,402,219 @15M per the published 25487-26776 verdict row).
+- 04:48:33Z 800302 KEY_DONE LOSS(2) @15M two-impl - CROSS-KIT
+  NODE-EXACT REPRODUCTION of the published 25487-26776 verdict
+  row (2010z-20261218 kit): gate pp1-pp4 node-exact 2,988,960
+  4/4 result=2 (published 2,988,960), third A/B pair-identical
+  3,402,219 / ttHits 1,976,526 (published 3,402,219), legal 96,
+  all fields equal except wall_s. Confirms the 820235/532507
+  same-engine cross-kit precedent on a 9-day-old measurement.
+- 04:53:17Z 773825 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 4/4 result=2, third A/B pair-identical clean, legal
+  106; dual-service {24707, 26781}; cold-start - the 24707
+  battery went terminal without measuring it). Fixed audit
+  6/6 PASS. 816230 + 826475 in flight (both dual-service).
+- 04:56:44Z 826475 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 3,319,143 4/4 result=2, third A/B pair-identical
+  3,811,806 / ttHits 2,110,991 clean, legal 104; dual-service
+  {26516, 26781}).
+- 04:57:43Z 816230 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 8,288,067 4/4 result=2, third A/B pair-identical
+  9,910,754 / ttHits 5,192,242 clean, legal 96; dual-service
+  {26060, 26781}). Fixed audit 8/8 PASS. All 9 dual-service
+  keys measured or in flight: 8 done + 535367 (launched
+  04:56:44Z, last dual key). 830987 launched 04:57:43Z.
+- 05:05Z ENV RESET (sandbox restart, cause external): work tree
+  and runner r1 lost mid-flight. Loss audit: 8 completed keys
+  (831047 528746 831028 831044 773825 800302 816230 826475)
+  were all published (ck1-ck5) before the reset, so measured
+  evidence loss = ZERO; only 2 in-flight keys lost their
+  partial progress (535367, 830987, no done markers ->
+  resume-safe cold re-measurement, 474374 precedent).
+- 05:05-05:09Z RECOVERY: kit re-bridged from repo main (59
+  files), done markers x8 restored, engine pins re-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce). MANIFEST re-verified 16/17 OK (battery-log
+  expected drift vs stake-time pin; note: MANIFEST uses
+  single-space separators so `sha256sum -c` needs awk
+  normalization - parsing quirk only, hashes all match).
+- 05:09:41Z k18cal START recovery bracket PASS: gate pp1/pp2
+  node-exact 2,794,769 4/4 result=2 (all four passes incl.
+  pre-reset pair identical), third 3,206,199 / ttHits
+  1,825,665 / ttOv 66,792 clean, wall 9.74/10.04s. Engine
+  state after reset = byte-identical to stake state.
+- 05:10Z fixed audit 8/8 PASS (audit-recovery-0405z.log).
+  Runner r2 launched on remaining 54 keys, head = 535367 +
+  830987 cold re-measurement (done-marker skip verified).
+- 05:18:04Z 830987 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,469,496 4/4 result=2, third A/B pair-identical
+  8,824,608 / ttHits 4,564,315 / ttOv 4,630,347 clean, legal
+  114; cold re-measurement after env reset, first r2 key).
+- 05:19:08Z 535367 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 8,403,092 4/4 result=2, third A/B pair-identical
+  9,961,983 / ttHits 5,170,895 / ttOv 5,767,679 clean, legal
+  98; dual-service {15831, 26781}). ALL 9 DUAL-SERVICE KEYS NOW
+  MEASURED, ALL LOSS(2): 831047 528746 831028 831044 773825
+  800302 816230 826475 535367. Fixed audit 10/10 PASS
+  (audit-ck6-0405z.log). Runner r2 continues: 800722 + 717042
+  in flight (10/62 done, WIN 0).
+- 05:24:08Z 800722 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,561,116 4/4 result=2, third A/B pair-identical
+  6,476,419 / ttHits 3,439,046 / ttOv 2,290,700 clean, legal
+  106).
+- 05:31:03Z 717042 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 10,569,743 4/4 result=2, third A/B pair-identical
+  12,387,141 / ttHits 6,202,337 / ttOv 8,192,837 clean, legal
+  110). Fixed audit 12/12 PASS (audit-ck7-0405z.log). Runner r2
+  continues: 606215 + 830995 + 831004 in flight window (12/62
+  done, WIN 0).
+- 05:29:29Z 606215 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 4,912,787 4/4 result=2, third A/B pair-identical
+  5,803,518 / ttHits 3,072,782 / ttOv 1,640,714 clean, legal
+  112). Included in the 13/13 audit PASS above.
+- 05:37:39Z 830995 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,410,040 4/4 result=2, third A/B pair-identical
+  8,658,145 / ttHits 4,602,315 / ttOv 4,463,890 clean, legal
+  108).
+- 05:37:43Z 831004 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,994,822 4/4 result=2, third A/B pair-identical
+  7,095,973 / ttHits 3,710,796 / ttOv 2,904,336 clean, legal
+  112). Fixed audit 15/15 PASS (audit-ck8-0405z.log). Runner r2
+  continues: 831023 + 831030 in flight (15/62 done, WIN 0).
+- 05:43:19Z 831023 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,180,075 4/4 result=2, third A/B pair-identical
+  6,102,810 / ttHits 3,287,138 / ttOv 1,927,658 clean, legal
+  112).
+- 05:45:41Z 831030 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 7,191,832 4/4 result=2, third A/B pair-identical
+  8,652,616 / ttHits 4,440,981 / ttOv 4,458,354 clean, legal
+  106). Fixed audit 17/17 PASS (audit-ck9-0405z.log). Runner r2
+  continues: 831038 + 831045 in flight (17/62 done, WIN 0).
+- 05:48:52Z 831038 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 5,177,663 4/4 result=2, third A/B pair-identical
+  6,069,270 / ttHits 3,186,090 / ttOv 1,892,146 clean, legal
+  110).
+- 05:55:31Z 796123 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 6,034,469 4/4 result=2, third A/B pair-identical
+  7,190,775 / ttHits 3,643,727 / ttOv 2,997,928 clean, legal
+  112).
+- 05:57:04Z 831045 KEY_DONE LOSS(2) @15M two-impl (gate pp1-pp4
+  node-exact 10,356,748 4/4 result=2, third A/B pair-identical
+  12,247,840 / ttHits 6,133,673 / ttOv 8,053,536 clean, legal
+  112). Fixed audit 20/20 PASS (audit-ck10-0405z.log). Runner r2
+  continues: 793961 + 791709 in flight (20/62 done, WIN 0).

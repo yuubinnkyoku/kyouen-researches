@@ -1,0 +1,71 @@
+{
+  "experiment": "vertical-fiber-two-token-band-rows-20261226",
+  "date": "2026-12-26",
+  "lane": "fast",
+  "claim": "K3503 addendum 4 (Theorem 6): fit-chain identity band rows d=y+1 for all y>=1, z>=0, x>=y, R>=1, proved at descriptor level by zone analysis (zp=1 11 zones + zp=0 8 zones + z=0; tail boundary row R=x+z+y+1 handled inside zones, independent of tail rule K3487)",
+  "environment": "TS sandbox (deterministic), independent implementation from the hand proof; node port published but NOT run natively at publication time (lightweight env)",
+  "runs": [
+    {
+      "check": "descrBeyond (first beyond-band row d=f+2) vs real bodies",
+      "fRange": "0..14",
+      "zRange": "0..100",
+      "rRange": "0..x+z+f+60",
+      "points": 268155,
+      "bad": 0
+    },
+    {
+      "check": "band descriptor (descrFam d=f+1) vs real bodies",
+      "fRange": "1..15",
+      "zRange": "0..80",
+      "rRange": "0..x+z+f+60",
+      "points": 191970,
+      "bad": 0
+    },
+    {
+      "check": "band-row identity, descriptor level (A=top descriptor, B=descrBeyond(y-1), C=1^descrBeyond(y))",
+      "yRange": "1..40",
+      "zSampling": "0,1,30,31,60,61,100,101 parity-adjusted per zp",
+      "offRange": "1-z .. x+y+60",
+      "points": 127360,
+      "bad": 0
+    },
+    {
+      "check": "band-row identity, end-to-end with real bodies",
+      "yRange": "1..25",
+      "zRange": "0..60",
+      "rRange": "1..x+z+y+60",
+      "points": 224175,
+      "bad": 0
+    },
+    {
+      "check": "auxiliary (ladder addendum): descrFam(1)/descrFam(2) vs real bodies",
+      "points": {
+        "fam1": 68481,
+        "fam2": 103694
+      },
+      "bad": 0
+    },
+    {
+      "check": "auxiliary (ladder addendum): y=1/y=2 ladder identity end-to-end with real bodies (finite)",
+      "points": {
+        "y1": 34485,
+        "y2": 70422
+      },
+      "bad": 0
+    },
+    {
+      "check": "auxiliary (ladder addendum): y=2 ladder identity descriptor level (finite, z to zmin+200)",
+      "points": 149142,
+      "bad": 0
+    }
+  ],
+  "notes": [
+    "mex uses set semantics (mex{0,0,0}=1)",
+    "par() normalizes JS negative remainder",
+    "descrBeyond derivation pitfall: for f odd and zp=0 the P-band upper limit is x+f (bandBase), not x+f-1 (bandInt); first derivation used x+f-1 and produced 41 mismatches per odd f, caught by direct body comparison",
+    "verify_ladder_rows.js bugfix in this commit: diagonal zp=0 branch used off%2===1 (fails for negative odd off in JS); TS audit numbers unaffected (par() was used there)",
+    "band-row tail value is (x+y) mod 2 = 1-zp (visible only for zp=0); beyond-row tail value is (x+f) mod 2 = zp (visible only for zp=1)",
+    "remaining identity cases: beyond rows d>=y+2 (pre-tail R<=x+z+y+1), y=1/y=2 zone proofs",
+    "11x11 UNKNOWN, verdicts not consumed, adoption-pending"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "machine": "all-ones universal type machine (K3509 k>=3 universal proof)",
+ "cfBlobNote": "cf.js byte-exact copy of research/experiments/vertical-fiber-all-ones-residual-closed-form-20261227/cf.js (git blob 1e15a6bd57600d0f7871e992b3fb6d72cbbea14b)",
+ "cmax": 7,
+ "cmaxConst": 7,
+ "cmaxDetail": {
+  "oddKO": 7,
+  "oddKE": 7,
+  "even": 7,
+  "merge": 0
+ },
+ "Wmax": 31,
+ "offsetRanges": {
+  "K": [
+   -1,
+   4
+  ],
+  "J": [
+   -1,
+   6
+  ],
+  "W": [
+   -5,
+   3
+  ]
+ },
+ "wmaxJustification": "Wmax = ceil(Cmax)+24 > Cmax: every w-comparison is settled identically for all w >= Wmax+1 (L3), so generic buckets by w mod 4 are sound",
+ "enumeration": {
+  "cells": 325,
+  "members": 733,
+  "points": 82128,
+  "bad": 0,
+  "unexplained": 0,
+  "badList": [],
+  "unexplainedList": [],
+  "agreementChecks": 57399,
+  "crossMemberMatches": 32160,
+  "Wmax": 31,
+  "cmax": 7
+ },
+ "determinism": {
+  "identical": true
+ },
+ "engineCrossCheck": {
+  "pts": 7847,
+  "bad": 0,
+  "badList": []
+ },
+ "randomSpot": {
+  "pts": 300000,
+  "bad": 0,
+  "badList": [],
+  "maxW": 2992
+ },
+ "tamperBattery": {
+  "far+2": {
+   "bad": 298,
+   "detected": true
+  },
+  "2s-thresh-2": {
+   "bad": 54,
+   "detected": true
+  },
+  "merge-thresh+2": {
+   "bad": 32,
+   "detected": true
+  }
+ },
+ "verdict": "ALL-PASS"
+}

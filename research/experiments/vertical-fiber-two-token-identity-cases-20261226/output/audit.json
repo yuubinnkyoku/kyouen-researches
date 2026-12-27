@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-26",
+  "environment": "TS sandbox (run_typescript), deterministic, no RNG",
+  "purpose": "fit鎖恒等式の記号ケース (深merge行・境界merge行・対角行・上側tail領域) の機械確認。手証明 (report.md) が全パラメータをカバーするため、本確認は独立実装による検証であり証明の本体ではない。check 4-7 はrepoの実ボディ (makeOdd/makeEven) を用いたend-to-end照合。",
+  "checks": {
+    "reduced_lemma_exhaustive": {
+      "statement": "mex{P_{S-1}(R-1), 1^P_S(R-1)} = P_S(R)",
+      "range": "S=2..1000, R=1..2000",
+      "points": 1998000,
+      "bad": 0
+    },
+    "deep_merge_full_identity": {
+      "statement": "深merge行 (x<=z-y-2): A=B=P_{S-1}(R-1), C=1^P_S(R-1) のとき mex{A,B,C} = P_S(R)",
+      "range": "y=1..60, z=2y+2..2y+62, x=y..z-y-2, R=1..S+60",
+      "points": 15997860,
+      "bad": 0
+    },
+    "upper_tail_fragment": {
+      "statement": "R>=x+z+y+2 で子がすべて 1^t (t=(x+y) mod 2) のとき mex = t",
+      "range": "y=1..50, x=y..y+30, z=0..40, R=x+z+y+2..x+z+y+30",
+      "points": 1842950,
+      "bad": 0
+    },
+    "boundary_merge_identity": {
+      "statement": "境界merge行 (x=z-y-1): 実ボディで子を評価した mex{A,B,C} = body_y(z,x,R)",
+      "range": "y=1..40, z=2y+1..2y+61, x=z-y-1, R=1..S+80",
+      "points": 368440,
+      "bad": 0
+    },
+    "diagonal_closed_form": {
+      "statement": "対角閉形式 D_y(S,R') (report.md定理3) = 実ボディ body_y(S,S-y,R')",
+      "range": "y=1..40, S=2y..2y+60, R'=0..S+80",
+      "points": 370880,
+      "bad": 0
+    },
+    "diagonal_rows_identity": {
+      "statement": "対角行 (x=z-y): 実ボディで子を評価した mex{A,B,C} = body_y(z,x,R)",
+      "range": "y=1..40, z=2y..2y+60, x=z-y, R=1..z+80",
+      "points": 368440,
+      "bad": 0
+    },
+    "e_closed_form": {
+      "statement": "d=-Y+1 閉形式 E_y(z',R') (report.md定理4) = 実ボディ body_y(z',z'-y+1,R')",
+      "range": "y=1..40, z'=2y-1..2y+60, R'=0..z'+80",
+      "points": 375720,
+      "bad": 0
+    }
+  }
+}

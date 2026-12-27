@@ -1,0 +1,87 @@
+{
+  "item": "y23-c8-c9-boundary-shells (long-lane 2245z)",
+  "k1258_status_after_this_run": "observed (unchanged; C8/C9 do not promote)",
+  "board_11x11_status": "UNKNOWN (unchanged)",
+  "gates": [
+    {
+      "gate": "clip sentinel spots [49,-49,-48,49]",
+      "pass": true
+    },
+    {
+      "gate": "small-region identity 24705 pts bad 0",
+      "pass": true
+    },
+    {
+      "gate": "C8 points === 1120980",
+      "pass": true
+    },
+    {
+      "gate": "C8 identity_bad === 0",
+      "pass": true
+    },
+    {
+      "gate": "C8 tail_bad === 0",
+      "pass": true
+    },
+    {
+      "gate": "C8 confluence_bad === 0",
+      "pass": true
+    },
+    {
+      "gate": "C8 tp23/tp22 overlaps === 0",
+      "pass": true
+    },
+    {
+      "gate": "C8 pairs_len === 127175",
+      "pass": true
+    },
+    {
+      "gate": "C8 distinct_types === 41256",
+      "pass": true
+    },
+    {
+      "gate": "C9 points === 887274",
+      "pass": true
+    },
+    {
+      "gate": "C9 identity_bad === 0",
+      "pass": true
+    },
+    {
+      "gate": "C9 confluence_bad === 0",
+      "pass": true
+    },
+    {
+      "gate": "C9 tp23/tp22 overlaps === 0",
+      "pass": true
+    },
+    {
+      "gate": "C9 pairs_len === 749345",
+      "pass": true
+    },
+    {
+      "gate": "C9 distinct_types === 217893",
+      "pass": true
+    }
+  ],
+  "C8": {
+    "points": 1120980,
+    "identity_bad": 0,
+    "tail_bad": 0,
+    "tp23_overlap": 0,
+    "tp22_overlap": 0,
+    "pairs_len": 127175,
+    "distinct_types": 41256,
+    "confluence_bad": 0
+  },
+  "C9": {
+    "points": 887274,
+    "identity_bad": 0,
+    "tp23_overlap": 0,
+    "tp22_overlap": 0,
+    "pairs_len": 749345,
+    "distinct_types": 217893,
+    "confluence_bad": 0
+  },
+  "overall": "PASS"
+}

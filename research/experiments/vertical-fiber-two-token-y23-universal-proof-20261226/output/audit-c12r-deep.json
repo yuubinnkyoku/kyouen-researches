@@ -1,0 +1,87 @@
+{
+  "check": "C12r-deep",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c12r_deep.js",
+  "date": "2026-12-26T22:16:00Z",
+  "blocks": {
+    "E": {
+      "zrange": [
+        83,
+        85
+      ],
+      "pts": 53067,
+      "bad": 0,
+      "sum": 38133,
+      "perZ": {
+        "83": 17591,
+        "84": 17689,
+        "85": 17787
+      },
+      "mergePts": 17160,
+      "mergeBad": 0,
+      "tailPts": 294,
+      "tailBad": 0,
+      "engine_packed_MB": 13.64
+    },
+    "F": {
+      "zrange": [
+        86,
+        90
+      ],
+      "pts": 90405,
+      "bad": 0,
+      "sum": 65005,
+      "perZ": {
+        "86": 17885,
+        "87": 17983,
+        "88": 18081,
+        "89": 18179,
+        "90": 18277
+      },
+      "mergePts": 32880,
+      "mergeBad": 0,
+      "tailPts": 490,
+      "tailBad": 0,
+      "engine_packed_MB": 14.74
+    },
+    "G": {
+      "zrange": [
+        91,
+        92
+      ],
+      "pts": 36848,
+      "bad": 0,
+      "sum": 26537,
+      "perZ": {
+        "91": 18375,
+        "92": 18473
+      },
+      "mergePts": 14720,
+      "mergeBad": 0,
+      "tailPts": 196,
+      "tailBad": 0,
+      "engine_packed_MB": 15.2
+    }
+  },
+  "total": {
+    "pts": 180320,
+    "bad": 0,
+    "mergePts": 64760,
+    "mergeBad": 0,
+    "tailPts": 980,
+    "tailBad": 0
+  },
+  "point_count_arithmetic": "pts(z)=7007+98*(z+25); per-z values match exactly",
+  "z93_oom_experiment": {
+    "attempted": true,
+    "result": "MemoryLimitError at allocation (16MiB sandbox cap)",
+    "engine_NS": 64695312,
+    "packed_H_bytes": 16173828,
+    "single_packed_bytes": 519639,
+    "total_bytes": 16693467,
+    "conclusion": "sandbox physical ceiling for this engine family is z=92 (H 15.20MiB + single 0.48MiB = 15.68MiB demonstrated); z>=93 requires native execution"
+  },
+  "c12r_total_coverage": "z=0..92, 1,298,745 pts (A 468,097 + B 446,880 + C 168,560 + D 34,888 + E 53,067 + F 90,405 + G 36,848), all bad 0",
+  "gates_all_pass": true,
+  "notes": "K1258 stays observed. 11x11 UNKNOWN."
+}

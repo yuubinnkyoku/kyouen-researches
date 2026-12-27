@@ -1,0 +1,90 @@
+{
+  "claim": "K3486 two-token z13 y3 boundary slice",
+  "date": "2026-12-26",
+  "session": "2026-12-26 2130Z fastlane",
+  "environment": "originating session ran the identical logic chunked in a sandboxed TS runtime (lightweight env, no native Python/Node); verify_z13_y3.js is the single-file reassembly for native re-run",
+  "verdict": {
+    "all_pass": true,
+    "total_checks": 4429657,
+    "total_fails": 0
+  },
+  "components": [
+    {
+      "name": "canonical_direct_recursion_vs_closed_form",
+      "scope": "x in [3,60], R in [0,x+40]",
+      "checks": 4205,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "ordered_direct_recursion_vs_closed_form",
+      "scope": "start (x,3): x in [3,40], R in [0,x+25]",
+      "checks": 1805,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "ordered_swapped_start_symmetry",
+      "scope": "start (3,x): x in [3,20], R in [0,x+25]",
+      "checks": 675,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "anchor_B_canonical_vs_K3485",
+      "scope": "x in [3,40], R in [0,x+38], slice (x,2);13",
+      "checks": 2299,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "anchor_C_canonical_vs_K1021",
+      "scope": "x in [3,40], R in [0,x+38], slice (x,3);12",
+      "checks": 2299,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "abc_signature_bands_coverage_value_mex_theoremT",
+      "scope": "x in [3,1500], R in [1,x+16]; originating session chunks [3,500] (run twice, identical), [501,1000], [1001,1500]",
+      "checks": 1149715,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "height_only_reduction_single_token",
+      "scope": "x in [3,1000], R in [0,14]: cand(x,R) == S(x+3,13,R)",
+      "checks": 14970,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "general_tail",
+      "scope": "x in [3,10000], R in [x+17,x+20]: cand == (x+3) mod 2",
+      "checks": 39992,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "theoremT_parity_grid",
+      "scope": "x in [3,2500], R in [0,x+24]: even R value<=1, odd R value<=2",
+      "checks": 3188697,
+      "fails": 0,
+      "first_failures": []
+    },
+    {
+      "name": "fixed_seed_abc_scatter",
+      "scope": "25000 points, x in [3,3000], R in [1,x+100], LCG seed 123456789 (IEEE-754 double arithmetic)",
+      "checks": 25000,
+      "fails": 0,
+      "first_failures": []
+    }
+  ],
+  "notes": [
+    "R=0 is value 0 by definition and outside the signature-mex method; scatter samples R>=1.",
+    "Universality rests on outer induction on x plus the full-R signature band table, not on the finite audits.",
+    "During the session the expected-band-table encoding omitted the x=4,6,8,10 even ladders (E[2,6]/E[2,8]/E[2,10]/E[2,12]:23) and the steady-row common prefix E[2,12]:23, producing 2904 spurious presentation-layer mismatches; the computed signatures, mex values, Theorem T and the candidate closed form were never contradicted. The corrected encoding gives 0 fails.",
+    "The signature-band x in [3,500] chunk was executed twice in the originating session with identical results (133215 checks, 0 fails each).",
+    "At x=3 the two token-decrease moves coalesce into the same (3,2);13 child (K3485 x=3 row), so A=B there."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "checks": {
+  "V0a_engine_cross_structural": {
+   "points": 10200,
+   "bad": 0,
+   "badList": []
+  },
+  "V0b_engine_cross_raw": {
+   "points": 762,
+   "bad": 0,
+   "badList": []
+  },
+  "V1_cf_vs_engine": {
+   "points": 285420,
+   "bad": 0,
+   "badList": []
+  },
+  "V2_cf_fixed_point": {
+   "points": 79100,
+   "bad": 0,
+   "badList": []
+  },
+  "V3_shell_sweep": {
+   "points": 77843,
+   "bad": 0,
+   "badList": []
+  },
+  "V4_tamper_battery": {
+   "far_shift": {
+    "violations": 3,
+    "detected": true
+   },
+   "far_shift_down": {
+    "violations": 3,
+    "detected": true
+   },
+   "tail_flip": {
+    "violations": 3,
+    "detected": true
+   },
+   "band_edge": {
+    "violations": 3,
+    "detected": true
+   },
+   "twos_shift": {
+    "violations": 3,
+    "detected": true
+   },
+   "phase_flip": {
+    "violations": 3,
+    "detected": true
+   },
+   "merge_shift": {
+    "violations": 3,
+    "detected": true
+   }
+  },
+  "V4_tamper_battery_all_detected": true
+ }
+}

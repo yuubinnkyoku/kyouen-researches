@@ -1,0 +1,37 @@
+{
+  "check": "C2b-y23",
+  "experiment": "vertical-fiber-two-token-y23-universal-proof-20261226",
+  "verifier": "verify_y23_c2b.js",
+  "date": "2026-12-26T22:31:00Z",
+  "part1_cand22_raw_anchor": {
+    "scope": "z=0..25, x=22..78, R=0..x+z+31",
+    "engine": {
+      "AM": 78,
+      "BM": 22,
+      "ZM": 27,
+      "RM": 134,
+      "NS": 6868260,
+      "packed_MB": 1.64
+    },
+    "pts": 140049,
+    "bad": 0,
+    "sum": 81588,
+    "hist": {
+      "0": 69485,
+      "1": 59540,
+      "2": 11024
+    },
+    "transcription_fix": "Python d%2==1 with negative odd d: first run 26 false mismatches (first (z,x,R)=(23,22,56) raw=0 cand=1); fixed with pmod-based isOdd in in_P22 odd-d branches"
+  },
+  "part2_identity_rows": {
+    "scope": "z in {60,72,84,96,108,120,240,400}, x in 23..78 step 5, R=1..x+z+31",
+    "pts": 21984,
+    "bad": 0,
+    "tailPts": 768,
+    "tailBad": 0,
+    "structure": "mex(A-child, B-child=cand22(z,x,R-1), z-child) == cand23; x==23 merger row A=cand22(z,23,R-1); tail rows also checked vs (x+23)%2 (K3487)",
+    "note": "B-child is the PROVED y=22 closed form (published machine); this is a closed-form-only check, no engine"
+  },
+  "gates_all_pass": true,
+  "notes": "K1258 (cand23) survives its first large-scale identity check against the proved y=22 B-child at deep z (up to 400). K1258 stays OBSERVED until the full machine battery. 11x11 UNKNOWN."
+}

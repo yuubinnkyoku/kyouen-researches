@@ -1,0 +1,31 @@
+{
+  "item": "y23 C11r addendum: census_rows.py recursion semantics 3-way cross-check (restricted z=0..9)",
+  "date": "2026-12-26",
+  "lane": "long-lane (2345z execution window)",
+  "k1258_status_after_this_run": "observed (unchanged)",
+  "execution": {
+    "environment": "sandbox TypeScript chunk execution (lightweight host); the published node file verify_y23_c11r_pysem.js contains the identical logic",
+    "independent_runs": 2
+  },
+  "geometry": "z=0..9, x=23..70, R=0..x+z+25 (480 rows, 36,960 points)",
+  "rows": 480,
+  "points": 36960,
+  "py_vs_box_bad": 0,
+  "py_vs_cand_bad": 0,
+  "ledger_lines_identical": 480,
+  "idx_bad": 0,
+  "tail_points": 960,
+  "tail_bad": 0,
+  "py_states": 901421,
+  "box_states": 901421,
+  "py_max_value": 2,
+  "byte_identical_2x": true,
+  "all_gates_pass": true,
+  "notes": [
+    "The published census_rows.py (y=23 edition) H re-implemented verbatim in semantics: ordered token tuples without normalization, value-1 token removal increments z, value>1 token decrement, C option 1^H, mex over the set of option values.",
+    "pyMaxValue=2: the Python recursion could in principle escalate to value 3 (mex over a set containing 0,1,2); it never does on this 901,421-state closure, consistent with the C11r box engine's 0 mex>2 throws on the full geometry.",
+    "Both engines compute the same number of distinct states (901,421): the box engine is also order-preserving (no normalization), so the state spaces coincide.",
+    "Restricted geometry only. The full-geometry census_rows.py run (z=0..79, native) remains owned by the full machine; full-geometry values are already verified by the C11r box engine and the C11r-DP third implementation.",
+    "Standard 11x11 empty board: UNKNOWN, unchanged. Verdicts not consumed."
+  ]
+}

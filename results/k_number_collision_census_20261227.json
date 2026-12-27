@@ -1,0 +1,454 @@
+{
+  "audit": "k-number-collision-census",
+  "date": "2026-12-27",
+  "lane": "long-lane (0005z follow-up)",
+  "method": "GitHub code search API, phrase queries \"id: K0x\"..\"id: K35\" partitioned, path:research/knowledge/items, pagination with dedupe; canonical determination via list_commits(path=file) earliest commit (main-first rule per AGENTS.md and the 2026-12-26 K3397/K3399 precedent)",
+  "caveats": [
+    "search index lag (ghosts of deleted files possible; new files may be unindexed)",
+    "GitHub code search 1000-result cap (K1 range sub-partitioned into 10 queries to work around)",
+    "pagination duplicates may hide a small number of files",
+    "filename-vs-id mismatches (misfiled items) are NOT detectable by this method; authoritative validation is native tools/knowledge/check.py",
+    "reference counts are whole-repo string-match totals per number, not per-proposition"
+  ],
+  "itemsEnumeratedApprox": 3238,
+  "collisionCount": 27,
+  "collisions": [
+    {
+      "k": "K1658",
+      "canonical": {
+        "file": "K1658-row-full-maximal-counts.md",
+        "first": "2026-12-04T15:20:53Z",
+        "sha": "d53e185b"
+      },
+      "renumber": {
+        "file": "K1658-modulus-barrier-movoid-relaxations.md",
+        "first": "2026-12-04T15:49:24Z",
+        "sha": "7f14d296"
+      },
+      "refs": 78
+    },
+    {
+      "k": "K1670",
+      "canonical": {
+        "file": "K1670-q2w-census-all-w-prefix-induction.md",
+        "first": "2026-12-04T19:42:50Z",
+        "sha": "552dd8f2"
+      },
+      "renumber": {
+        "file": "K1670-three-row-q4-f-table-ext.md",
+        "first": "2026-12-04T19:57:30Z",
+        "sha": "a2cb9646"
+      },
+      "refs": 32
+    },
+    {
+      "k": "K1688",
+      "canonical": {
+        "file": "K1688-coplanar-5x5x6-capacity.md",
+        "first": "2026-12-05T05:00:06Z",
+        "sha": "7c2d793c"
+      },
+      "renumber": {
+        "file": "K1688-even-q-census-refutes-conjecture.md",
+        "first": "2026-12-05T05:18:48Z",
+        "sha": "419eb59c"
+      },
+      "refs": 31
+    },
+    {
+      "k": "K1711",
+      "canonical": {
+        "file": "K1711-four-row-q6-subwall-level-table.md",
+        "first": "2026-12-05T18:41:36Z",
+        "sha": "cb5395ff"
+      },
+      "renumber": {
+        "file": "K1711-four-row-q7-allfull-bonferroni.md",
+        "first": "2026-12-05T19:24:41Z",
+        "sha": "319d0182"
+      },
+      "refs": 38
+    },
+    {
+      "k": "K1730",
+      "canonical": {
+        "file": "K1730-four-row-q5-full-row-16-mstar-7.md",
+        "first": "2026-12-06T07:31:27Z",
+        "sha": "80e5564e"
+      },
+      "renumber": {
+        "file": "K1730-lemma-s-local-core-width-tau-b.md",
+        "first": "2026-12-17T04:08:54Z",
+        "sha": "2387a9eb"
+      },
+      "refs": 19
+    },
+    {
+      "k": "K1731",
+      "canonical": {
+        "file": "K1731-w33-orbit-decomposition-two-covers-two-classes.md",
+        "first": "2026-12-06T07:36:24Z",
+        "sha": "d3a6bf70"
+      },
+      "renumber": {
+        "file": "K1731-c1-template-determinant-boundary-refuted-restricted.md",
+        "first": "2026-12-17T04:08:54Z",
+        "sha": "2387a9eb"
+      },
+      "refs": 29
+    },
+    {
+      "k": "K1732",
+      "canonical": {
+        "file": "K1732-q4q-complete-m-ovoid-spectrum-conjecture.md",
+        "first": "2026-12-06T08:33:04Z",
+        "sha": "29cfd28d"
+      },
+      "renumber": {
+        "file": "K1732-c2-k1-contig-conjecture-refuted-mod4-restricted.md",
+        "first": "2026-12-17T04:08:54Z",
+        "sha": "2387a9eb"
+      },
+      "refs": 31
+    },
+    {
+      "k": "K1733",
+      "canonical": {
+        "file": "K1733-q4q-direct-quadric-duality-verified.md",
+        "first": "2026-12-06T08:46:54Z",
+        "sha": "11f63d62"
+      },
+      "renumber": {
+        "file": "K1733-c4-candidate-b-2207-status-restricted.md",
+        "first": "2026-12-17T04:08:54Z",
+        "sha": "2387a9eb"
+      },
+      "refs": 29
+    },
+    {
+      "k": "K2151",
+      "canonical": {
+        "file": "K2151-ab-budget-tightness-saturation.md",
+        "first": "2026-12-12T01:12:27Z",
+        "sha": "3e23d49d"
+      },
+      "renumber": {
+        "file": "K2151-ab-box-saturation-parity.md",
+        "first": "2026-12-12T01:13:13Z",
+        "sha": "f7286b47"
+      },
+      "refs": 38
+    },
+    {
+      "k": "K2156",
+      "canonical": {
+        "file": "K2156-extension-class-is-a-linear-map.md",
+        "first": "2026-12-12T02:45:12Z",
+        "sha": "ae4abd1b"
+      },
+      "renumber": {
+        "file": "K2156-2d-strips-a4-a5-diagonal-refuted-v3.md",
+        "first": "2026-12-12T04:10:48Z",
+        "sha": "6e5a0fea"
+      },
+      "refs": 22
+    },
+    {
+      "k": "K2323",
+      "canonical": {
+        "file": "K2323-master-universal.md",
+        "first": "2026-12-14T10:53:32Z",
+        "sha": "4a249cca"
+      },
+      "renumber": {
+        "file": "K2323-sporadic-jn-proofs.md",
+        "first": "2026-12-14T10:54:20Z",
+        "sha": "ec373bba"
+      },
+      "refs": 22
+    },
+    {
+      "k": "K2413",
+      "canonical": {
+        "file": "K2413-tsmi-xrule.md",
+        "first": "2026-12-15T18:59:18Z",
+        "sha": "74085d99"
+      },
+      "renumber": {
+        "file": "K2413-diag-vertex-odd.md",
+        "first": "2026-12-15T19:01:09Z",
+        "sha": "5e858a20"
+      },
+      "refs": 31
+    },
+    {
+      "k": "K2512",
+      "canonical": {
+        "file": "K2512-cap-gram-rank-lemma.md",
+        "first": "2026-12-16T09:07:37Z",
+        "sha": "c2c4cc50"
+      },
+      "renumber": {
+        "file": "K2512-three-row-q4-k0351-mathcore-audit.md",
+        "first": "2026-12-16T10:58:47Z",
+        "sha": "788b4e00"
+      },
+      "refs": 11
+    },
+    {
+      "k": "K2520",
+      "canonical": {
+        "file": "K2520-cubic-surface-27-lines-gq24-dictionary.md",
+        "first": "2026-12-16T10:53:59Z",
+        "sha": "a7ba5700"
+      },
+      "renumber": {
+        "file": "K2520-width85-p34-exact.md",
+        "first": "2026-12-16T11:18:52Z",
+        "sha": "eca52856"
+      },
+      "refs": 51
+    },
+    {
+      "k": "K2573",
+      "canonical": {
+        "file": "K2573-failure-structure-theorems.md",
+        "first": "2026-12-17T09:53:26Z",
+        "sha": "80949279"
+      },
+      "renumber": {
+        "file": "K2573-m65-grind-tier-e1e8.md",
+        "first": "2026-12-17T10:08:02Z",
+        "sha": "afc83a8e"
+      },
+      "refs": 24
+    },
+    {
+      "k": "K2574",
+      "canonical": {
+        "file": "K2574-canon-grind-tier1-e8.md",
+        "first": "2026-12-17T10:08:31Z",
+        "sha": "9d7c534d"
+      },
+      "renumber": {
+        "file": "K2574-m65-on-65-canon-grind-progress.md",
+        "first": "2026-12-17T10:30:12Z",
+        "sha": "cc2f72dd"
+      },
+      "refs": 12
+    },
+    {
+      "k": "K2641",
+      "canonical": {
+        "file": "K2641-n11-safe-layers-6-7-8.md",
+        "first": "2026-12-18T21:15:15Z",
+        "sha": "bc048a70"
+      },
+      "renumber": {
+        "file": "K2641-cased-census-1e15-pure12-famA26columns.md",
+        "first": "2026-12-18T22:03:56Z",
+        "sha": "992ffab9"
+      },
+      "refs": 7
+    },
+    {
+      "k": "K2754",
+      "canonical": {
+        "file": "K2754-tlogt-universal.md",
+        "first": "2026-12-21T01:13:58Z",
+        "sha": "7e5447f3"
+      },
+      "renumber": {
+        "file": "K2754-s52-prescan.md",
+        "first": "2026-12-21T01:51:07Z",
+        "sha": "5bf2ac53"
+      },
+      "refs": 20
+    },
+    {
+      "k": "K3248",
+      "canonical": {
+        "file": "K3248-grid-gside-witness-consume.md",
+        "first": "2026-12-25T08:44:23Z",
+        "sha": "13797060"
+      },
+      "renumber": {
+        "file": "K3248-grid-tight-witness-gside.md",
+        "first": "2026-12-25T08:57:57Z",
+        "sha": "3180af32"
+      },
+      "refs": 26
+    },
+    {
+      "k": "K3290",
+      "canonical": {
+        "file": "K3290-y0-projective-orbit-gsp-min-overlap2.md",
+        "first": "2026-12-25T18:55:07Z",
+        "sha": "8bfde1f8"
+      },
+      "renumber": {
+        "file": "K3290-genmin-odd.md",
+        "first": "2026-12-25T22:05:24Z",
+        "sha": "8ef0992e"
+      },
+      "refs": 66
+    },
+    {
+      "k": "K3291",
+      "canonical": {
+        "file": "K3291-singer-invariant-m4-covers-indecomposable.md",
+        "first": "2026-12-25T18:55:07Z",
+        "sha": "8bfde1f8"
+      },
+      "renumber": {
+        "file": "K3291-odd-mstar.md",
+        "first": "2026-12-25T22:12:19Z",
+        "sha": "8b9b053e"
+      },
+      "refs": 42
+    },
+    {
+      "k": "K3292",
+      "canonical": {
+        "file": "K3292-y0-overlap2-near-repair-bounded-unsat.md",
+        "first": "2026-12-25T18:55:07Z",
+        "sha": "8bfde1f8"
+      },
+      "renumber": {
+        "file": "K3292-mixmstar.md",
+        "first": "2026-12-25T22:16:19Z",
+        "sha": "71e516c6"
+      },
+      "refs": 45
+    },
+    {
+      "k": "K3293",
+      "canonical": {
+        "file": "K3293-disjoint-2cover-trivial-stabilizer.md",
+        "first": "2026-12-25T19:28:30Z",
+        "sha": "29a562ad"
+      },
+      "renumber": {
+        "file": "K3293-mixcen.md",
+        "first": "2026-12-25T22:19:56Z",
+        "sha": "ae4bea6f"
+      },
+      "refs": 53
+    },
+    {
+      "k": "K3294",
+      "canonical": {
+        "file": "K3294-pseudo-involution-invariant-line2-covers.md",
+        "first": "2026-12-25T19:28:30Z",
+        "sha": "29a562ad"
+      },
+      "renumber": {
+        "file": "K3294-wtdist.md",
+        "first": "2026-12-25T22:22:28Z",
+        "sha": "d774cc89"
+      },
+      "refs": 36
+    },
+    {
+      "k": "K3295",
+      "canonical": {
+        "file": "K3295-f7-boolean-macaulay-gate-negative.md",
+        "first": "2026-12-25T19:28:30Z",
+        "sha": "29a562ad"
+      },
+      "renumber": {
+        "file": "K3295-multexcl.md",
+        "first": "2026-12-25T22:30:13Z",
+        "sha": "ff54bb8b"
+      },
+      "refs": 10
+    },
+    {
+      "k": "K3473",
+      "canonical": {
+        "file": "K3473-a19-trade-compact-pattern175-all-infeasible-conditional-lower-bound20.md",
+        "first": "2026-12-26T16:45:53Z",
+        "sha": "347b9da2"
+      },
+      "renumber": {
+        "file": "K3473-qqfirst.md",
+        "first": "2026-12-26T18:01:02Z",
+        "sha": "6faef1f5"
+      },
+      "refs": 18
+    },
+    {
+      "k": "K3487",
+      "canonical": {
+        "file": "K3487-two-token-tail-regime-corollary.md",
+        "first": "2026-12-26T21:30:34Z",
+        "sha": "04df16a"
+      },
+      "renumber": {
+        "file": "K3487-two-token-y24-parametric-closed-form-fit.md",
+        "first": "2026-12-26T21:30:57Z",
+        "sha": "719bd19"
+      },
+      "refs": 50,
+      "recorded": "research/log/2026-12-26-k3487-cross-lane-id-collision-note.md"
+    }
+  ],
+  "k3487ReferenceClassification": {
+    "totalReferencingFiles": 50,
+    "keepTailRuleRefs": 30,
+    "renumberY24FitRefs": 20,
+    "y24FitRefFiles": [
+      "research/knowledge/items/K3487-two-token-y24-parametric-closed-form-fit.md",
+      "research/knowledge/items/K3488-two-token-y25-parametric-closed-form-fit.md",
+      "research/knowledge/items/K3489-two-token-y26-parametric-closed-form-fit.md",
+      "research/knowledge/items/K3490-general-y-two-token-closed-form-conjecture.md",
+      "research/log/2026-12-26-two-token-y24-parametric-fit.md",
+      "research/log/2026-12-26-two-token-y25-parametric-fit.md",
+      "research/log/2026-12-26-two-token-y27-parametric-fit.md",
+      "research/log/2026-12-26-two-token-y28-parametric-fit.md",
+      "research/log/2026-12-26-general-y-conjecture.md",
+      "research/log/2026-12-26-fastlane-z12y4-duplicate-check-and-frontier-map.md (line 39 only; line 4 tail-rule ref stays)",
+      "research/experiments/vertical-fiber-two-token-y24-parametric-fit-20261226/report.md",
+      "research/experiments/vertical-fiber-two-token-y24-parametric-fit-20261226/cand24.js",
+      "research/experiments/vertical-fiber-two-token-y24-parametric-fit-20261226/output/audit.json",
+      "research/experiments/vertical-fiber-two-token-y25-parametric-fit-20261226/report.md",
+      "research/experiments/vertical-fiber-two-token-y25-parametric-fit-20261226/cand25.js",
+      "research/experiments/vertical-fiber-two-token-y25-parametric-fit-20261226/output/audit.json",
+      "research/experiments/vertical-fiber-two-token-y26-parametric-fit-20261226/report.md",
+      "research/experiments/vertical-fiber-two-token-y26-parametric-fit-20261226/output/audit.json",
+      "research/experiments/vertical-fiber-two-token-general-y-conjecture-20261226/report.md",
+      "research/experiments/vertical-fiber-two-token-general-y-conjecture-20261226/output/audit.json"
+    ],
+    "relationsNotes": [
+      "K3490 relations: extends target K3487 = y=24 fit (note text: y=24 fit engine 85,560 pts) -> renumber",
+      "K3488 relations: target K3487 + B-child fit dependency note -> renumber",
+      "K3503 relations: depends_on target K3487 = proved |X|=2 tail rule -> keep",
+      "K3502 note: K3487 canonical tail rule -> keep"
+    ],
+    "experimentKitPrecedent": "per the K3397/K3399 remediation (research/log/2026-12-26-k3397k3399collision-0645z.md), old numbers inside experiment kits are kept as historical records for MANIFEST-sha256 integrity; the K3487 collision note proposes updating report.md/log references - the native executor reconciles these two scopes"
+  },
+  "freeNumbersAtAuditTime": {
+    "lowest": "K3494",
+    "verifiedFree": [
+      "K3494",
+      "K3495",
+      "K3496",
+      "K3497",
+      "K3498",
+      "K3499",
+      "K3504",
+      "K3505"
+    ],
+    "caveat": "search-index based; re-verify against latest main at execution time"
+  },
+  "generatedStaleness": {
+    "generatedIndexMaxK": "K0237",
+    "note": "research/knowledge/generated/ has not been regenerated since the K0237 era (~3,000 items unreflected; contains no K3487 references at all). Consistent with the no-checkout convention recorded in the K3397/K3399 log. Native build.py regeneration will update it wholesale."
+  },
+  "remediationProcedure": [
+    "per collision: classify references (K3487 done in this audit), renumber the later file to a fresh number (new filename + id + renumber-record relation), delete the old-numbered item file, update referencing relations/claims/logs",
+    "follow the K3397/K3399 precedent commits (8ab8a6f2, a185e94f, 5d1bb9ca, 615e7568) and the K3487 collision note",
+    "after all renumbering: uv sync --locked; check.py; unittest; build.py; git diff --exit-code -- README.md research/knowledge/generated"
+  ],
+  "status": "11x11 UNKNOWN unchanged; verdicts not consumed; K1258 stays observed"
+}

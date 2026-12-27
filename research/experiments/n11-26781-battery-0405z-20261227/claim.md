@@ -1,0 +1,69 @@
+claim (0405z): class-26781 battery - u62-band viable_rank 194 =
+26781@62 from-scratch battery.
+
+- Queue state at stake: rank 194 = 26781@62 per
+  queue-prestage-r190-211.csv (2045z citation-xcheck kit; 62
+  unknown, serves_closure 10 classes, dual_service_keys 9,
+  dual_with_claimed 7). Rank 190 = 24707 STOP_AT_WIN terminal 7/62
+  (WIN child 773819, 0215z lane, ck4 at 04:1xZ); 191 = 26226
+  CLOSED (0305z, closure 8f4b65a3); 192 = 26881 STOP_AT_WIN
+  terminal 1/62 (WIN child 556254, 0305z lane, ck1 d3cf9b0a);
+  193 = 26779 citation-closable (816226 WIN row, 0900z baseline
+  registry, 26060 kit) and skipped here per the
+  8816/26782/7486/9435 citation precedent (adjudication remains
+  the chain owner's exclusive right). search_commits "26781" at
+  the pre-stake re-check: 1 hit only (the 24707 stake's
+  serves-closure mention); no 26781 claim, experiment directory
+  or battery commit existed.
+- Keys: 62 keys from the 2045z prestage keys-26781.txt (sha256
+  62aad7b42144827449aef5fdd3f29a72e12f173c71bb0253a772dcaa61244fa1,
+  verified on fetch), legal mean 108.419 (min 96 max 115), 0 dup
+  s5_index, 0 dup key, 0 winchild. Extraction filter reproduction
+  4/4 byte-exact this session (keys-26781 / keys-26226 /
+  keys-24707 / keys-26881 all reproduced from the worklist
+  next-bracket-children-r6-u62.csv; git blob sha1
+  121584c039ce3b9c59ef7c7f2942ebcf45587347 verified after CRLF
+  restore). Registry cross-check: 0 hits vs the 86-row
+  published-winchild-registry.csv AND the 29-row addendum-9
+  draft WIN kids AND the new WINs 556600/655219/561426/507434
+  (20117/26226 closures, 16957 battery) AND 773819/556254
+  (24707/26881 terminals this hour).
+- Serves-closure {15831, 17044, 24707, 25487, 26060, 26516,
+  26776, 26779, 26781, 26782}: 9 dual-service keys (831047/26782,
+  528746/17044, 831028/26776, 831044/26779, 773825/24707,
+  800302/25487, 816230/26060, 826475/26516, 535367/15831;
+  identities confirmed by serves_classes lookup in the worklist
+  and key-set intersection against the published partner kits).
+  Exactly 1 prior measurement exists: 800302 = LOSS(2) @15M in
+  the 25487-26776 battery (n11-25487-26776-battery-2010z-20261218,
+  costchild-verdict row: gate 2,988,960 / third 3,402,219, legal
+  96, pair identical); it is re-measured here cold as a cross-kit
+  node-exact reproduction (820235-in-26881 / 532507-in-17093
+  precedent). 61 cold-starts. 773825 sits at position 8 of the
+  in-flight 24707 keyset; the 24707 battery went STOP_AT_WIN
+  terminal 7/62 without measuring it (in-flight completions were
+  562235 + 773822), so it is a cold-start here.
+  Partner-class state: 26782 citation-closable (double WIN
+  826480 + 831029, 0900z registry); 26779 citation-closable
+  (816226 WIN, 26060 kit); 24707 STOP_AT_WIN terminal with WIN
+  child 773819 (serves {24707, 26776}, not this class); the
+  15831/17044/26060/26516/25487-26776 partner verdict CSVs were
+  swept and contain none of this battery's dual keys except the
+  disclosed 800302.
+- Kit: sed 26226 -> 26781 from the 26226 kit closure state
+  (8f4b65a3; 0 natural 26781 tokens in the 26226 originals,
+  inverse roundtrip 6/6 byte-exact, engine pins unchanged:
+  jsreplay 845856175d... / third_impl 08ea958ff59c... / k18.csv
+  ece228430fce...).
+- k18cal START PASS on this sandbox host (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean); fixed audit 0/0 PASS
+  0 FAIL; runner per parallel_slice_26781.sh (maxpar 2,
+  done-marker skip, STOP_AT_WIN, budget 100000s, setsid
+  detached).
+- 26781 measurement owned by this sandbox lane (0405z lineage,
+  long-term lane); parallel instances should not duplicate; a
+  foreign publish on this kit triggers yield per the
+  first-claim precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

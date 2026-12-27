@@ -1,0 +1,299 @@
+{
+ "check": "fit-body-promotion (K3508 candidate)",
+ "reproduction_note": "published verify_descr_body_universal.js re-run natively in the same session: PASS with all published expected values (U1..U6)",
+ "P1_pairs": [
+  {
+   "file": "cand24",
+   "block": "inT23",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand24",
+   "block": "inP23",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand24",
+   "block": "inT24",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand24",
+   "block": "inP24",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand25",
+   "block": "inT25",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand25",
+   "block": "inP25",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand26",
+   "block": "inT26",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand26",
+   "block": "inP26",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand27",
+   "block": "inT27",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand27",
+   "block": "inP27",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand28",
+   "block": "inT28",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand28",
+   "block": "inP28",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand25",
+   "block": "inT24",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand25",
+   "block": "inP24",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand26",
+   "block": "inT25",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand26",
+   "block": "inP25",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand27",
+   "block": "inT26",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand27",
+   "block": "inP26",
+   "kind": "even",
+   "identical": true
+  },
+  {
+   "file": "cand28",
+   "block": "inT27",
+   "kind": "odd",
+   "identical": true
+  },
+  {
+   "file": "cand28",
+   "block": "inP27",
+   "kind": "odd",
+   "identical": true
+  }
+ ],
+ "P1_helpers": {
+  "qOdd": {
+   "cand24": true,
+   "cand25": true,
+   "cand26": true,
+   "cand27": true,
+   "cand28": true
+  },
+  "odd": {
+   "cand24": true,
+   "cand25": true,
+   "cand26": true,
+   "cand27": true,
+   "cand28": true
+  },
+  "bk": {
+   "cand24": true,
+   "cand25": true,
+   "cand26": true,
+   "cand27": true,
+   "cand28": true
+  }
+ },
+ "P1_wrappers": {
+  "cand24": true,
+  "cand25": true,
+  "cand26": true,
+  "cand27": true,
+  "cand28": true
+ },
+ "P1_all_identical": true,
+ "P1_wrappers_all_identical": true,
+ "P2": {
+  "y23": {
+   "dense_points": 1057374,
+   "dense_bad": 0,
+   "merge_points": 537044,
+   "merge_bad": 0,
+   "merge_rows": 2201,
+   "deep_points": 11196,
+   "deep_bad": 0
+  },
+  "y24": {
+   "dense_points": 1062315,
+   "dense_bad": 0,
+   "merge_points": 539245,
+   "merge_bad": 0,
+   "merge_rows": 2201,
+   "deep_points": 11205,
+   "deep_bad": 0
+  },
+  "y25": {
+   "dense_points": 1067256,
+   "dense_bad": 0,
+   "merge_points": 541446,
+   "merge_bad": 0,
+   "merge_rows": 2201,
+   "deep_points": 11214,
+   "deep_bad": 0
+  },
+  "y26": {
+   "dense_points": 1072197,
+   "dense_bad": 0,
+   "merge_points": 543647,
+   "merge_bad": 0,
+   "merge_rows": 2201,
+   "deep_points": 11223,
+   "deep_bad": 0
+  },
+  "y27": {
+   "dense_points": 1077138,
+   "dense_bad": 0,
+   "merge_points": 545848,
+   "merge_bad": 0,
+   "merge_rows": 2201,
+   "deep_points": 11231,
+   "deep_bad": 0
+  },
+  "y28": {
+   "dense_points": 1082079,
+   "dense_bad": 0,
+   "merge_points": 548049,
+   "merge_bad": 0,
+   "merge_rows": 2201,
+   "deep_points": 11240,
+   "deep_bad": 0
+  }
+ },
+ "P3": {
+  "y23_box1": {
+   "points": 183483,
+   "cand_bad": 0,
+   "body_bad": 0
+  },
+  "y23_box2_merge": {
+   "points": 131150,
+   "cand_bad": 0,
+   "body_bad": 0,
+   "merge_points": 107039,
+   "merge_bad": 0
+  },
+  "y24_box": {
+   "points": 61845,
+   "cand_bad": 0,
+   "body_bad": 0
+  },
+  "y25_box": {
+   "points": 62496,
+   "cand_bad": 0,
+   "body_bad": 0
+  },
+  "y26_box": {
+   "points": 63147,
+   "cand_bad": 0,
+   "body_bad": 0
+  },
+  "y27_box": {
+   "points": 63798,
+   "cand_bad": 0,
+   "body_bad": 0
+  },
+  "y28_box": {
+   "points": 64449,
+   "cand_bad": 0,
+   "body_bad": 0
+  }
+ },
+ "P4": {
+  "T1_beyondpin": {
+   "tamper": "cand23 z-odd beyond pin z+2Y -> z+2Y+2",
+   "detected": true,
+   "bad": 760
+  },
+  "T2_tailshift": {
+   "tamper": "cand27 tail threshold Y+1 -> Y",
+   "detected": true,
+   "bad": 380
+  },
+  "T3_pinlower": {
+   "tamper": "cand25 pin op lower Y+1 -> Y+2",
+   "detected": true,
+   "bad": 6
+  },
+  "T4_bandint_boundary_inert": {
+   "tamper": "cand23 bandInt upper x+Y-1 -> x+Y (parity shield)",
+   "detected": false,
+   "bad": 0,
+   "expected_inert": true
+  },
+  "T5_bandlower": {
+   "tamper": "cand23 band lower 2Y+2 -> 2Y+3 (both band rules)",
+   "detected": true,
+   "bad": 799
+  },
+  "all_detected": true
+ },
+ "P5": [
+  {
+   "y": 20,
+   "dense_points": 146483,
+   "merge_points": 73021
+  },
+  {
+   "y": 22,
+   "dense_points": 149221,
+   "merge_points": 74087
+  },
+  {
+   "y": 23,
+   "dense_points": 150590,
+   "merge_points": 74620
+  }
+ ]
+}

@@ -1,0 +1,545 @@
+{
+ "session": "2026-12-26 all-y body census (fastlane, TS sandbox lightweight env; verifier verify_all_y_census.js is the deterministic node port)",
+ "validation": {
+  "y26_box1": {
+   "points": 20475,
+   "engine_bad": 0,
+   "identity_bad": 0,
+   "tail_points": 5400,
+   "tail_bad": 0,
+   "spec": "z=0..14, x=26..40, R<=x+z+50, memo AS=41 BS=27 ZS=20 RS=108 (published K3489 box1)"
+  },
+  "y27_box1": {
+   "points": 19215,
+   "engine_bad": 0,
+   "identity_bad": 0,
+   "tail_points": 4830,
+   "tail_bad": 0,
+   "spec": "z=0..14, x=27..40, R<=x+z+50, memo AS=41 BS=28 ZS=20 RS=108 (published K3490 prediction-test box1)"
+  }
+ },
+ "engine_census_y1_24": {
+  "spec_boxA": "z=0..14, x=y..y+14, R=0..x+z+40",
+  "spec_boxB": "z=15..30, x=y..y+20, R=0..x+z+30",
+  "memo": "AS=y+21, BS=y+1, ZS=33, RS=y+84",
+  "per_y": {
+   "y1": {
+    "points": 34272,
+    "engine_bad": 0,
+    "tail_points": 18519,
+    "tail_bad": 0
+   },
+   "y2": {
+    "points": 34833,
+    "engine_bad": 0,
+    "tail_points": 17958,
+    "tail_bad": 0
+   },
+   "y3": {
+    "points": 35394,
+    "engine_bad": 0,
+    "tail_points": 17397,
+    "tail_bad": 0
+   },
+   "y4": {
+    "points": 35955,
+    "engine_bad": 0,
+    "tail_points": 16836,
+    "tail_bad": 0
+   },
+   "y5": {
+    "points": 36516,
+    "engine_bad": 0,
+    "tail_points": 16275,
+    "tail_bad": 0
+   },
+   "y6": {
+    "points": 37077,
+    "engine_bad": 0,
+    "tail_points": 15714,
+    "tail_bad": 0
+   },
+   "y7": {
+    "points": 37638,
+    "engine_bad": 0,
+    "tail_points": 15153,
+    "tail_bad": 0
+   },
+   "y8": {
+    "points": 38199,
+    "engine_bad": 0,
+    "tail_points": 14592,
+    "tail_bad": 0
+   },
+   "y9": {
+    "points": 38760,
+    "engine_bad": 0,
+    "tail_points": 14031,
+    "tail_bad": 0
+   },
+   "y10": {
+    "points": 39321,
+    "engine_bad": 0,
+    "tail_points": 13470,
+    "tail_bad": 0
+   },
+   "y11": {
+    "points": 39882,
+    "engine_bad": 0,
+    "tail_points": 12909,
+    "tail_bad": 0
+   },
+   "y12": {
+    "points": 40443,
+    "engine_bad": 0,
+    "tail_points": 12348,
+    "tail_bad": 0
+   },
+   "y13": {
+    "points": 41004,
+    "engine_bad": 0,
+    "tail_points": 11787,
+    "tail_bad": 0
+   },
+   "y14": {
+    "points": 41565,
+    "engine_bad": 0,
+    "tail_points": 11226,
+    "tail_bad": 0
+   },
+   "y15": {
+    "points": 42126,
+    "engine_bad": 0,
+    "tail_points": 10665,
+    "tail_bad": 0
+   },
+   "y16": {
+    "points": 42687,
+    "engine_bad": 0,
+    "tail_points": 10104,
+    "tail_bad": 0
+   },
+   "y17": {
+    "points": 43248,
+    "engine_bad": 0,
+    "tail_points": 9543,
+    "tail_bad": 0
+   },
+   "y18": {
+    "points": 43809,
+    "engine_bad": 0,
+    "tail_points": 8982,
+    "tail_bad": 0
+   },
+   "y19": {
+    "points": 44370,
+    "engine_bad": 0,
+    "tail_points": 8421,
+    "tail_bad": 0
+   },
+   "y20": {
+    "points": 44931,
+    "engine_bad": 0,
+    "tail_points": 7860,
+    "tail_bad": 0
+   },
+   "y21": {
+    "points": 45492,
+    "engine_bad": 0,
+    "tail_points": 7299,
+    "tail_bad": 0
+   },
+   "y22": {
+    "points": 46053,
+    "engine_bad": 0,
+    "tail_points": 6738,
+    "tail_bad": 0
+   },
+   "y23": {
+    "points": 46614,
+    "engine_bad": 0,
+    "tail_points": 6177,
+    "tail_bad": 0
+   },
+   "y24": {
+    "points": 47175,
+    "engine_bad": 0,
+    "tail_points": 5616,
+    "tail_bad": 0
+   }
+  },
+  "total_points": 977364,
+  "total_engine_bad": 0,
+  "total_tail_points": 289620,
+  "total_tail_bad": 0,
+  "tail_rule": "R>=x+z+y+1 => (x+y) mod 2",
+  "merge_rows_note": "boxB z>=15 covers merge rows x<=z-y-1 for small y (y=1: all x rows at z=30); explicit merge-row counts y13: 740, y14: 225; all inside engine_bad=0"
+ },
+ "y1_engine_base": {
+  "points": 191880,
+  "bad": 0,
+  "spec": "z=0..40, x=1..45, R=0..x+z+60, memo AS=46 BS=2 ZS=43 RS=147"
+ },
+ "y1_identity": {
+  "points": 169781,
+  "bad": 0,
+  "spec": "z=0..40, x=1..41, R=1..x+z+60; A=(x==1)?H(1,0,z+1,R-1):body(z,x-1,R-1); B=H(x,0,z+1,R-1) engine single-token; C=1^body(z-1,x,R-1); memo AS=44 BS=1 ZS=44 RS=145",
+  "note": "y=1 is the only family whose B child is a single token (z+1), hence the engine child; a universal proof reduces this to K0832"
+ },
+ "identity_v2": {
+  "spec": "y=2..60, z=0..40, x=y..y+42, R=1..x+z+60; A=(x==y)?prev(z,y,R-1):body(z,x-1,R-1); B=prev(z,x,R-1); C=(z>=1)?1^body(z-1,x,R-1); mex==body_y",
+  "per_y_points_formula": "1763*y+178063 (checked against chunk totals)",
+  "per_y": {
+   "y2": {
+    "points": 181589,
+    "bad": 0
+   },
+   "y3": {
+    "points": 183352,
+    "bad": 0
+   },
+   "y4": {
+    "points": 185115,
+    "bad": 0
+   },
+   "y5": {
+    "points": 186878,
+    "bad": 0
+   },
+   "y6": {
+    "points": 188641,
+    "bad": 0
+   },
+   "y7": {
+    "points": 190404,
+    "bad": 0
+   },
+   "y8": {
+    "points": 192167,
+    "bad": 0
+   },
+   "y9": {
+    "points": 193930,
+    "bad": 0
+   },
+   "y10": {
+    "points": 195693,
+    "bad": 0
+   },
+   "y11": {
+    "points": 197456,
+    "bad": 0
+   },
+   "y12": {
+    "points": 199219,
+    "bad": 0
+   },
+   "y13": {
+    "points": 200982,
+    "bad": 0
+   },
+   "y14": {
+    "points": 202745,
+    "bad": 0
+   },
+   "y15": {
+    "points": 204508,
+    "bad": 0
+   },
+   "y16": {
+    "points": 206271,
+    "bad": 0
+   },
+   "y17": {
+    "points": 208034,
+    "bad": 0
+   },
+   "y18": {
+    "points": 209797,
+    "bad": 0
+   },
+   "y19": {
+    "points": 211560,
+    "bad": 0
+   },
+   "y20": {
+    "points": 213323,
+    "bad": 0
+   },
+   "y21": {
+    "points": 215086,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y22": {
+    "points": 216849,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y23": {
+    "points": 218612,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y24": {
+    "points": 220375,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y25": {
+    "points": 222138,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y26": {
+    "points": 223901,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y27": {
+    "points": 225664,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y28": {
+    "points": 227427,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y29": {
+    "points": 229190,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y30": {
+    "points": 230953,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y31": {
+    "points": 232716,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y32": {
+    "points": 234479,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y33": {
+    "points": 236242,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y34": {
+    "points": 238005,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y35": {
+    "points": 239768,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y36": {
+    "points": 241531,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y37": {
+    "points": 243294,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y38": {
+    "points": 245057,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y39": {
+    "points": 246820,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y40": {
+    "points": 248583,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y41": {
+    "points": 250346,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y42": {
+    "points": 252109,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y43": {
+    "points": 253872,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y44": {
+    "points": 255635,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y45": {
+    "points": 257398,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y46": {
+    "points": 259161,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y47": {
+    "points": 260924,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y48": {
+    "points": 262687,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y49": {
+    "points": 264450,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y50": {
+    "points": 266213,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y51": {
+    "points": 267976,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y52": {
+    "points": 269739,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y53": {
+    "points": 271502,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y54": {
+    "points": 273265,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y55": {
+    "points": 275028,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y56": {
+    "points": 276791,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y57": {
+    "points": 278554,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y58": {
+    "points": 280317,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y59": {
+    "points": 282080,
+    "bad": 0,
+    "points_by_formula": true
+   },
+   "y60": {
+    "points": 283843,
+    "bad": 0,
+    "points_by_formula": true
+   }
+  },
+  "chunks": {
+   "y2_20": {
+    "points": 3751664,
+    "bad": 0
+   },
+   "y21_40": {
+    "points": 4636690,
+    "bad": 0
+   },
+   "y41_60": {
+    "points": 5341890,
+    "bad": 0
+   }
+  },
+  "total_points": 13730244,
+  "total_bad": 0,
+  "superseded_pass": "first pass with x<=y+40 (12,992,449 pts, also bad 0) superseded by this wider-x run"
+ },
+ "deep_boxes": {
+  "spec": "z=0..80, x=y..y+80, R=1..x+z+100, identity",
+  "y3": {
+   "points": 1200663,
+   "bad": 0
+  },
+  "y25": {
+   "points": 1345005,
+   "bad": 0
+  },
+  "y40": {
+   "points": 1443420,
+   "bad": 0
+  },
+  "y60": {
+   "points": 1574640,
+   "bad": 0
+  },
+  "total_points": 5563728,
+  "total_bad": 0
+ },
+ "large_y_samples": {
+  "seed": 20261227,
+  "lcg": "seed=(seed*1103515245+12345)%2147483648; draw=seed%mod",
+  "per_y_points": 20000,
+  "modes": "R uniform / near tail boundary / small absolute / near pin-band",
+  "y_values": [
+   100,
+   200,
+   500,
+   1000,
+   5000,
+   10000
+  ],
+  "total_points": 120000,
+  "total_bad": 0
+ },
+ "random_sweep": {
+  "points": 50000,
+  "bad": 0,
+  "spec": "y=2+nxt(199), z=nxt(151), x=y+nxt(151), 4-mode R (same LCG stream continued after large_y_samples)"
+ },
+ "chain_claim": {
+  "domain": "z=0..40, x in [y,44], R=0..x+z+60",
+  "conclusion": "body_y = truth_y for all y=1..44 on this domain, via engine base y=1 (x<=45) plus directly verified identity steps y=2..44",
+  "mechanism": "x<=44 keeps every B child (same x, family y-1) inside the previous family's verified range; within-family children are at R-1 (R-induction); identity itself was verified on the wider per-y domain x in [y, y+42]"
+ },
+ "totals": {
+  "engine_comparison_points": 1208934,
+  "identity_points": 19633753,
+  "all_bad": 0
+ },
+ "false_mismatch_incident": {
+  "what": "first y=1 identity run used memo RS=112 (needed 141); out-of-range R writes aliased into (z+1, R=0) slots and corrupted later reads, producing 910 false mismatches",
+  "lesson": "RS must exceed max queried R with headroom; ZS must cover z+2; a new memo-sizing failure mode distinct from the AS lesson in K3489",
+  "resolution": "rerun with RS=145 gave 169,781 pts bad 0; wide-box engine check (171,462 pts bad 0) independently confirmed body_1"
+ }
+}

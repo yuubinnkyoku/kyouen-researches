@@ -1,0 +1,166 @@
+{
+  "item": "K3487",
+  "family": "two-token y=24 parametric closed-form fit",
+  "status": "finite fit verification; NOT a universal claim",
+  "date": "2026-12-26",
+  "environment": "lightweight TS sandbox (no native Python/Node)",
+  "seed_far_lcg": 20261233,
+  "boxes": [
+    {
+      "name": "box1",
+      "z": [
+        0,
+        14
+      ],
+      "x": [
+        24,
+        40
+      ],
+      "Rmax": "x+z+50",
+      "points": 22950,
+      "engine_bad": 0,
+      "identity_bad": 0,
+      "tail_points": 6630,
+      "tail_bad": 0
+    },
+    {
+      "name": "box2",
+      "z": [
+        15,
+        30
+      ],
+      "x": [
+        24,
+        46
+      ],
+      "Rmax": "x+z+40",
+      "points": 36248,
+      "engine_bad": 0
+    },
+    {
+      "name": "box3-merge",
+      "z": [
+        49,
+        60
+      ],
+      "x": [
+        24,
+        35
+      ],
+      "Rmax": "x+z+30",
+      "points": 16560,
+      "engine_bad": 0,
+      "merge_points": 8970,
+      "merge_bad": 0
+    },
+    {
+      "name": "far-lcg",
+      "seed": 20261233,
+      "modes_cnt": [
+        2500,
+        2500,
+        2500,
+        2302
+      ],
+      "modes_bad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "skipped": 198,
+      "tail_points": 4701,
+      "tail_bad": 0
+    }
+  ],
+  "base_point_probe": {
+    "y": 24,
+    "z": [
+      20,
+      21
+    ],
+    "x": [
+      26,
+      32
+    ],
+    "rows": 14,
+    "result": "all rows match Y=24 even-y body (I-row th 40/41/39, base 2k-1 caps, pin holes at off 40/42)"
+  },
+  "general_y_conjecture_evidence": {
+    "tail_conjecture": {
+      "claim": "R>=x+z+y+1 -> H=(x+y) mod 2",
+      "y": [
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "z": [
+        0,
+        20
+      ],
+      "x": "y-4..y+26",
+      "points": {
+        "y24": 50127,
+        "y25": 51429,
+        "y26": 52731,
+        "y27": 54033,
+        "y28": 55335
+      },
+      "bad": 0,
+      "boundary_R_eq_xzy_coincide": "305/651 constant across y=24..28"
+    },
+    "merge_conjecture": {
+      "claim": "x<=z-y-1 -> H=single_token(x+y,z,R)",
+      "y": [
+        24,
+        25,
+        26
+      ],
+      "x": [
+        1,
+        16
+      ],
+      "z": "x+y+1..x+y+30",
+      "points": {
+        "y24": 38640,
+        "y25": 39120,
+        "y26": 39600
+      },
+      "bad": 0
+    },
+    "merge_sharpness": {
+      "y": 24,
+      "z": [
+        50,
+        55,
+        60,
+        65,
+        70
+      ],
+      "x_max_full_agreement": {
+        "50": 25,
+        "55": 30,
+        "60": 35,
+        "65": 40,
+        "70": 45
+      },
+      "predicted": "z-y-1",
+      "first_bad_R_at_x_zeq_zy": {
+        "50": 75,
+        "55": 81,
+        "60": 85,
+        "65": 91,
+        "70": 95
+      },
+      "note": "z even -> z+y+1, z odd -> z+y+2"
+    }
+  },
+  "honesty": [
+    "exploratory discovery during general-y conjecture testing; no pre-declared battery, no one-shot claim",
+    "all computations in TS sandbox; cand24.js (node port) NOT executed in this environment",
+    "mechanical translation + reverse-rename byte-identity check against published cand22.py NOT yet performed (native stage)",
+    "B-child and x=24 A-child depend on the y=23 fit (K1258, observed); cand23 engine-verified 131,028x2 points bad 0 this session (y=23 preflight)"
+  ]
+}

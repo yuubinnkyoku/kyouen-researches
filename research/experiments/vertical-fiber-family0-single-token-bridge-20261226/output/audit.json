@@ -1,0 +1,42 @@
+{
+  "check": "K3504: family-0 body = single-token closed form bridge (bodyFor(0)(z,x,R) = v(x,z+1,R))",
+  "date": "2026-12-26",
+  "runs": [
+    {
+      "id": "S",
+      "desc": "sanity: v vs independent brute-force single-token recursion (A: x->x-1, B: remove token 1 -> z+1, C: z->z-1 XOR 1)",
+      "params": "x=1..16, z=0..18, R=0..x+z+8",
+      "points": 8056,
+      "bad": 0
+    },
+    {
+      "id": "A",
+      "desc": "Theorem B0: bodyFor(0)(z,x,R) = v(x,z+1,R)",
+      "params": "x=1..45, z=0..90, R=0..x+z+70",
+      "points": 569205,
+      "bad": 0
+    },
+    {
+      "id": "W",
+      "desc": "Theorem B0 wide sweep",
+      "params": "x=46..60 full (z=0..110, R=0..x+z+90) plus x=61..200 step 7, z=0..130 step 5, R=0..x+z+80 step 3",
+      "points": 380745,
+      "bad": 0
+    },
+    {
+      "id": "C",
+      "desc": "Corollary: descrFam(0,par(z),d,R-z,x) = v(x,z+1,R) for d in {0,1}",
+      "params": "d=0: x=1..60, z=x, R=0..2x+70; d=1: x=2..60, z=x-1, R=0..2x-1+70",
+      "points": 15708,
+      "bad": 0
+    }
+  ],
+  "notes": [
+    "bodyFor(0) = makeEven(0) (Y=0 is even); an initial confusion with makeOdd(0) produced 73,533 mismatches out of 569,205 and was corrected before publication",
+    "row correspondence under the height shift z'=z+1: body merge/diagonal rows (d<=0) <-> v high regime (z'>=x+1, m=q(x)); body band row (d=1) <-> v diagonal (z'=x); body beyond rows (d>=2) <-> v interior (1<=z'<=x-1, m=q(z'))",
+    "with Proposition D0 (descrFam(0) rows diag0/band0 = bodyFor(0) rows, hand-proved; machine-confirmed in K3503 addendum 6 check D), the fit-chain B entries for the y=1 ladder rows are true single-token game values; K3503 addendum 6 check C (y=1 cases, 70,227 pts) used bodyFor(0) for the B children and was therefore an end-to-end check against true values",
+    "remaining for K3502 base y=1: descriptor=body for family 1 (all row types) and family 0 merge/beyond rows",
+    "11x11 UNKNOWN, verdicts not consumed, adoption-pending",
+    "TS sandbox run (deterministic); node port published but NOT run natively at publication time (lightweight env)"
+  ]
+}

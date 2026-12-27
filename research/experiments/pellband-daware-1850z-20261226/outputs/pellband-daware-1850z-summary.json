@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 1850Z fastlane session (post env-reset rebuild, exact reproduction of the pre-reset 1745Z-1850Z run)",
+  "generated": "2026-12-26 1850Z fastlane session (post env-reset rebuild, exact reproduction of the pre-reset run)",
   "method": "d-aware famBand enumeration (F = c*d, c|k, d|p^2; no N-divisor materialization; window-exact)",
   "regress": {
     "j1_27": {
@@ -24,100 +24,240 @@
       "viol": {}
     }
   },
-  "sliceCensus": [
+  "skipMembersCensus": [
     {
       "j": "28",
       "h": "769203198007168083035658531379273286180303",
-      "p": "1087817594842494380941469835430214208491185",
-      "pPrime": false,
-      "kFac": "2^4*3*13^2*1535466241*120159269*183041*5741*109*337*29*239*17*113",
-      "pFac": "5*60420844473533*35532433*1101341*593*78737*1777*1109",
-      "RQ": "6561",
       "candCount": 43425865,
       "pairChecks": 46874072,
       "gcdChecks": 43425865,
       "dangers": 0,
       "DclassHits": 0,
-      "DclassCases": [],
       "dHistDistinct": 5971,
-      "exactCount": 0,
-      "viol": null,
-      "smallest5F": [
-        "1538409619640169787553118743912674220938900",
-        "1538411310359567134030876134471213945739660",
-        "1538412523812049264638899328687313172027190",
-        "1538417032446956584321982935584977264013416",
-        "1538421273334795627358984602689966059634570"
-      ]
+      "viol": null
     },
     {
       "j": "29",
       "h": "26130265504231789982903833058610216366959379",
-      "p": "36953775864494438468860791955416200412677429",
-      "pPrime": false,
-      "kFac": "2^2*5*44560482149*63018038201*53535197*1311797*179057*37",
-      "pFac": "16926221323319388481*1482552629*982789*225629*229*29",
-      "RQ": "729",
       "candCount": 12925,
       "pairChecks": 31210,
       "gcdChecks": 12927,
       "dangers": 0,
       "DclassHits": 0,
-      "DclassCases": [],
       "dHistDistinct": 613,
-      "exactCount": 0,
-      "viol": null,
-      "smallest5F": [
-        "52390552558160106392673825971319953237544890",
-        "52483588631226816829256556433130102683009274",
-        "52515246956123873319635406426504281363710610",
-        "52555699190209690483468097794266021116592914",
-        "52820606763808599421582154663919357862219130"
-      ]
+      "viol": null
     },
     {
       "j": "30",
       "h": "887659823945873691335694665461368083190438599",
-      "p": "1255340561797968413560325456648720599822541401",
-      "pPrime": false,
-      "kFac": "2^3*3^2*5^2*7*11*13558774610046711780701*2281*601*269*29*41*59*19*31^2",
-      "pFac": "13^2*124184528278158277156066844761*55217*8297*953*137",
-      "RQ": "1215",
       "candCount": 17516375,
       "pairChecks": 18782373,
       "gcdChecks": 17516375,
       "dangers": 0,
       "DclassHits": 0,
-      "DclassCases": [],
       "dHistDistinct": 863,
-      "exactCount": 0,
-      "viol": null,
-      "smallest5F": [
-        "1775322738278755835961948658140173914800471050",
-        "1775331841354206760106535425180510591340673950",
-        "1775334946860442461617080657573077205004150550",
-        "1775336423793815806666848203265077308373039090",
-        "1775346576006562643734285990628009159134153380"
-      ]
+      "viol": null
     }
   ],
-  "tailStart": [
+  "tailCensus": [
     {
       "j": "31",
-      "h": "30154303748655473715430714792627904612107953003",
+      "status": "done",
       "candCount": 3205,
       "dangers": 0,
       "DclassHits": 0,
-      "viol": null
+      "viol": null,
+      "pPrime": null,
+      "pFac": "5*11358537748338103332221*1746860020068409*429846869"
     },
     {
       "j": "32",
-      "h": "1024358667630340232633308608283887388728479963519",
+      "status": "done",
       "candCount": 538874,
       "dangers": 0,
       "DclassHits": 0,
-      "viol": null
+      "viol": null,
+      "pPrime": null,
+      "pFac": "462419522774000629*26475364750681741*118328383378321"
+    },
+    {
+      "j": "33",
+      "status": "skipped:factor-timeout",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": null
+    },
+    {
+      "j": "34",
+      "status": "done",
+      "candCount": 19337933,
+      "dangers": 0,
+      "DclassHits": 0,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "5^2*29*197*269*53*146449*6481*238321*3629521725022437903863265601"
+    },
+    {
+      "j": "35",
+      "status": "done",
+      "candCount": 1693,
+      "dangers": 0,
+      "DclassHits": 0,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "277*205019655488735878562039955639420609337628626679417"
+    },
+    {
+      "j": "36",
+      "status": "done",
+      "candCount": 11664587,
+      "dangers": 0,
+      "DclassHits": 0,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "5741*33461*21737*1323893*348978808693021039263536981052190741"
+    },
+    {
+      "j": "37",
+      "status": "done",
+      "candCount": 150139,
+      "dangers": 0,
+      "DclassHits": 0,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "5*13^2*45697*293*40710764977973*544781*261178556094576293978379077"
+    },
+    {
+      "j": "38",
+      "status": "done",
+      "candCount": 925668,
+      "dangers": 0,
+      "DclassHits": 0,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "105097*948281*22338608880276260983846822002573763430915604857"
+    },
+    {
+      "j": "39",
+      "status": "in-progress@dec29",
+      "candCount": 47620975,
+      "dangers": 0,
+      "DclassHits": 0,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "29*61*1301*3272609*52081*30542441*1725731869*9280744349*394137535860001"
+    },
+    {
+      "j": "40",
+      "status": "in-progress@dec1",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "5*68480406462161287469*317*34363686124853*688800788638739387000737"
+    },
+    {
+      "j": "41",
+      "status": "skipped:factor-timeout",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": null
+    },
+    {
+      "j": "42",
+      "status": "in-progress@dec1",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": true,
+      "pFac": "2964793555272799671946653940160950323792169332712780937764687561"
+    },
+    {
+      "j": "43",
+      "status": "in-progress@dec1",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "5*197*37*179057*1311797*53535197*67917097*387882530655121*8342237838486153673"
+    },
+    {
+      "j": "44",
+      "status": "in-progress@dec1",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "29*13^2*1549*29201*1800193921*349*15401*53549*427001*147085166549*474267455024248549"
+    },
+    {
+      "j": "45",
+      "status": "in-progress@dec1",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": "141190480129*823184656444151489234975433274325166040640547736377450869"
+    },
+    {
+      "j": "46",
+      "status": "skipped:factor-timeout",
+      "candCount": null,
+      "dangers": null,
+      "DclassHits": null,
+      "viol": null,
+      "pPrime": null,
+      "pFac": null
     }
   ],
-  "note": "j=28 and j=30 are the 1740Z divisor-cap skip members (D_N = 201,553,920 / 134,369,280 > DIV_CAP = 3,000,000); both fully censused here. j = 31, 32 are the first tail members beyond h <= 10^45. j = 33+ blocked by p = P_131 factorization (rho-hard, no factor < 10^6)."
+  "j42ThirdPath": {
+    "candCount": 102878,
+    "dangers": 21,
+    "qqCases": 21,
+    "cwinOK": true,
+    "cwinCount": 102878,
+    "viol": null,
+    "qqPairsMatchBandgcd4M42": true,
+    "note": "d-aware slice path (third independent path after bandgcd4 generic census and d-aware regress)"
+  },
+  "pellFactoring": {
+    "identity": "p_j = P_{4j-1} (Pell numbers; verified for j=1..46)",
+    "primitiveParts": "psi_d = P_d / prod psi_e (e|d, e<d); exact division + product checks; P_n = prod psi_d",
+    "complete": [
+      "31",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "unresolved": {
+      "32": "P_127 factored by slice-mode rho (census done; pellfactor pass 15s budget insufficient)",
+      "33": "P_131 rho-hard (280s+15s, no factor < 1e6)",
+      "41": "P_163 rho-hard (15s)",
+      "46": "psi_183 (46d) rho-hard (15s)"
+    },
+    "notable": [
+      "P_167 (j=42) is PRIME - independent MR confirmation of the published Pocklington proof",
+      "P_179 (j=45, prime index) = 141190480129 * 823184656444151489234975433274325166040640547736377450869 (12d x 57d)",
+      "prime indices 139 (j=35), 151 (j=38), 179 (j=45) all factored; only 131, 163 resist rho"
+    ]
+  }
 }

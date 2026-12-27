@@ -77,17 +77,16 @@ publication, adoption-pending scratch.
 
 ## Epistemic state
 
-- 0/62 done. 11x11 empty board **UNKNOWN** (unchanged); verdicts
-  NOT consumed; all rows adoption-pending scratch.
+- CLOSED 62/62 full sweep (2026-12-27, 0215z takeover session):
+  62 LOSS(2), 0 WIN rows, 0 INDET. Every key resolved two-impl at
+  the 15M resolving cap (no 30M battery, no third escalation needed).
+  11x11 empty board **UNKNOWN** (unchanged); verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
 
 ## Next (resume plan)
 
-- Done-marker check -> verify (gate 4/4 node-exact, third A/B
-  pair-identical, 30M battery structure on INDET) -> per-key
-  5-file immediate publication ("n11-23766 battery (1845z) ckN:
-  keys M/62 complete raws - +KID ..."), pre-push tip re-fetch,
-  first-claim precedent, yield on foreign claim.
-- 62/62 or STOP_AT_WIN terminal: k18cal END -> merge_raw ->
-  build_verdict -> fixed audit -> closure docs.
-- Env reset: rebuild kit from main (this stake + published per-key
-  raws), k18cal START, fixed audit, runner resume.
+- Battery closed; no resume needed for this kit. Next u62-band
+  queue item: viable_rank 190 = 24707@62
+  (per-class-summary-r6-u62.csv), then 26226 (191), 26881 (192).
+  Pre-push re-check and first-claim precedent apply as usual.

@@ -1,0 +1,77 @@
+{
+  "item": "K3491",
+  "what": "2-token residual game H(R;(x,27);z) closed-form fit cand27 (odd-y body Y=27)",
+  "date": "2026-12-26",
+  "environment": "lightweight (no native Python/Node); TypeScript sandbox execution; cand27.js is a node port, not natively executed at publication time",
+  "discovery": "PREDICTION-TESTED fit (strongest discovery record of the chain): the general-y conjecture (K3490) was stated FIRST, its sharpest prediction (y=27 = odd-y body Y=27, B-child = cand26) was transplanted and spot-checked BEFORE any y=27-specific exploration (box1 + far LCG seed 20261236, all bad 0, recorded in K3490 audit), then the full battery was completed. No pre-declared battery for the full run (honest record); the body itself was however fixed in advance by the conjecture.",
+  "engine_vs_cand27_total_points": 68494,
+  "battery": {
+    "box1": {
+      "z": "0..14",
+      "x": "27..40",
+      "R_max": "x+z+50",
+      "points": 19215,
+      "engine_bad": 0,
+      "identity_bad": 0,
+      "identity_points": 19215,
+      "tail_points": 4830,
+      "tail_bad": 0,
+      "note": "executed as the K3490 prediction spot-check"
+    },
+    "box2": {
+      "z": "15..30",
+      "x": "27..46",
+      "R_max": "x+z+40",
+      "points": 32000,
+      "bad": 0
+    },
+    "box3": {
+      "z": "52..63",
+      "x": "27..35",
+      "R_max": "x+z+30",
+      "points": 12906,
+      "bad": 0,
+      "merge_points": 5445,
+      "merge_bad": 0,
+      "merge_rule": "x<=z-28 -> single_token(x+27,z,R)",
+      "split_note": "box3a z=52..57 (6291 pts, merge 690) + box3b z=58..63 (6615 pts, merge 4755); merge single_token needs a<=62 hence engine memo AS=63"
+    },
+    "far_lcg_20261236": {
+      "seed": 20261236,
+      "draws": 2000,
+      "points": 1936,
+      "bad": 0,
+      "skipped_R_gt_150": 64,
+      "tail_points": 742,
+      "tail_bad": 0,
+      "note": "executed as the K3490 prediction spot-check"
+    },
+    "far_lcg_20261237": {
+      "seed": 20261237,
+      "draws": 2500,
+      "points": 2437,
+      "bad": 0,
+      "skipped_R_gt_150": 63,
+      "tail_points": 933,
+      "tail_bad": 0,
+      "note": "extension run"
+    }
+  },
+  "opts27": "A=(x==27 ? cand26(z,27,R-1) : cand27(z,x-1,R-1)); B=cand26(z,x,R-1); C=1 xor cand27(z-1,x,R-1); x=27: A confluences to cand26(z,27,R-1) (sort(26,27)=(27,26))",
+  "tail_assert": "R>=x+z+28 -> value (x+27) mod 2, checked 6505 points bad 0 (4830 box1 + 742 + 933 far LCG)",
+  "pin_mod4": "y=27: z odd d≡3 (mod 4), z even d≡1 (mod 4); continues the uniform rule d≡Y (z-odd) / d≡Y+2 (z-even) of K3490",
+  "fit_chain": "y=27 B-child = cand26 (K3489) -> fit-on-fit dependency level 4 (27 -> 26 -> 25 -> 24 -> published cand23)",
+  "totals": {
+    "engine_vs_cand27": 68494,
+    "identity": 19215,
+    "merge_single_token": 5445,
+    "tail": 6505,
+    "all_bad": 0
+  },
+  "caveats": [
+    "fit-level (observed); universal claim over all z,x,R NOT proved",
+    "TS sandbox only; node port not natively executed",
+    "no machine-translation byte-identity check (native task)",
+    "standard 11x11 empty-board two-stone root is out of scope and remains UNKNOWN; verdicts not consumed, adoption-pending"
+  ]
+}
