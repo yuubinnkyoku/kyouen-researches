@@ -189,3 +189,11 @@
   FAIL. Runner r4 killed between launches for host
   capacity rebalance (30541 battery closed terminal);
   relaunch r5 maxpar 2, STOP_AT_WIN active.
+- 19:52:50Z KEY_DONE 952570: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,717,661 4/4 result=2
+  (budget-exact); third A/B pair-identical 10,304,990 /
+  ttHits 5,296,995 / ttOv 6,110,686 clean; legal 113=113.
+  Non-dual key.
+- 21/62 done, 21 LOSS(2), WIN 0; fixed audit 21/21 PASS 0
+  FAIL. Runner r5 (maxpar 2) active since 19:54:12Z on
+  952958 + 953295, STOP_AT_WIN active.
