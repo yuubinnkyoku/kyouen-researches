@@ -1,0 +1,17 @@
+k18cal RECOVERY2 bracket (2150z lane, 2026-12-27) - derived log:
+the recovery shell captured only the tail of stdout, so this log
+is reconstructed from the exact rows the bracket appended to
+raw-k18cal-gate.txt / raw-k18cal-third.txt (append-only raws are
+the evidence; timestamps from the shell tail).
+Engine sha pins passed (jsreplay 845856175d / third_impl
+08ea958ff59c) - script would have exited ENGINE_SHA_DRIFT else.
+Rows appended by this bracket (the last 2 gate replay rows +
+last third row of each raw file):
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,49,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,52,1152921504606848033,268435456
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,41.98,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+K18CAL_RECOVERY2 23:07:29Z
+Pins: gate `88,0,15000000,2,2794769` node-exact both passes;
+third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean.
+PASS. wall_s inflated by the co-running 26781 runner r11
+(810161 30M battery + 817387/829604) - node counts unaffected.
