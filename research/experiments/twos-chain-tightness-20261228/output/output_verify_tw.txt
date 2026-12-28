@@ -1,0 +1,15 @@
+TW chain closed form (z<=10,k<=12): cells=845 bad=0 
+TW chain wide-k (z<=8,13<=k<=24): cells=528 bad=0 
+S(m) = 1^(m mod 2) for m>=1, S(0)=0: cells=21 bad=0 
+R(m) = 2 for all m>=0: cells=21 bad=0 
+Q(m) = m mod 2 for all m>=0: cells=21 bad=0 
+AO0(m)=H(2m-1,(1^{m+1}),0)=m mod 2 (m>=1): cells=20 bad=0 
+AO1(m)=H(2m,(1^{m+1}),1)=m mod 2: cells=21 bad=0 
+AO2(m)=H(2m+1,(1^{m+1}),2)=2: cells=21 bad=0 
+direct cells: 6 bad=0
+beyond-top w=z+1,z+2 = s mod 2 (DST): cells=208 bad=0 
+DST tightness (2^z,1^k): d=s-3 -> 2, d=s-2 -> sigma (z<=12,k<=25): cells=250 bad=0 
+tamper detections: 4/4 detected
+
+TOTAL BAD = 0
+ALL LEMMAS VERIFIED

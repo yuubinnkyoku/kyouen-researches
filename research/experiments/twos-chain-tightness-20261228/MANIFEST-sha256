@@ -1,0 +1,24 @@
+MANIFEST-sha256 — research/experiments/twos-chain-tightness-20261228/
+2026-12-28 高速レーン (1600z)。定理 TW — (2^z,1^k) 族 C 対角線の
+閉形式と DST タイトネス全称化の証明キット。
+
+0948a411e1191a5f739a3f4f926915bea32042e4d6eb616bb041dc9753377758  PROOF-TW.md
+c27ec2db4fad7fcfa86dd7c8b0915df64ff5c9b511f1aaea364d7b235d7c8ab9  verify_tw.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+60c5d8b4cbc774c115c6a2bd7606b366f7c0681c7608511809b91e1658e80d76  output/output_verify_tw.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab-tight-z3-1545z キットと同一 pin)。
+
+内容:
+- PROOF-TW.md: 補題 M (A/B/C 子構造) + (z,k,w) 辞書式帰納による
+  定理 TW の完全証明 (族 1 = QRS クラスタ、族 2 = 鎖/top、
+  族 z ≥ 3 = 補題 Fc/Ft)、系 1 (DST タイトネス全称化)・
+  系 2 (C 対角線スパイク・プロファイル)。
+- verify_tw.py: 鎖閉形式 1,373 セル・QRS 63・AO インスタンス 62・
+  直接セル 6・域外 DST 208・系 1 拡張 250 (z ≤ 12, k ≤ 25, s ≤ 49)・
+  TAMPER 4/4 検出。
+- output/output_verify_tw.txt: ALL LEMMAS VERIFIED (TOTAL BAD = 0)。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・WIN/LOSS 判定は
+chain-owner 専権・check.py/build.py 未実行 (PC 到達不可・scheduled task)。
