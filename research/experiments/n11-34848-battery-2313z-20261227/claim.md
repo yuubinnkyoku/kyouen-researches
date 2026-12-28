@@ -98,3 +98,19 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- TAKEOVER2 (0020z lane) 01:40Z: orphan takeover - last publish
+  ck1 0f632f18 23:40:00Z (2/62), ~120 min silence, no listing
+  SHA drift on the pre-push re-check (all 29 bridged files
+  git-blob-exact, engine pins sha256-verified). k18cal
+  TAKEOVER2 bracket PASS 01:40:04Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean). Fixed audit 2/2
+  PASS 0 FAIL (896978 + 962312 LOSS(2) re-verified).
+  Measurement ownership moves to the 0020z lane; the 2313z
+  lane retakes with a fresh stake on any resume. Runner r2
+  maxpar 2 (co-running the 34849 battery r2 - 4 node procs
+  on 2 cores, within the ~4-parallel lane guideline),
+  STOP_AT_WIN, budget 100000s; 962220 + 957064 cold next
+  (dual keys priority 44/69; 962220 has a prior LOSS(2) in
+  the 34812 kit raws - cold re-measure = cross-kit
+  reproducibility record).

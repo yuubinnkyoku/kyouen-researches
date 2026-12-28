@@ -211,3 +211,68 @@ v2.2 ファイル:
 4. OOS s=29,30 への前線拡大 (v2.2 が s=25..28 で完全なため、
    次の失敗尾は s>=29 で探す)。
 5. d8claim_py.py の v2/v2.2 移植 (Python 独立検証)。
+
+## v2.3 + v2.4 addendum (fast lane 2026-12-28 0130-0150z): OOS 前線 s=29,30
+
+E21 (v2.3): [R,3,1] R 長 >=4 (等価・非等価を問わず):
+
+  値 2 at k ≢ σ (mod 2), k <= min(R)−2、それ以外 base
+
+- 旧 R4 則 (σ=0: k<=3、σ=1: k2 のみ) を反証。E17 (R3 非等価、W=c−2)
+  と同じ統一形。E12 の等価 R3 (W=a−3) は R3 限定のまま。
+- 検証: [a,b,c,d,3,1] s=26..34 (91 族) + [a^5,3,1] a=5..7 (3 族)、
+  k<=12 で engine と完全一致 (probe_r41、output/probe-r41.txt)。
+- s=29 census bad 1→0 ([7,6,6,6,3,1]@29 k4 を吸收)。
+
+E22 (v2.4): [3^j,2,1] 奇数 j>=9 は k1→2 (census s=3j+3、n2=1)。
+- j=9 (s=30)・j=11 (s=36) で実測、偶数 j (6,8,10) は clean
+  (probe_j21、j=6..11、k<=12)。
+- **位置デッドコードの再発生と検出**: [R,3^j,2,1] セクション内の
+  R.length===0 j-table は純粋 [3^j,2,1] に対して到達不能 (手前の
+  [3^j,2^n2,1] live 表が全族を横取り)。最初の E22 をそこへ置いた
+  版は直接関数テスト (v24(30,[3^9,2,1],1)===0) で即座に検出し、
+  live 表へ差し替えた。E2 と同じ教訓: 編集後は対象族の直接テスト必須。
+
+W-LAW c=9,10 域と [R,3,2] R4/R5 の確認 (コード変更なし、検証拡張):
+- [R,3,3] min(R)∈{9,10}、s=33..36、7 族、k<=12 で
+  W=c−(c≡σ?1:0)・値 2 が完全一致 (probe_wlaw2)。W-LAW の検証域は
+  c<=10 に拡大 (v2 コードは既に一般式なので bad=0 のまま)。
+- [R,3,2] R4/R5: [7,7,7,7,3,2]@33 等 4 族、W=min−1・値 2、bad=0
+  (probe_r42)。E18 の Lp.length>=3 則は R4/R5 でも正しい。
+
+検証:
+- 回帰: v2.3≡v2.2、v2.4≡v2.3、ともに公開 envelope 179,364 点 diffs=0。
+- s=29: v2.3 engine 直接 54,780 点 (4565 族 x k<=12) bad=0
+  (chunked、output/oos-s29-v23.txt)。v2.4≡v2.3 を s=29 全点で
+  機械照合 diffs=0 → v2.4 でも bad=0。
+- s=30: v2.4 engine 直接 67,248 点 (5604 族 x k<=12) bad=0
+  (12 chunk 完走、output/oos-s30-v24.txt)。
+- s=25..28: v2.4 engine 直接で再取得 bad=0
+  (31,328+38,976+36,120+44,616 = 151,040 点)。
+- プローブ再照合: 926 族 bad=0 (check_v24_probe.js、9 出力)。
+- **OOS census s=25..30 計 273,068 engine 直接点で v2.4 bad=0**
+  (v1 62 → v2 9 → v2.1 6 → v2.2 [s=25..28 clean] → v2.3 [s=29 clean] →
+  v2.4 [s=30 clean])。
+
+技術メモ:
+- s=29/30 の全 census は単一プロセスで OOM (43 秒・4GB で exit 137)。
+  check_chunk.js で 500 族ずつチャンク分割 + プロセス再起動で完走。
+  チャンク和が p(s)*KMAX (s=29: 54,780、s=30: 67,248) に一致する
+  ことを検証済み (チャンク漏れなし)。
+
+v2.3/v2.4 ファイル:
+- claims_d8_v23.js / claims_d8_v24.js (生成物)
+- build_v23.js (E21) / build_v24.js (E22、デッドコード経緯の注記つき)
+- regress_v23.js / regress_v24.js、check_d8_v23.js / check_d8_v24.js
+- check_v24_probe.js (全 9 プローブ出力との照合)
+- check_chunk.js (OOM 回避チャンク checker)
+- probe_r41.js / probe_r42.js / probe_wlaw2.js / probe_j21.js
+- output/probe-r41.txt / probe-r42.txt / probe-wlaw2.txt / probe-j21.txt /
+  oos-s29-v23.txt / oos-s30-v24.txt
+
+次回 (v2.4 時点):
+1. D8 k=31..40 ギャップ埋め (K3579 未解決 (1)、s=1..18)。
+2. OFF0-D9 則抽出 (K3579 未解決 (2))。
+3. OOS s=31,32 前線 (p(31)=6842、p(32)=8349。チャンク実時間に注意)。
+4. E12/E14 の a>=17、[R,2,1] R>=7、[R,3,1] R>=6、[R,3,2] R4 d>=8。
+5. d8claim_py.py の v2/v2.4 移植 (Python 独立検証)。

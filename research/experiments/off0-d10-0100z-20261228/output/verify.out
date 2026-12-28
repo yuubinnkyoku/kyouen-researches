@@ -1,0 +1,41 @@
+{
+ "fails": [],
+ "x0": {
+  "engine_sha256": "865b2f7168e311792d9c49dd1e96a0ae7f30db6e372631a8d948493dca29b48d",
+  "pin_ok": true
+ },
+ "v0a": {
+  "points": 7337,
+  "dump_bytes": 148669
+ },
+ "v0x": {
+  "points": 21291,
+  "dump_bytes": 512357
+ },
+ "v1": {
+  "deterministic": true,
+  "bytes": 148669
+ },
+ "v2": {
+  "steps": 2713,
+  "mismatches_claim": 0,
+  "mismatches_engine": 0
+ },
+ "v3": {
+  "T1-flip-base": 4036,
+  "T2-allones-no-defect": 7,
+  "T3-no-mu2ab-spine": 59,
+  "T4-no-mod6-spine-law": 8,
+  "T5-no-3332j-rule": 6,
+  "T6-mu2a-j3-wrong": 21,
+  "T7-no-EXC-table": 5,
+  "T8-no-43j1-rule": 3
+ },
+ "v4": {
+  "spine_families": 18,
+  "range": "s=1..30"
+ },
+ "total_checks": 34084,
+ "bad": 0
+}
+ALL PASS: 34084 checks

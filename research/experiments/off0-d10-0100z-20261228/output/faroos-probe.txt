@@ -1,0 +1,14 @@
+# far-OOS probe: OFF0-D10 law beyond the claim envelope (s<=30)
+# per-s: families, claim-vs-engine bad, deviation from base(s%2), sha256 of full dump
+# full dumps regenerable: node dump_batch.js S 0 p(S) OUT (s>=35 needs batching, ~5000 families/process)
+s=31 n=6842 bad=0 dev=5719 sha256=97e4b1d202dce9d4340a781d04a071263fb1a1e810353d3366e5d4237ec5b667
+s=32 n=8349 bad=0 dev=1335 sha256=4cbc4e053ae42bbd951c7f212f186fe481df1653b2e4ce6e43d885fb9a799b46
+s=33 n=10143 bad=0 dev=8523 sha256=a0326e1785c29b930d2fce5e4428901f602641cdc0f771123b650cd8b65aa1f8
+s=34 n=12310 bad=0 dev=1924 sha256=478f46d65428aeff62c1e7552f44f6ec3ef9ae38d52bd3b9379d63b239c259b0
+s=35 n=14883 bad=0 dev=12567 sha256=fffce8bca0f4293254f3a1ddf28dcd4931d669589a345450371c0058c84dcfef
+s=36 n=17977 bad=0 dev=2746 sha256=e083847d4f54eb5cd35cbec3a18dc752495d6126c547e413c216c8c0b36dc34c
+s=37 n=21637 bad=0 dev=18344 sha256=d6a87972c3c75a7eb1651f7fd944a6190b217be1e3d5ed41c1373dd8ebbacd06
+
+# spot confirmation beyond s=37 (Python raw engine, xcheck_d10.py Y4):
+# [4,4,4,3^9]@39=2 (mod-6 spine law; [6,3^9]@33 and [5,4,3^9]@36 are inside the JS far probe)
+# [3,3,3,2^j,1] -> 0 confirmed j=2..13 (s up to 36 in JS far probe)

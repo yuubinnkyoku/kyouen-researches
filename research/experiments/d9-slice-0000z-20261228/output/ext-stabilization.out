@@ -1,0 +1,20 @@
+=== D9-SLICE stabilization extension (fast lane 2026-12-28 0030z addendum) ===
+Claim checked: on the full published s-envelope (s<=26), beyond k=30 all parametric
+windows (max T ~ b-1 <= 23) are closed and no EXC rows exist, so d9claim predicts
+base=s%2 everywhere. Engine-direct verification, zero law modifications.
+
+--- s=1..18, k=31..40 (ext_d9slice_k31_40.js) ---
+points=15960 bad=0 mismatched-families=0
+--- s=1..18, k=41..60 (ext_d9slice_k41_60.js) ---
+points=31920 bad=0 mismatched-families=0
+--- s=1..18, k=61..100 (ext_d9slice_k61_100.js) ---
+points=63840 bad=0 mismatched-families=0
+--- s=19..25, k=31..60 (ext_d9slice_batch.js, 200-family batches) ---
+points=230970 bad=0 failed-batches=0 mismatched-families=0
+--- s=26, k=31..60 (ext_d9slice_batch.js, 13x200-family batches) ---
+points=73080 bad=0 failed-batches=0 mismatched-families=0
+
+TOTAL new points: 415770, bad=0. Stabilization: d9(s,X,k)=base for all k in [31,60]
+on s=1..26 (k<=100 for s<=18). Memory note: s>=26 monolithic runs OOM at ~1GB
+container limit; batched fresh-process runs (200 families/batch) are the
+reproducible path (ext_d9slice_batch.js).

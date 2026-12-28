@@ -264,3 +264,19 @@
   r6 bumps to maxpar 2 at the gate60 completion boundary).
   Published tally stays 20/62, 19 LOSS(2) + 1 INDET-at-30M
   (947460), WIN 0.
+- ~00:57Z ENV RESET (10th wave) recovery: container
+  re-provisioning killed runner r6 mid-flight (956122 partial,
+  no raws published) and the gate60 battery mid-c3 (the
+  pre-reset c3 row was lost unpublished - c3/c4 re-run from
+  scratch; c1/c2 remain on main). Kit rebuilt from main:
+  124/124 files git-blob-sha1-exact (engine pins
+  sha256-verified), fixed audit 20/20 PASS 0 FAIL. k18cal
+  RECOVERY bracket PASS 01:34:31Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean; wall_s inflated by
+  the co-running 33069 r10 - node counts unaffected). Runner r7
+  maxpar 1 relaunched 01:34:37Z (956122 cold) + gate60 c3/c4
+  rerun launched 01:34:37Z (ad-hoc gate60-resume.sh at kit
+  root, same command shape as measure_one gate_pass with
+  cap=60M, skip-grep on gate-947460.txt). r7 bumps to maxpar 2
+  at the gate60 completion boundary. Published tally stays
+  20/62, 19 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.

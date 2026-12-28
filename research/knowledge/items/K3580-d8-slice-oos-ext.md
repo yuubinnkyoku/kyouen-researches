@@ -1,11 +1,11 @@
 ---
 id: K3580
-title: "D8-SLICE LAW OOS拡張 (v2): [R,3,3]族のW-LAW 窓W=c−(c≡σ?1:0)・[a,b,c,2,2]非等価c>=5則 flip k≢σ k<=c−2+終端2 at k=c−1・[a,4,3^j] a=6はk0のみ・[4,3^j]奇数j>=5はT=4(9−j反証)・[4,4,3^j] k0'統一・[3^j]/[3^j,2^n2]/[3^j,1^r]構造継続・[a,b,3^j]修正([5,5]k0・a>=10 σ1 T=2)・[R,2,1]c=7σ1 T4・[a,a,a,3,1] W=a−3・[R,3,1]σ1 k2・[a,a,a,2,2] a−3/a−1則、OOS census s=25..28失敗尾 62→9→6→0点 (v2.2で消滅)、回帰179,364点 bad 0"
+title: "D8-SLICE LAW OOS拡張 (v2): [R,3,3]族のW-LAW 窓W=c−(c≡σ?1:0)・[a,b,c,2,2]非等価c>=5則 flip k≢σ k<=c−2+終端2 at k=c−1・[a,4,3^j] a=6はk0のみ・[4,3^j]奇数j>=5はT=4(9−j反証)・[4,4,3^j] k0'統一・[3^j]/[3^j,2^n2]/[3^j,1^r]構造継続・[a,b,3^j]修正([5,5]k0・a>=10 σ1 T=2)・[R,2,1]c=7σ1 T4・[a,a,a,3,1] W=a−3・[R,3,1]σ1 k2・[a,a,a,2,2] a−3/a−1則、OOS census s=25..30 (273,068 engine直接点) bad=0、回帰179,364点 bad 0"
 kind: theorem
 status: machine-verified
 topics: [grundy, residual-games]
 aliases:
-  - "D8-SLICE OOS-EXT (2026-12-28 0001z fast lane): K3579のD8-SLICE LAW (claims_d8.js, envelope s<=24)への16編集 (E1..E16, build_v2.jsが厳密置換で再現)。主結果: (1) W-LAW: 族[R,3,3] (R>=4, nR>=3) のcensus窓は W = c − (c≡σ (mod 2) ? 1 : 0), c=min(R), 偏差 k≢σ k<=W 値2, quirk [4^4,3,3]@22 W1/[5,4,4,4,3,3]@23 W2, 完全census s=18..30 256族 k<=14 v2bad=0, v1のTq式はc<=6特殊形, 前セッションの外挿『窓=a-1』は反証済み ([6,4,4,3,3]@20 窓3); (2) [a,b,c,2,2] 非等価 c>=5: flip at k≢σ k<=c−2, 2 at k=c−1 if (c−1)≢σ, 非等価census全89族 s=24..34 k<=10 bad=0, c=5,6は旧則一致; (3) [a,4,3^j] a=6 は全j>=3でk0のみ (k3 clean はj=4 quirkでなくa=6一般形), a=5..12 j=3..8 48族 bad=0; (4) [4,3^j] 奇数j: T=4 (j>=5, 9−jはj=7,9,11で反証), j=3のみT=6; (5) [4,4,3^j] k0'=(σ=0?3:2)→2 全j>=3 (probe j=3..13); (6) [3^j] j>=9, [3^j,2^n2] j>=6/n2>=4, [3^j,1^r] r=1..4 の構造継続則 (census点でprobe検証); (7) [a,b,3^j]: [5,5]はk0則, a>=10 σ1 T=2 (旧3+σ反証), [10,5,3^3]@24 T=4 quirk; (8) [R,2,1] c=7 σ1 T=4, [a,a,a,3,1] W=a−3, [R,3,1] R>=4 σ1 k2→2, [a,a,a,2,2] flip k≢σ k<=a−3 + 2 at k=a−1 (a=5..10)。検証: v2≡v1 を公開envelope 179,364一意点でbad=0 (回帰), OOS census s=25(k<=16)/26(k<=16)/27(k<=12)/28(k<=12) 計151,040 engine直接点で v1 62 bad → v2 9 bad。残失敗尾9点/7族 ([5,5,5,3,3,1^4]@25 k2, [6,6,6,6,2,1]@27 k4, [8,7,7,3,2]@27 k6, [8,8,7,3,1]@27 k4, [9,7,7,3,1]@27 k4, [5^5,2,1]@28 k1,k3, [7,6,6,6,2,1]@28 k3, [9,8,8,2,1]@28 k5) は記録された劣化として明示。データ品質: probe_all3.out行ずれ ([10,6,3^7]孤児行, census域s=sum(X)フィルタで検出), [m,3,3]窓『飽和』W=13/14はKMAX=14打ち切りアーティファクト (真はW=m−5, m=16..28 k<=22 bad=0), claims_d8.js mu===3セクションの[3^j,2^n2]表はデッドコード (実測確認), ブロック末return後への挿入は位置デッドコード。v2.1 (0030z addendum): E17/E18 [a,b,c,3,t] 非等価 (t∈{1,2}) は値2 at k≢σ k<=c+t−3 (t=1: c−2, t=2: c−1)、旧σ分割は反証 (probe c=7..12 s=24..38 k<=12 215族2,580点で法則と完全一致、回帰179,364点 diffs=0、OOS census s=27 36,120点で bad 4→1、残失敗尾6点/5族)、E12 [a,a,a,3,1] W=a−3 はa=10..16で拡張確認、E14 [a,a,a,2,2] はa=11..16で拡張確認、[a,3,t]/[a,b,3,t] 323族と [a,4,3,t]/[a,b,4,3,t] 281族は s<=38 k<=12 で bad=0。v2.2 (0100z addendum): E19 [R,2,1] R長>=3 (等価・非等価共通) は flip at k≢σ k<=min(R)−2 + 値2 at k=min(R)−2 (旧R3 σ分割+c=7 quirkと旧R4 σ分割を統一・反証、R5/R6は新規、probe R3 c=5..10/R4/[a^5,2,1]/[a^6,2,1] 303族 k<=12 完全一致、R>=7は外挿)、E20 [R,3^j,1^4] σ=1 k0ゲートにR長>=3追加 ([5,5,5,3,3,1^4]@25・[5^5,3,3,1^4]@35でk0→2)、回帰179,364点 diffs=0、プローブ916族10,992点 bad=0、OOS census s=25..28 151,040 engine直接点 bad=0 (v1 62→v2 9→v2.1 6→v2.2 0、残失敗尾消滅)。11x11 UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is the chain owner's exclusive right"
+  - "D8-SLICE OOS-EXT (2026-12-28 0001z fast lane): K3579のD8-SLICE LAW (claims_d8.js, envelope s<=24)への16編集 (E1..E16, build_v2.jsが厳密置換で再現)。主結果: (1) W-LAW: 族[R,3,3] (R>=4, nR>=3) のcensus窓は W = c − (c≡σ (mod 2) ? 1 : 0), c=min(R), 偏差 k≢σ k<=W 値2, quirk [4^4,3,3]@22 W1/[5,4,4,4,3,3]@23 W2, 完全census s=18..30 256族 k<=14 v2bad=0, v1のTq式はc<=6特殊形, 前セッションの外挿『窓=a-1』は反証済み ([6,4,4,3,3]@20 窓3); (2) [a,b,c,2,2] 非等価 c>=5: flip at k≢σ k<=c−2, 2 at k=c−1 if (c−1)≢σ, 非等価census全89族 s=24..34 k<=10 bad=0, c=5,6は旧則一致; (3) [a,4,3^j] a=6 は全j>=3でk0のみ (k3 clean はj=4 quirkでなくa=6一般形), a=5..12 j=3..8 48族 bad=0; (4) [4,3^j] 奇数j: T=4 (j>=5, 9−jはj=7,9,11で反証), j=3のみT=6; (5) [4,4,3^j] k0'=(σ=0?3:2)→2 全j>=3 (probe j=3..13); (6) [3^j] j>=9, [3^j,2^n2] j>=6/n2>=4, [3^j,1^r] r=1..4 の構造継続則 (census点でprobe検証); (7) [a,b,3^j]: [5,5]はk0則, a>=10 σ1 T=2 (旧3+σ反証), [10,5,3^3]@24 T=4 quirk; (8) [R,2,1] c=7 σ1 T=4, [a,a,a,3,1] W=a−3, [R,3,1] R>=4 σ1 k2→2, [a,a,a,2,2] flip k≢σ k<=a−3 + 2 at k=a−1 (a=5..10)。検証: v2≡v1 を公開envelope 179,364一意点でbad=0 (回帰), OOS census s=25(k<=16)/26(k<=16)/27(k<=12)/28(k<=12) 計151,040 engine直接点で v1 62 bad → v2 9 bad。残失敗尾9点/7族 ([5,5,5,3,3,1^4]@25 k2, [6,6,6,6,2,1]@27 k4, [8,7,7,3,2]@27 k6, [8,8,7,3,1]@27 k4, [9,7,7,3,1]@27 k4, [5^5,2,1]@28 k1,k3, [7,6,6,6,2,1]@28 k3, [9,8,8,2,1]@28 k5) は記録された劣化として明示。データ品質: probe_all3.out行ずれ ([10,6,3^7]孤児行, census域s=sum(X)フィルタで検出), [m,3,3]窓『飽和』W=13/14はKMAX=14打ち切りアーティファクト (真はW=m−5, m=16..28 k<=22 bad=0), claims_d8.js mu===3セクションの[3^j,2^n2]表はデッドコード (実測確認), ブロック末return後への挿入は位置デッドコード。v2.1 (0030z addendum): E17/E18 [a,b,c,3,t] 非等価 (t∈{1,2}) は値2 at k≢σ k<=c+t−3 (t=1: c−2, t=2: c−1)、旧σ分割は反証 (probe c=7..12 s=24..38 k<=12 215族2,580点で法則と完全一致、回帰179,364点 diffs=0、OOS census s=27 36,120点で bad 4→1、残失敗尾6点/5族)、E12 [a,a,a,3,1] W=a−3 はa=10..16で拡張確認、E14 [a,a,a,2,2] はa=11..16で拡張確認、[a,3,t]/[a,b,3,t] 323族と [a,4,3,t]/[a,b,4,3,t] 281族は s<=38 k<=12 で bad=0。v2.2 (0100z addendum): E19 [R,2,1] R長>=3 (等価・非等価共通) は flip at k≢σ k<=min(R)−2 + 値2 at k=min(R)−2 (旧R3 σ分割+c=7 quirkと旧R4 σ分割を統一・反証、R5/R6は新規、probe R3 c=5..10/R4/[a^5,2,1]/[a^6,2,1] 303族 k<=12 完全一致、R>=7は外挿)、E20 [R,3^j,1^4] σ=1 k0ゲートにR長>=3追加 ([5,5,5,3,3,1^4]@25・[5^5,3,3,1^4]@35でk0→2)、回帰179,364点 diffs=0、プローブ916族10,992点 bad=0、OOS census s=25..28 151,040 engine直接点 bad=0 (v1 62→v2 9→v2.1 6→v2.2 0、残失敗尾消滅)。v2.3/v2.4 (0130-0150z addendum): E21 [R,3,1] R長>=4 は値2 at k≢σ k<=min(R)−2 (旧R4 σ分割を反証、probe R4 s=26..34+R5 94族 k<=12 完全一致、E17と同じ統一形)、E22 [3^j,2,1] 奇数j>=9 は k1→2 (probe j=6..11、偶数jはclean)、W-LAW検証域はc<=10に拡大 (min(R)∈{9,10} 7族)、[R,3,2] R4/R5もE18則で確認、OOS前線 s=29 (54,780点)・s=30 (67,248点) をengine直接で完走し s=25..30 計273,068点 bad=0 (s=29はchunked実行・v2.4≡v2.3全点照合、s=30は12chunk完走)。技術: 単一プロセスcensusはs=29でOOM、check_chunk.jsで500族チャンク分割。位置デッドコード再発生 ([R,3^j,2,1]セクションのj-table、直接関数テストで検出しlive表へ差替)。11x11 UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is the chain owner's exclusive right"
 relations:
   - "[K3579] 拡張対象のD8-SLICE LAW本体 (v1, envelope s<=24)"
   - "[K3573] D7-SLICE LAW (claims_d7.js, verify_d8.jsの依存)"
@@ -13,7 +13,7 @@ relations:
   - "[K3575] D7-slice OOS拡張の手法的前例 (構造継続プローブ)"
 artifacts:
   - path: research/experiments/d8-slice-oos-ext-0001z-20261228/
-    what: "claims_d8_v2.js (拡張法則), build_v2.js (E1..E16再現スクリプト), regress_v2.js (v1≡v2 envelope照合), check_d8_v2.js, probe_j2/probe_r22/probe_a43/probe_n1j2.js (根拠プローブ), output/ (回帰・OOS census v1/v2・全プローブ出力), report.md, MANIFEST-sha256; v2.1: claims_d8_v21.js (E17/E18), build_v21.js, regress_v21.js, check_d8_v21.js, check_v21_probe.js, probe_r31b/r31c/r31d.js, output/probe-r31b.txt, probe-r31c.txt, oos-s27-v21.txt; v2.2: claims_d8_v22.js (E19/E20), build_v22.js, regress_v22.js, check_d8_v22.js, check_v22_probe.js, probe_p4/p4d/p4e.js, output/probe-p4.txt, probe-p4d.txt, probe-p4e.txt, oos-census-v22.txt"
+    what: "claims_d8_v2.js (拡張法則), build_v2.js (E1..E16再現スクリプト), regress_v2.js (v1≡v2 envelope照合), check_d8_v2.js, probe_j2/probe_r22/probe_a43/probe_n1j2.js (根拠プローブ), output/ (回帰・OOS census v1/v2・全プローブ出力), report.md, MANIFEST-sha256; v2.1: claims_d8_v21.js (E17/E18), build_v21.js, regress_v21.js, check_d8_v21.js, check_v21_probe.js, probe_r31b/r31c/r31d.js, output/probe-r31b.txt, probe-r31c.txt, oos-s27-v21.txt; v2.2: claims_d8_v22.js (E19/E20), build_v22.js, regress_v22.js, check_d8_v22.js, check_v22_probe.js, probe_p4/p4d/p4e.js, output/probe-p4.txt, probe-p4d.txt, probe-p4e.txt, oos-census-v22.txt; v2.3/v2.4: claims_d8_v23.js/v24.js, build/regress/check_v23/v24, check_v24_probe.js, check_chunk.js, probe_r41/r42/wlaw2/j21.js, output/probe-r41/r42/wlaw2/j21.txt, oos-s29-v23.txt, oos-s30-v24.txt"
 ---
 # D8-SLICE LAW OOS拡張 (v2)
 
@@ -125,3 +125,34 @@ E20: [R,3^j,1^4] σ=1 の k0→2 ゲートに R 長 >=3 を追加。
 - プローブ再照合: 916 族 10,992 点 bad=0。
 - **OOS census s=25..28 (151,040 engine 直接点): bad=0**。
   v1 62 → v2 9 → v2.1 6 → v2.2 0。残失敗尾は消滅。
+
+## v2.3 + v2.4 アドエンダム (2026-12-28 0130-0150z): OOS 前線 s=29,30
+
+E21 (v2.3): [R,3,1] R 長 >=4 (等価・非等価共通):
+
+  値 2 at k ≢ σ, k <= min(R)−2、それ以外 base
+
+- 旧 R4 則 (σ=0: k<=3、σ=1: k2 のみ) を反証。E17 (R3 非等価 W=c−2)
+  と同じ統一形。検証: R4 s=26..34 (91 族) + [a^5,3,1] (3 族) k<=12
+  engine 完全一致。s=29 の [7,6,6,6,3,1]@29 k4 を吸收。
+
+E22 (v2.4): [3^j,2,1] 奇数 j>=9 は k1→2 (s=3j+3、n2=1)。
+j=9/11 で実測、偶数 j は clean (probe j=6..11)。位置デッドコードの
+再発生を直接関数テストで検出し live 表へ差替 (E2 と同じ教訓)。
+
+W-LAW 検証域拡大: min(R)∈{9,10} (s=33..36、7 族) で
+W=c−(c≡σ?1:0) 完全一致。[R,3,2] R4/R5 (4 族) も E18 則で確認。
+
+検証:
+- 回帰: v2.3≡v2.2、v2.4≡v2.3、envelope 179,364 点 diffs=0。
+- s=29: v2.3 engine 直接 54,780 点 bad=0 (chunked)。
+  v2.4≡v2.3 を s=29 全点で照合 diffs=0。
+- s=30: v2.4 engine 直接 67,248 点 bad=0 (12 chunk 完走)。
+- s=25..28: v2.4 で再取得 bad=0 (151,040 点)。
+- **OOS census s=25..30 計 273,068 engine 直接点で v2.4 bad=0**。
+
+技術メモ:
+- s=29 全 census は単一プロセスで OOM (43s・4GB)。check_chunk.js に
+  よる 500 族チャンク分割で完走。チャンク和 = p(s)*KMAX で検証。
+- [R,3^j,2,1] セクションの R.length===0 j-table は純粋 [3^j,2,1] に
+  対して到達不能 (手前の [3^j,2^n2,1] live 表が横取り)。

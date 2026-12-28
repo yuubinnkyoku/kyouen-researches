@@ -5,3 +5,76 @@
   1,825,665 / ttOverwrites 66,792 clean). Kit sed 34839 ->
   34849, inverse roundtrip 6/6 byte-exact, engine pins
   unchanged. 0/62 done.
+- 00:51:48Z 962312 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,247,656 4/4 result=2; third A/B
+  pair-identical 8,560,363 / ttHits 4,473,107 / ttOv 4,366,118
+  clean result=2 - gate/third verdict concordant; legal
+  108=108 PASS). Dual {34848, 34849} priority 3. **CROSS-KIT
+  NODE-EXACT reproduction of the 34848 kit published raws**
+  (gate 7,247,656 4/4, third 8,560,363, ttHits 4,473,107, ttOv
+  4,366,118) - same-engine cross-kit record. 1/62 done,
+  1 LOSS(2), WIN 0.
+- 00:53:34Z 887174 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,764,747 4/4 result=2; third A/B
+  pair-identical 10,478,769 / ttHits 5,228,176 / ttOv
+  6,284,467 clean result=2 - gate/third verdict concordant;
+  legal 108=108 PASS). Dual {30541, 34849} priority 2.
+  **CROSS-KIT NODE-EXACT reproduction of the 30541 kit
+  published raws** (gate 8,764,747 4/4, third 10,478,769,
+  ttHits 5,228,176, ttOv 6,284,467) - same-engine cross-kit
+  record. 2/62 done, 2 LOSS(2), WIN 0; 962222 + 957066 in
+  flight (runner r1, dual keys priority 45/70 - all four duals
+  measured in the first two waves).
+- 00:58:11Z 962222 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,728,110 4/4 result=2; third A/B
+  pair-identical 6,764,373 / ttHits 3,566,817 clean result=2 -
+  gate/third verdict concordant; legal 108=108 PASS). Dual
+  {34812, 34849} priority 45. **CROSS-KIT NODE-EXACT
+  reproduction of the 34812 kit published raws** (gate
+  5,728,110 4/4, third 6,764,373, ttHits 3,566,817) -
+  same-engine cross-kit record. 3/62 done, 3 LOSS(2), WIN 0.
+- 01:00:52Z 957066 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,499,330 4/4 result=2; third A/B
+  pair-identical 7,648,409 / ttHits 4,032,681 clean result=2 -
+  gate/third verdict concordant; legal 92=92 PASS). Dual
+  {34138, 34849} priority 70, cold (first measurement - the
+  34138 kit's 10 published done keys do not include it).
+  4/62 done, 4 LOSS(2), WIN 0; **all four dual keys measured in
+  the first two waves** (887174/962312/962222 cross-kit
+  node-exact + 957066 cold); 839880 + 772850 in flight
+  (runner r1).
+- 01:03:44Z 839880 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,003,866 4/4 result=2; third A/B
+  pair-identical 5,880,976 / ttHits 3,106,771 clean result=2;
+  legal 104=104 PASS). 5/62 done, 5 LOSS(2), WIN 0.
+- 01:10:14Z 772850 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,232,906 4/4 result=2; third A/B
+  pair-identical 9,804,230 / ttHits 5,076,650 clean result=2;
+  legal 113=113 PASS). 6/62 done, 6 LOSS(2), WIN 0.
+- 01:10:58Z 682861 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,540,418 4/4 result=2; third A/B
+  pair-identical 7,755,740 / ttHits 4,039,246 clean result=2;
+  legal 110=110 PASS). 7/62 done, 7 LOSS(2), WIN 0; 564776 +
+  494896 in flight (runner r1); fixed audit 7/7 PASS 0 FAIL.
+- 01:19Z ENV RESET (sandbox recreation): local work tree lost; runner r1
+  (pid 15680) and its two in-flight workers (564776 launched 01:10:14Z,
+  494896 launched 01:10:58Z) died mid-measurement. No done-key data lost
+  (7/62 all published through ck3 09028083). Recovery: re-bridge 56/56
+  git-blob-exact from main, engine pins sha256-verified (jsreplay
+  845856175d..., third_impl 08ea958ff59c..., k18.csv ece228430fce...),
+  scripts/input + scripts/output symlinks restored, k18cal RECOVERY
+  bracket PASS 01:23:05Z (gate pp1/pp2 node-exact 2,794,769 result=2
+  both passes; third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean), fixed audit 7/7 PASS 0 FAIL. 564776 + 494896 requeued cold;
+  runner r2 relaunch after the recovery commit. 11x11 UNKNOWN.
+- 01:34:03Z 494896 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,882,014 4/4 result=2; third A/B
+  pair-identical 10,499,064 / ttHits 5,419,768 clean result=2;
+  legal 98=98 PASS; cold re-measure after env reset). 8/62 done,
+  8 LOSS(2), WIN 0.
+- 01:35:38Z 564776 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,193,284 4/4 result=2; third A/B
+  pair-identical 12,445,624 / ttHits 6,205,965 clean result=2;
+  legal 113=113 PASS; cold re-measure after env reset). 9/62 done,
+  9 LOSS(2), WIN 0; 946936 + 930771 in flight (runner r2);
+  fixed audit 9/9 PASS 0 FAIL.
