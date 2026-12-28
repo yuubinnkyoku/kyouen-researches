@@ -439,3 +439,14 @@
   maxpar 2 relaunched 13:58:56Z (918700 + 721592 cold, legal
   114=114 / 100=100 PASS). Published tally stays 38/62, 38
   LOSS(2), WIN 0.
+- 14:12Z ck28 (r14, 1315z lane): keys 40/62 - +918700 and
+  +721592, both LOSS(2) @15M standard clean (cold re-measure
+  of the r13-death in-flight keys; 918700: gate pp1-pp4
+  node-exact 5,561,406 4/4 result=2, third A/B pair-identical
+  6,466,321 clean result=2, legal 114=114; 721592: gate
+  pp1-pp4 node-exact 3,203,338 4/4 result=2, third A/B
+  pair-identical 3,656,077 clean result=2, legal 100=100;
+  gate/third verdict concordant on both). 40 LOSS(2), WIN 0;
+  fixed audit 40/40 PASS 0 FAIL (audit-ck28-1315z.log).
+  Runner r14 continues: 48091 (launched 14:05:36Z) + 728309
+  (launched 14:11:52Z), STOP_AT_WIN active.
