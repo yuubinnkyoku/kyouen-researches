@@ -27,3 +27,16 @@
   clean). Bridge 29/29 git-blob-exact, fixed audit 2/2 PASS
   0 FAIL. Published tally stays 2/62, 2 LOSS(2), WIN 0;
   962220 + 957064 cold next (runner r2).
+- 01:53:36Z 957064 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,940,136 4/4 result=2; third A/B
+  pair-identical 8,237,060 / ttHits 4,290,291 clean result=2;
+  legal 106=106 PASS; cold, dual {34138, 34848} p69 partner
+  34138 done 10 keys no crossing). 3/62 done, 3 LOSS(2), WIN 0.
+- 02:06:13Z 858215 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,388,567 4/4 result=2; third A/B
+  pair-identical 8,733,251 / ttHits 4,498,417 clean result=2;
+  legal 106=106 PASS; cold first measurement). 4/62 done,
+  4 LOSS(2), WIN 0; 962220 third INDET at cap 15M ->
+  A30/B30 escalation @30M in flight (prior LOSS(2) in the 34812
+  kit raws, cold re-measure); 799360 in flight (runner r2);
+  fixed audit 4/4 PASS 0 FAIL.
