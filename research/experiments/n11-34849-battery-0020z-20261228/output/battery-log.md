@@ -142,3 +142,10 @@
   gate/third verdict concordant; legal 104=104 PASS; cold first
   measurement). 16/62 done, 16 LOSS(2), WIN 0; fixed audit
   16/16 PASS 0 FAIL. 962310 + 961692 in flight (runner r4).
+- 06:29:33Z 962310 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,063,736 4/4 result=2, third A/B
+  pair-identical 7,234,145 / ttHits 3,774,612 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold
+  first measurement). 17/62 done, 17 LOSS(2), WIN 0; fixed
+  audit 17/17 PASS 0 FAIL. 961692 + 948673 in flight (runner
+  r4).
