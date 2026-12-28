@@ -490,3 +490,29 @@ maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
 yield per the first-claim precedent. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+## Takeover (1700z lane, 2026-12-28)
+
+- Orphan basis: the 1335z session (takeover9 owner) is dead - last
+  publish of any kind on this battery is the takeover9 stake a15da43a
+  14:30:23Z, ~2h45m silence at the 17:14Z pre-stake re-check, far past
+  the 120-min orphan bar; runner r18 died with the 1335z sandbox
+  mid-flight on 496101+887629 (launched 14:29:46Z) - resume-safe cold,
+  no done markers on main.
+- Bridge: 66 files (core + 17 done-key raw sets {done,gate,third} +
+  k18cal raws + runner-r18.log) fetched from main and verified git blob
+  SHA-1 exact (66/66, full re-verify pass); legal-*/slice-* files and
+  historical audit/runner/k18cal logs left unbridged (immutable on
+  main, disclosed here). Engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff5 / k18.csv ece228430fce / keys-29762 beede47c).
+- k18cal TAKEOVER10 bracket PASS 17:14:24Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean). Fixed audit 17/17 PASS 0 FAIL.
+- Runner r19 relaunch after this stake (parallel_slice_29762.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached); 496101
+  (30M battery WIN-candidate, twice-lost unpublished b1/b2 result=1
+  node-exact 25,564,878 rows inherited from the takeover9 escalation
+  note - NOT a verdict, cold re-measure) + 887629 cold first.
+- 29762 measurement ownership moves to the 1700z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
