@@ -421,3 +421,10 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 19:04Z ownership re-claim (1750z lane): the session survived the
+  20th-wave reset; the lane re-claims 34070 measurement ownership
+  for one final per-key recovery play (685231 cold re-measure, the
+  completed-but-unpublished key, + ck13 publication). Ownership
+  returns to RELEASED (per the 18:52Z note) if this session dies
+  before the next publish; a foreign publish triggers yield as
+  usual.
