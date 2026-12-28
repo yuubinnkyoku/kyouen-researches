@@ -1,0 +1,7 @@
+# far-OOS s=35..37, chunked fresh-process (single-process OOMs at s>=35, ~1GB container limit).
+# gen: node gen_chunks.js S 3000 chunks_S   (s=35 used 1500/chunk, 10 chunks)
+# run: node --max-old-space-size=1400 oos_chunk_worker.js chunks_S/cNNN.json  (summed per chunk)
+s=35 tot=14883 bad=0   (10 chunks x 1500, --max-old-space-size=1024)
+s=36 tot=17977 bad=0   (6 chunks x 3000, --max-old-space-size=1400)
+s=37 tot=21637 bad=0   (8 chunks x 3000, --max-old-space-size=1400)
+total far-OOS: 54497 families, bad=0

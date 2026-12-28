@@ -1,0 +1,6 @@
+# Independent Python xcheck (raw mex recursion, no empty-fiber shortcut; law ported from statement)
+# run in 3 parts (timeout-bounded): 10..20, 21..26, 27..30
+XCHECK s=10..20 tot=2617 bad=0
+XCHECK s=21..26 tot=9018 bad=0
+XCHECK s=27..30 tot=16897 bad=0
+combined: s=10..30 tot=28532 bad=0
