@@ -262,3 +262,14 @@
   11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 22:18Z ck36 (2050z lane, r10): +948714 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 5,672,829 4/4, third A/B pair-identical
+  6,709,544 clean, legal 113=113) + 961698 LOSS(2) @15M standard
+  clean (gate pp1-pp4 node-exact 6,552,580 4/4, third A/B
+  pair-identical 7,785,972 clean, legal 106=106) -> 19/62, 19
+  LOSS(2), WIN 0; fixed audit 19/19 PASS 0 FAIL
+  (audit-ck36-2050z.log). Both were the r9 wave-loss keys,
+  cold re-measured. 845247 + 426836 cold launched (r10 maxpar 2).
+  11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
