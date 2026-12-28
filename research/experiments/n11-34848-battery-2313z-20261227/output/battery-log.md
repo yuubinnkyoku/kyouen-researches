@@ -166,3 +166,12 @@
   gate/third verdict concordant; legal 107=107 PASS; cold first
   measurement). 12/62 done, 12 LOSS(2), WIN 0; fixed audit 12/12 PASS
   0 FAIL. 962177 in flight (runner r7).
+- 18:09Z TAKEOVER6 (1750z lane): the 1315z lane is dead (last publish
+  ck31 890d8cce 14:44:40Z, ~3h25m silent at the 17:52Z pre-stake
+  re-check; no 34848 recovery publish since). Kit rebuilt from main:
+  102/102 files git-blob-sha1-exact, engine pins sha256-verified,
+  fixed audit 12/12 PASS 0 FAIL. k18cal TAKEOVER6 bracket PASS
+  18:09:00Z (gate 2,794,769 node-exact, third 3,206,199/1,825,665/
+  66,792 clean). In-flight 962177 resume-safe cold. Runner r8 maxpar 1
+  relaunched 18:09:18Z (962177 cold). Published tally stays 12/62,
+  12 LOSS(2), WIN 0.

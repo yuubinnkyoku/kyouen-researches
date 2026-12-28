@@ -256,3 +256,30 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   on this battery triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover6 (1750z lane) - 2026-12-28
+
+- The 1315z lane is dead (last publish on this battery 34848 ck31
+  890d8cce 14:44:40Z, ~3h25m silent at the 17:52Z pre-stake re-check;
+  no 34848 recovery publish since). Kit rebuilt from main: 102/102
+  files git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins sha256-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / keys-34848 acd72b43). Fixed audit 12/12
+  PASS 0 FAIL on the bridged state (root-level copy invocation,
+  script copied to kit root, run, removed; script unmodified;
+  audit-takeover6-1750z.log).
+- k18cal TAKEOVER6 bracket PASS 18:09:00Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; bracket stdout captured with a K18CAL
+  grep filter - node UNDICI warning boilerplate omitted at capture,
+  raw evidence rows in raw-k18cal-gate.txt / raw-k18cal-third.txt).
+- Runner r8 relaunch after this stake (parallel_slice_34848.sh,
+  maxpar 1, STOP_AT_WIN, budget 100000s, setsid detached; 962177 cold
+  re-measured first, the r7 in-flight key lost unpublished when the
+  1315z lane died - resume-safe cold). This host also runs 34070 r12
+  maxpar 2 - 3 node processes on 2 cores, within the ~4-parallel lane
+  guideline.
+- 34848 measurement ownership moves to the 1750z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
