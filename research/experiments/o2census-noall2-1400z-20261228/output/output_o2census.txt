@@ -1,0 +1,23 @@
+z=0 row census: 43424 cells (s<=20, d<=16)
+O={2} occurrences: 0 ; O={0,1,2} occurrences: 0
+even-R cells with ALL children == 2: 0 (each would be an O={2} iff O nonempty)
+  R even: {0,2}      x486
+  R even: {0}        x8937
+  R even: {1,2}      x461
+  R even: {1}        x11820
+  R even: {}         x8
+  R odd: {0,1}      x480
+  R odd: {0}        x9610
+  R odd: {1}        x11614
+  R odd: {}         x8
+
+z=1 row option-set census (s<=14, d<=12):
+  R even: {0,2,3}    x76
+  R even: {0,2}      x67
+  R even: {0}        x1135
+  R even: {1,2,3}    x57
+  R even: {1,2}      x73
+  R even: {1}        x1640
+  R odd: {0,1}      x141
+  R odd: {0}        x1287
+  R odd: {1}        x1620
