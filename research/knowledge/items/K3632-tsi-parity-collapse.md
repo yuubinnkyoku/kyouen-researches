@@ -64,3 +64,6 @@ Prove Lemma Z (H(R,X,1) XOR H(R-1,X,0) in {0,2}); a full TSI proof
 upgrades the parity layer of all 90 shape-law instances to
 theorem-grade. The mod-3 variant was refuted; the joint TSI+Z
 induction is the route.
+## UPDATE (1030z lane, 2026-12-28): gap closed by K3633
+
+Lemma Z is PROVEN (K3633, kit research/experiments/lemmaz-proof-1030z-20261228/): the joint distribution is the JD 4-pair THEOREM (h_t, f_t) in {(0,0),(1,1),(2,0),(0,2)}, with h_t = f_t (mod 2) in every pair. TSI is therefore a THEOREM (z = 2 closes by the four JD pairs; z >= 3 by the chain above; bases R = 2, 3 hand-checked), and the diagonal parity collapse plus the par/parp layer of all 90 shape-law instances (K3627-K3631) are theorem-grade. Also proven in K3633: C-parity H(R,X,z) = H(R-1,X,z-1) (mod 2), E0/E1 level parity, in-domain boundedness H <= 2 (all z). Remaining from NEXT: the cross-D meta-table (S5..S10).
