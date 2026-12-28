@@ -104,7 +104,39 @@ verify_two_value.py (4): 偶数行は mod 4 クラス内でほぼ同一。
   misfire クラス (s−5) vs (s−1) は j=1 のみ、E/F クラス
   (s−7) vs (s−3) は j=2 のみ相違 — すべて予測どおり。
 
-## 9. エピステミック状態と次課題
+## 9. 偶数行の完全法則 (waterfall、K3721)
+
+verify_even_rows.py (s=9..17 in-sample、s=19,21 純ホールドアウト、
+計 1,008 セル BAD=0)。**s 奇数のとき偶数行 m ∈ [2, s+1] は
+2 つの mod 4 クラスに分かれ、各クラスの top 行 + waterfall 例外列
+で完全記述される**:
+
+- クラス: E/F クラス (m ≡ s+1 (mod 4)、top は m=s+1)、
+  misfire クラス (m ≡ s−1 (mod 4)、top は m=s−1)。
+- **top 行のパターン** (§2 の右部法則と同一):
+  E/F top: j ≤ s で奇数 j ECHO((s−1)−2⌊(j−1)/2⌋, 0)、
+  偶数 j FIT((s−1)−2⌊(j−1)/2⌋, 0)、j > s で PURE (j_max=s)。
+  misfire top: j ≤ s−1 で奇数 j PURE(1)、
+  偶数 j ECHO((s−1)−2⌊(j+1)/2⌋, 0)、j > s−1 で PURE (j_max=s−1)。
+- **waterfall**: 行 m は top 行と等しいが、例外列
+  Exc(m) = {(s−3−m)/2, (s−3−m)/2−2, ...} ∩ [1,∞) のみ相違
+  (ペア (m, m+4) の相違列はちょうど j*=(s−3−m)/2、s=9..17 全検証)。
+- **例外列の値は m 非依存**: ECHO(s−1−j+[j 奇], 0)
+  (E/F クラスは偶数 j で h=s−1−j、misfire クラスは奇数 j で
+  h=s−j)。
+
+これで **T_s (s 奇) の全行が経験法則として完結**: odd m ≤ s は
+collapse により証明済み A_{s+1} oracle 行と同一 (§4-§5)、
+偶数 m ≤ s+1 は本節の waterfall 法則、m ≥ s+2 は FIT 行 (§2)。
+
+**auxiliary への含意**: auxiliary (Q LOSS ⇒ A 子 WIN) の A 子は
+ちょうど T_{s'}(e, j, z) (e 偶数 ≤ s'−1) の偶数行であり、その法則が
+確定したため、auxiliary は oracle 行 (証明済み K3717) と偶数行法則
+のパターン照合に帰着する。残る問題は、偶数行法則自身の証明が
+子において even-s T_{s'+1} の左部行 (未法則化) を必要とすること
+(相互帰納の構造)。
+
+## 10. エピステミック状態と次課題
 
 - 右部法則・二分法・collapse・吸収補題・auxiliary: **経験的・
   検証済み** (有限域)。全称主張はしない。
