@@ -486,3 +486,22 @@
 - 50/62 done, 50 LOSS(2), WIN 0; runner r14 relaunching on
   810161 + 614211 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
   setsid detached).
+
+## ck34 (0738z long-term lane, r14, 2026-12-28)
+
+- +614211 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 12,082,170 4/4 result=2; third A/B 14,423,388
+  pair-identical clean ttHits 7,412,120; legal 111=111).
+- Audit 51/51 PASS 0 FAIL (audit-ck34-0738z.log).
+- 51/62 done, 51 LOSS(2), WIN 0. Runner r14 continues (810161
+  15M pp phase in flight + next queue key), STOP_AT_WIN active.
+- Runner incident (disclosed, pre-ck34): the first relaunch
+  attempt after the takeover4 stake double-started the runner
+  tree (08:00Z, ~1 min of concurrent measure_one on 810161 +
+  614211) because the launcher's foreground check ran in the
+  pre-cd cwd and the log file appeared missing, masking the
+  first start (same class as the 1730z r8 incident). Both
+  trees killed, all partial gate/legal/third/slice files of
+  810161 + 614211 deleted, zero done markers touched, zero
+  published files affected. Clean single runner r14 verified
+  via /proc cmdline, relaunched 08:01:18Z.
