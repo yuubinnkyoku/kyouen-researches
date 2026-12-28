@@ -240,3 +240,13 @@
   stays 15/62, 15 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+- 21:37Z ck35 (2050z lane, r9): +962311 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,463,884 4/4, third A/B pair-identical
+  11,391,803 clean, legal 112=112) + 961503 LOSS(2) @15M standard
+  clean (gate pp1-pp4 node-exact 8,823,169 4/4, third A/B
+  pair-identical 10,536,668 clean, legal 107=107) -> 17/62, 17
+  LOSS(2), WIN 0; fixed audit 17/17 PASS 0 FAIL
+  (audit-ck35-2050z.log). 961698 + 948714 cold launched (r9
+  maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
