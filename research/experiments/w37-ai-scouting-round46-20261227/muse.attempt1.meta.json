@@ -1,0 +1,27 @@
+{
+  "tag": "muse.attempt1",
+  "model": "opencode/muse-ember-1.1-free#max",
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "82251559fea6db5fd6da7f96b608bff4590a6a17a66ec47bf06742e2c07be564",
+  "prompt_chars": 2763,
+  "command": "opencode run --standalone --auto -m \"opencode/muse-ember-1.1-free#max\" --format json <prompt via stdin>",
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round46-ai\\work",
+  "timeout_sec": 180,
+  "timed_out": false,
+  "exit_code": 1,
+  "started": "2026-12-28T12:00:30.9390004+09:00",
+  "ended": "2026-12-28T12:01:02.3743889+09:00",
+  "wall_sec": 31.44,
+  "stdout_bytes": 175,
+  "stderr_bytes": 0,
+  "raw_lines": 1,
+  "text_events": 0,
+  "errors": [
+    "Transport: EACCES: Unable to connect. Is the computer able to access the url?"
+  ],
+  "answer_file": "muse.attempt1.answer.md",
+  "answer_chars": 0,
+  "answer_words": 0,
+  "raw_stdout": "muse.attempt1.raw.stdout.jsonl",
+  "raw_stderr": "muse.attempt1.raw.stderr.txt"
+}

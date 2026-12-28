@@ -1,0 +1,166 @@
+{
+ "generated": "2026-12-28 12:38:01",
+ "pool_start": "2026-12-28 11:52:15",
+ "pool_end": "2026-12-28 12:28:34",
+ "solver_runs_with_result": 3,
+ "verified_runs": 3,
+ "verified_orbits": [
+  25,
+  46,
+  47
+ ],
+ "verified_by_k": {
+  "5": [
+   25,
+   46,
+   47
+  ]
+ },
+ "verified_count_by_k": {
+  "5": 3
+ },
+ "verified_weighted_subsets": 108,
+ "not_verified": [],
+ "sat_unexpected": [],
+ "proof_too_large": [],
+ "timed_out": [
+  {
+   "idx": 42,
+   "tag": null,
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 1802.18,
+   "solved_stage": null
+  },
+  {
+   "idx": 31,
+   "tag": null,
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 1802.65,
+   "solved_stage": null
+  },
+  {
+   "idx": 19,
+   "tag": null,
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 1802.83,
+   "solved_stage": null
+  },
+  {
+   "idx": 43,
+   "tag": null,
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 1803.0,
+   "solved_stage": null
+  },
+  {
+   "idx": 33,
+   "tag": null,
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 1803.12,
+   "solved_stage": null
+  },
+  {
+   "idx": 17,
+   "tag": null,
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 1082.12,
+   "solved_stage": null
+  }
+ ],
+ "stopped_no_result": [],
+ "results": [
+  {
+   "idx": 25,
+   "k": 5,
+   "mask": 91,
+   "pairs": "0,1,3,4,6",
+   "orbit_size": 36,
+   "tag": "cad195_r46",
+   "solver": "cadical195",
+   "status": "UNSAT_VERIFIED",
+   "solve_time": 430.87762451171875,
+   "conflicts": 1238209,
+   "decisions": 1521603,
+   "propagations": 67682156,
+   "restarts": 30681,
+   "raw_proof_bytes": 161489466,
+   "raw_proof_sha256": "5336e872b6910cc031ff190a4c98bea0956e4d527a8fde472d5600f02d600ecf",
+   "proof_lines_total": 2511122,
+   "proof_lines_additions": 1260740,
+   "xz_bytes": 43695728,
+   "xz_sha256": "38d224176c23dfe216ad2f08c18311c03ea75a23efb18f842b93ee8eed40de3b",
+   "xz_path": "proofs\\idx025_cad195_r46\\proof.drat.xz",
+   "raw_kept": false,
+   "proof_lock_wait": 0.0010037422180175781,
+   "drat_exit": 0,
+   "drat_status_line": "s VERIFIED",
+   "drat_time": 201.84032011032104,
+   "cnf_sha256": "3cd0a51eef74029f1a9ffa352f8e9f3862216a1b99850b57a4c912c2cae2585c",
+   "total_time": 749.0439205169678
+  },
+  {
+   "idx": 46,
+   "k": 5,
+   "mask": 333,
+   "pairs": "0,2,3,6,8",
+   "orbit_size": 36,
+   "tag": "cad195_r46",
+   "solver": "cadical195",
+   "status": "UNSAT_VERIFIED",
+   "solve_time": 1286.3491411209106,
+   "conflicts": 2413221,
+   "decisions": 3199356,
+   "propagations": 134820766,
+   "restarts": 91738,
+   "raw_proof_bytes": 296856620,
+   "raw_proof_sha256": "4e743937f0373bd39f83dd527e61e2fe44f1099b8dc1c3c114d3d99866df4675",
+   "proof_lines_total": 4786366,
+   "proof_lines_additions": 2408448,
+   "xz_bytes": 80798912,
+   "xz_sha256": "09eace532bae2c81a1ae17c866cc3cc1b80ea2a6936a4439072db3eeec105cd8",
+   "xz_path": "proofs\\idx046_cad195_r46\\proof.drat.xz",
+   "raw_kept": false,
+   "proof_lock_wait": 0.0010020732879638672,
+   "drat_exit": 0,
+   "drat_status_line": "s VERIFIED",
+   "drat_time": 401.48184990882874,
+   "cnf_sha256": "1e5363e42f96225e11e7f9cc8629f27d0a2ee42f258ea86f9191e21982cae230",
+   "total_time": 1869.6629331111908
+  },
+  {
+   "idx": 47,
+   "k": 5,
+   "mask": 334,
+   "pairs": "1,2,3,6,8",
+   "orbit_size": 36,
+   "tag": "cad195_r46",
+   "solver": "cadical195",
+   "status": "UNSAT_VERIFIED",
+   "solve_time": 843.1849095821381,
+   "conflicts": 1833809,
+   "decisions": 2433571,
+   "propagations": 103114872,
+   "restarts": 72419,
+   "raw_proof_bytes": 217742200,
+   "raw_proof_sha256": "c79c8508dccaee8e79106cfb3880e65de26349e45ffcc8a8e9fc79b1ef52bb9f",
+   "proof_lines_total": 3679134,
+   "proof_lines_additions": 1859655,
+   "xz_bytes": 59415944,
+   "xz_sha256": "1f01812cae6ec4105e094eb06730cdd56b48cf3c5d6b9a7ff860e3d35346c12c",
+   "xz_path": "proofs\\idx047_cad195_r46\\proof.drat.xz",
+   "raw_kept": false,
+   "proof_lock_wait": 0.0030448436737060547,
+   "drat_exit": 0,
+   "drat_status_line": "s VERIFIED",
+   "drat_time": 255.19764375686646,
+   "cnf_sha256": "26fb6fb0818f7d9224021cb5f0947684edfddc9c91679d8bb4d874be78895bc4",
+   "total_time": 1232.366985321045
+  }
+ ]
+}

@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3585
   note: "Pair subset reps/weights/census counts. K3594 adds E0=12 aggregate identity and idx57 no-new-block solver evidence; other known orbit totals remain census frequencies"
+- type: related
+  target: K3600
+  note: "Round46 follow-up: new external DRAT idx25,46,47→all k5 17/17 and external84/104 weight3302/3948=83.637%; CP-SAT remains102/104; final2 Round46 16runs UNKNOWN; fixed-MM split8/23 INFEASIBLE; idx57 whole proof retries timeout"
 artifacts:
 - path: research/experiments/w37-k5-proof-round45-20261227/REPORT.md
   role: source
