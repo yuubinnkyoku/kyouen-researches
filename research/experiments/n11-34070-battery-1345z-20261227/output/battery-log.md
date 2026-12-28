@@ -250,3 +250,17 @@
   INDET-at-30M (947460: gate60 c1+c2 LOSS(2) @60M
   node-exact 37,536,881 2/4, c3-c4 in flight), WIN 0; fixed
   audit 20/20 PASS 0 FAIL. 956122 in flight (runner r5).
+- 00:35Z TAKEOVER3 (0000z lane): the 2000z lane is dead (last
+  publish ck10 22:06:14Z, ~115 min silent; same 9th-wave env
+  reset basis as the 33069 takeover6). Kit rebuilt from main:
+  124/124 files git-blob-sha1-exact, engine pins
+  sha256-verified, fixed audit 20/20 PASS 0 FAIL. k18cal
+  TAKEOVER3 bracket PASS 00:33:10Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). In-flight 956122
+  resume-safe cold; the 947460 gate60 battery resumes at c3
+  (c1/c2 LOSS(2) @60M node-exact 37,536,881 2/4 already on
+  main, skip-grep). Runner r6 maxpar 1 relaunched after the
+  stake (33069 r9 maxpar 2 + gate60 = 4 node procs on 2 cores;
+  r6 bumps to maxpar 2 at the gate60 completion boundary).
+  Published tally stays 20/62, 19 LOSS(2) + 1 INDET-at-30M
+  (947460), WIN 0.
