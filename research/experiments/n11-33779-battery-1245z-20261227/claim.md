@@ -257,3 +257,21 @@ takeover5 addendum). Runner r11 (maxpar 2, STOP_AT_WIN, budget
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Recovery addendum (1245z claim, 0820z lane, r11 -> r12): the
+~08:19Z sandbox env reset (15th wave, the reset window that
+opened the 0820z session) killed runner r11 mid-flight ~3 min
+after its 08:16:27Z relaunch; in-flight 903630 + 954143
+resume-safe cold, no done markers published, published evidence
+intact (44/62 done, 44 LOSS(2), WIN 0). Kit re-bridged 244/244
+git-blob-exact; engine pins unchanged (jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce / keys-33779
+f094695d); k18cal RECOVERY7 bracket PASS 08:51:33Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean; wall_s 14-15
+solo-host); fixed audit 44/44 PASS 0 FAIL (kit-root copy
+invocation as disclosed in the takeover5 addendum). Runner r12
+(maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached)
+relaunched on 903630 + 954143 cold. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
