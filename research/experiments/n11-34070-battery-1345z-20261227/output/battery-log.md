@@ -396,3 +396,28 @@
   precedent); no done marker, resume-safe skip-grep frontier b2.
   b1 reproduces the 1215z session-record b1 INDET @30M (the
   published-row confirmation of that twice-lost record).
+- ~18:52Z ENV RESET (20th wave) recovery note (1750z lane): container
+  re-provisioning killed runner r12 mid-flight and wiped the kit-local
+  work tree; published state on main unaffected (22/62 done, 22
+  LOSS(2), WIN 0, ck11 + ck12 + the supp60 script addendum all
+  fetch-back byte-exact). Lost unpublished, resume-safe cold:
+  (a) 685231 KEY_DONE locally 18:46:52Z LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 5,853,153 4/4 result=2; third A/B
+  pair-identical 7,005,701 / ttHits 3,584,344 clean result=2; legal
+  106=106) - completed-but-unpublished, cold re-measure expected to
+  reproduce bit-exact per the 938947 precedent; (b) 6806 partial
+  (lost mid pp-phase); (c) 956122 b2 @30M INDET budget-exact nodes
+  30,000,000 observed locally before the reset (matching the 1215z
+  session-record b2) - lost unpublished, frontier stays b2 on main
+  (b1 published in ck12); b3 was in flight. Resume path for 956122:
+  bridge -> measure_one skip-grep completes b2-b4 + third A/B @30M
+  + A30/B30 -> supp60-956122-resume.sh (on main at kit root) for
+  the c1-c4 @60M + A60/B60 escalation. The 1750z session ends
+  without a re-bridge (no runway for a meaningful relaunch);
+  measurement ownership is RELEASED per this note - the next lane
+  may take over immediately (33069 recovery-note 257acfa0
+  precedent, no 120-min bar): re-bridge from main, k18cal RECOVERY
+  bracket, fixed audit 22/22 expected, runner relaunch. 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.

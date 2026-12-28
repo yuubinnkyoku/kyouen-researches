@@ -189,3 +189,20 @@
   gate/third verdict concordant; legal 98=98 PASS; cold first
   measurement). 14/62 done, 14 LOSS(2), WIN 0; fixed audit 14/14
   PASS 0 FAIL. 957742 in flight (runner r8).
+- ~18:52Z ENV RESET (20th wave) recovery note (1750z lane): container
+  re-provisioning killed runner r8 mid-flight and wiped the kit-local
+  work tree; published state on main unaffected (14/62 done, 14
+  LOSS(2), WIN 0, ck32 + ck33 all fetch-back byte-exact). Lost
+  unpublished, resume-safe cold: 957742 (pp1-pp2 @15M node-exact
+  9,362,191 result=2 observed locally before the reset; cold
+  re-measure expected to reproduce bit-exact per the 938947
+  precedent). Zero completed-but-unpublished keys. The 1750z session
+  ends without a re-bridge (no runway for a meaningful relaunch);
+  measurement ownership is RELEASED per this note - the next lane
+  may take over immediately (33069 recovery-note 257acfa0
+  precedent, no 120-min bar): re-bridge from main, k18cal RECOVERY
+  bracket, fixed audit 14/14 expected, runner relaunch (maxpar
+  guidance: 2 node procs if this is the host's only battery).
+  11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
