@@ -234,3 +234,14 @@
   no raws on main) resume-safe cold. Runner r6 maxpar 2 relaunched
   after the stake (961883 cold first). Published tally stays 24/62,
   24 LOSS(2), WIN 0.
+
+- 16:58Z ck16 (r6, 1630z lane): keys 26/62 - +961883 +961992 both
+  LOSS(2) @15M standard clean (961883: gate pp1-pp4 node-exact
+  4,856,991 4/4 result=2, third A/B pair-identical 5,635,361 /
+  ttHits 3,154,617 clean result=2 - gate/third verdict concordant;
+  legal 106=106 PASS; cold re-measure of the 1315z r5 in-flight key.
+  961992: gate pp1-pp4 node-exact 5,874,566 4/4 result=2, third A/B
+  pair-identical 6,914,935 / ttHits 3,703,429 clean result=2 -
+  gate/third verdict concordant; legal 100=100 PASS; cold first
+  measurement). 26 LOSS(2), WIN 0; fixed audit 26/26 PASS 0 FAIL
+  (audit-ck16-1658z.log). 962082 + 962170 in flight (runner r6).
