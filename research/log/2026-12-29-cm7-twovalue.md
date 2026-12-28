@@ -56,3 +56,19 @@ K3720 の偶数行近似縮退を完全法則化した (K3721):
 - auxiliary (吸収補題の帰納に必要) の A 子は T_{s'} 偶数行そのもの
   なので、auxiliary は証明済み oracle 行とのパターン照合に帰着。
   残るは相互帰納の相手側 (even-s T の左部行) の法則化。
+
+## auxiliary 法則レベル確立 (同セッション続き3、K3722)
+
+K3721 出版後、auxiliary を engine グリッドでなく法則レベルで
+確立した (verify_auxiliary.py):
+- K3717 (証明済み) × K3721 × s' 一様パターン代数で auxiliary を
+  導出。formula-vs-formula 77,844 セル、formula-vs-engine 計
+  155,588 セル、すべて BAD=0。
+- j=0 基底は両側証明済み法則のみ (K3716×K3717) で閉じる
+  (2,106 セル)。
+- 帰納骨格の窓 claims は ρ≥1 で 77,194 点全成立。
+- 残る gap は ρ=0 境界族 T_s(m,j,s−2j−1)=0 (j=0 は証明済み、
+  j≥1 は engine 825 テスト BAD=0) のみ。
+- これにより吸収補題 ⟹ 奇数行 collapse が K3721 条件付きで
+  定理化される見通し。K3722 (kind: theorem, status: conditional)
+  として出版。

@@ -1,0 +1,13 @@
+### (1) formula-vs-engine + auxiliary implication, j >= 1
+Q formula-vs-engine: 77844 cells BAD=0
+A formula-vs-engine: 77844 cells BAD=0
+auxiliary implication: 77844 cells BAD=0
+
+### (2) j=0 base: P0 (S-law) vs Q0 (A-law) on the window
+j=0 base: 2106 cells BAD=0
+
+### (3) induction window claims (symbolic; rho>=1 core vs rho=0 boundary)
+window claims (rho>=1 core): 77194 points BAD=0
+rho=0 boundary points: 650 (reduction N/A by construction; absorption verified there separately: 825 engine tests BAD=0)
+
+ALL PASS
