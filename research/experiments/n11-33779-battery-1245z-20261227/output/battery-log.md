@@ -295,3 +295,19 @@
   95=95. Non-dual key.
 - 35/62 done, 35 LOSS(2), WIN 0; runner r7 continues (927764 +
   945108 in flight), STOP_AT_WIN active.
+- ~02:44Z orphan takeover 4 (0220z lane): last battery publish ck19
+  6df3c390 00:22:37Z (35/62), ~120 min silence vs the ~120 min
+  orphan bar; runner r7 (relaunched 23:40:54Z, last KEY_DONE 892569
+  00:20:29Z) dead with the 2220z session sandbox (silent since the
+  ~00:57Z 10th-wave env reset window, no recovery publish),
+  in-flight 927764 + 945108 resume-safe cold (no done markers
+  published); published ground truth 35/62 done, 35 LOSS(2), WIN 0;
+  bridge 196/196 git-blob-exact (14 kit/doc files + 182 raw files);
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce); k18cal TAKEOVER4 bracket
+  PASS 02:39:56Z (gate pp1/pp2 node-exact 2,794,769 result=2 both
+  passes; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean);
+  fixed audit 35/35 PASS 0 FAIL; runner r8 relaunch next (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached); measurement
+  ownership moves to the 0220z sandbox lineage, foreign publish
+  triggers yield.

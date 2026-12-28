@@ -27,3 +27,37 @@
   clean). Bridge 29/29 git-blob-exact, fixed audit 2/2 PASS
   0 FAIL. Published tally stays 2/62, 2 LOSS(2), WIN 0;
   962220 + 957064 cold next (runner r2).
+- 01:53:36Z 957064 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,940,136 4/4 result=2; third A/B
+  pair-identical 8,237,060 / ttHits 4,290,291 clean result=2;
+  legal 106=106 PASS; cold, dual {34138, 34848} p69 partner
+  34138 done 10 keys no crossing). 3/62 done, 3 LOSS(2), WIN 0.
+- 02:06:13Z 858215 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,388,567 4/4 result=2; third A/B
+  pair-identical 8,733,251 / ttHits 4,498,417 clean result=2;
+  legal 106=106 PASS; cold first measurement). 4/62 done,
+  4 LOSS(2), WIN 0; 962220 third INDET at cap 15M ->
+  A30/B30 escalation @30M in flight (prior LOSS(2) in the 34812
+  kit raws, cold re-measure); 799360 in flight (runner r2);
+  fixed audit 4/4 PASS 0 FAIL.
+- 02:12:15Z 962220 KEY_DONE LOSS(2) @15M gate + 30M
+  third-escalation (THIRD_INDET_AT_CAP pattern, 218829/660015/
+  185861 precedent): gate pp1-pp4 node-exact 14,549,685 4/4
+  result=2 @15M; third A/B at cap INDET (runlimit:cap,
+  15,000,001 / ttOv 10,805,685); A30/B30 @30M pair-identical
+  17,119,685 / ttHits 8,507,993 / ttOv 12,925,381 clean
+  result=2 == gate result (audit-accepted escalation); legal
+  106=106 PASS. Prior LOSS(2) in the 34812 kit raws - verdict
+  concordant cross-kit record (this run resolved via 30M
+  escalation, so node counts are protocol-path-dependent, not
+  node-exact). 5/62 done, 5 LOSS(2), WIN 0; 799360 in flight
+  (runner r2); fixed audit 5/5 PASS 0 FAIL. Correction: the
+  previous ck2 commit message header mis-typed the battery id
+  as n11-34849; the ck2 files and paths were all n11-34848
+  (4cb73b01).
+- 02:17:06Z 799360 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,714,455 4/4 result=2; third A/B
+  pair-identical 6,743,251 / ttHits 3,537,581 clean result=2;
+  legal 107=107 PASS; cold first measurement). 6/62 done,
+  6 LOSS(2), WIN 0; 715551 + 604502 in flight (runner r2);
+  fixed audit 6/6 PASS 0 FAIL.

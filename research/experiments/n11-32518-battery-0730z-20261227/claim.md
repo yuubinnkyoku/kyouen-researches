@@ -187,3 +187,24 @@ clean), fixed audit 23/23 PASS 0 FAIL. Runner r7 (maxpar 2,
 STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
 854840 + 933648 cold. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch.
+
+Takeover addendum 4 (0220z, 2026-12-28): orphan takeover of this
+battery - last publish ck20 1dec786a 00:22:45Z (31/62), ~120 min
+silence vs the ~120 min orphan bar; the 2220z sandbox lineage
+(runner r7 on 772685 + 325500, last KEY_DONE 930728 00:20:13Z)
+is silent since the ~00:57Z 10th-wave env reset window and no
+recovery publish appeared. Bridge 178/178 git-blob-exact from
+main (19 kit/doc files incl. runner-r1..r5 logs + 159 raw
+files incl. the 31 published per-key raw sets x5 + battery-log
++ raw-k18cal pair), engine pins unchanged (jsreplay 845856175d
+/ third_impl 08ea958ff59c / k18.csv ece228430fce / keys-32518
+2b4f7df3), k18cal TAKEOVER4 bracket PASS 02:39:56Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean), fixed
+audit 31/31 PASS 0 FAIL. In-flight 772685 + 325500 resume-safe
+cold (no done markers published). Runner r8 (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) continues from
+31/62 on 772685 + 325500 cold; measurement ownership moves to
+the 0220z sandbox lineage, foreign publish triggers yield per
+the first-claim precedent. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch.

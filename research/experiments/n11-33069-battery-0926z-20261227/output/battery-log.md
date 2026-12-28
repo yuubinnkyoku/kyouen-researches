@@ -365,3 +365,11 @@
   budget-exact x4 reproduced - cross-reset same-engine
   determinism vs the r8 observation) + 942818 in flight
   (runner r10).
+- 01:54:14Z 942818 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,367,452 4/4 result=2, third A/B
+  pair-identical 9,872,242 / ttHits 5,126,704 / ttOv 5,677,939
+  clean result=2 - gate/third verdict concordant; legal 112=112
+  PASS). 36/62 done, 36 LOSS(2), WIN 0; fixed audit 36/36 PASS
+  0 FAIL. 940025 (30M battery: b1 LOSS(2) node-exact
+  19,773,366 @30M, b2-b4 in flight) + 943258 in flight
+  (runner r10).
