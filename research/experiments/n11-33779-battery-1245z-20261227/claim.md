@@ -275,3 +275,27 @@ invocation as disclosed in the takeover5 addendum). Runner r12
 relaunched on 903630 + 954143 cold. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Recovery addendum (1245z claim, 0820z lane, r12 -> r13): the
+~09:21Z sandbox env reset (16th wave) killed runner r12
+mid-flight. In-flight 954139 + 954144 resume-safe cold.
+Critical disclosure: 954144 completed as WIN(1) @15M standard
+clean at 09:20:10Z in the dead sandbox (gate pp1-pp4
+result=1, STOP_FIRST_WIN marker fired, launch loop stopped;
+same-second pre-marker launch 954140 was mid-flight at the
+reset), but the raw evidence files were lost UNPUBLISHED with
+the sandbox - no published evidence of that WIN exists, the
+observation is lane-local and non-evidentiary, and 954144 is
+re-measured cold by runner r13 to re-establish the result
+with published raw files. Kit re-bridged 265/265
+git-blob-exact; engine pins unchanged (jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce / keys-33779
+f094695d); k18cal RECOVERY8 bracket PASS 09:35:10Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed
+audit 48/48 PASS 0 FAIL (kit-root copy invocation as
+disclosed in the takeover5 addendum). Runner r13 (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
+954139 + 954144 cold. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.

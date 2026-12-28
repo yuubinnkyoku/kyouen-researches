@@ -459,3 +459,25 @@
 - 48/62 done, 48 LOSS(2), WIN 0; fixed audit 48/48 PASS 0 FAIL;
   runner r12 continues (954139 + 954144 in flight), STOP_AT_WIN
   active.
+- ~09:21Z ENV_RESET (16th wave): sandbox reset killed runner
+  r12 mid-flight. In-flight 954139 + 954144 partial,
+  resume-safe cold. Critical disclosure: 954144 had completed
+  as WIN(1) @15M standard clean at 09:20:10Z in the dead
+  sandbox (gate pp1-pp4 result=1, STOP_FIRST_WIN marker
+  written, launch loop stopped; 954140 launched same-second
+  pre-marker was mid-flight at the reset) - but its raw
+  evidence files were lost UNPUBLISHED with the sandbox; no
+  published evidence of the WIN exists, the observation is
+  lane-local only, and 954144 is re-measured cold to
+  re-establish the result with published evidence. Published
+  evidence intact (48/62).
+- 09:35:10Z RECOVERY (r12 -> r13, 0820z lane): kit re-bridged
+  265/265 git-blob-exact; engine pins unchanged; k18cal
+  RECOVERY8 bracket PASS (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes, wall_s 14 solo-host; third 3,206,199
+  / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit 48/48
+  PASS 0 FAIL; runner r13 relaunch (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid) on 954139 + 954144 cold.
+- 48/62 done, 48 LOSS(2), WIN 0 published; fixed audit 48/48
+  PASS 0 FAIL; runner r13 continues (954139 + 954144 in
+  flight), STOP_AT_WIN active.
