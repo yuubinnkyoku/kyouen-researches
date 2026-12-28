@@ -15,6 +15,9 @@ relations:
 - type: depends_on
   target: K3646
   note: 補題 BTT の主ケース (z+k ≥ 3, w ≥ 3) で DST を使用
+- type: extended-by
+  target: K3656
+  note: 定理 GM が最大トークン M ≥ 2 の全族に一般化し、備考の「大予想 d* = s−(2M−1)」を全称証明 (T3 は M = 3 インスタンス、BTT は M = 2 の suffix 則として包含)
 artifacts:
 - path: research/experiments/threes-chain-tightness-20261228/PROOF-T3.md
   role: proof
@@ -90,7 +93,6 @@ z ≥ 1 では C 対角線の値 2 のセル (スパイク) はちょうど 1 �
   d* = s−7、3,564 セルの有限プローブで 0 違反)。
 - **大予想**: 最大トークン M の族の C 対角線スパイクは
   d* = s−(2M−1) に位置し、prefix は 1⊕σ、suffix は σ。
-  M ≤ 3 は証明済み、M = 4 は観測。M = 4 の全称証明は次の課題
-  (証明構造は本項目と同一: z=1 層の A4 子が T3 に落ちる)。
+  (追記: K3656 定理 GM により全称証明済み。本備考は歴史的記録。)
 - 11×11 には関与しない。verdicts 不消費・WIN/LOSS 判定は
   chain-owner 専権・check.py / build.py 未実行 (PC 到達不可)。

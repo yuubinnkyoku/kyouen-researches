@@ -1,0 +1,25 @@
+MANIFEST-sha256 — research/experiments/grand-maxtoken-closedform-20261228/
+2026-12-28 高速レーン (1600z)。定理 GM — 最大トークン M の族の
+C 対角線閉形式 (スパイク位置 d* = s−(2M−1) の全称定理) の証明キット。
+
+326d1370b35bac67f42d0c8194d1751c818d7fcaf022ef2b06c9d38512fa323d  PROOF-GM.md
+c105fa1f5e47851ba03fdf30ef1dcf7f8b41e64bdd4c623d7078ebe3ac170763  verify_gm.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+45de94e747578fb525f272ac9452de8cb88c33710cbb2ea32c5a0859636d4b2d  output/output_verify_gm.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab・twos-chain・threes-chain
+キットと同一 pin)。
+
+内容:
+- PROOF-GM.md: 補題 GM-M (子構造と w* の子座標則) + 外側帰納 (M) ×
+  内側辞書式帰納 (組成) による定理 GM の完全証明
+  (スライス a_M ≥ 2・スライス a_M = 1・純族 (M^1)・例外伝播)、
+  系 1 (d* = s−(2M−1))・系 2 (TW/T3 の統合)・
+  系 3 (DST タイトネス証人としての (2^z,1^k) の本質性)。
+- verify_gm.py: M = 2..6 の組成グリッド 5,338 セル・系 1 (1,059)・
+  例外 2・TAMPER 4/4 検出。
+- output/output_verify_gm.txt: ALL LEMMAS VERIFIED (TOTAL BAD = 0)。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・WIN/LOSS 判定は
+chain-owner 専権・check.py/build.py 未実行 (PC 到達不可・scheduled task)。
