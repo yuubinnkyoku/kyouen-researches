@@ -1,0 +1,41 @@
+[15:23:32] MANAGER start round49 integrated enh2+r47new+r48deep6 hard_end=16:03:00 maxconc=9 base_tl=1700 retry_tl=600 cases=[(3, 4), (3, 6), (3, 8), (3, 10), (3, 12), (3, 14), (15, 7), (15, 9), (15, 13)]
+[15:23:32] START r49_idx3_MM4_s1_base_t1700 idx=3 MM=4 seed=1 kind=base tlim=1700 pid=35300 active=1
+[15:23:32] START r49_idx3_MM6_s1_base_t1700 idx=3 MM=6 seed=1 kind=base tlim=1700 pid=9148 active=2
+[15:23:32] START r49_idx3_MM8_s1_base_t1700 idx=3 MM=8 seed=1 kind=base tlim=1700 pid=11348 active=3
+[15:23:32] START r49_idx3_MM10_s1_base_t1700 idx=3 MM=10 seed=1 kind=base tlim=1700 pid=6960 active=4
+[15:23:32] START r49_idx3_MM12_s1_base_t1700 idx=3 MM=12 seed=1 kind=base tlim=1700 pid=32548 active=5
+[15:23:32] START r49_idx3_MM14_s1_base_t1700 idx=3 MM=14 seed=1 kind=base tlim=1700 pid=19512 active=6
+[15:23:32] START r49_idx15_MM7_s1_base_t1700 idx=15 MM=7 seed=1 kind=base tlim=1700 pid=20324 active=7
+[15:23:32] START r49_idx15_MM9_s1_base_t1700 idx=15 MM=9 seed=1 kind=base tlim=1700 pid=12488 active=8
+[15:23:32] START r49_idx15_MM13_s1_base_t1700 idx=15 MM=13 seed=1 kind=base tlim=1700 pid=23376 active=9
+[15:35:01] DONE r49_idx15_MM9_s1_base_t1700 kind=base status=INFEASIBLE dt=684.72 branches=247251 conflicts=25728 wall=688.6
+[15:35:01] *** CLOSED_INFEASIBLE r49_idx15_MM9_s1_base_t1700 idx=15 MM=9 seed=1 kind=base dt=684.719 branches=247251 conflicts=25728
+[15:46:50] DONE r49_idx15_MM13_s1_base_t1700 kind=base status=INFEASIBLE dt=1393.83 branches=782695 conflicts=47954 wall=1397.7
+[15:46:50] *** CLOSED_INFEASIBLE r49_idx15_MM13_s1_base_t1700 idx=15 MM=13 seed=1 kind=base dt=1393.829 branches=782695 conflicts=47954
+[15:50:22] DONE r49_idx3_MM4_s1_base_t1700 kind=base status=INFEASIBLE dt=1605.20 branches=1044050 conflicts=49612 wall=1609.6
+[15:50:22] *** CLOSED_INFEASIBLE r49_idx3_MM4_s1_base_t1700 idx=3 MM=4 seed=1 kind=base dt=1605.197 branches=1044050 conflicts=49612
+[15:51:56] DONE r49_idx3_MM6_s1_base_t1700 kind=base status=UNKNOWN dt=1700.12 branches=713306 conflicts=53611 wall=1704.4
+[15:51:56] DONE r49_idx3_MM8_s1_base_t1700 kind=base status=UNKNOWN dt=1700.16 branches=576006 conflicts=56452 wall=1704.4
+[15:51:57] DONE r49_idx3_MM10_s1_base_t1700 kind=base status=UNKNOWN dt=1700.14 branches=528203 conflicts=55985 wall=1704.4
+[15:51:57] DONE r49_idx3_MM12_s1_base_t1700 kind=base status=UNKNOWN dt=1700.14 branches=570838 conflicts=54640 wall=1704.3
+[15:51:57] DONE r49_idx3_MM14_s1_base_t1700 kind=base status=UNKNOWN dt=1700.17 branches=748009 conflicts=52098 wall=1704.3
+[15:51:57] DONE r49_idx15_MM7_s1_base_t1700 kind=base status=UNKNOWN dt=1700.15 branches=900753 conflicts=58758 wall=1704.3
+[15:51:57] START r49_idx3_MM6_s2_retry_t600 idx=3 MM=6 seed=2 kind=retry tlim=600 pid=11616 active=1
+[15:51:57] START r49_idx3_MM8_s2_retry_t600 idx=3 MM=8 seed=2 kind=retry tlim=600 pid=11444 active=2
+[15:51:57] START r49_idx3_MM10_s2_retry_t600 idx=3 MM=10 seed=2 kind=retry tlim=600 pid=20912 active=3
+[15:51:57] START r49_idx3_MM12_s2_retry_t600 idx=3 MM=12 seed=2 kind=retry tlim=600 pid=23084 active=4
+[15:51:57] START r49_idx3_MM14_s2_retry_t600 idx=3 MM=14 seed=2 kind=retry tlim=600 pid=31352 active=5
+[15:51:57] START r49_idx15_MM7_s2_retry_t600 idx=15 MM=7 seed=2 kind=retry tlim=600 pid=20440 active=6
+[16:02:14] DONE r49_idx3_MM6_s2_retry_t600 kind=retry status=UNKNOWN dt=600.21 branches=254244 conflicts=22711 wall=616.9
+[16:02:14] DONE r49_idx3_MM12_s2_retry_t600 kind=retry status=UNKNOWN dt=600.31 branches=207123 conflicts=22120 wall=616.8
+[16:02:14] SKIP retry idx=3 MM=6 seed=3 remaining=46s tl=26<240
+[16:02:14] SKIP retry idx=3 MM=12 seed=3 remaining=46s tl=26<240
+[16:02:14] DONE r49_idx3_MM14_s2_retry_t600 kind=retry status=UNKNOWN dt=600.37 branches=282581 conflicts=23937 wall=617.4
+[16:02:14] SKIP retry idx=3 MM=14 seed=3 remaining=45s tl=25<240
+[16:02:15] DONE r49_idx3_MM10_s2_retry_t600 kind=retry status=UNKNOWN dt=600.43 branches=258988 conflicts=20868 wall=618.0
+[16:02:15] SKIP retry idx=3 MM=10 seed=3 remaining=45s tl=25<240
+[16:02:15] DONE r49_idx3_MM8_s2_retry_t600 kind=retry status=UNKNOWN dt=600.30 branches=211371 conflicts=22960 wall=618.6
+[16:02:15] DONE r49_idx15_MM7_s2_retry_t600 kind=retry status=UNKNOWN dt=600.49 branches=239768 conflicts=23882 wall=618.5
+[16:02:15] SKIP retry idx=3 MM=8 seed=3 remaining=44s tl=24<240
+[16:02:15] SKIP retry idx=15 MM=7 seed=3 remaining=44s tl=24<240
+[16:02:15] MANAGER DONE results=15 base_left=0 retry_left=0

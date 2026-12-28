@@ -3,11 +3,11 @@
 開始時HEAD eaacd3f5f3（origin同一）。Round47でidx57 exact8 whole DRAT
 machine-certified、fixed-MM14/23 INF9UNKNOWN、r47new cuts検証済み未使用。
 Round48は残りidx3/15へCDCL direct proof、idx16/18 whole proof、fixed-MM残り9へ
-r47new実装CP-SAT、further aggregate identitiesを並行。新規 **K3612**
+r47new実装CP-SAT、further aggregate identitiesを並行。新規 **K3624**
 (computation/computed)、既存K3607 relation追加。直接closure/newcertはなし。
 Sound new identities r48deep6と実CP-SAT有効9run UNKNOWN、bounded negativesを記録。
 
-## 1. K3612(1): r48deep6 refined degree8 component identities
+## 1. K3624(1): r48deep6 refined degree8 component identities
 
 Worker mm-deep48（task-233）。O6A={(0,1),(2,5),(3,4)}各pair prについて
 U_pr=SA8中six E[pr] neutral lines上24点。EoBact_pr=EoB12lines中U_pr上weight2、
@@ -29,7 +29,7 @@ balances含む）、他new short identityなし。Own r48deep6 CP-SAT smoke1work
 closure寄与なし。Tracked `w37-mm-deep-round48-20261227`~84KB REPORT/summary/
 refined validation/scans/scripts。
 
-## 2. K3612(2): enh2+r47new actual CP-SAT valid9 runs allUNKNOWN900秒
+## 2. K3624(2): enh2+r47new actual CP-SAT valid9 runs allUNKNOWN900秒
 
 Worker mm-newcuts48（task-232）。Enhanced modelへE0A/E0B even halves、EoA/EoB
 even lifts、N1/N2 degree8 identities統合。Geometry再計算・tracked JSON一致、
@@ -62,7 +62,7 @@ INFEASIBLE4.148秒6431br/132cf JSON正常、manager2.pyでvalid9再実行。
 r48deep6 refined cutsは到着遅く本portfolio未統合・未使用。Tracked
 `w37-mm-newcuts-round48-20261227`~79KB REPORT/INCIDENT/summary/valid results9。
 
-## 3. K3612(3): Direct CDCL on final2 idx3/idx15→6/6 timeout2400秒
+## 3. K3624(3): Direct CDCL on final2 idx3/idx15→6/6 timeout2400秒
 
 Worker final2-proof48（task-230）。Tracked residual SHA cf599…＋12 pair units。
 idx3 mask5 pairs0,2 units lines11,34：361266B20724clauses SHA
@@ -76,7 +76,7 @@ idx110 VERIFIED0.365秒＋tiny controlsのみ。Direct CDCLもfinal2を2400秒�
 proof取得経路未達。External DRAT84/104不変。Tracked `w37-final2-proof-round48`~
 20KB REPORT/summary/formula manifest/sanity/logs。
 
-## 4. K3612(4): Idx16/18 whole proof CaDiCaL→3096秒external stop no-result
+## 4. K3624(4): Idx16/18 whole proof CaDiCaL→3096秒external stop no-result
 
 Worker noblock48（task-231）。Round47 manifestからformula byte-exact rebuild
 全6hash一致：idx16_both368884B20752clauses SHA`02a11cf0…fe24`、idx18_both
@@ -94,7 +94,7 @@ scripts。
 - AI round48：両model attempt1 14:03:56 HTTP429 free-limit、Muse reset~15:05:49、
   DeepSeek reset~15:13:21でtimebox外・retryせずzero answer・提案0件。raw/meta/
   zeros/README tracked `w37-ai-scouting-round48-20261227`。
-- K3607/K3612 validation error0警告0、K3612 computation/computed、artifact15件
+- K3607/K3624 validation error0警告0、K3624 computation/computed、artifact15件
   欠落0。**Round48は新規tracked proof本体なし**（direct/noblockとも結果なし）。
 - External DRAT84/104・weight3302/3948=83.637%、CP-SAT-reported102/104・weight
   3864/3948=97.872%、fixedMM14/23 INF・9UNKNOWN不変。Idx57 exact8 K3606のみ
@@ -105,5 +105,11 @@ scripts。
   ＋incidentの正直な記録。No new closure/new cert/new model。
 - 全worker停止・scratch/cache削除後commit/push。
 
-注（統合時）：新規Round48項目は当初K3609と仮採番したがorigin別レーンがK3606-def/K3607-def/K3608-def/K3609-def/K3610/K3611を追加済みでK3606–K3609が重複したため、本Round48新規項目を**K3612**へ再採番しown relation/logを更新。既存origin項目は不変。Own K3606–K3608は既に前回push済みのため保持し、重複をfinalで明示。
+注（統合時）：新規Round48項目は当初K3609と仮採番したがorigin別レーンがK3606-def/K3607-def/K3608-def/K3609-def/K3610/K3611を追加済みでK3606–K3609が重複したため、本Round48新規項目を**K3624**へ再採番しown relation/logを更新。既存origin項目は不変。Own K3606–K3608は既に前回push済みのため保持し、重複をfinalで明示。
 Final commit/push下記。
+
+
+追記（Round49開始時）：Round48 merge後にorigin別レーンがK3612-def2d5-law-v12.mdを追加しown K3612と重複したため、owner自身のRound48項目を**K3624**へ再採番しrelation/logを更新。Origin K3612-defは不変。
+
+追記（Round49統合時）：origin別レーンがK3606–K3623を追加しown K3613/K3614も重複したため、owner Round48項目を**K3624**へ再採番。既存origin項目は不変。
+

@@ -1,0 +1,69 @@
+{
+ "linecuts": {
+  "count": 36,
+  "masks": 37296,
+  "evaluations": 1342656,
+  "failures": 0
+ },
+ "agg_refined": {
+  "cases": 23,
+  "statuses": {
+   "OPTIMAL": 23
+  },
+  "max_t": 0.3314204
+ },
+ "agg_noref": {
+  "cases": 23,
+  "statuses": {
+   "OPTIMAL": 23
+  }
+ },
+ "targets_remaining9_feasible": [
+  [
+   3,
+   4,
+   "OPTIMAL"
+  ],
+  [
+   3,
+   6,
+   "OPTIMAL"
+  ],
+  [
+   3,
+   8,
+   "OPTIMAL"
+  ],
+  [
+   3,
+   10,
+   "OPTIMAL"
+  ],
+  [
+   3,
+   12,
+   "OPTIMAL"
+  ],
+  [
+   3,
+   14,
+   "OPTIMAL"
+  ],
+  [
+   15,
+   7,
+   "OPTIMAL"
+  ],
+  [
+   15,
+   9,
+   "OPTIMAL"
+  ],
+  [
+   15,
+   13,
+   "OPTIMAL"
+  ]
+ ],
+ "claims": "Bounded relaxation feasibility and redundant sound cuts only; no UNSAT/contradiction/closure claimed."
+}

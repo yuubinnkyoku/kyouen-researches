@@ -1,0 +1,19 @@
+START 2026-12-28 16:01:28 jobs=8 parallel=8 wallmax=0.0
+idx003_c195_s2 LAUNCH pid=23912 idx=3 solver=cadical195 proof=True tlim=3000 config={'seed': 2}
+idx003_c195_s3 LAUNCH pid=34884 idx=3 solver=cadical195 proof=True tlim=3000 config={'seed': 3}
+idx003_c195_s4 LAUNCH pid=33796 idx=3 solver=cadical195 proof=True tlim=3000 config={'seed': 4}
+idx015_c195_s2 LAUNCH pid=764 idx=15 solver=cadical195 proof=True tlim=3000 config={'seed': 2}
+idx015_c195_s3 LAUNCH pid=6240 idx=15 solver=cadical195 proof=True tlim=3000 config={'seed': 3}
+idx015_c195_s4 LAUNCH pid=4444 idx=15 solver=cadical195 proof=True tlim=3000 config={'seed': 4}
+idx003_maplechrono LAUNCH pid=14152 idx=3 solver=maplechrono proof=False tlim=3000 config={}
+idx015_maplechrono LAUNCH pid=26784 idx=15 solver=maplechrono proof=False tlim=3000 config={}
+idx003_c195_s2 TIMEOUT_SOLVE wall=3002.11s tlim=3000.0
+idx003_c195_s3 TIMEOUT_SOLVE wall=3002.23s tlim=3000.0
+idx003_c195_s4 TIMEOUT_SOLVE wall=3002.34s tlim=3000.0
+idx015_c195_s2 TIMEOUT_SOLVE wall=3002.45s tlim=3000.0
+idx015_c195_s3 TIMEOUT_SOLVE wall=3002.54s tlim=3000.0
+idx015_c195_s4 TIMEOUT_SOLVE wall=3002.62s tlim=3000.0
+idx003_maplechrono TIMEOUT_SOLVE wall=3002.69s tlim=3000.0
+idx015_maplechrono TIMEOUT_SOLVE wall=3002.68s tlim=3000.0
+END 2026-12-28 16:51:31 wall=3003.0s
+TIMEOUT_SOLVE: 8 -> ['idx003_c195_s2', 'idx003_c195_s3', 'idx003_c195_s4', 'idx003_maplechrono', 'idx015_c195_s2', 'idx015_c195_s3', 'idx015_c195_s4', 'idx015_maplechrono']

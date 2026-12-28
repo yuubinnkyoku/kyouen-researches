@@ -1,0 +1,45 @@
+{
+ "cadical195": {
+  "sat": false,
+  "proof_lines": 3,
+  "raw": "-2 0\n1 0\n0",
+  "drat_rc": 0,
+  "status": [
+   "s VERIFIED"
+  ],
+  "tail": [
+   "s VERIFIED",
+   "",
+   "c verification time: 0.596 seconds"
+  ]
+ },
+ "idx110": {
+  "cnf_sha256": "55715cfa7b13e3c6a25ecb811ae11dafe0c4648639eb8d9f5ab40d90546397e9",
+  "cnf_match": true,
+  "candidates": [
+   "research\\experiments\\w37-pair-verify-round43-20261227\\proofs\\idx110\\proof.drat.xz"
+  ],
+  "proof_xz": "research\\experiments\\w37-pair-verify-round43-20261227\\proofs\\idx110\\proof.drat.xz",
+  "proof_raw_sha256": "1836e6759834fa595cbd5b084ae31205ee6762efa06caea319d69e2481203753",
+  "raw_bytes": 467166,
+  "drat_rc": 0,
+  "status": [
+   "s VERIFIED"
+  ],
+  "tail": [
+   "s VERIFIED",
+   "",
+   "c verification time: 0.580 seconds"
+  ],
+  "timed_out": false
+ },
+ "maplechrono": {
+  "sat": false,
+  "stats": {
+   "conflicts": 2,
+   "decisions": 2,
+   "propagations": 1,
+   "restarts": 1
+  }
+ }
+}

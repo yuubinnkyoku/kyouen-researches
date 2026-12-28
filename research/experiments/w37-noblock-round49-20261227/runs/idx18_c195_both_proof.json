@@ -1,0 +1,28 @@
+{
+ "label": "idx18_c195_both_proof",
+ "idx": 18,
+ "solver": "cadical195",
+ "cnf": "idx18_both.cnf",
+ "proof": true,
+ "tlim": 3900.0,
+ "config": "",
+ "watchdog": "external OS process supervisor (no in-process timer)",
+ "status": "RUNNING",
+ "pid": 34312,
+ "started": "2026-12-28T15:43:03+0900",
+ "cnf_sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560",
+ "drat_exe": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round49\\tools\\drat-trim.exe",
+ "drat_exe_sha256": "bf4e86c712525fd3433ef8b004b3acf33f78500cb68099967e9bdd11614d67ab",
+ "pin": {
+  "pid": 34312,
+  "cpu": 10,
+  "priority": "high",
+  "priority_ok": true,
+  "affinity_ok": true,
+  "error": 0
+ },
+ "solve_started_unix": 1798440183.7849412,
+ "solve_started_local": "2026-12-28T15:43:03+0900",
+ "n_clauses_loaded": 20752,
+ "stage": "solving"
+}

@@ -1,0 +1,11 @@
+[2026-12-28T15:42:58+0900] SPAWNED worker pid=5700 label=idx18_c300_both_proof tlim=3900.0 cpu=14
+[2026-12-28T15:43:04+0900] OBSERVED solve_started=2026-12-28T15:43:03+0900 deadline=2026-12-28T16:48:03+0900 hard_stop_after=2026-12-28T16:48:08+0900
+[2026-12-28T15:43:04+0900] STAGE None -> 'solving' status='RUNNING' now_wall_since_spawn=6.16
+[2026-12-28T15:53:30+0900] SUPERVISOR_ERROR PermissionError(13, 'アクセスが拒否されました。')
+Traceback (most recent call last):
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\noblock-round49\supervisor.py", line 193, in main
+    atomic_json(sup_json, rec)
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\noblock-round49\supervisor.py", line 21, in atomic_json
+    os.replace(tmp, path)
+PermissionError: [WinError 5] アクセスが拒否されました。: 'C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round49\\runs\\idx18_c300_both_proof.supervisor.json.tmp' -> 'C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round49\\runs\\idx18_c300_both_proof.supervisor.json'
+

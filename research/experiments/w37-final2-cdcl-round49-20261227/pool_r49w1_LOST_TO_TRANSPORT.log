@@ -1,0 +1,9 @@
+START 2026-12-28 15:23:41 jobs=8 parallel=8 wallmax=3960.0
+idx003_c195_s2 LAUNCH pid=28212 idx=3 solver=cadical195 proof=True tlim=3300 config={'seed': 2}
+idx003_c195_s3 LAUNCH pid=31720 idx=3 solver=cadical195 proof=True tlim=3300 config={'seed': 3}
+idx003_c195_s4 LAUNCH pid=31148 idx=3 solver=cadical195 proof=True tlim=3300 config={'seed': 4}
+idx015_c195_s2 LAUNCH pid=35080 idx=15 solver=cadical195 proof=True tlim=3300 config={'seed': 2}
+idx015_c195_s3 LAUNCH pid=12560 idx=15 solver=cadical195 proof=True tlim=3300 config={'seed': 3}
+idx015_c195_s4 LAUNCH pid=29892 idx=15 solver=cadical195 proof=True tlim=3300 config={'seed': 4}
+idx003_maplechrono LAUNCH pid=5996 idx=3 solver=maplechrono proof=False tlim=3300 config={}
+idx015_maplechrono LAUNCH pid=33316 idx=15 solver=maplechrono proof=False tlim=3300 config={}

@@ -1,5 +1,5 @@
 ---
-id: K3612
+id: K3624
 title: "Round48進展と限界：**r48deep6 refined degree-8 component identities**（O6A/O6B各pair prごと24点式の和、6本）を導出し全37,296 census masks×6=223,776評価zero failures。Pure aggregate relaxationはr47new下でも全23 fixed-MM値feasibleで各caseのhardnessは局所integrality。**enh2+r47new実CP-SATは残り9 fixed-MM caseをvalid run 9/9すべてUNKNOWN@900秒**（旧23 runsはserialization AttributeError crashで除外）。Idx3/idx15 direct CDCL CaDiCaL195/300各3=6 workersは2400秒全timeout proofなし、external DRAT84/104不変。Idx16/18 whole no-new-block CaDiCaL4 workersは3096秒external stop no-result（Python Timer GILでtlim不発）、totals未確定。AI両model quota429 zero。Idx57 exact8 machine-certified K3606は不変"
 kind: computation
 status: computed
@@ -19,6 +19,9 @@ relations:
 - type: related
   target: K3608
   note: "External DRAT stays84/104 weight3302/3948=83.637%, CP-SAT-reported102/104 weight3864/3948=97.872% unchanged; bounded negatives only plus new sound refined identities"
+- type: related
+  target: K3625
+  note: "Round49 integrates r48deep6 into actual enh2+r47new CP-SAT and closes3 more fixed-MM→17/23 INF6UNKNOWN; adds36 line-level cuts validated1342656 zero failures not yet integrated. Direct/noblock bounded no result. See K3625"
 artifacts:
 - path: research/experiments/w37-mm-deep-round48-20261227/REPORT.md
   role: source

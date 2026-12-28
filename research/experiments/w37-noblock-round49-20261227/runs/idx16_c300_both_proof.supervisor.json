@@ -1,0 +1,21 @@
+{
+ "label": "idx16_c300_both_proof",
+ "idx": 16,
+ "solver": "cadical300",
+ "cnf": "idx16_both.cnf",
+ "tlim_s": 3900.0,
+ "grace_s": 5.0,
+ "cpu_target": 12,
+ "supervisor_pid": 34756,
+ "supervisor_started_unix": 1798440178.1931,
+ "supervisor_started_local": "2026-12-28T15:42:58+0900",
+ "status": "SUPERVISOR_ERROR",
+ "watchdog_kind": "independent OS process; ctypes/taskkill; no solver GIL",
+ "worker_pid": 33380,
+ "worker_spawned_unix": 1798440178.2645392,
+ "last_observed_stage": null,
+ "last_observed_status": null,
+ "last_observed_solver_wall_s": null,
+ "error": "PermissionError(13, '\u30a2\u30af\u30bb\u30b9\u304c\u62d2\u5426\u3055\u308c\u307e\u3057\u305f\u3002')",
+ "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round49\\supervisor.py\", line 193, in main\n    atomic_json(sup_json, rec)\n  File \"C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round49\\supervisor.py\", line 21, in atomic_json\n    os.replace(tmp, path)\nPermissionError: [WinError 5] \u30a2\u30af\u30bb\u30b9\u304c\u62d2\u5426\u3055\u308c\u307e\u3057\u305f\u3002: 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round49\\\\runs\\\\idx16_c300_both_proof.supervisor.json.tmp' -> 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round49\\\\runs\\\\idx16_c300_both_proof.supervisor.json'\n"
+}

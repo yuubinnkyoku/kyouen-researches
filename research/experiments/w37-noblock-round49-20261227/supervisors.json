@@ -1,0 +1,46 @@
+{
+ "idx16_c195_both_proof": {
+  "supervisor_pid": 20368,
+  "launch_time_unix": 1798440176.0627334,
+  "launch_time_local": "2026-12-28T15:42:56+0900",
+  "label": "idx16_c195_both_proof",
+  "idx": 16,
+  "solver": "cadical195",
+  "cnf": "idx16_both.cnf",
+  "tlim": 3900.0,
+  "cpu": 8
+ },
+ "idx18_c195_both_proof": {
+  "supervisor_pid": 37080,
+  "launch_time_unix": 1798440176.083878,
+  "launch_time_local": "2026-12-28T15:42:56+0900",
+  "label": "idx18_c195_both_proof",
+  "idx": 18,
+  "solver": "cadical195",
+  "cnf": "idx18_both.cnf",
+  "tlim": 3900.0,
+  "cpu": 10
+ },
+ "idx16_c300_both_proof": {
+  "supervisor_pid": 34756,
+  "launch_time_unix": 1798440176.1386018,
+  "launch_time_local": "2026-12-28T15:42:56+0900",
+  "label": "idx16_c300_both_proof",
+  "idx": 16,
+  "solver": "cadical300",
+  "cnf": "idx16_both.cnf",
+  "tlim": 3900.0,
+  "cpu": 12
+ },
+ "idx18_c300_both_proof": {
+  "supervisor_pid": 30676,
+  "launch_time_unix": 1798440176.1573863,
+  "launch_time_local": "2026-12-28T15:42:56+0900",
+  "label": "idx18_c300_both_proof",
+  "idx": 18,
+  "solver": "cadical300",
+  "cnf": "idx18_both.cnf",
+  "tlim": 3900.0,
+  "cpu": 14
+ }
+}

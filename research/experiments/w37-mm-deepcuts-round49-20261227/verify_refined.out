@@ -1,0 +1,32 @@
+refined_cut A pr=(0, 1) rhs_values=[40, 42, 44] lhs_min=40 lhs_max=44
+refined_cut A pr=(2, 5) rhs_values=[40, 42, 44] lhs_min=40 lhs_max=44
+refined_cut A pr=(3, 4) rhs_values=[40, 42, 44] lhs_min=40 lhs_max=44
+refined_cut B pr=(6, 9) rhs_values=[40, 42, 44] lhs_min=40 lhs_max=44
+refined_cut B pr=(7, 8) rhs_values=[40, 42, 44] lhs_min=40 lhs_max=44
+refined_cut B pr=(10, 11) rhs_values=[40, 42, 44] lhs_min=40 lhs_max=44
+dist E0A {2: 684, 4: 9288, 6: 17352, 8: 9288, 10: 684}
+dist E0B {2: 684, 4: 9288, 6: 17352, 8: 9288, 10: 684}
+dist EoA {4: 288, 6: 1440, 8: 3600, 10: 9288, 12: 6984, 14: 9864, 16: 4032, 18: 1296, 20: 504}
+dist EoB {4: 288, 6: 1440, 8: 3600, 10: 9288, 12: 6984, 14: 9864, 16: 4032, 18: 1296, 20: 504}
+dist zA {6: 288, 7: 864, 8: 1188, 9: 1872, 10: 3528, 11: 4248, 12: 4824, 13: 5184, 14: 5616, 15: 4608, 16: 2484, 17: 1656, 18: 720, 19: 144, 20: 72}
+dist zB {6: 288, 7: 864, 8: 1188, 9: 1872, 10: 3528, 11: 4248, 12: 4824, 13: 5184, 14: 5616, 15: 4608, 16: 2484, 17: 1656, 18: 720, 19: 144, 20: 72}
+census masks=37296 elapsed=27.62s
+refined_evaluations_total=223776 refined_cut_names=6
+identity_failures_total=0 identity_failures={}
+fixed known P=(0, 1) cuts=enh2+r47new+r48deep6 status=OPTIMAL 0.06s branches=0 conflicts=0
+fixed known P=(1, 2) cuts=enh2+r47new+r48deep6 status=OPTIMAL 0.01s branches=0 conflicts=0
+fixed known P=(0, 6) cuts=enh2+r47new+r48deep6 status=OPTIMAL 0.06s branches=0 conflicts=0
+fixed known P=(1, 2, 6) cuts=enh2+r47new+r48deep6 status=OPTIMAL 0.01s branches=0 conflicts=0
+fixed known P=(0, 1, 7, 8) cuts=enh2+r47new+r48deep6 status=OPTIMAL 0.02s branches=0 conflicts=0
+fixed known P=(0, 1) cuts=enh2 status=OPTIMAL 0.02s
+fixed known P=(1, 2) cuts=enh2 status=OPTIMAL 0.02s
+fixed known P=(0, 6) cuts=enh2 status=OPTIMAL 0.02s
+fixed known P=(1, 2, 6) cuts=enh2 status=OPTIMAL 0.01s
+fixed known P=(0, 1, 7, 8) cuts=enh2 status=OPTIMAL 0.01s
+control P=[0, 1, 2, 3, 4] cuts=enh2 workers=2 seed=1 status=INFEASIBLE time=0.275s branches=588 conflicts=0
+control P=[0, 1, 2, 3, 4] cuts=enh2+r47new workers=2 seed=1 status=INFEASIBLE time=0.566s branches=588 conflicts=0
+control P=[0, 1, 2, 3, 4] cuts=enh2+r47new+r48deep6 workers=2 seed=1 status=INFEASIBLE time=0.709s branches=588 conflicts=0
+fingerprint idx=3 MM=0 cuts=enh2+r47new+r48deep6 status=INFEASIBLE time=5.446s branches=5427 conflicts=153 prior_enh2=5419/131
+fingerprint idx=15 MM=1 cuts=enh2+r47new+r48deep6 status=INFEASIBLE time=6.079s branches=6432 conflicts=194 prior_enh2=7525/182
+fingerprint idx=3 MM=18 cuts=enh2+r47new+r48deep6 status=INFEASIBLE time=27.996s branches=13196 conflicts=747 prior_enh2=13342/709
+OVERALL=PASS elapsed=72.8s

@@ -1,0 +1,189 @@
+{
+ "tag": "r49b",
+ "started": "2026-12-28 16:01:28",
+ "wall": 3003.033320903778,
+ "jobs": [
+  {
+   "name": "idx003_c195_s2",
+   "idx": 3,
+   "tag": "r49_c195s2",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 2
+   },
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx003_c195_s3",
+   "idx": 3,
+   "tag": "r49_c195s3",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 3
+   },
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx003_c195_s4",
+   "idx": 3,
+   "tag": "r49_c195s4",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 4
+   },
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx015_c195_s2",
+   "idx": 15,
+   "tag": "r49_c195s2",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 2
+   },
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx015_c195_s3",
+   "idx": 15,
+   "tag": "r49_c195s3",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 3
+   },
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx015_c195_s4",
+   "idx": 15,
+   "tag": "r49_c195s4",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 4
+   },
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx003_maplechrono",
+   "idx": 3,
+   "tag": "r49_maplechrono",
+   "solver": "maplechrono",
+   "proof": false,
+   "config": {},
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  },
+  {
+   "name": "idx015_maplechrono",
+   "idx": 15,
+   "tag": "r49_maplechrono",
+   "solver": "maplechrono",
+   "proof": false,
+   "config": {},
+   "tlim": 3000,
+   "max_raw_mb": 1200,
+   "verify_timeout": 14400
+  }
+ ],
+ "results": [
+  {
+   "idx": 3,
+   "tag": "r49_c195s2",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.1088602542877,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 3,
+   "tag": "r49_c195s3",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.2267405986786,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 3,
+   "tag": "r49_c195s4",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.338287115097,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r49_c195s2",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.448041677475,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r49_c195s3",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.5424206256866,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r49_c195s4",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.6230714321136,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 3,
+   "tag": "r49_maplechrono",
+   "solver": "maplechrono",
+   "proof": false,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.6937561035156,
+   "tlim": 3000.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r49_maplechrono",
+   "solver": "maplechrono",
+   "proof": false,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3002.6797325611115,
+   "tlim": 3000.0,
+   "solved_stage": false
+  }
+ ]
+}
