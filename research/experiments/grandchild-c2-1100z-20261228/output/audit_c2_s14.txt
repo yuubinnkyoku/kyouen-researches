@@ -1,0 +1,10 @@
+audit_c2 S_MAX=14 Z_MAX=11 D_MAX=15
+  BND: 91260 cells checked, violations 0 []
+  DCfwd (deviation => C=u): 3727 checked, BAD 0 []
+  DCback (C=u => deviation): BAD 0 []
+  C2 (C=2 => stable): BAD 0 []
+  CB (C=p => stable): BAD 0 []
+  F1 (child-U downward): 4141 checked, BAD 0 []
+  L-NSA (no S/T mix at deviations): 4154 deviation cells, BAD 0 []
+  NT0 (z=0 instance): BAD 0 []
+  E0E1 (s even => anchor never 2): BAD 0 []
