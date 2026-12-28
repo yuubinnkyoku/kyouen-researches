@@ -1,0 +1,16 @@
+== X1: rerun of published prove_slices5.py (verbatim) ==
+closure A7: cells=210985 BAD=0
+closure S6: cells=210980 BAD=0
+step algebra A7 (k>=5, both parities, z-cases 0..6 + tail): cells=16 BAD=0
+step algebra S6 (m=7 all z; m>=8 both parities x z-cases): cells=16 BAD=0
+cross-engine: cells=1978 BAD=0
+far spots: cells=92 BAD=0
+ALL PASS
+X1 OK (ALL PASS reproduced)
+== X2: independent grids (raw engine vs claims) ==
+X2 A7 grid (k<=40, z<=60): cells=2485 BAD=0
+X2 S6 grid (m<=40, z<=60): cells=2425 BAD=0
+X2 far spots (rows 5..40, z in {31,47,83,127,199}): cells=140 BAD=0
+X2 R=0 base cells: cells=11 BAD=0
+X2 total: cells=5061 BAD=0
+XCHECK ALL PASS
