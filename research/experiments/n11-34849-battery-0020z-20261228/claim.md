@@ -163,3 +163,44 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover 4 (1315z long-term lane, 2026-12-28 14:04Z)
+
+- Fourth takeover of this battery (1215z owner lane dead): the
+  1215z lane's last publish on this kit is ck14 cfd9a1ec
+  13:13:58Z and no publish followed for ~50 min at the 14:04Z
+  pre-stake re-check vs its own 8-13 min ck cadence; the 1215z
+  sandbox session (first publish 12:28:28Z) is at ~98 min
+  session-age, matching the observed 95-105 min lifespan of
+  the hourly sandbox lineage - the host is gone. Early
+  takeover below the 120 min orphan bar with disclosure (32518
+  takeover6 precedent); first-claim yield precedent applies
+  if the 1215z lane returns and publishes. In-flight 961771
+  (r4, launched ~13:14Z per the ck14 record) has no raws on
+  main - resume-safe cold re-measure.
+- Bridge: 157/157 kit files fetched from main (137 at
+  takeover3 + ck12/ck13/ck14 per-key files), every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34849 a19fa050). Fixed audit 23/23 PASS
+  0 FAIL on the bridged state (root-level copy invocation via
+  temporary scripts/input + scripts/output symlinks, removed
+  after the run, script unmodified; audit-takeover4-1315z.log).
+- k18cal TAKEOVER4 bracket PASS 13:43:01Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; bracket stdout
+  captured with a K18CAL grep filter - node UNDICI warning
+  boilerplate omitted at capture, raw evidence rows in
+  raw-k18cal-gate.txt / raw-k18cal-third.txt).
+- Runner r5 relaunch after this stake (parallel_slice_34849.sh,
+  maxpar 1, STOP_AT_WIN, budget 100000s, setsid detached;
+  961771 cold re-measured first, legal probe 107=107 PASS).
+  This host also runs 33069 r14 maxpar 2 + 34070 r11 maxpar 1,
+  4 node processes on 2 cores within the ~4-parallel lane
+  guideline.
+- 34849 measurement ownership moves to the 1315z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

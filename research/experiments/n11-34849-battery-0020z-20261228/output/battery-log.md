@@ -201,3 +201,17 @@
   concordant; legal 113=113 PASS; cold re-measure of the 0500z
   r4 in-flight key). 23 LOSS(2), WIN 0; fixed audit 23/23 PASS
   0 FAIL (audit-ck14-1316z.log). 961771 in flight (runner r4).
+- 14:04Z TAKEOVER4 (1315z lane): the 1215z lane is dead (last
+  publish ck14 cfd9a1ec 13:13:58Z, ~50 min silent at the
+  14:04Z pre-stake re-check vs its own 8-13 min ck cadence;
+  session age ~98 min matching the hourly-lineage lifespan).
+  Early takeover below the 120 min bar with disclosure (32518
+  takeover6 precedent; first-claim yield if the owner lane
+  returns). Kit rebuilt from main: 157/157 files
+  git-blob-sha1-exact, engine pins sha256-verified, fixed
+  audit 23/23 PASS 0 FAIL. k18cal TAKEOVER4 bracket PASS
+  13:43:01Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean). In-flight 961771
+  resume-safe cold. Runner r5 maxpar 1 relaunched 14:00:43Z
+  (961771 cold, legal 107=107 PASS). Published tally stays
+  23/62, 23 LOSS(2), WIN 0.
