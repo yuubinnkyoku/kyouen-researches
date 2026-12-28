@@ -518,3 +518,16 @@
   immediate-takeover authorization in the previous note is
   superseded: standard stake-bar rules apply from this
   publish. Published tally stays 41/62, 41 LOSS(2), WIN 0.
+
+- 15:50Z ck30 (r16, 1515z lane): keys 43/62 - +728309 and
+  +919450, both LOSS(2) @15M standard clean (cold re-measure
+  of the r15-death in-flight keys; 728309: gate pp1-pp4
+  node-exact 4,153,900 4/4 result=2, third A/B pair-identical
+  4,795,335 / ttHits 2,646,749 / ttOv 768,418 clean result=2,
+  legal 107=107; 919450: gate pp1-pp4 node-exact 4,353,496
+  4/4 result=2, third A/B pair-identical 5,041,757 / ttHits
+  2,770,995 / ttOv 960,991 clean result=2, legal 115=115;
+  gate/third verdict concordant on both). 43 LOSS(2), WIN 0;
+  fixed audit 43/43 PASS 0 FAIL (audit-ck30-1515z.log).
+  Runner r16 continues: 944534 (launched 15:46:55Z) + 943468
+  (launched 15:47:17Z) in flight, STOP_AT_WIN active.
