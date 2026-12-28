@@ -468,3 +468,15 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right;
   check.py/build.py not run (PC unreachable, scheduled task).
+
+- 23:41Z ck28 (r9, 2254z lane): keys 49/62 - +238775 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 7,334,766 4/4 result=2, third
+  A/B pair-identical 8,613,808 clean result=2; legal 104=104 PASS. Cold
+  first measurement.) +574061 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 11,297,445 4/4 result=2, third A/B pair-identical
+  13,363,519 clean result=2; legal 111=111 PASS. Cold first
+  measurement.) 49 LOSS(2), WIN 0. Fixed audit 49/49 PASS 0 FAIL
+  (audit-ck28-2254z.log). 592956 + 894313 in flight (runner r9, maxpar
+  2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right;
+  check.py/build.py not run (PC unreachable, scheduled task).
