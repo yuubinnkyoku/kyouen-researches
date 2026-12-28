@@ -311,3 +311,11 @@
   STOP_AT_WIN, budget 100000s, setsid detached); measurement
   ownership moves to the 0220z sandbox lineage, foreign publish
   triggers yield.
+- 02:47:23Z KEY_DONE 945108 (r8, cold re-measure of the r7-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 2,437,629 4/4 result=2 (budget-exact); third A/B
+  pair-identical 2,797,416 / ttHits 1,576,006 / ttOv 23,499
+  clean; legal 100=100. Non-dual key.
+- 36/62 done, 36 LOSS(2), WIN 0; fixed audit 36/36 PASS 0 FAIL;
+  runner r8 continues (927764 + 884433 in flight), STOP_AT_WIN
+  active.
