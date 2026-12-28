@@ -183,3 +183,9 @@
   unpublished when the 1315z lane died). 13/62 done, 13 LOSS(2),
   WIN 0; fixed audit 13/13 PASS 0 FAIL. 960529 in flight (runner
   r8).
+- 18:42:38Z 960529 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,744,709 4/4 result=2; third A/B
+  pair-identical 10,249,588 / ttHits 5,326,616 clean result=2 -
+  gate/third verdict concordant; legal 98=98 PASS; cold first
+  measurement). 14/62 done, 14 LOSS(2), WIN 0; fixed audit 14/14
+  PASS 0 FAIL. 957742 in flight (runner r8).
