@@ -330,3 +330,11 @@
   stake (co-running the 34070 takeover3 runner + gate60
   battery - 4 node procs on 2 cores, within the lane
   guideline). Published tally stays 32/62, 32 LOSS(2), WIN 0.
+- 00:54:15Z 940793 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,376,001 4/4 result=2, third A/B
+  pair-identical 9,751,846 / ttHits 5,163,898 / ttOv 5,557,543
+  clean result=2 - gate/third verdict concordant; legal 109=109
+  PASS). The dead r8's in-flight key cold re-measured by r9 (no
+  raws were on main - full cold, zero evidence loss). 33/62
+  done, 33 LOSS(2), WIN 0; fixed audit 33/33 PASS 0 FAIL.
+  940025 (30M battery) + 941394 in flight (runner r9).
