@@ -1,0 +1,22 @@
+engine.py sha256 = 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248
+law_b6.py sha256 = 00a7a46112611be8fc6eb8e094baeedf72243825ffeaf5629483f851f256c6b5
+law_b7.py sha256 = 320d12ed7a74838727ac2eeca6e5c6afaecde155ce5022548a202d6cda26d1de
+[PIN] engine.py = 952fcdae..., law_b6.py = 00a7a461..., law_b7.py = 320d12ed... OK (band6/band7 kit blobs)
+[V1] band-8 census s<=16: 12185 cells, bad=0 -> PASS
+[V2] edge cells R<=7 (in-domain) s<=16: 6330 cells bad=0; X-independence rows bad=0 -> PASS
+[V3a] independent law s<=20: 2713 compositions, c0c1-both=0, law-vs-independent disagree=0 -> PASS
+[V3b] profile census: 25199 realizable profiles, U/EX/R7-violations={'U1': 0, 'U2': 0, 'U3': 0, 'EX': 0, 'R7': 0}, engine cells=23275 bad=0, cap-stretch s<=20: 2713 comps bad=0 -> PASS
+[TAMPER] t1 c0-drop-B: bad=42 -> DETECTED
+[TAMPER] t2 c0-b1-as-b2: bad=86 -> DETECTED
+[TAMPER] t3 c1-drop-a0orb0: bad=198 -> DETECTED
+[TAMPER] t4 c1-b0-as-b2: bad=263 -> DETECTED
+[TAMPER] t5 R5=0: bad=260 -> DETECTED
+[TAMPER] t6 R6-Bval=0: bad=176 -> DETECTED
+[TAMPER] t7 R7-Bval=0: bad=14 -> DETECTED
+[TAMPER] t8 R3-edge=0: bad=268 -> DETECTED
+[TAMPER] t9 2-instead-of-2p: bad=241 -> DETECTED
+[TAMPER] t9b c0-drop-not-a0: bad=23 -> DETECTED
+[TAMPER] t10 t7-0-as-1: bad=117 -> DETECTED
+[TAMPER] t11 engine-C-noXOR: bad=435 -> DETECTED
+
+RESULT: ALL PASS (V1 12185 census cells, V2 edges, V3a independent law s<=20, V3b 25200-profile enumeration + cap-stretch + R7-no3, TAMPER 12/12)
