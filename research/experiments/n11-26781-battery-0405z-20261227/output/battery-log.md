@@ -505,3 +505,13 @@
   810161 + 614211 deleted, zero done markers touched, zero
   published files affected. Clean single runner r14 verified
   via /proc cmdline, relaunched 08:01:18Z.
+
+## ck35 (0738z long-term lane, r14, 2026-12-28)
+
+- +830970 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 6,025,686 4/4 result=2; third A/B 7,075,686
+  pair-identical clean; legal 109=109).
+- Audit 52/52 PASS 0 FAIL (audit-ck35-0738z.log).
+- 52/62 done, 52 LOSS(2), WIN 0. Runner r14 continues (810161
+  30M battery b-phase in flight + 810478 next), STOP_AT_WIN
+  active.
