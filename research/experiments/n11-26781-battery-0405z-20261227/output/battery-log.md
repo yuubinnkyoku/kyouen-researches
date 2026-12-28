@@ -756,3 +756,18 @@
   raws (118 files) were re-bridged post-reset and the full
   61-key audit re-parse passed. Remaining: 810161 (30M battery
   b1-b3 done INDET, b4 in flight at publish time).
+
+
+## ck45 (1700z long-term lane, parallel execution B, r20, 2026-12-28)
+
+- +810161 INDET-at-30M (gate pp1-4 @15M + b1-b4 @30M all res=0
+  budget-exact, third A/B + A30/B30 @30M all INDET runlimit:cap
+  pair-identical nodes=30,000,001 ttHits 14,723,505; legal
+  108=108). Supp60 candidate per the 947460 precedent (manual
+  addendum; next lane / chain owner decision).
+- 62/62 done: 61 LOSS(2), WIN 0, 1 INDET-at-30M (810161).
+  Runner r20 ended 18:43:00Z (P26781_SLICE_END done=62/62
+  elapsed=1975s); STOP_AT_WIN never triggered (no WIN row).
+- Fixed audit 62/62 PASS 0 FAIL (audit-ck45-1700z.log) --
+  810161 accepted as a third-escalation record (A30/B30
+  pair-identical, result == gate resfin=0).
