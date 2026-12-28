@@ -111,3 +111,13 @@
   resume-safe cold. Runner r3 maxpar 2 relaunched after the
   stake (961495 + 955970 cold first). Published tally stays
   13/62, 13 LOSS(2), WIN 0.
+- ~06:00Z ENV RESET (13th wave) recovery: container
+  re-provisioning killed runner r3 mid-flight (961495 + 955970
+  partials, no raws published - full cold, zero evidence
+  loss). Kit rebuilt from main: 94/94 files git-blob-sha1-exact
+  (engine pins sha256-verified), fixed audit 13/13 PASS 0 FAIL.
+  k18cal RECOVERY2 bracket PASS 06:09:47Z (gate 2,794,769
+  node-exact pp1/pp2, third 3,206,199/1,825,665/66,792 clean).
+  Runner r4 maxpar 2 relaunched after the recovery commit
+  (961495 + 955970 cold). Published tally stays 13/62, 13
+  LOSS(2), WIN 0.
