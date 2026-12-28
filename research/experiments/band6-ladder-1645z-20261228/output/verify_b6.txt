@@ -1,0 +1,19 @@
+engine.py sha256 = 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248
+[PIN] engine.py = 952fcdae... OK (same blob as band234-ladder / band5-ladder kits)
+[V1] band-6 census s<=16: 12185 cells, bad=0, fall-through=0 -> PASS
+[V2] edge cells R<=5 (in-domain) s<=16: 4549 cells bad=0; X-independence rows bad=0 -> PASS
+[V3a] type uniqueness s<=20: 2713 compositions, not-exactly-one=0, law-vs-cond disagree=0 -> PASS
+[V3b] profile census: 343 realizable reps (s>=6), 16 vacuous (s<6), 3625 engine cells, bad=0, stretch-bad=0 -> PASS
+[TAMPER] t1 c0-drop-aV1: bad=179 -> DETECTED
+[TAMPER] t2 c1-drop-3rd-cond: bad=375 -> DETECTED
+[TAMPER] t3 c0-drop-BW1: bad=180 -> DETECTED
+[TAMPER] t4 R5-Bval=0: bad=48 -> DETECTED
+[TAMPER] t5 R4-edge=1: bad=265 -> DETECTED
+[TAMPER] t7 V0-without-C6: bad=2 -> DETECTED
+[TAMPER] t8 W1-without-M2: bad=12 -> DETECTED
+[TAMPER] t9 2-instead-of-2p: bad=436 -> DETECTED
+[TAMPER] t10 R3-edge=0: bad=268 -> DETECTED
+[TAMPER] t11 C11-not-in-V1: bad=86 -> DETECTED
+[TAMPER] t6 engine-C-noXOR: bad=654 -> DETECTED
+
+RESULT: ALL PASS (V1 12185 census cells, V2 edges, V3a uniqueness s<=20, V3b profile census, TAMPER 11/11)
