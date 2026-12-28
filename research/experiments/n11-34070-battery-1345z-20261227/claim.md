@@ -206,3 +206,44 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover 4 (0505z lane, 2026-12-28 05:34Z)
+
+- Fourth orphan takeover of this battery (0000z lane dead): the
+  0000z lane's last publish on this kit is the ~00:57Z
+  10th-wave recovery 3b6ebd03 01:35:11Z (runner r7 maxpar 1
+  relaunched 01:34:37Z, 956122 cold + gate60 c3/c4 rerun in
+  flight) and no publish followed for 4h at the 05:32Z
+  pre-stake re-check vs its own 5-50 min ck cadence; the
+  11th/12th-wave env resets (~03:24Z/~04:5xZ, per the 0220z and
+  0345z lane recovery commits) killed the co-running sandboxes
+  with no 34070 recovery publish - the host is gone. In-flight
+  956122 has no raws on main (resume-safe cold re-measure);
+  the 947460 gate60 battery resumes at c3 (c1/c2 LOSS(2) @60M
+  node-exact 37,536,881 already on main, skip-grep).
+- Bridge: 125/125 kit files fetched from main (124 prior +
+  anomaly-955799-956052-resolution.md), every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce). Fixed audit 20/20 PASS 0 FAIL on the
+  bridged state (root-level copy invocation).
+- k18cal TAKEOVER4 bracket PASS 05:32:55Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; wall_s inflated by the
+  co-running 33069 r11 runner - node counts unaffected).
+- Runner r8 relaunch after this stake (parallel_slice_34070.sh,
+  maxpar 1 initially - this host runs the 33069 runner r11 at
+  maxpar 2 plus the 947460 gate60 c3/c4 rerun, 4 node
+  processes on 2 cores within the lane guideline; r8 bumps to
+  maxpar 2 at the gate60 completion boundary per the
+  key-boundary kill/relaunch precedent); 956122 cold
+  re-measured first (legal probe 95=95 PASS at launch). The
+  ad-hoc gate60-resume.sh (0505z rewrite, same command shape
+  as measure_one gate_pass with cap=60M, skip-grep) is
+  published at kit root for reproducibility.
+- 34070 measurement ownership moves to the 0505z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
