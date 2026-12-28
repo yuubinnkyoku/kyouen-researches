@@ -1,5 +1,5 @@
 ---
-id: K3600
+id: K3608
 title: "Round46 **k5全17/17 excluded orbitsを外部DRAT証明完了**：新規idx25・46・47（各size36,重み108）をCaDiCaL195→full raw DRAT→fresh drat-trim `s VERIFIED` exit0。累計外部machine-checked **84/104 excluded orbits・重み3,302/3,948=83.637%**、残る外部未証明はk≤4の20 orbits・重み646のみ。CP-SAT-reported closedは102/104・重み3,864/3,948=97.872%のまま（external外の未監査18件＝k3 closed4＋k4全14）。Final2 idx3/15へRound46 16 runs（canonical seeds14-17 2200秒＋sym/search variants18-21 ~603秒）全UNKNOWN。Fixed-MM階層splitで**idx3/idx15計23 subcases中8件INFEASIBLE**（idx3 MM0,18,20,22／idx15 MM1,17,19,21）、残り15 UNKNOWN。idx57 whole-proof再試行は全timeoutでMapleChrono条件付きexact8のまま。T≥37296"
 kind: computation
 status: computed
@@ -11,7 +11,7 @@ aliases:
 - fixed MM split 8 of23 infeasible enhanced cuts
 relations:
 - type: extends
-  target: K3594
+  target: K3591
   note: "Round45 external81/104 weight3194 remaining k5[25,46,47]. Round46 certifies all3→external84/104 weight3302/3948=83.637%, k5 17/17 complete. CP-SAT reported stays102/104 weight3864; CP-SAT-only unverified21→18(k3 closed4+k4 all14). Final2 more runs unknown; fixed-MM 8/23 subcases INF under enhanced cuts"
 - type: related
   target: K3586
@@ -19,6 +19,12 @@ relations:
 - type: related
   target: K3585
   note: "Pair subset orbit structure/counts; all excluded k>=5 now externally DRAT-certified. Remaining unverified orbits all k<=4 weight646. Fixed-MM balance split derived from K3594 E0 identities."
+- type: related
+  target: K3606
+  note: "Round47 idx57 fixed-P total exact8 completely machine-certified via whole no-new-block DRAT VERIFIED; Maple conditional evidence superseded by proof"
+- type: related
+  target: K3607
+  note: "Round47 enh2 fixed-MM long runs close6 more→14/23 INF,9UNKNOWN; new E0A/E0B even identities validated; k4 DRAT attempts all timeout external unchanged84/104"
 artifacts:
 - path: research/experiments/w37-k5-proof-round46-20261227/REPORT.md
   role: source

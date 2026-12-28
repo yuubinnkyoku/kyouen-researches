@@ -23,8 +23,8 @@ relations:
   target: K3594
   note: "Round45 follow-up: external DRAT adds k5 idx22,34,35,59 weight324→81/104 weight3194/3948=80.902%; extended CP-SAT16 runs idx3/15 allUNKNOWN stays102/104; MapleChrono idx57 no-new-block UNSAT solver-reported→conditional exact8; E0=12 identity validated"
 - type: related
-  target: K3600
-  note: "Round46 follow-up K3600: external DRAT new k5 idx25,46,47→84/104 weight3302; CP-SAT102/104 unchanged; fixed-MM8/23 INF; idx57 conditional exact8 remains no whole DRAT"
+  target: K3608
+  note: "Round46 follow-up K3608: external DRAT new k5 idx25,46,47→84/104 weight3302; CP-SAT102/104 unchanged; fixed-MM8/23 INF; idx57 conditional exact8 remains no whole DRAT"
 artifacts:
 - path: research/experiments/w37-pair-proof-round44-20261227/REPORT.md
   role: source

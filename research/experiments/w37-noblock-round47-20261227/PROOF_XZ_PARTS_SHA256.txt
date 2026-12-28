@@ -1,0 +1,10 @@
+idx57 verified full raw DRAT proof compressed archive parts
+Transport split only to satisfy GitHub per-file 100MB limit. Reassemble in order:
+  copy /b idx57_cadical195_both_proof.full.drat.xz.part001+idx57_cadical195_both_proof.full.drat.xz.part002 idx57_cadical195_both_proof.full.drat.xz
+(any binary concatenation of part001 then part002)
+
+part001 bytes 90,000,000 sha256 a73b7485391d2d7b008d8cd2e715e8a7cb2528aded1c6a414f02cd4c43895d01
+part002 bytes 84,767,724 sha256 dc685aa1a9b1c128b34936ceb579e821f043f31f8a965c0fed1ebc8f9cdeff5c
+reassembled xz bytes 174,767,724 sha256 49bd9bf4c391786504f4bba697c5e1fea4a5fe33f9839c1767ad27282de712bc
+xz decompresses to raw full DRAT bytes 640,265,514 sha256 066dbf30d8eaf94666404a4c12e71b1a85403a57bb29b1aee08bfdea25d60ceb
+verified raw full DRAT drat-trim exit0 s VERIFIED worker738.323s root739.030s

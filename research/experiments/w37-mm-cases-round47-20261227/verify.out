@@ -1,0 +1,13 @@
+checkpoint census loaded t=0.12s
+checkpoint loads done t=0.50s errs={'selected_not_96': 0, 'full_loads_not_2': 0, 'full_loads_not_2_anchor': 0}
+census masks=37296 elapsed=0.57s selected_var_hist={96: 37296}
+P(kA,kB)_hist={(1, 0): 8064, (0, 2): 828, (0, 0): 15552, (2, 0): 828, (0, 1): 8064, (1, 1): 2880, (1, 2): 504, (2, 1): 504, (2, 2): 72}
+ranges_on_known={'E0': (12.0, 12.0), 'e0A': (2.0, 10.0), 'E_A': (10.0, 26.0), 'E_B': (10.0, 26.0), 'Z': (20.0, 34.0), 'MM': (0.0, 20.0)}
+identity_failures={'selected_not_96': 0, 'full_loads_not_2': 0, 'full_loads_not_2_anchor': 0, 'perq_not_12': 0, 'EA_MM_bad': 0, 'EB_MM_bad': 0, 'Zsum_bad': 0, 'EA_odd': 0, 'EB_odd': 0, 'Z_odd': 0, 'MM_parity_bad': 0, 'colour_bad': 0, 'E0_not_12': 0, 'Z_minus_MM_bad': 0, 'Eo_plus_2Z_bad': 0, 'e0AB_bad': 0, 'owner_sum_bad': 0, 'S_ot_bad': 0, 'total_sing_bad': 0}
+fixed known P=(0, 1) status=OPTIMAL 0.05s
+fixed known P=(1, 2) status=OPTIMAL 0.01s
+fixed known P=(0, 6) status=OPTIMAL 0.01s
+fixed known P=(1, 2, 6) status=OPTIMAL 0.01s
+fixed known P=(0, 1, 7, 8) status=OPTIMAL 0.01s
+control P=[0, 1, 2, 3, 4] status=INFEASIBLE time=0.20s branches=588 conflicts=0
+OVERALL=PASS

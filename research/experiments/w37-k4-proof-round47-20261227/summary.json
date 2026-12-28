@@ -1,0 +1,50 @@
+{
+ "generated": "2026-12-28 13:29:08",
+ "pool_start": "2026-12-28 12:50:37",
+ "pool_end": "2026-12-28 13:28:39",
+ "solver_runs_with_result": 0,
+ "verified_runs": 0,
+ "verified_orbits": [],
+ "verified_by_k": {},
+ "verified_count_by_k": {},
+ "verified_weighted_subsets": 0,
+ "not_verified": [],
+ "sat_unexpected": [],
+ "proof_too_large": [],
+ "timed_out": [
+  {
+   "idx": 20,
+   "tag": "cad195_r47",
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2282.05,
+   "solved_stage": null
+  },
+  {
+   "idx": 21,
+   "tag": "cad195_r47",
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2282.09,
+   "solved_stage": null
+  },
+  {
+   "idx": 32,
+   "tag": "cad195_r47",
+   "solver": "cadical195",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2282.14,
+   "solved_stage": null
+  },
+  {
+   "idx": 42,
+   "tag": "cad300_r47",
+   "solver": "cadical300",
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2282.18,
+   "solved_stage": null
+  }
+ ],
+ "stopped_no_result": [],
+ "results": []
+}

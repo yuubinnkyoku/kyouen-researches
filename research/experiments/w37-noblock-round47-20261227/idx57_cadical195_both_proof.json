@@ -1,0 +1,46 @@
+{
+ "label": "idx57_cadical195_both_proof",
+ "idx": 57,
+ "solver": "cadical195",
+ "cnf": "idx57_both.cnf",
+ "proof_requested": true,
+ "opt": "",
+ "pid": 22808,
+ "launched": "2026-12-28T12:53:44+0900",
+ "status": "UNSAT_DRAT_VERIFIED",
+ "cnf_sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+ "cnf_clauses": 20734,
+ "cnf_bytes": 365078,
+ "elapsed_solve_s": 1601.287,
+ "process_cpu_s": 1533.953,
+ "stats": {
+  "restarts": 86953,
+  "conflicts": 3972375,
+  "decisions": 4966916,
+  "propagations": 234050403
+ },
+ "sat": false,
+ "timedout": false,
+ "proof_total_lines": 7967096,
+ "proof_add_lines": 3987228,
+ "proof_del_lines": 3979868,
+ "additions_bytes": 316344382,
+ "additions_sha256": "b738669b672f00508b815a72c3c264c5afb9795451e01299e69f997ab38b2bed",
+ "full_bytes": 640265514,
+ "full_sha256": "066dbf30d8eaf94666404a4c12e71b1a85403a57bb29b1aee08bfdea25d60ceb",
+ "proof_extract_s": 206.937,
+ "drat_additions": {
+  "verified": false,
+  "error": "TimeoutExpired(['C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round47\\\\drat-trim.exe', 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round47\\\\idx57_both.cnf', 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round47\\\\runs\\\\idx57_cadical195_both_proof.additions.drat'], 240.0)",
+  "elapsed_s": 240.201
+ },
+ "drat_full": {
+  "exit": 0,
+  "verified": true,
+  "elapsed_s": 792.39,
+  "stdout_tail": "\nc parsing input formula with 372 variables and 20734 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 12592 of 20734 clauses in core                            \n\nc 2342222 of 3987229 lemmas in core using 64356946 resolution steps\n\nc 0 RAT lemmas in core; 1879423 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 738.323 seconds",
+  "stderr_tail": ""
+ },
+ "drat_verified": true,
+ "drat_verified_with": "full"
+}

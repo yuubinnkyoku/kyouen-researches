@@ -1,0 +1,377 @@
+{
+ "task": "task-227",
+ "round": 47,
+ "generated": "2026-12-28T13:43:12+0900",
+ "host_cores_physical": 8,
+ "host_logical": 16,
+ "launched_at": "2026-12-28T12:53:44+0900",
+ "formula_manifest": {
+  "idx57_both.cnf": {
+   "idx": 57,
+   "mode": "both",
+   "pm": 387,
+   "clauses": 20734,
+   "bytes": 365078,
+   "sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+   "known_models": 8,
+   "short_clauses": 2,
+   "short_lengths": [
+    16,
+    16
+   ]
+  },
+  "idx57_allvars.cnf": {
+   "idx": 57,
+   "mode": "allvars",
+   "pm": 387,
+   "clauses": 20732,
+   "bytes": 364928,
+   "sha256": "1568c82d9021cdccb6f78f0737a461081781a9c320bb9c0bcb554faad4433797",
+   "known_models": 8,
+   "short_clauses": 0,
+   "short_lengths": []
+  },
+  "idx16_both.cnf": {
+   "idx": 16,
+   "mode": "both",
+   "pm": 70,
+   "clauses": 20752,
+   "bytes": 368884,
+   "sha256": "02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24",
+   "known_models": 14,
+   "short_clauses": 14,
+   "short_lengths": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+   ]
+  },
+  "idx16_allvars.cnf": {
+   "idx": 16,
+   "mode": "allvars",
+   "pm": 70,
+   "clauses": 20738,
+   "bytes": 367685,
+   "sha256": "80fa4d3163ebf5bc98acbfdb05ab534eb751f9c7751c35564c3ade634838d597",
+   "known_models": 14,
+   "short_clauses": 0,
+   "short_lengths": []
+  },
+  "idx18_both.cnf": {
+   "idx": 18,
+   "mode": "both",
+   "pm": 73,
+   "clauses": 20752,
+   "bytes": 368898,
+   "sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560",
+   "known_models": 14,
+   "short_clauses": 14,
+   "short_lengths": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+   ]
+  },
+  "idx18_allvars.cnf": {
+   "idx": 18,
+   "mode": "allvars",
+   "pm": 73,
+   "clauses": 20738,
+   "bytes": 367700,
+   "sha256": "9754d6a12b0783b0b636b2ff0d1d4033d4ad455094f591dadcd3e768ef5f25c7",
+   "known_models": 14,
+   "short_clauses": 0,
+   "short_lengths": []
+  }
+ },
+ "drat_trim": {
+  "source_url": "https://raw.githubusercontent.com/marijnheule/drat-trim/master/drat-trim.c",
+  "source_downloaded_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "patched_sha256": "ed7612833673e9f1df764c1055b85a74fd1be8271563b3899090b5154adc491a",
+  "exe_sha256": "e803d0c75ae08e5265055dd28eb9f1f6a556c96e3249e7952954b64d472e392a",
+  "compile": "gcc -O3 -o drat-trim.exe drat-trim.c -lm (MinGW UCRT64); getc_unlocked patched to getc"
+ },
+ "pinning": {
+  "idx16_maplechrono_both": {
+   "pid": 10476,
+   "cpu": 0,
+   "priority": "high",
+   "ok": true,
+   "error": 0
+  },
+  "idx18_maplechrono_both": {
+   "pid": 26744,
+   "cpu": 2,
+   "priority": "high",
+   "ok": true,
+   "error": 0
+  },
+  "idx57_cadical195_both_proof": {
+   "pid": 22808,
+   "cpu": 4,
+   "priority": "high",
+   "ok": true,
+   "error": 0
+  },
+  "idx57_cadical300_both_proof": {
+   "pid": 452,
+   "cpu": 6,
+   "priority": "high",
+   "ok": true,
+   "error": 0
+  }
+ },
+ "workers": {
+  "idx16_maplechrono_both": {
+   "label": "idx16_maplechrono_both",
+   "pid": 10476,
+   "idx": 16,
+   "solver": "maplechrono",
+   "cnf": "idx16_both.cnf",
+   "proof_requested": false,
+   "alive_at_finalize": false,
+   "exit_code": null,
+   "stage": "solving",
+   "stage_wall_s": 0.452,
+   "launched": "2026-12-28T12:53:44+0900",
+   "status": "TIMEOUT_INTERNAL",
+   "result": {
+    "label": "idx16_maplechrono_both",
+    "idx": 16,
+    "solver": "maplechrono",
+    "cnf": "idx16_both.cnf",
+    "proof_requested": false,
+    "opt": "",
+    "pid": 10476,
+    "launched": "2026-12-28T12:53:44+0900",
+    "status": "TIMEOUT_INTERNAL",
+    "cnf_sha256": "02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24",
+    "cnf_clauses": 20752,
+    "cnf_bytes": 368884,
+    "elapsed_solve_s": 2320.028,
+    "process_cpu_s": 2086.125,
+    "stats": {
+     "restarts": 9317,
+     "conflicts": 5873586,
+     "decisions": 6689760,
+     "propagations": 291877393
+    },
+    "timedout": true
+   },
+   "log_tail": [
+    "[setup] wall=0.4 {'solver': 'maplechrono', 'clauses': 20752, 'sha256': '02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24', 'proof': False}",
+    "[solving] wall=0.5 {'solver': 'maplechrono'}",
+    "[timer] interrupting at 2320.000s",
+    "[timeout] wall=2320.028 cpu=2086.125 stats={'restarts': 9317, 'conflicts': 5873586, 'decisions': 6689760, 'propagations': 291877393}"
+   ],
+   "forced_stop": null
+  },
+  "idx18_maplechrono_both": {
+   "label": "idx18_maplechrono_both",
+   "pid": 26744,
+   "idx": 18,
+   "solver": "maplechrono",
+   "cnf": "idx18_both.cnf",
+   "proof_requested": false,
+   "alive_at_finalize": false,
+   "exit_code": null,
+   "stage": "solving",
+   "stage_wall_s": 0.44,
+   "launched": "2026-12-28T12:53:44+0900",
+   "status": "TIMEOUT_INTERNAL",
+   "result": {
+    "label": "idx18_maplechrono_both",
+    "idx": 18,
+    "solver": "maplechrono",
+    "cnf": "idx18_both.cnf",
+    "proof_requested": false,
+    "opt": "",
+    "pid": 26744,
+    "launched": "2026-12-28T12:53:44+0900",
+    "status": "TIMEOUT_INTERNAL",
+    "cnf_sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560",
+    "cnf_clauses": 20752,
+    "cnf_bytes": 368898,
+    "elapsed_solve_s": 2322.611,
+    "process_cpu_s": 2246.062,
+    "stats": {
+     "restarts": 10266,
+     "conflicts": 6366824,
+     "decisions": 7242505,
+     "propagations": 311968115
+    },
+    "timedout": true
+   },
+   "log_tail": [
+    "[setup] wall=0.4 {'solver': 'maplechrono', 'clauses': 20752, 'sha256': '614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560', 'proof': False}",
+    "[solving] wall=0.4 {'solver': 'maplechrono'}",
+    "[timer] interrupting at 2320.000s",
+    "[timeout] wall=2322.611 cpu=2246.062 stats={'restarts': 10266, 'conflicts': 6366824, 'decisions': 7242505, 'propagations': 311968115}"
+   ],
+   "forced_stop": null
+  },
+  "idx57_cadical195_both_proof": {
+   "label": "idx57_cadical195_both_proof",
+   "pid": 22808,
+   "idx": 57,
+   "solver": "cadical195",
+   "cnf": "idx57_both.cnf",
+   "proof_requested": true,
+   "alive_at_finalize": false,
+   "exit_code": null,
+   "stage": "drat_verify_full",
+   "stage_wall_s": 2049.078,
+   "launched": "2026-12-28T12:53:44+0900",
+   "status": "UNSAT_DRAT_VERIFIED",
+   "result": {
+    "label": "idx57_cadical195_both_proof",
+    "idx": 57,
+    "solver": "cadical195",
+    "cnf": "idx57_both.cnf",
+    "proof_requested": true,
+    "opt": "",
+    "pid": 22808,
+    "launched": "2026-12-28T12:53:44+0900",
+    "status": "UNSAT_DRAT_VERIFIED",
+    "cnf_sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+    "cnf_clauses": 20734,
+    "cnf_bytes": 365078,
+    "elapsed_solve_s": 1601.287,
+    "process_cpu_s": 1533.953,
+    "stats": {
+     "restarts": 86953,
+     "conflicts": 3972375,
+     "decisions": 4966916,
+     "propagations": 234050403
+    },
+    "sat": false,
+    "timedout": false,
+    "proof_total_lines": 7967096,
+    "proof_add_lines": 3987228,
+    "proof_del_lines": 3979868,
+    "additions_bytes": 316344382,
+    "additions_sha256": "b738669b672f00508b815a72c3c264c5afb9795451e01299e69f997ab38b2bed",
+    "full_bytes": 640265514,
+    "full_sha256": "066dbf30d8eaf94666404a4c12e71b1a85403a57bb29b1aee08bfdea25d60ceb",
+    "proof_extract_s": 206.937,
+    "drat_additions": {
+     "verified": false,
+     "error": "TimeoutExpired(['C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round47\\\\drat-trim.exe', 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round47\\\\idx57_both.cnf', 'C:\\\\Users\\\\yuubi\\\\ghq\\\\github.com\\\\yuubinnkyoku\\\\kyouen-researches\\\\scratch\\\\noblock-round47\\\\runs\\\\idx57_cadical195_both_proof.additions.drat'], 240.0)",
+     "elapsed_s": 240.201
+    },
+    "drat_full": {
+     "exit": 0,
+     "verified": true,
+     "elapsed_s": 792.39,
+     "stdout_tail": "\nc parsing input formula with 372 variables and 20734 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 12592 of 20734 clauses in core                            \n\nc 2342222 of 3987229 lemmas in core using 64356946 resolution steps\n\nc 0 RAT lemmas in core; 1879423 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 738.323 seconds",
+     "stderr_tail": ""
+    },
+    "drat_verified": true,
+    "drat_verified_with": "full"
+   },
+   "log_tail": [
+    "",
+    "c detected empty clause; start verification via backward checking",
+    "",
+    "c 12592 of 20734 clauses in core                            ",
+    "",
+    "c 2342222 of 3987229 lemmas in core using 64356946 resolution steps",
+    "",
+    "c 0 RAT lemmas in core; 1879423 redundant literals in core lemmas",
+    "",
+    "s VERIFIED",
+    "",
+    "c verification time: 738.323 seconds"
+   ],
+   "forced_stop": null,
+   "proof_file_additions_drat": {
+    "bytes": 316344382
+   },
+   "proof_file_full_drat": {
+    "bytes": 640265514
+   }
+  },
+  "idx57_cadical300_both_proof": {
+   "label": "idx57_cadical300_both_proof",
+   "pid": 452,
+   "idx": 57,
+   "solver": "cadical300",
+   "cnf": "idx57_both.cnf",
+   "proof_requested": true,
+   "alive_at_finalize": false,
+   "exit_code": null,
+   "stage": "solving",
+   "stage_wall_s": 0.605,
+   "launched": "2026-12-28T12:53:44+0900",
+   "status": "EXTERNAL_STOP_AFTER_TLIM",
+   "result": {
+    "label": "idx57_cadical300_both_proof",
+    "idx": 57,
+    "solver": "cadical300",
+    "cnf": "idx57_both.cnf",
+    "proof_requested": true,
+    "opt": "",
+    "pid": 452,
+    "launched": "2026-12-28T12:53:44+0900",
+    "status": "RUNNING"
+   },
+   "log_tail": [
+    "[setup] wall=0.5 {'solver': 'cadical300', 'clauses': 20734, 'sha256': '7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303', 'proof': True}",
+    "[solving] wall=0.6 {'solver': 'cadical300'}"
+   ],
+   "forced_stop": {
+    "pid": 452,
+    "label": "idx57_cadical300_both_proof",
+    "status": "EXTERNAL_STOP_AFTER_TLIM",
+    "cpu_s": 2564.156,
+    "wall_s": 2657.5,
+    "stopped_at": "2026-12-28T13:38:01.5494055+09:00",
+    "reason": "internal interrupt at tlim2320 did not stop CaDiCaL300; main killed at ~2641s wall, beyond requested 2400s tlim; no result/proof"
+   }
+  }
+ },
+ "any_sat": [],
+ "any_excess": [],
+ "any_unsat": [
+  "idx57_cadical195_both_proof"
+ ],
+ "any_drat_verified": [
+  "idx57_cadical195_both_proof"
+ ],
+ "machine_certified": {
+  "idx57_whole_formula_unsat": true,
+  "certificate": "runs/idx57_cadical195_both_proof.full.drat (640265514 bytes) with cnf idx57_both.cnf (365078 bytes)",
+  "drat_trim_exit": 0,
+  "drat_trim_verified_line": "s VERIFIED",
+  "drat_trim_verification_time_s": 738.323
+ },
+ "independent_corroboration": {
+  "root_external_full_verifier_log": "root_full_verify.log",
+  "written_by": "root/lead external drat-trim pid27612 (not our worker); preserved in our scratch dir",
+  "contains_s_verified": true,
+  "verification_time_s": 739.03,
+  "stdout_tail": "c parsing input formula with 372 variables and 20734 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 12592 of 20734 clauses in core                            \n\nc 2342222 of 3987229 lemmas in core using 64356946 resolution steps\n\nc 0 RAT lemmas in core; 1879423 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 739.030 seconds"
+ }
+}

@@ -118,3 +118,6 @@ REPORT/summary/results/scan/scripts。
 
 注：新規Round46項目は当初K3595と仮採番したがoriginに別レーンK3595–K3599が追加済みだったため、本lane項目を**K3600**へ再採番し自身のrelation/log参照を更新。既存main番号不変更。
 Final commit/push下記。
+
+
+注（Round47統合時）：本Round46のown新規項目K3600はorigin別レーンが`K3600-def2-d10-faroos.md`を追加しK番号重複したため、owner自身のRound46項目を**K3608**へ再採番。本logは当時の番号K3600を歴史記録として保持し、現行参照はK3608-round46...。

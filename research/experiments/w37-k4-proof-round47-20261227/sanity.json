@@ -1,0 +1,66 @@
+{
+ "fresh_drat_trim": {
+  "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\k4-proof-round47\\drat-trim.exe",
+  "sha256": "e5a11acb06545a688a56d0910dd1e78674f8882ee0e4f633365c3c8bf5a57a79",
+  "bytes": 184530
+ },
+ "idx110": {
+  "idx": 110,
+  "cnf_sha256": "55715cfa7b13e3c6a25ecb811ae11dafe0c4648639eb8d9f5ab40d90546397e9",
+  "expected_cnf_sha256": "55715cfa7b13e3c6a25ecb811ae11dafe0c4648639eb8d9f5ab40d90546397e9",
+  "cnf_match": true,
+  "raw_proof_bytes": 467166,
+  "expected_raw_bytes": 467166,
+  "raw_proof_sha256": "1836e6759834fa595cbd5b084ae31205ee6762efa06caea319d69e2481203753",
+  "expected_raw_sha256": "1836e6759834fa595cbd5b084ae31205ee6762efa06caea319d69e2481203753",
+  "raw_match": true,
+  "drat_exit": 0,
+  "drat_status_line": "s VERIFIED",
+  "drat_time": 0.39751291275024414,
+  "drat_tail": [
+   "",
+   "c 1658 of 5219 lemmas in core using 22921 resolution steps",
+   "",
+   "c 0 RAT lemmas in core; 700 redundant literals in core lemmas",
+   "",
+   "s VERIFIED",
+   "",
+   "c verification time: 0.269 seconds"
+  ]
+ },
+ "tiny_formula": {
+  "cadical300": {
+   "sat": false,
+   "proof_lines": 3,
+   "raw_bytes": 10,
+   "raw_sha256": "796d80e86ced22da96fe9a11a3f0ec8577126c7937dd77e90dcf89d6e6dbb4f1",
+   "drat_exit": 0,
+   "drat_status_line": "s VERIFIED",
+   "drat_time": 0.24490666389465332,
+   "drat_tail": [
+    "c 0 RAT lemmas in core; 0 redundant literals in core lemmas",
+    "",
+    "s VERIFIED",
+    "",
+    "c verification time: 0.169 seconds"
+   ]
+  },
+  "cadical195": {
+   "sat": false,
+   "proof_lines": 3,
+   "raw_bytes": 11,
+   "raw_sha256": "d027e90f95ec33e919db5f35613674e052720492ec373c64724e47eb9c766ea0",
+   "drat_exit": 0,
+   "drat_status_line": "s VERIFIED",
+   "drat_time": 0.21526169776916504,
+   "drat_tail": [
+    "c 0 RAT lemmas in core; 0 redundant literals in core lemmas",
+    "",
+    "s VERIFIED",
+    "",
+    "c verification time: 0.148 seconds"
+   ]
+  }
+ },
+ "all_ok": true
+}

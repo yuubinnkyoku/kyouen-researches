@@ -1,0 +1,25 @@
+[setup] wall=0.5 {'solver': 'cadical195', 'clauses': 20734, 'sha256': '7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303', 'proof': True}
+[solving] wall=0.6 {'solver': 'cadical195'}
+[UNSAT] wall=1601.287 cpu=1533.953 stats={'restarts': 86953, 'conflicts': 3972375, 'decisions': 4966916, 'propagations': 234050403}
+[extracting_proof] wall=1601.9 {}
+[proof] total=7967096 add=3987228 del=3979868 add_bytes=316344382 full_bytes=640265514 extract_s=206.9
+[drat_verify_additions] wall=1808.9 {}
+[drat:additions] ERROR TimeoutExpired(['C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round47\\drat-trim.exe', 'C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round47\\idx57_both.cnf', 'C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round47\\runs\\idx57_cadical195_both_proof.additions.drat'], 240.0)
+[drat_verify_full] wall=2049.1 {}
+[drat:full] verified=True exit=0 elapsed=792.39
+
+c parsing input formula with 372 variables and 20734 clauses
+
+c finished parsing
+
+c detected empty clause; start verification via backward checking
+
+c 12592 of 20734 clauses in core                            
+
+c 2342222 of 3987229 lemmas in core using 64356946 resolution steps
+
+c 0 RAT lemmas in core; 1879423 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 738.323 seconds

@@ -1,0 +1,723 @@
+{
+ "task": "task-225 / round47 fixed-MM long enhanced-cut CP-SAT",
+ "generated": "2026-12-28T13:36:09",
+ "status": "INCOMPLETE / honest partial: no global UNSAT closure; 6 of 15 remaining subcases newly CP-SAT-INFEASIBLE; 9 remain UNKNOWN; no target model",
+ "model": {
+  "path": "scratch/mm-cases-round47/model.py",
+  "cut_set": "enh2: exact 24 D1 + 372 D2 point equations, fixed pair vars, round44 per-q/global/colour/parity cuts, round45 E0=12 & explicit balances, round46 owner-target aggregates (enh2); plus implied total-singleton equality; NO mm-theory r47new cuts used in any reported run",
+  "solver": "OR-Tools CP-SAT 9.15.6755, single worker per run, lin=1, presolve on, symmetry default",
+  "fingerprint": "exact round46 branch/conflict counts reproduced: idx3 MM0 5419/131, idx3 MM18 13342/709, idx15 MM1 7525/182; control k5 588/0",
+  "input_sha256": {
+   "research/experiments/w37-c4-sat-enum-round40-20261227/cnf_meta.json": "3e2499aeac16202bb78860585f8efbe5c296378bba128b58349bf0bf6ce56d67",
+   "research/experiments/w37-pair-decomposition-round42-20261227/structure.json": "d279548f88dac92145b115af961a80f51f0891fcdf5430a6e0b2c2549f7b7d6e",
+   "research/experiments/w37-c4-sat-enum-round40-20261227/residual.cnf": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+   "research/experiments/w37-agg-final-round46-20261227/summary.json": "f30a3a02e5de8dccd839d00522804518188c772be24930df8a0f19a7ddef8d43"
+  },
+  "script_sha256": {
+   "model.py": "e65c09af2a03081bbb4e097d864cc345cde41b89bc34c944945d5301c68a3344",
+   "run_case.py": "6e2666b8c9712c114aa1333a90d06c82607fd55ca55b657c2182fa4977f3d107",
+   "verify_fast.py": "dd29a18cd70d4e6ac4581abe777279c0a77417c0aaf6b70b100bc8a61fabb787"
+  }
+ },
+ "soundness": {
+  "file": "verify.out",
+  "overall": "PASS",
+  "census_masks": 37296,
+  "elapsed_s": 0.57,
+  "selected_residual_hist": {
+   "96": 37296
+  },
+  "identity_failures": {
+   "selected_not_96": 0,
+   "full_loads_not_2": 0,
+   "full_loads_not_2_anchor": 0,
+   "perq_not_12": 0,
+   "EA_MM_bad": 0,
+   "EB_MM_bad": 0,
+   "Zsum_bad": 0,
+   "EA_odd": 0,
+   "EB_odd": 0,
+   "Z_odd": 0,
+   "MM_parity_bad": 0,
+   "colour_bad": 0,
+   "E0_not_12": 0,
+   "Z_minus_MM_bad": 0,
+   "Eo_plus_2Z_bad": 0,
+   "e0AB_bad": 0,
+   "owner_sum_bad": 0,
+   "S_ot_bad": 0,
+   "total_sing_bad": 0
+  },
+  "fixed_known_models": {
+   "P=(0,1)": "OPTIMAL 0.05s",
+   "P=(1,2)": "OPTIMAL 0.01s",
+   "P=(0,6)": "OPTIMAL 0.01s",
+   "P=(1,2,6)": "OPTIMAL 0.01s",
+   "P=(0,1,7,8)": "OPTIMAL 0.01s"
+  },
+  "control_P_01234": "INFEASIBLE 0.20s branches=588 conflicts=0 (round46: 0.59s 588/0, exact match)",
+  "caveat": "soundness conditional on exact incidence/cut formulas reconstructed from tracked reports; parity F2 inherited from round44 not independently re-certified; all identities checked on all 37,296 known census masks and exact search-tree fingerprint matches round46"
+ },
+ "runs": {
+  "concurrent_limit": 8,
+  "baseline_tlim_requested_s": 1150.0,
+  "retry_tlim_requested_s": 900.0,
+  "total_runs": 21,
+  "infeasible_runs": 6,
+  "unknown_runs": 15,
+  "feasible_or_optimal_runs": 0,
+  "models_found": 0,
+  "start": "2026-12-28T12:52:40+09:00",
+  "last_result": "2026-12-28T13:34:03+09:00",
+  "manager_incident": "original manager.py exited 13:11:55 with PermissionError on os.replace(status.json) AFTER launching 8 run_case children; children kept running and wrote results; recover.py tracked live PIDs and launched remaining retries; recovery.log records completions."
+ },
+ "round46_inherited_infeasible": {
+  "idx3": [
+   0,
+   18,
+   20,
+   22
+  ],
+  "idx15": [
+   1,
+   17,
+   19,
+   21
+  ]
+ },
+ "newly_infeasible": [
+  {
+   "idx": 3,
+   "MM": 2,
+   "baseline": {
+    "tag": "r47_idx3_MM2_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 109.47133111953735,
+    "branches": 70344,
+    "conflicts": 5266,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   }
+  },
+  {
+   "idx": 3,
+   "MM": 16,
+   "baseline": {
+    "tag": "r47_idx3_MM16_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 449.51138710975647,
+    "branches": 332171,
+    "conflicts": 19591,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   }
+  },
+  {
+   "idx": 15,
+   "MM": 3,
+   "baseline": {
+    "tag": "r47_idx15_MM3_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 143.76648902893066,
+    "branches": 79764,
+    "conflicts": 6924,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   }
+  },
+  {
+   "idx": 15,
+   "MM": 5,
+   "baseline": {
+    "tag": "r47_idx15_MM5_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 948.7713453769684,
+    "branches": 612425,
+    "conflicts": 39771,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   }
+  },
+  {
+   "idx": 15,
+   "MM": 11,
+   "baseline": {
+    "tag": "r47_idx15_MM11_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 223.26782059669495,
+    "branches": 92802,
+    "conflicts": 10723,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   }
+  },
+  {
+   "idx": 15,
+   "MM": 15,
+   "baseline": {
+    "tag": "r47_idx15_MM15_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 213.54238486289978,
+    "branches": 147172,
+    "conflicts": 9785,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   }
+  }
+ ],
+ "remaining_unknown": [
+  {
+   "idx": 3,
+   "MM": 4,
+   "baseline": {
+    "tag": "r47_idx3_MM4_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1149.895135641098,
+    "branches": 880636,
+    "conflicts": 48005,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM4_s3_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.1862716674805,
+     "branches": 625409,
+     "conflicts": 37803,
+     "seed": 3,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 6,
+   "baseline": {
+    "tag": "r47_idx3_MM6_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0198106765747,
+    "branches": 511001,
+    "conflicts": 47023,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM6_s4_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0269100666046,
+     "branches": 446151,
+     "conflicts": 39102,
+     "seed": 4,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 8,
+   "baseline": {
+    "tag": "r47_idx3_MM8_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0230929851532,
+    "branches": 643858,
+    "conflicts": 45422,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": []
+  },
+  {
+   "idx": 3,
+   "MM": 10,
+   "baseline": {
+    "tag": "r47_idx3_MM10_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.1970846652985,
+    "branches": 429354,
+    "conflicts": 49017,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": []
+  },
+  {
+   "idx": 3,
+   "MM": 12,
+   "baseline": {
+    "tag": "r47_idx3_MM12_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0186491012573,
+    "branches": 459533,
+    "conflicts": 50116,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM12_s3_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0195465087891,
+     "branches": 488048,
+     "conflicts": 37579,
+     "seed": 3,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 14,
+   "baseline": {
+    "tag": "r47_idx3_MM14_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.177088022232,
+    "branches": 596210,
+    "conflicts": 47646,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM14_s2_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0338971614838,
+     "branches": 481125,
+     "conflicts": 38923,
+     "seed": 2,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ]
+  },
+  {
+   "idx": 15,
+   "MM": 7,
+   "baseline": {
+    "tag": "r47_idx15_MM7_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0185279846191,
+    "branches": 665053,
+    "conflicts": 47927,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx15_MM7_s2_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 595.97980427742,
+     "branches": 283961,
+     "conflicts": 27512,
+     "seed": 2,
+     "secs": 595.9602870941162,
+     "requested_tlim": 900.0
+    }
+   ]
+  },
+  {
+   "idx": 15,
+   "MM": 9,
+   "baseline": {
+    "tag": "r47_idx15_MM9_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0147259235382,
+    "branches": 552680,
+    "conflicts": 50367,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": []
+  },
+  {
+   "idx": 15,
+   "MM": 13,
+   "baseline": {
+    "tag": "r47_idx15_MM13_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.019232749939,
+    "branches": 910003,
+    "conflicts": 50366,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx15_MM13_s3_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0173759460449,
+     "branches": 632327,
+     "conflicts": 38781,
+     "seed": 3,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ]
+  }
+ ],
+ "totals": {
+  "fixed_MM_total": 23,
+  "infeasible_total": 14,
+  "infeasible_round46": 8,
+  "infeasible_round47": 6,
+  "unknown_remaining": 9
+ },
+ "cases": [
+  {
+   "idx": 3,
+   "MM": 2,
+   "round46_status": "UNKNOWN",
+   "final_status": "INFEASIBLE",
+   "baseline": {
+    "tag": "r47_idx3_MM2_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 109.47133111953735,
+    "branches": 70344,
+    "conflicts": 5266,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 4,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx3_MM4_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1149.895135641098,
+    "branches": 880636,
+    "conflicts": 48005,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM4_s3_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.1862716674805,
+     "branches": 625409,
+     "conflicts": 37803,
+     "seed": 3,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 6,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx3_MM6_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0198106765747,
+    "branches": 511001,
+    "conflicts": 47023,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM6_s4_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0269100666046,
+     "branches": 446151,
+     "conflicts": 39102,
+     "seed": 4,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 8,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx3_MM8_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0230929851532,
+    "branches": 643858,
+    "conflicts": 45422,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 10,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx3_MM10_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.1970846652985,
+    "branches": 429354,
+    "conflicts": 49017,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 12,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx3_MM12_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0186491012573,
+    "branches": 459533,
+    "conflicts": 50116,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM12_s3_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0195465087891,
+     "branches": 488048,
+     "conflicts": 37579,
+     "seed": 3,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 14,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx3_MM14_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.177088022232,
+    "branches": 596210,
+    "conflicts": 47646,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx3_MM14_s2_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0338971614838,
+     "branches": 481125,
+     "conflicts": 38923,
+     "seed": 2,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ],
+   "model_found": false
+  },
+  {
+   "idx": 3,
+   "MM": 16,
+   "round46_status": "UNKNOWN",
+   "final_status": "INFEASIBLE",
+   "baseline": {
+    "tag": "r47_idx3_MM16_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 449.51138710975647,
+    "branches": 332171,
+    "conflicts": 19591,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 3,
+   "round46_status": "UNKNOWN",
+   "final_status": "INFEASIBLE",
+   "baseline": {
+    "tag": "r47_idx15_MM3_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 143.76648902893066,
+    "branches": 79764,
+    "conflicts": 6924,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 5,
+   "round46_status": "UNKNOWN",
+   "final_status": "INFEASIBLE",
+   "baseline": {
+    "tag": "r47_idx15_MM5_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 948.7713453769684,
+    "branches": 612425,
+    "conflicts": 39771,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 7,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx15_MM7_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0185279846191,
+    "branches": 665053,
+    "conflicts": 47927,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx15_MM7_s2_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 595.97980427742,
+     "branches": 283961,
+     "conflicts": 27512,
+     "seed": 2,
+     "secs": 595.9602870941162,
+     "requested_tlim": 900.0
+    }
+   ],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 9,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx15_MM9_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.0147259235382,
+    "branches": 552680,
+    "conflicts": 50367,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 11,
+   "round46_status": "UNKNOWN",
+   "final_status": "INFEASIBLE",
+   "baseline": {
+    "tag": "r47_idx15_MM11_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 223.26782059669495,
+    "branches": 92802,
+    "conflicts": 10723,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 13,
+   "round46_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": {
+    "tag": "r47_idx15_MM13_s1_t1150",
+    "status": "UNKNOWN",
+    "dt": 1150.019232749939,
+    "branches": 910003,
+    "conflicts": 50366,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [
+    {
+     "tag": "r47_idx15_MM13_s3_retry_t900",
+     "status": "UNKNOWN",
+     "dt": 900.0173759460449,
+     "branches": 632327,
+     "conflicts": 38781,
+     "seed": 3,
+     "secs": 900.0,
+     "requested_tlim": 900.0
+    }
+   ],
+   "model_found": false
+  },
+  {
+   "idx": 15,
+   "MM": 15,
+   "round46_status": "UNKNOWN",
+   "final_status": "INFEASIBLE",
+   "baseline": {
+    "tag": "r47_idx15_MM15_s1_t1150",
+    "status": "INFEASIBLE",
+    "dt": 213.54238486289978,
+    "branches": 147172,
+    "conflicts": 9785,
+    "seed": 1,
+    "secs": 1150.0,
+    "requested_tlim": 1150.0
+   },
+   "retries": [],
+   "model_found": false
+  }
+ ],
+ "note": "All INFEASIBLE statuses are CP-SAT-reported exact proofs for fixed-MM subproblems, conditional on model soundness; not a global UNSAT proof or independent DRAT certificate. UNKNOWN is bounded negative only. No FEASIBLE/OPTIMAL target model was found; no outside witness."
+}

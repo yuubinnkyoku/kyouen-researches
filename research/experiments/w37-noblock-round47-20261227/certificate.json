@@ -1,0 +1,35 @@
+{
+ "task": "task-227",
+ "result": "idx57 fixed-P whole no-new-block formula UNSAT, DRAT VERIFIED",
+ "solver": "cadical195",
+ "formula": "idx57_both.cnf",
+ "cnf_sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+ "cnf_clauses": 20734,
+ "cnf_bytes": 365078,
+ "solve_elapsed_s": 1601.287,
+ "solve_process_cpu_s": 1533.953,
+ "solver_stats": {
+  "restarts": 86953,
+  "conflicts": 3972375,
+  "decisions": 4966916,
+  "propagations": 234050403
+ },
+ "proof_full": 640265514,
+ "proof_full_sha256": "066dbf30d8eaf94666404a4c12e71b1a85403a57bb29b1aee08bfdea25d60ceb",
+ "proof_additions": 316344382,
+ "proof_additions_sha256": "b738669b672f00508b815a72c3c264c5afb9795451e01299e69f997ab38b2bed",
+ "drat_trim_exit": 0,
+ "drat_trim_verified_line": "s VERIFIED",
+ "drat_trim_verification_time_s": 738.323,
+ "drat_trim_stdout_tail": "\nc parsing input formula with 372 variables and 20734 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 12592 of 20734 clauses in core                            \n\nc 2342222 of 3987229 lemmas in core using 64356946 resolution steps\n\nc 0 RAT lemmas in core; 1879423 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 738.323 seconds",
+ "worker_json": "runs/idx57_cadical195_both_proof.json",
+ "raw_proof": "runs/idx57_cadical195_both_proof.full.drat",
+ "generated": "2026-12-28T13:42:41+0900",
+ "independent_corroboration": {
+  "root_external_full_verifier_log": "root_full_verify.log",
+  "written_by": "root/lead external drat-trim pid27612 (not our worker); preserved in our scratch dir",
+  "contains_s_verified": true,
+  "verification_time_s": 739.03,
+  "stdout_tail": "c parsing input formula with 372 variables and 20734 clauses\n\nc finished parsing\n\nc detected empty clause; start verification via backward checking\n\nc 12592 of 20734 clauses in core                            \n\nc 2342222 of 3987229 lemmas in core using 64356946 resolution steps\n\nc 0 RAT lemmas in core; 1879423 redundant literals in core lemmas\n\ns VERIFIED\n\nc verification time: 739.030 seconds"
+ }
+}
