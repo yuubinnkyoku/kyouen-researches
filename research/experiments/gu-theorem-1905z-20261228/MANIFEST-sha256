@@ -1,0 +1,10 @@
+MANIFEST-sha256 (gu-theorem-1905z-20261228, K3686 GU rider universal theorem)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+verification: check_gu_algebra.py ALL PASS (11,780 cells, BAD=0) + boundary ALL PASS; probe_gurider.py sandwich z*=3-m complete, mex closure BAD=0
+
+ead6721b695dc0237bd804c4cad2bfce66bbdee9737d4c7ef2371cf32476f69d  NOTES-guthm.md
+c0f8445462f8747829f8f476811d8e26a737ad93d809662997d2585bd8d2a1c1  check_gu_algebra.py
+9991e1a613499a770b90c4191dbc79ed8dbd26296ead8cb2385918abfede6340  probe_gurider.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+a7b0c96ee49211fb66fc21fed8cfe744942ae725f631a7db76fe56c3e2cd04dc  output/check_gu_algebra.txt
+2f11d20f2f62cf9a354eaab43f423dc5c1d8410bfc530acc9ecf61bc7d548fbd  output/probe_gurider.txt
