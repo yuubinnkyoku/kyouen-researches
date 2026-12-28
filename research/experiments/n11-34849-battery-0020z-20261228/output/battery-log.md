@@ -315,7 +315,7 @@
   961983 cold re-measurement first. Published tally stays 34/62,
   34 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed.
 
-- 18:05Z ck21 (r7, 1630z lane): keys 37/62 - +959669 +961983
+- 17:54Z ck21 (r7, 1630z lane): keys 37/62 - +959669 +961983
   +960118 all LOSS(2) @15M standard clean (  959669: gate pp1-pp4 node-exact
   6610324 4/4 result=2, third A/B pair-identical 7822155 /
   ttHits 4104921 / ttOv 3628201 clean result=2 - gate/third verdict
@@ -339,8 +339,22 @@
   owner's exclusive right; check.py/build.py not run (PC
   unreachable, scheduled task).
 
-- 18:06Z 1630z lane session end: runner r7 may die with this env;
-  in-flight 956697 + 907891 have no raws on main - resume-safe
-  cold. Next lane: re-bridge kit if env reset, check runner-r7.log
-  and done-* markers, publish completed keys as ck22+. Takeover
-  bar resets with ck21 publication (120 min from last publish).
+- 17:57Z timestamp corrigendum (1630z lane): the ck21 entry above
+  was first stamped 18:05Z from a drifted wall-clock estimate;
+  actual publish time of ck21 (e2afb4f6) was ~17:54Z (corrected
+  in-place). The premature "session end" note is withdrawn -
+  session still alive, runner r7 continues (956697 done 17:55:48Z,
+  690583 launched 17:55:48Z).
+
+- 17:58Z ck22 (r7, 1630z lane): keys 38/62 - +956697 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact
+  6240571 4/4 result=2, third A/B pair-identical 7357358 /
+  ttHits 3896120 / ttOv 3164358 clean result=2 - gate/third verdict
+  concordant; legal 108=108 PASS. Cold first
+  measurement.) 38 LOSS(2), WIN 0; fixed audit 38/38 PASS 0 FAIL
+  (audit-ck22-1758z.log). 907891 (launched 17:53:28Z) + 690583
+  (launched 17:55:48Z) in flight (runner r7, maxpar 2). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right; check.py/build.py not run (PC unreachable, scheduled
+  task).
