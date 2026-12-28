@@ -357,3 +357,41 @@ detached) on 810161 + 732075 cold; 7 queue keys after them
 board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+Takeover6 addendum (1415z long-term lane, 2026-12-28): early
+orphan takeover with disclosure - last publish ck37 43e682d5
+13:05:22Z (54/62), ~105 min silence at the 14:52Z pre-push
+re-check vs the ~120 min orphan bar; lane-death evidence: the
+1130z owner session's last commit anywhere is ck37 13:05:22Z
+(its knowledge entry is complete; runner r17 died with its
+session sandbox; the lane's per-key publish cadence is 5-10 min
+and no recovery publish followed the session end, while the
+18th-wave env reset hit the 1315z lane ~14:33Z), same
+early-takeover basis as the 0930z lane's 32518 takeover6 (57
+min) and the 1315z lane's 34070/34849/34848 early takeovers
+with disclosure. Bridge: 232/232 minimal-set files (kit core +
+54 done-key raw sets + raw-k18cal pair + battery-log)
+git-blob-sha1-exact against the main listing (the 122
+historical audit/k18cal/runner/slice logs left unbridged per
+the 0926z/1104z takeover precedent - immutable on main, not
+needed for audit/merge/runner); engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+keys-26781 62aad7b4). k18cal TAKEOVER6 bracket PASS 14:48:49Z
+(gate pp1/pp2 node-exact 2,794,769 result=2, third
+3,206,199/ttHits 1,825,665/ttOverwrites 66,792 clean). Fixed
+audit 54/54 PASS 0 FAIL (audit-takeover6-1415z.log). Lost
+in-flight only, resume-safe cold: 810161 (30M battery b1-b4
+all INDET @30M cap-exhaust per the r17-lost kit-local rows,
+unpublished, NOT a verdict; cold re-measure required; escalation
+note inherited: third INDET at 30M -> A30/B30, further INDET ->
+supp60 candidate manual addendum per the 947460 precedent) +
+625339 (launched 13:03:18Z, no done marker); zero
+completed-but-unpublished keys. Runner r18 launched 14:48:58Z
+(single instance via /proc cmdline check, maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) on 810161 + 625339 cold; 6
+queue keys after them (537830 164564 442920 357857 260415
+153930). Measurement ownership moves to the 1415z sandbox
+lineage; a foreign publish on this kit triggers yield per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.

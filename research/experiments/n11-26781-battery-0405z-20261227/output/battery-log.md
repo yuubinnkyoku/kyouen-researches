@@ -596,3 +596,30 @@
 - 54/62 done, 54 LOSS(2), WIN 0. Runner r17 continues (810161
   third phase after b1-b4 all INDET @30M cap-exhaust + 625339
   launched 13:03:18Z), STOP_AT_WIN active.
+
+## Takeover 6 (1415z long-term lane, 2026-12-28)
+
+- Early orphan takeover with disclosure: last publish ck37
+  43e682d5 13:05:22Z (54/62), ~105 min silence at the pre-push
+  re-check vs the ~120 min bar; the 1130z owner session is dead
+  (last commit anywhere 13:05:22Z, knowledge entry complete,
+  no recovery publish, 18th-wave reset wave ~14:33Z).
+- Bridge: 232/232 minimal-set files git-blob-sha1-exact (kit
+  core + 54 done-key raw sets + raw-k18cal pair + battery-log;
+  122 historical logs unbridged per the 0926z/1104z precedent);
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce / keys-26781 62aad7b4).
+- k18cal TAKEOVER6 bracket PASS 14:48:49Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 54/54 PASS 0 FAIL (audit-takeover6-1415z.log).
+- Lost in-flight only, resume-safe cold: 810161 (30M battery
+  b1-b4 all INDET @30M cap-exhaust, unpublished, NOT a verdict;
+  supp60 escalation note inherited per the 947460 precedent) +
+  625339 (launched 13:03:18Z, no done marker); zero
+  completed-but-unpublished keys.
+- Runner r18 launched 14:48:58Z on 810161 + 625339 cold (single
+  instance via /proc cmdline check, maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached); 6 queue keys after them.
+- 54/62 done, 54 LOSS(2), WIN 0. Measurement ownership moves to
+  the 1415z sandbox lineage; a foreign publish triggers yield.
