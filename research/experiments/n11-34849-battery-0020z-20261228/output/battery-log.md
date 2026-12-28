@@ -67,3 +67,14 @@
   both passes; third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
   clean), fixed audit 7/7 PASS 0 FAIL. 564776 + 494896 requeued cold;
   runner r2 relaunch after the recovery commit. 11x11 UNKNOWN.
+- 01:34:03Z 494896 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,882,014 4/4 result=2; third A/B
+  pair-identical 10,499,064 / ttHits 5,419,768 clean result=2;
+  legal 98=98 PASS; cold re-measure after env reset). 8/62 done,
+  8 LOSS(2), WIN 0.
+- 01:35:38Z 564776 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,193,284 4/4 result=2; third A/B
+  pair-identical 12,445,624 / ttHits 6,205,965 clean result=2;
+  legal 113=113 PASS; cold re-measure after env reset). 9/62 done,
+  9 LOSS(2), WIN 0; 946936 + 930771 in flight (runner r2);
+  fixed audit 9/9 PASS 0 FAIL.
