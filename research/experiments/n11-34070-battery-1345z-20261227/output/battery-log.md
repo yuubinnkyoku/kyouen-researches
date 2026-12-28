@@ -320,3 +320,17 @@
   12:27:01Z (956122 cold, legal 95=95 PASS) + gate60 c3/c4
   rerun 12:27:03Z. Published tally stays 20/62, 19 LOSS(2) + 1
   INDET-at-30M (947460), WIN 0.
+- 12:49Z 947460 gate60 addendum (1215z lane): gate c3 done
+  12:36:36Z + c4 done 12:46:41Z, both LOSS(2) @60M node-exact
+  37,536,881 (c1-c4 4/4 node-exact, matching the published
+  c1/c2; c3 is the deterministic re-run of the twice-lost
+  13th-wave kit-local c3). With the third A60/B60 LOSS(2)
+  @60M (4f1ae2d9), 947460 is now a two-impl LOSS(2) @60M
+  resolution - the kit's INDET-at-30M count drops to 0
+  pending-verdict keys. Post-addendum closure dry-run: 20
+  rows, 0 gate==third mismatches, 0 pair mismatches
+  (build_verdict_34070.py gate60-escalation fix, 674e94be).
+  Published tally: 20/62, 20 LOSS(2) (947460 resolved
+  two-impl @60M supp), WIN 0. Runner r10 continues: 956122
+  30M battery in flight (pp1-pp4 INDET budget-exact @15M,
+  b-phase running).
