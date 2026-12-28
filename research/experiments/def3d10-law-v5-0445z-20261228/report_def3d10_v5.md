@@ -88,8 +88,12 @@ K3603 パターン (両レーン独立抽出の同値検証) として扱うこ�
 
 CLAIM (機械検証済み経験則), NOT a theorem。DEF3-D10 法則 envelope s<=34、
 V5 電池 envelope s<=30。NEXT: DEF3-D9 (H(s-3,X,s-12)) の法則化 →
-DEF3-D10 自身の縦還元 (A子 DEF2-D9 点・B子 DEF2-D8 点は法則化済み、
-C子は DEF1-D10 点 H(s-1,X,s-11)、未法則化)、DEF3-D10 far-OOS s=35..37。
+DEF3-D10 自身の縦還元 (修正: A子=DEF3-D9 点 H(s-3,X,s-12)・
+B子=DEF3-D8 点 H(s-3,X,s-11)・C子=DEF4-D10 点 H(s-4,X,s-14)、
+いずれも未法則化。初出時に A子=DEF2-D9/B子=DEF2-D8/C子=DEF1-D10 と
+誤記していたのを訂正。子構造は DEF1-D9 V4'''・DEF2-D10 V5 と同じ
+パターン: A子=同 deficit・D-1、B子=同 deficit・D-2、C子=deficit+1・同D)、
+DEF3-D10 far-OOS s=35..37。
 
 11x11 空盤 UNKNOWN・verdicts 不消費・全 row adoption-pending scratch・
 WIN/LOSS adjudication は chain owner 専権・check.py/build.py 未実行
