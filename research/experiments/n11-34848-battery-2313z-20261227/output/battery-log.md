@@ -213,3 +213,19 @@
   Ownership returns to RELEASED (per the 18:52Z note) if this
   session dies before the next publish; a foreign publish triggers
   yield as usual.
+- 19:06:44Z 957742 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,362,191 4/4 result=2; third A/B
+  pair-identical 11,087,891 / ttHits 5,748,496 clean result=2 -
+  gate/third verdict concordant; legal 102=102 PASS; cold
+  re-measure launched 18:56:52Z on the re-bridged kit, pp1-pp2
+  node-exact 9,362,191 reproduces the pre-reset observation
+  bit-exact, per the 938947 precedent; runner log
+  slice-957742.log). 15/62 done, 15 LOSS(2), WIN 0; fixed audit
+  15/15 PASS 0 FAIL; k18cal RECOVERY2 bracket PASS on the
+  re-bridged kit (gate pp1/pp2 node-exact 2,794,769 result=2;
+  third 3,206,199/ttHits 1,825,665/ttOv 66,792). ck34 published
+  (done/gate/third/legal/slice-957742 + audit-ck34-1750z.log +
+  k18cal-recovery2-1750z.log + raw-k18cal updates). Next
+  candidates from the remaining 47. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
