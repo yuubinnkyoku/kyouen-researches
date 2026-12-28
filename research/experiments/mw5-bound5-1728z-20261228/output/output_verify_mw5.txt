@@ -1,0 +1,23 @@
+== L0: MW4/L3 classifiers vs engine (s in [4,17], z in {0,1,2,3}) ==
+L0 done: 4680 cells
+== L0b: DST spot checks (z in {3,4,5}, d = s-2, all X) ==
+L0b done: 1463 cells
+== L0c: EDGES vs engine ==
+L0c done: 57 cells
+== MW5 statement: mixed X, s in [4,17], z in {0..4} ==
+MW5 statement done: 4443 cells
+== L4 statement: no-1s multi-token X, s in [4,17], z in {0..4} ==
+L4 statement done: 1384 cells
+== KERNEL: MW5+L4 cells s in [4,12], z in {0..4} ==
+KERNEL done: 1177 cells
+== X1: GU (K3658) Sigma'=4 C-diagonal slice agreement ==
+X1 done: 275 cells
+== X2: BMK (K3661) m=6 slice agreement ==
+X2 done
+== X3: SL1'/SL2' slice checks (AO/ST child slices on bound-5) ==
+X3 done: 220 cells
+== X4: TT observation ((m,2,1^j) sandwich on its own diagonal c=j) ==
+X4 done: 689 cells (observation band, not a proof)
+
+TOTAL BAD = 0
+ALL PASS
