@@ -531,3 +531,25 @@ marker, verdict CSV, or other closure artifact modified.
 raw-third.txt was already complete (104 rows). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Corrigendum 2 (1905z lane, 2026-12-28 19:45Z, third-party xcheck
+finding): the corrigendum commit 8545f6e1 did NOT deliver its
+claimed rebuild - the raw-gate-passes.txt it pushed is 63,885
+bytes / 180 replay rows and still ends with the dangling 954143
+pp1 comment header (99 bytes SHORTER than the already-truncated
+closure version 3246dd0b's 63,984 bytes; the claimed
+"72,617-byte, 204-row" rebuild never landed on main). Found by
+the independent 1905z third-party xcheck
+(n11-33779-closure-xcheck-1905z-20261228: X1-X9 all PASS on the
+51 per-key raws, verdict CSV, k18cal pins, dual-service and the
+954144 WIN two-impl concordance; X10a FAIL on the merged file).
+Fix: raw-gate-passes.txt rebuilt as the exact byte-concatenation
+of the 51 published per-key gate files in kit priority order
+(72,495 bytes, 204 replay rows = 51 done keys x 4 passes; all
+267 kit raw files byte-size-verified against the main listing
+before the rebuild). No per-key file, done marker, verdict CSV,
+or other closure artifact modified. raw-third.txt was already
+complete (104 rows, X10b PASS). Post-fix xcheck re-run: 14/14
+PASS. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
