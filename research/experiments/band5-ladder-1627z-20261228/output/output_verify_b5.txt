@@ -1,0 +1,23 @@
+engine.py sha256 = 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248
+[PIN] engine.py = 952fcdae... OK (same blob as band234-ladder / dstab / twos-chain / threes-chain / grand-maxtoken / grand-unified / antiov kits)
+[V1] band-5 census s<=16: 12185 cells, bad=0 -> PASS
+[V2] edge cells R<=4 (in-domain) s<=16: 3646 cells bad=0; X-independence rows bad=0 -> PASS
+[V3] SIG(5) consistency s<=12: 2646 cells, 738 groups, inconsistent=0 -> PASS
+[V4] C10 (2,1^r) family same class: A=(2, 1, 1, 1) B=(2, 1, 1, 1, 1, 1) checked=5 diffs=0 expect_same=True -> OK
+[V4] C8 (2,2,1^r) family same class: A=(2, 2, 1, 1) B=(2, 2, 1, 1, 1) checked=6 diffs=0 expect_same=True -> OK
+[V4] C9 (3,1^r) family same class: A=(3, 1, 1) B=(3, 1, 1, 1) checked=5 diffs=0 expect_same=True -> OK
+[V4] C8 vs C9 both 2p: A=(2, 2, 1, 1) B=(3, 1, 1) checked=5 diffs=0 expect_same=True -> OK
+[V4] C3 2^c2 family same class: A=(2, 2, 2) B=(2, 2, 2, 2) checked=6 diffs=0 expect_same=True -> OK
+[V4] C6 (2,2,1)=0 vs C7 (2,2,2,1)=2p: A=(2, 2, 1) B=(2, 2, 2, 1) checked=5 diffs=1 expect_same=False -> OK
+[V4] C6 (2,2,1)=0 vs C8 (2,2,1,1)=2p: A=(2, 2, 1) B=(2, 2, 1, 1) checked=5 diffs=1 expect_same=False -> OK
+[TAMPER] t1 C3-2^c2=1: bad=20 -> DETECTED
+[TAMPER] t2 C6-exc-removed: bad=1 -> DETECTED
+[TAMPER] t3 C8-(2,2,1^r)=1: bad=35 -> DETECTED
+[TAMPER] t4 C9-(3,1^r)=1: bad=36 -> DETECTED
+[TAMPER] t5 C10-(2,1^r)=2p: bad=36 -> DETECTED
+[TAMPER] t6 R4-allones=0: bad=9 -> DETECTED
+[TAMPER] t7 R3-edge=0: bad=268 -> DETECTED
+[TAMPER] t8 C2-all>=3=0: bad=187 -> DETECTED
+[TAMPER] t9 engine-C-noXOR: bad=788 -> DETECTED
+
+RESULT: ALL PASS (V1 12185 theorem census cells, V2 edges, V3 SIG(5), V4 class probes, TAMPER 9/9)
