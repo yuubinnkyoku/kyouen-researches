@@ -118,3 +118,21 @@ battery).
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+Takeover3 stake (2136z long-term lane, 2026-12-28, 22:50Z): orphan
+takeover - last publish resume note 0a9c01fc 19:27:19Z, ~3h23m
+silent vs the 120-min bar (the owning 1807z lane also went silent on
+6526 at 20:01:58Z; 6526 was taken over as takeover9 earlier this
+session). Published state: 2/63 done (198821, 273873), 2 LOSS(2),
+WIN 0. Lost in-flight (unpublished, resume-safe cold, twice lost to
+the 20th and 21st waves): 323428 (HEAVY key, 12741-kit prior
+INDET@30M+60M supp, ~100 min projected, full escalation ladder
+expected) + 323437. Plan: minimal runner-set bridge (scripts 8 +
+input 2 + 2 done markers + 2x4 per-key raws + raw-k18cal pair + kit
+docs; history logs not re-fetched, partial bridge disclosed per the
+34849 takeover6 precedent) -> k18cal TAKEOVER3 bracket -> fixed
+audit 2/2 -> runner r6 (maxpar 2, STOP_AT_WIN, budget, setsid) on
+323428 + 323437 cold. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
