@@ -440,3 +440,27 @@ expected, runner maxpar 2 STOP_AT_WIN on 810161 + 153930 cold.
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+
+Takeover8 stake (2136z long-term lane, 2026-12-28, 21:50Z): orphan
+takeover - last publish 810161 supp60 addendum 78ac7679 18:52:48Z,
+~2h55m silent vs the 120-min bar (34849 takeover6 a1d7b8e8
+precedent; pre-push re-check: no 26781 commit since). Published
+state at takeover: 62/62 done, 61 LOSS(2), WIN 0, 1 INDET-at-30M
+(810161: gate INDET @15M+30M budget-exact, third INDET @30M+60M
+runlimit:cap). Plan per the inherited supp60 addendum escalation
+note: (1) full kit bridge (per-key raws + done markers + scripts
++ input; history audit/k18cal/runner logs not re-fetched,
+partial-bridge disclosure per the 34849 takeover6 precedent),
+(2) k18cal TAKEOVER8 bracket (engine pins verified this session:
+jsreplay 845856175d..., third_impl 08ea958ff59c..., k18.csv
+ece228430fce..., keys-26781 62aad7b4...), (3) fixed audit 62/62
+expected, (4) gate c1-c4 @60M battery on 810161
+(supp60-956122-resume.sh precedent, gate side only - third
+A60/B60 @60M already published 78ac7679), (5) closure pipeline
+(merge_raw -> build_verdict -> verdict CSV -> k18cal END ->
+closure publish), with the build_verdict gate60-escalation fix
+(674e94be, 34070 kit) ported if the 26781 builder predates it.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.

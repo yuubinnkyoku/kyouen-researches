@@ -787,3 +787,20 @@
 - Fixed audit re-run after the supp60 rows: 62/62 PASS 0 FAIL
   (audit-supp60-1700z.log; A60/B60 add no WIN row, the
   capres=30M escalation record is unchanged).
+
+
+## Takeover8 stake (2136z long-term lane, 2026-12-28)
+
+- Orphan takeover: last publish 810161 supp60 addendum 78ac7679
+  18:52:48Z, ~2h55m silent vs the 120-min bar. Published state:
+  62/62 done, 61 LOSS(2), WIN 0, 1 INDET-at-30M (810161).
+- Plan: full bridge -> k18cal TAKEOVER8 bracket -> fixed audit
+  62/62 -> gate c1-c4 @60M on 810161 (supp60-956122-resume.sh
+  precedent; third A60/B60 @60M already published) -> closure
+  pipeline (merge_raw -> build_verdict -> verdict CSV -> k18cal
+  END -> closure publish). History logs (audit/k18cal/runner)
+  not re-fetched: partial bridge disclosed per the 34849
+  takeover6 precedent.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
