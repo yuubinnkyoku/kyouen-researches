@@ -372,3 +372,12 @@
   note so the next lane can finish the trap key without re-deriving the
   escalation commands. Not executed this session (A30/B30 not yet
   reached); run order documented in the script header.
+- 18:29:23Z 956123 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,987,151 4/4 result=2; third A/B
+  pair-identical 13,373,720 / ttHits 6,456,823 / ttOverwrites
+  9,179,416 clean result=2 - gate/third verdict concordant; legal
+  105=105 PASS; cold first measurement). 21/62 done, 21 LOSS(2),
+  WIN 0; fixed audit 21/21 PASS 0 FAIL. 956122 pp1-pp4 INDET @15M
+  budget-exact (nodes 15,000,000, 4/4) -> 30M battery b1-b4 in
+  flight (runner r12, expected per the 1215z b1/b2 record); 905573
+  in flight.
