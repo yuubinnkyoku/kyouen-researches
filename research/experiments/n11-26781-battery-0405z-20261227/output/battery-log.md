@@ -421,3 +421,11 @@
 - 46/62 done, 46 LOSS(2), WIN 0; runner r12 continues (810161
   30M battery in flight + 828058 launched 04:04:38Z),
   STOP_AT_WIN active.
+- 04:14:15Z KEY_DONE 828058 (runner r12 second key): LOSS(2)
+  @15M standard clean. Gate pp1-pp4 node-exact 5,506,202 4/4
+  result=2; third A/B pair-identical 6,494,147 / ttHits
+  3,412,233 clean; legal 115=115. Fixed audit 47/47 PASS 0
+  FAIL (audit-ck30-0345z.log).
+- 47/62 done, 47 LOSS(2), WIN 0; runner r12 continues (810161
+  30M battery in flight + 827215 launched 04:14:15Z),
+  STOP_AT_WIN active.
