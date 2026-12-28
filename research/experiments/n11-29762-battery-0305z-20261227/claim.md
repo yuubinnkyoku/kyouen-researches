@@ -444,3 +444,21 @@ kit triggers yield per the first-claim precedent. 11x11 empty
 board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Recovery5 addendum (1030z long-term lane, 2026-12-28): 17th-wave
+env reset (~11:06-11:09Z) wiped the work tree with runner r16
+mid-flight (launched 10:56:40Z on 496101 + 887629 cold);
+in-flight 496101 (30M battery WIN-candidate re-measure, no
+done marker) + 887629 (15M pp phase, no done marker)
+resume-safe cold; zero completed-but-unpublished keys. Kit
+re-bridged from main (17/17 done markers + kit docs/scripts/
+input git-blob-exact; engine pins unchanged: jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+keys-29762 beede47c). k18cal RECOVERY5 bracket PASS 11:15:15Z
+(gate pp1/pp2 node-exact 2,794,769 result=2, third
+3,206,199/ttHits 1,825,665/ttOv 66,792 clean). Runner r17
+relaunched 11:15:15Z (single instance via /proc cmdline
+check, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) on 496101 + 887629 cold. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
