@@ -215,3 +215,28 @@ STOP_AT_WIN, budget 100000s, setsid detached) on 810161 +
 done, 44 LOSS(2), WIN 0. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Takeover3 addendum (0345z lane, 2026-12-28, 03:57Z): orphan
+takeover3 - last battery publish ck28 8a63bbac 23:46:13Z
+(~4h10m silence vs the ~120 min orphan bar; 12741/23766/20117/
+29762/33069/30541 takeover precedents); runner r11 died with
+the 2150z session sandbox; in-flight 810161 (30M battery
+b-phase, no done marker) + 828848 (not started) resume-safe
+cold, zero measured-evidence loss. Published ground truth
+45/62 done, 45 LOSS(2), WIN 0. Kit re-bridged 282/282 git
+blob SHA-1 exact from main (kit scripts/input/claim + 45 done
+markers + per-key gate/legal/third/slice raws + battery-log +
+raw-k18cal pair + historical audit/k18cal/runner logs);
+engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce / keys-26781 62aad7b4).
+k18cal TAKEOVER3 bracket PASS 03:55:42Z (gate pp1/pp2
+node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean). Fixed audit 45/45 PASS 0 FAIL
+(audit-takeover3-0345z.log). Runner r12 next (single instance
+via /proc cmdline check, maxpar 2, STOP_AT_WIN, budget
+100000s, setsid detached) on 810161 + 828848 cold.
+Measurement ownership moves to the 0345z sandbox lineage; a
+foreign publish on this kit triggers yield per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.

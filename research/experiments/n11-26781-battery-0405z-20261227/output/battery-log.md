@@ -394,3 +394,21 @@
 - 45/62 done, 45 LOSS(2), WIN 0; runner r11 continues (810161
   30M battery in flight + 828848 launched 23:37:58Z), STOP_AT_WIN
   active.
+
+## Takeover3 (0345z lane, 2026-12-28)
+
+- Orphan takeover3: last publish ck28 8a63bbac 23:46:13Z
+  (~4h10m silence vs the ~120 min orphan bar); runner r11 died
+  with the 2150z session sandbox; in-flight 810161 + 828848
+  resume-safe cold, zero measured-evidence loss
+  (publish-as-you-go held through the 9th-wave resets).
+- Kit re-bridged 282/282 git blob SHA-1 exact; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4).
+- k18cal TAKEOVER3 bracket PASS 03:55:42Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 45/45 PASS 0 FAIL (audit-takeover3-0345z.log).
+- 45/62 done, 45 LOSS(2), WIN 0; runner r12 launching on
+  810161 + 828848 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached).
