@@ -96,3 +96,35 @@ battery).
   this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## takeover (2305z lane, 2026-12-28 ~23:10Z): orphan takeover from the 1905z lane
+
+- Ownership evidence: the 1905z lane's last publish for this battery is
+  1182b081 20:59:01Z (evidence-protection partials, done keys
+  unchanged 7/63); silence since = ~2h10m, past the 120-min ownership
+  bar (~22:59Z) as of 23:07Z. Pre-push re-check at main 787d8626
+  (23:08:05Z): 0 "10897" commits since 1182b081; no foreign claim.
+  Fleet at stake: 6526 (2136z lane, ck16 787d8626 23:08:05Z, 18/63),
+  9399 (2136z lane, takeover3 resume 05f24c7f 22:54:11Z, r6 in
+  flight), 34848 (2050z lane, ck37 378e1455 22:36:42Z, 18/62), 34070
+  (2050z lane, ck17 0bff7064 22:44:51Z, 25/62), 34849 (2254z lane,
+  takeover7 stake fb75825c 22:56:53Z + resume 6be3c20e 23:05:43Z);
+  closed: 32518, 33069, 33779, 8459, 29762, 26781. 10897 is the only
+  bar-exceeded orphan; takeover per the 9399/34849 precedent.
+- Bridge: 62/62 published kit files fetched and git-blob-SHA-1-verified
+  byte-exact against the main listing (docs 4 + input 2 + scripts 8 +
+  output/raw 48). Engine pins verified locally (sha256): jsreplay
+  845856175d... / third_impl 08ea958ff59c... / k18.csv ece228430fce...
+  / keys-10897 2d2e7c05...
+- Plan: k18cal TAKEOVER bracket, fixed audit (7/7 expected), runner r3
+  (parallel_slice_10897.sh, maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached) over the 56 unmeasured keys in published priority
+  order. Known heavy keys disclosed: 383894 (gate 4/4 res=2 @15M
+  published, third A/B @15M INDET runlimit:cap published -> A30/B30
+  @30M escalation cold-resume via skip-grep) and 383885 (gate pp1-pp3
+  @15M INDET published -> 30M battery b1-b4 cold-resume). Both
+  resume-safe cold; no done-key evidence depends on local state.
+- 10897 measurement ownership: 2305z lane; a foreign publish on this
+  battery triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
