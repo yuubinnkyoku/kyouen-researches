@@ -400,3 +400,61 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover8 (2050z lane) - 2026-12-28
+
+- Ownership basis: the 1750z lane's ~18:52Z recovery note (e1306597)
+  RELEASED 34070 measurement ownership (33069 recovery-note precedent
+  257acfa0, no 120-min bar); its 19:04Z re-claim (3de3e5f9) was a
+  one-key cold re-measure + ck publish (685231 -> ck13 531cf1ff
+  19:10:37Z) whose own terms return ownership to RELEASED when the
+  session dies before the next publish. At the 21:09Z pre-stake
+  re-check the 1750z session had been silent ~120 min (21st env-reset
+  wave basis as 34848) and no foreign publish touched this kit since
+  19:10Z (path-filtered commit check). Disclosed in-flight state at
+  the 1750z death: 956122 had legal + pp1-pp4 @15M + b1 @30M
+  published (ck12 14097456 partials) and its r12 b2 @30M pass died
+  unpublished (slice-956122.log shows b1 done 18:38:41Z, nothing
+  after) - resume-safe cold via skip-grep; 6806 partial lost
+  mid-pp-phase (resume-safe cold).
+- Kit rebuilt from main: all wanted kit files git-blob-sha1-exact
+  against the main listing (0 missing, 0 mismatch; scripts 8 / input 2
+  / kit-root docs incl. gate60-resume.sh + supp60-956122-resume.sh +
+  anomaly-955799-956052-resolution.md / battery-log / per-key raw:
+  done 23 + gate 24 incl. the 956122 partials + third 23 + the
+  raw-k18cal pair); jsreplay.js / third_impl.js / k18.csv carried
+  from the same-session 34848 bridge with sha equality confirmed,
+  the rest fetched from main. Engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / keys-34070 aec2d424).
+  Observed (pre-existing on main, not introduced by this bridge): the
+  MANIFEST-sha256 entry for scripts/build_verdict_34070.py is stale
+  vs the current file (the 674e94be gate60 fix updated the script
+  without regenerating the MANIFEST; the current main blob is
+  byte-identical to this bridge's copy, sha256 4108c19c, re-verified
+  at the 21:11Z pre-stake check); claim.md / battery-log.md /
+  raw-k18cal-* MANIFEST entries are stale the same way as 34848.
+- Fixed audit 23/23 PASS 0 FAIL on the bridged state (root-level copy
+  invocation, script copied to kit root, run, removed; script
+  unmodified; audit-takeover8-2050z.log).
+- k18cal TAKEOVER8 bracket PASS 21:07:15Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; bracket stdout captured with a K18CAL
+  grep filter - node UNDICI warning boilerplate omitted at capture,
+  raw evidence rows appended to raw-k18cal-gate.txt /
+  raw-k18cal-third.txt; k18cal-takeover8-2050z.log).
+- Runner r13 relaunch (parallel_slice_34070.sh, maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached; started 21:12:06Z, first wave
+  956122 resume + 6806 cold; runner-r13.log). The 956122 resume is
+  runner-owned per the 1750z r12 precedent: measure_one skip-grep
+  completes b2-b4 @30M + third A/B @30M + A30/B30 @30M and writes the
+  done marker (expected INDET-at-30M shape per the 947460 precedent);
+  if the A30/B30 pair is INDET, supp60-956122-resume.sh runs c1-c4
+  @60M gate + A60/B60 @60M third (~100-105 min cold per the 1515z
+  structural-trap analysis) with evidence-protection partial
+  publishes of each completed 60M pass. This host also runs the 34848
+  runner r9 maxpar 2 - 4 node processes on 2 cores, within the
+  ~4-parallel lane guideline.
+- 34070 measurement ownership moves to the 2050z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

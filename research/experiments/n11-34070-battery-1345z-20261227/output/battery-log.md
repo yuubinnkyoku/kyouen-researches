@@ -447,3 +447,16 @@
   candidate. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 21:13Z takeover8 (2050z lane): orphan takeover per the 18:52Z
+  RELEASED note (1750z session dead after ck13 19:10:37Z, 21st
+  env-reset wave; no foreign publish since, path-filtered re-check
+  21:09Z). Bridge all-wanted git-blob-sha1-exact; engine pins
+  verified; fixed audit 23/23 PASS 0 FAIL (audit-takeover8-2050z.log);
+  k18cal TAKEOVER8 bracket PASS 21:07:15Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). Runner r13 maxpar 2
+  relaunched 21:12:06Z (956122 resume via skip-grep + 6806 cold);
+  supp60-956122-resume.sh path armed on the done marker with
+  evidence-protection partials per pass. Published tally stays 23/62,
+  23 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
