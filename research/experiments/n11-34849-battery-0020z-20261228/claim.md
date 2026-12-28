@@ -204,3 +204,31 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover 5 (1630z long-term lane, 2026-12-28 16:52Z)
+
+- Fifth takeover of this battery (1315z owner lane dead): the 1315z
+  lane's last publish on this kit is ck15 d197549e 14:21:01Z and no
+  publish followed for ~2h31m at the 16:52Z pre-stake re-check, past
+  the ~120 min orphan bar; the 1315z sandbox died in the same owner
+  death that grounded the 1515z lane's 33069 takeover10 (15:13Z). The
+  r5 in-flight next key (launched after 961771, no raws on main) is
+  resume-safe cold re-measurement.
+- Bridge: 166/166 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before the
+  bracket (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34849 a19fa050 prestage pin). Fixed audit
+  24/24 PASS 0 FAIL on the bridged state (root-level copy invocation,
+  script unmodified; audit-takeover5-1650z.log).
+- k18cal TAKEOVER5 bracket PASS 16:50:53Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean).
+- Runner r6 relaunch after this stake (parallel_slice_34849.sh,
+  maxpar 2 - solo host, 2 node processes on 2 cores within the
+  ~4-parallel lane guideline; STOP_AT_WIN, budget 100000s, setsid
+  detached; 961883 cold re-measured first).
+- 34849 measurement ownership moves to the 1630z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

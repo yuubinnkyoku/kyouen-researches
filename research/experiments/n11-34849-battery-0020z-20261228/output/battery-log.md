@@ -223,3 +223,14 @@
   PASS). 24 LOSS(2), WIN 0; fixed audit 24/24 PASS 0 FAIL
   (audit-ck15-1315z.log). Runner r5 continues: next key
   launching, STOP_AT_WIN active.
+
+- 16:52Z TAKEOVER5 (1630z lane): the 1315z lane is dead (last publish
+  ck15 d197549e 14:21:01Z, ~2h31m silent at the 16:52Z pre-stake
+  re-check, past the 120 min orphan bar). Kit rebuilt from main:
+  166/166 files git-blob-sha1-exact, engine pins sha256-verified,
+  fixed audit 24/24 PASS 0 FAIL. k18cal TAKEOVER5 bracket PASS
+  16:50:53Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean). In-flight r5 next key (961883,
+  no raws on main) resume-safe cold. Runner r6 maxpar 2 relaunched
+  after the stake (961883 cold first). Published tally stays 24/62,
+  24 LOSS(2), WIN 0.
