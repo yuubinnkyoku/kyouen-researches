@@ -6,12 +6,6 @@ Log: `research/log/2026-12-28-d3d4-shapes-def4d6chain.md`
 
 Engine: pinned `engine.js` (sha256 865b2f7168e311792d9c49dd1e96a0ae7f30db6e372631a8d948493dca29b48d, git-blob 563e361faf), byte-identical to the K3626 kit copy, re-fetched and re-verified after the environment reset.
 
-Kit note: the per-law census/check/OOS/far-OOS scripts for the three laws
-(def5d6, def4d4, def5d3) are deterministic templates; `gen_scripts.sh`
-regenerates all 15 of them verbatim (single source of truth, following the
-0745z lane's parameterized census.js convention), so only the generator is
-kept in the kit. All other scripts are per-file as in K3626.
-
 ## Results
 
 1. **DEF4-D4 full-class law (NEW).** H(s-4, X, s-8), s>=8, value function

@@ -21,7 +21,7 @@ const out = fs.createWriteStream('census_${law}_s${smin}_24.jsonl');
 let n = 0;
 for (let s = ${smin}; s <= 24; s++) {
   for (const X of partitions(s)) {
-    out.write(JSON.stringify({ s, X: X.join(','), v: H(s - ${kap}, X, s - ${kap} - ${d}) }) + '\\n');
+    out.write(JSON.stringify({ s, X: X.join(','), v: H(s - ${kap}, X, s - ${kap} - ${d}) }) + '\n');
     n++;
   }
 }
@@ -35,7 +35,7 @@ const { ${law}claim } = require('./claims_${law}.js');
 const fs = require('fs');
 const file = process.argv[2];
 let n = 0, bad = 0;
-for (const line of fs.readFileSync(file, 'utf8').trim().split('\\n')) {
+for (const line of fs.readFileSync(file, 'utf8').trim().split('\n')) {
   const row = JSON.parse(line);
   const X = row.X.split(',').map(Number);
   const c = ${law}claim(row.s, X);
@@ -103,16 +103,16 @@ EOJS
 for s in 31 32 33 34; do
   k=0
   while :; do
-    out=\\$(node --max-old-space-size=1536 faroos_${law}_chunk.js \\$s \\$k)
-    echo \"\\$out\"
-    case \"\\$out\" in
-      *\" END\") break;;
+    out=\$(node --max-old-space-size=1536 faroos_${law}_chunk.js \$s \$k)
+    echo "\$out"
+    case "\$out" in
+      *" END") break;;
     esac
-    case \"\\$out\" in
-      *\"bad=0\") :;;
-      *) echo \"BAD DETECTED\"; exit 1;;
+    case "\$out" in
+      *"bad=0") :;;
+      *) echo "BAD DETECTED"; exit 1;;
     esac
-    k=\\$((k+1))
+    k=\$((k+1))
   done
 done
 echo FAROOS_ALL_DONE
