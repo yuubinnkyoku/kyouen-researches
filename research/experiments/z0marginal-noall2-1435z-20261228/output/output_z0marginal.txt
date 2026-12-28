@@ -1,0 +1,112 @@
+=== cmd: python3 -u z0marginal.py sanity ===
+z0marginal.py sanity - M0 agreement / M0T tamper / M4 witness detection
+M0 Hds vs raw H: 19584 cells (s<=12, z<=3, d<=18), mismatches: 0
+M0T tamper: broken shortcut ((s+1) mod 2) mismatches on the same box: 16105 (detection power PROVEN)
+M4 witnesses: z=1 (1,1,1)@d=1 detected=True ; z=2 (3)@d=1 detected=True ; z=0 small box (s<=12, d<=8) all-AB-2 hits: 0
+sanity verdict: M0 PASS / M0T PASS / M4 PASS (0.2s)
+exit=0
+=== cmd: python3 -u z0marginal.py chunk 21 24 ===
+z0marginal.py chunk s in [21, 24]
+  s=21 done 0.8s (Hds states 248788)
+  s=22 done 1.3s (Hds states 345308)
+M1 ALL-AB-2 HIT: s=23 X=(7, 3, 3, 3, 3, 2, 1, 1) d=1 R=24 (even)
+M1 ALL-AB-2 HIT: s=23 X=(4, 4, 4, 4, 4, 1, 1, 1) d=1 R=24 (even)
+  s=23 done 1.9s (Hds states 475104)
+M1 ALL-AB-2 HIT: s=24 X=(4, 4, 4, 4, 4, 1, 1, 1, 1) d=2 R=26 (even)
+  s=24 done 2.9s (Hds states 648140)
+M1 mixed-X full-window census s in [21,24]: 86771 cells, all-AB-2 hits: even-R 3, odd-R 0
+M2 pure-stock window (1^k, d in [1,k-3]) s in [21,24]: 78 cells, hits: 0 (AO predicts 0)
+M3 boundary overshoot (d in {s-3, s-2}) s in [21,24]: 9240 cells, hits: 0 (DS-WIN/DS-NO2 predict 0)
+chunk [21,24] verdict: M1 FAIL / M2 PASS / M3 PASS (3.0s, Hds states 665231)
+exit=0
+=== cmd: python3 -u z0marginal.py chunk 25 27 ===
+z0marginal.py chunk s in [25, 27]
+  s=25 done 3.4s (Hds states 877639)
+  s=26 done 5.2s (Hds states 1179725)
+M1 ALL-AB-2 HIT: s=27 X=(8, 3, 3, 3, 3, 3, 3, 1) d=1 R=28 (even)
+  s=27 done 8.0s (Hds states 1575460)
+M1 mixed-X full-window census s in [25,27]: 163874 cells, all-AB-2 hits: even-R 1, odd-R 0
+M2 pure-stock window (1^k, d in [1,k-3]) s in [25,27]: 69 cells, hits: 0 (AO predicts 0)
+M3 boundary overshoot (d in {s-3, s-2}) s in [25,27]: 14802 cells, hits: 0 (DS-WIN/DS-NO2 predict 0)
+chunk [25,27] verdict: M1 FAIL / M2 PASS / M3 PASS (8.2s, Hds states 1608144)
+exit=0
+=== cmd: python3 -u z0marginal.py chunk 28 30 ===
+z0marginal.py chunk s in [28, 30]
+  s=28 done 9.2s (Hds states 2090618)
+  s=29 done 14.4s (Hds states 2758282)
+  s=30 done 22.0s (Hds states 3618787)
+M1 mixed-X full-window census s in [28,30]: 348986 cells, all-AB-2 hits: even-R 0, odd-R 0
+M2 pure-stock window (1^k, d in [1,k-3]) s in [28,30]: 78 cells, hits: 0 (AO predicts 0)
+M3 boundary overshoot (d in {s-3, s-2}) s in [28,30]: 27768 cells, hits: 0 (DS-WIN/DS-NO2 predict 0)
+chunk [28,30] verdict: M1 PASS / M2 PASS / M3 PASS (22.5s, Hds states 3681713)
+exit=0
+=== cmd: python3 -u z0marginal.py chunk 31 31 ===
+z0marginal.py chunk s in [31, 31]
+M1 ALL-AB-2 HIT: s=31 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1) d=3 R=34 (even)
+  s=31 done 27.1s (Hds states 4723491)
+M1 mixed-X full-window census s in [31,31]: 184707 cells, all-AB-2 hits: even-R 1, odd-R 0
+M2 pure-stock window (1^k, d in [1,k-3]) s in [31,31]: 28 cells, hits: 0 (AO predicts 0)
+M3 boundary overshoot (d in {s-3, s-2}) s in [31,31]: 13682 cells, hits: 0 (DS-WIN/DS-NO2 predict 0)
+chunk [31,31] verdict: M1 FAIL / M2 PASS / M3 PASS (27.7s, Hds states 4793048)
+exit=0
+=== cmd: python3 -u z0fast.py 32 32 ===
+z0fast.py census s in [32, 32] (bytes engine, DS-shortcut, dict-int memo)
+F0 Hb vs raw H agreement: 19584 cells (s<=12, z<=3, d<=18), mismatches: 0
+F1 ALL-AB-2 HIT: s=32 X=(8, 4, 4, 4, 4, 3, 1, 1, 1, 1, 1) d=4 R=36 (even)
+F1 ALL-AB-2 HIT: s=32 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1, 1) d=4 R=36 (even)
+  s=32 done 40.5s (memo 6144202)
+F1 mixed-X full-window census s in [32,32]: 233744 cells, hits: 2
+F2 raw re-verify: s=32 X=(8, 4, 4, 4, 4, 3, 1, 1, 1, 1, 1) d=4 R=36 all-AB-2=True cellH=0
+F2 raw re-verify: s=32 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1, 1) d=4 R=36 all-AB-2=True cellH=0
+F2 raw re-verification: 2/2 hits confirmed (cell value must be 0)
+z0fast [32,32] verdict: PASS (40.7s, memo 6144202)
+exit=0
+=== cmd: python3 -u z0fast.py 33 33 ===
+z0fast.py census s in [33, 33] (bytes engine, DS-shortcut, dict-int memo)
+F0 Hb vs raw H agreement: 19584 cells (s<=12, z<=3, d<=18), mismatches: 0
+  s=33 done 53.6s (memo 7940326)
+F1 mixed-X full-window census s in [33,33]: 294118 cells, hits: 0
+F2 raw re-verification: 0/0 hits confirmed (cell value must be 0)
+z0fast [33,33] verdict: PASS (53.7s, memo 7940326)
+exit=0
+=== cmd: python3 -u z0fast.py 34 34 ===
+z0fast.py census s in [34, 34] (bytes engine, DS-shortcut, dict-int memo)
+F0 Hb vs raw H agreement: 19584 cells (s<=12, z<=3, d<=18), mismatches: 0
+  s=34 done 73.2s (memo 10216473)
+F1 mixed-X full-window census s in [34,34]: 369270 cells, hits: 0
+F2 raw re-verification: 0/0 hits confirmed (cell value must be 0)
+z0fast [34,34] verdict: PASS (73.4s, memo 10216473)
+exit=0
+=== RAW-ENGINE verification of all 7 census hits (no DS shortcut) ===
+s=23 X=(7, 3, 3, 3, 3, 2, 1, 1) d=1 R=24: O=[2] cellH=0 -> CONFIRMED
+s=23 X=(4, 4, 4, 4, 4, 1, 1, 1) d=1 R=24: O=[2] cellH=0 -> CONFIRMED
+s=24 X=(4, 4, 4, 4, 4, 1, 1, 1, 1) d=2 R=26: O=[2] cellH=0 -> CONFIRMED
+s=27 X=(8, 3, 3, 3, 3, 3, 3, 1) d=1 R=28: O=[2] cellH=0 -> CONFIRMED
+s=31 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1) d=3 R=34: O=[2] cellH=0 -> CONFIRMED
+s=32 X=(8, 4, 4, 4, 4, 3, 1, 1, 1, 1, 1) d=4 R=36: O=[2] cellH=0 -> CONFIRMED
+s=32 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1, 1) d=4 R=36: O=[2] cellH=0 -> CONFIRMED
+all-7 raw verification: ALL CONFIRMED
+
+=== family probe P1: X=(4,4,4,4,4,1^j) @ d=j-2 (raw engine) ===
+j=3 s=23 d=1 R=24: all-AB-2=True O=[2]
+j=4 s=24 d=2 R=26: all-AB-2=True O=[2]
+j=5 s=25 d=3 R=28: all-AB-2=False O=[0, 2]
+j=6 s=26 d=4 R=30: all-AB-2=False O=[1, 2]
+j=7 s=27 d=5 R=32: all-AB-2=False O=[0, 2]
+j=8 s=28 d=6 R=34: all-AB-2=False O=[1, 2]
+j=9 s=29 d=7 R=36: all-AB-2=False O=[0, 2]
+
+=== family probe P2: X=(m,3^k,1^j) @ d=1, s<=30, even R (raw engine) ===
+ALL-AB-2: s=27 X=(8, 3, 3, 3, 3, 3, 3, 1) d=1
+P2 total: 1
+
+=== family probe P3: head (8,4^4) with tails, d=tail relation (raw engine) ===
+(8,4^4,2,2,1^3) s=31 d=3 R=34 ALL-AB-2
+(8,4^4,2,2,1^4) s=32 d=4 R=36 ALL-AB-2
+(8,4^4,3,1^5) s=32 d=4 R=36 ALL-AB-2
+P3 done
+
+=== family probe P4: (m,3^4,2,1^2) @ d=1 variants (raw engine) ===
+ALL-AB-2: X=(7, 3, 3, 3, 3, 2, 1, 1) s=23 d=1
+ALL-AB-2: X=(7, 3, 3, 3, 3, 2, 1, 1) s=23 d=1 (j=2)
+P4 done

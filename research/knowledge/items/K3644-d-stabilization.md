@@ -14,7 +14,7 @@ relations:
   note: 定理 ST の末尾定数 (m mod 2) と P(z) コーナー (d ≤ z−1) も DS の特殊ケース。両閉形式の対照 (mod-4 周期 vs mod-2 コーナー) は有限スパイク窓の内部構造の差
 - type: related
   target: K3642
-  note: 系 DS-NO2/DS-WIN: d ≥ max(1, s+z−2) では 2 ∉ O が全 z で無条件成立し、全 A/B子 2 構成は混合 X で d ≤ s+z−4、純ストックで d ≤ s+z−3 に閉じ込められる。z=0 NO-ALL2 の未解決部分は混合 X・s ≥ 21・d ≤ s−4 のみ
+  note: 系 DS-NO2/DS-WIN: d ≥ max(1, s+z−2) では 2 ∉ O が全 z で無条件成立し、全 A/B子 2 構成は混合 X で d ≤ s+z−4、純ストックで d ≤ s+z−3 に閉じ込められる。z=0 NO-ALL2 の開放部 (混合 X・s ≥ 21) は z0marginal センサスで解決済み: s=23 に最初の O={2} 構成が現れ NO-ALL2 は反例 (K3642 訂正3)。7 構成はすべて窓 d ≤ s−4 内で DS-WIN と整合
 - type: related
   target: K3640
   note: EV 法則 (偶 R で S が 0 と 1 を両方含まない) と対をなす大域法則: 安定域ではオプション集合が単一値 {1 XOR (s mod 2)} に崩壊する
@@ -31,6 +31,9 @@ artifacts:
 - path: research/experiments/z1census-noall2-1710z-20261228/output/output_z1census.txt
   role: output
   note: 系 DS-WIN の窓検査 (C5: z=1..4 で 184 構成 0 違反) を含む。K3642 強形 z=1 反例の記録でもある
+- path: research/experiments/z0marginal-noall2-1435z-20261228/output/output_z0marginal.txt
+  role: output
+  note: z=0 行でも DS-WIN 窓の遵守を確認 (7 構成すべて d ≤ 4 ≤ s−4)。z=0 O={2} 構成の最初の記録 (K3642 訂正3)
 date: 2026-12-28
 ---
 
@@ -92,7 +95,10 @@ A子境界を正確に達成 (ST-2)。
 
 **z=0 NO-ALL2 への帰結**: z=0 では純ストックは AO で完全証明済みなので、
 残る未解決は混合 X・d ≤ s−4 のみ。o2census (s ≤ 20, d ≤ 16) は d ≤ s−4 ≤ 16 を
-全域被覆しているため、**z=0 NO-ALL2 は s ≤ 20 で完全検証済み、s ≥ 21 が開放**。
+全域被覆しているため、z=0 NO-ALL2 は s ≤ 20 で完全検証済み、s ≥ 21 が開放
+だった。(この開放部分は z0marginal センサス (1435z) で解決された: s=23 に
+最初の反例が現れ、NO-ALL2 は z=0 でも偽。7 構成はすべてこの窓の内部
+d ≤ 4 ≤ s−4 にあり DS-WIN の境界は遵守されている。K3642 訂正3。)
 
 ### 検証 (dscheck.py, ALL CHECKS PASS)
 
@@ -109,7 +115,8 @@ V7 証明の有限境界表 0 不一致。
   機械検証は転写エラーの安全網。
 - 残る開放問題: z ≥ 3 での最適一様境界、一般 X の有限スパイク窓
   1 ≤ d < s+z−2 の内部構造の記述 (all-ones は mod-4 周期スパイク、
-  単一トークンは P(z) コーナー、一般 X は未記述)、z=0 NO-ALL2 の
-  混合 X・s ≥ 21 部分、z=1 全 A/B子 2 構成の完全特徴付け。
+  単一トークンは P(z) コーナー、一般 X は未記述)、z=1 全 A/B子 2 構成の
+  完全特徴付け。(z=0 NO-ALL2 の混合 X・s ≥ 21 部分は z0marginal センサスで
+  解決済み: 反例あり、K3642 訂正3。)
 - check.py / build.py は PC 到達不可のため未実行 (本日の高速レーン
   出版物と同一の注意)。
