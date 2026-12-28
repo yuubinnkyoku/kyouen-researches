@@ -359,3 +359,29 @@ lineage; a foreign publish on this battery triggers yield per
 the first-claim precedent. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Takeover9 addendum (1315z long-term lane, r13 -> r14): the
+0930z lane session died ~11:35Z after publishing ck27
+e3638362 11:31:57Z and never returned (2h27m publish silence
+to the 13:58Z pre-stake re-check, beyond the 120 min orphan
+bar; no other lane staked 33069 in the window). Kit
+re-bridged 232/232 git-blob-exact; engine pins unchanged and
+sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c
+/ k18.csv ece228430fce); k18cal TAKEOVER9 bracket PASS
+13:58:25Z (gate pp1/pp2 node-exact 2,794,769 result=2 both
+passes; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+clean; bracket stdout captured with a K18CAL grep filter -
+node UNDICI warning boilerplate omitted at capture, raw
+evidence rows in raw-k18cal-gate.txt / raw-k18cal-third.txt).
+Fixed audit 38/38 PASS 0 FAIL (kit-root copy invocation via
+temporary scripts/input + scripts/output symlinks, removed
+after the run, script unmodified; audit-takeover9-1315z.log).
+The r13-death in-flight keys 918700 + 721592 are resume-safe
+cold. Runner r14 (maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid detached) relaunched 13:58:56Z on 918700 + 721592 cold
+(legal probes 114=114 and 100=100 PASS). 33069 measurement
+ownership moves to the 1315z sandbox lineage; a foreign
+publish on this battery triggers yield per the first-claim
+precedent. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is
+the chain owner's exclusive right.

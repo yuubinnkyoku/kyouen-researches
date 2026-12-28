@@ -427,3 +427,15 @@
 - 38/62 done, 38 LOSS(2), WIN 0; fixed audit 38/38 PASS 0 FAIL;
   runner r13 continues (918700 + 721592 launched 11:31:18Z),
   STOP_AT_WIN active.
+- 13:59Z TAKEOVER9 (1315z lane): the 0930z lane is dead (last
+  publish ck27 e3638362 11:31:57Z, 2h27m silent at the 13:58Z
+  pre-stake re-check vs its own 4-30 min ck cadence; no other
+  lane staked 33069 in the window). Kit rebuilt from main:
+  232/232 files git-blob-sha1-exact, engine pins
+  sha256-verified, fixed audit 38/38 PASS 0 FAIL. k18cal
+  TAKEOVER9 bracket PASS 13:58:25Z (gate 2,794,769
+  node-exact, third 3,206,199/1,825,665/66,792 clean).
+  In-flight 918700 + 721592 resume-safe cold. Runner r14
+  maxpar 2 relaunched 13:58:56Z (918700 + 721592 cold, legal
+  114=114 / 100=100 PASS). Published tally stays 38/62, 38
+  LOSS(2), WIN 0.
