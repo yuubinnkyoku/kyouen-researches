@@ -283,3 +283,9 @@
   95=95. Non-dual key.
 - 33/62 done, 33 LOSS(2), WIN 0; runner r7 continues (587977 +
   892569 in flight), STOP_AT_WIN active.
+- 00:18:04Z KEY_DONE 587977 (r7): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,265,910 4/4 result=2; third A/B
+  pair-identical 6,155,409 / ttHits 3,373,673 clean; legal
+  106=106. Non-dual key.
+- 34/62 done, 34 LOSS(2), WIN 0; runner r7 continues (892569 +
+  927764 in flight), STOP_AT_WIN active.
