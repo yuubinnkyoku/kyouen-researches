@@ -1,0 +1,12 @@
+MANIFEST-sha256 — mw4-bound4-1623z-20261228 kit
+Engine pin: git blob sha1 447f639d (= file sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, no trailing newline) — same blob as all other kits.
+
+8b0a36754d2e466c267bbcba199420cb25ad2c4b08b8fbb1c1e2730337498482  PROOF-MW4.md
+2b178c13a5cdd257380e4c360d1404aff50c8000841ddaf1cb00f2b31d194fb6  verify_mw4.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+7897e8dad656c52fe0b8941fa340173d989438b05e2281c746633e8b8143e8c0  output/output_verify_mw4.txt
+
+verify_mw4.py result: TOTAL BAD = 0, ALL PASS
+(L0 MW3 1066 + L0b L2/D4/D7 856 + L0c DST 985 + L0d EDGES 30 + MW4 statement 3568 + L3 statement 1112 + KERNEL 960 + X1 BMK m=5 slice agreement + X2 published-cell agreement)
+
+PROOF-MW4.md case-analysis option sets were additionally cross-checked against the engine cell-by-cell (families E3/T32/F51/F511/W, L3 exceptions, generic survival cells (4,2,1)/(4,1^j)/(5,1,1,1), small-s base cells) — all match.

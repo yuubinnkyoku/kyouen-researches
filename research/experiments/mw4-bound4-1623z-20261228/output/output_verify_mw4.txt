@@ -1,0 +1,21 @@
+== L0: MW3 classifier vs engine (mixed, s<=14, z in {0,1,2}) ==
+L0 MW3 done: 1066 cells
+== L0b: L2/D4/D7 vs engine (no-1s) ==
+L0b done: 856 cells
+== L0c: DST spot checks (z in {3,4}, d = s-2, all X) ==
+L0c done: 985 cells
+== L0d: EDGES vs engine ==
+L0d done: 30 cells
+== MW4 statement: mixed X, s in [4,17], z in {0,1,2,3} ==
+MW4 statement done: 3568 cells
+== L3 statement: no-1s multi-token X, s in [4,17], z in {0,1,2,3} ==
+L3 statement done: 1112 cells
+== KERNEL: MW4+L3 cells s in [4,12], z in {0,1,2,3} ==
+KERNEL done: 960 cells
+== X1: BMK m=5 slice agreement ((5,1^k) on bound-4 = BMK diagonal) ==
+X1 done
+== X2: published-cell agreement (MW3(2) B-children = MW4(3) cells; census cells) ==
+X2 done
+
+TOTAL BAD = 0
+ALL PASS
