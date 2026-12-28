@@ -771,3 +771,19 @@
 - Fixed audit 62/62 PASS 0 FAIL (audit-ck45-1700z.log) --
   810161 accepted as a third-escalation record (A30/B30
   pair-identical, result == gate resfin=0).
+
+
+## 810161 supp60 addendum (1700z long-term lane, parallel execution B, 2026-12-28)
+
+- Supp60 third form executed per the inherited escalation note
+  (947460 precedent, manual addendum): third A60/B60 @60M both
+  INDET runlimit:cap, pair-identical nodes=60,000,001 ttHits
+  29,102,651 ttOv 55,805,688 (18:48:53Z / 18:52:28Z). The third
+  engine does NOT resolve 810161 at 60M.
+- 810161 remains INDET-at-30M (done marker unchanged,
+  capres=30000000 res15=0). Next escalation for the next lane:
+  gate c1-c4 @60M battery (~60 min) per the 34070 supp60
+  precedent (supp60-956122-resume.sh), or chain-owner decision.
+- Fixed audit re-run after the supp60 rows: 62/62 PASS 0 FAIL
+  (audit-supp60-1700z.log; A60/B60 add no WIN row, the
+  capres=30M escalation record is unchanged).
