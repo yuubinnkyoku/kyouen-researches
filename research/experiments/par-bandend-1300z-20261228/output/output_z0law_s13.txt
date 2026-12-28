@@ -1,0 +1,10 @@
+z0law.py: S<=13 D<=15, z=0 cells: 5580
+  Z1  (oset != {0,1,2}):          BAD=0
+  TG  (A-children cover {0,1,2}): BAD=0   [Theorem G: proven impossible]
+  T2Z0 (z=0 2-cells have R odd):  BAD=0, histogram by R parity: {1: 49}
+  T1  (f_d(V^x) != f_d(V)):        BAD=0, parity-form BAD=0
+  T4  (g_d(V^x) != g_d(V)):        BAD=0, parity-form BAD=0
+  FG  (f=2 and g=2 co-occur):      BAD=1, (f=2,g=2) census: {(0, 0): 5435, (0, 1): 96, (1, 0): 48, (1, 1): 1}
+  option-set census: {(0,): 3064, (1,): 2351, (0, 2): 60, (1, 2): 56, (0, 1): 49}
+  A-child anchor-kind census: {'p': 8811, 'u': 363, '2': 96}
+FAILURES: {'FG': 1}

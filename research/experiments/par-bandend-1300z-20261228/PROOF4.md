@@ -148,7 +148,10 @@ g_d(B) = p(X) ⟺ B anchor-u with L_B ≥ 2.
 - Option sets occur only as {0}, {1}, {0,1}, {0,2}, {1,2} — never {2}, never {0,1,2}.
   In particular: 2 ∈ O ⟹ O ∖ {2} is a single parity, and O = {0,1} ⟺ f_d(X) = 2.
 - T2Z0: all 21 z=0 2-cells in range have R odd (0 violations; s ≤ 12 gives 39/39).
-- f_d and g_d are never both 2 at the same d ((f,g) census: (2,2) absent).
+- f_d and g_d are never both 2 at the same d **in the range s ≤ 11** ((f,g) census: (2,2)
+  absent there). **Correction (addendum)**: this fails at s = 12 — witness X = (3,2,2,1,1,1,1,1),
+  d = 1: f = g = 2 with O = {0,1} (see §11). The correct general statement is the within-line
+  pair law (f_t, h_t) ≠ (2,2), which follows from E0-OD ∧ E1-OD (§11).
 - Anchor kinds on the z=0 row: anchor-p 3521, anchor-u 132, anchor-2 39 (A-children census);
   the z=0 row is overwhelmingly anchor-p, consistent with STAB (K3634).
 - Full-plane re-verification: BND 43,650 cells ≤ 2; T2 1665 2-cells all R odd; T2E 21,600
@@ -185,3 +188,59 @@ Status: the shape theorem is now fully proven on type D diagonals (band-ends inc
 kills BE3 there), the wedge 1 ≤ d ≤ z is unconditionally bounded, BND-OD(z ≥ 1) is one z=0
 parity law away, and full BND-OD is one z=0 option-set law away, with the all-A case of that
 law already proven impossible.
+
+## 11. Addendum (same session): the E1-OD law, the even-column reduction, and the failure of naive proof ports
+
+Line decomposition t = R − z: f_t(X) = H(t, X, 0), h_t(X) = H(t+1, X, 1). In-domain
+(t+1 ≤ s), K3633 proved the 4-pair law (f_t, h_t) ∈ {(0,0),(1,1),(2,0),(0,2)}, E0
+(f_t = 2 ⟹ t odd) and E1 (h_t = 2 ⟹ t even). The z=0/z=1 rows out-of-domain are exactly
+the lines t > s, so the open laws T2Z0/E1 have line forms. New results:
+
+**Theorem E1-OD (conditional on T2Z0 below; unconditional at d = 1).** Below a minimal
+boundedness counterexample, every z=1 row 2-cell has t = s+d−1 even; equivalently
+g_d(V) = 2 ⟹ s(V) + d odd.
+*Proof.* A z=1 cell (d, 1) is never an anchor (type Z anchors sit at z = 0; type D anchors
+(0, −δ) have z = −δ = 0 when δ = 0, i.e. only d = 1, and that anchor is the cell (0,0),
+not (1,1)). By the shape theorem (K3637), a value 2 at height 1 forces an anchor-u diagonal
+with band L = 1 (anchor-2 diagonals are p above height 0 by BE6; anchor-p diagonals are all
+p by BE7; in-band heights < L are u by BE1). So the cell is a band-end at L = 1. For d ≥ 2
+the diagonal δ = d−1 ≥ 1 is type Z and PAR-Z gives L + s + δ ≡ 1 (mod 2), i.e.
+1 + s + (d−1) ≡ 1, i.e. s + d odd, i.e. t = s+d−1 even. For d = 1 the diagonal δ = 0 is
+type D with in-domain anchor, and PAR-D (unconditional) gives L + s ≡ 1, i.e. s = t even. ∎
+(Machine: 0 violations at s ≤ 15, o = t−s ≤ 18; line.py.)
+
+**Corollary (even-column reduction of Z1).** Given T2Z0 (= E0-OD) below, any Z1 failure
+O(X, d) = {0,1,2} has s + d even.
+*Proof.* The 2 ∈ O comes from a child W. If W is an A-child, f_d(W) = 2 and E0-OD at W
+(sum s−1 < s) gives (s−1)+d odd, i.e. s+d even. If W is the B-child, g_d(W) = 2 and E1-OD
+at W (sum s−1 < s) gives (s−1)+d odd, i.e. s+d even. ∎
+So the residual z=0 problem lives on even columns only, where f_d(X) itself is binary
+(E0-OD) and the failure value would be exactly 3.
+
+**Empirical law FG is refuted.** The s ≤ 11 census "f_d = 2 and g_d = 2 never co-occur"
+does not extend: at s = 12, X = (3,2,2,1,1,1,1,1), d = 1 (R = 13): f = 2, g = 2,
+O = {0,1} (A-values {0,0}, B-value {1}). This is consistent with E0-OD ∧ E1-OD (f = 2 at
+R = 13 odd ✓; g = 2 at t = 12 even ✓): the adjacent-line co-occurrence (f_t, h_{t−1}) = (2,2)
+is not excluded by the parity laws; only the within-line pair (f_t, h_t) = (2,2) is
+(t cannot be both odd and even).
+
+**Why the in-domain proof does not port (negative results, with witnesses).**
+- The JD 4-pair law fails out-of-domain: pairs (2,1) and (1,2) occur (40+89 cells at
+  s ≤ 13; smallest witnesses X = (2,1), t = 3 → (2,1) and X = (3,1), t = 4 → (1,2)).
+  The out-of-domain line pair set (s ≤ 15, o ≤ 18) is the 6 pairs
+  {(0,0),(1,1),(2,0),(0,2),(2,1),(1,2)}: (0,1),(1,0) are excluded by mex self-exclusion
+  (the h-cell's C-entry is 1 XOR f_t, an option), (2,2) by E0-OD ∧ E1-OD; the rest is
+  boundedness. So the pair law adds nothing beyond its components — the real content of the
+  out-of-domain line is E0-OD ∧ E1-OD ∧ boundedness.
+- C-parity H(R,X,z) ≡ H(R−1,X,z−1) (mod 2) fails out-of-domain (970 violations at s ≤ 15,
+  z ≤ 3; witness X = (2,1), R = 4, z = 1: H = 1 vs C-child value 2).
+- The TSI reduction H(R,X,2) = H(R−2,X,0) fails out-of-domain (414/9144 of the h-row's
+  B-options disagree; parity also fails). This is the precise point where K3633's in-domain
+  JD/E0/E1 proof breaks: it reduces the h-row's z=2 B-option via TSI, which is unavailable
+  here. A port must handle the z=2 B-option directly (its C-entry is 1 XOR h_{t−2}(B),
+  which is an f-row option of the same parent — a possible replacement lever).
+
+**Verification (line.py, s ≤ 15, o ≤ 18, 13,660 pairs; z0law.py, s ≤ 13, d ≤ 15, 5,580
+z=0 cells):** E0-OD 0 BAD, E1-OD 0 BAD, Z1 0 BAD, T2Z0 49/49 R-odd, T1/T4 0 BAD,
+FG 1 (the refutation witness above). JD-OD/CP-OD/TSI2-OD failures are the reported negative
+results, not law violations.

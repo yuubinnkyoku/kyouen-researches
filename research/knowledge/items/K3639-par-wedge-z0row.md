@@ -4,7 +4,7 @@ title: PAR定理 (band偶奇則)・型D楔の無条件有界性・BND-OD の z=0
 kind: theorem
 status: proved
 topics: [grundy, residual-games]
-aliases: [PAR-D, PAR-Z, WEDGE-D, Z0-RED, Theorem G, T2Z0, Z1, eff uniformity]
+aliases: [PAR-D, PAR-Z, WEDGE-D, Z0-RED, Theorem G, T2Z0, Z1, E1-OD, eff uniformity, even-column reduction]
 relations:
 - type: depends_on
   target: K3636
@@ -55,6 +55,15 @@ artifacts:
 - path: research/experiments/par-bandend-1300z-20261228/output/output_par_s11.txt
   role: data
   note: par.py 出力 (パターンセンサス: L+s odd (D) / L+s+delta odd (Z) が正確に成立)
+- path: research/experiments/par-bandend-1300z-20261228/line.py
+  role: verifier
+  note: 域外ライン監査 (s<=15, o<=18): E0-OD/E1-OD 全BAD=0・JD-OD/CP-OD/TSI2-OD の失敗は意図した否定結果 (反例 witness 付き)
+- path: research/experiments/par-bandend-1300z-20261228/output/output_line_s15.txt
+  role: data
+  note: line.py 出力 (E1-OD 0違反・6ペア域外ラインセンサス・否定結果の witness)
+- path: research/experiments/par-bandend-1300z-20261228/output/output_z0law_s13.txt
+  role: data
+  note: z0law.py s<=13 拡張出力 (Z1/T2Z0/T1/T4 全BAD=0・FG は s=12 で反例 1件 = REFUTED の証拠)
 ---
 
 # K3639: PAR定理・型D楔の無条件有界性・BND-OD の z=0 行帰着
@@ -86,26 +95,60 @@ artifacts:
   **T2Z0 を仮定すれば**帰納で証明できる (anchor-2子の2セルが z=0 アンカーに来るため)。
 - **BND-OD(z ≥ 1)**: T2Z0 を仮定すれば z≥1 の全セルで H ≤ 2
   (PAR-Z/PAR-D の eff一様性で最小反例の child-T が矛盾)。
-- **T2Z0**: f_d(V) = 2 ⟹ R = s(V)+d 奇 (z=0 行の2セルパリティ則)。s≤12 で 39/39。
-- **Z1**: O(X,d) ≠ {0,1,2}。s≤11, d≤13 の 2522 セルで 0 例外。
+- **Theorem E1-OD (アドエンダム・新定理)**: z=1 行の2セルは t = s+d−1 偶、
+  すなわち **g_d(V) = 2 ⟹ s(V)+d 奇**。証明: z=1 セルは決してアンカーでなく、
+  形状定理より2セル ⟹ anchor-u 対角線の band-end (L=1)。d≥2 は PAR-Z、d=1 は
+  PAR-D (無条件) で L=1 の偶奇が強制される。**T2Z0 から従う** (d=1 は無条件)。
+  機械検証: s≤15, o≤18 で 0 違反 (line.py)。
+- **系 (偶列帰着)**: T2Z0 を仮定すれば **Z1 の失敗は s+d 偶の列でのみ起こり得る**。
+  O(X,d) = {0,1,2} の 2 は子 W 由来: A子なら E0-OD で (s−1)+d 奇、B子なら E1-OD で
+  (s−1)+d 奇、いずれも s+d 偶を強制。残る z=0 ギャップは偶列のみに縮小し、
+  そこでは f_d(X) 自身は二値 (E0-OD) で失敗値はちょうど 3。
+- **T2Z0**: f_d(V) = 2 ⟹ R = s(V)+d 奇 (z=0 行の2セルパリティ則 = 域外 E0)。
+  s≤13 で 49/49 (z0law)・s≤15 で 0 違反 (line.py E0-OD)。
+- **Z1**: O(X,d) ≠ {0,1,2}。s≤13, d≤15 の 5580 セルで 0 例外。
   オプション集合は {0},{1},{0,1},{0,2},{1,2} のみ (単独 {2} も {0,1,2} も不在)。
+
+## 訂正 (アドエンダム)
+
+- **FG 法則 (f=2 と g=2 の非共存) は REFUTED**: s=12, X=(3,2,2,1,1,1,1,1), d=1 で
+  f = g = 2 (O = {0,1}, R=13 奇・t=12 偶で E0-OD/E1-OD と整合)。
+  s≤11 のセンサスは正しかったが法則は一般には偽。正しい一般命題は
+  ライント内ペア (f_t, h_t) ≠ (2,2) (E0-OD ∧ E1-OD から従う・t が奇偶両方にはなれない)。
+
+## 否定結果 (域内証明の素朴な移植が失敗する箇所・反例 witness 付き)
+
+- **JD 4ペア法則は域外で不成立**: (2,1), (1,2) が出現 (最小 witness: X=(2,1), t=3 →
+  (2,1)・X=(3,1), t=4 → (1,2))。域外ラインペア集合は6ペア
+  {(0,0),(1,1),(2,0),(0,2),(2,1),(1,2)}: (0,1),(1,0) は mex自己排除 (hセルの
+  C-entry = 1 XOR f_t は option)、(2,2) は E0-OD ∧ E1-OD。ペア法則の内容は
+  その構成要素 (有界性+E0-OD+E1-OD) を超えない。
+- **C-parity は域外で不成立** (970違反 @ s≤15, z≤3・witness X=(2,1), R=4, z=1: 1 vs 2)。
+- **TSI (z=2→z=0 還元) は域外で不成立** (414/9144・偶奇も失敗)。これが K3633 の
+  域内 JD/E0/E1 証明の正確な破綻点: h行の B-option (z=2) を TSI で f行に落として
+  いた箇所。移植するには z=2 B-option を直接処理する必要がある
+  (その C-entry = 1 XOR h_{t−2}(B) は同じ親の f行 option であり、代替レバー候補)。
 
 ## 残課題 (BE3 の現状)
 
 BE3 (band-end の単一セル値) は型D対角線では**無条件解決** (WEDGE-D)。
 残る開放問題は z=0 行のみ、2形式:
 1. **Z1 の B子が絡むケース** (2 が B子の band-end L_B(d−1)=1 から来る場合等)。
-   Theorem G で all-A ケースは排除済み。次の攻め方: (a) T1ペア降下論法
-   (Bペアで抜けるか)、(b) B子 band-1 構成の PAR-Z at B による直接分析
-   (Bの子 P_z = A_z∖{1} の band は PAR-Z で偶奇確定し g_d(P_z) ∈ {0,1} を制約)。
-2. **T2Z0** の証明。これだけで z≥1 の BND-OD が完結する。
+   Theorem G で all-A ケースは排除済み。**偶列帰着により s+d 偶の列のみ**。
+   次の攻め方: (a) T1ペア降下論法 (Bペアで抜けるか)、(b) B子 band-1 構成の
+   PAR-Z at B による直接分析 (Bの子 P_z = A_z∖{1} の band は PAR-Z で偶奇確定し
+   g_d(P_z) ∈ {0,1} を制約)、(c) h行 B-option (z=2) の直接処理 (TSI 不可・
+   C-entry = 1 XOR h_{t−2}(B) レバー)。
+2. **T2Z0** の証明。これだけで z≥1 の BND-OD が完結し、E1-OD も従う。
 
-## 機械検証 (全 BAD=0)
+## 機械検証 (全 BAD=0・FG は訂正済み)
 
 - audit2.py (s≤11, δ∈[−7,7], d,z≤14): PARD 377・PARZ 101・EFFUNIF 1016・
   BE3 1016・AUXDA 207・AUXDB 92・AUXZA 21・AUXZB 0・BND 43,650・T2 1665・T2E 21,600。
-- z0law.py (s≤11, d≤13, 2522 z=0セル): Z1・TG・T2Z0 (21/21 R奇)・T1/T1p・T4/T4p・
-  FG (f=2∧g=2 は0件)。
+- z0law.py (s≤11, d≤13, 2522 z=0セル): Z1・TG・T2Z0 (21/21 R奇)・T1/T1p・T4/T4p。
+  FG は s≤11 では 0件だったが s≤13 拡張で反例 1件 (上記訂正)。
+- line.py (s≤15, o≤18, 13,660ペア): E0-OD・E1-OD 全BAD=0。JD-OD/CP-OD/TSI2-OD の
+  「BAD」は否定結果として報告 (反例 witness 付き・法則違反ではない)。
 - audit1.py (s≤9): REC/BE3/ANCH/IDOM/D2A/D2T/D2B。par.py (s≤11): eff偶奇一様性。
 
 ## 運用注記
