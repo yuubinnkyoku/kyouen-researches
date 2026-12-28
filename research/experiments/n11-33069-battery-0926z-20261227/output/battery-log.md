@@ -396,3 +396,14 @@
   third 3,206,199/1,825,665/66,792 clean). Runner r12 maxpar 2
   relaunched 06:18:26Z (940025 + 943258 cold). Published tally
   stays 36/62, 36 LOSS(2), WIN 0.
+- 10:55:09Z TAKEOVER8 (r12 -> r13, 0930z long-term lane): orphan
+  takeover at 4h36m publish silence since the r12 recovery
+  (0cdf9135 06:19:04Z, 0505z lane session death in the 13th-wave
+  reset; >120 min bar). Kit re-bridged 217/217 git-blob-exact;
+  engine pins unchanged; k18cal TAKEOVER8 bracket PASS 10:55:09Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit
+  36/36 PASS 0 FAIL (audit-takeover8-1055z.log, kit-root copy
+  invocation). Runner r13 relaunch (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached) on 940025 (30M battery cold
+  re-measure) + 943258 cold.

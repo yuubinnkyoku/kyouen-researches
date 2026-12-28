@@ -338,3 +338,24 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+Takeover8 addendum (0930z long-term lane, r12 -> r13): the
+0505z lane session died in the 13th-wave reset (~06:05Z) after
+publishing the r12 recovery at 06:19:04Z and never returned
+(4h36m publish silence to 10:55Z, far beyond the 120 min
+orphan bar; no other lane staked 33069 in the window). Kit
+re-bridged 217/217 git-blob-exact; engine pins unchanged
+(jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+ece228430fce); k18cal TAKEOVER8 bracket PASS 10:55:09Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit
+36/36 PASS 0 FAIL (kit-root copy invocation, ROOT one-level-deep
+erratum as in prior addenda; audit-takeover8-1055z.log). The
+r12-death in-flight keys 940025 (30M battery, partial lost) +
+943258 are resume-safe cold. Runner r13 (maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) relaunches on 940025 + 943258
+cold. 33069 measurement ownership moves to the 0930z sandbox
+lineage; a foreign publish on this battery triggers yield per
+the first-claim precedent. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
