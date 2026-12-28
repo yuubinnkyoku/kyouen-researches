@@ -516,3 +516,26 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+## Evidence-protection note (1700z lane, 2026-12-28)
+
+- ~17:49Z host event: a Koyeb remote-command artifact-save failure
+  interrupted this lane's polling bash call; runner r19 (pid 3351)
+  SURVIVED it and continued the 30M batteries uninterrupted. An
+  initial dead-runner diagnosis made with an unavailable ps(1) was
+  WRONG; a duplicate runner r20 launched 17:50:44Z was killed within
+  ~60s before any per-key file appends (gate/third/slice files
+  byte-identical to the r19 state, no duplicate rows, verified). r19
+  remains the sole owner runner; runner-r20.log published for
+  disclosure of the duplicate-launch incident.
+- Partial in-flight rows published as evidence protection (no done
+  markers, resume-safe skip-grep frontier b2):
+  - 496101: gate pp1-pp4 @15M INDET budget-exact + b1 @30M
+    result=1 (WIN) node-exact 25,564,878 - the THIRD reproduction of
+    the twice-lost unpublished WIN-candidate rows inherited from the
+    takeover9 escalation note. NOT a verdict (b2-b4 + third A/B @30M
+    in flight); adoption-pending; WIN/LOSS adjudication is the chain
+    owner's exclusive right.
+  - 887629: gate pp1-pp4 @15M INDET budget-exact + b1 @30M
+    result=2 (LOSS) node-exact 24,476,446. b2-b4 + third in flight.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
