@@ -713,3 +713,18 @@
 - 60/62 done, 60 LOSS(2), WIN 0. Runner r19 continues: 810161
   in the 30M battery (b2 done 17:56:10Z, b3 in flight), 153930
   launched 17:59:00Z (last queue key); STOP_AT_WIN active.
+
+
+## Recovery note (1700z long-term lane, parallel execution B, 2026-12-28)
+
+- ~18:12Z env reset (19th-wave pattern) killed runner r19
+  mid-flight and wiped the kit-local work tree. Published state
+  unaffected: 60/62 done, 60 LOSS(2), WIN 0 (ck40-ck43 all
+  fetch-back byte-exact).
+- Lost in-flight only, resume-safe cold: 810161 (30M battery
+  b3 in flight; escalation note inherited) + 153930 (launched
+  17:59:00Z, no done marker). Zero completed-but-unpublished
+  keys.
+- Plan: re-bridge minimal set + k18cal RECOVERY bracket + fixed
+  audit 60/60 + runner r20 (maxpar 2, STOP_AT_WIN) on 810161 +
+  153930 cold if this session survives; else next lane resumes.

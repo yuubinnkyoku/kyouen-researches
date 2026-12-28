@@ -420,3 +420,23 @@ this kit triggers yield per the first-claim precedent. 11x11
 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Recovery note (1700z long-term lane, parallel execution B,
+2026-12-28, ~18:12Z): the ~18:10-18:15Z env reset (19th-wave
+pattern) wiped the sandbox work tree with runner r19 mid-flight.
+Published state is unaffected: 60/62 done, 60 LOSS(2), WIN 0
+(ck40-ck43, commits 04e10c4e/7a2cf18d/d33221b5/3c61b63f, all
+fetch-back byte-exact). Lost in-flight only, resume-safe cold:
+810161 (30M battery b3 in flight, b1-b2 done kit-local
+unpublished; escalation note inherited: third INDET @30M ->
+A30/B30, further INDET -> supp60 candidate manual addendum per
+the 947460 precedent) + 153930 (launched 17:59:00Z, no done
+marker). Zero completed-but-unpublished keys. This lane
+re-bridges and relaunches (runner r20) if the session survives;
+otherwise the next lane resumes per this note: re-bridge
+minimal set (kit core + 60 done-key gate/third/done sets +
+raw-k18cal pair), k18cal RECOVERY bracket, fixed audit 60/60
+expected, runner maxpar 2 STOP_AT_WIN on 810161 + 153930 cold.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
