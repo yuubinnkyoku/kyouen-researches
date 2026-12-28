@@ -450,3 +450,10 @@
   fixed audit 40/40 PASS 0 FAIL (audit-ck28-1315z.log).
   Runner r14 continues: 48091 (launched 14:05:36Z) + 728309
   (launched 14:11:52Z), STOP_AT_WIN active.
+- 14:21Z ck29 (r14, 1315z lane): keys 41/62 - +48091
+  LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  3,588,362 4/4 result=2, third A/B pair-identical clean
+  result=2, legal 103=103; gate/third verdict concordant).
+  41 LOSS(2), WIN 0; fixed audit 41/41 PASS 0 FAIL
+  (audit-ck29-1315z.log). Runner r14 continues: 728309 in
+  flight, STOP_AT_WIN active.
