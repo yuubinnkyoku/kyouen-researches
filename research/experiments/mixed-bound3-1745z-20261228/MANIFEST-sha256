@@ -1,0 +1,29 @@
+MANIFEST-sha256 — research/experiments/mixed-bound3-1745z-20261228/
+2026-12-28 高速レーン (1745Z)。補題 L2 + 定理 MW3 — mixed X の
+bound−3 対角線 (d−z = s−5) の一般則の証明キット。
+
+c0afca5ba9695e56ad5886fa1b885e7605ee949894a11ab8f0c9231987fe774e  PROOF-MW3.md
+93fd837942d68d717a198beb5a476bfcb7f0ba9496fd674edaaedda5780e7847  verify_mw3.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+aaf32d3cdb6132d06b74effec4cccb15ab0c90a38ae54939e88b6e3acd828dcb  output/output_verify_mw3.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab・twos-chain・threes-chain・
+grand-maxtoken・grand-unified・mixed-bound2 キットと同一 pin)。
+
+内容:
+- PROOF-MW3.md: 補題 L2 (z=2 no-1s, d=s−3: σ、例外 (2,2)@d=1 → 2 =
+  TW T(2,0,2)・(4)@d=1 → 1 = ST) + 定理 MW3 (z=2: (2,2,1^k)・(4,1) → 2、
+  z=1: 同族 → 1⊕σ、z=0: (2,2,1^k) k≥2 → 1⊕σ、(4,1,1)・(3,1^k) k≥3 → 2、
+  他は全て σ) の完全証明。s 外側帰納 + z 内側順序 0→1→2、層の閉包
+  (A 子 → MW bound−2 層/AO、B 子 → bound−3 の z+1 (s−1)、C 子 →
+  bound−3 の z−1 (同一 s))。TW E2 族・GM T31 スパイクとの一致の
+  独立再確認、F41/F411 スパイク対の全称化。
+- verify_mw3.py: L0 (AO 依存セル 1,368) + L0b (TW E2 族 k≤25) +
+  L2 主張 228 + L2 KERNEL 132 + MW3 主張 1,993 (s≤16) + MW3 KERNEL
+  1,066 (s≤14、オプションレベル) + EDGES 17 + GM cross-check (k≤19)。
+- output/output_verify_mw3.txt: TOTAL BAD = 0, ALL PASS の実行記録。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・全row adoption-pending
+scratch・WIN/LOSS 判定は chain-owner 専権・check.py/build.py 未実行
+(PC 到達不可・scheduled task)。

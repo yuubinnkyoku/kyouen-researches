@@ -1,0 +1,19 @@
+== L0: AO closed form on all cells used by the kernels (z<=3, d>=1, k<=18) ==
+L0 AO done: 1368 cells
+== L0b: TW line cells for the E2 family cross-check (k<=25) ==
+L0b done
+== L2: z=2, no-1s, d=s-3>=1: sigma except (2,2)@d=1 -> 2, (4)@d=1 -> 1 ==
+L2 statement done: 228 cells
+== L2 KERNEL: option-level ==
+L2 KERNEL done: 132 cells
+== MW3 statements: mixed X, d=s-5+z>=1, z in {0,1,2}, s<=16 ==
+MW3 statements done: 1993 cells
+== MW3 KERNEL: option-level verification of the hand proof ==
+MW3 KERNEL done: 1066 cells
+== EDGES: finite cells cited in PROOF-MW3.md ==
+EDGES done: 17 cells
+== GM cross-check: (3,1^k)@(z=0, d=s-5) = 2 for k>=3 (GM K3656 spike d*=s-5) ==
+GM cross-check done (k=3..19)
+
+TOTAL BAD = 0
+ALL PASS
