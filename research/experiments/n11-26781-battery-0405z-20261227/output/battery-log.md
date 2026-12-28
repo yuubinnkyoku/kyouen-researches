@@ -412,3 +412,12 @@
 - 45/62 done, 45 LOSS(2), WIN 0; runner r12 launching on
   810161 + 828848 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
   setsid detached).
+- 04:04:38Z KEY_DONE 828848 (runner r12 first key, cold
+  re-measure of the r11 in-flight): LOSS(2) @15M standard
+  clean. Gate pp1-pp4 node-exact 6,187,030 4/4 result=2;
+  third A/B pair-identical 7,420,175 / ttHits 3,854,270
+  clean; legal 111=111. Fixed audit 46/46 PASS 0 FAIL
+  (audit-ck29-0345z.log).
+- 46/62 done, 46 LOSS(2), WIN 0; runner r12 continues (810161
+  30M battery in flight + 828058 launched 04:04:38Z),
+  STOP_AT_WIN active.
