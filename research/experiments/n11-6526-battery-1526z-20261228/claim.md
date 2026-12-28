@@ -109,3 +109,20 @@ claim (1526z): class-6526 battery - u63-band viable_rank 212 =
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+Takeover9 stake (2136z long-term lane, 2026-12-28, 22:40Z): orphan
+takeover - last publish ck13 f6d4978f 20:01:58Z, ~2h40m silent vs the
+120-min bar (34849 takeover6 a1d7b8e8 precedent; pre-push re-check: no
+6526 commit since). Published state: 15/63 done, 15 LOSS(2), WIN 0
+(fixed audit 15/15 PASS at ck13). Lost in-flight (unpublished,
+resume-safe cold): 192714 (INDET at 15M, 30M battery b1-b4 started
+19:59:27Z, no partials published) + 197287 (launched 20:01:32Z, no
+done marker). Plan: minimal runner-set bridge (scripts 8 + input 2 +
+15 done markers + per-key raws 15x5 + raw-k18cal pair + kit docs;
+history audit/runner logs not re-fetched, partial bridge disclosed
+per the 34849 takeover6 precedent) -> k18cal TAKEOVER9 bracket ->
+fixed audit 15/15 -> runner r4 (maxpar 2, STOP_AT_WIN, budget,
+setsid) on 192714 + 197287 cold. 11x11 empty board UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
