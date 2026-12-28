@@ -180,3 +180,10 @@
   12:47:15Z (426679 cold, legal 101=101 PASS; co-running 34070
   r10 maxpar 1 on this host). Published tally stays 20/62, 20
   LOSS(2), WIN 0.
+- 12:58Z ck12 (r4, 1215z lane): keys 21/62 - +426679
+  LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  5,869,480 4/4 result=2, third A/B pair-identical 6,915,860 /
+  ttHits 3,745,501 clean result=2 - gate/third verdict
+  concordant; legal 101=101 PASS; cold re-measure of the 0500z
+  r4 in-flight key). 21 LOSS(2), WIN 0; fixed audit 21/21 PASS
+  0 FAIL (audit-ck12-1258z.log). 852133 in flight (runner r4).
