@@ -267,3 +267,15 @@
   PASS. Both cold first measurements). 30 LOSS(2), WIN 0; fixed
   audit 30/30 PASS 0 FAIL (audit-ck18-1715z.log). 779514 + 337920
   in flight (runner r6).
+
+- 17:23Z ck19 (r6, 1630z lane): keys 32/62 - +779514 +337920 both
+  LOSS(2) @15M standard clean (  779514: gate pp1-pp4 node-exact
+  8287920 4/4 result=2, third A/B pair-identical 9836229 /
+  ttHits 5001806 clean result=2 - gate/third verdict concordant;
+  legal 113=113 PASS. Cold first measurement.
+    337920: gate pp1-pp4 node-exact
+  6062809 4/4 result=2, third A/B pair-identical 7023534 /
+  ttHits 3735404 clean result=2 - gate/third verdict concordant;
+  legal 114=114 PASS. Cold first measurement.) 32 LOSS(2), WIN 0; fixed
+  audit 32/32 PASS 0 FAIL (audit-ck19-1723z.log). 791989 + 936226 in
+  flight (runner r6).
