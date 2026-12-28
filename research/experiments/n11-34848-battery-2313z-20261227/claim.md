@@ -326,3 +326,30 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Recovery3 (2050z lane, 22nd env-reset wave) - 2026-12-28
+
+- The 22nd wave (~21:50Z) destroyed the 2050z sandbox ~38 min after
+  the takeover7 stake; r9 died mid-flight on 961698 + 948714 (both
+  had gate pp1-pp4 @15M complete locally, third A/B not started;
+  nothing published for them - resume-safe cold re-measure).
+  Published state (stake e9ca1782, ck35 71c10fa4) untouched.
+- Kit re-bridged from main: 67 wanted files (root 3 / scripts 8 /
+  input 2 / battery-log / per-key raw 51 = done 17 + gate 17 +
+  third 17 / raw-k18cal pair 2), root+scripts+input 13/13
+  git-blob-sha1-exact against the main listing, engine pins
+  sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34848 acd72b43); fixed audit 17/17
+  PASS 0 FAIL on the bridged state (audit-recovery3-2050z.log).
+- k18cal RECOVERY3 bracket PASS 21:59:56Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; k18cal-recovery3-2050z.log).
+- Runner r10 relaunch 22:00:46Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached; 961698 + 948714 cold first,
+  runner-r10.log). This host also runs the 34070 runner r14 maxpar 2
+  - 4 node processes on 2 cores, within the ~4-parallel lane
+  guideline.
+- 34848 measurement ownership stays with the 2050z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

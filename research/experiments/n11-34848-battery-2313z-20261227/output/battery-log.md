@@ -250,3 +250,15 @@
   maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 22:02Z recovery3 (2050z lane): 22nd env-reset wave ~21:50Z killed
+  r9 mid-flight (961698 + 948714 gate pp1-pp4 done locally, third
+  not started, nothing published - resume-safe cold). Kit re-bridged
+  from main 67 wanted files, root+scripts+input 13/13 blob-exact,
+  engine pins verified; fixed audit 17/17 PASS 0 FAIL
+  (audit-recovery3-2050z.log); k18cal RECOVERY3 bracket PASS
+  21:59:56Z (gate 2,794,769 node-exact, third 3,206,199/1,825,665/
+  66,792 clean). Runner r10 maxpar 2 relaunched 22:00:46Z (961698 +
+  948714 cold). Published tally stays 17/62, 17 LOSS(2), WIN 0.
+  11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
