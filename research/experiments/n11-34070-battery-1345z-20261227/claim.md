@@ -323,3 +323,48 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+## Takeover 6 (1315z long-term lane, 2026-12-28 14:02Z)
+
+- Sixth takeover of this battery (1215z owner lane dead): the
+  1215z lane's last publish on this kit is the 947460 gate60
+  addendum 807504e9 12:49:08Z and no publish followed for
+  ~73 min at the 14:02Z pre-stake re-check vs its own 8-13 min
+  ck cadence; the 1215z sandbox session (first publish
+  12:28:28Z) is at ~96 min session-age, matching the observed
+  95-105 min lifespan of the hourly sandbox lineage (the 1130z
+  lane's last publish came at ~95 min session-age) - the host
+  is gone. Early takeover below the 120 min orphan bar with
+  disclosure (32518 takeover6 precedent); first-claim yield
+  precedent applies if the 1215z lane returns and publishes.
+  In-flight 956122 (30M battery: pp1-pp4 INDET budget-exact
+  @15M, b1/b2 INDET budget-exact @30M per the 1215z session
+  record) has no raws on main - resume-safe cold re-measure.
+- Bridge: 138/138 kit files fetched from main (134 at
+  takeover5 + 4 gate60-addendum files), every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34070 aec2d424). Fixed audit 20/20 PASS
+  0 FAIL on the bridged state (kit-root copy invocation via
+  temporary scripts/input + scripts/output symlinks, removed
+  after the run, script unmodified; audit-takeover6-1315z.log).
+- k18cal TAKEOVER6 bracket PASS 13:39:18Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; bracket stdout
+  captured with a tail filter - node UNDICI warning
+  boilerplate omitted at capture, raw evidence rows in
+  raw-k18cal-gate.txt / raw-k18cal-third.txt).
+- Runner r11 relaunch after this stake (parallel_slice_34070.sh,
+  maxpar 1, STOP_AT_WIN, budget 100000s, setsid detached;
+  956122 cold re-measured first, legal probe 95=95). If the
+  30M battery resolves LOSS(2), ck11 publishes per-key;
+  if all-INDET at 30M (b1-b4 + third A/B + A30/B30), the
+  947460 supp60 pattern applies (c1-c4 @60M + A60/B60,
+  gate60-resume.sh command shape, build_verdict_34070.py
+  gate60-escalation fix already on main).
+- 34070 measurement ownership moves to the 1315z lane; a
+  foreign publish on this battery triggers yield. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

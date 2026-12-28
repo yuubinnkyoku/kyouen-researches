@@ -334,3 +334,21 @@
   two-impl @60M supp), WIN 0. Runner r10 continues: 956122
   30M battery in flight (pp1-pp4 INDET budget-exact @15M,
   b-phase running).
+- 14:02Z TAKEOVER6 (1315z lane): the 1215z lane is dead (last
+  publish gate60 addendum 807504e9 12:49:08Z, ~73 min silent
+  at the 14:02Z pre-stake re-check vs its own 8-13 min ck
+  cadence; session age ~96 min matching the hourly-lineage
+  lifespan). Early takeover below the 120 min bar with
+  disclosure (32518 takeover6 precedent; first-claim yield if
+  the owner lane returns). Kit rebuilt from main: 138/138
+  files git-blob-sha1-exact, engine pins sha256-verified,
+  fixed audit 20/20 PASS 0 FAIL. k18cal TAKEOVER6 bracket PASS
+  13:39:18Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean). In-flight 956122
+  resume-safe cold (30M battery, b1/b2 INDET @30M known from
+  the 1215z session record). Runner r11 maxpar 1 relaunched
+  14:00:43Z (956122 cold, legal 95=95 PASS). Published tally
+  stays 20/62, 20 LOSS(2) (947460 two-impl @60M supp), WIN 0.
+  4 node processes on 2 cores across the lane's 3 batteries
+  (33069 maxpar 2 + 34070 maxpar 1 + 34849 maxpar 1) within
+  the ~4-parallel lane guideline.
