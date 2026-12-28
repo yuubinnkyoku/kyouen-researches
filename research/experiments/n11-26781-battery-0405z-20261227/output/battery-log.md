@@ -634,3 +634,16 @@
   in the 30M battery escalation path (pp1-4 @15M all INDET
   cap-exhaust expected per the inherited escalation note), 6
   queue keys after it; STOP_AT_WIN active.
+
+## ck39 (1415z long-term lane, r18, 2026-12-28)
+
+- +537830 LOSS(2) @15M standard with third escalation (pp1-4
+  @15M all res=2 node-exact 13,483,169 4/4 fresh-cold; third A/B
+  @15M pair-identical res=0 runlimit:cap nodes=7,464,976 ->
+  A30/B30 @30M pair-identical res=2 nodes=15,963,447 ttHits
+  7,966,652 clean, result == gate result per the 218829/660015/
+  185861 pattern; legal 100=100).
+- Audit 56/56 PASS 0 FAIL (audit-ck39-1415z.log).
+- 56/62 done, 56 LOSS(2), WIN 0. Runner r18: 810161 in b3 of
+  the 30M battery (b1-b2 res=0 cap-exhaust node-exact 30M), 164564
+  launched 15:16:10Z; STOP_AT_WIN active.
