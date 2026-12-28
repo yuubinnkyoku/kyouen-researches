@@ -57,3 +57,21 @@ closure 971f4b93).
   adoption-pending scratch. WIN(1) rows are measurement records;
   class-closure adjudication is the chain owner's exclusive
   right.
+
+## Closure status (1700z lane, 2026-12-28)
+- CLOSED: STOP_AT_WIN terminal 19/62 (runner r21
+  P29762_SLICE_END 18:36:21Z; STOP_FIRST_WIN 496101 18:34:47Z).
+- 496101 WIN(1) @30M battery: gate b1-b4 node-exact 25,564,878
+  4/4; third A/B + A30/B30 @30M INDET runlimit:cap; supp A60/B60
+  @60M pair-identical result=1 nodes 15,239,233 (two-impl
+  concordance); dual-service {29762, 14846}.
+- 887629 LOSS(2) @30M battery: gate b1-b4 node-exact 24,476,446
+  4/4; third A/B @30M pair-identical result=2 nodes 14,798,289.
+- 17 prior LOSS(2) @15M (takeover10). 43 keys unmeasured
+  (STOP_AT_WIN convention, moot).
+- Closure publishes: ck1 f5a20a84 + ck2 a350afcb (fetch-back
+  blob-exact); k18cal END PASS 18:39:23Z; costchild-verdict CSV
+  19 rows 0 BAD; fixed audit 18 PASS + 496101 WIN-flags (known
+  0-WIN invariant limit, manually verified and disclosed).
+- Adoption-pending; WIN/LOSS adjudication is the chain owner's
+  exclusive right. 11x11 empty board UNKNOWN.
