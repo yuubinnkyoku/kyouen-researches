@@ -349,3 +349,19 @@
   3,206,199/1,825,665/66,792 clean). Runner r10 maxpar 2
   relaunched 01:22:24Z (940025 + 941394 cold). Published tally
   stays 33/62, 33 LOSS(2), WIN 0.
+- 01:29:15Z 941394 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,609,857 4/4 result=2, third A/B
+  pair-identical 6,484,175 / ttHits 3,655,199 / ttOv 2,297,151
+  clean result=2 - gate/third verdict concordant; legal 86=86
+  PASS). The reset-lost r9 in-flight key cold re-measured by
+  r10. 34/62 done, 34 LOSS(2), WIN 0; fixed audit 34/34 PASS
+  0 FAIL. 940025 (30M battery) + 942395 in flight (runner r10).
+- 01:34:19Z 942395 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,815,277 4/4 result=2, third A/B
+  pair-identical 4,406,334 / ttHits 2,442,809 / ttOv 504,538
+  clean result=2 - gate/third verdict concordant; legal 108=108
+  PASS). 35/62 done, 35 LOSS(2), WIN 0; fixed audit 35/35 PASS
+  0 FAIL. 940025 (30M battery: pp1-pp4 INDET 0 @15M
+  budget-exact x4 reproduced - cross-reset same-engine
+  determinism vs the r8 observation) + 942818 in flight
+  (runner r10).
