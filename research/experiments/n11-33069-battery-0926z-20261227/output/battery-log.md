@@ -612,3 +612,15 @@
   2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792 clean).
   Fixed audit 55/55 PASS 0 FAIL. Runner r17 launched (maxpar 2,
   STOP_AT_WIN, budget 100000s, setsid) on 533073 + 161852 cold.
+- 17:10:51Z 161852 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,480,931 4/4 result=2, third A/B pair-identical
+  3,999,358 clean result=2 - gate/third verdict concordant; legal
+  101=101 PASS). 56th key, cold-start re-measure (r16 in-flight loss).
+- 17:20:18Z 533073 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,290,052 4/4 result=2, third A/B pair-identical
+  9,668,682 clean result=2; legal 105=105 PASS). 57th key, cold-start
+  re-measure (r16 in-flight loss). 58/62 LOSS(2), WIN 0.
+- 17:18:44Z 459354 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,325,252 4/4 result=2, third A/B pair-identical
+  4,970,624 clean result=2; legal 109=109 PASS). 58th key, cold-start.
+  375597 + 62735 in flight (r17).
