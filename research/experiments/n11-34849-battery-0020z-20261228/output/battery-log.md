@@ -245,3 +245,14 @@
   gate/third verdict concordant; legal 100=100 PASS; cold first
   measurement). 26 LOSS(2), WIN 0; fixed audit 26/26 PASS 0 FAIL
   (audit-ck16-1658z.log). 962082 + 962170 in flight (runner r6).
+
+- 17:08Z ck17 (r6, 1630z lane): keys 28/62 - +962082 +962170 both
+  LOSS(2) @15M standard clean (962082: gate pp1-pp4 node-exact
+  7,500,381 4/4 result=2, third A/B pair-identical 8,813,844 /
+  ttHits 4,679,969 clean result=2 - gate/third verdict concordant;
+  legal 104=104 PASS. 962170: gate pp1-pp4 node-exact 7,916,794
+  4/4 result=2, third A/B pair-identical 9,467,558 / ttHits
+  4,847,588 clean result=2 - gate/third verdict concordant; legal
+  98=98 PASS. Both cold first measurements). 28 LOSS(2), WIN 0;
+  fixed audit 28/28 PASS 0 FAIL (audit-ck17-1707z.log). 959400 +
+  933269 in flight (runner r6).
