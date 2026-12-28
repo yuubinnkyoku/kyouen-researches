@@ -175,3 +175,11 @@
   66,792 clean). In-flight 962177 resume-safe cold. Runner r8 maxpar 1
   relaunched 18:09:18Z (962177 cold). Published tally stays 12/62,
   12 LOSS(2), WIN 0.
+- 18:27:55Z 962177 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,581,138 4/4 result=2; third A/B
+  pair-identical 12,563,267 / ttHits 6,376,586 / ttOverwrites
+  8,368,963 clean result=2 - gate/third verdict concordant; legal
+  100=100 PASS; cold re-measure of the r7 in-flight key lost
+  unpublished when the 1315z lane died). 13/62 done, 13 LOSS(2),
+  WIN 0; fixed audit 13/13 PASS 0 FAIL. 960529 in flight (runner
+  r8).
