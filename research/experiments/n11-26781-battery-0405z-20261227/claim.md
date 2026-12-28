@@ -240,3 +240,24 @@ foreign publish on this kit triggers yield per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Recovery3 addendum (0345z lane, 2026-12-28, ~04:45Z reset):
+the 12th-wave env reset wiped this session's work tree with
+runner r12 mid-flight. Lost in-flight only, all resume-safe
+cold: 810161 (30M battery b-phase, no done marker) + 270488
+(launched 04:34:23Z, no done marker); zero completed-but-
+unpublished keys - ck29-ck32 were all published pre-reset
+(publish-as-you-go). Kit re-bridged 309/309 git blob SHA-1
+exact from main (kit scripts/input/claim + 49 done markers +
+per-key gate/legal/third/slice raws + battery-log + raw-k18cal
+pair + historical audit/k18cal/runner logs); engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-26781 62aad7b4). k18cal RECOVERY3
+bracket PASS 05:03:08Z (gate pp1/pp2 node-exact 2,794,769
+result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792
+clean). Fixed audit 49/49 PASS 0 FAIL
+(audit-recovery3-0345z.log). Runner r13 relaunches on the same
+protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) on 810161 + 270488 cold. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.

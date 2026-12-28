@@ -444,3 +444,18 @@
 - 49/62 done, 49 LOSS(2), WIN 0; runner r12 continues (810161
   30M battery b-phase in flight + 270488 launched 04:34:23Z),
   STOP_AT_WIN active.
+
+## Recovery3 (0345z lane, 2026-12-28, ~04:45Z reset)
+
+- 12th-wave env reset wiped the work tree with runner r12
+  mid-flight; in-flight 810161 + 270488 resume-safe cold, zero
+  measured-evidence loss (ck29-ck32 published pre-reset).
+- Kit re-bridged 309/309 git blob SHA-1 exact; engine pins
+  unchanged.
+- k18cal RECOVERY3 bracket PASS 05:03:08Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 49/49 PASS 0 FAIL (audit-recovery3-0345z.log).
+- 49/62 done, 49 LOSS(2), WIN 0; runner r13 relaunching on
+  810161 + 270488 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached).
