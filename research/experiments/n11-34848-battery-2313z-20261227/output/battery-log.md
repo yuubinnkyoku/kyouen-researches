@@ -140,3 +140,15 @@
   processes on 2 cores (temporary one-over overshoot of the
   ~4-parallel guideline, disclosed in the claim; ends with
   this session).
+- ~14:36Z ENV RESET (18th wave) recovery: container re-provisioning killed
+  runner r6 mid-flight (938947 partial, no raws published - full cold, zero
+  evidence loss; all four 1315z-lane batteries lost their runners, published
+  state on main untouched). Kit rebuilt from main: 45/45 audit-first
+  minimal-set files git-blob-sha1-exact (scripts/input/root/done/gate/third
+  + raw-k18cal pair; legal/slice/audit/runner-history raws not refetched -
+  not read by the fixed audit or the runner; github gateway rate-limited the
+  fetch to ~10 calls/60s, paced accordingly), engine pins sha256-verified,
+  fixed audit 10/10 PASS 0 FAIL. k18cal RECOVERY bracket PASS 14:33:56Z
+  (gate 2,794,769 node-exact pp1/pp2, third 3,206,199/1,825,665/66,792
+  clean). Runner r7 maxpar 1 relaunched 14:32:11Z (938947 cold, legal probe
+  112=112 PASS). Published tally stays 10/62, 10 LOSS(2), WIN 0.
