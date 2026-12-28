@@ -51,11 +51,24 @@ for kid in done:
     cap = re.search(r"capres=(\d+)", dm).group(1)
     gp = "b1" if cap == "30000000" else "pp1"
     gres, gnodes = gate[(kid, cap, gp)]
+    note = ""
+    gate_note = ""
+    # gate-side 60M battery escalation (947460 supp60 pattern, 0505z fix):
+    # when the gate was INDET at the 30M resolving cap and a supplementary
+    # gate60 battery (c1-c4 @60M, disclosed addendum) resolved, use the c1
+    # pass as the gate resolving pass so the concordance check compares
+    # gate@60M vs third@60M. Without this the 947460 row is flagged BAD
+    # forever (gate@30M INDET vs third@60M LOSS) and the closure dry-run
+    # fails on a sound record.
+    if gres == "0":
+        gc1 = gate.get((kid, "60000000", "c1"))
+        if gc1 is not None and gc1[0] != "0":
+            gres, gnodes = gc1
+            gate_note = "gate-INDET-at-30M-escalated-60M-supp"
     # third at resolving cap
     tA = third.get((kid, cap, "A"))
     tB = third.get((kid, cap, "B"))
     tcap = cap
-    note = ""
     if tA is None or tA[5] == "0":  # missing or INDET (result is field 5 within tA)
         # escalate to 30M A30/B30 if present
         tA30 = third.get((kid, "30000000", "A30"))
@@ -80,8 +93,9 @@ for kid in done:
     tres = tA[5]
     tnodes = tA[6]
     out_rows.append([kid, key, legal, cap, gres, gnodes, tres, tnodes, tcap, pair])
-    if note:
-        notes.append((kid, note))
+    combined_note = ";".join(x for x in (note, gate_note) if x)
+    if combined_note:
+        notes.append((kid, combined_note))
 
 out_path = os.path.join(ROOT, "output", "costchild-verdict-34070.csv")
 with open(out_path, "w", newline="") as f:
