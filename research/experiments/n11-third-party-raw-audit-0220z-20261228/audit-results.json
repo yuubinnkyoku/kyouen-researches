@@ -1,0 +1,41 @@
+{
+ "audit": "n11-third-party-raw-audit-0220z",
+ "lane": "0220z long-lane",
+ "date": "2026-12-28",
+ "scope": "independent third-party re-parse of the 0020z-lane publishes on main (fresh bridge, own parser, no kit audit script imports)",
+ "engine_pins": {
+  "jsreplay_sha256": "845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df",
+  "third_impl_sha256": "08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998",
+  "k18_csv_sha256_prefix": "ece228430fce"
+ },
+ "totals": {
+  "checks": 139,
+  "pass": 139,
+  "fail": 0
+ },
+ "sections": {
+  "34839_closure": {
+   "keys": {
+    "962146": "WIN(1) @15M two-impl (gate 4/4 node-exact 2,476,597 result=1; third A/B pair-identical 2,871,729/ttHits 1,558,777/ttOv 23,079 result=1; legal 78=78; STOP_FIRST_WIN 00:29:31Z)",
+    "961471": "LOSS(2) @15M (gate 5,865,763 4/4; third 6,877,280 pair-identical; legal 94)",
+    "956654": "LOSS(2) @15M (gate 6,838,299 4/4; third 8,130,676 pair-identical; legal 96)"
+   },
+   "verdict_csv": "3 rows concordant with raws (verdict/nodes/third_verdict/third_nodes/third_pair=identical); CRLF 353B git-blob-sha e8bb3415d58e947902e82ce2c189836f7910a629 verified via CRLF-restored local copy (bridge LF-normalization artifact disclosed)",
+   "merge_counts": "raw-gate-passes 12 replay rows, raw-third 6 rows == 3 keys x (4 gate + 2 third)",
+   "k18cal": "START+END brackets, gate 2,794,769 node-exact, third 3,206,199/66,792 clean",
+   "stop_first_win": "present, names 962146"
+  },
+  "34849_dual_keys_cross_kit": {
+   "962312": "LOSS(2); node-exact cross-kit vs 34848 kit (gate 7,247,656 4/4; third 8,560,363/ttHits 4,473,107/ttOv 4,366,118 identical)",
+   "887174": "LOSS(2); node-exact cross-kit vs 30541 kit (gate 8,764,747 4/4; third 10,478,769 identical)",
+   "962222": "LOSS(2); node-exact cross-kit vs 34812 kit (gate 5,728,110 4/4; third 6,764,373 identical)",
+   "957066": "LOSS(2) cold first-measurement (gate 6,499,330 4/4; third 7,648,409 pair-identical; legal 92); no partner raws (34138 kit 10 done keys do not include it)"
+  },
+  "34848_962220_third_esc": {
+   "pattern": "gate 14,549,685 4/4 result=2 @15M; third A/B INDET runlimit:cap at 15M (nodes 15,000,001/ttHits 7,427,417/ttOv 10,805,685 pair-identical); A30/B30 @30M pair-identical 17,119,685/8,507,993/12,925,381 result=2 == gate (218829/660015/185861 precedent)",
+   "finding": "NEW: the 962220 raws are FULLY node-exact across the 34812 and 34848 kits (all 4 gate rows and all 4 third rows field-identical excluding wall_s). The 0020z-lane characterization 'verdict-concordant cross-kit, protocol-path-dependent, not node-exact' is imprecise at the raw level: the underlying raws are node-exact; this STRENGTHENS the LOSS(2) evidence for 962220 (dual {34812, 34848})."
+  }
+ },
+ "epistemic_state": "11x11 empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS adjudication is the chain owner's exclusive right",
+ "reproduce": "python3 audit_indep.py (from the kit raws bridged from main; prints AUDIT PASS/FAIL)"
+}
