@@ -1,0 +1,389 @@
+{
+  "histogram_by_prime": {
+    "101": {
+      "12": 100,
+      "25": 1
+    },
+    "109": {
+      "13": 108,
+      "27": 1
+    },
+    "113": {
+      "13": 56,
+      "14": 56,
+      "28": 1
+    },
+    "13": {
+      "1": 12,
+      "3": 1
+    },
+    "137": {
+      "16": 68,
+      "17": 68,
+      "34": 1
+    },
+    "149": {
+      "18": 148,
+      "37": 1
+    },
+    "157": {
+      "19": 156,
+      "39": 1
+    },
+    "17": {
+      "1": 8,
+      "2": 8,
+      "4": 1
+    },
+    "173": {
+      "21": 172,
+      "43": 1
+    },
+    "181": {
+      "22": 180,
+      "45": 1
+    },
+    "193": {
+      "23": 96,
+      "24": 96,
+      "48": 1
+    },
+    "197": {
+      "24": 196,
+      "49": 1
+    },
+    "229": {
+      "28": 228,
+      "57": 1
+    },
+    "233": {
+      "28": 116,
+      "29": 116,
+      "58": 1
+    },
+    "241": {
+      "29": 120,
+      "30": 120,
+      "60": 1
+    },
+    "257": {
+      "31": 128,
+      "32": 128,
+      "64": 1
+    },
+    "269": {
+      "33": 268,
+      "67": 1
+    },
+    "277": {
+      "34": 276,
+      "69": 1
+    },
+    "281": {
+      "34": 140,
+      "35": 140,
+      "70": 1
+    },
+    "29": {
+      "3": 28,
+      "7": 1
+    },
+    "293": {
+      "36": 292,
+      "73": 1
+    },
+    "313": {
+      "38": 156,
+      "39": 156,
+      "78": 1
+    },
+    "317": {
+      "39": 316,
+      "79": 1
+    },
+    "337": {
+      "41": 168,
+      "42": 168,
+      "84": 1
+    },
+    "349": {
+      "43": 348,
+      "87": 1
+    },
+    "353": {
+      "43": 176,
+      "44": 176,
+      "88": 1
+    },
+    "37": {
+      "4": 36,
+      "9": 1
+    },
+    "373": {
+      "46": 372,
+      "93": 1
+    },
+    "389": {
+      "48": 388,
+      "97": 1
+    },
+    "397": {
+      "49": 396,
+      "99": 1
+    },
+    "401": {
+      "49": 200,
+      "50": 200,
+      "100": 1
+    },
+    "409": {
+      "50": 204,
+      "51": 204,
+      "102": 1
+    },
+    "41": {
+      "4": 20,
+      "5": 20,
+      "10": 1
+    },
+    "421": {
+      "52": 420,
+      "105": 1
+    },
+    "433": {
+      "53": 216,
+      "54": 216,
+      "108": 1
+    },
+    "449": {
+      "55": 224,
+      "56": 224,
+      "112": 1
+    },
+    "457": {
+      "56": 228,
+      "57": 228,
+      "114": 1
+    },
+    "461": {
+      "57": 460,
+      "115": 1
+    },
+    "5": {
+      "0": 4,
+      "1": 1
+    },
+    "53": {
+      "6": 52,
+      "13": 1
+    },
+    "61": {
+      "7": 60,
+      "15": 1
+    },
+    "73": {
+      "8": 36,
+      "9": 36,
+      "18": 1
+    },
+    "89": {
+      "10": 44,
+      "11": 44,
+      "22": 1
+    },
+    "97": {
+      "11": 48,
+      "12": 48,
+      "24": 1
+    }
+  },
+  "quadratic_constant_cases": 9964,
+  "translation_cases": 43764,
+  "translations": [
+    {
+      "a": 2,
+      "classification": {
+        "integer-lifted-det": 9,
+        "safe": 16
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 0,
+      "p": 5,
+      "safe_examples": [
+        {
+          "c": 0,
+          "d": 0,
+          "points": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        },
+        {
+          "c": 0,
+          "d": 3,
+          "points": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              2,
+              2
+            ]
+          ]
+        }
+      ],
+      "translations": 25
+    },
+    {
+      "a": 5,
+      "classification": {
+        "integer-lifted-det": 75,
+        "parallel-line": 94
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 0,
+      "p": 13,
+      "safe_examples": [],
+      "translations": 169
+    },
+    {
+      "a": 4,
+      "classification": {
+        "integer-lifted-det": 46,
+        "parallel-line": 243
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 0,
+      "p": 17,
+      "safe_examples": [],
+      "translations": 289
+    },
+    {
+      "a": 12,
+      "classification": {
+        "integer-lifted-det": 2,
+        "parallel-line": 839
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 0,
+      "p": 29,
+      "safe_examples": [],
+      "translations": 841
+    },
+    {
+      "a": 6,
+      "classification": {
+        "parallel-line": 1369
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 1,
+      "p": 37,
+      "safe_examples": [],
+      "translations": 1369
+    },
+    {
+      "a": 9,
+      "classification": {
+        "parallel-line": 1681
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 1,
+      "p": 41,
+      "safe_examples": [],
+      "translations": 1681
+    },
+    {
+      "a": 23,
+      "classification": {
+        "parallel-line": 2809
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 3,
+      "p": 53,
+      "safe_examples": [],
+      "translations": 2809
+    },
+    {
+      "a": 11,
+      "classification": {
+        "parallel-line": 3721
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 4,
+      "p": 61,
+      "safe_examples": [],
+      "translations": 3721
+    },
+    {
+      "a": 27,
+      "classification": {
+        "parallel-line": 5329
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 5,
+      "p": 73,
+      "safe_examples": [],
+      "translations": 5329
+    },
+    {
+      "a": 34,
+      "classification": {
+        "parallel-line": 7921
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 7,
+      "p": 89,
+      "safe_examples": [],
+      "translations": 7921
+    },
+    {
+      "a": 22,
+      "classification": {
+        "parallel-line": 9409
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 8,
+      "p": 97,
+      "safe_examples": [],
+      "translations": 9409
+    },
+    {
+      "a": 10,
+      "classification": {
+        "parallel-line": 10201
+      },
+      "max_collision_pairs": 3,
+      "min_distinct_four_point_columns": 9,
+      "p": 101,
+      "safe_examples": [],
+      "translations": 10201
+    }
+  ]
+}

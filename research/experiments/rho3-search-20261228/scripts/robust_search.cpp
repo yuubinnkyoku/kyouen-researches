@@ -1,0 +1,16 @@
+#include <bits/stdc++.h>
+using namespace std;using U=__uint128_t;
+int n,N;vector<U> masks;vector<vector<array<int,3>>> at;mt19937_64 gen(20261228);
+U bit(int i){return U(1)<<i;}int low(U x){return (uint64_t)x?__builtin_ctzll((uint64_t)x):64+__builtin_ctzll((uint64_t)(x>>64));}int pc(U x){return __builtin_popcountll((uint64_t)x)+__builtin_popcountll((uint64_t)(x>>64));}
+size_t idx(int a,int b,int c){return (size_t(a)*N+b)*N+c;}
+U mk(int a,int b,int c){return masks[idx(a,b,c)];}
+U curve(int i,int j,int k){int x1=i%n,y1=i/n,x2=j%n,y2=j/n,x3=k%n,y3=k/n;int u=x2-x1,v=y2-y1,w=x3-x1,z=y3-y1;int det=u*z-v*w; U mask=0;for(int p=0;p<N;p++)if(p!=i&&p!=j&&p!=k){int x=p%n-x1,y=p/n-y1;int lhs;if(det==0)lhs=u*y-v*x;else lhs=det*(x*x+y*y)-( (u*u+v*v)*z-(w*w+z*z)*v)*x- (u*(w*w+z*z)-w*(u*u+v*v))*y;if(lhs==0) mask|=bit(p);}return mask;}
+void init(int board){n=board;N=n*n;masks.assign(size_t(N)*N*N,0);for(int a=0;a<N;a++)for(int b=a+1;b<N;b++)for(int c=b+1;c<N;c++){U m=curve(a,b,c);masks[idx(a,b,c)]=masks[idx(a,c,b)]=masks[idx(b,a,c)]=masks[idx(b,c,a)]=masks[idx(c,a,b)]=masks[idx(c,b,a)]=m;}}
+vector<int> vset(U S){vector<int>v;while(S){int i=low(S);S^=bit(i);v.push_back(i);}return v;}
+U blockers(vector<int>const& v){U blocked=0;for(int i=0;i<(int)v.size();i++)for(int j=i+1;j<(int)v.size();j++)for(int k=j+1;k<(int)v.size();k++)blocked|=mk(v[i],v[j],v[k]);return blocked;}
+U fill(U S){auto v=vset(S);U b=blockers(v), full=N==128?~U(0):(bit(N)-1), avail=full&~(S|b);while(avail){int t=gen()%pc(avail);U a=avail;while(t--) a&=(a-1);int x=low(a);for(int i=0;i<(int)v.size();i++)for(int j=i+1;j<(int)v.size();j++)b|=mk(v[i],v[j],x);v.push_back(x);S|=bit(x);avail=full&~(S|b);}return S;}
+struct Score {int t1,t2,b1,b2,k;long val(){return 2000L*t1+200L*t2+20L*b1+4L*b2-k;} long alt(){return val();}};
+Score eval(U S){auto v=vset(S);vector<uint32_t> T[128];for(int i=0;i<(int)v.size();i++)for(int j=i+1;j<(int)v.size();j++)for(int k=j+1;k<(int)v.size();k++){U b=mk(v[i],v[j],v[k]);if(b&S){cerr<<"UNSAFE\n";exit(2);}uint32_t s=(1u<<i)|(1u<<j)|(1u<<k);while(b){int p=low(b);b&=b-1;T[p].push_back(s);}}
+Score score{0,0,0,0,(int)v.size()};for(int p=0;p<N;p++)if(!(S&bit(p))){auto& ed=T[p];if(ed.empty()){cerr<<"NOT MAXIMAL\n";exit(2);}if(ed.size()==1)score.b1++;if(ed.size()==2)score.b2++;uint32_t t=~0u;for(auto m:ed)t&=m;if(t){score.t1++;continue;} bool cover2=false;uint32_t f=ed[0];while(f&&!cover2){int a=__builtin_ctz(f);f&=f-1;uint32_t t=~0u;for(auto m:ed)if(!(m&(1u<<a)))t&=m;if(t)cover2=true;}if(cover2)score.t2++;}return score;}
+int main(int argc,char**argv){int n0=atoi(argv[1]),iters=atoi(argv[2]);if(argc>3)gen.seed(stoull(argv[3]));init(n0);cerr<<"ready n="<<n0<<"\n";U best=0,S=fill(0);Score sb{999,999,999,999,0},sc=eval(S);for(int i=0;i<iters;i++){if(i%500==0){S=fill(0);sc=eval(S);} int remove=i%10==0?3+(gen()%3):(gen()%4==0?2:1);U b=S;while(remove--&&b){int t=gen()%pc(b);U a=b;while(t--)a&=a-1;b^=bit(low(a));}U A=fill(b);Score sa=eval(A);if(sa.val()<sb.val()){sb=sa;best=A;cout<<"best n="<<n0<<" i="<<i<<" k="<<sb.k<<" t1="<<sb.t1<<" t2="<<sb.t2<<" b1="<<sb.b1<<" b2="<<sb.b2<<" coords=";for(int p:vset(best))cout<<p<<",";cout<<endl;if(sb.t1+sb.t2==0)return 0;}double temp= (i%500<50?1000:300);double p=generate_canonical<double,53>(gen);if(sa.val()<=sc.val()||p<exp((sc.val()-sa.val())/temp)){S=A;sc=sa;}}
+}

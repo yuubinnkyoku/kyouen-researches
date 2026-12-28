@@ -63,3 +63,9 @@ New finite evidence (K2793): **ALL 7x7 maximal-safe rows (k=7..14) are now compl
 All previously published 7x7 rows (`k=7,8,9,12,13,14`) are reproduced identically. Across ALL `8,357,312` maximal safe configurations on 7x7: `rho=1` has `1,044,182` orbits (`8,352,548` configs), `rho=2` has `598` orbits (`4,764` configs), and **`rho>=3` is absent (`0`)**. Python catalog-free bigint 4x4 determinant verification checked 606 unique witness configs (768 checks) ALL PASS.
 
 Coverage gaps now: 8x8 maximals of sizes 9-14 not enumerated (and n>=9). Status remains open.
+
+## 2026-12-28 bounded advance（非網羅探索）
+
+n=8..15 の標準盤へ ρ≥3 を狙う貪欲安全拡張・焼き鈍し型探索を合計4,860,000反復（重複候補を含む）実施した。保存した記録95件は探索器と異なる整数4点行列式・厳密横断数再帰で独立検査し全PASS。ρ≥3 証人は未取得。各nの最良記録は全てρ=2で、τ=2空点数は n=8..15 で 7,3,5,3,5,5,5,9。特に11×11の20石証人（石ID `1,2,5,12,27,30,39,48,54,55,56,64,81,95,97,98,99,112,113,119`、ID=`x+n*y`）は101空点のうち98空点が τ≥3、残る3空点34,73,105はτ=2。全190二石削除対のうち183対では外部点合法化なし（残余g=0）、7対では外部点1個合法（残余g=2）を独立直接mexで確認した。n9証人は136対中119対がg=0、17対がg=2。
+
+この結果は有限標本と接近証人であり、全極大の列挙でも ρ≥3 の不存在証明でもない。K0328の一様定数上界は引き続きopen。再現コード、座標・検査出力は [実験記録](../../experiments/rho3-search-20261228/README.md) を参照。

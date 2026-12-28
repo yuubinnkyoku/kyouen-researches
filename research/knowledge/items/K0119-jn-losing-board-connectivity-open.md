@@ -72,3 +72,7 @@ Scope clarification: finite evidence n<=7 only; n=8,n=10 S-win untested; univers
 8×8の全6,700,711,937安全局面を別実装（grundy専用ストリーミングDP）で再走査し、二石層の正確なGrundy値からJ_8を再構築した。**J_8は64頂点・1,380辺・孤立点なし・union-find/BFSの二方式でいずれも1成分（連結）**。次数分布は min=11 / max=59（11:8, 19:4, 44:8, 47:4, 48:16, 51:16, 59:8）。
 
 Scope clarification: n≤8の有限盤の完全な分類であり、無界全称は証明しない。n=10など他の後手勝ち盤は未検査。statusはopenのまま。
+
+## 2026-12-28 bounded advance（10×10）
+
+[K3650](K3650-j10-central-cycle-dominating-connectivity.md) は K0022 の15代表勝ち応手からD4対称性で100頂点100辺の全域部分グラフを導出した。したがってJ_10は連結、直径は高々4、半径は高々3である。既存の厳密探索結果を前提とした帰結であり、全辺の再求解や無界全称の証明ではない。statusはopenのまま。

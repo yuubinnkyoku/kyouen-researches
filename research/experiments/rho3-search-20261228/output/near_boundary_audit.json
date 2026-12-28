@@ -1,0 +1,312 @@
+{
+  "rows": [
+    {
+      "n": 11,
+      "k": 20,
+      "stones": [
+        1,
+        2,
+        5,
+        12,
+        27,
+        30,
+        39,
+        48,
+        54,
+        55,
+        56,
+        64,
+        81,
+        95,
+        97,
+        98,
+        99,
+        112,
+        113,
+        119
+      ],
+      "deletion_pairs": 190,
+      "escape_pairs": 7,
+      "pairs_with_escapes": [
+        {
+          "deletions": [
+            1,
+            2
+          ],
+          "outside_legal": [
+            34
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            2,
+            12
+          ],
+          "outside_legal": [
+            34
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            2,
+            56
+          ],
+          "outside_legal": [
+            34
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            5,
+            12
+          ],
+          "outside_legal": [
+            34
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            12,
+            39
+          ],
+          "outside_legal": [
+            34
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            54,
+            99
+          ],
+          "outside_legal": [
+            105
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            95,
+            113
+          ],
+          "outside_legal": [
+            73
+          ],
+          "grundy": 2
+        }
+      ],
+      "grundy_hist": {
+        "0": 183,
+        "2": 7
+      }
+    },
+    {
+      "n": 9,
+      "k": 17,
+      "stones": [
+        1,
+        2,
+        8,
+        11,
+        13,
+        23,
+        26,
+        28,
+        34,
+        36,
+        38,
+        50,
+        54,
+        67,
+        72,
+        76,
+        79
+      ],
+      "deletion_pairs": 136,
+      "escape_pairs": 17,
+      "pairs_with_escapes": [
+        {
+          "deletions": [
+            1,
+            11
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            1,
+            38
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            1,
+            67
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            2,
+            11
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            2,
+            38
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            2,
+            67
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            11,
+            36
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            11,
+            54
+          ],
+          "outside_legal": [
+            25,
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            11,
+            79
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            34,
+            36
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            34,
+            54
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            34,
+            79
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            36,
+            38
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            36,
+            67
+          ],
+          "outside_legal": [
+            63
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            38,
+            54
+          ],
+          "outside_legal": [
+            25,
+            57
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            38,
+            79
+          ],
+          "outside_legal": [
+            25
+          ],
+          "grundy": 2
+        },
+        {
+          "deletions": [
+            54,
+            67
+          ],
+          "outside_legal": [
+            57
+          ],
+          "grundy": 2
+        }
+      ],
+      "grundy_hist": {
+        "0": 119,
+        "2": 17
+      }
+    }
+  ],
+  "status": "PASS"
+}
