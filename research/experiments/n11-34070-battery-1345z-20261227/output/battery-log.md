@@ -489,3 +489,15 @@
   stays 25/62, 25 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+- 22:27Z ck16 (2050z lane, r14): +912688 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 10,550,441 4/4, third A/B pair-identical
+  12,528,608 clean, legal 104=104) -> 26/62, 26 LOSS(2), WIN 0;
+  fixed audit 26/26 PASS 0 FAIL (audit-ck16-2050z.log). 956122
+  partials published (evidence protection): 30M gate battery
+  complete b1-b4 all INDET budget-exact (b4 done 22:14:51Z) + third
+  A @30M INDET runlimit:cap 30,000,001 nodes (done 22:21:56Z,
+  expected INDET-at-30M shape per the 947460 precedent); third B +
+  A30/B30 escalation in flight; 885619 cold launched 22:25:54Z.
+  11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
