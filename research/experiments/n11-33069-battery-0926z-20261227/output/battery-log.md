@@ -373,3 +373,16 @@
   0 FAIL. 940025 (30M battery: b1 LOSS(2) node-exact
   19,773,366 @30M, b2-b4 in flight) + 943258 in flight
   (runner r10).
+- 05:20Z TAKEOVER7 (0505z lane): the 0000z lane is dead (last
+  publish ck25 cad9f781 01:56:00Z, 3h20m+ silent at the 05:18Z
+  pre-stake re-check vs its 4-20 min ck cadence; the
+  11th/12th-wave env resets killed the co-running sandboxes per
+  the 0220z/0345z recovery commits, no 33069 recovery). Kit
+  rebuilt from main: 211/211 files git-blob-sha1-exact, engine
+  pins sha256-verified, fixed audit 36/36 PASS 0 FAIL. k18cal
+  TAKEOVER7 bracket PASS 05:18:50Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). In-flight 940025
+  (30M battery, b1 partial lost unpublished) + 943258
+  resume-safe cold. Runner r11 maxpar 2 relaunched 05:18:59Z
+  (940025 + 943258 cold first, legal 99=99 / 97=97 PASS).
+  Published tally stays 36/62, 36 LOSS(2), WIN 0.
