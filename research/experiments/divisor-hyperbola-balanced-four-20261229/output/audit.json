@@ -1,0 +1,85 @@
+{
+  "geometry_n": [
+    1,
+    150
+  ],
+  "geometric_quadruples": 10825,
+  "geometry_forbidden": 717,
+  "cubes": [
+    {
+      "k": 1,
+      "vertices": 2,
+      "forbidden": 0,
+      "degree": 0,
+      "checked_pair_codegrees": 1,
+      "capacity": 2,
+      "maximum_sets": 1,
+      "safe_positions": 4,
+      "root_grundy": 0,
+      "terminal_histogram": {
+        "2": 1
+      }
+    },
+    {
+      "k": 2,
+      "vertices": 4,
+      "forbidden": 1,
+      "degree": 1,
+      "checked_pair_codegrees": 6,
+      "capacity": 3,
+      "maximum_sets": 4,
+      "safe_positions": 15,
+      "root_grundy": 1,
+      "terminal_histogram": {
+        "3": 4
+      }
+    },
+    {
+      "k": 3,
+      "vertices": 8,
+      "forbidden": 8,
+      "degree": 4,
+      "checked_pair_codegrees": 28,
+      "capacity": 5,
+      "maximum_sets": 24,
+      "safe_positions": 179,
+      "root_grundy": 1,
+      "terminal_histogram": {
+        "5": 24
+      }
+    },
+    {
+      "k": 4,
+      "vertices": 16,
+      "forbidden": 52,
+      "degree": 13,
+      "checked_pair_codegrees": 120,
+      "capacity": 9,
+      "maximum_sets": 256,
+      "safe_positions": 16601,
+      "root_grundy": 1,
+      "terminal_histogram": {
+        "6": 80,
+        "9": 256
+      }
+    },
+    {
+      "k": 5,
+      "vertices": 32,
+      "forbidden": 320,
+      "degree": 40,
+      "checked_pair_codegrees": 496,
+      "capacity": 17,
+      "maximum_sets": 5920
+    },
+    {
+      "k": 6,
+      "vertices": 64,
+      "forbidden": 1936,
+      "degree": 121,
+      "checked_pair_codegrees": 2016,
+      "capacity": 33,
+      "maximum_sets": 361344
+    }
+  ]
+}

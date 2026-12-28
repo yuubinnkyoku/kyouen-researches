@@ -1,0 +1,173 @@
+{
+  "census": [
+    {
+      "n": 4,
+      "counts": {
+        "realizable": 2
+      },
+      "example": {
+        "realizable": []
+      }
+    },
+    {
+      "n": 5,
+      "counts": {
+        "realizable": 6,
+        "collision": 26
+      },
+      "example": {
+        "realizable": [],
+        "collision": [
+          [
+            0,
+            2,
+            3,
+            4
+          ],
+          [
+            1,
+            2,
+            3,
+            4
+          ]
+        ]
+      }
+    },
+    {
+      "n": 6,
+      "counts": {
+        "realizable": 76,
+        "collision": 32692
+      },
+      "example": {
+        "realizable": [],
+        "collision": [
+          [
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    }
+  ],
+  "obstruction": {
+    "n": 8,
+    "edges": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        6,
+        7
+      ]
+    ],
+    "forced_extra_edges": [
+      [
+        0,
+        1,
+        6,
+        7
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "n": 6,
+      "edges": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "exponents": [
+        -1,
+        1,
+        -2,
+        2,
+        -4,
+        4
+      ],
+      "determinants": 15
+    },
+    {
+      "n": 8,
+      "edges": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          2,
+          6,
+          7
+        ]
+      ],
+      "exponents": [
+        -29,
+        23,
+        5,
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "determinants": 70
+    },
+    {
+      "n": 6,
+      "edges": [],
+      "exponents": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "determinants": 15
+    }
+  ]
+}
