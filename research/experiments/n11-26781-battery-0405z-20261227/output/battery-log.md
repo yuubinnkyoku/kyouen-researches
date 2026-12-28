@@ -623,3 +623,14 @@
   budget 100000s, setsid detached); 6 queue keys after them.
 - 54/62 done, 54 LOSS(2), WIN 0. Measurement ownership moves to
   the 1415z sandbox lineage; a foreign publish triggers yield.
+
+## ck38 (1415z long-term lane, r18, 2026-12-28)
+
+- +625339 LOSS(2) @15M standard (pp1-4 @15M all res=2 node-exact
+  6,518,899 4/4 fresh-cold, third A/B pair-identical res=2
+  nodes=7,671,871 ttHits 4,054,245 clean; legal 112=112).
+- Audit 55/55 PASS 0 FAIL (audit-ck38-1415z.log).
+- 55/62 done, 55 LOSS(2), WIN 0. Runner r18 continues: 810161
+  in the 30M battery escalation path (pp1-4 @15M all INDET
+  cap-exhaust expected per the inherited escalation note), 6
+  queue keys after it; STOP_AT_WIN active.
