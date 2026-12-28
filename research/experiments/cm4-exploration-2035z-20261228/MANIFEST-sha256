@@ -1,0 +1,16 @@
+MANIFEST-sha256 (cm4-exploration-2035z-20261228, K3694 c=j-4 line exploration - empirical observations, NOT proved)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+content: probe_cm4b.py wide test (341 FIT + 465 PURE + 6 FIT_OTHER + 33 ANOM on b in [1,4], m<=18, j<=12, z<=30); probe_cm4c.py anomaly catalog (5 pattern types D13/S1/D02/T024/D24, all fillers 0, T024 = first triple spike in the family); probe_slices4.py boundary slice tables (A6 all-ones c=k-6, S5 single c=-5); all EMPIRICAL, no proof claims
+
+cdbdc96682dad3264f6c133367751476ce51e4bc9a6d1ac10befceacb3899224  NOTES-cm4exp.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+d4f080ecff46aa886446c4140409c6ac96a763d46e88edd26ff84b65740cd3bb  probe_cm4.py
+565c955a35e312d838700697a0c459c8ad8e734e2c90200388669d5b5bfb257d  probe_cm4b.py
+d3912ff8b62967edcfbc635585da322272d6402ef37039cd7c93f307e18e520a  probe_cm4c.py
+e36408d0050b2d9b434dc91f5cb777557d926c03bac910924865b25bc309f70d  probe_slices4.py
+1173462b8f68f43a6e0d7b0aa0df425e412454b754613280cf44cf11aef9a251  output/probe4_b1.txt
+b6943ff45867936896d1e57733c759e208f8224d8967985837892c951f98f878  output/probe4_b2.txt
+fb68e77ca10e07469036fbd3bc612882ccefd5fe405926f63739eceb29b484ca  output/probe4_b3.txt
+4cc878f212f25370b26d2071d232ce2791140c8018130298f49e36efedf90b18  output/probe_cm4b_wide.txt
+a4c33a3854b29a0201975c45d23f80337c7e5e3bb66de57596a12b37034f2be5  output/probe_cm4c_catalog.txt
+ec1b07a0efa43c46b9ae6beeb83d306fd60dbcc5b755f72733dce4cdda82652b  output/probe_slices4.txt
