@@ -33,10 +33,14 @@ R = s-kappa is odd.
 - z >= 3 case: PROVEN given the IH (option sets of (R,X,z) and
   (R-2,X,z-2) coincide: A/B children match by IH since s(Y)=s-1 and
   z, z+1 >= 2; C children match by IH since z-1 >= 2).
-- z = 2 case: reduced to "c in S or c > mex(S)" with c =
-  1^H(R-1,X,1), S = A/B options of (R-2,X,0); machine-verified
-  9,447/9,447 (c in S: 6,479; c > mex: 2,968; c == mex: 0). This is
-  the single remaining gap.
+- z = 2 case: REDUCED TO LEMMA Z (addendum, same session): the joint
+  distribution of (H(R-1,X,1), H(R-2,X,0)) shows only the pairs
+  (0,0), (0,2), (1,1), (2,0), i.e. H(R',X,1) XOR H(R'-1,X,0) in {0,2};
+  given this, the z=2 case closes automatically by mex structure
+  (h1=2 -> c=3 > mex=0; h1=1 -> mex=1 forces 0 in S; h1=0 -> c=1 > 0
+  or mex=2 forces 1 in S). Lemma Z verified: 263,641 states (s<=26),
+  bad=0. Lemma Z is the single remaining gap; TSI z>=3 + Lemma Z
+  ==> TSI proven.
 - Base cases R=2, R=3 hand-verified from the move rules.
 
 ## Bonus
@@ -56,6 +60,7 @@ is the chain owner's exclusive right. check.py / build.py not run
 
 ## NEXT
 
-Close the z=2 gap (two visible mechanisms: c in S vs c > mex; the
-H(R,X,1) z=1 anomaly is the handle); a full TSI proof upgrades the
-parity layer of all 90 shape-law instances to theorem-grade.
+Prove Lemma Z (H(R,X,1) XOR H(R-1,X,0) in {0,2}); a full TSI proof
+upgrades the parity layer of all 90 shape-law instances to
+theorem-grade. The mod-3 variant was refuted; the joint TSI+Z
+induction is the route.

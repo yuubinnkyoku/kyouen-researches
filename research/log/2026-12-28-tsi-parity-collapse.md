@@ -59,3 +59,20 @@ parity layer" — and found the mechanism.
   instances) theorem-grade.
 - Off-diagonal z=0/1 structure (H(2,X,0)=0, H(2,X,1)=1,
   H(2,X,z>=2)=0) as the z=1 mechanism.
+
+## Addendum (same session, ~10:40Z): z=2 gap reduced to Lemma Z
+
+- Joint distribution of (h1, g) = (H(R-1,X,1), H(R-2,X,0)) in the z=2
+  case: ONLY (0,0), (0,2), (1,1), (2,0) occur — Lemma Z:
+  H(R',X,1) XOR H(R'-1,X,0) in {0,2} for 1 <= R' <= s(X).
+- Given Lemma Z, the z=2 case closes automatically (mex structure);
+  TSI z>=3 (proven) + Lemma Z ==> TSI proven. Single remaining gap.
+- Lemma Z verified: s<=20 (46,014 states) and s<=26 (263,641 states),
+  bad=0 (z2gap.py, output/z2gap_reduction.txt).
+- The mod-3 conjecture H(R,X,1)+1 = H(R-1,X,2) (mod 3) was REFUTED
+  (9,509 bad at s<=18) — small-sample coincidence.
+- Boundedness observation: max H = 2 over s<=18, R<=s, z<=25 and
+  s<=14, R<=s+5, z<=17 sweeps (H in {0,1,2} everywhere tested,
+  including R > s).
+- Kit addendum: + z2gap.py, + output/z2gap_reduction.txt; report.md
+  and item proof-status sections updated.
