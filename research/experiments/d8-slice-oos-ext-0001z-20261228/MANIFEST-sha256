@@ -1,6 +1,7 @@
 # D8-SLICE OOS-EXT kit (fast lane 2026-12-28 0001z) sha256 manifest
 # engine.js/claims_d8.js/claims_d6.js/claims_d7.js/check_d8.js are the K3579 kit blobs (not modified here; see that kit's MANIFEST)
 # claims_d8_v2.js is generated from claims_d8.js by build_v2.js (E1..E16)
+# v2.3 (0130z): claims_d8_v23.js from claims_d8_v22.js by build_v23.js (E21); v2.4 (0150z): claims_d8_v24.js from claims_d8_v23.js by build_v24.js (E22)
 28b86439575296368a56f4880cd9302526b0577bf39879801810bcb811f29049  claims_d8_v2.js
 8517ca2ee918f982ff13f3eb9c4bdf3a9fab9814a6cb8cd313724c8ff8df8120  build_v2.js
 1d72c2f407991b96d95169c1be8543da003543304479883c2ffa51ecd6dd8f52  regress_v2.js
@@ -42,3 +43,23 @@ fee9ff8aca2d03394e2063b067182260da1a924254198bb7ed21c33ede1ece61  regress_v22.js
 eaad4682a271979b7f1e6bb297fb08db212832d077435449598f060f034eecb2  output/probe-p4d.txt
 571cb8c68efc00e4b687536b7b7adc0f9ba02a72c7958d178edbdce5b74a44e6  output/probe-p4e.txt
 6e0cd58c53269d309d8131b068523cf9c0da0608b2d7819fb6c867246cf9f1f2  output/oos-census-v22.txt
+8dcbad798b11ed7fb2dea0a3c7049061e4e8da694501eb987ed09f1423b3bb24  claims_d8_v23.js
+db66edc4c2075a5a097ecb62ddd81efbe91261e363fab58d5635a6b19851a7c9  build_v23.js
+39abc2144a6c0374cc4c2d55cb18a9785ce690e6c744fba394ee7ac51c66d988  regress_v23.js
+f2308a97b359ff0c0869957e312880909e4d0d9d7e38b111d2c47dbe527dbc2a  check_d8_v23.js
+30f214af2cda71e8b1e0c0112c9053ec371d63732b7e8b2716ef9d6ff13ed631  claims_d8_v24.js
+941128a6ab82983bfc2bad9da67cc6da2013f7424cf9013aa1c5c1a60f6e8d84  build_v24.js
+e2b09a44b57387f35d6a05ccc2f5614d0ba9e93414c7e27d8298b74634e85865  regress_v24.js
+982f97e5902ff978edf123af3e9aa32b1814dcbab26b2c6b3abc7f63a58ea93d  check_d8_v24.js
+91213a1f4dc420d39ec8e28909f5db48d75367e5951252b4516991eb0c96e180  check_v24_probe.js
+055770cf5f1a0729d6413ec89cd2b6ccf7e9a6aaae7b19b2d0404e5e977b5dea  check_chunk.js
+69268a3bf58d7e994c0ed5af3d6db58fb4287b0c6ab2a34c46b179fb92ce99fc  probe_r41.js
+c5a2fd9342377749564926fda158a3e4e8dd29794dfda1d9436673dc315ce921  probe_r42.js
+fa5682cce5d9c8d9921b41ffacfb111271546b38adcf2babb6b39ce6262d1f91  probe_wlaw2.js
+b1de74eae75d8ed929ab806566c5edbf2769173efa10f9abfd051a39ce9bbff2  probe_j21.js
+fe7dd933f060df8955ae08ca20614f4e12a001c0de69ea9650656aa21ffde5ba  output/probe-r41.txt
+6d73f8f2e3571796101c841d24f8ec57a61dbec9905b23aa375a2e5ae525e80d  output/probe-r42.txt
+add6394e4eed490264371374cedbdebafcafd80ffb6b21f8bd3f515fe8a251a9  output/probe-wlaw2.txt
+3efa4cd01b1b732422691c6ebff00d9b281d99f9a30e206a07cf5d76d73332df  output/probe-j21.txt
+d0e545529745b21d11c29310bfb315195817d8315881ed7d450efbcca906d27b  output/oos-s29-v23.txt
+f7d1dace7498010abc88ceb7e3a5662b802ad018c35724b353c216948ac0c892  output/oos-s30-v24.txt
