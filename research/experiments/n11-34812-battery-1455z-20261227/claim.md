@@ -137,3 +137,38 @@ sandbox lineage, foreign publish triggers yield per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+CLOSURE (2157z lane, 2026-12-27 23:24:28Z): STOP_AT_WIN
+terminal. 958297 WIN(1) @15M standard clean - gate pp1-pp4
+node-exact 6,106,456 4/4 result=1, third A/B pair-identical
+3,917,223 clean result=1 (two-impl WIN, gate+third agree),
+legal 86=86, single-service key (absent from children-u62.csv,
+no dual, no cross-class witness implication). STOP_FIRST_WIN
+marker 23:24:28Z; runner r6 broke at the next loop iteration
+(962223 launched 23:24:28Z pre-marker runs to completion
+within the call). Terminal state: 17/62 done, 16 LOSS(2) + 1
+WIN(1), 45 unmeasured - terminal partial sweep, NOT a
+full-LOSS sweep. Two pre-marker launches completed within
+the runner call after the WIN (the launch loop checks the
+stop marker per-line at read time, not at launch time):
+961118 read ~23:13Z / launched 23:22:55Z / completed
+23:43:40Z LOSS(2) @15M standard clean (gate 8,134,471 4/4,
+third 4,965,118 pair-identical, legal 105) and 962223 read
+23:22:55Z / launched 23:24:28Z / completed 23:47:16Z LOSS(2)
+@15M standard clean (gate 9,500,325 4/4, third 5,762,544
+pair-identical, legal 106); both raws are included in this
+closure. Runner r6 SLICE_END 23:47:17Z done=17/62
+elapsed=2399.
+k18cal END PASS 23:29:59Z (gate pp1/pp2 node-exact 2,794,769
+result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+ttOverwrites 66,792 clean). Fixed audit at closure: 16 PASS +
+1 known-limit WIN FAIL (958297 - the audit's 0-WIN-row
+invariant is fail-closed by design; manually verified
+two-impl: gate 4/4 node-exact result=1 + third A/B
+pair-identical result=1 clean, the 30316 closure precedent
+"1 PASS + 2 known-limit WIN FAILs"). merge_raw full rebuild
+(76 gate rows / 38 third rows at the 17-key state),
+build_verdict 17 rows 0 flagged, gate==third on every row,
+costchild-verdict-34812.csv published. Verdicts NOT consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is
+the chain owner's exclusive right. 11x11 empty board UNKNOWN.

@@ -296,3 +296,15 @@ supp60 candidate (manual addendum needed). 11x11 empty board
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+ck12 addendum (2150z takeover5 lane, 2026-12-27, 23:49Z):
+KEY_DONE 792863 (runner r11 first key, cold re-measure of the
+lost r10 in-flight): LOSS(2) @15M standard clean with third
+escalation - gate pp1-pp4 node-exact 12,986,388 4/4 result=2;
+third A/B at cap 15M runlimit (7,526,188 nodes, INDET) ->
+A30/B30 @30M pair-identical 15,389,513 / ttHits 7,747,266
+result=2 clean (matches gate result; 218829/660015/185861
+escalation precedent); legal 104=104. Fixed audit 17/17 PASS
+0 FAIL (audit-ck12-2310z.log). 17/62 done, 17 LOSS(2), WIN 0;
+runner r11 continues (496101 30M battery in flight + 887629
+launched 23:49:18Z), STOP_AT_WIN active.

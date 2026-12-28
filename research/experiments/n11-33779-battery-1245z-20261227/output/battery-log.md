@@ -263,3 +263,35 @@
   clean), fixed audit 30/30 PASS 0 FAIL; runner r7 relaunch
   (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
   954068 + 576537 cold.
+- 00:02:24Z KEY_DONE 954068 (r7, cold re-measure of the reset-lost
+  r6 in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,896,233 4/4 result=2; third A/B pair-identical
+  10,522,996 / ttHits 5,509,727 clean; legal 109=109. Non-dual
+  key.
+- 31/62 done, 31 LOSS(2), WIN 0; runner r7 continues (576537 in
+  flight + 241613 launched), STOP_AT_WIN active.
+- 00:05:27Z KEY_DONE 576537 (r7, cold re-measure of the reset-lost
+  r6 in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 10,098,183 4/4 result=2; third A/B pair-identical
+  11,954,762 / ttHits 6,049,588 clean; legal 96=96. Non-dual
+  key.
+- 32/62 done, 32 LOSS(2), WIN 0; runner r7 continues (241613 +
+  587977 in flight), STOP_AT_WIN active.
+- 00:11:03Z KEY_DONE 241613 (r7): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,645,415 4/4 result=2; third A/B
+  pair-identical 4,219,855 / ttHits 2,356,322 clean; legal
+  95=95. Non-dual key.
+- 33/62 done, 33 LOSS(2), WIN 0; runner r7 continues (587977 +
+  892569 in flight), STOP_AT_WIN active.
+- 00:18:04Z KEY_DONE 587977 (r7): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,265,910 4/4 result=2; third A/B
+  pair-identical 6,155,409 / ttHits 3,373,673 clean; legal
+  106=106. Non-dual key.
+- 34/62 done, 34 LOSS(2), WIN 0; runner r7 continues (892569 +
+  927764 in flight), STOP_AT_WIN active.
+- 00:20:29Z KEY_DONE 892569 (r7): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,028,149 4/4 result=2; third A/B
+  pair-identical 4,644,236 / ttHits 2,604,137 clean; legal
+  95=95. Non-dual key.
+- 35/62 done, 35 LOSS(2), WIN 0; runner r7 continues (927764 +
+  945108 in flight), STOP_AT_WIN active.

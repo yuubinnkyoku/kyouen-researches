@@ -169,3 +169,40 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   foreign publish on this battery triggers yield. 11x11 empty
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover 3 (0000z lane, 2026-12-28 00:35Z)
+
+- Third orphan takeover of this battery (2000z lane dead): the
+  2000z lane's last publish on this kit is ck10 89093ef0
+  22:06:14Z (20/62, +956121); its runner r5 (maxpar 1) was mid
+  956122 (launched 22:05:41Z per the published runner-r5.log)
+  and the 947460 gate60 battery was mid c3/c4 (c1+c2 LOSS(2)
+  @60M node-exact 37,536,881 2/4 published in gate-947460.txt),
+  and no publish followed for ~115 min vs its own 5-50 min ck
+  cadence; the same 9th-wave env-reset basis as the 33069
+  takeover6 stake (recovery publishes for the wave's other
+  batteries landed 23:35-23:40Z, none for 34070) - the host is
+  gone. In-flight 956122 has no done marker on main
+  (resume-safe cold re-measure); the gate60 battery resumes at
+  c3 (skip-grep; the c1/c2 rows are already on main).
+- Bridge: 124/124 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce). Fixed audit 20/20 PASS 0 FAIL on the
+  bridged state (root-level copy invocation).
+- k18cal TAKEOVER3 bracket PASS 00:33:10Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean).
+- Runner r6 relaunch after this stake (parallel_slice_34070.sh,
+  maxpar 1 initially - this host runs the 33069 runner r9 at
+  maxpar 2 plus the 947460 gate60 c3/c4 battery, 4 node
+  processes on 2 cores within the lane guideline; r6 bumps to
+  maxpar 2 at the gate60 completion boundary per the
+  key-boundary kill/relaunch precedent); 956122 cold
+  re-measured first.
+- 34070 measurement ownership moves to the 0000z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
