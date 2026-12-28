@@ -1,0 +1,10 @@
+MANIFEST-sha256 — bmk-diagonal-1607z-20261228 kit
+Engine pin: git blob sha1 447f639d (= file sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, no trailing newline) — same blob as all other kits.
+
+28f648fe3f2bdf805f3983bbb5daf543d38018b716eeada46a8df624614e7d72  PROOF-BMK.md
+824e6f128f157918c5aeac08f69a940996b327dcaf7832cde4cbc0ef6683e0fe  verify_bmk.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+615956c31655052d551948aeb6c9c99c44555775488d3e20e1f0531b125dc692  output/output_verify_bmk.txt
+
+verify_bmk.py result: TOTAL BAD = 0, ALL PASS
+(L0 AO 2744 + L0b ST 3528 + BMK statement 1352 + BMK KERNEL 594 + X1 k=0 observation + X2 published-slice agreement)

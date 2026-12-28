@@ -1,0 +1,15 @@
+== L0: AO main+overstocked vs engine (k<=16, z<=6, d in [-k+1, 16]) ==
+L0 AO done: 2744 cells
+== L0b: ST main+overstocked vs engine (m<=16, z<=8, d in [-m+1, 16]) ==
+L0b ST done: 3528 cells
+== BMK statement: m in [2,14], k in [1,8], z in [0,12] ==
+BMK statement done: 1352 cells
+== BMK KERNEL: option-level verification of the hand proof ==
+BMK KERNEL done: 594 cells
+== X1: k=0 slice (ST diagonal g) as observation: spike at z=m ==
+X1 done
+== X2: published-slice agreement (MW1 (3,1) spike, MW3 (4,1)/(4,1,1)) ==
+X2 done
+
+TOTAL BAD = 0
+ALL PASS
