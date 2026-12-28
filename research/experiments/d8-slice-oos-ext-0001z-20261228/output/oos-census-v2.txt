@@ -1,0 +1,15 @@
+checks=31328 bad=1
+--- s=25 (1 mismatches) ---
+  [5,5,5,3,3,1,1,1,1] base=1 mism: k2:1!=2
+checks=38976 bad=0
+checks=36120 bad=4
+--- s=27 (4 mismatches) ---
+  [6,6,6,6,2,1] base=1 mism: k4:1!=2
+  [8,7,7,3,2] base=1 mism: k6:1!=2
+  [8,8,7,3,1] base=1 mism: k4:1!=2
+  [9,7,7,3,1] base=1 mism: k4:1!=2
+checks=44616 bad=4
+--- s=28 (4 mismatches) ---
+  [5,5,5,5,5,2,1] base=0 mism: k1:0!=1 k3:0!=2
+  [7,6,6,6,2,1] base=0 mism: k3:2!=1
+  [9,8,8,2,1] base=0 mism: k5:0!=1
