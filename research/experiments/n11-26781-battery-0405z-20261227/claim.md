@@ -305,3 +305,32 @@ detached) on the 10 remaining keys (810161 810478 732075 625339
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+Takeover5 addendum (1130z long-term lane, 2026-12-28): orphan
+takeover5 - last publish ck36 e0308423 09:23:13Z (53/62), ~2h10m
+silence vs the 120 min orphan bar (r15, launched 09:03:00Z per
+recovery4, died with the 0738z session in the ~09:21Z 16th-wave
+reset; ck36 09:23:13Z was the 0738z lineage's last act, no
+recovery publish since; 32518/33069/29762 takeover precedents).
+Bridge 342/342 git blob SHA-1 exact from main (kit docs/scripts/
+input + 53 done markers + per-key gate/legal/third/slice raws +
+battery-log + raw-k18cal pair + historical audit/k18cal/runner
+logs); engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce / keys-26781 62aad7b4).
+k18cal TAKEOVER5 bracket PASS 11:28:07Z (gate pp1/pp2
+node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean). Fixed audit 53/53 PASS 0 FAIL
+(audit-takeover5-1130z.log). Lost in-flight only, resume-safe
+cold: 810161 (r15 cold restart, 15M pp phase, no done marker)
++ 732075 (launched 09:13:40Z, 15M pp phase, no done marker);
+zero completed-but-unpublished keys (ck36 published all of
+810478's raws). Runner r16 relaunched 11:28:36Z (single
+instance via /proc cmdline check, maxpar 2, STOP_AT_WIN, budget
+100000s, setsid detached) on the 9 remaining keys (810161 732075
+625339 537830 164564 442920 357857 260415 153930), first two
+(810161 + 732075) cold-started 11:28:36Z. Measurement ownership
+moves to the 1130z sandbox lineage; a foreign publish on this
+kit triggers yield per the first-claim precedent. 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.

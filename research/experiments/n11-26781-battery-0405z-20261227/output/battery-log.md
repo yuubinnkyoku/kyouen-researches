@@ -547,3 +547,22 @@
 - 53/62 done, 53 LOSS(2), WIN 0. Runner r15 continues (810161
   15M pp phase in flight + 732075 launched 09:13:40Z),
   STOP_AT_WIN active.
+
+## Takeover5 (1130z long-term lane, 2026-12-28)
+
+- Orphan takeover: last publish ck36 e0308423 09:23:13Z (53/62),
+  ~2h10m silence vs the 120 min bar; r15 (launched 09:03:00Z)
+  died with the 0738z session in the ~09:21Z 16th-wave reset with
+  810161 (15M pp phase) + 732075 (launched 09:13:40Z) in flight,
+  both resume-safe cold, zero measured-evidence loss (ck36
+  published all of 810478's raws at 09:23:13Z).
+- Kit re-bridged 342/342 git blob SHA-1 exact; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4).
+- k18cal TAKEOVER5 bracket PASS 11:28:07Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 53/53 PASS 0 FAIL (audit-takeover5-1130z.log).
+- 53/62 done, 53 LOSS(2), WIN 0; runner r16 relaunched 11:28:36Z
+  on 810161 + 732075 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached), 7 queue keys after them.
