@@ -1,27 +1,13 @@
-ONE_START 383894 20:26:22Z
-(node:17516) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+ONE_START 383894 23:13:47Z
+(node:4802) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-LEGAL 383894 derived=107 expected=107 20:26:23Z
-# forbidden quadruples: 95670
-(node:17527) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+LEGAL 383894 derived=107 expected=107 23:13:48Z
+THIRD_INDET_AT_CAP 383894 escalating A30/B30 @30M 23:13:48Z
+(node:4845) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 383894 pp1 done 20:32:12Z
-# forbidden quadruples: 95670
-(node:18767) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+THIRD 383894 A30 done 23:15:43Z
+(node:5040) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 383894 pp2 done 20:38:18Z
-# forbidden quadruples: 95670
-(node:19143) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
-(Use `node --trace-warnings ...` to show where the warning was created)
-GATE 383894 pp3 done 20:44:18Z
-# forbidden quadruples: 95670
-(node:19518) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
-(Use `node --trace-warnings ...` to show where the warning was created)
-GATE 383894 pp4 done 20:50:28Z
-(node:20016) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
-(Use `node --trace-warnings ...` to show where the warning was created)
-THIRD 383894 A done 20:54:10Z
-(node:20176) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
-(Use `node --trace-warnings ...` to show where the warning was created)
-THIRD 383894 B done 20:57:52Z
-THIRD_INDET_AT_CAP 383894 escalating A30/B30 @30M 20:57:52Z
+THIRD 383894 B30 done 23:17:35Z
+KEY_DONE 383894 capres=15000000 res15=2 23:17:35Z
+ONE_END 383894 23:17:35Z
