@@ -358,3 +358,15 @@
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right; check.py/build.py not run (PC unreachable, scheduled
   task).
+
+- 18:01Z ck23 (r7, 1630z lane): keys 39/62 - +907891 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact
+  5822972 4/4 result=2, third A/B pair-identical 6963840 /
+  ttHits 3632073 / ttOv 2772730 clean result=2 - gate/third verdict
+  concordant; legal 114=114 PASS. Cold first
+  measurement.) 39 LOSS(2), WIN 0; fixed audit 39/39 PASS 0 FAIL
+  (audit-ck23-1801z.log). 690583 (launched 17:55:48Z) in flight
+  (runner r7, maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right; check.py/build.py not run (PC
+  unreachable, scheduled task).
