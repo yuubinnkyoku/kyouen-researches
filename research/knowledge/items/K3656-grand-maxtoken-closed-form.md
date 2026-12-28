@@ -15,6 +15,9 @@ relations:
 - type: related
   target: K3646
   note: 系 3: DST 大レンジのタイトネスで d = s−3 を不安定にできるのは最大トークン 2 の族のみ (M ≥ 3 では d = s−3 は既に suffix σ) という構造的描像
+- type: extended-by
+  target: K3658
+  note: 定理 GU が M = 1 (all-ones、AO からの導出で w* = 2・例外なし) を加え、全組成の C 対角線を単一閉形式に大統一。スパイク普遍法則 d* = s−(2M−1) が全称完成
 artifacts:
 - path: research/experiments/grand-maxtoken-closedform-20261228/PROOF-GM.md
   role: proof
@@ -100,9 +103,10 @@ M=2: 748・M=3: 2,266・M=4: 1,456・M=5: 678・M=6: 190 セル
 
 ### 備考
 
-- 主張は最大トークン ≥ 2 の族の C 対角線セルに限る (all-ones は
-  AO (K3641) の領域)。C 対角線以外のセル (一般 X のスパイク窓
-  1 ≤ d < B(s,z) の内部構造) は今後課題。
+- 主張は最大トークン ≥ 2 の族の C 対角線セルに限った (出版時点)。
+  **K3658 (定理 GU) が M = 1 を統合し、全組成の C 対角線が同一閉形式
+  に従うことを確定した** (all-ones では w* = 2・例外なし)。C 対角線以外の
+  セル (一般 X のスパイク窓 1 ≤ d < B(s,z) の内部構造) は今後課題。
 - 有限検証は M ≤ 6。全称側は人的証明による。
 - 11×11 には関与しない。verdicts 不消費・WIN/LOSS 判定は
   chain-owner 専権・check.py / build.py 未実行 (PC 到達不可)。

@@ -15,6 +15,9 @@ relations:
 - type: related
   target: K3642
   note: NO-ALL2 予想の純ストック特殊ケース (X = (1^k)) を無条件で証明する (一般 X への拡張ではない)
+- type: used-by
+  target: K3658
+  note: 定理 GU (K3658) の M = 1 帰結 T_{(1^k)}(w) = 1⊕σ (w<2) / 2 (w=2) / σ (w>2)、スパイク w* = 2・d* = s−1 は本項の閉形式からの直接導出 (C 対角線と反対角の交点 w=2 が AO 系 2 の値 2 の所在と一致)
 artifacts:
 - path: research/experiments/allones-closedform-1430z-20261228/PROOF-AO.md
   role: proof

@@ -1,0 +1,11 @@
+[A: M=1 C-diagonal closed form + spike at w*=2] checked=2459 bad=0 -> PASS
+[B: AO transcription vs engine on C-diagonal (derivation net)] checked=2458 bad=0 -> PASS
+  C: compositions=2432 no-spike(w*<0) comps=123
+[C: unified law M=1..6 (closed form + unique spike + d*=s-(2M-1))] checked=75352 bad=0 -> PASS
+[D: exception cells T_(2,)(0)=0, T_(3,)(0)=1] -> PASS
+[TAMPER T1: spike at w=3 for M=1] checked=16107 mismatches=1403 -> DETECTED
+[TAMPER T2: prefix value sigma] checked=16107 mismatches=1829 -> DETECTED
+[TAMPER T3: w* = sum' (no -2(M-2))] checked=16107 mismatches=2438 -> DETECTED
+[TAMPER T4: d* = s-2M (shifted spike)] checked=16107 mismatches=1811 -> DETECTED
+
+ALL LEMMAS VERIFIED, TOTAL BAD = 0
