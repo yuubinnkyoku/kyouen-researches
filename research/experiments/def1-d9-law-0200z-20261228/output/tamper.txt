@@ -1,0 +1,7 @@
+T1 m1 m=3 r>=8 -> r>=9: tot=28490 bad=1 [DETECTED]
+T2 p2 j=2 r>=7 -> r>=8: tot=28490 bad=1 [DETECTED]
+T3 mu4 r0 all-4s -> par: tot=28490 bad=5 [DETECTED]
+T4 mu3n1 r0 -> 0 always: tot=28490 bad=116 [DETECTED]
+T5 mu3R fam n3>=2 -> n3>=3: tot=28490 bad=2 [DETECTED]
+T6 mu2 r1 {4,2^k} -> par: tot=28490 bad=10 [DETECTED]
+T7 mu2 r0 k=1 minR4 -> 0: tot=28490 bad=320 [DETECTED]
