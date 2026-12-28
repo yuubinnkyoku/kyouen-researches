@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+# Independent Python port xcheck for DEF2-D5 claim: H(s-2, X, s-7), s=7..24.
+# Raw recursion engine (independent of JS engine), independent law port.
+import sys
+from functools import lru_cache
+sys.setrecursionlimit(100000)
+
+def partitions(s):
+    fams = []
+    def rec(rem, mx, cur):
+        if rem == 0:
+            fams.append(tuple(cur)); return
+        for x in range(min(mx, rem), 0, -1):
+            cur.append(x); rec(rem - x, x, cur); cur.pop()
+    rec(s, s, [])
+    return fams
+
+@lru_cache(maxsize=None)
+def H(R, X, z):
+    if R == 0: return 0
+    opts = set()
+    seen = set()
+    for i, x in enumerate(X):
+        if x in seen: continue
+        seen.add(x)
+        if x >= 2:
+            Y = tuple(sorted(X[:i] + X[i+1:] + (x - 1,), reverse=True))
+            opts.add(H(R - 1, Y, z))
+        else:
+            Y = tuple(sorted(X[:i] + X[i+1:], reverse=True))
+            opts.add(H(R - 1, Y, z + 1))
+    if z >= 1:
+        opts.add(1 ^ H(R - 1, X, z - 1))
+    g = 0
+    while g in opts: g += 1
+    return g
+
+def parp(s): return 2 * (s % 2)
+
+def law(s, X):
+    r = sum(1 for x in X if x == 1)
+    Y = tuple(x for x in X if x != 1)
+    if len(Y) == 0: return 1
+    if len(Y) == 1:
+        if Y[0] == 3: return parp(s)
+        return 0 if r == 1 else 1
+    if all(y == 2 for y in Y):
+        j = len(Y)
+        if j == 2: return parp(s)
+        return parp(s) if r <= 1 else 1
+    mu = Y[-1]
+    if mu == 2:
+        return parp(s) if r <= 1 else 1
+    return 0 if r == 1 else 1
+
+tot = bad = 0
+for s in range(7, 25):
+    for X in partitions(s):
+        tot += 1
+        v = H(s - 2, X, s - 7)
+        p = law(s, X)
+        if v != p:
+            bad += 1
+            if bad <= 10: print('BAD s=%d X=%s engine=%d law=%d' % (s, X, v, p))
+print('DEF2-D5 python xcheck: s=7..24 fams=%d bad=%d' % (tot, bad))
+sys.exit(0 if bad == 0 else 1)
