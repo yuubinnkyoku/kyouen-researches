@@ -43,9 +43,15 @@ artifacts:
 - path: research/experiments/j7-stability-1650z-20261228/output/output_sel.txt
   role: output
   note: 第 1 仮説の失敗記録 (S1 24 fail / S3 85 fail)
+- path: research/experiments/j7-stability-1650z-20261228/clsx26.py
+  role: verifier
+  note: clsx.py の s 上限を 26 にした版。2,435 コア (s<=26) で V1 + CLS-N (1,299 コア、不可能 S 0) + CLS 回帰 (1,136 コア) TOTAL BAD=0
+- path: research/experiments/j7-stability-1650z-20261228/output/output_clsx26.txt
+  role: output
+  note: s<=26 延長の実行記録 (TOTAL BAD=0)
 - path: research/experiments/j7-stability-1650z-20261228/MANIFEST-sha256
   role: manifest
-  note: 16 エントリ (K3670 7 + K3672 9)
+  note: 18 エントリ (K3670 7 + K3672 11)
 date: 2026-12-28
 ---
 
@@ -114,11 +120,15 @@ cons は常に一意 — sel.py の「None+x cores: 0」の説明、
 (ii) 2候補コアは全員数値子のみ、**1574 コア全数の候補分類が
 閉じた**、(iii) 不妊は孫に伝播するには数値子がすべて z*=0
 であることが必要。
+s<=26 でも再検証 (2,435 コア、CLS-N 1,299 コア census
+{∅:881, {0}:198, {1}:220}、CLS 1,136 コア、TOTAL BAD=0、
+clsx26.py)。
 
 ## 限界
 
-- 有限検証は s <= 24。CLS+CLS-N で 1574 コア全数の候補分類は
-  閉じた (数値子のみ CLS 762 + 不妊子持ち CLS-N 812)。
+- 有限検証は s <= 26 (2,435 コア; s<=24 では 1,574)。
+  CLS+CLS-N で全コアの候補分類は閉じた (s<=24 では数値子のみ
+  CLS 762 + 不妊子持ち CLS-N 812、s<=26 では 1,136 + 1,299)。
   CLS-N の「不可能 S」の全称性は安定性予想に条件付き。
 - SEL の全称証明は「pre-stable 子の (k₀, c-1) での寄与 σ」に
   条件付き。機構自体は 109/109 で直接検証済み。
