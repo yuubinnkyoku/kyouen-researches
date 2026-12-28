@@ -537,3 +537,13 @@
 - 52/62 done, 52 LOSS(2), WIN 0; runner r15 relaunching on
   810161 + 810478 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
   setsid detached).
+
+## ck36 (0738z long-term lane, r15, 2026-12-28)
+
+- +810478 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  4,333,648 4/4 result=2; third A/B 5,010,203 pair-identical
+  clean ttHits 2,667,752 ttOv 943,176; legal 101=101).
+- Audit 53/53 PASS 0 FAIL (audit-ck36-0738z.log).
+- 53/62 done, 53 LOSS(2), WIN 0. Runner r15 continues (810161
+  15M pp phase in flight + 732075 launched 09:13:40Z),
+  STOP_AT_WIN active.
