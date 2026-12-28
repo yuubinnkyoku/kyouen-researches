@@ -282,3 +282,39 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover 7 (0505z lane, 2026-12-28 05:20Z)
+
+- Fifth orphan takeover of this battery (0000z lane dead): the
+  0000z lane's last publish on this kit is ck25 cad9f781
+  01:56:00Z (36/62, +942818); its runner r10 was mid 940025
+  (30M battery, b1 LOSS(2) node-exact 19,773,366 @30M kit-local
+  only) and 943258 (launched 01:54:14Z per the published
+  runner-r10.log) and no publish followed for 3h20m+ at the
+  05:18Z pre-stake re-check vs its own 4-20 min ck cadence;
+  the 11th/12th-wave env resets (~03:24Z/~04:5xZ, per the 0220z
+  and 0345z lane recovery commits) killed the co-running
+  sandboxes with no 33069 recovery publish - the host is gone.
+  In-flight 940025/943258 have no raws on main (resume-safe
+  cold re-measure, 474374 precedent).
+- Bridge: 211/211 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-33069 0da05f66). Fixed audit
+  36/36 PASS 0 FAIL on the bridged state (root-level copy
+  invocation).
+- k18cal TAKEOVER7 bracket PASS 05:18:50Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; solo host wall_s 14/14
+  gate, 10.87/10.05 third).
+- Runner r11 relaunch after this stake (parallel_slice_33069.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; solo
+  host - 2 node processes on 2 cores, within the lane
+  guideline); 940025 + 943258 cold re-measured first (legal
+  probes 99=99 / 97=97 PASS at launch).
+- 33069 measurement ownership moves to the 0505z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

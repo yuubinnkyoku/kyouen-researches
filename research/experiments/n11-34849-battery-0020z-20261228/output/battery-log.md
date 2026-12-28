@@ -98,3 +98,26 @@
   probe hang killed at 02:13:39Z after complete output,
   gate resumed) + 955970 in flight (runner r2); fixed audit
   13/13 PASS 0 FAIL.
+- ~05:46Z TAKEOVER2 (0500z lane): the 0020z lane is dead (last
+  publish ck6 b6ef7e73 02:19:37Z, 13/62, ~3.5 h silent vs the
+  ~120 min bar; same-wave recoveries landed only for
+  32518/33779 at 03:41Z). Kit rebuilt from main: 91/91 files
+  git-blob-sha1-exact, engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce),
+  fixed audit 13/13 PASS 0 FAIL. k18cal TAKEOVER2 bracket PASS
+  05:45:56Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean). In-flight 961495 (r2
+  legal-probe-hang partials lost unpublished) + 955970
+  resume-safe cold. Runner r3 maxpar 2 relaunched after the
+  stake (961495 + 955970 cold first). Published tally stays
+  13/62, 13 LOSS(2), WIN 0.
+- ~06:00Z ENV RESET (13th wave) recovery: container
+  re-provisioning killed runner r3 mid-flight (961495 + 955970
+  partials, no raws published - full cold, zero evidence
+  loss). Kit rebuilt from main: 94/94 files git-blob-sha1-exact
+  (engine pins sha256-verified), fixed audit 13/13 PASS 0 FAIL.
+  k18cal RECOVERY2 bracket PASS 06:09:47Z (gate 2,794,769
+  node-exact pp1/pp2, third 3,206,199/1,825,665/66,792 clean).
+  Runner r4 maxpar 2 relaunched after the recovery commit
+  (961495 + 955970 cold). Published tally stays 13/62, 13
+  LOSS(2), WIN 0.

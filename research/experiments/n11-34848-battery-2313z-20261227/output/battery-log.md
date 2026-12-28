@@ -61,3 +61,16 @@
   legal 107=107 PASS; cold first measurement). 6/62 done,
   6 LOSS(2), WIN 0; 715551 + 604502 in flight (runner r2);
   fixed audit 6/6 PASS 0 FAIL.
+- ~05:55Z TAKEOVER3 (0500z lane): the 0020z lane is dead (last
+  publish ck4 e29525e2 02:19:54Z, 6/62, ~3.5 h silent vs the
+  ~120 min bar; same-wave recoveries landed only for
+  32518/33779 at 03:41Z; 34849 re-staked by this lane at
+  af8349b8). Kit rebuilt from main: 52/52 files
+  git-blob-sha1-exact, engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce),
+  fixed audit 6/6 PASS 0 FAIL. k18cal TAKEOVER3 bracket PASS
+  05:55:15Z (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean; wall inflated by the
+  co-running 34849 runner). In-flight 715551 + 604502
+  resume-safe cold. Runner r3 maxpar 2 relaunched after the
+  stake. Published tally stays 6/62, 6 LOSS(2), WIN 0.

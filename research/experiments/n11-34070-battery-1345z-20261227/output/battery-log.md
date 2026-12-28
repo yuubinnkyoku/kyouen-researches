@@ -280,3 +280,17 @@
   cap=60M, skip-grep on gate-947460.txt). r7 bumps to maxpar 2
   at the gate60 completion boundary. Published tally stays
   20/62, 19 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.
+- 05:34Z TAKEOVER4 (0505z lane): the 0000z lane is dead (last
+  publish the 10th-wave recovery 3b6ebd03 01:35:11Z, 4h silent
+  at the 05:32Z pre-stake re-check; 11th/12th-wave env resets
+  killed the co-running sandboxes per the 0220z/0345z recovery
+  commits, no 34070 recovery). Kit rebuilt from main: 125/125
+  files git-blob-sha1-exact, engine pins sha256-verified, fixed
+  audit 20/20 PASS 0 FAIL. k18cal TAKEOVER4 bracket PASS
+  05:32:55Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean). In-flight 956122
+  resume-safe cold; 947460 gate60 resumes at c3 (c1/c2 on
+  main). Runner r8 maxpar 1 relaunched 05:33:03Z (956122 cold,
+  legal 95=95 PASS) + gate60 c3/c4 rerun launched 05:33:03Z
+  (gate60-resume.sh published at kit root). Published tally
+  stays 20/62, 19 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.

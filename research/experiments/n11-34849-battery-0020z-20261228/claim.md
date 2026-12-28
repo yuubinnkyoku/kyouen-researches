@@ -99,3 +99,33 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## TAKEOVER2 stake (0500z lane, 2026-12-28)
+
+- Orphan basis: last 34849 publish ck6 b6ef7e73 02:19:37Z
+  (13/62), ~3.5 h silence vs the ~120 min orphan bar. The
+  takeover owner (0020z lane, runner r2) is dead: no recovery
+  publish for 34848/34849 while the same-wave recoveries for
+  32518/33779 landed 03:41Z (590b6f4f/2100a5a7) - the 0020z
+  sandbox is gone. In-flight 961495 (legal probe hang killed
+  02:13:39Z after complete output, gate resumed; partials
+  unpublished) + 955970 have no done markers on main -
+  resume-safe cold re-measurement.
+- Bridge: 91/91 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce). Fixed audit 13/13 PASS 0 FAIL on the
+  bridged state (root-level copy invocation).
+- k18cal TAKEOVER2 bracket PASS 05:45:56Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; solo host wall_s
+  14/14 gate, 9.95 third).
+- Runner r3 relaunch after this stake (parallel_slice_34849.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached;
+  961495 + 955970 cold re-measured first).
+- 34849 measurement ownership moves to the 0500z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
