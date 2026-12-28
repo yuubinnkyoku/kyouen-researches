@@ -338,3 +338,14 @@
   raws were on main - full cold, zero evidence loss). 33/62
   done, 33 LOSS(2), WIN 0; fixed audit 33/33 PASS 0 FAIL.
   940025 (30M battery) + 941394 in flight (runner r9).
+- ~00:57Z ENV RESET (10th wave) recovery: container
+  re-provisioning killed runner r9 mid-flight (940025 30M
+  battery partial + 941394 partial, no raws published - full
+  cold, zero evidence loss; ck23 a350b041 with 940793 was
+  already on main). Kit rebuilt from main: 195/195 files
+  git-blob-sha1-exact (engine pins sha256-verified), fixed
+  audit 33/33 PASS 0 FAIL. k18cal RECOVERY bracket PASS
+  01:22:22Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean). Runner r10 maxpar 2
+  relaunched 01:22:24Z (940025 + 941394 cold). Published tally
+  stays 33/62, 33 LOSS(2), WIN 0.
