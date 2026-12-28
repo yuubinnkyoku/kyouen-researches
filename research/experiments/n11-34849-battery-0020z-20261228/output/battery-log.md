@@ -397,3 +397,18 @@
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right; check.py/build.py not run (PC
   unreachable, scheduled task).
+
+- 20:49Z ck25 (r8, 1905z lane): keys 42/62 - +16418 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 7,916,987 4/4 result=2,
+  third A/B pair-identical 9,501,011 / ttHits 4,874,040 clean result=2
+  - gate/third verdict concordant; legal 114=114 PASS. Cold
+  re-measurement of the ck24 r7 in-flight key.) +706138 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 6,792,975 4/4 result=2,
+  third A/B pair-identical 8,048,203 / ttHits 4,083,838 clean
+  result=2; legal 115=115 PASS. Cold re-measurement of the ck24 r7
+  in-flight key.) 42 LOSS(2), WIN 0. Fixed audit 42/42 PASS 0 FAIL
+  (audit-ck25-2048z.log). 912067 + 950612 in flight (runner r8,
+  maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right; check.py/build.py not run (PC
+  unreachable, scheduled task).
