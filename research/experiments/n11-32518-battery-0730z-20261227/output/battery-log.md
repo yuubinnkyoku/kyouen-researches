@@ -306,3 +306,12 @@
 - 32/62 done, 32 LOSS(2), WIN 0; fixed audit 32/32 PASS 0 FAIL;
   runner r8 continues (772685 + 794952 in flight), STOP_AT_WIN
   active.
+- 02:52:54Z KEY_DONE 772685 (r8, cold re-measure of the r7-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 4,490,398 4/4 result=2 (budget-exact); third A/B
+  pair-identical 5,187,956 / ttHits 2,897,038 / ttOv 1,087,287
+  clean; legal 110=110. Non-dual key. Both r7-death in-flight
+  keys (772685 + 325500) now recovered cold by r8.
+- 33/62 done, 33 LOSS(2), WIN 0; fixed audit 33/33 PASS 0 FAIL;
+  runner r8 continues (794952 + 937359 in flight), STOP_AT_WIN
+  active.
