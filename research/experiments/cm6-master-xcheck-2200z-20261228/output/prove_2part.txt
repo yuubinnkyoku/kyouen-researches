@@ -1,0 +1,8 @@
+base R=0 cells: 23 BAD=0
+core grid (m=2..7, j=1..5, z<=40): steps=1223 BAD=0
+step core j>=6 (m=2..8, j in (6, 7), z<=40): steps=574 BAD=0
+step m=8 (j=1..5, z<=40): steps=205 BAD=0
+step m>=9 (symbolic + spots): checks=1029 BAD=0
+tail (claim constancy z in 8..12 + identity): checks=5002 BAD=0
+cross-engine: cells=7706 BAD=0
+ALL PASS

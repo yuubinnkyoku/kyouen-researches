@@ -1,0 +1,12 @@
+base R=0 cells: 24 BAD=0
+grid MAIN: steps=29382 BAD=0 badrows=[]
+far-d grid: steps=9000 BAD=0 badrows=[]
+dead-core far: steps=1800 BAD=0 badrows=[]
+core tail (j=7..10): steps=1400 BAD=0 badrows=[]
+deep algebra (d>=9): checks=546 BAD=0
+deep anchors (real d>=9 cells): steps=655 BAD=0 badrows=[]
+uniform tails: checks=225 BAD=0
+b-uniformity (b=2 vs b=3, d>=5): checks=1800 BAD=0
+cross-engine: cells=8790 BAD=0
+tail-z sanity: steps=136 BAD=0
+ALL PASS
