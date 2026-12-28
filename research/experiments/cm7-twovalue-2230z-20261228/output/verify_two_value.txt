@@ -1,0 +1,28 @@
+### (1) odd-row collapse: rows m=3,5,..,s == row m=1 (= A_(s+1) oracle)
+s=5: cells=570 BAD=0
+s=7: cells=1089 BAD=0
+s=9: cells=1756 BAD=0
+s=11: cells=2565 BAD=0
+s=13: cells=3510 BAD=0
+s=15: cells=4585 BAD=0
+
+### (2)+(3) sharp absorption lemma + auxiliary claim
+absorption: tests=25671 BAD=0
+auxiliary (Q LOSS => A WIN): BAD=0
+
+### (4) even-row near-degeneracy (m vs m+4 within mod-4 class)
+s=9:
+  E/F: m=2 vs m=6: diff j=[2]
+  E/F: m=6 vs m=10: IDENTICAL
+  misfire: m=4 vs m=8: diff j=[1]
+s=11:
+  E/F: m=4 vs m=8: diff j=[2]
+  E/F: m=8 vs m=12: IDENTICAL
+  misfire: m=2 vs m=6: diff j=[3]
+  misfire: m=6 vs m=10: diff j=[1]
+s=13:
+  E/F: m=2 vs m=6: diff j=[4]
+  E/F: m=6 vs m=10: diff j=[2]
+  E/F: m=10 vs m=14: IDENTICAL
+  misfire: m=4 vs m=8: diff j=[3]
+  misfire: m=8 vs m=12: diff j=[1]
