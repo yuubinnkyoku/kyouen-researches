@@ -286,13 +286,23 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   env-reset wave (~22:36Z) is the visible owner-death event class. The
   r8 in-flight keys 912067 + 950612 (no raws on main) are resume-safe
   cold re-measurement.
-- Claim-first stake: this commit claims ownership before the bridge. The
-  functional bridge (scripts 8 + input 2 + root docs + done/gate/third/
-  legal 42x4 + raw-k18cal 2; history logs not re-fetched, partial bridge
-  disclosed), engine pin verification, k18cal TAKEOVER7 bracket, fixed
-  audit on the bridged state, and runner r9 relaunch (maxpar 2,
+- Claim-first stake (fb75825c 22:59Z), then bridge complete in the
+  resume commit: functional 184/184 (scripts 8 + input 2 + root docs 4 +
+  done/gate/third/legal 42x4 + raw-k18cal 2), every file fetched from
+  main; the raw dir byte total 89,376 matches the main listing exactly.
+  Engine pins sha256-verified before the bracket: jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-34849 a19fa050.
+  History logs (audit-*.log, k18cal-*.log, runner-*.log, slice-*.log -
+  90 files) were not re-fetched: they are static published artifacts not
+  read by the audit or the runner; disclosed as a partial bridge.
+- k18cal TAKEOVER7 bracket PASS 23:05:00Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean; k18cal-takeover7-2254z.log).
+- Fixed audit 42/42 PASS 0 FAIL on the bridged state (kit-root copy
+  invocation, script unmodified; audit-takeover7-2254z.log).
+- Runner r9 relaunched 23:05:06Z (parallel_slice_34849.sh, maxpar 2,
   STOP_AT_WIN, budget 100000s, setsid detached; 912067 + 950612 cold
-  first) follow in the resume commit.
+  re-measured first, the r8 in-flight keys are resume-safe cold).
 - 34849 measurement ownership moves to the 2254z lane; a foreign
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS

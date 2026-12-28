@@ -424,3 +424,17 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right;
   check.py/build.py not run (PC unreachable, scheduled task).
+
+- 23:06Z takeover7 resume (2254z lane): bridge complete - functional
+  184/184 (raw byte total 89,376 exact vs main listing), engine pins
+  sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34849 a19fa050), k18cal TAKEOVER7 bracket
+  PASS 23:05:00Z (gate 2,794,769 node-exact, third 3,206,199/1,825,665/
+  66,792 clean), fixed audit 42/42 PASS 0 FAIL (kit-root copy
+  invocation, audit-takeover7-2254z.log). Runner r9 maxpar 2 STOP_AT_WIN
+  budget 100000s setsid relaunched 23:05:06Z (912067 + 950612 cold first,
+  r8 in-flight resume-safe cold). Published tally stays 42/62, 42
+  LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right; check.py/build.py not run (PC unreachable, scheduled
+  task).
