@@ -1,0 +1,12 @@
+=== S10 law (K3631 shape_d10) kappa extension 16..22, s<=32 ===
+Run with the K3631 kit's xcheck.py (independent Python raw engine +
+hand-ported S10 law): python3 xcheck.py 16 22 32
+Domains: kappa<=s-10 (z>=0). P = parp for even kappa, par for odd.
+xcheck DEF16-D10 s=26..32 fams=34524 bad=0
+xcheck DEF17-D10 s=27..32 fams=32088 bad=0
+xcheck DEF18-D10 s=28..32 fams=29078 bad=0
+xcheck DEF19-D10 s=29..32 fams=25360 bad=0
+xcheck DEF20-D10 s=30..32 fams=20795 bad=0
+xcheck DEF21-D10 s=31..32 fams=15191 bad=0
+xcheck DEF22-D10 s=32..32 fams=8349 bad=0
+XCHECK PASS

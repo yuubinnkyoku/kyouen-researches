@@ -1,0 +1,6 @@
+TSI s<=20 zmode=diag: states=467521 bad=0
+boundary R>s(X) (s<=min(20,10), R in s+1..s+5, z<=12): states=6546 bad=1861
+first R>s counterexample: s=1 X=[1] R=2 z=2: H=1 vs H(0,[1],0)=0
+TSI s<=14 zmode=flat: states=154918 bad=0
+boundary R>s(X) (s<=min(14,10), R in s+1..s+5, z<=12): states=6546 bad=1861
+first R>s counterexample: s=1 X=[1] R=2 z=2: H=1 vs H(0,[1],0)=0
