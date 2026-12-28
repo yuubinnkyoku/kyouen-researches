@@ -355,3 +355,17 @@
   cold. Mid-battery closure-pipeline dry-run at 39 keys: merge_raw
   156 gate rows / 78 third rows, build_verdict 39 rows, 0
   gate==third mismatches, all verdict=2.
+- 04:00:32Z KEY_DONE 677215 (r9, cold re-measure of the r8-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,140,754 4/4 result=2 (budget-exact); third A/B
+  pair-identical 9,880,911 / ttHits 5,068,788 / ttOv 5,686,613
+  clean; legal 112=112. Non-dual key.
+- 04:01:29Z KEY_DONE 768204 (r9, cold re-measure of the r8-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,426,732 4/4 result=2 (budget-exact); third A/B
+  pair-identical 9,962,373 / ttHits 5,167,642 / ttOv 5,768,069
+  clean; legal 112=112. Non-dual key. Both r8-death in-flight
+  keys (768204 + 677215) now recovered cold by r9.
+- 41/62 done, 41 LOSS(2), WIN 0; fixed audit 41/41 PASS 0 FAIL;
+  runner r9 continues (954146 + 945339 in flight), STOP_AT_WIN
+  active.
