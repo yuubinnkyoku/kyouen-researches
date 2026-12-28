@@ -7,7 +7,10 @@ Extraction rules (lane convention):
   was INDET (runlimit:cap) at the gate's resolving cap, use the escalated 30M
   A30/B30 pair (recorded in raw-third.txt) and set third_cap=30000000; if the
   30M pair is still INDET and a supplementary 60M A60/B60 pair exists
-  (recorded in raw-third.txt), use it and set third_cap=60000000.
+  (recorded in raw-third.txt), use it and set third_cap=60000000; if the
+  60M pair is still INDET and a supplementary 100M A100/B100 pair exists
+  and RESOLVES, use it and set third_cap=100000000 (2136z lane supp100
+  manual addendum, supp60 pattern continued).
 - third_pair: identical iff the A and B lines (at the same cap/tag) match on
   all fields except wallS.
 """
@@ -51,11 +54,24 @@ for kid in done:
     cap = re.search(r"capres=(\d+)", dm).group(1)
     gp = "b1" if cap == "30000000" else "pp1"
     gres, gnodes = gate[(kid, cap, gp)]
+    note = ""
+    gate_note = ""
+    # gate-side 60M battery escalation (947460 supp60 pattern, 0505z fix):
+    # when the gate was INDET at the 30M resolving cap and a supplementary
+    # gate60 battery (c1-c4 @60M, disclosed addendum) resolved, use the c1
+    # pass as the gate resolving pass so the concordance check compares
+    # gate@60M vs third@60M. Without this the 947460 row is flagged BAD
+    # forever (gate@30M INDET vs third@60M LOSS) and the closure dry-run
+    # fails on a sound record.
+    if gres == "0":
+        gc1 = gate.get((kid, "60000000", "c1"))
+        if gc1 is not None and gc1[0] != "0":
+            gres, gnodes = gc1
+            gate_note = "gate-INDET-at-30M-escalated-60M-supp"
     # third at resolving cap
     tA = third.get((kid, cap, "A"))
     tB = third.get((kid, cap, "B"))
     tcap = cap
-    note = ""
     if tA is None or tA[5] == "0":  # missing or INDET (result is field 5 within tA)
         # escalate to 30M A30/B30 if present
         tA30 = third.get((kid, "30000000", "A30"))
@@ -70,6 +86,16 @@ for kid in done:
         if tA60 is not None and tA60[5] != "0":
             tA, tB, tcap = tA60, tB60, "60000000"
             note = "third-INDET-at-30M-escalated-60M-supp"
+    if tA is None or tA[5] == "0":  # still INDET after the 60M escalation
+        # supplementary 100M A100/B100 pair (2136z lane manual supp addendum,
+        # supp60 manual-addendum pattern continued; no prior third100 precedent:
+        # used only if it RESOLVES, else the INDET rows stay disclosed in the
+        # raw file and the verdict keeps the 60M shape)
+        tA100 = third.get((kid, "100000000", "A100"))
+        tB100 = third.get((kid, "100000000", "B100"))
+        if tA100 is not None and tA100[5] != "0":
+            tA, tB, tcap = tA100, tB100, "100000000"
+            note = "third-INDET-at-60M-escalated-100M-supp"
     if tA is None or tB is None:
         print(f"ERROR: missing third pair for {kid}", file=sys.stderr)
         sys.exit(1)
@@ -80,8 +106,9 @@ for kid in done:
     tres = tA[5]
     tnodes = tA[6]
     out_rows.append([kid, key, legal, cap, gres, gnodes, tres, tnodes, tcap, pair])
-    if note:
-        notes.append((kid, note))
+    combined_note = ";".join(x for x in (note, gate_note) if x)
+    if combined_note:
+        notes.append((kid, combined_note))
 
 out_path = os.path.join(ROOT, "output", "costchild-verdict-26781.csv")
 with open(out_path, "w", newline="") as f:

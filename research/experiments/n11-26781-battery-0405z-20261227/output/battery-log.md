@@ -804,3 +804,32 @@
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover8 progress + 810161 gate60 c1/c3 evidence protection (2136z lane)
+
+- Bridge complete (minimal closure set, 183 files: done/gate/third per-key
+  raws 62x3 + kit core; history audit/k18cal/runner logs not re-fetched,
+  partial bridge disclosed per the 34849 takeover6 precedent). Engine pins
+  verified on bridge: jsreplay 845856175d..., third_impl 08ea958ff59c...,
+  k18.csv ece228430fce..., keys-26781 62aad7b4...
+- k18cal TAKEOVER8 bracket PASS 22:01Z: gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes (wall 15-16s), third 3,206,199 / ttHits 1,825,665 /
+  ttOv 66,792 clean (k18cal-takeover8-2136z.log + raw-k18cal pair appended).
+- Fixed audit pre-check (kit-root copy launch, 0637z lesson): 62/62 PASS
+  0 FAIL (audit-takeover8-2136z.log to be published with the closure).
+- 810161 gate60 c1/c3 @60M BOTH LOSS(2) node-exact 53,357,376 (walls
+  839/827s, 2-pair parallel with the 1905z/2050z lanes' batteries co-hosted):
+  the gate engine RESOLVES 810161 as LOSS(2) at 60M (53.36M nodes < 60M
+  budget), matching the 947460 gate60 precedent. c2/c4 in flight
+  (evidence-protection partial publish per the 1750z ck12 precedent).
+- 810161 third100 supp launched 22:00:40Z (A100/B100 @100M, supp60
+  manual-addendum pattern continued; no prior third100 precedent, disclosed
+  as a manual supp addendum): the third engine stayed INDET runlimit:cap
+  at 30M and 60M; if A100/B100 resolve LOSS the closure row upgrades to
+  two-impl concordance, else the INDET rows stay disclosed.
+- build_verdict gate60-escalation fix PORTED from build_verdict_34070.py
+  (674e94be, 947460 0505z fix) + a third 100M escalation step added;
+  published now so the fix is on main before the closure.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
