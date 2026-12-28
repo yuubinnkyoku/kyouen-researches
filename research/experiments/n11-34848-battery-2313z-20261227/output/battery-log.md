@@ -55,3 +55,9 @@
   previous ck2 commit message header mis-typed the battery id
   as n11-34849; the ck2 files and paths were all n11-34848
   (4cb73b01).
+- 02:17:06Z 799360 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,714,455 4/4 result=2; third A/B
+  pair-identical 6,743,251 / ttHits 3,537,581 clean result=2;
+  legal 107=107 PASS; cold first measurement). 6/62 done,
+  6 LOSS(2), WIN 0; 715551 + 604502 in flight (runner r2);
+  fixed audit 6/6 PASS 0 FAIL.
