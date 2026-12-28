@@ -14,7 +14,7 @@ relations:
   note: 定理 ST の末尾定数 (m mod 2) と P(z) コーナー (d ≤ z−1) も DS の特殊ケース。両閉形式の対照 (mod-4 周期 vs mod-2 コーナー) は有限スパイク窓の内部構造の差
 - type: related
   target: K3642
-  note: 系 DS-NO2: d ≥ max(1, s+z−2) では 2 ∉ O が全 z で無条件成立し、{2} 構造の全内容は有限窓 1 ≤ d < s+z−2 に閉じ込められる。NO-ALL2 の未解決部分はこの有限窓のみになった
+  note: 系 DS-NO2/DS-WIN: d ≥ max(1, s+z−2) では 2 ∉ O が全 z で無条件成立し、全 A/B子 2 構成は混合 X で d ≤ s+z−4、純ストックで d ≤ s+z−3 に閉じ込められる。z=0 NO-ALL2 の未解決部分は混合 X・s ≥ 21・d ≤ s−4 のみ
 - type: related
   target: K3640
   note: EV 法則 (偶 R で S が 0 と 1 を両方含まない) と対をなす大域法則: 安定域ではオプション集合が単一値 {1 XOR (s mod 2)} に崩壊する
@@ -28,6 +28,9 @@ artifacts:
 - path: research/experiments/dstab-thm-1640z-20261228/output/output_dscheck.txt
   role: output
   note: ALL CHECKS PASS の実行記録
+- path: research/experiments/z1census-noall2-1710z-20261228/output/output_z1census.txt
+  role: output
+  note: 系 DS-WIN の窓検査 (C5: z=1..4 で 184 構成 0 違反) を含む。K3642 強形 z=1 反例の記録でもある
 date: 2026-12-28
 ---
 
@@ -70,6 +73,27 @@ d ≥ max(1, s+z−2) に対して:
   Dtrue = k+z−2 = s+z−2 を正確に達成する (K3641 による、V3 で 22 証人セル直接検証)。
   z ≥ 3 での最適一様境界は未解決 (z=3 では all-ones が Dtrue = k−3 で余白 4)。
 
+### 系 DS-WIN (全 A/B子 2 構成の窓の鋭敏化・証明付き)
+
+行 z ≥ 0・偶 R で (s+d, X, z) のすべての A/B子の値が 2 になる構成は:
+
+- **X に 2 以上のトークンを含む (A子が存在)**: d ≤ s(X)+z−4。
+- **X = (1^k) 純ストック (B子のみ)**: d ≤ s(X)+z−3。
+
+**証明**: 各 A/B子 Y は残差 d・s(Y) = s−1・行 z' ∈ {z, z+1} に位置する。
+定理 DS により d ≥ max(1, s(Y)+z'−2) なら子の値は s(Y) mod 2 ∈ {0,1} で 2 に
+矛盾する。よって値 2 には d < max(1, s−1+z'−2) が必要。A子 (z' = z):
+d ≤ s+z−4 (s+z ≤ 4 ならそもそも構成が存在しないので vacuous)。B子 (z' = z+1):
+d ≤ s+z−3。A子が存在すれば A子の境界が効く。∎
+
+**タイト性**: z=1 純ストック族 (1^k) @ d = k−2 = s+z−3 が B子境界を正確に達成
+(AO により証明済み無限族・z1census)、z=2 単一トークン (3) @ d=1 = s+z−4 が
+A子境界を正確に達成 (ST-2)。
+
+**z=0 NO-ALL2 への帰結**: z=0 では純ストックは AO で完全証明済みなので、
+残る未解決は混合 X・d ≤ s−4 のみ。o2census (s ≤ 20, d ≤ 16) は d ≤ s−4 ≤ 16 を
+全域被覆しているため、**z=0 NO-ALL2 は s ≤ 20 で完全検証済み、s ≥ 21 が開放**。
+
 ### 検証 (dscheck.py, ALL CHECKS PASS)
 
 V1 定理値 30,466 セル (s ≤ 10 全 431 多重集合・z ≤ 5・d ≤ 44) 0 不一致 /
@@ -85,6 +109,7 @@ V7 証明の有限境界表 0 不一致。
   機械検証は転写エラーの安全網。
 - 残る開放問題: z ≥ 3 での最適一様境界、一般 X の有限スパイク窓
   1 ≤ d < s+z−2 の内部構造の記述 (all-ones は mod-4 周期スパイク、
-  単一トークンは P(z) コーナー、一般 X は未記述)。
+  単一トークンは P(z) コーナー、一般 X は未記述)、z=0 NO-ALL2 の
+  混合 X・s ≥ 21 部分、z=1 全 A/B子 2 構成の完全特徴付け。
 - check.py / build.py は PC 到達不可のため未実行 (本日の高速レーン
   出版物と同一の注意)。
