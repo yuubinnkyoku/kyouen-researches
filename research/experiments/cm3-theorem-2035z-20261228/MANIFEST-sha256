@@ -1,0 +1,17 @@
+MANIFEST-sha256 (cm3-theorem-2035z-20261228, K3693 c=j-3 MASTER THEOREM (m,b,1^j) with collapse structure and echo/flip/between exceptions)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+verification: check_cm3.py ALL PASS (104,028 cells total: 70,422 + 25,752 + 7,854 far-z, BAD=0); prove_cm3.py ALL PASS (46,992 induction steps: 29,920 grid + 16,072 far, BAD=0); prove_slices.py ALL PASS (slice A 666 + slice S 642 closure + 478 engine cross, BAD=0); probe_cm3b.py / probe_wide.py structure tables confirm the collapse (non-sigma rows bounded in m) and the echo/flip/between exception rows
+
+a10ac471991790b61e0b4ea54ee7f9a52588f3e16ecca8e38bf07cab547ab972  NOTES-cm3thm.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+60b2f195433a420523fedb8f840b3d74371af987cee65e850257b28487b4876e  check_cm3.py
+c31770d74a180dcc58121982ae58f50035f29c0c6cea5b5fd3aded02d35f3019  prove_cm3.py
+feab60e0479cf794d7cf1ec5c1b051017cfa09832aa377e3a8aed0d7a6c7730d  prove_slices.py
+15f7f15d6f2b05b0f174f24376f810227ef809ce8b28cb294406f43bdfb1d81e  probe_cm3b.py
+e79d383842efda2dd682a5592f1d87fb9a804d86f5d1c1d030e767a1728d8441  probe_wide.py
+5926138d7477591dc2473bbae93751147261c9d0916bad585c794f921bc2ddcb  output/check_cm3_main.txt
+9297d63e9745e067710489d03c2405823a58e8cc12ba2acd1e2162e965be59ff  output/check_cm3_hi_b.txt
+b91aed01a97d0d87faf2ad2bc8d0b93cc243b0a1032d34e4e7ee860fdc4bf694  output/check_cm3_far_z.txt
+1e31521d0368f624d0ea793649a12671e15dc0e9c039bb9e83d16f21e3726a0d  output/prove_cm3_grid.txt
+080f54ced88ee7e600ffc80c5429cdc5783ae63cd733f304f77fffa86a1c1436  output/prove_cm3_far.txt
+0990aa4945275e12ece19739de2865829e77a4a254f8709b53769e77f8b5385c  output/prove_slices.txt
