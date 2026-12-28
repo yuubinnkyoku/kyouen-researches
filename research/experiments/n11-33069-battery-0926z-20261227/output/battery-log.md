@@ -531,3 +531,19 @@
   fixed audit 43/43 PASS 0 FAIL (audit-ck30-1515z.log).
   Runner r16 continues: 944534 (launched 15:46:55Z) + 943468
   (launched 15:47:17Z) in flight, STOP_AT_WIN active.
+
+- 16:00Z ck31 (r16, 1515z lane): keys 46/62 - +944534,
+  +943468 and +924537, all LOSS(2) @15M standard clean
+  (944534: gate pp1-pp4 node-exact 8,116,052 4/4 result=2,
+  third A/B pair-identical 9,579,949 / ttHits 5,035,723 /
+  ttOv 5,385,648 clean result=2, legal 115=115; 943468: gate
+  pp1-pp4 node-exact 1,777,420 4/4 result=2, third A/B
+  pair-identical 1,997,743 / ttHits 1,218,412 / ttOv 1,609
+  clean result=2, legal 105=105; 924537: gate pp1-pp4
+  node-exact 5,674,991 4/4 result=2, third A/B pair-identical
+  6,590,418 / ttHits 3,563,712 / ttOv 2,401,239 clean
+  result=2, legal 106=106; gate/third verdict concordant on
+  all three). 46 LOSS(2), WIN 0; fixed audit 46/46 PASS
+  0 FAIL (audit-ck31-1515z.log). Runner r16 continues:
+  898528 (15:55:45Z) + 611941 (15:56:40Z) in flight,
+  STOP_AT_WIN active.
