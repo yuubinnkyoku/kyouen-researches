@@ -403,3 +403,17 @@
   claim takeover addendum 5); runner r10 relaunch (maxpar 2,
   STOP_AT_WIN, budget 100000s, setsid detached) on 937620 +
   937560 cold.
+- 06:59:26Z KEY_DONE 937620 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,661,906 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,422,843 / ttHits 3,554,203 / ttOv 2,237,888
+  clean; legal 102=102. Non-dual key.
+- 07:02:21Z KEY_DONE 937560 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 7,262,661 4/4 result=2 (budget-exact); third A/B
+  pair-identical 8,563,066 / ttHits 4,297,171 / ttOv 4,368,795
+  clean; legal 111=111. Non-dual key. Both r9-death in-flight
+  keys (937620 + 937560) now recovered cold by r10.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r10 continues (937496 + 886967 in flight), STOP_AT_WIN
+  active.
