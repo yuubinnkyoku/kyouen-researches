@@ -624,3 +624,13 @@
   pp1-pp4 node-exact 4,325,252 4/4 result=2, third A/B pair-identical
   4,970,624 clean result=2; legal 109=109 PASS). 58th key, cold-start.
   375597 + 62735 in flight (r17).
+- 17:27:23Z 375597 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,652,689 4/4 result=2, third A/B pair-identical
+  4,171,244 clean result=2; legal 99=99 PASS). 59th key, cold-start.
+- 17:33:20Z 62735 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,560,861 4/4 result=2, third A/B pair-identical
+  6,433,064 clean result=2; legal 113=113 PASS). 60th key, cold-start.
+- 17:34:19Z 281525 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 3,051,795 4/4 result=2, third A/B pair-identical
+  3,495,416 clean result=2; legal 99=99 PASS). 61st key, cold-start.
+  61/62 LOSS(2), WIN 0. 176457 in flight (r17, last key).
