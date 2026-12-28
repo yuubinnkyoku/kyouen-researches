@@ -407,3 +407,13 @@
   invocation). Runner r13 relaunch (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid detached) on 940025 (30M battery cold
   re-measure) + 943258 cold.
+- 11:27:08Z KEY_DONE 943258 (r13, cold re-measure of the
+  r12-death in-flight key): LOSS(2) @30M battery (15M pp1-pp4
+  INDET result=0 budget-exact -> BATTERY30M b1-b4; newly
+  discovered 30M battery key). Gate b1-b4 node-exact 15,951,829
+  4/4 result=2 (budget-exact); third A/B pair-identical
+  18,735,205 / ttHits 9,762,842 / ttOv 14,540,901 clean; legal
+  97=97. Non-dual key.
+- 37/62 done, 37 LOSS(2), WIN 0; fixed audit 37/37 PASS 0 FAIL;
+  runner r13 continues (940025 30M battery third phase +
+  918700 launched 11:27:08Z), STOP_AT_WIN active.
