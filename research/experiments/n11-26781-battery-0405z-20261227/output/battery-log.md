@@ -728,3 +728,22 @@
 - Plan: re-bridge minimal set + k18cal RECOVERY bracket + fixed
   audit 60/60 + runner r20 (maxpar 2, STOP_AT_WIN) on 810161 +
   153930 cold if this session survives; else next lane resumes.
+
+
+## ck44 (1700z long-term lane, parallel execution B, r20, 2026-12-28)
+
+- +153930 LOSS(2) @15M standard clean (gate pp1-4 all res=2
+  node-exact 5,554,457 4/4 fresh-cold, third A/B pair-identical
+  res=2 nodes=6,518,589 ttHits 3,431,917 clean; legal 108=108).
+- Post-reset abbreviated re-bridge (72 files: kit core 8 scripts +
+  input 2 + 60 done markers + raw-k18cal pair); k18cal RECOVERY
+  bracket PASS 18:09:59Z (engine SHA pins OK, gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean). Fixed audit DEFERRED to the next
+  lane: done-key gate/third raws not re-bridged this session
+  (time-boxed); next lane re-bridges the full raw set and runs
+  the 61-key audit.
+- 61/62 done, 61 LOSS(2), WIN 0. Runner r20 continues: 810161
+  cold-restarted 18:10:05Z, pp1-2 done INDET (res=0 @15M, matching
+  the inherited pre-reset state), 30M battery expected;
+  STOP_AT_WIN active.
