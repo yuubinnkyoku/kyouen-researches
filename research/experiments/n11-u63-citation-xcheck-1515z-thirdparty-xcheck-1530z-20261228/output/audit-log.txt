@@ -10,7 +10,7 @@ A6_witness_rowraw PASS: all 7 registry-baseline witness rows byte-verified: 3240
 A7_delta_no_hit PASS: all 3 universe-delta kids serve no new-63 class: the 7-class result is unchanged under either universe; corrected union = 134 keys
 A8_dual PASS: 345 new63<->carried dual-service keys (expect 345)
 A8_partners PASS: 110 distinct partner classes (expect 110)
-A8_status_cover PASS: status classification covers all 110 partner classes exactly once: {gpre-window': 71, 'unresolved-battery': 4, 'closed-post-A8-inventory': 21, 'citation-closable-skipped-u62': 4, 'closed-in-window': 7, 'in-flight': 2, 'stale-in-flight': 1}
+A8_status_cover PASS: status classification covers all 110 partner classes exactly once: {'pre-window': 71, 'unresolved-battery': 4, 'closed-post-A8-inventory': 21, 'citation-closable-skipped-u62': 4, 'closed-in-window': 7, 'in-flight': 2, 'stale-in-flight': 1}
 A8_status_disjoint PASS: status sets pairwise disjoint (overlaps=0)
 
 Result: the 1515z citation-xcheck result (7 of 70 new u63 classes

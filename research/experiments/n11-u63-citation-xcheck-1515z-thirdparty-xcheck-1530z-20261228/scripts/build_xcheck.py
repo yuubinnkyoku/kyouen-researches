@@ -57,7 +57,7 @@ WITNESS_QUOTE_1515Z = {
 POSTDRAFT_1450Z = {
     495269: (29204, '971f4b93', 'STOP_AT_WIN terminal 3/62, 12-27 04:41Z'),
     556254: (26881, '2e456c48', 'STOP_AT_WIN terminal 3/62, 12-27 04:18Z'),
-    773819: (24707,'8d88039c', 'STOP_AT_WIN terminal 7/62, 12-27 04:10Z'),
+    773819: (24707, '8d88039c', 'STOP_AT_WIN terminal 7/62, 12-27 04:12Z'),
     561426: (26226, '8f4b65a3', 'STOP_AT_WIN terminal 3/62, 12-27 03:52Z'),
     556600: (20117, '7c519663', 'STOP_AT_WIN terminal 3/62 with 2 WIN children, 12-27 03:33Z'),
     655219: (20117, '7c519663', 'STOP_AT_WIN terminal 3/62 with 2 WIN children, 12-27 03:33Z'),
@@ -83,17 +83,25 @@ CLOSED_WINDOW = {  # closures published 2026-12-26 20:48Z .. 2026-12-28 15:30Z
     20117: 'STOP_AT_WIN 7c519663 2026-12-27 03:33Z',
     23766: 'FULL-LOSS 62/62 6aeb78b3 2026-12-27 03:42Z',
     29204: 'STOP_AT_WIN 971f4b93 2026-12-27 04:41Z',
-    29951: 'STOP_AT_WIN 1fbcce6 2026-12-27 06:42Z',
+    29951: 'STOP_AT_WIN 1fbccee6 2026-12-27 06:42Z',
     30316: 'STOP_AT_WIN b25f841f 2026-12-27 07:22Z',
     30541: 'STOP_AT_WIN d84675aa 2026-12-27 19:47Z',
     33779: 'STOP_AT_WIN 3246dd0b 2026-12-28 09:59Z',
     34839: 'STOP_AT_WIN 98b887a2 2026-12-28 00:41Z',
 }
-CLOSED_INVENTORY = {   # addendum-9 draft post-addendum-8 closure inventory (12-23..12-26 20:24Z)
-    8910: 'STOP_AT_WIN 9daa3cf2', 9244: 'STOP_AT_WIN 36ccfd0e',
+CLOSED_INVENTORY = {  # addendum-9 draft post-addendum-8 closure inventory (12-23..12-26 20:24Z)
+    8910: 'STOP_AT_WIN 9dae3cf2', 9244: 'STOP_AT_WIN 36ccfd0e',
     11689: 'STOP_AT_WIN fee3a71d', 7869: 'FULL-LOSS d527b14f',
     9609: 'FULL-LOSS c2a81a85', 7626: 'STOP_AT_WIN f3f99523',
-    11309: 'STOP_AT_WINÍÉËLÌMÌ	ÔÕÔÐUÕÒSÍÌXËLL	ÔÕÔÐUÕÒSÌXXÙIËL	ÔÕÔÐUÕÒSYMMMIËMMÎ	ÔÕÔÐUÕÒSffC#cSSrÂCc3¢u5DõôEõtâS3#c2rÀ¢CS¢u5DõôEõtâF#SSVCfbrÂSS#¢u5DõôEõtâ3sF#CrrÀ¢S#Cc¢u5DõôEõtâVsSSfbrÂSccc¢u5DõôEõtâf6Fcc3rÀ¢SsS¢u5DõôEõtâS#cVc"rÂcSc#¢u5DõôEõtâ6C##&rÀ¢s¢u5DõôEõtâcCbrÂs3¢u5DõôEõtâfSc##brÀ¢#sC¢teTÄÂÔÄõ52363C3&brÂs3¢u5DõôEõtàÐäØÈÐäØÈ°(ÈÀÄÄÄèMQ=A}Q}]%8 8df6bbe8',
+    11309: 'STOP_AT_WIN bc682047', 13170: 'STOP_AT_WIN 3706d5b6',
+    10502: 'STOP_AT_WIN b329ab7e', 6126: 'STOP_AT_WIN b9e556fa',
+    14497: 'STOP_AT_WIN 6fd26551', 14693: 'STOP_AT_WIN 8e32689c',
+    14950: 'STOP_AT_WIN db555d6f', 15052: 'STOP_AT_WIN 8374b9d7',
+    15246: 'STOP_AT_WIN 5a7550ff', 15666: 'STOP_AT_WIN 6acdf638',
+    15750: 'STOP_AT_WIN 15265f02', 16562: 'STOP_AT_WIN 3d218b2a',
+    17081: 'STOP_AT_WIN 8a6840a6', 17093: 'STOP_AT_WIN 6e620286',
+    12741: 'FULL-LOSS c3c4032f', 17113: 'STOP_AT_WIN 49624962',
+    20111: 'STOP_AT_WIN 8df6bbe8',
 }
 UNRESOLVED = {  # addendum-9 draft unresolved-batteries.csv; no closure found in the window
     4508: '11/62 all LOSS last seen 2026-12-23; no closure publish found through 2026-12-28 15:30Z',
@@ -206,7 +214,7 @@ def main() -> int:
     for c in my_hits:
         my_hits[c] = sorted(my_hits[c])
     agree = all(c in XCHECK_1515Z and sorted(XCHECK_1515Z[c][1]) == my_hits.get(c, [])
-*                          for c in XCHECK_1515Z) and set(my_hits) == set(XCHECK_1515Z)
+                for c in XCHECK_1515Z) and set(my_hits) == set(XCHECK_1515Z)
     check('A5_hits', agree and len(my_hits) == 7,
           f'independently recomputed hits: {len(my_hits)} classes, '
           f'{sum(len(v) for v in my_hits.values())} key-class rows; '
@@ -221,12 +229,11 @@ def main() -> int:
     wit_detail = []
     for kid, (gate, third, cap) in WITNESS_QUOTE_1515Z.items():
         r = regby.get(kid)
-        fields = r['row_raw'].split
-',') if r else []
+        fields = r['row_raw'].split(',') if r else []
         good = (r is not None and len(fields) >= 10 and fields[3] == str(cap)
                 and fields[4] == '1' and int(fields[5]) == gate
-                and fields[6] == '1' and int(field[7]) == third
-                and field[5] == 'identical')
+                and fields[6] == '1' and int(fields[7]) == third
+                and fields[9] == 'identical')
         wit_ok = wit_ok and good
         wit_detail.append(f'{kid}: res1=1 res2=1 identical, cap {cap}, gate {gate}, third {third}')
     check('A6_witness_rowraw', wit_ok,

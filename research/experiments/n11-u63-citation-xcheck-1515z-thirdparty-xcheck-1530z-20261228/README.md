@@ -67,7 +67,7 @@ witness sets identical to the 1515z kit for every class
 (output/xcheck-citation-closable.csv, verdict AGREE on all 7 rows):
 
 | viable_rank | class  | WIN witness(es) | witness source |
-|-------------|--------|--------------------------|----------------|
+|-------------|--------|-----------------|----------------|
 | 215 | 9486  | 324012          | registry baseline (12359 battery 0648z 12-19) |
 | 230 | 16211 | 528015 + 546106 | registry baseline (34917 + 34934 batteries) - double witness |
 | 231 | 16865 | 560171          | registry baseline (33511 battery 1955z 12-20) |
