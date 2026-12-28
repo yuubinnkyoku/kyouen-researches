@@ -40,3 +40,18 @@
   A30/B30 escalation @30M in flight (prior LOSS(2) in the 34812
   kit raws, cold re-measure); 799360 in flight (runner r2);
   fixed audit 4/4 PASS 0 FAIL.
+- 02:12:15Z 962220 KEY_DONE LOSS(2) @15M gate + 30M
+  third-escalation (THIRD_INDET_AT_CAP pattern, 218829/660015/
+  185861 precedent): gate pp1-pp4 node-exact 14,549,685 4/4
+  result=2 @15M; third A/B at cap INDET (runlimit:cap,
+  15,000,001 / ttOv 10,805,685); A30/B30 @30M pair-identical
+  17,119,685 / ttHits 8,507,993 / ttOv 12,925,381 clean
+  result=2 == gate result (audit-accepted escalation); legal
+  106=106 PASS. Prior LOSS(2) in the 34812 kit raws - verdict
+  concordant cross-kit record (this run resolved via 30M
+  escalation, so node counts are protocol-path-dependent, not
+  node-exact). 5/62 done, 5 LOSS(2), WIN 0; 799360 in flight
+  (runner r2); fixed audit 5/5 PASS 0 FAIL. Correction: the
+  previous ck2 commit message header mis-typed the battery id
+  as n11-34849; the ck2 files and paths were all n11-34848
+  (4cb73b01).
