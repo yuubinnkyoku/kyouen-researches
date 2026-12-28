@@ -417,3 +417,13 @@
 - 37/62 done, 37 LOSS(2), WIN 0; fixed audit 37/37 PASS 0 FAIL;
   runner r13 continues (940025 30M battery third phase +
   918700 launched 11:27:08Z), STOP_AT_WIN active.
+- 11:31:18Z KEY_DONE 940025 (r13, cold re-measure of the
+  r12-death in-flight key): LOSS(2) @30M battery (15M pp1-pp4
+  INDET result=0 budget-exact -> BATTERY30M b1-b4). Gate b1-b4
+  node-exact 19,773,366 4/4 result=2 (budget-exact); third A/B
+  pair-identical 23,043,062 / ttHits 11,999,020 / ttOv
+  18,848,758 clean; legal 99=99. Non-dual key. Both r12-death
+  in-flight keys (940025 + 943258) now recovered cold by r13.
+- 38/62 done, 38 LOSS(2), WIN 0; fixed audit 38/38 PASS 0 FAIL;
+  runner r13 continues (918700 + 721592 launched 11:31:18Z),
+  STOP_AT_WIN active.
