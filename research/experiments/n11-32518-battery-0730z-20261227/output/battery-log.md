@@ -298,3 +298,11 @@
   FAIL; runner r8 relaunch next (maxpar 2, STOP_AT_WIN, budget
   100000s, setsid detached); measurement ownership moves to the
   0220z sandbox lineage, foreign publish triggers yield.
+- 02:50:10Z KEY_DONE 325500 (r8, cold re-measure of the r7-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,478,812 4/4 result=2 (budget-exact); third A/B
+  pair-identical 4,011,685 / ttHits 2,232,128 / ttOv 305,502
+  clean; legal 106=106. Non-dual key.
+- 32/62 done, 32 LOSS(2), WIN 0; fixed audit 32/32 PASS 0 FAIL;
+  runner r8 continues (772685 + 794952 in flight), STOP_AT_WIN
+  active.
