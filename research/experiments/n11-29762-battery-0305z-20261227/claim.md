@@ -357,3 +357,29 @@ protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
 detached) on 496101 + 887629 cold. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover7 addendum (0738z long-term lane, 2026-12-28): orphan
+takeover - last publish recovery3 cd3a3947 05:04:58Z (17/62),
+~3h05m silence vs the 120 min orphan bar (r13, launched ~05:04Z,
+killed by the 13th-wave env reset ~06:05Z; no recovery publish
+from the 0345z lineage since). Bridge 132/132 git-blob-exact
+from main; engine pins unchanged (jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce / keys-29762
+beede47c). k18cal TAKEOVER7 bracket PASS 08:11:22Z (gate
+pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean; wall_s inflated by the co-running
+26781 runner r14 on the same 2-core host - node counts
+unaffected, disclosed). Fixed audit 17/17 PASS 0 FAIL
+(audit-takeover7-0805z.log). Lost in-flight only, resume-safe
+cold: 496101 (prior 30M b1/b2 WIN-candidate rows unpublished
+and lost - cold re-measure required, prior result NOT a
+verdict; escalation note inherited: third INDET at 30M ->
+A30/B30, further INDET -> supp60 candidate manual addendum) +
+887629 (15M pp partial); zero completed-but-unpublished keys.
+Runner r14 next (single instance via /proc cmdline check,
+maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
+496101 + 887629 cold. Measurement ownership moves to the 0738z
+sandbox lineage; a foreign publish on this kit triggers yield
+per the first-claim precedent. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
