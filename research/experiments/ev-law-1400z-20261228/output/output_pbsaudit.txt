@@ -1,0 +1,144 @@
+== range main (s<=11, d<=13, z<=13) ==
+cells: IDOM 26838, OD 35490
+BAD EV             0
+BAD VLE            0
+BAD VLO            0
+BAD VLO-SUBSET     0
+BAD T2A-OD         0
+BAD T2A-IDOM       0
+BAD VLE-IDOM       0
+BAD VLO-IDOM       0
+BAD T1A            0
+BAD T1B            0
+BAD T1C            0
+BAD MEXC           0
+BAD CF0            0
+BAD CF0-B          0
+BAD CF1            0
+BAD CF1-B          0
+BAD Z1             0
+BAD SUP            0
+BAD MEX21          0
+BAD TAMPER-EVODD   557
+BAD TAMPER-CF0-2   8690
+BAD TAMPER-VLE0    10788
+coverage: {'evenR: 0 in S': 10788, 'evenR: 1 in S': 7154, 'evenR: C-entry in {0,1}': 15225}
+z=0 option-set census by R parity:
+  R even: {0,2}      x27
+  R even: {0}        x732
+  R even: {1,2}      x27
+  R even: {1}        x490
+  R even: {}         x6
+  R odd: {0,1}      x21
+  R odd: {0}        x664
+  R odd: {1}        x561
+  R odd: {}         x7
+
+== range deep (s<=14, d<=8, z<=8) ==
+cells: IDOM 57213, OD 36576
+BAD EV             0
+BAD VLE            0
+BAD VLO            0
+BAD VLO-SUBSET     0
+BAD T2A-OD         0
+BAD T2A-IDOM       0
+BAD VLE-IDOM       0
+BAD VLO-IDOM       0
+BAD T1A            0
+BAD T1B            0
+BAD T1C            0
+BAD MEXC           0
+BAD CF0            0
+BAD CF0-B          0
+BAD CF1            0
+BAD CF1-B          0
+BAD Z1             0
+BAD SUP            0
+BAD MEX21          0
+BAD TAMPER-EVODD   1446
+BAD TAMPER-CF0-2   15185
+BAD TAMPER-VLE0    7656
+coverage: {'evenR: 0 in S': 7656, 'evenR: 1 in S': 10628, 'evenR: C-entry in {0,1}': 14225}
+z=0 option-set census by R parity:
+  R even: {0,2}      x80
+  R even: {0}        x771
+  R even: {1,2}      x70
+  R even: {1}        x1107
+  R even: {}         x4
+  R odd: {0,1}      x77
+  R odd: {0}        x891
+  R odd: {1}        x1060
+  R odd: {}         x4
+
+== range wide (s<=9, d<=16, z<=16) ==
+cells: IDOM 13311, OD 26384
+BAD EV             0
+BAD VLE            0
+BAD VLO            0
+BAD VLO-SUBSET     0
+BAD T2A-OD         0
+BAD T2A-IDOM       0
+BAD VLE-IDOM       0
+BAD VLO-IDOM       0
+BAD T1A            0
+BAD T1B            0
+BAD T1C            0
+BAD MEXC           0
+BAD CF0            0
+BAD CF0-B          0
+BAD CF1            0
+BAD CF1-B          0
+BAD Z1             0
+BAD SUP            0
+BAD MEX21          0
+BAD TAMPER-EVODD   222
+BAD TAMPER-CF0-2   5952
+BAD TAMPER-VLE0    7538
+coverage: {'evenR: 0 in S': 7538, 'evenR: 1 in S': 5646, 'evenR: C-entry in {0,1}': 11532}
+z=0 option-set census by R parity:
+  R even: {0,2}      x11
+  R even: {0}        x426
+  R even: {1,2}      x11
+  R even: {1}        x320
+  R even: {}         x8
+  R odd: {0,1}      x9
+  R odd: {0}        x445
+  R odd: {1}        x314
+  R odd: {}         x8
+
+== range linedeep (s<=17, d<=5, z<=5) ==
+cells: IDOM 110676, OD 36360
+BAD EV             0
+BAD VLE            0
+BAD VLO            0
+BAD VLO-SUBSET     0
+BAD T2A-OD         0
+BAD T2A-IDOM       0
+BAD VLE-IDOM       0
+BAD VLO-IDOM       0
+BAD T1A            0
+BAD T1B            0
+BAD T1C            0
+BAD MEXC           0
+BAD CF0            0
+BAD CF0-B          0
+BAD CF1            0
+BAD CF1-B          0
+BAD Z1             0
+BAD SUP            0
+BAD MEX21          0
+BAD TAMPER-EVODD   1934
+BAD TAMPER-CF0-2   10331
+BAD TAMPER-VLE0    11367
+coverage: {'evenR: 0 in S': 11367, 'evenR: 1 in S': 7291, 'evenR: C-entry in {0,1}': 12925}
+z=0 option-set census by R parity:
+  R even: {0,2}      x195
+  R even: {0}        x1684
+  R even: {1,2}      x182
+  R even: {1}        x1047
+  R even: {}         x2
+  R odd: {0,1}      x167
+  R odd: {0}        x1331
+  R odd: {1}        x1449
+  R odd: {}         x3
+
