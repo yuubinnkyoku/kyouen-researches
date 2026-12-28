@@ -302,3 +302,45 @@
   r7 relaunch after the recovery commit (959669 + 961983 cold
   first). Published tally stays 34/62, 34 LOSS(2), WIN 0. 11x11
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch.
+
+- 17:39Z RECOVERY6 complete (1630z lane): kit re-bridge from main
+  224/224 files git-blob-exact (222 direct fetch; raw-k18cal-gate /
+  raw-k18cal-third merged = main full history + local RECOVERY6
+  bracket block appended, no data loss, 64 gate lines / 8 third
+  lines). k18cal RECOVERY6 bracket PASS (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean)
+  (k18cal-recovery6-1740z.log). Runner r7 relaunched 17:39:17Z
+  (maxpar 2, STOP_AT_WIN, budget 100000s): in-flight 959669 +
+  961983 cold re-measurement first. Published tally stays 34/62,
+  34 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed.
+
+- 18:05Z ck21 (r7, 1630z lane): keys 37/62 - +959669 +961983
+  +960118 all LOSS(2) @15M standard clean (  959669: gate pp1-pp4 node-exact
+  6610324 4/4 result=2, third A/B pair-identical 7822155 /
+  ttHits 4104921 / ttOv 3628201 clean result=2 - gate/third verdict
+  concordant; legal 115=115 PASS. Cold first
+  measurement.
+  961983: gate pp1-pp4 node-exact
+  7793386 4/4 result=2, third A/B pair-identical 9321149 /
+  ttHits 4713630 / ttOv 5126862 clean result=2 - gate/third verdict
+  concordant; legal 107=107 PASS. Cold first
+  measurement.
+  960118: gate pp1-pp4 node-exact
+  5406373 4/4 result=2, third A/B pair-identical 6333594 /
+  ttHits 3281706 / ttOv 2150138 clean result=2 - gate/third verdict
+  concordant; legal 104=104 PASS. Cold first
+  measurement.)
+  37 LOSS(2), WIN 0; fixed audit 37/37 PASS 0 FAIL
+  (audit-recovery6-1800z.log). 956697 in flight (gate pp1-pp3
+  done at publish time) + 907891 launched 17:53:28Z (runner r7,
+  maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right; check.py/build.py not run (PC
+  unreachable, scheduled task).
+
+- 18:06Z 1630z lane session end: runner r7 may die with this env;
+  in-flight 956697 + 907891 have no raws on main - resume-safe
+  cold. Next lane: re-bridge kit if env reset, check runner-r7.log
+  and done-* markers, publish completed keys as ck22+. Takeover
+  bar resets with ck21 publication (120 min from last publish).
