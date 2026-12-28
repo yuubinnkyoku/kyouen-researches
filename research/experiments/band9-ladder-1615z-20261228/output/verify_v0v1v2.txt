@@ -1,0 +1,21 @@
+V0 (b8type reconstruction vs law_b8, R>=8): bad=0
+V1 (value = function of (class,R)): cells=11508 conflicting (class,R)=0
+V2 (recurrence simulation vs engine): bad=0
+
+V3: realizable classes and closed forms:
+  T8=[] b7t= 0  R-range=9..18  transient=[] cycle=[1]
+  T8=[0, 2] b7t=-1  R-range=9..18  transient=[] cycle=[1]
+  T8=[0, 2] b7t= 0  R-range=9..9  transient=[] cycle=[1]
+  T8=[0, 2] b7t= 2  R-range=9..18  transient=[] cycle=[1]
+  T8=[0] b7t=-1  R-range=9..18  transient=[] cycle=[1]
+  T8=[0] b7t= 0  R-range=9..18  transient=[] cycle=[1]
+  T8=[1, 2] b7t=-1  R-range=9..18  transient=[] cycle=[2, 0]
+  T8=[1, 2] b7t= 1  R-range=9..18  transient=[] cycle=[2, 0]
+  T8=[1, 2] b7t= 2  R-range=9..9  transient=[] cycle=[2, 0]
+  T8=[1] b7t=-1  R-range=9..18  transient=[] cycle=[0]
+  T8=[1] b7t= 1  R-range=9..18  transient=[] cycle=[0]
+  T8=[2] b7t=-1  R-range=9..18  transient=[] cycle=[1]
+  T8=[2] b7t= 1  R-range=9..18  transient=[] cycle=[2, 0]
+  T8=[2] b7t= 2  R-range=9..18  transient=[] cycle=[1]
+
+classes seen: 14
