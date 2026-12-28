@@ -428,3 +428,22 @@
   returns to RELEASED (per the 18:52Z note) if this session dies
   before the next publish; a foreign publish triggers yield as
   usual.
+- 19:04:34Z 685231 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,853,153 4/4 result=2; third A/B
+  pair-identical 7,005,701 / ttHits 3,584,344 clean result=2 -
+  gate/third verdict concordant; legal 106=106 PASS; cold
+  re-measure launched 18:56:49Z on the re-bridged kit,
+  bit-exact reproduction of the 18:46:52Z lost run incl. third
+  ttHits, per the 938947 precedent; runner log slice-685231.log).
+  23/62 done, 23 LOSS(2), WIN 0; fixed audit 23/23 PASS 0 FAIL;
+  k18cal RECOVERY2 bracket PASS on the re-bridged kit (gate
+  pp1/pp2 node-exact 2,794,769 result=2; third 3,206,199/ttHits
+  1,825,665/ttOv 66,792); re-bridge integrity: 111 unchanged
+  files blob-exact, raw-k18cal gate/third differ only by the
+  appended RECOVERY2 rows. ck13 published (done/gate/third/
+  legal/slice-685231 + audit-ck13-1750z.log +
+  k18cal-recovery2-1750z.log + raw-k18cal updates). 956122
+  frontier b2 (supp60-956122-resume.sh path on main); 6806 next
+  candidate. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
