@@ -1,0 +1,95 @@
+bound-6 diagonal census (d - z = s - 8, z in {0..5}, d >= 1)
+domain: multi-token X, all-ones/single excluded; mixed + no-1s
+engine pin 447f639d; raw recursion H only
+
+per-s totals (cells, non-sigma):
+  s= 4:     3 cells,   0 non-sigma
+  s= 5:    10 cells,   2 non-sigma
+  s= 6:    27 cells,   3 non-sigma
+  s= 7:    52 cells,   4 non-sigma
+  s= 8:   100 cells,  18 non-sigma
+  s= 9:   168 cells,  22 non-sigma
+  s=10:   240 cells,  24 non-sigma
+  s=11:   324 cells,  22 non-sigma
+  s=12:   450 cells,  22 non-sigma
+  s=13:   594 cells,  22 non-sigma
+  s=14:   798 cells,  22 non-sigma
+  s=15:  1044 cells,  22 non-sigma
+  s=16:  1374 cells,  22 non-sigma
+  s=17:  1770 cells,  22 non-sigma
+
+TOTAL cells = 6954 (mixed comps 897, no-1s comps 280)
+TOTAL non-sigma = 227 (mixed 207, no-1s 20)
+distinct non-sigma compositions = 70
+
+non-sigma cells by composition (z, value):
+  (3, 2)                   s= 5 no-1s sig=1: z4=0 z5=2
+  (2, 1, 1, 1, 1)          s= 6 mixed sig=0: z3=2
+  (3, 2, 1)                s= 6 mixed sig=0: z3=2
+  (5, 1)                   s= 6 mixed sig=0: z3=2
+  (2, 1, 1, 1, 1, 1)       s= 7 mixed sig=1: z2=0 z3=2
+  (5, 1, 1)                s= 7 mixed sig=1: z2=0 z3=2
+  (2, 1, 1, 1, 1, 1, 1)    s= 8 mixed sig=0: z1=1 z2=1 z3=2
+  (3, 3, 2)                s= 8 no-1s sig=0: z1=1 z2=1 z3=2
+  (4, 2, 2)                s= 8 no-1s sig=0: z1=2
+  (4, 3, 1)                s= 8 mixed sig=0: z1=2
+  (5, 1, 1, 1)             s= 8 mixed sig=0: z1=2
+  (5, 3)                   s= 8 no-1s sig=0: z1=2
+  (6, 2)                   s= 8 no-1s sig=0: z1=1 z2=1 z3=2
+  (7, 1)                   s= 8 mixed sig=0: z1=1 z2=1 z3=1 z4=1 z5=2
+  (2, 1, 1, 1, 1, 1, 1, 1) s= 9 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (3, 2, 2, 2)             s= 9 no-1s sig=1: z0=0 z1=0 z2=0 z3=2
+  (3, 3, 2, 1)             s= 9 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (4, 2, 2, 1)             s= 9 mixed sig=1: z0=0 z1=2
+  (4, 3, 1, 1)             s= 9 mixed sig=1: z0=0 z1=2
+  (6, 2, 1)                s= 9 mixed sig=1: z0=0 z1=2
+  (7, 1, 1)                s= 9 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1) s=10 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (2, 2, 2, 2, 2)          s=10 no-1s sig=0: z0=1 z1=1 z2=1 z3=1 z4=1 z5=2
+  (3, 2, 2, 2, 1)          s=10 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (3, 3, 2, 1, 1)          s=10 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (4, 2, 2, 1, 1)          s=10 mixed sig=0: z0=1 z1=2
+  (4, 3, 1, 1, 1)          s=10 mixed sig=0: z0=1 z1=2
+  (7, 1, 1, 1)             s=10 mixed sig=0: z0=1 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=11 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (2, 2, 2, 2, 2, 1)       s=11 mixed sig=1: z0=0 z1=0 z2=0 z3=0 z4=0 z5=2
+  (3, 2, 2, 2, 1, 1)       s=11 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (3, 3, 2, 1, 1, 1)       s=11 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (4, 2, 2, 1, 1, 1)       s=11 mixed sig=1: z0=0 z1=2
+  (4, 3, 1, 1, 1, 1)       s=11 mixed sig=1: z0=0 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=12 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (2, 2, 2, 2, 2, 1, 1)    s=12 mixed sig=0: z0=1 z1=1 z2=1 z3=1 z4=1 z5=2
+  (3, 2, 2, 2, 1, 1, 1)    s=12 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (3, 3, 2, 1, 1, 1, 1)    s=12 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (4, 2, 2, 1, 1, 1, 1)    s=12 mixed sig=0: z0=1 z1=2
+  (4, 3, 1, 1, 1, 1, 1)    s=12 mixed sig=0: z0=1 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=13 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (2, 2, 2, 2, 2, 1, 1, 1) s=13 mixed sig=1: z0=0 z1=0 z2=0 z3=0 z4=0 z5=2
+  (3, 2, 2, 2, 1, 1, 1, 1) s=13 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (3, 3, 2, 1, 1, 1, 1, 1) s=13 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (4, 2, 2, 1, 1, 1, 1, 1) s=13 mixed sig=1: z0=0 z1=2
+  (4, 3, 1, 1, 1, 1, 1, 1) s=13 mixed sig=1: z0=0 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=14 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (2, 2, 2, 2, 2, 1, 1, 1, 1) s=14 mixed sig=0: z0=1 z1=1 z2=1 z3=1 z4=1 z5=2
+  (3, 2, 2, 2, 1, 1, 1, 1, 1) s=14 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (3, 3, 2, 1, 1, 1, 1, 1, 1) s=14 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (4, 2, 2, 1, 1, 1, 1, 1, 1) s=14 mixed sig=0: z0=1 z1=2
+  (4, 3, 1, 1, 1, 1, 1, 1, 1) s=14 mixed sig=0: z0=1 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=15 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (2, 2, 2, 2, 2, 1, 1, 1, 1, 1) s=15 mixed sig=1: z0=0 z1=0 z2=0 z3=0 z4=0 z5=2
+  (3, 2, 2, 2, 1, 1, 1, 1, 1, 1) s=15 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (3, 3, 2, 1, 1, 1, 1, 1, 1, 1) s=15 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (4, 2, 2, 1, 1, 1, 1, 1, 1, 1) s=15 mixed sig=1: z0=0 z1=2
+  (4, 3, 1, 1, 1, 1, 1, 1, 1, 1) s=15 mixed sig=1: z0=0 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=16 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1) s=16 mixed sig=0: z0=1 z1=1 z2=1 z3=1 z4=1 z5=2
+  (3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1) s=16 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1) s=16 mixed sig=0: z0=1 z1=1 z2=1 z3=2
+  (4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) s=16 mixed sig=0: z0=1 z1=2
+  (4, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=16 mixed sig=0: z0=1 z1=2
+  (2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=17 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1) s=17 mixed sig=1: z0=0 z1=0 z2=0 z3=0 z4=0 z5=2
+  (3, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1) s=17 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (3, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=17 mixed sig=1: z0=0 z1=0 z2=0 z3=2
+  (4, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=17 mixed sig=1: z0=0 z1=2
+  (4, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1) s=17 mixed sig=1: z0=0 z1=2

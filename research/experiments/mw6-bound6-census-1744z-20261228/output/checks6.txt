@@ -1,0 +1,26 @@
+== X5: GU (K3658) w* sandwich, Sigma'=s-n=5 comps, s in [4,17] ==
+   w*((2, 2, 2, 2, 2)) = 5
+   w*((3, 2, 2, 2)) = 3
+   w*((3, 3, 2)) = 3
+   w*((4, 2, 2)) = 1
+   w*((4, 3)) = 1
+   w*((5, 2)) = -1
+   w*((6, 1)) = -3
+X5 done: 409 cells
+== W6: (2,1^k) k in [1,15], spike z=3 unique ==
+W6 done: 69 cells
+== BMK(m): (m,1^k) on c=k-1, m in [2,9], k in [1,9], z in {0..5} ==
+   m=2: 53 cells
+   m=3: 53 cells
+   m=4: 53 cells
+   m=5: 53 cells
+   m=6: 53 cells
+   m=7: 53 cells
+   m=8: 53 cells
+   m=9: 53 cells
+BMK done: 424 cells (K3661 = the m=6 slice)
+== TT: (6,2,1^j) j in [0,5], z*=3-2j (K3677 sec.7 on bound-6) ==
+TT done: 35 cells
+
+TOTAL BAD = 0
+ALL PASS
