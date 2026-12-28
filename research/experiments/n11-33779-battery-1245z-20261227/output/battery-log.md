@@ -270,3 +270,10 @@
   key.
 - 31/62 done, 31 LOSS(2), WIN 0; runner r7 continues (576537 in
   flight + 241613 launched), STOP_AT_WIN active.
+- 00:05:27Z KEY_DONE 576537 (r7, cold re-measure of the reset-lost
+  r6 in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 10,098,183 4/4 result=2; third A/B pair-identical
+  11,954,762 / ttHits 6,049,588 clean; legal 96=96. Non-dual
+  key.
+- 32/62 done, 32 LOSS(2), WIN 0; runner r7 continues (241613 +
+  587977 in flight), STOP_AT_WIN active.
