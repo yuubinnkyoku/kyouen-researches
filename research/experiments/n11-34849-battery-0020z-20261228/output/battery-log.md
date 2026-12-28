@@ -78,3 +78,12 @@
   legal 113=113 PASS; cold re-measure after env reset). 9/62 done,
   9 LOSS(2), WIN 0; 946936 + 930771 in flight (runner r2);
   fixed audit 9/9 PASS 0 FAIL.
+- 01:45:56Z 946936 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,523,568 4/4 result=2; third A/B
+  pair-identical 8,839,766 / ttHits 4,628,321 clean result=2;
+  legal 111=111 PASS). 10/62 done, 10 LOSS(2), WIN 0.
+- 01:46:57Z 930771 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,107,973 4/4 result=2; third A/B
+  pair-identical 7,239,483 / ttHits 3,850,635 clean result=2;
+  legal 110=110 PASS). 11/62 done, 11 LOSS(2), WIN 0; 904514 +
+  961495 in flight (runner r2); fixed audit 11/11 PASS 0 FAIL.
