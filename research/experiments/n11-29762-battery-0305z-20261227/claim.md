@@ -462,3 +462,31 @@ check, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
 detached) on 496101 + 887629 cold. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover9 addendum (1335z long-term lane, 2026-12-28): orphan
+takeover - last publish recovery5 67de6835 12:09:18Z (17/62),
+~2h20m silence vs the 120 min orphan bar; the 1030z owner lane
+that staked takeover8/recovery5 reached its ~100 min
+hourly-lineage lifespan at ~12:10Z (published recovery5 at
+12:09:18Z, then silence; runner r17 died with the sandbox).
+Bridge 139/139 git-blob-exact (full kit incl. all 17 done
+markers + gate/legal/third/slice raws + narrative logs),
+engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce / keys-29762 beede47c).
+k18cal TAKEOVER9 bracket PASS 14:29:36Z (gate pp1/pp2
+node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean). Fixed audit 17/17 PASS 0 FAIL
+(audit-takeover9-1335z.log, kit-root copy invocation). Lost
+in-flight only, resume-safe cold: 496101 (30M battery
+WIN-candidate per the twice-lost recovery4 rows - b1/b2
+result=1 node-exact 25,564,878, unpublished, NOT a verdict;
+cold re-measure required; escalation note inherited: third
+INDET at 30M -> A30/B30, further INDET -> supp60 candidate
+manual addendum) + 887629 (15M pp partial). Runner r18
+launched 14:29:46Z (single instance via /proc cmdline check,
+maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
+496101 + 887629 cold. Measurement ownership moves to the
+1335z sandbox lineage; a foreign publish on this kit triggers
+yield per the first-claim precedent. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
