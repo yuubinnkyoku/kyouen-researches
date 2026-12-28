@@ -1,0 +1,23 @@
+engine.py sha256 = 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248
+[PIN] engine.py = 952fcdae... OK (same blob as dstab/twos-chain/threes-chain/grand-maxtoken/grand-unified/antiov kits)
+[V1] band-2 census s<=16: 12185 cells, bad=0 -> PASS
+[V2] band-3 census s<=16: 12185 cells, bad=0 -> PASS
+[V5] band-4 census s<=16: 12185 cells, bad=0 -> PASS
+[V3] SIG consistency k=2..6 s<=12: 13230 cells, 2426 groups, inconsistent=0 -> PASS
+[V4] k=4 A=(1, 1, 1, 7) B=(1, 1, 7) same_sig=True checked=9 diffs=0 -> OK
+[V4] k=4 A=(1, 1, 1, 1, 9) B=(1, 1, 9) same_sig=True checked=11 diffs=0 -> OK
+[V4] k=5 A=(1, 1, 1, 1, 9) B=(1, 1, 9) same_sig=True checked=11 diffs=0 -> OK
+[V4] k=6 A=(1, 1, 1, 9) B=(1, 1, 1, 1, 9) same_sig=True checked=12 diffs=0 -> OK
+[V4] k=6 A=(1, 1, 9) B=(1, 1, 1, 9) same_sig=False checked=11 diffs=4 -> OK
+[V6] OFFSET-0 (K3547) R=s cells s<=16: 1827 cells, bad=0; plain-formula window s>=3 bad=0; boundary H(1,(1),-1)=1 H(2,(2),-1)=0 -> PASS
+[TAMPER] t1 B2-parity-flip: bad=1722 -> DETECTED
+[TAMPER] t2 B2-1free=1: bad=653 -> DETECTED
+[TAMPER] t3 B3-allones=1: bad=55 -> DETECTED
+[TAMPER] t4 B3-mixedodd=1: bad=775 -> DETECTED
+[TAMPER] t5 B2-R2base=1: bad=270 -> DETECTED
+[TAMPER] t6 B4-drop-(2,1^r)exc: bad=45 -> DETECTED
+[TAMPER] t7 B4-r1=0-has2=0: bad=128 -> DETECTED
+[TAMPER] t8 B4-R3base=0: bad=268 -> DETECTED
+[TAMPER] t9 engine-C-noXOR: bad=1108 -> DETECTED
+
+RESULT: ALL PASS (V1 12185 + V2 12185 + V5 12185 theorem census cells, V3 13230 SIG cells in 2,426 groups, V4 cap probes, V6 OFFSET-0, TAMPER 9/9)
