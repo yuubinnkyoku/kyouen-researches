@@ -152,3 +152,11 @@
   (gate 2,794,769 node-exact pp1/pp2, third 3,206,199/1,825,665/66,792
   clean). Runner r7 maxpar 1 relaunched 14:32:11Z (938947 cold, legal probe
   112=112 PASS). Published tally stays 10/62, 10 LOSS(2), WIN 0.
+- 14:38:30Z 938947 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,541,231 4/4 result=2; third A/B pair-identical
+  11,216,441 / ttHits 5,859,108 / ttOverwrites 7,022,137 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold re-measure of
+  the r6 in-flight key lost to the 18th-wave reset - the pre-reset
+  partial had pp1 node-exact 9,541,231, reproduced bit-exact cold).
+  11/62 done, 11 LOSS(2), WIN 0; fixed audit 11/11 PASS 0 FAIL. 916139
+  in flight (runner r7).
