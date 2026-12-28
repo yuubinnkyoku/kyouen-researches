@@ -1,0 +1,29 @@
+{
+ "idx": 57,
+ "solver": "maplechrono",
+ "block_mode": "both",
+ "fix_known": -1,
+ "p": 387,
+ "pmask": 387,
+ "expected": 8,
+ "known_count": 8,
+ "sat": false,
+ "status": "UNSAT",
+ "timedout": false,
+ "elapsed": 912.5814838409424,
+ "stats": {
+  "restarts": 3699,
+  "conflicts": 1901490,
+  "decisions": 2186411,
+  "propagations": 92737572
+ },
+ "cnf_sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+ "cnf_clauses": 20734,
+ "cnf_bytes_text": 365078,
+ "phase": "none",
+ "label": "maplechrono_both",
+ "opt": "",
+ "with_proof": false,
+ "error": null,
+ "timestamp": "2026-12-28T11:24:55+0900"
+}

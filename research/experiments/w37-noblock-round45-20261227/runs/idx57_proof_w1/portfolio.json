@@ -1,0 +1,53 @@
+{
+ "tag": "idx57_proof_w1",
+ "tlim": 1230.0,
+ "wall": 1234.87,
+ "results": {
+  "c195_both_proof": "EXTERNAL_TIMEOUT",
+  "c300_both_proof": "EXTERNAL_TIMEOUT",
+  "c195_allvars": "EXTERNAL_TIMEOUT",
+  "glucose42_both": "EXTERNAL_TIMEOUT",
+  "c153_both": "EXTERNAL_TIMEOUT",
+  "maplechrono_both": "EXIT_0:UNSAT"
+ },
+ "jobs": [
+  {
+   "idx": 57,
+   "solver": "cadical195",
+   "label": "c195_both_proof",
+   "block_mode": "both",
+   "proof": true
+  },
+  {
+   "idx": 57,
+   "solver": "cadical300",
+   "label": "c300_both_proof",
+   "block_mode": "both",
+   "proof": true
+  },
+  {
+   "idx": 57,
+   "solver": "cadical195",
+   "label": "c195_allvars",
+   "block_mode": "allvars"
+  },
+  {
+   "idx": 57,
+   "solver": "maplechrono",
+   "label": "maplechrono_both",
+   "block_mode": "both"
+  },
+  {
+   "idx": 57,
+   "solver": "glucose42",
+   "label": "glucose42_both",
+   "block_mode": "both"
+  },
+  {
+   "idx": 57,
+   "solver": "cadical153",
+   "label": "c153_both",
+   "block_mode": "both"
+  }
+ ]
+}

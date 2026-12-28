@@ -19,6 +19,9 @@ relations:
 - type: related
   target: K3586
   note: "Exact total T remains unknown; T>=37296 only. Pair-count44 refines independent counts: within-known-block exactness DRAT certified for idx57/16/18, but total fixed-P exactness not established"
+- type: related
+  target: K3594
+  note: "Round45 follow-up: external DRAT adds k5 idx22,34,35,59 weight324→81/104 weight3194/3948=80.902%; extended CP-SAT16 runs idx3/15 allUNKNOWN stays102/104; MapleChrono idx57 no-new-block UNSAT solver-reported→conditional exact8; E0=12 identity validated"
 artifacts:
 - path: research/experiments/w37-pair-proof-round44-20261227/REPORT.md
   role: source

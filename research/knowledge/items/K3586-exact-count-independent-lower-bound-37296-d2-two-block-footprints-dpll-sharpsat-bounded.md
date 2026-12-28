@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3589
   note: "Round43:67 excluded pair orbits externally DRAT-certified and99/104 CP-SAT-closed; exact total still not established. SharpSAT-TD dedicated run no count, T>=37296 remains sole independent bound"
+- type: related
+  target: K3594
+  note: "Round45 idx57 fixed-P total exact8 conditional on MapleChrono solver-reported UNSAT (no whole DRAT); known-block internal DRAT exact4+4. Global T>=37296 remains sole bound, no T=37296."
 artifacts:
 - path: research/experiments/w37-exact-count-round42-20261227/REPORT.md
   role: source
