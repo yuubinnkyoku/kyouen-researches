@@ -703,3 +703,13 @@
 - 59/62 done, 59 LOSS(2), WIN 0. Runner r19 continues: 810161
   in the 30M battery (b2 in flight), 260415 launched 17:54:09Z;
   STOP_AT_WIN active.
+
+## ck43 (1700z long-term lane, parallel execution B, r19, 2026-12-28)
+
+- +260415 LOSS(2) @15M standard clean (gate pp1-4 all res=2
+  node-exact 4,373,195 4/4 fresh-cold, third A/B pair-identical
+  res=2 nodes=5,102,563 ttHits 2,727,111 clean; legal 111=111).
+- Fixed audit 60/60 PASS 0 FAIL (audit-ck43-1700z.log).
+- 60/62 done, 60 LOSS(2), WIN 0. Runner r19 continues: 810161
+  in the 30M battery (b2 done 17:56:10Z, b3 in flight), 153930
+  launched 17:59:00Z (last queue key); STOP_AT_WIN active.
