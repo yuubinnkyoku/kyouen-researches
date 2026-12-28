@@ -1,0 +1,6 @@
+symbolic cases: identities=42 BAD=0
+case instantiations: reps=40 BAD=0
+closure grids (c in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], m<=300, z<=700): cells=3375336 BAD=0
+cross-engine (c in [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15], m<=120, z<=500 + empty 400): cells=961760 BAD=0
+far spots (c=0..15): cells=1326 BAD=0
+ALL PASS
