@@ -381,3 +381,18 @@
   budget-exact (nodes 15,000,000, 4/4) -> 30M battery b1-b4 in
   flight (runner r12, expected per the 1215z b1/b2 record); 905573
   in flight.
+- 18:36:52Z 905573 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,521,898 4/4 result=2; third A/B
+  pair-identical 5,350,872 / ttHits 2,814,010 clean result=2 -
+  gate/third verdict concordant; legal 100=100 PASS; cold first
+  measurement). 22/62 done, 22 LOSS(2), WIN 0; fixed audit 22/22
+  PASS 0 FAIL. 956122 b1 @30M INDET budget-exact (nodes
+  30,000,000, matching the 1215z record) -> b2-b4 in flight;
+  685231 in flight (runner r12).
+- 18:44Z 956122 evidence-protection partials (1750z lane): legal
+  + gate pp1-pp4 @15M INDET budget-exact 4/4 (nodes 15,000,000) +
+  b1 @30M INDET budget-exact (nodes 30,000,000) published mid-
+  flight so a session death cannot lose them (29762-note
+  precedent); no done marker, resume-safe skip-grep frontier b2.
+  b1 reproduces the 1215z session-record b1 INDET @30M (the
+  published-row confirmation of that twice-lost record).
