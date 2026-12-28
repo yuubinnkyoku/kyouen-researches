@@ -435,3 +435,16 @@
 - 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
   runner r12 continues (903630 + 954143 in flight), STOP_AT_WIN
   active.
+- 09:01:46Z KEY_DONE 903630 (r12, cold re-measure of the
+  r11-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,414,555 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,124,119 / ttHits 5,096,584 / ttOv
+  5,929,815 clean; legal 102=102. Non-dual key.
+- 09:02:25Z KEY_DONE 954143 (r12, cold re-measure of the
+  r11-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,920,542 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,604,670 / ttHits 5,517,178 / ttOv
+  6,410,366 clean; legal 113=113. Non-dual key.
+- 46/62 done, 46 LOSS(2), WIN 0; fixed audit 46/46 PASS 0 FAIL;
+  runner r12 continues (954142 + 954141 in flight), STOP_AT_WIN
+  active.
