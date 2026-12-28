@@ -84,3 +84,37 @@ battery).
   this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Takeover2 (1807z lane) - 2026-12-28
+
+- The 1550z lane is dead (last publish on this battery the
+  recovery r1->r2 note 6f923edd 16:52:12Z, ~2h05m silent at the
+  18:53Z pre-stake re-check vs the 120 min bar; runner r2 died
+  with its sandbox, in-flight 323428 + 323437 partials lost
+  unpublished, resume-safe cold). Kit rebuilt from main: 30/30
+  files git-blob-sha1-exact against the main listing (0
+  missing, 0 mismatch); engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-9399 5800cd56). Fixed audit 2/2 PASS 0 FAIL on the
+  bridged state (root-level copy invocation, script copied to
+  kit root, run, removed; script unmodified;
+  audit-takeover2-1807z.log).
+- k18cal TAKEOVER2 bracket PASS 18:36:34Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; wall 50-52s with the
+  6526 r2 runner co-hosted, node counts unchanged; raw evidence
+  rows appended to raw-k18cal-gate.txt / raw-k18cal-third.txt).
+- Runner r3 relaunch after this stake (parallel_slice_9399.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; 323428
+  + 323437 cold re-measured first). 323428 is the known heavy
+  key (12741-kit prior INDET @30M battery + 60M supp,
+  deterministic re-measure expected ~100 min): this lane will
+  publish in-flight partials as an evidence-protection note
+  near session end so the next lane resumes via skip-grep.
+  This host also runs 6526 r2 maxpar 2 - 4 node processes on 2
+  cores, within the ~4-parallel lane guideline.
+- 9399 measurement ownership moves to the 1807z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
