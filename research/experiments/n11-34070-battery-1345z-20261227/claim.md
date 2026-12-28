@@ -285,3 +285,41 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover 5 (1215z lane, 2026-12-28 12:28Z)
+
+- Fifth orphan takeover of this battery (0505z lane dead): the
+  0505z lane's last publish on this kit is the 13th-wave recovery
+  674e94be 06:35:38Z (runner r9 maxpar 1 relaunched 06:34:44Z,
+  956122 cold + gate60 c3/c4 rerun in flight) and no publish
+  followed for ~5h50m at the 12:26Z pre-stake re-check vs its own
+  5-50 min ck cadence; the 14th/15th/16th-wave env resets
+  (~07:21Z/~08:38Z/~09:21Z, per the 0738z/0930z lane recovery
+  commits) killed the co-running sandboxes with no 34070 recovery
+  publish - the host is gone. In-flight 956122 has no raws on
+  main (resume-safe cold re-measure); the 947460 gate60 battery
+  resumes at c3 (c1/c2 LOSS(2) @60M node-exact 37,536,881
+  already on main, skip-grep).
+- Bridge: 134/134 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before the
+  bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34070 aec2d424 prestage pin). Fixed
+  audit 20/20 PASS 0 FAIL on the bridged state (root-level copy
+  invocation via temporary scripts/input + scripts/output
+  symlinks, removed after the run, script unmodified).
+- k18cal TAKEOVER5 bracket PASS 12:26:52Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean).
+- Runner r10 relaunch after this stake (parallel_slice_34070.sh,
+  maxpar 1, STOP_AT_WIN, budget 100000s, setsid detached; 956122
+  cold re-measured first, legal probe 95=95) + gate60 c3/c4 rerun
+  launched 12:27:03Z (published gate60-resume.sh, skip-grep; r10
+  bumps to maxpar 2 at the gate60 completion boundary per the
+  key-boundary kill/relaunch precedent). 2 node processes on 2
+  cores within the lane guideline.
+- 34070 measurement ownership moves to the 1215z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.

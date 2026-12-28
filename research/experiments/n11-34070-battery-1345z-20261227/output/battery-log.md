@@ -307,3 +307,16 @@
   published (947460 supp60 pattern; post-fix dry-run 20 rows 0
   mismatches). Published tally stays 20/62, 19 LOSS(2) + 1
   INDET-at-30M (947460), WIN 0.
+- 12:28Z TAKEOVER5 (1215z lane): the 0505z lane is dead (last
+  publish the 13th-wave recovery 674e94be 06:35:38Z, ~5h50m
+  silent at the 12:26Z pre-stake re-check; 14th/15th/16th-wave
+  env resets killed the co-running sandboxes, no 34070
+  recovery). Kit rebuilt from main: 134/134 files
+  git-blob-sha1-exact, engine pins sha256-verified, fixed audit
+  20/20 PASS 0 FAIL. k18cal TAKEOVER5 bracket PASS 12:26:52Z
+  (gate 2,794,769 node-exact, third 3,206,199/1,825,665/66,792
+  clean). In-flight 956122 resume-safe cold; 947460 gate60
+  resumes at c3 (c1/c2 on main). Runner r10 maxpar 1 relaunched
+  12:27:01Z (956122 cold, legal 95=95 PASS) + gate60 c3/c4
+  rerun 12:27:03Z. Published tally stays 20/62, 19 LOSS(2) + 1
+  INDET-at-30M (947460), WIN 0.
