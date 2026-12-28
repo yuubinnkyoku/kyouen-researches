@@ -683,3 +683,13 @@
 - Fixed audit 57/57 PASS 0 FAIL (audit-takeover7-1700z.log).
 - 57/62 done, 57 LOSS(2), WIN 0. Runner r19 continues: 810161 in
   the 30M battery, 442920 launched 17:43:33Z; STOP_AT_WIN active.
+
+## ck41 (1700z long-term lane, parallel execution B, r19, 2026-12-28)
+
+- +442920 LOSS(2) @15M standard clean (gate pp1-4 all res=2
+  node-exact 4,091,709 4/4 fresh-cold, third A/B pair-identical
+  res=2 nodes=4,762,832 ttHits 2,578,569 clean; legal 110=110).
+- Fixed audit 58/58 PASS 0 FAIL (audit-ck41-1700z.log).
+- 58/62 done, 58 LOSS(2), WIN 0. Runner r19 continues: 810161
+  in the 30M battery (b1 done 17:49:30Z), 357857 launched
+  17:48:25Z; STOP_AT_WIN active.
