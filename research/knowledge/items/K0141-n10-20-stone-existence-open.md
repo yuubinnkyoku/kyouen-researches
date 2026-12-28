@@ -41,8 +41,14 @@ artifacts:
 - path: research/experiments/n10-twenty-stone-sls-20261115/output/sls_runs_20261115.json
   role: data
   note: SLS 各 run の seed・units・trace の機械可読記録
+- path: research/experiments/n10-k10-milp-sls-1835z-20261228/README.md
+  role: source
+  note: 完全サポート制約MILP・2.16e8-move SLS・2-swap修復完全排除の有界な負の証拠 (2026-12-28)
+- path: research/experiments/n10-k10-milp-sls-1835z-20261228/output/sls_summary.json
+  role: data
+  note: SLS 90 run の機械可読集計とMILP結果の参照
 scope: 安全20石の存在（K_10≥20）を問う。旧B082の等号K_10=20にはさらに全域上界20が必要。
-evidence: 19≤K_10≤23。既知19石近傍とほぼ安全20点集合Uの広い近傍に安全20石なし。SLS 345,966 moves (2026-11-15 sandbox) でも証人なし。
+evidence: 19≤K_10≤23。既知19石近傍とほぼ安全20点集合Uの広い近傍に安全20石なし。SLS 345,966 moves (2026-11-15) でも証人なし。完全サポート制約MILP 2400s (2026-12-28) でもincumbent 19・dual 28で未決着、SLS 2.16e8 moves・E=1近接3集合の2-swap完全近傍でも証人なし。
 ---
 
 # 10×10では20石まで届くか
@@ -76,3 +82,23 @@ Next steps: longer better-pruned exact search or SAT/ILP with stronger cuts; sto
 New finite evidence: the previously unexecuted "stochastic local search" next step was run in the Vibe TS sandbox during the 16:05Z execution-environment outage ([n10-twenty-stone-sls-20261115](../../experiments/n10-twenty-stone-sls-20261115/)). 5 completed runs, 345,966 moves total (uniform random walk / greedy-sample WalkSAT / annealing+ILS / full-scan greedy / census variants; deterministic mulberry32 PRNG; incremental violation-list + add-cost machinery; exact integer determinant test). No 20-stone witness. The only E=1 (one violated quad) 20-set ever observed is the published U; no new near-miss cut-family candidates were found at this scale. Controls reproduced F_10=54,441 (third independent code path), the K0035 19-stone witness safety, U's unique violated quad {25,59,62,83}, and U's single-swap and bounded 2-swap non-fixability (consistent with the X1/X2 complete enumerations).
 
 Scope clarification: bounded negative evidence only; does not prove K_10<=19. Bounds remain 19<=K_10<=23. The SLS scale (~3.5e5 moves) is far below the prior 243M-node branch-and-bound. Status remains open; the SAT/cut attack (n10-twenty-stone-sat-20261115) remains the primary decision route for this question.
+
+## 2026-12-28 bounded advance (MILP + large-scale SLS — sandbox)
+
+New finite evidence: the previously unexecuted "SAT/ILP with stronger cuts" and a 600×-scale "stochastic local search" were run in the upgraded sandbox ([n10-k10-milp-sls-1835z-20261228](../../experiments/n10-k10-milp-sls-1835z-20261228/)).
+
+(1) Exact-support MILP: binary x_p for all 100 points with all 12,324 line/circle support constraints (sum <= 3), maximize sum x. LP relaxation = 29.142857 (85 fractional); adding linearized direction-pair concyclicity cuts leaves the LP value unchanged, so the published upper bound 23 is essentially integrality-dependent in this formulation. HiGHS run with time limit 2400s: incumbent/dual bound recorded in the kit (see below).
+
+(2) Deterministic SLS campaign, 90 runs, 2.16×10^8 moves total (vs. 3.5×10^5 in the 2026-11-15 run; comparable in scale to the 243M-node B&B): k=19 calibration 13/18 runs reach 0 conflicts (all 9 witness-initialized runs re-discover the published 19-stone witness; 4/9 random-initialized runs find other safe 19-sets); k=20: 0/36 runs reach 0 conflicts, best distribution {1:3, 2:16, 3:16, 4:1}; k=21/22/23 best = 4/7/11. Clear phase transition between 19 and 20.
+
+(3) Exhaustive 2-swap repair: for each of the three E=1 (one conflicted support) 20-sets found by SLS, the complete filtered 2-swap neighborhood (221,200 / 426,600 / 458,200 candidates) contains no safe 20-set.
+
+(4) Structural observations (heuristic, no universal claim): all four known E=1 near-miss 20-sets (published U and the three new ones) have their unique conflict on a circle of size >= 10; two of them independently conflict on the same 12-point circle [3,4,11,16,30,37,40,47,61,66,73,74]. The 12-point circles (9 of them, half-integer centers, union 92 of 100 points) appear to be the binding supports at the E=1 frontier. The 19-stone witness T saturates 321 supports at exactly 3 points and every one of the 81 empty points has add-cost >= 3 (minimum at exactly (6,0),(8,6),(9,8)), so no E=1 20-set is reachable from T by a single addition.
+
+(5) Census cross-check: the bad 4-set system was rebuilt by three independent code paths (fraction circumcenter enumeration; all-C(100,4) integer determinant; support-membership closure) with exact agreement: 154 lines + 12,170 circles, 54,441 bad 4-sets, matching the published census catalog.
+
+MILP outcome: undecided at the 2400s time limit. HiGHS incumbent = 19 (a safe 19-set distinct from the published witness, independently verified safe by both the kit geometry model and the direct determinant check: 0/3,876 violated quads); dual bound = 28.0 (a solver running bound on K_10, weaker than the published upper bound 23, so no bound improvement). The large integrality gap (LP 29.14 vs integer optimum <= 23) quantitatively explains why branch-and-bound did not converge.
+
+Scope clarification: SLS and repair-search results are bounded negative evidence only; they do not prove K_10 <= 19. The MILP dual bound at time-limit cutoff is a solver-reported running bound, not an optimality proof. Bounds remain 19 <= K_10 <= 23. Status remains open.
+
+Next steps: symmetry-broken (D4) MILP restart or longer cut-strengthened runs; targeted enumeration of big-circle saturation patterns (the E=1 frontier appears to be governed by the 9 twelve-point and 16 ten-point circles); a SAT encoding with cardinality constraints remains an alternative decision route.
