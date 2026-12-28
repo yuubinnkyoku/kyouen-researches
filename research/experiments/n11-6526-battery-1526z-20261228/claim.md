@@ -81,3 +81,31 @@ claim (1526z): class-6526 battery - u63-band viable_rank 212 =
   this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Takeover2 (1807z lane) - 2026-12-28
+
+- The 1526z lane is dead (last publish on this battery ck7 6d8b3ee4
+  16:22:39Z, ~2h10m silent at the 18:32Z pre-stake re-check vs the
+  120 min bar; no 6526 publish since; runner r1 died with its
+  sandbox, in-flight 202376 + 204270 partials lost unpublished,
+  resume-safe cold). Kit rebuilt from main: 63/63 files
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins sha256-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-6526
+  a3d8445f). Fixed audit 8/8 PASS 0 FAIL on the bridged state
+  (root-level copy invocation, script copied to kit root, run,
+  removed; script unmodified; audit-takeover2-1807z.log).
+- k18cal TAKEOVER2 bracket PASS 18:29:31Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; wall 14-15s solo; raw evidence rows
+  appended to raw-k18cal-gate.txt / raw-k18cal-third.txt).
+- Runner r2 relaunch after this stake (parallel_slice_6526.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; 202376 +
+  204270 cold re-measured first). This host runs only this battery
+  at stake - 2 node processes on 2 cores, within the ~4-parallel
+  lane guideline.
+- 6526 measurement ownership moves to the 1807z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
