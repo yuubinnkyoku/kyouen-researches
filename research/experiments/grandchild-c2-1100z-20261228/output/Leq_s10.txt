@@ -1,0 +1,7 @@
+Leq S_MAX=10 H_MAX=10 deltas -5..5
+  L_child == L_X (T-config, A-children): 0
+  L_child == L_X (T-config, B type D):    0
+  L_child == L_X+1 (T-config, B type Z):  0
+  hist A (L_child - L_X): [(-1, 146), (1, 102)]
+  hist BD (L_child - L_X): [(-1, 34), (1, 40)]
+  hist BZ (L_child - L_X -1): [(-1, 48), (1, 7)]

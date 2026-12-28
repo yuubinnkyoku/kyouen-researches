@@ -275,3 +275,52 @@ invocation as disclosed in the takeover5 addendum). Runner r12
 relaunched on 903630 + 954143 cold. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Recovery addendum (1245z claim, 0820z lane, r12 -> r13): the
+~09:21Z sandbox env reset (16th wave) killed runner r12
+mid-flight. In-flight 954139 + 954144 resume-safe cold.
+Critical disclosure: 954144 completed as WIN(1) @15M standard
+clean at 09:20:10Z in the dead sandbox (gate pp1-pp4
+result=1, STOP_FIRST_WIN marker fired, launch loop stopped;
+same-second pre-marker launch 954140 was mid-flight at the
+reset), but the raw evidence files were lost UNPUBLISHED with
+the sandbox - no published evidence of that WIN exists, the
+observation is lane-local and non-evidentiary, and 954144 is
+re-measured cold by runner r13 to re-establish the result
+with published raw files. Kit re-bridged 265/265
+git-blob-exact; engine pins unchanged (jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce / keys-33779
+f094695d); k18cal RECOVERY8 bracket PASS 09:35:10Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed
+audit 48/48 PASS 0 FAIL (kit-root copy invocation as
+disclosed in the takeover5 addendum). Runner r13 (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
+954139 + 954144 cold. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
+
+Closure addendum (1245z claim, 0820z lane, STOP_AT_WIN
+terminal): runner r13 re-measured the r12-death keys cold and
+re-established the lost WIN with published evidence -
+954144 WIN(1) @15M two-impl (gate pp1-pp4 node-exact
+6,326,681 4/4 result=1, third A/B pair-identical 7,493,352
+clean result=1, legal 98; non-dual key), STOP_AT_WIN terminal
+at 09:42:19Z; same-second pre-marker launch 954140 completed
+in-flight (566234/536522 precedent, disclosed) LOSS(2) (gate
+12,116,962, third 14,783,436 pair-identical clean); 954139
+LOSS(2) (gate 12,787,239, third INDET runlimit:cap at 15M
+escalated to A30/B30 @30M pair-identical 15,338,467
+result=2, the 218829/660015/185861 pattern). Terminal
+partial sweep 51/62 = 50 LOSS(2) + 1 WIN(1), 11 unmeasured,
+NOT full-LOSS. Closure pipeline: merge 204 gate / 104 third
+rows; build_verdict 51 rows 0 mismatches (CSV CRLF 4,341B);
+fixed audit 50 PASS + 1 known-limit FAIL (954144 WIN row,
+manually verified two-impl concordant, 34839 98b887a2
+precedent); k18cal END PASS 09:59:04Z (gate 2,794,769
+node-exact x2, third 3,206,199 / ttHits 1,825,665 / ttOv
+66,792). The 954144 WIN child is a class-33779 WIN witness,
+adoption-pending; class verdict adjudication remains the
+chain owner's exclusive right. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.

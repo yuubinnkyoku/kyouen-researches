@@ -1,0 +1,547 @@
+r=0 sig=0 j=1 mn=3: CONST 0
+r=0 sig=0 j=1 mn=4: P
+r=0 sig=0 j=1 mn=5: CONST 1
+r=0 sig=0 j=1 mn=6: CONST 1
+r=0 sig=0 j=1 mn=7: CONST 1
+r=0 sig=0 j=1 mn=8: CONST 1
+r=0 sig=0 j=1 mn=9: CONST 1
+r=0 sig=0 j=1 mn=10: CONST 1
+r=0 sig=0 j=1 mn=11: CONST 1
+r=0 sig=0 j=1 mn=12: CONST 1
+r=0 sig=0 j=1 mn=14: CONST 1
+r=0 sig=0 j=1 mn=16: CONST 1
+r=0 sig=0 j=1 mn=18: CONST 1
+r=0 sig=0 j=1 mn=20: CONST 1
+r=0 sig=0 j=1 mn=22: CONST 1
+r=0 sig=0 j=1 mn=24: CONST 1
+r=0 sig=0 j=2 mn=3: CONST 0
+r=0 sig=0 j=2 mn=4: CONST 0
+r=0 sig=0 j=2 mn=5: CONST 0
+r=0 sig=0 j=2 mn=6: CONST 0
+r=0 sig=0 j=2 mn=7: CONST 0
+r=0 sig=0 j=2 mn=8: CONST 0
+r=0 sig=0 j=2 mn=9: CONST 0
+r=0 sig=0 j=2 mn=10: CONST 0
+r=0 sig=0 j=2 mn=11: CONST 0
+r=0 sig=0 j=2 mn=12: CONST 0
+r=0 sig=0 j=2 mn=14: CONST 0
+r=0 sig=0 j=2 mn=16: CONST 0
+r=0 sig=0 j=2 mn=18: CONST 0
+r=0 sig=0 j=2 mn=20: CONST 0
+r=0 sig=0 j=2 mn=22: CONST 0
+r=0 sig=0 j=3 mn=3: MIXED 3,3:C0 5,3:P 7,3:P 4,3,3:P 9,3:P 6,3,3:P 5,4,3:P 3,3,3,3:P 11,3:P 8,3,3:P 7,4,3:P 6,5,3:P 5,3,3,3:P 4,4,3,3:P 13,3:P 10,3,3:P 9,4,3:P 8,5,3:P 7,6,3:P 7,3,3,3:P 6,4,3,3:P 5,5,3,3:P 5,4,4,3:P 4,3,3,3,3:P 15,3:P 12,3,3:P 11,4,3:P 10,5,3:P 9,6,3:P 9,3,3,3:P 8,7,3:P 8,4,3,3:P 7,5,3,3:P 7,4,4,3:P 6,6,3,3:P 6,5,4,3:P 6,3,3,3,3:P 5,5,5,3:P 5,4,3,3,3:P 4,4,4,3,3:P 3,3,3,3,3,3:P 17,3:P 14,3,3:P 13,4,3:P 12,5,3:P 11,6,3:P 11,3,3,3:P 10,7,3:P 10,4,3,3:P 9,8,3:P 9,5,3,3:P 9,4,4,3:P 8,6,3,3:P 8,5,4,3:P 8,3,3,3,3:P 7,7,3,3:P 7,6,4,3:P 7,5,5,3:P 7,4,3,3,3:P 6,6,5,3:P 6,5,3,3,3:P 6,4,4,3,3:P 5,5,4,3,3:P 5,4,4,4,3:P 5,3,3,3,3,3:P 4,4,3,3,3,3:P
+r=0 sig=0 j=3 mn=4: P
+r=0 sig=0 j=3 mn=5: P
+r=0 sig=0 j=3 mn=6: P
+r=0 sig=0 j=3 mn=7: P
+r=0 sig=0 j=3 mn=8: P
+r=0 sig=0 j=3 mn=9: P
+r=0 sig=0 j=3 mn=10: P
+r=0 sig=0 j=3 mn=12: P
+r=0 sig=0 j=3 mn=14: P
+r=0 sig=0 j=3 mn=16: P
+r=0 sig=0 j=3 mn=18: P
+r=0 sig=0 j=3 mn=20: P
+r=0 sig=0 j=4 mn=3: MIXED 3,3:C0 5,3:P 7,3:P 4,3,3:P 9,3:P 6,3,3:P 5,4,3:P 3,3,3,3:P 11,3:P 8,3,3:P 7,4,3:P 6,5,3:P 5,3,3,3:P 4,4,3,3:P 13,3:P 10,3,3:P 9,4,3:P 8,5,3:P 7,6,3:P 7,3,3,3:P 6,4,3,3:P 5,5,3,3:P 5,4,4,3:P 4,3,3,3,3:P 15,3:P 12,3,3:P 11,4,3:P 10,5,3:P 9,6,3:P 9,3,3,3:P 8,7,3:P 8,4,3,3:P 7,5,3,3:P 7,4,4,3:P 6,6,3,3:P 6,5,4,3:P 6,3,3,3,3:P 5,5,5,3:P 5,4,3,3,3:P 4,4,4,3,3:P 3,3,3,3,3,3:P
+r=0 sig=0 j=4 mn=4: MIXED 4:C0 4,4:P 6,4:P 8,4:P 4,4,4:P 10,4:P 6,4,4:P 5,5,4:P 12,4:P 8,4,4:P 7,5,4:P 6,6,4:P 4,4,4,4:P 14,4:P 10,4,4:P 9,5,4:P 8,6,4:P 7,7,4:P 6,4,4,4:P 5,5,4,4:P
+r=0 sig=0 j=4 mn=5: P
+r=0 sig=0 j=4 mn=6: P
+r=0 sig=0 j=4 mn=7: P
+r=0 sig=0 j=4 mn=8: P
+r=0 sig=0 j=4 mn=9: P
+r=0 sig=0 j=4 mn=10: P
+r=0 sig=0 j=4 mn=12: P
+r=0 sig=0 j=4 mn=14: P
+r=0 sig=0 j=4 mn=16: P
+r=0 sig=0 j=4 mn=18: P
+r=0 sig=0 j=5 mn=3: MIXED 3,3:C0 5,3:P 7,3:P 4,3,3:P 9,3:P 6,3,3:P 5,4,3:P 3,3,3,3:P 11,3:P 8,3,3:P 7,4,3:P 6,5,3:P 5,3,3,3:P 4,4,3,3:P 13,3:P 10,3,3:P 9,4,3:P 8,5,3:P 7,6,3:P 7,3,3,3:P 6,4,3,3:P 5,5,3,3:P 5,4,4,3:P 4,3,3,3,3:P
+r=0 sig=0 j=5 mn=4: MIXED 4:C0 4,4:P 6,4:P 8,4:P 4,4,4:P 10,4:P 6,4,4:P 5,5,4:P 12,4:P 8,4,4:P 7,5,4:P 6,6,4:P 4,4,4,4:P
+r=0 sig=0 j=5 mn=5: P
+r=0 sig=0 j=5 mn=6: P
+r=0 sig=0 j=5 mn=7: P
+r=0 sig=0 j=5 mn=8: P
+r=0 sig=0 j=5 mn=10: P
+r=0 sig=0 j=5 mn=12: P
+r=0 sig=0 j=5 mn=14: P
+r=0 sig=0 j=5 mn=16: P
+r=0 sig=0 j=6 mn=3: MIXED 3,3:C0 5,3:P 7,3:P 4,3,3:P 9,3:P 6,3,3:P 5,4,3:P 3,3,3,3:P 11,3:P 8,3,3:P 7,4,3:P 6,5,3:P 5,3,3,3:P 4,4,3,3:P
+r=0 sig=0 j=6 mn=4: MIXED 4:C0 4,4:P 6,4:P 8,4:P 4,4,4:P 10,4:P 6,4,4:P 5,5,4:P
+r=0 sig=0 j=6 mn=5: P
+r=0 sig=0 j=6 mn=6: P
+r=0 sig=0 j=6 mn=7: P
+r=0 sig=0 j=6 mn=8: P
+r=0 sig=0 j=6 mn=10: P
+r=0 sig=0 j=6 mn=12: P
+r=0 sig=0 j=6 mn=14: P
+r=0 sig=0 j=7 mn=3: MIXED 3,3:C0 5,3:P 7,3:P 4,3,3:P 9,3:P 6,3,3:P 5,4,3:P 3,3,3,3:P
+r=0 sig=0 j=7 mn=4: MIXED 4:C0 4,4:P 6,4:P 8,4:P 4,4,4:P
+r=0 sig=0 j=7 mn=5: P
+r=0 sig=0 j=7 mn=6: P
+r=0 sig=0 j=7 mn=8: P
+r=0 sig=0 j=7 mn=10: P
+r=0 sig=0 j=7 mn=12: P
+r=0 sig=0 j=8 mn=3: MIXED 3,3:C0 5,3:P 7,3:P 4,3,3:P
+r=0 sig=0 j=8 mn=4: MIXED 4:C0 4,4:P 6,4:P
+r=0 sig=0 j=8 mn=5: P
+r=0 sig=0 j=8 mn=6: P
+r=0 sig=0 j=8 mn=8: P
+r=0 sig=0 j=8 mn=10: P
+r=0 sig=0 j=9 mn=3: MIXED 3,3:C0 5,3:P
+r=0 sig=0 j=9 mn=4: MIXED 4:C0 4,4:P
+r=0 sig=0 j=9 mn=6: P
+r=0 sig=0 j=9 mn=8: P
+r=0 sig=0 j=10 mn=3: CONST 0
+r=0 sig=0 j=10 mn=4: CONST 0
+r=0 sig=0 j=10 mn=6: P
+r=0 sig=0 j=11 mn=4: CONST 0
+r=0 sig=1 j=1 mn=3: MIXED 6,3:P? 3,3,3:P? 8,3:C0 5,3,3:C0 4,4,3:C0 10,3:C0 7,3,3:C0 6,4,3:C0 5,5,3:C0 4,3,3,3:C0 12,3:C0 9,3,3:C0 8,4,3:C0 7,5,3:C0 6,6,3:C0 6,3,3,3:C0 5,4,3,3:C0 4,4,4,3:C0 3,3,3,3,3:C0 14,3:C0 11,3,3:C0 10,4,3:C0 9,5,3:C0 8,6,3:C0 8,3,3,3:C0 7,7,3:C0 7,4,3,3:C0 6,5,3,3:C0 6,4,4,3:C0 5,5,4,3:C0 5,3,3,3,3:C0 4,4,3,3,3:C0 16,3:C0 13,3,3:C0 12,4,3:C0 11,5,3:C0 10,6,3:C0 10,3,3,3:C0 9,7,3:C0 9,4,3,3:C0 8,8,3:C0 8,5,3,3:C0 8,4,4,3:C0 7,6,3,3:C0 7,5,4,3:C0 7,3,3,3,3:C0 6,6,4,3:C0 6,5,5,3:C0 6,4,3,3,3:C0 5,5,3,3,3:C0 5,4,4,3,3:C0 4,4,4,4,3:C0 4,3,3,3,3,3:C0 18,3:C0 15,3,3:C0 14,4,3:C0 13,5,3:C0 12,6,3:C0 12,3,3,3:C0 11,7,3:C0 11,4,3,3:C0 10,8,3:C0 10,5,3,3:C0 10,4,4,3:C0 9,9,3:C0 9,6,3,3:C0 9,5,4,3:C0 9,3,3,3,3:C0 8,7,3,3:C0 8,6,4,3:C0 8,5,5,3:C0 8,4,3,3,3:C0 7,7,4,3:C0 7,6,5,3:C0 7,5,3,3,3:C0 7,4,4,3,3:C0 6,6,6,3:C0 6,6,3,3,3:C0 6,5,4,3,3:C0 6,4,4,4,3:C0 6,3,3,3,3,3:C0 5,5,5,3,3:C0 5,5,4,4,3:C0 5,4,3,3,3,3:C0 4,4,4,3,3,3:C0 3,3,3,3,3,3,3:C0 20,3:C0 17,3,3:C0 16,4,3:C0 15,5,3:C0 14,6,3:C0 14,3,3,3:C0 13,7,3:C0 13,4,3,3:C0 12,8,3:C0 12,5,3,3:C0 12,4,4,3:C0 11,9,3:C0 11,6,3,3:C0 11,5,4,3:C0 11,3,3,3,3:C0 10,10,3:C0 10,7,3,3:C0 10,6,4,3:C0 10,5,5,3:C0 10,4,3,3,3:C0 9,8,3,3:C0 9,7,4,3:C0 9,6,5,3:C0 9,5,3,3,3:C0 9,4,4,3,3:C0 8,8,4,3:C0 8,7,5,3:C0 8,6,6,3:C0 8,6,3,3,3:C0 8,5,4,3,3:C0 8,4,4,4,3:C0 8,3,3,3,3,3:C0 7,7,6,3:C0 7,7,3,3,3:C0 7,6,4,3,3:C0 7,5,5,3,3:C0 7,5,4,4,3:C0 7,4,3,3,3,3:C0 6,6,5,3,3:C0 6,6,4,4,3:C0 6,5,5,4,3:C0 6,5,3,3,3,3:C0 6,4,4,3,3,3:C0 5,5,5,5,3:C0 5,5,4,3,3,3:C0 5,4,4,4,3,3:C0 5,3,3,3,3,3,3:C0 4,4,4,4,4,3:C0 4,4,3,3,3,3,3:C0 22,3:C0 19,3,3:C0 18,4,3:C0 17,5,3:C0 16,6,3:C0 16,3,3,3:C0 15,7,3:C0 15,4,3,3:C0 14,8,3:C0 14,5,3,3:C0 14,4,4,3:C0 13,9,3:C0 13,6,3,3:C0 13,5,4,3:C0 13,3,3,3,3:C0 12,10,3:C0 12,7,3,3:C0 12,6,4,3:C0 12,5,5,3:C0 12,4,3,3,3:C0 11,11,3:C0 11,8,3,3:C0 11,7,4,3:C0 11,6,5,3:C0 11,5,3,3,3:C0 11,4,4,3,3:C0 10,9,3,3:C0 10,8,4,3:C0 10,7,5,3:C0 10,6,6,3:C0 10,6,3,3,3:C0 10,5,4,3,3:C0 10,4,4,4,3:C0 10,3,3,3,3,3:C0 9,9,4,3:C0 9,8,5,3:C0 9,7,6,3:C0 9,7,3,3,3:C0 9,6,4,3,3:C0 9,5,5,3,3:C0 9,5,4,4,3:C0 9,4,3,3,3,3:C0 8,8,6,3:C0 8,8,3,3,3:C0 8,7,7,3:C0 8,7,4,3,3:C0 8,6,5,3,3:C0 8,6,4,4,3:C0 8,5,5,4,3:C0 8,5,3,3,3,3:C0 8,4,4,3,3,3:C0 7,7,5,3,3:C0 7,7,4,4,3:C0 7,6,6,3,3:C0 7,6,5,4,3:C0 7,6,3,3,3,3:C0 7,5,5,5,3:C0 7,5,4,3,3,3:C0 7,4,4,4,3,3:C0 7,3,3,3,3,3,3:C0 6,6,6,4,3:C0 6,6,5,5,3:C0 6,6,4,3,3,3:C0 6,5,5,3,3,3:C0 6,5,4,4,3,3:C0 6,4,4,4,4,3:C0 6,4,3,3,3,3,3:C0 5,5,5,4,3,3:C0 5,5,4,4,4,3:C0 5,5,3,3,3,3,3:C0 5,4,4,3,3,3,3:C0 4,4,4,4,3,3,3:C0 4,3,3,3,3,3,3,3:C0
+r=0 sig=1 j=1 mn=4: MIXED 5,4:C1 7,4:P 9,4:P 5,4,4:P 11,4:P 7,4,4:P 6,5,4:P 13,4:P 9,4,4:P 8,5,4:P 7,6,4:P 5,4,4,4:P 15,4:P 11,4,4:P 10,5,4:P 9,6,4:P 8,7,4:P 7,4,4,4:P 6,5,4,4:P 5,5,5,4:P 17,4:P 13,4,4:P 12,5,4:P 11,6,4:P 10,7,4:P 9,8,4:P 9,4,4,4:P 8,5,4,4:P 7,6,4,4:P 7,5,5,4:P 6,6,5,4:P 5,4,4,4,4:P 19,4:P 15,4,4:P 14,5,4:P 13,6,4:P 12,7,4:P 11,8,4:P 11,4,4,4:P 10,9,4:P 10,5,4,4:P 9,6,4,4:P 9,5,5,4:P 8,7,4,4:P 8,6,5,4:P 7,7,5,4:P 7,6,6,4:P 7,4,4,4,4:P 6,5,4,4,4:P 5,5,5,4,4:P 21,4:P 17,4,4:P 16,5,4:P 15,6,4:P 14,7,4:P 13,8,4:P 13,4,4,4:P 12,9,4:P 12,5,4,4:P 11,10,4:P 11,6,4,4:P 11,5,5,4:P 10,7,4,4:P 10,6,5,4:P 9,8,4,4:P 9,7,5,4:P 9,6,6,4:P 9,4,4,4,4:P 8,8,5,4:P 8,7,6,4:P 8,5,4,4,4:P 7,7,7,4:P 7,6,4,4,4:P 7,5,5,4,4:P 6,6,5,4,4:P 6,5,5,5,4:P 5,4,4,4,4,4:P
+r=0 sig=1 j=1 mn=5: CONST 1
+r=0 sig=1 j=1 mn=6: CONST 1
+r=0 sig=1 j=1 mn=7: CONST 1
+r=0 sig=1 j=1 mn=8: CONST 1
+r=0 sig=1 j=1 mn=9: CONST 1
+r=0 sig=1 j=1 mn=10: CONST 1
+r=0 sig=1 j=1 mn=11: CONST 1
+r=0 sig=1 j=1 mn=12: CONST 1
+r=0 sig=1 j=1 mn=13: CONST 1
+r=0 sig=1 j=1 mn=15: CONST 1
+r=0 sig=1 j=1 mn=17: CONST 1
+r=0 sig=1 j=1 mn=19: CONST 1
+r=0 sig=1 j=1 mn=21: CONST 1
+r=0 sig=1 j=1 mn=23: CONST 1
+r=0 sig=1 j=1 mn=25: CONST 1
+r=0 sig=1 j=2 mn=3: MIXED 4,3:P? 6,3:C0 3,3,3:C0 8,3:C0 5,3,3:C0 4,4,3:C0 10,3:C0 7,3,3:C0 6,4,3:C0 5,5,3:C0 4,3,3,3:C0 12,3:C0 9,3,3:C0 8,4,3:C0 7,5,3:C0 6,6,3:C0 6,3,3,3:C0 5,4,3,3:C0 4,4,4,3:C0 3,3,3,3,3:C0 14,3:C0 11,3,3:C0 10,4,3:C0 9,5,3:C0 8,6,3:C0 8,3,3,3:C0 7,7,3:C0 7,4,3,3:C0 6,5,3,3:C0 6,4,4,3:C0 5,5,4,3:C0 5,3,3,3,3:C0 4,4,3,3,3:C0 16,3:C0 13,3,3:C0 12,4,3:C0 11,5,3:C0 10,6,3:C0 10,3,3,3:C0 9,7,3:C0 9,4,3,3:C0 8,8,3:C0 8,5,3,3:C0 8,4,4,3:C0 7,6,3,3:C0 7,5,4,3:C0 7,3,3,3,3:C0 6,6,4,3:C0 6,5,5,3:C0 6,4,3,3,3:C0 5,5,3,3,3:C0 5,4,4,3,3:C0 4,4,4,4,3:C0 4,3,3,3,3,3:C0 18,3:C0 15,3,3:C0 14,4,3:C0 13,5,3:C0 12,6,3:C0 12,3,3,3:C0 11,7,3:C0 11,4,3,3:C0 10,8,3:C0 10,5,3,3:C0 10,4,4,3:C0 9,9,3:C0 9,6,3,3:C0 9,5,4,3:C0 9,3,3,3,3:C0 8,7,3,3:C0 8,6,4,3:C0 8,5,5,3:C0 8,4,3,3,3:C0 7,7,4,3:C0 7,6,5,3:C0 7,5,3,3,3:C0 7,4,4,3,3:C0 6,6,6,3:C0 6,6,3,3,3:C0 6,5,4,3,3:C0 6,4,4,4,3:C0 6,3,3,3,3,3:C0 5,5,5,3,3:C0 5,5,4,4,3:C0 5,4,3,3,3,3:C0 4,4,4,3,3,3:C0 3,3,3,3,3,3,3:C0 20,3:C0 17,3,3:C0 16,4,3:C0 15,5,3:C0 14,6,3:C0 14,3,3,3:C0 13,7,3:C0 13,4,3,3:C0 12,8,3:C0 12,5,3,3:C0 12,4,4,3:C0 11,9,3:C0 11,6,3,3:C0 11,5,4,3:C0 11,3,3,3,3:C0 10,10,3:C0 10,7,3,3:C0 10,6,4,3:C0 10,5,5,3:C0 10,4,3,3,3:C0 9,8,3,3:C0 9,7,4,3:C0 9,6,5,3:C0 9,5,3,3,3:C0 9,4,4,3,3:C0 8,8,4,3:C0 8,7,5,3:C0 8,6,6,3:C0 8,6,3,3,3:C0 8,5,4,3,3:C0 8,4,4,4,3:C0 8,3,3,3,3,3:C0 7,7,6,3:C0 7,7,3,3,3:C0 7,6,4,3,3:C0 7,5,5,3,3:C0 7,5,4,4,3:C0 7,4,3,3,3,3:C0 6,6,5,3,3:C0 6,6,4,4,3:C0 6,5,5,4,3:C0 6,5,3,3,3,3:C0 6,4,4,3,3,3:C0 5,5,5,5,3:C0 5,5,4,3,3,3:C0 5,4,4,4,3,3:C0 5,3,3,3,3,3,3:C0 4,4,4,4,4,3:C0 4,4,3,3,3,3,3:C0
+r=0 sig=1 j=2 mn=4: CONST 0
+r=0 sig=1 j=2 mn=5: CONST 0
+r=0 sig=1 j=2 mn=6: CONST 0
+r=0 sig=1 j=2 mn=7: MIXED 7:P? 8,7:C0 10,7:C0 12,7:C0 14,7:C0 7,7,7:C0 16,7:C0 9,7,7:C0 8,8,7:C0
+r=0 sig=1 j=2 mn=8: CONST 0
+r=0 sig=1 j=2 mn=9: CONST 0
+r=0 sig=1 j=2 mn=10: CONST 0
+r=0 sig=1 j=2 mn=11: CONST 0
+r=0 sig=1 j=2 mn=13: CONST 0
+r=0 sig=1 j=2 mn=15: CONST 0
+r=0 sig=1 j=2 mn=17: CONST 0
+r=0 sig=1 j=2 mn=19: CONST 0
+r=0 sig=1 j=2 mn=21: CONST 0
+r=0 sig=1 j=2 mn=23: CONST 0
+r=0 sig=1 j=3 mn=3: P
+r=0 sig=1 j=3 mn=4: P
+r=0 sig=1 j=3 mn=5: P
+r=0 sig=1 j=3 mn=6: P
+r=0 sig=1 j=3 mn=7: P
+r=0 sig=1 j=3 mn=8: P
+r=0 sig=1 j=3 mn=9: P
+r=0 sig=1 j=3 mn=10: P
+r=0 sig=1 j=3 mn=11: P
+r=0 sig=1 j=3 mn=13: P
+r=0 sig=1 j=3 mn=15: P
+r=0 sig=1 j=3 mn=17: P
+r=0 sig=1 j=3 mn=19: P
+r=0 sig=1 j=3 mn=21: P
+r=0 sig=1 j=4 mn=3: P
+r=0 sig=1 j=4 mn=4: P
+r=0 sig=1 j=4 mn=5: P
+r=0 sig=1 j=4 mn=6: P
+r=0 sig=1 j=4 mn=7: P
+r=0 sig=1 j=4 mn=8: P
+r=0 sig=1 j=4 mn=9: P
+r=0 sig=1 j=4 mn=11: P
+r=0 sig=1 j=4 mn=13: P
+r=0 sig=1 j=4 mn=15: P
+r=0 sig=1 j=4 mn=17: P
+r=0 sig=1 j=4 mn=19: P
+r=0 sig=1 j=5 mn=3: P
+r=0 sig=1 j=5 mn=4: P
+r=0 sig=1 j=5 mn=5: P
+r=0 sig=1 j=5 mn=6: P
+r=0 sig=1 j=5 mn=7: P
+r=0 sig=1 j=5 mn=8: P
+r=0 sig=1 j=5 mn=9: P
+r=0 sig=1 j=5 mn=11: P
+r=0 sig=1 j=5 mn=13: P
+r=0 sig=1 j=5 mn=15: P
+r=0 sig=1 j=5 mn=17: P
+r=0 sig=1 j=6 mn=3: P
+r=0 sig=1 j=6 mn=4: P
+r=0 sig=1 j=6 mn=5: P
+r=0 sig=1 j=6 mn=6: P
+r=0 sig=1 j=6 mn=7: P
+r=0 sig=1 j=6 mn=9: P
+r=0 sig=1 j=6 mn=11: P
+r=0 sig=1 j=6 mn=13: P
+r=0 sig=1 j=6 mn=15: P
+r=0 sig=1 j=7 mn=3: P
+r=0 sig=1 j=7 mn=4: P
+r=0 sig=1 j=7 mn=5: P
+r=0 sig=1 j=7 mn=6: P
+r=0 sig=1 j=7 mn=7: P
+r=0 sig=1 j=7 mn=9: P
+r=0 sig=1 j=7 mn=11: P
+r=0 sig=1 j=7 mn=13: P
+r=0 sig=1 j=8 mn=3: P
+r=0 sig=1 j=8 mn=4: P
+r=0 sig=1 j=8 mn=5: P
+r=0 sig=1 j=8 mn=7: P
+r=0 sig=1 j=8 mn=9: P
+r=0 sig=1 j=8 mn=11: P
+r=0 sig=1 j=9 mn=3: P
+r=0 sig=1 j=9 mn=4: P
+r=0 sig=1 j=9 mn=5: P
+r=0 sig=1 j=9 mn=7: P
+r=0 sig=1 j=9 mn=9: P
+r=0 sig=1 j=10 mn=3: P
+r=0 sig=1 j=10 mn=5: P
+r=0 sig=1 j=10 mn=7: P
+r=0 sig=1 j=11 mn=3: P
+r=0 sig=1 j=11 mn=5: P
+r=0 sig=1 j=12 mn=3: P
+r=1 sig=0 j=1 mn=3: P
+r=1 sig=0 j=1 mn=4: MIXED 4,4:P? 6,4:C0 8,4:C0 4,4,4:C0 10,4:C0 6,4,4:C0 5,5,4:C0 12,4:C0 8,4,4:C0 7,5,4:C0 6,6,4:C0 4,4,4,4:C0 14,4:C0 10,4,4:C0 9,5,4:C0 8,6,4:C0 7,7,4:C0 6,4,4,4:C0 5,5,4,4:C0 16,4:C0 12,4,4:C0 11,5,4:C0 10,6,4:C0 9,7,4:C0 8,8,4:C0 8,4,4,4:C0 7,5,4,4:C0 6,6,4,4:C0 6,5,5,4:C0 4,4,4,4,4:C0 18,4:C0 14,4,4:C0 13,5,4:C0 12,6,4:C0 11,7,4:C0 10,8,4:C0 10,4,4,4:C0 9,9,4:C0 9,5,4,4:C0 8,6,4,4:C0 8,5,5,4:C0 7,7,4,4:C0 7,6,5,4:C0 6,6,6,4:C0 6,4,4,4,4:C0 5,5,4,4,4:C0 20,4:C0 16,4,4:C0 15,5,4:C0 14,6,4:C0 13,7,4:C0 12,8,4:C0 12,4,4,4:C0 11,9,4:C0 11,5,4,4:C0 10,10,4:C0 10,6,4,4:C0 10,5,5,4:C0 9,7,4,4:C0 9,6,5,4:C0 8,8,4,4:C0 8,7,5,4:C0 8,6,6,4:C0 8,4,4,4,4:C0 7,7,6,4:C0 7,5,4,4,4:C0 6,6,4,4,4:C0 6,5,5,4,4:C0 5,5,5,5,4:C0 4,4,4,4,4,4:C0
+r=1 sig=0 j=1 mn=5: CONST 0
+r=1 sig=0 j=1 mn=6: CONST 0
+r=1 sig=0 j=1 mn=7: CONST 0
+r=1 sig=0 j=1 mn=8: MIXED 8:P? 8,8:C0 10,8:C0 12,8:C0 14,8:C0 16,8:C0 8,8,8:C0
+r=1 sig=0 j=1 mn=9: CONST 0
+r=1 sig=0 j=1 mn=10: CONST 0
+r=1 sig=0 j=1 mn=11: CONST 0
+r=1 sig=0 j=1 mn=12: CONST 0
+r=1 sig=0 j=1 mn=14: CONST 0
+r=1 sig=0 j=1 mn=16: CONST 0
+r=1 sig=0 j=1 mn=18: CONST 0
+r=1 sig=0 j=1 mn=20: CONST 0
+r=1 sig=0 j=1 mn=22: CONST 0
+r=1 sig=0 j=1 mn=24: CONST 0
+r=1 sig=0 j=2 mn=3: CONST 1
+r=1 sig=0 j=2 mn=4: CONST 1
+r=1 sig=0 j=2 mn=5: CONST 1
+r=1 sig=0 j=2 mn=6: CONST 1
+r=1 sig=0 j=2 mn=7: CONST 1
+r=1 sig=0 j=2 mn=8: CONST 1
+r=1 sig=0 j=2 mn=9: CONST 1
+r=1 sig=0 j=2 mn=10: CONST 1
+r=1 sig=0 j=2 mn=11: CONST 1
+r=1 sig=0 j=2 mn=12: CONST 1
+r=1 sig=0 j=2 mn=14: CONST 1
+r=1 sig=0 j=2 mn=16: CONST 1
+r=1 sig=0 j=2 mn=18: CONST 1
+r=1 sig=0 j=2 mn=20: CONST 1
+r=1 sig=0 j=2 mn=22: CONST 1
+r=1 sig=0 j=3 mn=3: CONST 1
+r=1 sig=0 j=3 mn=4: CONST 1
+r=1 sig=0 j=3 mn=5: CONST 1
+r=1 sig=0 j=3 mn=6: CONST 1
+r=1 sig=0 j=3 mn=7: CONST 1
+r=1 sig=0 j=3 mn=8: CONST 1
+r=1 sig=0 j=3 mn=9: CONST 1
+r=1 sig=0 j=3 mn=10: CONST 1
+r=1 sig=0 j=3 mn=12: CONST 1
+r=1 sig=0 j=3 mn=14: CONST 1
+r=1 sig=0 j=3 mn=16: CONST 1
+r=1 sig=0 j=3 mn=18: CONST 1
+r=1 sig=0 j=3 mn=20: CONST 1
+r=1 sig=0 j=4 mn=3: CONST 1
+r=1 sig=0 j=4 mn=4: CONST 1
+r=1 sig=0 j=4 mn=5: CONST 1
+r=1 sig=0 j=4 mn=6: CONST 1
+r=1 sig=0 j=4 mn=7: CONST 1
+r=1 sig=0 j=4 mn=8: CONST 1
+r=1 sig=0 j=4 mn=9: CONST 1
+r=1 sig=0 j=4 mn=10: CONST 1
+r=1 sig=0 j=4 mn=12: CONST 1
+r=1 sig=0 j=4 mn=14: CONST 1
+r=1 sig=0 j=4 mn=16: CONST 1
+r=1 sig=0 j=4 mn=18: CONST 1
+r=1 sig=0 j=5 mn=3: CONST 1
+r=1 sig=0 j=5 mn=4: CONST 1
+r=1 sig=0 j=5 mn=5: CONST 1
+r=1 sig=0 j=5 mn=6: CONST 1
+r=1 sig=0 j=5 mn=7: CONST 1
+r=1 sig=0 j=5 mn=8: CONST 1
+r=1 sig=0 j=5 mn=10: CONST 1
+r=1 sig=0 j=5 mn=12: CONST 1
+r=1 sig=0 j=5 mn=14: CONST 1
+r=1 sig=0 j=5 mn=16: CONST 1
+r=1 sig=0 j=6 mn=3: CONST 1
+r=1 sig=0 j=6 mn=4: CONST 1
+r=1 sig=0 j=6 mn=5: CONST 1
+r=1 sig=0 j=6 mn=6: CONST 1
+r=1 sig=0 j=6 mn=7: CONST 1
+r=1 sig=0 j=6 mn=8: CONST 1
+r=1 sig=0 j=6 mn=10: CONST 1
+r=1 sig=0 j=6 mn=12: CONST 1
+r=1 sig=0 j=6 mn=14: CONST 1
+r=1 sig=0 j=7 mn=3: CONST 1
+r=1 sig=0 j=7 mn=4: CONST 1
+r=1 sig=0 j=7 mn=5: CONST 1
+r=1 sig=0 j=7 mn=6: CONST 1
+r=1 sig=0 j=7 mn=8: CONST 1
+r=1 sig=0 j=7 mn=10: CONST 1
+r=1 sig=0 j=7 mn=12: CONST 1
+r=1 sig=0 j=8 mn=3: CONST 1
+r=1 sig=0 j=8 mn=4: CONST 1
+r=1 sig=0 j=8 mn=5: CONST 1
+r=1 sig=0 j=8 mn=6: CONST 1
+r=1 sig=0 j=8 mn=8: CONST 1
+r=1 sig=0 j=8 mn=10: CONST 1
+r=1 sig=0 j=9 mn=3: CONST 1
+r=1 sig=0 j=9 mn=4: CONST 1
+r=1 sig=0 j=9 mn=6: CONST 1
+r=1 sig=0 j=9 mn=8: CONST 1
+r=1 sig=0 j=10 mn=3: CONST 1
+r=1 sig=0 j=10 mn=4: CONST 1
+r=1 sig=0 j=10 mn=6: CONST 1
+r=1 sig=0 j=11 mn=4: CONST 1
+r=1 sig=1 j=1 mn=3: P
+r=1 sig=1 j=1 mn=4: CONST 0
+r=1 sig=1 j=1 mn=5: CONST 0
+r=1 sig=1 j=1 mn=6: CONST 0
+r=1 sig=1 j=1 mn=7: CONST 0
+r=1 sig=1 j=1 mn=8: CONST 0
+r=1 sig=1 j=1 mn=9: CONST 0
+r=1 sig=1 j=1 mn=10: CONST 0
+r=1 sig=1 j=1 mn=11: CONST 0
+r=1 sig=1 j=1 mn=13: CONST 0
+r=1 sig=1 j=1 mn=15: CONST 0
+r=1 sig=1 j=1 mn=17: CONST 0
+r=1 sig=1 j=1 mn=19: CONST 0
+r=1 sig=1 j=1 mn=21: CONST 0
+r=1 sig=1 j=1 mn=23: CONST 0
+r=1 sig=1 j=2 mn=3: MIXED 4,3:P 6,3:C1 3,3,3:P 8,3:C1 5,3,3:C1 4,4,3:C1 10,3:C1 7,3,3:C1 6,4,3:C1 5,5,3:C1 4,3,3,3:C1 12,3:C1 9,3,3:C1 8,4,3:C1 7,5,3:C1 6,6,3:C1 6,3,3,3:C1 5,4,3,3:C1 4,4,4,3:C1 3,3,3,3,3:C1 14,3:C1 11,3,3:C1 10,4,3:C1 9,5,3:C1 8,6,3:C1 8,3,3,3:C1 7,7,3:C1 7,4,3,3:C1 6,5,3,3:C1 6,4,4,3:C1 5,5,4,3:C1 5,3,3,3,3:C1 4,4,3,3,3:C1 16,3:C1 13,3,3:C1 12,4,3:C1 11,5,3:C1 10,6,3:C1 10,3,3,3:C1 9,7,3:C1 9,4,3,3:C1 8,8,3:C1 8,5,3,3:C1 8,4,4,3:C1 7,6,3,3:C1 7,5,4,3:C1 7,3,3,3,3:C1 6,6,4,3:C1 6,5,5,3:C1 6,4,3,3,3:C1 5,5,3,3,3:C1 5,4,4,3,3:C1 4,4,4,4,3:C1 4,3,3,3,3,3:C1 18,3:C1 15,3,3:C1 14,4,3:C1 13,5,3:C1 12,6,3:C1 12,3,3,3:C1 11,7,3:C1 11,4,3,3:C1 10,8,3:C1 10,5,3,3:C1 10,4,4,3:C1 9,9,3:C1 9,6,3,3:C1 9,5,4,3:C1 9,3,3,3,3:C1 8,7,3,3:C1 8,6,4,3:C1 8,5,5,3:C1 8,4,3,3,3:C1 7,7,4,3:C1 7,6,5,3:C1 7,5,3,3,3:C1 7,4,4,3,3:C1 6,6,6,3:C1 6,6,3,3,3:C1 6,5,4,3,3:C1 6,4,4,4,3:C1 6,3,3,3,3,3:C1 5,5,5,3,3:C1 5,5,4,4,3:C1 5,4,3,3,3,3:C1 4,4,4,3,3,3:C1 3,3,3,3,3,3,3:C1
+r=1 sig=1 j=2 mn=4: CONST 1
+r=1 sig=1 j=2 mn=5: CONST 1
+r=1 sig=1 j=2 mn=6: CONST 1
+r=1 sig=1 j=2 mn=7: CONST 1
+r=1 sig=1 j=2 mn=8: CONST 1
+r=1 sig=1 j=2 mn=9: CONST 1
+r=1 sig=1 j=2 mn=10: CONST 1
+r=1 sig=1 j=2 mn=11: CONST 1
+r=1 sig=1 j=2 mn=13: CONST 1
+r=1 sig=1 j=2 mn=15: CONST 1
+r=1 sig=1 j=2 mn=17: CONST 1
+r=1 sig=1 j=2 mn=19: CONST 1
+r=1 sig=1 j=2 mn=21: CONST 1
+r=1 sig=1 j=3 mn=3: MIXED 4,3:P 6,3:C1 3,3,3:P 8,3:C1 5,3,3:C1 4,4,3:C1 10,3:C1 7,3,3:C1 6,4,3:C1 5,5,3:C1 4,3,3,3:C1 12,3:C1 9,3,3:C1 8,4,3:C1 7,5,3:C1 6,6,3:C1 6,3,3,3:C1 5,4,3,3:C1 4,4,4,3:C1 3,3,3,3,3:C1 14,3:C1 11,3,3:C1 10,4,3:C1 9,5,3:C1 8,6,3:C1 8,3,3,3:C1 7,7,3:C1 7,4,3,3:C1 6,5,3,3:C1 6,4,4,3:C1 5,5,4,3:C1 5,3,3,3,3:C1 4,4,3,3,3:C1 16,3:C1 13,3,3:C1 12,4,3:C1 11,5,3:C1 10,6,3:C1 10,3,3,3:C1 9,7,3:C1 9,4,3,3:C1 8,8,3:C1 8,5,3,3:C1 8,4,4,3:C1 7,6,3,3:C1 7,5,4,3:C1 7,3,3,3,3:C1 6,6,4,3:C1 6,5,5,3:C1 6,4,3,3,3:C1 5,5,3,3,3:C1 5,4,4,3,3:C1 4,4,4,4,3:C1 4,3,3,3,3,3:C1
+r=1 sig=1 j=3 mn=4: CONST 1
+r=1 sig=1 j=3 mn=5: MIXED 5:P 6,5:C1 8,5:C1 10,5:C1 5,5,5:C1 12,5:C1 7,5,5:C1 6,6,5:C1 14,5:C1 9,5,5:C1 8,6,5:C1 7,7,5:C1
+r=1 sig=1 j=3 mn=6: CONST 1
+r=1 sig=1 j=3 mn=7: CONST 1
+r=1 sig=1 j=3 mn=8: CONST 1
+r=1 sig=1 j=3 mn=9: CONST 1
+r=1 sig=1 j=3 mn=11: CONST 1
+r=1 sig=1 j=3 mn=13: CONST 1
+r=1 sig=1 j=3 mn=15: CONST 1
+r=1 sig=1 j=3 mn=17: CONST 1
+r=1 sig=1 j=3 mn=19: CONST 1
+r=1 sig=1 j=4 mn=3: MIXED 3:C1 4,3:P 6,3:C1 3,3,3:P 8,3:C1 5,3,3:C1 4,4,3:C1 10,3:C1 7,3,3:C1 6,4,3:C1 5,5,3:C1 4,3,3,3:C1 12,3:C1 9,3,3:C1 8,4,3:C1 7,5,3:C1 6,6,3:C1 6,3,3,3:C1 5,4,3,3:C1 4,4,4,3:C1 3,3,3,3,3:C1 14,3:C1 11,3,3:C1 10,4,3:C1 9,5,3:C1 8,6,3:C1 8,3,3,3:C1 7,7,3:C1 7,4,3,3:C1 6,5,3,3:C1 6,4,4,3:C1 5,5,4,3:C1 5,3,3,3,3:C1 4,4,3,3,3:C1
+r=1 sig=1 j=4 mn=4: CONST 1
+r=1 sig=1 j=4 mn=5: MIXED 5:P 6,5:C1 8,5:C1 10,5:C1 5,5,5:C1 12,5:C1 7,5,5:C1 6,6,5:C1
+r=1 sig=1 j=4 mn=6: CONST 1
+r=1 sig=1 j=4 mn=7: CONST 1
+r=1 sig=1 j=4 mn=8: CONST 1
+r=1 sig=1 j=4 mn=9: CONST 1
+r=1 sig=1 j=4 mn=11: CONST 1
+r=1 sig=1 j=4 mn=13: CONST 1
+r=1 sig=1 j=4 mn=15: CONST 1
+r=1 sig=1 j=4 mn=17: CONST 1
+r=1 sig=1 j=5 mn=3: MIXED 3:C1 4,3:P 6,3:C1 3,3,3:P 8,3:C1 5,3,3:C1 4,4,3:C1 10,3:C1 7,3,3:C1 6,4,3:C1 5,5,3:C1 4,3,3,3:C1 12,3:C1 9,3,3:C1 8,4,3:C1 7,5,3:C1 6,6,3:C1 6,3,3,3:C1 5,4,3,3:C1 4,4,4,3:C1 3,3,3,3,3:C1
+r=1 sig=1 j=5 mn=4: CONST 1
+r=1 sig=1 j=5 mn=5: MIXED 5:P 6,5:C1 8,5:C1 10,5:C1 5,5,5:C1
+r=1 sig=1 j=5 mn=6: CONST 1
+r=1 sig=1 j=5 mn=7: CONST 1
+r=1 sig=1 j=5 mn=9: CONST 1
+r=1 sig=1 j=5 mn=11: CONST 1
+r=1 sig=1 j=5 mn=13: CONST 1
+r=1 sig=1 j=5 mn=15: CONST 1
+r=1 sig=1 j=6 mn=3: MIXED 3:C1 4,3:P 6,3:C1 3,3,3:P 8,3:C1 5,3,3:C1 4,4,3:C1 10,3:C1 7,3,3:C1 6,4,3:C1 5,5,3:C1 4,3,3,3:C1
+r=1 sig=1 j=6 mn=4: CONST 1
+r=1 sig=1 j=6 mn=5: MIXED 5:P 6,5:C1 8,5:C1
+r=1 sig=1 j=6 mn=6: CONST 1
+r=1 sig=1 j=6 mn=7: CONST 1
+r=1 sig=1 j=6 mn=9: CONST 1
+r=1 sig=1 j=6 mn=11: CONST 1
+r=1 sig=1 j=6 mn=13: CONST 1
+r=1 sig=1 j=7 mn=3: MIXED 3:C1 4,3:P 6,3:C1 3,3,3:P 8,3:C1 5,3,3:C1 4,4,3:C1
+r=1 sig=1 j=7 mn=4: CONST 1
+r=1 sig=1 j=7 mn=5: MIXED 5:P 6,5:C1
+r=1 sig=1 j=7 mn=7: CONST 1
+r=1 sig=1 j=7 mn=9: CONST 1
+r=1 sig=1 j=7 mn=11: CONST 1
+r=1 sig=1 j=8 mn=3: MIXED 3:C1 4,3:P 6,3:C1 3,3,3:P
+r=1 sig=1 j=8 mn=4: CONST 1
+r=1 sig=1 j=8 mn=5: P
+r=1 sig=1 j=8 mn=7: CONST 1
+r=1 sig=1 j=8 mn=9: CONST 1
+r=1 sig=1 j=9 mn=3: MIXED 3:C1 4,3:P
+r=1 sig=1 j=9 mn=5: P
+r=1 sig=1 j=9 mn=7: CONST 1
+r=1 sig=1 j=10 mn=3: CONST 1
+r=1 sig=1 j=10 mn=5: P
+r=1 sig=1 j=11 mn=3: CONST 1
+r=2 sig=0 j=1 mn=3: CONST 1
+r=2 sig=0 j=1 mn=4: CONST 1
+r=2 sig=0 j=1 mn=5: CONST 1
+r=2 sig=0 j=1 mn=6: CONST 1
+r=2 sig=0 j=1 mn=7: CONST 1
+r=2 sig=0 j=1 mn=8: CONST 1
+r=2 sig=0 j=1 mn=9: CONST 1
+r=2 sig=0 j=1 mn=10: CONST 1
+r=2 sig=0 j=1 mn=11: CONST 1
+r=2 sig=0 j=1 mn=12: CONST 1
+r=2 sig=0 j=1 mn=14: CONST 1
+r=2 sig=0 j=1 mn=16: CONST 1
+r=2 sig=0 j=1 mn=18: CONST 1
+r=2 sig=0 j=1 mn=20: CONST 1
+r=2 sig=0 j=1 mn=22: CONST 1
+r=2 sig=0 j=2 mn=3: P
+r=2 sig=0 j=2 mn=4: P
+r=2 sig=0 j=2 mn=5: P
+r=2 sig=0 j=2 mn=6: P
+r=2 sig=0 j=2 mn=7: P
+r=2 sig=0 j=2 mn=8: P
+r=2 sig=0 j=2 mn=9: P
+r=2 sig=0 j=2 mn=10: P
+r=2 sig=0 j=2 mn=12: P
+r=2 sig=0 j=2 mn=14: P
+r=2 sig=0 j=2 mn=16: P
+r=2 sig=0 j=2 mn=18: P
+r=2 sig=0 j=2 mn=20: P
+r=2 sig=0 j=3 mn=3: P
+r=2 sig=0 j=3 mn=4: P
+r=2 sig=0 j=3 mn=5: P
+r=2 sig=0 j=3 mn=6: P
+r=2 sig=0 j=3 mn=7: P
+r=2 sig=0 j=3 mn=8: P
+r=2 sig=0 j=3 mn=9: P
+r=2 sig=0 j=3 mn=10: P
+r=2 sig=0 j=3 mn=12: P
+r=2 sig=0 j=3 mn=14: P
+r=2 sig=0 j=3 mn=16: P
+r=2 sig=0 j=3 mn=18: P
+r=2 sig=0 j=4 mn=3: P
+r=2 sig=0 j=4 mn=4: P
+r=2 sig=0 j=4 mn=5: P
+r=2 sig=0 j=4 mn=6: P
+r=2 sig=0 j=4 mn=7: P
+r=2 sig=0 j=4 mn=8: P
+r=2 sig=0 j=4 mn=10: P
+r=2 sig=0 j=4 mn=12: P
+r=2 sig=0 j=4 mn=14: P
+r=2 sig=0 j=4 mn=16: P
+r=2 sig=0 j=5 mn=3: P
+r=2 sig=0 j=5 mn=4: P
+r=2 sig=0 j=5 mn=5: P
+r=2 sig=0 j=5 mn=6: P
+r=2 sig=0 j=5 mn=7: P
+r=2 sig=0 j=5 mn=8: P
+r=2 sig=0 j=5 mn=10: P
+r=2 sig=0 j=5 mn=12: P
+r=2 sig=0 j=5 mn=14: P
+r=2 sig=0 j=6 mn=3: P
+r=2 sig=0 j=6 mn=4: P
+r=2 sig=0 j=6 mn=5: P
+r=2 sig=0 j=6 mn=6: P
+r=2 sig=0 j=6 mn=8: P
+r=2 sig=0 j=6 mn=10: P
+r=2 sig=0 j=6 mn=12: P
+r=2 sig=0 j=7 mn=3: P
+r=2 sig=0 j=7 mn=4: P
+r=2 sig=0 j=7 mn=5: P
+r=2 sig=0 j=7 mn=6: P
+r=2 sig=0 j=7 mn=8: P
+r=2 sig=0 j=7 mn=10: P
+r=2 sig=0 j=8 mn=3: P
+r=2 sig=0 j=8 mn=4: P
+r=2 sig=0 j=8 mn=6: P
+r=2 sig=0 j=8 mn=8: P
+r=2 sig=0 j=9 mn=3: P
+r=2 sig=0 j=9 mn=4: P
+r=2 sig=0 j=9 mn=6: P
+r=2 sig=0 j=10 mn=4: P
+r=2 sig=1 j=1 mn=3: CONST 1
+r=2 sig=1 j=1 mn=4: CONST 1
+r=2 sig=1 j=1 mn=5: CONST 1
+r=2 sig=1 j=1 mn=6: CONST 1
+r=2 sig=1 j=1 mn=7: CONST 1
+r=2 sig=1 j=1 mn=8: CONST 1
+r=2 sig=1 j=1 mn=9: CONST 1
+r=2 sig=1 j=1 mn=10: CONST 1
+r=2 sig=1 j=1 mn=11: CONST 1
+r=2 sig=1 j=1 mn=13: CONST 1
+r=2 sig=1 j=1 mn=15: CONST 1
+r=2 sig=1 j=1 mn=17: CONST 1
+r=2 sig=1 j=1 mn=19: CONST 1
+r=2 sig=1 j=1 mn=21: CONST 1
+r=2 sig=1 j=1 mn=23: CONST 1
+r=2 sig=1 j=2 mn=3: P
+r=2 sig=1 j=2 mn=4: P
+r=2 sig=1 j=2 mn=5: P
+r=2 sig=1 j=2 mn=6: P
+r=2 sig=1 j=2 mn=7: P
+r=2 sig=1 j=2 mn=8: P
+r=2 sig=1 j=2 mn=9: P
+r=2 sig=1 j=2 mn=10: P
+r=2 sig=1 j=2 mn=11: P
+r=2 sig=1 j=2 mn=13: P
+r=2 sig=1 j=2 mn=15: P
+r=2 sig=1 j=2 mn=17: P
+r=2 sig=1 j=2 mn=19: P
+r=2 sig=1 j=2 mn=21: P
+r=2 sig=1 j=3 mn=3: MIXED 3:C1 4,3:P 6,3:P 3,3,3:P 8,3:P 5,3,3:P 4,4,3:P 10,3:P 7,3,3:P 6,4,3:P 5,5,3:P 4,3,3,3:P 12,3:P 9,3,3:P 8,4,3:P 7,5,3:P 6,6,3:P 6,3,3,3:P 5,4,3,3:P 4,4,4,3:P 3,3,3,3,3:P 14,3:P 11,3,3:P 10,4,3:P 9,5,3:P 8,6,3:P 8,3,3,3:P 7,7,3:P 7,4,3,3:P 6,5,3,3:P 6,4,4,3:P 5,5,4,3:P 5,3,3,3,3:P 4,4,3,3,3:P 16,3:P 13,3,3:P 12,4,3:P 11,5,3:P 10,6,3:P 10,3,3,3:P 9,7,3:P 9,4,3,3:P 8,8,3:P 8,5,3,3:P 8,4,4,3:P 7,6,3,3:P 7,5,4,3:P 7,3,3,3,3:P 6,6,4,3:P 6,5,5,3:P 6,4,3,3,3:P 5,5,3,3,3:P 5,4,4,3,3:P 4,4,4,4,3:P 4,3,3,3,3,3:P
+r=2 sig=1 j=3 mn=4: P
+r=2 sig=1 j=3 mn=5: P
+r=2 sig=1 j=3 mn=6: P
+r=2 sig=1 j=3 mn=7: P
+r=2 sig=1 j=3 mn=8: P
+r=2 sig=1 j=3 mn=9: P
+r=2 sig=1 j=3 mn=11: P
+r=2 sig=1 j=3 mn=13: P
+r=2 sig=1 j=3 mn=15: P
+r=2 sig=1 j=3 mn=17: P
+r=2 sig=1 j=3 mn=19: P
+r=2 sig=1 j=4 mn=3: MIXED 3:C1 4,3:P 6,3:P 3,3,3:P 8,3:P 5,3,3:P 4,4,3:P 10,3:P 7,3,3:P 6,4,3:P 5,5,3:P 4,3,3,3:P 12,3:P 9,3,3:P 8,4,3:P 7,5,3:P 6,6,3:P 6,3,3,3:P 5,4,3,3:P 4,4,4,3:P 3,3,3,3,3:P 14,3:P 11,3,3:P 10,4,3:P 9,5,3:P 8,6,3:P 8,3,3,3:P 7,7,3:P 7,4,3,3:P 6,5,3,3:P 6,4,4,3:P 5,5,4,3:P 5,3,3,3,3:P 4,4,3,3,3:P
+r=2 sig=1 j=4 mn=4: P
+r=2 sig=1 j=4 mn=5: P
+r=2 sig=1 j=4 mn=6: P
+r=2 sig=1 j=4 mn=7: P
+r=2 sig=1 j=4 mn=8: P
+r=2 sig=1 j=4 mn=9: P
+r=2 sig=1 j=4 mn=11: P
+r=2 sig=1 j=4 mn=13: P
+r=2 sig=1 j=4 mn=15: P
+r=2 sig=1 j=4 mn=17: P
+r=2 sig=1 j=5 mn=3: MIXED 3:C1 4,3:P 6,3:P 3,3,3:P 8,3:P 5,3,3:P 4,4,3:P 10,3:P 7,3,3:P 6,4,3:P 5,5,3:P 4,3,3,3:P 12,3:P 9,3,3:P 8,4,3:P 7,5,3:P 6,6,3:P 6,3,3,3:P 5,4,3,3:P 4,4,4,3:P 3,3,3,3,3:P
+r=2 sig=1 j=5 mn=4: P
+r=2 sig=1 j=5 mn=5: P
+r=2 sig=1 j=5 mn=6: P
+r=2 sig=1 j=5 mn=7: P
+r=2 sig=1 j=5 mn=9: P
+r=2 sig=1 j=5 mn=11: P
+r=2 sig=1 j=5 mn=13: P
+r=2 sig=1 j=5 mn=15: P
+r=2 sig=1 j=6 mn=3: MIXED 3:C1 4,3:P 6,3:P 3,3,3:P 8,3:P 5,3,3:P 4,4,3:P 10,3:P 7,3,3:P 6,4,3:P 5,5,3:P 4,3,3,3:P
+r=2 sig=1 j=6 mn=4: P
+r=2 sig=1 j=6 mn=5: P
+r=2 sig=1 j=6 mn=6: P
+r=2 sig=1 j=6 mn=7: P
+r=2 sig=1 j=6 mn=9: P
+r=2 sig=1 j=6 mn=11: P
+r=2 sig=1 j=6 mn=13: P
+r=2 sig=1 j=7 mn=3: MIXED 3:C1 4,3:P 6,3:P 3,3,3:P 8,3:P 5,3,3:P 4,4,3:P
+r=2 sig=1 j=7 mn=4: P
+r=2 sig=1 j=7 mn=5: P
+r=2 sig=1 j=7 mn=7: P
+r=2 sig=1 j=7 mn=9: P
+r=2 sig=1 j=7 mn=11: P
+r=2 sig=1 j=8 mn=3: MIXED 3:C1 4,3:P 6,3:P 3,3,3:P
+r=2 sig=1 j=8 mn=4: P
+r=2 sig=1 j=8 mn=5: P
+r=2 sig=1 j=8 mn=7: P
+r=2 sig=1 j=8 mn=9: P
+r=2 sig=1 j=9 mn=3: MIXED 3:C1 4,3:P
+r=2 sig=1 j=9 mn=5: P
+r=2 sig=1 j=9 mn=7: P
+r=2 sig=1 j=10 mn=3: CONST 1
+r=2 sig=1 j=10 mn=5: P
+r=2 sig=1 j=11 mn=3: CONST 1

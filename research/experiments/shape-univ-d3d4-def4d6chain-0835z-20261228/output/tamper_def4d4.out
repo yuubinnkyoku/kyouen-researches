@@ -1,0 +1,25 @@
+TAMPER t=1 bad=10 DETECTED first=s=9 X=1,1,1,1,1,1,1,1,1
+TAMPER t=2 bad=21 DETECTED first=s=8 X=1,1,1,1,1,1,1,1
+TAMPER t=3 bad=21 DETECTED first=s=8 X=2,1,1,1,1,1,1
+TAMPER t=4 bad=21 DETECTED first=s=8 X=2,1,1,1,1,1,1
+TAMPER t=5 bad=21 DETECTED first=s=8 X=8
+TAMPER t=6 bad=21 DETECTED first=s=8 X=7,1
+TAMPER t=7 bad=161 DETECTED first=s=8 X=2,1,1,1,1,1,1
+TAMPER t=8 bad=10 DETECTED first=s=9 X=2,2,2,2,1
+TAMPER t=9 bad=65 DETECTED first=s=9 X=2,2,2,1,1,1
+TAMPER t=10 bad=7 DETECTED first=s=9 X=3,3,3
+TAMPER t=11 bad=7 DETECTED first=s=10 X=3,3,3,1
+TAMPER t=12 bad=40 DETECTED first=s=9 X=3,3,1,1,1
+TAMPER t=13 bad=693 DETECTED first=s=8 X=5,3
+TAMPER t=14 bad=564 DETECTED first=s=8 X=4,3,1
+TAMPER t=15 bad=950 DETECTED first=s=9 X=4,3,1,1
+TAMPER t=16 bad=270 DETECTED first=s=8 X=4,4
+TAMPER t=17 bad=220 DETECTED first=s=9 X=4,4,1
+TAMPER t=18 bad=396 DETECTED first=s=11 X=5,4,1,1
+TAMPER t=19 bad=283 DETECTED first=s=10 X=5,5
+TAMPER t=20 bad=234 DETECTED first=s=11 X=5,5,1
+TAMPER t=21 bad=415 DETECTED first=s=13 X=6,5,1,1
+TAMPER t=22 bad=1943 DETECTED first=s=8 X=5,2,1
+TAMPER t=23 bad=4207 DETECTED first=s=9 X=7,2
+TAMPER t=24 bad=14825 DETECTED first=s=8 X=8
+TAMPER_ALL=PASS rows=441960 t=1..24

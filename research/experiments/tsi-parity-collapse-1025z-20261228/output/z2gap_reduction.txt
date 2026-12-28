@@ -1,0 +1,19 @@
+Lemma Z joint distribution, s<=20, 1<=R<=s(X): states=46014 bad=0
+  (h1,g)=(0, 0): 7126
+  (h1,g)=(0, 2): 7988
+  (h1,g)=(1, 1): 16358
+  (h1,g)=(2, 0): 14542
+LEMMA Z HOLDS (h1 XOR g in {0,2} everywhere)
+
+=== Reduction argument (z=2 case of TSI) ===
+At z=2: (R,X,2) has A/B children matching (R-2,X,0)'s by TSI IH, plus the
+extra C-child c = 1 ^ H(R-1,X,1) = 1 ^ h1. mex(S) = H(R-2,X,0) = g' where
+S = A/B options of (R-2,X,0). NOTE: Lemma Z relates h1 = H(R-1,X,1) to
+g = H(R-2,X,0) = H((R-1)-1,X,0), i.e. exactly the needed pair (h1, g).
+Given Lemma Z (only pairs (0,0),(0,2),(1,1),(2,0)):
+  h1=2 -> g=0: c=3 > mex(S)=0                          [automatic]
+  h1=1 -> g=1: mex(S)=1 forces 0 in S, c=0 in S        [automatic]
+  h1=0 -> g in {0,2}: g=0: c=1 > 0; g=2: mex=2 forces 1 in S, c=1 in S
+                                                        [automatic]
+So: TSI z>=3 case (proven by induction) + Lemma Z  ==>  TSI fully proven.
+Remaining gap: prove Lemma Z (46,014 witnesses at s<=20, 4 pairs only).

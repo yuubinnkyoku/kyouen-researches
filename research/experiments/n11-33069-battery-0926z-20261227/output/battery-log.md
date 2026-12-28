@@ -396,3 +396,34 @@
   third 3,206,199/1,825,665/66,792 clean). Runner r12 maxpar 2
   relaunched 06:18:26Z (940025 + 943258 cold). Published tally
   stays 36/62, 36 LOSS(2), WIN 0.
+- 10:55:09Z TAKEOVER8 (r12 -> r13, 0930z long-term lane): orphan
+  takeover at 4h36m publish silence since the r12 recovery
+  (0cdf9135 06:19:04Z, 0505z lane session death in the 13th-wave
+  reset; >120 min bar). Kit re-bridged 217/217 git-blob-exact;
+  engine pins unchanged; k18cal TAKEOVER8 bracket PASS 10:55:09Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit
+  36/36 PASS 0 FAIL (audit-takeover8-1055z.log, kit-root copy
+  invocation). Runner r13 relaunch (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached) on 940025 (30M battery cold
+  re-measure) + 943258 cold.
+- 11:27:08Z KEY_DONE 943258 (r13, cold re-measure of the
+  r12-death in-flight key): LOSS(2) @30M battery (15M pp1-pp4
+  INDET result=0 budget-exact -> BATTERY30M b1-b4; newly
+  discovered 30M battery key). Gate b1-b4 node-exact 15,951,829
+  4/4 result=2 (budget-exact); third A/B pair-identical
+  18,735,205 / ttHits 9,762,842 / ttOv 14,540,901 clean; legal
+  97=97. Non-dual key.
+- 37/62 done, 37 LOSS(2), WIN 0; fixed audit 37/37 PASS 0 FAIL;
+  runner r13 continues (940025 30M battery third phase +
+  918700 launched 11:27:08Z), STOP_AT_WIN active.
+- 11:31:18Z KEY_DONE 940025 (r13, cold re-measure of the
+  r12-death in-flight key): LOSS(2) @30M battery (15M pp1-pp4
+  INDET result=0 budget-exact -> BATTERY30M b1-b4). Gate b1-b4
+  node-exact 19,773,366 4/4 result=2 (budget-exact); third A/B
+  pair-identical 23,043,062 / ttHits 11,999,020 / ttOv
+  18,848,758 clean; legal 99=99. Non-dual key. Both r12-death
+  in-flight keys (940025 + 943258) now recovered cold by r13.
+- 38/62 done, 38 LOSS(2), WIN 0; fixed audit 38/38 PASS 0 FAIL;
+  runner r13 continues (918700 + 721592 launched 11:31:18Z),
+  STOP_AT_WIN active.
