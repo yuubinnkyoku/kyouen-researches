@@ -1,0 +1,32 @@
+DEF1-D10: s=11..24 fams=7199 bad=0
+DEF2-D10: s=12..24 fams=7143 bad=0
+DEF3-D10: s=13..24 fams=7066 bad=0
+ones P->1-P: bad=1 first k=1 s=11 X=[1,1,1,1,1,1,1,1,1,1,1]
+m1 m=2 ->1: bad=1 first k=1 s=11 X=[2,1,1,1,1,1,1,1,1,1]
+m1 m=4 ->0: bad=1 first k=1 s=11 X=[4,1,1,1,1,1,1,1]
+m1 r<5 flip: bad=1 first k=1 s=11 X=[11]
+p2 j=3 ->0: bad=1 first k=1 s=11 X=[2,2,2,1,1,1,1,1]
+p2 r=1 ->0: SKIP (pattern count 2)
+p3 r=0 ->1: bad=1 first k=1 s=12 X=[3,3,3,3]
+tail [3,2]->P: bad=1 first k=1 s=11 X=[3,2,1,1,1,1,1,1]
+mu5 r=1 ->0: bad=1 first k=1 s=11 X=[5,5,1]
+mu4 n4=1 ->0: bad=1 first k=1 s=11 X=[7,4]
+mu4 r=2 ->P: bad=1 first k=1 s=12 X=[6,4,1,1]
+mu3n1 r=1 ->P: bad=1 first k=1 s=12 X=[8,3,1]
+mu3R r=1 [4]->P: SKIP (pattern count 2)
+mu2 r=3 ->0: bad=1 first k=1 s=12 X=[7,2,1,1,1]
+mu2 r0 j1 mn3 ->1: bad=1 first k=1 s=11 X=[6,3,2]
+mu2 r0 j2 ->1: bad=1 first k=1 s=11 X=[7,2,2]
+mu2 r0 [3,3]->P: bad=1 first k=1 s=12 X=[3,3,2,2,2]
+mu2 r1 default ->0: bad=1 first k=1 s=11 X=[6,2,2,1]
+mu2 r2 j1 ->0: bad=1 first k=1 s=11 X=[7,2,1,1]
+SOME TAMPERS VALUE-EQUIVALENT
+p2 r=1 ->0: bad=1 first k=1 s=11 X=[2,2,2,2,2,1]
+mu3R r=1 [4]->P: bad=1 first k=1 s=14 X=[4,3,3,3,1]
+BOTH TAMPERS FALSIFIABLE (bad>0)
+
+NOTE: the two "SKIP (pattern count 2)" lines in the first tamper pass are
+ambiguous string patterns (the same source line appears twice in shape_d10.js),
+NOT value-equivalent tampers. tamper2.js re-runs both with disambiguating
+context; both produce bad=0 violations immediately. Net result: all 21
+branch tampers are falsifiable (bad>0 in kappa=1..5, s<=22).

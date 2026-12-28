@@ -1,0 +1,62 @@
+=== Independent Python xcheck (raw mex recursion, no empty-fiber shortcut;
+=== hand-ported law) — full envelope kappa=1..15, s<=30 ===
+xcheck DEF1-D10 s=11..24 fams=7199 bad=0
+xcheck DEF2-D10 s=12..24 fams=7143 bad=0
+xcheck DEF3-D10 s=13..24 fams=7066 bad=0
+xcheck DEF4-D10 s=14..24 fams=6965 bad=0
+xcheck DEF5-D10 s=15..24 fams=6830 bad=0
+xcheck DEF6-D10 s=16..24 fams=6654 bad=0
+xcheck DEF7-D10 s=17..24 fams=6423 bad=0
+xcheck DEF8-D10 s=18..24 fams=6126 bad=0
+xcheck DEF9-D10 s=19..24 fams=5741 bad=0
+xcheck DEF10-D10 s=20..24 fams=5251 bad=0
+xcheck DEF11-D10 s=21..24 fams=4624 bad=0
+xcheck DEF12-D10 s=22..24 fams=3832 bad=0
+xcheck DEF13-D10 s=23..24 fams=2830 bad=0
+xcheck DEF14-D10 s=24..24 fams=1575 bad=0
+xcheck DEF15-D10 s=25..24 fams=0 bad=0
+XCHECK PASS
+xcheck DEF15-D10 s=25..27 fams=7404 bad=0
+XCHECK PASS
+xcheck DEF1-D10 s=11..30 fams=28490 bad=0
+xcheck DEF2-D10 s=12..30 fams=28434 bad=0
+xcheck DEF3-D10 s=13..30 fams=28357 bad=0
+XCHECK PASS
+xcheck DEF4-D10 s=14..30 fams=28256 bad=0
+xcheck DEF5-D10 s=15..30 fams=28121 bad=0
+xcheck DEF6-D10 s=16..30 fams=27945 bad=0
+xcheck DEF7-D10 s=17..30 fams=27714 bad=0
+xcheck DEF8-D10 s=18..30 fams=27417 bad=0
+XCHECK PASS
+xcheck DEF9-D10 s=19..30 fams=27032 bad=0
+xcheck DEF10-D10 s=20..30 fams=26542 bad=0
+xcheck DEF11-D10 s=21..30 fams=25915 bad=0
+xcheck DEF12-D10 s=22..30 fams=25123 bad=0
+xcheck DEF13-D10 s=23..30 fams=24121 bad=0
+xcheck DEF14-D10 s=24..30 fams=22866 bad=0
+xcheck DEF15-D10 s=25..30 fams=21291 bad=0
+XCHECK PASS
+
+=== Far-OOS probes (beyond the s<=30 envelope) ===
+--- s=31..32, kappa=1..15 ---
+xcheck DEF1-D10 s=11..32 fams=15191 bad=0
+xcheck DEF2-D10 s=12..32 fams=15191 bad=0
+xcheck DEF3-D10 s=13..32 fams=15191 bad=0
+xcheck DEF4-D10 s=14..32 fams=15191 bad=0
+xcheck DEF5-D10 s=15..32 fams=15191 bad=0
+xcheck DEF6-D10 s=16..32 fams=15191 bad=0
+xcheck DEF7-D10 s=17..32 fams=15191 bad=0
+xcheck DEF8-D10 s=18..32 fams=15191 bad=0
+xcheck DEF9-D10 s=19..32 fams=15191 bad=0
+xcheck DEF10-D10 s=20..32 fams=15191 bad=0
+xcheck DEF11-D10 s=21..32 fams=15191 bad=0
+xcheck DEF12-D10 s=22..32 fams=15191 bad=0
+xcheck DEF13-D10 s=23..32 fams=15191 bad=0
+xcheck DEF14-D10 s=24..32 fams=15191 bad=0
+xcheck DEF15-D10 s=25..32 fams=15191 bad=0
+XCHECK PASS
+--- s=33..34, kappa=1..3 ---
+xcheck DEF1-D10 s=11..34 fams=22453 bad=0
+xcheck DEF2-D10 s=12..34 fams=22453 bad=0
+xcheck DEF3-D10 s=13..34 fams=22453 bad=0
+XCHECK PASS
