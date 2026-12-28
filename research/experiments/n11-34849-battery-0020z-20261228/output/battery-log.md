@@ -43,3 +43,16 @@
   the first two waves** (887174/962312/962222 cross-kit
   node-exact + 957066 cold); 839880 + 772850 in flight
   (runner r1).
+- 01:03:44Z 839880 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,003,866 4/4 result=2; third A/B
+  pair-identical 5,880,976 / ttHits 3,106,771 clean result=2;
+  legal 104=104 PASS). 5/62 done, 5 LOSS(2), WIN 0.
+- 01:10:14Z 772850 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,232,906 4/4 result=2; third A/B
+  pair-identical 9,804,230 / ttHits 5,076,650 clean result=2;
+  legal 113=113 PASS). 6/62 done, 6 LOSS(2), WIN 0.
+- 01:10:58Z 682861 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,540,418 4/4 result=2; third A/B
+  pair-identical 7,755,740 / ttHits 4,039,246 clean result=2;
+  legal 110=110 PASS). 7/62 done, 7 LOSS(2), WIN 0; 564776 +
+  494896 in flight (runner r1); fixed audit 7/7 PASS 0 FAIL.
