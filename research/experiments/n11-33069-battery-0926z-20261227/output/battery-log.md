@@ -499,3 +499,22 @@
   remains UNKNOWN; no verdict consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication remains the
   chain owner's exclusive right.
+
+- 15:49Z RESUMPTION (1515z lane): the recovery-note cutoff was
+  premature - the note's timestamps (cut ~15:56Z, note 15:58Z)
+  came from an inflated local clock estimate; the actual push
+  was 15:32Z (commit 257acfa0 author date) and the session
+  outlived the estimate. Kit re-bridged from main: 255/255
+  git-blob-sha1-exact (66 files salvaged from the
+  tool-results JSON of a budget-overrun fetch call, the rest
+  fetched at parallel 3-6, 0 CRLF fixes needed), engine pins
+  3/3. k18cal RECOVERY3 bracket PASS 15:41:20Z (gate 2,794,769
+  node-exact pp1/pp2, third 3,206,199/1,825,665/66,792
+  clean); fixed audit 41/41 PASS 0 FAIL. Runner r16
+  relaunched 15:41:42Z maxpar 2 (728309 + 919450 cold). A
+  brief duplicate launch at 15:41:45Z was detected and killed
+  within 60s (both duplicate workers were in their first gate
+  pass; partials removed; zero published impact). The
+  immediate-takeover authorization in the previous note is
+  superseded: standard stake-bar rules apply from this
+  publish. Published tally stays 41/62, 41 LOSS(2), WIN 0.
