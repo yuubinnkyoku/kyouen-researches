@@ -459,3 +459,12 @@
 - 49/62 done, 49 LOSS(2), WIN 0; runner r13 relaunching on
   810161 + 270488 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
   setsid detached).
+
+## ck33 (0345z lane, r13, 2026-12-28)
+
+- +270488 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  5,258,112 4/4; third A/B 6,184,349 pair-identical clean
+  ttHits 3,301,270 ttOv 2,005,054; legal 114=114).
+- Audit 50/50 PASS 0 FAIL (audit-ck33-0345z.log).
+- 50/62 done, 50 LOSS(2), WIN 0. Runner r13 on 810161 (30M
+  battery) + next queue key.
