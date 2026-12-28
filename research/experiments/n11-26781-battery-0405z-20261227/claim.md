@@ -395,3 +395,28 @@ lineage; a foreign publish on this kit triggers yield per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Takeover7 addendum (1700z long-term lane, parallel execution B,
+2026-12-28): orphan takeover - last publish ck39 504aa414
+15:18:06Z (56/62 done, 56 LOSS(2), WIN 0), ~2h07m silence at
+the 17:25Z pre-push re-check vs the 120 min orphan bar; owner
+1415z lane dead (its last commit anywhere is ck39 15:18:06Z;
+session age >130 min vs the ~100-120 min host session lifespan;
+no recovery publish followed the session end). Claim-first stake
+per the 8459 453b1988 claim/payload precedent: kit re-bridge +
+engine pins + k18cal TAKEOVER7 bracket + fixed audit + runner
+relaunch follow in the payload commit. Lost in-flight only,
+resume-safe cold: 810161 (r18 was in the 30M battery at b3;
+escalation note inherited from takeover6: third INDET @30M ->
+A30/B30, further INDET -> supp60 candidate manual addendum per
+the 947460 precedent) + 164564 (launched 15:16:10Z, no done
+marker); zero completed-but-unpublished keys. Queue after them:
+442920 357857 260415 153930. Disclosure: a parallel 1700z
+execution of the same hourly task holds 29762 takeover10
+(1859c5b8) and 33069 takeover11 (f54918dc); no overlap with
+this claim, and this execution yields 29762 to it. Measurement
+ownership moves to this sandbox lineage; a foreign publish on
+this kit triggers yield per the first-claim precedent. 11x11
+empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
