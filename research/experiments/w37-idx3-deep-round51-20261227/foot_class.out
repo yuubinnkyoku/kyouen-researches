@@ -1,0 +1,19 @@
+row groups XR [(0, 3), (0, 5), (3, 5)] YR [(1, 2), (1, 4), (2, 4)]
+Traceback (most recent call last):
+col groups XC [(6, 8), (6, 11), (8, 11)] YC [(7, 9), (7, 10), (9, 10)]
+
+=== Eo
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\idx3-deep-round51\foot_class.py", line 34, in <module>
+    rm = rowmult(l); cm = colmult(l)
+         ^^^^^^^^^^
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\idx3-deep-round51\foot_class.py", line 25, in rowmult
+    return collections.Counter(a for (a, b), n in F['foot'][str(l)].items() for _ in range(n))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\collections\__init__.py", line 607, in __init__
+    self.update(iterable, **kwds)
+  File "C:\Users\yuubi\AppData\Local\mise\installs\python\3.12.13\Lib\collections\__init__.py", line 699, in update
+    _count_elements(self, iterable)
+  File "C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\idx3-deep-round51\foot_class.py", line 25, in <genexpr>
+    return collections.Counter(a for (a, b), n in F['foot'][str(l)].items() for _ in range(n))
+                                     ^^^^^^
+ValueError: too many values to unpack (expected 2)

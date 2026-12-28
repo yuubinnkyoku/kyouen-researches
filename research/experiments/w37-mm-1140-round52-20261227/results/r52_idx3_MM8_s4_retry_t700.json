@@ -1,0 +1,28 @@
+{
+ "idx": 3,
+ "P": [
+  0,
+  2
+ ],
+ "fix_mm": 8,
+ "cuts": "enh2+r47new+r48deep6+line_local1140",
+ "identities_mode": "all1140",
+ "ncut": 6,
+ "ncut_line": 1140,
+ "mm_direct": 36,
+ "nconstraints": 1758,
+ "nvars": 525,
+ "tlim": 700.0,
+ "seed": 4,
+ "workers": 1,
+ "lin": 1,
+ "presolve": true,
+ "build_dt": 0.202,
+ "solve_dt": 700.055,
+ "dt": 700.257,
+ "wall_time": 700.052754,
+ "branches": 406102,
+ "conflicts": 36569,
+ "deterministic_time": 374.63515833682993,
+ "tag": "r52_idx3_MM8_s4_retry_t700"
+}

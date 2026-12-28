@@ -1,0 +1,11 @@
+START 2026-12-28 20:39:21 jobs=4 parallel=4 wallmax=0.0 tag=altauto pool_pid=34588
+idx003_glucose42 LAUNCH pid=31588 idx=3 solver=glucose42 proof=False tlim=3100 verify_timeout=0 config={}
+idx003_maplecm LAUNCH pid=36752 idx=3 solver=maplecm proof=False tlim=3100 verify_timeout=0 config={}
+idx003_maplesat LAUNCH pid=32704 idx=3 solver=maplesat proof=False tlim=3100 verify_timeout=0 config={}
+idx003_mergesat3 LAUNCH pid=23160 idx=3 solver=mergesat3 proof=False tlim=3100 verify_timeout=0 config={}
+idx003_glucose42 TIMEOUT_SOLVE wall=3102.05s tlim=3100.0
+idx003_maplecm TIMEOUT_SOLVE wall=3102.07s tlim=3100.0
+idx003_maplesat TIMEOUT_SOLVE wall=3102.07s tlim=3100.0
+idx003_mergesat3 TIMEOUT_SOLVE wall=3102.07s tlim=3100.0
+END 2026-12-28 21:31:03 wall=3102.2s
+TIMEOUT_SOLVE: 4 -> ['idx003_glucose42', 'idx003_maplecm', 'idx003_maplesat', 'idx003_mergesat3']

@@ -1,0 +1,75 @@
+{
+ "idx": 3,
+ "k": 2,
+ "mask": 5,
+ "pairs": "0,2",
+ "orbit_size": 12,
+ "known": 0,
+ "selected_lines": [
+  11,
+  22
+ ],
+ "pair_vars_1based": [
+  4,
+  8,
+  20,
+  23,
+  35,
+  41,
+  49,
+  111,
+  172,
+  234,
+  248,
+  365
+ ],
+ "units": [
+  4,
+  -8,
+  20,
+  -23,
+  -35,
+  -41,
+  -49,
+  -111,
+  -172,
+  -234,
+  -248,
+  -365
+ ],
+ "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\idx3-cdcl-round51\\fixed\\idx003\\fixed.cnf",
+ "sha256": "2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f",
+ "expected": "2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f",
+ "match": true,
+ "bytes": 361266,
+ "nvars": 372,
+ "nclauses": 20724,
+ "units_count": 12,
+ "nonunit_count": 20712,
+ "newline": "LF",
+ "inputs": {
+  "residual_cnf": {
+   "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-c4-sat-enum-round40-20261227\\residual.cnf",
+   "bytes": 381906,
+   "sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+   "expected_sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd"
+  },
+  "cnf_meta": {
+   "sha256": "3e2499aeac16202bb78860585f8efbe5c296378bba128b58349bf0bf6ce56d67"
+  },
+  "census_round42": {
+   "sha256": "2c20f0d97f4fdb60ebe1f2fafadb57a38baffa3ce39d2e004dc4d0bdc531ef2c"
+  },
+  "root_pair_orbits": {
+   "sha256": "c2b4bf5e50aeb4824561b09256e0c0cc2848b80447a60a8035b600ffcd3ba486"
+  }
+ },
+ "audit": {
+  "rebuilt_byte_identical": true,
+  "residual_nonunit_equal_in_order": true,
+  "units_prepended_after_header": true,
+  "LF_only": true,
+  "mask_from_units": 5,
+  "orbit_row_matches_root_table": true
+ }
+}

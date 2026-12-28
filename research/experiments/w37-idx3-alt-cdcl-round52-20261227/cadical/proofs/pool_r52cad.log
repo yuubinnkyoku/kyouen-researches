@@ -1,0 +1,9 @@
+START 2026-12-28 20:39:21 jobs=3 parallel=3 wallmax=0.0 tag=r52cad pool_pid=28396
+idx003_c195_s5 LAUNCH pid=5204 idx=3 solver=cadical195 proof=True tlim=3100 verify_timeout=7200 config={"seed": 5}
+idx003_c195_s6 LAUNCH pid=14804 idx=3 solver=cadical195 proof=True tlim=3100 verify_timeout=7200 config={"seed": 6}
+idx003_c195_s7 LAUNCH pid=21448 idx=3 solver=cadical195 proof=True tlim=3100 verify_timeout=7200 config={"seed": 7}
+idx003_c195_s5 TIMEOUT_SOLVE wall=3102.08s tlim=3100.0
+idx003_c195_s6 TIMEOUT_SOLVE wall=3102.22s tlim=3100.0
+idx003_c195_s7 TIMEOUT_SOLVE wall=3102.34s tlim=3100.0
+END 2026-12-28 21:31:04 wall=3102.5s
+TIMEOUT_SOLVE: 3 -> ['idx003_c195_s5', 'idx003_c195_s6', 'idx003_c195_s7']

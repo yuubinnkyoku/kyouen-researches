@@ -1,0 +1,98 @@
+{
+ "tag": "altauto",
+ "started": "2026-12-28 20:39:21",
+ "ended": "2026-12-28 21:31:03",
+ "wall": 3102.19357585907,
+ "jobs": [
+  {
+   "name": "idx003_glucose42",
+   "idx": 3,
+   "tag": "glucose42_r52",
+   "solver": "glucose42",
+   "proof": false,
+   "config": {},
+   "tlim": 3100,
+   "max_raw_mb": 1500,
+   "verify_timeout": 0
+  },
+  {
+   "name": "idx003_maplecm",
+   "idx": 3,
+   "tag": "maplecm_r52",
+   "solver": "maplecm",
+   "proof": false,
+   "config": {},
+   "tlim": 3100,
+   "max_raw_mb": 1500,
+   "verify_timeout": 0
+  },
+  {
+   "name": "idx003_maplesat",
+   "idx": 3,
+   "tag": "maplesat_r52",
+   "solver": "maplesat",
+   "proof": false,
+   "config": {},
+   "tlim": 3100,
+   "max_raw_mb": 1500,
+   "verify_timeout": 0
+  },
+  {
+   "name": "idx003_mergesat3",
+   "idx": 3,
+   "tag": "mergesat3_r52",
+   "solver": "mergesat3",
+   "proof": false,
+   "config": {},
+   "tlim": 3100,
+   "max_raw_mb": 1500,
+   "verify_timeout": 0
+  }
+ ],
+ "results": [
+  {
+   "idx": 3,
+   "tag": "glucose42_r52",
+   "solver": "glucose42",
+   "proof": false,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.0545172691345,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 31588
+  },
+  {
+   "idx": 3,
+   "tag": "maplecm_r52",
+   "solver": "maplecm",
+   "proof": false,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.0688440799713,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 36752
+  },
+  {
+   "idx": 3,
+   "tag": "maplesat_r52",
+   "solver": "maplesat",
+   "proof": false,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.0684580802917,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 32704
+  },
+  {
+   "idx": 3,
+   "tag": "mergesat3_r52",
+   "solver": "mergesat3",
+   "proof": false,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.0699207782745,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 23160
+  }
+ ]
+}

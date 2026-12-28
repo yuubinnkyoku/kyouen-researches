@@ -1,0 +1,82 @@
+{
+ "tag": "r52cad",
+ "started": "2026-12-28 20:39:21",
+ "ended": "2026-12-28 21:31:04",
+ "wall": 3102.5215871334076,
+ "jobs": [
+  {
+   "name": "idx003_c195_s5",
+   "idx": 3,
+   "tag": "c195_s5_r52",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 5
+   },
+   "tlim": 3100,
+   "max_raw_mb": 1800,
+   "verify_timeout": 7200
+  },
+  {
+   "name": "idx003_c195_s6",
+   "idx": 3,
+   "tag": "c195_s6_r52",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 6
+   },
+   "tlim": 3100,
+   "max_raw_mb": 1800,
+   "verify_timeout": 7200
+  },
+  {
+   "name": "idx003_c195_s7",
+   "idx": 3,
+   "tag": "c195_s7_r52",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 7
+   },
+   "tlim": 3100,
+   "max_raw_mb": 1800,
+   "verify_timeout": 7200
+  }
+ ],
+ "results": [
+  {
+   "idx": 3,
+   "tag": "c195_s5_r52",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.081827402115,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 5204
+  },
+  {
+   "idx": 3,
+   "tag": "c195_s6_r52",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.2158436775208,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 14804
+  },
+  {
+   "idx": 3,
+   "tag": "c195_s7_r52",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 3102.3363592624664,
+   "tlim": 3100.0,
+   "solved_stage": false,
+   "pid": 21448
+  }
+ ]
+}

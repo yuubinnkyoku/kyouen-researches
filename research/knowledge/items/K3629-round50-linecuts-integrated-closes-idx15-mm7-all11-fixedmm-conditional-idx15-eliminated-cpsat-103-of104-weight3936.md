@@ -17,6 +17,9 @@ relations:
 - type: related
   target: K3606
   note: "Idx57 exact8 whole DRAT certificate unchanged. Round50 CP-SAT closure idx15 is solver-reported conditional, NOT external DRAT. External DRAT stays84/104 weight3302/3948=83.637%; idx15 not externally cert. Exact total T still unknown"
+- type: related
+  target: K3638
+  note: "Round52 follow-up: all1140 line-local identities integrated and fully validated (42,517,440 zero failures); 68 actual CP-SAT runs across remaining idx3 MM6,8,10,12,14 allUNKNOWN, altSAT4+CaDiCaL3 timeouts3100s, no new closure; CP-SAT-reported103/104 & fixedMM18/23 unchanged."
 artifacts:
 - path: research/experiments/w37-mm-linecuts-round50-20261227/REPORT.md
   role: source

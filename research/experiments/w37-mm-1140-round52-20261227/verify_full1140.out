@@ -1,0 +1,44 @@
+=== A. census check: all 37,296 tracked masks x 1140 identities ===
+full1140 snapshot line_local_identities.json sha256=f93a10d50105fa2315cae0ef65730471aa22e73c72cfd98a998b2a393be4c60b
+geometry identities=1140 distinct=948 families=16 mm_direct=36 tracked36_matched=36
+census masks=37296 loaded in 13.82s sel96_ok=True full_loads2_ok=True point_eq_bad=0
+identities_evaluations=42517440 identity_failures=0 (expected 42,517,440 eval, 0 fail)
+independent_pointload_sum_evaluations=42517440 failures=0
+family E0_D6p_2         count= 36 evals= 1342656 failures=0
+family E0_OTp_4         count= 36 evals= 1342656 failures=0
+family E0_pair_2        count= 36 evals= 1342656 failures=0
+family Eo_MMp_4         count= 72 evals= 2685312 failures=0
+family Eo_OTp_2         count= 72 evals= 2685312 failures=0
+family Eo_pair_2        count= 72 evals= 2685312 failures=0
+family MM_MMp_4         count= 36 evals= 1342656 failures=0
+family MM_pair_4        count= 36 evals= 1342656 failures=0
+family PAIR_D1_2        count= 12 evals=  447552 failures=0
+family PAIR_pair_6      count= 12 evals=  447552 failures=0
+family S_D1_1           count=144 evals= 5370624 failures=0
+family S_MMp_2          count=144 evals= 5370624 failures=0
+family S_OTp_4          count=144 evals= 5370624 failures=0
+family S_pair_1         count=144 evals= 5370624 failures=0
+family Z_MMp_4          count= 72 evals= 2685312 failures=0
+family Z_OTp_4          count= 72 evals= 2685312 failures=0
+tracked_linecuts36 direct eval=1342656 failures=0; tracked MM_MMp_4 direct eval=1342656 failures=0
+=== A3. Proto audit: all 1140 equalities literally present ===
+proto idx=3 MM=6 constraints=1758 vars=525 identities=1140 distinct_keys_matched=948/948 missing=0 mm_direct_found=36/36 tracked36_found=36/36 xonly_eqs=1549 good=True
+proto idx=3 MM=8 constraints=1758 vars=525 identities=1140 distinct_keys_matched=948/948 missing=0 mm_direct_found=36/36 tracked36_found=36/36 xonly_eqs=1549 good=True
+proto idx=3 MM=10 constraints=1758 vars=525 identities=1140 distinct_keys_matched=948/948 missing=0 mm_direct_found=36/36 tracked36_found=36/36 xonly_eqs=1549 good=True
+proto idx=3 MM=12 constraints=1758 vars=525 identities=1140 distinct_keys_matched=948/948 missing=0 mm_direct_found=36/36 tracked36_found=36/36 xonly_eqs=1549 good=True
+proto idx=3 MM=14 constraints=1758 vars=525 identities=1140 distinct_keys_matched=948/948 missing=0 mm_direct_found=36/36 tracked36_found=36/36 xonly_eqs=1549 good=True
+proto idx=15 MM=7 constraints=1758 vars=525 identities=1140 distinct_keys_matched=948/948 missing=0 mm_direct_found=36/36 tracked36_found=36/36 xonly_eqs=1549 good=True
+root model P=[0,2] MM6 x-only equalities=409 distinct=409; added equality count=1140
+=== B/C. five fixed known models OPTIMAL + known-infeasible control ===
+fixed known P=(0, 1) cuts=enh2+r47new+r48deep6+line_local1140 status=OPTIMAL 0.037s branches=0 conflicts=0 constraints=2129 good=True
+fixed known P=(1, 2) cuts=enh2+r47new+r48deep6+line_local1140 status=OPTIMAL 0.027s branches=0 conflicts=0 constraints=2129 good=True
+fixed known P=(0, 6) cuts=enh2+r47new+r48deep6+line_local1140 status=OPTIMAL 0.025s branches=0 conflicts=0 constraints=2129 good=True
+fixed known P=(1, 2, 6) cuts=enh2+r47new+r48deep6+line_local1140 status=OPTIMAL 0.022s branches=0 conflicts=0 constraints=2129 good=True
+fixed known P=(0, 1, 7, 8) cuts=enh2+r47new+r48deep6+line_local1140 status=OPTIMAL 0.023s branches=0 conflicts=0 constraints=2129 good=True
+control P=[0, 1, 2, 3, 4] cuts=enh2+r47new+r48deep6+line_local1140 workers=2 seed=1 status=INFEASIBLE time=0.470s branches=588 conflicts=0 constraints=1757 good=True
+=== D. prior closed fixed-MM cases under full1140 model ===
+prior_closed_fixedMM idx=3 MM=0 cuts=enh2+r47new+r48deep6+line_local1140 status=INFEASIBLE time=3.289s branches=5472 conflicts=119 deterministic_time=1.294 prior_enh2=5419/131 constraints=1758 good=True
+prior_closed_fixedMM idx=15 MM=1 cuts=enh2+r47new+r48deep6+line_local1140 status=INFEASIBLE time=5.628s branches=8515 conflicts=203 deterministic_time=2.407 prior_enh2=7525/182 constraints=1758 good=True
+prior_closed_fixedMM idx=3 MM=18 cuts=enh2+r47new+r48deep6+line_local1140 status=INFEASIBLE time=15.060s branches=16359 conflicts=753 deterministic_time=9.181 prior_enh2=13342/709 constraints=1758 good=True
+checks: census=True proto=True fixed5_control=True prior_closed_fixedMM=True
+OVERALL=PASS elapsed=59.2s

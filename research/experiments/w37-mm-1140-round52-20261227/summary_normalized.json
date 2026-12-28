@@ -1,0 +1,136 @@
+{
+ "total_runs": 68,
+ "closed_infeasible": 0,
+ "feasible_or_optimal": 0,
+ "status_counts": {
+  "UNKNOWN": 50,
+  "UNKNOWN_INFERRED": 18
+ },
+ "note": "First18 manager results (round51-era run_case_full.py) lacked status field; all have solve_dt==tlim and no model file, hence normalized to UNKNOWN_INFERRED. Later jobs recorded status=UNKNOWN. 68 total=54 manager+14 root-direct extras.",
+ "per_MM": {
+  "6": {
+   "runs": 13,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    20,
+    30
+   ],
+   "branches_min": 143715,
+   "branches_max": 726461,
+   "conflicts_min": 15843,
+   "conflicts_max": 55172,
+   "solve_dt_min": 250.009,
+   "solve_dt_max": 1050.025
+  },
+  "8": {
+   "runs": 15,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    21,
+    25,
+    31,
+    35
+   ],
+   "branches_min": 141049,
+   "branches_max": 644014,
+   "conflicts_min": 14645,
+   "conflicts_max": 54220,
+   "solve_dt_min": 250.073,
+   "solve_dt_max": 1050.048
+  },
+  "10": {
+   "runs": 15,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    22,
+    26,
+    32,
+    36
+   ],
+   "branches_min": 131119,
+   "branches_max": 691490,
+   "conflicts_min": 14777,
+   "conflicts_max": 55283,
+   "solve_dt_min": 250.014,
+   "solve_dt_max": 1050.013
+  },
+  "12": {
+   "runs": 12,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    23,
+    33
+   ],
+   "branches_min": 138236,
+   "branches_max": 772617,
+   "conflicts_min": 14265,
+   "conflicts_max": 56094,
+   "solve_dt_min": 249.953,
+   "solve_dt_max": 1050.045
+  },
+  "14": {
+   "runs": 13,
+   "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    24,
+    34
+   ],
+   "branches_min": 142843,
+   "branches_max": 710684,
+   "conflicts_min": 15092,
+   "conflicts_max": 52691,
+   "solve_dt_min": 250.041,
+   "solve_dt_max": 1050.013
+  }
+ },
+ "integration_fix": "round51 launch interrupted by subagent QUOTA at ~18:36 before any result; restarted root-direct at20:33:38 with base tlim1050/retry700; extras t600/t250; hard end21:52."
+}
