@@ -1,0 +1,27 @@
+== L0: K3654 M/R/S lines (k<=40) ==
+L0 done
+== N1: z=1, mixed, d=s-3>=1: H != 1 xor sigma ==
+N1 done: 358 cells
+== MW2: z=2, X has token>=2, d in {s-2,s-1} (>=1): H = sigma ==
+MW2 done: 985 cells
+== MW1: z=1, mixed, d=s-3>=1: sigma except (2,1^k) k>=2 / (3,1) -> 2 ==
+MWO done: 358 cells
+== MW0: z=0, mixed, d=s-4>=1: sigma except (2,1^k) k>=3 -> 1 xor sigma ==
+MW0 done: 356 cells
+== KERNEL A: MW2(i) z=2, o=1 (d=s-1) ==
+KERNEL A done: 492 cells
+== KERNEL B: MW2(ii) z=2, o=2 (d=s-2) ==
+KERNEL B done: 492 cells
+== KERNEL C: MW1 z=1, o=3 (d=s-3), mixed ==
+KERNEL C done: 358 cells
+== KERNEL D: MW0 z=0, o=4 (d=s-4), mixed ==
+KERNEL D done: 356 cells
+== EDGES: cells cited in PROOF-MW.md ==
+EDGES done: 17 cells
+== CENSUS (observation): bound-3 layer exceptions, s<=13 ==
+z=2 o=3: 258 cells, 10 exceptions: [((4, 1), 2), ((2, 2, 1), 2), ((2, 2, 1, 1), 2), ((2, 2, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1), 2)]
+z=1 o=4: 256 cells, 10 exceptions: [((4, 1), 0), ((2, 2, 1), 0), ((2, 2, 1, 1), 1), ((2, 2, 1, 1, 1), 0), ((2, 2, 1, 1, 1, 1), 1), ((2, 2, 1, 1, 1, 1, 1), 0), ((2, 2, 1, 1, 1, 1, 1, 1), 1), ((2, 2, 1, 1, 1, 1, 1, 1, 1), 0), ((2, 2, 1, 1, 1, 1, 1, 1, 1, 1), 1), ((2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1), 0)]
+z=0 o=5: 252 cells, 17 exceptions: [((4, 1, 1), 2), ((3, 1, 1, 1), 2), ((2, 2, 1, 1), 1), ((3, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1), 0), ((3, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1), 1), ((3, 1, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1), 0), ((3, 1, 1, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1, 1), 1), ((3, 1, 1, 1, 1, 1, 1, 1, 1), 2), ((2, 2, 1, 1, 1, 1, 1, 1, 1), 0), ((3, 1, 1, 1, 1, 1, 1, 1, 1, 1), 2)]
+
+TOTAL BAD = 0
+ALL PASS

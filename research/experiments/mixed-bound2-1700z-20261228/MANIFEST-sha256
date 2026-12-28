@@ -1,0 +1,29 @@
+MANIFEST-sha256 — research/experiments/mixed-bound2-1700z-20261228/
+2026-12-28 高速レーン (1700z)。定理 MW — mixed X の bound−2 層
+(z ≤ 2 混合窓の一般則) の証明キット。
+
+9667c8cdb153876f6f3bb68b7afe3518281a77f7eed8a646b5fa2bbb0cc752b8  PROOF-MW.md
+0ed6c71d96f9e373829797805e926e5b834bda2bf779afa98fc86b5876958943  verify_mw.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+0d843412a1c68851c8760d5186783cc6d2fe1653cc83d1bd5db38a0e9e05dca7  output/output_verify_mw.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab-tight-z3-1545z・
+twos-chain-tightness-20261228・threes-chain-tightness-20261228・
+grand-maxtoken-closedform-20261228 キットと同一 pin)。
+
+内容:
+- PROOF-MW.md: 補題 N1 (z=1 mixed bound−2 は ≠ 1⊕σ) + 定理 MW2
+  (z=2, d ∈ {s−2,s−1}: H = σ、例外 H(3,(2),2)=2・H(4,(3),2)=0 のみ) +
+  定理 MW1 (z=1, d = s−3: (2,1^k) k≥2 と (3,1) は 2、他は σ) +
+  定理 MW0 (z=0, d = s−4: (2,1^k) k≥3 は 1⊕σ、他は σ) の完全証明
+  (MW1↔MW0 は s に関する相互帰納)、TW/T3/GM (K3654–K3656) の
+  C 対角線プログラムとの位置関係 (§6)、bound−3 census 観測 (§7)。
+- verify_mw.py: L0 (K3654 M/R/S ライン再検証 k≤40) + N1 358 セル +
+  MW2 985 + MW1 358 + MW0 356 + KERNEL A–D (手証明ケース解析の
+  オプションレベル検証 492+492+358+356) + EDGES 17 + census。
+- output/output_verify_mw.txt: TOTAL BAD = 0, ALL PASS の実行記録。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・全row adoption-pending
+scratch・WIN/LOSS 判定は chain-owner 専権・check.py/build.py 未実行
+(PC 到達不可・scheduled task)。
