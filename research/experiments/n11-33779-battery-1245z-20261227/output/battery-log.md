@@ -390,3 +390,11 @@
   copy invocation, see claim takeover addendum 5); runner r10
   relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
   detached) on 954146 + 928586 cold.
+- 07:20:44Z KEY_DONE 928586 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 7,494,287 4/4 result=2 (budget-exact); third A/B
+  pair-identical 8,836,782 / ttHits 4,514,612 / ttOv 4,642,508
+  clean; legal 113=113. Non-dual key.
+- 43/62 done, 43 LOSS(2), WIN 0; fixed audit 43/43 PASS 0 FAIL;
+  runner r10 continues (954146 + 903630 in flight), STOP_AT_WIN
+  active.
