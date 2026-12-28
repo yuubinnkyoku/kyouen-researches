@@ -245,3 +245,40 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   foreign publish on this battery triggers yield. 11x11 empty
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Takeover 6 (0000z lane, 2026-12-28 00:35Z)
+
+- Fourth orphan takeover of this battery (2000z lane dead): the
+  2000z lane's last publish on this kit is ck22 976f21b0
+  22:08:37Z (32/62, +940304); its runner r8 was mid 940025 (30M
+  battery, launched 21:27:39Z) and 940793 (launched 22:08:14Z
+  per the published runner-r8.log) and no publish followed for
+  ~110 min vs its own 4-8 min ck cadence; the 9th-wave env
+  resets (~22:51Z/~23:25Z, per the 2150z/2220z lane recovery
+  commits cc37a23f/a0c44974/18e4aec2/5b0dc704) killed the
+  2000z sandbox with no recovery publish for 33069/34070 while
+  the same-wave recoveries for 26781/29762/32518/33779 landed
+  23:35-23:40Z - the host is gone. In-flight 940025/940793
+  have no done markers on main (resume-safe cold re-measure,
+  474374 precedent).
+- Bridge: 189/189 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce). Fixed audit 32/32 PASS 0 FAIL on the
+  bridged state (root-level copy invocation).
+- k18cal TAKEOVER6 bracket PASS 00:32:22Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; solo host wall_s 15/14
+  gate, 10.28 third).
+- Runner r9 relaunch after this stake (parallel_slice_33069.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; this
+  host also runs the 34070 takeover3 runner at maxpar 1 plus
+  the 947460 gate60 c3/c4 battery - 4 node processes on 2
+  cores, within the lane guideline); 940025 + 940793 cold
+  re-measured first.
+- 33069 measurement ownership moves to the 0000z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

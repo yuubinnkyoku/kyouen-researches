@@ -316,3 +316,17 @@
   legal 104=104 PASS). 32/62 done, 32 LOSS(2), WIN 0; fixed
   audit 32/32 PASS 0 FAIL. 940025 (30M battery) + 940793 in
   flight (runner r8).
+- 00:35Z TAKEOVER6 (0000z lane): the 2000z lane is dead (last
+  publish ck22 22:08:37Z, ~110 min silent; the 9th-wave env
+  resets at ~22:51Z/~23:25Z killed its sandbox with no
+  recovery publish while the same-wave recoveries for
+  26781/29762/32518/33779 landed 23:35-23:40Z). Kit rebuilt
+  from main: 189/189 files git-blob-sha1-exact, engine pins
+  sha256-verified, fixed audit 32/32 PASS 0 FAIL. k18cal
+  TAKEOVER6 bracket PASS 00:32:22Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). In-flight 940025
+  (30M battery, partials lost unpublished) + 940793
+  resume-safe cold. Runner r9 maxpar 2 relaunched after the
+  stake (co-running the 34070 takeover3 runner + gate60
+  battery - 4 node procs on 2 cores, within the lane
+  guideline). Published tally stays 32/62, 32 LOSS(2), WIN 0.
