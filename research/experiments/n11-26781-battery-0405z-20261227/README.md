@@ -60,3 +60,18 @@ terminal 3/62, closure 8f4b65a3).
   adoption-pending scratch. WIN(1) rows are measurement records;
   class-closure adjudication is the chain owner's exclusive
   right.
+
+
+## Closure (2136z long-term lane, 2026-12-28 22:19Z)
+- TERMINAL full-LOSS 62/62: all 62 keys LOSS(2), WIN 0, STOP_AT_WIN
+  never triggered; two-impl concordant on all 62 rows.
+- 810161 (the one INDET-at-30M key at takeover) resolved by the full
+  ladder: gate c1-c4 @60M LOSS(2) node-exact 53,357,376 4/4 + third
+  A100/B100 @100M LOSS(2) pair-identical 65,071,618 clean (supp100
+  manual addendum, supp60 pattern continued).
+- Closure artifacts: costchild-verdict-26781.csv, raw-gate-passes.txt
+  (264 gate rows), raw-third.txt (134 third rows), fixed audit 62/62
+  PASS (audit-takeover8-2136z.log), k18cal END PASS 22:19:20Z.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; adjudication is the chain owner's
+  exclusive right.

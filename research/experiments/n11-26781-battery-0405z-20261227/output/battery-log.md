@@ -833,3 +833,31 @@
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## CLOSURE (2136z long-term lane, 2026-12-28, 22:19Z) - TERMINAL, full-LOSS 62/62
+
+- 810161 resolved by the full escalation ladder: gate INDET @15M/30M
+  (budget-exact) -> gate c1-c4 @60M ALL LOSS(2) node-exact 53,357,376
+  (4/4, walls 839/827/1067/1058s, 947460 gate60 precedent); third INDET
+  runlimit:cap @30M/60M -> third A100/B100 @100M BOTH LOSS(2)
+  pair-identical nodes=65,071,618 ttHits 31,557,760 ttOv 60,877,314
+  clean (supp100 manual addendum, supp60 pattern continued; walls
+  730/224s). Two-impl concordant LOSS(2): gate @60M + third @100M,
+  caps disclosed in the verdict row notes.
+- merge_raw: 264 gate rows / 134 third rows. build_verdict (gate60
+  fix 674e94be ported from the 34070 kit + 100M third step): 62 rows,
+  0 verdict mismatches, 0 pair mismatches, all LOSS(2). 810161 row:
+  cap=30000000 (done-marker capres), verdict=2 nodes=53,357,376 (gate
+  c1 @60M), third_verdict=2 nodes=65,071,618 (A100 @100M),
+  third_cap=100000000, pair=identical.
+- Fixed audit 62/62 PASS 0 FAIL (audit-takeover8-2136z.log; kit-root
+  launch per the 0637z lesson; 810161 accepted via the third-escalation
+  record path, all rows legal-exact, 0 WIN rows). k18cal END PASS
+  22:19:20Z (gate pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/1,825,665/66,792 clean).
+- TERMINAL: 62/62 done, 62 LOSS(2), WIN 0, STOP_AT_WIN never
+  triggered. costchild-verdict-26781.csv + merged raws + complete
+  810161 raws + logs published (2a7e4dee).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; class-26781 / serves-closure adjudication
+  is the chain owner's exclusive right.

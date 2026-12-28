@@ -464,3 +464,14 @@ closure publish), with the build_verdict gate60-escalation fix
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Closure (2136z long-term lane, 2026-12-28, 22:19Z): TERMINAL full-LOSS
+62/62, all 62 keys LOSS(2), WIN 0, two-impl concordant on all 62 rows.
+810161 resolved via gate c1-c4 @60M LOSS(2) node-exact 53,357,376 4/4
+(947460 gate60 precedent) + third A100/B100 @100M LOSS(2)
+pair-identical 65,071,618 clean (supp100 manual addendum). Closure
+artifacts: costchild-verdict-26781.csv, merged raw-gate-passes.txt (264
+rows) / raw-third.txt (134 rows), fixed audit 62/62 PASS, k18cal END
+PASS 22:19:20Z (commit 2a7e4dee). Verdicts NOT consumed; all rows
+adoption-pending scratch; class-26781 / serves-closure adjudication is
+the chain owner's exclusive right. 11x11 empty board UNKNOWN.
