@@ -647,3 +647,39 @@
 - 56/62 done, 56 LOSS(2), WIN 0. Runner r18: 810161 in b3 of
   the 30M battery (b1-b2 res=0 cap-exhaust node-exact 30M), 164564
   launched 15:16:10Z; STOP_AT_WIN active.
+
+## Takeover7 (1700z long-term lane, parallel execution B, 2026-12-28)
+
+- Orphan takeover: last publish ck39 504aa414 15:18:06Z (56/62),
+  ~2h07m silence past the 120 min bar at the 17:25Z pre-push
+  re-check; owner 1415z lane dead (no recovery publish after its
+  session end). Claim-first stake 20378d56 (claim.md addendum),
+  payload in this commit (8459 claim/payload precedent).
+- Bridge: 190/190 minimal-set files git-blob-sha1-exact (kit
+  core + 56 done-key gate/third/done sets + raw-k18cal pair +
+  battery-log; the 56 legal probes, 56 slice logs and the
+  historical audit/k18cal/runner logs left unbridged per the
+  takeover6 minimal-set precedent - immutable on main, not
+  needed for audit/merge/runner). Engine pins unchanged
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-26781 62aad7b4).
+- k18cal TAKEOVER7 bracket PASS 17:27:17Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 57/57 PASS 0 FAIL (audit-takeover7-1700z.log;
+  includes 164564 which completed 17:43:33Z mid-takeover).
+- Runner r19 launched 17:27:21Z (single instance, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 810161 +
+  164564 cold; queue after them: 442920 357857 260415 153930.
+- In-flight 810161 escalation note inherited: 30M battery b1-b4,
+  third INDET @30M -> A30/B30, further INDET -> supp60 candidate
+  manual addendum per the 947460 precedent.
+
+## ck40 (1700z long-term lane, parallel execution B, r19, 2026-12-28)
+
+- +164564 LOSS(2) @15M standard clean (gate pp1-4 all res=2
+  node-exact 12,155,932 4/4 fresh-cold, third A/B pair-identical
+  res=2 nodes=14,026,108 ttHits 7,143,414 clean; legal 105=105).
+- Fixed audit 57/57 PASS 0 FAIL (audit-takeover7-1700z.log).
+- 57/62 done, 57 LOSS(2), WIN 0. Runner r19 continues: 810161 in
+  the 30M battery, 442920 launched 17:43:33Z; STOP_AT_WIN active.

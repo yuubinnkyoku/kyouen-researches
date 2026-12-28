@@ -1,0 +1,8 @@
+k18cal TAKEOVER7 bracket (1700z long-term lane, parallel execution B, kit-local run 17:27:17Z):
+gate pp1/pp2 node-exact 2,794,769 result=2 both passes @15M budget-exact;
+third 3,206,199 / ttHits 1,825,665 / ttOverwrites=66,792 clean;
+bracket rows appended to raw-k18cal-gate.txt / raw-k18cal-third.txt
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,15,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,15,1152921504606848033,268435456
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,10.77,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+K18CAL_TAKEOVER7 17:27:17Z
