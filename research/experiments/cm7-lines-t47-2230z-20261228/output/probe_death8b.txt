@@ -1,0 +1,56 @@
+### PART 1: right-side rows with jmax=34 (z0 formula, j_max formula fit)
+### z0fit = m-b-1, jmaxfit = floor(z0fit/2)+4
+b=1 m=  1: OTHER z0=7 jm=7 (fit -1,3)
+b=1 m=  2: OTHER z0=8 jm=8 (fit 0,4)
+b=1 m=  3: OTHER z0=7 jm=7 (fit 1,4)
+b=1 m=  4: OTHER z0=8 jm=7 (fit 2,5)
+b=1 m=  5: OTHER z0=7 jm=7 (fit 3,5)
+b=1 m=  6: OTHER z0=8 jm=8 (fit 4,6)
+b=1 m=  7: OTHER z0=7 jm=7 (fit 5,6)
+b=1 m=  8: OTHER z0=None jm=7 (fit 6,7)
+b=2 m=  2: OTHER z0=7 jm=7 (fit -1,3)
+b=2 m=  3: OTHER z0=8 jm=7 (fit 0,4)
+b=2 m=  4: OTHER z0=7 jm=7 (fit 1,4)
+b=2 m=  5: OTHER z0=8 jm=8 (fit 2,5)
+b=2 m=  6: OTHER z0=7 jm=7 (fit 3,5)
+b=2 m=  7: OTHER z0=None jm=7 (fit 4,6)
+b=2 m=  9: OTHER z0=None jm=7 (fit 6,7)
+b=3 m=  3: OTHER z0=7 jm=7 (fit -1,3)
+b=3 m=  4: OTHER z0=8 jm=8 (fit 0,4)
+b=3 m=  5: OTHER z0=7 jm=7 (fit 1,4)
+b=3 m=  6: OTHER z0=None jm=7 (fit 2,5)
+b=3 m= 10: OTHER z0=None jm=7 (fit 6,7)
+b=4 m=  4: OTHER z0=7 jm=7 (fit -1,3)
+b=4 m=  5: OTHER z0=None jm=7 (fit 0,4)
+b=4 m= 11: OTHER z0=None jm=7 (fit 6,7)
+b=5 m= 12: OTHER z0=None jm=7 (fit 6,7)
+b=6 m= 13: OTHER z0=None jm=7 (fit 6,7)
+part1: rows=255 formula-mismatches=25
+
+### PART 2: band-edge sparse check b=1, m=40..64, jmax=40
+m= 40: z0=38 j_max=23 fit(z0=m-2, jm=z0//2+4)=23
+m= 44: z0=42 j_max=25 fit(z0=m-2, jm=z0//2+4)=25
+m= 48: z0=46 j_max=27 fit(z0=m-2, jm=z0//2+4)=27
+m= 52: z0=50 j_max=29 fit(z0=m-2, jm=z0//2+4)=29
+m= 56: z0=54 j_max=31 fit(z0=m-2, jm=z0//2+4)=31
+m= 60: z0=58 j_max=33 fit(z0=m-2, jm=z0//2+4)=33
+m= 64: z0=62 j_max=35 fit(z0=m-2, jm=z0//2+4)=35
+
+### PART 3: holdout b=7..10
+b=7 m= 14: MISMATCH z0=None jm=7 (fit 6,7)
+b=8 m= 15: MISMATCH z0=None jm=7 (fit 6,7)
+b=9 m= 16: MISMATCH z0=None jm=7 (fit 6,7)
+b=10 m= 17: MISMATCH z0=None jm=7 (fit 6,7)
+part3 holdout: rows=150 mismatches=4
+
+### PART 4: dead-hole map (jm=None within jmax=24), b=1..10
+b= 1: dead rows m in []
+b= 2: dead rows m in [8]
+b= 3: dead rows m in [7, 8, 9]
+b= 4: dead rows m in [6, 7, 8, 9, 10]
+b= 5: dead rows m in [5, 6, 7, 8, 9, 10, 11]
+b= 6: dead rows m in [6, 7, 8, 9, 10, 11, 12]
+b= 7: dead rows m in [7, 8, 9, 10, 11, 12, 13]
+b= 8: dead rows m in [8, 9, 10, 11, 12, 13, 14]
+b= 9: dead rows m in [9, 10, 11, 12, 13, 14, 15]
+b=10: dead rows m in [10, 11, 12, 13, 14, 15, 16]
