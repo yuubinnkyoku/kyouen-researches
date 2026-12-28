@@ -1,0 +1,715 @@
+{
+  "status": "PASS",
+  "boards": [
+    {
+      "m": 1,
+      "n": 6,
+      "D": 75,
+      "xs": [
+        28
+      ],
+      "ys": [
+        3,
+        15,
+        23,
+        24,
+        45,
+        60
+      ],
+      "attempt": 1,
+      "quadruples": 15,
+      "forbidden": 15
+    },
+    {
+      "m": 2,
+      "n": 2,
+      "D": 6,
+      "xs": [
+        3,
+        4
+      ],
+      "ys": [
+        1,
+        4
+      ],
+      "attempt": 1,
+      "quadruples": 1,
+      "forbidden": 1
+    },
+    {
+      "m": 2,
+      "n": 6,
+      "D": 1996,
+      "xs": [
+        110,
+        1382
+      ],
+      "ys": [
+        155,
+        756,
+        944,
+        1252,
+        1456,
+        1619
+      ],
+      "attempt": 1,
+      "quadruples": 495,
+      "forbidden": 45
+    },
+    {
+      "m": 3,
+      "n": 3,
+      "D": 510,
+      "xs": [
+        92,
+        344,
+        345
+      ],
+      "ys": [
+        193,
+        216,
+        409
+      ],
+      "attempt": 1,
+      "quadruples": 126,
+      "forbidden": 9
+    },
+    {
+      "m": 3,
+      "n": 4,
+      "D": 1989,
+      "xs": [
+        581,
+        1103,
+        1164
+      ],
+      "ys": [
+        152,
+        182,
+        713,
+        1312
+      ],
+      "attempt": 1,
+      "quadruples": 495,
+      "forbidden": 21
+    },
+    {
+      "m": 4,
+      "n": 4,
+      "D": 7292,
+      "xs": [
+        3216,
+        3688,
+        4270,
+        4977
+      ],
+      "ys": [
+        569,
+        3630,
+        3648,
+        4547
+      ],
+      "attempt": 1,
+      "quadruples": 1820,
+      "forbidden": 44
+    },
+    {
+      "m": 4,
+      "n": 5,
+      "D": 19396,
+      "xs": [
+        2457,
+        3609,
+        6615,
+        8992
+      ],
+      "ys": [
+        11331,
+        12517,
+        16379,
+        17538,
+        19197
+      ],
+      "attempt": 1,
+      "quadruples": 4845,
+      "forbidden": 85
+    },
+    {
+      "m": 5,
+      "n": 5,
+      "D": 50620,
+      "xs": [
+        19501,
+        36154,
+        38989,
+        42364,
+        43644
+      ],
+      "ys": [
+        9642,
+        14187,
+        17341,
+        24623,
+        26397
+      ],
+      "attempt": 1,
+      "quadruples": 12650,
+      "forbidden": 150
+    },
+    {
+      "m": 5,
+      "n": 6,
+      "D": 109645,
+      "xs": [
+        12549,
+        33261,
+        84598,
+        101307,
+        102787
+      ],
+      "ys": [
+        17969,
+        89814,
+        98404,
+        101281,
+        101323,
+        104517
+      ],
+      "attempt": 1,
+      "quadruples": 27405,
+      "forbidden": 255
+    },
+    {
+      "m": 7,
+      "n": 7,
+      "D": 847546,
+      "xs": [
+        2694,
+        125850,
+        173158,
+        226190,
+        528948,
+        621322,
+        780662
+      ],
+      "ys": [
+        146784,
+        475843,
+        552439,
+        557637,
+        691924,
+        797830,
+        818710
+      ],
+      "attempt": 1,
+      "quadruples": 211876,
+      "forbidden": 931
+    },
+    {
+      "m": 7,
+      "n": 8,
+      "D": 1469209,
+      "xs": [
+        118744,
+        276235,
+        277079,
+        626572,
+        716662,
+        736693,
+        1172500
+      ],
+      "ys": [
+        193309,
+        524945,
+        730837,
+        809048,
+        893278,
+        1022871,
+        1238180,
+        1255506
+      ],
+      "attempt": 1,
+      "quadruples": 367290,
+      "forbidden": 1358
+    }
+  ],
+  "constructions": [
+    {
+      "k": 7,
+      "edges": 21,
+      "pair_checks": 21
+    },
+    {
+      "k": 8,
+      "edges": 24,
+      "pair_checks": 28
+    },
+    {
+      "k": 9,
+      "edges": 27,
+      "pair_checks": 36
+    },
+    {
+      "k": 10,
+      "edges": 30,
+      "pair_checks": 45
+    },
+    {
+      "k": 11,
+      "edges": 33,
+      "pair_checks": 55
+    },
+    {
+      "k": 12,
+      "edges": 36,
+      "pair_checks": 66
+    },
+    {
+      "k": 13,
+      "edges": 39,
+      "pair_checks": 78
+    },
+    {
+      "k": 14,
+      "edges": 42,
+      "pair_checks": 91
+    },
+    {
+      "k": 15,
+      "edges": 45,
+      "pair_checks": 105
+    },
+    {
+      "k": 16,
+      "edges": 48,
+      "pair_checks": 120
+    },
+    {
+      "k": 17,
+      "edges": 51,
+      "pair_checks": 136
+    },
+    {
+      "k": 18,
+      "edges": 54,
+      "pair_checks": 153
+    },
+    {
+      "k": 19,
+      "edges": 57,
+      "pair_checks": 171
+    },
+    {
+      "k": 20,
+      "edges": 60,
+      "pair_checks": 190
+    },
+    {
+      "k": 21,
+      "edges": 63,
+      "pair_checks": 210
+    },
+    {
+      "k": 22,
+      "edges": 66,
+      "pair_checks": 231
+    },
+    {
+      "k": 23,
+      "edges": 69,
+      "pair_checks": 253
+    },
+    {
+      "k": 24,
+      "edges": 72,
+      "pair_checks": 276
+    },
+    {
+      "k": 25,
+      "edges": 75,
+      "pair_checks": 300
+    },
+    {
+      "k": 26,
+      "edges": 78,
+      "pair_checks": 325
+    },
+    {
+      "k": 27,
+      "edges": 81,
+      "pair_checks": 351
+    },
+    {
+      "k": 28,
+      "edges": 84,
+      "pair_checks": 378
+    },
+    {
+      "k": 29,
+      "edges": 87,
+      "pair_checks": 406
+    },
+    {
+      "k": 30,
+      "edges": 90,
+      "pair_checks": 435
+    },
+    {
+      "k": 31,
+      "edges": 93,
+      "pair_checks": 465
+    },
+    {
+      "k": 32,
+      "edges": 96,
+      "pair_checks": 496
+    },
+    {
+      "k": 33,
+      "edges": 99,
+      "pair_checks": 528
+    },
+    {
+      "k": 34,
+      "edges": 102,
+      "pair_checks": 561
+    },
+    {
+      "k": 35,
+      "edges": 105,
+      "pair_checks": 595
+    },
+    {
+      "k": 36,
+      "edges": 108,
+      "pair_checks": 630
+    },
+    {
+      "k": 37,
+      "edges": 111,
+      "pair_checks": 666
+    },
+    {
+      "k": 38,
+      "edges": 114,
+      "pair_checks": 703
+    },
+    {
+      "k": 39,
+      "edges": 117,
+      "pair_checks": 741
+    },
+    {
+      "k": 40,
+      "edges": 120,
+      "pair_checks": 780
+    },
+    {
+      "k": 41,
+      "edges": 123,
+      "pair_checks": 820
+    },
+    {
+      "k": 42,
+      "edges": 126,
+      "pair_checks": 861
+    },
+    {
+      "k": 43,
+      "edges": 129,
+      "pair_checks": 903
+    },
+    {
+      "k": 44,
+      "edges": 132,
+      "pair_checks": 946
+    },
+    {
+      "k": 45,
+      "edges": 135,
+      "pair_checks": 990
+    },
+    {
+      "k": 46,
+      "edges": 138,
+      "pair_checks": 1035
+    },
+    {
+      "k": 47,
+      "edges": 141,
+      "pair_checks": 1081
+    },
+    {
+      "k": 48,
+      "edges": 144,
+      "pair_checks": 1128
+    },
+    {
+      "k": 49,
+      "edges": 147,
+      "pair_checks": 1176
+    },
+    {
+      "k": 50,
+      "edges": 150,
+      "pair_checks": 1225
+    },
+    {
+      "k": 51,
+      "edges": 153,
+      "pair_checks": 1275
+    },
+    {
+      "k": 52,
+      "edges": 156,
+      "pair_checks": 1326
+    },
+    {
+      "k": 53,
+      "edges": 159,
+      "pair_checks": 1378
+    },
+    {
+      "k": 54,
+      "edges": 162,
+      "pair_checks": 1431
+    },
+    {
+      "k": 55,
+      "edges": 165,
+      "pair_checks": 1485
+    },
+    {
+      "k": 56,
+      "edges": 168,
+      "pair_checks": 1540
+    },
+    {
+      "k": 57,
+      "edges": 171,
+      "pair_checks": 1596
+    },
+    {
+      "k": 58,
+      "edges": 174,
+      "pair_checks": 1653
+    },
+    {
+      "k": 59,
+      "edges": 177,
+      "pair_checks": 1711
+    },
+    {
+      "k": 60,
+      "edges": 180,
+      "pair_checks": 1770
+    },
+    {
+      "k": 61,
+      "edges": 183,
+      "pair_checks": 1830
+    },
+    {
+      "k": 62,
+      "edges": 186,
+      "pair_checks": 1891
+    },
+    {
+      "k": 63,
+      "edges": 189,
+      "pair_checks": 1953
+    },
+    {
+      "k": 64,
+      "edges": 192,
+      "pair_checks": 2016
+    },
+    {
+      "k": 65,
+      "edges": 195,
+      "pair_checks": 2080
+    },
+    {
+      "k": 66,
+      "edges": 198,
+      "pair_checks": 2145
+    },
+    {
+      "k": 67,
+      "edges": 201,
+      "pair_checks": 2211
+    },
+    {
+      "k": 68,
+      "edges": 204,
+      "pair_checks": 2278
+    },
+    {
+      "k": 69,
+      "edges": 207,
+      "pair_checks": 2346
+    },
+    {
+      "k": 70,
+      "edges": 210,
+      "pair_checks": 2415
+    },
+    {
+      "k": 71,
+      "edges": 213,
+      "pair_checks": 2485
+    },
+    {
+      "k": 72,
+      "edges": 216,
+      "pair_checks": 2556
+    },
+    {
+      "k": 73,
+      "edges": 219,
+      "pair_checks": 2628
+    },
+    {
+      "k": 74,
+      "edges": 222,
+      "pair_checks": 2701
+    },
+    {
+      "k": 75,
+      "edges": 225,
+      "pair_checks": 2775
+    },
+    {
+      "k": 76,
+      "edges": 228,
+      "pair_checks": 2850
+    },
+    {
+      "k": 77,
+      "edges": 231,
+      "pair_checks": 2926
+    },
+    {
+      "k": 78,
+      "edges": 234,
+      "pair_checks": 3003
+    },
+    {
+      "k": 79,
+      "edges": 237,
+      "pair_checks": 3081
+    },
+    {
+      "k": 80,
+      "edges": 240,
+      "pair_checks": 3160
+    },
+    {
+      "k": 81,
+      "edges": 243,
+      "pair_checks": 3240
+    },
+    {
+      "k": 82,
+      "edges": 246,
+      "pair_checks": 3321
+    },
+    {
+      "k": 83,
+      "edges": 249,
+      "pair_checks": 3403
+    },
+    {
+      "k": 84,
+      "edges": 252,
+      "pair_checks": 3486
+    },
+    {
+      "k": 85,
+      "edges": 255,
+      "pair_checks": 3570
+    },
+    {
+      "k": 86,
+      "edges": 258,
+      "pair_checks": 3655
+    },
+    {
+      "k": 87,
+      "edges": 261,
+      "pair_checks": 3741
+    },
+    {
+      "k": 88,
+      "edges": 264,
+      "pair_checks": 3828
+    },
+    {
+      "k": 89,
+      "edges": 267,
+      "pair_checks": 3916
+    },
+    {
+      "k": 90,
+      "edges": 270,
+      "pair_checks": 4005
+    },
+    {
+      "k": 91,
+      "edges": 273,
+      "pair_checks": 4095
+    },
+    {
+      "k": 92,
+      "edges": 276,
+      "pair_checks": 4186
+    },
+    {
+      "k": 93,
+      "edges": 279,
+      "pair_checks": 4278
+    },
+    {
+      "k": 94,
+      "edges": 282,
+      "pair_checks": 4371
+    },
+    {
+      "k": 95,
+      "edges": 285,
+      "pair_checks": 4465
+    },
+    {
+      "k": 96,
+      "edges": 288,
+      "pair_checks": 4560
+    },
+    {
+      "k": 97,
+      "edges": 291,
+      "pair_checks": 4656
+    },
+    {
+      "k": 98,
+      "edges": 294,
+      "pair_checks": 4753
+    },
+    {
+      "k": 99,
+      "edges": 297,
+      "pair_checks": 4851
+    },
+    {
+      "k": 100,
+      "edges": 300,
+      "pair_checks": 4950
+    }
+  ],
+  "totals": {
+    "boards": 11,
+    "quadruples": 627018,
+    "forbidden": 2914,
+    "constructions": 94,
+    "pair_checks": 166615
+  }
+}
