@@ -146,3 +146,38 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER4 stake (1215z lane, 2026-12-28 13:04Z)
+
+- Orphan basis: last 34848 publish ck7 d9970448 06:57:11Z
+  (10/62), ~6h05m silence vs the ~120 min orphan bar at the
+  13:03Z pre-stake re-check. The takeover owner (0500z lane,
+  runner r4) is dead: the 14th/15th/16th-wave env resets
+  (~07:21Z/~08:38Z/~09:21Z, per the 0738z/0930z lane recovery
+  commits) killed the co-running sandboxes with no 34848
+  recovery publish (the same wave basis as the 34070 takeover5
+  and 34849 takeover3 stakes). In-flight 938947 + 916139 have
+  no done markers on main - resume-safe cold re-measurement.
+- Bridge: 81/81 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34848 acd72b43 prestage pin).
+  Fixed audit 10/10 PASS 0 FAIL on the bridged state
+  (root-level copy invocation via temporary scripts/input +
+  scripts/output symlinks, removed after the run, script
+  unmodified).
+- k18cal TAKEOVER4 bracket PASS 13:03:35Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean).
+- Runner r5 relaunch after this stake (parallel_slice_34848.sh,
+  maxpar 1 - this host also runs the 34070 runner r10 maxpar 1
+  and the 34849 runner r4 maxpar 1, 3 node processes on 2
+  cores within the ~4-parallel lane guideline; STOP_AT_WIN,
+  budget 100000s, setsid detached; 938947 cold re-measured
+  first, legal probe 112=112 PASS).
+- 34848 measurement ownership moves to the 1215z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
