@@ -460,3 +460,12 @@
   23 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 21:29Z ck14 (2050z lane, r13): +6806 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 6,236,901 4/4, third A/B pair-identical
+  7,381,670 clean, legal 108=108) -> 24/62, 24 LOSS(2), WIN 0; fixed
+  audit 24/24 PASS 0 FAIL (audit-ck14-2050z.log). 956122 resume in
+  flight, b2 @30M done 21:26:51Z INDET budget-exact (gate-956122.txt
+  partial published, evidence protection); 707461 cold launched
+  21:27:39Z. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
