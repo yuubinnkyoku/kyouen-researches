@@ -36,3 +36,10 @@ verify_two_value.py、outputs、engine.py)。
   の完全法則化が唯一の残りピース。これができれば吸収補題が
   R 帰納で証明され、odd 行全体 (K3718/K3719 の b=1 行) が確定。
 - s 偶の左部 (m≤s+1) の法則化 (A_{s+1} alive 半直線の影響)。
+
+## 追試 (同セッション続き)
+
+K3720 出版後、法則を大きい未触測の s で純ホールドアウト検証
+(holdout_two_value.py): s=13,15 右部法則 / s=12,14 二分法 /
+s=17 collapse / s=15,17 偶数行縮退。全 BAD=0、縮退の相違列
+(misfire j=1 / E-F j=2) も予測どおり。NOTES・K item に反映。

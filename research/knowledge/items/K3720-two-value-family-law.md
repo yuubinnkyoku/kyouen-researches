@@ -34,6 +34,12 @@ artifacts:
 - path: research/experiments/cm7-twovalue-2230z-20261228/output/verify_two_value.txt
   role: output
   note: 検証ログ (ALL PASS)
+- path: research/experiments/cm7-twovalue-2230z-20261228/holdout_two_value.py
+  role: verification
+  note: 純ホールドアウト拡張 (s=13,15 右部法則 / s=12,14 二分法 / s=17 collapse / s=15,17 偶数行縮退)。全 BAD=0、縮退の相違列予測 (j=1 / j=2) も的中
+- path: research/experiments/cm7-twovalue-2230z-20261228/output/holdout_two_value.txt
+  role: output
+  note: ホールドアウトログ (ALL PASS)
 ---
 
 # 2 値族 T_s の統一法則・奇数行 collapse・sharp 吸収補題
@@ -71,8 +77,10 @@ artifacts:
 ## エピステミック状態
 
 経験的・検証済み (有限域、engine pin 447f639d)。全称主張なし。
-吸収補題が証明されれば odd 行全体 (= K3718/K3719 の b=1 行) が
-証明済み境界の帰納で確定する。
+s ≤ 11/10 で固定した法則は s=13..17 の純ホールドアウトでも全件
+PASS (右部法則・二分法・collapse・偶数行縮退)。吸収補題が証明
+されれば odd 行全体 (= K3718/K3719 の b=1 行) が証明済み境界の
+帰納で確定する。
 
 ## 次課題
 
