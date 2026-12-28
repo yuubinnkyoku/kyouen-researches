@@ -20,3 +20,10 @@
   2/62 done, 2 LOSS(2), WIN 0; 962220 + 957064 in flight
   (runner r1, dual keys priority 44/69 - all four duals
   measured in the first two waves).
+- 01:40:04Z k18cal TAKEOVER2 PASS (0020z lane orphan takeover,
+  last publish ck1 23:40:00Z, ~120 min silence, no SHA drift;
+  gate pp1/pp2 node-exact 2,794,769 result=2 both passes;
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean). Bridge 29/29 git-blob-exact, fixed audit 2/2 PASS
+  0 FAIL. Published tally stays 2/62, 2 LOSS(2), WIN 0;
+  962220 + 957064 cold next (runner r2).
