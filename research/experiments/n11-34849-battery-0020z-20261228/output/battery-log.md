@@ -215,3 +215,11 @@
   resume-safe cold. Runner r5 maxpar 1 relaunched 14:00:43Z
   (961771 cold, legal 107=107 PASS). Published tally stays
   23/62, 23 LOSS(2), WIN 0.
+- 14:21Z ck15 (r5, 1315z lane): keys 24/62 - +961771
+  LOSS(2) @15M standard clean (cold re-measure of the 1215z
+  r4-death in-flight key; gate pp1-pp4 node-exact 6,107,146
+  4/4 result=2, third A/B pair-identical 7,144,587 clean
+  result=2 - gate/third verdict concordant; legal 107=107
+  PASS). 24 LOSS(2), WIN 0; fixed audit 24/24 PASS 0 FAIL
+  (audit-ck15-1315z.log). Runner r5 continues: next key
+  launching, STOP_AT_WIN active.
