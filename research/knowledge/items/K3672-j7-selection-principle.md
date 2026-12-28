@@ -4,7 +4,7 @@ title: "J=7 固定点の選択原理の解決: 候補分類定理 CLS + 単一�
 kind: proposition
 status: computed
 topics: [grundy, residual-games]
-aliases: [selection principle, single-cell law, candidate classification, spike walk, pre-stable line, family criterion, spike CA]
+aliases: [selection principle, single-cell law, candidate classification, spike walk, pre-stable line, family criterion, spike CA, CLS-N, infertile-child classification]
 relations:
 - type: extends
   target: K3670
@@ -18,7 +18,13 @@ relations:
 artifacts:
 - path: research/experiments/j7-stability-1650z-20261228/PROOF-K3672-SEL.md
   role: proof
-  note: §1 定理 CLS (候補分類、数値子のみ、行ごとの REC 計算で証明) + §2 定理 SEL (単一セル法則、条件付き証明 + 全選択肢の直接再計算による機構検証 109/109) + §3 系 FAM + §4 ウォーク観察 + §5 検証設計 + §6 open
+  note: §1 定理 CLS (候補分類、数値子のみ、行ごとの REC 計算で証明) + §2 定理 SEL (単一セル法則、条件付き証明 + 全選択肢の直接再計算による機構検証 109/109) + §3 系 FAM + §4 ウォーク観察 + §5 検証設計 + §6 open + §7 CLS-N (不妊子 812 コアへの拡張、REC 計算で証明、TOTAL BAD=0)
+- path: research/experiments/j7-stability-1650z-20261228/clsx.py
+  role: verifier
+  note: CLS-N 検証器。V1 + CLS-N (不妊子持ち 812 コア、census {∅:529, {0}:132, {1}:151}、不可能 S は 0 発生、cons 一意 812/812、ez 一致) + CLS 回帰 (762 コア)。TOTAL BAD=0
+- path: research/experiments/j7-stability-1650z-20261228/output/output_clsx.txt
+  role: output
+  note: CLS-N の実行記録 (TOTAL BAD=0)
 - path: research/experiments/j7-stability-1650z-20261228/sel3.py
   role: verifier
   note: 決定版 fail-closed 検証器。V1 + CLS (762 コア 0 bad) + SEL (109 コア、選択肢集合の直接検証で 0 fail) + FAM (98=98) + WLK (79 ウォーク 0 違反)。TOTAL BAD=0
@@ -39,7 +45,7 @@ artifacts:
   note: 第 1 仮説の失敗記録 (S1 24 fail / S3 85 fail)
 - path: research/experiments/j7-stability-1650z-20261228/MANIFEST-sha256
   role: manifest
-  note: 14 エントリ (K3670 7 + K3672 7)
+  note: 16 エントリ (K3670 7 + K3672 9)
 date: 2026-12-28
 ---
 
@@ -94,10 +100,26 @@ K3670 の固定点理論 (候補集合・不妊判定・族分類) の最後の
 ロック)。(k,z) 平面のこのダイナミクス (spike CA) が、単一セル
 を engine なしで予測する最後の障害。
 
+**(5) 定理 CLS-N (不妊子への拡張、証明あり、clsx.py)**: A子に
+不妊子 (z*=None, 全位置で 1⊕σ を寄与) を 1つ以上持つ 812 コア
+では、数値子の z* 集合 S は **∅, {0}, {1} のいずれかしか
+存在せず**、cons は S だけで完全決定・常に一意: S=∅/{0} ⟹
+cons={None} (コア不妊、ez=None)、S={1} ⟹ cons={0} (ez=0)、
+その他の S は存在しない (0/812)。機構: 不妊子のため p=c+1 は
+z=0 で mex{σ,1⊕σ}=2 で即死、p=c-1 は c>=2 で死に、生き残る
+のは c=1 の p=0 (スパイクが z=0 に落ちる) と p=None だけ。
+「その他の S」があれば cons=∅ となり V2/V3 と矛盾するため
+存在し得ない (安定性予想の下)。帰結: (i) 不妊子持ちコアの
+cons は常に一意 — sel.py の「None+x cores: 0」の説明、
+(ii) 2候補コアは全員数値子のみ、**1574 コア全数の候補分類が
+閉じた**、(iii) 不妊は孫に伝播するには数値子がすべて z*=0
+であることが必要。
+
 ## 限界
 
-- 有限検証は s <= 24。CLS の証明は数値子のみ (不妊子を含む
-  812 コアは対象外、V3 が不妊側を担当)。
+- 有限検証は s <= 24。CLS+CLS-N で 1574 コア全数の候補分類は
+  閉じた (数値子のみ CLS 762 + 不妊子持ち CLS-N 812)。
+  CLS-N の「不可能 S」の全称性は安定性予想に条件付き。
 - SEL の全称証明は「pre-stable 子の (k₀, c-1) での寄与 σ」に
   条件付き。機構自体は 109/109 で直接検証済み。
 - 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
