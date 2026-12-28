@@ -514,3 +514,20 @@
   (954144 WIN row, manually verified two-impl concordant);
   k18cal END PASS (gate 2,794,769 node-exact x2, third
   3,206,199 / ttOv 66,792).
+
+Corrigendum (1335z lane, 2026-12-28, third-party raw audit):
+the closure publish's merged raw-gate-passes.txt was truncated -
+180/204 replay rows, ending mid-954143 with a dangling pp1
+comment header, missing the last 6 done keys in priority order
+(954143 954142 954141 954139 954144 954140) including the WIN
+child 954144 - inconsistent with the closure commit 3246dd0b's
+"merge 204 gate rows". Found by the 1335z third-party raw audit
+(fresh parser; per-key gate files verified complete for all 6).
+Fix: raw-gate-passes.txt rebuilt as the pure concatenation of
+the published 45-key prefix and the six published per-key gate
+files in kit priority order (72,617 bytes, 204 replay rows),
+matching the closure commit's row count. No per-key file, done
+marker, verdict CSV, or other closure artifact modified.
+raw-third.txt was already complete (104 rows). 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
