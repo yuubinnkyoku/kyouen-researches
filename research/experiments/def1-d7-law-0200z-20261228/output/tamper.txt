@@ -1,0 +1,10 @@
+== TAMPER negative controls for claims_def1d7.js (census s=11..24, expect all DETECTED) ==
+T1 m1 m=3 -> 0: tot=7199 bad=14 [DETECTED]
+T2 p2 j=2 -> 0: tot=7199 bad=14 [DETECTED]
+T3 p3 r0/r1 flip: tot=7199 bad=5 [DETECTED]
+T4 mu4/5 flip: tot=7199 bad=604 [DETECTED]
+T5 mu3 r2 -> 0: tot=7199 bad=184 [DETECTED]
+T6 mu2 r0 k=1 flip: tot=7199 bad=203 [DETECTED]
+T7 mu2 r0 R=[4] -> 1: tot=7199 bad=7 [DETECTED]
+(node:5469) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

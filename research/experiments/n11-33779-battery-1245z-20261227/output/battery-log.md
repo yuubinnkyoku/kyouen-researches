@@ -311,3 +311,47 @@
   STOP_AT_WIN, budget 100000s, setsid detached); measurement
   ownership moves to the 0220z sandbox lineage, foreign publish
   triggers yield.
+- 02:47:23Z KEY_DONE 945108 (r8, cold re-measure of the r7-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 2,437,629 4/4 result=2 (budget-exact); third A/B
+  pair-identical 2,797,416 / ttHits 1,576,006 / ttOv 23,499
+  clean; legal 100=100. Non-dual key.
+- 36/62 done, 36 LOSS(2), WIN 0; fixed audit 36/36 PASS 0 FAIL;
+  runner r8 continues (927764 + 884433 in flight), STOP_AT_WIN
+  active.
+- 02:50:39Z KEY_DONE 927764 (r8, cold re-measure of the r7-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 3,677,299 4/4 result=2 (budget-exact); third A/B
+  pair-identical 4,238,899 / ttHits 2,344,371 / ttOv 419,183
+  clean; legal 107=107. Non-dual key. Both r7-death in-flight
+  keys (927764 + 945108) now recovered cold by r8.
+- 37/62 done, 37 LOSS(2), WIN 0; fixed audit 37/37 PASS 0 FAIL;
+  runner r8 continues (884433 + 836184 in flight), STOP_AT_WIN
+  active.
+- 03:05:34Z KEY_DONE 884433 (r8): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,408,094 4/4 result=2 (budget-exact);
+  third A/B pair-identical 7,481,421 / ttHits 3,903,122 / ttOv
+  3,287,956 clean; legal 109=109. Non-dual key.
+- 38/62 done, 38 LOSS(2), WIN 0; fixed audit 38/38 PASS 0 FAIL;
+  runner r8 continues (836184 + 768204 in flight), STOP_AT_WIN
+  active.
+- 03:07:53Z KEY_DONE 836184 (r8): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,037,867 4/4 result=2 (budget-exact);
+  third A/B pair-identical 7,079,826 / ttHits 3,834,656 / ttOv
+  2,888,539 clean; legal 102=102. Non-dual key.
+- 39/62 done, 39 LOSS(2), WIN 0; fixed audit 39/39 PASS 0 FAIL;
+  runner r8 continues (768204 + 677215 in flight), STOP_AT_WIN
+  active.
+- ~03:24Z env reset (11th documented wave) killed runner r8
+  mid-flight with the session sandbox (in-flight 768204 + 677215
+  resume-safe cold; zero published-evidence loss, ck23 42d79b37
+  39/62). Recovery: kit re-bridged 214/214 git-blob-exact, engine
+  pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce), k18cal RECOVERY5 bracket PASS 03:40:13Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean), fixed audit
+  39/39 PASS 0 FAIL; runner r9 relaunch 03:41:04Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 768204 + 677215
+  cold. Mid-battery closure-pipeline dry-run at 39 keys: merge_raw
+  156 gate rows / 78 third rows, build_verdict 39 rows, 0
+  gate==third mismatches, all verdict=2.
