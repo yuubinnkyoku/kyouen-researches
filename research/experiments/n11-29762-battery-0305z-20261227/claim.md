@@ -627,3 +627,32 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
 - 496101 is adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right. 11x11 empty board UNKNOWN;
   verdicts NOT consumed.
+
+## Closure addendum 2 - 60M supp third + k18cal END (1700z lane, 18:43Z)
+
+- 496101 supplementary 60M third pair COMPLETE: A60/B60 @60M cap
+  pair-identical (nodes 15,239,233 both runs, only wallS differs
+  129.50/137.16), result=1 (WIN), clean, budget 30,899,481 -
+  the build_verdict third-INDET-at-30M-escalated-60M-supp path.
+  Two-impl concordance for the 496101 WIN now HOLDS: gate b1-b4
+  @30M result=1 node-exact 25,564,878 4/4 + third A60/B60 @60M
+  result=1 pair-identical. THIRD60_END 18:40:21Z.
+- costchild-verdict-29762.csv rebuilt: 19 rows, 0 gate-vs-third
+  mismatches, 0 pair mismatches (496101 note
+  third-INDET-at-30M-escalated-60M-supp; 792863 note
+  third-INDET-at-gate-cap-escalated-30M, resolved @30M).
+- Final fixed audit (audit-closure-1843z.log): 18 PASS +
+  FAIL 496101: WIN-gate-row; WIN-third-row; A30-result-vs-gate(0
+  vs 1) - all three are the known 0-WIN invariant limit of the
+  LOSS-phase audit script plus its missing 60M-supp branch (the
+  audit predates the supp pattern; build_verdict implements it);
+  manual two-impl concordant verification above, 33779 3246dd0b /
+  34839 98b887a2 / 8459 convention.
+- k18cal END PASS 18:39:23Z: gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes (pin 88,0,15000000,2,2794769), third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean (pin
+  third,k18cal,5,88,88,2,3206199,1825665).
+- merge_raw final: 90 gate / 44 third rows.
+- 496101 remains adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed.
