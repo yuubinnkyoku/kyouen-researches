@@ -87,3 +87,14 @@
   pair-identical 7,239,483 / ttHits 3,850,635 clean result=2;
   legal 110=110 PASS). 11/62 done, 11 LOSS(2), WIN 0; 904514 +
   961495 in flight (runner r2); fixed audit 11/11 PASS 0 FAIL.
+- 02:02:58Z 904514 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 9,616,960 4/4 result=2; third A/B
+  pair-identical 11,787,524 / ttHits 5,982,548 clean result=2;
+  legal PASS). 12/62 done, 12 LOSS(2), WIN 0.
+- 02:14:49Z 958578 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,334,939 4/4 result=2; third A/B
+  pair-identical 7,283,024 / ttHits 3,902,400 clean result=2;
+  legal PASS). 13/62 done, 13 LOSS(2), WIN 0; 961495 (legal
+  probe hang killed at 02:13:39Z after complete output,
+  gate resumed) + 955970 in flight (runner r2); fixed audit
+  13/13 PASS 0 FAIL.
