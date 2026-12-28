@@ -1,0 +1,98 @@
+claim (1905z lane, 1910z stake): class-10897 battery - u63-band
+viable_rank 216 = 10897@63 from-scratch battery (fourth u63-band
+battery).
+
+- Queue state at stake: rank 216 = 10897@63 per the 1450z u63 band
+  scan (n11-next-bracket-r6-u63-bandscan-1450z-20261228; 63
+  unknown, groups_served 3; the u62 per-class summary ends at rank
+  211, so 10897 carries no prior claim from any band worklist).
+  Rank 215 = 9486 is one of the 7 citation-closable new classes
+  (9486/16211/16865/20114/23768/33006/33879, 1515z xcheck + 1530z
+  third-party confirmation) and is NOT staked, left for
+  chain-owner citation adjudication; 10897 is not
+  citation-closable (0 of the 133-key WIN universe
+  1530z-corrected registry serves 10897 - independently
+  cross-checked this session against win-kids-registry-assembled-
+  1450z.csv: 0 intersection with the 63-key set). Fleet at
+  19:07Z 2026-12-28: 26781 in flight by the 1700z lane (ck45
+  15321cfe 18:44:24Z, 62 keys measured incl. 810161
+  INDET-at-30M with the supp60 third addendum 78ac7679 18:52:48Z
+  - gate@60M escalation is the next lane's / chain owner's
+  call), 29762 CLOSED by the 1855z lane (STOP_AT_WIN terminal
+  19/62, WIN child 496101 two-impl concordant incl. the 60M supp
+  a350afcb; closure ck2 f5a20a84 + ck3 2fb8ceb5 + third-party
+  xcheck 200788fc 18:46:05Z), 33069 TERMINAL CLOSURE full-LOSS
+  62/62 (ac95c1f5 17:41:59Z, 1700z lane), 34848 + 34070 owned
+  by the 1750z lane (ownership re-claim 3de3e5f9 18:55:45Z;
+  34848 ck33 2ad81136 18:43:58Z 14/62; 34070 ck12 14097456
+  18:44:11Z 22/62), 34849 in flight by the 1630z lane (ck24
+  b80c2e5a 18:03:34Z, 40/62, bar ~20:03Z, not touched), 6526 in
+  flight by the 1807z lane (ck11 132161fd 18:54:34Z, 13/63),
+  9399 owned by the 1807z lane (takeover2 stake 236cb376
+  18:52:08Z + addendum d6056652 18:52:26Z). Earlier u63/u62
+  terminals: 8459 CLOSED STOP_AT_WIN 4/63 WIN child 304116
+  (d39df082 16:17:57Z), 32518 full-LOSS closure 4fce75ee
+  10:14:47Z, 33779 STOP_AT_WIN 51/62 WIN child 954144
+  (3246dd0b 09:59:39Z). Pre-push re-check at main eeecb45a
+  (19:07:37Z): commit search "10897" = 0 battery hits; no 10897
+  claim, experiment directory or battery commit exists.
+- Keys: 63 keys extracted from the published u63 children CSV
+  (research/experiments/n11-next-bracket-r6-u63-bandscan-1450z-
+  20261228/output/band-scan-u63/next-bracket-children-r6-u63.csv,
+  git blob 607a2b14, 906,468 bytes CRLF; fetched via the contents
+  API, 16,029 data rows re-verified, exactly 63 rows serve 10897,
+  matching unknown_r6 63; published priority order 35..14845).
+  keys-10897.txt sha256 2d2e7c05acb358d5ad2d24a22d4f2a26d376dc4
+  1b6c3697dc1e7fea06017195c, legal mean 109.381 (min 88 max 115),
+  0 dup s5_index, 0 dup key, 0 winchild
+  (is_1500z_winchild_key=0 on all 63 rows; independently
+  cross-checked against the 133-key WIN universe - 0
+  intersection).
+- Serves-classes dual keys 5 (the first five of the keyset, so the
+  runner's first wave measures all five): 383892 serves {10897,
+  14425} (priority 35), 218846 serves {6126, 10897} (517), 383887
+  serves {10897, 11868} (518), 348845 serves {10897, 13547} (519),
+  167164 serves {4933, 10897} (660). Partners 11868 (rank 217)
+  and 14425 (rank 223) are u63-new (no kits exist); 6126
+  (62-unknown rank 142, kit 0057z-20261223), 13547 (61-unknown
+  rank 111, kit 1050z-20261222) and 4933 (62-unknown rank 141,
+  kit 2350z-20261222) are earlier-band classes with closed kits.
+- Prior-measurement disclosure (code search on all 5 dual key
+  strings across research/experiments + direct raw-listing
+  checks of the partner kits): 1 dual key has a published prior
+  measurement - 218846 LOSS(2) @15M in the 6126 kit
+  (n11-6126-battery-0057z-20261223: gate pp1-pp4 node-exact
+  8,478,799 result=2 4/4, third A/B pair-identical 10,184,475
+  clean, legal 104=104, done 21:12:51Z 2026-12-23; the cold
+  re-measure here creates a same-engine cross-kit
+  reproducibility record). 383887/348845/167164/383892 are cold
+  (0 raw hits: 13547 kit raw 48 files contain no 348845 file;
+  4933 kit raw 92 files contain no 167164 file; 11868 and 14425
+  have no kits). The 58 single-service keys are cold by
+  construction (10897 first appears in the u63 band).
+- Kit: sed 9399 -> 10897 from the published 9399 kit state at
+  main eeecb45a (kit lineage 26226 -> ... -> 34839 -> 6526 ->
+  8459 -> 9399 -> 10897; bridge byte-exact: jsreplay/third_impl
+  sha256 pins verified against the 9399 MANIFEST, 6 class
+  scripts inverse-roundtrip-verified byte-exact against the
+  published 9399 MANIFEST sha256 pins, 0 natural 10897 tokens in
+  the source scripts; no content change beyond the class rename -
+  the slice_end denominator stays 63; engine pins unchanged:
+  jsreplay sha256 845856175d... / third_impl 08ea958ff59c... /
+  k18.csv ece228430fce...).
+- k18cal START PASS 19:08:21Z (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes, wall 14s/14s solo; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean).
+- Fixed audit at stake: 0 done keys, PASS=0 FAIL=0 (clean
+  cold-start state; audit_10897.py has the known ROOT-resolution
+  quirk - run from the kit root copy, 0637z lesson;
+  audit-stake-1905z.log).
+- Runner: parallel_slice_10897.sh r1, maxpar 2 (this host runs
+  only this battery at stake - 2 node processes on 2 cores,
+  within the ~4-parallel lane guideline), STOP_AT_WIN, budget
+  100000s, done-marker skip, setsid detached; 383892 + 218846
+  cold first (dual keys priority 35 and 517).
+- 10897 measurement ownership: 1905z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
