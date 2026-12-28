@@ -634,3 +634,13 @@
   pp1-pp4 node-exact 3,051,795 4/4 result=2, third A/B pair-identical
   3,495,416 clean result=2; legal 99=99 PASS). 61st key, cold-start.
   61/62 LOSS(2), WIN 0. 176457 in flight (r17, last key).
+- 17:37:39Z 176457 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 2,122,024 4/4 result=2, third A/B pair-identical
+  2,411,274 clean result=2; legal 108=108 PASS). 62nd key,
+  cold-start. 62/62 LOSS(2), WIN 0 - TERMINAL full-LOSS closure state
+  reached; r17 SLICE_END done=62/62 elapsed=1852s.
+- 17:41:28Z closure pipeline: merge_raw full rebuild (260 gate/124
+  third rows), build_verdict 62 rows 0 mismatches
+  (costchild-verdict-33069.csv), fixed audit 62/62 PASS 0 FAIL,
+  k18cal END bracket PASS. 33069 candidate full-LOSS class closure
+  (adoption-pending, chain-owner adjudication).

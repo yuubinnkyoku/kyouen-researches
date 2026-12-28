@@ -452,3 +452,26 @@ the chain owner's exclusive right.
   on this battery triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+## Closure (1700z lane, 2026-12-28)
+
+- TERMINAL CLOSURE: full-LOSS 62/62 - all 62 keys measured LOSS(2)
+  with no WIN row anywhere in the battery (STOP_AT_WIN never
+  triggered; no stop-first-win marker). Final key 176457 KEY_DONE
+  17:37:39Z LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  2,122,024 4/4 result=2, third A/B pair-identical 2,411,274 clean
+  result=2; legal 108=108 PASS). Runner r17 SLICE_END 17:37:39Z
+  done=62/62 elapsed=1852s.
+- Closure pipeline on this host: merge_raw full rebuild (260 gate
+  rows, 124 third rows in published priority order);
+  build_verdict costchild-verdict-33069.csv 62 rows, 0 gate==third
+  verdict mismatches, 0 pair mismatches; fixed audit 62/62 PASS 0
+  FAIL (audit-closure-1700z.log); k18cal END bracket PASS 17:41:28Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean).
+- 33069 is a candidate full-LOSS class closure (adoption-pending;
+  WIN/LOSS adjudication and class-closure adoption are the chain
+  owner's exclusive right). Serves-closure {16831 32518 32892 33069
+  33072}: the 4 dual keys (546969/937848/943586/945226) all measured
+  LOSS(2) - no witness change for 16831/32518/32892/33072.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
