@@ -539,3 +539,91 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
     result=2 (LOSS) node-exact 24,476,446. b2-b4 + third in flight.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## Reset recovery note (1700z lane, 18:02:23Z)
+
+- ~17:58Z host event: the sandbox environment was RESET mid-session
+  (the second host event of this lane after the ~17:49Z artifact-save
+  failure). The reset deleted the local kit working tree and killed
+  runner r19 (pid 3351) and both workers mid-b3. Locally completed but
+  unpublished b2 rows were lost: 496101 b2 result=1 node-exact
+  25,564,878 (observed 17:52:49Z) and 887629 b2 result=2 node-exact
+  24,476,446 (observed 17:51:46Z) - observed in this session, never
+  published, therefore re-measured cold post-reset.
+- Correction to the evidence-protection note above: its "slice files
+  byte-identical to the r19 state" claim was WRONG. The r20 duplicate
+  launch truncated slice-496101.log / slice-887629.log (the runner's
+  per-key worker stdout redirection), and r19's still-running workers
+  then wrote at stale offsets leaving NUL padding. gate/third/done/
+  legal raws were NOT affected (verified: no duplicate rows, all
+  published rows intact). The truncated slice logs were published as
+  the r20 4-line versions in the evidence-protection commit.
+- Kit restore: full per-key raw set (17 done keys x gate/third/legal/
+  done + the two in-flight keys' published gate/legal files + k18cal
+  raws + 6 class scripts + keys-29762.txt) re-fetched from main;
+  engine sha pins re-verified (jsreplay 845856175d... / third_impl
+  08ea958ff59c... both PASS); fixed audit re-run on the restored
+  state: 17/17 PASS (byte-consistent with the takeover10 publish).
+  Fetch-path lesson: get_file_contents results can carry a connector
+  download-note text element before the resource text; only
+  resource.text must be used (an 81-byte note prefix corrupted the
+  first restore pass, caught by the engine sha pins).
+- Runner r21 (pid 2758) resumed 18:02:23Z from the published b1
+  state (resume-safe skip-grep): 496101 and 887629 cold re-measured
+  b2/b3/b4 @30M + third. b2 reproduced the lost rows EXACTLY
+  (496101 result=1 node-exact 25,564,878; 887629 result=2 node-exact
+  24,476,446) - the WIN candidate node count now reproduced in 5
+  independent engine runs (takeover9 b1/b2 lost rows, r19 b1, r19 b2
+  lost, r21 b1-published/b2/b3/b4).
+- 887629 KEY_DONE 18:27:17Z: full LOSS(2) battery - pp1-pp4 @15M
+  INDET budget-exact, b1-b4 @30M result=2 node-exact 24,476,446 4/4,
+  third A/B @30M pair-identical result=2 (nodes 14,798,289, clean),
+  legal 107. NOT a verdict; adoption-pending.
+- 496101 third A/B @30M both INDET runlimit:cap (nodes 14,822,094
+  budget 30,000,001) -> A30/B30 escalation in flight per the
+  218829/660015/185861 pattern (2200z ck2 precedent).
+- The runner launched 887630 at 18:27:17Z (stop-first-win marker not
+  yet present); its partial rows are mid-flight scratch, no done
+  marker, resume-safe.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
+
+## Closure addendum (1700z lane, 18:36:21Z)
+
+- status: CLOSED (STOP_AT_WIN terminal 19/62; runner r21
+  P29762_SLICE_END 18:36:21Z done=19/62 elapsed=2038).
+- result: 17 LOSS(2) @15M prior (takeover10) + 887629 LOSS(2) @30M
+  battery (gate b1-b4 node-exact 24,476,446 4/4, third A/B @30M
+  pair-identical result=2 nodes 14,798,289 clean, legal 107) +
+  496101 WIN(1) @30M battery (gate pp1-pp4 @15M INDET budget-exact,
+  b1-b4 @30M result=1 node-exact 25,564,878 4/4, legal 100) -
+  dual-service {29762, 14846} per the keys-14846.txt key-set
+  intersection, the first WIN witness for BOTH classes; the WIN node
+  count reproduced in 5 independent engine runs this lane (r19 b1
+  published; r19 b2 lost to the reset, reproduced exactly by r21
+  b2/b3/b4).
+- 496101 third status: third A/B @30M INDET runlimit:cap (nodes
+  14,822,094, budget 30,000,001), A30/B30 escalation pair-identical
+  INDET (same cap, same runlimit) -> supplementary 60M A60/B60 pair
+  IN FLIGHT (scripts/third60_496101.sh, THIRD60_START 18:35:53Z;
+  the build_verdict third-INDET-at-30M-escalated-60M-supp path).
+  The WIN is therefore gate-only, two-impl concordance pending at
+  this snapshot; NOT a verdict.
+- Closure pipeline at snapshot: merge_raw 90 gate / 42 third rows
+  (includes 887630/887631 in-flight partial pp rows, no done
+  markers, scratch); costchild-verdict-29762.csv 19 rows, 18
+  concordant + 496101 gate-vs-third pending (BAD row disclosed,
+  resolves on A60/B60); fixed audit 18 PASS + 496101 WIN-flags only
+  (WIN-gate-row; A30-result-vs-gate(0 vs 1) - the known 0-WIN
+  invariant limit of the LOSS-phase audit script plus the pending
+  60M third; 33779 3246dd0b / 34839 98b887a2 / 8459 convention).
+- STOP_AT_WIN race disclosure: the runner launched 887630
+  (18:27:17Z) and 887631 (18:34:47Z) in the window before the stop
+  marker check; both scratch workers killed 18:36Z (partial pp
+  rows retained in per-key raws, no done markers, cold re-measure
+  resume-safe); orphaned node children SIGKILLed.
+- 43 keys unmeasured (STOP_AT_WIN convention, moot).
+- 496101 is adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed.

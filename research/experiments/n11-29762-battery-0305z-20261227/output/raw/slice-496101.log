@@ -1,4 +1,33 @@
-ONE_START 496101 17:50:44Z
-LEGAL 496101 derived=100 expected=100 17:50:44Z
-BATTERY30M 496101 start 17:50:44Z
+ONE_START 496101 18:02:23Z
+(node:2786) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL 496101 derived=100 expected=100 18:02:24Z
+BATTERY30M 496101 start 18:02:24Z
 # forbidden quadruples: 95670
+(node:2829) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 496101 b2 done 18:09:25Z
+# forbidden quadruples: 95670
+(node:8067) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 496101 b3 done 18:15:16Z
+# forbidden quadruples: 95670
+(node:8140) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 496101 b4 done 18:21:05Z
+(node:8189) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 496101 A done 18:24:31Z
+(node:8239) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 496101 B done 18:27:59Z
+THIRD_INDET_AT_CAP 496101 escalating A30/B30 @30M 18:27:59Z
+(node:8323) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 496101 A30 done 18:31:21Z
+(node:8400) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 496101 B30 done 18:34:47Z
+KEY_DONE 496101 capres=30000000 res15=0 18:34:47Z
+STOP_FIRST_WIN 496101 18:34:47Z
+ONE_END 496101 18:34:47Z
