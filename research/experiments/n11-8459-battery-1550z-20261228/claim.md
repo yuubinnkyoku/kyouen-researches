@@ -78,3 +78,25 @@ claim (1550z): class-8459 battery - u63-band viable_rank 213 =
   this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Closure addendum (1550z lane, 16:17:35Z)
+
+- status: CLOSED (STOP_AT_WIN terminal 4/63).
+- result: 3 LOSS(2) @15M standard clean (304117 gate 5,654,172 /
+  third 6,626,203 legal 104; 215148 gate 9,574,079 / third
+  11,102,432 legal 100; 304115 gate 6,154,056 / third 7,469,555
+  legal 104) + 304116 WIN(1) @15M two-impl (gate pp1-pp4
+  node-exact 9,750,497 result=1 4/4, third A/B pair-identical
+  11,645,449 result=1 clean, legal 106) - dual-service
+  {8459, 14251}, the first WIN witness for BOTH classes.
+- 59 keys unmeasured (STOP_AT_WIN convention, moot).
+- Closure pipeline verified: merge_raw 16 gate / 8 third rows;
+  costchild-verdict-8459.csv 4 rows 0 mismatches all pair
+  identical; fixed audit 3 PASS + 304116 WIN-flags only (known
+  0-WIN invariant limit of the LOSS-phase audit script,
+  two-impl concordant manual verification, 33779 3246dd0b /
+  34839 98b887a2 convention); k18cal END PASS 16:17:35Z, both
+  pins matched.
+- 304116 is adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed.

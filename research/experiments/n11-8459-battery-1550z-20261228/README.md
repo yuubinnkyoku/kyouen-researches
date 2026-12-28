@@ -1,4 +1,4 @@
-# n11-8459-battery (1550z) - 63-key STOP_AT_WIN battery
+# n11-8459-battery (1550z) - 63-key STOP_AT_WIN battery [CLOSED: terminal 4/63, WIN child 304116]
 
 Class 8459 battery, 1550z long-term-lane sandbox session. Second
 u63-band battery: viable_rank 213 = 8459@63 (groups_served 3),
@@ -45,3 +45,12 @@ denominator stays 63; inverse roundtrip 6/6 byte-exact).
   third_impl 08ea958ff59c... / k18.csv ece228430fce...).
 - input/, output/raw/ - battery inputs and raw outputs.
 - MANIFEST-sha256 - file hashes at stake time.
+
+## Closure (16:17:35Z)
+
+STOP_AT_WIN terminal 4/63: 3 LOSS(2) (304117/215148/304115) +
+304116 WIN(1) @15M two-impl (dual-service {8459, 14251}, first
+WIN witness for both classes). 59 keys unmeasured (moot).
+costchild-verdict-8459.csv 4 rows 0 mismatches; fixed audit
+3 PASS + WIN-flags only; k18cal END PASS. Adoption-pending
+scratch; 11x11 UNKNOWN; verdicts NOT consumed.
