@@ -376,3 +376,34 @@
 - 42/62 done, 42 LOSS(2), WIN 0; fixed audit 42/42 PASS 0 FAIL;
   runner r9 continues (954146 + 928586 in flight), STOP_AT_WIN
   active.
+- ~04:3xZ 12th-wave env reset window killed runner r9 mid-flight
+  with the 0220z session sandbox (in-flight 954146 + 928586
+  resume-safe cold; zero published-evidence loss, ck25 17befd7e
+  42/62). Orphan takeover by the 0637z lane at ~2h15m publish
+  silence (>120 min bar): kit re-bridged 233/233 git-blob-exact,
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce / keys-33779 f094695d),
+  k18cal TAKEOVER5 bracket PASS 07:02:25Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOv 66,792 clean; wall_s 44 co-hosted with
+  the 32518 r10 runner), fixed audit 42/42 PASS 0 FAIL (kit-root
+  copy invocation, see claim takeover addendum 5); runner r10
+  relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) on 954146 + 928586 cold.
+- 07:20:44Z KEY_DONE 928586 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 7,494,287 4/4 result=2 (budget-exact); third A/B
+  pair-identical 8,836,782 / ttHits 4,514,612 / ttOv 4,642,508
+  clean; legal 113=113. Non-dual key.
+- 43/62 done, 43 LOSS(2), WIN 0; fixed audit 43/43 PASS 0 FAIL;
+  runner r10 continues (954146 + 903630 in flight), STOP_AT_WIN
+  active.
+- 07:28:09Z KEY_DONE 954146 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 10,780,684 4/4 result=2 (budget-exact); third A/B
+  pair-identical 12,773,809 / ttHits 6,492,038 / ttOv 8,579,505
+  clean; legal 108=108. Non-dual key. Both r9-death in-flight
+  keys (954146 + 928586) now recovered cold by r10.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r10 continues (903630 + 954143 in flight), STOP_AT_WIN
+  active.

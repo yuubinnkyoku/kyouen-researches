@@ -247,3 +247,41 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Recovery (0505z lane, 2026-12-28 06:36Z)
+
+- ~06:05Z ENV RESET (13th wave) recovery: container re-provisioning
+  killed runner r8's in-flight 956122 measurement (gate pp1-pp2
+  kit-local unpublished - full cold, zero evidence loss) and the
+  gate60 c3 pass (done 05:49:58Z LOSS(2) node-exact 37,536,881
+  kit-local unpublished - deterministic rerun, c1/c2/c3
+  node-exact reproduction precedent) mid-c4. Kit rebuilt from
+  main: 130/130 files git-blob-sha1-exact (engine pins
+  sha256-verified), fixed audit 20/20 PASS 0 FAIL. k18cal
+  RECOVERY2 bracket PASS 06:34:44Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). Runner r9 maxpar 1
+  relaunched 06:34:44Z (956122 cold, legal 95=95 PASS) + gate60
+  c3/c4 rerun launched 06:34:44Z (published gate60-resume.sh,
+  skip-grep; r9 bumps to maxpar 2 at the gate60 completion
+  boundary). Published tally stays 20/62, 19 LOSS(2) + 1
+  INDET-at-30M (947460), WIN 0.
+- Closure-pipeline fix (disclosed kit change, merge_raw newline
+  fix precedent): build_verdict_34070.py now handles the gate-side
+  60M battery escalation (947460 supp60 pattern) - when the gate
+  was INDET at the 30M resolving cap and the supplementary
+  gate60 battery (c1-c4 @60M) resolved, the c1 pass is used as
+  the gate resolving pass so the concordance check compares
+  gate@60M vs third@60M; NOTE discloses both escalations
+  (third-INDET-at-30M-escalated-60M-supp;
+  gate-INDET-at-30M-escalated-60M-supp). Without this fix the
+  947460 row is flagged BAD forever (gate@30M INDET vs
+  third@60M LOSS) and the closure dry-run fails on a sound
+  record. Post-fix dry-run on the bridged state: 20 rows,
+  0 gate==third mismatches, 0 pair mismatches (947460
+  gate@60M c1 LOSS(2) node-exact 37,536,881 == third@60M
+  A60/B60 LOSS(2) node-exact 44,721,403 pair-identical).
+- 34070 measurement ownership stays with the 0505z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

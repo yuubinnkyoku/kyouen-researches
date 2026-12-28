@@ -207,3 +207,36 @@ measurement ownership moves to the 0220z sandbox lineage,
 foreign publish triggers yield per the first-claim precedent.
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch.
+
+Takeover addendum 5 (0637z, 2026-12-28): orphan takeover of this
+battery - last publish ck25 17befd7e 04:24:01Z (42/62), ~2h15m
+publish silence vs the ~120 min orphan bar (12741/23766/20117/26781/
+29762/33069/30541/32518/33779/34848/34849 takeover precedents); the
+0220z lineage (runner r9 after the RECOVERY5 relaunch 03:41:04Z,
+last launches 954146 04:00:32Z + 928586 04:19:22Z) is silent since
+the 12th-wave env reset window that killed the 0345z lane's runners
+at ~04:3xZ and no recovery publish appeared. Pre-push re-check
+clean: no commit mentioning 33779 between 04:25Z and the stake
+push; raw/claim/battery-log listing SHAs drift-free vs the bridge.
+Kit re-bridged 233/233 git-blob-exact from main (19 kit/doc files
+incl. runner-r1..r9 logs + 214 raw files incl. the 42 published
+per-key raw sets x5 + battery-log + raw-k18cal pair), engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+ece228430fce / keys-33779 f094695d), k18cal TAKEOVER5 bracket PASS
+07:02:25Z (gate pp1/pp2 node-exact 2,794,769 result=2 both passes;
+third 3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean; wall_s 44
+co-hosted with the 32518 r10 runner, node counts deterministic),
+fixed audit 42/42 PASS 0 FAIL. Invocation note (erratum-grade,
+kit-local): the committed scripts/audit_33779.py resolves ROOT one
+level too deep (ROOT=dirname(__file__) inside scripts/), so the
+audit was run from a byte-identical kit-root copy
+(audit_root_33779.py, deleted after the run; logic unchanged,
+output audit-takeover5-0637z.log kept lane-local per kit
+convention). In-flight 954146 + 928586 resume-safe cold (no done
+markers published). Runner r10 (maxpar 2, STOP_AT_WIN, budget
+100000s, setsid detached) continues from 42/62 (42 LOSS(2), WIN 0)
+on 954146 + 928586 cold; measurement ownership moves to the 0637z
+sandbox lineage, foreign publish triggers yield per the
+first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.

@@ -294,3 +294,16 @@
   legal 95=95 PASS) + gate60 c3/c4 rerun launched 05:33:03Z
   (gate60-resume.sh published at kit root). Published tally
   stays 20/62, 19 LOSS(2) + 1 INDET-at-30M (947460), WIN 0.
+- ~06:05Z ENV RESET (13th wave) recovery (0505z lane): container
+  re-provisioning killed the r8 in-flight 956122 (pp1-pp2
+  kit-local) and the gate60 c3 (LOSS(2) node-exact 37,536,881
+  kit-local, done 05:49:58Z) mid-c4 - full cold, zero evidence
+  loss. Kit rebuilt from main: 130/130 files git-blob-sha1-exact,
+  engine pins sha256-verified, fixed audit 20/20 PASS 0 FAIL.
+  k18cal RECOVERY2 bracket PASS 06:34:44Z (gate 2,794,769
+  node-exact, third 3,206,199/1,825,665/66,792 clean). Runner r9
+  maxpar 1 relaunched 06:34:44Z (956122 cold) + gate60 c3/c4
+  rerun 06:34:44Z. build_verdict_34070.py gate60 escalation fix
+  published (947460 supp60 pattern; post-fix dry-run 20 rows 0
+  mismatches). Published tally stays 20/62, 19 LOSS(2) + 1
+  INDET-at-30M (947460), WIN 0.

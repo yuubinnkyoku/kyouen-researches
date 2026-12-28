@@ -121,3 +121,51 @@
   Runner r4 maxpar 2 relaunched after the recovery commit
   (961495 + 955970 cold). Published tally stays 13/62, 13
   LOSS(2), WIN 0.
+- 06:15:53Z 955970 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,928,927 4/4 result=2, third A/B
+  pair-identical 5,770,766 / ttHits 3,139,479 clean result=2 -
+  gate/third verdict concordant; legal 102=102 PASS; cold
+  re-measure of the r2/r3 in-flight key). 14/62 done, 14
+  LOSS(2), WIN 0; fixed audit 14/14 PASS 0 FAIL. 961495 in
+  flight (runner r4).
+- 06:18:03Z 961495 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,102,906 4/4 result=2, third A/B
+  pair-identical 7,156,506 / ttHits 3,862,662 clean result=2 -
+  gate/third verdict concordant; legal 103=103 PASS; cold
+  re-measure of the r2 legal-probe-hang key, full standard
+  protocol completed). 15/62 done, 15 LOSS(2), WIN 0; fixed
+  audit 15/15 PASS 0 FAIL. 962310 + 961484 in flight (runner
+  r4).
+- 06:27:36Z 961484 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,116,697 4/4 result=2, third A/B
+  pair-identical 4,817,886 / ttHits 2,643,469 clean result=2 -
+  gate/third verdict concordant; legal 104=104 PASS; cold first
+  measurement). 16/62 done, 16 LOSS(2), WIN 0; fixed audit
+  16/16 PASS 0 FAIL. 962310 + 961692 in flight (runner r4).
+- 06:29:33Z 962310 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,063,736 4/4 result=2, third A/B
+  pair-identical 7,234,145 / ttHits 3,774,612 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold
+  first measurement). 17/62 done, 17 LOSS(2), WIN 0; fixed
+  audit 17/17 PASS 0 FAIL. 961692 + 948673 in flight (runner
+  r4).
+- 06:41:07Z 948673 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,812,996 4/4 result=2, third A/B
+  pair-identical 5,643,392 / ttHits 3,037,869 clean result=2 -
+  gate/third verdict concordant; legal 113=113 PASS; cold
+  re-measure of the r2/r3 in-flight key). 18/62 done, 18
+  LOSS(2), WIN 0; fixed audit 18/18 PASS 0 FAIL. 961692 +
+  845156 in flight (runner r4).
+- 06:54:03Z 961692 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,722,186 4/4 result=2, third A/B
+  pair-identical 12,679,154 / ttHits 6,292,245 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold
+  re-measure of the r2/r3 in-flight key). 19/62 done, 19
+  LOSS(2), WIN 0.
+- 06:54:29Z 845156 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,618,061 4/4 result=2, third A/B
+  pair-identical 6,598,652 / ttHits 3,523,847 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold
+  re-measure of the r2/r3 in-flight key). 20/62 done, 20
+  LOSS(2), WIN 0; fixed audit 20/20 PASS 0 FAIL. 426679 +
+  852133 in flight (runner r4).

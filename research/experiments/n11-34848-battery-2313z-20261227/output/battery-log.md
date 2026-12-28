@@ -74,3 +74,42 @@
   co-running 34849 runner). In-flight 715551 + 604502
   resume-safe cold. Runner r3 maxpar 2 relaunched after the
   stake. Published tally stays 6/62, 6 LOSS(2), WIN 0.
+- ~06:00Z ENV RESET (13th wave) recovery: container
+  re-provisioning killed runner r3 mid-flight (715551 + 604502
+  partials, no raws published - full cold, zero evidence
+  loss). Kit rebuilt from main: 55/55 files git-blob-sha1-exact
+  (engine pins sha256-verified), fixed audit 6/6 PASS 0 FAIL.
+  k18cal RECOVERY2 bracket PASS 06:18:25Z (gate 2,794,769
+  node-exact pp1/pp2, third 3,206,199/1,825,665/66,792 clean;
+  wall inflated by the co-running 34849 runner r4 - node
+  counts unaffected). Runner r4 maxpar 2 relaunched after the
+  recovery commit (715551 + 604502 cold). Published tally
+  stays 6/62, 6 LOSS(2), WIN 0.
+- 06:37:28Z 715551 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,919,849 4/4 result=2, third A/B
+  pair-identical 9,333,438 / ttHits 4,837,842 clean result=2 -
+  gate/third verdict concordant; legal 109=109 PASS; cold
+  re-measure of the r2/r3 in-flight key). 7/62 done, 7 LOSS(2),
+  WIN 0; fixed audit 7/7 PASS 0 FAIL. 604502 in flight (runner
+  r4).
+- 06:37:57Z 604502 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,273,796 4/4 result=2, third A/B
+  pair-identical 9,844,091 / ttHits 4,930,176 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold
+  re-measure of the r2/r3 in-flight key). 8/62 done, 8 LOSS(2),
+  WIN 0; fixed audit 8/8 PASS 0 FAIL. 528364 + 951576 in
+  flight (runner r4).
+- 06:50:43Z 528364 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,590,843 4/4 result=2, third A/B
+  pair-identical 6,518,775 / ttHits 3,527,226 clean result=2 -
+  gate/third verdict concordant; legal 106=106 PASS; cold
+  re-measure of the r2/r3 in-flight key). 9/62 done, 9 LOSS(2),
+  WIN 0; fixed audit 9/9 PASS 0 FAIL. 951576 + 938947 in
+  flight (runner r4).
+- 06:52:18Z 951576 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,085,298 4/4 result=2, third A/B
+  pair-identical 7,211,589 / ttHits 3,761,384 clean result=2 -
+  gate/third verdict concordant; legal 114=114 PASS; cold
+  re-measure of the r2/r3 in-flight key). 10/62 done, 10
+  LOSS(2), WIN 0; fixed audit 10/10 PASS 0 FAIL. 938947 +
+  916139 in flight (runner r4).

@@ -208,3 +208,52 @@ STOP_AT_WIN, budget 100000s, setsid detached) continues from
 the 0220z sandbox lineage, foreign publish triggers yield per
 the first-claim precedent. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch.
+
+Takeover addendum 5 (0637z, 2026-12-28): orphan takeover of this
+battery - last publish ck29 0eaf5365 04:24:08Z (42/62), ~2h15m
+publish silence vs the ~120 min orphan bar (12741/23766/20117/26781/
+29762/33069/30541/32518/33779/34848/34849 takeover precedents);
+the 0220z lineage (runner r9, last launches 937620 04:14:06Z +
+937560 04:19:32Z) is silent since the 12th-wave env reset window
+that killed the 0345z lane's runners at ~04:3xZ and no recovery
+publish appeared. Pre-push re-check clean: no commit mentioning
+32518 between 04:25Z and the stake push; raw/claim/battery-log
+listing SHAs drift-free vs the bridge. Kit re-bridged 235/235
+git-blob-exact from main (21 kit/doc files incl. runner-r1..r9
+logs + 214 raw files incl. the 42 published per-key raw sets x5 +
+battery-log + raw-k18cal pair), engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+keys-32518 2b4f7df3), k18cal TAKEOVER5 bracket PASS 06:51:12Z
+(gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean; wall_s 14
+solo-host), fixed audit 42/42 PASS 0 FAIL. Invocation note
+(erratum-grade, kit-local): the committed scripts/audit_32518.py
+resolves ROOT one level too deep (ROOT=dirname(__file__) inside
+scripts/), so the audit was run from a byte-identical kit-root
+copy (audit_root_32518.py, deleted after the run; logic
+unchanged, output audit-takeover5-0637z.log kept lane-local per
+kit convention). In-flight 937620 + 937560 resume-safe cold (no
+done markers published). Runner r10 (maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) continues from 42/62 (42
+LOSS(2), WIN 0) on 937620 + 937560 cold; measurement ownership
+moves to the 0637z sandbox lineage, foreign publish triggers
+yield per the first-claim precedent. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Recovery addendum (0730z claim, 0637z lane, r10 -> r11): the
+14th-wave sandbox env reset ~07:37Z killed runner r10
+mid-flight; in-flight 895809 (gate pp3 partial) + 926463 (gate
+pp2 partial) resume-safe cold, no done markers published,
+published evidence intact (49/62 done, 49 LOSS(2), WIN 0). Kit
+re-bridged 271/271 git-blob-exact; engine pins unchanged
+(jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+ece228430fce / keys-32518 2b4f7df3); k18cal RECOVERY6 bracket
+PASS 07:54:54Z (gate pp1/pp2 node-exact 2,794,769 result=2
+both passes; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+clean); fixed audit 49/49 PASS 0 FAIL (kit-root copy invocation
+as disclosed in the takeover5 addendum). Runner r11 (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
+895809 + 926463 cold. 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.

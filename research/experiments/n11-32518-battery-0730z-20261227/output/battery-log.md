@@ -389,3 +389,74 @@
 - 42/62 done, 42 LOSS(2), WIN 0; fixed audit 42/42 PASS 0 FAIL;
   runner r9 continues (937620 + 937560 in flight), STOP_AT_WIN
   active.
+- ~04:3xZ 12th-wave env reset window killed runner r9 mid-flight
+  with the 0220z session sandbox (in-flight 937620 + 937560
+  resume-safe cold; zero published-evidence loss, ck29 0eaf5365
+  42/62). Orphan takeover by the 0637z lane at ~2h15m publish
+  silence (>120 min bar): kit re-bridged 235/235 git-blob-exact,
+  engine pins unchanged (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce / keys-32518 2b4f7df3),
+  k18cal TAKEOVER5 bracket PASS 06:51:12Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOv 66,792 clean; wall_s 14 solo-host),
+  fixed audit 42/42 PASS 0 FAIL (kit-root copy invocation, see
+  claim takeover addendum 5); runner r10 relaunch (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 937620 +
+  937560 cold.
+- 06:59:26Z KEY_DONE 937620 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 5,661,906 4/4 result=2 (budget-exact); third A/B
+  pair-identical 6,422,843 / ttHits 3,554,203 / ttOv 2,237,888
+  clean; legal 102=102. Non-dual key.
+- 07:02:21Z KEY_DONE 937560 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 7,262,661 4/4 result=2 (budget-exact); third A/B
+  pair-identical 8,563,066 / ttHits 4,297,171 / ttOv 4,368,795
+  clean; legal 111=111. Non-dual key. Both r9-death in-flight
+  keys (937620 + 937560) now recovered cold by r10.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r10 continues (937496 + 886967 in flight), STOP_AT_WIN
+  active.
+- 07:05:20Z KEY_DONE 937496 (r10): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,973,511 4/4 result=2 (budget-exact);
+  third A/B pair-identical 4,588,123 / ttHits 2,557,036 / ttOv
+  625,963 clean; legal 115=115. Non-dual key.
+- 07:14:44Z KEY_DONE 886967 (r10): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,741,445 4/4 result=2 (budget-exact);
+  third A/B pair-identical 6,695,272 / ttHits 3,569,433 / ttOv
+  2,506,343 clean; legal 106=106. Non-dual key.
+- 46/62 done, 46 LOSS(2), WIN 0; fixed audit 46/46 PASS 0 FAIL;
+  runner r10 continues (563902 + 225487 in flight), STOP_AT_WIN
+  active.
+- 07:16:26Z KEY_DONE 563902 (r10): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,922,665 4/4 result=2 (budget-exact);
+  third A/B pair-identical 5,788,786 / ttHits 3,037,253 / ttOv
+  1,624,845 clean; legal 103=103. Non-dual key.
+- 07:21:57Z KEY_DONE 597408 (r10): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 2,549,583 4/4 result=2 (budget-exact);
+  third A/B pair-identical 2,928,611 / ttHits 1,611,139 / ttOv
+  33,408 clean; legal 104=104. Non-dual key.
+- 48/62 done, 48 LOSS(2), WIN 0; fixed audit 48/48 PASS 0 FAIL;
+  runner r10 continues (225487 + 895809 in flight), STOP_AT_WIN
+  active.
+- 07:26:10Z KEY_DONE 225487 (r10): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,977,371 4/4 result=2 (budget-exact);
+  third A/B pair-identical 5,811,832 / ttHits 3,134,294 / ttOv
+  1,649,273 clean; legal 102=102. Non-dual key.
+- 49/62 done, 49 LOSS(2), WIN 0; fixed audit 49/49 PASS 0 FAIL;
+  runner r10 continues (895809 + 926463 in flight), STOP_AT_WIN
+  active.
+- ~07:37Z ENV_RESET (14th wave): sandbox reset killed runner r10
+  mid-flight; in-flight 895809 (gate pp3 partial) + 926463
+  (gate pp2 partial) resume-safe cold, no done markers
+  published; published evidence intact (49/62).
+- 07:54:54Z RECOVERY (r10 -> r11, 0637z lane): kit re-bridged
+  271/271 git-blob-exact; engine pins unchanged; k18cal
+  RECOVERY6 bracket PASS (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOv 66,792 clean); fixed audit 49/49 PASS 0 FAIL; runner r11
+  relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on
+  895809 + 926463 cold.
+- 49/62 done, 49 LOSS(2), WIN 0; fixed audit 49/49 PASS 0 FAIL;
+  runner r11 continues (895809 + 926463 in flight), STOP_AT_WIN
+  active.
