@@ -1,0 +1,164 @@
+{
+ "task": "task-242",
+ "pool_tag": "alt-sat-round50",
+ "attempt": 1,
+ "status": "INCOMPLETE_INFRA_ABORT",
+ "started_iso": "2026-12-28T17:06:59.109+09:00",
+ "aborted_iso": "2026-12-28T17:24:27.110+09:00",
+ "wall_s": 1047.998,
+ "planned_tlim_s": 3200,
+ "counts": {
+  "UNSAT_SOLVER_REPORTED": 0,
+  "SAT": 0,
+  "SAT_VALIDATED": 0,
+  "TIMEOUT_SOLVE": 0,
+  "ABORTED_ORCHESTRATOR_ERROR": 6
+ },
+ "alerts": [],
+ "proofs": [],
+ "results": [],
+ "failure": {
+  "type": "orchestrator_telemetry_replace_permission_error",
+  "message": "PermissionError: [WinError 5] os.replace summary_live.json.tmp -> summary_live.json at line 188 atomic_json(live,live_obj)",
+  "trigger": "read-only waiter polling shared snapshot concurrently",
+  "consequence": "top-level except killed all six workers; raw orchestrator counts RUNNING:6 preserved in attempt1_machine_summary_RAW.json"
+ },
+ "fixed_cnf_hashes": {
+  "3": "2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f",
+  "15": "f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e"
+ },
+ "rebuilt_cnfs_hashes_verified": true,
+ "audit_inputs_passed": true,
+ "second_attempt_launched": false,
+ "deadline_missed": "2026-12-28T18:05:00+09:00",
+ "report_written_iso": "2026-12-28T18:13:00+09:00",
+ "states": [
+  {
+   "name": "idx003_glucose42",
+   "idx": 3,
+   "solver": "glucose42",
+   "config": {},
+   "worker_pid": 35208,
+   "launched_iso": "2026-12-28T17:06:59.666+09:00",
+   "planned_tlim_s": 3200,
+   "tlim_reached": false,
+   "status": "ABORTED_ORCHESTRATOR_ERROR",
+   "wall_s": 1047.998,
+   "result_json_exists": false,
+   "last_worker_log_lines": [
+    "WORKER_STARTED {\"job\": \"idx003_glucose42\", \"idx\": 3, \"solver\": \"glucose42\", \"worker_pid\": 35208, \"started_iso\": \"2026-12-28T17:06:59.666+09:00\"}",
+    "CNF_VERIFIED 2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f 361266 372 20724 [4, -8, 20, -23, -35, -41, -49, -111, -172, -234, -248, -365]",
+    "SOLVE_CALL_START glucose42 3 {}"
+   ],
+   "last_observed_cpu_s_at_17_08_47": 97.19,
+   "note": "killed by orchestrator exception cleanup after summary_live.json os.replace PermissionError; solve() never returned",
+   "last_observed_rss_mb_at_17_08_47": 41.9
+  },
+  {
+   "name": "idx003_maplecm",
+   "idx": 3,
+   "solver": "maplecm",
+   "config": {},
+   "worker_pid": 37008,
+   "launched_iso": "2026-12-28T17:06:59.718+09:00",
+   "planned_tlim_s": 3200,
+   "tlim_reached": false,
+   "status": "ABORTED_ORCHESTRATOR_ERROR",
+   "wall_s": 1047.998,
+   "result_json_exists": false,
+   "last_worker_log_lines": [
+    "WORKER_STARTED {\"job\": \"idx003_maplecm\", \"idx\": 3, \"solver\": \"maplecm\", \"worker_pid\": 37008, \"started_iso\": \"2026-12-28T17:06:59.718+09:00\"}",
+    "CNF_VERIFIED 2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f 361266 372 20724 [4, -8, 20, -23, -35, -41, -49, -111, -172, -234, -248, -365]",
+    "SOLVE_CALL_START maplecm 3 {}"
+   ],
+   "last_observed_cpu_s_at_17_08_47": 95.8,
+   "note": "killed by orchestrator exception cleanup after summary_live.json os.replace PermissionError; solve() never returned",
+   "last_observed_rss_mb_at_17_08_47": 44.8
+  },
+  {
+   "name": "idx003_mergesat3",
+   "idx": 3,
+   "solver": "mergesat3",
+   "config": {},
+   "worker_pid": 33804,
+   "launched_iso": "2026-12-28T17:06:59.650+09:00",
+   "planned_tlim_s": 3200,
+   "tlim_reached": false,
+   "status": "ABORTED_ORCHESTRATOR_ERROR",
+   "wall_s": 1047.998,
+   "result_json_exists": false,
+   "last_worker_log_lines": [
+    "WORKER_STARTED {\"job\": \"idx003_mergesat3\", \"idx\": 3, \"solver\": \"mergesat3\", \"worker_pid\": 33804, \"started_iso\": \"2026-12-28T17:06:59.650+09:00\"}",
+    "CNF_VERIFIED 2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f 361266 372 20724 [4, -8, 20, -23, -35, -41, -49, -111, -172, -234, -248, -365]",
+    "SOLVE_CALL_START mergesat3 3 {}"
+   ],
+   "last_observed_cpu_s_at_17_08_47": 96.97,
+   "note": "killed by orchestrator exception cleanup after summary_live.json os.replace PermissionError; solve() never returned",
+   "last_observed_rss_mb_at_17_08_47": 46.0
+  },
+  {
+   "name": "idx015_glucose42",
+   "idx": 15,
+   "solver": "glucose42",
+   "config": {},
+   "worker_pid": 19576,
+   "launched_iso": "2026-12-28T17:06:59.739+09:00",
+   "planned_tlim_s": 3200,
+   "tlim_reached": false,
+   "status": "ABORTED_ORCHESTRATOR_ERROR",
+   "wall_s": 1047.998,
+   "result_json_exists": false,
+   "last_worker_log_lines": [
+    "WORKER_STARTED {\"job\": \"idx015_glucose42\", \"idx\": 15, \"solver\": \"glucose42\", \"worker_pid\": 19576, \"started_iso\": \"2026-12-28T17:06:59.739+09:00\"}",
+    "CNF_VERIFIED f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e 361265 372 20724 [4, -8, 20, -23, -35, -41, 49, -111, -172, -234, -248, -365]",
+    "SOLVE_CALL_START glucose42 15 {}"
+   ],
+   "last_observed_cpu_s_at_17_08_47": 96.72,
+   "note": "killed by orchestrator exception cleanup after summary_live.json os.replace PermissionError; solve() never returned",
+   "last_observed_rss_mb_at_17_08_47": 42.3
+  },
+  {
+   "name": "idx015_maplesat",
+   "idx": 15,
+   "solver": "maplesat",
+   "config": {},
+   "worker_pid": 37112,
+   "launched_iso": "2026-12-28T17:06:59.806+09:00",
+   "planned_tlim_s": 3200,
+   "tlim_reached": false,
+   "status": "ABORTED_ORCHESTRATOR_ERROR",
+   "wall_s": 1047.998,
+   "result_json_exists": false,
+   "last_worker_log_lines": [
+    "WORKER_STARTED {\"job\": \"idx015_maplesat\", \"idx\": 15, \"solver\": \"maplesat\", \"worker_pid\": 37112, \"started_iso\": \"2026-12-28T17:06:59.806+09:00\"}",
+    "CNF_VERIFIED f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e 361265 372 20724 [4, -8, 20, -23, -35, -41, 49, -111, -172, -234, -248, -365]",
+    "SOLVE_CALL_START maplesat 15 {}"
+   ],
+   "last_observed_cpu_s_at_17_08_47": 96.28,
+   "note": "killed by orchestrator exception cleanup after summary_live.json os.replace PermissionError; solve() never returned",
+   "last_observed_rss_mb_at_17_08_47": 43.4
+  },
+  {
+   "name": "idx015_mergesat3",
+   "idx": 15,
+   "solver": "mergesat3",
+   "config": {},
+   "worker_pid": 2800,
+   "launched_iso": "2026-12-28T17:06:59.809+09:00",
+   "planned_tlim_s": 3200,
+   "tlim_reached": false,
+   "status": "ABORTED_ORCHESTRATOR_ERROR",
+   "wall_s": 1047.998,
+   "result_json_exists": false,
+   "last_worker_log_lines": [
+    "WORKER_STARTED {\"job\": \"idx015_mergesat3\", \"idx\": 15, \"solver\": \"mergesat3\", \"worker_pid\": 2800, \"started_iso\": \"2026-12-28T17:06:59.809+09:00\"}",
+    "CNF_VERIFIED f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e 361265 372 20724 [4, -8, 20, -23, -35, -41, 49, -111, -172, -234, -248, -365]",
+    "SOLVE_CALL_START mergesat3 15 {}"
+   ],
+   "last_observed_cpu_s_at_17_08_47": 96.05,
+   "note": "killed by orchestrator exception cleanup after summary_live.json os.replace PermissionError; solve() never returned",
+   "last_observed_rss_mb_at_17_08_47": 46.0
+  }
+ ],
+ "interpretation": "No solver returned SAT/UNSAT/proof. Abort at 1048s is not a tlim3200 timeout and provides no evidence for or against formula satisfiability."
+}

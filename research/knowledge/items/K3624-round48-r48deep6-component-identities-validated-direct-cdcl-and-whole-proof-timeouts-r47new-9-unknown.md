@@ -22,6 +22,9 @@ relations:
 - type: related
   target: K3625
   note: "Round49 integrates r48deep6 into actual enh2+r47new CP-SAT and closes3 more fixed-MM→17/23 INF6UNKNOWN; adds36 line-level cuts validated1342656 zero failures not yet integrated. Direct/noblock bounded no result. See K3625"
+- type: related
+  target: K3629
+  note: "Round50 major follow-up: linecuts36 actual integration closes idx15MM7→idx15 all11 fixedMM conditional, CP-SAT-reported103/104 weight3936 only idx3 remains. K3629"
 artifacts:
 - path: research/experiments/w37-mm-deep-round48-20261227/REPORT.md
   role: source

@@ -1,0 +1,29 @@
+{
+ "label": "idx16_kissat404_both",
+ "idx": 16,
+ "solver": "kissat404",
+ "cnf": "idx16_both.cnf",
+ "tlim": 4320.0,
+ "phases": "",
+ "status": "STARTING",
+ "pid": 27756,
+ "started": "2026-12-28T17:07:59+0900",
+ "cnf_sha256": "02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24",
+ "cnf_bytes": 368884,
+ "pin": {
+  "pid": 27756,
+  "cpu": 8,
+  "priority": "high",
+  "priority_ok": true,
+  "affinity_ok": true,
+  "error": 0
+ },
+ "n_clauses_loaded": 20752,
+ "cnf_header": [
+  "p",
+  "cnf",
+  "372",
+  "20752"
+ ],
+ "stage": "creating_solver"
+}

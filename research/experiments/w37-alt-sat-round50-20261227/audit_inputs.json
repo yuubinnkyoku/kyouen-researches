@@ -1,0 +1,111 @@
+{
+ "3": {
+  "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\alt-sat-round50\\fixed\\idx003\\fixed.cnf",
+  "bytes": 361266,
+  "sha256": "2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f",
+  "expected_sha256": "2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f",
+  "bytes_match": true,
+  "sha256_match": true,
+  "header": "p cnf 372 20724",
+  "units": [
+   4,
+   -8,
+   20,
+   -23,
+   -35,
+   -41,
+   -49,
+   -111,
+   -172,
+   -234,
+   -248,
+   -365
+  ],
+  "units_expected": [
+   4,
+   -8,
+   20,
+   -23,
+   -35,
+   -41,
+   -49,
+   -111,
+   -172,
+   -234,
+   -248,
+   -365
+  ],
+  "units_match": true,
+  "unit_count": 12,
+  "nonunit_count": 20712,
+  "rebuilt_byte_identical": true,
+  "nonunits_equal_tracked_residual_in_order": true,
+  "newline": "LF",
+  "cr_bytes": 0
+ },
+ "15": {
+  "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\alt-sat-round50\\fixed\\idx015\\fixed.cnf",
+  "bytes": 361265,
+  "sha256": "f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e",
+  "expected_sha256": "f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e",
+  "bytes_match": true,
+  "sha256_match": true,
+  "header": "p cnf 372 20724",
+  "units": [
+   4,
+   -8,
+   20,
+   -23,
+   -35,
+   -41,
+   49,
+   -111,
+   -172,
+   -234,
+   -248,
+   -365
+  ],
+  "units_expected": [
+   4,
+   -8,
+   20,
+   -23,
+   -35,
+   -41,
+   49,
+   -111,
+   -172,
+   -234,
+   -248,
+   -365
+  ],
+  "units_match": true,
+  "unit_count": 12,
+  "nonunit_count": 20712,
+  "rebuilt_byte_identical": true,
+  "nonunits_equal_tracked_residual_in_order": true,
+  "newline": "LF",
+  "cr_bytes": 0
+ },
+ "sat_validator_known_mask_control": {
+  "source": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-known-anchor-census-round41-20261227\\generated_raw_masks.tsv",
+  "label": "O1",
+  "full_mask_hex": "020c94818c1208249240642440b00c188a8904050522886600414c280a8a801848432830520184488c050a0a010204014081",
+  "verdict": "INVALID",
+  "errors": [
+   "model falsifies 3 clauses of fixed CNF",
+   "pair pattern mismatch"
+  ],
+  "selected_residual": 96,
+  "loads": {
+   "2": 400
+  },
+  "residual_load_equals_demand": true,
+  "cnf_nonunit_clauses_false": 0,
+  "cnf_unit_clauses_false": 3,
+  "pair_pattern": 16,
+  "pair_pattern_target": 5,
+  "known_exact_mask_match": true,
+  "known_label": "O1"
+ }
+}

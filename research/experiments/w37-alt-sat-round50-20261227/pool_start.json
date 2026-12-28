@@ -1,0 +1,45 @@
+{
+ "pool_pid": 36632,
+ "started_iso": "2026-12-28T17:06:59.296+09:00",
+ "started_epoch": 1798445219.1086025,
+ "tlim_default": 3200.0,
+ "n_workers": 6,
+ "workers": [
+  {
+   "name": "idx003_glucose42",
+   "idx": 3,
+   "solver": "glucose42",
+   "pid": 35208
+  },
+  {
+   "name": "idx003_maplecm",
+   "idx": 3,
+   "solver": "maplecm",
+   "pid": 37008
+  },
+  {
+   "name": "idx003_mergesat3",
+   "idx": 3,
+   "solver": "mergesat3",
+   "pid": 33804
+  },
+  {
+   "name": "idx015_glucose42",
+   "idx": 15,
+   "solver": "glucose42",
+   "pid": 19576
+  },
+  {
+   "name": "idx015_maplesat",
+   "idx": 15,
+   "solver": "maplesat",
+   "pid": 37112
+  },
+  {
+   "name": "idx015_mergesat3",
+   "idx": 15,
+   "solver": "mergesat3",
+   "pid": 2800
+  }
+ ]
+}

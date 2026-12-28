@@ -1,0 +1,33 @@
+{
+ "label": "idx18_glucose42_both",
+ "idx": 18,
+ "solver": "glucose42",
+ "cnf": "idx18_both.cnf",
+ "tlim": 4320.0,
+ "phases": "",
+ "status": "RUNNING",
+ "pid": 27884,
+ "started": "2026-12-28T17:09:46+0900",
+ "cnf_sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560",
+ "cnf_bytes": 368898,
+ "pin": {
+  "pid": 27884,
+  "cpu": 14,
+  "priority": "high",
+  "priority_ok": true,
+  "affinity_ok": true,
+  "error": 0
+ },
+ "n_clauses_loaded": 20752,
+ "cnf_header": [
+  "p",
+  "cnf",
+  "372",
+  "20752"
+ ],
+ "stage": "solving",
+ "solver_created": true,
+ "solve_started_unix": 1798445386.5340407,
+ "solve_started_local": "2026-12-28T17:09:46+0900",
+ "solve_deadline_unix": 1798449706.5340407
+}

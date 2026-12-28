@@ -1,0 +1,48 @@
+{
+ "label": "smoke_sat_maple",
+ "idx": 99,
+ "solver": "maplechrono",
+ "cnf": "tools/smoke_sat.cnf",
+ "tlim": 30.0,
+ "phases": "",
+ "status": "SAT_EXIT0",
+ "pid": 24608,
+ "started": "2026-12-28T17:07:28+0900",
+ "cnf_sha256": "cb44af5232ea8b03e2a911ef1500d1527a5c1b5bd463c5e15e3ec6e0ea02e145",
+ "cnf_bytes": 27,
+ "pin": {
+  "pid": 24608,
+  "cpu": 0,
+  "priority": "normal",
+  "priority_ok": true,
+  "affinity_ok": true,
+  "error": 0
+ },
+ "n_clauses_loaded": 2,
+ "cnf_header": [
+  "p",
+  "cnf",
+  "2",
+  "2"
+ ],
+ "stage": "done",
+ "solver_created": true,
+ "solve_started_unix": 1798445248.6610343,
+ "solve_started_local": "2026-12-28T17:07:28+0900",
+ "solve_deadline_unix": 1798445278.6610343,
+ "solve_wall_s": 0.0025949478149414062,
+ "solve_cpu_s": 0.0,
+ "solver_stats": {
+  "restarts": 1,
+  "conflicts": 0,
+  "decisions": 3,
+  "propagations": 3
+ },
+ "sat": true,
+ "timedout": false,
+ "model_positive_vars": [
+  1
+ ],
+ "model_satisfies_all_clauses": true,
+ "model_positive_literal_count": 1
+}

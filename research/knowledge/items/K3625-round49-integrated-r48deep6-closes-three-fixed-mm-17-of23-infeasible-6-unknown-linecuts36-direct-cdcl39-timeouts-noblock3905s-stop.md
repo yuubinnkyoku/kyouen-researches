@@ -15,6 +15,9 @@ relations:
   target: K3624
   note: "Round48 derived r48deep6 validated but NOT integrated, r47new valid9 allUNKNOWN. Round49 actually integrates r48deep6 into enh2+r47new CP-SAT, closes3 more fixed-MM→17/23 INF6UNKNOWN; r47new/r48deep6 sound validation retained. Adds36 line-level refinements validated but not yet CP-SAT-integrated"
 
+- type: related
+  target: K3629
+  note: "Round50 integrates36 linecuts36 into actual CP-SAT, closes idx15MM7 seeds18/19→idx15 all11/11 conditional excluded, CP-SAT-reported103/104 weight3936/3948 remaining only idx3 weight12; fixedMM18/23 INF5UNKNOWN. New1140 line-local identities validated not integrated. See K3629"
 artifacts:
 - path: research/experiments/w37-mm-deepcuts-round49-20261227/REPORT.md
   role: source

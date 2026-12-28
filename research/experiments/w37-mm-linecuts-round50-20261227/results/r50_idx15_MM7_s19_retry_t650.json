@@ -1,0 +1,28 @@
+{
+ "idx": 15,
+ "P": [
+  0,
+  2,
+  6
+ ],
+ "fix_mm": 7,
+ "cuts": "enh2+r47new+r48deep6+linecuts36",
+ "status": "INFEASIBLE",
+ "ncut": 6,
+ "ncut_line": 36,
+ "nconstraints": 654,
+ "nvars": 525,
+ "tlim": 650.0,
+ "seed": 19,
+ "workers": 1,
+ "lin": 1,
+ "presolve": true,
+ "build_dt": 0.218,
+ "solve_dt": 485.687,
+ "dt": 485.906,
+ "wall_time": 485.67385140000005,
+ "branches": 156312,
+ "conflicts": 15938,
+ "deterministic_time": 155.3382847554537,
+ "tag": "r50_idx15_MM7_s19_retry_t650"
+}

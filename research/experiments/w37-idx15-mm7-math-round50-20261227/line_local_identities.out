@@ -1,0 +1,25 @@
+PAIR point-class counts per line: {('D1', 2): 12, ('pair', 6): 12}
+S point-class counts per line: {('D1', 1): 144, ('pair', 1): 144, ('MMp', 2): 144, ('OTp', 4): 144}
+E0 point-class counts per line: {('pair', 2): 36, ('OTp', 4): 36, ('D6p', 2): 36}
+Eo point-class counts per line: {('pair', 2): 72, ('MMp', 4): 72, ('OTp', 2): 72}
+MM point-class counts per line: {('pair', 4): 36, ('MMp', 4): 36}
+Z point-class counts per line: {('MMp', 4): 72, ('OTp', 4): 72}
+
+Distinct line-local identity families: 16
+36 x {'jtype': 'E0', 'pointclass': 'D6p', 'npts': 2} pattern {('E0', 1): 10}
+36 x {'jtype': 'E0', 'pointclass': 'OTp', 'npts': 4} pattern {('Eo', 1): 4, ('S', 1): 16, ('Z', 1): 8}
+36 x {'jtype': 'E0', 'pointclass': 'pair', 'npts': 2} pattern {('Eo', 1): 4, ('MM', 1): 4, ('PAIR', 1): 2, ('S', 1): 4}
+72 x {'jtype': 'Eo', 'pointclass': 'MMp', 'npts': 4} pattern {('Eo', 1): 4, ('MM', 1): 4, ('S', 1): 8, ('Z', 1): 8}
+72 x {'jtype': 'Eo', 'pointclass': 'OTp', 'npts': 2} pattern {('E0', 1): 2, ('S', 1): 8, ('Z', 1): 4}
+72 x {'jtype': 'Eo', 'pointclass': 'pair', 'npts': 2} pattern {('E0', 1): 2, ('Eo', 1): 2, ('MM', 1): 4, ('PAIR', 1): 2, ('S', 1): 4}
+36 x {'jtype': 'MM', 'pointclass': 'MMp', 'npts': 4} pattern {('Eo', 1): 8, ('S', 1): 8, ('Z', 1): 8}
+36 x {'jtype': 'MM', 'pointclass': 'pair', 'npts': 4} pattern {('E0', 1): 4, ('Eo', 1): 8, ('MM', 1): 4, ('PAIR', 1): 4, ('S', 1): 8}
+12 x {'jtype': 'PAIR', 'pointclass': 'D1', 'npts': 2} pattern {('S', 1): 12}
+12 x {'jtype': 'PAIR', 'pointclass': 'pair', 'npts': 6} pattern {('E0', 1): 6, ('Eo', 1): 12, ('MM', 1): 12, ('S', 1): 12}
+144 x {'jtype': 'S', 'pointclass': 'D1', 'npts': 1} pattern {('PAIR', 1): 1, ('S', 1): 5}
+144 x {'jtype': 'S', 'pointclass': 'MMp', 'npts': 2} pattern {('Eo', 1): 4, ('MM', 1): 2, ('S', 1): 2, ('Z', 1): 4}
+144 x {'jtype': 'S', 'pointclass': 'OTp', 'npts': 4} pattern {('E0', 1): 4, ('Eo', 1): 4, ('S', 1): 12, ('Z', 1): 8}
+144 x {'jtype': 'S', 'pointclass': 'pair', 'npts': 1} pattern {('E0', 1): 1, ('Eo', 1): 2, ('MM', 1): 2, ('PAIR', 1): 1, ('S', 1): 1}
+72 x {'jtype': 'Z', 'pointclass': 'MMp', 'npts': 4} pattern {('Eo', 1): 8, ('MM', 1): 4, ('S', 1): 8, ('Z', 1): 4}
+72 x {'jtype': 'Z', 'pointclass': 'OTp', 'npts': 4} pattern {('E0', 1): 4, ('Eo', 1): 4, ('S', 1): 16, ('Z', 1): 4}
+total identities 1140

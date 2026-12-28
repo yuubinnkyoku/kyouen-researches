@@ -1,0 +1,43 @@
+{
+ "label": "smoke_unsat_maple",
+ "idx": 99,
+ "solver": "maplechrono",
+ "cnf": "tools/smoke_unsat.cnf",
+ "tlim": 30.0,
+ "phases": "",
+ "status": "UNSAT_SOLVER_REPORTED_EXIT0_NO_DRAT",
+ "pid": 37144,
+ "started": "2026-12-28T17:07:28+0900",
+ "cnf_sha256": "fcd0258b989f04b14820f83b474e024f2bb24404c6cb4bd411d02e5ced21e9cc",
+ "cnf_bytes": 43,
+ "pin": {
+  "pid": 37144,
+  "cpu": 0,
+  "priority": "normal",
+  "priority_ok": true,
+  "affinity_ok": true,
+  "error": 0
+ },
+ "n_clauses_loaded": 4,
+ "cnf_header": [
+  "p",
+  "cnf",
+  "2",
+  "4"
+ ],
+ "stage": "done",
+ "solver_created": true,
+ "solve_started_unix": 1798445248.2968028,
+ "solve_started_local": "2026-12-28T17:07:28+0900",
+ "solve_deadline_unix": 1798445278.2968028,
+ "solve_wall_s": 0.005165815353393555,
+ "solve_cpu_s": 0.015625,
+ "solver_stats": {
+  "restarts": 1,
+  "conflicts": 2,
+  "decisions": 2,
+  "propagations": 1
+ },
+ "sat": false,
+ "timedout": false
+}

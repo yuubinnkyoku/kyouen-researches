@@ -1,0 +1,5 @@
+{
+ "smoke_unsat_maple": {"idx": 99, "solver": "maplechrono", "cnf": "tools/smoke_unsat.cnf", "tlim": 30.0, "cpu": 0, "priority": "normal", "phases": ""},
+ "smoke_sat_maple": {"idx": 99, "solver": "maplechrono", "cnf": "tools/smoke_sat.cnf", "tlim": 30.0, "cpu": 0, "priority": "normal", "phases": ""},
+ "smoke_hang": {"idx": 98, "worker": "tools/smoke_hang_worker.py", "solver": "smokehang", "cnf": "tools/smoke_sat.cnf", "tlim": 1.0, "cpu": 0, "priority": "normal", "phases": ""}
+}
