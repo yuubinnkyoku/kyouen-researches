@@ -1,0 +1,22 @@
+START 09:23:54 ids=[12, 11, 22, 24, 25, 28, 34, 35, 37, 44, 45, 46, 47, 49, 53, 58, 59, 61] tlim=180.0 parallel=7
+idx=11 TIMEOUT wall=182.19s killed
+idx=22 TIMEOUT wall=182.19s killed
+idx=24 TIMEOUT wall=182.20s killed
+idx=25 TIMEOUT wall=182.30s killed
+idx=28 TIMEOUT wall=182.29s killed
+idx=34 TIMEOUT wall=182.30s killed
+idx=35 TIMEOUT wall=182.34s killed
+idx=37 TIMEOUT wall=182.57s killed
+idx=44 TIMEOUT wall=182.57s killed
+idx=45 TIMEOUT wall=182.69s killed
+idx=46 TIMEOUT wall=182.70s killed
+idx=47 TIMEOUT wall=182.90s killed
+idx=12 UNSAT_VERIFIED solve=144.550 conflicts=580959 raw_bytes=65752527 xz=14390424 verify=76.15s total=503.27s
+idx=49 TIMEOUT wall=182.16s killed
+idx=53 TIMEOUT wall=182.21s killed
+idx=58 TIMEOUT wall=182.20s killed
+idx=59 TIMEOUT wall=182.40s killed
+idx=61 TIMEOUT wall=182.48s killed
+END 09:33:02 wall=548.1s
+TIMEOUT: 17 -> [11, 22, 24, 25, 28, 34, 35, 37, 44, 45, 46, 47, 49, 53, 58, 59, 61]
+UNSAT_VERIFIED: 1 -> [12]

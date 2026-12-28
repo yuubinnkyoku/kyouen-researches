@@ -1,0 +1,16 @@
+START 09:14:28 ids=[77, 83, 93, 97, 104, 106, 107, 84, 98, 108, 109, 110, 111] tlim=15.0 parallel=6
+idx=104 UNSAT_VERIFIED solve=0.146 conflicts=1248 raw_bytes=475762 xz=58644 verify=1.46s total=4.32s
+idx=97 UNSAT_VERIFIED solve=0.598 conflicts=2616 raw_bytes=575775 xz=77952 verify=1.40s total=4.89s
+idx=106 UNSAT_VERIFIED solve=0.562 conflicts=2209 raw_bytes=550130 xz=75432 verify=1.37s total=5.20s
+idx=83 UNSAT_VERIFIED solve=0.569 conflicts=2125 raw_bytes=583369 xz=80768 verify=1.61s total=5.51s
+idx=77 UNSAT_VERIFIED solve=0.600 conflicts=2216 raw_bytes=542699 xz=72416 verify=1.59s total=6.03s
+idx=93 UNSAT_VERIFIED solve=0.644 conflicts=2670 raw_bytes=553163 xz=74356 verify=0.88s total=6.04s
+idx=107 UNSAT_VERIFIED solve=0.316 conflicts=1933 raw_bytes=549635 xz=75736 verify=0.74s total=4.91s
+idx=84 UNSAT_VERIFIED solve=0.271 conflicts=1042 raw_bytes=489210 xz=59376 verify=1.50s total=5.36s
+idx=108 UNSAT_VERIFIED solve=0.312 conflicts=896 raw_bytes=464799 xz=54504 verify=1.08s total=5.04s
+idx=109 UNSAT_VERIFIED solve=0.306 conflicts=843 raw_bytes=466489 xz=55388 verify=0.86s total=4.85s
+idx=98 UNSAT_VERIFIED solve=0.397 conflicts=1431 raw_bytes=495803 xz=60628 verify=1.16s total=5.83s
+idx=110 UNSAT_VERIFIED solve=0.109 conflicts=491 raw_bytes=467166 xz=53452 verify=1.33s total=5.06s
+idx=111 UNSAT_VERIFIED solve=0.152 conflicts=252 raw_bytes=328491 xz=35332 verify=0.74s total=3.35s
+END 09:14:41 wall=13.0s
+UNSAT_VERIFIED: 13 -> [77, 83, 84, 93, 97, 98, 104, 106, 107, 108, 109, 110, 111]

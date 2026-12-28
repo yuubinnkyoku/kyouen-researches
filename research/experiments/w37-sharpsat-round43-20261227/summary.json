@@ -1,0 +1,107 @@
+{
+  "task": "task-206",
+  "status": "BOUNDED_NO_EXACT_COUNT",
+  "exact_count_returned": false,
+  "count": null,
+  "exact_total": null,
+  "approx_estimate": null,
+  "prior_lower_bound_T": 37296,
+  "new_excess_witness": null,
+  "cnf": "research/experiments/w37-c4-sat-enum-round40-20261227/residual.cnf",
+  "cnf_sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+  "nvars": 372,
+  "nclauses": 20712,
+  "build": {
+    "upstream": "https://github.com/Laakeri/sharpsat-td.git",
+    "commit": "0c234c11b77115bad89484e80e1d2fc95dd42317",
+    "toolchain": "MSYS2 UCRT64 g++ 15.2.0, MinGW-w64",
+    "patches": "scratch/sharpSAT-round43/patches_sharpsat_windows.diff",
+    "binaries_sha256": {
+      "bin/sharpSAT.exe": "008d208f6720edc522262135cdfc6a3ac810ce993d2295a512b990bf8a0a77e8",
+      "bin/sharpSAT_alt.exe": "73912b3ee28f1ee989640790f2d1f2160553bc818f20d4ca90c342407fd05d1d",
+      "bin/flow_cutter_pace17.exe": "58425ad7e3d7b8c10f3459c5cb88552eedbaf7fd3032eebed5264147bde99abd"
+    },
+    "smoke": {
+      "flowcutter_4cycle_timeout2s": "exited0_with_valid_decomposition",
+      "tiny_cnf": "p cnf 3 2; 1 2 0; -2 3 0",
+      "tiny_answer": 4,
+      "tiny_exit_code_caveat": "-1073740940 (0xC0000374) at process teardown after printing correct count"
+    }
+  },
+  "runs": [
+    {
+      "tag": "run_decot10_decow100_cs1000",
+      "exe": "bin/sharpSAT.exe",
+      "config": "upstream default PP FPVSEGV, -decot 10 -decow 100 -cs 1000",
+      "start_jst": "2026-12-28T08:59:29+09:00",
+      "end_jst": "2026-12-28T09:29:32+09:00",
+      "outcome": "wall timeout 1800s (wrapper killed process tree)",
+      "elapsed_sec": 1800.09,
+      "timed_out": true,
+      "exit_code": null,
+      "log_bytes": 238,
+      "last_log_lines": ["c o Init PP 372 20712 0 0.0048959", "c o PP: F 372 20712 0 0.0366596", "c o PP: P 372 20712 0 0.1651618", "c o SAT"],
+      "note": "Stage markers print after completion. P completed at 0.165s; c o SAT printed by BackBone(V) at file mtime 09:22:31. No PP: V completion, no Preprocessed, no TD/solve, no count. Observed at 09:25:45: CPU 1252.2s WS 148.3MB.",
+      "count": null
+    },
+    {
+      "tag": "alt_F_decot10_decow100_cs1000",
+      "exe": "bin/sharpSAT_alt.exe",
+      "config": "SHARPSAT_PP_TECH=F, -decot 10 -decow 100 -cs 1000",
+      "start_jst": "2026-12-28T09:06:26+09:00",
+      "end_jst": "2026-12-28T09:25:47+09:00",
+      "outcome": "manual stop (forced, exit -1); not a timeout/UNKNOWN",
+      "elapsed_sec": 1160.28,
+      "timed_out": false,
+      "exit_code": -1,
+      "preprocess_sec": 0.0989566,
+      "primal_edges": 9756,
+      "td_width": 315,
+      "decot_sec": 10,
+      "solving_started_sec": 11.9887043,
+      "coef": 0.8756653449644474,
+      "last_online_tick": {
+        "solver_sec": 1097.088675,
+        "decisions": 1388321,
+        "conflicts": 1388289,
+        "conflict_clauses_all_bin_unit": "16189/0/0"
+      },
+      "observed_ws_mb": 41.8,
+      "cache_limit_mb": 1000,
+      "count": null,
+      "log": "scratch/sharpSAT-round43/logs/alt_F_decot10_decow100_cs1000.out.log"
+    },
+    {
+      "tag": "alt_F_nodecow_decot10_cs1000",
+      "exe": "bin/sharpSAT_alt.exe",
+      "config": "SHARPSAT_PP_TECH=F, -decot 10 (no -decow; default TD-dominant), -cs 1000",
+      "start_jst": "2026-12-28T09:09:09+09:00",
+      "end_jst": "2026-12-28T09:25:47+09:00",
+      "outcome": "manual stop (forced, exit -1); not a timeout/UNKNOWN",
+      "elapsed_sec": 997.64,
+      "timed_out": false,
+      "exit_code": -1,
+      "preprocess_sec": 0.210657,
+      "primal_edges": 9756,
+      "td_width": 315,
+      "solving_started_sec": 14.3887618,
+      "coef": 10000000,
+      "last_online_tick": {
+        "solver_sec": 975.894568,
+        "decisions": 1198046,
+        "conflicts": 1198016,
+        "conflict_clauses_all_bin_unit": "18676/0/0"
+      },
+      "observed_ws_mb": 41.1,
+      "cache_limit_mb": 1000,
+      "count": null,
+      "log": "scratch/sharpSAT-round43/logs/alt_F_nodecow_decot10_cs1000.out.log"
+    }
+  ],
+  "alternative_counters": {
+    "ganak_v2.12.0_windows": {"downloaded": true, "ran": false, "reason": "missing libflint-24.dll; MSYS2 flint3.4 package provides libflint-22.dll (renamed copy gives STATUS_ENTRYPOINT_NOT_FOUND); libopenblas.dll absent; no system install"},
+    "d4": {"ran": false},
+    "pyapproxmc": {"ran": false}
+  },
+  "notes": "No exact count, no approximate estimate, no new excess witness. T>=37296 only from previously verified explicit models. Scratch report at scratch/sharpSAT-round43/REPORT.md. No commits/tracked edits."
+}

@@ -1,0 +1,54 @@
+{
+  "task": "task-207 round43 independent fixed-P completion counts",
+  "status": "bounded_incomplete_no_exact_count",
+  "exact_counts_completed": false,
+  "mismatch_or_outside_model_found": false,
+  "tracked_census_frequencies_verified": {
+    "0": 15552, "1": 1344, "2": 132, "4": 72, "13": 80, "16": 14, "18": 14, "57": 8
+  },
+  "expected": {
+    "0": 15552, "1": 1344, "2": 132, "4": 72, "13": 80, "16": 14, "18": 14, "57": 8
+  },
+  "our_verified_lower_bounds": {
+    "0": 0,
+    "1": 0,
+    "2": 2,
+    "4": 2,
+    "13": 1,
+    "16": 2,
+    "18": 2,
+    "57": 7
+  },
+  "lower_bound_notes": {
+    "0": "no independent model enumerated; tracked census has 15552 masks; model verified",
+    "1": "no independent model enumerated; tracked census has 1344 masks; one hint validated",
+    "2": "hierarchical CaDiCaL 2 distinct valid models at 169.8s; expected132",
+    "4": "hierarchical CaDiCaL 2 distinct valid models at 45.1s; expected72",
+    "13": "hierarchical CaDiCaL 1 valid model at 0.95s; custom DPLL reported 2 leaves in5s incomplete; conservative lower bound1 from hierarchical",
+    "16": "hierarchical CaDiCaL 2 distinct block assignments/models by 301.5s; expected14",
+    "18": "hierarchical CaDiCaL 2 distinct valid models by 915.3s; expected14",
+    "57": "hierarchical CaDiCaL 7 distinct valid models by 796.6s across two block assignments (4+3); expected8"
+  },
+  "method_outcomes": {
+    "cpsat_enum_all_solutions": {"idx57": {"found": 4, "expected": 8, "seconds": 30.0, "complete": false}},
+    "custom_cpp_dpll": {"idx57": {"found": 4, "expected": 8, "seconds": 30.0, "nodes": 3366912, "rate_nodes_per_s": 112219, "complete": false}, "idx16_5s": 1, "idx18_5s": 1, "idx2_5s": 1, "idx4_5s": 1, "idx13_5s": 2},
+    "cadical_full_model_blocking": {"idx57": {"found": 3, "expected": 8, "seconds": 34.8, "complete": false}},
+    "hierarchical_cadical": {
+      "idx57": {"found": 7, "expected": 8, "seconds": 796.6, "blocks_found": 2, "block_mult_hist": {"3": 1, "4": 1}, "complete": false},
+      "idx18": {"found": 2, "expected": 14, "seconds": 915.3, "blocks_found": 2, "complete": false},
+      "idx16": {"found": 2, "expected": 14, "seconds_observed": 301.5, "complete": false},
+      "idx2": {"found": 2, "expected": 132, "seconds_observed": 169.8, "complete": false},
+      "idx4": {"found": 2, "expected": 72, "seconds_observed": 45.1, "complete": false},
+      "idx13": {"found": 1, "expected": 80, "seconds_observed": 0.95, "complete": false}
+    },
+    "sharpsat_td": {"fixed_reps_tried": [57,16,18,2,4,13], "each_killed_after_seconds": 300, "counts_obtained": 0, "note": "buffered logs showed only parse/PP lines"},
+    "structural_proof_low_k_excluded": "not achieved"
+  },
+  "linear_algebra_exact": {
+    "neutral_matrix_rank_R": 191, "neutral_nullity": 25,
+    "neutral_rank_F2": 191, "neutral_rank_F3": 190, "neutral_rank_F5": 191, "neutral_rank_F7": 187,
+    "d2_full_incidence_rank": 220,
+    "full_396x372_incidence_rank": 221, "full_nullity": 151
+  },
+  "files": ["REPORT.md", "model.py", "counter.cpp", "hier_sat.py", "make_cnf.py", "cpsat_enum.py", "sat_enum.py"]
+}

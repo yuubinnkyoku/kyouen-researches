@@ -1,0 +1,2491 @@
+{
+ "task": "task-205 Round43 remaining19 excluded pair-subset H-orbits",
+ "generated_at": "2026-12-28 09:39:22",
+ "inputs": {
+  "residual_cnf_sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+  "orbits": "root_pair_orbits.tsv reconstructed from tracked research/experiments/w37-known-anchor-census-round41-20261227/pairline_orbit_census_round42.tsv",
+  "solver": "ortools 9.15.6755 CP-SAT"
+ },
+ "hard19": {
+  "3": {
+   "idx": 3,
+   "k": 2,
+   "mask": 5,
+   "pairs": [
+    0,
+    2
+   ],
+   "orbit_size": 12,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.008105754852295,
+    "branches": 20704,
+    "conflicts": 1387,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "UNKNOWN",
+   "closed_by": null,
+   "best_infeasible": null,
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.11399173736572,
+     "branches": 2450514,
+     "conflicts": 651796,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "UNKNOWN",
+     "dt": 540.0273039340973,
+     "branches": 217964,
+     "conflicts": 27493,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "5": {
+   "idx": 5,
+   "k": 3,
+   "mask": 7,
+   "pairs": [
+    0,
+    1,
+    2
+   ],
+   "orbit_size": 24,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.005223989486694,
+    "branches": 16373,
+    "conflicts": 1849,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "UNKNOWN",
+   "closed_by": null,
+   "best_infeasible": null,
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0298113822937,
+     "branches": 2121225,
+     "conflicts": 569241,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "UNKNOWN",
+     "dt": 540.0351424217224,
+     "branches": 422389,
+     "conflicts": 26139,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "6": {
+   "idx": 6,
+   "k": 3,
+   "mask": 13,
+   "pairs": [
+    0,
+    2,
+    3
+   ],
+   "orbit_size": 12,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.004827976226807,
+    "branches": 18528,
+    "conflicts": 1846,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 292.14434599876404,
+    "branches": 195947,
+    "conflicts": 15147,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0140402317047,
+     "branches": 2119188,
+     "conflicts": 571786,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 292.14434599876404,
+     "branches": 195947,
+     "conflicts": 15147,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "8": {
+   "idx": 8,
+   "k": 3,
+   "mask": 22,
+   "pairs": [
+    1,
+    2,
+    4
+   ],
+   "orbit_size": 4,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.0071222782135,
+    "branches": 23847,
+    "conflicts": 1586,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_final_s3_900",
+   "best_infeasible": {
+    "run": "lin1_final_s3_900",
+    "dt": 378.52952551841736,
+    "branches": 136460,
+    "conflicts": 9940,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=3"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0142149925232,
+     "branches": 1858689,
+     "conflicts": 506783,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "UNKNOWN",
+     "dt": 540.0180056095123,
+     "branches": 373126,
+     "conflicts": 25643,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    },
+    {
+     "run": "lin1_final_s3_780",
+     "status": "INFEASIBLE",
+     "dt": 499.8247616291046,
+     "branches": 136460,
+     "conflicts": 9940,
+     "tlim": 780.0,
+     "workers": 1,
+     "seed": 3,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=3"
+    },
+    {
+     "run": "lin1_final_s3_900",
+     "status": "INFEASIBLE",
+     "dt": 378.52952551841736,
+     "branches": 136460,
+     "conflicts": 9940,
+     "tlim": 900.0,
+     "workers": 1,
+     "seed": 3,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=3"
+    }
+   ]
+  },
+  "9": {
+   "idx": 9,
+   "k": 4,
+   "mask": 23,
+   "pairs": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "orbit_size": 12,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.006139993667603,
+    "branches": 22960,
+    "conflicts": 1510,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 60.01070547103882,
+    "branches": 44519,
+    "conflicts": 2933,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.13799691200256,
+     "branches": 1508585,
+     "conflicts": 416540,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 60.01070547103882,
+     "branches": 44519,
+     "conflicts": 2933,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "14": {
+   "idx": 14,
+   "k": 3,
+   "mask": 67,
+   "pairs": [
+    0,
+    1,
+    6
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.01947784423828,
+    "branches": 11246,
+    "conflicts": 1935,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "UNKNOWN",
+   "closed_by": null,
+   "best_infeasible": null,
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0221495628357,
+     "branches": 1492798,
+     "conflicts": 430528,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "UNKNOWN",
+     "dt": 540.0185766220093,
+     "branches": 364100,
+     "conflicts": 25825,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "15": {
+   "idx": 15,
+   "k": 3,
+   "mask": 69,
+   "pairs": [
+    0,
+    2,
+    6
+   ],
+   "orbit_size": 72,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.070906162261963,
+    "branches": 19743,
+    "conflicts": 1492,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "UNKNOWN",
+   "closed_by": null,
+   "best_infeasible": null,
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.01373410224915,
+     "branches": 1762977,
+     "conflicts": 472069,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "UNKNOWN",
+     "dt": 539.9843707084656,
+     "branches": 269550,
+     "conflicts": 28008,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "17": {
+   "idx": 17,
+   "k": 4,
+   "mask": 71,
+   "pairs": [
+    0,
+    1,
+    2,
+    6
+   ],
+   "orbit_size": 72,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 29.98945140838623,
+    "branches": 23838,
+    "conflicts": 1716,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 269.21282982826233,
+    "branches": 161813,
+    "conflicts": 15095,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.05190443992615,
+     "branches": 1367839,
+     "conflicts": 370816,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 269.21282982826233,
+     "branches": 161813,
+     "conflicts": 15095,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "19": {
+   "idx": 19,
+   "k": 4,
+   "mask": 75,
+   "pairs": [
+    0,
+    1,
+    3,
+    6
+   ],
+   "orbit_size": 72,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.003711938858032,
+    "branches": 18961,
+    "conflicts": 1424,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 167.26050186157227,
+    "branches": 95256,
+    "conflicts": 8843,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.01863837242126,
+     "branches": 1332968,
+     "conflicts": 383546,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 167.26050186157227,
+     "branches": 95256,
+     "conflicts": 8843,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "20": {
+   "idx": 20,
+   "k": 4,
+   "mask": 77,
+   "pairs": [
+    0,
+    2,
+    3,
+    6
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.003767251968384,
+    "branches": 13265,
+    "conflicts": 2132,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 301.01018714904785,
+    "branches": 215976,
+    "conflicts": 17531,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.01638174057007,
+     "branches": 1488390,
+     "conflicts": 399983,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 301.01018714904785,
+     "branches": 215976,
+     "conflicts": 17531,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "21": {
+   "idx": 21,
+   "k": 4,
+   "mask": 78,
+   "pairs": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.008968830108643,
+    "branches": 21675,
+    "conflicts": 1844,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 265.2104797363281,
+    "branches": 228655,
+    "conflicts": 14903,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0270209312439,
+     "branches": 1437099,
+     "conflicts": 381184,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 265.2104797363281,
+     "branches": 228655,
+     "conflicts": 14903,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "23": {
+   "idx": 23,
+   "k": 4,
+   "mask": 86,
+   "pairs": [
+    1,
+    2,
+    4,
+    6
+   ],
+   "orbit_size": 12,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.014949560165405,
+    "branches": 25087,
+    "conflicts": 1579,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 51.260971546173096,
+    "branches": 31389,
+    "conflicts": 1864,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.09767413139343,
+     "branches": 1550894,
+     "conflicts": 394095,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 51.260971546173096,
+     "branches": 31389,
+     "conflicts": 1864,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "27": {
+   "idx": 27,
+   "k": 4,
+   "mask": 105,
+   "pairs": [
+    0,
+    3,
+    5,
+    6
+   ],
+   "orbit_size": 12,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.00352382659912,
+    "branches": 26673,
+    "conflicts": 1585,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 57.69753623008728,
+    "branches": 41515,
+    "conflicts": 2242,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.01555466651917,
+     "branches": 1485707,
+     "conflicts": 387775,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 57.69753623008728,
+     "branches": 41515,
+     "conflicts": 2242,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "31": {
+   "idx": 31,
+   "k": 4,
+   "mask": 195,
+   "pairs": [
+    0,
+    1,
+    6,
+    7
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.007228136062622,
+    "branches": 22385,
+    "conflicts": 1513,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 159.2543008327484,
+    "branches": 123481,
+    "conflicts": 8255,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.1118106842041,
+     "branches": 1406708,
+     "conflicts": 420709,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 159.2543008327484,
+     "branches": 123481,
+     "conflicts": 8255,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "32": {
+   "idx": 32,
+   "k": 4,
+   "mask": 197,
+   "pairs": [
+    0,
+    2,
+    6,
+    7
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 29.988635540008545,
+    "branches": 14472,
+    "conflicts": 1980,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "UNKNOWN",
+   "closed_by": null,
+   "best_infeasible": null,
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0115258693695,
+     "branches": 1539838,
+     "conflicts": 402205,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "UNKNOWN",
+     "dt": 540.0066692829132,
+     "branches": 416879,
+     "conflicts": 27707,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "33": {
+   "idx": 33,
+   "k": 4,
+   "mask": 198,
+   "pairs": [
+    1,
+    2,
+    6,
+    7
+   ],
+   "orbit_size": 72,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.00359320640564,
+    "branches": 19740,
+    "conflicts": 1746,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 271.872451543808,
+    "branches": 192535,
+    "conflicts": 15583,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 179.98356366157532,
+     "branches": 1434753,
+     "conflicts": 389791,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 271.872451543808,
+     "branches": 192535,
+     "conflicts": 15583,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "34": {
+   "idx": 34,
+   "k": 5,
+   "mask": 199,
+   "pairs": [
+    0,
+    1,
+    2,
+    6,
+    7
+   ],
+   "orbit_size": 144,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.11215591430664,
+    "branches": 26380,
+    "conflicts": 1823,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 49.95443034172058,
+    "branches": 38320,
+    "conflicts": 2688,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.01325249671936,
+     "branches": 1073128,
+     "conflicts": 357514,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 49.95443034172058,
+     "branches": 38320,
+     "conflicts": 2688,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "42": {
+   "idx": 42,
+   "k": 4,
+   "mask": 323,
+   "pairs": [
+    0,
+    1,
+    6,
+    8
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.01172709465027,
+    "branches": 25472,
+    "conflicts": 1596,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 99.87102246284485,
+    "branches": 71730,
+    "conflicts": 4409,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.0134675502777,
+     "branches": 1344494,
+     "conflicts": 376245,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 99.87102246284485,
+     "branches": 71730,
+     "conflicts": 4409,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  },
+  "43": {
+   "idx": 43,
+   "k": 4,
+   "mask": 326,
+   "pairs": [
+    1,
+    2,
+    6,
+    8
+   ],
+   "orbit_size": 36,
+   "round42": {
+    "status": "UNKNOWN",
+    "dt": 30.0048770904541,
+    "branches": 24987,
+    "conflicts": 1344,
+    "tlim": 30.0,
+    "pass_": "t30"
+   },
+   "final_status": "INFEASIBLE",
+   "closed_by": "round43_lin1_default_540",
+   "best_infeasible": {
+    "run": "lin1_default_540",
+    "dt": 167.41071581840515,
+    "branches": 116482,
+    "conflicts": 7351,
+    "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+   },
+   "runs": [
+    {
+     "run": "lin0_p0_sym1_180",
+     "status": "UNKNOWN",
+     "dt": 180.01674842834473,
+     "branches": 1352895,
+     "conflicts": 358101,
+     "tlim": 180.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 0,
+     "presolve": 0,
+     "sym": 1,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}"
+    },
+    {
+     "run": "lin1_default_540",
+     "status": "INFEASIBLE",
+     "dt": 167.41071581840515,
+     "branches": 116482,
+     "conflicts": 7351,
+     "tlim": 540.0,
+     "workers": 1,
+     "seed": 1,
+     "lin": 1,
+     "presolve": 1,
+     "sym": 2,
+     "xor": null,
+     "paritytype": null,
+     "extra": "{}",
+     "cfg": "cp_model_presolve=1,lin=1,sym=2,w=1,seed=1"
+    }
+   ]
+  }
+ },
+ "totals": {
+  "excluded_orbits": 104,
+  "excluded_weight": 3948,
+  "round42_infeasible_orbits": 85,
+  "round42_infeasible_weight": 3176,
+  "round43_new_infeasible_orbits": 14,
+  "round43_new_infeasible_weight": 592,
+  "combined_infeasible_orbits": 99,
+  "combined_infeasible_weight": 3768,
+  "combined_infeasible_pct": 95.441,
+  "remaining_orbits": [
+   3,
+   5,
+   14,
+   15,
+   32
+  ],
+  "remaining_weight": 180,
+  "weighted_by_k": {
+   "round43_new": [
+    [
+     6,
+     3,
+     12
+    ],
+    [
+     8,
+     3,
+     4
+    ],
+    [
+     9,
+     4,
+     12
+    ],
+    [
+     17,
+     4,
+     72
+    ],
+    [
+     19,
+     4,
+     72
+    ],
+    [
+     20,
+     4,
+     36
+    ],
+    [
+     21,
+     4,
+     36
+    ],
+    [
+     23,
+     4,
+     12
+    ],
+    [
+     27,
+     4,
+     12
+    ],
+    [
+     31,
+     4,
+     36
+    ],
+    [
+     33,
+     4,
+     72
+    ],
+    [
+     34,
+     5,
+     144
+    ],
+    [
+     42,
+     4,
+     36
+    ],
+    [
+     43,
+     4,
+     36
+    ]
+   ],
+   "remaining": [
+    [
+     3,
+     2,
+     12
+    ],
+    [
+     5,
+     3,
+     24
+    ],
+    [
+     14,
+     3,
+     36
+    ],
+    [
+     15,
+     3,
+     72
+    ],
+    [
+     32,
+     4,
+     36
+    ]
+   ]
+  }
+ },
+ "all104": [
+  {
+   "idx": 3,
+   "k": 2,
+   "mask": 5,
+   "orbit_size": 12,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.008105754852295,
+   "round42_branches": 20704,
+   "round42_conflicts": 1387,
+   "round43_final_status": "UNKNOWN"
+  },
+  {
+   "idx": 5,
+   "k": 3,
+   "mask": 7,
+   "orbit_size": 24,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.005223989486694,
+   "round42_branches": 16373,
+   "round42_conflicts": 1849,
+   "round43_final_status": "UNKNOWN"
+  },
+  {
+   "idx": 6,
+   "k": 3,
+   "mask": 13,
+   "orbit_size": 12,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.004827976226807,
+   "round42_branches": 18528,
+   "round42_conflicts": 1846,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 7,
+   "k": 4,
+   "mask": 15,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 18.51712465286255,
+   "round42_branches": 17878,
+   "round42_conflicts": 1118,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 8,
+   "k": 3,
+   "mask": 22,
+   "orbit_size": 4,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.0071222782135,
+   "round42_branches": 23847,
+   "round42_conflicts": 1586,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 9,
+   "k": 4,
+   "mask": 23,
+   "orbit_size": 12,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.006139993667603,
+   "round42_branches": 22960,
+   "round42_conflicts": 1510,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 10,
+   "k": 4,
+   "mask": 27,
+   "orbit_size": 6,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 28.025856018066406,
+   "round42_branches": 30489,
+   "round42_conflicts": 1359,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 11,
+   "k": 5,
+   "mask": 31,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.1592960357666016,
+   "round42_branches": 588,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 12,
+   "k": 6,
+   "mask": 63,
+   "orbit_size": 2,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 6.560011386871338,
+   "round42_branches": 8468,
+   "round42_conflicts": 318,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 14,
+   "k": 3,
+   "mask": 67,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.01947784423828,
+   "round42_branches": 11246,
+   "round42_conflicts": 1935,
+   "round43_final_status": "UNKNOWN"
+  },
+  {
+   "idx": 15,
+   "k": 3,
+   "mask": 69,
+   "orbit_size": 72,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.070906162261963,
+   "round42_branches": 19743,
+   "round42_conflicts": 1492,
+   "round43_final_status": "UNKNOWN"
+  },
+  {
+   "idx": 17,
+   "k": 4,
+   "mask": 71,
+   "orbit_size": 72,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 29.98945140838623,
+   "round42_branches": 23838,
+   "round42_conflicts": 1716,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 19,
+   "k": 4,
+   "mask": 75,
+   "orbit_size": 72,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.003711938858032,
+   "round42_branches": 18961,
+   "round42_conflicts": 1424,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 20,
+   "k": 4,
+   "mask": 77,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.003767251968384,
+   "round42_branches": 13265,
+   "round42_conflicts": 2132,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 21,
+   "k": 4,
+   "mask": 78,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.008968830108643,
+   "round42_branches": 21675,
+   "round42_conflicts": 1844,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 22,
+   "k": 5,
+   "mask": 79,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 25.986519813537598,
+   "round42_branches": 23658,
+   "round42_conflicts": 1388,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 23,
+   "k": 4,
+   "mask": 86,
+   "orbit_size": 12,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.014949560165405,
+   "round42_branches": 25087,
+   "round42_conflicts": 1579,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 24,
+   "k": 5,
+   "mask": 87,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 18.936143398284912,
+   "round42_branches": 15242,
+   "round42_conflicts": 922,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 25,
+   "k": 5,
+   "mask": 91,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 11.483442306518555,
+   "round42_branches": 14242,
+   "round42_conflicts": 528,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 26,
+   "k": 6,
+   "mask": 95,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 5.514804363250732,
+   "round42_branches": 9475,
+   "round42_conflicts": 219,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 27,
+   "k": 4,
+   "mask": 105,
+   "orbit_size": 12,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.00352382659912,
+   "round42_branches": 26673,
+   "round42_conflicts": 1585,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 28,
+   "k": 5,
+   "mask": 107,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 16.965832948684692,
+   "round42_branches": 14710,
+   "round42_conflicts": 926,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 29,
+   "k": 6,
+   "mask": 111,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 5.435403823852539,
+   "round42_branches": 8586,
+   "round42_conflicts": 147,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 30,
+   "k": 7,
+   "mask": 127,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.5112614631652832,
+   "round42_branches": 4762,
+   "round42_conflicts": 21,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 31,
+   "k": 4,
+   "mask": 195,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.007228136062622,
+   "round42_branches": 22385,
+   "round42_conflicts": 1513,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 32,
+   "k": 4,
+   "mask": 197,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 29.988635540008545,
+   "round42_branches": 14472,
+   "round42_conflicts": 1980,
+   "round43_final_status": "UNKNOWN"
+  },
+  {
+   "idx": 33,
+   "k": 4,
+   "mask": 198,
+   "orbit_size": 72,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.00359320640564,
+   "round42_branches": 19740,
+   "round42_conflicts": 1746,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 34,
+   "k": 5,
+   "mask": 199,
+   "orbit_size": 144,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.11215591430664,
+   "round42_branches": 26380,
+   "round42_conflicts": 1823,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 35,
+   "k": 5,
+   "mask": 205,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 27.977025747299194,
+   "round42_branches": 25098,
+   "round42_conflicts": 1547,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 36,
+   "k": 6,
+   "mask": 207,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 10.226903438568115,
+   "round42_branches": 11819,
+   "round42_conflicts": 367,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 37,
+   "k": 5,
+   "mask": 214,
+   "orbit_size": 24,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 6.513109922409058,
+   "round42_branches": 7432,
+   "round42_conflicts": 385,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 38,
+   "k": 6,
+   "mask": 215,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 4.535287141799927,
+   "round42_branches": 10319,
+   "round42_conflicts": 203,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 39,
+   "k": 6,
+   "mask": 219,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 4.886410713195801,
+   "round42_branches": 7711,
+   "round42_conflicts": 274,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 40,
+   "k": 7,
+   "mask": 223,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.6672134399414062,
+   "round42_branches": 1664,
+   "round42_conflicts": 52,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 41,
+   "k": 8,
+   "mask": 255,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.19336462020874023,
+   "round42_branches": 2668,
+   "round42_conflicts": 7,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 42,
+   "k": 4,
+   "mask": 323,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.01172709465027,
+   "round42_branches": 25472,
+   "round42_conflicts": 1596,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 43,
+   "k": 4,
+   "mask": 326,
+   "orbit_size": 36,
+   "round42_status": "UNKNOWN",
+   "round42_dt": 30.0048770904541,
+   "round42_branches": 24987,
+   "round42_conflicts": 1344,
+   "round43_final_status": "INFEASIBLE"
+  },
+  {
+   "idx": 44,
+   "k": 5,
+   "mask": 327,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 13.395171880722046,
+   "round42_branches": 12630,
+   "round42_conflicts": 733,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 45,
+   "k": 5,
+   "mask": 331,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 19.733908891677856,
+   "round42_branches": 18903,
+   "round42_conflicts": 833,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 46,
+   "k": 5,
+   "mask": 333,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 17.383452653884888,
+   "round42_branches": 19249,
+   "round42_conflicts": 846,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 47,
+   "k": 5,
+   "mask": 334,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 17.7234468460083,
+   "round42_branches": 15355,
+   "round42_conflicts": 1064,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 48,
+   "k": 6,
+   "mask": 335,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 5.794490337371826,
+   "round42_branches": 8347,
+   "round42_conflicts": 150,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 49,
+   "k": 5,
+   "mask": 342,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 3.224392890930176,
+   "round42_branches": 6713,
+   "round42_conflicts": 35,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 50,
+   "k": 6,
+   "mask": 343,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 2.5242748260498047,
+   "round42_branches": 1660,
+   "round42_conflicts": 15,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 51,
+   "k": 6,
+   "mask": 347,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 4.629819393157959,
+   "round42_branches": 9350,
+   "round42_conflicts": 145,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 52,
+   "k": 7,
+   "mask": 351,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.7764294147491455,
+   "round42_branches": 1640,
+   "round42_conflicts": 6,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 53,
+   "k": 5,
+   "mask": 361,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.923485279083252,
+   "round42_branches": 3638,
+   "round42_conflicts": 23,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 54,
+   "k": 6,
+   "mask": 363,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 2.61615252494812,
+   "round42_branches": 1664,
+   "round42_conflicts": 15,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 55,
+   "k": 7,
+   "mask": 367,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.3415870666503906,
+   "round42_branches": 3743,
+   "round42_conflicts": 5,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 56,
+   "k": 8,
+   "mask": 383,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.12717247009277344,
+   "round42_branches": 506,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 58,
+   "k": 5,
+   "mask": 391,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 8.267581701278687,
+   "round42_branches": 7547,
+   "round42_conflicts": 522,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 59,
+   "k": 5,
+   "mask": 397,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 10.866833925247192,
+   "round42_branches": 11014,
+   "round42_conflicts": 573,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 60,
+   "k": 6,
+   "mask": 399,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.4434783458709717,
+   "round42_branches": 2799,
+   "round42_conflicts": 78,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 61,
+   "k": 5,
+   "mask": 406,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 5.094405889511108,
+   "round42_branches": 9172,
+   "round42_conflicts": 157,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 62,
+   "k": 6,
+   "mask": 407,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.7509167194366455,
+   "round42_branches": 4169,
+   "round42_conflicts": 29,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 63,
+   "k": 6,
+   "mask": 411,
+   "orbit_size": 18,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 2.1044514179229736,
+   "round42_branches": 5398,
+   "round42_conflicts": 107,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 64,
+   "k": 7,
+   "mask": 415,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.5617539882659912,
+   "round42_branches": 1616,
+   "round42_conflicts": 8,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 65,
+   "k": 8,
+   "mask": 447,
+   "orbit_size": 6,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.2895474433898926,
+   "round42_branches": 1573,
+   "round42_conflicts": 3,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 66,
+   "k": 6,
+   "mask": 455,
+   "orbit_size": 144,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 6.445766448974609,
+   "round42_branches": 8508,
+   "round42_conflicts": 233,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 67,
+   "k": 6,
+   "mask": 461,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 5.02525520324707,
+   "round42_branches": 7542,
+   "round42_conflicts": 243,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 68,
+   "k": 6,
+   "mask": 462,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 6.847728729248047,
+   "round42_branches": 9783,
+   "round42_conflicts": 272,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 69,
+   "k": 7,
+   "mask": 463,
+   "orbit_size": 144,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 2.5291080474853516,
+   "round42_branches": 3968,
+   "round42_conflicts": 79,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 70,
+   "k": 6,
+   "mask": 470,
+   "orbit_size": 24,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 2.04306697845459,
+   "round42_branches": 1614,
+   "round42_conflicts": 12,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 71,
+   "k": 7,
+   "mask": 471,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.20429563522338867,
+   "round42_branches": 1625,
+   "round42_conflicts": 8,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 72,
+   "k": 7,
+   "mask": 475,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.4810900688171387,
+   "round42_branches": 4650,
+   "round42_conflicts": 39,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 73,
+   "k": 8,
+   "mask": 479,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.5253679752349854,
+   "round42_branches": 1607,
+   "round42_conflicts": 10,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 74,
+   "k": 6,
+   "mask": 489,
+   "orbit_size": 24,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 3.4571595191955566,
+   "round42_branches": 3646,
+   "round42_conflicts": 17,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 75,
+   "k": 7,
+   "mask": 491,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.4877798557281494,
+   "round42_branches": 2630,
+   "round42_conflicts": 6,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 76,
+   "k": 8,
+   "mask": 495,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.3698840141296387,
+   "round42_branches": 1607,
+   "round42_conflicts": 11,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 77,
+   "k": 9,
+   "mask": 511,
+   "orbit_size": 24,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.11292290687561035,
+   "round42_branches": 482,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 78,
+   "k": 7,
+   "mask": 973,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.578639268875122,
+   "round42_branches": 2657,
+   "round42_conflicts": 28,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 79,
+   "k": 8,
+   "mask": 975,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.26863908767700195,
+   "round42_branches": 1578,
+   "round42_conflicts": 13,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 80,
+   "k": 7,
+   "mask": 982,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.23575472831726074,
+   "round42_branches": 1582,
+   "round42_conflicts": 8,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 81,
+   "k": 8,
+   "mask": 983,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.0058231353759766,
+   "round42_branches": 2578,
+   "round42_conflicts": 4,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 82,
+   "k": 8,
+   "mask": 987,
+   "orbit_size": 9,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.1972818374633789,
+   "round42_branches": 1570,
+   "round42_conflicts": 8,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 83,
+   "k": 9,
+   "mask": 991,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.1354691982269287,
+   "round42_branches": 2478,
+   "round42_conflicts": 2,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 84,
+   "k": 10,
+   "mask": 1023,
+   "orbit_size": 6,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.12334871292114258,
+   "round42_branches": 456,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 85,
+   "k": 6,
+   "mask": 1229,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 8.11556339263916,
+   "round42_branches": 11772,
+   "round42_conflicts": 253,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 86,
+   "k": 7,
+   "mask": 1231,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.00752854347229,
+   "round42_branches": 2673,
+   "round42_conflicts": 33,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 87,
+   "k": 6,
+   "mask": 1238,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.3820056915283203,
+   "round42_branches": 1624,
+   "round42_conflicts": 21,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 88,
+   "k": 7,
+   "mask": 1239,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 2.674764633178711,
+   "round42_branches": 1639,
+   "round42_conflicts": 23,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 89,
+   "k": 8,
+   "mask": 1247,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.26009106636047363,
+   "round42_branches": 1610,
+   "round42_conflicts": 12,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 90,
+   "k": 6,
+   "mask": 1257,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 1.7549684047698975,
+   "round42_branches": 3692,
+   "round42_conflicts": 29,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 91,
+   "k": 7,
+   "mask": 1259,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.5737805366516113,
+   "round42_branches": 3677,
+   "round42_conflicts": 18,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 92,
+   "k": 8,
+   "mask": 1263,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.22795939445495605,
+   "round42_branches": 1607,
+   "round42_conflicts": 8,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 93,
+   "k": 9,
+   "mask": 1279,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.11899113655090332,
+   "round42_branches": 482,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 94,
+   "k": 8,
+   "mask": 1487,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.7670180797576904,
+   "round42_branches": 3667,
+   "round42_conflicts": 36,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 95,
+   "k": 7,
+   "mask": 1494,
+   "orbit_size": 24,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.44961977005004883,
+   "round42_branches": 3396,
+   "round42_conflicts": 8,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 96,
+   "k": 8,
+   "mask": 1495,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.2011101245880127,
+   "round42_branches": 1580,
+   "round42_conflicts": 6,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 97,
+   "k": 9,
+   "mask": 1503,
+   "orbit_size": 72,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.17740726470947266,
+   "round42_branches": 1552,
+   "round42_conflicts": 10,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 98,
+   "k": 10,
+   "mask": 1535,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.10099482536315918,
+   "round42_branches": 458,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 99,
+   "k": 6,
+   "mask": 1686,
+   "orbit_size": 4,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.14006328582763672,
+   "round42_branches": 566,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 100,
+   "k": 7,
+   "mask": 1687,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.12830185890197754,
+   "round42_branches": 542,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 101,
+   "k": 8,
+   "mask": 1695,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.12086749076843262,
+   "round42_branches": 518,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 102,
+   "k": 7,
+   "mask": 1707,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.1299293041229248,
+   "round42_branches": 542,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 103,
+   "k": 8,
+   "mask": 1711,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.11945343017578125,
+   "round42_branches": 518,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 104,
+   "k": 9,
+   "mask": 1727,
+   "orbit_size": 4,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.10558128356933594,
+   "round42_branches": 482,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 105,
+   "k": 8,
+   "mask": 1751,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.12276053428649902,
+   "round42_branches": 528,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 106,
+   "k": 9,
+   "mask": 1759,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.13007450103759766,
+   "round42_branches": 1562,
+   "round42_conflicts": 1,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 107,
+   "k": 9,
+   "mask": 1775,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.15175819396972656,
+   "round42_branches": 3525,
+   "round42_conflicts": 6,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 108,
+   "k": 10,
+   "mask": 1791,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.10019874572753906,
+   "round42_branches": 458,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 109,
+   "k": 10,
+   "mask": 2015,
+   "orbit_size": 36,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.1519782543182373,
+   "round42_branches": 1529,
+   "round42_conflicts": 5,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 110,
+   "k": 11,
+   "mask": 2047,
+   "orbit_size": 12,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.09792637825012207,
+   "round42_branches": 434,
+   "round42_conflicts": 0,
+   "round43_final_status": "not_attacked"
+  },
+  {
+   "idx": 111,
+   "k": 12,
+   "mask": 4095,
+   "orbit_size": 1,
+   "round42_status": "INFEASIBLE",
+   "round42_dt": 0.12157845497131348,
+   "round42_branches": 1386,
+   "round42_conflicts": 3,
+   "round43_final_status": "not_attacked"
+  }
+ ]
+}

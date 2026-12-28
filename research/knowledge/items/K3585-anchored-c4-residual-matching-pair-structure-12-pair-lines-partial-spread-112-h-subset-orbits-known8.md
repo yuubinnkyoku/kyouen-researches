@@ -21,6 +21,9 @@ relations:
 - type: related
   target: K3584
   note: "Complementary symmetry/structure attack: K3584 lex-leader on full candidates and all286-block SAT bounded UNKNOWN;本項 structural invariants for known completions and proposed orbit-by-orbit feasibility/count proof not yet completed"
+- type: related
+  target: K3589
+  note: "Round43 final:67/104 excluded pair orbits externally DRAT-certified(all k>=6;weight2510/3948), long CP-SAT raises solver-reported excluded closure to99/104 weight3768/3948=95.441%; remaining5 [3 k2,5/14/15 k3,32 k4] weight180. Known8 counts still not independently re-enumerated, T unknown"
 artifacts:
 - path: research/experiments/w37-pair-decomposition-round42-20261227/structure.json
   role: data
@@ -192,6 +195,17 @@ evidence: |
     **112 orbit representatives**へ決定問題を縮小する。
   Tracked pairline table in w37-known-anchor-census-round41、analysis scripts/
   structure.json/G144/lp results in `w37-pair-decomposition-round42-20261227`。
+  
+  **(7) Round43 follow-up（K3589）**
+  - PySAT CaDiCaL195 full raw DRAT＋tracked-source drat-trimでexcluded **67/104
+    H-orbits（weight2510/3948）**を外部machine-checked UNSAT証明。All k≥6:
+    k6 22/22,k7 17/17,k8 15/15,k9 7/7,k10 4/4,k11 1/1,k12 1/1。
+  - CP-SAT lin1長runでRound42 hard19から追加14 orbits INFEASIBLE
+    （idx6,8,9,17,19,20,21,23,27,31,33,34,42,43）→combined **99/104、
+    weight3768/3948=95.441%**。残り5 idx[3(k2),5(k3),14(k3),15(k3),32(k4)]、
+    weight180。CP-SAT-only32件は未DRAT監査、残り5は未証明。
+  - Invalid reversed AddBoolXOr polarityによるidx3即INFEASIBLEは無効除外。
+    K3589参照。
 ---
 
 ## 要約

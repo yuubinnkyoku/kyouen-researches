@@ -1,0 +1,415 @@
+c o This output describes a result of a run from
+c o a model counter.
+c o 
+c o Parsed 372 vars, 20712 clauses, and 0 weights.
+c o PP techniques F
+c o Init PP 372 20712 0.0061497
+c o PP: F 372 20712 0 0.0424773
+c o Preprocessed. 0.09895660000000001s Vars: 372 Clauses: 20712 Free vars: 0
+c o Primal edges 9756
+c o CMD: flow_cutter_pace17.exe <"C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\sharpSAT-round43\tmp/instance1798416387024417_373_9756_1.tmp" >"C:\Users\yuubi\ghq\github.com\yuubinnkyoku\kyouen-researches\scratch\sharpSAT-round43\tmp/instance1798416387024426_373_9756_2.tmp" 2>NUL
+c o tw finish ok
+c o width 315
+c o Treedecomp end 10s
+c o Now solving. 11.9887043
+c o SharpSAT loaded
+c o variables (all/used/free): 	372/372/0
+c o clauses (all/long/binary/unit): 20712/20208/504/0
+c o COEF: 0.8756653449644474 Width: 315
+c o Maximum cache size:	1000 MB
+c o cleaning clauses 10001 10000
+c o cutoff 19
+c o cleaned clauses 5157 10100 200000
+c o cleaning clauses 10101 10100
+c o cutoff 18
+c o cleaned clauses 5367 10200 200000
+c o cleaning clauses 10201 10200
+c o cutoff 18
+c o cleaned clauses 5614 10300 200000
+c o cleaning clauses 10301 10300
+c o cutoff 18
+c o cleaned clauses 5761 10400 200000
+c o cleaning clauses 10401 10400
+c o cutoff 18
+c o cleaned clauses 5860 10500 200000
+c o cleaning clauses 10501 10500
+c o cutoff 17
+c o cleaned clauses 5385 10600 200000
+c o cleaning clauses 10601 10600
+c o cutoff 17
+c o cleaned clauses 5866 10700 200000
+c o cleaning clauses 10701 10700
+c o cutoff 17
+c o cleaned clauses 5780 10800 200000
+c o cleaning clauses 10801 10800
+c o cutoff 17
+c o cleaned clauses 5859 10900 200000
+c o time elapsed: 60.088728s
+c o decisions 96871
+c o conflicts 96825
+c o conflict clauses (all / bin / unit) 	10481/0/0
+c o cleaning clauses 10901 10900
+c o cutoff 16
+c o cleaned clauses 5544 11000 200000
+c o cleaning clauses 11001 11000
+c o cutoff 16
+c o cleaned clauses 5698 11100 200000
+c o cleaning clauses 11101 11100
+c o cutoff 16
+c o cleaned clauses 5613 11200 200000
+c o cleaning clauses 11201 11200
+c o cutoff 16
+c o cleaned clauses 5626 11300 200000
+c o cleaning clauses 11301 11300
+c o cutoff 16
+c o cleaned clauses 5779 11400 200000
+c o cleaning clauses 11401 11400
+c o cutoff 16
+c o cleaned clauses 6186 11500 200000
+c o cleaning clauses 11501 11500
+c o cutoff 16
+c o cleaned clauses 6324 11600 200000
+c o cleaning clauses 11601 11600
+c o cutoff 16
+c o cleaned clauses 6247 11700 200000
+c o time elapsed: 121.088973s
+c o decisions 176003
+c o conflicts 175966
+c o conflict clauses (all / bin / unit) 	11326/0/0
+c o cleaning clauses 11701 11700
+c o cutoff 16
+c o cleaned clauses 6447 11800 200000
+c o cleaning clauses 11801 11800
+c o cutoff 16
+c o cleaned clauses 6506 11900 200000
+c o cleaning clauses 11901 11900
+c o cutoff 16
+c o cleaned clauses 6484 12000 200000
+c o cleaning clauses 12001 12000
+c o cutoff 16
+c o cleaned clauses 6174 12100 200000
+c o cleaning clauses 12101 12100
+c o cutoff 16
+c o cleaned clauses 6384 12200 200000
+c o cleaning clauses 12201 12200
+c o cutoff 16
+c o cleaned clauses 6577 12300 200000
+c o cleaning clauses 12301 12300
+c o cutoff 16
+c o cleaned clauses 6546 12400 200000
+c o cleaning clauses 12401 12400
+c o cutoff 16
+c o cleaned clauses 6334 12500 200000
+c o cleaning clauses 12501 12500
+c o cutoff 16
+c o cleaned clauses 6606 12600 200000
+c o time elapsed: 182.088805s
+c o decisions 267509
+c o conflicts 267473
+c o conflict clauses (all / bin / unit) 	10018/0/0
+c o cleaning clauses 12601 12600
+c o cutoff 16
+c o cleaned clauses 6993 12700 200000
+c o cleaning clauses 12701 12700
+c o cutoff 16
+c o cleaned clauses 6799 12800 200000
+c o cleaning clauses 12801 12800
+c o cutoff 16
+c o cleaned clauses 7012 12900 200000
+c o cleaning clauses 12901 12900
+c o cutoff 16
+c o cleaned clauses 6926 13000 200000
+c o cleaning clauses 13001 13000
+c o cutoff 16
+c o cleaned clauses 7148 13100 200000
+c o cleaning clauses 13101 13100
+c o cutoff 16
+c o cleaned clauses 6950 13200 200000
+c o cleaning clauses 13201 13200
+c o cutoff 16
+c o cleaned clauses 6800 13300 200000
+c o cleaning clauses 13301 13300
+c o cutoff 16
+c o cleaned clauses 6889 13400 200000
+c o cleaning clauses 13401 13400
+c o cutoff 16
+c o cleaned clauses 7165 13500 200000
+c o time elapsed: 243.08872s
+c o decisions 364880
+c o conflicts 364845
+c o conflict clauses (all / bin / unit) 	8323/0/0
+c o cleaning clauses 13501 13500
+c o cutoff 16
+c o cleaned clauses 7330 13600 200000
+c o cleaning clauses 13601 13600
+c o cutoff 16
+c o cleaned clauses 7280 13700 200000
+c o cleaning clauses 13701 13700
+c o cutoff 16
+c o cleaned clauses 7538 13800 200000
+c o cleaning clauses 13801 13800
+c o cutoff 15
+c o cleaned clauses 6923 13900 200000
+c o cleaning clauses 13901 13900
+c o cutoff 16
+c o cleaned clauses 7984 14000 200000
+c o cleaning clauses 14001 14000
+c o cutoff 16
+c o cleaned clauses 7389 14100 200000
+c o time elapsed: 304.123742s
+c o decisions 443571
+c o conflicts 443536
+c o conflict clauses (all / bin / unit) 	12972/0/0
+c o cleaning clauses 14101 14100
+c o cutoff 17
+c o cleaned clauses 8035 14200 200000
+c o cleaning clauses 14201 14200
+c o cutoff 17
+c o cleaned clauses 7984 14300 200000
+c o cleaning clauses 14301 14300
+c o cutoff 16
+c o cleaned clauses 7339 14400 200000
+c o cleaning clauses 14401 14400
+c o cutoff 16
+c o cleaned clauses 7913 14500 200000
+c o cleaning clauses 14501 14500
+c o cutoff 16
+c o cleaned clauses 7732 14600 200000
+c o cleaning clauses 14601 14600
+c o cutoff 16
+c o cleaned clauses 7817 14700 200000
+c o cleaning clauses 14701 14700
+c o cutoff 16
+c o cleaned clauses 8149 14800 200000
+c o time elapsed: 365.088783s
+c o decisions 517961
+c o conflicts 517927
+c o conflict clauses (all / bin / unit) 	8196/0/0
+c o cleaning clauses 14801 14800
+c o cutoff 16
+c o cleaned clauses 8129 14900 200000
+c o cleaning clauses 14901 14900
+c o cutoff 16
+c o cleaned clauses 7946 15000 200000
+c o cleaning clauses 15001 15000
+c o cutoff 16
+c o cleaned clauses 7964 15100 200000
+c o cleaning clauses 15101 15100
+c o cutoff 16
+c o cleaned clauses 8187 15200 200000
+c o cleaning clauses 15201 15200
+c o cutoff 16
+c o cleaned clauses 8417 15300 200000
+c o cleaning clauses 15301 15300
+c o cutoff 16
+c o cleaned clauses 8192 15400 200000
+c o time elapsed: 426.088693s
+c o decisions 599599
+c o conflicts 599565
+c o conflict clauses (all / bin / unit) 	10730/0/0
+c o cleaning clauses 15401 15400
+c o cutoff 16
+c o cleaned clauses 8123 15500 200000
+c o cleaning clauses 15501 15500
+c o cutoff 16
+c o cleaned clauses 8121 15600 200000
+c o cleaning clauses 15601 15600
+c o cutoff 16
+c o cleaned clauses 8274 15700 200000
+c o cleaning clauses 15701 15700
+c o cutoff 16
+c o cleaned clauses 8533 15800 200000
+c o cleaning clauses 15801 15800
+c o cutoff 16
+c o cleaned clauses 8850 15900 200000
+c o cleaning clauses 15901 15900
+c o cutoff 16
+c o cleaned clauses 8544 16000 200000
+c o time elapsed: 487.088602s
+c o decisions 678158
+c o conflicts 678127
+c o conflict clauses (all / bin / unit) 	10018/0/0
+c o cleaning clauses 16001 16000
+c o cutoff 16
+c o cleaned clauses 8733 16100 200000
+c o cleaning clauses 16101 16100
+c o cutoff 16
+c o cleaned clauses 8664 16200 200000
+c o cleaning clauses 16201 16200
+c o cutoff 15
+c o cleaned clauses 8412 16300 200000
+c o cleaning clauses 16301 16300
+c o cutoff 15
+c o cleaned clauses 8557 16400 200000
+c o cleaning clauses 16401 16400
+c o cutoff 16
+c o cleaned clauses 9353 16500 200000
+c o cleaning clauses 16501 16500
+c o cutoff 16
+c o cleaned clauses 8411 16600 200000
+c o time elapsed: 548.090703s
+c o decisions 760170
+c o conflicts 760134
+c o conflict clauses (all / bin / unit) 	8715/0/0
+c o cleaning clauses 16601 16600
+c o cutoff 16
+c o cleaned clauses 8437 16700 200000
+c o cleaning clauses 16701 16700
+c o cutoff 16
+c o cleaned clauses 8715 16800 200000
+c o cleaning clauses 16801 16800
+c o cutoff 16
+c o cleaned clauses 8763 16900 200000
+c o cleaning clauses 16901 16900
+c o cutoff 16
+c o cleaned clauses 9115 17000 200000
+c o cleaning clauses 17001 17000
+c o cutoff 16
+c o cleaned clauses 8857 17100 200000
+c o time elapsed: 609.08961s
+c o decisions 838388
+c o conflicts 838358
+c o conflict clauses (all / bin / unit) 	11250/0/0
+c o cleaning clauses 17101 17100
+c o cutoff 16
+c o cleaned clauses 8861 17200 200000
+c o cleaning clauses 17201 17200
+c o cutoff 16
+c o cleaned clauses 9361 17300 200000
+c o cleaning clauses 17301 17300
+c o cutoff 16
+c o cleaned clauses 9297 17400 200000
+c o cleaning clauses 17401 17400
+c o cutoff 16
+c o cleaned clauses 9350 17500 200000
+c o cleaning clauses 17501 17500
+c o cutoff 16
+c o cleaned clauses 9825 17600 200000
+c o time elapsed: 670.10623s
+c o decisions 907947
+c o conflicts 907912
+c o conflict clauses (all / bin / unit) 	9973/0/0
+c o cleaning clauses 17601 17600
+c o cutoff 16
+c o cleaned clauses 9780 17700 200000
+c o cleaning clauses 17701 17700
+c o cutoff 16
+c o cleaned clauses 9686 17800 200000
+c o cleaning clauses 17801 17800
+c o cutoff 16
+c o cleaned clauses 9747 17900 200000
+c o cleaning clauses 17901 17900
+c o cutoff 16
+c o cleaned clauses 9710 18000 200000
+c o cleaning clauses 18001 18000
+c o cutoff 16
+c o cleaned clauses 9586 18100 200000
+c o time elapsed: 731.111595s
+c o decisions 981687
+c o conflicts 981659
+c o conflict clauses (all / bin / unit) 	9617/0/0
+c o cleaning clauses 18101 18100
+c o cutoff 16
+c o cleaned clauses 10180 18200 200000
+c o cleaning clauses 18201 18200
+c o cutoff 16
+c o cleaned clauses 10021 18300 200000
+c o cleaning clauses 18301 18300
+c o cutoff 16
+c o cleaned clauses 10136 18400 200000
+c o cleaning clauses 18401 18400
+c o cutoff 16
+c o cleaned clauses 9663 18500 200000
+c o time elapsed: 792.088792s
+c o decisions 1043809
+c o conflicts 1043775
+c o conflict clauses (all / bin / unit) 	10424/0/0
+c o cleaning clauses 18501 18500
+c o cutoff 16
+c o cleaned clauses 9795 18600 200000
+c o cleaning clauses 18601 18600
+c o cutoff 16
+c o cleaned clauses 10079 18700 200000
+c o cleaning clauses 18701 18700
+c o cutoff 16
+c o cleaned clauses 10466 18800 200000
+c o time elapsed: 853.08953s
+c o decisions 1102956
+c o conflicts 1102928
+c o conflict clauses (all / bin / unit) 	16295/0/0
+c o cleaning clauses 18801 18800
+c o cutoff 16
+c o cleaned clauses 10595 18900 200000
+c o cleaning clauses 18901 18900
+c o cutoff 15
+c o cleaned clauses 9741 19000 200000
+c o cleaning clauses 19001 19000
+c o cutoff 15
+c o cleaned clauses 9606 19100 200000
+c o cleaning clauses 19101 19100
+c o cutoff 16
+c o cleaned clauses 11184 19200 200000
+c o time elapsed: 914.0889089999999s
+c o decisions 1169560
+c o conflicts 1169531
+c o conflict clauses (all / bin / unit) 	17693/0/0
+c o cleaning clauses 19201 19200
+c o cutoff 16
+c o cleaned clauses 10391 19300 200000
+c o cleaning clauses 19301 19300
+c o cutoff 16
+c o cleaned clauses 10381 19400 200000
+c o cleaning clauses 19401 19400
+c o cutoff 16
+c o cleaned clauses 10550 19500 200000
+c o cleaning clauses 19501 19500
+c o cutoff 16
+c o cleaned clauses 10546 19600 200000
+c o cleaning clauses 19601 19600
+c o cutoff 16
+c o cleaned clauses 10547 19700 200000
+c o time elapsed: 975.088726s
+c o decisions 1247277
+c o conflicts 1247245
+c o conflict clauses (all / bin / unit) 	15176/0/0
+c o cleaning clauses 19701 19700
+c o cutoff 16
+c o cleaned clauses 10598 19800 200000
+c o cleaning clauses 19801 19800
+c o cutoff 16
+c o cleaned clauses 10414 19900 200000
+c o cleaning clauses 19901 19900
+c o cutoff 16
+c o cleaned clauses 10760 20000 200000
+c o cleaning clauses 20001 20000
+c o cutoff 16
+c o cleaned clauses 10468 20100 200000
+c o cleaning clauses 20101 20100
+c o cutoff 16
+c o cleaned clauses 10322 20200 200000
+c o time elapsed: 1036.089057s
+c o decisions 1325141
+c o conflicts 1325109
+c o conflict clauses (all / bin / unit) 	10553/0/0
+c o cleaning clauses 20201 20200
+c o cutoff 16
+c o cleaned clauses 10857 20300 200000
+c o cleaning clauses 20301 20300
+c o cutoff 16
+c o cleaned clauses 10846 20400 200000
+c o cleaning clauses 20401 20400
+c o cutoff 16
+c o cleaned clauses 10887 20500 200000
+c o time elapsed: 1097.088675s
+c o decisions 1388321
+c o conflicts 1388289
+c o conflict clauses (all / bin / unit) 	16189/0/0
+c o cleaning clauses 20501 20500
+c o cutoff 16
+c o cleaned clauses 11410 20600 200000
+c o cleaning clauses 20601 20600
+c o cutoff 16
+c o cleaned clauses 11230 20700 200000
+c o cleaning clauses 20701 20700
+c o cutoff 16
+c o cleaned clauses 11308 20800 200000

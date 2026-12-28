@@ -1,0 +1,165 @@
+{
+ "ids": [
+  12,
+  11,
+  22,
+  24,
+  25,
+  28,
+  34,
+  35,
+  37,
+  44,
+  45,
+  46,
+  47,
+  49,
+  53,
+  58,
+  59,
+  61
+ ],
+ "tlim": 180.0,
+ "wall": 548.0599122047424,
+ "results": [
+  {
+   "idx": 11,
+   "status": "TIMEOUT",
+   "wall": 182.1848509311676,
+   "solved_stage": false
+  },
+  {
+   "idx": 12,
+   "k": 6,
+   "mask": 63,
+   "pairs": "0,1,2,3,4,5",
+   "orbit_size": 2,
+   "known": 0,
+   "cnf_sha256": "6fa8ca17cf60fff241238bb1d4aa6e986ff9590b07c435eb1a649656f1a71eeb",
+   "solver": "pysat cadical195",
+   "result": "UNSAT",
+   "solve_time": 144.55020880699158,
+   "conflicts": 580959,
+   "decisions": 715556,
+   "propagations": 31967588,
+   "proof_lines_total": 1157737,
+   "proof_lines_additions": 587699,
+   "deletion_free": false,
+   "raw_proof_bytes": 65752527,
+   "raw_proof_sha256": "d44d3474bebe7dda076964a0272864b0e1c6bec26a99577ef3e3c245287d9992",
+   "drat_exit": 0,
+   "drat_time": 76.15084266662598,
+   "drat_status_line": "s VERIFIED",
+   "drat_tail": [
+    "",
+    "c 391843 of 587700 lemmas in core using 10956127 resolution steps",
+    "",
+    "c 0 RAT lemmas in core; 152362 redundant literals in core lemmas",
+    "",
+    "s VERIFIED",
+    "",
+    "c verification time: 75.931 seconds"
+   ],
+   "status": "UNSAT_VERIFIED",
+   "xz_bytes": 14390424,
+   "xz_sha256": "87204ffb8419533dc5fead97260eb946a6510617aa3f93ce70a192dd6b6f3aae",
+   "total_time": 499.6266529560089
+  },
+  {
+   "idx": 22,
+   "status": "TIMEOUT",
+   "wall": 182.19463348388672,
+   "solved_stage": false
+  },
+  {
+   "idx": 24,
+   "status": "TIMEOUT",
+   "wall": 182.19863295555115,
+   "solved_stage": false
+  },
+  {
+   "idx": 25,
+   "status": "TIMEOUT",
+   "wall": 182.29627633094788,
+   "solved_stage": false
+  },
+  {
+   "idx": 28,
+   "status": "TIMEOUT",
+   "wall": 182.29475140571594,
+   "solved_stage": false
+  },
+  {
+   "idx": 34,
+   "status": "TIMEOUT",
+   "wall": 182.30069756507874,
+   "solved_stage": false
+  },
+  {
+   "idx": 35,
+   "status": "TIMEOUT",
+   "wall": 182.33572268486023,
+   "solved_stage": false
+  },
+  {
+   "idx": 37,
+   "status": "TIMEOUT",
+   "wall": 182.5707757472992,
+   "solved_stage": false
+  },
+  {
+   "idx": 44,
+   "status": "TIMEOUT",
+   "wall": 182.56868529319763,
+   "solved_stage": false
+  },
+  {
+   "idx": 45,
+   "status": "TIMEOUT",
+   "wall": 182.68979620933533,
+   "solved_stage": false
+  },
+  {
+   "idx": 46,
+   "status": "TIMEOUT",
+   "wall": 182.70219230651855,
+   "solved_stage": false
+  },
+  {
+   "idx": 47,
+   "status": "TIMEOUT",
+   "wall": 182.9035987854004,
+   "solved_stage": false
+  },
+  {
+   "idx": 49,
+   "status": "TIMEOUT",
+   "wall": 182.15767168998718,
+   "solved_stage": false
+  },
+  {
+   "idx": 53,
+   "status": "TIMEOUT",
+   "wall": 182.20852303504944,
+   "solved_stage": false
+  },
+  {
+   "idx": 58,
+   "status": "TIMEOUT",
+   "wall": 182.1952781677246,
+   "solved_stage": false
+  },
+  {
+   "idx": 59,
+   "status": "TIMEOUT",
+   "wall": 182.39632105827332,
+   "solved_stage": false
+  },
+  {
+   "idx": 61,
+   "status": "TIMEOUT",
+   "wall": 182.48288488388062,
+   "solved_stage": false
+  }
+ ]
+}

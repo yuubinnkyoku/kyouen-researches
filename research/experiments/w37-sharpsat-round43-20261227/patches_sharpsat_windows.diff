@@ -1,0 +1,204 @@
+diff --git a/flowcutter/pace.cpp b/flowcutter/pace.cpp
+index a0db6df..d8a6069 100644
+--- a/flowcutter/pace.cpp
++++ b/flowcutter/pace.cpp
+@@ -29,6 +29,13 @@
+ #include <iostream>
+ using namespace std;
+ 
++// Local Windows build: cmd.exe has no POSIX `timeout` that can deliver SIGTERM
++// to this process.  SHARPSAT_FC_TIMEOUT (seconds, wall clock) makes the search
++// check its own deadline and call signal_handler(0), which writes the best
++// decomposition found so far and exits normally.
++static long long fc_deadline_ms = 0;
++static void signal_handler(int);
++
+ ArrayIDIDFunc tail, head;
+ const char*volatile best_decomposition = 0;
+ int best_bag_size = numeric_limits<int>::max();
+@@ -42,6 +49,12 @@ unsigned long long get_milli_time(){
+ 	   + (unsigned long long)(tv.tv_usec) / 1000;
+ }
+ 
++static inline void fc_check_deadline() {
++	if (fc_deadline_ms > 0 && (long long)get_milli_time() >= fc_deadline_ms) {
++		signal_handler(0);
++	}
++}
++
+ // This hack is actually standard compilant
+ template <class T, class S, class C>
+ S& access_internal_vector(std::priority_queue<T, S, C>& q) {
+@@ -147,6 +160,7 @@ void compute_multilevel_partition(const Tail&tail, const Head&head, const Comput
+ 	in_child_cell.fill(false);
+ 
+ 	while(!open_cells.empty()){
++		fc_check_deadline();
+ 
+ 		#ifndef NDEBUG
+ 		
+@@ -380,6 +394,12 @@ void test_new_order(const ArrayIDIDFunc&order){
+ 
+ 
+ int main(int argc, char*argv[]){
++	{
++		const char* dl = getenv("SHARPSAT_FC_TIMEOUT");
++		if (dl && atof(dl) > 0.0) {
++			fc_deadline_ms = (long long)get_milli_time() + (long long)(atof(dl) * 1000.0);
++		}
++	}
+ 	signal(SIGTERM, signal_handler);
+ 	signal(SIGINT, signal_handler);
+ 
+@@ -570,4 +590,3 @@ int main(int argc, char*argv[]){
+ 	}
+ 	signal_handler(0);
+ }
+-
+diff --git a/src/component_cache.h b/src/component_cache.h
+index deecbd1..9537180 100644
+--- a/src/component_cache.h
++++ b/src/component_cache.h
+@@ -333,8 +333,21 @@ void ComponentCache<T_num>::storeValueOf(CacheEntryID id, const T_num &model_cou
+ 
+ #include <algorithm>
+ 
+-#ifdef __linux__
++#ifdef _WIN32
+ 
++#include <windows.h>
++#include <cstdint>
++
++inline uint64_t freeram() {
++  MEMORYSTATUSEX status;
++  status.dwLength = sizeof(status);
++  if (!GlobalMemoryStatusEx(&status)) {
++    return 0;
++  }
++  return (uint64_t)status.ullAvailPhys;
++}
++
++#elif __linux__
+ #include <sys/sysinfo.h>
+ #include <cstdint>
+ 
+diff --git a/src/decomposition.cpp b/src/decomposition.cpp
+index d67d214..5026b67 100644
+--- a/src/decomposition.cpp
++++ b/src/decomposition.cpp
+@@ -10,6 +10,13 @@
+ #include <algorithm>
+ #include <sstream>
+ 
++#ifndef WIFEXITED
++#define WIFEXITED(x) (1)
++#endif
++#ifndef WEXITSTATUS
++#define WEXITSTATUS(x) ((x) & 0xff)
++#endif
++
+ using Graph = vector<vector<int>>;
+ 
+ namespace decomp {
+@@ -267,4 +274,4 @@ pair<int, vector<int>> ComputeTreewidth(const Graph& graph, double time) {
+ 	return {w, ret};
+ }
+ 
+-} // namespace decomp
+\ No newline at end of file
++} // namespace decomp
+diff --git a/src/main.cpp b/src/main.cpp
+index b48da88..05d5801 100755
+--- a/src/main.cpp
++++ b/src/main.cpp
+@@ -13,7 +13,6 @@
+ #include <string>
+ 
+ #include <sys/time.h>
+-#include <sys/resource.h>
+ #include <gmpxx.h>
+ #include <limits>
+ #include "mpfr/mpreal.h"
+@@ -174,7 +173,14 @@ int main(int argc, char *argv[]) {
+     sspp::Preprocessor ppp;
+     ppp.SetMaxGTime(150);
+     ppp.SetMaxSparsTime(120);
+-    ins = ppp.Preprocess(ins, "FPVSEGV");
++    // Optional local override for the preprocessing pipeline (exactness is
++    // independent of which sound preprocessing techniques are enabled).
++    string pp_techniques = "FPVSEGV";
++    if (const char* env_pp = getenv("SHARPSAT_PP_TECH")) {
++      if (env_pp[0] != '\0') pp_techniques = env_pp;
++    }
++    cout << "c o PP techniques " << pp_techniques << endl;
++    ins = ppp.Preprocess(ins, pp_techniques);
+     ins.UpdClauseInfo();
+     cout<<"c o Preprocessed. "<<glob_timer.get()<<"s Vars: "<<ins.vars<<" Clauses: "<<ins.clauses.size()<<" Free vars: "<<ppp.FreeVars()<<endl;
+     if (ins.vars == 1) {
+@@ -266,4 +272,4 @@ int main(int argc, char *argv[]) {
+   } else {
+     assert(0);
+   }
+-}
+\ No newline at end of file
++}
+diff --git a/src/preprocessor/treewidth.cpp b/src/preprocessor/treewidth.cpp
+index aadc983..43212be 100644
+--- a/src/preprocessor/treewidth.cpp
++++ b/src/preprocessor/treewidth.cpp
+@@ -12,6 +12,13 @@
+ 
+ #include "utils.hpp"
+ 
++#ifndef WIFEXITED
++#define WIFEXITED(x) (1)
++#endif
++#ifndef WEXITSTATUS
++#define WEXITSTATUS(x) ((x) & 0xff)
++#endif
++
+ namespace sspp {
+ 
+ namespace decomp {
+@@ -57,13 +64,20 @@ TreeDecomposition Treedecomp(const Graph& graph, double time, string tmp_dir) {
+ 	out << std::flush;
+ 	out.close();
+ 	cout<<"c o Primal edges "<<es.size()<<endl;
+-	string tw_binary = "./flow_cutter_pace17";
+-	string cmd = "timeout " + to_string(time) + "s " + tw_binary + " <" + tmp1 + " >" + tmp2 + " 2>/dev/null";
++	// Local Windows/MinGW adaptation: there is no POSIX `timeout` in cmd.exe.
++	// flow_cutter_pace17.exe is built from the bundled source with a wall-clock
++	// deadline (SHARPSAT_FC_TIMEOUT seconds), after which it writes its best
++	// decomposition and exits with status 0.  Use cmd.exe redirections.
++#ifdef _WIN32
++	_putenv_s("SHARPSAT_FC_TIMEOUT", to_string(time).c_str());
++#endif
++	string tw_binary = "flow_cutter_pace17.exe";
++	string cmd = tw_binary + " <\"" + tmp1 + "\" >\"" + tmp2 + "\" 2>NUL";
+ 	cout << "c o CMD: " << cmd << endl;
+ 	int status = system(cmd.c_str());
+ 	assert(status >= 0);
+ 	assert(WIFEXITED(status));
+-	assert(WEXITSTATUS(status) == 124); // TIMEOUT timed out
++	assert(WEXITSTATUS(status) == 0);
+ 	cout << "c o tw finish ok" << endl;
+ 	TreeDecomposition dec(0, 0);
+ 	std::ifstream in(tmp2);
+@@ -98,12 +112,13 @@ TreeDecomposition Treedecomp(const Graph& graph, double time, string tmp_dir) {
+ 		}
+ 	}
+ 	in.close();
+-	system(("rm -f " + tmp1).c_str());
+-	system(("rm -f " + tmp2).c_str());
++	std::remove(tmp1.c_str());
++	std::remove(tmp2.c_str());
+ 	assert(dec.Width() <= claim_width);
+ 	cout << "c o width " << dec.Width() << endl;
+ 	assert(dec.Verify(graph));
++	cout << "c o Treedecomp end " << time << "s" << endl;
+ 	return dec;
+ }
+ } // namespace decomp
+-} // namespace sspp
+\ No newline at end of file
++} // namespace sspp

@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3578
   note: "If exact T=37296 then every anchored completion is known census; since every2cover containsC4 classification complete. Neither T=37296 nor UNSAT outside-known established"
+- type: related
+  target: K3589
+  note: "Round43:67 excluded pair orbits externally DRAT-certified and99/104 CP-SAT-closed; exact total still not established. SharpSAT-TD dedicated run no count, T>=37296 remains sole independent bound"
 artifacts:
 - path: research/experiments/w37-exact-count-round42-20261227/REPORT.md
   role: source
@@ -49,6 +52,19 @@ artifacts:
 - path: research/experiments/w37-exact-count-round42-20261227/analyze3.txt
   role: data
   note: "Additional footprint/singleton set structural analysis"
+- path: research/experiments/w37-sharpsat-round43-20261227/REPORT.md
+  role: source
+  note: "Round43 SharpSAT-TD dedicated runs: upstream default killed1800s BackBone(V) no count; hedged exact counting PP-F ~18/16min decisions1.388M/1.198M conflicts~equal no count; Ganak unavailable; honest no exact T"
+- path: research/experiments/w37-sharpsat-round43-20261227/summary.json
+  role: log
+  note: "Machine summary bounded no count, run stats, patched Windows build"
+- path: research/experiments/w37-pair-count-round43-20261227/REPORT.md
+  role: source
+  note: "Independent completion-count attempts known8 orbits incomplete; verified model lower bounds idx57>=7/8,idx16/18>=2/14,etc; linear ranks; no exact counts/mismatch"
+- path: research/experiments/w37-pair-count-round43-20261227/results.json
+  role: log
+  note: "Per-rep lower bounds/method outcomes"
+
 scope: "Independent lower bound and bounded exact-counting prototypes. All37296 explicit census masks verified satisfying raw CNF proves T≥37296 (solid). T=37296 not proved; no larger-T model/outside witness found. SharpSAT-TD binary built in scratch only, not tracked; its15s probe gave no count. ApproxMC unavailable/no interval. DPLL rate8s not extrapolated as exact result. No Lean proof."
 evidence: |
   **(1) Independent lower bound T≥37,296**
@@ -105,6 +121,26 @@ evidence: |
   not independently re-enumerated。Outside-known absence remains open。
   Tracked `w37-exact-count-round42-20261227`~82KB REPORT/summary/prep/exactcover/
   benchmarks/analysis/sharpsat probe logs。Built binaries21MB scratch removed later。
+  
+  **(5) Round43 dedicated follow-up（no exact count）**
+  - SharpSAT-TD upstream `Laakeri/sharpsat-td@0c234c11` rebuilt Windows/MinGW;
+    tiny CNF smoke exact count4 correct。Dedicated residual run upstream default
+    FPVSEGV: F/P preprocessing done milliseconds, then BackBone(V) remained after
+    ~23min with `c o SAT`, killed1800秒, CPU~1252秒, no count/stageV completion。
+    Hedged `SHARPSAT_PP_TECH=F` (exact counting unaffected): preprocess0.099秒,
+    flowcutter TD width315, solving~12秒; two configs (~18min and~16min) reached
+    decisions1,388,321/conflicts1,388,289 and1,198,046/1,198,016 respectively,
+    conflict≈decisions throughout, no count/cache final, manually stopped。
+    Ganak Windows release missing libflint-24/openblas not runnable。**No exact T,
+    no approximation; T≥37296 remains sole independent bound。**
+  - Pair-count43 independent counts on known8 orbits NOT completed: CP-SAT idx57
+    4/8@30秒, C++ DPLL idx57 4/8@30秒, CaDiCaL simple3/8@34.8秒; hierarchical
+    CaDiCaL verified actual model lower bounds：idx57≥7/8(expected8),idx16≥2/14,
+    idx18≥2/14,idx2≥2/132,idx4≥2/72,idx13≥1/80; idx0/idx1 none independently
+    enumerated。Linear exploratory neutral incidence rank191/nullity25 overR,F2,F5;
+    full396×372 rank221/nullity151。No mismatch/excess/outside model,no exact counts。
+  - Tracked `w37-sharpsat-round43-20261227`~47KB REPORT/summary/count/patch/logs、
+    `w37-pair-count-round43-20261227`~35KB REPORT/results/scripts。
 ---
 
 ## 要約
