@@ -352,3 +352,16 @@
   4 node processes on 2 cores across the lane's 3 batteries
   (33069 maxpar 2 + 34070 maxpar 1 + 34849 maxpar 1) within
   the ~4-parallel lane guideline.
+- 18:09Z TAKEOVER7 (1750z lane): the 1315z lane is dead (last publish
+  the takeover6 stake 296be77a 14:01:21Z, ~3h50m silent at the 17:52Z
+  pre-stake re-check; no 34070 recovery publish since). Kit rebuilt
+  from main: 141/141 files git-blob-sha1-exact, engine pins
+  sha256-verified, fixed audit 20/20 PASS 0 FAIL. k18cal TAKEOVER7
+  bracket PASS 18:09:01Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean). In-flight 956122 resume-safe
+  cold (30M battery, b1/b2 INDET @30M known from the 1215z session
+  record, unpublished). Runner r12 maxpar 2 relaunched 18:09:18Z
+  (956122 + 956123 cold; 956122 partials to be published as an
+  evidence-protection note near session end per the 1515z
+  structural-trap analysis). Published tally stays 20/62, 20 LOSS(2)
+  (947460 two-impl @60M supp), WIN 0.

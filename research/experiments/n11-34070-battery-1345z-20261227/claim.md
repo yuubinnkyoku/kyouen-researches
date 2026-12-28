@@ -368,3 +368,35 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover7 (1750z lane) - 2026-12-28
+
+- The 1315z lane is dead (last publish on this battery the takeover6
+  stake 296be77a 14:01:21Z, ~3h50m silent at the 17:52Z pre-stake
+  re-check; no 34070 recovery publish since). Kit rebuilt from main:
+  141/141 files git-blob-sha1-exact against the main listing (0
+  missing, 0 mismatch); engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / keys-34070 aec2d424). Fixed
+  audit 20/20 PASS 0 FAIL on the bridged state (root-level copy
+  invocation, script copied to kit root, run, removed; script
+  unmodified; audit-takeover7-1750z.log).
+- k18cal TAKEOVER7 bracket PASS 18:09:01Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; bracket stdout captured with a K18CAL
+  grep filter - node UNDICI warning boilerplate omitted at capture,
+  raw evidence rows in raw-k18cal-gate.txt / raw-k18cal-third.txt).
+- Runner r12 relaunch after this stake (parallel_slice_34070.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; 956122 cold
+  re-measured first + 956123 in parallel). 956122 is the known
+  structural-trap key (four consecutive red-out losses; full cold
+  supp60 resolution ~100-105 min per the 1515z analysis): this lane
+  runs the measure_one phases (legal -> pp1-4 @15M -> b1-b4 @30M ->
+  third A/B @30M -> A30/B30) and will publish in-flight partials as
+  an evidence-protection note near session end, so the next lane
+  resumes via skip-grep on the published raws instead of a 5th cold
+  restart. This host also runs 34848 r8 maxpar 1 - 3 node processes
+  on 2 cores, within the ~4-parallel lane guideline.
+- 34070 measurement ownership moves to the 1750z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
