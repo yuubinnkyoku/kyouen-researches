@@ -25,3 +25,21 @@
   record. 2/62 done, 2 LOSS(2), WIN 0; 962222 + 957066 in
   flight (runner r1, dual keys priority 45/70 - all four duals
   measured in the first two waves).
+- 00:58:11Z 962222 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 5,728,110 4/4 result=2; third A/B
+  pair-identical 6,764,373 / ttHits 3,566,817 clean result=2 -
+  gate/third verdict concordant; legal 108=108 PASS). Dual
+  {34812, 34849} priority 45. **CROSS-KIT NODE-EXACT
+  reproduction of the 34812 kit published raws** (gate
+  5,728,110 4/4, third 6,764,373, ttHits 3,566,817) -
+  same-engine cross-kit record. 3/62 done, 3 LOSS(2), WIN 0.
+- 01:00:52Z 957066 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,499,330 4/4 result=2; third A/B
+  pair-identical 7,648,409 / ttHits 4,032,681 clean result=2 -
+  gate/third verdict concordant; legal 92=92 PASS). Dual
+  {34138, 34849} priority 70, cold (first measurement - the
+  34138 kit's 10 published done keys do not include it).
+  4/62 done, 4 LOSS(2), WIN 0; **all four dual keys measured in
+  the first two waves** (887174/962312/962222 cross-kit
+  node-exact + 957066 cold); 839880 + 772850 in flight
+  (runner r1).
