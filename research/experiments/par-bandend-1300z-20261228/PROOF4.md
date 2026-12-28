@@ -240,7 +240,11 @@ is not excluded by the parity laws; only the within-line pair (f_t, h_t) = (2,2)
   here. A port must handle the z=2 B-option directly (its C-entry is 1 XOR h_{t−2}(B),
   which is an f-row option of the same parent — a possible replacement lever).
 
-**Verification (line.py, s ≤ 15, o ≤ 18, 13,660 pairs; z0law.py, s ≤ 13, d ≤ 15, 5,580
-z=0 cells):** E0-OD 0 BAD, E1-OD 0 BAD, Z1 0 BAD, T2Z0 49/49 R-odd, T1/T4 0 BAD,
-FG 1 (the refutation witness above). JD-OD/CP-OD/TSI2-OD failures are the reported negative
-results, not law violations.
+**Verification (final ranges).** line.py at s ≤ 17, o = t−s ≤ 20 (26,642 pairs): E0-OD and
+E1-OD both 0 violations. z0law.py at s ≤ 14, d ≤ 16 (8,112 z=0 cells): Z1 0, T2Z0 78/78
+R-odd, T1/T4 0, FG 2 (further refutation witnesses beyond the s = 12 one). osetparity.py
+at s ≤ 14, d ≤ 16: the supply law "2 ∈ O(X,d) ⟹ s+d even" holds unconditionally in range
+(152/152 at even columns, 0 violations) — the direct empirical form of the even-column
+corollary; the oset-type census by R parity is exactly {0,1}→odd, {0,2}/{1,2}→even,
+{0}/{1}→both. JD-OD/CP-OD/TSI2-OD failures are the reported negative results, not law
+violations.

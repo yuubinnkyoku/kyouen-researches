@@ -64,6 +64,18 @@ artifacts:
 - path: research/experiments/par-bandend-1300z-20261228/output/output_z0law_s13.txt
   role: data
   note: z0law.py s<=13 拡張出力 (Z1/T2Z0/T1/T4 全BAD=0・FG は s=12 で反例 1件 = REFUTED の証拠)
+- path: research/experiments/par-bandend-1300z-20261228/osetparity.py
+  role: verifier
+  note: 供給法則の直接検証 (s<=14): 2∈O ⟹ R偶 152/152 全BAD=0・オプション集合型の偶奇完全分離
+- path: research/experiments/par-bandend-1300z-20261228/output/output_osetparity_s14.txt
+  role: data
+  note: osetparity.py 出力 (全BAD=0)
+- path: research/experiments/par-bandend-1300z-20261228/output/output_line_s17.txt
+  role: data
+  note: line.py 最終拡張出力 (s<=17, o<=20: E0-OD/E1-OD 0違反)
+- path: research/experiments/par-bandend-1300z-20261228/output/output_z0law_s14.txt
+  role: data
+  note: z0law.py 最終拡張出力 (s<=14: Z1 0違反・T2Z0 78/78・FG 反例 計3件)
 ---
 
 # K3639: PAR定理・型D楔の無条件有界性・BND-OD の z=0 行帰着
@@ -147,8 +159,10 @@ BE3 (band-end の単一セル値) は型D対角線では**無条件解決** (WED
   BE3 1016・AUXDA 207・AUXDB 92・AUXZA 21・AUXZB 0・BND 43,650・T2 1665・T2E 21,600。
 - z0law.py (s≤11, d≤13, 2522 z=0セル): Z1・TG・T2Z0 (21/21 R奇)・T1/T1p・T4/T4p。
   FG は s≤11 では 0件だったが s≤13 拡張で反例 1件 (上記訂正)。
-- line.py (s≤15, o≤18, 13,660ペア): E0-OD・E1-OD 全BAD=0。JD-OD/CP-OD/TSI2-OD の
+- line.py (s≤17, o≤20, 26,642ペア): E0-OD・E1-OD 全BAD=0。JD-OD/CP-OD/TSI2-OD の
   「BAD」は否定結果として報告 (反例 witness 付き・法則違反ではない)。
+- osetparity.py (s≤14, d≤16, 8112セル): 供給法則 2∈O ⟹ R偶 が無条件に全BAD=0
+  (152/152)。オプション集合型の偶奇分離: {0,1}→R奇・{0,2}/{1,2}→R偶・{0}/{1}→両方。
 - audit1.py (s≤9): REC/BE3/ANCH/IDOM/D2A/D2T/D2B。par.py (s≤11): eff偶奇一様性。
 
 ## 運用注記

@@ -1,0 +1,14 @@
+osetparity.py: S<=14 D<=16, z=0 cells: 8112
+  SUPPLY (2 in O => R even): BAD=0, census by R parity: {0: 152}
+  E0-OD  (f=2 => R odd):      BAD=0
+  Z1     (O != {0,1,2}):      BAD=0
+  oset-type x R-parity census:
+    ((0, 1), 1) 78
+    ((0, 2), 0) 81
+    ((0,), 0) 1622
+    ((0,), 1) 1745
+    ((1, 2), 0) 71
+    ((1,), 0) 2282
+    ((1,), 1) 2233
+  (f, R-parity) census: {(0, 0): 2353, (0, 1): 2233, (1, 0): 1703, (1, 1): 1745, (2, 1): 78}
+ALL BAD = 0
