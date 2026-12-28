@@ -1,0 +1,32 @@
+K3727 unified two-law map + joint R-induction (engine blob 447f639d)
+grid: core s=3..29 odd, holdout 31,33; m in [1,s+1], j in [0,min(s,9)], z in [0,s+40], R >= 1, both bands
+law: even -> A2 (corrected waterfall); odd -> oracle row (collapse) or LB(rho) in the left band
+
+s= 3 [core] 697 points checked (V+I)
+s= 5 [core] 1634 points checked (V+I)
+s= 7 [core] 3022 points checked (V+I)
+s= 9 [core] 4905 points checked (V+I)
+s=11 [core] 6079 points checked (V+I)
+s=13 [core] 7308 points checked (V+I)
+s=15 [core] 8588 points checked (V+I)
+s=17 [core] 9915 points checked (V+I)
+s=19 [core] 11285 points checked (V+I)
+s=21 [core] 12695 points checked (V+I)
+s=23 [core] 14145 points checked (V+I)
+s=25 [core] 15635 points checked (V+I)
+s=27 [core] 17165 points checked (V+I)
+s=29 [core] 18735 points checked (V+I)
+s=31 [HOLDOUT] 20345 points checked (V+I)
+s=33 [HOLDOUT] 21995 points checked (V+I)
+
+per-region (V): collapse n=76528 bad=0, even n=87516 bad=0, leftband n=10104 bad=0
+per-region (I): collapse n=76528 bad=0, even n=87516 bad=0, leftband n=10104 bad=0
+
+TOTALS: (V) law-vs-engine 174148 points BAD=0 | (I) induction step 174148 points BAD=0 | (X) published-K3721 j=0 mismatches 808
+
+RESULT: ALL PASS
+Unified law map engine-exact on the full grid and jointly
+closed under the R-induction (children at R-1 inside the map,
+base R=0 -> 0). Joint closure: proved oracle (K3717) + R=0 base
+determine the corrected waterfall, the odd-row collapse to the
+oracle row, and the left band, mutually, by one induction.

@@ -93,3 +93,26 @@ K3722 の残り gap (ρ=0 境界族) を閉じた (verify_leftband.py)。
   条件付き定理化 (K3726、kind: theorem, status: conditional)。
   残る唯一の柱は K3721 自身の証明 (相互帰納の相手側:
   even-s T の左部行の法則化)。
+
+## 統一 2 法則 map と合同 R 帰納、K3721 corrigendum (同セッション続き5、K3727)
+
+K3721 と吸収補題の相互循環を単一の R 帰納で閉じた (verify_joint.py)。
+
+- **K3721 corrigendum**: 例外列族の下限は ∩[0,∞)。E/F クラス
+  e≤s−3 の j=0 も例外列で値 ECHO(s−1,0)。旧公式の j=0 外挿
+  FIT(s+1,0) は両帯で誤り (808 セル不一致、手数えと一致)。
+  j≥1 は一切不変。合同検証の初期バグとして発見 (896 bad が
+  すべて j=0 に集中、recon は engine 一致で law のみ誤り)。
+- **統一 2 法則 map**: 偶数行 → 補正版 waterfall (両帯・j≥0・
+  e≤s+1、top 行は oracle でなく waterfall E/F クラス)、
+  奇数行 m≤s → ρ≥0 で oracle 行 A_{s+1}(j+1,z) に collapse
+  (j=0 は K3716 基底行と恒等)、左帯 → LB(ρ)。
+- **合同 R 帰納**: 子はすべて R−1 で同一 map 内。m=1, j=0 の
+  取り除き子は空局面 (H(R,(),z)=0 を機械確認)。
+  検証: 174,148 点 (s=3..29 core + 31,33 holdout) で
+  (V) law-vs-engine BAD=0、(I) 帰納ステップ全点 BAD=0。
+- これにより K3722/K3726 の「K3721 条件付き」は解消
+  (pinned engine model 内)。K3727 (kind: theorem, status: proved、
+  但し全称の根拠は s 一様分岐 + 全グリッド点機械検証であることを
+  本文で明示) として出版。K3721 に corrigendum、K3722/K3726 に
+  解消追記。
