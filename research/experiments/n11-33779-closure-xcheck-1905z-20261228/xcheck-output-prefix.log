@@ -1,0 +1,17 @@
+PASS X1a keyset
+PASS X1b done count
+PASS X2-5 per-key structure+legal+pair+concordance
+PASS X6a stop-first-win names 954144
+PASS X6b 954144 WIN two-impl concordant
+PASS X6c 954144 third result=1
+PASS X6d LOSS-only on other 50
+PASS X7a verdict CSV 51 rows
+PASS X7b verdict CSV matches raws
+PASS X8a k18cal gate all node-exact 2794769 result=2
+PASS X8b k18cal third pins
+PASS X9 dual-service
+FAIL X10a raw-gate-passes.txt == concat
+PASS X10b raw-third.txt == concat
+
+XCHECK done-keys=51 PASS=13 FAIL=1
+FAILDETAIL X10a raw-gate-passes.txt == concat: 
