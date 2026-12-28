@@ -263,3 +263,10 @@
   clean), fixed audit 30/30 PASS 0 FAIL; runner r7 relaunch
   (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached) on
   954068 + 576537 cold.
+- 00:02:24Z KEY_DONE 954068 (r7, cold re-measure of the reset-lost
+  r6 in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 8,896,233 4/4 result=2; third A/B pair-identical
+  10,522,996 / ttHits 5,509,727 clean; legal 109=109. Non-dual
+  key.
+- 31/62 done, 31 LOSS(2), WIN 0; runner r7 continues (576537 in
+  flight + 241613 launched), STOP_AT_WIN active.
