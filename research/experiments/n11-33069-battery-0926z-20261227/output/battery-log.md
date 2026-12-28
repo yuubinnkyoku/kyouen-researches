@@ -386,3 +386,13 @@
   resume-safe cold. Runner r11 maxpar 2 relaunched 05:18:59Z
   (940025 + 943258 cold first, legal 99=99 / 97=97 PASS).
   Published tally stays 36/62, 36 LOSS(2), WIN 0.
+- ~06:05Z ENV RESET (13th wave) recovery (0505z lane): container
+  re-provisioning killed runner r11 mid-flight (940025 30M
+  battery partial + 943258 30M battery partial, no raws
+  published - full cold, zero evidence loss). Kit rebuilt from
+  main: 214/214 files git-blob-sha1-exact (engine pins
+  sha256-verified), fixed audit 36/36 PASS 0 FAIL. k18cal
+  RECOVERY2 bracket PASS 06:18:22Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). Runner r12 maxpar 2
+  relaunched 06:18:26Z (940025 + 943258 cold). Published tally
+  stays 36/62, 36 LOSS(2), WIN 0.

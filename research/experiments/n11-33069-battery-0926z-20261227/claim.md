@@ -318,3 +318,23 @@ claim (0926z): class-33069 battery - u62-band viable_rank 205 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Recovery 2 (0505z lane, 2026-12-28 06:20Z)
+
+- ~06:05Z ENV RESET (13th wave) recovery: container re-provisioning
+  killed runner r11 mid-flight (940025 30M battery: pp1-pp4 INDET
+  + b1 LOSS(2) node-exact 19,773,366 + b2 LOSS(2) all kit-local
+  unpublished; 943258 30M battery: pp1-pp4 INDET + b1-b3 LOSS(2)
+  kit-local unpublished - both full cold, zero evidence loss,
+  cross-reset same-engine determinism per the r8/r10 940025
+  budget-exact precedent). Kit rebuilt from main: 214/214 files
+  git-blob-sha1-exact (engine pins sha256-verified), fixed audit
+  36/36 PASS 0 FAIL. k18cal RECOVERY2 bracket PASS 06:18:22Z
+  (gate 2,794,769 node-exact, third 3,206,199/1,825,665/66,792
+  clean). Runner r12 maxpar 2 relaunched 06:18:26Z (940025 +
+  943258 cold). Published tally stays 36/62, 36 LOSS(2), WIN 0.
+- 33069 measurement ownership stays with the 0505z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
