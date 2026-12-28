@@ -578,3 +578,15 @@
   lane session is near its lifespan end; r16's later results
   beyond this ck are resume-safe cold for the next takeover
   lane (done-marker files on main are authoritative).
+
+- 16:18Z ck34 (r16, 1515z lane): keys 53/62 - +873631 and
+  +744616, both LOSS(2) @15M standard clean (873631: gate
+  pp1-pp4 node-exact 3,083,217 4/4 result=2, third A/B
+  pair-identical 3,552,656 / ttHits 1,945,905 / ttOv
+  134,167 clean result=2, legal 100=100; 744616: gate
+  pp1-pp4 node-exact 3171888 4/4 result=2, third A/B
+  pair-identical 3599994 / ttHits 2092643 / ttOv 147962 clean result=2, legal 104=104; gate/third
+  verdict concordant on both). 53 LOSS(2), WIN 0; fixed
+  audit 53/53 PASS 0 FAIL (audit-ck34-1515z.log). Runner
+  r16 continues: 819718 (16:11:33Z) + 643943 in flight,
+  STOP_AT_WIN active.
