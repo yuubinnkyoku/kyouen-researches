@@ -1,0 +1,23 @@
+MANIFEST-sha256 (cm5-exploration-2026z-20261228, K3697 c=j-5 line exploration - empirical observations, NOT proved)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+content: probe_cm5.py discovery grid (b in [1,4], m<=18, j<=12, z<=30); probe_cm5b.py (z0,P) law test (b<=8, m<=40, j<=24, z<=40: 7,275 rows OTHER=0, FIT 1272 / ECHO 85 / PURE 5918); probe_slices5.py boundary slice tables (A7 all-ones c=k-7, S6 single c=-6); verify_cm5law.py consolidated (family 298,271 cells + slices 4,965 cells + (z0,P,j)-universality 0 violations + d>=4 uniformity 0 violations, ALL PASS); verify_deepz.py deep-z spot check (z<=150) 351,524 cells ALL PASS; all EMPIRICAL, no proof claims
+
+02410cdea9eac8eecbd7ba4af5dce832040a96ee4aae6bd22118dcf16ca40dde  K3697-cm5-collapse-exploration.md (repo path: research/knowledge/items/)
+522a6f72fd096b3a86b7599b83b2dbd16d3e6ca3903b4403f50e24f4c9468968  log-2026-12-28-cm5-exploration.md (repo path: research/log/)
+50594cd108318ec73f6ec2631ae2d4bf32703d4cf6205dc2d04762d1e1769f26  NOTES-cm5exp.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+4702afb39852db809e45906aa82427bf9b63b0fc9e2a013e13bd11012be641b8  probe_cm5.py
+3cf198794e4924702ecb09c11e18b48c0f0b2a7358ac4393d59ad771ef36c252  probe_cm5b.py
+f87d78516cdaf2cf4139f5313b4a504dbf5548c156d54eb8c9d79da0226a68f3  probe_slices5.py
+08dcc042a5ffd71cb641ef049ff8c9c8f3b0b560146c476b997eb63b836fbd86  verify_cm5law.py
+34ccd484336090c2338199870ff1972f5be036f927efa7af0569dffd8184c55d  verify_deepz.py
+9c81d832e6323b0e07ea40927ae458760845ec738c9d966097b59ec75f668bc7  output/echo_catalog.txt
+f1cc2f6602f4d9aed057a4fd1fe9e0c8bb0063d768227385cabf9a3917881df6  output/probe5_b1.txt
+a10e6ba1d6608ab8ee8f3bb9d900195616a32b6aa91ab991c9c7498f18f7a0a5  output/probe5_b2.txt
+05481028970ffc4665e06dd2b445e9a4fa8a47bf2957db18a4bd69015b274f7a  output/probe5_b3.txt
+61874c36aa9c95cd1e9f4d98900538a132538864c905116ee224ee37bceebf88  output/probe5_b4.txt
+7c4672ea62b70e9e502fe61d2224882f096852d0f5cfd6e210ca6928bf78e132  output/probe_cm5b_wide.txt
+4b4afcbd4a7126e20910956e6b9b888e643eeff9609df68640d63718869929ee  output/probe_cm5b_wide2.txt
+0364a4e0632a66726f2df557f59cbc317a6aab7d9f96dd177af475d40ddcdef6  output/probe_slices5.txt
+6a27f4402d644f1f4c3e3a991faf92371a9315dd4df01b88f397f14a1d075915  output/verify_cm5law.txt
+350621fb2a83b20d08197c770c692cbf2cd1ce6af8e83df25b66058e405ccd45  output/verify_deepz.txt

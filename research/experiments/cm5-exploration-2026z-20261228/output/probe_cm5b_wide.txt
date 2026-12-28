@@ -1,0 +1,93 @@
+counts: {'FIT': 778, 'ECHO': 69, 'PURE': 2093, 'OTHER': 0}
+OTHER rows (0):
+
+d-uniformity check (d>=4 expected uniform):
+  non-uniform (d,j) pairs: 84
+   d=0 j=0: [('ECHO', 4), ('FIT', 6), ('FIT', 8), ('FIT', 10)]
+   d=0 j=1: [('ECHO', 4), ('FIT', 6), ('FIT', 8), ('PURE', 2)]
+   d=0 j=2: [('ECHO', 2), ('FIT', 4), ('FIT', 6), ('FIT', 8)]
+   d=0 j=3: [('ECHO', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=4: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=5: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=6: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=7: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=8: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=9: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=10: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=11: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=12: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=13: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=14: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=15: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=16: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=17: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=18: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=19: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=0 j=20: [('FIT', 2), ('FIT', 4), ('FIT', 6)]
+   d=1 j=0: [('ECHO', 5), ('FIT', 7), ('FIT', 9)]
+   d=1 j=1: [('ECHO', 3), ('FIT', 5), ('FIT', 7)]
+   d=1 j=2: [('ECHO', 3), ('FIT', 5), ('FIT', 7)]
+   d=1 j=3: [('ECHO', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=4: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=5: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=6: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=7: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=8: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=9: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=10: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=11: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=12: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=13: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=14: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=15: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=16: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=17: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=18: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=19: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=1 j=20: [('FIT', 1), ('FIT', 3), ('FIT', 5)]
+   d=2 j=0: [('ECHO', 4), ('FIT', 6), ('FIT', 8)]
+   d=2 j=1: [('ECHO', 4), ('FIT', 6), ('PURE', 2)]
+   d=2 j=2: [('ECHO', 2), ('FIT', 4), ('FIT', 6)]
+   d=2 j=3: [('ECHO', 2), ('FIT', 4)]
+   d=2 j=4: [('FIT', 2), ('FIT', 4)]
+   d=2 j=5: [('FIT', 2), ('FIT', 4)]
+   d=2 j=6: [('FIT', 2), ('FIT', 4)]
+   d=2 j=7: [('FIT', 2), ('FIT', 4)]
+   d=2 j=8: [('FIT', 2), ('FIT', 4)]
+   d=2 j=9: [('FIT', 2), ('FIT', 4)]
+   d=2 j=10: [('FIT', 2), ('FIT', 4)]
+   d=2 j=11: [('FIT', 2), ('FIT', 4)]
+   d=2 j=12: [('FIT', 2), ('FIT', 4)]
+   d=2 j=13: [('FIT', 2), ('FIT', 4)]
+   d=2 j=14: [('FIT', 2), ('FIT', 4)]
+   d=2 j=15: [('FIT', 2), ('FIT', 4)]
+   d=2 j=16: [('FIT', 2), ('FIT', 4)]
+   d=2 j=17: [('FIT', 2), ('FIT', 4)]
+
+pattern map (d rows, j=0..5, b=1 first occurrence):
+  d= 0: ? ? ? ? F F
+  d= 1: ? ? ? ? F F
+  d= 2: ? ? ? ? F F
+  d= 3: ? ? ? ? F F
+  d= 4: F E F E F F
+  d= 5: E E E E F F
+  d= 6: E P E P F F
+  d= 7: P P P P P P
+  d= 8: P P P P P P
+  d= 9: P P P P P P
+  d=10: P P P P P P
+  d=11: P P P P P P
+  d=12: P P P P P P
+  d=13: P P P P P P
+  d=14: P P P P P P
+  d=15: P P P P P P
+  d=16: P P P P P P
+  d=17: P P P P P P
+  d=18: P P P P P P
+  d=19: P P P P P P
+  d=20: P P P P P P
+  d=21: P P P P P P
+  d=22: P P P P P P
+  d=23: P P P P P P
+  d=24: P P P P P P
+  d=25: P P P P P P
