@@ -299,3 +299,28 @@ STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
 954139 + 954144 cold. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Closure addendum (1245z claim, 0820z lane, STOP_AT_WIN
+terminal): runner r13 re-measured the r12-death keys cold and
+re-established the lost WIN with published evidence -
+954144 WIN(1) @15M two-impl (gate pp1-pp4 node-exact
+6,326,681 4/4 result=1, third A/B pair-identical 7,493,352
+clean result=1, legal 98; non-dual key), STOP_AT_WIN terminal
+at 09:42:19Z; same-second pre-marker launch 954140 completed
+in-flight (566234/536522 precedent, disclosed) LOSS(2) (gate
+12,116,962, third 14,783,436 pair-identical clean); 954139
+LOSS(2) (gate 12,787,239, third INDET runlimit:cap at 15M
+escalated to A30/B30 @30M pair-identical 15,338,467
+result=2, the 218829/660015/185861 pattern). Terminal
+partial sweep 51/62 = 50 LOSS(2) + 1 WIN(1), 11 unmeasured,
+NOT full-LOSS. Closure pipeline: merge 204 gate / 104 third
+rows; build_verdict 51 rows 0 mismatches (CSV CRLF 4,341B);
+fixed audit 50 PASS + 1 known-limit FAIL (954144 WIN row,
+manually verified two-impl concordant, 34839 98b887a2
+precedent); k18cal END PASS 09:59:04Z (gate 2,794,769
+node-exact x2, third 3,206,199 / ttHits 1,825,665 / ttOv
+66,792). The 954144 WIN child is a class-33779 WIN witness,
+adoption-pending; class verdict adjudication remains the
+chain owner's exclusive right. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.

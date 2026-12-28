@@ -481,3 +481,36 @@
 - 48/62 done, 48 LOSS(2), WIN 0 published; fixed audit 48/48
   PASS 0 FAIL; runner r13 continues (954139 + 954144 in
   flight), STOP_AT_WIN active.
+- 09:42:19Z KEY_DONE 954144 (r13, cold re-measure of the
+  r12-death WIN-observed key): WIN(1) @15M standard clean -
+  FIRST WIN of the battery, STOP_AT_WIN terminal. Gate
+  pp1-pp4 node-exact 6,326,681 4/4 result=1 (budget-exact);
+  third A/B pair-identical 7,493,352 / ttHits 3,813,559 / ttOv
+  3,299,759 clean result=1 (two-impl concordant WIN); legal
+  98=98. Non-dual key. STOP_FIRST_WIN marker written;
+  same-second pre-marker launch 954140 completed in-flight
+  (566234/536522 precedent, disclosed).
+- 09:53:44Z KEY_DONE 954139 (r13, cold re-measure of the
+  r12-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 12,787,239 4/4 result=2
+  (budget-exact); third A/B pair-identical INDET
+  runlimit:cap at 15M -> escalated A30/B30 @30M
+  pair-identical 15,338,467 result=2 clean (218829/660015/
+  185861 pattern); legal 113=113. Non-dual key.
+- 09:54:55Z KEY_DONE 954140 (r13, same-second pre-marker
+  in-flight completion): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 12,116,962 4/4 result=2
+  (budget-exact); third A/B pair-identical 14,783,436 /
+  ttHits 7,352,999 / ttOv 10,589,132 clean; legal 106=106.
+  Non-dual key.
+- 09:54:55Z SLICE_END terminal: 51/62 done = 50 LOSS(2) + 1
+  WIN(1), 11 unmeasured; terminal partial sweep NOT
+  full-LOSS.
+- 09:59:04Z CLOSURE (0820z lane): merge 204 gate / 104 third
+  rows; build_verdict 51 rows 0 mismatches (954144
+  verdict=1 gate 6,326,681 / third 7,493,352
+  pair-identical; 954139 third-INDET-at-gate-cap-
+  escalated-30M); fixed audit 50 PASS + 1 known-limit FAIL
+  (954144 WIN row, manually verified two-impl concordant);
+  k18cal END PASS (gate 2,794,769 node-exact x2, third
+  3,206,199 / ttOv 66,792).
