@@ -468,3 +468,21 @@
 - Audit 50/50 PASS 0 FAIL (audit-ck33-0345z.log).
 - 50/62 done, 50 LOSS(2), WIN 0. Runner r13 on 810161 (30M
   battery) + next queue key.
+
+## Takeover4 (0738z long-term lane, 2026-12-28)
+
+- Orphan takeover: last publish ck33 c184e7af 05:20:52Z
+  (50/62), ~2h40m silence vs the 120 min bar; r13 (launched
+  05:05:05Z) killed by the 13th-wave env reset ~06:05Z with
+  810161 (30M battery) + 614211 in flight, both resume-safe
+  cold, zero measured-evidence loss (ck33 published pre-reset).
+- Kit re-bridged 318/318 git blob SHA-1 exact; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4).
+- k18cal TAKEOVER4 bracket PASS 07:59:30Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 50/50 PASS 0 FAIL (audit-takeover4-0738z.log).
+- 50/62 done, 50 LOSS(2), WIN 0; runner r14 relaunching on
+  810161 + 614211 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached).
