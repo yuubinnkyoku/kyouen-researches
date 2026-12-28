@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3586
   note: "T>=37296 lower bound only; SharpSAT-TD Round43 no count. If all104 excluded orbits refuted and known8 exact counts independently confirmed then T=37296 and completeness follows; neither completed yet"
+- type: related
+  target: K3591
+  note: "Round44 follow-up: long CaDiCaL proof runs add10 external DRAT k5 certs→77/104 weight2870/3948; multi-seed CP-SAT closes idx5,14,32→102/104 weight3864/3948=97.872%, remaining only idx3(k2),idx15(k3) weight84. Known block internal counts DRAT-exact idx57/16/18, no-new-block open"
 artifacts:
 - path: research/experiments/w37-pair-verify-round43-20261227/REPORT.md
   role: source

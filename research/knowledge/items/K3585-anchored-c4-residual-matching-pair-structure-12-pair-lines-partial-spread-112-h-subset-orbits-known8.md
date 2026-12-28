@@ -24,6 +24,9 @@ relations:
 - type: related
   target: K3589
   note: "Round43 final:67/104 excluded pair orbits externally DRAT-certified(all k>=6;weight2510/3948), long CP-SAT raises solver-reported excluded closure to99/104 weight3768/3948=95.441%; remaining5 [3 k2,5/14/15 k3,32 k4] weight180. Known8 counts still not independently re-enumerated, T unknown"
+- type: related
+  target: K3591
+  note: "Round44 final progress: external DRAT77/104 weight2870/3948, CP-SAT-reported102/104 weight3864/3948=97.872%, remaining only idx3(k2) and idx15(k3) weight84. Known8 counts: only known singleton-block internal counts DRAT-exact idx57/16/18; no-new-block open"
 artifacts:
 - path: research/experiments/w37-pair-decomposition-round42-20261227/structure.json
   role: data
