@@ -1,0 +1,11 @@
+Tamper detection (value checksum over s<=10 z<=6 d<=12, baseline 1566778)
+BASELINE: checksum=1566778 t1_bad=0
+('engine_t1_cxor2.py', 1420608, 0, True, False)
+('engine_t2_bz.py', 1518889, 0, True, False)
+('engine_t3_adrop.py', 1797565, 3167, True, True)
+('engine_t5_mex1.py', 5043332, 6842, True, True)
+('engine_t6_noc.py', 1420608, 0, True, False)
+ALL VALUE-DETECTED: True
+Robustness observation: t1 (C-constant 1^->2^) and t2 (B-slot z+1->z) change values but do NOT break STAB
+(the STAB proof only needs a nonzero C-constant and stable children at either B-slot);
+t4_nodedup is semantically inert (identical tokens -> identical child value -> set dedup) and is excluded.
