@@ -1,0 +1,8 @@
+closure S9: cells=210956 BAD=0
+closure A10: cells=210971 BAD=0
+step algebra S9 (m=10 window+uniform; m>=11 4 z-cases x 2 parities): cells=28 BAD=0
+step algebra A10 (k=10 window+uniform; k>=11 both parities x z-cases): cells=18 BAD=0
+base tail uniformity (S9 m=1..9, A10 k=1..9; arithmetic + deep instances): cells=72 BAD=0
+cross-engine: cells=4665 BAD=0
+far spots: cells=190 BAD=0
+ALL PASS
