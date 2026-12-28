@@ -149,3 +149,10 @@
   first measurement). 17/62 done, 17 LOSS(2), WIN 0; fixed
   audit 17/17 PASS 0 FAIL. 961692 + 948673 in flight (runner
   r4).
+- 06:41:07Z 948673 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,812,996 4/4 result=2, third A/B
+  pair-identical 5,643,392 / ttHits 3,037,869 clean result=2 -
+  gate/third verdict concordant; legal 113=113 PASS; cold
+  re-measure of the r2/r3 in-flight key). 18/62 done, 18
+  LOSS(2), WIN 0; fixed audit 18/18 PASS 0 FAIL. 961692 +
+  845156 in flight (runner r4).
