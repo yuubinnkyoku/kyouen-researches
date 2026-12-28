@@ -458,3 +458,33 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Recovery3 (2050z lane, 22nd env-reset wave) - 2026-12-28
+
+- The 22nd wave (~21:50Z) destroyed the 2050z sandbox ~35 min after
+  the takeover8 stake; r13 died with 956122 mid-b4 @30M (b1-b3
+  published via the ck14/ck15 evidence-protection partials -
+  resume-safe via skip-grep) and 912688 mid-pp (nothing published -
+  resume-safe cold). Published state (stake de052f44, ck14
+  096773b7, ck15 ac114656) untouched.
+- Kit re-bridged from main: 95 wanted files (root 6 / scripts 8 /
+  input 2 / battery-log / per-key raw 76 = done 25 + gate 26 incl.
+  the 956122 b1-b3 partials + third 25 / raw-k18cal pair 2),
+  root+scripts+input 16/16 git-blob-sha1-exact against the main
+  listing, engine pins sha256-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / keys-34070 aec2d424); fixed audit 25/25
+  PASS 0 FAIL on the bridged state (audit-recovery3-2050z.log).
+- k18cal RECOVERY3 bracket PASS 22:00:41Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; k18cal-recovery3-2050z.log).
+- Runner r14 relaunch 22:00:47Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid detached): first wave 956122 resume (skip-grep
+  continues at b4 @30M) + 912688 cold (runner-r14.log). supp60
+  escalation path unchanged (supp60-956122-resume.sh on the done
+  marker, evidence-protection partials per pass). This host also
+  runs the 34848 runner r10 maxpar 2 - 4 node processes on 2 cores,
+  within the ~4-parallel lane guideline.
+- 34070 measurement ownership stays with the 2050z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

@@ -477,3 +477,15 @@
   updated); b4 running; 912688 cold launched 21:42:15Z. 11x11
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- 22:02Z recovery3 (2050z lane): 22nd env-reset wave ~21:50Z killed
+  r13 mid-flight (956122 b4 @30M in flight, b1-b3 published -
+  resume-safe via skip-grep; 912688 mid-pp, nothing published -
+  resume-safe cold). Kit re-bridged from main 95 wanted files,
+  root+scripts+input 16/16 blob-exact, engine pins verified; fixed
+  audit 25/25 PASS 0 FAIL (audit-recovery3-2050z.log); k18cal
+  RECOVERY3 bracket PASS 22:00:41Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean). Runner r14 maxpar 2 relaunched
+  22:00:47Z (956122 resume at b4 + 912688 cold). Published tally
+  stays 25/62, 25 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
