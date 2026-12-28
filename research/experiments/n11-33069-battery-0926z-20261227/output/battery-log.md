@@ -562,3 +562,19 @@
   fixed audit 49/49 PASS 0 FAIL (audit-ck32-1515z.log).
   Runner r16 continues: 620628 (16:02:32Z) + 899255
   (16:04:50Z) in flight, STOP_AT_WIN active.
+
+- 16:13Z ck33 (r16, 1515z lane): keys 51/62 - +620628 and
+  +899255, both LOSS(2) @15M standard clean (620628: gate
+  pp1-pp4 node-exact 7,556,494 4/4 result=2, third A/B
+  pair-identical 8,820,102 / ttHits 4,596,567 / ttOv
+  4,625,820 clean result=2, legal 109=109; 899255: gate
+  pp1-pp4 node-exact 3,708,165 4/4 result=2, third A/B
+  pair-identical 4,288,788 / ttHits 2,354,174 / ttOv 440,235
+  clean result=2, legal 104=104; gate/third verdict
+  concordant on both). 51 LOSS(2), WIN 0; fixed audit
+  51/51 PASS 0 FAIL (audit-ck33-1515z.log). Runner r16
+  continues: 873631 (16:09:08Z) + 819718 (16:11:33Z) in
+  flight, STOP_AT_WIN active. End-of-session note: the 1515z
+  lane session is near its lifespan end; r16's later results
+  beyond this ck are resume-safe cold for the next takeover
+  lane (done-marker files on main are authoritative).
