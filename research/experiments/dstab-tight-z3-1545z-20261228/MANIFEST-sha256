@@ -1,0 +1,23 @@
+MANIFEST-sha256 — research/experiments/dstab-tight-z3-1545z-20261228/
+2026-12-28 高速レーン (1545z)。定理 DST (z ≥ 3 の 3レンジ安定化則) +
+定理 OV (深過剰在庫閉形式) の証明キット。
+
+7c1aff1822e1a619207e241d64e5e31fb5f9ecb9023a605e903302a15d7efaa5  PROOF-DST.md
+ad964263736c8b2ab3541b376345fa27067550a339e5bb74796ec69151918c17  verify_final.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+e4200df3cb973579f7f612ecfe991d96e4b8d2c000284bbb4c1de781aca86921  output/output_verify_final.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab-thm-1640z キットと同一 pin)。
+
+内容:
+- PROOF-DST.md: OV 完全証明、基礎補題 D1–D8 (z=0/1/2 近傍法則 +
+  z=2 tail law W2″)、z=3 パッケージ (P0/W3a/P2z/P2/W1/P1)、
+  z ≥ 4 パッケージ (辞書式帰納)、DST 3レンジ則の組み立て。
+- verify_final.py: 14 チェック (D1–D8, P2z, OV, DST 安定域,
+  タイトネス証人, ST P(z) パターン) s ≤ 18 全多重集合・z ≤ 12。
+- output/output_verify_final.txt: ALL LEMMAS VERIFIED (TOTAL BAD = 0)。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・全 row
+adoption-pending scratch・WIN/LOSS 判定は chain-owner 専権・
+check.py/build.py 未実行 (PC 到達不可・scheduled task)。

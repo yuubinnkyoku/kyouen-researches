@@ -1,0 +1,17 @@
+D1 z=1 bound-1 safety (token>=2): cells=1577 bad=0 
+D2 z=0 bound-1 value=sigma (mixed+no1s): cells=1575 bad=0 
+D3 z=0 bound-2 no1s value=sigma: cells=380 bad=0 
+D4 z=0 bound-3 no1s value=sigma: cells=378 bad=0 
+D5 z=1 bound-1 mixed value=sigma: cells=1194 bad=0 
+D6 M1' (2^j,1) z=1 bound-2 avoid: cells=7 bad=0 
+D7 T1n z=1 no1s [s-4,s-3] value=sigma: cells=760 bad=0 
+D8 W2'' z=2 tail [s-3,s-1] avoid (all X): cells=4755 bad=0 
+P2z(3) s=3 z=3 d>=3 stable: cells=15 bad=0 
+P2z(z) s=z z=4..12 stable: cells=795 bad=0 
+OV spot-check (z in {R,R+3,12}): cells=52706 bad=0 
+DST stable region (z=3..12, s<=18): cells=31920 bad=0 
+DST tightness witnesses (single-token + (2^z,1^k)): cells=52 bad=0 
+ST P(z) contains z-1 (z=3..14): cells=114 bad=0 
+
+TOTAL BAD = 0
+ALL LEMMAS VERIFIED
