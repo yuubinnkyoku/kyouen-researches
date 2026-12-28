@@ -426,3 +426,29 @@ the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+## Takeover (1700z lane, 2026-12-28)
+
+- Orphan basis: the 1515z session ended with runner r16 dead mid-flight
+  on 533073+161852 (per the published ck35 message - resume-safe cold,
+  no done markers on main); last battery publish ck35 ac829789 16:20:27Z
+  (55/62), no 33069 publish for ~45 min at the 17:05Z pre-stake
+  re-check. Takeover without the 120-min bar per the battery's own
+  recovery note 257acfa0 (the 1515z lane's disclosed takeover rule).
+- Bridge: 183 files (18 core + 55 done-key raw sets {done,gate,third} +
+  k18cal raws + runner-r16.log) fetched from main and verified git blob
+  SHA-1 exact (183/183, full re-verify pass); legal-*/slice-* files and
+  historical audit/runner/k18cal logs of dead runners left unbridged
+  (immutable on main, disclosed here). Engine pins unchanged (jsreplay
+  845856175d / third_impl 08ea958ff5 / k18.csv ece228430fce).
+- k18cal TAKEOVER11 bracket PASS 17:06:00Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean). Fixed audit 55/55 PASS 0 FAIL - matches
+  the ck35 published state exactly.
+- Runner r17 relaunch after this stake (parallel_slice_33069.sh, maxpar
+  2, STOP_AT_WIN, budget 100000s, setsid detached); 533073/161852 cold
+  re-measured first; remaining 7 keys: 533073 161852 459354 375597
+  62735 281525 176457.
+- 33069 measurement ownership moves to the 1700z lane; a foreign publish
+  on this battery triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.

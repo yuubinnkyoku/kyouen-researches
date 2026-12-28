@@ -604,3 +604,11 @@
   (16:19:02Z) + 161852 (16:20:04Z) in flight, STOP_AT_WIN
   active. 1515z session end imminent: r16's results beyond
   this ck are resume-safe cold for the next takeover lane.
+- 17:06Z takeover (1700z lane): 1515z lane dead (r16 died at session end
+  mid-flight on 533073+161852, resume-safe cold; last publish ck35
+  ac829789 16:20:27Z, 55/62). Recovery note 257acfa0 allows immediate
+  takeover. Bridge 183/183 git-blob-sha1-exact (legal/slice/history logs
+  unbridged, disclosed). k18cal TAKEOVER11 bracket PASS 17:06:00Z (gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792 clean).
+  Fixed audit 55/55 PASS 0 FAIL. Runner r17 launched (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) on 533073 + 161852 cold.
