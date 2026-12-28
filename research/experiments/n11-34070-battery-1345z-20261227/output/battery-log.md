@@ -365,3 +365,10 @@
   evidence-protection note near session end per the 1515z
   structural-trap analysis). Published tally stays 20/62, 20 LOSS(2)
   (947460 two-impl @60M supp), WIN 0.
+- 18:15Z supp60-956122-resume.sh published at kit root (1750z lane): the
+  ad-hoc supp60 escalation script for 956122 (c1-c4 @60M gate + A60/B60
+  @60M third, skip-grep idempotent, same shape as the 947460 gate60-resume
+  precedent), banked on main ahead of the session-end evidence-protection
+  note so the next lane can finish the trap key without re-deriving the
+  escalation commands. Not executed this session (A30/B30 not yet
+  reached); run order documented in the script header.
