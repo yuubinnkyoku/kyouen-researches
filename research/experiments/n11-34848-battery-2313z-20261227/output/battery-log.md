@@ -85,3 +85,17 @@
   counts unaffected). Runner r4 maxpar 2 relaunched after the
   recovery commit (715551 + 604502 cold). Published tally
   stays 6/62, 6 LOSS(2), WIN 0.
+- 06:37:28Z 715551 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 7,919,849 4/4 result=2, third A/B
+  pair-identical 9,333,438 / ttHits 4,837,842 clean result=2 -
+  gate/third verdict concordant; legal 109=109 PASS; cold
+  re-measure of the r2/r3 in-flight key). 7/62 done, 7 LOSS(2),
+  WIN 0; fixed audit 7/7 PASS 0 FAIL. 604502 in flight (runner
+  r4).
+- 06:37:57Z 604502 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 8,273,796 4/4 result=2, third A/B
+  pair-identical 9,844,091 / ttHits 4,930,176 clean result=2 -
+  gate/third verdict concordant; legal 112=112 PASS; cold
+  re-measure of the r2/r3 in-flight key). 8/62 done, 8 LOSS(2),
+  WIN 0; fixed audit 8/8 PASS 0 FAIL. 528364 + 951576 in
+  flight (runner r4).
