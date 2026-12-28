@@ -1,0 +1,24 @@
+'use strict';
+// Self-contained census check: DEF3-D9 claim vs engine, s=12..24.
+const { H } = require('./engine.js');
+const { def3d9claim } = require('./claims_def3d9.js');
+function partitions(s) {
+  const fams = [];
+  (function rec(rem, max, cur) {
+    if (rem === 0) { fams.push(cur.slice()); return; }
+    for (let x = Math.min(max, rem); x >= 1; x--) { cur.push(x); rec(rem - x, x, cur); cur.pop(); }
+  })(s, s, []);
+  return fams;
+}
+let n = 0, bad = 0; const badEx = [];
+for (let s = 12; s <= 24; s++) {
+  for (const X of partitions(s)) {
+    const ev = H(s - 3, X, s - 12);
+    const cv = def3d9claim(s, X);
+    n++;
+    if (ev !== cv) { bad++; if (badEx.length < 15) badEx.push(s + ':' + X.join(',') + ' engine=' + ev + ' claim=' + cv); }
+  }
+  console.error('s=' + s + ' cum=' + n + ' bad=' + bad);
+}
+console.log('CENSUS s=12..24 n=' + n + ' bad=' + bad);
+for (const e of badEx) console.log(e);
