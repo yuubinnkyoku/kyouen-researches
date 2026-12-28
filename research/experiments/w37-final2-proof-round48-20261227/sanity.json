@@ -1,0 +1,74 @@
+{
+ "idx110": {
+  "cnf_sha256": "55715cfa7b13e3c6a25ecb811ae11dafe0c4648639eb8d9f5ab40d90546397e9",
+  "raw_sha256": "1836e6759834fa595cbd5b084ae31205ee6762efa06caea319d69e2481203753",
+  "raw_bytes": 467166,
+  "verify": {
+   "exit": 0,
+   "elapsed": 0.36498498916625977,
+   "stdout": [
+    "",
+    "c 1762 of 20724 clauses in core                            ",
+    "",
+    "c 1658 of 5219 lemmas in core using 22921 resolution steps",
+    "",
+    "c 0 RAT lemmas in core; 700 redundant literals in core lemmas",
+    "",
+    "s VERIFIED",
+    "",
+    "c verification time: 0.233 seconds"
+   ],
+   "stderr": ""
+  }
+ },
+ "tiny": {
+  "cadical195": {
+   "lines": [
+    "0",
+    "d -1 0"
+   ],
+   "proof_bytes": 9,
+   "verify": {
+    "exit": 0,
+    "elapsed": 0.19013524055480957,
+    "stdout": [
+     "",
+     "c WARNING: backward mode ignores deletion of (pseudo) unit clause [-1879037952] -1 0",
+     "",
+     "c finished parsing",
+     "",
+     "c found complementary unit clauses: -1",
+     "",
+     "s VERIFIED",
+     "",
+     "c verification time: 0.138 seconds"
+    ],
+    "stderr": ""
+   }
+  },
+  "cadical300": {
+   "lines": [
+    "0",
+    "d -1 0"
+   ],
+   "proof_bytes": 9,
+   "verify": {
+    "exit": 0,
+    "elapsed": 0.16875314712524414,
+    "stdout": [
+     "",
+     "c WARNING: backward mode ignores deletion of (pseudo) unit clause [-1879039488] -1 0",
+     "",
+     "c finished parsing",
+     "",
+     "c found complementary unit clauses: -1",
+     "",
+     "s VERIFIED",
+     "",
+     "c verification time: 0.121 seconds"
+    ],
+    "stderr": ""
+   }
+  }
+ }
+}

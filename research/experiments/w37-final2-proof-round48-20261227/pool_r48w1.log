@@ -1,0 +1,15 @@
+START 2026-12-28 14:06:11 jobs=6 parallel=6 wallmax=0.0
+idx003_r48_195 LAUNCH pid=37400 idx=3 solver=cadical195 proof=True tlim=2400 config={}
+idx003_r48_300 LAUNCH pid=27980 idx=3 solver=cadical300 proof=True tlim=2400 config={}
+idx003_r48_195s1 LAUNCH pid=12152 idx=3 solver=cadical195 proof=True tlim=2400 config={'seed': 1}
+idx015_r48_195 LAUNCH pid=36508 idx=15 solver=cadical195 proof=True tlim=2400 config={}
+idx015_r48_300 LAUNCH pid=4844 idx=15 solver=cadical300 proof=True tlim=2400 config={}
+idx015_r48_195s1 LAUNCH pid=6056 idx=15 solver=cadical195 proof=True tlim=2400 config={'seed': 1}
+idx003_r48_195 TIMEOUT_SOLVE wall=2402.02s tlim=2400.0
+idx003_r48_300 TIMEOUT_SOLVE wall=2403.12s tlim=2400.0
+idx003_r48_195s1 TIMEOUT_SOLVE wall=2403.21s tlim=2400.0
+idx015_r48_195 TIMEOUT_SOLVE wall=2403.52s tlim=2400.0
+idx015_r48_300 TIMEOUT_SOLVE wall=2404.33s tlim=2400.0
+idx015_r48_195s1 TIMEOUT_SOLVE wall=2404.72s tlim=2400.0
+END 2026-12-28 14:46:17 wall=2405.5s
+TIMEOUT_SOLVE: 6 -> ['idx003_r48_195', 'idx003_r48_195s1', 'idx003_r48_300', 'idx015_r48_195', 'idx015_r48_195s1', 'idx015_r48_300']

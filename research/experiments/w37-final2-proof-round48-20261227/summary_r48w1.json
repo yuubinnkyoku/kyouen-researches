@@ -1,0 +1,133 @@
+{
+ "tag": "r48w1",
+ "started": "2026-12-28 14:06:11",
+ "wall": 2405.529883623123,
+ "jobs": [
+  {
+   "idx": 3,
+   "tag": "r48_195",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {},
+   "tlim": 2400,
+   "max_raw_mb": 1400,
+   "verify_timeout": 1800
+  },
+  {
+   "idx": 3,
+   "tag": "r48_300",
+   "solver": "cadical300",
+   "proof": true,
+   "config": {},
+   "tlim": 2400,
+   "max_raw_mb": 1400,
+   "verify_timeout": 1800
+  },
+  {
+   "idx": 3,
+   "tag": "r48_195s1",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 1
+   },
+   "tlim": 2400,
+   "max_raw_mb": 1400,
+   "verify_timeout": 1800
+  },
+  {
+   "idx": 15,
+   "tag": "r48_195",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {},
+   "tlim": 2400,
+   "max_raw_mb": 1400,
+   "verify_timeout": 1800
+  },
+  {
+   "idx": 15,
+   "tag": "r48_300",
+   "solver": "cadical300",
+   "proof": true,
+   "config": {},
+   "tlim": 2400,
+   "max_raw_mb": 1400,
+   "verify_timeout": 1800
+  },
+  {
+   "idx": 15,
+   "tag": "r48_195s1",
+   "solver": "cadical195",
+   "proof": true,
+   "config": {
+    "seed": 1
+   },
+   "tlim": 2400,
+   "max_raw_mb": 1400,
+   "verify_timeout": 1800
+  }
+ ],
+ "results": [
+  {
+   "idx": 3,
+   "tag": "r48_195",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2402.023505926132,
+   "tlim": 2400.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 3,
+   "tag": "r48_300",
+   "solver": "cadical300",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2403.118613243103,
+   "tlim": 2400.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 3,
+   "tag": "r48_195s1",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2403.2122769355774,
+   "tlim": 2400.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r48_195",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2403.5170731544495,
+   "tlim": 2400.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r48_300",
+   "solver": "cadical300",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2404.330331802368,
+   "tlim": 2400.0,
+   "solved_stage": false
+  },
+  {
+   "idx": 15,
+   "tag": "r48_195s1",
+   "solver": "cadical195",
+   "proof": true,
+   "status": "TIMEOUT_SOLVE",
+   "wall": 2404.717119216919,
+   "tlim": 2400.0,
+   "solved_stage": false
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+dist E0A {2: 684, 4: 9288, 6: 17352, 8: 9288, 10: 684}
+dist E0B {2: 684, 4: 9288, 6: 17352, 8: 9288, 10: 684}
+dist EoA {4: 288, 6: 1440, 8: 3600, 10: 9288, 12: 6984, 14: 9864, 16: 4032, 18: 1296, 20: 504}
+dist EoB {4: 288, 6: 1440, 8: 3600, 10: 9288, 12: 6984, 14: 9864, 16: 4032, 18: 1296, 20: 504}
+dist zA {6: 288, 7: 864, 8: 1188, 9: 1872, 10: 3528, 11: 4248, 12: 4824, 13: 5184, 14: 5616, 15: 4608, 16: 2484, 17: 1656, 18: 720, 19: 144, 20: 72}
+dist zB {6: 288, 7: 864, 8: 1188, 9: 1872, 10: 3528, 11: 4248, 12: 4824, 13: 5184, 14: 5616, 15: 4608, 16: 2484, 17: 1656, 18: 720, 19: 144, 20: 72}
+census masks=37296 elapsed=21.92s
+identity_failures_total=0 identity_failures={}
+fixed known P=(0, 1) cuts=enh2+r47new status=OPTIMAL 0.03s branches=0 conflicts=0
+fixed known P=(1, 2) cuts=enh2+r47new status=OPTIMAL 0.01s branches=0 conflicts=0
+fixed known P=(0, 6) cuts=enh2+r47new status=OPTIMAL 0.02s branches=0 conflicts=0
+fixed known P=(1, 2, 6) cuts=enh2+r47new status=OPTIMAL 0.01s branches=0 conflicts=0
+fixed known P=(0, 1, 7, 8) cuts=enh2+r47new status=OPTIMAL 0.01s branches=0 conflicts=0
+fixed known P=(0, 1) cuts=enh2 status=OPTIMAL 0.01s
+fixed known P=(1, 2) cuts=enh2 status=OPTIMAL 0.01s
+fixed known P=(0, 6) cuts=enh2 status=OPTIMAL 0.03s
+fixed known P=(1, 2, 6) cuts=enh2 status=OPTIMAL 0.01s
+fixed known P=(0, 1, 7, 8) cuts=enh2 status=OPTIMAL 0.01s
+control P=[0, 1, 2, 3, 4] cuts=enh2 workers=2 seed=1 status=INFEASIBLE time=0.256s branches=588 conflicts=0
+control P=[0, 1, 2, 3, 4] cuts=enh2+r47new workers=2 seed=1 status=INFEASIBLE time=0.301s branches=588 conflicts=0
+fingerprint idx=3 MM=0 cuts=enh2 status=INFEASIBLE time=5.511s branches=5419 conflicts=131 prior_enh2=5419/131
+fingerprint idx=3 MM=0 cuts=enh2+r47new status=INFEASIBLE time=4.791s branches=6586 conflicts=135 prior_enh2=5419/131
+fingerprint idx=15 MM=1 cuts=enh2 status=INFEASIBLE time=9.301s branches=7525 conflicts=182 prior_enh2=7525/182
+fingerprint idx=15 MM=1 cuts=enh2+r47new status=INFEASIBLE time=10.145s branches=10535 conflicts=241 prior_enh2=7525/182
+fingerprint idx=3 MM=18 cuts=enh2 status=INFEASIBLE time=19.841s branches=13342 conflicts=709 prior_enh2=13342/709
+fingerprint idx=3 MM=18 cuts=enh2+r47new status=INFEASIBLE time=21.851s branches=16510 conflicts=629 prior_enh2=13342/709
+OVERALL=PASS elapsed=96.6s

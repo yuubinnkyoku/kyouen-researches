@@ -1,0 +1,29 @@
+[14:56:32] MANAGER2 start patched_run_case hard_end=15:12:05 maxconc=9 cases=[(3, 4), (3, 6), (3, 8), (3, 10), (3, 12), (3, 14), (15, 7), (15, 9), (15, 13)]
+[14:56:32] START r48b_idx3_MM4_s1_base_t900 idx=3 MM=4 seed=1 kind=base tlim=900 pid=24712 active=1
+[14:56:32] START r48b_idx3_MM6_s1_base_t900 idx=3 MM=6 seed=1 kind=base tlim=900 pid=34984 active=2
+[14:56:32] START r48b_idx3_MM8_s1_base_t900 idx=3 MM=8 seed=1 kind=base tlim=900 pid=8560 active=3
+[14:56:32] START r48b_idx3_MM10_s1_base_t900 idx=3 MM=10 seed=1 kind=base tlim=900 pid=17476 active=4
+[14:56:32] START r48b_idx3_MM12_s1_base_t900 idx=3 MM=12 seed=1 kind=base tlim=900 pid=24672 active=5
+[14:56:32] START r48b_idx3_MM14_s1_base_t900 idx=3 MM=14 seed=1 kind=base tlim=900 pid=24092 active=6
+[14:56:32] START r48b_idx15_MM7_s1_base_t900 idx=15 MM=7 seed=1 kind=base tlim=900 pid=8212 active=7
+[14:56:32] START r48b_idx15_MM9_s1_base_t900 idx=15 MM=9 seed=1 kind=base tlim=900 pid=33484 active=8
+[14:56:32] START r48b_idx15_MM13_s1_base_t900 idx=15 MM=13 seed=1 kind=base tlim=900 pid=12308 active=9
+[15:11:38] DONE r48b_idx3_MM4_s1_base_t900 kind=base status=UNKNOWN dt=900.17 branches=661585 conflicts=35824 wall=905.7
+[15:11:38] DONE r48b_idx15_MM9_s1_base_t900 kind=base status=UNKNOWN dt=900.14 branches=504063 conflicts=40086 wall=905.5
+[15:11:38] SKIP retry idx=3 MM=4 seed=2 remaining=27s tl=2<180
+[15:11:38] SKIP retry idx=15 MM=9 seed=2 remaining=27s tl=2<180
+[15:11:38] DONE r48b_idx3_MM6_s1_base_t900 kind=base status=UNKNOWN dt=900.18 branches=450752 conflicts=36755 wall=906.2
+[15:11:38] DONE r48b_idx3_MM14_s1_base_t900 kind=base status=UNKNOWN dt=900.14 branches=595650 conflicts=38670 wall=906.1
+[15:11:38] DONE r48b_idx15_MM7_s1_base_t900 kind=base status=UNKNOWN dt=900.37 branches=532170 conflicts=38915 wall=906.1
+[15:11:38] SKIP retry idx=3 MM=6 seed=2 remaining=26s tl=1<180
+[15:11:38] SKIP retry idx=3 MM=14 seed=2 remaining=26s tl=1<180
+[15:11:38] SKIP retry idx=15 MM=7 seed=2 remaining=26s tl=1<180
+[15:11:39] DONE r48b_idx3_MM8_s1_base_t900 kind=base status=UNKNOWN dt=900.31 branches=443958 conflicts=37144 wall=906.8
+[15:11:39] DONE r48b_idx3_MM10_s1_base_t900 kind=base status=UNKNOWN dt=900.18 branches=456184 conflicts=38757 wall=906.8
+[15:11:39] DONE r48b_idx3_MM12_s1_base_t900 kind=base status=UNKNOWN dt=900.22 branches=483327 conflicts=38188 wall=906.7
+[15:11:39] SKIP retry idx=3 MM=8 seed=2 remaining=26s tl=1<180
+[15:11:39] SKIP retry idx=3 MM=10 seed=2 remaining=26s tl=1<180
+[15:11:39] SKIP retry idx=3 MM=12 seed=2 remaining=26s tl=1<180
+[15:11:39] DONE r48b_idx15_MM13_s1_base_t900 kind=base status=UNKNOWN dt=900.23 branches=671151 conflicts=38910 wall=907.3
+[15:11:39] SKIP retry idx=15 MM=13 seed=2 remaining=25s tl=0<180
+[15:11:39] MANAGER2 DONE results=9 base_left=0 retry_left=0

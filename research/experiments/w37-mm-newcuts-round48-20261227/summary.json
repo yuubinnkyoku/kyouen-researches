@@ -1,0 +1,690 @@
+{
+ "task": "task-232 / round48 remaining9 fixed-MM long CP-SAT with enh2+r47new cuts",
+ "generated": "2026-12-28T15:12:00",
+ "status": "INCOMPLETE / honest partial: 0 of 9 previously UNKNOWN fixed-MM subcases newly CP-SAT-INFEASIBLE; 9 remain UNKNOWN; 0 FEASIBLE models",
+ "model": {
+  "path": "scratch/mm-newcuts-round48/newcuts_model.py (base_model.py = verbatim tracked w37-mm-cases-round47 model.py, sha256 e65c09af...3344)",
+  "cut_set": "enh2 (exact point eqs, round44 cuts/parity/colour, round45 E0/balances, round46 owner-target aggregates, total singleton equality) + r47new (E0A,E0B even; EoA,EoB even lifts; N1 2E0A+EoB+2zA=48+2k; N2 2E0B+EoA+2zB=48+2k)",
+  "solver": "OR-Tools CP-SAT 9.15.6755, single-worker per run, lin=1, presolve on, symmetry default, random_seed varied",
+  "domain_note": "EoA/EoB use full natural [0,36] domain (six E vars each 0..6); runs of r47new are therefore at least as permissive as theory-lane test using 0..24. Recomputed EoA/EoB pairs and Z_SA/Z_SB match tracked newcuts_validation.json; prose typo in theory REPORT (EoB (6,8)) not used.",
+  "input_sha256": {
+   "research/experiments/w37-c4-sat-enum-round40-20261227/cnf_meta.json": "3e2499aeac16202bb78860585f8efbe5c296378bba128b58349bf0bf6ce56d67",
+   "research/experiments/w37-c4-sat-enum-round40-20261227/residual.cnf": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+   "research/experiments/w37-pair-decomposition-round42-20261227/structure.json": "d279548f88dac92145b115af961a80f51f0891fcdf5430a6e0b2c2549f7b7d6e",
+   "research/experiments/w37-mm-cases-round47-20261227/model.py": "e65c09af2a03081bbb4e097d864cc345cde41b89bc34c944945d5301c68a3344",
+   "research/experiments/w37-mm-theory-round47-20261227/newcuts_validation.json": "05aa44ea1c41324b62d48f35dc032e2e8a1f7bb7ea8794401e8a0097d413989a"
+  }
+ },
+ "soundness": {
+  "file": "verify_fast_new.out",
+  "script": "verify_fast_new.py",
+  "overall": "OVERALL=PASS elapsed=96.6s",
+  "census": "census masks=37296 elapsed=21.92s",
+  "identities": "identity_failures_total=0 identity_failures={}",
+  "fixed_known": [
+   "fixed known P=(0, 1) cuts=enh2+r47new status=OPTIMAL 0.03s branches=0 conflicts=0",
+   "fixed known P=(1, 2) cuts=enh2+r47new status=OPTIMAL 0.01s branches=0 conflicts=0",
+   "fixed known P=(0, 6) cuts=enh2+r47new status=OPTIMAL 0.02s branches=0 conflicts=0",
+   "fixed known P=(1, 2, 6) cuts=enh2+r47new status=OPTIMAL 0.01s branches=0 conflicts=0",
+   "fixed known P=(0, 1, 7, 8) cuts=enh2+r47new status=OPTIMAL 0.01s branches=0 conflicts=0",
+   "fixed known P=(0, 1) cuts=enh2 status=OPTIMAL 0.01s",
+   "fixed known P=(1, 2) cuts=enh2 status=OPTIMAL 0.01s",
+   "fixed known P=(0, 6) cuts=enh2 status=OPTIMAL 0.03s",
+   "fixed known P=(1, 2, 6) cuts=enh2 status=OPTIMAL 0.01s",
+   "fixed known P=(0, 1, 7, 8) cuts=enh2 status=OPTIMAL 0.01s"
+  ],
+  "controls": [
+   "control P=[0, 1, 2, 3, 4] cuts=enh2 workers=2 seed=1 status=INFEASIBLE time=0.256s branches=588 conflicts=0",
+   "control P=[0, 1, 2, 3, 4] cuts=enh2+r47new workers=2 seed=1 status=INFEASIBLE time=0.301s branches=588 conflicts=0"
+  ],
+  "fingerprints": [
+   {
+    "idx": 3,
+    "MM": 0,
+    "cuts": "enh2",
+    "status": "INFEASIBLE",
+    "time": 5.511,
+    "branches": 5419,
+    "conflicts": 131,
+    "prior_enh2_branches": 5419,
+    "prior_enh2_conflicts": 131
+   },
+   {
+    "idx": 3,
+    "MM": 0,
+    "cuts": "enh2+r47new",
+    "status": "INFEASIBLE",
+    "time": 4.791,
+    "branches": 6586,
+    "conflicts": 135,
+    "prior_enh2_branches": 5419,
+    "prior_enh2_conflicts": 131
+   },
+   {
+    "idx": 15,
+    "MM": 1,
+    "cuts": "enh2",
+    "status": "INFEASIBLE",
+    "time": 9.301,
+    "branches": 7525,
+    "conflicts": 182,
+    "prior_enh2_branches": 7525,
+    "prior_enh2_conflicts": 182
+   },
+   {
+    "idx": 15,
+    "MM": 1,
+    "cuts": "enh2+r47new",
+    "status": "INFEASIBLE",
+    "time": 10.145,
+    "branches": 10535,
+    "conflicts": 241,
+    "prior_enh2_branches": 7525,
+    "prior_enh2_conflicts": 182
+   },
+   {
+    "idx": 3,
+    "MM": 18,
+    "cuts": "enh2",
+    "status": "INFEASIBLE",
+    "time": 19.841,
+    "branches": 13342,
+    "conflicts": 709,
+    "prior_enh2_branches": 13342,
+    "prior_enh2_conflicts": 709
+   },
+   {
+    "idx": 3,
+    "MM": 18,
+    "cuts": "enh2+r47new",
+    "status": "INFEASIBLE",
+    "time": 21.851,
+    "branches": 16510,
+    "conflicts": 629,
+    "prior_enh2_branches": 13342,
+    "prior_enh2_conflicts": 709
+   }
+  ],
+  "cut_set": "enh2 + r47new (E0A/E0B even, explicit EoA/EoB even lifts, degree-8 block identities N1/N2); full natural domains EoA/EoB in [0,36], zA/zB in [0,36]",
+  "caveat": "Soundness conditional on reconstructed incidence/point equations and the r47new cuts validated on all 37,296 tracked census masks; E0A/E0B even parity inherited from F2 rowspace audit in tracked theory round47, not re-proved here; N1/N2 are exact sums of point equations on SA8/SB8 given total selected singletons=24-2k. CP-SAT-reported INFEASIBLE are proofs conditional on this model, not DRAT certificates and not a global UNSAT proof."
+ },
+ "manager": {
+  "hard_end": "15:12:05",
+  "params": {
+   "BASE_TL": 900.0,
+   "RETRY_TL": 900.0,
+   "MIN_RETRY": 180.0,
+   "MAXCONC": 9
+  },
+  "generated": "2026-12-28T15:11:39",
+  "portfolio": "recovery only: manager2.py patched run_case.py, all9 seed1 baselines tlim900 concurrent; NO data from lost first portfolio"
+ },
+ "incident": {
+  "report": "INCIDENT.md",
+  "lost_runs": "8 seed1 baselines tlim1500 launched14:06:09 + queued idx15 MM13 baseline tlim1296 + 7 seed2 retries tlim1000 + 7 short seed3 retries: ALL crashed post-solve at solver.DeterministicTime(); no result JSON/status recorded; excluded from all data",
+  "old_logs": 23,
+  "old_logs_with_traceback": 23,
+  "smoke_test": "idx3 MM0 enh2+r47new seed9 tlim30 -> INFEASIBLE 4.148s branches6431 conflicts132 (results/selftest_idx3_MM0_enh2r47new.json)"
+ },
+ "runs": [
+  {
+   "tag": "r48b_idx3_MM4_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.166,
+   "solve_dt": 900.025,
+   "branches": 661585,
+   "conflicts": 35824,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 373.0860272311075,
+   "idx": 3,
+   "MM": 4
+  },
+  {
+   "tag": "r48b_idx3_MM6_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.177,
+   "solve_dt": 900.019,
+   "branches": 450752,
+   "conflicts": 36755,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 366.5396250738839,
+   "idx": 3,
+   "MM": 6
+  },
+  {
+   "tag": "r48b_idx3_MM8_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.312,
+   "solve_dt": 900.175,
+   "branches": 443958,
+   "conflicts": 37144,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 366.8483670594986,
+   "idx": 3,
+   "MM": 8
+  },
+  {
+   "tag": "r48b_idx3_MM10_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.184,
+   "solve_dt": 900.024,
+   "branches": 456184,
+   "conflicts": 38757,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 365.3236647901668,
+   "idx": 3,
+   "MM": 10
+  },
+  {
+   "tag": "r48b_idx3_MM12_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.216,
+   "solve_dt": 900.019,
+   "branches": 483327,
+   "conflicts": 38188,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 359.0159032281419,
+   "idx": 3,
+   "MM": 12
+  },
+  {
+   "tag": "r48b_idx3_MM14_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.142,
+   "solve_dt": 900.016,
+   "branches": 595650,
+   "conflicts": 38670,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 371.35568462501794,
+   "idx": 3,
+   "MM": 14
+  },
+  {
+   "tag": "r48b_idx15_MM7_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.366,
+   "solve_dt": 900.199,
+   "branches": 532170,
+   "conflicts": 38915,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 365.4278037081995,
+   "idx": 15,
+   "MM": 7
+  },
+  {
+   "tag": "r48b_idx15_MM9_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.141,
+   "solve_dt": 900.024,
+   "branches": 504063,
+   "conflicts": 40086,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 361.07759872200575,
+   "idx": 15,
+   "MM": 9
+  },
+  {
+   "tag": "r48b_idx15_MM13_s1_base_t900",
+   "status": "UNKNOWN",
+   "dt": 900.231,
+   "solve_dt": 900.028,
+   "branches": 671151,
+   "conflicts": 38910,
+   "seed": 1,
+   "tlim": 900.0,
+   "workers": 1,
+   "kind": "base",
+   "deterministic_time": 362.7462399261682,
+   "idx": 15,
+   "MM": 13
+  }
+ ],
+ "newly_infeasible": [],
+ "remaining_unknown": [
+  {
+   "idx": 3,
+   "MM": 4,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM4_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.166,
+     "solve_dt": 900.025,
+     "branches": 661585,
+     "conflicts": 35824,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 373.0860272311075
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 6,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM6_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.177,
+     "solve_dt": 900.019,
+     "branches": 450752,
+     "conflicts": 36755,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 366.5396250738839
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 8,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM8_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.312,
+     "solve_dt": 900.175,
+     "branches": 443958,
+     "conflicts": 37144,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 366.8483670594986
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 10,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM10_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.184,
+     "solve_dt": 900.024,
+     "branches": 456184,
+     "conflicts": 38757,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 365.3236647901668
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 12,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM12_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.216,
+     "solve_dt": 900.019,
+     "branches": 483327,
+     "conflicts": 38188,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 359.0159032281419
+    }
+   ]
+  },
+  {
+   "idx": 3,
+   "MM": 14,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM14_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.142,
+     "solve_dt": 900.016,
+     "branches": 595650,
+     "conflicts": 38670,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 371.35568462501794
+    }
+   ]
+  },
+  {
+   "idx": 15,
+   "MM": 7,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx15_MM7_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.366,
+     "solve_dt": 900.199,
+     "branches": 532170,
+     "conflicts": 38915,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 365.4278037081995
+    }
+   ]
+  },
+  {
+   "idx": 15,
+   "MM": 9,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx15_MM9_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.141,
+     "solve_dt": 900.024,
+     "branches": 504063,
+     "conflicts": 40086,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 361.07759872200575
+    }
+   ]
+  },
+  {
+   "idx": 15,
+   "MM": 13,
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx15_MM13_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.231,
+     "solve_dt": 900.028,
+     "branches": 671151,
+     "conflicts": 38910,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 362.7462399261682
+    }
+   ]
+  }
+ ],
+ "feasible": [],
+ "totals": {
+  "fixed_MM_total": 23,
+  "infeasible_round47_inherited": 14,
+  "newly_infeasible_round48": 0,
+  "infeasible_total": 14,
+  "unknown_remaining": 9,
+  "unknown_total": 9,
+  "models_found": 0,
+  "runs_total": 9,
+  "baseline_runs": 9,
+  "retry_runs": 0
+ },
+ "cases": [
+  {
+   "idx": 3,
+   "MM": 4,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM4_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.166,
+     "solve_dt": 900.025,
+     "branches": 661585,
+     "conflicts": 35824,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 373.0860272311075
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 3,
+   "MM": 6,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM6_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.177,
+     "solve_dt": 900.019,
+     "branches": 450752,
+     "conflicts": 36755,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 366.5396250738839
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 3,
+   "MM": 8,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM8_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.312,
+     "solve_dt": 900.175,
+     "branches": 443958,
+     "conflicts": 37144,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 366.8483670594986
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 3,
+   "MM": 10,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM10_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.184,
+     "solve_dt": 900.024,
+     "branches": 456184,
+     "conflicts": 38757,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 365.3236647901668
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 3,
+   "MM": 12,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM12_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.216,
+     "solve_dt": 900.019,
+     "branches": 483327,
+     "conflicts": 38188,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 359.0159032281419
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 3,
+   "MM": 14,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx3_MM14_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.142,
+     "solve_dt": 900.016,
+     "branches": 595650,
+     "conflicts": 38670,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 371.35568462501794
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 15,
+   "MM": 7,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx15_MM7_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.366,
+     "solve_dt": 900.199,
+     "branches": 532170,
+     "conflicts": 38915,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 365.4278037081995
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 15,
+   "MM": 9,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx15_MM9_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.141,
+     "solve_dt": 900.024,
+     "branches": 504063,
+     "conflicts": 40086,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 361.07759872200575
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  },
+  {
+   "idx": 15,
+   "MM": 13,
+   "round47_status": "UNKNOWN",
+   "final_status": "UNKNOWN",
+   "baseline": null,
+   "retries": [
+    {
+     "tag": "r48b_idx15_MM13_s1_base_t900",
+     "status": "UNKNOWN",
+     "dt": 900.231,
+     "solve_dt": 900.028,
+     "branches": 671151,
+     "conflicts": 38910,
+     "seed": 1,
+     "tlim": 900.0,
+     "workers": 1,
+     "kind": "base",
+     "deterministic_time": 362.7462399261682
+    }
+   ],
+   "model_found": false,
+   "attempts": 1,
+   "model": null
+  }
+ ],
+ "note": "All files NEW under scratch/mm-newcuts-round48/ only; no commits or tracked edits. CP-SAT INFEASIBLE statuses are exact for the reconstructed model conditional on soundness; UNKNOWN is only a bounded negative."
+}

@@ -1,0 +1,75 @@
+{
+ "task": "task-233 mm-deep48",
+ "status": "INCOMPLETE honest partial; no closure, no model",
+ "new_identities": {
+  "name": "r48deep6 refined degree-8 sub-block identities",
+  "n": 6,
+  "census_masks": 37296,
+  "evaluations": 223776,
+  "failures": 0,
+  "file": "refined_cuts_validation.json"
+ },
+ "aggregate_relaxation_r47new": {
+  "cases": 23,
+  "all_feasible_optimal": true,
+  "remaining9_feasible": true,
+  "file": "agg_scan_r47new.json"
+ },
+ "modular_linear_algebra": {
+  "rank_A_mod_prime": 221,
+  "primes_checked": [
+   2,
+   3,
+   5,
+   7,
+   11,
+   13,
+   97,
+   1009,
+   10007,
+   1000003,
+   1000000007
+  ],
+  "basic_aggregate_forms": 140,
+  "aggregate_identity_dim": 32
+ },
+ "cp_sat_runs": [
+  {
+   "tag": "r48deep_idx15_MM7_s1_t240",
+   "idx": 15,
+   "P": [
+    0,
+    2,
+    6
+   ],
+   "fix_mm": 7,
+   "cuts": "enh2+r47new+r48deep6",
+   "tlim": 240.0,
+   "workers": 1,
+   "seed": 1,
+   "status": "UNKNOWN",
+   "dt": 240.21,
+   "branches": 119222,
+   "conflicts": 9700,
+   "ncut": 6
+  },
+  {
+   "tag": "r48deep_idx3_MM4_s1_t240",
+   "idx": 3,
+   "P": [
+    0,
+    2
+   ],
+   "fix_mm": 4,
+   "cuts": "enh2+r47new+r48deep6",
+   "tlim": 240.0,
+   "workers": 1,
+   "seed": 1,
+   "status": "UNKNOWN",
+   "dt": 240.21,
+   "branches": 110781,
+   "conflicts": 9102,
+   "ncut": 6
+  }
+ ]
+}

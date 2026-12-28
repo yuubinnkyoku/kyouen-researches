@@ -18,6 +18,9 @@ relations:
 - type: related
   target: K3608
   note: "E0=12 identity used in enh2 model; Round47 mm-theory extends with E0A,E0B even and degree8 subset identities validated census. Parity inherited from F2 rowspace not independently recertified in mm lane; CP-SAT INF status not DRAT proof"
+- type: related
+  target: K3612
+  note: "Round48 r47new integrated into enh2 actual CP-SAT valid9 runs allUNKNOWN900s no new closure; r48deep6 stricter component identities validated but not integrated; direct CDCL timeouts, idx16/18 no result; external/fixedMM totals unchanged, AI zero"
 artifacts:
 - path: research/experiments/w37-mm-cases-round47-20261227/REPORT.md
   role: source

@@ -1,0 +1,189 @@
+{
+ "inputs": {
+  "residual.cnf": {
+   "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-c4-sat-enum-round40-20261227\\residual.cnf",
+   "bytes": 381906,
+   "sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd"
+  },
+  "pairline_orbit_census_round42.tsv": {
+   "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-known-anchor-census-round41-20261227\\pairline_orbit_census_round42.tsv",
+   "bytes": 3359,
+   "sha256": "2c20f0d97f4fdb60ebe1f2fafadb57a38baffa3ce39d2e004dc4d0bdc531ef2c"
+  },
+  "root_pair_orbits.tsv": {
+   "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-pair-hard-round44-20261227\\root_pair_orbits.tsv",
+   "bytes": 3172,
+   "sha256": "c2b4bf5e50aeb4824561b09256e0c0cc2848b80447a60a8035b600ffcd3ba486"
+  },
+  "cnf_meta.json": {
+   "path": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\research\\experiments\\w37-c4-sat-enum-round40-20261227\\cnf_meta.json",
+   "sha256": "3e2499aeac16202bb78860585f8efbe5c296378bba128b58349bf0bf6ce56d67"
+  }
+ },
+ "pv": [
+  3,
+  7,
+  19,
+  22,
+  34,
+  40,
+  48,
+  110,
+  171,
+  233,
+  247,
+  364
+ ],
+ "pv_cand_lines": [
+  11,
+  22,
+  34,
+  37,
+  49,
+  55,
+  63,
+  126,
+  189,
+  252,
+  266,
+  392
+ ],
+ "targets": {
+  "3": {
+   "idx": 3,
+   "row": {
+    "idx": 3,
+    "k": 2,
+    "mask": 5,
+    "pairs": "0,2",
+    "orbit_size": 12,
+    "known": 0,
+    "count": 0
+   },
+   "fixed_cnf": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\final2-proof-round48\\fixed\\idx003\\fixed.cnf",
+   "bytes": 361266,
+   "sha256": "2c7520de1b860f4d7c3b9131b5a6716f49f32f3bc7ab2628725ca8ce569d699f",
+   "nvars": 372,
+   "nclauses": 20724,
+   "n_units": 12,
+   "units": [
+    [
+     4
+    ],
+    [
+     -8
+    ],
+    [
+     20
+    ],
+    [
+     -23
+    ],
+    [
+     -35
+    ],
+    [
+     -41
+    ],
+    [
+     -49
+    ],
+    [
+     -111
+    ],
+    [
+     -172
+    ],
+    [
+     -234
+    ],
+    [
+     -248
+    ],
+    [
+     -365
+    ]
+   ],
+   "unit_bitmask": 5,
+   "selected_pair_positions": [
+    0,
+    2
+   ],
+   "selected_pair_lines": [
+    11,
+    34
+   ],
+   "header": "p cnf 372 20724",
+   "newline": "LF"
+  },
+  "15": {
+   "idx": 15,
+   "row": {
+    "idx": 15,
+    "k": 3,
+    "mask": 69,
+    "pairs": "0,2,6",
+    "orbit_size": 72,
+    "known": 0,
+    "count": 0
+   },
+   "fixed_cnf": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\final2-proof-round48\\fixed\\idx015\\fixed.cnf",
+   "bytes": 361265,
+   "sha256": "f5d97cd98817b185d7fe29babe3184598f35d1ab087aee13cdeb4746f9f7d97e",
+   "nvars": 372,
+   "nclauses": 20724,
+   "n_units": 12,
+   "units": [
+    [
+     4
+    ],
+    [
+     -8
+    ],
+    [
+     20
+    ],
+    [
+     -23
+    ],
+    [
+     -35
+    ],
+    [
+     -41
+    ],
+    [
+     49
+    ],
+    [
+     -111
+    ],
+    [
+     -172
+    ],
+    [
+     -234
+    ],
+    [
+     -248
+    ],
+    [
+     -365
+    ]
+   ],
+   "unit_bitmask": 69,
+   "selected_pair_positions": [
+    0,
+    2,
+    6
+   ],
+   "selected_pair_lines": [
+    11,
+    34,
+    63
+   ],
+   "header": "p cnf 372 20724",
+   "newline": "LF"
+  }
+ }
+}

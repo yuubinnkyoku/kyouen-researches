@@ -1,0 +1,38 @@
+{
+ "idx16_c195_both_proof": {
+  "pid": 35656,
+  "label": "idx16_c195_both_proof",
+  "idx": 16,
+  "solver": "cadical195",
+  "cnf": "idx16_both.cnf",
+  "tlim": 2600.0,
+  "cpu": 8
+ },
+ "idx18_c195_both_proof": {
+  "pid": 4492,
+  "label": "idx18_c195_both_proof",
+  "idx": 18,
+  "solver": "cadical195",
+  "cnf": "idx18_both.cnf",
+  "tlim": 2600.0,
+  "cpu": 10
+ },
+ "idx16_c300_both_proof": {
+  "pid": 28584,
+  "label": "idx16_c300_both_proof",
+  "idx": 16,
+  "solver": "cadical300",
+  "cnf": "idx16_both.cnf",
+  "tlim": 2600.0,
+  "cpu": 12
+ },
+ "idx18_c300_both_proof": {
+  "pid": 19868,
+  "label": "idx18_c300_both_proof",
+  "idx": 18,
+  "solver": "cadical300",
+  "cnf": "idx18_both.cnf",
+  "tlim": 2600.0,
+  "cpu": 14
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "tag": "muse.attempt1",
+  "model": "opencode/muse-ember-1.1-free#max",
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "60c1b50d808080b37e3cf3ad2c341b79e27160c72f580850ca1c0be0cdc784cb",
+  "prompt_chars": 3427,
+  "command": "opencode run --standalone --auto -m \"opencode/muse-ember-1.1-free#max\" --format json <prompt via stdin>",
+  "cwd": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\opencode-round48-ai\\work",
+  "timeout_sec": 180,
+  "timed_out": false,
+  "exit_code": 1,
+  "started": "2026-12-28T14:03:56.8135021+09:00",
+  "ended": "2026-12-28T14:04:09.4405098+09:00",
+  "wall_sec": 12.63,
+  "stdout_bytes": 894,
+  "stderr_bytes": 0,
+  "raw_lines": 2,
+  "text_events": 0,
+  "errors": [
+    "Free usage limit reached. Connect a provider or subscribe to OpenCode Go to keep going, or switch models."
+  ],
+  "answer_file": "muse.attempt1.answer.md",
+  "answer_chars": 0,
+  "answer_words": 0,
+  "raw_stdout": "muse.attempt1.raw.stdout.jsonl",
+  "raw_stderr": "muse.attempt1.raw.stderr.txt"
+}

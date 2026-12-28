@@ -1,0 +1,280 @@
+{
+ "task": "task-231",
+ "scratch": "C:\\Users\\yuubi\\ghq\\github.com\\yuubinnkyoku\\kyouen-researches\\scratch\\noblock-round48",
+ "generated": "2026-12-28T15:07:14+0900",
+ "result": "NO_RESULT_EXTERNAL_STOP_AFTER_TLIM",
+ "bottom_line": "All four CaDiCaL195/300 proof workers were still in stage=solving at external force-stop; none reported SAT or UNSAT, none emitted a proof, and drat-trim was not run. This is a bounded no-result, not a mathematical negative and gives no new whole-formula certificate for idx16 or idx18.",
+ "formula_rebuild": {
+  "all_six_hashes_match": true,
+  "residual_sha256": "cf599b0d4d9824c351582226e3b59b95e61da04b58aea8595f0a1feb0edcf0dd",
+  "residual_bytes": 381906,
+  "residual_line_endings": "CRLF in tracked residual.cnf; parsed and re-emitted with LF",
+  "ordering": "residual + 12 fixed-P pair units + short singleton-block clauses (first-appearance block order) + 96-literal full known-model blockers",
+  "allvars": "residual + 12 pair units + full blockers (same final hash as tracked round45/46)",
+  "sel_indexing": "known_models.json sel entries are zero-based candidate indices j (CNF var j+1); pair units are +/- (pv[i]+1) in ascending pv order",
+  "pv": [
+   3,
+   7,
+   19,
+   22,
+   34,
+   40,
+   48,
+   110,
+   171,
+   233,
+   247,
+   364
+  ],
+  "short_clause_rule": "For each round44 known_blocks.json block, negate the selected singleton-type candidate variables common to all known models in that block: idx57 2 blocks x16 literals; idx16/18 14 singleton blocks x18 literals each.",
+  "checks": {
+   "idx16_both.cnf": {
+    "sha256": "02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24",
+    "bytes": 368884,
+    "clauses": 20752,
+    "expected_sha256": "02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24",
+    "match": true
+   },
+   "idx18_both.cnf": {
+    "sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560",
+    "bytes": 368898,
+    "clauses": 20752,
+    "expected_sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560",
+    "match": true
+   },
+   "idx57_both.cnf": {
+    "sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+    "bytes": 365078,
+    "clauses": 20734,
+    "expected_sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303",
+    "match": true
+   },
+   "idx57_allvars.cnf": {
+    "sha256": "1568c82d9021cdccb6f78f0737a461081781a9c320bb9c0bcb554faad4433797",
+    "bytes": 364928,
+    "clauses": 20732,
+    "expected_sha256": "1568c82d9021cdccb6f78f0737a461081781a9c320bb9c0bcb554faad4433797",
+    "match": true
+   },
+   "idx16_allvars.cnf": {
+    "sha256": "80fa4d3163ebf5bc98acbfdb05ab534eb751f9c7751c35564c3ade634838d597",
+    "bytes": 367685,
+    "clauses": 20738,
+    "expected_sha256": "80fa4d3163ebf5bc98acbfdb05ab534eb751f9c7751c35564c3ade634838d597",
+    "match": true
+   },
+   "idx18_allvars.cnf": {
+    "sha256": "9754d6a12b0783b0b636b2ff0d1d4033d4ad455094f591dadcd3e768ef5f25c7",
+    "bytes": 367700,
+    "clauses": 20738,
+    "expected_sha256": "9754d6a12b0783b0b636b2ff0d1d4033d4ad455094f591dadcd3e768ef5f25c7",
+    "match": true
+   }
+  },
+  "tracked_inputs_read_only": [
+   "research/experiments/w37-c4-sat-enum-round40-20261227/residual.cnf",
+   "research/experiments/w37-c4-sat-enum-round40-20261227/cnf_meta.json",
+   "research/experiments/w37-known-anchor-census-round41-20261227/pairline_orbit_census_round42.tsv",
+   "research/experiments/w37-pair-count-round44-20261227/known_blocks.json",
+   "research/experiments/w37-noblock-round46-20261227/known_models.json"
+  ],
+  "model_validation": "All 36 known models (idx57 8, idx16 14, idx18 14) checked: 96 sorted selected vars, pair-mask match, every raw residual clause satisfied, geometry loads all 2 on all 400 points."
+ },
+ "drat_trim": {
+  "source": "official marijnheule/drat-trim drat-trim.c SHA256 d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "patch": "getc_unlocked -> getc (5 occurrences) for MinGW UCRT64",
+  "compiler": "gcc -O3 drat-trim.c -lm",
+  "exe_sha256": "ce6325f075c7492f5cc7013d1b87ed61d53438d22b90c6edd706989e8d0edb28",
+  "exe_bytes": 188687,
+  "smoke_test": "tiny p cnf 1 2 / 1 0 / -1 0 -> exit 0, s VERIFIED; no solver proof was available to check.",
+  "note": "Freshly compiled checker was ready, but no worker produced a proof, so no DRAT verification ran on round48 formulas."
+ },
+ "workers": [
+  {
+   "label": "idx16_c195_both_proof",
+   "idx": 16,
+   "solver": "cadical195",
+   "cnf": "idx16_both.cnf",
+   "tlim_s": 2600.0,
+   "requested_cpu": 8,
+   "pid": 35656,
+   "status": "EXTERNAL_STOP_AFTER_TLIM_NO_RESULT",
+   "raw_worker_json_status": "RUNNING",
+   "raw_worker_json_stage": "solving",
+   "raw_worker_json_last_write": "2026-12-28T14:14:40+0900",
+   "start_time": "2026-12-28T14:14:39.6517638+09:00",
+   "stop_time": "2026-12-28T15:06:15.6505643+09:00",
+   "wall_s_at_stop": 3095.999,
+   "process_cpu_s_at_stop": 3057.422,
+   "threads_at_stop": 4,
+   "working_set_at_stop": 42434560,
+   "solver_reported_result": null,
+   "proof_emitted": false,
+   "drat_verified": false,
+   "proof_file_exists": false,
+   "drat_log_exists": false,
+   "notes": "Still actively solving at forced stop; Python Timer interrupt/watchdog never ran due GIL held by C solver. No SAT/UNSAT return, no proof extract/verification."
+  },
+  {
+   "label": "idx18_c195_both_proof",
+   "idx": 18,
+   "solver": "cadical195",
+   "cnf": "idx18_both.cnf",
+   "tlim_s": 2600.0,
+   "requested_cpu": 10,
+   "pid": 4492,
+   "status": "EXTERNAL_STOP_AFTER_TLIM_NO_RESULT",
+   "raw_worker_json_status": "RUNNING",
+   "raw_worker_json_stage": "solving",
+   "raw_worker_json_last_write": "2026-12-28T14:14:40+0900",
+   "start_time": "2026-12-28T14:14:39.6781193+09:00",
+   "stop_time": "2026-12-28T15:06:15.6505643+09:00",
+   "wall_s_at_stop": 3095.972,
+   "process_cpu_s_at_stop": 3073.203,
+   "threads_at_stop": 4,
+   "working_set_at_stop": 42139648,
+   "solver_reported_result": null,
+   "proof_emitted": false,
+   "drat_verified": false,
+   "proof_file_exists": false,
+   "drat_log_exists": false,
+   "notes": "Still actively solving at forced stop; Python Timer interrupt/watchdog never ran due GIL held by C solver. No SAT/UNSAT return, no proof extract/verification."
+  },
+  {
+   "label": "idx16_c300_both_proof",
+   "idx": 16,
+   "solver": "cadical300",
+   "cnf": "idx16_both.cnf",
+   "tlim_s": 2600.0,
+   "requested_cpu": 12,
+   "pid": 28584,
+   "status": "EXTERNAL_STOP_AFTER_TLIM_NO_RESULT",
+   "raw_worker_json_status": "RUNNING",
+   "raw_worker_json_stage": "solving",
+   "raw_worker_json_last_write": "2026-12-28T14:14:40+0900",
+   "start_time": "2026-12-28T14:14:39.7073985+09:00",
+   "stop_time": "2026-12-28T15:06:15.6505643+09:00",
+   "wall_s_at_stop": 3095.943,
+   "process_cpu_s_at_stop": 3074.016,
+   "threads_at_stop": 4,
+   "working_set_at_stop": 86310912,
+   "solver_reported_result": null,
+   "proof_emitted": false,
+   "drat_verified": false,
+   "proof_file_exists": false,
+   "drat_log_exists": false,
+   "notes": "Still actively solving at forced stop; Python Timer interrupt/watchdog never ran due GIL held by C solver. No SAT/UNSAT return, no proof extract/verification."
+  },
+  {
+   "label": "idx18_c300_both_proof",
+   "idx": 18,
+   "solver": "cadical300",
+   "cnf": "idx18_both.cnf",
+   "tlim_s": 2600.0,
+   "requested_cpu": 14,
+   "pid": 19868,
+   "status": "EXTERNAL_STOP_AFTER_TLIM_NO_RESULT",
+   "raw_worker_json_status": "RUNNING",
+   "raw_worker_json_stage": "solving",
+   "raw_worker_json_last_write": "2026-12-28T14:14:40+0900",
+   "start_time": "2026-12-28T14:14:39.7261457+09:00",
+   "stop_time": "2026-12-28T15:06:15.6505643+09:00",
+   "wall_s_at_stop": 3095.924,
+   "process_cpu_s_at_stop": 3072.344,
+   "threads_at_stop": 4,
+   "working_set_at_stop": 73089024,
+   "solver_reported_result": null,
+   "proof_emitted": false,
+   "drat_verified": false,
+   "proof_file_exists": false,
+   "drat_log_exists": false,
+   "notes": "Still actively solving at forced stop; Python Timer interrupt/watchdog never ran due GIL held by C solver. No SAT/UNSAT return, no proof extract/verification."
+  }
+ ],
+ "timeout_diagnosis": {
+  "requested_tlim_s": 2600.0,
+  "internal_timer_due_approx": "14:58:00 JST",
+  "hard_watchdog_due_approx": "14:59:15 JST",
+  "observed": "No INTERNAL_TIMER_FIRE, SOLVE_RETURN, WATCHDOG_HARD_STOP or other post-START log line; all four PIDs alive and consuming ~0.98 CPU-s/wall at 15:05:39; externally force-stopped 15:06:18 JST at wall ~3096s and CPU 3057-3074s each.",
+  "cause": "PySAT CaDiCaL solve_limited runs the C solver while holding the Python GIL; Python threading.Timer callbacks (interrupt and hard watchdog) cannot execute until solve returns. Therefore tlim was not enforced and worker JSON stayed RUNNING/solving. This is a worker timeout-control defect; it is not evidence of solver conclusion or hang.",
+  "remediation_for_future": "Enforce wall/CPU deadline externally from a separate process (e.g. launch process with OS timeout, or use a GIL-free/native control) and record EXTERNAL_STOP_AFTER_TLIM; do not rely on in-process Python timers around PySAT solve_limited."
+ },
+ "artifacts": {
+  "raw_worker_snapshots": "runs/*.json and runs/*.log remain exactly as written at 14:14:40 (RUNNING/solving); not edited",
+  "forced_stop": "forced_stop.json",
+  "files": {
+   "build_cnfs.py": {
+    "bytes": 7245,
+    "sha256": "db115c1d8714ac72d70cc3bb1214080b38f221e56b34ada6b366c0dfea576e2d"
+   },
+   "worker.py": {
+    "bytes": 8754,
+    "sha256": "5becb5f89a389d276e238833a36238a055cdd1dea6fbc148da7def19e3e4fc19"
+   },
+   "launch.py": {
+    "bytes": 2019,
+    "sha256": "111dfc4ed55ad8c9fdef36f554f95a79a35ae88d7cc858086998bfa70678222d"
+   },
+   "finalize.py": {
+    "bytes": 9642,
+    "sha256": "4d6d7e88cbb9eefef3a28e2e6e7ca9eb074b52340ebd96d6f00ef15073132606"
+   },
+   "formula_manifest.json": {
+    "bytes": 2107,
+    "sha256": "ebd45eb243abad2d358d2e75cde719927355de501f7c2cd7b49c7ddf427f3b82"
+   },
+   "pids.json": {
+    "bytes": 757,
+    "sha256": "87b8d9fe516e42dab64c37f373bc8a01accce99368008fbad2a0a12df71c7c92"
+   },
+   "forced_stop.json": {
+    "bytes": 2223,
+    "sha256": "9d9457e503deb2ff59bba5e9d7658270ce2bd1a534b0eb589bc9dff1e3fbc63c"
+   },
+   "tools/drat-trim.orig.c": {
+    "bytes": 59546,
+    "sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee"
+   },
+   "tools/drat-trim.c": {
+    "bytes": 59501,
+    "sha256": "ed7612833673e9f1df764c1055b85a74fd1be8271563b3899090b5154adc491a"
+   },
+   "tools/drat-trim.exe": {
+    "bytes": 188687,
+    "sha256": "ce6325f075c7492f5cc7013d1b87ed61d53438d22b90c6edd706989e8d0edb28"
+   },
+   "idx16_allvars.cnf": {
+    "bytes": 367685,
+    "sha256": "80fa4d3163ebf5bc98acbfdb05ab534eb751f9c7751c35564c3ade634838d597"
+   },
+   "idx16_both.cnf": {
+    "bytes": 368884,
+    "sha256": "02a11cf096e66065c4117739572a82c92c12e3ad6d9186529b3bf156d393fe24"
+   },
+   "idx18_allvars.cnf": {
+    "bytes": 367700,
+    "sha256": "9754d6a12b0783b0b636b2ff0d1d4033d4ad455094f591dadcd3e768ef5f25c7"
+   },
+   "idx18_both.cnf": {
+    "bytes": 368898,
+    "sha256": "614b9899d90b80d92402429c785e200ef16a2b1bacc2a00ef204a8cfc2e5e560"
+   },
+   "idx57_allvars.cnf": {
+    "bytes": 364928,
+    "sha256": "1568c82d9021cdccb6f78f0737a461081781a9c320bb9c0bcb554faad4433797"
+   },
+   "idx57_both.cnf": {
+    "bytes": 365078,
+    "sha256": "7d255484e583427f09d7e4ad5cf9eca776631c7b68f2cf9c52cee387b40f7303"
+   }
+  },
+  "scratch_total_bytes_at_finalize": 2815299
+ },
+ "honest_limits": [
+  "No SAT witness and no UNSAT result for idx16 or idx18 whole both formula.",
+  "Conditional totals 14 for idx16/18 remain conditional on solver-reported MapleChrono from round47 and prior exact-block/internal proofs; this round adds no whole-formula DRAT certificate.",
+  "idx57 status unchanged: round47 whole-based DRAT VERIFIED remains the only whole no-new-block certificate.",
+  "Workers ran ~3057-3074 CPU-s and ~3096 wall-s, exceeding requested tlim2600 because Python timer threads were starved; report this overrun honestly.",
+  "No commits or tracked edits were made; all files are new under scratch/noblock-round48."
+ ]
+}
