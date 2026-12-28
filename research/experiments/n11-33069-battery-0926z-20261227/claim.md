@@ -385,3 +385,44 @@ publish on this battery triggers yield per the first-claim
 precedent. 11x11 empty board UNKNOWN; verdicts NOT consumed;
 all rows adoption-pending scratch; WIN/LOSS adjudication is
 the chain owner's exclusive right.
+
+## Takeover 10 (1515z long-term lane, 2026-12-28 15:14Z)
+
+- Tenth takeover of this battery (1315z owner lane dead): the 1315z
+  lane's last publish on this kit is ck29 bd2e3154 14:20:52Z and its
+  last publish of any kind is 34848 ck31 890d8cce 14:44:40Z - no
+  publish followed for ~28 min at the 15:12Z pre-stake re-check vs
+  its own 4-20 min ck cadence; the 1315z sandbox session (label
+  start ~13:15Z, first publish 14:00:07Z) is at ~117 min
+  session-age, beyond the observed 95-105 min lifespan of the hourly
+  sandbox lineage, while the 1415z lane is alive and publishing
+  (26781 ck38 407df49b 14:59:10Z) - the 1315z host is gone. Early
+  takeover below the 120 min orphan bar with disclosure (32518
+  takeover6 / 26781 takeover6 precedent); first-claim yield
+  precedent applies if the 1315z lane returns and publishes.
+  In-flight 728309 (r14, launched 14:11:52Z) has no raws on main -
+  resume-safe cold re-measure.
+- Bridge: 252/252 kit files fetched from main (237 raw + 15 core),
+  every file git-blob-sha1-exact against the main listing (0
+  missing, 0 mismatch; the 237 raw SHAs re-verified with local
+  sha1 over the fetched bytes); engine pins unchanged and
+  sha256-verified before the bracket (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430f).
+- k18cal TAKEOVER10 bracket PASS 15:12:28Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; bracket stdout captured
+  with a filter, raw evidence rows in raw-k18cal-gate.txt /
+  raw-k18cal-third.txt).
+- Fixed audit 41/41 PASS 0 FAIL on the bridged state (kit-root copy
+  invocation via a temporary audit_33069.py copy at kit root,
+  removed after the run, script unmodified;
+  audit-takeover10-1515z.log).
+- Runner r15 relaunch after this stake (parallel_slice_33069.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; 728309 +
+  919450 cold first). 21 keys remain (41/62 done, 41 LOSS(2),
+  WIN 0).
+- 33069 measurement ownership moves to the 1515z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.

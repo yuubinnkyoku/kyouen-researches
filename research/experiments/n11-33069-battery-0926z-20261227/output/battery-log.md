@@ -457,3 +457,16 @@
   41 LOSS(2), WIN 0; fixed audit 41/41 PASS 0 FAIL
   (audit-ck29-1315z.log). Runner r14 continues: 728309 in
   flight, STOP_AT_WIN active.
+- 15:12Z TAKEOVER10 (1515z lane): the 1315z lane is dead (last
+  publish 34848 ck31 890d8cce 14:44:40Z, ~28 min silent at the
+  15:12Z pre-stake re-check vs its own 4-20 min ck cadence; session
+  age ~117 min beyond the 95-105 min hourly-lineage lifespan; the
+  1415z lane is alive and publishing 26781 ck38 at 14:59:10Z; no
+  other lane staked 33069 in the window). Kit rebuilt from main:
+  252/252 files git-blob-sha1-exact (237 raw SHAs re-verified
+  locally), engine pins sha256-verified, fixed audit 41/41 PASS
+  0 FAIL. k18cal TAKEOVER10 bracket PASS 15:12:28Z (gate 2,794,769
+  node-exact, third 3,206,199/1,825,665/66,792 clean). In-flight
+  728309 resume-safe cold. Runner r15 maxpar 2 relaunched 15:12:38Z
+  (728309 + 919450 cold). Published tally stays 41/62, 41 LOSS(2),
+  WIN 0.
