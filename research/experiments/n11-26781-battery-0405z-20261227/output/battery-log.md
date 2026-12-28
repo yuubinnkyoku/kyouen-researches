@@ -747,3 +747,12 @@
   cold-restarted 18:10:05Z, pp1-2 done INDET (res=0 @15M, matching
   the inherited pre-reset state), 30M battery expected;
   STOP_AT_WIN active.
+
+
+## ck44 audit addendum (1700z long-term lane, parallel execution B, r20, 2026-12-28)
+
+- Fixed audit 61/61 PASS 0 FAIL (audit-ck44-1700z.log) -- closes
+  the ck44 "audit DEFERRED" disclosure: the done-key gate/third
+  raws (118 files) were re-bridged post-reset and the full
+  61-key audit re-parse passed. Remaining: 810161 (30M battery
+  b1-b3 done INDET, b4 in flight at publish time).
