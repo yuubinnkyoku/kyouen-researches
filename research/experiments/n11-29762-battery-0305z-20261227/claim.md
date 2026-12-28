@@ -308,3 +308,32 @@ escalation precedent); legal 104=104. Fixed audit 17/17 PASS
 0 FAIL (audit-ck12-2310z.log). 17/62 done, 17 LOSS(2), WIN 0;
 runner r11 continues (496101 30M battery in flight + 887629
 launched 23:49:18Z), STOP_AT_WIN active.
+
+Takeover6 addendum (0345z lane, 2026-12-28, 04:10Z): orphan
+takeover6 - last battery publish ck12 9891998a 23:51:57Z
+(~4h20m silence vs the ~120 min orphan bar; 12741/23766/20117/
+26781 takeover precedents); runner r11 died with the 2150z
+session sandbox; in-flight 496101 (30M battery b-phase, no done
+marker) + 887629 (launched 23:49:18Z, no done marker)
+resume-safe cold, zero measured-evidence loss. Published
+ground truth 17/62 done, 17 LOSS(2), WIN 0. Kit re-bridged
+128/128 git blob SHA-1 exact from main (kit scripts/input/claim
++ 17 done markers + per-key gate/legal/third raws + battery-log
++ raw-k18cal pair + historical audit/k18cal/runner logs);
+engine pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce / keys-29762 beede47c).
+k18cal TAKEOVER6 bracket PASS 04:08:45Z (gate pp1/pp2
+node-exact 2,794,769 result=2, third 3,206,199/ttHits
+1,825,665/ttOv 66,792 clean; wall_s inflated by the co-running
+26781 runner r12 on the same 2-core host - node counts
+unaffected, disclosed). Fixed audit 17/17 PASS 0 FAIL
+(audit-takeover6-0345z.log). Runner r12 next (single instance
+via /proc cmdline check, maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid detached) on 496101 + 887629 cold. 496101 escalation
+note inherited: third INDET at 30M -> A30/B30; further INDET
+-> supp60 candidate (manual addendum). Measurement ownership
+moves to the 0345z sandbox lineage; a foreign publish on this
+kit triggers yield per the first-claim precedent. 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
