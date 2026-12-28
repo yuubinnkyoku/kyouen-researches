@@ -1,0 +1,23 @@
+dscheck.py - Theorem DS verification kernel
+range: s(X)<=10, z<=5, d<=44
+
+V1 theorem values: 30466 cells, failures=0
+
+V2 option singleton: 30466 cells, documented exceptions=45, failures=0
+
+V3 tightness witnesses (z in {0,1,2}, all-ones, d=s+z-3): 22 cells, failures=0
+
+V4 Dtrue census: 556 (X,z) pairs, bound violations=0
+   z=0: max Dtrue=8 at X=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (bound s+z-2)
+   z=1: max Dtrue=9 at X=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (bound s+z-2)
+   z=2: max Dtrue=10 at X=(1, 1, 1, 1, 1, 1, 1, 1, 1, 1) (bound s+z-2)
+   z=3: max Dtrue=8 at X=(2, 2, 2, 1, 1, 1, 1) (bound s+z-2)
+
+V5 iterative-vs-recursive agreement: 2000 samples, failures=0
+
+V6 tamper1 (C-move unnegated): detected at 1/3 probe cells (need >=1)
+V6 tamper3 (bound s+z-3): counterexamples found for z in {0,1,2}: 3/3
+
+V7 proof edge-case table: failures=0
+
+ALL CHECKS: PASS

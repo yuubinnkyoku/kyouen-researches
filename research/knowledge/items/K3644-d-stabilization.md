@@ -1,0 +1,90 @@
+---
+id: K3644
+title: "定理 DS — 残差ゲームの d 方向安定化 (一様最適境界 s+z−2) とオプション集合の単一値化"
+kind: proposition
+status: proved
+topics: [grundy, residual-games]
+aliases: [Theorem DS, d-direction stabilization, stabilization bound s+z-2, singleton option set, transient value 2, z-independent limit]
+relations:
+- type: related
+  target: K3641
+  note: 定理 AO の末尾定数 (k mod 2) とスパイク窓 d ≤ k−3 は DS の特殊ケース。DS は一般 X で末尾値の理由 (自己強化パリティ帰納) を与える
+- type: related
+  target: K3643
+  note: 定理 ST の末尾定数 (m mod 2) と P(z) コーナー (d ≤ z−1) も DS の特殊ケース。両閉形式の対照 (mod-4 周期 vs mod-2 コーナー) は有限スパイク窓の内部構造の差
+- type: related
+  target: K3642
+  note: 系 DS-NO2: d ≥ max(1, s+z−2) では 2 ∉ O が全 z で無条件成立し、{2} 構造の全内容は有限窓 1 ≤ d < s+z−2 に閉じ込められる。NO-ALL2 の未解決部分はこの有限窓のみになった
+- type: related
+  target: K3640
+  note: EV 法則 (偶 R で S が 0 と 1 を両方含まない) と対をなす大域法則: 安定域ではオプション集合が単一値 {1 XOR (s mod 2)} に崩壊する
+artifacts:
+- path: research/experiments/dstab-thm-1640z-20261228/PROOF-DS.md
+  role: proof
+  note: 整礎帰納法による全称証明 (A/B子は s−1 で反転パリティ、C子は 1 XOR で同パリティ反転、境界 d=1 の有限直接表を含む)
+- path: research/experiments/dstab-thm-1640z-20261228/dscheck.py
+  role: verifier
+  note: 検証カーネル V1..V7 (定理値 30,466 セル・オプション単一値化・タイトネス証人・Dtrue センサス・独立反復 DP・tamper・境界表)
+- path: research/experiments/dstab-thm-1640z-20261228/output/output_dscheck.txt
+  role: output
+  note: ALL CHECKS PASS の実行記録
+date: 2026-12-28
+---
+
+## 定理 DS (d 方向安定化・一様タイト境界)
+
+任意の正整数有限多重集合 X (s = s(X))、任意の z ≥ 0、任意の整数
+d ≥ max(1, s+z−2) に対して:
+
+**H(s+d, X, z) = s(X) mod 2.**
+
+しかも (X, z) ≠ ((), 0) ではオプション集合は単一値
+**O(s+d, X, z) = {1 XOR (s mod 2)}** に一致する (例外セルは
+((), 0) の O = ∅ と ((1), 2, d=1) の O = {0,3} の 2 種のみ、
+いずれも値は s mod 2 を満たす)。
+
+### 証明の骨格 (PROOF-DS.md 参照・完全証明)
+
+(s, z) の辞書式順序による整礎帰納:
+
+- **A子** (Y, z): s(Y) = s−1、残差は d 不変 → 帰納法より値 (s−1) mod 2 = 1 XOR (s mod 2)。
+- **B子** (X∖{1}, z+1): s−1、残差 d 不変 → 同様に 1 XOR (s mod 2)。
+- **C子** (X, z−1): 残差 d−1、値 s mod 2 → オプション値 1 XOR (s mod 2)。
+- したがって O = {1 XOR (s mod 2)} (単一値) で mex が s mod 2 になる。
+  境界 d = 1 (s+z ≤ 3) は有限直接表で処理 (唯一の非単一値セル ((1),2,1))。
+
+**自己強化パリティ**が本質: すべての手が「s を 1 減らしてパリティ反転」
+(A/B) または「同じ s で 1 XOR を明示的に付与」(C) のどちらかであり、
+両者ともオプション値を 1 XOR (s mod 2) に揃える。安定化の機構そのものが
+パリティである。
+
+### 系
+
+- **DS-Z (z 独立極限)**: 各固定 (X, z) で d ↦ H(s+d, X, z) は真に定数化し、
+  その値は s mod 2 で z に依存しない。K3641 (all-ones) と K3643 (単一トークン)
+  の末尾定数はこの特殊ケース。
+- **DS-NO2 (値 2 の遷移性)**: d ≥ max(1, s+z−2) では 2 ∉ O が全 z で無条件。
+  {2} 構造 (K3642) の全内容は有限窓 1 ≤ d < s+z−2 に閉じ込められる。
+- **DS-TIGHT (z ≤ 2 で最適)**: 境界 max(1, s+z−2) は z ∈ {0,1,2} で改良不能。
+  all-ones 族 X = (1^k), k ≥ z+2 は d = k+z−3 にスパイクを持ち
+  Dtrue = k+z−2 = s+z−2 を正確に達成する (K3641 による、V3 で 22 証人セル直接検証)。
+  z ≥ 3 での最適一様境界は未解決 (z=3 では all-ones が Dtrue = k−3 で余白 4)。
+
+### 検証 (dscheck.py, ALL CHECKS PASS)
+
+V1 定理値 30,466 セル (s ≤ 10 全 431 多重集合・z ≤ 5・d ≤ 44) 0 不一致 /
+V2 オプション単一値化 (例外 45 セル = 文書化済み 2 種のみ) /
+V3 タイトネス証人 22/22 / V4 Dtrue ≤ max(1, s+z−2) 556 ペア 0 違反
+(z=0..3 で最大 Dtrue = 8/9/10/8) / V5 独立反復 DP 2,000 サンプル一致 /
+V6 tamper 検出 (C 手の 1 XOR 削除と境界 s+z−3 へのシフト) /
+V7 証明の有限境界表 0 不一致。
+
+### 備考
+
+- 全 X・全 z・全 d ≥ 境界 の完全全称命題で、証明は人的記述 (PROOF-DS.md)、
+  機械検証は転写エラーの安全網。
+- 残る開放問題: z ≥ 3 での最適一様境界、一般 X の有限スパイク窓
+  1 ≤ d < s+z−2 の内部構造の記述 (all-ones は mod-4 周期スパイク、
+  単一トークンは P(z) コーナー、一般 X は未記述)。
+- check.py / build.py は PC 到達不可のため未実行 (本日の高速レーン
+  出版物と同一の注意)。
