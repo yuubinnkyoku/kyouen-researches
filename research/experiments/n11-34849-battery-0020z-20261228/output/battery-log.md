@@ -169,3 +169,14 @@
   re-measure of the r2/r3 in-flight key). 20/62 done, 20
   LOSS(2), WIN 0; fixed audit 20/20 PASS 0 FAIL. 426679 +
   852133 in flight (runner r4).
+- 12:48Z TAKEOVER3 (1215z lane): the 0500z lane is dead (last
+  publish ck11 f6c2c31a 06:57:23Z, ~5h50m silent;
+  14th/15th/16th-wave env resets, no 34849 recovery). Kit
+  rebuilt from main: 137/137 files git-blob-sha1-exact, engine
+  pins sha256-verified, fixed audit 20/20 PASS 0 FAIL. k18cal
+  TAKEOVER3 bracket PASS 12:46:59Z (gate 2,794,769 node-exact,
+  third 3,206,199/1,825,665/66,792 clean). In-flight 426679 +
+  852133 resume-safe cold. Runner r4 maxpar 1 relaunched
+  12:47:15Z (426679 cold, legal 101=101 PASS; co-running 34070
+  r10 maxpar 1 on this host). Published tally stays 20/62, 20
+  LOSS(2), WIN 0.

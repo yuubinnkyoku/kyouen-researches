@@ -129,3 +129,37 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER3 stake (1215z lane, 2026-12-28 12:48Z)
+
+- Orphan basis: last 34849 publish ck11 f6c2c31a 06:57:23Z
+  (20/62), ~5h50m silence vs the ~120 min orphan bar at the
+  12:47Z pre-stake re-check. The takeover owner (0500z lane,
+  runner r4) is dead: the 14th/15th/16th-wave env resets
+  (~07:21Z/~08:38Z/~09:21Z, per the 0738z/0930z lane recovery
+  commits) killed the co-running sandboxes with no 34849
+  recovery publish (the same wave basis as the 34070 takeover5
+  stake). In-flight 426679 + 852133 have no done markers on
+  main - resume-safe cold re-measurement.
+- Bridge: 137/137 kit files fetched from main, every file
+  git-blob-sha1-exact against the main listing (0 missing, 0
+  mismatch); engine pins unchanged and sha256-verified before
+  the bracket (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34849 a19fa050 prestage pin).
+  Fixed audit 20/20 PASS 0 FAIL on the bridged state
+  (root-level copy invocation via temporary scripts/input +
+  scripts/output symlinks, removed after the run, script
+  unmodified).
+- k18cal TAKEOVER3 bracket PASS 12:46:59Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean).
+- Runner r4 relaunch after this stake (parallel_slice_34849.sh,
+  maxpar 1 - this host also runs the 34070 runner r10 maxpar 1,
+  2 node processes on 2 cores within the lane guideline;
+  STOP_AT_WIN, budget 100000s, setsid detached; 426679 cold
+  re-measured first, legal probe 101=101 PASS).
+- 34849 measurement ownership moves to the 1215z lane; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
