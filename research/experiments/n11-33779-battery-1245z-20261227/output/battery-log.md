@@ -398,3 +398,12 @@
 - 43/62 done, 43 LOSS(2), WIN 0; fixed audit 43/43 PASS 0 FAIL;
   runner r10 continues (954146 + 903630 in flight), STOP_AT_WIN
   active.
+- 07:28:09Z KEY_DONE 954146 (r10, cold re-measure of the r9-death
+  in-flight key): LOSS(2) @15M standard clean. Gate pp1-pp4
+  node-exact 10,780,684 4/4 result=2 (budget-exact); third A/B
+  pair-identical 12,773,809 / ttHits 6,492,038 / ttOv 8,579,505
+  clean; legal 108=108. Non-dual key. Both r9-death in-flight
+  keys (954146 + 928586) now recovered cold by r10.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r10 continues (903630 + 954143 in flight), STOP_AT_WIN
+  active.
