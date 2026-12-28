@@ -1,0 +1,20 @@
+### core grid s=3..29 odd
+(1)  LB law vs engine:        7280 cells BAD=0
+(2a) claims C1/C2 vs engine:   7735 cells BAD=0
+(2b) formula_A vs engine:      7280 cells BAD=0  [K3721 window extension, R_A>=1]
+(2c) formula-level C1/C2:       BAD=0
+(3)  boundary family vs engin: 1120 cells BAD=0
+(4)  band chain simulation:     7280 cells BAD=0
+(5)  boundary chain simul:      1120 cells BAD=0
+
+### pure holdout s=31,33
+(1)  LB law vs engine:        4960 cells BAD=0
+(2a) claims C1/C2 vs engine:   5185 cells BAD=0
+(2b) formula_A vs engine:      4960 cells BAD=0
+(2c) formula-level C1/C2:       BAD=0
+(3)  boundary family vs engin: 512 cells BAD=0
+(4)  band chain simulation:     4960 cells BAD=0
+(5)  boundary chain simul:      512 cells BAD=0
+
+ALL PASS
+engine pin 447f639d; law-level verification only; universal claims conditional on K3721.
