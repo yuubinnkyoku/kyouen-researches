@@ -89,3 +89,23 @@ claim (0020z): class-34839 battery - u62-band viable_rank 210 =
   on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Closure (0040z, STOP_AT_WIN terminal)
+
+- Terminal 3/62 with 1 WIN child: 962146 WIN(1) @15M two-impl
+  (dual {34796, 34839} priority 85 - new WIN witness for
+  34796, adoption-pending, chain-owner adjudication) +
+  961471 LOSS(2) (dual {34700, 34839} priority 84) + 956654
+  LOSS(2) (dual {34106, 34839} priority 89). 59 keys
+  unmeasured (incl. duals 889596/{29828,34839} priority 161
+  and 501066/{14950,34839} priority 296) - terminal partial
+  sweep, NOT full-LOSS.
+- Runner launch-race disclosed: 956654 launched in the same
+  second as the stop-marker write (566234/536522 precedent),
+  completed in-flight within the runner call.
+- k18cal END PASS 00:39:20Z; build_verdict 3 rows 0
+  mismatches (CSV CRLF 353B); fixed audit 2 PASS + 1
+  known-limit FAIL (WIN row, manually verified two-impl
+  concordant). 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
