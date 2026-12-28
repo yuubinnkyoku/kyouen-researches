@@ -1,0 +1,26 @@
+MANIFEST-sha256 — research/experiments/threes-chain-tightness-20261228/
+2026-12-28 高速レーン (1600z)。定理 T3 — (3^z,2^j,1^k) 族 C 対角線の
+閉形式 (最大トークン 3 の全域) + 補題 BTT (TW beyond-top 全域化) の
+証明キット。
+
+6677315522cabb1372fb6e4e1ee3d518192077085ebe8cbda79a148bcbf69879  PROOF-T3.md
+70666b8c4b348ca7c7d48c225617238303dad291d976701bb9aa89ac33011417  verify_t3.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+a8d5fb12ae126a560b5feb5ab2f3d3cbb6711248ba94bb23399ceed33c926320  output/output_verify_t3.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab-tight-z3-1545z・
+twos-chain-tightness-20261228 キットと同一 pin)。
+
+内容:
+- PROOF-T3.md: 補題 E/h/g (空ゲーム・単一・2個の 1 トークン) +
+  補題 BTT (TW beyond-top 全域化、DST + 補題 Q + 3 小族の直接帰納) +
+  補題 M3 (子構造) + (z,j,k,w) 辞書式帰納による定理 T3 の完全証明
+  (z=1 層・z ≥ 2 層)、系 1 (スパイク位置 d* = s−5)・
+  系 2 (K3654 系 2 の条件除去)、M=4 観測と d* = s−(2M−1) 予想。
+- verify_t3.py: E/h/g 428 セル・BTT 704・T3 閉形式 9,459・
+  z=0 層 770・系 1・TAMPER 4/4 検出。
+- output/output_verify_t3.txt: ALL LEMMAS VERIFIED (TOTAL BAD = 0)。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・WIN/LOSS 判定は
+chain-owner 専権・check.py/build.py 未実行 (PC 到達不可・scheduled task)。

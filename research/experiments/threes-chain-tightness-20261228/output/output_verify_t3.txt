@@ -1,0 +1,12 @@
+Lemma E: H(R,(),z)=0: cells=120 bad=0 
+Lemma h: H(R,(1,),z) law: cells=154 bad=0 
+Lemma g: H(R,(1,1),z) law: cells=154 bad=0 
+Lemma BTT: T(z,k,w)=k mod 2 for w>=z+1 (z<=8,k<=10): cells=704 bad=0 
+T3 closed form (z=1..6, j<=6, k<=12): cells=7059 bad=0 
+T3 wide-k (z<=4, j<=4, 13<=k<=24): cells=2400 bad=0 
+T3 z=0 layer = TW chain/top + BTT (unified claim): cells=770 bad=0 
+Corollary 1: spike uniqueness + d*=s-5 (z>=1): bad=0
+tamper detections: 4/4 detected
+
+TOTAL BAD = 0
+ALL LEMMAS VERIFIED

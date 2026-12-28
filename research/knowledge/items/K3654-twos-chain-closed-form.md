@@ -15,6 +15,9 @@ relations:
 - type: related
   target: K3645
   note: 定理 DT と同様の「単純族の全域閉形式」路線。TW は (2^z, 1^k) の C 対角線セルに限り、一般 X のスパイク窓構造は扱わない
+- type: extended-by
+  target: K3655
+  note: 定理 T3 が最大トークン 3 の全域族 (3^z,2^j,1^k) に一般化 (z=0 層は TW そのまま)。補題 BTT は系 2 の条件 (z ≥ 3, z+k ≥ 3) を除去して全称化
 artifacts:
 - path: research/experiments/twos-chain-tightness-20261228/PROOF-TW.md
   role: proof
@@ -80,6 +83,8 @@ z ≥ 3, k ≥ 1, X = (2^z, 1^k), s = 2z+k に対し
 w ≤ z−1 で 1 ⊕ (k mod 2)、w = z で 2、w ≥ z+1 で k mod 2 (DST)
 のサンドイッチ型。スパイク (値 2) はパラメータが 2 の個数 z に一致する
 ちょうど 1 セル w = z に現れる。
+(追記: w ≥ z+1 の値 k mod 2 の条件 z ≥ 3, z+k ≥ 3 は
+K3655 の補題 BTT で除去され全称化された。)
 
 ### 検証 (verify_tw.py, ALL LEMMAS VERIFIED, TOTAL BAD = 0)
 
