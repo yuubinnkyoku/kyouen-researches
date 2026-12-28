@@ -1,0 +1,12 @@
+[INV: J = z-(R-s)+n move-invariant (4000 random states)] checked=15033 bad=0 -> PASS
+[TL: in-domain anti-diagonal H(R,X,R-1)=1 (s<=16, all R<=s)] checked=12185 bad=0 -> PASS
+[STRIP: z>=R wedge H(s+d,X,s+d-1+k)=sigma (s<=14, d<=7, k<=7)] checked=24843 bad=0 -> PASS
+[BAND: H(s+d,X,s+d-1) = 2-sigma (d=1) / sigma (d>=2), s<=16, d<=8] checked=7312 bad=0 -> PASS
+[AZ: H(s+1,X,s) = 2-(s mod 2), X-independent (s<=18 all comps)] checked=1596 bad=0 -> PASS
+[TAMPER T1: band all-sigma (no AZ exception)] checked=8130 mismatches=159 -> DETECTED
+[TAMPER T2: AZ parity flipped] checked=8130 mismatches=271 -> DETECTED
+[TAMPER T3: TL = sigma instead of 1] checked=2646 mismatches=1610 -> DETECTED
+[TAMPER T4: strip = 1^sigma] checked=6775 mismatches=6775 -> DETECTED
+[TAMPER T5: band d>=2 = 2-sigma] checked=1355 mismatches=795 -> DETECTED
+
+ALL LEMMAS VERIFIED, TOTAL BAD = 0
