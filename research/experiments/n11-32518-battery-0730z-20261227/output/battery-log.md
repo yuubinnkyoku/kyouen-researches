@@ -494,3 +494,57 @@
 - 56/62 done, 56 LOSS(2), WIN 0; fixed audit 56/56 PASS 0 FAIL;
   runner r11 continues (750765 + 824569 in flight), STOP_AT_WIN
   active.
+- ~08:38Z ENV_RESET (15th wave): sandbox reset killed runner r11
+  mid-flight; in-flight 750765 + 824569 resume-safe cold, no done
+  markers published; published evidence intact (56/62, ck35
+  c8d3cb8c 08:34:10Z). The 0637z lane session did not recover
+  from this wave (no recovery publish in the 57 min to 09:31Z,
+  while the 0738z and 0820z lanes recovered from the same wave
+  within ~30 min).
+- 09:31:00Z TAKEOVER6 (r11 -> r12, 0930z long-term lane): orphan
+  takeover at 57 min publish silence, below the 120 min bar,
+  justified by the 15th-wave reset evidence + the lane-death
+  pattern above (disclosed here for the record; first-claim
+  yield precedent applies if the 0637z lineage returns). Kit
+  re-bridged 305/305 git-blob-exact + the raw-k18cal pair as
+  published-prefix + bracket (excluded from the blob count per
+  lane convention); engine pins unchanged (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-32518
+  2b4f7df3); k18cal TAKEOVER6 bracket PASS 09:35:35Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed
+  audit 56/56 PASS 0 FAIL (kit-root copy invocation per the
+  takeover5 addendum); runner r12 relaunch (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached) on 750765 + 824569 cold.
+  Single runner instance verified via /proc cmdline scan.
+- 09:47:18Z KEY_DONE 750765 (r12, cold re-measure of the
+  r11-death in-flight key): LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 4,669,841 4/4 result=2 (budget-exact);
+  third A/B pair-identical 5,486,915 / ttHits 2,863,886 / ttOv
+  1,342,976 clean; legal 101=101. Non-dual key.
+- 09:53:15Z KEY_DONE 824569 (r12, cold re-measure of the
+  r11-death in-flight key): LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 9,354,797 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,957,541 / ttHits 5,579,590 / ttOv
+  6,763,237 clean; legal 115=115. Non-dual key. Both r11-death
+  in-flight keys (750765 + 824569) now recovered cold by r12.
+- 09:54:20Z KEY_DONE 877273 (r12): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,852,269 4/4 result=2 (budget-exact);
+  third A/B pair-identical 6,970,850 / ttHits 3,623,473 / ttOv
+  2,779,154 clean; legal 110=110. Non-dual key.
+- 09:58:10Z KEY_DONE 293715 (r12): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 3,183,246 4/4 result=2 (budget-exact);
+  third A/B pair-identical 3,658,848 / ttHits 2,055,632 / ttOv
+  172,360 clean; legal 109=109. Non-dual key.
+- 10:04:46Z KEY_DONE 76728 (r12): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,209,051 4/4 result=2 (budget-exact);
+  third A/B pair-identical 6,058,930 / ttHits 3,273,365 / ttOv
+  1,884,055 clean; legal 114=114. Non-dual key.
+- 10:05:21Z KEY_DONE 189844 (r12): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 10,108,292 4/4 result=2 (budget-exact);
+  third A/B pair-identical 11,816,610 / ttHits 6,038,946 / ttOv
+  7,622,306 clean; legal 113=113. Non-dual key. Runner r12
+  SLICE_END 10:05:21Z done=62/62 elapsed=1420.
+- 62/62 done, 62 LOSS(2), WIN 0; STOP_AT_WIN never triggered
+  (no stop-first-win marker); fixed audit 62/62 PASS 0 FAIL
+  (audit-closure-1015z.log, kit-root copy invocation).

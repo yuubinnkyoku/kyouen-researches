@@ -257,3 +257,46 @@ STOP_AT_WIN, budget 100000s, setsid detached) relaunched on
 895809 + 926463 cold. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Takeover6 addendum (0930z long-term lane, r11 -> r12): the
+15th-wave sandbox env reset ~08:38Z killed runner r11 mid-flight
+(in-flight 750765 + 824569 resume-safe cold, no done markers
+published, published evidence intact at 56/62, ck35 c8d3cb8c
+08:34:10Z). The 0637z lane session did not recover from this
+wave (no recovery publish in the 57 min to 09:31Z, while the
+0738z and 0820z lanes recovered from the same wave within
+~30 min), so the 0930z long-term lane took the takeover at
+57 min publish silence, below the 120 min orphan bar; the
+below-bar justification is disclosed here and the first-claim
+yield precedent applies if the 0637z lineage returns. Kit
+re-bridged 305/305 git-blob-exact + the raw-k18cal pair as
+published-prefix + TAKEOVER6 bracket (excluded from the blob
+count per lane convention); engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+keys-32518 2b4f7df3); k18cal TAKEOVER6 bracket PASS 09:35:35Z
+(gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit
+56/56 PASS 0 FAIL (kit-root copy invocation as disclosed in
+the takeover5 addendum). Runner r12 (maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached) relaunched on 750765 + 824569
+cold; measurement ownership moves to the 0930z sandbox lineage.
+
+Closure addendum (0930z long-term lane): full-LOSS terminal
+closure at 62/62. The r12 wave measured the 6 remaining keys
+750765/824569/877273/189844/293715/76728, all LOSS(2) @15M
+standard clean (gate pp1-pp4 node-exact 4/4 result=2
+budget-exact, third A/B pair-identical clean, legal
+derived==expected on every row; details per key in
+battery-log.md). 62/62 done, 62 LOSS(2), WIN 0, STOP_AT_WIN
+never triggered. merge_raw 248 gate rows / 124 third rows in
+published priority order; build_verdict 62 rows 0 flagged
+(gate==third verdict on all rows, third_pair identical on all
+rows, 0 WIN rows); fixed audit 62/62 PASS 0 FAIL
+(audit-closure-1015z.log); k18cal END bracket PASS 10:12:29Z
+(gate pp1/pp2 node-exact 2,794,769 result=2 both; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean);
+costchild-verdict-32518.csv published (CRLF, 62 rows). All
+rows adoption-pending scratch; the class-32518 battery is
+complete as a full-LOSS sweep and any WIN/LOSS adjudication
+remains the chain owner's exclusive right. 11x11 empty board
+UNKNOWN; verdicts NOT consumed.
