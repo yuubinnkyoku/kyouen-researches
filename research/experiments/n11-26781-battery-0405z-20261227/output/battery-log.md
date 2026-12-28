@@ -515,3 +515,25 @@
 - 52/62 done, 52 LOSS(2), WIN 0. Runner r14 continues (810161
   30M battery b-phase in flight + 810478 next), STOP_AT_WIN
   active.
+
+## Recovery4 (0738z long-term lane, 2026-12-28)
+
+- 15th-wave env reset (~08:38Z) wiped the work tree with runner
+  r14 mid-flight; in-flight 810161 (30M battery b-phase, b1
+  complete ~08:33Z) + 810478 (15M pp phase) resume-safe cold,
+  zero measured-evidence loss (ck34-ck35 published pre-reset).
+- Kit re-bridged 333/333 git blob SHA-1 exact; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4). MANIFEST-sha256
+  spot-check 13/17 exact; the 4 drift files (claim.md,
+  battery-log.md, raw-k18cal pair) are the known later-bracket
+  updates, all engine/input pins exact.
+- k18cal RECOVERY4 bracket PASS, run twice (08:59:52Z
+  uncaptured + 09:03:00Z captured, k18cal-recovery4-0738z.log);
+  both gate pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean; 15 bracket
+  row-sets in the raw pair, all pin-identical.
+- Fixed audit 52/52 PASS 0 FAIL (audit-recovery4-0738z.log).
+- 52/62 done, 52 LOSS(2), WIN 0; runner r15 relaunching on
+  810161 + 810478 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached).
