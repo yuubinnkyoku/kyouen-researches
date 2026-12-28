@@ -1,0 +1,15 @@
+== X6: GU (K3658) w* sandwich, Sigma'=s-n=6 comps, s in [4,17] ==
+X6 done: 657 cells
+== BMK8: (8,1^k) on c=k-1, k in [1,9], z in {0..6} ==
+BMK8 done: 62 cells
+== CK3: (m,1^k) on c=k-3, m in [5,9], k in [1,10], z in [0..8] ==
+CK3 done: 420 cells (K3678 (5,1^k) anomaly = the m=5 slice)
+== TT7: (7,2,1^j) on c=j, j in [0,5], z in {0..6} ==
+TT7 done: 41 cells
+== E2: (2,2,1^k) k in [1,13] / (3,1^k) k in [1,14] on bound-7, z*=2 ==
+E2 done: 153 cells
+== E2neg: (2,2,1^k)/(3,1^k) on bound-8, k in [1,12]: pure sig ==
+E2neg done: 167 cells
+
+TOTAL BAD = 0
+ALL PASS
