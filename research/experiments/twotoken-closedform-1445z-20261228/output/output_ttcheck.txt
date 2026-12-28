@@ -1,0 +1,11 @@
+== CHECK B (proof kernel) ==
+  main cells: 2436672, distinct features: 4723, mismatches: 0
+  ovs cells: 91184, distinct features: 870, mismatches: 0
+== CHECK C (coverage probe) ==
+  probe cells: 1059701, new feature vectors: 0 (main 0, ovs 0), mismatches: 0
+== CHECK A (engine cross-check, closed form vs raw recursion) ==
+  engine cells: 24050, mismatches: 0
+== CHECK D (tamper) ==
+  tamper detections (ovs kernel): 484 (expect > 0)
+  tamper detections (main kernel): 76 (expect > 0)
+RESULT: ALL PASS
