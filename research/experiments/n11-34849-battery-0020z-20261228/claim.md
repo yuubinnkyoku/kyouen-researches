@@ -273,3 +273,27 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## Takeover 7 (2254z long-term lane, 2026-12-28 22:59Z)
+
+- Seventh takeover of this battery (1905z owner lane dead): the 1905z
+  lane's last publish on this kit is ck25 7fb1743b 20:48:01Z (42/62) and
+  no publish followed for ~2h11m at the 22:57Z pre-stake re-check, past
+  the ~120 min orphan bar (same bar as the takeover5/takeover6 claims).
+  The 1905z lane's last publish overall is the 10897 evidence-protection
+  partial 1182b081 20:59:01Z (~1h58m silent at the re-check); the 22nd
+  env-reset wave (~22:36Z) is the visible owner-death event class. The
+  r8 in-flight keys 912067 + 950612 (no raws on main) are resume-safe
+  cold re-measurement.
+- Claim-first stake: this commit claims ownership before the bridge. The
+  functional bridge (scripts 8 + input 2 + root docs + done/gate/third/
+  legal 42x4 + raw-k18cal 2; history logs not re-fetched, partial bridge
+  disclosed), engine pin verification, k18cal TAKEOVER7 bracket, fixed
+  audit on the bridged state, and runner r9 relaunch (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached; 912067 + 950612 cold
+  first) follow in the resume commit.
+- 34849 measurement ownership moves to the 2254z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
