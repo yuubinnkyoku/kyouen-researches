@@ -232,3 +232,44 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover6 (1905z long-term lane, 2026-12-28 20:35Z)
+
+- Sixth takeover of this battery (1630z owner lane dead): the 1630z
+  lane's last publish on this kit is ck24 b80c2e5af 18:03:34Z (40/62)
+  and no publish followed for ~2h15m at the 20:10Z pre-stake
+  re-check, past the ~120 min orphan bar (same bar as the takeover5
+  claim). The 21st env-reset wave (~20:02Z) is the visible owner-death
+  event class; the r7 in-flight keys 16418 + 706138 (launched
+  18:00:23Z / 18:03:00Z per the ck24 log, no raws on main) are
+  resume-safe cold re-measurement.
+- Bridge: functional 178/178 (docs 6 + scripts 8 + input 2 + done/
+  gate/third/legal 40x4 + raw-k18cal 2), every file fetched from main;
+  static pins byte-exact vs the stake MANIFEST-sha256 (README,
+  input x2, scripts x8 - 11/11 OK; claim.md / battery-log.md /
+  raw-k18cal x2 differ only by post-stake in-place updates, benign,
+  same as prior takeovers). History logs (audit-*.log, k18cal-*.log,
+  runner-*.log, slice-*.log - 84 files) were not re-fetched: they are
+  static published artifacts not read by the audit or the runner;
+  disclosed as a partial bridge.
+- Engine pins sha256-verified before the bracket: jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-34849 a19fa050 prestage pin. Fixed audit 40/40 PASS 0 FAIL on
+  the bridged state (root-level copy invocation, script unmodified;
+  audit-takeover6-2035z.log).
+- k18cal TAKEOVER6 bracket PASS 20:25Z (gate pp1/pp2 node-exact
+  2,794,769 result=2; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean). Bracket note: the bracket was split
+  across two invocations - the k18cal script's gate stage completed
+  and the 120s bash timeout killed the wrapper before third, third
+  rerun standalone with identical pinned args (k18cal-takeover6-
+  2035z.log); wall_s inflated by CPU contention with the 10897
+  runner r2 sharing this host (2+2 node processes on 2 cores,
+  within the ~4-parallel lane guideline).
+- Runner r8 relaunched before this stake (parallel_slice_34849.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached; 16418 +
+  706138 cold re-measured first, 20:26:44Z).
+- 34849 measurement ownership moves to the 1905z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

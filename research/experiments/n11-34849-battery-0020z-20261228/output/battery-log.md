@@ -382,3 +382,18 @@
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right; check.py/build.py not run (PC
   unreachable, scheduled task).
+
+- 20:35Z takeover6 stake (1905z lane): orphan takeover - last
+  publish ck24 b80c2e5af 18:03:34Z (40/62), ~2h15m silence past the
+  120 min bar at the 20:10Z pre-stake re-check; 1630z owner lane
+  dead. Functional bridge 178/178, static pins byte-exact (11/11),
+  fixed audit 40/40 PASS 0 FAIL (audit-takeover6-2035z.log), k18cal
+  TAKEOVER6 PASS (gate 2,794,769 node-exact pp1/pp2, third
+  3,206,199/1,825,665/66,792 clean; bracket split disclosure in
+  claim.md). Runner r8 maxpar 2 STOP_AT_WIN budget 100000s setsid
+  relaunched 20:26:44Z (16418 + 706138 cold first, r7 in-flight
+  resume-safe cold). 34849 ownership -> 1905z lane; foreign publish
+  triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right; check.py/build.py not run (PC
+  unreachable, scheduled task).
