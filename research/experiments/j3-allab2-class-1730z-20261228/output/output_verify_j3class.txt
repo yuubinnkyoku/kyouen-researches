@@ -1,0 +1,17 @@
+verify_j3class.py - Theorem J3C (J=3 slice all-AB-2 classification)
+P1 classification vs engine: cells=6030 hits=208 BAD=0
+P2 GU-predictor vs engine:   BAD=0 (GU child spot-checks: 17416 cells, BAD=0)
+P4 INV + child C-diagonal placement: BAD=0
+P3 family sweep z=1..6 s<=18: cells=344 BAD=0
+P5 z=1 s<=14 d<=12 J=3 hits: 42 (expected 42: 12 stock + 30 (a,a,1^j)) OK
+P5 z=1 s=15..20 J=3 hits: 48 (expected 48: 42 mixed (a,a,1^j) + 6 stock) OK
+P5 z=2 s<=13 d<=11 (zcensus box): J=3 hits=20 (with B move: 16, no-B: 4) BAD=0
+P5 z=3 s<=13 d<=11 (zcensus box): J=3 hits=21 (with B move: 15, no-B: 6) BAD=0
+P5 z=4 s<=13 d<=11 (zcensus box): J=3 hits=12 (with B move: 7, no-B: 5) BAD=0
+P6 T1 (w*+1 tamper): mismatches=116 DETECTED
+P6 T2 (Sigma'=2M+z-2 tamper): mismatches=145 DETECTED
+P6 T3 (a_M>=2 dropped tamper): mismatches=117 DETECTED
+P6 T4 (all-ones any-z tamper): mismatches=35 DETECTED
+
+TOTAL BAD = 0
+ALL CHECKS PASSED

@@ -1,0 +1,32 @@
+MANIFEST-sha256 — research/experiments/j3-allab2-class-1730z-20261228/
+2026-12-28 高速レーン (1700z・第 5 成果)。定理 J3C — J=3 スライス
+(自身の C 対角線上) における全 A/B 子 2 セルの完全分類。
+GM (K3656)・GU (K3658)・INV (K3660) の系として全称証明。
+K3642 訂正2 の継承課題 ((a,a,1^j)@d=j 族の証明) を含む決着。
+
+2039e1a7ad0aab71a309cdf32eeb3265062ab5b2d6818ebba192c9cd47dea2a1  PROOF-J3CLASS.md
+2872f66b1a80fca2275695bb241d7b1c332c9cc689dbee850394e6f23a8bbf42  verify_j3class.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+038d413f7c81dcda9a8aa5a61f2c0e59b1ebff835d4bbfc6bceb6e00c5b8527f  output/output_verify_j3class.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab・twos-chain・threes-chain・
+grand-maxtoken・grand-unified・antiov キットと同一 pin)。
+
+内容:
+- PROOF-J3CLASS.md: Step 1 (INV で J=3 セルの子は各自成の C 対角線上) +
+  Step 2 (GU で値 2 ⟺ スパイク) + Step 3 (族型の十分性:
+  A 子 w* = z・B 子 w* = z+1) + Step 4 (必要性: a_M = 1 は A_M 子が
+  prefix/例外/suffix で 2 を取れず矛盾、純 (M)・空組成も全滅) による
+  完全証明。系: z=0 の J=3 スライスは空 (z=0 証人 7 構成の J=7 集中の
+  説明)、z=1 では (a,a,1^j)@d=j + 純ストック (1^k)@d=k−2 が完全リスト。
+- verify_j3class.py: P1 分類⟺エンジン (J=3 線 z=0..4・s ≤ 16、z=1 は
+  s ≤ 20、6,030 セル 0 不一致)・P2 GU 予測器⟺エンジン (17,416 子セルの
+  GM/GU 独立交叉検証)・P3 族 344 セル (z=1..6・s ≤ 18)・P4 INV・
+  P5 センサス交叉 (z1census 42 件・o2census-ext 48 件一致・zcensus 箱で
+  族過不足なし)・P6 タンパー 4/4 (116/145/117/35 件誤分類検出)。
+- output/output_verify_j3class.txt: ALL CHECKS PASSED (TOTAL BAD = 0)。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・全行 adoption-pending
+scratch・WIN/LOSS 判定は chain-owner 専権・check.py/build.py 未実行
+(PC 到達不可・scheduled task)。

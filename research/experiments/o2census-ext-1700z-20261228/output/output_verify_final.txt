@@ -1,0 +1,11 @@
+verify_final.py - Theorem TT + census extension kit checks
+V1 a=2 TW spike cells (A=(2,1,1^j)@z=1 w=1, B=(2,2,1^{j-1})@z=2 w=2), j=1..20: 40 cells, bad=0
+V2 a=3 T3 spike cells (A=(3,2,1^j)@z=1 w=1, B=(3,3,1^{j-1})@z=2 w=2), j=1..20: 40 cells, bad=0
+V3 parameter identification: A-child (w=1, d=s-(2a-1)), B-child (w=2, d=s-(2a-1)) for a=2,3, j=1..20: PASS
+V4 (a,a,1^j)@d=j z=1 all-AB-2 sweep a=2..14 j=1..14 (raw): 182 cells, bad=0
+V5 (5,1^k)@d=k-5 k=6..30 (raw): 25 cells, bad so far=0
+V5 (4,2,1^k)@d=k-4 k=5..30 (raw): 26 cells, bad so far=0
+V5 (3,3,1^k)@d=k-4 k=5..30 (raw): 26 cells, bad so far=0
+V6 7 published z=0 witnesses (raw, all-AB-2 + cell=0): bad=0
+V7 tamper ((a,a,1^j)@d=j+1, a=2..5, j=1..5): 20/20 non-all-AB-2 (detector power PROVEN)
+verify_final verdict: PASS (0.1s, total bad=0)

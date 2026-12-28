@@ -1,0 +1,18 @@
+z0ext2.py census s in [33, 33], d in [1, 29] (packed id engine, DS-shortcut, open-addressing memo)
+F0 packed-DS vs pinned raw: 19584 cells (s<=12, z<=3, d<=18), mismatches: 0
+F0R packed-RAW vs pinned raw: 19584 cells, mismatches: 0
+F0T tamper ((s+1) mod 2 shortcut) mismatches on the same box: 16105 (detection power PROVEN)
+F4 published witness s=23 X=(7, 3, 3, 3, 3, 2, 1, 1) d=1: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F4 published witness s=23 X=(4, 4, 4, 4, 4, 1, 1, 1) d=1: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F4 published witness s=24 X=(4, 4, 4, 4, 4, 1, 1, 1, 1) d=2: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F4 published witness s=27 X=(8, 3, 3, 3, 3, 3, 3, 1) d=1: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F4 published witness s=31 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1) d=3: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F4 published witness s=32 X=(8, 4, 4, 4, 4, 3, 1, 1, 1, 1, 1) d=4: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F4 published witness s=32 X=(8, 4, 4, 4, 4, 2, 2, 1, 1, 1, 1) d=4: packed-DS all-AB-2=True packed-RAW cell=0 -> OK
+F0 PASS / F0R PASS / F0T PASS / F4 PASS
+  s=33 done 50.1s (memo 7934519 / 16777216 slots, registry 53962)
+F1 mixed-X census chunk s in [33,33] d in [1,29]: 294118 cells, hits: 0
+M2 pure-stock window (1^k, d in [1,k-3]) s in [33,33]: 30 cells, hits: 0 (AO predicts 0)
+M3 boundary overshoot (d in {s-3, s-2}) s in [33,33]: 20284 cells, hits: 0 (DS-WIN/DS-NO2 predict 0)
+F2 packed-RAW re-verification: 0/0 hits confirmed (cell value must be 0)
+z0ext2 [33,33]x[1,29] verdict: PASS (50.7s, memo 8040084, registry 53963)

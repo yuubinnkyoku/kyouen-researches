@@ -1,0 +1,39 @@
+MANIFEST-sha256 — research/experiments/o2census-ext-1700z-20261228/
+2026-12-28 高速レーン (1700z・実働 15:46–16:20Z)。{2} 不在則 (K3642) の
+センサス延長キット: z=0 all-AB-2 センサス s=35..40 (0 件・7 証人の
+s ≤ 40 孤立確定)、z=0 証人族プローブ A1..A8、z=1 センサス s=15..20
+(89 件・J スライス整理)、(a,a,1^j) 族のスパイク特定 (→ K3667 定理 J3C)。
+
+1100bb062bfb56afc84e6641488496f0a6b596fe5e00bdf3bb669c7ecb36651b  ANALYSIS.md
+313d80c0d10026032bb55e60553834d8a4f0033a42996156a1ab0ccb359eafff  z0ext2.py
+db43686244b63d5585b6c388de23b3cadd034228c5aa13a788a880d30b5b78d7  probe.py
+022c2dfb9176e1e71fc3d4c943fd30d9b7cc99f1cd04754cae22cea7f46d0807  verify_final.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+5a0a12509056e3baa2c093e4df9a4f47b39e0aa308d779d8fcccf0e3e525d589  output/output_z0ext_s35_s40.txt
+f04bb55336e527961ed9c32ade9657cf522f3a7aae1a131641781c54b53a1876  output/output_z0ext_s33_repro.txt
+9ce825588a9c64cb71ac83d89474a724264833e84c958b7193fb2f483a1510d6  output/output_probe.txt
+785e6b212f5e38c41c36af24610eaa7da21466b50a18c9b54defc11f482dd369  output/output_verify_final.txt
+
+engine.py は git-blob 447f639ded0c0a9e3857518bf643b5657862094d
+(trailing newline なし・1042 bytes・dstab・twos-chain・threes-chain・
+grand-maxtoken・grand-unified・antiov キットと同一 pin)。
+
+内容:
+- z0ext2.py: packed id engine + open-addressing int32 memo
+  (134,217,728 スロット) + DS ショートカットによる z=0 行センサス。
+  s=32/33 で公刊結果を完全再現 (s=32: 2 ヒット・memo 6,139,309 =
+  公刊 6,144,202 − R=0 非memo化分)。F0/F0R/F0T/F4・M2/M3 PASS。
+  usage: python3 z0ext2.py SLO SHI DLO DHI [SLOTS] (s ≥ 38 は
+  134217728 スロット指定推奨)。
+- probe.py: Part A (z=0 証人族プローブ A1..A8)、Part B (z=1 センサス
+  s=15..20 フル窓 33,460 セル・境界 4,400 セル・純ストック 93 セル)、
+  Part C (z=1 族プローブ C1..C3)。packed-RAW 89/89 再検証。
+- verify_final.py: V1/V2 (a=2,3 スパイク 40 セルずつ)・V3 (パラメータ特定)・
+  V4 ((a,a,1^j) sweep a=2..14×j=1..14 raw 182 セル)・V5 (extras k=30)・
+  V6 (7 証人)・V7 (タンパー 20/20)。
+- output/: s=35..40 各 run の実行記録 (計 5,070,610 セル 0 件)・
+  s=33 再現 run・probe・verify_final の出力。
+
+注意: 11×11 空盤 UNKNOWN 不変・verdicts 不消費・全行 adoption-pending
+scratch・WIN/LOSS 判定は chain-owner 専権・check.py/build.py 未実行
+(PC 到達不可・scheduled task)。
