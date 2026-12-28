@@ -187,3 +187,10 @@
   concordant; legal 101=101 PASS; cold re-measure of the 0500z
   r4 in-flight key). 21 LOSS(2), WIN 0; fixed audit 21/21 PASS
   0 FAIL (audit-ck12-1258z.log). 852133 in flight (runner r4).
+- 13:06Z ck13 (r4, 1215z lane): keys 22/62 - +852133
+  LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  4,432,252 4/4 result=2, third A/B pair-identical 5,156,150 /
+  ttHits 2,805,132 clean result=2 - gate/third verdict
+  concordant; legal 112=112 PASS; cold re-measure of the 0500z
+  r4 in-flight key). 22 LOSS(2), WIN 0; fixed audit 22/22 PASS
+  0 FAIL (audit-ck13-1305z.log). 949645 in flight (runner r4).
