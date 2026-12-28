@@ -56,3 +56,14 @@
   pair-identical 7,755,740 / ttHits 4,039,246 clean result=2;
   legal 110=110 PASS). 7/62 done, 7 LOSS(2), WIN 0; 564776 +
   494896 in flight (runner r1); fixed audit 7/7 PASS 0 FAIL.
+- 01:19Z ENV RESET (sandbox recreation): local work tree lost; runner r1
+  (pid 15680) and its two in-flight workers (564776 launched 01:10:14Z,
+  494896 launched 01:10:58Z) died mid-measurement. No done-key data lost
+  (7/62 all published through ck3 09028083). Recovery: re-bridge 56/56
+  git-blob-exact from main, engine pins sha256-verified (jsreplay
+  845856175d..., third_impl 08ea958ff59c..., k18.csv ece228430fce...),
+  scripts/input + scripts/output symlinks restored, k18cal RECOVERY
+  bracket PASS 01:23:05Z (gate pp1/pp2 node-exact 2,794,769 result=2
+  both passes; third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean), fixed audit 7/7 PASS 0 FAIL. 564776 + 494896 requeued cold;
+  runner r2 relaunch after the recovery commit. 11x11 UNKNOWN.
