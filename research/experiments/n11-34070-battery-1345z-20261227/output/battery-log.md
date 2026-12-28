@@ -501,3 +501,15 @@
   11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 22:46Z ck17 (2050z lane, r14): 956122 measure_one complete,
+  INDET-at-30M shape as expected (947460 precedent): legal 95=95,
+  gate pp1-pp4 @15M INDET, b1-b4 @30M INDET budget-exact, third
+  A/B @30M INDET runlimit:cap 30,000,001 pair-identical, A30/B30
+  @30M INDET pair-identical; done marker capres=30000000 res15=0
+  22:43:04Z. -> 27/62 done, 26 LOSS(2) + 1 INDET-at-30M, WIN 0;
+  fixed audit 27/27 PASS 0 FAIL (audit-ck17-2050z.log). supp60
+  escalation launched 22:44:13Z (supp60-956122-resume.sh: c1-c4
+  @60M gate + A60/B60 @60M third, evidence-protection partial
+  publish per pass; supp60-956122-2050z.log). 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
