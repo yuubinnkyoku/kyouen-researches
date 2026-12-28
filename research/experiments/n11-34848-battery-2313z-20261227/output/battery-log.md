@@ -106,3 +106,10 @@
   re-measure of the r2/r3 in-flight key). 9/62 done, 9 LOSS(2),
   WIN 0; fixed audit 9/9 PASS 0 FAIL. 951576 + 938947 in
   flight (runner r4).
+- 06:52:18Z 951576 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 6,085,298 4/4 result=2, third A/B
+  pair-identical 7,211,589 / ttHits 3,761,384 clean result=2 -
+  gate/third verdict concordant; legal 114=114 PASS; cold
+  re-measure of the r2/r3 in-flight key). 10/62 done, 10
+  LOSS(2), WIN 0; fixed audit 10/10 PASS 0 FAIL. 938947 +
+  916139 in flight (runner r4).
