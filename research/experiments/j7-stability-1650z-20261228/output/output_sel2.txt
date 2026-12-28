@@ -1,0 +1,114 @@
+cores s<=24: 1574
+V1 stability: bad=0
+candidates done
+MIX theorem: checked=624 (child z* >= cmin+2) violations=0
+all-children-equal cores (numeric): 421, of which two-candidate: 122
+two-candidate numeric cores: 122
+CHILDSTAB-FAIL (3, 2) child (3,) at k0=4
+CHILDSTAB-FAIL (4, 2) child (4,) at k0=4
+CHILDSTAB-FAIL (2, 2, 2) child (2, 2) at k0=3
+CHILDSTAB-FAIL (5, 2) child (5,) at k0=3
+CHILDSTAB-FAIL (5, 2) child (4, 2) at k0=3
+CHILDSTAB-FAIL (4, 3) child (4, 2) at k0=3
+CHILDSTAB-FAIL (4, 3) child (3, 3) at k0=3
+CHILDSTAB-FAIL (3, 2, 2) child (3, 2) at k0=3
+CHILDSTAB-FAIL (2, 2, 2, 2) child (2, 2, 2) at k0=2
+CHILDSTAB-FAIL (6, 2, 2) child (6, 2) at k0=3
+CHILDSTAB-FAIL (7, 2, 2) child (7, 2) at k0=3
+CHILDSTAB-FAIL (6, 2, 2, 2) child (6, 2, 2) at k0=2
+CHILDSTAB-FAIL (6, 3, 2, 2) child (6, 3, 2) at k0=1
+CHILDSTAB-FAIL (6, 3, 2, 2) child (6, 2, 2, 2) at k0=1
+CHILDSTAB-FAIL (6, 3, 2, 2) child (5, 3, 2, 2) at k0=1
+CHILDSTAB-FAIL (6, 4, 2, 2) child (6, 4, 2) at k0=1
+CHILDSTAB-FAIL (4, 4, 4, 2) child (4, 4, 4) at k0=2
+CHILDSTAB-FAIL (4, 4, 4, 2) child (4, 4, 3, 2) at k0=2
+CHILDSTAB-FAIL (7, 2, 2, 2, 2) child (7, 2, 2, 2) at k0=1
+CHILDSTAB-FAIL (6, 5, 2, 2) child (6, 5, 2) at k0=1
+CHILDSTAB-FAIL (5, 4, 4, 2) child (5, 4, 4) at k0=1
+CHILDSTAB-FAIL (5, 4, 4, 2) child (5, 4, 3, 2) at k0=1
+CHILDSTAB-FAIL (5, 4, 4, 2) child (4, 4, 4, 2) at k0=1
+CHILDSTAB-FAIL (7, 3, 3, 3) child (6, 3, 3, 3) at k0=2
+CHILDSTAB-FAIL (6, 6, 2, 2) child (6, 6, 2) at k0=1
+CHILDSTAB-FAIL (5, 5, 4, 2) child (5, 5, 4) at k0=1
+CHILDSTAB-FAIL (5, 5, 4, 2) child (5, 5, 3, 2) at k0=1
+CHILDSTAB-FAIL (7, 4, 3, 3) child (7, 4, 3, 2) at k0=1
+CHILDSTAB-FAIL (7, 4, 3, 3) child (7, 3, 3, 3) at k0=1
+CHILDSTAB-FAIL (7, 4, 3, 3) child (6, 4, 3, 3) at k0=1
+CHILDSTAB-FAIL (7, 3, 3, 2, 2) child (7, 3, 3, 2) at k0=1
+CHILDSTAB-FAIL (6, 4, 4, 3) child (6, 4, 4, 2) at k0=1
+CHILDSTAB-FAIL (6, 4, 4, 3) child (6, 4, 3, 3) at k0=1
+CHILDSTAB-FAIL (6, 4, 4, 3) child (5, 4, 4, 3) at k0=1
+CHILDSTAB-FAIL (5, 5, 5, 2) child (5, 5, 5) at k0=1
+CHILDSTAB-FAIL (7, 7, 2, 2) child (7, 7, 2) at k0=1
+CHILDSTAB-FAIL (7, 5, 3, 3) child (6, 5, 3, 3) at k0=1
+CHILDSTAB-FAIL (6, 5, 4, 3) child (6, 5, 3, 3) at k0=1
+CHILDSTAB-FAIL (6, 5, 4, 3) child (5, 5, 4, 3) at k0=1
+CHILDSTAB-FAIL (6, 4, 4, 4) child (5, 4, 4, 4) at k0=1
+CHILDSTAB-FAIL (6, 4, 4, 2, 2) child (6, 4, 4, 2) at k0=1
+CHILDSTAB-FAIL (7, 6, 3, 3) child (6, 6, 3, 3) at k0=1
+CHILDSTAB-FAIL (7, 4, 4, 2, 2) child (7, 4, 4, 2) at k0=1
+CHILDSTAB-FAIL (6, 6, 5, 2) child (6, 6, 5) at k0=1
+CHILDSTAB-FAIL (6, 6, 4, 3) child (6, 6, 3, 3) at k0=1
+CHILDSTAB-FAIL (6, 5, 5, 3) child (5, 5, 5, 3) at k0=1
+CHILDSTAB-FAIL (6, 5, 4, 4) child (5, 5, 4, 4) at k0=1
+CHILDSTAB-FAIL (8, 8, 2, 2) child (8, 8, 2) at k0=1
+CHILDSTAB-FAIL (6, 6, 6, 2) child (6, 6, 6) at k0=1
+CHILDSTAB-FAIL (6, 5, 5, 4) child (5, 5, 5, 4) at k0=1
+CHILDSTAB-FAIL (6, 4, 4, 2, 2, 2) child (6, 4, 4, 2, 2) at k0=0
+CHILDSTAB-FAIL (6, 4, 4, 2, 2, 2) child (6, 4, 3, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (6, 4, 4, 2, 2, 2) child (5, 4, 4, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 7, 5, 2) child (7, 7, 5) at k0=1
+CHILDSTAB-FAIL (6, 5, 5, 5) child (5, 5, 5, 5) at k0=1
+CHILDSTAB-FAIL (6, 5, 4, 2, 2, 2) child (6, 5, 4, 2, 2) at k0=0
+CHILDSTAB-FAIL (6, 5, 4, 2, 2, 2) child (6, 5, 3, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (6, 5, 4, 2, 2, 2) child (5, 5, 4, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (9, 9, 2, 2) child (9, 9, 2) at k0=1
+CHILDSTAB-FAIL (7, 7, 6, 2) child (7, 7, 6) at k0=1
+CHILDSTAB-FAIL (7, 4, 4, 3, 2, 2) child (7, 4, 4, 3, 2) at k0=0
+CHILDSTAB-FAIL (7, 4, 4, 3, 2, 2) child (7, 4, 3, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 4, 4, 3, 2, 2) child (6, 4, 4, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (6, 6, 4, 2, 2, 2) child (6, 6, 3, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (6, 5, 5, 2, 2, 2) child (5, 5, 5, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (8, 8, 5, 2) child (8, 8, 5) at k0=1
+CHILDSTAB-FAIL (7, 7, 7, 2) child (7, 7, 7) at k0=1
+CHILDSTAB-FAIL (7, 5, 4, 3, 2, 2) child (7, 5, 4, 3, 2) at k0=0
+CHILDSTAB-FAIL (7, 5, 4, 3, 2, 2) child (7, 5, 3, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 5, 4, 3, 2, 2) child (6, 5, 4, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 4, 4, 4, 2, 2) child (7, 4, 4, 4, 2) at k0=0
+CHILDSTAB-FAIL (7, 4, 4, 4, 2, 2) child (6, 4, 4, 4, 2, 2) at k0=0
+CHILDSTAB-FAIL (10, 10, 2, 2) child (10, 10, 2) at k0=1
+CHILDSTAB-FAIL (8, 8, 6, 2) child (8, 8, 6) at k0=1
+CHILDSTAB-FAIL (7, 7, 4, 2, 2, 2) child (7, 7, 3, 2, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 6, 4, 3, 2, 2) child (7, 6, 3, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 6, 4, 3, 2, 2) child (6, 6, 4, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 5, 5, 3, 2, 2) child (6, 5, 5, 3, 2, 2) at k0=0
+CHILDSTAB-FAIL (7, 5, 4, 4, 2, 2) child (6, 5, 4, 4, 2, 2) at k0=0
+
+SEL single-cell law: ok=109 fail=0 k0=0 cores=13
+None-children among two-candidate cores: 0
+child stability at k0 failures: 79
+k0 histogram: {0: 13, 1: 55, 2: 16, 3: 23, 4: 10, 5: 5}
+walk shape: pick+1 clean=79 messy=6; pick-1 clean=1 messy=23
+pick+1: 98 (families: 98, non-family: 0)
+pick-1: 24 (families: 0)
+k0=0 cores: 13 all families: True
+WALKLAW-FAIL (5, 5, 5) k0=2 walk=[[6], [6], [4], [4]] cmin=3
+WALKLAW-FAIL (4, 4, 4, 4) k0=4 walk=[[6], [4], [4], [4], [2], [2]] cmin=1
+WALKLAW-FAIL (6, 6, 5) k0=2 walk=[[6], [6], [4], [4]] cmin=3
+WALKLAW-FAIL (5, 4, 4, 4) k0=4 walk=[[7], [5], [5], [5], [3], [3]] cmin=2
+WALKLAW-FAIL (6, 6, 6) k0=2 walk=[[7], [7], [5], [5]] cmin=4
+WALKLAW-FAIL (5, 5, 4, 4) k0=4 walk=[[8], [6], [6], [6], [4], [4]] cmin=3
+WALKLAW-FAIL (7, 7, 5) k0=2 walk=[[6], [6], [4], [4]] cmin=3
+WALKLAW-FAIL (5, 5, 5, 4) k0=4 walk=[[9], [7], [7], [7], [5], [5]] cmin=4
+WALKLAW-FAIL (7, 7, 6) k0=2 walk=[[7], [7], [5], [5]] cmin=4
+WALKLAW-FAIL (5, 5, 5, 5) k0=4 walk=[[10], [8], [8], [8], [6], [6]] cmin=5
+WALKLAW-FAIL (8, 8, 5) k0=2 walk=[[6], [6], [4], [4]] cmin=3
+WALKLAW-FAIL (7, 7, 7) k0=2 walk=[[8], [8], [6], [6]] cmin=5
+WALKLAW-FAIL (8, 8, 6) k0=2 walk=[[7], [7], [5], [5]] cmin=4
+WALKLAW-FAIL (9, 9, 5) k0=2 walk=[[6], [6], [4], [4]] cmin=3
+WALKLAW-FAIL (8, 8, 7) k0=2 walk=[[8], [8], [6], [6]] cmin=5
+WALKLAW-FAIL (9, 9, 6) k0=2 walk=[[7], [7], [5], [5]] cmin=4
+WALKLAW-FAIL (8, 8, 8) k0=2 walk=[[9], [9], [7], [7]] cmin=6
+walk law q(k)=q(0)-2*ceil(k/2) & lock at c+1: checked=79 bad=17
+
+DONE
