@@ -291,3 +291,14 @@
   legal 108=108 PASS. Cold first measurement.) 34 LOSS(2), WIN 0; fixed
   audit 34/34 PASS 0 FAIL (audit-ck20-1731z.log). Next pair in
   flight (runner r6).
+
+- ~17:35Z ENV RESET (sandbox recreation): local work tree lost; runner
+  r6 (pid 4636) and its two in-flight workers (959669 launched
+  17:28:13Z, 961983 launched 17:30:22Z) died mid-measurement. No
+  done-key data lost (34/62 all published through ck20 af0a13b7,
+  fixed audit 34/34 PASS 0 FAIL). In-flight 959669 + 961983 have no
+  raws on main - resume-safe cold re-measurement. Recovery: kit
+  re-bridge from main, k18cal RECOVERY bracket, fixed audit, runner
+  r7 relaunch after the recovery commit (959669 + 961983 cold
+  first). Published tally stays 34/62, 34 LOSS(2), WIN 0. 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch.
