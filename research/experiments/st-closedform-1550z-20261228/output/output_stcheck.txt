@@ -1,0 +1,7 @@
+CHECK A (closed vs DP): 31460 cells, 0 mismatches; R-independence bad=0
+CHECK A2 (random, m<=100, d in [1-m,160], z<=40): 0 mismatches
+CHECK B (recurrence identity, proof kernel): 48300 cells, 0 mismatches; 68 distinct features seen
+CHECK C (feature coverage): 0 probe features missing from verified range
+CHECK D (tamper detection): OK (perturbation detected)
+
+ALL CHECKS PASS: the single-token family is closed-form (Theorem ST), proof kernel verified on a complete feature cover.
