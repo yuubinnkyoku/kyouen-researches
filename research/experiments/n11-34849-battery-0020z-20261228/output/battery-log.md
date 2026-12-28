@@ -136,3 +136,9 @@
   protocol completed). 15/62 done, 15 LOSS(2), WIN 0; fixed
   audit 15/15 PASS 0 FAIL. 962310 + 961484 in flight (runner
   r4).
+- 06:27:36Z 961484 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,116,697 4/4 result=2, third A/B
+  pair-identical 4,817,886 / ttHits 2,643,469 clean result=2 -
+  gate/third verdict concordant; legal 104=104 PASS; cold first
+  measurement). 16/62 done, 16 LOSS(2), WIN 0; fixed audit
+  16/16 PASS 0 FAIL. 962310 + 961692 in flight (runner r4).
