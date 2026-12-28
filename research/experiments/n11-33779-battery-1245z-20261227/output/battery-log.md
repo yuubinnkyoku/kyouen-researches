@@ -407,3 +407,55 @@
 - 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
   runner r10 continues (903630 + 954143 in flight), STOP_AT_WIN
   active.
+- ~07:37Z ENV_RESET (14th wave): sandbox reset killed runner r10
+  mid-flight; in-flight 903630 (gate pp4 partial) + 954143
+  (gate pp1 partial) resume-safe cold, no done markers
+  published; published evidence intact (44/62).
+- 08:16:12Z RECOVERY (r10 -> r11, 0637z lane): kit re-bridged
+  244/244 git-blob-exact; engine pins unchanged; k18cal
+  RECOVERY6 bracket PASS (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOv 66,792 clean); fixed audit 44/44 PASS 0 FAIL; runner r11
+  relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on
+  903630 + 954143 cold.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r11 continues (903630 + 954143 in flight), STOP_AT_WIN
+  active.
+- ~08:19Z ENV_RESET (15th wave): sandbox reset killed runner r11
+  mid-flight ~3 min after its 08:16:27Z relaunch; in-flight
+  903630 + 954143 resume-safe cold, no done markers published;
+  published evidence intact (44/62).
+- 08:51:33Z RECOVERY (r11 -> r12, 0820z lane): kit re-bridged
+  244/244 git-blob-exact; engine pins unchanged; k18cal
+  RECOVERY7 bracket PASS (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes, wall_s 14-15 solo-host; third 3,206,199
+  / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit 44/44
+  PASS 0 FAIL; runner r12 relaunch (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid) on 903630 + 954143 cold.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r12 continues (903630 + 954143 in flight), STOP_AT_WIN
+  active.
+- 09:01:46Z KEY_DONE 903630 (r12, cold re-measure of the
+  r11-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,414,555 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,124,119 / ttHits 5,096,584 / ttOv
+  5,929,815 clean; legal 102=102. Non-dual key.
+- 09:02:25Z KEY_DONE 954143 (r12, cold re-measure of the
+  r11-death in-flight key): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 8,920,542 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,604,670 / ttHits 5,517,178 / ttOv
+  6,410,366 clean; legal 113=113. Non-dual key.
+- 46/62 done, 46 LOSS(2), WIN 0; fixed audit 46/46 PASS 0 FAIL;
+  runner r12 continues (954142 + 954141 in flight), STOP_AT_WIN
+  active.
+- 09:13:11Z KEY_DONE 954142 (r12): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,744,354 4/4 result=2 (budget-exact);
+  third A/B pair-identical 11,618,219 / ttHits 5,969,470 / ttOv
+  7,423,915 clean; legal 112=112. Non-dual key.
+- 09:13:11Z KEY_DONE 954141 (r12): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,349,889 4/4 result=2 (budget-exact);
+  third A/B pair-identical 10,991,184 / ttHits 5,687,927 / ttOv
+  6,796,880 clean; legal 104=104. Non-dual key.
+- 48/62 done, 48 LOSS(2), WIN 0; fixed audit 48/48 PASS 0 FAIL;
+  runner r12 continues (954139 + 954144 in flight), STOP_AT_WIN
+  active.

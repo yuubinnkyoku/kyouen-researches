@@ -460,3 +460,37 @@
 - 49/62 done, 49 LOSS(2), WIN 0; fixed audit 49/49 PASS 0 FAIL;
   runner r11 continues (895809 + 926463 in flight), STOP_AT_WIN
   active.
+- 08:04:13Z KEY_DONE 926463 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,517,341 4/4 result=2 (budget-exact);
+  third A/B pair-identical 9,054,275 / ttHits 4,654,233 / ttOv
+  4,859,994 clean; legal 113=113. Non-dual key.
+- 08:06:32Z KEY_DONE 895809 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,643,076 4/4 result=2 (budget-exact);
+  third A/B pair-identical 11,491,541 / ttHits 5,898,297 / ttOv
+  7,297,237 clean; legal 108=108. Non-dual key.
+- 08:10:50Z KEY_DONE 937720 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,886,192 4/4 result=2 (budget-exact);
+  third A/B pair-identical 6,919,865 / ttHits 3,616,072 / ttOv
+  2,728,198 clean; legal 98=98. Non-dual key.
+- 08:13:17Z KEY_DONE 937671 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,909,705 4/4 result=2 (budget-exact);
+  third A/B pair-identical 6,971,954 / ttHits 3,651,145 / ttOv
+  2,780,443 clean; legal 115=115. Non-dual key.
+- 08:16:21Z KEY_DONE 116777 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 4,153,991 4/4 result=2 (budget-exact);
+  third A/B pair-identical 4,811,052 / ttHits 2,622,425 / ttOv
+  784,434 clean; legal 110=110. Non-dual key.
+- 54/62 done, 54 LOSS(2), WIN 0; fixed audit 54/54 PASS 0 FAIL;
+  runner r11 continues (524926 + 651817 in flight), STOP_AT_WIN
+  active.
+- 08:28:14Z KEY_DONE 651817 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 5,169,481 4/4 result=2 (budget-exact);
+  third A/B pair-identical 6,003,374 / ttHits 3,261,131 / ttOv
+  1,829,786 clean; legal 108=108. Non-dual key.
+- 08:29:10Z KEY_DONE 524926 (r11): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,523,260 4/4 result=2 (budget-exact);
+  third A/B pair-identical 8,871,753 / ttHits 4,572,683 / ttOv
+  4,677,482 clean; legal 108=108. Non-dual key.
+- 56/62 done, 56 LOSS(2), WIN 0; fixed audit 56/56 PASS 0 FAIL;
+  runner r11 continues (750765 + 824569 in flight), STOP_AT_WIN
+  active.

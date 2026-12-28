@@ -261,3 +261,47 @@ protocol (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
 detached) on 810161 + 270488 cold. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover4 addendum (0738z long-term lane, 2026-12-28): orphan
+takeover - last publish ck33 c184e7af 05:20:52Z (50/62), ~2h40m
+silence vs the 120 min orphan bar (r13, launched 05:05:05Z,
+killed by the 13th-wave env reset ~06:05Z; no recovery publish
+from the 0345z lineage since). Bridge 318/318 git-blob-exact
+from main (kit docs/scripts/input + 50 done markers + per-key
+gate/legal/third/slice raws + battery-log + raw-k18cal pair +
+historical audit/k18cal/runner logs); engine pins unchanged
+(jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+ece228430fce / keys-26781 62aad7b4). k18cal TAKEOVER4 bracket
+PASS 07:59:30Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean). Fixed
+audit 50/50 PASS 0 FAIL (audit-takeover4-0738z.log). Lost
+in-flight only, resume-safe cold: 810161 (30M battery b-phase,
+no done marker) + 614211 (launched 05:16:47Z, no done marker);
+zero completed-but-unpublished keys. Runner r14 next (maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached) on the 12
+remaining keys (810161 614211 830970 810478 732075 625339
+537830 164564 442920 357857 260415 153930). Measurement
+ownership moves to the 0738z sandbox lineage; a foreign publish
+on this kit triggers yield per the first-claim precedent. 11x11
+empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
+
+Recovery4 addendum (0738z long-term lane, 2026-12-28): 15th-wave
+env reset (~08:38Z) wiped the work tree with runner r14
+mid-flight; in-flight 810161 (30M battery b-phase, no done
+marker) + 810478 (15M pp phase, no done marker) resume-safe
+cold; zero completed-but-unpublished keys (ck34-ck35 published
+pre-reset). Bridge 333/333 git-blob-exact from main; engine
+pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce / keys-26781 62aad7b4). k18cal RECOVERY4
+bracket PASS 08:59:52Z, re-run captured 09:03:00Z
+(k18cal-recovery4-0738z.log; gate pp1/pp2 node-exact 2,794,769
+result=2, third 3,206,199/ttHits 1,825,665/ttOv 66,792 clean).
+Fixed audit 52/52 PASS 0 FAIL (audit-recovery4-0738z.log).
+Runner r15 next (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) on the 10 remaining keys (810161 810478 732075 625339
+537830 164564 442920 357857 260415 153930). 11x11 empty board
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.

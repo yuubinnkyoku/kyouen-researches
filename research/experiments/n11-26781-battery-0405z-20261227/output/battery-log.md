@@ -468,3 +468,82 @@
 - Audit 50/50 PASS 0 FAIL (audit-ck33-0345z.log).
 - 50/62 done, 50 LOSS(2), WIN 0. Runner r13 on 810161 (30M
   battery) + next queue key.
+
+## Takeover4 (0738z long-term lane, 2026-12-28)
+
+- Orphan takeover: last publish ck33 c184e7af 05:20:52Z
+  (50/62), ~2h40m silence vs the 120 min bar; r13 (launched
+  05:05:05Z) killed by the 13th-wave env reset ~06:05Z with
+  810161 (30M battery) + 614211 in flight, both resume-safe
+  cold, zero measured-evidence loss (ck33 published pre-reset).
+- Kit re-bridged 318/318 git blob SHA-1 exact; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4).
+- k18cal TAKEOVER4 bracket PASS 07:59:30Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199/ttHits
+  1,825,665/ttOv 66,792 clean).
+- Fixed audit 50/50 PASS 0 FAIL (audit-takeover4-0738z.log).
+- 50/62 done, 50 LOSS(2), WIN 0; runner r14 relaunching on
+  810161 + 614211 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached).
+
+## ck34 (0738z long-term lane, r14, 2026-12-28)
+
+- +614211 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 12,082,170 4/4 result=2; third A/B 14,423,388
+  pair-identical clean ttHits 7,412,120; legal 111=111).
+- Audit 51/51 PASS 0 FAIL (audit-ck34-0738z.log).
+- 51/62 done, 51 LOSS(2), WIN 0. Runner r14 continues (810161
+  15M pp phase in flight + next queue key), STOP_AT_WIN active.
+- Runner incident (disclosed, pre-ck34): the first relaunch
+  attempt after the takeover4 stake double-started the runner
+  tree (08:00Z, ~1 min of concurrent measure_one on 810161 +
+  614211) because the launcher's foreground check ran in the
+  pre-cd cwd and the log file appeared missing, masking the
+  first start (same class as the 1730z r8 incident). Both
+  trees killed, all partial gate/legal/third/slice files of
+  810161 + 614211 deleted, zero done markers touched, zero
+  published files affected. Clean single runner r14 verified
+  via /proc cmdline, relaunched 08:01:18Z.
+
+## ck35 (0738z long-term lane, r14, 2026-12-28)
+
+- +830970 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 6,025,686 4/4 result=2; third A/B 7,075,686
+  pair-identical clean; legal 109=109).
+- Audit 52/52 PASS 0 FAIL (audit-ck35-0738z.log).
+- 52/62 done, 52 LOSS(2), WIN 0. Runner r14 continues (810161
+  30M battery b-phase in flight + 810478 next), STOP_AT_WIN
+  active.
+
+## Recovery4 (0738z long-term lane, 2026-12-28)
+
+- 15th-wave env reset (~08:38Z) wiped the work tree with runner
+  r14 mid-flight; in-flight 810161 (30M battery b-phase, b1
+  complete ~08:33Z) + 810478 (15M pp phase) resume-safe cold,
+  zero measured-evidence loss (ck34-ck35 published pre-reset).
+- Kit re-bridged 333/333 git blob SHA-1 exact; engine pins
+  unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-26781 62aad7b4). MANIFEST-sha256
+  spot-check 13/17 exact; the 4 drift files (claim.md,
+  battery-log.md, raw-k18cal pair) are the known later-bracket
+  updates, all engine/input pins exact.
+- k18cal RECOVERY4 bracket PASS, run twice (08:59:52Z
+  uncaptured + 09:03:00Z captured, k18cal-recovery4-0738z.log);
+  both gate pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/ttHits 1,825,665/ttOv 66,792 clean; 15 bracket
+  row-sets in the raw pair, all pin-identical.
+- Fixed audit 52/52 PASS 0 FAIL (audit-recovery4-0738z.log).
+- 52/62 done, 52 LOSS(2), WIN 0; runner r15 relaunching on
+  810161 + 810478 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached).
+
+## ck36 (0738z long-term lane, r15, 2026-12-28)
+
+- +810478 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  4,333,648 4/4 result=2; third A/B 5,010,203 pair-identical
+  clean ttHits 2,667,752 ttOv 943,176; legal 101=101).
+- Audit 53/53 PASS 0 FAIL (audit-ck36-0738z.log).
+- 53/62 done, 53 LOSS(2), WIN 0. Runner r15 continues (810161
+  15M pp phase in flight + 732075 launched 09:13:40Z),
+  STOP_AT_WIN active.
