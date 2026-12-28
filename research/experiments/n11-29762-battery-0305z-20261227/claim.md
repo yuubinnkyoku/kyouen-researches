@@ -405,3 +405,42 @@ cmdline check, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
 detached) on 496101 + 887629 cold. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover8 addendum (1030z long-term lane, 2026-12-28): orphan
+takeover - last publish recovery4 51edfd91 08:45:33Z (17/62),
+~2h15m silence vs the 120 min orphan bar; the 0738z owner lane
+that staked takeover7/recovery4 has been silent since its
+sibling publish 26781 ck36 e0308423 09:23:13Z (~1h50m at
+stake time) and did not publish its own ~09:21Z 16th-wave
+recovery (its historical reset-to-recovery latency was 7-25
+min; the wave is documented killing 33779 r12 in the 0820z
+lane's 09:35:54Z recovery publish 997f51f6) - lane death
+evidence disclosed, same early-takeover basis as the 0930z
+lane's 32518 takeover6 (57 min silence) and 33069 takeover8.
+Bridge: core kit + all 17 done markers + gate/legal/third
+raws for the 17 published keys fetched and git-blob verified
+against the main listing (17/17 done markers exact, engine
+pins unchanged: jsreplay 845856175d / third_impl 08ea958ff59c
+/ k18.csv ece228430fce / keys-29762 beede47c); remaining
+narrative logs (slice/audit/k18cal history) not required for
+continuation and re-fetchable from main at any time. k18cal
+TAKEOVER8 bracket PASS 10:56:36Z (gate pp1/pp2 node-exact
+2,794,769 result=2, third 3,206,199/ttHits 1,825,665/ttOv
+66,792 clean; wall_s inflated by the co-running 26781 runner
+r16 on the same 2-core host - node counts unaffected,
+disclosed). Fixed audit 17/17 PASS 0 FAIL
+(audit-takeover8-1035z.log). Lost in-flight only, resume-safe
+cold: 496101 (30M battery WIN-candidate per the lost
+recovery4 rows - b1/b2 result=1 node-exact 25,564,878,
+unpublished, NOT a verdict; cold re-measure required;
+escalation note inherited: third INDET at 30M -> A30/B30,
+further INDET -> supp60 candidate manual addendum) + 887629
+(15M pp partial); zero completed-but-unpublished keys.
+Runner r16 launched 10:56:40Z (single instance via /proc
+cmdline check, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) on 496101 + 887629 cold. Measurement ownership
+moves to the 1030z sandbox lineage; a foreign publish on this
+kit triggers yield per the first-claim precedent. 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
