@@ -436,3 +436,11 @@
 - 48/62 done, 48 LOSS(2), WIN 0; runner r12 continues (810161
   30M battery b-phase in flight + 617048 launched 04:26:12Z),
   STOP_AT_WIN active.
+- 04:34:23Z KEY_DONE 617048 (runner r12 fourth key): LOSS(2)
+  @15M standard clean. Gate pp1-pp4 node-exact 3,737,108 4/4
+  result=2; third A/B pair-identical 4,356,730 / ttHits
+  2,404,265 clean; legal 105=105. Fixed audit 49/49 PASS 0
+  FAIL (audit-ck32-0345z.log).
+- 49/62 done, 49 LOSS(2), WIN 0; runner r12 continues (810161
+  30M battery b-phase in flight + 270488 launched 04:34:23Z),
+  STOP_AT_WIN active.
