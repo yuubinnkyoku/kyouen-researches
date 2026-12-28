@@ -470,3 +470,32 @@
   728309 resume-safe cold. Runner r15 maxpar 2 relaunched 15:12:38Z
   (728309 + 919450 cold). Published tally stays 41/62, 41 LOSS(2),
   WIN 0.
+
+- ~15:15-15:24Z ENV RESET (15th/16th wave) + 15:58Z RECOVERY NOTE
+  (1515z lane): container re-provisioning killed runner r15
+  mid-flight (728309 + 919450 partials, no raws published -
+  full cold, zero evidence loss; published tally stays 41/62,
+  41 LOSS(2), WIN 0). A post-reset re-bridge of the 255-file
+  kit was started but cut at ~15:56Z: with ~35 min of session
+  life left no cold key could finish the 15M/30M battery
+  pattern and reach a ck publish before the ~95-105 min
+  session lifespan, so the lane published this note instead of
+  relaunching a runner that would die unpublished. No runner is
+  alive; nothing is in flight; the next lane may take over
+  immediately without waiting for the 120-min stake bar (this
+  note is the dead-runner disclosure, not a runner publish).
+  Remaining 21 cold keys: 728309 919450 944534 943468 924537
+  898528 611941 267912 620628 899255 873631 819718 744616
+  643943 533073 161852 459354 375597 62735 281525 176457.
+  Resume protocol: re-bridge the kit (255 files, git-blob-sha1
+  exact), fixed audit 41/41 expected PASS, k18cal RECOVERY
+  bracket, runner r16 (maxpar 2, STOP_AT_WIN, done-marker
+  skip), ck publishes every 2 keys per the ck28/ck29 pattern.
+  Bridge lesson (github_app get_file_contents, 1515z): ~66
+  files per 60s sandbox budget at parallel 3 - write each
+  batch to disk immediately; on budget overrun the fetched
+  texts survive in the run_typescript tool-results JSON and
+  can be salvaged locally without refetch. 11x11 empty board
+  remains UNKNOWN; no verdict consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication remains the
+  chain owner's exclusive right.
