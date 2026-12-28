@@ -383,3 +383,25 @@ sandbox lineage; a foreign publish on this kit triggers yield
 per the first-claim precedent. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Recovery4 addendum (0738z long-term lane, 2026-12-28, ~08:38Z
+reset): the 15th-wave env reset wiped this session's work tree
+with runner r14 mid-flight. Lost in-flight only, all
+resume-safe cold: 496101 (30M battery b1 AND b2 both re-measured
+result=1 node-exact 25,564,878 - the cold re-measure reproduced
+the lost r12 rows exactly; these partial WIN-candidate rows are
+unpublished and do not exist on main; cold re-measure required
+again, prior results NOT a verdict; escalation note inherited)
++ 887629 (15M pp3 done 08:32:02Z, no done marker); zero
+completed-but-unpublished keys. Kit re-bridged 134/134 git blob
+SHA-1 exact from main; engine pins unchanged (jsreplay
+845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+keys-29762 beede47c). k18cal RECOVERY4 bracket PASS 08:45:15Z
+(gate pp1/pp2 node-exact 2,794,769 result=2, third
+3,206,199/ttHits 1,825,665/ttOv 66,792 clean). Fixed audit
+17/17 PASS 0 FAIL (audit-recovery4-0845z.log). Runner r15
+relaunches on the same protocol (single instance via /proc
+cmdline check, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+detached) on 496101 + 887629 cold. 11x11 empty board UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
