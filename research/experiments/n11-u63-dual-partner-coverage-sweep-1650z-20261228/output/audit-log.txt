@@ -1,0 +1,7 @@
+PASS A1 row count and identity vs published dual-partner table (345 rows, set-equal=True)
+PASS A2 measured rows carry partner kit + verdict (25 rows)
+PASS A3 ledger overlap 0/345 (re-verified this session: 3015 unique ledger keys, 0 dual-key hits)
+PASS A4 pending keys in-worklist (15/15 IN-WORKLIST verified: 29762x5, 34070x5, 14846x5)
+PASS A5 status partition sums to 345 {'no-battery-kit-found (pre-window; not in 12-18 ledger)': 223, 'measured-at-partner': 25, 'not-measured (battery closed)': 67, 'not-measured (unresolved/stalled battery)': 3, 'pending-in-worklist (stale battery)': 5, 'pending-in-worklist (in-flight battery)': 10, 'no-battery (u62 citation skip; no measurement found)': 12}
+PASS A6 verdict split 21 LOSS / 1 WIN / 3 INDET (21/1/3)
+PASS A7 18 distinct new63 classes with >=1 inheritable LOSS (6526 9399 9486 10897 12124 12166 12243 14593 14672 14711 14783 23768 23769 30635 33006 33877 33880 34598)
