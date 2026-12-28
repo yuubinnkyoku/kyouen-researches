@@ -1,0 +1,86 @@
+claim (1550z lane, 1620z stake): class-9399 battery - u63-band
+viable_rank 214 = 9399@63 from-scratch battery (third u63-band
+battery).
+
+- Queue state at stake: rank 214 = 9399@63 per the 1450z u63 band
+  scan (n11-next-bracket-r6-u63-bandscan-1450z-20261228; 63
+  unknown, groups_served 3). Rank 212 = 6526 owned by the 1526z
+  lane (ck3 3ff7f70d 15:58:44Z, r1 running); rank 213 = 8459
+  CLOSED by the 1550z lane this session (STOP_AT_WIN terminal
+  4/63, WIN child 304116, closure d39df082); the 7
+  citation-closable new classes 9486/16211/16865/20114/23768/
+  33006/33879 (1515z xcheck, 1530z third-party confirmation) are
+  NOT staked, left for chain-owner citation adjudication; 9399
+  is not citation-closable (0 of the 133-key WIN universe
+  serves 9399 - independently cross-checked this session).
+  Fleet at 16:20Z 2026-12-28: 26781 in flight by the 1415z lane
+  (r18, ck39 56/62 at 15:18Z), 33069 in flight by the 1515z lane
+  (r16, ck31 15:57:17Z), 29762 staked by the 1335z lane
+  (takeover9 a15da43a 14:30:23Z, bar ~16:30Z, not touched),
+  34848 last publish ck31 890d8cce 14:44:40Z by the 1315z lane
+  (bar ~16:44Z, not touched), 34849 last publish ck15 d197549e
+  14:21:01Z by the 1315z lane (bar ~16:21Z, not touched), 34070
+  last publish takeover6 stake 296be77a 14:01:21Z by the 1315z
+  lane (bar ~16:01Z, not touched), 6526 in flight by the 1526z
+  lane. Pre-push re-check at main d39df082: commit search "9399"
+  = 0 battery hits; no 9399 claim, experiment directory or
+  battery commit exists.
+- Keys: 63 keys extracted from the published u63 children CSV
+  (git blob 607a2b14, 906,468 bytes CRLF; contents-API fetch with
+  CRLF->LF normalization on the write path, 16,029 data rows
+  re-verified, exactly 63 rows serve 9399, matching unknown_r6
+  63; published priority order 184..15274). keys-9399.txt sha256
+  5800cd5616e1d1cb0d82f36007542d445312f2b7037f0f929b59b7eba4da
+  3dd1, legal mean 110.175 (min 96 max 115), 0 dup s5_index,
+  0 dup key, 0 winchild (is_1500z_winchild_key=0 on all 63 rows;
+  independently cross-checked against the 133-key WIN universe -
+  0 intersection).
+- Serves-classes dual keys 7 (the first seven of the keyset, so
+  the runner's first waves measure all seven): 198821 serves
+  {6439, 9399} (priority 184), 273873 serves {9399, 12166}
+  (186), 323428 serves {9399, 12741} (188), 323437 serves
+  {9399, 10056} (191), 251624 serves {9399, 14711} (374),
+  252905 serves {7118, 9399} (391), 145990 serves {3984, 9399}
+  (631). Partners 12166 (rank 220) and 14711 (rank 226) are
+  u63-new (no kits exist); 6439/12741/10056/7118/3984 are
+  earlier-band classes (12741 battery in flight by the 1335z
+  lane; 7118 unresolved-battery per the 1530z dual-partner
+  table; 6439/10056/3984 closed earlier-band kits).
+- Prior-measurement disclosure (code search on all 7 dual key
+  strings across research/experiments): 2 dual keys have
+  published prior measurements - 252905 LOSS(2) @15M in the 7118
+  kit (n11-7118-battery-0500z-20261223: gate 4/4 node-exact
+  6,144,769, done 12:11:00Z 2026-12-23; cold re-measure here
+  creates a same-engine cross-kit reproducibility record), and
+  323428 INDET(0) @30M battery-exhausted in the 12741 kit
+  (n11-12741-battery-0830z-20261225: pp1-pp4 @15M INDET
+  cap-exact 15,000,000 + b1-b4 @30M INDET cap-exact 30,000,000,
+  done capres=30000000 res15=0 21:40:23Z 2026-12-25, plus a 60M
+  third supplement in the kit supp dir; the deterministic
+  re-measure here is expected to re-derive the same INDET @30M
+  and is a heavy ~100-min key). 198821/273873/323437/251624/
+  145990 are cold (0 raw hits; only partner-kit input keys
+  files). The 56 single-service keys are cold by construction
+  (9399 first appears in the u63 band).
+- Kit: sed 8459 -> 9399 from the published 8459 kit state at
+  main d39df082 (kit lineage 26226 -> ... -> 34839 -> 6526 ->
+  8459 -> 9399; inverse roundtrip 6/6 byte-exact; 0 natural
+  9399 tokens in the source scripts; no content change beyond
+  the class rename - the slice_end denominator stays 63; engine
+  pins unchanged: jsreplay sha256 845856175d... / third_impl
+  08ea958ff59c... / k18.csv ece228430fce...).
+- k18cal START PASS 16:21:05Z (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean).
+- Fixed audit at stake: 0 done keys, PASS=0 FAIL=0 (clean
+  cold-start state; audit_9399.py has the known ROOT-resolution
+  quirk - run from the kit root copy, 0637z lesson).
+- Runner: parallel_slice_9399.sh r1, maxpar 2 (this host runs
+  only this battery at stake - 2 node processes on 2 cores,
+  within the ~4-parallel lane guideline), STOP_AT_WIN, budget
+  100000s, done-marker skip, setsid detached; 198821 + 273873
+  cold first (dual keys priority 184 and 186).
+- 9399 measurement ownership: 1550z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
