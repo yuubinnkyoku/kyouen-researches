@@ -342,3 +342,16 @@
 - 39/62 done, 39 LOSS(2), WIN 0; fixed audit 39/39 PASS 0 FAIL;
   runner r8 continues (768204 + 677215 in flight), STOP_AT_WIN
   active.
+- ~03:24Z env reset (11th documented wave) killed runner r8
+  mid-flight with the session sandbox (in-flight 768204 + 677215
+  resume-safe cold; zero published-evidence loss, ck23 42d79b37
+  39/62). Recovery: kit re-bridged 214/214 git-blob-exact, engine
+  pins unchanged (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce), k18cal RECOVERY5 bracket PASS 03:40:13Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean), fixed audit
+  39/39 PASS 0 FAIL; runner r9 relaunch 03:41:04Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) on 768204 + 677215
+  cold. Mid-battery closure-pipeline dry-run at 39 keys: merge_raw
+  156 gate rows / 78 third rows, build_verdict 39 rows, 0
+  gate==third mismatches, all verdict=2.
