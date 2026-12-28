@@ -407,3 +407,17 @@
 - 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
   runner r10 continues (903630 + 954143 in flight), STOP_AT_WIN
   active.
+- ~07:37Z ENV_RESET (14th wave): sandbox reset killed runner r10
+  mid-flight; in-flight 903630 (gate pp4 partial) + 954143
+  (gate pp1 partial) resume-safe cold, no done markers
+  published; published evidence intact (44/62).
+- 08:16:12Z RECOVERY (r10 -> r11, 0637z lane): kit re-bridged
+  244/244 git-blob-exact; engine pins unchanged; k18cal
+  RECOVERY6 bracket PASS (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOv 66,792 clean); fixed audit 44/44 PASS 0 FAIL; runner r11
+  relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on
+  903630 + 954143 cold.
+- 44/62 done, 44 LOSS(2), WIN 0; fixed audit 44/44 PASS 0 FAIL;
+  runner r11 continues (903630 + 954143 in flight), STOP_AT_WIN
+  active.

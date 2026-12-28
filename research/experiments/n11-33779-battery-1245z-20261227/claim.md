@@ -240,3 +240,20 @@ sandbox lineage, foreign publish triggers yield per the
 first-claim precedent. 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+Recovery addendum (1245z claim, 0637z lane, r10 -> r11): the
+14th-wave sandbox env reset ~07:37Z killed runner r10
+mid-flight; in-flight 903630 (gate pp4 partial) + 954143 (gate
+pp1 partial) resume-safe cold, no done markers published,
+published evidence intact (44/62 done, 44 LOSS(2), WIN 0). Kit
+re-bridged 244/244 git-blob-exact; engine pins unchanged
+(jsreplay 845856175d / third_impl 08ea958ff59c / keys-33779
+f094695d); k18cal RECOVERY6 bracket PASS 08:16:12Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean); fixed audit
+44/44 PASS 0 FAIL (kit-root copy invocation as disclosed in the
+takeover5 addendum). Runner r11 (maxpar 2, STOP_AT_WIN, budget
+100000s, setsid detached) relaunched on 903630 + 954143 cold.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
