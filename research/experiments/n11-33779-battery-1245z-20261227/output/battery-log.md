@@ -369,3 +369,10 @@
 - 41/62 done, 41 LOSS(2), WIN 0; fixed audit 41/41 PASS 0 FAIL;
   runner r9 continues (954146 + 945339 in flight), STOP_AT_WIN
   active.
+- 04:19:21Z KEY_DONE 945339 (r9): LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,593,750 4/4 result=2 (budget-exact);
+  third A/B pair-identical 8,931,766 / ttHits 4,541,448 / ttOv
+  4,737,490 clean; legal 113=113. Non-dual key.
+- 42/62 done, 42 LOSS(2), WIN 0; fixed audit 42/42 PASS 0 FAIL;
+  runner r9 continues (954146 + 928586 in flight), STOP_AT_WIN
+  active.
