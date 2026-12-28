@@ -584,3 +584,15 @@
 - 53/62 done, 53 LOSS(2), WIN 0; runner r17 relaunched 12:23:47Z
   on 810161 + 732075 cold (maxpar 2, STOP_AT_WIN, budget 100000s,
   setsid detached).
+
+## ck37 (1130z long-term lane, r17, 2026-12-28)
+
+- +732075 LOSS(2) @30M battery (cold re-measure of the r16-lost
+  in-flight key; pp1-4 @15M all INDET cap-exhaust, b1-b4 @30M all
+  res=2 node-exact 24,059,759 4/4, third A/B pair-identical
+  res=2 nodes=28,748,404 clean; legal 103=103). r17's b1-b4 and
+  third reproduce r16's lost measurements node-exact.
+- Audit 54/54 PASS 0 FAIL (audit-ck37-1130z.log).
+- 54/62 done, 54 LOSS(2), WIN 0. Runner r17 continues (810161
+  third phase after b1-b4 all INDET @30M cap-exhaust + 625339
+  launched 13:03:18Z), STOP_AT_WIN active.
