@@ -1,4 +1,4 @@
-# D9-SLICE kit (fast lane 2026-12-28 0000z) sha256 manifest
+# D9-SLICE kit (fast lane 2026-12-28 0000z + 0030z stabilization addendum) sha256 manifest
 # engine.js is the K3513 pin; claims_d6/d7/d8.js are the K3579 kit blobs (sha256 identical to that kit's MANIFEST)
 865b2f7168e311792d9c49dd1e96a0ae7f30db6e372631a8d948493dca29b48d  engine.js
 dce94addbb8bbbaccc00d93ab55f851c0b203efa52f3c95408c4e787320cea99  claims_d6.js
@@ -16,9 +16,13 @@ a446e8769a09590aca46c97a61fdae3273c676d5259b9bea0fbbba8b4482502e  oos_d9slice.js
 a5381c6e811ca1940457db1f9efe0975e1ad794bc40f131215052eb9ac83ad30  eqcheck_d9.js
 aa584416f21ff10283f37f02349a2cf67b6476a1e00a72e0c867af73b02005c8  verify_d9.js
 04d18a8bae92a37c4d4a16b7f0b622d7795cf95b8cb7d450f1395eff4d73c7e3  probe_d9slice_oos.js
+38b46756b26370d3465dcd1436a79692a164ebeb65a505e9c14e7607c1552f46  ext_d9slice_k31_40.js
+4ca1ec2ec0f6d8ea912ac855d21b993312c1b512e21e2d8925b44f5f8cb3cc45  ext_d9slice_k41_60.js
+a14fae92b5a8166985a8a8c7a9b01d0d7077c4140ae3325e3a2c08d95524af53  ext_d9slice_k61_100.js
+32940066c3cbb14d64c1e4e073aa7e9abffb9f74c937809245508e5c00cf9384  ext_d9slice_batch.js
 86964d40a66c4e8579ca4e1476b7aa0944b3460b37d00ad5b8c64c8d0878cce8  d9claim_py.py
 c45ed0a6f65dce268c865b1425c1577332ab088f37d6c792dab6ff52687c5506  xcheck_d9.py
-3d60f9c98c76a3dfe8b8e694cf075002c87d3c9f83dc22651684bec81bf862e6  report.md
+2d9085b6fa4402b0c1eca5a9fcc0c46328f5180f16bb64e3f0da825fa0eb148e  report.md
 d4fde8ed53e738d150e059fb2afc0a18c58efbf882b440868a4db5a371c5eb8a  output/check-off0d9.out
 18c6676aaef79a2887e7834186d5be45f80d41d55781568ab631068d9be8992d  output/check-d9slice.out
 2dcc06c2a9282d5acf624e123b5be44cca52661b1a1874b1073638192b8664f8  output/verify-d9.out
@@ -27,3 +31,4 @@ d4fde8ed53e738d150e059fb2afc0a18c58efbf882b440868a4db5a371c5eb8a  output/check-o
 f844ff2a5049d687260ac4d4bf51e803c3c31e6c4903dc5ef9fe0c3e3cfb0e48  output/eqcheck.out
 1f2330b7fef33a29cd27eef6037b4f349469c04a607949fdc35216943c8bad35  output/probe-oos.out
 bb0bb01e68f986bd3279b38b2be4c877aad78b9fd81363e2e29f39fe57a9f2b2  output/exc-stats.txt
+7b5e16cbec2e045ded3e6a5cd5733c9d26b08e35de9f9228e0b7c43282a987ea  output/ext-stabilization.out
