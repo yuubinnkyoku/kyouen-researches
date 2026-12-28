@@ -1,0 +1,20 @@
+engine.py sha256 = 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248
+law_b6.py sha256 = 00a7a46112611be8fc6eb8e094baeedf72243825ffeaf5629483f851f256c6b5
+[PIN] engine.py = 952fcdae..., law_b6.py = 00a7a461... OK (band6-ladder kit blobs)
+[V1] band-7 census s<=16: 12185 cells, bad=0, fall-through=0 -> PASS
+[V2] edge cells R<=6 (in-domain) s<=16: 5445 cells bad=0; X-independence rows bad=0 -> PASS
+[V3a] independent law s<=20: 2713 compositions, not-exactly-one=0, law-vs-independent disagree=0 -> PASS
+[V3b] profile census: 2879 realizable profiles, S-violations={'S1': 0, 'S2': 0, 'S3': 0, 'S4': 0, 'EX': 0}, engine cells=22184 bad=0 -> PASS
+[TAMPER] t1 c0-T-loosened: bad=333 -> DETECTED
+[TAMPER] t2 c1-drop-B: bad=343 -> DETECTED
+[TAMPER] t3 c1-drop-1notT: bad=99 -> DETECTED
+[TAMPER] t4 R5-allones=1: bad=8 -> DETECTED
+[TAMPER] t5 R6-Bval=0: bad=148 -> DETECTED
+[TAMPER] t7 R3-edge=0: bad=268 -> DETECTED
+[TAMPER] t8 allonesB-as-V0: bad=21 -> DETECTED
+[TAMPER] t9 2-instead-of-2p: bad=219 -> DETECTED
+[TAMPER] t10 c0-drop-T: bad=393 -> DETECTED
+[TAMPER] t11 t6-0-as-1: bad=355 -> DETECTED
+[TAMPER] t6 engine-C-noXOR: bad=579 -> DETECTED
+
+RESULT: ALL PASS (V1 12185 census cells, V2 edges, V3a independent law s<=20, V3b 2880-profile enumeration, TAMPER 11/11)
