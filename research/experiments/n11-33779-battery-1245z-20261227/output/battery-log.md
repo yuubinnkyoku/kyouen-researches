@@ -553,3 +553,18 @@ complete (104 rows, X10b PASS). Post-fix xcheck re-run: 14/14
 PASS. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Corrigendum 2 fixup (1905z lane, 2026-12-28 20:05Z): root
+cause of the triple truncation identified - the sandbox
+file-read tool silently truncates reads at 63,984 bytes
+(was_truncated=true), so the corrigendum-2 push d2329c47 itself
+shipped only the first 722 of 816 lines (63,984B / 180 rows) -
+the SAME root cause behind the truncated closure publish
+3246dd0b (63,984B) and the first corrigendum 8545f6e1
+(63,885B): three consecutive publishes of this 72KB merged file
+through a ~64KB-truncating read path. Fix: chunked read +
+republish as 959ccaeb - fetch-back verified 72,495 bytes / 204
+replay rows, ending at 954140 replay_done (the last done key in
+priority order). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.

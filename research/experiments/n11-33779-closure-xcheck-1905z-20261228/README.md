@@ -54,3 +54,18 @@ corrigendum 8545f6e1, 0820z/1335z lanes, 2026-12-28).
   adoption-pending scratch; adjudication is the chain owner's
   exclusive right. 11x11 empty board UNKNOWN; verdicts NOT
   consumed.
+
+## Addendum (root cause, 20:05Z)
+
+- The corrigendum-2 push d2329c47 was itself truncated the same
+  way: the sandbox file-read tool silently truncates reads at
+  63,984 bytes (was_truncated=true), and the push pipeline read
+  the 72,495-byte rebuild through it. This one root cause
+  explains all three truncated publishes of this 72KB merged
+  file (closure 3246dd0b 63,984B, corrigendum 8545f6e1 63,885B,
+  corrigendum-2 d2329c47 63,984B).
+- Fix: chunked read + republish (959ccaeb), fetch-back verified
+  72,495 bytes / 204 replay rows / ends at 954140 replay_done.
+- General lane lesson: any file >= 63,984 bytes read for a
+  publish must be read in chunks (offset/limit) and the pushed
+  blob fetch-back verified by size and row count.
