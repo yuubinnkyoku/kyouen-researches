@@ -160,3 +160,9 @@
   partial had pp1 node-exact 9,541,231, reproduced bit-exact cold).
   11/62 done, 11 LOSS(2), WIN 0; fixed audit 11/11 PASS 0 FAIL. 916139
   in flight (runner r7).
+- 14:44:18Z 916139 KEY_DONE LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,600,102 4/4 result=2; third A/B pair-identical
+  12,505,009 / ttHits 6,433,656 / ttOverwrites 8,310,705 clean result=2 -
+  gate/third verdict concordant; legal 107=107 PASS; cold first
+  measurement). 12/62 done, 12 LOSS(2), WIN 0; fixed audit 12/12 PASS
+  0 FAIL. 962177 in flight (runner r7).
