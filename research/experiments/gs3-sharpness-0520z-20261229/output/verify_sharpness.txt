@@ -1,0 +1,19 @@
+X1+X2+X3: census s<=15 (single pass)
+  PASS X1-sharp<=>2max>=B comps=683 mismatches=0 [   8.4s]
+  PASS X2-gcell g-census=[(0, 61), (1, 49), (2, 26), ('SIG', 547)] [   8.4s]
+  PASS X3-witness-y0 bad=0
+X4: independent engine cross-check (s<=7: g-cells + row B-1 y<=20)
+  PASS X4-indep cells=924 bad=0 [   8.4s]
+X5: records (d-distribution, tower slice, 2-pile slice)
+  d-distribution s<=15: [(0, 136), (1, 450), (2, 29), (4, 26), (5, 41), (6, 1)]
+  PASS X5-tower-slice (sharp iff n>=2m) towers=91 bad=0
+  PASS X5-2pile-slice (sharp iff n>b) pairs=56 bad=0 [   9.3s]
+X6: deep-y sample (30 non-sharp X, row B-1 all-sigma y<=300)
+  (skip sharp (8, 4, 2))
+  PASS X6-deep-y sample=30 bad=0 [   9.8s]
+TAMPER: negative controls
+  tamper[off-by-one]: DETECTED (5 mismatches)
+  tamper[loose]: DETECTED (12 mismatches)
+  PASS TAMPER detected=2/2
+
+TOTAL: PASS=8 FAIL=0
