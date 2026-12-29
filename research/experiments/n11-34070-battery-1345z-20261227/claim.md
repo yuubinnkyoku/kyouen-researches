@@ -818,3 +818,33 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover15 evidence (1307z long-term lane, 2026-12-29, 14:14Z)
+
+- Post-wave re-bridge complete: 136 local files fetched and
+  git-blob-sha1-exact against the main listing (0 mismatch;
+  history logs not re-fetched, partial bridge per takeover6-14
+  precedent). Engine pins sha256-verified before any compute:
+  jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34070 aec2d424 prestage pin.
+- k18cal TAKEOVER15 bracket PASS 14:11:58Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean (rows appended to
+  the published raw-k18cal files; k18cal-takeover15-1307z.log).
+- Fixed audit 29/29 PASS 0 FAIL (audit-takeover15-1307z.log);
+  REMAINING 33 keys, head 885619 562666.
+- Runner r23 launch 14:12:02Z: parallel_slice_34070.sh, maxpar 2,
+  STOP_AT_WIN, budget 100000s, done-marker skip, setsid detached;
+  885619 (legal 100=100) + 562666 (legal 104=104) cold - the
+  WIN(1) candidate re-measurements, 5th attempt (29th/30th/33rd
+  wave losses + the 34th-wave r22 loss ~2 min post-launch);
+  publish-as-you-go on completion. If 885619 terminates
+  INDET-at-30M, supp60-885619-resume.sh follows the 956122
+  precedent. This host runs only the r23 runner (2 node
+  processes on 2 cores) until the 6526 re-bridge; within the
+  ~4-parallel lane guideline.
+- 34070 measurement ownership: 1307z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
