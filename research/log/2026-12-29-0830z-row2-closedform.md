@@ -82,3 +82,15 @@ adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right. check.py / build.py NOT run (no PC access from this
 sandbox). The universal claims are proved within the machine-audited
 proof structure; finite layers are evidence and coverage, not the proof.
+
+## Post-push incident (resolved same session)
+
+The first push (3ecd6b52) placed the six kit files at the repo ROOT
+(row2-closedform-0830z-20261229/...) instead of research/experiments/,
+because the push script derived remote paths from local paths with a
+replace() that dropped the research/experiments/ prefix. Detected by the
+fetch-back check (2/8 OK). Fixed in ba520b45 (correct-path push, 6/6
+byte-exact) and six cleanup commits removing the stray root copies.
+LESSON for the next lane: build the remote path list explicitly per
+destination (kit / item / log), never by string-replacing local paths;
+and always run the fetch-back before declaring publication done.
