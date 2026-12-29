@@ -122,3 +122,24 @@ host also runs the 6526 runner r13 maxpar 2 - 4 node processes on
 battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck1 (1915z long-term lane, r2, 2026-12-29, 20:08Z): +349728 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 9,715,371
+result=2, walls ~110-130s co-hosted; third A/B pair-identical
+result=2 nodes 11,899,231 ttHits 5,764,550 ttOverwrites 7,704,927
+clean; legal 108=108 PASS; cold re-measure of the owner-death
+in-flight dual key serving {12166, 14711}) and +168121 LOSS(2) @15M
+standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 8,490,706
+result=2; third A/B pair-identical result=2 nodes 10,120,332 ttHits
+5,210,672 ttOverwrites 5,926,028 clean; legal 98=98 PASS; cold
+re-measure of the owner-death in-flight dual key serving {6439,
+12166}) -> 2/63, 2 LOSS(2), WIN 0. Closure: merge_raw 9g/4t;
+build_verdict 2 rows 0 mismatch; fixed audit 2/2 PASS 0 FAIL
+(audit-ck1-1915z.log); remaining 61 keys. Runner r2 continues
+(273873 + 413907 in flight - both dual keys with published prior
+measurements: 273873 LOSS(2) @15M gate 10,153,079 / third 12,267,593
+in the active 9399 kit; 413907 LOSS(2) @15M gate 8,618,186 / third
+10,485,780 in the closed 12741 kit - same-engine cross-kit
+reproducibility records expected). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
