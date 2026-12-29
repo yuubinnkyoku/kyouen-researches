@@ -1,0 +1,19 @@
+# k18cal START bracket (1552z long-term lane, 2026-12-29, class-12166 kit)
+# kit: sed 6526 -> 12166 from the bridged 6526 kit (inverse roundtrip
+# 8/8 byte-exact, 0 residual 6526 tokens, slice_end denominator 63
+# unchanged - 12166 also has 63 keys; no content change beyond the
+# class rename). Engine pins verified before the bracket:
+# jsreplay 845856175d / third_impl 08ea958ff5 / keys-12166 b10d177c.
+# context: co-hosted with the 6526 runner r12 (2 node workers) - walls
+# inflated, node counts unaffected (deterministic engines).
+# gate rows (raw-k18cal-gate.txt):
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,51,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,59,1152921504606848033,268435456
+# third row (raw-k18cal-third.txt):
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,44.41,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+# VERDICT: PASS - gate pp1/pp2 node-exact 2,794,769 result=2 both
+# passes; third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+# clean. (Bracket split across two shell calls: the 120s shell
+# timeout stopped between the gate passes and the third run; the
+# third command line is the script's own third invocation, appended
+# to the same raw file. Disclosed.)

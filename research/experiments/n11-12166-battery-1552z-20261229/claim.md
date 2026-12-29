@@ -1,0 +1,77 @@
+claim (1552z): class-12166 battery - u63-band viable_rank 220 =
+12166@63 from-scratch battery.
+
+- Queue state at stake: rank 220 = 12166@63 per the 1450z u63 band
+  scan (n11-next-bracket-r6-u63-bandscan-1450z-20261228; 63 unknown,
+  groups_served 3). Ranks 212-219 are all resolved: 6526 (212, this
+  lane, 31/63 in flight), 8459 (213, STOP_AT_WIN terminal 4/63
+  closure d39df082 by the 1550z lane 2026-12-28, WIN(1) key 304116),
+  9399 (214, 1418z lane), 9486 (215, citation-closable, chain-owner
+  adjudication, not staked per the 1625z fleet xcheck X6.8), 10897
+  (216), 11868 (217), 12016 (218), 12124 (219, 1608z lane). 12166
+  is not citation-closable (not in the 1515z citation list
+  9486/16211/16865/20114/23768/33006/33879). Pre-push re-check at
+  main ~16:52Z: no 12166 claim, experiment directory or battery
+  commit exists (code search "12166" - only band-scan CSVs,
+  dual-partner sweeps and fleet-xcheck inputs name it as an
+  unstaked queue class).
+- Keys: 63 keys extracted from the published u63 children CSV
+  (git blob 607a2b14, 906,468 bytes CRLF, fetched byte-exact - the
+  sandbox write normalized CRLF to LF, restored by deterministic
+  LF->CRLF, git blob SHA re-verified 607a2b14 after restoration;
+  exactly 63 rows serve 12166, matching unknown_r6 63; published
+  priority order 122..14715). keys-12166.txt sha256
+  b10d177c1d2d5b32501ad9dc7cb09358589282614fc997a83664d8fc843eb9ba,
+  legal mean 110.397 (min 96 max 115), 0 dup s5_index, 0 dup key,
+  0 winchild (is_1500z_winchild_key=0 on all 63 rows).
+- Serves-classes dual keys 7 (first seven of the keyset, so the
+  runner's first waves measure all seven): 349728 serves {12166,
+  14711} (keyset priority 122), 168121 serves {6439, 12166} (185),
+  273873 serves {9399, 12166} (186), 413907 serves {12166, 12741}
+  (189), 350838 serves {10056, 12166} (192), 252869 serves {7118,
+  12166} (392), 145950 serves {3984, 12166} (632). Partner 14711 is
+  u63-new (rank 226, no kit); 9399 is an active u63 battery (1418z
+  lane); 6439/12741/10056/7118/3984 are closed earlier-band classes
+  with published kits.
+- Prior-measurement disclosure (code search on all 7 dual key
+  strings): 2 dual keys have published prior measurements - 273873
+  LOSS(2) @15M in the 9399 kit (gate 10,153,079 / third 12,267,593,
+  legal 108, measured 16:34:20Z 2026-12-29 by the 9399 runner) and
+  413907 LOSS(2) @15M in the 12741 kit (gate 8,618,186 / third
+  10,485,780, legal 104, 2026-12-25). The cold re-measures here
+  create same-engine cross-kit reproducibility records for those
+  partner lines. 349728/168121/350838/252869/145950 appear only in
+  partner keysets without published measurements (code search:
+  keys-*.txt hits only) - cold. The 56 single-service keys are cold
+  by construction (12166 first appears in the u63 band; no earlier
+  band worklist or kit keyset can contain them).
+- Kit: sed 6526 -> 12166 from the 1552z-lane bridged 6526 kit state
+  (kit lineage 26226 -> ... -> 34848 -> 34839 -> 6526 -> 12166;
+  bridge provenance: the 6526 kit was re-bridged from main this
+  session, 122/122 fetched files git-blob-SHA-1-exact). Inverse
+  roundtrip 8/8 byte-exact; 0 natural 12166 tokens in the source
+  scripts; NO content change beyond the class rename (slice_end
+  denominator stays 63 - 12166 also has 63 keys); engine pins
+  unchanged: jsreplay sha256 845856175d... / third_impl
+  08ea958ff5... / k18.csv ece228430fce... (rewritten by the START
+  bracket from the pinned constants) / keys-12166 b10d177c...
+- k18cal START bracket PASS 16:50:25Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes, walls 51s/59s co-hosted with the
+  6526 runner r12 - walls inflated, node counts unaffected; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean; the
+  120s shell timeout split the bracket between the gate passes and
+  the third run - the third is the script's own command line
+  appended to the same raw file, disclosed in
+  k18cal-start-1552z.log).
+- Fixed audit at stake: 0 done keys, PASS=0 FAIL=0 (clean
+  cold-start state; audit-start-1552z.log).
+- Runner: parallel_slice_12166.sh r1, maxpar 2 (this host also
+  runs the 6526 runner r12 maxpar 2 - 4 node processes on 2 cores,
+  within the ~4-parallel lane guideline, 2136z/0205z co-host
+  precedent), STOP_AT_WIN, budget 100000s, done-marker skip, setsid
+  detached; 349728 + 168121 cold first (dual keys priority 122 and
+  185).
+- 12166 measurement ownership: 1552z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
