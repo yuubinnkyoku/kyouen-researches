@@ -1,4 +1,4 @@
-# Seven-row q=7, 7x28: witness surgery at the (7,7) frontier — COMPLETE 1-move and 2-move sequentially-safe negatives (2026-12-29 fast lane)
+# Seven-row q=7, 7x28: witness surgery at the (7,7) frontier — COMPLETE 1-move and 2-move sequentially-safe negatives, m=27 and m=26 seed families (2026-12-29 fast lane)
 
 Single-owner lane declared in
 `research/log/2026-12-29-seven-row-q7-m28-surgery-declaration.md`
@@ -73,9 +73,39 @@ key sets overlap in only 97 of 852 keys.
    (cell (0,3)); add(27,3) -> maximal safe but 42 stones
    (rows [6,6,6,6,6,6,6], not row-deficient, hence not a witness).
 
+## Part 2: m=26 witness seed family (secondary seeds)
+
+The published 7x26 rowY3 witness (41 stones, rows [6,6,6,5,6,6,6],
+`output/w77_26_witness_source.json`, dual-verified in the q7
+witness-search kit) placed on 7x28: all 12 placements (4 reflections
+x dx in {0,1,2}) are safe with exactly TWO unblocked cells, both in
+row 3 (`output/seeds_w26_placements.json`), falling into THREE
+board-symmetry orbits — {id@0, H@2, V@0, HV@2} (targets (26,3),(27,3)),
+{id@1, H@1, V@1, HV@1} (targets (0,3),(27,3)), {id@2, H@0, V@2, HV@0}
+(targets (0,3),(1,3)). All three representatives searched with the
+same complete 2-move machinery (multi-target help-set intersection;
+a 1-move repair of a 2-target seed is caught as HIT1 by the phase-1
+uncovered-set check — none occurred):
+
+- id@0: 905 safe first moves / 13,533 s2 candidates / 73,416 exact
+  second-move evaluations / 0 hits.
+- id@1: 905 / 13,533 / 73,416 / 0.
+- id@2: 905 / 13,533 / 73,441 / 0.
+- A/B validation on the id@0 seed: 905/905 PASS
+  (`output/ab_w26_id0.json`).
+- Key sets are distinct searches (pairwise common first-move keys
+  164/42/164 of 905; 143 vs the m=27 class-A run).
+
+## Grand totals (both seed families)
+
+5 non-equivalent placements searched: 4,419 safe first moves,
+68,051 s2 candidates, 373,610 exact second-move evaluations,
+0 special-case verifyConfig calls, **0 hits**
+(`output/p2c_summary.json`).
+
 ## Combined statement
 
-Within the space of configs reachable from the m=27 witness
+Within the space of configs reachable from the m=27 OR m=26 witness
 placements on 7x28 by at most two sequentially safe stone moves (edit
 distance <= 4, intermediate config safe), there is NO row-deficient
 maximal-safe 41-stone configuration. This is the first quantitative
@@ -108,8 +138,9 @@ never small. M_{7,7} ∈ [28,708] unchanged.
 - `scripts/ab.js`: A/B validation driver (w=7, m=28, q=7).
 - `scripts/sat.js`: pinned repo verifier/primitives (sha256 fcc0cfd8,
   byte-identical to the q7 m27 class-split kit and the (7,8) m26 kit).
-- `output/`: witness source, both seeds, placement census, repair1
-  records, negative controls, the two complete 2-move progress JSONLs
-  (one line per safe first move: key, U1 size, s2cand, nres, nmove,
-  hit), the aggregate `p2c_summary.json`, and the two A/B records.
+- `output/`: both witness sources (m=27, m=26), all five seeds,
+  placement censuses, repair1 records, negative controls, the five
+  complete 2-move progress JSONLs (one line per safe first move: key,
+  U1 size, s2cand, nres, nmove, hit), the aggregate `p2c_summary.json`,
+  and the three A/B records.
 - `MANIFEST-sha256.txt`: sha256 of every file in this kit.

@@ -1,6 +1,6 @@
 ---
 id: K3756
-title: "7x28 (w=7, q=7) witness surgery: m=27 witness の全配置 (2類) のいずれからも、2連続安全手 (編集距離<=4, 中間配置safe) 以内に row-deficient maximal-safe 41石配置は存在しない (1手・2手とも完全否定; (7,7) 前線での最初の孤立性バウンド)"
+title: "7x28 (w=7, q=7) witness surgery: m=27 witness 全配置 (2類) と m=26 witness 全配置 (3 orbit) のいずれからも、2連続安全手 (編集距離<=4, 中間配置safe) 以内に row-deficient maximal-safe 41石配置は存在しない (1手・2手とも完全否定; (7,7) 前線での最初の孤立性バウンド)"
 kind: proposition
 status: computed
 date: 2026-12-29
@@ -21,7 +21,7 @@ artifacts:
   role: declaration
 - path: research/log/2026-12-29-seven-row-q7-m28-surgery-completion.md
   role: completion-log
-scope: "7x28 board, q=7 (7 stones on a common circle or line = loss), 41-stone row-deficient (rows [6,6,6,5,6,6,6]) maximal-safe configurations within symmetric-difference distance <= 4 of a placement of the dual-verified 7x27 witness, reachable by sequentially safe stone moves. NOT a width-absence statement."
+scope: "7x28 board, q=7 (7 stones on a common circle or line = loss), 41-stone row-deficient (rows [6,6,6,5,6,6,6]) maximal-safe configurations within symmetric-difference distance <= 4 of a placement of the dual-verified 7x27 or 7x26 witnesses, reachable by sequentially safe stone moves. NOT a width-absence statement."
 evidence: "complete finite enumeration, exact integer arithmetic, pinned verifier decide"
 ---
 
@@ -46,6 +46,16 @@ evidence: "complete finite enumeration, exact integer arithmetic, pinned verifie
    総計 1,704 safe first moves, 27,452 s2候補, 153,337 exact
    second-move 評価, **0 hits** (q=7 では special-case verifyConfig
    呼び出しは 0 件だった)。
+4. **m=26 witness シード族 (part 2, 2-target seeds)**: 7x26 rowY3
+   witness (41石, dual-verified) の 7x28 への12配置はすべて safe で
+   未ブロックセルちょうど2個 (ともに row 3)、3 orbit に分類。
+   3代表 (id@0 / id@1 / id@2) の完全2手探索: 各 905 safe first
+   moves / 13,533 s2候補 / 73,416・73,416・73,441 exact 評価 /
+   **0 hits** (1手 repair は phase-1 の HIT1 チェックで挟むが
+   発生せず)。A/B 検証 id@0 seed で 905/905 PASS。
+   **総計 (両シード族)**: 5 non-equivalent placements, 4,419 safe
+   first moves, 68,051 s2候補, 373,610 exact second-move 評価,
+   0 hits。
 
 ## 手法と正当性
 
@@ -65,12 +75,12 @@ verifyConfig、MISMATCH guard 0件。
 
 ## 帰結
 
-7x28 の row-deficient witness は、既知の 7x27 witness のいかなる配置
-からも2つの連続的に安全な石移動以内に存在しない — (7,7) 前線
-(width 7x28) での最初の定量的孤立性バウンド。2026-11-15 の結果
-(7x27 における m=26-seed 近傍は sd 4 + 直線3追加で枯渇) と合わせ、
-(7,7)・(7,8) 両前線で検証された surgery 近傍はすべて負:
-連続幅間の witness jump は小さくない。
+7x28 の row-deficient witness は、既知の 7x27 witness または 7x26
+witness のいかなる配置からも2つの連続的に安全な石移動以内に存在しない
+— (7,7) 前線 (width 7x28) での最初の定量的孤立性バウンド。
+2026-11-15 の結果 (7x27 における m=26-seed 近傍は sd 4 + 直線3追加で
+枯渇) と合わせ、(7,7)・(7,8) 両前線で検証された surgery 近傍は
+すべて負: 連続幅間の witness jump は小さくない。
 M_{7,7} ∈ [28,708] は不変。
 
 ## 非主張 (non-claims)
