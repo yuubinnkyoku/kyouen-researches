@@ -481,3 +481,22 @@
   FAIL (audit-ck48-0658z.log). 956747 + 907968 in flight (r15 maxpar
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+- 08:12Z 28th-wave recovery (0658z lane): the ~07:57Z env-reset wave
+  wiped the sandbox with runner r15 mid-flight on 956747 (gate
+  pp1-pp3 done, unpublished, resume-safe cold) and 907968 (legal +
+  early gate, unpublished, resume-safe cold). Published state through
+  ck48 4623ad93 (37/62) safe. Re-bridge functional 164/164
+  git-blob-sha1-exact (scripts 8 / input 2 / root docs 3 /
+  battery-log / per-key raw 148 = done 37 + gate 37 + third 37 +
+  legal 37 / raw-k18cal pair 2; history logs not re-fetched, partial
+  bridge, takeover6-10 precedent); engine pins re-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-34848 acd72b43); k18cal RECOVERY2-0658Z bracket PASS 08:07:42Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2; third
+  3,206,199/1,825,665/66,792 clean); fixed audit 37/37 PASS 0 FAIL.
+  Runner r16 relaunched 08:11:53Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid; 956747 + 907968 cold - the r15 wave-loss keys).
+  37/62, 37 LOSS(2), WIN 0. If this session dies before the next
+  publish, ownership returns to RELEASED (no 120-min bar). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
