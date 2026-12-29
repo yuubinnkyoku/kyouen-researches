@@ -127,3 +127,22 @@ foreign publish on this battery triggers yield; RELEASED-on-death
 if no next publish before this session dies. 11x11 empty board
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover3 stake (1458z long-term lane, 2026-12-29, 15:07Z):
+RELEASED-on-death orphan takeover - the 1113z owner has been silent
+since ck15 12:58:31Z (24/63), past the 120-min bar at 14:58Z, with no
+recovery note after the 33rd/34th waves (sandbox death); pre-push
+re-check of main a6cde4b0 (15:02:19Z) shows no foreign claim on this
+battery. Inherited published state: 24/63 done, 24 LOSS(2), WIN 0
+(audit-ck15 24/24 PASS). In-flight at owner death (resume-safe cold,
+lost): 400849 + 397906 (r5 standard keys, gate partials unpublished).
+Plan: functional bridge (root docs + input + scripts + 24 done-key
+per-key raws + raw-k18cal pair) -> k18cal TAKEOVER3 bracket -> fixed
+audit 24/24 -> runner r6 relaunch (400849 + 397906 cold first, then
+the unmeasured keys in published priority order; maxpar 2,
+STOP_AT_WIN, budget 100000s, done-marker skip, setsid detached);
+publish-as-you-go. 12016 measurement ownership moves to the 1458z
+lane; a foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish before this session dies. 11x11
+empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
