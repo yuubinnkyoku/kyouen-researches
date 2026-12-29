@@ -1,0 +1,15 @@
+verify_evenTs: even-row law + anchors + odd-row structure (pin 447f639d)
+core s=[4, 6, 8, 10, 12, 14], HOLDOUT s=[16, 18], j<=30, z<=s+50, R>=1
+s= 4 [core] cells so far bad: S=0 A=0 even=0
+s= 6 [core] cells so far bad: S=0 A=0 even=0
+s= 8 [core] cells so far bad: S=0 A=0 even=0
+s=10 [core] cells so far bad: S=0 A=0 even=0
+s=12 [core] cells so far bad: S=0 A=0 even=0
+s=14 [core] cells so far bad: S=0 A=0 even=0
+s=16 [HOLDOUT] cells so far bad: S=0 A=0 even=0
+s=18 [HOLDOUT] cells so far bad: S=0 A=0 even=0
+
+TOTALS cells=187908 | anchors: S 5508 BAD 0, A 15048 BAD 0 | even-row law 86348 BAD 0
+odd structure: floors 24 BAD 0 | pure-windows 24 BAD 0 | deaths 20 BAD 0 | alive-through-cap BAD 0
+RESULT: ALL PASS
+exit=0

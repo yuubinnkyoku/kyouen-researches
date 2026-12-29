@@ -1,0 +1,61 @@
+verify_k3719_corrigendum (pin 447f639d)
+
+[C1] t=1(4): j_max violations (rows alive beyond predicted death)
+  t= 5 (1,m= 3): z0= 4 jm_pred= 3 -> ALIVE at j=4 head=2
+  t= 5 (1,m= 4): z0= 5 jm_pred= 4 -> ALIVE at j=5 head=1
+  t= 5 (1,m= 5): z0= 6 jm_pred= 5 -> ALIVE at j=6 head=2
+  t= 5 (1,m= 6): z0= 5 jm_pred= 5 -> ALIVE at j=6 head=1
+  t= 5 (1,m= 7): z0= 4 jm_pred= 5 -> ALIVE at j=6 head=0
+  t= 9 (1,m= 3): z0= 8 jm_pred= 5 -> ALIVE at j=6 head=4
+  t= 9 (1,m= 4): z0= 9 jm_pred= 6 -> ALIVE at j=7 head=3
+  t= 9 (1,m= 5): z0= 8 jm_pred= 5 -> ALIVE at j=6 head=4
+  t= 9 (1,m= 6): z0= 9 jm_pred= 6 -> ALIVE at j=7 head=3
+  t= 9 (1,m= 7): z0= 8 jm_pred= 5 -> ALIVE at j=6 head=2
+  t= 9 (1,m= 8): z0= 9 jm_pred= 6 -> ALIVE at j=7 head=1
+  t= 9 (1,m= 9): z0=10 jm_pred= 7 -> ALIVE at j=8 head=2
+  t= 9 (1,m=10): z0= 9 jm_pred= 7 -> ALIVE at j=8 head=1
+  t= 9 (1,m=11): z0= 8 jm_pred= 7 -> ALIVE at j=8 head=0
+  t=13 (1,m= 3): z0=12 jm_pred= 7 -> ALIVE at j=8 head=6
+  t=13 (1,m= 4): z0=13 jm_pred= 8 -> ALIVE at j=9 head=5
+  t=13 (1,m= 5): z0=12 jm_pred= 7 -> ALIVE at j=8 head=6
+  t=13 (1,m= 6): z0=13 jm_pred= 8 -> ALIVE at j=9 head=5
+  t=13 (1,m= 7): z0=12 jm_pred= 7 -> ALIVE at j=8 head=4
+  t=13 (1,m= 8): z0=13 jm_pred= 8 -> ALIVE at j=9 head=3
+  t=13 (1,m= 9): z0=12 jm_pred= 7 -> ALIVE at j=8 head=6
+  t=13 (1,m=10): z0=13 jm_pred= 8 -> ALIVE at j=9 head=3
+  t=13 (1,m=11): z0=12 jm_pred= 7 -> ALIVE at j=8 head=4
+  t=13 (1,m=12): z0=13 jm_pred= 8 -> ALIVE at j=9 head=3
+  t=13 (1,m=13): z0=14 jm_pred= 9 -> ALIVE at j=10 head=4
+  t=13 (1,m=14): z0=13 jm_pred= 9 -> ALIVE at j=10 head=3
+  t=13 (1,m=15): z0=12 jm_pred= 9 -> ALIVE at j=10 head=2
+  -> 27/27 predicted-death rows VIOLATED (alive); z0 BADs: 0
+
+[C3] hole A: (b,m)=(1,1) never checked; 'outside band -> PURE' false
+  t=5: (1,1) alive at line j in [0, 1, 2, 3, 4, 5]  (band=[2,6], m=1 outside)
+  t=9: (1,1) alive at line j in [0, 1, 2, 3, 4, 5]  (band=[2,10], m=1 outside)
+  t=13: (1,1) alive at line j in [0, 1, 2, 3, 4, 5]  (band=[2,14], m=1 outside)
+
+[C4] hole B: replica BAD=0 vs corrected check
+  t=5: replica BAD=0 (passes!), corrected BAD=4
+  t=9: replica BAD=0 (passes!), corrected BAD=8
+  t=13: replica BAD=0 (passes!), corrected BAD=12
+
+[C5] t=11 (3 mod 4) extrapolation failure, b=1, jcap=24
+  m= 2: z0=11 jm_pred= 5 jm_actual=5 (T jm'=6)
+  m= 3: z0=10 jm_pred= 6 jm_actual=6 (T jm'=7)
+  m= 4: z0=11 jm_pred= 7 jm_actual=7 (T jm'=8)
+  m= 5: z0=10 jm_pred= 6 jm_actual=6 (T jm'=7)
+  m= 6: z0=11 jm_pred= 7 jm_actual=7 (T jm'=8)
+  m= 7: z0=10 jm_pred= 6 jm_actual=8 (T jm'=9)  <-- FAIL
+  m= 8: z0=11 jm_pred= 7 jm_actual=9 (T jm'=10)  <-- FAIL
+  m= 9: z0=10 jm_pred= 6 jm_actual=8 (T jm'=9)  <-- FAIL
+  m=10: z0=11 jm_pred= 7 jm_actual=9 (T jm'=10)  <-- FAIL
+  m=11: z0=12 jm_pred= 8 jm_actual=10 (T jm'=11)  <-- FAIL
+  m=12: z0=11 jm_pred= 8 jm_actual=10 (T jm'=11)  <-- FAIL
+  -> 6/11 rows FAIL at t=11 (formula fitted at t=7 only)
+
+[C6] t=7 re-verification (K3713 scope), b=1..6, jcap=18
+  -> t=7: 0 failures / 53 in-band rows (K3713/K3719 t=7 UNHARMED)
+
+RESULT: see per-section counts above
+exit=0
