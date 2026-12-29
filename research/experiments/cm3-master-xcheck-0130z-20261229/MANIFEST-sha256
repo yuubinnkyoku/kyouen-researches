@@ -1,0 +1,22 @@
+MANIFEST-sha256 (cm3-master-xcheck-0130z-20261229, K3693 c=j-3 MASTER THEOREM third-party xcheck)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+target kit: research/experiments/cm3-theorem-2035z-20261228/ (2035z lane, K3693)
+verification: X1 verbatim rerun byte-exact vs published outputs (6/6 sha256 match: 70,422 + 25,752 + 7,854 cells, 29,920 + 16,072 steps, slices 666+642+478); X2 independent row-profile classifier vs raw engine 331,318 cells BAD=0 (windows beyond the authors' in every dimension: b<=16/m<=34/j<=13/z<=48 contiguous + deep-b b in {20,30,40} + deep-j j<=20 + rider b=1 m<=60 + far-z z<=110 + zstar-boundary rows) + engine differential 4,372 states BAD=0 (naive reimplementation); X3 independent proof (R strong induction + signature class system + shift table + constructive signature-space coverage): slice A 1,262+87, slice S 1,224+78, shift table 1,697 checks/82 groups, claim-from-classes 290,178, window steps 1,456,863 (4 expanding windows, signature saturation 1,015), constructive coverage 1,016 satisfiable combos (cross-witness opts identity) / 106,504 unsatisfiable, ALL BAD=0. Self-contained clean-copy rerun: all 9 outputs byte-exact.
+
+5079e3e96dbdc5499166dedfeb0494d247e348beb85754e0d3a055e97ea05860  NOTES-xcheck.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+c75cd56c2f5be558c97f89b1c0a0bf76f64d3d7f3e5ff5cd0c1cd2b5a2e7e365  x2_diffcheck.py
+8c687adf342512c7a8083057ef4a02193b010ee06eda58766a7a9145867a78df  naive_engine.py
+4865ad64ef500d30fcdd9b6258d4cf6dad926a436e1c5e55eef5202cf93787ad  x3_prove.py
+60b2f195433a420523fedb8f840b3d74371af987cee65e850257b28487b4876e  their-verbatim/check_cm3.py
+c31770d74a180dcc58121982ae58f50035f29c0c6cea5b5fd3aded02d35f3019  their-verbatim/prove_cm3.py
+feab60e0479cf794d7cf1ec5c1b051017cfa09832aa377e3a8aed0d7a6c7730d  their-verbatim/prove_slices.py
+5926138d7477591dc2473bbae93751147261c9d0916bad585c794f921bc2ddcb  output/x1-check_cm3_main.txt
+9297d63e9745e067710489d03c2405823a58e8cc12ba2acd1e2162e965be59ff  output/x1-check_cm3_hi_b.txt
+b91aed01a97d0d87faf2ad2bc8d0b93cc243b0a1032d34e4e7ee860fdc4bf694  output/x1-check_cm3_far_z.txt
+1e31521d0368f624d0ea793649a12671e15dc0e9c039bb9e83d16f21e3726a0d  output/x1-prove_cm3_grid.txt
+080f54ced88ee7e600ffc80c5429cdc5783ae63cd733f304f77fffa86a1c1436  output/x1-prove_cm3_far.txt
+0990aa4945275e12ece19739de2865829e77a4a254f8709b53769e77f8b5385c  output/x1-prove_slices.txt
+7dc17e83289c02100ff1d3d668b959dd10295a8648fc7af6f3575731f7c8bb07  output/x2_diffcheck.txt
+19bf1e75e7c9d9ff2b39b42b4ccb66553f86ecf83673f89106bb0988ea618b1f  output/engine_diff.txt
+6032432ce291a9e261f7e5149c3bbd77fd66b51d3a26720aaed74404d59d6f92  output/x3_prove.txt

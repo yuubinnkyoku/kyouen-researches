@@ -1,0 +1,14 @@
+P1 slice A window closure: cells=1262 BAD=0
+P1 slice A class coverage: combos=87 BAD=0
+P2 slice S window closure: cells=1224 BAD=0
+P2 slice S class coverage: combos=78 BAD=0
+P3a shift table: checks=1697 groups=82 BAD=0
+P3b claim-from-classes: cells=290178 BAD=0
+P3c window b<=8 m<=20 j<=9 z<=28: cells=37990 BAD=0 sigs=1015 grew=True
+P3c window b<=12 m<=26 j<=11 z<=36: cells=108780 BAD=0 sigs=1015 grew=False
+P3c window b<=16 m<=34 j<=13 z<=48: cells=290178 BAD=0 sigs=1015 grew=False
+P3c window b<=24 m<=50 j<=16 z<=64: cells=1019915 BAD=0 sigs=1015 grew=False
+P3c saturated signature count=1015
+P3d constructive coverage: satisfiable=1016 unsatisfiable=106504 BAD=0
+X3 TOTAL BAD=0
+ALL PASS
