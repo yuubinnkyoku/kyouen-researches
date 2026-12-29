@@ -378,3 +378,14 @@
   bar). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 04:00Z ck42 (0314z lane, r13): +933332 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 10,343,450 4/4 result=2, third A/B
+  pair-identical 12,443,589 clean, legal 107=107; cold first
+  measurement) -> 29/62, 29 LOSS(2), WIN 0; fixed audit 29/29 PASS
+  0 FAIL (audit-ck42-0314z.log). 779658 cold launched (r13 maxpar
+  2). 962184 in flight: gate pp1-pp4 node-exact 14,237,668 4/4
+  result=2 (byte-identical to the ck41 record - fresh-cold
+  reproducibility of the third-escalation key confirmed), third A/B
+  @15M + A30/B30 @30M escalation running. 11x11 UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
