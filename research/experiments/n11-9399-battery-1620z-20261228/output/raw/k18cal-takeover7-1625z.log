@@ -1,0 +1,22 @@
+k18cal TAKEOVER7-1625Z bracket (1625z long-term lane, 9399 takeover7)
+command: bash scripts/k18cal_9399.sh TAKEOVER7
+(3 node invocations; UNDICI-EHPA experimental warnings and
+2x "# forbidden quadruples: 95670" on stderr/stdout; console tail:)
+K18CAL_TAKEOVER7 17:32:11Z
+
+bracket rows appended to output/raw/raw-k18cal-gate.txt (+2) and
+output/raw/raw-k18cal-third.txt (+1), both files republished with
+this commit:
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,16,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,11.33,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+
+pins: gate 88,0,15000000,2,2794769 node-exact both passes; third
+third,k18cal,5,88,88,2,3206199,1825665 ttOverwrites=66792. PASS.
+
+Pre-stake note: this lane also ran the same bracket once in a
+pre-stake sandbox sanity run (16:39:58Z, pre-37th-wave bridge copy,
+rows NOT published, NOT appended to any published file):
+gate pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199 /
+ttHits 1,825,665 / ttOverwrites 66,792 clean. Same-host determinism
+across the 37th-wave sandbox reset.

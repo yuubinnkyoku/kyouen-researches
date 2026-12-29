@@ -343,3 +343,35 @@ owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover7 (1625z long-term lane, 2026-12-29 ~17:35Z) - RESULTS
+
+- Re-bridge after the 37th wave (the pre-stake bridge was wiped with
+  the sandbox ~17:05-17:25Z; stake pushed first at 17:28Z from a fresh
+  fetch): 80/80 git-blob-SHA-1-exact (root docs 6 + input 3 + scripts
+  11 + done-14 per-key raws 56 + raw-k18cal pair 2 + reference logs
+  2), verified against the main listing SHAs with local hashlib.
+  Engine pins sha256-verified locally (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-9399
+  5800cd5616e1).
+- k18cal TAKEOVER7-1625Z bracket PASS 17:32:11Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall 16/14s); third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean (wall
+  11.33s) (k18cal-takeover7-1625z.log; rows appended to the
+  raw-k18cal pair, both files republished with this commit).
+- Fixed audit 14/14 PASS 0 FAIL (audit-takeover7-1625z.log, direct
+  kit-root invocation of the fixed audit_9399.py; 49 keys remain,
+  headed by 323428 + 298366 + 300585).
+- Runners launched 17:32:17Z / 17:32:18Z (setsid detached,
+  STOP_AT_WIN, single instance verified via /proc scan - one
+  measure_one per key, no duplicates): the dedicated 323428 ladder
+  (ladder-323428-1418z.sh: cold ladder per
+  323428-next-lane-plan-0205z.md -> supp60-323428-resume.sh) + runner
+  r11 (parallel_slice_9399_r7.sh budget 100000s, maxpar 2; 298366 +
+  300585 cold in flight). 3 node processes on 2 cores, within the
+  ~4-parallel lane guideline.
+- 9399 measurement ownership: 1625z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
