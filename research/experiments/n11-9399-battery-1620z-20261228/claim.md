@@ -463,3 +463,31 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 39th-wave recovery2 - re-bridge + RECOVERY bracket + audit (1943z long-term lane, 2026-12-29, 20:56Z)
+
+- Post-reset re-bridge complete: kit essential set fetched from
+  main 1046a5af and verified blob-exact against the repo listing:
+  82/82 match, 0 mismatch (bridge/raw listing 138 paths; the 56
+  historical raw logs are re-fetchable evidence, not needed to run).
+- k18cal RECOVERY-1943Z bracket PASS on the re-bridged kit
+  (k18cal-recovery2-1943z.log): gate pp1/pp2 both node-exact
+  2,794,769 result=2 @15M cap; third 3,206,199/1,825,665
+  ttOverwrites=66,792 clean - identical to the lane pins, proving
+  engine + protocol determinism survived the 39th-wave wipe.
+  Raw rows appended to raw-k18cal-gate.txt / raw-k18cal-third.txt.
+- Fixed audit re-run on the re-bridged kit: 14/14 PASS, FAIL=0
+  (audit-recovery2-1943z.log). done-keys=14, 14 LOSS(2), WIN 0.
+  REMAINING 49 keys, flagship first: 323428 298366 300585 276623
+  280001 ...
+- Runners relaunched (setsid detach): ladder-323428-1418z.sh
+  (323428 cold ladder -> supp60 per the 0205z next-lane plan;
+  runner-ladder-1943z.log) and r13 (STOP_AT_WIN=1, maxpar 1,
+  budget 100000s, 298366 cold first; runner-r13.log). 323428 is
+  the trap-key flagship: two-impl LOSS(2) resolution via supp60
+  gate c1-c4 @60M per the 12741 record pattern.
+  Publish-as-you-go.
+- 9399 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
