@@ -1,0 +1,369 @@
+{
+ "kit": "caps-d1-tier-20261229",
+ "candidate_k": "K8090",
+ "all_pass": true,
+ "gates": {
+  "E1_chain_identity": {
+   "pass": true,
+   "detail": {
+    "points": 880,
+    "bad": 0
+   }
+  },
+  "E2_phi1_champion": {
+   "pass": true,
+   "detail": {
+    "races": 110,
+    "bad": 0
+   }
+  },
+  "E3_d1_gap_closed_form": {
+   "pass": true,
+   "detail": {
+    "points": 168,
+    "bad": 0,
+    "min": 28,
+    "min_at": [
+     [
+      3,
+      3
+     ]
+    ]
+   }
+  },
+  "E4_global_top3_enumeration": {
+   "pass": true,
+   "detail": {
+    "races": 24,
+    "bad": 0,
+    "fail_rows": []
+   }
+  },
+  "E5_top2_top3_margins": {
+   "pass": true,
+   "detail": {
+    "points": 168,
+    "badH": 0,
+    "badJ": 0,
+    "H_min": 12,
+    "H_min_at": [
+     [
+      3,
+      3
+     ]
+    ],
+    "J_min_t>=4": 17,
+    "J_min_at": [
+     [
+      4,
+      3
+     ]
+    ],
+    "J_t3_all_-4": true
+   }
+  },
+  "E6_intrusion_counts": {
+   "pass": true,
+   "detail": {
+    "points": 715,
+    "bad": 0,
+    "ties": 0,
+    "n2_law_bad": 0
+   }
+  },
+  "E7_spine_gap_chain": {
+   "pass": true,
+   "detail": {
+    "gap_identity_points": 1428,
+    "bad": 0
+   }
+  },
+  "E8a_K8051_crit_regression": {
+   "pass": true,
+   "detail": {
+    "points": 880,
+    "bad": 0
+   }
+  },
+  "E8b_K8051_rank_regression": {
+   "pass": true,
+   "detail": {
+    "races": 24,
+    "bad": 0
+   }
+  },
+  "E8c_K8053_q4_top6_regression": {
+   "pass": true,
+   "detail": {
+    "races": 4,
+    "bad": 0
+   }
+  },
+  "E8d_K8052_A_regression": {
+   "pass": true,
+   "detail": {
+    "points": 110,
+    "bad": 0
+   }
+  },
+  "E9_t1_tier": {
+   "pass": true,
+   "detail": {
+    "points": 130,
+    "bad_rho_range": 0,
+    "bad_criterion": 0,
+    "enum_races": 24,
+    "bad_enum": 0,
+    "winner_map_by_w": {
+     "3": {
+      "B1": 13
+     },
+     "4": {
+      "B1": 13
+     },
+     "5": {
+      "B1": 13
+     },
+     "6": {
+      "B1": 13
+     },
+     "7": {
+      "B1": 13
+     },
+     "8": {
+      "B1": 13
+     },
+     "9": {
+      "B1": 13
+     },
+     "10": {
+      "B1": 13
+     },
+     "11": {
+      "B1": 13
+     },
+     "12": {
+      "B1": 13
+     }
+    }
+   }
+  },
+  "E10_t1_wide_winner_scan": {
+   "pass": true,
+   "detail": {
+    "points": 1001,
+    "winners": {
+     "B1": 1001,
+     "A": 0,
+     "TIE": 0
+    },
+    "n3_gt_n2_bad": 0,
+    "min_gap2_minus_rho": 12
+   }
+  },
+  "E11_lemmaW_gap2_ge_s": {
+   "pass": true,
+   "detail": {
+    "points": 1044,
+    "bad_identity": 0,
+    "bad_ineq": 0,
+    "gap2_eq_s_at": [
+     [
+      3,
+      3
+     ]
+    ],
+    "bad_ab2c": 0,
+    "bad_t4": 0,
+    "bad_G2_gt_s": 0,
+    "corner_parity": true,
+    "T1_minus_A_min": 12,
+    "T1_minus_A_min_at": [
+     [
+      3,
+      3
+     ]
+    ]
+   }
+  }
+ },
+ "report": {
+  "E1": {
+   "points": 880,
+   "bad": 0
+  },
+  "E2": {
+   "races": 110,
+   "bad": 0
+  },
+  "E3": {
+   "points": 168,
+   "bad": 0,
+   "min": 28,
+   "min_at": [
+    [
+     3,
+     3
+    ]
+   ]
+  },
+  "E4": {
+   "races": 24,
+   "bad": 0
+  },
+  "E5": {
+   "points": 168,
+   "badH": 0,
+   "badJ": 0,
+   "H_min": 12,
+   "H_min_at": [
+    [
+     3,
+     3
+    ]
+   ],
+   "J_min_t>=4": 17,
+   "J_min_at": [
+    [
+     4,
+     3
+    ]
+   ]
+  },
+  "E6": {
+   "points": 715,
+   "bad": 0,
+   "ties": 0,
+   "n2_law_bad": 0
+  },
+  "E7": {
+   "gap_identity_points": 1428,
+   "bad": 0
+  },
+  "E8a": {
+   "points": 880,
+   "bad": 0
+  },
+  "E8b": {
+   "races": 24,
+   "bad": 0
+  },
+  "E8c": {
+   "races": 4,
+   "bad": 0
+  },
+  "E8d": {
+   "points": 110,
+   "bad": 0
+  },
+  "E9": {
+   "points": 130,
+   "bad_rho_range": 0,
+   "bad_criterion": 0,
+   "enum_races": 24,
+   "bad_enum": 0,
+   "winner_map_by_w": {
+    "3": {
+     "B1": 13
+    },
+    "4": {
+     "B1": 13
+    },
+    "5": {
+     "B1": 13
+    },
+    "6": {
+     "B1": 13
+    },
+    "7": {
+     "B1": 13
+    },
+    "8": {
+     "B1": 13
+    },
+    "9": {
+     "B1": 13
+    },
+    "10": {
+     "B1": 13
+    },
+    "11": {
+     "B1": 13
+    },
+    "12": {
+     "B1": 13
+    }
+   }
+  },
+  "n2_table_w3": {
+   "4": 2,
+   "5": 3,
+   "6": 3,
+   "7": 4,
+   "8": 4,
+   "9": 5,
+   "10": 5,
+   "11": 6,
+   "12": 6,
+   "13": 7,
+   "14": 7,
+   "15": 8,
+   "16": 8,
+   "17": 9,
+   "18": 9,
+   "19": 10,
+   "20": 10,
+   "21": 11,
+   "22": 11,
+   "23": 12,
+   "24": 12,
+   "25": 13,
+   "26": 13,
+   "27": 14,
+   "28": 14,
+   "29": 15,
+   "30": 15,
+   "31": 16,
+   "32": 16,
+   "33": 17,
+   "34": 17,
+   "35": 18,
+   "36": 18,
+   "37": 19,
+   "38": 19,
+   "39": 20,
+   "40": 20
+  },
+  "E10": {
+   "points": 1001,
+   "winners": {
+    "B1": 1001,
+    "A": 0,
+    "TIE": 0
+   },
+   "n3_gt_n2_bad": 0,
+   "min_gap2_minus_rho": 12
+  },
+  "E11": {
+   "points": 1044,
+   "bad_identity": 0,
+   "bad_ineq": 0,
+   "gap2_eq_s_at": [
+    [
+     3,
+     3
+    ]
+   ],
+   "bad_ab2c": 0,
+   "bad_t4": 0,
+   "bad_G2_gt_s": 0,
+   "T1_minus_A_min": 12,
+   "T1_minus_A_min_at": [
+    [
+     3,
+     3
+    ]
+   ]
+  }
+ }
+}
