@@ -116,3 +116,9 @@
   5,720,678); legal 106=106. 11/63 done, 10 LOSS(2) + 1
   INDET-at-30M, WIN 0. 409502 + 409611 in flight. Fixed audit
   11/11 PASS 0 FAIL.
+- 06:54:08Z KEY_DONE 409502: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 6,001,863 4/4 result=2; third A/B
+  pair-identical 7,161,347 clean (ttHits 3,603,501, ttOv
+  2,968,979); legal 106=106. 12/63 done, 11 LOSS(2) + 1
+  INDET-at-30M, WIN 0. 409611 + 409717 in flight. Fixed audit
+  12/12 PASS 0 FAIL.
