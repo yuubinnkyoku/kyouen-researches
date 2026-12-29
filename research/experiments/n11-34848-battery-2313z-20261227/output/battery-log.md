@@ -625,3 +625,13 @@
   main unchanged. 11x11 UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+- 13:56Z ck54 (1230z lane, r19): +889973 LOSS(2) @15M standard
+  clean (gate pp1-pp4 node-exact 8,015,570 4/4 result=2, third
+  A/B pair-identical 9,490,138 ttHits 4,788,031 ttOv 5,295,838
+  clean, legal 110=110; cold re-measure of the 33rd-wave-lost
+  key) -> 46/62, 46 LOSS(2), WIN 0; fixed audit 46/46 PASS 0
+  FAIL (audit-ck54-1355z.log). 920694 + 574231 in flight (r19
+  maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
