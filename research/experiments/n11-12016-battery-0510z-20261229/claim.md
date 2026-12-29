@@ -249,3 +249,20 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## ck20 (1719z lane, 2026-12-29 ~19:07Z) - RESULTS
+
+- +411924 LOSS(2) @15M standard clean - DETERMINISM WITNESS:
+  gate pp1-pp4 node-exact 3,629,092 4/4 result=2, third A/B
+  pair-identical 4,198,999 / ttHits 2,288,966 clean, legal
+  109=109 - every number matches the 1458z lane's 15:48:33Z
+  unpublished local KEY_DONE observation that was lost in the
+  35th wave; the cold re-measure reproduces it node-for-node
+  across lanes and waves. -> 33/63, 33 LOSS(2), WIN 0.
+- Fixed audit 33/33 PASS 0 FAIL (audit-ck20-1719z.log). Runner
+  r7 continues on 410997 (maxpar 1).
+- 12016 measurement ownership stays with the 1719z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
