@@ -1,0 +1,166 @@
+{
+  "synthetic": {
+    "synthetic": 180,
+    "full_states": 37526,
+    "compressed_states": 21476
+  },
+  "hard": [
+    {
+      "S": [
+        60,
+        27
+      ],
+      "n": 119,
+      "min_degree": 118,
+      "max_degree": 118,
+      "edges": 7021
+    },
+    {
+      "S": [
+        0,
+        12,
+        20,
+        60,
+        93
+      ],
+      "n": 98,
+      "min_degree": 95,
+      "max_degree": 97,
+      "edges": 4750
+    },
+    {
+      "S": [
+        10,
+        12,
+        20,
+        26,
+        60,
+        93
+      ],
+      "n": 87,
+      "min_degree": 84,
+      "max_degree": 86,
+      "edges": 3735
+    }
+  ],
+  "small": {
+    "no_core": 53,
+    "matched": 26,
+    "full_states": 283,
+    "compressed_states": 277
+  },
+  "examples": [
+    {
+      "S": [
+        18,
+        0,
+        12,
+        22,
+        15
+      ],
+      "V": [
+        5,
+        9,
+        14,
+        17
+      ],
+      "X": [],
+      "value": 0,
+      "full": 9,
+      "compressed": 6,
+      "types": 1,
+      "components": 2
+    },
+    {
+      "S": [
+        24,
+        11,
+        14,
+        16,
+        18
+      ],
+      "V": [
+        1,
+        5,
+        12,
+        15
+      ],
+      "X": [],
+      "value": 1,
+      "full": 12,
+      "compressed": 9,
+      "types": 2,
+      "components": 3
+    }
+  ],
+  "family": [
+    {
+      "m": 2,
+      "g": 1,
+      "states": 16,
+      "types": 1,
+      "components": 2,
+      "full_lower_bound": 16
+    },
+    {
+      "m": 4,
+      "g": 1,
+      "states": 50,
+      "types": 1,
+      "components": 4,
+      "full_lower_bound": 256
+    },
+    {
+      "m": 8,
+      "g": 1,
+      "states": 210,
+      "types": 1,
+      "components": 8,
+      "full_lower_bound": 65536
+    },
+    {
+      "m": 16,
+      "g": 1,
+      "states": 1122,
+      "types": 1,
+      "components": 16,
+      "full_lower_bound": 4294967296
+    },
+    {
+      "m": 32,
+      "g": 1,
+      "states": 7106,
+      "types": 1,
+      "components": 32,
+      "full_lower_bound": 18446744073709551616
+    }
+  ],
+  "anchor_counterexample": [
+    {
+      "E": [
+        [
+          1,
+          2
+        ]
+      ],
+      "g0": 1,
+      "g1": 1,
+      "g": 0
+    },
+    {
+      "E": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "g0": 1,
+      "g1": 1,
+      "g": 2
+    }
+  ]
+}
