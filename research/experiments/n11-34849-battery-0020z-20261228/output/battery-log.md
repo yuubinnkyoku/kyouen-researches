@@ -595,3 +595,18 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right;
   check.py/build.py not run (PC unreachable, scheduled task).
+
+- 03:35Z ck34 (r12, 0158z lane): keys 61/62 - +1980 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 11,466,277 4/4 result=2,
+  third A/B pair-identical 13,454,332 clean result=2; legal 107=107
+  PASS. Cold first measurement.) +225852 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,862,224 4/4 result=2, third A/B
+  pair-identical 11,643,895 clean result=2; legal 111=111 PASS. Cold
+  first measurement.) 61 LOSS(2), WIN 0. Fixed audit 61/61 PASS 0 FAIL
+  (audit-ck34-0158z.log). 117154 in flight (last unmeasured key,
+  launched 03:29:12Z, runner r12 maxpar 2). Corrigendum: the ~02:59Z
+  env-reset wave is the 25th (the 03:07Z recovery entry and its commit
+  message mislabeled it 24th; the 0016z lane's 24th was ~01:12Z). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right;
+  check.py/build.py not run (PC unreachable, scheduled task).
