@@ -81,3 +81,11 @@ Machine speed note (this sandbox generation): ~46k dfs-nodes/s single-threaded
 
 In flight at this writing: 8x8 k=7 rep full run (calibration, expect UNSAT s_8=8);
 after it: 11x11 k=8 span chunked grind (roots 0-2 and 3-5, two processes).
+
+## 8x8 k=7 rep v2 partial rerun (2026-12-29, killed by operator to prioritize the 11x11 grind)
+
+root 0 done: nodes=5,860,773 witnesses=0 elapsed=488.9s (2 processes sharing 2 cores)
+  -> EXACT match with the pre-reset session's root 0 (5,860,773 nodes / 422.2s solo):
+     the v2 refactor reproduces the killed v1 run's per-root node count exactly. PASS
+Run killed by operator after root 0 (roots 1-9 deferred to a later session; expected
+UNSAT since s_8=8 (K0032) - this is calibration only, no new value claim).
