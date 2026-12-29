@@ -505,3 +505,16 @@
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right; check.py/build.py
   not run (PC unreachable, scheduled task).
+
+- 00:20Z ck30 (r10, 2254z lane): keys 53/62 - +795253 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 8,024,940 4/4 result=2, third
+  A/B pair-identical 9,559,018 clean result=2; legal 110=110 PASS. Cold
+  re-measurement of the r9 wave-loss key.) +710278 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 3,898,438 4/4 result=2, third
+  A/B pair-identical 4,508,556 clean result=2; legal 111=111 PASS. Cold
+  first measurement.) 53 LOSS(2), WIN 0. Fixed audit 53/53 PASS 0 FAIL
+  (audit-ck30-2254z.log). 894313 (third phase) + 597840 in flight
+  (runner r10, maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right; check.py/build.py not run (PC unreachable,
+  scheduled task).
