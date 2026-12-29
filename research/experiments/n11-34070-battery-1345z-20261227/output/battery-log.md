@@ -542,3 +542,8 @@
   rows per the 947460 gate60-escalation fix 674e94be). 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 01:10Z 956122 supp60 c2 evidence-protection partial (0016z lane):
+  c2 @60M gate LOSS(2) node-exact 30,912,577 == c1 (done 01:06:40Z,
+  2/4 concordant). c3 in flight. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
