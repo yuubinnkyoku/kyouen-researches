@@ -1,0 +1,12 @@
+PASS gate pp1: pub(cap,tag,res,nodes)=(15000000, 'pp1', 1, 6310603) xcheck=(15000000, 'pp1', 1, 6310603)
+PASS gate pp2: pub(cap,tag,res,nodes)=(15000000, 'pp2', 1, 6310603) xcheck=(15000000, 'pp2', 1, 6310603)
+PASS gate pp3: pub(cap,tag,res,nodes)=(15000000, 'pp3', 1, 6310603) xcheck=(15000000, 'pp3', 1, 6310603)
+PASS gate pp4: pub(cap,tag,res,nodes)=(15000000, 'pp4', 1, 6310603) xcheck=(15000000, 'pp4', 1, 6310603)
+PASS third A: pub(cap,tag,res,nodes,ttHits,ttOv)=(15000000, 'A', 1, 7289056, 4027191, 3096079) xcheck=(15000000, 'A', 1, 7289056, 4027191, 3096079)
+PASS third B: pub(cap,tag,res,nodes,ttHits,ttOv)=(15000000, 'B', 1, 7289056, 4027191, 3096079) xcheck=(15000000, 'B', 1, 7289056, 4027191, 3096079)
+PASS legal probe: pub=88 xcheck=88
+PASS third pair-identical(A/B, wall excluded): A=['383911', '5', '88', '88', '1', '7289056', '4027191', '1152930309289869312', '536870912', 'clean', 'quads=95670', 'ttOverwrites=3096079', 'memoPower=22\n'] B=['383911', '5', '88', '88', '1', '7289056', '4027191', '1152930309289869312', '536870912', 'clean', 'quads=95670', 'ttOverwrites=3096079', 'memoPower=22\n']
+XCHECK_SUMMARY checks=8 PASS=8 FAIL=0
+NOTE: this is a fresh-cold third-party re-measurement on a different lane/host (1230z);
+published source: n11-10897-battery-1910z-20261228 ck13 (7bf98e0a) raws; engine pins
+sha256-verified identical (jsreplay 845856175d / third_impl 08ea958ff59c).
