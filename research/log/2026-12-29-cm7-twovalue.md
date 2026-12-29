@@ -141,3 +141,25 @@ K3727 出版後、次課題 (b) の前半として even-s T_s 左部の偶数行
   出版。K3727 に relation 追記。残るは even-s 奇数行
   (K3717 t 奇 oracle collapse + 異常行 atlas) の法則化で、
   これができれば even-s 側も合同 R 帰納で閉じる。
+
+## even-s 奇数行の collapse 帯 (同セッション続き7、K3729)
+
+K3728 出版後、even-s 奇数行を真の t 奇 oracle (K3717、
+ρ=2j+z+1−s) と比較する逸脱地図を作成した。
+
+- 逸脱地図 (map_oddrows_evens.py): 奇数行 m∈[3,s+1] の逸脱は
+  ちょうど j ≥ j₀(m) = (s+1−m)/2 で発生 (m+2j が s+1 に達する
+  点)。j < j₀ では完全 collapse。
+- 帯法則 (verify_oddrows_band.py): 20,920 セル (s=6..18 core +
+  20,22,24 純ホールドアウト、z≤s+46、R≥1) BAD=0。
+- sharpness (verify_band_sharp.py): s=6..24 の全奇数行が j=j₀
+  で実際に逸脱 (境界は保守的でない)。
+- パリティ障害: 鋭い吸収補題の ρ≡z (2) が s 偶では常に不成立
+  (ρ≡z+1)。s 奇の全 j collapse (K3727) の機構が使えず、j₀ から
+  窓が開く。帯内 collapse の機構は未解決。
+- 窓の atlas (probe_oddrows_z / probe_oddrows_vals): 逸脱 z 集合は
+  すべて初期区間。値は PURE(1)/ECHO(s−j,1)/ECHO(s−1−j,0)/
+  FIT@(s−j)/FIT1(s+1−j) 族 (m mod 4 × j パリティ × s mod 4 依存)。
+  完全 law map は次課題。A 子が偶数行 (K3728) なので、窓は
+  C 鎖 + 合同 R 帰納で閉じる見通し。
+- K3729 (kind: empirical-law, status: holdout-verified) として出版。

@@ -288,3 +288,30 @@ j≤s+4、z≤s+46、R≥1) BAD=0。z≤300 拡張スポットチェック
 の法則化が前提 (s 奇の K3727 map と同じ相互循環)。残る課題:
 even-s 奇数行 (K3717 t 奇 oracle への collapse + 異常行 atlas、
 probe_even_left2.txt 参照)。
+
+## 15. even-s 奇数行の collapse 帯と異常窓 atlas (K3729)
+
+K3728 の直後に even-s 奇数行を atlas 化し、帯法則を確立した
+(K3729、kind: empirical-law, status: holdout-verified)。
+
+**帯法則**: 奇数行 m∈[1,s−1] は j < j₀(m) = (s+1−m)/2 で
+oracle 行 A_{s+1}(j+1,z) (ρ≥0) / LB(ρ) (ρ<0) に完全 collapse。
+20,920 セル (s=6..18 core + 20,22,24 純ホールドアウト) BAD=0。
+境界は sharp: 全奇数行 m∈[3,s−1]∪{s+1} が j=j₀ で実際に逸脱
+(s=6..24 で機械確認)。
+
+**パリティ障害**: 鋭い吸収補題の条件 ρ≡z (2) は s 偶では
+ρ=2j+z+1−s≡z+1 となり常に不成立。s 奇 (K3727) の全 j collapse
+の機構が使えず、j₀ (=m+2j が s+1 に達する点) から窓が開く。
+帯内で collapse が成立する機構は未解決 (次課題)。
+
+**窓の atlas** (s=8..12、probe_oddrows_z / probe_oddrows_vals):
+- 逸脱 z 集合はすべて初期区間 (z ≤ s−j+[j 奇] または偶数
+  z ≤ s−1−j)。
+- 逸脱値の族: PURE(1) (m=s+1, j 偶)、ECHO(s−j, 1) (j 偶,
+  m≡3 (4))、ECHO(s−1−j, 0) (j 奇の一部)、FIT@(s−j) (1/2/1、
+  j 偶, m≡1 (4), m<s+1)、FIT1(s+1−j) (j 奇の一部)。
+  m mod 4 × j パリティ × s mod 4 依存の完全 law map は未完成。
+- 窓内の行は C 子鎖で帰納生成可能: A 子は偶数行 (K3728)、
+  C 子は j−1 (帯内は oracle)、z 手は自分の z−1。onset 列から
+  順に決まり、K3727 型の合同 R 帰納 (even-s 版) が組める見通し。
