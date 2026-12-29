@@ -1,0 +1,4 @@
+RUN1 k in {9,10,11} s<=36 exhaustive closure: 27597 fails: 0 time 0.6s
+RUN2 balanced families M 1..60: 670736 fails: 0 distinct sigs: 9995 time 36.5s
+RUN3 near-max sweep M 6..60: 2084720 fails: 0 distinct sigs: 25642 time 97.6s
+RUN4 fuzz 3000 (k in {9,10,11}, piles <=60): 3000 fails: 0
