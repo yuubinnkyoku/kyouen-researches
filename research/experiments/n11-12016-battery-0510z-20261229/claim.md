@@ -92,3 +92,38 @@ battery).
   this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover2 stake (1113z long-term lane, 2026-12-29, 11:22Z): orphan
+takeover - the 0510z owner went silent after the 06:29:22Z ck2 (6/63,
+6 LOSS(2), WIN 0), ~4h53m silent vs the 120-min bar, with no
+wave-recovery note from that lane since the 28th-wave recovery2
+(06:01Z); its sandbox died in a later env-reset wave with 412106
+(30M battery, b1/b2 node-exact 19,795,428 res=2 observed locally,
+unpublished) + 274304 (cold) in flight, both resume-safe cold.
+Pre-push re-check at main 4fb41dca (11:15:10Z): 0 commits touching
+this kit since ck2 except the 0954z audit ROOT fix 427c0279; no
+foreign claim. Fleet at stake: 34849 COMPLETE 62/62 (0909z), 34848
+= 0954z (45/62, 31st-wave recovery note 980fe2bf 10:54Z), 34070 =
+0954z (29/62, same note), 6526 = 0909z (25/63, ck20 0b67081f
+10:58Z), 10897 = 1050z (23/63, takeover4 evidence 80e55544
+11:08Z), 11868 = 1110z (12/63, takeover5 stake b57958bc
+11:12:53Z), 9399 = 1115z (9/63, takeover5 stake 4fb41dca
+11:15:10Z). Bridge 54/54 files git-blob-SHA-1-exact (scripts 8 +
+input 2 + root docs 4 + output/raw 40; history slice/runner/audit
+logs included in this bridge); engine pins sha256-verified
+(jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+ece228430fce / keys-12016 0417ff4f). k18cal TAKEOVER2 bracket PASS
+11:19:18Z (gate pp1/pp2 node-exact 2,794,769 result=2 both passes,
+wall 14s/14s; third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+66,792 clean). Fixed audit 6/6 PASS 0 FAIL (audit-takeover-1113z.log,
+ROOT-fixed audit_12016.py run directly from scripts/). Plan: runner
+r4 relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, done-marker
+skip, setsid detached) on 412106 + 274304 cold first (412106
+re-enters the 30M battery; deterministic re-measure expected to
+re-derive b1/b2 node-exact 19,795,428 res=2), then the unmeasured
+keys in published priority order; publish-as-you-go ck3+ per key
+completion. 12016 measurement ownership moves to the 1113z lane; a
+foreign publish on this battery triggers yield; RELEASED-on-death
+if no next publish before this session dies. 11x11 empty board
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
