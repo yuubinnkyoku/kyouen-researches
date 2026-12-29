@@ -298,3 +298,15 @@
   LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+- 00:55Z ck38 (0016z lane, r11): +852227 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,610,802 4/4 result=2, third A/B
+  pair-identical 11,385,204 clean, legal 113=113; cold re-measure of
+  the r10 in-flight key lost unpublished with the 2050z sandbox) +
+  949685 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+  5,850,191 4/4 result=2, third A/B pair-identical 6,901,691 clean,
+  legal 113=113; cold re-measure of the r10 in-flight key) -> 23/62,
+  23 LOSS(2), WIN 0; fixed audit 23/23 PASS 0 FAIL
+  (audit-ck38-0016z.log). 961769 + 961880 cold launched (r11 maxpar
+  2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
