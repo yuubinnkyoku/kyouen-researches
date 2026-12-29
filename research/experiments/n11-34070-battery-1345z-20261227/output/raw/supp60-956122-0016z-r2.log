@@ -1,0 +1,54 @@
+SUPP60_956122_RESUME 01:14:34Z
+GATE60 956122 c1 already-present skip
+GATE60 956122 c2 already-present skip
+supp60-956122-resume.sh: line 38: /home/user/work/n11-34070-battery-1345z-20261227/input/gate-956122.csv: No such file or directory
+# forbidden quadruples: 95670
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/home/user/work/n11-34070-battery-1345z-20261227/input/gate-956122.csv'
+    at Object.readFileSync (node:fs:440:20)
+    at Object.<anonymous> (/home/user/work/n11-34070-battery-1345z-20261227/scripts/jsreplay.js:485:20)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/user/work/n11-34070-battery-1345z-20261227/input/gate-956122.csv'
+}
+
+Node.js v22.23.5
+GATE60 956122 c3 done 01:14:35Z
+supp60-956122-resume.sh: line 38: /home/user/work/n11-34070-battery-1345z-20261227/input/gate-956122.csv: No such file or directory
+# forbidden quadruples: 95670
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/home/user/work/n11-34070-battery-1345z-20261227/input/gate-956122.csv'
+    at Object.readFileSync (node:fs:440:20)
+    at Object.<anonymous> (/home/user/work/n11-34070-battery-1345z-20261227/scripts/jsreplay.js:485:20)
+    at Module._compile (node:internal/modules/cjs/loader:1781:14)
+    at Object..js (node:internal/modules/cjs/loader:1913:10)
+    at Module.load (node:internal/modules/cjs/loader:1505:32)
+    at Function._load (node:internal/modules/cjs/loader:1309:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:254:19)
+    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:171:5)
+    at node:internal/main/run_main_module:36:49 {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/home/user/work/n11-34070-battery-1345z-20261227/input/gate-956122.csv'
+}
+
+Node.js v22.23.5
+GATE60 956122 c4 done 01:14:35Z
+(node:498) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD60 956122 A60 done 01:20:43Z

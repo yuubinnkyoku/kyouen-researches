@@ -547,3 +547,27 @@
   2/4 concordant). c3 in flight. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+- 01:32Z 24th-wave recovery + supp60 c3/A60 partials (0016z lane):
+  the wave (~01:12Z) killed the supp60 c3 gate pass in flight and
+  the r15 slice mid-885619-b1 @30M (no b raws on main; the pp1-pp4
+  @15M INDET rows were local-only, cheap to reproduce - 885619 is
+  resume-safe cold, NOT relaunched this session). supp60 relaunched
+  01:14:34Z on a minimal re-bridge (engine scripts + gate/third-956122
+  + legal + resume script, pins verified). DISCLOSED INCIDENT: the
+  first post-wave supp60 launch skipped c3/c4 spuriously - the wiped
+  input/ dir made the gate-956122.csv printf fail (node ENOENT) while
+  the loop logged done; zero rows appended, gate-956122.txt unaffected;
+  c3/c4 rerun via the ad-hoc supp60-c34-956122-resume.sh (identical
+  command shape to the supp60 gate loop, same pins, skip-grep;
+  published for transparency). c3 @60M gate LOSS(2) node-exact
+  30,912,577 == c1 == c2 (3/4 concordant, done 01:30:47Z); A60 @60M
+  third RESOLVES LOSS(2) nodes=37,293,231 under the cap. c4 + B60 in
+  flight (skip-grep resume-safe). If this session dies before the
+  next publish, 34070 measurement ownership returns to RELEASED (no
+  120-min bar, 1750z precedent): the next lane resumes supp60 via
+  skip-grep (c4 + B60 remaining, ~30 min), re-measures 885619 cold
+  (expect the 956122/947460 INDET-ladder shape) and relaunches the
+  queue runner. 27/62 unchanged (26 LOSS(2) + 956122
+  INDET-at-30M done marker, supp60 pending). 11x11 UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
