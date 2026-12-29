@@ -248,3 +248,30 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover6 (1418z long-term lane, 2026-12-29 14:51Z) - STAKE
+
+- RELEASED-on-death orphan takeover: the 1115z owner has been
+  silent since ck11 12:33:13Z (13/63 published), past the
+  120-min bar at 14:33Z, with no recovery note after the
+  33rd/34th waves (sandbox death); pre-push re-check of main
+  shows no foreign claim on this battery.
+- Inherited published state: 13/63 done, 13 LOSS(2), WIN 0
+  (audit-ck11 13/13 PASS); remaining 50 keys headed by the heavy
+  flagship 323428 (dedicated ladder per
+  323428-next-lane-plan-0205z.md) and 49 standard keys.
+- In-flight at owner death (resume-safe cold, lost): the 323428
+  dedicated ladder (pp1-4 @15M INDET budget-exact + b1/b2 @30M
+  INDET observed locally pre-wave, consistent with the published
+  12741 record); 307967 + 309472 were published by ck10 before
+  the death and are safe.
+- Plan: functional bridge (root docs + input 3 + scripts 9 +
+  done-13 per-key raws + raw-k18cal pair) -> k18cal TAKEOVER6
+  bracket -> fixed audit 13/13 -> runner relaunch (323428
+  dedicated ladder + 2 standard keys, maxpar 2, STOP_AT_WIN);
+  publish-as-you-go.
+- 9399 measurement ownership: 1418z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
