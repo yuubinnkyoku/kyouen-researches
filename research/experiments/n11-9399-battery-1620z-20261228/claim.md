@@ -185,3 +185,38 @@ The 0205z lane should NOT yield back; no further 0158z publishes on
 this battery. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Takeover5 (1115z long-term lane, 2026-12-29 ~11:18Z) - STAKE
+
+- Orphan takeover: the 0205z owner went silent after the 04:03:08Z
+  ck8 (9/63, 9 LOSS(2), WIN 0) - 7+ hours of silence, the 120-min
+  bar long expired, and no wave-recovery note from that lane (its
+  sandbox died in a later env-reset wave with 307967 in flight,
+  unpublished, resume-safe cold).
+- Pre-push re-check at main b57958bc
+  (2026-12-29T11:12:53Z): 0 commits touching this kit
+  since ck8 except the 0954z audit ROOT fix 427c0279
+  (audit_9399.py line-19 double-dirname, same lineage as
+  34070/10897/34848/34849/6526/11868); no foreign claim.
+- Fleet at stake: 34849 COMPLETE 62/62 (0909z), 34848 = 0954z
+  (45/62, 31st-wave recovery note 980fe2bf 10:54:07Z), 34070 =
+  0954z (29/62, same note), 6526 = 0909z (25/63 after ck20
+  0b67081f 10:58:45Z), 10897 = 1050z (23/63, takeover4 evidence
+  80e55544 11:08:03Z), 11868 = 1110z (12/63, takeover5 stake
+  b57958bc 11:12:53Z); 12016 (6/63) remains a bar-exceeded
+  orphan, not claimed by this lane.
+- Plan: bridge + k18cal TAKEOVER5 bracket + fixed audit + runner
+  r9 relaunch follow in the next commit (307967 cold first, then
+  the unmeasured keys in published priority order; maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached). The dedicated
+  323428 ladder per 323428-next-lane-plan-0205z.md runs
+  alongside: per-key cold ladder to INDET-at-30M, then supp60
+  gate c1-c4 @60M + third A60/B60 @60M (the 60M third-side
+  LOSS(2) nodes=44,228,329 is already published in the 12741
+  kit; the gate side at 60M is the missing rung for two-impl
+  concordance).
+- 9399 measurement ownership: 1115z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
