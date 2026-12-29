@@ -672,3 +672,26 @@
   escalation running. 11x11 UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## ck35 - battery complete (0909z lane, 09:31Z 2026-12-29)
+
+- 62/62 - +117154 LOSS(2) @15M with third-escalation record
+  (gate pp1-pp4 node-exact 12,602,932 4/4 result=2, legal
+  108=108 PASS; third A/B @15M INDET runlimit:cap
+  pair-identical nodes 7,543,593 / ttOv 10,805,686; A30/B30
+  @30M pair-identical result=2 nodes 15,062,953 clean, ttHits
+  7,579,720 / ttOv 10,868,649; cold first measurement on r14,
+  slice wall 471s, STOP_AT_WIN no win). 62 LOSS(2), WIN 0 -
+  BATTERY COMPLETE, 0 keys remaining.
+- Closure pipeline: merge_raw 252 gate rows / 126 third rows;
+  build_verdict 62 rows, 0 gate==third verdict mismatches, 0
+  pair mismatches (NOTE 117154:
+  third-INDET-at-gate-cap-escalated-30M, third_cap=30000000);
+  fixed audit 62/62 PASS 0 FAIL (audit-ck35-0909z.log).
+- costchild-verdict-34849.csv published (62 rows, the
+  battery's complete verdict product; adoption/adjudication
+  remains the chain owner's exclusive right).
+- 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right; check.py/build.py not run (PC
+  unreachable, scheduled task).
