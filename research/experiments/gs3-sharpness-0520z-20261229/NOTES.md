@@ -89,3 +89,20 @@ when d(X) = 0.
   scratch. WIN/LOSS classification is the chain owner's exclusive
   prerogative. check.py/build.py not run (PC unreachable, scheduled
   task). Finite censuses are empirical rules, not theorems.
+
+## Addendum (same session): census extended to s <= 20
+
+verify_sharpness_s20.py (layer X20) extends the census to all
+compositions with 16 <= s <= 20 (2030 compositions; cumulative
+s <= 20 total: 2713). Result: PASS - 0 mismatches for (C1), (C2),
+and the y=0 witness claim.
+
+New empirical records from s in [16,20]:
+  - d-distribution: {0: 234, 1: 1451, 2: 69, 4: 105, 5: 125, 6: 19,
+    8: 13, 9: 14}. Combined with s <= 15 ({0,1,2,4,5,6}), the observed
+    d values are {0,1,2,4,5,6,8,9}: still NO d = 3 and NO d = 7.
+    Observed regularity (EMPIRICAL): d mod 4 != 3 in all 2713
+    compositions - echoing the period-4 theme of the tower program
+    (K3754 quasipolynomial).
+  - g-census s in [16,20]: {0: 78, 1: 119, 2: 37, SIG: 1796}; g <= 2
+    still holds universally.

@@ -1,6 +1,6 @@
 # K3760: Sharpness conjecture for the grand stabilization boundary - sharp iff 2*max >= s+k-1 (single-cell corner characterization)
 
-- **Status**: CONJECTURE (empirical census s <= 15, 683 compositions, 0 mismatches; not proved)
+- **Status**: CONJECTURE (empirical census s <= 20, 2713 compositions, 0 mismatches; not proved)
 - **Session / lane**: 0520z fast lane, 2026-12-29 (session 4 of this lane)
 - **Kit**: `research/experiments/gs3-sharpness-0520z-20261229/` (engine pinned git blob 447f639d)
 - **Relation**: answers the sharpness question left open by K3758 X6; unifies the K3757 X8 tower law and the 2-pile law as slices; sharpness is the d = 0 layer of the deficit d(X) = B(X) - w0(X) above the K3759 eventual-stabilization program.
@@ -30,11 +30,9 @@ g(X) in {0,1,2,sigma} (never 3).
 
 ## Machine layers (all PASS; output/verify_sharpness.txt)
 
-X1 (C1) census 683 comps 0 mismatches; X2 (C2) g-cell census 0
+X1 (C1) census s<=15 683 comps + X20 extension s in [16,20] 2030 comps (cumulative 2713) 0 mismatches; X2 (C2) g-cell census 0
 mismatches, g-census {0:61, 1:49, 2:26, SIG:547}; X3 witness-y0;
-X4 independent engine 924 cells 0 bad; X5 records (d-distribution
-{0:136, 1:450, 2:29, 4:26, 5:41, 6:1} - no d=3 for s <= 15; tower and
-2-pile slices); X6 deep-y sample 30 non-sharp comps all-sigma to
+X4 independent engine 924 cells 0 bad; X5 records (d-distribution s<=15 {0:136,1:450,2:29,4:26,5:41,6:1}; s in [16,20] {0:234,1:1451,2:69,4:105,5:125,6:19,8:13,9:14} - no d=3 and no d=7 up to s=20; EMPIRICAL: d mod 4 != 3 in all 2713 comps; tower and 2-pile slices); X6 deep-y sample 30 non-sharp comps all-sigma to
 y=300; TAMPER 2/2 (off-by-one and loose predicates detected).
 
 ## Proof leads (in kit NOTES.md; NOT a proof)
@@ -47,7 +45,7 @@ references the removal child's y=1 cell.
 
 ## Epistemic status
 
-CONJECTURE: finite census only (s <= 15, bounded y windows); no
+CONJECTURE: finite census only (s <= 20, bounded y windows); no
 universal claim is proved. The d >= 1 deficit structure (including
 the absence of d = 3 up to s = 15) is uncharacterized. 11x11 empty
 board remains out of jurisdiction (UNKNOWN unchanged). No verdicts
