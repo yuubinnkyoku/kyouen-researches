@@ -1,0 +1,94 @@
+claim (0510z lane, 0510z stake): class-12016 battery - u63-band
+viable_rank 218 = 12016@63 from-scratch battery (sixth u63-band
+battery).
+
+- Queue state at stake: rank 218 = 12016@63 per the 1450z u63 band
+  scan (n11-next-bracket-r6-u63-bandscan-1450z-20261228; 63
+  unknown, groups_served 3; per-class summary row
+  218,12016,63,63,unknown,unknown,0,3). Rank 215 = 9486 is one
+  of the 7 citation-closable new classes
+  (9486/16211/16865/20114/23768/33006/33879, 1515z xcheck + 1530z
+  third-party confirmation) and is NOT staked, left for
+  chain-owner citation adjudication; 12016 is not
+  citation-closable (it is absent from citation-closable-u63.csv
+  and 0 of the 133-key WIN universe serves 12016 - the 1515z
+  complete cross-reference found 8 key-class hits covering 7
+  classes, none of them 12016).
+- Fleet at 05:10Z 2026-12-29 (pre-push re-check at latest main):
+  34848 in flight by the 0314z lane (ck43 97d2fb7b 04:54:37Z,
+  30/62), 34070 in flight by the 0314z lane (ck19 7b4f6759
+  04:49:23Z, 29/62), 9399 in flight by the 0205z lane (ck8
+  f6438f41 04:03:08Z), 10897 in flight by the 0158z lane (ck9
+  dd91b5ee 03:56:23Z), 34849 in flight by the 0158z lane (ck34
+  c3f554b5 03:34:01Z), 6526 in flight by the 0205z lane (wave
+  recovery resume db3bd402 03:15:22Z), 11868 staked by the 0500z
+  lane (e4176db6 05:04:19Z, r1). Closed / not touched: 26781
+  (closure + third-party xcheck 9cdfc34a), 29762, 33069, 32518,
+  33779, 8459, 6126, 9496, 14767, 10502, 13170, 14204, 10583,
+  12741, 14788, 14497, 14846. Pre-push re-check: commit search
+  "12016" on battery paths = 0 battery hits; no 12016 claim,
+  experiment directory or battery commit exists. 12016 is the
+  lowest-rank unclaimed u63-band class (rank 217 = 11868 staked
+  by the 0500z lane one commit earlier; rank 215
+  citation-closable skip).
+- Keys: 63 keys extracted from the published u63 children CSV
+  (research/experiments/n11-next-bracket-r6-u63-bandscan-1450z-
+  20261228/output/band-scan-u63/next-bracket-children-r6-u63.csv,
+  git blob 607a2b14, 906,468 bytes CRLF; fetched via the contents
+  API, 16,029 data rows re-verified, exactly 63 rows serve 12016,
+  matching unknown_r6 63; published priority order 545..15977).
+  keys-12016.txt sha256
+  0417ff4f99f14f4a610259e0b522e6c0265404814b9b4533462a4a1f5a7d593e,
+  legal mean 107.222 (min 92 max 115), 0 dup s5_index, 0 dup
+  key, 0 winchild (is_1500z_winchild_key=0 on all 63 rows; the
+  whole CSV carries exactly 1 winchild row and it does not
+  serve 12016; independently cross-checked against the 133-key
+  WIN universe via the 1515z citation xcheck - 0 intersection).
+- Serves-classes dual keys 8 (the first eight of the keyset, so
+  the runner's first four waves measure all eight): 350158
+  serves {12016, 14568} (priority 545), 412106 serves
+  {12016, 13811} (822), 392683 serves {11172, 12016} (840),
+  83446 serves {1924, 12016} (842), 299522 serves {8316, 12016}
+  (857), 195996 serves {5231, 12016} (873), 168552 serves
+  {6271, 12016} (891), 274304 serves {9244, 12016} (923).
+  Partners 14568 (61-unknown rank 125), 13811 (58-unknown rank
+  61), 11172 (60-unknown rank 103), 1924 (56-unknown rank 21),
+  8316 (58-unknown rank 57), 5231 (57-unknown rank 35), 6271
+  (58-unknown rank 54), 9244 (62-unknown rank 151).
+- Prior-measurement disclosure (1650z dual-partner coverage
+  sweep, n11-u63-dual-partner-coverage-sweep-1650z-20261228
+  output/dual-partner-coverage-sweep-u63.csv, all 8 dual kids
+  cross-referenced): 0 dual keys have published prior
+  measurements. 350158/412106/392683/83446/299522/195996/168552
+  are "no-battery-kit-found (pre-window; not in 12-18 ledger)";
+  274304's partner kit n11-9244-battery-1219z-20261223 closed
+  post-A8-inventory without measuring it ("not-measured
+  (battery closed)"). All 63 keys are measured cold here. The 55
+  single-service keys are cold by construction (12016 first
+  appears in the u63 band).
+- Kit: sed 11868 -> 12016 from the published 11868 kit state at
+  main e4176db6 (kit lineage 26226 -> ... -> 34839 -> 6526 ->
+  8459 -> 9399 -> 10897 -> 11868 -> 12016; bridge byte-exact:
+  jsreplay / third_impl / k18.csv sha256 pins verified against
+  the 11868 MANIFEST, 6 class scripts inverse-roundtrip-verified
+  byte-exact against the published 11868 MANIFEST sha256 pins, 0
+  natural 12016 tokens in the source scripts; no content change
+  beyond the class rename - the slice_end denominator stays 63;
+  engine pins unchanged: jsreplay sha256 845856175d... /
+  third_impl 08ea958ff59c... / k18.csv ece228430fce...).
+- k18cal START PASS 05:09:42Z (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean).
+- Fixed audit at stake: 0 done keys, PASS=0 FAIL=0 (clean
+  cold-start state; audit_12016.py has the known ROOT-resolution
+  quirk - run from the kit root copy, 0637z lesson;
+  audit-stake-0510z.log).
+- Runner: parallel_slice_12016.sh r1, maxpar 2 (this host runs
+  only this battery - 2 node processes on 2 cores, within the
+  ~4-parallel lane guideline), STOP_AT_WIN, budget 100000s,
+  done-marker skip, setsid detached; 350158 + 412106 cold first
+  (dual keys priority 545 and 822).
+- 12016 measurement ownership: 0510z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
