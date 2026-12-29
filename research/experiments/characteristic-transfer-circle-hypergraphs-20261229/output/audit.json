@@ -1,0 +1,108 @@
+{
+  "boards": {
+    "integer_grid": {
+      "points": 9,
+      "pair_count": 36,
+      "quadruple_count": 126,
+      "forbidden_count": 14,
+      "guaranteed_primes": 52,
+      "exceptional_primes_with_root": [
+        3,
+        5
+      ],
+      "nonguaranteed_specializations": 2,
+      "invalid_specializations": 2,
+      "guaranteed_specializations": 52,
+      "valid_specializations": 52
+    },
+    "integer_mixed": {
+      "points": 7,
+      "pair_count": 21,
+      "quadruple_count": 35,
+      "forbidden_count": 1,
+      "guaranteed_primes": 44,
+      "exceptional_primes_with_root": [
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        23,
+        29,
+        43,
+        61
+      ],
+      "nonguaranteed_specializations": 10,
+      "invalid_specializations": 10,
+      "guaranteed_specializations": 44,
+      "valid_specializations": 44
+    },
+    "quadratic_mixed": {
+      "points": 8,
+      "pair_count": 28,
+      "quadruple_count": 70,
+      "forbidden_count": 5,
+      "guaranteed_primes": 21,
+      "exceptional_primes_with_root": [
+        7,
+        17,
+        23,
+        193
+      ],
+      "no_root_primes": 29,
+      "nonguaranteed_specializations": 8,
+      "invalid_specializations": 8,
+      "guaranteed_specializations": 42,
+      "valid_specializations": 42
+    }
+  },
+  "Schur_examples": [
+    {
+      "excluded": [
+        2
+      ],
+      "new_prime": 7,
+      "root": 3
+    },
+    {
+      "excluded": [
+        2,
+        3,
+        5
+      ],
+      "new_prime": 7,
+      "root": 3
+    },
+    {
+      "excluded": [
+        3,
+        5,
+        7
+      ],
+      "new_prime": 17,
+      "root": 11
+    },
+    {
+      "excluded": [
+        2,
+        7,
+        17
+      ],
+      "new_prime": 113287,
+      "root": 112811
+    },
+    {
+      "excluded": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "new_prime": 89,
+      "root": 25
+    }
+  ],
+  "prime_limit": 257,
+  "status": "PASS"
+}
