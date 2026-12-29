@@ -40,7 +40,7 @@ COROLLARY-Q4 (q=4 top-6, universal):
   X = -3(w-2)(3w-5) - 6 < 0 and Delta = 0 for q=4.
 
 Gates (fail-closed):
-  T1  56 races (w=3..8, q=4..10) full enumeration:
+  T1  42 races (w=3..8, q=4..10) full enumeration:
       d>=2 ranking 1st/2nd/3rd == predicted (attainer sets exact),
       merge-set equality, B31>=B22 tie iff q=4, rank formulas.
   T2  wide grid q=4..14, w=3..60: closed forms B_A, B31, B22 == engine;
@@ -55,8 +55,8 @@ Gates (fail-closed):
       searched q=4..20, w=3..80 (report).
   T5  q=4 top-6: full enumeration w=3..12 exact order; universal
       closed-form inequalities w=3..300.
-  T6  regressions: K8051 champion rank formula (63 races), K8052 per-d
-      champion (max over def-d == Phi(d), unique, 56 races), K8050 B*
+  T6  regressions: K8051 champion rank formula (49 races), K8052 per-d
+      champion (max over def-d == Phi(d), unique, 42 races), K8050 B*
       top value on 18 atlas races.
 """
 import json
@@ -182,7 +182,7 @@ def main():
         if not cond:
             ok = False
 
-    # ---------------- T1: 56 races full enumeration ----------------
+    # ---------------- T1: 42 races full enumeration ----------------
     t1 = {"races": {}, "rank_table": []}
     t1_ok = True
     for w in range(3, 9):
@@ -260,7 +260,7 @@ def main():
             })
             if not good:
                 t1_ok = False
-    gate("T1_56_races", t1_ok, t1)
+    gate("T1_42_races", t1_ok, t1)
 
     # ---------------- T2: closed forms on wide grid ----------------
     t2 = {"mismatches": []}
@@ -471,7 +471,7 @@ def main():
     with open(out, "w") as f:
         json.dump(result, f, indent=1)
     print("ALL GATES PASS -- output:", out)
-    print("T1 races: 56; T2 grid: q=4..14 x w=3..60; T4 region map + ties:",
+    print("T1 races: 42; T2 grid: q=4..14 x w=3..60; T4 region map + ties:",
           len(gates["T4_crossover_map"]["detail"]["ties"]))
     return 0
 
