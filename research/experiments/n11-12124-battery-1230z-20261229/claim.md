@@ -417,3 +417,20 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## ck11 (1943z long-term lane, r6, 2026-12-29, 21:32Z)
+
+- +387696 +374573 both LOSS(2) @15M standard clean -> 27/63,
+  27 LOSS(2), WIN 0. Fixed audit 27/27 PASS 0 FAIL
+  (audit-ck11-1943z.log).
+- 387696: gate pp1-pp4 node-exact 6,449,036 4/4 result=2 @15M;
+  third A/B pair-identical 7,699,126 clean; legal 112=112; KEY_DONE
+  21:15:54Z. 374573: gate pp1-pp4 node-exact 12,294,187 4/4
+  result=2 @15M; third A/B pair-identical 14,544,998 clean; legal
+  108=108; KEY_DONE 21:30:43Z (heavy key, wall ~330s/gate pass).
+- In flight: 357457 + 333536 (gate). Runner r6 continues (maxpar 2).
+  12124 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
