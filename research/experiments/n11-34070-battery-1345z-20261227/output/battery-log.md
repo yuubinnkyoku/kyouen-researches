@@ -729,3 +729,23 @@
   the WIN(1) keys re-confirm. 11x11 UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover13 (1050z lane) - 2026-12-29 ~12:36Z
+- Orphan takeover under RELEASED-on-death: the 0954z owner died in
+  the ~12:05Z 32nd wave with r20 mid-flight on 885619 + 562666
+  (third loss of the WIN(1) candidate re-measurement; both
+  resume-safe cold). Stake c4875283 12:37Z; pre-push re-check: no
+  foreign claim.
+- Bridge functional 136/136 git-blob-SHA-1-exact (partial bridge;
+  history logs not re-fetched, takeover6-12 precedent). Engine pins
+  sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  keys-34070 aec2d424).
+- k18cal TAKEOVER13 bracket PASS 12:34:42Z (gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 / 1,825,665 /
+  66,792 clean).
+- Fixed audit 29/29 PASS 0 FAIL (audit-takeover13-1050z.log).
+- Runner r21 relaunch 12:34:57Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid; 885619 + 562666 cold first).
+- Epistemic state unchanged: 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

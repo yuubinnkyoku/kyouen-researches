@@ -716,3 +716,24 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover13 (1050z long-term lane, 2026-12-29 ~12:36Z) - RESULTS
+- k18cal TAKEOVER13 bracket PASS 12:34:42Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean (rows appended to
+  the published raw-k18cal files; k18cal-takeover13-1050z.log).
+- Fixed audit 29/29 PASS 0 FAIL (audit-takeover13-1050z.log,
+  direct kit-root invocation of the fixed audit_34070.py).
+- Runner r21 relaunch 12:34:57Z: parallel_slice_34070.sh, maxpar
+  2, STOP_AT_WIN, budget 100000s, done-marker skip, setsid
+  detached; 885619 + 562666 cold first (the 32nd-wave loss keys -
+  the WIN(1) candidate re-measurements, expected 15M pp1-pp4
+  INDET budget-exact then the 30M battery reproducing the r18
+  result=1 rows node-exact; publish-as-you-go on completion). If
+  885619 terminates INDET-at-30M, supp60-885619-resume.sh follows
+  the 956122 precedent.
+- 34070 measurement ownership: 1050z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
