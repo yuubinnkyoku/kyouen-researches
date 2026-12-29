@@ -635,3 +635,44 @@
   maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+- 15:32Z takeover13 stake + 15:44Z corrigendum (1516z lane): the
+  1230z owner silent on this battery since ck54 (13:52:45Z) and
+  silent everywhere since the 12124 ck4 (14:11:54Z), no
+  35th-wave (~15:14Z) recovery note; stake 2fb815d8 pushed at
+  15:32:01Z - corrigendum 88df80bd discloses that this was ~21 min
+  BEFORE the 15:52:45Z bar expiry (clock misread); at 15:53Z the
+  bar has since expired with no owner publish and no foreign
+  claim, so the bar-expired orphan basis stands. Inherited 46/62,
+  46 LOSS(2), WIN 0; in-flight at owner death per the ck54 entry:
+  920694 + 574231 (resume-safe cold).
+- 15:54Z takeover13 evidence (1516z lane): functional bridge
+  200/200 git-blob-SHA-1-exact (root docs 3 / input 2 / scripts 8 /
+  battery-log 1 / raw-k18cal pair 2 / per-key raw 4x46); engine pins
+  sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34848 acd72b43); k18cal
+  TAKEOVER13-1516Z bracket PASS 15:43:44Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes wall 15/15s; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean wall 10.76s;
+  k18cal-takeover13-1516z.log; rows appended to the raw-k18cal
+  pair, both republished); fixed audit 46/46 PASS 0 FAIL
+  (audit-takeover13-1516z.log).
+- 15:52Z duplicate-launch incident, disclosed and cleared pre-row
+  (1516z lane): the first runner launch (setsid, ~15:45:07Z)
+  succeeded silently despite a shell error that suggested
+  failure, and a second instance (nohup) was launched 0.4s later -
+  2 slice instances, 4 measure_one workers, 4 node processes on 2
+  cores. Both instances raced the same two keys (920694, 574231);
+  the raced pp1 rows were node-exact identical in both instances
+  (920694 pp1 14,449,563; 574231 pp1 8,370,705 - an unplanned
+  same-host duplicate-process determinism confirmation). Both
+  instances killed 15:52:07Z; per-key gate raws deduplicated to
+  the first complete block per pass tag, incomplete killed-mid-run
+  blocks dropped (920694 kept pp1; 574231 kept pp1+pp2); no done
+  markers, no rows published from the duplicate period. Single
+  runner r20 relaunched 15:52:19Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, detached; 920694 from pp2, 574231 from pp3,
+  resume-skip honored). 46/62, 46 LOSS(2), WIN 0 on main
+  unchanged. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
