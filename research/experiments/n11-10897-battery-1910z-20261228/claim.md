@@ -261,3 +261,18 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## TERMINAL (1050z long-term lane, 2026-12-29 ~12:20Z)
+- Battery terminal per STOP_AT_WIN: 29/63 measured = 28 LOSS(2)
+  + 1 WIN(1) candidate 383911 (adjudication-pending; raw rows
+  published as-is at ck13 7bf98e0a). All pre-marker in-flight
+  keys (383889, 383893) completed, audited and published
+  (ck14 9a5f6613, ck15). costchild-verdict-10897.csv published
+  (29 rows, 0 mismatches). No further launches by this lane (29762
+  terminal precedent). The 34 unmeasured keys remain unmeasured
+  pending chain-owner direction.
+- 10897 measurement ownership: 1050z lane until adjudication; a
+  foreign publish on this battery triggers yield. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
