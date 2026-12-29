@@ -513,3 +513,22 @@
   publish per pass; supp60-956122-2050z.log). 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- 00:45Z takeover9 (0016z lane): orphan takeover - the 2050z lane's last
+  publish ck17 0bff7064 22:44:51Z (27/62) passed the ~120 min orphan bar
+  at the 00:45Z pre-stake re-check (0 commits on this kit since 22:45Z).
+  Bridge functional 127/127 git-blob-sha1-exact (partial bridge: history
+  logs not re-fetched, static artifacts, takeover6/7/8 precedent);
+  engine pins verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34070 aec2d424); k18cal TAKEOVER9 bracket
+  PASS 00:33:34Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean); fixed audit 27/27 PASS 0 FAIL
+  (audit-takeover9-0016z.log). In-flight recovery: 885619 cold
+  (r14 in-flight, no raws on main) + 956122 supp60 cold c1 (the 2050z
+  supp60 log shows launch-only, c1 never completed). Runner r15 maxpar
+  1 relaunched (885619 cold first) + supp60-956122-resume.sh cold
+  (evidence-protection partial publish per pass). Co-hosted with the
+  34848 takeover8 runner r11 (4 node processes on 2 cores, within the
+  guideline). Published tally stays 27/62, 26 LOSS(2) + 1
+  INDET-at-30M, WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
