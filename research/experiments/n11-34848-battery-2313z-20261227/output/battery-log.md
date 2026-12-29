@@ -350,3 +350,15 @@
   launched (r12 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 01:56Z ck41 (0016z lane, r12): +959421 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,709,499 4/4 result=2, third A/B
+  pair-identical 11,606,953 clean, legal 111=111; cold first
+  measurement) -> 28/62, 28 LOSS(2), WIN 0; fixed audit 28/28 PASS
+  0 FAIL (audit-ck41-0016z.log). 962184 in flight is a
+  third-escalation key (gate pp1-pp4 node-exact 14,237,668 4/4
+  result=2, third A/B @15M INDET runlimit:cap 15,000,001
+  pair-identical - A30/B30 @30M escalation running; partials
+  unpublished at session end - resume-safe cold or skip-grep on
+  republish). 933332 cold launched. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
