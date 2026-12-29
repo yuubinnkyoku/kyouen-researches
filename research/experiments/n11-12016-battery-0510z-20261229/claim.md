@@ -316,3 +316,23 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## ck21 (2330z lane, 2026-12-30 ~00:02Z) - RESULTS
+
+- +410997 LOSS(2) @15M standard clean - the 1719z r7 in-flight
+  loss key, cold re-measured: gate pp1-pp4 node-exact 7,124,053
+  4/4 result=2, third A/B pair-identical 8,311,125 / ttHits
+  4,475,412 clean, legal 104=104.
+- +407175 LOSS(2) @15M standard clean - the 1458z/1719z
+  partial-loss key, cold re-measured: gate pp1-pp4 node-exact
+  5,032,136 4/4 result=2, third A/B pair-identical 5,921,708 /
+  3,146,773 clean, legal 109=109.
+- Fixed audit 35/35 PASS 0 FAIL (audit-ck21-2330z.log). ->
+  35/63 = 35 LOSS(2), WIN 0. 28 keys remain; runner r8
+  continues on 94050 + 399456 (launched 23:55:03Z / 23:57:26Z,
+  maxpar 2).
+- 12016 measurement ownership stays with the 2330z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

@@ -511,3 +511,12 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   budget 100000s) on 410997 + 407175 cold; per-key ck publishes
   to follow. 33/63 = 33 LOSS(2), WIN 0. 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch.
+
+## 2026-12-29 2330z lane ck21
+- +410997 LOSS(2) @15M clean (gate 7,124,053 4/4, third
+  8,311,125 pair-identical, legal 104) - 1719z r7 in-flight
+  loss key cold re-measured. +407175 LOSS(2) @15M clean (gate
+  5,032,136 4/4, third 5,921,708 pair-identical, legal 109).
+  Audit 35/35 PASS. -> 35/63 = 35 LOSS(2), WIN 0. Runner r8
+  on 94050 + 399456. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch.
