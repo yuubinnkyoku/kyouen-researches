@@ -1,0 +1,16 @@
+W1 wide b<=16 m<=34 j<=13 z<=36: cells=219114 BAD=0
+W2a deep-b j=0 b=15: cells=63 BAD=0
+W2a deep-b j=0 b=20: cells=63 BAD=0
+W2a deep-b j=0 b=30: cells=63 BAD=0
+W2a deep-b j=0 b=40: cells=63 BAD=0
+W2b deep-b j in 1..4 b=15: cells=396 BAD=0
+W2b deep-b j in 1..4 b=20: cells=396 BAD=0
+W2b deep-b j in 1..4 b=30: cells=396 BAD=0
+W2b deep-b j in 1..4 b=40: cells=396 BAD=0
+W3 large-j: cells=8432 BAD=0
+W4 far-z 21..110: cells=40500 BAD=0
+W5 double-b m=b, b in [10,40]: cells=6975 BAD=0
+W6 b=1 rider CK3: cells=22140 BAD=0
+naive-engine differential: cells=4788 DIFF=0
+TOTAL claim-vs-engine cells=298997 BAD=0  naive-diff=0
+X2 ALL PASS

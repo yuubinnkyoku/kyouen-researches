@@ -1,0 +1,16 @@
+=== x3: independent proof of K3689 (c=j-2 master theorem) ===
+P0 A2 engine cross: cells=645 BAD=0
+P0 S2 engine cross: cells=617 BAD=0
+P0 empty-family cross: cells=169 BAD=0
+P0 R=0 bases checked, BAD total=0
+P1 A2 window closure: cells=1265 BAD=0
+P1 A2 class coverage: combos=92 BAD=0
+P2 S2 window closure: cells=1227 BAD=0
+P2 S2 class coverage: combos=47 BAD=0
+P3a/P3b/P3d: classes=36864 satisfiable=4322 unsatisfiable=32542
+P3a determination BAD=0  P3b sigF BAD=0  P3d equation BAD=0
+P3c window W1 b<=12 m<=30 j<=11 z<=30: cells=108996 classes=4198 BAD=0
+P3c window W2 b<=6 m<=60 j<=15 z<=40: cells=225664 classes=4322 BAD=0
+P3e bases BAD=0
+TOTAL BAD=0
+X3 ALL PASS

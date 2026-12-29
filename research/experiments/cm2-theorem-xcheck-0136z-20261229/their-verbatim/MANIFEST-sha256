@@ -1,0 +1,12 @@
+MANIFEST-sha256 (cm2-theorem-1945z-20261228, K3689 c=j-2 MASTER THEOREM (m,b,1^j) with universal 3-exception pattern)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+verification: check_cm2_algebra.py ALL PASS (31,498 cells total, BAD=0); probe_cm2.py / probe_cm2b3.py structure tables confirm z* law and exception cells (b+1,b+2,b+3)@j=0,z=0
+
+82aed3cf8156ca1d48c1d2de36fbc04cf5a8029fc4fabb7dbf7369208c7da0f8  NOTES-cm2thm.md
+c0cfcc98a0f4e6d94a99e92f07f0cd2d4c3c62f5e5544e1ddce7ecfce2ff87b1  check_cm2_algebra.py
+2384a753712525960f5b82ff556979c4a96f1f731db4e604fd70e95a19d05048  probe_cm2.py
+7edc3f74ff4d3fa05482fa955c625c2220e2b0427cda80ad827050a58c9ef2bc  probe_cm2b3.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+fbec36a0ab0c60dbe70ad317be32a302decf9ff9b4f07c100bc0e4be909fa217  output/check_cm2_algebra.txt
+44b9d3e22040457c7c2464b7dd9293b1c00f291088618431c79936750755d45b  output/probe_cm2.txt
+9d01ab00c42010ed6feab6443851f4f5deb7444163ce76aba7cbfb746ee31950  output/probe_cm2b3.txt

@@ -1,0 +1,27 @@
+MANIFEST-sha256 (cm2-theorem-xcheck-0136z-20261229, K3689 c=j-2 MASTER THEOREM third-party xcheck)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+X1: their kit rerun byte-exact 3/3 (31,498 cells ALL PASS reproduced)
+X2: independent classifier vs raw engine 298,997 cells BAD=0 (their windows exceeded in every dim: b<=40, m<=60, j<=20, z<=110) + naive-engine differential 4,788 DIFF=0
+X3: independent proof (R strong induction + signature classes + constructive coverage) ALL PASS: slices A2/S2 class proofs + 36,864-class space (4,322 satisfiable, 28,716 witnesses) + window saturation 334,660 steps BAD=0
+
+5fbb551ada7af964e81b911ad6d1e838ade2c7007e4e53362d8144f59e5a1ece  NOTES-xcheck.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+8c687adf342512c7a8083057ef4a02193b010ee06eda58766a7a9145867a78df  naive_engine.py
+1443b27749ed4cef62ad91b209cf9c9d7cdd75db03f4525ac20198cf35f0a6f3  x2_diffcheck_cm2.py
+4475b1e805e571de2a1fa0b7922061a205949b40cd28428a55ffc1005d7202d6  x2_output.txt
+32eddec9dc67d73ae8c6f272de81f565051032cfc8eaa1e997d51f3750639f69  x3_prove_cm2.py
+648f49ce2e2ee21c2401f08c37df55710fdbb1c8cffb2a449e683c0d74274aca  x3_output.txt
+cc3e42f00b58533cfaa87bf19332ab3202d2e134f8bcf0d39264f46f58a6fd90  probe_slices2.py
+75c27b0e48fac64770f76832c4264d416f5fdd7fde0287c7c5eac971422bf128  probe_slices2_output.txt
+fbec36a0ab0c60dbe70ad317be32a302decf9ff9b4f07c100bc0e4be909fa217  x1/check_cm2_algebra.txt
+44b9d3e22040457c7c2464b7dd9293b1c00f291088618431c79936750755d45b  x1/probe_cm2.txt
+9d01ab00c42010ed6feab6443851f4f5deb7444163ce76aba7cbfb746ee31950  x1/probe_cm2b3.txt
+ea814f49906e09896476f5686f93082f362a399b2aa8ab09c7d09dc1c3f424f9  their-verbatim/MANIFEST-sha256
+82aed3cf8156ca1d48c1d2de36fbc04cf5a8029fc4fabb7dbf7369208c7da0f8  their-verbatim/NOTES-cm2thm.md
+c0cfcc98a0f4e6d94a99e92f07f0cd2d4c3c62f5e5544e1ddce7ecfce2ff87b1  their-verbatim/check_cm2_algebra.py
+2384a753712525960f5b82ff556979c4a96f1f731db4e604fd70e95a19d05048  their-verbatim/probe_cm2.py
+7edc3f74ff4d3fa05482fa955c625c2220e2b0427cda80ad827050a58c9ef2bc  their-verbatim/probe_cm2b3.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  their-verbatim/engine.py
+fbec36a0ab0c60dbe70ad317be32a302decf9ff9b4f07c100bc0e4be909fa217  their-verbatim/output/check_cm2_algebra.txt
+44b9d3e22040457c7c2464b7dd9293b1c00f291088618431c79936750755d45b  their-verbatim/output/probe_cm2.txt
+9d01ab00c42010ed6feab6443851f4f5deb7444163ce76aba7cbfb746ee31950  their-verbatim/output/probe_cm2b3.txt
