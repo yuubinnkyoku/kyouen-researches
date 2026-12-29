@@ -16,7 +16,7 @@ Prints one line per key and a final PASS/FAIL count; exit 1 on any FAIL.
 import os
 import sys
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "output", "raw")
 KEYS = os.path.join(ROOT, "input", "keys-9399.txt")
 
