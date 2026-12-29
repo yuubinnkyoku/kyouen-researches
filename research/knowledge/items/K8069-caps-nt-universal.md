@@ -24,6 +24,9 @@ relations:
 - type: connects
   target: K8068
   note: 並走x1-wedgeキット (rung (3,1)閾値 T1(w): T1(3)=9, T1(4)=17, T1(w)=2w²−6w+10)。a_minケースマップのw≥4側の部品、engineで独立再現 (N10)
+- type: related
+  target: K8070
+  note: 並走xedgeキット (X ∉ {0,1}・rung (3,1)タイなし・U4ケースマップ完全閉包)。本項目のpush (19:39:37Z) の31秒後に彼らが同番号でpushしてK8070へ再採番。彼らの主定理 (rung (3,1)のタイなし) は本項目定理NT帰結1のj=1特例として含まれ、NTのギャップ (num ∉ [−17,4]、num = S−2Φ(3)) は彼らの値域隙間 num₁ ∉ [−6,1] より両側で厳密に強い。証明は独立 (彼らはK8068ジャンプ構造のアセンブリ、本項目はラダーステップ帰納) ・U4閉包という互補の主張は本項目が含まない。交叉確認として記録
 artifacts:
 - path: research/experiments/caps-nt-universal-20261229/README.md
   role: proof

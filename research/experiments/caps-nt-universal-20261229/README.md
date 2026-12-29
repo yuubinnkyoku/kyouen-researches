@@ -190,3 +190,16 @@ re-verified by engine in gate N10)**:
   max{B(q−5,q−2), B(2,2)}.
   T1(3) = 9, T1(4) = 17, T1(w) = 2w²−6w+10 for w ≥ 5 (x1-wedge, K8068;
   independently reproduced by engine here on w = 4..12 up to each T1(w)+3).
+
+## Cross-check with K8070 (concurrent xedge kit, 31-second K-number race)
+
+The concurrent xedge kit (published 31 s after this one, renumbered
+K8069 → K8070) proves X ∉ {0,1} for K8058's X, i.e. no tie for rung (3,1),
+by assembling K8068's jump structure (their value-range gap num₁ ∉ [−6,1],
+num₁ = S(3,1) − 2Φ(3)), and closes the U4 case map. Relationship: their
+no-tie statement for rung (3,1) is the j = 1 special case of our Theorem NT
+consequence 1 (no tie for every rung), and NT's gap D ∉ [−4,17]
+(num ∉ [−17,4]) is strictly stronger on both sides than their
+num₁ ∉ [−6,1]. The proofs are independent (theirs: K8068 jump assembly;
+ours: ladder-step induction); their U4 case-map closure is complementary
+and not claimed here. Recorded as a cross-check, not a dependency.
