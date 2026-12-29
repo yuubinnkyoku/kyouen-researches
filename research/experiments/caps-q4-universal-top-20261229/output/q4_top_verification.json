@@ -1,0 +1,305 @@
+{
+ "meta": {
+  "date": "2026-12-29",
+  "lane": "fast lane",
+  "theorem": "for all w >= 1: max B_4(r) = 2*C(3w-2,3) - 2w + 4 = T_w - 1, achieved uniquely by r = (2,3,...,3); T_w = 3 + 2{C(3w-2,3)-(w-1)} is K0068's parity threshold",
+  "claims": "universal theorem over all w (hand proof in README + machine verification of every step); CAPS alone proves K0068's deficient-row bound and is sharp at T_w - 1; no witness existence claims at any width"
+ },
+ "gates": {
+  "V1_enumeration_w1_12": {
+   "pass": true,
+   "detail": {
+    "w1": {
+     "classes": 3,
+     "max_B": 2,
+     "Bstar": 2,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w2": {
+     "classes": 9,
+     "max_B": 8,
+     "Bstar": 8,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w3": {
+     "classes": 19,
+     "max_B": 68,
+     "Bstar": 68,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w4": {
+     "classes": 34,
+     "max_B": 236,
+     "Bstar": 236,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w5": {
+     "classes": 55,
+     "max_B": 566,
+     "Bstar": 566,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w6": {
+     "classes": 83,
+     "max_B": 1112,
+     "Bstar": 1112,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w7": {
+     "classes": 119,
+     "max_B": 1928,
+     "Bstar": 1928,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w8": {
+     "classes": 164,
+     "max_B": 3068,
+     "Bstar": 3068,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w9": {
+     "classes": 219,
+     "max_B": 4586,
+     "Bstar": 4586,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w10": {
+     "classes": 285,
+     "max_B": 6536,
+     "Bstar": 6536,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w11": {
+     "classes": 363,
+     "max_B": 8972,
+     "Bstar": 8972,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    },
+    "w12": {
+     "classes": 454,
+     "max_B": 11948,
+     "Bstar": 11948,
+     "max_is_Bstar": true,
+     "argmax": [
+      [
+       2,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3,
+       3
+      ]
+     ],
+     "argmax_unique_top_profile": true
+    }
+   }
+  },
+  "V2_Tw_identity": {
+   "pass": true,
+   "detail": {
+    "checked_w": "1..50",
+    "identity_Bstar_plus_1_eq_Tw": true,
+    "sample": {
+     "1": {
+      "Bstar": 2,
+      "Tw": 3
+     },
+     "2": {
+      "Bstar": 8,
+      "Tw": 9
+     },
+     "3": {
+      "Bstar": 68,
+      "Tw": 69
+     },
+     "4": {
+      "Bstar": 236,
+      "Tw": 237
+     },
+     "5": {
+      "Bstar": 566,
+      "Tw": 567
+     },
+     "6": {
+      "Bstar": 1112,
+      "Tw": 1113
+     },
+     "7": {
+      "Bstar": 1928,
+      "Tw": 1929
+     },
+     "8": {
+      "Bstar": 3068,
+      "Tw": 3069
+     }
+    }
+   }
+  },
+  "V3_phi_inequalities": {
+   "pass": true,
+   "detail": {
+    "violations": [],
+    "phi2_lt_Bstar_all_w_2_40": true
+   }
+  },
+  "V4_published_topB_regression": {
+   "pass": true,
+   "detail": {
+    "w3": {
+     "computed": 68,
+     "expected": 68
+    },
+    "w4": {
+     "computed": 236,
+     "expected": 236
+    },
+    "w5": {
+     "computed": 566,
+     "expected": 566
+    },
+    "w6": {
+     "computed": 1112,
+     "expected": 1112
+    },
+    "w7": {
+     "computed": 1928,
+     "expected": 1928
+    }
+   }
+  },
+  "V5_sharpness_top_profile": {
+   "pass": true,
+   "detail": {
+    "checked_w": "1..50",
+    "top_profile_B_equals_Tw_minus_1": true
+   }
+  }
+ }
+}
