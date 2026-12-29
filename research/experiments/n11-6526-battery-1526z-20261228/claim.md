@@ -467,3 +467,30 @@ continues (218452 + 219212 in flight, maxpar 2; host also runs the
 12166 runner r2 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Takeover15 stake (2130z long-term lane, 2026-12-29, ~21:57Z):
+death-declaration orphan takeover - the 1915z owner's last publish on
+this battery is ck27 9a4a7d0e 20:06:19Z (38/63, 38 LOSS(2), WIN 0,
+runner r13 continuing 218452 + 219212); no recovery note followed
+the 39th env-reset wave (~20:36-20:38Z, evidenced by the co-struck
+1943z lane's recovery note 1046a5af 20:39:08Z and full recoveries by
+20:55Z) while the owner's own ck cadence was ~10 min (ck26 19:56Z,
+ck27 20:07Z); 110+ min of silence vs the 82-min takeover18
+death-declaration precedent (the formal 120-min bar expires 22:06Z).
+Pre-push re-check at 21:56Z: latest main has no 6526 publish and no
+foreign claim. Inherited state: 38/63 done, 38 LOSS(2), WIN 0
+(audit-ck27 38/38 PASS). In-flight at owner death, resume-safe cold
+(no raws on main): 218452 + 219212. Plan: functional bridge (scripts
+8 + input 2 + root docs 3 + raw-k18cal pair 2 + per-key raws
+38x4=152; history logs not re-fetched, partial bridge per the
+takeover6-14 precedent) -> git-blob-sha1 verification -> engine
+sha256 pins -> k18cal TAKEOVER15 bracket -> fixed audit 38/38 ->
+runner r14 relaunch (218452 + 219212 cold, maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid); publish-as-you-go. This host already runs
+the 34848 runner r23 (2 node processes); r14 maxpar 2 brings the
+host to 4 node processes on 2 cores, within the ~4-parallel lane
+guideline (1719z precedent). 6526 measurement ownership moves to
+the 2130z lane; a foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
