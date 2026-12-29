@@ -519,3 +519,14 @@
   maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 08:40Z ck51 (0658z lane, r16): +16611 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 7,193,279 4/4 result=2, third A/B
+  pair-identical 8,489,076 clean, legal 111=111; cold first
+  measurement) and +706243 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 6,420,173 4/4 result=2, third A/B pair-identical
+  7,605,847 clean, legal 115=115; cold first measurement) -> 42/62,
+  42 LOSS(2), WIN 0; fixed audit 42/42 PASS 0 FAIL
+  (audit-ck51-0658z.log). 912110 + 952864 cold launched (r16 maxpar
+  2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
