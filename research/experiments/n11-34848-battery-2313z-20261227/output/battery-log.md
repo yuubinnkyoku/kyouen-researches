@@ -608,3 +608,20 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+- 13:50Z 33rd-wave recovery resume (1230z lane): re-bridge
+  complete - scripts 8 + input 2 + done markers 45 + per-key
+  raws 135 (gate/third/legal x 45 done keys) + k18cal pair,
+  all fetched from published main; fixed audit 45/45 PASS 0 FAIL
+  on the re-bridged state (audit-recovery-1345z.log). k18cal
+  RECOVERY-1335z bracket PASS 13:26:09Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean; k18cal-recovery-1335z.log).
+  raw-k18cal-gate/third republished with the full pre-wave
+  history (19 brackets / 19 thirds) + the recovery bracket.
+  Runner r19 relaunch 13:26:56Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid; 920694 + 889973 cold - the wave-lost keys;
+  publish-as-you-go on completion). 45/62, 45 LOSS(2), WIN 0 on
+  main unchanged. 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
