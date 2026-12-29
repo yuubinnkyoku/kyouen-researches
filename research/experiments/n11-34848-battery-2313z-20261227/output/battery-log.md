@@ -760,3 +760,14 @@
   r20 duplicate-launch raced pp1, cross-restart determinism
   witness), pp2 complete, pp3 running; per-key gate partial
   published with this ck for wave protection.
+
+
+
+### 38th-wave recovery note (1707z long-term lane, 2026-12-29, 18:05Z)
+
+- Wave ~18:02Z killed r21. Lost in-flight (resume-safe cold):
+  593066 (locally complete LOSS(2) clean, unpublished) + 920694
+  (gate pp3-pp4 / third A/B @15M INDET / A30 done / B30 running,
+  all beyond the published pp1-pp2 partial). Recovery: re-bridge
+  -> k18cal RECOVERY bracket -> audit -> runner r22 (920694 +
+  593066 cold, resume-skip from the published gate partial).

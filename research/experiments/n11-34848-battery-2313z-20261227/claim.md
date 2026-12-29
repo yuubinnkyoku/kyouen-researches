@@ -749,3 +749,25 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   closed cold. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+
+## 38th-wave recovery note (1707z long-term lane, 2026-12-29, 18:05Z)
+
+- The 38th env-reset wave (~18:02Z) wiped the sandbox and killed
+  runner r21 mid-measurement. Ownership continues on this lane;
+  recovery in progress (re-bridge -> k18cal RECOVERY bracket ->
+  fixed audit -> runner r22 relaunch).
+- Lost in-flight (unpublished, resume-safe cold, deterministic
+  engines reproduce node-exact): 593066 fully measured locally
+  (KEY_DONE 18:00:38Z capres=15000000 res15=2, LOSS(2) clean
+  observation lost before publish) and 920694 beyond the published
+  gate pp1-pp2 partial (local gate pp3-pp4 node-exact 14,449,563,
+  third A/B @15M INDET runlimit:cap, A30 @30M done, B30 was
+  running - the third-escalation pattern of 962184/383894/383905).
+  These are session records, NOT verdicts.
+- Published and safe: stake dfb946fb, takeover14 evidence b4262a07,
+  ck56 b5e805db (+238939 LOSS(2), 48/62, and the 920694 gate
+  pp1-pp2 partial). 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
