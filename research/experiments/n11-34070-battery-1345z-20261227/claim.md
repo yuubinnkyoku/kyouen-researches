@@ -923,3 +923,38 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## Takeover16 recovery note (1550z long-term lane, 2026-12-29, 17:12Z)
+
+- 37th env-reset wave (~17:05-17:10Z) wiped the sandbox and killed
+  runner r24 ~45 min into the 885619 + 562666 cold re-measurements
+  (7th attempt). All takeover16 evidence (bridge 136/136 blob-exact,
+  k18cal TAKEOVER16 PASS 16:23:46Z, fixed audit 29/29, r24 launch
+  record) was published pre-wave as ed05d2df and fetch-back verified
+  6/6 MATCH. Nothing published was lost.
+- Lost in-flight (unpublished, resume-safe cold - deterministic
+  engines reproduce node-exact rows): both keys completed legal
+  (100=100 / 104=104 derived=expected), gate pp1-pp4 @15M INDET
+  budget-exact (nodes=15,000,000 4/4 each), 30M battery b1-b4
+  **result=1 node-exact 25,239,085 (885619) / 25,183,684 (562666)
+  4/4 each - reproducing the r18 record (0702z lane, b1-b3)**, third
+  A @30M INDET 30,000,001 runlimit:cap (wall 196.51s / 201.41s);
+  third B and the A30/B30 escalation were lost mid-run. These
+  observations are session records, NOT verdicts; adjudication
+  remains the chain owner's exclusive right.
+- Plan: re-bridge (functional set, partial per takeover6-16
+  precedent) -> k18cal RECOVERY-1550Z bracket -> fixed audit 29/29 ->
+  runner r25 relaunch (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid) on 885619 + 562666 cold; **in-flight partials will be
+  published per phase this attempt** (gate / battery / third, the
+  1420z in-flight-partials precedent) so a wave loss preserves the
+  completed rows on main and the next resume can skip-grep from the
+  published partials. If 885619 terminates with the third INDET at
+  30M, supp60-885619-resume.sh follows the 956122 precedent; the
+  same shape for 562666 would take a sed-port (0314z precedent).
+- 34070 measurement ownership: 1550z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
