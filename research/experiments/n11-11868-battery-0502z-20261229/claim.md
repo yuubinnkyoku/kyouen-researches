@@ -241,3 +241,34 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover7 (1719z long-term lane, 2026-12-29 ~17:36Z) - STAKE
+
+- RELEASED-on-death orphan takeover: the 1420z owner has been
+  silent since the 35th-wave recovery resume b15dc35f
+  15:34:48Z (14/63 published), past the 120-min bar at
+  17:34:48Z, with no recovery note after the 37th env-reset
+  wave (~17:05-17:10Z, which killed r6 and the supp60 worker
+  mid-flight); pre-push re-check of main shows no foreign
+  claim on this battery.
+- Inherited published state: 14/63 done = 13 LOSS(2) + 1
+  INDET-at-30M (409792, supp60 pending), WIN 0
+  (audit-recovery3 14/14 PASS).
+- In-flight at owner death (unpublished, resume-safe cold,
+  deterministic engine re-derives): 292044 + 409239 (30M
+  battery, r6 resumed them at b1 after the 35th wave; the
+  15:19Z-wave b1/b2 observations were 292044 b1 result=2
+  nodes 21,860,981 and 409239 b2 result=2 nodes 16,837,824)
+  and supp60 409792 c1-c4 @60M + A60/B60 (c1 expected
+  result=2 nodes 43,490,951 same-host determinism).
+- Plan: functional bridge (scripts 8 + input 2 + root docs +
+  done-14 per-key raws + raw-k18cal pair) -> k18cal TAKEOVER7
+  bracket -> fixed audit 14/14 -> runner relaunch (292044 +
+  409239 resume via skip-grep, maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid, single-instance /proc check) + supp60
+  relaunch in parallel; publish-as-you-go.
+- 11868 measurement ownership: 1719z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
