@@ -1,0 +1,50 @@
+j12 AS baseline (6^12): k=12 engine AS(window 16) pred=('AS', None) OK (0s)
+j12 AS baseline (7^12): k=12 engine AS(window 16) pred=('AS', None) OK (1s)
+j12 AS baseline (8^12): k=12 engine AS(window 16) pred=('AS', None) OK (2s)
+j12 all-2s: k=12 engine AS(window 16) pred=('AS', None) OK (0s)
+j12 h(12) baseline (9^12): k=12 engine P(8) Lambda_eng=-93 LamF=-93 pred=('P', 8) OK (6s)
+j12 7@12 isolator (9^11,7): k=12 engine P(8) Lambda_eng=-91 LamF=-91 pred=('P', 8) OK (6s)
+j12 7@12 (9^10,7,7): k=12 engine P(6) Lambda_eng=-91 LamF=-91 pred=('P', 6) OK (6s)
+j12 7@12 (9^9,7,7,7): k=12 engine P(4) Lambda_eng=-91 LamF=-91 pred=('P', 4) OK (6s)
+j12 7@12 (9^8,7^4): k=12 engine P(2) Lambda_eng=-91 LamF=-91 pred=('P', 2) OK (6s)
+j12 7@12 large-M (11^11,7): k=12 engine P(26) Lambda_eng=-91 LamF=-91 pred=('P', 26) OK (34s)
+j12 6@12 (8^11,6): k=12 engine P(0) Lambda_eng=-89 LamF=-89 pred=('P', 0) OK (2s)
+j12 6@11+6@12 (8^10,6,6): k=12 engine P(0) Lambda_eng=-87 LamF=-87 pred=('P', 0) OK (2s)
+j12 7@11+5@12 (8^10,7,5): k=12 engine P(0) Lambda_eng=-87 LamF=-87 pred=('P', 0) OK (2s)
+j12 5@11+5@12 (8^10,5,5): k=12 engine P(2) Lambda_eng=-83 LamF=-83 pred=('P', 2) OK (2s)
+j12 5@10..12 (8^9,5,5,5): k=12 engine P(1) Lambda_eng=-81 LamF=-81 pred=('P', 1) OK (2s)
+j12 4@10..12 (8^9,4,4,4): k=12 engine P(4) Lambda_eng=-75 LamF=-75 pred=('P', 4) OK (2s)
+j12 4@9..12 (8^8,4^4): k=12 engine P(2) Lambda_eng=-73 LamF=-73 pred=('P', 2) OK (2s)
+j12 h(12) large (10^12): k=12 engine P(18) Lambda_eng=-93 LamF=-93 pred=('P', 18) OK (14s)
+j12 7@12 large (10^11,7): k=12 engine P(17) Lambda_eng=-91 LamF=-91 pred=('P', 17) OK (14s)
+j12 o=1 (9^10,7,1): k=12 engine P(12) Lambda_eng=-75 LamF=-75 pred=('P', 12) OK (5s)
+j12 o=1 (8^10,6,1): k=12 engine P(5) Lambda_eng=-73 LamF=-73 pred=('P', 5) OK (2s)
+j12 o=1 (9^11,1): k=12 engine P(14) Lambda_eng=-75 LamF=-75 pred=('P', 14) OK (5s)
+j13 AS baseline (7^13): k=13 engine AS(window 16) pred=('AS', None) OK (1s)
+j13 AS baseline (8^13): k=13 engine AS(window 16) pred=('AS', None) OK (4s)
+j13 AS baseline (9^13): k=13 engine AS(window 16) pred=('AS', None) OK (9s)
+j13 all-2s: k=13 engine AS(window 16) pred=('AS', None) OK (0s)
+j13 h(13) baseline (10^13): k=13 engine P(9) Lambda_eng=-113 LamF=-113 pred=('P', 9) OK (27s)
+j13 8@13 isolator (10^12,8): k=13 engine P(9) Lambda_eng=-111 LamF=-111 pred=('P', 9) OK (27s)
+j13 8@13 (10^11,8,8): k=13 engine P(7) Lambda_eng=-111 LamF=-111 pred=('P', 7) OK (27s)
+j13 7@12+7@13 (9^11,7,7): k=13 engine P(0) Lambda_eng=-107 LamF=-107 pred=('P', 0) OK (12s)
+j13 6@13 (9^12,6): k=13 engine P(1) Lambda_eng=-107 LamF=-107 pred=('P', 1) OK (11s)
+j13 7@13 (9^12,7): k=13 engine P(0) Lambda_eng=-109 LamF=-109 pred=('P', 0) OK (11s)
+j13 6@12+6@13 (9^11,6,6): k=13 engine P(2) Lambda_eng=-103 LamF=-103 pred=('P', 2) OK (11s)
+j13 6@11..13 (9^10,6,6,6): k=13 engine P(1) Lambda_eng=-101 LamF=-101 pred=('P', 1) OK (11s)
+j13 8@13 large-M (11^12,8): k=13 engine P(19) Lambda_eng=-111 LamF=-111 pred=('P', 19) OK (67s)
+j13 7@12+7@13 large (11^11,7,7): k=13 engine P(18) Lambda_eng=-107 LamF=-107 pred=('P', 18) OK (67s)
+j13 o=1 (9^12,1): k=13 engine P(6) Lambda_eng=-93 LamF=-93 pred=('P', 6) OK (9s)
+j13 o=1 (9^11,7,1): k=13 engine P(6) Lambda_eng=-91 LamF=-91 pred=('P', 6) OK (9s)
+j14 boundary (9^11,5,5,5): k=14 engine AS(window 30) pred=('AS', None) OK (18s)
+j14 boundary (10^12,6,6): k=14 engine P(4) Lambda_eng=-121 LamF=-121 pred=('P', 4) OK (50s)
+j14 9@14 isolator 11^14-ish: closure PASS []
+j14 h(14) baseline 11^14-ish: closure PASS []
+j14 (10^12,6,6) 10^14-ish: closure PASS []
+j14 (9^11,5,5,5) 9^14-ish: closure PASS []
+j15 10@15 isolator 12^15-ish: closure PASS []
+j15 h(15) baseline 12^15-ish: closure PASS []
+j15 (11^13,8,8) 11^15-ish: closure PASS []
+j16 11@16 isolator 13^16-ish: closure PASS []
+j16 h(16) baseline 13^16-ish: closure PASS []
+boundary closure: 9 probes, 0 fails (conjecture support only)

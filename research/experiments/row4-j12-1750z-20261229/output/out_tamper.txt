@@ -1,0 +1,19 @@
+tamper_check: fail-closed sensitivity battery (j=12,13 events)
+checker: closure49.closure_check (same machinery as induction suite)
+
+clean: 0/15 canary comps FAILED
+T1: 1/15 canary comps FAILED
+  detected on (9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9) (j=13 all-9s baseline)
+T2: 3/15 canary comps FAILED
+  detected on (9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 7) (7@12 isolator)
+  detected on (9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 7, 7) (double 7@11,7@12)
+  detected on (10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 7) (large-M 7@12)
+T3: 1/15 canary comps FAILED
+  detected on (10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 8) (8@13 isolator (T3 target))
+T4: 4/15 canary comps FAILED
+  detected on (9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 7) (7@12 isolator)
+  detected on (9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 7, 7) (double 7@11,7@12)
+  detected on (9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 6) (6@12 isolator (T4 target))
+  detected on (10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 7) (large-M 7@12)
+
+Criterion: clean 0/15, each tamper >=1 detected.

@@ -1,0 +1,12 @@
+RUN1 k=12 s<=36 exhaustive: 6720 checks, 0 fails, 0.1s
+RUN2:1-20 k=12: 617032 checks, 0 fails, sigs 2306, 9.7s
+RUN2:21-40 k=12: 636480 checks, 0 fails, sigs 5295, 19.1s
+RUN2:41-60 k=12: 636480 checks, 0 fails, sigs 7560, 29.0s
+RUN3:6-15 k=12: 830895 checks, 0 fails, sigs 3158, 14.7s
+RUN3:16-25 k=12: 1074060 checks, 0 fails, sigs 6992, 22.5s
+RUN3:26-35 k=12: 1074060 checks, 0 fails, sigs 10270, 28.9s
+RUN3:36-45 k=12: 1074060 checks, 0 fails, sigs 12627, 40.1s
+RUN3:46-55 k=12: 1074060 checks, 0 fails, sigs 14206, 56.0s
+RUN3:56-60 k=12: 537030 checks, 0 fails, sigs 9857, 41.6s
+RUN4 k=12 fuzz 3000 (seed 20261229): 3000 checks, 0 fails
+COMPLETE k=12: 7563877 induction steps total, 0 failures
