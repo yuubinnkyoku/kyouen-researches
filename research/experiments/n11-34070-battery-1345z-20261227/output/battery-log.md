@@ -532,3 +532,13 @@
   INDET-at-30M, WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+- 01:00Z 956122 supp60 c1 evidence-protection partial (0016z lane):
+  c1 @60M gate RESOLVES LOSS(2) nodes=30,912,577 (done 00:52:11Z,
+  wall ~14.5 min) - the 15M/30M budget-exact INDET ladder terminates
+  below the 60M cap; first supp60 resolution of the four-prior-red-out
+  escalation. c2 in flight (skip-grep resume-safe). Pending for the
+  956122 verdict: c2-c4 node-exact concordance + A60/B60 third pair
+  (build_verdict consumes (956122,60000000,c1) gate + A60/B60 third
+  rows per the 947460 gate60-escalation fix 674e94be). 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
