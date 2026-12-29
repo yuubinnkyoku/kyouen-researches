@@ -435,3 +435,20 @@ measurement ownership: 1915z lane; a foreign publish on this battery
 triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+ck26 (1915z long-term lane, r13, 2026-12-29, 19:56Z): +222489 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,503,898
+result=2, walls ~130-160s co-hosted; third A/B pair-identical
+result=2 nodes 8,950,623 ttHits 4,512,199 ttOverwrites 4,756,332
+clean; legal 109=109 PASS; cold re-measure of the owner-death
+in-flight key) and +222811 LOSS(2) @15M standard clean (gate
+pp1-pp4 4/4 fresh-cold node-exact 5,069,822 result=2; third A/B
+pair-identical result=2 nodes 5,979,156 ttHits 3,153,896
+ttOverwrites 1,808,552 clean; legal 114=114 PASS; cold re-measure of
+the owner-death in-flight key) -> 36/63, 36 LOSS(2), WIN 0.
+Closure: merge_raw 160g/72t; build_verdict 36 rows 0 mismatch; fixed
+audit 36/36 PASS 0 FAIL (audit-ck26-1915z.log); remaining 27 keys.
+Runner r13 continues (223080 + 6706 in flight, maxpar 2; host also
+runs the 12166 runner r2 maxpar 2). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
