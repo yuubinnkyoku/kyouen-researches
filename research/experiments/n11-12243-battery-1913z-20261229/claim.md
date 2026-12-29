@@ -1,0 +1,83 @@
+claim (1913z): class-12243 battery - u63-band viable_rank 221 =
+12243@63 from-scratch battery.
+
+- Queue state at stake: rank 221 = 12243@63 per the 1450z u63 band
+  scan (n11-next-bracket-r6-u63-bandscan-1450z-20261228; 63 unknown,
+  groups_served 3). Ranks 212-220 are all resolved: 6526 (212, 1552z
+  lane, 34/63 in flight), 8459 (213, STOP_AT_WIN terminal 4/63
+  closure d39df082 by the 1550z lane 2026-12-28, WIN(1) key 304116),
+  9399 (214, 1625z lane), 9486 (215, citation-closable, chain-owner
+  adjudication, not staked per the 1625z fleet xcheck X6.8), 10897
+  (216, STOP_AT_WIN terminal, third-party xcheck 4a54c5ba), 11868
+  (217, 1719z lane), 12016 (218, 1719z lane), 12124 (219, 1608z
+  lane), 12166 (220, 1552z lane, staked 10ac65d6, runner r1 live).
+  12243 is not citation-closable (not in the 1515z citation list
+  9486/16211/16865/20114/23768/33006/33879). Pre-push re-check at
+  main ~19:26Z: no 12243 claim, experiment directory or battery
+  commit exists (code search "12243" - only band-scan CSVs,
+  dual-partner sweeps, fleet-xcheck inputs and the 6526 kit's dual
+  disclosure name it as an unstaked queue class; commit search
+  since 2026-12-28: 1 hit = the 6526 ck6 dual-partner mention).
+- Keys: 63 keys extracted from the published u63 children CSV
+  (git blob 607a2b14, 906,468 bytes CRLF, fetched byte-exact;
+  exactly 63 rows serve 12243, matching unknown_r6 63; published
+  priority order 91..15936). keys-12243.txt sha256
+  3b76cba1937fd20f003ce98a80ab3d1b29e5f780f93887f753c84f1a8488de73,
+  legal mean 110.206 (min 96 max 115), 0 dup s5_index, 0 dup key,
+  0 winchild (is_1500z_winchild_key=0 on all 63 rows).
+- Serves-classes dual keys 7 (first seven of the keyset, so the
+  runner's first waves measure all seven): 349939 serves {12243,
+  14783} (keyset priority 91), 414394 serves {12243, 12359} (809),
+  329680 serves {9609, 12243} (824), 230064 serves {6653, 12243}
+  (844), 121686 serves {3502, 12243} (860), 168321 serves {6526,
+  12243} (875), 274085 serves {9486, 12243} (907). Partner 14783 is
+  u63-new (rank 227, no kit); 9486 is citation-closable (not staked);
+  9609/6653/6526 are closed/active earlier-band classes with
+  published kits; 12359/3502 have published kits.
+- Prior-measurement disclosure (code search on all 7 dual key
+  strings): 3 dual keys have published prior measurements - 329680
+  LOSS(2) @15M in the 9609 kit (costchild-verdict-9609.csv: verdict
+  2, nodes 6,004,012, third verdict 2, third nodes 7,187,202,
+  third_cap 15M, pair identical; 9609 battery 1300z 2026-12-23),
+  230064 LOSS(2) @15M in the 6653 kit (costchild-verdict-6653.csv:
+  verdict 2, nodes 7,014,309, third 2, 8,321,804, identical; 6653
+  battery 0310z 2026-12-23), 168321 LOSS(2) @15M in the 6526 kit
+  (gate pp1-pp4 node-exact 10,657,283 4/4, third A/B pair-identical
+  12,759,037 / ttHits 6,281,630 clean, legal 108; 6526 battery ck6
+  1526z 2026-12-28, dual disclosure already names 12243). The cold
+  re-measures here create same-engine cross-kit reproducibility
+  records for those partner lines. 414394 is present in the 12359
+  kit keyset (0648z 2026-12-19) but absent from its published raws;
+  121686 is present in the 3502 kit keyset (0045z 2026-12-21) but
+  absent from its published raws - both cold start (the 956119
+  precedent). 349939/274085 appear only in keyset/analysis CSVs
+  without published measurements - cold. The 56 single-service keys
+  are cold by construction (12243 first appears in the u63 band; no
+  earlier band worklist or kit keyset can contain them). All prior
+  rows are LOSS; no prior WIN row exists on this keyset.
+- Kit: sed 12166 -> 12243 from the published 12166 kit at HEAD
+  (kit lineage 26226 -> ... -> 34848 -> 34839 -> 6526 -> 12166 ->
+  12243). Inverse roundtrip 6/6 byte-exact; 0 natural 12243 tokens
+  in the source scripts; NO content change beyond the class rename
+  (slice_end denominator stays 63 - 12243 also has 63 keys); engine
+  pins unchanged: jsreplay sha256 845856175d... / third_impl
+  08ea958ff5... (both byte-exact vs the published 12166 kit) /
+  k18.csv ece228430fce... (rewritten by the START bracket from the
+  pinned constants) / keys-12243 3b76cba1...
+- k18cal START bracket PASS 19:24:15Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes, walls 18s/19s - this host is
+  ~3x faster than the lane-average host, node counts unaffected;
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean;
+  the bracket completed within a single 290s shell call, no split).
+- Fixed audit at stake: 0 done keys, PASS=0 FAIL=0 (clean
+  cold-start state; audit-start-1913z.log).
+- Runner: parallel_slice_12243.sh r1, maxpar 2 (this host has 2
+  cores; no other battery runner on this sandbox), STOP_AT_WIN,
+  budget 100000s, done-marker skip, setsid detached; 349939 +
+  414394 cold first (dual keys priority 91 and 809), launched
+  19:24:23Z, single instance verified via /proc.
+- 12243 measurement ownership: 1913z lane; a foreign publish on
+  this battery triggers yield per the first-claim precedent. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
