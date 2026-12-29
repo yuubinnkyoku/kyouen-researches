@@ -1,11 +1,11 @@
-# 2026-12-29 1935z fast lane — caps-x1-wedge (K8067)
+# 2026-12-29 1935z fast lane — caps-x1-wedge (K8068)
 
 ## 実行概要
 
 - 前回 (K8066, cbdb7271, 19:29Z) に続く高速レーンの第2成果。
 - 開始時に最新 main・list_commits で K8066 の push を確認済み
   (n11-34070 の 19:33Z コミットが先行していたが K 番号は不消費)。
-  search_commits "K8067" で空きを確認して採番。
+  search_commits "K8068" で空きを確認して採番。
 - 進行中タスク: X-wedge (j=1, rung (3,1)) の全 w≥3 における閾値の
   全称決定。導出・証明骨格は前セッションで確定済みで、今回が検証実行。
 
@@ -40,11 +40,16 @@ T₁(3) = 9, T₁(4) = 17, T₁(w) = 2w²−6w+10 (w ≥ 5)。
 4. **系: U4 は全 w≥3・q≥5 で (w,q) の陽函数** (X∈{0,1} 空性を除く。
    K8058 ケース分岐 + K8066 W領域 + 本定理 X領域の合成)。
 
-## K番号運用
+## K番号運用 (衝突と再採番の記録)
 
-- K8066 で phase31 (19:25:38Z) による K8063–K8065 先取りを経験済み。
-  今回は push 前 list_commits + search_commits "K8067" で空きを確認してから
-  採番し、push 直後に list_commits で再確認 (下記)。
+- push 前 (19:34Z) に search_commits "K8067" で空きを確認して採番したが、
+  並走レーンが 19:34:27Z に caps-belowphi3-20261229 (K8067) を push しており、
+  本レーンの push (19:35:15Z, 0d6c2b9d) と K8067 が重複した
+  (K8066 の phase31 先取りと同型のレース)。
+- 後出し側の本レーンが再採番: search_commits "K8068" 空きを確認のうえ
+  K8068 に変更 (item id・relations・README・verifier docstring・本ログを
+  全て更新、旧パス K8067-caps-x1-wedge.md は削除)。
+  caps-belowphi3 (先着 19:34:27Z) が K8067 を維持。
 
 ## 未検証・制約 (定型)
 

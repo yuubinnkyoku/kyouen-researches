@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""K8067 verifier: universal X-wedge thresholds T1(w) for rung (3,1) vs Phi(3).
+"""K8068 verifier: universal X-wedge thresholds T1(w) for rung (3,1) vs Phi(3).
 
-THEOREM (K8067): for w >= 3, q >= 5 (t = q-1 >= 4), the d=2 ladder rung (3,1)
+THEOREM (K8068): for w >= 3, q >= 5 (t = q-1 >= 4), the d=2 ladder rung (3,1)
 = profile (q-4, q-2, q-1^(w-2)) exceeds Phi(3) (num1 = S - 2*Phi(3) >= 2)
 if and only if t >= T1(w), where
     T1(3) = 9,  T1(4) = 17,  T1(w) = 2w^2 - 6w + 10  (w >= 5).
