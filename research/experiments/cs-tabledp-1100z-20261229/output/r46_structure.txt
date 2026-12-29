@@ -1,0 +1,11 @@
+T4: 884 ones, 2241 zeros
+  z odd: covers all ones=False, excludes all zeros=False
+  z>=1: covers all ones=False, excludes all zeros=False
+  total stones odd: covers all ones=False, excludes all zeros=False
+  sum counts odd: covers all ones=False, excludes all zeros=False
+  (z + sum(c)) odd: covers all ones=False, excludes all zeros=False
+  (z + stones) odd: covers all ones=False, excludes all zeros=False
+  c1>=1: covers all ones=False, excludes all zeros=False
+  X empty: covers all ones=False, excludes all zeros=False
+sample ones: [((0, 0, 0, 1), 1, 1), ((0, 0, 0, 1), 3, 1), ((0, 0, 0, 2), 1, 1), ((0, 0, 0, 2), 3, 1), ((0, 0, 0, 3), 1, 1), ((0, 0, 0, 3), 3, 1), ((0, 0, 0, 4), 1, 1), ((0, 0, 0, 4), 3, 1)]
+sample zeros: [((0, 0, 0, 0), 0, 0), ((0, 0, 0, 0), 1, 0), ((0, 0, 0, 0), 2, 0), ((0, 0, 0, 0), 3, 0), ((0, 0, 0, 0), 4, 0), ((0, 0, 0, 1), 0, 0), ((0, 0, 0, 1), 2, 0), ((0, 0, 0, 1), 4, 0)]
