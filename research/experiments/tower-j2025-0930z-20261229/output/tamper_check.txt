@@ -1,0 +1,5 @@
+TAMPER j=21 no_step0 (STEP0 removal (j=21, 6 rows)): law rows 179 -> 173 DETECTED
+TAMPER j=20 no_satb (SATB removal (j=20, 5 rows)): law rows 170 -> 165 DETECTED
+TAMPER j=20 crow_shift (CROW residue +2 (j=20)): law rows 170 -> 120 DETECTED
+TAMPER j=20 fam_lo (FAM lower bound -> 2n (j=20)): law rows 170 -> 175 DETECTED
+RESULT: ALL TAMPER DETECTED

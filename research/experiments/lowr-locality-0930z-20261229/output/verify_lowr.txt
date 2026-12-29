@@ -1,0 +1,8 @@
+L1 (R<=8, all comps s<=12, z<=8): 8361 checks, FAIL=0
+L2 (400 random comps s<=40, R<=8, z<=6): 15932 checks, FAIL=0
+L3 R=1: H(1,X,z) == [1@z=0, 2@z>=1] for all comps s<=12, z<=6: FAIL=0
+L3 R=2: H(2,X,z) == (1 if X==(1,) else [0,1,0][min(z,2)]) for all comps s<=12, z<=6: FAIL=0
+L3 R=3: count-vector table 2394 entries; conflicts when counts truncated at R: 0
+L3 R=4: count-vector table 2394 entries; conflicts when counts truncated at R: 0
+L4 TAMPER (trunc at R-1 must break the identity): {2: 'DETECTED', 3: 'DETECTED', 4: 'DETECTED', 5: 'DETECTED', 6: 'DETECTED', 7: 'DETECTED', 8: 'DETECTED'}
+RESULT: ALL PASS

@@ -1,0 +1,12 @@
+Probe B R=1: max z-stabilization point over 150 random comps: 1
+Probe B R=2: max z-stabilization point over 150 random comps: 2
+Probe B R=3: max z-stabilization point over 150 random comps: 3
+Probe B R=4: max z-stabilization point over 150 random comps: 4
+Probe B R=5: max z-stabilization point over 150 random comps: 5
+Probe B R=6: max z-stabilization point over 150 random comps: 6
+CS(3): table 252 entries (cs_i<=R, z<=R); 1000 random checks: FAIL=0
+CS(4): table 3120 entries (cs_i<=R, z<=R); 1250 random checks: FAIL=0
+CS(5): table 46650 entries (cs_i<=R, z<=R); 1500 random checks: FAIL=0
+z-sharpness R=3: stabilization at z=R is sharp: ((11, 2, 1, 1, 1), 1, 2)
+z-sharpness R=4: stabilization at z=R is sharp: ((11, 2, 1, 1, 1), 1, 0)
+DONE

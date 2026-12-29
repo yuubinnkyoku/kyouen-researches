@@ -1,0 +1,12 @@
+=== Layer G: R4 as corollary of the unified structure ===
+Layer G: grid n<= 60, j<= 59: 3540 cells, 0 unresolved (all with formula cap >= cmax), mismatches=0
+=== Layer Q: per-clause quasipolynomials ===
+Layer Q FAM: quasipolynomial (a,b,c) per j mod 4: [('1/4', '1/2', '0/1'), ('1/4', '3/4', '1/1'), ('1/4', '1/2', '1/1'), ('1/4', '3/4', '1/2')]
+   verified against exc_count regions for j=1..200: EXACT
+Layer Q CROWvis: quasipolynomial (a,b,c) per j mod 4: [('1/8', '1/4', '0/1'), ('3/32', '-1/16', '-1/32'), ('1/8', '1/2', '1/2'), ('3/32', '-3/16', '23/32')]
+   verified against exc_count regions for j=1..200: EXACT
+Layer Q SATB: quasipolynomial (a,b,c) per j mod 4: [('0/1', '1/4', '0/1'), ('0/1', '1/4', '3/4'), ('0/1', '1/4', '1/2'), ('0/1', '1/4', '1/4')]
+   verified against exc_count regions for j=1..200: EXACT
+Layer Q STEP0: quasipolynomial (a,b,c) per j mod 4: [('0/1', '0/1', '0/1'), ('0/1', '1/4', '3/4'), ('0/1', '0/1', '0/1'), ('0/1', '1/4', '1/4')]
+   verified against exc_count regions for j=1..200: EXACT
+RESULT: ALL PASS

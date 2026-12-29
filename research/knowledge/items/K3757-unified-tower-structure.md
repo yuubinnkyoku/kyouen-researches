@@ -1,6 +1,6 @@
 ---
 id: K3757
-title: 参照行塔 (n,1^{j+1}) の統一 generic 構造: 単一 j パラメータ化閉形式 (generic 4 条項 + K3749 例外族則) が j=1..19 の全ステップで engine と一致、K3754 例外数予測 count(17)=122・count(18)=146・count(19)=146 が 3 新点すべて正確成立 (STEP0 の j=17,19 復帰・j=18,19 初の同値対を確認)
+title: 参照行塔 (n,1^{j+1}) の統一 generic 構造: 単一 j パラメータ化閉形式 (generic 4 条項 + K3749 例外族則) が j=1..25 の全ステップで engine と一致、K3754 例外数予測が j=17..25 の 9 新点すべて正確成立 (法則集合==発見集合・STEP0 の j パリティ制御 10 連続・TAMPER 検証済み)
 kind: theorem
 status: proved
 date: 2026-12-29
@@ -29,6 +29,9 @@ relations:
     target: K3752
   - type: related
     target: K3755
+  - type: related
+    target: K3768
+    note: R4 の塔 d-law が本構造の系として導出可能 (d_unified は tower_pred のパターン類型判定から厳密計算)
 artifacts:
   - research/experiments/cm7-tower-0547z-20261229/tower.py
   - research/experiments/cm7-tower-0547z-20261229/verify_tower.py
@@ -37,6 +40,10 @@ artifacts:
   - research/experiments/cm7-tower-0547z-20261229/output/verify_tower.txt
   - research/experiments/cm7-tower-0547z-20261229/output/verify_tower_engine.txt
   - research/experiments/cm7-tower-0547z-20261229/output/verify_tower_count.txt
+  - research/experiments/tower-j2025-0930z-20261229/verify_j2025.py
+  - research/experiments/tower-j2025-0930z-20261229/tamper_check.py
+  - research/experiments/tower-j2025-0930z-20261229/output/verify_j2025.txt
+  - research/experiments/tower-j2025-0930z-20261229/output/tamper_check.txt
 experiment: research/experiments/cm7-tower-0547z-20261229/
 ---
 
@@ -44,7 +51,8 @@ experiment: research/experiments/cm7-tower-0547z-20261229/
 
 **スコープ**: pinned engine model 447f639d 内の有限窓検証。
 j=1..16 は証明済み完全地図 (j=13..16) または engine 窓内検証 (j=1..12)
-で統一構造が確定。j=17..19 は窓内検証で例外表の完全再現まで確認。
+で統一構造が確定。j=17..25 は窓内検証で例外表の完全再現
+(件数・条項別・全行・法則集合との set equality) まで確認。
 **すべての j で成立するという全称命題は予想 (未証明)**。
 11×11 空盤は管轄外 (UNKNOWN 不変)。
 
@@ -74,30 +82,65 @@ j=1..16 は証明済み完全地図 (j=13..16) または engine 窓内検証 (j=
 |---|---|---|
 | 地図 vs 統一形式 (純比較) | j=13..16 (U/V/W/X)・n≤22, −4≤w≤70, y≤60 | 4×100,430 cells |
 | engine vs 統一形式 | **j=1..19**・n≤22, −4≤w≤2j+14, y≤60 | 19 窓合計 990,242 cells |
+| engine vs 統一形式 (0930z 拡張) | **j=20..25**・n≤j+3, −4≤w≤2j+14, y≤60 | 6 窓合計 597,917 cells |
 | 例外数の法則検証 | j=17,18,19 (未出版ステップ) | 122/146/146 MATCH |
+| 例外表の完全再現 | j=20..25 | 170/179/211/208/240/247・**法則集合==発見集合** |
 
 - j=13..16: 証明済み完全地図と単一統一形式が完全一致
   (**個別地図の記述はすべて統一形式の j インスタンス**と確定)。
 - j=1..12: engine 直接比較で統一形式が成立 (F..T 地図の構造も統一に帰着)。
-- **j=17,18,19 (未検証ステップ) も engine 直接比較 BAD=0**:
+- j=17,18,19 (0547z): engine 直接比較 BAD=0:
   - j=17: 例外 122 = FAM 86 + CROW 26 + SATB 5 + **STEP0 5 (j奇で復帰)**
   - j=18: 例外 146 = FAM 91 + CROW 50 + SATB 5 + STEP0 0
   - j=19: 例外 146 = FAM 105 + CROW 31 + SATB 5 + STEP0 5
     (**j=18,19 で数列初の同値対を確認**)
-  - **K3754 準多項式 count(j) が j=17,18,19 の 3 新点すべてで正確成立**
-    (条項別 FAM/CROWvis/SATB/STEP0 予測 12 数値すべて一致)。
-    K3754 の照合は 16 点正確一致 (j∈{2,4..19}) に更新。
+- **j=20..25 (0930z・6 新ステップ)**: 窓 n∈[1,j+3] (例外行の生息域
+  n≤j+2 を全て被覆)・w∈[−4,2j+14]・y∈[0,60] で engine 直接比較 BAD=0
+  (cells 82,547 / 89,064 / 95,825 / 102,830 / 110,079 / 117,572):
+  - j=20: 170 = FAM 110 + CROW 55 + SATB 5 + STEP0 0
+  - j=21: 179 = FAM 127 + CROW 40 + SATB 6 + STEP0 6
+  - j=22: 211 = FAM 133 + CROW 72 + SATB 6 + STEP0 0
+  - j=23: 208 = FAM 150 + CROW 46 + SATB 6 + STEP0 6
+  - j=24: 240 = FAM 156 + CROW 78 + SATB 6 + STEP0 0
+  - j=25: 247 = FAM 176 + CROW 57 + SATB 7 + STEP0 7
+  - **法則集合 == 発見集合 (set equality)**: 法則の engine-free 再列挙が
+    発見例外行集合と全 j=20..25 で行単位で完全一致 (件数一致を超える検証)。
+  - **j=22 は SAT 帯 {6..2j+3} の上限が 47 に伸びる最初の未検証
+    ステップ** (構造ストレス点) — BAD=0・例外表完全再現で問題なく吸収。
+  - **K3754 準多項式 count(j) が j=20..25 の 6 新点すべてで正確成立**
+    (条項別 FAM/CROWvis/SATB/STEP0 予測 24 数値すべて一致)。
+    K3754 の照合は 22 点正確一致 (j∈{2,4..25}) に更新。
+- **STEP0 の j パリティ制御**: j=16..25 の 10 連続ステップで予想どおり
+  (j 偶 16,18,20,22,24 で不出現・j 奇 17,19,21,23,25 で出現)。
+  SATB=⌊(j+3)/4⌋ 則も j=20..25 で 5,6,6,6,6,7 と正確。
+
+## TAMPER 検証 (0930z・比較の歯の確認)
+
+法則集合==発見集合の比較が敏感であることを変異注入で確認
+(tamper_check.py・output/tamper_check.txt):
+
+- no_step0 (j=21): 179 → 173 行・no_satb (j=20): 170 → 165 行・
+  crow_shift (j=20・CROW 残差 +2): 170 → 120 行・
+  fam_lo (j=20・FAM 下界→2n): 170 → 175 行 — **4 変異すべて DETECTED**。
+- **vacuous TAMPER の教訓 (正直な記録)**: 初期の TAMPER は
+  (i) FAM 上界→2j+4: w=2j+4 では FAM 残差が n≡0(4) を、k≥0 が
+  n≡1(4) を強制し全 j で矛盾・行が存在しない
+  (**FAM 上界 2j+3 は残差タイト** — micro-lemma)、
+  (ii) CROW 下界→2n: j 偶では恒等、
+  (iii) FAM s 式の −2[n≡0,3(4)] 項の除去: k が +1 されるだけで
+  membership 比較には不変、
+  の 3 点で vacuous だった。membership に影響する変異だけが比較を破る。
 
 ## 意義
 
 - 塔の個別ステップごとの完全地図 (F..X) が単一の j パラメータ化記述に
   統合された。今後のステップ検証は「新 j での engine 窓内比較」一点に
-  圧縮される (j=17..19 で実証済み: 完全地図を出版せずとも
+  圧縮される (j=17..25 の 9 ステップで実証済み: 完全地図を出版せずとも
   統一形式+engine 比較で例外表の完全再現まで確認可能)。
-- K3754 の準多項式は j=20 までのうち 4 新点 (16..19) を通過。
-  次点 count(20)=170 (j≡0(4) 句)。
-- STEP0 の j パリティ完全制御が j=17,19 (復帰)・j=18 (不出現) で
-  追加確認され、5 ステップ連続 (15..19) で予想どおり。
+- K3754 の準多項式は j=25 までのうち 9 新点 (17..25) を通過。
+  次点 count(26)=288 (j≡2(4) 句・FAM 183 + CROW 98 + SATB 7 + STEP0 0)。
+- K3768: R4 の塔 d-law が本構造から系として導出できることが確定
+  (d_unified == d_formula を n≤60・j≤59 の 3,540 セルで確認)。
 
 ## 技術 lesson (kit NOTES.md に詳細)
 
@@ -108,14 +151,18 @@ j=1..16 は証明済み完全地図 (j=13..16) または engine 窓内検証 (j=
 - CROW は「レーン全体の定数性」(w≥2n+[j奇] の残差全レーンで C(c)) を
   使い generic と値が等しい行も含めて一括上書きできる
   (不可視行は上書きしても値が変わらない)。
+- 1 パスで engine 比較・差分行発見・法則行 engine-free 再列挙・
+  準多項式照合を同時実行すると engine コストが半減する
+  (verify_j2025.py・Layer E/D/L/Q)。
 
 ## エピステミック定型
 
 本項は pinned engine model 447f639d 内の有限窓検証による命題。
 j=13..16 は既存の証明済み完全地図と同一の飽和検証資産に立つ。
-j=17..19 は窓内 (n≤22, −4≤w≤2j+14, y≤60) の engine 検証で
-例外表の完全再現 (件数・条項別・全行) を確認したが、完全地図の地位
-(広窓 batterie) には j=16 までの batterie が必要。
+j=17..25 は窓内 (j≤19: n≤22 / j=20..25: n≤j+3, −4≤w≤2j+14, y≤60) の
+engine 検証で例外表の完全再現 (件数・条項別・全行・法則集合との
+set equality) を確認したが、完全地図の地位 (広窓 batterie) には
+j=16 までの batterie が必要。
 **「すべての j≥1 で統一構造が成立」は予想**。11×11 空盤 UNKNOWN 不変・
 verdicts 不消費・adoption-pending scratch・WIN/LOSS 判定は
 chain-owner 専権・check.py/build.py 未実行 (PC 到達不可・scheduled task)。

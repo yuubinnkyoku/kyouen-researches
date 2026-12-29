@@ -1,0 +1,39 @@
+j=20: cells=82547 engine-vs-unified BAD=0
+   exception rows: 170 by clause {'CROW': 55, 'FAM': 110, 'SATB': 5}
+   law rows:       170 by clause {'FAM': 110, 'CROW': 55, 'SATB': 5}
+   law set == discovered set: True
+   K3754 quasipolynomial count(20) = 170 ; exc_count regions FAM/CROW/SATB/STEP0 = (110, 55, 5, 0) sum=170
+   => ALL MATCH
+j=21: cells=89064 engine-vs-unified BAD=0
+   exception rows: 179 by clause {'FAM': 127, 'CROW': 40, 'STEP0': 6, 'SATB': 6}
+   law rows:       179 by clause {'FAM': 127, 'STEP0': 6, 'CROW': 40, 'SATB': 6}
+   law set == discovered set: True
+   K3754 quasipolynomial count(21) = 179 ; exc_count regions FAM/CROW/SATB/STEP0 = (127, 40, 6, 6) sum=179
+   => ALL MATCH
+j=22: cells=95825 engine-vs-unified BAD=0
+   exception rows: 211 by clause {'CROW': 72, 'FAM': 133, 'SATB': 6}
+   law rows:       211 by clause {'FAM': 133, 'CROW': 72, 'SATB': 6}
+   law set == discovered set: True
+   K3754 quasipolynomial count(22) = 211 ; exc_count regions FAM/CROW/SATB/STEP0 = (133, 72, 6, 0) sum=211
+   => ALL MATCH
+j=23: cells=102830 engine-vs-unified BAD=0
+   exception rows: 208 by clause {'FAM': 150, 'CROW': 46, 'SATB': 6, 'STEP0': 6}
+   law rows:       208 by clause {'FAM': 150, 'CROW': 46, 'SATB': 6, 'STEP0': 6}
+   law set == discovered set: True
+   K3754 quasipolynomial count(23) = 208 ; exc_count regions FAM/CROW/SATB/STEP0 = (150, 46, 6, 6) sum=208
+   => ALL MATCH
+j=24: cells=110079 engine-vs-unified BAD=0
+   exception rows: 240 by clause {'CROW': 78, 'FAM': 156, 'SATB': 6}
+   law rows:       240 by clause {'FAM': 156, 'CROW': 78, 'SATB': 6}
+   law set == discovered set: True
+   K3754 quasipolynomial count(24) = 240 ; exc_count regions FAM/CROW/SATB/STEP0 = (156, 78, 6, 0) sum=240
+   => ALL MATCH
+j=25: cells=117572 engine-vs-unified BAD=0
+   exception rows: 247 by clause {'FAM': 176, 'CROW': 57, 'STEP0': 7, 'SATB': 7}
+   law rows:       247 by clause {'FAM': 176, 'STEP0': 7, 'CROW': 57, 'SATB': 7}
+   law set == discovered set: True
+   K3754 quasipolynomial count(25) = 247 ; exc_count regions FAM/CROW/SATB/STEP0 = (176, 57, 7, 7) sum=247
+   => ALL MATCH
+TAMPER j=20 fam_hi: law rows 170 -> 170 NOT DETECTED
+TAMPER j=20 crow_lo: law rows 170 -> 170 NOT DETECTED
+RESULT: ALL LAYERS PASS
