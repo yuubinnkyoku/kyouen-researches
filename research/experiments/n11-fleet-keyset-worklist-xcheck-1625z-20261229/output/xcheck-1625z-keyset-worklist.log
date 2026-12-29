@@ -1,2 +1,181 @@
+PASS X1.1 u63 rows
+PASS X1.2 u62 rows
+PASS X1.3 u63 unique kids
+PASS X1.4 u62 unique kids
+PASS X1.5 u63 keys unique
+PASS X1.6 u62 keys unique
+PASS X1.7 u63 perclass 281
+PASS X1.8 u62 perclass 211
+PASS X1.9 u63 classes at 63
+PASS X1.10 u63 ranks 1..281
+PASS X1.11 u62 ranks 1..211
+PASS X1.12 u63 winchild rows
+PASS X1.13 u62 winchild rows
+PASS X1.19 u63 coverage histogram 15074/955
+PASS X1.20 u63 sum_class_unknowns 16984
+PASS X1.21 u62 coverage histogram 11590/492
+PASS X1.22 u62 sum_class_unknowns 12574
+PASS X1.14 u63 agg classes == perclass classes
+PASS X1.15 u63 perclass unknown == serving rows
+PASS X1.16 u63 row unknown == class unknown
+PASS X1.17 u62 agg classes == perclass classes
+PASS X1.18 u62 perclass unknown == serving rows
+PASS X2.1 6526 perclass row exists
+PASS X2.2 6526 unknown_r6 == 63
+PASS X2.3 6526 status unknown
+PASS X2.4 6526 groups_served 3
+PASS X2.5 6526 rank 212
+PASS X2.6 6526 serving rows == 63
+PASS X2.7 6526 keys file rows == 63
+PASS X2.8 6526 kid set equal
+PASS X2.9 6526 fields exact
+PASS X2.10 6526 keys file in CSV priority order
+PASS X2.11 6526 no winchild keys
+PASS X4.1 6526 done subset of keyset
+PASS X4.2 6526 done unique
+PASS X4.3 6526 done count == 27
+PASS X2.1 9399 perclass row exists
+PASS X2.2 9399 unknown_r6 == 63
+PASS X2.3 9399 status unknown
+PASS X2.4 9399 groups_served 3
+PASS X2.5 9399 rank 214
+PASS X2.6 9399 serving rows == 63
+PASS X2.7 9399 keys file rows == 63
+PASS X2.8 9399 kid set equal
+PASS X2.9 9399 fields exact
+PASS X2.10 9399 keys file in CSV priority order
+PASS X2.11 9399 no winchild keys
+PASS X4.1 9399 done subset of keyset
+PASS X4.2 9399 done unique
+PASS X4.3 9399 done count == 14
+PASS X2.1 10897 perclass row exists
+PASS X2.2 10897 unknown_r6 == 63
+PASS X2.3 10897 status unknown
+PASS X2.4 10897 groups_served 3
+PASS X2.5 10897 rank 216
+PASS X2.6 10897 serving rows == 63
+PASS X2.7 10897 keys file rows == 63
+PASS X2.8 10897 kid set equal
+PASS X2.9 10897 fields exact
+PASS X2.10 10897 keys file in CSV priority order
+PASS X2.11 10897 no winchild keys
+PASS X4.1 10897 done subset of keyset
+PASS X4.2 10897 done unique
+PASS X4.3 10897 done count == 29
+PASS X2.1 11868 perclass row exists
+PASS X2.2 11868 unknown_r6 == 63
+PASS X2.3 11868 status unknown
+PASS X2.4 11868 groups_served 3
+PASS X2.5 11868 rank 217
+PASS X2.6 11868 serving rows == 63
+PASS X2.7 11868 keys file rows == 63
+PASS X2.8 11868 kid set equal
+PASS X2.9 11868 fields exact
+PASS X2.10 11868 keys file in CSV priority order
+PASS X2.11 11868 no winchild keys
+PASS X4.1 11868 done subset of keyset
+PASS X4.2 11868 done unique
+PASS X4.3 11868 done count == 14
+PASS X2.1 12016 perclass row exists
+PASS X2.2 12016 unknown_r6 == 63
+PASS X2.3 12016 status unknown
+PASS X2.4 12016 groups_served 3
+PASS X2.5 12016 rank 218
+PASS X2.6 12016 serving rows == 63
+PASS X2.7 12016 keys file rows == 63
+PASS X2.8 12016 kid set equal
+PASS X2.9 12016 fields exact
+PASS X2.10 12016 keys file in CSV priority order
+PASS X2.11 12016 no winchild keys
+PASS X4.1 12016 done subset of keyset
+PASS X4.2 12016 done unique
+PASS X4.3 12016 done count == 32
+PASS X2.1 12124 perclass row exists
+PASS X2.2 12124 unknown_r6 == 63
+PASS X2.3 12124 status unknown
+PASS X2.4 12124 groups_served 3
+PASS X2.5 12124 rank 219
+PASS X2.6 12124 serving rows == 63
+PASS X2.7 12124 keys file rows == 63
+PASS X2.8 12124 kid set equal
+PASS X2.9 12124 fields exact
+PASS X2.10 12124 keys file in CSV priority order
+PASS X2.11 12124 no winchild keys
+PASS X3.1 12124 dual disclosure
+PASS X3.2 12124 dual count 7
+PASS X3.3 12124 duals are first 7 keys
+PASS X4.1 12124 done subset of keyset
+PASS X4.2 12124 done unique
+PASS X4.3 12124 done count == 13
+PASS X2.1 34070 perclass row exists
+PASS X2.2 34070 unknown_r6 == 62
+PASS X2.3 34070 status unknown
+PASS X2.4 34070 groups_served 3
+PASS X2.6 34070 serving rows == 62
+PASS X2.7 34070 keys file rows == 62
+PASS X2.8 34070 kid set equal
+PASS X2.9 34070 fields exact
+PASS X2.10 34070 keys file in CSV priority order
+PASS X2.11 34070 no winchild keys
+PASS X4.1 34070 done subset of keyset
+PASS X4.2 34070 done unique
+PASS X4.3 34070 done count == 29
+PASS X2.1 34848 perclass row exists
+PASS X2.2 34848 unknown_r6 == 62
+PASS X2.3 34848 status unknown
+PASS X2.4 34848 groups_served 3
+PASS X2.6 34848 serving rows == 62
+PASS X2.7 34848 keys file rows == 62
+PASS X2.8 34848 kid set equal
+PASS X2.9 34848 fields exact
+PASS X2.10 34848 keys file in CSV priority order
+PASS X2.11 34848 no winchild keys
+PASS X4.1 34848 done subset of keyset
+PASS X4.2 34848 done unique
+PASS X4.3 34848 done count == 47
+PASS X2.1 34849 perclass row exists
+PASS X2.2 34849 unknown_r6 == 62
+PASS X2.3 34849 status unknown
+PASS X2.4 34849 groups_served 3
+PASS X2.6 34849 serving rows == 62
+PASS X2.7 34849 keys file rows == 62
+PASS X2.8 34849 kid set equal
+PASS X2.9 34849 fields exact
+PASS X2.10 34849 keys file in CSV priority order
+PASS X2.11 34849 no winchild keys
+PASS X4.1 34849 done subset of keyset
+PASS X4.2 34849 done unique
+PASS X4.3 34849 done count == 62
+PASS X5.1 exactly 2 shared kids
+PASS X5.2 383887 serves 10897+11868
+PASS X5.3 962312 serves 34848+34849
+PASS X5.4 fleet slots 564
+PASS X5.5 fleet unique kids 562
+PASS X5.6 winchild 313364 not in fleet
+PASS X6.9486 witness 324012
+PASS X6.9486 rank 212-281
+PASS X6.16211 witness 528015
+PASS X6.16211 witness 546106
+PASS X6.16211 rank 212-281
+PASS X6.16865 witness 560171
+PASS X6.16865 rank 212-281
+PASS X6.20114 witness 655216
+PASS X6.20114 rank 212-281
+PASS X6.23768 witness 753379
+PASS X6.23768 rank 212-281
+PASS X6.33006 witness 943170
+PASS X6.33006 rank 212-281
+PASS X6.33879 witness 954144
+PASS X6.33879 rank 212-281
+PASS X6.8 citation classes not staked
+PASS X7 6526 keys blob sha
+PASS X7 9399 keys blob sha
+PASS X7 10897 keys blob sha
+PASS X7 11868 keys blob sha
+PASS X7 12016 keys blob sha
+PASS X7 12124 keys blob sha
+PASS X7 34070 keys blob sha
+PASS X7 34848 keys blob sha
+PASS X7 34849 keys blob sha
 
 TOTAL PASS=179 FAIL=0

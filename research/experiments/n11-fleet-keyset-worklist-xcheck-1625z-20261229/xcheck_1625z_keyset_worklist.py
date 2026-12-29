@@ -17,7 +17,7 @@ verified before this run):
 """
 import csv, json, hashlib, sys
 
-BASE = "/home/user/work1625z"
+BASE = __import__("os").environ.get("XCHECK_BASE", ".")
 PASS = 0
 FAIL = 0
 FAILS = []
@@ -26,6 +26,7 @@ def check(name, cond, detail=""):
     global PASS, FAIL
     if cond:
         PASS += 1
+        print(f"PASS {name}")
     else:
         FAIL += 1
         FAILS.append(f"{name}: {detail}")

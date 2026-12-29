@@ -113,7 +113,7 @@ individual lookups that remain valid.
 
 ## Reproduce
 
-python3 xcheck_1625z_keyset_worklist.py  (expects the input/
+python3 xcheck_1625z_keyset_worklist.py  (XCHECK_BASE defaults to the kit root; expects the input/
 tree as pinned above; paths are relative to the kit root)
 
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
