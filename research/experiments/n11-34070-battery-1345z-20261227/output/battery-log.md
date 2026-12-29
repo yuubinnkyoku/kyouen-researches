@@ -802,3 +802,25 @@
   (designed WIN-row flags). supp60 r2 relaunch 22:18:12Z (both keys,
   c1-c4 @60M gate then A60/B60 @60M third; per-pass partial publishes).
   RELEASED-on-death if no next publish.
+
+
+## STOP_AT_WIN terminal closure (2100z lane, 2026-12-29, 22:51Z)
+
+- supp60 r2 complete: gate60 c1-c4 both keys (result=1 node-exact,
+  885619 25,239,085 / 562666 25,183,684 @60M cap, partials 6/7/8) +
+  third A60/B60 @60M both keys RESOLVED clean: 885619 result=1
+  nodes=32,269,379 ttHits=15,615,502 (A60 218.90s / B60 211.24s),
+  562666 result=1 nodes=30,566,870 ttHits=14,729,534 (A60 207.09s /
+  B60 198.60s), pair-identical rows. Third demand 30.6-32.3M nodes
+  exceeded the 30M cap (r26 @30M was INDET runlimit:cap, not read as a
+  verdict); resolved clean at 60M. Dual-service WIN(1) concordance:
+  gate and third implementations agree result=1 on both keys.
+- Closure pipeline: merge_raw 160 gate / 82 third rows; verdict CSV
+  32 rows, mismatch 0, BAD 0; fixed audit PASS=30 FAIL=2 (designed
+  WIN-row flags only, audit-end-2100z.log); k18cal END bracket PASS
+  22:49:50Z re-confirmed 22:50:44Z (k18cal-end-2100z.log).
+- Terminal state 32/62 = 30 LOSS(2) + 2 WIN(1) dual-service concordance
+  keys (first WIN witness pair in class 34070). All rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right. 11x11 empty board UNKNOWN; verdicts NOT consumed.
+  RELEASED-on-death if no next publish.

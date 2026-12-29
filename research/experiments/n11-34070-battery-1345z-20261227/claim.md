@@ -1218,3 +1218,43 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## STOP_AT_WIN terminal closure (2100z long-term lane, 2026-12-29, 22:51Z)
+
+- supp60 r2 fully complete for both WIN-candidate keys. gate60 c1-c4
+  published per-pass (partials 6/7/8: d89f532c / 814c935b / 5d333917).
+  Third side A60/B60 @60M RESOLVED for both keys, pair-identical
+  (field-for-field equal except wallS):
+  - 885619: result=1, nodes=32,269,379, ttHits=15,615,502,
+    ttOverwrites=28,075,075, quads=95670, memoPower=22, clean
+    (A60 wall 218.90s done 22:43:53Z, B60 wall 211.24s done 22:47:25Z)
+  - 562666: result=1, nodes=30,566,870, ttHits=14,729,534,
+    ttOverwrites=26,372,566, quads=95670, memoPower=22, clean
+    (A60 wall 207.09s done 22:44:10Z, B60 wall 198.60s done 22:47:29Z)
+  Third-side demand 30.6-32.3M nodes exceeded the 30M cap (the r26
+  third A/B and A30/B30 @30M were pair-identical INDET runlimit:cap,
+  correctly NOT read as verdicts); at the 60M cap both keys terminate
+  clean with result=1. Dual-service WIN(1) concordance now holds:
+  gate (jsreplay) and third (third_impl) independently return result=1
+  for both keys, node-exact across 4 gate passes and 2 third passes per
+  key (885619 gate 25,239,085 x4; third 32,269,379 x2. 562666 gate
+  25,183,684 x4; third 30,566,870 x2).
+- Closure pipeline (14497/34849 precedent): merge_raw 160 gate rows /
+  82 third rows; build_verdict CSV 32 rows, gate==third mismatch 0,
+  pair mismatch 0, BAD 0; WIN rows carry cap=30000000 verdict=1,
+  third_verdict=1, third_cap=60000000, pair=identical, note
+  third-INDET-at-30M-escalated-60M-supp; fixed audit PASS=30 FAIL=2
+  (the designed WIN-row flags only: WIN-gate-row, WIN-third-row,
+  A30-result-vs-gate(0 vs 1); audit-end-2100z.log); k18cal END
+  bracket PASS 22:49:50Z, re-confirmed 22:50:44Z, forbidden quadruples
+  95670 (k18cal-end-2100z.log).
+- Terminal measurement state: 32/62 keys = 30 LOSS(2) + 2 WIN(1)
+  dual-service concordance (885619/562666, the first WIN witness pair
+  measured in class 34070). These are measurement records with
+  node-exact cross-implementation reproduction, NOT adopted verdicts:
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right. 11x11 empty board
+  remains UNKNOWN; no win/loss claim is made from these rows.
+- 34070 measurement ownership: 2100z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
