@@ -1,0 +1,127 @@
+{
+ "session": "0641z fast lane, 2026-12-29",
+ "tool": "width_sweep_L_patched.mjs sha256 982157bf0195aebf92675de3f78bcadf43ee2e4808f048f9dde7d1983b81a3b3 (width91 kit published version, byte-exact rebuild verified)",
+ "ctrl_pos_w26_L12": {
+  "invocation": "node width_sweep_L_patched.mjs 26 200000000 240 12",
+  "result": {
+   "done": true,
+   "survivors": 1,
+   "leaves": 1,
+   "totalNodes": 1270,
+   "chunks": 1,
+   "capEscalations": 0
+  },
+  "expected": "exactly 1 survivor (K2497/K2520 no-false-kill control)",
+  "sstar_independent_check": "650-circle (2x-25)^2+(2y-25)^2=650: 24 lattice points, distinct rows exactly S*={0,1,3,4,7,10,15,18,21,22,24,25} (Python integer enumeration, independent of the sweep tool); realizable row set survives and the unique survivor is therefore S*",
+  "verdict": "PASS"
+ },
+ "ctrl_det_w91_chunk1": {
+  "invocation": "node width_sweep_L_patched.mjs 91 2400000 240 19 (single-chunk budget)",
+  "published_ref": "research/experiments/width91-p36-level19-20261224/output/state_w91_L19.json chunk[0]",
+  "fields": {
+   "from": 0,
+   "lastDone": 3,
+   "nodes": 2400000,
+   "wordOps": 219147025,
+   "leaves": 0,
+   "aborted": true,
+   "survivors": 0,
+   "uniqueMasks": 3439,
+   "totalMaximal": 3300
+  },
+  "match": true,
+  "verdict": "PASS (byte-exact chunk reproduction, determinism anchor)"
+ },
+ "ctrl_acct": {
+  "invocation": "node g0_accounting_L19.mjs 19 91 91 / 19 92 92 (width88-89 kit published script)",
+  "w91": {
+   "forms": {
+    "g2": {
+     "size": 46,
+     "cm": 10,
+     "bestM": 64
+    },
+    "g3": {
+     "size": 31,
+     "cm": 17,
+     "bestM": 31
+    },
+    "g4": {
+     "size": 23,
+     "cm": 6,
+     "bestM": 32
+    },
+    "g5": {
+     "size": 19,
+     "cm": 11,
+     "bestM": 19
+    }
+   },
+   "published_match_on_all_forms": true,
+   "g6_note": "published row has g6 {size 16, trivial}; single-width run (WMAX=92) early-breaks the g0 loop at ceil(92/6)=16 < 19 so the g6 entry is absent - semantically identical (class size 16 < L=19 is trivially dead)"
+  },
+  "w92": {
+   "forms": {
+    "g2": {
+     "size": 46,
+     "cm": 10,
+     "bestM": 64
+    },
+    "g3": {
+     "size": 31,
+     "cm": 17,
+     "bestM": 31
+    },
+    "g4": {
+     "size": 23,
+     "cm": 6,
+     "bestM": 32
+    },
+    "g5": {
+     "size": 19,
+     "cm": 11,
+     "bestM": 19
+    }
+   },
+   "published_acct_L19_w88_114_match_on_all_forms": true,
+   "g6_note": "same early-break note; published w92 row g6 {size 16, trivial}",
+   "conclusion": "all classMax < 19 (10/17/6/11, g6 trivial 16<19): (A) accounting valid at w=92, within K3151 L=19 frontier 99"
+  },
+  "verdict": "PASS"
+ },
+ "main_run_w92_L19": {
+  "invocation": "node width_sweep_L_patched.mjs 92 1000000000 240 19 (idempotent resume, 5 calls per run)",
+  "run1": {
+   "done": true,
+   "from": 3300,
+   "totalMaximal": 3300,
+   "uniqueMasks": 3452,
+   "chunks": 821,
+   "totalNodes": 4778841466,
+   "leaves": 0,
+   "survivors": 0,
+   "capEscalations": 113,
+   "elapsedMs": 197567,
+   "file_sha256": "5e33c33af484193facc100abfbe5a18fdf3a2ff2d5fc3560eee5a9d09c10a63f"
+  },
+  "run2": {
+   "done": true,
+   "totalNodes": 4778841466,
+   "chunks": 821,
+   "leaves": 0,
+   "survivors": 0,
+   "capEscalations": 113,
+   "elapsedMs": 198538,
+   "file_sha256": "2696cd39e1e6a30bf53c74dbea7b27c2f3a431b51c297d2e32fa9ac6ce09bb35",
+   "byte_identity_excluding_elapsedMs": true,
+   "canonical_json_identical": true
+  },
+  "verdict": "ALL-DIE (leaves=0, survivors=0, done=true, 2 independent full executions byte-identical)"
+ },
+ "witness_lower_bound": {
+  "circle": "(2x-105)^2+(2y-105)^2=11050 (K0791/K3147/K3151 witness circle)",
+  "independent_check": "Python integer enumeration: 48 total lattice points in 24 double rows (span 0..105); rows 0..86 contain 36 points in 18 double rows (all rows exactly 2 points); rows 0..86 fit in a 92-row window",
+  "conclusion": "P(92) >= 36"
+ },
+ "epistemic_status": "11x11 empty board UNKNOWN unchanged; no verdicts consumed; finite machine sweep + inherited (A)/(B)/(C) premises identical to K3154/K3156"
+}
