@@ -283,3 +283,18 @@
   maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 00:37Z takeover8 (0016z lane): orphan takeover - the 2050z lane's last
+  publish ck37 378e1455 22:36:42Z (21/62) passed the ~120 min orphan bar
+  at the 00:36Z pre-stake re-check (0 commits on this kit since 22:37Z).
+  Bridge functional 99/99 git-blob-sha1-exact (partial bridge: 63
+  history logs not re-fetched, static artifacts, takeover6/7 precedent);
+  engine pins verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34848 acd72b43); k18cal TAKEOVER8 bracket
+  PASS 00:26:52Z (gate 2,794,769 node-exact, third
+  3,206,199/1,825,665/66,792 clean); fixed audit 21/21 PASS 0 FAIL
+  (audit-takeover8-0016z.log). Runner r11 maxpar 2 relaunched (852227 +
+  949685 cold first, the r10 in-flight keys lost unpublished with the
+  2050z sandbox - resume-safe cold). Published tally stays 21/62, 21
+  LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
