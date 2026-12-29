@@ -1053,3 +1053,16 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   the r18 (0702z) and r24 (1550z) records. b2-b4 in flight. Session
   records, NOT verdicts; adjudication remains the chain owner's
   exclusive right.
+
+
+## Takeover17 in-flight partial 3 (1857z long-term lane, 2026-12-29, 19:54Z)
+
+- r25 30M battery COMPLETE for both WIN(1) candidates: 885619
+  b1-b4 all result=1 node-exact 25,239,085 4/4 and 562666 b1-b4 all
+  result=1 node-exact 25,183,684 4/4 - the third fresh-cold
+  reproduction of the r18 (0702z) and r24 (1550z) records, now with
+  full 4/4 battery concordance on both keys. Third A/B @30M in
+  flight (expected INDET runlimit:cap per the r24 record, then
+  A30/B30, then the 60M third-side supp escalation for the verdict).
+  Session records, NOT verdicts; adjudication remains the chain
+  owner's exclusive right.
