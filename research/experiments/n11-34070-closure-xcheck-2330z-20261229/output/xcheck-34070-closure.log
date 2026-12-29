@@ -1,0 +1,7 @@
+XCHECK 34070 CLOSURE -- independent scratch parser, kit scripts not used
+keys=62 csv=32 done=32 remaining=30
+gate rows=160 (expect 160) third rows=82 (expect 82)
+WIN keys=['885619', '562666'] (gate nodes {'885619': 25239085, '562666': 25183684}, third nodes {'885619': 32269379, '562666': 30566870})
+verdict composition: LOSS(2)=30 WIN(1)=2
+PASS=2009 FAIL=0
+ALL CHECKS PASSED
