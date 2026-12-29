@@ -1,0 +1,65 @@
+---
+id: K8071
+title: "s_11 8/9石決定に使えるD4-span簡約と較正済み全探索器（k < s_{n-1}に対するspan modeの完全性・較正ラダー・11x11 k=8の実測）"
+kind: method
+status: computed
+topics: [maximal-safe, search-methods, geometry]
+aliases: []
+relations:
+- type: depends_on
+  target: K0312
+  note: "8<=s_11<=10 の現行値（6/7石全域排除）と本課題の前提"
+- type: depends_on
+  target: K0320
+  note: "10石極大 witness（陽性対照として独立検証器で再検証 PASS）"
+- type: depends_on
+  target: K0034
+  note: "s_10=10 が span mode の妥当性条件 k < s_{n-1} の前提（11x11 k=8/9 は両方満たす）"
+- type: depends_on
+  target: K0057
+  note: "禁止四点組 census F_8..F_11（曲線テーブルの検証ゲートとして全一致）"
+artifacts:
+- path: research/experiments/saturation-s11-dfs-20261229/README.md
+  role: source
+  note: "D4-span簡約の完全性証明・探索器の意味論（cnt=石数-1・coverCnt=O(1)安全判定・doomed2）・較正結果・11x11実測と誠実な未決着status"
+- path: research/experiments/saturation-s11-dfs-20261229/scripts/search.js
+  role: solver
+  note: "全探索器（span/rep 両mode・f==1 doomed2枝刈り・f==2 doomed-anchor制限・証人発見時の独立全再検査・レベル統計）"
+- path: research/experiments/saturation-s11-dfs-20261229/scripts/build_curves.py
+  role: source
+  note: "円/直線曲線テーブル生成（整数正規形キー・F_nゲート）"
+- path: research/experiments/saturation-s11-dfs-20261229/output/calibration.txt
+  role: data
+  note: "較正ラダー（rep: 5x5 k4 UNSAT/k5 SAT・6x6 k5 UNSAT/k6 SAT・7x7 k6 UNSAT/k7 SAT・span: (5,3)(6,4)(7,5)(8,6) UNSAT）と census ゲート"
+- path: research/experiments/saturation-s11-dfs-20261229/output/probe-11-8-span.txt
+  role: data
+  note: "11x11 k=8 span 実測（~2.4-3.9k nodes/s・第2石=1部分木のみで100秒超・f2Restrict=0）"
+---
+
+## 主張（method, computed）
+
+1. **D4-span簡約（span mode）の完全性**: n×n盤・q=4標準共円で k < s_{n-1} を満たす k に対し、
+   「row-major最小添字の石が row 0 の x <= floor((n-1)/2)・他の石は添字が根より大・row n-1 に石が存在」
+   という形への列挙は「k石極大安全配置は存在するか」をD4対称性を除いて完全に被覆する。
+   証明は実験README（両方向span <= n-2なら(n-1)×(n-1)窓に収まり s_{n-1} > k と矛盾 → ある方向のspanが
+   n-1 → 回転で縦方向 → 左右反転で根のx <= floor((n-1)/2)）。11x11では k=8, k=9 とも s_10=10 > k で有効。
+2. **較正済み全探索器**: 上の簡約と rep mode（D4代表点を根とする完全列挙）を実装した探索器が、
+   既刊の精確値 s_5=5, s_6=6, s_7=7 を両側（k=s_n-1 で UNSAT・k=s_n で SAT・証人は独立再検査で確認）で
+   再現し、span mode は妥当な対 (5,3),(6,4),(7,5),(8,6) で全て UNSAT を再現、
+   11x11 10石 witness (K0320) を陽性対照として再検証した。census ゲート F_8=14,564 / F_9=29,152 /
+   F_10=54,441 / F_11=95,670 全一致。
+3. **11x11 k=8 の実測（bounded observation・未決着）**: スループット ~2.4k-3.9k dfs nodes/s、
+   (root=0, 第2石=1) の単一部分木が100秒超、レベル別分岐 L4→L5 ~81 / L5→L6 ~52 / L6→L7 ~30、
+   f==2 doomed-anchor 制限は11x11では一度も発火しない（6石時点で全未被覆点が既に2石曲線を持つ）。
+   外挿: 6根完全走査は O(10^9..10^10) nodes ≈ 10-40 core-hours。単一セッションでは決着せず、
+   chunk=(root, 第2石) 単位の進捗永続化による複数セッション分割実行が現実的。
+
+## エピステミックstatus
+
+- s_11 の値は本項では一切主張しない（8<=s_11<=10 のまま）。
+- PARTIAL-TIMEOUT 付きの実行は不完成を意味し、不在・非存在の主張に使わない（READMEのverdict行規約）。
+- 開発中に発見・修正した4件のバグ（pair-scan cnt の1ずれ・inS設定前のイベントループ・unsafe巻き戻しの
+  副作用漏れ・rep modeの根の再配置）はREADMEに記録済み。最終版は全状態不変量検査（毎配置後に
+  cnt/coverCnt/cnt2count/unc/nDoomed2 をゼロから再計算）を 5x5 k=5 rep 完走で通過。
+- env-reset により作業ツリーを一度喪失したが、再構築版は較正3件のノード数を完全再現
+  （calibration.txt の post-reset rebuild check 参照）。

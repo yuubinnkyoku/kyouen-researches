@@ -1,0 +1,50 @@
+# Calibration ladder for search.js (exhaustive DFS, q=4 standard board, circle-or-line curves)
+# All runs: node search.js N K MODE TIME_LIMIT
+# Ground truth: published exact s_n (s_5=5, s_6=6, s_7=7 K0031, s_8=8 K0032, s_9=9 K0033, s_10=10 K0034)
+# Every reported witness was re-verified by the searcher's independent full recheck
+# (safety: no curve with 4 stones; maximality: every non-stone point on a 3-stone curve).
+
+## rep mode (complete enumeration; root = D4 representative point 0<=y<=x<=floor((n-1)/2))
+
+n=5  k=4 rep  UNSAT  nodes=1806      time=0.2s   (expect UNSAT, s_5=5)        PASS
+n=5  k=5 rep  SAT    nodes=13179     time=0.4s   witnesses=5 (verified)      PASS
+n=6  k=5 rep  UNSAT  nodes=41405     time=0.6s   (expect UNSAT, s_6=6)       PASS
+n=6  k=6 rep  SAT    nodes=293256    time=4.5s   witnesses=6 (verified)     PASS
+n=7  k=6 rep  UNSAT  nodes=1840411  time=42.4s   (expect UNSAT, s_7=7)      PASS
+n=7  k=7 rep  SAT    2 witnesses by 121s timeout, both verified            PASS
+n=8  k=7 rep  IN FLIGHT at publication (env reset killed the run):
+                root 0 done: 5,860,773 nodes, 422.2s, 0 witnesses
+                root 1 done: 11,563,824 cumulative, 783.2s, 0 witnesses
+                (expect UNSAT, s_8=8; NOT claimed - incomplete)
+
+## span mode (D4-span reduction; valid iff k < s_{n-1}; see README completeness argument)
+
+n=5  k=3 span UNSAT nodes=76       time=0.0s   (valid: s_4=4>3;  expect UNSAT, s_5=5)   PASS
+n=6  k=4 span UNSAT nodes=1789     time=0.1s   (valid: s_5=5>4;  expect UNSAT, s_6=6)   PASS
+n=7  k=5 span UNSAT nodes=65652    time=1.7s   (valid: s_6=6>5;  expect UNSAT, s_7=7)   PASS
+n=8  k=6 span UNSAT nodes=2101710  time=113.9s (valid: s_7=7>6;  expect UNSAT, s_8=8)   PASS
+n=9  k=7 span launched but killed by env reset before root 0 completed (no claim)
+
+## positive control (independent checker vs published witness)
+
+11x11 k=10 witness (saturation-20261003 / K0320, row-major ids 5,8,45,50,52,55,58,63,103,115):
+  re-verified SAFE (no curve holds 4 of them) and MAXIMAL (all 111 non-stone points covered) PASS
+
+## verification gate (curve table vs published census K0057)
+
+forbidden_quads recomputed from the curve tables:
+  5x5  = 826 (builder output; n<8 not in K0057 table)
+  6x6  = 2,491 (builder output)
+  7x7  = 6,364 (builder output)
+  8x8  = 14,564  (K0057 F_8)  PASS
+  9x9  = 29,152  (K0057 F_9)  PASS
+  10x10= 54,441  (K0057 F_10) PASS
+  11x11= 95,670  (K0057 F_11) PASS
+11x11 curve table: 168,167 curves; size histogram
+  (3,147088) (4,18897) (5,652) (6,944) (7,80) (8,417) (9,8) (10,32) (11,28) (12,21)
+
+## post-reset rebuild check
+
+After the sandbox env reset destroyed the working tree, README/scripts were rebuilt from the
+session record and re-run: 5x5 k=4 rep (1806 nodes), 5x5 k=5 rep (13179 nodes, 5 witnesses),
+7x7 k=5 span (65652 nodes) all reproduced EXACT node counts. Builder reproduced fq values exactly.

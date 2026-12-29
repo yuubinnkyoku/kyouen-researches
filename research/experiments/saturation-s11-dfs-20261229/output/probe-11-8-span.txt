@@ -1,0 +1,25 @@
+# 11x11 k=8 span-mode feasibility probes (2 processes shared 2 cores; bg calibration jobs running)
+# run A: time limit 110s
+TIMEOUT root=0 nodes=393216
+root 0 done: nodes=393216 witnesses=0 elapsed=111.6s
+TIMEOUT at root 1
+PARTIAL-TIMEOUT n=11 k=8 mode=span nodes=393216 witnesses=0 time=111.6s
+# run B (with per-level instrumentation): time limit 100s
+TIMEOUT root=0 nodes=393216
+TIMEOUT at root 1
+LEVELSTATS {"lvlNodes":[0,1,1,1,3,243,12612,380355,0],"lvlPlace":[0,1,1,11,254,13805,451307,0,0],"lvlUnsafe":[0,0,0,8,11,1193,70952,0,0],"f2Restrict":0,"f2Normal":12612}
+# run C (60s limit):
+TIMEOUT root=0 nodes=196608
+root 0 done: nodes=196608 witnesses=0 elapsed=80.5s
+TIMEOUT at root 1
+LEVELSTATS {"lvlNodes":[0,1,1,1,2,120,6244,190239,0],"lvlPlace":[0,1,1,10,128,6874,229251,0,0],"lvlUnsafe":[0,0,0,8,8,630,39012,0,0],"f2Restrict":0,"f2Normal":6244}
+
+## Reading
+# - throughput ~2.4k-3.9k dfs-nodes/s (168,167 curves; place() pair scan ~1.1k curve touches/call)
+# - the first (root=0, second-stone=1) subtree alone exceeds 100s: lvlNodes[2]=1 after 100s
+# - branching per level (measured): L4->L5 ~81, L5->L6 ~52, L6->L7 ~30
+# - f2Restrict=0: the f==2 doomed-anchor restriction never fired on 11x11 in these probes
+#   (at 6 placed stones every uncovered point already lies on a 2-stone curve), so the
+#   f==1 doomed2 check is the only coverage prune that fires; mid-depth relies on safety only
+# - crude extrapolation: full 6-root k=8 decision ~O(10^9..10^10) dfs nodes ~ 10-40 core-hours
+#   => cross-session chunked grind (chunk = (root, second stone)) is the viable route
