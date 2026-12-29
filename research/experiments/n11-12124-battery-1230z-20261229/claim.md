@@ -220,3 +220,19 @@ battery).
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+## 36th-wave recovery note (1608z long-term lane, 2026-12-29, 17:07Z)
+
+- The 36th env-reset wave (~17:03-17:05Z) wiped the sandbox and killed
+  runner r3 mid-flight. Published state is safe: ck7 3fcefe65, 19/63,
+  19 LOSS(2), WIN 0 (fetch-back verified at ck7).
+- Lost unpublished (all resume-safe cold): 412805 (KEY_DONE observed
+  locally 16:53:26Z, gate pp1-pp4 node-exact complete, raws lost - cold
+  re-measure doubles as a determinism witness), 410286 (gate pp1-pp4
+  complete + third A done at death), 406027 (gate partials; launched
+  ~16:53:27Z).
+- Re-bridge + k18cal RECOVERY bracket + fixed audit + runner r4
+  relaunch (412805 + 410286 cold first) follow; publish-as-you-go.
+- 12124 measurement ownership: 1608z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
