@@ -560,3 +560,20 @@
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right; check.py/build.py not run (PC unreachable,
   scheduled task).
+
+- ~02:57Z takeover8 (0158z lane): orphan takeover - last publish ck33
+  03d2e3ce 00:51:19Z (59/62), ~2h06m silent at the 02:53Z pre-push
+  re-check (0 kit commits since; no foreign claim). Bridge functional
+  252/252 git-blob-SHA-1-exact (root docs 3 + battery-log 1 + input 2 +
+  scripts 8 + raw 238); engine pins re-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-34849
+  a19fa050); k18cal TAKEOVER8 bracket PASS 02:55:39Z (gate 2,794,769
+  node-exact res=2 both passes, third 3,206,199/1,825,665/66,792
+  clean, wall 52s/53s co-host contention with the 10897 r5 runner);
+  fixed audit 59/59 PASS 0 FAIL (audit-takeover8-0158z.log). Runner r11
+  (parallel_slice_34849.sh, maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached): 1980 + 225852 cold first (r10 in-flight partials
+  never published), 117154 queued. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right; check.py/build.py not run (PC
+  unreachable, scheduled task).

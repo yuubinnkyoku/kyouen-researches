@@ -320,3 +320,36 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   fixed audit 51/51 PASS 0 FAIL (audit-recovery-2254z.log); runner r10
   relaunched 00:04:22Z (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
   detached; 894313 + 795253 cold first).
+
+## Takeover 8 (0158z long-term lane, 2026-12-29 ~02:57Z)
+
+- Eighth takeover of this battery (2254z owner lane dead): the 2254z
+  lane's last publish on this kit is ck33 03d2e3ce 00:51:19Z (59/62)
+  and no publish followed for ~2h06m at the 02:53Z pre-stake re-check,
+  past the ~120 min orphan bar (same bar as the takeover5/6/7 claims).
+  Pre-push re-check at main 722b6ee9: 0 commits touching this kit
+  since ck33; no foreign claim. The r10 in-flight keys 1980 + 225852
+  (no raws on main) are resume-safe cold re-measurement; 117154 queued.
+- Bridge: functional 252/252 git-blob-SHA-1-exact (root docs 3 +
+  battery-log 1 + input 2 + scripts 8 + done/gate/third/legal 59x4 +
+  raw-k18cal 2), every file fetched from main and byte-verified against
+  the listing. Engine pins sha256-verified before the bracket: jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-34849 a19fa050. History logs (audit-*.log, runner-*.log,
+  slice-*.log, k18cal-*.log - 121 files) were not re-fetched: static
+  published artifacts not read by the audit or the runner; disclosed
+  as a partial bridge.
+- k18cal TAKEOVER8 bracket PASS 02:55:39Z (gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes, wall 52s/53s under co-host
+  contention with the 10897 r5 runner on the same host; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean).
+- Fixed audit 59/59 PASS 0 FAIL on the bridged state (kit-root copy
+  invocation, script unmodified; audit-takeover8-0158z.log).
+- Runner r11: parallel_slice_34849.sh, maxpar 2 (with the 10897 r5
+  runner on the same host: 4 node processes on 2 cores, at the ~4
+  parallel lane guideline), STOP_AT_WIN, budget 100000s, setsid
+  detached; 1980 + 225852 cold first, then 117154.
+- 34849 measurement ownership moves to the 0158z lane; a foreign
+  publish on this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
