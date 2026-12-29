@@ -1,0 +1,38 @@
+{
+ "V1 closed form G(d)=2C(N-d,t-1)+(t-1)C(N-d,t-2)-2 vs Phi difference": {
+  "pass": true,
+  "detail": "1105 pts (t=3..15, w=3..12, d=2..w+2), 0 bad"
+ },
+ "V2 G(2) >= 18 (unique min at (3,3) on grid)": {
+  "pass": true,
+  "detail": "130 pts, 0 bad, min 18 at [(3, 3)]"
+ },
+ "V3 G(d) >= 40 for 3<=d<=w-1 (unique min at (3,4,3) on grid)": {
+  "pass": true,
+  "detail": "585 pts, 0 bad, min 40 at [(3, 4, 3)]"
+ },
+ "V4 G(w) >= 10 (unique min at (3,3), second-min 28 on grid)": {
+  "pass": true,
+  "detail": "130 pts, 0 bad, min 10 at [(3, 3)], second 28"
+ },
+ "V5 champion chain Phi(2)>...>Phi(w) strict": {
+  "pass": true,
+  "detail": "715 comparisons, 0 bad"
+ },
+ "V6 B(1,1)=Phi(2) >= Phi(3)+18 + 2115z identity S(1,1)-2Phi(3)=2G(2)": {
+  "pass": true,
+  "detail": "130 pts, 0 bad, 0 id-bad, min gap 18"
+ },
+ "V7 strict monotonicity: t-step, w-step, d-antitone": {
+  "pass": true,
+  "detail": "2065 comparisons, 0 bad"
+ },
+ "V8 proof-chain identities (n+c>=2k+1, n>=t, corner values)": {
+  "pass": true,
+  "detail": "t(w-3)+(w-d)>=1: True, t(w-3)>=0: True, n>=t: True, corners 18/40/10: True"
+ },
+ "V9 regression K8078 D7/D8 (10 at (4,3), 28 at (4,4)) + K8086 L10 (>=28, m>=4)": {
+  "pass": true,
+  "detail": "corners ok: True, L10 violations: 0"
+ }
+}
