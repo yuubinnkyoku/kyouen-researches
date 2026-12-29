@@ -75,3 +75,24 @@ claim (1552z): class-12166 battery - u63-band viable_rank 220 =
   this battery triggers yield. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+Takeover1 stake (1915z long-term lane, 2026-12-29, 19:23Z):
+bar-expired orphan takeover - the 1552z owner's last publish on this
+battery is the stake evidence 17541869 16:52:42Z (runner r1 live since
+16:51:56Z on 349728 + 168121 cold; 0/63 done, 0 per-key raws
+published); no publish or recovery note followed through the 36th
+(~16:17Z), 37th (~17:03Z) and 38th (~18:05Z) env-reset waves, and the
+120-min bar expired at 18:52:42Z. Pre-push re-check at 19:22Z: latest
+main e15b36c5 (the 6526 takeover14 stake) has no 12166 publish and no
+foreign claim. Inherited state: 0/63 done (clean cold-start;
+audit-start 0/0 at the original stake). In-flight at owner death,
+resume-safe cold: 349728 + 168121 (no raws on main). Plan: functional
+bridge (scripts 8 + input 2 + root docs 4 incl. the battery log +
+raw-k18cal pair 2 + output/raw history 3; 0 per-key raws exist) ->
+git-blob-sha1 verification -> engine sha256 pins -> k18cal TAKEOVER1
+bracket -> fixed audit 0/0 -> runner r2 relaunch (349728 + 168121
+cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid);
+publish-as-you-go. 12166 measurement ownership moves to the 1915z
+lane; a foreign publish on this battery triggers yield. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
