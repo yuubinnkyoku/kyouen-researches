@@ -54,3 +54,45 @@
   曲線点のフラット Int32Array 化・trail の型付き配列化で 1.5-2x 見込み。f==1 の
   L2 scan は |L2| に比例（数百）で無視できる程度。
 - 8x8 k=7 rep と 9x9 k=7 span の較正を再実行して calibration.txt を更新する。
+
+---
+
+# 第2ワークブロック（同日 20:35Z-、env-reset後の再構築セッション）
+
+- 20:45Z: 第1ブロックの成果8ファイルを main に push（commit e386514a、fetch-back全ファイル一致確認）。
+  K8071 空きは push 直前に search_commits で再確認（0ヒット）。並走する新規コミットはなし
+  （HEAD 6d33c671 のまま）。
+- 20:42Z: 曲線テーブル再生成（F_5..F_11 全一致、11x11=168,167曲線）。
+- 20:43-20:55Z: search.js v2 リファクタ（makeSearcher/runChunk・プレフィックスフィルタ
+  s1..s5・--chunk CLI・module.exports）と run_chunks.js（適応チャンクgrindランナー:
+  タイムアウットで1石深く分割、最深チャンクはTLE倍増再試行、進捗JSONLが唯一のセッション間状態、
+  カバレージ判定 DONE自身/DONE祖先/全子完了、ルート範囲分割に対応）を作成。
+- 検証: 較正ラダー v2 で node 数完全一致（1806/13179+5/41405/293256+6/1840411/76/1789/65652/2101710）。
+  5x5 k5 rep 全144 (root,s1) チャンクの witness 合計が非制約実行と一致（プレフィックス完全性）。
+  8x6 span（既知 UNSAT）をチャンクgrindで完走: 単発・予算切れ再開・ルート分割の全経路で
+  ALL-ROOTS-DONE・witness 0。coverage 判定バグ（root TIMEOUT時に全子完了でも未カバーと
+  みなす）は8x6テストで発見・修正済み。
+- 20:52Z: 11x11 k=8 span grind を2プロセスで起動（roots 0-2: progress-11-8-span-r012.jsonl、
+  roots 3-5: r345.jsonl、BASE_TLE=60s、MAX_DEPTH=5、budget 100000s、env-resetまで稼働）。
+  並行して 8x8 k=7 rep 較正を再実行、完了後 r345 側がgrindに参加。
+- 実測: このサンドボックス世代は ~46k dfs-nodes/s 単线程（8x6 span 2101710 nodes/45.1s）。
+  probe環境の ~15倍。全6根 k=8 は数セッションで見通せる可能性。
+- 運用メモ: bash の `A && B & C &` はチェイン全体をバックグラウンド化する（変数展開が
+  壊れる）。バックグラウンド起動は1行1ジョブ・リテラルパスで。
+- 誠実なstatus: s_11 の値は依然主張しない。grind進捗は進捗JSONL（repoにcommit）のみが
+  永続状態。UNSAT確定時は進捗JSONLの全DONE記録の再検証（被覆の再計算）を経て初めて
+  s_11>=9 を主張する。witness発見時は独立検証器で再検証の上 s_11=8（K0149反例）。
+
+## 次回への引き継ぎ（更新）
+
+- grind再開手順: 最新 main から output/progress-11-8-span-r012.jsonl と r345.jsonl を取得し、
+  `node scripts/run_chunks.js 11 8 output/progress-11-8-span-r012.jsonl 100000 60 5 0-2`
+  （r345 側は 3-5）を setsid nohup・絶対パスで起動。curves_11.json がなければ
+  `python3 scripts/build_curves.py` で再生成（F_11=95670 ゲート）。
+- セッション終了時（または定期的に）: 進捗JSONLを repo に commit する（重複レコードは
+  無害、被覆判定は冪等）。並走セッションとの二重grindも無害（チャンクは決定的）だが
+  CPUを食うので /proc で既存 run_chunks プロセスを確認してから起動すること。
+- 8x8 k=7 rep が完了していたら calibration.txt に追記して commit。
+- k=8 全根カバー後: k=9 (span, k=9 < s_10=10 で有効) を同様に grind する。
+  k=8 UNSAT + k=9 UNSAT で s_11=10（K0320 witness と併せ s_11=10 確定）。
+  k=8 witness なら即 s_11=8。

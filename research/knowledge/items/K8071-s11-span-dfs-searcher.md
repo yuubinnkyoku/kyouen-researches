@@ -34,6 +34,9 @@ artifacts:
 - path: research/experiments/saturation-s11-dfs-20261229/output/probe-11-8-span.txt
   role: data
   note: "11x11 k=8 span 実測（~2.4-3.9k nodes/s・第2石=1部分木のみで100秒超・f2Restrict=0）"
+- path: research/experiments/saturation-s11-dfs-20261229/scripts/run_chunks.js
+  role: solver
+  note: "適応的チャンクgrindランナー（v2 search.js と組み合わせる。タイムアウト時にプレフィックスを1石ずつ深めて分割、最深チャンクはTLE倍増再試行、進捗JSONLが唯一のセッション間状態）。カバレージ判定: DONE自身 or DONE祖先 or (TIMEOUTかつ全子チャンク完了)。8x6 spanでend-to-end検証済み"
 ---
 
 ## 主張（method, computed）
@@ -53,6 +56,15 @@ artifacts:
    f==2 doomed-anchor 制限は11x11では一度も発火しない（6石時点で全未被覆点が既に2石曲線を持つ）。
    外挿: 6根完全走査は O(10^9..10^10) nodes ≈ 10-40 core-hours。単一セッションでは決着せず、
    chunk=(root, 第2石) 単位の進捗永続化による複数セッション分割実行が現実的。
+4. **(2026-12-29 第2ワークブロック) チャンクgrind基盤の実装と検証**: search.js を
+   makeSearcher/runChunk（プレフィックスフィルタ s1..s5）にリファクタし、適応的
+   チャンクランナー run_chunks.js を実装した。較正ラダー（rep 5x5 k4/k5・6x6 k5/k6・
+   7x7 k6、span (5,3)(6,4)(7,5)(8,6)）は v2 でも node 数完全一致。
+   5x5 k5 rep の全144 (root,s1) チャンクの witness 合計が非制約実行と一致（プレフィックス
+   完全性）。8x6 span（既知 UNSAT 2101710 nodes）をチャンクgrindで完走（単発・
+   予算切れ再開・ルート分割の全経路で ALL-ROOTS-DONE・witness 0・進捗JSONLから被覆判定）。
+   11x11 k=8 grind を roots 0-2 / 3-5 の2プロセスで起動し、進捗JSONLを repo に
+   commit してセッションをまたいで継続する。s_11 の値の主張は全根カバーまで行わない。
 
 ## エピステミックstatus
 

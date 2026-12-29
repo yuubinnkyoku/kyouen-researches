@@ -82,6 +82,36 @@ SAT(2 by timeout) - all match published s_n. span mode: (5,3),(6,4),(7,5),(8,6) 
 (K0320) re-verified safe+maximal by the independent checker. Census gate: F_8..F_11
 reproduced exactly.
 
+## Chunked cross-session grind (scripts/run_chunks.js)
+
+The full 6-root k=8 decision exceeds any single fast-lane session, so the search is split
+into prefix chunks (root, s1..s5) driven by `run_chunks.js` (requires `search.js` v2's
+`makeSearcher`/`runChunk`). Mechanics:
+
+- A chunk that exceeds its TLE is subdivided one level deeper (fix the next stone to each
+  legal index in turn). This is complete: every k-stone set has exactly one prefix per level,
+  and `search.js` enumerates exactly the same candidate set for that stone, so the children
+  partition the parent's remaining space.
+- A chunk that times out at max depth (default 5 fixed stones beyond the root) is retried
+  with a doubled TLE, first within the same session while budget remains, then by later
+  sessions (escalation is recorded in the progress file).
+- A chunk with a TIMEOUT record at depth < max is never re-run; it is replaced by its children.
+- Progress is a JSONL file (one record per attempt: `{ts, root, s1..s5, tle, status,
+  nodes, witnesses, seconds}`); it is the only cross-session state and must be committed
+  to the repo periodically by the session operator.
+- Coverage: `covered(c) = DONE(c) OR DONE(strict prefix of c) OR (TIMEOUT(c) at depth < max
+  AND all children covered)`. All roots covered with zero witnesses => exhaustive UNSAT
+  (re-verify by replaying the progress file before claiming).
+- Two processes may grind disjoint root ranges (e.g. `0-2` and `3-5`) on separate progress
+  files; the union of covered roots is the decision.
+
+End-to-end validation on the known-UNSAT case 8x6 span (single run: 2101710 nodes, UNSAT):
+the chunked grind with BASE_TLE=3s reaches ALL-ROOTS-DONE with zero witnesses, both in one
+pass and across a simulated session boundary (budget-exit then resume); a root-split run
+(roots 0-1 then 2-3 on one shared progress file) also reaches ALL-ROOTS-DONE. Prefix
+completeness was additionally checked on the SAT case 5x5 k5 rep: the union of witnesses
+over all 144 (root, s1) chunks equals the 3 distinct witnesses of the unrestricted run.
+
 ## Honest status of the 11x11 decision (NOT claimed)
 
 Probes (output/probe-11-8-span.txt): ~2.4k-3.9k dfs-nodes/s; the first (root=0, s1=1)
@@ -91,6 +121,13 @@ Crude extrapolation: the full 6-root k=8 decision is O(10^9..10^10) nodes, ~10-4
 core-hours - beyond a single fast-lane session. Plan: cross-session chunked grind with
 chunk = (root, second stone), progress persisted per chunk, resumed by later sessions.
 No s_11 value is claimed here; k=8/k=9 remain undecided at publication time.
+
+2026-12-29 follow-up (same day, second work block): the chunked grind is now running
+(search.js v2 + run_chunks.js, two processes on roots 0-2 / 3-5, progress files
+`output/progress-11-8-span-r012.jsonl` and `...-r345.jsonl`). Machine note: this
+sandbox generation sustained ~46k dfs-nodes/s single-threaded (8x6 span: 2101710 nodes
+in 45.1s), ~15x faster than the probe environment; at that rate the k=8 decision is
+plausibly a few sessions of grind. Still NO s_11 value claim until all roots are covered.
 
 ## Reproduce
 

@@ -48,3 +48,36 @@ forbidden_quads recomputed from the curve tables:
 After the sandbox env reset destroyed the working tree, README/scripts were rebuilt from the
 session record and re-run: 5x5 k=4 rep (1806 nodes), 5x5 k=5 rep (13179 nodes, 5 witnesses),
 7x7 k=5 span (65652 nodes) all reproduced EXACT node counts. Builder reproduced fq values exactly.
+
+## v2 refactor reproduction (2026-12-29 second work block, same day; search.js refactored into makeSearcher/runChunk with prefix filters s1..s5)
+
+Purpose: verify the v2 refactor (chunk mode for the cross-session grind) changes nothing
+about the search semantics. All complete-run node counts reproduce the published ladder
+EXACTLY (see above); timing differences are machine-generation variance, not logic.
+
+n=5  k=4 rep   UNSAT nodes=1806 (exact match) PASS
+n=5  k=5 rep   SAT   nodes=13179, 5 witnesses (exact match) PASS
+n=6  k=5 rep   UNSAT nodes=41405 (exact match) PASS
+n=6  k=6 rep   SAT   nodes=293256, 6 witnesses (exact match) PASS
+n=7  k=6 rep   UNSAT nodes=1840411 (exact match, 37.8s this machine) PASS
+n=5  k=3 span   UNSAT nodes=76 (exact match) PASS
+n=6  k=4 span   UNSAT nodes=1789 (exact match) PASS
+n=7  k=5 span   UNSAT nodes=65652 (exact match) PASS
+n=8  k=6 span   UNSAT nodes=2101710 (exact match, 45.1s this machine) PASS
+
+Prefix-filter completeness (chunk = (root, s1), rep mode SAT case):
+  5x5 k=5 rep: union over all 144 (root,s1) chunks = 3 distinct witnesses (as sets),
+  identical to the unrestricted per-root runs (the 5 raw witness orderings collapse to
+  the same 3 sets). PASS.
+
+run_chunks.js end-to-end (8x6 span, known UNSAT 2101710 nodes, BASE_TLE=3s, MAX_DEPTH=5):
+  single pass:   done=246 timeout=4(subdivided) rootsDone=4/4 ALL-ROOTS-DONE, 0 witnesses PASS
+  two-pass:      budget-exit at 25s (rootsDone=1/4) then resume -> rootsDone=4/4 PASS
+  root-split:    roots 0-1 then 2-3 on one shared progress file -> 4/4 PASS
+  (chunked node totals exceed the single run by ~28% due to prefix recounting; expected)
+
+Machine speed note (this sandbox generation): ~46k dfs-nodes/s single-threaded
+(8x6 span 2101710 nodes / 45.1s), vs ~2.4-3.9k nodes/s in the probe environment.
+
+In flight at this writing: 8x8 k=7 rep full run (calibration, expect UNSAT s_8=8);
+after it: 11x11 k=8 span chunked grind (roots 0-2 and 3-5, two processes).
