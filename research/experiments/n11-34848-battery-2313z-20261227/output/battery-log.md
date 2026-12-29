@@ -875,3 +875,16 @@
   11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+### ck61 (2130z long-term lane, 2026-12-29, 23:21Z)
+
+- +501987 LOSS(2) @15M clean (gate 7,689,119 4/4 node-exact; third
+  pair-identical 9,259,959 / ttHits 4,676,296; legal 109=109) -
+  DETERMINISM WITNESS: node-exact reproduction of the
+  40th-wave-lost local measurement recorded in recovery note
+  469f65d9. -> 55/62, 55 LOSS(2), WIN 0. Audit 55/55 PASS 0 FAIL
+  (audit-ck61-2130z.log); REMAINING 7 keys. In flight: 623813 +
+  131198 on r24. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

@@ -978,3 +978,25 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## ck61 (2130z long-term lane, 2026-12-29, 23:21Z) - RESULTS
+
+- +501987 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+  7,689,119 result=2 4/4 (walls 216-250s co-hosted); third A/B
+  pair-identical 9,259,959 / ttHits 4,676,296 clean; legal
+  109=109 derived=expected. DETERMINISM WITNESS: this cold
+  re-measure reproduces the 40th-wave-lost local measurement
+  node-exact (recovery note 469f65d9 recorded gate 7,689,119 4/4 /
+  third pair-identical 9,259,959 / ttHits 4,676,296 / legal 109 -
+  full-engine cross-env-reset byte-level reproduction of a
+  wave-destroyed session measurement). -> 55/62, 55 LOSS(2),
+  WIN 0.
+- Fixed audit 55/55 PASS 0 FAIL (audit-ck61-2130z.log); REMAINING
+  7 keys: 623813 131198 440178 354781 36389 257222 150622. In
+  flight on r24: 623813 + 131198.
+- 34848 measurement ownership: 2130z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
