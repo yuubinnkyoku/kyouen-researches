@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""K8069 verifier: X-edge emptiness (X not in {0,1}) and full U4 closure.
+"""K8070 verifier: X-edge emptiness (X not in {0,1}) and full U4 closure.
 
-THEOREM (K8069): for all w >= 3, q >= 5 (t = q-1 >= 4), the K8058 quantity
+THEOREM (K8070): for all w >= 3, q >= 5 (t = q-1 >= 4), the K8058 quantity
     X = (t-3)C(N-3,t-3) - 2C(N-3,t-1) - 2C(N-3,t-2) - 6   (N = t(w-1))
 never takes the values 0 or 1. Consequently K8058's U4 case map is total
 (no tie/edge cases) and, combined with K8066 (W-region) and K8068
