@@ -1,0 +1,260 @@
+== mine_k78.py: census s<=40, k in {7,8} (group table + OTHER check) ==
+groups with P-claims (key -> Lambdas, #P, #AS):
+  k=7 j=3 o=4 w=0 th=0  Lambda=[1]  #P=120 #AS=455
+  k=7 j=4 o=3 w=0 th=0  Lambda=[-3]  #P=512 #AS=325
+  k=7 j=4 o=3 w=0 th=1  Lambda=[-3]  #P=172 #AS=286
+  k=7 j=4 o=3 w=0 th=2  Lambda=[-3]  #P=12 #AS=144
+  k=7 j=4 o=3 w=0 th=4  Lambda=[-3]  #P=1 #AS=0
+  k=7 j=4 o=3 w=1 th=0  Lambda=[-3]  #P=150 #AS=364
+  k=7 j=5 o=2 w=0 th=0  Lambda=[-9]  #P=589 #AS=180
+  k=7 j=5 o=2 w=0 th=1  Lambda=[-9]  #P=378 #AS=231
+  k=7 j=5 o=2 w=0 th=2  Lambda=[-9]  #P=138 #AS=220
+  k=7 j=5 o=2 w=0 th=3  Lambda=[-9]  #P=11 #AS=121
+  k=7 j=5 o=2 w=0 th=5  Lambda=[-9]  #P=1 #AS=0
+  k=7 j=5 o=2 w=1 th=0  Lambda=[-9]  #P=392 #AS=325
+  k=7 j=5 o=2 w=1 th=1  Lambda=[-9]  #P=120 #AS=286
+  k=7 j=5 o=2 w=2 th=0  Lambda=[-9]  #P=94 #AS=364
+  k=7 j=6 o=1 w=0 th=0  Lambda=[-15]  #P=427 #AS=71
+  k=7 j=6 o=1 w=0 th=1  Lambda=[-15]  #P=394 #AS=115
+  k=7 j=6 o=1 w=0 th=2  Lambda=[-15]  #P=272 #AS=159
+  k=7 j=6 o=1 w=0 th=3  Lambda=[-15]  #P=109 #AS=165
+  k=7 j=6 o=1 w=0 th=4  Lambda=[-15]  #P=10 #AS=100
+  k=7 j=6 o=1 w=0 th=6  Lambda=[-15]  #P=1 #AS=0
+  k=7 j=6 o=1 w=1 th=0  Lambda=[-15]  #P=448 #AS=180
+  k=7 j=6 o=1 w=1 th=1  Lambda=[-15]  #P=284 #AS=231
+  k=7 j=6 o=1 w=1 th=2  Lambda=[-15]  #P=94 #AS=220
+  k=7 j=6 o=1 w=2 th=0  Lambda=[-15]  #P=284 #AS=325
+  k=7 j=6 o=1 w=2 th=1  Lambda=[-15]  #P=72 #AS=286
+  k=7 j=6 o=1 w=3 th=0  Lambda=[-15]  #P=54 #AS=352
+  k=7 j=7 o=0 w=0 th=0  Lambda=[-23]  #P=206 #AS=40
+  k=7 j=7 o=0 w=0 th=1  Lambda=[-23]  #P=227 #AS=71
+  k=7 j=7 o=0 w=0 th=2  Lambda=[-23]  #P=209 #AS=115
+  k=7 j=7 o=0 w=0 th=3  Lambda=[-23]  #P=136 #AS=159
+  k=7 j=7 o=0 w=0 th=4  Lambda=[-23]  #P=39 #AS=165
+  k=7 j=7 o=0 w=1 th=0  Lambda=[-21]  #P=317 #AS=71
+  k=7 j=7 o=0 w=1 th=1  Lambda=[-21]  #P=293 #AS=115
+  k=7 j=7 o=0 w=1 th=2  Lambda=[-21]  #P=200 #AS=159
+  k=7 j=7 o=0 w=1 th=3  Lambda=[-21]  #P=72 #AS=165
+  k=7 j=7 o=0 w=2 th=0  Lambda=[-21]  #P=329 #AS=180
+  k=7 j=7 o=0 w=2 th=1  Lambda=[-21]  #P=200 #AS=231
+  k=7 j=7 o=0 w=2 th=2  Lambda=[-21]  #P=54 #AS=220
+  k=7 j=7 o=0 w=3 th=0  Lambda=[-21]  #P=190 #AS=325
+  k=7 j=7 o=0 w=3 th=1  Lambda=[-21]  #P=39 #AS=275
+  k=7 j=7 o=0 w=4 th=0  Lambda=[-21]  #P=27 #AS=331
+  k=8 j=3 o=5 w=0 th=0  Lambda=[1]  #P=47 #AS=467
+  k=8 j=4 o=4 w=0 th=0  Lambda=[-3]  #P=339 #AS=378
+  k=8 j=4 o=4 w=0 th=1  Lambda=[-3]  #P=84 #AS=322
+  k=8 j=4 o=4 w=1 th=0  Lambda=[-3]  #P=64 #AS=394
+  k=8 j=5 o=3 w=0 th=0  Lambda=[-9]  #P=410 #AS=218
+  k=8 j=5 o=3 w=0 th=1  Lambda=[-9]  #P=243 #AS=272
+  k=8 j=5 o=3 w=0 th=2  Lambda=[-9]  #P=64 #AS=250
+  k=8 j=5 o=3 w=1 th=0  Lambda=[-9]  #P=231 #AS=378
+  k=8 j=5 o=3 w=1 th=1  Lambda=[-9]  #P=47 #AS=311
+  k=8 j=5 o=3 w=2 th=0  Lambda=[-9]  #P=34 #AS=372
+  k=8 j=6 o=2 w=0 th=0  Lambda=[-15]  #P=298 #AS=90
+  k=8 j=6 o=2 w=0 th=1  Lambda=[-15]  #P=266 #AS=142
+  k=8 j=6 o=2 w=0 th=2  Lambda=[-15]  #P=169 #AS=190
+  k=8 j=6 o=2 w=0 th=3  Lambda=[-15]  #P=47 #AS=190
+  k=8 j=6 o=2 w=1 th=0  Lambda=[-15]  #P=291 #AS=218
+  k=8 j=6 o=2 w=1 th=1  Lambda=[-15]  #P=159 #AS=272
+  k=8 j=6 o=2 w=1 th=2  Lambda=[-15]  #P=34 #AS=240
+  k=8 j=6 o=2 w=2 th=0  Lambda=[-15]  #P=147 #AS=368
+  k=8 j=6 o=2 w=2 th=1  Lambda=[-15]  #P=23 #AS=291
+  k=8 j=6 o=2 w=3 th=0  Lambda=[-15]  #P=15 #AS=343
+  k=8 j=7 o=1 w=0 th=0  Lambda=[-23]  #P=129 #AS=52
+  k=8 j=7 o=1 w=0 th=1  Lambda=[-23]  #P=137 #AS=90
+  k=8 j=7 o=1 w=0 th=2  Lambda=[-23]  #P=112 #AS=142
+  k=8 j=7 o=1 w=0 th=3  Lambda=[-23]  #P=59 #AS=182
+  k=8 j=7 o=1 w=0 th=4  Lambda=[-23]  #P=9 #AS=165
+  k=8 j=7 o=1 w=1 th=0  Lambda=[-21]  #P=208 #AS=90
+  k=8 j=7 o=1 w=1 th=1  Lambda=[-21]  #P=182 #AS=142
+  k=8 j=7 o=1 w=1 th=2  Lambda=[-21]  #P=105 #AS=190
+  k=8 j=7 o=1 w=1 th=3  Lambda=[-21]  #P=23 #AS=181
+  k=8 j=7 o=1 w=2 th=0  Lambda=[-21]  #P=190 #AS=218
+  k=8 j=7 o=1 w=2 th=1  Lambda=[-21]  #P=96 #AS=263
+  k=8 j=7 o=1 w=2 th=2  Lambda=[-21]  #P=15 #AS=222
+  k=8 j=7 o=1 w=3 th=0  Lambda=[-21]  #P=81 #AS=350
+  k=8 j=7 o=1 w=3 th=1  Lambda=[-21]  #P=9 #AS=265
+  k=8 j=7 o=1 w=4 th=0  Lambda=[-21]  #P=5 #AS=309
+  k=8 j=8 o=0 w=0 th=0  Lambda=[-33]  #P=20 #AS=47
+  k=8 j=8 o=0 w=0 th=1  Lambda=[-31]  #P=42 #AS=52
+  k=8 j=8 o=0 w=0 th=2  Lambda=[-31]  #P=41 #AS=84
+  k=8 j=8 o=0 w=0 th=3  Lambda=[-31]  #P=27 #AS=123
+  k=8 j=8 o=0 w=0 th=4  Lambda=[-31]  #P=9 #AS=146
+  k=8 j=8 o=0 w=1 th=0  Lambda=[-29]  #P=80 #AS=52
+  k=8 j=8 o=0 w=1 th=1  Lambda=[-29]  #P=79 #AS=90
+  k=8 j=8 o=0 w=1 th=2  Lambda=[-29]  #P=62 #AS=135
+  k=8 j=8 o=0 w=1 th=3  Lambda=[-29]  #P=26 #AS=168
+  k=8 j=8 o=0 w=1 th=4  Lambda=[-29]  #P=2 #AS=145
+  k=8 j=8 o=0 w=2 th=0  Lambda=[-27]  #P=137 #AS=90
+  k=8 j=8 o=0 w=2 th=1  Lambda=[-27]  #P=112 #AS=142
+  k=8 j=8 o=0 w=2 th=2  Lambda=[-27]  #P=59 #AS=182
+  k=8 j=8 o=0 w=2 th=3  Lambda=[-27]  #P=9 #AS=165
+  k=8 j=8 o=0 w=3 th=0  Lambda=[-27]  #P=114 #AS=210
+  k=8 j=8 o=0 w=3 th=1  Lambda=[-27]  #P=48 #AS=247
+  k=8 j=8 o=0 w=3 th=2  Lambda=[-27]  #P=5 #AS=199
+  k=8 j=8 o=0 w=4 th=0  Lambda=[-27]  #P=39 #AS=320
+  k=8 j=8 o=0 w=4 th=1  Lambda=[-27]  #P=2 #AS=235
+  k=8 j=8 o=0 w=5 th=0  Lambda=[-27]  #P=1 #AS=273
+
+groups with only AS (no P instance at s<=40):
+  k=7 j=0 o=7 w=0 th=0  #AS=1
+  k=7 j=1 o=6 w=0 th=0  #AS=31
+  k=7 j=1 o=6 w=0 th=1  #AS=1
+  k=7 j=1 o=6 w=1 th=0  #AS=1
+  k=7 j=2 o=5 w=0 th=0  #AS=210
+  k=7 j=2 o=5 w=0 th=1  #AS=29
+  k=7 j=2 o=5 w=0 th=2  #AS=1
+  k=7 j=2 o=5 w=1 th=0  #AS=30
+  k=7 j=2 o=5 w=1 th=1  #AS=1
+  k=7 j=2 o=5 w=2 th=0  #AS=1
+  k=7 j=3 o=4 w=0 th=1  #AS=182
+  k=7 j=3 o=4 w=0 th=2  #AS=27
+  k=7 j=3 o=4 w=0 th=3  #AS=1
+  k=7 j=3 o=4 w=1 th=0  #AS=196
+  k=7 j=3 o=4 w=1 th=1  #AS=28
+  k=7 j=3 o=4 w=1 th=2  #AS=1
+  k=7 j=3 o=4 w=2 th=0  #AS=29
+  k=7 j=3 o=4 w=2 th=1  #AS=1
+  k=7 j=3 o=4 w=3 th=0  #AS=1
+  k=7 j=4 o=3 w=0 th=3  #AS=25
+  k=7 j=4 o=3 w=1 th=1  #AS=169
+  k=7 j=4 o=3 w=1 th=2  #AS=26
+  k=7 j=4 o=3 w=1 th=3  #AS=1
+  k=7 j=4 o=3 w=2 th=0  #AS=182
+  k=7 j=4 o=3 w=2 th=1  #AS=27
+  k=7 j=4 o=3 w=2 th=2  #AS=1
+  k=7 j=4 o=3 w=3 th=0  #AS=28
+  k=7 j=4 o=3 w=3 th=1  #AS=1
+  k=7 j=4 o=3 w=4 th=0  #AS=1
+  k=7 j=5 o=2 w=0 th=4  #AS=23
+  k=7 j=5 o=2 w=1 th=2  #AS=144
+  k=7 j=5 o=2 w=1 th=3  #AS=24
+  k=7 j=5 o=2 w=1 th=4  #AS=1
+  k=7 j=5 o=2 w=2 th=1  #AS=156
+  k=7 j=5 o=2 w=2 th=2  #AS=25
+  k=7 j=5 o=2 w=2 th=3  #AS=1
+  k=7 j=5 o=2 w=3 th=0  #AS=169
+  k=7 j=5 o=2 w=3 th=1  #AS=26
+  k=7 j=5 o=2 w=3 th=2  #AS=1
+  k=7 j=5 o=2 w=4 th=0  #AS=27
+  k=7 j=5 o=2 w=4 th=1  #AS=1
+  k=7 j=5 o=2 w=5 th=0  #AS=1
+  k=7 j=6 o=1 w=0 th=5  #AS=21
+  k=7 j=6 o=1 w=1 th=3  #AS=121
+  k=7 j=6 o=1 w=1 th=4  #AS=22
+  k=7 j=6 o=1 w=1 th=5  #AS=1
+  k=7 j=6 o=1 w=2 th=2  #AS=132
+  k=7 j=6 o=1 w=2 th=3  #AS=23
+  k=7 j=6 o=1 w=2 th=4  #AS=1
+  k=7 j=6 o=1 w=3 th=1  #AS=144
+  k=7 j=6 o=1 w=3 th=2  #AS=24
+  k=7 j=6 o=1 w=3 th=3  #AS=1
+  k=7 j=6 o=1 w=4 th=0  #AS=156
+  k=7 j=6 o=1 w=4 th=1  #AS=25
+  k=7 j=6 o=1 w=4 th=2  #AS=1
+  k=7 j=6 o=1 w=5 th=0  #AS=26
+  k=7 j=6 o=1 w=5 th=1  #AS=1
+  k=7 j=6 o=1 w=6 th=0  #AS=1
+  k=8 j=0 o=8 w=0 th=0  #AS=1
+  k=8 j=1 o=7 w=0 th=0  #AS=30
+  k=8 j=1 o=7 w=0 th=1  #AS=1
+  k=8 j=1 o=7 w=1 th=0  #AS=1
+  k=8 j=2 o=6 w=0 th=0  #AS=196
+  k=8 j=2 o=6 w=0 th=1  #AS=28
+  k=8 j=2 o=6 w=0 th=2  #AS=1
+  k=8 j=2 o=6 w=1 th=0  #AS=29
+  k=8 j=2 o=6 w=1 th=1  #AS=1
+  k=8 j=2 o=6 w=2 th=0  #AS=1
+  k=8 j=3 o=5 w=0 th=1  #AS=169
+  k=8 j=3 o=5 w=0 th=2  #AS=26
+  k=8 j=3 o=5 w=0 th=3  #AS=1
+  k=8 j=3 o=5 w=1 th=0  #AS=182
+  k=8 j=3 o=5 w=1 th=1  #AS=27
+  k=8 j=3 o=5 w=1 th=2  #AS=1
+  k=8 j=3 o=5 w=2 th=0  #AS=28
+  k=8 j=3 o=5 w=2 th=1  #AS=1
+  k=8 j=3 o=5 w=3 th=0  #AS=1
+  k=8 j=4 o=4 w=0 th=2  #AS=144
+  k=8 j=4 o=4 w=0 th=3  #AS=24
+  k=8 j=4 o=4 w=0 th=4  #AS=1
+  k=8 j=4 o=4 w=1 th=1  #AS=156
+  k=8 j=4 o=4 w=1 th=2  #AS=25
+  k=8 j=4 o=4 w=1 th=3  #AS=1
+  k=8 j=4 o=4 w=2 th=0  #AS=169
+  k=8 j=4 o=4 w=2 th=1  #AS=26
+  k=8 j=4 o=4 w=2 th=2  #AS=1
+  k=8 j=4 o=4 w=3 th=0  #AS=27
+  k=8 j=4 o=4 w=3 th=1  #AS=1
+  k=8 j=4 o=4 w=4 th=0  #AS=1
+  k=8 j=5 o=3 w=0 th=3  #AS=121
+  k=8 j=5 o=3 w=0 th=4  #AS=22
+  k=8 j=5 o=3 w=0 th=5  #AS=1
+  k=8 j=5 o=3 w=1 th=2  #AS=132
+  k=8 j=5 o=3 w=1 th=3  #AS=23
+  k=8 j=5 o=3 w=1 th=4  #AS=1
+  k=8 j=5 o=3 w=2 th=1  #AS=144
+  k=8 j=5 o=3 w=2 th=2  #AS=24
+  k=8 j=5 o=3 w=2 th=3  #AS=1
+  k=8 j=5 o=3 w=3 th=0  #AS=156
+  k=8 j=5 o=3 w=3 th=1  #AS=25
+  k=8 j=5 o=3 w=3 th=2  #AS=1
+  k=8 j=5 o=3 w=4 th=0  #AS=26
+  k=8 j=5 o=3 w=4 th=1  #AS=1
+  k=8 j=5 o=3 w=5 th=0  #AS=1
+  k=8 j=6 o=2 w=0 th=4  #AS=100
+  k=8 j=6 o=2 w=0 th=5  #AS=20
+  k=8 j=6 o=2 w=0 th=6  #AS=1
+  k=8 j=6 o=2 w=1 th=3  #AS=110
+  k=8 j=6 o=2 w=1 th=4  #AS=21
+  k=8 j=6 o=2 w=1 th=5  #AS=1
+  k=8 j=6 o=2 w=2 th=2  #AS=121
+  k=8 j=6 o=2 w=2 th=3  #AS=22
+  k=8 j=6 o=2 w=2 th=4  #AS=1
+  k=8 j=6 o=2 w=3 th=1  #AS=132
+  k=8 j=6 o=2 w=3 th=2  #AS=23
+  k=8 j=6 o=2 w=3 th=3  #AS=1
+  k=8 j=6 o=2 w=4 th=0  #AS=144
+  k=8 j=6 o=2 w=4 th=1  #AS=24
+  k=8 j=6 o=2 w=4 th=2  #AS=1
+  k=8 j=6 o=2 w=5 th=0  #AS=25
+  k=8 j=6 o=2 w=5 th=1  #AS=1
+  k=8 j=6 o=2 w=6 th=0  #AS=1
+  k=8 j=7 o=1 w=0 th=5  #AS=81
+  k=8 j=7 o=1 w=0 th=6  #AS=18
+  k=8 j=7 o=1 w=0 th=7  #AS=1
+  k=8 j=7 o=1 w=1 th=4  #AS=90
+  k=8 j=7 o=1 w=1 th=5  #AS=19
+  k=8 j=7 o=1 w=1 th=6  #AS=1
+  k=8 j=7 o=1 w=2 th=3  #AS=100
+  k=8 j=7 o=1 w=2 th=4  #AS=20
+  k=8 j=7 o=1 w=2 th=5  #AS=1
+  k=8 j=7 o=1 w=3 th=2  #AS=110
+  k=8 j=7 o=1 w=3 th=3  #AS=21
+  k=8 j=7 o=1 w=3 th=4  #AS=1
+  k=8 j=7 o=1 w=4 th=1  #AS=121
+  k=8 j=7 o=1 w=4 th=2  #AS=22
+  k=8 j=7 o=1 w=4 th=3  #AS=1
+  k=8 j=7 o=1 w=5 th=0  #AS=132
+  k=8 j=7 o=1 w=5 th=1  #AS=23
+  k=8 j=7 o=1 w=5 th=2  #AS=1
+  k=8 j=7 o=1 w=6 th=0  #AS=24
+  k=8 j=7 o=1 w=6 th=1  #AS=1
+  k=8 j=7 o=1 w=7 th=0  #AS=1
+  (total AS-only groups: 189; all-ones and j<=6 exception-core groups listed only)
+
+OTHER forms: 0
+
+== verify48_engine.py: law48==engine, ALL k in {7,8} comps s in [7,36] (incl. 0910z stress range [31,36]) ==
+law48==engine k in {7,8} s in [7,36]: 20800 comps, bad: 0, time 17.9s
+
+== run48_suite.py: RUN1 exhaustive closure + RUN2 families + RUN3 fuzz ==
+RUN1 k in {7,8} s<=36 exhaustive closure: 20800 fails: 0 time 3.7s
+RUN2 balanced families M 1..60: 74526 fails: 0 time 22.5s
+RUN3 fuzz 3000 (k in {7,8}, piles <=60): 3000 fails: 0
+
+== run48_nearmax.py k=7 ==
+near-max sweep k=7 M in [6,60]: checked 75516 fails 0 time 33.5s
+
+== run48_nearmax.py k=8 ==
+near-max sweep k=8 M in [6,60]: checked 136554 fails 0 time 76.0s
