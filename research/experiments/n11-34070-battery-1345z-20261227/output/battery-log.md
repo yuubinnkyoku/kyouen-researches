@@ -633,3 +633,12 @@
   RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+- 04:50Z ck19 (0314z lane, r17): +769865 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,040,722 4/4 result=2, third A/B
+  pair-identical 10,802,573 clean, legal 112=112; cold re-measure of
+  the r16 wave-loss key) -> 29/62, 29 LOSS(2), WIN 0; fixed audit
+  29/29 PASS 0 FAIL (audit-ck19-0314z.log). 562666 cold launched (r17
+  maxpar 2). 885619 in flight: pp1-pp4 @15M all INDET budget-exact
+  (ladder re-confirmed post-wave), 30M battery next. 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
