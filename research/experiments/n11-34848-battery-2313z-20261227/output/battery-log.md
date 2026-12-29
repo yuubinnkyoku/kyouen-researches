@@ -821,3 +821,18 @@
   LOSS(2), WIN 0. Audit 52/52 PASS 0 FAIL
   (audit-ck59-1707z.log); REMAINING 10 keys. In flight: 809370 +
   730917 cold on r22.
+
+
+### takeover15 (2130z long-term lane, 2026-12-29, 21:50Z)
+
+- Bar-expired orphan takeover from the silent 1707z lane (ck59
+  19:03:07Z last publish; 120-min bar expired 21:03Z; 39th-wave
+  no-recovery). Stake 7e6960e9 21:35Z. Bridge 223/223
+  git-blob-SHA-1-exact; engine pins 4/4; k18cal TAKEOVER15-2130Z
+  bracket PASS 21:47:51Z (gate 2,794,769 node-exact x2; third
+  3,206,199/1,825,665/66,792 clean); fixed audit 52/52 PASS 0
+  FAIL; runner r23 launch 21:47:57Z (809370 + 730917 cold, maxpar
+  2, STOP_AT_WIN, budget 100000s). 52/62, 52 LOSS(2), WIN 0.
+  11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
