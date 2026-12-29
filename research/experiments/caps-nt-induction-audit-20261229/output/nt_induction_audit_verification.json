@@ -1,0 +1,67 @@
+{
+ "kit": "caps-nt-induction-audit-20261229",
+ "all_pass": true,
+ "failed_gates": [],
+ "gates": {
+  "A1 induction-step implication FALSE: (5,3,0) has D(0)=103 >= 18 but D(1)=41 > -5; closed form engine-anchored; D>18 census": {
+   "pass": true,
+   "detail": "counterexample ok=True, anchor bad=0, D(a)>18 points: 16091 of 17020 (q<=40, w<=25)"
+  },
+  "A1_gap_census": {
+   "D_gt_18_points": 16091,
+   "total_points": 17020,
+   "counterexample": {
+    "q": 5,
+    "w": 3,
+    "a": 0,
+    "D0": 103,
+    "D1": 41
+   }
+  },
+  "A2 statement re-verification (labeled finite): D(a) not in [-4,17] on q=4..79 x w=3..59": {
+   "pass": true,
+   "detail": "171114 pts, window violations=0, crossings=4332, max landing=-5, min positive D=18, max negative D=-5"
+  },
+  "A2_statement_scan": {
+   "points": 171114,
+   "violations": 0,
+   "crossings": 4332,
+   "max_landing": -5,
+   "min_positive_D": 18,
+   "max_negative_D": -5
+  },
+  "A3i K8066 regression (w>=4, a <= q-5): num <= -8 (strictly below, no tie)": {
+   "pass": true,
+   "detail": "3159 pts, 0 bad"
+  },
+  "A3ii K8070 regression (rung (3,1), q>=5): num1 not in [-6,1] (no tie)": {
+   "pass": true,
+   "detail": "468 pts, 0 bad"
+  },
+  "A3iii R21 regression (rung (2,1)): D(q-3) <= -5 (always above Phi(3))": {
+   "pass": true,
+   "detail": "481 pts, 0 bad"
+  },
+  "A3iv Lemma B regression: D(0) >= 18 with closed form (covers q=4 rung (3,1) = rung 0)": {
+   "pass": true,
+   "detail": "481 pts, 0 bad"
+  },
+  "A3v conclusion (w>=4): B(a,q-2) != Phi(3) for all a (engine, q=4..60 x w=4..20)": {
+   "pass": true,
+   "detail": "29070 rungs, 0 ties"
+  },
+  "A3vi a_min case map regression (w>=4): a_min = q-3 if t < T1(w) else q-4; L = B(a_min-1, q-2) < Phi(3)": {
+   "pass": true,
+   "detail": "324 races, 0 bad"
+  },
+  "A4 w=3 finite no-tie scan (labeled finite): B(a,q-2) != Phi(3), q=4..300, all a": {
+   "pass": true,
+   "detail": "44550 rungs, 0 ties; universal rungs j<=12 covered by K8062/K8073/K8074/K8075 (cited)"
+  },
+  "A4_w3_scan": {
+   "rungs": 44550,
+   "ties": 0,
+   "note": "j <= 12 universal per-rung dichotomy: K8062 (j<=10), K8073 (j=5..12 dichotomy), K8074 (j=11), K8075 (j=12). j >= 13 open (was claimed by K8069 NT)."
+  }
+ }
+}
