@@ -1121,3 +1121,18 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
 - Fixed audit 29/29 PASS 0 FAIL (audit-takeover18-2100z.log, direct
   kit-root invocation of the fixed audit_34070.py); REMAINING 33 keys,
   head 885619 562666.
+- Runner r26 launch 21:19:03Z: parallel_slice_34070.sh, maxpar 2,
+  STOP_AT_WIN, budget 100000s, done-marker skip, setsid detached; 885619
+  (legal 100=100) + 562666 (legal 104=104) first - skip-grep resumed from
+  the published takeover17 partials (gate pp1-pp4 @15M + b1-b4 @30M), both
+  workers went straight to third A @30M; single-instance verified via
+  /proc cmdline scan (one parallel_slice pid, two measure_one workers, two
+  node processes on 2 cores). Per-phase in-flight partials will be
+  published as each phase completes. If the third side terminates INDET at
+  30M (expected per the r24/r25 record), supp60-885619-resume.sh +
+  supp60-562666-resume.sh follow (c1-c4 @60M gate + A60/B60 @60M third,
+  956122/947460 precedents).
+- 34070 measurement ownership: 2100z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
