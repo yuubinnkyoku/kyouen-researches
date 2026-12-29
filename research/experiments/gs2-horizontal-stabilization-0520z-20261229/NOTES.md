@@ -40,9 +40,17 @@ Step s >= 1: take X, w = B(X) - c, and consider the moves from the cell
     on the c-below row of Xs, at the SAME y.
   * Removal move (part value 1, delete the part): child Xr has s - 1
     stones, k - 1 parts, so B(Xr) = (s - 1) + (k - 1) - 1 = B(X) - 2.
-    The child cell sits at budget R - 1 = y + w - 2 = y + B(Xr) - c
-    (note the engine's z-increment for removals does not move y), i.e.
-    on the c-below row of Xr, at the SAME y.
+    The engine's removal child is (R - 1, Xr, z + 1): budget R - 1,
+    z-coordinate y + 1, hence row (R - 1) - (y + 1) = w - 2 = B(Xr) - c,
+    i.e. on the c-below row of Xr, at y + 1 (one step UP in y).
+
+    [ERRATUM 2026-12-29, same session: the original text here said
+    "budget R - 1 = y + w - 2" and "at the SAME y"; both were wrong
+    (the correct budget is R - 1 = y + w - 1, and the removal child
+    sits at y + 1, not y). The conclusion - the child is on the
+    c-below row of Xr - was and remains correct, so the c-closure
+    argument and the theorem are unaffected. The induction threshold
+    below is the (still valid, slightly stronger) published choice.]
   * Toggle move (z >= 1): child (R - 1, X, y - 1): same row, y - 1,
     value taken as 1 XOR f(X, y - 1).
 
@@ -50,11 +58,14 @@ By the induction hypothesis applied to Xs and Xr (both have s - 1
 stones), their c-below rows are eventually constant with value
 sigma(Xs) = sigma(Xr) = (s - 1) mod 2 = 1 - sigma(X). Let
 
-    Y0 = max(Y(Xs, c), Y(Xr, c), 1)
+    Y0 = max(Y(Xs, c), Y(Xr, c) - 1, 1)
 
 (over the children that exist; at least one part move exists since
-s >= 1). Then for all y >= Y0 the part-move options contribute exactly
-{1 - sigma} and the toggle option contributes 1 ^ f(X, y - 1), so
+s >= 1; the removal child is queried at y + 1, hence the Y(Xr, c) - 1
+term - the originally published max(Y(Xs, c), Y(Xr, c), 1) is the
+stronger, also valid choice). Then for all y >= Y0 the part-move
+options contribute exactly {1 - sigma} and the toggle option
+contributes 1 ^ f(X, y - 1), so
 
     f(X, y) = mex{1 - sigma, 1 ^ f(X, y - 1)}   for all y >= Y0.
 
