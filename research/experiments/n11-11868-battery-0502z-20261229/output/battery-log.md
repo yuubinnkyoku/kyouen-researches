@@ -66,3 +66,21 @@
   Runner r2 relaunched 06:03:17Z (maxpar 2, STOP_AT_WIN,
   budget 100000s, setsid): 409792 resumes at b3 (skip-grep on
   published b1/b2 rows), 404350 cold re-measure.
+- 06:17:27Z KEY_DONE 404350: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 12,578,580 4/4 result=2; third A/B
+  pair-identical 14,887,468 clean (ttHits 7,431,342, ttOv
+  10,693,164); legal 110=110. First single-service key
+  (priority 2473). 5/63 done, 5 LOSS(2), WIN 0.
+- 06:28:48Z KEY_DONE 409792: INDET-at-30M trap key (810161/
+  956122/885619 pattern) - dual {11868, 13547} priority 516.
+  Gate pp1-pp4 INDET budget-exact 4/4 @15M (15,000,000); 30M
+  battery b1-b4 INDET budget-exact 4/4 @30M (30,000,000);
+  third A/B + A30/B30 @30M all pair-identical INDET
+  runlimit:cap 30,000,001 / ttHits 14,564,547 / ttOv
+  25,805,686; legal 104=104. No verdict at 30M; next
+  escalation is gate c1-c4 @60M supp60 (956122 precedent,
+  supp60-956122-resume.sh pattern) - later lane / chain-owner
+  call. 6/63 done, 5 LOSS(2) + 1 INDET-at-30M, WIN 0. 405458
+  in flight (third A done 06:29:23Z); 406565 launched.
+  Fixed audit 6/6 PASS 0 FAIL (409792 accepted as
+  INDET-at-30M record, result=0 nodes=30,000,000).
