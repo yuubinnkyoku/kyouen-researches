@@ -220,3 +220,31 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover5 (1115z long-term lane, 2026-12-29 ~11:26Z) - RESULTS
+
+- Bridge 86/86 git-blob-SHA-1-exact (functional set: root docs +
+  input 3 + scripts 9 + per-key raws + raw-k18cal pair); engine
+  pins sha256-verified locally (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-9399
+  5800cd56).
+- k18cal TAKEOVER5-1115Z bracket PASS 11:25:31Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall 15/14s); third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-takeover5-1115z.log).
+- Fixed audit 9/9 PASS 0 FAIL (audit-takeover5-1115z.log, direct
+  kit-root invocation of the fixed audit_9399.py; 54 keys
+  remain).
+- Workers launched 11:26Z (setsid detached, STOP_AT_WIN): the
+  dedicated 323428 per-key ladder per
+  323428-next-lane-plan-0205z.md (cold ladder: legal + pp1-4
+  @15M + b1-b4 @30M + third A/B @30M + A30/B30 @30M ->
+  INDET-at-30M done marker; supp60 gate c1-c4 @60M + third
+  A60/B60 @60M follows), plus 307967 + 309472 cold re-measures
+  (the 0205z wave-loss keys). 3 node processes on 2 cores,
+  within the ~4-parallel lane guideline.
+- 9399 measurement ownership: 1115z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
