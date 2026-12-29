@@ -1030,3 +1030,16 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## Takeover17 in-flight partial 1 (1857z long-term lane, 2026-12-29, 19:33Z)
+
+- r25 per-phase evidence protection (1420z precedent): gate pp1-pp4
+  @15M complete for both WIN(1) candidates, all 8 rows INDET
+  budget-exact (result=0, nodes=15,000,000, legal 100/104) - third
+  fresh-cold reproduction of the r18/r24 pp record. 30M battery
+  b1-b4 in flight. Published: legal / gate partials / slice logs
+  for both keys + supp60-562666-resume.sh (sed-port of the 0314z
+  885619 precedent, kid=562666 lo=1152921505682686464 hi=64
+  legal=104) so a wave loss leaves the next lane a complete resume
+  path for both keys. These rows are session records, NOT verdicts.
