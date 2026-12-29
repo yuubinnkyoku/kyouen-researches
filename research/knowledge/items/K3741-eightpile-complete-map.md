@@ -165,3 +165,12 @@ SAT(B') 型中 n 衝突と (7,13)/(7,15) の Ones(0,0) 型が新登場
 系 1・2・4 の全 j 拡張は有限パターンからの予想であり未証明。
 11×11 空盤は管轄外 (UNKNOWN 不変)。verdicts 不消費。adoption-pending scratch。
 WIN/LOSS 判定は chain-owner 専権。check.py / build.py 未実行 (PC 到達不可・scheduled task)。
+
+## 訂正 (2026-12-29・K3743 探索で検出)
+
+kit NOTES.md の塔構造則メタ節の階段型規則が転置していた
+(誤: n≢j(2)→Zeros(k,1)、n≡j(2)→Ones(k,0))。
+正: **n≡j(2)→Zeros(k,1)、n≢j(2)→Ones(k,0)** (K3740 の原本表現が正しく、
+j=8 (K3743) のデータで再確認)。系 4 の本文は方向を特定していなかったため無傷。
+定理のマップ本体 (Mmap.py/Nmap.py)・証明・検証 (全 BAD=0) は最初から正しく、
+影響はメタ予想の記述のみ。kit NOTES.md は訂正済み (MANIFEST 更新含む)。
