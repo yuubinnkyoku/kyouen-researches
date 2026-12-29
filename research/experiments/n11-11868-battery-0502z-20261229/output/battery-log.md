@@ -122,3 +122,10 @@
   2,968,979); legal 106=106. 12/63 done, 11 LOSS(2) + 1
   INDET-at-30M, WIN 0. 409611 + 409717 in flight. Fixed audit
   12/12 PASS 0 FAIL.
+- 11:38:11Z KEY_DONE 409611: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 12,687,481 4/4 result=2; third A/B
+  pair-identical 14,814,229 clean (ttHits 7,560,559, ttOv
+  10,619,925); legal 101=101. 13/63 done, 12 LOSS(2) + 1
+  INDET-at-30M, WIN 0. 409717 in 30M third escalation
+  (A30/B30); 292044 launched (runner r3, 1110z lane takeover5).
+  Fixed audit 13/13 PASS 0 FAIL.
