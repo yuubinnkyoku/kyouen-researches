@@ -163,3 +163,10 @@ K3728 出版後、even-s 奇数行を真の t 奇 oracle (K3717、
   完全 law map は次課題。A 子が偶数行 (K3728) なので、窓は
   C 鎖 + 合同 R 帰納で閉じる見通し。
 - K3729 (kind: empirical-law, status: holdout-verified) として出版。
+
+## K3728/K3729 拡張検証 (同セッション続き8)
+
+- extend_checks.py: (1) 奇数行帯 z≤300: 35,890 BAD=0、
+  (2) 偶数行 map j≤s+10: 42,070 BAD=0、(3) 偶数行窓 z≤300×j≤s+10:
+  116,788 BAD=0。計 194,748 セルすべて BAD=0。
+- K3728/K3729 items に追記し、MANIFEST に extend_checks を追加。
