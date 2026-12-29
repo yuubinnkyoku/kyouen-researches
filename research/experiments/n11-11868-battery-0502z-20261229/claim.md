@@ -151,3 +151,54 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover6 (1420z long-term lane, 2026-12-29 ~14:45Z) - STAKE
+
+- Orphan takeover: last owner publish is the 32nd-wave
+  recovery resume dc1c8b6b 12:37:19Z (re-bridge 106/106,
+  runner r4 relaunch 12:36:52Z); the 120-min bar expired
+  14:37Z with no further publish (last ck is ck14 bc68dd2f
+  11:44:33Z, +409717 LOSS(2) via 30M third-escalation). The
+  33rd (~13:16Z) and 34th (~13:5xZ, per the 1307z lane's
+  14:03Z recovery notes) env-reset waves killed the 1110z
+  sandbox with runner r4 mid-flight; no recovery note
+  followed either wave. Pre-push re-check at main HEAD
+  (40dc43d7, 14:37:11Z): 0 commits touching this kit since
+  dc1c8b6b; no foreign claim.
+- Fleet at stake: 34070 = 1307z (takeover15 3f5c60b6, runner
+  r23 on the 885619/562666 WIN-candidate re-measures), 6526
+  = 1307z (ck21 27/63, r11), 34848 = 1230z (ck54 549aeb98,
+  r19), 12124 = 1230z (ck4 f03060c2 13/63, r2), 34849
+  closure third-party xcheck published 40dc43d7 (1418z
+  lane); 12016 (1113z, ck15 15/63, 105+ min silent) and
+  9399 (1115z, ck11 11/63, 130+ min silent) are
+  bar-exceeded orphan candidates, not claimed by this lane.
+- Bridge functional 109/109 kit files git-blob-SHA-1-exact
+  (root docs 5 + input 2 + scripts 8 + battery log 1 +
+  per-key raw 93), fetched fresh from main after the 34th
+  wave. Engine pins sha256-verified by the bracket before
+  any measurement: jsreplay 845856175d / third_impl
+  08ea958ff59c; keys-11868 prestage pin 37b97ab188.
+- k18cal TAKEOVER6 bracket PASS 14:41:31Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall_s 14/14);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (wall_s 10.16). Rows appended to raw-k18cal-gate.txt
+  / raw-k18cal-third.txt (k18cal-takeover6-1420z.log).
+- Fixed audit 14/14 PASS 0 FAIL on the bridged state
+  (audit-takeover6-1420z.log, kit-root invocation): 13
+  LOSS(2) + 1 INDET-at-30M (409792, supp60 pending), WIN 0.
+- Runner r5 relaunch 14:42:02Z: parallel_slice_11868.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, done-marker skip,
+  setsid detached; 292044 + 409239 cold first (published
+  priority order; both 30M-battery keys, r4's unpublished
+  b1/b2 observations are re-derived from scratch -
+  deterministic engine, resume-safe cold). In parallel:
+  supp60-409792-resume.sh launched 14:42:02Z (c1-c4 @60M
+  gate + A60/B60 @60M third, skip-grep idempotent, 956122
+  precedent; 3 node processes on 2 cores, within the ~4
+  parallel lane guideline).
+- 11868 measurement ownership: 1420z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
