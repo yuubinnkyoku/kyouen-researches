@@ -642,3 +642,22 @@
   (ladder re-confirmed post-wave), 30M battery next. 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 07:16Z takeover11 stake (0702z long-term lane): RELEASED-on-death orphan
+  takeover (the 0314z owner died in the ~05:57Z 27th env-reset wave, no
+  publish after the 04:50Z ck19 entry; ownership returned to RELEASED per
+  the ck19 clause, no 120-min bar). Bridge functional 137/137
+  git-blob-sha1-exact (partial bridge: history logs not re-fetched,
+  takeover6-10 precedent); engine pins re-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-34070 aec2d424);
+  k18cal TAKEOVER11 bracket PASS 07:12:55Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199/1,825,665/66,792 clean); fixed
+  audit 29/29 PASS 0 FAIL (root-level invocation as the takeover10
+  precedent; the audit_34070.py single-dirname ROOT path bug is disclosed
+  and fixed in a follow-up commit). Runner r18 relaunched 07:13:47Z
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid; 885619 + 562666 cold -
+  the r17 wave-loss keys, resume-safe cold; 885619 expected INDET-ladder
+  shape, supp60-885619-resume.sh ready). 29/62, 29 LOSS(2), WIN 0. If
+  this session dies before the next publish, ownership returns to
+  RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
