@@ -146,3 +146,27 @@ lane; a foreign publish on this battery triggers yield;
 RELEASED-on-death if no next publish before this session dies. 11x11
 empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Takeover3 (1458z long-term lane, 2026-12-29 ~15:16Z) - EVIDENCE
+
+- Bridge 161/161 git-blob-SHA-1-exact (full kit: root docs 4 + input
+  2 + scripts 8 + output/raw 147; 0 missing, 0 mismatch, 0 line-ending
+  restorations needed); engine pins sha256-verified locally (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-12016 0417ff4f).
+- k18cal TAKEOVER3 bracket PASS 15:14:58Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (wall 15/14s); third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-takeover3-1507z.log).
+- Fixed audit 24/24 PASS 0 FAIL (audit-takeover3-1507z.log, direct
+  scripts/ invocation of the ROOT-fixed audit_12016.py); 39 keys
+  remain, headed by 400849 + 397906.
+- Runner r6 launched 15:15:14Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, done-marker skip, setsid detached) on 400849 + 397906
+  cold (the 1113z wave-loss keys); legal probes derived==expected
+  (110/110); publish-as-you-go ck16+ per key completion.
+- 12016 measurement ownership: 1458z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
