@@ -285,3 +285,18 @@ derived==expected at 16:09:58Z; single runner instance via the
 launch log pid). Publish-as-you-go. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+Takeover13 36th-wave recovery note (1552z long-term lane, 2026-12-29,
+~16:21Z): the 36th env-reset wave (~16:17Z) wiped the local sandbox
+~6 minutes after the takeover13 evidence push. Runner r11 killed
+mid-run (223252 + 223425 gate pp1-pp4 partial measurements,
+unpublished, resume-safe cold); kit + local logs wiped. Published
+state is safe: 27/63 done, 27 LOSS(2), WIN 0 (stake 62c8973f +
+evidence 25ab51df, fetch-back verified). Plan: functional re-bridge
+(124 files git-blob-SHA-1-exact) -> k18cal RECOVERY bracket -> fixed
+audit 27/27 -> runner r12 relaunch (223252 + 223425 cold, maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid); publish-as-you-go. 6526
+measurement ownership stays with the 1552z lane; a foreign publish
+on this battery triggers yield. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
