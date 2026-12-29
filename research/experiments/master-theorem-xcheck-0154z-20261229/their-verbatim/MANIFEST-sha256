@@ -1,0 +1,10 @@
+MANIFEST-sha256 (master-theorem-1915z-20261228, K3687 MASTER THEOREM (m,b,1^j) on c=j)
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+verification: check_master_algebra.py ALL PASS (25,335 cells total, BAD=0); probe_t3.py T3 structure + mex closure BAD=0 (1,320 cells)
+
+5281cfd44e08e44fee52def3f1ecb6dda0ece0cc64354a541e4b12175bd11f35  NOTES-masterthm.md
+d4dfab75ce84bef4fbdb705ee6e91ee5c075b32dde4e50ed7fdf7961b30d3bb6  check_master_algebra.py
+72b2868ae77a263dacd2e6610a4093ee7e8fe112466e7d36d2aa7de329f8f9bb  probe_t3.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+2aefbbecf0085aa5104ebe1dac63654536a6a1e3ab63b0704a82f4604c43c276  output/check_master_algebra.txt
+9f95127aea35a824f0e5a29884bf9e46240738595d62c155a48b1fff0f4018b3  output/probe_t3.txt
