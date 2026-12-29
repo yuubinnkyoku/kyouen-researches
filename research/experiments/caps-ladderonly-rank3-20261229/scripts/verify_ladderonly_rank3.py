@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CAPS d=2 ladder-only lemma + universal d=3-champion rank theorem
-(fast lane 2026-12-29, kit caps-ladderonly-rank3-20261229). K8059 (candidate).
+(fast lane 2026-12-29, kit caps-ladderonly-rank3-20261229). K8060 (candidate; renumbered from K8059 after a parallel K-number collision).
 
 Closes the program listed in the parallel crit2 note
 (research/log/2026-12-29-1830z-fast-lane-caps-crit2.md): its d=3-champion

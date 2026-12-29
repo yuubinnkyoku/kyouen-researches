@@ -1,6 +1,8 @@
 # caps-ladderonly-rank3-20261229 — d=2 ladder-only lemma (manifest identity) and the universal d=3-champion rank theorem
 
-Fast lane, 2026-12-29. Candidate K-item: K8059.
+Fast lane, 2026-12-29. Candidate K-item: K8060 (renumbered from K8059 after a K-number collision
+with the parallel caps-crit2-ranks kit, which pushed K8059 36 seconds
+earlier; see the log).
 Depends on: K8052 (per-d champions, Thm E domination, runner-up A), K8053
 (crit2-ladder slope proposition), K8058 (Phi-decreasing identity, CF1, CF3),
 and the parallel crit2 note `research/log/2026-12-29-1830z-fast-lane-caps-crit2.md`
