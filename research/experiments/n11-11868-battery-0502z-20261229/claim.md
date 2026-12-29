@@ -325,3 +325,26 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover7 recovery resume (1719z lane, 2026-12-29 ~18:26Z) - RESULTS
+
+- Re-bridge 78/78 git-blob-SHA-1-exact (functional set incl.
+  the published 292044/409239 partials; history logs not
+  re-fetched, partial-bridge precedent); engine pins verified
+  by the bracket.
+- k18cal RECOVERY-1719Z bracket PASS 18:24:44Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-recovery-1719z.log; rows appended to the raw-k18cal
+  pair, republished with this commit).
+- Fixed audit 14/14 PASS 0 FAIL (audit-recovery-1719z.log).
+- Runner r8 relaunched 18:24:47Z (292044 + 409239 resumed at
+  b1 @30M via skip-grep; maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid; single-instance /proc scan verified) + supp60
+  relaunched 18:24:49Z (c1-c4 @60M + A60/B60). 3 node
+  processes on 2 cores, within the lane guideline.
+- 11868 measurement ownership stays with the 1719z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
