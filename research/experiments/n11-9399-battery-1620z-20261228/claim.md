@@ -304,3 +304,42 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover7 (1625z long-term lane, 2026-12-29 17:27Z) - STAKE
+
+- RELEASED-on-death orphan takeover: the 1418z owner has been silent
+  since the 35th-wave recovery resume c10a1426 15:26:38Z (14/63
+  published), past the 120-min bar at 17:26:38Z, with no recovery note
+  after the 36th (~16:11Z) / 37th (~17:05Z) waves (sandbox death);
+  pre-push re-check of main at 17:27Z shows no foreign claim on this
+  battery.
+- Inherited published state: 14/63 done, 14 LOSS(2), WIN 0
+  (audit-ck12 14/14 PASS). This lane pre-verified the state before
+  the bar: functional bridge 80/80 git-blob-SHA-1-exact (root docs 6
+  + input 3 + scripts 11 + done-14 per-key raws 56 + raw-k18cal pair
+  2 + reference logs 2), engine pins sha256-verified locally (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-9399 5800cd5616e1), audit_9399.py 14/14 PASS 0 FAIL
+  (REMAINING 49 keys headed by 323428 298366 300585), and a pre-stake
+  sandbox k18cal sanity run reproduced the pins (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean). The 37th wave (~17:05-17:25Z) wiped this
+  lane's sandbox (bridged kit + stake draft lost, resume-safe); the
+  bridge will be re-fetched from main before the bracket.
+- In-flight at owner death (resume-safe cold, lost): r10's 298366 +
+  300585 partial gate runs, and the relaunched 323428 ladder
+  (15:25:38Z cold; pp1/pp2 @15M INDET budget-exact observed pre-wave
+  per the 1418z record, consistent with the published 12741 record).
+- Plan: re-bridge the functional set from main -> k18cal TAKEOVER7
+  bracket -> fixed audit 14/14 -> runners: dedicated 323428 ladder
+  (cold ladder per 323428-next-lane-plan-0205z.md ->
+  supp60-323428-resume.sh) + runner r11 (parallel_slice_9399_r7.sh,
+  budget 100000s, maxpar 2, STOP_AT_WIN, done-marker skip, 298366 +
+  300585 cold first; 3 node processes on 2 cores, within the
+  ~4-parallel lane guideline); publish-as-you-go ck13+ per key
+  completion.
+- 9399 measurement ownership: 1625z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
