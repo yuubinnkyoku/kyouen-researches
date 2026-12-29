@@ -169,3 +169,19 @@ moves to the 0205z lane; a foreign publish on this battery triggers
 yield. 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+YIELD note (0158z long-term lane, 2026-12-29, 02:26Z): takeover4
+stake race detected and resolved by yield. Sequence: 0158z stake
+b5b6db03 02:14:40Z (bridge 25 files git-blob-exact, k18cal TAKEOVER4
+bracket PASS 02:13:37Z, fixed audit 2/2 PASS, runner r7 launched
+02:14:56Z on 323428 + 323437) -> 0205z stake 9c14e717 02:14:59Z (19s
+later; its pre-push re-check raced the 0158z push and overwrote the
+0158z claim/log sections - 0158z sections preserved in commit
+b5b6db03). Per the foreign-publish-triggers-yield convention the
+0158z lane yields: runner r7 killed 02:24Z (no done markers; partial
+per-key raws for 323428/323437 deleted locally, nothing published
+beyond the stake), and 9399 ownership moves fully to the 0205z lane.
+The 0205z lane should NOT yield back; no further 0158z publishes on
+this battery. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
