@@ -1,0 +1,9 @@
+W1 wide t<=21 k<=80 z<=120: cells=214676 BAD=0
+W2 deep-t t in {25,30,40,60,80} k<=60 z<=100: cells=27406 BAD=0
+W3 large-k k in {50,80,100} t<=20 z<=100: cells=6363 BAD=0
+W4 far-z 101..400 t<=10 k<=30: cells=102300 BAD=0
+W5 staircase-dense t in {16,20,28,36} k<=t z<=150: cells=14970 BAD=0
+W6 mod4 rows t in {27,31,35,39,43} k<=t z<=120: cells=20120 BAD=0
+naive-engine differential: cells=22668 DIFF=0
+TOTAL claim-vs-engine cells=385835 BAD=0  naive-diff=0
+X2 ALL PASS
