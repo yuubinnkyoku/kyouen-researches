@@ -153,3 +153,14 @@
   re-bridge + k18cal RECOVERY bracket + fixed audit + runner r4
   relaunch follow (847cffb7 / 41ab4879 precedent). 11x11
   UNKNOWN; verdicts NOT consumed.
+- 12:36:50Z k18cal RECOVERY2 bracket PASS (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean - pins exact).
+  Re-bridge 106/106 published kit files git-blob-SHA-1-exact
+  (engine pins verified: jsreplay 845856175d / third_impl
+  08ea958ff5 / k18 37b97ab188 keys; k18.csv regenerated). Fixed
+  audit 14/14 PASS 0 FAIL. Runner r4 relaunched 12:36:52Z
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid): 292044 +
+  409239 cold re-measure (both 30M-battery keys; their
+  unpublished b1/b2 observations from r3 are re-derived from
+  scratch - deterministic engine, resume-safe cold).
