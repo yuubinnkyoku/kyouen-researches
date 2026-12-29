@@ -616,3 +616,20 @@
   follows. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 04:29Z 26th-wave recovery (0314z lane): the ~04:11Z env-reset wave
+  wiped the sandbox with runner r16 mid-flight on 885619 (pp1-pp4 @15M
+  all INDET budget-exact 15,000,000 - the predicted INDET-ladder shape
+  confirmed - plus the start of the 30M battery; all unpublished,
+  resume-safe cold) and 769865 (gate pp1-pp4 + third A, unpublished,
+  resume-safe cold). Published state through ck18 abd39a49 (28/62)
+  safe. Re-bridge functional 140/140 git-blob-sha1-exact, engine pins
+  re-verified, k18cal RECOVERY-0314Z bracket PASS 04:27:39Z (gate
+  node-exact 2,794,769 result=2; third 3,206,199 clean), fixed audit
+  28/28 PASS 0 FAIL. Runner r17 relaunched 04:27:56Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; 885619 + 769865 cold;
+  supp60-885619-resume.sh re-prepared from the 956122 precedent for
+  the expected INDET-at-30M termination). 28/62, 28 LOSS(2), WIN 0.
+  If this session dies before the next publish, ownership returns to
+  RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
