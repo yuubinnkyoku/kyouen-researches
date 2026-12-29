@@ -1,0 +1,721 @@
+{
+  "prefix_legal": [
+    11,
+    12,
+    14,
+    13,
+    13,
+    9,
+    13,
+    11,
+    15
+  ],
+  "parent_P": [
+    7
+  ],
+  "parent_N": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "geometry_preprocess_ms": 1897.89,
+  "metrics": {
+    "baseline_all": {
+      "all": {
+        "classified": 111,
+        "fresh": 111,
+        "transferred": 0,
+        "solve_calls": 1622,
+        "solve_expansions": 989,
+        "solve_hits": 633,
+        "build_calls": 0,
+        "build_expansions": 0,
+        "build_hits": 0,
+        "proofs": 0,
+        "proof_nodes": 0,
+        "edge_transforms": 0,
+        "transfer_masks": 0,
+        "transfer_nodes": 0,
+        "legal_checks": 4891
+      },
+      "P_parent": {
+        "classified": 11,
+        "fresh": 11,
+        "transferred": 0,
+        "solve_calls": 106,
+        "solve_expansions": 70,
+        "solve_hits": 36,
+        "build_calls": 0,
+        "build_expansions": 0,
+        "build_hits": 0,
+        "proofs": 0,
+        "proof_nodes": 0,
+        "edge_transforms": 0,
+        "transfer_masks": 0,
+        "transfer_nodes": 0,
+        "legal_checks": 293
+      },
+      "N_parent": {
+        "classified": 100,
+        "fresh": 100,
+        "transferred": 0,
+        "solve_calls": 1516,
+        "solve_expansions": 919,
+        "solve_hits": 597,
+        "build_calls": 0,
+        "build_expansions": 0,
+        "build_hits": 0,
+        "proofs": 0,
+        "proof_nodes": 0,
+        "edge_transforms": 0,
+        "transfer_masks": 0,
+        "transfer_nodes": 0,
+        "legal_checks": 4598
+      },
+      "per_prefix": [
+        {
+          "classified": 11,
+          "fresh": 11,
+          "transferred": 0,
+          "solve_expansions": 92,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 12,
+          "fresh": 12,
+          "transferred": 0,
+          "solve_expansions": 85,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 14,
+          "fresh": 14,
+          "transferred": 0,
+          "solve_expansions": 101,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 13,
+          "fresh": 13,
+          "transferred": 0,
+          "solve_expansions": 158,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 13,
+          "fresh": 13,
+          "transferred": 0,
+          "solve_expansions": 156,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 9,
+          "fresh": 9,
+          "transferred": 0,
+          "solve_expansions": 57,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 13,
+          "fresh": 13,
+          "transferred": 0,
+          "solve_expansions": 97,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 11,
+          "fresh": 11,
+          "transferred": 0,
+          "solve_expansions": 70,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 15,
+          "fresh": 15,
+          "transferred": 0,
+          "solve_expansions": 173,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        }
+      ]
+    },
+    "online_all": {
+      "all": {
+        "classified": 111,
+        "fresh": 78,
+        "transferred": 33,
+        "solve_calls": 1413,
+        "solve_expansions": 897,
+        "solve_hits": 516,
+        "build_calls": 1331,
+        "build_expansions": 0,
+        "build_hits": 1331,
+        "proofs": 69,
+        "proof_nodes": 734,
+        "edge_transforms": 25801,
+        "transfer_masks": 2069,
+        "transfer_nodes": 470,
+        "legal_checks": 5707
+      },
+      "P_parent": {
+        "classified": 11,
+        "fresh": 7,
+        "transferred": 4,
+        "solve_calls": 87,
+        "solve_expansions": 61,
+        "solve_hits": 26,
+        "build_calls": 78,
+        "build_expansions": 0,
+        "build_hits": 78,
+        "proofs": 6,
+        "proof_nodes": 46,
+        "edge_transforms": 1215,
+        "transfer_masks": 158,
+        "transfer_nodes": 41,
+        "legal_checks": 341
+      },
+      "N_parent": {
+        "classified": 100,
+        "fresh": 71,
+        "transferred": 29,
+        "solve_calls": 1326,
+        "solve_expansions": 836,
+        "solve_hits": 490,
+        "build_calls": 1253,
+        "build_expansions": 0,
+        "build_hits": 1253,
+        "proofs": 63,
+        "proof_nodes": 688,
+        "edge_transforms": 24586,
+        "transfer_masks": 1911,
+        "transfer_nodes": 429,
+        "legal_checks": 5366
+      },
+      "per_prefix": [
+        {
+          "classified": 11,
+          "fresh": 8,
+          "transferred": 3,
+          "solve_expansions": 88,
+          "build_expansions": 0,
+          "proofs": 7,
+          "proof_nodes": 50,
+          "transfer_masks": 159
+        },
+        {
+          "classified": 12,
+          "fresh": 9,
+          "transferred": 3,
+          "solve_expansions": 79,
+          "build_expansions": 0,
+          "proofs": 8,
+          "proof_nodes": 74,
+          "transfer_masks": 166
+        },
+        {
+          "classified": 14,
+          "fresh": 8,
+          "transferred": 6,
+          "solve_expansions": 84,
+          "build_expansions": 0,
+          "proofs": 7,
+          "proof_nodes": 48,
+          "transfer_masks": 201
+        },
+        {
+          "classified": 13,
+          "fresh": 11,
+          "transferred": 2,
+          "solve_expansions": 155,
+          "build_expansions": 0,
+          "proofs": 10,
+          "proof_nodes": 181,
+          "transfer_masks": 386
+        },
+        {
+          "classified": 13,
+          "fresh": 9,
+          "transferred": 4,
+          "solve_expansions": 137,
+          "build_expansions": 0,
+          "proofs": 8,
+          "proof_nodes": 112,
+          "transfer_masks": 207
+        },
+        {
+          "classified": 9,
+          "fresh": 5,
+          "transferred": 4,
+          "solve_expansions": 46,
+          "build_expansions": 0,
+          "proofs": 4,
+          "proof_nodes": 37,
+          "transfer_masks": 117
+        },
+        {
+          "classified": 13,
+          "fresh": 10,
+          "transferred": 3,
+          "solve_expansions": 91,
+          "build_expansions": 0,
+          "proofs": 9,
+          "proof_nodes": 68,
+          "transfer_masks": 253
+        },
+        {
+          "classified": 11,
+          "fresh": 7,
+          "transferred": 4,
+          "solve_expansions": 61,
+          "build_expansions": 0,
+          "proofs": 6,
+          "proof_nodes": 46,
+          "transfer_masks": 158
+        },
+        {
+          "classified": 15,
+          "fresh": 11,
+          "transferred": 4,
+          "solve_expansions": 156,
+          "build_expansions": 0,
+          "proofs": 10,
+          "proof_nodes": 118,
+          "transfer_masks": 422
+        }
+      ]
+    },
+    "baseline_stop": {
+      "all": {
+        "classified": 47,
+        "fresh": 47,
+        "transferred": 0,
+        "solve_calls": 681,
+        "solve_expansions": 461,
+        "solve_hits": 220,
+        "build_calls": 0,
+        "build_expansions": 0,
+        "build_hits": 0,
+        "proofs": 0,
+        "proof_nodes": 0,
+        "edge_transforms": 0,
+        "transfer_masks": 0,
+        "transfer_nodes": 0,
+        "legal_checks": 2574
+      },
+      "P_parent": {
+        "classified": 11,
+        "fresh": 11,
+        "transferred": 0,
+        "solve_calls": 106,
+        "solve_expansions": 70,
+        "solve_hits": 36,
+        "build_calls": 0,
+        "build_expansions": 0,
+        "build_hits": 0,
+        "proofs": 0,
+        "proof_nodes": 0,
+        "edge_transforms": 0,
+        "transfer_masks": 0,
+        "transfer_nodes": 0,
+        "legal_checks": 293
+      },
+      "N_parent": {
+        "classified": 36,
+        "fresh": 36,
+        "transferred": 0,
+        "solve_calls": 575,
+        "solve_expansions": 391,
+        "solve_hits": 184,
+        "build_calls": 0,
+        "build_expansions": 0,
+        "build_hits": 0,
+        "proofs": 0,
+        "proof_nodes": 0,
+        "edge_transforms": 0,
+        "transfer_masks": 0,
+        "transfer_nodes": 0,
+        "legal_checks": 2281
+      },
+      "per_prefix": [
+        {
+          "classified": 5,
+          "fresh": 5,
+          "transferred": 0,
+          "solve_expansions": 53,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 2,
+          "fresh": 2,
+          "transferred": 0,
+          "solve_expansions": 18,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 12,
+          "fresh": 12,
+          "transferred": 0,
+          "solve_expansions": 95,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 1,
+          "fresh": 1,
+          "transferred": 0,
+          "solve_expansions": 29,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 3,
+          "fresh": 3,
+          "transferred": 0,
+          "solve_expansions": 34,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 1,
+          "fresh": 1,
+          "transferred": 0,
+          "solve_expansions": 15,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 6,
+          "fresh": 6,
+          "transferred": 0,
+          "solve_expansions": 57,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 11,
+          "fresh": 11,
+          "transferred": 0,
+          "solve_expansions": 70,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 6,
+          "fresh": 6,
+          "transferred": 0,
+          "solve_expansions": 90,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        }
+      ]
+    },
+    "online_stop": {
+      "all": {
+        "classified": 57,
+        "fresh": 34,
+        "transferred": 23,
+        "solve_calls": 607,
+        "solve_expansions": 424,
+        "solve_hits": 183,
+        "build_calls": 363,
+        "build_expansions": 0,
+        "build_hits": 363,
+        "proofs": 25,
+        "proof_nodes": 193,
+        "edge_transforms": 14245,
+        "transfer_masks": 851,
+        "transfer_nodes": 181,
+        "legal_checks": 2845
+      },
+      "P_parent": {
+        "classified": 11,
+        "fresh": 7,
+        "transferred": 4,
+        "solve_calls": 87,
+        "solve_expansions": 61,
+        "solve_hits": 26,
+        "build_calls": 78,
+        "build_expansions": 0,
+        "build_hits": 78,
+        "proofs": 6,
+        "proof_nodes": 46,
+        "edge_transforms": 1215,
+        "transfer_masks": 158,
+        "transfer_nodes": 41,
+        "legal_checks": 341
+      },
+      "N_parent": {
+        "classified": 46,
+        "fresh": 27,
+        "transferred": 19,
+        "solve_calls": 520,
+        "solve_expansions": 363,
+        "solve_hits": 157,
+        "build_calls": 285,
+        "build_expansions": 0,
+        "build_hits": 285,
+        "proofs": 19,
+        "proof_nodes": 147,
+        "edge_transforms": 13030,
+        "transfer_masks": 693,
+        "transfer_nodes": 140,
+        "legal_checks": 2504
+      },
+      "per_prefix": [
+        {
+          "classified": 6,
+          "fresh": 3,
+          "transferred": 3,
+          "solve_expansions": 39,
+          "build_expansions": 0,
+          "proofs": 2,
+          "proof_nodes": 14,
+          "transfer_masks": 55
+        },
+        {
+          "classified": 3,
+          "fresh": 2,
+          "transferred": 1,
+          "solve_expansions": 18,
+          "build_expansions": 0,
+          "proofs": 1,
+          "proof_nodes": 9,
+          "transfer_masks": 40
+        },
+        {
+          "classified": 14,
+          "fresh": 8,
+          "transferred": 6,
+          "solve_expansions": 84,
+          "build_expansions": 0,
+          "proofs": 7,
+          "proof_nodes": 48,
+          "transfer_masks": 201
+        },
+        {
+          "classified": 1,
+          "fresh": 1,
+          "transferred": 0,
+          "solve_expansions": 29,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 5,
+          "fresh": 3,
+          "transferred": 2,
+          "solve_expansions": 34,
+          "build_expansions": 0,
+          "proofs": 2,
+          "proof_nodes": 14,
+          "transfer_masks": 68
+        },
+        {
+          "classified": 1,
+          "fresh": 1,
+          "transferred": 0,
+          "solve_expansions": 15,
+          "build_expansions": 0,
+          "proofs": 0,
+          "proof_nodes": 0,
+          "transfer_masks": 0
+        },
+        {
+          "classified": 8,
+          "fresh": 5,
+          "transferred": 3,
+          "solve_expansions": 56,
+          "build_expansions": 0,
+          "proofs": 4,
+          "proof_nodes": 27,
+          "transfer_masks": 127
+        },
+        {
+          "classified": 11,
+          "fresh": 7,
+          "transferred": 4,
+          "solve_expansions": 61,
+          "build_expansions": 0,
+          "proofs": 6,
+          "proof_nodes": 46,
+          "transfer_masks": 158
+        },
+        {
+          "classified": 8,
+          "fresh": 4,
+          "transferred": 4,
+          "solve_expansions": 88,
+          "build_expansions": 0,
+          "proofs": 3,
+          "proof_nodes": 35,
+          "transfer_masks": 202
+        }
+      ]
+    }
+  },
+  "timing_us_min_med_max": {
+    "baseline_all": {
+      "solve_ns": [
+        8947.2,
+        9332.8,
+        11769.6
+      ],
+      "build_ns": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "align_ns": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "check_ns": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "total_ns": [
+        9027.4,
+        9419.2,
+        11854.4
+      ]
+    },
+    "online_all": {
+      "solve_ns": [
+        8212.1,
+        8690.5,
+        17014.2
+      ],
+      "build_ns": [
+        4840.2,
+        5025.1,
+        7286.0
+      ],
+      "align_ns": [
+        7458.2,
+        7724.7,
+        10727.7
+      ],
+      "check_ns": [
+        7601.4,
+        8209.4,
+        11747.2
+      ],
+      "total_ns": [
+        28844.9,
+        29788.4,
+        44049.7
+      ]
+    },
+    "baseline_stop": {
+      "solve_ns": [
+        4519.7,
+        4705.5,
+        7860.0
+      ],
+      "build_ns": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "align_ns": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "check_ns": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "total_ns": [
+        4554.7,
+        4740.7,
+        7910.0
+      ]
+    },
+    "online_stop": {
+      "solve_ns": [
+        4367.2,
+        4641.4,
+        8256.3
+      ],
+      "build_ns": [
+        1484.1,
+        1567.0,
+        2514.4
+      ],
+      "align_ns": [
+        4089.6,
+        4323.6,
+        36716.3
+      ],
+      "check_ns": [
+        2939.8,
+        3308.0,
+        5610.3
+      ],
+      "total_ns": [
+        13361.2,
+        14058.0,
+        46225.8
+      ]
+    }
+  },
+  "repetitions": 31,
+  "status": "PASS"
+}
