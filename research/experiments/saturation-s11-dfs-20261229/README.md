@@ -112,6 +112,39 @@ pass and across a simulated session boundary (budget-exit then resume); a root-s
 completeness was additionally checked on the SAT case 5x5 k5 rep: the union of witnesses
 over all 144 (root, s1) chunks equals the 3 distinct witnesses of the unrestricted run.
 
+## Independent progress verification (scripts/verify_progress.js)
+
+`run_chunks.js` says "UNSAT pending operator re-verification"; `verify_progress.js` IS
+that re-verification. It is written independently of the runner's coverage code (same
+documented semantics, separate implementation: explicit strict-prefix enumeration instead
+of a key-scan) and additionally:
+
+- validates every record (parse, span root membership, prefix monotonicity root<s1<...<s5,
+  no gaps, depth <= MAX_DEPTH, non-negative nodes/witnesses);
+- flags semantic anomalies: witnesses>0 without a WITNESS record, re-run of an already
+  subdivided TIMEOUT chunk, records run despite a DONE strict ancestor (last two are
+  harmless for correctness but indicate wasted work);
+- recomputes per-root coverage and prints the frontier (uncovered TIMEOUT chunks);
+- re-checks any WITNESS record independently against curves_N.json (safety + maximality);
+- with `--sample CHEAPEST_N` re-executes the C cheapest DONE chunks with the searcher
+  (no TLE: DONE chunks are deterministic) and requires EXACT node-count and witness-count
+  matches, confirming the progress file is a faithful record of searcher outputs.
+
+Verdict lines: `VERIFIED-ALL-ROOTS-COVERED` (zero witnesses, zero bad records: the UNSAT
+evidence is complete, pending only searcher correctness, which the calibration ladder
+anchors separately), `VERIFIED-PARTIAL` (no claim possible yet), `WITNESS PRESENT`
+(SAT candidate; independent recheck verdict printed). A single bad record downgrades the
+verdict to PARTIAL (fail-closed).
+
+Validation of the verifier itself (2026-12-29): 7x5 span single-pass grind -> VERIFIED-
+ALL-ROOTS-COVERED with doneNodes=65652 (exact ladder match) and --sample 3 exact node
+matches; 7x5 span with BASE_TLE=0.15s (forces TIMEOUT subdivision) -> 99 records, 2
+subdivided TIMEOUT chunks, all roots covered through children, 0 anomalies; truncated
+progress file -> correctly VERIFIED-PARTIAL with frontier; injected fake WITNESS ->
+recheck FAILED (unsafe curve); injected corrupt record (s2<s1) -> INVALID flagged and
+verdict downgraded. Live 11x11 k=8 files (r012+r345, 49 records at test time): 0 bad
+records, 0 anomalies, 0 witnesses, frontier consistent with the two running processes.
+
 ## Honest status of the 11x11 decision (NOT claimed)
 
 Probes (output/probe-11-8-span.txt): ~2.4k-3.9k dfs-nodes/s; the first (root=0, s1=1)
@@ -134,6 +167,7 @@ plausibly a few sessions of grind. Still NO s_11 value claim until all roots are
   python3 scripts/build_curves.py          # writes curves_5..11.json at the kit root
   node scripts/search.js 7 6 rep 0         # expect UNSAT (s_7=7)
   node scripts/search.js 11 8 span 300    # partial run; TIMEOUT lines mark incompleteness
+  node scripts/verify_progress.js 11 8 span 5 output/progress-11-8-span-r012.jsonl output/progress-11-8-span-r345.jsonl --sample 2
 
 Verdict line semantics: "DONE ... verdict=UNSAT(roots covered)" is a valid exhaustive-UNSAT
 statement ONLY if no PARTIAL-TIMEOUT line precedes it; PARTIAL-TIMEOUT runs make no claim.
