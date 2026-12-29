@@ -4,14 +4,14 @@
 Theorem claims verified here (fast lane, 2026-12-29):
   T1 (identity, wide grid): B_q((q-2,q-2,(q-1)^{w-2})) == Phi_q(2) exactly,
       for all q in 4..12, w in 3..40 (pure closed-form arithmetic).
-  T2 (d>=2 champion, 56-race exhaustive): for w=3..8, q=4..10 full profile
+  T2 (d>=2 champion, 42-race exhaustive): for w=3..8, q=4..10 full profile
       enumeration: max over classes with deficiency d>=2 equals Phi_q(2) and the
       argmax is UNIQUE and equals (q-2,q-2,(q-1)^{w-2}).
   T3 (d=1 ladder closed form): B_1(a) = 2C(N,t)+aC(N,t-1)-2(w-1)+a for all
-      a in 0..q-2, all 56 races (enumeration == closed form).
+      a in 0..q-2, all 42 races (enumeration == closed form).
   T4 (interleaving criterion): crit(a) = B_1(a)-Phi_q(2)
       = (a-q+4)C(N-1,t-1)+aC(N-1,t-2)+a-q; the set of classes ranked ABOVE the
-      d=2 champion is exactly {(a,(q-1)^{w-1}): crit(a)>0} (all 56 races);
+      d=2 champion is exactly {(a,(q-1)^{w-1}): crit(a)>0} (all 49 races, w=2..8);
       crit(a) != 0 on the wide grid (no ties).
   T5 (Phi strict decrease): Phi_q(2) > Phi_q(3) on q=4..12, w=3..40, so d>=3
       classes are strictly below the champion (given the K8050 bound).
@@ -119,7 +119,7 @@ for q in range(4, 13):
             bad.append((w, q))
 gate("G1_phi2_identity_wide", not bad, f"q=4..12,w=2..40, mismatches={bad[:5]}")
 
-# ---------- G2: 56-race exhaustive, d>=2 champion unique ----------
+# ---------- G2: 42-race exhaustive (w=3..8, q=4..10), d>=2 champion unique ----------
 P = pascal(200)
 race_summary = []
 for q in range(4, 11):
@@ -140,7 +140,7 @@ for q in range(4, 11):
         if not ok:
             gate("G2_d2_champion", False, f"w{w} q{q}: max={mx} arg={arg}")
 gate("G2_d2_champion", all(x[2] and x[3] == 1 and x[4] for x in race_summary),
-     "56 races: max over d>=2 == Phi2, unique argmax == (q-2,q-2,(q-1)^{w-2})")
+     f"{len(race_summary)} races (w=3..8, q=4..10): max over d>=2 == Phi2, unique argmax == (q-2,q-2,(q-1)^{w-2})")
 
 # ---------- G3: d=1 ladder closed form ----------
 bad = []
@@ -150,7 +150,7 @@ for q in range(4, 11):
             p = tuple(sorted([a] + [q-1]*(w-1)))
             if b_impl1(p, q) != B1_closed(a, w, q):
                 bad.append((w, q, a))
-gate("G3_ladder_closed_form", not bad, f"56 races x all a, mismatches={bad[:5]}")
+gate("G3_ladder_closed_form", not bad, f"42 races (w=3..8, q=4..10) x all a, mismatches={bad[:5]}")
 
 # ---------- G4: interleaving criterion ----------
 bad = []
@@ -180,7 +180,7 @@ for q in range(4, 11):
                 else:
                     ladder_ties.append((w, q, a))
         rank_table[f"w{w}_q{q}"] = rank
-gate("G4_criterion_exact", not bad, f"63 races (w=2..8): above-champion set == ladder crit>0, d>=2 argmax unique; bad={bad[:3]}")
+gate("G4_criterion_exact", not bad, f"49 races (w=2..8, q=4..10): above-champion set == ladder crit>0, d>=2 argmax unique; bad={bad[:3]}")
 # no crit ties for w>=3 on wide grid; w=2 ties documented (expected only q=4,a=1)
 bad = [(w, q, a) for q in range(4, 13) for w in range(3, 41) for a in range(0, q-1) if crit(a, w, q) == 0]
 w2_ties = [(w, q, a) for q in range(4, 13) for w in range(2, 3) for a in range(0, q-1) if crit(a, w, q) == 0]

@@ -4,7 +4,7 @@
 Theorem claims verified here (fast lane, 2026-12-29, extends K8050/K8051):
   H1 (per-d champion identity, wide grid): B_q((q-2)^d,(q-1)^{w-d}) == Phi_q(d)
       exactly, for all q in 4..12, w in 3..40, d in 1..w (all in Phi range at w>=3).
-  H2 (per-d tightness + uniqueness, 56-race exhaustive): for w=3..8, q=4..10,
+  H2 (per-d tightness + uniqueness, 42-race exhaustive): for w=3..8, q=4..10,
       full profile enumeration grouped by deficiency d: max over deficiency-exactly-d
       classes == Phi_q(d) and the argmax is UNIQUE == (q-2)^d,(q-1)^{w-d}.
       (d=1 recovers K8050's B*, d=2 recovers K8051 Theorem A.)
@@ -13,11 +13,11 @@ Theorem claims verified here (fast lane, 2026-12-29, extends K8050/K8051):
   H4 (d>=2 runner-up theorem): 2nd-best over all d>=2 classes is uniquely
       (q-3,q-2,(q-1)^{w-2}) with closed form
       B = Phi_q(3) + floor( (C(N-2,t-1)+(q-3)C(N-2,t-2)-5) / 2 )  > Phi_q(3),
-      verified: 56 races (enumeration) + wide grid (closed forms).
+      verified: 42 races (enumeration) + wide grid (closed forms).
   H5 (3rd-best d>=2 criterion): 3rd-best over d>=2 is (q-4,q-2,(q-1)^{w-2}) if
       B(q-4,q-2) > Phi_q(3), else the d=3 champion. REFUTES the conjecture
       "3rd = d=3 champion always" (counterexample w=3,q=10: B(6,8,9)=127990 >
-      Phi(3)=125848). Verified 56 races + wide grid.
+      Phi(3)=125848). Verified 42 races + wide grid.
   H6 (q=4 top-6): (2,3^{w-1}) > (1,3^{w-1}) > (2,2,3^{w-2}) > (0,3^{w-1}) >
       (1,2,3^{w-2}) > (2,2,2,3^{w-3}) for w=3..8 (finite enumeration);
       key inequalities on closed forms w=3..40:
@@ -98,7 +98,7 @@ for q in range(4, 11):
             arg = [p for p in ps if vals[p] == mx]
             if mx != Phi(w, q, d) or arg != [champ(w, q, d)]:
                 bad.append((w, q, d, mx, arg[:2]))
-gate("H2_perd_tightness_unique", not bad, f"56 races x all d: max==Phi(d), argmax unique==(q-2)^d; bad={bad[:3]}")
+gate("H2_perd_tightness_unique", not bad, f"42 races (w=3..8, q=4..10) x all d: max==Phi(d), argmax unique==(q-2)^d; bad={bad[:3]}")
 
 # H3
 bad = []
@@ -121,7 +121,7 @@ for q in range(4, 11):
         exp = tuple(sorted([q-3, q-2] + [q-1]*(w-2)))
         if second != exp:
             bad.append((w, q, second, exp))
-gate("H4_runnerup_enum", not bad, f"56 races: 2nd d>=2 == (q-3,q-2,(q-1)^{{w-2}}); bad={bad[:3]}")
+gate("H4_runnerup_enum", not bad, f"42 races: 2nd d>=2 == (q-3,q-2,(q-1)^{{w-2}}); bad={bad[:3]}")
 bad = []
 for q in range(4, 13):
     for w in range(3, 41):
@@ -146,7 +146,7 @@ for q in range(4, 11):
         if third != expected:
             bad.append((w, q, third, expected))
         thirds[f"w{w}_q{q}"] = "q-4,q-2" if third == cand_a else "d3champ"
-gate("H5_third_criterion", not bad, f"56 races: 3rd == (q-4,q-2) iff B(q-4,q-2)>Phi(3) else d3champ; bad={bad[:3]}")
+gate("H5_third_criterion", not bad, f"42 races: 3rd == (q-4,q-2) iff B(q-4,q-2)>Phi(3) else d3champ; bad={bad[:3]}")
 results["third_place"] = thirds
 
 # H6

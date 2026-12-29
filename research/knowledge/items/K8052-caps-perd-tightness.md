@@ -21,7 +21,7 @@ artifacts:
   note: 手証明 (h=w−d強制・4成分独立性・d=2増分Δ≥2の単調性・2番手閉形式)
 - path: research/experiments/caps-perd-tightness-20261229/scripts/verify_perd_tightness.py
   role: verifier
-  note: H1-H7 fail-closed機械検証 (56レース全列挙・広グリッド q=4..12,w=3..40)
+  note: H1-H7 fail-closed機械検証 (42レース全列挙・広グリッド q=4..12,w=3..40)
 - path: research/experiments/caps-perd-tightness-20261229/output/perd_tightness_verification.json
   role: data
   note: 全ゲート詳細・3番手判定表
@@ -29,7 +29,7 @@ artifacts:
   role: manifest
   note: 内容ハッシュ
 scope: "行プロファイル軸 (行内位置不使用)。全q≥4・w≥3・1≤d≤wの全称定理。q=3・w=2 (定理C) は主張しない。"
-evidence: "手証明 (README完全記述、K8050の行外上界に依存) + 機械検証: H1 d-チャンピオン恒等式 q=4..12×w=3..40×d=1..w、H2 56レース全列挙で全dのmax==Φ(d)・argmax一意、H3 d=2座標厳密単調性、H4 2番手==(q−3,q−2) 列挙+閉形式二重一致、H5 3番手判定 (反例 w=3,q=10 で『常にd=3チャンピオン』予想を否定)、H6 q=4トップ6、H7 floor非整数例。"
+evidence: "手証明 (README完全記述、K8050の行外上界に依存) + 機械検証: H1 d-チャンピオン恒等式 q=4..12×w=3..40×d=1..w、H2 42レース (w=3..8,q=4..10) 全列挙で全dのmax==Φ(d)・argmax一意、H3 d=2座標厳密単調性、H4 2番手==(q−3,q−2) 列挙+閉形式二重一致、H5 3番手判定 (反例 w=3,q=10 で『常にd=3チャンピオン』予想を否定)、H6 q=4トップ6、H7 floor非整数例。"
 ---
 
 q ≥ 4 (t = q−1)、w ≥ 3、1 ≤ d ≤ w (w≥3 なら全dが有効範囲 d ≤ (q−1)(w−2) 内) に対し、欠損ちょうど d の全クラスの中での B の最大値は
