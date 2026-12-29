@@ -771,3 +771,18 @@
   all beyond the published pp1-pp2 partial). Recovery: re-bridge
   -> k18cal RECOVERY bracket -> audit -> runner r22 (920694 +
   593066 cold, resume-skip from the published gate partial).
+
+
+### 38th-wave recovery complete (1707z long-term lane, 2026-12-29, 18:40Z)
+
+- Re-bridge 209/209 functional files blob-exact (mismatch=0);
+  k18cal RECOVERY-1707Z2 bracket PASS (gate 2,794,769 node-exact
+  both passes; third 3,206,199/1,825,665/66,792 clean; engine
+  pins 4/4) (k18cal-recovery-1707z2.log); fixed audit 48/48 PASS
+  0 FAIL (audit-recovery-1707z2.log); REMAINING 14 keys. Runner
+  r22 relaunched 18:36:31Z, single instance, maxpar 2, budget
+  100000: 920694 (resume-skip from the published gate pp1-pp2
+  partial) + 593066 cold (runner-r22-recovery.log). 48/62,
+  48 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

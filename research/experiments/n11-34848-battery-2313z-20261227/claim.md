@@ -771,3 +771,21 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   pp1-pp2 partial). 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+
+## 38th-wave recovery complete (1707z long-term lane, 2026-12-29, 18:40Z)
+
+- Re-bridge after the 38th wave: 209/209 functional files
+  blob-exact (mismatch=0). k18cal RECOVERY-1707Z2 bracket PASS on
+  the re-bridged state (gate 2,794,769 node-exact on both passes;
+  third 3,206,199/1,825,665/66,792 clean; engine pins 4/4)
+  (k18cal-recovery-1707z2.log). Fixed audit 48/48 PASS 0 FAIL
+  (audit-recovery-1707z2.log); REMAINING 14 keys: 920694 593066
+  894356 865586 809370 730917 623813 501987 131198 440178 354781
+  36389 257222 150622. Runner r22 relaunched 18:36:31Z (single
+  instance, maxpar 2, budget 100000): 920694 resume-skip from the
+  published gate pp1-pp2 partial + 593066 cold
+  (runner-r22-recovery.log). 48/62, 48 LOSS(2), WIN 0. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
