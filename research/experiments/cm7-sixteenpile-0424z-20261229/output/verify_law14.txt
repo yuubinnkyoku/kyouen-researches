@@ -1,0 +1,10 @@
+FAM value check: 57 rows, BAD=0, fam rows total (n<=29)=57
+CROW value check: 254 rows (w<=64), BAD=0
+SATB value check: 4 rows [(3, 5), (7, 13), (11, 21), (15, 29)], BAD=0
+STEP0 absorption (k=0 special rows -> FAM): BAD=0, non-FAM k=0 rows: [(17, 33)]
+NEG-FAM below-bound COINCIDENCE (B value = family value, generic (B) is correct): 5 9 12
+NEG-FAM below-bound COINCIDENCE (B value = family value, generic (B) is correct): 9 17 8
+NEG-FAM below-bound COINCIDENCE (B value = family value, generic (B) is correct): 13 25 4
+NEG-FAM: 122 candidate rows checked, FAIL=0
+NEG-CROW: 124 non-constant rows below 2n in residue, FAIL=0
+exception-table regeneration (n<=22): 93 rows (law prediction: 57 FAM + 32 CROW + 4 SATB = 93)
