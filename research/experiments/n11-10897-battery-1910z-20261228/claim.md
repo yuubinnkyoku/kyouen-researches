@@ -245,3 +245,19 @@ battery).
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 recovery (1050z long-term lane, 2026-12-29 ~11:47Z)
+- The ~11:44Z 32nd wave wiped this lane's sandbox (r9 killed).
+  Main is safe through ck13 (7bf98e0a): 27/63 = 26 LOSS(2) + 1
+  WIN(1) candidate 383911, stop-first-win.txt published.
+- Wave-lost: 383889 (complete, unpublished) + 383893 (mid 30M
+  battery), both resume-safe cold. Recovery re-runs exactly these
+  two pre-marker in-flight keys (already-launched semantics; no
+  new queue launches - STOP_AT_WIN terminal per the 29762
+  precedent). Battery terminal after their publish, pending
+  chain-owner adjudication.
+- 10897 measurement ownership: 1050z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
