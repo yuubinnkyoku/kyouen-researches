@@ -544,3 +544,19 @@
   all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right; check.py/build.py not run (PC unreachable,
   scheduled task).
+
+- 00:52Z ck33 (r10, 2254z lane): keys 59/62 - +131011 LOSS(2) @15M
+  standard clean (gate pp1-pp4 node-exact 7,813,167 4/4 result=2, third
+  A/B pair-identical 9,292,790 clean result=2; legal 113=113 PASS.
+  Cold first measurement.) +415993 LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 10,378,648 4/4 result=2, third A/B pair-identical
+  12,455,324 clean result=2; legal 109=109 PASS. Cold first
+  measurement.) +325765 LOSS(2) @15M standard clean (gate pp1-pp4
+  node-exact 5,704,852 4/4 result=2, third A/B pair-identical
+  6,672,074 clean result=2; legal 106=106 PASS. Cold first
+  measurement.) 59 LOSS(2), WIN 0. Fixed audit 59/59 PASS 0 FAIL
+  (audit-ck33-2254z.log). 1980 + 225852 in flight, 117154 queued
+  (runner r10, maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right; check.py/build.py not run (PC unreachable,
+  scheduled task).
