@@ -474,3 +474,10 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 07:53Z ck48 (0658z lane, r15): +960735 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 6,909,681 4/4 result=2, third A/B
+  pair-identical 8,286,710 clean, legal 105=105; cold first
+  measurement) -> 37/62, 37 LOSS(2), WIN 0; fixed audit 37/37 PASS 0
+  FAIL (audit-ck48-0658z.log). 956747 + 907968 in flight (r15 maxpar
+  2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
