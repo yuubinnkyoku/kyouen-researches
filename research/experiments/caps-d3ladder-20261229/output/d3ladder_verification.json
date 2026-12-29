@@ -1,0 +1,648 @@
+{
+ "kit": "caps-d3ladder-20261229",
+ "all_pass": true,
+ "failed_gates": [],
+ "gates": {
+  "G1 MON exact increment identity (dS = 1 + C(k-r1,t-1) + sum_others[...]) and dS >= 1": {
+   "pass": true,
+   "detail": "23952 pts, 0 bad, min dS = 1"
+  },
+  "G2 DGEN identity S_d(3,1^{d-1}) - S_d(2,2,1^{d-2}) = (t-3)C(N-d-1,t-3), d=2..7": {
+   "pass": true,
+   "detail": "882 pts, 0 bad"
+  },
+  "G3 RU-d (max non-champ = B(2,1^{d-1})) / SUB-d (max excl. champ+top = B(3,1^{d-1})) enumeration d=3,4,5": {
+   "pass": true,
+   "detail": "35 races, 0 bad"
+  },
+  "D1 S3(a) closed form vs engine (full range) + champion S3(t-1) = 3*Phi(3)": {
+   "pass": true,
+   "detail": "13284 rung pts + champions, 0 bad"
+  },
+  "D2 dS3(a) identity >= 19 (min at corner (t,w,a)=(3,3,0))": {
+   "pass": true,
+   "detail": "12636 pts, 0 bad, min dS3 = 19"
+  },
+  "D3 D4(0) = 3*Phi(4)-S3(0) closed form vs engine grid; corners (3,3)->20, (3,4)->68": {
+   "pass": true,
+   "detail": "648 pts, 0 bad, D4(0)|(3,3)=20, D4(0)|(3,4)=68"
+  },
+  "D4 R31: D4(t-2) = 7 - C(N-3,t-1) - (t-2)C(N-3,t-2); w>=4: <= -14, w=3&t=3: = 1, w=3&t>=4: <= -23": {
+   "pass": true,
+   "detail": "1232 pts, 0 bad"
+  },
+  "D5 S4(a) closed form vs engine (full range) + champion S4(t-1) = 4*Phi(4)": {
+   "pass": true,
+   "detail": "4400 rung pts + champions, 0 bad"
+  },
+  "D6 4*Phi(4) - S4(t-2) = 7C(N-4,t-1) + (3t-2)C(N-4,t-2) + 1 >= 106 (min at (4,4))": {
+   "pass": true,
+   "detail": "738 pts, 0 bad, min = 106"
+  },
+  "D7 Phi(4)-Phi(5) = 2C(N-4,t-1) + (t-1)C(N-4,t-2) - 2 >= 28 (min at (4,4))": {
+   "pass": true,
+   "detail": "738 pts, 0 bad, min = 28"
+  },
+  "D8 Phi(3)-Phi(4) = 2C(N-3,t-1) + (t-1)C(N-3,t-2) - 2 >= 10 (min at (4,3))": {
+   "pass": true,
+   "detail": "779 pts, 0 bad, min = 10"
+  },
+  "D9 Phi(d)-Phi(d+1) = 2C(N-d,t-1)+(t-1)C(N-d,t-2)-2 >= 0 with C(N-d,t-1) >= 1 (Phi non-increasing in d)": {
+   "pass": true,
+   "detail": "1170 pts, 0 bad"
+  },
+  "D10 D4(t-3) = 4C(N-4,t-1)+(t+1)C(N-4,t-2)-(t-3)C(N-4,t-3)+8 >= 12 -> B(3,1,1) <= Phi(4)-4 (rung (3,1,1) never exceeds Phi(4))": {
+   "pass": true,
+   "detail": "1232 pts, 0 bad, min D4(t-3) = 20 at (4, 3)"
+  },
+  "D11 S3(t-3)-3*Phi(5) = 2C(N-4,t-1)+(2t-4)C(N-4,t-2)+(t-3)C(N-4,t-3)-14 >= 16 -> B(3,1,1) >= Phi(5)+5": {
+   "pass": true,
+   "detail": "738 pts, 0 bad, min = 16"
+  },
+  "D12 4*S3(t-3)-3*S4(t-2) = 5C(N-4,t-1)+(5t-10)C(N-4,t-2)+4(t-3)C(N-4,t-3)-29 >= 46 -> B(3,1,1) > B(2,1,1,1)": {
+   "pass": true,
+   "detail": "738 pts, 0 bad, min = 46 at (4, 4)"
+  },
+  "D13 no-tie vs Phi(4) finite scan (labeled finite): D4(a) not in {0,-1,-2}": {
+   "pass": true,
+   "detail": "36344 rung pts, ties=0, min positive D4=1 at (4, 3, 1), max negative D4=-14"
+  },
+  "D13_gap_structure_data": {
+   "min_positive_D4": 1,
+   "at": [
+    4,
+    3,
+    1
+   ],
+   "max_negative_D4": -14,
+   "note": "d=2 NT window-skip (base>=18, step>=23, landing<=-5) has NO d=3 analogue: landings occur adjacent to the window (D4=1), yet {0,-1,-2} is never hit on this grid (finite, labeled)."
+  },
+  "D14 TIER4 assembly finite check: max{B : d>=3, B < Phi(4)} = B(2,1,1) at (4,3), else B(3,1,1)": {
+   "pass": true,
+   "detail": "66 races, 0 bad"
+  },
+  "D14_tier_map_d3plus": {
+   "q4_w3": {
+    "tier": 11,
+    "argmax": "[2, 1, 1]",
+    "Phi4": 12
+   },
+   "q4_w4": {
+    "tier": 49,
+    "argmax": "[2, 2, 1]",
+    "Phi4": 72
+   },
+   "q4_w5": {
+    "tier": 189,
+    "argmax": "[2, 2, 1]",
+    "Phi4": 240
+   },
+   "q4_w6": {
+    "tier": 479,
+    "argmax": "[2, 2, 1]",
+    "Phi4": 570
+   },
+   "q4_w7": {
+    "tier": 973,
+    "argmax": "[2, 2, 1]",
+    "Phi4": 1116
+   },
+   "q4_w8": {
+    "tier": 1725,
+    "argmax": "[2, 2, 1]",
+    "Phi4": 1932
+   },
+   "q5_w3": {
+    "tier": 28,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 45
+   },
+   "q5_w4": {
+    "tier": 385,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 507
+   },
+   "q5_w5": {
+    "tier": 1887,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 2289
+   },
+   "q5_w6": {
+    "tier": 5855,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 6799
+   },
+   "q5_w7": {
+    "tier": 14124,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 15957
+   },
+   "q5_w8": {
+    "tier": 29041,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 32195
+   },
+   "q6_w3": {
+    "tier": 135,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 188
+   },
+   "q6_w4": {
+    "tier": 2832,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 3568
+   },
+   "q6_w5": {
+    "tier": 18428,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 21898
+   },
+   "q6_w6": {
+    "tier": 71425,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 81928
+   },
+   "q6_w7": {
+    "tier": 206738,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 231658
+   },
+   "q6_w8": {
+    "tier": 495952,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 546588
+   },
+   "q7_w3": {
+    "tier": 620,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 805
+   },
+   "q7_w4": {
+    "tier": 20386,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 25030
+   },
+   "q7_w5": {
+    "tier": 179436,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 210276
+   },
+   "q7_w6": {
+    "tier": 875678,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 995671
+   },
+   "q7_w7": {
+    "tier": 3054364,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 3401815
+   },
+   "q7_w8": {
+    "tier": 8570970,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 9404028
+   },
+   "q8_w3": {
+    "tier": 2765,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 3440
+   },
+   "q8_w4": {
+    "tier": 145206,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 175038
+   },
+   "q8_w5": {
+    "tier": 1745364,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 2024004
+   },
+   "q8_w6": {
+    "tier": 10776012,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 12168866
+   },
+   "q8_w7": {
+    "tier": 45416609,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 50337612
+   },
+   "q8_w8": {
+    "tier": 149330825,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 163250272
+   },
+   "q9_w3": {
+    "tier": 12084,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 14595
+   },
+   "q9_w4": {
+    "tier": 1027144,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 1220947
+   },
+   "q9_w5": {
+    "tier": 16964612,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 19509755
+   },
+   "q9_w6": {
+    "tier": 132939048,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 149284347
+   },
+   "q9_w7": {
+    "tier": 678302495,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 748763731
+   },
+   "q9_w8": {
+    "tier": 2616523603,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 2851646979
+   },
+   "q10_w3": {
+    "tier": 52059,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 61500
+   },
+   "q10_w4": {
+    "tier": 7229733,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 8498784
+   },
+   "q10_w5": {
+    "tier": 164775915,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 188207454
+   },
+   "q10_w6": {
+    "tier": 1642680417,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 1836025104
+   },
+   "q10_w7": {
+    "tier": 10161724299,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 11178729102
+   },
+   "q10_w8": {
+    "tier": 46031573673,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 50035252080
+   },
+   "q11_w3": {
+    "tier": 221944,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 257697
+   },
+   "q11_w4": {
+    "tier": 50694459,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 59054004
+   },
+   "q11_w5": {
+    "tier": 1599291823,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 1816292859
+   },
+   "q11_w6": {
+    "tier": 20319157967,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 22619975812
+   },
+   "q11_w7": {
+    "tier": 152565573160,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 167334202038
+   },
+   "q11_w8": {
+    "tier": 812213929001,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 880808693337
+   },
+   "q12_w3": {
+    "tier": 938817,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 1074956
+   },
+   "q12_w4": {
+    "tier": 354383777,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 409704760
+   },
+   "q12_w5": {
+    "tier": 15511027624,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 17529918024
+   },
+   "q12_w6": {
+    "tier": 251499536123,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 279007699886
+   },
+   "q12_w7": {
+    "tier": 2294147083056,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 2509635763660
+   },
+   "q12_w8": {
+    "tier": 14362798534146,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 15543714200380
+   },
+   "q13_w3": {
+    "tier": 3947070,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 4467749
+   },
+   "q13_w4": {
+    "tier": 2471099288,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 2838538571
+   },
+   "q13_w5": {
+    "tier": 150325491816,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 169176598509
+   },
+   "q13_w6": {
+    "tier": 3114067374604,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 3444172979527
+   },
+   "q13_w7": {
+    "tier": 34535917636690,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 37692081807333
+   },
+   "q13_w8": {
+    "tier": 254405166951000,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 274814501289123
+   },
+   "q14_w3": {
+    "tier": 16514355,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 18513082
+   },
+   "q14_w4": {
+    "tier": 17193986329,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 19641711612
+   },
+   "q14_w5": {
+    "tier": 1455825124212,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 1632358385570
+   },
+   "q14_w6": {
+    "tier": 38565139190409,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 42538399963400
+   },
+   "q14_w7": {
+    "tier": 520317543546593,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 566687447253606
+   },
+   "q14_w8": {
+    "tier": 4511889734320345,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 4865733937875892
+   }
+  },
+  "D15 full d>=2 below-Phi(4) tier map (finite observation, no universal claim)": {
+   "pass": true,
+   "detail": "45 races recorded; winners alternate between d=2 classes and (3,1,1)"
+  },
+  "D15_full_tier_map_d2plus": {
+   "q4_w3": {
+    "tier": 11,
+    "argmax": "[2, 1, 1]",
+    "Phi4": 12
+   },
+   "q4_w4": {
+    "tier": 59,
+    "argmax": "[3, 2]",
+    "Phi4": 72
+   },
+   "q4_w5": {
+    "tier": 216,
+    "argmax": "[3, 2]",
+    "Phi4": 240
+   },
+   "q4_w6": {
+    "tier": 531,
+    "argmax": "[3, 2]",
+    "Phi4": 570
+   },
+   "q4_w7": {
+    "tier": 1058,
+    "argmax": "[3, 2]",
+    "Phi4": 1116
+   },
+   "q5_w3": {
+    "tier": 41,
+    "argmax": "[4, 1]",
+    "Phi4": 45
+   },
+   "q5_w4": {
+    "tier": 481,
+    "argmax": "[4, 1]",
+    "Phi4": 507
+   },
+   "q5_w5": {
+    "tier": 2185,
+    "argmax": "[4, 1]",
+    "Phi4": 2289
+   },
+   "q5_w6": {
+    "tier": 6529,
+    "argmax": "[4, 1]",
+    "Phi4": 6799
+   },
+   "q5_w7": {
+    "tier": 15401,
+    "argmax": "[4, 1]",
+    "Phi4": 15957
+   },
+   "q6_w3": {
+    "tier": 137,
+    "argmax": "[5, 1]",
+    "Phi4": 188
+   },
+   "q6_w4": {
+    "tier": 3535,
+    "argmax": "[3, 2]",
+    "Phi4": 3568
+   },
+   "q6_w5": {
+    "tier": 21570,
+    "argmax": "[4, 1]",
+    "Phi4": 21898
+   },
+   "q6_w6": {
+    "tier": 80130,
+    "argmax": "[4, 1]",
+    "Phi4": 81928
+   },
+   "q6_w7": {
+    "tier": 226303,
+    "argmax": "[4, 1]",
+    "Phi4": 231658
+   },
+   "q7_w3": {
+    "tier": 753,
+    "argmax": "[5, 1]",
+    "Phi4": 805
+   },
+   "q7_w4": {
+    "tier": 20402,
+    "argmax": "[5, 1]",
+    "Phi4": 25030
+   },
+   "q7_w5": {
+    "tier": 209073,
+    "argmax": "[3, 2]",
+    "Phi4": 210276
+   },
+   "q7_w6": {
+    "tier": 988450,
+    "argmax": "[4, 1]",
+    "Phi4": 995671
+   },
+   "q7_w7": {
+    "tier": 3357417,
+    "argmax": "[4, 1]",
+    "Phi4": 3401815
+   },
+   "q8_w3": {
+    "tier": 2825,
+    "argmax": "[4, 2]",
+    "Phi4": 3440
+   },
+   "q8_w4": {
+    "tier": 151744,
+    "argmax": "[5, 1]",
+    "Phi4": 175038
+   },
+   "q8_w5": {
+    "tier": 1745364,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 2024004
+   },
+   "q8_w6": {
+    "tier": 12118516,
+    "argmax": "[3, 2]",
+    "Phi4": 12168866
+   },
+   "q8_w7": {
+    "tier": 50128815,
+    "argmax": "[4, 1]",
+    "Phi4": 50337612
+   },
+   "q9_w3": {
+    "tier": 13337,
+    "argmax": "[6, 1]",
+    "Phi4": 14595
+   },
+   "q9_w4": {
+    "tier": 1109990,
+    "argmax": "[5, 1]",
+    "Phi4": 1220947
+   },
+   "q9_w5": {
+    "tier": 17161266,
+    "argmax": "[5, 1]",
+    "Phi4": 19509755
+   },
+   "q9_w6": {
+    "tier": 132939048,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 149284347
+   },
+   "q9_w7": {
+    "tier": 746436565,
+    "argmax": "[3, 2]",
+    "Phi4": 748763731
+   },
+   "q10_w3": {
+    "tier": 56131,
+    "argmax": "[4, 2]",
+    "Phi4": 61500
+   },
+   "q10_w4": {
+    "tier": 8025602,
+    "argmax": "[5, 1]",
+    "Phi4": 8498784
+   },
+   "q10_w5": {
+    "tier": 169394075,
+    "argmax": "[5, 1]",
+    "Phi4": 188207454
+   },
+   "q10_w6": {
+    "tier": 1644453380,
+    "argmax": "[5, 1]",
+    "Phi4": 1836025104
+   },
+   "q10_w7": {
+    "tier": 10161724299,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 11178729102
+   },
+   "q11_w3": {
+    "tier": 243391,
+    "argmax": "[4, 2]",
+    "Phi4": 257697
+   },
+   "q11_w4": {
+    "tier": 57529673,
+    "argmax": "[5, 1]",
+    "Phi4": 59054004
+   },
+   "q11_w5": {
+    "tier": 1666846193,
+    "argmax": "[5, 1]",
+    "Phi4": 1816292859
+   },
+   "q11_w6": {
+    "tier": 20531883013,
+    "argmax": "[5, 1]",
+    "Phi4": 22619975812
+   },
+   "q11_w7": {
+    "tier": 152565573160,
+    "argmax": "[3, 1, 1]",
+    "Phi4": 167334202038
+   },
+   "q12_w3": {
+    "tier": 1074533,
+    "argmax": "[7, 1]",
+    "Phi4": 1074956
+   },
+   "q12_w4": {
+    "tier": 409650934,
+    "argmax": "[5, 1]",
+    "Phi4": 409704760
+   },
+   "q12_w5": {
+    "tier": 16358791724,
+    "argmax": "[5, 1]",
+    "Phi4": 17529918024
+   },
+   "q12_w6": {
+    "tier": 256230121840,
+    "argmax": "[5, 1]",
+    "Phi4": 279007699886
+   },
+   "q12_w7": {
+    "tier": 2301090398618,
+    "argmax": "[5, 1]",
+    "Phi4": 2509635763660
+   }
+  }
+ }
+}
