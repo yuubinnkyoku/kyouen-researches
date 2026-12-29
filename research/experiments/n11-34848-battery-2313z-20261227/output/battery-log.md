@@ -320,3 +320,22 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 01:32Z recovery2 (0016z lane, 24th env-reset wave ~01:12Z): the wave
+  wiped the sandbox with runner r11 mid-flight on 961990 + 962095
+  (gates in flight, no raws on main - resume-safe cold). Published
+  state through ck39 98702c4a (25/62) safe. Minimal-functional
+  re-bridge first (runner set: scripts 4 + keys + 25 done markers),
+  runner r12 relaunched 01:18:20Z (maxpar 2, 961990 + 962095 cold);
+  then the full audit set re-fetched (25 done keys gate/third + docs
+  + raw-k18cal pair). k18cal RECOVERY2 bracket PASS 01:31:08Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2, third
+  3,206,199/1,825,665/66,792 clean; k18cal-recovery2-0016z.log);
+  fixed audit 25/25 PASS 0 FAIL (audit-recovery2-0016z.log).
+  Published tally stays 25/62, 25 LOSS(2), WIN 0. If this session
+  dies before the next publish, 34848 measurement ownership returns
+  to RELEASED - the next lane may take over immediately (no 120-min
+  bar, 1750z precedent 257acfa0): re-bridge, k18cal RECOVERY
+  bracket, fixed audit 25/25 expected, runner relaunch (maxpar
+  guidance: 2 node procs if this is the host's only battery). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
