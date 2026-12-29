@@ -3,3 +3,33 @@ ONE_START 307967 11:26:03Z
 (Use `node --trace-warnings ...` to show where the warning was created)
 LEGAL 307967 derived=115 expected=115 11:26:04Z
 # forbidden quadruples: 95670
+(node:8982) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 307967 pp1 done 11:30:42Z
+# forbidden quadruples: 95670
+(node:9432) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 307967 pp2 done 11:36:01Z
+# forbidden quadruples: 95670
+(node:9580) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 307967 pp3 done 11:40:40Z
+# forbidden quadruples: 95670
+(node:9627) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 307967 pp4 done 11:44:05Z
+(node:9695) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 307967 A done 11:45:47Z
+(node:9734) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 307967 B done 11:47:29Z
+THIRD_INDET_AT_CAP 307967 escalating A30/B30 @30M 11:47:29Z
+(node:9749) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 307967 A30 done 11:49:17Z
+(node:9788) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 307967 B30 done 11:51:06Z
+KEY_DONE 307967 capres=15000000 res15=2 11:51:06Z
+ONE_END 307967 11:51:06Z
