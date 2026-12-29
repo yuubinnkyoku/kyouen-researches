@@ -1,20 +1,27 @@
-ONE_START 409239 14:42:03Z
-LEGAL 409239 derived=114 expected=114 14:42:03Z
+ONE_START 409239 18:24:47Z
+LEGAL 409239 derived=114 expected=114 18:24:47Z
+BATTERY30M 409239 start 18:24:47Z
 # forbidden quadruples: 95670
-(node:10581) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:6093) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 409239 pp1 done 14:48:41Z
+GATE 409239 b1 done 18:31:15Z
 # forbidden quadruples: 95670
-(node:11669) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:8630) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 409239 pp2 done 14:53:22Z
+GATE 409239 b2 done 18:37:42Z
 # forbidden quadruples: 95670
-(node:11703) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:12128) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 409239 pp3 done 14:57:42Z
+GATE 409239 b3 done 18:43:54Z
 # forbidden quadruples: 95670
-(node:11748) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:15404) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 409239 pp4 done 15:02:01Z
-BATTERY30M 409239 start 15:02:01Z
-# forbidden quadruples: 95670
+GATE 409239 b4 done 18:51:01Z
+(node:17853) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 409239 A done 18:55:58Z
+(node:18106) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 409239 B done 19:00:52Z
+KEY_DONE 409239 capres=30000000 res15=0 19:00:52Z
+ONE_END 409239 19:00:52Z
