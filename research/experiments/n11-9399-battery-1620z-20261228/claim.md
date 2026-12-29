@@ -491,3 +491,39 @@ owner's exclusive right.
   this battery triggers yield. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover9 stake (2245z long-term lane, 2026-12-29, 22:56Z)
+
+- RELEASED-on-death orphan takeover: the 1943z owner's last publish
+  is ck13 8ec2d510 21:33:19Z (15/63); no publish for 75+ min vs the
+  lane's own ~10-30-min ck cadence; no recovery note through the
+  40th env-reset waves (~21:55-22:00Z and ~22:26-22:29Z) that
+  struck the co-running lanes, all of which published wave notes
+  within minutes (2100z 729a4f30 22:01:19Z, 2130z 469f65d9
+  22:29:49Z). Pre-push re-check at main head ffa6c48c 22:50:51Z:
+  no 9399 commit since ck13; no foreign claim. Death-declaration
+  precedents: takeover18 82-min (2100z), takeover15 110-min
+  (2130z).
+- Published state: 15/63 done, 15 LOSS(2), WIN 0 (fixed audit
+  15/15 PASS at ck13). Lost in-flight (unpublished, resume-safe
+  cold): 300585 (r13 launch, no done marker) + the 323428 ladder
+  (third attempt, died mid-pp1 like the 1418z/1625z attempts; no
+  published gate/third rows for 323428).
+- Plan: functional bridge (root docs 6 + input 3 + scripts 11 +
+  per-key raws 15x4 + raw-k18cal pair + 323428 ladder/slice logs;
+  history logs not re-fetched, partial bridge per the takeover2-15
+  precedent) -> git-blob-sha1 verification -> engine sha256 pins
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-9399 5800cd56) -> k18cal TAKEOVER9 bracket ->
+  fixed audit 15/15 -> runner r14 (parallel_slice_9399_r7.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, done-marker skip, setsid
+  detached) on 300585 + the next published-priority keys; the
+  323428 supp60 ladder stays deferred to a dedicated session per
+  the 0205z next-lane plan (three consecutive mid-pp1 wave
+  losses recorded; per-pass partial publishing is the
+  wave-resilient way forward).
+- 9399 measurement ownership: 2245z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
