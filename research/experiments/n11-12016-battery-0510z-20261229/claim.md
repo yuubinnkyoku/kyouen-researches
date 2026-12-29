@@ -170,3 +170,31 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 (1719z long-term lane, 2026-12-29 ~17:56Z) - STAKE
+
+- RELEASED-on-death orphan takeover: the 1458z owner has been
+  silent since the 35th-wave recovery note dcd1bd09 15:53:56Z
+  (32/63 published), past the 120-min bar at 17:53:56Z, with no
+  recovery note after the 36th/37th waves (the promised
+  re-bridge + r7 relaunch never published); pre-push re-check
+  of main shows no foreign claim on this battery.
+- Inherited published state: 32/63 done, 32 LOSS(2), WIN 0
+  (ck19 audit lineage).
+- In-flight at owner death (unpublished, resume-safe cold,
+  deterministic engine re-derives): 411924 (KEY_DONE observed
+  locally 15:48:33Z, gate pp1-pp4 node-exact 3,629,092 4/4,
+  third pair-identical 4,198,999, legal 109 - raws lost, cold
+  re-measure doubles as a determinism witness), 410997 (gate
+  complete + third A at death), 407175 (gate partials).
+- Plan: functional bridge (scripts 8 + input 2 + root docs +
+  done-32 per-key raws + raw-k18cal pair) -> k18cal TAKEOVER4
+  bracket -> fixed audit 32/32 -> runner relaunch (maxpar 1
+  while the 11868 lane's 3 node processes run, STOP_AT_WIN,
+  budget 100000s, setsid, single-instance /proc check);
+  publish-as-you-go.
+- 12016 measurement ownership: 1719z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
