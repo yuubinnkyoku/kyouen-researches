@@ -1,0 +1,43 @@
+probe_bge2: t x b x m row profiles, jcap=22, zmax=50
+
+=== t=5 (1 mod 4) ===
+ b=1: m1:jm=22* m2:jm=22* m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=-*
+ b=2: m2:jm=22* m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=-*
+ b=3: m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=-*
+ b=4: m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=-*
+ b=5: m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=-*
+ b=6: m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=-*
+
+=== t=7 (3 mod 4) ===
+ b=1: m1:jm=2 m2:jm=3 m3:jm=4 m4:jm=5 m5:jm=4 m6:jm=5 m7:jm=6 m8:jm=6 m9:jm=6 m10:jm=-*
+ b=2: m2:jm=4 m3:jm=5 m4:jm=4 m5:jm=5 m6:jm=6 m7:jm=6 m8:jm=7 m9:jm=6 m10:jm=6 m11:jm=-*
+ b=3: m3:jm=4 m4:jm=5 m5:jm=6 m6:jm=6 m7:jm=7 m8:jm=7 m9:jm=7 m10:jm=6 m11:jm=6 m12:jm=-*
+ b=4: m4:jm=6 m5:jm=6 m6:jm=7 m7:jm=7 m8:jm=8 m9:jm=7 m10:jm=7 m11:jm=6 m12:jm=6 m13:jm=-*
+ b=5: m5:jm=7 m6:jm=7 m7:jm=8 m8:jm=8 m9:jm=8 m10:jm=7 m11:jm=7 m12:jm=6 m13:jm=6 m14:jm=-*
+ b=6: m6:jm=8 m7:jm=8 m8:jm=9 m9:jm=8 m10:jm=8 m11:jm=7 m12:jm=7 m13:jm=6 m14:jm=6 m15:jm=-*
+
+=== t=9 (1 mod 4) ===
+ b=1: m1:jm=22* m2:jm=22* m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=-*
+ b=2: m2:jm=22* m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=-*
+ b=3: m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=-*
+ b=4: m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=-*
+ b=5: m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=-*
+ b=6: m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=22* m17:jm=-*
+
+=== t=11 (3 mod 4) ===
+ b=1: m1:jm=4 m2:jm=5 m3:jm=6 m4:jm=7 m5:jm=6 m6:jm=7 m7:jm=8 m8:jm=9 m9:jm=8 m10:jm=9 m11:jm=10 m12:jm=10 m13:jm=10 m14:jm=-*
+ b=2: m2:jm=6 m3:jm=7 m4:jm=6 m5:jm=7 m6:jm=8 m7:jm=9 m8:jm=8 m9:jm=9 m10:jm=10 m11:jm=10 m12:jm=11 m13:jm=10 m14:jm=10 m15:jm=-*
+ b=3: m3:jm=6 m4:jm=7 m5:jm=8 m6:jm=9 m7:jm=8 m8:jm=9 m9:jm=10 m10:jm=10 m11:jm=11 m12:jm=11 m13:jm=11 m14:jm=10 m15:jm=10 m16:jm=-*
+ b=4: m4:jm=8 m5:jm=9 m6:jm=8 m7:jm=9 m8:jm=10 m9:jm=10 m10:jm=11 m11:jm=11 m12:jm=12 m13:jm=11 m14:jm=11 m15:jm=10 m16:jm=10 m17:jm=-*
+ b=5: m5:jm=8 m6:jm=9 m7:jm=10 m8:jm=10 m9:jm=11 m10:jm=11 m11:jm=12 m12:jm=12 m13:jm=12 m14:jm=11 m15:jm=11 m16:jm=10 m17:jm=10 m18:jm=-*
+ b=6: m6:jm=10 m7:jm=10 m8:jm=11 m9:jm=11 m10:jm=12 m11:jm=12 m12:jm=13 m13:jm=12 m14:jm=12 m15:jm=11 m16:jm=11 m17:jm=10 m18:jm=10 m19:jm=-*
+
+=== t=13 (1 mod 4) ===
+ b=1: m1:jm=22* m2:jm=22* m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=-*
+ b=2: m2:jm=22* m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=22* m17:jm=-*
+ b=3: m3:jm=22* m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=22* m17:jm=22* m18:jm=-*
+ b=4: m4:jm=22* m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=22* m17:jm=22* m18:jm=22* m19:jm=-*
+ b=5: m5:jm=22* m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=22* m17:jm=22* m18:jm=22* m19:jm=22* m20:jm=-*
+ b=6: m6:jm=22* m7:jm=22* m8:jm=22* m9:jm=22* m10:jm=22* m11:jm=22* m12:jm=22* m13:jm=22* m14:jm=22* m15:jm=22* m16:jm=22* m17:jm=22* m18:jm=22* m19:jm=22* m20:jm=22* m21:jm=-*
+
+(* = alive through cap / all-pure; jm=- never non-pure)
