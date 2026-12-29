@@ -1,0 +1,114 @@
+{
+ "kit": "caps-wmono-20261229",
+ "candidate_k": "K8093",
+ "all_pass": true,
+ "gates": {
+  "W1_lemmaL_identity": {
+   "pass": true,
+   "detail": {
+    "points": 15120,
+    "bad": 0
+   }
+  },
+  "W2_step_identity": {
+   "pass": true,
+   "detail": {
+    "points": 15120,
+    "bad": 0
+   }
+  },
+  "W3_dichotomy": {
+   "pass": true,
+   "detail": {
+    "points": 180090,
+    "bad": 0
+   }
+  },
+  "W4_theoremS": {
+   "pass": true,
+   "detail": {
+    "points": 40142,
+    "bad": 0
+   }
+  },
+  "W5_proof_cases": {
+   "pass": true,
+   "detail": {
+    "d2_pts": 8358,
+    "d2_bad": 0,
+    "t3d3_pts": 197,
+    "t3d3_bad": 0,
+    "bound_pts": 105780,
+    "bound_bad": 0
+   }
+  },
+  "W6_step_t_implication": {
+   "pass": true,
+   "detail": {
+    "points": 5418,
+    "bad": 0
+   }
+  },
+  "W7_dstar_w_monotone": {
+   "pass": true,
+   "detail": {
+    "points": 1026,
+    "bad": 0
+   }
+  },
+  "W8_conjectureT_evidence": {
+   "pass": true,
+   "detail": {
+    "points": 5186,
+    "bad": 0
+   }
+  },
+  "W9_k8092_regression": {
+   "pass": true,
+   "detail": {
+    "points": 364,
+    "bad": 0
+   }
+  }
+ },
+ "report": {
+  "W1": {
+   "points": 15120,
+   "bad": 0
+  },
+  "W2": {
+   "points": 15120,
+   "bad": 0
+  },
+  "W3": {
+   "points": 180090,
+   "bad": 0
+  },
+  "W4": {
+   "points": 40142,
+   "bad": 0
+  },
+  "W5": {
+   "d2_bad": 0,
+   "t3d3_bad": 0,
+   "bound_bad": 0
+  },
+  "W6": {
+   "points": 5418,
+   "bad": 0
+  },
+  "W7": {
+   "points": 1026,
+   "bad": 0
+  },
+  "W8": {
+   "points": 5186,
+   "bad": 0,
+   "note": "conjecture, finite evidence only"
+  },
+  "W9": {
+   "points": 364,
+   "bad": 0
+  }
+ }
+}
