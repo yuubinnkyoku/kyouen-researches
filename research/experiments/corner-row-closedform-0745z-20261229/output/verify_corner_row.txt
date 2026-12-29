@@ -1,0 +1,19 @@
+X0 engine pin OK (git blob 447f639d)
+X1 derivation cross-check: 3783 cells, bad=0
+X2 closed form vs raw engine: 7859 cells (s<=12, y<=28), bad=0
+X3 closed form vs derived recursion: 97356 cells (s<=18, y<=60), bad=0
+X4 base cases () and (1): bad=0
+R realizability scan: 215306 comps (s<=40) all inside characterized region, bad=0
+G1 exact induction grid (realizable, t in [-2,40]): 1312 cases, bad=0
+G2 shift-form grid (all t>=1, realizable combos): 38 cases, bad=0
+T1 tail spot checks (delta in [3,30], t in [-40,40], realizable): 13944 cases, bad=0
+T2 tail spot checks (delta in [-30,-2], t in [2,40], dm combos): 5800 cases, bad=0
+X6 corollary census (g closed form + sharpness witness): 271 comps (s<=12), sharp=69, bad=0
+X7 deep sample: 43240 cells, bad=0
+  TAMPER T1 (2<->sigma tail swap) detected: 394
+  TAMPER T2 (t -> t+1) detected: 73
+  TAMPER T3 (prefix=sigma) detected: 25
+  TAMPER T4 (grid: removal child dropped) detected: 3
+TAMPER: 4/4 detected
+
+ALL LAYERS PASS
