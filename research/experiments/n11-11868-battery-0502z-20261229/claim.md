@@ -202,3 +202,42 @@ battery).
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover6 recovery (1420z lane, 2026-12-29 ~15:36Z) - 35th wave
+
+- The 35th env-reset wave hit ~15:19Z, killing runner r5 and
+  the supp60 worker mid-flight (same wave pattern as the
+  33rd/34th). Unpublished in-flight losses (all resume-safe
+  cold, no done markers, deterministic engine re-derives
+  them per the 938947 cold-reproduction precedent):
+  292044 b1 @30M result=2 nodes 21,860,981 (observed
+  15:12:56Z); 409239 b2 @30M result=2 nodes 16,837,824
+  node-exact with its b1 (observed 15:18:21Z); supp60 409792
+  c1 @60M result=2 nodes 43,490,951 (done 14:58:51Z, the
+  done line is on main in the published supp60 log; the c1
+  row itself was not yet pushed) and c2 (done 15:13:49Z,
+  row content unread before the wave). Published state
+  safe: pp1-pp4 INDET budget-exact 4/4 for both 292044 and
+  409239 are on main (2c69ea79).
+- Re-bridge 119/119 kit files git-blob-SHA-1-exact from main
+  (109 pre-wave + 8 partials + battery-log update + this
+  claim). Engine pins verified by the bracket.
+- k18cal RECOVERY3 bracket PASS 15:34:08Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall_s 15/15);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (wall_s 10.72).
+- Fixed audit 14/14 PASS 0 FAIL (audit-recovery3-1420z.log).
+- Runner r6 relaunched 15:35Z (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid; single process tree verified via /proc
+  scan - the 14:41Z duplicate-launch lesson applied):
+  292044 + 409239 resume at b1 (skip-grep found the
+  published pp1-pp4). supp60 relaunched in parallel
+  (c1-c4 @60M + A60/B60 from scratch - the lost c1/c2 rows
+  are re-derived; c1 expected result=2 nodes 43,490,951
+  same-host determinism). 3 node processes on 2 cores,
+  within the lane guideline.
+- 11868 measurement ownership stays with the 1420z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

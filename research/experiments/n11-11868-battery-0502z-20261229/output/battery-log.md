@@ -199,3 +199,14 @@
   scan /proc for the full process tree before relaunching -
   a failed redirect does not imply the sibling setsid
   survived nothing. 11x11 UNKNOWN; verdicts NOT consumed.
+- 15:34:08Z k18cal RECOVERY3 bracket PASS after the 35th
+  wave (~15:19Z, killed r5 + supp60 mid-flight). Re-bridge
+  119/119 git-blob-SHA-1-exact. Fixed audit 14/14 PASS 0
+  FAIL. In-flight losses (resume-safe cold): 292044 b1
+  result=2 nodes 21,860,981 (15:12:56Z), 409239 b2 result=2
+  nodes 16,837,824 node-exact with b1 (15:18:21Z), supp60
+  409792 c1 result=2 nodes 43,490,951 (done 14:58:51Z, row
+  unpublished) + c2 (done 15:13:49Z, content unread).
+  Runner r6 + supp60 relaunched 15:35Z (single tree /proc
+  verified; 292044/409239 resume at b1, supp60 c1 cold).
+  11x11 UNKNOWN; verdicts NOT consumed.
