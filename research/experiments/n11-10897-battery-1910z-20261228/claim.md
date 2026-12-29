@@ -128,3 +128,48 @@ battery).
   battery triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+
+## takeover2 (0158z lane, 2026-12-29 ~02:41Z): orphan takeover from the 2305z lane
+
+- Ownership evidence: the 2305z lane's last publish for this battery is
+  ck6 (17/63 done keys) at ~00:40Z; silence since = ~2h, past the
+  120-min ownership bar (~02:40Z) as of the 02:41Z pre-push re-check.
+  Pre-push re-check at main HEAD: 0 commits touching this kit since
+  ck6; no foreign claim. Fleet at stake: 6526 (0205z lane, takeover10
+  resume ae2af9c5 02:17:33Z), 9399 (0205z lane, takeover4 resume
+  4800dd39 02:17:47Z), 34848 (0016z lane, ck41 d72f24b9 01:55:58Z),
+  34070 (0016z lane, takeover9 stake 0de64311 00:45:44Z + 956122
+  supp60 COMPLETE 21adad52 01:47:17Z), 34849 (2254z lane, ck33
+  03d2e3ce 00:51:19Z, 59/62, bar ~02:51Z); closed: 32518, 33069,
+  33779, 8459, 29762, 26781. 10897 is bar-exceeded; takeover per the
+  9399/34849 precedent. Same-session disclosure: this lane's
+  6526/9399 takeover stakes raced the 0205z lane at 02:14Z and were
+  yielded (9ce98344/eb1443a0); 10897 is the only battery this lane
+  claims now.
+- Bridge: 101/101 published kit files fetched and git-blob-SHA-1-verified
+  byte-exact against the main listing (docs 3 + battery log 1 + input 2
+  + scripts 8 + output/raw 87 = done markers 17 + raw-k18cal pair +
+  per-key raws 68). Engine pins verified locally (sha256): jsreplay
+  845856175d... / third_impl 08ea958ff59c... / k18.csv ece228430fce... /
+  keys-10897 2d2e7c05...
+- k18cal TAKEOVER2 bracket PASS 02:30:39Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean. Rows appended to the raw-k18cal files.
+- Fixed audit 17/17 PASS 0 FAIL (audit-takeover2-0158z.log, kit-root
+  copy invocation; the known ROOT-resolution quirk honored).
+- 383905 disclosure (in-flight at silence, NOT a done key): the 2305z
+  ck6 disclosed gate pp1-pp4 node-exact 12,599,211 4/4 res=2 @15M and
+  third A/B @15M pair-identical INDET runlimit:cap -> A30/B30 @30M
+  escalation in flight since ~00:39Z; the escalation partials were
+  never published, so 383905 resumes cold on this lane (no done-key
+  evidence depends on local state). Second escalation pattern after
+  383894 (done, audited).
+- Runner r5: parallel_slice_10897.sh, maxpar 2 (host guideline ~4
+  parallel across batteries), STOP_AT_WIN, budget 100000s, done-marker
+  skip, setsid detached; 383905 cold first, then the 45 other
+  unmeasured keys in published priority order.
+- 10897 measurement ownership: 0158z lane; a foreign publish on this
+  battery triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
