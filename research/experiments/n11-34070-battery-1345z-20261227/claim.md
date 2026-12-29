@@ -1043,3 +1043,13 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   885619 precedent, kid=562666 lo=1152921505682686464 hi=64
   legal=104) so a wave loss leaves the next lane a complete resume
   path for both keys. These rows are session records, NOT verdicts.
+
+
+## Takeover17 in-flight partial 2 (1857z long-term lane, 2026-12-29, 19:39Z)
+
+- r25 30M battery b1 complete for both WIN(1) candidates:
+  885619 b1 result=1 nodes=25,239,085 and 562666 b1 result=1
+  nodes=25,183,684 - node-exact third fresh-cold reproduction of
+  the r18 (0702z) and r24 (1550z) records. b2-b4 in flight. Session
+  records, NOT verdicts; adjudication remains the chain owner's
+  exclusive right.
