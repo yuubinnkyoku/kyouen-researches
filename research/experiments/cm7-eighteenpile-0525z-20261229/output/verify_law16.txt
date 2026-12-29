@@ -1,0 +1,37 @@
+FAM value check: 72 rows, BAD=0, fam rows total (n<=31)=72
+CROW value check: 318 rows (w<=72), BAD=0
+SATB value check: 4 rows [(3, 5), (7, 13), (11, 21), (15, 29)], BAD=0
+STEP0-absence check: k=0 special rows [(3, 21), (7, 25), (11, 29), (15, 33)] are CROW C(0) breaks, BAD=0; no n-even k=0 special row exists (structural)
+NEG-FAM COINCIDENCE (generic is correct: (B)): 5 9 14
+NEG-FAM COINCIDENCE (generic is correct: (B)): 9 17 10
+NEG-FAM COINCIDENCE (generic is correct: (B)): 13 25 6
+NEG-FAM COINCIDENCE (generic is correct: (A) SAT-ramp): 16 32 1
+NEG-FAM COINCIDENCE (generic is correct: (B)): 17 33 2
+NEG-FAM COINCIDENCE (generic is correct: (A) SAT-ramp): 18 34 1
+NEG-FAM COINCIDENCE (generic is correct: (A) SAT-ramp): 19 35 0
+NEG-FAM: 147 candidate rows checked, FAIL=0, benign coincidences=7
+NEG-CROW: 148 non-constant rows below 2n in residue, FAIL=0
+  regen n=1: exc so far 12
+  regen n=2: exc so far 24
+  regen n=3: exc so far 37
+  regen n=4: exc so far 46
+  regen n=5: exc so far 55
+  regen n=6: exc so far 64
+  regen n=7: exc so far 74
+  regen n=8: exc so far 80
+  regen n=9: exc so far 86
+  regen n=10: exc so far 92
+  regen n=11: exc so far 99
+  regen n=12: exc so far 102
+  regen n=13: exc so far 105
+  regen n=14: exc so far 108
+  regen n=15: exc so far 112
+  regen n=16: exc so far 112
+  regen n=17: exc so far 112
+  regen n=18: exc so far 112
+  regen n=19: exc so far 112
+  regen n=20: exc so far 112
+  regen n=21: exc so far 112
+  regen n=22: exc so far 112
+  regen n=23: exc so far 112
+exception-table regeneration (n<=23): 112 rows (law prediction: 72 FAM + 36 CROW + 4 SATB + 0 STEP0 = 112 = K3754 count(16))
