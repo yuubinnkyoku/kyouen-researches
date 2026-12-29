@@ -1,0 +1,78 @@
+{
+ "theorem": "w>=4 ladder absence: for all w>=4, q>=5 (t=q-1>=4), 2<=j<=q-3, rung (j+2,1) never exceeds Phi(3): num_j <= num_2 < -7 < 2",
+ "H": "-t**4*w**2 + 5*t**4*w - 5*t**4 - 5*t**3*w**3 + 25*t**3*w**2 - 50*t**3*w + 30*t**3 + 21*t**2*w**2 - 53*t**2*w + 57*t**2 - 32*t*w + 14*t + 24",
+ "den": "t**3*w**3 - 4*t**3*w**2 + 5*t**3*w - 2*t**3 - 5*t**2*w**2 + 15*t**2*w - 10*t**2 + 6*t*w - 12*t",
+ "H_4t": "-t**4 - 90*t**3 + 181*t**2 - 114*t + 24",
+ "H_4t_u": "-u**4 - 106*u**3 - 995*u**2 - 3242*u - 3552",
+ "Hw_4t": "-3*t**4 - 90*t**3 + 115*t**2 - 32*t",
+ "Hw_4t_u": "-3*u**4 - 138*u**3 - 1253*u**2 - 4200*u - 4816",
+ "Hww_4t": "-2*t**4 - 70*t**3 + 42*t**2",
+ "Hww_4t_u": "-2*u**4 - 102*u**3 - 990*u**2 - 3536*u - 4320",
+ "gates": [
+  {
+   "name": "L1 den factors into positive linears",
+   "pass": true
+  },
+  {
+   "name": "L1 each factor > 0 on domain",
+   "pass": true
+  },
+  {
+   "name": "L2a Hww linear in w (so w>=4 folds to w=4)",
+   "pass": true
+  },
+  {
+   "name": "L2a2 coeff of w in Hww termwise neg (t>=4)",
+   "pass": true
+  },
+  {
+   "name": "L2b Hww(4,t) termwise neg in u=t-4",
+   "pass": true
+  },
+  {
+   "name": "L2c dH/dw(4,t) termwise neg in u",
+   "pass": true
+  },
+  {
+   "name": "L3a H(4,t) matches closed form",
+   "pass": true
+  },
+  {
+   "name": "L3b H(4,t) termwise neg in u",
+   "pass": true
+  },
+  {
+   "name": "A identity num=A*G-7 == engine (w4..14,t4..39)",
+   "pass": true
+  },
+  {
+   "name": "B engine violations NONE (w4..59,t4..299)",
+   "pass": true
+  },
+  {
+   "name": "C w=3 j=2 threshold == 28",
+   "pass": true
+  },
+  {
+   "name": "C w=3 j=3 threshold == 73",
+   "pass": true
+  },
+  {
+   "name": "D num_j <= num_2 on grid (j3..12)",
+   "pass": true
+  },
+  {
+   "name": "F num weakly increasing in a on grid",
+   "pass": true
+  },
+  {
+   "name": "X3 num == K8058 published W closed form (w3..14,t4..39)",
+   "pass": true
+  },
+  {
+   "name": "X3b w=3 sign flip: W(26)<2<=W(27)",
+   "pass": true
+  }
+ ],
+ "all_pass": true
+}
