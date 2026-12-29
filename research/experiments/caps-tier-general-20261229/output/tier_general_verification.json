@@ -1,0 +1,55 @@
+{
+ "kit": "caps-tier-general-20261229",
+ "all_pass": true,
+ "failed_gates": [],
+ "gates": {
+  "L1 LAD general ladder closed form vs engine + S_d(t-1)=d*Phi(d)": {
+   "pass": true,
+   "detail": "4224 rung pts + champions (d=2..9), 0 bad"
+  },
+  "L2 I1 identity m*Phi(m+1)-S_m(t-2) (m=3..9)": {
+   "pass": true,
+   "detail": "539 pts, 0 bad"
+  },
+  "L3 I2 identity m*Phi(m+1)-S_m(t-3) (m=3..9)": {
+   "pass": true,
+   "detail": "539 pts, 0 bad"
+  },
+  "L4 I3 identity S_m(t-3)-m*Phi(m+2) (m=3..9)": {
+   "pass": true,
+   "detail": "539 pts, 0 bad"
+  },
+  "L5 I4 identity (m+1)S_m(t-3)-m*S_{m+1}(t-2), c_m=2m^2+3m+2 (m=3..9)": {
+   "pass": true,
+   "detail": "462 pts, 0 bad"
+  },
+  "L6 R3m: C(N-m,t-1)+(t-2)C(N-m,t-2) >= 3m+1 (m=4..12) + corner (2m-3)(m-1) exact": {
+   "pass": true,
+   "detail": "1863 pts, 0 bad, min=15"
+  },
+  "L7 T_m bracket >= 0 (m=4..12) + proof identity 4(t-1)^2-4-(t-3)(t-2)=3(t-2)(t+1)": {
+   "pass": true,
+   "detail": "1863 pts, 0 bad"
+  },
+  "L8 SL_m >= m (w>=m+2, m=4..12) + corner 4m^2+6m+4 exact": {
+   "pass": true,
+   "detail": "1863 pts, 0 bad, min=92"
+  },
+  "L9 MG_m >= m(m+1) (w>=m+1, m=4..12) + corner 2m^3+m^2-5m-2 exact": {
+   "pass": true,
+   "detail": "1863 pts, 0 bad, min=122"
+  },
+  "L10 spine Phi(m)-Phi(m+1) >= 28 (m>=4) + Phi non-increasing regression": {
+   "pass": true,
+   "detail": "1863+ pts, 0 bad"
+  },
+  "L11 TIER full enumeration m=3..5 (72 races) + TIER4 corner (4,3) regression": {
+   "pass": true,
+   "detail": "72 races, 0 violations"
+  },
+  "L12 no-tie vs Phi(m+1), D in {-(m-1)..0} (finite, labeled)": {
+   "pass": true,
+   "detail": "3120 rungs, 0 ties, min positive D=1, max negative D=-6"
+  }
+ }
+}
