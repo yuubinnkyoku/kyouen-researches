@@ -770,3 +770,15 @@
   -> third A @30M; maxpar 2, STOP_AT_WIN, budget 100000s, setsid;
   single-instance /proc verified). Per-phase partial publishes planned.
   RELEASED-on-death if no next publish.
+
+## ck20 (2100z lane, 2026-12-29, 21:40Z)
+
+- +955371 LOSS(2) @15M standard clean (gate 9,568,881 node-exact 4/4,
+  third pair-identical 11,492,122, legal 113). 32/62 = 30 LOSS(2) + 2
+  WIN-candidate keys (885619/562666, done markers + STOP_FIRST_WIN
+  published at partial 5; third A/B + A30/B30 @30M pair-identical INDET
+  runlimit:cap). supp60 60M escalation running since 21:38:04Z (both
+  keys, gate c1-c4 @60M then A60/B60). Fixed audit PASS=30 FAIL=2 (the
+  designed WIN-row flags on 885619/562666). 955371 was the single stray
+  post-stop-marker launch race, disclosed and protocol-complete.
+  RELEASED-on-death if no next publish.

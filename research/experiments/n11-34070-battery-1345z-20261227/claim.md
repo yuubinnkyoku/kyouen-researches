@@ -1136,3 +1136,30 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## ck20 (2100z lane, 2026-12-29, 21:40Z) - RESULTS
+
+- +955371 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact 9,568,881
+  result=2 4/4, third A/B pair-identical 11,492,122 (ttHits 5,540,892)
+  clean, legal 113=113. -> 32/62 done = 30 LOSS(2) + 2 WIN-candidate keys
+  (885619, 562666) whose third-side 60M supp is in flight.
+- 955371 was the single stray post-stop-marker launch (21:32:32Z race: the
+  885619 worker exited between the loop's stop-check and the already-read
+  launch; the runner's already-launched-workers-run-to-completion design).
+  Its measurement is protocol-complete and published here in full.
+- 885619 + 562666: measure_one complete (third A/B + A30/B30 @30M all
+  pair-identical INDET runlimit:cap 30,000,001, done markers
+  21:32:32Z/21:32:37Z, STOP_FIRST_WIN fired for both, published at
+  partial 5). supp60 escalation RUNNING since 21:38:04Z (gate c1-c4 @60M +
+  A60/B60 @60M per the 956122/947460 precedents): gate b1-b4 @30M
+  result=1 node-exact (25,239,085 / 25,183,684) awaits the third-side
+  concordance at 60M.
+- Fixed audit 32 done keys: PASS=30 FAIL=2 - the 2 FAILs are 885619/562666
+  "WIN-gate-row; A30-result-vs-gate(0 vs 1)", the designed WIN-row flags
+  (471057 precedent) pending the 60M third resolution
+  (audit-ck20-2100z.log).
+- 34070 measurement ownership: 2100z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
