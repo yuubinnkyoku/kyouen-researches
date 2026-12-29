@@ -1,0 +1,24 @@
+# MANIFEST-sha256 (master-theorem-xcheck-0154z-20261229, K3687 c=j MASTER THEOREM third-party xcheck)
+# engine pin: 447f639d (engine.py sha256 952fcdae..., 1042 bytes, common blob; naive_engine.py shared blob)
+# X1 byte-exact 2/2 (25,335 cells); X2 281,202 cells BAD=0 + naive diff 8,073 DIFF=0; X3 ALL PASS (P0/P2/P3a-e, 18,432 classes, 61,530 witnesses, 335,688 saturation steps, W2 realized == SAT set)
+# verify: sha256sum -c MANIFEST-sha256
+751758660a6520500d046b9fc7727e2e2f266661517756b2028a31df011420f0  NOTES-xcheck.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+8c687adf342512c7a8083057ef4a02193b010ee06eda58766a7a9145867a78df  naive_engine.py
+0070a81d58c2b015c1b37aeda5161a97fc445539354a95d21ef81a2a8b7d6711  x2_diffcheck_mt.py
+bfd152cd7cb0e672c205205ef33a05851d08ae6ef5aecc2277b3d100ba416d67  x2_output.txt
+bc9c12fc1a9379ee1564c581d0d101674b8e340cacd0eb06a94e8a667b4f7174  x3_prove_mt.py
+6230f80625e33fcd88194d8d841a74a35e92e1df9902e0f5e7fe49d4881d75f1  x3_output.txt
+26cf65fc24dd605eac58a4deef9dc7588c1260b5345ebebc2a984c951039a166  probe_slices0.py
+47a8f8e0b92d412d0db3dfc9afe633772b5db284c096ffd6ae837cebc578704d  probe_slices0_output.txt
+6a498c6090ebffef699b517e8813da3e14eb8bd81c721e8d8a12960372525ef3  sat_check.py
+7f6cc1c3204cd43bacd8e05fc3625a8d2e51be451499b271a1be238450ca6865  sat_check_output.txt
+2aefbbecf0085aa5104ebe1dac63654536a6a1e3ab63b0704a82f4604c43c276  x1/check_master_algebra.txt
+9f95127aea35a824f0e5a29884bf9e46240738595d62c155a48b1fff0f4018b3  x1/probe_t3.txt
+e36527f58b6a96f1be2488298ba2edd5997bf231984b76d01f7d54934b187cd1  their-verbatim/MANIFEST-sha256
+5281cfd44e08e44fee52def3f1ecb6dda0ece0cc64354a541e4b12175bd11f35  their-verbatim/NOTES-masterthm.md
+d4dfab75ce84bef4fbdb705ee6e91ee5c075b32dde4e50ed7fdf7961b30d3bb6  their-verbatim/check_master_algebra.py
+72b2868ae77a263dacd2e6610a4093ee7e8fe112466e7d36d2aa7de329f8f9bb  their-verbatim/probe_t3.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  their-verbatim/engine.py
+2aefbbecf0085aa5104ebe1dac63654536a6a1e3ab63b0704a82f4604c43c276  their-verbatim/output/check_master_algebra.txt
+9f95127aea35a824f0e5a29884bf9e46240738595d62c155a48b1fff0f4018b3  their-verbatim/output/probe_t3.txt

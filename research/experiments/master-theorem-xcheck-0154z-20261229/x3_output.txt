@@ -1,0 +1,13 @@
+=== x3: independent proof of K3687 (c=j master theorem) ===
+P0 S0 engine cross: cells=620 BAD=0
+P0 empty-family cross: cells=169 BAD=0
+P0 bases checked, BAD total=0
+P2 S0 window closure: cells=1230 BAD=0
+P2 S0 class coverage: combos=87 BAD=0
+P3a/P3b/P3d: classes=18432 satisfiable=3944 unsatisfiable=14488 witnesses=61530
+P3a determination BAD=0  P3b sigF BAD=0  P3d equation BAD=0
+P3c window W1 b<=12 m<=30 j<=11 z<=30: cells=109368 classes=3783 BAD=0
+P3c window W2 b<=6 m<=60 j<=15 z<=40: cells=226320 classes=3944 BAD=0
+P3e bases BAD=0
+TOTAL BAD=0
+X3 ALL PASS

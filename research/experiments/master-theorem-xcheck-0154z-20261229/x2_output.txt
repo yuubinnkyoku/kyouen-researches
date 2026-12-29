@@ -1,0 +1,10 @@
+W1 wide b<=16 m<=34 j<=13 z<=36: cells=219632 BAD=0
+W2 deep-b b in {15,20,30,40} m=b..b+8 j<=4 z<=10: cells=1980 BAD=0
+W3 large-j j in {14,16,18,20} b<=3 m<=24 z<=30: cells=8556 BAD=0
+W4 far-z 21..110: cells=41310 BAD=0
+W5 double-b m=b, b in [10,40] j<=8 z<=24: cells=6975 BAD=0
+W6 b=1 rider BMK m in {20,30,45,60} j<=19 z<=26: cells=2160 BAD=0
+W7 m=1 all-ones row j<=18 z<=30: cells=589 BAD=0
+naive-engine differential: cells=8073 DIFF=0
+TOTAL claim-vs-engine cells=281202 BAD=0  naive-diff=0
+X2 ALL PASS
