@@ -335,3 +335,18 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck9 (1943z long-term lane, 2026-12-29, 20:35Z)
+
+- +406027 LOSS(2) @15M standard clean (gate 3,882,839 4/4
+  node-exact, third 4,496,204 pair-identical, legal 108=108) +
+  413356 LOSS(2) third-escalation (gate 14,357,996 4/4 result=2
+  @15M, third A/B @15M INDET runlimit:cap -> A30/B30 @30M
+  pair-identical result=2 clean 17,055,227, legal 112=112) ->
+  23/63, 23 LOSS(2), WIN 0. Fixed audit 23/23 PASS 0 FAIL
+  (audit-ck9-1943z.log).
+- In flight: 389750 + 397764 (gate). 12124 measurement ownership:
+  1943z lane; a foreign publish on this battery triggers yield;
+  RELEASED-on-death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
