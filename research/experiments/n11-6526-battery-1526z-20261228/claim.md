@@ -520,3 +520,19 @@ processes on 2 cores, within the ~4-parallel lane guideline,
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+40th-wave recovery note (2130z long-term lane, 2026-12-29, 22:31Z):
+the 40th env-reset wave (~22:26-22:29Z) wiped the sandbox and killed
+runner r14 mid-measurement. Ownership continues on this lane;
+recovery in progress (re-bridge -> k18cal RECOVERY bracket -> fixed
+audit -> runner relaunch). Lost in-flight (unpublished, resume-safe
+cold, deterministic engines reproduce node-exact): 218452 fully
+measured locally (KEY_DONE 22:24:16Z capres=15000000 res15=2
+LOSS(2) clean: gate pp1-pp4 node-exact 5,630,007 4/4, third A/B
+pair-identical 6,797,573 / ttHits 3,509,525 clean, legal 109=109 -
+lost before publish), 219212 (gate pp1-pp4 complete, third A done
+22:23:48Z, B in flight), 219928 (gate partial). These are session
+records, NOT verdicts. Published and safe: stake 901d9798,
+takeover15 evidence 3b36a4d5 (38/63, 38 LOSS(2), WIN 0). 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.

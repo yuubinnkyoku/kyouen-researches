@@ -849,3 +849,14 @@
   In flight: 623813 + 501987 on r23. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+### 40th-wave recovery note (2130z long-term lane, 2026-12-29, 22:31Z)
+
+- Env-reset ~22:26-22:29Z killed runner r23. Lost in-flight
+  (unpublished, resume-safe cold): 501987 (fully measured
+  locally, KEY_DONE 22:18:31Z, gate 7,689,119 4/4, third
+  pair-identical 9,259,959, legal 109), 623813 (third in
+  flight), 131198 (gate partial). Published and safe: 54/62
+  (ck60 3ccfae4a). 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
