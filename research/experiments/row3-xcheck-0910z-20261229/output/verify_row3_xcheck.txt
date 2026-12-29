@@ -1,0 +1,41 @@
+=== X0: pin published 0915z kit files vs MANIFEST-sha256 ===
+  GAP: NOTES.md listed in MANIFEST but ABSENT ON MAIN (lost with the 0915z session)
+  NOTE: verify_row3.py IS on main (git blob 5c1631fa..., 7515 bytes) but that revision cannot run and is not the MANIFEST-pinned original (see X9)
+  (verify_row3.py is pinned by the 0915z MANIFEST at c9573837...; the on-main revision differs from that original - provenance in X9)
+  X0 done (0s)
+=== X1: engine_mine vs engine_ref (independent implementations) ===
+  1392 cells checked
+=== X2: rowengine_mine vs engine_ref raw H, all comps s<=11, y<=20 ===
+  4074 cells checked
+=== X3: master law vs rowengine_mine, ALL comps s<=17, y<=60 ===
+  1211 comps, 73871 cells
+=== X4: master law vs engine_ref raw H, ALL comps s<=13, y<=40 ===
+  15252 cells
+=== X5: infinite families ===
+  83906 cells
+=== X6: random comps s<=30, k<=8, y<=50 (fresh seed) ===
+  10200 cells
+=== X7: C-class corollary: Row_3 all-sigma <=> t<=-3 inside C, s<=19, y<=80 ===
+  336 C-class comps checked
+=== X8: TAMPER (mutated laws must be detected) ===
+  TAMPER 'k3_t_plus_1': 96 comps mismatch -> DETECTED
+  TAMPER 'k3_t_plus_3': 124 comps mismatch -> DETECTED
+  TAMPER 'k2_t_plus_2': 25 comps mismatch -> DETECTED
+  TAMPER 'exc111_allssigma': 1 comps mismatch -> DETECTED
+  TAMPER 'k1_n3_wrong': 1 comps mismatch -> DETECTED
+=== X9: provenance of published verify_row3.py (record only) ===
+  PROVENANCE: engine.py / rowengine.py / both outputs / MANIFEST fetched byte-exact (git blob SHA match); their sha256 pins vs MANIFEST all hold
+  PROVENANCE: local assembled copy of verify_row3.py: git blob 3f291ec17f38..., contains a 0x1d byte at the final f-string and a chunk-join newline inside 'random.seed(202612_29)' - BOTH are fetch/assembly artifacts (see raw-HTTP evidence below)
+  PROVENANCE: RAW HTTP fetch (raw.githubusercontent.com, session 2026-12-29 ~10:00Z) of the on-main verify_row3.py (git blob 5c1631fa..., 7515 bytes) shows: 'hin(mx, rem)' (undefined), 'LAW_ORIG' called but only 'LAWORIG' defined, 'mut_k3b' called but only 'mut_k6' defined, and ONE INVALID-UTF-8 byte inside the final f-string (decoded U+FFFD by HTTP, mis-decoded 0x1d by the app channel)
+  PROVENANCE: => the ON-MAIN revision cannot run: the invalid byte alone is a SyntaxError at parse time, and hin/LAW_ORIG/mut_k3b are NameErrors
+  PROVENANCE: => on-main file != the MANIFEST-pinned original (sha256 c9573837...): the original must be runnable because the byte-exact ALL-PASS output/verify_row3.txt (blob 46031e0d...) exists with the same layer structure; the corruption entered between the lane's run and its push (push channel or post-run edit)
+  PROVENANCE: operational lesson: pushed text content can be corrupted in transit; verify pushes via git blob SHA (this kit does so for every artifact)
+  PROVENANCE: genuine gap: NOTES.md (proof, MANIFEST sha256 1614c1e0...) is absent on main; closed by this kit's NOTES.md proof reconstruction
+  X9: 7 provenance notes recorded (not counted as failures)
+=== X10: K3767 extension - Row_4 all-sigma census, C & t<=-3, s<=24, y<=120 ===
+  978 comps, Row_4 forms: {'AS': 978}
+=== X11: proof-support realization invariants, ALL comps s<=40 ===
+  215307 comps, invariants: {'allones': 40, 'k2': 400, 'dupmax_kge3': 37317, 'u111': 1, 'r111': 1, 'k3_one1': 324, 'C': 25516}
+
+elapsed 172s
+RESULT: ALL LAYERS PASS
