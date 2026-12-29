@@ -1,0 +1,40 @@
+=== Verification battery (2026-12-29, all re-run post-reset; deterministic reproductions of pre-reset runs) ===
+
+--- Python independent verifier (verify.py, circumcenter/rational-key route) ---
+$ python3 verify.py w6x22_pub.json   # published 6x22 q=7 witness (K0810)
+{"pass": true, "nCurves": 322, "maxOnCurve": 6, "rows": [6, 6, 5, 6, 6, 6], "nStones": 35, "unblocked": []}
+$ python3 verify.py w6x23_transplant.json   # right-shift transplant
+{"pass": false, "nCurves": 346, "maxOnCurve": 6, "rows": [6, 6, 5, 6, 6, 6], "nStones": 35, "unblocked": [[0, 2]]}
+$ python3 verify.py w4x20_pub.json   # published 4x20 q=5 witness (class-split ctrl)
+{"pass": true, "nCurves": 491, "maxOnCurve": 4, "rows": [3, 4, 4, 4], "nStones": 15, "unblocked": []}
+$ python3 verify.py eb45_0.json   # 4x24 SA attractor config A
+{"pass": false, "nCurves": 725, "maxOnCurve": 4, "rows": [4, 4, 4, 3], "nStones": 15, "unblocked": [[1, 3], [19, 3]]}
+$ python3 verify.py repro_4x20_seed7919.json   # SA-refound 4x20 witness
+{"pass": true, "nCurves": 491, "maxOnCurve": 4, "rows": [3, 4, 4, 4], "nStones": 15, "unblocked": []}
+$ python3 verify.py ctrl67_witness.json   # SA-refound 6x22 witness
+{"pass": true, "nCurves": 322, "maxOnCurve": 6, "rows": [6, 6, 6, 6, 5, 6], "nStones": 35, "unblocked": []}
+
+--- surgery exhaustive enumerations (surgery.js, bitset eval) ---
+$ node surgery.js w6x23_transplant.json 1,2
+board 6x23 q=7 curves=346
+base config: k=35 E=1 maxOn=6
+r=1: enumerated 3605 surgeries in 0.1s, bestE=1 none
+r=2: enumerated 3125535 surgeries in 11.0s, bestE=2 none
+$ node surgery.js w6x22_pub.json 1   # control: E=0 witness, 1-hand breaks it
+board 6x22 q=7 curves=322
+base config: k=35 E=0 maxOn=6
+r=1: enumerated 3395 surgeries in 0.0s, bestE=1 none
+$ node surgery.js eb45_0.json 1,2,3
+board 4x24 q=5 curves=725
+base config: k=15 E=2 maxOn=4
+r=1: enumerated 1215 surgeries in 0.0s, bestE=2 none
+r=2: enumerated 340200 surgeries in 1.6s, bestE=3 none
+r=3: enumerated 38820600 surgeries in 183.0s, bestE=3 none
+
+--- stretch order-preserving column injections (stretch.js) ---
+kit/output/w4x20_pub.json -> 4x24: 10626 maps, minE=4, hist={"4":15,"7":325,"9":115,"10":157,"11":82,"12":874,"13":512,"14":1026,"15":850,"16":867,"17":1077,"18":1094,"19":342,"20":283,"21":5,"1008":10,"1012":382,"1013":133,"1014":771,"1015":201,"1016":662,"1017":194,"1018":332,"1019":117,"1020":32,"1021":3,"2014":126,"2016":12,"2018":4,"2019":3,"2020":17,"2021":3}
+kit/output/w6x22_pub.json -> 6x23: 23 maps, minE=1, hist={"1":4,"3":1,"4":1,"5":1,"6":2,"7":5,"9":2,"10":1,"12":3,"13":1,"1004":1,"1012":1}
+kit/output/w4x20_pub.json -> 4x21: 21 maps, minE=1, hist={"1":3,"4":5,"7":2,"10":1,"11":1,"1005":1,"1009":3,"1010":1,"1011":2,"1013":1,"2011":1}
+kit/output/w4x20_pub.json -> 4x22: 231 maps, minE=2, hist={"2":6,"5":31,"7":5,"8":12,"9":2,"10":18,"11":9,"12":18,"13":12,"14":3,"15":4,"16":8,"18":4,"1006":3,"1010":24,"1011":8,"1012":23,"1013":6,"1014":18,"1015":1,"1016":5,"2012":9,"2014":2}
+kit/output/w4x20_pub.json -> 4x23: 1771 maps, minE=3, hist={"3":10,"6":114,"8":30,"9":49,"10":17,"11":167,"12":75,"13":173,"14":129,"15":86,"16":112,"17":122,"18":15,"19":36,"1007":6,"1011":111,"1012":40,"1013":161,"1014":44,"1015":134,"1016":30,"1017":54,"1018":8,"1019":3,"2013":39,"2015":6}
+
