@@ -860,3 +860,18 @@
   (ck60 3ccfae4a). 11x11 UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+### 40th-wave recovery evidence (2130z long-term lane, 2026-12-29, 22:55Z)
+
+- Re-bridge 231/231 git-blob-SHA-1-exact; engine pins re-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34848 acd72b43). k18cal RECOVERY-2130Z
+  bracket PASS 22:50:52Z (gate 2,794,769 node-exact x2; third
+  3,206,199/1,825,665/66,792 clean; k18cal-recovery4-2130z.log).
+  Fixed audit 54/54 PASS 0 FAIL (audit-recovery4-2130z.log);
+  REMAINING 8 keys. Runner r24 relaunch 22:51:49Z (623813 +
+  501987 cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid).
+  11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
