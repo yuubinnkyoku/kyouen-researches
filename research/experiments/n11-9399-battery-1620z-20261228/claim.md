@@ -275,3 +275,32 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover6 (1418z long-term lane, 2026-12-29 15:04Z) - RESULTS
+
+- Bridge 74/74 git-blob-SHA-1-exact (functional set: root docs 6 +
+  input 3 + scripts 9 + done-13 per-key raws 52 + raw-k18cal pair 2
+  + reference logs 2; history logs not re-fetched, 1307z
+  partial-bridge precedent); engine pins sha256-verified locally
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-9399 5800cd56).
+- k18cal TAKEOVER6-1418Z bracket PASS 15:00:41Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall 15/15s); third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-takeover6-1418z.log; rows appended to the raw-k18cal
+  pair, both files republished with this commit).
+- Fixed audit 13/13 PASS 0 FAIL (audit-takeover6-1418z.log, direct
+  kit-root invocation of the fixed audit_9399.py; 50 keys remain,
+  headed by 323428 + 296065 + 298366).
+- Runners launched 15:01:07Z (setsid detached, STOP_AT_WIN): the
+  dedicated 323428 ladder (ladder-323428-1418z.sh: cold ladder per
+  323428-next-lane-plan-0205z.md - legal derived=104 == expected,
+  then supp60-323428-resume.sh: gate c1-c4 @60M + third A60/B60
+  @60M) + runner r9 (parallel_slice_9399_r7.sh budget 100000s,
+  maxpar 2; 296065 + 298366 cold in flight). 3 node processes on
+  2 cores, within the ~4-parallel lane guideline.
+- 9399 measurement ownership: 1418z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
