@@ -848,3 +848,46 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## Takeover16 stake (1550z long-term lane, 2026-12-29, 16:14Z)
+
+- RELEASED-on-death orphan takeover: the 1307z owner's last publish
+  on this battery is the takeover15 evidence (3f5c60b6, 14:12:39Z);
+  the 120-min bar expired at 16:12:39Z with no further publish on
+  this battery and no wave-recovery note through the 35th wave
+  (~15:14Z), the ~15:52Z reset (per the 1458z 12016 note dcd1bd09)
+  and the ~16:05-16:11Z reset observed locally by this lane, while
+  surviving lanes published recovery notes within minutes of each
+  wave. Runner r23 (885619 + 562666 cold, launched 14:12:02Z) never
+  produced a completion publish. Pre-push re-check of main at
+  16:14Z: no commits touching this kit since 3f5c60b6; no foreign
+  claim on 34070.
+- Published state: 29/62 done, 29 LOSS(2), WIN 0 (fixed audit
+  29/29 PASS at takeover15). Lost in-flight (unpublished,
+  resume-safe cold): 885619 + 562666 - the WIN(1) candidate
+  re-measurements, 6th attempt (29th/30th/33rd/34th-wave losses +
+  the 35th-wave r23 loss).
+- Fleet at stake (16:14Z): 34849 COMPLETE 62/62, 10897 TERMINAL
+  29/63 STOP_AT_WIN, 9399 = 1418z lane (35th-wave recovery resume
+  c10a1426 15:26:38Z), 12016 = 1458z lane (35th-wave recovery note
+  dcd1bd09 15:53:56Z, ck19 6c9134de 15:46:18Z), 11868 = 1420z lane
+  (35th-wave recovery resume b15dc35f 15:34:48Z), 34848 = 1516z
+  lane (takeover13, ck55 524dc13d 15:59:47Z), 6526 = 1552z lane
+  (takeover13 evidence 25ab51df 16:10:50Z), 12124 = orphan
+  candidate (1230z silent since 14:11:54Z, bar expired 16:11:54Z,
+  not claimed by this lane).
+- Plan: functional bridge (scripts 8 + input 2 + root docs 8
+  incl. supp60-885619-resume.sh + per-key raw 29x4 + raw-k18cal
+  pair 2; history logs not re-fetched, partial bridge per
+  takeover6-15 precedent) -> git-blob-sha1 verification -> engine
+  sha256 pins -> k18cal TAKEOVER16 bracket -> fixed audit 29/29 ->
+  runner r24 (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) on 885619 + 562666 cold first; publish-as-you-go. If
+  885619 terminates INDET-at-30M, supp60-885619-resume.sh follows
+  the 956122 precedent.
+- 34070 measurement ownership moves to the 1550z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
