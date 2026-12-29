@@ -452,3 +452,18 @@ Runner r13 continues (223080 + 6706 in flight, maxpar 2; host also
 runs the 12166 runner r2 maxpar 2). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck27 (1915z long-term lane, r13, 2026-12-29, 20:07Z): +223080 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 5,757,683
+result=2; third A/B pair-identical result=2 nodes 6,874,554 ttHits
+3,533,768 clean; legal 113=113 PASS; cold first measurement) and
++6706 LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 5,573,155 result=2; third A/B pair-identical result=2
+nodes 6,507,653 ttHits 3,519,847 clean; legal 98=98 PASS; cold
+first measurement) -> 38/63, 38 LOSS(2), WIN 0. Closure: merge_raw
+166g/76t; build_verdict 38 rows 0 mismatch; fixed audit 38/38 PASS
+0 FAIL (audit-ck27-1915z.log); remaining 25 keys. Runner r13
+continues (218452 + 219212 in flight, maxpar 2; host also runs the
+12166 runner r2 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
