@@ -1,0 +1,93 @@
+{
+ "theorem": "X-wedge thresholds: rung (3,1) > Phi(3) iff t >= T1(w); T1(3)=9, T1(4)=17, T1(w)=2w^2-6w+10 (w>=5); in q: 10, 18, 2w^2-6w+11",
+ "H1": "t**3 - 2*t**2*w**2 + 6*t**2*w - 10*t**2 + 4*t*w + 3*t - 6",
+ "den1": "t**2*w**2 - 3*t**2*w + 2*t**2 - 2*t*w + 4*t",
+ "T": "2*w**2 - 6*w + 10",
+ "gates": [
+  {
+   "name": "I3 H1 == t^3 - T t^2 + (4w+3)t - 6, T = 2w^2-6w+10",
+   "pass": true
+  },
+  {
+   "name": "I2 den1 == t(w-2)((w-1)t-2)",
+   "pass": true
+  },
+  {
+   "name": "I2b den1 > 0 on domain (linear factors positive at corner)",
+   "pass": true
+  },
+  {
+   "name": "I1 identity (num1+6)*den1 == A*H1 (w3..15,t4..44)",
+   "pass": true
+  },
+  {
+   "name": "L1 H1(w,4) = -32w^2+112w-90, termwise neg in u=w-3",
+   "pass": true
+  },
+  {
+   "name": "L2a disc T^2-12w-9 > 0 for w>=3 (termwise in u=w-3)",
+   "pass": true
+  },
+  {
+   "name": "L2b 24T-12w-153 >= 0 for w>=4 (termwise in u=w-4)",
+   "pass": true
+  },
+  {
+   "name": "L2c T >= 12 for w>=4 (termwise in u=w-4)",
+   "pass": true
+  },
+  {
+   "name": "L2d 3T^2-12T+12w+18 >= 0 for w>=3 (termwise in u=w-3)",
+   "pass": true
+  },
+  {
+   "name": "L3a H1(T-1) < 0 for w>=5 (termwise in u=w-5)",
+   "pass": true
+  },
+  {
+   "name": "L3b H1(T) > 0 for w>=5 (termwise in u=w-5)",
+   "pass": true
+  },
+  {
+   "name": "L3c w=3: H1(3,8)<0<H1(3,9)",
+   "pass": true
+  },
+  {
+   "name": "L3d w=4: H1(4,16)<0<H1(4,17)",
+   "pass": true
+  },
+  {
+   "name": "L4a (3t-4)^3 >= 8t^3 for t>=4 (t=4 point + monotone)",
+   "pass": true
+  },
+  {
+   "name": "L4b 16(w-2)^2 >= 9(w-1)^2 for w>=5 (termwise in u=w-5)",
+   "pass": true
+  },
+  {
+   "name": "L4c T >= 2(w-2)^2 (termwise in u=w-3)",
+   "pass": true
+  },
+  {
+   "name": "L4d A*H1 >= 8*den1 at t=T,T+1,T+5 for w=5..14 (exact)",
+   "pass": true
+  },
+  {
+   "name": "L4e w=3 (t>=9) and w=4 (t>=17): A*H1 >= 8*den1 (exact, t<60)",
+   "pass": true
+  },
+  {
+   "name": "E1 engine thresholds == {9,17,2w^2-6w+10} for w=3..25",
+   "pass": true
+  },
+  {
+   "name": "E2 no early exceedance + persistence (w=3..12, t*+40)",
+   "pass": true
+  },
+  {
+   "name": "X4 K8058 X: floor(X/2)==B(3,1)-Phi(3) and X>=2 <=> num1>=2 (w3..12,t4..39)",
+   "pass": true
+  }
+ ],
+ "all_pass": true
+}
