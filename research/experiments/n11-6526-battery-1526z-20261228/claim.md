@@ -340,3 +340,18 @@ Takeover13 recovery resume + ck22 (1552z long-term lane, 2026-12-29,
   battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+ck23 (1552z long-term lane, r12, 2026-12-29, 16:46Z): +223587 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 4,540,335
+result=2, walls 57/57/60/59s; third A/B pair-identical result=2 nodes
+5,313,867 ttHits 2,881,958 ttOverwrites 1,187,878 clean; legal
+113=113 PASS; cold first measurement) and +223706 LOSS(2) @15M
+standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 6,295,514
+result=2, walls 86/90/81/81s; third A/B pair-identical result=2 nodes
+7,510,104 ttHits 3,816,540 ttOverwrites 3,316,760 clean; legal
+114=114 PASS; cold first measurement) -> 31/63, 31 LOSS(2), WIN 0.
+Closure: merge_raw 140g/62t; build_verdict 31 rows 0 mismatch; fixed
+audit 31/31 PASS 0 FAIL (audit-ck23-1552z.log); remaining 32 keys.
+Runner r12 continues (223799 + 221745 in flight, maxpar 2). 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
