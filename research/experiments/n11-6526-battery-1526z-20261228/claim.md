@@ -563,3 +563,21 @@ cores, within the ~4-parallel lane guideline (1719z precedent).
 battery triggers yield; RELEASED-on-death if no next publish. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck28 (2130z long-term lane, 2026-12-29, 23:21Z) - RESULTS: +218452
+LOSS(2) @15M standard clean - DETERMINISM WITNESS: gate pp1-pp4
+node-exact 5,630,007 result=2 4/4, third A/B pair-identical
+6,797,573 / ttHits 3,509,525 clean, legal 109=109; this cold
+re-measure reproduces the 40th-wave-lost local measurement
+node-exact (recovery note 469f65d9 recorded gate 5,630,007 4/4 /
+third pair-identical 6,797,573 / legal 109). +219212 LOSS(2) @15M
+standard clean: gate pp1-pp4 node-exact 6,318,980 result=2 4/4,
+third A/B pair-identical 7,499,403 / ttHits 3,821,913 clean, legal
+113=113 (the lost partial had third A done; cold re-measure
+clean). -> 40/63, 40 LOSS(2), WIN 0. Fixed audit 40/40 PASS 0
+FAIL (audit-ck28-2130z.log); REMAINING 23 keys, head
+219928/220534 (in flight on r15). 6526 measurement ownership:
+2130z lane; a foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
