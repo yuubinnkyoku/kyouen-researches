@@ -596,3 +596,15 @@
   ownership returns to RELEASED (no 120-min bar). 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+- 13:19Z 33rd-wave recovery note (1230z lane): env-reset ~13:16Z
+  wiped the sandbox and killed runner r18 mid-flight, 9 minutes
+  after the takeover12 relaunch. Lost unpublished (all
+  resume-safe cold): 920694 (gate in flight) and 889973 (gate in
+  flight). Published state through takeover12 (b916e3d7) is safe:
+  45/62 done, 45 LOSS(2), WIN 0 on main. Recovery in progress:
+  re-bridge, k18cal RECOVERY bracket, fixed audit, runner relaunch
+  (920694 + 889973 cold), recovery commit to follow. 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
