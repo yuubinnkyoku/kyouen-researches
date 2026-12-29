@@ -676,3 +676,14 @@
   unchanged. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+- 16:00Z ck55 (1516z lane, r20): +574231 LOSS(2) @15M standard
+  clean (gate pp1-pp4 node-exact 8,370,705 4/4 result=2 - pp1/pp2
+  walls 204/218s inflated by the disclosed duplicate-period
+  contention, pp3/pp4 112/106s; third A/B pair-identical
+  10,045,073 ttHits 5,099,339 ttOv 5,850,769 clean, legal
+  110=110) -> 47/62, 47 LOSS(2), WIN 0; fixed audit 47/47 PASS 0
+  FAIL (audit-ck55-1516z.log). 920694 (pp4 in flight) + 238939
+  (launched 15:58:26Z) in flight (r20 maxpar 2). 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
