@@ -1,0 +1,13 @@
+W1 wide b<=16 m<=34 j<=13 z<=36: cells=219632 BAD=0
+W2 deep-b b=15: cells=495 BAD=0
+W2 deep-b b=20: cells=495 BAD=0
+W2 deep-b b=30: cells=495 BAD=0
+W2 deep-b b=40: cells=495 BAD=0
+W3 large-j: cells=8556 BAD=0
+W4 far-z 21..110: cells=41310 BAD=0
+W5 double-b m=b, b in [10,40]: cells=6975 BAD=0
+W6 b=1 rider GU: cells=22140 BAD=0
+W7 m=1 all-ones row: cells=1066 BAD=0
+naive-engine differential: cells=4851 DIFF=0
+TOTAL claim-vs-engine cells=301659 BAD=0  naive-diff=0
+X2 ALL PASS

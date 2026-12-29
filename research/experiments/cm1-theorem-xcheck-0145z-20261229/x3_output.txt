@@ -1,0 +1,16 @@
+=== x3: independent proof of K3688 (c=j-1 master theorem) ===
+P0 A1 engine cross: cells=647 BAD=0
+P0 S1 engine cross: cells=619 BAD=0
+P0 empty-family cross: cells=169 BAD=0
+P0 R=0 bases checked, BAD total=0
+P1 A1 window closure: cells=1267 BAD=0
+P1 A1 class coverage: combos=16 BAD=0
+P2 S1 window closure: cells=1229 BAD=0
+P2 S1 class coverage: combos=24 BAD=0
+P3a/P3b/P3d: classes=19968 satisfiable=2508 unsatisfiable=17460
+P3a determination BAD=0  P3b sigF BAD=0  P3d equation BAD=0
+P3c window W1 b<=12 m<=30 j<=11 z<=30: cells=109368 classes=2508 BAD=0
+P3c window W2 b<=6 m<=60 j<=15 z<=40: cells=226320 classes=2508 BAD=0
+P3e bases BAD=0
+TOTAL BAD=0
+X3 ALL PASS

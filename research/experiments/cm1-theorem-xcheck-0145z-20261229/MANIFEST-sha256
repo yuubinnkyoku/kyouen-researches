@@ -1,0 +1,22 @@
+# MANIFEST-sha256 (cm1-theorem-xcheck-0145z-20261229, K3688 c=j-1 MASTER THEOREM third-party xcheck)
+# engine pin: 447f639d (engine.py sha256 952fcdae..., 1042 bytes, common blob)
+# X1 byte-exact 2/2 (31,719 cells); X2 301,659 cells BAD=0 + naive diff 4,851 DIFF=0; X3 ALL PASS (P0-P3e)
+# verify: sha256sum -c MANIFEST-sha256
+1bb8ba084c55df36fd3befc4e6609ed64fbad6dcb30c17c379eaac02a44f8aec  NOTES-xcheck.md
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+8c687adf342512c7a8083057ef4a02193b010ee06eda58766a7a9145867a78df  naive_engine.py
+2de9587b301c873df67d6229f108dfed37ab393c38aff6d34d5cd5fd827c5405  x2_diffcheck_cm1.py
+c646b7ac5feb8c35c78e5431686e06a9a5ebdadd3abff98c794082a2cb828b64  x2_output.txt
+6a7cee8893e06675d9267e2e3db41d6391ffe1521a77e5b0483e644b36f6e336  x3_prove_cm1.py
+7732473254dcaa2ae4ccb60766233b1ca26f1577361fb8340c2f6e2f010a8ac6  x3_output.txt
+67f1a43e8d84f4908e57e631eeb904e2bd17eb9545a09a74a70fb2c23fea2aee  probe_slices1.py
+fdea61de96f14c6934c9fb9a9d9b812fc2e5c55052a230f2ecf6300b264bffc3  probe_slices1_output.txt
+33ebcb131e07998693549991fc98b62f2fb1416901885e76a9f8d1795e27ae56  x1/check_cminus1_algebra.txt
+f8d534bb232156c17849d786c9b7755440b8f7ae15e04719ca225aad295f5f04  x1/probe_cminus1.txt
+423c053e693a95d1c49f03af24477521ebef24bdf8b696d942bb4413cc147400  their-verbatim/MANIFEST-sha256
+d98b8309c2ed176fbb9e980558045c942396da1c92e9e4d8ec2bdfc00ef189ee  their-verbatim/NOTES-cm1thm.md
+c1121e0f2e6958adfae6f706eee619e6b7b5840ac2f6d10e16292a5d2573f757  their-verbatim/check_cminus1_algebra.py
+3437742fe69868918cfbed768f66ec9bd9eb10b8b99ffa34d24f2e49ffffd8d8  their-verbatim/probe_cminus1.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  their-verbatim/engine.py
+33ebcb131e07998693549991fc98b62f2fb1416901885e76a9f8d1795e27ae56  their-verbatim/output/check_cminus1_algebra.txt
+f8d534bb232156c17849d786c9b7755440b8f7ae15e04719ca225aad295f5f04  their-verbatim/output/probe_cminus1.txt
