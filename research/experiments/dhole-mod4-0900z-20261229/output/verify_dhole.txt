@@ -1,0 +1,42 @@
+== X0: engine pin ==
+engine.py sha256 = 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248
+pin match: PASS
+== X1: rowengine vs raw pinned engine (c=1..6, s<=10, y<=12) ==
+cells=10842 bad=0 -> PASS
+== X2: rigorous d census, all comps 1<=s<=16 (window y<=2s+1, cmax=12) ==
+d distribution (s<=16): {0: 168, 1: 610, 2: 38, 4: 37, 5: 58, 6: 2, 8: 1}
+capped (true d>=12, excluded from claims): none
+observed d values: [0, 1, 2, 4, 5, 6, 8]
+d values with d≡3 (mod 4): [] -> PASS (none)
+d=4: 37 witnesses: [(4, 1, 1, 1, 1), (5, 1, 1, 1, 1), (5, 2, 1, 1, 1), (6, 2, 1, 1, 1), (6, 1, 1, 1, 1, 1), (7, 1, 1, 1, 1, 1), (6, 3, 1, 1, 1), (6, 2, 2, 1, 1), (7, 3, 1, 1, 1), (7, 2, 2, 1, 1), (7, 2, 1, 1, 1, 1), (6, 2, 2, 1, 1, 1)] ...
+d=5: 58 witnesses: [(4, 1, 1, 1, 1, 1), (5, 1, 1, 1, 1, 1), (4, 1, 1, 1, 1, 1, 1), (5, 2, 1, 1, 1, 1), (5, 1, 1, 1, 1, 1, 1), (4, 1, 1, 1, 1, 1, 1, 1), (6, 2, 1, 1, 1, 1), (6, 1, 1, 1, 1, 1, 1), (5, 2, 1, 1, 1, 1, 1), (5, 1, 1, 1, 1, 1, 1, 1), (4, 1, 1, 1, 1, 1, 1, 1, 1), (7, 1, 1, 1, 1, 1, 1)] ...
+d=6: 2 witnesses: [(8, 1, 1, 1, 1, 1, 1, 1), (9, 1, 1, 1, 1, 1, 1, 1)]
+d=8: 1 witnesses: [(8, 1, 1, 1, 1, 1, 1, 1, 1)]
+X2 result: PASS
+== X3: C-class laws s<=17 (C = {t<0 & tau2<0}) ==
+C-class comps s<=17: 187
+Row_3 law violations: 0 -> PASS
+HOLE (t<=-3 => Row_4=S) violations: 0 -> PASS
+r4 P-law (t in {-1,-2}) violations: 0 -> PASS
+r4=P cases: 11 (all at (t,tau2) in {(-2,-1),(-1,-2)}: True)
+X3 result: PASS
+== X4: tower d-map and closed-form law ==
+n= 1:   0  1  1  1  1  1  1  1  1  1  1  1  1  1
+n= 2:   0  0  1  1  1  1  1  1  1  1  1  1  1  1
+n= 3:   0  0  1  1  1  1  1  1  1  1  1  1  1  1
+n= 4:   0  0  0  2  4  5  5  5  5  5  5  5  5  5
+n= 5:   0  0  0  2  4  5  5  5  5  5  5  5  5  5
+n= 6:   0  0  0  0  2  4  5  5  5  5  5  5  5  5
+n= 7:   0  0  0  0  2  4  5  5  5  5  5  5  5  5
+n= 8:   0  0  0  0  0  2  4  6  8  9  9  9  9  9
+n= 9:   0  0  0  0  0  2  4  6  8  9  9  9  9  9
+n=10:   0  0  0  0  0  0  2  4  6  8  9  9  9  9
+n=11:   0  0  0  0  0  0  2  4  6  8  9  9  9  9
+n=12:   0  0  2  4  6  8 10 12 13
+n=13:   0  0  2  4  6  8 10 12 13
+tower cells checked: 172, law violations: 0 -> PASS
+== X5: TAMPER (3 corruptions, each must be DETECTED) ==
+T1 toggle-xor-removed engine disagrees with pinned semantics on 39 cells: DETECTED
+T2 tampered toggle disagrees with raw engine on 7 cells: DETECTED
+T3 off-by-one tower law at (n=8,j=8): d=8, corrupted pred=9: DETECTED
+X5 result: PASS
