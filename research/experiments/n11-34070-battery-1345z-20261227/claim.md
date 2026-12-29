@@ -737,3 +737,35 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover14 stake (1307z long-term lane, 2026-12-29, 13:50Z)
+
+- RELEASED-on-death orphan takeover: the 1050z owner's last publish
+  is the 12:35:28Z takeover13 evidence c4fd9d80; no publish through
+  the 33rd env-reset wave (~13:16Z) and no recovery note 35+ min
+  after it, while surviving lanes published recovery notes within
+  minutes (1230z 13:19:11Z). r21 (885619 + 562666 cold, launched
+  12:34:57Z) would have completed and published well before 13:45Z
+  if alive (0702z r18 precedent: 50 min for the pair). Pre-push
+  re-check at main: no 34070 commit since c4fd9d80.
+- Published state: 29/62 done, 29 LOSS(2), WIN 0 (fixed audit
+  29/29 PASS at takeover13). Lost in-flight (unpublished,
+  resume-safe cold): 885619 + 562666 (the WIN(1) candidate
+  re-measurements, 3rd loss: 29th wave killed r18 mid-b3, 30th wave
+  killed r19/r20, 33rd wave killed r21).
+- Plan: functional bridge (scripts 8 + input 2 + root docs incl.
+  supp60-885619-resume.sh + per-key raws 29x4 + raw-k18cal pair 2;
+  history logs not re-fetched, partial bridge per takeover6-13
+  precedent) -> git-blob-sha1 verification -> engine sha256 pins ->
+  k18cal TAKEOVER14 bracket -> fixed audit 29/29 -> runner r22
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on 885619 +
+  562666 cold; publish-as-you-go. If 885619 terminates
+  INDET-at-30M, supp60-885619-resume.sh follows the 956122
+  precedent. This host also runs the 6526 r10 runner (maxpar 2) -
+  4 node processes on 2 cores, within the ~4-parallel lane
+  guideline.
+- 34070 measurement ownership: 1307z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
