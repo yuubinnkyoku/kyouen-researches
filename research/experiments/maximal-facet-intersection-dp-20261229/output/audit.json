@@ -1,0 +1,101 @@
+{
+  "antichains": 194,
+  "antichain_safe_states": 1440,
+  "random_hypergraphs": 150,
+  "random_sg_states": 10029,
+  "random_dual_states": 5950,
+  "random_pn_states": 5211,
+  "random_truncated_states": 5290,
+  "geometry": [
+    {
+      "board": 3,
+      "occupied": [],
+      "points": 9,
+      "facets": 56,
+      "max_incidence": 40,
+      "raw_sg_states": 298,
+      "raw_pn_states": 46,
+      "dual_core_states": 286,
+      "dual_truncated_root_states": 286,
+      "root_grundy": 1
+    },
+    {
+      "board": 4,
+      "occupied": [],
+      "points": 16,
+      "facets": 928,
+      "max_incidence": 366,
+      "raw_sg_states": 5811,
+      "raw_pn_states": 1787,
+      "dual_core_states": 4867,
+      "dual_truncated_root_states": 4840,
+      "root_grundy": 0
+    },
+    {
+      "board": 5,
+      "occupied": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "points": 9,
+      "facets": 13,
+      "max_incidence": 5,
+      "raw_sg_states": 26,
+      "raw_pn_states": 21,
+      "dual_core_states": 23,
+      "dual_truncated_root_states": 23,
+      "root_grundy": 0
+    }
+  ],
+  "chain": [
+    {
+      "t": 4,
+      "points": 8,
+      "facets": 5,
+      "raw_sg": 48,
+      "raw_pn": 32,
+      "dual_sg": 15,
+      "dual_truncated": 15,
+      "root": 0
+    },
+    {
+      "t": 8,
+      "points": 16,
+      "facets": 9,
+      "raw_sg": 1280,
+      "raw_pn": 360,
+      "dual_sg": 45,
+      "dual_truncated": 45,
+      "root": 0
+    },
+    {
+      "t": 12,
+      "points": 24,
+      "facets": 13,
+      "raw_sg": 28672,
+      "raw_pn": 3405,
+      "dual_sg": 91,
+      "dual_truncated": 91,
+      "root": 0
+    }
+  ],
+  "status": "PASS"
+}
