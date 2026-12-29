@@ -1,0 +1,18 @@
+{
+ "ctrl": "add(27,3) to classA seed",
+ "verify": {
+  "ok": true,
+  "size": 42,
+  "rows": [
+   6,
+   6,
+   6,
+   6,
+   6,
+   6,
+   6
+  ],
+  "minRow": 6
+ },
+ "note": "maximal safe but 42 stones - not row-deficient, not a witness"
+}

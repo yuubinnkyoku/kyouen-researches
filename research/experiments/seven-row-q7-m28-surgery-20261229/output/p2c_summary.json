@@ -1,0 +1,119 @@
+{
+ "kit": "seven-row-q7-m28-surgery-20261229",
+ "date": "2026-12-29",
+ "lane": "fast",
+ "board": {
+  "w": 7,
+  "m": 28,
+  "q": 7
+ },
+ "claim": "COMPLETE 1-move and 2-move (4-edit) sequentially-safe surgery negative on both placement classes of the m=27 dual-verified witness on 7x28; no row-deficient maximal-safe 41-stone config on 7x28 lies within two sequentially-safe stone moves of any placement of the m=27 witness. Edit-distance-bounded statement only.",
+ "progressFields": {
+  "key": "first move r1>s1",
+  "U1": "uncovered-set size of intermediate config C1",
+  "s2cand": "second-move s2 candidates surviving the help-set intersection",
+  "nres": "verifyConfig calls (special-case t-occupied removals, MISMATCH guards, hits)",
+  "nmove": "exact uncoveredMove evaluations of second moves",
+  "hit": "witness found"
+ },
+ "runs": [
+  {
+   "seed": "classA_id@0_target(27,3)",
+   "progressFile": "p2c_A.jsonl",
+   "safeFirstMoves": 852,
+   "hits": 0,
+   "s2candTotal": 13725,
+   "exactMoveEvals": 76675,
+   "specialVerifyCalls": 0
+  },
+  {
+   "seed": "classB_id@1_target(0,3)",
+   "progressFile": "p2c_B.jsonl",
+   "safeFirstMoves": 852,
+   "hits": 0,
+   "s2candTotal": 13727,
+   "exactMoveEvals": 76662,
+   "specialVerifyCalls": 0,
+   "u1Histogram": {
+    "1": 6,
+    "2": 118,
+    "3": 155,
+    "4": 160,
+    "5": 111,
+    "6": 57,
+    "7": 72,
+    "8": 1,
+    "9": 19,
+    "16": 6,
+    "17": 11,
+    "18": 22,
+    "19": 52,
+    "20": 31,
+    "21": 22,
+    "22": 8,
+    "23": 1
+   }
+  }
+ ],
+ "totals": {
+  "seeds": 2,
+  "safeFirstMoves": 1704,
+  "s2candTotal": 27452,
+  "exactMoveEvals": 153337,
+  "specialVerifyCalls": 0,
+  "hits": 0
+ },
+ "keySetDistinctness": {
+  "commonKeysClassAclassB": 97,
+  "of": 852,
+  "note": "distinct searches; identical aggregate counts are structural (dx=0 vs dx=1 mirror the board)"
+ },
+ "abValidation": [
+  {
+   "file": "ab_classA.json",
+   "nSafeMoves": 852,
+   "nAgree": 852,
+   "nVerifyConsistent": 852,
+   "verdict": "PASS"
+  },
+  {
+   "file": "ab_classB.json",
+   "nSafeMoves": 852,
+   "nAgree": 852,
+   "nVerifyConsistent": 852,
+   "verdict": "PASS"
+  }
+ ],
+ "repair1": {
+  "classA": {
+   "candidates": 158,
+   "safeFilterRejects": 675,
+   "tblockFilterRejects": 110,
+   "tCurves": 1,
+   "sCells": 23,
+   "hits": 0
+  },
+  "classB": {
+   "candidates": 158,
+   "safeFilterRejects": 675,
+   "tblockFilterRejects": 110,
+   "tCurves": 1,
+   "sCells": 23,
+   "hits": 0
+  }
+ },
+ "calibrations": {
+  "nativeCensus": "7x27 witness: safe, maximal, unblocked [], 22 blockers, rows [6,6,6,5,6,6,6] - bit-exact vs dual-verified w77_27.json",
+  "placements": "8 placements on 7x28 all safe, exactly one unblocked cell each: dx=0 -> (27,3), dx=1 -> (0,3); matches the 2026-11-28 m28 class-split declaration disclosure",
+  "negctrl": {
+   "rm03": "safe but not maximal (cell 0,3)",
+   "add273": "maximal safe but 42 stones rows [6,6,6,6,6,6,6] - not row-deficient, not a witness"
+  }
+ },
+ "nonClaims": [
+  "no width-absence claim: M_{7,7} in [28,708] unchanged",
+  "jump pairs (both moves individually unsafe, jointly safe) not covered",
+  "3-move search not attempted",
+  "11x11 UNKNOWN; verdicts not consumed; WIN/LOSS adjudication is the chain owner exclusive right"
+ ]
+}
