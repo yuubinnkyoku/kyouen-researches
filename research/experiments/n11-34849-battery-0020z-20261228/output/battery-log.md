@@ -626,3 +626,33 @@
 - 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## takeover10 (0909z lane, 09:21Z 2026-12-29)
+
+- Orphan takeover after the 29th wave: last owner publish
+  takeover9 stake 649ac354 06:27:11Z (0510z lane), bar expired
+  08:27Z, no kit commits since; the 29th wave (~08:03Z) wiped the
+  0510z sandbox with runner r13 mid-flight on 117154
+  (unpublished, resume-safe cold). 61/62 done, 61 LOSS(2), WIN 0;
+  only 117154 remains. Prior attempts both wave-lost unpublished:
+  r12 launch 03:29:12Z (0158z lane), r13 launch ~06:27Z (0510z
+  lane) - neither closed the key, so 117154 is expected to be a
+  30M-battery/escalation key; disclosed.
+- Bridge phase 1: 75/75 git-blob-SHA-1-exact (root docs 3 +
+  battery-log 1 + input 2 + scripts 8 + done markers 61); engine
+  pins re-verified (jsreplay 845856175d / third_impl 08ea958ff59c
+  / k18.csv ece228430fce / keys-34849 a19fa050). Per-key
+  gate/third/legal raws and the fixed audit are deferred to the
+  full bridge before closure (takeover9 partial-bridge
+  precedent; disclosed).
+- k18cal TAKEOVER10 bracket PASS 09:19:30Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes, wall 14s/14s low
+  contention; third 3,206,199 / ttHits 1,825,665 / ttOv 66,792
+  clean).
+- Runner r14 launched 09:19:54Z on 117154 cold (maxpar 1,
+  STOP_AT_WIN, budget 100000s, setsid detached); legal probe
+  derived=108 expected=108 PASS.
+- 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right; check.py/build.py not run (PC unreachable, scheduled
+  task).
