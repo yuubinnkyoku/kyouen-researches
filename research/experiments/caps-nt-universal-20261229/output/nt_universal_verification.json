@@ -1,0 +1,55 @@
+{
+ "gates": {
+  "N1": {
+   "checked": 4914,
+   "bad": 0,
+   "min_dS": 23,
+   "eq_pts": [
+    [
+     4,
+     3,
+     0
+    ]
+   ]
+  },
+  "N2": {
+   "checked": 178640,
+   "bad": 0
+  },
+  "N3": {
+   "checked": 2072,
+   "bad": 0
+  },
+  "N4": {
+   "checked": 2016,
+   "bad": 0,
+   "min_bound": 36
+  },
+  "N5": {
+   "f_checked": 197,
+   "bad_f": 0,
+   "step_checked": 298,
+   "bad_step": 0,
+   "min_step": 85
+  },
+  "N6": {
+   "scanned": 178640,
+   "gap_viol": 0,
+   "ties": 0,
+   "min_pos_D": 18,
+   "max_neg_D": -5,
+   "min_D0": 18
+  },
+  "N7": {
+   "races": 92,
+   "bad": 0
+  },
+  "N8": {
+   "races": 92,
+   "bad": 0,
+   "amin0": 0
+  }
+ },
+ "fails": [],
+ "all_pass": true
+}
