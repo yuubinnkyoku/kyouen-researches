@@ -715,3 +715,17 @@
   ownership returns to RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+- 10:55Z 31st-wave recovery note (0954z lane): env-reset ~10:50Z wiped the
+  sandbox and killed runner r20 mid-flight. Lost unpublished (all
+  resume-safe cold): 885619 (gate pp1-pp4 @15M INDET budget-exact +
+  30M battery b1-b3 complete, b4 in flight at wave death - the WIN(1)
+  candidate re-measurement, deterministic engines reproduce the rows)
+  and 562666 (gate pp1-pp3 done, pp4 in flight). Published state
+  through the takeover12 stake 35ff8433 is safe (29/62, 29 LOSS(2),
+  WIN 0 on main). Recovery in progress: re-bridge, k18cal RECOVERY
+  bracket, fixed audit, runner relaunch (885619 + 562666 cold),
+  recovery commit to follow. STOP_AT_WIN will halt new launches once
+  the WIN(1) keys re-confirm. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

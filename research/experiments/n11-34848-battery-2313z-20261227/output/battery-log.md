@@ -570,3 +570,13 @@
   maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+- 10:55Z 31st-wave recovery note (0954z lane): env-reset ~10:50Z wiped the
+  sandbox and killed runner r17 mid-flight. Lost unpublished (all
+  resume-safe cold): 920694 (gate pp1-pp3 done, pp4 in flight) and
+  889973 (gate pp1 done). Published state through ck53 1ad08c23 is
+  safe (45/62, 45 LOSS(2), WIN 0 on main). Recovery in progress:
+  re-bridge, k18cal RECOVERY bracket, fixed audit, runner relaunch
+  (920694 + 889973 cold), recovery commit to follow. 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
