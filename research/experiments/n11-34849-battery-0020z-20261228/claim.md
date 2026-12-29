@@ -353,3 +353,43 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## takeover9 claim (0510z lane, 06:15Z 2026-12-29)
+
+- State at takeover: 61/62 done, 61 LOSS(2), WIN 0 (ck34
+  c3f554b5 03:34:01Z, fixed audit 61/61 PASS). The only
+  remaining key is 117154 (1729382256910270468:70385924046848,
+  legal 108 expected, priority 62 = last of the keyset).
+- Ownership: the 0158z lane's last publish on this battery was
+  ck34 03:34:01Z; the 120-min bar expired 05:34Z; the 27th
+  (~05:44Z) and 28th (~05:54Z) env-reset waves wiped all lane
+  sandboxes. Pre-push re-check: no foreign claim, stake or
+  publish on this battery since ck34 (commit listing on the
+  kit path). Takeover per the 120-min bar convention
+  (1750z precedent).
+- Partial bridge disclosure (wave-cadence mitigation): scripts
+  jsreplay.js / third_impl.js / k18cal_34849.sh /
+  measure_one_34849.sh / parallel_slice_34849.sh + input
+  (keys-34849.txt, k18.csv) + all 61 published done markers
+  fetched and verified (engine pins: jsreplay 845856175d... /
+  third_impl 08ea958ff59c... byte-exact). NOT yet bridged: the
+  per-key gate/third/legal raw files of the 61 done keys and
+  the audit/merge_raw/build_verdict scripts - they are all
+  published on main and will be bridged before the closure
+  pipeline runs; the 61 done keys carry audit PASS records from
+  their publishing cks. Fixed audit at this stake is therefore
+  DEFERRED to the full-bridge moment (disclosed; the runner
+  only needs the done markers to skip the 61 done keys).
+- k18cal TAKEOVER9 bracket PASS 06:11:37Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean; wall ~64s
+  co-hosted with the 12016 r3 runner).
+- Runner: parallel_slice_34849.sh r13, maxpar 1 (single
+  remaining key; this host co-runs the 0510z lane's 12016
+  battery at maxpar 2 - 3 node processes on 2 cores, within
+  the ~4-parallel lane guideline), STOP_AT_WIN, budget 100000s,
+  done-marker skip, setsid detached; 117154 cold.
+- 34849 measurement ownership: 0510z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.

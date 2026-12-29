@@ -610,3 +610,19 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right;
   check.py/build.py not run (PC unreachable, scheduled task).
+
+## takeover9 (0510z lane, 06:15Z 2026-12-29)
+
+- Orphan takeover after the 27th/28th waves: last owner publish
+  ck34 03:34:01Z, bar expired 05:34Z. 61/62 done, 61 LOSS(2),
+  WIN 0; only 117154 remains.
+- Partial bridge (scripts 5 + input 2 + done markers 61;
+  per-key raws and audit scripts to follow before closure -
+  disclosed in the claim). k18cal TAKEOVER9 bracket PASS
+  06:11:37Z (gate 2,794,769 node-exact both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOv 66,792 clean).
+- Runner r13 launched on 117154 cold (maxpar 1, STOP_AT_WIN,
+  budget 100000s, setsid). Fixed audit deferred to full bridge.
+- 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
