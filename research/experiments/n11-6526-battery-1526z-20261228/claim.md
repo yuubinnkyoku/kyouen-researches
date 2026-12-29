@@ -355,3 +355,21 @@ audit 31/31 PASS 0 FAIL (audit-ck23-1552z.log); remaining 32 keys.
 Runner r12 continues (223799 + 221745 in flight, maxpar 2). 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck24 (1552z long-term lane, r12, 2026-12-29, 16:55Z): +223799 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 4,818,576
+result=2, walls 62/58/63/57s; third A/B pair-identical result=2 nodes
+5,612,390 ttHits 3,062,637 ttOverwrites 1,459,331 clean; legal
+109=109 PASS; cold first measurement) and +222141 LOSS(2) @15M
+standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 4,824,659
+result=2, walls 61/79/87/78s co-hosted with the 12166 runner r1;
+third A/B pair-identical result=2 nodes 5,651,715 ttHits 3,059,272
+ttOverwrites 1,498,794 clean; legal 107=107 PASS; cold first
+measurement) -> 33/63, 33 LOSS(2), WIN 0. Closure: merge_raw
+148g/67t; build_verdict 33 rows 0 mismatch; fixed audit 33/33 PASS
+0 FAIL (audit-ck24-1552z.log); remaining 30 keys. Runner r12
+continues (221745 in third B + 222489 in flight, maxpar 2; host also
+runs the 12166 runner r1 maxpar 2 - 4 node processes on 2 cores,
+within the ~4-parallel lane guideline). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
