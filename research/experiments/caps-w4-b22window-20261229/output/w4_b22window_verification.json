@@ -1,0 +1,90 @@
+{
+ "gates": {
+  "W1": {
+   "checked": 2028,
+   "bad": 0
+  },
+  "W2": {
+   "checked": 1406,
+   "bad": 0,
+   "min_pos": 5,
+   "zeros": "38 pts, all t=3"
+  },
+  "W3": {
+   "checked": 1368,
+   "bad": 0
+  },
+  "W4": {
+   "checked": 741,
+   "bad": 0
+  },
+  "W5": {
+   "checked": 17226,
+   "bad": 0
+  },
+  "W6": {
+   "checked": 3589,
+   "bad": 0
+  },
+  "W7": {
+   "checked": 297,
+   "bad": 0,
+   "u_expansion": [
+    3,
+    84,
+    463,
+    720
+   ]
+  },
+  "W8": {
+   "checked": 297,
+   "bad": 0,
+   "u_expansion": [
+    1,
+    67,
+    422,
+    704
+   ]
+  },
+  "W9": {
+   "exact_scan": 3159,
+   "bad_exact": 0,
+   "rat_scan": 284829,
+   "bad_rat": 0,
+   "engine_pts": 17,
+   "bad_engine": 0
+  },
+  "W10": {
+   "poly_pts": 998,
+   "bad_poly": 0,
+   "sign_pts": 397,
+   "bad_sign": 0,
+   "chain_pts": 41,
+   "bad_chain": 0
+  },
+  "W11": {
+   "races": 99,
+   "bad": 0,
+   "w3_races": 23,
+   "w3_bad": 0
+  },
+  "W13": {
+   "checked": 1406,
+   "bad": 0,
+   "min": 36,
+   "argmin": [
+    4,
+    3
+   ],
+   "corner_ok": true
+  },
+  "W14": {
+   "checked": 18,
+   "bad": 0,
+   "enum_w": 5,
+   "enum_bad": 0
+  }
+ },
+ "all_pass": true,
+ "fails": []
+}
