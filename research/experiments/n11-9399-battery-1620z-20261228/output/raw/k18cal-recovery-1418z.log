@@ -1,0 +1,13 @@
+k18cal RECOVERY-1418Z bracket (1418z lane, 9399 35th-wave recovery)
+command: bash scripts/k18cal_9399.sh RECOVERY-1418Z
+(console: 3 node invocations; UNDICI-EHPA warnings; 2x "# forbidden quadruples: 95670")
+(Use `node --trace-warnings ...` to show where the warning was created)
+K18CAL_RECOVERY-1418Z 15:25:31Z
+
+bracket rows appended to the raw-k18cal pair (+2 gate / +1 third), republished:
+k18cal,15000000,pp2,# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456
+k18cal,15000000,pp2,# replay_done rows=1 wall_s=15
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,10.50,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+
+pins: gate 2,794,769 node-exact res=2 both passes; third 3,206,199/1,825,665 ttOv 66,792 clean. PASS.
