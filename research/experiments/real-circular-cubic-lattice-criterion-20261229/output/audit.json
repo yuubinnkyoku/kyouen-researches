@@ -1,0 +1,48 @@
+{
+  "status": "PASS",
+  "criterion_cases": 150,
+  "cases": [
+    {
+      "N": 4,
+      "cases": 2,
+      "realizable": 2,
+      "max_minor": 1
+    },
+    {
+      "N": 5,
+      "cases": 32,
+      "realizable": 6,
+      "max_minor": 4
+    },
+    {
+      "N": 6,
+      "cases": 116,
+      "realizable": 76,
+      "max_minor": 4
+    }
+  ],
+  "torsion_witness_congruences": [
+    {
+      "modulus": 3,
+      "N": 8,
+      "minor": 6,
+      "forced_rows": 18
+    },
+    {
+      "modulus": 4,
+      "N": 9,
+      "minor": 8,
+      "forced_rows": 27
+    },
+    {
+      "modulus": 5,
+      "N": 9,
+      "minor": 5,
+      "forced_rows": 39
+    }
+  ],
+  "abstract_witness_vertices": 30,
+  "abstract_witness_edges": 65,
+  "pair_unions": 105,
+  "forced_2torsion_elements": 5
+}
