@@ -1,0 +1,49 @@
+=== MODE C-THM ===
+[C-THM] S<=26 R<=26 z<=52 (R<=z): 182520 cells BAD=0 -> ALL PASS
+DONE
+=== MODE C-FORM ===
+[C-FORM] S<=26 R<=26 z<=52 (R<=z): 182520 cells BAD=0 -> ALL PASS
+DONE
+=== MODE E-CONS ===
+[E-CONS] n<=26 R<=26 z<=52 (R<=z): 28080 cells (engine == CxD == E) BAD=0 -> ALL PASS
+DONE
+=== MODE U-THM ===
+[U-THM] S<=26 R<=z+1<=26: 26544 cells BAD=0 -> ALL PASS
+DONE
+=== MODE W-THM ===
+[W-THM] R-z in 2..12, S<=34: 5236 class cells BAD=0 (vacuous 528) -> ALL PASS
+DONE
+=== MODE TRANS ===
+[TRANS] k<=24 j<=8 z<=30 R<=z+2j+1: 780450 cells BAD=0 -> ALL PASS
+DONE
+=== MODE C-FAIL ===
+  C-FAIL-BANDVIOLATION R=4 S=3 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=6 S=5 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=8 S=7 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=10 S=9 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=12 S=11 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=14 S=13 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=16 S=15 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=18 S=17 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=20 S=19 z=2 t=1: C holds
+  C-FAIL-BANDVIOLATION R=22 S=21 z=2 t=1: C holds
+[C-FAIL] R<=22 z<=22 S<=26 (R>z): 6325 cells
+  band (t>=1) violations: 936 (expect 0)
+  certified-but-actually-fails: 0 (expect 0)
+  coincidence (holds but not certified): 1036
+  off-band (t<=0) sample map (dw=R-z,S)->(holds,failsAll): [((2, 2), (True, False)), ((3, 2), (True, False)), ((3, 3), (True, False)), ((4, 2), (True, False)), ((4, 3), (True, False)), ((4, 4), (True, False)), ((5, 2), (True, False)), ((5, 3), (True, False)), ((5, 4), (True, False)), ((5, 5), (True, False)), ((6, 2), (True, False)), ((6, 3), (True, False)), ((6, 4), (True, False)), ((6, 5), (True, False)), ((6, 6), (True, False)), ((7, 2), (True, False)), ((7, 3), (True, False)), ((7, 4), (True, False)), ((7, 5), (True, False)), ((7, 6), (True, False)), ((7, 7), (True, False)), ((8, 2), (True, False)), ((8, 3), (True, False)), ((8, 4), (True, False))]
+DONE
+=== MODE DEVIATE ===
+  DEVIATE-COINCIDENCE R=2 S=4 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=5 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=6 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=7 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=8 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=9 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=10 z=0 delta=2
+  DEVIATE-COINCIDENCE R=2 S=11 z=0 delta=2
+[DEVIATE] delta in 2..10, S<=30: 4395 cells; class-deviation present 3022, subclass-coincides 1373 -> COINCIDENCES FOUND
+DONE
+=== MODE C3-PROBE ===
+[C3-PROBE] a<=9 b,c>=2, R<=z<=32: 50575 cells BAD=0 -> HOLDS (empirical)
+DONE
