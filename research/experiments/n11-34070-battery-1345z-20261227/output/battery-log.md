@@ -793,3 +793,12 @@
   partials 4/5, all fetch-back verified). Plan: re-bridge -> k18cal
   RECOVERY bracket -> audit -> supp60 relaunch with per-pass partial
   publishes. RELEASED-on-death if no next publish.
+
+## Takeover18 recovery evidence (2100z lane, 2026-12-29, 22:19Z)
+
+- Re-bridge 158/158 git-blob-SHA-1-exact. k18cal RECOVERY2100Z bracket
+  PASS 22:18:09Z (gate 2,794,769 node-exact x2, third
+  3,206,199/1,825,665/66,792 clean). Fixed audit PASS=30 FAIL=2
+  (designed WIN-row flags). supp60 r2 relaunch 22:18:12Z (both keys,
+  c1-c4 @60M gate then A60/B60 @60M third; per-pass partial publishes).
+  RELEASED-on-death if no next publish.

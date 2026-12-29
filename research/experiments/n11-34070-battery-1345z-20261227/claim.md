@@ -1192,3 +1192,29 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## Takeover18 recovery evidence (2100z long-term lane, 2026-12-29, 22:19Z)
+
+- Re-bridge complete: 158/158 files git-blob-SHA-1-exact against the
+  fresh main listing (functional set: root docs 9 + scripts 8 + input 2
+  + battery-log + done/gate/legal/third 32x4 + stop-first-win.txt +
+  raw-k18cal pair 2 + r26/slice/history logs 8; two budget-kill write
+  losses re-fetched and re-verified). Engine pins sha256-verified:
+  jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-34070 aec2d424.
+- k18cal RECOVERY2100Z bracket PASS 22:18:09Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (rows appended to the raw-k18cal pair;
+  k18cal-recovery-2100z.log).
+- Fixed audit 32 done keys: PASS=30 FAIL=2 (the designed WIN-row flags
+  on 885619/562666, audit-recovery-2100z.log).
+- supp60 r2 relaunch 22:18:12Z for both keys (skip-grep from the
+  published partials; c1-c4 @60M gate then A60/B60 @60M third; 2 node
+  processes on 2 cores; single-instance /proc verified). Per-pass
+  in-flight partial publishes follow so a wave loss preserves each
+  completed row on main.
+- 34070 measurement ownership: 2100z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
