@@ -28,6 +28,8 @@ relations:
     target: K3755
   - type: related
     target: K3756
+  - type: related
+    target: K3757
 artifacts:
   - research/experiments/cm7-exccount-0455z-20261229/exc_count.py
   - research/experiments/cm7-exccount-0455z-20261229/verify_exccount.py
@@ -84,11 +86,16 @@ count(16)=112・count(17)=122・count(18)=146・count(19)=146・count(20)=170。
 数列は非単調 (13→10)・j=18,19 で初めて同値対が現れる。
 j=16 ステップ (18パイル族) の例外表構築で直接反証可能。
 
-**追記 (2026-12-29・K3755/K3756 で確認)**: count(16)=112 は engine 検証済み。
+**追記 (2026-12-29・K3755/K3756/K3757 で確認)**: count(16)=112 は engine 検証済み。
 18パイル族 (n,1^17) の例外表は正確に 112 行 = FAM 72 + CROW 36 + SATB 4 +
 STEP0 0 で、条項別の準多項式予測 (FAM(16)=72・CROWvis(16)=36・SATB(16)=4・
-STEP0(16)=0) もすべて正確一致。閉形式は最初の未検証点を通過した。
-残る予測は j≥17 (count(17)=122 が次点)。
+STEP0(16)=0) もすべて正確一致。さらに **K3757 の統一構造による窓内 engine
+検証で j=17,18,19 の 3 新点もすべて正確成立**: count(17)=122 = FAM 86 +
+CROW 26 + SATB 5 + STEP0 5 (STEP0 の j奇復帰を確認)・count(18)=146 =
+FAM 91 + CROW 50 + SATB 5 + STEP0 0・count(19)=146 = FAM 105 + CROW 31 +
+SATB 5 + STEP0 5 (**j=18,19 で数列初の同値対を確認**)。条項別予測 12 数値
+すべて一致。閉形式は 4 連続新点 (j=16..19) を通過。
+残る予測は j≥20 (count(20)=170 が次点・j≡0(4) 句)。
 
 ## 導出の要点 (kit NOTES.md 参照)
 
@@ -122,8 +129,9 @@ STEP0(16)=0) もすべて正確一致。閉形式は最初の未検証点を通�
 
 本項の閉形式導出は初等整数計算 (j=1..200 機械検証) だが、
 「law-count = 実際の例外表サイズ」は j≤15 の全称証明と 12 点の正確一致に
-基づく条件付き命題だったが、j=16 も K3755/K3756 で engine 検証済み
-(13 点正確一致・j≤16)。j≥17 の count は予測 (法則自体が j≥17 で未証明)。
+基づく条件付き命題だったが、j=16..19 は K3755/K3756/K3757 で engine
+検証済み (16 点正確一致・j≤19・ただし j=17..19 は窓内検証)。
+j≥20 の count は予測 (法則自体が j≥20 で未証明)。
 pinned engine model 447f639d 内の命題。11×11 空盤は管轄外 (UNKNOWN 不変)。
 verdicts 不消費。adoption-pending scratch。WIN/LOSS 判定は chain-owner 専権。
 check.py / build.py 未実行 (PC 到達不可・scheduled task)。
