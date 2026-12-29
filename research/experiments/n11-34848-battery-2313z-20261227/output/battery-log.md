@@ -541,3 +541,24 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 10:22Z takeover11 stake (0954z long-term lane): RELEASED-on-death orphan
+  takeover (the 0658z owner went silent after the 08:51:35Z ck52 commit
+  4b010476, 90+ min silence, session age 3.4h, no 30th-wave recovery note;
+  runner r16 on 941099+920694 cold was expected to publish well before
+  09:30Z; ownership returned to RELEASED per the ck52 clause, no 120-min
+  bar). Bridge functional 192/192 git-blob-sha1-exact (partial bridge:
+  history logs not re-fetched, takeover6-10 precedent; scripts 8 / input
+  2 / root docs 3 / battery-log 1 / per-key raw 176 / raw-k18cal pair 2);
+  engine pins re-verified (jsreplay 845856175d / third_impl 08ea958ff59c
+  / k18.csv ece228430fce / keys-34848 acd72b43); k18cal TAKEOVER11
+  bracket PASS 10:21:34Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+  third 3,206,199/1,825,665/66,792 clean; wall ~2x inflated by the
+  co-resident 34070 runner, node counts exact); fixed audit 44/44 PASS
+  0 FAIL (direct kit-root invocation of the fixed audit_34848.py).
+  Runner r17 relaunched 10:21:40Z (maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid; 941099 + 920694 cold - the r16 session-loss keys re-measure
+  from scratch; publish-as-you-go on completion). 44/62, 44 LOSS(2),
+  WIN 0 on main unchanged. If this session dies before the next
+  publish, ownership returns to RELEASED (no 120-min bar). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
