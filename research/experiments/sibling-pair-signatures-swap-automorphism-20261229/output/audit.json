@@ -1,0 +1,363 @@
+{
+  "edges11": 95670,
+  "sibling_audit": [
+    {
+      "S": [
+        60,
+        27
+      ],
+      "legal": 119,
+      "ranks": [
+        150,
+        5963,
+        68256
+      ],
+      "d4_reps": 64,
+      "pair_buckets": 64,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 83.7,
+      "exact_ms": 42.56
+    },
+    {
+      "S": [
+        0,
+        12,
+        20,
+        60,
+        93
+      ],
+      "legal": 98,
+      "ranks": [
+        561,
+        4832,
+        13828
+      ],
+      "d4_reps": 98,
+      "pair_buckets": 98,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 92.45,
+      "exact_ms": 9.33
+    },
+    {
+      "S": [
+        10,
+        12,
+        20,
+        26,
+        60,
+        93
+      ],
+      "legal": 87,
+      "ranks": [
+        572,
+        3355,
+        6691
+      ],
+      "d4_reps": 87,
+      "pair_buckets": 87,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 63.59,
+      "exact_ms": 5.02
+    },
+    {
+      "S": [
+        0,
+        12,
+        20,
+        60
+      ],
+      "legal": 105,
+      "ranks": [
+        417,
+        4958,
+        28763
+      ],
+      "d4_reps": 105,
+      "pair_buckets": 105,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 82.62,
+      "exact_ms": 23.81
+    },
+    {
+      "S": [
+        60
+      ],
+      "legal": 120,
+      "ranks": [
+        0,
+        3404,
+        89490
+      ],
+      "d4_reps": 20,
+      "pair_buckets": 20,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 40.47,
+      "exact_ms": 67.3
+    },
+    {
+      "S": [],
+      "legal": 121,
+      "ranks": [
+        0,
+        0,
+        95670
+      ],
+      "d4_reps": 21,
+      "pair_buckets": 1,
+      "ambiguous_moves": 21,
+      "checks": {
+        "refine_reject": 210
+      },
+      "merges": [],
+      "screen_ms": 23.1,
+      "exact_ms": 46690.68
+    }
+  ],
+  "automorphisms": [
+    {
+      "pair_count": 55,
+      "profile_count": 33883,
+      "equations": 167183,
+      "rank": 54,
+      "dimension": 1,
+      "generators": [
+        "0x7fffffffffffff"
+      ],
+      "S": [
+        60,
+        27
+      ],
+      "legal": 119
+    },
+    {
+      "pair_count": 0,
+      "profile_count": 19221,
+      "equations": 0,
+      "rank": 0,
+      "dimension": 0,
+      "generators": [],
+      "S": [
+        0,
+        12,
+        20,
+        60,
+        93
+      ],
+      "legal": 98
+    },
+    {
+      "pair_count": 0,
+      "profile_count": 10618,
+      "equations": 0,
+      "rank": 0,
+      "dimension": 0,
+      "generators": [],
+      "S": [
+        10,
+        12,
+        20,
+        26,
+        60,
+        93
+      ],
+      "legal": 87
+    },
+    {
+      "pair_count": 0,
+      "profile_count": 34138,
+      "equations": 0,
+      "rank": 0,
+      "dimension": 0,
+      "generators": [],
+      "S": [
+        0,
+        12,
+        20,
+        60
+      ],
+      "legal": 105
+    }
+  ],
+  "small": [
+    {
+      "S": [
+        12,
+        13,
+        11
+      ],
+      "legal": 20,
+      "ranks": [
+        41,
+        110,
+        28
+      ],
+      "d4_reps": 6,
+      "pair_buckets": 6,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 0.72,
+      "exact_ms": 0.08
+    },
+    {
+      "S": [
+        12,
+        13,
+        11,
+        15
+      ],
+      "legal": 15,
+      "ranks": [
+        41,
+        23,
+        1
+      ],
+      "d4_reps": 15,
+      "pair_buckets": 15,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 0.67,
+      "exact_ms": 0.04
+    },
+    {
+      "S": [
+        12,
+        13,
+        11,
+        15,
+        7
+      ],
+      "legal": 5,
+      "ranks": [
+        2,
+        1,
+        0
+      ],
+      "d4_reps": 5,
+      "pair_buckets": 4,
+      "ambiguous_moves": 2,
+      "checks": {
+        "yes": 1
+      },
+      "merges": [
+        [
+          5,
+          4,
+          [
+            [
+              2,
+              2
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              24,
+              24
+            ]
+          ]
+        ]
+      ],
+      "screen_ms": 0.07,
+      "exact_ms": 0.18
+    },
+    {
+      "S": [
+        12,
+        13,
+        11,
+        15,
+        7,
+        5
+      ],
+      "legal": 3,
+      "ranks": [
+        1,
+        0,
+        0
+      ],
+      "d4_reps": 3,
+      "pair_buckets": 2,
+      "ambiguous_moves": 2,
+      "checks": {
+        "yes": 1
+      },
+      "merges": [
+        [
+          24,
+          4,
+          [
+            [
+              2,
+              2
+            ]
+          ]
+        ]
+      ],
+      "screen_ms": 0.05,
+      "exact_ms": 0.09
+    },
+    {
+      "S": [
+        12,
+        13,
+        11,
+        15,
+        7,
+        5,
+        4
+      ],
+      "legal": 1,
+      "ranks": [
+        0,
+        0,
+        0
+      ],
+      "d4_reps": 1,
+      "pair_buckets": 1,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 0.03,
+      "exact_ms": 0.02
+    },
+    {
+      "S": [
+        12,
+        13,
+        11,
+        15,
+        7,
+        5,
+        4,
+        2
+      ],
+      "legal": 0,
+      "ranks": [
+        0,
+        0,
+        0
+      ],
+      "d4_reps": 0,
+      "pair_buckets": 0,
+      "ambiguous_moves": 0,
+      "checks": {},
+      "merges": [],
+      "screen_ms": 0.01,
+      "exact_ms": 0.02
+    }
+  ],
+  "random_cases": 500
+}
