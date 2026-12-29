@@ -387,3 +387,28 @@ r12 continues (222489 + 222811 in flight, maxpar 2; host also runs
 the 12166 runner r1 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed;
 all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Takeover14 stake (1915z long-term lane, 2026-12-29, 19:22Z):
+bar-expired orphan takeover - the 1552z owner's last publish on this
+battery is ck25 49195a15 17:01:26Z (34/63, 34 LOSS(2), WIN 0, runner
+r12 continuing 222489 + 222811); no recovery note followed the 38th
+env-reset wave (~18:05Z) while the co-waved 1719z lane published its
+11868/12016 recovery evidence within minutes, and the 120-min bar
+expired at 19:01:26Z. Pre-push re-check at 19:20Z: latest main fca92fac
+(19:19:52Z) has no 6526 publish and no foreign claim. Inherited state:
+34/63 done, 34 LOSS(2), WIN 0 (audit-ck25 34/34 PASS, 49195a15).
+In-flight at owner death, resume-safe cold (no raws on main): 222489
++ 222811. Plan: functional bridge (scripts 8 + input 2 + root docs 3
++ raw-k18cal pair 2 + per-key raws 34x4=136; history logs not
+re-fetched, partial bridge per the takeover6-13 precedent) ->
+git-blob-sha1 verification -> engine sha256 pins -> k18cal TAKEOVER14
+bracket -> fixed audit 34/34 -> runner r13 relaunch (222489 + 222811
+cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid);
+publish-as-you-go. The same dead owner also held 12166 (last publish
+16:52:42Z, bar expired 18:52:42Z) - a takeover1 stake follows
+separately; 12124 (1608z owner silent since 17:11:42Z, bar expired
+19:11:42Z) is disclosed for other lanes to keep this host within the
+~4-parallel guideline. 6526 measurement ownership moves to the 1915z
+lane; a foreign publish on this battery triggers yield. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
