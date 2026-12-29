@@ -1,0 +1,10 @@
+verify_full.txt - END-TO-END closed-form d verification (verify_full.py, 29 rests, 2 batch runs)
+Grid: n in [max(6,sigma+2), sigma+13), j in [0,16), s<=36, cmax=20; cmax-hit n excluded.
+Formula: d = min(2*#{odd c<=cap: t <= rho-c-2*Delta(rest,c)}, cap) with Delta and cap BOTH from closed forms:
+  pairsum = sum over adjacent pairs (sorted desc) of (min-1); Delta(1)=Delta(3)=0;
+  Delta(5)=sum_pairs min(contrib,2); Delta(c>=7)=pairsum;
+  shift = (r-l) - 2*pairsum = sum_pairs |a-b| + sum_singles (m-1); cap = 4*floor((n-shift)/4)+1
+
+batch 1 (families 0-14): cells=2355 bad=0
+batch 2 (families 15-28): cells=1530 bad=0
+TOTAL: 3885 cells, 0 mismatches
