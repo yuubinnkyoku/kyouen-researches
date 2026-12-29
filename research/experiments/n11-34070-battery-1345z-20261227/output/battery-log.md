@@ -571,3 +571,20 @@
   INDET-at-30M done marker, supp60 pending). 11x11 UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 01:47Z 956122 supp60 COMPLETE (0016z lane): c4 @60M gate LOSS(2)
+  node-exact 30,912,577 == c1 == c2 == c3 (4/4 fresh-cold
+  concordant, done 01:43:17Z) + A60/B60 @60M third pair-identical
+  LOSS(2) nodes=37,293,231 under the cap. VERDICT (adoption-pending
+  scratch, chain-owner adjudication): 956122 = LOSS(2),
+  supp60-resolved - the 15M INDET -> 30M INDET budget-exact ladder
+  resolves at the 60M supp level (gate 30,912,577 / third 37,293,231
+  nodes), after five session red-outs on this escalation. Battery
+  shape: 27/62 done, 26 LOSS(2) @15M/30M standard + 956122 LOSS(2)
+  @60M supp-resolved, WIN 0; no INDET row remains in the done set.
+  build_verdict_34070.py consumes (956122,60000000,c1) gate +
+  A60/B60 third rows (third_cap=60000000) per the 947460
+  gate60-escalation fix 674e94be. Remaining queue: 35 keys (885619
+  cold next, expect the same INDET-ladder shape class). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
