@@ -1101,3 +1101,23 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   this battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## Takeover18 evidence (2100z long-term lane, 2026-12-29, 21:22Z)
+
+- Functional bridge complete: 147 local files fetched from main; 146
+  pre-stake files verified byte-identical to current main (140
+  git-blob-SHA-1-exact against the main listing + 6 re-verified by direct
+  content comparison after manifest transcription typos were caught by the
+  sha diff and resolved fail-closed; done-956121.txt re-fetched after a
+  budget-kill write loss); claim.md bridged as the post-stake version (blob
+  f2bac0be, fetch-back verified). Engine pins sha256-verified before any
+  compute: jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-34070 aec2d424 (the prestage pin).
+- k18cal TAKEOVER18 bracket PASS 21:18:48Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (rows appended to the bridged raw-k18cal pair;
+  k18cal-takeover18-2100z.log).
+- Fixed audit 29/29 PASS 0 FAIL (audit-takeover18-2100z.log, direct
+  kit-root invocation of the fixed audit_34070.py); REMAINING 33 keys,
+  head 885619 562666.

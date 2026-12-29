@@ -754,3 +754,19 @@
 
 - 19:00:23Z stake 1db7d7bd (RELEASED-on-death orphan takeover; 1550z owner silent since 17:12Z through the 38th wave).
 - Bridge 136/136 git-blob-SHA-1-exact + battery-log. k18cal TAKEOVER17 bracket PASS 19:18:28Z (gate 2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792 clean). Fixed audit 29/29 PASS. Runner r25 launch 19:18:33Z (885619+562666 cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid; legal 100=100 / 104=104). Per-phase partial publishes planned. RELEASED-on-death if no next publish.
+
+## Takeover18 (2100z long-term lane, 2026-12-29, 21:20-21:22Z)
+
+- 21:20Z stake 2554337b (RELEASED-on-death orphan takeover; 1857z owner
+  silent since in-flight partial 3 a0ac53b5 19:54:22Z, 82+ min vs its
+  5-15 min partial cadence, no 39th-wave recovery note).
+- Bridge 147 files byte-identical to main (140 blob-exact + 6
+  direct-content-verified + claim.md post-stake f2bac0be). Engine pins
+  sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34070 aec2d424). k18cal TAKEOVER18 bracket
+  PASS 21:18:48Z (gate 2,794,769 node-exact x2, third
+  3,206,199/1,825,665/66,792 clean). Fixed audit 29/29 PASS. Runner r26
+  launch 21:19:03Z (885619+562666 skip-grep resume from published partials
+  -> third A @30M; maxpar 2, STOP_AT_WIN, budget 100000s, setsid;
+  single-instance /proc verified). Per-phase partial publishes planned.
+  RELEASED-on-death if no next publish.
