@@ -836,3 +836,16 @@
   11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+### ck60 (2130z long-term lane, 2026-12-29, 22:15Z)
+
+- +809370 LOSS(2) @15M clean (gate 10,531,154 4/4 node-exact;
+  third pair-identical 12,650,973; legal 104=104) and +730917
+  LOSS(2) @15M clean (gate 11,254,330 4/4 node-exact; third
+  pair-identical 13,418,853; legal 114=114) - both cold re-measures
+  of the r22 wave-loss keys -> 54/62, 54 LOSS(2), WIN 0. Audit
+  54/54 PASS 0 FAIL (audit-ck60-2130z.log); REMAINING 8 keys.
+  In flight: 623813 + 501987 on r23. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

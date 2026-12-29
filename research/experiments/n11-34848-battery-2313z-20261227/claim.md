@@ -906,3 +906,24 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## ck60 (2130z long-term lane, 2026-12-29, 22:15Z) - RESULTS
+
+- +809370 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+  10,531,154 result=2 4/4 (walls 145-169s co-hosted); third A/B
+  pair-identical 12,650,973 / ttHits 6,372,542 clean; legal
+  104=104 derived=expected. Cold re-measure of the r22 wave-loss
+  key. -> 54/62, 54 LOSS(2), WIN 0.
+- +730917 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+  11,254,330 result=2 4/4; third A/B pair-identical 13,418,853 /
+  ttHits 6,747,799 clean; legal 114=114. Cold re-measure of the
+  r22 wave-loss key. -> 54/62, 54 LOSS(2), WIN 0.
+- Fixed audit 54/54 PASS 0 FAIL (audit-ck60-2130z.log); REMAINING
+  8 keys: 623813 501987 131198 440178 354781 36389 257222 150622.
+  In flight on r23: 623813 + 501987 (cold 22:02/22:03Z).
+- 34848 measurement ownership: 2130z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
