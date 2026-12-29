@@ -415,3 +415,14 @@
   third A/B @15M + A30/B30 @30M escalation running. 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 05:10Z ck44 (0314z lane, r14): +962184 LOSS(2) @15M with
+  third-escalation record (gate pp1-pp4 node-exact 14,237,668 4/4
+  result=2 - third fresh-cold reproduction, byte-identical to the
+  ck41 record across two wave losses; third A/B @15M INDET
+  runlimit:cap 15,000,001 pair-identical; A30/B30 @30M escalation
+  pair-identical LOSS(2) nodes=17,139,009 clean - the 383894/383905
+  pattern) -> 31/62, 31 LOSS(2), WIN 0; fixed audit 31/31 PASS 0 FAIL
+  (audit-ck44-0314z.log). 792075 cold launched (r14 maxpar 2).
+  338123 in flight (gate pp4 done). 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
