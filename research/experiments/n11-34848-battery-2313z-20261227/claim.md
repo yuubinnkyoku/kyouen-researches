@@ -602,3 +602,24 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover13 corrigendum (1516z lane, 2026-12-29 15:45Z)
+
+- Clock misread at the stake: the STAKE commit 2fb815d8 was pushed at
+  15:32:01Z, i.e. ~21 minutes BEFORE the 120-min bar expiry
+  (13:52:45Z + 120 min = 15:52:45Z), not after it as the stake text
+  stated. The fleet-at-stake timestamps in the STAKE section
+  ("~15:55Z") were likewise written ahead of the actual push time.
+- Substantive basis re-verified at 15:45Z (pre-corrigendum re-check
+  of main): the 1230z owner has still not published on this battery
+  since ck54 (13:52:45Z) nor anywhere since the 12124 ck4
+  (14:11:54Z); no 35th-wave (~15:14Z) recovery note from that lane
+  has appeared in the 30+ minutes since the wave; no foreign claim on
+  34848. If the 1230z owner publishes before 15:52:45Z, this lane
+  yields immediately per the foreign-publish-triggers-yield
+  convention and the takeover13 stake is void; otherwise the
+  bar-expired orphan basis stands as of 15:52:45Z and the takeover
+  proceeds.
+- All inherited-state facts in the STAKE section (46/62 done,
+  46 LOSS(2), WIN 0, audit-ck54 46/46, remaining 16 keys in
+  priority order) are unaffected by the clock error.
