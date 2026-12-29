@@ -350,3 +350,24 @@ battery).
   RELEASED-on-death if no next publish. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## 39th-wave recovery note (1943z long-term lane, 2026-12-29, 20:40Z)
+
+- The env reset (~20:36-20:38Z) wiped the sandbox and killed runner
+  r5 mid-flight. Published state is safe: ck9 6d33c671, 23/63,
+  23 LOSS(2), WIN 0 (fetch-back verified at ck9: 14/14 blob-exact).
+- Lost unpublished (all resume-safe cold; deterministic engine):
+  389750 (KEY_DONE 20:29:55Z observed locally: gate pp1-pp4
+  node-exact 3,745,548 4/4 result=2; the done marker implies the
+  full standard battery completed but the third-side node counts
+  were not recorded before the wipe - raws lost; cold re-measure
+  doubles as a determinism witness), 397764 (gate partials),
+  387696 (launched 20:29:55Z, mid-gate).
+- Re-bridge + k18cal RECOVERY bracket + fixed audit 23/23 +
+  runner r6 relaunch (397764 + 387696 cold first) follow;
+  publish-as-you-go.
+- 12124 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

@@ -441,3 +441,25 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 39th-wave recovery note (1943z long-term lane, 2026-12-29, 20:40Z)
+
+- The env reset (~20:36-20:38Z) wiped the sandbox and killed the
+  dedicated 323428 ladder (legal 104=104 PASS + gate pp1/pp2 @15M
+  INDET budget-exact 15,000,000 observed locally, matching the
+  12741 published record) and runner r12 (298366 gate pp1-pp3
+  observed locally, res=2 node-exact 12,205,867, raws partial).
+  Published state is safe: takeover8 evidence 22a5fe3d, 14/63,
+  14 LOSS(2), WIN 0 (fetch-back 7/7 blob-exact).
+- Lost unpublished (all resume-safe cold; skip-grep resume on the
+  per-key raw files; deterministic engine reproduces node-exact):
+  323428 ladder partials (pp1-pp2 @15M INDET budget-exact) +
+  298366 partials (pp1-pp3 res=2 node-exact).
+- Re-bridge + k18cal RECOVERY bracket + fixed audit 14/14 + ladder
+  + r13 relaunch (298366 cold first, then the 323428 ladder per
+  the 0205z plan) follow; publish-as-you-go.
+- 9399 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
