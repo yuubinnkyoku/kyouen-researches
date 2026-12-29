@@ -198,3 +198,22 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## Takeover4 recovery note (1719z lane, 2026-12-29 ~18:17Z) - 38th wave
+
+- The 38th env-reset wave hit ~18:05-18:15Z mid-bridge: the
+  local bridge had reached 124/143 git-blob-SHA-1-exact
+  (engine pins already verified 4/4: jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce /
+  keys-12016 0417ff4f) when the sandbox was wiped. Nothing
+  beyond the stake 8eefd035 was published; no measurements
+  were running yet, so no measurement evidence was lost.
+- Plan: re-bridge (functional set) -> k18cal TAKEOVER4
+  bracket -> fixed audit 32/32 -> runner relaunch (STOP_AT_WIN,
+  budget 100000s, setsid, single-instance /proc check);
+  publish-as-you-go.
+- 12016 measurement ownership stays with the 1719z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

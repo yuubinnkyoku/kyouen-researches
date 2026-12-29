@@ -304,3 +304,24 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover7 recovery (1719z lane, 2026-12-29 ~18:17Z) - 38th wave
+
+- The 38th env-reset wave hit ~18:05-18:15Z, killing runner r7
+  and the supp60 worker mid-flight (same wave pattern).
+  Published state safe (14/63 via the takeover7 evidence
+  b35757b2; audit 14/14). Unpublished in-flight losses (all
+  resume-safe cold, no done markers, deterministic engine
+  re-derives): 292044 + 409239 (b1 @30M in progress since
+  17:44:38Z; the 1420z lane's 15:19Z-wave observations were
+  292044 b1 result=2 nodes 21,860,981 / 409239 b2 result=2
+  nodes 16,837,824) and supp60 409792 c1 @60M in progress
+  (c1 expected result=2 nodes 43,490,951 same-host
+  determinism).
+- Plan: re-bridge -> k18cal RECOVERY -> fixed audit -> r8 +
+  supp60 relaunch (same shape as the takeover7 launch).
+- 11868 measurement ownership stays with the 1719z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
