@@ -694,3 +694,24 @@
   bar). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 10:10Z takeover12 stake (0954z long-term lane): RELEASED-on-death orphan
+  takeover (the 0702z owner went silent after the 08:22:53Z recovery
+  commit ece8bc48; runner r19 launched 08:11:58Z on 885619+562666 cold
+  was expected to complete the ladder well before 09:30Z with no publish;
+  ownership returned to RELEASED per the 08:24Z clause, no 120-min bar).
+  Bridge functional 137/137 git-blob-sha1-exact (partial bridge: history
+  logs not re-fetched, takeover6-11 precedent); engine pins re-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv ece228430fce
+  / keys-34070 aec2d424); k18cal TAKEOVER12 bracket PASS 10:09:10Z (gate
+  pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199/1,825,665/66,792
+  clean); fixed audit 29/29 PASS 0 FAIL (direct kit-root invocation of
+  the fixed audit_34070.py). Runner r20 relaunched 10:09:32Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; 885619 + 562666 cold - the
+  WIN(1)-candidate keys re-measure from scratch; expect 15M pp1-pp4 INDET
+  budget-exact then the 30M battery to re-produce the result=1 rows
+  node-exact; publish-as-you-go on completion; supp60-885619-resume.sh
+  ready if 885619 terminates INDET-at-30M). 29/62, 29 LOSS(2), WIN 0 on
+  main unchanged. If this session dies before the next publish,
+  ownership returns to RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
