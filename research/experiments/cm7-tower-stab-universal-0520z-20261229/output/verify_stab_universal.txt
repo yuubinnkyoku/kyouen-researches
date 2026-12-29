@@ -1,0 +1,25 @@
+X0 engine pin: sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248 match=True  git-blob 447f639d (expect 447f639d)
+X1 empty lemma H(R,(),z)=0, R<=40 z<=16: BAD=0
+X2 tower identity j=-1..16: 21151 cells, BAD=0  [    2.3s]
+X3 induction step mex{1-s}=s ok=True; boundary arithmetic violations=0 (both parities, j<40 n<40 e<12)
+X4 base point H(1,(1,),0) = 1 (expect 1 = [1==-1 (mod 2)])
+X5 stable band j=-1..20, n<=14, w in [n+2j+2, +10], y<=36: 125356 cells, BAD=0  [   28.4s]
+X6 deep-j band j=21..26, n<=10, w in [n+2j+2, +6], y<=30: 13020 cells, BAD=0  [   34.0s]
+X7a indep-vs-engine towers j=-1..8: 18417 cells, BAD=0  [   59.7s]
+X7b indep-vs-engine all compositions s<=10, R<=12, z<=8: 14904 cells, BAD=0  [   63.3s]
+X8 sharpness census at w=n+2j+1 (empirical, y-scan<=60):
+  j= 0: nonsharp n = 1..1 (law n<=2j+1=1) match=True; first witnesses [(2, 0), (3, 0), (4, 0), (5, 0)]
+  j= 1: nonsharp n = 1..3 (law n<=2j+1=3) match=True; first witnesses [(4, 0), (5, 0), (6, 0), (7, 0)]
+  j= 2: nonsharp n = 1..5 (law n<=2j+1=5) match=True; first witnesses [(6, 0), (7, 0), (8, 0), (9, 0)]
+  j= 3: nonsharp n = 1..7 (law n<=2j+1=7) match=True; first witnesses [(8, 0), (9, 0), (10, 0), (11, 0)]
+  j= 4: nonsharp n = 1..9 (law n<=2j+1=9) match=True; first witnesses [(10, 0), (11, 0), (12, 0), (13, 0)]
+  j= 5: nonsharp n = 1..11 (law n<=2j+1=11) match=True; first witnesses [(12, 0), (13, 0), (14, 0), (15, 0)]
+  j= 6: nonsharp n = 1..13 (law n<=2j+1=13) match=True; first witnesses [(14, 0), (15, 0), (16, 0), (17, 0)]
+  j= 7: nonsharp n = 1..15 (law n<=2j+1=15) match=True; first witnesses [(16, 0), (17, 0), (18, 0), (19, 0)]
+  j= 8: nonsharp n = 1..17 (law n<=2j+1=17) match=True; first witnesses [(18, 0), (19, 0), (20, 0), (21, 0)]
+  j= 9: nonsharp n = 1..19 (law n<=2j+1=19) match=True; first witnesses [(20, 0), (21, 0), (22, 0), (23, 0)]
+  j=10: nonsharp n = 1..21 (law n<=2j+1=21) match=True; first witnesses [(22, 0), (23, 0), (24, 0), (25, 0)]
+  j=11: nonsharp n = 1..23 (law n<=2j+1=23) match=True; first witnesses [(24, 0), (25, 0), (26, 0), (27, 0)]
+  j=12: nonsharp n = 1..25 (law n<=2j+1=25) match=True; first witnesses [(26, 0), (27, 0), (28, 0), (29, 0)]
+X8 law 'row w=n+2j+1 already stable iff n<=2j+1' holds for j=0..12: True
+ALL LAYERS PASS  [   65.5s]
