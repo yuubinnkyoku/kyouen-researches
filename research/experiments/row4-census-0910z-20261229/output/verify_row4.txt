@@ -1,0 +1,25 @@
+X1: 46614 cells cross-checked s<=16 y<=50
+census: 2713 comps s<=20 y<=70
+C1: C & k>=5: 396 comps, all-AS=True
+    of which t<=-3 (K3767 range): 344 comps
+    shallow part t in {-1,-2} (NEW beyond K3767): 52 comps, all-AS=True
+C2: k>=4 & t>=0: 140 comps, all-AS=True
+C3: k=3 & t>=1: 100 comps, all-AS=True
+C4: k=2 & t>=4: 56 comps, all-AS=True
+C5: k=1 & n>=5: 16 comps, all-AS=True
+FAIL C6: C6 unclassified X=(2, 1, 1, 1) t=-4 tau2=1 form=AS tau=None
+C6: k=4 & t<=-3: 231 comps, P(tau2)-dominant with listed exceptions, unclassified=1
+C7: eventually-sigma within y<=70: 2713/2713 comps
+C8: distinct SPEC (shape[0:6],sig): 9
+    sig=0 w=[0, 0, 0, 2, 0, 0] x1
+    sig=0 w=[0, 0, 2, 0, 0, 0] x1
+    sig=0 w=[0, 2, 0, 0, 0, 0] x26
+    sig=0 w=[0, 2, 0, 2, 0, 0] x1
+    sig=1 w=[0, 2, 0, 2, 1, 1] x9
+    sig=1 w=[1, 0, 2, 0, 2, 1] x1
+    sig=1 w=[1, 1, 1, 0, 2, 1] x1
+    sig=0 w=[2, 0, 2, 0, 0, 0] x8
+    sig=1 w=[2, 0, 2, 1, 1, 1] x25
+
+RESULT: 1 FAILURES
+  C6: C6 unclassified X=(2, 1, 1, 1) t=-4 tau2=1 form=AS tau=None
