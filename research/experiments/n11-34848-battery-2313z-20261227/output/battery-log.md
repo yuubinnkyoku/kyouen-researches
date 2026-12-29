@@ -426,3 +426,11 @@
   338123 in flight (gate pp4 done). 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 05:15Z ck45 (0314z lane, r14): +338123 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 8,367,144 4/4 result=2, third A/B
+  pair-identical 10,081,891 clean, legal 114=114; cold first
+  measurement) -> 32/62, 32 LOSS(2), WIN 0; fixed audit 32/32 PASS
+  0 FAIL (audit-ck45-0314z.log). 936273 cold launched (r14 maxpar
+  2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
