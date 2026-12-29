@@ -266,3 +266,26 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## 12016 takeover5 stake (2330z long-term lane, 2026-12-29 ~23:45Z)
+
+- Orphan takeover: the 1719z owner is silent since ck20 (512fd6ae,
+  2026-12-29 19:07Z; runner r7 was on 410997, maxpar 1). The
+  ownership bar (ck20 + 120min = 21:07Z) expired 2.5h+ ago and the
+  claim carries RELEASED-on-death if no next publish. Pre-push
+  re-check: no n11-12016 battery commit on main between 19:07Z
+  and this stake.
+- State at stake: 33/63 = 33 LOSS(2), WIN 0 (fixed audit 33/33
+  PASS at ck20). In-flight 410997 (plus any r7 launch-ahead) was
+  lost unpublished with the 1719z sandbox; resume-safe cold.
+- Plan: functional bridge (scripts 8 + input 2 + done-key raws
+  33x4 + k18cal raw pair + merged raws) length/blob-verified,
+  engine pins re-verified, k18cal TAKEOVER5 bracket, fixed audit
+  33/33, then runner relaunch (maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid) with per-key ck publishes.
+- 12016 measurement ownership: 2330z lane from this stake; a
+  foreign publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
