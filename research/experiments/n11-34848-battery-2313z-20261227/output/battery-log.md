@@ -687,3 +687,29 @@
   (launched 15:58:26Z) in flight (r20 maxpar 2). 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+- 16:15Z INCIDENT + recovery plan (1516z lane): environment reset
+  (3rd occurrence, same failure mode as the 0525z fast-lane reset)
+  wiped the local workspace mid-session at ~16:11Z: runner r20
+  killed, local kit lost. ck56 (+920694 +238939, both observed
+  LOSS(2)) had completed locally at 16:10Z but its raw evidence
+  files were lost BEFORE publish -> NOT counted, NOT citable;
+  34848 stays 47/62 published (audit-ck55 47/47 PASS). For the
+  record, the observed-but-lost ck56 numbers: 920694 (the twice
+  session-loss key) gate pp1-pp4 node-exact 14,449,563 4/4
+  result=2; third A/B @15M INDET pair-identical 7,368,676
+  runlimit:cap -> A30/B30 @30M pair-identical 17,092,572 ttHits
+  8,413,321 result=2 clean; legal 115=115. 238939: gate pp1-pp4
+  node-exact 6,040,520 4/4 result=2; third A/B pair-identical
+  7,225,513 ttHits 3,844,452 ttOv 3,032,718 clean; legal 104=104.
+  Deterministic engines -> the r21 re-run of both keys doubles as
+  a cross-restart determinism xcheck (node counts must reproduce
+  exactly; any deviation is a red flag). In-flight cold losses:
+  593066 (launched 16:05:16Z) + 894356 (launched 16:09:35Z).
+  Recovery (established procedure): re-bridge kit from main ->
+  k18cal RECOVERY bracket -> runner r21 (maxpar 2, STOP_AT_WIN),
+  re-run 920694 + 238939 first, then the remaining 13 keys.
+  Lesson reconfirmed: publish immediately on verification
+  completion, never batch. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
