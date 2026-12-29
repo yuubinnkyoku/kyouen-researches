@@ -1,0 +1,30 @@
+j= 1: law exceptions =   4, published =   3  diff
+    law-only (STEP0, engine must be C(0)): [(2, 5)]
+      (2,5) engine C(0): OK
+    published-only (degenerate SAT, engine = c_j(n), w >= B_j(n)): []
+j= 2: law exceptions =   6, published =   6  OK
+j= 3: law exceptions =   8, published =  13  diff
+    law-only (STEP0, engine must be C(0)): [(4, 9)]
+      (4,9) engine C(0): OK
+    published-only (degenerate SAT, engine = c_j(n), w >= B_j(n)): [(1, 6), (1, 8), (2, 6), (2, 7), (3, 8), (4, 8)]
+      (1,6) engine C(1) & w>=B: OK
+      (1,8) engine C(1) & w>=B: OK
+      (2,6) engine C(0) & w>=B: OK
+      (2,7) engine C(0) & w>=B: OK
+      (3,8) engine C(1) & w>=B: OK
+      (4,8) engine C(0) & w>=B: OK
+j= 4: law exceptions =  10, published =  10  OK
+j= 5: law exceptions =  17, published =  16  diff
+    law-only (STEP0, engine must be C(0)): [(6, 13)]
+      (6,13) engine C(0): OK
+    published-only (degenerate SAT, engine = c_j(n), w >= B_j(n)): []
+j= 6: law exceptions =  23, published =  23  OK
+j= 7: law exceptions =  26, published =  26  OK
+j= 8: law exceptions =  32, published =  32  OK
+j= 9: law exceptions =  41, published =  41  OK
+j=10: law exceptions =  52, published =  52  OK
+j=11: law exceptions =  55, published =  55  OK
+j=12: law exceptions =  66, published =  66  OK
+j=13: law exceptions =  76, published =  76  OK
+EXACT REGENERATION for j in [2, 4, 6, 7, 8, 9, 10, 11, 12, 13]
+ALL ENGINE CHECKS OK
