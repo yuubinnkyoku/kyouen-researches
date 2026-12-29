@@ -452,3 +452,14 @@
   returns to RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+- 07:37Z ck46 (0658z lane, r15): +792075 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,750,880 4/4 result=2, third A/B
+  pair-identical 11,842,769 clean, legal 110=110; cold re-measure of
+  the r14 wave-loss key) and +936273 LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 12,063,842 4/4 result=2, third A/B pair-identical
+  14,316,372 clean, legal 115=115; cold re-measure of the r14
+  wave-loss key) -> 34/62, 34 LOSS(2), WIN 0; fixed audit 34/34 PASS
+  0 FAIL (audit-ck46-0658z.log). 959666 + 962213 cold launched (r15
+  maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
