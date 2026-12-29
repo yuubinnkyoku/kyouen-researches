@@ -231,3 +231,16 @@ build_verdict 27 rows 0 mismatch. Runner r10 continues (223252 +
 223425 in flight, maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed;
 all rows adoption-pending scratch; WIN/LOSS adjudication is the
 chain owner's exclusive right.
+
+
+ck21 recovery note (1307z long-term lane, 2026-12-29, 14:05Z): the
+34th env-reset wave (~14:03Z) killed runner r10 mid-run and wiped
+the local kit. Published state is ck21 27/63, 27 LOSS(2), WIN 0
+(b0ed2906, fetch-back verified pre-wave). Lost unpublished:
+223252 + 223425 in flight plus ~5 locally-done keys (runner log
+showed launches 223587/223706/223799/221745/222141, local done
+count 32 at 14:01Z) - all resume-safe cold, no raws published, no
+verdicts consumed. Re-bridge + runner r11 relaunch follow;
+publish-as-you-go. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
