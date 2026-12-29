@@ -21,7 +21,6 @@ For every composition X (s>=1), sigma = s mod 2, t = 2*max(X) - B(X):
 P(tau,sig,.): tau<0 -> constant sig; tau>=0 -> (1-sig) for y<tau, 2 at y=tau,
 sig for y>tau.
 """
-
 def B(X):
     return sum(X) + len(X) - 1
 
