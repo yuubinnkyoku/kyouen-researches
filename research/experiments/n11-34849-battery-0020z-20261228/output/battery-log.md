@@ -492,3 +492,16 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right;
   check.py/build.py not run (PC unreachable, scheduled task).
+
+- 00:05Z recovery r9->r10 (2254z lane): 23rd env-reset wave ~23:54Z
+  wiped the sandbox with runner r9 mid-flight on 894313 + 795253 (no
+  raws on main - resume-safe cold). Published state through ck29
+  ec7c4afd (51/62) safe. Re-bridge functional 220/220 (raw byte total
+  107,731 exact), pins re-verified, k18cal RECOVERY-2254Z bracket PASS
+  00:04:20Z (gate 2,794,769 node-exact, third 3,206,199/1,825,665/
+  66,792 clean), fixed audit 51/51 PASS 0 FAIL. Runner r10 relaunched
+  00:04:22Z (maxpar 2, STOP_AT_WIN, budget 100000s, setsid; 894313 +
+  795253 cold first). 51/62, 51 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right; check.py/build.py
+  not run (PC unreachable, scheduled task).

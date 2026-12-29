@@ -307,3 +307,16 @@ claim (0020z): class-34849 battery - u62-band viable_rank 211 =
   publish on this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+- 23rd env-reset wave recovery (~23:54Z): the wave wiped the sandbox
+  with runner r9 mid-flight on 894313 + 795253 (gate partials local
+  only, no raws on main - resume-safe cold re-measurement). All
+  published state through ck29 ec7c4afd (51/62) is safe. Re-bridge:
+  functional 220/220 (kit 14 + raw 206), raw byte total 107,731 exact
+  vs the main listing; engine pins re-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce / keys-34849
+  a19fa050); k18cal RECOVERY-2254Z bracket PASS 00:04:20Z (gate
+  2,794,769 node-exact, third 3,206,199/1,825,665/66,792 clean);
+  fixed audit 51/51 PASS 0 FAIL (audit-recovery-2254z.log); runner r10
+  relaunched 00:04:22Z (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached; 894313 + 795253 cold first).
