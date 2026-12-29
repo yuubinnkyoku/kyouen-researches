@@ -265,3 +265,23 @@ TAKEOVER13 bracket -> fixed audit 27/27 -> runner r11 relaunch
 setsid); publish-as-you-go. 11x11 UNKNOWN; verdicts NOT consumed;
 all rows adoption-pending scratch; WIN/LOSS adjudication is the
 chain owner's exclusive right.
+
+
+Takeover13 evidence (1552z long-term lane, 2026-12-29, 16:12Z):
+stake 62c8973f (fetch-back verified byte-exact). Bridge 124/124
+git-blob-SHA-1-exact (scripts 8 + input 2 + root docs 3 +
+raw-k18cal pair 2 + per-key raws 27x4=108 + battery log 1; history
+logs not re-fetched, partial-bridge precedent). Engine pins
+verified: jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+ece228430fce (rewritten by the bracket from the pinned constants).
+k18cal TAKEOVER13 bracket PASS 16:09:04Z (gate pp1/pp2 node-exact
+2,794,769 result=2 both passes, wall 16s/16s; third 3,206,199 /
+ttHits 1,825,665 / ttOverwrites 66,792 clean;
+k18cal-takeover13-1552z.log). Fixed audit 27/27 PASS 0 FAIL
+(audit-takeover13-1552z.log); remaining 36 keys. Runner r11
+launched 16:09:57Z (parallel_slice_6526.sh, maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid detached; 223252 + 223425 cold, both legal
+derived==expected at 16:09:58Z; single runner instance via the
+launch log pid). Publish-as-you-go. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
