@@ -1,0 +1,8 @@
+W1 wide c<=17 m<=60 z<=200: cells=216264 BAD=0
+W2 deep-c c in {20,30,50,80} m<=40 z<=120: cells=15175 BAD=0
+W3 large-m m in {150,200,300} c<=15 z<=100: cells=4848 BAD=0
+W4 far-z 201..400 c<=7 m<=30: cells=48000 BAD=0
+W5 echo rows c in {16,20,30} m<=c z<=150: cells=9221 BAD=0
+naive-engine differential: cells=14234 DIFF=0
+TOTAL claim-vs-engine cells=293508 BAD=0  naive-diff=0
+X2 ALL PASS

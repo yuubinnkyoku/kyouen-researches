@@ -1,0 +1,11 @@
+=== x3: independent proof of K3716 (S_c slice family master theorem) ===
+P0 claim-vs-engine cross: cells=19965 BAD=0
+P0 empty-family cross: cells=169 BAD=0
+P3a/P3b/P3d: classes=11800 satisfiable=2167 unsatisfiable=9633 witnesses=8118
+P3a determination BAD=0  P3b sigF BAD=0  P3d equation BAD=0
+P3c window W1 c in [0,12] m<=50 z<=80: cells=52364 classes=1381 BAD=0
+P3c window W2 c in [13,40] m<=70 z<=100: cells=187586 classes=1814 BAD=0
+P3e R=0 bases: cells=820 BAD=0
+saturation: W1<=SAT: True; W2<=SAT: True; (W1 u W2)==SAT: True (2167 vs 2167)
+TOTAL BAD=0
+X3 ALL PASS
