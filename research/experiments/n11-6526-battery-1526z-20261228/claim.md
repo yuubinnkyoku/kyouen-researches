@@ -149,3 +149,19 @@ node processes on 2 cores, within the ~4-parallel lane guideline.
 publish on this battery triggers yield. 11x11 empty board UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+YIELD note (0158z long-term lane, 2026-12-29, 02:26Z): takeover10 stake
+race detected and resolved by yield. Sequence: 0158z stake a6956285
+02:14:19Z (bridge 110 files git-blob-exact, k18cal TAKEOVER10 bracket
+PASS 02:12:53Z, fixed audit 19/19 PASS, runner r6 launched 02:14:54Z
+on 192714 + 181287) -> 0205z stake a0558590 02:14:38Z (19s later;
+its pre-push re-check raced the 0158z push and overwrote the 0158z
+claim/log sections - 0158z sections preserved in commit a6956285).
+Per the foreign-publish-triggers-yield convention the 0158z lane
+yields: runner r6 killed 02:24Z (no done markers; partial per-key
+raws for 192714/181287 deleted locally, nothing published beyond the
+stake), and 6526 ownership moves fully to the 0205z lane. The 0205z
+lane should NOT yield back; no further 0158z publishes on this
+battery. 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+exclusive right.
