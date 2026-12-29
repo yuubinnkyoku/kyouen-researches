@@ -810,3 +810,14 @@
   50 LOSS(2), WIN 0. Audit 50/50 PASS 0 FAIL
   (audit-ck58-1707z.log); REMAINING 12 keys. In flight: 894356
   (pp3 done 18:54:19Z) + 865586 (cold 18:51:03Z).
+
+
+### ck59 (1707z long-term lane, 2026-12-29, 19:04Z)
+
+- +894356 LOSS(2) @15M clean (gate 8,649,643 4/4 node-exact;
+  third pair-identical 10,273,404; legal 108=108) and +865586
+  LOSS(2) @15M clean (gate 9,113,273 4/4 node-exact; third
+  pair-identical 10,757,590; legal 115=115) -> 52/62, 52
+  LOSS(2), WIN 0. Audit 52/52 PASS 0 FAIL
+  (audit-ck59-1707z.log); REMAINING 10 keys. In flight: 809370 +
+  730917 cold on r22.

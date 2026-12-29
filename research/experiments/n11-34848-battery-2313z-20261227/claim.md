@@ -824,3 +824,19 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   18:51:03Z). 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## ck59 (1707z long-term lane, 2026-12-29, 19:04Z)
+
+- +894356 LOSS(2) @15M standard clean (gate 8,649,643 4/4
+  node-exact result=2; third A/B pair-identical 10,273,404
+  clean; legal 108=108) and +865586 LOSS(2) @15M standard clean
+  (gate 9,113,273 4/4 node-exact result=2; third A/B
+  pair-identical 10,757,590 clean; legal 115=115) -> 52/62,
+  52 LOSS(2), WIN 0. Fixed audit 52/52 PASS 0 FAIL
+  (audit-ck59-1707z.log); REMAINING 10 keys: 809370 730917
+  623813 501987 131198 440178 354781 36389 257222 150622.
+  In flight on r22: 809370 (cold 18:58:34Z) + 730917 (cold
+  19:01:27Z). 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
