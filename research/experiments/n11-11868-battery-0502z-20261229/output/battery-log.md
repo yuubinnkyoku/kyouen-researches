@@ -183,3 +183,19 @@
   launched in parallel 14:42:02Z (c1-c4 @60M gate + A60/B60
   @60M third, skip-grep idempotent, 956122 precedent).
   11x11 UNKNOWN; verdicts NOT consumed.
+- 15:06:47Z 292044 + 409239 gate pp1-pp4 complete: both INDET
+  budget-exact 4/4 @15M (nodes 15,000,000 on all 8 rows) -
+  30M-battery phase started (b1 in flight on both keys, r5).
+  Evidence-protection partials published per the 956122
+  precedent (skip-grep resume-safe; no done markers). supp60
+  409792 c1 @60M still in flight. Operational disclosure: the
+  first launch attempt at 14:41:5xZ errored on the supp60
+  log redirect but its parallel_slice half silently
+  succeeded; the duplicate runner tree was detected via a
+  /proc scan at 14:44Z and killed BEFORE any replay row was
+  appended (gate-292044/409239 carry only 2 harmless extra
+  header lines from the killed pass; audit counts replay rows
+  only). Lesson: after a partially-failed compound launch,
+  scan /proc for the full process tree before relaunching -
+  a failed redirect does not imply the sibling setsid
+  survived nothing. 11x11 UNKNOWN; verdicts NOT consumed.
