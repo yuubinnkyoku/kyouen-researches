@@ -97,3 +97,27 @@ battery).
   this battery triggers yield. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Takeover5 (1110z long-term lane, 2026-12-29 ~11:16Z) - STAKE
+- Orphan takeover: last owner publish ck9 (5e5e00bf) 06:58:02Z
+  (12/63 = 11 LOSS(2) + 1 INDET-at-30M 409792), 120-min bar
+  expired 08:58Z; the 0500z sandbox died with 409611 + 409717 in
+  flight (unpublished, resume-safe cold). Pre-push re-check at
+  main HEAD (80e55544, 11:08:03Z): 0 commits touching this kit
+  since ck9 except the 0954z audit ROOT fix 427c0279 (10:38Z);
+  no foreign claim.
+- Fleet at stake: 10897 = 1050z (23/63, r9), 6526 = 0909z
+  (23/63), 34848 = 0954z (45/62), 34070 = 0954z (29/62, WIN(1)
+  candidates 885619/562666 in re-measure), 34849 COMPLETE
+  62/62; 12016 (6/63) and 9399 (9/63) bar-exceeded orphans, not
+  claimed by this lane.
+- Bridge + k18cal TAKEOVER5 bracket + fixed audit + runner r3
+  relaunch follow in the next commit on this kit (409611 +
+  409717 cold first, then the unmeasured keys in published
+  priority order; maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached).
+- 11868 measurement ownership: 1110z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
