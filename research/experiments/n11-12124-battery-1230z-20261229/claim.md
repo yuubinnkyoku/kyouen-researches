@@ -268,3 +268,26 @@ battery).
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+## Takeover3 stake (1943z long-term lane, 2026-12-29, 19:57Z)
+
+- Bar-expired orphan takeover: the 1608z owner has been silent since
+  the 36th-wave recovery resume 5392a01e 17:11:42Z, no further
+  publish through 19:55Z (head 94946f5c), 120-min bar expired
+  19:11:42Z. Published state: 19/63 done, 19 LOSS(2), WIN 0
+  (ck7 3fcefe65 + recovery resume 5392a01e, fetch-back verified
+  by those lanes).
+- Runner r4 (launched 17:11:09Z by the 1608z lane) is presumed dead
+  with its sandbox; the four wave-lost cold keys 413356/412805/
+  410286/406027 remain the frontier in published priority order.
+  If an r4 survivor publishes on this battery, that foreign
+  publish takes precedence and this lane yields.
+- Plan: full-kit re-bridge (all 129 listed files incl. history
+  logs) -> engine pin sha256 check -> k18cal TAKEOVER3 bracket ->
+  fixed audit 19/19 -> runner r5 (parallel_slice_12124.sh, maxpar
+  2, STOP_AT_WIN, budget 100000s, done-marker skip, setsid
+  detached) on 413356 + 412805 cold first; publish-as-you-go.
+- 12124 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
