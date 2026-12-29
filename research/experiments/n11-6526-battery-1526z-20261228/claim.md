@@ -494,3 +494,29 @@ the 2130z lane; a foreign publish on this battery triggers yield;
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+Takeover15 evidence (2130z long-term lane, 2026-12-29, 22:12Z):
+stake 901d9798 (fetch-back verified). Bridge 166/166 functional
+files git-blob-SHA-1-exact (root docs 2 + input 2 + scripts 8 +
+raw-k18cal pair 2 + per-key raws 38x4=152; history logs not
+re-fetched, partial bridge per the takeover6-14 precedent; the
+local raw-k18cal pair = published rows + the new TAKEOVER15 rows,
+merge-append, no history loss). Engine pins sha256-verified before
+the bracket: jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce (rewritten by the bracket from the pinned
+constants). k18cal TAKEOVER15 bracket PASS 22:09:49Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 both passes, walls 34s/34s
+co-hosted; third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+clean, wall 23.98s; k18cal-takeover15-2130z.log). Fixed audit
+38/38 PASS 0 FAIL on the bridged state
+(audit-takeover15-2130z.log); remaining 25 keys, head 218452/219212
+(the owner-death in-flight keys). Runner r14 launched 22:09:59Z
+(parallel_slice_6526.sh, maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid detached; 218452 + 219212 cold first; single runner instance
+verified via /proc; host also runs the 34848 r23 runner - 4 node
+processes on 2 cores, within the ~4-parallel lane guideline,
+1719z precedent). Publish-as-you-go. 6526 measurement ownership:
+2130z lane; a foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
