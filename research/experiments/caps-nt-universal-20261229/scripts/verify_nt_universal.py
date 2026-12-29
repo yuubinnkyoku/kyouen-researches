@@ -47,6 +47,17 @@ Gates (fail-closed):
       on a moderate grid; min positive D = 18 at (4,3,0); max neg = -5.
   N7  Unconditional BT == M by full enumeration on races.
   N8  L == B(a_min - 1, q-2) on the same races (engine).
+  N9  Corollary R21: D(q-3) = 5 - C(N-2,t-1) - (t-2)C(N-2,t-2) <= -5
+      universally, so the top ladder rung (2,1) is ALWAYS above Phi(3)
+      (B(q-3,q-2) >= Phi(3)+2); a_min always exists, L is never -inf.
+  N10 a_min case map (synthesis): w>=4: a_min = q-3 if t < T1(w) else q-4
+      (T1 from the concurrent x1-wedge kit, K8068; no intruder a <= q-5
+      is K8066; both re-verified here by engine); w=3: a_min = q-3-j*(q)
+      with j* from K8062 thresholds (regression, q=4..299).
+      CORRECTION (2026-12-29, same day): the first published version of
+      this kit's README wrongly said "at w>=4 no rung exceeds Phi(3), so
+      L = B(q-3,q-2)". Wrong twice: rung (3,1) exceeds for t >= T1(w)
+      (x1-wedge), and rung (2,1) ALWAYS exceeds (N9). Correct map below.
 """
 import json
 import os
@@ -315,6 +326,73 @@ gate("N8 L == B(a_min-1) (or B(q-3) if none above)", n8["bad"] == 0 and n8["amin
      f"{n8['races']} races, {n8['bad']} bad, amin==0 cases={n8['amin0']}")
 report["gates"]["N7"] = n7
 report["gates"]["N8"] = n8
+
+# ---------------- N9: Corollary R21 (rung (2,1) always above Phi(3)) ---------
+# D(q-3) = 5 - C(N-2,t-1) - (t-2)C(N-2,t-2) <= -5 universally, so
+# S(q-3,1) >= 2Phi(3)+5 and B(q-3,q-2) >= Phi(3)+2 > Phi(3).
+n9 = {"checked": 0, "bad": 0, "max_D21": None}
+for q in range(4, 60):
+    t = q - 1
+    for w in range(3, 40):
+        N = t*(w-1)
+        P3 = Phi_(N, t, w, 3)
+        d21_engine = 2*P3 - raw_S(lad_profile(q-3, q, w), q)
+        d21_cf = 5 - comb(N-2, t-1) - (t-2)*comb(N-2, t-2)
+        ok = (d21_engine == d21_cf == 2*P3 - S_lad(N, t, w, q-3)) and d21_cf <= -5
+        # engine-level: B(q-3,q-2) >= P3 + 2
+        ok &= (b_value(lad_profile(q-3, q, w), q) >= P3 + 2)
+        n9["checked"] += 1
+        n9["max_D21"] = d21_cf if n9["max_D21"] is None else max(n9["max_D21"], d21_cf)
+        if not ok:
+            n9["bad"] += 1
+            print("N9 fail", q, w, d21_engine, d21_cf)
+gate("N9 Corollary R21 (rung (2,1) always above, D(q-3) <= -5)", n9["bad"] == 0,
+     f"{n9['checked']} pts, {n9['bad']} bad, max D(q-3) = {n9['max_D21']}")
+report["gates"]["N9"] = n9
+
+# ---------------- N10: a_min case map (synthesis: K8066 + K8068-x1 + R21) -----
+# w>=4: amin = q-3 if t < T1(w) else q-4 (T1: x1-wedge K8068);
+#        no intruder at a <= q-5 (K8066); L = B(amin-1, q-2).
+# w=3:  amin = q-3-j*(q), j* from K8062 thresholds (regression).
+def T1(w):
+    if w == 3: return 9
+    if w == 4: return 17
+    return 2*w*w - 6*w + 10
+
+n10 = {"w4_checked": 0, "w4_bad": 0, "w3_checked": 0, "w3_bad": 0}
+for w in range(4, 13):
+    for t in range(3, min(T1(w)+4, 260)):
+        q = t+1; N = t*(w-1)
+        P3 = Phi_(N, t, w, 3)
+        lad = {a: b_value(lad_profile(a, q, w), q) for a in range(0, q-2)}
+        above = [a for a, b in lad.items() if b > P3]
+        amin = min(above)
+        expect = q-3 if t < T1(w) else q-4
+        ok = (amin == expect) and all(a > q-5 for a in above) and amin >= 1
+        # L = B(amin-1) is the max ladder value below P3
+        below_lad = [b for b in lad.values() if b < P3]
+        ok &= (max(below_lad) == lad[amin-1])
+        n10["w4_checked"] += 1
+        if not ok:
+            n10["w4_bad"] += 1
+            print("N10 w>=4 fail", w, q, amin, expect)
+qstar = [10, 28, 73, 179, 421, 967, 2186]
+for q in range(4, 300):
+    t = q-1; N = 2*t
+    P3 = Phi_(N, t, 3, 3)
+    lad = {a: b_value(lad_profile(a, q, 3), q) for a in range(0, q-2)}
+    above = [a for a, b in lad.items() if b > P3]
+    amin = min(above)
+    jstar = sum(1 for qs in qstar if q >= qs)
+    n10["w3_checked"] += 1
+    if amin != q-3-jstar:
+        n10["w3_bad"] += 1
+        print("N10 w=3 fail", q, amin, q-3-jstar)
+gate("N10 a_min case map (w>=4 via T1(w), w=3 via K8062 j*)",
+     n10["w4_bad"] == 0 and n10["w3_bad"] == 0,
+     f"w>=4: {n10['w4_checked']} pts ({n10['w4_bad']} bad), "
+     f"w=3: {n10['w3_checked']} pts ({n10['w3_bad']} bad)")
+report["gates"]["N10"] = n10
 
 report["fails"] = fails
 ok_all = len(fails) == 0

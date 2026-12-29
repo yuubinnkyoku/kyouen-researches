@@ -1,4 +1,4 @@
-# caps-nt-universal-20261229 — Theorem NT (universal no-tie): the ladder never ties Φ(3), and K8061 Conjecture C closes unconditionally
+# caps-nt-universal-20261229 — Theorem NT (universal no-tie): the ladder never ties Φ(3), K8061 Conjecture C closes unconditionally, rung (2,1) is always above (R21), and the a_min case map is explicit
 
 Fast lane, 2026-12-29. Candidate K-item: K8069 (provisionally numbered
 K8068 at kit build; renumbered after the concurrent caps-x1-wedge lane took
@@ -126,6 +126,11 @@ gives BT = max{B(a_min−1,q−2), B(2,2)} = M.
   D = 18 (at (4,3,0)); max negative D = −5; min D(0) = 18.
 - **N7** unconditional BT == M by full profile enumeration, 92 races.
 - **N8** L == B(a_min−1, q−2) (engine), 92 races; a_min = 0 never occurs.
+- **N9** Corollary R21: D(q−3) closed form vs engine and ≤ −5, 2072 pts;
+  engine B(q−3,q−2) ≥ Φ(3)+2; max D(q−3) = −5 (at q=4, w=3).
+- **N10** a_min case map: w ≥ 4 (w=4..12, t up to T1(w)+3, 938 pts):
+  a_min = q−3 iff t < T1(w), else q−4; no intruder at a ≤ q−5;
+  L = B(a_min−1). w = 3 (q=4..299): a_min = q−3−j*(q).
 
 ## Scope and epistemic labels
 
@@ -145,6 +150,43 @@ gives BT = max{B(a_min−1,q−2), B(2,2)} = M.
   that a threshold is ambiguous (B = Φ(3) exactly at the boundary), which
   strengthens the iff-statements of K8062 from "≥ q*" to a clean strict
   crossing with no boundary case.
-- K8066 (w ≥ 4 ladder absence): at w ≥ 4 no rung exceeds Φ(3), so by
-  consequence 3, L = B(q−3, q−2) there; the below-Φ(3) tier at w ≥ 4 is
-  max{B(q−3,q−2), B(2,2)}, fully explicit.
+- K8066 (w ≥ 4 ladder absence) and the concurrent x1-wedge kit (K8068,
+  T1(w) thresholds for rung (3,1)): see the case map below.
+
+## CORRECTION (2026-12-29, same day, before any dependent use)
+
+The first published version of this README wrongly said: "at w ≥ 4 no rung
+exceeds Φ(3), so by consequence 3, L = B(q−3, q−2) there; the below-Φ(3) tier
+at w ≥ 4 is max{B(q−3,q−2), B(2,2)}, fully explicit." That is wrong twice:
+K8066 only covers rungs (j+2,1) with j ≥ 2 (i.e. a ≤ q−5), and rung (3,1)
+(a = q−4) exceeds Φ(3) for t ≥ T1(w) per the x1-wedge kit (K8068), while the
+top rung (2,1) (a = q−3) exceeds ALWAYS (Corollary R21 below). Theorem NT,
+Lemma A, Lemma B and consequences 1–4 are unaffected (they never used the
+wrong remark). The corrected statement is the case map below.
+
+## Corollary R21 (universal) and the a_min case map
+
+**Corollary R21 (universal, one line)**: with a = q−3 (top rung (2,1)),
+
+  D(q−3) = 5 − C(N−2,t−1) − (t−2)C(N−2,t−2) ≤ 5 − 6 − 4 = −5,
+
+so S(q−3,1) ≥ 2Φ(3)+5 and **B(q−3, q−2) ≥ Φ(3)+2 > Φ(3) always**
+(q ≥ 4, w ≥ 3). The ladder always has at least one rung above Φ(3):
+a_min always exists, L is never −inf, and the "no rung above" branch of
+consequence 3 never occurs. (This is the j = 0 side of the intruder
+analysis; it is implicit in K8059's rank = q − a* baseline, here made
+explicit with a one-line universal proof. Derivation of the closed form:
+Pascal on both C(N−1,·) terms of 2Φ(3) − S_lad(q−3).)
+
+**a_min case map (synthesis of K8066 + K8068-x1 + R21; every piece
+re-verified by engine in gate N10)**:
+
+- w = 3: a_min = q − 3 − j*(q), j*(q) = #{j ∈ 1..10: q ≥ q*_j} (K8062
+  thresholds; regression-verified q = 4..299).
+- w ≥ 4, t < T1(w): only rung (2,1) is above; a_min = q−3,
+  L = B(q−4, q−2), below-Φ(3) tier = max{B(q−4,q−2), B(2,2)}.
+- w ≥ 4, t ≥ T1(w): rungs (2,1) and (3,1) are above, nothing at a ≤ q−5
+  (K8066); a_min = q−4, L = B(q−5, q−2), below-Φ(3) tier =
+  max{B(q−5,q−2), B(2,2)}.
+  T1(3) = 9, T1(4) = 17, T1(w) = 2w²−6w+10 for w ≥ 5 (x1-wedge, K8068;
+  independently reproduced by engine here on w = 4..12 up to each T1(w)+3).

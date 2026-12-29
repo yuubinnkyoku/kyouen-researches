@@ -20,14 +20,17 @@ relations:
   note: w=3閾値q*_jのiff文から境界タイの場合を除去 (B = Φ(3)が起こらないので q ≥ q*_j は曖昧さのない厳密越え)
 - type: connects
   target: K8066
-  note: w≥4ではrungがΦ(3)を超えないので、帰結3よりL = B(q−3,q−2)、below-Φ(3)ティア = max{B(q−3,q−2), B(2,2)} がw≥4で完全明示的
+  note: w≥4ケースマップの部品 (a ≤ q−5 の侵入者なし)。注: 初版は「w≥4では全rungがΦ(3)未満 → L = B(q−3,q−2)」と誤記、同日訂正済み (rung (3,1)はt ≥ T1(w)で超え、rung (2,1)は常に超える)。正しいマップは系R21とケースマップ参照
+- type: connects
+  target: K8068
+  note: 並走x1-wedgeキット (rung (3,1)閾値 T1(w): T1(3)=9, T1(4)=17, T1(w)=2w²−6w+10)。a_minケースマップのw≥4側の部品、engineで独立再現 (N10)
 artifacts:
 - path: research/experiments/caps-nt-universal-20261229/README.md
   role: proof
-  note: 手証明 (補題A・補題B・帰納) + スコープ明記
+  note: 手証明 (補題A・補題B・帰納) + 系R21 + a_minケースマップ + 初版w≥4 remarksの同日訂正ブロック + スコープ明記
 - path: research/experiments/caps-nt-universal-20261229/scripts/verify_nt_universal.py
   role: verifier
-  note: N1-N8 fail-closed 機械検証 (ΔS恒等式 vs engine・項別下界・D(0)閉形式・w≥4 Pascal境界・w=3厳密ステップ恒等式・結論回帰・BT=M全列挙)
+  note: N1-N10 fail-closed 機械検証 (ΔS恒等式 vs engine・項別下界・D(0)閉形式・w≥4 Pascal境界・w=3厳密ステップ恒等式・結論回帰・BT=M全列挙・R21・ケースマップ)
 - path: research/experiments/caps-nt-universal-20261229/output/nt_universal_verification.json
   role: data
   note: 全ゲート詳細
@@ -35,7 +38,7 @@ artifacts:
   role: manifest
   note: 内容ハッシュ
 scope: "行プロファイル軸。定理NT・補題A・補題B・帰結1-4は全 q≥4・w≥3・0≤a≤q−3 の全称定理 (手証明 + 全リンクのengine対照)。有限スキャン (N2, N6) は証明済み主張の回帰検査であって証明の根拠ではない。d=1・d=0、w=2、q≤3、a_minの閉形式値 (K8059/K8062領域)、11×11、ゲーム勝敗には主張しない。CAPS verdict は消費しない。"
-evidence: "手証明 (README完全記述) + 機械検証: N1 ΔS恒等式 vs engine 4914点・ΔS≥23等号は(4,3,0)のみ、N2 項別下界 178,640点、N3 D(0)閉形式 vs engine 2072点、N4 w≥4 Pascal境界 D(0)≥36 (最小境界値36)、N5 w=3 f恒等式197点・f(3)=18・厳密有理ステップ恒等式 t=3..300・ステップ≥22t+1 (観測最小85)、N6 結論回帰 178,640点ギャップ違反0・engineタイ0 (q=4..40×w=3..20)・min正D=18・max負D=−5・min D(0)=18、N7 無条件BT=M全列挙92レース、N8 L=B(a_min−1) 92レース・a_min=0事例0。"
+evidence: "手証明 (README完全記述) + 機械検証: N1 ΔS恒等式 vs engine 4914点・ΔS≥23等号は(4,3,0)のみ、N2 項別下界 178,640点、N3 D(0)閉形式 vs engine 2072点、N4 w≥4 Pascal境界 D(0)≥36 (最小境界値36)、N5 w=3 f恒等式197点・f(3)=18・厳密有理ステップ恒等式 t=3..300・ステップ≥22t+1 (観測最小85)、N6 結論回帰 178,640点ギャップ違反0・engineタイ0 (q=4..40×w=3..20)・min正D=18・max負D=−5・min D(0)=18、N7 無条件BT=M全列挙92レース、N8 L=B(a_min−1) 92レース・a_min=0事例0、N9 系R21 D(q−3)閉形式 vs engine 2072点・≤−5・engine B(q−3,q−2)≥Φ(3)+2 (max D(q−3)=−5)、N10 ケースマップ w≥4 938点 (w=4..12, t≤T1(w)+3)・w=3 296点。"
 ---
 
 q ≥ 4 (t = q−1)、w ≥ 3、N = t(w−1)。K8067 が有限検証gradeで残した
@@ -52,9 +55,34 @@ q ≥ 4 (t = q−1)、w ≥ 3、N = t(w−1)。K8067 が有限検証gradeで残�
    ⟺ D ∈ {0,−1}、ギャップが両方を排除)。
 2. **a_min ≥ 1** (a_min := min{a : B(a,q−2) > Φ(3)} が存在する限り)。
 3. **L = B(a_min−1, q−2)** (Φ(3)未満最大ラダー値は交差直下のrung)。
-   w≥4では (K8066) 全rungがΦ(3)未満なので L = B(q−3, q−2)。
 4. **K8067定理BT = K8061のMが無条件で成立**:
    below-Φ(3)ティア = max{B(a_min−1, q−2), B(2,2)}。予想C 完全決着。
+
+**系R21 (全称、一行)**: a = q−3 (最上rung (2,1)) で
+D(q−3) = 5 − C(N−2,t−1) − (t−2)C(N−2,t−2) ≤ 5 − 6 − 4 = −5、
+よって **B(q−3, q−2) ≥ Φ(3)+2 > Φ(3) が常に成立** (q≥4, w≥3)。
+ラダーは常に少なくとも1つのrungがΦ(3)超過: **a_min は常に存在し、
+L は決して −∞ にならない** (帰結3の「rung超過なし」枝は発生しない)。
+(侵入者解析のj=0側。K8059のrank = q − a* の基線+3に暗黙に含まれて
+いた内容を一行全称証明で明示化。)
+
+**a_minケースマップ (K8066 + K8068-x1 + R21の合成、各部品をN10で
+engine再検証)**:
+- w=3: a_min = q − 3 − j*(q) (j*(q) = #{j ∈ 1..10 : q ≥ q*_j}、K8062
+  閾値、q=4..299で回帰検証)。
+- w≥4, t < T1(w): 超過はrung (2,1)のみ、a_min = q−3、L = B(q−4, q−2)、
+  below-Φ(3)ティア = max{B(q−4,q−2), B(2,2)}。
+- w≥4, t ≥ T1(w): rung (2,1)・(3,1)が超過、a ≤ q−5は超過なし
+  (K8066)、a_min = q−4、L = B(q−5, q−2)、below-Φ(3)ティア =
+  max{B(q−5,q−2), B(2,2)}。T1(3)=9, T1(4)=17, T1(w)=2w²−6w+10 (w≥5)
+  (x1-wedge K8068、w=4..12でengine独立再現)。
+
+**訂正 (2026-12-29同日、依存利用前に)**: 初版は「w≥4では (K8066)
+全rungがΦ(3)未満なので L = B(q−3, q−2)」と誤記していた。二重に誤り:
+K8066はrung (j+2,1) の j≥2 (a ≤ q−5) のみをカバーし、rung (3,1)
+(a = q−4) はt ≥ T1(w)で超過 (x1-wedge)、最上rung (2,1) (a = q−3) は
+常に超過 (系R21)。定理NT・補題A・補題B・帰結1-4は影響なし (誤remark
+は未使用)。
 
 **証明 (2補題 + 帰納)**:
 
