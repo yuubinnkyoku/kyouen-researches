@@ -656,3 +656,19 @@
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right; check.py/build.py not run (PC unreachable, scheduled
   task).
+
+- 09:32Z full bridge + fixed audit + audit ROOT fix (0909z lane):
+  bridge now 260/260 git-blob-SHA-1-exact (phase-1 75 + per-key
+  gate/third/legal 61x3 + raw-k18cal 2; slice/audit logs not
+  re-fetched, functional bridge). Fixed audit 61/61 PASS 0 FAIL
+  via the kit-root workaround copy (audit-takeover10-0909z.log).
+  audit_34849.py line-19 ROOT bug fixed (single dirname ->
+  double dirname, same lineage fix as 34070 4cdeebe7 / 10897
+  898a1879 / 34848 45fd1a34); verified the fixed script run
+  from scripts/ produces output identical to the workaround
+  copy. 117154 in flight on r14: gate pp1-pp4 node-exact
+  12,602,932 4/4 result=2 @15M; third A/B @15M INDET
+  runlimit:cap pair-identical 7,543,593; A30/B30 @30M
+  escalation running. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
