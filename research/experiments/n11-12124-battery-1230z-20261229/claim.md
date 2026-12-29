@@ -90,3 +90,29 @@ battery).
   publish before this session dies. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## Takeover2 stake (1608z long-term lane, 2026-12-29, 16:21Z)
+
+- RELEASED-on-death orphan takeover: the 1230z owner's last publish is
+  ck4 f03060c2 14:11:54Z (13/63); no publish through the 35th env-reset
+  wave (~15:14-15:52Z fleet-wide) and no recovery note 60+ min after it,
+  while surviving lanes published recovery notes within minutes (1418z
+  c10a1426 15:26Z, 1420z b15dc35f 15:34Z, 1458z dcd1bd09 15:53Z). The
+  120-min bar from 14:11:54Z expired 16:11:54Z. Pre-push re-check at
+  main: no 12124 commit since ck4; no foreign claim.
+- Published state: 13/63 done, 13 LOSS(2), WIN 0 (fixed audit 13/13
+  PASS at ck4). Lost in-flight (unpublished, resume-safe cold): 396033 +
+  385350 (r2 launches 14:10:16Z/14:10:36Z, no done markers).
+- Plan: functional bridge (root docs 4 + input 2 + scripts 8 + per-key
+  raws 13x4 + raw-k18cal pair 2 = 68 files; history audit/k18cal/runner
+  logs not re-fetched, partial bridge per the takeover6-15 precedent) ->
+  git-blob-sha1 verification -> engine sha256 pins (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430fce) -> k18cal TAKEOVER2
+  bracket -> fixed audit 13/13 -> runner r3 (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid) on 396033 + 385350 cold; publish-as-you-go.
+  This host runs only this battery - 2 node processes on 2 cores, within
+  the ~4-parallel lane guideline.
+- 12124 measurement ownership: 1608z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
