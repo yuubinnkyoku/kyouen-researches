@@ -801,3 +801,20 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## Takeover14 recovery note (1307z long-term lane, 2026-12-29, 14:05Z)
+
+- 34th env-reset wave (~14:03Z) killed runner r22 ~2 min after its
+  14:01:04Z launch (885619 + 562666 cold, mid gate pp1) and wiped
+  the local kit. All takeover14 evidence (bridge 136 blob-exact,
+  k18cal TAKEOVER14 PASS 14:00:43Z, fixed audit 29/29, r22 launch
+  record) was published pre-wave as 29ae9e89 and fetch-back
+  verified 6/6 MATCH. Nothing else was lost: no key completed
+  under r22. 885619 + 562666 remain cold/resume-safe (5th
+  attempt). Re-bridge + runner r23 relaunch follow; publish-as-you-go.
+- 34070 measurement ownership: 1307z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
