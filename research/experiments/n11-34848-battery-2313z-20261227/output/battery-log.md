@@ -580,3 +580,19 @@
   (920694 + 889973 cold), recovery commit to follow. 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+- 13:09Z takeover12 stake (1230z lane): RELEASED-on-death orphan
+  takeover - the 0954z lane's 31st-wave recovery note (10:54:07Z,
+  980fe2bf) promised a recovery commit that never arrived (>130 min
+  silence). Bridge 196/196 git-blob-sha1-exact (0 missing 0
+  mismatch). k18cal TAKEOVER12 bracket PASS 13:08:30Z (gate pp1/pp2
+  node-exact 2,794,769 result=2, third 3,206,199 / ttHits 1,825,665
+  / ttOverwrites 66,792 clean). Fixed audit 45/45 PASS 0 FAIL
+  (audit-takeover12-1300z.log). Runner r18 relaunch 13:09Z (maxpar
+  2, STOP_AT_WIN, budget 100000s, setsid; 920694 + 889973 cold -
+  the r17 session-loss keys re-measure from scratch;
+  publish-as-you-go on completion). 45/62, 45 LOSS(2), WIN 0 on
+  main unchanged. If this session dies before the next publish,
+  ownership returns to RELEASED (no 120-min bar). 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
