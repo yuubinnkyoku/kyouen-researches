@@ -500,3 +500,11 @@
   publish, ownership returns to RELEASED (no 120-min bar). 11x11
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- 08:24Z ck49 (0658z lane, r16): +907968 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 6,854,802 4/4 result=2, third A/B
+  pair-identical 8,098,857 clean, legal 114=114; cold re-measure of
+  the r15 wave-loss key) -> 38/62, 38 LOSS(2), WIN 0; fixed audit
+  38/38 PASS 0 FAIL (audit-ck49-0658z.log). 956747 + 690735 in flight
+  (r16 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
