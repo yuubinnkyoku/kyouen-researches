@@ -840,3 +840,35 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   19:01:27Z). 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## Takeover15 STAKE (2130z long-term lane, 2026-12-29, ~2026-12-29T21:35Z)
+
+- Basis: RELEASED-on-death clause from the 1707z takeover14 record
+  (last publish on this battery ck59 8bc3e5cb at 19:03:07Z; no next
+  publish since; 120-min bar expired 21:03:07Z). The 39th env-reset
+  wave (~20:36-20:38Z, evidenced by the 1943z lane's recovery note
+  1046a5af 20:39:08Z) wiped the fleet's sandboxes; the co-struck
+  1943z lane published its recovery note within ~1 min of the wave and
+  full recoveries by 20:55Z, while the 1707z lane has been silent for
+  150+ min since its last publish and 55+ min past the wave with no
+  recovery note. Pre-push re-check at 2026-12-29T21:33:51Z: no commits
+  touching this kit since 8bc3e5cb (list_commits verified); no foreign
+  claim on 34848.
+- Published state: 52/62 done, 52 LOSS(2), WIN 0 (fixed audit 52/52
+  PASS at ck59). Lost in-flight (unpublished, resume-safe cold):
+  809370 (cold 18:58:34Z) + 730917 (cold 19:01:27Z) on r22.
+- Plan: functional bridge (root docs 3 + input 2 + scripts 8 +
+  battery-log 1 + raw-k18cal pair 2 + per-key raw done/gate/third/legal
+  52x4; history logs not re-fetched, partial bridge per takeover6-14
+  precedent) -> git-blob-SHA-1 verification -> engine sha256 pins ->
+  k18cal TAKEOVER15 bracket -> fixed audit on the bridged state ->
+  runner relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached) headed by the 10 remaining keys (809370 730917 623813
+  501987 131198 440178 354781 36389 257222 150622), publish-as-you-go;
+  in-flight partials published per phase (1550z precedent).
+- 34848 measurement ownership moves to the 2130z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
