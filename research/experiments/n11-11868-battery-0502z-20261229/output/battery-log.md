@@ -129,3 +129,12 @@
   INDET-at-30M, WIN 0. 409717 in 30M third escalation
   (A30/B30); 292044 launched (runner r3, 1110z lane takeover5).
   Fixed audit 13/13 PASS 0 FAIL.
+- 11:42:29Z KEY_DONE 409717: LOSS(2) @15M gate + 30M
+  third-escalation (THIRD_INDET_AT_CAP pattern, 168046
+  precedent). Gate pp1-pp4 node-exact 13,554,102 4/4 result=2
+  @15M; third A/B at cap INDET runlimit:cap pair-identical
+  15,000,001 (ttHits 7,365,282, ttOv 10,805,689); A30/B30 @30M
+  pair-identical 16,043,508 clean result=2 (ttHits 7,901,889,
+  ttOv 11,849,204); legal 106=106. 14/63 done, 13 LOSS(2) + 1
+  INDET-at-30M, WIN 0. 292044 + 409239 in flight (runner r3).
+  Fixed audit 14/14 PASS 0 FAIL.
