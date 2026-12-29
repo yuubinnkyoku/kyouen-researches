@@ -289,3 +289,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   death if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## 12016 takeover5 evidence (2330z long-term lane, 2026-12-29 ~23:55Z)
+
+- Bridge complete: 136/136 files fetched from main (scripts 8 +
+  input 2 + done-key raws 33x4 + k18cal raw pair 2 + k18cal
+  logs 2), all sizes matched the main listing; engine pins
+  re-verified 4/4 (jsreplay 845856175d / third_impl 08ea958ff5 /
+  k18.csv ece228430f / keys-12016 0417ff4f).
+- k18cal TAKEOVER5 bracket PASS 23:53:24Z (k18cal-takeover5-
+  2330z.log): gate pp1/pp2 node-exact 2,794,769 result=2 both
+  passes, third 3,206,199 / 1,825,665 / ttOverwrites 66,792
+  clean; rows appended to the raw-k18cal pair (gate 5040->5760,
+  third 1027->1174 bytes), republished with this commit.
+- Fixed audit 33/33 PASS 0 FAIL (audit-takeover5-2330z.log);
+  30 keys remain, headed by 410997 (1719z r7 in-flight loss,
+  cold re-measure = determinism witness candidate) and 407175.
+- Runner r8 launched 23:48:05Z (runner-r8-2330z.log;
+  parallel_slice_12016.sh, budget 100000s, maxpar 2, STOP_AT_WIN,
+  setsid) on 410997 + 407175 cold first. Early progress at
+  publish time: 410997 gate pp1/pp2 node-exact 7,124,053
+  result=2, 407175 gate pp1-pp3 node-exact 5,032,136 result=2
+  (partial, in flight). Per-key ck publishes to follow.
+- 12016 measurement ownership: 2330z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
