@@ -21,3 +21,14 @@
   WIN 0; 409792 + 383887 in flight (runner r1; 383887 is the
   10897-kit cross-kit reproduction candidate, dual {10897,
   11868} p518). Fixed audit 2/2 PASS 0 FAIL.
+- 05:28:23Z KEY_DONE 383887: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 9,223,315 4/4 result=2; third A/B
+  pair-identical 10,981,986 clean (ttHits 5,497,685, ttOv
+  6,787,683); legal 106=106. Dual {10897, 11868} priority 518.
+  CROSS-KIT NODE-EXACT reproduction of the 10897 kit published
+  raws (gate 9,223,315 4/4, third 10,981,986, ttOv 6,787,683,
+  done 19:34:36Z 2026-12-28) - second same-engine cross-kit
+  record of this battery. 3/63 done, 3 LOSS(2), WIN 0; 409792
+  gate pp1-pp4 INDET budget-exact 4/4 @15M -> 30M battery b1-b4
+  in flight (first 30M-battery key of this kit); 168046 in
+  flight (dual {6126, 11868} p624). Fixed audit 3/3 PASS 0 FAIL.
