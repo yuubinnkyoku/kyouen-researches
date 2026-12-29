@@ -371,3 +371,28 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 39th-wave recovery2 - re-bridge + RECOVERY bracket + audit (1943z long-term lane, 2026-12-29, 20:56Z)
+
+- Post-reset re-bridge complete: kit essential set fetched from
+  main 1046a5af and verified blob-exact against the repo listing:
+  108/108 match, 0 mismatch (bridge/raw listing 154 paths; the 46
+  historical raw logs are re-fetchable evidence, not needed to run).
+- k18cal RECOVERY-1943Z bracket PASS on the re-bridged kit
+  (k18cal-recovery2-1943z.log): gate pp1/pp2 both node-exact
+  2,794,769 result=2 @15M cap; third 3,206,199/1,825,665
+  ttOverwrites=66,792 clean - identical to the lane pins, proving
+  engine + protocol determinism survived the 39th-wave wipe.
+  Raw rows appended to raw-k18cal-gate.txt / raw-k18cal-third.txt.
+- Fixed audit re-run on the re-bridged kit: 23/23 PASS, FAIL=0
+  (audit-recovery2-1943z.log). done-keys=23, 23 LOSS(2), WIN 0.
+  REMAINING 40 keys (published priority): 389750 397764 387696
+  374573 357457 333536 ...
+- Runner r6 relaunched (setsid detach, STOP_AT_WIN=1, maxpar 2,
+  budget 100000s): 389750 + 397764 cold re-measure first (389750
+  doubles as the determinism witness for the lost 20:29:55Z
+  KEY_DONE), then the published priority order. Publish-as-you-go.
+- 12124 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
