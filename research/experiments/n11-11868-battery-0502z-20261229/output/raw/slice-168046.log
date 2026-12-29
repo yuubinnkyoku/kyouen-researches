@@ -7,3 +7,29 @@ LEGAL 168046 derived=106 expected=106 05:28:24Z
 (Use `node --trace-warnings ...` to show where the warning was created)
 GATE 168046 pp1 done 05:31:46Z
 # forbidden quadruples: 95670
+(node:2449) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 168046 pp2 done 05:35:10Z
+# forbidden quadruples: 95670
+(node:2653) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 168046 pp3 done 05:38:34Z
+# forbidden quadruples: 95670
+(node:2738) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 168046 pp4 done 05:42:02Z
+(node:2798) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 168046 A done 05:44:02Z
+(node:2809) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 168046 B done 05:46:02Z
+THIRD_INDET_AT_CAP 168046 escalating A30/B30 @30M 05:46:02Z
+(node:2859) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 168046 A30 done 05:48:07Z
+(node:2892) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 168046 B30 done 05:50:13Z
+KEY_DONE 168046 capres=15000000 res15=2 05:50:13Z
+ONE_END 168046 05:50:13Z

@@ -32,3 +32,20 @@
   gate pp1-pp4 INDET budget-exact 4/4 @15M -> 30M battery b1-b4
   in flight (first 30M-battery key of this kit); 168046 in
   flight (dual {6126, 11868} p624). Fixed audit 3/3 PASS 0 FAIL.
+- 05:50:13Z KEY_DONE 168046: LOSS(2) @15M gate + 30M
+  third-escalation (THIRD_INDET_AT_CAP pattern, 218829/660015/
+  185861 precedent). Gate pp1-pp4 node-exact 13,361,191 4/4
+  result=2 @15M; third A/B at cap INDET runlimit:cap
+  pair-identical 15,000,001 / ttHits 7,496,174; A30/B30 @30M
+  pair-identical 15,890,437 clean result=2 (ttHits 7,936,479,
+  ttOv 11,696,133); legal 106=106. Dual {6126, 11868} priority
+  624, cold (6126 was STOP_AT_WIN terminal 36/62, key never
+  measured there). 4/63 done, 4 LOSS(2), WIN 0 - all four
+  published dual keys LOSS(2), partner witness records for
+  4933/14425/10897/6126; 409792 (dual {11868, 13547} p516) in
+  30M battery b3 (first 30M-battery key); 404350 launched.
+  Fixed audit 4/4 PASS 0 FAIL (third-escalation record
+  accepted). Closure pipeline dry-run on the partial state
+  PASS (merge_raw 18 gate / 6 third rows -> build_verdict CSV
+  3 rows at that point, 0 gate==third mismatch, 0 pair
+  mismatch - endgame de-risked, 1130z precedent).
