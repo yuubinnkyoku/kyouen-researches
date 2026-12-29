@@ -318,3 +318,20 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck8 (1943z long-term lane, 2026-12-29, 20:24Z)
+
+- +412805 +410286 LOSS(2) @15M standard clean (412805: gate
+  5,201,045 4/4 node-exact, third 6,186,999 pair-identical, legal
+  106=106; 410286: gate 6,300,715 4/4, third 7,447,927
+  pair-identical, legal 114=114) -> 21/63, 21 LOSS(2), WIN 0.
+  Fixed audit 21/21 PASS 0 FAIL (audit-ck8-1943z.log). Both keys
+  are 1608z-wave-lost re-measures; 412805 reproduces the 1608z
+  local KEY_DONE observation as a determinism witness.
+- In flight: 413356 third-escalation (A30/B30 @30M after third
+  INDET runlimit:cap at the 15M resolving cap) + 406027 gate.
+- 12124 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
