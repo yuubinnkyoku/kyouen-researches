@@ -731,3 +731,21 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck56 (1707z long-term lane, 2026-12-29, 17:51Z) - RESULTS
+
+- +238939 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+  6,040,520 4/4 result=2 (wall 77/73/72/73s); third A/B @15M
+  pair-identical 7,225,513 / ttHits 3,844,452 / ttOverwrites
+  3,032,718 clean (wall 51.51/51.88s); legal 104=104
+  derived=expected. -> 48/62, 48 LOSS(2), WIN 0.
+- Fixed audit 48/48 PASS 0 FAIL (audit-ck56-1707z.log). REMAINING
+  14 keys, headed by 920694 (gate pp1-pp2 rows published as an
+  in-flight partial: pp1 14,449,563 node-exact == the 1516z r20
+  duplicate-launch observation, a cross-restart determinism
+  witness; pp2 in the same file).
+- 920694 and 238939 are the r20 wave-loss keys; 238939 is now
+  closed cold. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

@@ -749,3 +749,14 @@
   publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+### ck56 (1707z long-term lane, 2026-12-29, 17:51Z)
+
+- +238939 LOSS(2) @15M standard clean (gate 6,040,520 4/4
+  node-exact result=2; third A/B pair-identical 7,225,513 clean;
+  legal 104=104) -> 48/62, 48 LOSS(2), WIN 0. Audit 48/48 PASS.
+- 920694 in flight: gate pp1 14,449,563 node-exact (== the 1516z
+  r20 duplicate-launch raced pp1, cross-restart determinism
+  witness), pp2 complete, pp3 running; per-key gate partial
+  published with this ck for wave protection.
