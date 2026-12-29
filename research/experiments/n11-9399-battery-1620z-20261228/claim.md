@@ -375,3 +375,32 @@ owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover8 stake (1943z long-term lane, 2026-12-29, 20:16Z)
+
+- Bar-expired orphan takeover: the 1625z owner has been silent since
+  the takeover7 evidence 01809076 17:33:29Z (bridge + bracket +
+  14/14 audit + ladder/r11 launches disclosed there), no further
+  publish through 19:55Z (head 94946f5c), 120-min bar expired
+  19:33:29Z. Published state: 14/63 done, 14 LOSS(2), WIN 0.
+- The 1625z runners (dedicated 323428 ladder launched 17:32:17Z +
+  r11 launched 17:32:18Z on 298366+300585 cold) died with that
+  lane's sandbox; their in-flight work is unpublished and lost,
+  resume-safe cold (skip-grep on the per-key raw files). 323428 /
+  298366 / 300585 remain the frontier.
+- Plan: functional re-bridge (90/90 fetched files git-blob-sha1-
+  exact; 44 history logs not re-fetched, partial bridge per the
+  takeover6-15 / 1608z-recovery precedent) -> engine pin check ->
+  k18cal TAKEOVER8 bracket -> fixed audit 14/14 -> runners:
+  dedicated 323428 ladder (ladder-323428-1418z.sh: cold ladder ->
+  supp60-323428-resume.sh, per 323428-next-lane-plan-0205z.md) +
+  runner r12 (parallel_slice_9399_r7.sh, budget 100000s, maxpar 1
+  while co-hosting the 12124 takeover3 runner, STOP_AT_WIN,
+  done-marker skip, 298366 + 300585 cold first; 4 node processes
+  on 2 cores, within the ~4-parallel lane guideline);
+  publish-as-you-go.
+- 9399 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
