@@ -217,3 +217,17 @@ Takeover12 evidence (1307z long-term lane, 2026-12-29, 13:33Z):
   120-min bar). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+ck21 (1307z long-term lane, r10, 2026-12-29, 13:45Z): +223926 LOSS(2)
+@15M standard clean (gate pp1-pp4 node-exact 5,294,625 4/4
+result=2; third A/B pair-identical result=2 nodes 6,247,537 clean;
+legal 106=106 PASS; cold re-measure of the r9 session-loss key) and
++223932 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact
+9,847,570 4/4 result=2; third A/B pair-identical result=2 nodes
+11,692,550 clean; legal 104=104 PASS; cold re-measure of the r9
+session-loss key) -> 27/63, 27 LOSS(2), WIN 0. Fixed audit 27/27
+PASS 0 FAIL (audit-ck21-1307z.log); merge_raw 124g/55t;
+build_verdict 27 rows 0 mismatch. Runner r10 continues (223252 +
+223425 in flight, maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is the
+chain owner's exclusive right.
