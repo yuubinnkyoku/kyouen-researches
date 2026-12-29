@@ -138,3 +138,18 @@
   ttOv 11,849,204); legal 106=106. 14/63 done, 13 LOSS(2) + 1
   INDET-at-30M, WIN 0. 292044 + 409239 in flight (runner r3).
   Fixed audit 14/14 PASS 0 FAIL.
+
+- ~12:07Z 32nd-wave env reset: artifact-save failure wiped the
+  sandbox with runner r3 mid-flight on 292044 (30M battery:
+  pp1-pp4 INDET budget-exact 4/4 @15M 15,000,000; b1/b2 @30M
+  result=2 node-exact 21,860,981 pair-identical - b3 in flight,
+  NOT published, lost) and 409239 (30M battery: pp1-pp4 INDET
+  budget-exact 4/4 @15M; b1/b2 @30M result=2 node-exact
+  16,837,824 pair-identical - b3 in flight, NOT published,
+  lost). Published state safe: 14/63 done, 13 LOSS(2) + 1
+  INDET-at-30M (409792), WIN 0 (ck13 c1c6dded 409611, ck14
+  bc68dd2f 409717). Both in-flight keys resume-safe cold (no
+  done markers). 1110z lane alive in the same conversation:
+  re-bridge + k18cal RECOVERY bracket + fixed audit + runner r4
+  relaunch follow (847cffb7 / 41ab4879 precedent). 11x11
+  UNKNOWN; verdicts NOT consumed.
