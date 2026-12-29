@@ -389,3 +389,19 @@
   @15M + A30/B30 @30M escalation running. 11x11 UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 04:29Z 26th-wave recovery (0314z lane): the ~04:11Z env-reset wave
+  wiped the sandbox with runner r13 mid-flight on 962184 (gate pp1-pp4
+  node-exact 14,237,668 4/4 result=2 + third A/B @15M INDET
+  runlimit:cap + A30 @30M in flight - all unpublished, resume-safe
+  cold; the gate rows were byte-identical to the ck41 record,
+  fresh-cold reproducibility confirmed before the loss) and 779658
+  (pp1-pp2 only, unpublished). Published state through ck42 0a3a78fc
+  (29/62) safe. Re-bridge functional 132/132 git-blob-sha1-exact,
+  engine pins re-verified, k18cal RECOVERY-0314Z bracket PASS 04:27:00Z
+  (gate node-exact 2,794,769 result=2; third 3,206,199 clean), fixed
+  audit 29/29 PASS 0 FAIL. Runner r14 relaunched 04:27:55Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; 962184 + 779658 cold). 29/62,
+  29 LOSS(2), WIN 0. If this session dies before the next publish,
+  ownership returns to RELEASED (no 120-min bar). 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
