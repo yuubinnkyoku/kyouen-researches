@@ -1163,3 +1163,32 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## Takeover18 recovery note (2100z long-term lane, 2026-12-29, 22:02Z)
+
+- 40th env-reset wave (~21:55-22:00Z) wiped the sandbox mid-supp60.
+  Published state is safe and fetch-back verified (stake 2554337b,
+  evidence b0af1664 + claim corrigendum 85cac33f, partials 4/5
+  9c578fe7/9c53c096, ck20 ffe5700c; 32/62 = 30 LOSS(2) + 2 WIN-candidate
+  keys with done markers + STOP_FIRST_WIN).
+- Lost in-flight (unpublished, resume-safe cold - deterministic engines
+  reproduce node-exact rows): supp60 gate60 c1 for both keys (885619
+  result=1 nodes=25,239,085 wall 336s @60M cap; 562666 result=1
+  nodes=25,183,684 wall 331s - the 4th fresh-cold reproduction of the
+  gate WIN record, first at the 60M cap) and c2 for both keys (done
+  21:49:29Z / 21:49:23Z, rows not yet inspected before the wave). The
+  A60/B60 third-side phase had not started. These observations are
+  session records, NOT verdicts; adjudication remains the chain owner's
+  exclusive right.
+- Plan: re-bridge the functional set from main (per-key raws now include
+  the 32 done keys + the two WIN candidates' published partials) ->
+  engine sha256 pins -> k18cal RECOVERY-2100Z bracket -> fixed audit
+  (expect PASS=30 FAIL=2, the designed WIN-row flags) -> supp60 relaunch
+  for both keys (skip-grep; c1-c4 @60M gate + A60/B60 @60M third) with
+  per-pass in-flight partial publishes so a wave loss preserves each
+  completed row on main.
+- 34070 measurement ownership: 2100z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.

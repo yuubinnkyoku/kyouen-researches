@@ -782,3 +782,14 @@
   designed WIN-row flags on 885619/562666). 955371 was the single stray
   post-stop-marker launch race, disclosed and protocol-complete.
   RELEASED-on-death if no next publish.
+
+
+## Takeover18 recovery (2100z lane, 2026-12-29, 22:02Z)
+
+- 40th wave ~21:55-22:00Z wiped the sandbox mid-supp60 (gate60 c1+c2 for
+  both keys lost unpublished, resume-safe cold; c1 had reproduced the
+  gate WIN record node-exact at the 60M cap: 885619 25,239,085 /
+  562666 25,183,684 result=1). Published state safe (ck20 32/62,
+  partials 4/5, all fetch-back verified). Plan: re-bridge -> k18cal
+  RECOVERY bracket -> audit -> supp60 relaunch with per-pass partial
+  publishes. RELEASED-on-death if no next publish.
