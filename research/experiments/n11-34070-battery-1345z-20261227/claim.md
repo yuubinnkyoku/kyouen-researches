@@ -1066,3 +1066,38 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   A30/B30, then the 60M third-side supp escalation for the verdict).
   Session records, NOT verdicts; adjudication remains the chain
   owner's exclusive right.
+
+
+## Takeover18 stake (2100z long-term lane, 2026-12-29, ~2026-12-29T21:20Z)
+
+- RELEASED-on-death orphan takeover: the 1857z owner's last publish on this
+  battery is the takeover17 in-flight partial 3 (a0ac53b5, 19:54:22Z). The 39th
+  env-reset wave (~20:36-20:38Z, per the 1943z lane's recovery note 1046a5af)
+  wiped the lane with no recovery note and no in-flight partial 4 through
+  21:16Z, while the co-struck 1943z lane published its recovery note within
+  ~1 min of the wave (20:39:08Z) and full recoveries by 20:55Z; 82+ min of
+  silence vs the owner's own 5-15 min per-phase partial cadence (partials
+  1/2/3 at 19:33/19:39/19:54Z) satisfies the 0954z death-declaration
+  precedent. Pre-push re-check at 2026-12-29T21:16Z: no commits touching this
+  kit since a0ac53b5; no foreign claim on 34070.
+- Published state: 29/62 done, 29 LOSS(2), WIN 0 (fixed audit 29/29 PASS at
+  takeover17). Published partials for the two WIN(1) candidates: legal + gate
+  pp1-pp4 @15M (8 rows INDET budget-exact) + battery b1-b4 @30M (result=1
+  node-exact 25,239,085 / 25,183,684 4/4 each - the third fresh-cold
+  reproduction of the r18/r24 records). Lost in-flight (unpublished,
+  resume-safe cold): third A/B @30M + A30/B30 (r25; expected third INDET
+  runlimit:cap per the r24 record).
+- Plan (inherits the 1857z lane's declared plan): functional bridge (147
+  files: scripts 8 + input 2 + root docs 9 + battery-log + per-key raws
+  31 gate / 31 legal / 29 third / 29 done + raw-k18cal pair 2 + r25/slice/
+  history logs 5) -> git-blob-sha1 verification -> engine sha256 pins ->
+  k18cal TAKEOVER18 bracket -> fixed audit 29/29 -> measure_one_34070.sh on
+  885619 + 562666 (skip-grep resumes from the published partials; completes
+  third A/B @30M + A30/B30 + done markers; STOP_FIRST_WIN expected) -> if
+  third INDET at 30M: supp60-885619-resume.sh + supp60-562666-resume.sh
+  (c1-c4 @60M gate + A60/B60 @60M third per the 956122/947460 precedents) ->
+  build_verdict + audit + per-phase in-flight partial publishes.
+- 34070 measurement ownership moves to the 2100z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
