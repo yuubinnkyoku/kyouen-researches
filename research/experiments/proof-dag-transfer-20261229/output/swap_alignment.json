@@ -1,0 +1,60 @@
+[
+  {
+    "side": 3,
+    "depth": 2,
+    "roots": 36,
+    "neighbor_pairs": 504,
+    "aligned_accept": 109,
+    "aligned_static": 90,
+    "identity_accept": 9,
+    "alignment_extra": 100,
+    "sources_nonempty": 36,
+    "max_spread": 6,
+    "max_source": [
+      0,
+      1
+    ],
+    "independent_checks": 168,
+    "residual_edge_transforms": 8064,
+    "aligned_legality_bitset_states": 1237
+  },
+  {
+    "side": 4,
+    "depth": 2,
+    "roots": 120,
+    "neighbor_pairs": 3360,
+    "aligned_accept": 72,
+    "aligned_static": 72,
+    "identity_accept": 0,
+    "alignment_extra": 72,
+    "sources_nonempty": 36,
+    "max_spread": 2,
+    "max_source": [
+      0,
+      2
+    ],
+    "independent_checks": 336,
+    "residual_edge_transforms": 636160,
+    "aligned_legality_bitset_states": 58148
+  },
+  {
+    "side": 4,
+    "depth": 3,
+    "roots": 560,
+    "neighbor_pairs": 21840,
+    "aligned_accept": 1709,
+    "aligned_static": 1656,
+    "identity_accept": 44,
+    "alignment_extra": 1665,
+    "sources_nonempty": 544,
+    "max_spread": 6,
+    "max_source": [
+      1,
+      7,
+      10
+    ],
+    "independent_checks": 507,
+    "residual_edge_transforms": 3921840,
+    "aligned_legality_bitset_states": 49478
+  }
+]

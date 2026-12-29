@@ -1,0 +1,82 @@
+[
+  {
+    "side": 3,
+    "depth": 1,
+    "roots": 9,
+    "winning_roots": 0,
+    "absolute_win_cache": 151,
+    "proof_nodes_total": 421,
+    "legality_bitset_states": 226,
+    "accepted_pairs": 9,
+    "accepted_cross_pairs": 0,
+    "static_pairs": 9,
+    "adaptive_extra_pairs": 0,
+    "max_accepted_one_proof": 1,
+    "max_source": [
+      0
+    ],
+    "distinct_accepted": 9,
+    "independent_transfer_checks": 81
+  },
+  {
+    "side": 3,
+    "depth": 2,
+    "roots": 36,
+    "winning_roots": 36,
+    "absolute_win_cache": 142,
+    "proof_nodes_total": 413,
+    "legality_bitset_states": 166,
+    "accepted_pairs": 45,
+    "accepted_cross_pairs": 9,
+    "static_pairs": 45,
+    "adaptive_extra_pairs": 0,
+    "max_accepted_one_proof": 3,
+    "max_source": [
+      0,
+      3
+    ],
+    "distinct_accepted": 36,
+    "independent_transfer_checks": 432
+  },
+  {
+    "side": 4,
+    "depth": 2,
+    "roots": 120,
+    "winning_roots": 36,
+    "absolute_win_cache": 4784,
+    "proof_nodes_total": 13345,
+    "legality_bitset_states": 7270,
+    "accepted_pairs": 120,
+    "accepted_cross_pairs": 0,
+    "static_pairs": 120,
+    "adaptive_extra_pairs": 0,
+    "max_accepted_one_proof": 1,
+    "max_source": [
+      0,
+      1
+    ],
+    "distinct_accepted": 120,
+    "independent_transfer_checks": 1440
+  },
+  {
+    "side": 4,
+    "depth": 3,
+    "roots": 560,
+    "winning_roots": 544,
+    "absolute_win_cache": 4665,
+    "proof_nodes_total": 8303,
+    "legality_bitset_states": 2837,
+    "accepted_pairs": 684,
+    "accepted_cross_pairs": 124,
+    "static_pairs": 620,
+    "adaptive_extra_pairs": 64,
+    "max_accepted_one_proof": 5,
+    "max_source": [
+      1,
+      7,
+      10
+    ],
+    "distinct_accepted": 560,
+    "independent_transfer_checks": 7280
+  }
+]
