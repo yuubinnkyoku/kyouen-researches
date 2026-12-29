@@ -1,0 +1,10 @@
+MANIFEST-sha256 (cm1-theorem-1930z-20261228, K3688 c=j-1 MASTER THEOREM (m,b,1^j))
+engine pin: 447f639d (engine.py sha256 952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248, 1042 bytes, common blob)
+verification: check_cminus1_algebra.py ALL PASS (31,719 cells total, BAD=0); probe_cminus1.py structure tables confirm z*=b+2-m (j-independent)
+
+d98b8309c2ed176fbb9e980558045c942396da1c92e9e4d8ec2bdfc00ef189ee  NOTES-cm1thm.md
+c1121e0f2e6958adfae6f706eee619e6b7b5840ac2f6d10e16292a5d2573f757  check_cminus1_algebra.py
+3437742fe69868918cfbed768f66ec9bd9eb10b8b99ffa34d24f2e49ffffd8d8  probe_cminus1.py
+952fcdae9f1969326d0be261e4ceb8dfef21f2ae578ef74257ab838dc89f8248  engine.py
+33ebcb131e07998693549991fc98b62f2fb1416901885e76a9f8d1795e27ae56  output/check_cminus1_algebra.txt
+f8d534bb232156c17849d786c9b7755440b8f7ae15e04719ca225aad295f5f04  output/probe_cminus1.txt
