@@ -1,0 +1,124 @@
+{
+ "gates": {
+  "G1_phi2_identity_wide": "PASS",
+  "G2_d2_champion": "PASS",
+  "G3_ladder_closed_form": "PASS",
+  "G4_criterion_exact": "PASS",
+  "G4_no_crit_ties_wide": "PASS",
+  "G5_phi2_gt_phi3": "PASS",
+  "G6_q4_top3": "PASS",
+  "G7_w2_boundary": "PASS"
+ },
+ "races": {},
+ "rank_table": {
+  "w2_q4": 2,
+  "w3_q4": 3,
+  "w4_q4": 3,
+  "w5_q4": 3,
+  "w6_q4": 3,
+  "w7_q4": 3,
+  "w8_q4": 3,
+  "w2_q5": 3,
+  "w3_q5": 4,
+  "w4_q5": 4,
+  "w5_q5": 4,
+  "w6_q5": 4,
+  "w7_q5": 4,
+  "w8_q5": 4,
+  "w2_q6": 4,
+  "w3_q6": 4,
+  "w4_q6": 4,
+  "w5_q6": 4,
+  "w6_q6": 4,
+  "w7_q6": 4,
+  "w8_q6": 4,
+  "w2_q7": 5,
+  "w3_q7": 5,
+  "w4_q7": 4,
+  "w5_q7": 4,
+  "w6_q7": 4,
+  "w7_q7": 4,
+  "w8_q7": 4,
+  "w2_q8": 6,
+  "w3_q8": 5,
+  "w4_q8": 5,
+  "w5_q8": 4,
+  "w6_q8": 4,
+  "w7_q8": 4,
+  "w8_q8": 4,
+  "w2_q9": 7,
+  "w3_q9": 6,
+  "w4_q9": 5,
+  "w5_q9": 5,
+  "w6_q9": 4,
+  "w7_q9": 4,
+  "w8_q9": 4,
+  "w2_q10": 8,
+  "w3_q10": 6,
+  "w4_q10": 5,
+  "w5_q10": 5,
+  "w6_q10": 5,
+  "w7_q10": 4,
+  "w8_q10": 4
+ },
+ "ladder_ties": [
+  [
+   2,
+   4,
+   1
+  ]
+ ],
+ "w2_boundary": [
+  {
+   "q": 4,
+   "d2_B": 4,
+   "Phi2": 4,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  },
+  {
+   "q": 5,
+   "d2_B": 6,
+   "Phi2": 6,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  },
+  {
+   "q": 6,
+   "d2_B": 8,
+   "Phi2": 8,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  },
+  {
+   "q": 7,
+   "d2_B": 10,
+   "Phi2": 10,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  },
+  {
+   "q": 8,
+   "d2_B": 12,
+   "Phi2": 12,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  },
+  {
+   "q": 9,
+   "d2_B": 14,
+   "Phi2": 14,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  },
+  {
+   "q": 10,
+   "d2_B": 16,
+   "Phi2": 16,
+   "d2max_is_Phi2_unique": true,
+   "top_ok": true
+  }
+ ],
+ "all_pass": true,
+ "n_races": 42
+}
