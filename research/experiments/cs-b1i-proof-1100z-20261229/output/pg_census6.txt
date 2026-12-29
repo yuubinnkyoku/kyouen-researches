@@ -1,0 +1,22 @@
+R=6 census over all 117649 parents x z:
+z=0 pile masks:
+  P={}: 1
+  P={0}: 351
+  P={1}: 17151
+  P={2}: 12017
+  P={0,2}: 4463
+  P={1,2}: 83666
+z>=1 joint (P, g):
+  P={} g=0: 6
+  P={0} g=1: 2775
+  P={0} g=2: 12
+  P={1} g=0: 21633
+  P={1} g=2: 6
+  P={2} g=0: 4
+  P={2} g=1: 201659
+  P={2} g=2: 201660
+  P={0,2} g=1: 33256
+  P={0,2} g=2: 11
+  P={1,2} g=0: 1
+  P={1,2} g=2: 244871
+NOTE: forbidden = (0 in P and g==0) or (1 in P and g==1); the z child is 1 XOR g, so these are exactly the pile/z mixings.
