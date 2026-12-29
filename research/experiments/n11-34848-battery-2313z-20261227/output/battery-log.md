@@ -786,3 +786,15 @@
   48 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+### ck57 (1707z long-term lane, 2026-12-29, 18:52Z)
+
+- +593066 LOSS(2) @15M standard clean (gate 9,914,910 4/4
+  node-exact result=2; third A/B pair-identical 12,198,306
+  clean; legal 115=115) -> 49/62, 49 LOSS(2), WIN 0. Audit
+  49/49 PASS 0 FAIL (audit-ck57-1707z.log); REMAINING 13 keys.
+  920694 in flight: gate pp3-pp4 redone node-exact, third A/B
+  @15M INDET runlimit:cap -> A30/B30 @30M escalation in flight
+  (third-escalation pattern). 894356 cold launched 18:48:35Z
+  (runner-r22-recovery.log).
