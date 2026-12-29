@@ -244,3 +244,24 @@ verdicts consumed. Re-bridge + runner r11 relaunch follow;
 publish-as-you-go. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+
+Takeover13 stake (1552z long-term lane, 2026-12-29, 16:10Z):
+bar-expired orphan takeover - the 1307z owner's last publish is the
+ck21 recovery note c16edbcf 14:03:51Z (27/63, promising "re-bridge +
+runner r11 follow"); no follow arrived, no recovery note after the
+35th env-reset wave (~15:14Z), and the 120-min bar expired at
+16:03:51Z. Pre-push re-check at 16:10Z: latest main 524dc13d
+(15:59:47Z) has no 6526 publish and no foreign claim; the 1516z lane
+explicitly left 6526 for other lanes (2fb815d8). Inherited state:
+27/63 done, 27 LOSS(2), WIN 0 (audit-ck21 27/27 PASS, b0ed2906).
+In-flight at owner death, all resume-safe cold: 223252 + 223425 plus
+the 5 locally-done-but-unpublished keys 223587/223706/223799/221745/
+222141 (owner's recovery-note disclosure). Plan: functional bridge
+(124 files git-blob-SHA-1-exact: scripts 8 + input 2 + root docs 3 +
+raw-k18cal pair 2 + per-key raws 108 + battery log 1) -> k18cal
+TAKEOVER13 bracket -> fixed audit 27/27 -> runner r11 relaunch
+(223252 + 223425 cold, maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid); publish-as-you-go. 11x11 UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is the
+chain owner's exclusive right.
