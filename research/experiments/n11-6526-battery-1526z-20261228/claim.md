@@ -300,3 +300,43 @@ measurement ownership stays with the 1552z lane; a foreign publish
 on this battery triggers yield. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+Takeover13 recovery resume + ck22 (1552z long-term lane, 2026-12-29,
+16:40Z): re-bridge complete and runner r12 live.
+- Bridge: 122/122 fetched files git-blob-SHA-1-exact (scripts 8 +
+  input 2 + root docs 2 [MANIFEST-sha256, README.md] + done 27 +
+  gate 27 + third 27 + legal 27 + published raw-k18cal pair 2);
+  claim.md and the battery log re-used from the byte-exact
+  fetch-back of the recovery-note push (91cb53b9). The local
+  raw-k18cal pair = published rows + the new RECOVERY rows
+  (merge-append, no history loss; blob differs from the published
+  listing by construction). History logs not re-fetched (partial
+  bridge, takeover6-13 precedent). Engine pins verified before the
+  bracket: jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
+  ece228430fce (rewritten by the bracket) / keys-6526 a3d8445f.
+- k18cal RECOVERY-1552Z bracket PASS 16:23:20Z (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes, walls 15s/14s; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean;
+  k18cal-recovery-1552z.log).
+- Runner r12 launched 16:26:51Z (parallel_slice_6526.sh, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached; 223252 + 223425
+  cold first - the r11 wave-loss keys; single runner instance via
+  the launch log pid 3511).
+- ck22: +223252 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+  fresh-cold node-exact 6,342,540 result=2, walls 86/85/85/89s;
+  third A/B pair-identical result=2 nodes 7,513,458 ttHits
+  3,918,578 ttOverwrites 3,319,900 clean; legal 101=101 PASS;
+  cold re-measure of the r11 wave-loss key) and +223425 LOSS(2)
+  @15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+  7,569,337 result=2, walls 108/103/101/106s; third A/B
+  pair-identical result=2 nodes 8,986,816 ttHits 4,697,713
+  ttOverwrites 4,792,531 clean; legal 107=107 PASS; cold
+  re-measure of the r11 wave-loss key) -> 29/63, 29 LOSS(2),
+  WIN 0.
+- Closure: merge_raw 134g/59t; build_verdict 29 rows 0 mismatch;
+  fixed audit 29/29 PASS 0 FAIL (audit-ck22-1552z.log); remaining
+  34 keys. Runner r12 continues (223587 + 223706 in flight).
+- 6526 measurement ownership: 1552z lane; a foreign publish on this
+  battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

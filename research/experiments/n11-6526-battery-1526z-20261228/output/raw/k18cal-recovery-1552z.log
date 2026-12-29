@@ -1,0 +1,13 @@
+# k18cal RECOVERY-1552Z bracket (1552z long-term lane, 2026-12-29)
+# context: 36th-wave re-bridge, batch-1 (scripts 8 + input 2) fetched
+# git-blob-SHA-1-exact, engine pins verified (jsreplay 845856175d /
+# third_impl 08ea958ff5 / keys-6526 a3d8445f) before the bracket.
+# forbidden quadruples: 95670
+K18CAL_RECOVERY-1552Z 16:23:20Z
+# gate rows (appended to raw-k18cal-gate.txt):
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456
+# third row (appended to raw-k18cal-third.txt):
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,9.98,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+# VERDICT: PASS - gate pp1/pp2 node-exact 2,794,769 result=2 both passes;
+# third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean.
