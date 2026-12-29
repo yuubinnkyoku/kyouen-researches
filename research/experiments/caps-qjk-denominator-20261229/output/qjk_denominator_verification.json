@@ -1,0 +1,43 @@
+{
+ "gates": {
+  "W1": {
+   "checked": 30,
+   "bad": 0
+  },
+  "W2": {
+   "checked": 30,
+   "bad": 0
+  },
+  "W3": {
+   "checked": 120,
+   "bad": 0
+  },
+  "W4": {
+   "checked": 60,
+   "bad": 0
+  },
+  "W5": {
+   "checked": 60,
+   "bad": 0
+  },
+  "W6": {
+   "checked": 23,
+   "bad": 0
+  },
+  "W7": {
+   "checked": 224,
+   "bad": 0
+  },
+  "W8": {
+   "checked": 30,
+   "bad": 0
+  },
+  "W9": {
+   "checked": 18,
+   "bad": 0
+  }
+ },
+ "all_pass": true,
+ "closed_form": "Q_jk = 2^ceil((jk-2)/2) (t-1) prod_{i=1}^{floor((jk-2)/2)} (2t-2i-1)",
+ "computed_range": "jk=3..32 both families (W5); tables jk<=14 (W6)"
+}
