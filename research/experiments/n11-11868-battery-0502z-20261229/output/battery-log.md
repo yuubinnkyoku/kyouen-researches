@@ -49,3 +49,20 @@
   PASS (merge_raw 18 gate / 6 third rows -> build_verdict CSV
   3 rows at that point, 0 gate==third mismatch, 0 pair
   mismatch - endgame de-risked, 1130z precedent).
+- ~05:57Z 27th-wave env reset: artifact-save failure wiped the
+  sandbox with runner r1 mid-flight on 409792 (30M battery b3
+  done 05:52:51Z locally, b4 in flight - b3 NOT published, lost)
+  and 404350 (pp1 done 05:53:19Z locally, pp2-pp4 in flight -
+  not published, lost). Published state safe: 4/63 done, 4
+  LOSS(2), WIN 0; both in-flight keys resume-safe cold (no done
+  markers; 409792 keeps published partials pp1-pp4 INDET
+  budget-exact 4/4 @15M + b1/b2 INDET budget-exact 2/2 @30M).
+- 06:03:15Z k18cal RECOVERY bracket PASS (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean - pins exact).
+  Re-bridge 46/46 published kit files byte-exact (engine pins
+  verified: jsreplay 845856175d / third_impl 08ea958ff5 / k18
+  ece228430fce / keys 37b97ab188). Fixed audit 4/4 PASS 0 FAIL.
+  Runner r2 relaunched 06:03:17Z (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid): 409792 resumes at b3 (skip-grep on
+  published b1/b2 rows), 404350 cold re-measure.
