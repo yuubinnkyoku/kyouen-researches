@@ -563,3 +563,42 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   120-min bar). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover13 (1516z long-term lane, 2026-12-29 15:55Z) - STAKE
+
+- Orphan basis: the 1230z owner's last publish on this battery is
+  ck54 (549aeb98, 13:52:45Z, 46/62); the 120-min bar expired at
+  15:52:45Z with no further publish on this battery and no
+  wave-recovery note (the lane's last publish anywhere is the 12124
+  ck4 at 14:11:54Z; the 35th-wave env reset ~15:14Z that killed the
+  1418z lane's runners per d3862e90 plausibly killed the 1230z
+  sandbox as well). Pre-push re-check of main at ~15:55Z: no commits
+  touching this kit since ck54; no foreign claim on 34848.
+- State inherited: 46/62 done, 46 LOSS(2), WIN 0 (audit-ck54 46/46
+  PASS per the ck54 publish). Remaining 16 keys in published
+  priority order: 920694 (the twice session-loss r17/r18 queue
+  head), 574231, 238939, 593066, 894356, 865586, 809370, 730917,
+  623813, 501987, 131198, 440178, 354781, 36389, 257222, 150622.
+- In-flight at owner death: unknown r19 queue position after 889973;
+  any unpublished partials are resume-safe cold (discarded with the
+  dead sandbox; fresh-cold re-measure).
+- Fleet at stake (~15:55Z): 34849 COMPLETE 62/62 (0909z), 10897
+  TERMINAL 29/63 STOP_AT_WIN (1050z), 9399 = 1418z lane (35th-wave
+  recovery resume c10a1426 15:26:38Z, 14/63), 12016 = 1458z lane
+  (ck16 11f2535e 15:28:12Z, 26/63), 11868 = 1420z lane (in-flight
+  partials 2c69ea79 15:07:05Z, 14/63), 12124 = 1230z lane (ck4
+  14:11:54Z, 13/63, same silent owner), 34070 = 1307z lane
+  (takeover15 3f5c60b6 14:12:39Z, 29/62), 6526 = 1307z lane (ck21
+  b0ed2906 13:44:24Z, 27/63, bar expired 15:44:24Z - bar-exceeded
+  orphan, NOT claimed by this lane, left for other lanes).
+- Plan: functional bridge (root docs 3 + input 2 + scripts 8 +
+  battery-log 1 + raw-k18cal pair 2 + per-key raws 4x46) -> engine
+  pin sha256 verification -> k18cal TAKEOVER13 bracket -> fixed
+  audit 46/46 -> runner relaunch (parallel_slice_34848.sh maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached; 920694 + 574231 cold
+  first); publish-as-you-go.
+- 34848 measurement ownership moves to the 1516z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
