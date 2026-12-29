@@ -217,3 +217,35 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover4 (1719z long-term lane, 2026-12-29 ~18:53Z) - RESULTS
+
+- Re-bridge after the 38th wave: 143/143 git-blob-SHA-1-exact
+  (functional set: scripts 8 + input 2 + root docs 3 + done-32
+  per-key raws 128 + raw-k18cal pair 2; history logs not
+  re-fetched, partial-bridge precedent); engine pins
+  sha256-verified (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce / keys-12016 0417ff4f).
+- k18cal TAKEOVER4 bracket PASS 18:51:34Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-takeover4-1719z.log; rows appended to the raw-k18cal
+  pair, republished with this commit).
+- Fixed audit 32/32 PASS 0 FAIL (audit-takeover4-1719z.log,
+  direct kit-root invocation of the ROOT-fixed
+  audit_12016.py); 31 keys remain, headed by 411924 + 410997 +
+  407175 (the 1458z wave-loss keys).
+- Runner r7 launched 18:51:37Z (parallel_slice_12016.sh,
+  budget 100000s, maxpar 1 while the 1719z lane's 11868
+  runners hold 3 node processes - 4 total on 2 cores, within
+  the ~4-parallel lane guideline; STOP_AT_WIN, setsid,
+  single-instance /proc scan verified) on 411924 cold first
+  (the 1458z-observed KEY_DONE raws were lost unpublished, so
+  this cold re-measure doubles as a determinism witness:
+  expected gate pp1-pp4 node-exact 3,629,092 4/4, third
+  pair-identical 4,198,999, legal 109).
+- 12016 measurement ownership: 1719z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
