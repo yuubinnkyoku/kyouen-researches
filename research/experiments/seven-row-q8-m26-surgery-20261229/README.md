@@ -1,4 +1,4 @@
-# Seven-row q=8, 7x26: witness surgery at the (7,8) frontier — 1-move complete negative, 2-move sequential search (2026-12-29 fast lane)
+# Seven-row q=8, 7x26: witness surgery at the (7,8) frontier — COMPLETE 1-move and 2-move sequentially-safe negatives (2026-12-29 fast lane)
 
 Single-owner lane takeover declared in
 `research/log/2026-12-29-seven-row-q8-m26-surgery-takeover.md`
@@ -25,7 +25,7 @@ Both placements are safe with exactly ONE unblocked cell, in the
 deficient row 3 at the free-column side (reproduces the published
 shift1_on_m26.json for class B).
 
-## Headline results (this part)
+## Headline results
 
 1. **1-move (2-edit) surgery: complete negative on both classes.**
    For each placement: the unique unblocked cell t has exactly one
@@ -45,15 +45,56 @@ shift1_on_m26.json for class B).
    execution-environment reset that wiped the local scratch (disclosed
    below).
 
-## In progress (part 2 will follow)
+4. **2-move (4-edit) sequentially-safe surgery: COMPLETE negative on all
+   six non-equivalent placements** (part 2). Seeds: both m=25 witness
+   classes (A = id@0, B = id@1) and all four board-symmetry orbit
+   representatives of the 12 m=24 witness placements (id@0, id@1, id@2,
+   H@2; `output/seeds_w24_placements.json`). Per seed the driver
+   `scripts/phase2c.js` enumerates EVERY safe first move (r1 out, s1 in
+   over all empty cells, no target-blocking requirement), computes the
+   exact uncovered set U1 of the intermediate config, and searches every
+   second move (r2, s2) with s2 in the exact per-target help-set
+   intersection (necessary condition: a target cell unblocked in C1 can
+   only become blocked by a curve through the new stone s2 carrying
+   exactly q-2 = 6 stones of C1, or by occupying the target itself; a
+   curve containing both r2 and s2 would have needed >= q-1 stones in
+   C1, contradicting unblockedness) and r2 on every (q-1)-stone curve of
+   C1 through s2 (safety of move 2). Every surviving candidate is decided
+   by the exact incremental uncovered-cell computation, and every
+   would-be hit plus every target-occupied special-case removal is
+   re-decided by the pinned `verifyConfig` (a MISMATCH guard records any
+   disagreement; none occurred).
+   Results (`output/p2c_summary.json`, per-move progress
+   `output/p2c_*.jsonl`): class A 936 safe first moves / 12,878 s2
+   candidates / 81,879 exact second-move evaluations / 4,086 special-case
+   verifyConfig calls; class B 936 / 12,878 / 81,872 / 4,092; each w24
+   orbit 972 / 12,072 / 84,408 / 0. Totals: 5,760 safe first moves,
+   74,044 s2 candidates, 501,383 exact second-move evaluations, 8,178
+   special-case verifyConfig calls, **0 hits**.
+   The identical aggregate counts across the four w24 orbits are a
+   verified coincidence, not a duplicated search: pairwise common
+   first-move keys are 211 / 87 / 4 / 211 / 171 / 524 of 972
+   (`output/p2c_summary.json` keySetDistinctness).
+5. **A/B validation of the fast decider** (`scripts/ab.js`,
+   `output/ab_classB_dx1.json`, `output/ab_w24_id0.json`): for every safe
+   first move of the class-B seed (936/936) and the w24 id@0 seed
+   (972/972), the incremental uncovered set returned by
+   `uncoveredMove(P, r1, s1)` equals the from-scratch reference (full
+   curve re-enumeration of C1, independent code path) on the SAME
+   resulting config, and the pinned `verifyConfig(C1)` is consistent with
+   the reference in every case (ok <=> uncovered set empty; reported
+   cell = scan-order-first uncovered cell). Verdict PASS on both seeds.
 
-The COMPLETE 2-move (4-edit) sequentially-safe search on both classes
-(`scripts/phase2c.js`): every safe first move over all 134 empty cells
-(no t-block requirement — covers the case where the SECOND move blocks
-the target), exact uncovered-set computation per intermediate config,
-exact per-target help-set intersection for the second move, verifyConfig
-as the final decider. Resumable via progress JSONL; results will be
-published with the completion record.
+## Combined statement
+
+Within the space of configs reachable from the published m=25 and m=24
+witness placements on 7x26 by at most two sequentially safe stone moves
+(edit distance <= 4, intermediate config safe), there is NO row-deficient
+maximal-safe 48-stone configuration. Together with part 1 this is the
+first quantitative isolation bound on the 7x26 witness: it does not lie
+within symmetric-difference distance 4 of any placement of the known
+7x25 / 7x24 witnesses, along any sequentially-safe move sequence.
+Edit-distance-bounded statement only; see Scope and non-claims.
 
 ## Scope and non-claims
 
@@ -66,6 +107,11 @@ published with the completion record.
   sequentially safe moves (intermediate config safe); "jump" pairs where
   both single moves are individually unsafe but the pair is jointly safe
   are NOT covered and are not claimed.
+- Part 1 published a `scripts/phase2c.js` that decided every second-move
+  candidate directly with `verifyConfig`; part 2 replaces it with the
+  A/B-validated fast-decider version (identical enumeration and filters;
+  hits and special cases still decided by the pinned `verifyConfig`).
+  The part-1 version remains in git history.
 - Standard 11x11 empty board, two-stone roots, third move, S2, closure
   classes: UNKNOWN at all times; verdicts not consumed; conflict counts
   are bookkeeping. WIN/LOSS adjudication is the chain owner's exclusive
@@ -93,8 +139,13 @@ published with the completion record.
   move-evaluation core (prep/uncoveredMove; uncoveredMove validated
   25/25 against verifyConfig on filtered candidates).
 - `scripts/phase2c.js`: complete 2-move sequentially-safe driver
-  (resumable, budget-capped).
+  (resumable, budget-capped; fast-decider version, see non-claims).
+- `scripts/ab.js`: A/B validation driver (fast decider vs from-scratch
+  reference vs pinned verifyConfig, per safe first move).
 - `scripts/sat.js`: pinned repo verifier/primitives (byte-clone of the
   m25 kit; MANIFEST sha256).
-- `output/`: calibrations, repair1 records, placement censuses, seeds.
+- `output/`: calibrations, repair1 records, placement censuses, seeds,
+  the six complete 2-move progress JSONLs (one line per safe first move:
+  key, U1 size, s2cand, nres, nmove, hit), the aggregate
+  `p2c_summary.json`, and the two A/B validation records.
 - `MANIFEST-sha256.txt`: sha256 of every file in this kit.

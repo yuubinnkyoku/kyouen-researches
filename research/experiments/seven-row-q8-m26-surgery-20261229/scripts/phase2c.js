@@ -42,9 +42,8 @@ function phase2cone(stones, t, nm) {
   // targets: uncovered cells of C1 (t included iff unblocked in C1)
   const targets = nm.U1.map((p) => [p[0], p[1]]);
   for (const c of targets) if (tOcc1 && c.join(',') === tKey) throw new Error('t in U1 despite occupied');
-  // 7-stone curves of C1 through t (needed only for the r2 = t-stone case)
-  let tBlockers = null;
-  // help sets
+  // help sets: exact necessary condition — s2 must lie on a (q-2)-stone curve of
+  // C1 through EVERY target (or be the target itself, occupying it)
   let inter = null;
   for (const c of targets) {
     const help = new Map();
@@ -62,11 +61,13 @@ function phase2cone(stones, t, nm) {
     }
     const keys = new Set(help.keys());
     inter = inter === null ? keys : new Set([...inter].filter((k) => keys.has(k)));
-    if (inter.size === 0) return { s2cand: 0, results: [] };
+    if (inter.size === 0) return { s2cand: 0, results: [], nmove: 0 };
   }
   if (inter === null) inter = new Set(); // no targets: config already witness? (handled by caller)
+  // exact move-evaluation core on C1 (built once per near-miss)
+  const P1 = prep(w, m, q, C1, t);
   const results = [];
-  let s2cand = 0;
+  let s2cand = 0, nmove = 0;
   for (const s2k of inter) {
     const [sx, sy] = s2k.split(',').map(Number);
     const s2 = [sx, sy];
@@ -75,43 +76,34 @@ function phase2cone(stones, t, nm) {
     if (sevenc.length === 0) continue; // r2-pos would remain unblocked
     let rOk = new Set(sevenc[0].stones);
     for (const c of sevenc) rOk = new Set([...rOk].filter((i) => c.stones.includes(i)));
-    const sixPass = [];
-    for (const c of cs2.values()) {
-      if (c.stones.length !== q - 2) continue;
-      const uc = [];
-      targets.forEach((c1, ci) => {
-        const on = c.type === 'line' ? S.onLine(c.co, c1[0], c1[1]) : S.onCircle(c.co, c1[0], c1[1]);
-        if (on) uc.push(ci);
-      });
-      if (uc.length) sixPass.push({ curve: c, uc });
-    }
     s2cand++;
     for (const r2 of rOk) {
-      // special case: removing the t-stone while t occupied in C1 -> t empty in C2,
-      // needs a 7-stone curve of C1 through t that also passes s2 (exact condition)
+      // rare special case: removing a stone that occupies the (former) target
+      // cell — uncoveredMove does not track occupied cells; use verifyConfig
       if (tOcc1 && r2 === tStoneIdx) {
-        if (!tBlockers)
-          tBlockers = [...curvesThrough(C1, t).values()].filter((c) => c.stones.length === q - 1);
-        let tFix = false;
-        for (const T of tBlockers)
-          if (T.type === 'line' ? S.onLine(T.co, s2[0], s2[1]) : S.onCircle(T.co, s2[0], s2[1])) { tFix = true; break; }
-        if (!tFix) continue;
+        const ns = C1.slice();
+        ns.splice(r2, 1, s2);
+        const v = S.verifyConfig(w, m, q, ns);
+        results.push({ s2, r2: C1[r2], ok: v.ok, v: v.ok ? v : { why: v.why, cell: v.cell || null }, special: true });
+        if (v.ok) return { s2cand, hit: { s2, r2: C1[r2], v }, stones: ns, results, nmove };
+        continue;
       }
-      const cov = new Set();
-      targets.forEach((c1, ci) => { if (c1[0] === s2[0] && c1[1] === s2[1]) cov.add(ci); });
-      for (const sp of sixPass) {
-        if (sp.curve.stones.includes(r2)) continue;
-        for (const ci of sp.uc) cov.add(ci);
-      }
-      if (cov.size < targets.length) continue;
+      nmove++;
+      const u = uncoveredMove(P1, r2, s2);
+      if (u.uncovered.length !== 0) continue;
       const ns = C1.slice();
       ns.splice(r2, 1, s2);
       const v = S.verifyConfig(w, m, q, ns);
-      results.push({ s2, r2: C1[r2], ok: v.ok, v: v.ok ? v : { why: v.why, cell: v.cell || null } });
-      if (v.ok) return { s2cand, hit: { s2, r2: C1[r2], v }, stones: ns, results };
+      if (!v.ok) {
+        // uncoveredMove said maximal but the pinned verifier disagrees -> bug
+        results.push({ s2, r2: C1[r2], ok: false, MISMATCH: true, v: { why: v.why, cell: v.cell || null } });
+        continue;
+      }
+      results.push({ s2, r2: C1[r2], ok: true, v });
+      return { s2cand, hit: { s2, r2: C1[r2], v }, stones: ns, results, nmove };
     }
   }
-  return { s2cand, results };
+  return { s2cand, results, nmove };
 }
 
 async function main() {
@@ -140,7 +132,7 @@ async function main() {
     }
     const res = phase2cone(stones, t, nm);
     nverify += res.results.length;
-    fs.appendFileSync(progFile, JSON.stringify({ key, U1: nm.U1.length, s2cand: res.s2cand, nres: res.results.length, hit: !!res.hit }) + '\n');
+    fs.appendFileSync(progFile, JSON.stringify({ key, U1: nm.U1.length, s2cand: res.s2cand, nres: res.results.length, nmove: res.nmove || 0, hit: !!res.hit }) + '\n');
     processed++;
     if (res.hit) {
       console.log(JSON.stringify({ HIT: { seed: seedFile, t, move1: [nm.r1, nm.s1], move2: [res.hit.r2, res.hit.s2], verify: res.hit.v, stones: res.stones } }, null, 1));

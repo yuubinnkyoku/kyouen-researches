@@ -1,0 +1,131 @@
+{
+ "kit": "seven-row-q8-m26-surgery-20261229",
+ "part": 2,
+ "date": "2026-12-29",
+ "lane": "fast",
+ "board": {
+  "w": 7,
+  "m": 26,
+  "q": 8
+ },
+ "claim": "COMPLETE 2-move (4-edit) sequentially-safe surgery negative on all 6 non-equivalent witness placements (2 classes of the m=25 witness, 4 orbits of the m=24 witness); combined with part 1 (complete 1-move negative), no row-deficient maximal-safe 48-stone config on 7x26 lies within two sequentially-safe stone moves of any placement of the published m=25 or m=24 witnesses. Edit-distance-bounded statement only.",
+ "progressFields": {
+  "key": "first move r1>s1",
+  "U1": "uncovered-set size of intermediate config C1",
+  "s2cand": "second-move s2 candidates surviving the help-set intersection",
+  "nres": "verifyConfig calls (special-case t-occupied removals, MISMATCH guards, hits)",
+  "nmove": "exact uncoveredMove evaluations of second moves",
+  "hit": "witness found"
+ },
+ "runs": [
+  {
+   "seed": "classA_id@0_target(25,3)",
+   "progressFile": "p2c_s0.jsonl",
+   "safeFirstMoves": 936,
+   "hits": 0,
+   "s2candTotal": 12878,
+   "exactMoveEvals": 81879,
+   "specialVerifyCalls": 4086
+  },
+  {
+   "seed": "classB_id@1_target(0,3)",
+   "progressFile": "p2c_s1.jsonl",
+   "safeFirstMoves": 936,
+   "hits": 0,
+   "s2candTotal": 12878,
+   "exactMoveEvals": 81872,
+   "specialVerifyCalls": 4092,
+   "u1Histogram": {
+    "1": 4,
+    "2": 129,
+    "3": 241,
+    "4": 225,
+    "5": 91,
+    "6": 19,
+    "7": 67,
+    "16": 2,
+    "17": 25,
+    "18": 76,
+    "19": 46,
+    "20": 11
+   }
+  },
+  {
+   "seed": "w24_id@0",
+   "progressFile": "p2c_m24i0.jsonl",
+   "safeFirstMoves": 972,
+   "hits": 0,
+   "s2candTotal": 12072,
+   "exactMoveEvals": 84408,
+   "specialVerifyCalls": 0
+  },
+  {
+   "seed": "w24_id@1",
+   "progressFile": "p2c_m24i1.jsonl",
+   "safeFirstMoves": 972,
+   "hits": 0,
+   "s2candTotal": 12072,
+   "exactMoveEvals": 84408,
+   "specialVerifyCalls": 0
+  },
+  {
+   "seed": "w24_id@2",
+   "progressFile": "p2c_m24i2.jsonl",
+   "safeFirstMoves": 972,
+   "hits": 0,
+   "s2candTotal": 12072,
+   "exactMoveEvals": 84408,
+   "specialVerifyCalls": 0
+  },
+  {
+   "seed": "w24_H@2",
+   "progressFile": "p2c_m24h2.jsonl",
+   "safeFirstMoves": 972,
+   "hits": 0,
+   "s2candTotal": 12072,
+   "exactMoveEvals": 84408,
+   "specialVerifyCalls": 0
+  }
+ ],
+ "totals": {
+  "seeds": 6,
+  "safeFirstMoves": 5760,
+  "s2candTotal": 74044,
+  "exactMoveEvals": 501383,
+  "specialVerifyCalls": 8178,
+  "hits": 0
+ },
+ "keySetDistinctness": {
+  "note": "identical aggregate counts across the four w24 orbits are a coincidence; the underlying first-move key sets differ substantially",
+  "pairwiseCommonKeys": {
+   "i0_i1": 211,
+   "i0_i2": 87,
+   "i0_h2": 4,
+   "i1_i2": 211,
+   "i1_h2": 171,
+   "i2_h2": 524,
+   "s0_s1": 214
+  }
+ },
+ "abValidation": [
+  {
+   "file": "ab_classB_dx1.json",
+   "nSafeMoves": 936,
+   "nAgree": 936,
+   "nVerifyConsistent": 936,
+   "verdict": "PASS"
+  },
+  {
+   "file": "ab_w24_id0.json",
+   "nSafeMoves": 972,
+   "nAgree": 972,
+   "nVerifyConsistent": 972,
+   "verdict": "PASS"
+  }
+ ],
+ "nonClaims": [
+  "no width-absence claim: M_{7,8} in [26,651] unchanged",
+  "jump pairs (both moves individually unsafe, jointly safe) not covered",
+  "11x11 UNKNOWN; verdicts not consumed; WIN/LOSS adjudication is the chain owner exclusive right"
+ ]
+}
