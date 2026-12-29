@@ -1,0 +1,7 @@
+FAM value check: 68 rows, BAD=0, fam rows total (n<=31)=68
+CROW value check: 279 rows (w<=68), BAD=0
+SATB value check: 4 rows [(3, 5), (7, 13), (11, 21), (15, 29)], BAD=0
+STEP0 return check: rows [(4, 21), (8, 25), (12, 29), (16, 33)], BAD=0 (each row is C(0) and differs from the generic (B) value)
+NEG-FAM: 139 candidate rows checked, FAIL=0
+NEG-CROW: 105 non-constant rows below 2n+1 in residue, FAIL=0
+exception-table regeneration (n<=22): 95 rows (law prediction: 68 FAM + 19 CROW + 4 SATB + 4 STEP0 = 95)
