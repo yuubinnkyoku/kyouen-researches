@@ -606,3 +606,13 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 03:52Z ck18 (0314z lane, r16): +837633 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 6,804,971 4/4 result=2, third A/B
+  pair-identical 8,171,371 clean, legal 112=112; cold first
+  measurement) -> 28/62, 28 LOSS(2), WIN 0; fixed audit 28/28 PASS
+  0 FAIL (audit-ck18-0314z.log). 769865 cold launched (r16 maxpar
+  2). 885619 in flight: pp1-pp4 @15M all INDET budget-exact
+  15,000,000 (the predicted INDET-ladder shape) - the 30M battery
+  follows. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
