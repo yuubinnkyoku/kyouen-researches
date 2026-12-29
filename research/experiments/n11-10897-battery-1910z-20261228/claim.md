@@ -228,3 +228,20 @@ battery).
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 (1050z long-term lane, 2026-12-29 ~11:07Z) - RESULTS
+- k18cal TAKEOVER4 bracket PASS 11:05:12Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean. Rows appended to the
+  raw-k18cal files (k18cal-takeover4-1050z.log).
+- Fixed audit 23/23 PASS 0 FAIL (audit-takeover4-1050z.log, direct
+  kit-root invocation of the fixed audit_10897.py).
+- Runner r9 relaunch 11:05Z: parallel_slice_10897.sh, maxpar 2,
+  STOP_AT_WIN, budget 100000s, done-marker skip, setsid detached;
+  383909 + 383890 cold first (the 30th-wave loss keys), then the 38
+  other unmeasured keys in published priority order.
+- 10897 measurement ownership: 1050z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
