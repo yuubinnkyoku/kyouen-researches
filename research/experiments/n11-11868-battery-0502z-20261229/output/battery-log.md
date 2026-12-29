@@ -93,3 +93,9 @@
   published at kit root (956122 precedent; header documents
   the build_verdict gate-side c1-consumption gap of the 10897
   lineage vs the 34070 674e94be fix).
+- 06:37:42Z KEY_DONE 406565: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 7,850,277 4/4 result=2; third A/B
+  pair-identical 9,405,296 clean (ttHits 4,785,316, ttOv
+  5,211,003); legal 114=114. 8/63 done, 7 LOSS(2) + 1
+  INDET-at-30M, WIN 0. 407520 + 408432 in flight. Fixed audit
+  8/8 PASS 0 FAIL.
