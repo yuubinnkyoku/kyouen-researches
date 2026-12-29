@@ -396,3 +396,24 @@ battery).
   this battery triggers yield. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## ck10 (1943z long-term lane, r6, 2026-12-29, 21:07Z)
+
+- +389750 +397764 both LOSS(2) @15M standard clean -> 25/63,
+  25 LOSS(2), WIN 0. Fixed audit 25/25 PASS 0 FAIL
+  (audit-ck10-1943z.log).
+- 389750: gate pp1-pp4 node-exact 3,745,548 4/4 result=2 @15M;
+  third A/B pair-identical 4,297,637 clean; legal 107=107; KEY_DONE
+  21:01:38Z. The cold re-measure reproduces the 39th-wave-lost
+  20:29:55Z KEY_DONE gate count node-exactly: determinism witness
+  for the lost r5 measurement (gate side 4/4 + two-impl third
+  concordance now fully recorded in raws).
+- 397764: gate pp1-pp4 node-exact 3,389,739 4/4 result=2 @15M;
+  third A/B pair-identical 3,909,976 clean; legal 110=110; KEY_DONE
+  21:00:46Z.
+- In flight: 387696 + 374573 (gate). Runner r6 continues (maxpar 2).
+  12124 measurement ownership: 1943z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
