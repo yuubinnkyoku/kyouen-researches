@@ -588,3 +588,21 @@
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+- 03:31Z takeover10 stake (0314z lane): RELEASED-on-death orphan
+  takeover (the 0016z owner died in the ~02:59Z 25th env-reset wave,
+  no publish after the 01:47Z supp60-COMPLETE entry). Bridge
+  functional 136/136 git-blob-sha1-exact (partial bridge: history
+  logs not re-fetched, takeover6/7/8/9 precedent); engine pins
+  re-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34070 aec2d424); k18cal TAKEOVER10
+  bracket PASS 03:29:36Z (gate pp1/pp2 node-exact 2,794,769
+  result=2, third 3,206,199/1,825,665/66,792 clean); fixed audit
+  27/27 PASS 0 FAIL. Runner r16 relaunched 03:29:44Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; 885619 + 837633 cold - 885619
+  is the r15 wave-loss key, resume-safe cold, expected
+  INDET-ladder shape). 27/62, 26 LOSS(2) + 956122 LOSS(2) @60M
+  supp-resolved, WIN 0. If this session dies before the next
+  publish, ownership returns to RELEASED (no 120-min bar). 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
