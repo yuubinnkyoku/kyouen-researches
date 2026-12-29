@@ -1,0 +1,714 @@
+{
+  "materialized": {
+    "random": {
+      "positions": 160,
+      "safe": "10096",
+      "layer": 13252,
+      "band": 24117,
+      "root": 24117,
+      "early": 0,
+      "wins": 108,
+      "losses": 52
+    },
+    "small": {
+      "positions": 60,
+      "safe": "2095",
+      "layer": 4278,
+      "band": 5951,
+      "root": 5943,
+      "early": 8,
+      "wins": 50,
+      "losses": 10
+    },
+    "paths": [
+      {
+        "n": 10,
+        "layer": {
+          "safe": "144",
+          "P": "54",
+          "rootP": false,
+          "alloc": 102,
+          "live": 44
+        },
+        "band": {
+          "safe": "144",
+          "P": "54",
+          "rootP": false,
+          "rounds": 6,
+          "rootRound": 6,
+          "rootAlloc": 202,
+          "alloc": 202,
+          "live": 32
+        }
+      },
+      {
+        "n": 20,
+        "layer": {
+          "safe": "17711",
+          "P": "5704",
+          "rootP": true,
+          "alloc": 1676,
+          "live": 550
+        },
+        "band": {
+          "safe": "17711",
+          "P": "5704",
+          "rootP": true,
+          "rounds": 11,
+          "rootRound": 11,
+          "rootAlloc": 3530,
+          "alloc": 3530,
+          "live": 255
+        }
+      },
+      {
+        "n": 30,
+        "layer": {
+          "safe": "2178309",
+          "P": "625185",
+          "rootP": false,
+          "alloc": 11428,
+          "live": 2805
+        },
+        "band": {
+          "safe": "2178309",
+          "P": "625185",
+          "rootP": false,
+          "rounds": 16,
+          "rootRound": 16,
+          "rootAlloc": 21091,
+          "alloc": 21091,
+          "live": 782
+        }
+      },
+      {
+        "n": 40,
+        "layer": {
+          "safe": "267914296",
+          "P": "72027129",
+          "rootP": false,
+          "alloc": 42391,
+          "live": 8528
+        },
+        "band": {
+          "safe": "267914296",
+          "P": "72027129",
+          "rootP": false,
+          "rounds": 20,
+          "rootRound": 20,
+          "rootAlloc": 72225,
+          "alloc": 72225,
+          "live": 1722
+        }
+      },
+      {
+        "n": 60,
+        "layer": {
+          "cap": "node cap"
+        },
+        "band": {
+          "cap": "node cap"
+        }
+      }
+    ],
+    "anchor": [
+      {
+        "n": 9,
+        "layer": {
+          "safe": "337",
+          "P": "128",
+          "rootP": false,
+          "alloc": 86,
+          "live": 50
+        },
+        "band": {
+          "safe": "337",
+          "P": "128",
+          "rootP": false,
+          "rounds": 8,
+          "rootRound": 6,
+          "rootAlloc": 224,
+          "alloc": 247,
+          "live": 36
+        }
+      },
+      {
+        "n": 17,
+        "layer": {
+          "safe": "72097",
+          "P": "32768",
+          "rootP": false,
+          "alloc": 310,
+          "live": 236
+        },
+        "band": {
+          "safe": "72097",
+          "P": "32768",
+          "rootP": false,
+          "rounds": 16,
+          "rootRound": 10,
+          "rootAlloc": 893,
+          "alloc": 1162,
+          "live": 92
+        }
+      },
+      {
+        "n": 33,
+        "layer": {
+          "safe": "4338014017",
+          "P": "2147483648",
+          "rootP": false,
+          "alloc": 1190,
+          "live": 1040
+        },
+        "band": {
+          "safe": "4338014017",
+          "P": "2147483648",
+          "rootP": false,
+          "rounds": 32,
+          "rootRound": 18,
+          "rootAlloc": 3361,
+          "alloc": 4938,
+          "live": 204
+        }
+      },
+      {
+        "n": 65,
+        "layer": {
+          "safe": "18448597093898403457",
+          "P": "9223372036854775808",
+          "rootP": false,
+          "alloc": 4678,
+          "live": 4376
+        },
+        "band": {
+          "safe": "18448597093898403457",
+          "P": "9223372036854775808",
+          "rootP": false,
+          "rounds": 64,
+          "rootRound": 34,
+          "rootAlloc": 12809,
+          "alloc": 20266,
+          "live": 428
+        }
+      }
+    ]
+  },
+  "fused": {
+    "random": {
+      "positions": 160,
+      "safe": "10096",
+      "layer": 13092,
+      "band": 22713,
+      "root": 22713,
+      "early": 0,
+      "wins": 108,
+      "losses": 52
+    },
+    "small": {
+      "positions": 60,
+      "safe": "2095",
+      "layer": 4244,
+      "band": 5474,
+      "root": 5456,
+      "early": 8,
+      "wins": 50,
+      "losses": 10
+    },
+    "paths": [
+      {
+        "n": 10,
+        "layer": {
+          "safe": "144",
+          "P": "54",
+          "rootP": false,
+          "alloc": 92,
+          "live": 44
+        },
+        "band": {
+          "safe": "144",
+          "P": "54",
+          "rootP": false,
+          "rounds": 6,
+          "rootRound": 6,
+          "rootAlloc": 168,
+          "alloc": 168,
+          "live": 32
+        }
+      },
+      {
+        "n": 20,
+        "layer": {
+          "safe": "17711",
+          "P": "5704",
+          "rootP": true,
+          "alloc": 1708,
+          "live": 550
+        },
+        "band": {
+          "safe": "17711",
+          "P": "5704",
+          "rootP": true,
+          "rounds": 11,
+          "rootRound": 11,
+          "rootAlloc": 3364,
+          "alloc": 3364,
+          "live": 255
+        }
+      },
+      {
+        "n": 30,
+        "layer": {
+          "safe": "2178309",
+          "P": "625185",
+          "rootP": false,
+          "alloc": 15489,
+          "live": 2805
+        },
+        "band": {
+          "safe": "2178309",
+          "P": "625185",
+          "rootP": false,
+          "rounds": 16,
+          "rootRound": 16,
+          "rootAlloc": 28742,
+          "alloc": 28742,
+          "live": 782
+        }
+      },
+      {
+        "n": 40,
+        "layer": {
+          "safe": "267914296",
+          "P": "72027129",
+          "rootP": false,
+          "alloc": 73747,
+          "live": 8528
+        },
+        "band": {
+          "cap": "node cap"
+        }
+      },
+      {
+        "n": 60,
+        "layer": {
+          "cap": "node cap"
+        },
+        "band": {
+          "cap": "node cap"
+        }
+      }
+    ],
+    "anchor": [
+      {
+        "n": 9,
+        "layer": {
+          "safe": "337",
+          "P": "128",
+          "rootP": false,
+          "alloc": 86,
+          "live": 50
+        },
+        "band": {
+          "safe": "337",
+          "P": "128",
+          "rootP": false,
+          "rounds": 8,
+          "rootRound": 6,
+          "rootAlloc": 199,
+          "alloc": 208,
+          "live": 36
+        }
+      },
+      {
+        "n": 17,
+        "layer": {
+          "safe": "72097",
+          "P": "32768",
+          "rootP": false,
+          "alloc": 318,
+          "live": 236
+        },
+        "band": {
+          "safe": "72097",
+          "P": "32768",
+          "rootP": false,
+          "rounds": 16,
+          "rootRound": 10,
+          "rootAlloc": 813,
+          "alloc": 1006,
+          "live": 92
+        }
+      },
+      {
+        "n": 33,
+        "layer": {
+          "safe": "4338014017",
+          "P": "2147483648",
+          "rootP": false,
+          "alloc": 1238,
+          "live": 1040
+        },
+        "band": {
+          "safe": "4338014017",
+          "P": "2147483648",
+          "rootP": false,
+          "rounds": 32,
+          "rootRound": 18,
+          "rootAlloc": 3145,
+          "alloc": 4426,
+          "live": 204
+        }
+      },
+      {
+        "n": 65,
+        "layer": {
+          "safe": "18448597093898403457",
+          "P": "9223372036854775808",
+          "rootP": false,
+          "alloc": 4902,
+          "live": 4376
+        },
+        "band": {
+          "safe": "18448597093898403457",
+          "P": "9223372036854775808",
+          "rootP": false,
+          "rounds": 64,
+          "rootRound": 34,
+          "rootAlloc": 12225,
+          "alloc": 18562,
+          "live": 428
+        }
+      }
+    ]
+  },
+  "late": [
+    {
+      "root": [
+        60,
+        27
+      ],
+      "summary": {
+        "positions": 3,
+        "safe": "761",
+        "layer": 1030,
+        "band": 1934,
+        "root": 1927,
+        "early": 1,
+        "wins": 3,
+        "losses": 0
+      },
+      "ext": [
+        {
+          "S": [
+            91,
+            116,
+            14,
+            45,
+            26,
+            40,
+            107,
+            16,
+            78,
+            76
+          ],
+          "n": 10,
+          "layer": {
+            "safe": "92",
+            "P": "46",
+            "rootP": false,
+            "alloc": 100,
+            "live": 44
+          },
+          "band": {
+            "safe": "92",
+            "P": "46",
+            "rootP": false,
+            "rounds": 5,
+            "rootRound": 4,
+            "rootAlloc": 180,
+            "alloc": 187,
+            "live": 32
+          }
+        },
+        {
+          "S": [
+            10,
+            119,
+            90,
+            105,
+            113,
+            120,
+            89,
+            22,
+            53,
+            79
+          ],
+          "n": 12,
+          "layer": {
+            "safe": "80",
+            "P": "35",
+            "rootP": false,
+            "alloc": 140,
+            "live": 42
+          },
+          "band": {
+            "safe": "80",
+            "P": "35",
+            "rootP": false,
+            "rounds": 4,
+            "rootRound": 4,
+            "rootAlloc": 207,
+            "alloc": 207,
+            "live": 34
+          }
+        },
+        {
+          "S": [
+            83,
+            47,
+            48,
+            85,
+            101,
+            65,
+            113,
+            119,
+            90
+          ],
+          "n": 16,
+          "layer": {
+            "safe": "589",
+            "P": "228",
+            "rootP": false,
+            "alloc": 790,
+            "live": 212
+          },
+          "band": {
+            "safe": "589",
+            "P": "228",
+            "rootP": false,
+            "rounds": 6,
+            "rootRound": 6,
+            "rootAlloc": 1540,
+            "alloc": 1540,
+            "live": 157
+          }
+        }
+      ]
+    },
+    {
+      "root": [
+        0,
+        12,
+        20,
+        60,
+        93
+      ],
+      "summary": {
+        "positions": 3,
+        "safe": "475",
+        "layer": 669,
+        "band": 1161,
+        "root": 1161,
+        "early": 0,
+        "wins": 2,
+        "losses": 1
+      },
+      "ext": [
+        {
+          "S": [
+            21,
+            109,
+            117,
+            75,
+            45,
+            31,
+            118
+          ],
+          "n": 8,
+          "layer": {
+            "safe": "44",
+            "P": "21",
+            "rootP": true,
+            "alloc": 70,
+            "live": 25
+          },
+          "band": {
+            "safe": "44",
+            "P": "21",
+            "rootP": true,
+            "rounds": 5,
+            "rootRound": 5,
+            "rootAlloc": 109,
+            "alloc": 109,
+            "live": 19
+          }
+        },
+        {
+          "S": [
+            89,
+            87,
+            109,
+            61,
+            2,
+            3,
+            14,
+            113
+          ],
+          "n": 13,
+          "layer": {
+            "safe": "91",
+            "P": "36",
+            "rootP": false,
+            "alloc": 169,
+            "live": 45
+          },
+          "band": {
+            "safe": "91",
+            "P": "36",
+            "rootP": false,
+            "rounds": 4,
+            "rootRound": 4,
+            "rootAlloc": 217,
+            "alloc": 217,
+            "live": 37
+          }
+        },
+        {
+          "S": [
+            90,
+            14,
+            103,
+            113,
+            115,
+            22
+          ],
+          "n": 15,
+          "layer": {
+            "safe": "340",
+            "P": "132",
+            "rootP": false,
+            "alloc": 430,
+            "live": 136
+          },
+          "band": {
+            "safe": "340",
+            "P": "132",
+            "rootP": false,
+            "rounds": 6,
+            "rootRound": 6,
+            "rootAlloc": 835,
+            "alloc": 835,
+            "live": 97
+          }
+        }
+      ]
+    },
+    {
+      "root": [
+        10,
+        12,
+        20,
+        26,
+        60,
+        93
+      ],
+      "summary": {
+        "positions": 3,
+        "safe": "283",
+        "layer": 583,
+        "band": 849,
+        "root": 849,
+        "early": 0,
+        "wins": 3,
+        "losses": 0
+      },
+      "ext": [
+        {
+          "S": [
+            63,
+            102,
+            64,
+            115,
+            24,
+            95
+          ],
+          "n": 14,
+          "layer": {
+            "safe": "153",
+            "P": "58",
+            "rootP": false,
+            "alloc": 328,
+            "live": 76
+          },
+          "band": {
+            "safe": "153",
+            "P": "58",
+            "rootP": false,
+            "rounds": 4,
+            "rootRound": 4,
+            "rootAlloc": 495,
+            "alloc": 495,
+            "live": 62
+          }
+        },
+        {
+          "S": [
+            67,
+            104,
+            120,
+            3,
+            57,
+            19
+          ],
+          "n": 10,
+          "layer": {
+            "safe": "53",
+            "P": "21",
+            "rootP": false,
+            "alloc": 91,
+            "live": 27
+          },
+          "band": {
+            "safe": "53",
+            "P": "21",
+            "rootP": false,
+            "rounds": 4,
+            "rootRound": 4,
+            "rootAlloc": 127,
+            "alloc": 127,
+            "live": 21
+          }
+        },
+        {
+          "S": [
+            24,
+            63,
+            88,
+            86,
+            71,
+            99
+          ],
+          "n": 12,
+          "layer": {
+            "safe": "77",
+            "P": "29",
+            "rootP": false,
+            "alloc": 164,
+            "live": 40
+          },
+          "band": {
+            "safe": "77",
+            "P": "29",
+            "rootP": false,
+            "rounds": 4,
+            "rootRound": 4,
+            "rootAlloc": 227,
+            "alloc": 227,
+            "live": 33
+          }
+        }
+      ]
+    }
+  ]
+}
