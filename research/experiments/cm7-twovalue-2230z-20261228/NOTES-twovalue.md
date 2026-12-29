@@ -254,3 +254,37 @@ j∈[0,min(s,9)]、z∈[0,s+40]、R≥1、両帯。計 174,148 点で
 symbolic all-s per-case 証明 (分岐は s の mod 4・パリティ・s 相対
 領域のみで、16 s 値で全分岐組合せを被覆済み)、(b) even-s T_{s+1}
 左部行の法則化 (K3721 自身を独立に証明する相手側)。
+
+## 14. even-s 左部偶数行の完全 map (K3728)
+
+K3727 の次課題 (b) (even-s T 左部行の法則化) の前半として、
+even-s T_s の偶数行 m∈[2,s] を完全法則化した (K3728、
+kind: empirical-law, status: holdout-verified)。
+
+**法則**: q=⌊m/4⌋、j₀=s/2+1+2q として、
+- (E) j < j₀ または (s≡0(4) かつ j≥s):
+  ECHO(s−1−2⌊j/2⌋, j%2) (m 非依存 EVENROW)
+- (W2) s≡2(4)、j≥j₀: FIT_{j%2}(h)、h=s/2−2q
+  (j 偶: z<h:1, z=h:2, z>h:0 / j 奇: 0/2/1)。回復なし。
+- (W0) s≡0(4)、j₀≤j<s: 定数行 PURE(j%2)。j≥s で (E) に回復。
+
+top 行 m=s も統一式に入る (j₀(s)=s [s≡2(4)] / s+1 [s≡0(4)]、
+s≡2(4) の FIT 頭は常に 1)。**系**: ペアリング
+T_s(4q)=T_s(4q+2) (法則値の m 依存は q のみ)。
+
+**導出**: probe_even_left2 (偶数行 m 非依存に見える) →
+verify_evenrows_evens (naive 全-j EVENROW は偽、228/45,570
+不一致) → map_evenrow_fails (失敗地図: onset・ペア同一性・
+j=s 回復・top 二分) → verify_pairing (33,745 + 54,533 BAD=0) →
+classify_window (窓の中身: FIT / PURE) → verify_evenmap
+(統一検証)。
+
+**検証**: 107,558 セル (s=4..18 core + 20,22,24 純ホールドアウト、
+j≤s+4、z≤s+46、R≥1) BAD=0。z≤300 拡張スポットチェック
+(PURE 窓・FIT 窓・top 行) も全一致。
+
+**エピステミック状態**: 経験法則 (有限検証、pinned engine
+447f639d)。偶数行の子は奇数行を含むため、証明には even-s 奇数行
+の法則化が前提 (s 奇の K3727 map と同じ相互循環)。残る課題:
+even-s 奇数行 (K3717 t 奇 oracle への collapse + 異常行 atlas、
+probe_even_left2.txt 参照)。

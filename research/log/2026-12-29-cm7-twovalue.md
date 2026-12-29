@@ -116,3 +116,28 @@ K3721 と吸収補題の相互循環を単一の R 帰納で閉じた (verify_jo
   但し全称の根拠は s 一様分岐 + 全グリッド点機械検証であることを
   本文で明示) として出版。K3721 に corrigendum、K3722/K3726 に
   解消追記。
+
+## even-s 左部偶数行の完全 map (同セッション続き6、K3728)
+
+K3727 出版後、次課題 (b) の前半として even-s T_s 左部の偶数行を
+完全法則化した。
+
+- naive EVENROW (全 j で m 非依存 ECHO(s−1−2⌊j/2⌋, j%2)) は偽:
+  45,570 セル中 228 不一致 (大 j に集中、m=2 は 225 dev)。
+  map_evenrow_fails.py の失敗地図から onset j₀(m)=s/2+1+2⌊m/4⌋、
+  ペア {4q,4q+2} の失敗列完全一致、s≡0(4) で j≥s の回復、
+  top 行の mod 4 二分を抽出。
+- ペアリング T_s(4q,j,z)=T_s(4q+2,j,z): 33,745 セル BAD=0
+  (s=6..18 core + 20,22 holdout)。帯+回復+top (s≡0(4)) は
+  54,533 セル BAD=0。
+- classify_window.py で異常窓の中身を特定: s≡2(4) は
+  FIT_{j%2}(s/2−2q) (回復なし)、s≡0(4) は PURE(j%2) で
+  j≥s に EVENROW 回復。
+- 統一法則 verify_evenmap.py: **107,558 セル BAD=0**
+  (s=4..18 core + 20,22,24 純ホールドアウト、j≤s+4、z≤s+46、
+  R≥1)。z≤300 拡張スポットチェック (PURE 窓・FIT 窓・top 行) も
+  全一致。
+- K3728 (kind: empirical-law, status: holdout-verified) として
+  出版。K3727 に relation 追記。残るは even-s 奇数行
+  (K3717 t 奇 oracle collapse + 異常行 atlas) の法則化で、
+  これができれば even-s 側も合同 R 帰納で閉じる。

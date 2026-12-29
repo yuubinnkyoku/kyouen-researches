@@ -1,0 +1,19 @@
+s= 6 [core] m>=4 even rows: 949 cells BAD=12 | m=2: 468 cells dev=19
+s= 8 [core] m>=4 even rows: 1636 cells BAD=4 | m=2: 534 cells dev=7
+s=10 [core] m>=4 even rows: 2478 cells BAD=26 | m=2: 602 cells dev=27
+s=12 [core] m>=4 even rows: 3485 cells BAD=18 | m=2: 672 cells dev=15
+s=14 [core] m>=4 even rows: 4667 cells BAD=40 | m=2: 744 cells dev=35
+s=16 [core] m>=4 even rows: 6034 cells BAD=32 | m=2: 818 cells dev=23
+s=18 [core] m>=4 even rows: 7596 cells BAD=54 | m=2: 894 cells dev=43
+s=20 [HOLD] m>=4 even rows: 8760 cells BAD=22 | m=2: 905 cells dev=25
+s=22 [HOLD] m>=4 even rows: 9965 cells BAD=20 | m=2: 914 cells dev=31
+TOTAL m>=4: 45570 cells BAD=228 | m=2: 6551 cells dev=225
+  FAIL (6, 4, 6, 0, 0, 1)
+  FAIL (6, 4, 6, 1, 0, 2)
+  FAIL (6, 4, 7, 0, 1, 0)
+  FAIL (6, 4, 7, 1, 1, 2)
+  FAIL (6, 4, 8, 0, 0, 1)
+  FAIL (6, 4, 8, 1, 0, 2)
+  FAIL (6, 6, 6, 0, 0, 1)
+  FAIL (6, 6, 6, 1, 0, 2)
+m=2 deviation (s, j) firsts: [(6, 4), (6, 4), (6, 4), (6, 4), (6, 5), (6, 5), (6, 5), (6, 6), (6, 6), (6, 6)]

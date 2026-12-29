@@ -21,6 +21,9 @@ relations:
 - type: depends_on
   target: K3716
   note: "j=0 の奇数行は K3716 基底行と恒等 (ECHO(s,0)、上で 1 = formula_Q(k=1) と同一関数)"
+- type: related
+  target: K3728
+  note: "次課題 (b) の偶数行半分を法則化 (even-s T_s 左部偶数行の完全 map、経験法則・ホールドアウト検証済み)。even-s 奇数行の atlas が残る"
 artifacts:
 - path: research/experiments/cm7-twovalue-2230z-20261228/verify_joint.py
   role: verifier
