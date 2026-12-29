@@ -798,3 +798,15 @@
   @15M INDET runlimit:cap -> A30/B30 @30M escalation in flight
   (third-escalation pattern). 894356 cold launched 18:48:35Z
   (runner-r22-recovery.log).
+
+
+### ck58 (1707z long-term lane, 2026-12-29, 18:58Z)
+
+- +920694 LOSS(2) third-escalation clean (gate 14,449,563 4/4
+  node-exact @15M with pp1-pp2 redone identical to the published
+  partial; third A/B @15M INDET pair-identical; A30/B30 @30M
+  pair-identical 17,092,572 clean, third_cap=30000000; legal
+  115=115; 4th of the 962184/383894/383905 family) -> 50/62,
+  50 LOSS(2), WIN 0. Audit 50/50 PASS 0 FAIL
+  (audit-ck58-1707z.log); REMAINING 12 keys. In flight: 894356
+  (pp3 done 18:54:19Z) + 865586 (cold 18:51:03Z).

@@ -806,3 +806,21 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## ck58 (1707z long-term lane, 2026-12-29, 18:58Z)
+
+- +920694 LOSS(2) third-escalation clean: gate 14,449,563 4/4
+  node-exact result=2 @15M (pp1-pp2 redone identical to the
+  published partial - cross-restart determinism witness), third
+  A/B @15M INDET runlimit:cap pair-identical, A30/B30 @30M
+  pair-identical 17,092,572 clean -> third_cap=30000000; legal
+  115=115. Fourth member of the third-escalation family
+  (962184/383894/383905/920694). -> 50/62, 50 LOSS(2), WIN 0.
+  Fixed audit 50/50 PASS 0 FAIL (audit-ck58-1707z.log);
+  REMAINING 12 keys: 894356 865586 809370 730917 623813 501987
+  131198 440178 354781 36389 257222 150622. In flight on r22:
+  894356 (gate pp3 done 18:54:19Z) + 865586 (cold launched
+  18:51:03Z). 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
