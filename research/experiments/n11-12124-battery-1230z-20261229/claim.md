@@ -172,3 +172,21 @@ battery).
   battery triggers yield; RELEASED-on-death if no next publish. 11x11
   empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## ck5 (1608z long-term lane, r3, 2026-12-29, 16:36Z)
+
+- +396033 LOSS(2) @15M standard clean (gate pp1-pp4 node-exact 5,730,420
+  4/4; third A/B pair-identical 6,713,493 ttHits 3,594,807 ttOv
+  2,524,424 clean; legal 112=112; cold re-measure of the 35th-wave
+  session-loss key, done 16:27:53Z) and +385350 LOSS(2) @15M standard
+  clean (gate pp1-pp4 node-exact 8,510,765 4/4; third A/B
+  pair-identical 10,191,805 ttHits 5,181,156 ttOv 5,997,501 clean;
+  legal 115=115; cold re-measure of the 35th-wave session-loss key,
+  done 16:31:20Z) -> 15/63, 15 LOSS(2), WIN 0.
+- Fixed audit 15/15 PASS 0 FAIL (audit-ck5-1608z.log); merge_raw 65g/31t;
+  build_verdict 15 rows 0 mismatch. Runner r3 continues (371482 + 353642
+  in flight, maxpar 2).
+- 12124 measurement ownership: 1608z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
