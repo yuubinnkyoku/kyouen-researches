@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""caps-wstar-ladder-20261229: K8060 verification battery (fast lane).
+"""caps-wstar-ladder-20261229: K8062 verification battery (fast lane).
 
 THEOREM W* (universal, w=3): for each j in 1..10, the d=2 ladder rung
 (j+2,1) = profile (q-3-j, q-2, q-1) satisfies
