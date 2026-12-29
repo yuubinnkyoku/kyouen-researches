@@ -164,3 +164,22 @@
   409239 cold re-measure (both 30M-battery keys; their
   unpublished b1/b2 observations from r3 are re-derived from
   scratch - deterministic engine, resume-safe cold).
+- 14:41:31Z k18cal TAKEOVER6 bracket PASS (1420z lane,
+  takeover6 stake fd92dbcc): gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (wall_s 14/14); third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (wall_s 10.16). Bridge functional 109/109 published kit
+  files git-blob-SHA-1-exact (engine pins verified:
+  jsreplay 845856175d / third_impl 08ea958ff59c / keys
+  37b97ab188). Fixed audit 14/14 PASS 0 FAIL (13 LOSS(2) + 1
+  INDET-at-30M 409792, WIN 0). Orphan basis: 1110z owner
+  silent since the 12:37:19Z recovery resume, 120-min bar
+  expired 14:37Z, no recovery note after the 33rd/34th
+  waves. Runner r5 relaunched 14:42:02Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid): 292044 + 409239 cold
+  first (both 30M-battery keys, r4's unpublished b1/b2
+  observations re-derived from scratch - deterministic
+  engine, resume-safe cold). supp60-409792-resume.sh
+  launched in parallel 14:42:02Z (c1-c4 @60M gate + A60/B60
+  @60M third, skip-grep idempotent, 956122 precedent).
+  11x11 UNKNOWN; verdicts NOT consumed.
