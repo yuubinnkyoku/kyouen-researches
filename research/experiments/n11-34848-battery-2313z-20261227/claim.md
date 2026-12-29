@@ -669,3 +669,30 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## Takeover14 STAKE (1707z long-term lane, 2026-12-29, 17:26Z)
+
+- Basis: RELEASED-on-death clause from the 1516z takeover13 record
+  (last publish on this battery f76ddbb9 at 16:14:02Z; no next
+  publish since). The 37th env-reset wave (~17:03-17:10Z, evidenced
+  by the 12124 recovery note f680d6a3 17:05:42Z and the 34070
+  recovery note 21ac6599 17:10:41Z) wiped the fleet's sandboxes;
+  the two surviving lanes (1608z, 1550z) published recovery notes
+  within 2-8 min, while the 1516z lane has been silent for 70+ min
+  since its last publish and 20+ min past the wave with no recovery
+  note. Pre-push re-check: no foreign commit on this kit path since
+  16:14:02Z (list_commits verified 17:25Z).
+- Plan: functional bridge (per-key raw + scripts + input + root
+  docs + battery-log + raw-k18cal pair; history logs not re-fetched,
+  partial bridge per takeover6-13 precedent) -> git-blob-SHA-1
+  verification -> engine sha256 pins -> k18cal TAKEOVER14 bracket ->
+  fixed audit on the bridged state -> runner relaunch (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) headed by the
+  920694 + 238939 wave-loss keys, publish-as-you-go; in-flight
+  partials published per phase (1550z precedent).
+- 34848 measurement ownership moves to the 1707z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
