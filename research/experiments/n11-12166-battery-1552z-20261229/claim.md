@@ -96,3 +96,29 @@ publish-as-you-go. 12166 measurement ownership moves to the 1915z
 lane; a foreign publish on this battery triggers yield. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+Takeover1 evidence (1915z long-term lane, 2026-12-29, 19:42Z):
+stake aa8fab5e (fetch-back verified). Bridge 19/19 functional files
+git-blob-SHA-1-exact (root docs 4 incl. claim.md and the battery
+log + input 2 + scripts 8 + output/raw 5 [audit-start /
+k18cal-start history + raw-k18cal pair + runner-r1 history]; 0
+per-key raws exist; the local raw-k18cal pair = published rows + the
+new TAKEOVER1 rows, merge-append, no history loss). Engine pins
+sha256-verified before the bracket: jsreplay 845856175d /
+third_impl 08ea958ff59c / k18.csv ece228430fce (rewritten by the
+bracket). k18cal TAKEOVER1 bracket PASS 19:39:41Z (gate pp1/pp2
+node-exact 2,794,769 result=2 both passes, walls 42s/52s co-hosted
+with the 6526 runner r13 - walls inflated, node counts unaffected;
+third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean;
+k18cal-takeover1-1915z.log). Fixed audit 0/0 PASS 0 FAIL on the
+bridged state (audit-takeover1-1915z.log; clean cold-start). Runner
+r2 launched 19:40:12Z (parallel_slice_12166.sh, maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached; 349728 + 168121 cold
+first - the dual keys priority 122/185, the owner-death in-flight
+keys; single runner instance verified via /proc pid 13417; this
+host also runs the 6526 runner r13 maxpar 2 - 4 node processes on
+2 cores, within the ~4-parallel lane guideline). Publish-as-you-go.
+12166 measurement ownership: 1915z lane; a foreign publish on this
+battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
