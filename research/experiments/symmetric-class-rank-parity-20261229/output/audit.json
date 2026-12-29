@@ -1,0 +1,95 @@
+{
+  "abstract": {
+    "profiles": 580,
+    "exact_context_value_comparisons": 37120,
+    "scopes": {
+      "exhaustive-n0-r2": 1,
+      "exhaustive-n0-r3": 2,
+      "exhaustive-n0-r4": 4,
+      "exhaustive-n1-r1": 1,
+      "exhaustive-n1-r2": 6,
+      "exhaustive-n1-r3": 24,
+      "exhaustive-n1-r4": 96,
+      "exhaustive-n2-r1": 14,
+      "exhaustive-n2-r2": 240,
+      "sample-n3-r2": 64,
+      "sample-n3-r3": 64,
+      "sample-n3-r4": 64
+    },
+    "sharp": [
+      {
+        "r": 2,
+        "large": 3,
+        "small": 2
+      },
+      {
+        "r": 3,
+        "large": 2,
+        "small": 3
+      },
+      {
+        "r": 4,
+        "large": 3,
+        "small": 2
+      },
+      {
+        "r": 5,
+        "large": 2,
+        "small": 3
+      },
+      {
+        "r": 6,
+        "large": 3,
+        "small": 2
+      },
+      {
+        "r": 7,
+        "large": 2,
+        "small": 3
+      }
+    ],
+    "contexts": 16,
+    "seed": 20261229,
+    "status": "PASS"
+  },
+  "geometry": {
+    "geometryPoints": [
+      [
+        5,
+        0
+      ],
+      [
+        -5,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        -4
+      ],
+      [
+        -3,
+        4
+      ],
+      [
+        -3,
+        -4
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        17,
+        23
+      ]
+    ],
+    "quadruples": 70,
+    "forbidden": 15,
+    "contextValuesCompared": 32,
+    "status": "PASS"
+  }
+}

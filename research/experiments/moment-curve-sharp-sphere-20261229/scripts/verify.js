@@ -1,0 +1,9 @@
+function* comb(A,k,start=0,p=[]){if(!k){yield p;return}for(let i=start;i<=A.length-k;i++)yield*comb(A,k-1,i+1,[...p,A[i]])}
+function det(A){A=A.map(r=>r.slice());let n=A.length,sign=1n,prev=1n;for(let k=0;k<n-1;k++){let p=k;while(p<n&&!A[p][k])p++;if(p===n)return 0n;if(p!==k){[A[p],A[k]]=[A[k],A[p]];sign=-sign}let v=A[k][k];for(let i=k+1;i<n;i++)for(let j=k+1;j<n;j++){let z=A[i][j]*v-A[i][k]*A[k][j];if(z%prev)throw Error('nonexact');A[i][j]=z/prev}for(let i=k+1;i<n;i++)A[i][k]=0n;prev=v}return sign*A[n-1][n-1]}
+function hp(T,m){let h=Array(m+1).fill(0n);h[0]=1n;for(let t of T)for(let j=1;j<=m;j++)h[j]+=t*h[j-1];return h}
+function H(T,a,d){let h=hp(T,d-1),s=0n;for(let i=1;i<=d;i++)if(2*i>=d+1)s+=a[i-1]*a[i-1]*h[2*i-d-1];return s}
+function D(T,a,d){return det(T.map(t=>{let x=a.map((v,i)=>v*t**BigInt(i+1));return [1n,...x,x.reduce((s,v)=>s+v*v,0n)]}))}
+const A=Array.from({length:13},(_,i)=>BigInt(i-6));let out=[];
+for(let d=2;d<=8;d++)for(let typ=0;typ<2;typ++){let a=Array.from({length:d},(_,i)=>BigInt(typ?i+1:1));let checked=0,zero=0,inc=0,seen=new Set();for(let T of comb(A,d+2)){let v=H(T,a,d),w=D(T,a,d);if((v===0n)!==(w===0n))throw Error('mismatch');if(d%2&&v<=0n)throw Error('positivity');if(v===0n){zero++;for(let i=0;i<T.length;i++){let key=T.filter((_,j)=>j!==i).join(',');if(seen.has(key))throw Error('completion');seen.add(key)}}if(!(d%2))for(let i=0;i<T.length;i++){let U=T.slice();U[i]++;if(H(U,a,d)<=v)throw Error('monotonic');inc++}checked++}out.push({d,typ,checked,zero,monotonicChecks:inc})}
+const irrational=[-8n,-7n].map(x=>String(H([0n,1n,2n,3n,4n,x],Array(4).fill(1n),4)));
+console.log(JSON.stringify({status:"PASS",total:out.reduce((s,r)=>s+r.checked,0),zeros:out.reduce((s,r)=>s+r.zero,0),monotonic:out.reduce((s,r)=>s+r.monotonicChecks,0),irrational,cases:out},null,2))
