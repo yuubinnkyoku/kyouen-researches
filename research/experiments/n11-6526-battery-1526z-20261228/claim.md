@@ -126,3 +126,29 @@ fixed audit 15/15 -> runner r4 (maxpar 2, STOP_AT_WIN, budget,
 setsid) on 192714 + 197287 cold. 11x11 empty board UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Takeover10 stake (0158z long-term lane, 2026-12-29, 02:15Z): orphan
+takeover - last publish ck17 8d87fe6c 23:18:28Z by the 2136z lane,
+~2h57m silent vs the 120-min bar at the 02:12Z pre-stake re-check
+(no 6526 commit since ck17; list_commits re-verified immediately
+before this push). Published state: 19/63 done, 19 LOSS(2), WIN 0
+(fixed audit 19/19 PASS 0 FAIL on the bridged state, kit-root copy
+invocation). Lost in-flight (unpublished, resume-safe cold):
+192714 (15M gate 4/4 INDET as expected per the inherited record,
+30M battery b1/b2 result=2 observed 23:17Z per the r5 log tail, no
+raws published) + 181287 (launched 23:17:24Z, no done marker).
+Bridge: 110 files git-blob-sha1-exact vs the main listing (docs 3
++ input 2 + scripts 8 + done markers 19 + per-key raws 19x4 +
+raw-k18cal pair; history audit/runner logs not re-fetched, partial
+bridge disclosed per the 34849 takeover6 precedent); engine pins
+sha256-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+k18.csv ece228430fce). k18cal TAKEOVER10 bracket PASS 02:12:53Z
+(gate pp1/pp2 node-exact 2,794,769 result=2; third 3,206,199 /
+ttHits 1,825,665 / ttOverwrites 66,792 clean; raw evidence rows
+appended to raw-k18cal-gate.txt / raw-k18cal-third.txt). Plan:
+runner r6 (maxpar 2, STOP_AT_WIN, budget 100000s, setsid) on
+192714 + 181287 cold. 6526 measurement ownership moves to the
+0158z lane; a foreign publish on this battery triggers yield.
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
