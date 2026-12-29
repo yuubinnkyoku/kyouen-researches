@@ -405,3 +405,13 @@
   ownership returns to RELEASED (no 120-min bar). 11x11 UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+- 04:55Z ck43 (0314z lane, r14): +779658 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 11,368,833 4/4 result=2, third A/B
+  pair-identical 13,641,374 clean, legal 113=113; cold re-measure of
+  the r13 wave-loss key) -> 30/62, 30 LOSS(2), WIN 0; fixed audit
+  30/30 PASS 0 FAIL (audit-ck43-0314z.log). 338123 cold launched (r14
+  maxpar 2). 962184 in flight: gate pp1-pp4 node-exact 14,237,668 4/4
+  result=2 (second fresh-cold reproduction of the ck41 record),
+  third A/B @15M + A30/B30 @30M escalation running. 11x11 UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
