@@ -434,3 +434,21 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 07:18Z takeover10 (0658z lane): orphan takeover under the
+  RELEASED-on-death clause - the 0314z owner died in the ~05:57Z 27th
+  env-reset wave with no publish after ck45 5b01eea5 05:14:52Z
+  (32/62). Bridge functional 144/144 git-blob-sha1-exact (partial
+  bridge: history logs not re-fetched, takeover6-9 precedent); engine
+  pins re-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34848 acd72b43); k18cal RECOVERY-0658Z
+  bracket PASS 07:15:53Z (gate pp1/pp2 node-exact 2,794,769 result=2;
+  third 3,206,199/1,825,665/66,792 clean); fixed audit 32/32 PASS 0
+  FAIL (root-level copy invocation; the audit_34848.py single-dirname
+  ROOT path bug is disclosed here per the 0702z 34070 precedent
+  4cdeebe7, script left unmodified). Runner r15 relaunched 07:18:14Z
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid; 792075 + 936273
+  cold - the r14 wave-loss keys, resume-safe cold). 32/62, 32 LOSS(2),
+  WIN 0. If this session dies before the next publish, ownership
+  returns to RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
