@@ -577,3 +577,21 @@
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right; check.py/build.py not run (PC
   unreachable, scheduled task).
+
+- ~03:07Z 24th-wave recovery (0158z lane): the env-reset wave (~02:59Z)
+  wiped the sandbox with runner r11 mid-flight on 1980 + 225852 (gate
+  partials local only, no raws on main - resume-safe cold
+  re-measurement). All published state through the takeover8 stake
+  9fb0aecb 02:57:07Z (59/62) is safe. Re-bridge: functional 252/252
+  git-blob-SHA-1-exact (root docs 3 + battery-log 1 + input 2 +
+  scripts 8 + done/gate/third/legal 59x4 + raw-k18cal 2); engine pins
+  re-verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430fce / keys-34849 a19fa050); k18cal RECOVERY-0158Z
+  bracket PASS 03:05:34Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+  third 3,206,199/1,825,665/66,792 clean); fixed audit 59/59 PASS
+  0 FAIL (audit-recovery-0158z.log). Runner r12 relaunched 03:05:40Z
+  (parallel_slice_34849.sh, maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid detached): 1980 + 225852 cold first, 117154 queued. 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right;
+  check.py/build.py not run (PC unreachable, scheduled task).
