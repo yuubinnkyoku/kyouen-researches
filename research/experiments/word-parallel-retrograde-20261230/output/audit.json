@@ -1,0 +1,276 @@
+{
+  "random_checks": 120,
+  "table_entries": 6561,
+  "table_build_ms": 14.0,
+  "suites": [
+    {
+      "records": [
+        {
+          "n": 7,
+          "edges": 8,
+          "safe": 30,
+          "full_rounds": 3,
+          "nonzero_blocks": 8,
+          "root_N": true,
+          "direct_all": 29,
+          "direct_stop": 12
+        },
+        {
+          "n": 10,
+          "edges": 19,
+          "safe": 60,
+          "full_rounds": 3,
+          "nonzero_blocks": 17,
+          "root_N": true,
+          "direct_all": 52,
+          "direct_stop": 33
+        },
+        {
+          "n": 8,
+          "edges": 16,
+          "safe": 29,
+          "full_rounds": 3,
+          "nonzero_blocks": 12,
+          "root_N": false,
+          "direct_all": 26,
+          "direct_stop": 27
+        },
+        {
+          "n": 8,
+          "edges": 12,
+          "safe": 38,
+          "full_rounds": 3,
+          "nonzero_blocks": 11,
+          "root_N": true,
+          "direct_all": 32,
+          "direct_stop": 33
+        },
+        {
+          "n": 8,
+          "edges": 13,
+          "safe": 31,
+          "full_rounds": 3,
+          "nonzero_blocks": 16,
+          "root_N": true,
+          "direct_all": 30,
+          "direct_stop": 9
+        },
+        {
+          "n": 4,
+          "edges": 3,
+          "safe": 8,
+          "full_rounds": 2,
+          "nonzero_blocks": 2,
+          "root_N": false,
+          "direct_all": 7,
+          "direct_stop": 8
+        },
+        {
+          "n": 10,
+          "edges": 18,
+          "safe": 118,
+          "full_rounds": 3,
+          "nonzero_blocks": 54,
+          "root_N": true,
+          "direct_all": 94,
+          "direct_stop": 29
+        },
+        {
+          "n": 9,
+          "edges": 16,
+          "safe": 69,
+          "full_rounds": 3,
+          "nonzero_blocks": 30,
+          "root_N": true,
+          "direct_all": 42,
+          "direct_stop": 38
+        },
+        {
+          "n": 8,
+          "edges": 17,
+          "safe": 29,
+          "full_rounds": 2,
+          "nonzero_blocks": 10,
+          "root_N": true,
+          "direct_all": 25,
+          "direct_stop": 11
+        }
+      ],
+      "timing_us": {
+        "direct_all": [
+          1131.8,
+          1351.7,
+          4226.6
+        ],
+        "direct_stop": [
+          687.2,
+          759.4,
+          1068.6
+        ],
+        "retro_all": [
+          130.9,
+          160.8,
+          260.8
+        ],
+        "retro_stop": [
+          118.6,
+          128.9,
+          240.2
+        ],
+        "retro_full": [
+          120.7,
+          129.2,
+          256.6
+        ],
+        "block": [
+          160.5,
+          167.8,
+          354.0
+        ]
+      },
+      "prep_median_us": {
+        "direct_all": 0.0,
+        "direct_stop": 0.0,
+        "retro_all": 85.5,
+        "retro_stop": 72.7,
+        "retro_full": 72.0,
+        "block": 74.9
+      }
+    },
+    {
+      "records": [
+        {
+          "n": 11,
+          "edges": 23,
+          "safe": 97,
+          "full_rounds": 3,
+          "nonzero_blocks": 37,
+          "root_N": true,
+          "direct_all": 92,
+          "direct_stop": 54
+        },
+        {
+          "n": 12,
+          "edges": 25,
+          "safe": 136,
+          "full_rounds": 3,
+          "nonzero_blocks": 68,
+          "root_N": true,
+          "direct_all": 85,
+          "direct_stop": 19
+        },
+        {
+          "n": 14,
+          "edges": 45,
+          "safe": 137,
+          "full_rounds": 4,
+          "nonzero_blocks": 57,
+          "root_N": true,
+          "direct_all": 101,
+          "direct_stop": 96
+        },
+        {
+          "n": 13,
+          "edges": 29,
+          "safe": 238,
+          "full_rounds": 4,
+          "nonzero_blocks": 108,
+          "root_N": true,
+          "direct_all": 158,
+          "direct_stop": 30
+        },
+        {
+          "n": 13,
+          "edges": 34,
+          "safe": 180,
+          "full_rounds": 3,
+          "nonzero_blocks": 130,
+          "root_N": true,
+          "direct_all": 156,
+          "direct_stop": 35
+        },
+        {
+          "n": 9,
+          "edges": 14,
+          "safe": 71,
+          "full_rounds": 3,
+          "nonzero_blocks": 30,
+          "root_N": true,
+          "direct_all": 57,
+          "direct_stop": 16
+        },
+        {
+          "n": 13,
+          "edges": 40,
+          "safe": 135,
+          "full_rounds": 3,
+          "nonzero_blocks": 44,
+          "root_N": true,
+          "direct_all": 97,
+          "direct_stop": 58
+        },
+        {
+          "n": 11,
+          "edges": 21,
+          "safe": 109,
+          "full_rounds": 3,
+          "nonzero_blocks": 36,
+          "root_N": false,
+          "direct_all": 70,
+          "direct_stop": 71
+        },
+        {
+          "n": 15,
+          "edges": 44,
+          "safe": 272,
+          "full_rounds": 4,
+          "nonzero_blocks": 160,
+          "root_N": true,
+          "direct_all": 173,
+          "direct_stop": 91
+        }
+      ],
+      "timing_us": {
+        "direct_all": [
+          6376.7,
+          7068.7,
+          13202.5
+        ],
+        "direct_stop": [
+          3224.2,
+          3786.1,
+          5005.1
+        ],
+        "retro_all": [
+          592.5,
+          676.7,
+          1871.2
+        ],
+        "retro_stop": [
+          602.1,
+          644.9,
+          955.3
+        ],
+        "retro_full": [
+          604.6,
+          726.5,
+          1032.7
+        ],
+        "block": [
+          1177.0,
+          1309.5,
+          2417.0
+        ]
+      },
+      "prep_median_us": {
+        "direct_all": 0.0,
+        "direct_stop": 0.0,
+        "retro_all": 362.1,
+        "retro_stop": 322.3,
+        "retro_full": 339.3,
+        "block": 338.4
+      }
+    }
+  ],
+  "status": "PASS"
+}
