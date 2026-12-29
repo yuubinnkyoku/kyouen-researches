@@ -8,3 +8,12 @@ THIRD 562666 A done 21:22:28Z
 (Use `node --trace-warnings ...` to show where the warning was created)
 THIRD 562666 B done 21:25:53Z
 THIRD_INDET_AT_CAP 562666 escalating A30/B30 @30M 21:25:53Z
+(node:12278) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 562666 A30 done 21:29:16Z
+(node:12353) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 562666 B30 done 21:32:37Z
+KEY_DONE 562666 capres=30000000 res15=0 21:32:37Z
+STOP_FIRST_WIN 562666 21:32:37Z
+ONE_END 562666 21:32:37Z
