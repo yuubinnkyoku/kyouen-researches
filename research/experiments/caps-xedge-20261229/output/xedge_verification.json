@@ -1,0 +1,62 @@
+{
+ "theorem": "X-edge emptiness: X not in {0,1} for all w>=3, q>=5; U4 case map total: t<T1(w)->B(3,1), t>=T1(w)&!(w=3,q>=28)->Phi(3), (w=3,q>=28)->B(4,1)",
+ "gates": [
+  {
+   "name": "G1 floor(X/2) == B(3,1)-Phi(3) (w3..12, t4..60)",
+   "pass": true
+  },
+  {
+   "name": "G2 X in {0,1} <=> num1 in {0,1} (synthetic floor algebra + grid)",
+   "pass": true
+  },
+  {
+   "name": "G3 X not in {0,1} (w3..15, t4..100)",
+   "pass": true
+  },
+  {
+   "name": "G4 num1 not in [-6,1] (w3..15, t4..100)",
+   "pass": true
+  },
+  {
+   "name": "G5 jump: num1 <= -7 below T1, >= 2 on [T1, T1+60] (w3..12)",
+   "pass": true
+  },
+  {
+   "name": "S1 H1 == t^3 - T t^2 + (4w+3)t - 6",
+   "pass": true
+  },
+  {
+   "name": "S2 den1 == t(w-2)((w-1)t-2) > 0",
+   "pass": true
+  },
+  {
+   "name": "S3 H1(T-1) < 0 for w>=5 (u=w-5 termwise all-neg)",
+   "pass": true
+  },
+  {
+   "name": "S4 H1(T) > 0 for w>=5 (u=w-5 termwise all-pos)",
+   "pass": true
+  },
+  {
+   "name": "S5 w=3,4 boundary: H1(3,8)<0<H1(3,9), H1(4,16)<0<H1(4,17)",
+   "pass": true
+  },
+  {
+   "name": "S6 A*H1 >= 8*den1 on [T1, T1+60] for w=3..12 (exact)",
+   "pass": true
+  },
+  {
+   "name": "G6 W closed form == num2 engine (w3..12, t4..60)",
+   "pass": true
+  },
+  {
+   "name": "G7 W >= 2 <=> (w=3, t>=27) (w3..12, t4..60, K8066 regression)",
+   "pass": true
+  },
+  {
+   "name": "G8 U4 closed map == direct case eval + predicate consistency (w3..12, t4..60)",
+   "pass": true
+  }
+ ],
+ "all_pass": true
+}
