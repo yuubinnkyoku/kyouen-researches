@@ -679,3 +679,18 @@
   launches once the WIN(1) keys re-confirm; WIN/LOSS adjudication
   remains the chain owner's exclusive right. 11x11 UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch.
+- 08:24Z 29th-wave recovery (0702z lane): re-bridge functional 137/137
+  git-blob-sha1-exact (partial bridge: history logs not re-fetched),
+  engine pins re-verified, k18cal RECOVERY-0702Z bracket PASS 08:11:52Z
+  (gate pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199 clean),
+  fixed audit 29/29 PASS 0 FAIL (direct kit-root invocation of the
+  fixed audit_34070.py). Runner r19 relaunched 08:11:58Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; 885619 + 562666 cold - the
+  wave-loss WIN(1)-candidate keys re-measure from scratch; expect
+  15M pp1-pp4 INDET budget-exact then the 30M battery to re-produce
+  the result=1 rows node-exact; publish-as-you-go on completion).
+  29/62, 29 LOSS(2), WIN 0 on main unchanged. If this session dies
+  before the next publish, ownership returns to RELEASED (no 120-min
+  bar). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
