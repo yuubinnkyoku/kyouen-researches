@@ -1,0 +1,87 @@
+{
+ "gates": {
+  "U1": {
+   "checked": 14,
+   "bad": 0
+  },
+  "U2": {
+   "checked": 8,
+   "bad": 0,
+   "detail": {
+    "roots_all": 1,
+    "roots_mid": 1,
+    "roots_N": 0
+   }
+  },
+  "U3": {
+   "checked": 3,
+   "bad": 0
+  },
+  "U4": {
+   "checked": 6,
+   "bad": 0
+  },
+  "U5": {
+   "checked": 32,
+   "bad": 0
+  },
+  "U6": {
+   "checked": 9,
+   "bad": 0,
+   "detail": {
+    "roots_all": 1,
+    "roots_mid": 1,
+    "roots_N": 0
+   }
+  },
+  "U7": {
+   "ok": true,
+   "mag_bitlen": 442302
+  },
+  "U8": {
+   "checked": 6,
+   "bad": 0
+  },
+  "U9": {
+   "checked": 3,
+   "bad": 0
+  },
+  "U10": {
+   "checked": 2,
+   "bad": 0
+  }
+ },
+ "all_pass": true,
+ "qstar13": 237607,
+ "cross15": 221223,
+ "tc15": 221222,
+ "threshold_row": [
+  10,
+  28,
+  73,
+  179,
+  421,
+  967,
+  2186,
+  4878,
+  10770,
+  23574,
+  51227,
+  110625,
+  237607
+ ],
+ "cross_row": [
+  20,
+  57,
+  147,
+  357,
+  839,
+  1930,
+  4366,
+  9746,
+  21526,
+  47131,
+  102433,
+  221223
+ ]
+}
