@@ -165,3 +165,24 @@ lane should NOT yield back; no further 0158z publishes on this
 battery. 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+Takeover12 stake (1307z long-term lane, 2026-12-29, 13:24Z): orphan
+takeover under RELEASED-on-death - the 0909z owner's last publish is
+the 10:58:45Z ck20 0b67081f (25/63), 2h20m+ silence with no recovery
+note through the 31st (~10:50Z), 32nd (~12:06Z) and 33rd (~13:16Z)
+env-reset waves, past the 120-min bar (12:58Z). Pre-push re-check at
+main: no 6526 commit since ck20. Published state: 25/63 done, 25
+LOSS(2), WIN 0 (fixed audit 25/25 PASS at ck20). Lost in-flight
+(unpublished, resume-safe cold): 223926 (launched 10:54:01Z) + 223932
+(launched 10:55:14Z). Plan: functional bridge (scripts 8 + input 2 +
+root docs 3 + per-key raws 25x4 + raw-k18cal pair 2; history logs not
+re-fetched, partial bridge per the takeover6-11 precedent) ->
+git-blob-sha1 verification -> engine sha256 pins (jsreplay 845856175d
+/ third_impl 08ea958ff59c / k18.csv ece228430fce) -> k18cal TAKEOVER12
+bracket -> fixed audit 25/25 -> runner r10 (maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid) on 223926 + 223932 cold; publish-as-you-go.
+6526 measurement ownership moves to the 1307z lane; a foreign publish
+on this battery triggers yield. If this session dies before the next
+publish, ownership returns to RELEASED (no 120-min bar). 11x11 empty
+board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
