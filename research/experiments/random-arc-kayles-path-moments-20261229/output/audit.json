@@ -1,0 +1,33 @@
+{
+  "moment_n_max": 30,
+  "closed_form_coefficient_checks": 93,
+  "path_cases": 14,
+  "cycle_cases": 11,
+  "direct_matching_states": 2343,
+  "geometry_determinants": 3711,
+  "geometry": [
+    {
+      "path_vertices": 4,
+      "board_points": 11,
+      "attempt": 1,
+      "states": 5,
+      "forbidden_count": 2
+    },
+    {
+      "path_vertices": 5,
+      "board_points": 14,
+      "attempt": 1,
+      "states": 8,
+      "forbidden_count": 3
+    },
+    {
+      "path_vertices": 6,
+      "board_points": 17,
+      "attempt": 2,
+      "states": 13,
+      "forbidden_count": 4
+    }
+  ],
+  "seed": 20261229,
+  "status": "PASS"
+}
