@@ -1,0 +1,26 @@
+== final_checks.py (A: law==engine k<=6 s<=24 / B: fuzz 3000 / C: j>=8 probes) ==
+A. law==engine k<=6 s<=24: 3220 comps, bad: 0
+B. fuzz closure: 3000 bad: 0 | engine cross: 33 bad: 0 time 1.8s
+C. j>=8 probes (engine window 16):
+   s=40 k= 8 t=-37 (5, 5, 5, 5, 5, 5, 5, 5) -> anomalies [(0, 1), (1, 1), (2, 1), (3, 1), (4, 2)]
+   s=30 k= 8 t=-29 (4, 4, 4, 4, 4, 4, 4, 2) -> anomalies [(0, 2)]
+   s=28 k= 8 t=-27 (4, 4, 4, 4, 4, 4, 2, 2) -> anomalies [(0, 2)]
+   s=33 k= 8 t=-30 (5, 4, 4, 4, 4, 4, 4, 4) -> AS
+   s=34 k= 8 t=-29 (6, 4, 4, 4, 4, 4, 4, 4) -> AS
+   s=35 k= 8 t=-28 (7, 4, 4, 4, 4, 4, 4, 4) -> AS
+   s=36 k= 9 t=-36 (4, 4, 4, 4, 4, 4, 4, 4, 4) -> AS
+   s=50 k=10 t=-49 (5, 5, 5, 5, 5, 5, 5, 5, 5, 5) -> AS
+   s=27 k= 9 t=-29 (3, 3, 3, 3, 3, 3, 3, 3, 3) -> AS
+   s=40 k=10 t=-41 (4, 4, 4, 4, 4, 4, 4, 4, 4, 4) -> AS
+   s=41 k=10 t=-40 (5, 4, 4, 4, 4, 4, 4, 4, 4, 4) -> AS
+   s=51 k=10 t=-48 (6, 5, 5, 5, 5, 5, 5, 5, 5, 5) -> AS
+   s=32 k=10 t=-31 (5, 3, 3, 3, 3, 3, 3, 3, 3, 3) -> AS
+== run_closure_full.py (RUN1 exhaustive s<=36 / RUN2 interior / RUN3 stability) ==
+RUN1 s<=36 k<=6: checked 19724 fails 0 sigs 272 time 3.0s
+RUN2 interior: checked 924 fails 0 sigs 141
+RUN3 stability: checked 480 fails 0 sigs 5
+signatures in RUN3 not in RUN1+RUN2: 0
+== run_closure_cover.py (interior signature census M in {30,31}) ==
+coverage comps checked: 924
+distinct closure signatures: 141
+fails: 0

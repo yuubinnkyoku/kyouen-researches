@@ -1,0 +1,16 @@
+== base_check.py ==
+base comp () y0= 5 law value: 0 OK
+base comp (1,) y0= 3 law value: 0 OK
+base comp (2,) y0= 2 law value: 0 OK
+base comp (1, 1) y0= 1 law value: 0 OK
+base comp (3,) y0= 1 law value: 0 OK
+base comp (2, 1) y0= 0 law value: 0 OK
+base comp (4,) y0= 0 law value: 0 OK
+BASE AGREEMENT: ALL OK
+== run_closure_small.py ==
+k<=6 comps closure-checked s<=26: 4541 fail: 0
+== verify_law4.py (law==engine, ALL comps s<=24) ==
+comps checked: 7337 bad: 3
+BAD (3, 3, 3, 3, 3, 3, 3) law: ('P', 0) engine: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] lawvals: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+BAD (4, 4, 3, 3, 3, 3, 3) law: ('P', 0) engine: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] lawvals: [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+BAD (4, 4, 4, 3, 3, 3, 3) law: ('P', 1) engine: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] lawvals: [1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0]
