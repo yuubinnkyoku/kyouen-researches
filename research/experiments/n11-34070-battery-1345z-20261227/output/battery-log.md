@@ -661,3 +661,21 @@
   RELEASED (no 120-min bar). 11x11 UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+- 08:06Z 29th-wave recovery note (0702z lane): env-reset ~08:03Z wiped the
+  sandbox and killed runner r18 mid-flight. Lost unpublished (all
+  resume-safe cold): 885619 (gate pp1-pp4 @15M INDET budget-exact +
+  30M battery b1-b3 all result=1 WIN rows, node-exact 25,239,085 - the
+  first WIN(1) resolution rows in this battery, NOT budget-exhaustion:
+  resolved under the cap at 25.2M nodes; b4 + third A/B pending at wave
+  death) and 562666 (same shape: pp1-pp4 @15M INDET + b1-b3 @30M
+  result=1 WIN node-exact 25,183,684). Both keys re-measure cold; the
+  deterministic engines reproduce node-exact rows (k18cal pin +
+  multi-lane fresh-cold precedent). Published state through the
+  takeover11 stake ce5165e7 + audit fix 4cdeebe7 is safe (29/62, 29
+  LOSS(2), WIN 0 on main). Recovery in progress: re-bridge, k18cal
+  RECOVERY bracket, fixed audit, runner relaunch (885619 + 562666
+  cold), full recovery commit to follow. STOP_AT_WIN will halt new
+  launches once the WIN(1) keys re-confirm; WIN/LOSS adjudication
+  remains the chain owner's exclusive right. 11x11 UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch.
