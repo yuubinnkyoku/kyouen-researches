@@ -373,3 +373,17 @@ runs the 12166 runner r1 maxpar 2 - 4 node processes on 2 cores,
 within the ~4-parallel lane guideline). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck25 (1552z long-term lane, r12, 2026-12-29, 17:03Z): +221745 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,005,214
+result=2, walls 91/95/117/115s co-hosted; third A/B pair-identical
+result=2 nodes 8,371,116 ttHits 4,216,769 ttOverwrites 4,176,931
+clean; legal 112=112 PASS; cold first measurement - one of the five
+owner-death locally-done-unpublished keys disclosed in the takeover13
+stake, now measured cold) -> 34/63, 34 LOSS(2), WIN 0. Closure:
+merge_raw 153g/68t; build_verdict 34 rows 0 mismatch; fixed audit
+34/34 PASS 0 FAIL (audit-ck25-1552z.log); remaining 29 keys. Runner
+r12 continues (222489 + 222811 in flight, maxpar 2; host also runs
+the 12166 runner r1 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
