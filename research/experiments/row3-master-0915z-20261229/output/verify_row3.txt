@@ -1,0 +1,21 @@
+=== X0: engine pin ===
+  engine.py sha256 952fcdae9f196932... OK
+=== X1: rowengine row(3,.,.) vs raw engine H(y+B-3, X, y), s<=11, y<=20 ===
+  4074 cells checked
+=== X2: master law vs rowengine, ALL comps s<=16, y<=50 ===
+  914 comps, 46614 cells
+=== X3: master law vs raw engine, ALL comps s<=12, y<=40 ===
+  11111 cells
+=== X4: infinite families ===
+  84659 cells
+=== X5: random comps s<=32, k<=7, y<=50 ===
+  15300 cells
+=== X6: d>=2 class corollary: Row_3 all-sigma <=> t<=-3 (s<=16, y<=60) ===
+  136 d>=2 comps checked
+=== X7: TAMPER tests (mutated laws must fail) ===
+  TAMPER 'k>=3 P(t+1)': 96 comps mismatch -> DETECTED
+  TAMPER 'k>=3 P(t+3)': 124 comps mismatch -> DETECTED
+  TAMPER 'k=2 P(t+2)': 25 comps mismatch -> DETECTED
+  TAMPER 'no (1,1,1) exc': 1 comps mismatch -> DETECTED
+
+RESULT: ALL LAYERS PASS
