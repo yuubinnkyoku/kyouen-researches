@@ -498,3 +498,8 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+- ck12 (2245z lane, 23:26Z): +333536 LOSS(2) standard clean; 28/63
+  done, 28 LOSS(2), WIN 0; fixed audit 28/28 PASS 0 FAIL. In flight:
+  357457 (third) + 413408 (gate). 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.

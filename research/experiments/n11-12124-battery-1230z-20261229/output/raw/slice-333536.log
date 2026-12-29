@@ -11,3 +11,18 @@ GATE 333536 pp1 done 23:11:02Z
 (Use `node --trace-warnings ...` to show where the warning was created)
 GATE 333536 pp2 done 23:14:09Z
 # forbidden quadruples: 95670
+(node:18803) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 333536 pp3 done 23:17:18Z
+# forbidden quadruples: 95670
+(node:18982) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 333536 pp4 done 23:20:29Z
+(node:19029) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 333536 A done 23:22:38Z
+(node:19171) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 333536 B done 23:24:49Z
+KEY_DONE 333536 capres=15000000 res15=2 23:24:49Z
+ONE_END 333536 23:24:49Z
