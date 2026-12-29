@@ -84,3 +84,12 @@
   in flight (third A done 06:29:23Z); 406565 launched.
   Fixed audit 6/6 PASS 0 FAIL (409792 accepted as
   INDET-at-30M record, result=0 nodes=30,000,000).
+- 06:31:05Z KEY_DONE 405458: LOSS(2) @15M standard clean.
+  Gate pp1-pp4 node-exact 12,373,966 4/4 result=2; third A/B
+  pair-identical 14,656,251 clean (ttHits 7,272,560, ttOv
+  10,461,947); legal 114=114. 7/63 done, 6 LOSS(2) + 1
+  INDET-at-30M, WIN 0. 406565 + 407520 in flight (runner r2).
+  Fixed audit 7/7 PASS 0 FAIL. supp60-409792-resume.sh
+  published at kit root (956122 precedent; header documents
+  the build_verdict gate-side c1-consumption gap of the 10897
+  lineage vs the 34070 674e94be fix).
