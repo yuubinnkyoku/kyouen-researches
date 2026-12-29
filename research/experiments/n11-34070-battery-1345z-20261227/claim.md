@@ -993,3 +993,40 @@ claim (1345z): class-34070 battery - u62-band viable_rank 207 =
   next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## Takeover17 evidence (1857z long-term lane, 2026-12-29, 19:19Z)
+
+- Functional bridge complete: 136 local files fetched from main and
+  git-blob-SHA-1-exact against the main listing (0 mismatch; scripts 8
+  / input 2 / root docs 8 incl. the supp60 resume scripts / per-key
+  raw 29x4=116 / raw-k18cal pair 2; history audit/k18cal/runner/slice
+  logs not re-fetched, partial bridge per takeover6-16 precedent) +
+  battery-log.md. Engine pins sha256-verified before any compute:
+  jsreplay 845856175d / third_impl 08ea958ff59c (k18cal bracket pins
+  enforced in-script).
+- k18cal TAKEOVER17 bracket PASS 19:18:28Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (rows appended to the bridged published
+  raw-k18cal files; k18cal-takeover17-1857z.log).
+- Fixed audit 29/29 PASS 0 FAIL (audit-takeover17-1857z.log, direct
+  kit-root invocation of the fixed audit_34070.py); REMAINING 33
+  keys, head 885619 562666.
+- Runner r25 launch 19:18:33Z: parallel_slice_34070.sh, maxpar 2,
+  STOP_AT_WIN, budget 100000s, done-marker skip, setsid detached;
+  885619 (legal 100=100 derived=expected) + 562666 (legal 104=104
+  derived=expected) cold first - the WIN(1) candidate
+  re-measurements, 7th attempt; single-instance verified via
+  /proc cmdline scan (one parallel_slice pid, two measure_one
+  workers). Per-phase in-flight partials (gate / battery / third)
+  will be published as each phase completes so a wave loss preserves
+  the completed rows on main and the next resume can skip-grep from
+  the published partials. If the third side terminates INDET at 30M,
+  supp60-885619-resume.sh (956122 precedent) and a 562666 sed-port
+  (0314z precedent) follow. This host runs only the r25 runner (2
+  node processes on 2 cores); within the ~4-parallel lane guideline.
+- 34070 measurement ownership: 1857z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

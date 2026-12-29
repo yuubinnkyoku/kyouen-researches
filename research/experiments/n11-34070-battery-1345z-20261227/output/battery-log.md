@@ -749,3 +749,8 @@
 - Epistemic state unchanged: 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover17 (1857z long-term lane, 2026-12-29, 19:00-19:19Z)
+
+- 19:00:23Z stake 1db7d7bd (RELEASED-on-death orphan takeover; 1550z owner silent since 17:12Z through the 38th wave).
+- Bridge 136/136 git-blob-SHA-1-exact + battery-log. k18cal TAKEOVER17 bracket PASS 19:18:28Z (gate 2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792 clean). Fixed audit 29/29 PASS. Runner r25 launch 19:18:33Z (885619+562666 cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid; legal 100=100 / 104=104). Per-phase partial publishes planned. RELEASED-on-death if no next publish.
