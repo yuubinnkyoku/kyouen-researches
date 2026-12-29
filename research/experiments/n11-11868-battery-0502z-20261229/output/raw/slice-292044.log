@@ -1,20 +1,27 @@
-ONE_START 292044 14:42:03Z
-LEGAL 292044 derived=96 expected=96 14:42:03Z
+ONE_START 292044 18:24:47Z
+LEGAL 292044 derived=96 expected=96 18:24:47Z
+BATTERY30M 292044 start 18:24:47Z
 # forbidden quadruples: 95670
-(node:10578) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:6091) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 292044 pp1 done 14:48:10Z
+GATE 292044 b1 done 18:32:17Z
 # forbidden quadruples: 95670
-(node:11658) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:9193) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 292044 pp2 done 14:53:29Z
+GATE 292044 b2 done 18:40:09Z
 # forbidden quadruples: 95670
-(node:11714) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:13688) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 292044 pp3 done 14:59:10Z
+GATE 292044 b3 done 18:48:27Z
 # forbidden quadruples: 95670
-(node:11770) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:17824) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 292044 pp4 done 15:03:34Z
-BATTERY30M 292044 start 15:03:34Z
-# forbidden quadruples: 95670
+GATE 292044 b4 done 18:58:31Z
+(node:18162) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 292044 A done 19:04:53Z
+(node:18642) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 292044 B done 19:11:15Z
+KEY_DONE 292044 capres=30000000 res15=0 19:11:15Z
+ONE_END 292044 19:11:15Z

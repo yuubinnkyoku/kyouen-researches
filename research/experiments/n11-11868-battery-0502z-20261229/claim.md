@@ -370,3 +370,20 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck16 (1719z lane, 2026-12-29 ~19:14Z) - RESULTS
+
+- +292044 LOSS(2) @30M battery clean: gate b1-b4 @30M
+  node-exact 21,860,981 result=2 4/4 (b1 matches the 1420z
+  lane's 15:19Z-wave unpublished observation node-for-node),
+  third A/B @30M pair-identical 26,006,301 / ttHits
+  13,009,045 clean, legal 96=96. -> 16/63 = 15 LOSS(2) + 1
+  INDET-at-30M (409792), WIN 0.
+- Fixed audit 16/16 PASS 0 FAIL (audit-ck16-1719z.log).
+  Runner r8 continues on 409382 + 409524 (both cold);
+  supp60 409792 c3 @60M in flight.
+- 11868 measurement ownership stays with the 1719z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
