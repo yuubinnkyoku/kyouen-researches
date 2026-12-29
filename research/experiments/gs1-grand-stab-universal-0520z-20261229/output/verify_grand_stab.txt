@@ -1,0 +1,18 @@
+X0 engine pin: sha256 match=True  git-blob 447f639d (expect 447f639d)
+X1 empty lemma H(R,(),z)=0, R<=60 z<=20: BAD=0  [    0.0s]
+X2 boundary band all comps s<=12, w in [B,B+3], y<=14: 16320 cells BAD=0  [    0.1s]
+X2b tower slice: grand s%2 == K3757 [n==j(2)] on 2772 cells, BAD=0  [    0.2s]
+X3 deep-w line family + all-ones, w in [B+4,B+8], y<=10: 8635 cells BAD=0  [    0.9s]
+X4 independent engine, all comps s<=7, w in [B,B+1], y<=5: 540 cells BAD=0  [    0.9s]
+X5 child census all comps s<=8: 924 stable points, every child-value SET == {1-s%2} (sets size-1: True), BAD=0  [    1.0s]
+X6 sharpness census (EMPIRICAL, y<=10, w-window 4):
+  diff = w0 - B distribution (s<=8): {-4: 1, -2: 2, -1: 39, 0: 24}
+  sharp count: 24  |  tower instances match K3757 X8 law (sharp iff n>=2j+2): True
+TAMPER flipped value 1-s%2: 1608 cells, BAD=1547 -> DETECTED
+TAMPER boundary B-1 (w>=s+k-2): 1608 cells, BAD=84 -> DETECTED
+TAMPER value (s+k)%2: 1608 cells, BAD=787 -> DETECTED
+TAMPER broken empty lemma H(R,(),z)=1: BAD=290 -> DETECTED
+ALL LAYERS PASS  [    1.1s]
+epistemic: 11x11 empty board out of scope (UNKNOWN unchanged); verdicts not consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+check.py / build.py NOT run (PC unreachable, scheduled task).
