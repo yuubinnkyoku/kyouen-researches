@@ -310,3 +310,13 @@
   2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 01:09Z ck39 (0016z lane, r11): +961769 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 9,104,172 4/4 result=2, third A/B
+  pair-identical 11,080,120 clean, legal 106=106) + 961880 LOSS(2)
+  @15M standard clean (gate pp1-pp4 node-exact 4,642,765 4/4
+  result=2, third A/B pair-identical 5,422,402 clean, legal 105=105)
+  -> 25/62, 25 LOSS(2), WIN 0; fixed audit 25/25 PASS 0 FAIL
+  (audit-ck39-0016z.log). 961990 + 962095 cold launched (r11 maxpar
+  2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
