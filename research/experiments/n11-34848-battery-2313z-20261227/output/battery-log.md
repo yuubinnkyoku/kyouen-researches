@@ -339,3 +339,14 @@
   guidance: 2 node procs if this is the host's only battery). 11x11
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- 01:37Z ck40 (0016z lane, r12): +961990 LOSS(2) @15M standard clean
+  (gate pp1-pp4 node-exact 4,642,765 4/4 result=2, third A/B
+  pair-identical 5,422,402 clean, legal 96=96; cold re-measure of
+  the r11 wave-loss key) + 962095 LOSS(2) @15M standard clean (gate
+  pp1-pp4 node-exact 4,298,507 4/4 result=2, third A/B
+  pair-identical 5,044,870 clean, legal 115=115; cold re-measure of
+  the r11 wave-loss key) -> 27/62, 27 LOSS(2), WIN 0; fixed audit
+  27/27 PASS 0 FAIL (audit-ck40-0016z.log). 962184 + 959421 cold
+  launched (r12 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
