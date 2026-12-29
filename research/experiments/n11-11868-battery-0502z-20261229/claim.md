@@ -272,3 +272,35 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## Takeover7 (1719z long-term lane, 2026-12-29 ~17:45Z) - RESULTS
+
+- Bridge 72/72 git-blob-SHA-1-exact (functional set: scripts 8 +
+  input 2 + root docs 5 + done-14 per-key raws 56 + raw-k18cal
+  pair 2 + the published 292044/409239 in-flight partials
+  gate/legal/slice 6 + battery-log 1; history audit/k18cal/runner
+  logs not re-fetched, partial-bridge precedent); engine pins
+  sha256-verified locally (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430fce / keys-11868 37b97ab188).
+- k18cal TAKEOVER7 bracket PASS 17:43:38Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall_s 14/15);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (k18cal-takeover7-1719z.log; rows appended to the
+  raw-k18cal pair, both files republished with this commit).
+- Fixed audit 14/14 PASS 0 FAIL (audit-takeover7-1719z.log,
+  direct kit-root invocation of the ROOT-fixed audit_11868.py;
+  49 keys remain, headed by 292044 + 409239).
+- Runners launched 17:44:38Z (setsid detached, single-instance
+  /proc scan verified): runner r7 (parallel_slice_11868.sh,
+  budget 100000s, maxpar 2, STOP_AT_WIN) with 292044 + 409239
+  resumed at b1 @30M via skip-grep (the published pp1-pp4 @15M
+  INDET budget-exact rows are intact); supp60-409792-resume.sh
+  relaunched in parallel (c1-c4 @60M gate + A60/B60 @60M third
+  from the bridged published state; c1 expected result=2 nodes
+  43,490,951 same-host determinism). 3 node processes on 2
+  cores, within the ~4-parallel lane guideline.
+- 11868 measurement ownership: 1719z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
