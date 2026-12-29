@@ -503,3 +503,8 @@ battery).
   357457 (third) + 413408 (gate). 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- ck13 (2245z lane, 23:33Z): +357457 LOSS(2) standard clean; 29/63
+  done, 29 LOSS(2), WIN 0; fixed audit 29/29 PASS 0 FAIL. In flight:
+  413408 + 413387. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
