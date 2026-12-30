@@ -1,0 +1,81 @@
+{
+ "theorem": "BETA",
+ "all_pass": true,
+ "checks": [
+  {
+   "check": "V0 constants recomputed == JSON",
+   "pass": true,
+   "info": "C = 3.930000000482, KE = 3.2543971593"
+  },
+  {
+   "check": "V0b beta(e_lo) > beta(e_hi) (exact)",
+   "pass": true,
+   "info": "diff = 3.396e-160 (positive)"
+  },
+  {
+   "check": "V1 anchors (t_d minimal: I<0 at t_d, I>=0 at t_d-1)",
+   "pass": true,
+   "info": "d in {10,200,601,1000,1279,2000,2548,3000}"
+  },
+  {
+   "check": "V2 sandwich d in [28,3000] x eps in {0.001,0.5,1}",
+   "pass": true,
+   "info": "violations=0 min margin up=3.135e-08@d=(2990, 0.001) lo=3.111e-08@d=(2997, 0.001)"
+  },
+  {
+   "check": "V2b sandwich exact (Fraction) d in [28,60], eps in {1,1/2}",
+   "pass": true,
+   "info": "violations=0"
+  },
+  {
+   "check": "V2c mp lane == exact lane (Lbar/Llow/R+/R-, d in [28,60])",
+   "pass": true,
+   "info": "mismatches=0"
+  },
+  {
+   "check": "V3 sizing scan [28,3000]",
+   "pass": true,
+   "info": "sup d*delta=0.694928<=K=0.72  sup d*R+=1.842252<=Cu=1.87  sup -d*R-=3.906532<=Cl=3.93"
+  },
+  {
+   "check": "V4 exact R-bounds f(t+_e)<=R+-eps, f(t-_e)>=R-+eps-eps_term",
+   "pass": true,
+   "info": "violations=0 worst=None"
+  },
+  {
+   "check": "V5 theorem instances at d0(eps)",
+   "pass": true,
+   "info": "d0 table: 1/1->28, 1/2->28, 1/5->28, 1/10->40, 1/20->79, 1/50->197, 1/100->394"
+  },
+  {
+   "check": "V6 eps_term(28, t+_1) <= KE/28^9",
+   "pass": true,
+   "info": "eps_term=6.222814e-170 KE/28^9=3.076439e-13"
+  }
+ ],
+ "scan": {
+  "min_margin_up": 3.134682660578204e-08,
+  "arg_up": [
+   2990,
+   0.001
+  ],
+  "min_margin_lo": 3.111378498276668e-08,
+  "arg_lo": [
+   2997,
+   0.001
+  ],
+  "sup_d_delta": 0.6949280848423155,
+  "sup_d_Rplus": 1.8422520729736673,
+  "sup_neg_d_Rminus": 3.906532027764883
+ },
+ "d0_table": {
+  "1/1": 28,
+  "1/2": 28,
+  "1/5": 28,
+  "1/10": 40,
+  "1/20": 79,
+  "1/50": 197,
+  "1/100": 394
+ },
+ "elapsed_s": 3.965536594390869
+}
