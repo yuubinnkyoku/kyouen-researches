@@ -1,0 +1,10 @@
+K18CAL_RECOVERY52 15:02:38Z
+--- new rows appended by the RECOVERY52 bracket (1436z lane) ---
+k18cal,15000000,pp2,# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+k18cal,15000000,pp2,# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,15,1152921504606848033,268435456
+k18cal,15000000,pp2,# replay_done rows=1 wall_s=15
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,10.52,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+--- pin check ---
+gate pp1/pp2 node-exact 2794769 result=2 (pin 88,0,15000000,2,2794769) both passes, walls 15s
+third 3206199 / ttHits 1825665 / ttOverwrites 66792 clean (pins exact) - identical to START and takeover19 bracket values
