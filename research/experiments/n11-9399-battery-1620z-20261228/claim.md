@@ -1117,3 +1117,19 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## 52nd-wave recovery (1414z lane, 15:11Z)
+
+- Env reset ~15:08Z wiped the sandbox and killed runner r21
+  (launched 14:53:58Z; 323308 gate pp1 done 14:57:27Z + 323377
+  gate pp4 done 14:59:49Z in flight, both unpublished,
+  resume-safe cold; no done markers reached, 34/63 state
+  intact on main). Same wave observed hitting this lane's
+  second kit below.
+- Plan: functional re-bridge from main alone + k18cal
+  RECOVERY52 bracket + fixed audit + runner r22 relaunch
+  (323308 + 323377 cold). Evidence publish to follow.
+- 9399 measurement ownership: 1414z lane; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch.

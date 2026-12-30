@@ -480,3 +480,18 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## 52nd-wave recovery (1414z lane, 15:11Z)
+
+- Env reset ~15:08Z wiped the sandbox and killed runner r7
+  (launched 15:05:49Z; 398762 + 400352 in early gate,
+  unpublished, resume-safe cold; no done markers reached,
+  14/63 state intact on main). Same wave observed hitting this
+  lane's first kit above.
+- Plan: functional re-bridge from main alone + k18cal
+  RECOVERY52 bracket + fixed audit + runner r8 relaunch
+  (398762 + 400352 cold). Evidence publish to follow.
+- 12166 measurement ownership: 1414z lane; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch.
