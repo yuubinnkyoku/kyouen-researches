@@ -305,3 +305,34 @@ viable_rank 223 = 14425@63 from-scratch battery.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## takeover2 stake (1245z long-term lane, 2026-12-30 ~13:42Z)
+
+- Bar-expired orphan takeover: 0816z owner silent since the
+  46th-wave recovery evidence 0594cdc8 09:07:56Z (~4.6h, bar
+  11:07:56Z expired, RELEASED-on-death; no 489047 re-measure, no
+  ck9, no terminal closure published since). Pre-push re-check at
+  latest main bcf8dee3 (13:33:03Z): no foreign 14425 publish after
+  the 46th-wave recovery evidence.
+- State at stake: 15/63 done = 14 LOSS(2) + 1 WIN(1) (292020
+  FIRST WIN witness for class 14425, ck7 31b8d787; ck8 02036fb3)
+  + published STOP_AT_WIN marker (stop-first-win.txt on main).
+- Lost unpublished, resume-safe cold: 489047 complete measurement
+  (gate pp1-pp4 @15M INDET budget-exact 4/4; b1-b4 @30M result=2
+  node-exact 28,228,569 4/4; third A/B + A30/B30 @30M INDET
+  runlimit:cap pair-identical; supp60 A60/B60 @60M pair-identical
+  result=2 nodes=33,948,115 clean - observed locally 08:57-08:59Z,
+  all rows lost to the 46th wave).
+- Plan: functional bridge -> engine pins -> k18cal TAKEOVER2
+  bracket -> fixed audit (14 PASS + 1 expected FAIL, 292020
+  WIN-flags only) -> 489047 cold re-measure via measure_one
+  directly (the published stop-first-win.txt makes the slice
+  runner a no-op), per-pass partial publishing to de-risk the
+  wave cadence, then supp60 A60/B60 @60M -> ck9 + the STOP_AT_WIN
+  terminal closure pipeline.
+- 14425 measurement ownership: 1245z lane; a foreign publish on
+  this battery triggers yield per the first-claim precedent;
+  RELEASED-on-death if no next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
