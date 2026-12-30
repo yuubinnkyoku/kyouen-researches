@@ -459,3 +459,28 @@ result=2 nodes 8,289,632 ttHits 4,167,677 ttOverwrites
 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck24 (1411z long-term lane, r6, 2026-12-30, 15:01Z): +374238
+LOSS(2) @15M third-escalation clean (gate pp1-pp4 4/4
+fresh-cold node-exact 14,869,700 result=2 at 15M - near-cap
+key; third A/B INDET runlimit:cap pair-identical nodes
+15,000,001; A30/B30 @30M clean pair-identical result=2 nodes
+17,702,046 ttOverwrites 13,507,742; legal 111=111 PASS) ->
+27/63 raw-published, 27 LOSS(2), WIN 0. First trap key of
+the r6 wave (the 371162 pattern). Fixed audit 28/28 PASS
+0 FAIL after both keys (audit-ck24-1411z.log; 333227's ck25
+entry follows). In flight: 414374 + 414108 (r6 maxpar 2).
+11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
+
+ck25 (1411z long-term lane, r6, 2026-12-30, 15:03Z): +333227
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 8,256,635 result=2; third A/B pair-identical
+result=2 nodes 9,949,114 ttHits 4,874,847 ttOverwrites
+5,754,813 clean; legal 109=109 PASS) -> 28/63 raw-published,
+28 LOSS(2), WIN 0. Fixed audit 28/28 PASS 0 FAIL
+(audit-ck25-1411z.log). In flight: 414374 + 414108 (r6
+maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
