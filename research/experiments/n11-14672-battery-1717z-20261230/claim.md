@@ -287,6 +287,67 @@ pair 4,519,691/4,519,691 clean; legal 103). Two 30M-battery
 keys (492458, 492554), one third-escalation key (418253), six
 cross-container determinism witnesses. 28 keys remaining.
 
+## Checkpoint 13 + multi-writer incident + dedup (2140z, 2112z long-term lane)
+
+Correction to the Takeover 3 entry above: the relaunch was not
+one runner. Three launch attempts (21:14:44Z / 21:14:58Z /
+21:16:04Z) that each appeared to fail (log file absent at
+check time, pgrep unavailable) had in fact all succeeded, and
+the 2025z lane's r4 was also still alive in its container at
+takeover time (its 472347 KEY_DONE 21:18:02Z and the 460942
+legal/gate/third writes are not attributable to any 2112z
+process). Up to four concurrent writers measured the same
+keys 21:14-21:31Z. All 2112z runners and workers were killed
+21:30:44-21:31:30Z (verified by /proc cmdline scan); foreign
+writes ceased by ~21:31Z. Concurrent duplicate blocks are
+node-exact but break the fixed audit (pp-rows != 4), so
+dedup with node-exactness verification was applied before
+publish: gate-472347.txt (pp1 x3 walls 169/208/227, pp2 x3
+217/220/225, pp3 x3 212/212/226, pp4 x2 227/228, all
+node-exact 5,615,693; polluted original preserved as
+gate-472347.txt.multiwriter-full), done-472347.txt (3 KEY_DONE
+lines 21:18:02/21:28:36/21:30:05 -> 1) and done-460942.txt
+(2 identical 21:30:17 lines -> 1). The 11 duplicate 472347
+gate passes all reproducing 5,615,693 nodes byte-exact are
+themselves a cross-writer determinism witness. 480698 is
+mid-key (pp1 x3 / pp2 x3 node-exact 10,030,621, a third A row
+11,912,053, pp3/pp4/third B being completed by a single 2112z
+worker since 21:37Z; dedup + publish at the next ck);
+446129 carries stray header-only lines from killed workers
+(0 replay rows, resume-safe) and one spurious legal-mismatch
+entry (read-during-write race; the legal probe is valid,
+derived=114=114).
+
+37/63 done, all LOSS(2), fixed audit 37/37 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New: 472347 (LOSS(2) @15M
+standard clean: gate 4/4 node-exact 5,615,693; third pair
+6,534,316/3,549,166 clean; legal 96) and 460942 (LOSS(2)
+@15M standard clean: gate 4/4 node-exact 3,543,653; third
+pair 4,076,872/2,293,179 clean; legal 110). 26 keys
+remaining. Protocol amendments for all lanes (P1 /proc-verified
+launches, P2 >= 5 min liveness watch before takeover, P3
+single-runner invariant, P4 dedup-before-publish) are
+published at
+research/log/2026-12-30-2140z-n11-14672-multiwriter-incident.md.
+
+## Dual-key cross-kit determinism xcheck (2140z, 2112z lane)
+
+All 6 of the 7 serves-classes dual keys with published partner
+measurements reproduce byte-exact (nodes, result, legal, third
+nodes, ttOverwrites; only wall_s differs) across kits,
+containers and dates: 350105 {12124} gate 6,755,653 / third
+8,085,337 ttOv 3,891,219 (12124 kit 1230z-20261229); 461613
+{13397} 4,000,098 / 4,606,499 ttOv 646,765 (0150z-20261220);
+378049 {10738} 4,823,257 / 5,604,533 ttOv 1,456,661
+(0615z-20261221); 284134 {7869} 8,730,378 / 10,425,025 ttOv
+6,230,721 (1117z-20261223); 145069 {6397} 5,514,417 /
+6,468,500 ttOv 2,281,948 (2325z-20261221); 252005 {9355}
+4,881,993 / 5,733,404 ttOv 1,574,995 (1259z-20261223). The
+7th dual key 179255 {4763} is not in the published 4763 keyset
+(no witness possible; disclosed at stake time). This closes
+the dual-key disclosure loop in both directions, including
+the 350105 {12124,14672} witness the 12124 claim required.
+
 14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
