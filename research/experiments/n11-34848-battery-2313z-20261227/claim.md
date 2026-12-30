@@ -1195,3 +1195,28 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## 45th-wave recovery note (0500z long-term lane, 2026-12-30 ~06:05Z)
+
+- Env reset (~06:00Z, 45th wave) killed the sandbox: runner
+  r27 (pid 35218, launched 05:26:31Z) and the entire local
+  work tree were lost. Published state (takeover17 stake
+  4efa294b, evidence 2e6737f5, ck62 89e09b2b -> 58/62) is
+  safe on main; this note re-establishes lane ownership
+  within the 120-min bar (expires ~07:03Z from stake
+  05:03:07Z).
+- Lost in-flight (unpublished, resume-safe cold, no
+  evidence loss): 623813 (BATTERY30M b1-b4 @30M running
+  since 05:41:24Z, ~19 of ~44 min elapsed; INDET-at-15M
+  per r24/r25/r26 precedent), 36389 (gate pp passes
+  running since 05:49:29Z), 257222 and 150622 (not yet
+  started). All four keys will be re-measured cold by the
+  relaunched runner; the deterministic engine makes the
+  partials resume-safe (412106/383893/323428-c2 cross-wave
+  precedents).
+- Plan: functional re-bridge -> k18cal RECOVERY bracket ->
+  fixed audit 58/58 -> runner r28 relaunch (623813 +
+  36389 cold, then 257222, 150622) -> recovery evidence
+  publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

@@ -938,3 +938,15 @@
   empty board UNKNOWN; verdicts NOT consumed;
   adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 0500z lane - 34848 45th-wave recovery note
+
+- Env reset ~06:00Z killed runner r27 and the local work
+  tree. Published 58/62 safe. Lost in-flight (resume-safe
+  cold): 623813 (30M battery, ~19/44 min), 36389 (gate
+  running), 257222, 150622 (not started). Recovery:
+  re-bridge -> k18cal RECOVERY bracket -> audit 58/58 ->
+  runner r28 relaunch cold. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive
+  right.
