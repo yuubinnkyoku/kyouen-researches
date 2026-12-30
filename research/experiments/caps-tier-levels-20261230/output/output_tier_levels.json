@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "kit": "caps-tier-levels-20261230",
+  "claim": "K8181: small-j closed forms (D2,D3>0), tier-suffix corollary, level identities, level-monotonicity criterion (proved); LM/RM observations",
+  "gates": {
+    "H1_engine_regression": {
+      "checked": 816,
+      "failures": 0
+    },
+    "H2_D2_closed_form": {
+      "failures": 0
+    },
+    "H3_D3_closed_form": {
+      "failures": 0
+    },
+    "H4_positivity": {
+      "failures": 0
+    },
+    "H5_ladder_strict_decreasing_j": {
+      "failures": 0
+    },
+    "H6_level_identities": {
+      "checked": 10692,
+      "failures": 0
+    },
+    "H7_criterion": {
+      "hypothesis_cases": 27276,
+      "failures": 0
+    },
+    "H8_LM_observation": {
+      "tier_members_checked": 53361,
+      "violations": 0
+    },
+    "H9_region_map_observation": {
+      "spot_failures": 0,
+      "examples": []
+    },
+    "H10_K8179_regression": {
+      "failures": 0
+    }
+  }
+}
