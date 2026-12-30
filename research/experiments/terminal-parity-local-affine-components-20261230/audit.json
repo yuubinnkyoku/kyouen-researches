@@ -1,0 +1,293 @@
+{
+  "fixed27": {
+    "child": {
+      "cases": 323,
+      "hits": {
+        "base": 60,
+        "comp": 116,
+        "comp:8": 123,
+        "patch": 156,
+        "patchfast": 156,
+        "poly:32": 123,
+        "poly:8": 122,
+        "struct": 110
+      },
+      "states": 20285,
+      "work": {
+        "base": {},
+        "comp": {
+          "opaque_rows": 1808
+        },
+        "comp:8": {
+          "expanded_components": 798,
+          "opaque_rows": 1010
+        },
+        "patch": {
+          "assignments": 701142,
+          "patches": 3793
+        },
+        "patchfast": {
+          "patches": 3793,
+          "safe_nodes": 71414
+        },
+        "poly:32": {
+          "aborted": 113,
+          "factors": 9811,
+          "polyrows": 1983
+        },
+        "poly:8": {
+          "aborted": 1123,
+          "factors": 7986,
+          "polyrows": 972
+        },
+        "struct": {}
+      }
+    },
+    "root": {
+      "cases": 27,
+      "hits": {
+        "base": 0,
+        "comp": 1,
+        "comp:8": 1,
+        "patch": 3,
+        "patchfast": 3,
+        "poly:32": 1,
+        "poly:8": 1,
+        "struct": 1
+      },
+      "states": 6367,
+      "work": {
+        "base": {},
+        "comp": {
+          "opaque_rows": 302
+        },
+        "comp:8": {
+          "expanded_components": 75,
+          "opaque_rows": 227
+        },
+        "patch": {
+          "assignments": 90892,
+          "patches": 420
+        },
+        "patchfast": {
+          "patches": 420,
+          "safe_nodes": 9163
+        },
+        "poly:32": {
+          "aborted": 63,
+          "factors": 1922,
+          "polyrows": 256
+        },
+        "poly:8": {
+          "aborted": 239,
+          "factors": 1340,
+          "polyrows": 80
+        },
+        "struct": {}
+      }
+    }
+  },
+  "fresh36": {
+    "child": {
+      "cases": 407,
+      "hits": {
+        "base": 103,
+        "comp": 181,
+        "comp:8": 193,
+        "patch": 248,
+        "patchfast": 248,
+        "poly:32": 196,
+        "poly:8": 190,
+        "struct": 172
+      },
+      "states": 12258,
+      "work": {
+        "base": {},
+        "comp": {
+          "opaque_rows": 1776
+        },
+        "comp:8": {
+          "expanded_components": 816,
+          "opaque_rows": 960
+        },
+        "patch": {
+          "assignments": 454444,
+          "patches": 2713
+        },
+        "patchfast": {
+          "patches": 2713,
+          "safe_nodes": 41489
+        },
+        "poly:32": {
+          "aborted": 93,
+          "factors": 10533,
+          "polyrows": 1971
+        },
+        "poly:8": {
+          "aborted": 1145,
+          "factors": 8551,
+          "polyrows": 917
+        },
+        "struct": {}
+      }
+    },
+    "root": {
+      "cases": 36,
+      "hits": {
+        "base": 0,
+        "comp": 4,
+        "comp:8": 4,
+        "patch": 7,
+        "patchfast": 7,
+        "poly:32": 4,
+        "poly:8": 4,
+        "struct": 3
+      },
+      "states": 4471,
+      "work": {
+        "base": {},
+        "comp": {
+          "opaque_rows": 378
+        },
+        "comp:8": {
+          "expanded_components": 99,
+          "opaque_rows": 279
+        },
+        "patch": {
+          "assignments": 70342,
+          "patches": 345
+        },
+        "patchfast": {
+          "patches": 345,
+          "safe_nodes": 6304
+        },
+        "poly:32": {
+          "aborted": 105,
+          "factors": 2785,
+          "polyrows": 286
+        },
+        "poly:8": {
+          "aborted": 301,
+          "factors": 1805,
+          "polyrows": 90
+        },
+        "struct": {}
+      }
+    }
+  },
+  "holdout36": {
+    "child": {
+      "cases": 426,
+      "hits": {
+        "base": 91,
+        "comp": 162,
+        "comp:8": 172,
+        "patch": 216,
+        "patchfast": 216,
+        "poly:32": 174,
+        "poly:8": 171,
+        "struct": 155
+      },
+      "states": 18914,
+      "work": {
+        "base": {},
+        "comp": {
+          "opaque_rows": 2521
+        },
+        "comp:8": {
+          "expanded_components": 953,
+          "opaque_rows": 1568
+        },
+        "patch": {
+          "assignments": 591964,
+          "patches": 3115
+        },
+        "patchfast": {
+          "patches": 3115,
+          "safe_nodes": 51144
+        },
+        "poly:32": {
+          "aborted": 314,
+          "factors": 16348,
+          "polyrows": 2386
+        },
+        "poly:8": {
+          "aborted": 1806,
+          "factors": 11725,
+          "polyrows": 889
+        },
+        "struct": {}
+      }
+    },
+    "root": {
+      "cases": 36,
+      "hits": {
+        "base": 0,
+        "comp": 5,
+        "comp:8": 7,
+        "patch": 10,
+        "patchfast": 10,
+        "poly:32": 7,
+        "poly:8": 7,
+        "struct": 5
+      },
+      "states": 6435,
+      "work": {
+        "base": {},
+        "comp": {
+          "opaque_rows": 403
+        },
+        "comp:8": {
+          "expanded_components": 99,
+          "opaque_rows": 304
+        },
+        "patch": {
+          "assignments": 53996,
+          "patches": 254
+        },
+        "patchfast": {
+          "patches": 254,
+          "safe_nodes": 4383
+        },
+        "poly:32": {
+          "aborted": 158,
+          "factors": 3144,
+          "polyrows": 239
+        },
+        "poly:8": {
+          "aborted": 324,
+          "factors": 1830,
+          "polyrows": 73
+        },
+        "struct": {}
+      }
+    }
+  },
+  "states": 68730,
+  "triangle_chain": [
+    [
+      2,
+      15
+    ],
+    [
+      3,
+      57
+    ],
+    [
+      4,
+      216
+    ],
+    [
+      5,
+      819
+    ],
+    [
+      6,
+      3105
+    ],
+    [
+      7,
+      11772
+    ]
+  ]
+}
