@@ -1427,3 +1427,30 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## ck31 (1803z lane, 20:03Z) - RESULTS
+
+- +323308 LOSS(2) @15M third-escalation (r24 cold): gate
+  pp1-pp4 node-exact 13,343,748 4/4 result=2, third A/B
+  @15M pair-identical INDET runlimit:cap nodes 15,000,001
+  ttHits 7,386,229, escalated A30/B30 @30M pair-identical
+  result=2 nodes 16,048,913 (ttHits 7,946,517) clean,
+  legal 101==101. KEY_DONE 19:54:23Z (321644 KEY_DONE
+  26s earlier; per-key publish order kept as measured,
+  both raws published back-to-back in separate commits).
+- Cross-wave determinism witness: the A/B @15M ttHits
+  7,386,229 pair is node-exact with the wave-lost r22/r23
+  partial disclosed at ck30 - the 55th-wave in-flight loss
+  is fully recovered cold. The audit log for this ck was
+  run after both KEY_DONEs and therefore shows 38 done
+  markers (321644 is published as ck32 next).
+- Fixed audit 38/38 PASS 0 FAIL (audit-ck31-1803z.log). ->
+  37/63 = 32 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 4 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308), WIN 0.
+- Runner r24 continues: 322051 + 322441 in flight. 25 keys
+  remain. Publish-as-you-go.
+- 9399 measurement ownership stays 1803z lane; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
