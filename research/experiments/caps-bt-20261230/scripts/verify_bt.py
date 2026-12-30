@@ -1,0 +1,271 @@
+#!/usr/bin/env python3
+# fail-closed verifier for caps-bt-20261230 (K8118 session).
+# stdlib only. Gates:
+#   X0  MANIFEST.sha256 hashes
+#   X1  t_d table integrity (d=3..3000, diffs {3,4}, anchors)
+#   X2  exact integer boundary recheck (all d=3..600 + 18 spots in 601..3000)
+#   X3  rational e-bounds + ConjBT-pure refutation (pair d=10/1279, exact)
+#   X4  alpha-feasible interval edges (exact rationals 4361/1269, 5282/1537)
+#   X5  beta-interval collapse scan at alpha=2e-2 (first empty at D=1279)
+#   X6  K8111 midpoint-beta mismatch set {1011,1279,2012,2280,2548}
+#   X7  3-term closed-form model: 0 mismatches on d=3..3000
+#   X8  4-term closed-form model: 0 mismatches
+#   X9  threshold-condition coefficient equations vanish at closed forms
+#   X10 high-precision T(d) residuals <= 3/d^4 (closed-form 5-term model)
+import sys, json, math, time, hashlib, os
+from fractions import Fraction
+from decimal import Decimal, getcontext, ROUND_CEILING, ROUND_FLOOR
+
+sys.set_int_max_str_digits(0)
+getcontext().prec = 60
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # kit root
+T0 = time.time()
+RESULTS = {"gates": [], "all_pass": True}
+
+def gate(name, ok, detail=""):
+    RESULTS["gates"].append({"gate": name, "pass": bool(ok), "detail": str(detail)[:2000]})
+    if not ok:
+        RESULTS["all_pass"] = False
+    print(f"[{'PASS' if ok else 'FAIL'}] {name}: {str(detail)[:300]}")
+
+def C(n, k):
+    if k < 0 or k > n: return 0
+    return math.comb(n, k)
+
+def I_fast(d, t, w):
+    # K8111 G closed form, exact integers
+    N = t*(w-1); n = N - d + 1
+    return 2*(C(N, t) - C(n, t)) - (t-1)*C(n, t-1) - 2*d - t + 3
+
+def dceil(v): return int(v.to_integral_value(rounding=ROUND_CEILING))
+def dfloor(v): return int(v.to_integral_value(rounding=ROUND_FLOOR))
+
+# ---------- published t_d(d) d=3..600 (K8111 X16 expected tables) ----------
+td_small = {3:7,4:11,5:14,6:18,7:21,8:25,9:28,10:31,11:35,12:38,13:42,14:45,
+            15:49,16:52,17:56,18:59,19:62,20:66,21:69,22:73,23:76,24:80}
+exp25_150 = [83,86,90,93,97,100,104,107,111,114,117,121,124,128,131,135,138,141,145,148,152,155,159,162,166,169,172,176,179,183,186,190,193,196,200,203,207,210,214,217,221,224,227,231,234,238,241,245,248,251,255,258,262,265,269,272,275,279,282,286,289,293,296,300,303,306,310,313,317,320,324,327,330,334,337,341,344,348,351,355,358,361,365,368,372,375,379,382,385,389,392,396,399,403,406,410,413,416,420,423,427,430,434,437,440,444,447,451,454,458,461,465,468,471,475,478,482,485,489,492,495,499,502,506,509,513]
+exp151_600 = [516, 519, 523, 526, 530, 533, 537, 540, 544, 547, 550, 554, 557, 561, 564, 568, 571, 574, 578, 581, 585, 588, 592, 595, 599, 602, 605, 609, 612, 616, 619, 623, 626, 629, 633, 636, 640, 643, 647, 650, 654, 657, 660, 664, 667, 671, 674, 678, 681, 684, 688, 691, 695, 698, 702, 705, 709, 712, 715, 719, 722, 726, 729, 733, 736, 739, 743, 746, 750, 753, 757, 760, 763, 767, 770, 774, 777, 781, 784, 788, 791, 794, 798, 801, 805, 808, 812, 815, 818, 822, 825, 829, 832, 836, 839, 843, 846, 849, 853, 856, 860, 863, 867, 870, 873, 877, 880, 884, 887, 891, 894, 898, 901, 904, 908, 911, 915, 918, 922, 925, 928, 932, 935, 939, 942, 946, 949, 952, 956, 959, 963, 966, 970, 973, 977, 980, 983, 987, 990, 994, 997, 1001, 1004, 1007, 1011, 1014, 1018, 1021, 1025, 1028, 1032, 1035, 1038, 1042, 1045, 1049, 1052, 1056, 1059, 1062, 1066, 1069, 1073, 1076, 1080, 1083, 1087, 1090, 1093, 1097, 1100, 1104, 1107, 1111, 1114, 1117, 1121, 1124, 1128, 1131, 1135, 1138, 1142, 1145, 1148, 1152, 1155, 1159, 1162, 1166, 1169, 1172, 1176, 1179, 1183, 1186, 1190, 1193, 1196, 1200, 1203, 1207, 1210, 1214, 1217, 1221, 1224, 1227, 1231, 1234, 1238, 1241, 1245, 1248, 1251, 1255, 1258, 1262, 1265, 1269, 1272, 1276, 1279, 1282, 1286, 1289, 1293, 1296, 1300, 1303, 1306, 1310, 1313, 1317, 1320, 1324, 1327, 1331, 1334, 1337, 1341, 1344, 1348, 1351, 1355, 1358, 1361, 1365, 1368, 1372, 1375, 1379, 1382, 1386, 1389, 1392, 1396, 1399, 1403, 1406, 1410, 1413, 1416, 1420, 1423, 1427, 1430, 1434, 1437, 1440, 1444, 1447, 1451, 1454, 1458, 1461, 1465, 1468, 1471, 1475, 1478, 1482, 1485, 1489, 1492, 1495, 1499, 1502, 1506, 1509, 1513, 1516, 1520, 1523, 1526, 1530, 1533, 1537, 1540, 1544, 1547, 1550, 1554, 1557, 1561, 1564, 1568, 1571, 1575, 1578, 1581, 1585, 1588, 1592, 1595, 1599, 1602, 1605, 1609, 1612, 1616, 1619, 1623, 1626, 1630, 1633, 1636, 1640, 1643, 1647, 1650, 1654, 1657, 1660, 1664, 1667, 1671, 1674, 1678, 1681, 1684, 1688, 1691, 1695, 1698, 1702, 1705, 1709, 1712, 1715, 1719, 1722, 1726, 1729, 1733, 1736, 1739, 1743, 1746, 1750, 1753, 1757, 1760, 1764, 1767, 1770, 1774, 1777, 1781, 1784, 1788, 1791, 1794, 1798, 1801, 1805, 1808, 1812, 1815, 1819, 1822, 1825, 1829, 1832, 1836, 1839, 1843, 1846, 1849, 1853, 1856, 1860, 1863, 1867, 1870, 1873, 1877, 1880, 1884, 1887, 1891, 1894, 1898, 1901, 1904, 1908, 1911, 1915, 1918, 1922, 1925, 1928, 1932, 1935, 1939, 1942, 1946, 1949, 1953, 1956, 1959, 1963, 1966, 1970, 1973, 1977, 1980, 1983, 1987, 1990, 1994, 1997, 2001, 2004, 2008, 2011, 2014, 2018, 2021, 2025, 2028, 2032, 2035, 2038, 2042, 2045, 2049, 2052, 2056, 2059]
+td_pub = dict(td_small)
+for i, d in enumerate(range(25, 151)): td_pub[d] = exp25_150[i]
+for i, d in enumerate(range(151, 601)): td_pub[d] = exp151_600[i]
+assert len(td_pub) == 598 and td_pub[600] == 2059
+
+# ---------- load kit table ----------
+with open(os.path.join(HERE, "output", "td_d601_3000.json")) as f:
+    td_ext_raw = json.load(f)
+td_all = dict(td_pub)
+for k, v in td_ext_raw.items():
+    td_all[int(k)] = int(v)
+
+# ---------- X0: manifest ----------
+x0 = True; det = []
+for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py",
+            "output/td_d601_3000.json", "output/T_grid.json"]:
+    p = os.path.join(HERE, rel)
+    h = hashlib.sha256(open(p, "rb").read()).hexdigest()
+    mf = os.path.join(HERE, "MANIFEST.sha256")
+    want = None
+    for line in open(mf):
+        w, r = line.split()
+        if r == rel: want = w
+    if want != h:
+        x0 = False; det.append(rel)
+gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "5 files ok")
+
+# ---------- X1: table integrity ----------
+x1 = True
+ks = sorted(td_ext_raw, key=int)
+if ks != [str(d) for d in range(601, 3001)]:
+    x1 = False; det = f"keys not 601..3000 ({len(ks)})"
+else:
+    diffs = sorted({td_all[d+1]-td_all[d] for d in range(3, 3000)})
+    anchors = (td_all[10] == 31 and td_all[601] == 2063 and td_all[1279] == 4393
+               and td_all[3000] == 10307 and td_all[2548] == 8754)
+    x1 = (diffs == [3, 4]) and anchors
+    det = f"diffs={diffs} anchors_ok={anchors} n={len(td_all)}"
+gate("X1_table", x1, det)
+
+# ---------- X2: exact boundary recheck ----------
+x2 = True; bad = []
+t_start = time.time()
+for d in range(3, 601):
+    t = td_all[d]
+    if not (I_fast(d, t-1, d) > 0 and I_fast(d, t, d) < 0):
+        bad.append(d)
+spots = [601, 602, 700, 800, 900, 1000, 1011, 1100, 1279, 1280, 1547,
+         2000, 2012, 2280, 2548, 2816, 2900, 3000]
+for d in spots:
+    t = td_all[d]
+    if not (I_fast(d, t-1, d) > 0 and I_fast(d, t, d) < 0):
+        bad.append(d)
+gate("X2_exact_boundary", x2 and not bad,
+      f"d=3..600 all + {len(spots)} spots, strict I(t-1)>0 & I(t)<0, bad={bad[:10]}, {time.time()-t_start:.1f}s")
+
+# ---------- X3: rational e-bounds + refutation ----------
+x3 = True
+S = sum((Fraction(1, math.factorial(k)) for k in range(0, 41)), Fraction(0))
+tail = Fraction(42, 41*math.factorial(41))   # R_40 < 42/(41*41!)
+e_lo = S; e_hi = S + tail
+# tail domination: 1/(k+1)! <= 1/(42*k!) for k >= 41
+dom = all(k+1 >= 42 for k in range(41, 2000))
+al_lo = 2*(e_lo - 1); al_hi = 2*(e_hi - 1)
+# refutation: at alpha = 2e-2, pair (10,1279) beta-intervals disjoint since 1269*alpha < 4361
+ref = 1269*al_hi < 4361
+margin = 4361 - 1269*al_hi
+# 2e-2 < 4361/1269 (alpha below the feasible lower edge)
+below = al_hi < Fraction(4361, 1269)
+gate("X3_refutation", x3 and dom and ref and below,
+     f"1269*(2e_hi-2)={float(1269*al_hi):.9f} < 4361 (margin {float(margin):.6f}); "
+     f"2e-2 < 4361/1269 = {float(Fraction(4361,1269)):.16f}; tail_domination={dom}")
+
+# ---------- X4: alpha-feasible interval edges ----------
+x4 = True; det = []
+EDGE_LO = Fraction(4361, 1269)   # binding pair (10, 1279)
+EDGE_HI = Fraction(5282, 1537)   # binding pair (1279, 2816)
+def feasible(alpha, dmax=3000):
+    lo = max(Fraction(td_all[d]-1) - alpha*d for d in range(3, dmax+1))
+    hi = min(Fraction(td_all[d]) - alpha*d for d in range(3, dmax+1))
+    return lo < hi, lo, hi
+# pair infeasibility at/below EDGE_LO: intervals (30-10a, 31-10a], (4392-1279a, 4393-1279a]
+a = EDGE_LO
+pair_disjoint = (4392 - 1279*a >= 31 - 10*a)
+f_in_lo, _, _ = feasible(EDGE_LO + Fraction(1, 10**9))
+# at EDGE_HI: pair (1279, 2816) disjoint (d=1279 interval above d=2816's); just below: feasible
+b = EDGE_HI
+pair_disjoint_hi = (td_all[1279] - 1 - b*1279 >= td_all[2816] - b*2816)
+f_in_hi, _, _ = feasible(EDGE_HI - Fraction(1, 10**9))
+# scan 10 interior rational points
+scan_ok = True
+width = EDGE_HI - EDGE_LO
+for k in range(1, 10):
+    fk, _, _ = feasible(EDGE_LO + width*Fraction(k, 10))
+    if not fk: scan_ok = False
+x4 = pair_disjoint and f_in_lo and pair_disjoint_hi and f_in_hi and scan_ok
+gate("X4_alpha_interval", x4,
+     f"edges (4361/1269, 5282/1537) open both ends; pair(10,1279) disjoint at lo edge={pair_disjoint}; "
+     f"feasible lo+1e-9={f_in_lo}; pair(1279,2816) disjoint at hi edge={pair_disjoint_hi}; "
+     f"feasible hi-1e-9={f_in_hi}; interior scan 9pts={scan_ok}")
+
+# ---------- X5: collapse scan at alpha = 2e-2 ----------
+x5 = True; det = []
+def empty_at_2em2(dmax):
+    # sufficient for EMPTY: max_d(t-1-al_hi*d) >= min_d(t-al_lo*d)
+    lo = max(Fraction(td_all[d]-1) - al_hi*d for d in range(3, dmax+1))
+    hi = min(Fraction(td_all[d]) - al_lo*d for d in range(3, dmax+1))
+    return lo >= hi
+def nonempty_at_2em2(dmax):
+    # sufficient for NONEMPTY: max_d(t-1-al_lo*d) < min_d(t-al_hi*d)
+    lo = max(Fraction(td_all[d]-1) - al_lo*d for d in range(3, dmax+1))
+    hi = min(Fraction(td_all[d]) - al_hi*d for d in range(3, dmax+1))
+    return lo < hi
+for D in [600, 1000, 1278, 1279, 1280, 1500, 2000, 2500, 3000]:
+    if D <= 1278:
+        ok = nonempty_at_2em2(D)
+        det.append(f"D={D}:nonempty={ok}")
+        if not ok: x5 = False
+    else:
+        ok = empty_at_2em2(D)
+        det.append(f"D={D}:empty={ok}")
+        if not ok: x5 = False
+gate("X5_collapse", x5, "; ".join(det))
+
+# ---------- closed forms (Decimal) ----------
+E = (Decimal(S.numerator)/Decimal(S.denominator)
+     + Decimal(tail.numerator)/Decimal(tail.denominator)/2)   # |E - e| < 1.6e-51
+E_LO = Decimal(S.numerator)/Decimal(S.denominator)
+E_HI = E_LO + Decimal(tail.numerator)/Decimal(tail.denominator)
+def closed_forms(e):
+    al = 2*(e-1)
+    ta = (-15*e + 8 + 6*e**2)/(2 - 2*e)
+    ga = e*(-4*e**3 + 12*e**2 - 19*e + 5)/(48*(e-1)**3)
+    de = e*(-278*e**3 - 24*e**5 - 167*e + 27 + 334*e**2 + 120*e**4)/(
+        192*(-5*e**4 - 10*e**2 - 1 + 5*e + e**5 + 10*e**3))
+    ep = e*(-196408*e**5 - 8848*e**7 - 389773*e**3 - 66615*e + 6961 + 230747*e**2
+            + 360200*e**4 + 61936*e**6)/(
+        46080*(-7*e**6 - 35*e**4 - 21*e**2 - 1 + 7*e + 35*e**3 + e**7 + 21*e**5))
+    return al, ta, ga, de, ep
+
+# ---------- X6: midpoint-beta mismatch set ----------
+x6 = True
+for name, e in [("lo", E_LO), ("hi", E_HI)]:
+    al = 2*(e-1)
+    lo600 = max(Decimal(td_all[d]-1) - al*d for d in range(3, 601))
+    hi600 = min(Decimal(td_all[d]) - al*d for d in range(3, 601))
+    bmid = (lo600 + hi600)/2
+    mis = [d for d in range(3, 3001) if dceil(al*d + bmid) != td_all[d]]
+    if mis != [1011, 1279, 2012, 2280, 2548]:
+        x6 = False
+gate("X6_midpoint_mismatches", x6,
+     f"set {{1011,1279,2012,2280,2548}} stable at e_lo and e_hi (beta_mid={str(bmid)[:20]})")
+
+# ---------- X7/X8: 3-term and 4-term closed-form models ----------
+def model_mismatches(e, terms):
+    al, ta, ga, de, _ = closed_forms(e)
+    mis = []
+    worst = (None, Decimal(99))
+    for d in range(3, 3001):
+        v = al*d + ta + ga/Decimal(d)
+        if terms >= 4:
+            v += de/Decimal(d*d)
+        if dceil(v) != td_all[d]:
+            mis.append(d)
+        fr = v - dfloor(v)
+        m = min(fr, 1-fr)
+        if m < worst[1]: worst = (d, m)
+    return mis, worst
+mis3, worst3 = model_mismatches(E_LO, 3)
+mis3b, _ = model_mismatches(E_HI, 3)
+gate("X7_model3", not mis3 and not mis3b,
+     f"0 mismatches d=3..3000 at e_lo and e_hi; min margin {float(worst3[1]):.3e} at d={worst3[0]}")
+mis4, worst4 = model_mismatches(E_LO, 4)
+mis4b, _ = model_mismatches(E_HI, 4)
+gate("X8_model4", not mis4 and not mis4b,
+     f"0 mismatches d=3..3000 at e_lo and e_hi; min margin {float(worst4[1]):.3e} at d={worst4[0]}")
+
+# ---------- X9: coefficient equations vanish ----------
+getcontext().prec = 80
+def g_coeffs(e):
+    al, ta, ga, de, ep = closed_forms(e)
+    g_m1 = -al - 2 + 2*e
+    g0 = -(al*ta - 5*al + 3*e*al - 2 + e)/al
+    g1 = -(12*al**2*ga + e*al**2 - 18*e*al + 48*al - 12*e*ta + 24*ta + e)/(12*al**2)
+    g2 = -(24*al**3*de + 3*e*al**3 - e*al**2 - 24*e*al*ga + 48*al*ga - 96*al*ta
+           + 36*e*al*ta - 3*e*al - 48*ta**2 + 24*e*ta**2 - 4*e*ta + e)/(24*al**3)
+    g3 = -(2880*al**4*ep + 553*e*al**4 - 180*e*al**3 - 2880*e*al**2*de + 5760*al**2*de
+           - 11520*al**2*ga + 4320*e*al**2*ga + 120*e*al**2*ta - 490*e*al**2
+           - 11520*al*ga*ta + 5760*e*al*ga*ta - 480*e*al*ga - 4320*e*al*ta**2
+           + 11520*al*ta**2 + 720*e*al*ta - 180*e*al - 2880*e*ta**3 + 5760*ta**3
+           + 720*e*ta**2 - 360*e*ta + 73*e)/(2880*al**4)
+    return [g_m1, g0, g1, g2, g3]
+e80 = (Decimal(S.numerator)/Decimal(S.denominator)
+       + Decimal(tail.numerator)/Decimal(tail.denominator)/2)
+gs = g_coeffs(e80)
+mx = max(abs(g) for g in gs)
+gate("X9_coeff_eqns", mx < Decimal("1e-50"),
+     f"max |g_i| at closed forms = {float(mx):.2e} (threshold condition to O(d^-4))")
+
+# ---------- X10: T_grid residuals ----------
+with open(os.path.join(HERE, "output", "T_grid.json")) as f:
+    T_grid = json.load(f)
+al, ta, ga, de, ep = closed_forms(e80)
+x10 = True; det = []
+for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
+    d = Decimal(ks); Tv = Decimal(vs)
+    model = al*d + ta + ga/d + de/(d*d) + ep/(d*d*d)
+    res = abs(Tv - model)
+    bound = Decimal(3)/(d**4)
+    det.append(f"d={ks}:|R|={float(res):.2e}")
+    if res > bound: x10 = False
+gate("X10_Tgrid_residuals", x10,
+     "all 13 pts |T(d)-model5| <= 3/d^4; " + "; ".join(det))
+
+# ---------- summary ----------
+RESULTS["runtime_sec"] = round(time.time() - T0, 1)
+RESULTS["td_anchors"] = {"10": 31, "601": 2063, "1279": 4393, "2548": 8754, "3000": 10307}
+RESULTS["alpha_feasible_interval"] = "(4361/1269, 5282/1537)"
+RESULTS["first_collapse_D"] = 1279
+RESULTS["midpoint_mismatches"] = [1011, 1279, 2012, 2280, 2548]
+with open(os.path.join(HERE, "output", "bt_verification.json"), "w") as f:
+    json.dump(RESULTS, f, indent=1)
+print(f"\n{'ALL PASS' if RESULTS['all_pass'] else 'FAILURES PRESENT'} ({RESULTS['runtime_sec']}s)")
+sys.exit(0 if RESULTS["all_pass"] else 1)

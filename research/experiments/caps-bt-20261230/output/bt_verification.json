@@ -1,0 +1,77 @@
+{
+ "gates": [
+  {
+   "gate": "X0_manifest",
+   "pass": true,
+   "detail": "5 files ok"
+  },
+  {
+   "gate": "X1_table",
+   "pass": true,
+   "detail": "diffs=[3, 4] anchors_ok=True n=2998"
+  },
+  {
+   "gate": "X2_exact_boundary",
+   "pass": true,
+   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.6s"
+  },
+  {
+   "gate": "X3_refutation",
+   "pass": true,
+   "detail": "1269*(2e_hi-2)=4360.999280629 < 4361 (margin 0.000719); 2e-2 < 4361/1269 = 3.4365642237982663; tail_domination=True"
+  },
+  {
+   "gate": "X4_alpha_interval",
+   "pass": true,
+   "detail": "edges (4361/1269, 5282/1537) open both ends; pair(10,1279) disjoint at lo edge=True; feasible lo+1e-9=True; pair(1279,2816) disjoint at hi edge=True; feasible hi-1e-9=True; interior scan 9pts=True"
+  },
+  {
+   "gate": "X5_collapse",
+   "pass": true,
+   "detail": "D=600:nonempty=True; D=1000:nonempty=True; D=1278:nonempty=True; D=1279:empty=True; D=1280:empty=True; D=1500:empty=True; D=2000:empty=True; D=2500:empty=True; D=3000:empty=True"
+  },
+  {
+   "gate": "X6_midpoint_mismatches",
+   "pass": true,
+   "detail": "set {1011,1279,2012,2280,2548} stable at e_lo and e_hi (beta_mid=-3.36668680263693914)"
+  },
+  {
+   "gate": "X7_model3",
+   "pass": true,
+   "detail": "0 mismatches d=3..3000 at e_lo and e_hi; min margin 1.564e-04 at d=1547"
+  },
+  {
+   "gate": "X8_model4",
+   "pass": true,
+   "detail": "0 mismatches d=3..3000 at e_lo and e_hi; min margin 1.566e-04 at d=1547"
+  },
+  {
+   "gate": "X9_coeff_eqns",
+   "pass": true,
+   "detail": "max |g_i| at closed forms = 1.23e-78 (threshold condition to O(d^-4))"
+  },
+  {
+   "gate": "X10_Tgrid_residuals",
+   "pass": true,
+   "detail": "all 13 pts |T(d)-model5| <= 3/d^4; d=1000:|R|=8.70e-13; d=2000:|R|=5.44e-14; d=5000:|R|=1.39e-15; d=10000:|R|=8.69e-17; d=20000:|R|=5.43e-18; d=50000:|R|=1.39e-19; d=100000:|R|=8.69e-21; d=200000:|R|=5.43e-22; d=500000:|R|=1.39e-23; d=1000000:|R|=8.69e-25; d=2000000:|R|=5.43e-26; d=5000000:|R|=1.45e-27; d=10000000:|R|=1.35e-28"
+  }
+ ],
+ "all_pass": true,
+ "runtime_sec": 1.8,
+ "td_anchors": {
+  "10": 31,
+  "601": 2063,
+  "1279": 4393,
+  "2548": 8754,
+  "3000": 10307
+ },
+ "alpha_feasible_interval": "(4361/1269, 5282/1537)",
+ "first_collapse_D": 1279,
+ "midpoint_mismatches": [
+  1011,
+  1279,
+  2012,
+  2280,
+  2548
+ ]
+}
