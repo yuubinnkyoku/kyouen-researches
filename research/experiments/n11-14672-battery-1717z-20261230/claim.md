@@ -162,6 +162,20 @@ node-exact 6,133,435; third pair 7,174,776/3,716,493), 472125
 (audit-ck4-1930z.log), 0 WIN rows, STOP_AT_WIN not triggered.
 Only 492458 has needed the 30M battery so far. Runner r2 alive;
 418253 + 492512 in flight; 46 keys remaining.
+## Checkpoint 5 (1946z, 1842z long-term lane)
+
+19/63 done, all LOSS(2), fixed audit 19/19 PASS 0 FAIL. New:
+418253 (first third-escalation of the battery: gate 4/4
+node-exact 13,977,006 @15M, third A/B INDET runlimit:cap ->
+A30/B30 @30M pair-identical 16,632,558/8,304,194 result=2) and
+492512 (standard clean, gate 4/4 node-exact 5,844,402, third
+pair 6,852,967/3,691,869). Env reset #2 (~19:42Z) killed runner
+r2 mid-492493/491998 (their gate pp1-pp2 rows stand, node-exact
+12,164,206 / 4,756,244); r2's kit runner log was lost to the
+sync (repo snapshots preserved). Runner r3 relaunched 19:45:01Z
+(pid 866, maxpar 2, budget 100000s), resuming both partials;
+their fresh rows must match the stood rows node-exact (witnesses
+#3/#4 pending). 0 WIN rows, STOP_AT_WIN not triggered.
 
 14672 measurement ownership: 1842z lane; a foreign publish on
 this battery triggers yield; RELEASED-on-death if no next
