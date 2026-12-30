@@ -1285,3 +1285,22 @@ witnesses. Fixed audit 48/48 PASS 0 FAIL (audit-ck32-1633z.log).
 In flight: 364711 + 343048 (r14 maxpar 2). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+ck33 (1633z long-term lane, r14, 2026-12-30, 17:18Z): +364711
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 9,552,640 result=2, walls 119-130s; third A/B
+pair-identical result=2 nodes 11,220,340 ttHits 5,964,650
+ttOverwrites 7,026,036 clean; legal 103=103 PASS) + 343048
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 5,504,901 result=2, walls 65-73s; third A/B
+pair-identical result=2 nodes 6,479,693 ttHits 3,442,546
+ttOverwrites 2,294,291 clean; legal 108=108 PASS) -> 50/63
+raw-published, 50 LOSS(2), WIN 0. Both are cold re-measures of
+the 53rd-wave in-flight losses (364711 + 343048 were lost in
+early gate phase; no pre-wave numbers existed, so these are
+first-cold measurements). Fixed audit 50/50 PASS 0 FAIL
+(audit-ck33-1633z.log). In flight: 413484 + 413470 (r14 maxpar
+2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
