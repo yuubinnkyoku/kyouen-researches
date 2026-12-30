@@ -1,0 +1,344 @@
+36+36+36 distinct sampled prefixes
+g++ (Debian 14.2.0-19) 14.2.0
+exact cases 7020 rawSlots 222514 cliqueSlots 164172 maxCliqueSlots 32 legal 116416 arcs 205276 addressBijection 164172
+O2 1 fixed27 clique
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.300 3.302 3.122 3.122 1.057 1.055 1.055 1.002
+0 2 4.344 4.341 4.231 4.074 1.024 1.024 1.063 1.040
+1 0 8.454 8.465 7.834 7.783 1.083 1.082 1.085 1.004
+1 2 10.961 10.970 10.557 10.488 1.041 1.042 1.046 1.008
+2 0 39.952 21.890 21.695 21.813 1.848 1.000 1.005 1.001
+2 2 53.096 35.999 33.759 31.971 1.551 1.052 1.131 1.058
+3 0 56.449 35.832 34.960 34.822 1.565 1.006 1.037 1.015
+3 2 78.375 61.112 63.887 59.155 1.230 0.950 1.031 1.086
+O2 1 fixed27 flatbench
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.433 3.112 1.738 2.253 1.838 1.867 1.695 0.947 1.227 1.524
+0 2 4.592 4.080 2.685 3.518 2.834 1.621 1.440 0.946 1.243 1.304
+1 0 9.052 8.058 5.000 4.984 4.614 1.954 1.745 1.084 1.082 1.807
+1 2 12.267 10.836 7.674 8.531 7.417 1.656 1.459 1.033 1.151 1.435
+2 0 21.999 21.504 30.853 13.062 12.217 1.799 1.756 2.528 1.071 1.683
+2 2 45.630 38.478 47.861 33.413 27.104 1.635 1.431 1.738 1.246 1.307
+3 0 43.537 40.953 45.068 26.594 24.078 1.829 1.703 1.880 1.110 1.619
+3 2 80.037 70.769 69.990 64.122 50.736 1.582 1.405 1.377 1.263 1.249
+O2 1 holdout36 clique
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.200 3.196 2.795 2.824 1.142 1.142 1.132 0.988
+0 2 3.663 3.649 3.332 3.252 1.095 1.094 1.121 1.024
+1 0 9.961 9.967 9.613 9.580 1.040 1.040 1.038 1.000
+1 2 12.382 12.367 12.011 11.684 1.031 1.029 1.058 1.028
+2 0 122.232 54.025 56.346 53.017 2.159 0.938 1.005 1.074
+2 2 140.625 77.798 77.169 69.430 1.831 0.995 1.112 1.107
+3 0 136.423 70.889 75.067 69.782 1.819 0.953 1.008 1.060
+3 2 166.082 101.568 107.312 96.677 1.567 0.949 1.044 1.096
+O2 1 holdout36 flatbench
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.182 2.835 1.748 2.554 1.948 1.635 1.455 0.899 1.307 1.250
+0 2 3.708 3.260 2.172 3.225 2.396 1.556 1.367 0.908 1.338 1.162
+1 0 10.062 9.406 4.996 5.730 4.994 2.027 1.896 1.000 1.140 1.762
+1 2 13.142 11.910 7.556 8.968 7.546 1.767 1.590 0.993 1.198 1.477
+2 0 59.627 59.509 103.831 38.791 33.496 1.788 1.765 3.029 1.139 1.578
+2 2 98.648 86.253 122.767 64.438 55.275 1.700 1.515 2.239 1.205 1.443
+3 0 90.143 91.746 122.827 53.925 49.282 1.849 1.829 2.459 1.101 1.667
+3 2 123.162 108.483 135.711 84.883 69.216 1.758 1.555 1.972 1.229 1.419
+O2 1 fresh36.txt clique
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.141 3.147 2.807 2.829 1.116 1.119 1.111 0.994
+0 2 3.687 3.717 3.460 3.309 1.065 1.071 1.117 1.046
+1 0 8.644 8.638 8.351 8.334 1.038 1.038 1.038 1.000
+1 2 10.574 10.633 10.439 10.149 1.013 1.013 1.041 1.025
+2 0 72.904 29.640 31.965 29.615 2.147 0.932 1.001 1.039
+2 2 81.564 40.959 42.087 41.660 1.924 0.973 0.996 1.015
+3 0 87.727 46.191 47.291 45.532 1.861 1.012 1.023 0.998
+3 2 94.827 56.639 59.919 58.167 1.560 0.953 0.992 1.017
+O2 1 fresh36.txt flatbench
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.230 2.849 1.685 2.296 1.838 1.763 1.550 0.917 1.249 1.411
+0 2 3.781 3.312 2.148 2.972 2.326 1.626 1.422 0.923 1.277 1.274
+1 0 8.843 8.210 4.539 5.065 4.498 1.964 1.826 1.003 1.126 1.737
+1 2 11.293 10.140 6.462 7.556 6.503 1.739 1.558 0.995 1.163 1.496
+2 0 32.040 31.860 51.928 16.584 16.243 2.004 1.979 3.320 1.016 1.946
+2 2 44.255 42.602 62.264 29.417 26.527 1.704 1.654 2.449 1.103 1.524
+3 0 50.133 48.193 62.903 27.979 26.895 1.884 1.793 2.317 1.024 1.819
+3 2 82.786 73.262 89.604 56.075 49.048 1.628 1.514 1.785 1.146 1.415
+O2 1 new36.txt clique
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 2.884 2.894 2.544 2.563 1.132 1.135 1.125 0.993
+0 2 3.560 3.560 3.310 3.210 1.072 1.072 1.108 1.031
+1 0 8.091 8.077 7.754 7.715 1.042 1.043 1.046 1.004
+1 2 9.927 9.991 9.847 9.544 1.011 1.020 1.054 1.038
+2 0 81.216 34.897 34.839 35.120 2.231 0.952 0.996 1.019
+2 2 88.525 49.311 54.128 48.194 1.768 0.916 1.001 1.099
+3 0 87.879 47.422 46.961 45.813 1.806 0.977 1.039 1.049
+3 2 117.638 71.063 75.589 72.148 1.527 0.932 1.025 1.023
+O2 1 new36.txt flatbench
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.027 2.624 1.594 2.391 1.814 1.673 1.449 0.878 1.320 1.268
+0 2 3.783 3.242 2.219 3.263 2.474 1.529 1.309 0.896 1.321 1.158
+1 0 8.374 7.720 4.527 4.918 4.322 1.939 1.789 1.039 1.138 1.707
+1 2 10.569 9.523 6.261 7.362 6.301 1.707 1.537 0.999 1.176 1.453
+2 0 33.672 33.487 54.229 16.807 16.633 2.054 2.023 3.265 1.014 2.021
+2 2 50.776 48.972 66.944 33.190 30.257 1.692 1.613 2.243 1.070 1.551
+3 0 47.995 46.494 61.729 26.811 25.352 1.935 1.847 2.473 1.050 1.844
+3 2 80.674 75.112 86.255 55.133 49.426 1.629 1.519 1.745 1.118 1.458
+O2 2 fixed27 clique
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.288 3.276 3.103 3.115 1.057 1.056 1.051 0.995
+0 2 4.338 4.334 4.245 4.088 1.022 1.022 1.058 1.036
+1 0 8.624 8.598 7.896 7.887 1.094 1.089 1.092 0.999
+1 2 11.101 11.117 10.579 10.482 1.052 1.049 1.055 1.003
+2 0 40.505 21.717 22.686 21.553 1.819 0.995 1.015 1.027
+2 2 55.164 40.640 35.829 33.106 1.547 1.084 1.152 1.051
+3 0 64.993 42.331 41.526 41.101 1.516 1.012 1.146 1.049
+3 2 86.495 71.185 71.873 67.218 1.225 0.976 1.012 1.055
+O2 2 fixed27 flatbench
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.357 3.125 1.745 2.340 1.839 1.824 1.698 0.948 1.269 1.437
+0 2 4.595 4.239 2.700 3.636 2.821 1.624 1.502 0.952 1.265 1.290
+1 0 9.006 8.082 5.002 5.138 4.741 1.918 1.717 1.058 1.086 1.752
+1 2 12.257 10.866 7.734 8.724 7.567 1.623 1.431 1.019 1.154 1.401
+2 0 21.980 21.666 30.615 13.059 12.331 1.791 1.754 2.492 1.053 1.692
+2 2 39.357 34.003 42.858 29.593 24.059 1.598 1.434 1.772 1.207 1.322
+3 0 40.471 37.828 41.806 24.702 22.744 1.797 1.694 1.874 1.081 1.660
+3 2 77.576 69.078 68.441 60.995 50.402 1.543 1.390 1.358 1.207 1.284
+O2 2 holdout36 clique
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.137 3.128 2.767 2.812 1.137 1.130 1.110 0.984
+0 2 3.554 3.565 3.300 3.232 1.075 1.076 1.099 1.020
+1 0 9.841 9.887 9.579 9.506 1.031 1.028 1.035 1.008
+1 2 12.292 12.287 12.073 11.760 1.026 1.027 1.058 1.034
+2 0 124.274 56.725 59.358 54.673 2.107 0.949 1.051 1.116
+2 2 149.270 84.723 80.422 76.163 1.823 1.019 1.105 1.039
+3 0 150.055 78.261 78.494 78.113 1.885 0.990 1.009 1.023
+3 2 198.674 125.591 124.183 107.954 1.563 1.033 1.113 1.084
+O2 2 holdout36 flatbench
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.305 2.837 1.752 2.546 1.938 1.707 1.463 0.906 1.314 1.301
+0 2 3.818 3.260 2.154 3.147 2.376 1.609 1.372 0.907 1.327 1.216
+1 0 10.074 9.331 4.945 5.531 4.890 2.069 1.912 1.014 1.132 1.829
+1 2 13.072 11.765 7.269 8.613 7.392 1.788 1.609 0.997 1.169 1.528
+2 0 56.873 57.371 100.337 35.331 31.832 1.831 1.821 3.151 1.123 1.614
+2 2 78.993 74.306 110.262 56.675 47.351 1.687 1.575 2.350 1.224 1.400
+3 0 77.740 74.557 104.773 46.410 41.225 1.844 1.804 2.534 1.110 1.686
+3 2 123.002 112.695 138.664 83.713 69.548 1.763 1.601 1.956 1.226 1.473
+O2 2 fresh36.txt clique
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.098 3.103 2.814 2.819 1.101 1.101 1.101 1.000
+0 2 3.629 3.635 3.439 3.284 1.050 1.056 1.104 1.049
+1 0 8.629 8.635 8.268 8.292 1.045 1.043 1.042 0.999
+1 2 10.645 10.685 10.409 10.180 1.022 1.026 1.047 1.021
+2 0 68.679 31.470 31.559 29.461 2.200 0.991 1.019 1.043
+2 2 87.987 42.758 45.437 43.079 1.897 0.916 1.047 1.051
+3 0 95.464 46.047 47.751 50.751 1.810 0.954 0.949 0.963
+3 2 105.270 64.573 66.714 62.541 1.552 0.979 1.024 1.061
+O2 2 fresh36.txt flatbench
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.232 2.842 1.695 2.333 1.828 1.767 1.552 0.929 1.277 1.382
+0 2 3.771 3.300 2.151 2.999 2.331 1.621 1.417 0.928 1.289 1.256
+1 0 8.911 8.246 4.632 5.194 4.544 1.961 1.819 1.018 1.144 1.713
+1 2 11.318 10.139 6.600 7.664 6.521 1.744 1.566 1.006 1.178 1.476
+2 0 31.777 31.731 54.702 16.845 16.119 2.022 1.996 3.387 1.047 1.921
+2 2 44.983 43.065 62.827 29.460 26.190 1.700 1.672 2.471 1.121 1.530
+3 0 50.197 48.285 65.820 28.983 26.822 1.933 1.812 2.527 1.096 1.748
+3 2 73.664 68.389 81.652 50.600 44.418 1.672 1.527 1.825 1.134 1.470
+O2 2 new36.txt clique
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 2.912 2.929 2.605 2.619 1.117 1.124 1.116 0.995
+0 2 3.800 3.806 3.327 3.279 1.146 1.143 1.160 1.015
+1 0 8.089 8.130 7.775 7.775 1.041 1.044 1.044 1.001
+1 2 10.269 10.284 9.853 9.688 1.042 1.039 1.057 1.012
+2 0 86.658 37.935 36.512 37.695 2.202 0.937 0.999 1.035
+2 2 90.220 49.319 51.529 47.704 1.747 0.975 1.033 1.094
+3 0 81.469 44.338 45.725 44.203 1.790 0.961 0.998 1.036
+3 2 104.900 67.713 70.459 65.199 1.525 0.966 1.058 1.047
+O2 2 new36.txt flatbench
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.070 2.647 1.677 2.396 1.874 1.638 1.413 0.896 1.282 1.279
+0 2 3.803 3.295 2.283 3.300 2.519 1.509 1.309 0.906 1.313 1.151
+1 0 8.377 7.659 4.499 4.985 4.285 1.963 1.795 1.052 1.162 1.690
+1 2 10.430 9.324 6.185 7.273 6.085 1.715 1.536 1.017 1.198 1.434
+2 0 31.452 31.434 51.180 15.334 15.297 2.081 2.068 3.389 1.011 2.074
+2 2 48.693 47.047 64.917 32.382 28.849 1.698 1.623 2.260 1.107 1.528
+3 0 48.801 47.185 62.218 26.752 25.276 1.959 1.892 2.511 1.060 1.871
+3 2 74.828 71.048 82.291 51.921 45.715 1.624 1.549 1.804 1.133 1.435
+O2 3 fixed27 clique
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.289 3.291 3.117 3.123 1.056 1.055 1.051 0.996
+0 2 4.333 4.333 4.255 4.105 1.014 1.017 1.054 1.036
+1 0 8.665 8.664 8.002 7.954 1.089 1.084 1.090 1.004
+1 2 11.120 11.145 10.662 10.576 1.043 1.043 1.053 1.008
+2 0 40.112 21.907 22.040 21.640 1.836 0.989 1.014 1.018
+2 2 53.990 37.138 35.508 32.282 1.555 1.016 1.127 1.109
+3 0 56.631 39.169 37.557 37.424 1.530 1.041 1.051 1.006
+3 2 83.085 65.821 68.297 62.922 1.242 0.996 1.040 1.086
+O2 3 fixed27 flatbench
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.433 3.200 1.751 2.238 1.863 1.844 1.717 0.943 1.204 1.533
+0 2 4.659 4.191 2.680 3.514 2.839 1.641 1.477 0.941 1.238 1.322
+1 0 9.281 8.383 5.133 5.016 4.929 1.905 1.728 1.050 1.032 1.841
+1 2 12.481 11.357 7.702 8.530 7.660 1.639 1.485 1.008 1.121 1.459
+2 0 22.694 21.733 31.731 13.084 12.420 1.845 1.779 2.544 1.048 1.748
+2 2 42.358 36.564 45.718 32.647 26.166 1.599 1.422 1.741 1.209 1.330
+3 0 39.139 37.374 41.007 23.115 21.250 1.845 1.749 1.912 1.065 1.715
+3 2 74.383 65.117 66.733 56.824 46.429 1.586 1.388 1.415 1.201 1.307
+O2 3 holdout36 clique
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.256 3.240 2.849 2.934 1.142 1.138 1.106 0.972
+0 2 3.697 3.685 3.408 3.341 1.084 1.083 1.100 1.019
+1 0 10.101 10.113 9.661 9.675 1.047 1.048 1.045 1.000
+1 2 12.607 12.598 12.334 11.923 1.030 1.029 1.057 1.028
+2 0 118.702 54.745 55.833 52.326 2.159 1.000 1.043 1.050
+2 2 142.015 78.735 77.073 69.901 1.857 1.035 1.140 1.100
+3 0 139.393 72.725 72.555 70.979 1.908 0.988 1.035 1.018
+3 2 167.504 101.627 104.877 96.073 1.596 0.961 1.071 1.083
+O2 3 holdout36 flatbench
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.195 2.849 1.758 2.653 1.968 1.627 1.449 0.894 1.351 1.210
+0 2 3.708 3.260 2.151 3.280 2.410 1.545 1.354 0.893 1.360 1.133
+1 0 10.064 9.389 5.065 5.712 4.901 2.049 1.922 1.034 1.162 1.766
+1 2 13.004 11.892 7.610 8.866 7.520 1.744 1.596 1.000 1.180 1.469
+2 0 59.069 58.991 97.558 37.307 32.468 1.808 1.772 3.018 1.108 1.608
+2 2 92.434 82.169 120.005 65.143 52.403 1.752 1.523 2.299 1.196 1.426
+3 0 87.042 83.954 112.613 51.829 45.520 1.877 1.772 2.497 1.127 1.660
+3 2 120.971 109.203 138.788 87.671 71.860 1.676 1.538 1.937 1.233 1.385
+O2 3 fresh36.txt clique
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 3.205 3.200 2.874 2.878 1.116 1.109 1.111 0.999
+0 2 3.722 3.725 3.514 3.366 1.058 1.060 1.107 1.046
+1 0 8.703 8.742 8.365 8.373 1.040 1.040 1.039 0.998
+1 2 10.741 10.745 10.494 10.226 1.020 1.022 1.048 1.026
+2 0 66.764 29.323 30.958 30.593 2.162 0.944 1.012 1.049
+2 2 74.265 39.180 42.200 39.411 1.843 0.981 1.042 1.041
+3 0 88.233 47.247 46.350 45.819 1.862 1.011 1.026 1.043
+3 2 105.525 68.239 73.059 64.861 1.394 0.934 1.034 1.154
+O2 3 fresh36.txt flatbench
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 3.221 2.854 1.685 2.287 1.835 1.757 1.557 0.919 1.249 1.409
+0 2 3.748 3.320 2.151 2.974 2.321 1.617 1.432 0.926 1.279 1.259
+1 0 8.847 8.253 4.574 5.171 4.540 1.953 1.822 1.004 1.138 1.713
+1 2 11.319 10.208 6.537 7.668 6.608 1.733 1.561 0.990 1.171 1.478
+2 0 31.038 30.812 51.767 16.234 15.647 1.992 1.987 3.351 1.038 1.938
+2 2 45.838 44.781 66.225 29.525 27.383 1.642 1.612 2.429 1.071 1.503
+3 0 50.327 49.031 64.201 28.875 27.019 1.910 1.844 2.478 1.085 1.755
+3 2 80.923 77.925 91.636 57.426 50.277 1.658 1.538 1.801 1.140 1.463
+O2 3 new36.txt clique
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+# group mode us[incumbentDense policy44 clique cliqueLift] paired[dense/clique policy44/clique policy44/cliqueLift clique/cliqueLift]
+0 0 2.901 2.910 2.573 2.574 1.122 1.128 1.131 1.001
+0 2 3.550 3.554 3.304 3.231 1.071 1.073 1.098 1.024
+1 0 8.074 8.078 7.686 7.631 1.053 1.051 1.057 1.008
+1 2 9.918 9.925 9.680 9.344 1.022 1.026 1.066 1.040
+2 0 68.212 30.474 32.207 31.377 2.089 0.953 0.986 1.017
+2 2 82.486 46.016 48.665 45.252 1.749 0.934 0.991 1.040
+3 0 82.510 44.597 45.362 44.516 1.849 0.964 1.002 1.024
+3 2 106.774 65.728 70.631 67.202 1.524 0.946 0.978 1.038
+O2 3 new36.txt flatbench
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+# group mode us[policy44 nestedClique flatSubset flatBound flatClique] paired[policy44/flatClique nestedClique/flatClique flatSubset/flatClique flatBound/flatClique policy44/flatBound]
+0 0 5.101 4.374 2.689 3.971 2.879 1.774 1.519 0.934 1.379 1.292
+0 2 6.146 5.393 3.714 5.492 3.974 1.542 1.359 0.937 1.384 1.115
+1 0 14.006 12.227 7.402 7.997 6.896 2.043 1.778 1.074 1.158 1.758
+1 2 17.153 15.127 10.279 11.794 9.878 1.739 1.532 1.040 1.194 1.459
+2 0 37.695 39.571 65.901 19.186 17.807 2.057 2.049 3.179 1.009 2.021
+2 2 53.460 51.749 70.532 34.679 32.397 1.698 1.634 2.240 1.059 1.519
+3 0 51.401 49.767 64.288 28.497 27.033 1.929 1.906 2.445 1.053 1.830
+3 2 80.302 77.015 87.776 55.368 48.918 1.643 1.546 1.757 1.125 1.454
+exact cases 7020 rawSlots 222514 cliqueSlots 164172 maxCliqueSlots 32 legal 116416 arcs 205276 addressBijection 164172
+UBSan fixed27
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+exact cases 9 rawSlots 3728 cliqueSlots 1064 maxCliqueSlots 288 legal 412 arcs 948 addressBijection 1064
+exact cases 9 rawSlots 82432 cliqueSlots 8426 maxCliqueSlots 2304 legal 1375 arcs 3804 addressBijection 8426
+exact cases 9 rawSlots 1934848 cliqueSlots 71796 maxCliqueSlots 20736 legal 4580 arcs 15533 addressBijection 71796
+UBSan holdout36
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+exact cases 12 rawSlots 1504 cliqueSlots 474 maxCliqueSlots 144 legal 268 arcs 507 addressBijection 474
+exact cases 12 rawSlots 30208 cliqueSlots 4566 maxCliqueSlots 1152 legal 901 arcs 2120 addressBijection 4566
+exact cases 12 rawSlots 5799936 cliqueSlots 143880 maxCliqueSlots 55296 legal 5266 arcs 16287 addressBijection 143880
+UBSan fresh36.txt
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+exact cases 12 rawSlots 1600 cliqueSlots 511 maxCliqueSlots 96 legal 253 arcs 450 addressBijection 511
+exact cases 12 rawSlots 26624 cliqueSlots 3622 maxCliqueSlots 576 legal 938 arcs 2256 addressBijection 3622
+exact cases 12 rawSlots 3506176 cliqueSlots 52665 maxCliqueSlots 15360 legal 3280 arcs 9552 addressBijection 52665
+UBSan new36.txt
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476
+exact cases 12 rawSlots 1408 cliqueSlots 535 maxCliqueSlots 108 legal 290 arcs 558 addressBijection 535
+exact cases 12 rawSlots 25600 cliqueSlots 2790 maxCliqueSlots 480 legal 693 arcs 1518 addressBijection 2790
+exact cases 12 rawSlots 3440640 cliqueSlots 91476 maxCliqueSlots 31104 legal 3405 arcs 9750 addressBijection 91476

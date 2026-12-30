@@ -1,0 +1,136 @@
+{
+  "all_small": {
+    "counts": {
+      "boards": 7020,
+      "raw": 222514,
+      "clique": 164172,
+      "pairjoined": 151065,
+      "mixed": 144023,
+      "legal": 116416,
+      "mixed_reduces": 5832,
+      "mixed_beats_pair": 2107,
+      "mixed_loses_pair": 645
+    },
+    "groups": {
+      "one": 12864,
+      "two": 3080,
+      "edge": 2752
+    }
+  },
+  "family": [
+    {
+      "m": 1,
+      "raw": 8,
+      "mixed": 7,
+      "exhaustive_safe": 7
+    },
+    {
+      "m": 2,
+      "raw": 64,
+      "mixed": 49,
+      "exhaustive_safe": 46
+    },
+    {
+      "m": 3,
+      "raw": 512,
+      "mixed": 343,
+      "exhaustive_safe": 301
+    },
+    {
+      "m": 4,
+      "raw": 4096,
+      "mixed": 2401,
+      "exhaustive_safe": 1969
+    },
+    {
+      "m": 6,
+      "raw": 262144,
+      "mixed": 117649,
+      "exhaustive_safe": null
+    },
+    {
+      "m": 12,
+      "raw": 68719476736,
+      "mixed": 13841287201,
+      "exhaustive_safe": null
+    },
+    {
+      "m": 20,
+      "raw": 1152921504606846976,
+      "mixed": 79792266297612001,
+      "exhaustive_safe": null
+    }
+  ],
+  "fixed27": {
+    "counts": {
+      "boards": 27,
+      "raw": 2021008,
+      "clique": 81286,
+      "pairjoined": 40286,
+      "mixed": 41009,
+      "legal": 6367,
+      "mixed_reduces": 26,
+      "mixed_beats_pair": 0,
+      "mixed_loses_pair": 2
+    },
+    "groups": {
+      "two": 51,
+      "one": 59,
+      "edge": 3
+    }
+  },
+  "holdout36": {
+    "counts": {
+      "boards": 36,
+      "raw": 5831648,
+      "clique": 148920,
+      "pairjoined": 61226,
+      "mixed": 62716,
+      "legal": 6435,
+      "mixed_reduces": 36,
+      "mixed_beats_pair": 3,
+      "mixed_loses_pair": 3
+    },
+    "groups": {
+      "two": 65,
+      "one": 52,
+      "edge": 6
+    }
+  },
+  "oldFresh36": {
+    "counts": {
+      "boards": 36,
+      "raw": 3534400,
+      "clique": 56798,
+      "pairjoined": 26417,
+      "mixed": 26743,
+      "legal": 4471,
+      "mixed_reduces": 36,
+      "mixed_beats_pair": 2,
+      "mixed_loses_pair": 1
+    },
+    "groups": {
+      "two": 61,
+      "one": 59,
+      "edge": 3
+    }
+  },
+  "new36": {
+    "counts": {
+      "boards": 36,
+      "raw": 3467648,
+      "clique": 94801,
+      "pairjoined": 37602,
+      "mixed": 38467,
+      "legal": 4388,
+      "mixed_reduces": 36,
+      "mixed_beats_pair": 1,
+      "mixed_loses_pair": 3
+    },
+    "groups": {
+      "two": 60,
+      "one": 63,
+      "edge": 4
+    }
+  }
+}
