@@ -1133,3 +1133,34 @@ owner's exclusive right.
 - 9399 measurement ownership: 1414z lane; RELEASED-on-death if
   no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch.
+
+
+## takeover13 (1544z long-term lane) - STAKE (16:08Z)
+
+- Orphan takeover: 1414z owner silent since the 52nd-wave recovery
+  note a37b95bb 15:10:36Z (57+ min vs the 5-8 min ck cadence; the
+  disclosed re-bridge -> RECOVERY52 bracket -> fixed audit -> r22
+  relaunch plan remains unexecuted; 1436z-lane takeover20
+  precedent: 57-min silence with an unexecuted recovery plan is an
+  orphan; the 1414z stake declared RELEASED-on-death if no next
+  publish).
+- Pre-push re-check: latest main dff83c27 (2026-12-30T16:05:10Z);
+  no competing claim or 9399 publish since a37b95bb.
+- State at stake: 34/63 done, 34 LOSS(2), WIN 0 (30 @15M standard
+  + 1 @60M supp 323428 + 3 @15M third-escalation records
+  280001/282898/259487). REMAINING 29 keys, head 323308 323377
+  (both r21 in-flight losses at the ~15:08Z env reset, gate
+  partials only, no done markers, resume-safe cold).
+- Plan: functional re-bridge (root docs 6 + input 3 + scripts 11 +
+  per-key raws 136 + raw-k18cal pair 2 = 158, history logs not
+  re-fetched, takeover2-12 precedent) -> engine pins -> k18cal
+  TAKEOVER13 bracket -> fixed audit 34/34 -> runner r22 (323308 +
+  323377 cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  evidence publish. Cold re-measures double as cross-wave
+  determinism witness checks vs the disclosed r21 partial-gate
+  observations.
+- 9399 measurement ownership: 1544z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
