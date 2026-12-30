@@ -122,3 +122,18 @@ viable_rank 223 = 14425@63 from-scratch battery.
   0 FAIL. In flight: 485143, 486158. 11x11 UNKNOWN; verdicts NOT
   consumed; adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 43rd-wave recovery addendum (0245z lane, 2026-12-30 03:48Z)
+
+- Env reset killed runner r1 mid-flight on 485143/486158 (no done
+  markers lost; 6/63 published state intact). Re-bridge 45/45
+  sha256-exact vs the published MANIFEST (14 small files needed
+  proper resource.text extraction - the longest-string extractor
+  picks the 172-char resource.uri on files smaller than that;
+  lesson recorded). k18cal RECOVERY-0350Z PASS (gate 2,794,769
+  node-exact both passes, third 3,206,199/ttOv 66,792 clean). Fixed
+  audit 6/6 PASS on the bridged state. Runner r2 live 03:47:16Z
+  (maxpar 2, STOP_AT_WIN, budget 100000s), 485143+486158 cold,
+  done-marker skip verified. 11x11 UNKNOWN; verdicts NOT consumed;
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
