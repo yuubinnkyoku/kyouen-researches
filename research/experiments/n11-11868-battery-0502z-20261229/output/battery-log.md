@@ -266,3 +266,14 @@
   flight. 3 node processes on 2 cores. 19/63 = 18 LOSS(2) + 1
   INDET-at-30M (409792), WIN 0. 11x11 UNKNOWN; verdicts NOT
   consumed.
+- 09:36:07Z KEY_DONE 74845: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 7,542,868 4/4 result=2 (walls 156-219s
+  co-hosted); third A/B pair-identical 8,985,507 / ttHits
+  4,575,160 clean; legal 104=104. 20/63 done, 19 LOSS(2) + 1
+  INDET-at-30M (409792), WIN 0. supp60 409792 c4 @60M gate done
+  09:39:30Z result=2 nodes 43,490,951 - node-exact with
+  c1/c2/c3, gate 4/4 concordant at 60M (two-impl resolution
+  pending A60/B60 third, A60 in flight). Fixed audit 20/20 PASS
+  0 FAIL (audit-ck20-0908z.log). 409639 pp1-pp3 @15M INDET
+  budget-exact re-derived (walls ~413s), pp4 in flight; 409283
+  launched (r11). 11x11 UNKNOWN; verdicts NOT consumed.
