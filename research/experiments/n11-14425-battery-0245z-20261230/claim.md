@@ -149,3 +149,16 @@ viable_rank 223 = 14425@63 from-scratch battery.
   487924, 488804. 11x11 UNKNOWN; verdicts NOT consumed;
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck5 addendum (0245z lane, 2026-12-30 04:25Z)
+
+- 12/63 done, 12 LOSS(2), WIN 0. 487924 LOSS(2) @15M via third
+  escalation (gate 13,806,755 4/4 res=2; third A/B @15M INDET
+  runlimit:cap 15,000,001; A30/B30 @30M pair-identical 16,644,931
+  res=2 clean; legal 111). 488804 LOSS(2) @15M standard clean cold
+  (gate 5,848,110 4/4 res=2; third A/B pair-identical 6,901,812;
+  legal 106). 488913 LOSS(2) @15M standard clean cold (gate
+  6,751,103 4/4 res=2; third A/B pair-identical 8,014,182; legal
+  106). Fixed audit 12/12 PASS 0 FAIL. In flight: 489047, 489145.
+  11x11 UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
