@@ -3,7 +3,7 @@
   {
    "gate": "X0_manifest",
    "pass": true,
-   "detail": "7 files ok"
+   "detail": "9 files ok"
   },
   {
    "gate": "X1_table",
@@ -13,7 +13,7 @@
   {
    "gate": "X2_exact_boundary",
    "pass": true,
-   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.7s"
+   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.5s"
   },
   {
    "gate": "X3_refutation",
@@ -48,46 +48,46 @@
   {
    "gate": "X9_coeff_eqns",
    "pass": true,
-   "detail": "max |g_i| at closed forms = 1.23e-78 (threshold condition to O(d^-4))"
+   "detail": "max |g_i| at closed forms = 2.14e-78 (threshold condition to O(d^-4))"
   },
   {
    "gate": "X10_Tgrid_residuals",
    "pass": true,
-   "detail": "all 13 pts |T(d)-model5| <= 3/d^4; d=1000:|R|=8.70e-13; d=2000:|R|=5.44e-14; d=5000:|R|=1.39e-15; d=10000:|R|=8.69e-17; d=20000:|R|=5.43e-18; d=50000:|R|=1.39e-19; d=100000:|R|=8.69e-21; d=200000:|R|=5.43e-22; d=500000:|R|=1.39e-23; d=1000000:|R|=8.69e-25; d=2000000:|R|=5.43e-26; d=5000000:|R|=1.45e-27; d=10000000:|R|=1.35e-28"
+   "detail": "all 13 pts |T(d)-model5| <= 3/d^4 on the dps-80 grid (|T80-T50| <= 100 d^3 1e-50); d=1000:|R|=8.70e-13; d=2000:|R|=5.44e-14; d=5000:|R|=1.39e-15; d=10000:|R|=8.69e-17; d=20000:|R|=5.43e-18; d=50000:|R|=1.39e-19; d=100000:|R|=8.69e-21; d=200000:|R|=5.43e-22; d=500000:|R|=1.39e-23; d=1000000:|R|=8.69e-25; d=2000000:|R|=5.43e-26; d=5000000:|R|=1.39e-27; d=10000000:|R|=8.69e-29"
   },
   {
    "gate": "X11_zeta",
    "pass": true,
-   "detail": "max|g_4| at closed forms = 2.52e-77; 6-term |T-model6| <= 3/d^5 on 9 pts d<=5e5 (worst res*d^5 = 1.1615)"
+   "detail": "max|g_4| at closed forms = 1.76e-77; 6-term |T-model6| <= 3/d^5 on all 13 pts d=1e3..1e7 (worst res*d^5 = 1.1615)"
   },
   {
    "gate": "X12_theta",
    "pass": true,
-   "detail": "|g_5| at closed forms = 4.66e-76; 7-term |T-m7| <= 2/d^6 and |R6*d^5 - theta| <= 2/d on 8 pts d<=2e5 (d=1000..200000)"
+   "detail": "|g_5| at closed forms = 7.62e-77; 7-term |T-m7| <= 2/d^6 and |R6*d^5 - theta| <= 2/d on all 13 pts (d=1000..10000000)"
   },
   {
    "gate": "X13_kappa",
    "pass": true,
-   "detail": "|g_6 ka-free part - kappa| = 1.42e-75; 8-term |T-m8| <= 3/d^7 and |R7*d^6 - kappa| <= 3/d on 6 pts d<=5e4 (d=1000..50000)"
+   "detail": "|g_6 ka-free part - kappa| = 6.93e-76; 8-term |T-m8| <= 3/d^7 and |R7*d^6 - kappa| <= 3/d on all 13 pts (d=1000..10000000)"
   },
   {
    "gate": "X14_lambda",
    "pass": true,
-   "detail": "|g_7 lambda-free part - lambda| = 1.36e-75; 9-term |T-m9| <= 3/d^8 and |R8*d^7 - lambda| <= 3/d on 5 pts d<=2e4 (d=1000..20000)"
+   "detail": "|g_7 lambda-free part - lambda| = 6.53e-76; 9-term |T-m9| <= 3/d^8 and |R8*d^7 - lambda| <= 3/d on all 13 pts (d=1000..10000000)"
   },
   {
    "gate": "X15_mu",
    "pass": true,
-   "detail": "|g_8 mu-free part - mu| = 2.69e-74; 10-term |T-m10| <= 3/d^9 and |R9*d^8 - mu| <= 3/d on 4 pts d<=1e4 (d=1000..10000)"
+   "detail": "|g_8 mu-free part - mu| = 1.28e-74; 10-term |T-m10| <= 3/d^9 and |R9*d^8 - mu| <= 3/d on all 13 pts (d=1000..10000000)"
   },
   {
    "gate": "X16_nu",
    "pass": true,
-   "detail": "|g_9 nu-free part - nu| = 1.33e-73; 11-term |T-m11| <= 3/d^10 and |R10*d^9 - nu| <= 3/d on 2 pts d<=2e3 (d=1000..2000)"
+   "detail": "|g_9 nu-free part - nu| = 1.91e-73; 11-term |T-m11| <= 3/d^10 and |R10*d^9 - nu| <= 3/d on all 13 pts (d=1000..10000000)"
   }
  ],
  "all_pass": true,
- "runtime_sec": 1.9,
+ "runtime_sec": 1.8,
  "td_anchors": {
   "10": 31,
   "601": 2063,
@@ -105,11 +105,11 @@
   2548
  ],
  "zeta_num": "-0.8690851431925038415877803891028923757631",
- "theta_num": "-1.1599352255067840011877042724835576594806330832219144489685995342197688067309485",
+ "theta_num": "-1.1599352255067840011877042724835576594806330832219243726336547600100277269854573",
  "kappa_observed": "-1.5525 (R7*d^6 at d=1e5; superseded by X13)",
- "kappa_num": "-1.5523949800617599790404750255445916699682083775782393517236040058733751343218208",
- "lambda_num": "-2.0402605255431430191494105745971940432802276427134284477168667935845189189864212",
- "mu_num": "-2.5500406334547005464822181384450434410403129130172100782365899982994503199985316",
- "nu_num": "-2.8389632849404755410856582792474938045549440777069604376810096076713105099633089",
- "next_coeff_observed": "-2.273 (R10*d^9 - nu tail at d<=2e3; omega observation only)"
+ "kappa_num": "-1.5523949800617599790404750255445916699682083775782569751007755372836983243984604",
+ "lambda_num": "-2.0402605255431430191494105745971940432802276427134597048163212297890245137163741",
+ "mu_num": "-2.5500406334547005464822181384450434410403129130172658964257754215094953982463624",
+ "nu_num": "-2.8389632849404755410856582792474938045549440777070607740507211047116263747006700",
+ "next_coeff_observed": "-2.27346277869 (omega, Richardson d=1e6/2e6 on the dps-80 grid, pair spread 9e-11; psi (d^-11) ~ +0.6360 first observed)"
 }

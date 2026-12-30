@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # fail-closed verifier for caps-bt-20261230 (K8118 session).
-# stdlib only. Gates:
+# stdlib only. Decimal precision raised 60 -> 100 (addendum 8) so the
+# dps-80 T_grid is usable at full range; gates otherwise unchanged. Gates:
 #   X0  MANIFEST.sha256 hashes
 #   X1  t_d table integrity (d=3..3000, diffs {3,4}, anchors)
 #   X2  exact integer boundary recheck (all d=3..600 + 18 spots in 601..3000)
@@ -11,24 +12,25 @@
 #   X7  3-term closed-form model: 0 mismatches on d=3..3000
 #   X8  4-term closed-form model: 0 mismatches
 #   X9  threshold-condition coefficient equations vanish at closed forms (alpha..eta)
-#   X10 high-precision T(d) residuals <= 3/d^4 (closed-form 5-term model)
+#   X10 high-precision T(d) residuals <= 3/d^4 (5-term model, dps-80 grid
+#      cross-checked against the shipped dps-50 grid within its noise law)
 #   X11 zeta closed form: g_4 equation vanishes + 6-term model residuals <= 3/d^5
 #   X12 theta closed form: g_5 equation vanishes (B = d g_5/d theta = -1 exact)
-#       + 7-term model residuals <= 2/d^6 + R6*d^5 -> theta (<= 2/d) on d <= 2e5
+#       + 7-term model residuals <= 2/d^6 + R6*d^5 -> theta (<= 2/d), 13 pts
 #   X13 kappa closed form: g_6 equation vanishes (B8 = d g_6/d kappa = -1 exact)
-#       + 8-term model residuals <= 3/d^7 + R7*d^6 -> kappa (<= 3/d) on d <= 5e4
+#       + 8-term model residuals <= 3/d^7 + R7*d^6 -> kappa (<= 3/d), 13 pts
 #   X14 lambda closed form: g_7 equation vanishes (B9 = d g_7/d lambda = -1 exact)
-#       + 9-term model residuals <= 3/d^8 + R8*d^7 -> lambda (<= 3/d) on d <= 2e4
+#       + 9-term model residuals <= 3/d^8 + R8*d^7 -> lambda (<= 3/d), 13 pts
 #   X15 mu closed form: g_8 equation vanishes (B10 = d g_8/d mu = -1 exact)
-#       + 10-term model residuals <= 3/d^9 + R9*d^8 -> mu (<= 3/d) on d <= 1e4
+#       + 10-term model residuals <= 3/d^9 + R9*d^8 -> mu (<= 3/d), 13 pts
 #   X16 nu closed form: g_9 equation vanishes (B11 = d g_9/d nu = -1 exact)
-#       + 11-term model residuals <= 3/d^10 + R10*d^9 -> nu (<= 3/d) on d <= 2e3
+#       + 11-term model residuals <= 3/d^10 + R10*d^9 -> nu (<= 3/d), 13 pts
 import sys, json, math, time, hashlib, os
 from fractions import Fraction
 from decimal import Decimal, getcontext, ROUND_CEILING, ROUND_FLOOR
 
 sys.set_int_max_str_digits(0)
-getcontext().prec = 60
+getcontext().prec = 100
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # kit root
 T0 = time.time()
 RESULTS = {"gates": [], "all_pass": True}
@@ -72,7 +74,9 @@ for k, v in td_ext_raw.items():
 x0 = True; det = []
 for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py",
             "scripts/derive_order7.py", "scripts/derive_order8.py",
-            "output/td_d601_3000.json", "output/T_grid.json"]:
+            "scripts/make_T_grid80.py",
+            "output/td_d601_3000.json", "output/T_grid.json",
+            "output/T_grid80.json"]:
     p = os.path.join(HERE, rel)
     h = hashlib.sha256(open(p, "rb").read()).hexdigest()
     mf = os.path.join(HERE, "MANIFEST.sha256")
@@ -82,7 +86,7 @@ for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py
         if r == rel: want = w
     if want != h:
         x0 = False; det.append(rel)
-gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "7 files ok")
+gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "9 files ok")
 
 # ---------- X1: table integrity ----------
 x1 = True
@@ -253,15 +257,28 @@ def g_coeffs(e):
            + 11520*al*ta**2 + 720*e*al*ta - 180*e*al - 2880*e*ta**3 + 5760*ta**3
            + 720*e*ta**2 - 360*e*ta + 73*e)/(2880*al**4)
     return [g_m1, g0, g1, g2, g3]
-e80 = (Decimal(S.numerator)/Decimal(S.denominator)
-       + Decimal(tail.numerator)/Decimal(tail.denominator)/2)
+# addendum 8: e80 upgraded from the 41-term sum (e-error ~1.5e-50, invisible to
+# the dps-50 grid but resolved by the dps-80 residuals as a ~3e-50*d model
+# offset) to a 71-term midpoint with e-error <= 72/(142*71!) ~ 6e-101.
+# The X3 rational bounds e_lo/e_hi above are unchanged.
+S100 = sum((Fraction(1, math.factorial(k)) for k in range(0, 71)), Fraction(0))
+tail100 = Fraction(72, 71*math.factorial(71))   # R_70 < 72/(71*71!)
+e80 = (Decimal(S100.numerator)/Decimal(S100.denominator)
+       + Decimal(tail100.numerator)/Decimal(tail100.denominator)/2)
 gs = g_coeffs(e80)
 mx = max(abs(g) for g in gs)
 gate("X9_coeff_eqns", mx < Decimal("1e-50"),
      f"max |g_i| at closed forms = {float(mx):.2e} (threshold condition to O(d^-4))")
 
-# ---------- X10: T_grid residuals ----------
+# ---------- X10: T_grid residuals (dps-80 grid) ----------
+# output/T_grid80.json: 13 pts, 80 digits, recomputed from the exact threshold
+# equation by scripts/make_T_grid80.py (bisection on F(t) = 0, the K8111 G
+# closed form divided by C(n,t-1); integer brackets [t_d-1, t_d] for d <= 3000).
+# Noise ~2e-73 at d=1e7 (dps-130 cross-check). The shipped dps-50 grid is kept
+# as a provenance cross-check: |T80 - T50| <= 100 d^3 1e-50 (its noise law).
 with open(os.path.join(HERE, "output", "T_grid.json")) as f:
+    T_grid50 = json.load(f)
+with open(os.path.join(HERE, "output", "T_grid80.json")) as f:
     T_grid = json.load(f)
 al, ta, ga, de, ep, ze = closed_forms(e80)
 x10 = True; det = []
@@ -272,8 +289,12 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     bound = Decimal(3)/(d**4)
     det.append(f"d={ks}:|R|={float(res):.2e}")
     if res > bound: x10 = False
+    if abs(Tv - Decimal(T_grid50[ks])) > Decimal(100)*d**3*Decimal("1e-50"):
+        x10 = False
+        det.append(f"d={ks}:T80-vs-T50 out of dps-50 noise law")
 gate("X10_Tgrid_residuals", x10,
-     "all 13 pts |T(d)-model5| <= 3/d^4; " + "; ".join(det))
+     "all 13 pts |T(d)-model5| <= 3/d^4 on the dps-80 grid "
+     "(|T80-T50| <= 100 d^3 1e-50); " + "; ".join(det))
 
 # ---------- X11: zeta closed form ----------
 # g_4 (coefficient of x^5 in x*G) must vanish at the closed forms incl. zeta;
@@ -294,14 +315,12 @@ def g4_expr(e):
 g4v = g4_expr(e80)
 x11 = abs(g4v) < Decimal("1e-50")
 det11 = [f"max|g_4| at closed forms = {float(abs(g4v)):.2e}"]
-# 6-term model residuals on reliable grid points (d <= 5e5; larger d hit the
-# loggamma noise floor ~1e-28 of the shipped T_grid)
+# 6-term model residuals on the full 13-point dps-80 grid (the old dps-50
+# floor ~1e-28 forced d <= 5e5)
 r6 = []
 worst6 = Decimal(0)
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     dd = Decimal(ks)
-    if dd > 500000:
-        continue
     Tv = Decimal(vs)
     model6 = al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
     res = abs(Tv - model6)
@@ -309,7 +328,7 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     worst6 = max(worst6, res*dd**5)
     if res > Decimal(3)/(dd**5):
         x11 = False
-det11.append(f"6-term |T-model6| <= 3/d^5 on {len(r6)} pts d<=5e5 "
+det11.append(f"6-term |T-model6| <= 3/d^5 on all {len(r6)} pts d=1e3..1e7 "
              f"(worst res*d^5 = {float(worst6):.4f})")
 gate("X11_zeta", x11, "; ".join(det11))
 
@@ -407,8 +426,6 @@ det12 = [f"|g_5| at closed forms = {float(abs(g5v)):.2e}"]
 r7 = []
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     dd = Decimal(ks)
-    if dd > 200000:
-        continue
     Tv = Decimal(vs)
     m7 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
           + th80/(dd**5))
@@ -419,7 +436,7 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
         x12 = False
     r7.append(ks)
 det12.append(f"7-term |T-m7| <= 2/d^6 and |R6*d^5 - theta| <= 2/d on "
-             f"{len(r7)} pts d<=2e5 (d={r7[0]}..{r7[-1]})")
+             f"all {len(r7)} pts (d={r7[0]}..{r7[-1]})")
 gate("X12_theta", x12, "; ".join(det12))
 
 
@@ -555,8 +572,6 @@ det13 = [f"|g_6 ka-free part - kappa| = {float(abs(g6v-ka80)):.2e}"]
 r8 = []
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     dd = Decimal(ks)
-    if dd > 50000:
-        continue
     Tv = Decimal(vs)
     m8 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
           + th80/(dd**5) + ka80/(dd**6))
@@ -568,7 +583,7 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
         x13 = False
     r8.append(ks)
 det13.append(f"8-term |T-m8| <= 3/d^7 and |R7*d^6 - kappa| <= 3/d on "
-             f"{len(r8)} pts d<=5e4 (d={r8[0]}..{r8[-1]})")
+             f"all {len(r8)} pts (d={r8[0]}..{r8[-1]})")
 gate("X13_kappa", x13, "; ".join(det13))
 
 # ---------- X14: lambda closed form ----------
@@ -587,9 +602,8 @@ gate("X13_kappa", x13, "; ".join(det13))
 # piece present (mismatch*D^8 proportional to 1/d, Lc[9] ~ 50).
 # (a) the lambda-free part of g_7 at the closed forms equals lambda
 #     (147-term polynomial / (696729600*alpha^8), machine-generated);
-# (b) 9-term model residuals <= 3/d^8 on the reliable grid points d <= 2e4
-#     (gate range shrinks with each order: the T_grid loggamma noise floor
-#     grows like d^2);
+# (b) 9-term model residuals <= 3/d^8 on all 13 dps-80 grid points
+#     (the old dps-50 noise floor forced d <= 2e4);
 # (c) 8-term residual R8 satisfies |R8*d^7 - lambda| <= 3/d on the same
 #     points (algebraically identical to (b)); the residual tail gives the
 #     d^-8 coefficient observation mu ~ -2.55.
@@ -1436,8 +1450,6 @@ det14 = [f"|g_7 lambda-free part - lambda| = {float(abs(g7v-lam80)):.2e}"]
 r9 = []
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     dd = Decimal(ks)
-    if dd > 20000:
-        continue
     Tv = Decimal(vs)
     m9 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
           + th80/(dd**5) + ka80/(dd**6) + lam80/(dd**7))
@@ -1449,16 +1461,14 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
         x14 = False
     r9.append(ks)
 det14.append(f"9-term |T-m9| <= 3/d^8 and |R8*d^7 - lambda| <= 3/d on "
-             f"{len(r9)} pts d<=2e4 (d={r9[0]}..{r9[-1]})")
+             f"all {len(r9)} pts (d={r9[0]}..{r9[-1]})")
 gate("X14_lambda", x14, "; ".join(det14))
 
 # ---------- X15: mu closed form ----------
 # (a) the mu-free part of g_8 at the closed forms equals mu
 #     (225-term polynomial / (1393459200*alpha^9), machine-generated);
-# (b) 10-term model residuals <= 3/d^9 on the reliable grid points d <= 1e4
-#     (gate range shrinks with each order: the T_grid loggamma noise floor
-#     grows like d^2; at d = 1e4 the noise already bends the R9*d^8 tail
-#     from nu = -2.84 to -2.63);
+# (b) 10-term model residuals <= 3/d^9 on all 13 dps-80 grid points
+#     (the old dps-50 noise floor bent the R9*d^8 tail already at d = 1e4);
 # (c) 9-term residual R9 satisfies |R9*d^8 - mu| <= 3/d on the same
 #     points (algebraically identical to (b)); the residual tail gives
 #     the d^-9 coefficient observation nu ~ -2.84.
@@ -1469,8 +1479,6 @@ det15 = [f"|g_8 mu-free part - mu| = {float(abs(g8v-mu80)):.2e}"]
 r10 = []
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     dd = Decimal(ks)
-    if dd > 10000:
-        continue
     Tv = Decimal(vs)
     m10 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
            + th80/(dd**5) + ka80/(dd**6) + lam80/(dd**7) + mu80/(dd**8))
@@ -1482,19 +1490,18 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
         x15 = False
     r10.append(ks)
 det15.append(f"10-term |T-m10| <= 3/d^9 and |R9*d^8 - mu| <= 3/d on "
-             f"{len(r10)} pts d<=1e4 (d={r10[0]}..{r10[-1]})")
+             f"all {len(r10)} pts (d={r10[0]}..{r10[-1]})")
 gate("X15_mu", x15, "; ".join(det15))
 
 # ---------- X16: nu closed form ----------
 # (a) the nu-free part of g_9 at the closed forms equals nu
 #     (machine-generated polynomial / (c*alpha^10));
-# (b) 11-term model residuals <= 3/d^10 on the reliable grid points
-#     d <= 2e3 (the T_grid loggamma noise floor grows like d^2 and now
-#     bites hard: at d = 5e3 the (R10*d^9 - nu)*d observable carries
-#     ~+-6 units of noise, at d = 1e4 ~ +-600);
+# (b) 11-term model residuals <= 3/d^10 on all 13 dps-80 grid points
+#     (the old dps-50 grid forced d <= 2e3);
 # (c) 10-term residual R10 satisfies |R10*d^9 - nu| <= 3/d on the same
 #     points; the residual tail gives the d^-10 coefficient observation
-#     omega ~ -2.273 (-2.2728/-2.2731 at d = 1e3/2e3).
+#     omega = -2.27346277869 (Richardson d=1e6/2e6 on the dps-80 grid;
+#     psi (d^-11) ~ +0.6360 first observed).
 nu80 = nu_cf(e80)
 g9v = g9_num(al, ta, ga, de, ep, ze, th80, ka80, lam80, mu80, e80)
 x16 = abs(g9v - nu80) < Decimal("1e-50")
@@ -1502,8 +1509,6 @@ det16 = [f"|g_9 nu-free part - nu| = {float(abs(g9v-nu80)):.2e}"]
 r11 = []
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     dd = Decimal(ks)
-    if dd > 2000:
-        continue
     Tv = Decimal(vs)
     m11 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
            + th80/(dd**5) + ka80/(dd**6) + lam80/(dd**7) + mu80/(dd**8)
@@ -1516,7 +1521,7 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
         x16 = False
     r11.append(ks)
 det16.append(f"11-term |T-m11| <= 3/d^10 and |R10*d^9 - nu| <= 3/d on "
-             f"{len(r11)} pts d<=2e3 (d={r11[0]}..{r11[-1]})")
+             f"all {len(r11)} pts (d={r11[0]}..{r11[-1]})")
 gate("X16_nu", x16, "; ".join(det16))
 
 
@@ -1533,7 +1538,8 @@ RESULTS["kappa_num"] = str(ka80)
 RESULTS["lambda_num"] = str(lam80)
 RESULTS["mu_num"] = str(mu80)
 RESULTS["nu_num"] = str(nu80)
-RESULTS["next_coeff_observed"] = "-2.273 (R10*d^9 - nu tail at d<=2e3; omega observation only)"
+RESULTS["next_coeff_observed"] = ("-2.27346277869 (omega, Richardson d=1e6/2e6 "
+    "on the dps-80 grid, pair spread 9e-11; psi (d^-11) ~ +0.6360 first observed)")
 with open(os.path.join(HERE, "output", "bt_verification.json"), "w") as f:
     json.dump(RESULTS, f, indent=1)
 print(f"\n{'ALL PASS' if RESULTS['all_pass'] else 'FAILURES PRESENT'} ({RESULTS['runtime_sec']}s)")
