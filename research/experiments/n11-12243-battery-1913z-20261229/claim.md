@@ -250,3 +250,18 @@ other battery runner on this sandbox; STOP_AT_WIN, budget 100000s,
 setsid detached; 385060 + 371162 cold first - the
 claimed-but-raws-unpublished key and the owner-death in-flight
 key). Publish-as-you-go.
+
+ck12 (1036z long-term lane, r4, 2026-12-30, 11:00Z): +385060 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+7,355,029 result=2, walls 97-102s; third A/B pair-identical
+result=2 nodes 8,835,119 ttHits 4,398,547 ttOverwrites 4,640,839
+clean; legal 115=115 PASS) -> 15/63 raw-published, 15 LOSS(2),
+WIN 0. CROSS-CHECK: field-for-field identical to the ck11 claim
+values (gate 7,355,029 / third 8,835,119 / ttHits 4,398,547 /
+ttOverwrites 4,640,839 / legal 115) - the
+claimed-but-raws-unpublished key is now independently re-measured
+cold with raws published. Fixed audit 15/15 PASS 0 FAIL
+(audit-ck12-1036z.log). In flight: 371162 + 353316 (r4 maxpar 2).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
