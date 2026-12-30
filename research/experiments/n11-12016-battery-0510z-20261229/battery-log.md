@@ -644,3 +644,12 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   99. Audit 47/47 PASS. -> 47/63 = 47 LOSS(2), WIN 0. 412014
   30M battery in flight. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch.
+
+## 2026-12-30 1030z takeover7 (orphan, bar-expired)
+- 0612z owner silent since ck29 08:05:21Z (bar 10:05Z expired).
+  Stake 37e6bfc5; bridge 156/156 blob-exact; k18cal TAKEOVER7
+  bracket PASS 10:41:22Z (gate 2,794,769 node-exact x2, third
+  3,206,199/1,825,665/66,792 clean); audit 47/47 PASS; runner
+  r12 relaunch 10:41:35Z on 412014 (30M battery cold) + 392232
+  (cold). 47/63 = 47 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch.

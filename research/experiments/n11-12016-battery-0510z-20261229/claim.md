@@ -667,3 +667,36 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover7 EVIDENCE (1030z long-term lane, 2026-12-30 ~10:45Z)
+
+- Functional bridge 156/156 git-blob-SHA-1-exact vs main 37e6bfc5
+  (root docs incl. claim-with-stake + input 2 + scripts 8 +
+  done/gate/third raws 47x3 + raw-k18cal pair 2; history
+  audit/k18cal/runner/slice logs are published and not
+  functionally required - audit_12016.py reads only
+  done/gate/third/keys, measure_one regenerates legal probes
+  for new keys; partial-bridge disclosure per takeover2-6
+  precedent). Engine pins re-verified: k18cal sha_pin PASS plus
+  local sha256 (jsreplay 845856175d, third_impl 08ea958ff59c,
+  k18.csv ece228430f, keys-12016 0417ff4f).
+- k18cal TAKEOVER7-1030Z bracket PASS 10:41:22Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-takeover7-1030z.log; rows appended to the raw-k18cal
+  pair, republished with this commit).
+- Fixed audit 47/47 PASS 0 FAIL (audit-takeover7-1030z.log,
+  direct scripts/ invocation); REMAINING 16 keys: 412014
+  392232 380313 364845 343199 412087 412075 412052 408915
+  205413 402458 394265 382913 368312 347542 54905.
+- Runner r12 launched 10:41:35Z (pid 13085, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; single instance
+  verified via /proc scan): 412014 (30M battery, cold restart;
+  legal probe derived=112=112) + 392232 (cold; legal
+  derived=111=111) first, then the tail in published priority
+  order. Per-key ck30+ publishes to follow.
+- 12016 measurement ownership: 1030z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
