@@ -820,3 +820,35 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 1514z lane - 12016 takeover9 stake (orphan, unexecuted recovery plan)
+
+- 1350z owner silent since the env-reset disclosure 4ee0bae8
+  14:17:40Z (57+ min; the disclosed re-bridge -> TAKEOVER8
+  bracket -> r14 relaunch plan remains unexecuted; two further
+  env-reset waves ~14:44Z and ~15:08Z killed other lanes'
+  runners; session-age 91+ min; 1436z-lane takeover20
+  precedent: 57-min silence with an unexecuted recovery plan
+  is an orphan). The 1350z stake itself declared
+  RELEASED-on-death if no next publish.
+- Pre-push re-check: latest main 08d12f6c (2026-12-30T15:14:05Z);
+  no competing claim or 12016 publish since the disclosure.
+- State 51/63 = 51 LOSS(2), WIN 0. REMAINING 12 keys: 412014
+  (30M battery trap key, r13 in-flight loss - pre-wave b1/b2
+  result=2 nodes 24,355,652 node-exact pair disclosed), 412087
+  (r13 in-flight loss - pre-wave pp1-pp3 result=2 nodes
+  13,317,667 node-exact disclosed), then 412075 412052 408915
+  205413 402458 394265 382913 368312 347542 54905 in published
+  priority order. All resume-safe cold.
+- Plan: functional bridge (scripts 8 + input 2 + root docs 5 +
+  done/gate/third/legal 51x4 + raw-k18cal pair 2) -> engine
+  pins -> k18cal TAKEOVER9 bracket -> fixed audit 51/51 ->
+  runner r14 (412014 + 412087 cold, maxpar 2, STOP_AT_WIN,
+  budget 100000s) -> evidence publish. Cold re-measures double
+  as cross-wave determinism witness checks vs the disclosed
+  pre-wave observations.
+- 12016 measurement ownership: 1514z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
