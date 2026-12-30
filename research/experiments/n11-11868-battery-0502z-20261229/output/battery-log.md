@@ -210,3 +210,14 @@
   Runner r6 + supp60 relaunched 15:35Z (single tree /proc
   verified; 292044/409239 resume at b1, supp60 c1 cold).
   11x11 UNKNOWN; verdicts NOT consumed.
+- 01:15:46Z Takeover8 (0104z lane) after the 1719z owner went
+  silent post-ck16 (19:14Z, bar expired 21:14Z,
+  RELEASED-on-death). Bridge 99/99 blob-exact (partial:
+  history logs not re-fetched), pins 4/4, k18cal TAKEOVER8
+  bracket PASS 01:15:33Z (gate 2,794,769 node-exact both
+  passes, third 3,206,199/1,825,665/66,792 clean), fixed
+  audit 16/16 PASS. Runner r9 (409382+409524 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s) + supp60 409792 resume
+  (c1/c2 skip, c3-c4 + A60/B60 in flight) launched 01:15:46Z,
+  single-tree /proc verified. 16/63 = 15 LOSS(2) + 1
+  INDET-at-30M (409792). 11x11 UNKNOWN; verdicts NOT consumed.
