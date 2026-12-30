@@ -1085,3 +1085,20 @@
   61 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed;
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 2026-12-30 1315z lane - 34848 50th-wave recovery note
+
+- Env reset ~14:02Z wiped the sandbox after r31 finished
+  (62/62 done markers, SLICE_END 14:01:20Z) but before the
+  623813 publish. Published 61/62 safe (ck65 27f9bd36).
+- Lost (resume-safe cold, disclosed): 623813 trap-key raws -
+  pp1-4 @15M INDET budget-exact; b1-b4 @30M result=2
+  node-exact 26,236,121 4/4 (b1 = disclosed 47th-wave value,
+  witness confirmed); third A/B + A30/B30 @30M INDET
+  runlimit:cap pair-identical (nodes 30,000,001, ttHits
+  14,537,526); supp60 A60/B60 required and not yet run.
+- Plan: re-bridge -> k18cal RECOVERY50 -> audit 61/61 ->
+  runner r32 (623813 cold) -> supp60 -> ck66 -> closure on
+  62/62. 11x11 UNKNOWN; verdicts NOT consumed;
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
