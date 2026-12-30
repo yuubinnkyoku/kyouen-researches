@@ -1,0 +1,74 @@
+{
+  "children": {
+    "4": {
+      "accepted": 370,
+      "accepted_n_gt_k": 86,
+      "accepted_n_le_k": 284,
+      "decided": 371,
+      "decided_n_gt_k": 87,
+      "decided_n_le_k": 284
+    },
+    "6": {
+      "accepted": 541,
+      "accepted_n_gt_k": 33,
+      "accepted_n_le_k": 508,
+      "decided": 542,
+      "decided_n_gt_k": 33,
+      "decided_n_le_k": 509
+    },
+    "8": {
+      "accepted": 717,
+      "accepted_n_gt_k": 8,
+      "accepted_n_le_k": 709,
+      "decided": 750,
+      "decided_n_gt_k": 8,
+      "decided_n_le_k": 742
+    },
+    "10": {
+      "accepted": 795,
+      "accepted_n_gt_k": 2,
+      "accepted_n_le_k": 793,
+      "decided": 903,
+      "decided_n_gt_k": 2,
+      "decided_n_le_k": 901
+    }
+  },
+  "roots": {
+    "4": {
+      "accepted": 7,
+      "accepted_n_gt_k": 6,
+      "accepted_n_le_k": 1,
+      "decided": 7,
+      "decided_n_gt_k": 6,
+      "decided_n_le_k": 1
+    },
+    "6": {
+      "accepted": 11,
+      "accepted_n_gt_k": 1,
+      "accepted_n_le_k": 10,
+      "decided": 11,
+      "decided_n_gt_k": 1,
+      "decided_n_le_k": 10
+    },
+    "8": {
+      "accepted": 30,
+      "accepted_n_le_k": 30,
+      "decided": 30,
+      "decided_n_le_k": 30
+    },
+    "10": {
+      "accepted": 34,
+      "accepted_n_le_k": 34,
+      "decided": 46,
+      "decided_n_le_k": 46
+    }
+  },
+  "synthetic101": {
+    "facets_across_leaf_lists": 206,
+    "full_inside_plus_two_down_and_avoid_node_visit_bound": 2055,
+    "global_terminals": 10141204801825835211973625643008,
+    "leaf_facet_vertex_incidences": 208,
+    "leaves": 206,
+    "tree_nodes": 411
+  }
+}

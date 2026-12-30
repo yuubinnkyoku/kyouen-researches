@@ -1,0 +1,121 @@
+{
+  "fixed27-roots": {
+    "cases": 27,
+    "clique": 2,
+    "clique-multi": 1,
+    "clique-direct": 0,
+    "rejected-mutations": 5,
+    "direct": 2,
+    "direct-multi": 1,
+    "direct-direct": 0,
+    "single": 1,
+    "single-multi": 0,
+    "single-direct": 0
+  },
+  "fixed27-children": {
+    "cases": 323,
+    "single": 116,
+    "single-multi": 0,
+    "single-direct": 0,
+    "rejected-mutations": 370,
+    "clique": 127,
+    "clique-multi": 11,
+    "clique-direct": 0,
+    "direct": 127,
+    "direct-multi": 11,
+    "direct-direct": 0
+  },
+  "holdout36-roots": {
+    "cases": 36,
+    "single": 5,
+    "single-multi": 0,
+    "single-direct": 0,
+    "rejected-mutations": 19,
+    "clique": 7,
+    "clique-multi": 2,
+    "clique-direct": 0,
+    "direct": 7,
+    "direct-multi": 2,
+    "direct-direct": 0
+  },
+  "holdout36-children": {
+    "cases": 426,
+    "single": 162,
+    "single-multi": 0,
+    "single-direct": 0,
+    "rejected-mutations": 516,
+    "clique": 177,
+    "clique-multi": 15,
+    "clique-direct": 0,
+    "direct": 177,
+    "direct-multi": 15,
+    "direct-direct": 0
+  },
+  "fresh36-roots": {
+    "cases": 36,
+    "single": 4,
+    "single-multi": 0,
+    "single-direct": 0,
+    "rejected-mutations": 12,
+    "clique": 4,
+    "clique-multi": 0,
+    "clique-direct": 0,
+    "direct": 4,
+    "direct-multi": 0,
+    "direct-direct": 0
+  },
+  "fresh36-children": {
+    "cases": 407,
+    "single": 181,
+    "single-multi": 0,
+    "single-direct": 0,
+    "rejected-mutations": 597,
+    "clique": 208,
+    "clique-multi": 27,
+    "clique-direct": 0,
+    "direct": 208,
+    "direct-multi": 27,
+    "direct-direct": 0
+  },
+  "witness": {
+    "sg": 2,
+    "terminals": [
+      1,
+      2,
+      12,
+      48
+    ],
+    "edges": [
+      3,
+      5,
+      9,
+      17,
+      33,
+      6,
+      10,
+      18,
+      34,
+      20,
+      36,
+      24,
+      40
+    ],
+    "certificate": {
+      "z": 3,
+      "b": 0,
+      "form": "clique",
+      "rows": [
+        [
+          "twin",
+          8,
+          4
+        ],
+        [
+          "twin",
+          32,
+          16
+        ]
+      ]
+    }
+  }
+}

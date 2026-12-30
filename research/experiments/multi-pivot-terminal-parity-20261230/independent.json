@@ -1,0 +1,78 @@
+{
+  "all_nonvoid_downsets": {
+    "by_labels": {
+      "0": 1,
+      "1": 2,
+      "2": 5,
+      "3": 19,
+      "4": 167,
+      "5": 7580
+    },
+    "totals": {
+      "active_pn": 201385,
+      "cases": 7774,
+      "certificates": 59224,
+      "fixed_sg": 711680,
+      "states": 122736
+    }
+  },
+  "fixtures": {
+    "fixed27": {
+      "children": {
+        "active_pn": 1438,
+        "cases": 323,
+        "fixed_sg": 7390,
+        "only_multi": 48,
+        "recognized": 206,
+        "states": 20285
+      },
+      "input_sha256": "02c118002583f2d135b1439d1fb64aad74bd77ac25a4e963632a9d819d848c5b",
+      "roots": {
+        "active_pn": 53,
+        "cases": 27,
+        "fixed_sg": 224,
+        "only_multi": 4,
+        "recognized": 7,
+        "states": 6367
+      }
+    },
+    "fresh36": {
+      "children": {
+        "active_pn": 1416,
+        "cases": 407,
+        "fixed_sg": 8406,
+        "only_multi": 80,
+        "recognized": 333,
+        "states": 12258
+      },
+      "input_sha256": "992addb55b38ce247a83d59694284f5a21012b9835250780937b97d77714ace4",
+      "roots": {
+        "active_pn": 92,
+        "cases": 36,
+        "fixed_sg": 513,
+        "only_multi": 7,
+        "recognized": 14,
+        "states": 4471
+      }
+    },
+    "holdout36": {
+      "children": {
+        "active_pn": 1215,
+        "cases": 426,
+        "fixed_sg": 6796,
+        "only_multi": 70,
+        "recognized": 288,
+        "states": 18914
+      },
+      "input_sha256": "e04a2b722c8d59048a1e8208c891744e35d8000646e756407ba3723c02b6d8f0",
+      "roots": {
+        "active_pn": 64,
+        "cases": 36,
+        "fixed_sg": 567,
+        "only_multi": 5,
+        "recognized": 15,
+        "states": 6435
+      }
+    }
+  }
+}

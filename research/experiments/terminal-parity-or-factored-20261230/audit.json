@@ -1,0 +1,170 @@
+{
+  "audit": {
+    "complete_k1": 536,
+    "complete_k3": 536,
+    "complete_k5": 1100,
+    "graphs": 1100,
+    "mixed_games": 1000
+  },
+  "fixtures": {
+    "fixed27_child": {
+      "decided_k1": 65,
+      "decided_k10": 243,
+      "decided_k3": 67,
+      "decided_k4": 74,
+      "decided_k6": 125,
+      "decided_k8": 186,
+      "facets": 3624,
+      "n": 323,
+      "oracle_yes": 206,
+      "yes_k1": 65,
+      "yes_k10": 201,
+      "yes_k3": 67,
+      "yes_k4": 74,
+      "yes_k6": 125,
+      "yes_k8": 174
+    },
+    "fixed27_root": {
+      "decided_k1": 1,
+      "decided_k10": 12,
+      "decided_k3": 1,
+      "decided_k4": 1,
+      "decided_k6": 1,
+      "decided_k8": 6,
+      "facets": 853,
+      "n": 27,
+      "oracle_yes": 7,
+      "yes_k1": 1,
+      "yes_k10": 7,
+      "yes_k3": 1,
+      "yes_k4": 1,
+      "yes_k6": 1,
+      "yes_k8": 6
+    },
+    "fresh36_child": {
+      "decided_k1": 137,
+      "decided_k10": 345,
+      "decided_k3": 138,
+      "decided_k4": 156,
+      "decided_k6": 225,
+      "decided_k8": 300,
+      "facets": 3163,
+      "n": 407,
+      "oracle_yes": 333,
+      "yes_k1": 137,
+      "yes_k10": 319,
+      "yes_k3": 138,
+      "yes_k4": 156,
+      "yes_k6": 225,
+      "yes_k8": 292
+    },
+    "fresh36_root": {
+      "decided_k1": 2,
+      "decided_k10": 17,
+      "decided_k3": 2,
+      "decided_k4": 2,
+      "decided_k6": 5,
+      "decided_k8": 12,
+      "facets": 889,
+      "n": 36,
+      "oracle_yes": 14,
+      "yes_k1": 2,
+      "yes_k10": 13,
+      "yes_k3": 2,
+      "yes_k4": 2,
+      "yes_k6": 5,
+      "yes_k8": 12
+    },
+    "holdout36_child": {
+      "decided_k1": 125,
+      "decided_k10": 315,
+      "decided_k3": 127,
+      "decided_k4": 141,
+      "decided_k6": 192,
+      "decided_k8": 264,
+      "facets": 4600,
+      "n": 426,
+      "oracle_yes": 288,
+      "yes_k1": 124,
+      "yes_k10": 275,
+      "yes_k3": 126,
+      "yes_k4": 140,
+      "yes_k6": 191,
+      "yes_k8": 251
+    },
+    "holdout36_root": {
+      "decided_k1": 4,
+      "decided_k10": 17,
+      "decided_k3": 4,
+      "decided_k4": 4,
+      "decided_k6": 5,
+      "decided_k8": 12,
+      "facets": 1217,
+      "n": 36,
+      "oracle_yes": 15,
+      "yes_k1": 4,
+      "yes_k10": 14,
+      "yes_k3": 4,
+      "yes_k4": 4,
+      "yes_k6": 5,
+      "yes_k8": 12
+    }
+  },
+  "fixtures_sha256": {
+    "fixed27": "02c118002583f2d135b1439d1fb64aad74bd77ac25a4e963632a9d819d848c5b",
+    "fresh36": "992addb55b38ce247a83d59694284f5a21012b9835250780937b97d77714ace4",
+    "holdout36": "e04a2b722c8d59048a1e8208c891744e35d8000646e756407ba3723c02b6d8f0"
+  },
+  "synthetic": [
+    {
+      "candidates": [
+        3,
+        60
+      ],
+      "m": 0,
+      "n": 6,
+      "terminals": 4,
+      "tree_nodes": 7
+    },
+    {
+      "candidates": [
+        60,
+        3
+      ],
+      "m": 1,
+      "n": 8,
+      "terminals": 8,
+      "tree_nodes": 11
+    },
+    {
+      "candidates": [
+        3,
+        60
+      ],
+      "m": 10,
+      "n": 26,
+      "terminals": 4096,
+      "tree_nodes": 47
+    },
+    {
+      "candidates": [
+        3,
+        60
+      ],
+      "m": 40,
+      "n": 86,
+      "terminals": 4398046511104,
+      "tree_nodes": 167
+    },
+    {
+      "candidates": [
+        60,
+        3
+      ],
+      "m": 101,
+      "n": 208,
+      "terminals": 10141204801825835211973625643008,
+      "tree_nodes": 411
+    }
+  ]
+}
