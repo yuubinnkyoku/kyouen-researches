@@ -1,0 +1,46 @@
+{
+ "theorem": "EU-verify",
+ "checks": [
+  {
+   "check": "V1: constants regression (K=18/25, kap=126/341, Cu=187/100, Cl=393/100, d0 table)",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "check": "V2: e in (S400, S400+402/(401*401!)) subset (S100, E_HIr(100)) => v_true in box",
+   "pass": true,
+   "info": "e_hi(400)-e_lo(400) ~ 0.000e+00; box width ~ 1.071e-160"
+  },
+  {
+   "check": "V3: plumbing regression (18 grid points, exact Fraction equality)",
+   "pass": true,
+   "info": "Lbar/Llow/R+/R- identical between RF machinery and from-scratch scalar formulas"
+  },
+  {
+   "check": "V4: semantic sandwich at true e (288 mpmath checks)",
+   "pass": true,
+   "info": "logR(t+_eps)<=Lbar, logR(t-_eps)>=Llow, both inner links, d in [28,300]step8+[1000]"
+  },
+  {
+   "check": "V5: instance check (21 exact f_d evaluations)",
+   "pass": true,
+   "info": "f_d(ceil(x+eps))<0 and f_d(floor(x-eps))>0 at d in {d0,d0+1,2d0} for 7 eps values; min upper margin -1.922e+00, min lower margin 7.355e-02"
+  },
+  {
+   "check": "V6: eps-term <= KE/d^9 (d=28,40,100, worst t)",
+   "pass": true,
+   "info": ""
+  },
+  {
+   "check": "V7: gate poly spot check (135 exact evaluations)",
+   "pass": true,
+   "info": "all gate polys >= 0 (G8e > 0) by direct evaluation, d up to 10^6"
+  },
+  {
+   "check": "V8: d0 table recompute from C",
+   "pass": true,
+   "info": ""
+  }
+ ],
+ "all_pass": true
+}

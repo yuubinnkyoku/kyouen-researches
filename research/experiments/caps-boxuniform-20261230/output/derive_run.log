@@ -1,0 +1,69 @@
+box: VLO=1.718281828459045312840203223459 VHI-VLO ~ 1.071e-160
+KE=3.254397159337
+deg NL=(d:33,v:28) DL=(d:33,v:28) (0s)
+PASS G1c:lim d*delta = (2v+1)/(4v) [identity]  exact symbolic check: 4v*c32 == (2v+1)*c33; makes R+(inf)=0, G3 universal in d
+deg NLl=(d:30,v:26) DLl=(d:30,v:26) (1s)
+PASS G7b:lim d*(Llow-1) = (2v+1)/(4v) [identity]  exact symbolic check: 4v*c29 == (2v+1)*c30; makes R-(inf)=0, G4 universal in d
+deg Nm=(d:30,v:30) Dm=(d:31,v:29) (1s)
+scanning 975 x 5 points for sizing (float)... (1s)
+sup d*delta = 0.69492661 at d=28 (1s)
+sup -d*R- = 3.90633835 at d=28 (2s)
+K seed = 18/25
+
+-- basic factor positivity --
+PASS factor>0:d  deg(d=1,v=0) y-shift coeffs: {'const': 2} (0s) 
+PASS factor>0:d - 1  deg(d=1,v=0) y-shift coeffs: {'const': 2} (0s) 
+PASS factor>0:d - 2  deg(d=1,v=0) y-shift coeffs: {'const': 2} (0s) 
+PASS factor>0:v  deg(d=0,v=1) y-shift coeffs: {'magnitude': 1} (0s) 
+PASS factor>0:2*v  deg(d=0,v=1) y-shift coeffs: {'magnitude': 1} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + 3*v + 1  deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 + 3*d*v + d + 12*v**2 - 7*v - 2  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + 3*d*v + d + 6*v**2 - 2*v - 1  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + 3*d*v + d + 6*v**2 - 3*v - 1  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 + 3*d*v + d + 12*v**2 - 6*v - 2  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + 7*v + 1  deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 - v + 1  deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 - d*v + d + 12*v**2 + v - 2  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 - d*v + d + 6*v**2 + 2*v - 1  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 - d*v + d + 6*v**2 + v - 1  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 - d*v + d + 12*v**2 + 2*v - 2  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:12*d**2*v**2 - 42*d*v**2 + 7*d*v + 3*d + 36*v**2 - 19*v - 6  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:12*d**2*v**2 - 30*d*v**2 + 7*d*v + 3*d + 18*v**2 - 4*v - 3  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:12*d**2*v**2 - 42*d*v**2 - 5*d*v + 3*d + 36*v**2 + 5*v - 6  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+PASS factor>0:12*d**2*v**2 - 30*d*v**2 - 5*d*v + 3*d + 18*v**2 + 8*v - 3  deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) 
+
+-- delta gates --
+PASS G1:delta>=0 (NL-DL)  deg(d=32,v=28) y-shift coeffs: {'magnitude': 33} (1s) 
+deg N+=(d:34,v:32) D+=(d:35,v:31)
+K=18/25 kap=126/341: sup d*R+ = 1.84204245 at d=28 (1s)
+PASS G1b:d*delta<=18/25  deg(d=33,v=28) y-shift coeffs: {'magnitude': 34} (1s) 
+PASS G3:R+<=Cu/d Cu=187/100  deg(d=35,v=32) y-shift coeffs: {'magnitude': 36} (1s) 
+
+-- lower gates --
+PASS G4:-R-<=Cl/d Cl=393/100  deg(d=31,v=30) y-shift coeffs: {'magnitude': 32} (1s) 
+PASS G7:Llow>=1/2 (2NLl-DLl)  deg(d=30,v=26) y-shift coeffs: {'magnitude': 31} (1s) 
+
+-- eps-chain gates --
+PASS G8a:x>=3d+1  deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) 
+PASS G8b:x-2>=3d+1  deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) 
+PASS G8c:567*(3dd-3d-4)>=566*(3dd-3d)  deg(d=2,v=0) y-shift coeffs: {'const': 2} (0s) 
+PASS G8d:566*(beta(v)-1)<=2d(1+v)  deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) 
+PASS G8e:beta(v)<0 on box (6v^2-3v-1>0)  deg(d=0,v=2) y-shift coeffs: {'magnitude': 1} (0s) 
+PASS G8f:K<28 (kappa step)  K=18/25
+PASS G2k:kappa=14K/(28-K), K<28  kap=126/341: makes K <= 2*kap*(1-K/28) an identity; series lemma e^x<=1+x+x^2/(2(1-x)) hand-proven
+
+================ =================
+K = 18/25 (=0.720000)   kappa = 126/341 (=0.36950147)
+C_u = 187/100 (=1.870000)
+C_l = 393/100 (=3.930000)
+KE  = 3.254397159337e+00
+C   = 1348814863524167202665584195568133638704779309644845695589897295446240154261093843438237425325737000250102964956331229921887879077274106353679398076952230027879636356113/343209888895320024672001989912593279259944799786970477027380301658064822562543116718109736822108789151579670418936412954936575182099004819033292800000000000000000000000 (=3.930000000482)
+d0(eps=1) = 28
+d0(eps=1/2) = 28
+d0(eps=1/5) = 28
+d0(eps=1/10) = 40
+d0(eps=1/20) = 79
+d0(eps=1/50) = 197
+d0(eps=1/100) = 394
+gates: 34/34 PASS  (8s)
+wrote constants_box.json

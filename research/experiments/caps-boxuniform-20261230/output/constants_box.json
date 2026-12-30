@@ -1,0 +1,240 @@
+{
+ "theorem": "EU",
+ "constants": {
+  "K": [
+   18,
+   25
+  ],
+  "kappa": [
+   126,
+   341
+  ],
+  "C_u": [
+   187,
+   100
+  ],
+  "C_l": [
+   393,
+   100
+  ],
+  "KE": [
+   165559505704616375211642051213196246482051720872292709930045401590299394736066159614849458884394860209911127008987138611625017414878557372952230027879636356113,
+   50872557219892580228620719147940191689640043619756854904973249095365076305021946701633830878493990964321158988281818735680050890067148800000000000000000000000
+  ],
+  "C": [
+   1348814863524167202665584195568133638704779309644845695589897295446240154261093843438237425325737000250102964956331229921887879077274106353679398076952230027879636356113,
+   343209888895320024672001989912593279259944799786970477027380301658064822562543116718109736822108789151579670418936412954936575182099004819033292800000000000000000000000
+  ],
+  "e_lo100": [
+   4299778907798767752801199122242037634663518280784714275131782813346597523870956720660008227544949996496057758175050906671347686438130409774741771022426508339,
+   1581800261761765299689817607733333906622304546853925787603270574495213559207286705236295999595873191292435557980122436580528562896896000000000000000000000000
+  ],
+  "e_hi100": [
+   165559505704616375211642051213196246482051720872292709930045401590299394736066159614849458884394860209911127008987138611625017414878557372952230027879636356113,
+   60905938439234489252511927296575818035045332497278288055858027298004909316802403501171510077459704627859636139105528088920756211154944000000000000000000000000
+  ],
+  "VLO": [
+   2717978646037002453111381514508703728041213733930788487528512238851383964663670015423712227949076805203622200194928470090819123541234409774741771022426508339,
+   1581800261761765299689817607733333906622304546853925787603270574495213559207286705236295999595873191292435557980122436580528562896896000000000000000000000000
+  ],
+  "VHI": [
+   104653567265381885959130123916620428447006388375014421874187374292294485419263756113677948806935155582051490869881610522704261203723613372952230027879636356113,
+   60905938439234489252511927296575818035045332497278288055858027298004909316802403501171510077459704627859636139105528088920756211154944000000000000000000000000
+  ],
+  "d0_table": {
+   "1": 28,
+   "1/2": 28,
+   "1/5": 28,
+   "1/10": 40,
+   "1/20": 79,
+   "1/50": 197,
+   "1/100": 394
+  }
+ },
+ "scan": {
+  "sup_d_delta": "0.6949266055978549",
+  "arg": [
+   28,
+   "mid"
+  ],
+  "sup_neg_d_Rminus": "3.906338349990467",
+  "arg_m": [
+   28,
+   "mid"
+  ],
+  "scan_points": 4875
+ },
+ "gates": [
+  {
+   "gate": "G1c:lim d*delta = (2v+1)/(4v) [identity]",
+   "pass": true,
+   "info": "exact symbolic check: 4v*c32 == (2v+1)*c33; makes R+(inf)=0, G3 universal in d"
+  },
+  {
+   "gate": "G7b:lim d*(Llow-1) = (2v+1)/(4v) [identity]",
+   "pass": true,
+   "info": "exact symbolic check: 4v*c29 == (2v+1)*c30; makes R-(inf)=0, G4 universal in d"
+  },
+  {
+   "gate": "factor>0:d",
+   "pass": true,
+   "info": "deg(d=1,v=0) y-shift coeffs: {'const': 2} (0s) "
+  },
+  {
+   "gate": "factor>0:d - 1",
+   "pass": true,
+   "info": "deg(d=1,v=0) y-shift coeffs: {'const': 2} (0s) "
+  },
+  {
+   "gate": "factor>0:d - 2",
+   "pass": true,
+   "info": "deg(d=1,v=0) y-shift coeffs: {'const': 2} (0s) "
+  },
+  {
+   "gate": "factor>0:v",
+   "pass": true,
+   "info": "deg(d=0,v=1) y-shift coeffs: {'magnitude': 1} (0s) "
+  },
+  {
+   "gate": "factor>0:2*v",
+   "pass": true,
+   "info": "deg(d=0,v=1) y-shift coeffs: {'magnitude': 1} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d*v**2 - 6*v**2 + 3*v + 1",
+   "pass": true,
+   "info": "deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 14*d*v**2 + 3*d*v + d + 12*v**2 - 7*v - 2",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 10*d*v**2 + 3*d*v + d + 6*v**2 - 2*v - 1",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 10*d*v**2 + 3*d*v + d + 6*v**2 - 3*v - 1",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 14*d*v**2 + 3*d*v + d + 12*v**2 - 6*v - 2",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d*v**2 - 6*v**2 + 7*v + 1",
+   "pass": true,
+   "info": "deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d*v**2 - 6*v**2 - v + 1",
+   "pass": true,
+   "info": "deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 14*d*v**2 - d*v + d + 12*v**2 + v - 2",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 10*d*v**2 - d*v + d + 6*v**2 + 2*v - 1",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 10*d*v**2 - d*v + d + 6*v**2 + v - 1",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:4*d**2*v**2 - 14*d*v**2 - d*v + d + 12*v**2 + 2*v - 2",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:12*d**2*v**2 - 42*d*v**2 + 7*d*v + 3*d + 36*v**2 - 19*v - 6",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:12*d**2*v**2 - 30*d*v**2 + 7*d*v + 3*d + 18*v**2 - 4*v - 3",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:12*d**2*v**2 - 42*d*v**2 - 5*d*v + 3*d + 36*v**2 + 5*v - 6",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "factor>0:12*d**2*v**2 - 30*d*v**2 - 5*d*v + 3*d + 18*v**2 + 8*v - 3",
+   "pass": true,
+   "info": "deg(d=2,v=2) y-shift coeffs: {'magnitude': 3} (0s) "
+  },
+  {
+   "gate": "G1:delta>=0 (NL-DL)",
+   "pass": true,
+   "info": "deg(d=32,v=28) y-shift coeffs: {'magnitude': 33} (1s) "
+  },
+  {
+   "gate": "G1b:d*delta<=18/25",
+   "pass": true,
+   "info": "deg(d=33,v=28) y-shift coeffs: {'magnitude': 34} (1s) "
+  },
+  {
+   "gate": "G3:R+<=Cu/d Cu=187/100",
+   "pass": true,
+   "info": "deg(d=35,v=32) y-shift coeffs: {'magnitude': 36} (1s) "
+  },
+  {
+   "gate": "G4:-R-<=Cl/d Cl=393/100",
+   "pass": true,
+   "info": "deg(d=31,v=30) y-shift coeffs: {'magnitude': 32} (1s) "
+  },
+  {
+   "gate": "G7:Llow>=1/2 (2NLl-DLl)",
+   "pass": true,
+   "info": "deg(d=30,v=26) y-shift coeffs: {'magnitude': 31} (1s) "
+  },
+  {
+   "gate": "G8a:x>=3d+1",
+   "pass": true,
+   "info": "deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) "
+  },
+  {
+   "gate": "G8b:x-2>=3d+1",
+   "pass": true,
+   "info": "deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) "
+  },
+  {
+   "gate": "G8c:567*(3dd-3d-4)>=566*(3dd-3d)",
+   "pass": true,
+   "info": "deg(d=2,v=0) y-shift coeffs: {'const': 2} (0s) "
+  },
+  {
+   "gate": "G8d:566*(beta(v)-1)<=2d(1+v)",
+   "pass": true,
+   "info": "deg(d=1,v=2) y-shift coeffs: {'magnitude': 2} (0s) "
+  },
+  {
+   "gate": "G8e:beta(v)<0 on box (6v^2-3v-1>0)",
+   "pass": true,
+   "info": "deg(d=0,v=2) y-shift coeffs: {'magnitude': 1} (0s) "
+  },
+  {
+   "gate": "G8f:K<28 (kappa step)",
+   "pass": true,
+   "info": "K=18/25"
+  },
+  {
+   "gate": "G2k:kappa=14K/(28-K), K<28",
+   "pass": true,
+   "info": "kap=126/341: makes K <= 2*kap*(1-K/28) an identity; series lemma e^x<=1+x+x^2/(2(1-x)) hand-proven"
+  }
+ ],
+ "all_pass": true
+}
