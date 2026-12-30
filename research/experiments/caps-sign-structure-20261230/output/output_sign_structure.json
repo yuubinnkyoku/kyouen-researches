@@ -1,0 +1,53 @@
+{
+ "all_pass": true,
+ "counting_note": "n_checks counts check() calls (fail-closed assertions)",
+ "elapsed_seconds": 0.091,
+ "experiment": "caps-sign-structure-20261230",
+ "failures": [],
+ "gates": {
+  "G0_partial_fraction_regression": {
+   "n_checks": 105,
+   "note": "B_r/D_r partial-fraction sum == direct binomial g, Fraction-exact (K8194 C6b regression)"
+  },
+  "G1_num6_closed_form_proof_grade": {
+   "n_checks": 738,
+   "note": "Num6 == 3(j^2-5j+8)(t-j) + (j-1)(j-2)(j-3) as t-polynomial coefficient identity (j=4..40); j^2-5j+8 > 0; Num6(j,j) == (j-1)(j-2)(j-3); positivity on grid j=4..60, t=j..j+10"
+  },
+  "G2_bracket_factorization_proof_grade": {
+   "n_checks": 3564,
+   "note": "A_r bracket form == K8194 two-binomial form as (t,j)-polynomial, k=5..12, r=0..k-4 (coefficient-complete); bracket (t-3)(k-r)-(2j-8) > 0 on grid"
+  },
+  "G3_sign_structure_exact": {
+   "n_checks": 6495,
+   "note": "A_r*(-1)^(k-r) < 0 (r<=k-4), A_{k-3} > 0, A_{k-2} sign by j (j>=6 neg, j=5 zero, j=4 pos), full strict alternation for j>=6; grid j=4..15, t=j..j+5, k=2..12"
+  },
+  "G4_alternating_domination_exact": {
+   "cases": {
+    "j4": 50,
+    "j5": 60,
+    "j_ge_6": 590
+   },
+   "n_checks": 3150,
+   "note": "at w0_alt and w0_alt+1: |B_r|/D_r strictly increasing over nonzero r; j>=6: g < 11-3j with -t_{k-2} <= S <= -t_{k-2}+t_{k-3}; j=5 (k>=3): g > -4 with t_{k-3}-t_{k-4} <= S <= t_{k-3}; j=4: g > -1 with t_{k-2}+t_{k-3}-t_{k-4} <= S <= t_{k-2}+t_{k-3}; grid j=4..12, t=j..j+4, k=2..10"
+  },
+  "G5_edge_exactness": {
+   "n_checks": 1872,
+   "note": "k=2 closed forms for all j (j>=6: 11-3j-kappa/(N-3); j=4: -1+(t-3)/(N-3); j=5: -4 exactly); k=3 unconditional g>-1 (j=4) / g>-4 (j=5) for all w=4..16"
+  },
+  "G6_tightness_observational": {
+   "n_checks": 232,
+   "note": "observed first crossing vs w0_alt for j>=6 grid; validity gated (w0_alt >= first), tightness stats reported only",
+   "report": {
+    "exact": 36,
+    "max": 3,
+    "median": 1,
+    "min": 0,
+    "n": 169,
+    "within_1": 103
+   }
+  }
+ },
+ "item": "K8195",
+ "n_checks": 16144,
+ "n_failures": 0
+}
