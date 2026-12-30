@@ -149,3 +149,22 @@ result=2, walls 98-102s; third A/B pair-identical result=2 nodes
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+42nd-wave recovery (0030z long-term lane, 2026-12-30, 01:31Z):
+env reset ~01:15-01:20Z wiped the sandbox and killed runner r2
+mid-measure (in-flight 404691 at gate pp3 - lost unpublished,
+resume-safe cold; no per-key raws lost, all 11 done keys
+published). Re-bridge 52/52-minimal git-blob-SHA-1-exact (scripts
+8 + input 9 + done/gate/third raws 33 + raw-k18cal pair +
+claim/log; slice logs, audit logs, runner logs, legal raws and
+README/MANIFEST not re-fetched - unbridged disclosure), engine
+pins sha256-verified (jsreplay 845856175d / third_impl
+08ea958ff5). k18cal RECOVERY bracket PASS 01:29:09Z (gate pp1/pp2
+node-exact 2,794,769 result=2 walls 15s/15s; third 3,206,199 /
+ttHits 1,825,665 / ttOverwrites 66,792 clean;
+k18cal-recovery-0030z.log; raw-k18cal merge-append). Fixed audit
+11/11 PASS 0 FAIL (audit-recovery-0030z.log). Runner r3
+relaunched 01:29:13Z (maxpar 1, STOP_AT_WIN, budget 100000s,
+setsid; 404691 cold first - the wave-lost key). 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
