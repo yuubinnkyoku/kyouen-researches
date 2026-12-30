@@ -1,0 +1,133 @@
+{
+  "small": {
+    "graph_orders": 3300,
+    "graphs": 1100,
+    "mixed": 1200
+  },
+  "fixtures": {
+    "fixed27-roots": {
+      "cases": 27,
+      "recognized": 7,
+      "facets": 853,
+      "legal_faces": 6367,
+      "dag_states": 13598,
+      "arcs": 14491,
+      "dag_smaller_than_faces": 3,
+      "max_peak": 457,
+      "max_width": 16
+    },
+    "fixed27-children": {
+      "cases": 323,
+      "recognized": 206,
+      "facets": 3624,
+      "legal_faces": 20285,
+      "dag_states": 31962,
+      "arcs": 35039,
+      "dag_smaller_than_faces": 112,
+      "max_peak": 156,
+      "max_width": 12
+    },
+    "holdout36-roots": {
+      "cases": 36,
+      "recognized": 15,
+      "facets": 1217,
+      "legal_faces": 6435,
+      "dag_states": 20959,
+      "arcs": 22144,
+      "dag_smaller_than_faces": 3,
+      "max_peak": 463,
+      "max_width": 18
+    },
+    "holdout36-children": {
+      "cases": 426,
+      "recognized": 288,
+      "facets": 4600,
+      "legal_faces": 18914,
+      "dag_states": 48136,
+      "arcs": 51963,
+      "dag_smaller_than_faces": 68,
+      "max_peak": 150,
+      "max_width": 15
+    },
+    "fresh36-roots": {
+      "cases": 36,
+      "recognized": 14,
+      "facets": 889,
+      "legal_faces": 4471,
+      "dag_states": 12824,
+      "arcs": 13666,
+      "dag_smaller_than_faces": 1,
+      "max_peak": 424,
+      "max_width": 17
+    },
+    "fresh36-children": {
+      "cases": 407,
+      "recognized": 333,
+      "facets": 3163,
+      "legal_faces": 12258,
+      "dag_states": 24884,
+      "arcs": 27249,
+      "dag_smaller_than_faces": 90,
+      "max_peak": 110,
+      "max_width": 13
+    }
+  },
+  "synthetic": [
+    {
+      "sites": 12,
+      "labels": 22,
+      "targets": [
+        52416,
+        null
+      ],
+      "width": 3,
+      "layer_states": 101,
+      "peak_states": 6,
+      "arcs": 116,
+      "attempts": 200,
+      "facets": 28
+    },
+    {
+      "sites": 24,
+      "labels": 46,
+      "targets": [
+        214695936,
+        null
+      ],
+      "width": 3,
+      "layer_states": 233,
+      "peak_states": 6,
+      "arcs": 272,
+      "attempts": 464,
+      "facets": 816
+    },
+    {
+      "sites": 48,
+      "labels": 94,
+      "targets": [
+        3602000092594176,
+        null
+      ],
+      "width": 3,
+      "layer_states": 497,
+      "peak_states": 6,
+      "arcs": 584,
+      "attempts": 992,
+      "facets": 696081
+    },
+    {
+      "sites": 61,
+      "labels": 120,
+      "targets": [
+        14753792379265744896,
+        null
+      ],
+      "width": 3,
+      "layer_states": 640,
+      "peak_states": 6,
+      "arcs": 753,
+      "attempts": 1278,
+      "facets": 26931732
+    }
+  ]
+}
