@@ -758,3 +758,30 @@ owner's exclusive right.
 - 9399 measurement ownership stays 0716z lane. 11x11 empty
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 46th-wave recovery evidence (0716z lane, 08:46Z)
+
+- Re-bridge 110/110 git-blob-SHA-1-exact at fetch time
+  (root docs 6 + input 3 + scripts 11 + per-key raws 90 = done
+  22 + gate 22 + third 22 + legal 22 + raw-k18cal pair 2);
+  history logs not re-fetched (takeover2-15 precedent,
+  disclosed); the two raw-k18cal files then gained the bracket
+  rows locally (merge-append, published in this commit).
+- Engine pins sha256-verified: jsreplay 845856175d /
+  third_impl 08ea958ff59c / keys-9399 5800cd56.
+- k18cal RECOVERY46-0716Z bracket PASS 08:23:28Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 15/14s
+  solo); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean (k18cal-recovery46-0716z.log).
+- Fixed audit 22/22 PASS 0 FAIL (audit-recovery46-0716z.log);
+  REMAINING 41 keys, head 86339 255361 259487.
+- Runner r18 launched 08:44:58Z (86339 + 255361 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; /proc single-instance
+  verified: 1 slice + 2 measure_one). 86339 re-measure is the
+  cross-wave determinism witness candidate vs the lost
+  pre-wave measurement disclosed in the recovery note (gate
+  7,706,230 4/4, third 9,149,178 pair-identical, LOSS(2)).
+- 9399 measurement ownership stays 0716z lane. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
