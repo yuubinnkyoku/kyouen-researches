@@ -1412,3 +1412,24 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## ck35 (1950z long-term lane, r15, 2026-12-30, 20:15Z)
+
++413455 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+fresh-cold node-exact 4,024,601 result=2, walls 47-50s; third
+A/B pair-identical result=2 nodes 4,606,913 ttHits 2,628,086
+clean; legal 104=104 PASS) + 411983 LOSS(2) @15M standard
+clean (gate pp1-pp4 4/4 fresh-cold node-exact 4,315,233
+result=2, walls 50-55s; third A/B pair-identical result=2
+nodes 5,016,348 ttHits 2,743,597 clean; legal 110=110 PASS)
+-> 54/63 raw-published, 54 LOSS(2), WIN 0. Both keys are the
+54th-wave in-flight losses, re-derived cold from scratch
+(cross-wave determinism: the 1633z r14 partials 413455 gate
+4/4 (observed 17:21:58Z-17:25:01Z, unpublished) and 411983
+gate (launched 17:22:54Z, unpublished) resolved identically at
+the same cap). Fixed audit 54/54 PASS 0 FAIL
+(audit-ck35-1950z.log). In flight: 408853 + 192125 (r15 maxpar
+2). 9 keys REMAINING: 408853 192125 402318 394133 382780
+368205 347433 65987 54819. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
