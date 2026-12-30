@@ -1,0 +1,53 @@
+{
+ "declaration": "ad6aedf5 (amendment 4)",
+ "self_scans": 11,
+ "m26_allplacement_scans": 85,
+ "total_scans": 96,
+ "self_scan_witness_finds": {
+  "6x23": 269,
+  "6x24": 20
+ },
+ "classes": {
+  "6x23": 127,
+  "6x24": 8
+ },
+ "known_refound": {
+  "6x23": "7/7",
+  "6x24": "6/7"
+ },
+ "new_witnesses": {
+  "6x23": 120,
+  "6x24": 2,
+  "total": 122
+ },
+ "new_verify": "122/122 PASS",
+ "new_vs_references_clash": "0 (vs 34 canons: K0815 12 + historical 10 + known 15)",
+ "new_spans": {
+  "6x23": [
+   17,
+   21
+  ],
+  "6x24": [
+   21,
+   22
+  ]
+ },
+ "new_deficient_rows": {
+  "6x23": {
+   "1": 120
+  },
+  "6x24": {
+   "1": 1,
+   "2": 1
+  }
+ },
+ "m26_allplacement": {
+  "scans": 85,
+  "safe_maximal": 0,
+  "witnesses": 0,
+  "candidates_each": 3304086,
+  "total_states": 280847310,
+  "U_census": "one uncovered cell per extra column, in the deficient row, at most one per column; 0 pattern violations across all 85 scans; U sizes 1..7"
+ },
+ "byte_compare_official_vs_preliminary": "192/192 identical (96 outputs + 96 seed files)"
+}

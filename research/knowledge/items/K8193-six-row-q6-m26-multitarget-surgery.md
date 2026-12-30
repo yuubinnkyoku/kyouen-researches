@@ -31,6 +31,9 @@ artifacts:
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/verify-fromscratch-selfboard.json, role: data, note: "from-scratch 検証電池 17/17（method-disjoint・Fraction・11 witness + 4 seed 陽性 + rm1/add1 陰性対照）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/congruence-selfboard.json, role: data, note: "合同照合（11件 pairwise 非合同・出版16石リストと0一致・第9類は欠損行軌道で排除・K0808-K0811 歴史 witness は当時未照合として開示→追加宣言3で閉鎖）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/historical-congruence/, role: data, note: "追加宣言3（歴史合同照合の閉鎖）: K0808-K0811 の出版座標10 witness（m=15..21）の from-scratch 再検証 10/10・新11 witness との合同照合 0/110・seed 0/40・m=8..14 は span 境界で排除・sd 26..32・歴史 pairwise 10類（m=15/17/19 に各2類以上という追加観察）・決定性 2走 byte 同一・制御全 PASS"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/witnesses-2hop/, role: data, note: "追加宣言4（2-hop 自盤 census）: 新11 witness の自盤 two-edit 近傍11走査で289 witness 発見→6x23 127合同類（既知7再発見+新120）・6x24 8類（6再発見+新2）。122新 witness 全件 from-scratch 検証 PASS・参照34正準形と衝突0・span 17..21/21..22・欠損行は 6x23 全て行1"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/m26-allplacement/, role: data, note: "追加宣言4（6x26 全配置レイヤー）: 既知15種の全 minx 配置85構成の two-edit 近傍は全て完全負（safe-maximal 0・witness 0・280,847,310 状態・U census パターン違反0）。鏡映は盤対称性で冗長。出版 shift-0 15走査と合わせ全配置（対称性除き完全）で witness-free"}
+  - {path: research/log/2026-12-30-six-row-q6-2hop-census-allplacement-declaration.md, role: declaration, note: "追加宣言4 ad6aedf5（publish-then-execute・予備結果開示済み・公式 run は宣言後に実施し 192/192 byte 同一）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/verify_witness_fromscratch.py, role: verifier, note: "任意盤 witness の from-scratch 検証器（engine と method-disjoint）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/congruence_check.py, role: verifier, note: "正準形合同照合器（canon4/D4・欠損行軌道）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/ref/k0815_w66_23.json, role: data, note: "合同照合参照正本（K0815 6x23 深除去 8 witness・fetch 一致）"}
@@ -91,7 +94,10 @@ artifacts:
 census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照: 1石除去→非極大・1石追加→非安全）。
 
 - **境界不変**: 6x23/6x24 は既に witness がある盤面のため M_{6,6} ∈ [26,495] 不変・前線 6x26
-  のまま。11件は witness census（合同類）への追加。
+  のまま。witness census（合同類）は追加宣言4の 2-hop census で 6x23 ≥ 127類・6x24 ≥ 9類に拡大。
+- **〔追加宣言4で強化〕6x26 全配置負**: 既知15種の全平行移動配置（対称性を除き完全・100配置）の
+  two-edit 近傍は 6x26 で witness-free（15出版+85新走査・330,408,600 状態）。6x26 witness は
+  既知 witness のいかなる配置からも編集距離 ≥ 3。
 - **合同**: 11件は pairwise 非合同（canon4/D4）。照合した出版16石リスト（4 seed・K0815
   w66_23 8件・K0815 extended 4件）のいずれとも非合同。K0815 第6弾の第9合同類（6x23・
   rows 4,5,5,5,5,5・石リスト未出版）は欠損行軌道 {0,5} vs 本11件の {1,4}/{2,3} で排除。
@@ -101,9 +107,11 @@ census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照
   （m≤14 盤の config は span_x≤13・span_y≤5・新11件は span_x≥17・span_y=5・translation+D4 は
   span 多重集合を保存し swap 也不能）。よって新11件は出版 (6,6) witness 記録全体と非合同。
   歴史 witness pairwise は10類（m=15/17/19 に各2類以上）。sd は全対 26..32（≥13 石移動）。
-- **witness 密度の構造観察**: 自盤 two-edit witness 数は前線へ向かって単調に希薄化 —
-  6（6x23 anchor）/ 4（6x24 c1）/ 1（6x24 c2）/ 0（6x25）。出版 m=25 witness は自盤近傍が
-  witness-free の唯一の前線 witness。6x23 の6件はいずれも anchor と同じ紧凑 bbox 18x6。
+- **witness 密度の構造観察〔追加宣言4で修正〕**: 元 seed の 1-hop では前線へ向かって
+  6（6x23 anchor）/ 4（6x24 c1）/ 1（6x24 c2）/ 0（6x25）と希薄化したが、これは 1-hop 限定の
+  観察だった。2-hop census（追加宣言4）では 6x23 の two-edit 到達圏は密（127類・新120件）。
+  m=25 witness の自盤 1-hop 隔離はそのまま成立するが、「後方盤の近傍も疎」という一般化は
+  正しくない。6x23 の6件はいずれも anchor と同じ紧凑 bbox 18x6。
 
 ## 新11 witness の 6x25/6x26 レイヤー（追加宣言2 98588e55・同セッション）
 
@@ -161,6 +169,11 @@ census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照
 - 2026-12-30（同日・訂正）: engine の `safe` カウンタは safe-maximal を数える（safe単独でない）。
   初稿の「safe すら 0」解釈を訂正（純除去435候補/走査は自明に safe・移植盤では非極大）。
   主結果（両盤で safe-maximal 0・レイヤー閉鎖・M_{6,6} ∈ [26,495]）は影響なし。
+- 2026-12-30（同日・追加宣言4 `ad6aedf5`）: 2-hop 自盤 census（11走査・289発見・6x23 127類
+  〔新120〕・6x24 8類〔新2〕・122/122 from-scratch 検証・衝突0）と 6x26 全配置レイヤー
+  （85走査・完全負・出版15走査と合わせ全配置 witness-free・330,408,600 状態）を公式実施。
+  公式 run は予備と 192/192 byte 同一。census: 6x23 ≥ 127類・6x24 ≥ 9類（閉包でない下界）。
+  密度希薄化観察を 1-hop 限定として修正。境界不変（M_{6,6} ∈ [26,495]・前線 6x26）。
 - 2026-12-30（同日・追加宣言3: 歴史合同照合の閉鎖）: K0808-K0811 の出版座標10 witness
   （m=15..21）を from-scratch 再検証（10/10 PASS・新検証器・厳密整数演算）し、新11 witness・
   seed4件との合同照合を実施: 0/110・0/40・歴史 pairwise 10類。座標未出版の m=8..14 は

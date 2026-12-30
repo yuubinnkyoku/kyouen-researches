@@ -378,3 +378,64 @@ Verdict-stone bookkeeping: this amendment consumes no verdicts, makes
 no absence claim, and does not touch the 11x11 empty board (UNKNOWN).
 check.py/build.py not run (scheduled task, no PC access — standard
 disclosure).
+
+## 2-hop self-board census + 6x26 all-placement layer (amendment 4, same later session)
+
+Declared in `research/log/2026-12-30-six-row-q6-2hop-census-allplacement-declaration.md`
+(amendment 4 commit `ad6aedf5`). Official runs executed after the declaration;
+192/192 byte-identical to the disclosed preliminary runs (96 scan outputs + 96
+per-scan seed files). Driver: `scripts/run_amendment4.py`.
+
+### (a) 2-hop self-board census (11 scans)
+
+The complete two-edit neighborhoods of the 11 new witnesses on their own home
+boards (6x23: 2,437,566 candidates/scan; 6x24: 2,711,790/scan). Results
+(`output/witnesses-2hop/`):
+
+- 289 witness finds (6x23: 269, 6x24: 20) -> **127 congruence classes at 6x23**
+  (all 7 known re-found + **120 NEW**) and **8 at 6x24** (6/7 known re-found +
+  **2 NEW**).
+- All **122 new witnesses from-scratch verified** (122/122, exact integer
+  verifier: pair-line walk + 3-point circle 4x4-determinant -> 3x3,
+  maximality via (q-1)-stone-curve blocking; `witnesses_2hop.jsonl` carries
+  rows/deficient-rows/span/canon-key per witness).
+- **0 clashes** against all 34 reference canonical forms (K0815's 12 lists +
+  10 historical + 15 known). New-witness spans 17..21 (6x23) / 21..22 (6x24),
+  so the amendment-3 span bound (m<=14 exclusion) applies to all of them.
+  Deficient rows: all 120 at 6x23 in row 1; 6x24 in rows 1/2 (K0815's ninth
+  class, orbit {0,5}, unrelated).
+- **Census impact**: 6x23 witness census >= 16 -> **>= 127 congruence
+  classes**; 6x24 >= 7 -> **>= 9**. Lower bounds within the 2-edit reach of
+  the known witnesses; NOT a closure (the 127 neighborhoods are unscanned).
+- **Observation correction**: the amendment-1 "witness density thins toward
+  the frontier (6/4/1/0)" was a 1-hop observation around the original seeds.
+  The 2-hop census shows the 6x23 two-edit reach is DENSE (120 new witnesses).
+  The m=25 self-board 1-hop isolation stands; "rear boards have sparse
+  neighborhoods" does not generalize.
+
+### (b) 6x26 all-placement layer (85 scans, complete negative)
+
+All minx placements (minx = 0..26-width, excluding the already-published
+shift-0 placement) of all 15 known witnesses, transplanted on 6x26
+(3,304,086 candidates/scan). Mirrors (H/V/HV) are redundant: they preserve
+witness-ness and map placements to placements, so minx enumeration is
+complete up to board symmetry.
+
+- **85/85 scans: safe-maximal 0, witnesses 0** (280,847,310 final states).
+  Candidates formula-exact in every scan.
+- U census: one uncovered cell per extra column, in the deficient row, at
+  most one per column — **0 pattern violations across all 85 scans**
+  (U sizes 1..7).
+- Combined with the 15 published shift-0 scans: the two-edit neighborhoods
+  of **every placement (up to symmetry) of every known (6,6) witness** are
+  witness-free on 6x26 (100 placements, 330,408,600 states). Any 6x26
+  witness is at edit distance >= 3 from every placement of every known
+  witness. Local negative, not absence.
+- **M_{6,6} in [26,495] unchanged, frontier stays 6x26.**
+
+Out of scope (disclosed): self-board scans of the 122 new witnesses
+(3-hop), their 6x26 transplant scans, and any closure claim.
+
+Verdict-stone bookkeeping: no verdicts consumed, no absence claim, 11x11
+empty board untouched (UNKNOWN). check.py/build.py not run (scheduled
+task, no PC access — standard disclosure).
