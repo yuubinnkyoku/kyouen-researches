@@ -1516,3 +1516,24 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck33 (2219z lane, 22:46Z) - RESULTS
+
+- +322441 LOSS(2) @15M standard clean (r25 cold): gate
+  pp1-pp4 node-exact 6,899,277 4/4 result=2 (walls
+  42-44s), third A/B @15M pair-identical result=2 nodes
+  8,259,830 ttHits 4,169,547 clean, legal 111==111.
+  KEY_DONE 22:41:31Z.
+- Fixed audit 39/39 PASS 0 FAIL (audit-ck33-2219z.log).
+  -> 39/63 = 34 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 4 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308), WIN 0.
+- Runner r25 continues: 321644 (heavy, gate still at
+  15M pass 1 after ~14 min) + 322771 in flight. 23 keys
+  remain after those. Publish-as-you-go.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
