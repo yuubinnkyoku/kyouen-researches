@@ -326,3 +326,19 @@ budget 100000s, setsid; 332935 cold re-measure first - the ck8
 claim-only confirmation - plus 337910 cold; /proc-verified alive).
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck9 (1153z long-term lane, r5, 2026-12-30, 12:15Z): +332935 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 8,305,182
+result=2, walls 99-114s; third A/B pair-identical result=2 nodes
+10,237,517 ttHits 4,917,633 ttOverwrites 6,043,213 clean; legal
+106=106 PASS) -> 9/63, 9 LOSS(2), WIN 0. Fixed audit 9/9 PASS 0 FAIL
+(audit-ck9-1153z.log). COLD RE-MEASURE CONFIRMS THE CK8 CLAIM
+NODE-EXACT: gate 8,305,182 / third 10,237,517 / ttHits 4,917,633 /
+ttOverwrites 6,043,213 all match the 0030z ck8 claim-only publish
+(5689fc83) - the claimed-but-raws-unpublished key is now raws-backed
+(12243 ck12 precedent); cross-session determinism witness (different
+host, ~10h apart). In flight: 337910 (r5; trap key - pp1 @15M INDET
+budget-exact nodes 15,000,000 wall 203s, 30M battery next) + 342586
+(r5, cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+exclusive right.
