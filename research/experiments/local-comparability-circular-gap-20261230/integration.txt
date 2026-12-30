@@ -1,0 +1,3 @@
+Parent audit 2026-12-30 JST:
+Checked exact residual construction; leaf transitivity/original-edge verification; independent depth induction for SG and P/N; strictly smaller open circular gaps and strict endpoint containment. The odd-cycle obstruction follows by partitioning a hypothetical poset by longest-chain rank: floor(n/2) antichains of size at most two cannot cover odd n.
+Both pinned input SHA256 match latest main. Independently reran verify.py with PYTHONHASHSEED=0; exit 0 and cmp audit.json replay.json exit 0. All three original artifact hashes pass. Full-circle arcs handled by theorem as universal conflicts, executable audit tests proper arcs only. No timing or unknown-board verdict.
