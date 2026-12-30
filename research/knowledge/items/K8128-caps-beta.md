@@ -25,12 +25,18 @@ artifacts:
 - path: research/experiments/caps-beta-20261230/scripts/beta_verify.py
   role: verifier
   note: 独立検証レーン (stdlib Fraction+math.comb+mpmath、sympy 不使用、beta_derive 不使用、全構成を定義から再実装)。10/10 PASS (4秒): 定数厳密再計算、アンカー8点 (t_d(10)=31…t_d(3000)=10307、厳密I_d)、サンドイッチ d∈[28,3000]全整数×ε∈{0.001,0.5,1} (違反0、最小マージン3.1e-8=O(1/d²))、厳密Fraction再確認 d∈[28,60]、mp/厳密レーン一致、定数サイジングスキャン (sup d·δ=0.6949≤0.72 等)、f_d R-bounds 30組完全Fraction、定理インスタンス d₀(ε) 7+2点、eps項境界
+- path: research/experiments/caps-beta-20261230/scripts/beta_stdlane.py
+  role: verifier
+  note: 完全 stdlib 第2検証レーン (2026-12-30 addendum。sympy・mpmath 不使用、純 Python 整数多項式+Fraction で全構成をスクラッチ再実装)。32/32 PASS (4秒): β' 商微分恒等式、全29ゲート多項式の y-expansion base=28 再検証 (factor>0 は重複2個除き18個)、12定数厳密一致、KE 2形式恒等、同一975点厳密Fractionスキャン (sup d·δ=0.6949266056、sup d·R⁺=1.8420424548、sup(−d·R⁻)=3.9063383500、主レーン derive.log と全桁一致)、d₀表一致。開発中に taylor シフトの偽 PASS (G3/G4/G8d) と log1p_hi 符号バグを検出・修正 (README §11 の12,13)
 - path: research/experiments/caps-beta-20261230/output/constants_beta.json
   role: data
   note: 全定数の整数ペア (K, κ, C_u, C_l, KE, C, e_lo, e_hi, A_LO, A_HI, B_LO, B_HI)、d₀表、スキャン情報 (sup d·δ=0.69493@28、sup −d·R⁻=3.90633@28)、29ゲート結果
 - path: research/experiments/caps-beta-20261230/output/beta_verification.json
   role: evidence
   note: 検証レーン10チェックの結果 (all_pass: true、4秒) + スキャンマージン
+- path: research/experiments/caps-beta-20261230/output/beta_stdlane.json
+  role: evidence
+  note: 第2検証レーン32チェックの結果 (all_pass: true、4秒)。ゲート・定数一致・厳密スキャン sup (文字列ペア)・d₀表
 - path: research/experiments/caps-beta-20261230/scripts/diag_true.py
   role: data
   note: 真値診断。d=200/1000/4000 で t⁺=⌈x⁺⌉=t_d 全点一致、t_d−x⁺∈[0.05,0.80]⊂[0,1)、恒等式 2e·ℓ₁=2α+β (ℓ₁=1/2+1/(2α)=0.6454941767) の厳密確認、lim d(logR(t⁺)−1)=ℓ₁
@@ -42,5 +48,5 @@ artifacts:
   note: v1 構成 (中心 x⁺−1) の float レーン。歴史的参考値のみ (v2 では不使用)
 - path: research/experiments/caps-beta-20261230/MANIFEST.sha256
   role: manifest
-scope: 対角閾値 t_d(d) := min{t≥3 : I_d(t,d)<0} の2次漸近窓 (w=d 固定軸、K8118/K8123 と同一 scope)。定理BETA は全称・構成的: ∀ε∈(0,1]、∀d≥d₀(ε)=max(28,⌊C/ε⌋+1) で ⌊A_LO·d+B_LO−ε⌋ < t_d(d) ≤ ⌈A_HI·d+B_HI+ε⌉。証明チェーン (正規化恒等式 → ε一様窓 → L̄/L̲ 構成 → R⁺/R⁻ → eps チェーン → 系T) は全リンク機械検証 (derive 29ゲート + 独立検証 10チェック、ALL PASS、相互独立実装)。サンドイッチ・スキャン・定理インスタンス・アンカーは有限確認であり証明の一部ではない。t_d の d>3000 の値・ceil 型閉形式 t_d=⌈2(e−1)d+β⌉ (有限観測では全点成立、t_d−x⁺∈[0.05,0.80))・切片極限 lim(t_d−2(e−1)d)=β (対角K-エスカレーション必要)・W(t,d) 閉形式・11×11 判定・d₀(ε) の最適性には主張しない。check.py/build.py 未実行 (PC到達不可、標準開示)。
-evidence: 定理BETA は手証明 (README 完全記述) + 二重機械検証。beta_derive.py (sympy): 29/29 ゲート PASS (21秒) — beta-monotone (β'=−3−1/(2(e−1)²)<0、sympy 微分恒等確認)、x_hi>x_lo、factor>0 ×16 (分母因子と Φ 級数妥当性 a₀,b₀,a₁,b₁≥c/3)、G1 (δ≥0、deg32)、G1b (d·δ≤18/25、deg33)、G3 (d·R⁺≤187/100、deg36)、G4 (−d·R⁻≤393/100、deg32)、G7 (L̲≥1/2、deg30)、G8a-d (eps チェーン前提)。すべて y-expansion base=28 全係数非負で [28,∞) を直接カバー。beta_verify.py (独立実装): 10/10 PASS (4秒) — V0 定数厳密一致、V1 アンカー8点厳密I_d、V2 サンドイッチ 8919点違反0 (最小マージン 3.1×10⁻⁸ @ d≈2990)、V2b 厳密Fraction、V2c レーン一致、V3 サイジングスキャン、V4 f_d R-bounds 30組、V5 定理インスタンス (d₀表再計算一致)、V6 eps境界。定数の自動サイジングは sup d·δ=0.69493@28 → K=18/25、sup d·R⁺=1.8420@28 → C_u=187/100、sup(−d·R⁻)=3.9063@28 → C_l=393/100 (いずれも整数点スキャン seed + 全称ゲート確認)。
+scope: 対角閾値 t_d(d) := min{t≥3 : I_d(t,d)<0} の2次漸近窓 (w=d 固定軸、K8118/K8123 と同一 scope)。定理BETA は全称・構成的: ∀ε∈(0,1]、∀d≥d₀(ε)=max(28,⌊C/ε⌋+1) で ⌊A_LO·d+B_LO−ε⌋ < t_d(d) ≤ ⌈A_HI·d+B_HI+ε⌉。証明チェーン (正規化恒等式 → ε一様窓 → L̄/L̲ 構成 → R⁺/R⁻ → eps チェーン → 系T) は全リンク機械検証 (derive 29ゲート + 独立検証 10チェック + 完全 stdlib 第2検証レーン 32チェック、ALL PASS、相互独立実装)。サンドイッチ・スキャン・定理インスタンス・アンカーは有限確認であり証明の一部ではない。t_d の d>3000 の値・ceil 型閉形式 t_d=⌈2(e−1)d+β⌉ (有限観測では全点成立、t_d−x⁺∈[0.05,0.80))・切片極限 lim(t_d−2(e−1)d)=β (対角K-エスカレーション必要)・W(t,d) 閉形式・11×11 判定・d₀(ε) の最適性には主張しない。check.py/build.py 未実行 (PC到達不可、標準開示)。
+evidence: 定理BETA は手証明 (README 完全記述) + 二重機械検証。beta_derive.py (sympy): 29/29 ゲート PASS (21秒) — beta-monotone (β'=−3−1/(2(e−1)²)<0、sympy 微分恒等確認)、x_hi>x_lo、factor>0 ×16 (分母因子と Φ 級数妥当性 a₀,b₀,a₁,b₁≥c/3)、G1 (δ≥0、deg32)、G1b (d·δ≤18/25、deg33)、G3 (d·R⁺≤187/100、deg36)、G4 (−d·R⁻≤393/100、deg32)、G7 (L̲≥1/2、deg30)、G8a-d (eps チェーン前提)。すべて y-expansion base=28 全係数非負で [28,∞) を直接カバー。beta_verify.py (独立実装): 10/10 PASS (4秒) — V0 定数厳密一致、V1 アンカー8点厳密I_d、V2 サンドイッチ 8919点違反0 (最小マージン 3.1×10⁻⁸ @ d≈2990)、V2b 厳密Fraction、V2c レーン一致、V3 サイジングスキャン、V4 f_d R-bounds 30組、V5 定理インスタンス (d₀表再計算一致)、V6 eps境界。定数の自動サイジングは sup d·δ=0.69493@28 → K=18/25、sup d·R⁺=1.8420@28 → C_u=187/100、sup(−d·R⁻)=3.9063@28 → C_l=393/100 (いずれも整数点スキャン seed + 全称ゲート確認)。beta_stdlane.py (完全 stdlib 第2検証レーン、2026-12-30 addendum): 32/32 PASS (4秒) — 全29ゲート多項式を y-expansion base=28 で再検証、β' 商微分恒等式、12定数厳密一致、KE 2形式恒等、同一975点厳密Fractionスキャンが主レーンと全桁一致 (sup d·δ=0.6949266056、sup d·R⁺=1.8420424548、sup(−d·R⁻)=3.9063383500)、d₀表一致。README §7 の eps チェーンを正確な5段階の式に確定 (C(n,t−1)≥C(n,5) の二項単調性、(n−4)⁵/120、G8c、G8d、下側の自明な分子上界)。
