@@ -13,7 +13,7 @@
   {
    "gate": "X2_exact_boundary",
    "pass": true,
-   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 2.0s"
+   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.5s"
   },
   {
    "gate": "X3_refutation",
@@ -69,10 +69,15 @@
    "gate": "X13_kappa",
    "pass": true,
    "detail": "|g_6 ka-free part - kappa| = 1.42e-75; 8-term |T-m8| <= 3/d^7 and |R7*d^6 - kappa| <= 3/d on 6 pts d<=5e4 (d=1000..50000)"
+  },
+  {
+   "gate": "X14_lambda",
+   "pass": true,
+   "detail": "|g_7 lambda-free part - lambda| = 1.36e-75; 9-term |T-m9| <= 3/d^8 and |R8*d^7 - lambda| <= 3/d on 5 pts d<=2e4 (d=1000..20000)"
   }
  ],
  "all_pass": true,
- "runtime_sec": 2.3,
+ "runtime_sec": 1.7,
  "td_anchors": {
   "10": 31,
   "601": 2063,
@@ -93,5 +98,6 @@
  "theta_num": "-1.1599352255067840011877042724835576594806330832219144489685995342197688067309485",
  "kappa_observed": "-1.5525 (R7*d^6 at d=1e5; superseded by X13)",
  "kappa_num": "-1.5523949800617599790404750255445916699682083775782393517236040058733751343218208",
- "next_coeff_observed": "-2.0408 (R8*d^7 at d<=2e4; observation only)"
+ "lambda_num": "-2.0402605255431430191494105745971940432802276427134284477168667935845189189864212",
+ "next_coeff_observed": "-2.55 (R9*d^8 tail at d<=1e4; mu observation only)"
 }
