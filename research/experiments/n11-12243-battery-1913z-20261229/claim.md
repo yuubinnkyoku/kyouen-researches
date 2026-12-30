@@ -101,3 +101,19 @@ measurement ownership: 0030z lane; a foreign publish on this
 battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Takeover1 evidence (0030z long-term lane, 2026-12-30, 00:35Z):
+bridge 65/65 git-blob-SHA-1-exact (full kit re-fetch from main at
+d4ea9765+, including the 8 done-key raw sets, ck1-ck4 audit logs
+and the START k18cal rows; raw-k18cal-gate/third merge-appended
+with the TAKEOVER1 rows, no history loss). Engine pins
+sha256-verified: jsreplay 845856175d / third_impl 08ea958ff5 /
+keys-12243 3b76cba1. k18cal TAKEOVER1 bracket PASS 00:31:56Z
+(gate pp1/pp2 node-exact 2,794,769 result=2, walls 17s/17s;
+third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean;
+k18cal-takeover1-0030z.log). Fixed audit 8/8 PASS 0 FAIL
+(audit-takeover1-0030z.log). Runner r2 launched 00:32:02Z
+(parallel_slice_12243.sh, maxpar 1, co-hosted with the 12166 r3 -
+2 node processes on 2 cores, within the ~4-parallel lane
+guideline; STOP_AT_WIN, budget 100000s, setsid detached; 413812
+cold first - the owner-death in-flight key). Publish-as-you-go.
