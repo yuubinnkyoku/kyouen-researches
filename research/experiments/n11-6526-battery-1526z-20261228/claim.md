@@ -890,3 +890,19 @@ lane; a foreign publish on this battery triggers yield;
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+ck36 (1245z long-term lane, r19, 2026-12-30, ~13:00Z):
++119931 +153239 both LOSS(2) @15M standard clean (cold
+re-measures of the r18 owner-death in-flight keys). 119931:
+gate pp1-pp4 node-exact 5,922,678 result=2 4/4, third A/B
+pair-identical 7,019,489 / ttHits 3,650,581 clean, legal
+112=112. 153239: gate pp1-pp4 node-exact 7,646,734 result=2
+4/4, third A/B pair-identical 9,064,137 / ttHits 4,649,774
+clean, legal 106=106. -> 56/63, 56 LOSS(2), WIN 0. Fixed
+audit 56/56 PASS 0 FAIL (audit-ck36-1300z.log); REMAINING 7,
+head 125597/157479 (in flight on r19). 6526 measurement
+ownership: 1245z lane; a foreign publish on this battery
+triggers yield; RELEASED-on-death if no next publish. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
