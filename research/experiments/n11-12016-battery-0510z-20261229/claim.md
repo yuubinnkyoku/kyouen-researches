@@ -1079,3 +1079,35 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover13 STAKE (1950z long-term lane, 2026-12-30 21:07Z)
+
+- Bar-expired orphan takeover: the 1803z owner has been
+  silent since the 55th-wave recovery evidence part2
+  6c5b54d6 19:06:17Z (~2h01m at stake time; the 120-min
+  orphan bar expired 21:06:17Z). The 55th-wave recovery note
+  fddc491f declared a re-bridge + RECOVERY55 bracket +
+  runner r16 (412014 trap + 408915) plan; r16 was launched
+  19:05Z per the evidence publish and no r16 result has been
+  published for ~2h. Pre-push re-check: no commit touching
+  this battery directory since 19:06:17Z; no competing
+  12016 claim on main.
+- State: 54/63 = 54 LOSS(2) (all rows adoption-pending
+  scratch), WIN 0. REMAINING 9 keys: 412014 (trap key;
+  r15-observed b1/b2 result=2 nodes 24,355,652 node-exact
+  pair, cross-wave determinism expected at cold re-measure)
+  + 408915, then 205413 402458 394265 382913 368312 347542
+  54905 in published priority order.
+- Plan: functional re-bridge (root docs + input 2 + scripts
+  8 + per-key raws 54x4 + raw-k18cal pair 2, history logs
+  not re-fetched, takeover2-12 precedent) -> engine pin
+  verify -> k18cal TAKEOVER13 bracket -> fixed audit 54/54
+  -> runner r17 (412014 + 408915 cold first, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> evidence publish
+  -> publish-as-you-go ck35+.
+- 12016 measurement ownership: 1950z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
