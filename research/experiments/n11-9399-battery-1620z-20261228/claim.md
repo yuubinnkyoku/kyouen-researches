@@ -999,3 +999,21 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck26 (0716z lane, 12:42Z) - RESULTS
+
+- +323392 LOSS(2) @15M standard clean (cold): gate pp1-pp4
+  node-exact 8,885,713 4/4 result=2, third A/B @15M
+  pair-identical result=2 nodes 10,685,918 (ttHits 5,323,387),
+  legal 115==115. KEY_DONE 12:38:33Z.
+- Fixed audit 32/32 PASS 0 FAIL (audit-ck26-1206z.log). ->
+  32/63 = 28 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 3 LOSS(2) @15M third-escalation records
+  (280001/282898/259487), WIN 0.
+- Runner r20 continues: 323417 (gate pp4 done 12:40:57Z, third
+  in flight) + 323308 (launched 12:38:33Z), publish-as-you-go.
+- 9399 measurement ownership stays 0716z lane; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
