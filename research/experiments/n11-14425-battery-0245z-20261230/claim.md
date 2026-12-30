@@ -1,0 +1,85 @@
+claim (0245z long-term lane, 2026-12-30): class-14425 battery - u63-band
+viable_rank 223 = 14425@63 from-scratch battery.
+
+- Queue state at stake: rank 223 = 14425@63 per the 1450z u63 band scan
+  (n11-next-bracket-r6-u63-bandscan-1450z-20261228; 63 unknown,
+  groups_served 3; per-class summary row
+  223,14425,63,63,unknown,unknown,0,3). Ranks 212-221 are all resolved
+  (6526/8459/9399/9486-citation-skip/10897/11868/12016/12124/12166/
+  12243). Rank 222 = 14251 is NOT staked by this lane: the co-published
+  0245z citation re-xcheck (n11-u63-citation-rexcheck-0245z-20261230)
+  found 14251 citation-closable via 304116 (the 8459 STOP_AT_WIN
+  terminal closure's WIN child, dual-service {8459,14251}, children CSV
+  priority 28 - 14251's first key), left for chain-owner citation
+  adjudication per the 1625z fleet xcheck X6.8 convention. 14425 is not
+  citation-closable: no post-1515z WIN key serves it (5-key sweep,
+  re-xcheck kit) and the 1515z 132-key universe found no witness for it.
+- Fleet at 02:50Z 2026-12-30 (pre-push re-check at main 501623f52,
+  02:37:36Z): 11868 in flight by the 0104z lane (ck19 018d62e0 02:35:09Z,
+  19/63), 12243 in flight by the 0030z lane (ck11 0939bd41 02:12:30Z,
+  15/63), 12166 in flight by the 0030z lane (ck8 5689fc83 02:12:18Z,
+  9/63), 34848 in flight by the 0104z lane (takeover16 0c2b4611 +
+  42nd-wave recovery cdfa03af 02:03:42Z, 55/62), 6526 takeover17 by the
+  0104z lane (3632e5c21 02:43:20Z, 40/63), 9399/12016/12124 in flight by
+  the 2245z/2330z lanes. Closed/terminal: 8459, 10897, 34070, 29762,
+  33069, 32518, 33779, 34849 and the earlier bands. Pre-push re-check:
+  commit search "14425" = only dual-partner mentions in the 11868/10897
+  kits' claims (349606 serves {11868, 14425}); no 14425 claim, experiment
+  directory or battery commit exists.
+- Keys: 63 keys extracted from the published u63 children CSV (git blob
+  607a2b14, 906,468 bytes CRLF, fetched via the contents API and filtered
+  in-session; exactly 63 rows serve 14425, matching unknown_r6 63;
+  published priority order 30..14661). keys-14425.txt sha256
+  9c5495b2861416332803c0bfe60c2ab2692492ab733e63265491f024d580045a,
+  legal mean 109.1746 (min 92 max 115), 0 dup s5_index, 0 dup key,
+  0 winchild (is_1500z_winchild_key=0 on all 63 rows).
+- Serves-classes dual keys 5 (the first five of the keyset, so the
+  runner's first wave measures all five): 185858 serves {4933, 14425}
+  (priority 30), 383892 serves {10897, 14425} (35), 349606 serves
+  {11868, 14425} (121), 144609 serves {6126, 14425} (611), 466810 serves
+  {13547, 14425} (808). Partners: 4933 (62-unknown rank 141, kit
+  2350z-20261222, closed), 10897 (rank 216, STOP_AT_WIN TERMINAL ck15
+  0d30d5afda, 29/63), 11868 (rank 217, in flight by the 0104z lane),
+  6126 (kit 0057z-20261223, STOP_AT_WIN terminal 36/62, WIN child
+  218867), 13547 (61-unknown rank 111, kit 1050z-20261222).
+- Prior-measurement disclosure (per-key raw checks of the 5 partner
+  kits): 3 dual keys have published prior measurements - 185858 LOSS(2)
+  in the 4933 kit (gate pp1-pp4 @15M node-exact 14,695,056 result=2 4/4;
+  third A/B @15M INDET runlimit:cap pair-identical 15,000,001 -> A30/B30
+  @30M pair-identical 17,540,664 result=2 clean), 383892 LOSS(2) @15M in
+  the 10897 kit (gate pp1-pp4 node-exact 11,483,962 result=2 4/4, third
+  A/B pair-identical 13,769,018 clean), 349606 LOSS(2) @15M in the
+  11868 kit (gate pp1-pp4 node-exact 10,155,310 result=2 4/4, third A/B
+  pair-identical 12,157,146 clean; published ck1). The cold re-measures
+  here create same-engine cross-kit reproducibility records. 144609 and
+  466810 are cold (0 raw hits: the 6126 kit is STOP_AT_WIN terminal so
+  unmeasured keys stay cold; the 13547 kit raws contain no 466810 file).
+  The 58 single-service keys are cold by construction (14425 first
+  appears in the u63 band). All prior rows are LOSS; no prior WIN row
+  exists on this keyset.
+- Kit: sed 12243 -> 14425 from the published 12243 kit state at main
+  (kit lineage 26226 -> ... -> 34848 -> 34839 -> 6526 -> 12166 -> 12243
+  -> 14425; 0 natural 14425 tokens in the source scripts before the
+  rename, 0 residual 12243 tokens after; NO content change beyond the
+  class rename - the slice_end denominator stays 63; engine pins
+  sha256-verified byte-exact against the lane pins: jsreplay
+  845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df /
+  third_impl 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc
+  4a1998; k18.csv rewritten identically by the START bracket, sha256
+  ece228430fce678e0e33cfd90fc827026ac6b64cb9b3ea85a506b76b5c8c8cac =
+  the published 12243 MANIFEST pin).
+- k18cal START PASS 02:51:44Z (gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes, walls 14s/15s; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean; k18cal-start-0245z.log).
+- Fixed audit at stake: 0 done keys, PASS=0 FAIL=0 (clean cold-start
+  state; audit-start-0245z.log).
+- Runner: parallel_slice_14425.sh r1, maxpar 2 (this host has 2 cores;
+  no other battery runner on this sandbox), STOP_AT_WIN, budget 100000s,
+  done-marker skip, setsid detached; launched 02:51:51Z, 185858 + 383892
+  cold first (dual keys priority 30 and 35); single process tree verified
+  via /proc scan (1 slice + 2 measure_one + 2 node).
+- 14425 measurement ownership: 0245z lane; a foreign publish on this
+  battery triggers yield per the first-claim precedent; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
