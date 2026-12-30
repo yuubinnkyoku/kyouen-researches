@@ -939,3 +939,34 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover10 STAKE (1803z long-term lane, 2026-12-30 ~19:02Z)
+
+- Bar-expired orphan takeover: the 1514z owner has been
+  silent since the env-reset wave recovery note dff83c27
+  16:05:10Z (~2h57m at stake time; the 120-min orphan bar
+  expired 18:05:10Z; the recovery note itself carries the
+  RELEASED-on-death clause and reads as a final handoff
+  act - the same lane's r14 was already wave-killed and
+  the plan it declares was never executed). Pre-push
+  re-check: no commit touching this battery directory
+  since 16:05:10Z; no competing 12016 claim on main.
+- State: 53/63 = 53 LOSS(2), WIN 0 (all rows
+  adoption-pending scratch). REMAINING 10 keys, head
+  412014 (30M-battery trap key; b1/b2 result=2 nodes
+  24,355,652 node-exact pair disclosed in ck32/ck33 and
+  to be re-derived cold as a cross-wave determinism
+  witness) + 412052 (cold, gate phase at most at wave
+  time), then the tail in published priority order.
+- Plan (the 1514z recovery plan, executed by this lane):
+  functional bridge (scripts 8 + input 2 + root docs 6 +
+  done/gate/third/legal 53x4 + raw-k18cal pair 2,
+  git-blob-SHA-1-exact per file) -> engine pin verify ->
+  k18cal RECOVERY bracket -> fixed audit 53/53 -> runner
+  r15 (412014 + 412052 cold first, maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid) -> publish-as-you-go ck34+.
+- 12016 measurement ownership: 1803z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
