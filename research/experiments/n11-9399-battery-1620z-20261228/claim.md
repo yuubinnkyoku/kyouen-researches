@@ -1596,3 +1596,42 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck36 (2219z lane, 23:15Z) - RESULTS
+
+- +323057 LOSS(2) @15M standard clean (r25 cold): gate
+  pp1-pp4 node-exact 9,255,693 4/4 result=2 (walls
+  120-124s), third A/B @15M pair-identical result=2 nodes
+  11,058,125 ttHits 5,522,806 clean, legal 114==114.
+  KEY_DONE 23:08:56Z.
+- Fixed audit 43/43 PASS 0 FAIL (audit-ck36-2219z.log;
+  run after both KEY_DONEs - 31605 completed in between
+  and is published as ck37 next, ck31 precedent).
+  -> 42/63 published with this ck.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
+
+
+## ck37 (2219z lane, 23:16Z) - RESULTS
+
+- +31605 LOSS(2) @15M standard clean (r25 cold): gate
+  pp1-pp4 node-exact 5,756,121 4/4 result=2 (walls
+  76-78s), third A/B @15M pair-identical result=2 nodes
+  6,683,392 ttHits 3,551,148 clean, legal 104==104.
+  KEY_DONE 23:11:10Z.
+- Fixed audit 43/43 PASS 0 FAIL (audit-ck37-2219z.log,
+  identical 43-key state snapshot as ck36).
+  -> 43/63 = 36 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 6 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771/321644), WIN 0.
+- Runner r25 continues: 318554 + 319356 in flight. 20 keys
+  remain. Publish-as-you-go.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
