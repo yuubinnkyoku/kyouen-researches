@@ -776,3 +776,39 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## 2026-12-30 1543z lane - 11868 takeover11 execution
+
+- Takeover11 plan executed in full 16:08-16:13Z: functional
+  bridge re-verified blob-exact vs main 933f02a8 (21 done keys
+  done/gate/third 63 per-key raws + supp60 raws + scripts +
+  inputs + root docs + battery log; the stale MANIFEST pins for
+  audit_11868.py / build_verdict_11868.py predate their 21-key
+  extension - current main versions verified sha256-exact
+  locally), engine pins sha256-verified before every run.
+- k18cal TAKEOVER11 bracket PASS 16:08:49Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 x2, third 3,206,199 ttHits
+  1,825,665 ttOverwrites 66,792 clean (rows appended to the
+  raw-k18cal pair; k18cal-takeover11-1608z.log).
+- Fixed audit 21/21 PASS 0 FAIL (audit-takeover11-1609z.log);
+  21/63 = 21 LOSS(2), 0 INDET, WIN 0.
+- Runner r14 live 16:08:58Z (pid 1082, single instance
+  /proc-verified, maxpar 2, STOP_AT_WIN, budget 100000s):
+  409639 (30M battery cold re-measure, r12 in-flight loss) +
+  409422 (cold, r12 in-flight loss) first. 409639 legal
+  115=115 PASS, pp1+pp2 @15M INDET budget-exact done
+  16:11:19Z/16:14:20Z (30M battery route confirmed; partial
+  gate rows published as evidence protection); 409422 legal
+  112=112 PASS
+  after a sandbox-env intervention (the legal-probe node
+  process completed its output but hung on the event loop via
+  the experimental UNDICI EnvHttpProxyAgent; the completed
+  probe output file was intact, the process was terminated at
+  16:13:51Z and the worker resumed cleanly - env noise, not an
+  engine defect; slice-409422.log carries the Terminated line).
+- 11868 measurement ownership: 1543z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
