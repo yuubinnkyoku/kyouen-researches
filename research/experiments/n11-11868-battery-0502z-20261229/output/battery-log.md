@@ -243,3 +243,26 @@
   02:26:25Z (gate 4/4 concordant node-exact 43,490,951),
   A60 in flight. Audit 19/19 PASS. 11x11 UNKNOWN; verdicts
   NOT consumed.
+- 09:24:26Z k18cal TAKEOVER9 bracket PASS (0908z lane, takeover9
+  stake 700be783): two bracket runs 09:20:02Z + 09:24:26Z, both
+  node-exact - gate pp1/pp2 node-exact 2,794,769 result=2 both
+  passes (walls 17-18s solo / 35-50s co-hosted); third 3,206,199
+  / ttHits 1,825,665 / ttOverwrites 66,792 clean both runs.
+  Bridge functional 116/116 git-blob-SHA-1-exact (scripts 8 +
+  input 2 + root docs 5 + battery log + done-19 per-key raws 95 +
+  raw-k18cal pair + runner-r10/supp60-0104z/audit-ck19 logs;
+  history audit/k18cal/runner/supp60 logs not re-fetched,
+  partial-bridge precedent). Disclosure: gate-409639.txt
+  confirmed absent from main - the ck19 're-derived' pp1-pp4 @15M
+  rows were local-only wave-lost, 409639 re-measures fully cold.
+  Engine pins sha256-verified: jsreplay 845856175d / third_impl
+  08ea958ff5 / keys-11868 37b97ab188. Fixed audit 19/19 PASS 0
+  FAIL. Runner r11 launched 09:20:11Z (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached, single-tree /proc verified):
+  409639 (15M gate cold, then 30M battery) + 74845 cold.
+  supp60-409792-resume relaunched in parallel 09:20:11Z: c1/c2/c3
+  skip-grep resumed from the published rows (result=2 nodes
+  43,490,951 all three), c4 @60M gate + A60/B60 @60M third in
+  flight. 3 node processes on 2 cores. 19/63 = 18 LOSS(2) + 1
+  INDET-at-30M (409792), WIN 0. 11x11 UNKNOWN; verdicts NOT
+  consumed.
