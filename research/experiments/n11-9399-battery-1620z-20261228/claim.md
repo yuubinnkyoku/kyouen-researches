@@ -1327,3 +1327,53 @@ owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## Takeover14 evidence (1803z long-term lane, 2026-12-30, 18:57Z)
+
+- Bridge functional 166/166 git-blob-SHA-1-exact against
+  current main (root docs 6 incl. claim.md roundtrip +
+  input 3 + scripts 11 + per-key raws 144 + raw-k18cal
+  pair 2; history audit/k18cal/runner/slice logs not
+  re-fetched, partial-bridge per the takeover2-13
+  precedent). Engine/input pins sha256-verified on the
+  bridged files: jsreplay 845856175d, third_impl
+  08ea958ff59c, k18.csv ece228430f, keys-9399 5800cd56.
+- MANIFEST note: the kit MANIFEST-sha256 is stale for
+  audit_9399.py and the kit log (post-MANIFEST updates,
+  e.g. supp60/gate60 support); the bridge standard is the
+  per-file git blob SHA (all 166 exact). README,
+  build_verdict, measure_one, merge_raw, parallel_slice,
+  k18cal and both engine pins still match the MANIFEST.
+- k18cal TAKEOVER14 bracket PASS 18:54:33Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - identical to every prior bracket.
+- Fixed audit 36/36 PASS 0 FAIL (audit-takeover14-1803z.log);
+  REMAINING 27 keys (323308 321644 322051 322441 322771
+  323057 31605 318554 319356 320011 320623 321179 228149
+  233597 238725 243809 248747 313561 314794 315891 316845
+  317775 310823 312231 10809 233819 125224).
+- Runner r23 launched 18:55:06Z (pid 49943, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; 323308 + 321644 cold
+  first). Publish-as-you-go ck31+. 323308 cold re-measure
+  doubles as the cross-wave determinism witness vs the lost
+  r22 partials (gate 4/4 node-exact 13,343,748 result=2 +
+  third A/B @15M pair-identical INDET 7,386,229).
+- Incident disclosure (double-launch, no raw impact): the
+  first setsid launch at 18:54:56Z appeared failed (log
+  absent at the +3s check) and was relaunched at 18:55:06Z;
+  both families were then found live on the same two keys
+  (323308 + 321644). The first family (runner pid 49764 +
+  workers 49770/49774) was TERM/KILLed at ~18:55:35Z before
+  any raw rows were written (gate files verified 0 bytes,
+  no done/third/legal rows); the first family's slice header
+  line was lost to the second open's truncation of
+  runner-r23.log. Engine pins are identical across families
+  so no measurement divergence was possible; the single
+  remaining family (pid 49943) continues.
+- 9399 measurement ownership: 1803z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
