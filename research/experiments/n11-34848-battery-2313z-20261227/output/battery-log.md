@@ -1102,3 +1102,19 @@
   62/62. 11x11 UNKNOWN; verdicts NOT consumed;
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 2026-12-30 1436z lane - 34848 ck66 (+623813 LOSS(2), 62/62)
+
+- +623813 LOSS(2) @30M battery + 60M supp clean cold (r32
+  SLICE_END 15:25:14Z 62/62): gate pp1-4 @15M INDET
+  budget-exact; b1-b4 @30M result=2 node-exact 26,236,121 4/4;
+  third A/B + A30/B30 @30M INDET runlimit:cap pair-identical
+  (30,000,001/14,537,526/25,805,686 - cross-wave witness exact
+  vs the 47th/50th-wave disclosures); supp60 A60/B60 @60M
+  pair-identical result=2 nodes 31,482,003 clean; legal 114=114.
+  Audit 62 done-keys: 61 PASS + 1 expected known-limit FAIL
+  (623813 A30-result-vs-gate; verdict source is the 60M supp
+  pair per the 496101/489047/409792 precedent, manually
+  verified). 62/62 = 62 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts
+  NOT consumed; adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
