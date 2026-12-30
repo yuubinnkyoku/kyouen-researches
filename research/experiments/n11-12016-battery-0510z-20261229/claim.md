@@ -885,3 +885,20 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 1514z lane - ck32 (+412087)
+
+- +412087 LOSS(2) @15M third-escalation clean: gate pp1-pp4
+  node-exact 13,317,667 result=2 4/4 (walls 172-196s; the r13
+  pre-wave disclosed pp1-pp3 pair reproduced node-for-node -
+  cross-wave determinism witness), third A/B @15M INDET
+  runlimit:cap pair-identical nodes 7,737,499 -> A30/B30 @30M
+  pair-identical result=2 nodes 15,728,906 clean, legal 113=113
+  PASS -> 52/63, 52 LOSS(2), WIN 0. Fixed audit 52/52 PASS 0
+  FAIL (audit-ck32-1514z.log).
+- In flight: 412014 (r14, 30M battery - b1 result=2 nodes
+  24,355,652 node-exact, the pre-wave disclosed b1/b2 pair
+  reproduced; b2 running) + 412075 (r14 next).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
