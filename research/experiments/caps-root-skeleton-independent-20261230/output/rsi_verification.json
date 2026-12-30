@@ -1,0 +1,863 @@
+{
+ "kit": "caps-root-skeleton-independent-20261230",
+ "target": "K8148 (caps-root-skeleton-20261230)",
+ "gates": {
+  "V0_input_integrity": true,
+  "G0_sturm_unit_tests": true,
+  "V1_polynomial_identity_118": true,
+  "V2_lemmaS_route_118": true,
+  "V3_sturm_census_77plus1": true,
+  "V4_crootof_band_57plus1": true,
+  "V5_laws_exact": true,
+  "V6_side_collision": true
+ },
+ "all_pass": true,
+ "v0": {
+  "root_skeleton_census.json": {
+   "sha256": "50788ba310963548f33eb91018e29a4bdf7ee0260d72c91b72de319e601614fb",
+   "match": true
+  },
+  "root_skeleton_identity_ext.json": {
+   "sha256": "c95e1af50ae4e23bd730fe74a928bc66db8f736b07d9254c680aceaa10a7643d",
+   "match": true
+  },
+  "root_skeleton_laws.json": {
+   "sha256": "71dfe67938a895ccddaaae43179cf75f7d286350f074496bb5d178d5fe3294cf",
+   "match": true
+  }
+ },
+ "v1": {
+  "n": 118,
+  "all_ok": true
+ },
+ "v2": {
+  "n": 118,
+  "all_ok": true
+ },
+ "v3": {
+  "n": 78,
+  "n_match": 77,
+  "n_corrigendum": 1,
+  "all_squarefree": true,
+  "corrigendum_rows": [
+   {
+    "jk": 3,
+    "family": "cross",
+    "endpoint_roots": [
+     "3"
+    ],
+    "corrected": {
+     "interval_counts": [
+      1
+     ],
+     "above_jk": 1,
+     "sign_at_jk": 0,
+     "total_real": 2
+    }
+   }
+  ]
+ },
+ "v4": {
+  "n": 58,
+  "n_match": 57,
+  "n_corrigendum": 1,
+  "band": "jk=2..30 both families",
+  "exact_side_rows": 34
+ },
+ "v5": {
+  "recomputed": {
+   "parity_violations": 0,
+   "flip_mismatches": 2,
+   "last_parity_law_viol": 2,
+   "count_gt2": 0,
+   "above_jk_not1": [],
+   "windows": [
+    {
+     "jk": 2,
+     "family": "num",
+     "twos": [],
+     "flip": null
+    },
+    {
+     "jk": 2,
+     "family": "cross",
+     "twos": [],
+     "flip": null
+    },
+    {
+     "jk": 3,
+     "family": "num",
+     "twos": [],
+     "flip": null
+    },
+    {
+     "jk": 3,
+     "family": "cross",
+     "twos": [],
+     "flip": null
+    },
+    {
+     "jk": 4,
+     "family": "num",
+     "twos": [],
+     "flip": 1
+    },
+    {
+     "jk": 4,
+     "family": "cross",
+     "twos": [],
+     "flip": 1
+    },
+    {
+     "jk": 5,
+     "family": "num",
+     "twos": [],
+     "flip": 1
+    },
+    {
+     "jk": 5,
+     "family": "cross",
+     "twos": [],
+     "flip": 1
+    },
+    {
+     "jk": 6,
+     "family": "num",
+     "twos": [
+      1
+     ],
+     "flip": 2
+    },
+    {
+     "jk": 6,
+     "family": "cross",
+     "twos": [
+      1
+     ],
+     "flip": 2
+    },
+    {
+     "jk": 7,
+     "family": "num",
+     "twos": [
+      1
+     ],
+     "flip": 2
+    },
+    {
+     "jk": 7,
+     "family": "cross",
+     "twos": [
+      1
+     ],
+     "flip": 2
+    },
+    {
+     "jk": 8,
+     "family": "num",
+     "twos": [
+      1
+     ],
+     "flip": 2
+    },
+    {
+     "jk": 8,
+     "family": "cross",
+     "twos": [
+      1
+     ],
+     "flip": 2
+    },
+    {
+     "jk": 9,
+     "family": "num",
+     "twos": [
+      1
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 9,
+     "family": "cross",
+     "twos": [
+      1
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 10,
+     "family": "num",
+     "twos": [
+      1
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 10,
+     "family": "cross",
+     "twos": [
+      1
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 11,
+     "family": "num",
+     "twos": [
+      1
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 11,
+     "family": "cross",
+     "twos": [
+      1
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 12,
+     "family": "num",
+     "twos": [
+      1,
+      4
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 12,
+     "family": "cross",
+     "twos": [
+      4
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 13,
+     "family": "num",
+     "twos": [
+      4
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 13,
+     "family": "cross",
+     "twos": [
+      4
+     ],
+     "flip": 3
+    },
+    {
+     "jk": 14,
+     "family": "num",
+     "twos": [
+      3
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 14,
+     "family": "cross",
+     "twos": [
+      3
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 15,
+     "family": "num",
+     "twos": [
+      3
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 15,
+     "family": "cross",
+     "twos": [
+      3
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 16,
+     "family": "num",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 16,
+     "family": "cross",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 17,
+     "family": "num",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 17,
+     "family": "cross",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 18,
+     "family": "num",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 18,
+     "family": "cross",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 4
+    },
+    {
+     "jk": 19,
+     "family": "num",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 19,
+     "family": "cross",
+     "twos": [
+      3,
+      6
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 20,
+     "family": "num",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 20,
+     "family": "cross",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 21,
+     "family": "num",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 21,
+     "family": "cross",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 22,
+     "family": "num",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 22,
+     "family": "cross",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 23,
+     "family": "num",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 23,
+     "family": "cross",
+     "twos": [
+      6,
+      8
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 24,
+     "family": "num",
+     "twos": [
+      6,
+      8,
+      10
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 24,
+     "family": "cross",
+     "twos": [
+      6,
+      8,
+      10
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 25,
+     "family": "num",
+     "twos": [
+      6,
+      8,
+      10
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 25,
+     "family": "cross",
+     "twos": [
+      6,
+      8,
+      10
+     ],
+     "flip": 5
+    },
+    {
+     "jk": 26,
+     "family": "num",
+     "twos": [
+      5,
+      8,
+      10
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 26,
+     "family": "cross",
+     "twos": [
+      5,
+      8,
+      10
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 27,
+     "family": "num",
+     "twos": [
+      5,
+      8,
+      10
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 27,
+     "family": "cross",
+     "twos": [
+      5,
+      8,
+      10
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 28,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 28,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 29,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 29,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 30,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 30,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 31,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 31,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 32,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12,
+      14
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 32,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12,
+      14
+     ],
+     "flip": 6
+    },
+    {
+     "jk": 33,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12,
+      14
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 33,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12,
+      14
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 34,
+     "family": "num",
+     "twos": [
+      8,
+      10,
+      12,
+      14
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 34,
+     "family": "cross",
+     "twos": [
+      8,
+      10,
+      12,
+      14
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 35,
+     "family": "num",
+     "twos": [
+      10,
+      12,
+      14
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 35,
+     "family": "cross",
+     "twos": [
+      10,
+      12,
+      14
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 36,
+     "family": "num",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 36,
+     "family": "cross",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 37,
+     "family": "num",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 37,
+     "family": "cross",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 38,
+     "family": "num",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 38,
+     "family": "cross",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 39,
+     "family": "num",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 39,
+     "family": "cross",
+     "twos": [
+      10,
+      12,
+      14,
+      16
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 40,
+     "family": "num",
+     "twos": [
+      12,
+      14,
+      16,
+      18
+     ],
+     "flip": 7
+    },
+    {
+     "jk": 40,
+     "family": "cross",
+     "twos": [
+      12,
+      14,
+      16,
+      18
+     ],
+     "flip": 7
+    }
+   ],
+   "flip_mismatch_rows": [
+    [
+     8,
+     "cross",
+     [
+      0,
+      2
+     ],
+     2
+    ],
+    [
+     10,
+     "cross",
+     [
+      0,
+      3
+     ],
+     3
+    ]
+   ],
+   "last_parity_rows": [
+    [
+     9,
+     "num",
+     1
+    ],
+    [
+     9,
+     "cross",
+     1
+    ]
+   ],
+   "kstar_float_agree": true
+  },
+  "compare": {
+   "parity_violations": true,
+   "flip_mismatches": true,
+   "last_parity_law_viol": true,
+   "count_gt2": true,
+   "above_jk_not1": true,
+   "windows_rows": true
+  },
+  "published": {
+   "parity_violations": 0,
+   "flip_mismatches": 2,
+   "last_parity_law_viol": 2,
+   "count_gt2": 0,
+   "above_jk_not1": []
+  }
+ },
+ "v6": {
+  "rows": 54,
+  "side_ok": 378,
+  "side_bad": 2,
+  "side_bad_detail": [
+   {
+    "jk": 40,
+    "family": "num",
+    "ks": [
+     8
+    ]
+   },
+   {
+    "jk": 40,
+    "family": "cross",
+    "ks": [
+     8
+    ]
+   }
+  ],
+  "collide_false_neg": 0,
+  "collide_false_pos": 14,
+  "methods": [
+   "crootof-exact",
+   "nroots-reproduction"
+  ]
+ },
+ "runtime_note": "checkpointed execution; see rsi_checkpoint.json for per-row data"
+}
