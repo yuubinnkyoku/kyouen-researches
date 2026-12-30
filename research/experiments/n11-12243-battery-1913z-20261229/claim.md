@@ -278,3 +278,13 @@ measured-done 11:08:17Z, publish follows as ck14; in flight
 328199 + 413974 (r4 maxpar 2). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck14 (1036z long-term lane, r4, 2026-12-30, 11:12Z): +353316 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+10,021,031 result=2, walls 130-131s; third A/B pair-identical
+result=2 nodes 11,655,982 ttHits 5,734,761 ttOverwrites 7,461,678
+clean; legal 105=105 PASS) -> 17/63 raw-published, 17 LOSS(2),
+WIN 0. Fixed audit 17/17 PASS 0 FAIL (audit-ck14-1036z.log). In
+flight: 328199 + 413974 (r4 maxpar 2). 11x11 UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
