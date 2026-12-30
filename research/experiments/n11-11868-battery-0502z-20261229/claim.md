@@ -479,3 +479,18 @@ battery).
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 42nd-wave recovery note (0104z long-term lane, 11868 battery, 2026-12-30 ~02:05Z)
+
+- The 42nd env-reset wave (~02:00-02:03Z) wiped the sandbox
+  and killed the runners mid-flight. Published state safe.
+  Unpublished in-flight losses (all resume-safe cold,
+  deterministic engine re-derives): see the battery log.
+- Plan: re-bridge -> k18cal RECOVERY bracket -> fixed audit ->
+  runner + supp60 relaunch (same shape as the takeover8/16
+  launches). Measurement ownership stays with the 0104z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
