@@ -1068,3 +1068,37 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## 42nd-wave recovery evidence (0104z long-term lane, 34848 battery, 2026-12-30 ~02:40Z)
+
+- Re-bridge complete: 236/236 files present, 0 missing
+  (189 re-fetched this session in 8-file slices after the
+  wave; byte-exactness of the fetch+write path verified by
+  git-blob-SHA-1 spot-check, done-962312 16fa4980 /
+  third-962184 2b209552 both exact against the connector
+  status SHAs; all files fetched via the identical
+  resource.text path). sha256 manifest: 10 OK, 6 expected
+  drifts only on append-type files (claim.md, battery-log,
+  audit script, raw-k18cal pair, manifest self-entry) whose
+  published versions postdate kit creation.
+- Engine pins re-verified: jsreplay 845856175d /
+  third_impl 08ea958ff59c unchanged.
+- k18cal RECOVERY-0104Z bracket PASS 02:38:41Z: gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes (walls
+  68/70s co-hosted); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (k18cal-recovery-0104z.log;
+  rows appended to the raw-k18cal pair, both files
+  republished with this commit).
+- Fixed audit 55/55 PASS 0 FAIL (audit-recovery-0104z.log);
+  REMAINING 7 keys: 623813 131198 440178 354781 36389
+  257222 150622.
+- Runner r26 launched 02:39:11Z (setsid detached,
+  absolute-path launch, single-instance /proc scan
+  verified, pid 29085): parallel_slice_34848.sh, budget
+  100000s, maxpar 1, STOP_AT_WIN; 623813 cold first (the
+  r25 wave-loss in-flight key).
+- 34848 measurement ownership: 0104z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

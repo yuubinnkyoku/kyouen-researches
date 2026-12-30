@@ -899,3 +899,12 @@
   3 node processes, STOP_AT_WIN, budget 100000s), 623813 cold
   first, single-tree /proc verified. 55/62 = 55 LOSS(2),
   WIN 0. 11x11 UNKNOWN; verdicts NOT consumed.
+- 02:40Z 42nd-wave recovery evidence: re-bridge 236/236
+  (0 missing, blob-exact fetch path spot-verified), pins
+  re-verified, k18cal RECOVERY-0104Z bracket PASS 02:38:41Z
+  (gate 2,794,769 node-exact both passes, walls 68/70s
+  co-hosted; third 3,206,199/1,825,665/66,792 clean), fixed
+  audit 55/55 PASS 0 FAIL. Runner r26 launched 02:39:11Z
+  (maxpar 1, STOP_AT_WIN, budget 100000s, single-instance
+  verified), 623813 cold first. 55/62 = 55 LOSS(2), WIN 0.
+  11x11 UNKNOWN; verdicts NOT consumed.
