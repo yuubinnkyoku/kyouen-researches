@@ -994,3 +994,41 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## Takeover10 EVIDENCE (1520z long-term lane, 2026-12-30 ~15:40Z)
+
+- Stake e862bdbc pushed 15:36Z (pre-push re-check clean at
+  2b80f232: no 12124 activity since eae19a47). Functional
+  bridge 171/171 git-blob-SHA-1-exact at fetch time (root docs
+  3 + input 2 + scripts 8 + per-key raws done/gate/third/legal
+  39x4 + raw-k18cal pair 2; history audit/k18cal/runner/slice
+  logs are published and not functionally required - partial
+  bridge per takeover precedent). MANIFEST-sha256 rows are the
+  1230z stake originals and are stale for claim.md and the
+  raw-k18cal pair (disclosed, unchanged convention).
+- Engine pins sha256-verified before any compute: jsreplay
+  845856175d / third_impl 08ea958ff5 / keys-12124 7507048536 /
+  k18.csv ece228430fce (k18cal sha_pin plus local sha256sum).
+- k18cal TAKEOVER10-1520Z bracket PASS (end 15:35:27Z): gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes (walls
+  14/14s solo); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (k18cal-takeover10-1520z.log; the
+  raw-k18cal pair rows are the primary evidence).
+- Fixed audit 39/39 PASS 0 FAIL (audit-takeover10-1520z.log).
+  REMAINING 24 keys: 410917 413439 413423 411468 407978 295829
+  400892 392088 380176 364711 343048 413484 413470 413455
+  411983 408853 192125 402318 394133 382780 368205 347433
+  65987 54819.
+- Runner r13 launched 15:35:32Z (pid 14392, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; single instance
+  verified via /proc scan - no other battery runner on this
+  host, 2 cores): 410917 (heavy standard, cold re-measure,
+  third-escalation track) + 413439 (cold) first, then the tail
+  in published priority order. Per-key ck25+ publishes to
+  follow.
+- 12124 measurement ownership: 1520z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
