@@ -1,0 +1,722 @@
+{
+ "parity_violations": 0,
+ "flip_mismatches": 2,
+ "last_parity_law_viol": 2,
+ "count_gt2": 0,
+ "above_jk_not1": [],
+ "side_ok": 378,
+ "side_bad": 2,
+ "collide_false_neg": 0,
+ "collide_false_pos": 14,
+ "windows": [
+  {
+   "jk": 2,
+   "family": "num",
+   "twos": [],
+   "flip": null
+  },
+  {
+   "jk": 2,
+   "family": "cross",
+   "twos": [],
+   "flip": null
+  },
+  {
+   "jk": 3,
+   "family": "num",
+   "twos": [],
+   "flip": null
+  },
+  {
+   "jk": 3,
+   "family": "cross",
+   "twos": [],
+   "flip": null
+  },
+  {
+   "jk": 4,
+   "family": "num",
+   "twos": [],
+   "flip": 1
+  },
+  {
+   "jk": 4,
+   "family": "cross",
+   "twos": [],
+   "flip": 1
+  },
+  {
+   "jk": 5,
+   "family": "num",
+   "twos": [],
+   "flip": 1
+  },
+  {
+   "jk": 5,
+   "family": "cross",
+   "twos": [],
+   "flip": 1
+  },
+  {
+   "jk": 6,
+   "family": "num",
+   "twos": [
+    1
+   ],
+   "flip": 2
+  },
+  {
+   "jk": 6,
+   "family": "cross",
+   "twos": [
+    1
+   ],
+   "flip": 2
+  },
+  {
+   "jk": 7,
+   "family": "num",
+   "twos": [
+    1
+   ],
+   "flip": 2
+  },
+  {
+   "jk": 7,
+   "family": "cross",
+   "twos": [
+    1
+   ],
+   "flip": 2
+  },
+  {
+   "jk": 8,
+   "family": "num",
+   "twos": [
+    1
+   ],
+   "flip": 2
+  },
+  {
+   "jk": 8,
+   "family": "cross",
+   "twos": [
+    1
+   ],
+   "flip": 2
+  },
+  {
+   "jk": 9,
+   "family": "num",
+   "twos": [
+    1
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 9,
+   "family": "cross",
+   "twos": [
+    1
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 10,
+   "family": "num",
+   "twos": [
+    1
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 10,
+   "family": "cross",
+   "twos": [
+    1
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 11,
+   "family": "num",
+   "twos": [
+    1
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 11,
+   "family": "cross",
+   "twos": [
+    1
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 12,
+   "family": "num",
+   "twos": [
+    1,
+    4
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 12,
+   "family": "cross",
+   "twos": [
+    4
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 13,
+   "family": "num",
+   "twos": [
+    4
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 13,
+   "family": "cross",
+   "twos": [
+    4
+   ],
+   "flip": 3
+  },
+  {
+   "jk": 14,
+   "family": "num",
+   "twos": [
+    3
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 14,
+   "family": "cross",
+   "twos": [
+    3
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 15,
+   "family": "num",
+   "twos": [
+    3
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 15,
+   "family": "cross",
+   "twos": [
+    3
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 16,
+   "family": "num",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 16,
+   "family": "cross",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 17,
+   "family": "num",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 17,
+   "family": "cross",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 18,
+   "family": "num",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 18,
+   "family": "cross",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 4
+  },
+  {
+   "jk": 19,
+   "family": "num",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 19,
+   "family": "cross",
+   "twos": [
+    3,
+    6
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 20,
+   "family": "num",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 20,
+   "family": "cross",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 21,
+   "family": "num",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 21,
+   "family": "cross",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 22,
+   "family": "num",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 22,
+   "family": "cross",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 23,
+   "family": "num",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 23,
+   "family": "cross",
+   "twos": [
+    6,
+    8
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 24,
+   "family": "num",
+   "twos": [
+    6,
+    8,
+    10
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 24,
+   "family": "cross",
+   "twos": [
+    6,
+    8,
+    10
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 25,
+   "family": "num",
+   "twos": [
+    6,
+    8,
+    10
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 25,
+   "family": "cross",
+   "twos": [
+    6,
+    8,
+    10
+   ],
+   "flip": 5
+  },
+  {
+   "jk": 26,
+   "family": "num",
+   "twos": [
+    5,
+    8,
+    10
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 26,
+   "family": "cross",
+   "twos": [
+    5,
+    8,
+    10
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 27,
+   "family": "num",
+   "twos": [
+    5,
+    8,
+    10
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 27,
+   "family": "cross",
+   "twos": [
+    5,
+    8,
+    10
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 28,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 28,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 29,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 29,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 30,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 30,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 31,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 31,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 32,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 32,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "flip": 6
+  },
+  {
+   "jk": 33,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 33,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 34,
+   "family": "num",
+   "twos": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 34,
+   "family": "cross",
+   "twos": [
+    8,
+    10,
+    12,
+    14
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 35,
+   "family": "num",
+   "twos": [
+    10,
+    12,
+    14
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 35,
+   "family": "cross",
+   "twos": [
+    10,
+    12,
+    14
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 36,
+   "family": "num",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 36,
+   "family": "cross",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 37,
+   "family": "num",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 37,
+   "family": "cross",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 38,
+   "family": "num",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 38,
+   "family": "cross",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 39,
+   "family": "num",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 39,
+   "family": "cross",
+   "twos": [
+    10,
+    12,
+    14,
+    16
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 40,
+   "family": "num",
+   "twos": [
+    12,
+    14,
+    16,
+    18
+   ],
+   "flip": 7
+  },
+  {
+   "jk": 40,
+   "family": "cross",
+   "twos": [
+    12,
+    14,
+    16,
+    18
+   ],
+   "flip": 7
+  }
+ ]
+}
