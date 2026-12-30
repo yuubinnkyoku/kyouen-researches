@@ -761,3 +761,21 @@ battery).
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## ck20 (1030z lane, r11, 2026-12-30 ~11:14Z) - RESULTS
+
+- +389993 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 4,962,253 4/4 result=2 (walls
+  141/125/136/129s under 4-way co-host contention), third
+  A/B pair-identical 5,776,439 / ttHits 3,086,543 clean,
+  legal 105=105 (cold re-measure of the 0612z r10-queued
+  wave-lost key).
+- Fixed audit 36/36 PASS 0 FAIL (audit-ck20-1030z.log). ->
+  36/63 = 36 LOSS(2), WIN 0. 27 keys remain. In flight:
+  410917 (heavy standard, gate pp1 running) + 377280
+  (launched 11:12:34Z).
+- 12124 measurement ownership stays with the 1030z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
