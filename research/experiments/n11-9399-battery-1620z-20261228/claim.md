@@ -633,30 +633,19 @@ owner's exclusive right.
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
 
-## 44th-wave recovery (0355z lane, 2026-12-30, ~05:06Z)
+## Corrigendum + c2 cross-wave determinism witness (0355z lane, ~05:12Z)
 
-- Env reset ~04:50Z killed the ladder mid-c3 (gate60 c3
-  in-flight, unpublished; c1/c2 LOSS(2) rows were already
-  published at 0a41a3a0 and are safe; everything else
-  resume-safe cold via skip-grep).
-- Re-bridge 106/106 git-blob-sha1-exact from main 0a41a3a0
-  (functional set incl. the new 323428 per-key raws + done
-  marker; history logs not re-fetched, partial bridge per the
-  takeover2-15 precedent). Engine pins re-verified (jsreplay
-  845856175d / third_impl 08ea958ff59c / keys-9399 5800cd56).
-- k18cal RECOVERY44-0355Z bracket PASS 05:05:36Z: gate pp1/pp2
-  node-exact 2,794,769 result=2 both passes; third
-  3,206,199/1,825,665/66,792 clean
-  (k18cal-recovery44-0355z.log; merge-append, no history loss).
-- Fixed audit 18/18 PASS 0 FAIL on the bridged state: 323428
-  now audits PASS as an INDET-at-30M third-escalation record
-  (capres=30000000 res15=0; the 218829/660015/185861 pattern);
-  done 18/63, REMAINING 45 (audit-recovery44-0355z.log).
-- supp60 resume relaunched 05:05:45Z (supp60-323428-resume.sh,
-  setsid detached, solo): c1/c2 skip-grep verified
-  ("already-present skip"), c3 @60M cold in flight; single
-  instance /proc-verified. Per-pass partial publishing resumes.
-- 9399 measurement ownership: 0355z lane; RELEASED-on-death if
-  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
-  consumed; all rows adoption-pending scratch; WIN/LOSS
-  adjudication is the chain owner's exclusive right.
+- CORRECTION of the 44th-wave recovery note: only the c1 row
+  was published before the wave (0a41a3a0). The c2 row completed
+  locally 04:46:47Z but was NOT published before the env reset;
+  the recovery note's "c1/c2 published" wording was wrong for
+  c2. The supp60 skip-grep correctly detected this at relaunch
+  (c1 skip, c2 re-run).
+- c2 re-run COMPLETE 05:10:01Z: result=2, nodes=36,360,615,
+  wall=256s - node-exact reproduction of the wave-lost local c2
+  observation AND of the published c1 row. Cross-wave
+  determinism witness (the 361462/338544 41st-wave precedent).
+  gate60 now 2/4 node-exact LOSS(2); c3 in flight.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
