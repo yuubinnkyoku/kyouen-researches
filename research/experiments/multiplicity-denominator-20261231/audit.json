@@ -1,0 +1,118 @@
+{
+  "direct_geometry": {
+    "by_m": {
+      "3": 13870,
+      "4": 7137,
+      "5": 525,
+      "6": 451,
+      "7": 217,
+      "8": 213,
+      "9": 32,
+      "10": 32,
+      "11": 31,
+      "12": 31,
+      "13": 17,
+      "14": 17,
+      "15": 17,
+      "16": 17,
+      "17": 1,
+      "18": 1,
+      "19": 1,
+      "20": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1
+    },
+    "centres": 915,
+    "checks": 22615,
+    "circle_classes": 13870,
+    "max_q_witness": {
+      "A": 27625,
+      "B": 162,
+      "a": 1,
+      "b": 5,
+      "points_in_window": 5,
+      "q": 18
+    },
+    "occupancy": {
+      "3": 6733,
+      "4": 6612,
+      "5": 74,
+      "6": 234,
+      "7": 4,
+      "8": 181,
+      "10": 1,
+      "12": 14,
+      "16": 16,
+      "24": 1
+    },
+    "q_seen_at_least_five": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      14,
+      18
+    ],
+    "subcases": {
+      "ramified": 4483,
+      "stripped": 2429
+    }
+  },
+  "lifted_families": {
+    "by_B": {
+      "1": {
+        "examples_by_doublings": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "largest_numerator_bits": 810
+      },
+      "29": {
+        "examples_by_doublings": [
+          31,
+          31,
+          31,
+          31
+        ],
+        "largest_numerator_bits": 444
+      }
+    },
+    "chosen_h_histogram": {
+      "1": 62,
+      "2": 62,
+      "3": 62
+    }
+  },
+  "shell_determinants": {
+    "by_m": {
+      "3": 156,
+      "4": 156,
+      "5": 120,
+      "6": 120,
+      "7": 108,
+      "8": 108,
+      "9": 72,
+      "10": 72,
+      "11": 64
+    },
+    "counts": {
+      "checked": 976,
+      "explicit_noncoprime": 33,
+      "noncoprime": 0,
+      "radius_stripped": 84,
+      "ramified": 308,
+      "targeted": 4,
+      "tuple_stripped": 84
+    },
+    "distinct_m_d": 82
+  }
+}
