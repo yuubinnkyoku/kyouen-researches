@@ -715,3 +715,26 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## ck18 (0716z lane, 08:05Z) - RESULTS
+
+- +285878 LOSS(2) @15M standard clean (cold): gate pp1-pp4
+  node-exact 12,537,029 4/4 result=2, third A/B @15M
+  pair-identical result=2 nodes 14,819,289 (ttHits 7,257,434),
+  legal 110==110. KEY_DONE 08:04:21Z.
+- +288680 LOSS(2) @15M standard clean (cold): gate pp1-pp4
+  node-exact 7,789,077 4/4 result=2, third A/B @15M
+  pair-identical result=2 nodes 9,387,169 (ttHits 4,698,549),
+  legal 110==110. KEY_DONE 07:58:47Z.
+- Both keys are the r16 in-flight losses re-measured cold; no
+  partials existed, full cold determinism records.
+- Fixed audit 22/22 PASS 0 FAIL (audit-ck18-0716z.log). ->
+  22/63 = 20 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 2 LOSS(2) @15M third-escalation records
+  (280001/282898), WIN 0.
+- Runner r17 continues: 86339 (launched 07:58:47Z) + 255361
+  (launched 08:04:21Z) in flight, publish-as-you-go.
+- 9399 measurement ownership: 0716z lane; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
