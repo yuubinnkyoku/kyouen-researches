@@ -870,3 +870,23 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck22 (1355z lane, r12, 2026-12-30 ~14:26Z) - RESULT
+
+- +377280 LOSS(2) @15M standard clean: gate pp1-pp4 4/4
+  fresh-cold node-exact 10,683,458 result=2 (walls 169/179/180/184s
+  solo), third A/B pair-identical 12,561,313 nodes result=2 clean
+  (ttOverwrites 8,367,009), legal probe PASS, KEY_DONE capres=15M
+  res15=2 (done/gate/third/legal raws + slice-377280.log).
+- Fixed audit re-run: done-keys=37 PASS=37 FAIL=0 (appended to
+  audit-takeover9-1355z.log). REMAINING 26 keys: 410917 361317
+  338397 413439 413423 411468 407978 295829 400892 392088 380176
+  364711 343048 413484 413470 413455 411983 408853 192125 402318
+  394133 382780 368205 347433 65987 54819.
+- Runner r12 continues (410917 heavy standard in flight, 361317
+  launched 14:24:05Z, maxpar 2, STOP_AT_WIN). Pre-push re-check:
+  no foreign publish on this battery since eabfb6a9. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
