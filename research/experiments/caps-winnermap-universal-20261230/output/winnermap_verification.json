@@ -1,0 +1,28 @@
+{
+ "kit": "caps-winnermap-universal-20261230",
+ "all_pass": true,
+ "fails": [],
+ "gates": {
+  "WM1_G1b_alljk_symbolic_identity": true,
+  "WM2_engine_identity_samples_jk71_500": true,
+  "WM3_decisive_sign_checks_jk71_500": true,
+  "WM4_block_structure_j2_1000": true,
+  "WM5_engine_winner_scan": true,
+  "WM6_engine_dichotomy_decisive_jk4_14": true,
+  "WM7_published_regression": true,
+  "WM8_offset_identity_closedform_jk4_502": true
+ },
+ "theorem": {
+  "winner_map": "block j = [q*_{j-1}, q*_j): below-Phi(3) winner B(2,2) on [q*_{j-1}, cross(j+2)), B(j+2,1) on [cross(j+2), q*_j); ALL j >= 2, ALL q",
+  "qstar": "q*_j = 2^j(2j+3) + floor(j(j-1)/4), all j >= 1 (K8160)",
+  "cross": "cross(j+2) = 2^j(2j+1) + floor(j(j-1)/4), all j >= 2 (K8160)",
+  "membership": "cross(j+2) - q*_{j-1} = 2^(j-1)(2j+1) + D_j, D_j >= floor((j-1)/2) (floor subadditivity), hence >= 10 for j >= 2"
+ },
+ "wm2_rows": 430,
+ "wm2_checks": 6880,
+ "wm3_rows": 430,
+ "wm5_exhaustive_q": 4868,
+ "wm5_edge_q": 16,
+ "wm6_rows": 11,
+ "wall_seconds": 0.0
+}
