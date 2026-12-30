@@ -622,3 +622,19 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck29 (0612z lane, 2026-12-30 ~08:08Z) - RESULTS
+
+- +401047 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 5,304,478 4/4 result=2 (walls 133/134/131/124s),
+  third A/B pair-identical 6,190,030 / ttHits 3,455,378 clean,
+  legal 99=99.
+- Fixed audit 47/47 PASS 0 FAIL (audit-ck29-0612z.log). ->
+  47/63 = 47 LOSS(2), WIN 0. 16 keys remain. In flight: 412014
+  30M battery (gate phase) + 392232 (next in queue when a
+  slot frees).
+- 12016 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

@@ -637,3 +637,10 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   PASS. -> 46/63 = 46 LOSS(2), WIN 0. 412014 30M battery in
   flight. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 2026-12-30 0612z ck29 (+401047)
+- +401047 LOSS(2): gate 5,304,478 node-exact 4/4 result=2;
+  third A/B pair-identical 6,190,030 / 3,455,378 clean; legal
+  99. Audit 47/47 PASS. -> 47/63 = 47 LOSS(2), WIN 0. 412014
+  30M battery in flight. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch.
