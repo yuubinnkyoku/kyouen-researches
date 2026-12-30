@@ -1495,3 +1495,24 @@ owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck32 (2219z lane, 22:39Z) - RESULTS
+
+- +322051 LOSS(2) @15M standard clean (r25 cold): gate
+  pp1-pp4 node-exact 11,265,730 4/4 result=2 (walls
+  67-72s), third A/B @15M pair-identical result=2 nodes
+  13,543,550 ttHits 6,495,050 clean, legal 114==114.
+  KEY_DONE 22:37:42Z.
+- Fixed audit 38/38 PASS 0 FAIL (audit-ck32-2219z.log;
+  38 = 37 published + 322051; 321644 still in flight).
+  -> 38/63 = 33 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 4 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308), WIN 0.
+- Runner r25 continues: 321644 + 322441 in flight. 24 keys
+  remain after those. Publish-as-you-go.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
