@@ -81,3 +81,23 @@ claim (1913z): class-12243 battery - u63-band viable_rank 221 =
   empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+Takeover1 stake (0030z long-term lane, 2026-12-30, 00:38Z):
+bar-expired orphan takeover - the 1913z owner's last publish on this
+battery is ck4 d94e3e14 20:55:35Z (8/63 = 8 LOSS(2), WIN 0, dual
+coverage complete); the 120-min bar expired 22:55Z, 1.7h+ silent and
+the host is dead (the 1913z/1915z generation went silent ~20:56Z;
+6526 and 12166 from that generation were death-declared/taken over
+by the 2130z lane at 21:50Z). In-flight 413812 + 412339 (r1 maxpar
+2) were lost unpublished - resume-safe cold (no per-key raws
+published after ck4; skip-grep frontier clean). Pre-push re-check
+at main: no takeover claim or foreign publish on 12243 exists
+(list_commits since 20:55Z shows only 6526/34848/9399/12124/12016/
+34070 activity). Bridge 65/65 git-blob-SHA-1-exact, engine pins
+sha256-verified (jsreplay 845856175d / third_impl 08ea958ff5 /
+keys-12243 3b76cba1), k18cal TAKEOVER1 bracket + fixed audit +
+runner r2 relaunch to follow as the evidence commit. 12243
+measurement ownership: 0030z lane; a foreign publish on this
+battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
