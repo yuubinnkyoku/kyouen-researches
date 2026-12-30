@@ -822,3 +822,20 @@ foreign publish on this battery triggers yield;
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+
+47th-wave recovery stake (0923z long-term lane, 2026-12-30,
+~10:22Z): env reset ~10:16-10:21Z wiped the local kit and
+killed runner r18 mid-flight; 54/63 stands (ck35 a44ecbc5
+10:16Z, +148685 +148996 published). Lost unpublished
+resume-safe cold: 119931 + 153239 (launched 10:13:05/10:13:35Z,
+gate partials only, no third rows, no done markers - nothing
+measured beyond partial 15M gate passes). Recovery: functional
+re-bridge -> k18cal RECOVERY47 bracket -> fixed audit 54/54 ->
+runner r19 relaunch (119931 + 153239 cold, then 125597 157479
+131271 161742 136686 165821 141884). 6526 measurement
+ownership: 0923z lane; a foreign publish on this battery
+triggers yield; RELEASED-on-death if no next publish. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
