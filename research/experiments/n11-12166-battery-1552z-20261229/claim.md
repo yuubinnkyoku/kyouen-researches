@@ -288,3 +288,23 @@ result=2, walls 105-106s; third A/B pair-identical result=2 nodes
 (audit-ck8-0030z.log). In flight: 337910 (r4 maxpar 1). 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+takeover3 stake (1153z long-term lane, 2026-12-30, 12:01Z):
+bar-expired orphan takeover - the 0030z owner has been silent since
+ck8 5689fc83 02:12:18Z (bar 04:12Z expired ~8h; no n11-12166 commit
+since). ck8 is claim-only on main: the +332935 LOSS(2) claim (gate
+8,305,182 / third 10,237,517 / legal 106) is published in claim/log
+but its per-key raws and the audit-ck8 log were never pushed (owner
+death between the claim push and the raws push), so the raws-backed
+published state is 8/63 = 8 LOSS(2), WIN 0, plus one
+claimed-but-raws-unpublished key 332935 (the 12243 ck12 precedent
+applies: cold re-measure first, confirm the claim node-exact, then
+publish the raws). In-flight 337910 lost unpublished, resume-safe
+cold. This lane: full bridge 81/81 git-blob-SHA-1-exact (scripts 8 +
+input 7 + raws 61 + claim/log/README/MANIFEST 5), engine pins
+sha256-verified (jsreplay 845856175d / third_impl 08ea958ff5), fixed
+audit 8/8 PASS 0 FAIL on the bridged kit; k18cal TAKEOVER3 bracket +
+runner r5 relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid;
+332935 cold first) to follow as the evidence commit. 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
