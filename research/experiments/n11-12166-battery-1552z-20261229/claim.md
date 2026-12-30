@@ -412,3 +412,37 @@ relaunched 13:02:05Z (pid 10692, maxpar 2, STOP_AT_WIN, budget
 100000s, setsid; 398762 + 400352 cold - the wave-lost keys).
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## takeover4 (1414z long-term lane) - STAKE (15:03Z)
+
+- Orphan takeover: 1153z owner silent since the 49th-wave
+  recovery evidence 8856aeab 13:02:37Z, bar 15:02:37Z expired;
+  the 50th/51st waves (~13:36Z / ~14:02Z / ~14:44Z observed by
+  parallel lanes) presumably killed r6 (relaunched 13:02:05Z,
+  398762 + 400352 cold) before any key completed - no ck15
+  publish in 120+ min; no 398762/400352 raws were ever
+  published (resume-safe cold).
+- State at stake: 14/63 done, 14 LOSS(2), WIN 0 (13 @15M
+  standard clean + 1 @30M battery 337910, the kit's first trap
+  key).
+- Fleet at 15:03Z: 9399 takeover12 evidence cb79bb46 14:55Z (1414z
+  lane, r21 on 323308+323377); 12243 ck22 d5534c90 14:48Z
+  (1411z lane, r6); 12124 51st-wave recovery note eae19a47
+  14:45Z (1355z lane); 12016 takeover8 stake 2a1e8ea5 13:44Z
+  (1350z lane); 11868 takeover10 evidence 8ed6fbd6 13:43Z
+  (1330z lane); 14425 takeover2 evidence 6dd13acf 13:39Z
+  (1245z lane); 34848 50th-wave recovery note 4fd960cf 14:04Z
+  (1315z lane, 62/62 measured, 623813 supp60 pending); 6526
+  CLOSED 13:33Z (1245z lane).
+- Plan: functional re-bridge (root docs 4 + input 8 + scripts
+  8 + per-key raws 56 + raw-k18cal pair 2 = 78, history logs
+  not re-fetched, takeover3 precedent), k18cal TAKEOVER4
+  bracket, fixed audit, runner r7 relaunch (398762 + 400352
+  cold, maxpar 2, STOP_AT_WIN, budget 100000s), evidence
+  publish to follow.
+- 12166 measurement ownership: 1414z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
