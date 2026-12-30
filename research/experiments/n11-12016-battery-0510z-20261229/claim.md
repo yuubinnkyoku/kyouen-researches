@@ -852,3 +852,36 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 1514z lane - 12016 takeover9 EVIDENCE
+
+- Functional re-bridge 222/222 present, 221/222
+  git-blob-SHA-1-exact vs pre-stake main (root docs 5 + input 2 +
+  scripts 8 + done/gate/third/legal 51x4 + raw-k18cal pair 2 +
+  audit-ck31 log; claim.md differs only by the published
+  takeover9 stake append). History logs (audit-ck1..30,
+  runner-r1..13, k18cal history, slice logs) not re-fetched,
+  partial-bridge per the 1414z takeover4 precedent; current-main
+  blob-SHA-1 authoritative. Engine pins re-verified 4/4
+  (jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
+  ece228430f rewritten by the bracket from pinned constants /
+  keys-12016 0417ff4f).
+- k18cal TAKEOVER9 bracket PASS 15:34:21Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 46/50s
+  co-hosted with the r14 launch); third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean (wall 9.96s). Rows
+  appended to the raw-k18cal pair, republished with this
+  commit (third file keeps the fleet-known bridge-concatenation
+  line structure; all rows individually well-formed).
+- Fixed audit 51/51 PASS 0 FAIL (audit-takeover9-1514z.log).
+  REMAINING 12, head 412014 412087.
+- Runner r14 launched 15:35:15Z (pid 19233, 412014 + 412087
+  cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached; /proc single-instance verified, both workers
+  live). Publish-as-you-go on completion. 51/63 = 51 LOSS(2),
+  WIN 0.
+- 12016 measurement ownership: 1514z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
