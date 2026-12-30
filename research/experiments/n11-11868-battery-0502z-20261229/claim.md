@@ -624,3 +624,38 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 409792 FULL TWO-IMPL LOSS(2) RESOLUTION (0908z long-term lane, 2026-12-30 ~10:03Z)
+
+- supp60 409792 COMPLETE (B60 done 09:59:56Z): gate c1-c4 @60M
+  result=2 node-exact 43,490,951 4/4 concordant; third A60/B60
+  @60M pair-identical result=2 nodes=53,257,080 / ttHits
+  25,804,238 clean. Both implementations concur -> 409792
+  resolves LOSS(2) (adoption-pending; the 0104z-lane wave-lost
+  c4/A60/B60 observations are re-derived node-exact by this
+  cold resume - cross-wave determinism witness for the third
+  60M pair). -> 21/63 = 21 LOSS(2), 0 INDET, WIN 0. Done
+  marker NOT rewritten (capres=30000000, res15=0 stand); the
+  resolution is carried by the published 60M rows + the verdict
+  CSV.
+- build_verdict_11868.py gate-side 60M supp consumption ported
+  from the 947460 fix 674e94be (34070 lineage; the supp60 script
+  header pre-disclosed this exact one-condition update): if the
+  resolving-cap gate pass (b1 @30M) is INDET and a resolving
+  60M c1 gate row exists, the gate verdict/nodes come from c1
+  with note gate-INDET-at-30M-escalated-60M-supp. merge_raw +
+  build_verdict on the 21-key partial state: 21 verdict rows,
+  0 gate==third mismatch, 0 pair mismatch (409792 row: verdict=2
+  nodes 43,490,951 gate-side / third_verdict=2 nodes 53,257,080,
+  third_cap=60000000, pair=identical).
+  costchild-verdict-11868.csv republished with this commit.
+- Fixed audit 21/21 PASS 0 FAIL (audit-ck21-0908z.log; the
+  fixed audit keeps reading the 30M resolving-cap rows per its
+  convention - the 60M rows are the addendum evidence, 29762
+  496101 convention). Runner r11 continues on 409639 (30M
+  battery) + 409422 (cold).
+- 11868 measurement ownership: 0908z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

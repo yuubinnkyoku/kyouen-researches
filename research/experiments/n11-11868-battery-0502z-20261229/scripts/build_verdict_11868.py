@@ -51,6 +51,18 @@ for kid in done:
     cap = re.search(r"capres=(\d+)", dm).group(1)
     gp = "b1" if cap == "30000000" else "pp1"
     gres, gnodes = gate[(kid, cap, gp)]
+    # gate-side 60M supp consumption (the 947460 gate60-escalation fix
+    # 674e94be, applied to build_verdict_34070.py in the 34070 lineage;
+    # ported here for the 409792 supp60 resolution, disclosed in the
+    # resolution commit): if the resolving-cap gate pass is INDET and a
+    # resolving 60M c1 gate row exists, the gate verdict/nodes come from
+    # the 60M supp pass (gp=c1) with an explicit note.
+    if cap == "30000000" and gres == "0":
+        c1 = gate.get((kid, "60000000", "c1"))
+        if c1 is not None and c1[0] != "0":
+            gres, gnodes = c1
+            gp = "c1"
+            notes.append((kid, "gate-INDET-at-30M-escalated-60M-supp"))
     # third at resolving cap
     tA = third.get((kid, cap, "A"))
     tB = third.get((kid, cap, "B"))

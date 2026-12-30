@@ -291,3 +291,25 @@
   INDET-at-30M (409792), WIN 0. Fixed audit 21/21 PASS 0 FAIL
   (audit-ck21-0908z.log). 409422 launched (r11); 409639 30M
   battery b1 in flight. 11x11 UNKNOWN; verdicts NOT consumed.
+- 09:59:56Z supp60 409792 COMPLETE - FULL TWO-IMPL LOSS(2)
+  RESOLUTION (323428/956122 precedent, first 11868-kit trap
+  key resolved): gate c1-c4 @60M result=2 node-exact 43,490,951
+  4/4 concordant (c4 done 09:39:30Z, walls 950-1158s co-hosted);
+  third A60/B60 @60M pair-identical result=2 nodes=53,257,080 /
+  ttHits 25,804,238 / ttOverwrites 49,062,776 clean (A60
+  09:49:45Z wall 614s, B60 09:59:56Z wall 610s). Both
+  implementations concur LOSS(2) at 60M. -> 21/63 = 21 LOSS(2),
+  0 INDET, WIN 0 (409792 upgraded from INDET-at-30M; done marker
+  NOT rewritten, capres=30000000 stands; the resolution is
+  carried by the 60M rows + the verdict CSV). build_verdict_11868.py
+  gate-side 60M supp consumption ported (947460 fix 674e94be,
+  34070 lineage; disclosed one-condition update: b1 INDET +
+  resolving c1 @60M row -> gate verdict/nodes from c1, note
+  gate-INDET-at-30M-escalated-60M-supp); merge_raw + build_verdict
+  on the 21-key partial state: 106 gate rows / 50 third rows, 21
+  verdict rows, 0 gate==third mismatch, 0 pair mismatch,
+  costchild-verdict-11868.csv republished. Fixed audit 21/21
+  PASS 0 FAIL (audit-ck21-0908z.log; the audit keeps reading the
+  30M resolving-cap rows - the 60M rows are addendum evidence).
+  11x11 UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
