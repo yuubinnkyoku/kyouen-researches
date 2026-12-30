@@ -746,3 +746,33 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+## 2026-12-30 1543z lane - 11868 takeover11 stake (orphan, unexecuted recovery plan)
+
+- 1330z/1350z owner silent since the env-reset disclosure 4ee0bae8
+  14:17:40Z (~86 min vs the 5-8 min ck cadence; two further
+  env-reset waves ~14:44Z and ~15:08Z passed with no 11868
+  publish and no recovery note; the disclosed re-bridge +
+  relaunch plan remains unexecuted; 57-min-silence-with-
+  unexecuted-plan orphan precedent: 1436z takeover20, 1514z
+  takeover9, 1520z takeover10 - the last two took over the same
+  owner's 12016/12124 batteries).
+- Pre-push re-check at latest main c0be9edc (15:46:58Z): no 11868
+  publish or foreign claim since 4ee0bae8 (search + tip listing
+  re-checked).
+- State 21/63 = 21 LOSS(2), 0 INDET, WIN 0 (409792 resolved
+  LOSS(2) via the 60M supp). REMAINING 42 keys; r13 in-flight
+  losses 409639 (30M battery b1, unpublished) + 409422 (cold pp1,
+  unpublished), both resume-safe cold.
+- Plan: functional bridge (scripts 8 + input 2 + root docs +
+  battery log + verdict CSV + done-21 per-key raws + supp60
+  raws + raw-k18cal pair) -> engine pins -> k18cal TAKEOVER11
+  bracket -> fixed audit 21/21 -> runner r14 (409639 + 409422
+  cold, maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  publish-as-you-go.
+- 11868 measurement ownership: 1543z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
