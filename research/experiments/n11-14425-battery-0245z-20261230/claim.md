@@ -235,3 +235,29 @@ viable_rank 223 = 14425@63 from-scratch battery.
   battery), 292020 (launched 08:28:16Z). 11x11 UNKNOWN; verdicts
   NOT consumed; adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## ck7 addendum - FIRST WIN KEY (0816z lane, 2026-12-30 08:41Z)
+
+- 14/63 done, 13 LOSS(2) + 1 WIN(1), STOP_AT_WIN triggered.
+  **292020 WIN(1) @15M two-impl concordance** (the 304116
+  pattern, no escalation needed): gate pp1-pp4 node-exact
+  9,808,744 result=1 4/4 (walls 119/118/117/x s), third A/B
+  pair-identical result=1 nodes=11,613,517 clean (ttHits 6,054,494),
+  legal 92==92. KEY_DONE 08:38:50Z, STOP_FIRST_WIN 08:38:51Z.
+  292020 is single-service (serves 14425 only) - the FIRST WIN
+  witness for class 14425.
+- Fixed audit: 13 PASS + 1 expected FAIL (292020: WIN-gate-row;
+  WIN-third-row - the known LOSS-phase 0-WIN invariants, manual
+  two-impl verification per the 33779/34839/8459/29762 convention;
+  audit-ck7-0840z.log). All 13 LOSS rows PASS.
+- Runner r3: P14425_STOP_AT_WIN_PRESENT 08:38:51Z - no further
+  launches. 488689 was launched in the same second by the
+  pre-stop race (stop marker written concurrently); it runs to
+  completion within the call per the runner design. 489047 in
+  flight: 15M INDET 4/4 budget-exact -> 30M battery, b1 @30M
+  RESOLVES LOSS result=2 nodes=28,228,569 (b2-b4 + third to
+  follow). After both in-flight keys complete the runner exits:
+  STOP_AT_WIN terminal state 16/63.
+- All rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right; verdicts NOT consumed; 11x11
+  empty board UNKNOWN - nothing in this kit changes that.
