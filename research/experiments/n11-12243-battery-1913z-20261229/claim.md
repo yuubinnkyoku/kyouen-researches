@@ -484,3 +484,20 @@ result=2 nodes 9,949,114 ttHits 4,874,847 ttOverwrites
 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+51st-wave recovery (1411z long-term lane, 2026-12-30,
+15:11Z): env reset wiped the sandbox between 15:06Z and
+15:11Z (mid-monitoring sleep), runner r6 (pid 8494) dead with
+the local kit. Lost in flight, both unpublished and
+resume-safe cold (no done markers on main, gate partial only):
+414374 + 414108. All six r6 keys (ck18-ck25: 405745, 410159,
+353052, 397469, 387417, 357110, 374238, 333227 - eight keys,
+six publish rounds) are safe on main with blob-verified raws:
+28/63 = 28 LOSS(2), WIN 0, 0 INDET, all adoption-pending.
+Plan: re-bridge from main alone (scripts 8 + input 16 + 112
+done-key raws + k18cal prefixes), engine pin verify, k18cal
+RECOVERY52 bracket, fixed audit 28/28, runner r7 (maxpar 2,
+budget 100000s, STOP_AT_WIN, 414374 + 414108 cold first).
+11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
