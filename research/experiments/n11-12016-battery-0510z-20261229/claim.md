@@ -561,3 +561,23 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## Recovery STAKE (0612z lane, 2026-12-30 ~07:12Z)
+
+- Env-reset wave killed the r10 runner and the local kit
+  (~07:09Z). Published state stands: 45/63 = 45 LOSS(2), WIN 0
+  (ck27 ab9f18ac). Lost unpublished (resume-safe cold):
+  412014 (30M battery, started 06:44:21Z, ~25 min in, gate
+  4/4 INDET at 15M disclosed in ck27, b-partials at most),
+  307761 (FULLY MEASURED 07:05:05Z before the wave: third A/B
+  pair-identical 4,573,639 / ttHits 2,536,105 result=2 clean,
+  legal 109; gate node count not captured; raws lost before
+  publish, cold re-measure), 401047 (launched 07:05:05Z,
+  partials at most). Re-bridge + k18cal RECOVERY bracket +
+  fixed audit + runner relaunch to follow.
+- 12016 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
