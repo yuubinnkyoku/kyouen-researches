@@ -681,3 +681,19 @@ publish on this battery triggers yield; RELEASED-on-death if no
 next publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck31 (0515z long-term lane, r16, 2026-12-30, 05:52Z): +213358
++214585 +215701 all LOSS(2) @15M standard clean. 213358: gate
+pp1-pp4 node-exact 6,802,424 result=2 4/4, third A/B
+pair-identical 8,111,746 / ttHits 4,039,201 clean, legal 114=114.
+214585: gate pp1-pp4 node-exact 7,858,591 result=2 4/4, third A/B
+pair-identical 9,358,021 / ttHits 4,716,791 clean, legal 108=108.
+215701: gate pp1-pp4 node-exact 5,191,410 result=2 4/4, third A/B
+pair-identical 6,189,485 / ttHits 3,210,559 clean, legal 111=111.
+-> 46/63, 46 LOSS(2), WIN 0. Fixed audit 46/46 PASS 0 FAIL
+(audit-ck31-0552z.log); REMAINING 17, head 216731/217595 (in
+flight on r16). 6526 measurement ownership: 0515z lane; a foreign
+publish on this battery triggers yield; RELEASED-on-death if no
+next publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
