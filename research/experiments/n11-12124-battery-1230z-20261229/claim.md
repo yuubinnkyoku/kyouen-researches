@@ -540,3 +540,37 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover5 (0612z long-term lane, 2026-12-30 ~06:32Z) - EVIDENCE
+
+- Bridge 168/168 git-blob-SHA-1-exact (functional set: root docs 3
+  [README / MANIFEST-sha256 / session log] + input 2 + scripts 8 +
+  done markers 30 + per-key raws 30x4 + slice logs 30 +
+  raw-k18cal pair 2; slice-389750.log is a genuine empty blob
+  e69de29 on main, bridged as an empty file; history audit/k18cal/
+  runner logs not re-fetched, partial-bridge precedent; claim.md
+  carried as the stake-modified copy). Engine pins sha256-verified
+  4/4 (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-12124 7507048536).
+- k18cal TAKEOVER5 bracket PASS 06:30:37Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall 43/43s,
+  co-hosted with the 12016 r10 runner - wall inflation disclosed,
+  node counts deterministic); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (rows appended to the raw-k18cal
+  pair, republished with this commit).
+- Fixed audit 30/30 PASS 0 FAIL (audit-takeover5-0612z.log,
+  direct scripts/ invocation of the ROOT-fixed audit_12124.py);
+  33 keys remain, headed by 413408 413124 (the 2245z r8
+  in-flight losses, cold re-measures).
+- Runner r9 launched 06:30:49Z (runner-r9-0612z.log;
+  parallel_slice_12124.sh, budget 100000s, maxpar 2, STOP_AT_WIN,
+  done-marker skip, setsid detached) on 413408 + 413124 cold
+  first; /proc scan verified a single runner instance; this host
+  runs 4 measure workers total (2x 12016 r10 + 2x 12124 r9),
+  within the ~4-parallel lane guideline. Per-key ck15+ publishes
+  to follow.
+- 12124 measurement ownership: 0612z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
