@@ -531,6 +531,86 @@ for d in [1000, 10000]:
 gate("X14_addendum", bad == 0, f"addendum: fast-form identity {pts} pts; SL d=101..600 {sl_ok}/500 0 viol (eta=1 exactly d==3 mod 6); t_d d=15..24; rows t=13..16 brute==W-form bad={rows_bad2}; SB bracket spot d=1000,10000; bad={bad}",
      {"Wd_ext": Wd_ext, "eta_101_600": eta_list, "td_ext": td_ext, "Wrows_13_16": Wrows})
 
+# X15: addendum-2 extensions (rows t=17..24 decided; t_d(d) to d<=150; diff structure)
+bad15 = 0
+# (a) rows t=17..24: W(t,d) via proven bracket [d, d^2-3d+6] (CorB), brute d* cross-check w=3..40
+Wrows2 = {}
+for t in range(17, 25):
+    for d in range(3, t//2 + 1):
+        lo2, hi2 = d, wstar(d)
+        if I_fast(d, t, hi2) >= 0: bad15 += 1  # bracket upper end must undercut (CorB evidence)
+        while lo2 < hi2:
+            mid = (lo2 + hi2) // 2
+            if I_fast(d, t, mid) < 0: hi2 = mid
+            else: lo2 = mid + 1
+        Wrows2[f"{t},{d}"] = lo2
+expected_Wrows2 = {
+ "17,3":3, "17,4":4, "17,5":5, "17,6":7, "17,7":11, "17,8":24,
+ "18,3":3, "18,4":4, "18,5":5, "18,6":6, "18,7":9, "18,8":17, "18,9":57,
+ "19,3":3, "19,4":4, "19,5":5, "19,6":6, "19,7":9, "19,8":14, "19,9":31,
+ "20,3":3, "20,4":4, "20,5":5, "20,6":6, "20,7":8, "20,8":12, "20,9":22, "20,10":73,
+ "21,3":3, "21,4":4, "21,5":5, "21,6":6, "21,7":7, "21,8":11, "21,9":18, "21,10":39,
+ "22,3":3, "22,4":4, "22,5":5, "22,6":6, "22,7":7, "22,8":10, "22,9":15, "22,10":28, "22,11":91,
+ "23,3":3, "23,4":4, "23,5":5, "23,6":6, "23,7":7, "23,8":9, "23,9":13, "23,10":22, "23,11":48,
+ "24,3":3, "24,4":4, "24,5":5, "24,6":6, "24,7":7, "24,8":9, "24,9":12, "24,10":19, "24,11":34, "24,12":111,
+}
+if Wrows2 != expected_Wrows2: bad15 += 1
+rows_bad3 = 0
+for t in range(17, 25):
+    for w in range(3, 41):
+        best = 2
+        for d in range(3, min(w, t//2) + 1):
+            Wv = Wrows2.get(f"{t},{d}")
+            if Wv is not None and Wv <= w: best = d
+        if dstar(t, w) != best: rows_bad3 += 1
+bad15 += rows_bad3
+# W(2d,d) must equal Conjecture-SL value (W_d) for d=9..12 present in these rows
+for d in range(9, 13):
+    w0 = -((-(6*d*d - 19*d + 27)) // 6)
+    eta = 1 if (d % 6 == 3 and d >= 15) else 0
+    if Wrows2.get(f"{2*d},{d}") != w0 + eta: bad15 += 1
+# CorTW regression on new values (W(t+1,d) <= W(t,d), universal corollary)
+prev = {}
+for t in range(13, 25):
+    for d in range(3, t//2 + 1):
+        v = Wrows.get(f"{t},{d}")
+        if v is None: v = Wrows2.get(f"{t},{d}")
+        if v is None: continue
+        if d in prev and v > prev[d]: bad15 += 1
+        prev[d] = v if d not in prev else min(prev[d], v)
+# (b) t_d(d) d=25..150 via binary search on t
+#     (predicate "I_d(t,d)<0" is up-closed in t by K8098 CorT; hi=10d-7 by Thm LIM; lo=2d by Thm UL)
+td2 = {}
+for d in range(25, 151):
+    lo2, hi2 = 2*d, 10*d - 7
+    if I_fast(d, hi2, d) >= 0: bad15 += 1
+    while lo2 < hi2:
+        mid = (lo2 + hi2) // 2
+        if I_fast(d, mid, d) < 0: hi2 = mid
+        else: lo2 = mid + 1
+    td2[d] = lo2
+expected_td2 = [83,86,90,93,97,100,104,107,111,114,117,121,124,128,131,135,138,141,145,148,152,155,159,162,166,169,172,176,179,183,186,190,193,196,200,203,207,210,214,217,221,224,227,231,234,238,241,245,248,251,255,258,262,265,269,272,275,279,282,286,289,293,296,300,303,306,310,313,317,320,324,327,330,334,337,341,344,348,351,355,358,361,365,368,372,375,379,382,385,389,392,396,399,403,406,410,413,416,420,423,427,430,434,437,440,444,447,451,454,458,461,465,468,471,475,478,482,485,489,492,495,499,502,506,509,513]
+if [td2[d] for d in range(25, 151)] != expected_td2: bad15 += 1
+# (c) structure: diffs in {3,4} for d=4..150; double-3 event positions and gaps
+td_full = {d: td2[d] for d in range(25, 151)}
+for d, v in {3:7,4:11,5:14,6:18,7:21,8:25,9:28,10:31,11:35,12:38,13:42,14:45}.items():
+    td_full[d] = v
+for d in range(15, 25):
+    td_full[d] = {15:49,16:52,17:56,18:59,19:62,20:66,21:69,22:73,23:76,24:80}[d]
+diffs_bad = 0
+for d in range(4, 151):
+    dv = td_full[d] - td_full[d-1]
+    if dv not in (3, 4): diffs_bad += 1
+bad15 += diffs_bad
+d3_starts = [d for d in range(4, 149) if td_full[d]-td_full[d-1] == 3 and td_full[d+1]-td_full[d] == 3]
+expected_d3 = [9,18,25,34,41,50,57,66,73,80,89,96,105,112,121,128,137,144]
+if d3_starts != expected_d3: bad15 += 1
+d3_gaps = [d3_starts[i+1]-d3_starts[i] for i in range(len(d3_starts)-1)]
+if d3_gaps != [9,7,9,7,9,7,9,7,7,9,7,9,7,9,7,9,7]: bad15 += 1
+gate("X15_addendum2", bad15 == 0, f"addendum2: rows t=17..24 decided (brute==W-form bad={rows_bad3}); W(2d,d)==SL d=9..12; CorTW regression; t_d d=25..150; diffs in {{3,4}} bad={diffs_bad}; double-3 starts {d3_starts[:4]}...{d3_starts[-2:]} gaps in {{7,9}}; bad={bad15}",
+     {"Wrows_17_24": Wrows2, "td_25_150": {str(k): v for k, v in td2.items()},
+      "diff34": {"n_checked": 147, "n_bad": diffs_bad}, "double3_starts": d3_starts, "double3_gaps": d3_gaps})
+
 # ---------- summary ----------
 n_gates = len(R["gates"])
 print(json.dumps({"all_pass": R["all_pass"], "gates": n_gates}, indent=0))
