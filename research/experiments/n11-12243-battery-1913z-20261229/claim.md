@@ -448,3 +448,14 @@ result=2 nodes 6,581,001 ttHits 3,453,440 ttOverwrites
 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck23 (1411z long-term lane, r6, 2026-12-30, 14:53Z): +357110
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 6,836,449 result=2; third A/B pair-identical
+result=2 nodes 8,289,632 ttHits 4,167,677 ttOverwrites
+4,095,397 clean; legal 110=110 PASS) -> 26/63 raw-published,
+26 LOSS(2), WIN 0. Fixed audit 26/26 PASS 0 FAIL
+(audit-ck23-1411z.log). In flight: 374238 + 333227 (r6 maxpar
+2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
