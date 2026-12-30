@@ -1,0 +1,61 @@
+{
+  "kit": "caps-k2-column-20261230",
+  "item": "K8191",
+  "verifier": "scripts/verify_k2_column.py",
+  "stdlib_only": true,
+  "exact_arithmetic": "int / fractions.Fraction",
+  "result": "ALL PASS",
+  "checks": 24095,
+  "failures": 0,
+  "gates": {
+    "G1_k2_coefficient_identity": {
+      "kind": "proof-grade",
+      "detail": "F^{(j)}(2) (6-term expansion) == (11-3j)N + (5-j)t + j^2+3j-28 as polynomials in (N,t,j); coefficient diff = 0 (7 terms each)"
+    },
+    "G3_reduction_identity": {
+      "kind": "proof-grade",
+      "detail": "(11-3j)N + (5-j)t + j^2+3j-28 == (11-3j)(N-3) - (j-5)(t-j+1); coefficient diff = 0"
+    },
+    "G2_k3_coefficient_identity": {
+      "kind": "proof-grade",
+      "detail": "F^{(j)}(3) == (11-3j)(N-3)(N-4)/2 + (B(j,t-j) - 6*kappa*N)/6 as polynomials in (N,t,j); coefficient diff = 0 (14 terms each)"
+    },
+    "G6_k3_leading_identity": {
+      "kind": "proof-grade",
+      "detail": "j^2 - jt - 6j + 5t + 5 == -(j-5)(t-j+1); coefficient diff = 0"
+    },
+    "G4_closed_form_grid": {
+      "kind": "regression",
+      "checks": 12960,
+      "detail": "k=2 and k=3 closed forms == direct g (Fraction) for j in [4,22), t in [j, j+30), w in [4,16)"
+    },
+    "G5_corollaries_grid": {
+      "kind": "regression",
+      "checks": 2457,
+      "detail": "g_j(1)==11-3j; j=4: -1<g_4(2)<0, w-strict-decrease, t-strict-increase; j=5: g_5(2)==-4; j>=6: g_j(2)<11-3j, g_j(2)<g_j(1), w-strict-increase; j in [4,17), t in [j,j+21), w in [4,13)"
+    },
+    "G5b_large_j_spots": {
+      "kind": "regression",
+      "detail": "C2c for j in {20,30,50}, t in {j, j+10, 2j}, w in {4,7,12}: below 11-3j and w-strict-increase"
+    },
+    "G7_k3_sign_witnesses": {
+      "kind": "finite-observation",
+      "detail": "g_6(3)@(6,4) = -148/21 < -7; g_17(3)@(17,4) = -5642/141 < -40; g_18(3)@(18,4) = -3224/75 > -43; g_39(3)@(39,4) = -11898/113 > -106. k=3 correction sign is NOT uniform in j (flip between j=17 and j=18 at t=j, w=4)"
+    },
+    "G8_k3_corollaries_j45": {
+      "kind": "regression",
+      "checks": 432,
+      "detail": "j=4: g_4(3) == -1 + 2((t-3)N-(t-2))/((N-3)(N-4)) > -1; j=5: g_5(3) == -4 + 8(t-4)/((N-3)(N-4)) > -4; t in [4,40), w in [4,16)"
+    }
+  },
+  "theorems": {
+    "C2": "g_j(2) = 11-3j - (j-5)(t-j+1)/(N-3) for all j>=4, t>=j, w>=4 (hand proof + proof-grade coefficient check)",
+    "C3": "g_j(3) = 11-3j + (B(j,t-j) - 6*kappa*N)/(3(N-3)(N-4)) (hand proof by expansion + proof-grade coefficient check)",
+    "C2a": "j=4: -1 < g_4(2) < 0, strictly decreasing in w, strictly increasing in t",
+    "C2b": "j=5: g_5(2) == -4 identically",
+    "C2c": "j>=6: g_j(2) < 11-3j = g_j(1), strictly increasing in w (locus of the K8186 N2 w-monotonicity breakdown), limit from below",
+    "C2d": "sign of g_j(2)-g_j(1) flips exactly at j=5",
+    "C3a": "j=4: g_4(3) = -1 + 2((t-3)N-(t-2))/((N-3)(N-4)) > -1",
+    "C3b": "j=5: g_5(3) = -4 + 8(t-4)/((N-3)(N-4)) > -4"
+  }
+}
