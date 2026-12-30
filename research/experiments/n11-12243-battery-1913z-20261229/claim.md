@@ -265,3 +265,16 @@ cold with raws published. Fixed audit 15/15 PASS 0 FAIL
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+ck13 (1036z long-term lane, r4, 2026-12-30, 11:10Z): +371162 LOSS(2)
+@15M cap-escalated (gate pp1-pp4 4/4 fresh-cold node-exact
+14,085,772 result=2, walls 184s; third A/B INDET runlimit:cap at
+15M -> A30/B30 @30M pair-identical result=2 nodes 17,127,714
+ttHits 8,288,210 ttOverwrites 12,933,410 clean; legal 114=114
+PASS) -> 16/63 raw-published, 16 LOSS(2), WIN 0. 371162 was the
+owner-death in-flight key, now closed cold from scratch. Fixed
+audit 17/17 PASS 0 FAIL (audit-ck13-1036z.log). 353316
+measured-done 11:08:17Z, publish follows as ck14; in flight
+328199 + 413974 (r4 maxpar 2). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
