@@ -13,7 +13,7 @@
   {
    "gate": "X2_exact_boundary",
    "pass": true,
-   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.5s"
+   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.7s"
   },
   {
    "gate": "X3_refutation",
@@ -79,10 +79,15 @@
    "gate": "X15_mu",
    "pass": true,
    "detail": "|g_8 mu-free part - mu| = 2.69e-74; 10-term |T-m10| <= 3/d^9 and |R9*d^8 - mu| <= 3/d on 4 pts d<=1e4 (d=1000..10000)"
+  },
+  {
+   "gate": "X16_nu",
+   "pass": true,
+   "detail": "|g_9 nu-free part - nu| = 1.33e-73; 11-term |T-m11| <= 3/d^10 and |R10*d^9 - nu| <= 3/d on 2 pts d<=2e3 (d=1000..2000)"
   }
  ],
  "all_pass": true,
- "runtime_sec": 1.7,
+ "runtime_sec": 1.9,
  "td_anchors": {
   "10": 31,
   "601": 2063,
@@ -105,5 +110,6 @@
  "kappa_num": "-1.5523949800617599790404750255445916699682083775782393517236040058733751343218208",
  "lambda_num": "-2.0402605255431430191494105745971940432802276427134284477168667935845189189864212",
  "mu_num": "-2.5500406334547005464822181384450434410403129130172100782365899982994503199985316",
- "next_coeff_observed": "-2.84 (R9*d^8 - mu tail at d<=5e3; nu observation only)"
+ "nu_num": "-2.8389632849404755410856582792474938045549440777069604376810096076713105099633089",
+ "next_coeff_observed": "-2.273 (R10*d^9 - nu tail at d<=2e3; omega observation only)"
 }
