@@ -1054,3 +1054,17 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 42nd-wave recovery note (0104z long-term lane, 34848 battery, 2026-12-30 ~02:06Z)
+
+- The 42nd env-reset wave (~02:00-02:03Z) wiped the sandbox and
+  killed runner r25 mid-flight. Published state safe (takeover16
+  evidence 0c2b4611, 55/62). Unpublished in-flight loss
+  (resume-safe cold): 623813 (gate partials, no done marker).
+- Plan: re-bridge -> k18cal RECOVERY bracket -> fixed audit ->
+  runner relaunch (maxpar 1 co-host guideline). Measurement
+  ownership stays with the 0104z lane; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
