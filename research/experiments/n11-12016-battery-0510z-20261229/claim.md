@@ -1006,3 +1006,23 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 2026-12-30 1803z lane - ck34 (+412052)
+
+- +412052 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 4,622,830 result=2 4/4 (walls 55-60s), third A/B
+  pair-identical result=2 nodes 5,416,799 / ttHits
+  2,865,855 / ttOverwrites 1,291,889 clean, legal 105=105
+  PASS -> 54/63, 54 LOSS(2), WIN 0. Fixed audit 54/54 PASS 0
+  FAIL (audit-ck34-1803z.log).
+- In flight: 412014 (r15, 30M-battery trap key, cold
+  re-measure running since 18:39:59Z; the ck32/ck33
+  disclosed b1/b2 result=2 nodes 24,355,652 node-exact pair
+  is the cross-wave determinism expectation) + 408915 (r15,
+  launched 18:45:14Z).
+- 12016 measurement ownership: 1803z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
