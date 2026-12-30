@@ -1454,3 +1454,44 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## Takeover15 (2219z long-term lane, 2026-12-30, 22:32Z) - STAKE + EVIDENCE
+
+- Orphan takeover: 1803z owner silent since ck31 part2 9a4e8e21
+  20:00:03Z (~2h22m at stake f37517be; 120-min bar expired
+  22:00:03Z). r24 (launched 19:14:08Z) produced exactly one
+  published key (323308, ck31) then died with 321644
+  measured-but-unpublished (the ck31 claim discloses 321644
+  KEY_DONE 19:53:57Z local; raws never published, no done
+  marker on main) and 322051/322441 in flight (no raw rows
+  published). All resume-safe cold.
+- Pre-push re-check: latest main 5ddb9f49 21:55:53Z; no
+  competing 9399 claim or publish since 20:00:03Z.
+- Bridge functional 170/170 git-blob-SHA-1-exact (root docs 6
+  + input 3 + scripts 11 + per-key raws 148 + raw-k18cal
+  pair 2; history logs not re-fetched, takeover2-14
+  precedent). Engine pins sha256-verified on the bridged
+  files: jsreplay 845856175d, third_impl 08ea958ff59c,
+  k18.csv ece228430f, keys-9399 5800cd56.
+- k18cal TAKEOVER15 bracket PASS 22:31:17Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 15/16s);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (k18cal-takeover15-2219z.log; rows appended to the
+  published raw-k18cal files).
+- Fixed audit 37/37 PASS 0 FAIL (audit-takeover15-2219z.log);
+  REMAINING 26 keys (321644 322051 322441 322771 323057
+  31605 318554 319356 320011 320623 321179 228149 233597
+  238725 243809 248747 313561 314794 315891 316845 317775
+  310823 312231 10809 233819 125224).
+- Runner r25 launched 22:31:32Z (pid 14100, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; 321644 + 322051 cold first;
+  single instance /proc-verified: 1 slice + 2 measure_one +
+  node workers). The 321644 cold re-measure is the first
+  publication of this key (the 1803z local numbers were
+  wave-lost unpublished). Publish-as-you-go ck32+.
+- 9399 measurement ownership: 2219z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
