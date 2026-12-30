@@ -198,3 +198,18 @@ other prior-measured dual - 12741 kit prior gate 8,618,186 / third
 10,485,780, comparison at ck3). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck3 (0030z long-term lane, r3, 2026-12-30, 00:59Z): +413907 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 8,618,186
+result=2, walls 136-139s; third A/B pair-identical result=2 nodes
+10,485,780 ttHits 5,374,828 ttOverwrites 6,291,476 clean; legal
+104=104 PASS; cold re-measure of the owner-death in-flight dual key
+serving {12166, 12741}) -> 4/63, 4 LOSS(2), WIN 0. Fixed audit 4/4
+PASS 0 FAIL (audit-ck3-0030z.log). CROSS-KIT DETERMINISM WITNESS #2:
+gate 8,618,186 and third 10,485,780 match the closed 12741 kit's
+published prior (2026-12-25) node-for-node - both prior-measured
+duals (273873 vs 9399 active, 413907 vs 12741 closed) are now
+cross-kit node-exact witnesses. In flight: 350838 (r3 maxpar 1;
+dual partner 10056 keyset-only, cold). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
