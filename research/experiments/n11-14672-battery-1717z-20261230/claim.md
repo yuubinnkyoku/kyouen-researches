@@ -260,7 +260,34 @@ rows, STOP_AT_WIN not triggered. Two 30M-battery keys so far
 (492458, 492554). Runner r4 alive (pid 872); 486610 + 79182
 in flight; 30 keys remaining.
 
-14672 measurement ownership: 2025z lane (takeover2); a foreign
+## Takeover 3 + Checkpoint 12 (2118z, 2112z long-term lane)
+
+Runner r4 (2025z lane, pid 872) died in the ~21:12Z env reset
+after completing both in-flight keys: 486610 KEY_DONE 21:11:33Z
+and 79182 KEY_DONE 21:10:51Z (post-ck11-publish raws, captured
+by the kit sync; the r4 runner-log tail was eaten by the
+sync gap, so the 480698/472347 launches it made at 21:10-21:11Z
+are attested by their legal files, not by log lines).
+Takeover3 sequence in the new container: k18cal TAKEOVER3
+bracket PASS 21:14:37Z (gate pp1/pp2 node-exact 2,794,769
+result=2, third 3,206,199 / 1,825,665 / ttOv 66,792 clean;
+k18cal-takeover3-2112z.log), fixed audit 35/35 PASS 0 FAIL
+(audit-takeover3-2112z.log), runner r5 relaunched 21:16:04Z
+(pid 1306, setsid, maxpar 2, budget 100000s, done-marker
+skip, STOP_AT_WIN; runner-r5-2112z.log snapshot),
+cold-restarting the 480698 + 472347 orphans (legal-probe-only
+partials, no gate rows).
+
+35/63 done, all LOSS(2), fixed audit 35/35 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New: 486610 (LOSS(2) @15M
+standard clean: gate 4/4 node-exact 4,984,606; third pair
+5,779,632/5,779,632 clean; legal 109) and 79182 (LOSS(2)
+@15M standard clean: gate 4/4 node-exact 3,924,876; third
+pair 4,519,691/4,519,691 clean; legal 103). Two 30M-battery
+keys (492458, 492554), one third-escalation key (418253), six
+cross-container determinism witnesses. 28 keys remaining.
+
+14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
 
