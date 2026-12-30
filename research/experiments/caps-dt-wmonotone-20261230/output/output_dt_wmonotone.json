@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "kit": "caps-dt-wmonotone-20261230",
+  "claim": "K8179: for all t>=4, w>=4: D_t(w+1) < D_t(w) with decrement >= 4 (hand proof; machine cross-check)",
+  "gates": {
+    "G1_engine_regression": {
+      "checked": 567,
+      "failures": 0
+    },
+    "G2_vandermonde_decomposition": {
+      "checked": 837,
+      "failures": 0
+    },
+    "G3_F_rewrite_identity": {
+      "checked": 20124,
+      "failures": 0
+    },
+    "G4_F_signs": {
+      "checked": 110814,
+      "positive_F": 0,
+      "special_value_failures": 0
+    },
+    "G5_inequality_steps": {
+      "failures": 0
+    },
+    "G6_strict_decrease": {
+      "steps_checked": 2530,
+      "non_decreasing": 0,
+      "decrement_lt_4": 0
+    },
+    "G7_corollaries": {
+      "deficit_growth_failures": 0,
+      "gap_nonincrease_failures": 0,
+      "gap_lower_bound_failures": 0
+    },
+    "G8_tier_deepening_observation": {
+      "tier_members_checked": 11379,
+      "violations": 0
+    },
+    "G9_K8170_regression": {
+      "failures": 0
+    }
+  }
+}
