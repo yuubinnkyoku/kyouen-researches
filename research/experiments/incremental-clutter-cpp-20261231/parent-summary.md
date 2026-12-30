@@ -1,0 +1,9 @@
+dataset joint raw_ms core_ms direct_ms raw_states core_states (median 7; setup included; rotated)
+fixed27 0 1.455 2.36 0.623 6367 2479
+fixed27 1 1.546 3.092 0.613 6367 2479
+holdout36 0 1.791 3.169 0.87 6435 2711
+holdout36 1 1.675 4.482 0.777 6435 2711
+fresh36 0 1.039 1.574 0.453 4471 1798
+fresh36 1 1.021 2.486 0.451 4471 1798
+new36 0 0.946 1.266 0.368 4484 1762
+new36 1 0.947 2.159 0.353 4484 1762
