@@ -890,3 +890,22 @@ battery).
   board UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+## ck23 (1355z lane, r12, 2026-12-30 ~14:32Z) - RESULT
+
+- +361317 LOSS(2) @15M standard clean: gate pp1-pp4 4/4
+  fresh-cold node-exact 4,225,192 result=2 (walls 64/60/60/61s
+  solo), third A/B pair-identical 4,903,975 nodes result=2 clean
+  (ttOverwrites 849,509), legal probe PASS, KEY_DONE capres=15M
+  res15=2 (done/gate/third/legal raws + slice-361317.log).
+- Fixed audit re-run: done-keys=38 PASS=38 FAIL=0 (appended to
+  audit-takeover9-1355z.log). REMAINING 25 keys: 410917 338397
+  413439 413423 411468 407978 295829 400892 392088 380176 364711
+  343048 413484 413470 413455 411983 408853 192125 402318 394133
+  382780 368205 347433 65987 54819.
+- Runner r12 continues (410917 heavy standard in flight, 338397
+  launched 14:29:39Z, maxpar 2, STOP_AT_WIN). 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
