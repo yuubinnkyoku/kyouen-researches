@@ -807,3 +807,18 @@ this battery triggers yield; RELEASED-on-death if no next
 publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck35 (0923z long-term lane, r18, 2026-12-30, ~10:15Z): +148685
++148996 both LOSS(2) @15M standard clean (cold re-measures of
+the r17 in-flight wave-lost keys). 148685: gate pp1-pp4
+node-exact 7,747,938 result=2 4/4, third A/B pair-identical
+9,118,325 / ttHits 4,765,898 clean, legal 102=102. 148996:
+gate pp1-pp4 node-exact 6,955,910 result=2 4/4, third A/B
+pair-identical 8,357,877 / ttHits 4,276,703 clean, legal
+106=106. -> 54/63, 54 LOSS(2), WIN 0. Fixed audit 54/54 PASS
+0 FAIL (audit-ck35-1015z.log); REMAINING 9, head 119931/153239
+(in flight on r18). 6526 measurement ownership: 0923z lane; a
+foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
