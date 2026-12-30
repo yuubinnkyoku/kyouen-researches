@@ -295,8 +295,8 @@ M_A = (pmul(pmul(rf_dpow(2)[0], psub(D1, [F(2)])),
                       padd(pmul(psub(D1, [F(1)]), pmul([C2U], D1)), [F(1)])))),
        [F(1)])
 # exprA = 1 + lam/d + K/d^2 - Su_max
-exprA = rf_sub(rf_add(rf_add(rf_int(1), (pmul([LAM_U_EMB], D1), rf_dpow(2)[1])),
-                      (pmul([K_U_EMB], [F(1)]), rf_dpow(2)[1])),
+exprA = rf_sub(rf_add(rf_add(rf_int(1), (pmul([LAM_U_EMB], [F(1)]), D1)),
+                      (pmul([K_U_EMB], [F(1)]), pmul(D1, D1))),
                SU_RF)
 verify_lemma(M_A, exprA, "lemma-A-sturm")
 
@@ -305,7 +305,7 @@ mb1 = pmul(psub(D1, [F(2)]), psub(pmul([C2L], D1), [F(1)]))
 mb2 = psub(pmul([F(2)], pmul(psub(D1, [F(2)]), psub(pmul([C1L], D1), [F(2)]))), [F(1)])
 mb3 = padd(pmul([F(2)], pmul(psub(D1, [F(1)]), psub(pmul([C1L], D1), [F(2)]))), [F(1)])
 M_B = (pmul(pmul(D1, pmul(mb1, mb1)), pmul(mb2, mb3)), [F(1)])
-exprB = rf_sub(SL_RF, rf_sub(rf_int(1), (pmul([K_L_EMB], [F(1)]), rf_dpow(1)[1])))
+exprB = rf_sub(SL_RF, rf_sub(rf_int(1), (pmul([K_L_EMB], [F(1)]), D1)))
 verify_lemma(M_B, exprB, "lemma-B-sturm")
 
 # ================= Part 7: chain links (exact) =================
