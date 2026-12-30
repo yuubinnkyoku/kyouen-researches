@@ -1386,3 +1386,29 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover12 evidence (1950z long-term lane, 2026-12-30 20:05Z)
+
+- Functional re-bridge from main a108d7e4 (stake): 225 files =
+  root docs 4 (MANIFEST-sha256, README.md, claim.md, kit log) +
+  input 2 + scripts 8 + per-key raws 52x4 + raw-k18cal pair 2 +
+  audit-stake log. Engine pins byte-exact (jsreplay
+  845856175d..., third_impl 08ea958ff59c..., k18.csv
+  ece228430fce..., keys-12124 75070485...); 211 raw-side files
+  verified git-blob-exact against the main tree (208 per-key +
+  raw pair + audit-stake), takeover2-11 precedent.
+- k18cal TAKEOVER12 bracket PASS 20:05:07Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean (wall 41s).
+- Fixed audit 52/52 PASS 0 FAIL (audit-takeover12-1950z.log).
+- Runner r15 launched 20:05:17Z (pid 19565, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached): 413455 + 411983
+  cold first (the two 54th-wave in-flight keys re-derived from
+  scratch; legal 413455 derived=104 expected=104 PASS), then
+  the 9-key tail in published priority order. Publish-as-you-go
+  ck35+.
+- 12124 measurement ownership: 1950z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
