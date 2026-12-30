@@ -1,0 +1,259 @@
+{
+  "ablations": "all three ablations rejected by independent raw mex",
+  "constructed_positive": {
+    "max_visited_boundary": 5,
+    "models": 96,
+    "multiple_signature_regions": 1630,
+    "safe_states": 22019
+  },
+  "family": [
+    {
+      "exact_safe_count": 27,
+      "independent_sg": 1,
+      "keys": 13,
+      "n": 7,
+      "raw_all": 27,
+      "regions": 7,
+      "safe_lower_bound": 1,
+      "sg": 1,
+      "t": 2,
+      "visited_b": 1
+    },
+    {
+      "exact_safe_count": 125,
+      "independent_sg": 3,
+      "keys": 47,
+      "n": 10,
+      "raw_all": 125,
+      "regions": 29,
+      "safe_lower_bound": 8,
+      "sg": 3,
+      "t": 3,
+      "visited_b": 1
+    },
+    {
+      "exact_safe_count": 512,
+      "independent_sg": 0,
+      "keys": 105,
+      "n": 13,
+      "raw_all": 512,
+      "regions": 69,
+      "safe_lower_bound": 8,
+      "sg": 0,
+      "t": 4,
+      "visited_b": 1
+    },
+    {
+      "exact_safe_count": 2197,
+      "independent_sg": 0,
+      "keys": 196,
+      "n": 16,
+      "raw_all": 2197,
+      "regions": 136,
+      "safe_lower_bound": 64,
+      "sg": 0,
+      "t": 5,
+      "visited_b": 1
+    },
+    {
+      "exact_safe_count": 9261,
+      "independent_sg": 1,
+      "keys": 326,
+      "n": 19,
+      "regions": 236,
+      "safe_lower_bound": 64,
+      "sg": 1,
+      "t": 6,
+      "visited_b": 1
+    },
+    {
+      "exact_safe_count": 2985984,
+      "independent_sg": 3,
+      "keys": 1356,
+      "n": 31,
+      "regions": 1086,
+      "safe_lower_bound": 4096,
+      "sg": 3,
+      "t": 10,
+      "visited_b": 1
+    },
+    {
+      "exact_safe_count": 5555577996431,
+      "independent_sg": 0,
+      "keys": 9601,
+      "n": 61,
+      "regions": 8461,
+      "safe_lower_bound": 134217728,
+      "sg": 0,
+      "t": 20,
+      "visited_b": 1
+    }
+  ],
+  "fixed27": {
+    "counts": {
+      "child/higher/certified": 2,
+      "child/higher/chordal": 42,
+      "child/higher/raw_safe_states_checked": 50,
+      "child/higher/total": 174,
+      "child/paironly/certified": 102,
+      "child/paironly/chordal": 102,
+      "child/paironly/raw_safe_states_checked": 1345,
+      "child/paironly/total": 149,
+      "root/higher/chordal": 3,
+      "root/higher/total": 23,
+      "root/paironly/certified": 1,
+      "root/paironly/chordal": 1,
+      "root/paironly/raw_safe_states_checked": 8,
+      "root/paironly/total": 4
+    },
+    "input_sha256": "02c118002583f2d135b1439d1fb64aad74bd77ac25a4e963632a9d819d848c5b",
+    "mixed_children": [
+      {
+        "case": 7,
+        "different_safe_nimbers": 2,
+        "high_edges": 1,
+        "move": 3,
+        "n": 6,
+        "paironly_root": 3,
+        "result": {
+          "ambiguous": 0,
+          "b": 1,
+          "h": 4,
+          "keys": 10,
+          "l": 3,
+          "sg": 3,
+          "states": 17
+        }
+      },
+      {
+        "case": 12,
+        "different_safe_nimbers": 6,
+        "high_edges": 1,
+        "move": 2,
+        "n": 8,
+        "paironly_root": 0,
+        "result": {
+          "ambiguous": 0,
+          "b": 1,
+          "h": 5,
+          "keys": 15,
+          "l": 3,
+          "sg": 0,
+          "states": 33
+        }
+      }
+    ],
+    "roots": [
+      [
+        5,
+        0,
+        4,
+        0,
+        {
+          "ambiguous": 0,
+          "b": 0,
+          "h": 2,
+          "keys": 3,
+          "l": 2,
+          "sg": 0,
+          "states": 8
+        }
+      ]
+    ]
+  },
+  "holdout36": {
+    "counts": {
+      "child/higher/certified": 2,
+      "child/higher/chordal": 50,
+      "child/higher/raw_safe_states_checked": 88,
+      "child/higher/total": 225,
+      "child/paironly/certified": 153,
+      "child/paironly/chordal": 153,
+      "child/paironly/raw_safe_states_checked": 1213,
+      "child/paironly/total": 201,
+      "root/higher/chordal": 6,
+      "root/higher/total": 30,
+      "root/paironly/certified": 2,
+      "root/paironly/chordal": 2,
+      "root/paironly/raw_safe_states_checked": 26,
+      "root/paironly/total": 6
+    },
+    "input_sha256": "e04a2b722c8d59048a1e8208c891744e35d8000646e756407ba3723c02b6d8f0",
+    "mixed_children": [
+      {
+        "case": 24,
+        "different_safe_nimbers": 5,
+        "high_edges": 4,
+        "move": 8,
+        "n": 10,
+        "paironly_root": 3,
+        "result": {
+          "ambiguous": 4,
+          "b": 4,
+          "h": 6,
+          "keys": 23,
+          "l": 3,
+          "sg": 3,
+          "states": 48
+        }
+      },
+      {
+        "case": 24,
+        "different_safe_nimbers": 10,
+        "high_edges": 1,
+        "move": 16,
+        "n": 8,
+        "paironly_root": 2,
+        "result": {
+          "ambiguous": 0,
+          "b": 1,
+          "h": 6,
+          "keys": 26,
+          "l": 4,
+          "sg": 2,
+          "states": 40
+        }
+      }
+    ],
+    "roots": [
+      [
+        5,
+        0,
+        5,
+        0,
+        {
+          "ambiguous": 0,
+          "b": 0,
+          "h": 3,
+          "keys": 6,
+          "l": 2,
+          "sg": 3,
+          "states": 12
+        }
+      ],
+      [
+        8,
+        0,
+        6,
+        0,
+        {
+          "ambiguous": 0,
+          "b": 0,
+          "h": 3,
+          "keys": 6,
+          "l": 2,
+          "sg": 3,
+          "states": 14
+        }
+      ]
+    ]
+  },
+  "random": {
+    "higher/pass": 7,
+    "higher/states": 138,
+    "higher/total": 239,
+    "paironly/pass": 81,
+    "paironly/states": 1010,
+    "paironly/total": 81
+  }
+}
