@@ -162,3 +162,22 @@ the evidence commit. 12166 measurement ownership: 0030z lane; a
 foreign publish on this battery triggers yield. 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+Takeover2 evidence (0030z long-term lane, 2026-12-30, 00:34Z):
+bridge 33/33 git-blob-SHA-1-exact (full kit re-fetch from main at
+d4ea9765+, including the ck1 done-key raws). Engine pins
+sha256-verified before the bracket: jsreplay 845856175d /
+third_impl 08ea958ff5 / keys-12166 b10d177c / k18.csv rewritten by
+the bracket from the pinned constants. k18cal TAKEOVER2 bracket
+PASS 00:31:05Z (gate pp1/pp2 node-exact 2,794,769 result=2 both
+passes, walls 18s/18s; third 3,206,199 / ttHits 1,825,665 /
+ttOverwrites 66,792 clean; k18cal-takeover2-0030z.log;
+raw-k18cal-gate/third merge-appended, no history loss). Fixed
+audit 2/2 PASS 0 FAIL on the bridged done keys 349728 + 168121
+(audit-takeover2-0030z.log). Runner r3 launched 00:32:01Z
+(parallel_slice_12166.sh, maxpar 1 - this host also runs the
+12243 runner r2 maxpar 1, 2 node processes on 2 cores, within
+the ~4-parallel lane guideline; STOP_AT_WIN, budget 100000s,
+setsid detached; 273873 cold first - the dual key with a
+published prior in the active 9399 kit, cross-kit reproducibility
+record expected). Publish-as-you-go.
