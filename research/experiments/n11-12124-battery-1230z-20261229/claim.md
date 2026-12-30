@@ -1478,3 +1478,15 @@ ttHits 2,411,126 clean; legal PASS) -> 59/63 raw-published,
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+## ck39 (1950z long-term lane, r15, 2026-12-30, 20:36Z)
+
++368205 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+fresh-cold node-exact 7,029,392 result=2, walls 82-91s; third
+A/B pair-identical result=2 nodes 8,269,880 ttHits 4,326,047
+clean; legal PASS) -> 60/63 raw-published, 60 LOSS(2), WIN 0.
+Fixed audit 60/60 PASS 0 FAIL (audit-ck39-1950z.log). In
+flight: 347433 (gate phase) + 65987 (r15 maxpar 2). 3 keys
+REMAINING: 347433 65987 54819. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
