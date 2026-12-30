@@ -902,3 +902,40 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## 2026-12-30 1514z lane - ck33 (+412075)
+
+- +412075 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+  6,631,623 result=2 4/4 (walls 79-88s), third A/B
+  pair-identical result=2 nodes 7,723,740 clean, legal 114=114
+  PASS -> 53/63, 53 LOSS(2), WIN 0. Fixed audit 53/53 PASS 0
+  FAIL (audit-ck33-1514z.log).
+- In flight at completion: 412014 (r14, 30M battery b3; the
+  b1/b2 result=2 nodes 24,355,652 node-exact pair = the
+  pre-wave disclosure reproduced by r14) + 412052 (r14, cold).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
+
+## 2026-12-30 1514z lane - env-reset wave recovery note (~16:04Z)
+
+- Env-reset wave wiped the local kit and killed runner r14
+  mid-flight, after the ck33 part 1 publish (09d0688b
+  16:02:27Z) and before this part 2. Published state stands:
+  53/63 = 53 LOSS(2), WIN 0.
+- Lost unpublished (resume-safe cold): 412014 (30M battery,
+  b3 running at wave time; b1/b2 result=2 nodes 24,355,652
+  node-exact pair already re-derived by r14 and disclosed in
+  the ck32/ck33 entries - the cold re-measure re-derives the
+  full b1-b4 + third @30M set as a cross-wave determinism
+  witness) + 412052 (cold, gate phase at most).
+- Plan: functional re-bridge from main -> k18cal RECOVERY
+  bracket -> fixed audit 53/53 -> runner r15 (412014 + 412052
+  cold first, then the tail in published priority order;
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  publish-as-you-go ck34+.
+- 12016 measurement ownership stays with the 1514z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
