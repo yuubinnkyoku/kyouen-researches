@@ -579,3 +579,10 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   non-standard key since 412106); 411540 also in flight.
   11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 2026-12-30 2330z lane ck26
+- +411540 LOSS(2) @15M clean (gate 5,402,908 4/4, third
+  6,288,851 pair-identical, legal 96). Audit 44/44 PASS. ->
+  44/63 = 44 LOSS(2), WIN 0. 412014 30M battery + 408067 in
+  flight. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
