@@ -1,0 +1,100 @@
+{
+  "exhaustive": {
+    "models": 8142,
+    "states": 101380,
+    "unanchored": 6454,
+    "understock": 5777
+  },
+  "family": [
+    {
+      "H": 1,
+      "U": 0,
+      "history_keys": 8,
+      "k": 1,
+      "keys": 5,
+      "labels": 4,
+      "legal_sets": 11,
+      "sg": 3,
+      "t": 1
+    },
+    {
+      "H": 2,
+      "U": 1,
+      "history_keys": 27,
+      "k": 1,
+      "keys": 18,
+      "labels": 8,
+      "legal_sets": 55,
+      "sg": 2,
+      "t": 2
+    },
+    {
+      "H": 3,
+      "U": 2,
+      "history_keys": 63,
+      "k": 1,
+      "keys": 42,
+      "labels": 12,
+      "legal_sets": 247,
+      "sg": 0,
+      "t": 3
+    },
+    {
+      "H": 5,
+      "U": 4,
+      "history_keys": 206,
+      "k": 1,
+      "keys": 139,
+      "labels": 20,
+      "legal_sets": 3715,
+      "sg": 2,
+      "t": 5
+    },
+    {
+      "H": 8,
+      "U": 7,
+      "history_keys": 673,
+      "k": 1,
+      "keys": 467,
+      "labels": 32,
+      "legal_sets": 146494,
+      "sg": 5,
+      "t": 8
+    },
+    {
+      "H": 12,
+      "U": 11,
+      "history_keys": 1977,
+      "k": 1,
+      "keys": 1413,
+      "labels": 48,
+      "legal_sets": 13334812,
+      "sg": 0,
+      "t": 12
+    },
+    {
+      "H": 18,
+      "U": 17,
+      "history_keys": 6043,
+      "k": 1,
+      "keys": 4442,
+      "labels": 72,
+      "legal_sets": 7571590399,
+      "sg": 3,
+      "t": 18
+    }
+  ],
+  "seeded": {
+    "models": 450,
+    "states": 16950,
+    "unanchored": 359,
+    "understock": 323
+  },
+  "special": {
+    "cases": 5,
+    "load_collision_sg": [
+      0,
+      1
+    ]
+  }
+}

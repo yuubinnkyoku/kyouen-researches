@@ -1,0 +1,26 @@
+#!/bin/sh
+# Use a checkout with the pinned objects; non-destructive temp build outside the checkout.
+set -eu
+here=$(CDPATH= cd -- "$(dirname "$0")" && pwd)
+repo=$1
+tmp=$(mktemp -d)
+trap 'rm -r "$tmp"' EXIT
+r=research/experiments
+grab(){ hash=$1; out=$2; git -C "$repo" cat-file blob "$hash" > "$tmp/$out"; test "$(git -C "$repo" hash-object "$tmp/$out")" = "$hash"; }
+grab 97fb64b1dfcb4758dd39cd6c5ee7e26db7286212 k8122.cpp
+sed '/^struct Counts/,$d' "$tmp/k8122.cpp" > "$tmp/k8122_subset.inc"
+grab 66038db1355af181501aa50663945cd9f7eeed4e lut.cpp
+sed '/^int main()/,$d' "$tmp/lut.cpp" > "$tmp/lut_subset.inc"
+grab 559e784e0389d814216f19b3a99686fe866f8fcb dispatch.cpp
+sed '/^int main()/,$d' "$tmp/dispatch.cpp" > "$tmp/dispatch_subset.inc"
+grab ec275be1122f6fd35ded2f5724eb4fea0ebfaa50 bench.cpp
+grab 7273772f8391b11c3a5a4f91fe43949ad766cb33 kyouen_residual_micro.hpp
+grab c22c52e69517a1c8b216816c95f03649225de154 fixed27
+grab 001d46c2ea8c834a03210b175fb7dabce9206676 holdout36
+grab 710fbea29d721276fd2cf956c0240a6060c4554c k8125.cpp
+sed -n '/^struct Perm {/,/^};/p' "$tmp/k8125.cpp" > "$tmp/perm.inc"
+g++ -std=c++17 -O2 -I"$tmp" "$here/permuted.cpp" -o "$tmp/run"
+for i in 1 2 3; do for f in fixed27 holdout36; do
+ echo "O2 process $i $f"; "$tmp/run" < "$tmp/$f"; done; done
+g++ -std=c++17 -O1 -fsanitize=undefined -fno-sanitize-recover=all -I"$tmp" "$here/permuted.cpp" -o "$tmp/run"
+for f in fixed27 holdout36; do echo "UBSan $f"; "$tmp/run" check < "$tmp/$f"; done
