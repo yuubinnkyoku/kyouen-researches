@@ -131,6 +131,26 @@ measure_one skip-grep (r1's rows stand; the completed keys'
 fixed audits become cross-container determinism witnesses:
 r2's pp4 must be node-exact with r1's pp1-pp3 on 491646, and
 r2's b2-b4 node-exact with r1's b1 on 492458).
+## Checkpoint 3 (1909z, 1842z long-term lane)
+
+Claim repair first: the Takeover 1 stake push (60d73657) corrupted
+claim.md in transport (3 prose deviations; all measurement facts
+byte-identical). Republished byte-exact to sha256 83e83249... as
+ff98d96f with per-chunk hash verification and fetch-back check;
+repair note claim-repair-1842z.md added.
+
+11/63 done, all LOSS(2), fixed audit 11/11 PASS 0 FAIL
+(audit-ck3-1909z.log). Both env-reset orphans closed byte-exact:
+491646 LOSS(2) @15M (gate 4/4 node-exact 11,966,958; r2's pp4
+matches dead r1's pp1-pp3: cross-container witness #1; third A/B
+pair 14,258,646/7,221,173 clean), 492458 LOSS(2) @30M battery
+(first 14672 key needing 30M: 15M gate 4/4 INDET budget-exact;
+b1-b4 node-exact 17,855,650; r2's b2-b4 match dead r1's b1:
+cross-container witness #2; third A/B pair 20,914,121/10,422,840
+clean @30M), plus 489049 LOSS(2) @15M (gate 4/4 node-exact
+10,958,841; third pair 12,993,366/6,699,116 clean). 0 WIN rows,
+STOP_AT_WIN not triggered. Runner r2 alive (pid 1457, maxpar 2,
+budget 100000s); 484609 + 472125 in flight; 52 keys remaining.
 
 14672 measurement ownership: 1842z lane; a foreign publish on
 this battery triggers yield; RELEASED-on-death if no next
