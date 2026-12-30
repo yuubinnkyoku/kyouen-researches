@@ -1446,3 +1446,19 @@ In flight: 408853 (gate phase, walls ~2min/pass) + 402318
 368205 347433 65987 54819. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+## ck37 (1950z long-term lane, r15, 2026-12-30, 20:24Z)
+
++408853 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+fresh-cold node-exact 11,070,435 result=2, walls 134-144s;
+third A/B pair-identical result=2 nodes 12,955,873 ttHits
+6,748,992 clean; legal 110=110 PASS) + 402318 LOSS(2) @15M
+standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+5,863,236 result=2, walls 70-72s; third A/B pair-identical
+result=2 nodes 6,859,964 ttHits 3,666,838 clean; legal
+108=108 PASS) -> 57/63 raw-published, 57 LOSS(2), WIN 0.
+Fixed audit 57/57 PASS 0 FAIL (audit-ck37-1950z.log). In
+flight: 394133 + 382780 (r15 maxpar 2). 6 keys REMAINING:
+394133 382780 368205 347433 65987 54819. 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
