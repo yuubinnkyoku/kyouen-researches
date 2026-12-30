@@ -377,3 +377,12 @@ wave-lost key (owner death at gate pp3, resume-safe cold) - closed
 cold by this lane. In flight: 395452 + 397185 (r5, cold).
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck13 (1153z long-term lane, r5, 2026-12-30, 12:41Z): +395452 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 9,294,964
+result=2; third A/B pair-identical result=2 nodes 11,167,555 ttHits
+5,500,758 ttOverwrites 6,973,251 clean; legal 111=111 PASS) ->
+13/63, 13 LOSS(2), WIN 0. Fixed audit 13/13 PASS 0 FAIL
+(audit-ck13-1153z.log). In flight: 397185 + 398762 (r5, cold).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
