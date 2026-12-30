@@ -1026,3 +1026,27 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 2026-12-30 1803z lane - 55th-wave recovery note (~18:58Z)
+
+- Env-reset wave (~18:58Z) wiped the local kit and killed
+  runner r15 mid-flight. Published state stands: 54/63 = 54
+  LOSS(2), WIN 0 (ck34 3250424a + 9b1d2927, fetch-back 10/10
+  blob-exact).
+- Lost unpublished (resume-safe cold): 412014 (30M-battery
+  trap key, r15 cold re-measure running since 18:39:59Z, no
+  partial published) + 408915 (launched 18:45:14Z, gate
+  phase, no partial published). No raw rows were written for
+  either before the wave (both workers mid-gate, no done
+  markers).
+- Plan: functional re-bridge from main alone -> engine pins
+  -> k18cal RECOVERY55 bracket -> fixed audit 54/54 ->
+  runner r16 (412014 + 408915 cold first, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> publish-as-you-go
+  ck35+.
+- 12016 measurement ownership: 1803z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
