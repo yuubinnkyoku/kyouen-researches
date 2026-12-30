@@ -606,3 +606,41 @@ is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## takeover18 stake (0515z long-term lane, 2026-12-30 ~05:28Z)
+
+- Bar-expired orphan takeover: the 0104z owner (takeover17 stake
+  3632e5c2, 02:48Z) is silent since then, 120-min bar expired
+  ~04:48Z, ~2h40m silent through the 43rd/44th env-reset waves
+  with no recovery note, no foreign publish on this battery
+  (pre-push re-check of latest main f1ec9782 05:26:36Z: the last
+  6526 kit commit is the takeover17 stake itself; kit state
+  unchanged 40/63).
+- Bridge COMPLETE and byte-verified this session: 281/281 files
+  (root 3 + input 2 + scripts 8 + output/raw 268) fetched from
+  latest main, git-blob-SHA-1-exact against the GitHub tree
+  listing (0 mismatch / 0 missing / 0 extra). History log
+  log-2026-12-28-1526z-6526-battery.md absent from the repo tree
+  (MANIFEST references it; takeover6-17 precedent, disclosed as a
+  partial bridge). MANIFEST-sha256 is stale for 4 mutable files
+  (claim.md appended per stake; raw-k18cal pair appended per
+  bracket; audit_6526.py updated post-MANIFEST - local sha256
+  fecd9c4d, blob-exact vs main); engine pins re-verified:
+  jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-6526 a3d8445f.
+- Inherited state: 40/63 done, 40 LOSS(2), WIN 0, REMAINING 23,
+  head 219928/220534 (owner-death in-flight keys, cold
+  re-measure mandatory).
+- Plan: k18cal TAKEOVER18 bracket -> fixed audit (expect 40/40
+  PASS 0 FAIL) -> runner r16 relaunch (parallel_slice_6526.sh,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached;
+  219928 + 220534 cold first) -> publish-as-you-go.
+- CPU discipline: this host currently runs no other battery
+  runner (fresh sandbox post-44th wave; /proc scan clean, load
+  0.00); the 6526 runner at maxpar 2 = 2 node processes on 2
+  cores, within the ~4-parallel lane guideline.
+- 6526 measurement ownership: 0515z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
