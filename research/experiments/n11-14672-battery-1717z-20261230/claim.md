@@ -379,6 +379,28 @@ clean; legal 113). gate-446129.txt / legal-446129.txt supersede
 the ck13 partial versions. Closure rehearsal re-confirmed at 38
 keys (0 mismatches). 22 keys remaining.
 
+## Checkpoint 16 (2210z, 2112z long-term lane)
+
+46/63 done, all LOSS(2), fixed audit 46/46 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New from runner r6: 490823
+(gate 4/4 node-exact 3,937,425; third pair 4,535,523/2,524,989
+clean; legal 109), 487488 (gate 4/4 node-exact 4,297,219; third
+pair 4,992,293/2,714,175 clean; legal 105), 492568 (SECOND
+third-escalation key: gate 4/4 node-exact 14,980,551 result=2
+near-cap; third 15M pair runlimit:cap INDET, A30/B30 at 30M
+pair-identical 17,798,606/9,054,658 clean result=2), 295721
+(gate 4/4 node-exact 3,400,554; third pair 3,904,873/2,178,372
+clean; legal 110), 482030 (gate 4/4 node-exact 3,325,282;
+third pair 3,809,471/2,146,930 clean; legal 110). Env reset
+~22:11-22:13Z killed r6 mid-key (474317 + 463478 interrupted
+after pp2, resume-safe; post-ck15 runner-r6 lines and r6-era
+slice logs for the two keys lost locally; 46/46 re-audited
+PASS). P2 watch confirmed death; r7 died at launch-command
+exit (suspected wrapper process-group kill); r7b launched
+with setsid (pid 893, /proc-verified, START 22:21:46Z,
+resuming both keys). Amendment P5: setsid for long runners.
+17 keys remaining.
+
 14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
