@@ -1,0 +1,68 @@
+{
+ "all_pass": true,
+ "counting_note": "n_checks counts check() calls (fail-closed assertions); per-gate n_checks describe the number of points/identities examined (G4's 770 points feed 2 aggregate checks)",
+ "elapsed_seconds": 0.23,
+ "experiment": "caps-full-coefficient-20261230",
+ "failures": [],
+ "gates": {
+  "G1_complete_identity_proof_grade": {
+   "k_range": [
+    2,
+    12
+   ],
+   "n_checks": 11,
+   "note": "R'(k) == sum_{r=0}^{k} A_r M^underline r as (N,t,j) polynomial, coefficient-complete, diff == 0; includes A_{k-1}=A_k=0 (deg_N R' <= k-2)",
+   "r_prime_monomials": {
+    "10": 117,
+    "11": 140,
+    "12": 165,
+    "2": 5,
+    "3": 12,
+    "4": 21,
+    "5": 32,
+    "6": 45,
+    "7": 60,
+    "8": 77,
+    "9": 96
+   }
+  },
+  "G2_general_cs_formula_proof_grade": {
+   "k_range": [
+    2,
+    12
+   ],
+   "n_checks": 110,
+   "note": "general formula c_s = sum_r B_r h_{s-k+1+r}(r+3..k+1) (h = complete homogeneous) verified against exact 1/N-series extraction from the identity, (t,j)-polynomial coefficient-complete (66 checks); explicit closed forms c_1..c_4 also checked (44 checks)",
+   "s_range": [
+    1,
+    6
+   ]
+  },
+  "G3_partial_fractions_exact": {
+   "n_checks": 1533,
+   "note": "g_pf (partial-fraction closed form) == direct binomial g, Fraction-exact, j in [4,12], t in [j, j+6], k in [2, min(t,10)], w in {4,7,11}"
+  },
+  "G4_sharper_approximation_regression": {
+   "max_abs_g_minus_approx3_times_N4": 461775.8026016267,
+   "n_checks": 770,
+   "n_scaled_checks": 1540,
+   "note": "k>=4 (approx2 is exact for k<=3): approx3 = 11-3j + c1/N + c2/N^2 + c3/N^3 at least as sharp as K8192 approx2 for all grid points with w in {31,47}; |g-approx3|*N^4 bounded over the full grid (w in {7,11,16,23}). At small w (<=23, j=4 k=4 band) the exact-pole approx2 can still be sharper (disclosed, not gated).",
+   "sharper_count": 770
+  },
+  "G5_specializations_proof_grade": {
+   "k_range": [
+    2,
+    12
+   ],
+   "n_checks": 22,
+   "note": "per k=2..12, (t)-polynomial coefficient-complete identities: j=5 specialization c_2 == 4(k-1)(k-2)(t-4) (k=2: both sides 0) and j=4 specialization c_1 == (t-3)(k-1)"
+  },
+  "G6_series_convergence_exact": {
+   "n_checks": 5,
+   "note": "the 1/N series (general c_s formula, 80 terms, exact arithmetic) sums to within 1e-20 of the exact g at 5 domain points; all poles of the partial-fraction form lie at N in {3..k+1}, so the series converges for N > 3, i.e. on the whole domain (N = t(w-1) >= 12)"
+  }
+ },
+ "item": "K8194",
+ "n_checks": 1683,
+ "n_failures": 0
+}
