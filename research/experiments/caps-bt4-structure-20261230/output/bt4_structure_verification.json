@@ -1,0 +1,70 @@
+{
+ "kit": "caps-bt4-structure-20261230",
+ "claim": "Theorem BT4 assembly + components (universal, hand-proved; machine gates are regressions + finite enumerations)",
+ "engine_conventions": "K8069/K8086/K8091/K8165: raw_S/B/Phi, N=t(w-1), t=q-1, deficit labels",
+ "gates": {
+  "G1_engine_regression": {
+   "status": "PASS",
+   "races": 72
+  },
+  "G2_ladder": {
+   "status": "PASS",
+   "races": 6006
+  },
+  "G3_gsl": {
+   "status": "PASS",
+   "races": 1750
+  },
+  "G4_interlacing": {
+   "status": "PASS",
+   "races": 2548
+  },
+  "G5_rung3_floor": {
+   "status": "PASS",
+   "races": 364
+  },
+  "G6_cap4": {
+   "status": "PASS",
+   "races": 364
+  },
+  "G7_ru_and_layering": {
+   "status": "PASS",
+   "races": 1064
+  },
+  "G8_d2": {
+   "status": "PASS",
+   "races": 364
+  },
+  "G9_d3": {
+   "status": "PASS",
+   "races": 364
+  },
+  "G10_assembly": {
+   "status": "PASS",
+   "races": 543
+  },
+  "G11_l4_ge_phi5": {
+   "status": "PASS",
+   "races": 1566
+  },
+  "G12_winner_map": {
+   "status": "PASS",
+   "winner_distribution": {
+    "(2,3)": 26,
+    "L4": 462,
+    "(1,1,3)": 55,
+    "(2,4)": 80,
+    "(3,3)": 1
+   },
+   "landing_rung_distribution": {
+    "4": 91,
+    "5": 406,
+    "6": 75,
+    "7": 18,
+    "8": 12,
+    "9": 9
+   }
+  }
+ },
+ "all_pass": true
+}
