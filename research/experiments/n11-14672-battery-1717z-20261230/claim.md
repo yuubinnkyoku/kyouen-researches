@@ -248,6 +248,18 @@ second 30M-battery key (15M gate 4/4 INDET budget-exact, 30M
 b1-b4 in progress). Runner r4 alive (pid 872); 490303 in
 flight; 32 keys remaining.
 
+## Checkpoint 11 (2110z, 2025z long-term lane)
+
+33/63 done, all LOSS(2), fixed audit 33/33 PASS 0 FAIL. New:
+490303 (LOSS(2) @15M standard clean: gate 4/4 node-exact
+10,429,267; third pair 12,308,096/12,308,096 clean; legal 105)
+and 492554 (LOSS(2) @30M battery, the second 30M key: 15M gate
+4/4 INDET budget-exact; b1-b4 node-exact 16,909,039; third
+pair 20,182,308/20,182,308 clean @30M; legal 114). 0 WIN
+rows, STOP_AT_WIN not triggered. Two 30M-battery keys so far
+(492458, 492554). Runner r4 alive (pid 872); 486610 + 79182
+in flight; 30 keys remaining.
+
 14672 measurement ownership: 2025z lane (takeover2); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
