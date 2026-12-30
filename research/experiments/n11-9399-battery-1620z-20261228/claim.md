@@ -566,3 +566,28 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover10 stake (0355z long-term lane, 2026-12-30, ~04:00Z)
+
+- Orphan basis: 2245z owner silent since the 41st-wave recovery
+  evidence 655a00bc (00:20:10Z, 17/63 done); ~3h40m silent vs the
+  10-30-min ck cadence; the 42nd (~02:00Z) and 43rd (~03:42Z)
+  waves struck with no 9399 recovery note while co-struck lanes
+  (34848 / 11868 / 14425) published recovery notes within minutes.
+  RELEASED-on-death per the standing claim.
+- Plan: functional bridge (root docs + input 3 + scripts 11 +
+  per-key raws 19x4 + raw-k18cal pair + 323428 ladder/slice
+  logs; history logs not re-fetched, partial bridge per the
+  takeover2-15 precedent) -> engine sha256 pins -> k18cal
+  TAKEOVER10 bracket -> fixed audit 17/17 -> DEDICATED 323428
+  supp60 ladder session per 323428-next-lane-plan-0205z.md (cold
+  ladder: legal + pp1-4 @15M + b1-b4 @30M + third A/B @30M +
+  A30/B30 @30M -> INDET-at-30M done marker, then
+  supp60-323428-resume.sh: gate c1-c4 @60M + third A60/B60 @60M;
+  per-pass partial publishing); runner r16 (280001 + 282898 cold,
+  maxpar 2) launches after the ladder's decisive rungs.
+- 9399 measurement ownership: 0355z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
