@@ -1,0 +1,29 @@
+{
+ "J1": {
+  "grid_points": 1260
+ },
+ "J2": {
+  "R1_M": 30,
+  "R2m0_M": 12,
+  "R2m1_M": 12,
+  "R2m2_M": 12
+ },
+ "J3": {
+  "R1_G": 168,
+  "R2m0_G": 42,
+  "R2m1_G": 42,
+  "R2m2_G": 42
+ },
+ "J4": {},
+ "J5": {
+  "comparisons": 5005
+ },
+ "J6": {},
+ "meta": {
+  "checks": 14024,
+  "failures": 0,
+  "seconds": 0.1,
+  "verifier": "verify_mj5.py",
+  "exact": "all integer/Fraction arithmetic, stdlib only"
+ }
+}
