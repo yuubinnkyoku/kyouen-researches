@@ -181,3 +181,20 @@ the ~4-parallel lane guideline; STOP_AT_WIN, budget 100000s,
 setsid detached; 273873 cold first - the dual key with a
 published prior in the active 9399 kit, cross-kit reproducibility
 record expected). Publish-as-you-go.
+
+ck2 (0030z long-term lane, r3, 2026-12-30, 00:47Z): +273873 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+10,153,079 result=2, walls 157-160s; third A/B pair-identical
+result=2 nodes 12,267,593 ttHits 5,920,208 ttOverwrites 8,073,289
+clean; legal 108=108 PASS; cold re-measure of the owner-death
+in-flight dual key serving {9399, 12166}) -> 3/63, 3 LOSS(2), WIN 0.
+Fixed audit 3/3 PASS 0 FAIL (audit-ck2-0030z.log). CROSS-KIT
+DETERMINISM WITNESS: gate 10,153,079 and third 12,267,593 match the
+active 9399 kit's published prior (measured 16:34:20Z 2026-12-29 by
+the 9399 runner, per this kit's stake disclosure) node-for-node -
+same-engine cross-kit reproduction against an ACTIVE battery,
+different hosts, 8h apart. In flight: 413907 (r3 maxpar 1; the
+other prior-measured dual - 12741 kit prior gate 8,618,186 / third
+10,485,780, comparison at ck3). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
