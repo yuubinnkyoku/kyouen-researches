@@ -726,3 +726,21 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck31 (1030z lane, r12, 2026-12-30 ~11:08Z) - RESULTS
+
+- +343199 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 7,690,321 4/4 result=2 (walls
+  115/109/124/173s under 4-way co-host contention), third
+  A/B pair-identical 9,120,315 / ttHits 4,817,544 clean,
+  legal 114=114.
+- Fixed audit 51/51 PASS 0 FAIL (audit-ck31-1030z.log). ->
+  51/63 = 51 LOSS(2), WIN 0. 12 keys remain. In flight:
+  412014 30M battery (b1 done 11:05:57Z result=2 nodes
+  24,355,652 node-exact, b2 running; 15M gate 4/4 INDET
+  budget-exact disclosed) + 412087 (launched 11:06:34Z).
+- 12016 measurement ownership stays with the 1030z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

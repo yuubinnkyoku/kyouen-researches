@@ -663,3 +663,11 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   PASS. -> 50/63 = 50 LOSS(2), WIN 0. 412014 30M battery +
   343199 third phase in flight. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch.
+
+## 2026-12-30 1030z ck31 (+343199)
+- LOSS(2) @15M standard clean: gate 7,690,321 node-exact
+  4/4, third A/B pair-identical 9,120,315 / 4,817,544,
+  legal 114. Audit 51/51 PASS. -> 51/63 = 51 LOSS(2), WIN 0.
+  412014 30M battery (b1 result=2 24,355,652, b2 running) +
+  412087 in flight. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch.
