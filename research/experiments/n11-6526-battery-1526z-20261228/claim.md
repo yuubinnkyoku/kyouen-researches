@@ -921,3 +921,21 @@ triggers yield; RELEASED-on-death if no next publish. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+ck38 (1245z long-term lane, r19, 2026-12-30, ~13:25Z):
++131271 +136686 +161742 all LOSS(2) @15M standard clean.
+131271: gate pp1-pp4 node-exact 8,058,490 result=2 4/4,
+third A/B pair-identical 9,584,756 / ttHits 4,687,361 clean,
+legal 114=114. 136686: gate pp1-pp4 node-exact 6,766,316
+result=2 4/4, third A/B pair-identical 8,064,304 / ttHits
+4,028,796 clean, legal 114=114. 161742: gate pp1-pp4
+node-exact 12,472,319 result=2 4/4, third A/B pair-identical
+14,937,271 / ttHits 7,419,890 clean, legal 113=113 (heaviest
+key of the closing wave). -> 61/63, 61 LOSS(2), WIN 0. Fixed
+audit 61/61 PASS 0 FAIL (audit-ck38-1325z.log); REMAINING 2,
+head 165821/141884 (in flight on r19, the last two keys).
+6526 measurement ownership: 1245z lane; a foreign publish on
+this battery triggers yield; RELEASED-on-death if no next
+publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
