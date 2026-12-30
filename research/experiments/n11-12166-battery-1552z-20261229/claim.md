@@ -254,3 +254,18 @@ audit 6/6 PASS 0 FAIL (audit-ck5-0030z.log). In flight: 145950
 the 7 dual keys). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck6 (0030z long-term lane, r4, 2026-12-30, 01:52Z): +145950 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,845,434
+result=2, walls 102-105s; third A/B pair-identical result=2 nodes
+9,379,319 ttHits 4,701,959 ttOverwrites 5,185,024 clean; legal
+106=106 PASS; dual key serving {3984, 12166}, partner keyset-only
+cold) -> 7/63, 7 LOSS(2), WIN 0. Fixed audit 7/7 PASS 0 FAIL
+(audit-ck6-0030z.log). ALL 7 DUAL KEYS ARE NOW MEASURED IN THIS KIT;
+dual coverage complete (349728/168121 by the 1915z owner, 273873/
+413907/350838/252869/145950 by this lane - the two prior-measured
+duals are cross-kit node-exact witnesses vs 9399 active and 12741
+closed). In flight: 327887 (r4 maxpar 1; first single-service key
+after the dual block). 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
