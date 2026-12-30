@@ -611,6 +611,73 @@ gate("X15_addendum2", bad15 == 0, f"addendum2: rows t=17..24 decided (brute==W-f
      {"Wrows_17_24": Wrows2, "td_25_150": {str(k): v for k, v in td2.items()},
       "diff34": {"n_checked": 147, "n_bad": diffs_bad}, "double3_starts": d3_starts, "double3_gaps": d3_gaps})
 
+# X16: addendum-3 (t_d to d<=600; Conjecture BT: t_d(d) = ceil((2e-2)d + beta))
+import math as _m
+bad16 = 0
+td3 = {}
+for d in range(151, 601):
+    lo3, hi3 = 2*d, 10*d - 7
+    if I_fast(d, hi3, d) >= 0: bad16 += 1  # Thm LIM bracket
+    while lo3 < hi3:
+        mid = (lo3 + hi3) // 2
+        if I_fast(d, mid, d) < 0: hi3 = mid
+        else: lo3 = mid + 1
+    td3[d] = lo3
+expected_td3 = [516, 519, 523, 526, 530, 533, 537, 540, 544, 547, 550, 554, 557, 561, 564, 568, 571, 574, 578, 581, 585, 588, 592, 595, 599, 602, 605, 609, 612, 616, 619, 623, 626, 629, 633, 636, 640, 643, 647, 650, 654, 657, 660, 664, 667, 671, 674, 678, 681, 684, 688, 691, 695, 698, 702, 705, 709, 712, 715, 719, 722, 726, 729, 733, 736, 739, 743, 746, 750, 753, 757, 760, 763, 767, 770, 774, 777, 781, 784, 788, 791, 794, 798, 801, 805, 808, 812, 815, 818, 822, 825, 829, 832, 836, 839, 843, 846, 849, 853, 856, 860, 863, 867, 870, 873, 877, 880, 884, 887, 891, 894, 898, 901, 904, 908, 911, 915, 918, 922, 925, 928, 932, 935, 939, 942, 946, 949, 952, 956, 959, 963, 966, 970, 973, 977, 980, 983, 987, 990, 994, 997, 1001, 1004, 1007, 1011, 1014, 1018, 1021, 1025, 1028, 1032, 1035, 1038, 1042, 1045, 1049, 1052, 1056, 1059, 1062, 1066, 1069, 1073, 1076, 1080, 1083, 1087, 1090, 1093, 1097, 1100, 1104, 1107, 1111, 1114, 1117, 1121, 1124, 1128, 1131, 1135, 1138, 1142, 1145, 1148, 1152, 1155, 1159, 1162, 1166, 1169, 1172, 1176, 1179, 1183, 1186, 1190, 1193, 1196, 1200, 1203, 1207, 1210, 1214, 1217, 1221, 1224, 1227, 1231, 1234, 1238, 1241, 1245, 1248, 1251, 1255, 1258, 1262, 1265, 1269, 1272, 1276, 1279, 1282, 1286, 1289, 1293, 1296, 1300, 1303, 1306, 1310, 1313, 1317, 1320, 1324, 1327, 1331, 1334, 1337, 1341, 1344, 1348, 1351, 1355, 1358, 1361, 1365, 1368, 1372, 1375, 1379, 1382, 1386, 1389, 1392, 1396, 1399, 1403, 1406, 1410, 1413, 1416, 1420, 1423, 1427, 1430, 1434, 1437, 1440, 1444, 1447, 1451, 1454, 1458, 1461, 1465, 1468, 1471, 1475, 1478, 1482, 1485, 1489, 1492, 1495, 1499, 1502, 1506, 1509, 1513, 1516, 1520, 1523, 1526, 1530, 1533, 1537, 1540, 1544, 1547, 1550, 1554, 1557, 1561, 1564, 1568, 1571, 1575, 1578, 1581, 1585, 1588, 1592, 1595, 1599, 1602, 1605, 1609, 1612, 1616, 1619, 1623, 1626, 1630, 1633, 1636, 1640, 1643, 1647, 1650, 1654, 1657, 1660, 1664, 1667, 1671, 1674, 1678, 1681, 1684, 1688, 1691, 1695, 1698, 1702, 1705, 1709, 1712, 1715, 1719, 1722, 1726, 1729, 1733, 1736, 1739, 1743, 1746, 1750, 1753, 1757, 1760, 1764, 1767, 1770, 1774, 1777, 1781, 1784, 1788, 1791, 1794, 1798, 1801, 1805, 1808, 1812, 1815, 1819, 1822, 1825, 1829, 1832, 1836, 1839, 1843, 1846, 1849, 1853, 1856, 1860, 1863, 1867, 1870, 1873, 1877, 1880, 1884, 1887, 1891, 1894, 1898, 1901, 1904, 1908, 1911, 1915, 1918, 1922, 1925, 1928, 1932, 1935, 1939, 1942, 1946, 1949, 1953, 1956, 1959, 1963, 1966, 1970, 1973, 1977, 1980, 1983, 1987, 1990, 1994, 1997, 2001, 2004, 2008, 2011, 2014, 2018, 2021, 2025, 2028, 2032, 2035, 2038, 2042, 2045, 2049, 2052, 2056, 2059]
+if [td3[d] for d in range(151, 601)] != expected_td3: bad16 += 1
+# full table d=3..600 (X15 td_full covers 3..150)
+td_all = dict(td_full); td_all.update(td3)
+# diffs in {3,4} for all d=4..600 (Conjecture D3 evidence)
+diffs_bad16 = 0
+for d in range(4, 601):
+    if td_all[d] - td_all[d-1] not in (3, 4): diffs_bad16 += 1
+bad16 += diffs_bad16
+# Conjecture BT: exists beta with t_d(d) = ceil(alpha*d + beta) for ALL d=3..600, alpha = 2e-2
+alpha_bt = 2*_m.e - 2
+lo_b, hi_b = -1e18, 1e18
+for d in range(3, 601):
+    lo_b = max(lo_b, td_all[d] - 1 - alpha_bt*d)
+    hi_b = min(hi_b, td_all[d] - alpha_bt*d)
+beta_mid = (lo_b + hi_b) / 2
+# expected pinned interval (floating-point deterministic; tolerance 1e-9)
+if abs(lo_b - (-3.3677370361)) > 1e-9 or abs(hi_b - (-3.3656365692)) > 1e-9: bad16 += 1
+bt_mis = sum(1 for d in range(3, 601) if not (td_all[d] - 1 < alpha_bt*d + beta_mid <= td_all[d]))
+bad16 += bt_mis
+# alpha pinning: feasible alpha interval (beta free) over d=3..400, 2e-2 strictly inside
+def _feas_a(a):
+    lb, hb = -1e18, 1e18
+    for d in range(3, 401):
+        lb = max(lb, td_all[d] - 1 - a*d)
+        hb = min(hb, td_all[d] - a*d)
+        if lb > hb: return None
+    return (lb, hb)
+_l, _r = 3.0, alpha_bt
+for _ in range(50):
+    _mm = (_l + _r) / 2
+    if _feas_a(_mm) is not None: _r = _mm
+    else: _l = _mm
+alo_bt = _r
+_l, _r = alpha_bt, 4.0
+for _ in range(50):
+    _mm = (_l + _r) / 2
+    if _feas_a(_mm) is not None: _l = _mm
+    else: _r = _mm
+ahi_bt = _l
+if not (3.43654 < alo_bt < alpha_bt < ahi_bt < 3.43663): bad16 += 1
+# double-3 events: actual == expected list == Beatty-predicted positions
+ev_act16 = [d for d in range(4, 599) if td_all[d]-td_all[d-1] == 3 and td_all[d+1]-td_all[d] == 3]
+expected_ev16 = [9, 18, 25, 34, 41, 50, 57, 66, 73, 80, 89, 96, 105, 112, 121, 128, 137, 144, 151, 160, 167, 176, 183, 192, 199, 208, 215, 222, 231, 238, 247, 254, 263, 270, 277, 286, 293, 302, 309, 318, 325, 334, 341, 348, 357, 364, 373, 380, 389, 396, 405, 412, 419, 428, 435, 444, 451, 460, 467, 476, 483, 490, 499, 506, 515, 522, 531, 538, 545, 554, 561, 570, 577, 586, 593]
+if ev_act16 != expected_ev16: bad16 += 1
+rho16 = 1 - (2*alpha_bt - 6)  # 1 - frac(2*alpha) = 0.12687...
+ev_pred16 = [d for d in range(4, 599) if (alpha_bt*(d-1) + beta_mid) % 1 < rho16]
+if ev_pred16 != ev_act16: bad16 += 1
+gaps16 = [ev_act16[i+1]-ev_act16[i] for i in range(len(ev_act16)-1)]
+if set(gaps16) != {7, 9} or gaps16.count(7) != 41 or gaps16.count(9) != 33: bad16 += 1
+gate("X16_addendum3_BT", bad16 == 0, f"addendum3 ConjBT: t_d d=151..600 regression; diffs {{3,4}} d=4..600 bad={diffs_bad16}; Beatty form alpha=2e-2 feasible beta ({lo_b:.7f}, {hi_b:.7f}] midpoint 0 mismatches ({bt_mis}); alpha pinned ({alo_bt:.7f}, {ahi_bt:.7f}) contains 2e-2; double-3 events 75/75 == Beatty-predicted, gaps {{7:41, 9:33}}; bad={bad16}",
+     {"td_151_600": {str(k): v for k, v in td3.items()},
+      "beta_interval": [lo_b, hi_b], "beta_mid": beta_mid, "alpha_interval": [alo_bt, ahi_bt],
+      "double3_events": ev_act16, "gaps_counter": {"7": gaps16.count(7), "9": gaps16.count(9)}})
+
 # ---------- summary ----------
 n_gates = len(R["gates"])
 print(json.dumps({"all_pass": R["all_pass"], "gates": n_gates}, indent=0))
