@@ -187,6 +187,15 @@ pp3-pp4; third pair 5,509,028/3,073,645 clean) and 492493 (gate
 witnesses hold in this battery. 0 WIN rows, STOP_AT_WIN not
 triggered. Runner r3 alive (pid 866); 489707 + 485680 in
 flight; 42 keys remaining.
+## Checkpoint 7 (2002z, 1842z long-term lane)
+
+23/63 done, all LOSS(2), fixed audit 23/23 PASS 0 FAIL. New:
+489707 (gate 4/4 node-exact 7,426,001; third pair
+8,637,890/4,468,182 clean) and 485680 (gate 4/4 node-exact
+4,559,610; third pair 5,343,756/2,953,520 clean), both @15M
+standard clean. 0 WIN rows, STOP_AT_WIN not triggered. Runner
+r3 alive (pid 866); 389198 + 479231 in flight; 40 keys
+remaining.
 
 14672 measurement ownership: 1842z lane; a foreign publish on
 this battery triggers yield; RELEASED-on-death if no next
