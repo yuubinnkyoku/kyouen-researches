@@ -1,0 +1,101 @@
+{
+ "experiment": "caps-tmono-20261229",
+ "claim": "K8098 theorem RM: Phi_d(t+1,w)*B1(0)(t,w) > Phi_d(t,w)*B1(0)(t+1,w) for all t>=3, w>=3 (u=w-1>=2), 2<=d<=w; corollary T resolves K8093 conjecture T",
+ "all_pass": true,
+ "total_points": 96107,
+ "total_bad": 0,
+ "gates": {
+  "T1_lemmaA_identity": {
+   "points": 1430,
+   "bad": 0,
+   "sec": 0.01,
+   "pass": true,
+   "extra": {}
+  },
+  "T2_D_identity": {
+   "points": 664,
+   "bad": 0,
+   "sec": 0.01,
+   "pass": true,
+   "extra": {}
+  },
+  "T3_lemmaB_R_monotone": {
+   "points": 10940,
+   "bad": 0,
+   "sec": 0.06,
+   "pass": true,
+   "extra": {}
+  },
+  "T4_lemmaC_dkappa": {
+   "points": 16456,
+   "bad": 0,
+   "sec": 0.05,
+   "pass": true,
+   "extra": {}
+  },
+  "T5_lemmaG_lambda0": {
+   "points": 1232,
+   "bad": 0,
+   "sec": 0.01,
+   "pass": true,
+   "extra": {}
+  },
+  "T6_lemmaD_E_positive": {
+   "points": 30785,
+   "bad": 0,
+   "sec": 0.13,
+   "pass": true,
+   "extra": {}
+  },
+  "T7_lemmaF_u2": {
+   "points": 508,
+   "bad": 0,
+   "sec": 0.0,
+   "pass": true,
+   "extra": {}
+  },
+  "T8_lemmaF_t3": {
+   "points": 69,
+   "bad": 0,
+   "sec": 0.0,
+   "pass": true,
+   "extra": {}
+  },
+  "T9_lemmaF_t4": {
+   "points": 125,
+   "bad": 0,
+   "sec": 0.0,
+   "pass": true,
+   "extra": {}
+  },
+  "T10_lemmaF_t5plus": {
+   "points": 5694,
+   "bad": 0,
+   "sec": 0.07,
+   "pass": true,
+   "extra": {}
+  },
+  "T11_theoremRM_direct": {
+   "points": 5832,
+   "bad": 0,
+   "sec": 0.01,
+   "pass": true,
+   "extra": {}
+  },
+  "T12_corollaryT": {
+   "points": 14398,
+   "bad": 0,
+   "sec": 0.05,
+   "pass": true,
+   "extra": {}
+  },
+  "T13_k8092_regression": {
+   "points": 7974,
+   "bad": 0,
+   "sec": 0.01,
+   "pass": true,
+   "extra": {}
+  }
+ },
+ "elapsed_sec": 0.41
+}
