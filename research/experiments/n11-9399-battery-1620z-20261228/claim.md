@@ -948,3 +948,29 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## 48th-wave recovery evidence (0716z lane, 12:19Z)
+
+- Re-bridge 138/138 git-blob-SHA-1-exact at fetch time (root
+  docs 6 + input 3 + scripts 11 + per-key raws 118 = done 29 +
+  gate 29 + third 29 + legal 29 + raw-k18cal pair 2); history
+  logs not re-fetched (takeover2-15 precedent, disclosed); the
+  two raw-k18cal files then gained the bracket rows locally
+  (merge-append, published in this commit).
+- Engine pins sha256-verified before any compute: jsreplay
+  845856175d / third_impl 08ea958ff59c / keys-9399 5800cd56.
+- k18cal RECOVERY48-1206Z bracket PASS (end 12:17:40Z): gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes (walls
+  14/14s); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean (k18cal-recovery48-1206z.log).
+- Fixed audit 29/29 PASS 0 FAIL (audit-recovery48-1206z.log);
+  REMAINING 34 keys, head 323325 323366.
+- Runner r20 launched 12:17:51Z (323325 + 323366 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; /proc single-instance
+  verified: 1 slice + 2 measure_one).
+- 9399 measurement ownership stays 0716z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
