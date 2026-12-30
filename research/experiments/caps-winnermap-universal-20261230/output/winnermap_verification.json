@@ -14,8 +14,8 @@
  },
  "theorem": {
   "winner_map": "block j = [q*_{j-1}, q*_j): below-Phi(3) winner B(2,2) on [q*_{j-1}, cross(j+2)), B(j+2,1) on [cross(j+2), q*_j); ALL j >= 2, ALL q",
-  "qstar": "q*_j = 2^j(2j+3) + floor(j(j-1)/4), all j >= 1 (K8160)",
-  "cross": "cross(j+2) = 2^j(2j+1) + floor(j(j-1)/4), all j >= 2 (K8160)",
+  "qstar": "q*_j = 2^j(2j+3) + floor(j(j-1)/4), all j >= 1 (K8163)",
+  "cross": "cross(j+2) = 2^j(2j+1) + floor(j(j-1)/4), all j >= 2 (K8163)",
   "membership": "cross(j+2) - q*_{j-1} = 2^(j-1)(2j+1) + D_j, D_j >= floor((j-1)/2) (floor subadditivity), hence >= 10 for j >= 2"
  },
  "wm2_rows": 430,

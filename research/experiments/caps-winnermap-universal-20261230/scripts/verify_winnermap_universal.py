@@ -8,7 +8,7 @@ HEADLINE THEOREM (all w=3, ALL q, engine level):
   the below-Phi(3) winner is
       B(2,2)      on [q*_{j-1}, cross(j+2))
       B(j+2,1)    on [cross(j+2), q*_j)
-  with the explicit closed forms (K8160 Theorem 1)
+  with the explicit closed forms (K8163 Theorem 1)
       q*_j     = 2^j (2j+3)   + floor(j(j-1)/4)          (all j >= 1)
       cross(j+2) = 2^j (2j+1) + floor(j(j-1)/4)         (all j >= 2)
   and rung (j+2,1) = profile (t-j-2, t-1, t) exceeding Phi(3) iff q >= q*_j.
@@ -18,10 +18,10 @@ HEADLINE THEOREM (all w=3, ALL q, engine level):
     (i)  engine value identity num_jk = A P/Q - (jk+3),
          Delta_jk = A P/Q - (jk-3) for ALL (t, jk)  [G1b all-jk symbolic
          identity theorem, K8145; re-verified self-contained here, WM1];
-    (ii) universal dichotomy (K8160 Theorem 4): num <= -1 on [jk, t*),
+    (ii) universal dichotomy (K8163 Theorem 4): num <= -1 on [jk, t*),
          num >= 2 on [t*, inf); Delta <= -2 on [jk, tc), Delta >= 2 on
          [tc, inf); decisive integers t* = q*_{jk-2} - 1, tc = cross(jk) - 1
-         by the closed form (K8160 Theorem 1);
+         by the closed form (K8163 Theorem 1);
     (iii) engine convention (K8062): rung (jk,1) exceeds Phi(3) iff
          num >= 2 (definition level);
     (iv) K8069 BT assembly (universal): below-Phi(3) tier =
@@ -54,10 +54,10 @@ GATES (fail-closed; stdlib + sympy for the symbolic tie):
        (t = jk+1 .. jk+8, both families, exact Fractions): engine value
        == algebra value. Extends the engine tie beyond the published
        band jk <= 70 (K8151/K8155/K8159 tied jk <= 70 per row; CF7/CF9
-       of K8160 tied jk = 4..10 at the decisive integers).
+       of K8163 tied jk = 4..10 at the decisive integers).
   WM3  decisive-integer sign checks jk = 71..500 (both families,
        product form, exact bigint): P(t*-1) <= 0 < P(t*), P(jk) < 0,
-       t* / tc equal to the closed forms (K8160 CF2 re-run on the new
+       t* / tc equal to the closed forms (K8163 CF2 re-run on the new
        band, self-contained).
   WM4  block structure j = 2..1000 (O(1) each): cross identity
        cross(j+2) = q*_j - 2^{j+1}, membership q*_{j-1} <= cross < q*_j,
@@ -73,7 +73,7 @@ GATES (fail-closed; stdlib + sympy for the symbolic tie):
        cross, q*_j - 1}).
   WM6  engine dichotomy at the decisive integers jk = 4..14 (direct
        engine values): num(t*-1) <= -1, num(t*) >= 2, Delta(tc-1) <= -2,
-       Delta(tc) >= 2. Extends K8160 CF7/CF9 (jk = 4..10) to jk = 14.
+       Delta(tc) >= 2. Extends K8163 CF7/CF9 (jk = 4..10) to jk = 14.
   WM7  published regression: q*_j j = 1..68 (engine band), cross jk =
        4..70, K8089 root rows jk = 23..60 vs the closed forms.
   WM8  offset identity by closed form, jk = 4..502:
@@ -120,7 +120,7 @@ def time_left():
     return time.time() - t_start < MAX_SECONDS
 
 
-# ---------------- engine (as in K8062/K8145/K8159/K8160 kits) ----------------
+# ---------------- engine (as in K8062/K8145/K8159/K8163 kits) ----------------
 def raw_S(p, q):
     tv = q - 1
     k = sum(p)
@@ -139,7 +139,7 @@ def defic_profile(x, y, q, w=3):
     return tuple(sorted([tv - x, tv - y] + [tv] * (w - 2)))
 
 
-# ---------------- closed forms (K8160 Theorem 1) ----------------
+# ---------------- closed forms (K8163 Theorem 1) ----------------
 def qstar_cf(j):
     return 2 ** j * (2 * j + 3) + (j * (j - 1)) // 4
 
@@ -183,7 +183,7 @@ def Q_eval(jk, t):
     return Qv
 
 
-# ---------------- published tables (verbatim from K8160 kit) ----------------
+# ---------------- published tables (verbatim from K8163 kit) ----------------
 QSTAR_PUB = {1: 10, 2: 28, 3: 73, 4: 179, 5: 421, 6: 967, 7: 2186, 8: 4878,
              9: 10770, 10: 23574, 11: 51227, 12: 110625, 13: 237607,
              14: 507949, 15: 1081396, 16: 2293820,
@@ -627,8 +627,8 @@ def main_run():
             "winner_map": ("block j = [q*_{j-1}, q*_j): below-Phi(3) winner "
                            "B(2,2) on [q*_{j-1}, cross(j+2)), B(j+2,1) on "
                            "[cross(j+2), q*_j); ALL j >= 2, ALL q"),
-            "qstar": "q*_j = 2^j(2j+3) + floor(j(j-1)/4), all j >= 1 (K8160)",
-            "cross": "cross(j+2) = 2^j(2j+1) + floor(j(j-1)/4), all j >= 2 (K8160)",
+            "qstar": "q*_j = 2^j(2j+3) + floor(j(j-1)/4), all j >= 1 (K8163)",
+            "cross": "cross(j+2) = 2^j(2j+1) + floor(j(j-1)/4), all j >= 2 (K8163)",
             "membership": ("cross(j+2) - q*_{j-1} = 2^(j-1)(2j+1) + D_j, "
                            "D_j >= floor((j-1)/2) (floor subadditivity), "
                            "hence >= 10 for j >= 2"),
