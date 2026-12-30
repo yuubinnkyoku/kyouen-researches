@@ -653,3 +653,13 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   r12 relaunch 10:41:35Z on 412014 (30M battery cold) + 392232
   (cold). 47/63 = 47 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch.
+
+## 2026-12-30 1030z ck30 (+392232 +380313 +364845)
+- All LOSS(2) @15M standard clean: 392232 gate 3,081,008
+  node-exact 4/4, third pair-identical 3,519,648, legal 111
+  (cold re-measure of the 0612z wave-lost key); 380313 gate
+  2,853,998 4/4, third 3,258,762, legal 114; 364845 gate
+  3,193,223 4/4, third 3,672,911, legal 107. Audit 50/50
+  PASS. -> 50/63 = 50 LOSS(2), WIN 0. 412014 30M battery +
+  343199 third phase in flight. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch.
