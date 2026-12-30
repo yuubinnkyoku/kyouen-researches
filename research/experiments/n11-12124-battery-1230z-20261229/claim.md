@@ -508,3 +508,9 @@ battery).
   413408 + 413387. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+- 41st-wave recovery (2245z lane, 00:19Z): re-bridge 194/194
+  git-blob-sha1-exact from main 9108b542; k18cal RECOVERY41-2245Z
+  PASS; fixed audit 29/29 PASS 0 FAIL; runner r8 relaunched
+  00:19:29Z (413408 + 413387 cold). 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
