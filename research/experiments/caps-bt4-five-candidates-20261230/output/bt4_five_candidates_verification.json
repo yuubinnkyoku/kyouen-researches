@@ -1,0 +1,79 @@
+{
+ "corollaries": [
+  "B(2,5) < Phi(4) always (t>=5) [new, via J-C + K8169 I-D]",
+  "B(2,5) <= B(2,4) (t>=5) [via J-A]",
+  "spine (d>=5 side, value Phi(5)) <= B(1,1,3) - 6 [K8169 GSL(4) + J-B]"
+ ],
+ "elapsed_seconds": 2.5,
+ "gates": [
+  {
+   "detail": "90 champion enums + ladder grid",
+   "gate": "G1 engine regression (champion=Phi(d), S(1^d)=d*Phi(d), ladder closed form)",
+   "pass": true
+  },
+  {
+   "detail": "792 pts",
+   "gate": "G2 J-A identity + B(2,5) <= B(2,4) (t=5..40, w=4..25)",
+   "pass": true
+  },
+  {
+   "detail": "836 pts, min diff=46 at (3, 4), monotone in t,w at boundary",
+   "gate": "G3 J-B identity + B(1,1,1,2) <= B(1,1,3) (t=3..40, w=4..25)",
+   "pass": true
+  },
+  {
+   "detail": "792 pts, min diff=31371 at (5, 4)",
+   "gate": "G4 J-C identity + B(2,5) <= B(1,1,3) + crude bound chain (t=5..40, w=4..25)",
+   "pass": true
+  },
+  {
+   "detail": "836 pts",
+   "gate": "G5 K8169 regressions I-D / I-B / CAP4 (t=3..40, w=4..25)",
+   "pass": true
+  },
+  {
+   "detail": "1242 pts",
+   "gate": "G6 corollary B(2,5) < Phi(4) (t=5..50, w=4..30)",
+   "pass": true
+  },
+  {
+   "detail": "35 races",
+   "gate": "G7a Theorem R5 full enumeration == 5-candidate max (t=3..9, w=4..8)",
+   "pass": true
+  },
+  {
+   "detail": "1075 pts",
+   "gate": "G7b BT4 7-candidate max == 5-candidate max (t=3..45, w=4..28)",
+   "pass": true
+  },
+  {
+   "detail": "histogram={\"(1,1,3)\": 55, \"(2,3)\": 26, \"(2,4)\": 80, \"(3,3)\": 1, \"L4\": 462} j4dist={\"4\": 91, \"5\": 406, \"6\": 75, \"7\": 18, \"8\": 12, \"9\": 9}",
+   "gate": "G8 winner map: all 5 candidates win somewhere (t=3..50, w=4..16)",
+   "pass": true
+  }
+ ],
+ "identities": {
+  "J-A": "S(2,4)-S(2,5) = 2C(N-5,t-1)+(t-2)C(N-5,t-2)+C(N-2,t-1)+1 > 0  => B(2,5) <= B(2,4)",
+  "J-B": "4S(1,1,3)-3S(1,1,1,2) = 5C(N-4,t-1)+5(t-2)C(N-4,t-2)+4(t-3)C(N-4,t-3)-29 >= 46  => B(1,1,1,2) <= B(1,1,3)",
+  "J-C": "5S(1,1,3)-3S(2,5) = 18C(N-5,t)+(9t+28)C(N-5,t-1)+(16t+2)C(N-5,t-2)+(6t+4)C(N-5,t-3)+2tC(N-5,t-4)-18w+9t+62 > 0  => B(2,5) <= B(1,1,3)"
+ },
+ "item": "K8171",
+ "kit": "caps-bt4-five-candidates-20261230",
+ "landing_rung_distribution": {
+  "4": 91,
+  "5": 406,
+  "6": 75,
+  "7": 18,
+  "8": 12,
+  "9": 9
+ },
+ "status": "ALL GATES PASS",
+ "theorem": "R5: tier max (d>=2, below Phi(4)) = max{L4, B(2,3), B(2,4), B(3,3), B(1,1,3)} (below terms)",
+ "winner_histogram": {
+  "(1,1,3)": 55,
+  "(2,3)": 26,
+  "(2,4)": 80,
+  "(3,3)": 1,
+  "L4": 462
+ }
+}
