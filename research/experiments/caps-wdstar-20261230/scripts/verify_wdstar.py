@@ -460,6 +460,77 @@ for d in range(4, 25):
         if t - 2*d + 1 <= 2.72*(d-1) + 1: bad += 1
 gate("X13_LIM", bad == 0, f"LIM: I_d(t,d)<0 for t>=10d-7 (d=4..19) and t>=7 (d=3, K8091); links v<=1/(d-2), sum bound, eps, kappa; {pts} pts, bad={bad}")
 
+# X14: addendum extensions (fast form + wider ranges)
+def I_fast(d, t, w):
+    # G closed form via Pascal vertical sum: C(N,t)-C(n,t) = sum_{k=1}^{d-1} C(N-k,t-1)
+    N = t*(w-1); n = N - d + 1
+    return 2*(C(N, t) - C(n, t)) - (t-1)*C(n, t-1) - 2*d - t + 3
+bad = 0
+# (a) fast-form identity vs Vandermonde form on grid
+pts = 0
+for t in range(3, 16):
+    for w in range(3, 12):
+        for d in range(1, w+1):
+            pts += 1
+            if I_fast(d, t, w) != I_v(d, t, w): bad += 1
+# (b) SL extension d=101..600 via proven bracket [floor L, d^2-3d+6]
+sl_ok = 0; sl_n = 0; eta_list = []
+Wd_ext = {}
+for d in range(101, 601):
+    lo = max(d, L_of_d(d).__floor__()); hi = wstar(d)
+    if I_fast(d, 2*d, hi) >= 0: bad += 1  # SB-U bracket must hold (evidence)
+    # exact binary search with fast form
+    lo2, hi2 = lo, hi
+    while lo2 < hi2:
+        mid = (lo2 + hi2) // 2
+        if I_fast(d, 2*d, mid) < 0: hi2 = mid
+        else: lo2 = mid + 1
+    Wd_ext[d] = lo2
+    w0 = -((-(6*d*d - 19*d + 27)) // 6)
+    eta = 1 if (d % 6 == 3 and d >= 15) else 0
+    if eta == 1: eta_list.append(d)
+    sl_n += 1
+    if lo2 == w0 + eta: sl_ok += 1
+    else: bad += 1
+if sl_ok != 500: bad += 1
+if eta_list != [d for d in range(101, 601) if d % 6 == 3]: bad += 1
+# (c) t_d(d) d=15..24 (min t with I_d(t,d) < 0; LIM guarantees t <= 10d-7)
+td_ext = {}
+for d in range(15, 25):
+    for t in range(2*d, 10*d-6):
+        if I_fast(d, t, d) < 0:
+            td_ext[d] = t
+            break
+if len(td_ext) != 10: bad += 1
+expected_td = {15:49,16:52,17:56,18:59,19:62,20:66,21:69,22:73,23:76,24:80}
+if td_ext != expected_td: bad += 1
+# (d) rows t=13..16: brute d* == W-form on w=3..40
+rows_bad2 = 0
+Wrows = {}
+for t in range(13, 17):
+    for d in range(3, t//2 + 1):
+        lo2, hi2 = d, wstar(d)
+        assert I_fast(d, t, hi2) < 0
+        while lo2 < hi2:
+            mid = (lo2 + hi2) // 2
+            if I_fast(d, t, mid) < 0: hi2 = mid
+            else: lo2 = mid + 1
+        Wrows[f"{t},{d}"] = lo2
+for t in range(13, 17):
+    for w in range(3, 41):
+        best = 2
+        for d in range(3, min(w, t//2) + 1):
+            Wv = Wrows.get(f"{t},{d}")
+            if Wv is not None and Wv <= w: best = d
+        if dstar(t, w) != best: rows_bad2 += 1
+bad += rows_bad2
+# (e) huge-d SB bracket spot checks (chain evidence far beyond d=12)
+for d in [1000, 10000]:
+    if I_fast(d, 2*d, wstar(d)) >= 0: bad += 1
+    if I_fast(d, 2*d, L_of_d(d).__floor__()) <= 0: bad += 1
+gate("X14_addendum", bad == 0, f"addendum: fast-form identity {pts} pts; SL d=101..600 {sl_ok}/500 0 viol (eta=1 exactly d==3 mod 6); t_d d=15..24; rows t=13..16 brute==W-form bad={rows_bad2}; SB bracket spot d=1000,10000; bad={bad}",
+     {"Wd_ext": Wd_ext, "eta_101_600": eta_list, "td_ext": td_ext, "Wrows_13_16": Wrows})
+
 # ---------- summary ----------
 n_gates = len(R["gates"])
 print(json.dumps({"all_pass": R["all_pass"], "gates": n_gates}, indent=0))
