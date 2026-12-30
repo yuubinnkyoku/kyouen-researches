@@ -738,3 +738,23 @@ owner's exclusive right.
   no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 46th-wave recovery (0716z lane, 08:19Z)
+
+- Env reset ~08:15Z killed runner r17 + the local kit; 22/63
+  stands (ck18 9b5c9a10 08:06Z).
+- Lost unpublished, resume-safe cold: 86339 FULLY measured
+  (KEY_DONE 08:07:12Z, LOSS(2) @15M standard clean: gate
+  pp1-pp4 node-exact 7,706,230 4/4 result=2, third A/B
+  pair-identical result=2 nodes 9,149,178, legal 108) - raws
+  lost pre-publish, values disclosed here for the record; the
+  cold re-measure is a cross-wave determinism witness candidate
+  (751879bb c2 precedent). 255361 (gate partials through pp3
+  08:11:41Z) and 259487 (gate partials through pp2 08:12:44Z)
+  partial, raws lost.
+- Re-bridge + k18cal RECOVERY46 bracket + fixed audit + r18
+  relaunch (86339 + 255361 cold) to follow.
+- 9399 measurement ownership stays 0716z lane. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
