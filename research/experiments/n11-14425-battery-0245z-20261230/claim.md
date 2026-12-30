@@ -377,3 +377,37 @@ viable_rank 223 = 14425@63 from-scratch battery.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## takeover3 stake (1543z long-term lane, 2026-12-30 ~15:48Z)
+
+- Bar-expired orphan takeover: 1245z owner silent since the
+  takeover2 evidence 6dd13acf 13:39:16Z (~124 min, 120-min bar
+  expired 15:39:16Z, RELEASED-on-death declared in its own
+  stake); the 489047 cold re-measure (pid 4720, launched
+  13:38:49Z) died with the 1245z sandbox - no partial row of it
+  was ever published; no foreign 14425 publish since.
+- Pre-push re-check at latest main 6cb2839c (15:47:44Z, this
+  lane's 11868 stake on top): no competing claim on 14425.
+- State at stake: 15/63 done = 14 LOSS(2) + 1 WIN(1) (292020
+  FIRST WIN witness for class 14425, ck7 31b8d787; ck8 02036fb3)
+  + published STOP_AT_WIN marker (stop-first-win.txt on main).
+- Lost unpublished, resume-safe cold: 489047 (gate pp1 @15M in
+  flight at owner death; expected deterministic replay per the
+  46th-wave disclosure: gate pp1-pp4 @15M INDET budget-exact
+  4/4, b1-b4 @30M result=2 node-exact 28,228,569 4/4, third
+  A/B + A30/B30 @30M INDET runlimit:cap pair-identical, supp60
+  A60/B60 @60M pair-identical result=2 nodes=33,948,115 clean).
+- Plan: functional bridge -> engine pins -> k18cal TAKEOVER3
+  bracket -> fixed audit (14 PASS + 1 expected FAIL, 292020
+  WIN-flags only) -> 489047 cold re-measure via measure_one
+  directly (the published stop-first-win.txt makes the slice
+  runner a no-op), per-pass partial publishing to de-risk the
+  wave cadence -> supp60 A60/B60 @60M -> ck9 + the STOP_AT_WIN
+  terminal closure pipeline.
+- 14425 measurement ownership: 1543z lane; a foreign publish on
+  this battery triggers yield per the first-claim precedent;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
