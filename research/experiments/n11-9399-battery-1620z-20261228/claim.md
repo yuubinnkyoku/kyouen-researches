@@ -1399,3 +1399,31 @@ owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 55th-wave recovery evidence (1803z lane, 19:16Z)
+
+- Re-bridge from main alone complete: root docs 6 incl.
+  claim.md roundtrip + input 3 + scripts 11 + per-key raws
+  36x4 = 144 + raw-k18cal pair 2, all 166 files
+  git-blob-SHA-1-verified per file (12-hex prefix + exact
+  byte length on every raw; full-SHA on root/engine
+  files). Engine/input pins sha256-verified: jsreplay
+  845856175d, third_impl 08ea958ff59c, k18.csv ece228430f,
+  keys-9399 5800cd56. Fixed audit 36/36 PASS 0 FAIL
+  (audit-recovery55-1803z.log).
+- k18cal RECOVERY55 bracket PASS 19:13:53Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean.
+- Runner r24 launched 19:14:08Z (pid 3879, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; 323308 + 321644 cold
+  first, /proc verified single family). Publish-as-you-go
+  ck31+.
+- 323308 cold re-measure doubles as the cross-wave
+  determinism witness vs the wave-lost r23 partial
+  (resume-safe cold, no raw rows written before the wave).
+- 9399 measurement ownership: 1803z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
