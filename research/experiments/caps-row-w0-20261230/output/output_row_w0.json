@@ -1,0 +1,39 @@
+{
+ "all_pass": true,
+ "counting_note": "n_checks counts check() calls (fail-closed assertions)",
+ "elapsed_seconds": 0.19,
+ "experiment": "caps-row-w0-20261230",
+ "failures": [],
+ "gates": {
+  "G1_nalt_closed_form_exact": {
+   "n_checks": 2445,
+   "note": "N_alt (max over adjacent nonzero pairs) == k + (k-2)Num6/(6 kappa) exactly, j=6..20, t=j..j+8 and t in {50,100}, k=3..min(t,20)"
+  },
+  "G2_proof_ingredients": {
+   "n_checks": 12619,
+   "note": "mu identities (mu-3j/10=(j^2-5j+20)/(5(j-5)), mu-(j-2)/2=(j-1)/(j-5), three positive quadratics) for j=6..200; Num6/(6kappa) decreasing in t and >= mu(j) (j=6..39, t window 30); rho_r < 3rj/10 (interior pairs, grid); rho_(k-3) <= (k-3)(j-2)/2 (grid); Num6/(6kappa) <= nu0(j)"
+  },
+  "G3_row_wide_exact": {
+   "n_checks": 924,
+   "note": "at w0_row and w0_row+1 ALL columns 2..t have g < 11-3j (j=6..12, t=j..j+5); observed row threshold <= w0_row (gated); tightness stats reported only",
+   "tightness": {
+    "exact": 0,
+    "max": 4,
+    "median": 2,
+    "min": 1,
+    "n": 42
+   }
+  },
+  "G4_t_independent_bound": {
+   "n_checks": 622,
+   "note": "w >= 3+floor(nu0(j)) suffices for all t=j..j+5, all columns (j=6..14); j=6,7 give w>=13 (K8192 H4 consistency)"
+  },
+  "G5_monotonicity_edges": {
+   "n_checks": 1285,
+   "note": "N_alt closed form strictly increasing in k (j=6..20); k=3 single-pair consistency; k=2 unconditionally below (w=4,7,15)"
+  }
+ },
+ "item": "K8196",
+ "n_checks": 17895,
+ "n_failures": 0
+}
