@@ -839,3 +839,22 @@ triggers yield; RELEASED-on-death if no next publish. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+takeover20 stake (1245z long-term lane, 2026-12-30, ~12:48Z):
+bar-expired orphan takeover - 0923z owner silent since the
+47th-wave recovery stake 182cd384 10:21:50Z (~2.4h, bar
+12:21:50Z expired, RELEASED-on-death; no re-bridge, no
+RECOVERY47 evidence, no runner relaunch published since). State
+54/63 = 54 LOSS(2), WIN 0 (ck35 a44ecbc5 10:16:03Z, +148685
++148996 published); REMAINING 9: 119931 153239 125597 157479
+131271 161742 136686 165821 141884 (r18 in-flight 119931/153239
+wave-lost, gate partials only, resume-safe cold). Plan:
+functional bridge -> pins -> k18cal TAKEOVER20 bracket -> fixed
+audit 54/54 -> runner r19 (119931 + 153239 cold, then 125597
+157479 131271 161742 136686 165821 141884 in published priority
+order, maxpar 2, STOP_AT_WIN, budget 100000s). 6526 measurement
+ownership: 1245z lane; a foreign publish on this battery
+triggers yield; RELEASED-on-death if no next publish. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
