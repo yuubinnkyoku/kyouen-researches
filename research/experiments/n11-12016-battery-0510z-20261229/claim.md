@@ -970,3 +970,39 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover10 evidence (1803z long-term lane, 2026-12-30, 18:39Z)
+
+- Bridge functional 228/228 git-blob-SHA-1-exact against
+  current main (scripts 8 + input 2 + root docs 4 +
+  raw-k18cal pair 2 + done/gate/third/legal 53x4; history
+  audit/k18cal/runner/slice logs not re-fetched,
+  partial-bridge per the takeover2-10 precedent).
+  Engine/input pins sha256-verified on the bridged files:
+  jsreplay 845856175d, third_impl 08ea958ff59c, k18.csv
+  ece228430f, keys-12016 0417ff4f.
+- k18cal TAKEOVER10 bracket PASS 18:39:49Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 14/15s
+  solo); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (k18cal-takeover10-1803z.log;
+  rows appended to the raw-k18cal pair, both files
+  republished with this commit) - identical to the START
+  and every prior bracket value.
+- Fixed audit 53/53 PASS 0 FAIL (audit-takeover10-1803z.log);
+  REMAINING 10 keys: 412014 412052 408915 205413 402458
+  394265 382913 368312 347542 54905.
+- Runner r15 launched 18:39:59Z (pid 47357, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc scan
+  verified both workers live: 412014 + 412052 cold first,
+  then the remaining 8 in published priority order).
+  Publish-as-you-go ck34+ on KEY_DONE.
+- Stake timestamp correction: the stake section above says
+  "~19:02Z" - the actual stake commit time is 18:27:54Z
+  (148256a4, authoritative); the stake text was drafted
+  against a mis-read clock. Silence window and bar math in
+  the stake are unaffected (bar expiry 18:05:10Z).
+- 12016 measurement ownership: 1803z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
