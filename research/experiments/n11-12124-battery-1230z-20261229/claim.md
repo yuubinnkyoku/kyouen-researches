@@ -1155,3 +1155,44 @@ battery).
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## 53rd-wave recovery note (1520z long-term lane, 2026-12-30 ~16:20Z)
+
+- Env-reset wave at ~16:17Z wiped the local kit mid-flight and
+  killed runner r13 (pid 14392, launched 15:35:32Z). The wave
+  struck between the 16:17:15Z monitor read (kit intact, both
+  KEY_DONEs observed) and the 16:17:30Z verification attempt
+  (kit gone).
+- Published state at wave: 46/63 done keys, ALL published
+  through ck30+ck31 933f02a8 (ck25 c0be9edc +413439, ck26
+  98074cfb +413423, ck27 8fc09134 +411468, ck28+ck29 9caaec1f
+  +407978 +295829, ck30+ck31 933f02a8 +410917 heavy @30M
+  battery + 400892; each with gate 4/4 node-exact, third
+  pair-identical clean, legal PASS, fixed audit re-run PASS).
+  No completed-unpublished key was lost (publish-as-you-go
+  held through ck31; the 0716z 7-minute-gap lesson applied).
+- Lost unpublished, both re-measurable from scratch: 392088
+  (KEY_DONE 16:12:46Z capres=15M res15=2 observed in the slice
+  log before the wave; raw rows never published) + 380176
+  (KEY_DONE 16:13:06Z capres=15M res15=2, same). Both will be
+  re-measured cold; the re-measures double as protocol-path
+  witnesses for the wave-lost local KEY_DONEs (full-row
+  equality unverifiable, never published - the 41st-wave
+  ck14 precedent). 364711 + 343048 were launched by r13 after
+  the two completions and are lost in-flight early (gate
+  phase, no raw rows).
+- REMAINING 17 keys: 392088 380176 364711 343048 413484
+  413470 413455 411983 408853 192125 402318 394133 382780
+  368205 347433 65987 54819.
+- Plan: recovery bridge from main (root docs + input + scripts
+  + per-key raws done/gate/third/legal 46x4 + raw-k18cal
+  pair) -> engine pins sha256 -> k18cal RECOVERY53 bracket ->
+  fixed audit 46/46 -> runner r14 relaunch (392088 + 380176
+  cold re-measure first, maxpar 2, STOP_AT_WIN, budget
+  100000s, setsid) -> publish-as-you-go ck32+.
+- 12124 measurement ownership: 1520z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
