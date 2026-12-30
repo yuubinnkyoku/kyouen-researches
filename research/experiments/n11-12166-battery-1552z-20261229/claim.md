@@ -386,3 +386,12 @@ result=2; third A/B pair-identical result=2 nodes 11,167,555 ttHits
 (audit-ck13-1153z.log). In flight: 397185 + 398762 (r5, cold).
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck14 (1153z long-term lane, r5, 2026-12-30, 12:45Z): +397185 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,219,135
+result=2; third A/B pair-identical result=2 nodes 8,602,645 ttHits
+4,337,384 ttOverwrites 4,408,384 clean; legal 114=114 PASS) ->
+14/63, 14 LOSS(2), WIN 0. Fixed audit 14/14 PASS 0 FAIL
+(audit-ck14-1153z.log). In flight: 398762 + 400352 (r5, cold).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
