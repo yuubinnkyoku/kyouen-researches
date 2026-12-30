@@ -519,3 +519,24 @@ battery).
   413408 + 413124. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Takeover5 STAKE (0612z long-term lane, 2026-12-30 ~06:26Z)
+
+- Orphan takeover: 2245z owner silent since ck14 (00:35Z), bar
+  02:35Z expired 3.5h+; RELEASED-on-death applies. Pre-push
+  re-check on latest main (head 71b74803 06:24Z, this lane's
+  12016 evidence): no foreign 12124 claim or publish since ck14.
+- State: 30/63 = 30 LOSS(2), WIN 0. Lost unpublished
+  (resume-safe cold): 413408 + 413124 (r8 in-flight at owner
+  death). 33 keys remain.
+- Plan: functional bridge (root docs 3 + input 2 + scripts 8 +
+  done markers 30 + per-key raws 30x4 + raw-k18cal pair 2) ->
+  engine pin verification -> k18cal TAKEOVER5 bracket -> fixed
+  audit 30/30 -> runner r9 launch (413408 + 413124 cold first;
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  publish-as-you-go ck15+.
+- 12124 measurement ownership moves to the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
