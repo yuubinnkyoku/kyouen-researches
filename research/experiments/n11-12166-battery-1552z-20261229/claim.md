@@ -279,3 +279,12 @@ result=2, walls 94-97s; third A/B pair-identical result=2 nodes
 (audit-ck7-0030z.log). In flight: 332935 (r4 maxpar 1). 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck8 (0030z long-term lane, r4, 2026-12-30, 02:19Z): +332935 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 8,305,182
+result=2, walls 105-106s; third A/B pair-identical result=2 nodes
+10,237,517 ttHits 4,917,633 ttOverwrites 6,043,213 clean; legal
+106=106 PASS) -> 9/63, 9 LOSS(2), WIN 0. Fixed audit 9/9 PASS 0 FAIL
+(audit-ck8-0030z.log). In flight: 337910 (r4 maxpar 1). 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
