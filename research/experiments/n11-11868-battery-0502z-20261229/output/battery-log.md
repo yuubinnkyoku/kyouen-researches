@@ -339,3 +339,14 @@
   STOP_AT_WIN, budget 100000s, setsid, single-tree /proc
   verified): 409639 + 409422 cold re-measure. 11x11 UNKNOWN;
   verdicts NOT consumed.
+- 13:42:00Z TAKEOVER10 (1330z long-term lane): bar-expired
+  orphan takeover live. Bridge 130/130 blob-exact, engine pins
+  4/4, k18cal TAKEOVER10 bracket PASS 13:41:53Z (gate 2,794,769
+  node-exact x2 walls 14/14s, third 3,206,199/1,825,665/66,792
+  clean), fixed audit 21/21 PASS 0 FAIL, merge_raw +
+  build_verdict re-verified (21 verdict rows, 0 mismatch, CSV
+  byte-exact vs published blob). Runner r13 (pid 11153, maxpar
+  2, STOP_AT_WIN, budget 100000s) on 409639 + 409422 cold, then
+  the remaining 40 keys in priority order. 21/63 = 21 LOSS(2),
+  0 INDET, WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

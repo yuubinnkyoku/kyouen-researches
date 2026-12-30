@@ -710,3 +710,39 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 1330z lane - 11868 takeover10 EVIDENCE (RESULTS)
+
+- Bridge functional 130/130 git-blob-SHA-1-exact (scripts 8 +
+  root docs 5 + input 2 + battery log + verdict CSV + per-key
+  done/gate/third/legal/slice 21x5 + supp60 raws 6 + raw-k18cal
+  pair 2; history audit/runner/k18cal logs not re-fetched,
+  partial-bridge per takeover precedent). Engine pins
+  sha256-verified: jsreplay 845856175d / third_impl 08ea958ff5 /
+  k18.csv ece228430f / keys-11868 37b97ab188. Bridge note: the
+  connector fetch returns the CRLF verdict CSV LF-normalized;
+  CRLF restored and verified against the published git blob
+  9b0c5a57 (known costchild-CSV convention).
+- k18cal TAKEOVER10 bracket PASS 13:41:53Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 14/14s solo);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (rows appended to the raw-k18cal pair, republished with
+  this commit).
+- Fixed audit 21/21 PASS 0 FAIL (audit-takeover10-1330z.log).
+  merge_raw + build_verdict re-verified on the bridged state:
+  100 gate rows / 50 third rows, 21 verdict rows, 0 gate==third
+  mismatch, 0 pair mismatch; costchild-verdict-11868.csv
+  regenerates byte-exact (git blob 9b0c5a57, incl. the 409792
+  60M-supp consumption rows).
+- Runner r13 launched 13:42:00Z (pid 11153, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; single instance
+  verified via /proc scan): 409639 (30M battery cold re-measure,
+  r12 in-flight loss) + 409422 (cold, r12 in-flight loss) first,
+  then the remaining 40 unmeasured keys in published priority
+  order. Publish-as-you-go resumes with the next lane turns.
+- 11868 measurement ownership: 1330z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 21/63 = 21 LOSS(2), 0 INDET, WIN 0. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
