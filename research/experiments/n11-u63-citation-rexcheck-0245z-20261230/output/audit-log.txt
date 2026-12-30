@@ -1,0 +1,19 @@
+== u63 citation re-xcheck (post-1515z WIN keys) ==
+PASS A1 children CSV parse (header + data rows) (n=16029)
+PASS A2 per-class summary (281 classes, 70 at unknown 63) (n=281)
+PASS A3 5/5 post-1515z WIN keys in children CSV (n=5)
+PASS A5 new-hit classes are unknown-63 new u63 classes (n=2)
+PASS A6 witness legal values match published measurements (n=5)
+PASS A7 no new-hit class is claimed by an active battery (n=0)
+
+kid,source,in_children_csv,serves_classes,serves_unknown_counts,new63_hits,new_citation_closable
+304116,8459-closure-d39df082,1,8459 14251,63 63,8459;14251,14251
+496101,29762-closure-f5a20a84+a350afcbc,1,14846 29762,62 62,,
+885619,34070-closure-9c25e41244,1,34070,62,,
+562666,34070-closure-9c25e41244,1,17121 34070,63 62,17121,17121
+383911,10897-terminal-0d30d5afda,1,10897,63,10897,
+
+NEW_CITATION_CLOSABLE 14251 rank=222 witness=304116 (8459-closure-d39df082): WIN(1) @15M two-impl; gate pp1-pp4 node-exact 9750497 result=1 4/4; third A/B pair-identical 11645449 result=1 clean; legal 106; third-party xcheck a2276d4b ALL PASS
+NEW_CITATION_CLOSABLE 17121 rank=233 witness=562666 (34070-closure-9c25e41244): WIN(1); gate b1-b4 @30M node-exact 25183684 result=1 4/4 (+supp60 c1-c4 @60M node-exact); third A60/B60 @60M 30566870 result=1 clean pair-identical; legal 104; third-party xcheck 3061101f8c PASS=2009 FAIL=0
+
+AUDIT ALL PASS (6 checks)
