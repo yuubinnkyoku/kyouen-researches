@@ -1217,3 +1217,50 @@ owner's exclusive right.
   head 323405. Publish-as-you-go.
 - 9399 measurement ownership stays 1544z lane; RELEASED-on-death
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
+
+
+## ck30 (1544z lane, 16:36Z) - RESULTS
+
+- +323405 LOSS(2) @15M standard clean (r22): gate pp1-pp4
+  node-exact 7,642,785 4/4 result=2, third A/B @15M
+  pair-identical result=2 nodes 9,079,391 (ttHits 4,560,327,
+  ttOverwrites 4,885,093), legal 106==106. KEY_DONE 16:34:38Z.
+- Fixed audit 36/36 PASS 0 FAIL (audit-ck30-1544z.log). ->
+  36/63 = 32 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 3 LOSS(2) @15M third-escalation records
+  (280001/282898/259487), WIN 0.
+- Runner r22 continues: 323308 third-escalation in flight
+  (third A/B @15M pair-identical INDET runlimit:cap nodes
+  7,386,229, ttOverwrites 10,805,686; escalated A30/B30 @30M
+  per protocol) + 321644 (gate in flight). 27 keys remain.
+  Publish-as-you-go.
+- 9399 measurement ownership stays 1544z lane; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
+
+
+## claim-tail repair (1544z lane, 16:50Z)
+
+- Incident: the sandbox file read helper truncates files at
+  ~64,000 bytes on a line boundary (was_truncated flag missed
+  by this lane); the ck29 and ck30 pushes therefore wrote a
+  claim.md cut mid-entry at 'verdicts NOT' (63,975 bytes,
+  3ec1e271), losing the tail of the ck29 RESULTS section and
+  the entire ck30 RESULTS section (1,080 bytes). No raw data,
+  done markers, audit logs or the experiment/research logs
+  were affected (all under the limit and size-verified).
+- Repair: claim.md reconstructed from the truncated main copy
+  plus the verbatim intended tail (ck29 tail + full ck30
+  section), then this disclosure appended; pushed and
+  size-verified against the intended byte count.
+- Lesson (lane convention update): never push file content
+  read through the sandbox read helper without checking
+  was_truncated; build large content in-program or paginate
+  with offset/next_offset, and verify the pushed size after
+  every large push.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
