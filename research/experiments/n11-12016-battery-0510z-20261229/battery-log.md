@@ -628,3 +628,12 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   412014 (30M battery cold) + 307761 (cold re-measure). 45/63
   = 45 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch.
+
+## 2026-12-30 0612z ck28 (+307761)
+- +307761 LOSS(2): wave-lost fully-measured key, cold
+  re-measured. Gate 3,967,453 node-exact 4/4 result=2; third
+  A/B pair-identical 4,573,639 / 2,536,105 clean (matches the
+  pre-wave observation exactly); legal 109. Audit 46/46
+  PASS. -> 46/63 = 46 LOSS(2), WIN 0. 412014 30M battery in
+  flight. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
