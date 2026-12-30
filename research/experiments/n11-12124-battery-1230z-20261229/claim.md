@@ -1122,3 +1122,36 @@ battery).
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## ck30 + ck31 (1520z lane, r13, 2026-12-30 ~16:13Z) - RESULT
+
+- ck30: +410917 LOSS(2) @30M battery clean (the heavy standard
+  re-measure, third-escalation track as inherited): gate pp1-pp4
+  @15M 4/4 INDET budget-exact 15,000,000 result=0 (walls
+  199/196/190/192s solo), 30M battery b1-b4 4/4 fresh-cold
+  node-exact 17,839,749 result=2 (walls 233/228/230/237s solo),
+  third A/B @30M pair-identical 20,974,890 nodes result=2 clean
+  (ttHits 10,740,840, ttOverwrites 16,780,586), legal derived
+  104 = expected 104, KEY_DONE capres=30M res15=0
+  (done/gate/third/legal raws + slice-410917.log). No A30/B30
+  needed (third resolved at the 30M cap). The 15M-INDET
+  pre-wave observation (51st-wave note) is reproduced
+  budget-exactly by this cold re-measure (protocol-path
+  witness; the wave-lost copy was never published).
+- ck31: +400892 LOSS(2) @15M standard clean: gate pp1-pp4 4/4
+  fresh-cold node-exact 7,119,214 result=2 (walls 91/85/84/92s
+  solo), third A/B pair-identical 8,280,882 nodes result=2
+  clean (ttHits 4,422,605, ttOverwrites 4,086,674), legal
+  derived 110 = expected 110, KEY_DONE capres=15M res15=2
+  (done/gate/third/legal raws + slice-400892.log).
+- Fixed audit re-run: done-keys=46 PASS=46 FAIL=0 (appended to
+  audit-takeover10-1520z.log). REMAINING 17 keys: 392088
+  380176 364711 343048 413484 413470 413455 411983 408853
+  192125 402318 394133 382780 368205 347433 65987 54819.
+- Runner r13 continues (392088 launched 16:09:11Z + 380176
+  launched 16:09:40Z, maxpar 2, STOP_AT_WIN). Pre-push
+  re-check: no foreign publish on this battery since 9caaec1f.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
