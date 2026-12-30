@@ -536,3 +536,14 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   legal 108). Audit 39/39 PASS. -> 39/63 = 39 LOSS(2), WIN 0.
   Runner r8 on 361462 + 338544. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch.
+
+## 2026-12-30 2330z lane 41st-wave recovery note
+- Env reset ~00:17Z wiped the sandbox mid-cycle. ck21-ck23
+  published (39/63 = 39 LOSS(2), WIN 0). Lost unpublished:
+  361462 (KEY_DONE 00:13:28Z res15=2 observed locally) and
+  338544 (KEY_DONE 00:15:41Z res15=2 observed locally) - raws
+  lost, cold re-measure to follow as determinism witnesses.
+  In-flight 412033 + 412014 lost, resume-safe cold. Re-bridge
+  + k18cal RECOVERY + audit 39/39 + runner r9 relaunch to
+  follow. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

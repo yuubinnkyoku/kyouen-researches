@@ -372,3 +372,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## 41st-wave recovery note (2330z lane, 2026-12-30 ~00:20Z)
+
+- Env reset wiped the sandbox between 00:15:41Z and 00:19Z,
+  mid-cycle. Published and safe: ck21 (67956dc9: +410997
+  +407175), ck22 (1bb0cfb2: +94050 +399456), ck23 (d4ea9765:
+  +390138 +377434) -> 39/63 = 39 LOSS(2), WIN 0 on main.
+- Lost unpublished: 361462 KEY_DONE observed locally
+  00:13:28Z capres=15000000 res15=2 and 338544 KEY_DONE
+  observed locally 00:15:41Z capres=15000000 res15=2 - raw
+  transcripts lost with the wave; both revert to unmeasured,
+  cold re-measure to follow (the local observations stand as
+  cross-lane determinism expectations: cold re-measure should
+  reproduce LOSS(2) @15M).
+- In-flight lost: 412033 (launched 00:13:28Z) and 412014
+  (launched 00:15:41Z), resume-safe cold. Runner r8 dead with
+  the sandbox.
+- Plan: re-bridge from main -> k18cal RECOVERY bracket ->
+  fixed audit 39/39 -> runner r9 relaunch (361462 + 338544
+  cold first as determinism witnesses, then 412033, 412014
+  and the tail; maxpar 2, STOP_AT_WIN, budget 100000s);
+  publish-as-you-go.
+- 12016 measurement ownership stays with the 2330z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
