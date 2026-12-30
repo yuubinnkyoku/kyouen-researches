@@ -139,3 +139,13 @@ in-flight key) -> 10/63, 10 LOSS(2), WIN 0. Fixed audit 10/10 PASS
 11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+ck7 (0030z long-term lane, r2, 2026-12-30, 01:09Z): +409461 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 6,608,928
+result=2, walls 98-102s; third A/B pair-identical result=2 nodes
+7,859,532 ttHits 4,074,656 ttOverwrites 3,665,526 clean; legal
+110=110 PASS) -> 11/63, 11 LOSS(2), WIN 0. Fixed audit 11/11 PASS
+0 FAIL (audit-ck7-0030z.log). In flight: 404691 (r2 maxpar 1).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
