@@ -509,3 +509,36 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover6 (0612z long-term lane, 2026-12-30 ~06:24Z) - EVIDENCE
+
+- Bridge 235/235 git-blob-SHA-1-exact (functional set: root docs 3 +
+  input 2 + scripts 8 + done markers 44 + per-key raws 44x4 + slice
+  logs 44 + raw-k18cal pair 2; history audit/k18cal/runner logs not
+  re-fetched, partial-bridge precedent). One bridge-list pin typo
+  (merge_raw_12016.sh sha transcribed 39 chars) was caught by the
+  blob check and corrected against the live listing - the file
+  itself was byte-exact on first fetch. Engine pins sha256-verified
+  4/4 (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430fce / keys-12016 0417ff4f).
+- k18cal TAKEOVER6 bracket PASS 06:23:01Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (wall 15/15s); third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean (rows appended to
+  the raw-k18cal pair, gate 6480->7200, third 1321->1468 bytes,
+  republished with this commit).
+- Fixed audit 44/44 PASS 0 FAIL (audit-takeover6-0612z.log, direct
+  scripts/ invocation of the ROOT-fixed audit_12016.py); 19 keys
+  remain: 412014 408067 307761 401047 392232 380313 364845 343199
+  412087 412075 412052 408915 205413 402458 394265 382913 368312
+  347542 54905.
+- Runner r10 launched 06:23:12Z (runner-r10-0612z.log;
+  parallel_slice_12016.sh, budget 100000s, maxpar 2, STOP_AT_WIN,
+  done-marker skip, setsid detached) on 412014 + 408067 cold first
+  (412014 re-enters the 30M battery; 408067 the 2330z in-flight
+  loss); /proc scan verified a single runner instance with 2 node
+  gate processes. Per-key ck27+ publishes to follow.
+- 12016 measurement ownership: 0612z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

@@ -595,3 +595,15 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   relaunch to follow. 11x11 UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 0612z takeover6 evidence
+- Bridge 235/235 git-blob-SHA-1-exact (functional set; history
+  logs not re-fetched, partial-bridge precedent); engine pins
+  4/4. k18cal TAKEOVER6 bracket PASS 06:23:01Z (gate 2,794,769
+  node-exact x2, third 3,206,199/1,825,665/66,792 clean; raw
+  pair republished with the append). Fixed audit 44/44 PASS 0
+  FAIL. Runner r10 launched 06:23:12Z (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid) on 412014 + 408067 cold. 44/63 = 44
+  LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
