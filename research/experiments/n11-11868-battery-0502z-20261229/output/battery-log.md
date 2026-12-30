@@ -221,3 +221,8 @@
   (c1/c2 skip, c3-c4 + A60/B60 in flight) launched 01:15:46Z,
   single-tree /proc verified. 16/63 = 15 LOSS(2) + 1
   INDET-at-30M (409792). 11x11 UNKNOWN; verdicts NOT consumed.
+- 01:30:01Z 409382 KEY_DONE LOSS(2) @15M standard clean
+  (gate 7,564,273 node-exact 4/4, third A/B pair-identical
+  9,017,992 clean, legal 113). -> 17/63 = 16 LOSS(2) + 1
+  INDET-at-30M. Audit 17/17 PASS. r9 continues 409524+409639;
+  supp60 c3 in flight. 11x11 UNKNOWN; verdicts NOT consumed.
