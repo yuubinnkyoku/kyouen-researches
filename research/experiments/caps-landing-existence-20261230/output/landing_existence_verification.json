@@ -1,0 +1,48 @@
+{
+ "kit": "caps-landing-existence-20261230",
+ "claim": "Theorem LE: B(1,t) < Phi(4) for all t>=4, w>=4 (landing rung exists); Corollaries: L4>=Phi(5) and BT4 assembly unconditional (universal, hand-proved; fail-closed gates)",
+ "engine_conventions": "K8069/K8086/K8091/K8165/K8169",
+ "gates": {
+  "G1_engine_regression": {
+   "status": "PASS",
+   "races": 24
+  },
+  "G2_key_identity": {
+   "status": "PASS",
+   "races": 459
+  },
+  "G3_chain_identities": {
+   "status": "PASS",
+   "races": 459
+  },
+  "G4_sum_bound": {
+   "status": "PASS",
+   "races": 459
+  },
+  "G5_divided_inequality": {
+   "status": "PASS",
+   "races": 1242
+  },
+  "G6_t4_closed_form": {
+   "status": "PASS",
+   "races": 57
+  },
+  "G7_claim_direct": {
+   "status": "PASS",
+   "races": 1566
+  },
+  "G8_l4_unconditional": {
+   "status": "PASS",
+   "races": 987
+  },
+  "G9_assembly_unconditional": {
+   "status": "PASS",
+   "races": 35
+  },
+  "G10_observation": {
+   "status": "PASS",
+   "nonmonotone_pairs": 0
+  }
+ },
+ "all_pass": true
+}
