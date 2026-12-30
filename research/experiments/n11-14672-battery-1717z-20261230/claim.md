@@ -47,7 +47,7 @@ keys, so the runner's first waves measure three duals): 350105
 p917.
 
 Prior-measurement disclosure (1659z prep note): 6 of 7 dual
-partners (13397/10738/7869/4763/6397/9355) sit in complete
+partners (13397/10738/7869/4763/6397/9355) sit in completed
 pre-u63 bands; 350105's partner 12124 is IN-BAND (rank 219) and
 in flight (1633z lane, 48/63 at ck32, all LOSS so far). A 14672
 battery measuring 350105 fresh-cold must reproduce the 12124
@@ -64,7 +64,7 @@ state at main 62b0a78e (kit files sha256-verified against the
 6526 -> 8459 -> 9399 -> 10897 -> 11868 -> 12016 -> 12124 ->
 14593 -> 14672; engine pins unchanged through the whole chain:
 jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
-Ece228430f; slice denominator stays 63; the 6 class scripts are
+ece228430f; slice denominator stays 63; the 6 class scripts are
 inverse-roundtrip-verified byte-exact against the fetched 14593
 kit files).
 
@@ -92,8 +92,7 @@ publish since ck2 (3c6bd932, 17:49:30Z), and its runner r1
 (pid 759, launched 17:22:55Z) died in the ~18:03Z environment
 reset (last raw writes 18:02-18:03Z, no done/third rows for the
 in-flight keys after that, 40+ minutes stale at takeover; the
-1717z container hand-off note expected exactly this resume
-path:
+1717z container hand-off note expected exactly this resume path:
 audit -> done-marker-skip relaunch -> ck continue).
 
 State at takeover: 8/63 done, all LOSS(2) at 15M standard clean
@@ -118,7 +117,7 @@ rows are the measurement evidence and are present). Bridge
 before any new measurement: all 34 repo-published raw files
 verified blob-exact against the synced kit (git blob sha1,
 both sides). runner-r1-1717z.log exists repo-only (not synced
-back to the kit; advisory)).
+back to the kit; advisory).
 
 k18cal TAKEOVER1 PASS 18:46:44Z (gate pp1/pp2 node-exact
 2,794,769 result=2 x2, walls 15/15s; third 3,206,199 /
