@@ -791,3 +791,32 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## 2026-12-30 1350z lane - 12016 takeover8 stake (bar-expired orphan)
+
+- 1030z owner silent since the 48th-wave recovery evidence
+  5718159b 11:38:21Z (~2.2h; 120-min bar expired 13:38:21Z,
+  RELEASED-on-death; runner r13 died with the inter-turn env
+  reset, no recovery note since).
+- Pre-push re-check: latest main 8ed6fbd6
+  (2026-12-30T13:43:10Z); no competing claim on 12016.
+- State 51/63 = 51 LOSS(2), WIN 0. REMAINING 12 keys: 412014
+  (30M battery, r13 in-flight loss - pre-wave b1/b2 result=2
+  nodes 24,355,652 node-exact pair disclosed, b3 was running),
+  412087 (r13 in-flight loss - pre-wave pp1-pp3 result=2 nodes
+  13,317,667 node-exact disclosed, pp4 was running), then
+  412075 412052 408915 205413 402458 394265 382913 368312
+  347542 54905 in published priority order. All resume-safe
+  cold.
+- Plan: functional bridge (scripts 8 + input 2 + root docs 5 +
+  done/gate/third/legal 51x4 + raw-k18cal pair 2 + audit-ck31
+  log) -> engine pins -> k18cal TAKEOVER8 bracket -> fixed
+  audit 51/51 -> runner r14 (412014 + 412087 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s) -> evidence publish. Cold
+  re-measures double as cross-wave determinism witness checks
+  vs the disclosed pre-wave observations.
+- 12016 measurement ownership: 1350z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
