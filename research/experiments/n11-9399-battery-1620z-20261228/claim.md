@@ -1537,3 +1537,37 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck34 (2219z lane, 23:03Z) - RESULTS
+
+- +322771 LOSS(2) @15M third-escalation (r25 cold): gate
+  pp1-pp4 node-exact 13,064,940 4/4 result=2 (walls
+  80-179s), third A/B @15M INDET pair-identical
+  runlimit:cap nodes 15,000,001 ttHits 7,250,856,
+  escalated A30/B30 @30M pair-identical result=2 nodes
+  15,841,247 ttHits 7,664,472 clean, legal 114==114.
+  KEY_DONE 22:57:52Z.
+- Fixed audit 40/40 PASS 0 FAIL (audit-ck34-2219z.log).
+  -> 40/63 = 34 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 5 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771), WIN 0.
+- Incident disclosure (probe hang, no raw impact): the
+  321644 legal probe (third cap=1) wrote its complete
+  output (legal 111==111) at 22:31:32Z but the node
+  process never exited (state S, ~0.17s CPU, event-loop
+  hang; first occurrence in this kit) and blocked the
+  worker for 12m46s. Killed pid 14130 at 22:44:15Z; the
+  measure script resumed cleanly from the complete legal
+  file (LEGAL 321644 derived=111 expected=111 22:44:18Z),
+  no gate/third rows lost (gate-321644.txt started fresh
+  at 22:44:18Z). Watch pattern: node process state S with
+  tiny utime and a complete output file.
+- Runner r25 continues: 321644 (third-escalation, A30/B30
+  @30M in flight) + 323057 in flight. 22 keys remain
+  after those. Publish-as-you-go.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
