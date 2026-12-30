@@ -1168,3 +1168,30 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck62 (0500z long-term lane, 2026-12-30 ~05:55Z) - RESULTS
+
+- +131198 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 6,710,942 result=2 4/4 (walls 62-107s
+  co-hosted with the r27 30M battery); third A/B
+  pair-identical 7,995,553 / ttHits 4,069,229 clean;
+  legal 107=107 derived=expected. KEY_DONE 05:35:20Z.
+- +440178 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 5,964,910 result=2 4/4; third A/B
+  pair-identical 7,032,068 / ttHits 3,754,709 clean;
+  legal 109=109. KEY_DONE 05:43:00Z.
+- +354781 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 5,206,876 result=2 4/4; third A/B
+  pair-identical 6,075,218 / ttHits 3,269,884 clean;
+  legal 108=108. KEY_DONE 05:49:29Z.
+- -> 58/62 = 58 LOSS(2), WIN 0. Fixed audit 58/58
+  PASS 0 FAIL (audit-ck62-0500z.log); REMAINING 4
+  keys: 623813 (BATTERY30M b1-b4 @30M in flight since
+  05:41:24Z, INDET-at-15M per r24/r25/r26 precedent),
+  36389 (launched 05:49:29Z), 257222, 150622.
+- 34848 measurement ownership: 0500z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
