@@ -353,3 +353,14 @@ FAIL (audit-ck10-1153z.log). In flight: 337910 (r5; trap key in
 (r5, cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+ck11 (1153z long-term lane, r5, 2026-12-30, 12:30Z): +346889 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 6,074,079
+result=2, walls 90-101s; third A/B pair-identical result=2 nodes
+7,199,435 ttHits 3,729,719 ttOverwrites 3,006,830 clean; legal
+112=112 PASS) -> 11/63, 11 LOSS(2), WIN 0. Fixed audit 11/11 PASS 0
+FAIL (audit-ck11-1153z.log). In flight: 337910 (r5; trap key - 30M
+battery b1/b2 result=2 node-exact 16,630,595, resolving) + 395452
+(r5, cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+exclusive right.
