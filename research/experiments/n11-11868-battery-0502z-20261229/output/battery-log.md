@@ -277,3 +277,10 @@
   0 FAIL (audit-ck20-0908z.log). 409639 pp1-pp3 @15M INDET
   budget-exact re-derived (walls ~413s), pp4 in flight; 409283
   launched (r11). 11x11 UNKNOWN; verdicts NOT consumed.
+- 09:49:45Z supp60 409792 A60 @60M third RESOLVES result=2
+  nodes=53,257,080 / ttHits 25,804,238 clean (wall 614s
+  co-hosted). B60 in flight. Evidence-protection partial
+  (third-409792.txt A60 row + supp60 log republished). 409283
+  pp1-pp4 @15M complete result=2 node-exact 9,376,648 4/4,
+  third A/B in flight; 409639 30M battery b1 in flight. 11x11
+  UNKNOWN; verdicts NOT consumed.
