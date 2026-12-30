@@ -779,3 +779,22 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## 48th-wave recovery note (1030z lane, 2026-12-30 ~11:29Z)
+
+- Same env-reset wave (~11:27Z) wiped the local kit and killed
+  runner r11 mid-flight. Published state stands: 36/63 = 36
+  LOSS(2), WIN 0 (ck20 0549c076).
+- Lost unpublished (resume-safe cold): 410917 (heavy standard:
+  pp1/pp2 INDET budget-exact 15,000,000 observed pre-wave,
+  pp3 was running - the key is on the third-escalation track,
+  408067/218829 precedent) + 377280 (pp1/pp2 done result=2
+  nodes 10,683,458 node-exact, pp3 was running).
+- Plan: functional re-bridge -> k18cal RECOVERY48 bracket ->
+  fixed audit 36/36 -> runner r12 (410917 + 377280 cold, then
+  the tail). 12124 measurement ownership stays with the 1030z
+  lane; RELEASED-on-death if no next publish. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

@@ -744,3 +744,23 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## 48th-wave recovery note (1030z lane, 2026-12-30 ~11:29Z)
+
+- Env-reset wave (~11:27Z) wiped the local kit and killed
+  runner r12 mid-flight. Published state stands: 51/63 = 51
+  LOSS(2), WIN 0 (ck31 43ecad91).
+- Lost unpublished (resume-safe cold): 412014 (30M battery:
+  b1/b2 done result=2 nodes 24,355,652 node-exact pair
+  observed pre-wave, b3 was running) + 412087 (pp1-pp3 done
+  result=2 nodes 13,317,667 node-exact, pp4 was running). The
+  pre-wave observations stand as cross-wave determinism
+  expectations for the cold re-measures.
+- Plan: functional re-bridge -> k18cal RECOVERY48 bracket ->
+  fixed audit 51/51 -> runner r13 (412014 + 412087 cold, then
+  the tail). 12016 measurement ownership stays with the
+  1030z lane; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
