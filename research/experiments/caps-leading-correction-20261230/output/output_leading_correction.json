@@ -1,0 +1,42 @@
+{
+  "kit": "caps-leading-correction-20261230",
+  "item": "K8192",
+  "verifier": "scripts/verify_leading_correction.py",
+  "stdlib_only": true,
+  "exact_arithmetic": "int / fractions.Fraction",
+  "result": "ALL PASS",
+  "checks": 798,
+  "failures": 0,
+  "gates": {
+    "H1_falling_top2_identity": {
+      "kind": "proof-grade",
+      "detail": "for k=2..12: R'(k) == -kappa/(k-2)!*M^(un. k-2) + Num6/(6(k-3)!)*M^(un. k-3) + S_k as polynomials in (N,t,j), deg_N S_k <= k-4 (S_k == 0 for k<=3); own dict-based integer/Fraction polynomial engine, residual N-degree checked exactly"
+    },
+    "H2_top_monomial_coeff": {
+      "kind": "proof-grade",
+      "detail": "for k=2..12: monomial N^(k-2) coefficient of R'(k) == -kappa/(k-2)! as a polynomial in (t,j)"
+    },
+    "H3_approx2_grid": {
+      "kind": "regression",
+      "checks": 1407,
+      "detail": "direct g vs two-term approximation; max |g-approx2|*N^3 = 6.54e5 at j=12 t=18 k=9 w=10 (consistent with O(1/N^3))"
+    },
+    "H4_all_below_grid": {
+      "kind": "regression",
+      "checks": 770,
+      "detail": "for j in [6,17), t in {j+5, j+10}, w in {13,20}: g_j(k) < 11-3j for ALL k in [2,t]"
+    },
+    "H5_asymptotic_stability": {
+      "kind": "regression",
+      "detail": "5 spots (j,t,k): |g-approx2|*N^3 bounded as w doubles from 8 to 128"
+    }
+  },
+  "theorems": {
+    "C4": "coeff of M^(un k-1), M^(un k) in R' is 0; coeff of M^(un k-2) is -kappa/(k-2)!; hence g_j(k) = 11-3j - kappa(k-1)/N + O(1/N^2) as w->inf (hand proof via Vandermonde for falling factorials; universal in j>=4, t>=j, 2<=k<=t)",
+    "C5": "coeff of M^(un k-3) in R' is Num6/(6(k-3)!) (k>=3); hence g_j(k) = 11-3j - kappa(k-1)/(N-k-1) + (k-1)(k-2)Num6/(6(N-k-1)(N-k)) + O(1/N^3)",
+    "C4a": "j>=6: every column g_j(k) < 11-3j for all sufficiently large w",
+    "C4b": "j=4: g_4(k) > -1 for all sufficiently large w (consistent with M4')",
+    "C4c": "j=5: kappa=0, Num6(5,t)=24(t-4)>0, so g_5(k) > -4 for large w (k>=3); k=2 exactly -4",
+    "C4d": "first-correction coefficient -kappa(k-1) generalizes K8186 N1's c_1=(k-1)(t-3) (j=4 case)"
+  }
+}
