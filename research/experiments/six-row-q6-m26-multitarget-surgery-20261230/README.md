@@ -179,6 +179,52 @@ commit.
   official post-amendment outputs are byte-identical to the preliminary
   in-session runs disclosed in the amendment declaration.
 
+## New-witness 6x25/6x26 layer (amendment 2, same later session)
+
+Scope extension declared in
+`research/log/2026-12-30-six-row-q6-m26-newwitness-layer-declaration.md`
+(amendment 2 commit `98588e55`, HEAD `4ae84fd3` at declaration). The
+complete two-edit neighborhoods of the 11 new witnesses (as seeds,
+transplanted at shift 0) enumerated on BOTH the 6x25 and 6x26 boards
+(22 configurations). All official runs below were executed AFTER the
+amendment-2 commit.
+
+| seed group | board | U per run | candidates (formula-exact) | safe | witnesses |
+|------------|-------|-----------|---------------------------:|-----:|----------:|
+| w23b23 x6 | 6x25 | (23,1),(24,1) | 3,000,630 each | 0 | **0** |
+| w23b23 x6 | 6x26 | (23,1),(24,1),(25,1) | 3,304,086 each | 0 | **0** |
+| c1b24 x4 | 6x25 | (24,1) | 3,000,630 each | 0 | **0** |
+| c1b24 x4 | 6x26 | (24,1),(25,1) | 3,304,086 each | 0 | **0** |
+| c2b24 x1 | 6x25 | (24,2) | 3,000,630 | 0 | **0** |
+| c2b24 x1 | 6x26 | (24,2),(25,2) | 3,304,086 | 0 | **0** |
+
+- **Complete negative**: 22 runs, 69,351,876 enumerated final states,
+  0 safe, 0 safe-maximal. Notably **safe = 0** in every run — and this is
+  uniform across ALL 30 transplant runs of both seed generations (the
+  parent-declaration 8 runs also recorded safe = 0): on the 6x25/6x26
+  boards, NO two-edit neighbor of any known witness is even safe, let
+  alone maximal. The safety gate alone kills the entire layer.
+- **Layer closure**: together with the parent-declaration 8 runs
+  (25,218,864 states), the complete two-edit neighborhoods of ALL 15
+  known (6,6) witnesses (4 published + 11 new) are witness-free on both
+  6x25 and 6x26 — 30 runs, 94,570,740 final states total. Any 6x26
+  witness is at edit distance ≥ 3 from every known witness, including
+  the 11 new ones. **Local negative only, NOT an absence claim for
+  6x25/6x26. M_{6,6} stays in [26, 495], frontier stays 6x26.**
+- Transplant U census: exactly one uncovered cell per extra column, in
+  the seed's deficient row (class{1}-lineage row 1, class{2}-lineage
+  row 2) — same structure as the published seeds (machine-verified,
+  see spot-check below).
+- Verification: determinism run1 vs run2 byte-identical (22/22);
+  official runs byte-identical to the disclosed preliminary runs
+  (22/22); method-disjoint re-verifier (`spotcheck_indep.py`) confirms
+  the U census 22/22 MATCH and 1,903/1,903 sampled pre-filter rejects
+  as truly not-maximal, 0 flagged misses
+  (`logs/spotcheck-layer2.log`, reject samples at rate 4e-5; the main
+  run JSONs are byte-identical with and without sampling — verified).
+- Outputs: `output/layer2/` (22 mains + 22 determinism doubles +
+  22 reject samples), `logs/layer2/` (44 run logs).
+
 ## Honest disclosures
 
 - Preliminary runs (engine build, calibration, unit tests, positive
