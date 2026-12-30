@@ -1,0 +1,109 @@
+{
+ "status": "pass",
+ "item": "K8185",
+ "title": "CAPS j=4 slice complete determination (T4A/T4B/T4C-forward/T4D)",
+ "verified_at": "2026-12-30T19:15:39Z",
+ "elapsed_seconds": 0.8,
+ "gates": [
+  {
+   "gate": "G1_engine_regression",
+   "checks": 1674,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G2_identity_star_j4",
+   "checks": 15066,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G3_g4_normalization",
+   "checks": 7128,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G4_lemma_M_monotone",
+   "checks": 10476,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G5_lemma_A_boundary",
+   "checks": 2810,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G6_lemma_B",
+   "checks": 152,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G7_lemma_C",
+   "checks": 255,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G8_lemma_D",
+   "checks": 316,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G9_theorems_direct",
+   "checks": 19708,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G9c_obs_T4C_converse",
+   "checks": 4416,
+   "failed": 0,
+   "status": "pass",
+   "observation": true
+  },
+  {
+   "gate": "G10_regressions_K8184_K8181",
+   "checks": 7200,
+   "failed": 0,
+   "status": "pass",
+   "observation": false
+  },
+  {
+   "gate": "G11_obs_j5_band",
+   "checks": 304,
+   "failed": 0,
+   "status": "pass",
+   "observation": true
+  }
+ ],
+ "epistemic": {
+  "universal": [
+   "T4A (D4<0 iff w>=t)",
+   "T4B (LN iff w>=t-1)",
+   "T4C-forward (w>=t-1 => Delta4<0)",
+   "T4D corollary",
+   "lemmas M/A/B/C/D (hand proofs, machine cross-checked)"
+  ],
+  "conjecture": [
+   "T4C-converse (w<=t-2 => Delta4>=0): finite scan only, G9c observation gate"
+  ],
+  "observation": [
+   "j=5 tier band structure (G11)"
+  ],
+  "disclosure": "11x11 empty-board status UNKNOWN (verdicts not consumed). WIN/LOSS judgments are chain-owner's prerogative. check.py/build.py not run (PC unreachable, scheduled task). No claims on game outcomes or w=3."
+ }
+}
