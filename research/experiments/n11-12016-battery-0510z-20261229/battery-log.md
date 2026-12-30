@@ -586,3 +586,12 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   44/63 = 44 LOSS(2), WIN 0. 412014 30M battery + 408067 in
   flight. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 2026-12-30 0612z takeover6 stake
+- Orphan takeover after the 2330z lane died (bar 03:05:10Z
+  expired 3h+): 44/63 = 44 LOSS(2), WIN 0. Lost unpublished
+  (resume-safe cold): 412014 (30M battery mid-b2) + 408067.
+  Bridge + k18cal TAKEOVER6 + audit 44/44 + runner r10
+  relaunch to follow. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.

@@ -486,3 +486,26 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover6 STAKE (0612z long-term lane, 2026-12-30 ~06:20Z)
+
+- Orphan takeover: 2330z owner silent since ck26 (2c775a40
+  01:05:10Z), bar 03:05:10Z expired 3h+; RELEASED-on-death
+  applies. Pre-push re-check on latest main (head b2dbcdd2
+  06:02:41Z): no foreign 12016 claim or publish since ck26.
+- State: 44/63 = 44 LOSS(2), WIN 0. Lost unpublished
+  (resume-safe cold): 412014 (30M battery, b1 done 01:01:36Z
+  per the ck26 disclosure, b2 running at owner death) and
+  408067 (launched 01:03:25Z, gate partials at most). 19 keys
+  remain.
+- Plan: functional bridge (root docs + input 2 + scripts 8 +
+  done markers 44 + per-key raws 44x4 + raw-k18cal pair) ->
+  engine pin verification -> k18cal TAKEOVER6 bracket -> fixed
+  audit 44/44 -> runner r10 launch (412014 + 408067 cold
+  first; maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  publish-as-you-go ck27+.
+- 12016 measurement ownership moves to the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
