@@ -1571,3 +1571,28 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck35 (2219z lane, 23:08Z) - RESULTS
+
+- +321644 LOSS(2) @15M third-escalation (r25 cold; first
+  publication of this key - the 1803z local measurement
+  was wave-lost unpublished, so no cross-wave comparison
+  exists and this is the primary record): gate pp1-pp4
+  node-exact 13,172,077 4/4 result=2 (walls 180-185s),
+  third A/B @15M INDET pair-identical runlimit:cap nodes
+  15,000,001 ttHits 7,387,060, escalated A30/B30 @30M
+  pair-identical result=2 nodes 15,690,833 ttHits
+  7,741,185 clean, legal 111==111. KEY_DONE 23:04:17Z
+  (includes the disclosed 12m46s probe-hang stall).
+- Fixed audit 41/41 PASS 0 FAIL (audit-ck35-2219z.log).
+  -> 41/63 = 34 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 6 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771/321644), WIN 0.
+- Runner r25 continues: 323057 + 31605 in flight. 21 keys
+  remain after those. Publish-as-you-go.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
