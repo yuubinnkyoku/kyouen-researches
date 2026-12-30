@@ -1197,3 +1197,23 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## ck29 (1544z lane, 16:27Z) - RESULTS
+
+- +323377 LOSS(2) @15M standard clean (cold re-measure, r22):
+  gate pp1-pp4 node-exact 5,880,170 4/4 result=2, third A/B
+  @15M pair-identical result=2 nodes 6,916,893 (ttHits
+  3,679,217, ttOverwrites 2,726,064), legal 106==106.
+  KEY_DONE 16:26:10Z. Cross-wave determinism witness: r21
+  partial (gate pp4 done 14:59:49Z) subsumed by this full
+  node-exact 4/4 cold run.
+- Fixed audit 35/35 PASS 0 FAIL (audit-ck29-1544z.log). ->
+  35/63 = 31 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 3 LOSS(2) @15M third-escalation records
+  (280001/282898/259487), WIN 0.
+- Runner r22 continues: 323308 (gate pp1-pp2 node-exact
+  13,343,748 result=2, pp3 in flight), then 28 keys remain,
+  head 323405. Publish-as-you-go.
+- 9399 measurement ownership stays 1544z lane; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
