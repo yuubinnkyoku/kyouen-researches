@@ -528,3 +528,11 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   legal 103). Audit 37/37 PASS. -> 37/63 = 37 LOSS(2), WIN 0.
   Runner r8 on 390138 + 377434. 11x11 UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch.
+
+## 2026-12-30 2330z lane ck23
+- +390138 LOSS(2) @15M clean (gate 7,456,008 4/4, third
+  8,712,068 pair-identical, legal 108). +377434 LOSS(2) @15M
+  clean (gate 6,739,032 4/4, third 7,935,000 pair-identical,
+  legal 108). Audit 39/39 PASS. -> 39/63 = 39 LOSS(2), WIN 0.
+  Runner r8 on 361462 + 338544. 11x11 UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch.
