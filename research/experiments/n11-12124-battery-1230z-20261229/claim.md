@@ -724,3 +724,40 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Takeover8 EVIDENCE (1030z long-term lane, 2026-12-30 ~11:02Z)
+
+- Functional bridge 119/119 git-blob-SHA-1-exact vs main 5e0223cc
+  (root docs 3 incl. claim-with-stake + input 2 + scripts 8 +
+  done/gate/third raws 35x3 + raw-k18cal pair 2; history
+  audit/k18cal/runner/slice logs are published and not
+  functionally required; partial-bridge disclosure per
+  takeover precedent). Engine pins re-verified: k18cal
+  sha_pin PASS plus local sha256 (jsreplay 845856175d,
+  third_impl 08ea958ff59c, k18.csv ece228430f, keys-12124
+  7507048536).
+- k18cal TAKEOVER8-1030Z bracket PASS 11:00:26Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 46/47s
+  under 4-way co-host contention with the 12016 r12 runner);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (k18cal-takeover8-1030z.log; rows appended to the
+  raw-k18cal pair, republished with this commit).
+- Fixed audit 35/35 PASS 0 FAIL (audit-takeover8-1030z.log,
+  direct scripts/ invocation); REMAINING 28 keys: 410917
+  389993 377280 361317 338397 413439 413423 411468 407978
+  295829 400892 392088 380176 364711 343048 413484 413470
+  413455 411983 408853 192125 402318 394133 382780 368205
+  347433 65987 54819.
+- Runner r11 launched 11:00:34Z (pid 23656, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; single instance
+  verified via /proc scan): 410917 (heavy standard, cold
+  re-measure) + 389993 (cold) first, then the tail in
+  published priority order. This host also runs the 1030z
+  lane's 12016 r12 at maxpar 2 - 4 node processes on 2 cores,
+  within the ~4-parallel lane guideline (0612z two-kit
+  precedent). Per-key ck20+ publishes to follow.
+- 12124 measurement ownership: 1030z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
