@@ -618,3 +618,13 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   LOSS(2), WIN 0. 412014 30M battery + 307761 in flight.
   11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 2026-12-30 0612z recovery (env-reset wave ~07:09Z)
+- Wave killed r10 + local kit. Recovery stake fdaa250c, then
+  re-bridge 345-file functional set 345/345 blob-exact,
+  k18cal RECOVERY bracket PASS 07:40:17Z (pins 4/4, gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792
+  clean), audit 45/45 PASS, runner r11 relaunch 07:41:05Z on
+  412014 (30M battery cold) + 307761 (cold re-measure). 45/63
+  = 45 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch.
