@@ -222,6 +222,20 @@ all @15M standard clean. One 30M-battery key (492458), one
 third-escalation key (418253), four cross-container
 determinism witnesses so far. 37 keys remaining.
 
+## Checkpoint 9 (2036z, 2025z long-term lane)
+
+28/63 done, all LOSS(2), fixed audit 28/28 PASS 0 FAIL. Both
+r3 env-reset partials closed byte-exact by runner r4: 442621
+(gate 4/4 node-exact 6,768,343; r3 pp1 + r4 pp2-pp4 =
+witness #5; third pair 7,907,673/7,907,673 clean; legal 104)
+and 458373 (gate 4/4 node-exact 9,905,812; witness #6; third
+pair 11,647,061/11,647,061 clean; legal 108), both @15M
+standard clean. Six cross-container determinism witnesses
+hold in this battery (491646, 492458, 491998, 492493, 442621,
+458373). 0 WIN rows, STOP_AT_WIN not triggered. Runner r4
+alive (pid 872); 423000 + 492554 in flight; 35 keys
+remaining.
+
 14672 measurement ownership: 2025z lane (takeover2); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
