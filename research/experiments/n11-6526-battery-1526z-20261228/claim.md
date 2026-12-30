@@ -780,3 +780,30 @@ battery triggers yield; RELEASED-on-death if no next publish.
 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+takeover19 evidence (0923z long-term lane, 2026-12-30, ~10:07Z):
+functional bridge 171/171 git-blob-SHA-1-exact vs main c62c542e
+(root 4 = README/claim/MANIFEST/[no battery-log in this kit] +
+input 2 + scripts 8 + raw-k18cal pair 2 + done/gate/third 52x3;
+legal/slice/audit/runner history logs are published and not
+functionally required - audit_6526.py reads only
+done/gate/third/keys, measure_one regenerates legal probes for
+new keys; partial-bridge disclosure per takeover2-18 precedent).
+Engine pins re-verified by k18cal sha_pin (jsreplay 845856175d,
+third_impl 08ea958ff59c) and local sha256 (k18.csv ece228430f).
+k18cal TAKEOVER19-0923Z bracket PASS 10:05:09Z: gate pp1/pp2
+node-exact 2,794,769 result=2 both passes (walls 14/14s solo);
+third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+(k18cal-takeover19-0923z.log; raw-k18cal pair published with
+the new rows appended). Fixed audit 52/52 PASS 0 FAIL
+(audit-takeover19-0923z.log); REMAINING 11 keys: 148685 148996
+119931 153239 125597 157479 131271 161742 136686 165821 141884.
+Runner r18 launched 10:05:16Z (pid 39602, budget 100000s,
+maxpar 2, STOP_AT_WIN, setsid; single instance verified via
+/proc scan): 148685 + 148996 cold, then 119931 153239 125597
+157479 131271 161742 136686 165821 141884 in priority order.
+6526 measurement ownership: 0923z lane; a foreign publish on
+this battery triggers yield; RELEASED-on-death if no next
+publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
