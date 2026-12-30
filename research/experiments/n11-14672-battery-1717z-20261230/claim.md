@@ -197,9 +197,34 @@ standard clean. 0 WIN rows, STOP_AT_WIN not triggered. Runner
 r3 alive (pid 866); 389198 + 479231 in flight; 40 keys
 remaining.
 
-14672 measurement ownership: 1842z lane; a foreign publish on
-this battery triggers yield; RELEASED-on-death if no next
-publish.
+## Takeover 2 + Checkpoint 8 (2025z, 2025z long-term lane)
+
+Runner r3 (1842z lane, pid 866) died in the ~20:14Z env reset
+(last raw write 20:13:43Z: gate-458373 pp1 / gate-442621 pp1;
+no further writes for 10+ min at maxpar 2 with 87-130s passes;
+no foreign publish on this battery between ck7 and this
+stake). Takeover2 sequence in the new container: k18cal
+TAKEOVER2 bracket PASS 20:24:56Z (gate pp1/pp2 node-exact
+2,794,769 result=2, third 3,206,199 / 1,825,665 / ttOv 66,792
+clean; k18cal-takeover2-2025z.log), fixed audit 26/26 PASS 0
+FAIL (audit-ck8-2025z.log), runner r4 relaunched 20:25:12Z
+(pid 872, setsid, maxpar 2, budget 100000s, done-marker skip,
+STOP_AT_WIN; runner-r4-2025z.log snapshot), resuming 458373 +
+442621 from their r3 pp1 partials (witnesses #5/#6 expected at
+next ck).
+
+26/63 done, all LOSS(2), fixed audit 26/26 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New: 389198 (gate 4/4
+node-exact 5,118,449; third pair 5,940,367/5,940,367 clean;
+legal 109), 470331 (7,326,080; 8,748,238/8,748,238; legal
+114), 479231 (11,798,303; 13,940,581/13,940,581; legal 104),
+all @15M standard clean. One 30M-battery key (492458), one
+third-escalation key (418253), four cross-container
+determinism witnesses so far. 37 keys remaining.
+
+14672 measurement ownership: 2025z lane (takeover2); a foreign
+publish on this battery triggers yield; RELEASED-on-death if
+no next publish.
 
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
