@@ -928,3 +928,34 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+## 51st-wave recovery note (1355z long-term lane, 2026-12-30 ~14:45Z)
+
+- Env-reset wave at ~14:44Z killed runner r12 (pid 15072, launched
+  14:08:28Z) and wiped all local kit state on this host.
+- Published state at wave: 39/63 done keys, ALL published through
+  ck24 8c8a89b0 (ck22 d8f8341a +377280, ck23 b4112ad5 +361317,
+  ck24 8c8a89b0 +338397; each with gate 4/4 node-exact, third
+  pair-identical clean, legal PASS, fixed audit re-run PASS).
+  No completed-but-unpublished key was lost (publish-as-you-go
+  held; the 0716z 7-minute-gap lesson applied).
+- In-flight partials lost, both re-measurable from scratch:
+  410917 (heavy standard: 15M gate pp1-pp4 INDET observed
+  pre-wave, battery b1-b4 at 30M in progress, b4 done 14:43:55Z
+  per slice log tail) and 413439 (gate phase early, launched
+  14:39:56Z). No raw rows for either had been published; both
+  will be re-measured cold.
+- REMAINING 24 keys: 410917 413439 413423 411468 407978 295829
+  400892 392088 380176 364711 343048 413484 413470 413455 411983
+  408853 192125 402318 394133 382780 368205 347433 65987 54819.
+- Plan: recovery bridge from main (root docs + input + scripts +
+  per-key raws done/gate/third/legal 39x4 + raw-k18cal pair) ->
+  engine pins sha256 -> k18cal RECOVERY bracket -> fixed audit
+  39/39 -> runner r13 relaunch (410917 + 413439 first, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> publish-as-you-go ck25+.
+- 12124 measurement ownership: 1355z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
