@@ -581,3 +581,28 @@ FAIL (audit-ck28-2130z.log); REMAINING 23 keys, head
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+## takeover17 stake (0104z long-term lane, 2026-12-30 ~02:48Z)
+
+- Bar-expired orphan takeover: the 2130z owner is silent since
+  ck28 33b0ea68 2026-12-29 23:20:15Z (40/63, 40 LOSS(2), WIN 0,
+  REMAINING 23, r15 in flight on 219928/220534), 120-min bar
+  expired 01:20:15Z, ~3h28m silent through the 42nd env-reset
+  wave with no recovery note, no foreign claim on this battery
+  (pre-push re-check of latest main: the last 6526 kit commit
+  is 33b0ea68 itself).
+- Plan: functional bridge (root docs + input + scripts +
+  raw-k18cal pair + per-key raws 40x4, blob-exact; history
+  logs partial per the takeover14/15/16 precedent) -> engine
+  pins -> k18cal TAKEOVER17 bracket -> fixed audit (expect
+  40/40 PASS) -> runner relaunch (219928/220534 cold first).
+- CPU discipline: the host currently co-hosts 4 node processes
+  (11868 r10: 409639 30M battery + 74845; 11868 supp60 A60;
+  34848 r26: 623813). The 6526 runner launches at maxpar 1
+  when a slot frees (supp60 A60/B60 completion expected
+  first), staying within the ~4-parallel guideline.
+- 6526 measurement ownership: 0104z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
