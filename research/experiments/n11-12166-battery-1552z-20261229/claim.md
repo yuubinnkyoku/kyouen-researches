@@ -242,3 +242,15 @@ relaunched 01:29:12Z (maxpar 1, STOP_AT_WIN, budget 100000s,
 setsid; 252869 cold first - the wave-lost key). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+ck5 (0030z long-term lane, r4, 2026-12-30, 01:43Z): +252869 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 6,960,567
+result=2, walls 92-95s; third A/B pair-identical result=2 nodes
+8,261,515 ttHits 4,170,038 ttOverwrites 4,067,321 clean; legal
+106=106 PASS; cold re-measure of the 42nd-wave-lost in-flight key,
+dual partner 7118 keyset-only) -> 6/63, 6 LOSS(2), WIN 0. Fixed
+audit 6/6 PASS 0 FAIL (audit-ck5-0030z.log). In flight: 145950
+(r4 maxpar 1; dual partner 3984 keyset-only, cold - the last of
+the 7 dual keys). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
