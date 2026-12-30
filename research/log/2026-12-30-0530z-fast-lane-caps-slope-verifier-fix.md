@@ -13,7 +13,7 @@
    - 旧 exprB = Sl_min − (1−Kℓ) (正しくは Sl_min − 1 + Kℓ/d)
    いずれも d ≥ 28 で自明に正の不等式であり、両 Sturm ゲートは
    「ALL PASS」でも主張を何も検証していなかった (空振り)。
-2. **定理SLOPE (K8122) への影響**: なし。全称証明の本体は
+2. **定理SLOPE (K8123) への影響**: なし。全称証明の本体は
    derive_slope.py の補題A/B (sp.cancel で正しい式を組立、sympy real_roots
    で全称証明済み) と README.md の証明チェーンであり、verifier は
    「独立再証明」の役割を果たしていなかっただけ。残り 30 ゲート
@@ -31,7 +31,7 @@
    slope_verification.json はゲート名・内容が同一のためバイト不変
    (sha256 a0d1bf56… に変化なし)。MANIFEST.sha256 は
    slope_universal.py 行のみ更新 (bbe6bb5a… → ec98dfc4…)。
-   これにより K8122 の evidence 記述 (derive 18 + verifier 32 ゲートの
+   これにより K8123 の evidence 記述 (derive 18 + verifier 32 ゲートの
    相互独立) が最終状態として真になった。中間状態 (c57d658b〜本修正) の
    verifier 補題ゲートが空振りだった事実は本ログが記録する。
 

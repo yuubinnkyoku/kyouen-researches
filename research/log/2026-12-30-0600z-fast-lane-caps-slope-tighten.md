@@ -3,7 +3,7 @@
 ## セッション成果
 
 0530z ログの副次発見 (補題B' c=29/50) を厳密化・パッケージ化し、
-定理SLOPE (K8122) の d₀(ε) 表を改善したアドエンデムを main に反映した。
+定理SLOPE (K8123) の d₀(ε) 表を改善したアドエンデムを main に反映した。
 実験キット: research/experiments/caps-slope-20261230/ の
 scripts/tighten_d0.py + output/d0_tight.json (24 ゲート ALL PASS、1.3 秒)。
 
@@ -67,7 +67,7 @@ scripts/tighten_d0.py + output/d0_tight.json (24 ゲート ALL PASS、1.3 秒)�
 
 ## 次課題
 
-1. 親キットへの統合判定: constants.json / README / K8122 の d₀ 表を新表で
+1. 親キットへの統合判定: constants.json / README / K8123 の d₀ 表を新表で
    置き換えるか、アドエンデム併記のままにするか (chain-owner 判断)。
    数値的には新表が全域で厳密に優る。
 2. C1L の引き上げ検討 (C1L ≤ A_LO−1 ≈ 2.43656、現状 2.43): 効果は

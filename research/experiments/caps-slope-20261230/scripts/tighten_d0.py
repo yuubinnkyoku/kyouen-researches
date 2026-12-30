@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""caps-slope-20261230 addendum: tightened d0(eps) table for Theorem SLOPE (K8122).
+"""caps-slope-20261230 addendum: tightened d0(eps) table for Theorem SLOPE (K8123).
 
 Parent kit: scripts/derive_slope.py + scripts/slope_universal.py (18 + 32 gates
 ALL PASS). This addendum improves ONLY the lower-side constant of the same
@@ -411,7 +411,7 @@ if ALL_PASS:
     print("%d pass, 0 fail, elapsed %.1fs" % (len(GATES_PASS), time.time() - T0))
     res = {
         "experiment": "caps-slope-20261230-tighten-d0",
-        "parent": "K8122 Theorem SLOPE (derive_slope.py + slope_universal.py, 18+32 gates)",
+        "parent": "K8123 Theorem SLOPE (derive_slope.py + slope_universal.py, 18+32 gates)",
         "claim": ("Theorem SLOPE holds with d0'(eps) = max(28, floor(Cl'/(eps-DALPHA))+1); "
                   "upper side / window / eps<=1 / Kei-T inherited from parent kit"),
         "lemma_bp": "Sl_min >= 1 + (29/50)/d on [28,inf)",

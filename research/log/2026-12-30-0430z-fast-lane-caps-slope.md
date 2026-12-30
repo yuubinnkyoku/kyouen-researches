@@ -1,10 +1,10 @@
-# 2026-12-30 0430z fast lane — caps-slope: 傾き全称定理 lim t_d(d)/d = 2(e−1) (K8122)
+# 2026-12-30 0430z fast lane — caps-slope: 傾き全称定理 lim t_d(d)/d = 2(e−1) (K8123)
 
 ## セッション成果
 
 K8118 の次課題 1「lim t_d(d)/d = 2e−2 の全称証明」を完了した。
 実験キット: research/experiments/caps-slope-20261230/、knowledge item:
-K8122-slope-universal.md。
+K8123-slope-universal.md。
 
 1. **定理SLOPE (全称・構成的)**: ∀ε ∈ (Δα, 1] (Δα ≈ 2.14×10⁻¹⁶⁰ は e の
    有理上下界の幅)、∀d ≥ d₀(ε) = max(28, ⌊Cℓ/(ε−Δα)⌋+1) で
@@ -95,7 +95,7 @@ B10 = ∂g₈/∂μ = −1 (記号確認)、Lc[9] = 50.1289445602… (9 項ミ�
 - verdicts 不消費。adoption-pending scratch の扱いは不変。
 - WIN/LOSS 判定は chain-owner 専権 (本セッションは無関係)。
 - check.py / build.py 未実行 (PC 到達不可)。push は新規ファイルのみ
-  (K8122 アイテム・caps-slope-20261230 実験キット・本ログ) で
+  (K8123 アイテム・caps-slope-20261230 実験キット・本ログ) で
   generated/ と root README.md には触れていないため build 影響は
   items の追加のみ (次回 PC 到達時に build.py の再生成で吸収)。
 
