@@ -143,3 +143,22 @@ in the active 9399 kit; 413907 LOSS(2) @15M gate 8,618,186 / third
 reproducibility records expected). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+Takeover2 stake (0030z long-term lane, 2026-12-30, 00:38Z):
+bar-expired orphan takeover - the 1915z owner's last publish on this
+battery is ck1 9ca8c052 20:06:45Z (2/63 = 2 LOSS(2), WIN 0); the
+120-min bar expired 22:06Z, 2.5h+ silent, and the same owner's 6526
+battery was death-declared and taken over by the 2130z lane at
+21:50:12Z (901d9798), so the host is dead, not pausing. In-flight
+273873 + 413907 (r2 maxpar 2) were lost unpublished - resume-safe
+cold (no per-key raws published after ck1; skip-grep frontier
+clean). Pre-push re-check at main: no takeover2 claim or foreign
+publish on 12166 exists (list_commits since 20:06Z shows only
+6526/34848/9399/12124/12016/34070 activity). Bridge 33/33
+git-blob-SHA-1-exact, engine pins sha256-verified (jsreplay
+845856175d / third_impl 08ea958ff5 / keys-12166 b10d177c), k18cal
+TAKEOVER2 bracket + fixed audit + runner r3 relaunch to follow as
+the evidence commit. 12166 measurement ownership: 0030z lane; a
+foreign publish on this battery triggers yield. 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
