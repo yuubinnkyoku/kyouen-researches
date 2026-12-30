@@ -1058,3 +1058,18 @@
   final audit -> closure docs). 11x11 empty board UNKNOWN;
   verdicts NOT consumed; adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## 2026-12-30 1315z lane - 34848 takeover19 evidence
+
+- Bridge 195/195 exact (partial-bridge precedent; audit
+  script blob a66aef6f vs stale 2313z MANIFEST row noted);
+  engine pins sha256-verified. k18cal TAKEOVER19 bracket PASS
+  13:20:14Z (gate 2,794,769 node-exact x2, walls 16/16s;
+  third 3,206,199/1,825,665/66,792 clean). Fixed audit 60/60
+  PASS 0 FAIL. Runner r31 live 13:20:19Z (pid 16345, maxpar
+  2, STOP_AT_WIN, budget 100000s, single-instance /proc
+  verified): 623813 + 150622 cold, doubling as cross-wave
+  determinism witness vs the disclosed 47th-wave values.
+  60/62 = 60 LOSS(2), WIN 0. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
