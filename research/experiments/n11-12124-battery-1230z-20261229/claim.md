@@ -1462,3 +1462,19 @@ flight: 394133 + 382780 (r15 maxpar 2). 6 keys REMAINING:
 394133 382780 368205 347433 65987 54819. 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## ck38 (1950z long-term lane, r15, 2026-12-30, 20:29Z)
+
++394133 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+fresh-cold node-exact 5,250,272 result=2, walls 63-68s; third
+A/B pair-identical result=2 nodes 6,089,544 ttHits 3,333,472
+clean; legal PASS) + 382780 LOSS(2) @15M standard clean (gate
+pp1-pp4 4/4 fresh-cold node-exact 3,724,197 result=2, walls
+44-47s; third A/B pair-identical result=2 nodes 4,280,885
+ttHits 2,411,126 clean; legal PASS) -> 59/63 raw-published,
+59 LOSS(2), WIN 0. Fixed audit 59/59 PASS 0 FAIL
+(audit-ck38-1950z.log). In flight: 368205 + 347433 (r15 maxpar
+2). 4 keys REMAINING: 368205 347433 65987 54819. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
