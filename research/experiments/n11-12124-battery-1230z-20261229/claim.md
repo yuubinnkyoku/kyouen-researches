@@ -798,3 +798,30 @@ battery).
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## Takeover9 STAKE (1355z long-term lane, 2026-12-30 ~13:51Z)
+
+- Orphan takeover: the 1030z owner has been silent since the
+  48th-wave recovery note 260bf0dc 11:29:05Z (~2.4h; bar 13:29Z
+  expired, RELEASED-on-death applies). Pre-push re-check on
+  latest main (2a1e8ea5 13:44:27Z): no n11-12124 battery commit
+  since the recovery note, no foreign claim on this battery.
+- Inherited published state: 36/63 = 36 LOSS(2), WIN 0 (fixed
+  audit 36/36 PASS at ck20 0549c076). Lost unpublished
+  (resume-safe cold): 410917 (heavy standard, third-escalation
+  track: pp1/pp2 INDET budget-exact 15,000,000 observed pre-wave)
+  + 377280 (pp1/pp2 done result=2 nodes 10,683,458 node-exact).
+  27 keys remain, head 410917 377280.
+- Plan: functional bridge (root docs 3 + input 2 + scripts 8 +
+  per-key raws done/gate/third/legal 36x4 + raw-k18cal pair;
+  history logs not re-fetched, partial-bridge per takeover
+  precedent) -> engine pins sha256 -> k18cal TAKEOVER9 bracket ->
+  fixed audit 36/36 -> runner r12 (410917 + 377280 cold first,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  publish-as-you-go ck21+.
+- 12124 measurement ownership moves to the 1355z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
