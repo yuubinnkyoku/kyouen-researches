@@ -74,6 +74,11 @@
    "gate": "X14_lambda",
    "pass": true,
    "detail": "|g_7 lambda-free part - lambda| = 1.36e-75; 9-term |T-m9| <= 3/d^8 and |R8*d^7 - lambda| <= 3/d on 5 pts d<=2e4 (d=1000..20000)"
+  },
+  {
+   "gate": "X15_mu",
+   "pass": true,
+   "detail": "|g_8 mu-free part - mu| = 2.69e-74; 10-term |T-m10| <= 3/d^9 and |R9*d^8 - mu| <= 3/d on 4 pts d<=1e4 (d=1000..10000)"
   }
  ],
  "all_pass": true,
@@ -99,5 +104,6 @@
  "kappa_observed": "-1.5525 (R7*d^6 at d=1e5; superseded by X13)",
  "kappa_num": "-1.5523949800617599790404750255445916699682083775782393517236040058733751343218208",
  "lambda_num": "-2.0402605255431430191494105745971940432802276427134284477168667935845189189864212",
- "next_coeff_observed": "-2.55 (R9*d^8 tail at d<=1e4; mu observation only)"
+ "mu_num": "-2.5500406334547005464822181384450434410403129130172100782365899982994503199985316",
+ "next_coeff_observed": "-2.84 (R9*d^8 - mu tail at d<=5e3; nu observation only)"
 }

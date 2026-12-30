@@ -19,6 +19,8 @@
 #       + 8-term model residuals <= 3/d^7 + R7*d^6 -> kappa (<= 3/d) on d <= 5e4
 #   X14 lambda closed form: g_7 equation vanishes (B9 = d g_7/d lambda = -1 exact)
 #       + 9-term model residuals <= 3/d^8 + R8*d^7 -> lambda (<= 3/d) on d <= 2e4
+#   X15 mu closed form: g_8 equation vanishes (B10 = d g_8/d mu = -1 exact)
+#       + 10-term model residuals <= 3/d^9 + R9*d^8 -> mu (<= 3/d) on d <= 1e4
 import sys, json, math, time, hashlib, os
 from fractions import Fraction
 from decimal import Decimal, getcontext, ROUND_CEILING, ROUND_FLOOR
@@ -759,6 +761,281 @@ def g7_num(al, ta, ga, de, ep, ze, th, ka, e):
         -5233001*e
     )/(696729600*al**8)
 
+
+def mu_cf(e):
+    num = (
+           -1572728166912*e**18
+           +26736378837504*e**17
+           -209174733579008*e**16
+           +994698427126528*e**15
+           -3190302865822400*e**14
+           +7200976563035840*e**13
+           -11436056320532992*e**12
+           +11904717786102272*e**11
+           -5311731225159962*e**10
+           -6430590831701318*e**9
+           +16343844530767231*e**8
+           -18637877401842735*e**7
+           +13925976023627511*e**6
+           -7273598226525831*e**5
+           +2652265061124173*e**4
+           -647224608135709*e**3
+           +95352810093143*e**2
+           -6430855471335*e
+    )
+    den = (
+           +713451110400*e**17
+           -12128668876800*e**16
+           +97029351014400*e**15
+           -485146755072000*e**14
+           +1698013642752000*e**13
+           -4414835471155200*e**12
+           +8829670942310400*e**11
+           -13875197195059200*e**10
+           +17343996493824000*e**9
+           -17343996493824000*e**8
+           +13875197195059200*e**7
+           -8829670942310400*e**6
+           +4414835471155200*e**5
+           -1698013642752000*e**4
+           +485146755072000*e**3
+           -97029351014400*e**2
+           +12128668876800*e
+           -713451110400
+    )
+    return num/den
+
+
+def g8_num(al, ta, ga, de, ep, ze, th, ka, lm, e):
+    return (
+        -3071734701*al**9*e
+        +912159401*al**8*e
+        -549694800*al**7*ta*e
+        -336743520*al**7*ga*e
+        -210107520*al**7*de*e
+        -133781760*al**7*ep*e
+        -87091200*al**7*ze*e
+        -58060800*al**7*th*e
+        -2090188800*al**7*ka*e
+        +5573836800*al**7*ka
+        +1393459200*al**7*lm*e
+        -2786918400*al**7*lm
+        +3529153500*al**7*e
+        +336743520*al**6*ta**2*e
+        +420215040*al**6*ta*ga*e
+        +267563520*al**6*ta*de*e
+        +174182400*al**6*ta*ep*e
+        +116121600*al**6*ta*ze*e
+        +4180377600*al**6*ta*th*e
+        -11147673600*al**6*ta*th
+        -2786918400*al**6*ta*ka*e
+        +5573836800*al**6*ta*ka
+        -3737098000*al**6*ta*e
+        +133781760*al**6*ga**2*e
+        +174182400*al**6*ga*de*e
+        +116121600*al**6*ga*ep*e
+        +4180377600*al**6*ga*ze*e
+        -11147673600*al**6*ga*ze
+        -2786918400*al**6*ga*th*e
+        +5573836800*al**6*ga*th
+        -2038115520*al**6*ga*e
+        +58060800*al**6*de**2*e
+        +4180377600*al**6*de*ep*e
+        -11147673600*al**6*de*ep
+        -2786918400*al**6*de*ze*e
+        +5573836800*al**6*de*ze
+        -1164159360*al**6*de*e
+        -1393459200*al**6*ep**2*e
+        +2786918400*al**6*ep**2
+        -711244800*al**6*ep*e
+        -474163200*al**6*ze*e
+        -348364800*al**6*th*e
+        +232243200*al**6*ka*e
+        +934274500*al**6*e
+        -210107520*al**5*ta**3*e
+        -401345280*al**5*ta**2*ga*e
+        -261273600*al**5*ta**2*de*e
+        -174182400*al**5*ta**2*ep*e
+        -6270566400*al**5*ta**2*ze*e
+        +16721510400*al**5*ta**2*ze
+        +4180377600*al**5*ta**2*th*e
+        -8360755200*al**5*ta**2*th
+        +3057173280*al**5*ta**2*e
+        -261273600*al**5*ta*ga**2*e
+        -348364800*al**5*ta*ga*de*e
+        -12541132800*al**5*ta*ga*ep*e
+        +33443020800*al**5*ta*ga*ep
+        +8360755200*al**5*ta*ga*ze*e
+        -16721510400*al**5*ta*ga*ze
+        +3492478080*al**5*ta*ga*e
+        -6270566400*al**5*ta*de**2*e
+        +16721510400*al**5*ta*de**2
+        +8360755200*al**5*ta*de*ep*e
+        -16721510400*al**5*ta*de*ep
+        +2133734400*al**5*ta*de*e
+        +1422489600*al**5*ta*ep*e
+        +1045094400*al**5*ta*ze*e
+        -696729600*al**5*ta*th*e
+        -1528586640*al**5*ta*e
+        -58060800*al**5*ga**3*e
+        -6270566400*al**5*ga**2*de*e
+        +16721510400*al**5*ga**2*de
+        +4180377600*al**5*ga**2*ep*e
+        -8360755200*al**5*ga**2*ep
+        +1066867200*al**5*ga**2*e
+        +4180377600*al**5*ga*de**2*e
+        -8360755200*al**5*ga*de**2
+        +1422489600*al**5*ga*de*e
+        +1045094400*al**5*ga*ep*e
+        -696729600*al**5*ga*ze*e
+        -873119520*al**5*ga*e
+        +522547200*al**5*de**2*e
+        -696729600*al**5*de*ep*e
+        -533433600*al**5*de*e
+        -355622400*al**5*ep*e
+        -261273600*al**5*ze*e
+        +174182400*al**5*th*e
+        +194386122*al**5*e
+        +133781760*al**4*ta**4*e
+        +348364800*al**4*ta**3*ga*e
+        +232243200*al**4*ta**3*de*e
+        +8360755200*al**4*ta**3*ep*e
+        -22295347200*al**4*ta**3*ep
+        -5573836800*al**4*ta**3*ze*e
+        +11147673600*al**4*ta**3*ze
+        -2328318720*al**4*ta**3*e
+        +348364800*al**4*ta**2*ga**2*e
+        +25082265600*al**4*ta**2*ga*de*e
+        -66886041600*al**4*ta**2*ga*de
+        -16721510400*al**4*ta**2*ga*ep*e
+        +33443020800*al**4*ta**2*ga*ep
+        -4267468800*al**4*ta**2*ga*e
+        -8360755200*al**4*ta**2*de**2*e
+        +16721510400*al**4*ta**2*de**2
+        -2844979200*al**4*ta**2*de*e
+        -2090188800*al**4*ta**2*ep*e
+        +1393459200*al**4*ta**2*ze*e
+        +1746239040*al**4*ta**2*e
+        +8360755200*al**4*ta*ga**3*e
+        -22295347200*al**4*ta*ga**3
+        -16721510400*al**4*ta*ga**2*de*e
+        +33443020800*al**4*ta*ga**2*de
+        -2844979200*al**4*ta*ga**2*e
+        -4180377600*al**4*ta*ga*de*e
+        +2786918400*al**4*ta*ga*ep*e
+        +2133734400*al**4*ta*ga*e
+        +1393459200*al**4*ta*de**2*e
+        +1422489600*al**4*ta*de*e
+        +1045094400*al**4*ta*ep*e
+        -696729600*al**4*ta*ze*e
+        -820286544*al**4*ta*e
+        -1393459200*al**4*ga**4*e
+        +2786918400*al**4*ga**4
+        -696729600*al**4*ga**3*e
+        +1393459200*al**4*ga**2*de*e
+        +711244800*al**4*ga**2*e
+        +1045094400*al**4*ga*de*e
+        -696729600*al**4*ga*ep*e
+        -647498880*al**4*ga*e
+        -348364800*al**4*de**2*e
+        -431665920*al**4*de*e
+        -211921920*al**4*ep*e
+        +141281280*al**4*ze*e
+        +162087534*al**4*e
+        -87091200*al**3*ta**5*e
+        -290304000*al**3*ta**4*ga*e
+        -10450944000*al**3*ta**4*de*e
+        +27869184000*al**3*ta**4*de
+        +6967296000*al**3*ta**4*ep*e
+        -13934592000*al**3*ta**4*ep
+        +1778112000*al**3*ta**4*e
+        -20901888000*al**3*ta**3*ga**2*e
+        +55738368000*al**3*ta**3*ga**2
+        +27869184000*al**3*ta**3*ga*de*e
+        -55738368000*al**3*ta**3*ga*de
+        +4741632000*al**3*ta**3*ga*e
+        +3483648000*al**3*ta**3*de*e
+        -2322432000*al**3*ta**3*ep*e
+        -1778112000*al**3*ta**3*e
+        +13934592000*al**3*ta**2*ga**3*e
+        -27869184000*al**3*ta**2*ga**3
+        +5225472000*al**3*ta**2*ga**2*e
+        -6967296000*al**3*ta**2*ga*de*e
+        -3556224000*al**3*ta**2*ga*e
+        -2612736000*al**3*ta**2*de*e
+        +1741824000*al**3*ta**2*ep*e
+        +1618747200*al**3*ta**2*e
+        -2322432000*al**3*ta*ga**3*e
+        -2612736000*al**3*ta*ga**2*e
+        +3483648000*al**3*ta*ga*de*e
+        +2158329600*al**3*ta*ga*e
+        +1059609600*al**3*ta*de*e
+        -706406400*al**3*ta*ep*e
+        -769532400*al**3*ta*e
+        +580608000*al**3*ga**3*e
+        +529804800*al**3*ga**2*e
+        -706406400*al**3*ga*de*e
+        -513021600*al**3*ga*e
+        -179625600*al**3*de*e
+        +119750400*al**3*ep*e
+        +149082060*al**3*e
+        +58060800*al**2*ta**6*e
+        +12541132800*al**2*ta**5*ga*e
+        -33443020800*al**2*ta**5*ga
+        -8360755200*al**2*ta**5*de*e
+        +16721510400*al**2*ta**5*de
+        -1422489600*al**2*ta**5*e
+        -20901888000*al**2*ta**4*ga**2*e
+        +41803776000*al**2*ta**4*ga**2
+        -5225472000*al**2*ta**4*ga*e
+        +3483648000*al**2*ta**4*de*e
+        +1778112000*al**2*ta**4*e
+        +6967296000*al**2*ta**3*ga**2*e
+        +5225472000*al**2*ta**3*ga*e
+        -3483648000*al**2*ta**3*de*e
+        -2158329600*al**2*ta**3*e
+        -5225472000*al**2*ta**2*ga**2*e
+        -3178828800*al**2*ta**2*ga*e
+        +2119219200*al**2*ta**2*de*e
+        +1539064800*al**2*ta**2*e
+        +2119219200*al**2*ta*ga**2*e
+        +1077753600*al**2*ta*ga*e
+        -718502400*al**2*ta*de*e
+        -596328240*al**2*ta*e
+        -359251200*al**2*ga**2*e
+        -156600000*al**2*ga*e
+        +104400000*al**2*de*e
+        +97219700*al**2*e
+        -2090188800*al*ta**7*e
+        +5573836800*al*ta**7
+        +9754214400*al*ta**6*ga*e
+        -19508428800*al*ta**6*ga
+        +1219276800*al*ta**6*e
+        -4877107200*al*ta**5*ga*e
+        -1828915200*al*ta**5*e
+        +6096384000*al*ta**4*ga*e
+        +1854316800*al*ta**4*e
+        -4944844800*al*ta**3*ga*e
+        -1257379200*al*ta**3*e
+        +2514758400*al*ta**2*ga*e
+        +548100000*al*ta**2*e
+        -730800000*al*ta*ga*e
+        -139230000*al*ta*e
+        +92820000*al*ga*e
+        +15699003*al*e
+        -1393459200*ta**8*e
+        +2786918400*ta**8
+        +928972800*ta**7*e
+        -1625702400*ta**6*e
+        +1977937920*ta**5*e
+        -1676505600*ta**4*e
+        +974400000*ta**3*e
+        -371280000*ta**2*e
+        +83728016*ta*e
+        -8485967*e
+    )/(1393459200*al**9)
+
+
 lam80 = lambda_cf(e80)
 g7v = g7_num(al, ta, ga, de, ep, ze, th80, ka80, e80)
 x14 = abs(g7v - lam80) < Decimal("1e-50")
@@ -782,6 +1059,39 @@ det14.append(f"9-term |T-m9| <= 3/d^8 and |R8*d^7 - lambda| <= 3/d on "
              f"{len(r9)} pts d<=2e4 (d={r9[0]}..{r9[-1]})")
 gate("X14_lambda", x14, "; ".join(det14))
 
+# ---------- X15: mu closed form ----------
+# (a) the mu-free part of g_8 at the closed forms equals mu
+#     (225-term polynomial / (1393459200*alpha^9), machine-generated);
+# (b) 10-term model residuals <= 3/d^9 on the reliable grid points d <= 1e4
+#     (gate range shrinks with each order: the T_grid loggamma noise floor
+#     grows like d^2; at d = 1e4 the noise already bends the R9*d^8 tail
+#     from nu = -2.84 to -2.63);
+# (c) 9-term residual R9 satisfies |R9*d^8 - mu| <= 3/d on the same
+#     points (algebraically identical to (b)); the residual tail gives
+#     the d^-9 coefficient observation nu ~ -2.84.
+mu80 = mu_cf(e80)
+g8v = g8_num(al, ta, ga, de, ep, ze, th80, ka80, lam80, e80)
+x15 = abs(g8v - mu80) < Decimal("1e-50")
+det15 = [f"|g_8 mu-free part - mu| = {float(abs(g8v-mu80)):.2e}"]
+r10 = []
+for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
+    dd = Decimal(ks)
+    if dd > 10000:
+        continue
+    Tv = Decimal(vs)
+    m10 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+           + th80/(dd**5) + ka80/(dd**6) + lam80/(dd**7) + mu80/(dd**8))
+    m9 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+          + th80/(dd**5) + ka80/(dd**6) + lam80/(dd**7))
+    if abs(Tv - m10) > Decimal(3)/(dd**9):
+        x15 = False
+    if abs((Tv - m9)*dd**8 - mu80) > Decimal(3)/dd:
+        x15 = False
+    r10.append(ks)
+det15.append(f"10-term |T-m10| <= 3/d^9 and |R9*d^8 - mu| <= 3/d on "
+             f"{len(r10)} pts d<=1e4 (d={r10[0]}..{r10[-1]})")
+gate("X15_mu", x15, "; ".join(det15))
+
 
 # ---------- summary ----------
 RESULTS["runtime_sec"] = round(time.time() - T0, 1)
@@ -794,7 +1104,8 @@ RESULTS["theta_num"] = str(th80)
 RESULTS["kappa_observed"] = "-1.5525 (R7*d^6 at d=1e5; superseded by X13)"
 RESULTS["kappa_num"] = str(ka80)
 RESULTS["lambda_num"] = str(lam80)
-RESULTS["next_coeff_observed"] = "-2.55 (R9*d^8 tail at d<=1e4; mu observation only)"
+RESULTS["mu_num"] = str(mu80)
+RESULTS["next_coeff_observed"] = "-2.84 (R9*d^8 - mu tail at d<=5e3; nu observation only)"
 with open(os.path.join(HERE, "output", "bt_verification.json"), "w") as f:
     json.dump(RESULTS, f, indent=1)
 print(f"\n{'ALL PASS' if RESULTS['all_pass'] else 'FAILURES PRESENT'} ({RESULTS['runtime_sec']}s)")
