@@ -633,19 +633,41 @@ owner's exclusive right.
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
 
-## Corrigendum + c2 cross-wave determinism witness (0355z lane, ~05:12Z)
+## ck16: 323428 FULL TWO-IMPL LOSS(2) RESOLUTION via 60M supp (0355z lane, ~05:27Z)
 
-- CORRECTION of the 44th-wave recovery note: only the c1 row
-  was published before the wave (0a41a3a0). The c2 row completed
-  locally 04:46:47Z but was NOT published before the env reset;
-  the recovery note's "c1/c2 published" wording was wrong for
-  c2. The supp60 skip-grep correctly detected this at relaunch
-  (c1 skip, c2 re-run).
-- c2 re-run COMPLETE 05:10:01Z: result=2, nodes=36,360,615,
-  wall=256s - node-exact reproduction of the wave-lost local c2
-  observation AND of the published c1 row. Cross-wave
-  determinism witness (the 361462/338544 41st-wave precedent).
-  gate60 now 2/4 node-exact LOSS(2); c3 in flight.
-- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
-  adoption-pending scratch; WIN/LOSS adjudication is the chain
-  owner's exclusive right.
+- The dedicated 323428 supp60 ladder session is COMPLETE
+  (cold ladder 04:09-04:38Z, supp60 04:38-05:23Z, one 44th-wave
+  recovery in between). Two-impl concordance for 323428
+  {9399, 12741} p188:
+  - GATE side (jsreplay): c1-c4 @60M all result=2, nodes
+    node-exact 36,360,615 4/4 (walls 256-257s, resolved under
+    budget) - the gate-side 60M confirmation the 12741-kit
+    record was missing (its one INDET-at-30M terminal row).
+  - THIRD side (third_impl): A60/B60 @60M pair-identical
+    (excl wall) result=2, nodes=44,228,329, ttHits=21,523,835,
+    ttOverwrites=40,034,025, clean - node-exact cross-kit
+    reproduction of the 12741 published supp60 record
+    (2026-12-26-1845z-323428-supp60-addendum.md).
+  - legal 104==104 both implementations.
+- Verdict consumption (disclosed): build_verdict_9399_gate60.py
+  (published, backward-compatible - verified byte-identical
+  output on the 17 pre-323428 rows, sha256 2947f08d) consumes
+  the 60M rows: 323428 -> cap=60000000 verdict=2 nodes=36,360,615
+  third_verdict=2 third_nodes=44,228,329 third_cap=60000000
+  pair=identical; 18 rows, 0 mismatches; the other 17 rows
+  byte-identical to the original builder's output.
+- audit_9399.py has no c-row branch (known limit, 8459
+  convention): manual two-impl verification above + this
+  disclosure. The fixed audit reads 323428 at the marker level
+  as an INDET-at-30M third-escalation record (capres=30M
+  res15=0, the 218829/660015/185861 pattern) - audit 18/18
+  PASS 0 FAIL (audit-ck323428-0355z.log). The done marker is
+  NOT rewritten (capres=30M stays; 496101/956122/810161
+  conventions).
+- Battery state: 18/63 done = 17 LOSS(2) @15M standard + 1
+  LOSS(2) via 60M supp escalation (323428), WIN 0. REMAINING 45
+  keys, r7-order head 280001 282898.
+- 9399 measurement ownership: 0355z lane; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
