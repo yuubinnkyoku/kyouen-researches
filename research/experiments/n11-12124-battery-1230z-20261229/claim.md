@@ -1320,3 +1320,36 @@ PASS 0 FAIL (audit-ck34-1633z.log). In flight: 413455 + 411983
 402318 394133 382780 368205 347433 65987 54819. 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+
+## 54th-wave recovery note (1633z long-term lane, 2026-12-30 ~17:30Z)
+
+- Env-reset wave struck between 17:28Z (ck34 part 2 push
+  6a24a2b1 succeeded) and 17:29:58Z (next local command found
+  the workspace wiped). Runner r14 (pid 24050, launched
+  17:01:59Z) is dead with the local kit.
+- Published state at wave: 52/63 done keys, ALL published
+  through ck34 6a24a2b1 (+413484 +413470 LOSS(2) @15M standard
+  clean; ck32 +392088 +380176 and ck33 +364711 +343048 before
+  that; each with gate 4/4 node-exact, third pair-identical
+  clean, legal PASS, fixed audit re-run PASS). No
+  completed-unpublished key was lost (publish-as-you-go held
+  through ck34; the 1036z immediate-publish lesson applied).
+- Lost unpublished, both resume-safe cold re-measurable:
+  413455 (gate pp1-pp4 done 17:21:58Z-17:25:01Z observed,
+  third phase, no done marker) + 411983 (launched 17:22:54Z,
+  gate phase). No raw rows published for either.
+- REMAINING 11 keys: 413455 411983 408853 192125 402318 394133
+  382780 368205 347433 65987 54819.
+- Plan: functional re-bridge from main (root docs 4 + input 2
+  + scripts 8 + per-key raws 52x4 + raw-k18cal pair 2 = 224
+  files, history logs not re-fetched, takeover2-11 precedent)
+  -> engine pins sha256 -> k18cal RECOVERY54 bracket -> fixed
+  audit 52/52 -> runner r15 relaunch (413455 + 411983 cold
+  first, maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  evidence publish -> publish-as-you-go ck35+.
+- 12124 measurement ownership: 1633z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
