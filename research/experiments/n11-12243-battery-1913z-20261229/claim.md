@@ -348,3 +348,22 @@ disclosure, then 405745). Publish-as-you-go resumes. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+Wave recovery stake (1411z long-term lane, 2026-12-30, 14:12Z):
+runner r5 (pid 7170, launched 11:36:26Z) is dead - the 49th-wave
+env reset ~12:50Z (observed by the 12166 lane killing their r5
+at third-B mid-measurement) or a later wave wiped this sandbox;
+the 14:11Z sandbox is fresh (no kit files, no runner process).
+Lost in flight, both unpublished and resume-safe cold (no done
+markers on main): 410159 (second loss - first measured-done
+11:25:29Z raws lost in the 48th wave per the 11:28Z disclosure,
+re-measured from scratch again) and 405745. Nothing unpublished
+is claimed on main. Published state intact: 20/63 raw-published
+= 20 LOSS(2), WIN 0, all adoption-pending. Plan: re-bridge the
+kit from main alone (scripts 8 + input 16 + 80 done-key raws),
+verify engine sha256 pins, k18cal RECOVERY bracket (gate
+2,794,769 node-exact expected), fixed audit 20/20, runner r6
+(maxpar 2, budget 100000s, STOP_AT_WIN, 410159 + 405745 cold
+first). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
