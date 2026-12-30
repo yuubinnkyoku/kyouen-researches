@@ -547,3 +547,14 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   + k18cal RECOVERY + audit 39/39 + runner r9 relaunch to
   follow. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 2026-12-30 2330z lane 41st-wave recovery evidence
+- Re-bridge 168/168 size-verified, pins 4/4. k18cal RECOVERY
+  bracket PASS 00:36:25Z (gate 2,794,769 node-exact x2,
+  third 3,206,199/1,825,665/66,792 clean; raw-k18cal pair
+  republished with the append). Fixed audit 39/39 PASS 0
+  FAIL. Runner r9 launched 00:36:35Z (maxpar 2, STOP_AT_WIN,
+  budget 100000s) on 361462 + 338544 cold (determinism
+  witnesses), then 412033 + 412014. 39/63 = 39 LOSS(2), WIN
+  0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

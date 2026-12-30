@@ -399,3 +399,32 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## 41st-wave recovery evidence (2330z lane, 2026-12-30 ~00:40Z)
+
+- Re-bridge complete: 168/168 files fetched from main (scripts
+  8 + input 2 + done-key raws 39x4 + raw-k18cal pair 2 +
+  claim/battery-log), all 158 raw sizes matched the main
+  listing; engine pins re-verified 4/4 (jsreplay 845856175d /
+  third_impl 08ea958ff5 / k18.csv ece228430f /
+  keys-12016 0417ff4f).
+- k18cal RECOVERY bracket PASS 00:36:25Z
+  (k18cal-recovery-41w-2330z.log): gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199 / 1,825,665 /
+  ttOverwrites 66,792 clean; rows appended to the raw-k18cal
+  pair (gate 5760->6480, third 1174->1321 bytes), republished
+  with this commit.
+- Fixed audit 39/39 PASS 0 FAIL (audit-recovery-41w-2330z.log).
+  24 keys remain, headed by the wave-loss determinism
+  witnesses 361462 + 338544, then the in-flight losses
+  412033 + 412014.
+- Runner r9 launched 00:36:35Z (runner-r9-2330z.log;
+  parallel_slice_12016.sh, budget 100000s, maxpar 2,
+  STOP_AT_WIN, setsid) on 361462 + 338544 cold first; /proc
+  scan verified single instance, 2 node gate processes on 2
+  cores. Per-key ck publishes to follow.
+- 12016 measurement ownership stays with the 2330z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
