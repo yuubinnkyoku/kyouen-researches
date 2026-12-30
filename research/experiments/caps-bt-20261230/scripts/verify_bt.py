@@ -13,6 +13,8 @@
 #   X9  threshold-condition coefficient equations vanish at closed forms (alpha..eta)
 #   X10 high-precision T(d) residuals <= 3/d^4 (closed-form 5-term model)
 #   X11 zeta closed form: g_4 equation vanishes + 6-term model residuals <= 3/d^5
+#   X12 theta closed form: g_5 equation vanishes (B = d g_5/d theta = -1 exact)
+#       + 7-term model residuals <= 2/d^6 + R6*d^5 -> theta (<= 2/d) on d <= 2e5
 import sys, json, math, time, hashlib, os
 from fractions import Fraction
 from decimal import Decimal, getcontext, ROUND_CEILING, ROUND_FLOOR
@@ -61,6 +63,7 @@ for k, v in td_ext_raw.items():
 # ---------- X0: manifest ----------
 x0 = True; det = []
 for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py",
+            "scripts/derive_order7.py",
             "output/td_d601_3000.json", "output/T_grid.json"]:
     p = os.path.join(HERE, rel)
     h = hashlib.sha256(open(p, "rb").read()).hexdigest()
@@ -71,7 +74,7 @@ for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py
         if r == rel: want = w
     if want != h:
         x0 = False; det.append(rel)
-gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "5 files ok")
+gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "6 files ok")
 
 # ---------- X1: table integrity ----------
 x1 = True
@@ -302,6 +305,115 @@ det11.append(f"6-term |T-model6| <= 3/d^5 on {len(r6)} pts d<=5e5 "
              f"(worst res*d^5 = {float(worst6):.4f})")
 gate("X11_zeta", x11, "; ".join(det11))
 
+
+# ---------- X12: theta closed form ----------
+# theta (d^-5 coefficient of T(d)) is fixed by the g_5 = 0 coefficient
+# equation once the L EM model is extended to x^6 (new pieces u^7, S3-B2,
+# S5 boundary, S7 integral; all contribute only at O(d^-6), so alpha..zeta
+# are unaffected).  scripts/derive_order7.py re-derives the whole chain
+# alpha..theta symbolically and proves B = d g_5 / d theta = -1 EXACTLY:
+# theta enters g_5 only through the explicit -theta term (Lc[6] and q[6]
+# are theta-free; theta reaches 1/t only at x^7), so the g_5 equation is
+# linear in theta with constant slope -1.
+# (a) g_5 vanishes at the full closed forms (Decimal, prec 60);
+# (b) 7-term model residuals <= 2/d^6 on the reliable grid points d <= 2e5;
+# (c) 6-term residual R6 satisfies |R6*d^5 - theta| <= 2/d on the same points.
+def theta_cf(e):
+    num = (-2465087504*e**10 - 14564858268*e**8 - 44899136*e**12
+           - 18072925859*e**6 - 3722150894*e**4 - 23754167*e
+           + 72490141*e**2 + 507017074*e**3 + 10758364321*e**5
+           + 19692333108*e**7 + 493890496*e**11 + 7367675568*e**9)
+    den = (-15328051200*e**8 - 1021870080*e**10 - 42918543360*e**6
+           - 30656102400*e**4 - 5109350400*e**2 - 92897280
+           + 1021870080*e + 15328051200*e**3 + 92897280*e**11
+           + 42918543360*e**5 + 30656102400*e**7 + 5109350400*e**9)
+    return num/den
+
+def g5_num(al, ta, ga, de, ep, ze, th, e):
+    return (
+        -701549*al**6*e
+        -1451520*al**6*th
+        +1451520*ta**5*e
+        -5806080*al*ta**3*ga*e
+        +2177280*al*ta**4*e
+        +4354560*al**2*ta*ga**2*e
+        +4354560*al**2*ta**2*de*e
+        -6531840*al**2*ta**2*ga*e
+        -60480*al**2*ta**3*e
+        -2903040*al**3*ga*de*e
+        +2177280*al**3*ga**2*e
+        -2903040*al**3*ta*ep*e
+        +4354560*al**3*ta*de*e
+        +120960*al**3*ta*ga*e
+        +90720*al**3*ta**2*e
+        +1451520*al**4*ze*e
+        -2177280*al**4*ep*e
+        -60480*al**4*de*e
+        -90720*al**4*ga*e
+        -139356*al**4*ta*e
+        +218862*al**5*e
+        -604800*ta**4*e
+        -2903040*ta**5
+        +1451520*al*ta**2*ga*e
+        -725760*al*ta**3*e
+        +11612160*al*ta**3*ga
+        -5806080*al*ta**4
+        -362880*al**2*ga**2*e
+        -725760*al**2*ta*de*e
+        +1088640*al**2*ta*ga*e
+        -8709120*al**2*ta*ga**2
+        +740880*al**2*ta**2*e
+        -8709120*al**2*ta**2*de
+        +17418240*al**2*ta**2*ga
+        +241920*al**3*ep*e
+        -362880*al**3*de*e
+        -493920*al**3*ga*e
+        +5806080*al**3*ga*de
+        -5806080*al**3*ga**2
+        -740880*al**3*ta*e
+        +5806080*al**3*ta*ep
+        -11612160*al**3*ta*de
+        +606333*al**4*e
+        -2903040*al**4*ze
+        +5806080*al**4*ep
+        +604800*ta**3*e
+        -725760*al*ta*ga*e
+        +544320*al*ta**2*e
+        +181440*al**2*de*e
+        -272160*al**2*ga*e
+        -370440*al**2*ta*e
+        +185220*al**3*e
+        -367920*ta**2*e
+        +147168*al*ga*e
+        -220752*al*ta*e
+        +112413*al**2*e
+        +124740*ta*e
+        +37422*al*e
+        -18125*e
+    )
+
+th80 = theta_cf(e80)
+g5v = g5_num(al, ta, ga, de, ep, ze, th80, e80)/(Decimal(1451520)*al**6)
+x12 = abs(g5v) < Decimal("1e-50")
+det12 = [f"|g_5| at closed forms = {float(abs(g5v)):.2e}"]
+r7 = []
+for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
+    dd = Decimal(ks)
+    if dd > 200000:
+        continue
+    Tv = Decimal(vs)
+    m7 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+          + th80/(dd**5))
+    if abs(Tv - m7) > Decimal(2)/(dd**6):
+        x12 = False
+    m6 = al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+    if abs((Tv - m6)*dd**5 - th80) > Decimal(2)/dd:
+        x12 = False
+    r7.append(ks)
+det12.append(f"7-term |T-m7| <= 2/d^6 and |R6*d^5 - theta| <= 2/d on "
+             f"{len(r7)} pts d<=2e5 (d={r7[0]}..{r7[-1]})")
+gate("X12_theta", x12, "; ".join(det12))
+
 # ---------- summary ----------
 RESULTS["runtime_sec"] = round(time.time() - T0, 1)
 RESULTS["td_anchors"] = {"10": 31, "601": 2063, "1279": 4393, "2548": 8754, "3000": 10307}
@@ -309,6 +421,8 @@ RESULTS["alpha_feasible_interval"] = "(4361/1269, 5282/1537)"
 RESULTS["first_collapse_D"] = 1279
 RESULTS["midpoint_mismatches"] = [1011, 1279, 2012, 2280, 2548]
 RESULTS["zeta_num"] = "-0.8690851431925038415877803891028923757631"
+RESULTS["theta_num"] = str(th80)
+RESULTS["kappa_observed"] = "-1.5525 (R7*d^6 at d=1e5; observation only)"
 with open(os.path.join(HERE, "output", "bt_verification.json"), "w") as f:
     json.dump(RESULTS, f, indent=1)
 print(f"\n{'ALL PASS' if RESULTS['all_pass'] else 'FAILURES PRESENT'} ({RESULTS['runtime_sec']}s)")

@@ -3,7 +3,7 @@
   {
    "gate": "X0_manifest",
    "pass": true,
-   "detail": "5 files ok"
+   "detail": "6 files ok"
   },
   {
    "gate": "X1_table",
@@ -13,7 +13,7 @@
   {
    "gate": "X2_exact_boundary",
    "pass": true,
-   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.5s"
+   "detail": "d=3..600 all + 18 spots, strict I(t-1)>0 & I(t)<0, bad=[], 1.9s"
   },
   {
    "gate": "X3_refutation",
@@ -59,10 +59,15 @@
    "gate": "X11_zeta",
    "pass": true,
    "detail": "max|g_4| at closed forms = 2.52e-77; 6-term |T-model6| <= 3/d^5 on 9 pts d<=5e5 (worst res*d^5 = 1.1615)"
+  },
+  {
+   "gate": "X12_theta",
+   "pass": true,
+   "detail": "|g_5| at closed forms = 4.66e-76; 7-term |T-m7| <= 2/d^6 and |R6*d^5 - theta| <= 2/d on 8 pts d<=2e5 (d=1000..200000)"
   }
  ],
  "all_pass": true,
- "runtime_sec": 1.8,
+ "runtime_sec": 2.2,
  "td_anchors": {
   "10": 31,
   "601": 2063,
@@ -79,5 +84,7 @@
   2280,
   2548
  ],
- "zeta_num": "-0.8690851431925038415877803891028923757631"
+ "zeta_num": "-0.8690851431925038415877803891028923757631",
+ "theta_num": "-1.1599352255067840011877042724835576594806330832219144489685995342197688067309485",
+ "kappa_observed": "-1.5525 (R7*d^6 at d=1e5; observation only)"
 }
