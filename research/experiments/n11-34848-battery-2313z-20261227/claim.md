@@ -1220,3 +1220,30 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## 45th-wave recovery evidence (0500z long-term lane, 2026-12-30 ~06:16Z)
+
+- Functional re-bridge 176/176 git-blob-SHA-1-exact
+  (scripts 8 + input 2 + done/gate/third 58x3 + raw-k18cal
+  pair 2; legal/slice/audit-history logs are published and
+  not functionally required - audit_34848.py reads only
+  done/gate/third/keys, measure_one regenerates legal
+  probes for new keys). Engine pins re-verified by
+  k18cal sha_pin (jsreplay 845856175d, third_impl
+  08ea958ff59c).
+- k18cal RECOVERY45-0500Z bracket PASS 06:14:50Z: gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes;
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (k18cal-recovery45-0500z.log; raw-k18cal pair
+  published with the new rows appended).
+- Fixed audit 58/58 PASS 0 FAIL (audit-recovery45-0500z.log);
+  REMAINING 4 keys: 623813 36389 257222 150622.
+- Runner r28 launched 06:14:59Z (pid 15974, budget
+  100000s, maxpar 2, STOP_AT_WIN, setsid; single instance
+  verified via /proc scan): 623813 + 36389 cold. 623813 is
+  the 30M-battery key (INDET-at-15M per r24/r25/r26
+  precedent; b1-b4 @30M ~44 min expected). 257222 and
+  150622 queue behind. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

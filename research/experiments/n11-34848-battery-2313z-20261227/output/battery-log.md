@@ -950,3 +950,14 @@
   verdicts NOT consumed; adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+## 2026-12-30 0500z lane - 34848 45th-wave recovery evidence
+
+- Re-bridge 176/176 blob-exact; k18cal RECOVERY45-0500Z
+  bracket PASS 06:14:50Z (gate 2,794,769 node-exact x2,
+  third 3,206,199/1,825,665/66,792 clean); fixed audit
+  58/58 PASS 0 FAIL; runner r28 launched 06:14:59Z
+  (maxpar 2, STOP_AT_WIN, 623813 + 36389 cold, then
+  257222, 150622). 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
