@@ -1095,3 +1095,30 @@ battery).
   empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## ck28 + ck29 (1520z lane, r13, 2026-12-30 ~16:04Z) - RESULT
+
+- ck28: +407978 LOSS(2) @15M standard clean: gate pp1-pp4 4/4
+  fresh-cold node-exact 4,238,862 result=2 (walls 50/51/49/49s
+  solo), third A/B pair-identical 4,907,565 nodes result=2
+  clean (ttHits 2,728,324, ttOverwrites 859,715), legal
+  derived 109 = expected 109, KEY_DONE capres=15M res15=2
+  (done/gate/third/legal raws + slice-407978.log).
+- ck29: +295829 LOSS(2) @15M standard clean: gate pp1-pp4 4/4
+  fresh-cold node-exact 3,957,130 result=2 (walls 48/46/46/47s
+  solo), third A/B pair-identical 4,608,193 nodes result=2
+  clean (ttHits 2,490,308, ttOverwrites 639,737), legal
+  derived 106 = expected 106, KEY_DONE capres=15M res15=2
+  (done/gate/third/legal raws + slice-295829.log).
+- Fixed audit re-run: done-keys=44 PASS=44 FAIL=0 (appended to
+  audit-takeover10-1520z.log). REMAINING 19 keys: 410917 400892
+  392088 380176 364711 343048 413484 413470 413455 411983
+  408853 192125 402318 394133 382780 368205 347433 65987
+  54819.
+- Runner r13 continues (410917 30M battery b4 in flight, 400892
+  launched 16:01:45Z, maxpar 2, STOP_AT_WIN). Pre-push
+  re-check: no foreign publish on this battery since 8fc09134.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
