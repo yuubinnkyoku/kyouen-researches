@@ -1,0 +1,123 @@
+{
+  "direct_board_quadruples": 22626,
+  "direct_board_sizes": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      4,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "direct_circular_quads": 1493,
+  "histogram_recovery_checks": 1346,
+  "large_board": [
+    1000000000003,
+    1000000000017
+  ],
+  "large_board_results": {
+    "1105": {
+      "bilinear_local_coeffs": [
+        7800656,
+        594092,
+        594092,
+        35968
+      ],
+      "classes_at_least_3": 9,
+      "classes_at_least_4": 9,
+      "max_points": 32,
+      "stable_anchor": 66,
+      "total_quads": "35967999997159768000052295568"
+    },
+    "25/9": {
+      "bilinear_local_coeffs": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "classes_at_least_3": 4,
+      "classes_at_least_4": 0,
+      "max_points": 3,
+      "stable_anchor": 3,
+      "total_quads": "0"
+    },
+    "5/2": {
+      "bilinear_local_coeffs": [
+        4,
+        32,
+        32,
+        70
+      ],
+      "classes_at_least_3": 1,
+      "classes_at_least_4": 1,
+      "max_points": 8,
+      "stable_anchor": 3,
+      "total_quads": "70000000001044000000000452"
+    },
+    "65": {
+      "bilinear_local_coeffs": [
+        16704,
+        6608,
+        6608,
+        1820
+      ],
+      "classes_at_least_3": 1,
+      "classes_at_least_4": 1,
+      "max_points": 16,
+      "stable_anchor": 16,
+      "total_quads": "1819999999991375999999913748"
+    }
+  },
+  "radii": [
+    "1/8",
+    "1/2",
+    "1",
+    "5/4",
+    "2",
+    "5/2",
+    "13/4",
+    "65/18",
+    "4",
+    "65/16",
+    "17/4",
+    "221/50",
+    "9/2",
+    "85/18",
+    "5",
+    "85/16",
+    "25/4",
+    "13/2",
+    "425/64",
+    "8",
+    "17/2",
+    "37/4",
+    "10",
+    "25/2",
+    "13",
+    "37/2",
+    "85/4",
+    "65/2",
+    "85/2",
+    "65"
+  ],
+  "radius_board_checks": 180,
+  "triple_method_checks": 600
+}
