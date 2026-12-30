@@ -236,6 +236,18 @@ hold in this battery (491646, 492458, 491998, 492493, 442621,
 alive (pid 872); 423000 + 492554 in flight; 35 keys
 remaining.
 
+## Checkpoint 10 (2054z, 2025z long-term lane)
+
+31/63 done, all LOSS(2), fixed audit 31/31 PASS 0 FAIL. New:
+423000 (gate 4/4 node-exact 4,790,808; third pair
+5,606,262/5,606,262 clean; legal 111), 492532 (7,819,403;
+9,146,721/9,146,721; legal 111), 492295 (4,452,622;
+5,161,809/5,161,809; legal 96), all @15M standard clean. 0 WIN
+rows, STOP_AT_WIN not triggered. 492554 is the battery's
+second 30M-battery key (15M gate 4/4 INDET budget-exact, 30M
+b1-b4 in progress). Runner r4 alive (pid 872); 490303 in
+flight; 32 keys remaining.
+
 14672 measurement ownership: 2025z lane (takeover2); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
