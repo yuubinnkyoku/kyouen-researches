@@ -983,3 +983,31 @@
   verdicts NOT consumed; adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+## 2026-12-30 0955z lane - 34848 takeover18 (bar-expired orphan takeover)
+
+- 0500z owner silent since ck64 15330671 06:32:09Z (~3.3h;
+  120-min bar expired ~08:32Z, RELEASED-on-death; no recovery
+  note after the 46th env-reset wave). Takeover18 stake
+  82aa07fa 09:58Z (claim-first, no competing claim; latest
+  main re-checked pre-push).
+- Bridge functional 195/195 git-blob-SHA-1-exact (scripts 8 +
+  input 2 + root docs 3 + done/gate/third 60x3 + raw-k18cal
+  pair 2; history audit/slice/runner logs not re-fetched,
+  partial-bridge per takeover2-17 precedent). Engine pins
+  re-verified by k18cal sha_pin (jsreplay 845856175d,
+  third_impl 08ea958ff59c).
+- k18cal TAKEOVER18 bracket PASS 10:09:21Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 14/14s
+  solo); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean (k18cal-takeover18-0955z.log; raw-k18cal
+  pair updated with the new rows appended).
+- Fixed audit 60/60 PASS 0 FAIL (audit-takeover18-0955z.log);
+  REMAINING 2 keys: 623813 (30M-battery key, INDET-at-15M per
+  r24/r25/r26/r28 precedent), 150622 (standard).
+- Runner r29 launched 10:09:37Z (pid 18339, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid, single instance verified
+  via /proc scan): 623813 + 150622 cold. 60/62 = 60 LOSS(2),
+  WIN 0. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
