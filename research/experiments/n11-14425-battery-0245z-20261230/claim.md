@@ -109,3 +109,16 @@ viable_rank 223 = 14425@63 from-scratch battery.
   both engines. In flight: 466810 (cold dual), 483987. 11x11 UNKNOWN;
   verdicts NOT consumed; adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## ck3 addendum (0245z lane, 2026-12-30 03:34Z)
+
+- 6/63 done, 6 LOSS(2), WIN 0. 466810 LOSS(2) @15M standard clean
+  cold (gate 9,674,585 4/4 res=2; third A/B pair-identical
+  11,604,586 clean; legal 104) - dual-key wave complete: 5/5 dual
+  keys measured, all LOSS(2) (3 cross-kit node-exact + 2 first
+  cold). 483987 LOSS(2) @15M standard clean cold, first
+  single-service key (gate 9,476,024 4/4 res=2; third A/B
+  pair-identical 11,378,100 clean; legal 114). Fixed audit 6/6 PASS
+  0 FAIL. In flight: 485143, 486158. 11x11 UNKNOWN; verdicts NOT
+  consumed; adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
