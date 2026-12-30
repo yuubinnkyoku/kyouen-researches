@@ -428,3 +428,26 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck24 (2330z lane, 2026-12-30 ~00:47Z) - RESULTS
+
+- +361462 LOSS(2) @15M standard clean - 41st-wave determinism
+  witness: the cold re-measure reproduces the wave-lost local
+  KEY_DONE observation (00:13:28Z capres=15000000 res15=2)
+  at the result level across waves. Gate pp1-pp4 node-exact
+  6,033,344 4/4 result=2, third A/B pair-identical 7,048,403
+  / 3,748,446 clean, legal 105=105.
+- +338544 LOSS(2) @15M standard clean - 41st-wave determinism
+  witness: reproduces the wave-lost local KEY_DONE observation
+  (00:15:41Z capres=15000000 res15=2). Gate pp1-pp4
+  node-exact 6,084,704 4/4 result=2, third A/B pair-identical
+  7,127,047 / 3,736,204 clean, legal 114=114.
+- Fixed audit 41/41 PASS 0 FAIL (audit-ck24-2330z.log). ->
+  41/63 = 41 LOSS(2), WIN 0. 22 keys remain; runner r9
+  continues on 412033 + 412014 (the wave in-flight losses,
+  launched 00:43:16Z / 00:43:24Z, maxpar 2).
+- 12016 measurement ownership stays with the 2330z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

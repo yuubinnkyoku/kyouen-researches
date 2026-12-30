@@ -558,3 +558,14 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   witnesses), then 412033 + 412014. 39/63 = 39 LOSS(2), WIN
   0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+
+## 2026-12-30 2330z lane ck24
+- +361462 LOSS(2) @15M clean (gate 6,033,344 4/4, third
+  7,048,403 pair-identical, legal 105) and +338544 LOSS(2)
+  @15M clean (gate 6,084,704 4/4, third 7,127,047
+  pair-identical, legal 114) - both 41st-wave determinism
+  witnesses, reproducing the wave-lost KEY_DONE observations
+  at the result level. Audit 41/41 PASS. -> 41/63 = 41
+  LOSS(2), WIN 0. Runner r9 on 412033 + 412014. 11x11
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch.
