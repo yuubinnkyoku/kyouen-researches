@@ -1433,3 +1433,16 @@ the same cap). Fixed audit 54/54 PASS 0 FAIL
 368205 347433 65987 54819. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+## ck36 (1950z long-term lane, r15, 2026-12-30, 20:18Z)
+
++192125 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+fresh-cold node-exact 5,795,894 result=2, walls 68-72s; third
+A/B pair-identical result=2 nodes 6,786,398 ttHits 3,678,567
+clean; legal 104=104 PASS) -> 55/63 raw-published, 55 LOSS(2),
+WIN 0. Fixed audit 55/55 PASS 0 FAIL (audit-ck36-1950z.log).
+In flight: 408853 (gate phase, walls ~2min/pass) + 402318
+(r15 maxpar 2). 8 keys REMAINING: 408853 402318 394133 382780
+368205 347433 65987 54819. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
