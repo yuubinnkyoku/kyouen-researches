@@ -1,0 +1,66 @@
+box: VLO=1.718281828459045312840203223459  DV~1.071e-160  KE=3.254397159337  Clp=3.930000000009
+deg NLw1=(d:42,v:36) DLw1=(d:42,v:36)  NLw2=(d:42,v:36) DLw2=(d:42,v:36) (6s)
+deg NR1=(d:85,v:76) DR1=(d:86,v:75)  NR2=(d:85,v:76) DR2=(d:86,v:75) (14s)
+deg Gm0UB.num=(d:17,v:12) (14s)
+scanning 617 x 5 points x 2 tiers (float, piecewise)...
+tier1: sup(-d*R3m1) = 0.50082993 at d=28
+tier2: sup(-d*R3m2) = 0.46415519 at d=28
+sup d*delta^-_1 = 0.68353119   sup d*delta^-_2 = 0.68353120
+c01 = 51/100 (0.5100)   c02 = 47/100 (0.4700)   [18s]
+
+-- factor positivity (strict) --
+PASS factor>0:d  deg(d=1,v=0) coeffs checked 2: {'const': 2} (0s) 
+PASS factor>0:d - 1  deg(d=1,v=0) coeffs checked 2: {'const': 2} (0s) 
+PASS factor>0:d - 2  deg(d=1,v=0) coeffs checked 2: {'const': 2} (0s) 
+PASS factor>0:v  deg(d=0,v=1) coeffs checked 1: {'magnitude': 1} (0s) 
+PASS factor>0:2*v  deg(d=0,v=1) coeffs checked 1: {'magnitude': 1} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + 3*v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 + d*v + d + 12*v**2 - 3*v - 2  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + d*v + d + 6*v**2 - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + d*v + d + 6*v**2 - v - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 + d*v + d + 12*v**2 - 2*v - 2  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + 3*d*v + d + 6*v**2 - 2*v - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 6*d*v**2 + d*v + d - 8*v  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 6*d*v**2 + 3*d*v + d - 8*v  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**3*v**2 - 14*d**2*v**2 + d**2*v + d**2 + 12*d*v**2 - 11*  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS factor>0:4*d**3*v**2 - 10*d**2*v**2 + d**2*v + d**2 + 6*d*v**2 - 8*d*  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS factor>0:4*d**2*v**2 - 6*d*v**2 + d*v + d - 6*v/5  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 6*d*v**2 + 3*d*v + d - 6*v/5  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**3*v**2 - 14*d**2*v**2 + d**2*v + d**2 + 12*d*v**2 - 21*  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS factor>0:4*d**3*v**2 - 10*d**2*v**2 + d**2*v + d**2 + 6*d*v**2 - 6*d*  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + 5*v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 - d*v + d + 12*v**2 - v - 2  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 - d*v + d + 6*v**2 + 2*v - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d*v**2 - 6*d*v - 6*v**2 + v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS factor>0:4*d**3*v**2 - 14*d**2*v**2 + d**2*v + d**2 + 12*d*v**2 - 12*  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS E0:Clp<4 (A' valid: 4/d >= (Cl+KE/d^8)/d for d>=28)  Clp=393/100+KE/28^8=TRUE < 4
+PASS E1a:c01+KE/28^8<3/5 (B1 region kills exceptions)  c01=51/100: TRUE < 3/5
+PASS E1b:c02+KE/28^8<3/5 (B2 region nonempty)  c02=47/100: TRUE < 3/5
+
+-- Gm0 (M' <= 0 on tier-1 window) --
+PASS Gm0:sup M' <= Gm0UB <= 0  deg(d=17,v=12) coeffs checked 18: {'magnitude': 18} (0s) den {ALN,BLN,AB1,BB1,3} all factor-gated > 0
+
+-- delta^- gates --
+PASS Gd0m1:delta^-_1 >= 0 (NLw1-DLw1)  deg(d=41,v=36) coeffs checked 42: {'magnitude': 42} (2s) 
+PASS Gd0m2:delta^-_2 >= 0 (NLw2-DLw2)  deg(d=41,v=36) coeffs checked 42: {'magnitude': 42} (2s) 
+PASS Gd1bm1:d*delta^-_1 <= 7/10  deg(d=42,v=36) coeffs checked 43: {'magnitude': 43} (2s) 
+PASS Gd1bm2:d*delta^-_2 <= 7/10  deg(d=42,v=36) coeffs checked 43: {'magnitude': 43} (2s) 
+PASS G1cm1:lim d*delta^- = (2v+1)/(4v) [identity]  deg(Nd)=41, deg(DLw)=42; exact symbolic 4v*c_k==(2v+1)*c_k1
+PASS G1cm2:lim d*delta^- = (2v+1)/(4v) [identity]  deg(Nd)=41, deg(DLw)=42; exact symbolic 4v*c_k==(2v+1)*c_k1
+
+-- main gates --
+PASS Gmain1:d*R3m1 >= -c01 (c01=51/100)  deg(d=86,v=76) coeffs checked 87: {'magnitude': 87} (21s) 
+PASS Gmain2:d*R3m2 >= -c02 (c02=47/100)  deg(d=86,v=76) coeffs checked 87: {'magnitude': 87} (22s) 
+sample d=28: Llow1=1.0244118281 R3m1=-0.0178867833 | Llow2=1.0244118286 R3m2=-0.0165769712
+sample d=28: Llow1=1.0244118281 R3m1=-0.0178867833 | Llow2=1.0244118286 R3m2=-0.0165769712
+sample d=29: Llow1=1.0235221698 R3m1=-0.0171771353 | Llow2=1.0235221703 R3m2=-0.0159577595
+sample d=60: Llow1=1.0110447969 R3m1=-0.0076769605 | Llow2=1.0110447969 R3m2=-0.0073974817
+sample d=100: Llow1=1.0065569806 R3m1=-0.0044723050 | Llow2=1.0065569806 R3m2=-0.0043723783
+sample d=281: Llow1=1.0023099204 R3m1=-0.0015466548 | Llow2=1.0023099204 R3m2=-0.0015340810
+sample d=1000: Llow1=1.0006464998 R3m1=-0.0004296793 | Llow2=1.0006464998 R3m2=-0.0004286889
+sample d=1000: Llow1=1.0006464998 R3m1=-0.0004296793 | Llow2=1.0006464998 R3m2=-0.0004286889
+sample d=5000: Llow1=1.0001291390 R3m1=-0.0000856294 | Llow2=1.0001291390 R3m2=-0.0000855898
+
+gates: 37/37 PASS  (291s)
+wrote constants_excminus.json

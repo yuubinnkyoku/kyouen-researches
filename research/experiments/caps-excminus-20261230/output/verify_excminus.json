@@ -1,0 +1,64 @@
+{
+ "verifications": [
+  {
+   "check": "V1:constants",
+   "pass": true,
+   "info": "c01=51/100 c02=47/100 W1=4 W2=3/5 Cl=393/100 box/KE/Clp recomputed, E0: Clp<4, E1a/E1b: c0i+KE/28^8<3/5, 37/37 gates in JSON"
+  },
+  {
+   "check": "V2:e-bracket",
+   "pass": true,
+   "info": "e in (S400, S400+402/(401*401!)) subset (S100, S100+102/(101*101!)) => v_true in [VLO,VHI]"
+  },
+  {
+   "check": "V3:plumbing",
+   "pass": true,
+   "info": "9 sample points x 4 quantities, exact Fraction equality (independent impl)"
+  },
+  {
+   "check": "V4:semantics",
+   "pass": true,
+   "info": "3066 sandwich pts, worst margins: logR-Llow=1.037e-14 ; M-M(u_lo)=0.0 ; Gm0UB-supM'=3.288e-10 (Gm0UB<=0) ; rho-Elo=3.289e-18 ; f-bound=1.556e-8 ; delta^- min=0.0001291"
+  },
+  {
+   "check": "V5:gate-semantics",
+   "pass": true,
+   "info": "28 (d,v) points: d*R3m1>=-51/100, d*R3m2>=-47/100, delta^->=0, d*delta^-<=7/10, Gm0UB<=0, 19 factors>0"
+  },
+  {
+   "check": "V6:exact-instances",
+   "pass": true,
+   "info": "above-fringe d in {28,40,100,278,500,1000,1547,3000}: I_d(floor x)>=0; exceptions 278/1547/5819/10091 floor-type with d*{x}<=c0m+KE/d^8 (1s)"
+  },
+  {
+   "check": "V7:lemmas",
+   "pass": true,
+   "info": "(L1),(L2), -log(1-z)>=z+z^2/2, S4<=-log(1-1/c), Phi bounds, EM per-k, e^delta>=1+d+d^2/2 (d>=0), b/a identity, M' formula, NEW exact identities ca-(d-2)b=-(2d-3)/2 and (d-2)b^2-ca^2=c(d-2)u(u+2)-1/4, Gm0UB>=M' pointwise"
+  },
+  {
+   "check": "V8:theorem-scan",
+   "pass": true,
+   "info": "all d in [28,20000]: d*{x} > c0m+KE/d^8 => f_d(floor x) >= 0 (violations: 0); exceptions below fringe: [278, 1547, 5819, 10091], max d*{x} among them = 0.3635 <= 0.47"
+  }
+ ],
+ "all_pass": true,
+ "v8_exceptions": [
+  {
+   "d": 278,
+   "d_frac_x": 0.23337857769658588
+  },
+  {
+   "d": 1547,
+   "d_frac_x": 0.18582617137239468
+  },
+  {
+   "d": 5819,
+   "d_frac_x": 0.36353868475800494
+  },
+  {
+   "d": 10091,
+   "d_frac_x": 0.04872447894602115
+  }
+ ],
+ "v8_violations": 0
+}

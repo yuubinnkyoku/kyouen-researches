@@ -1,0 +1,32 @@
+== V1: constants regression ==
+PASS V1:constants  c01=51/100 c02=47/100 W1=4 W2=3/5 Cl=393/100 box/KE/Clp recomputed, E0: Clp<4, E1a/E1b: c0i+KE/28^8<3/5, 37/37 gates in JSON
+== V2: e-bracket (v_true in box) ==
+PASS V2:e-bracket  e in (S400, S400+402/(401*401!)) subset (S100, S100+102/(101*101!)) => v_true in [VLO,VHI]
+== V3: plumbing regression (exact Fraction match) ==
+PASS V3:plumbing  9 sample points x 4 quantities, exact Fraction equality (independent impl)
+== V4: semantics sandwich (mpmath, true e) ==
+PASS V4:semantics  3066 sandwich pts, worst margins: logR-Llow=1.037e-14 ; M-M(u_lo)=0.0 ; Gm0UB-supM'=3.288e-10 (Gm0UB<=0) ; rho-Elo=3.289e-18 ; f-bound=1.556e-8 ; delta^- min=0.0001291
+== V5: gate semantics at (d,v) grid (independent Fractions) ==
+PASS V5:gate-semantics  28 (d,v) points: d*R3m1>=-51/100, d*R3m2>=-47/100, delta^->=0, d*delta^-<=7/10, Gm0UB<=0, 19 factors>0
+== V6: exact integer instances (math.comb) ==
+  d=28: d*{x}=24.0779 > fringe, I_d(floor x) >= 0 (168 digits) OK
+  d=40: d*{x}=3.9476 > fringe, I_d(floor x) >= 0 (267 digits) OK
+  d=100: d*{x}=29.2509 > fringe, I_d(floor x) >= 0 (821 digits) OK
+  d=278: d*{x}=0.233379 <= fringe (below fringe, theorem silent)
+  d=500: d*{x}=458.9857 > fringe, I_d(floor x) >= 0 (5363 digits) OK
+  d=1000: d*{x}=199.7998 > fringe, I_d(floor x) >= 0 (11782 digits) OK
+  d=1547: d*{x}=0.185826 <= fringe (below fringe, theorem silent)
+  d=3000: d*{x}=981.3409 > fringe, I_d(floor x) >= 0 (40303 digits) OK
+  d=278: I_d(floor x) < 0 (2731 digits, 0s), d*{x}=0.23337858 <= 0.47 : OK
+  d=1547: I_d(floor x) < 0 (19242 digits, 0s), d*{x}=0.18582617 <= 0.47 : OK
+  d=5819: I_d(floor x) < 0 (83944 digits, 0s), d*{x}=0.36353868 <= 0.47 : OK
+  d=10091: I_d(floor x) < 0 (153882 digits, 0s), d*{x}=0.048724479 <= 0.47 : OK
+PASS V6:exact-instances  above-fringe d in {28,40,100,278,500,1000,1547,3000}: I_d(floor x)>=0; exceptions 278/1547/5819/10091 floor-type with d*{x}<=c0m+KE/d^8 (1s)
+== V7: piece-lemma spot checks (mpmath) ==
+PASS V7:lemmas  (L1),(L2), -log(1-z)>=z+z^2/2, S4<=-log(1-1/c), Phi bounds, EM per-k, e^delta>=1+d+d^2/2 (d>=0), b/a identity, M' formula, NEW exact identities ca-(d-2)b=-(2d-3)/2 and (d-2)b^2-ca^2=c(d-2)u(u+2)-1/4, Gm0UB>=M' pointwise
+== V8: theorem scan (mpmath, all integers d in [28,20000]) ==
+  scan: 19973 integers, 0 violations, 4 exceptions below fringe: [(278, 0.23337857769658588), (1547, 0.18582617137239468), (5819, 0.36353868475800494), (10091, 0.04872447894602115)] (3s)
+PASS V8:theorem-scan  all d in [28,20000]: d*{x} > c0m+KE/d^8 => f_d(floor x) >= 0 (violations: 0); exceptions below fringe: [278, 1547, 5819, 10091], max d*{x} among them = 0.3635 <= 0.47
+
+verification: 8/8 PASS  (7s)
+wrote verify_excminus.json
