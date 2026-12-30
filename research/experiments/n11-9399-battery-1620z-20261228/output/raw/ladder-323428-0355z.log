@@ -4,3 +4,11 @@ ONE_START 323428 04:09:06Z
 (Use `node --trace-warnings ...` to show where the warning was created)
 LEGAL 323428 derived=104 expected=104 04:09:06Z
 # forbidden quadruples: 95670
+(node:7651) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 323428 pp1 done 04:11:53Z
+# forbidden quadruples: 95670
+(node:8060) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 323428 pp2 done 04:13:37Z
+# forbidden quadruples: 95670
