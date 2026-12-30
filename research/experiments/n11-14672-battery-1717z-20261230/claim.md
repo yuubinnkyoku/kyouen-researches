@@ -348,6 +348,23 @@ containers and dates: 350105 {12124} gate 6,755,653 / third
 the dual-key disclosure loop in both directions, including
 the 350105 {12124,14672} witness the 12124 claim required.
 
+## Checkpoint 14 (2141z, 2112z long-term lane)
+
+38/63 done, all LOSS(2), fixed audit 38/38 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New: 480698 (LOSS(2) @15M:
+gate 4/4 node-exact 10,030,621; third pair
+11,912,053/6,122,457 clean; legal 114), the last
+incident-window key. Its multi-writer duplicates (pp1 x3, pp2
+x3, all node-exact 10,030,621) were deduped with
+node-exactness verification (polluted original preserved as
+gate-480698.txt.multiwriter-full); the missing pp3/pp4/third
+B were completed by a single 2112z worker (skip-grep resume,
+61s/59s/37.65s uncontended, KEY_DONE 21:37:46Z). The r4
+container died ~21:21-21:23Z mid-key (between its third A and
+third B). A single runner r6 (pid 5171, /proc-verified, one
+process) was then launched for the remaining 25 keys; first
+wave 446129 (resume) + 427157 cold. 25 keys remaining.
+
 14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
