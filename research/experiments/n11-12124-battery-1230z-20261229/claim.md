@@ -1234,3 +1234,47 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## RECOVERY53 completion handoff (1520z-continuation session, 16:46Z)
+
+- Executed the 53rd-wave recovery plan concurrently with the
+  1633z takeover11 stake: bridge 196/196 git-blob-SHA-1-exact
+  (input 2 + scripts 8 + per-key raws 46x4 + raw-k18cal pair
+  2; history logs and MANIFEST-sha256 not re-fetched,
+  takeover2-10 precedent), engine pins verified (jsreplay
+  845856175d / third_impl 08ea958ff5 / keys-12124 7507048536 /
+  k18.csv ece228430fce), k18cal RECOVERY53 bracket PASS
+  16:40:43Z (gate pp1/pp2 node-exact 2,794,769 result=2,
+  third 3,206,199 / 1,825,665 / ttOverwrites 66,792 clean),
+  fixed audit 46/46 PASS, runner r14 live 16:41:20Z (pid
+  3514) - 27s before stake 61ab133c 16:41:47Z, which was
+  therefore made in good faith against an unpublished
+  mid-flight recovery.
+- On detecting the stake, the r14 launch loop was terminated
+  at 16:43:20Z (no tail key launched); only the two in-flight
+  wave-lost keys were completed and are published here:
+  +392088 LOSS(2) @15M standard clean (gate pp1-pp4 4/4
+  fresh-cold node-exact 3,408,671 result=2, third A/B
+  pair-identical 3,920,475 result=2 clean, legal 105=105,
+  KEY_DONE 16:45:53Z) and +380176 LOSS(2) @15M standard
+  clean (gate 4/4 node-exact 3,265,473 result=2, third A/B
+  pair-identical 3,738,846 result=2 clean, legal 109=109,
+  KEY_DONE 16:45:53Z). Both are cold re-measures of the
+  wave-lost KEY_DONEs; the pre-wave res15=2 observations were
+  reproduced exactly (protocol-path witnesses).
+- Fixed audit 48/48 PASS 0 FAIL. State: 48/63 = 48 LOSS(2),
+  WIN 0. REMAINING 15 keys: 364711 343048 413484 413470
+  413455 411983 408853 192125 402318 394133 382780 368205
+  347433 65987 54819.
+- Measurement ownership stays with the 1633z lane (stake
+  61ab133c). This publish is a recovery-completion handoff,
+  NOT a re-stake. Handoff notes for the 1633z bridge:
+  (1) re-fetch raw-k18cal-gate.txt and raw-k18cal-third.txt
+  (RECOVERY53 rows appended by this session) before appending
+  TAKEOVER11 rows; (2) the 1633z plan's cold re-measures of
+  392088 + 380176 double as cross-host determinism witnesses
+  against this publish (gate node counts 3,408,671 /
+  3,265,473 must reproduce byte-exact).
+- 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+  adoption-pending scratch. WIN/LOSS adjudication is the
+  chain owner's exclusive right.
