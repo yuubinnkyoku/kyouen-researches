@@ -1,0 +1,86 @@
+{
+ "kit": "caps-m3-tier-20261230",
+ "verifier": "verify_m3_tier.py",
+ "claim": "Theorem M3: max{B(C): all classes, B(C)<Phi(4)} = Phi(4) - min(rho4*, delta2)",
+ "gates": [
+  {
+   "name": "M1 engine",
+   "checks": 888,
+   "failures": 0
+  },
+  {
+   "name": "M2 d1 (K8165)",
+   "checks": 12771,
+   "failures": 0
+  },
+  {
+   "name": "M3 closedforms",
+   "checks": 69056,
+   "failures": 0
+  },
+  {
+   "name": "M4 R5 regression",
+   "checks": 237,
+   "failures": 0
+  },
+  {
+   "name": "M5 assembly",
+   "checks": 148,
+   "failures": 0
+  },
+  {
+   "name": "M6 AP/tie",
+   "checks": 5061,
+   "failures": 0
+  },
+  {
+   "name": "M7 NT4 ext",
+   "checks": 3909,
+   "failures": 0
+  },
+  {
+   "name": "M8 winner",
+   "checks": 5,
+   "failures": 0
+  },
+  {
+   "name": "M9 D2B",
+   "checks": 4292,
+   "failures": 0
+  }
+ ],
+ "stats": {
+  "nt4_races": 1954,
+  "nt4_ties": 0,
+  "m8_d1wins": 1294,
+  "m8_d2wins": 660,
+  "m8_bt4_hist": {
+   "L(4)": 465,
+   "(2,3)": 32,
+   "L(5)": 79,
+   "(2,4)": 52,
+   "L(6)": 11,
+   "L(8)": 8,
+   "L(9)": 9,
+   "L(10)": 3,
+   "(3,3)": 1
+  },
+  "m8_closest": [
+   3217767,
+   8,
+   8,
+   10658843,
+   7441076,
+   "L(4)"
+  ],
+  "k8166h7_d1": 1006,
+  "k8166h7_d2": 560,
+  "k8166h7_crossties": 0,
+  "k8165h8_intr": 90,
+  "k8165h8_d1": 62,
+  "m9_delta2_lt_s": 966
+ },
+ "all_pass": true,
+ "status": "ALL GATES PASS",
+ "elapsed_seconds": 5.4
+}
