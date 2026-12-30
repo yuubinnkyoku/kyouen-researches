@@ -47,3 +47,24 @@ chain).
   ece228430fce...).
 - input/, output/raw/ - battery inputs and raw outputs.
 - MANIFEST-sha256 - file hashes at stake time.
+
+## Closure (1803z long-term lane, 2026-12-30)
+
+- Battery COMPLETE: 62/62 children measured, 62 LOSS(2), 0
+  WIN, 0 INDET outstanding (output/costchild-verdict-34848.csv,
+  62 rows, 0 gate==third mismatches, 0 pair mismatches;
+  two-impl concordance jsreplay gate + third_impl A/B on every
+  key; 150622 and 623813 resolved at the 30M battery tier,
+  623813 with the 60M supp pair; k18cal END bracket PASS
+  18:22:37Z). Final fixed audit 62 done-keys: 61 PASS + 1
+  expected known-limit FAIL (623813 A30-result-vs-gate, verdict
+  source = the 60M A60/B60 supp pair, manually verified
+  two-impl concordant). Rows remain adoption-pending scratch;
+  verdicts NOT consumed; WIN/LOSS adjudication and any citation
+  against this battery are the chain owner's exclusive right.
+  11x11 empty board UNKNOWN.
+- claim.md note: the ck66 part 2 publish (6dbac660) truncated
+  claim.md at the ~64KB read boundary (del 375 lines); the lost
+  sections survive verbatim in output/battery-log.md and the
+  research/log takeover files - see the claim-tail repair
+  section in claim.md.
