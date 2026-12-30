@@ -811,22 +811,27 @@ owner's exclusive right.
   chain owner's exclusive right.
 
 
-## 47th-wave recovery stake (0716z lane, 11:16Z)
+## 47th-wave recovery evidence (0716z lane, 11:17Z)
 
-- Env reset (47th wave, ~10:05-10:45Z window) killed runner r18
-  and the previous session's local kit; 24/63 stands (ck19
-  f7820b80 08:59:50Z).
-- Lost unpublished, resume-safe cold: 259487 + 263625 (r18 in
-  flight since 08:53:21Z/08:57:40Z; no raws or partials for
-  these two keys were ever published).
-- Plan: functional re-bridge (root docs 6 + input 3 + scripts 11
-  + per-key raws 98 = done 24 + gate 24 + third 24 + legal 24 +
-  raw-k18cal pair 2; history logs not re-fetched, takeover2-15
-  precedent), engine pin sha256 check, k18cal RECOVERY47
-  bracket, fixed audit, runner r19 relaunch (259487 + 263625
-  cold, maxpar 2, STOP_AT_WIN, budget 100000s).
+- Re-bridge 118/118 git-blob-SHA-1-exact at fetch time (root
+  docs 6 + input 3 + scripts 11 + per-key raws 98 = done 24 +
+  gate 24 + third 24 + legal 24 + raw-k18cal pair 2); history
+  logs not re-fetched (takeover2-15 precedent, disclosed); the
+  two raw-k18cal files then gained the bracket rows locally
+  (merge-append, published in this commit).
+- Engine pins sha256-verified before any compute: jsreplay
+  845856175d / third_impl 08ea958ff59c / keys-9399 5800cd56.
+- k18cal RECOVERY47-1116Z bracket PASS (end 11:15:16Z): gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-recovery47-1116z.log).
+- Fixed audit 24/24 PASS 0 FAIL (audit-recovery47-1116z.log);
+  REMAINING 39 keys, head 259487 263625.
+- Runner r19 launched 11:15:24Z (259487 + 263625 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid; /proc single-instance
+  verified: 1 slice + 2 measure_one + 2 node gate processes).
 - 9399 measurement ownership stays 0716z lane; a foreign publish
   on this battery triggers yield; RELEASED-on-death if no next
-  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
-  all rows adoption-pending scratch; WIN/LOSS adjudication is
-  the chain owner's exclusive right.
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
