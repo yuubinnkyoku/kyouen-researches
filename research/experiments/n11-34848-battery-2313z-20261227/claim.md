@@ -1000,3 +1000,26 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## Takeover16 STAKE (0104z long-term lane, 2026-12-30 ~01:23Z)
+
+- Bar-expired orphan takeover: the 2130z owner has been silent
+  since ck61 f3b2ed2f 23:21Z (~2h02m, bar 120 min expired
+  01:21Z, RELEASED-on-death clause in every prior section); no
+  foreign claim on this battery in main as of 01:22Z
+  (list_commits re-checked). State: 55/62 = 55 LOSS(2), WIN 0;
+  REMAINING 7 keys: 623813 131198 440178 354781 36389 257222
+  150622 (r24 in-flight 623813 + 131198 were wave-loss
+  resume-safe cold per the 2130z convention).
+- Plan: functional bridge (scripts + input + root docs +
+  done-55 per-key raws + raw-k18cal pair) -> pins -> k18cal
+  TAKEOVER16 bracket -> fixed audit 55/55 -> runner r25
+  relaunch (maxpar 1 while the 11868 lane co-hosts 3 node
+  processes, STOP_AT_WIN, budget 100000s, setsid,
+  single-instance /proc check); publish-as-you-go.
+- 34848 measurement ownership: 0104z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
