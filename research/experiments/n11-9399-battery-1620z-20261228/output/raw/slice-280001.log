@@ -1,9 +1,29 @@
-ONE_START 280001 00:19:31Z
-(node:30644) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
-(Use `node --trace-warnings ...` to show where the warning was created)
-LEGAL 280001 derived=114 expected=114 00:19:33Z
+ONE_START 280001 05:26:16Z
+LEGAL 280001 derived=114 expected=114 05:26:16Z
 # forbidden quadruples: 95670
-(node:30664) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(node:8420) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
 (Use `node --trace-warnings ...` to show where the warning was created)
-GATE 280001 pp1 done 00:26:56Z
+GATE 280001 pp2 done 05:29:56Z
 # forbidden quadruples: 95670
+(node:8669) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 280001 pp3 done 05:33:26Z
+# forbidden quadruples: 95670
+(node:8721) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 280001 pp4 done 05:36:57Z
+(node:8749) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 280001 A done 05:38:56Z
+(node:8825) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 280001 B done 05:40:54Z
+THIRD_INDET_AT_CAP 280001 escalating A30/B30 @30M 05:40:54Z
+(node:8855) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 280001 A30 done 05:43:07Z
+(node:8905) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 280001 B30 done 05:45:22Z
+KEY_DONE 280001 capres=15000000 res15=2 05:45:22Z
+ONE_END 280001 05:45:22Z

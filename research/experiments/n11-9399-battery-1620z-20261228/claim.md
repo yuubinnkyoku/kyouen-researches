@@ -633,14 +633,24 @@ owner's exclusive right.
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
 
-## Runner r16 launch (0355z lane, 05:26:16Z)
+## ck17 (0355z lane, ~05:50Z) - RESULTS
 
-- parallel_slice_9399_r7.sh, budget 100000s, maxpar 2,
-  STOP_AT_WIN, done-marker skip, setsid detached: 280001 +
-  282898 first (both resume from their published r15 pp1
-  partials via skip-grep: pp1 LOSS(2) nodes 13,894,498 /
-  13,217,339 already on main); publish-as-you-go per key.
-  Single instance verified via /proc (1 slice + 2 measure_one).
+- +280001 LOSS(2) @15M standard clean (resumed from the
+  published r15 pp1 partial): gate pp1-pp4 node-exact
+  13,894,498 4/4 result=2, third A/B @15M INDET runlimit:cap
+  pair-identical -> A30/B30 @30M pair-identical result=2
+  nodes 16,571,762, legal 114==114. KEY_DONE 05:45:22Z.
+- +282898 LOSS(2) @15M standard clean (resumed from the
+  published r15 pp1 partial): gate pp1-pp4 node-exact
+  13,217,339 4/4 result=2, third A/B @15M INDET runlimit:cap
+  pair-identical -> A30/B30 @30M pair-identical result=2
+  nodes 15,677,982, legal 110==110. KEY_DONE 05:44:51Z.
+- Fixed audit 20/20 PASS 0 FAIL (audit-ck17-0355z.log). ->
+  20/63 = 18 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 2 LOSS(2) @15M third-escalation records
+  (280001/282898, the 218829/660015/185861 pattern), WIN 0.
+- Runner r16 continues: 285878 + 288680 launched
+  05:44:51Z/05:45:22Z (maxpar 2). In flight, publish-as-you-go.
 - 9399 measurement ownership: 0355z lane; RELEASED-on-death
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
