@@ -1118,3 +1118,32 @@
   verified). 62/62 = 62 LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts
   NOT consumed; adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+## 2026-12-30 1803z lane - 34848 takeover21 + CLOSURE (62/62)
+
+- Bar-expired orphan takeover (1436z owner silent since
+  6dbac660 15:30:41Z, bar expired 17:30:41Z). Stake
+  6ef8c1de 18:07:50Z with the claim.md truncation
+  disclosure (ck66 part 2 del 375 lines; the lost sections
+  survive in this battery-log, the "takeover17" through
+  "ck66" sections above, and the research/log files).
+- Bridge 265/265 git-blob-SHA-1-exact; engine pins
+  verified (jsreplay 845856175d / third_impl 08ea958ff59c /
+  keys-34848 acd72b43 / k18.csv ece228430f).
+- k18cal END bracket PASS 18:22:37Z (gate 2,794,769
+  node-exact x2, third 3,206,199/1,825,665/66,792 clean).
+- merge_raw: 256 gate rows + 134 third rows. build_verdict:
+  costchild-verdict-34848.csv 62 rows, 0 mismatches, all
+  verdict=2 (escalations: 920694/962184/962220 @30M,
+  623813 @60M supp). Final audit 62 done-keys: 61 PASS + 1
+  expected known-limit FAIL (623813 A30-vs-gate; 60M supp
+  pair is the verdict source, manually verified two-impl
+  concordant, cross-wave witness exact).
+- Publish incident: part-1 push carried a truncated
+  raw-gate-passes.txt (63,974 of 93,344 bytes); repaired
+  same-session (a3ec1a3d, fetch-back blob-exact).
+- Battery COMPLETE: class 34848 = 62/62 children measured,
+  62 LOSS(2), 0 WIN, 0 INDET outstanding. Rows
+  adoption-pending; verdicts NOT consumed; WIN/LOSS
+  adjudication is the chain owner's exclusive right. 11x11
+  UNKNOWN.

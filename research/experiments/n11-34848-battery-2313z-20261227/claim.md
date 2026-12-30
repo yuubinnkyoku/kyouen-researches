@@ -1198,3 +1198,89 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Claim-tail truncation repair (1803z long-term lane, 2026-12-30 ~18:45Z)
+
+- The ck66 part 2 publish (6dbac660 15:30:41Z) replaced
+  claim.md with a read-helper-truncated version (del 375
+  lines, add 0; the sandbox read-helper's ~64KB
+  line-boundary cap, the same mechanism as the 9399
+  claim-tail incident 7f25b22e). From 6dbac660 until the
+  takeover21 stake, the file on main ended mid-sentence
+  inside the takeover17 RESULTS section ("...the r26
+  wave-loss in-flight key first). Early").
+- Nothing evidentiary was lost: every lost section
+  (takeover17 RESULTS tail, ck62, 45th-wave recovery note +
+  evidence, ck63, ck64, takeover18 stake + evidence,
+  CORRIGENDUM + 47th-wave recovery note + evidence,
+  takeover19 stake + evidence, ck65, 50th-wave recovery
+  note, takeover20 stake + evidence, ck66) survives
+  verbatim in output/battery-log.md (the "takeover17"
+  through "ck66" sections of the blob-verified bridge copy)
+  and in research/log/2026-12-30-1315z-34848-*.md,
+  research/log/2026-12-30-1436z-34848-takeover20.md and the
+  per-commit messages 4efa294b..6dbac660. Per the repo's
+  no-parallel-maintenance rule the surviving text is
+  cross-referenced here, not duplicated.
+- Append safety: this and the closure section below were
+  appended to a full local copy verified git-blob-exact
+  against main (f2c43144) before append, then pushed and
+  fetch-back blob-verified - the truncating read path was
+  never used on the file being appended.
+
+## Takeover21 + CLOSURE (1803z long-term lane, 2026-12-30, ~18:50Z)
+
+- Takeover21 execution: functional bridge 265/265
+  git-blob-SHA-1-exact (scripts 8 + input 2 + root docs 4 +
+  output/battery-log.md + raw-k18cal pair 2 + done/gate/
+  third/legal 62x4 per-key raws + supp60 script/log 2);
+  engine pins sha256-verified on the bridged files
+  (jsreplay 845856175d / third_impl 08ea958ff59c /
+  keys-34848 acd72b43 / k18.csv ece228430f).
+- k18cal END bracket PASS 18:22:37Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 15/15s
+  solo); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (k18cal-end-1803z.log; rows
+  appended to the raw-k18cal pair, both files republished)
+  - identical to the START and every takeover/recovery
+  bracket value in this file's lineage.
+- merge_raw_34848.sh -> raw-gate-passes.txt 256 replay rows
+  (60 keys x pp1-pp4 @15M + 150622/623813 x pp1-pp4 + b1-b4
+  @30M battery) + raw-third.txt 134 third rows (62 A/B
+  pairs + A30/B30 escalation records for 920694/962184/
+  962220/623813 + A60/B60 supp for 623813).
+- build_verdict_34848.py -> costchild-verdict-34848.csv 62
+  rows, 0 gate==third verdict mismatches, 0 pair mismatches,
+  all verdict=2 (build-verdict-1803z.log; escalation notes:
+  920694/962184/962220 third-INDET-at-gate-cap-escalated-30M,
+  623813 third-INDET-at-30M-escalated-60M-supp; CSV CRLF,
+  5,828 bytes).
+- Final fixed audit: 62 done-keys, 61 PASS + 1 expected
+  known-limit FAIL (623813 A30-result-vs-gate(0 vs 2); the
+  verdict source is the 60M A60/B60 supp pair per the
+  496101/489047/409792 precedent - manually verified on this
+  lane: gate b1-b4 @30M result=2 node-exact 26,236,121 4/4
+  == third A60/B60 @60M pair-identical result=2 nodes
+  31,482,003 clean, cross-wave determinism witness exact vs
+  the 47th/50th-wave disclosures) (audit-closure-1803z.log).
+  REMAINING 0 keys.
+- Publish incident disclosed: the part-1 closure push
+  (6ecedeb9) carried a read-cap-truncated 63,974-byte copy
+  of raw-gate-passes.txt (93,344 bytes intended); repaired
+  in the same session (a3ec1a3d, full 93,344 bytes,
+  fetch-back blob-exact e59f2842). All other part-1 files
+  were byte-exact on fetch-back (verdict CSV 21302db3,
+  raw-third 628eb11c, raw-k18cal pair 22cad00c/9bdd2970,
+  logs and README).
+- Battery COMPLETE: class 34848 = 62/62 children measured,
+  62 LOSS(2), 0 WIN, 0 INDET outstanding - every cost child
+  of 34848 is a second-player win under the n11 lane
+  protocol (two-impl concordance: jsreplay gate + third_impl
+  A/B on every key; 150622 and 623813 resolved at the 30M
+  battery tier, 623813 with the 60M supp pair; 4 keys with
+  third escalation).
+- Rows remain adoption-pending scratch; verdicts NOT
+  consumed; WIN/LOSS adjudication and any citation against
+  this battery are the chain owner's exclusive right. 11x11
+  empty board UNKNOWN. 34848 measurement ownership: 1803z
+  lane; RELEASED-on-death if no next publish.
