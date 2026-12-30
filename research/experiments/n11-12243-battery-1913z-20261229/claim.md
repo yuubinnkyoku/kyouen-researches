@@ -414,3 +414,26 @@ published measurement. Fixed audit 22/22 PASS 0 FAIL
 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck20 (1411z long-term lane, r6, 2026-12-30, 14:39Z): +353052
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 6,847,857 result=2; third A/B pair-identical
+result=2 nodes 8,128,881 ttHits 4,186,087 ttOverwrites
+3,934,783 clean; legal 111=111 PASS) -> 23/63 raw-published,
+23 LOSS(2), WIN 0. Fixed audit 24/24 PASS 0 FAIL after both
+keys (audit-ck20-1411z.log; 397469 completed within the same
+minute, its ck21 entry follows). In flight: 387417 + 374238
+(r6 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
+
+ck21 (1411z long-term lane, r6, 2026-12-30, 14:40Z): +397469
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 6,909,711 result=2; third A/B pair-identical
+result=2 nodes 8,241,475 ttHits 4,208,996 ttOverwrites
+4,047,329 clean; legal 108=108 PASS) -> 24/63 raw-published,
+24 LOSS(2), WIN 0. Fixed audit 24/24 PASS 0 FAIL
+(audit-ck21-1411z.log). In flight: 387417 + 374238 (r6 maxpar
+2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
