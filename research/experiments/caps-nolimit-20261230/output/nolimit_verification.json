@@ -1,0 +1,100 @@
+{
+ "theorem": "NL",
+ "gates": [
+  {
+   "gate": "X0:td sha256",
+   "pass": true,
+   "info": "823fc86a2286baa1..."
+  },
+  {
+   "gate": "X0b:td completeness",
+   "pass": true,
+   "info": "2400 points d=601..3000"
+  },
+  {
+   "gate": "X1:Fourier q!*e notin Z, q=1..300",
+   "pass": true,
+   "info": "q!*e = N_q + r_q, r_q in [1/(q+1), 1/q) cap (0,1) => non-integer"
+  },
+  {
+   "gate": "X2:alpha=2(e-1) irrational given e irrational",
+   "pass": true,
+   "info": "2(e-1)=p/q => e=(p+2q)/(2q) in Q; contrapositive"
+  },
+  {
+   "gate": "X3:beta'(e) = -3 - 1/(2(e-1)^2)",
+   "pass": true,
+   "info": "sympy symbolic diff"
+  },
+  {
+   "gate": "X3b:e_lo(100) > 5/2",
+   "pass": true,
+   "info": "exact rational"
+  },
+  {
+   "gate": "X3c:|beta'| <= 29/9 on [e_lo(100), e_hi(100)]",
+   "pass": true,
+   "info": "3 + 1/(2*(3/2)^2) = 29/9; e' in [5/2, 4]"
+  },
+  {
+   "gate": "X4:|S((a,b)) cap [0,1)| = b-a, 500 instances",
+   "pass": true,
+   "info": "exact rational, disjoint pieces"
+  },
+  {
+   "gate": "X5:frac in (1/2,5/8) => no integer within 1/4 of x_d",
+   "pass": true,
+   "info": "298 points in class; dist(x_d, Z) in (3/8, 1/2) > 1/4 at each"
+  },
+  {
+   "gate": "X6:t_d in {floor(x_d), floor(x_d)+1}, 2400 pts",
+   "pass": true,
+   "info": "exceptions (t_d = floor(x_d)): [1547]"
+  },
+  {
+   "gate": "X7:oscillation max-min >= 0.999 and all deciles >= 200",
+   "pass": true,
+   "info": "v in [-0.00012012034, 0.9996593] (d=1547..2548), deciles [241, 240, 240, 239, 239, 241, 241, 240, 240, 239]"
+  },
+  {
+   "gate": "X8:anchors",
+   "pass": true,
+   "info": "t_d(601)=2063, (1000)=3434, (1279)=4393, (2000)=6870, (2548)=8754, (3000)=10307"
+  },
+  {
+   "gate": "X9:circular max gap of {frac(x_d)} <= 1/100",
+   "pass": true,
+   "info": "max gap = 0.00071937094 (N=2400 rotation points, three-distance regime)"
+  },
+  {
+   "gate": "X10:every L on 0.05-grid has >= 100 violations of |v-L|<0.1",
+   "pass": true,
+   "info": "observation-level: no candidate limit fits the data range"
+  }
+ ],
+ "all_pass": true,
+ "empirics": {
+  "v_min": "-0.000120120343486",
+  "v_min_d": 1547,
+  "v_max": "0.999659304648",
+  "v_max_d": 2548,
+  "gap": "0.999779424991",
+  "deciles": [
+   241,
+   240,
+   240,
+   239,
+   239,
+   241,
+   241,
+   240,
+   240,
+   239
+  ],
+  "unit_window_exceptions": [
+   1547
+  ],
+  "class_578_count": 298,
+  "frac_max_circular_gap": "0.0007193709432"
+ }
+}
