@@ -1,0 +1,73 @@
+{
+  "sharpness": {
+    "best_squared_ratio": {
+      "even_k1": {
+        "L": 17,
+        "q": 1746242,
+        "ratio": "3049361122564/762939453125"
+      },
+      "even_k2": {
+        "L": 5,
+        "q": 158,
+        "ratio": "24964/3125"
+      },
+      "odd": {
+        "L": 5,
+        "q": 79,
+        "ratio": "6241/3125"
+      }
+    },
+    "cartesian_scan_shell_points": 220,
+    "cases_by_branch": {
+      "even_k1": 160,
+      "even_k2": 160,
+      "odd": 160
+    },
+    "exact_m_by_full_shell": {
+      "even_k1": 152,
+      "even_k2": 144,
+      "odd": 144
+    },
+    "exact_m_certified_by_bound": {
+      "even_k1": 142,
+      "even_k2": 139,
+      "odd": 139
+    },
+    "large_exact_checks": {
+      "centres_recovered_from_three_points": 420
+    }
+  },
+  "window": {
+    "centres": 652,
+    "example": {
+      "A": 65,
+      "B": 2,
+      "F": 65,
+      "H2": 2,
+      "a": 1,
+      "b": 1,
+      "bound": 4,
+      "m": 16,
+      "q": 2
+    },
+    "m_ge_5_rank_le_2": {
+      "1": 395,
+      "2": 492
+    },
+    "strictly_improves_basic_determinant": 11961,
+    "thresholds": 99964,
+    "thresholds_by_parity": {
+      "even_k1": 29178,
+      "even_k2": 22426,
+      "odd": 48360
+    },
+    "thresholds_by_rank": {
+      "0": 82,
+      "1": 31009,
+      "2": 56480,
+      "3": 12352,
+      "4": 41
+    },
+    "window_classes": 87156
+  }
+}

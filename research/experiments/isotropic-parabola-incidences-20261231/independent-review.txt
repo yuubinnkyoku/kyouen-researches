@@ -1,0 +1,7 @@
+K8266 independent audit: PASS
+Method: generate the unique lifted plane for each triple of parabola points via cross products of two chord vectors. Intersect every fixed-u ruling with that plane. Exclude curve points; check exactly the three generators remain on the curve. Every external tally independently matches the proposed implementation, every cubic root count also matches exhaustive evaluation. The count for each triple is p-4 or 2p-4 exactly in the claimed two cases. Min locus tested exhaustively.
+p=37: min 193 (36), max 218 (90), sum 279720.
+p=41: min 241 (40), max 268 (380), sum 426400.
+p=61: min 561 (60), max 602 (270), sum 2159400.
+p=5: min 1 (8), max 4 (2), sum 40.
+Proof checks: the completed product, the E=C0=0 exceptional fiber, diagonal cubic, inclusion-exclusion, and minimum all agree. GCD-degree counts *distinct* roots even in the tangent case since X^p-X is squarefree. Fixed-degree polynomial arithmetic costs O(log p) field operations per external point with a known prime. Affine fixed-set maximality, not extremal cardinality or gameplay acceleration. The projective orbit matrix is known (Bartoli et al., https://arxiv.org/abs/1909.00207); the affine restriction removes all triples involving the infinite parameter. No priority claim independently established or needed.
