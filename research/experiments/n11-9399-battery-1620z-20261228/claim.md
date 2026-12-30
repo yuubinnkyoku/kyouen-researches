@@ -1377,3 +1377,25 @@ owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## Takeover14 wave recovery note (1803z lane, ~18:58Z)
+
+- Env-reset wave (~18:58Z) wiped the local kit and killed
+  runner r23 mid-flight ~3.5 min after launch. Published
+  state stands: 36/63 = 36 LOSS(2), WIN 0 (takeover14 stake
+  b263d983 + evidence a824c862 / 42390302, fetch-back
+  size-exact 8/8 with docs blob-exact).
+- Lost unpublished (resume-safe cold): 323308 + 321644
+  (both launched 18:55:07Z, gate pp1 phase, no raw rows
+  written, no done markers).
+- Plan: functional re-bridge from main alone -> engine pins
+  -> k18cal RECOVERY55 bracket -> fixed audit 36/36 ->
+  runner r24 (323308 + 321644 cold first, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> publish-as-you-go
+  ck31+.
+- 9399 measurement ownership: 1803z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
