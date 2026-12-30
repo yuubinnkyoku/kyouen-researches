@@ -269,3 +269,13 @@ closed). In flight: 327887 (r4 maxpar 1; first single-service key
 after the dual block). 11x11 UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck7 (0030z long-term lane, r4, 2026-12-30, 02:01Z): +327887 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,365,782
+result=2, walls 94-97s; third A/B pair-identical result=2 nodes
+8,857,711 ttHits 4,560,266 ttOverwrites 4,663,438 clean; legal
+108=108 PASS; first single-service key after the dual block) ->
+8/63, 8 LOSS(2), WIN 0. Fixed audit 8/8 PASS 0 FAIL
+(audit-ck7-0030z.log). In flight: 332935 (r4 maxpar 1). 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
