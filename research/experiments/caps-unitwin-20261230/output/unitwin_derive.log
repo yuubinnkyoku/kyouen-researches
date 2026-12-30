@@ -1,0 +1,12 @@
+VLO=1.718281828459045312840203223459  VHI-VLO~1.071e-160  KE=3.254397159337
+PASS W0a:kappa==14K/(28-K) (EU G2k)
+PASS W0b:KE in (3,4) (EU constant)
+PASS W1: 1 - C_l/28 - KE/28^9 > 0 (claim A margin)  1 - C_l/d - KE/d^9 increasing in d; margin at 28 = 0.859642857
+PASS W2: 1 - C_u/28 - KE/28^9 > 0 (claim B margin)  2-frac(x) > 1 > C_u/d + KE/d^9 for all d >= 28; margin at 28 = 0.933214286
+PASS W3a: 2(1+VHI)*28^10 <= KE*27^84 (eps seed at d=28)  ratio ~ 10^106
+PASS W3b: 27^3*(28/29)^10 > 1 (eps induction step)  ratio = 13857.715051; (d/(d+1))^10 increasing in d, so d=28 is the worst step
+PASS W3: eps(t) <= 2(1+VHI)d/27^(3d) <= KE/d^9, all d>=28, t in window  self-contained eps bound: C(n,k)>=(n/k)^k + G8b (t-1>=3d) + G8e (beta<0)
+PASS W4: eps(worst t) <= KE/d^9 exact for d in [28,60]  min log10 margin over range = 151.1
+PASS W5: constants identical to caps-boxuniform constants_box.json
+gates: 9/9 PASS  (0s)
+wrote ../output/unitwin_constants.json

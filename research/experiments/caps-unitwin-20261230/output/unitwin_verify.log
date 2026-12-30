@@ -1,0 +1,8 @@
+PASS X0: EU derive re-run in-process: 34/34 gates, constants identical
+PASS X1: constants regression (EW json + EU json + formulas agree)
+PASS X2: exact scan d in [28,300] (273 points): claims (1)-(4) all hold  exceptions: [{'d': 278, 'td_minus_F': 0, 'frac_lo': 0.0008394912866783664, 'frac_hi': 0.0008394912866783664, 'frac_hi_times_d': 0.23337857769658588, 'one_minus_frac_lo_times_d': 277.7666214223034}]; E in [-0.000839, 0.995180] (1s)
+PASS X3: sparse exact points {500,1000,1547,2000,3000}  exceptions: [{'d': 1547, 'td_minus_F': 0, 'frac_lo': 0.00012012034348571084, 'frac_hi': 0.00012012034348571084, 'frac_hi_times_d': 0.18582617137239468, 'one_minus_frac_lo_times_d': 1546.8141738286276}]; d=1547: t_d - floor(x) = 0 (E < 0 confirmed: yes) (0s)
+PASS X4: mpmath scan d in [28,20000] (19973 points)  E in [-0.00083949129, 0.99988989]; exceptions 4: [{'d': 278, 'off': 0, 'frac': 0.0008394912866783664, 'frac_times_d': 0.23337857769658588, 'one_minus_frac_times_d': 277.7666214223034}, {'d': 1547, 'off': 0, 'frac': 0.00012012034348571084, 'frac_times_d': 0.18582617137239468, 'one_minus_frac_times_d': 1546.8141738286276}, {'d': 5819, 'off': 0, 'frac': 6.247442597662913e-05, 'frac_times_d': 0.36353868475800494, 'one_minus_frac_times_d': 5818.636461315242}, {'d': 10091, 'off': 0, 'frac': 4.828508467547433e-06, 'frac_times_d': 0.04872447894602115, 'one_minus_frac_times_d': 10090.951275521054}]; frac deciles [1997, 1998, 1998, 1996, 1997, 1997, 1997, 1999, 1997, 1997] (15s)
+
+verify: 5/5 PASS (28s)
+wrote ../output/unitwin_verify.json
