@@ -605,3 +605,19 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck17 (0612z lane, 2026-12-30 ~07:05Z) - RESULTS
+
+- +407046 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+  5,037,582 4/4 result=2 (walls 129/135/129/132s), third A/B
+  pair-identical 5,872,252 / ttHits 3,151,789 clean, legal
+  114=114.
+- Fixed audit 33/33 PASS 0 FAIL (audit-ck17-0612z.log). ->
+  33/63 = 33 LOSS(2), WIN 0. 30 keys remain. In flight: 410917
+  (heavy standard, gate pp3 done 07:00:49Z, ~7 min/pass under
+  4-way contention) + 79293 (launched 06:55:17Z, r9 slot 2).
+- 12124 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
