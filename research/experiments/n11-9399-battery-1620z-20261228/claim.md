@@ -864,10 +864,9 @@ owner's exclusive right.
   15,429,950 clean, legal 112==112. KEY_DONE 11:33:49Z (the
   218829/660015/185861/280001/282898 pattern).
 - Fixed audit 26/26 PASS 0 FAIL (audit-ck21-1116z.log). ->
-  26/63 = 21 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
-  (323428) + 4 LOSS(2) @15M third-escalation records
-  (280001/282898/259487 + the 15M-standard/30M-battery rows),
-  WIN 0.
+  26/63 = 22 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 3 LOSS(2) @15M third-escalation records
+  (280001/282898/259487), WIN 0.
 - Runner r19 continues: 267559 (third A done 11:35:46Z) +
   271414 (launched 11:33:49Z) in flight, publish-as-you-go.
 - 9399 measurement ownership stays 0716z lane; RELEASED-on-death
