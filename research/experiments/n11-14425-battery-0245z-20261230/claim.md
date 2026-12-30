@@ -411,3 +411,39 @@ viable_rank 223 = 14425@63 from-scratch battery.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's exclusive
   right.
+
+
+## takeover3 execution (1543z long-term lane, 2026-12-30 ~16:12Z)
+
+- Takeover3 plan executed: functional bridge (15 done keys
+  done/gate/third 45 per-key raws + root docs + inputs +
+  published stop-first-win.txt + raw-k18cal pair + slice logs;
+  58/61 MANIFEST rows sha256-exact, claim.md newer than its
+  stale pin, the local raw-k18cal pair carries the new bracket
+  rows), engine pins sha256-verified, k18.csv pin ece228430f
+  re-verified before the bracket.
+- k18cal TAKEOVER3 bracket PASS 16:11:22Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 x2, third 3,206,199 ttHits
+  1,825,665 ttOverwrites 66,792 clean (rows appended to the
+  raw-k18cal pair; k18cal-takeover3-1611z.log).
+- Fixed audit 14 PASS + 1 expected FAIL (292020 WIN-gate-row;
+  WIN-third-row only - the FIRST WIN witness; exit 1 by
+  design; audit-takeover3-1612z.log). 15/63 = 14 LOSS(2) + 1
+  WIN(1).
+- 489047 cold re-measure live 16:11:49Z (measure_one direct -
+  the published stop-first-win.txt makes the slice runner a
+  no-op; STOP_AT_WIN honored; slice-489047-t3.log): LEGAL
+  derived=101 expected=101 PASS, gate pp1 @15M in flight.
+  Per-pass partial publishing follows; expected deterministic
+  replay per the 46th-wave disclosure (gate pp1-pp4 @15M INDET
+  budget-exact 4/4, b1-b4 @30M result=2 node-exact 28,228,569,
+  third A/B + A30/B30 @30M INDET runlimit:cap pair-identical,
+  supp60 A60/B60 @60M pair-identical result=2 nodes=33,948,115
+  clean) -> supp60 -> ck9 + the STOP_AT_WIN terminal closure
+  pipeline.
+- 14425 measurement ownership: 1543z lane; a foreign publish
+  on this battery triggers yield per the first-claim
+  precedent; RELEASED-on-death if no next publish. 11x11
+  empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
