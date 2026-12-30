@@ -1490,3 +1490,39 @@ flight: 347433 (gate phase) + 65987 (r15 maxpar 2). 3 keys
 REMAINING: 347433 65987 54819. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+## CLOSURE (1950z long-term lane, 2026-12-30, 20:43Z)
+
+- 63/63 measured, 63 LOSS(2), WIN 0: 61 @15M standard clean
+  + 410917 @30M battery (gate b1-b4 node-exact 17,839,749,
+  third A/B @30M pair-identical 20,974,890 clean) + 413356
+  third-escalation (gate @15M node-exact 14,357,996; third
+  A/B @15M INDET runlimit:cap -> A30/B30 @30M pair-identical
+  result=2 nodes 17,055,227 clean; the 218829/660015/185861
+  pattern). Runner r15 SLICE_END 20:40:16Z done=63/63
+  elapsed=2099s; no stop-first-win marker.
+- Newline repair 09422498: done/gate/legal/third-389993.txt
+  were published without trailing newlines (publish-side
+  artifact of the earlier publishing lane, 9399 e8cb17ec
+  precedent pattern); all rows byte-identical, only the
+  missing LF appended. Detected at merge_raw (the 377280
+  third-A row glued onto the 389993 third-B row).
+- merge_raw_12124.sh: 256 gate rows / 128 third rows in
+  published priority order (raw-gate-passes.txt 91,583
+  bytes, raw-third.txt 18,324 bytes; both blob-verified
+  after push, no truncation).
+- build_verdict_12124.py: output/costchild-verdict-12124.csv
+  63 rows + header, 64 CRLF lines, 5,509 bytes; 0
+  gate==third verdict mismatches, 0 third-pair mismatches;
+  NOTE 413356 third-INDET-at-gate-cap-escalated-30M.
+- k18cal END bracket PASS 20:42:33Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean;
+  engine pins re-verified post-battery (jsreplay
+  845856175d..., third_impl 08ea958ff59c...).
+- Final fixed audit 63/63 PASS 0 FAIL, REMAINING 0
+  (audit-final-1950z.log).
+- Battery state: COMPLETE. All 63 rows adoption-pending
+  scratch; verdicts NOT consumed; WIN/LOSS adjudication is
+  the chain owner's exclusive right. 11x11 empty board
+  UNKNOWN.
