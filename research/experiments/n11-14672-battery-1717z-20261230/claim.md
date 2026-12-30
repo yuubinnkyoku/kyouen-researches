@@ -47,7 +47,7 @@ keys, so the runner's first waves measure three duals): 350105
 p917.
 
 Prior-measurement disclosure (1659z prep note): 6 of 7 dual
-partners (13397/10738/7869/4763/6397/9355) sit in completed
+partners (13397/10738/7869/4763/6397/9355) sit in complete
 pre-u63 bands; 350105's partner 12124 is IN-BAND (rank 219) and
 in flight (1633z lane, 48/63 at ck32, all LOSS so far). A 14672
 battery measuring 350105 fresh-cold must reproduce the 12124
@@ -64,7 +64,7 @@ state at main 62b0a78e (kit files sha256-verified against the
 6526 -> 8459 -> 9399 -> 10897 -> 11868 -> 12016 -> 12124 ->
 14593 -> 14672; engine pins unchanged through the whole chain:
 jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
-ece228430f; slice denominator stays 63; the 6 class scripts are
+Ece228430f; slice denominator stays 63; the 6 class scripts are
 inverse-roundtrip-verified byte-exact against the fetched 14593
 kit files).
 
@@ -78,6 +78,62 @@ STOP_AT_WIN, done-marker skip, setsid detached; first wave
 350105 + 461613 cold (the two highest-priority duals).
 
 14672 measurement ownership: 1717z lane; a foreign publish on
+this battery triggers yield; RELEASED-on-death if no next
+publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
+
+## Takeover 1 (1847z, 1842z long-term lane)
+
+Ownership transfer per RELEASED-on-death: the 1717z lane made no
+publish since ck2 (3c6bd932, 17:49:30Z), and its runner r1
+(pid 759, launched 17:22:55Z) died in the ~18:03Z environment
+reset (last raw writes 18:02-18:03Z, no done/third rows for the
+in-flight keys after that, 40+ minutes stale at takeover; the
+1717z container hand-off note expected exactly this resume
+path:
+audit -> done-marker-skip relaunch -> ck continue).
+
+State at takeover: 8/63 done, all LOSS(2) at 15M standard clean
+- the seven published duals (ck1 c2abfcc1 + ck2 3c6bd932) plus
+492472 (KEY_DONE 17:54:11Z, unpublished before this push; gate
+4/4 node-exact 6,159,003 result=2, third A/B 7,262,234 /
+3,804,261 / ttOverwrites 3,069,065 pair-identical clean,
+legal 113=113). Two partial keys left by r1:
+
+- 491646: gate pp1-pp3 @15M result=2 nodes 11,966,958 x3
+  (missing pp4 + third), legal 106=106.
+- 492458: gate pp1-pp4 @15M INDET budget-exact 15,000,000 x4,
+  then b1 @30M result=2 nodes 17,855,650 (missing b2-b4 +
+  third), legal 115=115. First 14672 key to need the 30M
+  battery.
+
+The r1 partial rows are quoted here so the cross-container
+witness surface is repo-published even if the synced kit drops
+them. The r1 partial slice logs (slice-491646/492458) did not
+survive the container reset (kit sync gap, disclosed; the gate
+rows are the measurement evidence and are present). Bridge
+before any new measurement: all 34 repo-published raw files
+verified blob-exact against the synced kit (git blob sha1,
+both sides). runner-r1-1717z.log exists repo-only (not synced
+back to the kit; advisory)).
+
+k18cal TAKEOVER1 PASS 18:46:44Z (gate pp1/pp2 node-exact
+2,794,769 result=2 x2, walls 15/15s; third 3,206,199 /
+1,825,665 / ttOverwrites 66,792 clean). Fixed audit 8/8 PASS
+0 FAIL (audit_14672.py, audit-takeover1-1842z.log).
+
+Runner r2: parallel_slice_14672.sh relaunched 18:47:26Z
+(pid 1457, setsid, maxpar 2, budget 100000s, STOP_AT_WIN,
+done-marker skip). First wave 492458 + 491646 resume via the
+measure_one skip-grep (r1's rows stand; the completed keys'
+fixed audits become cross-container determinism witnesses:
+r2's pp4 must be node-exact with r1's pp1-pp3 on 491646, and
+r2's b2-b4 node-exact with r1's b1 on 492458).
+
+14672 measurement ownership: 1842z lane; a foreign publish on
 this battery triggers yield; RELEASED-on-death if no next
 publish.
 
