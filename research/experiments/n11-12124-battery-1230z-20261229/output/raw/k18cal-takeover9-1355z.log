@@ -1,0 +1,17 @@
+# note: bracket stdout was not tee-ed to a file at run time; this log is
+# reconstructed field-exact from the raw-k18cal pair rows appended by the
+# TAKEOVER9-1355Z bracket (engine stdout lines = raw rows minus the
+# k18cal,cap,tag, prefix; node stderr warnings omitted).
+# forbidden quadruples: 95670
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,2,2794769,17,1152921504606848033,268435456
+# replay_done rows=1 wall_s=18
+# forbidden quadruples: 95670
+# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+replay,0,5,88,0,15000000,2,2794769,17,1152921504606848033,268435456
+# replay_done rows=1 wall_s=17
+# forbidden quadruples: 95670
+third,k18cal,5,88,88,2,3206199,1825665,11.81,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+K18CAL_TAKEOVER9-1355Z 14:07:21Z

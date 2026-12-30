@@ -825,3 +825,48 @@ battery).
   no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## Takeover9 EVIDENCE (1355z long-term lane, 2026-12-30 ~14:10Z)
+
+- Stake 0d0ed42f pushed 13:52Z (pre-push re-check clean: no
+  12124 activity since the 48th-wave recovery note 260bf0dc).
+  Functional bridge 159/159 git-blob-SHA-1-exact at fetch time
+  (root docs 3 incl. claim-with-stake + input 2 + scripts 8 +
+  per-key raws done/gate/third/legal 36x4 + raw-k18cal pair 2;
+  history audit/k18cal/runner/slice logs are published and not
+  functionally required - partial-bridge disclosure per
+  takeover precedent).
+- Engine pins sha256-verified before any compute: jsreplay
+  845856175d / third_impl 08ea958ff5 / keys-12124 7507048536
+  (measure_one sha_pin plus local sha256sum).
+- k18cal TAKEOVER9-1355Z bracket PASS (end 14:07:21Z): gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes (walls
+  18/17s solo); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (k18cal-takeover9-1355z.log,
+  reconstructed field-exact from the appended raw rows because
+  the live stdout was not tee'd; the raw-k18cal pair rows are
+  the primary evidence).
+- raw-k18cal pair newline normalization (disclosed): both
+  published files ended without a trailing newline (gate blob
+  cbe19330 / third blob 03eaa353), so the bracket append glued
+  its first row onto the previous last row; one terminating
+  newline was inserted at each junction before republishing
+  (published prefixes remain blob-exact; rows now cleanly
+  separated, matching the 9399 kit convention).
+- Fixed audit 36/36 PASS 0 FAIL (audit-takeover9-1355z.log);
+  REMAINING 27 keys: 410917 377280 361317 338397 413439 413423
+  411468 407978 295829 400892 392088 380176 364711 343048
+  413484 413470 413455 411983 408853 192125 402318 394133
+  382780 368205 347433 65987 54819.
+- Runner r12 launched 14:08:28Z (pid 15072, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; single instance
+  verified via /proc scan - no other battery runner on this
+  host, 2 cores): 410917 (heavy standard, cold re-measure) +
+  377280 (cold) first, then the tail in published priority
+  order. Per-key ck21+ publishes to follow.
+- 12124 measurement ownership: 1355z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
