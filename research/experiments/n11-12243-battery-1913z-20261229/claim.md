@@ -334,3 +334,17 @@ resume-safe cold. Nothing unpublished is claimed on main. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+r5 relaunch after reset (1036z long-term lane, 2026-12-30,
+11:37Z): kit fully rebuilt from main alone via the GitHub
+connector (scripts 8 + input keys-12243 + 80 done-key raws = 20
+keys x gate/third/legal/done), engine sha256 pins verified on
+the rebuilt files (jsreplay 845856175d / third_impl 08ea958ff5),
+fixed audit 20/20 PASS 0 FAIL on the rebuilt kit - independent
+reconstructability of the published raw state demonstrated.
+Runner r5 launched 11:36:26Z (pid 7170, maxpar 2, budget
+100000s, setsid; 410159 cold re-measure first per the reset
+disclosure, then 405745). Publish-as-you-go resumes. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
