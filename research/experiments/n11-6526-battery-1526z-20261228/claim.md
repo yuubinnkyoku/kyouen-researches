@@ -697,3 +697,29 @@ publish on this battery triggers yield; RELEASED-on-death if no
 next publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck32 (0515z long-term lane, 45th-wave recovery, 2026-12-30,
+06:16Z) - WAVE KILL + RE-BRIDGE: the 45th env-reset wave (~06:12Z)
+killed runner r16 mid-flight on 217595 (third phase) and 210439
+(gate phase); two locally-completed-but-unpublished keys were
+lost with the sandbox (216731 done 05:57:55Z, 209054 done
+06:05:01Z - both res15=2 per their local done markers at kill
+time; unpublished, so NOT counted; resume-safe cold). Published
+state stands at 46/63, 46 LOSS(2), WIN 0 (ck31). Re-bridge
+COMPLETE: 316/316 files git-blob-SHA-1-exact against the fresh
+main listing (204 recovered from this session's saved fetch
+payloads + 112 re-fetched; 0 mismatch / 0 missing / 0 extra).
+Engine pins re-verified (jsreplay 845856175d / third_impl
+08ea958ff59c / k18.csv ece228430fce / keys-6526 a3d8445f). k18cal
+RECOVERY-0515Z bracket PASS 06:15:55Z (gate pp1/pp2 node-exact
+2,794,769 result=2 both; third 3,206,199 / ttHits 1,825,665 /
+ttOverwrites 66,792 clean; k18cal-recovery5-0515z.log). Fixed
+audit 46/46 PASS 0 FAIL (audit-recovery5-0515z.log). Runner r17
+relaunched after this publish (parallel_slice_6526.sh, maxpar 2,
+STOP_AT_WIN, budget 100000s, setsid detached; 216731 + 217595
+cold first - the wave-lost unpublished keys - then 209054/
+210439). 6526 measurement ownership: 0515z lane; a foreign
+publish on this battery triggers yield; RELEASED-on-death if no
+next publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
