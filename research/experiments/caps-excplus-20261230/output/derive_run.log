@@ -1,0 +1,49 @@
+box: VLO=1.718281828459045312840203223459  DV~1.071e-160  KE=3.254397159337
+deg NL3=(d:49,v:38) DL3=(d:49,v:38) (0s)
+deg NR3=(d:99,v:80) DR3=(d:100,v:79) (2s)
+scanning 416 x 5 points (float, piecewise)...
+sup d*R3+ = -0.35463105 at d=28 (0s)
+sup d*delta3 = 0.68389635 at d=28
+c0 = 17/50 (0.3400)   K3 = 7/10
+
+-- factor positivity (strict) --
+PASS factor>0:d  deg(d=1,v=0) coeffs checked 2: {'const': 2} (0s) 
+PASS factor>0:d - 1  deg(d=1,v=0) coeffs checked 2: {'const': 2} (0s) 
+PASS factor>0:d - 2  deg(d=1,v=0) coeffs checked 2: {'const': 2} (0s) 
+PASS factor>0:v  deg(d=0,v=1) coeffs checked 1: {'magnitude': 1} (0s) 
+PASS factor>0:2*v  deg(d=0,v=1) coeffs checked 1: {'magnitude': 1} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + 3*v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS factor>0:4*d*v**2 - 6*v**2 + v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 + d*v + d + 12*v**2 - 3*v - 2  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + d*v + d + 6*v**2 - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**3*v**2 - 14*d**2*v**2 + d**2*v + d**2 + 12*d*v**2 + d*v  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS factor>0:4*d**3*v**2 - 10*d**2*v**2 + d**2*v + d**2 + 6*d*v**2 + 4*d*  deg(d=3,v=2) coeffs checked 4: {'magnitude': 4} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 + d*v + d + 6*v**2 - v - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 + d*v + d + 12*v**2 - 2*v - 2  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 6*d*v**2 + 3*d*v + d + 4*v  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 6*d*v**2 + d*v + d + 4*v  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 14*d*v**2 - d*v + d + 12*v**2 - v - 2  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d**2*v**2 - 10*d*v**2 - d*v + d + 6*v**2 + 2*v - 1  deg(d=2,v=2) coeffs checked 3: {'magnitude': 3} (0s) 
+PASS factor>0:4*d*v**2 - 6*d*v - 6*v**2 + v + 1  deg(d=1,v=2) coeffs checked 2: {'magnitude': 2} (0s) 
+PASS E1:Cu+KE/28^8<2 (EW(4) applies on s>2/d)  187/100+KE/28^8=35940939565283472489356664758858410255314615680173600075179557899562593620339814577456517799626081858837817946480932291649945291681032802064044979388952230027879636356113/19219753778137921381632111435105223638556908788070346713533296892851630063502414536214145262038092192488461543460439125476448210197544269865864396800000000000000000000000 < 2 => (C_u+KE/d^8)/d < 2/d for d>=28
+
+-- delta3 gates --
+PASS Gd0:delta3>=0 (NL3-DL3)  deg(d=48,v=38) coeffs checked 49: {'magnitude': 49} (2s) 
+PASS Gd:delta3<1 (2DL3-NL3>0, strict)  deg(d=49,v=38) coeffs checked 50: {'magnitude': 50} (2s) 
+PASS Gd1b:d*delta3<=7/10  deg(d=49,v=38) coeffs checked 50: {'magnitude': 50} (2s) 
+PASS G1c3:lim d*delta3=(2v+1)/(4v) [identity]  deg(Nd)=48, deg(DL3)=49; exact symbolic 4v*c_k==(2v+1)*c_k1
+
+-- main gate --
+PASS Gmain:d*R3+ <= -c0 (c0=17/50)  deg(d=100,v=80) coeffs checked 101: {'magnitude': 101} (28s) 
+sample d=28: Lbar3=1.0244248698 R3+=-0.0126653947
+sample d=28: Lbar3=1.0244248698 R3+=-0.0126653947
+sample d=29: Lbar3=1.0235338674 R3+=-0.0123186863
+sample d=60: Lbar3=1.0110460544 R3+=-0.0065711282
+sample d=100: Lbar3=1.0065572475 R3+=-0.0040778990
+sample d=281: Lbar3=1.0023099322 R3+=-0.0014971430
+sample d=1000: Lbar3=1.0006465000 R3+=-0.0004257832
+sample d=1000: Lbar3=1.0006465000 R3+=-0.0004257832
+sample d=5000: Lbar3=1.0001291390 R3+=-0.0000854737
+
+gates: 24/24 PASS  (173s)
+wrote constants_excplus.json

@@ -1,0 +1,27 @@
+== V1: constants regression ==
+PASS V1:constants  c0=17/50 K3=7/10 box/KE recomputed, E1: Cu+KE/28^8<2, 24/24 gates in JSON
+== V2: e-bracket (v_true in box) ==
+PASS V2:e-bracket  e in (S400, S400+402/(401*401!)) subset (S100, S100+102/(101*101!)) => v_true in [VLO,VHI]
+== V3: plumbing regression (exact Fraction match) ==
+PASS V3:plumbing  9 sample points, exact Fraction equality (independent impl)
+== V4: semantics sandwich (mpmath, true e) ==
+PASS V4:semantics  1533 sandwich pts, worst margin Lbar3-logR=2.071e-12 ; RBsup-supM'=6.776e-9 ; Em3-rho=2.826e-14
+== V5: gate semantics at (d,v) grid (independent Fractions) ==
+PASS V5:gate-semantics  28 (d,v) points: d*R3+<=-17/50, 0<=delta3<1, d*delta3<=7/10, 14 factors>0
+== V6: exact integer instances (math.comb) ==
+  d=28: I_d(ceil x) < 0 (t=93, 169 digits)
+  d=40: I_d(ceil x) < 0 (t=135, 270 digits)
+  d=100: I_d(ceil x) < 0 (t=341, 824 digits)
+  d=278: I_d(ceil x) < 0 (t=953, 2737 digits)
+  d=500: I_d(ceil x) < 0 (t=1715, 5366 digits)
+  d=1000: I_d(ceil x) < 0 (t=3434, 11786 digits)
+  d=1547: I_d(ceil x) < 0 (t=5314, 19249 digits)
+  d=3000: I_d(ceil x) < 0 (t=10307, 40307 digits)
+  d=278: I_d(floor x) < 0 (2731 digits) => t_d = floor(x) (E<0 type) OK
+  d=1547: I_d(floor x) < 0 (19242 digits) => t_d = floor(x) (E<0 type) OK
+PASS V6:exact-instances  I_d(ceil(x))<0 at 8 sample d (exact integers); exceptions 278,1547 are floor-type (0s)
+== V7: piece-lemma spot checks (mpmath) ==
+PASS V7:lemmas  (L1)-(L3) log bounds, (L4) S4+xtail, (L5) Phi_lo<=Phi<=Phi_hi, (L6) EM per-k, (L7) e^delta bound (delta in [0,1), gated), b/a identity, M' formula
+
+verification: 7/7 PASS  (1s)
+wrote verify_excplus.json

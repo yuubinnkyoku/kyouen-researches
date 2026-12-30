@@ -1,0 +1,40 @@
+{
+ "verifications": [
+  {
+   "check": "V1:constants",
+   "pass": true,
+   "info": "c0=17/50 K3=7/10 box/KE recomputed, E1: Cu+KE/28^8<2, 24/24 gates in JSON"
+  },
+  {
+   "check": "V2:e-bracket",
+   "pass": true,
+   "info": "e in (S400, S400+402/(401*401!)) subset (S100, S100+102/(101*101!)) => v_true in [VLO,VHI]"
+  },
+  {
+   "check": "V3:plumbing",
+   "pass": true,
+   "info": "9 sample points, exact Fraction equality (independent impl)"
+  },
+  {
+   "check": "V4:semantics",
+   "pass": true,
+   "info": "1533 sandwich pts, worst margin Lbar3-logR=2.071e-12 ; RBsup-supM'=6.776e-9 ; Em3-rho=2.826e-14"
+  },
+  {
+   "check": "V5:gate-semantics",
+   "pass": true,
+   "info": "28 (d,v) points: d*R3+<=-17/50, 0<=delta3<1, d*delta3<=7/10, 14 factors>0"
+  },
+  {
+   "check": "V6:exact-instances",
+   "pass": true,
+   "info": "I_d(ceil(x))<0 at 8 sample d (exact integers); exceptions 278,1547 are floor-type (0s)"
+  },
+  {
+   "check": "V7:lemmas",
+   "pass": true,
+   "info": "(L1)-(L3) log bounds, (L4) S4+xtail, (L5) Phi_lo<=Phi<=Phi_hi, (L6) EM per-k, (L7) e^delta bound (delta in [0,1), gated), b/a identity, M' formula"
+  }
+ ],
+ "all_pass": true
+}
