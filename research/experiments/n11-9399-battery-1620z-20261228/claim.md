@@ -655,3 +655,32 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## takeover11 (0716z long-term lane) - STAKE (07:50Z)
+
+- Orphan takeover: 0355z owner silent since ck17 d15734b6
+  05:49:34Z, bar 07:49:34Z expired; the 45th wave (~06:12Z) and
+  the ~07:09Z env-reset wave killed r16 (285878 + 288680 in
+  flight, launched 05:44:51Z/05:45:22Z) with no recovery note
+  from the owner; no 285878/288680 raws were ever published
+  (resume-safe cold).
+- State at stake: 20/63 done, 20 LOSS(2), WIN 0 (18 @15M
+  standard + 1 @60M supp 323428 + 2 @15M third-escalation
+  records 280001/282898).
+- Fleet at 07:50Z: 12124 (33/63) + 12016 (45/63) recovery-staked
+  by the 0612z lane 07:10Z (recovery evidence 79f9aa70/153d5fbf
+  07:41Z); 6526 (52/63) active 0515z lane ck34 6c267e8d 07:01Z;
+  34848 (60/62) last publish ck64 15330671 06:32Z by the 0500z
+  lane (bar ~08:32Z, not touched); 10897/34070 TERMINAL, 34849
+  COMPLETE.
+- Plan: functional re-bridge (root docs 6 + input 3 + scripts 11
+  + per-key raws 82 = done 20 + gate 20 + third 20 + legal 20 +
+  raw-k18cal pair 2; history logs not re-fetched, takeover2-15
+  precedent), k18cal TAKEOVER11 bracket, fixed audit, runner r17
+  relaunch (285878 + 288680 cold, maxpar 2, STOP_AT_WIN, budget
+  100000s), evidence publish to follow.
+- 9399 measurement ownership: 0716z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
