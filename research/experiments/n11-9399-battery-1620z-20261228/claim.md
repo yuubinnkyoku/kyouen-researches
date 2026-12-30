@@ -809,3 +809,24 @@ owner's exclusive right.
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## 47th-wave recovery stake (0716z lane, 11:16Z)
+
+- Env reset (47th wave, ~10:05-10:45Z window) killed runner r18
+  and the previous session's local kit; 24/63 stands (ck19
+  f7820b80 08:59:50Z).
+- Lost unpublished, resume-safe cold: 259487 + 263625 (r18 in
+  flight since 08:53:21Z/08:57:40Z; no raws or partials for
+  these two keys were ever published).
+- Plan: functional re-bridge (root docs 6 + input 3 + scripts 11
+  + per-key raws 98 = done 24 + gate 24 + third 24 + legal 24 +
+  raw-k18cal pair 2; history logs not re-fetched, takeover2-15
+  precedent), engine pin sha256 check, k18cal RECOVERY47
+  bracket, fixed audit, runner r19 relaunch (259487 + 263625
+  cold, maxpar 2, STOP_AT_WIN, budget 100000s).
+- 9399 measurement ownership stays 0716z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
