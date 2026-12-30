@@ -318,3 +318,19 @@ audit 20/20 PASS 0 FAIL (audit-ck17-1036z.log). In flight: 410159
 + 405745 (r4 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Sandbox reset disclosure (1036z long-term lane, 2026-12-30,
+11:28Z): the execution sandbox reset mid-session right after the
+ck17 publish (local kit wiped, runner r4 pid 1357 dead). 410159
+was measured-done 11:25:29Z (KEY_DONE capres=15000000 res15=2;
+third A/B pair-identical result=2 nodes 9,186,045 ttHits
+4,536,922 ttOverwrites 4,991,754 clean; legal 114; gate node
+count not yet read when the reset hit) but its raws were NOT
+published before the reset - lost locally, main raw state
+unchanged at 20/63. 410159 must be re-measured cold by the next
+runner (do NOT adopt the lost local numbers as published
+values); 405745 + 353052 were in flight with gate partial only,
+resume-safe cold. Nothing unpublished is claimed on main. 11x11
+UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
