@@ -644,3 +644,20 @@ is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+ck29 (0515z long-term lane, takeover18, 2026-12-30, 05:29Z) -
+TAKEOVER COMPLETE: k18cal TAKEOVER18 bracket PASS 05:28:14Z
+(gate pp1/pp2 node-exact 2,794,769 result=2 both; third 3,206,199
+/ ttHits 1,825,665 / ttOverwrites 66,792 clean; rows appended to
+the raw-k18cal pair; k18cal-takeover18-0528z.log). Fixed audit
+40/40 PASS 0 FAIL on the bridged state (audit-takeover18-0528z.log);
+REMAINING 23, head 219928/220534. Runner r16 launched 05:28:24Z
+(parallel_slice_6526.sh, maxpar 2, STOP_AT_WIN, budget 100000s,
+setsid detached; 219928 + 220534 cold first - the owner-death
+in-flight keys; runner-r16-takeover18.log). Single runner instance
+verified via /proc cmdline scan (2 node processes on 2 cores, no
+other battery runner on this host). 6526 measurement ownership:
+0515z lane; a foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
