@@ -151,6 +151,17 @@ clean @30M), plus 489049 LOSS(2) @15M (gate 4/4 node-exact
 10,958,841; third pair 12,993,366/6,699,116 clean). 0 WIN rows,
 STOP_AT_WIN not triggered. Runner r2 alive (pid 1457, maxpar 2,
 budget 100000s); 484609 + 472125 in flight; 52 keys remaining.
+## Checkpoint 4 (1930z, 1842z long-term lane)
+
+Six more keys, all LOSS(2) @15M standard clean: 484609 (gate 4/4
+node-exact 6,133,435; third pair 7,174,776/3,716,493), 472125
+(6,774,266; 7,884,987/4,309,475), 477716 (3,854,369;
+4,441,902/2,531,049), 468117 (5,864,466; 6,922,681/3,558,019),
+455544 (4,254,062; 4,958,137/2,717,394), 439123 (6,157,076;
+7,192,588/3,844,908). 17/63 done, fixed audit 17/17 PASS 0 FAIL
+(audit-ck4-1930z.log), 0 WIN rows, STOP_AT_WIN not triggered.
+Only 492458 has needed the 30M battery so far. Runner r2 alive;
+418253 + 492512 in flight; 46 keys remaining.
 
 14672 measurement ownership: 1842z lane; a foreign publish on
 this battery triggers yield; RELEASED-on-death if no next
