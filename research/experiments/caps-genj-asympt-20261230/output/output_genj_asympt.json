@@ -1,0 +1,102 @@
+{
+  "kit": "caps-genj-asympt-20261230",
+  "item": "K8186-caps-genj-asympt",
+  "generated_at": "2026-12-30T19:29:37Z",
+  "all_pass": true,
+  "total_checks": 95928,
+  "total_failures": 0,
+  "elapsed_sec": 21.0,
+  "checks": [
+    {
+      "id": "G1",
+      "desc": "補題N0: gsymN == Fgen/C(N-3,k-1) (j=4..12)",
+      "n_checks": 23787,
+      "failures": 0,
+      "pass": true
+    },
+    {
+      "id": "G2",
+      "desc": "定理N1: N*(g-(11-3j)) -> (5-j)(k-1)(t-j+1), |残差|<1/2 at N=1e8,1e9",
+      "n_checks": 2462,
+      "failures": 0,
+      "pass": true
+    },
+    {
+      "id": "G3",
+      "desc": "定理N3: g_5(1)=g_5(2)=-4 恒等 (t<=40, w<=30)",
+      "n_checks": 1944,
+      "failures": 0,
+      "pass": true
+    },
+    {
+      "id": "G4",
+      "desc": "観察N7: j=5 g_5(k) の w 単調非増 (t<=35, w<=79)",
+      "n_checks": 47120,
+      "failures": 0,
+      "pass": true
+    },
+    {
+      "id": "G5",
+      "desc": "定理N2(有限証人): j=6..12, t=j..20, k=t で違反 w が存在",
+      "n_checks": 84,
+      "failures": 0,
+      "pass": true,
+      "details": {
+        "witness_count": 84,
+        "sample": {
+          "j6_t6": 14,
+          "j6_t7": 13,
+          "j6_t8": 12,
+          "j6_t9": 12,
+          "j6_t10": 12,
+          "j6_t11": 13
+        }
+      }
+    },
+    {
+      "id": "G6",
+      "desc": "予想N5: D5<0 <=> t<=w^2-3w+7+[w>=8] (t<=320, w=4..16)",
+      "n_checks": 4108,
+      "failures": 0,
+      "pass": true,
+      "details": {
+        "b_table": {
+          "4": 11,
+          "5": 17,
+          "6": 25,
+          "7": 35,
+          "8": 48,
+          "9": 62,
+          "10": 78,
+          "11": 96,
+          "12": 116,
+          "13": 138,
+          "14": 162,
+          "15": 188,
+          "16": 216
+        }
+      }
+    },
+    {
+      "id": "G7",
+      "desc": "観察N6: 楔 D_j>=0 <=> t>=tau_j(w); j=6: tau={4:20,5:43,6:104,7:393}, w=8で全域負; j=7: tau={4:30,5:117}, w=6で全域負 (t<=2000)",
+      "n_checks": 15957,
+      "failures": 0,
+      "pass": true
+    },
+    {
+      "id": "G8",
+      "desc": "系N4(有限確認): D_j(t,300) < 0 for j=4..12, t=j..40 step5",
+      "n_checks": 63,
+      "failures": 0,
+      "pass": true
+    },
+    {
+      "id": "G9",
+      "desc": "定理N3: N^2*(g_5(k)+4) -> 4(k-2)(k-1)(t-4) at N=1e9 (k>=3)",
+      "n_checks": 403,
+      "failures": 0,
+      "pass": true
+    }
+  ]
+}
