@@ -785,3 +785,27 @@ owner's exclusive right.
   board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## ck19 (0716z lane, 08:59Z) - RESULTS
+
+- +86339 LOSS(2) @15M standard clean (cold re-measure): gate
+  pp1-pp4 node-exact 7,706,230 4/4 result=2, third A/B @15M
+  pair-identical result=2 nodes 9,149,178, legal 108==108.
+  KEY_DONE 08:53:21Z. CROSS-WAVE DETERMINISM WITNESS
+  CONFIRMED: gate nodes AND third nodes are exactly the values
+  disclosed in the 46th-wave recovery note for the lost
+  pre-wave measurement (751879bb c2 precedent, now 2 cases).
+- +255361 LOSS(2) @15M standard clean (cold re-measure): gate
+  pp1-pp4 node-exact 11,166,779 4/4 result=2, third A/B @15M
+  pair-identical result=2 nodes 13,471,366, legal 109==109.
+  KEY_DONE 08:57:40Z.
+- Fixed audit 24/24 PASS 0 FAIL (audit-ck19-0716z.log). ->
+  24/63 = 21 LOSS(2) @15M standard + 1 LOSS(2) @60M supp
+  (323428) + 2 LOSS(2) @15M third-escalation records
+  (280001/282898), WIN 0.
+- Runner r18 continues: 259487 (launched 08:53:21Z) + 263625
+  (launched 08:57:40Z) in flight, publish-as-you-go.
+- 9399 measurement ownership stays 0716z lane. 11x11 empty
+  board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
