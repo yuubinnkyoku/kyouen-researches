@@ -1,0 +1,11 @@
+congruence positive control translate(+7,+3): PASS
+congruence positive control H (x->14-x): PASS
+congruence positive control V (y->5-y): PASS
+congruence positive control HV: PASS
+congruence positive control rot90 (x,y)->(y,x): PASS
+congruence positive control rot90+shift: PASS
+congruence negative control (1-stone move differs): PASS
+sd positive control (H-image sd=0): PASS
+verify negative control (rm 1 stone -> unblocked): PASS -> unblocked [(0, 0), (3, 0), (4, 0), (13, 0), (14, 0)]
+verify negative control (add stone (0, 2) -> line 1,0 through (0, 2) has 6): PASS
+ALL CONTROLS: PASS

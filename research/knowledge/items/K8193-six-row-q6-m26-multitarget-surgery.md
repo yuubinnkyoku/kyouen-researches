@@ -29,7 +29,8 @@ artifacts:
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/multi-w23-b23.json, role: data, note: "自己盤3走査の代表（6x23: 2,437,566/6/6・6x24 c1: 2,711,790/4/4・6x24 c2: 2,711,790/1/1・全て U=∅）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/witnesses-selfboard/, role: data, note: "新 witness 11件（29石・行欠損・R/A 来歴付き・6x23 6件・6x24 class{1} 4件・6x24 class{2} 1件）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/verify-fromscratch-selfboard.json, role: data, note: "from-scratch 検証電池 17/17（method-disjoint・Fraction・11 witness + 4 seed 陽性 + rm1/add1 陰性対照）"}
-  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/congruence-selfboard.json, role: data, note: "合同照合（11件 pairwise 非合同・出版16石リストと0一致・第9類は欠損行軌道で排除・K0808-K0811 歴史 witness は未照合として開示）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/congruence-selfboard.json, role: data, note: "合同照合（11件 pairwise 非合同・出版16石リストと0一致・第9類は欠損行軌道で排除・K0808-K0811 歴史 witness は当時未照合として開示→追加宣言3で閉鎖）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/historical-congruence/, role: data, note: "追加宣言3（歴史合同照合の閉鎖）: K0808-K0811 の出版座標10 witness（m=15..21）の from-scratch 再検証 10/10・新11 witness との合同照合 0/110・seed 0/40・m=8..14 は span 境界で排除・sd 26..32・歴史 pairwise 10類（m=15/17/19 に各2類以上という追加観察）・決定性 2走 byte 同一・制御全 PASS"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/verify_witness_fromscratch.py, role: verifier, note: "任意盤 witness の from-scratch 検証器（engine と method-disjoint）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/congruence_check.py, role: verifier, note: "正準形合同照合器（canon4/D4・欠損行軌道）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/ref/k0815_w66_23.json, role: data, note: "合同照合参照正本（K0815 6x23 深除去 8 witness・fetch 一致）"}
@@ -94,7 +95,12 @@ census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照
 - **合同**: 11件は pairwise 非合同（canon4/D4）。照合した出版16石リスト（4 seed・K0815
   w66_23 8件・K0815 extended 4件）のいずれとも非合同。K0815 第6弾の第9合同類（6x23・
   rows 4,5,5,5,5,5・石リスト未出版）は欠損行軌道 {0,5} vs 本11件の {1,4}/{2,3} で排除。
-  K0808–K0811 の歴史 witness（m=8..21・石リスト未取得）との機械照合は未実施（開示）。
+  K0808–K0811 の歴史 witness との照合は追加宣言3（同日・`output/historical-congruence/`）で閉鎖:
+  出版座標のある10 witness（m=15..21・全29石）は from-scratch 再検証 10/10 PASS の上で新11件・
+  seed4件のいずれとも非合同（0/110・0/40）。座標未出版の K0808 m=8..14 は span 境界で排除
+  （m≤14 盤の config は span_x≤13・span_y≤5・新11件は span_x≥17・span_y=5・translation+D4 は
+  span 多重集合を保存し swap 也不能）。よって新11件は出版 (6,6) witness 記録全体と非合同。
+  歴史 witness pairwise は10類（m=15/17/19 に各2類以上）。sd は全対 26..32（≥13 石移動）。
 - **witness 密度の構造観察**: 自盤 two-edit witness 数は前線へ向かって単調に希薄化 —
   6（6x23 anchor）/ 4（6x24 c1）/ 1（6x24 c2）/ 0（6x25）。出版 m=25 witness は自盤近傍が
   witness-free の唯一の前線 witness。6x23 の6件はいずれも anchor と同じ紧凑 bbox 18x6。
@@ -155,3 +161,9 @@ census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照
 - 2026-12-30（同日・訂正）: engine の `safe` カウンタは safe-maximal を数える（safe単独でない）。
   初稿の「safe すら 0」解釈を訂正（純除去435候補/走査は自明に safe・移植盤では非極大）。
   主結果（両盤で safe-maximal 0・レイヤー閉鎖・M_{6,6} ∈ [26,495]）は影響なし。
+- 2026-12-30（同日・追加宣言3: 歴史合同照合の閉鎖）: K0808-K0811 の出版座標10 witness
+  （m=15..21）を from-scratch 再検証（10/10 PASS・新検証器・厳密整数演算）し、新11 witness・
+  seed4件との合同照合を実施: 0/110・0/40・歴史 pairwise 10類。座標未出版の m=8..14 は
+  span 境界で排除。新11件の新規性が出版 (6,6) 記録全体に対して確定。sd 26..32。
+  追加観察: m=15/17/19 に各≥2合同類（K0811 の「一致」は石数一致の意・座標同一でない）。
+  決定性 2走 byte 同一・制御全 PASS・verdict 不消費・境界不変。

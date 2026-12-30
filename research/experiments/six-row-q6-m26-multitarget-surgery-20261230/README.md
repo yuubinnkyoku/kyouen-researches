@@ -172,8 +172,10 @@ candidates; see the correction note in the layer-2 section.)
   The K0815 dai-6 "ninth isometry class" (6x23 direct-SAT witness, rows
   4,5,5,5,5,5, stone list never published) is excluded by the
   deficient-row orbit argument: its orbit is {0,5}, all 11 new witnesses
-  are in {1,4} (10) or {2,3} (1). Not checked: K0808–K0811 historical
-  witnesses (m=8..21, stone lists not fetched this session) — disclosed.
+  are in {1,4} (10) or {2,3} (1). The K0808–K0811 historical witnesses
+  were left unchecked at amendment-1 time (disclosed there) and are fully
+  closed by amendment 3 below (10 published-coordinate witnesses directly
+  checked, m=8..14 excluded by the span bound).
 - **Witness-density observation** (structural, machine-backed): the
   self-board 2-edit witness count decreases toward the frontier —
   6 (6x23 anchor) / 4 (6x24 class{1}) / 1 (6x24 class{2}) / 0 (6x25
@@ -319,4 +321,60 @@ python3 scripts/surgery_multi.py --bx 24 --by 6 --seed seeds/w6x24_class2.json \
   --out multi-c2-b24.json --label c2-b24     # 2,711,790 / 1 / 1
 python3 scripts/verify_witness_fromscratch.py output/witnesses-selfboard/*.json
 python3 scripts/congruence_check.py   # writes output/congruence-selfboard.json
+python3 output/historical-congruence/analyze_hist66.py   # amendment 3
 ```
+
+## Historical-congruence closure (amendment 3, same later session)
+
+Closes the amendment-1 disclosure gap ("K0808–K0811 historical witnesses
+not machine-checked"). Deterministic analysis of published coordinates
+only — no search, no WIN/LOSS verdict, bounds untouched
+(M_{6,6} ∈ [26,495], frontier 6x26).
+
+Inputs (`output/historical-congruence/hist66_cells.json`, cells verbatim
+from the source artifacts with per-witness provenance):
+
+- **10 published-coordinate historical (6,6) witnesses** (all 29 stones,
+  one deficient row each): K0808 m=15; K0809 m=16; K0810 m=17, m=19;
+  K0811 first batch m=15, 17, 18, 19, 20; K0811 second batch m=21.
+- the 11 new kit witnesses and the 4 published frontier seeds.
+
+Results (`output/historical-congruence/hist66_analysis.json`,
+`run1.log`; determinism double `run2` byte-identical):
+
+- **From-scratch re-verification (fresh verifier, exact integer
+  arithmetic: pair-line walk + 3-point circle 4x4-determinant reduced to
+  3x3, maximality via (q-1)-stone-curve blocking)**: 10/10 historical
+  PASS, 11/11 new PASS (third independent pass), 4/4 seeds PASS.
+- **Congruence (translation + D4 canonical form)**: new-vs-historical
+  **0/110**, seed-vs-historical **0/40**, historical pairwise 10
+  distinct classes, new pairwise 11 distinct (re-confirmed).
+- **Span bound closes the coordinate-unpublished part**: K0808's
+  (6,6) m=8..14 witnesses have no published coordinates; any 6xm config
+  with m<=14 has span_x<=13, span_y<=5, while every new witness has
+  span_x>=17, span_y=5; translation+D4 preserves the span multiset and
+  span_y<=5<17 rules out swap alignment, so congruence is impossible.
+  The 11 new witnesses are therefore non-congruent to the ENTIRE
+  published (6,6) witness record (K0808–K0811 + K0815 + frontier
+  seeds), completing their novelty claim.
+- **Symmetric difference (min over D4 x translations)**: every new
+  witness is at sd 26..32 (>=13 stone moves) from every historical
+  witness; the 4 seeds at sd 26..32. Consistent with the large
+  consecutive-width witness jumps measured across the family.
+- **Bonus observation**: the historical record itself contains >=2
+  distinct congruence classes at m=15 (K0808 vs K0811 first-batch),
+  m=17 and m=19 (K0810 vs K0811 first-batch) — the SA control runs
+  "29-stone (stone count matching K0808)" found different witnesses
+  than the greedy/SAT runs at the same widths; the K0811 report's
+  "一致" is a stone-count match, not coordinate identity (no error in
+  the historical record).
+- **Controls** (`controls.log`, all PASS): congruence positive
+  (translate/H/V/HV/rot90/rot90+shift all collapse to the same
+  canonical form), congruence negative (1-stone move differs), sd
+  positive (H-image sd=0), verify negative (rm 1 stone -> unblocked;
+  add 1 stone -> 6-stone line).
+
+Verdict-stone bookkeeping: this amendment consumes no verdicts, makes
+no absence claim, and does not touch the 11x11 empty board (UNKNOWN).
+check.py/build.py not run (scheduled task, no PC access — standard
+disclosure).
