@@ -336,3 +336,44 @@ viable_rank 223 = 14425@63 from-scratch battery.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## takeover2 evidence (1245z long-term lane, 2026-12-30 ~13:40Z)
+
+- Wave disclosure: a sandbox env reset (~13:36Z, 50th-wave
+  cadence) wiped the first bridge attempt mid-session (the
+  6526 kit of the same lane was already fully published at
+  bcf8dee3 - no loss; here scripts/input/claim were lost while
+  all 48 bridged raw files survived on disk). Functional
+  re-bridge completed from main f25deedf: scripts 8 +
+  input 2 + root 3 + raws 48 (done/gate/third 15x3 +
+  stop-first-win.txt + raw-k18cal pair) - every bridged file
+  git-blob-SHA-1-exact vs the main listings (audit/k18cal/
+  runner/slice/legal history logs not fetched, partial-bridge
+  per takeover2-20 precedent). Engine pins re-verified
+  (jsreplay 845856175d, third_impl 08ea958ff59c, k18.csv
+  ece228430f - same engine set as the 6526 kit).
+- k18cal TAKEOVER2-1245Z bracket PASS 13:38:43Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 14/14s
+  solo); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean (k18cal-takeover2-1245z.log; raw-k18cal pair
+  republished append-only).
+- Fixed audit on the bridged state: 14 PASS + 1 expected FAIL
+  (292020: WIN-gate-row; WIN-third-row - the known LOSS-phase
+  0-WIN invariants, manual two-impl verification per the
+  33779/34839/8459/29762 convention; audit-takeover2-1245z.log)
+  - identical FAIL lines to the published ck8/recovery2
+  audits.
+- 489047 cold re-measure launched 13:38:49Z via measure_one
+  directly (pid 4720, the published stop-first-win.txt makes
+  the slice runner a no-op): legal probe 101==101 PASS, gate
+  pp1 @15M in flight. Expected deterministic replay of the
+  wave-lost measurement: gate pp1-pp4 @15M INDET budget-exact,
+  b1-b4 @30M result=2 node-exact 28,228,569, third A/B +
+  A30/B30 @30M INDET runlimit:cap pair-identical, then supp60
+  A60/B60 @60M (manual, measure_one has no supp60 stage) -
+  per-pass partial publishing to de-risk the wave cadence.
+- 14425 measurement ownership: 1245z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
