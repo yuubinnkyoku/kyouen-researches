@@ -1635,3 +1635,32 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## 56th-wave recovery (2219z lane, 23:30Z) - EVIDENCE
+
+- Env reset ~23:19Z wiped the sandbox and killed r25
+  mid-flight (318554 + 319356, no raw rows written,
+  resume-safe cold). Recovery note 6a3104a8 published
+  at 23:21Z. Published state stood: 43/63 = 43 LOSS(2),
+  WIN 0 (takeover15 + ck32-ck37, all fetch-back
+  blob-verified).
+- Re-bridge from main alone complete (root docs 6 +
+  input 3 + scripts 11 + per-key raws 172 + raw-k18cal
+  pair 2 = 194 files, all git-blob-sha1-exact; engine
+  pins jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430f / keys-9399 5800cd56).
+- k18cal RECOVERY56 bracket PASS 23:29:26Z (gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/
+  66,792 clean). Fixed audit 43/43 PASS 0 FAIL
+  (audit-recovery56-2219z.log); REMAINING 20 keys, head
+  318554 319356.
+- Runner r26 launched 23:29:32Z (pid 15813, budget
+  100000s, maxpar 2, STOP_AT_WIN, setsid; 318554 +
+  319356 cold first; single instance /proc-verified).
+  Publish-as-you-go ck38+.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
