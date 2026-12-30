@@ -15,6 +15,8 @@
 #   X11 zeta closed form: g_4 equation vanishes + 6-term model residuals <= 3/d^5
 #   X12 theta closed form: g_5 equation vanishes (B = d g_5/d theta = -1 exact)
 #       + 7-term model residuals <= 2/d^6 + R6*d^5 -> theta (<= 2/d) on d <= 2e5
+#   X13 kappa closed form: g_6 equation vanishes (B8 = d g_6/d kappa = -1 exact)
+#       + 8-term model residuals <= 3/d^7 + R7*d^6 -> kappa (<= 3/d) on d <= 5e4
 import sys, json, math, time, hashlib, os
 from fractions import Fraction
 from decimal import Decimal, getcontext, ROUND_CEILING, ROUND_FLOOR
@@ -63,7 +65,7 @@ for k, v in td_ext_raw.items():
 # ---------- X0: manifest ----------
 x0 = True; det = []
 for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py",
-            "scripts/derive_order7.py",
+            "scripts/derive_order7.py", "scripts/derive_order8.py",
             "output/td_d601_3000.json", "output/T_grid.json"]:
     p = os.path.join(HERE, rel)
     h = hashlib.sha256(open(p, "rb").read()).hexdigest()
@@ -74,7 +76,7 @@ for rel in ["README.md", "scripts/verify_bt.py", "scripts/derive_closed_forms.py
         if r == rel: want = w
     if want != h:
         x0 = False; det.append(rel)
-gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "6 files ok")
+gate("X0_manifest", x0, "mismatched: " + ",".join(det) if det else "7 files ok")
 
 # ---------- X1: table integrity ----------
 x1 = True
@@ -414,6 +416,155 @@ det12.append(f"7-term |T-m7| <= 2/d^6 and |R6*d^5 - theta| <= 2/d on "
              f"{len(r7)} pts d<=2e5 (d={r7[0]}..{r7[-1]})")
 gate("X12_theta", x12, "; ".join(det12))
 
+
+# ---------- X13: kappa closed form ----------
+# kappa (d^-6 coefficient of T(d)) from the g_6 = 0 equation with the L EM
+# model extended to x^7 (pieces u^8, S4-B2 -(d-1)^4/12 D5, S6 boundary
+# -(d-1)^6/12 D6, S8 integral -(d-1)^8/56 D7; all start at O(d^-7)).
+# scripts/derive_order8.py re-derives the chain alpha..kappa symbolically
+# (26 s) and proves B8 = d g_6 / d kappa = -1 EXACTLY (kappa enters g_6 only
+# through the explicit -kappa term; Lc[7] and q[7] are kappa-free), plus the
+# independent L-model check: the 7-term L-mismatch constant equals the
+# series coefficient Lc[7] = 15.1007478... (observed 15.10).
+# (a) the ka-free part of g_6 at the closed forms equals kappa (94-term
+#     polynomial / (2903040*alpha^7), machine-generated, Decimal prec 60);
+# (b) 8-term model residuals <= 3/d^7 on the reliable grid points d <= 5e4;
+# (c) 7-term residual R7 satisfies |R7*d^6 - kappa| <= 3/d on the same points
+#     (algebraically identical to (b): (R7*d^6-kappa)*d == R8*d^7).
+def kappa_cf(e):
+    num = (-192404777368*e**10 - 22587478048*e**12 - 374459275014*e**8
+           - 293170560*e**14 - 140438800327*e**6 - 14906699596*e**3
+           - 441379237*e + 4095002465*e**2 + 21628788644*e**4
+           + 18462571979*e**5 + 296484514830*e**7 + 3811217280*e**13
+           + 320424930744*e**9 + 80630541728*e**11)
+    den = (-106274488320*e**10 - 478235197440*e**8 - 4830658560*e**12
+           - 637646929920*e**6 - 265686220800*e**4 - 28983951360*e**2
+           - 371589120 + 4830658560*e + 106274488320*e**3
+           + 478235197440*e**5 + 371589120*e**13 + 637646929920*e**7
+           + 28983951360*e**11 + 265686220800*e**9)
+    return num/den
+
+def g6_num(al, ta, ga, de, ep, ze, th, e):
+    return (
+        -2290395*al**7*e
+        +701549*al**6*e
+        -437724*al**5*ta*e
+        -278712*al**5*ga*e
+        -181440*al**5*de*e
+        -120960*al**5*ep*e
+        -4354560*al**5*ze*e
+        +11612160*al**5*ze
+        +2903040*al**5*th*e
+        -5806080*al**5*th
+        +2123037*al**5*e
+        +278712*al**4*ta**2*e
+        +362880*al**4*ta*ga*e
+        +241920*al**4*ta*de*e
+        +8709120*al**4*ta*ep*e
+        -23224320*al**4*ta*ep
+        -5806080*al**4*ta*ze*e
+        +11612160*al**4*ta*ze
+        -2425332*al**4*ta*e
+        +120960*al**4*ga**2*e
+        +8709120*al**4*ga*de*e
+        -23224320*al**4*ga*de
+        -5806080*al**4*ga*ep*e
+        +11612160*al**4*ga*ep
+        -1481760*al**4*ga*e
+        -2903040*al**4*de**2*e
+        +5806080*al**4*de**2
+        -987840*al**4*de*e
+        -725760*al**4*ep*e
+        +483840*al**4*ze*e
+        +606333*al**4*e
+        -181440*al**3*ta**3*e
+        -362880*al**3*ta**2*ga*e
+        -13063680*al**3*ta**2*de*e
+        +34836480*al**3*ta**2*de
+        +8709120*al**3*ta**2*ep*e
+        -17418240*al**3*ta**2*ep
+        +2222640*al**3*ta**2*e
+        -13063680*al**3*ta*ga**2*e
+        +34836480*al**3*ta*ga**2
+        +17418240*al**3*ta*ga*de*e
+        -34836480*al**3*ta*ga*de
+        +2963520*al**3*ta*ga*e
+        +2177280*al**3*ta*de*e
+        -1451520*al**3*ta*ep*e
+        -1111320*al**3*ta*e
+        +2903040*al**3*ga**3*e
+        -5806080*al**3*ga**3
+        +1088640*al**3*ga**2*e
+        -1451520*al**3*ga*de*e
+        -740880*al**3*ga*e
+        -544320*al**3*de*e
+        +362880*al**3*ep*e
+        +337239*al**3*e
+        +120960*al**2*ta**4*e
+        +17418240*al**2*ta**3*ga*e
+        -46448640*al**2*ta**3*ga
+        -11612160*al**2*ta**3*de*e
+        +23224320*al**2*ta**3*de
+        -1975680*al**2*ta**3*e
+        -17418240*al**2*ta**2*ga**2*e
+        +34836480*al**2*ta**2*ga**2
+        -4354560*al**2*ta**2*ga*e
+        +2903040*al**2*ta**2*de*e
+        +1481760*al**2*ta**2*e
+        +2903040*al**2*ta*ga**2*e
+        +2177280*al**2*ta*ga*e
+        -1451520*al**2*ta*de*e
+        -899304*al**2*ta*e
+        -725760*al**2*ga**2*e
+        -441504*al**2*ga*e
+        +294336*al**2*de*e
+        +213759*al**2*e
+        -4354560*al*ta**5*e
+        +11612160*al*ta**5
+        +14515200*al*ta**4*ga*e
+        -29030400*al*ta**4*ga
+        +1814400*al*ta**4*e
+        -4838400*al*ta**3*ga*e
+        -1814400*al*ta**3*e
+        +3628800*al*ta**2*ga*e
+        +1103760*al*ta**2*e
+        -1471680*al*ta*ga*e
+        -374220*al*ta*e
+        +249480*al*ga*e
+        +54375*al*e
+        -2903040*ta**6*e
+        +5806080*ta**6
+        +1451520*ta**5*e
+        -1814400*ta**4*e
+        +1471680*ta**3*e
+        -748440*ta**2*e
+        +217500*ta*e
+        -27625*e
+    )
+
+ka80 = kappa_cf(e80)
+g6v = g6_num(al, ta, ga, de, ep, ze, th80, e80)/(Decimal(2903040)*al**7)
+x13 = abs(g6v - ka80) < Decimal("1e-50")
+det13 = [f"|g_6 ka-free part - kappa| = {float(abs(g6v-ka80)):.2e}"]
+r8 = []
+for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
+    dd = Decimal(ks)
+    if dd > 50000:
+        continue
+    Tv = Decimal(vs)
+    m8 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+          + th80/(dd**5) + ka80/(dd**6))
+    m7 = (al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+          + th80/(dd**5))
+    if abs(Tv - m8) > Decimal(3)/(dd**7):
+        x13 = False
+    if abs((Tv - m7)*dd**6 - ka80) > Decimal(3)/dd:
+        x13 = False
+    r8.append(ks)
+det13.append(f"8-term |T-m8| <= 3/d^7 and |R7*d^6 - kappa| <= 3/d on "
+             f"{len(r8)} pts d<=5e4 (d={r8[0]}..{r8[-1]})")
+gate("X13_kappa", x13, "; ".join(det13))
+
 # ---------- summary ----------
 RESULTS["runtime_sec"] = round(time.time() - T0, 1)
 RESULTS["td_anchors"] = {"10": 31, "601": 2063, "1279": 4393, "2548": 8754, "3000": 10307}
@@ -422,7 +573,9 @@ RESULTS["first_collapse_D"] = 1279
 RESULTS["midpoint_mismatches"] = [1011, 1279, 2012, 2280, 2548]
 RESULTS["zeta_num"] = "-0.8690851431925038415877803891028923757631"
 RESULTS["theta_num"] = str(th80)
-RESULTS["kappa_observed"] = "-1.5525 (R7*d^6 at d=1e5; observation only)"
+RESULTS["kappa_observed"] = "-1.5525 (R7*d^6 at d=1e5; superseded by X13)"
+RESULTS["kappa_num"] = str(ka80)
+RESULTS["next_coeff_observed"] = "-2.0408 (R8*d^7 at d<=2e4; observation only)"
 with open(os.path.join(HERE, "output", "bt_verification.json"), "w") as f:
     json.dump(RESULTS, f, indent=1)
 print(f"\n{'ALL PASS' if RESULTS['all_pass'] else 'FAILURES PRESENT'} ({RESULTS['runtime_sec']}s)")
