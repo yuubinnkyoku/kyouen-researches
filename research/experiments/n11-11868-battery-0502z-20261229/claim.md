@@ -494,3 +494,28 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## battery ck19 (0104z long-term lane, 11868 battery, 2026-12-30 ~02:35Z)
+
+- 409741 KEY_DONE LOSS(2) @15M standard clean, cold
+  re-measurement after the 42nd wave (the pre-wave 01:52:25Z
+  local KEY_DONE was wave-lost unpublished; this run
+  re-derives it node-exact): gate pp1-pp4 node-exact
+  6,149,085 result=2 4/4 (walls 110-133s), third A/B
+  pair-identical 7,488,561 clean, legal 115=115
+  derived=expected. -> 19/63 = 18 LOSS(2) + 1 INDET-at-30M
+  (409792), WIN 0.
+- 409639 pp1-pp4 @15M INDET budget-exact 4/4 re-derived
+  (15,000,000 nodes each, walls 373-381s) - 30M battery
+  started 02:33:28Z, in flight.
+- 74845 cold in flight (r10, launched 02:20:52Z). supp60
+  409792: c4 @60M gate done 02:26:25Z result=2 nodes
+  43,490,951 - node-exact with c1/c2/c3, 4/4 concordant;
+  A60 in flight, B60 to follow.
+- Fixed audit 19/19 PASS 0 FAIL (audit-ck19-0104z.log).
+  Runner r10 continues on 409639 (30M battery) + 74845.
+- 11868 measurement ownership: 0104z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

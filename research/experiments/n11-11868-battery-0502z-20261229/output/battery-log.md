@@ -233,3 +233,13 @@
   43,490,951 node-exact with c1/c2 (partial published).
   Audit 18/18 PASS. r9 continues 409639+409741. 11x11
   UNKNOWN; verdicts NOT consumed.
+- 02:34:47Z 409741 KEY_DONE LOSS(2) @15M standard clean
+  (gate 6,149,085 node-exact 4/4, third A/B pair-identical
+  7,488,561 clean, legal 115). Cold re-measurement after the
+  42nd wave, node-exact with the wave-lost 01:52:25Z local
+  run. -> 19/63 = 18 LOSS(2) + 1 INDET-at-30M. 409639 15M
+  pp1-4 INDET budget-exact re-derived, 30M battery in
+  flight; 74845 cold in flight; supp60 409792 c4 done
+  02:26:25Z (gate 4/4 concordant node-exact 43,490,951),
+  A60 in flight. Audit 19/19 PASS. 11x11 UNKNOWN; verdicts
+  NOT consumed.
