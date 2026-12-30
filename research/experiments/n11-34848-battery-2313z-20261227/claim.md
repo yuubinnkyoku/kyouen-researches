@@ -1474,3 +1474,21 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## 2026-12-30 1315z lane - 34848 ck65 (+150622 LOSS(2), 30M battery)
+
+- +150622 LOSS(2) @30M battery clean: legal 107=107; gate
+  pp1-pp4 @15M INDET budget-exact (nodes=15,000,000 4/4);
+  b1-b4 @30M result=2 node-exact 15,354,932 4/4; third A/B
+  @30M pair-identical result=2 nodes=18,218,642 (no
+  escalation needed). Cross-wave determinism witness
+  CONFIRMED: b1-b4 node-exact 15,354,932 matches the
+  disclosed 47th-wave observation exactly.
+- Fixed audit 61/61 PASS 0 FAIL (audit-ck65-1315z.log);
+  REMAINING 1 key: 623813 (b1-b3 @30M result=2 node-exact
+  26,236,121 in flight, b1 matches the disclosed 47th-wave
+  value; r31 continues).
+- 61/62 = 61 LOSS(2), WIN 0. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive
+  right.
