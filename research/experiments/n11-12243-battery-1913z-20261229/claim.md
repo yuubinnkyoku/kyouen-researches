@@ -189,3 +189,13 @@ audit 13/13 PASS 0 FAIL (audit-ck9-0030z.log). In flight: 395741
 (r3 maxpar 1). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck10 (0030z long-term lane, r3, 2026-12-30, 02:01Z): +395741 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+7,200,668 result=2, walls 94-98s; third A/B pair-identical
+result=2 nodes 8,447,258 ttHits 4,290,527 ttOverwrites 4,253,018
+clean; legal 114=114 PASS) -> 14/63, 14 LOSS(2), WIN 0. Fixed
+audit 14/14 PASS 0 FAIL (audit-ck10-0030z.log). In flight: 385060
+(r3 maxpar 1). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
