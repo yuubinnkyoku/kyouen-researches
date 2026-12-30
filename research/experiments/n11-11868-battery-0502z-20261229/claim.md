@@ -387,3 +387,27 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## Takeover8 STAKE (0104z long-term lane, 2026-12-30 ~01:07Z)
+
+- Bar-expired orphan takeover: the 1719z owner has been silent
+  since ck16 a66f0e45 19:14:22Z (~5h50m, bar 120 min expired
+  ~21:14Z, RELEASED-on-death clause in every prior section);
+  no foreign claim on this battery in main as of 01:05Z
+  (search_commits re-checked). State: 16/63 = 15 LOSS(2) + 1
+  INDET-at-30M (409792, supp60 c1+c2 @60M published result=2
+  nodes 43,490,951 both; c3-c4 + A60/B60 unpublished wave-loss
+  resume-safe cold), WIN 0.
+- Plan: functional bridge (scripts 8 + input 2 + root docs +
+  done-16 per-key raws + raw-k18cal pair) -> pins -> k18cal
+  TAKEOVER8 bracket -> fixed audit 16/16 -> runner r9 relaunch
+  (409382 + 409524 cold, maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid, single-instance /proc check) + supp60-409792-resume
+  relaunch in parallel (c3-c4 + A60/B60 via skip-grep);
+  publish-as-you-go.
+- 11868 measurement ownership: 0104z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
