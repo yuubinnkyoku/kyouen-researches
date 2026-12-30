@@ -514,3 +514,8 @@ battery).
   00:19:29Z (413408 + 413387 cold). 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+- ck14 (2245z lane, 00:35Z): +413387 LOSS(2) standard clean; 30/63
+  done, 30 LOSS(2), WIN 0; fixed audit 30/30 PASS 0 FAIL. In flight:
+  413408 + 413124. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
