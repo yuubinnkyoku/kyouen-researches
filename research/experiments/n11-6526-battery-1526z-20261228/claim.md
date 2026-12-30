@@ -743,3 +743,23 @@ foreign publish on this battery triggers yield;
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts
 NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+ck34 (0515z long-term lane, r17, 2026-12-30, 07:04Z): +217595
+LOSS(2) @30M LADDER RESOLUTION - the first 6526 ladder key: gate
+pp1-pp4 @15M INDET budget-exact (result=0, nodes=15,000,000
+4/4), b1-b4 @30M node-exact 24,248,190 result=2 4/4, third A/B
+@30M pair-identical 29,254,778 / ttHits 14,317,559 clean, legal
+109=109 (done marker capres=30000000 res15=0; cold re-measure of
+the wave-killed in-flight key). +34287 LOSS(2) @15M standard
+clean: gate pp1-pp4 node-exact 4,236,130 result=2 4/4, third A/B
+pair-identical 4,965,892 / ttHits 2,656,924 clean, legal 109=109.
++211923 LOSS(2) @15M standard clean: gate pp1-pp4 node-exact
+6,976,490 result=2 4/4, third A/B pair-identical 8,291,238 /
+ttHits 4,172,936 clean, legal 113=113. -> 52/63, 52 LOSS(2), WIN
+0. Fixed audit 52/52 PASS 0 FAIL (audit-ck34-0704z.log);
+REMAINING 11, head 148685/148996 (in flight on r17). 6526
+measurement ownership: 0515z lane; a foreign publish on this
+battery triggers yield; RELEASED-on-death if no next publish.
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
