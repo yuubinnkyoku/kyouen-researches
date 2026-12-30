@@ -365,6 +365,20 @@ third B). A single runner r6 (pid 5171, /proc-verified, one
 process) was then launched for the remaining 25 keys; first
 wave 446129 (resume) + 427157 cold. 25 keys remaining.
 
+## Checkpoint 15 (2151z, 2112z long-term lane)
+
+41/63 done, all LOSS(2), fixed audit 41/41 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New from runner r6:
+427157 (gate 4/4 node-exact 3,899,487; third pair
+4,512,925/2,470,412 clean; legal 108), 446129 (incident-window
+resume; stray header pairs remain as comments, exactly 4 pp
+replay rows, no duplicates; gate 4/4 node-exact 10,658,698;
+third pair 12,645,966/6,502,284 clean; legal 114), 492584
+(gate 4/4 node-exact 5,591,675; third pair 6,611,622/3,484,667
+clean; legal 113). gate-446129.txt / legal-446129.txt supersede
+the ck13 partial versions. Closure rehearsal re-confirmed at 38
+keys (0 mismatches). 22 keys remaining.
+
 14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
