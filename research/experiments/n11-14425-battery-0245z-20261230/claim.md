@@ -162,3 +162,25 @@ viable_rank 223 = 14425@63 from-scratch battery.
   106). Fixed audit 12/12 PASS 0 FAIL. In flight: 489047, 489145.
   11x11 UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## takeover1 stake (0816z long-term lane, 2026-12-30 ~08:18Z)
+
+- Orphan takeover: 0245z owner silent since ck5 8486a7ad 04:25:11Z
+  (last publish), 120-min ownership bar expired 06:25Z, ~3.9h silent
+  at this stake. Runner r2 died with the lane (489047 + 489145 were
+  in flight at ck5 publish); both keys are unpublished resume-safe
+  cold (no done markers; partial gate rows were local-only and lost).
+- State at stake: 12/63 done, 12 LOSS(2), WIN 0.
+- Pre-push re-check at latest main 9b5c9a10 (08:07:19Z): commit
+  search "14425" shows no foreign stake/takeover publish after ck5;
+  no 14425 directory change outside this kit.
+- Plan: re-bridge (74 published kit files, sha256 vs the published
+  MANIFEST), k18cal TAKEOVER1 bracket, fixed audit (12/12 expected),
+  runner r3 relaunch (maxpar 2, STOP_AT_WIN, budget 100000s,
+  done-marker skip, setsid detached), 489047 + 489145 cold first.
+- 14425 measurement ownership: 0816z lane; a foreign publish on this
+  battery triggers yield per the first-claim precedent;
+  RELEASED-on-death if no next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
