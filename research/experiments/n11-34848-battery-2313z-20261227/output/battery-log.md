@@ -888,3 +888,14 @@
   131198 on r24. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+- 01:50:46Z Takeover16 (0104z lane) after the 2130z owner went
+  silent post-ck61 (23:21Z, bar expired 01:21Z,
+  RELEASED-on-death). Bridge 236/236 blob-exact (partial:
+  history logs not re-fetched), pins verified, k18cal
+  TAKEOVER16 bracket PASS 01:50:37Z (gate 2,794,769
+  node-exact both passes, walls 70/71s co-hosted; third
+  3,206,199/1,825,665/66,792 clean), fixed audit 55/55 PASS.
+  Runner r25 launched (maxpar 1 while the 11868 lane co-hosts
+  3 node processes, STOP_AT_WIN, budget 100000s), 623813 cold
+  first, single-tree /proc verified. 55/62 = 55 LOSS(2),
+  WIN 0. 11x11 UNKNOWN; verdicts NOT consumed.
