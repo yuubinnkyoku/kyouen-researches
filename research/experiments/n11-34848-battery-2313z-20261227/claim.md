@@ -1157,3 +1157,231 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   maxpar 2 (solo host, 2 cores, within the ~4-parallel
   lane guideline), STOP_AT_WIN; 623813 + 131198 cold
   first (the r26 wave-loss in-flight key first). Early
+  r27 harvest: 131198 KEY_DONE 05:35:20Z (capres=15M
+  res15=2), 440178 KEY_DONE 05:43:00Z (capres=15M
+  res15=2), 623813 INDET-at-15M -> BATTERY30M started
+  05:41:24Z (b1-b4 @30M in flight), 354781 launched
+  05:43:00Z.
+- 34848 measurement ownership: 0500z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
+
+## ck62 (0500z long-term lane, 2026-12-30 ~05:55Z) - RESULTS
+
+- +131198 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 6,710,942 result=2 4/4 (walls 62-107s
+  co-hosted with the r27 30M battery); third A/B
+  pair-identical 7,995,553 / ttHits 4,069,229 clean;
+  legal 107=107 derived=expected. KEY_DONE 05:35:20Z.
+- +440178 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 5,964,910 result=2 4/4; third A/B
+  pair-identical 7,032,068 / ttHits 3,754,709 clean;
+  legal 109=109. KEY_DONE 05:43:00Z.
+- +354781 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 5,206,876 result=2 4/4; third A/B
+  pair-identical 6,075,218 / ttHits 3,269,884 clean;
+  legal 108=108. KEY_DONE 05:49:29Z.
+- -> 58/62 = 58 LOSS(2), WIN 0. Fixed audit 58/58
+  PASS 0 FAIL (audit-ck62-0500z.log); REMAINING 4
+  keys: 623813 (BATTERY30M b1-b4 @30M in flight since
+  05:41:24Z, INDET-at-15M per r24/r25/r26 precedent),
+  36389 (launched 05:49:29Z), 257222, 150622.
+- 34848 measurement ownership: 0500z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
+
+## 45th-wave recovery note (0500z long-term lane, 2026-12-30 ~06:05Z)
+
+- Env reset (~06:00Z, 45th wave) killed the sandbox: runner
+  r27 (pid 35218, launched 05:26:31Z) and the entire local
+  work tree were lost. Published state (takeover17 stake
+  4efa294b, evidence 2e6737f5, ck62 89e09b2b -> 58/62) is
+  safe on main; this note re-establishes lane ownership
+  within the 120-min bar (expires ~07:03Z from stake
+  05:03:07Z).
+- Lost in-flight (unpublished, resume-safe cold, no
+  evidence loss): 623813 (BATTERY30M b1-b4 @30M running
+  since 05:41:24Z, ~19 of ~44 min elapsed; INDET-at-15M
+  per r24/r25/r26 precedent), 36389 (gate pp passes
+  running since 05:49:29Z), 257222 and 150622 (not yet
+  started). All four keys will be re-measured cold by the
+  relaunched runner; the deterministic engine makes the
+  partials resume-safe (412106/383893/323428-c2 cross-wave
+  precedents).
+- Plan: functional re-bridge -> k18cal RECOVERY bracket ->
+  fixed audit 58/58 -> runner r28 relaunch (623813 +
+  36389 cold, then 257222, 150622) -> recovery evidence
+  publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
+
+## 45th-wave recovery evidence (0500z long-term lane, 2026-12-30 ~06:16Z)
+
+- Functional re-bridge 176/176 git-blob-SHA-1-exact
+  (scripts 8 + input 2 + done/gate/third 58x3 + raw-k18cal
+  pair 2; legal/slice/audit-history logs are published and
+  not functionally required - audit_34848.py reads only
+  done/gate/third/keys, measure_one regenerates legal
+  probes for new keys). Engine pins re-verified by
+  k18cal sha_pin (jsreplay 845856175d, third_impl
+  08ea958ff59c).
+- k18cal RECOVERY45-0500Z bracket PASS 06:14:50Z: gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes;
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean (k18cal-recovery45-0500z.log; raw-k18cal pair
+  published with the new rows appended).
+- Fixed audit 58/58 PASS 0 FAIL (audit-recovery45-0500z.log);
+  REMAINING 4 keys: 623813 36389 257222 150622.
+- Runner r28 launched 06:14:59Z (pid 15974, budget
+  100000s, maxpar 2, STOP_AT_WIN, setsid; single instance
+  verified via /proc scan): 623813 + 36389 cold. 623813 is
+  the 30M-battery key (INDET-at-15M per r24/r25/r26
+  precedent; b1-b4 @30M ~44 min expected). 257222 and
+  150622 queue behind. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
+
+## ck63 (0500z long-term lane, 2026-12-30 ~06:26Z) - RESULTS
+
+- +36389 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 6,001,477 result=2 4/4 (walls 67-76s
+  co-hosted with the 623813 15M passes); third A/B
+  pair-identical 7,015,180 / ttHits 3,678,632 clean;
+  legal 105=105 derived=expected. KEY_DONE 06:21:36Z.
+  Cold re-measure of the r27 in-flight loss (45th wave).
+- -> 59/62 = 59 LOSS(2), WIN 0. Fixed audit 59/59
+  PASS 0 FAIL (audit-ck63-0500z.log); REMAINING 3
+  keys: 623813 (15M pp passes running, 30M battery
+  expected per r24/r25/r26 precedent), 257222, 150622.
+- 34848 measurement ownership: 0500z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
+
+## ck64 (0500z long-term lane, 2026-12-30 ~06:33Z) - RESULTS
+
+- +257222 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 7,042,411 result=2 4/4 (walls ~85-104s
+  co-hosted with the 623813 passes); third A/B
+  pair-identical 8,450,076 / ttHits 4,340,287 clean;
+  legal 111=111 derived=expected. KEY_DONE 06:29:41Z.
+  Not previously started (r27 had not reached it).
+- -> 60/62 = 60 LOSS(2), WIN 0. Fixed audit 60/60
+  PASS 0 FAIL (audit-ck64-0500z.log); REMAINING 2
+  keys: 623813 (BATTERY30M b1-b4 @30M running since
+  06:28:21Z), 150622 (launched 06:29:41Z).
+- 34848 measurement ownership: 0500z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
+
+## 2026-12-30 0955z lane - 34848 takeover18 stake (bar-expired orphan takeover)
+
+- 0500z owner silent since ck64 15330671 06:32:09Z (~3.3h;
+  120-min bar expired ~08:32Z, RELEASED-on-death; no recovery
+  note after the 46th env-reset wave ~08:15-08:59Z killed the
+  sandbox fleet). Takeover18 stake, claim-first; no competing
+  claim at the pre-push re-check (latest main 7bebdedb
+  09:40:38Z, 11868 ck20).
+- State 60/62 = 60 LOSS(2), WIN 0. REMAINING 2 keys: 623813
+  (30M-battery key: INDET-at-15M per r24/r25/r26 precedent,
+  b1-b4 @30M expected; r28 in-flight loss, resume-safe cold)
+  and 150622 (standard; r28 in-flight loss, resume-safe
+  cold).
+- Plan: functional bridge (scripts 8 + input 2 + done/gate/
+  third 60x3 + raw-k18cal pair 2) -> engine pins -> k18cal
+  TAKEOVER18 bracket -> fixed audit 60/60 -> runner r29
+  (623813 + 150622 cold, maxpar 2, STOP_AT_WIN, budget
+  100000s) -> evidence publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## 2026-12-30 0955z lane - 34848 takeover18 evidence (RESULTS)
+
+- Bridge functional 195/195 git-blob-SHA-1-exact (scripts 8 +
+  input 2 + root docs 3 + done/gate/third 60x3 + raw-k18cal
+  pair 2; history logs not re-fetched, partial-bridge per
+  takeover2-17 precedent). Engine pins re-verified by k18cal
+  sha_pin (jsreplay 845856175d, third_impl 08ea958ff59c).
+- k18cal TAKEOVER18 bracket PASS 10:09:21Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 14/14s
+  solo, no co-host); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (k18cal-takeover18-0955z.log;
+  raw-k18cal pair published with the new rows appended).
+- Fixed audit 60/60 PASS 0 FAIL (audit-takeover18-0955z.log);
+  REMAINING 2 keys: 623813 150622.
+- Runner r29 launched 10:09:37Z (pid 18339, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; single instance verified via
+  /proc scan): 623813 (30M-battery key, INDET-at-15M per
+  r24/r25/r26/r28 precedent) + 150622 (standard) cold.
+- 34848 measurement ownership: 0955z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 60/62 = 60 LOSS(2), WIN 0. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
+
+## 2026-12-30 0955z lane - CORRIGENDUM: claim.md truncation incident (published ~10:50Z)
+
+- Both takeover18 pushes (stake 82aa07fa, evidence 4698ff47)
+  carried a READ-TRUNCATED claim.md: the push helper read the
+  local file via a filesystem read with an undocumented
+  ~64KB cut, so the file pushed to main was the first 63949
+  bytes (1159 lines) - the stake commit shows claim.md
+  -128 lines, and the intended stake/evidence sections never
+  reached the file (they exist only in the commit messages).
+  The evidence commit therefore shows no claim.md change
+  (identical truncated blob).
+- Lost from main's claim.md between 09:58Z and this
+  corrigendum: the takeover17 RESULTS tail ("Early harvest..."
+  onward), ck62 RESULTS, the 45th-wave recovery note, the
+  45th-wave recovery evidence, ck63 RESULTS and ck64 RESULTS
+  (128 lines). battery-log.md was NEVER affected (1013 lines
+  intact; all corresponding sections present there), and the
+  raw/audit/k18cal/runner files of the evidence commit were
+  fetch-back verified byte-exact.
+- This commit restores the pristine pre-stake claim.md
+  (fetched at commit 7bebdedb, 69935 bytes, git blob
+  123c8e3808abb6633fda06184c2b52f273404700) and re-appends
+  the intended takeover18 stake and evidence sections verbatim
+  above, so the file history is whole again.
+- Lesson (lane convention update): never push file content
+  that was round-tripped through a default filesystem read;
+  fetch from git and pass the text directly, or page the read
+  with explicit offset/limit and verify byte counts.
+
+## 2026-12-30 0955z lane - 47th-wave recovery note
+
+- Env reset (~10:40-10:45Z, 47th wave) killed runner r29 and
+  the entire local work tree. Published state (takeover18
+  stake + evidence 4698ff47 -> 60/62, audit 60/60, k18cal
+  TAKEOVER18 bracket, raw-k18cal pair) is safe on main.
+- Lost in-flight (unpublished, resume-safe cold, observed
+  values disclosed as cross-wave determinism witness
+  candidates per the 86339/c2-323428 precedent):
+  - 150622: legal 107=107; gate pp1-pp4 @15M INDET
+    budget-exact (nodes=15,000,000 4/4); b1-b4 @30M result=2
+    node-exact 15,354,932 4/4 (b1 10:26:45Z, b2 10:30:10Z,
+    b3 10:33:36Z, b4 10:37:03Z); third A @30M done 10:39:17Z
+    (result unpublished locally, lost). 30M-battery LOSS(2)
+    expected pending cold re-measure.
+  - 623813: legal 114=114; gate pp1-pp4 @15M INDET
+    budget-exact (nodes=15,000,000 4/4); b1 @30M result=2
+    nodes=26,236,121 (10:28:49Z); b2 in flight at wave time.
+- Plan: functional re-bridge -> k18cal RECOVERY47 bracket ->
+  fixed audit 60/60 -> runner r30 relaunch (623813 + 150622
+  cold, maxpar 2, STOP_AT_WIN, budget 100000s) -> recovery
+  evidence publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

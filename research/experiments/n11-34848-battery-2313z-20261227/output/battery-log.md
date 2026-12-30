@@ -1011,3 +1011,22 @@
   WIN 0. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 2026-12-30 0955z lane - 34848 47th-wave recovery note
+
+- Env reset (~10:40-10:45Z) killed runner r29 + local kit.
+  Published 60/62 safe (takeover18 evidence 4698ff47).
+- Lost in-flight (resume-safe cold): 150622 (pp1-4 @15M INDET
+  budget-exact; b1-b4 @30M result=2 node-exact 15,354,932
+  4/4; third A @30M done, unpublished) and 623813 (pp1-4
+  @15M INDET budget-exact; b1 @30M result=2 nodes=26,236,121;
+  b2 in flight). Cold re-measure by r30 will double as the
+  cross-wave determinism witness check.
+- claim.md corrigendum published in the same commit: the
+  takeover18 stake/evidence pushes carried a read-truncated
+  claim.md (-128 lines); restored from the pristine 7bebdedb
+  blob with the intended sections re-appended.
+- Plan: re-bridge -> k18cal RECOVERY47 -> audit 60/60 ->
+  runner r30 (623813 + 150622 cold). 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
