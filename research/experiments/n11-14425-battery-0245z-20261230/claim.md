@@ -223,3 +223,15 @@ viable_rank 223 = 14425@63 from-scratch battery.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck6 addendum (0816z lane, 2026-12-30 08:31Z)
+
+- 13/63 done, 13 LOSS(2), WIN 0. 489145 LOSS(2) @15M standard clean
+  cold: gate pp1-pp4 node-exact 10,725,871 result=2 4/4 (walls
+  228/135/133/135s), third A/B pair-identical 12,805,730 clean,
+  legal 104==104. KEY_DONE 08:28:16Z. Fixed audit 13/13 PASS 0 FAIL
+  (audit-ck6-0830z.log). In flight: 489047 (pp1-pp3 INDET @15M
+  budget-exact -> 30M battery candidate, first ladder key of this
+  battery), 292020 (launched 08:28:16Z). 11x11 UNKNOWN; verdicts
+  NOT consumed; adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
