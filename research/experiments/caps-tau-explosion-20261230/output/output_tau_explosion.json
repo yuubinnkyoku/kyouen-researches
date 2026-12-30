@@ -1,0 +1,59 @@
+{
+ "G0_engine_regression": {
+  "n": 180,
+  "fail": 0
+ },
+ "G1_laurent_proof_grade": {
+  "n": 702,
+  "fail": 0
+ },
+ "grid_size": 71,
+ "G2_convergence": {
+  "n": 142,
+  "fail": 0
+ },
+ "G3_remainder_lemma": {
+  "n": 6532,
+  "fail": 0,
+  "worst_ratio": 0.07643392007651077
+ },
+ "G4_window_theorem": {
+  "n": 355,
+  "fail": 0
+ },
+ "G5_observation": {
+  "cases": 71,
+  "max_dev": 0.7287968441814595,
+  "max_dev_at": [
+   5,
+   8,
+   49
+  ],
+  "tau_equals_z": 71,
+  "fail": 0
+ },
+ "G6_regressions": {
+  "n": 41,
+  "fail": 0
+ },
+ "G7_asymptotics": {
+  "n": 422,
+  "fail": 0
+ },
+ "G9_T5_certificates": {
+  "n": 13860,
+  "bad": 0,
+  "bad_examples": [],
+  "fail": 0
+ },
+ "G8_refined_observation": {
+  "cases": 71,
+  "max": 0.9933200117967353,
+  "median": 0.5814447229878513,
+  "note": "report only; plain P is empirically at least as sharp"
+ },
+ "total_checks": 8269,
+ "total_failures": 0,
+ "fail_counts_by_label": {},
+ "all_pass": true
+}
