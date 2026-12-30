@@ -661,3 +661,23 @@ other battery runner on this host). 6526 measurement ownership:
 RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck30 (0515z long-term lane, r16, 2026-12-30, 05:41Z): +219928
+LOSS(2) @15M standard clean - DETERMINISM WITNESS grade: gate
+pp1-pp4 node-exact 10,823,686 result=2 4/4, third A/B
+pair-identical 13,022,038 / ttHits 6,640,571 clean, legal 108=108
+(cold re-measure of the owner-death in-flight key; the r15 owner
+never published a partial for it, so this is the first full
+record). +220534 LOSS(2) @15M standard clean: gate pp1-pp4
+node-exact 4,698,130 result=2 4/4, third A/B pair-identical
+5,484,814 clean, legal 108=108 (cold re-measure of the second
+owner-death in-flight key). +221073 LOSS(2) @15M standard clean:
+gate pp1-pp4 node-exact 4,077,096 result=2 4/4, third A/B
+pair-identical 4,757,253 clean, legal 109=109. -> 43/63, 43
+LOSS(2), WIN 0. Fixed audit 43/43 PASS 0 FAIL
+(audit-ck30-0541z.log); REMAINING 20, head 213358/214585 (in
+flight on r16). 6526 measurement ownership: 0515z lane; a foreign
+publish on this battery triggers yield; RELEASED-on-death if no
+next publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
