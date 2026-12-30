@@ -308,3 +308,13 @@ audit 19/19 PASS 0 FAIL (audit-ck16-1036z.log). In flight:
 412723 + 410159 (r4 maxpar 2). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck17 (1036z long-term lane, r4, 2026-12-30, 11:26Z): +412723 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+8,073,489 result=2; third A/B pair-identical result=2 nodes
+9,661,132 ttHits 4,806,733 ttOverwrites 5,466,832 clean; legal
+113=113 PASS) -> 20/63 raw-published, 20 LOSS(2), WIN 0. Fixed
+audit 20/20 PASS 0 FAIL (audit-ck17-1036z.log). In flight: 410159
++ 405745 (r4 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
