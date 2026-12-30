@@ -102,6 +102,20 @@ inner_l = (e_lo−1) + e_lo·(L̲−1)
 R⁻ = 2·Blo·inner_l − (x_lo−1)
 ```
 
+**注記 (2026-12-30 fast lane corrigendum、0955z 監査に基づく)**: 上の Φ_lo の
+j=5 係数は本 README・出版 sups (beta_verification.json の scan 値) では **−15**
+(−c⁵/(4m⁴) 相当、looser) だが、**beta_derive.py の実装は −(15/2)**
+(−c⁵/(8m⁴) 相当、tighter) である。真の j=5 項は −3 相当 (−c⁵/(20m⁴)) で、
+両形式とも S₅ 以下の正当な下界 (−15 ≤ −(15/2) ≤ −3)。derive のゲートは
+−(15/2) 形式で走っており出版 sups より強い。出版 sups (−15 形式) は真の
+マージンの有効な上界のまま (G1b の 18/25 は両形式で成立)。**健全性への影響は
+ない** (分類: ドキュメント/コード整合性レベル)。d=28 での両形式の差は
+d·c⁵/(8a₀⁴) であり、実測差分 (厳密分数) との恒等一致を 0955z fast lane 監査
+(research/log/2026-12-30-0955z-fast-lane-caps-euew-independent-verification.md §2)
+が機械検証済み (EU kit の −(15/2) 形式との delta@28 ギャップ 1.5e−6 が
+構成差でなく形式差そのものことも同時に確定)。derive の実装を −15 に戻すと
+出版 derive 出力との再現性が切れるため、本注記をもって確定 (最小干渉)。
+
 ## 5. チェーン (U) 上側
 
 t = t⁺_ε ∈ [x⁺, x⁺+2) で:
