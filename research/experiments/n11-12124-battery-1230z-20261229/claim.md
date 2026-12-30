@@ -621,3 +621,21 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## Recovery STAKE (0612z lane, 2026-12-30 ~07:12Z)
+
+- Env-reset wave killed the r9 runner and the local kit
+  (~07:09Z). Published state stands: 33/63 = 33 LOSS(2), WIN 0
+  (ck17 02cad211). Lost unpublished (resume-safe cold): 410917
+  (heavy standard, gate pp3 done 07:00:49Z, pp4 was running),
+  79293 (ONE_END 07:07:47Z - fully measured before the wave but
+  raws lost before any read or publish, cold re-measure, no
+  numbers observed), 399289 (launched 07:07:47Z, partials at
+  most). Re-bridge + k18cal RECOVERY bracket + fixed audit +
+  runner relaunch to follow.
+- 12124 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
