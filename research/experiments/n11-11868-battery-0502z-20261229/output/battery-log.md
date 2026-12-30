@@ -226,3 +226,10 @@
   9,017,992 clean, legal 113). -> 17/63 = 16 LOSS(2) + 1
   INDET-at-30M. Audit 17/17 PASS. r9 continues 409524+409639;
   supp60 c3 in flight. 11x11 UNKNOWN; verdicts NOT consumed.
+- 01:39:33Z 409524 KEY_DONE LOSS(2) @15M standard clean
+  (gate 11,540,743 node-exact 4/4, third A/B pair-identical
+  14,245,455 clean, legal 114). -> 18/63 = 17 LOSS(2) + 1
+  INDET-at-30M. supp60 409792 c3 @60M result=2 nodes
+  43,490,951 node-exact with c1/c2 (partial published).
+  Audit 18/18 PASS. r9 continues 409639+409741. 11x11
+  UNKNOWN; verdicts NOT consumed.

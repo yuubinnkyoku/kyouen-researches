@@ -459,3 +459,23 @@ battery).
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## ck18 (0104z long-term lane, 2026-12-30 ~01:42Z) - RESULTS
+
+- +409524 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 11,540,743 result=2 4/4 (walls 238-281s
+  co-hosted), third A/B pair-identical 14,245,455 / ttHits
+  6,984,769 clean, legal 114=114 derived=expected. -> 18/63
+  = 17 LOSS(2) + 1 INDET-at-30M (409792), WIN 0.
+- supp60 409792 in-flight partial: c3 @60M gate RESOLVES
+  result=2 nodes=43,490,951 (01:31:38Z) - node-exact with
+  c1/c2 (three of four 60M gate passes concordant). c4 @60M
+  in flight; A60/B60 to follow. Evidence-protection partial
+  published per the 956122 precedent.
+- Fixed audit 18/18 PASS 0 FAIL (audit-ck18-0104z.log).
+  Runner r9 continues on 409639 + 409741.
+- 11868 measurement ownership: 0104z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
