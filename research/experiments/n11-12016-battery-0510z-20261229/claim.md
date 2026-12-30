@@ -1140,3 +1140,38 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   scratch), WIN 0. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover14 STAKE (2351z long-term lane, 2026-12-30 23:59Z)
+
+- Bar-expired orphan takeover: the 1950z owner has been
+  silent since the raws LF repair 81d7bde4 21:30:41Z
+  (~2h29m at stake time; the 120-min orphan bar expired
+  23:30:41Z). Takeover13 (stake 691f892c 21:07:12Z,
+  evidence 84de9c20 + db90a56d 21:18:55Z/21:19:45Z)
+  launched runner r17 21:18:06Z (pid 19380, maxpar 2) on
+  412014 (trap) + 408915 cold; no r17 result has been
+  published for >2h20m. Pre-push re-check at main
+  772e2893 (23:52:51Z): no commit touching this battery
+  directory since 21:30:41Z; no competing 12016 claim on
+  main.
+- State: 54/63 = 54 LOSS(2) (all rows adoption-pending
+  scratch), WIN 0. REMAINING 9 keys: 412014 (trap key;
+  r15-observed b1/b2 result=2 nodes 24,355,652 node-exact
+  pair, cross-wave determinism expected at cold
+  re-measure) + 408915, then 205413 402458 394265 382913
+  368312 347542 54905 in published priority order.
+- Plan: functional re-bridge (root docs + input 2 +
+  scripts 8 + per-key raws 54x4 + raw-k18cal pair 2,
+  history logs not re-fetched, takeover2-13 precedent) ->
+  engine pin verify (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430f / keys-12016 0417ff4f)
+  -> k18cal TAKEOVER14 bracket -> fixed audit 54/54 ->
+  runner r18 (412014 + 408915 cold first, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> evidence
+  publish -> publish-as-you-go ck35+.
+- 12016 measurement ownership: 2351z lane; a foreign
+  publish on this battery triggers yield;
+  RELEASED-on-death if no next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
