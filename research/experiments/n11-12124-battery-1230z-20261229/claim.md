@@ -574,3 +574,19 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## ck15 (0612z lane, 2026-12-30 ~06:42Z) - RESULTS
+
+- +413124 LOSS(2) @15M standard clean - the 2245z r8 in-flight
+  loss key, cold re-measured: gate pp1-pp4 node-exact 4,208,802
+  4/4 result=2 (walls 102/101/101/104s, 4-way co-host
+  contention), third A/B pair-identical 4,848,306 / ttHits
+  2,692,890 clean, legal 96=96.
+- Fixed audit 31/31 PASS 0 FAIL (audit-ck15-0612z.log). -> 31/63
+  = 31 LOSS(2), WIN 0. 32 keys remain. In flight: 413408 (gate
+  pp4 done, third next) + the unmeasured tail.
+- 12124 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
