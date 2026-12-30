@@ -1042,3 +1042,19 @@
   verified). 60/62 = 60 LOSS(2), WIN 0. 11x11 empty board
   UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## 2026-12-30 1315z lane - 34848 takeover19 stake (bar-expired orphan takeover)
+
+- 0955z owner silent since 1abd3248 11:08:11Z (bar expired
+  13:08:11Z, RELEASED-on-death; r30 died with the inter-turn
+  env reset). Claim-first stake, no competing claim at the
+  pre-push re-check (latest main 409fb035).
+- State 60/62 = 60 LOSS(2), WIN 0. REMAINING: 623813
+  (30M-battery) + 150622 (30M-battery per 47th-wave
+  observation), both resume-safe cold. Plan: bridge ->
+  k18cal TAKEOVER19 -> audit 60/60 -> runner r31 (cold,
+  maxpar 2, STOP_AT_WIN) -> evidence; on 62/62 closure
+  pipeline (merge_raw -> build_verdict -> k18cal END ->
+  final audit -> closure docs). 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
