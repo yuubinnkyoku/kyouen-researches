@@ -1268,3 +1268,20 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+ck32 (1633z long-term lane, r14, 2026-12-30, 17:07Z): +392088
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 3,408,671 result=2; third A/B pair-identical
+result=2 nodes 3,920,475 ttHits 2,164,114 ttOverwrites 264,751
+clean; legal 105=105 PASS) + 380176 LOSS(2) @15M standard
+clean (gate pp1-pp4 4/4 fresh-cold node-exact 3,265,473
+result=2; third A/B pair-identical result=2 nodes 3,738,846
+ttHits 2,115,368 ttOverwrites 190,460 clean; legal 109=109
+PASS) -> 48/63 raw-published, 48 LOSS(2), WIN 0. Both are
+cold re-measures of the 53rd-wave-lost KEY_DONEs and reproduce
+the pre-wave observations (capres=15M res15=2) = protocol-path
+witnesses. Fixed audit 48/48 PASS 0 FAIL (audit-ck32-1633z.log).
+In flight: 364711 + 343048 (r14 maxpar 2). 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
