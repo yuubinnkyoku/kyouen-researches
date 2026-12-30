@@ -132,18 +132,25 @@ boards (the m=25 seed's own board was already covered by the declared
 m25-b25 run). All official runs below were executed AFTER the amendment
 commit.
 
-| run | board | U | candidates (formula-exact) | safe | witnesses |
-|-----|-------|---|---------------------------:|-----:|----------:|
+| run | board | U | candidates (formula-exact) | safe-maximal | witnesses |
+|-----|-------|---|---------------------------:|-------------:|----------:|
 | w23-b23 | 6x23 | ∅ | 2,437,566 | 6 | **6** |
 | c1-b24  | 6x24 | ∅ | 2,711,790 | 4 | **4** |
 | c2-b24  | 6x24 | ∅ | 2,711,790 | 1 | **1** |
 
-- **11 new witnesses found** (`output/witnesses-selfboard/`): every safe
-  candidate in all three runs is maximal, and all 11 are 29-stone
-  row-deficient maximal safe configurations (rows [5,4,5,5,5,5] x10,
-  [5,5,4,5,5,5] x1). In every case the seed itself has U = ∅ on its own
-  board (maximality is easiest there), yet its 2-edit neighborhood
-  contains other witnesses — unlike the m=25 seed.
+(The engine's `safe` counter counts candidates passing `safe_and_max`,
+i.e. safe-MAXIMAL states — it does not count safe-but-not-maximal
+candidates; see the correction note in the layer-2 section.)
+
+- **11 new witnesses found** (`output/witnesses-selfboard/`): the 11 are
+  exactly the safe-maximal states found by the runs (`safe` counter ==
+  witness list, by engine semantics), all 29-stone row-deficient maximal
+  safe configurations (rows [5,4,5,5,5,5] x10, [5,5,4,5,5,5] x1). In
+  every case the seed itself has U = ∅ on its own board (maximality is
+  easiest there), yet its 2-edit neighborhood contains other witnesses —
+  unlike the m=25 seed. Whether additional safe-but-not-maximal
+  candidates exist is not measured by the run counters (the 435
+  pure-removal candidates per run are trivially safe).
 - **Bounds unchanged**: 6x23 and 6x24 already carry published witnesses,
   so **M_{6,6} stays in [26, 495]** and the frontier stays 6x26. The 11
   are new congruence classes added to the (6,6) witness census.
@@ -189,7 +196,7 @@ transplanted at shift 0) enumerated on BOTH the 6x25 and 6x26 boards
 (22 configurations). All official runs below were executed AFTER the
 amendment-2 commit.
 
-| seed group | board | U per run | candidates (formula-exact) | safe | witnesses |
+| seed group | board | U per run | candidates (formula-exact) | safe-maximal | witnesses |
 |------------|-------|-----------|---------------------------:|-----:|----------:|
 | w23b23 x6 | 6x25 | (23,1),(24,1) | 3,000,630 each | 0 | **0** |
 | w23b23 x6 | 6x26 | (23,1),(24,1),(25,1) | 3,304,086 each | 0 | **0** |
@@ -199,11 +206,19 @@ amendment-2 commit.
 | c2b24 x1 | 6x26 | (24,2),(25,2) | 3,304,086 | 0 | **0** |
 
 - **Complete negative**: 22 runs, 69,351,876 enumerated final states,
-  0 safe, 0 safe-maximal. Notably **safe = 0** in every run — and this is
-  uniform across ALL 30 transplant runs of both seed generations (the
-  parent-declaration 8 runs also recorded safe = 0): on the 6x25/6x26
-  boards, NO two-edit neighbor of any known witness is even safe, let
-  alone maximal. The safety gate alone kills the entire layer.
+  0 safe-maximal, 0 witnesses. **Correction (2026-12-30, same session,
+  post-publication)**: an earlier draft of this section and of amendment
+  declaration 2 read the engine's `safe = 0` output as "no configuration
+  in the layer is even safe" — that was a misreading of the counter
+  semantics (`safe_and_max` returns None for unsafe OR non-maximal, so
+  the `safe` counter equals the safe-MAXIMAL count and safe-but-not-
+  maximal states are not counted at all). In fact the 435 pure-removal
+  candidates per run (29 one-stone + 406 two-stone removals, a = 0) are
+  trivially safe, and on a transplant board (U ≠ ∅) they can never be
+  maximal because removals cannot block the uncovered cells; the
+  witness-free content of the layer therefore lies entirely in the
+  a ≥ 1 candidates. The headline negative (0 safe-maximal, layer closed)
+  is unaffected by the correction.
 - **Layer closure**: together with the parent-declaration 8 runs
   (25,218,864 states), the complete two-edit neighborhoods of ALL 15
   known (6,6) witnesses (4 published + 11 new) are witness-free on both
