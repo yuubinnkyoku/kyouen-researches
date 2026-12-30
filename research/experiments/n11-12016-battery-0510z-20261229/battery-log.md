@@ -607,3 +607,14 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   LOSS(2), WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## 2026-12-30 0612z ck27 (+408067)
+- +408067 LOSS(2): the 2330z-lost key, cold re-measured.
+  Gate 12,935,370 node-exact 4/4 result=2; third A/B at 15M
+  INDET runlimit:cap pair-identical (15,000,001 / 7,810,364);
+  A30/B30 at 30M pair-identical 15,243,563 / 7,949,327 clean,
+  result=2 == gate (third-escalation pattern, 2200z ck2
+  precedent). Legal 104. Audit 45/45 PASS. -> 45/63 = 45
+  LOSS(2), WIN 0. 412014 30M battery + 307761 in flight.
+  11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

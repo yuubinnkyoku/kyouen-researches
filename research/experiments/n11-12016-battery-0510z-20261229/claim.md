@@ -542,3 +542,22 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## ck27 (0612z lane, 2026-12-30 ~07:00Z) - RESULTS
+
+- +408067 LOSS(2) @15M-resolved via the third-escalation
+  pattern (218829/660015/185861 precedent, 2200z ck2): gate
+  pp1-pp4 node-exact 12,935,370 4/4 result=2 (walls
+  170/214/300/345s, 4-way co-host contention), third A/B at
+  15M INDET runlimit:cap pair-identical 15,000,001 / 7,810,364,
+  A30/B30 at 30M pair-identical 15,243,563 / 7,949,327 clean
+  result=2 == gate, legal 104=104.
+- Fixed audit 45/45 PASS 0 FAIL (audit-ck27-0612z.log). ->
+  45/63 = 45 LOSS(2), WIN 0. 18 keys remain. In flight: 412014
+  30M battery (started 06:44:21Z after 15M gate 4/4 INDET) and
+  307761 (launched 06:55:39Z, r10 slot 2).
+- 12016 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
