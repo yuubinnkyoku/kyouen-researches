@@ -364,3 +364,16 @@ battery b1/b2 result=2 node-exact 16,630,595, resolving) + 395452
 (r5, cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+ck12 (1153z long-term lane, r5, 2026-12-30, 12:37Z): +337910 LOSS(2)
+@30M battery (FIRST TRAP KEY OF THIS KIT: 15M gate pp1-pp4 4/4 INDET
+budget-exact nodes 15,000,000 walls 191-203s -> 30M battery b1-b4 4/4
+node-exact 16,630,595 result=2 walls 213-224s; third A/B @30M
+pair-identical result=2 nodes 20,291,312 ttHits 9,703,214
+ttOverwrites 16,097,008 clean; legal 114=114 PASS) -> 12/63,
+12 LOSS(2), WIN 0. Fixed audit 12/12 PASS 0 FAIL
+(audit-ck12-1153z.log). Cold re-measure of the 0030z in-flight
+wave-lost key (owner death at gate pp3, resume-safe cold) - closed
+cold by this lane. In flight: 395452 + 397185 (r5, cold).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
