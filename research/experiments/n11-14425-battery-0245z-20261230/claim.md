@@ -83,3 +83,16 @@ viable_rank 223 = 14425@63 from-scratch battery.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck1 addendum (0245z lane, 2026-12-30 03:15Z)
+
+- 2/63 done, 2 LOSS(2), WIN 0. 185858 LOSS(2) @15M via third
+  escalation (gate 14,695,056 4/4 res=2; third A/B @15M INDET
+  runlimit:cap 15,000,001; A30/B30 @30M pair-identical 17,540,664
+  res=2 clean; legal 106) and 383892 LOSS(2) @15M standard clean
+  (gate 11,483,962 4/4 res=2; third A/B pair-identical 13,769,018
+  clean; legal 106). Both are NODE-EXACT cross-kit reproductions of
+  the disclosed prior measurements (4933 kit / 10897 kit), gate AND
+  third. Fixed audit 2/2 PASS 0 FAIL. In flight: 349606, 144609.
+  11x11 UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
