@@ -209,3 +209,29 @@ audit 15/15 PASS 0 FAIL (audit-ck11-0030z.log). In flight: 371162
 (r3 maxpar 1). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Takeover2 stake (1036z long-term lane, 2026-12-30, 10:46Z):
+bar-expired orphan takeover - the 0030z owner's last publish on this
+battery is ck11 0939bd41 02:12:30Z, and it changed claim.md + log
+only: the ck11 +385060 raws (gate/third/legal/done) were never
+published, so main's raw state is 14 done keys and 385060 is
+claimed-but-raws-unpublished - it will be cold re-measured first,
+with the ck11 claim values disclosed as the cross-check reference
+(gate pp1-pp4 node-exact 7,355,029 result=2 4/4, third A/B
+pair-identical 8,835,119 ttHits 4,398,547 ttOverwrites 4,640,839
+clean, legal 115). The 120-min bar expired 04:12Z, 6.5h+ silent at
+stake. In-flight 371162 (r3 maxpar 1) was lost unpublished -
+resume-safe cold (no per-key raws published after ck10; skip-grep
+frontier clean). Pre-push re-check at main: list_commits on this
+battery path since 02:12:30Z shows no 12243 activity (only ck11
+itself). Bridge 68/68 functional git-blob-SHA-1-exact (scripts 8,
+input keys-12243, claim.md, output/raw 58 = done/legal/third 42 +
+gate 14 + raw-k18cal pair; audit/runner/slice logs and
+README/MANIFEST not re-fetched - unbridged disclosure), engine
+pins sha256-verified (jsreplay 845856175d / third_impl 08ea958ff5 /
+keys-12243 3b76cba1). k18cal TAKEOVER2 bracket + fixed audit +
+runner r4 relaunch to follow as the evidence commit. 12243
+measurement ownership: 1036z lane; a foreign publish on this
+battery triggers yield. 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
