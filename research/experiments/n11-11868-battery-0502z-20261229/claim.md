@@ -519,3 +519,35 @@ battery).
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Takeover9 STAKE (0908z long-term lane, 2026-12-30 ~09:16Z)
+
+- Bar-expired orphan takeover: the 0104z owner has been silent
+  since ck19 018d62e0 02:35:09Z (~6.7h, bar 120 min expired
+  ~04:35Z, RELEASED-on-death clause in every prior section);
+  no foreign claim on this battery in main as of 09:15Z
+  (list_commits + search_commits re-checked at HEAD 0594cdc8).
+  State: 19/63 = 18 LOSS(2) + 1 INDET-at-30M (409792; supp60
+  c1+c2+c3 @60M published result=2 nodes 43,490,951 all three
+  node-exact; c4 done 02:26:25Z result=2 nodes 43,490,951
+  node-exact with c1-c3 but wave-lost unpublished; A60/B60
+  unpublished wave-loss - all resume-safe cold), WIN 0.
+- Fleet at stake: 14425 = 0816z (15/63, 489047 cold re-measure
+  in flight), 9399 = 0716z (24/63), 12124 = 0612z (34/63),
+  12016 = 0612z (46/63), 6526 = 0515z (49/63), 34848 = 0500z
+  (58/62); 12166 (9/63) + 12243 (15/63) bar-expired orphans,
+  not claimed by this lane.
+- Plan: functional bridge (scripts 8 + input 2 + root docs 5 +
+  battery log + done-19 per-key raws 95 + gate-409639 partial +
+  raw-k18cal pair + runner-r10/supp60-0104z/audit-ck19 logs) ->
+  pins -> k18cal TAKEOVER9 bracket -> fixed audit 19/19 ->
+  runner r11 relaunch (409639 30M battery cold + 74845 cold,
+  maxpar 2, STOP_AT_WIN, budget 100000s, setsid, single-instance
+  /proc check) + supp60-409792-resume relaunch in parallel
+  (c4 + A60/B60 via skip-grep, c1-c3 skipped on published
+  rows); publish-as-you-go.
+- 11868 measurement ownership: 0908z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
