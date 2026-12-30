@@ -1264,3 +1264,31 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## 54th-wave recovery (1544z lane, 16:45Z)
+
+- Env reset ~16:40Z wiped the sandbox and killed runner r22
+  (launched 16:19:33Z; 323308 third-escalation in flight - A30
+  @30M running since 16:34:38Z, @15M records: gate 4/4
+  node-exact 13,343,748 result=2 + third A/B pair-identical
+  INDET 7,386,229, all unpublished - and 321644 gate pp1-pp4
+  in flight, unpublished; both resume-safe cold, no done
+  markers reached). 36/63 state intact on main through ck30
+  (7cae1acd) + claim-tail repair (7f25b22e).
+- Same wave family observed hitting the 1520z lane at ~16:17Z
+  (53rd wave, b427a678).
+- Plan: functional re-bridge from main alone (root docs 6 +
+  input 3 + scripts 11 + per-key raws 144 + raw-k18cal pair 2,
+  history logs not re-fetched, takeover2-13 precedent) ->
+  engine pins -> k18cal RECOVERY54 bracket -> fixed audit
+  36/36 -> runner r23 (323308 + 321644 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> evidence publish.
+  323308 cold re-measure doubles as the cross-wave determinism
+  witness vs the r21 partial (gate pp1 done 14:57:27Z) and the
+  lost r22 partials (gate 4/4 + third @15M pair-identical).
+- 9399 measurement ownership: 1544z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
