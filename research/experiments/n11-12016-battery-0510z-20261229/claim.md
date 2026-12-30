@@ -1111,3 +1111,32 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+## TAKEOVER13 progress (1950z lane, 21:20Z)
+
+- Bridge complete: 216/216 per-key raws (54 keys x 4)
+  fetched and git-blob-exact vs main (output/raw tree
+  listing sha comparison); engine pins sha256-exact.
+  Disclosure: the 16 raws of keys 343199, 364845,
+  380313, 392232 (done/gate/legal/third, 4 files each)
+  are published without a trailing newline on main
+  (blob-exact verified locally; same artifact class as
+  the 389993 newline repair in 12124, commit 09422498).
+  Line data byte-identical; LF repair deferred to
+  closure-time merge_raw with disclosure.
+- k18cal TAKEOVER13 bracket PASS 21:17:52Z: gate
+  88,0,15000000,2,2794769 node-exact both passes; third
+  third,k18cal,5,88,88,2,3206199,1825665 clean,
+  ttOverwrites=66792, memoPower=22.
+- Fixed audit 54/54 PASS (AUDIT done-keys=54 PASS=54
+  FAIL=0).
+- Runner r17 launched 21:18:06Z (pid 19380, maxpar 2,
+  STOP_AT_WIN, budget 100000s): 412014 (trap) + 408915
+  cold re-measure first. /proc scan: single runner, no
+  double-start.
+- Evidence part1 published 84de9c20 (raw-k18cal pair
+  update + bracket/audit/runner logs; fetch-back 5/5
+  blob-exact).
+- State: 54/63 = 54 LOSS(2) (all rows adoption-pending
+  scratch), WIN 0. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
