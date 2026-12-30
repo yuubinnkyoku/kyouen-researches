@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "small": {
+    "cases": 114,
+    "states": 1085,
+    "oracle": {
+      "constant": 58,
+      "one": 56,
+      "none": 0
+    },
+    "local": {
+      "constant": 31,
+      "one": 30,
+      "none": 53
+    },
+    "checked_predictions": 1951,
+    "local_one_mixed_terminals": 30
+  },
+  "random600": {
+    "cases": 600,
+    "states": 33319,
+    "oracle": {
+      "constant": 148,
+      "one": 176,
+      "none": 276
+    },
+    "local": {
+      "constant": 90,
+      "one": 93,
+      "none": 417
+    },
+    "checked_predictions": 22820,
+    "local_one_mixed_terminals": 93
+  },
+  "fixed27": {
+    "roots": {
+      "cases": 27,
+      "states": 6367,
+      "oracle": {
+        "constant": 1,
+        "one": 2,
+        "none": 24
+      },
+      "local": {
+        "constant": 0,
+        "one": 0,
+        "none": 27
+      },
+      "checked_predictions": 83,
+      "local_one_mixed_terminals": 0
+    },
+    "children": {
+      "cases": 323,
+      "states": 20285,
+      "oracle": {
+        "constant": 57,
+        "one": 101,
+        "none": 165
+      },
+      "local": {
+        "constant": 32,
+        "one": 28,
+        "none": 263
+      },
+      "checked_predictions": 4317,
+      "local_one_mixed_terminals": 28
+    }
+  },
+  "holdout36": {
+    "roots": {
+      "cases": 36,
+      "states": 6435,
+      "oracle": {
+        "constant": 3,
+        "one": 7,
+        "none": 26
+      },
+      "local": {
+        "constant": 0,
+        "one": 0,
+        "none": 36
+      },
+      "checked_predictions": 293,
+      "local_one_mixed_terminals": 0
+    },
+    "children": {
+      "cases": 426,
+      "states": 18914,
+      "oracle": {
+        "constant": 123,
+        "one": 95,
+        "none": 208
+      },
+      "local": {
+        "constant": 75,
+        "one": 16,
+        "none": 335
+      },
+      "checked_predictions": 3519,
+      "local_one_mixed_terminals": 16
+    }
+  },
+  "tangent": {
+    "n_per_carrier": 9,
+    "scale": "2513609800",
+    "source": "inverse of y=1,2 plus origin",
+    "mixed_quads": 104,
+    "quads": 524,
+    "terminal_counts": {
+      "5": 1192,
+      "6": 2846
+    },
+    "states": 13142,
+    "cases": {
+      "live_no_z_even": 1346,
+      "live_no_z_odd_has_kill": 648,
+      "live_no_z_odd_no_kill": 18,
+      "already_chosen": 2012,
+      "already_illegal": 9118
+    },
+    "root_sg": 1,
+    "winning_openings": 19
+  },
+  "triple_junction": {
+    "n": 69,
+    "seed": 37,
+    "sampled_terminal_sizes": {
+      "7": 23,
+      "9": 37
+    },
+    "root_sg_by_theorem": 1
+  }
+}
