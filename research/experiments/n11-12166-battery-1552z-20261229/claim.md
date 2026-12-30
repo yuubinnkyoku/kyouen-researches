@@ -213,3 +213,14 @@ cross-kit node-exact witnesses. In flight: 350838 (r3 maxpar 1;
 dual partner 10056 keyset-only, cold). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+ck4 (0030z long-term lane, r3, 2026-12-30, 01:09Z): +350838 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,312,841
+result=2, walls 108-112s; third A/B pair-identical result=2 nodes
+8,651,220 ttHits 4,426,204 ttOverwrites 4,456,942 clean; legal
+96=96 PASS; dual key serving {10056, 12166}, partner keyset-only
+cold) -> 5/63, 5 LOSS(2), WIN 0. Fixed audit 5/5 PASS 0 FAIL
+(audit-ck4-0030z.log). In flight: 252869 (r3 maxpar 1; dual
+partner 7118 keyset-only, cold). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
