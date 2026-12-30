@@ -7,7 +7,7 @@ topics: [maximal-safe, rectangles, search-methods, verification, frontier-bookke
 aliases: []
 date: 2026-12-30
 scope: "6 x 23..26 整数格子盤・q=6・標準ルール・出版 (6,6) witness 4種（6x23 anchor・6x24 class{1}/{2}・6x25 class{2}）の完全 two-edit 近傍（ターゲットセル固定なし・6x25/6x26 両盤 + 3種の自盤）"
-evidence: "完全列挙（候補数閉形式 in-engine assert）・Exact Fraction 曲線算術・r=1 fast/naive 全数交差照合・1/2石移動損傷からの再発見陽性対照（各 exactly 1 witness）・決定性 8/8 byte 同一・method-disjoint 独立検証器（セル直構成・seed 表・bitset 不使用）で棄却サンプル 1,915/1,915 再確認 + U census 8/8 一致・tamper 遮断閾値緩和 fail-loud（78,992 spurious）・single-target 較正として出版 7x31 m=31 記録（2,140,633/1/1・R/A 完全一致）と出版 6x26 記録（836,890/0/0・T-curve c4=3 c3=3）を別系統実装で正確再現・自己盤3走査（追加宣言 c7e48a84 の後の公式 run・決定性 byte 同一・予備走査と byte 同一）で11件の safe 行欠損極大 witness を発見し from-scratch method-disjoint 検証 17/17（11 witness PASS + 4 seed 陽性対照 PASS + 2 陰性対照 FAIL-as-expected）・合同照合（translation+{id,H,V,HV} と D4 の正準形・11件 pairwise 非合同・出版16石リスト〔4 seed + K0815 w66_23 8件 + K0815 extended 4件〕と0一致・K0815 第9類は欠損行軌道 {0,5} vs {1,4}/{2,3} で合同排除）"
+evidence: "完全列挙（候補数閉形式 in-engine assert）・Exact Fraction 曲線算術・r=1 fast/naive 全数交差照合・1/2石移動損傷からの再発見陽性対照（各 exactly 1 witness）・決定性 8/8 byte 同一・method-disjoint 独立検証器（セル直構成・seed 表・bitset 不使用）で棄却サンプル 1,915/1,915 再確認 + U census 8/8 一致・tamper 遮断閾値緩和 fail-loud（78,992 spurious）・single-target 較正として出版 7x31 m=31 記録（2,140,633/1/1・R/A 完全一致）と出版 6x26 記録（836,890/0/0・T-curve c4=3 c3=3）を別系統実装で正確再現・自己盤3走査（追加宣言 c7e48a84 の後の公式 run・決定性 byte 同一・予備走査と byte 同一）で11件の safe 行欠損極大 witness を発見し from-scratch method-disjoint 検証 17/17（11 witness PASS + 4 seed 陽性対照 PASS + 2 陰性対照 FAIL-as-expected）・合同照合（translation+{id,H,V,HV} と D4 の正準形・11件 pairwise 非合同・出版16石リスト〔4 seed + K0815 w66_23 8件 + K0815 extended 4件〕と0一致・K0815 第9類は欠損行軌道 {0,5} vs {1,4}/{2,3} で合同排除）・追加宣言2（98588e55）後の公式22走査（11新種×6x25/6x26・決定性 byte 同一・予備走査と byte 同一）は両盤とも完全負（69,351,876 状態・safe 0・witness 0）で method-disjoint 検証器が U census 22/22 MATCH・棄却サンプル 1,903/1,903 を再確認（0見逃し）"
 relations:
   - {type: extends, target: K1217, note: "6x26 前線の two-edit 層を出版 m=25 witness 単体（11-27 single-target・T=(25,2) 固定）から出版 witness 全4種×6x25/6x26 両盤（ターゲット固定なし）へ拡張し閉じた。M_{6,6} ∈ [26,495] 不変・前線 6x26 のまま"}
   - {type: related, target: K1215, note: "6x24 class{1}/class{2} witness を種として使用（出版正本と stone-for-stone 一致）"}
@@ -15,7 +15,7 @@ relations:
   - {type: related, target: K0827, note: "seven-row m=31 two-edit surgery（本手法の源流・較正対象）"}
 artifacts:
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/README.md, role: log, note: "実験README（主張・完全性論証・対照・再現手順）"}
-  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/MANIFEST.sha256, role: manifest, note: "96ファイルのsha256（自己盤追加30ファイル込み）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/MANIFEST.sha256, role: manifest, note: "207ファイルのsha256（自己盤追加30 + レイヤー2追加111ファイル込み）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/multi-c1-b26.json, role: data, note: "8主走査の代表（全て candidates 公式一致・safe 0・witnesses 0）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/calib_m31.json, role: data, note: "single-target 較正（出版 7x31 m=31 記録の完全再現）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/surgery-m26.json, role: data, note: "出版 11-27 単一ターゲット記録 836,890/0/0 の別系統実装による独立再現"}
@@ -23,6 +23,9 @@ artifacts:
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/spotcheck_indep.py, role: verifier, note: "method-disjoint 独立再検証器"}
   - {path: research/log/2026-12-30-six-row-q6-m26-multitarget-surgery-declaration.md, role: log, note: "単一オーナー宣言（publish-then-execute・宣言 commit 0b2252a0）"}
   - {path: research/log/2026-12-30-six-row-q6-m26-selfboard-surgery-declaration.md, role: log, note: "自己盤スコープ拡張の追加宣言（publish-then-execute・commit c7e48a84・予備走査で witness 11件発見を開示後に公式 run）"}
+  - {path: research/log/2026-12-30-six-row-q6-m26-newwitness-layer-declaration.md, role: log, note: "新11 witness の 6x25/6x26 レイヤー追加宣言2（publish-then-execute・commit 98588e55・予備走査全負を開示後に公式 run）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/layer2/, role: data, note: "追加宣言2の公式22走査 + 決定性 double 22 + 棄却サンプル22（6x25/6x26 両盤・safe 0・witness 0・候補数公式一致）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/logs/spotcheck-layer2.log, role: data, note: "method-disjoint 再検証（U census 22/22 MATCH・棄却サンプル 1,903/1,903 再確認・0見逃し）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/multi-w23-b23.json, role: data, note: "自己盤3走査の代表（6x23: 2,437,566/6/6・6x24 c1: 2,711,790/4/4・6x24 c2: 2,711,790/1/1・全て U=∅）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/witnesses-selfboard/, role: data, note: "新 witness 11件（29石・行欠損・R/A 来歴付き・6x23 6件・6x24 class{1} 4件・6x24 class{2} 1件）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/verify-fromscratch-selfboard.json, role: data, note: "from-scratch 検証電池 17/17（method-disjoint・Fraction・11 witness + 4 seed 陽性 + rm1/add1 陰性対照）"}
@@ -51,6 +54,9 @@ artifacts:
 - **出版 witness のどれかから two-edit（a ≤ r）以内にある 6x25/6x26 witness は存在しない**。
   6x26 witness（存在するなら）は出版 witness 全てから編集距離 ≥ 3。局所的負のみで
   6x25/6x26 の不在は主張しない。**M_{6,6} ∈ [26, 495] 不変・前線 6x26 のまま**。
+- **〔追加宣言2で強化〕既知 (6,6) witness 全15種（出版4＋新11）の完全 two-edit 近傍は
+  6x25/6x26 両盤で witness-free**（30走査・94,570,740 最終状態）。6x26 witness（存在するなら）
+  は既知 witness 全てから編集距離 ≥ 3。全30移植走査で safe 0（安全ですらない配置も不在）。
 - 2026-11-27 single-target 負（m=25 種・T=(25,2) 固定・836,890 候補 0 safe-maximal）と合わせ、
   出版 witness 集合の周りの two-edit 層は両幅で閉じた。同記録は本項の
   `surgery-m26.json` で別系統実装（7行 m=31 エンジン系統の移植）により計数完全一致で
@@ -93,6 +99,19 @@ census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照
   6（6x23 anchor）/ 4（6x24 c1）/ 1（6x24 c2）/ 0（6x25）。出版 m=25 witness は自盤近傍が
   witness-free の唯一の前線 witness。6x23 の6件はいずれも anchor と同じ紧凑 bbox 18x6。
 
+## 新11 witness の 6x25/6x26 レイヤー（追加宣言2 98588e55・同セッション）
+
+追加宣言1で発見した11新 witness を種とする完全 two-edit 近傍を 6x25/6x26 両盤で完全列挙
+（22構成・追加宣言2の出版後に公式 run・各2走決定性 byte 同一・予備走査と byte 同一）。
+
+- **完全負**: 69,351,876 最終状態・**safe 0・witness 0**（全構成で候補数は閉形式と一致）。
+  移植 U census は「追加列ごと1個・欠損行」で既存構造と同一（class{1} 系は行1・class{2} 系は行2）。
+- **safe 0 の一様性**: 親宣言の8走査も safe 0 であり、6x25/6x26 移植盤の two-edit 近傍は
+  既知 witness 15種のいずれの系統でも安全配置が1つも存在しない（極大性の前の安全ゲートで全滅）。
+  6x23/6x24 自盤では safe が全部 witness になったのと対照的。
+- 検証: method-disjoint 検証器で U census 22/22 MATCH・棄却サンプル 1,903/1,903 再確認
+  （rate 4e-5・サンプリングが主走査 JSON に影響しないことを byte 同一で確認）。
+
 ## 方法と検証
 
 - `surgery_multi.py`: 出版 single-target 手術の完全遮断場合分け
@@ -126,3 +145,7 @@ census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照
   **11件の新 witness を発見**（6x23 6件・6x24 4+1件・全29石行欠損・from-scratch 検証
   17/17）。観測2（自己盤 isolation）は m=25 特有と修正。witness 密度 6/4/1/0 の
   希薄化を観測。境界不変（M_{6,6} ∈ [26,495]・前線 6x26）。
+- 2026-12-30（同日・追加宣言2 `98588e55`）: 新11 witness を種とする 6x25/6x26 両盤の
+  two-edit レイヤー22走査を公式実行し**完全負**（69,351,876 状態・safe 0・witness 0・
+  U census 22/22・棄却 1,903/1,903 再確認）。既知15種の two-edit 層は両盤で閉鎖
+  （30走査・94,570,740 状態）。境界不変。
