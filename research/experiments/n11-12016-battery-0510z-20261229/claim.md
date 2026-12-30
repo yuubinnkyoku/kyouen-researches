@@ -764,3 +764,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 48th-wave recovery EVIDENCE (1030z lane, 2026-12-30 ~11:39Z)
+
+- Re-bridge from latest main: 169/169 files
+  git-blob-SHA-1-exact (root docs 4 + input 2 + scripts 8 +
+  done/gate/third raws 51x3 + raw-k18cal pair 2; history logs
+  not re-fetched, partial-bridge per precedent). Engine pins
+  re-verified 4/4 (jsreplay 845856175d / third_impl
+  08ea958ff59c / k18.csv ece228430f / keys-12016 0417ff4f).
+- k18cal RECOVERY48 bracket PASS 11:37:39Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (solo walls
+  15/15s); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean (rows appended to the raw-k18cal
+  pair, republished with this commit).
+- Fixed audit 51/51 PASS 0 FAIL (audit-recovery48-1030z.log).
+- Runner r13 relaunched 11:37:41Z (pid 13873, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc single
+  instance verified): 412014 (30M battery, cold restart -
+  expected to re-derive the pre-wave b1/b2 result=2 nodes
+  24,355,652 node-exact pair as a cross-wave determinism
+  witness) + 412087 (cold - expected pp1-pp3 result=2 nodes
+  13,317,667). 51/63 = 51 LOSS(2), WIN 0.
+- 12016 measurement ownership stays with the 1030z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
