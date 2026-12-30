@@ -569,3 +569,13 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   LOSS(2), WIN 0. Runner r9 on 412033 + 412014. 11x11
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch.
+
+## 2026-12-30 2330z lane ck25
+- +412033 LOSS(2) @15M clean (gate 7,654,013 4/4, third
+  8,993,630 pair-identical, legal 112). +411994 LOSS(2) @15M
+  clean (gate 5,411,595 4/4, third 6,299,666 pair-identical,
+  legal 110). Audit 43/43 PASS. -> 43/63 = 43 LOSS(2), WIN 0.
+  412014 INDET at 15M -> 30M battery in flight (first
+  non-standard key since 412106); 411540 also in flight.
+  11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.

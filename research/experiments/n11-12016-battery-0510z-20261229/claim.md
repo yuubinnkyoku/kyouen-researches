@@ -451,3 +451,23 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck25 (2330z lane, 2026-12-30 ~01:01Z) - RESULTS
+
+- +412033 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 7,654,013 4/4 result=2, third A/B
+  pair-identical 8,993,630 / 4,638,328 clean, legal 112=112.
+- +411994 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 5,411,595 4/4 result=2, third A/B
+  pair-identical 6,299,666 / 3,382,289 clean, legal 110=110.
+- Fixed audit 43/43 PASS 0 FAIL (audit-ck25-2330z.log). ->
+  43/63 = 43 LOSS(2), WIN 0. 20 keys remain. In flight:
+  412014 is INDET at 15M (gate pp1-pp4 node-exact 4/4
+  result=0) and escalated to the 30M battery at 00:56:15Z -
+  the battery's first non-standard key since 412106; runner
+  r9 also holds 411540 (launched 00:57:30Z, maxpar 2).
+- 12016 measurement ownership stays with the 2330z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
