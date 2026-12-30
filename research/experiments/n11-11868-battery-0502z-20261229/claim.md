@@ -659,3 +659,30 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## 47th-wave recovery (0908z long-term lane, 2026-12-30 ~10:13Z)
+
+- The 47th env-reset wave (~10:05Z) wiped the sandbox with
+  runner r11 mid-flight on 409639 (30M battery b1, unpublished,
+  lost) and 409422 (cold pp1, unpublished, lost). Published
+  state safe: 21/63 = 21 LOSS(2), 0 INDET, WIN 0 (ck20 7bebdedb
+  +74845, ck21 0f407756 +409283, 409792 FULL TWO-IMPL LOSS(2)
+  RESOLUTION a74644d3, A60 partial 697d6111). Both in-flight
+  keys resume-safe cold.
+- Re-bridge 125/125 git-blob-SHA-1-exact (functional set incl.
+  the new 74845/409283 raws + the resolution files; history
+  logs not re-fetched, partial-bridge precedent). k18cal
+  RECOVERY47 bracket PASS 10:12:17Z (gate 2,794,769 node-exact
+  both passes, third 3,206,199/1,825,665/66,792 clean). Fixed
+  audit 21/21 PASS 0 FAIL. merge_raw + build_verdict
+  re-verified: 21 verdict rows, 0 gate==third mismatch, 0 pair
+  mismatch, CSV byte-exact with the published blob.
+- Runner r12 relaunched 10:12:25Z (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached, single-tree /proc verified):
+  409639 + 409422 cold re-measure first, then the remaining 40
+  unmeasured keys in published priority order.
+- 11868 measurement ownership: 0908z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

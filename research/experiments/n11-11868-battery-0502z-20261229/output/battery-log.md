@@ -313,3 +313,29 @@
   30M resolving-cap rows - the 60M rows are addendum evidence).
   11x11 UNKNOWN; verdicts NOT consumed; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+- ~10:05Z 47th-wave env reset: the sandbox was wiped with runner
+  r11 mid-flight on 409639 (30M battery b1, started 09:43:38Z,
+  completion unknown - unpublished, lost) and 409422 (cold pp1
+  in flight - unpublished, lost). Published state safe: 21/63 =
+  21 LOSS(2), 0 INDET, WIN 0 (ck20 7bebdedb 74845, ck21
+  0f407756 409283, 409792 resolution a74644d3, A60 partial
+  697d6111). Both in-flight keys resume-safe cold (no done
+  markers, no published partials - deterministic engine
+  re-derives).
+- 10:12:17Z k18cal RECOVERY47 bracket PASS (gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes, walls 15/15s;
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean). Re-bridge 125/125 published kit files
+  git-blob-SHA-1-exact (scripts 8 + input 2 + root docs 5 +
+  battery log + verdict CSV + done-21 per-key raws 105 +
+  raw-k18cal pair + audit-ck21 log; history logs not
+  re-fetched, partial-bridge precedent). Engine pins
+  sha256-verified: jsreplay 845856175d / third_impl 08ea958ff5
+  / keys-11868 37b97ab188. Fixed audit 21/21 PASS 0 FAIL
+  (audit-recovery47-0908z.log). merge_raw + build_verdict
+  re-verified on the bridged state: 21 verdict rows, 0
+  mismatch, 0 pair mismatch (CSV byte-exact with the published
+  blob). Runner r12 relaunched 10:12:25Z (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid, single-tree /proc
+  verified): 409639 + 409422 cold re-measure. 11x11 UNKNOWN;
+  verdicts NOT consumed.
