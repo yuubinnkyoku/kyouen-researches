@@ -1,0 +1,69 @@
+# n11-14711 battery stake claim (2127z, 2025z long-term lane)
+
+Claim-first ownership publish for the n11-14711 battery by the
+2025z long-term lane (same lane session as the 2025z 14672
+takeover2/ck8-ck11, after the 21:22Z env reset of its first
+container; the 14672 battery is owned by the 2112z lane per
+takeover3 + the 2025z yield addendum d4357cca). Queue
+position: u63-band viable_rank 226 = 14711@63 (1450z band
+scan, per-class summary row "226,14711,63,63,unknown,unknown,0,3").
+Ranks 212-225 resolved at stake time: 12124 owned by the 1633z
+-> 1950z lane (55/63 at ck36, all LOSS), 14593 owned by the
+1659z lane, 14672 owned by the 2112z lane (takeover3, 35/63
+at ck12). 14711 is the lowest-rank unclaimed u63-band class.
+The battery queue below 14711 (prep published by the 1717z and
+1758z sessions): 14783, 15540, 16081, 17118, 20116, 23769,
+28405, 29226, 29198 (all prepped, keys sha256 pinned).
+
+Not-citation-closable verification (1717z prep de4a4da8 +
+1619z-lineage working copy, accepted by this session with
+local re-verification): exactly 63 rows of the frozen u63
+children CSV (blob 607a2b14 lineage) serve 14711 (matching
+unknown_r6 63), 0 overlap with the 1515z winkey-sweep (132
+WIN keys), 0 overlap with the post-1515z WIN keys
+304116/496101/383911/885919/562666/292020, 0 winchild, 0 dup
+s5_index, 0 dup key, legal min 92 max 115 mean 109.651. This
+session re-verified locally: keys-14711.txt sha256
+aaf73ca09306908338b1632f5879b012dbc5283ab9ce6a75a28b0a028ffaf800
+(2,899 bytes, 63 rows, 0 dup kid, 0 dup key, legal mean
+109.651, top-3 keys 145953/252872/350841 matching the prep's
+p37/p38/p39 duals), 0 overlap with the in-flight 14672
+keyset (so the 14672 battery cannot produce a WIN key serving
+14711). A battery is the correct route.
+
+Serves-classes dual keys 7 (three of them the top-priority
+keys, so the runner's first wave measures three duals):
+145953 {3984, 14711} p37, 252872 {7118, 14711} p38, 350841
+{10056, 14711} p39, 349728 {12166, 14711} p122, 251624
+{9399, 14711} p374, 144692 {6439, 14711} p613, 436472
+{12741, 14711} p806.
+
+Prior-measurement disclosure (prep de4a4da8): 5 of 7 dual
+partners (3984/7118/10056/6439/12741) sit in completed
+pre-u63 bands; TWO duals have in-band in-flight partners -
+349728's partner 12166 (rank 220, 1552z lane) and 251624's
+partner 9399 (rank 214, 1544z lane, in flight). A 14711
+battery measuring those keys fresh-cold must reproduce the
+partner kits' measurements byte-exact when those kits reach
+them (cross-kit determinism witnesses), and conversely. No
+WIN-key risk from in-flight batteries: 0 keyset overlap.
+
+Kit lineage: sed 14672 -> 14711 from the published 14672 kit;
+6 class scripts roundtrip byte-exact (audit / build_verdict /
+k18cal / measure_one / merge_raw / parallel_slice), engine
+pins unchanged (jsreplay 845856175d / third_impl
+08ea958ff5 / k18.csv ece228430f), slice denominator 63.
+k18cal START bracket PASS 21:27:40Z (gate pp1/pp2
+node-exact 2,794,769 result=2; third 3,206,199 / 1,825,665 /
+ttOverwrites 66,792 clean). Runner r1 launched 21:27:42Z
+(pid 975, setsid, maxpar 2, budget 100000s, done-marker
+skip, STOP_AT_WIN); first wave 145953 + 252872 (duals p37,
+p38), 350841 (p39) next.
+
+14711 measurement ownership: 2025z lane; a foreign publish on
+this battery triggers yield; RELEASED-on-death if no next
+publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
