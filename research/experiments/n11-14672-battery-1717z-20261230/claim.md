@@ -414,6 +414,18 @@ third pair 10,178,073/5,450,192 clean; legal 103), 431506
 (gate 4/4 node-exact 4,248,841; third pair 4,946,756/2,693,518
 clean; legal 99). 13 keys remaining.
 
+## Checkpoint 18 (2245z, 2112z long-term lane)
+
+54/63 done, all LOSS(2), fixed audit 54/54 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New from runner r7b: 492624
+(gate 4/4 node-exact 4,883,573; third pair 5,750,384/3,055,610
+clean; legal 110), 492611 (gate 4/4 node-exact 2,909,259;
+third pair 3,345,000/1,878,644 clean; legal 110), 492597
+(gate 4/4 node-exact 5,001,052; third pair 5,767,865/3,199,606
+clean; legal 104), 491242 (gate 4/4 node-exact 6,565,741;
+third pair 7,620,295/4,126,033 clean; legal 108). 9 keys
+remaining.
+
 14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
