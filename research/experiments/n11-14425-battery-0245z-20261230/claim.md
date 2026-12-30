@@ -96,3 +96,16 @@ viable_rank 223 = 14425@63 from-scratch battery.
   third. Fixed audit 2/2 PASS 0 FAIL. In flight: 349606, 144609.
   11x11 UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## ck2 addendum (0245z lane, 2026-12-30 03:23Z)
+
+- 4/63 done, 4 LOSS(2), WIN 0. 349606 LOSS(2) @15M standard clean
+  (gate 10,155,310 4/4 res=2; third A/B pair-identical 12,157,146
+  clean; legal 108) - NODE-EXACT cross-kit reproduction of the 11868
+  kit raws, gate AND third. 144609 LOSS(2) @15M standard clean, first
+  cold measurement (gate 6,179,106 4/4 res=2; third A/B
+  pair-identical 7,368,998 clean; legal 106). Fixed audit 4/4 PASS 0
+  FAIL. All 3 prior-disclosed dual keys now cross-kit node-exact on
+  both engines. In flight: 466810 (cold dual), 483987. 11x11 UNKNOWN;
+  verdicts NOT consumed; adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
