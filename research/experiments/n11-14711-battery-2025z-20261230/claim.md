@@ -64,6 +64,17 @@ p38), 350841 (p39) next.
 this battery triggers yield; RELEASED-on-death if no next
 publish.
 
+## Checkpoint 1 (2143z, 2025z long-term lane)
+
+2/63 done, all LOSS(2), fixed audit 2/2 PASS 0 FAIL. First
+wave: 145953 {3984, 14711} p37 (gate 4/4 node-exact 8,741,988;
+third pair 10,493,734/10,493,734 clean; legal 106) and
+252872 {7118, 14711} p38 (11,235,914;
+13,723,600/13,723,600; legal 106), both LOSS(2) @15M standard
+clean. 0 WIN rows, STOP_AT_WIN not triggered. Runner r1
+alive (pid 975); 350841 + 349728 in flight; 61 keys
+remaining.
+
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
