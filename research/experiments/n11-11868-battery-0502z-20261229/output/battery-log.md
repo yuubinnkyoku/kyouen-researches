@@ -284,3 +284,10 @@
   pp1-pp4 @15M complete result=2 node-exact 9,376,648 4/4,
   third A/B in flight; 409639 30M battery b1 in flight. 11x11
   UNKNOWN; verdicts NOT consumed.
+- 09:55:54Z KEY_DONE 409283: LOSS(2) @15M standard clean. Gate
+  pp1-pp4 node-exact 9,376,648 4/4 result=2 (walls 204-205s
+  co-hosted); third A/B pair-identical 11,294,481 / ttHits
+  5,483,184 clean; legal 113=113. 21/63 done, 20 LOSS(2) + 1
+  INDET-at-30M (409792), WIN 0. Fixed audit 21/21 PASS 0 FAIL
+  (audit-ck21-0908z.log). 409422 launched (r11); 409639 30M
+  battery b1 in flight. 11x11 UNKNOWN; verdicts NOT consumed.
