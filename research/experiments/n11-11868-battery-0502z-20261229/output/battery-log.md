@@ -350,3 +350,13 @@
   the remaining 40 keys in priority order. 21/63 = 21 LOSS(2),
   0 INDET, WIN 0. 11x11 UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch.
+- ~14:15Z env reset (detected 14:17Z, 1330z lane): the sandbox
+  was wiped ~33 min into runner r13 (launched 13:42:00Z); r13
+  died mid-flight on 409639 (30M battery, cold re-measure,
+  unpublished - lost) + 409422 (cold pp1, unpublished - lost).
+  Published state safe: 21/63 = 21 LOSS(2), 0 INDET, WIN 0
+  (takeover10 evidence 8ed6fbd6). Both in-flight keys
+  resume-safe cold. Plan: re-bridge -> k18cal RECOVERY bracket
+  -> fixed audit 21/21 -> runner relaunch (409639 + 409422
+  cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch.
