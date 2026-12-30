@@ -401,6 +401,19 @@ with setsid (pid 893, /proc-verified, START 22:21:46Z,
 resuming both keys). Amendment P5: setsid for long runners.
 17 keys remaining.
 
+## Checkpoint 17 (2234z, 2112z long-term lane)
+
+50/63 done, all LOSS(2), fixed audit 50/50 PASS 0 FAIL, 0 WIN
+rows, STOP_AT_WIN not triggered. New from runner r7b: 474317
+(CROSS-RESTART witness: pp1/pp2 by r6 pre-reset + pp3/pp4 by
+r7b post-reset, all node-exact 4,609,271; third pair
+5,360,323/2,861,088 clean; legal 104), 463478 (same split,
+gate 4/4 node-exact 3,804,028; third pair 4,344,857/2,520,105
+clean; legal 106), 449370 (gate 4/4 node-exact 8,723,248;
+third pair 10,178,073/5,450,192 clean; legal 103), 431506
+(gate 4/4 node-exact 4,248,841; third pair 4,946,756/2,693,518
+clean; legal 99). 13 keys remaining.
+
 14672 measurement ownership: 2112z lane (takeover3); a foreign
 publish on this battery triggers yield; RELEASED-on-death if
 no next publish.
