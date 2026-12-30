@@ -1157,3 +1157,44 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   maxpar 2 (solo host, 2 cores, within the ~4-parallel
   lane guideline), STOP_AT_WIN; 623813 + 131198 cold
   first (the r26 wave-loss in-flight key first). Early
+
+
+## Takeover21 STAKE (1803z long-term lane, 2026-12-30 ~18:11Z)
+
+- Bar-expired orphan takeover: the 1436z owner has been silent
+  since ck66 part 2 6dbac660 15:30:41Z (~2h40m at stake time; the
+  120-min orphan bar expired 17:30:41Z; RELEASED-on-death clause
+  in every prior section). Pre-push re-check: no commit touching
+  this battery directory since 15:30:41Z, no competing 34848
+  claim on main (list_commits on the battery path + full log scan
+  since 15:25Z).
+- State: 62/62 = 62 LOSS(2), WIN 0, REMAINING 0 keys. ck66
+  closed the last key 623813 (trap key, 30M battery + 60M supp
+  two-impl concordance, cross-wave determinism witness confirmed
+  exact). The closure pipeline is unexecuted: merge_raw ->
+  build_verdict -> k18cal END -> final audit -> closure docs.
+- DISCLOSURE (claim.md truncation found at stake): ck66 part 2
+  (6dbac660) replaced claim.md with a read-helper-truncated
+  version (del 375 lines, add 0) - the file now ends
+  mid-sentence inside the takeover17 RESULTS section ("...the
+  r26 wave-loss in-flight key first). Early"). The lost sections
+  (takeover17 tail, takeover18/19/20, 50th-wave recovery, ck66
+  claim entries) survive verbatim in research/log/2026-12-30-*
+  -34848-*.md and output/battery-log.md. Repair planned as part
+  of the closure docs publish (the 9399 claim-tail repair
+  precedent 7f25b22e).
+- Plan: functional bridge (scripts 8 + input 2 + root docs 3 +
+  done/gate/third/legal 62x4 + raw-k18cal pair 2 + supp60
+  script/log 2, blob-SHA-1-exact per file) -> engine pin verify
+  (jsreplay 845856175d / third_impl 08ea958ff59c / keys-34848
+  acd72b43 / k18.csv ece228430f) -> k18cal END bracket (gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/66,792) ->
+  merge_raw_34848.sh -> build_verdict_34848.py -> final fixed
+  audit (61 PASS + 1 expected known-limit FAIL on 623813
+  A30-result-vs-gate per the 29762/496101/489047 convention) ->
+  closure docs + claim-tail repair.
+- 34848 measurement ownership: 1803z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
