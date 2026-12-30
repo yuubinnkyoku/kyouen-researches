@@ -639,3 +639,25 @@ battery).
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## Recovery EVIDENCE (0612z lane, 2026-12-30 ~07:45Z)
+
+- Re-bridge from latest main: functional set (scripts 8,
+  inputs 2, claim.md, done-key raws 33x4, raw-k18cal refs)
+  fetched as part of the 345-file two-kit batch,
+  git-blob-SHA-1-exact 345/345 overall, 0 mismatch.
+- k18cal RECOVERY bracket PASS 07:41:01Z: engine pins 4/4
+  (jsreplay 845856175d..., third_impl 08ea958ff5...), gate
+  pp1/pp2 node-exact 2,794,769 result=2, third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean - all
+  pin-exact.
+- Fixed audit 33/33 PASS 0 FAIL (audit-recovery-0612z.log).
+- Runner r10 relaunched 07:41:06Z (pid 3894, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) on 410917 (cold
+  re-measure, heavy standard) + 79293 (cold re-measure of
+  the lost fully-measured raws). 33/63 = 33 LOSS(2), WIN 0.
+- 12124 measurement ownership stays with the 0612z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
