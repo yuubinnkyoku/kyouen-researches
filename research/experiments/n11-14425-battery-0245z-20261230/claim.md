@@ -184,3 +184,42 @@ viable_rank 223 = 14425@63 from-scratch battery.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## takeover1 evidence (0816z long-term lane, 2026-12-30 ~08:30Z)
+
+- Re-bridge: all 74 published kit files fetched from main and
+  sha256-verified against the published MANIFEST 73/73 OK (the
+  MANIFEST excludes itself), 0 mismatch. Base64-through-bash
+  byte-exact bridge (resource.text extraction per the 43rd-wave
+  lesson).
+- k18cal TAKEOVER1 bracket PASS 08:13:18Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (walls 14s/14s), third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean; k18.csv rewritten
+  identically by the bracket (sha256 ece228430fce = published pin);
+  engine pins sha256-verified in-script
+  (k18cal-takeover-0816z.log, raw-k18cal pair republished
+  append-only).
+- Fixed audit on the bridged state: 12/12 PASS 0 FAIL, identical
+  PASS lines to the ck5 audit (audit-takeover-0816z.log). REMAINING
+  51 keys, head 489047/489145.
+- Runner r3 launched 08:14:47Z (pid 3065, maxpar 2, STOP_AT_WIN,
+  budget 100000s, done-marker skip, setsid detached): 12 published
+  done markers honored, 489047 + 489145 cold first; legal probes
+  101==101 / 104==104 PASS. Single process tree verified via
+  /proc scan (1 slice + 2 measure_one + 2 node on 2 cores).
+- Launch-incident disclosure: the first launch attempt's `&` also
+  backgrounded the `cd`, so the follow-up `cat` ran in the wrong cwd
+  and mis-read as a failed launch; the retry spawned a second runner
+  tree (duplicate measure_one on the same two keys). The older tree
+  (pid 2890) was SIGKILLed before any gate row landed (gate files
+  0 bytes, no duplicate rows, no done markers touched); the
+  surviving tree is the published r3 (pid 3065). Lesson: in
+  `cd X && cmd > log &`, the whole chain including cd is
+  backgrounded - verify via /proc scan, not via a foreground cat in
+  the same call.
+- In-flight files (gate/legal/slice for 489047/489145,
+  input/gate-*.csv) are NOT in this publish or its MANIFEST; they
+  publish at the keys' ck per the standard per-key pattern.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.

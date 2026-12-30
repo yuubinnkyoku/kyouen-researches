@@ -1,0 +1,8 @@
+# k18cal TAKEOVER1 bracket (0816z long-term lane) - run 08:13:18Z, K18CAL_TAKEOVER 08:13:18Z
+# gate rows appended to raw-k18cal-gate.txt (node-exact pin 2,794,769 result=2 both passes, walls 14s/14s):
+#   k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456
+#   k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456
+# third row appended to raw-k18cal-third.txt (3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean):
+#   k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,10.06,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+# engine pins sha256-verified in-script (jsreplay 845856175d / third_impl 08ea958ff5); k18.csv rewritten identically by the bracket, sha256 ece228430fce = published pin
+ece228430fce678e0e33cfd90fc827026ac6b64cb9b3ea85a506b76b5c8c8cac  input/k18.csv
