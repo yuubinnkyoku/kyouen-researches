@@ -386,3 +386,15 @@ the remaining 41 in published priority order).
 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck18 (1411z long-term lane, r6, 2026-12-30, 14:32Z): +405745
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 6,979,681 result=2; third A/B pair-identical
+result=2 nodes 8,455,269 ttHits 4,360,557 ttOverwrites
+4,261,079 clean; legal 112=112 PASS) -> 21/63 raw-published,
+21 LOSS(2), WIN 0. Fixed audit 22/22 PASS 0 FAIL after both
+r6 keys (audit-ck18-1411z.log; 410159 completed within the
+same minute, its ck19 entry follows). In flight: 353052 +
+397469 (r6 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
+rows adoption-pending scratch; WIN/LOSS adjudication is the
+chain owner's exclusive right.
