@@ -959,3 +959,38 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## Takeover10 STAKE (1520z long-term lane, 2026-12-30 ~15:35Z)
+
+- Orphan takeover: the 1355z owner has been silent since the
+  51st-wave recovery note eae19a47 14:45:13Z (~50 min; ck
+  cadence was 5-8 min at ck22-ck24), with the recovery plan
+  (bridge -> bracket -> audit -> runner r13) unexecuted, through
+  two further env-reset waves (~15:06-15:11Z) while co-struck
+  lanes (1411z/1414z/1436z/1514z) published within minutes.
+  Pre-push re-check on latest main (2b80f232 15:31:12Z): no
+  n11-12124 battery commit since eae19a47, no foreign claim on
+  this battery. RELEASED-on-death applies.
+- Inherited published state: 39/63 = 39 LOSS(2), WIN 0 (fixed
+  audit 39/39 PASS 0 FAIL re-run on the bridged kit locally
+  before this stake). Lost unpublished (resume-safe cold):
+  410917 (heavy standard, third-escalation track: 15M gate
+  pp1-pp4 INDET observed pre-wave, 30M battery b1-b4 in
+  progress, b4 done 14:43:55Z per the published slice-log tail)
+  + 413439 (gate phase early). No raw rows for either were
+  published; both will be re-measured cold. 24 keys remain,
+  head 410917 413439.
+- Plan: functional bridge (root docs 3 + input 2 + scripts 8 +
+  per-key raws done/gate/third/legal 39x4 + raw-k18cal pair;
+  history logs not re-fetched, partial-bridge per takeover
+  precedent) -> engine pins sha256 -> k18cal TAKEOVER10 bracket
+  -> fixed audit 39/39 -> runner r13 (410917 + 413439 cold
+  first, maxpar 2, STOP_AT_WIN, budget 100000s, setsid) ->
+  publish-as-you-go ck25+.
+- 12124 measurement ownership moves to the 1520z lane; a
+  foreign publish on this battery triggers yield;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
