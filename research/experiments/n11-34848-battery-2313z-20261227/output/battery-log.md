@@ -908,3 +908,20 @@
   (maxpar 1, STOP_AT_WIN, budget 100000s, single-instance
   verified), 623813 cold first. 55/62 = 55 LOSS(2), WIN 0.
   11x11 UNKNOWN; verdicts NOT consumed.
+
+## 2026-12-30 0500z lane - 34848 takeover17 (bar-expired orphan takeover)
+
+- 0104z owner silent since the 42nd-wave recovery evidence
+  7f8cec55 02:40:17Z (bar 120 min expired ~04:40Z,
+  RELEASED-on-death); takeover17 stake 4efa294b 05:03:07Z
+  (claim-first, no competing claim).
+- Bridge 236/236 git-blob-SHA-1-exact; pins re-verified;
+  k18cal TAKEOVER17 bracket PASS 05:26:23Z (gate
+  2,794,769 node-exact x2, third 3,206,199/1,825,665/
+  66,792 clean); fixed audit 57/57 PASS 0 FAIL; runner
+  r27 live 05:26:31Z (maxpar 2, STOP_AT_WIN, budget
+  100000s). Early harvest: +131198 LOSS(2) and +440178
+  LOSS(2) both @15M standard clean. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
