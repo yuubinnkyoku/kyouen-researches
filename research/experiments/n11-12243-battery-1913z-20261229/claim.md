@@ -398,3 +398,19 @@ same minute, its ck19 entry follows). In flight: 353052 +
 397469 (r6 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all
 rows adoption-pending scratch; WIN/LOSS adjudication is the
 chain owner's exclusive right.
+
+ck19 (1411z long-term lane, r6, 2026-12-30, 14:33Z): +410159
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 7,696,063 result=2 - first-ever gate determination
+for this key, the 48th-wave loss had third-only values; third
+A/B pair-identical result=2 nodes 9,186,045 ttHits 4,536,922
+ttOverwrites 4,991,754 clean; legal 114=114 PASS) -> 22/63
+raw-published, 22 LOSS(2), WIN 0. CROSS-WAVE DETERMINISM
+WITNESS CONFIRMED: third nodes / ttHits / ttOverwrites /
+legal match the 11:28Z reset-disclosure (b0a37732) lost local
+values exactly - the twice-lost key is now closed with a
+published measurement. Fixed audit 22/22 PASS 0 FAIL
+(audit-ck19-1411z.log). In flight: 353052 + 397469 (r6 maxpar
+2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
