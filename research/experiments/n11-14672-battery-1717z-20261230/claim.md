@@ -176,6 +176,17 @@ sync (repo snapshots preserved). Runner r3 relaunched 19:45:01Z
 (pid 866, maxpar 2, budget 100000s), resuming both partials;
 their fresh rows must match the stood rows node-exact (witnesses
 #3/#4 pending). 0 WIN rows, STOP_AT_WIN not triggered.
+## Checkpoint 6 (1955z, 1842z long-term lane)
+
+21/63 done, all LOSS(2), fixed audit 21/21 PASS 0 FAIL. Both
+env-reset-#2 partials closed byte-exact by runner r3: 491998
+(gate 4/4 node-exact 4,756,244; witness #3: r2 pp1-pp2 + r3
+pp3-pp4; third pair 5,509,028/3,073,645 clean) and 492493 (gate
+4/4 node-exact 12,164,206; witness #4; third pair
+14,331,449/7,199,438 clean). Four cross-container determinism
+witnesses hold in this battery. 0 WIN rows, STOP_AT_WIN not
+triggered. Runner r3 alive (pid 866); 489707 + 485680 in
+flight; 42 keys remaining.
 
 14672 measurement ownership: 1842z lane; a foreign publish on
 this battery triggers yield; RELEASED-on-death if no next
