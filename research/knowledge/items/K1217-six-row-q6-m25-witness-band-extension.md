@@ -77,3 +77,10 @@ K1215 の 6×24 class{1}/class{2} witness とも非合同（新規の格子同�
   adopt+republish 手続（(6,5) 6×31 の `bc11e28b` 前例）で検証・出版。
   K1215 に続き 6x24 から 6x25 への1幅延長。6x26 以降は未決着のまま
  （残作業: 6×26 の分解掃引・class{1} krow 残・band 494 までの持続性）。
+
+- 2026-12-30: 出版 witness 全4種（6x23 anchor・6x24×2・6x25）の完全 two-edit 近傍
+  （ターゲット固定なし・6x25/6x26 両盤・25,218,864 状態）が負で確定し、前線の two-edit 層が
+  閉じた（K8193・実験 `six-row-q6-m26-multitarget-surgery-20261230`）。2026-11-27 の
+  single-target 負（836,890/0/0・T=(25,2)）も別系統実装で計数完全一致の独立再現。
+  M_{6,6} ∈ [26,495] 不変・前線 6x26 のまま。6x26 の SAT 側（class splits・minpos-REST・
+  multidef）は各宣言所有者のまま未解決。
