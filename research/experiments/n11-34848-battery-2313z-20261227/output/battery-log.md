@@ -961,3 +961,14 @@
   257222, 150622). 11x11 empty board UNKNOWN; verdicts
   NOT consumed; adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## 2026-12-30 0500z lane - 34848 ck63 (+36389)
+
+- 36389 LOSS(2) @15M standard clean: gate 6,001,477
+  4/4 / third 7,015,180 pair-identical / legal 105.
+  Cold re-measure of the r27 in-flight loss. -> 59/62
+  = 59 LOSS(2), WIN 0; fixed audit 59/59 PASS 0 FAIL.
+  REMAINING 3: 623813 (30M battery expected), 257222,
+  150622. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.

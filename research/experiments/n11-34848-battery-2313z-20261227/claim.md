@@ -1247,3 +1247,22 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## ck63 (0500z long-term lane, 2026-12-30 ~06:26Z) - RESULTS
+
+- +36389 LOSS(2) @15M standard clean: gate pp1-pp4
+  node-exact 6,001,477 result=2 4/4 (walls 67-76s
+  co-hosted with the 623813 15M passes); third A/B
+  pair-identical 7,015,180 / ttHits 3,678,632 clean;
+  legal 105=105 derived=expected. KEY_DONE 06:21:36Z.
+  Cold re-measure of the r27 in-flight loss (45th wave).
+- -> 59/62 = 59 LOSS(2), WIN 0. Fixed audit 59/59
+  PASS 0 FAIL (audit-ck63-0500z.log); REMAINING 3
+  keys: 623813 (15M pp passes running, 30M battery
+  expected per r24/r25/r26 precedent), 257222, 150622.
+- 34848 measurement ownership: 0500z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-
+  death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
