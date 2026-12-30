@@ -117,3 +117,14 @@ k18cal-takeover1-0030z.log). Fixed audit 8/8 PASS 0 FAIL
 2 node processes on 2 cores, within the ~4-parallel lane
 guideline; STOP_AT_WIN, budget 100000s, setsid detached; 413812
 cold first - the owner-death in-flight key). Publish-as-you-go.
+
+ck5 (0030z long-term lane, r2, 2026-12-30, 00:45Z): +413812 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,450,221
+result=2, walls 112-115s; third A/B pair-identical result=2 nodes
+9,326,120 ttHits 4,781,266 ttOverwrites 5,131,828 clean; legal
+107=107 PASS; cold re-measure of the owner-death in-flight key - the
+first pure-12243 key after the dual block) -> 9/63, 9 LOSS(2), WIN 0.
+Fixed audit 9/9 PASS 0 FAIL (audit-ck5-0030z.log). In flight: 412339
+(r2 maxpar 1). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+exclusive right.
