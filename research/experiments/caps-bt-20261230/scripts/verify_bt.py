@@ -10,8 +10,9 @@
 #   X6  K8111 midpoint-beta mismatch set {1011,1279,2012,2280,2548}
 #   X7  3-term closed-form model: 0 mismatches on d=3..3000
 #   X8  4-term closed-form model: 0 mismatches
-#   X9  threshold-condition coefficient equations vanish at closed forms
+#   X9  threshold-condition coefficient equations vanish at closed forms (alpha..eta)
 #   X10 high-precision T(d) residuals <= 3/d^4 (closed-form 5-term model)
+#   X11 zeta closed form: g_4 equation vanishes + 6-term model residuals <= 3/d^5
 import sys, json, math, time, hashlib, os
 from fractions import Fraction
 from decimal import Decimal, getcontext, ROUND_CEILING, ROUND_FLOOR
@@ -183,7 +184,11 @@ def closed_forms(e):
     ep = e*(-196408*e**5 - 8848*e**7 - 389773*e**3 - 66615*e + 6961 + 230747*e**2
             + 360200*e**4 + 61936*e**6)/(
         46080*(-7*e**6 - 35*e**4 - 21*e**2 - 1 + 7*e + 35*e**3 + e**7 + 21*e**5))
-    return al, ta, ga, de, ep
+    ze = e*(-2035936*e**7 - 7630290*e**5 - 55584*e**9 - 4741637*e**3 - 284261*e
+            + 13069 + 1676925*e**2 + 7648098*e**4 + 500256*e**8 + 4914400*e**6)/(
+        184320*(-84*e**6 - 9*e**8 - 126*e**4 - 36*e**2 - 1 + 9*e + 84*e**3
+                + e**9 + 126*e**5 + 36*e**7))
+    return al, ta, ga, de, ep, ze
 
 # ---------- X6: midpoint-beta mismatch set ----------
 x6 = True
@@ -200,7 +205,7 @@ gate("X6_midpoint_mismatches", x6,
 
 # ---------- X7/X8: 3-term and 4-term closed-form models ----------
 def model_mismatches(e, terms):
-    al, ta, ga, de, _ = closed_forms(e)
+    al, ta, ga, de, _, _ = closed_forms(e)
     mis = []
     worst = (None, Decimal(99))
     for d in range(3, 3001):
@@ -225,7 +230,7 @@ gate("X8_model4", not mis4 and not mis4b,
 # ---------- X9: coefficient equations vanish ----------
 getcontext().prec = 80
 def g_coeffs(e):
-    al, ta, ga, de, ep = closed_forms(e)
+    al, ta, ga, de, ep, ze = closed_forms(e)
     g_m1 = -al - 2 + 2*e
     g0 = -(al*ta - 5*al + 3*e*al - 2 + e)/al
     g1 = -(12*al**2*ga + e*al**2 - 18*e*al + 48*al - 12*e*ta + 24*ta + e)/(12*al**2)
@@ -247,7 +252,7 @@ gate("X9_coeff_eqns", mx < Decimal("1e-50"),
 # ---------- X10: T_grid residuals ----------
 with open(os.path.join(HERE, "output", "T_grid.json")) as f:
     T_grid = json.load(f)
-al, ta, ga, de, ep = closed_forms(e80)
+al, ta, ga, de, ep, ze = closed_forms(e80)
 x10 = True; det = []
 for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
     d = Decimal(ks); Tv = Decimal(vs)
@@ -259,12 +264,51 @@ for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
 gate("X10_Tgrid_residuals", x10,
      "all 13 pts |T(d)-model5| <= 3/d^4; " + "; ".join(det))
 
+# ---------- X11: zeta closed form ----------
+# g_4 (coefficient of x^5 in x*G) must vanish at the closed forms incl. zeta;
+# then the 6-term model must track T(d) at O(d^-5) on the reliable grid points.
+def g4_expr(e):
+    al, ta, ga, de, ep, ze = closed_forms(e)
+    return (-5760*al**5*ze - 1737*e*al**5 + 553*e*al**4 - 8640*e*al**3*de
+            + 23040*al**3*de - 11520*al**3*ep + 5760*e*al**3*ep - 240*e*al**3*ga
+            - 360*e*al**3*ta + 1470*e*al**3 - 11520*e*al**2*de*ta
+            + 23040*al**2*de*ta + 960*e*al**2*de - 5760*e*al**2*ga**2
+            + 11520*al**2*ga**2 - 46080*al**2*ga*ta + 17280*e*al**2*ga*ta
+            - 1440*e*al**2*ga + 240*e*al**2*ta**2 - 1960*e*al**2*ta
+            + 490*e*al**2 - 34560*al*ga*ta**2 + 17280*e*al*ga*ta**2
+            - 2880*e*al*ga*ta + 720*e*al*ga - 8640*e*al*ta**3
+            + 23040*al*ta**3 + 2160*e*al*ta**2 - 1080*e*al*ta + 219*e*al
+            - 5760*e*ta**4 + 11520*ta**4 + 1920*e*ta**3 - 1440*e*ta**2
+            + 584*e*ta - 99*e)/(5760*al**5)
+g4v = g4_expr(e80)
+x11 = abs(g4v) < Decimal("1e-50")
+det11 = [f"max|g_4| at closed forms = {float(abs(g4v)):.2e}"]
+# 6-term model residuals on reliable grid points (d <= 5e5; larger d hit the
+# loggamma noise floor ~1e-28 of the shipped T_grid)
+r6 = []
+worst6 = Decimal(0)
+for ks, vs in sorted(T_grid.items(), key=lambda kv: int(kv[0])):
+    dd = Decimal(ks)
+    if dd > 500000:
+        continue
+    Tv = Decimal(vs)
+    model6 = al*dd + ta + ga/dd + de/(dd*dd) + ep/(dd**3) + ze/(dd**4)
+    res = abs(Tv - model6)
+    r6.append(res)
+    worst6 = max(worst6, res*dd**5)
+    if res > Decimal(3)/(dd**5):
+        x11 = False
+det11.append(f"6-term |T-model6| <= 3/d^5 on {len(r6)} pts d<=5e5 "
+             f"(worst res*d^5 = {float(worst6):.4f})")
+gate("X11_zeta", x11, "; ".join(det11))
+
 # ---------- summary ----------
 RESULTS["runtime_sec"] = round(time.time() - T0, 1)
 RESULTS["td_anchors"] = {"10": 31, "601": 2063, "1279": 4393, "2548": 8754, "3000": 10307}
 RESULTS["alpha_feasible_interval"] = "(4361/1269, 5282/1537)"
 RESULTS["first_collapse_D"] = 1279
 RESULTS["midpoint_mismatches"] = [1011, 1279, 2012, 2280, 2548]
+RESULTS["zeta_num"] = "-0.8690851431925038415877803891028923757631"
 with open(os.path.join(HERE, "output", "bt_verification.json"), "w") as f:
     json.dump(RESULTS, f, indent=1)
 print(f"\n{'ALL PASS' if RESULTS['all_pass'] else 'FAILURES PRESENT'} ({RESULTS['runtime_sec']}s)")
