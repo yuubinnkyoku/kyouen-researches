@@ -1385,3 +1385,32 @@ claim (2313z): class-34848 battery - u62-band viable_rank 209 =
   evidence publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## 2026-12-30 0955z lane - 47th-wave recovery evidence (RESULTS)
+
+- Functional re-bridge 194/194 git-blob-SHA-1-exact (scripts
+  8 + input 2 + root docs 2 + done/gate/third 60x3 +
+  raw-k18cal pair 2; history logs not re-fetched,
+  partial-bridge precedent). Engine pins re-verified by
+  k18cal sha_pin (jsreplay 845856175d, third_impl
+  08ea958ff59c).
+- k18cal RECOVERY47 bracket PASS 11:07:33Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 14/14s
+  solo); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean (k18cal-recovery47-0955z.log; raw-k18cal
+  pair republished with the new rows appended).
+- Fixed audit 60/60 PASS 0 FAIL (audit-recovery47-0955z.log);
+  REMAINING 2 keys: 623813 150622.
+- Runner r30 relaunched 11:07:38Z (pid 18769, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; single instance verified
+  via /proc scan): 623813 + 150622 cold. The cold
+  re-measures double as the cross-wave determinism witness
+  check against the disclosed 47th-wave observations
+  (150622: b1-b4 @30M node-exact 15,354,932; 623813: b1 @30M
+  nodes 26,236,121).
+- 34848 measurement ownership: 0955z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 60/62 = 60 LOSS(2), WIN 0. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.

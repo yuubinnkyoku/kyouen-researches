@@ -1030,3 +1030,15 @@
   runner r30 (623813 + 150622 cold). 11x11 empty board
   UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## 2026-12-30 0955z lane - 34848 47th-wave recovery evidence
+
+- Re-bridge 194/194 git-blob-SHA-1-exact; k18cal RECOVERY47
+  bracket PASS 11:07:33Z (gate 2,794,769 node-exact x2,
+  walls 14/14s solo; third 3,206,199/1,825,665/66,792
+  clean); fixed audit 60/60 PASS 0 FAIL; runner r30
+  relaunched 11:07:38Z (623813 + 150622 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s, single-instance /proc
+  verified). 60/62 = 60 LOSS(2), WIN 0. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
