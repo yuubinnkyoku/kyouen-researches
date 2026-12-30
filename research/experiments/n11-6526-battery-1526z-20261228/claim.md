@@ -858,3 +858,35 @@ triggers yield; RELEASED-on-death if no next publish. 11x11
 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
 scratch; WIN/LOSS adjudication is the chain owner's exclusive
 right.
+
+takeover20 evidence (1245z long-term lane, 2026-12-30, ~12:52Z):
+functional bridge 175/175 exact vs main 6dc3bfa1 (root 1
+README sha256 vs MANIFEST + input 2 sha256-pinned + scripts 8
+git-blob-SHA-1-exact vs the main scripts listing + raw-k18cal
+pair 2 pre-append + done/gate/third 54x3 = 162 git-blob-SHA-
+1-exact vs the main raw listing; legal/slice/audit/runner
+history logs are published and not functionally required -
+audit_6526.py reads only done/gate/third/keys, measure_one
+regenerates legal probes for new keys; partial-bridge
+disclosure per takeover2-19 precedent. Note: the MANIFEST-
+sha256 audit_6526.py row is stake-time and stale on main; the
+bridged audit script is git-blob-exact vs current main
+fd8bf75f). Engine pins re-verified by k18cal sha_pin (jsreplay
+845856175d, third_impl 08ea958ff59c) and local sha256 (k18.csv
+ece228430f, keys-6526 a3d8445f). k18cal TAKEOVER20-1245Z
+bracket PASS 12:50:30Z: gate pp1/pp2 node-exact 2,794,769
+result=2 both passes (walls 14/14s solo); third 3,206,199 /
+ttHits 1,825,665 / ttOverwrites 66,792 clean
+(k18cal-takeover20-1245z.log; raw-k18cal pair published with
+the new rows appended). Fixed audit 54/54 PASS 0 FAIL
+(audit-takeover20-1245z.log); REMAINING 9 keys: 119931 153239
+125597 157479 131271 161742 136686 165821 141884. Runner r19
+launched 12:50:38Z (pid 14973, budget 100000s, maxpar 2,
+STOP_AT_WIN, setsid; single instance verified via /proc scan):
+119931 + 153239 cold first (the owner-death in-flight keys),
+then 125597 157479 131271 161742 136686 165821 141884 in
+published priority order. 6526 measurement ownership: 1245z
+lane; a foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish. 11x11 UNKNOWN; verdicts
+NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
