@@ -367,3 +367,22 @@ verify engine sha256 pins, k18cal RECOVERY bracket (gate
 first). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+Wave recovery evidence (1411z long-term lane, 2026-12-30,
+14:25Z): kit re-bridged from main alone via the GitHub connector
+(scripts 8 + input 16 + 80 done-key raws + the 2 published
+k18cal raw prefixes), all engine sha256 pins verified on the
+rebuilt files (jsreplay 845856175d / third_impl 08ea958ff5 /
+k18.csv ece22843 / keys-12243 3b76cba1). k18cal RECOVERY51
+bracket PASS 14:24:07Z: gate pp1/pp2 node-exact 2,794,769
+result=2 (walls 15s/15s), third pair-identical result=2 nodes
+3,206,199 ttHits 1,825,665 ttOverwrites 66,792 clean - all
+identical to the START/takeover bracket values. Fixed audit
+20/20 PASS 0 FAIL on the rebuilt kit (audit-recovery-1411z.log)
+- second independent reconstruction from main demonstrated.
+Runner r6 launched 14:24:24Z (pid 8494, maxpar 2, budget
+100000s, STOP_AT_WIN, setsid; 410159 + 405745 cold first, then
+the remaining 41 in published priority order).
+11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
