@@ -137,3 +137,15 @@ viable_rank 223 = 14425@63 from-scratch battery.
   done-marker skip verified. 11x11 UNKNOWN; verdicts NOT consumed;
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck4 addendum (0245z lane, 2026-12-30 04:04Z)
+
+- 9/63 done, 9 LOSS(2), WIN 0. 485143 LOSS(2) @15M clean cold (gate
+  5,589,488 4/4 res=2; third A/B pair-identical 6,553,205; legal
+  115), 486158 LOSS(2) @15M clean cold (gate 10,202,472 4/4 res=2;
+  third A/B pair-identical; legal 110), 487051 LOSS(2) @15M clean
+  cold (gate 7,108,594 4/4 res=2; third A/B pair-identical
+  8,489,290; legal 110). Fixed audit 9/9 PASS 0 FAIL. In flight:
+  487924, 488804. 11x11 UNKNOWN; verdicts NOT consumed;
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
