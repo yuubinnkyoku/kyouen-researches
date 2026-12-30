@@ -46,3 +46,27 @@
 2. 6x26 SAT レーン（class{1}・minpos-REST・multidef・deep-deficiency）は各宣言所有者
    セッション停滞中。takeover は単一オーナー規約に従い別セッションで判断。
 3. (6,7) 6x23 前線: 12-29 SA kit の次課題（E=1 壁の未遮断セル分布・pruned r=3 surgery）。
+
+## 追加セッション（自己盤スキャン・同日 20:26Z 以降）
+
+7. 成果1出版後、m=25 isolation の普遍性を検証するため残り3種（6x23 anchor・6x24
+   class{1}/{2}）の自盤 two-edit スキャンを実行したところ **witness を発見**
+   （6x23: 6件・6x24 c1: 4件・6x24 c2: 1件・計11件・全29石行欠損）。
+8. 新規性判定: 11件は pairwise 非合同（canon4/D4）。K0815 `w66_23.json` 8件・
+   K0815 `extended.json` 4件（6x19/6x21/6x22 拡張 witness）・出版4 seed の
+   合計16石リストと0一致（fetch して機械照合）。K0815 第6弾の第9合同類
+   （6x23・rows 4,5,5,5,5,5・石リスト未出版）は欠損行軌道 {0,5} vs {1,4}/{2,3}
+   で合同排除。K0808-K0811 歴史 witness（m=8..21）は石リスト未取得で未照合（開示）。
+9. 正直性のため親宣言（全4種×6x25/6x26）の範囲外の自盤3構成について追加宣言
+   `c7e48a84`（HEAD 1808c37b 時点）を出版し、予備走査の witness 発見を開示した上で
+   公式 run を再実行（3構成×2走・全て予備走査と byte 同一・run1/run2 byte 同一）。
+10. 公式検証電池: from-scratch 検証器 `verify_witness_fromscratch.py`
+    （method-disjoint・Fraction・全三点組 census）で 17/17 — 11 witness PASS
+    （safe maxCurve=5・maximal・29石・行欠損）+ 出版4 seed 陽性対照 PASS +
+    陰性対照（1石除去→非極大 11未遮断・1石追加→非安全 6石曲線）FAIL-as-expected。
+    合同照合 `congruence_check.py` を公式実行（congruence-selfboard.json）。
+11. 出版: kit へ30ファイル追加（自己盤 output 6+11+2・ref 2・scripts 2・logs 7）+
+    README/MANIFEST 更新（96ファイル）→ K8193 更新（観測2修正・自己盤節・更新履歴）+
+    csv (6,6) note 追記 + 本ログ追記。境界不変（M_{6,6} ∈ [26,495]・前線 6x26）。
+    witness census は 6x23 ≥16 合同類・6x24 ≥7 合同類に増加。
+    構造観察: 自盤 two-edit witness 密度は前線へ単調希薄化（6/4/1/0）。

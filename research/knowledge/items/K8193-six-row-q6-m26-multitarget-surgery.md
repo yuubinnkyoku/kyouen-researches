@@ -1,27 +1,36 @@
 ---
 id: K8193
-title: "(6,6) 出版 witness 全4種の完全 two-edit 近傍は 6x25/6x26 両盤で witness-free — マルチターゲット手術 25,218,864 最終状態・0 safe-maximal（局所的負）+ 出版 11-27 単一ターゲット負の別系統実装による再現"
+title: "(6,6) 出版 witness 全4種の完全 two-edit 近傍: 6x25/6x26 両盤で witness-free（25,218,864 状態・局所的負）+ 自己盤走査で11件の新 witness（前線へ向け witness 密度 6/4/1/0 と希薄化・m=25 の 2-edit isolation は m=25 特有）"
 kind: proposition
 status: computed
 topics: [maximal-safe, rectangles, search-methods, verification, frontier-bookkeeping]
 aliases: []
 date: 2026-12-30
-scope: "6 x 25 / 6 x 26 整数格子盤・q=6・標準ルール・出版 (6,6) witness 4種（6x23 anchor・6x24 class{1}/{2}・6x25 class{2}）の完全 two-edit 近傍（ターゲットセル固定なし）"
-evidence: "完全列挙（候補数閉形式 in-engine assert）・Exact Fraction 曲線算術・r=1 fast/naive 全数交差照合・1/2石移動損傷からの再発見陽性対照（各 exactly 1 witness）・決定性 8/8 byte 同一・method-disjoint 独立検証器（セル直構成・seed 表・bitset 不使用）で棄却サンプル 1,915/1,915 再確認 + U census 8/8 一致・tamper 遮断閾値緩和 fail-loud（78,992 spurious）・single-target 較正として出版 7x31 m=31 記録（2,140,633/1/1・R/A 完全一致）と出版 6x26 記録（836,890/0/0・T-curve c4=3 c3=3）を別系統実装で正確再現"
+scope: "6 x 23..26 整数格子盤・q=6・標準ルール・出版 (6,6) witness 4種（6x23 anchor・6x24 class{1}/{2}・6x25 class{2}）の完全 two-edit 近傍（ターゲットセル固定なし・6x25/6x26 両盤 + 3種の自盤）"
+evidence: "完全列挙（候補数閉形式 in-engine assert）・Exact Fraction 曲線算術・r=1 fast/naive 全数交差照合・1/2石移動損傷からの再発見陽性対照（各 exactly 1 witness）・決定性 8/8 byte 同一・method-disjoint 独立検証器（セル直構成・seed 表・bitset 不使用）で棄却サンプル 1,915/1,915 再確認 + U census 8/8 一致・tamper 遮断閾値緩和 fail-loud（78,992 spurious）・single-target 較正として出版 7x31 m=31 記録（2,140,633/1/1・R/A 完全一致）と出版 6x26 記録（836,890/0/0・T-curve c4=3 c3=3）を別系統実装で正確再現・自己盤3走査（追加宣言 c7e48a84 の後の公式 run・決定性 byte 同一・予備走査と byte 同一）で11件の safe 行欠損極大 witness を発見し from-scratch method-disjoint 検証 17/17（11 witness PASS + 4 seed 陽性対照 PASS + 2 陰性対照 FAIL-as-expected）・合同照合（translation+{id,H,V,HV} と D4 の正準形・11件 pairwise 非合同・出版16石リスト〔4 seed + K0815 w66_23 8件 + K0815 extended 4件〕と0一致・K0815 第9類は欠損行軌道 {0,5} vs {1,4}/{2,3} で合同排除）"
 relations:
   - {type: extends, target: K1217, note: "6x26 前線の two-edit 層を出版 m=25 witness 単体（11-27 single-target・T=(25,2) 固定）から出版 witness 全4種×6x25/6x26 両盤（ターゲット固定なし）へ拡張し閉じた。M_{6,6} ∈ [26,495] 不変・前線 6x26 のまま"}
   - {type: related, target: K1215, note: "6x24 class{1}/class{2} witness を種として使用（出版正本と stone-for-stone 一致）"}
-  - {type: related, target: K0815, note: "6x23 anchor witness を種として使用（出版 kit extended_verify_input anchor_w6x23_w23pub と一致）"}
+  - {type: related, target: K0815, note: "6x23 anchor witness を種として使用（出版 kit extended_verify_input anchor_w6x23_w23pub と一致）。自己盤走査の合同照合で K0815 の 6x23 深除去 8 witness・列拡張 4 witness を参照正本として使用"}
   - {type: related, target: K0827, note: "seven-row m=31 two-edit surgery（本手法の源流・較正対象）"}
 artifacts:
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/README.md, role: log, note: "実験README（主張・完全性論証・対照・再現手順）"}
-  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/MANIFEST.sha256, role: manifest, note: "66ファイルのsha256"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/MANIFEST.sha256, role: manifest, note: "96ファイルのsha256（自己盤追加30ファイル込み）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/multi-c1-b26.json, role: data, note: "8主走査の代表（全て candidates 公式一致・safe 0・witnesses 0）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/calib_m31.json, role: data, note: "single-target 較正（出版 7x31 m=31 記録の完全再現）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/surgery-m26.json, role: data, note: "出版 11-27 単一ターゲット記録 836,890/0/0 の別系統実装による独立再現"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/surgery_multi.py, role: verifier, note: "マルチターゲット engine（完全遮断場合分け・bitset 高速経路・naive/rmax 交差照合モード）"}
   - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/spotcheck_indep.py, role: verifier, note: "method-disjoint 独立再検証器"}
   - {path: research/log/2026-12-30-six-row-q6-m26-multitarget-surgery-declaration.md, role: log, note: "単一オーナー宣言（publish-then-execute・宣言 commit 0b2252a0）"}
+  - {path: research/log/2026-12-30-six-row-q6-m26-selfboard-surgery-declaration.md, role: log, note: "自己盤スコープ拡張の追加宣言（publish-then-execute・commit c7e48a84・予備走査で witness 11件発見を開示後に公式 run）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/multi-w23-b23.json, role: data, note: "自己盤3走査の代表（6x23: 2,437,566/6/6・6x24 c1: 2,711,790/4/4・6x24 c2: 2,711,790/1/1・全て U=∅）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/witnesses-selfboard/, role: data, note: "新 witness 11件（29石・行欠損・R/A 来歴付き・6x23 6件・6x24 class{1} 4件・6x24 class{2} 1件）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/verify-fromscratch-selfboard.json, role: data, note: "from-scratch 検証電池 17/17（method-disjoint・Fraction・11 witness + 4 seed 陽性 + rm1/add1 陰性対照）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/output/congruence-selfboard.json, role: data, note: "合同照合（11件 pairwise 非合同・出版16石リストと0一致・第9類は欠損行軌道で排除・K0808-K0811 歴史 witness は未照合として開示）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/verify_witness_fromscratch.py, role: verifier, note: "任意盤 witness の from-scratch 検証器（engine と method-disjoint）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/scripts/congruence_check.py, role: verifier, note: "正準形合同照合器（canon4/D4・欠損行軌道）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/ref/k0815_w66_23.json, role: data, note: "合同照合参照正本（K0815 6x23 深除去 8 witness・fetch 一致）"}
+  - {path: research/experiments/six-row-q6-m26-multitarget-surgery-20261230/ref/k0815_extended.json, role: data, note: "合同照合参照正本（K0815 列拡張 4 witness・fetch 一致）"}
 ---
 
 # (6,6) 出版 witness 全4種の完全 two-edit 近傍は両盤で witness-free
@@ -53,11 +62,36 @@ artifacts:
    欠損行に残す（6x25→1個・6x26→2個・6x23→6x26 3個。class{1}/w23 は行1・class{2}/m25 は行2）。
    出版 11-27 kit の one-stone-short 特定 T=(25,2) を含め 8/8 run で U census が
    method-disjoint 検証器と一致。
-2. **自己盤 isolation**: m=25 witness は自盤 6x25 では U=∅ だが、その完全 two-edit 近傍
-   （3,000,630 状態・純除去 a=0 を含む）にも safe-maximal が存在しない。
-   2編集の世界では各石が極大性の意味で過剰な石を持たない。
+2. **自己盤 isolation（→ 同日追加宣言で m=25 特有と判明）**: m=25 witness は自盤 6x25 では
+   U=∅ だが、その完全 two-edit 近傍（3,000,630 状態・純除去 a=0 を含む）にも safe-maximal が
+   存在しない。2編集の世界では各石が極大性の意味で過剰な石を持たない。
+   **他3種の自盤走査（下記追加宣言節）では合計11件の witness が発見され、この isolation は
+   m=25 witness 特有の性質とした。**
 3. **連続幅 witness ジャンプの一貫性**: sd ≥ 34 観測（11-27）と本項の編集距離 ≥ 3 境界は
    同型の「前線 witness は既知 witness から遠い」構造（five-row m=26/m=24・seven-row m=32 と同型）。
+
+## 自己盤走査（追加宣言 c7e48a84・同日後半セッション）
+
+親宣言のスコープ（6x25/6x26 両盤）を3種の自盤へ拡張（m=25 種の自盤は親宣言の m25-b25 が
+既にカバー）。追加宣言の出版後に公式 run（各2走・決定性 byte 同一・予備走査と byte 同一）。
+
+- **w23-b23**（6x23 anchor 自盤・U=∅）: 2,437,566 候補（公式一致）・safe 6・**witness 6件**
+- **c1-b24**（6x24 class{1} 自盤・U=∅）: 2,711,790 候補・safe 4・**witness 4件**
+- **c2-b24**（6x24 class{2} 自盤・U=∅）: 2,711,790 候補・safe 1・**witness 1件**
+
+全11件は29石・行欠損（rows [5,4,5,5,5,5] x10・[5,5,4,5,5,5] x1）・safe（最大曲線石数 5）・
+極大（未遮断セル 0）の witness で、from-scratch 検証器（method-disjoint・Fraction・全三点組
+census）で検証（陽性対照: 出版4 seed が自盤で PASS・陰性対照: 1石除去→非極大・1石追加→非安全）。
+
+- **境界不変**: 6x23/6x24 は既に witness がある盤面のため M_{6,6} ∈ [26,495] 不変・前線 6x26
+  のまま。11件は witness census（合同類）への追加。
+- **合同**: 11件は pairwise 非合同（canon4/D4）。照合した出版16石リスト（4 seed・K0815
+  w66_23 8件・K0815 extended 4件）のいずれとも非合同。K0815 第6弾の第9合同類（6x23・
+  rows 4,5,5,5,5,5・石リスト未出版）は欠損行軌道 {0,5} vs 本11件の {1,4}/{2,3} で排除。
+  K0808–K0811 の歴史 witness（m=8..21・石リスト未取得）との機械照合は未実施（開示）。
+- **witness 密度の構造観察**: 自盤 two-edit witness 数は前線へ向かって単調に希薄化 —
+  6（6x23 anchor）/ 4（6x24 c1）/ 1（6x24 c2）/ 0（6x25）。出版 m=25 witness は自盤近傍が
+  witness-free の唯一の前線 witness。6x23 の6件はいずれも anchor と同じ紧凑 bbox 18x6。
 
 ## 方法と検証
 
@@ -88,3 +122,7 @@ artifacts:
 
 - 2026-12-30: 本項作成（実験 `six-row-q6-m26-multitarget-surgery-20261230`）。
   高速レーン・solver-free。出版 11-27 single-target 負の別系統再現を併録。
+- 2026-12-30（同日後半）: 追加宣言 `c7e48a84` により3種の自盤スキャンを公式実行し
+  **11件の新 witness を発見**（6x23 6件・6x24 4+1件・全29石行欠損・from-scratch 検証
+  17/17）。観測2（自己盤 isolation）は m=25 特有と修正。witness 密度 6/4/1/0 の
+  希薄化を観測。境界不変（M_{6,6} ∈ [26,495]・前線 6x26）。

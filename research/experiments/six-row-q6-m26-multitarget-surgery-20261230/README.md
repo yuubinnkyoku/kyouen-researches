@@ -46,6 +46,9 @@ are asserted in-engine against the closed formula
   witness-free (3,000,630 states, 0 safe-maximal, including all a=0 pure
   removals: no ≤2-stone-deleted subconfiguration is maximal). The
   published witness is 2-edit-isolated even where maximality is easiest.
+  **[Amended later this session — see "Self-board scans" below: this
+  isolation is m=25-specific, not a property of frontier witnesses in
+  general.]**
 - **Transplant census observation** (machine-verified, all 8 runs +
   independent re-verifier): each transplanted published witness leaves
   exactly ONE uncovered cell per extra column, all in its deficient row
@@ -118,6 +121,64 @@ are asserted in-engine against the closed formula
   (`w6x24_class1.json`, `w6x24_class2.json`,
   `extended_verify_input.json` anchor_w6x23_w23pub) stone-for-stone.
 
+## Self-board scans (amendment, later 2026-12-30 session)
+
+Scope extension declared in
+`research/log/2026-12-30-six-row-q6-m26-selfboard-surgery-declaration.md`
+(amendment commit `c7e48a84`, declaration-time HEAD `1808c37b`; parent
+declaration `0b2252a0`). The same complete two-edit neighborhoods of the
+6x23 anchor / 6x24 class{1} / 6x24 class{2} seeds, enumerated on their OWN
+boards (the m=25 seed's own board was already covered by the declared
+m25-b25 run). All official runs below were executed AFTER the amendment
+commit.
+
+| run | board | U | candidates (formula-exact) | safe | witnesses |
+|-----|-------|---|---------------------------:|-----:|----------:|
+| w23-b23 | 6x23 | ∅ | 2,437,566 | 6 | **6** |
+| c1-b24  | 6x24 | ∅ | 2,711,790 | 4 | **4** |
+| c2-b24  | 6x24 | ∅ | 2,711,790 | 1 | **1** |
+
+- **11 new witnesses found** (`output/witnesses-selfboard/`): every safe
+  candidate in all three runs is maximal, and all 11 are 29-stone
+  row-deficient maximal safe configurations (rows [5,4,5,5,5,5] x10,
+  [5,5,4,5,5,5] x1). In every case the seed itself has U = ∅ on its own
+  board (maximality is easiest there), yet its 2-edit neighborhood
+  contains other witnesses — unlike the m=25 seed.
+- **Bounds unchanged**: 6x23 and 6x24 already carry published witnesses,
+  so **M_{6,6} stays in [26, 495]** and the frontier stays 6x26. The 11
+  are new congruence classes added to the (6,6) witness census.
+- **From-scratch verification** (`scripts/verify_witness_fromscratch.py`,
+  method-disjoint: no engine tables/bitmasks, Fraction exact, all-triples
+  census → `output/verify-fromscratch-selfboard.json`): 11/11 new
+  witnesses PASS (safe maxCurve=5, maximal 0 uncovered, 29 stones,
+  row-deficient); positive controls: the 4 published seeds PASS on their
+  own boards; negative controls FAIL as expected (1-stone removal →
+  not maximal with 11 uncovered cells; 1-stone addition → unsafe via a
+  6-stone curve). 17/17 records as expected.
+- **Congruence** (`scripts/congruence_check.py` →
+  `output/congruence-selfboard.json`): the 11 are pairwise non-congruent
+  under translation + {id,H,V,HV} and under full D4; **0 matches** against
+  all 16 published stone lists checked (the 4 frontier seeds; K0815's
+  eight 6x23 deep-removal witnesses `ref/k0815_w66_23.json`; K0815's four
+  column-extension witnesses `ref/k0815_extended.json`, fetched from
+  `witness-extension-kissat-20261114` / `extend6-deep-removal-20261114`).
+  The K0815 dai-6 "ninth isometry class" (6x23 direct-SAT witness, rows
+  4,5,5,5,5,5, stone list never published) is excluded by the
+  deficient-row orbit argument: its orbit is {0,5}, all 11 new witnesses
+  are in {1,4} (10) or {2,3} (1). Not checked: K0808–K0811 historical
+  witnesses (m=8..21, stone lists not fetched this session) — disclosed.
+- **Witness-density observation** (structural, machine-backed): the
+  self-board 2-edit witness count decreases toward the frontier —
+  6 (6x23 anchor) / 4 (6x24 class{1}) / 1 (6x24 class{2}) / 0 (6x25
+  class{2}). The published m=25 witness is the only frontier witness
+  whose own-board neighborhood is witness-free; the "isolation"
+  observation above is thereby m=25-specific. All 6 w23-b23 witnesses
+  share the anchor's compact bbox (18x6); the c1-b24 witnesses span
+  bboxes 22x6/23x6.
+- Determinism: run1 vs run2 byte-identical for all three runs; the
+  official post-amendment outputs are byte-identical to the preliminary
+  in-session runs disclosed in the amendment declaration.
+
 ## Honest disclosures
 
 - Preliminary runs (engine build, calibration, unit tests, positive
@@ -126,6 +187,13 @@ are asserted in-engine against the closed formula
   this, and ALL record runs published in this kit (calibration, mains,
   determinism pair, spot-check, tamper, unit, controls) were re-executed
   AFTER the declaration commit `0b2252a0` (2026-12-30T20:16-20:21Z).
+- The three self-board scans were likewise run preliminarily in-session
+  (witnesses found) BEFORE the amendment declaration `c7e48a84` was
+  pushed; the amendment declares and discloses this, and the official
+  self-board records published here (mains, determinism pair,
+  from-scratch verification, congruence check) were re-executed AFTER
+  the amendment commit (2026-12-30T20:28-20:33Z), byte-identical to the
+  preliminary outputs.
 - The 2026-11-27 single-target kit remains the authoritative record for
   its own result; this kit's `surgery-m26.json` is an independent
   cross-implementation reproduction, not a replacement.
@@ -151,6 +219,20 @@ are asserted in-engine against the closed formula
   cross-check.
 - `output/tamper-c1-b26.json`: tamper record (not a witness claim).
 - `logs/spotcheck.log`: independent re-verification record.
+- `output/multi-{w23-b23,c1-b24,c2-b24}.json` (+ `.run2.json` determinism
+  doubles) + `logs/multi-{w23-b23,c1-b24,c2-b24}*.log`: the 3 official
+  self-board runs (amendment scope; U = ∅, no pre-filter rejects).
+- `output/witnesses-selfboard/w_*.json`: the 11 new witnesses (stones,
+  R/A provenance, board).
+- `output/verify-fromscratch-selfboard.json` +
+  `logs/verify-fromscratch-selfboard.log`: from-scratch verification
+  battery (11 witnesses + 4 seed positive controls + 2 negative
+  controls, 17/17 as expected).
+- `output/congruence-selfboard.json`: congruence report (pairwise
+  distinct, 0 matches vs 16 published stone lists, ninth-class orbit
+  exclusion).
+- `ref/k0815_w66_23.json`, `ref/k0815_extended.json`: fetched published
+  reference witnesses (provenance in the congruence section).
 
 ## Reproduction
 
@@ -167,4 +249,13 @@ python3 scripts/surgery_multi.py --bx 26 --by 6 --seed seeds/w6x24_class1.json \
 python3 scripts/spotcheck_indep.py multi-c1-b26.json multi-c1-b26.rejects.jsonl
 python3 scripts/surgery_multi_tamper.py --bx 26 --by 6 \
   --seed seeds/w6x24_class1.json --out tamper.json --label tamper
+# self-board amendment runs (official records):
+python3 scripts/surgery_multi.py --bx 23 --by 6 --seed seeds/w6x23_pub.json \
+  --out multi-w23-b23.json --label w23-b23   # 2,437,566 / 6 / 6
+python3 scripts/surgery_multi.py --bx 24 --by 6 --seed seeds/w6x24_class1.json \
+  --out multi-c1-b24.json --label c1-b24     # 2,711,790 / 4 / 4
+python3 scripts/surgery_multi.py --bx 24 --by 6 --seed seeds/w6x24_class2.json \
+  --out multi-c2-b24.json --label c2-b24     # 2,711,790 / 1 / 1
+python3 scripts/verify_witness_fromscratch.py output/witnesses-selfboard/*.json
+python3 scripts/congruence_check.py   # writes output/congruence-selfboard.json
 ```
