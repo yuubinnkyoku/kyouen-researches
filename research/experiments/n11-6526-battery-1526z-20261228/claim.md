@@ -939,3 +939,31 @@ this battery triggers yield; RELEASED-on-death if no next
 publish. 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck39 + CLOSURE (1245z long-term lane, r19, 2026-12-30,
+~13:35Z): +165821 +141884 both LOSS(2) @15M standard clean.
+165821: gate pp1-pp4 node-exact 5,995,967 result=2 4/4,
+third A/B pair-identical 7,101,576 / ttHits 3,643,826 clean,
+legal 113=113. 141884: gate pp1-pp4 node-exact 8,592,956
+result=2 4/4, third A/B pair-identical 10,099,961 / ttHits
+5,050,545 clean, legal 114=114. -> 63/63, 63 LOSS(2), WIN 0.
+P6526_SLICE_END 13:29:17Z done=63/63 elapsed=2319s (no
+stop-first-win marker; STOP_AT_WIN never triggered).
+Fixed audit 63/63 PASS 0 FAIL (audit-ck39-1335z.log).
+Closure: merge_raw_6526.sh -> raw-gate-passes.txt 268
+replay rows (59 keys x pp1-pp4 @15M + 4 keys x pp1-pp4 +
+b1-b4 @30M battery: 217595 ladder + 181287/192714/199027
+trap keys) + raw-third.txt 126 third rows (63 A/B pairs, 0
+escalation records); build_verdict_6526.py -> costchild-
+verdict-6526.csv 63 rows, 0 gate==third mismatches, 0 pair
+mismatches, all verdict=2 (build-verdict-1335z.log).
+Battery COMPLETE: class 6526 = 63/63 children measured,
+63 LOSS(2), 0 WIN, 0 INDET outstanding - every cost child
+of 6526 is a second-player win under the n11 lane protocol
+(two-impl concordance: jsreplay gate + third_impl A/B on
+every key; 4 keys resolved at the 30M battery tier).
+Rows remain adoption-pending scratch; verdicts NOT consumed;
+WIN/LOSS adjudication and any citation against this battery
+are the chain owner's exclusive right. 11x11 empty board
+UNKNOWN. 6526 measurement ownership: 1245z lane;
+RELEASED-on-death if no next publish.
