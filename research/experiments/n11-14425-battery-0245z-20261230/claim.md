@@ -274,3 +274,34 @@ viable_rank 223 = 14425@63 from-scratch battery.
   resolution). 11x11 UNKNOWN; verdicts NOT consumed;
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## 46th-wave recovery (0816z lane, 2026-12-30 ~09:10Z)
+
+- Env reset (46th wave, ~08:59Z) wiped the local kit right after the
+  489047 supp60 concordance completed (08:59:04Z) and before any of
+  it could be published. Published state stands at ck8: 15/63 =
+  14 LOSS(2) + 1 WIN(1) + STOP_AT_WIN marker. LOST unpublished,
+  resume-safe cold: 489047 complete measurement (gate pp1-pp4 @15M
+  INDET budget-exact 4/4, b1-b4 @30M result=2 node-exact 28,228,569
+  4/4, third A/B + A30/B30 @30M INDET runlimit:cap pair-identical,
+  supp60 A60/B60 @60M pair-identical result=2 nodes=33,948,115
+  clean - two-impl concordance observed locally 08:57-08:59Z, all
+  rows lost), runner-r3 SLICE_END line (08:54:52Z done=16/63),
+  supp60 script. Deterministic engines: cold re-measure expected
+  bit-exact (938947/685231 precedent).
+- Re-bridge: all 95 published kit files fetched and sha256-verified
+  against the published MANIFEST 95/95 OK, 0 mismatch.
+- k18cal RECOVERY2 bracket PASS 09:07:38Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (walls 14s/14s), third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-recovery2-0908z.log; raw-k18cal pair republished
+  append-only).
+- Fixed audit on the bridged state: 14 PASS + 1 expected FAIL
+  (292020 WIN-flags; audit-recovery2-0908z.log).
+- Next: 489047 cold re-measure via measure_one directly (the
+  published stop-first-win.txt makes the slice runner a no-op),
+  per-pass partial publishing to de-risk the wave cadence, then
+  supp60 A60/B60 and the STOP_AT_WIN terminal closure pipeline.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
