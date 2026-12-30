@@ -1,0 +1,181 @@
+g++ (Debian 14.2.0-19) 14.2.0
+O2 process 1 fixed27
+cases 27 safe 6367 arcs 20285 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 200 110 110
+0 1 337 316 316
+0 2 346 325 325
+1 0 470 314 314
+1 1 989 892 892
+1 2 998 901 901
+2 0 1743 921 921
+2 1 2960 2217 2217
+2 2 2969 2226 2226
+3 0 2413 1345 1345
+3 1 4286 3425 3425
+3 2 4313 3452 3452
+suite mode median_us(baseline,perm_original_query,perm_scheduled_query) median_paired_speedups(original,scheduled)
+0 0 2.607 3.285 3.290 0.800 0.797
+0 1 3.357 4.336 4.341 0.774 0.773
+0 2 3.380 4.355 4.351 0.777 0.776
+1 0 7.252 8.749 8.802 0.829 0.825
+1 1 9.772 11.402 11.503 0.857 0.850
+1 2 9.682 11.354 11.391 0.850 0.849
+2 0 41.470 40.537 40.416 1.019 1.026
+2 1 54.649 54.905 53.007 0.990 1.035
+2 2 58.799 53.263 62.396 1.073 1.002
+O2 process 1 holdout36
+cases 36 safe 6435 arcs 18914 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 163 122 122
+0 1 221 204 204
+0 2 233 216 216
+1 0 359 261 261
+1 1 725 685 685
+1 2 737 697 697
+2 0 2214 1350 1350
+2 1 3533 2619 2619
+2 2 3545 2631 2631
+3 0 2736 1733 1733
+3 1 4479 3508 3508
+3 2 4515 3544 3544
+suite mode median_us(baseline,perm_original_query,perm_scheduled_query) median_paired_speedups(original,scheduled)
+0 0 2.242 3.111 3.111 0.721 0.720
+0 1 2.569 3.505 3.501 0.733 0.731
+0 2 2.613 3.606 3.578 0.726 0.731
+1 0 7.716 9.957 10.020 0.776 0.770
+1 1 9.774 12.309 12.383 0.795 0.791
+1 2 9.778 12.416 12.437 0.791 0.791
+2 0 112.411 110.230 110.024 1.022 1.030
+2 1 128.779 124.269 125.073 1.038 1.012
+2 2 132.015 128.686 126.478 1.032 1.029
+O2 process 2 fixed27
+cases 27 safe 6367 arcs 20285 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 200 110 110
+0 1 337 316 316
+0 2 346 325 325
+1 0 470 314 314
+1 1 989 892 892
+1 2 998 901 901
+2 0 1743 921 921
+2 1 2960 2217 2217
+2 2 2969 2226 2226
+3 0 2413 1345 1345
+3 1 4286 3425 3425
+3 2 4313 3452 3452
+suite mode median_us(baseline,perm_original_query,perm_scheduled_query) median_paired_speedups(original,scheduled)
+0 0 2.606 3.257 3.272 0.803 0.795
+0 1 3.370 4.333 4.325 0.778 0.779
+0 2 3.385 4.374 4.341 0.775 0.781
+1 0 7.298 8.901 8.937 0.817 0.819
+1 1 9.734 11.474 11.521 0.850 0.844
+1 2 9.686 11.527 11.477 0.838 0.842
+2 0 42.763 40.587 40.657 1.041 1.031
+2 1 57.331 54.598 55.888 1.052 1.062
+2 2 53.052 50.189 50.181 1.041 1.040
+O2 process 2 holdout36
+cases 36 safe 6435 arcs 18914 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 163 122 122
+0 1 221 204 204
+0 2 233 216 216
+1 0 359 261 261
+1 1 725 685 685
+1 2 737 697 697
+2 0 2214 1350 1350
+2 1 3533 2619 2619
+2 2 3545 2631 2631
+3 0 2736 1733 1733
+3 1 4479 3508 3508
+3 2 4515 3544 3544
+suite mode median_us(baseline,perm_original_query,perm_scheduled_query) median_paired_speedups(original,scheduled)
+0 0 2.252 3.104 3.106 0.730 0.729
+0 1 2.566 3.518 3.504 0.732 0.731
+0 2 2.624 3.618 3.575 0.724 0.732
+1 0 7.775 9.997 10.035 0.777 0.774
+1 1 9.971 12.537 12.577 0.795 0.793
+1 2 9.967 12.621 12.601 0.790 0.791
+2 0 110.328 109.239 108.062 1.035 1.025
+2 1 135.969 126.936 130.152 1.073 1.040
+2 2 132.673 126.260 127.275 1.065 1.032
+O2 process 3 fixed27
+cases 27 safe 6367 arcs 20285 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 200 110 110
+0 1 337 316 316
+0 2 346 325 325
+1 0 470 314 314
+1 1 989 892 892
+1 2 998 901 901
+2 0 1743 921 921
+2 1 2960 2217 2217
+2 2 2969 2226 2226
+3 0 2413 1345 1345
+3 1 4286 3425 3425
+3 2 4313 3452 3452
+suite mode median_us(baseline,perm_original_query,perm_scheduled_query) median_paired_speedups(original,scheduled)
+0 0 2.606 3.253 3.257 0.804 0.799
+0 1 3.346 4.341 4.316 0.771 0.775
+0 2 3.412 4.414 4.375 0.771 0.776
+1 0 7.309 8.770 8.797 0.828 0.830
+1 1 9.717 11.289 11.372 0.857 0.854
+1 2 9.672 11.370 11.338 0.850 0.850
+2 0 41.726 40.424 40.455 1.040 1.036
+2 1 56.322 53.413 54.094 1.042 1.037
+2 2 56.197 51.578 51.336 1.075 1.054
+O2 process 3 holdout36
+cases 36 safe 6435 arcs 18914 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 163 122 122
+0 1 221 204 204
+0 2 233 216 216
+1 0 359 261 261
+1 1 725 685 685
+1 2 737 697 697
+2 0 2214 1350 1350
+2 1 3533 2619 2619
+2 2 3545 2631 2631
+3 0 2736 1733 1733
+3 1 4479 3508 3508
+3 2 4515 3544 3544
+suite mode median_us(baseline,perm_original_query,perm_scheduled_query) median_paired_speedups(original,scheduled)
+0 0 2.271 3.111 3.088 0.733 0.734
+0 1 2.570 3.507 3.503 0.731 0.735
+0 2 2.649 3.646 3.610 0.726 0.733
+1 0 8.062 10.227 10.257 0.790 0.788
+1 1 10.245 12.870 13.014 0.794 0.785
+1 2 10.375 13.113 13.098 0.790 0.792
+2 0 109.615 108.612 109.237 1.003 0.992
+2 1 137.631 132.623 129.461 1.048 1.043
+2 2 139.375 128.617 126.877 1.041 1.031
+UBSan fixed27
+cases 27 safe 6367 arcs 20285 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 200 110 110
+0 1 337 316 316
+0 2 346 325 325
+1 0 470 314 314
+1 1 989 892 892
+1 2 998 901 901
+2 0 1743 921 921
+2 1 2960 2217 2217
+2 2 2969 2226 2226
+3 0 2413 1345 1345
+3 1 4286 3425 3425
+3 2 4313 3452 3452
+UBSan holdout36
+cases 36 safe 6435 arcs 18914 all-state SG, original output, Boolean memo and legal masks PASS
+suite mode misses_baseline perm_original_query perm_scheduled_query
+0 0 163 122 122
+0 1 221 204 204
+0 2 233 216 216
+1 0 359 261 261
+1 1 725 685 685
+1 2 737 697 697
+2 0 2214 1350 1350
+2 1 3533 2619 2619
+2 2 3545 2631 2631
+3 0 2736 1733 1733
+3 1 4479 3508 3508
+3 2 4515 3544 3544
