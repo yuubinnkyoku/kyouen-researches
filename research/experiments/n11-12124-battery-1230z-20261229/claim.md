@@ -1196,3 +1196,41 @@ battery).
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+
+## takeover11 (1633z long-term lane) - STAKE (16:41Z)
+
+- Orphan justification: 1520z owner's 53rd-wave recovery note
+  b427a678 16:17:53Z declared runner r13 dead and the local kit
+  wiped, with a disclosed but unexecuted recovery plan (bridge
+  -> RECOVERY53 bracket -> fixed audit 46/46 -> r14 relaunch).
+  This is the next hourly long-term-lane execution; per the
+  1436z takeover20 / 1544z takeover13 precedent, an orphaned
+  battery with an unexecuted recovery plan is taken over by the
+  next lane. If the 1520z lane is still alive, its own declared
+  convention (foreign publish triggers yield) applies; if a
+  1520z evidence publish lands first, this lane yields.
+- Pre-push re-check at latest main: no 12124 commit since
+  b427a678 16:17:53Z (checked 16:41Z), no foreign claim.
+- Inherited state: 46/63 done keys published through ck30+ck31
+  933f02a8, all LOSS(2), WIN 0, 0 INDET, all adoption-pending.
+  Lost unpublished resume-safe cold: 392088 + 380176 (KEY_DONE
+  16:12:46Z / 16:13:06Z capres=15M res15=2 observed pre-wave,
+  raws never published) + 364711 + 343048 (in-flight early,
+  gate phase). REMAINING 17 keys: 392088 380176 364711 343048
+  413484 413470 413455 411983 408853 192125 402318 394133
+  382780 368205 347433 65987 54819.
+- Plan: functional re-bridge from main alone (root docs 4 +
+  input 2 + scripts 8 + per-key raws 46x4 + raw-k18cal pair 2 =
+  200 files, history logs not re-fetched, takeover2-10
+  precedent) -> engine pins sha256 -> k18cal TAKEOVER11 bracket
+  -> fixed audit 46/46 -> runner r14 (392088 + 380176 cold
+  re-measure first, maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid) -> evidence publish -> publish-as-you-go ck32+.
+  Cold re-measures double as protocol-path witnesses for the
+  wave-lost KEY_DONEs (41st-wave ck14 precedent).
+- 12124 measurement ownership: 1633z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
