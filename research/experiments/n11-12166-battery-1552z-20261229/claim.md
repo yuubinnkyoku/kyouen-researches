@@ -342,3 +342,14 @@ budget-exact nodes 15,000,000 wall 203s, 30M battery next) + 342586
 (r5, cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+ck10 (1153z long-term lane, r5, 2026-12-30, 12:23Z): +342586 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact 7,836,595
+result=2, walls 97-105s; third A/B pair-identical result=2 nodes
+9,390,686 ttHits 4,714,970 ttOverwrites 5,196,388 clean; legal
+114=114 PASS) -> 10/63, 10 LOSS(2), WIN 0. Fixed audit 10/10 PASS 0
+FAIL (audit-ck10-1153z.log). In flight: 337910 (r5; trap key in
+30M battery, 15M gate pp1-pp4 4/4 INDET budget-exact) + 346889
+(r5, cold). 11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain owner's
+exclusive right.
