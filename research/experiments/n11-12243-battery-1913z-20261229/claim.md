@@ -168,3 +168,14 @@ relaunched 01:29:13Z (maxpar 1, STOP_AT_WIN, budget 100000s,
 setsid; 404691 cold first - the wave-lost key). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+ck8 (0030z long-term lane, r3, 2026-12-30, 01:43Z): +404691 LOSS(2)
+@15M standard clean (gate pp1-pp4 4/4 fresh-cold node-exact
+10,079,171 result=2, walls 136-140s; third A/B pair-identical
+result=2 nodes 11,939,231 ttHits 6,006,421 ttOverwrites 7,744,927
+clean; legal 111=111 PASS; cold re-measure of the 42nd-wave-lost
+in-flight key) -> 12/63, 12 LOSS(2), WIN 0. Fixed audit 12/12 PASS
+0 FAIL (audit-ck8-0030z.log). In flight: 403328 (r3 maxpar 1).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive
+right.
