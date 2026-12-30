@@ -308,3 +308,21 @@ runner r5 relaunch (maxpar 2, STOP_AT_WIN, budget 100000s, setsid;
 332935 cold first) to follow as the evidence commit. 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+takeover3 evidence (1153z long-term lane, 2026-12-30, 12:05Z):
+bridge 81/81 git-blob-SHA-1-exact (full kit: scripts 8 + input 7 +
+output/raw 61 + claim/log/README/MANIFEST; expected blob SHAs
+re-fetched from main and compared to locally computed git blob
+SHA-1s, 0 BAD 0 MISS), engine pins sha256-verified (jsreplay
+845856175d / third_impl 08ea958ff5, enforced by the bracket script),
+fixed audit 8/8 PASS 0 FAIL on the bridged kit
+(audit-takeover3-1153z.log; done keys 349728 168121 273873 413907
+350838 252869 145950 327887, all LOSS(2) @15M). k18cal TAKEOVER3
+bracket PASS 12:04:01Z (gate pp1/pp2 node-exact 2,794,769 result=2
+walls 15s/15s; third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+66,792 clean; k18cal-takeover3-1153z.log; raw-k18cal merge-append).
+Runner r5 live since 12:04:07Z (pid 6646, maxpar 2, STOP_AT_WIN,
+budget 100000s, setsid; 332935 cold re-measure first - the ck8
+claim-only confirmation - plus 337910 cold; /proc-verified alive).
+11x11 UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
