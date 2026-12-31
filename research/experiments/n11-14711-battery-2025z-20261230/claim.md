@@ -469,3 +469,24 @@ chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck5 (0630z long-term lane, r7): +484075 LOSS(2) @15M standard clean
+
+- KEY_DONE 07:33:02Z (cold re-measure after the 59th wave, launched
+  07:23:00Z; wall 602s).
+- legal derived=114 == expected 114.
+- Gate: 15M pp1-pp4 result=2 node-exact 8,843,344 (walls 109-117s).
+- Third A/B @15M pair-identical: result=2 nodes=10,591,565 ttHits
+  5,306,964 ttOverwrites=6,397,261 clean (walls 72.0/71.7s).
+- Cross-wave determinism witness: the wave-lost local pp1-pp2 rows
+  (observed 07:12-07:16Z in the r6 container, disclosed in the
+  recovery note c087fde6 before this re-measure) reproduced
+  node-exact in the fresh r7 container (8,843,344).
+- State: 7/63 = 7 LOSS(2) (6 @15M standard + 436472 @30M battery),
+  WIN 0. Fixed audit 7/7 PASS 0 FAIL (audit-ck5-0733z.log). All
+  rows adoption-pending scratch; verdicts NOT consumed.
+- In flight: 144692 resume (b2 re-measured INDET budget-exact
+  30,000,000, reproducing the wave-lost b2; b3-b4 + third A/B @30M
+  pending; supp60 candidate on the 489047/409792 pattern).
+- 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
