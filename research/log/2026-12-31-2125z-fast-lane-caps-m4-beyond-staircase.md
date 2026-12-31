@@ -111,3 +111,33 @@ scripts/verify_apos_depth.py (標準ライブラリのみ・厳密整数・fail-
 3. v ∈ {2,3} 側の k*(t₀) 閉形式 (K8359 次標的の続き・s* 二重度構造)。
 
 11×11 空盤は UNKNOWN のまま・verdicts 不消費・全行 adoption-pending scratch。
+
+---
+
+# 追記 2: 浅い M (0 ≤ M ≤ 3) の beyond センサス (K8361・同セッション第 3 成果)
+
+K8359 G5 の対象外だった M ∈ [0,3] の全 513 対 (v=2..16・a=6..60・うち M=0 は 78 対) を掃引した。
+
+## 成果 (K8361・kind: computation・status: verified)
+
+1. **C2 (i)–(iii) は M ≥ 0 全域で 0 違反** (非消滅・行単一交叉 (+…+−…− 200 行 / 全 + 1,687 行のみ)・尾部符号 = sign(A))。K8359 の M ≥ 4 (253 対) と合わせ C2 の証拠は掃引可能な全 M ≥ 0 をカバー。
+2. **交差 ⟺ A < 0 の完全対応** (66/66 + 447/447・不一致 0)。K8360 の交差二分法が M ∈ [0,3] でも経験的に成立。
+3. **反対角線 t+k = M+1 は全 513 対で定数かつ正** → 新予想 **C4**: NumL_a(M+1,v) > 0 は全 M ≥ 0 で成立 (M ≥ 4 は K8331 証明済み・残り M ≤ 3)。
+4. **s* 二重度句の全称反例**: (a=6, v=3, M=1) で s* = 6 が 3 行に共有 (k* = 6,5,4・すべての行がちょうど反対角線 t+k = a = 6 上で交叉)。K8359 観測 (iv) の後半は M ≥ 4 現象。「k* 単調非増加」は全 M ≥ 0 で無違反のまま。
+
+## 検証
+
+scripts/sweep_shallow_m.py (標準ライブラリのみ・厳密整数・偏差記録方式): B1/B2/B3/B5 0 違反・B6 全 513 対で定数正・B4 は s* 共有 1 件のみ。output/shallow_census.json。決定論的。check.py / build.py は未実行 (PC 到達不可)。
+
+## 出版
+
+- kit: research/experiments/caps-m4row-shallow-m-census-20261231/ (README・scripts/sweep_shallow_m.py・output/shallow_census.json・MANIFEST.sha256)
+- K item: K8361 (computation・verified)。K8357 (2005z)・K8358/K8359 (本レーン第 1 成果)・K8360 (第 2 成果) に続き番号衝突なしを push 直前に確認。
+
+## 次標的 (更新)
+
+1. **C4 (BFP の M ≤ 3 拡張) の証明**: K8331 の 3 サブケース証明が M ≥ 1 でそのまま通るかの検討 (反対角線正値は 513/513 で経験済み)。
+2. v ∈ {2,3} の k*(t₀) 閉形式 (K8359 続き・s* 二重度の M ≥ 4 機構と浅い M での反対角線整列 (s*-share = M+2) の統一説明)。
+3. v ≥ 17・a ≥ 61 の浅い M 拡張掃引。
+
+11×11 空盤は UNKNOWN のまま・verdicts 不消費・全行 adoption-pending scratch。
