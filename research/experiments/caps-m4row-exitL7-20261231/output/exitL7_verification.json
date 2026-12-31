@@ -1,0 +1,62 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 4032,
+   "seconds": 0.02
+  },
+  "G2_lemma_P_L7": {
+   "pass": true,
+   "checks": 855,
+   "seconds": 0.0
+  },
+  "G3_lemma_U7_cascade": {
+   "pass": true,
+   "checks": 6096,
+   "seconds": 0.37
+  },
+  "G4_lemma_E7_endpoints": {
+   "pass": true,
+   "checks": 18936,
+   "seconds": 0.03
+  },
+  "G5_lemma_R7_chain": {
+   "pass": true,
+   "checks": 10037,
+   "seconds": 0.02
+  },
+  "G6_assembly": {
+   "pass": true,
+   "checks": 2374,
+   "seconds": 1.08
+  }
+ },
+ "status": "ALL GATES PASS",
+ "bounds": {
+  "E0_nb": 4,
+  "E1_nb": 11,
+  "E2_nb": 18,
+  "F0_nb": 11,
+  "F1_nb": 31,
+  "F2_nb": 27,
+  "H_nb": 23,
+  "d0_nb": 3,
+  "d1_nb": 2,
+  "d2_nb": 2,
+  "d3_nb": 3,
+  "d4_nb": 5,
+  "d5_nb": 6,
+  "d6_nb": 8,
+  "d7_nb": 12,
+  "tail_v2_nb": 22,
+  "tail_v3_nb": 24,
+  "tail_v4_nb": 28,
+  "tail_v5_nb": 34,
+  "tail_v6_nb": 41,
+  "tail_v7_nb": 50,
+  "tail_v8_nb": 60,
+  "tail_v9_nb": 71
+ },
+ "total_checks": 42330,
+ "seconds": 1.53
+}
