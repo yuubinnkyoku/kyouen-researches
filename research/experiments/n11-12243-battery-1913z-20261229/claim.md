@@ -908,3 +908,26 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Checkpoint 37 (0915z long-term lane, 2026-12-31 10:22Z)
+
+43/63 done, all LOSS(2), fixed audit 43/43 PASS 0 FAIL
+(audit-ck37-0915z.log). New:
+
+- 411366 (fresh-cold re-measure of the r10 wave-lost key; no
+  r10 rows were published, so no cross-wave comparison is
+  possible - fresh-cold per the takeover5 stake): gate pp1-pp4
+  @15M node-exact 8,147,404 result=2 legal=114; third A/B
+  pair-identical result=2 nodes 9,480,256 ttHits 4,828,610
+  ttOverwrites 5,285,956 clean; KEY_DONE 09:59:27Z.
+
+In flight: 407785 (the other r10 wave-lost key, gate pp1-pp4
+node-exact 10,711,185 result=2 legal=112 complete, third A/B in
+progress). 0 WIN rows, STOP_AT_WIN not triggered. 20 keys
+remaining. Host also runs the 14783 runner r3 (0915z lane
+takeover, maxpar 2) - 4 node processes on 2 cores, within the
+~4-parallel lane guideline.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
