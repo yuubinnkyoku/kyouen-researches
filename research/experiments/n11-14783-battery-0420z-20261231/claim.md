@@ -239,3 +239,48 @@ not triggered. 56 keys remaining.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## TAKEOVER stake (0915z long-term lane, 2026-12-31 09:58Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on this
+  battery was ck4 e72053f2 06:03:54Z by the 0420z lane (runner
+  r2, launched 05:24:30Z, died with the 0420z container; its
+  in-flight key 251838 was never published). ~3h55m silent at
+  stake time; the 120-min orphan bar expired 08:03:54Z. No
+  competing 14783 claim on main (claim.md ends at ck4; 0
+  commits touching this battery directory since e72053f2,
+  re-checked at main 876fc0ea 09:49Z).
+- State: 7/63 = 7 LOSS(2) (all rows adoption-pending scratch),
+  WIN 0. Lost in-flight (unpublished, resume-safe cold):
+  251838 {9486, 14783} p908 in-band dual - the ck4 disclosure
+  recorded 15M gate pp1-pp4 4/4 INDET budget-exact 15,000,000
+  -> 30M battery b1 result=2 node-exact 15,426,774 in progress;
+  cold re-measure must reproduce the INDET -> 30M-battery
+  pattern node-exact (cross-wave determinism witness, 230029
+  precedent).
+- 56 keys remaining: 251838 first (cold re-measured), then
+  492927 491573 488892 484340 438537 477427 467839 455238
+  438816 418065 493067 491934 489557 485431 352903 478962
+  470060 458075 442355 422726 493406 493173 492251 490183
+  486433 34081 480430 472062 460651 445860 426884 493411
+  493268 492524 490739 487321 255103 481759 474022 463211
+  449101 431241 493415 493335 492755 491188 488161 148330
+  483031 475816 465570 452242 435005 6682 30436 per the keys
+  file priority order.
+- Plan (12243 takeover5 precedent, same session): functional
+  re-bridge from main alone (root docs + input + scripts +
+  per-key raws 7x4 + raw-k18cal pair; history logs not
+  re-fetched) -> engine/input pin verify -> k18cal TAKEOVER
+  bracket -> fixed audit 7/7 -> runner r3 (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached; 251838 cold first) ->
+  evidence publish -> publish-as-you-go ck5+.
+- Host disclosure: this host also runs the 12243 battery runner
+  r11 (0915z lane, maxpar 2) - 4 node processes on 2 cores,
+  within the ~4-parallel lane guideline (0420z co-host
+  precedent).
+- 14783 measurement ownership: 0915z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
