@@ -621,3 +621,34 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck17 (0510z lane, r8->r9 migration) - 20/63 (05:51Z)
+
+- +387143 +389414, both LOSS(2) @15M standard clean. 387143:
+  gate 4/4 node-exact 7,050,125, third A/B pair-identical
+  8,380,863 clean, legal 112, KEY_DONE 05:49:20Z. 389414:
+  gate 4/4 node-exact 5,352,952, third A/B pair-identical
+  6,299,445 clean, legal 115, KEY_DONE 05:49:06Z.
+- Runner migration r8 -> r9 (disclosed): after the second
+  knowledge-sync line-loss (ck16), the working kit moved out
+  of the knowledge-synced tree at 05:47-48Z. r8 (pid 7278)
+  was killed by process group after completing gate pp1-pp4
+  and third A for both keys (slice logs: LEGAL 05:39-40Z,
+  GATE pp1-pp4 05:41-46Z, THIRD A 05:47:24/37Z); the state
+  was copied byte-exact to the non-synced path and r9
+  (pid 9716) relaunched 05:48:18Z, resumed via skip-grep and
+  ran only the missing third B passes (05:49:06/20Z). The
+  A(r8)/B(r9) third pairs are pair-identical - a cross-runner
+  continuity witness on top of the standard pair check. No
+  measurement was re-run; no dual-driver window (r8 verified
+  dead - all pgid members state Z - before r9 launch).
+- Fixed audit 20/20 PASS 0 FAIL (audit-ck17-0510z.log);
+  REMAINING 43, next 391488 + 393578 (in flight since
+  05:49Z, r9).
+- Battery cumulative: 20/63 = 20 LOSS(2), WIN 0, INDET-final
+  0; 30M battery keys 1 (337910); third-escalation keys 0.
+- 12166 measurement ownership: 0510z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
