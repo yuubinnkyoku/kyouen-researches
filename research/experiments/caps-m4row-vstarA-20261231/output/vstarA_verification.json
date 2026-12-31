@@ -1,0 +1,84 @@
+{
+ "gates": {
+  "G1_uform_identity": {
+   "pass": true,
+   "checks": 3564,
+   "seconds": 0.03
+  },
+  "G2_small_a_negativity": {
+   "pass": true,
+   "checks": 3106,
+   "seconds": 0.01
+  },
+  "G3_single_crossing_in_v": {
+   "pass": true,
+   "checks": 22622,
+   "seconds": 0.02
+  },
+  "G4_sign_monotonicity_in_a": {
+   "pass": true,
+   "checks": 19499,
+   "seconds": 0.05
+  },
+  "G5_thresholds": {
+   "pass": true,
+   "checks": 326,
+   "seconds": 0.0
+  },
+  "G6_vA_closed_form": {
+   "pass": true,
+   "checks": 117,
+   "seconds": 0.0
+  },
+  "G7_phase_boundary_connection": {
+   "pass": true,
+   "checks": 21,
+   "seconds": 0.0
+  }
+ },
+ "status": "ALL GATES PASS",
+ "bounds": {
+  "A17_4": -632857921,
+  "A18_4": 1130677691,
+  "vA_10": 6,
+  "vA_11": 6,
+  "vA_12": 5,
+  "vA_13": 5,
+  "vA_14": 5,
+  "vA_15": 5,
+  "vA_16": 5,
+  "vA_17": 5,
+  "vA_18": 4,
+  "vA_19": 4,
+  "vA_20": 4,
+  "vA_21": 4,
+  "vA_22": 4,
+  "vA_23": 4,
+  "vA_24": 4,
+  "vA_25": 4,
+  "vA_26": 4,
+  "vA_27": 4,
+  "vA_28": 4,
+  "vA_29": 4,
+  "vA_30": 4,
+  "vA_31": 4,
+  "vA_32": 4,
+  "vA_33": 4,
+  "vA_34": 4,
+  "vA_35": 4,
+  "vA_36": 4,
+  "vA_37": 4,
+  "vA_38": 4,
+  "vA_39": 4,
+  "vA_40": 4,
+  "vA_41": 4,
+  "vA_42": 4,
+  "vA_43": 4,
+  "vA_44": 4,
+  "vA_45": 4,
+  "vA_8": 12,
+  "vA_9": 8
+ },
+ "total_checks": 49255,
+ "seconds": 0.1
+}
