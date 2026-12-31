@@ -1,0 +1,9 @@
+negtest summary (each mutation must be detected, exit != 0)
+c-result-flip: DETECTED (ISSUE: win-scan-count=5)
+a60-nodes-flip: DETECTED (ISSUE: thirdA60-nodes=37732366)
+legal-flip: DETECTED (ISSUE: legal-derived=99)
+done-flip: DETECTED (ISSUE: done-res15=2)
+supp60-ts: DETECTED (ISSUE: supp60-timestamps-not-monotone)
+win-scan-foreign: DETECTED (ISSUE: win-scan-count=7)
+no-newline: DETECTED (ISSUE: no-trailing-newline: done-144692.txt)
+negtest 7/7 detected
