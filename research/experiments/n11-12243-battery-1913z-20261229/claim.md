@@ -1086,3 +1086,34 @@ this container.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 41 (1258z long-term lane, r13, 2026-12-31 13:50Z)
+
+48/63 done, all LOSS(2), fixed audit 48/48 PASS 0 FAIL
+(audit-ck41-1258z.log). New:
+
+- 400585 (fresh-cold re-measure of the ck39 in-flight key;
+  CROSS-WAVE DETERMINISM WITNESS CONFIRMED): gate pp1-pp4 @15M
+  node-exact 14,405,726 result=2 legal=111 - all four passes at
+  the identical node count, reproducing the ck39 disclosure
+  (r12's pp1-pp3, lost unpublished in the wave reset) exactly;
+  third A/B INDET runlimit:cap pair-identical nodes 15,000,001
+  @15M -> A30/B30 @30M clean pair-identical result=2 nodes
+  17,250,218 ttHits 8,461,175 ttOverwrites 13,055,914 (the
+  371162/374238 third-escalation pattern); KEY_DONE 13:42:46Z.
+  The heaviest key of the remaining set is now closed cold with
+  published raws.
+- 379876 (fresh-cold, no prior rows anywhere): gate pp1-pp4 @15M
+  node-exact 10,804,629 result=2 legal=112; third A/B
+  pair-identical result=2 nodes 12,966,415 ttHits 6,257,708
+  ttOverwrites 8,772,111 clean; KEY_DONE 13:43:04Z.
+
+In flight: 364405 + 342815 (launched 13:42:47Z/13:43:04Z,
+fresh-cold). 0 WIN rows, STOP_AT_WIN not triggered. 15 keys
+remaining. Host also runs the 12166 runner r14 (1258z lane,
+maxpar 2) - 4 node processes on 2 cores, within the ~4-parallel
+lane guideline.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
