@@ -1,0 +1,8 @@
+selftest: s=146335776 reconstructed from c*p^6, mult=14 PASS
+gap6 check: Smax=1000000000000000 pbound=100000 split primes in (1e4, 100000]: 2089
+tested 49567179 (c,p) pairs; spans found: 0
+RESULT: gap class EMPTY at Smax=1000000000000000. search6@1000000000000000's pmax=1e4 cap causes no missed spans;
+the F=6 ladder mults' absence bound <= 1000000000000000 is now certified exhaustive (with the published scan + this check).
+(timing: 13.5 s; deterministic; fast square test = float prefilter + exact BigInt confirm)
+(node:1295) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

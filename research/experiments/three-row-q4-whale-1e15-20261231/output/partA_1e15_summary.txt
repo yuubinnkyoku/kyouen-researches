@@ -1,0 +1,25 @@
+# partA at Smax=1e15 — direct full factoring of the search6 candidate set, p in [41, 1e4]
+# (partA_smallprimes.js, unchanged from the 1e14 whale kit; raw partA_1e15.txt
+#  442,030 lines / 27.6 MB not pushed, regenerable: node partA_smallprimes.js 1e15 partA_1e15.txt)
+
+partA: Smax=1.00e+15 split primes in [41, 10000]: 294
+partA: 442029 candidates
+partA: factored 442029 in 1420.5s
+mult histogram: 0:398199 7:14456 8:381 9:13 10:1 14:17937 16:434 18:9 21:157 24:4 28:7996 32:208 36:7 42:160 48:3 56:1738 63:1 64:31 70:1 84:43 96:1 112:208 128:7 168:12 224:22
+F6 HIT mult=70: 1 spans
+
+# Determinism witness: two independent full partA runs completed this session
+# (1355.3 s and 1420.5 s wall, overlapping); both produced the identical mult
+# histogram and the identical single F=6 row. The published files are from the
+# 1420.5 s run.
+
+# F=6 target-mult rows in partA_1e15.txt, filtered on the mult column (complete list):
+783549840636831	70	140	0	17^4 * 41^6 * 19681 * 78629817209
+(1 row)
+
+# Histogram note: 398,199 of 442,029 candidates are mult=0 (an inert 3 mod 8 prime
+# at odd exponent — not spans). The 8 remaining F=6 targets
+# {49,98,105,140,147,175,189,196} have 0 rows; mult=35 has 0 rows; mult=70 has
+# exactly 1 row, of shape 17^4 * 41^6 (v_17 = 4): it is invisible to the 17-body
+# whale leg and was found only by this partA leg — the multi-leg coverage is
+# load-bearing (see whale6_hits_1e15_verified.txt).

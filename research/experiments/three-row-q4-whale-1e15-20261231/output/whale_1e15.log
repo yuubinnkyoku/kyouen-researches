@@ -1,0 +1,109 @@
+sieve: split primes (1 mod 8, excl 17) up to 67749426: 997792
+case m=35 P={6,4,1} e=6 enum={4} free={1} B=1010468117250706746410 tuples=4019 classes=14 walked=71 pruned=16062 hits=5 [0.2s]
+case m=35 P={9,6} e=6 enum={9} free={} B=41429192807278976602821 tuples=12 classes=0 walked=0 pruned=48 hits=5 [0.0s]
+case m=35 P={9,6} e=9 enum={6} free={} B=8432565195863825891 tuples=51 classes=0 walked=0 pruned=204 hits=5 [0.0s]
+case m=49 P={6,6,1} e=6 enum={6} free={1} B=1010468117250706746410 tuples=106 classes=0 walked=0 pruned=424 hits=5 [0.0s]
+case m=49 P={13,6} e=6 enum={13} free={} B=41429192807278976602821 tuples=1 classes=0 walked=0 pruned=4 hits=5 [0.0s]
+case m=70 P={6,4,1,1} e=6 enum={4} free={1,1} B=13842029003434338991 tuples=1517 classes=14 walked=0 pruned=6054 hits=5 [0.0s]
+case m=70 P={9,6,1} e=6 enum={9} free={1} B=1010468117250706746410 tuples=7 classes=0 walked=0 pruned=28 hits=5 [0.0s]
+case m=70 P={9,6,1} e=9 enum={6} free={1} B=205672321850337216 tuples=28 classes=0 walked=0 pruned=112 hits=5 [0.0s]
+case m=70 P={6,4,3} e=6 enum={4,3} free={} B=41429192807278976602821 tuples=30766 classes=0 walked=0 pruned=123766 hits=5 [0.2s]
+case m=70 P={19,6} e=6 enum={19} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=5 [0.0s]
+case m=70 P={13,9} e=9 enum={13} free={} B=8432565195863825891 tuples=0 classes=0 walked=0 pruned=0 hits=5 [0.0s]
+case m=98 P={6,6,1,1} e=6 enum={6} free={1,1} B=13842029003434338991 tuples=54 classes=0 walked=0 pruned=216 hits=5 [0.0s]
+case m=98 P={13,6,1} e=6 enum={13} free={1} B=1010468117250706746410 tuples=1 classes=0 walked=0 pruned=4 hits=5 [0.0s]
+case m=98 P={6,6,3} e=6 enum={6,3} free={} B=41429192807278976602821 tuples=1386 classes=0 walked=0 pruned=732 hits=5 [0.0s]
+case m=98 P={27,6} e=6 enum={27} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=5 [0.0s]
+case m=105 P={6,4,2,1} e=6 enum={4,2} free={1} B=1010468117250706746410 tuples=765203 classes=1 walked=0 pruned=3953489 hits=5 [5.1s]
+case m=105 P={14,6,1} e=6 enum={14} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=5 [0.0s]
+case m=105 P={9,6,2} e=6 enum={9,2} free={} B=41429192807278976602821 tuples=371 classes=0 walked=0 pruned=48 hits=5 [0.0s]
+case m=105 P={9,6,2} e=9 enum={6,2} free={} B=8432565195863825891 tuples=1692 classes=0 walked=0 pruned=204 hits=5 [0.0s]
+case m=105 P={6,5,4} e=6 enum={5,4} free={} B=41429192807278976602821 tuples=659 classes=0 walked=0 pruned=3912 hits=5 [0.0s]
+case m=105 P={29,6} e=6 enum={29} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=5 [0.0s]
+case m=105 P={20,9} e=9 enum={20} free={} B=8432565195863825891 tuples=0 classes=0 walked=0 pruned=0 hits=5 [0.0s]
+case m=126 P={6,2,2,1,1} e=6 enum={2} free={1,1,2} B=3793375994364028 tuples=912152 classes=1481 walked=224617 pruned=3647127 hits=22 [309.6s]
+case m=126 P={8,6,1,1} e=6 enum={8} free={1,1} B=13842029003434338991 tuples=9 classes=0 walked=0 pruned=36 hits=22 [0.0s]
+case m=126 P={8,6,1,1} e=8 enum={6} free={1,1} B=47896294129530584 tuples=24 classes=0 walked=0 pruned=96 hits=22 [0.0s]
+case m=126 P={6,5,2,1} e=6 enum={5,2} free={1} B=1010468117250706746410 tuples=101555 classes=0 walked=0 pruned=136466 hits=22 [0.6s]
+case m=126 P={17,6,1} e=6 enum={17} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=126 P={13,8,1} e=8 enum={13} free={1} B=3496429471455732686 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=126 P={6,3,2,2} e=6 enum={3,2} free={2} B=24645563835383091375 tuples=1325742 classes=8 walked=0 pruned=8091604 hits=22 [15.6s]
+case m=126 P={11,6,2} e=6 enum={11,2} free={} B=41429192807278976602821 tuples=9 classes=0 walked=0 pruned=20 hits=22 [0.0s]
+case m=126 P={8,6,3} e=6 enum={8,3} free={} B=41429192807278976602821 tuples=88 classes=0 walked=0 pruned=104 hits=22 [0.0s]
+case m=126 P={8,6,3} e=8 enum={6,3} free={} B=143353608329685040148 tuples=224 classes=0 walked=0 pruned=308 hits=22 [0.0s]
+case m=126 P={6,5,5} e=6 enum={5,5} free={} B=41429192807278976602821 tuples=75 classes=0 walked=0 pruned=3582 hits=22 [0.0s]
+case m=126 P={35,6} e=6 enum={35} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=126 P={27,8} e=8 enum={27} free={} B=143353608329685040148 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=140 P={6,4,1,1,1} e=6 enum={4} free={1,1,1} B=155528415768925157 tuples=550 classes=14 walked=0 pruned=2186 hits=22 [0.0s]
+case m=140 P={9,6,1,1} e=6 enum={9} free={1,1} B=13842029003434338991 tuples=5 classes=0 walked=0 pruned=20 hits=22 [0.0s]
+case m=140 P={9,6,1,1} e=9 enum={6} free={1,1} B=2817429066442975 tuples=14 classes=0 walked=0 pruned=56 hits=22 [0.0s]
+case m=140 P={6,4,3,1} e=6 enum={4,3} free={1} B=1010468117250706746410 tuples=9451 classes=0 walked=0 pruned=44110 hits=22 [0.1s]
+case m=140 P={19,6,1} e=6 enum={19} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=140 P={13,9,1} e=9 enum={13} free={1} B=205672321850337216 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=140 P={9,6,3} e=6 enum={9,3} free={} B=41429192807278976602821 tuples=20 classes=0 walked=0 pruned=48 hits=22 [0.0s]
+case m=140 P={9,6,3} e=9 enum={6,3} free={} B=8432565195863825891 tuples=80 classes=0 walked=0 pruned=204 hits=22 [0.0s]
+case m=140 P={7,6,4} e=6 enum={7,4} free={} B=41429192807278976602821 tuples=51 classes=0 walked=0 pruned=236 hits=22 [0.0s]
+case m=140 P={7,6,4} e=7 enum={6,4} free={} B=2437011341604645682518 tuples=73 classes=0 walked=0 pruned=476 hits=22 [0.0s]
+case m=140 P={39,6} e=6 enum={39} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=140 P={34,7} e=7 enum={34} free={} B=2437011341604645682518 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=140 P={27,9} e=9 enum={27} free={} B=8432565195863825891 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=147 P={6,6,2,1} e=6 enum={6,2} free={1} B=1010468117250706746410 tuples=15187 classes=0 walked=0 pruned=424 hits=22 [0.0s]
+case m=147 P={20,6,1} e=6 enum={20} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=147 P={13,6,2} e=6 enum={13,2} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=4 hits=22 [0.0s]
+case m=147 P={6,6,5} e=6 enum={6,5} free={} B=41429192807278976602821 tuples=40 classes=0 walked=0 pruned=732 hits=22 [0.0s]
+case m=147 P={41,6} e=6 enum={41} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=175 P={6,4,4,1} e=6 enum={4,4} free={1} B=1010468117250706746410 tuples=554 classes=0 walked=0 pruned=18522 hits=22 [0.0s]
+case m=175 P={24,6,1} e=6 enum={24} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=175 P={9,6,4} e=6 enum={9,4} free={} B=41429192807278976602821 tuples=3 classes=0 walked=0 pruned=48 hits=22 [0.0s]
+case m=175 P={9,6,4} e=9 enum={6,4} free={} B=8432565195863825891 tuples=10 classes=0 walked=0 pruned=204 hits=22 [0.0s]
+case m=175 P={49,6} e=6 enum={49} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=175 P={34,9} e=9 enum={34} free={} B=8432565195863825891 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=189 P={6,2,2,2,1} e=6 enum={2} free={1,2,2} B=51964054717315 tuples=122304 classes=1481 walked=0 pruned=487735 hits=22 [2.0s]
+case m=189 P={8,6,2,1} e=6 enum={8,2} free={1} B=1010468117250706746410 tuples=397 classes=0 walked=0 pruned=64 hits=22 [0.0s]
+case m=189 P={8,6,2,1} e=8 enum={6,2} free={1} B=3496429471455732686 tuples=1141 classes=0 walked=0 pruned=180 hits=22 [0.0s]
+case m=189 P={26,6,1} e=6 enum={26} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=189 P={20,8,1} e=8 enum={20} free={1} B=3496429471455732686 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=189 P={6,5,2,2} e=6 enum={5,2,2} free={} B=41429192807278976602821 tuples=118161 classes=0 walked=0 pruned=762710 hits=22 [5.3s]
+case m=189 P={17,6,2} e=6 enum={17,2} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=189 P={13,8,2} e=8 enum={13,2} free={} B=143353608329685040148 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=189 P={8,6,5} e=6 enum={8,5} free={} B=41429192807278976602821 tuples=1 classes=0 walked=0 pruned=104 hits=22 [0.0s]
+case m=189 P={8,6,5} e=8 enum={6,5} free={} B=143353608329685040148 tuples=7 classes=0 walked=0 pruned=308 hits=22 [0.0s]
+case m=189 P={53,6} e=6 enum={53} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=189 P={41,8} e=8 enum={41} free={} B=143353608329685040148 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=196 P={6,6,1,1,1} e=6 enum={6} free={1,1,1} B=155528415768925157 tuples=27 classes=0 walked=0 pruned=108 hits=22 [0.0s]
+case m=196 P={13,6,1,1} e=6 enum={13} free={1,1} B=13842029003434338991 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=196 P={6,6,3,1} e=6 enum={6,3} free={1} B=1010468117250706746410 tuples=422 classes=0 walked=0 pruned=424 hits=22 [0.0s]
+case m=196 P={27,6,1} e=6 enum={27} free={1} B=1010468117250706746410 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=196 P={13,6,3} e=6 enum={13,3} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=4 hits=22 [0.0s]
+case m=196 P={7,6,6} e=6 enum={7,6} free={} B=41429192807278976602821 tuples=1 classes=0 walked=0 pruned=236 hits=22 [0.0s]
+case m=196 P={7,6,6} e=7 enum={6,6} free={} B=2437011341604645682518 tuples=2 classes=0 walked=0 pruned=476 hits=22 [0.0s]
+case m=196 P={55,6} e=6 enum={55} free={} B=41429192807278976602821 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+case m=196 P={48,7} e=7 enum={48} free={} B=2437011341604645682518 tuples=0 classes=0 walked=0 pruned=0 hits=22 [0.0s]
+
+TOTAL tuples=3414252 classes=3013 factored=224688 pruned=17304269 hits=22 elapsed=339.1s
+wrote pat_1e15_whale.txt (224688 factored spans)
+HITS:
+  s=303986011051617 mult=70
+  s=713228017741671 mult=70
+  s=674227909592904 mult=35
+  s=962740117167312 mult=35
+  s=451033333532481 mult=70
+  s=90965930234367 mult=126
+  s=647374381329024 mult=126
+  s=161965334294279 mult=126
+  s=324509799771213 mult=126
+  s=700196071825864 mult=126
+  s=743489867298627 mult=126
+  s=986697936711693 mult=126
+  s=475837075299312 mult=126
+  s=360393189577269 mult=126
+  s=888358387976137 mult=126
+  s=932504263772169 mult=126
+  s=959608533102821 mult=126
+  s=73279847655963 mult=126
+  s=958315411118784 mult=126
+  s=520324645542832 mult=126
+  s=842564785169889 mult=126
+  s=85310712035064 mult=126
+(node:1913) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)

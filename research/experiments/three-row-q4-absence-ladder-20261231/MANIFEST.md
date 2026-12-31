@@ -87,3 +87,14 @@ ladder_table.txt was updated in place by the whale-1e14 lane (see
 mult=126 -> FOUND(new) 73279847655963 (combo-verified); the other 10
 F=6 mults (35,49,70,98,105,140,147,175,189,196) -> absent<=1e14
 (scan_6@1e14, pattern-enumeration + partA + gap6, see that kit).
+
+
+## 2026-12-31 update (0750z whale-1e15 lane)
+
+ladder_table.txt was updated in place again by the whale-1e15 lane (see
+../three-row-q4-whale-1e15-20261231/ and K8283): the same 11 F=6 rows.
+mult=35 -> FOUND(new) 674227909592904 and mult=70 -> FOUND(new)
+303986011051617 (both combo-verified); mult=126 -> FOUND(prev) with 17
+spans <= 1e15; the remaining 8 F=6 mults (49,98,105,140,147,175,189,196)
+-> absent<=1e15 (scan_6@1e15, pattern-enumeration + partA + gap6, see
+that kit).

@@ -1,0 +1,80 @@
+# F=6 ladder hits at Smax=1e15 — three-way verification
+# (1) pattern enumeration / direct factoring (whale6_patterns.js 17-body + partA small primes)
+# (2) structural combo verification (combo_verify_big.js from the mult17 kit)
+# (3) naive engine window scans (window_scan.js = published search6_1e14_chunk.js logic,
+#     5e10-wide s-windows around each hit; window_scan.js itself validated by reproducing
+#     the published 1e14 window [73250000000001, 73300000000000] field-identically:
+#     candidates=4163 rejectA=3284 survivors=879, hit row identical)
+#
+# Complete hit list <= 1e15 (whale 22 + partA 1 = 23 rows; all 22 whale hits are also
+# rows of the naive window scans; the partA hit is a window_scan candidate by construction
+# (41^6 progression) and was reproduced field-identically in its own window).
+
+s	mult	D	S	factorization (engine factorS)
+73279847655963	126	252	0	17^6 * 89^2 * 409^2 * 4073 * 41222521
+85310712035064	126	252	0	2^3 * 17^6 * 337^2 * 929^2 * 15361 * 25033
+90965930234367	126	252	0	17^6 * 41^2 * 113^2 * 233 * 68546215249
+161965334294279	126	252	0	3^2 * 17^6 * 41^2 * 73^2 * 401 * 33616330081
+303986011051617	70	140	0	17^6 * 41^4 * 1873 * 723336640121
+324509799771213	126	252	0	17^6 * 41^2 * 73^2 * 17761 * 27420871697
+360393189577269	126	252	0	17^6 * 41^2 * 137^2 * 2181649 * 78174641
+451033333532481	70	140	0	17^6 * 89^4 * 1489 * 90212979449
+475837075299312	126	252	0	2^3 * 17^6 * 19^2 * 41^2 * 89 * 113^2 * 1700243921
+520324645542832	126	252	0	2^3 * 3^2 * 17^6 * 97^2 * 337^2 * 35993 * 4050433
+647374381329024	126	252	0	2^3 * 17^6 * 41^2 * 89^2 * 97 * 1680382080961
+674227909592904	35	70	0	2^3 * 17^6 * 41^4 * 833094965771017
+700196071825864	126	252	0	2^3 * 3^6 * 17^6 * 41^2 * 97^2 * 761 * 289355977
+713228017741671	70	140	0	17^6 * 41^4 * 8209 * 908526458729
+743489867298627	126	252	0	17^6 * 41^2 * 97 * 113^2 * 10999178378081
+783549840636831	70	140	0	17^4 * 41^6 * 19681 * 78629817209
+842564785169889	126	252	0	17^6 * 97^2 * 193^2 * 673 * 124692384137
+888358387976137	126	252	0	3^2 * 17^6 * 41^2 * 137 * 593^2 * 44858289529
+932504263772169	126	252	0	17^6 * 41^2 * 89^2 * 49758497 * 54374233
+958315411118784	126	252	0	2^3 * 17^6 * 89^2 * 457^2 * 1409 * 2040375137
+959608533102821	126	252	0	3^2 * 17^6 * 41^2 * 89^2 * 62081 * 5127973049
+962740117167312	35	70	0	2^3 * 17^6 * 41^4 * 1698631588494241
+986697936711693	126	252	0	17^6 * 41^2 * 89^2 * 1993 * 1519917048521
+
+## combo verification (canonical equation, boundary, duplicate checks)
+s=674227909592904 mult=35 D=70 S=0: combos=70 hits=35 losers=35 selfConj=0 -> VERIFIED
+s=962740117167312 mult=35 D=70 S=0: combos=70 hits=35 losers=35 selfConj=0 -> VERIFIED
+s=303986011051617 mult=70 D=140 S=0: combos=140 hits=70 losers=70 selfConj=0 -> VERIFIED
+s=451033333532481 mult=70 D=140 S=0: combos=140 hits=70 losers=70 selfConj=0 -> VERIFIED
+s=713228017741671 mult=70 D=140 S=0: combos=140 hits=70 losers=70 selfConj=0 -> VERIFIED
+s=783549840636831 mult=70 D=140 S=0: combos=140 hits=70 losers=70 selfConj=0 -> VERIFIED
+s=73279847655963 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=85310712035064 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=90965930234367 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=161965334294279 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=324509799771213 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=360393189577269 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=475837075299312 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=520324645542832 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=647374381329024 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=700196071825864 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=743489867298627 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=842564785169889 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=888358387976137 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=932504263772169 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=958315411118784 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=959608533102821 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=986697936711693 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+(all 23 spans PASS: hits === mult, combos === D, selfConj === S = 0)
+
+## naive engine window scans (independent of the pattern method; identical rows)
+# 20 windows (5e10 wide), one per new span plus the partA span; every hit row
+# reproduced field-identically, 0 misses. Full stats: windows_1e15.txt.
+# Example rows:
+303986011051617	70	140	0	17^6 * 41^4 * 1873 * 723336640121
+783549840636831	70	140	0	17^4 * 41^6 * 19681 * 78629817209
+674227909592904	35	70	0	2^3 * 17^6 * 41^4 * 833094965771017
+
+## Consequences
+- mult=35 first occurrence: 674,227,909,592,904 (exactly 2 spans <= 1e15).
+- mult=70 first occurrence: 303,986,011,051,617 (exactly 4 spans <= 1e15;
+  the 4th, 783,549,840,636,831, has v_17 = 4 and 41^6 — found by the partA leg,
+  NOT the 17-body: the multi-leg coverage is load-bearing).
+- mult=126: exactly 17 spans <= 1e15, first occurrence 73,279,847,655,963
+  (K8282), all v_17 = 6, pattern {6,2,2,1,1}.
+- {49, 98, 105, 140, 147, 175, 189, 196}: absent <= 1e15 (whale 0 + partA 0 +
+  gap6 0 + scan_10 re-grep 0 + Pell side none).

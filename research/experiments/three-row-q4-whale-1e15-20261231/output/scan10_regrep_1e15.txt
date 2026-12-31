@@ -1,0 +1,19 @@
+# scan_10@1e17 first-hand re-grep (0750z fast lane, 2026-12-31)
+#
+# Leg "S=0, max split exponent >= 10" for the F=6 ladder at Smax=1e15:
+# every span s <= 1e15 with a split exponent >= 10 is a row of the published
+# scan_10@1e17 (complete enumeration below 1e17, kit three-row-q4-absence-ladder-20261231,
+# output/hits_10_100000000000000000.txt, 9,480 span rows; 1e15 < 1e17).
+#
+# This session re-grepped that published file directly (GitHub file contents,
+# not the 0633z session's citation) for the 11 target mults
+# {35,49,70,98,105,126,140,147,175,189,196} on the mult column:
+#
+#   rows scanned (excl. header): 9,480
+#   target-mult rows found: 0
+#
+# Hence no span <= 1e15 with maxf >= 10 has a target mult: the leg is closed
+# first-hand. (The 0633z session's grep of the wider scan set — scan_12@1e19,
+# scan_16@1e23, scan_18@1e24, scan_22/28/30/36/40/42@1e28 — remains cited from
+# K8282; those legs are not needed at Smax=1e15, since scan_10@1e17 alone
+# covers the whole range.)
