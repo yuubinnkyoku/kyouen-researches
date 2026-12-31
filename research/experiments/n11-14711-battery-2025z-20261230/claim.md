@@ -79,3 +79,40 @@ flight; 59 keys remaining.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Takeover2 STAKE (2351z long-term lane, 2026-12-31 00:18Z)
+
+- Bar-expired orphan takeover: the 2025z owner has been
+  silent since ck2 part2 5ddb9f49 21:55:53Z (~2h22m at
+  stake time; the 120-min orphan bar expired 23:55:53Z).
+  ck2 left runner r1 (pid 975) live with 251624 + 144692
+  in flight; no r1 result has been published for >2h.
+  Pre-push re-check: no commit touching this battery
+  directory since 5ddb9f49; no competing 14711 claim on
+  main.
+- State: 4/63 = 4 LOSS(2) (all rows adoption-pending
+  scratch), WIN 0. Lost in-flight (unpublished,
+  resume-safe cold): 251624 {9399, 14711} p374 (in-band
+  dual - partner 9399 battery in flight by the 2219z lane;
+  cross-kit determinism witness expected in both
+  directions) + 144692 {6439, 14711} p613. 59 keys
+  remaining.
+- Plan (takeover precedent): functional re-bridge from
+  main alone (scripts 8 + input 2 + per-key raws 4x4 +
+  raw-k18cal pair 2 + root docs; history logs re-fetched
+  where small) -> engine/input pin verify (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430f
+  / keys-14711 aaf73ca0) -> k18cal TAKEOVER2 bracket ->
+  fixed audit 4/4 -> runner r2 (maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached; unmeasured keys in
+  published priority order after done-marker skip) ->
+  evidence publish -> publish-as-you-go ck3+.
+- Host disclosure: this host also runs the 12016 battery
+  runner r18 (maxpar 2, takeover14) - 4 node processes on
+  2 cores, within the ~4-parallel lane guideline.
+- 14711 measurement ownership: 2351z lane; a foreign
+  publish on this battery triggers yield;
+  RELEASED-on-death if no next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
