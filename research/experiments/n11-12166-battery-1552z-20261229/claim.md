@@ -564,3 +564,33 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck15 (0510z lane, r8) - 16/63 (05:34Z)
+
+- +398762 +400352, both LOSS(2) @15M standard clean. 398762:
+  gate 4/4 node-exact 8,668,516, third A/B pair-identical
+  10,334,900 / ttOv 6,140,596 clean, legal 110, KEY_DONE
+  05:28:22Z. 400352: gate 4/4 node-exact 8,094,691, third A/B
+  pair-identical 9,660,368 / ttOv 5,466,067 clean, legal 114,
+  KEY_DONE 05:27:42Z.
+- Sync-loss incident + repair (disclosed): the knowledge-sync
+  append-merge ate the pp3 block of gate-398762.txt between
+  05:24:03Z (slice log "GATE 398762 pp3 done") and the audit
+  run (the 2127z-lane gate-472347 pp3/pp4 loss precedent).
+  Recovery: the deterministic pp3 pass was re-run from the
+  pinned engine (identical command line to the measure_one
+  gate_pass); the re-run row is node-exact 8,668,516 result=2,
+  identical to pp1/pp2/pp4 - the repair doubles as a
+  within-key determinism witness. Fixed audit after repair:
+  16/16 PASS 0 FAIL (audit-ck15-0510z.log). Repo raws are
+  authoritative; local kit raws advisory (14593/14672
+  protocol).
+- Battery cumulative: 16/63 = 16 LOSS(2), WIN 0, INDET-final
+  0; 30M battery keys 1 (337910); third-escalation keys 0.
+- Runner r8 continues (401755 + 384762 in flight since
+  05:27-28Z).
+- 12166 measurement ownership: 0510z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
