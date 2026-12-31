@@ -184,3 +184,37 @@ remaining.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 3 (0420z long-term lane, 2026-12-31 05:39Z)
+
+6/63 done, all LOSS(2), fixed audit 6/6 PASS 0 FAIL
+(audit-ck3-0420z.log). New:
+
+- 230029 {6653, 14783} p844 (in-band dual): 15M gate pp1-pp4
+  4/4 INDET budget-exact nodes=15,000,000 -> 30M battery b1-b4
+  4/4 result=2 node-exact 15,244,448; third A/B @30M
+  pair-identical result=2 nodes 18,428,516 ttHits 9,187,204
+  ttOverwrites 14,234,212 clean; KEY_DONE 05:34:09Z
+  (capres=30000000). CROSS-KIT DETERMINISM WITNESS VERIFIED at
+  every stage from published raws only: the 6653-kit prior
+  measurement is the identical pattern - 15M gate INDET
+  budget-exact, 30M battery node-exact 15,244,448 result=2,
+  third 18,428,516 / 9,187,204 / 14,234,212 clean. Witness #4
+  of this battery, complete (gate + battery + third), and the
+  first cap-escalation (30M) witness.
+
+ENV RESET NOTE: 230029's gate+battery rows are r1's (measured
+04:38-05:16Z, survived the ~05:24Z reset); the third rows are
+r2's (05:24:33Z ONE_START, pass-level resume skipped the
+existing gate/battery rows). Cross-runner consistency within
+this key: r1's 8 gate rows and r2's third agree with the 6653
+kit on every node field.
+
+0 WIN rows, STOP_AT_WIN not triggered. Runner r2 alive (pid
+1032); next wave 251838 (dual {9486}, citation-closable
+counterpart, no prior measurement) + fresh-cold keys. 57 keys
+remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
