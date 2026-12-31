@@ -2138,3 +2138,52 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## recovery58 + ck51 (0839z lane, 2026-12-31 09:20Z) - RESULTS
+
+- Env reset between sessions killed r29 (0739z lane) with
+  the final 2 keys in flight (wave-lost; no partial raws
+  had been published). 0839z lane recovery per the 0739z
+  handoff: functional re-bridge (root docs 6 + input 3 +
+  scripts 11 + per-key raws 61x4 + raw-k18cal pair 2 =
+  266 files), engine pins sha256-verified 4/4 (jsreplay
+  845856175d / third_impl 08ea958ff5 / k18.csv ece228430f /
+  keys-9399 5800cd56).
+- k18cal RECOVERY58 bracket PASS 08:41:39Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 (rows appended to
+  raw-k18cal-gate.txt); third 3,206,199 / 1,825,665 /
+  ttOverwrites 66,792 clean (appended to
+  raw-k18cal-third.txt). Bracket stdout was tail-captured
+  only (not saved as a log file); the appended node-exact
+  rows are the determinative record.
+- Runner r30 = two direct measure_one workers (maxpar 2,
+  STOP_AT_WIN=1, budget 100000s, setsid), launched
+  08:41:50Z: 233819 + 125224 cold (runner-r30-0839z.log).
+- +233819 LOSS(2) @15M standard clean (r30 cold): gate
+  pp1-pp4 node-exact 7,246,267 4/4 result=2, third A/B
+  @15M pair-identical result=2 nodes 8,577,283 ttHits
+  4,450,659 ttOv 4,383,030 clean, legal 111==111.
+  KEY_DONE 08:55:45Z capres=15000000 res15=2.
+- +125224 LOSS(2) @15M standard clean (r30 cold): gate
+  pp1-pp4 node-exact 6,445,618 4/4 result=2, third A/B
+  @15M pair-identical result=2 nodes 7,577,373 ttHits
+  3,968,716 ttOv 3,383,515 clean, legal 111==111.
+  KEY_DONE 08:54:53Z capres=15000000 res15=2.
+- Fixed audit 63/63 PASS 0 FAIL (audit-ck51-0839z.log).
+  -> 63/63 = 50 LOSS(2) @15M standard + 10 LOSS(2) @15M
+  third-escalation records (233597/238725/259487/280001/
+  282898/307967/321644/322771/323308/323437) + 2 LOSS(2)
+  @30M cap-escalation (320623/243809) + 1 LOSS(2) @60M
+  supp (323428), WIN 0. Classification correction vs
+  ck47-ck50 claims: the third-escalation set is 10 keys,
+  not 8 (307967/323437 were omitted there); the verdict
+  CSV is authoritative.
+- Battery COMPLETE. Closure pipeline (merge_raw ->
+  build_verdict_gate60 -> fixed audit -> closure publish,
+  14672/34848/6526/12124 precedent) follows immediately.
+- 9399 measurement ownership: 0839z lane (successor of
+  the 0739z lane per its handoff note). 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
