@@ -675,3 +675,34 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## 58th-wave recovery (0510z long-term lane, 2026-12-31 06:21Z)
+
+- Env reset at ~06:03Z (between ck18 publish 8427390e and
+  the next wave) wiped the local kit and killed runner r9
+  mid-key (370869 pp2 and 373980 pp1 in flight,
+  unpublished, resume-safe cold). Published state stands:
+  22/63 = 22 LOSS(2), WIN 0 (ck18 fetch-back 15/15 PASS
+  before the reset).
+- Re-bridge from main alone: 110/110 functional files
+  git-blob-SHA-1-exact (root docs 4 + input 8 + scripts 8 +
+  per-key raws 88 + raw-k18cal pair 2). Engine pins
+  sha256-verified (jsreplay 845856175d / third_impl
+  08ea958ff59c / keys-12166 b10d177c).
+- k18cal RECOVERY58 bracket PASS 06:20:28Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 48/49s
+  under 4-process contention); third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean - identical to
+  TAKEOVER5 and START (rows appended to the raw-k18cal
+  pair, republished with this commit).
+- Fixed audit 22/22 PASS 0 FAIL (audit-recovery58-0510z.log
+  - byte-identical to audit-ck18-0510z.log, same done set).
+- Runner r11 launched 06:20:34Z (pid 6782, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; /proc verified single
+  family): 370869 + 373980 cold first, then the remaining
+  39 in published priority order. Publish-as-you-go ck19+.
+- 12166 measurement ownership stays with the 0510z lane.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
