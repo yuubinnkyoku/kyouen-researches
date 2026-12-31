@@ -138,3 +138,41 @@ repo checkout は行っていない（check.py/build.py 未実行・慣例開示
 - 11×11 空盤は UNKNOWN のまま・verdicts 不消費・全行 adoption-pending
   scratch・WIN/LOSS 判定は chain owner 専権・check.py/build.py 未実行
   （repo checkout なし・慣例開示）・パソコン到達不可（scheduled task）。
+
+## 万能閉形式（追記・2026-12-31 同セッション後半）
+
+構造定理 D からの証明チェーンにより、修正分解を全称確定した
+（詳細は K8267 item・log 2026-12-31-0035z-fast-lane-q4-comp2-universality）。
+
+- **54 役割ファミリー分解**: (行割当 6) × (ρ 3) × (min-case 3)。
+  det4zero 条件は点の x 選択に不変で q = x(s−x) のみに依存し、
+  2 类型に帰着（紙証明）:
+  - タイプ M（ρ = 中間行）: q_u + q_v = 2·q_ρ + 2
+  - タイプ Y（ρ = 端行）: q_far + q_ρ = 2·q_adj + 2
+- **退化 min-case は s = 3 のみ**（q ∈ {0} ∪ [s−1, ∞) による
+  非負性議論・紙証明）。非退化は canonical 方程式と同一。
+  → テンプレート span 集合 = canonical Diophantine 解集合（万能）。
+- **72 類 = 18 非退化ファミリー实例 × 4 x-選択**（紙証明・
+  a₁ > 0・s=3 は有限機械検証）。
+- **結論**: comp2(m) = 72·Σ mult(k)·(m−k)（∀m ≥ 4・proved・
+  構造定理 D 依存）。
+
+追加 scripts:
+- `family_universality.js` — 54 ファミリー完全列挙（s ≤ 1000 で
+  canonical 集合と完全一致・extra 0・missing 0・2 类型分類確認）。
+  実行: `node scripts/family_universality.js 1000`
+- `count_classes_all.js` — ファミリー構成によるクラス数検証
+  （canonical span ≤ 200 全 42 個で 72·mult・42/42 PASS）。
+  実行: `node scripts/count_classes_all.js 200`
+- `family_breakdown.js` — ファミリー別 span 集合の内訳
+  （36 ファミリーが canonical 全集合・18 が {3} のみ）。
+
+追加 output:
+- `family_universality.txt` — s ≤ 1000 の完全列挙結果。
+- `count_classes_all.txt` — クラス数検証レポート。
+- `family_breakdown.txt` — ファミリー別内訳。
+
+実装ノート: ファミリー列挙の初回実装は係数の符号取りミスと
+Map の key/value 取り違えの 2 バグで誤結果を出した
+（debug_s5.js による個別 det4zero 検証で特定・修正済み）。
+代数的導出と機械列挙の交叉検証が両方必要だったことを記録する。
