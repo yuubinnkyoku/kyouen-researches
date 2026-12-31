@@ -1230,3 +1230,34 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## 56th-wave recovery evidence (2351z long-term lane, 2026-12-31 01:06Z)
+
+- Env-reset wave ~00:47-00:51Z wiped the local kit and
+  killed runner r18 mid-key. Published state stands: 54/63
+  = 54 LOSS(2), WIN 0. The 00:42Z partial-protection
+  publish (75896d32) preserved: 412014 15M pp1-pp4 INDET +
+  30M b1 result=2 nodes 24,355,652 (cross-wave witness vs
+  ck32/ck33 confirmed); 408915 15M pp1-pp4 INDET (its b1,
+  completed 00:41:48Z locally, was appended after the
+  protection snapshot read and is lost - resume-safe,
+  b1-b4 re-measured).
+- Re-bridge from main alone: 237/237 files
+  git-blob-SHA-1-exact (scripts 8 + input 2 + per-key raws
+  216 + partial gate/slice 4 + raw-k18cal pair 2 + root
+  docs 5). Engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430f / keys-12016 0417ff4f).
+- k18cal RECOVERY56 bracket PASS 01:04:28Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / 1,825,665 / 66,792 clean (rows appended to
+  the raw-k18cal pair, republished with this commit).
+- Fixed audit 54/54 PASS 0 FAIL (audit-recovery56-2351z.log).
+- Runner r19 launched 01:05:17Z (pid 25064, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; /proc verified single
+  family): 412014 resumes at b2 via skip-grep (published
+  b1 kept), 408915 resumes at b1. Publish-as-you-go ck35+.
+- 12016 measurement ownership stays with the 2351z lane.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
