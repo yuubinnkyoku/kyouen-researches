@@ -1267,58 +1267,22 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - Bar-expired orphan takeover. Owner silence: last touch on
 
 
-## TAKEOVER16 stake (0510z long-term lane, 2026-12-31 06:11Z)
+## ck35 (0510z lane, 2026-12-31 06:31Z) - 55/63
 
-- Bar-expired orphan takeover. Owner silence: 0226z lane last
-  publish 03:44Z (TAKEOVER15 recovery1), no publish for ~2.5h
-  against the publish-as-you-go protocol (r21 presumed dead in
-  an unannounced env reset); bar expired ~06:09Z; no foreign
-  claim on main at stake time (latest main e72053f2/8427390e).
-- 12016 measurement ownership moves to the 0510z lane; a
-  foreign publish on this battery triggers yield;
-  RELEASED-on-death if no next publish.
-- Evidence (bridge + k18cal bracket + fixed audit + runner)
-  follows in the next commit. Published state stands: 54/63 =
-  54 LOSS(2), WIN 0; in-flight 412014 (through 30M b1,
-  result=2 nodes 24,355,652) and 408915 (through 15M pp1-pp4)
-  are resume-safe cold.
-- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
-  adoption-pending scratch; WIN/LOSS adjudication is the chain
-  owner's exclusive right.
-
-
-## TAKEOVER16 evidence (0510z long-term lane, 2026-12-31 06:12Z)
-
-- Bridge 237/237 functional files git-blob-SHA-1-exact
-  against main (root docs 5 + input 2 + scripts 8 + per-key
-  raws 218 + raw-k18cal pair 2 + slice partials 2; history
-  logs not re-fetched, takeover2-15 precedent). claim.md is
-  the stake-updated version (commit 55cbed16). An env reset
-  at ~06:03Z wiped the first bridge pass; the re-bridge from
-  main alone reproduced 236/236 blob-exact (claim.md
-  excluded, intentionally modified by the stake).
-- Engine/input sha256 pins verified on the bridged files:
-  jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
-  ece228430f / keys-12016 0417ff4f.
-- k18cal TAKEOVER16 bracket PASS 06:11:09Z: gate pp1/pp2
-  node-exact 2,794,769 result=2 both passes (wall 14s each);
-  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
-  clean - identical to START and every prior bracket (rows
-  appended to the raw-k18cal pair, both files republished
-  with this commit; console capture in
-  k18cal-takeover16-0510z.log).
-- Fixed audit 54/54 PASS 0 FAIL (audit-takeover16-0510z.log);
-  REMAINING 9 keys: 412014 408915 205413 402458 394265
-  382913 368312 347542 54905.
-- Runner r22 launched 06:11:17Z (pid 4142, budget 100000s,
-  maxpar 2, STOP_AT_WIN, setsid detached; /proc verified a
-  single runner family: 412014 b2-resume + 408915 b1-resume
-  first via skip-grep, then the remaining 7 in published
-  priority order). Publish-as-you-go ck35+ on KEY_DONE;
-  runner-log snapshot republished with every ck.
+- +412014 LOSS(2) @30M cap-escalation clean: 15M gate pp1-pp4
+  INDET budget-exact (nodes=15,000,000 4/4), 30M battery
+  b1-b4 node-exact 24,355,652 result=2 4/4 - b1 identical
+  to the 0226z-published partial (cross-runner continuity
+  witness: r21 b1 vs r22 b2-b4), third A/B @30M
+  pair-identical 29,056,525 clean, KEY_DONE 06:28:57Z.
+- Fixed audit 55/55 PASS 0 FAIL (audit-ck35-0510z.log);
+  REMAINING 8: 408915 205413 402458 394265 382913 368312
+  347542 54905 (408915 third @30M in flight, 205413
+  launched 06:28:57Z).
+- Battery cumulative: 55/63 = 55 LOSS(2), WIN 0; 30M
+  battery keys 3 (337910-lineage pattern: 412014 + prior
+  2); third-escalation keys 0.
 - 12016 measurement ownership: 0510z lane; a foreign publish
-  on this battery triggers yield; RELEASED-on-death if no
-  next publish.
-- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
-  adoption-pending scratch; WIN/LOSS adjudication is the
-  chain owner's exclusive right.
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
