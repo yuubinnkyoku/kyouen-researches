@@ -984,3 +984,16 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Reset wave disclosure (1258z long-term lane, 2026-12-31 14:05Z)
+
+Env reset wave (see the 12243 kit's same-timestamp disclosure):
+container resets ~13:57Z and ~14:02Z killed runner r14 and wiped
+the local kit. Published state safe on main: 34/63 = 34 LOSS(2)
+raw-published through ck26. Lost in flight, unpublished and
+resume-safe cold: 413814 (gate pp1-pp4 complete local-only, third
+A/B in progress at the reset; no rows published). Next instance:
+re-bridge -> k18cal bracket -> audit 34/34 -> runner r15 (413814
+cold first, then 413849+). 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
