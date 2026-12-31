@@ -1,0 +1,35 @@
+a=25 done (0.1s)
+a=50 done (1.1s)
+a=75 done (4.7s)
+a=100 done (14.2s)
+a=125 done (33.7s)
+
+V1 closed-form check: a=6..130 x v=2..8 = 875 points, mismatches=0
+V2 FD identity dNum(DEG)=DEG!*csv[DEG]: 875 exact integer checks, all pass=True
+V3 v=2,3 top-coeff negatives in window: violations=0
+
+=== V4 exact thresholds a*(v) (integer arithmetic) ===
+v= 4: D=       3 a*=18
+v= 5: D=      34 a*=12
+v= 6: D=      89 a*=10
+v= 7: D=     174 a*=10
+v= 8: D=     295 a*=9
+v= 9: D=     458 a*=9
+v=10: D=     669 a*=9
+v=11: D=     934 a*=9
+v=12: D=    1259 a*=8
+v=13: D=    1650 a*=8
+v=14: D=    2113 a*=8
+v=15: D=    2654 a*=8
+v=16: D=    3279 a*=8
+v=17: D=    3994 a*=8
+v=18: D=    4805 a*=8
+v=19: D=    5718 a*=8
+v=20: D=    6739 a*=8
+v=21: D=    7874 a*=8
+v=22: D=    9129 a*=8
+v=23: D=   10510 a*=8
+v=24: D=   12023 a*=8
+
+time=39.3s
+ALL CHECKS PASS

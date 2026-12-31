@@ -1,0 +1,24 @@
+a=25 done (0.1s)
+a=50 done (1.1s)
+a=75 done (4.8s)
+a=100 done (14.3s)
+a=125 done (34.0s)
+
+=== per-v summary ===
+v=4: z_ok=125/125 proper3=125/125 a*=18 sat_persist=True
+   pre-death m(v)(a): {6: 3, 7: 5, 8: 7, 9: 8, 10: 9, 11: 11, 12: 12, 13: 13, 14: 14, 15: 15, 16: 16, 17: 17}
+   pre-death tail widths: {6: 4, 7: 3, 8: 2, 9: 2, 10: 2, 11: 1, 12: 1, 13: 1, 14: 1, 15: 1, 16: 1, 17: 1}
+v=5: z_ok=125/125 proper3=125/125 a*=12 sat_persist=True
+   pre-death m(v)(a): {6: 3, 7: 5, 8: 7, 9: 9, 10: 10, 11: 11}
+   pre-death tail widths: {6: 4, 7: 3, 8: 2, 9: 1, 10: 1, 11: 1}
+v=6: z_ok=125/125 proper3=125/125 a*=10 sat_persist=True
+   pre-death m(v)(a): {6: 4, 7: 6, 8: 8, 9: 9}
+   pre-death tail widths: {6: 3, 7: 2, 8: 1, 9: 1}
+v=7: z_ok=125/125 proper3=125/125 a*=10 sat_persist=True
+   pre-death m(v)(a): {6: 4, 7: 6, 8: 8, 9: 9}
+   pre-death tail widths: {6: 3, 7: 2, 8: 1, 9: 1}
+v=8: z_ok=125/125 proper3=125/125 a*=9 sat_persist=True
+   pre-death m(v)(a): {6: 4, 7: 6, 8: 8}
+   pre-death tail widths: {6: 3, 7: 2, 8: 1}
+
+time=39.8s
