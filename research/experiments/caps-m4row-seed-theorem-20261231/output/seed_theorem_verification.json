@@ -1,0 +1,51 @@
+{
+  "verifier": "verify_seed_theorem.py",
+  "theorem": "SEED (universal): forall v>=2, a>=6: NumL_a(4,v)=0 <=> a>=4v+5",
+  "grade": "theorem (universal, machine-corroborated proof)",
+  "generated_utc": "2026-12-31T17:51:02.798837+00:00",
+  "duration_seconds": 17.11,
+  "total_checks": 855860,
+  "gates": {
+    "G1_identity_constructor_vs_products": {
+      "checks": 2145,
+      "failures": 0
+    },
+    "G2_P4_zero_law": {
+      "checks": 9405,
+      "failures": 0
+    },
+    "G3_F_closed_form": {
+      "checks": 13685,
+      "failures": 0
+    },
+    "G4_F_positive_on_triangle": {
+      "checks": 77716,
+      "failures": 0
+    },
+    "G5_caseA_dominance": {
+      "checks": 449992,
+      "failures": 0
+    },
+    "G6_caseB_a67": {
+      "checks": 20001,
+      "failures": 0
+    },
+    "G7_caseB_age8_GB": {
+      "checks": 277392,
+      "failures": 0
+    },
+    "G8_theorem_statement_on_constructor": {
+      "checks": 2145,
+      "failures": 0
+    },
+    "G9_structural_zero_lemma_ZROW": {
+      "checks": 2929,
+      "failures": 0
+    },
+    "G10_collapse_identity": {
+      "checks": 450,
+      "failures": 0
+    }
+  },
+  "result": "ALL GATES PASS"
+}

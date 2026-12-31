@@ -1,0 +1,19 @@
+{
+  "script": "explore_front_law.py",
+  "claim": "FRONT law (conjecture): d_k(4,v)=0 <=> k <= (a-1)//(v+1)-4; boundary d_{M-3} = Num(M+1) > 0; Z-ROW lemma proved, collapse identity proved, boundary positivity open",
+  "grade": "conjecture (<= direction proved; k=0 is the SEED theorem)",
+  "grid": {
+    "a_max": 200,
+    "v_max": 50,
+    "k_max": 60
+  },
+  "checks": {
+    "front_zero_pattern": 499016,
+    "structural_zero_ZROW": 34118,
+    "collapse_identity": 4512,
+    "boundary_positivity": 4512
+  },
+  "failures": 0,
+  "duration_seconds": 23.8,
+  "result": "ALL CHECKS PASS (grid corroboration)"
+}
