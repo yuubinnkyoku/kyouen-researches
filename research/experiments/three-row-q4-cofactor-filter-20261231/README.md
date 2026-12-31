@@ -115,3 +115,20 @@ timestamps): re-runs are byte-identical.
 
 README.md / research/knowledge/generated/ not edited. check.py / build.py
 not run (PC unreachable, standard disclosure).
+
+
+## Promotion update (2026-12-31 1345z lane)
+
+The 1132z lane has been silent on main for over 2h10m since its declaration
+(9ae056cb, 11:27:45Z; re-confirmed at 13:38Z against latest main 21a35637),
+exceeding the 2-hour bar convention. Per the condition recorded in the
+1135z results log ("if 1132z stays silent, the next execution may promote
+using this kit's evidence after re-confirming claim status"), this lane's
+results are now promoted canonically as **K8304**
+(research/knowledge/items/K8304-mult105-mult140-first-occurrence-f2-frontier.md)
+and the ladder_table.txt rows 99/105/140/147/189 are updated in-place.
+If the 1132z lane (or a later run of it) publishes its independent whale2
+results, they should be merged into K8304 per the AGENTS.md same-proposition
+rule, not double-promoted. The 1132z scope B (scan_10@1e18 absence extension
+for mults 110/154/165/198) remains with the 1132z lane and is not covered
+by this promotion.
