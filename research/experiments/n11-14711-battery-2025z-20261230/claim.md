@@ -716,3 +716,40 @@ chain owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## supp60 concordance COMPLETE + runner r8 (1350z long-term lane, 2026-12-31 14:46Z)
+
+- 144692 supp60 ladder COMPLETE, FULL CONCORDANCE PATTERN IN HAND
+  (supp60 partial protection 2; the 0630z partial protection 1
+  e0ed0d50 published c1):
+  - Gate side c1-c4 @60M: result=1 node-exact 30,940,884 on ALL
+    FOUR passes (c1 0630z lane 08:07:59Z wall 638s; c2 this lane
+    14:17:54Z wall 494s; c3 14:24:54Z wall 419s; c4 14:31:54Z wall
+    418s - cross-wave determinism witness, the 0630z c1 row
+    reproduced node-exact by this lane's engine copies).
+  - Third side A60/B60 @60M pair-identical: result=1 nodes=
+    37,732,365 ttHits 18,652,102 ttOverwrites=33,538,061 clean
+    (A60 14:36:16Z wall 262.2s, B60 14:40:39Z wall 262.1s).
+  SUPP60_RESUME_END 14:40:39Z. The gate (4/4 node-exact result=1)
+  and third (pair-identical result=1) sides are concordant at the
+  60M supplementary cap. 144692 is a complete WIN(1) candidate:
+  15M/30M both INDET budget-exact, resolved result=1 at 60M by both
+  engines independently. Verdict NOT consumed; adoption-pending
+  scratch; the WIN/LOSS adjudication is the chain owner's
+  exclusive right. The audit's 0-WIN-rows tripwire still reports
+  the expected single FAIL on 144692; the disclosed supp60-WIN
+  acceptance rule for the checker is the chain owner's call with
+  the full pattern now published.
+- Runner r8 launched 14:42:00Z (pid 4510, budget 100000s, maxpar
+  2, STOP_AT_WIN, setsid detached; /proc verified a single runner
+  family: 488737 + 489430 cold first - the 0630z owner-death
+  in-flight keys - then the remaining 49 in published priority
+  order). Publish-as-you-go ck11+ on KEY_DONE. Host disclosure:
+  the co-hosted 15540 battery halted (STOP_AT_WIN, ck2 9b10ef1c),
+  so this container runs only the 14711 runner (2 node processes
+  on 2 cores, within the ~4-parallel lane guideline).
+- 14711 measurement ownership: 1350z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
