@@ -2,9 +2,9 @@
   "verifier": "verify_seed_theorem.py",
   "theorem": "SEED (universal): forall v>=2, a>=6: NumL_a(4,v)=0 <=> a>=4v+5",
   "grade": "theorem (universal, machine-corroborated proof)",
-  "generated_utc": "2026-12-31T17:51:02.798837+00:00",
-  "duration_seconds": 17.11,
-  "total_checks": 855860,
+  "generated_utc": "2026-12-31T18:00:32.805323+00:00",
+  "duration_seconds": 61.248,
+  "total_checks": 877221,
   "gates": {
     "G1_identity_constructor_vs_products": {
       "checks": 2145,
@@ -44,6 +44,14 @@
     },
     "G10_collapse_identity": {
       "checks": 450,
+      "failures": 0
+    },
+    "G11_front_boundary_positive_BFP": {
+      "checks": 16632,
+      "failures": 0
+    },
+    "G12_front_depth_theorem_end_to_end": {
+      "checks": 4729,
       "failures": 0
     }
   },

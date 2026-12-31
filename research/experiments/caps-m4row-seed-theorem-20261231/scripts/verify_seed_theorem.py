@@ -69,10 +69,40 @@ BONUS (proved structurally, corroborated here):
 (COLLAPSE) d_{M-3}(4,v) = NumL_a(M+1, v) exactly: the binomial sum
         Delta^{M-3} Num(4) = sum_j (-1)^(M-3-j) C(M-3,j) Num(4+j)
         collapses because Num(4..M) = 0 by Z-ROW.  [G10]
-The SEED theorem is the k=0 / M=3 boundary case of the FRONT law
-(d_k(4,v) = 0 <=> k <= M-4), whose converse at the boundary reduces to
-NumL_a(M+1, v) > 0 — see explore_front_law.py for the conjecture-grade
-grid (508,040 checks, a <= 200, v <= 50).
+
+THEOREM BFP (boundary positivity, universal): for all v >= 2, a >= 6
+with M := (a-1)//(v+1) >= 4, NumL_a(M+1, v) > 0.  [G11]
+(B1) Parametrize a-1 = M(v+1)+r, r in [0,v], tau := M+1.  Then
+     tau - a = -(Mv+r); P := prod_{j=4}^{a-1}(tau(v+1)-j) > 0
+     (smallest factor v+1-r >= 1); Q3' = prod_{i=0}^{3}(tau v - i) > 0,
+     Q2' = prod_{i=0}^{2}(tau v - i) > 0, R3' = prod_{j=1}^{3}(tau(v+1)-j) > 0.
+(B2) Vanishing classification: t5 = 0 iff v <= M+r; t6 = 0 iff
+     v <= M+r-1.  Sub-cases A (v <= M+r-1), B (v = M+r), C (v > M+r).
+(B3) Five-term identity:
+     Num(tau) = P*[4Q3' + 2(tau-1)tau Q2' + tau R3'((M-2)v+r)] - 2 t5 - t6.
+(B4) Sub-case A: t5 = t6 = 0, all bracket factors positive
+     ((M-2)v+r >= 2v > 0), so Num(tau) > 0.
+(B5) Offset domination (sub-cases B, C): the offset multisets
+     D_P3 = {tau-j : j in [4,a-1]} u {0,-1,-2,-3} and
+     D_P2 = {tau-j : j in [4,a-1]} u {0,-1,-2} dominate
+     D_U5 = {0,-1,...,-(a-1)} resp. D_U6 = {0,-1,...,-(a-2)}
+     position-wise after sorting (counting argument at every threshold,
+     strict at x=0), hence P*Q3' > U5 and P*Q2' > U6 whenever the
+     U-products are nonzero.  Sub-case B: 2(tau-1)tau P Q2' > 2 t6 > t6.
+     Sub-case C: 4 P Q3' > 4 U5 = 2*(2 t5) and 2(tau-1)tau P Q2' > 2 t6
+     > t6.  In both sub-cases Num(tau) > 0.
+
+THEOREM FRONT-DEPTH (universal, = Z-ROW + COLLAPSE + BFP): for all
+v >= 2, a >= 6 with M := (a-1)//(v+1):
+    d_k(4,v) = 0 for all k <= M-4,   d_{M-3}(4,v) > 0,
+so the zero front of v at year a is exactly {0,...,M-4} (empty for
+M <= 3, where d_0(4,v) > 0 by SEED for a <= 4v+4).  [G12]
+This promotes the K8325 L1 (seed) and L2 (lifetime) laws to universal
+theorems: the front seeds at a = 4v+5 (M hits 4), has depth M-3, and
+advances one level every v+1 years.  The remaining conjecture-grade
+part of the FRONT law (d_k != 0 for ALL k >= M-3, not just the boundary)
+stays open; see explore_front_law.py for the grid (508,040 checks,
+a <= 200, v <= 50).
 
 All arithmetic is exact integer arithmetic (standard library only).
 Fail-closed: any gate failure => exit code 1, no report written.
@@ -187,6 +217,24 @@ def GB_grouped(a):
     return (48*(a-3)**2*(a*a - 6*a + 3)
             + 16*(a-3)*(a**3 - 12*a*a + 50*a - 72)
             - 2*(a**4 - 16*a**3 + 89*a*a - 218*a + 216))
+
+def terms6(a, t, v):
+    """Direct product evaluation of the six constructor terms at (t, v)."""
+    N = t * (v + 1); tv = t * v
+    t1 = prodr(N - j for j in range(4, a)) * prodr(tv - i for i in range(0, 4))
+    t2 = ((t - 1) * t * prodr(N - j for j in range(4, a))
+          * prodr(tv - i for i in range(0, 3)))
+    t3 = tv * prodr(N - j for j in range(1, a))
+    t4 = (t - a) * t * prodr(N - j for j in range(1, a))
+    t5 = prodr(tv - i for i in range(0, a))
+    t6 = (t - 1) * t * prodr(tv - i for i in range(0, a - 1))
+    return t1, t2, t3, t4, t5, t6
+
+def prodr(xs):
+    r = 1
+    for x in xs:
+        r *= x
+    return r
 
 def gate(name):
     def deco(fn):
@@ -491,12 +539,147 @@ def g10():
             n += 1
     return n, fails
 
+@gate("G11_front_boundary_positive_BFP")
+def g11():
+    """THEOREM BFP (boundary positivity, universal): for all v >= 2, a >= 6
+    with M := (a-1)//(v+1) >= 4, NumL_a(M+1, v) > 0.
+
+    Proof skeleton (all components checked here on the constructor):
+    Parametrize a - 1 = M(v+1) + r, r in [0, v], tau := M+1.
+    (B1) tau - a = -(Mv + r);  P := prod_{j=4}^{a-1}(tau(v+1)-j) > 0
+         (smallest factor v+1-r >= 1);
+         Q3' = prod_{i=0}^{3}(tau*v-i) > 0, Q2' = prod_{i=0}^{2}(tau*v-i) > 0,
+         R3' = prod_{j=1}^{3}(tau(v+1)-j) > 0.
+    (B2) Vanishing classification: t5 = prod_{i=0}^{a-1}(tau*v-i) = 0
+         iff v <= M+r;  t6 = (tau-1)tau prod_{i=0}^{a-2}(tau*v-i) = 0
+         iff v <= M+r-1.  Three sub-cases: A (v <= M+r-1), B (v = M+r),
+         C (v > M+r).
+    (B3) Five-term identity:
+         Num(tau) = P*[4Q3' + 2(tau-1)tau*Q2' + tau*R3'((M-2)v+r)]
+                    - 2*t5 - t6.
+    (B4) Sub-case A: t5 = t6 = 0 and every bracket factor positive
+         ((M-2)v+r >= 2v > 0 for M >= 4), so Num(tau) > 0.
+    (B5) Offset domination (sub-cases B, C): with
+         U5 = prod_{i=0}^{a-1}(tau*v-i), U6 = prod_{i=0}^{a-2}(tau*v-i),
+         the offset multisets D_P3 = {tau-j : j in [4,a-1]} u {0,-1,-2,-3}
+         and D_P2 = {tau-j : j in [4,a-1]} u {0,-1,-2} dominate
+         D_U5 = {0,-1,...,-(a-1)} resp. D_U6 = {0,-1,...,-(a-2)}
+         position-wise after sorting (counting argument: for threshold x,
+         #>=x of D_P3 >= #>=x of D_U5, strictly at x=0), hence
+         P*Q3' > U5 and P*Q2' > U6 whenever the U-products are nonzero.
+         Sub-case B: 2(tau-1)tau*P*Q2' > 2*t6 > t6, so Num(tau) > 0.
+         Sub-case C: 4*P*Q3' > 4*U5 = 2*(2*t5) and
+         2(tau-1)tau*P*Q2' > 2*t6 > t6, so Num(tau) > 0.
+    Grid corroboration of every component on the constructor."""
+    n = 0; fails = 0
+    for a in range(6, 121):
+        num = build_NumL_a(a)
+        for v in range(2, 31):
+            M = (a - 1) // (v + 1)
+            if M < 4:
+                continue
+            r = (a - 1) % (v + 1)
+            tau = M + 1
+            t1, t2, t3, t4, t5, t6 = terms6(a, tau, v)
+            # (B2) vanishing classification
+            if (t5 == 0) != (v <= M + r):
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 B2 t5 FAIL a={a} v={v}")
+            if (t6 == 0) != (v <= M + r - 1):
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 B2 t6 FAIL a={a} v={v}")
+            n += 2
+            # (B1) component positivity
+            P = prodr(tau * (v + 1) - j for j in range(4, a))
+            Q3p = prodr(tau * v - i for i in range(0, 4))
+            Q2p = prodr(tau * v - i for i in range(0, 3))
+            R3p = prodr(tau * (v + 1) - j for j in range(1, 4))
+            if P <= 0 or Q3p <= 0 or Q2p <= 0 or R3p <= 0 or (M - 2) * v + r <= 0:
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 B1 sign FAIL a={a} v={v}")
+            n += 5
+            # (B3) five-term identity
+            rhs = P * (4 * Q3p + 2 * (tau - 1) * tau * Q2p
+                       + tau * R3p * ((M - 2) * v + r)) - 2 * t5 - t6
+            if Num_at(num, tau, v) != rhs:
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 B3 identity FAIL a={a} v={v}")
+            n += 1
+            # (B5) offset domination
+            U5 = prodr(tau * v - i for i in range(0, a))
+            U6 = prodr(tau * v - i for i in range(0, a - 1))
+            if U5 != 0 and not (P * Q3p > U5):
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 B5 P*Q3'>U5 FAIL a={a} v={v}")
+            if U6 != 0 and not (P * Q2p > U6):
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 B5 P*Q2'>U6 FAIL a={a} v={v}")
+            n += 2
+            # theorem statement: boundary positive
+            if Num_at(num, tau, v) <= 0:
+                fails += 1
+                if fails <= 5:
+                    print(f"  G11 BFP FAIL a={a} v={v}")
+            n += 1
+    return n, fails
+
+@gate("G12_front_depth_theorem_end_to_end")
+def g12():
+    """THEOREM FRONT-DEPTH (universal, = Z-ROW + COLLAPSE + BFP):
+    for all v >= 2, a >= 6 with M := (a-1)//(v+1):
+        d_k(4,v) = 0 for all k <= M-4   [Z-ROW corollary]
+        d_{M-3}(4,v) = NumL_a(M+1,v) > 0  [COLLAPSE + BFP]
+    so the zero front of v at year a is exactly {0,...,M-4}
+    (empty for M <= 3, where d_0(4,v) > 0 by SEED for a <= 4v+4).
+    End-to-end check on the constructor via finite differences."""
+    from math import comb
+    n = 0; fails = 0
+    for a in range(6, 81):
+        num = build_NumL_a(a)
+        for v in range(2, 26):
+            M = (a - 1) // (v + 1)
+            # zero window: d_k = 0 for k <= M-4 (empty when M <= 3)
+            for k in range(0, max(M - 3, 0)):
+                dk = sum((-1) ** (k - j) * comb(k, j) * Num_at(num, 4 + j, v)
+                         for j in range(k + 1))
+                if dk != 0:
+                    fails += 1
+                    if fails <= 5:
+                        print(f"  G12 zero FAIL a={a} v={v} k={k}")
+                n += 1
+            # boundary nonzero (and equals Num(M+1) > 0)
+            if M >= 4:
+                k = M - 3
+                dk = sum((-1) ** (k - j) * comb(k, j) * Num_at(num, 4 + j, v)
+                         for j in range(k + 1))
+                if dk != Num_at(num, M + 1, v) or dk <= 0:
+                    fails += 1
+                    if fails <= 5:
+                        print(f"  G12 boundary FAIL a={a} v={v}")
+                n += 1
+            else:
+                # M <= 3: front empty; d_0(4,v) = Num(4,v) > 0 by SEED
+                if Num_at(num, 4, v) <= 0:
+                    fails += 1
+                    if fails <= 5:
+                        print(f"  G12 M<=3 seed FAIL a={a} v={v}")
+                n += 1
+    return n, fails
+
 def main():
     t0 = datetime.now(timezone.utc)
     print("verify_seed_theorem.py — SEED theorem (universal) fail-closed verifier")
     print("claim: forall v>=2, a>=6:  NumL_a(4,v) = 0  <=>  a >= 4v+5")
+    print("claim: forall v>=2, a>=6, M=(a-1)//(v+1)>=4:  NumL_a(M+1,v) > 0 (BFP)")
+    print("claim: front of v at year a = {0..M-4} exactly (FRONT-DEPTH)")
     print()
-    for fn in [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10]:
+    for fn in [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12]:
         n, fails = fn()
         status = "PASS" if fails == 0 else f"FAIL ({fails})"
         print(f"[{fn.__name__}] {n} checks -> {status}")
@@ -517,7 +700,7 @@ def main():
         "gates": CHECKS,
         "result": "ALL GATES PASS",
     }
-    outdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output")
+    outdir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "output")
     os.makedirs(outdir, exist_ok=True)
     outpath = os.path.join(outdir, "seed_theorem_verification.json")
     with open(outpath, "w") as f:
