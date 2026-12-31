@@ -1,0 +1,11 @@
+repro_check.txt — scan_4@1e11 reproducibility rerun (fast lane 0950z, follow-up)
+
+Fresh directory (repro11/), same engine ladder_scan_1e11.js (sha256
+355a48d3bb556b1c31a82af4dadc564c8d22120cf013777e6f98683824add496):
+- cands 4 100000000000: pbound=316227, primes=6781, raw=2480110, dedup=2480107 (2.1s)
+  cand_4_100000000000.txt byte-identical to the published run (29,485,715 bytes).
+- run 4 100000000000: DONE in one chunk (274.4s), 0 unresolved,
+  counts {span:267719, rejV2:620025, rejInert:1592363, rejD:0}.
+  hits_4_100000000000.txt byte-identical to the published run:
+  13,280,969 bytes, sha256 24adf2424acf766cf3b66c79c21c0284ed2df4954129fcaef6b0ec213c77929b.
+Deterministic reproduction confirmed (cands + hits).

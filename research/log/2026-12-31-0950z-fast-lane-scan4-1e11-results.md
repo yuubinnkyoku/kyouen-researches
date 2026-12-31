@@ -27,6 +27,8 @@ TRIAL_BOUND 1 行改変版 (ladder_scan_1e11.js、kit として出版)。
 - 新 3 class 初出の combo_verify PASS ×3 (120/60/0, 240/120/0, 320/160/0)。
 - full hits は 13,280,969 bytes (267,719 行) のため未 push。
   sha256 24adf242... と再生成レシピを MANIFEST に記載。
+- 再現性 (follow-up): 新規ディレクトリ再実行で cands/hits とも
+  byte-identical (単一チャンク 274.4s、`output/repro_check.txt`)。
 - 備考: 最初の analysis/targets 生成コマンドは tool summary 外に
   結果が保持されず成否未確認だったため、本セッションで再生成・確認した
   (内容は同一ロジック)。gates 出力も再実行で再生成した。
@@ -58,7 +60,6 @@ TRIAL_BOUND 1 行改変版 (ladder_scan_1e11.js、kit として出版)。
   (search6 の 112 特化、K8283 の F=6 手法の再利用)。
 - mult=60/120/160 の密度・パターン解析 (70/5/15 span の構造)。
 - scan_4@1e12 (TRIAL_BOUND ~1e6、候補 ~2.5e7、概算 ~50 分)。
-- 1e11 再現性 rerun (別ディレクトリ、~285s) の follow-up 出版。
 
 ## 他レーンとの排他性
 

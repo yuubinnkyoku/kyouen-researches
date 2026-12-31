@@ -37,6 +37,8 @@ equivalence evidence (selftest, pell60 MATCH-60/60, byte-identical 1e10 rerun).
   (blob c0155a1d...) for s <= 1e11: 0 rows, min row 2176072747695.
 - cand_4_100000000000.meta.json — candidate generation metadata
   (pbound=316227, 6781 split primes, 2480107 candidates).
+- repro_check.txt — fresh-directory rerun byte-identical (cands + hits),
+  single 274.4s chunk, follow-up to the initial publication.
 
 ## full hits (NOT pushed; digest + recipe)
 hits_4_100000000000.txt — 13,280,969 bytes, 267,719 data rows + 1 header,
@@ -64,6 +66,7 @@ sha256 60ec3970fbc81b525dbc5e361b3cad16e2e1728139e0063780ae32b4742423f9 output/g
 sha256 89b6cc79b8177e868c532200bbe67c74f0ab502faa07aa4c8be7f3a7981bf1a5 output/hits10_filter_1e11.txt
 sha256 fbf805ac69d65f73386516a7b2b2560760095ad091443e01e5656327ce0ae398 output/report_4_100000000000.txt
 sha256 acfea47fdadf60f6b879e04cca5934724a9f39a159c8ac6f363e93e5ca4463ab output/targets_4_1e11.txt
+sha256 127d24c85fe8d57614e126213cdce211db608f61a0ed2ebf2388eb65f9ae3cb7 output/repro_check.txt
 
 ## provenance
 - Declared in research/log/2026-12-31-0950z-fast-lane-scan4-1e11-declaration.md
