@@ -1038,3 +1038,25 @@ is the chain owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck27 (1555z lane, r15) - 36/63 (16:32Z)
+
+- +413814 LOSS(2) @15M standard clean (fresh-cold re-measure of the
+  r14 wave-lost in-flight key): gate pp1-pp4 node-exact 11,718,741
+  result=2 legal=107, third A/B pair-identical result=2 nodes
+  12,880,809 clean, KEY_DONE 16:23:26Z (r15).
+- +413849 LOSS(2) @15M standard clean (fresh-cold): gate pp1-pp4
+  node-exact 10,159,564 result=2 legal=114, third A/B pair-identical
+  result=2 nodes 12,110,644 clean, KEY_DONE 16:21:15Z (r15).
+- Fixed audit 36/36 PASS 0 FAIL (audit-ck27-1555z.log); REMAINING 27,
+  r15 in flight (413879 + 413902 launched 16:21:15Z/16:23:26Z, maxpar
+  2, budget 100000s).
+- Battery cumulative: 36/63 = 36 LOSS(2), WIN 0, INDET-final 0; 30M
+  battery keys 1 (337910); third-escalation keys 0.
+- Host disclosure: this container also runs the 12243 battery runner
+  r15 (1555z lane, TAKEOVER7 stake 49107ab9, maxpar 2) - 4 node
+  processes on 2 cores, within the ~4-parallel lane guideline.
+- 12166 measurement ownership: 1555z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
