@@ -85,9 +85,11 @@ def main():
             print(f"row {t0}: k*({t0}) first20: {[k0[a] for a in ks_sorted[:20]]}")
             print(f"row {t0}: stalls: {stalls}")
             print(f"row {t0}: gaps: {gaps}")
-    with open("row_census.json", "w") as f:
-        json.dump({"amax": AMAX, "rowmax": ROWMAX, "census": census}, f)
-    print("saved row_census.json")
+    for v in (2, 3):
+        with open("row_census_v%d.json" % v, "w") as f:
+            json.dump({"amax": AMAX_V[v], "rowmax": ROWMAX, "v": v,
+                       "census": census[str(v)]}, f, separators=(",", ":"))
+    print("saved row_census_v2.json, row_census_v3.json")
 
 if __name__ == "__main__":
     main()

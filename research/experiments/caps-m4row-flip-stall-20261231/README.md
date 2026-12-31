@@ -62,9 +62,10 @@ fail-closed・@gate 構成・決定論的・外部ファイル非依存):
 
 ## ファイル
 
-- `scripts/row_census.py` — census 生成スクリプト (row_census.json 出力)
+- `scripts/row_census.py` — census 生成スクリプト (row_census_v2.json / row_census_v3.json 出力)
 - `scripts/verify_row_flip.py` — 検証器 (全範囲をゼロから再計算)
-- `output/row_census.json` — census 生データ (k\* 表 v=2 a≤400, v=3 a≤430)
+- `output/row_census_v2.json` — census 生データ v=2 (k\* 表 a≤400)
+- `output/row_census_v3.json` — census 生データ v=3 (k\* 表 a≤430)
 - `output/row_flip_verification.json` — 検証器出力 (ゲート毎の結果)
 - `MANIFEST.sha256` — SHA-256
 
