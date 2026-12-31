@@ -1,0 +1,65 @@
+{
+ "kit": "caps-m4row-tail-binomial-20261231",
+ "generated": "2026-12-31T23:48:00.641414+00:00",
+ "status": "ALL GATES PASS",
+ "total_checks": 166179,
+ "gates": {
+  "G1_tail_binomial_formula": {
+   "checks": 16643,
+   "failures": 0,
+   "seconds": 2.1
+  },
+  "G2_pascal_and_boundaries": {
+   "checks": 18043,
+   "failures": 0,
+   "seconds": 2.1
+  },
+  "G3_generating_function": {
+   "checks": 5089,
+   "failures": 0,
+   "seconds": 0.4
+  },
+  "G4_row_leibniz": {
+   "checks": 10324,
+   "failures": 0,
+   "seconds": 3.3
+  },
+  "G5_row0_dominance": {
+   "checks": 87281,
+   "failures": 0,
+   "seconds": 2.3
+  },
+  "G6_col1_affine_collapse": {
+   "checks": 2282,
+   "failures": 0,
+   "seconds": 0.1
+  },
+  "G7_tail5term_fronts": {
+   "checks": 22572,
+   "failures": 0,
+   "seconds": 0.1
+  },
+  "G8_gstep_census": {
+   "checks": 1425,
+   "failures": 0,
+   "seconds": 0.0,
+   "worst_margin": [
+    "3056/195",
+    7,
+    2,
+    2
+   ]
+  },
+  "G9_conditional_positivity": {
+   "checks": 663,
+   "failures": 0,
+   "seconds": 3.2
+  },
+  "G10_regressions": {
+   "checks": 1857,
+   "failures": 0,
+   "seconds": 0.2
+  }
+ },
+ "seconds_total": 13.9
+}
