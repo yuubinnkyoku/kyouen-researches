@@ -660,3 +660,15 @@ flight: 389668 (gate 4/4 node-exact 10,387,490, third
 phase) + 376975 (r8 maxpar 2). 11x11 UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS
 adjudication is the chain owner's exclusive right.
+
+ck32 (0105z long-term lane, r8, 2026-12-31, 02:51Z): +389668
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 10,387,490 result=2; third A/B pair-identical
+result=2 nodes 12,306,168 ttHits 6,040,854 ttOverwrites
+8,111,864 clean; legal 109=109 PASS) -> 36/63 raw-published,
+36 LOSS(2), WIN 0. Fixed audit 36/36 PASS 0 FAIL
+(audit-ck32-0105z.log). In flight: 376975 (gate pp1-pp2
+node-exact 5,565,213, fast key) + 361029 (r8 maxpar 2).
+11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
