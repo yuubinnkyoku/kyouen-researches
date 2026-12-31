@@ -1029,3 +1029,39 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER6 evidence (1258z long-term lane, 2026-12-31 13:18Z)
+
+- Deferred-compute instance of the 1110z-lane TAKEOVER stake (918dcfd6,
+  12:53:59Z). Bridge complete from main alone: 204/204 functional files
+  git-blob-SHA-1-exact (scripts 8 + input 16 + per-key raws 45x4 + the
+  raw-k18cal pair fetched as pre-TAKEOVER6 prefixes; history/audit/runner/
+  slice logs and README/MANIFEST not re-fetched, takeover4/5 precedent).
+  The raw-k18cal pair prefixes (7920/1617 bytes) hash to the main blobs
+  before the TAKEOVER6 append - merge-append with zero history loss.
+  Engine/input pins sha256-verified on the bridged files: jsreplay
+  845856175d, third_impl 08ea958ff59c, keys-12243 3b76cba1, k18.csv
+  ece228430f (MANIFEST pin match).
+- k18cal TAKEOVER6 bracket PASS 13:10:35Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (walls 16s/15s); third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean - identical to START and
+  every prior bracket (12th reproduction; rows appended to the
+  raw-k18cal pair, both republished with this commit; capture in
+  k18cal-takeover6-1258z.log).
+- Fixed audit 45/45 PASS 0 FAIL (audit-takeover6-1258z.log); REMAINING
+  18 keys, head 400585 + 391755.
+- Runner r13 launched 13:12:46Z (pid 1241, budget 100000s, maxpar 2,
+  STOP_AT_WIN, setsid detached; /proc scan verified a single runner
+  family: 400585 + 391755 cold first, then the remaining 16 in
+  published priority order). 400585 carries the ck39 cross-wave
+  determinism witness obligation: the cold re-measure must reproduce
+  the ck39 disclosure gate node-exact 14,405,726 result=2 legal=111.
+  Publish-as-you-go ck40+ on KEY_DONE; runner-log snapshot republished
+  with every ck (runner-r13-1258z.log).
+- Host disclosure: no other battery runner hosted by this container;
+  2 node processes on 2 cores, within the ~4-parallel lane guideline.
+- 12243 measurement ownership: 1258z lane (1110z stake successor); a
+  foreign publish on this battery triggers yield; RELEASED-on-death if
+  no next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+  all rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
