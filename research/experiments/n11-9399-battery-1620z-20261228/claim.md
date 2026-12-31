@@ -1925,3 +1925,27 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck46 (0339z lane, 05:22Z) - RESULTS
+
+- +313561 LOSS(2) @15M standard clean (r28 cold):
+  gate pp1-pp4 node-exact 11,319,241 4/4 result=2,
+  third A/B @15M pair-identical result=2 nodes 13,682,244
+  ttHits 6,711,728 clean, legal 113==113. KEY_DONE
+  05:19:48Z capres=15000000 res15=2.
+- Fixed audit 53/53 PASS 0 FAIL (audit-ck46-0339z.log).
+  -> 53/63 = 43 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 1 LOSS(2) @30M cap-escalation (320623)
+  + 8 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771/321644/233597/
+  238725), WIN 0.
+- Runner r28 continues: 243809 (cap-escalation: 15M
+  pp1-pp4 all result=0 undecided, 30M battery b1-b4 in
+  progress) + 314794 in flight. 10 keys remain.
+  Publish-as-you-go.
+- 9399 measurement ownership stays 0339z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
