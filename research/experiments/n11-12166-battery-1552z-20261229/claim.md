@@ -932,3 +932,39 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER evidence (1258z long-term lane, 2026-12-31 13:29Z)
+
+- Deferred-compute instance of the 1110z-lane TAKEOVER stake
+  (727a15bb, 12:54:05Z). Bridge complete from main alone: 146/146
+  functional files fetched; 144/146 git-blob-SHA-1-exact on arrival.
+  The 2 engine files (jsreplay.js / third_impl.js) arrived
+  line-wrapped by the fetch tooling and were restored byte-exact
+  from the 12243 kit's pin-verified copies (sha256 845856175d /
+  08ea958ff59c); the restored files hash to this repo's own blob
+  SHAs 12eac69518c9 / 75fe206adf8f (the ce123823 tooling-strip
+  precedent, disclosed). Input pins: keys-12166 b10d177c, k18.csv
+  ece228430f (MANIFEST match). History/audit/runner/slice logs not
+  re-fetched (takeover4/5 precedent).
+- k18cal TAKEOVER bracket PASS 13:26:40Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes (walls 70s/70s co-hosted with the
+  12243 runner; node counts unchanged); third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean - 11th reproduction (rows
+  appended to the raw-k18cal pair, both republished with this
+  commit; capture in k18cal-takeover-1258z.log).
+- Fixed audit 33/33 PASS 0 FAIL (audit-takeover-1258z.log);
+  REMAINING 30 keys, head 413783 + 413814.
+- Runner r14 launched 13:27:02Z (pid 2623, budget 100000s, maxpar
+  2, STOP_AT_WIN, setsid detached; /proc scan verified a single
+  runner family: 413783 + 413814 cold first, then the remaining 28
+  in published priority order). Publish-as-you-go ck26+ on
+  KEY_DONE; runner-log snapshot republished with every ck
+  (runner-r14-1258z.log).
+- Host disclosure: this container also runs the 12243 battery
+  runner r13 (maxpar 2) - 4 node processes on 2 cores, within the
+  ~4-parallel lane guideline.
+- 12166 measurement ownership: 1258z lane (1110z stake successor);
+  a foreign publish on this battery triggers yield;
+  RELEASED-on-death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
