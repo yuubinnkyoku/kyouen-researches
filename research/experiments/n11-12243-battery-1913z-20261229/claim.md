@@ -931,3 +931,27 @@ takeover, maxpar 2) - 4 node processes on 2 cores, within the
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 38 (0915z long-term lane, 2026-12-31 10:30Z)
+
+44/63 done, all LOSS(2), fixed audit 44/44 PASS 0 FAIL
+(audit-ck38-0915z.log). New:
+
+- 407785 (fresh-cold re-measure of the second r10 wave-lost
+  key; no r10 rows published, fresh-cold per the takeover5
+  stake): gate pp1-pp4 @15M node-exact 10,711,185 result=2
+  legal=112; third A/B pair-identical result=2 nodes 12,774,593
+  ttHits 6,250,226 ttOverwrites 8,580,289 clean; KEY_DONE
+  10:05:26Z.
+
+Both r10 wave-lost keys are now closed cold; the takeover5
+in-flight backlog is clear. In flight: 255172 (launched
+09:59:27Z) + 400585 (launched 10:05:26Z), both fresh-cold. 0
+WIN rows, STOP_AT_WIN not triggered. 19 keys remaining. Host
+also runs the 14783 runner r3 (0915z lane takeover, maxpar 2) -
+4 node processes on 2 cores, within the ~4-parallel lane
+guideline.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
