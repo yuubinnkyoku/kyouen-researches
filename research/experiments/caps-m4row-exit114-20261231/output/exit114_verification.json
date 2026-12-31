@@ -1,0 +1,101 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 1145,
+   "seconds": 0.0,
+   "info": {
+    "note": "S_cf==raw_S for (1,1,4); B=S//3; below<=>V>=1; V normalized form"
+   }
+  },
+  "G2_lemma_P": {
+   "pass": true,
+   "checks": 3016,
+   "seconds": 0.08,
+   "info": {
+    "identity": "V(1,1,4)*D = C(N-5,t-1)*Num + 15*D, D=(u-3)(u-2)(u-1), u=t(w-2)",
+    "grid": "t=4..119 x w=4..29"
+   }
+  },
+  "G3_lemma_R": {
+   "pass": true,
+   "checks": 4476,
+   "seconds": 0.01,
+   "info": {
+    "chain": "C >= (u-3)^(t-1)/(t-1)!; (17/19)^3*20 > 14; u >= 2t;(2t-3)^(t-4) > 20(t-1)! (t>=10)",
+    "num_negative_grid_points": 365
+   }
+  },
+  "G4_lemma_U": {
+   "pass": true,
+   "checks": 404,
+   "seconds": 0.11,
+   "info": {
+    "facts": [
+     "dNum(4,v)=3(61v^3-2v^2-97v+10)>0 (v>=2)",
+     "d2Num(4,v)=2(45v^3+24v^2-213v-10)>0 (v>=2)",
+     "vertex(3v^3+3v^2+7v+9)/(4(3v+1)) <= v^2",
+     "d2Num(v^2,v)<0 (v>=3) => r2(v) <= v^2",
+     "v=2: r2 <= 5 by vertex 59/28 < 5"
+    ],
+    "note": "dNum: + on [4,r2], strictly decreasing after => Num unimodal"
+   }
+  },
+  "G5_endpoint_signs": {
+   "pass": true,
+   "checks": 543,
+   "seconds": 0.0,
+   "info": {
+    "F1_deg": 7,
+    "F1_neg_bound": 21,
+    "F2_deg": 7,
+    "F3_deg": 7,
+    "F3_neg_bound": 92
+   }
+  },
+  "G6_assembly": {
+   "pass": true,
+   "checks": 4069,
+   "seconds": 0.96,
+   "info": {
+    "exit_grid": "v=2..400",
+    "engine_grid": "v=2..60 boundary+dense left",
+    "note": "below(1,1,4)(t,w) <=> 4 <= t <= e(w-2)"
+   }
+  },
+  "G7_forms_and_observations": {
+   "pass": true,
+   "checks": 637,
+   "seconds": 0.0,
+   "info": {
+    "delta_1": [
+     4,
+     5,
+     6,
+     8,
+     9,
+     11,
+     12,
+     15,
+     18,
+     21,
+     24,
+     27,
+     30,
+     33,
+     36,
+     39,
+     42
+    ],
+    "delta_2": [
+     2,
+     3
+    ],
+    "note": "residue-class quadratic forms + K8287 observation regions"
+   }
+  }
+ },
+ "status": "ALL GATES PASS",
+ "total_checks": 14290,
+ "seconds": 1.2
+}
