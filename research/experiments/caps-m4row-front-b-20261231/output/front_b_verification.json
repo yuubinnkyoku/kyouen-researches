@@ -1,0 +1,56 @@
+{
+  "verifier": "verify_front_b.py",
+  "theorem": "FRONT-B (universal): forall v>=2, a>=6 with M=(a-1)//(v+1) (no restriction on M): NumL_a(M+1,v) > 0",
+  "grade": "theorem (universal, machine-corroborated proof)",
+  "relation_to_k8331_bfp": "M>=4 slice independently re-proved (cross-check of K8331 THEOREM BFP, different route); M in {0,1,2} pre-seed slice new beyond K8331",
+  "generated_utc": "2026-12-31T18:13:16.446032+00:00",
+  "duration_seconds": 53.657,
+  "total_checks": 551886,
+  "gates": {
+    "G1_master_identity_and_constructor": {
+      "checks": 18757,
+      "failures": 0
+    },
+    "G2_PN_positive_at_boundary": {
+      "checks": 19305,
+      "failures": 0
+    },
+    "G3_lemma_G_POS": {
+      "checks": 11455,
+      "failures": 0
+    },
+    "G4_case_IIa": {
+      "checks": 2715,
+      "failures": 0
+    },
+    "G5_case_IIb": {
+      "checks": 955,
+      "failures": 0
+    },
+    "G6_caseI_M0_exact_form": {
+      "checks": 43660,
+      "failures": 0
+    },
+    "G7_caseI_M1_exact_form": {
+      "checks": 222197,
+      "failures": 0
+    },
+    "G8_caseI_M2_domination": {
+      "checks": 207203,
+      "failures": 0
+    },
+    "G9_caseI_Mge3_domination": {
+      "checks": 3488,
+      "failures": 0
+    },
+    "G10_end_to_end_boundary_positivity": {
+      "checks": 19335,
+      "failures": 0
+    },
+    "G11_front_connection_ZROW_collapse": {
+      "checks": 2816,
+      "failures": 0
+    }
+  },
+  "result": "ALL GATES PASS"
+}
