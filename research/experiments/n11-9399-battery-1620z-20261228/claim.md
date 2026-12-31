@@ -2108,3 +2108,33 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck50 (0739z lane, 2026-12-31 08:34Z) - RESULTS
+
+- +312231 LOSS(2) @15M standard clean (r29 cold): gate
+  pp1-pp4 node-exact 9,005,363 4/4 result=2, third A/B
+  @15M pair-identical result=2 nodes 10,860,567 ttHits
+  5,326,531 clean, legal 109==109. KEY_DONE 08:31:32Z
+  capres=15000000 res15=2.
+- +10809 LOSS(2) @15M standard clean (r29 cold): gate
+  pp1-pp4 node-exact 9,349,480 4/4 result=2, third A/B
+  @15M pair-identical result=2 nodes 11,119,310 ttHits
+  5,551,249 clean, legal 110==110. KEY_DONE 08:32:08Z
+  capres=15000000 res15=2.
+- Fixed audit 61/61 PASS 0 FAIL (audit-ck50-0739z.log).
+  -> 61/63 = 50 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 2 LOSS(2) @30M cap-escalation
+  (320623/243809) + 8 LOSS(2) @15M third-escalation
+  records (280001/282898/259487/323308/322771/321644/
+  233597/238725), WIN 0.
+- Runner r29 continues: 233819 + 125224 in flight
+  (launched 08:31:32Z / 08:32:09Z) - the final 2 keys.
+  Publish-as-you-go; on 63/63 the closure pipeline
+  (merge_raw -> build_verdict -> fixed audit -> closure
+  publish, 14672/34848/6526/12124 precedent) follows.
+- 9399 measurement ownership stays 0739z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
