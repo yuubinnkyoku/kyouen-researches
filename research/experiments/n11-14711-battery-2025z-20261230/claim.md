@@ -200,3 +200,45 @@ chain owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## TAKEOVER3 stake (0226z long-term lane, 2026-12-31 03:0xZ)
+
+- Bar-expired orphan takeover. Owner silence: last touch on
+  this battery directory was the 1st-wave recovery evidence
+  d0cc97b2 01:08:14Z by the 2351z lane (runner r3 launched on
+  144692 + 436472 cold; the 2351z container died ~01:10Z
+  mid-knowledge-write, runner r3 died with it). ~2h silent at
+  stake time; the 120-min orphan bar expired 03:08:14Z. No r3
+  result published for >2h.
+- Pre-push re-check at main 94c5f6c1 (03:10Z): 0 commits
+  touching this battery directory since d0cc97b2; no competing
+  14711 claim on main.
+- State: 5/63 = 5 LOSS(2) (all rows adoption-pending scratch),
+  WIN 0. REMAINING 58 keys in published priority order:
+  144692 436472 first (re-measured cold), then the remaining
+  56 per the keys file.
+- Cross-kit determinism witness (this lane, 02:50Z): key
+  251624 is the in-band dual {9399, 14711} disclosed at the
+  2127z stake. The published 14711 rows (2351z lane, ck2)
+  and the published 9399-kit rows (2219z lane) agree in both
+  directions: gate pp1-pp4 @15M node-exact 8,097,663 result=2
+  legal=108 in both kits; third A/B pair-identical
+  9,688,095 / ttHits 4,760,592 / ttOverwrites 5,493,793 in
+  both kits (walls differ as expected). First cross-kit
+  determinism witness between the 14711 and 9399 batteries;
+  independent re-verification from published main raws only.
+- Plan (takeover2 precedent): functional re-bridge from main
+  alone (44 files: root docs 7 + input 2 + scripts 8 +
+  per-key raws 20 + raw-k18cal pair 2 + slice logs 5; history
+  logs not re-fetched) -> engine/input pin verify (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430f /
+  keys-14711 aaf73ca0) -> k18cal TAKEOVER3 bracket -> fixed
+  audit 5/5 -> runner r4 (144692 + 436472 cold first, maxpar
+  2, STOP_AT_WIN, budget 100000s, setsid detached) ->
+  evidence publish -> publish-as-you-go ck4+.
+- 14711 measurement ownership: 0226z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
