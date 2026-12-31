@@ -37,6 +37,10 @@ are inverse-roundtrip byte-exact against the pinned 14672 files).
 - k18cal START PASS 04:28:11Z (gate pp1/pp2 node-exact 2,794,769
   result=2; third 3,206,199 / 1,825,665 / ttOverwrites 66,792
   clean).
+## Checkpoints
+- ck1 (0441z): 2/63 = 2 LOSS(2), audit 2/2 PASS; 349939 cross-kit
+  witness vs the 12243 kit verified both directions.
+
 - Runner: parallel_slice_14783.sh, maxpar 2, budget 100000s,
   STOP_AT_WIN, done-marker skip, setsid detached (r1 launched
   04:29:44Z, first wave 349939 + 419341 cold).

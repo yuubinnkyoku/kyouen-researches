@@ -105,3 +105,34 @@ battery triggers yield; RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+## Checkpoint 1 (0420z long-term lane, 2026-12-31 04:41Z)
+
+2/63 done, all LOSS(2), fixed audit 2/2 PASS 0 FAIL
+(audit-ck1-0420z.log). New:
+
+- 349939 {12243, 14783} p91 (in-band dual): gate pp1-pp4 @15M
+  fresh-cold node-exact 7,110,618 result=2 legal=108; third A/B
+  pair-identical result=2 nodes 8,566,011 ttHits 4,377,494
+  ttOverwrites 4,371,751 clean; KEY_DONE 04:38:55Z. CROSS-KIT
+  DETERMINISM WITNESS VERIFIED (both directions, from published
+  raws only): the 12243-kit rows (0105z lane, done-349939.txt)
+  are gate pp1-pp4 @15M node-exact 7,110,618 result=2 legal=108,
+  third A/B pair-identical 8,566,011 / 4,377,494 / 4,371,751
+  clean - identical on every node field (walls differ as
+  expected: 95-112s here vs 111-120s there). First cross-kit
+  witness of this battery, 251624 {9399,14711} precedent pattern.
+- 419341 {12359, 14783} p810 (no prior measurement disclosed at
+  stake): gate pp1-pp4 @15M fresh-cold node-exact 5,849,526
+  result=2 legal=92; third A/B pair-identical result=2 nodes
+  7,001,069 ttHits 3,658,222 ttOverwrites 2,808,859 clean;
+  KEY_DONE 04:37:00Z.
+
+0 WIN rows, STOP_AT_WIN not triggered. Runner r1 alive (pid
+1131); second wave 329681 (dual, 9609-kit prior measurement) +
+230029 (dual, 6653-kit prior measurement, 15M-INDET -> 30M
+battery pattern expected) in flight; 61 keys remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
