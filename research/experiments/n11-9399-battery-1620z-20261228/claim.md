@@ -2187,3 +2187,37 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## CLOSURE (0839z lane, 2026-12-31 09:22Z)
+
+- merge_raw (keys-9399.txt priority order, idempotent full
+  rebuild): 268 gate data rows / 150 third data rows over
+  63 kids. raw-gate-passes.txt 96,778 bytes / 1,072 lines,
+  ends with a newline and carries the final key's (125224)
+  rows; raw-third.txt 22,280 bytes / 150 lines.
+- build_verdict_gate60: costchild-verdict-9399.csv 63
+  rows, 0 gate==third verdict mismatches, 0 pair
+  mismatches; verdict 2 on 63/63, third_verdict 2 on
+  63/63, third_pair identical on 63/63
+  (build-verdict-9399.log). 10 third-escalation records
+  (A/B @15M INDET -> A30/B30 @30M result=2), 2 gate
+  cap-escalation records (320623/243809), 1 gate60 supp
+  record (323428: gate 15M 4/4 + 30M 4/4 INDET
+  budget-exact -> 60M c1-c4 result=2 node-exact
+  36,360,615; third A/B + A30/B30 INDET -> A60/B60
+  result=2 node-exact 44,228,329).
+- k18cal END bracket PASS 09:20:48Z: gate pp1/pp2
+  node-exact 2,794,769 result=2; third 3,206,199 /
+  1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-end-0839z.log; rows appended to the published
+  raw-k18cal pair).
+- Final audit 63/63 PASS 0 FAIL (audit-final-0839z.log).
+- BATTERY CLOSED: 63/63 = 63 LOSS(2), WIN 0. Publish-
+  truncation guards (6526 DEFECT D1 class) checked
+  locally pre-push; fetch-back length/line/tail checks
+  follow the push. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive
+  right. Third-party closure xcheck (14672/12124/6526/
+  34848 precedent) invited.
