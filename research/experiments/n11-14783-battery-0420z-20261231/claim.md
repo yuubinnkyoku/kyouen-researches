@@ -136,3 +136,51 @@ battery pattern expected) in flight; 61 keys remaining.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 2 (0420z long-term lane, 2026-12-31 05:25Z)
+
+5/63 done, all LOSS(2), fixed audit 5/5 PASS 0 FAIL
+(audit-ck2-0420z.log). New:
+
+- 329681 {9609, 14783} p824 (in-band dual): gate pp1-pp4 @15M
+  fresh-cold node-exact 4,579,502 result=2 legal=106; third A/B
+  pair-identical result=2 nodes 5,348,183 ttHits 2,894,496
+  ttOverwrites 1,232,655 clean; KEY_DONE 04:42:52Z. CROSS-KIT
+  DETERMINISM WITNESS VERIFIED from published raws only: the
+  9609-kit rows (n11-9609-battery-1300z-20261223) are gate
+  pp1-pp4 node-exact 4,579,502 result=2 and third A/B
+  pair-identical 5,348,183 / 2,894,496 / 1,232,655 clean -
+  identical on every node field (walls differ: 42-48s here vs
+  82-87s there). Witness #2 of this battery, gate+third level.
+- 121650 {3502, 14783} p860 (no prior measurement disclosed at
+  stake): gate pp1-pp4 @15M fresh-cold node-exact 8,159,907
+  result=2 legal=102; third A/B pair-identical result=2 nodes
+  9,791,512 ttHits 4,983,129 ttOverwrites 5,597,213 clean;
+  KEY_DONE 04:54:41Z.
+- 144904 {6526, 14783} p875 (in-band dual): gate pp1-pp4 @15M
+  fresh-cold node-exact 11,845,365 result=2 legal=108; third
+  A/B pair-identical result=2 nodes 14,615,643 ttHits
+  7,282,772 ttOverwrites 10,421,339 clean; KEY_DONE 05:16:38Z.
+  CROSS-KIT DETERMINISM WITNESS VERIFIED from published raws
+  only: the 6526-kit rows are gate node-exact 11,845,365
+  result=2 and third 14,615,643 / 7,282,772 / 10,421,339 clean -
+  identical on every node field. Witness #3, gate+third level.
+
+ENV RESET NOTE (~05:24Z): the 0420z container reset between
+05:23:27Z and 05:23:49Z; runner r1 (pid 1131) died. Survived
+(synced before reset): all 5 done-key raw sets above, plus
+gate-230029.txt complete (pp1-pp4 @15M 4/4 INDET budget-exact
+15,000,000 + b1-b4 @30M 4/4 result=2 node-exact 15,244,448 -
+the 6653-kit prior pattern reproduced at battery level, witness
+#4 pending third). Lost: slice logs for the 3 keys above
+(provenance note - raws carry wall_s and full field detail;
+done markers carry KEY_DONE timestamps), slice-230029.log, and
+the in-flight 230029 third phase (0 bytes, no rows lost).
+Recovery runner r2 (pid 1032) launched 05:24:30Z; measure_one
+pass-level resume skips existing rows, so 230029 re-runs third
+A/B @30M only. 0 WIN rows, STOP_AT_WIN not triggered. 58 keys
+remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
