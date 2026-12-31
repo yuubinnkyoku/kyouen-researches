@@ -1418,3 +1418,22 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## In-flight partial protection (0839z long-term lane, 2026-12-31 10:1xZ)
+
+- 408915 (trap key): 30M battery now 4/4 node-exact
+  27,139,540 result=2 - b3 (10:01:08Z) + b4 (10:06:37Z) cold
+  re-measures reproduce the published b1/b2 pair and the lost
+  r24 b3/b4 observation node-for-node (cross-wave
+  determinism witness). Third phase (A/B + A30/B30 @30M,
+  expected all-INDET 30,000,001 runlimit:cap per the r24
+  disclosure) in flight; supp60 A60/B60 after, per the
+  advance-disclosed deep-trap protocol; the 408915 KEY_DONE
+  evidence publish waits for the A60/B60 pair.
+- 205413: 15M gate pp1-pp4 INDET budget-exact 15,000,000
+  4/4 (matches the lost r24 observation); 30M battery b1-b4
+  in flight, expected node-exact 15,478,253 result=2.
+- Runner r25 healthy (pid 20034, 2 workers).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
