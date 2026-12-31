@@ -1,0 +1,47 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 824,
+   "seconds": 0.0,
+   "info": {
+    "note": "S_cf==raw_S for (2,2,2); below<=>V>=1; normalized V form"
+   }
+  },
+  "G2_inequality_chain": {
+   "pass": true,
+   "checks": 10641,
+   "seconds": 0.01,
+   "info": {
+    "chain": [
+     "u=t(w-2)>=8",
+     "t-1<=N-5 and t-2<=N-5",
+     "=> C(N-5,t-2)>=1 and C(N-5,t-1)>=1",
+     "=> V=3C(N-5,t-2)+3C(N-5,t-1)+15>=21>=1"
+    ],
+    "min_V_grid": 183
+   }
+  },
+  "G3_engine_end_to_end": {
+   "pass": true,
+   "checks": 8816,
+   "seconds": 0.16,
+   "info": {
+    "grid": "v=2..39 x t=4..119, all below",
+    "note": "no exit exists"
+   }
+  },
+  "G4_d3_exit_map_assembly": {
+   "pass": true,
+   "checks": 38574,
+   "seconds": 3.95,
+   "info": {
+    "exit_map": "(1,1,4): t<=e114(v) [K8289]; (1,2,3): t<=f(v) [K8290]; (2,2,2): always [this kit]",
+    "note": "d=3 side below-status map complete for the 3 main shapes"
+   }
+  }
+ },
+ "status": "ALL GATES PASS",
+ "total_checks": 58855,
+ "seconds": 4.1
+}
