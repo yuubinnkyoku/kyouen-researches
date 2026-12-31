@@ -1,0 +1,86 @@
+analysis_4_112fo.txt — scan_4@211953503751 derived statistics (fast lane 0950z continuation)
+
+Smax = 211,953,503,751 (= the search6@1e13 witness for mult=112; scan_4 complete below it)
+rows: 555870 spans, all S=0 expected (S=1 spans <= Smax are s=1 and Pell k<=14, all maxf<=2)
+S values present: 0
+maxf distribution: maxf=4:522564 maxf=5:31289 maxf=6:1882 maxf=7:126 maxf=8:9
+maxf=8 spans:
+  s=14315088779 mult=9 fac=3^2 * 17^8 * 3264030521
+  s=28266603661 mult=9 fac=3^2 * 17^8 * 12726628841
+  s=62418243072 mult=9 fac=2^3 * 17^8 * 69813871489
+  s=84072663189 mult=18 fac=17^8 * 200009 * 5066041
+  s=125200060041 mult=9 fac=17^8 * 2247075699929
+  s=125927207835 mult=18 fac=17^8 * 1801 * 1262217113
+  s=139878722717 mult=18 fac=3^2 * 17^8 * 190537 * 1635649
+  s=174030362128 mult=9 fac=2^3 * 3^2 * 17^8 * 60301231321
+  s=209636297127 mult=9 fac=17^8 * 6300015080057
+maxf=9 spans (if any):
+  (none)
+
+min-hit per mult (exact FO iff K_min(mult) >= 4):
+  mult=5 first=6984 D=10 S=0 fac=2^3 * 17^4 * 73
+  mult=6 first=90505 D=12 S=0 fac=3^2 * 17^5 * 641
+  mult=7 first=73923069 D=14 S=0 fac=17^6 * 226394801
+  mult=8 first=5287637973 D=16 S=0 fac=17^7 * 68136681169
+  mult=9 first=14315088779 D=18 S=0 fac=3^2 * 17^8 * 3264030521
+  mult=10 first=2248083 D=20 S=0 fac=17^4 * 113 * 535489
+  mult=12 first=28487645 D=24 S=0 fac=3^2 * 17^5 * 89 * 713569
+  mult=14 first=146335776 D=28 S=0 fac=2^3 * 17^6 * 73 * 1519129
+  mult=15 first=21123829 D=30 S=0 fac=3^2 * 17^4 * 113^2 * 46489
+  mult=16 first=457103449 D=32 S=0 fac=3^4 * 17^7 * 593 * 10601
+  mult=18 first=3243043893 D=36 S=0 fac=17^5 * 41^2 * 4406495521
+  mult=20 first=3250335 D=40 S=0 fac=17^4 * 41 * 233 * 13241
+  mult=21 first=14749565021 D=42 S=0 fac=3^2 * 17^6 * 97^2 * 106433641
+  mult=24 first=22808217 D=48 S=0 fac=17^5 * 73 * 89 * 56393
+  mult=28 first=1953632727 D=56 S=0 fac=17^6 * 1153 * 2153 * 63697
+  mult=30 first=817162480 D=60 S=0 fac=2^3 * 3^2 * 17^4 * 89^2 * 241 * 58169
+  mult=32 first=38208261365 D=64 S=0 fac=3^2 * 17^7 * 337 * 15817 * 74161
+  mult=36 first=985471263 D=72 S=0 fac=17^5 * 41^2 * 9649 * 42169
+  mult=40 first=64888833 D=80 S=0 fac=17^4 * 41 * 113 * 857 * 12697
+  mult=42 first=158512925985 D=84 S=0 fac=17^6 * 41^2 * 569 * 1088318113
+  mult=45 first=166859595001 D=90 S=0 fac=3^2 * 17^2 * 41^4 * 401^2 * 23557969
+  mult=48 first=482660875 D=96 S=0 fac=3^2 * 17^5 * 41 * 89 * 353 * 14153
+  mult=56 first=9098353151 D=112 S=0 fac=3^4 * 17^6 * 41 * 73 * 881 * 16057
+  mult=60 first=10105964463 D=120 S=0 fac=17^4 * 97^2 * 449 * 617 * 469121
+  mult=64 first=150547528215 D=128 S=0 fac=17^7 * 97 * 257 * 9281 * 238729
+  mult=72 first=25077604839 D=144 S=0 fac=17^5 * 97 * 113^2 * 457 * 782497
+  mult=80 first=1217826685 D=160 S=0 fac=3^2 * 17^4 * 73 * 89 * 281 * 577 * 1873
+  mult=84 first=90831182509 D=168 S=0 fac=3^2 * 17^6 * 193^2 * 409 * 641 * 3889
+  mult=90 first=202581598373 D=180 S=0 fac=3^2 * 17^4 * 41^2 * 73^2 * 977 * 6238121
+  mult=96 first=14383060905 D=192 S=0 fac=17^5 * 41 * 89 * 257 * 1033 * 150401
+  mult=112 first=211953503751 D=224 S=0 fac=17^6 * 41 * 113 * 193 * 457 * 4554617
+  mult=120 first=29951832888 D=240 S=0 fac=2^3 * 17^2 * 41^4 * 97 * 313 * 521 * 8681
+  mult=144 first=157845593195 D=288 S=0 fac=3^2 * 17^5 * 97^2 * 257 * 521 * 809 * 1913
+  mult=160 first=18638622897 D=320 S=0 fac=17^4 * 41 * 73 * 113 * 1753 * 2609 * 2689
+
+K_min=4 open targets (K8286 carryover, absent <= 1e11) — outcome <= 2.1195e11:
+  25  ABSENT  (bound 1e11 -> 2.1195e11)
+  37  ABSENT  (bound 1e11 -> 2.1195e11)
+  45  FOUND first=166859595001  D=90 S=0 fac=3^2 * 17^2 * 41^4 * 401^2 * 23557969
+  50  ABSENT  (bound 1e11 -> 2.1195e11)
+  62  ABSENT  (bound 1e11 -> 2.1195e11)
+  67  ABSENT  (bound 1e11 -> 2.1195e11)
+  75  ABSENT  (bound 1e11 -> 2.1195e11)
+  90  FOUND first=202581598373  D=180 S=0 fac=3^2 * 17^4 * 41^2 * 73^2 * 977 * 6238121
+  100  ABSENT  (bound 1e11 -> 2.1195e11)
+  112  FOUND first=211953503751  D=224 S=0 fac=17^6 * 41 * 113 * 193 * 457 * 4554617
+  125  ABSENT  (bound 1e11 -> 2.1195e11)
+  135  ABSENT  (bound 1e11 -> 2.1195e11)
+  150  ABSENT  (bound 1e11 -> 2.1195e11)
+  180  ABSENT  (bound 1e11 -> 2.1195e11)
+  187  ABSENT  (bound 1e11 -> 2.1195e11)
+  200  ABSENT  (bound 1e11 -> 2.1195e11)
+
+all rows of the resolved targets and new classes (42,45,64,90,112,144):
+mult=42 (1 spans):
+  s=158512925985 fac=17^6 * 41^2 * 569 * 1088318113
+mult=45 (1 spans):
+  s=166859595001 fac=3^2 * 17^2 * 41^4 * 401^2 * 23557969
+mult=64 (1 spans):
+  s=150547528215 fac=17^7 * 97 * 257 * 9281 * 238729
+mult=90 (1 spans):
+  s=202581598373 fac=3^2 * 17^4 * 41^2 * 73^2 * 977 * 6238121
+mult=112 (1 spans):
+  s=211953503751 fac=17^6 * 41 * 113 * 193 * 457 * 4554617
+mult=144 (1 spans):
+  s=157845593195 fac=3^2 * 17^5 * 97^2 * 257 * 521 * 809 * 1913

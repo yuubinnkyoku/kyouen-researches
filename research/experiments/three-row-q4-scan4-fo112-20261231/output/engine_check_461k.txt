@@ -1,0 +1,21 @@
+engine_check_461k.txt — TRIAL_BOUND=461000 engine evidence (fast lane, scan_4@211953503751)
+
+engine: ladder_scan.js (published, absence-ladder kit) with the single change
+TRIAL_BOUND = 100000 -> 461000. pbound(4, 211953503751) = (211953503751^2+8)^(1/4)
+= 460,384 < 461,000, so the prime table covers the search completely.
+
+1. selftest (search11 dump, 205 rows): SELFTEST PASS (re-run after env reset
+   and rebuild from the published file; identical result).
+2. 1e10 equivalence: fresh-directory rerun at Smax=1e10 with TRIAL_BOUND=461000
+   produced hits_4_10000000000.txt and cand_4_10000000000.txt byte-identical to
+   the published 1e10 kit outputs (commit 925dea50) — verified in-session
+   (before the env reset; observed EQ10-HITS-IDENTICAL + EQ10-CAND-IDENTICAL).
+3. witness verification: factorSBig(211953503751) = span, mult=112, D=224, S=0,
+   17^6 * 41 * 113 * 193 * 457 * 4554617 (the search6@1e13 witness, reproduced).
+4. quantitative cross-checks vs published scans (this session, post-run):
+   rows s <= 1e10: 28,592 with per-mult histogram exactly equal to the published
+   1e10 kit histogram; rows s <= 1e11: 267,719 with per-mult histogram exactly
+   equal to the published 1e11 histogram (K8286). Sorted, all S=0.
+5. run: 3 chunks (~275s each) from a fresh candidate generation after the env
+   reset; candidate count identical pre/post reset (5,256,691) — the reset
+   cost one restart, determinism unaffected.

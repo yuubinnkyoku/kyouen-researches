@@ -1,0 +1,11 @@
+[scan_4] Smax=211953503751 pbound=460384 primes=9567 candidates=5256691
+processed=5256691/5256691 complete=true unresolved=0
+counts: {"span":555870,"rejV2":1314177,"rejInert":3386644,"rejD":0,"unresolved":0}
+span mult histogram: 5:207063 6:12895 7:820 8:50 9:6 10:219684 12:13239 14:792 15:852 16:58 18:40 20:80259 21:2 24:4401 28:239 30:700 32:17 36:43 40:12909 42:1 45:1 48:627 56:25 60:165 64:1 72:9 80:886 84:2 90:1 96:36 112:1 120:14 144:1 160:31
+gate G1-search11-reproduction: {"gate":"G1-search11-reproduction","need":0,"miss":0,"bad":0,"pass":true} PASS
+gate G2-known-first-occurrences: {"gate":"G2-known-first-occurrences","miss":0,"pass":true} PASS
+gate G3-negative-maxf6: {"gate":"G3-negative-maxf6","bad":0,"pass":true} PASS
+gate G4-pell-members: {"gate":"G4-pell-members","need":0,"miss":0,"pass":true} PASS
+gates: ALL PASS
+(node:582) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
