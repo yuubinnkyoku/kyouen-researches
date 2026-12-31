@@ -1,0 +1,97 @@
+# three-row-q4-comp2-mult-theory-20261231 output
+# Generated 2026-12-31 (0100z fast lane session). All runs: node 22, this kit.
+
+## V1 Pell bijection (pell_bijection.js): column census vs Pell-window scan
+# S=300: solutions=93, bijection OK, fail 0
+# S=2000: solutions=492, bijection OK, fail 0  (matches 0035z published T(2e3)=492)
+# S=10000: solutions=2480, bijection OK, fail 0  (matches 0035z published T(1e4)=2480)
+
+## V0 brute diff (diff_brute.js 10000): direct quadratic solve vs fast_census
+brute T=2480 N=1622 / fast T=2480 N=1622 / MISSING: [] / EXTRA: []
+
+## Root-class fast census (fast_census.js), mu*rho = T(S)/S trend
+# (census values for S<=5e4 agree with the 0035z lane b87995d0; S=1e6,1e7 are new)
+S=2000    T=492      N=358     mu*rho=0.24600
+S=10000   T=2480     N=1622    mu*rho=0.24800
+S=50000   T=12388    N=7403    mu*rho=0.24776
+S=100000  T=24808    N=14368   mu*rho=0.24808
+S=300000  T=74347    N=41013   mu*rho=0.24782
+S=1000000 T=247880   N=130262  mu*rho=0.24788
+S=10000000 T=2479507  N=1199055 mu*rho=0.24795
+
+## Exact column model M(S) vs census T(S)  (model = root-class density sum)
+S=10000    model=2478.7   (odd 992.8    even 1486.0)   actual=2480    ratio=1.0005
+S=50000    model=12398.0  (odd 4960.8   even 7437.2)   actual=12388   ratio=0.9992
+S=100000   model=24797.5  (odd 9919.8   even 14877.7)  actual=24808   ratio=1.0004
+S=300000   model=74390.4  (odd 29757.8  even 44632.6)  actual=74347   ratio=0.9994
+S=1000000  model=247972.7 (odd 99189.7  even 148783.0) actual=247880  ratio=0.9996
+S=10000000 model=2479735.2(odd 991896.0 even 1487839.2)actual=2479507 ratio=0.9999
+
+## Window-integral constants (scaled exact quadratics, w-substitution Simpson n=2e5)
+J_o  = 0.311612620070   (odd columns,   support t in (0, (sqrt2-1)/2])
+J_e  = 0.311612620070   (even d odd,    support t in (0, (sqrt2-1)/4])  == J_o exactly
+J_e2 = 0.155806310035   (even d = 2m,  support t in (0, (sqrt2-1)/8])  == J_o/2 exactly
+J_o closed form: J_o = (sqrt2/2) * asinh(sqrt((sqrt2-1)/2))
+  W = sqrt((sqrt2-1)/2) = 0.455089860562, asinh(W) = 0.440686793510
+  (sqrt2/2)*(W*sqrt(W^2+1)+asinh(W)) - (2+sqrt2)*W^2/2 = 0.311612620070 (both forms equal)
+
+## MAIN RESULT: mu_rho_inf
+mu_rho_model := lim M(S)/S = (J_o + J_e + J_e2)/pi = 5*J_o/(2*pi)
+               = 5*sqrt2*asinh(sqrt((sqrt2-1)/2)) / (4*pi)
+               = 0.247973444070
+Check vs model: M(1e6)/S = 0.2479727 (diff 7e-7, ln S / S corrections)
+           M(1e7)/S = 0.2479735
+Check vs census: T(1e7)/S = 0.24795, |T-M|/S = 1.9e-4 shrinking ~ S^-1/2
+
+## Lambda trajectory (lambda_and_constants.js): A(X) = sum_{valid odd u<=X} 2^omega(u)
+X=999      A=317      A/X=0.31732
+X=3161     A=1011     A/X=0.31984
+X=9999     A=3187     A/X=0.31873
+X=31621    A=10057    A/X=0.31805
+X=99999    A=31839    A/X=0.31839
+X=316227   A=100671   A/X=0.31835
+X=999999   A=318279   A/X=0.31828
+X=3162275  A=1006591  A/X=0.31831
+X=9999999  A=3183159  A/X=0.31832
+Theorem: A(X) ~ X/pi. 1/pi = 0.318309886184
+
+## Dirichlet series closed form + residue (the engine of the theorem)
+F_o(s) = sum_{valid odd u} 2^omega(u) u^-s = prod_{p=1(4)} (1+p^-s)/(1-p^-s)
+       = zeta(s) * L(s,chi4) / ((1+2^-s) * zeta(2s))
+Numerical check at s=2: direct sum (u<=2e6, tail (1/pi)x^-1) = 1.11368062
+                        closed form = 1.11368062  (8 decimals)
+Residue at s=1: L(1,chi4)/((3/2)*zeta(2)) = (pi/4)*(2/3)*(6/pi^2) = 1/pi
+Wiener-Ikehara (a_n >= 0) => A(X) ~ X/pi.
+
+## Mertens constants measured (lambda_and_constants.js, segmented sieve to 1e8)
+x=1e6:   sum_{p=1(4)}1/p - 0.5*ln ln x = -0.28672   (discrete c1)
+x=1e7:   -0.28673   x=3e7: -0.28673   (converged)
+K = sum chi4(p)/p partial: -0.33498 (1e6), -0.33496 (1e7), -0.33497 (3e7)
+P = prod_{p=1(4)}(1-p^-2) = 0.946806
+NOTE: the discrete c1 = -0.28673 is NOT the constant entering zeta_1(s) near
+s=1 (the continuous Mertens constant differs by -gamma/2 per unit prime-density;
+the naive Selberg-Delange constant C^2*P*(window integrals) from the
+declaration 7f3a65f5 is superseded - it predicted ~0.83, refuted by the
+flat Lambda=1/pi data and by the exact closed form). Correct engine: F_o
+closed form above, residue 1/pi.
+
+## mult(s) distribution, spans s <= 1e7 (fast_census.js 1e7 run)
+mult:count  1:480553 2:503338 3:6359 4:176036 5:23 6:4865 8:25360 9:22
+             10:10 12:987 16:1427 18:9 20:2 24:44 32:20
+first span at each mult: 1@3 2@63 3@915 4@309 5@6984 6@11319 8@14487
+   9@149365 10@2248083 12@32031 16@103465 18@2416377 20@3250335
+   24@1352568 32@912597
+max mult = 32 (20 spans; largest s=7564317)
+(0035z lane values up to S=5e4: first mult>=3 span=309 mult=4, max mult=12 @ 32031 -
+ consistent with the above: 12@32031 appears identically)
+
+## Span density N(S)/S decay (observation, no theorem this session)
+S=2e3:0.179 1e4:0.1622 5e4:0.14806 1e5:0.14368 3e5:0.13671 1e6:0.13026 1e7:0.11991
+N*sqrt(ln S)/S: 0.493 (1e4) 0.487 (1e5) 0.4846 (1e6) 0.4812 (1e7) - slow decrease;
+LR-type constant for spans not identified here (needs inclusion-exclusion over
+window hits; next task).
+
+## Prime laws spot checks (from declaration scope (b), examples)
+s=5: s^2+8=33=3*11, 11 = 3 mod 8 exponent 1 -> not a span (OK)
+s=35: s^2+8=1233=3^2*137, 3 = 3 mod 8 exponent 2 -> span (OK)
+span 63: 63^2+8=3977=41*97, both 41,97 = 1 mod 8 -> 2 split primes, mult=2 (OK)
