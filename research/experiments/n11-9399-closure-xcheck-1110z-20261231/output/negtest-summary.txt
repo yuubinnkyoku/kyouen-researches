@@ -1,0 +1,15 @@
+negative tests (1110z lane): each mutated input must FAIL the xcheck
+
+[1] CSV verdict 2->1 on kid 10809 (WIN injection): exit 1
+ISSUE gate-verdict-mismatch 10809
+ISSUE verdict-not-2 10809=1
+
+[2] CSV nodes off-by-one on kid 31605: exit 1
+ISSUE gate-nodes-mismatch 31605
+
+[3] merged gate truncated to 90,000 bytes (6526-D1 class): exit 1
+ISSUE no-gate-rows 10809
+ISSUE no-gate-rows 125224
+ISSUE no-gate-rows 233819
+ISSUE no-gate-rows 312231
+...
