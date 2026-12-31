@@ -51,6 +51,14 @@ sha256 92992913f9ec8c8a5db6dfe947df5c3d27e6b7896a03e82df74cb6734c2546de windows_
 sha256 d74a646f0964028ad2fcac007d7311d73783cd75d8b0aeca4d242627bac50636 hits_1e15_all.txt
 sha256 8da436b08d6a149ab091647ce8941471f5465312c3d1dfb6ac50adb1272ae875 README.md
 
+## 2026-12-31 follow-up (0750z lane, same session)
+
+- output/mult126_density_heuristic.md — mult=126 growth curve (20 points), dominant-mult
+  linear growth law (42/21/84), 17-distinct-Pell-kernel observation, quantified failure of
+  naive random-integer models (10^3-10^5 overshoot), Pell-orbit counting skeleton, and a
+  falsifiable prediction N_126(1e16) in [100, 200]. Heuristic analysis, not a theorem.
+  sha256 220a3d3eb0597c595c7aa64bb3f4b0ad8df25d531ee24c221e649fad3bf092ec mult126_density_heuristic.md
+
 ## provenance
 - Declared in research/log/2026-12-31-0750z-fast-lane-whale-1e15-declaration.md (commit 97dc2340).
 - Scripts whale6_patterns.js / partA_smallprimes.js imported unchanged from
