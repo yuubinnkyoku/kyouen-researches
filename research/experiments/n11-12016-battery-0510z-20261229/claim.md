@@ -1507,3 +1507,45 @@ r5 (1110z lane) - 4 node processes on 2 cores, within the
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## TAKEOVER19 stake (1455z long-term lane, 2026-12-31 15:18Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on this
+  battery was ck36 81ed964c 13:13:25Z + the claim truncation repair
+  5dd4a148 13:13:51Z by the 1110z lane (runner r27, launched
+  12:33:20Z, died with the owner sandbox in the ~14:4xZ reset
+  wave; its in-flight rows were never published - resume-safe
+  cold). ~2h05m silent at stake time; the 120-min orphan bar
+  expired 15:13:51Z. No competing 12016 claim on main (0 commits
+  touching this battery directory since 5dd4a148, re-checked at
+  stake time).
+- State at stake: 56/63 = 56 LOSS(2) done keys published, WIN 0;
+  REMAINING 7: 408915 (trap key: published gate-408915 carries the
+  15M pp1-pp4 + 30M b1-b4 4/4 node-exact 27,139,540 result=2
+  rows; its third A/B/A30/B30 @30M all-INDET 30,000,001
+  runlimit:cap + supp60 A60/B60 @60M result=2 node-exact
+  32,746,056 pair-identical were r24/r27 in-flight observations,
+  lost unpublished, cold re-measure must reproduce them as
+  cross-wave witnesses) + 402458 (expected LOSS(2) @15M standard:
+  gate 4/4 node-exact 7,840,202, third pair-identical 9,160,412,
+  legal 102, per the TAKEOVER18 stake disclosure) + 394265 382913
+  368312 347542 54905 fresh-cold.
+- Plan (TAKEOVER18/RECOVERY64 precedent): functional re-bridge
+  from main alone (185 files: root docs 3 + input 2 + scripts 9 +
+  per-key raws 171 incl. raw-k18cal pair; legal probes re-derived
+  by measure_one, not bridged) -> engine/input pin verify ->
+  k18cal RECOVERY65 bracket -> fixed audit 56/56 -> runner r28
+  (maxpar 2, STOP_AT_WIN, budget 100000s, setsid detached;
+  408915 third-phase resume + 402458 cold first) -> supp60 for
+  408915 after its A30/B30 INDET per the advance-disclosed
+  deep-trap protocol -> evidence publish -> publish-as-you-go
+  ck37+.
+- Host disclosure: this host also runs the 14783 battery runner r6
+  (1455z lane, maxpar 2) - 4 node processes on 2 cores, within
+  the ~4-parallel lane guideline (1110z co-host precedent).
+- 12016 measurement ownership: 1455z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
