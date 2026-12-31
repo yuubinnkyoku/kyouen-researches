@@ -1331,3 +1331,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER15 recovery1 (0226z long-term lane, 2026-12-31 03:44Z)
+
+- Env reset ~03:22-03:27Z wiped the local kit and killed
+  runner r20 mid-key (412014 b2 in flight, 408915 b1 in
+  flight). Published state stands: 54/63 = 54 LOSS(2), WIN
+  0; 412014 published through 30M b1 (result=2 nodes
+  24,355,652), 408915 published through 15M pp1-pp4; the
+  in-flight passes were unpublished and resume-safe.
+- Re-bridge from main alone: 237/237 functional files
+  git-blob-SHA-1-exact. Engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430f
+  / keys-12016 0417ff4f).
+- k18cal RECOVERY57 bracket PASS 03:41:17Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (rows appended to the raw-k18cal pair, republished with
+  this commit).
+- Fixed audit 54/54 PASS 0 FAIL (audit-recovery57-0226z.log).
+- Runner r21 launched 03:42:05Z (pid 23155, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; /proc verified single
+  runner family): 412014 resumes at b2, 408915 resumes at
+  b1 via skip-grep. Publish-as-you-go ck35+.
+- 12016 measurement ownership stays with the 0226z lane.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
