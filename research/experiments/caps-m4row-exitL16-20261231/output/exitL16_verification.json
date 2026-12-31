@@ -1,0 +1,73 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 4032,
+   "seconds": 0.01
+  },
+  "G2_lemma_P_L16": {
+   "pass": true,
+   "checks": 677,
+   "seconds": 0.02
+  },
+  "G3_lemma_U16up_never_exit": {
+   "pass": true,
+   "checks": 49201,
+   "seconds": 3.19
+  },
+  "G4_lemma_U16down_finite_classes": {
+   "pass": true,
+   "checks": 5340,
+   "seconds": 1.18
+  },
+  "G5_assembly_phase_boundary": {
+   "pass": true,
+   "checks": 2282,
+   "seconds": 0.7
+  },
+  "G6_lead_structure": {
+   "pass": true,
+   "checks": 2002,
+   "seconds": 0.0
+  }
+ },
+ "status": "ALL GATES PASS",
+ "bounds": {
+  "up_A17_nb": 6,
+  "up_d0_nb": 28,
+  "up_d10_nb": 12,
+  "up_d11_nb": 14,
+  "up_d12_nb": 17,
+  "up_d13_nb": 21,
+  "up_d14_nb": 27,
+  "up_d15_nb": 37,
+  "up_d16_nb": 67,
+  "up_d17_nb": 6,
+  "up_d1_nb": 19,
+  "up_d2_nb": 13,
+  "up_d3_nb": 8,
+  "up_d4_nb": 5,
+  "up_d5_nb": 4,
+  "up_d6_nb": 5,
+  "up_d7_nb": 6,
+  "up_d8_nb": 7,
+  "up_d9_nb": 9,
+  "v2_m": 12,
+  "v2_nbDm": 11,
+  "v2_nbH": 56,
+  "v2_nbNum": 100,
+  "v2_t0": 56,
+  "v3_m": 15,
+  "v3_nbDm": 6,
+  "v3_nbH": 33,
+  "v3_nbNum": 140,
+  "v3_t0": 87,
+  "v4_m": 16,
+  "v4_nbDm": 75,
+  "v4_nbH": 25,
+  "v4_nbNum": 1431,
+  "v4_t0": 1383
+ },
+ "total_checks": 63534,
+ "seconds": 5.1
+}
