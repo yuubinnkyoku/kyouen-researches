@@ -1,0 +1,15 @@
+# k18cal TAKEOVER5 bracket console capture (0915z long-term lane)
+# Run: bash scripts/k18cal_12243.sh TAKEOVER5  (2026-12-31, engine sha pins
+# verified in-script: jsreplay 845856175d, third_impl 08ea958ff59c; both
+# silent-passed). Console output was the single line:
+K18CAL_TAKEOVER5 09:47:14Z
+# Measured rows appended by the run (from output/raw/raw-k18cal-gate.txt,
+# last 4 data lines, and raw-k18cal-third.txt, last line):
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,16,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,15,1152921504606848033,268435456
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,10.48,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+# PINS PASS: gate 2,794,769 result=2 node-exact both passes; third
+# 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 - identical to START
+# and every prior bracket (takeover1-4, recovery, recovery2). Wall 43.3s
+# total, co-hosted with runner r11 workers 411366 + 407785 (launched 3 min
+# prior); node counts unchanged.
