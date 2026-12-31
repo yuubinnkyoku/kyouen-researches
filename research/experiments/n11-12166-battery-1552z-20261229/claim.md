@@ -721,3 +721,18 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck20 (0510z lane, 2026-12-31 06:50Z) - 24/63
+
+- +373980 LOSS(2) @15M standard clean: gate 4/4 node-exact
+  11,285,275, third A/B pair-identical 13,439,959 clean,
+  KEY_DONE 06:48:01Z (r11 fresh-cold after the recovery).
+- Fixed audit 24/24 PASS 0 FAIL (audit-ck20-0510z.log);
+  REMAINING 39, next 376707 (gate in flight) + 379630.
+- Battery cumulative: 24/63 = 24 LOSS(2), WIN 0, INDET-final
+  0; 30M battery keys 1 (337910); third-escalation keys 0.
+- 12166 measurement ownership: 0510z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
