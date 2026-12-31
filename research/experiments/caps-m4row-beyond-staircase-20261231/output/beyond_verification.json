@@ -1,0 +1,43 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 1918,
+   "seconds": 0.0
+  },
+  "G2_ext_zrow": {
+   "pass": true,
+   "checks": 15382,
+   "seconds": 0.1
+  },
+  "G3_staircase_ext": {
+   "pass": true,
+   "checks": 9190,
+   "seconds": 0.2
+  },
+  "G4_tline_census": {
+   "pass": true,
+   "checks": 2850,
+   "seconds": 2.5
+  },
+  "G5_beyond_region": {
+   "pass": true,
+   "checks": 91289,
+   "seconds": 0.3
+  },
+  "G6_m_column_unification": {
+   "pass": true,
+   "checks": 51,
+   "seconds": 0.0
+  },
+  "G7_published_e_retrodict": {
+   "pass": true,
+   "checks": 73,
+   "seconds": 0.2
+  }
+ },
+ "started": "2026-12-31T21:31:38Z",
+ "total_checks": 120753,
+ "all_pass": true,
+ "finished": "2026-12-31T21:31:42Z"
+}
