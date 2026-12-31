@@ -1,0 +1,87 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 7812,
+   "seconds": 0.05
+  },
+  "G2_lemma_P_L35": {
+   "pass": true,
+   "checks": 408,
+   "seconds": 0.13
+  },
+  "G3_lemma_U35up_never_exit": {
+   "pass": true,
+   "checks": 98821,
+   "seconds": 64.82
+  },
+  "G4_lemma_U35down_finite_classes": {
+   "pass": true,
+   "checks": 4792,
+   "seconds": 9.87
+  },
+  "G5_assembly_phase_boundary": {
+   "pass": true,
+   "checks": 2523,
+   "seconds": 0.07
+  },
+  "G6_lead_structure": {
+   "pass": true,
+   "checks": 2002,
+   "seconds": 0.02
+  }
+ },
+ "status": "ALL GATES PASS",
+ "bounds": {
+  "up_A36_nb": 21,
+  "up_d0_nb": 177,
+  "up_d10_nb": 21,
+  "up_d11_nb": 15,
+  "up_d12_nb": 12,
+  "up_d13_nb": 10,
+  "up_d14_nb": 9,
+  "up_d15_nb": 10,
+  "up_d16_nb": 11,
+  "up_d17_nb": 12,
+  "up_d18_nb": 14,
+  "up_d19_nb": 16,
+  "up_d1_nb": 135,
+  "up_d20_nb": 19,
+  "up_d21_nb": 22,
+  "up_d22_nb": 26,
+  "up_d23_nb": 29,
+  "up_d24_nb": 32,
+  "up_d25_nb": 36,
+  "up_d26_nb": 40,
+  "up_d27_nb": 44,
+  "up_d28_nb": 49,
+  "up_d29_nb": 55,
+  "up_d2_nb": 107,
+  "up_d30_nb": 62,
+  "up_d31_nb": 72,
+  "up_d32_nb": 86,
+  "up_d33_nb": 108,
+  "up_d34_nb": 150,
+  "up_d35_nb": 274,
+  "up_d36_nb": 21,
+  "up_d3_nb": 87,
+  "up_d4_nb": 71,
+  "up_d5_nb": 59,
+  "up_d6_nb": 49,
+  "up_d7_nb": 40,
+  "up_d8_nb": 33,
+  "up_d9_nb": 27,
+  "v2_m": 29,
+  "v2_nbDm": 64,
+  "v2_nbH": 126,
+  "v2_nbNum": 390,
+  "v2_t0": 126,
+  "v3_m": 33,
+  "v3_nbDm": 22,
+  "v3_nbH": 74,
+  "v3_nbNum": 469,
+  "v3_t0": 216
+ },
+ "total_checks": 116358,
+ "seconds": 74.95
+}
