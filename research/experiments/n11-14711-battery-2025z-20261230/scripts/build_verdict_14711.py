@@ -51,6 +51,19 @@ for kid in done:
     cap = re.search(r"capres=(\d+)", dm).group(1)
     gp = "b1" if cap == "30000000" else "pp1"
     gres, gnodes = gate[(kid, cap, gp)]
+    # gate-side 60M supp consumption (the 947460 gate60-escalation fix
+    # 674e94be, 34070 lineage; ported to 11868 in a74644d3; ported here
+    # for the 144692 supp60, published while supp60 is still in flight so
+    # the one-condition update is disclosed before the resolution lands):
+    # if the resolving-cap gate pass is INDET and a resolving 60M c1
+    # gate row exists, the gate verdict/nodes come from the 60M supp
+    # pass (gp=c1) with an explicit note.
+    if cap == "30000000" and gres == "0":
+        c1 = gate.get((kid, "60000000", "c1"))
+        if c1 is not None and c1[0] != "0":
+            gres, gnodes = c1
+            gp = "c1"
+            notes.append((kid, "gate-INDET-at-30M-escalated-60M-supp"))
     # third at resolving cap
     tA = third.get((kid, cap, "A"))
     tB = third.get((kid, cap, "B"))
@@ -78,7 +91,11 @@ for kid in done:
         return fields[:8] + fields[9:]
     pair = "identical" if strip_wall(tA) == strip_wall(tB) else "MISMATCH"
     tres = tA[5]
-    tnodes = tA[6]
+    # INDET third rows carry one extra field after res (the runlimit
+    # budget, e.g. 30000001) before nodes; clean rows have nodes at [6].
+    # Status is at a fixed offset from the end (...,lo,hi,status,quads,
+    # ttOverwrites,memoPower), so use it to pick the right nodes field.
+    tnodes = tA[7] if len(tA) > 9 and tA[-4] == "runlimit:cap" else tA[6]
     out_rows.append([kid, key, legal, cap, gres, gnodes, tres, tnodes, tcap, pair])
     if note:
         notes.append((kid, note))

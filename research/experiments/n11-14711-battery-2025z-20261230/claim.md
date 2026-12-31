@@ -548,3 +548,36 @@ chain owner's exclusive right.
   07:56:39Z), both cold.
 - 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## build_verdict_14711 structural fixes, pre-disclosed before the 144692 supp60 resolution (0630z long-term lane)
+
+- Published while the 144692 supp60 (launched 07:57:19Z) is still
+  in flight, so both one-condition updates are disclosed before
+  the resolution evidence lands (a74644d3 disclosure convention).
+- Fix 1 (gate-side 60M supp consumption, port of the 11868 fix
+  a74644d3 / 947460 fix 674e94be, 34070 lineage): if the
+  resolving-cap gate pass (b1 @30M) is INDET and a resolving 60M
+  c1 gate row exists, the gate verdict/nodes come from c1 with
+  note gate-INDET-at-30M-escalated-60M-supp. Without it, a
+  supp60-resolved 144692 would emit verdict=0 with a gate==third
+  mismatch flag.
+- Fix 2 (third-side INDET nodes offset, found by running merge_raw
+  + build_verdict on the 10-key partial state): INDET third rows
+  carry one extra field after res (the runlimit budget, e.g.
+  30000001) before nodes; clean rows have nodes directly at [6].
+  The old tnodes=tA[6] picked the runlimit for INDET rows (the
+  144692 partial row showed third_nodes=30000001 instead of
+  14,843,405). Fixed via the end-anchored status field
+  (...,lo,hi,status,quads,ttOverwrites,memoPower).
+- Evidence: merge_raw + build_verdict on the 10-key partial state:
+  52 gate rows / 22 third rows, 10 verdict rows, 0 gate==third
+  mismatch, 0 pair mismatch; 144692 row verdict=0 INDET,
+  third_nodes=14,843,405, note third-INDET-at-gate-cap-
+  escalated-30M (supp60 pending). costchild-verdict-14711.csv
+  (10-row partial state) and the merged raw-gate-passes.txt /
+  raw-third.txt republished with this commit for independent
+  verification (merge_raw is an idempotent full rebuild from the
+  published per-key files).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
