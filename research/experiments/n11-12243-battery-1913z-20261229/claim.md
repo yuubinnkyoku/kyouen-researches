@@ -955,3 +955,31 @@ guideline.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## RECOVERY2 (0915z long-term lane, 2026-12-31 10:35Z)
+
+ENV RESET NOTE (~10:10-10:15Z): the 0915z container reset;
+runner r11 (pgid 43005) died with it. Survived (published
+before the reset, 248747 lesson applied): ck37 411366 +
+ck38 407785 complete raw sets on main. Lost: the r11 slice
+logs and the in-flight partial gate rows for 255172 + 400585
+(unpublished; both resume-safe cold, no prior rows anywhere).
+
+Recovery complete: functional re-bridge 204/204 blob-exact
+from main alone (root docs + input + scripts + per-key raws
+44x4 + raw-k18cal pair; history logs skipped). Pins
+re-verified: jsreplay 845856175d / third_impl 08ea958ff59c /
+keys-12243 3b76cba1. k18cal RECOVERY bracket PASS 10:28:09Z
+(gate pp1/pp2 node-exact 2,794,769 result=2, walls 16/15s;
+third 3,206,199 / 1,825,665 / 66,792 clean, identical to every
+prior bracket; rows appended to the raw-k18cal pair,
+republished with this commit). Fixed audit 44/44 PASS 0 FAIL
+(audit-recovery2-0915z.log). Recovery runner r12 launched
+10:28:19Z (pgid 19542, maxpar 2, budget 100000s, STOP_AT_WIN,
+setsid detached; 255172 + 400585 cold first, /proc
+single-family verified). 19 keys remaining. 0 WIN rows,
+STOP_AT_WIN not triggered.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
