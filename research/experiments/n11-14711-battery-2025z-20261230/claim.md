@@ -772,3 +772,39 @@ re-bridge -> k18cal bracket -> fixed audit 12 keys -> runner r9
 priority order). 11x11 empty board UNKNOWN; verdicts NOT
 consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
 is the chain owner's exclusive right.
+
+## Reset recovery: re-bridge + k18cal RECOVERY6 + audit + runner r9 (1350z long-term lane, 2026-12-31 15:11Z)
+
+- Re-bridge after the ~14:47Z env reset (disclosure above): all
+  121 published kit files fetched from main and git-blob-SHA-1
+  exact (root docs 13 + input 2 + scripts 9 + output/raw 96 +
+  the costchild CSV; the raw-k18cal pair merge-unchanged at
+  fetch, no history loss). Engine pins sha256-verified before
+  the bracket: jsreplay 845856175d / third_impl 08ea958ff59c /
+  keys-14711 aaf73ca0 / k18.csv ece228430f (MANIFEST match).
+- k18cal RECOVERY6 bracket PASS 15:06:14Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 15s/15s, host
+  idle); third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - 6th reproduction (rows appended to the raw-k18cal pair,
+  both republished with this commit; capture in
+  k18cal-recovery6-1456z.log).
+- Fixed audit 12 done keys PASS=11 FAIL=1
+  (audit-recovery6-1507z.log) - the single FAIL is 144692
+  "WIN-gate-row; WIN-third-row", the expected 0-WIN-rows tripwire
+  on the supp60 WIN-candidate intermediate state (ck10/takeover5
+  precedent, unchanged checker). REMAINING 51 keys, head 488737
+  + 489430.
+- Runner r9 launched 15:07:43Z (pid 2653, budget 100000s, maxpar
+  2, STOP_AT_WIN, setsid detached; /proc verified a single runner
+  family: 488737 + 489430 cold first - the reset-lost in-flight
+  keys - then the remaining 49 in published priority order).
+  Publish-as-you-go ck11+ on KEY_DONE; runner-log snapshot
+  republished with every ck. Host disclosure: the 15540 battery
+  remains halted (STOP_AT_WIN, no runner), so this container runs
+  only the 14711 runner (2 node processes on 2 cores, within the
+  ~4-parallel lane guideline).
+- 14711 measurement ownership: 1350z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
