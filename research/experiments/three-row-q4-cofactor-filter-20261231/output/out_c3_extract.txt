@@ -1,0 +1,11 @@
+# kyouen-researches cofactor-filter engine v2 (ordering-fold bounds)
+# spec: 63:1e13,70:1e15,84:1e11,120:1e11,126:1e14,168:1e13
+# s0only: 1
+# splitPrimeSieveBound: 956489 splitPrimes: 18777
+RESULT mult=63 status=FOUND s=1065169016901 facs=17^2*41^6*137^2*44034689 hits=1
+RESULT mult=70 status=FOUND s=303986011051617 facs=17^6*41^4*1873*723336640121 hits=4
+RESULT mult=84 status=FOUND s=90831182509 facs=3^2*17^6*193^2*409*641*3889 hits=307
+RESULT mult=120 status=FOUND s=29951832888 facs=2^3*17^2*41^4*97*313*521*8681 hits=6
+RESULT mult=126 status=FOUND s=73279847655963 facs=17^6*89^2*409^2*4073*41222521 hits=3
+RESULT mult=168 status=FOUND s=8082200976753 facs=17^6*41*73^2*761*3257*4997281 hits=42
+# EXTRACT NOTE: GROUP/HIT lines omitted. Full out_c3.txt: 42457 bytes, sha256 38c873720680edd4fb80a59610f9d73d5ff33c2a0689f285a36bdcb84e103860 (s0only run, byte-identical reproducible via scripts/engine.js).

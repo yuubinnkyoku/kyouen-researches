@@ -1,0 +1,156 @@
+# kyouen-researches cofactor-filter engine v2 (ordering-fold bounds)
+# spec: 33:1e17,35:1e15,42:1e12,56:1e10,60:1e11
+# s0only: 1
+# splitPrimeSieveBound: 7709688 splitPrimes: 130186
+GROUP cap=10000000000 prefix=111 cases=1 mults=56 effExp=111 rmin=1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=13,1,1,1 cases=1 mults=56 effExp=13,3,2,1 rmin=50881,1,1,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=13,3,1 cases=1 mults=56 effExp=13,3,1 rmin=201433,17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=13,7 cases=1 mults=56 effExp=13,7 rmin=410338673,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=15,6 cases=1 mults=56 effExp=15,6 rmin=24137569,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=27,1,1 cases=1 mults=56 effExp=27,2,1 rmin=697,1,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=27,3 cases=1 mults=56 effExp=27,3 rmin=4913,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=55,1 cases=1 mults=56 effExp=55,1 rmin=17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=10000000000 prefix=6,1,1 cases=1 mults=56 effExp=6,4,3 rmin=4528409,1,1 tuples=2508 cands=20064 factored=37 hits=1
+GROUP cap=10000000000 prefix=6,3 cases=1 mults=56 effExp=6,3 rmin=14704609,697 tuples=84 cands=336 factored=0 hits=0
+GROUP cap=10000000000 prefix=6,3 cases=1 mults=56 effExp=6,6 rmin=338608873,1 tuples=7 cands=28 factored=0 hits=0
+GROUP cap=10000000000 prefix=7,6 cases=1 mults=56 effExp=7,6 rmin=989640329,17 tuples=1 cands=4 factored=0 hits=0
+GROUP cap=100000000000 prefix=11 cases=1 mults=60 effExp=11 rmin=3424361 tuples=1 cands=2 factored=0 hits=0
+GROUP cap=100000000000 prefix=11,9 cases=1 mults=60 effExp=11,9 rmin=118587876497,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=119 cases=1 mults=60 effExp=119 rmin=1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=14,1,1,1 cases=1 mults=60 effExp=14,3,2,1 rmin=50881,1,1,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=14,3,1 cases=1 mults=60 effExp=14,3,1 rmin=201433,17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=14,7 cases=1 mults=60 effExp=14,7 rmin=410338673,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=19,2,1 cases=1 mults=60 effExp=19,2,1 rmin=11849,17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=19,5 cases=1 mults=60 effExp=19,5 rmin=1419857,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=23,4 cases=1 mults=60 effExp=23,4 rmin=83521,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=29,1,1 cases=1 mults=60 effExp=29,2,1 rmin=697,1,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=29,3 cases=1 mults=60 effExp=29,3 rmin=4913,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=39,2 cases=1 mults=60 effExp=39,2 rmin=289,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=4,2 cases=1 mults=60 effExp=4,2 rmin=76982953,50881 tuples=43925 cands=182525 factored=7225 hits=70
+GROUP cap=100000000000 prefix=4,3 cases=1 mults=60 effExp=4,3 rmin=602888969,11849 tuples=1568 cands=6375 factored=0 hits=0
+GROUP cap=100000000000 prefix=5,4 cases=1 mults=60 effExp=5,4 rmin=249978353,697 tuples=144 cands=576 factored=0 hits=0
+GROUP cap=100000000000 prefix=5,4 cases=1 mults=60 effExp=5,4 rmin=5756350841,4913 tuples=84 cands=336 factored=0 hits=0
+GROUP cap=100000000000 prefix=59,1 cases=1 mults=60 effExp=59,1 rmin=17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000 prefix=7,4 cases=1 mults=60 effExp=7,4 rmin=140398801,289 tuples=28 cands=112 factored=0 hits=0
+GROUP cap=100000000000 prefix=9 cases=1 mults=60 effExp=9 rmin=864977 tuples=2 cands=4 factored=2 hits=0
+GROUP cap=100000000000 prefix=9,3 cases=1 mults=60 effExp=9,3 rmin=8258753,289 tuples=27 cands=108 factored=0 hits=0
+GROUP cap=100000000000 prefix=9,5 cases=1 mults=60 effExp=9,5 rmin=58214137,17 tuples=2 cands=8 factored=0 hits=0
+GROUP cap=1000000000000 prefix=11 cases=1 mults=42 effExp=11 rmin=24137569 tuples=1 cands=2 factored=0 hits=0
+GROUP cap=1000000000000 prefix=13 cases=1 mults=42 effExp=13 rmin=11849 tuples=1 cands=2 factored=0 hits=0
+GROUP cap=1000000000000 prefix=13 cases=1 mults=42 effExp=13 rmin=1419857 tuples=1 cands=2 factored=0 hits=0
+GROUP cap=1000000000000 prefix=20,1,1 cases=1 mults=42 effExp=20,2,1 rmin=697,1,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000 prefix=20,3 cases=1 mults=42 effExp=20,3 rmin=4913,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000 prefix=27,2 cases=1 mults=42 effExp=27,2 rmin=289,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000 prefix=41,1 cases=1 mults=42 effExp=41,1 rmin=17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000 prefix=6,2 cases=1 mults=42 effExp=6,2 rmin=864977,697 tuples=148081 cands=592490 factored=210 hits=9
+GROUP cap=1000000000000 prefix=6,3 cases=1 mults=42 effExp=6,3 rmin=8258753,289 tuples=1967 cands=7868 factored=0 hits=0
+GROUP cap=1000000000000 prefix=6,5 cases=1 mults=42 effExp=6,5 rmin=58214137,17 tuples=106 cands=424 factored=0 hits=0
+GROUP cap=1000000000000 prefix=83 cases=1 mults=42 effExp=83 rmin=1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000000 prefix=13 cases=1 mults=35 effExp=13 rmin=83521 tuples=3 cands=6 factored=0 hits=0
+GROUP cap=1000000000000000 prefix=34,1 cases=1 mults=35 effExp=34,1 rmin=17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000000 prefix=6,4 cases=1 mults=35 effExp=6,4 rmin=3424361,17 tuples=11277 cands=45171 factored=81 hits=2
+GROUP cap=1000000000000000 prefix=69 cases=1 mults=35 effExp=69 rmin=1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=1000000000000000 prefix=9,6 cases=1 mults=35 effExp=9,6 rmin=24137569,1 tuples=91 cands=364 factored=0 hits=0
+GROUP cap=100000000000000000 prefix=10 cases=1 mults=33 effExp=10 rmin=11849 tuples=37 cands=99292 factored=99222 hits=10
+GROUP cap=100000000000000000 prefix=10,5 cases=1 mults=33 effExp=10,5 rmin=1419857,1 tuples=892 cands=3568 factored=0 hits=0
+GROUP cap=100000000000000000 prefix=21 cases=1 mults=33 effExp=21 rmin=289 tuples=1 cands=2 factored=0 hits=0
+GROUP cap=100000000000000000 prefix=32,1 cases=1 mults=33 effExp=32,1 rmin=17,1 tuples=0 cands=0 factored=0 hits=0
+GROUP cap=100000000000000000 prefix=65 cases=1 mults=33 effExp=65 rmin=1 tuples=0 cands=0 factored=0 hits=0
+RESULT mult=33 status=FOUND s=28822504715872107 facs=17^10*137^2*21954982220057297 hits=9
+HIT mult=33 s=28822504715872107 facs=17^10*137^2*21954982220057297
+HIT mult=33 s=31560544590376341 facs=17^10*73^2*92715862565097809
+HIT mult=33 s=32116958906900265 facs=17^10*89^2*64595104478557577
+HIT mult=33 s=32898844382579985 facs=17^10*73^2*100745661318319673
+HIT mult=33 s=33580570478626239 facs=17^10*41^2*332750879779028441
+HIT mult=33 s=72089765807308545 facs=17^10*137^2*137346273709667993
+HIT mult=33 s=74247199438483467 facs=17^10*41^2*1626684118784344913
+HIT mult=33 s=74690397938887755 facs=17^10*73^2*519271649932323473
+HIT mult=33 s=95632542576751967 facs=3^2*11^2*17^10*89^2*525913474598137
+RESULT mult=35 status=FOUND s=674227909592904 facs=2^3*17^6*41^4*833094965771017 hits=2
+HIT mult=35 s=674227909592904 facs=2^3*17^6*41^4*833094965771017
+HIT mult=35 s=962740117167312 facs=2^3*17^6*41^4*1698631588494241
+RESULT mult=42 status=FOUND s=158512925985 facs=17^6*41^2*569*1088318113 hits=9
+HIT mult=42 s=158512925985 facs=17^6*41^2*569*1088318113
+HIT mult=42 s=354099647592 facs=2^3*17^6*41^2*132137*2923313
+HIT mult=42 s=364454664693 facs=17^6*73^2*761*1356947737
+HIT mult=42 s=566148191257 facs=3^2*17^6*89^2*673*276776449
+HIT mult=42 s=740563244127 facs=17^6*281^2*20873*13785841
+HIT mult=42 s=767141728320 facs=2^3*17^6*41^2*281*6451989689
+HIT mult=42 s=948535559355 facs=17^6*89^2*787777*5973521
+HIT mult=42 s=962728449927 facs=17^6*41^2*46817*487913449
+HIT mult=42 s=984883717545 facs=17^6*41^2*89*268607829073
+RESULT mult=56 status=FOUND s=9098353151 facs=3^4*17^6*41*73*881*16057 hits=2
+HIT mult=56 s=9098353151 facs=3^4*17^6*41*73*881*16057
+HIT mult=56 s=87915638083527687 facs=17^13*401*133649*14560832329
+RESULT mult=60 status=FOUND s=10105964463 facs=17^4*97^2*449*617*469121 hits=70
+HIT mult=60 s=10105964463 facs=17^4*97^2*449*617*469121
+HIT mult=60 s=10235241003 facs=17^4*41^2*89*281*29835713
+HIT mult=60 s=13177866843 facs=17^4*97^2*257*4337*198257
+HIT mult=60 s=13621363353 facs=17^4*41^2*2593*5209*97841
+HIT mult=60 s=16721328789 facs=17^4*41^2*401*1801*2757529
+HIT mult=60 s=20097400683 facs=17^4*41*73^2*641*34529993
+HIT mult=60 s=21093072153 facs=17^2*41^4*1097*21577*23017
+HIT mult=60 s=21186347481 facs=17^4*41^2*89*5153*6971057
+HIT mult=60 s=22320729703 facs=3^2*17^4*41^2*3769*4337*24121
+HIT mult=60 s=22461128504 facs=2^3*3^2*17^4*41^2*401*2897*42961
+HIT mult=60 s=22767901137 facs=17^4*73^2*89*281*46570217
+HIT mult=60 s=24743955365 facs=3^2*17*41^4*73*97^2*2061793
+HIT mult=60 s=25695660239 facs=3^2*17^4*41^2*2273*11353*20249
+HIT mult=60 s=25971098529 facs=17^4*41^2*137*193*181693489
+HIT mult=60 s=28795625675 facs=3^6*17^4*41^2*89*1201*75793
+HIT mult=60 s=31025455365 facs=17^4*41^2*241*144577*196769
+HIT mult=60 s=31296536787 facs=17^2*41^4*113*1049*10118249
+HIT mult=60 s=33753181672 facs=2^3*3^2*17^4*41*73^2*19417*44657
+HIT mult=60 s=34148472597 facs=17^4*41*113^2*3169*8415577
+HIT mult=60 s=34307176465 facs=3^4*17^4*241*353^2*1097*5281
+HIT mult=60 s=34831855387 facs=3^2*17^4*41*97*193^2*10895441
+HIT mult=60 s=36079812201 facs=17^4*41^2*113*16481*4978553
+HIT mult=60 s=37758932353 facs=3^2*17^4*73^2*761*18049*25913
+HIT mult=60 s=37764597813 facs=17^4*41^2*97*641*163371601
+HIT mult=60 s=39465934551 facs=17^4*41^2*97*1321*86577857
+HIT mult=60 s=41150720163 facs=17^4*41^2*193*577*108307457
+HIT mult=60 s=42184877185 facs=3^2*17^4*41*89^2*9041*806297
+HIT mult=60 s=42201506823 facs=17^2*41^4*97*13417*1675697
+HIT mult=60 s=43040132225 facs=3^2*17^4*97^2*1297*2441*82729
+HIT mult=60 s=53148664887 facs=17^4*193*257^2*7993*331937
+HIT mult=60 s=53345106279 facs=17^4*113^2*449*13649*435401
+HIT mult=60 s=54902605887 facs=17^4*41*241^2*56569*267913
+HIT mult=60 s=56021801255 facs=3^2*17^4*41^2*257*521*18549721
+HIT mult=60 s=56380941555 facs=17^4*233^2*4201*10009*16673
+HIT mult=60 s=56799618360 facs=2^3*17^4*89*1361*2393^2*6961
+HIT mult=60 s=58824167400 facs=2^3*17^4*73^2*409*19073*124577
+HIT mult=60 s=58938130889 facs=3^4*17^2*41^4*2441*4481*4801
+HIT mult=60 s=59094023751 facs=17^4*19^2*41^2*73*18089*52177
+HIT mult=60 s=61030889709 facs=17^4*601^2*1009*3593*34057
+HIT mult=60 s=63355098129 facs=17^4*137^2*601*1289*3305209
+HIT mult=60 s=65563560411 facs=17^4*41^2*89*177889*1933849
+HIT mult=60 s=70091767893 facs=17^2*41^4*137*1289*34066481
+HIT mult=60 s=70841419443 facs=17^4*73^2*257*12457*3521977
+HIT mult=60 s=72541739961 facs=17^4*89*113^2*97649*567761
+HIT mult=60 s=72864298063 facs=3^2*17^4*41^2*457*4889*1880561
+HIT mult=60 s=74829881277 facs=17^4*41^2*241*3121*53024417
+HIT mult=60 s=76807658557 facs=3^2*17^4*113^2*601*19457*52561
+HIT mult=60 s=76897694195 facs=3^2*17^4*89^2*313*769*4126081
+HIT mult=60 s=79873046299 facs=3^2*17^4*41^2*1009*2633*1900433
+HIT mult=60 s=81990220128 facs=2^3*17^4*41^2*2377*16481*152777
+HIT mult=60 s=83113410536 facs=2^3*3^2*17^4*41^2*313*36017*60617
+HIT mult=60 s=83975778829 facs=3^2*17^4*41*97^2*233*104372633
+HIT mult=60 s=84236600944 facs=2^3*3^2*17^4*41^2*73*13177*729737
+HIT mult=60 s=86331391145 facs=3^2*17^4*41^2*137*1217*35376953
+HIT mult=60 s=88330215717 facs=17^4*89*769^2*1049*1692017
+HIT mult=60 s=89436715893 facs=17^4*41^2*137*233*1784809217
+HIT mult=60 s=89805530661 facs=17^4*233*241*593^2*4890217
+HIT mult=60 s=91200202563 facs=17^2*41^4*73*36793*3792017
+HIT mult=60 s=91398610215 facs=17^4*113*137^2*433*108912073
+HIT mult=60 s=92360855656 facs=2^3*3^2*17^4*89^2*97*3881*475721
+HIT mult=60 s=94430840120 facs=2^3*3^2*17^4*73^2*137*193*10523881
+HIT mult=60 s=95063859747 facs=17^4*41^2*601*24481*4374857
+HIT mult=60 s=95670542323 facs=3^4*17^4*41*113*233^2*5379001
+HIT mult=60 s=96477870277 facs=3^2*17^4*73*97^2*2617*6888857
+HIT mult=60 s=96501075147 facs=17^4*113^2*3217*20233*134153
+HIT mult=60 s=97563295225 facs=3^2*17^4*41^2*809*7433*1252721
+HIT mult=60 s=98077297427 facs=3^2*17^4*41*313*337^2*8780329
+HIT mult=60 s=98433430971 facs=17^4*41^2*641*18481*5825569
+HIT mult=60 s=99490985337 facs=17^2*41^4*193*1993*31511537
+HIT mult=60 s=99912907997 facs=3^2*17^4*97^2*233*1033*5864153
+STATS groups=54 tuples=210839 cands=959669 factored=106777 hits=92
