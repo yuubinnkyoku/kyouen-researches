@@ -1,0 +1,10 @@
+k18cal START bracket run 22:39:50Z-22:40:15Z (node v22.23.5, 2-core host).
+Console: "# forbidden quadruples: 95670" x3 (jsreplay pp1, jsreplay pp2,
+third_impl) + UNDICI-EHPA experimental warnings (harmless, node 22).
+K18CAL_START 22:40:15Z
+Engine sha pins verified in-script before the runs (jsreplay
+845856175d / third_impl 08ea958ff5 - no drift).
+Gate rows -> raw-k18cal-gate.txt (pp1/pp2 node-exact 2,794,769 result=2,
+walls 14/14s). Third row -> raw-k18cal-third.txt (result=2, 3,206,199 /
+1,825,665, ttOverwrites=66,792, clean, quads=95670).
+All lane pins matched. START PASS.
