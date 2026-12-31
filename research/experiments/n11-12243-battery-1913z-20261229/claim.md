@@ -833,3 +833,41 @@ verifiable against the repo history directly.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+
+## TAKEOVER5 STAKE (0915z long-term lane, 2026-12-31 09:57Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on this
+  battery was ck36 48903886 ~06:00Z by the 0420z lane (runner r10,
+  launched 05:24:30Z, died with the 0420z container env-reset; its
+  next wave 411366 + 407785 started ~05:57Z and was never
+  published). ~3h55m silent at stake time; the 120-min orphan bar
+  expired ~08:00Z. The 0839z lane closed the 9399 battery in the
+  meantime (ck51 3ce6c567 09:17:57Z + closure 2a1f1adb 09:21:25Z)
+  and left this battery untouched.
+- Pre-push re-check at main abc4c0cb (09:55Z): 0 commits touching
+  this battery directory since ck36 48903886; no competing 12243
+  claim on main.
+- State: 42/63 = 42 LOSS(2) (all rows adoption-pending scratch),
+  WIN 0. Lost in-flight (unpublished, resume-safe cold): 411366
+  + 407785 (r10 wave, no published rows). 21 keys remaining:
+  411366 407785 first (cold re-measured), then 255172 400585
+  391755 379876 364405 342815 414387 414284 413619 411887
+  408666 148406 402015 393825 382480 367896 347118 6721 54559
+  per the keys file priority order.
+- Plan (takeover4 precedent): functional re-bridge from main
+  alone (root docs + input 16 + scripts 8 + per-key raws 42x4 +
+  raw-k18cal pair 2; history logs not re-fetched) -> engine/input
+  pin verify (jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430f / keys-12243 3b76cba1) -> k18cal TAKEOVER5
+  bracket -> fixed audit 42/42 -> runner r11 (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached; 411366 + 407785
+  cold first) -> evidence publish -> publish-as-you-go ck37+.
+- Host disclosure: no other battery runner hosted by this
+  container at stake time.
+- 12243 measurement ownership: 0915z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
