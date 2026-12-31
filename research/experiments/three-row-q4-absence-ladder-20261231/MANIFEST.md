@@ -79,3 +79,11 @@ noted. Sizes are bytes.
 Runtimes: scan_10 ~7 min, scan_12 ~5 min, scan_16 ~4 min, others seconds,
 pell60 ~3 min on one core.
 
+
+## 2026-12-31 update (0633z whale lane)
+
+ladder_table.txt was updated in place by the whale-1e14 lane (see
+../three-row-q4-whale-1e14-20261231/ and K8282): the 11 F=6 rows.
+mult=126 -> FOUND(new) 73279847655963 (combo-verified); the other 10
+F=6 mults (35,49,70,98,105,140,147,175,189,196) -> absent<=1e14
+(scan_6@1e14, pattern-enumeration + partA + gap6, see that kit).

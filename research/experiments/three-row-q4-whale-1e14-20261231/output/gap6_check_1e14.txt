@@ -1,0 +1,7 @@
+selftest: s=146335776 reconstructed from c*p^6, mult=14 PASS
+gap6 check: Smax=100000000000000 pbound=46415 split primes in (1e4, 46415]: 878
+tested 495043 (c,p) pairs; spans found: 0
+RESULT: gap class EMPTY at Smax=100000000000000. search6@100000000000000's pmax=1e4 cap causes no missed spans;
+the F=6 ladder mults' absence bound <= 100000000000000 is now certified exhaustive (with the published scan + this check).
+
+(timing: 1.9 s; deterministic)

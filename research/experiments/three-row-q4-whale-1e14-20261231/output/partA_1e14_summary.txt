@@ -1,0 +1,28 @@
+# partA: direct factoring of search6 candidates at Smax=1e14, split primes p in [41, 1e4]
+# (the 17-progression body is whale6_patterns.js's share; gap primes (1e4, 46415] are gap6_check's)
+# run: node partA_smallprimes.js 1e14 partA_1e14.txt
+#   split primes in [41, 10000]: 294 (p <= pbound=46415 is not binding here: 1e4 cap)
+#   candidates: 44,205  (s = +-r_p mod p^6 progressions, deduplicated)
+#   all 44,205 fully factored with the engine's factorS; rows = (s, mult, D, S, factorization)
+
+## mult histogram over the 44,205 factored candidates
+0	39612
+7	1616
+8	33
+9	3
+14	1888
+16	47
+18	1
+21	21
+28	763
+32	29
+36	1
+42	17
+48	1
+56	150
+63	1
+64	4
+84	2
+112	16
+
+## rows with mult in the F=6 ladder target set {35,49,70,98,105,126,140,147,175,189,196}: 0

@@ -1,0 +1,9 @@
+# 1e12 cross-validation of the pattern-enumeration method against the naive engine
+# ref: engine search6 run at Smax=1e12 (17,314 rows), filtered to mult in {7,14,21,28,42,56,63,84} and v_17>=6
+# pat: whale6_patterns.js run at Smax=1e12 over the same test mults (patterns with max exponent in {6..9})
+# run: node compare_pat.js search6_1e12_ref.txt pat_1e12_test.txt 7,14,21,28,42,56,63,84
+ref rows (mult in {7,14,21,28,42,56,63,84}, v17>=6): 8551; pattern found: 8551; both: 8551
+only in ref: 0
+only in pattern: 0
+mult mismatches: 0
+EXACT MATCH: pattern enumeration == engine reference

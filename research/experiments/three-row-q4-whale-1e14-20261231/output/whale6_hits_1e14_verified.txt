@@ -1,0 +1,23 @@
+# mult=126 hits at Smax=1e14 — three-way verification
+# (1) pattern enumeration (whale6_patterns.js, complete 17-progression body)
+# (2) structural combo verification (combo_verify_big.js from the mult17 kit)
+# (3) naive engine window scans (search6_1e14_chunk.js, 5e10-wide windows around each hit)
+
+s=73279847655963   mult=126 D=252 S=0  s^2+8 = 17^6 * 89^2 * 409^2 * 4073 * 41222521
+s=85310712035064   mult=126 D=252 S=0  s^2+8 = 2^3 * 17^6 * 337^2 * 929^2 * 15361 * 25033
+s=90965930234367   mult=126 D=252 S=0  s^2+8 = 17^6 * 41^2 * 113^2 * 233 * 68546215249
+
+## combo verification (canonical equation, boundary, duplicate checks; combos=252, hits=126, selfConj=0)
+s=73279847655963 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=85310712035064 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+s=90965930234367 mult=126 D=252 S=0: combos=252 hits=126 losers=126 selfConj=0 -> VERIFIED
+
+## naive engine window scans (independent of the pattern method; identical rows)
+chunk 1465/2000 range [73250000000001, 73300000000000]: candidates=4163 rejectA=3284 survivors=879 rows=879
+  73279847655963	126	252	0	17^6 * 89^2 * 409^2 * 4073 * 41222521
+chunk 1706/2000 range [85300000000001, 85350000000000]: candidates=4164 rejectA=3289 survivors=875 rows=875
+  85310712035064	126	252	0	2^3 * 17^6 * 337^2 * 929^2 * 15361 * 25033
+chunk 1819/2000 range [90950000000001, 91000000000000]: candidates=4163 rejectA=3336 survivors=827 rows=827
+  90965930234367	126	252	0	17^6 * 41^2 * 113^2 * 233 * 68546215249
+
+All three routes agree on every field. First occurrence of mult=126: 73,279,847,655,963.
