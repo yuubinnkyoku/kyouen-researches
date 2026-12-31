@@ -353,3 +353,25 @@ remaining. 0 WIN rows, STOP_AT_WIN not triggered.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+
+## TAKEOVER2 stake (1110z long-term lane, 2026-12-31 12:3xZ)
+
+- Bar-expired orphan takeover: 0915z owner silent since the 10:31:46Z
+  recovery publish / r4 launch (bar 12:31:46Z); r4 died with the owner
+  sandbox (in-flight 251838 + 492927 partial rows lost again,
+  resume-safe cold). State at stake: 7/63 = 7 LOSS(2), WIN 0 done
+  keys published; REMAINING 56 keys, 251838 cold first (cross-wave
+  witness obligation: 15M gate 4/4 INDET budget-exact -> 30M battery
+  b1 result=2 node-exact 15,426,774 reproduction, per the ck4
+  disclosure).
+- This lane (1110z) already owns n11-12016 (TAKEOVER18 stake 8db604bd
+  12:23:05Z); co-hosting both batteries per the 0420z/0915z precedent.
+  Host load: 2 runners x maxpar 2 = 4 node processes, within the
+  4-parallel guideline.
+- Next: functional re-bridge (45 files), k18cal RECOVERY3 bracket,
+  fixed audit 7/7, runner r5 relaunch (251838 + 492927 cold first),
+  publish-as-you-go ck5+.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
