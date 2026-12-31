@@ -172,3 +172,31 @@ in both directions). Runner r2 alive (pid 26769); 144692
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the
 chain owner's exclusive right.
+
+## 1st-wave recovery evidence (2351z long-term lane, 2026-12-31 01:06Z)
+
+- Env-reset wave ~00:47-00:51Z wiped the local kit and
+  killed runner r2 mid-key. Published state stands: 5/63 =
+  5 LOSS(2) (ck3 1376f3f8, fetch-back verified). Lost
+  in-flight (unpublished, resume-safe cold): 144692
+  (gate pp1-pp4 done + third A running locally, all
+  unpublished) + 436472 (gate pp1 done locally,
+  unpublished).
+- Re-bridge from main alone: 53/53 files
+  git-blob-SHA-1-exact (scripts 8 + input 2 + output/raw
+  36 + root docs 7). Engine/input pins sha256-verified
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430f / keys-14711 aaf73ca0).
+- k18cal RECOVERY1 bracket PASS 01:05:11Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / 1,825,665 / 66,792 clean (rows appended to
+  the raw-k18cal pair, republished with this commit).
+- Fixed audit 5/5 PASS 0 FAIL (audit-recovery1-2351z.log).
+- Runner r3 launched 01:05:17Z (pid 25063, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; /proc verified single
+  family): 144692 + 436472 cold re-measured first.
+  Publish-as-you-go ck4+.
+- 14711 measurement ownership stays with the 2351z lane.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
