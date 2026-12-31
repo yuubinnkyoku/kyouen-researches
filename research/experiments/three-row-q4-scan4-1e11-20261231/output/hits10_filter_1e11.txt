@@ -1,0 +1,17 @@
+hits10_filter_1e11.txt — firsthand re-verification of published scan_10@1e17 against s <= 1e11
+(fast lane 0950z, session of 2026-12-31)
+
+source: research/experiments/three-row-q4-absence-ladder-20261231/output/hits_10_100000000000000000.txt
+        on main, blob SHA c0155a1d4d645029279ff36b341faca937d60dfa (GitHub file contents, this session)
+header: "s\tmult\tD\tS\tfactorization"
+total rows: 9480
+
+filter: rows with s <= 100000000000
+result: 0 rows
+
+minimum row (s sorted ascending): 2176072747695  (mult=11 D=22 S=0, 17^10 * 2348862564617)
+        2176072747695 > 1e11, so the bound is witnessed by the smallest row alone.
+
+consequence (used by gates_11.js G3neg): every span s <= 1e11 has split exponent <= 9;
+combined with the scan_4@1e11 maxf histogram (max maxf = 8), the maximum split exponent
+over ALL spans s <= 1e11 is exactly 8.

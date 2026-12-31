@@ -1,0 +1,24 @@
+engine_check_1e11.txt — modified-engine equivalence evidence (fast lane 0950z, scan_4@1e11)
+
+engine: ladder_scan_1e11.js = published ladder_scan.js (absence-ladder kit,
+three-row-q4-absence-ladder-20261231) with the single change
+TRIAL_BOUND = 100000 -> 316300 (pbound(4, 1e11) = 316227 < 316300; needed
+because maxf >= 4 spans <= 1e11 have a split prime p <= (1e22+8)^(1/4) = 316227.7).
+
+1. selftest (search11 dump, 205 rows: 104 spans + 101 rejects):
+   mismatches=0, Dcap-reject PASS, v2-reject PASS, mult17-bigint PASS -> SELFTEST PASS
+   (re-run in-session with ladder_scan_1e11.js; identical to published-engine result)
+
+2. pell60 regeneration with ladder_scan_1e11.js: table byte-identical to the
+   published pell60 table (pell60_table_published.json, absence-ladder kit)
+   -> MATCH-60/60. (pell60_table.json in this run dir = regenerated table.)
+
+3. 1e10 equivalence run (fresh dir, ladder_scan_1e11.js, cands+run):
+   hits_4_10000000000.txt and cand_4_10000000000.txt byte-identical to the
+   published 1e10 kit outputs (three-row-q4-scan4-1e10-20261231, commit 925dea50)
+   -> the TRIAL_BOUND change is behavior-preserving at Smax=1e10.
+
+4. 1e11 run (this dir): cands 2.9s (pbound=316227, 6781 split primes,
+   2,480,107 candidates), run ~285s DONE, 0 unresolved; finish gates G1-G4 ALL PASS
+   (see report_4_100000000000.txt). External gates gates_11.js ALL PASS
+   (see gates_11_output.txt).

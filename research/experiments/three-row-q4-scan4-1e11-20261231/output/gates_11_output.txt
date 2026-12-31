@@ -1,0 +1,14 @@
+PASS G5-census-cross — spans=29 factored=29
+PASS G5b-quantitative-Kmin4 — {"5":1410,"7":3,"10":1177,"15":8,"20":331,"30":2}
+PASS G3neg-maxf-le9 — max maxf = 8 (hits_10@1e17 has 0 rows <= 1e11, firsthand)
+PASS G3neg-pell14-and-s1 — pell14=14 spans (k<=14, s_14=7.4e10<=1e11)
+PASS G7-subset-1e10 — 28593 lines (incl header) checked, miss=0
+PASS G8-known-FOs — 12 FOs (incl 84@90831182509 in (1e10,1e11])
+PASS G6-sorted — rows=267719
+targets absent <= 1e11 (16): 25,37,45,50,62,67,75,90,100,112,125,135,150,180,187,200
+target FOUND mult=60 first=10105964463 D=120 S=0
+target FOUND mult=80 first=1217826685 D=160 S=0
+target FOUND mult=120 first=29951832888 D=240 S=0
+target FOUND mult=160 first=18638622897 D=320 S=0
+PASS G6-targets — absent=16 found=4
+ALL EXTERNAL GATES PASS
