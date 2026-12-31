@@ -442,3 +442,38 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER3 evidence (1455z long-term lane, 2026-12-31 15:06Z)
+
+- Functional re-bridge from main alone complete: 44/44 bridged
+  files blob-exact (root docs 3 + input 2 + scripts 9 + per-key
+  raws 7x4=28 + raw-k18cal pair 2). Pins re-verified: jsreplay
+  845856175d / third_impl 08ea958ff59c / keys-14783 be215c32 /
+  k18.csv ece228430f (MANIFEST ok on every bridged functional
+  file; claim.md and the raw-k18cal pair differ from the stale
+  START-era MANIFEST pins only by the published stake/bracket
+  appends, both verified against current main blobs).
+- k18cal RECOVERY4 bracket PASS 15:03:10Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 (walls 16/15s exclusive host);
+  third node-exact 3,206,199 ttHits 1,825,665 ttOverwrites=66,792
+  clean, identical to START / TAKEOVER / RECOVERY / RECOVERY3
+  (5th reproduction). Rows appended to the raw-k18cal pair,
+  republished with this commit (k18cal-recovery4-1455z.log).
+- Fixed audit 7/7 PASS 0 FAIL (audit-takeover3-1455z.log);
+  REMAINING 56 keys unchanged, 251838 + 492927 first.
+- Runner r6 launched 15:04:06Z (pid 3845, maxpar 2, budget
+  100000s, STOP_AT_WIN, setsid detached; 251838 legal 108 +
+  492927 legal 107 cold first, then the remaining 54 in
+  published priority order; /proc single-family verified).
+  Publish-as-you-go ck5+ on KEY_DONE; runner-log snapshot
+  republished with every ck (runner-r6-1455z.log).
+- Host disclosure: this host runs only this battery's runner r6
+  (maxpar 2) - 2 node processes on 2 cores, within the
+  ~4-parallel lane guideline.
+- 251838 cross-wave determinism witness obligation unchanged:
+  cold re-measure must reproduce the ck4 disclosure (15M gate
+  4/4 INDET budget-exact 15,000,000 -> 30M battery result=2, b1
+  node-exact 15,426,774).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
