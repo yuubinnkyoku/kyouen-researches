@@ -446,3 +446,42 @@ no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Takeover 4 (0105z, 0105z long-term lane)
+
+Ownership transfer per RELEASED-on-death: the 2112z lane made
+no publish since ck19 part2 (5569215c, 23:01:42Z), more than
+two hours before this stake; the lane bar expired 01:01:42Z.
+Repo-side liveness re-verified immediately before the stake:
+no commit touching this battery since ck19, and the owning
+container is gone, so its runner r7b died with the in-flight
+keys lost locally (resume-safe cold; no done markers for
+465828 / 452515 were published).
+
+State at takeover: 58/63 done, all LOSS(2), fixed audit 58/58
+PASS 0 FAIL (audit-ck19-2300z.log). 5 keys remaining: 465828,
+452515 (in flight at owner death, measured cold here),
+435276, 65968, 30654. Battery totals unchanged: 0 WIN, 0
+INDET-final, two 30M-battery keys (492458, 492554), two
+third-escalation keys (418253, 492568), six cross-container
+determinism witnesses, the 472347 / 480698 cross-writer
+witnesses, two cross-restart witnesses (474317, 463478).
+
+Takeover plan (protocol P1-P5 honored): bridge all
+repo-published kit files blob-exact, engine pins 4/4
+(jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
+ece228430f / keys-14672 2f54febc), k18cal TAKEOVER4 bracket,
+fixed audit 58/58, then a single runner (P3) r8 launched with
+setsid (P5) and /proc-verified (P1), maxpar 2, budget 100000s,
+STOP_AT_WIN, done-marker skip; first wave 465828 + 452515
+cold. On 63/63 the closure pipeline rehearsed by the 2112z
+lane runs: merge_raw_14672.sh -> build_verdict_14672.py ->
+k18cal END -> final audit -> closure docs.
+
+14672 measurement ownership: 0105z lane (takeover4); a
+foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
