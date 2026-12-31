@@ -1194,3 +1194,32 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+## reset recovery evidence (1555z lane) - 17:42Z
+
+- Runner-critical re-bridge from main after the ~16:50Z reset
+  wave: 76/76 files blob-exact (kit root + publish logs, input
+  keys/k18, all 8 scripts incl. sha-pinned engines jsreplay.js
+  845856175d... / third_impl.js 08ea958ff5..., and all 48 done
+  markers). DEVIATION from the 14711 full-re-bridge precedent,
+  disclosed: the 48 done keys' per-key raw files (gate/third/
+  legal/slice, ~281 files) are NOT yet re-fetched locally; they
+  are safe on main and the fixed audit will be re-run on the
+  fully re-bridged set before any ck43+ publish. Measurement
+  correctness is unaffected (engines sha-pinned, done markers
+  blob-exact so the skip logic is exact).
+- k18cal RECOVER bracket: first attempt killed at a 120s tool
+  timeout mid-third (gate pp1/pp2 rows appended node-exact
+  2,794,769 result=2, third file left empty - recorded as an
+  experimental fact); re-run completed 17:39:19Z with the full
+  bracket PASS (gate 4/4 rows node-exact, third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean, all lane pins
+  matched). Walls ~40s/pass under 4-process co-hosting.
+- Runner r16 launched 17:39:23Z (pid 31887, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached;
+  runner-r16-1740z.log). First wave 364405 + 342815 cold (the
+  two reset-lost in-flight keys, re-measured fresh-cold per
+  protocol). 15 keys remain. Host now runs both battery runners
+  r16 (12166 + 12243, 4 measure_one processes on 2 cores,
+  within the ~4-parallel lane guideline).
+- 12243 measurement ownership: 1555z lane (1258z successor); a
