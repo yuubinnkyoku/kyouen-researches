@@ -1949,3 +1949,32 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck47 (0339z lane, 05:33Z) - RESULTS
+
+- +314794 LOSS(2) @15M standard clean (r28 cold):
+  gate pp1-pp4 node-exact 6,366,829 4/4 result=2,
+  third A/B @15M pair-identical result=2 nodes 7,529,036
+  ttHits 3,875,132 clean, legal 111==111. KEY_DONE
+  05:28:20Z capres=15000000 res15=2.
+- +243809 LOSS(2) @30M cap-escalation clean (r28 cold):
+  15M pp1-pp4 all result=0 undecided (budget exhausted,
+  NOT a verdict); 30M b1-b4 node-exact 15,166,955 4/4
+  result=2, third A/B @30M pair-identical result=2 nodes
+  18,572,725 ttHits 8,678,428 clean, legal 114==114.
+  KEY_DONE 05:30:33Z capres=30000000 res15=0.
+- Fixed audit 55/55 PASS 0 FAIL (audit-ck47-0339z.log).
+  -> 55/63 = 44 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 2 LOSS(2) @30M cap-escalation
+  (320623/243809) + 8 LOSS(2) @15M third-escalation
+  records (280001/282898/259487/323308/322771/321644/
+  233597/238725), WIN 0.
+- Runner r28 continues: 315891 + 316845 in flight
+  (launched 05:28:20Z / 05:30:33Z). 8 keys remain.
+  Publish-as-you-go.
+- 9399 measurement ownership stays 0339z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
