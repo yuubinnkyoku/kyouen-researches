@@ -652,3 +652,26 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## ck18 (0510z lane, 2026-12-31 06:04Z) - 22/63
+
+- +391488 LOSS(2) @15M standard clean: gate 4/4 node-exact
+  10,095,730, third A/B pair-identical clean, legal 115,
+  KEY_DONE 06:01:51Z. +393578 LOSS(2) @15M standard clean:
+  gate 4/4 node-exact 8,743,351, third A/B pair-identical
+  clean, legal 109, KEY_DONE 06:00:28Z.
+- Fixed audit 22/22 PASS 0 FAIL (audit-ck18-0510z.log);
+  REMAINING 41, next 370869 + 373980 (in flight, r9).
+- r10 false-start disclosure (see kit log ck18 section): a
+  /proc scan bug misread r9 as dead; duplicate runner r10
+  (pgid 10594) lived ~10s and was killed before completing
+  any pass. No raw rows from r10; slice logs NUL-stripped
+  with r10 probe lines retained as evidence;
+  runner-r10-0510z.log published. r9 (pid 9716) is the only
+  runner family (pgid-verified).
+- Battery cumulative: 22/63 = 22 LOSS(2), WIN 0, INDET-final
+  0; 30M battery keys 1 (337910); third-escalation keys 0.
+- 12166 measurement ownership: 0510z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
