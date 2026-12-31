@@ -1860,3 +1860,39 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## 57th-wave recovery (0339z lane, 04:55Z) - EVIDENCE
+
+- Env reset ~04:40Z wiped the sandbox and killed runner
+  r27 (launched 03:58:29Z). Wave-lost unpublished: 248747
+  (fully measured, KEY_DONE 04:32:32Z local, gate 4/4
+  node-exact 7,557,765 result=2, third A/B pair-identical
+  9,026,666 result=2 - never published, resume-safe cold;
+  its r28 re-measure will be the first publication of this
+  key, 321644 takeover15 precedent) + 243809
+  (cap-escalation in progress: 15M pp1/pp2 result=0
+  nodes 15,000,000 INDET locally, unpublished) + 313561
+  (early gate, unpublished). 51/63 state intact on main
+  (through ck44).
+- Re-bridge 226/226 git-blob-SHA-1-exact (root docs 6 +
+  input 3 + scripts 11 + per-key raws 204 + raw-k18cal
+  pair 2; history logs not re-fetched). Engine pins
+  sha256-verified: jsreplay 845856175d, third_impl
+  08ea958ff59c, k18.csv ece228430f, keys-9399 5800cd56.
+- k18cal RECOVERY57-0339Z bracket PASS 04:52:13Z: gate
+  pp1/pp2 node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (k18cal-recovery57-0339z.log; rows appended to the
+  published raw-k18cal files).
+- Fixed audit 51/51 PASS 0 FAIL (audit-recovery57-0339z.log);
+  REMAINING 12 keys.
+- Runner r28 launched 04:54:09Z (pid 18460, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; 243809 + 248747 cold
+  first; single instance /proc-verified: 1 slice + 2
+  measure_one workers).
+- 9399 measurement ownership stays 0339z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
