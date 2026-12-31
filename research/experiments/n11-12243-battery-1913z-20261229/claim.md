@@ -501,3 +501,40 @@ budget 100000s, STOP_AT_WIN, 414374 + 414108 cold first).
 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Takeover 3 (0145z, 0105z long-term lane)
+
+Ownership transfer per RELEASED-on-death: the 1411z lane
+(takeover2 owner) last published the 51st-wave recovery note
+at 15:11Z on 2026-12-30 and has made no publish for more
+than ten hours since; its r7 recovery plan was never
+executed (no bridge, bracket, audit or runner evidence
+after the note). The lane bar expired long ago; a final
+repo-side liveness check immediately before this stake
+showed no commit touching this battery since the recovery
+note. The 1411z container is gone; 414374 + 414108 were
+lost in flight (resume-safe cold, no done markers
+published).
+
+State at takeover: 28/63 done, all LOSS(2), WIN 0, 0 INDET,
+fixed audit 28/28 PASS 0 FAIL (audit-ck25-1411z.log). 35
+keys remaining; first wave 414374 + 414108 cold (the
+51st-wave in-flight losses).
+
+Takeover plan (protocol P1-P5 honored): bridge all
+repo-published kit files blob-exact, engine pins 4/4
+(jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
+ece228430f / keys-12243 per MANIFEST), k18cal TAKEOVER3
+bracket, fixed audit 28/28, then a single runner (P3) r7
+launched with setsid (P5) and /proc-verified (P1), maxpar 2,
+budget 100000s, STOP_AT_WIN, done-marker skip. Per-key
+publish-as-you-go from the first KEY_DONE; batching
+prohibited.
+
+12243 measurement ownership: 0105z lane (takeover3); a
+foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
