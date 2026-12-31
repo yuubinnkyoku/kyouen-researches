@@ -1097,3 +1097,25 @@ is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## reset recovery evidence (1555z lane) - 17:23Z
+
+- Re-bridge from main after the ~16:50Z reset wave: 288/288 files
+  blob-exact (directory-listing blob SHAs vs local git blob
+  SHA-1, including scripts/jsreplay.js sha256 845856175d... and
+  scripts/third_impl.js sha256 08ea958ff5... - the engines are
+  byte-exact via the contents tooling, no local artifacts
+  needed).
+- k18cal RECOVER bracket PASS 17:22:43Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 (raw-k18cal-gate.txt now 26 rows), third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean - all
+  lane pins matched (audit-recover-1722z.log: fixed audit 38/38
+  PASS 0 FAIL on the re-bridged raws).
+- Runner r16 launched 17:22:48Z (pid 25524, maxpar 2, STOP_AT_WIN,
+  budget 100000s, setsid detached; runner-r16-1712z.log). First
+  wave 413800 + 413839 cold (the two reset-lost in-flight keys,
+  re-measured fresh-cold per protocol). 25 keys remain.
+- 12166 measurement ownership: 1555z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
