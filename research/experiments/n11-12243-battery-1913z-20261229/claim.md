@@ -538,3 +538,33 @@ RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Takeover 3 evidence (0150z, 0105z long-term lane)
+
+Bridge complete before any new measurement: all 209
+repo-published kit files fetched and verified git-blob-exact
+(208/209 against the pre-stake listing; claim.md matches its
+post-stake main blob 1d210d9f, the only intentional
+difference). Engine pins 4/4: jsreplay 845856175d /
+third_impl 08ea958ff5 / k18.csv ece228430f / keys-12243
+3b76cba1 (MANIFEST match). k18cal TAKEOVER3 bracket PASS
+01:46:39Z (gate pp1/pp2 node-exact 2,794,769 result=2 x2,
+walls 14/15s; third 3,206,199 / 1,825,665 / ttOverwrites
+66,792 clean). Fixed audit 28/28 PASS 0 FAIL
+(audit-takeover3-0105z.log; REMAINING 35 keys, first wave
+414374 + 414108).
+
+Runner r7 (P3 single runner, /proc-verified pid 49061,
+setsid per P5): SLICE_START 01:46:43Z, budget 100000s,
+maxpar 2, STOP_AT_WIN, done-marker skip; first wave 414374 +
+414108 cold (the 51st-wave in-flight losses). Per-key
+publish-as-you-go from the first KEY_DONE; batching
+prohibited.
+
+12243 measurement ownership: 0105z lane (takeover3); a
+foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
