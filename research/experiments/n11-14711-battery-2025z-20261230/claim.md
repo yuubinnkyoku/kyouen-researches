@@ -154,3 +154,21 @@ owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## Checkpoint 3 (2351z long-term lane, 2026-12-31 00:36Z)
+
+5/63 done, all LOSS(2), fixed audit 5/5 PASS 0 FAIL. New:
+251624 {9399, 14711} p374 (in-band dual): gate pp1-pp4
+node-exact 8,097,663 result=2 4/4 @15M, third A/B
+pair-identical result=2 nodes 9,688,095 / ttHits
+4,760,592 / ttOverwrites 5,493,793 clean, legal 108=108,
+KEY_DONE 00:35:03Z - standard clean @15M. 0 WIN rows,
+STOP_AT_WIN not triggered. Cross-kit determinism note:
+when the 9399 kit (2219z lane, in flight) reaches 251624,
+its rows must reproduce these byte-exact (witness expected
+in both directions). Runner r2 alive (pid 26769); 144692
++ 436472 in flight; 58 keys remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the
+chain owner's exclusive right.
