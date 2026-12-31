@@ -1784,3 +1784,48 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## Takeover16 (0339z long-term lane, 2026-12-31, 04:01Z) - STAKE + EVIDENCE
+
+- Orphan takeover: 2219z owner silent since ck43 part2
+  f5a12b81 00:12:31Z (~3h49m at stake; 120-min bar expired
+  02:12:31Z). r26 produced ck38-ck43 (318554 320011 321179
+  228149 320623) then died with 233597 + 238725 in flight
+  (the ck43 claim discloses both in flight; no raw rows
+  published, no done markers on main). Both resume-safe
+  cold.
+- Pre-push re-check: latest main 40627656 03:43:23Z (14711
+  recovery2 by the 0226z lane; 12016 recovery57 53aa57ed
+  03:43:11Z same lane); 0 commits touching the 9399 kit
+  since f5a12b81; no competing 9399 claim on main.
+- Bridge functional 218/218 git-blob-SHA-1-exact (root docs 6
+  + input 3 + scripts 11 + per-key raws 196 + raw-k18cal
+  pair 2; history logs not re-fetched, takeover2-15
+  precedent). Engine/input pins sha256-verified on the
+  bridged files: jsreplay 845856175d, third_impl 08ea958ff59c,
+  k18.csv ece228430f, keys-9399 5800cd56.
+- k18cal TAKEOVER16 bracket PASS 03:53Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (rows appended to the published raw-k18cal files; the
+  console echo was not captured, provenance note in
+  k18cal-takeover16-0339z.log, takeover14 2351z precedent;
+  the raw-k18cal pair rows are the authority).
+- Fixed audit 49/49 PASS 0 FAIL (audit-takeover16-0339z.log);
+  REMAINING 14 keys (233597 238725 243809 248747 313561
+  314794 315891 316845 317775 310823 312231 10809 233819
+  125224).
+- Runner r27 launched 03:58:29Z (pid 18255, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid; 233597 + 238725 cold first;
+  single instance /proc-verified: 1 slice + 2 measure_one
+  workers). Co-hosted with the 0226z lane's relaunched 12016
+  + 14711 runners (4 node processes; their last publish
+  03:43Z, bar to ~05:43Z): temporary 6-process overlap on 2
+  cores, disclosed here; node counts are deterministic, only
+  walls stretch.
+- 9399 measurement ownership: 0339z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
