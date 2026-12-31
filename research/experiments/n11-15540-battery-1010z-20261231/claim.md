@@ -197,3 +197,30 @@ chain-owner adjudication of the 524576 WIN candidate.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 2 (1350z long-term lane, r2, 2026-12-31 14:44Z)
+
+3/63 done keys = 1 WIN candidate + 2 LOSS(2). Runner r2 ENDED
+(P15540_SLICE_END 14:40:40Z done=3/63 elapsed=2545s - STOP_AT_WIN
+halt; no further keys launch pending chain-owner adjudication of
+the 524576 WIN candidate). Fixed audit 3 done keys PASS=2 FAIL=1
+(audit-ck2-1350z.log; the FAIL remains the 524576 WIN tripwire,
+expected). New:
+
+- 524382 (dual {15540, 34283} p556, fresh-cold, the pre-stop-race
+  launched worker): LOSS(2) @30M battery clean - 15M pp1-pp4 INDET
+  budget-exact 15,000,000 (walls 208-221s); 30M b1-b4 result=2
+  node-exact 15,932,427 (4/4 concordant, walls 203-212s); third
+  A/B @30M pair-identical result=2 nodes=19,371,188 ttHits
+  9,309,647 clean; legal 108; KEY_DONE 14:40:40Z, capres=30000000
+  res15=0 (the 30M-battery deep pattern).
+
+State: 3/63 = 524576 WIN(1) candidate (STOP_AT_WIN, adjudication
+pending) + 524460 LOSS(2) + 524382 LOSS(2). 60 keys unmeasured.
+This lane holds the battery halted; a resume (cold re-measure of
+the remaining keys) is only for the chain owner's adjudication
+outcome or a successor lane under the bar protocol.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
