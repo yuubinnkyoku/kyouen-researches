@@ -694,3 +694,41 @@ result=2 nodes 9,113,730 ttHits 4,550,839 ttOverwrites
 node-exact 9,781,813) + 414381 (r8 maxpar 2). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## TAKEOVER4 STAKE (0420z long-term lane, 2026-12-31 05:01Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on this
+  battery was ck34 c126a824 02:59:56Z by the 0105z lane (runner
+  r8; the 0105z container died with its session, r8 with it).
+  ~2h silent at stake time; the 120-min orphan bar expired
+  04:59:56Z. No r8 result published for >2h.
+- Pre-push re-check at main 79a46a33 (04:54Z): 0 commits
+  touching this battery directory since c126a824; no competing
+  12243 claim on main.
+- State: 38/63 = 38 LOSS(2) (all rows adoption-pending
+  scratch), WIN 0. Lost in-flight (unpublished, resume-safe
+  cold): 338143 (gate pp1 node-exact 9,781,813 res=0 @15M per
+  the ck34 disclosure, rows unpublished) + 414381 (no published
+  rows). 25 keys remaining: 338143 414381 first (cold
+  re-measured), then 414216 413366 411366 407785 255172 400585
+  391755 379876 364405 342815 414387 414284 413619 411887
+  408666 148406 402015 393825 382480 367896 347118 6721 54559
+  per the keys file priority order.
+- Plan (takeover3 precedent): functional re-bridge from main
+  alone (root docs 4 + input 16 + scripts 8 + per-key raws
+  38x4 + raw-k18cal pair 2 = 182 files; history logs not
+  re-fetched) -> engine/input pin verify (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430f / keys-12243
+  3b76cba1) -> k18cal TAKEOVER4 bracket -> fixed audit 38/38 ->
+  runner r9 (maxpar 2, STOP_AT_WIN, budget 100000s, setsid
+  detached; 338143 + 414381 cold first) -> evidence publish ->
+  publish-as-you-go ck35+.
+- Host disclosure: this host also runs the 14783 battery runner
+  r1 (maxpar 2, 0420z lane stake c1715782) - 4 node processes
+  on 2 cores, within the ~4-parallel lane guideline.
+- 12243 measurement ownership: 0420z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
