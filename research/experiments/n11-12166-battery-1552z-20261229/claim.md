@@ -818,3 +818,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## recovery63 (0907z lane) - env-reset wave loss + r13 relaunch (10:16Z)
+
+- Wave loss: an env-reset wave killed runner r12 at ~10:04Z
+  (~17 min of runtime, after ck22). Lost in-flight:
+  54335 (gate 4/4 done + third A done, unpublished) and
+  353064 (gate 3/4, unpublished); both resume-safe cold.
+  No done-key raws lost (ck22 0e2af32d published 09:58:46Z,
+  27/63 safe on main).
+- Re-bridge from main 0e2af32d: functional 132/132
+  git-blob-SHA-1 exact (root 4 + input 10 + scripts 8 +
+  per-key raws 108 + raw-k18cal pair 2); 80 history logs
+  skipped per the disclosed partial-bridge precedent; 0
+  stubs; engine pins re-verified (jsreplay 845856175d /
+  third_impl 08ea958ff59c / keys-12166 b10d177c).
+- Fixed audit after re-bridge: 27/27 PASS 0 FAIL
+  (audit-recovery63-0907z.log).
+- runner r13 relaunched 10:15:45Z (setsid detached,
+  maxpar 2, STOP_AT_WIN, budget 100000s): 54335 + 353064
+  cold first.
+- Battery state: 27/63 = 27 LOSS(2), WIN 0; 36 keys
+  remain. 12166 measurement ownership: 0907z lane; a
+  foreign publish triggers yield. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
