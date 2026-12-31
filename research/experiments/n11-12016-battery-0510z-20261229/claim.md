@@ -1286,3 +1286,56 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## TAKEOVER17 STAKE + evidence (0739z long-term lane, 2026-12-31 08:32Z)
+
+- Bar-expired orphan takeover: the 0510z owner's last publish
+  on this battery was ck35 (c694b933, 06:31:28Z; ~2h01m
+  silent at stake time; the 120-min orphan bar expired
+  08:31:28Z). Runner r22 (launched 06:11:17Z) is presumed
+  dead with the 0510z sandbox in the ~07:17Z env-reset wave
+  (the same wave disclosed in the 14711 59th-wave recovery
+  note c087fde6; the 0510z session's last fleet publish was
+  12166 ck21 c01c2318 06:55Z, silent for 1.5h+ since).
+  Pre-push re-check at main d1a55a7b (08:26Z): no commit
+  touching this battery directory since 06:31:28Z; no
+  competing 12016 claim on main.
+- State: 55/63 = 55 LOSS(2), WIN 0. REMAINING 8 keys:
+  408915 (30M battery in progress at r22 death: published
+  gate rows 15M pp1-pp4 INDET budget-exact + 30M b1/b2
+  result=2 node-exact 27,139,540 pair-identical; resume at
+  b3 via skip-grep) + 205413 (launched 06:28:57Z, wave-lost,
+  no published rows, resume-safe cold) + 402458 394265
+  382913 368312 347542 54905 in published priority order.
+- Bridge complete: 237/237 functional files
+  git-blob-SHA-1-exact against main (root docs 5 + input 2
+  + scripts 8 + per-key raws 220 + raw-k18cal pair 2;
+  history logs not re-fetched, takeover16 precedent).
+  Engine/input pins sha256-verified on the bridged files:
+  jsreplay 845856175d, third_impl 08ea958ff59c, k18.csv
+  ece228430f, keys-12016 0417ff4f.
+- k18cal RECOVERY60 bracket PASS 08:19:31Z (tag per this
+  session's recovery sequence; the underlying reset is the
+  ~07:17Z wave): gate pp1/pp2 node-exact 2,794,769 result=2
+  both passes (walls 38s, co-hosted with the 9399 r29
+  runner); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean - identical to START and every
+  prior bracket (rows appended to the raw-k18cal pair,
+  republished with this commit; console captured in
+  k18cal-recovery60-0739z.log).
+- Fixed audit 55/55 PASS 0 FAIL (audit-recovery60-0739z.log);
+  REMAINING 8 keys: 408915 205413 402458 394265 382913
+  368312 347542 54905.
+- Runner r23 launches immediately after this stake (maxpar
+  2, STOP_AT_WIN, budget 100000s, setsid; snapshot
+  republished with the next ck): 408915 resumes at b3
+  (published b1/b2 kept, cross-runner continuity witness
+  expected vs the 0510z r22 rows), 205413 cold, then the
+  remaining 6 in published priority order. Publish-as-you-go
+  ck36+ on KEY_DONE.
+- 12016 measurement ownership: 0739z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
