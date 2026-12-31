@@ -1,9 +1,9 @@
 ---
 id: K8355
-title: "CAPS クロス除数問題 m=4 行: d=2 側 L(39)=(39,1) は32例目の有限 v 位相転移で境界 v=4 が21回目の反復 — v ∈ [2,3] で有限退出 e(v)=90,240、v ≥ 4 で永不退出 (定理EXITL39-P)、VSTAR-A 予測 v*(39)=v_A(39)=4 が26連続命中で有限類2個が21回連続維持、**a=38..39 は a=23..24 以来の2年連続安定年 (前面イベントなし・全前面・全等号集合が前年比不変)**、**m(3)=36=a−3 は a=38 初停滞 (35) の停滞明けで m(3) が a−3 ラインで成長再開 (2010z K8352 オフセット模型どおり)**、e(2)=90 (+3・非グリッチ年・a=38 グリッチ (+2) の次は通常増分に復帰)、e(3)=240 (+6・K8348 L6-PAIR 周期5則どおり 39≡4 mod 5・遷移帯は a=38 のみで解消)、m(2)=32 (両 L3 則一致)、退化域 tv ≤ 37 は a−2=37 素数で0点成長の41点維持 (全点 t ≤ 18 < e(2) で below engine 直接確認・K8334 DEGEN-GROWTH)、**シリーズ初の全予測確認年 (2005z claim の全項目が precheck で PASS・a=38 は m(3) 予測が REFUTED)**"
+title: "CAPS クロス除数問題 m=4 行: d=2 側 L(39)=(39,1) は32例目の有限 v 位相転移で境界 v=4 が21回目の反復 — v ∈ [2,3] で有限退出 e(v)=90,240、v ≥ 4 で永不退出 (定理EXITL39-P)、VSTAR-A 予測 v*(39)=v_A(39)=4 が26連続命中で有限類2個が21回連続維持、**a=38..39 は a=23..24 以来の2年連続安定年 (前面イベントなし・全前面・全等号集合が前年比不変)**、**m(3)=36=a−3 は a=38 初停滞 (35) の停滞明けで m(3) が a−3 ラインで成長再開 (2010z K8352 オフセット模型どおり)**、e(2)=90 (+2・グリッチ年・a=38..39 は a=25..26 以来2度目の連続グリッチ・a=39 は a=25 以来初の奇数年グリッチ)、e(3)=240 (+6・K8348 L6-PAIR 周期5則どおり 39≡4 mod 5・遷移帯は a=38 のみで解消)、m(2)=32 (両 L3 則一致)、退化域 tv ≤ 37 は a−2=37 素数で0点成長の41点維持 (全点 t ≤ 18 < e(2) で below engine 直接確認・K8334 DEGEN-GROWTH)、**シリーズ初の全予測確認年 (2005z claim の全項目が precheck で PASS・a=38 は m(3) 予測が REFUTED)**"
 kind: proposition
 status: proved
-topics: [caps-counting-class-theory, cross-divisor-problem, m4-row, below-tier, universal-theorem, phase-transition, never-exit, ladder-family, boundary-repeat, vstarA-prediction-confirmed, stable-year-second-consecutive-pair-since-a23-24, m3-stall-exit-a3-line-resumes-growth, e2-non-glitch-year, e3-l6pair-period5-regime-transition-band-resolved-at-a38, m2-both-l3-laws-agree, degenerate-region-zero-growth-prime-a-minus-2, first-fully-confirmed-claim-year, a40-lead-structure-v37-coeff-a-minus-7, adapt-protocol-t1-coefficient-sign-flip-lesson, env-reset-recovery-reproducibility]
+topics: [caps-counting-class-theory, cross-divisor-problem, m4-row, below-tier, universal-theorem, phase-transition, never-exit, ladder-family, boundary-repeat, vstarA-prediction-confirmed, stable-year-second-consecutive-pair-since-a23-24, m3-stall-exit-a3-line-resumes-growth, e2-glitch-year-consecutive-pair-since-a25-26, e3-l6pair-period5-regime-transition-band-resolved-at-a38, m2-both-l3-laws-agree, degenerate-region-zero-growth-prime-a-minus-2, first-fully-confirmed-claim-year, a40-lead-structure-v37-coeff-a-minus-7, adapt-protocol-t1-coefficient-sign-flip-lesson, env-reset-recovery-reproducibility]
 relations:
   - extends K8287
   - extends K8292
@@ -77,7 +77,7 @@ scope: |
   境界 v=4 が21回目の反復 — 有限類 v ∈ [2,3] の2個が21回連続で維持**
   (v*(a) = v_A(a) 予想の支持は32インスタンス (a=8..39) に)。位相境界 v=4 は
   t⁴⁰ 主導係数 A40(v) = 2v³(v+1)³⁵−(v+1)³⁸−v³⁸ の符号反転の最小 v と
-  厳密一致 (A40(3) = −-11,807,267,058,891,786,026,329 < 0、A40(4) =
+  厳密一致 (A40(3) = −11,807,267,058,891,786,026,329 < 0、A40(4) =
   +8,655,591,273,294,196,760,565,239 > 0)。
   **a=39 は2年連続の安定年 (grade: observation・前面イベントなし)**:
   **a=38..39 は a=23..24 以来の安定ペア** (K8331 FRONT-DEPTH 閉形式
@@ -101,8 +101,11 @@ scope: |
   **d_2 等号集合は {4,5} を維持 (3年目)**・d_3 の等号は v=4 のみ (5年目) —
   すべての等号集合が前年比不変 (2年連続安定年の別表現)。Num(4,2) = Num(4,3) = 0 は
   両方等号から単一交叉を播種。
-  (ii) **e(2) = 90 (+3・非グリッチ年)** — a=38 のグリッチ (+2) の次は通常増分 (+3) に復帰
-  (列 (a=34..39) 81, 83, 86, 88, 90)。
+  (ii) **e(2) = 90 (+2・グリッチ年)** — a=38 に続き +2 で a=25..26 以来2度目の連続グリッチ
+  (a=39 は a=25 以来初の奇数年グリッチ) (列 (a=35..39) 81, 83, 86, 88, 90)。
+  【errata 2026-12-31: 初出は「+3・非グリッチ年」と誤記 — 年次系列の決定論的再計算
+  (build_NumL_a(8..40)・L(40) 出版 K8357 と同時の errata) で a=39 の増分は +2 と確定。
+  e(2)=90 の値と定理EXITL39-P には無影響】
   (iii) **e(3) = 240 (+6)** — K8348 L6-PAIR 周期5則どおり (39 ≡ 4 mod 5)。**a=38 の遷移帯
   (+7 交互) は a=38 のみで解消し周期5レジームに復帰** (K8351 の「a=43 から」見立てより
   4年早い確定・年次スイープ a=8..80 で a=39..48 が周期5則に一致済み)。最終逐次比
@@ -175,7 +178,7 @@ evidence: |
 
 # K8355: CAPS m=4 行 L(39)=(39,1) は32例目の有限 v 位相転移で境界 v=4 が21回目の反復 — a=38..39 は a=23..24 以来の2年連続安定年、m(3)=36 は停滞明け (2010z K8352 オフセット模型どおり)、シリーズ初の全予測確認年
 
-d=2 側39図形目。32例目の位相転移: v ∈ [2,3] のみが有限退出 e(v) = 90, 240 を持ち、**v ≥ 4 では退出が存在しない**。**K8310 定理VSTAR-A の予測 v*(39) = v_A(39) = 4 が26例連続の命中で境界 v=4 が21回目の反復** — 有限類 v ∈ [2,3] の2個が21回連続で維持され、v*(a) = v_A(a) 予想の支持は32インスタンス (a=8..39) に。t⁴⁰ 主導係数 A40(v) = 2v³(v+1)³⁵−(v+1)³⁸−v³⁸ の正負反転 (A40(3) = −-11,807,267,058,891,786,026,329 → A40(4) = +8,655,591,273,294,196,760,565,239) が転移の本体。A40(2) = −11·3³⁵−2³⁸ = −-550,347,270,966,903,721 (閉形式、全称)。
+d=2 側39図形目。32例目の位相転移: v ∈ [2,3] のみが有限退出 e(v) = 90, 240 を持ち、**v ≥ 4 では退出が存在しない**。**K8310 定理VSTAR-A の予測 v*(39) = v_A(39) = 4 が26例連続の命中で境界 v=4 が21回目の反復** — 有限類 v ∈ [2,3] の2個が21回連続で維持され、v*(a) = v_A(a) 予想の支持は32インスタンス (a=8..39) に。t⁴⁰ 主導係数 A40(v) = 2v³(v+1)³⁵−(v+1)³⁸−v³⁸ の正負反転 (A40(3) = −11,807,267,058,891,786,026,329 → A40(4) = +8,655,591,273,294,196,760,565,239) が転移の本体。A40(2) = −11·3³⁵−2³⁸ = −550,347,270,966,903,721 (閉形式、全称)。
 
 **a=39 は2年連続の安定年** — 前面イベントが1つも発生せず (**a=38..39 は a=23..24 以来の安定ペア**)、v=2 9レベル・v=3 6レベル・v=4 4重点・v=5 3重点・v=6 二点・v=7 播種 (7年目)・v=8 播種 (3年目・3例目の v=8 インスタンス年)・v=9 空の全前面と d_0..d_3 の全等号集合が前年比不変。**K8331 (定理FRONT-DEPTH) との接続**: 前面データ (v=2..9 で 9, 6, 4, 3, 2, 1, 1, 0) は閉形式 depth(v,39) = max(0, 1+⌊(34−4v)/(v+1)⌋) と完全一致。**K8334 (DEGEN-GROWTH) との接続**: 退化域 tv ≤ 37 の41点・全点 below の engine 直接確認 (a−2=37 素数で0点成長) は DEGEN-GROWTH の a=39 インスタンス。**K8348 (L6-PAIR) との接続**: e(3)=240 (+6) は周期5則の復帰年で、a=38 の遷移帯 (+7 交互) が a=38 のみで解消したことを確定 (K8351 の「a=43 から」見立てより4年早い)。**K8352 (2010z・m(3) 停滞列) との接続**: m(3)=36 は停滞明けで、オフセット模型 m(3)(a) = a−1−#stalls (停滞列 {18,38,56,74,…}) のブロック [38,55]→−1 の2年目どおり (d_36(4,3) > 0 > d_37(4,3) が a=38 の k=35 境界からの前進を目撃)。
 
