@@ -1,0 +1,15 @@
+D1 merged-gate incompleteness: rows=179/268 absent_keys=21 partial={'220534': ['pp1', 'pp2', 'pp3']} shape_confirmed=True
+
+=== 6526 closure structure summary (verified) ===
+keys: 63  csv rows: 63
+gate replay rows (per-key): 268  third rows: 126
+merged gate rows: 179 (DEFECT D1: expected 268)  merged third rows: 126
+battery keys (gate 15M INDET -> 30M LOSS): ['181287', '192714', '199027', '217595']
+third-escalation keys: []  deep: []
+third_cap dist: {30000000: 4, 15000000: 59}
+k18cal pins: gate rows=38 nodes=2794769 result=2 | third rows=19 nodes=3206199 ttHits=1825665 ttOv=66792 legal=88 clean
+all 63 keys: gate=LOSS(2) third=LOSS(2) pair=identical no-WIN-rows
+
+XCHECK RESULT: PASS=3630 FAIL=0
+NOTE: D1 (merged raw-gate-passes.txt incomplete, 179/268) is a published-artifact
+provenance defect; the verdict chain (per-key raws -> CSV) is complete and verified.
