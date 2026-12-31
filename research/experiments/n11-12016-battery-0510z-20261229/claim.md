@@ -1379,3 +1379,42 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## RECOVERY62 evidence (0839z long-term lane, 2026-12-31 10:0xZ)
+
+- Functional re-bridge complete and verified: 238/238 files
+  blob-exact vs the main listing (root docs 5 + input 2 +
+  scripts 8 + per-key raws 221 incl. gate-408915 published
+  b1/b2 + raw-k18cal pair 2); engine pins 4/4 (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430f /
+  keys-12016 0417ff4f). MANIFEST-sha256 deltas vs current
+  main are the known post-stake appends (kit log, raw-k18cal
+  pair) and the audit A30-port lineage, not drift.
+- k18cal RECOVERY62 bracket PASS 09:54:59Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 x2; third 3,206,199 /
+  ttHits 1,825,665 / ttOverwrites 66,792 clean - all pins
+  reproduced. Fixed audit 55/55 PASS 0 FAIL; REMAINING 8:
+  408915 205413 402458 394265 382913 368312 347542 54905.
+- ADVANCE DISCLOSURE (before any 408915 KEY_DONE publish):
+  audit_12016.py A60/B60 deep-trap branch port - when the
+  A30/B30 pair at 30M is itself INDET runlimit:cap (the
+  408915 30M-third deep-trap pattern), the verdict source is
+  the supplementary 60M A60/B60 pair, which must be
+  pair-identical with result == the gate result; parity with
+  build_verdict_12016.py third-INDET-at-30M-escalated-60M-supp
+  consumption. New scripts/supp60_12016.sh (A60/B60 supp
+  runner, engine-pinned, resume-safe skip-grep). Audit
+  regression 55/55 PASS after the port; synthetic positive
+  test PASS and 4 negative tests (missing A60 / A60 result
+  mismatch / A30 without runlimit / A60 not pair-identical)
+  all FAIL as designed.
+- Runner r25 launched 09:55:12Z (pid 20034, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid): 408915 b3-resume +
+  205413 cold first (legal probes 107/107 both), then 402458
+  394265 382913 368312 347542 54905. supp60 for 408915 runs
+  after its A30/B30 INDET and before its evidence publish.
+  Publish-as-you-go ck36+ on KEY_DONE.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
