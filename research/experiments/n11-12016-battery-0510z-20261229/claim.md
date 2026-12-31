@@ -1175,3 +1175,35 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## TAKEOVER14 evidence (2351z long-term lane, 2026-12-31 00:0xZ)
+
+- Bridge complete: 218/218 functional files git-blob-SHA-1-exact
+  against current main (per-key raws 54x4 = 216 +
+  raw-k18cal pair 2; scripts 8 + input 2 + root docs 5
+  also blob-exact; history audit/k18cal/runner/slice logs
+  not re-fetched, partial bridge per the takeover2-13
+  precedent). Engine/input pins sha256-verified on the
+  bridged files: jsreplay 845856175d, third_impl
+  08ea958ff59c, k18.csv ece228430f, keys-12016 0417ff4f.
+- k18cal TAKEOVER14 bracket PASS 00:06:19Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - identical to START and every prior bracket
+  (rows appended to the raw-k18cal pair; k18cal
+  console-head capture disclosed in
+  k18cal-takeover14-2351z.log).
+- Fixed audit 54/54 PASS 0 FAIL (audit-takeover14-2351z.log);
+  REMAINING 9 keys: 412014 408915 205413 402458 394265
+  382913 368312 347542 54905.
+- Runner r18 launched 00:06:30Z (pid 23592, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc scan verified
+  a single runner family: 412014 + 408915 cold first, then
+  the remaining 7 in published priority order).
+  Publish-as-you-go ck35+ on KEY_DONE; runner-log snapshot
+  republished with every ck (kit-sync lesson).
+- 12016 measurement ownership: 2351z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
