@@ -414,3 +414,31 @@ chain owner's exclusive right.
   and 484075 (launched 07:11:01Z, cold).
 - 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 recovery1: 59th wave (0630z long-term lane, 2026-12-31 07:17Z)
+
+- Env reset ~07:16:51-07:17:01Z wiped the local kit and killed runner
+  r6 mid-key. Published state stands: 6/63 = 6 LOSS(2), WIN 0
+  (ck4 fetch-back verified 6/6 blob-exact before the wave).
+- Losses (all resume-safe):
+  - 144692 (deep trap): local gate had pp1-pp4 @15M INDET +
+    b1-b4 @30M INDET budget-exact complete; partial protection 1
+    published pp1-pp4 + b1 + legal (aceb43e0). LOST unpublished:
+    b2-b4 rows (nodes=30000000 INDET budget-exact, observed
+    locally 06:54-07:16Z) and the third A/B @30M runs (in flight,
+    not started at last observation 07:16:51Z). Cold re-measure of
+    b2-b4 + third via skip-grep (pp1-pp4 + b1 + legal are on main
+    and will be skipped on re-bridge).
+  - 484075: pp1-pp2 result=2 nodes=8,843,344 node-exact observed
+    locally 07:12-07:16Z, pp3 in flight; nothing published. Full
+    cold re-measure.
+- Plan (recovery2 precedent): recovery note (this section) ->
+  functional re-bridge from main alone -> engine/input pin verify
+  -> k18cal RECOVERY bracket -> fixed audit 6/6 -> runner r7
+  (144692 resume via skip-grep + 484075 cold, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> evidence publish ->
+  publish-as-you-go ck5+.
+- 14711 measurement ownership stays with the 0630z lane.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
