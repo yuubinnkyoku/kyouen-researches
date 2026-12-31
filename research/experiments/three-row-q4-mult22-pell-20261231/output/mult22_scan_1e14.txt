@@ -1,0 +1,12 @@
+scan Smax=1.00e+14 p=[0,inf) sieveB=5.88e+5 split=12005 members46=7236890 steps46=7229736 roots46=15365354 hits=4 (70.1s)
+HIT mult=22 s=70399707668469 fac=17^10 * 75337^1 * 32632036313^1 D=44 S=0
+HIT mult=22 s=74751853163859 fac=17^10 * 6179113^1 * 448568297^1 D=44 S=0
+HIT mult=22 s=86847816566553 fac=17^10 * 1371217^1 * 2728490249^1 D=44 S=0
+HIT mult=22 s=98943779969247 fac=17^10 * 232073^1 * 20924889121^1 D=44 S=0
+constructive s=70399707668469: combos=44 hits=22 selfConj=0 -> VERIFIED
+constructive s=74751853163859: combos=44 hits=22 selfConj=0 -> VERIFIED
+constructive s=86847816566553: combos=44 hits=22 selfConj=0 -> VERIFIED
+constructive s=98943779969247: combos=44 hits=22 selfConj=0 -> VERIFIED
+JSON [{"s":"70399707668469","mult":22,"D":44,"S":0,"fac":[["17",10],["75337",1],["32632036313",1]]},{"s":"74751853163859","mult":22,"D":44,"S":0,"fac":[["17",10],["6179113",1],["448568297",1]]},{"s":"86847816566553","mult":22,"D":44,"S":0,"fac":[["17",10],["1371217",1],["2728490249",1]]},{"s":"98943779969247","mult":22,"D":44,"S":0,"fac":[["17",10],["232073",1],["20924889121",1]]}]
+(node:898) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
