@@ -506,3 +506,19 @@ chain owner's exclusive right.
   running, supp60 candidate) and 486251 (launched 07:41:54Z).
 - 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck7 (0630z long-term lane, r7): +486251 LOSS(2) @15M standard clean
+
+- KEY_DONE 07:51:14Z (cold, launched 07:41:54Z; wall 560s).
+- legal derived=110 == expected 110.
+- Gate: 15M pp1-pp4 result=2 node-exact 8,442,122.
+- Third A/B @15M pair-identical: result=2 nodes=10,011,799 ttHits
+  5,056,581 clean.
+- State: 9/63 = 9 LOSS(2) (8 @15M standard + 436472 @30M battery),
+  WIN 0. Fixed audit 9/9 PASS 0 FAIL (audit-ck7-0751z.log). All
+  rows adoption-pending scratch; verdicts NOT consumed.
+- In flight: 144692 (third A/B @30M INDET pair-identical
+  30,000,001 runlimit:cap; A30/B30 @30M running; INDET-at-30M
+  supp60 candidate) and 487122 (launched 07:51:14Z).
+- 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
