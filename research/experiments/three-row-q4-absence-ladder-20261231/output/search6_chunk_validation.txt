@@ -1,0 +1,51 @@
+search6_1e14_chunk.js validation + whale execution recipe (0510z fast lane)
+==========================================================================
+
+WHAT THE SCRIPT IS
+- s-range-chunked re-implementation of the K8270 engine's search6 candidate
+  enumeration (split primes p <= 1e4, p^6 | s^2+8), using the published
+  engine's exported factorS / multFromFac / henselRoot verbatim. Phase A
+  (inert reject) and factorS pipeline copied from the engine's search().
+- Purpose: the 1e14 whale (declared stretch (c), commit 96580bad) does not fit
+  in one 300s call; this script processes s in (Smax*idx/count, Smax*(idx+1)/count]
+  per invocation and writes search6_<Smax>_part<idx>.txt rows in the published
+  output format (s, mult, D, S, factorization).
+
+VALIDATION (byte-exact)
+- Reference: node first_occurrence.js search6 1e13  ->  172,831 rows (matches the
+  published K8270 output count and the search6_1e13_report.txt histogram).
+- Chunked: 4 chunks at Smax=1e13, merged -> diff vs reference: IDENTICAL
+  (172,831 rows, byte-exact). Chunk stats:
+    chunk 0/4 [3, 2.5e12]:               candidates=208251 survivors=43242
+    chunk 1/4 (2.5e12, 5e12]:            candidates=208252 survivors=43151
+    chunk 2/4 (5e12, 7.5e12]:            candidates=208250 survivors=43222
+    chunk 3/4 (7.5e12, 1e13]:            candidates=208250 survivors=43216
+  (survivors sum = 172,831 = published row count)
+
+WHALE EXECUTION RECIPE (Smax = 1e14)
+- Total candidates ~8.33M, ~10x the 1e13 run. Measured throughput fluctuates
+  between ~100 and ~280 us/candidate on this box (2 visible cores, effective
+  parallelism ~1; parallel chunks gave no speedup and caused 290s timeouts).
+- Use count=16 (each chunk ~520K candidates, 75-150s): run indices 2..15
+  sequentially, ONE chunk per bash call (timeout 295s). Chunk 0/8 (= 16-chunk
+  indices 0+1, s in [3, 1.25e13]) was already completed in this session:
+  1,041,254 candidates, 215,900 rows, no F=6 ladder mult above 1e13
+  (only non-forced mult 54 @ 1.0966e13, first-in-class only, not a true first
+  occurrence since mult=54 is 5-smooth-achievable).
+- Merge: cat part files in index order; rows are globally sorted since chunks
+  are s-range ordered and each chunk sorts internally.
+- Gates for the merged 1e14 result:
+  G1: rows with s <= 1e13 must equal the published 1e13 output byte-exact.
+  G2: per-mult first occurrences for s <= 1e13 must match the published report.
+  G3: any new forced-mult first occurrence must be combo-verified
+      (combo_verify_big.js) before publication.
+- Then run gap6_check.js 1e14 (covers split primes in (1e4, 46415] — the
+  correct pbound per K8280's erratum; gap6_check derives cmax exactly).
+- Publication: the merged row file (~1.9M rows, >100MB) is too large for the
+  repo; publish the analysis (histogram, first occurrences, F=6 ladder mult
+  status), chunk stats, and only the ladder-relevant rows (new first
+  occurrences, F=6 mult spans).
+
+STATUS: script validated, chunk 0/8 done, execution handed to the next run
+(environment throughput fluctuation caused repeated 290s timeouts; the whale
+remains future work as recorded in the 0510z results log).

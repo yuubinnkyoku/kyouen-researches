@@ -19,6 +19,12 @@ noted. Sizes are bytes.
   where the correct pbound is 46,415, not K8272's stated 24,117).
 - gap6_crosscheck.js — reproduces K8272's own route: verifies via Hensel
   roots that no gap prime has a progression base in [3, Smax].
+- search6_1e14_chunk.js — s-range-chunked re-run of the engine's search6 for
+  the 1e14 whale (stretch (c) of the declaration): uses the published
+  engine's factorS/multFromFac/henselRoot verbatim; validated byte-identical
+  to the engine at 1e13 (4 chunks, 172,831 rows). Execution recipe in
+  output/search6_chunk_validation.txt (16 chunks, one per call; the merged
+  row file is too large for the repo — publish analysis only).
 
 ## output/
 - selftest.txt — search11 dump reproduction (104 spans, 101 rejects, 0
@@ -51,6 +57,8 @@ noted. Sizes are bytes.
   pairs, 0 spans. Independent re-verification of K8272 (different method).
 - gap6_crosscheck_1e13.txt — Hensel-root cross-check (K8272's route):
   0 progression bases in range, PASS.
+- search6_chunk_validation.txt — chunk-runner validation (byte-identical at
+  1e13) + whale execution recipe + chunk 0/8 partial result disclosure.
 
 ## Not pushed (regenerable / reference-only)
 - cand_*.txt raw candidate lists (large), ckpt_*.json scan checkpoints,
@@ -70,3 +78,4 @@ noted. Sizes are bytes.
 4. node scripts/ladder_scan.js finish     (ladder_table.txt)
 Runtimes: scan_10 ~7 min, scan_12 ~5 min, scan_16 ~4 min, others seconds,
 pell60 ~3 min on one core.
+
