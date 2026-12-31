@@ -852,3 +852,40 @@ is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## TAKEOVER6 stake (1750z long-term lane) - 18:00Z
+
+- Bar-expired orphan takeover. The 1350z owner lane's last publish on
+  this battery is ck12 at 15:31:01Z (419408be); the 2h bar expired
+  ~17:31Z with no further publish (84+ min of silence; runner r9's
+  in-flight wave 491114 + 491474, cold-launched after 15:31Z, never
+  reached a KEY_DONE publish - the day's env-reset waves (~16:50Z /
+  ~17:00Z / ~17:30Z, disclosed by the 1555z / 1610z / 1700z lanes in
+  bac01dda / 0b39cdd8 / 16ce349e) most likely killed the 1350z
+  container). A foreign publish by the 1350z lane (or any lane)
+  triggers immediate yield; RELEASED-on-death otherwise.
+- State at takeover: 16/63 published (15 LOSS(2) + the 144692 WIN(1)
+  candidate adoption-pending, whose supp60 pattern is complete and
+  third-party xcheck-ed 130/0 by the 1555z lane, 09a0d2a8);
+  REMAINING 47. In-flight 491114 + 491474 partials are unpublished
+  and presumed lost; they will be re-measured fresh-cold
+  (resume-safe, 488737/489430 precedent at ck11).
+- Plan (established takeover protocol, 1350z TAKEOVER5 precedent
+  e1294b34/6f9e9874): functional bridge of all published kit files
+  byte-exact (root docs + input + scripts + 121 output/raw files,
+  git blob SHA-1 verified against the main listing), k18cal
+  TAKEOVER6 bracket (gate pp1/pp2 node-exact 2,794,769 result=2,
+  third 3,206,199/1,825,665/ttOverwrites 66,792 expected - 7th
+  reproduction), fixed audit 16 keys (expected PASS=15 FAIL=1, the
+  144692 WIN tripwire), runner r10 launch (maxpar 2, budget
+  100000s, STOP_AT_WIN, done-marker skip, setsid detached, first
+  wave 491114 + 491474 cold), evidence publish with fetch-back.
+- Host disclosure: the fleet currently runs 4 batteries x maxpar 2
+  (12243 / 12166 / 17118 / 23769, all actively publishing); this
+  takeover adds a 5th (14711 r10 x2) = 10 node processes, within
+  the multi-lane fleet practice observed today (up to 12).
+- 14711 measurement ownership: 1750z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
