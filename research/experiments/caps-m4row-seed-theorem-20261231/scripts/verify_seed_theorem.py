@@ -672,14 +672,60 @@ def g12():
                 n += 1
     return n, fails
 
+@gate("G13_staircase_all_rows")
+def g13():
+    """THEOREM STAIRCASE (universal, = Z-ROW + BFP, row-generalized FRONT):
+    for all v >= 2, a >= 6 with M := (a-1)//(v+1) >= 4, in the (t,k) plane:
+      (i) d_k(t, v) = 0 for every t in [4, M] and k >= 0 with t+k <= M
+          (zero triangle: Delta^k Num(t) only touches Num(t..t+k)
+           which lies inside the Z-ROW window [4, M]);
+      (ii) on the anti-diagonal t+k = M+1 (t in [4, M+1]):
+           d_k(t, v) = NumL_a(M+1, v) > 0, CONSTANT in t
+          (all terms vanish except the last: d_k(t) = Num(t+k) = Num(M+1)).
+    The t=4 column is THEOREM FRONT-DEPTH; this gate checks all rows.
+    Row t0 front = {0..M-t0} with depth M-t0+1 levels."""
+    from math import comb
+    n = 0; fails = 0
+    for a in range(6, 61):
+        num = build_NumL_a(a)
+        for v in range(2, 21):
+            M = (a - 1) // (v + 1)
+            if M < 4:
+                continue
+            bnd = Num_at(num, M + 1, v)
+            if bnd <= 0:
+                fails += 1
+                if fails <= 5:
+                    print(f"  G13 boundary sign FAIL a={a} v={v}")
+            n += 1
+            for t0 in range(4, M + 2):
+                for k in range(0, M - t0 + 1):
+                    dk = sum((-1) ** (k - j) * comb(k, j)
+                             * Num_at(num, t0 + j, v) for j in range(k + 1))
+                    if dk != 0:
+                        fails += 1
+                        if fails <= 5:
+                            print(f"  G13 zero FAIL a={a} v={v} t0={t0} k={k}")
+                    n += 1
+                k = M + 1 - t0
+                dk = sum((-1) ** (k - j) * comb(k, j)
+                         * Num_at(num, t0 + j, v) for j in range(k + 1))
+                if dk != bnd:
+                    fails += 1
+                    if fails <= 5:
+                        print(f"  G13 diagonal FAIL a={a} v={v} t0={t0}")
+                n += 1
+    return n, fails
+
 def main():
     t0 = datetime.now(timezone.utc)
     print("verify_seed_theorem.py — SEED theorem (universal) fail-closed verifier")
     print("claim: forall v>=2, a>=6:  NumL_a(4,v) = 0  <=>  a >= 4v+5")
     print("claim: forall v>=2, a>=6, M=(a-1)//(v+1)>=4:  NumL_a(M+1,v) > 0 (BFP)")
     print("claim: front of v at year a = {0..M-4} exactly (FRONT-DEPTH)")
+    print("claim: zero triangle t+k<=M + constant anti-diagonal t+k=M+1 (STAIRCASE)")
     print()
-    for fn in [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12]:
+    for fn in [g1, g2, g3, g4, g5, g6, g7, g8, g9, g10, g11, g12, g13]:
         n, fails = fn()
         status = "PASS" if fails == 0 else f"FAIL ({fails})"
         print(f"[{fn.__name__}] {n} checks -> {status}")
