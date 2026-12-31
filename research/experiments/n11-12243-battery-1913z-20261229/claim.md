@@ -611,3 +611,15 @@ node-exact 11,493,676, third phase) + 406808 (r8 maxpar 2).
 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck28 (0105z long-term lane, r8, 2026-12-31, 02:25Z): +410779
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 11,493,676 result=2; third A/B pair-identical
+result=2 nodes 13,934,283 ttHits 6,716,311 ttOverwrites
+9,739,979 clean; legal 114=114 PASS) -> 32/63 raw-published,
+32 LOSS(2), WIN 0. Cold re-measurement of the r7 wave loss
+(no done marker existed on main). Fixed audit 32/32 PASS
+0 FAIL (audit-ck28-0105z.log). In flight: 406808 (gate pp1)
++ 34102 (r8 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed;
+all rows adoption-pending scratch; WIN/LOSS adjudication is
+the chain owner's exclusive right.
