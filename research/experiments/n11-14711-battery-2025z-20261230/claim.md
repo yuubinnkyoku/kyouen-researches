@@ -116,3 +116,41 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## TAKEOVER2 evidence (2351z long-term lane, 2026-12-31 00:16Z)
+
+- Bridge complete: 42/42 files git-blob-SHA-1-exact against
+  current main (scripts 8 + input 2 + output/raw 27 incl.
+  history logs + root docs 5; claim bridged at stake).
+  Engine/input pins sha256-verified on the bridged files:
+  jsreplay 845856175d, third_impl 08ea958ff59c, k18.csv
+  ece228430f, keys-14711 aaf73ca0.
+- k18cal TAKEOVER2 bracket PASS 00:14:15Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 57/48s
+  co-hosted with the 12016 r18 runner; node counts
+  unchanged); third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean - identical to START and every
+  prior bracket across the fleet (rows appended to the
+  raw-k18cal pair, both republished with this commit;
+  full console capture in k18cal-takeover2-2351z.log).
+- Fixed audit 4/4 PASS 0 FAIL (audit-takeover2-2351z.log);
+  REMAINING 59 keys, head 251624 + 144692 (the ck2
+  in-flight pair, resume-safe cold re-measured).
+- Runner r2 launched 00:14:41Z (pid 26769, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc scan verified
+  a single runner family, 251624 + 144692 cold first, then
+  the remaining 57 in published priority order).
+  251624 is the in-band dual with 9399 (2219z lane in
+  flight): the fresh-cold re-measure here must reproduce
+  the 9399 kit's rows byte-exact when that kit reaches it
+  (cross-kit determinism witness, both directions).
+  Publish-as-you-go ck3+ on KEY_DONE; runner-log snapshot
+  republished with every ck.
+- Host disclosure: this host also runs the 12016 battery
+  runner r18 (maxpar 2) - 4 node processes on 2 cores,
+  within the ~4-parallel lane guideline.
+- 14711 measurement ownership: 2351z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
