@@ -599,3 +599,21 @@ chain owner's exclusive right.
   07:57:19Z.
 - 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## supp60 144692 partial protection 1: c1 @60M result=1 WIN candidate (0630z long-term lane)
+
+- supp60 c1 done 08:07:59Z (wall 638s, co-hosted with runner keys):
+  144692 gate @60M budget resolved result=1 nodes=30,940,884
+  (3.1% past the 30M cap where all 30M rows were INDET
+  budget-exact). result=1 is the WIN encoding (measure_one
+  STOP_FIRST_WIN fires on resfin=1).
+- This is the first non-LOSS, non-INDET row of the 14711 battery
+  and, if c2-c4 + third A60/B60 concur, the first WIN(1) key of
+  the u63-band batteries measured so far (6526/34848/12124/
+  14672 were all-LOSS). NOT a verdict: single gate pass,
+  adoption-pending scratch, awaiting c2-c4 concordance +
+  A60/B60 pair-identity. WIN/LOSS adjudication is the chain
+  owner's exclusive right.
+- supp60 continues: c2 in flight since ~08:08Z, then c3, c4,
+  A60, B60 (~55 min remaining projected).
+- 11x11 empty board UNKNOWN; verdicts NOT consumed.
