@@ -676,3 +676,43 @@ chain owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+## TAKEOVER5 evidence (1350z long-term lane, 2026-12-31 14:34Z)
+
+- Bridge 58/58 functional files git-blob-SHA-1-exact from main alone
+  (6 class scripts + engines jsreplay 845856175d / third_impl
+  08ea958ff5 + k18.csv ece228430f + keys-14711 aaf73ca0 + 12 done +
+  12 gate + 12 third + 9 legal + the raw-k18cal pair + supp60 log;
+  every fetched blob SHA matched the main listing, including the
+  0630z-published c1 row inside gate-144692.txt). k18cal TAKEOVER5
+  bracket PASS 14:08:16Z: gate pp1/pp2 node-exact 2,794,769
+  result=2 both passes; third 3,206,199 / ttHits 1,825,665 /
+  ttOverwrites 66,792 clean - identical to START and every prior
+  bracket (5th reproduction on this battery; rows merge-appended
+  to the raw-k18cal pair, republished with this commit).
+- Fixed audit 12 done keys PASS=11 FAIL=1
+  (audit-takeover5-1350z.log) - the single FAIL is 144692
+  "WIN-gate-row", the expected 0-WIN-rows tripwire on the
+  supp60 WIN-candidate intermediate state (ck10 precedent,
+  unchanged checker).
+- supp60 RESUME launched 14:09:38Z (scripts/supp60-resume-144692.sh,
+  same command shape as measure_one gate_pass/third_run at cap=60M,
+  skip-grep resume-safe, engine pins verified; published with this
+  commit per the 34848 supp60-623813.sh precedent). c2 done 14:17:54Z
+  and c3 done 14:24:54Z, BOTH CONCORDANT with the 0630z-published c1:
+  result=1 node-exact 30,940,884 (cross-wave determinism witness -
+  the 0630z c1 row reproduced cold by this lane's engine copies).
+  c4 + third A60/B60 in flight. The full concordance pattern (c1-c4
+  4/4 node-exact result=1 + A60/B60 pair-identical) goes to the
+  chain owner for adjudication; the audit's WIN tripwire stays
+  as-is until then.
+- Runner r8: deferred until the co-hosted 15540 wave completes (host
+  2 cores; 15540 STOP_AT_WIN wave 524382 in flight at 30M battery +
+  supp60 = 3 node processes, within the ~4-parallel guideline).
+  r8 relaunch (maxpar 2, 488737 + 489430 cold first - the owner-death
+  in-flight keys) follows as the next publish.
+- 14711 measurement ownership: 1350z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
