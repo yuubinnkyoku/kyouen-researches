@@ -1,0 +1,21 @@
+# mult22_scan.js v2 regression + s-cell partition verification (2026-12-31, fast lane 0330z continuation)
+# v2 changes: (1) QB14 sieve bound for {14,2} q range (isqrt(Nmax/17^14), exceeds qcap17 from Smax~1e15),
+# (2) q>1e5 loop walks when M <= Smax (first possible at Smax~8.4e14, p=17, q in (1e5,1.0945e5]),
+# (3) s-cell chunking: scan(Smax,pmin,pmax,smin,Sbound), all bounds from Sbound so every cell sees the identical pair set,
+# (4) raw Set removed from scan (diagnostic only; OOM at 12M members), hits/stats unchanged.
+# All changes are no-ops at Smax<=1e14.
+
+--- full 1e14 regression (v2) ---
+scan Smax=1.00e+14 p=[0,inf) smin=0 Sbound=1.00e+14 sieveB=5.88e+5 split=12005 members46=7236890 steps46=7229736 roots46=15365354 hits=4 (61.9s)
+HIT mult=22 s=70399707668469 fac=17^10 * 75337^1 * 32632036313^1 D=44 S=0
+HIT mult=22 s=74751853163859 fac=17^10 * 6179113^1 * 448568297^1 D=44 S=0
+HIT mult=22 s=86847816566553 fac=17^10 * 1371217^1 * 2728490249^1 D=44 S=0
+HIT mult=22 s=98943779969247 fac=17^10 * 232073^1 * 20924889121^1 D=44 S=0
+=> identical to published v1 run (members46=7236890 steps46=7229736 roots46=15365354 hits=4, same 4 HITs)
+
+--- s-cell partition test at 1e14 (Sbound=1e14 both cells) ---
+cell [0,5e13]: members46=3619516 steps46=3613844 roots46=15364488 hits=0 (43.9s)
+cell [5e13,1e14]: members46=3618417 steps46=3614849 roots46=15360908 hits=4 (43.5s)
+hits union = 4 = full run (exact); members46 sum exceeds full by 1043 = known benign root-check
+double-collection (c and M-c of partner sign classes collected twice when both <= cell Smax;
+hits dedup via Map, no correctness impact).

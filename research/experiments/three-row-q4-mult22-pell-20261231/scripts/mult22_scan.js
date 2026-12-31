@@ -8,21 +8,23 @@
 // Every mult=22 span realizes one of these 8 split-valuation multisets exactly;
 // the walks below cover each as a superset and evaluate exact mult per member.
 //
-// Walks (Smax <= 1e14 keeps s < 2^53 for the Number residue pass):
+// Walks (Smax <= 1e15 keeps s < 2^53 for the Number residue pass):
 //   {4,2,2}: 2-prime walk mod p^4*q^2 over split p <= PB4=(Nmax/(17^2*41^2))^(1/4),
 //            split q <= min(1e5, (Nmax/p^4)^(1/4)); the third prime r (exp 2) is
 //            found by the small-prime pass (r <= B_PASS) or the cofactor square
 //            test (r > B_PASS: cofactor/2^a must be a perfect square; sound
 //            because D_partial is a multiple of 15 and 15 does not divide 44,
 //            and D=45 forces all cofactor exponents even).
-//            q in (1e5, (Nmax/p^4)^(1/4)]: root checks only (M > Smax here).
+//            q in (1e5, (Nmax/p^4)^(1/4)]: walk if p^4*q^2 <= Smax (from
+//            Smax ~ 8.4e14 on, p=17), else root checks (M > Smax).
 //   {8,4}:   walk mod p^8*q^4 (root checks only at these Smax).
-//   {14,2}:  walk mod p^14*q^2 (root checks only).
-//   {21,1}:  root checks (17^21*q > Nmax at Smax<=1e14 leaves p=17, q<17: empty
+//   {14,2}:  walk mod p^14*q^2 (root checks only; sieveB covers the q bound
+//            isqrt(Nmax/17^14) via QB14).
+//   {21,1}:  root checks (17^21*q > Nmax at Smax<=1e15 leaves p=17, q<17: empty
 //            at 1e13; checked generically anyway).
 //   {10,3},{10,1,1}: walk mod p^10 (p <= (Nmax/17^3)^(1/10)), q,r via pass or
 //            FULL cofactor factorization (sound: D_partial >= 11 can reach 44).
-//   {43},{44}: p^43,p^44 <= Nmax impossible for split p>=17 at Smax<=1e14
+//   {43},{44}: p^43,p^44 <= Nmax impossible for split p>=17 at Smax<=1e15
 //            (checked generically).
 //
 // Rejections are sound: D only grows (abort D_partial > 45), inert p=3(8) with
@@ -33,8 +35,11 @@
 //   gates            — G1 (evaluate vs factorS/multFromFac on random s + known
 //                      spans), G2 (3-prime raw subset of 2-prime raw), G3 (CRT
 //                      roundtrips on sample members)
-//   scan <Smax> [pmin] [pmax] — run all walks for p in [pmin,pmax); report +
-//                      hits JSON to stdout; use p-chunks for large Smax
+//   scan <Smax> [pmin] [pmax] [smin] [Sbound] — run all walks for p in
+//                      [pmin,pmax), s in [smin, Smax]; sieve/p-bounds from
+//                      Sbound (defaults to Smax; pass the FULL Smax for
+//                      s-cells so every cell sees the identical pair set);
+//                      report + hits JSON to stdout
 //   selftest         — tiny end-to-end run at Smax=1e7 (expect 0 hits)
 
 'use strict';
@@ -197,12 +202,13 @@ function testD45(s, targetD) {
   return evaluateFull(s); // confirm exactly (mult must be 22)
 }
 
-// walk mod p^e * q^f over split primes; members s <= Smax via CRT (walk if
-// M <= Smax, else the two class roots). collect(s, p, q) per member.
-function walk2(Smax, plist, e, f, qmax, pmin, pmax, collect) {
+// walk mod p^e * q^f over split primes; members s in [smin, Smax] via CRT
+// (walk if M <= Smax, else the two class roots; pair validity uses Nmax,
+// the FULL-coverage bound, so s-cells enumerate identical pair sets).
+// collect(s, p, q) per member.
+function walk2(Smax, Nmax, plist, e, f, qmax, pmin, pmax, collect, smin = 0) {
   let steps = 0, roots = 0;
   const Sb = BigInt(Smax);
-  const Nmax = Sb * Sb + 8n;
   for (const p of plist) {
     if (p < pmin || p >= pmax) continue;
     const pe = BigInt(p) ** BigInt(e);
@@ -220,10 +226,12 @@ function walk2(Smax, plist, e, f, qmax, pmin, pmax, collect) {
           const c = crt2(sp, pe, sq, qf);
           if (M <= Sb) {
             const step = Number(M);
-            for (let s = Number(c); s <= Smax; s += step) { if (s >= 3) { steps++; collect(s, p, q); } }
+            let s0 = Number(c);
+            if (s0 < smin) s0 += step * Math.ceil((smin - s0) / step);
+            for (let s = s0; s <= Smax; s += step) { if (s >= 3) { steps++; collect(s, p, q); } }
           } else {
             roots++;
-            for (const cc of [c, M - c]) if (cc >= 3n && cc <= Sb) { roots++; collect(Number(cc), p, q); }
+            for (const cc of [c, M - c]) if (cc >= 3n && cc <= Sb && cc >= BigInt(smin)) { roots++; collect(Number(cc), p, q); }
           }
         }
       }
@@ -232,9 +240,13 @@ function walk2(Smax, plist, e, f, qmax, pmin, pmax, collect) {
   return { steps, roots };
 }
 
-function scan(Smax, pmin, pmax) {
+// Sbound: coverage bound for sieveB/Nmax/p-bounds (defaults to Smax). For
+// s-chunked runs pass the FULL Smax as Sbound in every cell so that every
+// cell enumerates the identical pair set; only the walked s-range
+// ([smin, Smax]) differs between cells.
+function scan(Smax, pmin, pmax, smin = 0, Sbound = Smax) {
   const t0 = Date.now();
-  const Nmax = BigInt(Smax) * BigInt(Smax) + 8n;
+  const Nmax = BigInt(Sbound) * BigInt(Sbound) + 8n;
   const PB4 = Math.floor(Math.pow(Number(Nmax / (17n ** 2n * 41n ** 2n)), 0.25)) + 1;
   const PB10 = Math.floor(Math.pow(Number(Nmax / (17n ** 3n)), 0.1)) + 1;
   const PB8 = Math.floor(Math.pow(Number(Nmax / (17n ** 4n)), 1 / 8)) + 1;
@@ -242,22 +254,26 @@ function scan(Smax, pmin, pmax) {
   // qcap17: largest q with q^2 <= isqrt(Nmax/17^4), i.e. the q > 1e5 root-check
   // range for p=17 must be fully sieved (qcap is maximal at p=17)
   const qcap17 = Number(isqrtBig(isqrtBig(Nmax / (17n ** 4n)))) + 1;
-  const sieveB = Math.max(PB4, PB10, PB8, PB14, qcap17, 100100, 200);
+  // QB14: {14,2} q bound at p=17, q <= isqrt(Nmax/17^14). Exceeds qcap17 once
+  // Smax^2/17^14 > (Smax^2/17^4)^(1/2), i.e. from Smax ~ 1e15 up: must sieve.
+  const QB14 = Number(isqrtBig(Nmax / (17n ** 14n))) + 1;
+  const sieveB = Math.max(PB4, PB10, PB8, PB14, qcap17, QB14, 100100, 200);
   const ALL = sievePrimes(sieveB);
   const SPLIT = ALL.filter(p => p % 8 === 1);
   const hits = new Map();
-  const raw = new Set();
   let stats = { steps46: 0, roots46: 0, members: 0 };
 
   // {4,2,2}: 2-prime walk p^4*q^2, q <= 1e5; r via pass/cofactor
-  const r46 = walk2(Smax, SPLIT, 4, 2, 100000, pmin, pmax, (s) => {
+  const r46 = walk2(Smax, Nmax, SPLIT, 4, 2, 100000, pmin, pmax, (s) => {
     stats.members++;
-    raw.add(s);
+
     const res = testD45(s, 45);
     if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
-  });
+  }, smin);
   stats.steps46 = r46.steps; stats.roots46 = r46.roots;
-  // {4,2,2} with min(q,r) > 1e5: q in (1e5, (Nmax/p^4)^(1/4)], root checks
+  // {4,2,2} with min(q,r) > 1e5: q in (1e5, (Nmax/p^4)^(1/4)], walk if M <= Smax
+  // (M <= Smax first happens at Smax ~ 8.4e14 for p=17, q just above 1e5),
+  // else root checks
   for (const p of SPLIT) {
     if (p < pmin || p >= pmax) continue;
     const pe = BigInt(p) ** 4n;
@@ -276,26 +292,39 @@ function scan(Smax, pmin, pmax) {
       const rq = henselRoot(q, 2);
       for (const sp of [BigInt(rp), pe - BigInt(rp)]) for (const sq of [BigInt(rq), q2 - BigInt(rq)]) {
         const c = crt2(sp, pe, sq, q2);
-        for (const cc of [c, M - c]) if (cc >= 3n && cc <= BigInt(Smax)) {
-          stats.roots46++;
-          const s = Number(cc);
-          raw.add(s);
-          const res = testD45(s, 45);
-          if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
+        if (M <= BigInt(Smax)) {
+          const step = Number(M);
+          let s0 = Number(c);
+          if (s0 < smin) s0 += step * Math.ceil((smin - s0) / step);
+          for (let s = s0; s <= Smax; s += step) {
+            if (s < 3) continue;
+            stats.roots46++;
+
+            const res = testD45(s, 45);
+            if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
+          }
+        } else {
+          for (const cc of [c, M - c]) if (cc >= 3n && cc <= BigInt(Smax) && cc >= BigInt(smin)) {
+            stats.roots46++;
+            const s = Number(cc);
+
+            const res = testD45(s, 45);
+            if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
+          }
         }
       }
     }
   }
   // {8,4}: both role assignments
-  walk2(Smax, SPLIT, 8, 4, Infinity, pmin, pmax, (s) => {
+  walk2(Smax, Nmax, SPLIT, 8, 4, Infinity, pmin, pmax, (s) => {
     const res = testD45(s, 45);
     if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
-  });
+  }, smin);
   // {14,2}
-  walk2(Smax, SPLIT, 14, 2, Infinity, pmin, pmax, (s) => {
+  walk2(Smax, Nmax, SPLIT, 14, 2, Infinity, pmin, pmax, (s) => {
     const res = testD45(s, 45);
     if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
-  });
+  }, smin);
   // {44}: single-prime pattern p^44
   {
     for (const p of SPLIT) {
@@ -319,10 +348,10 @@ function scan(Smax, pmin, pmax) {
     }
   }
   // {21,1}
-  walk2(Smax, SPLIT, 21, 1, Infinity, pmin, pmax, (s) => {
+  walk2(Smax, Nmax, SPLIT, 21, 1, Infinity, pmin, pmax, (s) => {
     const res = testD45(s, 44);
     if (res && res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
-  });
+  }, smin);
   // {10,3} and {10,1,1}: walk mod p^10, full cofactor factorization
   {
     for (const p of SPLIT) {
@@ -333,13 +362,15 @@ function scan(Smax, pmin, pmax) {
       for (const b of [BigInt(r), p10 - BigInt(r)]) {
         if (p10 <= BigInt(Smax)) {
           const step = Number(p10);
-          for (let s = Number(b); s <= Smax; s += step) {
+          let s0 = Number(b);
+          if (s0 < smin) s0 += step * Math.ceil((smin - s0) / step);
+          for (let s = s0; s <= Smax; s += step) {
             if (s < 3) continue;
             const res = evaluateFull(s);
             if (res.mult === 22) { if (!hits.has(s)) hits.set(s, res); }
           }
         } else {
-          for (const bb of [b, p10 - b]) if (bb >= 3n && bb <= BigInt(Smax)) {
+          for (const bb of [b, p10 - b]) if (bb >= 3n && bb <= BigInt(Smax) && bb >= BigInt(smin)) {
             const res = evaluateFull(Number(bb));
             if (res.mult === 22) { if (!hits.has(Number(bb))) hits.set(Number(bb), res); }
           }
@@ -354,12 +385,12 @@ function scan(Smax, pmin, pmax) {
     }
   }
   const sorted = [...hits.keys()].sort((a, b) => a - b);
-  console.log(`scan Smax=${Smax.toExponential(2)} p=[${pmin},${pmax === Infinity ? 'inf' : pmax}) sieveB=${sieveB.toExponential(2)} split=${SPLIT.length} members46=${stats.members} steps46=${stats.steps46} roots46=${stats.roots46} hits=${sorted.length} (${((Date.now() - t0) / 1000).toFixed(1)}s)`);
+  console.log(`scan Smax=${Smax.toExponential(2)} p=[${pmin},${pmax === Infinity ? 'inf' : pmax}) smin=${smin} Sbound=${Sbound.toExponential(2)} sieveB=${sieveB.toExponential(2)} split=${SPLIT.length} members46=${stats.members} steps46=${stats.steps46} roots46=${stats.roots46} hits=${sorted.length} (${((Date.now() - t0) / 1000).toFixed(1)}s)`);
   for (const s of sorted) {
     const h = hits.get(s);
     console.log(`HIT mult=22 s=${s} fac=${h.fac.map(([p, e]) => p.toString() + '^' + e.toString()).join(' * ')} D=${h.D} S=${h.S}`);
   }
-  return { sorted, hits, raw, stats };
+  return { sorted, hits, stats };
 }
 
 function gates() {
@@ -453,7 +484,9 @@ if (require.main === module) {
     const Smax = Number(process.argv[3]);
     const pmin = Number(process.argv[4] || 0);
     const pmax = Number(process.argv[5] || Infinity);
-    const { sorted, hits } = scan(Smax, pmin, pmax);
+    const smin = Number(process.argv[6] || 0);
+    const Sbound = Number(process.argv[7] || Smax);
+    const { sorted, hits } = scan(Smax, pmin, pmax, smin, Sbound);
     for (const s of sorted) {
       const h = hits.get(s);
       const facN = h.fac.map(([p, e]) => [p, Number(e)]);
