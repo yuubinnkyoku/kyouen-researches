@@ -968,3 +968,19 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   RELEASED-on-death if no next publish. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## ck26 (1258z lane, r14) - 34/63 (13:56Z)
+
+- +413783 LOSS(2) @15M standard clean (fresh-cold re-measure of
+  the r13 wave-lost in-flight key): gate 4/4 node-exact 8,170,786,
+  third A/B pair-identical 9,900,796 clean, KEY_DONE 13:47:29Z
+  (r14).
+- Fixed audit 34/34 PASS 0 FAIL (audit-ck26-1258z.log); REMAINING
+  29, r14 in flight (413814 gate 4/4 complete, third A/B in
+  progress; next 413849).
+- Battery cumulative: 34/63 = 34 LOSS(2), WIN 0, INDET-final 0;
+  30M battery keys 1 (337910); third-escalation keys 0.
+- 12166 measurement ownership: 1258z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
