@@ -568,3 +568,18 @@ RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck26 (0105z long-term lane, r7, 2026-12-31, 01:55Z): +414374
++414108 LOSS(2) @15M standard clean (414374: gate pp1-pp4
+4/4 fresh-cold node-exact 6,607,699 result=2; third A/B
+pair-identical result=2 nodes 8,027,961 ttHits 4,099,239
+ttOverwrites 3,833,828 clean; legal 105=105 PASS. 414108:
+gate 4/4 node-exact 7,183,193 result=2; third A/B
+pair-identical nodes 8,575,124 ttHits 4,437,984 ttOverwrites
+4,380,856 clean; legal 114=114 PASS) -> 30/63 raw-published,
+30 LOSS(2), WIN 0. Both are cold re-measurements of the
+51st-wave in-flight losses (no done markers existed on
+main). Fixed audit 30/30 PASS 0 FAIL (audit-ck26-0105z.log).
+In flight: 413065 + 410779 (r7 maxpar 2). 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
