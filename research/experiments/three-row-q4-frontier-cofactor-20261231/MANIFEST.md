@@ -30,5 +30,11 @@ Output files:
   (not republished in full; reproduction command:
   `node engine.js run "22:1e14,26:1e16,33:1e17,35:1e15,42:1e12,56:1e10,70:1e15,126:1e14" out.txt s0only`)
 
-Production outputs: appended here as groups complete, each with its full-file
-sha256 and reproduction command.
+Production outputs:
+
+- output/prod_g1_98_196_55_77_65_91.txt — sha256 aea46142f586d456563a1629d8ec6454de65902cf77ccbec83695587bb552be2 (full file, 285 HIT lines)
+  reproduction: `node engine.js run "98:1e20,196:1e20,55:1e21,77:1e24,65:1e23,91:1e27" out.txt`
+- output/verify_fo_g1.txt — constructive verification of the six new first
+  occurrences (sha256 f48f388608b1551691915313e71b8fb22e42734676c419cd048b6e438b0bad29)
+- output/verify_sympy_g1.txt — sympy factorint independent verification
+  (sha256 306ca5761f5b49c121b0a4285d09f4a3c28b32baf5acceae0855888df89c3105)

@@ -39,8 +39,39 @@ occurrences of non-target mults) are out of scope.
 
 ## Results
 
-(pending — updated as production groups complete; see output/ files and
-MANIFEST.md sha256 anchors)
+| mult | cap | result |
+|-----:|----:|--------|
+| 98 | 1e20 | **FOUND s = 995791058272539819** (first occurrence; 142 occurrences <= 1e20) |
+| 196 | 1e20 | **FOUND s = 307855245026559045** (first occurrence; 57 occurrences <= 1e20) |
+| 55 | 1e21 | **FOUND s = 36613305735431928987** (first occurrence; 29 occurrences <= 1e21) |
+| 77 | 1e24 | **FOUND s = 5414778898720711103496** (first occurrence; 14 occurrences <= 1e24) |
+| 65 | 1e23 | **FOUND s = 17053537514644568138013** (first occurrence; 9 occurrences <= 1e23) |
+| 91 | 1e27 | **FOUND s = 34623309731414550746819031** (first occurrence; 34 occurrences <= 1e27) |
+
+All six are new first occurrences: each previous ladder bound (absent <= 1e15
+for 98/196, 1e17 for 55/77, 1e19 for 65/91) is below the winner, and the
+engine enumeration is complete for s <= cap. Winner factorizations (of s^2+8):
+
+- mult 98: 17^6 · 41^6 · 11622353 · 744124688737  (D = 196, S = 0)
+- mult 196: 17^6 · 41^6 · 313 · 1042849 · 2532390521  (D = 392, S = 0)
+- mult 55: 17^10 · 41^4 · 235316967819434216993  (D = 110, S = 0)
+- mult 77: 2^3 · 17^10 · 41^6 · 382718199223720821817  (D = 154, S = 0)
+- mult 65: 17^12 · 41^4 · 176647086310364110938737  (D = 130, S = 0)
+- mult 91: 17^12 · 41^6 · 433158623413591938097427369  (D = 182, S = 0)
+
+Run stats (output/prod_g1_98_196_55_77_65_91.txt): 55 groups, 926,221 tuples,
+3,728,367 candidates, 6,778 fully factored, 285 hits; ~7 min wall.
+
+Three-way verification of all six winners (output/verify_fo_g1.txt,
+output/verify_sympy_g1.txt): engine closed form; sympy factorint
+independent factorization + closed-form recomputation (all D/S/mult match);
+constructive spanCombosBig verification with G1-G4 gates (combos = D,
+hits = mult, selfConj = S, canonical equation + bounds + distinctness for
+every hit) — all PASS.
+
+Remaining scope (49 @ 1e20; B: 51/85/102/119/153/170 @ 1e25,
+57/95/114/133/152/171/190 @ 1e27; 175 @ 1e23): executing, results appended
+here as groups complete.
 
 ## Verification gates
 
