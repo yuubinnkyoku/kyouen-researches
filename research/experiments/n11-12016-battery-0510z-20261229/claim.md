@@ -1437,3 +1437,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## TAKEOVER18 stake (1110z long-term lane, 2026-12-31 12:2xZ)
+
+- Bar-expired orphan takeover: 0839z owner silent since the 10:09:20Z
+  in-flight partial protection publish (bar 12:09:20Z). State at
+  stake: 55/63 = 55 LOSS(2), WIN 0 done keys published;
+  in-flight published: gate-408915 30M battery 4/4 node-exact
+  27,139,540 + gate-205413 15M pp1-4 INDET budget-exact; REMAINING
+  8: 408915 205413 402458 394265 382913 368312 347542 54905.
+- This lane's session so far: 9399 closure xcheck published 11:24:03Z
+  (310147b0, 126/126 ALL PASS). Env reset ~12:10-12:20Z killed this
+  lane's pre-stake local work (unpublished, resume-safe cold):
+  408915 third A/B/A30/B30 @30M all-INDET 30,000,001 runlimit:cap +
+  supp60 A60/B60 @60M result=2 node-exact 32,746,056 pair-identical
+  (matches the r24 observation node-for-node); 402458 LOSS(2) @15M
+  standard (gate 4/4 node-exact 7,840,202, third pair-identical
+  9,160,412, legal 102); 205413 30M battery b1 result=2 node-exact
+  15,478,253 (matches the deterministic expectation). These are
+  recorded as re-measure expectations (cross-wave witnesses), not
+  evidence; the re-bridge re-measures everything from published
+  raws only.
+- Next: functional re-bridge, k18cal RECOVERY64 bracket, fixed
+  audit, 408915 third+supp60 re-measure, runner r27 relaunch
+  (205413 cold first), publish-as-you-go ck36+.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
