@@ -672,3 +672,14 @@ node-exact 5,565,213, fast key) + 361029 (r8 maxpar 2).
 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+ck33 (0105z long-term lane, r8, 2026-12-31, 02:56Z): +376975
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 5,565,213 result=2; third A/B pair-identical
+result=2 nodes 6,593,725 ttHits 3,413,129 ttOverwrites
+2,404,562 clean; legal 110=110 PASS) -> 37/63 raw-published,
+37 LOSS(2), WIN 0. Fixed audit 37/37 PASS 0 FAIL
+(audit-ck33-0105z.log). In flight: 361029 (gate pp1-pp2
+node-exact 7,539,520) + 338143 (r8 maxpar 2). 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
