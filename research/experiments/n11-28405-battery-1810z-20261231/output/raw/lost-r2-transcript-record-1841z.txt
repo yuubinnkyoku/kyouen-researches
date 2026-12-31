@@ -1,0 +1,105 @@
+# Lost r2 raws, session-transcript record (2026-12-31, 1745z long-term lane)
+
+PROVENANCE DISCLOSURE: the single-runner re-measurement "r2" (pid 6087,
+launched 18:23:48Z after the duplicate-runner incident, see
+research/log/2026-12-31-1824z-n11-28405-dup-runner-incident.md) completed
+three keys before an execution-environment reset destroyed the local kit
+between 18:40:18Z (last successful observation) and 18:41:22Z (directory
+gone, no processes). The raw files below were NOT yet published at reset
+time. This file records the raw content VERBATIM as captured in the lane
+session transcript (tool outputs observed 18:26-18:36Z). It is a faithful
+record of what the r2 workers wrote, not a re-measurement; the clean
+re-measurement r2b (launched 18:45:50Z from the restored kit, engine sha pins
+byte-exact) provides the publishable raws and the node-exact cross-check.
+wall_s and timestamp fields are non-deterministic; all node-count fields
+are deterministic under the pinned engines.
+
+## done markers (r2)
+
+    KEY_DONE 854577 capres=15000000 res15=2 18:28:50Z
+    KEY_DONE 866206 capres=15000000 res15=2 18:33:57Z
+    KEY_DONE 561681 capres=15000000 res15=1 18:34:10Z
+
+## stop-first-win.txt (r2)
+
+    STOP_FIRST_WIN 561681 18:34:10Z
+
+## gate-561681.txt (r2, complete, 4 passes)
+
+    561681,15000000,pp1,# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+    561681,15000000,pp1,# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+    561681,15000000,pp1,replay,0,5,94,0,15000000,1,8746160,122,1152921504606851136,260
+    561681,15000000,pp1,# replay_done rows=1 wall_s=122
+    561681,15000000,pp2,# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+    561681,15000000,pp2,# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+    561681,15000000,pp2,replay,0,5,94,0,15000000,1,8746160,114,1152921504606851136,260
+    561681,15000000,pp2,# replay_done rows=1 wall_s=115
+    561681,15000000,pp3,# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+    561681,15000000,pp3,# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+    561681,15000000,pp3,replay,0,5,94,0,15000000,1,8746160,118,1152921504606851136,260
+    561681,15000000,pp3,# replay_done rows=1 wall_s=118
+    561681,15000000,pp4,# exact replay: order=0 (0=count-asc 1=count-desc 2=key-asc 3=s5-count-desc 4=s5-target92) share_tt=0
+    561681,15000000,pp4,# exact replay: id,stones,legal,is_or,budget,result,nodes,wall_s,key_lo,key_hi
+    561681,15000000,pp4,replay,0,5,94,0,15000000,1,8746160,117,1152921504606851136,260
+    561681,15000000,pp4,# replay_done rows=1 wall_s=117
+
+## third-561681.txt (r2, complete: legal probe + A/B)
+
+    third,561681,5,-1,94,0,2,0,0.01,1152921504606851136,260,runlimit:cap,quads=95670,ttOverwrites=0,memoPower=22
+    561681,15000000,A,third,561681,5,94,94,1,10324091,5510880,73.01,1152921504606851136,260,clean,quads=95670,ttOverwrites=6129788,memoPower=22
+    561681,15000000,B,third,561681,5,94,94,1,10324091,5510880,71.88,1152921504606851136,260,clean,quads=95670,ttOverwrites=6129788,memoPower=22
+
+## gate-854577.txt (r2, complete, 4 passes; comment/header lines as in
+## gate-561681, replay rows:)
+
+    854577,15000000,pp1,replay,0,5,102,0,15000000,2,4156326,54,1152921504606851137,4   (replay_done wall_s=54)
+    854577,15000000,pp2,replay,0,5,102,0,15000000,2,4156326,56,1152921504606851137,4   (replay_done wall_s=57)
+    854577,15000000,pp3,replay,0,5,102,0,15000000,2,4156326,52,1152921504606851137,4   (replay_done wall_s=52)
+    854577,15000000,pp4,replay,0,5,102,0,15000000,2,4156326,55,1152921504606851137,4   (replay_done wall_s=56)
+
+## third-854577.txt (r2, complete: legal probe + A/B)
+
+    third,854577,5,-1,102,0,2,0,0.01,1152921504606851137,4,runlimit:cap,quads=95670,ttOverwrites=0,memoPower=22
+    854577,15000000,A,third,854577,5,102,102,2,4824133,2732893,40.80,1152921504606851137,4,clean,quads=95670,ttOverwrites=787386,memoPower=22
+    854577,15000000,B,third,854577,5,102,102,2,4824133,2732893,36.72,1152921504606851137,4,clean,quads=95670,ttOverwrites=787386,memoPower=22
+
+## 866206 (r2, complete; full raw lines not captured in transcript, only the
+## audit-relevant fields via awk; third rows complete)
+
+    gate-866206.txt replay rows (cap,tag,result,nodes): 15000000 pp1 2 4555801 / pp2 2 4555801 / pp3 2 4555801 / pp4 2 4555801
+    third-866206.txt:
+    866206,15000000,A,third,866206,5,102,102,2,5300746,2937198,39.72,1152921504607895568,69632,clean,quads=95670,ttOverwrites=1186258,memoPower=22
+    866206,15000000,B,third,866206,5,102,102,2,5300746,2937198,38.20,1152921504607895568,69632,clean,quads=95670,ttOverwrites=1186258,memoPower=22
+
+## runner-r2-1824z.log (r2, complete as observed; SLICE_END line never
+## written because in-flight workers 866210/866213 were killed by the reset)
+
+    P28405_SLICE_START 18:23:48Z budget=100000 maxpar=2 pid=6087
+    P28405_LAUNCH 561681 18:23:48Z elapsed=0 running=1
+    P28405_LAUNCH 854577 18:23:48Z elapsed=0 running=2
+    P28405_LAUNCH 866206 18:28:50Z elapsed=302 running=2
+    P28405_LAUNCH 866210 18:33:57Z elapsed=609 running=2
+    P28405_LAUNCH 866213 18:34:10Z elapsed=622 running=2
+    P28405_STOP_AT_WIN_PRESENT 18:34:10Z
+
+## audit_28405.py output on the r2 raws (run 18:35Z, done keys 3)
+
+    FAIL 561681: WIN-gate-row; WIN-third-row
+    PASS 854577 capres=15000000 res15=2 result=2 nodes=4156326
+    PASS 866206 capres=15000000 res15=2 result=2 nodes=4555801
+    AUDIT done-keys=3 PASS=2 FAIL=1
+
+## In-flight at reset (killed, partial raws lost, NOT done, no result)
+
+    866210 (key 1152921504607895568:67112960, legal 106): gate pp1-pp3 done 18:39:54Z, no result rows observed
+    866213 (key 1152921504607895568:68719480832, legal 84): gate pp1-pp3 done 18:39:29Z, no result rows observed
+
+## r2b pre-registered node-exact expectations (from the r2 record above)
+
+    561681: gate 4/4 result=1 nodes 8746160 legal 94; third A/B result=1 nodes 10324091 ttHits 5510880 ttOv 6129788
+    854577: gate 4/4 result=2 nodes 4156326 legal 102; third A/B result=2 nodes 4824133 ttHits 2732893 ttOv 787386
+    866206: gate 4/4 result=2 nodes 4555801 legal 102; third A/B result=2 nodes 5300746 ttHits 2937198 ttOv 1186258
+
+Verdicts NOT consumed. All rows adoption-pending scratch. WIN/LOSS
+adjudication is the chain owner's exclusive right. 11x11 empty board
+UNKNOWN.
