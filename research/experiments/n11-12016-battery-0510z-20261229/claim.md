@@ -1285,3 +1285,40 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## TAKEOVER16 evidence (0510z long-term lane, 2026-12-31 06:12Z)
+
+- Bridge 237/237 functional files git-blob-SHA-1-exact
+  against main (root docs 5 + input 2 + scripts 8 + per-key
+  raws 218 + raw-k18cal pair 2 + slice partials 2; history
+  logs not re-fetched, takeover2-15 precedent). claim.md is
+  the stake-updated version (commit 55cbed16). An env reset
+  at ~06:03Z wiped the first bridge pass; the re-bridge from
+  main alone reproduced 236/236 blob-exact (claim.md
+  excluded, intentionally modified by the stake).
+- Engine/input sha256 pins verified on the bridged files:
+  jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430f / keys-12016 0417ff4f.
+- k18cal TAKEOVER16 bracket PASS 06:11:09Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (wall 14s each);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - identical to START and every prior bracket (rows
+  appended to the raw-k18cal pair, both files republished
+  with this commit; console capture in
+  k18cal-takeover16-0510z.log).
+- Fixed audit 54/54 PASS 0 FAIL (audit-takeover16-0510z.log);
+  REMAINING 9 keys: 412014 408915 205413 402458 394265
+  382913 368312 347542 54905.
+- Runner r22 launched 06:11:17Z (pid 4142, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc verified a
+  single runner family: 412014 b2-resume + 408915 b1-resume
+  first via skip-grep, then the remaining 7 in published
+  priority order). Publish-as-you-go ck35+ on KEY_DONE;
+  runner-log snapshot republished with every ck.
+- 12016 measurement ownership: 0510z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
