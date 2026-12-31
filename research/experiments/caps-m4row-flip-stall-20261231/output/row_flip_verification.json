@@ -1,0 +1,44 @@
+{
+ "census": "row flip/stall census v2 a<=400, v3 a<=430, rows 0..4 (recomputed)",
+ "gates": {
+  "B1_row0_newton": {
+   "pass": true,
+   "checks": 17325,
+   "seconds": 0.7
+  },
+  "B2_single_crossing": {
+   "pass": true,
+   "checks": 4087,
+   "seconds": 29.2
+  },
+  "B3_stalls_v2r0": {
+   "pass": true,
+   "checks": 3,
+   "seconds": 0.0
+  },
+  "B4_stalls_v3r0": {
+   "pass": true,
+   "checks": 4,
+   "seconds": 0.0
+  },
+  "B5_l3_refuted": {
+   "pass": true,
+   "checks": 16,
+   "seconds": 0.0
+  },
+  "B6_v2_formula_range": {
+   "pass": true,
+   "checks": 3,
+   "seconds": 0.0
+  },
+  "B7_gap_bounds": {
+   "pass": true,
+   "checks": 20,
+   "seconds": 0.0
+  }
+ },
+ "total_checks": 21458,
+ "total_failures": 0,
+ "seconds": 29.9,
+ "all_pass": true
+}
