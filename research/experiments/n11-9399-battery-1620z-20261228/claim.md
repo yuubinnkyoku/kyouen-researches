@@ -2046,3 +2046,37 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts
   NOT consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck48 (0739z lane, 2026-12-31 08:21Z) - RESULTS
+
+- +315891 LOSS(2) @15M standard clean (r29 cold re-measure,
+  the wave-lost r28 in-flight key): gate pp1-pp4 node-exact
+  6,851,722 4/4 result=2, third A/B @15M pair-identical
+  result=2 nodes 8,093,290 ttHits 4,159,713 clean, legal
+  109==109. KEY_DONE 08:04:58Z capres=15000000 res15=2.
+  First publication of this key (r28's local rows were
+  wave-lost unpublished; no r28 node counts were disclosed,
+  so no cross-wave witness is claimable - 321644
+  takeover15 precedent for first-publication framing).
+- +316845 LOSS(2) @15M standard clean (r29 cold re-measure,
+  the wave-lost r28 in-flight key): gate pp1-pp4 node-exact
+  7,668,987 4/4 result=2, third A/B @15M pair-identical
+  result=2 nodes 9,220,905 ttHits 4,819,995 clean, legal
+  114==114. KEY_DONE 08:06:32Z capres=15000000 res15=2.
+  First publication of this key (same framing as 315891).
+- Fixed audit 57/57 PASS 0 FAIL (audit-ck48-0739z.log).
+  -> 57/63 = 46 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 2 LOSS(2) @30M cap-escalation
+  (320623/243809) + 8 LOSS(2) @15M third-escalation
+  records (280001/282898/259487/323308/322771/321644/
+  233597/238725), WIN 0.
+- Runner r29 continues: 317775 + 310823 in flight
+  (launched 08:04:58Z / 08:06:32Z). 6 keys remain
+  (317775 310823 312231 10809 233819 125224).
+  Publish-as-you-go.
+- 9399 measurement ownership stays 0739z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
