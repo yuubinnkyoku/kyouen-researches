@@ -1,0 +1,29 @@
+{
+ "all": true,
+ "gates": [
+  {
+   "name": "G1 formula-vs-rootclass s<=100000",
+   "pass": true,
+   "detail": "T=24808/24808 N=14368/14368 mismatches=0",
+   "ms": 864,
+   "data": {
+    "T": 24808,
+    "N": 14368
+   }
+  },
+  {
+   "name": "G2 combo-windows-vs-census s<=100000",
+   "pass": true,
+   "detail": "spans=14368 combos=49619 hits=24808 losers=24811 selfConj=3 setMismatch=0 autoViol=0 comboBad=0",
+   "ms": 1218,
+   "data": null
+  },
+  {
+   "name": "G3 brute-vs-formula s<=20000",
+   "pass": true,
+   "detail": "bruteT=4949 mismatches=0",
+   "ms": 394,
+   "data": null
+  }
+ ]
+}
