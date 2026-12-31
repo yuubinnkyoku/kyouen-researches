@@ -643,3 +643,36 @@ chain owner's exclusive right.
   08:13:53Z), both cold; supp60 144692 c2 @60M running.
 - 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+
+## TAKEOVER5 stake (1350z long-term lane, 2026-12-31 14:12Z)
+
+- Bar-expired orphan takeover: the 0630z owner's last publish on this
+  battery is ck10 749bafd6 08:14:40Z (12/63 done keys = 11 LOSS(2) +
+  1 INDET; supp60 partial protection 1 e0ed0d50 08:09:32Z published
+  the 144692 c1 @60M result=1 WIN-candidate row nodes=30,940,884).
+  The 120-min bar expired 10:14:40Z; ~3.9h silent past the bar - the
+  0630z sandbox is dead. Lost unpublished in flight: supp60 c2 @60M
+  (running at owner death per the ck10 disclosure), runner r7 keys
+  488737 (launched 08:07:52Z) + 489430 (launched 08:13:53Z). All
+  resume-safe cold (skip-grep on the per-key raws; the c1 row is
+  published; no partial c2+ rows exist on main).
+- State at stake: 12/63 done keys = 11 LOSS(2) + 1 INDET (144692:
+  15M/30M gate INDET budget-exact, third A/B + A30/B30 @30M INDET
+  runlimit:cap 30,000,001 nodes=14,843,405 pair-identical, supp60
+  c1 @60M result=1 WIN candidate). WIN 0 resolved. The 144692
+  supp60 concordance pattern (c2-c4 gate @60M fresh-cold node-exact
+  vs c1 + third A60/B60 @60M pair-identical) is the takeover's
+  first compute obligation; WIN/LOSS adjudication remains the chain
+  owner's exclusive right and the audit's WIN-gate-row tripwire
+  stays as-is until the full pattern is in hand (ck10 note).
+- Pre-push re-check at main: no takeover claim or foreign publish on
+  14711 exists (path-filtered list_commits shows ck10 08:14:40Z as
+  the latest touch). Bridge + k18cal TAKEOVER5 bracket + supp60
+  c2-c4/A60B60 resume + fixed audit + runner r8 relaunch to follow
+  as the evidence commit.
+- 14711 measurement ownership: 1350z lane (0630z stake successor); a
+  foreign publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
