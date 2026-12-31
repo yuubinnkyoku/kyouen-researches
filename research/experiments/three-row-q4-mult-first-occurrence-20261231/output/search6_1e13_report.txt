@@ -1,0 +1,86 @@
+[search6] Smax=1.00e+13 split primes p<=10000 (k=6): 295 primes, 833003 candidates
+[search6] inert-filter survivors fully factored: 172831
+mult histogram over candidates: 0:86812 7:31187 8:1925 9:142 10:8 11:1 14:34006 16:2079 18:126 20:10 21:106 24:6 27:1 28:12923 32:746 36:42 40:2 42:110 44:1 48:8 56:2269 63:1 64:106 72:1 84:27 96:3 112:175 128:3 168:1 224:4
+first occurrence among candidates: 0@143315052 7@73923069 8@5287637973 9@14315088779 10@670036288233 11@2176072747695 14@146335776 16@457103449 18@84072663189 20@990193982725 21@14749565021 24@3779582752227 27@4143236346057 28@1953632727 32@38208261365 36@585600051147 40@1464545488713 42@158512925985 44@4192066648144 48@719276928993 56@9098353151 63@1065169016901 64@150547528215 72@2637199886595 84@90831182509 96@895816087935 112@211953503751 128@3991727846168 168@8082200976753 224@2835852079465
+
+forced mults <= 100 and their status at Smax=1.00e+13:
+  m=11: FOUND at s=2176072747695  (K_min=10, pattern={1,10})
+      s^2+8 = 17^10 * 2348862564617   D=22 S=0 mult=11
+      split: 17^10 * 2348862564617^1   inert: 1   v2=0
+  m=14: FOUND at s=146335776  (K_min=6, pattern={1,1,6})
+      s^2+8 = 2^3 * 17^6 * 73 * 1519129   D=28 S=0 mult=14
+      split: 17^6 * 73^1 * 1519129^1   inert: 1   v2=3
+  m=17: NOT FOUND (K_min=6)
+  m=19: NOT FOUND (K_min=12)
+  m=21: FOUND at s=14749565021  (K_min=6, pattern={1,2,6})
+      s^2+8 = 3^2 * 17^6 * 97^2 * 106433641   D=42 S=0 mult=21
+      split: 17^6 * 97^2 * 106433641^1   inert: 3^2   v2=0
+  m=23: NOT FOUND (K_min=22)
+  m=26: NOT FOUND (K_min=12)
+  m=28: FOUND at s=1953632727  (K_min=6, pattern={1,1,1,6})
+      s^2+8 = 17^6 * 1153 * 2153 * 63697   D=56 S=0 mult=28
+      split: 17^6 * 1153^1 * 2153^1 * 63697^1   inert: 1   v2=0
+  m=29: NOT FOUND (K_min=28)
+  m=31: NOT FOUND (K_min=6)
+  m=33: NOT FOUND (K_min=10)
+  m=34: NOT FOUND (K_min=16)
+  m=35: NOT FOUND (K_min=6)
+  m=38: NOT FOUND (K_min=10)
+  m=39: NOT FOUND (K_min=12)
+  m=41: NOT FOUND (K_min=40)
+  m=42: FOUND at s=158512925985  (K_min=6, pattern={1,1,2,6})
+      s^2+8 = 17^6 * 41^2 * 569 * 1088318113   D=84 S=0 mult=42
+      split: 17^6 * 41^2 * 569^1 * 1088318113^1   inert: 1   v2=0
+  m=43: NOT FOUND (K_min=28)
+  m=44: FOUND at s=4192066648144  (K_min=10, pattern={1,1,1,10})
+      s^2+8 = 2^3 * 3^2 * 17^10 * 241 * 1049 * 478897   D=88 S=0 mult=44
+      split: 17^10 * 241^1 * 1049^1 * 478897^1   inert: 3^2   v2=3
+  m=46: NOT FOUND (K_min=22)
+  m=47: NOT FOUND (K_min=18)
+  m=49: NOT FOUND (K_min=6)
+  m=51: NOT FOUND (K_min=16)
+  m=52: NOT FOUND (K_min=6)
+  m=53: NOT FOUND (K_min=52)
+  m=55: NOT FOUND (K_min=10)
+  m=56: FOUND at s=9098353151  (K_min=6, pattern={1,1,1,1,6})
+      s^2+8 = 3^4 * 17^6 * 41 * 73 * 881 * 16057   D=112 S=0 mult=56
+      split: 17^6 * 41^1 * 73^1 * 881^1 * 16057^1   inert: 3^4   v2=0
+  m=57: NOT FOUND (K_min=18)
+  m=58: NOT FOUND (K_min=12)
+  m=59: NOT FOUND (K_min=16)
+  m=61: NOT FOUND (K_min=40)
+  m=63: FOUND at s=1065169016901  (K_min=6, pattern={1,2,2,6})
+      s^2+8 = 17^2 * 41^6 * 137^2 * 44034689   D=126 S=0 mult=63
+      split: 17^2 * 41^6 * 137^2 * 44034689^1   inert: 1   v2=0
+  m=65: NOT FOUND (K_min=12)
+  m=66: NOT FOUND (K_min=10)
+  m=68: NOT FOUND (K_min=16)
+  m=69: NOT FOUND (K_min=22)
+  m=70: NOT FOUND (K_min=6)
+  m=71: NOT FOUND (K_min=12)
+  m=73: NOT FOUND (K_min=6)
+  m=74: NOT FOUND (K_min=36)
+  m=76: NOT FOUND (K_min=16)
+  m=77: NOT FOUND (K_min=10)
+  m=78: NOT FOUND (K_min=12)
+  m=79: NOT FOUND (K_min=52)
+  m=82: NOT FOUND (K_min=10)
+  m=83: NOT FOUND (K_min=82)
+  m=84: FOUND at s=90831182509  (K_min=6, pattern={1,1,1,2,6})
+      s^2+8 = 3^2 * 17^6 * 193^2 * 409 * 641 * 3889   D=168 S=0 mult=84
+      split: 17^6 * 193^2 * 409^1 * 641^1 * 3889^1   inert: 3^2   v2=0
+  m=85: NOT FOUND (K_min=16)
+  m=86: NOT FOUND (K_min=42)
+  m=87: NOT FOUND (K_min=6)
+  m=88: NOT FOUND (K_min=10)
+  m=89: NOT FOUND (K_min=88)
+  m=91: NOT FOUND (K_min=12)
+  m=92: NOT FOUND (K_min=22)
+  m=93: NOT FOUND (K_min=16)
+  m=94: NOT FOUND (K_min=6)
+  m=95: NOT FOUND (K_min=18)
+  m=97: NOT FOUND (K_min=12)
+  m=98: NOT FOUND (K_min=6)
+  m=99: NOT FOUND (K_min=10)
+elapsed: 113.8s
+wrote output/search6_10000000000000.txt (172831 rows)
