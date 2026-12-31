@@ -1,0 +1,74 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 672,
+   "seconds": 0.0,
+   "info": {
+    "note": "S_cf==raw_S, B=S//2, below<=>V>=1, normalized V for (2,6): V=18+6C(N-6,t-1)+12C(N-6,t-2)+(26-4t)C(N-6,t-3)+(22-4t)C(N-6,t-4)+(6-t)C(N-6,t-5) (basis C(N-6,*))"
+   }
+  },
+  "G2_lemma_P26": {
+   "pass": true,
+   "checks": 4838,
+   "seconds": 0.02,
+   "info": {
+    "identity": "V(2,6)*D = C(N-6,t-5)*Num26 + 18*D, D=(t-1)(t-2)(t-3)(t-4)",
+    "grid": "t=5..79 x w=4..19, factored + quintic-in-t + quartic-in-v forms",
+    "note": "quintic in t, leading coeff -(2v+1)^2 < 0 => Num -> -inf (5th difference = -120(2v+1)^2)"
+   }
+  },
+  "G3_lemma_R26": {
+   "pass": true,
+   "checks": 11633,
+   "seconds": 0.04,
+   "info": {
+    "chain": "C(t+1) >= C(t)*(tv-1)/(t-4), D(t+1)=D(t)*t/(t-4) => (C/D) grows by (tv-1)/t >= (2t-1)/t > 1; base C(39,10)=635745396 > 18*24024 (ratio 26460)",
+    "small_t": "t=4,5: coefficients positive => V>=18; t in [6,14]: Num >= 0 for all v >= 2 (quartic scale bounds)",
+    "num_negative_grid_points": 311
+   }
+  },
+  "G4_lemma_U26": {
+   "pass": true,
+   "checks": 2314,
+   "seconds": 3.02,
+   "info": {
+    "facts": [
+     "d3Num = -60(2v+1)^2 t^2 + 12(12v^4+24v^3+16v^2+56v+25)t + 36(6v^4-5v^2-7v-9): downward parabola in t",
+     "top differences all -120(2v+1)^2 (Num quintic lead -(2v+1)^2)",
+     "Num(15,v)>=0, dNum(15,v)>0, d2Num(15,v)>0, d3Num(15,v)>0 for v >= 10 (quartic scale bounds)",
+     "cascade: d3Num one +->- crossing => d2Num unimodal => dNum unimodal => Num unimodal on [15,inf)",
+     "=> Num >= 0 exactly on [15, t*(v)] for v >= 10"
+    ]
+   }
+  },
+  "G5_lemma_E26": {
+   "pass": true,
+   "checks": 702,
+   "seconds": 0.03,
+   "info": {
+    "facts": [
+     "32*Num(e+1,v) = -3*Q10(v) < 0 for v >= 1 (Q10 all coeff > 0)",
+     "32*Num(e,v) = 3*P10(v) > 0 for v >= 10 (scale bound 135 > ~115.23)",
+     "classes: {2,3} -> +5, [4,9] -> +6, >=10 -> +7 (universal)",
+     "delta stabilizes at 7 from v = 10 on",
+     "per-v (2..9): interval scan + quintic tail bounds"
+    ]
+   }
+  },
+  "G6_assembly": {
+   "pass": true,
+   "checks": 1262,
+   "seconds": 1.76,
+   "info": {
+    "exit_grid": "v=2..1000 (Num level), v=2..50 (V level)",
+    "engine_grid": "v=2..12 boundary points",
+    "B_level": "v=2..7",
+    "note": "below(2,6)(t,w) <=> 4 <= t <= (3(w-2)^2+3(w-2))/2+delta(w-2)"
+   }
+  }
+ },
+ "status": "ALL GATES PASS",
+ "total_checks": 21421,
+ "seconds": 4.9
+}
