@@ -218,3 +218,24 @@ remaining.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 4 (0420z long-term lane, 2026-12-31 06:04Z)
+
+7/63 done, all LOSS(2), fixed audit 7/7 PASS 0 FAIL
+(audit-ck4-0420z.log). New:
+
+- 493372 (fresh-cold, no prior measurement): gate pp1-pp4 @15M
+  node-exact 3,617,835 result=2 legal=96; third A/B
+  pair-identical result=2 nodes 4,187,450 ttHits 2,330,385
+  ttOverwrites 373,569 clean; KEY_DONE 05:43:07Z.
+
+In flight: 251838 {9486, 14783} p908 (in-band dual, no prior
+measurement - 9486 is citation-closable, not staked): 15M gate
+pp1-pp4 4/4 INDET budget-exact 15,000,000 -> 30M battery in
+progress (b1 result=2 node-exact 15,426,774); third A/B @30M
+expected. Runner r2 alive (pid 1032). 0 WIN rows, STOP_AT_WIN
+not triggered. 56 keys remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
