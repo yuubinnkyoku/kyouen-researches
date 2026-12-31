@@ -814,3 +814,22 @@ here - the claim.md line is re-pointed to the current file
 (the 1913z stake hash had gone stale through ck1-ck34) and the
 ck35 file set is appended. Prior checkpoints' files remain
 verifiable against the repo history directly.
+
+## Checkpoint 36 (0420z long-term lane, 2026-12-31 06:00Z)
+
+42/63 done, all LOSS(2), fixed audit 42/42 PASS 0 FAIL
+(audit-ck36-0420z.log). New (both fresh-cold, no prior rows):
+
+- 414216: gate pp1-pp4 @15M node-exact 9,923,607 result=2;
+  third A/B pair-identical result=2 nodes 12,152,961 ttHits
+  5,817,652 clean; KEY_DONE 05:55:53Z.
+- 413366: gate pp1-pp4 @15M node-exact 8,459,488 result=2;
+  third A/B pair-identical result=2 nodes 10,021,281 ttHits
+  5,094,168 clean; KEY_DONE 05:56:48Z.
+
+0 WIN rows, STOP_AT_WIN not triggered. Runner r10 alive (pid
+1031); next wave 411366 + 407785 cold. 21 keys remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
