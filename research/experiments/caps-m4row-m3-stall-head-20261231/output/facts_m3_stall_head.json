@@ -1,0 +1,106 @@
+{
+ "claim": "2010z fast lane m(3) stall sequence head completion (provisional K8352)",
+ "constructor": "build_NumL_a (K8303 G6 lineage)",
+ "window": "a=6..130 (columns), spot checks a=266/267/280",
+ "m3_stalls_a6_130": [
+  18,
+  38,
+  56,
+  74,
+  92,
+  109,
+  127
+ ],
+ "m3_stalls_published_k8349_head": [
+  74,
+  92,
+  109,
+  127,
+  144,
+  162,
+  179,
+  197,
+  214,
+  232,
+  249,
+  267
+ ],
+ "m3_stalls_missing_from_published_list": [
+  18,
+  38,
+  56
+ ],
+ "m3_gaps_a6_130": [
+  20,
+  18,
+  18,
+  18,
+  17,
+  18
+ ],
+ "m3_jumps_a6_130": [
+  7,
+  8,
+  14
+ ],
+ "m3_jump_14_values": {
+  "m3(13)": 11,
+  "m3(14)": 13
+ },
+ "m3_stall_18_return_to_line": {
+  "m3(17)": 16,
+  "m3(18)": 16,
+  "a-2 at 18": 16
+ },
+ "m3_regimes": {
+  "a=8..13": "a-2",
+  "a=14..17": "a-1 (after +2 jump)",
+  "a=18..37": "a-2 (20 instances incl. stall year 18)",
+  "a=38..55": "a-3 (first break of a-2)",
+  "a=56..73": "a-4",
+  "a=74..91": "a-5",
+  "a=92..108": "a-6",
+  "a=109..126": "a-7",
+  "a=127..130": "a-8 (window end)"
+ },
+ "offset_model": "m(3)(a) = a - 1 - #stalls<=a for a >= 14 (the +1 is the a=14 jump)",
+ "offset_model_verified": "a=14..130 (117 years, 0 mismatches)",
+ "k8349_reconciliation": {
+  "m3(266)": 251,
+  "m3(267)": 251,
+  "m3(280)": 264,
+  "stalls_le_267": 15,
+  "a_minus_16_decomposition": "1 (a=14 jump) + 15 stalls = 16",
+  "note": "K8349 value arithmetic already contained the head; only the published list omitted {18, 38, 56}"
+ },
+ "m2_stalls_a6_130": [
+  22,
+  30,
+  38,
+  46,
+  54,
+  62,
+  70,
+  78,
+  85,
+  93,
+  101,
+  109,
+  116,
+  124
+ ],
+ "m2_published_k8349_head_match": "30..124 contiguous subsequence 9/9 + a=22 anchor stall",
+ "e3_closed_form_k8348": "260 + 32*floor((a-43)/5) + r(a mod 5), r={3:6,4:12,0:19,1:25,2:32}",
+ "e3_closed_form_window_extension": "a=38..130 verified here (93 years, 0 violations); published window was a=43..185",
+ "e3_last_violation": {
+  "a": 37,
+  "e3(37)": 227,
+  "closed_form(37)": 228
+ },
+ "transition_band": "exactly the isolated double-+6 pair (36,37); L6-PAIR regime starts at a=38",
+ "verification": {
+  "status": "ALL GATES PASS",
+  "total_checks": 591,
+  "seconds": 149.5
+ }
+}

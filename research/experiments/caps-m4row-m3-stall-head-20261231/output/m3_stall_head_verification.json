@@ -1,0 +1,77 @@
+{
+ "gates": {
+  "G1_columns_a6_130": {
+   "pass": true,
+   "checks": 250,
+   "seconds": 77.32
+  },
+  "G2_stall_jump_extraction_head_signs": {
+   "pass": true,
+   "checks": 118,
+   "seconds": 0.14
+  },
+  "G3_offset_model_a14_130": {
+   "pass": true,
+   "checks": 117,
+   "seconds": 0.0
+  },
+  "G4_k8349_reconciliation": {
+   "pass": true,
+   "checks": 8,
+   "seconds": 32.79
+  },
+  "G5_k8348_closed_form_window": {
+   "pass": true,
+   "checks": 95,
+   "seconds": 39.25
+  },
+  "G6_gap_structure": {
+   "pass": true,
+   "checks": 3,
+   "seconds": 0.0
+  }
+ },
+ "status": "ALL GATES PASS",
+ "bounds": {
+  "m2_stalls_6_130": [
+   22,
+   30,
+   38,
+   46,
+   54,
+   62,
+   70,
+   78,
+   85,
+   93,
+   101,
+   109,
+   116,
+   124
+  ],
+  "m3_gaps_6_130": [
+   20,
+   18,
+   18,
+   18,
+   17,
+   18
+  ],
+  "m3_jumps_6_130": [
+   7,
+   8,
+   14
+  ],
+  "m3_stalls_6_130": [
+   18,
+   38,
+   56,
+   74,
+   92,
+   109,
+   127
+  ]
+ },
+ "total_checks": 591,
+ "seconds": 149.5
+}
