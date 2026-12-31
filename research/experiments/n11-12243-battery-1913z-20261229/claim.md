@@ -647,3 +647,16 @@ b1 LOSS(2) @16,177,569, b2 in progress) + 389668 (r8
 maxpar 2). 11x11 UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the
 chain owner's exclusive right.
+
+ck31 (0105z long-term lane, r8, 2026-12-31, 02:48Z): +406808
+LOSS(2) @30M battery (first heavy key of the battery: gate
+pp1-pp4 4/4 INDET result=0 @15M fresh-cold node-exact
+15,000,000 -> b1-b4 4/4 result=2 node-exact 16,177,569
+@30M; third A/B pair-identical result=2 nodes 19,555,468
+ttHits 9,263,310 ttOverwrites 15,361,164 clean @30M; legal
+114=114 PASS) -> 35/63 raw-published, 35 LOSS(2), WIN 0.
+Fixed audit 35/35 PASS 0 FAIL (audit-ck31-0105z.log). In
+flight: 389668 (gate 4/4 node-exact 10,387,490, third
+phase) + 376975 (r8 maxpar 2). 11x11 UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS
+adjudication is the chain owner's exclusive right.
