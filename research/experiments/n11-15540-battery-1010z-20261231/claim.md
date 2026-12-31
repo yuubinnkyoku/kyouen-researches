@@ -1,0 +1,99 @@
+# n11-15540 battery stake claim (1015z, 1010z long-term lane)
+
+Claim-first ownership publish for the n11-15540 battery by the 1010z
+long-term lane. Queue position: u63-band viable_rank 228 = 15540@63
+(1450z band scan; 1750z queue prep log
+2026-12-30-1750z-n11-u63-queue-prep-227-230.md, keys staged with
+sha256 pinned). Ranks 212-227 resolved at stake time (closed or owned
+in flight): 6526 (212) closed 63/63 with third-party xcheck, 9399
+(214) closed 63/63 = 63 LOSS(2) (0839z lane closure 2a1f1adb,
+2026-12-31 09:21Z), 9486 (215) citation-closable (adjudication
+route), 12166 (220) in flight (0907z lane, takeover6 + ck22 09:58Z),
+12243 (221) in flight (0915z lane, takeover5, ck38 44/63 10:06Z),
+14593 (224) staked by the 1619z lane, 14672 (225) closed 63/63 with
+third-party xcheck (e71278cd), 14711 (226) in flight (0630z lane, r7,
+12/63, WIN-candidate 144692 under supp60 ladder - chain-owner
+adjudication pending, not touched by this lane), 14783 (227) in
+flight (0915z lane takeover, 7/63 at ck4 e72053f2). 15540 is the
+lowest-rank unclaimed u63-band class. The battery queue below 15540
+(prep published by the 1750z/1758z sessions): 16081 (229); 16211
+(230) leaves the battery queue (citation-closable, adjudication
+route); further prepped: 17118, 20116, 23769, 28405, 29226, 29198.
+
+Not-citation-closable verification (1750z prep note + this session's
+independent re-verification, scripts/prep_15540.py, working-copy
+identity by reproducing keys-14593.txt sha256 9808b511 byte-exact
+from the frozen u63 children CSV, 1619z xcheck lineage): exactly 63
+serving rows (matching unknown_r6 63), 0 dup s5_index, 0 dup key,
+0 winchild, 0 overlap with the 1515z 132-key WIN sweep, 0 overlap
+with the post-1515z WIN keys
+304116/496101/383911/885619/562666/292020. The 1515z
+citation-closable witnesses 528015/546106 (16211), 560171 (16865),
+655216 (20114), 753379 (23768) are NOT in the 15540 keyset (0
+matches, machine-checked). Keys file (s5_index key legal, priority
+order) sha256
+311dea26badb99f0ec99f32699281a037e4726e696178d57fb35c56795529bd4
+(2,717 bytes), accepted byte-exact from the 1750z staging; legal
+98..115 mean 109.508, published priority range 554..15980. A battery
+is the correct route.
+
+In-flight overlap (this session, updated to the current fleet;
+kid-level against the published keys files of each in-flight
+battery): 0 overlap with the 12016 (0417ff4f), 14711 (aaf73ca0),
+12243 (3b76cba1), 12166 (b10d177c) and 14783 (be215c32) keysets.
+No in-flight battery shares any key with 15540; no in-flight
+battery can produce a WIN key serving 15540 and vice versa. 9399
+left the in-flight set at stake time (closed 63/63).
+
+Serves-classes dual keys 9 (disclosure; all verified
+fresh-cold this session - no gate/third/done raws for any of the
+9 kids exist anywhere on main, machine-checked via filename
+search, so there is no prior measurement and no witness
+obligation):
+
+- 524576 {15540, 16211} p554 legal 106 - partner citation-closable
+  (adjudication route, no battery kit); fresh-cold.
+- 524460 {15540, 30390} p555 legal 108 - partner not staked;
+  fresh-cold.
+- 524382 {15540, 34283} p556 legal 108 - partner not staked;
+  fresh-cold.
+- 524279 {15540, 34917} p557 legal 98 - partner not staked;
+  fresh-cold.
+- 494013 {15540, 34934} p558 legal 102 - partner not staked;
+  fresh-cold.
+- 521752 {15540, 34897} p561 legal 108 - partner not staked;
+  fresh-cold.
+- 522448 {15540, 34178} p573 legal 108 - partner not staked;
+  fresh-cold.
+- 523078 {15540, 30081} p589 legal 108 - partner not staked;
+  fresh-cold.
+- 524195 {15540, 34946} p661 legal 108 - partner not staked;
+  fresh-cold.
+
+Kit lineage: sed 14783 -> 15540 from the published 14783 kit
+(n11-14783-battery-0420z-20261231, itself sed 14672 lineage,
+MANIFEST-sha256-pinned); the 6 class scripts (audit / build_verdict
+/ k18cal / measure_one / merge_raw / parallel_slice) are
+inverse-roundtrip byte-exact against the published 14783 files
+(verified this session, sed 15540->14783 | cmp); engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
+ece228430f), slice denominator stays 63.
+
+k18cal START bracket PASS 10:15:11Z: gate pp1/pp2 node-exact
+2,794,769 result=2 (walls 16/15s); third 3,206,199 / ttHits
+1,825,665 / ttOverwrites 66,792 clean - identical to the fleet pins
+and every prior bracket. Fixed audit at start: done-keys=0 PASS=0
+FAIL=0, REMAINING 63 (audit-start-1010z.log).
+
+Runner r1 launched 10:15:15Z (pid 1118, maxpar 2, budget 100000s,
+done-marker skip, STOP_AT_WIN, setsid detached; /proc verified a
+single runner family, own pgid/sid). First wave 524576 (dual p554)
++ 524460 (dual p555), both fresh-cold. Publish-as-you-go ck1+ on
+KEY_DONE; runner-log snapshot republished with every ck.
+
+15540 measurement ownership: 1010z lane; a foreign publish on this
+battery triggers yield; RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain owner's
+exclusive right.
