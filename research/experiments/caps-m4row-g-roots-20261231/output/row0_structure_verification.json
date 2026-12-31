@@ -1,0 +1,30 @@
+{
+ "structure": "g = Num/t^{(M+1)}: exact division, row-0 var vs sign(A), integer signs, tail identity",
+ "grid": "v in [2,10] x a in [6,60] (495 cases, all M)",
+ "gates": {
+  "S1_exact_division": {
+   "pass": true,
+   "checks": 1980,
+   "seconds": 11.7
+  },
+  "S2_row0_var_vs_A": {
+   "pass": true,
+   "checks": 1980,
+   "seconds": 0.3
+  },
+  "S3_g_integer_signs": {
+   "pass": true,
+   "checks": 991,
+   "seconds": 0.3
+  },
+  "S4_tail_identity": {
+   "pass": true,
+   "checks": 495,
+   "seconds": 0.3
+  }
+ },
+ "total_checks": 5446,
+ "total_failures": 0,
+ "seconds": 12.5,
+ "all_pass": true
+}
