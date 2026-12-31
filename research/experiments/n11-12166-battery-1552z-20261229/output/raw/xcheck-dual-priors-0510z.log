@@ -1,0 +1,24 @@
+# xcheck-dual-priors-0510z - 0510z lane independent verification of the two
+# prior-measurement dual keys of the 12166 keyset, from published main raws
+# only (no local state): 273873 {9399, 12166} and 413907 {12166, 12741}.
+# Method: fetch gate/third raws of both kits from main, compare all replay
+# fields except wall_s (walls are host-dependent by convention).
+# 273873: 9399 kit (n11-9399-battery-1620z-20261228, measured 2026-12-29
+# 16:34:20Z by the 9399 runner) vs 12166 kit (measured by the 1153z-lane r5).
+#   gate pp1-pp4 @15M: nodes 10,153,079 result=2 legal=108 - 4/4 identical
+#   third A/B: 12,267,593 / ttHits 5,920,208 / ttOverwrites 8,073,289 /
+#   clean / memoPower=22 - pair-identical across kits
+#   verdict both kits: LOSS(2) @15M standard clean
+#   => cross-kit determinism witness PASS (both directions, distinct kits,
+#   distinct lanes, distinct days)
+# 413907: 12741 kit (n11-12741-battery-0830z-20261225, measured 2026-12-25)
+# vs 12166 kit.
+#   gate pp1-pp4 @15M: nodes 8,618,186 result=2 legal=104 - 4/4 identical
+#   third A/B: 10,485,780 / ttHits 5,374,828 / ttOverwrites 6,291,476 /
+#   clean / memoPower=22 - pair-identical across kits
+#   verdict both kits: LOSS(2) @15M standard clean
+#   => cross-kit determinism witness PASS
+# Both witnesses confirm the engine pins produce node-exact results across
+# kits, lanes and days. 11x11 empty board UNKNOWN; verdicts NOT consumed;
+# all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
