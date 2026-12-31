@@ -1,0 +1,29 @@
+census_1e9.txt — exact root-sieve census at Smax = 1e9 (0520z fast lane, scope (c)).
+Engine: census_v3.js (3-limb base-2^20 strip, split mulmod throughout).
+Run: node scripts/census_v3.js 1000000000 json  (root table 128.7s, total 293.0s)
+First exact census beyond the 2^53 wall (previous exact ladder stopped at 9e7).
+
+Smax=1000000000 T=247971469 N=105084290 Hsum=495942949 P=11 maxMult=128
+TheoremA: Hsum == 2T+P: true (identFails=0 th3Viol=0 pellMiss=0 pellExtra=0)
+checkpoints: 1000000: T=247880 N=130262 H=495767 P=7 mu=0.247880 lr=0.4842 | 10000000: T=2479507 N=1199055 H=4959022 P=8 mu=0.247951 lr=0.4814 | 30000000: T=7439578 N=3474968 H=14879165 P=9 mu=0.247986 lr=0.4806 | 90000000: T=22317248 N=10090622 H=44634506 P=10 mu=0.247969 lr=0.4798 | 100000000: T=24797494 N=11178326 H=49594998 P=10 mu=0.247975 lr=0.4798 | 300000000: T=74391781 N=32528424 H=148783572 P=10 mu=0.247973 lr=0.4790 | 1000000000: T=247971469 N=105084290 H=495942949 P=11 mu=0.247971 lr=0.4784
+firstOccurrence: 1@3 2@63 3@915 4@309 5@6984 6@11319 7@73923069 8@14487 9@149365 10@2248083 12@32031 13@63977712 14@146335776 15@21123829 16@103465 18@2416377 20@3250335 24@1352568 27@355174883 30@817162480 32@912597 36@14323659 40@64888833 48@20227929 54@916452765 64@29624367 72@377204775 96@340313347 128@771252495
+multCounts: 1:36316534 2:43752949 3:447405 4:19421793 5:1410 6:440024 7:3 8:4091770 9:1430 10:1177 12:141661 13:1 14:9 15:8 16:426866 18:1057 20:331 24:17981 27:4 30:2 32:20477 36:192 40:27 48:810 54:1 64:350 72:5 96:12 128:1
+timings: {"rootTableMs":128695,"totalMs":293035} rootPrimes=25423560 B=1000000004 stripVisits=2783076948
+
+Notes:
+- Theorem A identity Hsum = 2T + P holds: 495942949 = 2*247971469 + 11 (per-s, identFails = 0).
+- All checkpoints 1e6..3e8 reproduce prior values; 1e9 is the new ladder top.
+- SIX NEW mult classes certified by complete enumeration below 1e9:
+    27 @ 355,174,883   (4 spans <= 1e9)
+    30 @ 817,162,480   (2 spans)
+    54 @ 916,452,765   (1 span)
+    72 @ 377,204,775   (5 spans)
+    96 @ 340,313,347   (12 spans)
+   128 @ 771,252,495   (1 span)  — maxMult jumps 64 -> 128
+  None of these appear in the K8269 census (stopped at 9e7, maxMult 64) or in the
+  search-lane certified list (11 @ 2.18e12, 14 @ 1.46e8, 17, 22 @ 7.04e13). Complete
+  enumeration is the strongest certification: no span <= 1e9 was skipped.
+- Absences certified below 1e9: mult = 11 (consistent with 11 @ 2.18e12), 17, 22.
+- Pell spans: P(1e9) = 11 (s = 8, 48, 280, 1632, 9512, 55440, 323128, 1883328,
+  10976840, 63977712, 372889432).
+- mu_rho = T/S = 0.247971469; model M/S = 0.247973438; E/S = -1.97e-6.

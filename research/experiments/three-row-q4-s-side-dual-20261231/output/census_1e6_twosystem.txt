@@ -1,0 +1,35 @@
+census_1e6_twosystem.txt — Theorem A two-system gate at S = 1e6 (0520z fast lane, scope (a)).
+
+Theorem A (corollary of the K8269 universal closed form mult(s) =
+filter(s)*(D(s)-S(s))/2, summed over s <= S):
+    T(S) = (H(S) - P(S)) / 2
+where H(S) = sum_{3<=s<=S} h(s^2+8), h(n) = Dv(n)*[inert-even filter passes],
+and P(S) = number of Pell spans (s = 4y, w^2 - 2y^2 = 1, s <= S).
+
+System 1 (root-class column census, K8268 fast_census.js run verbatim):
+    node ref/fast_census.js 1000000
+    -> solutions = 247880, spans = 130262
+    T(1e6) = 247880, N(1e6) = 130262
+    (independent engine: enumerates solutions (a1, a2) per column u, never
+     factors s^2+8)
+
+System 2 (factorization engine, census_v3.js = factor_mult.js port):
+    node scripts/census_v3.js 1000000
+    -> Smax=1000000 T=247880 N=130262 Hsum=495767 P=7 maxMult=32
+    TheoremA: Hsum == 2T+P: true (identFails=0 th3Viol=0 pellMiss=0 pellExtra=0)
+    (Hsum = sum h(s^2+8) over ALL s <= 1e6, P = Pell spans <= 1e6 = 7:
+     s in {8, 48, 280, 1632, 9512, 55440, 323128})
+
+Gate: (H(S) - P(S)) / 2 = (495767 - 7) / 2 = 247880 = T(S) from system 1.
+EXACT AGREEMENT across two independent engines.
+
+Additionally the identity Hsum = 2T + P was checked after EVERY s
+(1e6 checks, identFails = 0), and the census checkpoints
+1e6 / 1e7 / 3e7 / 9e7 reproduce the published values exactly
+(T = 247880 / 2479507 / 7439578 / 22317248,
+ N = 130262 / 1199055 / 3474968 / 10090622).
+
+Rebuild note: the 0520z session's original census_v2.js was lost to a
+sandbox environment reset; census_v3.js is an independent rewrite of the
+same mathematical spec, verified per-s against factor_mult.js at 1e5
+(99,998 spans, 0 mismatches) before this gate was re-run.

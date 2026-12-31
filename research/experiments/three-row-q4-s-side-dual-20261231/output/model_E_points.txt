@@ -1,0 +1,56 @@
+M(S) / E(S) table — analytic model M(S) (model_v3.js) vs exact census T(S)
+================================================================================
+Session: 0520z fast lane, scope (d) — E(S) = T(S) - M(S) measurement.
+Model M(S) = mo + me1 + me2 from the K8268 closed-form density program
+(same formulas as fast_census.js modelAt; model_v3.js is an independent
+rewrite with exact isqrt (double fast path + BigInt strict fallback) and
+Kahan-Neumaier compensated summation).
+
+Rebuild note: the 0520z session's model_v2.js was lost to a sandbox environment
+reset. model_v3.js was rewritten from the same mathematical spec and
+calibrated at S=1e6 against fast_census.js modelAt: exact agreement
+(mo=99189.734, me1=99188.038, me2=49594.971, M=247972.743). All M values
+below are from model_v3.js and agree digit-for-digit with the pre-reset
+model_v2.js values recorded in the session log.
+
+Closed form (K8268, cited): M(S)/S -> 0.247973444070
+= 5*sqrt(2)*asinh(sqrt((sqrt(2)-1)/2))/(4*pi).
+
+--------------------------------------------------------------------------------
+S            mo            me1           me2           M(S)          M/S
+1e6      99189.734     99188.038     49594.971    247972.743    0.247972742581
+1e7     991895.977    991894.056    495945.133   2479735.166    0.247973516581
+3e7    2975681.714   2975679.160   1487838.416   7439199.290    0.247973309675
+9e7    8927043.335   8927040.861   4463522.898  22317607.095    0.247973412168
+1e8    9918937.542   9918937.887   4959471.826  24797347.255    0.247973472552
+3e8   29756816.331  29756813.045  14878404.900  74392034.276    0.247973447587
+1e9   99189381.003  99189374.775  49594681.986 247973437.764   0.247973437764
+--------------------------------------------------------------------------------
+mo = odd-column contribution, me1 = even-column (a2 even) contribution,
+me2 = even-column (a2 odd) contribution (K8268 decomposition).
+
+M/S oscillates around the closed form 0.247973444070 at the 1e-8 level
+(alternating sign pattern visible at 1e7/3e7/9e7), consistent with the
+secondary term structure of the density expansion.
+
+E(S) = T(S) - M(S), exact census T vs analytic model
+--------------------------------------------------------------------------------
+S          T(S) (census)      M(S) (model)      E(S)         E/S
+1e6          247880           247972.743       -92.743     -9.2743e-5
+1e7         2479507          2479735.166      -228.166     -2.28166e-5
+3e7         7439578          7439199.290      +378.710     +1.26237e-5
+9e7        22317248         22317607.095      -359.095     -3.98994e-6
+1e8        24797494         24797347.255      +146.745     +1.46745e-6
+3e8        74391781         74392034.276      -253.276     -8.4425e-7
+1e9       247971469        247973437.764     -1968.764    -1.96876e-6
+--------------------------------------------------------------------------------
+T(S) sources: exact root-sieve census (census_v3.js, this kit; 1e6-9e7
+checkpoints identical to the K8269 published values; 1e8, 3e8, 1e9 are
+NEW checkpoints first computed in this session). E/S is O(1e-5) and
+changes sign irregularly at these scales (-,-,+,-,+,-,- through 1e9)
+— no monotone drift and no clean decay; the model captures T(S) to a
+relative 1e-4..1e-6 at S >= 1e7.
+
+Status: M values are model outputs (analytic approximation, not a theorem
+about T). E(S) is an exact difference of a census integer and a model value;
+its size measures model error only.
