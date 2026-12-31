@@ -1896,3 +1896,32 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck45 (0339z lane, 05:07Z) - RESULTS
+
+- +248747 LOSS(2) @15M standard clean (r28 cold
+  re-measure): gate pp1-pp4 node-exact 7,557,765 4/4
+  result=2, third A/B @15M pair-identical result=2 nodes
+  9,026,666 ttHits 4,532,096 clean, legal 114==114.
+  KEY_DONE 05:04:22Z capres=15000000 res15=2.
+  Cross-wave determinism witness: the r28 re-measure is
+  node-exact with the wave-lost r27 local measurement
+  disclosed in the 57th-wave recovery entry above (gate
+  7,557,765, third 9,026,666) - the first publication of
+  this key (321644 takeover15 precedent).
+- Fixed audit 52/52 PASS 0 FAIL (audit-ck45-0339z.log).
+  -> 52/63 = 42 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 1 LOSS(2) @30M cap-escalation (320623)
+  + 8 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771/321644/233597/
+  238725), WIN 0.
+- Runner r28 continues: 243809 (cap-escalation: 15M
+  pp1-pp4 all result=0 undecided, 30M battery in progress)
+  + 313561 in flight (launched 05:04:23Z). 11 keys
+  remain. Publish-as-you-go.
+- 9399 measurement ownership stays 0339z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
