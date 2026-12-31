@@ -1,0 +1,75 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 672,
+   "seconds": 0.0,
+   "info": {
+    "note": "S_cf==raw_S, B=S//2, below<=>V>=1, normalized V for (2,5)"
+   }
+  },
+  "G2_lemma_P25": {
+   "pass": true,
+   "checks": 2470,
+   "seconds": 0.01,
+   "info": {
+    "identity": "V(2,5)*D25 = C(N-5,t-4)*Num25 + 17*D25, D25=(t-1)(t-2)(t-3)",
+    "grid": "t=4..79 x w=4..19, factored + quartic forms",
+    "note": "quartic in t, leading coeff -(v^2+3v+1) < 0 => Num -> -inf"
+   }
+  },
+  "G3_lemma_R25": {
+   "pass": true,
+   "checks": 7454,
+   "seconds": 0.02,
+   "info": {
+    "chain": "C >= (tv)^(t-4)/(t-4)! >= (2t)^(t-4)/(t-4)!; base t=9: 18^5 > 16*8*7*6*5!; ratio step (2t+2)/t > 1; (8,2) direct: C(19,4)=3876 > 3360",
+    "num_negative_grid_points": 1801
+   }
+  },
+  "G4_lemma_U25": {
+   "pass": true,
+   "checks": 4829,
+   "seconds": 0.02,
+   "info": {
+    "facts": [
+     "dNum(4,v)=183v^3-106v^2-123v+22>0 (v>=2)",
+     "d2Num(4,v)=90v^3-112v^2-294v-12: -328 at v=2, >0 v>=3",
+     "d2Num25 downward parabola in t",
+     "v=2: vertex 19/11<4 => dNum decreasing on [4,inf)",
+     "v>=3: r1<4<r2 => dNum incr [4,r2], decr (r2,inf)",
+     "Num(4,v)=48v(4v^2-3v+1)>0",
+     "=> Num >= 0 exactly on an interval [4, e(v)]"
+    ]
+   }
+  },
+  "G5_lemma_E25": {
+   "pass": true,
+   "checks": 1385,
+   "seconds": 0.0,
+   "info": {
+    "facts": [
+     "Num(3v-1,v)=(v-1)(450v^3-291v^2-427v+290)",
+     "Num(3v,v)=-(3v-2)(9v^4-117v^3+3v^2+117v-44)",
+     "Num(3v+1,v)=-3(18v^5-78v^4-25v^3+88v^2-41v+6)",
+     "classes: [2,4]->3v+1, [5,12]->3v, >=13->3v-1",
+     "v=13 transition = quartic sign flip 9v^3(v-13)+..."
+    ]
+   }
+  },
+  "G6_assembly": {
+   "pass": true,
+   "checks": 3344,
+   "seconds": 2.36,
+   "info": {
+    "exit_grid": "v=2..400 (Num level AND V level)",
+    "engine_grid": "v=2..60",
+    "B_level": "v=2..19",
+    "note": "below(2,5)(t,w) <=> 4 <= t <= 3(w-2)+1-delta(w-2)"
+   }
+  }
+ },
+ "status": "ALL GATES PASS",
+ "total_checks": 20154,
+ "seconds": 2.4
+}
