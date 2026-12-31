@@ -28,6 +28,8 @@ the completeness of this scan. Resolves 3 of the 16 open K_min=4 mults
   quantitative cross-checks vs published 1e10/1e11 histograms.
 - cand_4_211953503751.meta.json — candidate generation metadata
   (pbound=460384, 9567 split primes, 5256691 candidates).
+- repro_check_fo112.txt — fresh-directory rerun byte-identical (cands + hits),
+  3 chunks, follow-up to the initial publication.
 
 ## full hits (NOT pushed; digest + recipe)
 hits_4_211953503751.txt — 28,309,582 bytes, 555,870 data rows + 1 header,
@@ -51,6 +53,7 @@ sha256 2e05ff55a9af63a8ca3154bdb77a7ce66475aaffa8ed2387677d541f1d5df661 output/c
 sha256 b8a4fd80c4b0270eec9ece5917d0b8837cb472cf1f08f68aa681c9620082d20f output/combo_verify_fo3.txt
 sha256 6cf7c12907cd012a08aac1cee761bf23ddc2ca8dbc9cca4911e95a8f64ed6210 output/engine_check_461k.txt
 sha256 45b11bd1f7f198c79eba83274b87f9e98a15f4ee891c581d3704408ee89f54cd output/report_4_211953503751.txt
+sha256 3aa771ec887a5620afed0a59bec2fc1cc949a5b2b01e57920569e6d3b0194793 output/repro_check_fo112.txt
 
 ## provenance
 - Continuation of the 0950z fast lane (scan_4@1e11, K8286, commits ce00ccba +

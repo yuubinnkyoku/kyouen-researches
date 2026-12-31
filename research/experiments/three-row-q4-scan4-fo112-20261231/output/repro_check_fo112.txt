@@ -1,0 +1,11 @@
+repro_check_fo112.txt — scan_4@211953503751 reproducibility rerun (0950z fast lane, follow-up)
+
+Fresh directory (repro112/), same engine ladder_scan_461k.js (sha256
+417506ad8aa59cdd3ac87ac58913920e3ac9914f436d281addbe0ca4eb97f975):
+- cands 4 211953503751: pbound=460384, primes=9567, raw=5256695, dedup=5256691
+  cand_4_211953503751.txt byte-identical to the published run.
+- run 4 211953503751: DONE in 3 chunks (~275s each), 0 unresolved,
+  counts {span:555870, ...} identical.
+  hits_4_211953503751.txt byte-identical to the published run:
+  28,309,582 bytes, sha256 ca51bd4e3d76743a4e3c65b249bfe1174c13c454bfc372eaa9f1b51332aa9edd.
+Deterministic reproduction confirmed (cands + hits).

@@ -18,6 +18,8 @@ mult=112 の witness (211,953,503,751) を Smax に選び、
 - 量的交叉: s <= 1e10 部分 28,592 行・s <= 1e11 部分 267,719 行の
   per-mult ヒストグラムが出版済み 1e10/1e11 kit と全数一致。
 - FO(45)/FO(90)/FO(112) の combo_verify PASS ×3 (90/45/0, 180/90/0, 224/112/0)。
+- 再現性 (follow-up): 新規ディレクトリ再実行で cands/hits とも
+  byte-identical (3 チャンク、`output/repro_check_fo112.txt`)。
 - 備考: 実行中に環境リセットがあり作業ディレクトリが消失した
   (1e11 チャンク 1 本分を損失)。K8286 はリセット前に出版・blob 検証済み。
   engine・search11 dump・combo_verify を出版パスから再取得して再構築し、
