@@ -1179,3 +1179,18 @@ owner's exclusive right.
   if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
   is the chain owner's exclusive right.
+
+## reset wave disclosure (1555z lane) - 17:12Z
+
+- Env reset ~16:50Z (second reset wave of the day) killed runner
+  r15 (pid 31140) and wiped the local kit. 48/63 raw-published
+  safe on main (TAKEOVER7 evidence, 49107ab9); in-flight 364405 +
+  342815 (launched 16:28:35Z, no KEY_DONE) lost, resume-safe cold.
+  Lane continues with re-bridge -> k18cal bracket -> audit ->
+  runner r16 (this session if time permits, else the next hourly
+  run).
+- 12243 measurement ownership: 1555z lane (1258z successor); a
+  foreign publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
