@@ -369,3 +369,25 @@ chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 in-flight partial protection 1 (0630z lane, 2026-12-31 06:51Z)
+
+- Both first-wave keys are 30M battery keys; publishing their
+  completed passes early (12016/9399 in-flight partial protection
+  precedent) so a wave recovery re-bridge skips them via skip-grep.
+- 144692 (dual {6439, 14711} p613, no prior published measurement -
+  first publication here): legal derived=98==98; 15M gate pp1-pp4
+  INDET budget-exact (nodes=15000000 4/4); 30M battery b1 INDET
+  budget-exact (nodes=30000000) - a deep trap key, ladder/supp60
+  candidate on the 489047/409792 pattern. Key NOT done; done marker
+  absent; measurement continues (b2-b4, then third A/B @30M, A30/B30
+  iff INDET).
+- 436472 (dual {12741, 14711} p806): legal derived=104==104; 15M
+  gate pp1-pp4 INDET budget-exact (nodes=15000000 4/4); 30M battery
+  b1 result=2 nodes=21,661,758 - node-exact match with the published
+  12741 kit battery rows (b1-b4 21,661,758, done 17:34:03Z), the
+  cross-kit determinism witness already holding at b1. Key NOT done;
+  measurement continues.
+- Files: gate/legal/slice partials for both keys + runner r6 log
+  snapshot. No done markers published. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch.
