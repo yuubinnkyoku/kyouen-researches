@@ -313,3 +313,59 @@ occurs at 2.18e12.
 With these, every mult value 1..16 has a certified first occurrence;
 the smallest mult with no known occurrence is now 17 (scan would need
 `emin = 8`: patterns of `D = 34/35`, min pattern `p q^8`).
+
+## 8. Structure corollary and growth observations (0130z continuation)
+
+**Corollary 8.1 (proved, from Theorem 1).** Let `s >= 3` with
+`n = s^2+8 = 2^a * p^e * q`, `p = 1 (8)` prime, `q` prime, `q != p`,
+`e >= 1`, and the odd part of `n` congruent `1 (8)`. Then
+`mult(s) = e+1`. (Proof: the odd part being `1 (8)` forces
+`q = 1 (8)`, so no inert prime divides `n` oddly; `D = (e+1)*2`;
+`q`'s exponent 1 is odd, so `S = 0`; `mult = (2(e+1)-0)/2 = e+1`.)
+The first occurrences of `mult = 3, 5, 7, 11` are exactly of this
+type: `915 = 17^2*2897`, `6984: 2^3*17^4*73`, `73923069:
+17^6*226394801`, `2176072747695: 17^10*2348862564617` (each with the
+cofactor prime, `1 (8)`, verified).
+
+**Proposition 8.2 (proved lower bound).** An `e+1`-type span for
+`mult = M` (necessarily `e = M-1`) satisfies
+`s^2+8 >= 17^(M-1)*41` (smallest split prime 17; smallest split
+cofactor `q != p` is 41), hence
+`s >= isqrt(17^(M-1)*41 - 8)`. Consequently the first occurrences of
+`mult = 9` (`s = 149365 < 534795`), `mult = 13` (`s = 63977712 <
+154555853`), and `mult = 15` (`s = 21123829 < 2627449502`) are
+provably NOT of `e+1` type; their actual patterns are `{2,2,1}`
+(`D = 18`), `{2,2,2}` (`D = 27, S = 1`), `{4,2,1}` (`D = 30`). For
+`mult = 17` the `e+1` bound is `s >= 44,666,641,544`, while the
+minimal f-vector `{4,6}` (`D = 35, S = 1`) needs only
+`17^4 * q^6`-order factors - the first occurrence is expected far
+below the `e+1` bound (left to the 0200z scope (c) census).
+
+**Lemma 8.3 (proved).** `s^2+8` is never a square for `s >= 3`
+(`8 = (t-s)(t+s)` forces `t-s = 2, t+s = 4`, i.e. `s = 1`). Hence a
+pure `p^4 q^6` realization of `mult = 17` is impossible (it would
+make `s^2+8 = (p^2 q^3)^2`); every `{4,6}`-type span carries an
+odd power of 2 (`s = 0 (4)`, `2^3 || n`) or another odd-exponent
+factor.
+
+**Observations (not universal claims).**
+
+- Pattern shares among the certified enumerations: `mult = 11`:
+  219/342 (64%) are `17^10 * q` (q prime), 104/342 (30%) carry an
+  additional inert square, 19/342 other split composites;
+  `mult = 14`: 235/368 (64%) are `17^6 * q * r` (q, r prime),
+  114/368 (31%) `17^6 * q * r * e^2` (e inert).
+- Growth of the counting functions (complete enumerations):
+  `N_11`: 1@1e13, 3@1e14, 46@1e15, 100@2.5e15, 179@4.9e15, 342@1e16
+  (local log-log slopes 0.48, 1.19, 0.86, 0.84); `N_14`: 9@1e9,
+  38@1e10, 85@2.5e10, 178@5e10, 368@1e11 (slopes 0.63, 0.88, 1.07).
+  Both are consistent with linear growth `N_M(S) ~ C_M * S` with a
+  slowly decaying density `N/S` (M=11: 4.6e-14 -> 3.6e-14;
+  M=14: 3.8e-9 -> 3.6e-9), as expected from the fixed
+  `sum_{p=1(8)} 1/p^emin` class density.
+- Hit-rate consistency for the prime pattern: within the `17^10`
+  classes, the fraction of candidates whose cofactor
+  `m = (s^2+8)/17^10` is prime is 219/9920 = 2.2%, matching the
+  heuristic `1/ln(m) ~ 1/43 = 2.3%` at the hit masses
+  (`m ~ 5e17`); note `m = 1 (8)` is automatic (s odd), so the AP
+  prime density and the `1 (8)` condition cancel.

@@ -102,6 +102,30 @@ back by 969c154d and completed here, extended to 9e7.
    occurrences; the smallest unresolved value is 17 (emin = 8,
    patterns of D = 34/35, min pattern `p q^8`).
 
+5. **Structure corollary and growth observations** (kit README
+   section 8, item K8269 continuation 2):
+   - **Corollary 8.1 (proved)**: `n = s^2+8 = 2^a p^e q` with
+     `p = 1 (8)` prime, `q` prime, odd part `1 (8)` implies
+     `mult(s) = e+1`. First occurrences of mult 3, 5, 7, 11 are
+     exactly of this type.
+   - **Proposition 8.2 (proved)**: e+1-type spans for mult M
+     satisfy `s >= isqrt(17^(M-1)*41 - 8)`; hence the first
+     occurrences of mult 9 (149365 < 534795), 13 (63977712 <
+     154555853), 15 (21123829 < 2627449502) are provably not of
+     e+1 type (patterns {2,2,1}, {2,2,2}, {4,2,1}); mult 17 e+1
+     bound: s >= 44,666,641,544.
+   - **Lemma 8.3 (proved)**: `s^2+8` is never a square for
+     `s >= 3` (`8 = (t-s)(t+s)` forces `s = 1`), so a pure
+     `p^4 q^6` realization of mult 17 is impossible; every {4,6}-
+     type span carries `2^3 || n` (s = 0 mod 4) or another
+     odd-exponent factor.
+   - Observations: pattern shares (mult 11: 64% `17^10 q`, 30%
+     inert square; mult 14: 64% `17^6 q r`), counting-function
+     growth consistent with linear `N_M(S) ~ C_M S` (local
+     slopes 0.84-0.86 for M=11 at 1e15-5e15, 0.88-1.07 for M=14
+     at 1e10-5e10), prime-pattern hit rate 2.2% vs heuristic
+     `1/ln m ~ 2.3%`.
+
 ## Publications
 
 - experiment: research/experiments/three-row-q4-mult-factorization-20261231/
