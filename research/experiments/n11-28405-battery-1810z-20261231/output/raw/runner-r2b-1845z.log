@@ -1,0 +1,13 @@
+P28405B_R2B_LAUNCH_RECORD (hand-written: the r2b recovery re-measurement used
+direct measure_one_28405.sh invocations, not parallel_slice_28405.sh, so no
+automatic runner log was produced; lines below record the actual launches,
+cross-checked against the slice logs' ONE_START/KEY_DONE lines)
+P28405B_LAUNCH 561681 18:45:50Z wave1 STOP_AT_WIN=1
+P28405B_LAUNCH 854577 18:45:50Z wave1 STOP_AT_WIN=1
+P28405B_LAUNCH 866206 18:52:39Z wave2 STOP_AT_WIN=1
+P28405B_STOP_AT_WIN_PRESENT 18:53:37Z (stop-first-win.txt written by the 561681 worker; no further launches)
+P28405B_END 18:55:27Z done=3/63 (all three launched keys completed)
+# 866210 / 866213 were NOT relaunched in r2b: their r2 workers were killed
+# mid-gate (pp3) by the 1841z environment reset, no verdict rows exist, and
+# the STOP_AT_WIN halt takes precedence over re-queueing; they remain
+# unmeasured for the next runner after adjudication.
