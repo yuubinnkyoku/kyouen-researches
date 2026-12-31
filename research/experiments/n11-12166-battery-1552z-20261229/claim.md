@@ -868,3 +868,24 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+
+## ck24 (0907z lane, r13) - 31/63 (10:39Z)
+
+- +356829 LOSS(2) @15M standard clean: gate 4/4 node-exact
+  6,702,901, third A/B pair-identical 8,051,995 clean,
+  KEY_DONE 10:32:49Z (r13).
+- +360768 LOSS(2) @15M standard clean: gate 4/4 node-exact
+  10,528,382, third A/B pair-identical 12,635,884 clean,
+  KEY_DONE 10:37:46Z (r13).
+- Fixed audit 31/31 PASS 0 FAIL (audit-ck24-0907z.log);
+  REMAINING 32, r13 in flight (364166 + 367653 launched
+  10:32:49Z/10:37:46Z, maxpar 2, budget 100000s).
+- Battery cumulative: 31/63 = 31 LOSS(2), WIN 0,
+  INDET-final 0; 30M battery keys 1 (337910);
+  third-escalation keys 0.
+- 12166 measurement ownership: 0907z lane; a foreign
+  publish triggers yield. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's
+  exclusive right.
