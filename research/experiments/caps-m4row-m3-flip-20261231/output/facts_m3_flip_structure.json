@@ -1,0 +1,55 @@
+{
+ "claim": "2010z fast lane M3-FLIP structure lemmas (provisional K8353)",
+ "constructor": "build_NumL_a (K8303 G6 lineage)",
+ "window": "a=6..130 full sign matrix (dNum(4,3,k), k=0..a+1)",
+ "three_phase": "signs = [0]x(z+1) + [+]x(m-z) + [-]x(DEG-m), DEG=a+1",
+ "zero_triangle_prefix": "z(a) = max(-1, floor((a-1)/4) - 4), exact for all a=6..130",
+ "zero_triangle_cross_check": "FRONT-DEPTH (K8331) v=3 t=4 instance: z(37)=5=M-4, z(130)=28=M-4",
+ "band_contiguity": "positive band (z(a), m(3)(a)] has no holes; all k > m strictly negative; no accidental zeros above the prefix",
+ "single_crossing": "per level k: at most one - -> + transition over a=6..130, never + -> -; -> 0 only via the zero triangle (z non-decreasing, so once 0 stays 0)",
+ "flip_year_function": "a(k) = min{a: dNum(4,3,k)(a) > 0}, levels k=3..122 (0,1,2 positive at a=6)",
+ "flip_function_monotone": "non-decreasing, increments in {0,1,2}",
+ "double_flips_increment0": {
+  "a=7": [
+   3,
+   4
+  ],
+  "a=8": [
+   5,
+   6
+  ],
+  "a=14": [
+   12,
+   13
+  ]
+ },
+ "double_flip_note": "the three +2 jumps of the m(3) column are exactly these simultaneous two-level crossings",
+ "delayed_flips_increment2_skip_years": [
+  18,
+  38,
+  56,
+  74,
+  92,
+  109,
+  127
+ ],
+ "delayed_flip_note": "one-year delays skip exactly the K8352 stall list {18, 38, 56, 74, 92, 109, 127}",
+ "per_year_flip_counts": "0 iff stall year, 2 iff a in {7,8,14}, else 1",
+ "column_reconstruction": "m(3)(a) = 2 + sum of flip counts over years 7..a (exact for a=6..130)",
+ "offset_model_equivalence": "for k >= 12: a(k) = min{a >= 14: a-1-#stalls<=a >= k}; for k=6..11: a(k) = k+2 (pre-14 a-2 regime); k=3,4,5 are the double-flip head",
+ "mechanism_a14": "levels 12, 13 both cross - -> + between a=13 and a=14 (dNum(4,3,12): -53202268946534400 -> +944405887256216985600; dNum(4,3,13): -1295367595441920000 -> +8180630536593715200)",
+ "mechanism_a18": "level 17 negative at a=17 and a=18, positive from a=19 (one-year delay = the stall)",
+ "mechanism_level20": "flips at a=22, still increasing at a=40, positive straight to a=96, enters the triangle at a=97 (no re-crossing)",
+ "verification": {
+  "status": "ALL GATES PASS",
+  "total_checks": 18646,
+  "seconds": 38.29,
+  "gates": {
+   "G1_three_phase_matrix_a6_130": 15943,
+   "G2_per_level_single_crossing": 2081,
+   "G3_flip_year_function_and_counts": 490,
+   "G4_offset_model_equivalence": 118,
+   "G5_mechanism_spot_values": 14
+  }
+ }
+}
