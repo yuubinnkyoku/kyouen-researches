@@ -272,3 +272,32 @@ chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER3 recovery1 (0226z long-term lane, 2026-12-31 03:44Z)
+
+- Env reset ~03:22-03:27Z wiped the local kit and killed
+  runner r4 mid-key (144692 + 436472 gate pp2 in flight;
+  their pp1 rows completed 03:15:39-46Z locally, res=0
+  budget-exact 15M INDET, were unpublished and are lost -
+  resume-safe cold re-measure). Published state stands:
+  5/63 = 5 LOSS(2), WIN 0.
+- Re-bridge from main alone: 59/59 files git-blob-SHA-1-exact
+  (per-key raws 20 + raw-k18cal pair 2 + slice/audit/k18cal/
+  runner history logs 30 + scripts 8 + input 2 + root docs
+  7 minus runner-r4 snapshot not re-fetched; functional set
+  complete). Engine pins sha256-verified (jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430f
+  / keys-14711 aaf73ca0).
+- k18cal RECOVERY2 bracket PASS 03:42:00Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean
+  (rows appended to the raw-k18cal pair, republished with
+  this commit).
+- Fixed audit 5/5 PASS 0 FAIL (audit-recovery2-0226z.log).
+- Runner r5 launched 03:42:07Z (pid 23244, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid): 144692 + 436472 cold.
+  Publish-as-you-go ck4+.
+- 14711 measurement ownership stays with the 0226z lane.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
