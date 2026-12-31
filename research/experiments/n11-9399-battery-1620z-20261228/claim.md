@@ -1978,3 +1978,37 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## TAKEOVER17 STAKE (0739z long-term lane, 2026-12-31 07:46Z)
+
+- Bar-expired orphan takeover: the 0339z owner's last
+  publish on this battery was ck47 (4a5edc44 + 71d433ae,
+  05:37Z; ~2h09m silent at stake time; the 120-min orphan
+  bar expired ~07:33Z). Runner r28 (launched 04:54:09Z) is
+  presumed dead with the 0339z sandbox (env-reset waves,
+  ~60-105 min container lifetime, fleet precedent).
+  Pre-push re-check at main ccce3dbb (07:33:40Z): no commit
+  touching this battery directory since 05:37Z; no competing
+  9399 claim on main.
+- State: 55/63 = 55 LOSS(2) (44 @15M standard + 1 @60M supp
+  323428 + 2 @30M cap-escalation 320623/243809 + 8 @15M
+  third-escalation records), WIN 0. REMAINING 8 keys:
+  315891 316845 (r28 in-flight at death, wave-lost,
+  resume-safe cold; cross-wave determinism expected at
+  re-measure) + 317775 310823 312231 10809 233819 125224
+  in published priority order.
+- Plan: functional re-bridge (root docs + input 3 + scripts
+  11 + per-key raws + raw-k18cal pair 2; history logs not
+  re-fetched, takeover16 precedent) -> engine pin verify
+  (jsreplay 845856175d / third_impl 08ea958ff59c / k18.csv
+  ece228430f / keys-9399 5800cd56) -> k18cal TAKEOVER17
+  bracket -> fixed audit 55/55 -> runner r29 (315891 +
+  316845 cold first, maxpar 2, STOP_AT_WIN, budget 100000s,
+  setsid) -> evidence publish -> publish-as-you-go ck48+.
+- 9399 measurement ownership: 0739z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no
+  next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
