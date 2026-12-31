@@ -323,3 +323,33 @@ owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## RECOVERY (0915z long-term lane, 2026-12-31 10:35Z)
+
+ENV RESET NOTE (~10:10-10:15Z): the 0915z container reset;
+runner r3 (pgid 46570) died with it. Lost: the r3 slice logs
+and the in-flight partial gate pp1 rows for 251838 + 492927
+(both INDET budget-exact 15,000,000 as measured before the
+reset, unpublished; both resume-safe cold). No done-key raws
+were lost (7/7 published raw sets intact on main).
+
+Recovery complete: functional re-bridge 43/43 blob-exact from
+main alone. Pins re-verified: jsreplay 845856175d /
+third_impl 08ea958ff59c / keys-14783 be215c32 / k18.csv
+ece228430f (MANIFEST 41/41). k18cal RECOVERY bracket PASS
+10:30:50Z (gate pp1/pp2 node-exact 2,794,769 result=2, walls
+39/55s co-hosted; third 3,206,199 / 1,825,665 / 66,792 clean,
+identical to TAKEOVER and START; rows appended to the
+raw-k18cal pair, republished with this commit). Fixed audit
+7/7 PASS 0 FAIL (audit-recovery-0915z.log). Recovery runner r4
+launched 10:30:55Z (pgid 19792, maxpar 2, budget 100000s,
+STOP_AT_WIN, setsid detached; 251838 + 492927 cold first
+/proc single-family verified). 251838 remains the cross-wave
+determinism witness obligation: cold re-measure must reproduce
+the ck4 disclosure (15M gate 4/4 INDET budget-exact -> 30M
+battery result=2, b1 node-exact 15,426,774). 56 keys
+remaining. 0 WIN rows, STOP_AT_WIN not triggered.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
