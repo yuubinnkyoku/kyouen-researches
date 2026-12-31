@@ -1,0 +1,324 @@
+{
+ "per_a": {
+  "60": {
+   "fronts_v2_8": {
+    "2": 16,
+    "3": 11,
+    "4": 8,
+    "5": 6,
+    "6": 5,
+    "7": 4,
+    "8": 3
+   },
+   "m_v2_8": {
+    "2": 51,
+    "3": 56,
+    "4": 61,
+    "5": 61,
+    "6": 61,
+    "7": 61,
+    "8": 61
+   },
+   "e2": 142,
+   "e3": 375
+  },
+  "61": {
+   "fronts_v2_8": {
+    "2": 17,
+    "3": 12,
+    "4": 9,
+    "5": 7,
+    "6": 5,
+    "7": 4,
+    "8": 3
+   },
+   "m_v2_8": {
+    "2": 52,
+    "3": 57,
+    "4": 62,
+    "5": 62,
+    "6": 62,
+    "7": 62,
+    "8": 62
+   },
+   "e2": 144,
+   "e3": 381
+  },
+  "62": {
+   "fronts_v2_8": {
+    "2": 17,
+    "3": 12,
+    "4": 9,
+    "5": 7,
+    "6": 5,
+    "7": 4,
+    "8": 3
+   },
+   "m_v2_8": {
+    "2": 52,
+    "3": 58,
+    "4": 63,
+    "5": 63,
+    "6": 63,
+    "7": 63,
+    "8": 63
+   },
+   "e2": 147,
+   "e3": 388
+  },
+  "63": {
+   "fronts_v2_8": {
+    "2": 17,
+    "3": 12,
+    "4": 9,
+    "5": 7,
+    "6": 5,
+    "7": 4,
+    "8": 3
+   },
+   "m_v2_8": {
+    "2": 53,
+    "3": 59,
+    "4": 64,
+    "5": 64,
+    "6": 64,
+    "7": 64,
+    "8": 64
+   },
+   "e2": 149,
+   "e3": 394
+  },
+  "64": {
+   "fronts_v2_8": {
+    "2": 18,
+    "3": 12,
+    "4": 9,
+    "5": 7,
+    "6": 6,
+    "7": 4,
+    "8": 4
+   },
+   "m_v2_8": {
+    "2": 54,
+    "3": 60,
+    "4": 65,
+    "5": 65,
+    "6": 65,
+    "7": 65,
+    "8": 65
+   },
+   "e2": 152,
+   "e3": 400
+  }
+ },
+ "judgments": {
+  "J1_e2_60_reproduction": {
+   "value": 142,
+   "expected": 142,
+   "pass": true
+  },
+  "J2_pair_60_61": {
+   "e2_60": 142,
+   "e2_61": 144,
+   "incr": 2,
+   "predicted_e2_61": 144,
+   "is_glitch_pair": true,
+   "pass": true
+  },
+  "J2b_chain_after_pair": {
+   "e2_62": 147,
+   "e2_63": 149,
+   "e2_64": 152,
+   "incr_62": 3,
+   "incr_63": 2,
+   "incr_64": 3
+  },
+  "J3_L3_stall_law": {
+   "61": {
+    "value": 52,
+    "predicted": 52,
+    "pass": true
+   },
+   "62": {
+    "value": 52,
+    "predicted": 52,
+    "pass": true
+   },
+   "63": {
+    "value": 53,
+    "predicted": 53,
+    "pass": true
+   },
+   "64": {
+    "value": 54,
+    "predicted": 54,
+    "pass": true
+   }
+  },
+  "J3_stall_at_62": {
+   "m2_61": 52,
+   "m2_62": 52,
+   "is_stall": true,
+   "predicted_both": 52
+  },
+  "J4_L6_e3": {
+   "e3": {
+    "60": 375,
+    "61": 381,
+    "62": 388,
+    "63": 394,
+    "64": 400
+   },
+   "increments": {
+    "61": 6,
+    "62": 7,
+    "63": 6,
+    "64": 6
+   },
+   "pair_63_64_is_double_plus6": true
+  },
+  "J5_fronts_vs_FRONT_DEPTH": {
+   "60": {
+    "2": {
+     "front": 16,
+     "M": 19,
+     "expected_depth": 16,
+     "pass": true
+    },
+    "3": {
+     "front": 11,
+     "M": 14,
+     "expected_depth": 11,
+     "pass": true
+    },
+    "4": {
+     "front": 8,
+     "M": 11,
+     "expected_depth": 8,
+     "pass": true
+    },
+    "5": {
+     "front": 6,
+     "M": 9,
+     "expected_depth": 6,
+     "pass": true
+    },
+    "6": {
+     "front": 5,
+     "M": 8,
+     "expected_depth": 5,
+     "pass": true
+    },
+    "7": {
+     "front": 4,
+     "M": 7,
+     "expected_depth": 4,
+     "pass": true
+    },
+    "8": {
+     "front": 3,
+     "M": 6,
+     "expected_depth": 3,
+     "pass": true
+    }
+   },
+   "61": {
+    "2": {
+     "front": 17,
+     "M": 20,
+     "expected_depth": 17,
+     "pass": true
+    },
+    "3": {
+     "front": 12,
+     "M": 15,
+     "expected_depth": 12,
+     "pass": true
+    },
+    "4": {
+     "front": 9,
+     "M": 12,
+     "expected_depth": 9,
+     "pass": true
+    },
+    "5": {
+     "front": 7,
+     "M": 10,
+     "expected_depth": 7,
+     "pass": true
+    },
+    "6": {
+     "front": 5,
+     "M": 8,
+     "expected_depth": 5,
+     "pass": true
+    },
+    "7": {
+     "front": 4,
+     "M": 7,
+     "expected_depth": 4,
+     "pass": true
+    },
+    "8": {
+     "front": 3,
+     "M": 6,
+     "expected_depth": 3,
+     "pass": true
+    }
+   },
+   "62": {
+    "2": {
+     "front": 17,
+     "M": 20,
+     "expected_depth": 17,
+     "pass": true
+    },
+    "3": {
+     "front": 12,
+     "M": 15,
+     "expected_depth": 12,
+     "pass": true
+    },
+    "4": {
+     "front": 9,
+     "M": 12,
+     "expected_depth": 9,
+     "pass": true
+    },
+    "5": {
+     "front": 7,
+     "M": 10,
+     "expected_depth": 7,
+     "pass": true
+    },
+    "6": {
+     "front": 5,
+     "M": 8,
+     "expected_depth": 5,
+     "pass": true
+    },
+    "7": {
+     "front": 4,
+     "M": 7,
+     "expected_depth": 4,
+     "pass": true
+    },
+    "8": {
+     "front": 3,
+     "M": 6,
+     "expected_depth": 3,
+     "pass": true
+    }
+   }
+  }
+ },
+ "cross_checks": {
+  "a=60": 6,
+  "a=61": 6,
+  "a=62": 6,
+  "a=63": 6,
+  "a=64": 6
+ },
+ "total_cross_checks": 30,
+ "result": "ALL JUDGMENTS COMPUTED, 0 FAILURES"
+}
