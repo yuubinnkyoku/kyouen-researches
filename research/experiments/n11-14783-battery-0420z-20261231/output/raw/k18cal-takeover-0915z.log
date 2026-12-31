@@ -1,0 +1,16 @@
+# k18cal TAKEOVER bracket console capture (0915z long-term lane)
+# Run: bash scripts/k18cal_14783.sh TAKEOVER  (2026-12-31, engine sha pins
+# verified in-script: jsreplay 845856175d, third_impl 08ea958ff59c; both
+# silent-passed). Console output was the single line:
+K18CAL_TAKEOVER 09:57:59Z
+# Measured rows appended by the run (from output/raw/raw-k18cal-gate.txt,
+# last pp1/pp2 data lines, and raw-k18cal-third.txt, last line):
+k18cal,15000000,pp1,replay,0,5,88,0,15000000,2,2794769,51,1152921504606848033,268435456
+k18cal,15000000,pp2,replay,0,5,88,0,15000000,2,2794769,57,1152921504606848033,268435456
+k18cal,15000000,third,third,k18cal,5,88,88,2,3206199,1825665,48.51,1152921504606848033,268435456,clean,quads=95670,ttOverwrites=66792,memoPower=22
+# PINS PASS: gate 2,794,769 result=2 node-exact both passes; third
+# 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 - identical to the
+# 0420z START bracket and the lane convention pins. Walls 51/57s and
+# 48.5s third (real 2m41s incl. node startup) co-hosted with the 12243
+# runner r11 (2 workers) and the 14783 runner r3 launching concurrently;
+# node counts unchanged vs the START bracket walls 15-16s.

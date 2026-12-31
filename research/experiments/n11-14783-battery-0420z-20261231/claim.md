@@ -284,3 +284,42 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER evidence (0915z long-term lane, 2026-12-31 10:12Z)
+
+- Bridge complete: 43/43 functional files from main alone,
+  blob-exact against the ebd751a0-era listing (root docs 2 +
+  input 2 + scripts 9 + per-key raws 7x4=28 + raw-k18cal pair
+  2; history/audit/runner/slice logs not re-fetched, 12243
+  takeover5 precedent). MANIFEST-sha256 verified 41/41 on the
+  bridged files; engine/input pins: jsreplay 845856175d,
+  third_impl 08ea958ff59c, keys-14783 be215c32, k18.csv
+  ece228430f (MANIFEST pin match).
+- k18cal TAKEOVER bracket PASS 09:57:59Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 51/57s
+  co-hosted with the 12243 runner r11 and this kit's runner r3
+  launch; node counts unchanged vs the 0420z START walls
+  15-16s); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean - identical to START and the lane pins (rows
+  appended to the raw-k18cal pair, both republished with this
+  commit; capture in k18cal-takeover-0915z.log).
+- Fixed audit 7/7 PASS 0 FAIL (audit-takeover-0915z.log);
+  REMAINING 56 keys, head 251838 (the r2 wave-lost in-flight
+  dual, resume-safe cold re-measured; must reproduce the ck4
+  disclosure: 15M gate 4/4 INDET budget-exact -> 30M battery
+  result=2, b1 node-exact 15,426,774) + 492927 fresh-cold.
+- Runner r3 launched 09:58:08Z (pgid 46570, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc scan verified a
+  single runner family: 251838 + 492927 first, then the
+  remaining 54 in published priority order). Publish-as-you-go
+  ck5+ on KEY_DONE; runner-log snapshot republished with every
+  ck (runner-r3-0915z.log).
+- Host disclosure: this host also runs the 12243 battery runner
+  r11 (0915z lane, maxpar 2) - 4 node processes on 2 cores,
+  within the ~4-parallel lane guideline (0420z co-host
+  precedent).
+- 14783 measurement ownership: 0915z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
