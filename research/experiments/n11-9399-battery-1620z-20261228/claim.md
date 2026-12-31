@@ -1829,3 +1829,34 @@ owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck44 (0339z lane, 04:27Z) - RESULTS
+
+- +233597 LOSS(2) @15M third-escalation clean (r27
+  cold): gate pp1-pp4 node-exact 14,747,056 4/4
+  result=2, third A/B @15M pair-identical INDET
+  runlimit:cap (nodes 15,000,001 ttHits 7,276,471) ->
+  A30/B30 @30M pair-identical result=2 nodes 17,755,180
+  ttHits 8,663,959 clean, legal 106==106. KEY_DONE
+  04:22:16Z capres=15000000 res15=2.
+- +238725 LOSS(2) @15M third-escalation clean (r27
+  cold): gate pp1-pp4 node-exact 14,596,298 4/4
+  result=2, third A/B @15M pair-identical INDET
+  runlimit:cap (nodes 15,000,001 ttHits 7,224,003) ->
+  A30/B30 @30M pair-identical result=2 nodes 17,591,672
+  ttHits 8,520,119 clean, legal 112==112. KEY_DONE
+  04:22:08Z capres=15000000 res15=2.
+- Fixed audit 51/51 PASS 0 FAIL (audit-ck44-0339z.log).
+  -> 51/63 = 41 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 1 LOSS(2) @30M cap-escalation (320623)
+  + 8 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771/321644/233597/
+  238725), WIN 0.
+- Runner r27 continues: 243809 + 248747 in flight
+  (launched 04:22Z). 12 keys remain. Publish-as-you-go.
+- 9399 measurement ownership stays 0339z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
