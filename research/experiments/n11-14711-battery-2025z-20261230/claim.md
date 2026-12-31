@@ -617,3 +617,29 @@ chain owner's exclusive right.
 - supp60 continues: c2 in flight since ~08:08Z, then c3, c4,
   A60, B60 (~55 min remaining projected).
 - 11x11 empty board UNKNOWN; verdicts NOT consumed.
+
+## ck10 (0630z long-term lane, r7): +487989 LOSS(2) @15M standard clean
+
+- KEY_DONE 08:13:53Z (cold, launched 07:56:39Z; wall 1034s).
+- legal derived=114 == expected 114.
+- Gate: 15M pp1-pp4 result=2 node-exact 10,058,053 (4/4
+  concordant).
+- Third A/B @15M pair-identical: result=2 nodes=12,028,840
+  ttHits 5,906,519 clean.
+- Audit note: fixed audit 12 done keys PASS=11 FAIL=1
+  (audit-ck10-0814z.log); the single FAIL is 144692
+  WIN-gate-row, the 0-WIN-rows tripwire correctly firing on
+  the supp60 c1 @60M result=1 WIN-candidate row (partial
+  protection 1, e0ed0d50). Expected intermediate-state
+  behavior, not a raw defect; the audit gets a disclosed
+  supp60-WIN acceptance rule only after the full concordance
+  pattern is in hand.
+- State: 12/63 done keys = 11 LOSS(2) (10 @15M standard +
+  436472 @30M battery) + 1 INDET (144692, supp60 in flight:
+  c1 @60M result=1 WIN candidate nodes=30,940,884), WIN 0
+  resolved. All rows adoption-pending scratch; verdicts NOT
+  consumed.
+- In flight: 488737 (launched 08:07:52Z) and 489430 (launched
+  08:13:53Z), both cold; supp60 144692 c2 @60M running.
+- 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
