@@ -1,0 +1,177 @@
+{
+  "experiment": "caps-m4row-front-xcheck-degen-20261231",
+  "lane": "1820z fast lane",
+  "date": "2026-12-31",
+  "verifier": "scripts/verify_front_xcheck_degen.py",
+  "claims": {
+    "X1..X10": "independent cross-verification of K8331 (SEED-T / BFP / FRONT-DEPTH) via G1-linearity route",
+    "D1..D7": "universal theorem DEGEN-T: degenerate-region growth D_a = D_{a-1} disjoint_union N_a, N_a = {(t,v): tv = a-2, t>=4, v>=2}"
+  },
+  "gates": [
+    {
+      "gate": "X1",
+      "description": "構成子 vs 6項積形式の恒等性 (独立評価系の相互照合)",
+      "checks": 4165,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 2.45
+    },
+    {
+      "gate": "X2",
+      "description": "F 閉形式: Num(4,v) == P4(a,v)*F_a(4v) (積形式+構成子)",
+      "checks": 2560,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.55
+    },
+    {
+      "gate": "X3",
+      "description": "F shift-positivity: (s,r)=(a-6, x-a+4) 展開 14係数全正・定数240",
+      "checks": 1832,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "gate": "X4",
+      "description": "P4 ゼロ則: P4(a,v)==0 ⟺ a>=4v+5",
+      "checks": 9555,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.04
+    },
+    {
+      "gate": "X5",
+      "description": "SEED-T end-to-end: Num(4,v)==0 ⟺ a>=4v+5",
+      "checks": 3650,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.53
+    },
+    {
+      "gate": "X6",
+      "description": "Z-ROW: m∈[4,M] で6項すべてが個別に消滅 (mv<=a-1-m<=a-5 補題込み)",
+      "checks": 1252,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.01
+    },
+    {
+      "gate": "X7a",
+      "description": "窓分解恒等式: Num == R4*G1 - PiA*W (全窓 u∈[0,v])",
+      "checks": 1596,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.04
+    },
+    {
+      "gate": "X7b",
+      "description": "G1 の u 線形性: G1(u)-G1(u-1) == -t(B-1)(B-2)(B-3)",
+      "checks": 32946,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.03
+    },
+    {
+      "gate": "X7c",
+      "description": "Case I 端点: G1(v) 3項恒等式・G1(t-2)==t*H・H 25係数全正・G1>0 センサス",
+      "checks": 192985,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.1
+    },
+    {
+      "gate": "X7d",
+      "description": "Case II 恒等式: Num == (A!/u!)*J, J == N*G1 - W*D",
+      "checks": 9064,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 1.02
+    },
+    {
+      "gate": "X7e",
+      "description": "Case II 優越連鎖: 各不等式の厳密成立 (A>=t(t-1), 625則込み)",
+      "checks": 558589,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 54.25
+    },
+    {
+      "gate": "X8",
+      "description": "BFP end-to-end: M>=4 ⟹ Num(M+1,v) > 0",
+      "checks": 1624,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.52
+    },
+    {
+      "gate": "X9",
+      "description": "FRONT-DEPTH end-to-end: 差分表 d_k(4,v), 崩壊恒等式, Newton 形",
+      "checks": 3311,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.02
+    },
+    {
+      "gate": "D1",
+      "description": "退化軌跡: D* = t·prod_{i=0}^{a-2}(tv-i) == 0 ⟺ tv <= a-2 (t>=4)",
+      "checks": 17955,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.02
+    },
+    {
+      "gate": "D2",
+      "description": "成長則: D_a == D_{a-1} ⊔ N_a (集合としての等号)",
+      "checks": 194,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.01
+    },
+    {
+      "gate": "D3",
+      "description": "新点個数: |N_a| == d(a-2) - 2 - [2|(a-2)] - [3|(a-2)]",
+      "checks": 495,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "gate": "D4",
+      "description": "総数公式: |D_a| == sum_{t=4}^{a-2} (floor((a-2)/t) - 1)",
+      "checks": 295,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.01
+    },
+    {
+      "gate": "D5",
+      "description": "リトロディクション a=28..31 (K8328/K8329 出版値) + a=32 予測",
+      "checks": 5,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "gate": "D6",
+      "description": "停滞則: |N_a|==0 ⟺ (a-2 素数 or a-2 ∈ {4,6,9})",
+      "checks": 495,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.0
+    },
+    {
+      "gate": "D7",
+      "description": "約数対構造: N_a == {(d, n/d): d|n, 4 <= d <= n/2}",
+      "checks": 295,
+      "failures": 0,
+      "status": "PASS",
+      "seconds": 0.0
+    }
+  ],
+  "total_checks": 842863,
+  "total_failures": 0,
+  "all_pass": true,
+  "elapsed_seconds": 59.61,
+  "note": "fail-closed; standard library only; exact integer arithmetic; no floating point in any claim check"
+}
