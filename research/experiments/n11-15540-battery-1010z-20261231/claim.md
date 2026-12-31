@@ -134,3 +134,29 @@ exclusive right.
   RELEASED-on-death if no next publish. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch;
   WIN/LOSS adjudication is the chain owner's exclusive right.
+
+## TAKEOVER evidence (1350z long-term lane, 2026-12-31 14:00Z)
+
+- Bridge 19/19 git-blob-SHA-1-exact, MANIFEST sha256 pins all match
+  (disclosed in the stake). k18cal TAKEOVER bracket PASS 13:58:09Z:
+  gate pp1/pp2 node-exact 2,794,769 result=2 both passes (walls
+  14s/14s); third 3,206,199 / ttHits 1,825,665 / ttOverwrites
+  66,792 clean - identical to the START bracket and the fleet pins
+  (2nd reproduction on this battery; rows merge-appended to the
+  raw-k18cal pair, both republished with this commit, zero history
+  loss). Capture in k18cal-takeover-1350z.log.
+- Fixed audit 0/0: done-keys=0 PASS=0 FAIL=0, REMAINING 63
+  (audit-takeover-1350z.log).
+- Runner r2 launched 13:58:15Z (pid 1134, budget 100000s, maxpar 2,
+  STOP_AT_WIN, setsid detached; /proc scan verified a single runner
+  family, own pgid/sid: 524576 + 524460 cold first, then the
+  remaining 61 in published priority order). Publish-as-you-go ck1+
+  on KEY_DONE; runner-log snapshot republished with every ck.
+- Host disclosure: no other battery runner hosted by this container;
+  2 node processes on 2 cores, within the ~4-parallel lane
+  guideline.
+- 15540 measurement ownership: 1350z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
