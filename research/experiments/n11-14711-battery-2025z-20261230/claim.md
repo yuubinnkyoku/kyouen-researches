@@ -301,3 +301,41 @@ chain owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## TAKEOVER4 stake (0630z long-term lane, 2026-12-31 06:28Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on
+  this battery directory was the recovery2 evidence 40627656
+  03:43:23Z by the 0226z lane (runner r5 launched 03:42:07Z on
+  144692 + 436472 cold; the 0226z container died with r5, no r5
+  result published for >2.5h). The 120-min orphan bar expired
+  05:43:23Z.
+- Pre-push re-check at main 2b4cdd34 (06:22:40Z): 0 commits touching
+  research/experiments/n11-14711-battery-2025z-20261230 since
+  40627656; no competing 14711 claim on main.
+- State: 5/63 = 5 LOSS(2) (all rows adoption-pending scratch),
+  WIN 0. REMAINING 58 keys in published priority order:
+  144692 436472 484075 485229 486251 487122 487989 488737
+  489430 490062 490627 491114 491474 491850 492187 492464
+  492702 31567 492905 492940 492967 492991 492894 417789
+  422468 426636 430985 434759 492928 438546 442069 445614
+  448853 451986 492954 454973 457826 460395 462956 465335
+  30251 492981 467564 469794 471801 473767 475580 493002
+  477161 478710 480164 481507 482774 422284 332740 10219
+  233284 124995.
+- Plan (takeover3 precedent): functional re-bridge from main
+  alone (44 files: root docs 7 + input 2 + scripts 8 +
+  per-key raws 20 (5x4) + raw-k18cal pair 2 + slice logs 5;
+  history audit/k18cal/runner logs not re-fetched) ->
+  engine/input sha256 pin verify (jsreplay 845856175d /
+  third_impl 08ea958ff59c / k18.csv ece228430f / keys-14711
+  aaf73ca0) -> k18cal TAKEOVER4 bracket -> fixed audit 5/5 ->
+  runner r6 (144692 + 436472 cold first, maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached) -> evidence
+  publish -> publish-as-you-go ck4+.
+- 14711 measurement ownership: 0630z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
