@@ -3,7 +3,7 @@ id: K8331
 title: "CAPS クロス除数問題 m=4 行: 定理SEED-T (d_0 播種則の全称証明 NumL_a(4,v) = 0 ⟺ a ≥ 4v+5) + 定理BFP (境界正値 NumL_a(M+1,v) > 0、5項恒等式とオフセット優越による3サブケース証明) による **定理FRONT-DEPTH** d_k(4,v) = 0 ⟺ k ≤ M−4 (M = ⌊(a−1)/(v+1)⌋) の確定 — K8325 L1 播種則・L2 寿命則が系として全称統一され各年の d_0 等号集合 {2..⌊(a−5)/4⌋} とゼロ前面 {0..M−4} が全 a で完全予測可能、Z-ROW 構造ゼロ補題・崩壊恒等式 d_{M−3}=Num(M+1) 併証"
 kind: proposition
 status: proved
-topics: [caps-counting-class-theory, cross-divisor-problem, m4-row, below-tier, universal-theorem, seed-law-universal-proof, d0-equality-set-fully-predictable, factorization-identity, dominance-bound, structural-zero-lemma, collapse-identity, front-depth-theorem, bfp-boundary-positivity, five-term-identity, offset-domination, l1-l2-unification, k8325-l1-promoted, k8325-l2-promoted, phase-verifier-g3-universal]
+topics: [caps-counting-class-theory, cross-divisor-problem, m4-row, below-tier, universal-theorem, seed-law-universal-proof, d0-equality-set-fully-predictable, factorization-identity, dominance-bound, structural-zero-lemma, collapse-identity, front-depth-theorem, bfp-boundary-positivity, five-term-identity, offset-domination, l1-l2-unification, k8325-l1-promoted, k8325-l2-promoted, phase-verifier-g3-universal, independent-cross-verification]
 relations:
   - extends K8287
   - extends K8319
@@ -20,6 +20,10 @@ artifacts:
   - research/experiments/caps-m4row-seed-theorem-20261231/output/seed_theorem_verification.json
   - research/experiments/caps-m4row-seed-theorem-20261231/output/front_law_grid_report.json
   - research/experiments/caps-m4row-seed-theorem-20261231/MANIFEST.sha256
+  - research/experiments/caps-m4row-front-xcheck-degen-20261231/README.md
+  - research/experiments/caps-m4row-front-xcheck-degen-20261231/scripts/verify_front_xcheck_degen.py
+  - research/experiments/caps-m4row-front-xcheck-degen-20261231/output/front_xcheck_degen_verification.json
+  - research/experiments/caps-m4row-front-xcheck-degen-20261231/MANIFEST.sha256
 scope: |
   全称 (grade: universal theorem、手証明 + 機械対照 877,221 チェック)。**3定理併証**。
 
@@ -84,13 +88,24 @@ scope: |
   因子 i = mv を持ち消滅。(崩壊恒等式) d_{M−3}(4,v) = NumL_a(M+1, v) (厳密、
   二項和が Z-ROW で崩壊)。
 
+  **独立交叉検証 (1820z fast lane 追加)**: 上記3定理が別ルートで再証明された —
+  普遍窓分解 Num = R4·G1 − ΠA·W (G1 = 4S3 + 2(t−1)tS2 − (B−1)(B−2)(B−3)(A(2−t)+tu)、
+  W = (t−1)(t−2)+2u)、G1 の u 線形性 (傾き −t(B−1)(B−2)(B−3))、Case I (u ≤ t−2)
+  は ΠA = 0 で Num = R4·G1 かつ両端点が正 (G1(v) 3項正値形・G1(t−2) = t·H で
+  H(4+s,2+w) の 25 係数全正)、Case II (u ≥ t−1) は Num = (A!/u!)·J、
+  J = N·G1 − W·D の優越連鎖 (N ≥ A^{t−4}、S3 ≥ (625/4096)A⁴、W ≤ t²+A/2、
+  D ≤ (A/4)^{t−1}、スカラー則 (625·4^{t−1}−512)A > 1024t² は A ≥ t(t−1) から
+  成立)。SEED-T 側は F の (s,r) shift 展開 (s = a−6, r = 4v−a+4) 14 係数全正
+  (定数 240) で F > 0 を場合分けなしで一括処理。**F の閉形式は 1815z の v-形式
+  と係数まで完全一致** (独立導出の相互確認)。
+
   スコープ外: **k > M−3 の非消滅** (FRONT 則の完全化・d_k ≠ 0 for M−3 < k ≤
   a+1、単一交叉構造との接続)、L3 停滞則 m(2)(a) = a−5−⌊(a−22)/8⌋ の全称証明、
   e(2) グリッチの鎖・対構造 (次の対 (60,61))、m(2) 停滞の8年周期の説明、
   v*(a) = v_A(a) の一般 a 証明、退化域成長の a−2 素因数分解則 (新点 =
-  {(t,v) : tv = a−2, t ≥ 4, v ≥ 2}) の全称化、d_1 以降の前面深化の t ≥ 5 での
-  構造、t=3、行内位置、11×11 判定、ゲーム勝敗、w=3、q ≤ 3、d=1/d ≥ 3 側、
-  L(31) の完全分類。
+  {(t,v) : tv = a−2, t ≥ 4, v ≥ 2}) の全称化 (→ K8334 で確定)、d_1 以降の前面深化の t ≥ 5 での
+  構造 (→ K8333 STAIRCASE で確定)、t=3、行内位置、11×11 判定、ゲーム勝敗、w=3、q ≤ 3、d=1/d ≥ 3 側、
+  L(31) の完全分類 (→ K8335 EXITL33-P)。
 evidence: |
   検証器 verify_seed_theorem.py (標準ライブラリのみ、fail-closed、@gate 構成、
   60.8秒): G1 恒等式 (構成子 vs 独立積形式、a=6..60 × v=2..40 厳密整数) 2,145 /
@@ -115,13 +130,23 @@ evidence: |
   (有限差分で d_k を直接計算) 4,729。
   **計 877,221 チェック・0 失敗・ALL GATES PASS**。
   FRONT グリッド explore_front_law.py: 542,158 チェック 0 失敗 (23.8秒、積形式 ==
-  構成子のスポット照合 t=4,7,11 付き)。半直線符号判定は単変数多項式の支配境界と
+  構成子のスポット照合 t=4,7,11 付き)。半直線符号判定は単変量多項式の支配境界と
   単調性連鎖 (浮動小数点なし)。出版値との独立照合: d_0(4,7) at a=29 =
   184,150,121,038,718,278,032,024,403,968,000,000 (K8327 出版値と完全一致)・
   a=60 の d_0 等号集合 {2..13} (K8325 掃引と完全一致)・v=2 播種 a=13 (K8319)・
   v=6 播種 a=29 (K8327)・v=7 播種予測 a=33 (K8325/K8328) すべて定理どおり・
   L(30) の全前面 (K8328) は M = ⌊29/(v+1)⌋ と完全一致。check.py / build.py は
   未実行 (PC 到達不可)。
+  **1820z 独立交叉検証 (verify_front_xcheck_degen.py、X-gates 823,129 チェック・
+  0 失敗・ALL PASS)**: X1 構成子 vs 6項積形式 (独立評価系) 4,165 / X2 F 閉形式
+  (x-形式、1815z v-形式と係数一致) 2,560 / X3 F (s,r) shift 展開 14 係数全正
+  (ハードコード照合・多項式恒等式で検証、sympy 不使用) 1,832 / X4 P4 ゼロ則
+  9,555 / X5 SEED-T end-to-end 3,650 / X6 Z-ROW 6項個別消滅 + mv ≤ a−1−m 補題
+  1,252 / X7a 普遍窓分解恒等式 1,596 / X7b G1 u 線形性 32,946 / X7c G1(v) 3項
+  恒等式・G1(t−2) = t·H・H 25 係数全正・Case I G1 > 0 センサス 192,985 /
+  X7d Case II 恒等式 Num = (A!/u!)·J 9,064 / X7e Case II 優越連鎖全ステップ +
+  境界正値センサス 558,589 / X8 BFP end-to-end 1,624 / X9 FRONT-DEPTH 差分表
+  end-to-end + Newton 形 (次数 a+1 まで) 3,311。
 ---
 
 # K8331: CAPS m=4 行 定理SEED-T + 定理BFP → 定理FRONT-DEPTH — K8325 L1・L2 の全称統一
@@ -134,4 +159,6 @@ evidence: |
 
 検証器 877,221 チェック・ALL GATES PASS (G11 境界構造 16,632 + G12 end-to-end 4,729 を含む)。d_0(4,7) at a=29 は K8327 出版値と完全一致、a=60 の等号集合 {2..13} は K8325 掃引と完全一致 (独立再現)。
 
-次標的: k > M−3 の非消滅 (FRONT 則の完全化・単一交叉構造との接続)、L3 停滞則 m(2)(a) = a−5−⌊(a−22)/8⌋ の全称証明、e(2) グリッチの鎖・対構造 (次の対 (60,61))、v*(a) = v_A(a) の一般 a 証明、退化域成長の a−2 素因数分解則の全称化、L(31) 完全分類 (定理FRONT-DEPTH予測の判定)。
+**独立交叉検証 (1820z fast lane)**: 別ルート (G1 の u 線形性 + 端点 shift-positivity (F: (s,r) 展開 14係数正・H: (s,w) 展開 25係数正) + Case II 優越連鎖 (625/1024 則)) による再証明。verify_front_xcheck_degen.py X-gates 823,129 チェック 0 失敗 ALL PASS。**F の閉形式が両導出で係数まで完全一致** — SEED-T・BFP・FRONT-DEPTH は2つの独立ルートで二重検証された。
+
+次標的: k > M−3 の非消滅 (FRONT 則の完全化・単一交叉構造との接続)、L3 停滞則 m(2)(a) = a−5−⌊(a−22)/8⌋ の全称証明、e(2) グリッチの鎖・対構造 (次の対 (60,61))、v*(a) = v_A(a) の一般 a 証明、退化域成長の a−2 素因数分解則の全称化 (→ K8334 で確定)、L(31) 完全分類 (定理FRONT-DEPTH予測の判定)。
