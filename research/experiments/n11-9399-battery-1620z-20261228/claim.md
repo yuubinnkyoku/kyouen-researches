@@ -1740,3 +1740,25 @@ owner's exclusive right.
   UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## ck42 (2219z lane, 00:09Z) - RESULTS
+
+- +228149 LOSS(2) @15M standard clean (r26 cold): gate
+  pp1-pp4 node-exact 8,032,774 4/4 result=2, third A/B
+  @15M pair-identical result=2 nodes 9,611,407 ttHits
+  4,764,641 clean, legal 108==108. KEY_DONE 00:04:37Z.
+- Fixed audit 48/48 PASS 0 FAIL (audit-ck42-2219z.log).
+  -> 48/63 = 41 LOSS(2) @15M standard + 1 LOSS(2) @60M
+  supp (323428) + 6 LOSS(2) @15M third-escalation records
+  (280001/282898/259487/323308/322771/321644), WIN 0.
+- Runner r26 continues: 320623 is a cap-escalation key
+  (15M pp1-pp4 all result=0 undecided; 30M b1-b4
+  result=2 node-exact 16,000,024, b4 done 00:06:17Z;
+  third phase at deciding cap in progress) + 233597 in
+  flight. 15 keys remain. Publish-as-you-go.
+- 9399 measurement ownership stays 2219z lane;
+  RELEASED-on-death if no next publish. 11x11 empty board
+  UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
