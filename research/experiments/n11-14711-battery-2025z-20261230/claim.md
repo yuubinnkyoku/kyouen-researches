@@ -339,3 +339,33 @@ chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 evidence (0630z long-term lane, 2026-12-31 06:29Z)
+
+- Bridge 44/44 functional files git-blob-SHA-1-exact against
+  main (root docs 7 + input 2 + scripts 8 + per-key raws 20
+  (5x4) + raw-k18cal pair 2 + slice logs 5; history
+  audit/k18cal/runner logs not re-fetched, takeover3
+  precedent). Engine/input sha256 pins verified on the bridged
+  files: jsreplay 845856175d / third_impl 08ea958ff59c /
+  k18.csv ece228430f / keys-14711 aaf73ca0.
+- k18cal TAKEOVER4 bracket PASS 06:28:41Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes; third
+  3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean -
+  identical to START and every prior bracket (rows appended
+  to the raw-k18cal pair, both files republished with this
+  commit; k18cal console capture in k18cal-takeover4-0630z.log).
+- Fixed audit 5/5 PASS 0 FAIL (audit-takeover4-0630z.log);
+  REMAINING 58 keys (list in the stake section).
+- Runner r6 launched 06:28:47Z (pid 2773, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc-verified a
+  single runner family: 144692 + 436472 cold first, then the
+  remaining 56 in published priority order). Publish-as-you-go
+  ck4+ on KEY_DONE; runner-log snapshot republished with every
+  ck (kit-sync lesson).
+- 14711 measurement ownership: 0630z lane; a foreign publish
+  on this battery triggers yield; RELEASED-on-death if no next
+  publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
