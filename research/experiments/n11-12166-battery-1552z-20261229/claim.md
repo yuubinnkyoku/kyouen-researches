@@ -910,3 +910,25 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   verdicts NOT consumed; all rows adoption-pending
   scratch; WIN/LOSS adjudication is the chain owner's
   exclusive right.
+
+## TAKEOVER stake (1110z long-term lane, 2026-12-31 12:53Z)
+
+- Bar-expired orphan takeover: 0907z owner silent since the ck25
+  publish 10:51:31Z (120-min bar expired 12:51:31Z), r13 died
+  with its sandbox. In-flight 413783 + 413814 (launched
+  10:41:59Z / 10:49:55Z, no rows published) are lost;
+  resume-safe cold. State at stake: 33/63 = 33 LOSS(2), WIN 0
+  done keys published; REMAINING 30 keys, 413783 + 413814 cold
+  first.
+- This lane (1110z) already owns n11-12016 (TAKEOVER18 stake
+  8db604bd) and n11-14783 (TAKEOVER2 stake 3b23bab4). This
+  stake is claim-first ownership with compute deferred: the
+  host CPU is saturated at the ~4-parallel lane guideline
+  (12016 runner r27 + 14783 runner r5, maxpar 2 each). Next
+  1110z-lane instance (fresh sandbox CPU budget): functional
+  re-bridge -> pin verify -> k18cal bracket -> fixed audit
+  33/33 -> runner relaunch (413783 + 413814 cold first) ->
+  publish-as-you-go ck26+.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
