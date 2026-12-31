@@ -594,3 +594,30 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+
+## ck16 (0510z lane, r8) - 18/63 (05:47Z)
+
+- +401755 +384762, both LOSS(2) @15M standard clean. 401755:
+  gate 4/4 node-exact 10,314,904, third A/B pair-identical
+  12,545,886 clean, legal 110, KEY_DONE 05:40:43Z. 384762:
+  gate 4/4 node-exact 8,599,291, third A/B pair-identical
+  10,291,249 clean, legal 112, KEY_DONE 05:39:42Z.
+- Second sync-loss repair (same pattern as ck15, disclosed):
+  knowledge-sync ate the pp3 block of gate-384762.txt
+  (slice log "GATE 384762 pp3 done 05:35:09Z"); deterministic
+  re-run restored it node-exact 8,599,291 = pp1/pp2/pp4.
+  Fixed audit after repair: 18/18 PASS 0 FAIL
+  (audit-ck16-0510z.log). Because the loss pattern recurred on
+  consecutive waves, the working kit moves out of the
+  knowledge-synced tree after this publish (runner relaunch
+  from a non-synced path, same protocol/pins; repo stays the
+  authoritative store).
+- Battery cumulative: 18/63 = 18 LOSS(2), WIN 0, INDET-final
+  0; 30M battery keys 1 (337910); third-escalation keys 0.
+- Runner r8 continues (387143 + 389414 in flight since
+  05:39-40Z).
+- 12166 measurement ownership: 0510z lane; a foreign publish
+  triggers yield. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
