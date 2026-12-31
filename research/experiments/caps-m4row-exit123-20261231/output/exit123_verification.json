@@ -1,0 +1,74 @@
+{
+ "gates": {
+  "G1_engine_regression": {
+   "pass": true,
+   "checks": 1145,
+   "seconds": 0.0,
+   "info": {
+    "note": "S_cf==raw_S for (1,2,3); below<=>V>=1; normalized V form"
+   }
+  },
+  "G2_lemma_P123": {
+   "pass": true,
+   "checks": 2752,
+   "seconds": 0.02,
+   "info": {
+    "identity": "V(1,2,3)*D = C(N-5,t-1)*Num123 + 15*D, D=(u-3)(u-2), u=t(w-2)",
+    "grid": "t=4..89 x w=4..19"
+   }
+  },
+  "G3_lemma_R123": {
+   "pass": true,
+   "checks": 5603,
+   "seconds": 0.01,
+   "info": {
+    "chain": "C >= (u-3)^(t-1)/(t-1)!; (u-3)^(t-2)/(u-2) incr in u;worst u=2t; 17^8 > 14*18*9!; ratio step t^2-3t+1>0",
+    "num_negative_grid_points": 217
+   }
+  },
+  "G4_lemma_U123": {
+   "pass": true,
+   "checks": 4871,
+   "seconds": 0.18,
+   "info": {
+    "facts": [
+     "dNum=-3t^2+(6v^2+6v+9)t+(3v^2-15v-12)",
+     "d2Num=-6t+6v^2+6v+6 (vertex v^2+v+1.5)",
+     "dNum(4,v)=27v^2+9v-24>0 (v>=2)",
+     "r < 2v^2+2v+4 < f(v) => Num decreasing on [f,inf)"
+    ],
+    "note": "Num unimodal: increasing on [4,r], decreasing after"
+   }
+  },
+  "G5_lemma_E123": {
+   "pass": true,
+   "checks": 970,
+   "seconds": 0.0,
+   "info": {
+    "neg_bound_v6": 29
+   }
+  },
+  "G6_assembly": {
+   "pass": true,
+   "checks": 3987,
+   "seconds": 4.88,
+   "info": {
+    "exit_grid": "v=2..400",
+    "engine_grid": "v=2..60 boundary+dense left",
+    "note": "below(1,2,3)(t,w) <=> 4 <= t <= f(w-2)"
+   }
+  },
+  "G7_forms_and_observations": {
+   "pass": true,
+   "checks": 281,
+   "seconds": 0.0,
+   "info": {
+    "f_onset": "f(2)=21, f(3)=40, f(4)=64, f(5)=94, f(v)=3v^2+3v+5 (v>=6)",
+    "note": "f > e114 everywhere; (1,2,3) below throughout (1,1,4) exit regions"
+   }
+  }
+ },
+ "status": "ALL GATES PASS",
+ "total_checks": 19609,
+ "seconds": 5.1
+}
