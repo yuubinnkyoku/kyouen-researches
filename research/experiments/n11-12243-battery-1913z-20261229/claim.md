@@ -1065,3 +1065,24 @@ owner's exclusive right.
   no next publish. 11x11 empty board UNKNOWN; verdicts NOT consumed;
   all rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Checkpoint 40 (1258z long-term lane, r13, 2026-12-31 13:26Z)
+
+46/63 done, all LOSS(2), fixed audit 46/46 PASS 0 FAIL
+(audit-ck40-1258z.log). New:
+
+- 391755 (fresh-cold, no prior rows anywhere): gate pp1-pp4 @15M
+  node-exact 6,954,224 result=2 legal=115; third A/B
+  pair-identical result=2 nodes 8,248,630 ttHits 4,163,626
+  ttOverwrites 4,054,408 clean; KEY_DONE 13:20:47Z.
+
+In flight: 400585 (gate pp1-pp3 node-exact 14,405,726 result=2
+legal=111 - the ck39 cross-wave witness values reproducing exactly
+on the cold re-measure; pp4 + third A/B in progress) + 379876
+(launched 13:20:47Z, fresh-cold). 0 WIN rows, STOP_AT_WIN not
+triggered. 17 keys remaining. No other battery runner hosted by
+this container.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
