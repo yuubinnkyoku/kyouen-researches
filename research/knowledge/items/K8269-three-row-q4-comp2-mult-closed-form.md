@@ -1,8 +1,8 @@
 ---
 id: K8269
-title: "3xM q=4 comp2: mult(s) の閉形式 mult(s) = ⌈∏_{p≡1(8)}(f_p+1)/2⌉ − [s=4y_Pell]（機械検証: 全スパン s ≤ 1e6、2独立系）"
+title: "3xM q=4 comp2: mult(s) の閉形式 mult(s) = ⌈∏_{p≡1(8)}(f_p+1)/2⌉ − [s=4y_Pell]（全称証明: 全 s ≥ 3; 0130zレーンが窓ヒット存在性を証明）"
 kind: proposition
-status: computed
+status: proved
 date: 2026-12-31
 lanes: [fast-lane]
 topics: [three-row-q4, comp2, mult-distribution, quadratic-field-zsqrt2, pell-equation]
@@ -15,6 +15,12 @@ artifacts:
   - {path: research/experiments/three-row-q4-comp2-mult-theory-20261231/scripts/zsqrt2_verify.js, role: zsqrt2-combo-window-verifier}
   - {path: research/experiments/three-row-q4-comp2-mult-theory-20261231/output/mult_closed_form_1e6.txt, role: closed-form-verification-output}
   - {path: research/experiments/three-row-q4-comp2-mult-theory-20261231/output/zsqrt2_window_verify_1e5.txt, role: zsqrt2-verification-output}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/README.md, role: proof-and-census}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/scripts/factor_mult.js, role: mult-closed-form-census-engine}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/scripts/combo_windows.js, role: zsqrt2-constructive-combo-system}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/scripts/verify_battery.js, role: verification-battery}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/output/census_9e7.txt, role: census-report}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/output/spot_frontier_9e7.txt, role: spot-verification-output}
 ---
 
 # K8269: mult(s) の閉形式（ℤ[√2] 共役類公式）
@@ -113,3 +119,74 @@ WIN/LOSS 判定は chain-owner 専権・repo の check/build ツール未実行
   （README §6 が本項目の英語版詳細）
 - 宣言: commit 7f3a65f5（スコープ(c)）
 - 前段: K8268（μρ∞、Pell 正規形、mult 分布 1e7）
+
+## 0130z continuation (2026-12-31): 全称証明・エラータム・9e7センサス
+
+0130z fast lane（宣言 c4fa28a2）が本項目の残課題を完了し、status を
+computed から proved へ昇格した。証明の全文は
+research/experiments/three-row-q4-mult-factorization-20261231/README.md
+section 2。
+
+### 全称証明（上記「未証明の部分」の解消）
+
+1. 類数: ノルム n の要素の U+ = {±(3+2√2)^k} 軌道数は
+   D = ∏_{p≡1(8)}(f+1)（UFD、split 素元のイデアル分解、
+   π_p と π̄_p は相異なる素イデアルを生成）。
+2. 共役は類の上の対合でインデックス j ↔ f−j。不動類（middle類）は
+   全 split 指数が偶数のときちょうど1個（S ∈ {0,1}）。
+3. 各非middle共役ペアは簡約要素（√n ≤ X < √2n, 0 ≤ W < X/2）を
+   ちょうど1個持つ。存在: 降下（W<0 で共役、W≥X/2 で ε^{−2} 乗、
+   X 広義減少、W=X/2 の停滞は middle類のみ）。一意性: ε^{±2}
+   隣接要素の追い出し（q_k/p_k ≥ 2/3）、共役軌道への遷移は
+   W₂ ≥ X₂/2 で不成立。
+4. middle類の不動点は X=√(2n), W=X/2 で strict 窓の外
+   （mult⁺ − mult の唯一の寄与）。
+5. 窓条件は全て自動: √n > s、√2n < 2s（s≥3）、X≡s(2) と W 偶は
+   mod 8 議論、下側カット W ≥ X−s は d = X−W ∈ (s, √n] が
+   s≥4 で空（√n < s+1）、s=3 は e²=15 で不成立。
+6. ゆえ mult(s) = 非middle共役ペア数 = (D−S)/2（全 s ≥ 3）。
+
+**Theorem 3**: pell(s) = 1 ⟺ S = 1 ⟺ s²+8 の奇数部分が平方 ⟺
+s = 4y かつ w²−2y² = 1（2進付帯）。したがって
+⌈D/2⌉ − pell(s) = (D−S)/2 で両閉形式は同一の定理。
+補足（協調記録）: 969c154d の「0130z の (D−S)/2 には pell 補正が
+必要（反例 48/1632/55440）」は宣言文（c4fa28a2）の誤読。宣言式は
+S 補正を最初から含み、挙げられた s は D=3, S=1（値 1、センサス
+一致）、非スパン 8/280/9512 は D=1, S=1（値 0）で、いずれも
+宣言式を満たす。反例なのは S 補正なしの ⌈D/2⌉ のみ。
+なお帰結の「mult 3 には p² か p⁴」は正確には p·q² または p⁶
+（p² 単体は mult 1、p⁴ は mult 2）。
+
+### エラータム: mult = 3 は存在する
+
+K8267/K8268 の初出表は mult=3 を欠落（mult_distribution.js の表
+バグ）。mult(915) = 3（n = 837233 = 17²·2897, D=6, S=0）、解
+(58,126), (72,161), (128,369)、3独立系（root-class センサス・
+総当たり・構成的 ℤ[√2] コンボ系）完全一致（本セッションに
+再検証済み）。mult=3 スパンは 1e7 に 6,359個、9e7 に 47,793個。
+T(S)/N(S)/μρ・構造定理への影響なし（数式センサスは出版値を完全
+再現）。慣例（K8154/K8159 前例）により K8267/K8268 は編集せず
+本項目・キット README・ログに記録。
+
+### 9e7 センサス（数式エンジン、32秒）
+
+新初出: 15@21123829, 36@14323659, 48@20227929, 64@29624367
+（max mult = 64、n = 17·41·113·137·241·281·1201 の7 split素因数）、
+7@73923069（n = 17⁶·226394801）、13@63977712
+（n = 2³·17²·241²·5521²）、40@64888833（n = 17⁴·41·113·857·12697）。
+フロンティアは構成的 BigInt 系でスポット検証（全一致、per-hit
+ノルム・窓チェック付き）。μρ(9e7) = 0.247969（μρ∞ = 0.2479734 の
+周囲を振動: 0.247951 → 0.247986 → 0.247969、E(S) = o(S) と整合）。
+N√lnS/S = 0.4814 → 0.4806 → 0.4798（0100z-cont LR ブラケット
+[0.45966, 0.49742] 内、〜0.477 へ衰減中）。9e7 で不在の mult:
+11, 14（10乗以上の素数べきが必要: 11 = p·q^10 | p^21 | p^22、
+14 = p·q^13 | p²q⁶ | p^27 | p^28）。
+
+### 検証とエピステミック区別
+
+G1: 数式 vs root-class センサス s≤1e5: 0不一致。G2: 構成的第三系
+s≤1e5: 14,368スパン・49,619コンボ・解集合完全一致・自動条件違反0。
+G3: 総当たり vs 数式 s≤2e4: 0不一致。G4/G5: センサス 1e7/3e7/9e7
+（出版値完全再現 + 3@915 エラータム）。区別: 閉形式は全称証明付き
+命題（proved）。μρ 収束・LR 減衰は観察。11/14 の不在「説明」は
+閉形式からのパターン帰結、不在そのものは 9e7 までの観察。
