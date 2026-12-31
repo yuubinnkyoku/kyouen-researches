@@ -732,3 +732,37 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER4 evidence (0420z long-term lane, 2026-12-31 05:04Z)
+
+- Bridge complete: 182/182 functional files from main alone
+  (root docs 4 + input 16 + scripts 8 + per-key raws 38x4=152 +
+  raw-k18cal pair 2; history logs not re-fetched, takeover3
+  precedent). Engine/input pins sha256-verified on the bridged
+  files: jsreplay 845856175d, third_impl 08ea958ff59c, k18.csv
+  ece228430f, keys-12243 3b76cba1 (MANIFEST pin match).
+- k18cal TAKEOVER4 bracket PASS 05:02:44Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 44/45s
+  co-hosted with the 14783 runner; node counts unchanged);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - identical to START and every prior bracket (rows
+  appended to the raw-k18cal pair, both republished with this
+  commit; console capture in k18cal-takeover4-0420z.log with a
+  provenance note on the superseded 04:53Z tag-slip run).
+- Fixed audit 38/38 PASS 0 FAIL (audit-takeover4-0420z.log);
+  REMAINING 25 keys, head 338143 + 414381 (the ck34 in-flight
+  pair, resume-safe cold re-measured).
+- Runner r9 launched 05:03:19Z (pid 18226, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc scan verified a
+  single runner family: 338143 + 414381 cold first, then the
+  remaining 23 in published priority order). Publish-as-you-go
+  ck35+ on KEY_DONE; runner-log snapshot republished with every
+  ck.
+- Host disclosure: this host also runs the 14783 battery runner
+  r1 (maxpar 2) - 4 node processes on 2 cores, within the
+  ~4-parallel lane guideline.
+- 12243 measurement ownership: 0420z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.

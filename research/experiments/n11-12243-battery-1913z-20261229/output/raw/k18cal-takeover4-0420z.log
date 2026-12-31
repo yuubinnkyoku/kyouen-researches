@@ -1,0 +1,19 @@
+# k18cal TAKEOVER4 bracket console capture, 0420z lane, 2026-12-31.
+# Run: bash scripts/k18cal_12243.sh TAKEOVER4 (bridged kit root).
+# Provenance note: an earlier bracket run at 04:50-04:53Z used the
+# console tag TAKEOVER17 (session labeling slip, the 9399 battery's
+# takeover number); its rows are tag-independent and were superseded
+# by this clean TAKEOVER4 run - the raw-k18cal pair republished with
+# the evidence commit contains the full published history (64 gate
+# lines) plus exactly the 8 gate / 1 third rows of this TAKEOVER4
+# bracket. The raw-k18cal pair rows are authoritative.
+K18CAL_TAKEOVER4 05:02:44Z
+engine pins: jsreplay 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df
+             third_impl 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+gate pp1: replay,0,5,88,0,15000000,2,2794769,44,...  (wall 44s, co-hosted)
+gate pp2: replay,0,5,88,0,15000000,2,2794769,45,...  (wall 45s, co-hosted)
+third:    third,k18cal,5,88,88,2,3206199,1825665,29.20,...,clean,quads=95670,ttOverwrites=66792,memoPower=22
+VERDICT: TAKEOVER4 PASS - gate pp1/pp2 node-exact 2,794,769 result=2;
+third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean;
+identical to START and every prior bracket (node fields; walls
+co-hosted with the 14783 runner r1 on the same 2-core host).
