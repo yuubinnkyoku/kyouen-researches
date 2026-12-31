@@ -683,3 +683,14 @@ result=2 nodes 6,593,725 ttHits 3,413,129 ttOverwrites
 node-exact 7,539,520) + 338143 (r8 maxpar 2). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+ck34 (0105z long-term lane, r8, 2026-12-31, 03:00Z): +361029
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 7,539,520 result=2; third A/B pair-identical
+result=2 nodes 9,113,730 ttHits 4,550,839 ttOverwrites
+4,919,430 clean; legal 111=111 PASS) -> 38/63 raw-published,
+38 LOSS(2), WIN 0. Fixed audit 38/38 PASS 0 FAIL
+(audit-ck34-0105z.log). In flight: 338143 (gate pp1
+node-exact 9,781,813) + 414381 (r8 maxpar 2). 11x11 UNKNOWN;
+verdicts NOT consumed; all rows adoption-pending scratch;
+WIN/LOSS adjudication is the chain owner's exclusive right.
