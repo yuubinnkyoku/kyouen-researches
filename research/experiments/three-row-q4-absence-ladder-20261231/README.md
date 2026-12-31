@@ -74,6 +74,31 @@ S=1 iff all split exponents are even), continuing K8269/K8270/K8274/K8277.
    D=80, S=0). The {4,1,1,1,1} walk below 1.46e12 listed as a K8277 blocker is
    unnecessary. mult=40 is not a forced mult, so this is a record fix only.
 
+4. **search6 pmax gap: independent re-verification of K8272 + search14 pbound
+   erratum** (`scripts/gap6_check.js`, `scripts/gap6_crosscheck.js`,
+   `output/gap6_check_1e13.txt`, `output/gap6_crosscheck_1e13.txt`): the
+   published search6@1e13 (K8270 kit) hardcodes pmax = 10^4 on its Hensel
+   progression primes, but the true pbound at Smax = 1e13 is
+   (1e26+8)^(1/6) = 21,544. The 0330z lane closed this gap as K8272 (Hensel
+   root lift over the 299 gap primes, 0 candidates). This kit re-verifies the
+   closure **independently by a different method**: the gap class is exactly
+   { s <= 1e13 : s^2+8 = c p^6, p split in (1e4, 21544], c <= (1e26+8)/p^6 }
+   (v_p = 6 forced since p^7 > 1e28; no second q^6 possible since
+   17^6 p^6 > 2.4e31 > 1e26), so it enumerates as 4,709 direct (c,p)
+   perfect-square tests: **0 spans, 0 squares**. Cross-check: for all 299 gap
+   primes neither Hensel root r nor p^6 - r lies in [3, 1e13] (K8272's route,
+   reproduced: 0 progression bases) — PASS. Hence the F=6 ladder rows' absence
+   bound <= 1e13 and the absence-below-s* claims of every forced mult found
+   by search6 with s* <= 1e13 are certified by two independent enumerations.
+   **Erratum on K8272's limit note**: the correct pbound for a future
+   search6@1e14 is (1e28+8)^(1/6) = **46,415** (46,415^6 <= 1e28+8 <
+   46,416^6), not the 24,117 stated there; using 24,117 would leave 514 split
+   primes in (24117, 46415] unscanned. gap6_check.js takes Smax as an
+   argument and derives cmax exactly, so it covers the 1e14 gap class when
+   the whale runs. (search11@1e15 has pbound = (1e30+8)^(1/10) = 1000 = its
+   pmax, no analogous gap; the ladder's scan_F modes compute pbound from Smax
+   with no cap, pbounds <= 2511.)
+
 ## Method
 
 `scripts/ladder_scan.js` (single-file engine, no dependencies, BigInt only):

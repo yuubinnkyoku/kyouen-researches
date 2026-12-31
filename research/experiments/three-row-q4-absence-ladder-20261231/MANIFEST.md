@@ -11,6 +11,14 @@ noted. Sizes are bytes.
   F>=22 -> 1e28, G2 known-maxf gate fixed to 11.
 - resolve_unres.js — offline uncapped Brent-rho resolution of scan candidates
   that exceed the in-scan rho cap (used once, scan_16).
+- gap6_check.js — independent re-verification of K8272's closure of the
+  search6@1e13 pmax=1e4 gap (K8270 kit), by a different method: enumerates
+  the exact gap class s^2+8 = c p^6, p split in (1e4, 21544],
+  c <= (Smax^2+8)/p^6, as direct perfect-square tests. Self-test on the
+  known mult=14 span. Takes Smax as an argument (reusable for the 1e14 whale,
+  where the correct pbound is 46,415, not K8272's stated 24,117).
+- gap6_crosscheck.js — reproduces K8272's own route: verifies via Hensel
+  roots that no gap prime has a progression base in [3, Smax].
 
 ## output/
 - selftest.txt — search11 dump reproduction (104 spans, 101 rejects, 0
@@ -39,6 +47,10 @@ noted. Sizes are bytes.
   conclusion.
 - mult40_corrigendum.txt — the mult=40 first-occurrence record correction
   (exact first occurrence 64,888,833 from K8269 census, re-verified).
+- gap6_check_1e13.txt — gap class enumeration at 1e13: 299 primes, 4,709
+  pairs, 0 spans. Independent re-verification of K8272 (different method).
+- gap6_crosscheck_1e13.txt — Hensel-root cross-check (K8272's route):
+  0 progression bases in range, PASS.
 
 ## Not pushed (regenerable / reference-only)
 - cand_*.txt raw candidate lists (large), ckpt_*.json scan checkpoints,
