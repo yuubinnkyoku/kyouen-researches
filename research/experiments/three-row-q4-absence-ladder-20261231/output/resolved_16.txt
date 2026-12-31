@@ -1,0 +1,11 @@
+scan_16@1e23 unresolved-cofactor resolution (1 case, disclosed per the declaration):
+- candidate s = 75763753579399801217625 hit the rho iteration cap (RHO_CAP=2e7) on its
+  cofactor rem = 117961482963806903181119993 (after trial division to 1e5).
+- Offline resolution (resolve_unres.js, uncapped Brent rho, 30.9s):
+  rem = 235386989393 * 501138500764201 (both 1 mod 8, exponent 1 each).
+- Full factorization: s^2+8 = 17^16 * 235386989393 * 501138500764201,
+  product check OK; D = 17*2*2 = 68, S = 0, mult = 34 -> SPAN.
+- Constructive combo verification: combos=68 hits=34 selfConj=0 -> VERIFIED.
+- Appended to hits_16 (mult=34 count 139 -> 140). Not a first occurrence
+  (mult=34 first occurrence is 582212131494489414480, smaller).
+- All other scans (10, 12, 18, 22, 28, 30, 36, 40, 42): 0 unresolved.

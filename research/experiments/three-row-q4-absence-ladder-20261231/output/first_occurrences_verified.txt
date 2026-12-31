@@ -1,0 +1,59 @@
+# 17 new exact first occurrences (3xM q=4 comp2, fast lane 0510z absence ladder)
+#
+# exactness argument per mult m: K_min^odd(m) = F (classify2, S=0 patterns only) => every S=0 span
+# of mult m has a split exponent >= F => scan_F@Smax_F (Hensel p^F progression enumeration over ALL
+# split p <= (Smax^2+8)^(1/F), complete, gates PASS, 0 unresolved) finds every S=0 span <= Smax_F;
+# S=1 side: m not realized by any Pell member k<=60 (pell60 recheck) => no S=1 span <= 1.212e46;
+# hence the smallest scan_F hit is the exact first occurrence. Constructive combo verification,# (combos=D, hits=mult, selfConj=S, canonical equation all-solution check) PASS for all 17.
+
+mult=66  s*=3173014320459480  (~16 digits, 3.1e15)
+  scan_10  s^2+8 = 2^3 * 17^10 * 41^2 * 5941361 * 62504489  D=132 S=0 mult=66
+  combo verify: combos=132 hits=66 selfConj=0  VERIFIED
+mult=176  s*=1272252230030565  (~16 digits, 1.2e15)
+  scan_10  s^2+8 = 17^10 * 337 * 761 * 3209 * 10193 * 95713  D=352 S=0 mult=176
+  combo verify: combos=352 hits=176 selfConj=0  VERIFIED
+mult=132  s*=10961118915588459  (~17 digits, 1.0e16)
+  scan_10  s^2+8 = 17^10 * 41 * 73 * 233^2 * 366776925793  D=264 S=0 mult=132
+  combo verify: combos=264 hits=132 selfConj=0  VERIFIED
+mult=33  s*=28822504715872107  (~17 digits, 2.8e16)
+  scan_10  s^2+8 = 17^10 * 137^2 * 21954982220057297  D=66 S=0 mult=33
+  combo verify: combos=66 hits=33 selfConj=0  VERIFIED
+mult=26  s*=6469164347693595  (~16 digits, 6.4e15)
+  scan_12  s^2+8 = 17^12 * 78977 * 909512515489  D=52 S=0 mult=26
+  combo verify: combos=52 hits=26 selfConj=0  VERIFIED
+mult=52  s*=21496703039334933  (~17 digits, 2.1e16)
+  scan_12  s^2+8 = 17^12 * 281 * 1217 * 2319315121001  D=104 S=0 mult=52
+  combo verify: combos=104 hits=52 selfConj=0  VERIFIED
+mult=104  s*=19286853566748337  (~17 digits, 1.9e16)
+  scan_12  s^2+8 = 3^2 * 17^12 * 401 * 6689 * 14561 * 1816337  D=208 S=0 mult=104
+  combo verify: combos=208 hits=104 selfConj=0  VERIFIED
+mult=156  s*=440984713844762853  (~18 digits, 4.4e17)
+  scan_12  s^2+8 = 17^12 * 73^2 * 97 * 261697 * 2467424177  D=312 S=0 mult=156
+  combo verify: combos=312 hits=156 selfConj=0  VERIFIED
+mult=39  s*=433993246998005721  (~18 digits, 4.3e17)
+  scan_12  s^2+8 = 17^12 * 41^2 * 192314120793320489  D=78 S=0 mult=39
+  combo verify: combos=78 hits=39 selfConj=0  VERIFIED
+mult=78  s*=7401110599267820207  (~19 digits, 7.4e18)
+  scan_12  s^2+8 = 3^2 * 17^12 * 41^2 * 290249 * 21410449089097  D=156 S=0 mult=78
+  combo verify: combos=156 hits=78 selfConj=0  VERIFIED
+mult=68  s*=147705746640513612735  (~21 digits, 1.4e20)
+  scan_16  s^2+8 = 17^16 * 113 * 193 * 20557783594594777  D=136 S=0 mult=68
+  combo verify: combos=136 hits=68 selfConj=0  VERIFIED
+mult=34  s*=582212131494489414480  (~21 digits, 5.8e20)
+  scan_16  s^2+8 = 2^3 * 17^16 * 337 * 2583805814252282833  D=68 S=0 mult=34
+  combo verify: combos=68 hits=34 selfConj=0  VERIFIED
+mult=136  s*=3063932917153499707011  (~22 digits, 3.0e21)
+  scan_16  s^2+8 = 17^16 * 673 * 78809 * 4859441 * 748511657  D=272 S=0 mult=136
+  combo verify: combos=272 hits=136 selfConj=0  VERIFIED
+mult=76  s*=83650311005284859926131  (~23 digits, 8.3e22)
+  scan_18  s^2+8 = 17^18 * 7489 * 22273 * 2982991305212753  D=152 S=0 mult=76
+  combo verify: combos=152 hits=76 selfConj=0  VERIFIED
+mult=38  s*=338242222556746889804139  (~24 digits, 3.3e23)
+  scan_18  s^2+8 = 17^18 * 2372369 * 3429199987347093649  D=76 S=0 mult=38
+  combo verify: combos=76 hits=38 selfConj=0  VERIFIED
+mult=19  s*=675756249406372289588355  (~24 digits, 6.7e23)
+  scan_18  s^2+8 = 17^18 * 32471291071897497518404337  D=38 S=0 mult=19
+  combo verify: combos=38 hits=19 selfConj=0  VERIFIED
+mult=92  s*=2735803594940643962810888919  (~28 digits, 2.7e27)
+  scan_22  s^2+8 = 17^22 * 62473 * 22284881 * 4577105054603617  D=184 S=0 mult=92
+  combo verify: combos=184 hits=92 selfConj=0  VERIFIED

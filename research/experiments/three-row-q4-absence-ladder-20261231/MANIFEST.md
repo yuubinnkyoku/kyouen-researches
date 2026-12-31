@@ -1,0 +1,60 @@
+# MANIFEST — three-row-q4-absence-ladder-20261231
+
+Fast lane 0510z session (declared in commit 96580bad). All files produced
+locally by `scripts/ladder_scan.js` and `scripts/resolve_unres.js` unless
+noted. Sizes are bytes.
+
+## scripts/
+- ladder_scan.js — main engine (selftest / pell60 / classify2 / cands / run /
+  finish modes). BigInt-only, no deps. Includes corrected binary-search
+  isqrtBig (linear-correction version hangs at 17^46+), SCAN_PLAN with
+  F>=22 -> 1e28, G2 known-maxf gate fixed to 11.
+- resolve_unres.js — offline uncapped Brent-rho resolution of scan candidates
+  that exceed the in-scan rho cap (used once, scan_16).
+
+## output/
+- selftest.txt — search11 dump reproduction (104 spans, 101 rejects, 0
+  mismatches) + unit checks. PASS.
+- report_{10,12,16,18,22,28,30,36,40,42}_*.txt — per-scan completion reports
+  with counts and gates G1..G4. ALL PASS. scan_10 G1 reproduces the published
+  104 search11 spans exactly.
+- hits_{10,12,16,18,22,28,30,36,40,42}_*.txt — all spans found per scan
+  (s, factorization, D, S, mult). hits_10 has 9480 rows (~576 KB); hits_16
+  includes the resolved mult=34 span appended by resolve_unres.js.
+- cand_*.meta.json / cand_*.txt (not pushed except meta) — candidate
+  enumeration metadata. Raw cand_*.txt files are large (up to 1.7 MB) and are
+  regenerable from the scripts; only meta jsons are pushed.
+- unres_16_*.txt — the single disclosed unresolved candidate (rho cap).
+- resolved_16.txt — its offline factorization and combo verification.
+- first_occurrences_verified.txt — the 17 new exact first occurrences with
+  full factorizations and combo verification records.
+- ladder_classify2.txt — classification of all 145 forced mults <= 200
+  (12 prevFound + 133 ladder; ladder = 17 new found + 116 absent), with
+  best S=0 / S=1 exponent patterns per mult.
+- ladder_table.txt — final one-row-per-mult table (m, K_min^odd, status,
+  bound, source).
+- pell60_table.json — Pell family k<=60: s_k, W_k factorization, D, S, mult.
+- pell60_recheck.txt — independent recompute summary, MATCH-60/60 vs
+  published pell46_report.json, s_60 = 1.212e46, Pell mult set, S=1 absence
+  conclusion.
+- mult40_corrigendum.txt — the mult=40 first-occurrence record correction
+  (exact first occurrence 64,888,833 from K8269 census, re-verified).
+
+## Not pushed (regenerable / reference-only)
+- cand_*.txt raw candidate lists (large), ckpt_*.json scan checkpoints,
+- first_occurrence.js, combo_verify_big.js, pell46.js, pell46_report.json,
+  pell_span_verify.js, mult22_scan.js, search11_dump.txt, forced_mults_200.txt,
+  search6_1e13_report.txt — these mirror already-published kit
+  three-row-q4-mult-factorization-20261231 / pell kit scripts or are inputs
+  fetched from the repo; the two pushed scripts plus the published kits
+  reproduce everything.
+
+## Reproduction sketch
+1. node scripts/ladder_scan.js selftest   (needs search11_dump.txt from the
+   published mult-factorization kit in the working directory)
+2. node scripts/ladder_scan.js run F Smax (per SCAN_PLAN: 10@1e17, 12@1e19,
+   16@1e23, 18@1e24, 22/28/30/36/40/42@1e28)
+3. node scripts/ladder_scan.js pell60
+4. node scripts/ladder_scan.js finish     (ladder_table.txt)
+Runtimes: scan_10 ~7 min, scan_12 ~5 min, scan_16 ~4 min, others seconds,
+pell60 ~3 min on one core.

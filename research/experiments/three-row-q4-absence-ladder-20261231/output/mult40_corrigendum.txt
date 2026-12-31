@@ -1,0 +1,35 @@
+mult=40 first-occurrence corrigendum (fast lane 0510z, declared in commit 96580bad)
+====================================================================================
+
+CLAIM BEING CORRECTED
+- K8277 (pell-family-mult-upper-bounds-verified) lists "mult=40 <= 1.46e12" among its
+  first-occurrence upper bounds (via the search6 candidate s = 1464545488713,
+  17^9 * 73 * 3769 * 65737993, D=80, S=0), and its "limits" section treats the
+  exhaustive {4,1,1,1,1} walk below that bound as an open blocker for the exact
+  first occurrence. The 0500z lane log likewise carried "mult=40 first occurrence
+  now determined" as a blocker item.
+
+THE ALREADY-PUBLISHED FACT
+- K8269's complete census (<= 9e7, research/experiments/three-row-q4-mult-factorization-20261231/
+  output/census_9e7.txt) already records: 40 @ 64888833.
+  The census is a complete enumeration of spans s <= 9e7, so mult=40's exact first
+  occurrence was already established at s* = 64,888,833. The {4,1,1,1,1} walk below
+  1.46e12 is unnecessary: everything below 9e7 is covered by the census, and
+  (9e7, 64,888,833] contains nothing by definition of a first occurrence.
+
+INDEPENDENT RE-VERIFICATION (this session)
+- s = 64,888,833: s^2 + 8 = 4,210,560,648,101,897 = 17^4 * 41 * 113 * 857 * 12697
+  (product check OK; all split primes 1 mod 8: 17, 41, 113, 857, 12697).
+- Closed form: split exponents {4,1,1,1,1} -> D = 5*2*2*2*2 = 80, S = 0,
+  mult = (80-0)/2 = 40.
+- Constructive combo verification (combo_verify_big.js): combos=80, hits=40,
+  selfConj=0, canonical equation all-solution check PASS -> VERIFIED.
+- K8277's span s = 1,464,545,488,713 re-verified as a real mult=40 span
+  (product check OK), but it is not the first occurrence (64,888,833 < 1.46e12).
+
+CONSEQUENCE FOR THE RECORD
+- The exact first occurrence of mult=40 is s* = 64,888,833 (K8269 census; re-verified
+  here). "mult=40 <= 1.46e12" in K8277 should be read as a (correct but superseded)
+  upper bound, not as the first-occurrence determination. mult=40 is NOT a forced
+  mult (pattern {4,1,1,1,1} has all exponents <= 5), so it is outside the absence
+  ladder's scope; this corrigendum only fixes the record.
