@@ -522,3 +522,29 @@ chain owner's exclusive right.
   supp60 candidate) and 487122 (launched 07:51:14Z).
 - 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## ck8 (0630z long-term lane, r7): +144692 INDET-at-30M deep trap
+
+- KEY_DONE 07:56:39Z (resume via skip-grep after the 59th wave,
+  launched 07:23:00Z; wall 2019s).
+- legal derived=98 == expected 98.
+- Gate: 15M pp1-pp4 INDET budget-exact 15,000,000 (pre-wave
+  aceb43e0); 30M b1-b4 INDET budget-exact 30,000,000 (b1 pre-wave;
+  b2-b4 cold re-measured, b2 reproducing the wave-lost b2
+  node-exact as disclosed in recovery note c087fde6).
+- Third A/B @30M pair-identical INDET runlimit:cap 30,000,001
+  nodes=14,843,405 ttOverwrites=25,805,686; escalation A30/B30
+  @30M pair-identical same nodes. All four rows runlimit:cap.
+- capres=30000000 res15=0: INDET-at-30M deep trap, supp60
+  candidate on the 489047/409792 pattern. supp60 launched
+  07:57:19Z (gate c1-c4 @60M + third A60/B60 @60M, skip-grep
+  resume-safe).
+- State: 10/63 done keys = 9 LOSS(2) (8 @15M standard + 436472
+  @30M battery) + 1 INDET (144692, supp60 pending), WIN 0. Fixed
+  audit 10/10 PASS 0 FAIL (audit-ck8-0757z.log). All rows
+  adoption-pending scratch; verdicts NOT consumed; the
+  INDET-at-30M row is not a verdict and does not consume the key.
+- In flight: 487122 (launched 07:51:14Z) and 487989 (launched
+  07:56:39Z), both cold.
+- 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
