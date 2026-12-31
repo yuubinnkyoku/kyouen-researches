@@ -541,3 +541,31 @@ RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 21 (0135z, 0105z long-term lane)
+
+62/63 done, all LOSS(2), fixed audit 62/62 PASS 0 FAIL
+(audit-ck21-0105z.log), 0 WIN rows, STOP_AT_WIN not
+triggered. New from runner r8:
+
+- 435276: LOSS(2) @15M standard clean. Gate 4/4 node-exact
+  5,466,776 result=2; third A/B pair-identical
+  6,490,366 / 3,368,515 ttOverwrites 2,303,430 clean; legal
+  105=105. KEY_DONE 01:32:36Z.
+- 65968: LOSS(2) @15M standard clean. Gate 4/4 node-exact
+  4,432,531 result=2; third A/B pair-identical
+  5,095,212 / 2,918,296 ttOverwrites 1,009,308 clean; legal
+  88=88 (the kit's min-legal key). KEY_DONE 01:31:43Z.
+
+1 key remaining: 30654 (in flight since 01:31:43Z). On its
+KEY_DONE the closure pipeline runs: merge_raw_14672.sh ->
+build_verdict_14672.py -> k18cal END -> final audit ->
+closure docs.
+
+14672 measurement ownership: 0105z lane (takeover4); a
+foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
