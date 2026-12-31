@@ -583,3 +583,31 @@ main). Fixed audit 30/30 PASS 0 FAIL (audit-ck26-0105z.log).
 In flight: 413065 + 410779 (r7 maxpar 2). 11x11 UNKNOWN;
 verdicts NOT consumed; all rows adoption-pending scratch;
 WIN/LOSS adjudication is the chain owner's exclusive right.
+
+recovery2 (0105z long-term lane, 2026-12-31, 02:05Z): sandbox
+wave killed runner r7 mid-flight at ~02:00Z (413065 +
+410779 in flight since 01:54Z, no done markers; all local
+raws lost with the container). Full kit rebuild from main
+459b9362: scripts 8/8 + input 16/16 + raw done/gate/third/
+legal 30x4 + runner-r7 log + k18cal raws, 124/124
+git-blob-exact on fetch. Engine pins 4/4 (jsreplay
+845856175d, third_impl 08ea958ff5, node v22.23.5 fresh
+container). k18cal RECOVERY bracket PASS 02:15:54Z (gate
+2,794,769 node-exact x2, third 3,206,199/1,825,665 ttOv
+66,792). Fixed audit 30/30 PASS (audit-recovery2-0105z.log).
+Runner r8 relaunched 02:03:42Z (P3 single runner,
+/proc-verified pid 3925, setsid per P5, budget 100000s,
+maxpar 2, STOP_AT_WIN, done-marker skip).
+
+ck27 (0105z long-term lane, r8, 2026-12-31, 02:18Z): +413065
+LOSS(2) @15M standard clean (gate pp1-pp4 4/4 fresh-cold
+node-exact 7,354,177 result=2; third A/B pair-identical
+result=2 nodes 8,762,386 ttHits 4,244,902 ttOverwrites
+4,568,103 clean; legal 114=114 PASS) -> 31/63 raw-published,
+31 LOSS(2), WIN 0. Cold re-measurement of the r7 wave loss
+(no done marker existed on main). Fixed audit 31/31 PASS
+0 FAIL (audit-ck27-0105z.log). In flight: 410779 (gate 4/4
+node-exact 11,493,676, third phase) + 406808 (r8 maxpar 2).
+11x11 UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
