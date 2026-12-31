@@ -1005,3 +1005,27 @@ guideline.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## TAKEOVER stake (1110z long-term lane, 2026-12-31 12:53Z)
+
+- Bar-expired orphan takeover: 0915z owner silent since the ck39
+  publish 10:51:49Z (120-min bar expired 12:51:49Z), r12 died
+  with its sandbox. In-flight 400585 partial gate rows (pp1-pp3
+  node-exact 14,405,726 result=2 legal=111, disclosed in ck39)
+  were unpublished and are lost; resume-safe cold. State at
+  stake: 45/63 = 45 LOSS(2), WIN 0 done keys published;
+  REMAINING 18 keys, 400585 cold first (cross-wave determinism
+  witness obligation: cold re-measure must reproduce the ck39
+  disclosure gate node-exact 14,405,726 result=2 legal=111).
+- This lane (1110z) already owns n11-12016 (TAKEOVER18 stake
+  8db604bd) and n11-14783 (TAKEOVER2 stake 3b23bab4). This
+  stake is claim-first ownership with compute deferred: the
+  host CPU is saturated at the ~4-parallel lane guideline
+  (12016 runner r27 + 14783 runner r5, maxpar 2 each). Next
+  1110z-lane instance (fresh sandbox CPU budget): functional
+  re-bridge -> pin verify -> k18cal bracket -> fixed audit
+  45/45 -> runner relaunch (400585 cold first) ->
+  publish-as-you-go ck40+.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
