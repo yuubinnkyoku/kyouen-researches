@@ -753,3 +753,22 @@ chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Reset wave disclosure (1350z long-term lane, 2026-12-31 14:54Z)
+
+Env reset wave (same family as the 12166/12243 kits' 14:05Z
+disclosures; this container reset ~14:47Z) killed runner r8 and
+wiped the local kit. Published state safe on main: 12/63 done
+keys raw-published through the supp60 concordance commit 522a924f
+(12 done = 11 LOSS(2) + 144692 complete WIN(1) candidate
+adoption-pending; supp60 c1-c4 + A60/B60 full concordance pattern
+published). Lost in flight, unpublished and resume-safe cold:
+488737 + 489430 (gate pp1-pp4 in progress at the reset; no rows
+published). The co-hosted 15540 kit was also wiped, but 15540 is
+halted (STOP_AT_WIN, ck2 9b10ef1c) with nothing in flight - no
+loss. This lane continues (same 1350z session, post-reset):
+re-bridge -> k18cal bracket -> fixed audit 12 keys -> runner r9
+(488737 + 489430 cold first, then the remaining 49 in published
+priority order). 11x11 empty board UNKNOWN; verdicts NOT
+consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+is the chain owner's exclusive right.
