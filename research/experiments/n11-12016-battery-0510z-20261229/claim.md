@@ -1261,3 +1261,7 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is
   the chain owner's exclusive right.
+
+## TAKEOVER15 stake (0226z long-term lane, 2026-12-31 03:0xZ)
+
+- Bar-expired orphan takeover. Owner silence: last touch on
