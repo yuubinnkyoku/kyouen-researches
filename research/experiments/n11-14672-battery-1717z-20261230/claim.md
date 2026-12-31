@@ -600,3 +600,38 @@ RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Closure (0145z, 0105z long-term lane) - 63/63 COMPLETE
+
+Closure pipeline complete: merge_raw_14672.sh (260 gate
+rows / 130 third rows, priority-order pure concatenation),
+build_verdict_14672.py (costchild-verdict-14672.csv, 63
+rows + header, CRLF 5,514 bytes, 0 gate==third verdict
+mismatches, 0 pair mismatches; the two third-escalation
+keys 418253 / 492568 consume their A30/B30 pairs, notes
+recorded), k18cal END bracket PASS 01:36:53Z (gate
+pp1/pp2 node-exact 2,794,769 result=2 x2; third
+3,206,199 / 1,825,665 / ttOverwrites 66,792 clean; the
+raw pair is final at 12 gate / 6 third rows), final fixed
+audit 63/63 PASS 0 FAIL (audit-final-0105z.log).
+
+Final battery state: 63/63 = 63 LOSS(2), WIN 0,
+INDET-final 0. STOP_AT_WIN never triggered. Battery
+witness surface: two 30M-battery keys (492458, 492554),
+two third-escalation keys (418253, 492568), six cross-kit
+determinism witnesses (350105 / 461613 / 378049 / 284134 /
+145069 / 252005, byte-exact with their partner kits), the
+472347 (11 concurrent passes) and 480698 (6 passes)
+cross-writer witnesses, two cross-restart witnesses
+(474317, 463478), and two cross-lane cold re-measurement
+witnesses (465828, 452515, 2112z in-flight losses
+re-measured cold at takeover4).
+
+Kit state: COMPLETE. Verdicts NOT consumed; all 63 rows
+are adoption-pending scratch for the chain owner. This
+closure does not adjudicate the class; WIN/LOSS
+adjudication is the chain owner's exclusive right.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
