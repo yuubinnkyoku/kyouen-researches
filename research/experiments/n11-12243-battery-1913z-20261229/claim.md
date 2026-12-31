@@ -766,3 +766,51 @@ WIN/LOSS adjudication is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## Checkpoint 35 (0420z long-term lane, 2026-12-31 05:36Z)
+
+40/63 done, all LOSS(2), fixed audit 40/40 PASS 0 FAIL
+(audit-ck35-0420z.log). New:
+
+- 338143 (fresh-cold re-measure of the ck34 in-flight key):
+  gate pp1-pp4 @15M node-exact 9,781,813 result=2 legal=114;
+  third A/B pair-identical result=2 nodes 11,810,181 ttHits
+  5,845,092 ttOverwrites 7,615,877 clean; KEY_DONE 05:35:27Z.
+  CROSS-RUNNER DETERMINISM WITNESS: the ck34 disclosure
+  recorded r8's gate pp1 as node-exact 9,781,813 (result not
+  disclosed, rows unpublished); r9 reproduced pp1-pp3 and r10
+  (post-reset) reproduced pp4 at the identical node count.
+  CORRECTION of the takeover4 stake note: it said "res=0 @15M
+  per the ck34 disclosure" - wrong. The ck34 disclosure states
+  no result, and an INDET at 15M would carry budget-exact
+  nodes=15,000,000 (cf. 230029 gate rows in the 14783 kit,
+  406808 gate rows here); 9,781,813 < budget can only be an
+  early termination, i.e. a proof: result=2, as measured 4/4.
+- 414381 (fresh-cold, no prior rows anywhere): gate pp1-pp4
+  @15M node-exact 9,059,977 result=2 legal=106; third A/B
+  pair-identical result=2 nodes 10,728,959 ttHits 5,402,727
+  ttOverwrites 6,534,656 clean; KEY_DONE 05:30:16Z.
+
+ENV RESET NOTE (~05:24Z): the 0420z container reset between
+05:23:27Z and 05:23:49Z; runner r9 (pid 18226) died. Survived:
+gate-338143.txt (pp1-pp3, r9) and gate-414381.txt (pp1-pp4,
+r9). Lost: r9 slice logs (provenance note - the raws carry
+wall_s and full fields; done markers carry KEY_DONE
+timestamps). Recovery runner r10 (pid 1031) launched
+05:24:30Z; measure_one pass-level resume skips existing rows,
+so 338143 re-ran pp4 + third only and 414381 re-ran third
+only. Slice logs republished here are r10's (ONE_START
+05:24:33Z).
+
+0 WIN rows, STOP_AT_WIN not triggered. Runner r10 alive (pid
+1031); next wave 414216 + 413366 cold. 23 keys remaining.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
+
+MANIFEST NOTE (ck35): per-ck MANIFEST-sha256 tracking starts
+here - the claim.md line is re-pointed to the current file
+(the 1913z stake hash had gone stale through ck1-ck34) and the
+ck35 file set is appended. Prior checkpoints' files remain
+verifiable against the repo history directly.
