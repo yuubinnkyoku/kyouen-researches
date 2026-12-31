@@ -56,6 +56,66 @@ census erratum, and left declaration scopes (c), (e) and the mult=14
 - Cross-engine agreement with the 0130z lane: all 8 published mult=11
   hits appear in this lane's search11 dump with identical factorizations.
 
+## Scope (e): C_G exact constants + E[D] instrumentation (2026-12-31 0200z,
+same session, delivered after the completion log)
+
+### Exact constants (proved; verification in output/cg_verify_report.txt)
+
+Let P1(s) = prod_{p=1(8)} (1-p^-s)^-1 and G(s) = P1(s)^2/P1(2s)
+= prod_{p=1(8)} (1+p^-s)/(1-p^-s), with chi4 = (-4/.), chi8 = (8/.),
+chi1chi8 = (-2/.) (all even, conductors 4, 8, 8).
+
+1. **4-way identity** (proved, Re s > 1):
+   zeta(s)L(s,chi4)L(s,chi8)L(s,chi1chi8)
+     = (1-2^-s)^-1 * P1(s)^4 * [zeta(2s)(1-2^-2s)]^2 / P1(2s)^2.
+   Proof: Euler factors - at p=2 only zeta contributes; at p=1(8) all four
+   characters are 1; at p=3,5,7 (8) the four character values are
+   {1,-1,-1,1} up to order, giving (1-p^-2s)^-2; then
+   prod_{odd p}(1-p^-2s)^-1 = zeta(2s)(1-2^-2s). Numeric: log-diff
+   1.4e-12 / 2.9e-13 / 4.1e-13 at s = 2 / 1.5 / 3 (products to 3e7).
+2. **G closed form** (proved): G(s) = sqrt[(1-2^-s) zeta L4 L8 L48] /
+   [zeta(2s)(1-2^-2s)]. Numeric: reldiff 2e-13..7e-13 at s=1.5,2,3.
+3. **C_G residue** (proved): C_G := lim_{s->1+} sqrt(s-1) G(s)
+   = sqrt(2 asinh(1))/pi = 0.422615227051542...
+   via L(1,chi4)=pi/4, L(1,chi8)=asinh(1)/sqrt(2), L(1,chi1chi8)=pi/(2 sqrt2)
+   (all three re-verified to 4e-13 by digamma summation). Numeric: EM
+   L-values give sqrt(s-1)G(s) -> 0.423351 (s=1.001) approaching the target.
+4. **Selberg-Delange average order** (standard theorem, hypotheses hold
+   unconditionally for these conductors; numerically confirmed):
+   with g(n) = 2^Omega(n) * 1[all prime factors of n are 1 mod 8],
+   sum_{n<=x} g(n) ~ C_G x / sqrt(pi log x).
+   Numeric: ratio 0.9769 (1e5) -> 0.9856 (1e7), O(1/log x) approach.
+5. **Mertens constant** (proved; NOT a plain s->1 substitution):
+   prod_{p<=X, p=1(8)} (1+p^-1)/(1-p^-1) ~ C_M sqrt(log X),
+   C_M = exp(C3 + (1/2)[B1 - 1/2 + log(pi^2 asinh(1)/16) - K(chi4)
+          - K(chi8) - K(chi1chi8)]) = 0.564010293737...
+   with B1 the Meissel-Mertens constant, K(chi) = sum_p sum_{k>=2}
+   chi(p)^k/(k p^k), C3 = sum_{p=1(8)}[log((1+1/p)/(1-1/p)) - 2/p].
+   Numeric: partial products match to 2.4e-5 relative at X=3e7;
+   M(1,8) direct vs formula agree to 1.2e-5.
+   Note: the scratch constant 9 sqrt(asinh 1)/(8 sqrt2 pi) = (9/16) C_G
+   = 0.237721... that circulated in the 0200z session notes is an
+   intermediate of the residue computation and is NOT the Mertens constant.
+
+### E[D] instrumentation (measurements; no universal claims)
+
+`scripts/census_ed.js` (instrumented K8269 root-sieve census; N,T at 1e6
+match the published census exactly) run to Smax = 9e7
+(output/ed_instrumentation_report.txt):
+
+- mu_rho = T/S is stable at 0.2480 (0.24797 at 9e7) from S=1e4 onward.
+- **Exact identity verified at every checkpoint**:
+  sum_{spans}(D - S_flag) = 2T, i.e. SDspan - A = 2T (column 0), where
+  A(S) = #spans with all split exponents even. Hence
+  2 mu_rho = E[D|span] N(S)/S - A/S; the A/S correction (A=7 at 9e7,
+  Pell-type spans s^2+8 = 2 w^2, e.g. s=48) was missing from the
+  session-note form of the duality.
+- E[D](S): 2.077 (1e4) -> 2.905 (9e7). The independence heuristic
+  E[D] ~ C_M sqrt(2 log S) overshoots by a stable ~15% (ratio 0.8578 ->
+  0.8510 over 1e4..9e7, still drifting down slowly).
+- E[D|span](S): 3.059 -> 4.423; E[D*1_span](S) ~ 0.496 = 2 mu_rho (exact
+  identity above); N(S)/S decays LR-type (0.1303 at 1e6 -> 0.1121 at 9e7).
+
 ## Files
 
 - `scripts/first_occurrence.js` - classifier + search engine + validator
@@ -72,10 +132,17 @@ census erratum, and left declaration scopes (c), (e) and the mult=14
 - `output/search6_1000000000.txt` - the 1e9 candidate dump (20 spans)
 - `output/winners_constructive.txt` - per-winner constructive verification
   (all solutions listed)
+- `scripts/cg_closed_form.js` - scope (e) exact constants verification
+  (4-way identity, G closed form, C_G residue, Mertens constant, SD sums)
+- `scripts/census_ed.js` - instrumented census (E[D], E[D|span], A(S))
+- `output/cg_verify_report.txt` - full verification record for constants
+- `output/cg_mertens_constant.txt` - C_M and its components
+- `output/ed_instrumentation_report.txt` - E[D] measurements 1e4..9e7
 
 Reproduction: `node scripts/first_occurrence.js search6 10000000000000`
 (~2 min at 1e13), `node scripts/first_occurrence.js search11 1000000000000000`,
-`node scripts/combo_verify.js selftest`, `node scripts/crosscheck.js`.
+`node scripts/combo_verify.js selftest`, `node scripts/crosscheck.js`,
+`node scripts/cg_closed_form.js`, `node scripts/census_ed.js 90000000`.
 
 ## Conventions disclosure
 

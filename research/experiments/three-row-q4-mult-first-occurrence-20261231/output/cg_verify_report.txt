@@ -1,0 +1,57 @@
+cg_closed_form.js — scope (e) exact constants, 2026-12-31 0200z fast lane
+asinh(1) = 0.881373587019543
+C_G = sqrt(2*asinh(1))/pi = 0.422615227051542
+C_G^Mertens = 9*sqrt(asinh(1))/(8*sqrt(2)*pi) = 0.237721065216492  (= (9/16)*C_G: 0.562500000000)
+
+[A] sieving primes to 30000000 ...
+    1857859 primes in 0.3s
+
+[I] 4-way identity: log[zeta L4 L8 L48](s) vs -log(1-2^-s) + 4logP1(s) + 2log[zeta(2s)(1-2^-2s)] - 2logP1(2s)
+    s=1.5: logLHS=0.651266208619 logRHS=0.651266208618 diff=2.914e-13
+    s=2: logLHS=0.336093627772 logRHS=0.336093627771 diff=1.406e-12
+    s=3: logLHS=0.137322757068 logRHS=0.137322757067 diff=4.123e-13
+
+[II] G(s): direct product vs closed form sqrt[(1-2^-s)zeta L4 L8 L48]/[zeta(2s)(1-2^-2s)]
+    s=1.5: G_direct=1.058653679771949 G_closed=1.058653679772103 reldiff=-1.458e-13
+    s=2: G_direct=1.009680986217100 G_closed=1.009680986217810 reldiff=-7.031e-13
+    s=3: G_direct=1.000449752695385 G_closed=1.000449752695592 reldiff=-2.062e-13
+
+[IV] Mertens: prod_{p<=X, p=1(8)}(1+p^-1)/(1-p^-1) vs C_M * sqrt(log X)
+    K(chi4)=0.093415535998 K(chi8)=0.089652261633 K(chi48)=0.114692663416
+    C3=0.000150170076
+    M(1,8) = -0.286416473210  (AP Mertens constant for p=1 mod 8)
+    C_M = exp(2 M(1,8) + C3) = 0.564010293737
+    direct: sum_{p<=X, p=1(8)} 1/p - (1/4) log log X  vs  M(1,8):
+      X=1000000: direct=-0.286365275 formula=-0.286416473 diff=5.12e-5
+      X=3000000: direct=-0.286395249 formula=-0.286416473 diff=2.12e-5
+      X=10000000: direct=-0.286402186 formula=-0.286416473 diff=1.43e-5
+      X=30000000: direct=-0.286404654 formula=-0.286416473 diff=1.18e-5
+    X=1000000: prod=2.0965970506 pred=2.0963823755 ratio=1.000102
+    X=3000000: prod=2.1782329490 pred=2.1781404903 ratio=1.000042
+    X=10000000: prod=2.2644164656 pred=2.2643517634 ratio=1.000029
+    X=30000000: prod=2.3403044175 pred=2.3402490978 ratio=1.000024
+    (E[D] heuristic constant: E[D](S) ~ C_M * sqrt(2 log S), C_M above;
+     the naive constant C_G^M = 9 sqrt(asinh 1)/(8 sqrt(2) pi) = 0.237721065 = (9/16) C_G is NOT it)
+
+[IIIa] classical L(1) values (digamma computation vs closed forms)
+    L(1,chi4)   = 0.785398163397070  vs pi/4          = 0.785398163397448  diff=-3.779e-13
+    L(1,chi8)   = 0.623225240140648  vs asinh(1)/rt2  = 0.623225240140230  diff=4.176e-13
+    L(1,chi48)  = 1.110720734539812  vs pi/(2 rt2)    = 1.110720734539592  diff=2.203e-13
+
+[III] C_G = lim_{s->1+} sqrt(s-1)*G(s) via closed form (Euler-Maclaurin L-values)
+    target sqrt(2*asinh(1))/pi = 0.422615227051542
+    s=1.1: sqrt(s-1)*G(s) = 0.494352377060  (G(s)=1.563279478)
+    s=1.05: sqrt(s-1)*G(s) = 0.458943128237  (G(s)=2.052456065)
+    s=1.02: sqrt(s-1)*G(s) = 0.437258968431  (G(s)=3.091887817)
+    s=1.01: sqrt(s-1)*G(s) = 0.429956059539  (G(s)=4.299560595)
+    s=1.005: sqrt(s-1)*G(s) = 0.426290402482  (G(s)=6.028656687)
+    s=1.002: sqrt(s-1)*G(s) = 0.424086441835  (G(s)=9.482861123)
+    s=1.001: sqrt(s-1)*G(s) = 0.423351025412  (G(s)=13.38753490)
+
+[V] Selberg-Delange: sum_{n<=x} g(n) vs C_G * x / sqrt(pi log x)
+    x=100000: sum=6865 pred=7027.1198 ratio=0.976929
+    x=300000: sum=19659 pred=20142.2247 ratio=0.976009
+    x=1000000: sum=62913 pred=64148.5339 ratio=0.980739
+    x=3000000: sum=182103 pred=185222.0136 ratio=0.983161
+    x=10000000: sum=585325 pred=593900.0203 ratio=0.985562
+    (linear sieve to 10000000 in 0.2s; ratio -> 1 is the SD prediction with O(1/log x) error)
