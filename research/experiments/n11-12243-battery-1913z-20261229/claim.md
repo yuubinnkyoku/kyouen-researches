@@ -1117,3 +1117,24 @@ lane guideline.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Reset wave disclosure (1258z long-term lane, 2026-12-31 14:05Z)
+
+Env reset wave: the container reset twice within six minutes
+(~13:57Z and ~14:02Z), killing runner r13 and wiping the local
+kit both times. All published state is safe on main: 48/63 =
+48 LOSS(2) raw-published through ck41. Lost in flight, both
+unpublished and resume-safe cold (no done markers, gate partial
+only): 364405 + 342815 (launched 13:42:47Z/13:43:04Z, gate
+pp1-pp2 partial). One recovery was completed inside the window:
+re-bridge 219/219 blob-exact from main alone (one raw-k18cal
+pair stale-cache hit repaired via the API route; 19+1 fetch-error
+placeholder files detected and removed before audit), k18cal
+RECOVERY7 bracket PASS 14:01:52Z (gate 2,794,769 node-exact x2,
+third 3,206,199/1,825,665/66,792 clean, 13th reproduction),
+fixed audit 48/48 PASS 0 FAIL - then the second reset hit before
+the r15 launch. Next instance: re-bridge -> RECOVERY8 bracket
+-> audit 48/48 -> runner r15 (364405 + 342815 cold first).
+11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+adoption-pending scratch; WIN/LOSS adjudication is the chain
+owner's exclusive right.
