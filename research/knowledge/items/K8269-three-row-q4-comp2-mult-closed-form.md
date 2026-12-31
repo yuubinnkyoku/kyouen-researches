@@ -21,6 +21,8 @@ artifacts:
   - {path: research/experiments/three-row-q4-mult-factorization-20261231/scripts/verify_battery.js, role: verification-battery}
   - {path: research/experiments/three-row-q4-mult-factorization-20261231/output/census_9e7.txt, role: census-report}
   - {path: research/experiments/three-row-q4-mult-factorization-20261231/output/spot_frontier_9e7.txt, role: spot-verification-output}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/scripts/mult_first.js, role: certified-first-occurrence-scanner}
+  - {path: research/experiments/three-row-q4-mult-factorization-20261231/output/mult_first_M11_M14.txt, role: first-occurrence-report}
 ---
 
 # K8269: mult(s) の閉形式（ℤ[√2] 共役類公式）
@@ -190,3 +192,44 @@ G3: 総当たり vs 数式 s≤2e4: 0不一致。G4/G5: センサス 1e7/3e7/9e7
 （出版値完全再現 + 3@915 エラータム）。区別: 閉形式は全称証明付き
 命題（proved）。μρ 収束・LR 減衰は観察。11/14 の不在「説明」は
 閉形式からのパターン帰結、不在そのものは 9e7 までの観察。
+
+### 0130z 継続: mult = 11, 14 の初出決定（認証付き完全列挙）
+
+9e7 センサスで不在だった2値の初出を、認証付き剰余類列挙
+（mult_first.js、レポート output/mult_first_M11_M14.txt）で決定した。
+
+- **mult = 11 初出: s = 2,176,072,747,695**（n = 17^10 · 2348862564617、
+  D = 22, S = 0）。1e16 まで完全（342スパン）。
+- **mult = 14 初出: s = 146,335,776**（n = 2³ · 17⁶ · 73 · 1519129、
+  D = 28, S = 0）。1e11 まで完全（368スパン）。
+
+認証: mult = M の admissible な split 指数ベクトルはすべて
+最大指数 ≥ emin(M) を持つ（11: emin = 10、14: emin = 6）ので、
+任意の解 s はある split 素数 p の Hensel 根類
+s ≡ ±r (mod p^emin) に属し、p^emin ≤ s²+8 ≤ S_cap²+8。全 split
+素数 p ≤ (S_cap²+8)^(1/emin)（M=11: 56個、M=14: 149個）の両根類を
+走査し各候補を因数分解して閉形式で mult を厳密計算するのは完全
+列挙である（標本ではない）。両初出は三重検証（スキャナ + sympy
+独立因数分解 + 構成的 ℤ[√2] コンボ系: 22→11解・28→14解、全解が
+正準方程式を満たす）。全 342+368 ヒットを事後再検証（再因数分解 +
+閉形式、0失敗）。ネガティブコントロール: mult 3@915, 4@309,
+5@6984, 9@149365 を因数分解込みで正確に再現、9e7 以下の 11/14 は
+0 ヒット（9e7 センサスと一致）。
+
+エラータム（上記「9e7 センサス」段落の訂正。キット README
+section 4 も同様、section 7 で訂正済み）: 「14 = p·q^13 | p²q⁶ |
+p^27 | p^28」の p²q⁶ は誤り（D = 21 となり mult = 10。正しい
+2素数パターンは p³q⁶、p·q⁶·r も可）。また「10乗以上の素数べきが
+必要」は mult=11 には正しいが mult=14 には誤りで、p·q⁶·r（6乗）で
+十分。実際 mult=14 の初出は 9e7 直上の 1.46e8（17⁶ 経由）、
+mult=11 は 2.18e12（17^10 経由）。
+
+これにより mult 1..16 の全値の初出が決定済みになった。初出未決定
+の最小値は 17（emin = 8: D = 34/35 の分割、最小パターン p·q⁸）。
+
+協調記録: 0200z fast-lane が同一課題を publish-then-execute 宣言
+（9bbcc7d4、K8270 provisional）したが、本レーンの走査は宣言時刻
+（02:10:51Z）より前に完了・検証済みだったため、結果を破棄せず出版
+した。宣言スコープ (a)(b)(d) は本出版で解決。(c) forced-mult 分類、
+(e) dual route 測定、mult=14 の 1e11→1e12 延長は 0200z レーンに残る
+（0130z ログの Coordination event 2 セクションに同じ趣旨を記録）。

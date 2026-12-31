@@ -256,6 +256,10 @@ requires `D - S = 2 (mod 4)`; `mult 11` needs `p q^10 / p^21 / p^22`,
 - {path: output/verify_3e7.json, role: gate-report}
 - {path: output/census_9e7.txt, role: census-report}
 - {path: output/spot_frontier_9e7.txt, role: spot-verification-output}
+- {path: scripts/mult_first.js, role: certified-first-occurrence-scanner}
+  (BigInt; emin-certified residue-class enumeration, Hensel-lifted
+  roots, Brent-rho factorization, resumable state files)
+- {path: output/mult_first_M11_M14.txt, role: first-occurrence-report}
 - {path: MANIFEST-sha256, role: hashes}
 
 ## Conventions disclosure
@@ -267,3 +271,45 @@ build.py) not executed (no local checkout; disclosure per lane
 convention); the user's PC is unreachable from this scheduled task.
 K8267/K8268 census values are cited, not republished; the 0100z-cont
 experiment files were not modified.
+
+## 7. Certified first occurrences: mult = 11 and mult = 14
+
+The two mult values absent from the 9e7 census are now resolved by a
+certified complete enumeration (new scanner
+{path: scripts/mult_first.js, role: certified-first-occurrence-scanner};
+full data in {path: output/mult_first_M11_M14.txt, role: first-occurrence-report}):
+
+- **mult = 11 first occurs at s = 2,176,072,747,695**
+  (`n = 17^10 * 2348862564617`, `D = 22`, `S = 0`); 342 spans with
+  `mult = 11` up to `1e16` (complete).
+- **mult = 14 first occurs at s = 146,335,776**
+  (`n = 2^3 * 17^6 * 73 * 1519129`, `D = 28`, `S = 0`); 368 spans with
+  `mult = 14` up to `1e11` (complete).
+
+Certification: every admissible split f-vector for `mult = M` has max
+exponent >= `emin(M)` (mult 11: `emin = 10`, patterns `{1,10}/{21}/{22}`;
+mult 14: `emin = 6`, patterns `{1,13}/{3,6}/{1,1,6}/{27}/{28}`), so any
+solution `s` lies in a residue class `s = +-r mod p^emin` for some split
+prime `p <= (S_cap^2+8)^(1/emin)` (56 split primes for M=11 at 1e16,
+149 for M=14 at 1e11); enumerating all classes, factoring each
+candidate and applying the closed form is a complete enumeration.
+Both first occurrences are triple-verified (scanner + independent
+sympy factorization + constructive `Z[sqrt2]` combo system: 22->11
+and 28->14 solutions, all satisfying the canonical equation), and all
+342 + 368 hits were re-verified post-scan (refactorization + closed
+form, 0 failures). Negative controls: the scanner reproduces
+mult 3@915, 4@309, 5@6984, 9@149365 with matching factorizations and
+finds no M=11/M=14 hit below 9e7.
+
+Erratum to Section 4: the sentence "mult 14 needs `p q^13 / p^2 q^6 /
+p^27 / p^28` - prime powers of 10th order or higher" has two slips:
+the two-prime D=28 pattern is `p^3 q^6`, not `p^2 q^6` (`p^2 q^6`
+gives `D = 21`, i.e. mult 10), and "10th order or higher" holds for
+mult 11 but not mult 14, whose min pattern `p q^6 r` needs only a 6th
+power - consistently, mult 14 first occurs at 1.46e8 (just above the
+9e7 bound) via `17^6`, while mult 11 needs a 10th power and first
+occurs at 2.18e12.
+
+With these, every mult value 1..16 has a certified first occurrence;
+the smallest mult with no known occurrence is now 17 (scan would need
+`emin = 8`: patterns of `D = 34/35`, min pattern `p q^8`).

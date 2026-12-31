@@ -71,13 +71,44 @@ back by 969c154d and completed here, extended to 9e7.
    at 9e7: 11, 14 (need 10th+ prime powers: `p q^10 / p^21 / p^22`,
    `p q^13 / p^2 q^6 / p^27 / p^28`).
 
+4. **Certified first occurrences of mult = 11 and mult = 14**
+   (continuation, certified complete enumeration; new scanner
+   `mult_first.js`, report `output/mult_first_M11_M14.txt`):
+   **mult 11 first at s = 2,176,072,747,695**
+   (`n = 17^10 * 2348862564617`, `D = 22`, `S = 0`), complete to
+   `1e16` (342 spans); **mult 14 first at s = 146,335,776**
+   (`n = 2^3 * 17^6 * 73 * 1519129`, `D = 28`, `S = 0`), complete to
+   `1e11` (368 spans). Certification: every admissible f-vector for
+   `mult = M` has max split exponent >= `emin(M)` (11: 10; 14: 6),
+   so every solution s lies in a Hensel root class
+   `s = +-r mod p^emin` for some split prime
+   `p <= (S_cap^2+8)^(1/emin)` (56 split primes for M=11, 149 for
+   M=14); enumerating all classes, factoring each candidate and
+   applying the proved closed form is therefore a complete
+   enumeration. Both first hits triple-verified (scanner +
+   independent sympy factorization + constructive Z[sqrt2] combo
+   system: 22->11 and 28->14 solutions, all satisfying the
+   canonical equation); all 342+368 hits re-verified post-scan
+   (refactorization + closed form, 0 failures); negative controls
+   reproduce 3@915, 4@309, 5@6984, 9@149365 with matching
+   factorizations and find no 11/14 hit below 9e7 (census
+   consistent). Erratum to the sentence above (and to kit README
+   section 4, corrected in its section 7): the mult-14 pattern
+   `p^2 q^6` is wrong (`D = 21`, i.e. mult 10; correct two-prime
+   pattern `p^3 q^6`, and `p q^6 r` also works), and "10th order or
+   higher" holds only for mult 11: mult 14 needs just a 6th power,
+   hence first occurs at 1.46e8, just above the 9e7 census bound.
+   With these, all mult values 1..16 have certified first
+   occurrences; the smallest unresolved value is 17 (emin = 8,
+   patterns of D = 34/35, min pattern `p q^8`).
+
 ## Publications
 
 - experiment: research/experiments/three-row-q4-mult-factorization-20261231/
   (README with full proof, scripts factor_mult.js / combo_windows.js /
-  verify_battery.js / spot9e7.js, outputs verify_1e5.json /
-  verify_1e7.json / verify_3e7.json / census_9e7.txt /
-  spot_frontier_9e7.txt, MANIFEST-sha256)
+  verify_battery.js / spot9e7.js / mult_first.js, outputs
+  verify_1e5.json / verify_1e7.json / verify_3e7.json / census_9e7.txt /
+  spot_frontier_9e7.txt / mult_first_M11_M14.txt, MANIFEST-sha256)
 - item: research/knowledge/items/K8269-three-row-q4-comp2-mult-closed-form.md
   (status computed -> proved; 0130z continuation section appended)
 - this log.
@@ -87,10 +118,27 @@ back by 969c154d and completed here, extended to 9e7.
 - s-side dual route to `mu_rho_inf` (0100z-cont README section 6
   duality note): `T(S) = sum mult(s)` as a split-prime divisor problem
   over `s^2+8`, dual to the K8268 u-side Dirichlet engine.
-- mult 11/14 first occurrences beyond 9e7 (needs BigInt census past
-  the `s^2+8 < 2^53` boundary, or a targeted search on
-  `p q^10 / p^2 q^6`-type factorization patterns).
+- mult 11/14 first occurrences beyond 9e7: RESOLVED this session
+  (certified, see Results 4). Remaining extensions: mult 14 census
+  1e11 -> 1e12 (0200z declared scope (b) extension), mult 17 first
+  occurrence (emin = 8, patterns of D = 34/35, min pattern p q^8).
 - LR-type constant for `N(S)`: new points 0.4806 (3e7), 0.4798 (9e7).
+
+## Coordination event 2 (0200z declaration, resolved)
+
+At 02:10:51Z, after this lane's mult-11/14 scans had completed and
+been triple-verified, the parallel 0200z fast lane published a
+publish-then-execute declaration (commit 9bbcc7d4, item K8270
+provisional) claiming the same scopes: (a) mult 11 first occurrence
+to 1e15, (b) mult 14 to 1e12, (d) the p^2 q^6 erratum. Since this
+lane's certified enumeration was already complete before the
+declaration timestamp (mult 11 to 1e16, deeper than the declared
+1e15; mult 14 to 1e11), the results are published here rather than
+discarded. The 0200z declaration scopes (a), (b) (first-occurrence
+determination) and (d) are thereby resolved; not covered here and
+left to the 0200z lane: (c) forced-mult classification for all
+split exponents <= 5, (e) dual-route measurements, and the mult-14
+census extension 1e11 -> 1e12.
 
 ## Conventions disclosure
 
