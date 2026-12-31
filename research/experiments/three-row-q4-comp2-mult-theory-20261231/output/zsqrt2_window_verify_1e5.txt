@@ -1,0 +1,30 @@
+Smax=100000 spans=14368 checked=14368 mismatches=0 primeLawViol=0 boundViol=0
+non-spans checked=85630 pass-filter-but-no-solution=3 (0.00% of non-spans pass the filter)
+ALL SPANS: mult(s) == Z[sqrt2] window-hit count. PASS.
+ms=1682
+
+--- Exception analysis (same session, factors via trial division to 1e5) ---
+filter-passing non-spans (3):
+  s=8 N=72 fs=2^3 3^2
+  s=280 N=78408 fs=2^3 3^4 11^2
+  s=9512 N=90478152 fs=2^3 3^2 19^2 59^2
+All three are s = 4y with x^2-2y^2=1 (Pell): y=2,70,2378; and all have NO split prime
+(N = 8*x^2 with x having no p=1 mod 8 factor), so the single (middle, self-conjugate)
+class hits only the boundary W = X/2, i.e. a2 = s/2, which the strict window excludes.
+
+mult == prod_{p=1(8)}(f+1) for 0/14368 spans (0.0%): the bound is never attained;
+mult == (bound + [all split f even])/2 for 14365/14368 spans;
+the 3 exceptions are exactly the Pell spans 48, 1632, 55440 (s = 4*12, 4*408, 4*13860;
+x = 17, 577, 19601), each losing its middle class to the boundary.
+
+Boundary structure (proven): a solution with a2 = s/2 exists iff s = 4y, w^2-2y^2=1
+(Pell), in which case there is exactly one canonical boundary solution (a1 = (2y-w+... 
+concretely s=48: (7,24); s=1632: (239,816); s=55440: (8119,27720)).
+
+Window-hit uniqueness per class (proven): if (A,B), A^2-2B^2=N, A in [sqrt(N), sqrt(2N))
+then the eps^{-1} = (3-2sqrt2)-neighbour has |A'| = |3A-4B| >= sqrt(2N), with equality
+only at B = A/sqrt2 (the boundary point W = X/2); and the eps-neighbour has
+A' = 3A+4B > sqrt(2N). So each conjugate class meets the half-open window at most once.
+
+--- Unified closed form (Smax = 1e5, trial division) ---
+mult(s) == ceil(prod_{p=1(8)}(f+1)/2) - [s = 4y_Pell] : 14368 PASS / 0 FAIL

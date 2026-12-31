@@ -74,13 +74,60 @@ Conventions: K1671/K2068/K8267. Canonical equation
    strongly dominated by powers of 2 (mult 2,4,8,16,32), consistent
    with the `Z[sqrt2]` divisor picture (split primes `1 mod 8`
    contribute freely; inert `3 mod 8` forced even). Full combo-level
-   verification of the `Z[sqrt2]` law (declaration scope (c)) remains
-   open (next task).
+   verification of the `Z[sqrt2]` law (declaration scope (c)) was
+   completed in the continuation (part 2, section 6; item K8269).
 
 5. **Span density decay (observation).** `N(S)/S` decays
    `0.1622 (1e4) -> 0.1303 (1e6) -> 0.1199 (1e7)`; `N*sqrt(ln S)/S`
    decreases slowly (0.493 -> 0.4812). No theorem this session; the
    LR-type span constant needs inclusion-exclusion over window hits.
+
+6. **Closed form for mult(s) (continuation, part 2; item K8269).**
+   Declared scope (c) completed and superseded by a stronger result:
+   - **Proven (elementary QR):** odd primes dividing `s^2+8` are
+     `1 or 3 (mod 8)` only — `(−8/p) = (−1/p)(2/p)` is `−1` for
+     `p = 5, 7 (mod 8)`, so such p never divide `s^2+8`, for ANY s.
+   - **Proven (Z[sqrt2] ideal theory, class number 1):**
+     `x^2-2W^2 = s^2+8` solvable iff every `p = 3 (mod 8)` has even
+     exponent in `s^2+8` (inert-even filter). Non-spans failing the
+     filter: 85,627 of 85,630 at 1e5; the only 3 filter-passing
+     non-spans `s = 8, 280, 9512` are all `s = 4y` with
+     `x^2-2y^2 = 1` (Pell), with no split prime (single middle class,
+     boundary-only).
+   - **Proven:** each conjugate class of the norm equation meets the
+     half-open window `[sqrt(N), sqrt(2N))` at most once (the
+     `eps^{+-1} = 3∓4sqrt2`-neighbour computation; boundary fixed
+     point = the middle class at `W = X/2`).
+   - **Proven:** boundary solutions (`a2 = s/2`) exist iff
+     `s = 4y`, `w^2-2y^2 = 1` (Pell); exactly one canonical
+     boundary solution per Pell span (48: (7,24); 1632: (239,816);
+     55440: (8119,27720)).
+   - **Conjecture (machine-verified as below):**
+     `mult(s) = ceil( prod_{p=1(8), p^f || s^2+8} (f+1) / 2 ) - pell(s)`,
+     `pell(s) = 1` iff `s = 4y` (Pell). With the INCLUSIVE window
+     (`W <= X/2`) the correction disappears:
+     `mult+(s) = ceil(prod (f+1)/2)` for every filter-passing s.
+   - **Machine verification, two independent systems:** (i)
+     zsqrt2_verify.js enumerates all divisor combos
+     `(sqrt2)^v2 * prod q^(f/2) * prod pi^j pibar^(f-j)` (+ norm-sign
+     fix by the norm-1 unit `1+sqrt2` when `v2` odd), scans unit
+     orbits `(3+2sqrt2)^k`, and counts window hits: exact match with
+     the census mult for **14,368/14,368 spans at 1e5**. (ii)
+     mult_closed_form.js (Miller-Rabin + Pollard-rho factorization,
+     independent of the census engine): exact match for **130,262
+     spans at 1e6, 0 FAIL** (including 115,894 spans in the fresh
+     zone 1e5..1e6 not used to fit the formula, and the new Pell
+     span 323128). Total 130,262/130,262.
+   - **Consequence:** the power-of-2 dominance of the mult
+     distribution is now structural: typical `s^2+8` has all split
+     exponents `f = 1`, so `mult(s) = 2^(omega_split - 1)`; odd
+     mults come from higher split powers (`mult 3` needs `p^2` or
+     `p^4`, etc.), explaining the census counts
+     (`2:503338, 3:6359, 4:176036, ...` at 1e7).
+   - **Duality note (next-task bridge):** the closed form opens an
+     s-side route to mu_rho_inf: `T(S) = sum mult(s)` over spans,
+     now a split-prime divisor problem over `s^2+8`, dual to the
+     u-side Dirichlet engine of K8268. Not developed this session.
 
 ## Files
 
@@ -90,7 +137,15 @@ Conventions: K1671/K2068/K8267. Canonical equation
 - {path: scripts/pell_bijection.js, role: pell-bijection-verifier}
 - {path: scripts/lambda_and_constants.js, role: lambda-trajectory-and-mertens}
 - {path: scripts/diff_brute.js, role: brute-diff-verifier}
+- {path: scripts/zsqrt2_verify.js, role: zsqrt2-combo-window-verifier}
+  (full Z[sqrt2] divisor-combo enumeration + unit-orbit window scan,
+  cross-checked against the census at 1e5)
+- {path: scripts/mult_closed_form.js, role: mult-closed-form-verifier}
+  (Miller-Rabin + Pollard-rho factorization of s^2+8; closed-form
+  mult check against the census to 1e6)
 - {path: output/trend_and_model.txt, role: all-results-report}
+- {path: output/zsqrt2_window_verify_1e5.txt, role: zsqrt2-verification-output}
+- {path: output/mult_closed_form_1e6.txt, role: closed-form-verification-output}
 - {path: MANIFEST-sha256, role: hashes}
 
 ## Verification status (honest)
@@ -103,12 +158,19 @@ Conventions: K1671/K2068/K8267. Canonical equation
 - Machine-verified: Pell bijection (S<=1e4), fast census vs brute
   (S=1e4), census vs 0035z published values (S<=5e4), model vs census
   (S<=1e7), F_o(2) both ways, A(X)/X vs 1/pi (X<=1e7), closed form of
-  J_o (12 decimals, two formulas).
+  J_o (12 decimals, two formulas). Continuation: Z[sqrt2] combo
+  window-hit count == census mult (14,368 spans at 1e5), closed form
+  mult(s) == ceil(prod(f+1)/2) - pell(s) (130,262 spans at 1e6, incl.
+  115,894 fresh spans; 0 mismatches both systems).
 - Conjectural: `E(S) = o(S)` (floor cancellation), hence the census
-  limit claim; `N(S)` LR-type decay law.
-- Not done: Z[sqrt2] full combo verification (mult law at the
-  divisor-combo level), elementary bounds from the declaration scope
-  (d) (superseded by the exact theorem).
+  limit claim; `N(S)` LR-type decay law; the universal (all-s) closed
+  form for mult(s) — proven pieces: QR prime law, inert-even filter
+  (class number 1), per-class window-hit uniqueness, Pell boundary
+  equivalence; unproven piece: every non-middle class of a span
+  meets the window (empirically 130,262/130,262).
+- Not done: elementary bounds from the declaration scope (d)
+  (superseded by the exact theorem); the s-side dual route to
+  mu_rho_inf via the mult closed form (recorded as next task).
 
 ## Conventions disclosure
 

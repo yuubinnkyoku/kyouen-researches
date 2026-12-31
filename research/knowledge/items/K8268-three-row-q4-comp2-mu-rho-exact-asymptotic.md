@@ -89,12 +89,17 @@ C(m) = μρ∞·m²(1+o(1))(E(S) = o(S) の仮定込み)。
 
 ## 未解決・次課題
 
-1. ℤ[√2] コンボ全数検証(宣言スコープ(c)): mult(s) = 窓ヒット数の
-   因子分解レベルでの全称照合(spans ≤ 1e5、BigInt、第三独立系)。
+1. ~~ℤ[√2] コンボ全数検証(宣言スコープ(c))~~ **完了(同セッション継続)**:
+   mult(s) = 窓ヒット数が全スパンで一致(1e5、第三独立系)に加え、
+   mult(s) の閉形式 mult(s) = ⌈∏_{p≡1(8)}(f+1)/2⌉ − [s=4y_Pell] が
+   判明・全スパン s ≤ 1e6 で機械検証済み。→ **K8269**。
 2. E(S) = o(S) の証明(根クラス剰余の均等分布)。
 3. N(S) の LR 型漸近定数(窓ヒットの包除排除)。
-4. mult 分布の冪優位構造の理論化(2の冪の優位は split/inert 構造から
-   予想されるが未定式化)。
+4. ~~mult 分布の冪優位構造の理論化~~ **定式化済み**: mult(s) = 2^{ω₁−1}
+   (典型的場合、ω₁ = s²+8 の p≡1(8) 素因数の個数)、奇数 mult は高次
+   split 冪から。→ **K8269**。
+5. μρ∞ への s 側ルート: T(S) = Σ mult(s) の閉形式(K8269)による
+   split 素除数問題としての再定式化と、u 側 F_o エンジンとの双対性検証。
 
 ## 慣例開示
 
@@ -113,3 +118,5 @@ WIN/LOSS 判定は chain-owner 専権・repo の check/build ツール未実行
 - {path: research/experiments/three-row-q4-comp2-mult-theory-20261231/output/trend_and_model.txt, role: all-results-report}
 - 0035z レーン: research/experiments/three-row-q4-comp2-diophantine-20261231/
   (mult_distribution.js, mu_rho_trend.txt; K8267 item)
+- 継続成果: research/knowledge/items/K8269-three-row-q4-comp2-mult-closed-form.md
+  (mult 閉形式、スコープ(c) 完了)

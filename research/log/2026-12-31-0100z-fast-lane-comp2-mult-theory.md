@@ -64,3 +64,74 @@ adoption-pending scratch; WIN/LOSS adjudication remains the chain
 owner's prerogative; repo check tools (uv run tools/knowledge/check.py,
 build.py) not executed (no local checkout; disclosure per lane
 convention); PC unreachable (scheduled task run).
+
+## Continuation (0100z session, part 2): Z[sqrt2] combo verification -> mult closed form (K8269)
+
+Scope (c) of the declaration (commit 7f3a65f5) was completed, and the
+verification exposed a closed form that supersedes the planned
+"verify the divisor law" deliverable. Item: K8269.
+
+- Proven pieces: (i) QR law: p = 5,7 (mod 8) never divide s^2+8
+  ((-8/p) = (-1/p)(2/p)); (ii) inert-even filter (Z[sqrt2] class
+  number 1): x^2-2W^2 = s^2+8 solvable iff all p=3(8) exponents even;
+  (iii) per-class window-hit uniqueness: for A^2-2B^2 = N with
+  A in [sqrt(N), sqrt(2N)), the eps^{+-1}-neighbours have |A'| > sqrt(2N)
+  (down: |3A-4B| = sqrt(N)*(3*sqrt(1+2*beta^2)-4*beta) > sqrt(2)*sqrt(N)
+  for beta < 1/sqrt2, equality only at the boundary B = A/2, i.e. W = X/2);
+  (iv) boundary solutions a2 = s/2 exist iff s = 4y, w^2-2y^2 = 1
+  (Pell), exactly one canonical each (48: (7,24), 1632: (239,816),
+  55440: (8119,27720)); the boundary element B*(2+sqrt2) maps to its
+  (minus) conjugate under eps^{-1} (middle-class fixed point).
+- Machine verification, two independent systems, 0 mismatches:
+  (1) zsqrt2_verify.js (third independent system): full combo
+  enumeration (sqrt2)^v2 * prod inert q^(f/2) * prod split pi^j*pibar^(f-j),
+  norm-sign fix by (1+sqrt2) when v2 odd, unit-orbit window scan:
+  mult == window-hit count for 14,368/14,368 spans at 1e5.
+  (2) mult_closed_form.js (Miller-Rabin + Pollard rho, independent of
+  the census engine): mult == ceil(prod_{p=1(8)}(f+1)/2) - pell(s) for
+  130,262/130,262 spans at 1e6, including 115,894 fresh spans in
+  1e5..1e6 (not used to fit) and the new Pell span 323128 (4*80782).
+- Filter sharpness: only 3 of 85,630 non-spans at 1e5 pass the
+  inert-even filter (s = 8, 280, 9512), all Pell spans with no split
+  prime (boundary-only middle class). Span-hood is thus equivalent
+  to the filter up to a zero-density (Pell-thin) exception set.
+- mult == prod(f+1) bound attained by 0/14,368 spans: conjugation
+  always halves; the ceiling half is the law.
+- Consequences recorded in K8269: mult distribution power-of-2
+  dominance is structural (typical mult = 2^(omega_split - 1)); the
+  s-side dual route to mu_rho_inf is now open
+  (T(S) = sum over spans of a split-prime divisor expression).
+- Unproven piece (honest): every non-middle class of a span meets the
+  window (empirically 130,262/130,262); the closed form is therefore
+  status computed (machine-verified to 1e6), not proved.
+- Corrections during this part: splitPrime parity-check bug (always
+  false -> split lookup failed) fixed; the session-internal note that
+  p=7(8) might divide s^2+8 was wrong (span 88 does not have 7 |
+  7752); the correct splitting is (2/p) = +1 iff p = 1,7 (mod 8), and
+  the QR law then excludes both 5 and 7 from s^2+8 entirely.
+
+## Coordination note (pre-push re-fetch at ~01:33Z)
+
+Commit c4fa28a2 (01:31:55Z, 0130z fast-lane) declared the same
+mult-factorization lane (K8269 provisional) while this 0100z session
+was executing. Resolution per AGENTS.md provisional-number rules:
+
+- This session publishes the COMPLETED result as K8269 (scopes (a)+(b)
+  of the 0130z declaration are done and verified below/above).
+- The 0130z declaration's formula mult(s) = (D-S)/2 (D = prod (e+1)
+  over p=1(8), S = all-split-even indicator) needs the Pell
+  correction: it fails at the Pell spans 48, 1632, 55440 (census mult
+  1, 1, 4 vs formula 2, 2, 5) and predicts mult=1 for the
+  filter-passing non-spans 8, 280, 9512 (true mult 0). Correct form:
+  mult(s) = ceil(D/2) - pell(s), boundary solutions a2 = s/2
+  (excluded by the strict window) are exactly the Pell boundary
+  classes; inclusive-window variant mult+(s) = ceil(D/2) has no
+  correction.
+- Remaining 0130z scopes handed back untouched and unstarted here:
+  (c) formula-based census to 1e7 (note: mult_closed_form.js +
+  rho factorization handles 1e6 in ~6 s; 1e7 needs the root-sieve
+  variant), (d) extension to 3e7 / first mult=3 span search
+  (published census says mult=3 absent <= 1e7; the closed form
+  predicts mult=3 requires a split p^2 or p^4 in s^2+8, first
+  candidates findable via Hensel-lifting s^2 = -8 mod p^2 for
+  p = 1(8)).
