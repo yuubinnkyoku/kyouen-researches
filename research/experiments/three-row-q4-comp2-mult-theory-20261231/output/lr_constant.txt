@@ -1,0 +1,10 @@
+S=10000 N(S)=1622 T(S)=2480 N*sqrt(logS)/S=0.49225 mu_rho=0.248000
+S=100000 N(S)=14368 T(S)=24808 N*sqrt(logS)/S=0.48752 mu_rho=0.248080
+S=1000000 N(S)=130262 T(S)=247880 N*sqrt(logS)/S=0.48417 mu_rho=0.247880
+S=10000000 N(S)=1199055 T(S)=2479507 N*sqrt(logS)/S=0.48139 mu_rho=0.247951
+local effective exponents: 10000->100000: -0.5433  100000->1000000: -0.5377  1000000->10000000: -0.5374
+Mertens L(z=1e6) = 0.70346  (stabilized: 0.70334@1e4, 0.70342@1e5, 0.70345@1e6)
+t = (1/2)log2 = 0.34657
+bracket C in [L*(1-t), L*e^{-t}] = [0.45966, 0.49742]
+observed N*sqrt(logS)/S at 1e7 = 0.48139 (inside the bracket)
+ms=5388

@@ -135,3 +135,33 @@ was executing. Resolution per AGENTS.md provisional-number rules:
   predicts mult=3 requires a split p^2 or p^4 in s^2+8, first
   candidates findable via Hensel-lifting s^2 = -8 mod p^2 for
   p = 1(8)).
+
+## Continuation part 3: N(S) LR-type law identified (K8268 next task 3, partial)
+
+- Exact census: N(S) = 1622, 14368, 130262, 1199055 at S = 1e4..1e7
+  (T(S) = 2480, 24808, 247880, 2479507; mu_rho 0.247951 at 1e7).
+- Local effective exponents of N(S)/S against 1/log S: 0.5433, 0.5377,
+  0.5374 (1e4->1e5->1e6->1e7) -> Landau-Ramanujan exponent 1/2 from
+  above.
+- Key local computation (explains the 1/2): uniform n has
+  P(v_p(n) odd) = 1/(p+1), but the polynomial value s^2+8 at p = 3(8)
+  (QR for -8) has 2 roots mod p^k for every k, so P(v_p odd) =
+  2/(p+1): DOUBLED local obstruction over the density-1/4 class
+  p=3(8): exponent 2*(1/4) = 1/2. Note this corrects the naive
+  Dirichlet-series estimate (uniform model would give exponent 1/4);
+  the polynomial doubling is the whole difference.
+- Mertens constant L = prod_{p<=z, p=3(8)}(1-2/(p+1))*(log z)^{1/2}
+  = 0.70346 (stable 0.7033-0.7035 from z=1e4). Tail bracket over
+  p in (S, S^2] (at most one factor, nearly disjoint): C in
+  [L(1-t), L*e^{-t}], t = (1/2)log 2: [0.45966, 0.49742]. Observed
+  N*sqrt(log S)/S: 0.49225 (1e4) -> 0.48139 (1e7), inside the
+  bracket, extrapolated limit ~0.477 +- 0.005.
+- Consistency: T(S) = N(S) * avg-mult; avg-mult = 1.529, 1.727,
+  1.902, 2.068 ~ 0.52*sqrt(log S); product of the two LR-type
+  factors ~ 0.477*0.52 = 0.248 = mu_rho_inf. Each factor
+  conjectural; recorded as the s-side dual of K8268's u-side
+  Dirichlet engine.
+- Files: scripts/lr_constant.js, output/lr_constant.txt (kit);
+  README section 5 rewritten. K8268 next task 3 marked partial
+  (exponent + bracket + Mertens constant; rigorous Ricci/Wirsing
+  theorem still open).

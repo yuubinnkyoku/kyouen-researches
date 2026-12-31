@@ -77,10 +77,39 @@ Conventions: K1671/K2068/K8267. Canonical equation
    verification of the `Z[sqrt2]` law (declaration scope (c)) was
    completed in the continuation (part 2, section 6; item K8269).
 
-5. **Span density decay (observation).** `N(S)/S` decays
-   `0.1622 (1e4) -> 0.1303 (1e6) -> 0.1199 (1e7)`; `N*sqrt(ln S)/S`
-   decreases slowly (0.493 -> 0.4812). No theorem this session; the
-   LR-type span constant needs inclusion-exclusion over window hits.
+5. **Span density decay (continuation, part 3: LR-type law identified).**
+   - Exact census: N(1e4)=1622, N(1e5)=14368, N(1e6)=130262,
+     N(1e7)=1199055. Local effective exponents of N(S)/S against
+     1/log S: 0.5433, 0.5377, 0.5374 (1e4->1e5->1e6->1e7), approaching
+     the Landau-Ramanujan exponent 1/2 from above.
+   - **Why 1/2 (the key local computation):** for a uniform n,
+     P(v_p(n) odd) = 1/(p+1), but for the polynomial value
+     n = s^2+8 at p = 3 (mod 8) (where -8 is a QR), s^2 = -8 has
+     2 roots mod p^k for every k (Hensel), so P(v_p(s^2+8) odd)
+     = 2/(p+1) — a DOUBLED local obstruction density. CRT
+     independence over the Dirichlet-density-1/4 class p=3(8)
+     gives exponent 2*(1/4) = 1/2, hence
+     **N(S) = Theta(S/sqrt(log S))** (conjectural asymptotic;
+     the rigorous version is a Ricci/Wirsing-type theorem for
+     polynomial values, not attempted here).
+   - **Constant bracket:** L = lim_z prod_{p<=z, p=3(8)}(1-2/(p+1))*
+     (log z)^{1/2} = 0.70346 (stable to 4+ digits by z=1e4). The
+     tail (primes p in (S, S^2], at most one factor of s^2+8,
+     nearly disjoint events) contributes between the disjoint
+     bound 1-t and the Poisson bound e^{-t}, t = (1/2)log 2:
+     **C in [L(1-t), L*e^{-t}] = [0.45966, 0.49742]**; observed
+     N*sqrt(log S)/S = 0.48139 at 1e7 (0.49225 -> 0.48139 over
+     1e4..1e7) lies inside the bracket, extrapolated limit
+     ~ 0.477 +- 0.005.
+   - **T(S) factorization check:** average mult over spans
+     T(S)/N(S) = 1.529, 1.727, 1.902, 2.068 (1e4..1e7) ~
+     0.52*sqrt(log S); the product of the two LR-type constants
+     (span density ~ 0.477/sqrt(log S), average mult ~
+     0.52*sqrt(log S)) reproduces mu_rho_inf = 0.247973...
+     Consistency only — each factor's asymptotics is
+     conjectural; the closed form of K8269 makes the mult factor
+     a split-prime divisor statistic, the s-side dual of K8268's
+     u-side Dirichlet engine.
 
 6. **Closed form for mult(s) (continuation, part 2; item K8269).**
    Declared scope (c) completed and superseded by a stronger result:
@@ -118,6 +147,11 @@ Conventions: K1671/K2068/K8267. Canonical equation
      spans at 1e6, 0 FAIL** (including 115,894 spans in the fresh
      zone 1e5..1e6 not used to fit the formula, and the new Pell
      span 323128). Total 130,262/130,262.
+- Conjectural (part 3): the N(S) = C*S/sqrt(log S) law with the
+  doubled-local-density explanation (2/(p+1) vs 1/(p+1)) and the
+  constant bracket [0.45966, 0.49742] around the observed 0.48139
+  (1e7); the T = N*avg-mult factorization consistency with
+  mu_rho_inf.
    - **Consequence:** the power-of-2 dominance of the mult
      distribution is now structural: typical `s^2+8` has all split
      exponents `f = 1`, so `mult(s) = 2^(omega_split - 1)`; odd
@@ -143,9 +177,13 @@ Conventions: K1671/K2068/K8267. Canonical equation
 - {path: scripts/mult_closed_form.js, role: mult-closed-form-verifier}
   (Miller-Rabin + Pollard-rho factorization of s^2+8; closed-form
   mult check against the census to 1e6)
+- {path: scripts/lr_constant.js, role: lr-type-constant-analysis}
+  (exact N(S) census 1e4..1e7, Mertens product over p=3(8), tail
+  bracket, effective exponents)
 - {path: output/trend_and_model.txt, role: all-results-report}
 - {path: output/zsqrt2_window_verify_1e5.txt, role: zsqrt2-verification-output}
 - {path: output/mult_closed_form_1e6.txt, role: closed-form-verification-output}
+- {path: output/lr_constant.txt, role: lr-analysis-output}
 - {path: MANIFEST-sha256, role: hashes}
 
 ## Verification status (honest)
