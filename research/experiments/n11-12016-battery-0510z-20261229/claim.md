@@ -1207,3 +1207,26 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## In-flight partial evidence protection (2351z long-term lane, 2026-12-31 00:42Z)
+
+- Runner r18 mid-key on both workers; per-key partial raws
+  published so the next lane resumes via skip-grep (rows
+  already measured are kept; only missing passes re-run).
+- 412014 (trap key): gate pp1-pp4 @15M all INDET
+  (result=0, budget-exact 15,000,000, walls 217-414s) ->
+  30M battery; b1 done 00:39:37Z result=2 nodes 24,355,652
+  - CROSS-WAVE DETERMINISM WITNESS CONFIRMED: identical
+  to the r15-observed b1/b2 pair disclosed at ck32/ck33
+  (24,355,652 node-exact, cold re-measure reproduction).
+  b2-b4 + third A/B @30M in progress.
+- 408915: gate pp1-pp4 @15M all INDET (result=0,
+  budget-exact 15,000,000, walls 215-425s) -> 30M battery
+  started 00:28:44Z. NEW EXPERIMENTAL FACT: 408915 is a
+  15M-INDET key requiring the 30M ladder (no prior
+  disclosure; cold first measure). b1 in progress.
+- Runner r18 alive (pid 23592); snapshot republished.
+- 12016 measurement ownership stays with the 2351z lane.
+  11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is
+  the chain owner's exclusive right.
