@@ -1,0 +1,10 @@
+negtest-summary (2026-12-31 1515Z): every mutation must FAIL the xcheck
+N1 WIN-injection (524460 third result 2->1):
+  RESULT FAIL (caught: win-rows-outside-524576, win-row-count=7)
+N2 node-mutation (524576 gate pp1 nodes 7238433->7238434):
+  RESULT FAIL (caught: gate-nodes=['7238433','7238434'])
+N3a dropped-data-row (524576 gate pp4 replay row removed):
+  RESULT FAIL (caught: gate-pp-rows=3, win-row-count=5)
+N3b byte-truncation (gate-524576.txt last 12 bytes cut, 6526-D1 class):
+  RESULT FAIL (caught: hygiene newline guard)
+4/4 FAIL as designed
