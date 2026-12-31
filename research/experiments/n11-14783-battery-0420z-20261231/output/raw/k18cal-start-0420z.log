@@ -1,0 +1,15 @@
+# k18cal START bracket console capture, 0420z lane, 2026-12-31.
+# Run: bash scripts/k18cal_14783.sh START  (kit root: this experiment dir)
+# Provenance note: console echo captured via the session bash wrapper
+# (node UNDICI-EHPA warnings omitted as irrelevant); the authoritative
+# record is the row set appended to output/raw/raw-k18cal-gate.txt and
+# output/raw/raw-k18cal-third.txt (republished with this commit).
+K18CAL_START 04:28:11Z
+engine pins: jsreplay 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df
+             third_impl 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+gate pp1: replay,0,5,88,0,15000000,2,2794769,14,1152921504606848033,268435456  (wall 14s)
+gate pp2: replay,0,5,88,0,15000000,2,2794769,15,1152921504606848033,268435456  (wall 15s)
+third:    third,k18cal,5,88,88,2,3206199,1825665,10.49,...,clean,quads=95670,ttOverwrites=66792,memoPower=22
+VERDICT: START PASS - gate pp1/pp2 node-exact 2,794,769 result=2; third
+3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792 clean; identical to
+the fleet pins and every prior bracket across the battery fleet.

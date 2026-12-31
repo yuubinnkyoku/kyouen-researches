@@ -1,0 +1,107 @@
+# n11-14783 battery stake claim (0429z, 0420z long-term lane)
+
+Claim-first ownership publish for the n11-14783 battery by the 0420z
+long-term lane. Queue position: u63-band viable_rank 227 = 14783@63
+(1450z band scan, per-class summary row
+"227,14783,63,63,unknown,unknown,0,3"). Ranks 212-226 resolved at
+stake time (closed or owned in flight): 6526 (212) closed 63/63 with
+third-party xcheck, 9399 (214) in flight (0339z lane, takeover16,
+runner r27), 9486 (215) citation-closable (adjudication route),
+12166 (220) staked by the 1552z lane (checkpoints through ck14),
+12243 (221) in flight (0105z lane, ck34 38/63), 14593 (224) staked
+by the 1619z lane, 14672 (225) closed 63/63 with third-party xcheck
+(e71278cd), 14711 (226) in flight (0226z lane, takeover3 recovery2,
+runner r5, 5/63). 14783 is the lowest-rank unclaimed u63-band class.
+The battery queue below 14783 (prep published by the 1750z session,
+log 2026-12-30-1750z-n11-u63-queue-prep-227-230.md): 15540 (228),
+16081 (229); 16211 (230) leaves the battery queue
+(citation-closable, adjudication route); further prepped per the
+1758z session: 17118, 20116, 23769, 28405, 29226, 29198.
+
+Not-citation-closable verification (1750z prep note + this
+session's independent re-verification, scripts/prep_14783.py,
+working-copy identity by reproducing keys-14593.txt sha256 9808b511
+byte-exact from the frozen u63 children CSV, 1619z xcheck lineage):
+exactly 63 serving rows (matching unknown_r6 63), 0 dup s5_index,
+0 dup key, 0 winchild, 0 overlap with the 1515z 132-key WIN sweep,
+0 overlap with the post-1515z WIN keys
+304116/496101/383911/885619/562662/292020. Keys file (s5_index key
+legal, priority order) sha256
+be215c32fa36947da16245315591e4b0c300172773ed674293abf15d44017d77
+(2,704 bytes), accepted byte-exact from the 1750z staging; legal
+92..115 mean 109.206, published priority range 91..15937. A battery
+is the correct route.
+
+In-flight overlap (this session, updated to the current fleet;
+the 1750z prep checked the then-in-flight 12124/14593/14672):
+0 overlap with the 12016, 9399 and 14711 keysets; exactly 1 overlap
+with the 12243 keyset - 349939, the disclosed in-band dual
+{12243, 14783} below. No in-flight battery can produce a WIN key
+serving 14783 except via that shared dual, whose published
+12243-kit measurement is already LOSS(2).
+
+Serves-classes dual keys 7 (disclosure with prior-measurement
+status, all verified against published main raws this session):
+
+- 349939 {12243, 14783} p91 legal 108 - IN-BAND, partner in
+  flight (0105z lane). PRIOR MEASUREMENT PUBLISHED (12243 kit,
+  done-349939.txt): gate pp1-pp4 @15M node-exact 7,110,618
+  result=2 legal=108, third A/B pair-identical 8,566,011 /
+  ttHits 4,377,494 / ttOverwrites 4,371,751 clean. The 14783 kit
+  measures this key fresh-cold in its first wave (p91): the rows
+  must reproduce the 12243-kit rows byte-exact (cross-kit
+  determinism witness, both directions; 251624 {9399,14711}
+  precedent).
+- 419341 {12359, 14783} p810 legal 92 - partner band closed
+  pre-window; 419341 sits in the published 12359 keyset but has
+  no gate/third/done raws on main (unmeasured there); no prior
+  measurement, fresh-cold, no witness obligation.
+- 329681 {9609, 14783} p825 legal 106 - PRIOR MEASUREMENT
+  PUBLISHED (9609 kit): gate pp1-pp4 @15M node-exact 4,579,502
+  result=2 legal=106, third A/B pair-identical 5,348,183 /
+  2,894,496 / ttOverwrites 1,232,655 clean. Fresh-cold re-measure
+  must reproduce byte-exact.
+- 230029 {6653, 14783} p845 legal 106 - PRIOR MEASUREMENT
+  PUBLISHED (6653 kit): 15M gate 4/4 INDET budget-exact
+  (nodes 15,000,000) -> 30M battery b1-b4 node-exact 15,244,448
+  result=2, third A/B @30M pair-identical 18,428,516 / 9,187,204 /
+  ttOverwrites 14,234,212 clean. The 14783 measurement must
+  reproduce this INDET->30M-battery pattern node-exact.
+- 121650 {3502, 14783} p861 legal 102 - partner pre-window, no
+  battery-kit raws for this key on main; fresh-cold, no witness
+  obligation.
+- 144904 {6526, 14783} p876 legal 108 - PRIOR MEASUREMENT
+  PUBLISHED (6526 kit, closed 63/63 + xcheck): gate pp1-pp4 @15M
+  node-exact 11,845,365 result=2 legal=108, third A/B
+  pair-identical 14,615,643 / 7,282,772 / ttOverwrites 10,421,339
+  clean. Fresh-cold re-measure must reproduce byte-exact.
+- 251838 {9486, 14783} p908 legal 108 - partner citation-closable
+  (no battery); fresh-cold, no witness obligation.
+
+Kit lineage: sed 14672 -> 14783 from the published 14672 kit
+(n11-14672-battery-1717z-20261230, MANIFEST-sha256-pinned); the 6
+class scripts (audit / build_verdict / k18cal / measure_one /
+merge_raw / parallel_slice) are inverse-roundtrip byte-exact against
+the MANIFEST-pinned 14672 files (verified this session); engine pins
+unchanged (jsreplay 845856175d / third_impl 08ea958ff5 / k18.csv
+ece228430f), slice denominator stays 63.
+
+k18cal START bracket PASS 04:28:11Z: gate pp1/pp2 node-exact
+2,794,769 result=2 (walls 14/15s); third 3,206,199 / ttHits
+1,825,665 / ttOverwrites 66,792 clean - identical to the fleet pins
+and every prior bracket. Fixed audit at start: done-keys=0 PASS=0
+FAIL=0, REMAINING 63 (audit-start-0420z.log).
+
+Runner r1 launched 04:29:44Z (pid 1131, maxpar 2, budget 100000s,
+done-marker skip, STOP_AT_WIN, setsid detached; /proc verified a
+single runner family). First wave 349939 (dual p91, prior
+measurement - cross-kit witness expected) + 419341 (p810).
+Publish-as-you-go ck1+ on KEY_DONE; runner-log snapshot republished
+with every ck.
+
+14783 measurement ownership: 0420z lane; a foreign publish on this
+battery triggers yield; RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain owner's
+exclusive right.
