@@ -160,3 +160,40 @@ exclusive right.
   11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Checkpoint 1 (1350z long-term lane, r2, 2026-12-31 14:20Z)
+
+2/63 done keys = 1 WIN candidate + 1 LOSS(2). STOP_AT_WIN FIRED on
+the battery's first key. Fixed audit 2 done keys PASS=1 FAIL=1
+(audit-ck1-1350z.log; the single FAIL is 524576 "WIN-gate-row;
+WIN-third-row" - the audit's 0-WIN-rows tripwire correctly firing
+on the WIN-candidate intermediate state, NOT a raw defect; the 14711
+ck10 precedent. The tripwire stays as-is; the checker is not
+rewritten mid-flight). New:
+
+- 524576 (dual {15540, 16211} p554, fresh-cold): WIN(1) CANDIDATE -
+  the battery's first measured key and the first WIN row of the
+  15540 keyset. Gate pp1-pp4 @15M result=1 node-exact 7,238,433
+  (4/4 concordant, walls 89-96s); third A/B @15M pair-identical
+  result=1 nodes=8,655,598 ttHits 4,352,856 ttOverwrites=4,461,320
+  clean; legal derived=106 == expected; KEY_DONE 14:07:21Z,
+  STOP_FIRST_WIN 14:07:21Z (stop-first-win.txt). Under STOP_AT_WIN
+  the battery halts. This key also serves citation-closable 16211
+  (adjudication route). Verdict NOT consumed; adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
+- 524460 (dual {15540, 30390} p555, fresh-cold): LOSS(2) @15M
+  standard clean (gate pp1-pp4 4/4 node-exact 11,087,336 result=2;
+  third A/B pair-identical result=2 nodes=13,303,048 ttHits
+  6,560,666 clean; legal 108; KEY_DONE 14:12:25Z).
+
+In flight: 524382 (launched 14:07:22Z by the runner's pre-checked
+race one tick before P15540_STOP_AT_WIN_PRESENT 14:07:22Z - the
+runner's documented already-launched-workers-run-to-completion
+semantics; its raws publish on KEY_DONE, then the runner exits
+without launching further keys). 61 keys remain unmeasured pending
+chain-owner adjudication of the 524576 WIN candidate.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
