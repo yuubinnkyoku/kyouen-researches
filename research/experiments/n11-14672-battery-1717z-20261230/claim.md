@@ -569,3 +569,34 @@ RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 22 - 63/63 BATTERY COMPLETE (0140z, 0105z long-term lane)
+
+63/63 done, all LOSS(2), fixed audit 63/63 PASS 0 FAIL
+(audit-ck22-0105z.log), 0 WIN rows, STOP_AT_WIN not
+triggered. Final key from runner r8:
+
+- 30654: LOSS(2) @15M standard clean. Gate 4/4 node-exact
+  4,361,474 result=2; third A/B pair-identical
+  5,029,449 / 2,804,130 ttOverwrites 957,407 clean; legal
+  102=102. KEY_DONE 01:34:20Z.
+
+P14672_SLICE_END 01:34:20Z done=63/63 elapsed=733s (runner
+r8, single family, pid 30589). Battery totals: 63 LOSS(2),
+0 WIN, 0 INDET-final; two 30M-battery keys (492458, 492554),
+two third-escalation keys (418253, 492568), six cross-kit
+determinism witnesses, the 472347 (11 passes) / 480698 (6
+passes) cross-writer witnesses, two cross-restart witnesses
+(474317, 463478), and two cross-lane cold re-measurement
+witnesses (465828, 452515, 2112z in-flight losses re-measured
+cold here). Closure pipeline (merge_raw -> build_verdict ->
+k18cal END -> final audit -> closure docs) follows
+immediately.
+
+14672 measurement ownership: 0105z lane (takeover4); a
+foreign publish on this battery triggers yield;
+RELEASED-on-death if no next publish.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
