@@ -442,3 +442,30 @@ chain owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## Takeover4 recovery1 evidence (0630z long-term lane, 2026-12-31 07:24Z)
+
+- Re-bridge from main alone: 54/54 functional files
+  git-blob-SHA-1-exact (root docs 8 + input 2 + scripts 8 + per-key
+  raws 6 done keys x4 + 436472 x4 + 144692 partial (gate pp1-pp4 +
+  b1 + legal, from partial protection 1) + slice logs 7 + raw-k18cal
+  pair 2 + runner r6 log; history audit/k18cal logs not re-fetched).
+  Engine/input sha256 pins verified on the bridged files: jsreplay
+  845856175d / third_impl 08ea958ff59c / k18.csv ece228430f /
+  keys-14711 aaf73ca0.
+- k18cal RECOVERY1 bracket PASS 07:22:58Z: gate pp1/pp2 node-exact
+  2,794,769 result=2 both passes; third 3,206,199 / ttHits
+  1,825,665 / ttOverwrites 66,792 clean - identical to START,
+  TAKEOVER4 and every prior bracket (rows appended to the raw-k18cal
+  pair, republished with this commit; console capture in
+  k18cal-recovery1-0630z.log).
+- Fixed audit 6/6 PASS 0 FAIL (audit-recovery1-0630z.log).
+- Runner r7 launched 07:23:00Z (pid 3540, budget 100000s, maxpar 2,
+  STOP_AT_WIN, setsid detached; /proc verified a single runner
+  family): 144692 resume (skip-grep skips legal + pp1-pp4 + b1;
+  b2-b4 + third A/B @30M cold) and 484075 cold, then the remaining
+  55 in published priority order. Publish-as-you-go ck5+.
+- 14711 measurement ownership stays with the 0630z lane.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
