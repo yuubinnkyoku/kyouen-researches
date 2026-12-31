@@ -391,3 +391,26 @@ chain owner's exclusive right.
 - Files: gate/legal/slice partials for both keys + runner r6 log
   snapshot. No done markers published. 11x11 empty board UNKNOWN;
   verdicts NOT consumed; all rows adoption-pending scratch.
+
+## ck4 (0630z long-term lane, r6): +436472 LOSS(2) @30M battery
+
+- KEY_DONE 07:11:01Z (cold, launched 06:28:47Z; wall 2534s).
+- legal derived=104 == expected 104.
+- Gate: 15M pp1-pp4 INDET budget-exact (nodes=15000000, 4/4) -> 30M
+  battery b1-b4 result=2 node-exact 21,661,758 (walls 287-302s).
+- Third A/B @30M pair-identical: result=2 nodes=26,042,171 ttHits
+  12,527,082 ttOverwrites=21,847,867 clean (walls 196.9/194.8s).
+- Cross-kit determinism witness (2nd for this battery, after 251624
+  with 9399): dual key 436472 {12741, 14711} p806 matches the
+  published 12741-kit rows node-exact in both directions (gate 15M
+  INDET budget-exact + 30M b1-b4 21,661,758; third A/B @30M
+  26,042,171 / 12,527,082 / 21,847,867; legal 104). Independent
+  lineages, different hosts.
+- State: 6/63 = 6 LOSS(2) (5 @15M standard + 436472 @30M battery),
+  WIN 0. Fixed audit 6/6 PASS 0 FAIL (audit-ck4-0711z.log). All rows
+  adoption-pending scratch; verdicts NOT consumed.
+- In flight: 144692 (deep trap: 15M pp1-pp4 INDET + 30M b1-b3 INDET
+  budget-exact so far; supp60 candidate on the 489047/409792 pattern)
+  and 484075 (launched 07:11:01Z, cold).
+- 11x11 empty board UNKNOWN; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
