@@ -375,3 +375,36 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER2 evidence (1110z long-term lane, 2026-12-31 12:45Z)
+
+- Functional re-bridge from main alone complete: 45/45 files
+  blob-exact (30 raws + 15 root/scripts/input; per-file
+  name+blob SHA verified). Pins re-verified: jsreplay
+  845856175d / third_impl 08ea958ff59c / keys-14783 be215c32 /
+  k18.csv ece228430f.
+- k18cal RECOVERY3 bracket PASS 12:39:28Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 (walls 62/43s co-hosted);
+  third node-exact 3,206,199 ttOv=66,792 clean, identical to
+  TAKEOVER / START / RECOVERY (4th reproduction). Rows appended
+  to the raw-k18cal pair, republished with this commit
+  (k18cal-recovery3-1110z.log).
+- Fixed audit 7/7 PASS 0 FAIL (audit-takeover2-1110z.log);
+  REMAINING 56 keys unchanged, 251838 + 492927 first.
+- Runner r5 launched 12:39:39Z (maxpar 2, budget 100000s,
+  STOP_AT_WIN, setsid detached; 251838 legal 108 + 492927
+  legal 107 cold first, then the remaining 54 in published
+  priority order; /proc single-family verified).
+  Publish-as-you-go ck5+ on KEY_DONE; runner-log snapshot
+  republished with every ck (runner-r5-1110z.log).
+- Host disclosure: this host also runs the 12016 runner r27
+  (1110z lane, maxpar 2) - 4 node processes on 2 cores, within
+  the ~4-parallel lane guideline (0420z/0915z co-host
+  precedent).
+- 251838 cross-wave determinism witness obligation unchanged:
+  cold re-measure must reproduce the ck4 disclosure (15M gate
+  4/4 INDET budget-exact -> 30M battery result=2, b1
+  node-exact 15,426,774).
+- 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+  adoption-pending scratch. WIN/LOSS adjudication is the chain
+  owner's exclusive right.
