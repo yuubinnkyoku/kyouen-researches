@@ -1,0 +1,54 @@
+{
+ "theorem": "BFP-ALL (C4): NumL_a(M+1,v) > 0 for all v>=2, a>=6, M=floor((a-1)/(v+1))",
+ "gates": {
+  "G1_5term_identity": {
+   "pass": true,
+   "checks": 4610,
+   "seconds": 0.1
+  },
+  "G2_m0_closed_forms": {
+   "pass": true,
+   "checks": 4732,
+   "seconds": 0.0
+  },
+  "G3_m1_subcaseA": {
+   "pass": true,
+   "checks": 177,
+   "seconds": 0.0
+  },
+  "G4_m1_subcaseB": {
+   "pass": true,
+   "checks": 911,
+   "seconds": 0.0
+  },
+  "G5_m1_subcaseC": {
+   "pass": true,
+   "checks": 15705,
+   "seconds": 0.2
+  },
+  "G6_m23_domination": {
+   "pass": true,
+   "checks": 6890,
+   "seconds": 0.1
+  },
+  "G7_end_to_end_all_M": {
+   "pass": true,
+   "checks": 10561,
+   "seconds": 0.4
+  },
+  "G8_antidiag_constancy": {
+   "pass": true,
+   "checks": 3696,
+   "seconds": 0.0
+  },
+  "G9_engine_regression": {
+   "pass": true,
+   "checks": 978,
+   "seconds": 0.0
+  }
+ },
+ "total_checks": 48260,
+ "total_failures": 0,
+ "seconds": 0.8,
+ "all_pass": true
+}
