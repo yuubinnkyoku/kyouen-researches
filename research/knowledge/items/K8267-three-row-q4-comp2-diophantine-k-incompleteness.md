@@ -27,6 +27,7 @@ artifacts:
 - {path: research/experiments/three-row-q4-comp2-diophantine-20261231/scripts/verify_diophantine_identity.js, role: identity-verifier}
 - {path: research/experiments/three-row-q4-comp2-diophantine-20261231/scripts/diophantine_candidates.js, role: candidate-enumerator}
 - {path: research/experiments/three-row-q4-comp2-diophantine-20261231/scripts/span_growth.js, role: density-measurement}
+- {path: research/experiments/three-row-q4-comp2-diophantine-20261231/scripts/mult_distribution.js, role: mult-distribution}
 - {path: research/experiments/three-row-q4-comp2-diophantine-20261231/output/verify_diophantine_identity.txt, role: verification-report}
 - {path: research/experiments/three-row-q4-comp2-diophantine-20261231/output/family_universality.txt, role: family-universality-report}
 - {path: research/experiments/three-row-q4-comp2-diophantine-20261231/output/count_classes_all.txt, role: class-count-report}
@@ -62,10 +63,17 @@ artifacts:
 4. **漸近の修正**: K2068 主張 7 の前提「K 有限なので C = Θ(m)」は
    反証。C(m)/m は単調増加（m=40: 8.2・m=100: 22.2）。
    u=1 列のみで C = Ω(m^{3/2})（紙証明可能）・C = O(m²) は自明。
-   span 密度は S=200..3200 で 0.210, 0.205, 0.188, 0.180, 0.172
-   （count ≈ S^0.93）。C = O(m²) から δ₃ への comp2 寄与
-   216·comp2/(m³(m−1)³) = O(1/m⁴) は結論不変（前提のみ修正）。
-   密度の極限と C = Θ(m²) 与否は open。
+   **mult 分布（s ≤ 10⁴）**: mult=1: 962 個・2: 552・3: 19・4: 88・
+   5: 1。mult ≥ 3 の最小 span は **309（mult=4）**（構成検証で
+   288 = 72×4 類を確認・513 も mult=4）。mult は非有界
+   （s ≤ 5×10⁴ で最大 mult=12 @ s=32031）。
+   **解密度 μρ := (解の総数)/S は安定**: 0.2460 (S=2×10³)・
+   0.2480 (10⁴)・0.2478 (5×10⁴) → 収束傾向。
+   C(m) = 2Σmult(k)(m−k) ≈ μρ·m² ≈ **0.248·m² ≈ m²/4**
+   （comp2 ≈ 8.9m²）。δ₃ への comp2 寄与
+   216·comp2/(m³(m−1)³) ≈ **1930/m⁴**（(1,2,2) 型の 27000/m⁴ の
+   約 7%・K2068 主張 7 の O(1/m⁴) は結論不変・前提のみ修正）。
+   lim μρ の存在と値（1/4 かどうか）は open。
 
 ## 証明チェーン（万能閉形式・構造定理 D 依存）
 
@@ -139,11 +147,12 @@ artifacts:
 
 ## 次の課題
 
-1. mult(k) の分布則（divisor 関数 d(a₂²+4) との関係・mult ≥ 3 の
-   最小 span の特定）。
-2. span 密度の極限挙動（lim inf > 0 なら C = Θ(m²)）と
-   δ₃ 転反位置（K2068 推定 m ≈ 45-55）への影響の再評価
-   （comp2 の m⁻⁴ 係数が mult 込みで確定したので再計算可能）。
+1. mult(k) の分布則の理論化（divisor 関数 d(a₂²+4) との関係・
+   mult ≥ 3 の最小 span は 309 (mult=4) に確定済み・
+   lim μρ = 1/4 かどうか）。
+2. δ₃ 転反位置（K2068 推定 m ≈ 45-55）への影響の再評価
+   （comp2 の m⁻⁴ 係数 ≈ 1930 が mult 込みで確定したので
+   comp0/comp1 の全称化と合わせて再計算可能）。
 3. comp0/comp1 への波及（f′ = 58m−858 の m > 30 延長で
    新 span 活性化の痕跡があるか）。
 4. 4×m・q=8 への一般化（行 4・cr 候補の増加に伴うファミリー
