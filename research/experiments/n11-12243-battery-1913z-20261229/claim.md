@@ -1138,3 +1138,44 @@ the r15 launch. Next instance: re-bridge -> RECOVERY8 bracket
 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
 adoption-pending scratch; WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## TAKEOVER7 stake + evidence (1555z long-term lane, 2026-12-31 16:30Z)
+
+- Bar-expired orphan takeover: 1258z owner silent since the reset-wave
+  disclosure publish 14:03:00Z (120-min bar expired 16:03:00Z), r13
+  died with the ~13:57Z/~14:02Z container resets. Lost in flight,
+  unpublished and resume-safe cold: 364405 + 342815 (launched
+  13:42:47Z/13:43:04Z, gate pp1-pp2 partial only, no done markers).
+  State at stake: 48/63 = 48 LOSS(2), WIN 0 done keys published;
+  REMAINING 15 keys, 364405 + 342815 cold first, then the remaining 13
+  in published priority order.
+- Bridge complete from main alone: 198/198 functional files fetched
+  (48 done keys x 4 per-key raws + raw-k18cal pair + keys-12243.txt +
+  k18.csv + MANIFEST-sha256 + README.md); 196/196 fetched-content files
+  git-blob-SHA-1-exact on arrival (engines restored byte-exact from
+  the local pin-verified takeover17-kit copies, sha256 845856175d /
+  08ea958ff59c - the ce123823 tooling-strip precedent, disclosed;
+  history/audit/runner/slice logs not re-fetched, takeover4/5
+  precedent). Input pins: keys-12243 3b76cba1, k18.csv ece228430f
+  (MANIFEST match).
+- k18cal TAKEOVER7 bracket PASS 16:27:30Z (gate pp1/pp2 node-exact
+  2,794,769 result=2, walls 49s/47s co-hosted; third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - 13th reproduction; rows appended to the raw-k18cal pair,
+  prefixes hash-verified pre-append: gate 3b9ec0b8 / third 4a9af99b,
+  both unchanged; both republished with this commit; capture in
+  k18cal-takeover-1626z.log).
+- Fixed audit 48/48 PASS 0 FAIL (audit-takeover-1626z.log); REMAINING
+  15 keys, head 364405 + 342815.
+- Runner r15 launched 16:28:35Z (pid 31140, budget 100000s, maxpar 2,
+  STOP_AT_WIN, setsid detached; /proc scan verified a single runner
+  family: 364405 + 342815 cold first, then the remaining 13 in
+  published priority order). Publish-as-you-go ck42+ on KEY_DONE; runner-log snapshot
+  republished with every ck (runner-r15-1555z.log).
+- Host disclosure: this container also runs the 12166 battery runner
+  r15 (1555z lane, TAKEOVER7 stake fd78e9aa, maxpar 2) - 4 node
+  processes on 2 cores, within the ~4-parallel lane guideline.
+- 12243 measurement ownership: 1555z lane (1258z successor); a
+  foreign publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts NOT
+  consumed; all rows adoption-pending scratch; WIN/LOSS adjudication
+  is the chain owner's exclusive right.
