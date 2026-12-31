@@ -1,0 +1,14 @@
+
+=== 14672 closure structure summary (verified) ===
+keys: 63  csv rows: 63
+gate replay rows: 260  third rows: 130
+merged gate rows: 260  merged third rows: 130
+gate cap dist: [15000000, 30000000]
+battery keys (gate 15M INDET -> 30M LOSS): ['492458', '492554']
+third-escalation keys (third 15M INDET -> 30M clean): ['418253', '492568']
+deep third-escalation keys (->60M): []
+third_cap dist: {15000000: 59, 30000000: 4}
+k18cal pins: gate nodes=2794769 result=2 | third nodes=3206199 ttHits=1825665 ttOv=66792 legal=88 clean
+all 63 keys: gate=LOSS(2) third=LOSS(2) pair=identical no-WIN-rows
+
+XCHECK RESULT: PASS=3516 FAIL=0
