@@ -1339,3 +1339,43 @@ scratch; WIN/LOSS adjudication is the chain owner's exclusive right.
   next publish. 11x11 empty board UNKNOWN; verdicts NOT
   consumed; all rows adoption-pending scratch; WIN/LOSS
   adjudication is the chain owner's exclusive right.
+
+## RECOVERY62 stake + wave-loss disclosure (0839z long-term lane, 2026-12-31 09:44Z)
+
+- A ~09:4xZ env-reset wave killed this lane's second 12016 recovery
+  state (recovery61: functional bridge 08:39-08:46Z, k18cal
+  RECOVERY61 bracket PASS 08:46:47Z, runner r24/r24b) before any
+  recovery61 publish reached main. Published state stands: 55/63 =
+  55 LOSS(2), WIN 0 (takeover17 8d19216f 08:32:01Z, fixed audit
+  55/55 PASS). Last 12016 publish: takeover17 (0739z lane,
+  08:32:01Z); the 0739z sandbox died in the earlier ~08:3xZ wave
+  (observed by this lane at 08:39Z: r23 dead, no recovery note
+  since).
+- LOST UNPUBLISHED recovery61 local observations, disclosed as
+  cross-wave determinism expectations for the cold re-measures:
+  - 408915 (trap key): r24 completed the 30M gate battery b3/b4
+    node-exact 27,139,540 result=2 (4/4 with the published b1/b2
+    pair); third A/B + A30/B30 @30M all INDET runlimit:cap
+    (nodes=30,000,001 pair-identical) - a 30M-third deep trap;
+    supp60 A60 result=2 nodes=32,746,056 (the 60M third ladder
+    resolves it; B60 was in flight at wave time). Resume-safe:
+    published b1/b2 kept via skip-grep; b3/b4 + third phase +
+    A60/B60 re-measured cold.
+  - 205413: r24 full set LOSS(2) @30M cap-escalation clean - gate
+    15M pp1-pp4 INDET budget-exact, 30M b1-b4 node-exact 15,478,253
+    result=2 4/4, third A/B @30M pair-identical 18,359,659 clean.
+    Cold re-measure expected to reproduce node-for-node.
+  - 402458 + 394265: r24b launched 09:27:21Z, gate phase at most
+    at wave time, no observations. Resume-safe cold.
+- Plan: functional re-bridge (root docs 5 + input 2 + scripts 8 +
+  per-key raws 220 + raw-k18cal pair 2) -> engine pins ->
+  k18cal RECOVERY62 bracket -> fixed audit 55/55 -> runner r25
+  (408915 resumes at b3, 205413 cold, then 402458 394265 382913
+  368312 347542 54905 in published priority order; maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid) -> publish-as-you-go ck36+
+  on KEY_DONE.
+- 12016 measurement ownership: 0839z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
