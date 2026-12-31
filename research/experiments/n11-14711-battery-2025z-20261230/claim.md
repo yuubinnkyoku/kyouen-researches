@@ -808,3 +808,26 @@ is the chain owner's exclusive right.
   publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
   rows adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+## ck11 (1350z lane, r9) - 14/63 (15:20Z)
+
+- +488737 LOSS(2) @15M standard clean (the first reset-lost
+  in-flight key, fresh-cold re-measure): gate 4/4 node-exact
+  7,950,965, third A/B pair-identical result=2 nodes=9,490,009
+  clean, KEY_DONE 15:17:09Z (r9).
+- +489430 LOSS(2) @15M standard clean (the second reset-lost
+  in-flight key, fresh-cold re-measure): gate 4/4 node-exact
+  8,875,901, third A/B pair-identical result=2 nodes=10,805,586
+  clean, KEY_DONE 15:18:21Z (r9).
+- Fixed audit 14 done keys PASS=13 FAIL=1 (audit-ck11-1520z.log)
+  - the single FAIL is the 144692 WIN tripwire (expected,
+  unchanged checker). REMAINING 49, r9 in flight (490062 +
+  490627 cold).
+- Battery cumulative: 14/63 = 13 LOSS(2) + 144692 WIN(1)
+  candidate adoption-pending; 30M battery keys 1 (436472);
+  third-escalation keys 0.
+- 14711 measurement ownership: 1350z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish. 11x11 empty board UNKNOWN; verdicts NOT consumed; all
+  rows adoption-pending scratch; WIN/LOSS adjudication is the
+  chain owner's exclusive right.
