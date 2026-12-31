@@ -1,0 +1,31 @@
+{
+  "verifier": "verify_degen_growth.py",
+  "theorem": "DEGEN-GROWTH (universal): D*(t,v)=0 <=> tv<=a-2; D_a = D_{a-1} + N_a with N_a = {(t,v): tv=a-2, t>=4, v>=2}; |N_a| = #{d | a-2 : 4 <= d <= (a-2)/2}",
+  "grade": "theorem (universal, machine-corroborated proof)",
+  "generated_utc": "2026-12-31T18:08:38.387447+00:00",
+  "duration_seconds": 2.393,
+  "total_checks": 59819,
+  "gates": {
+    "G1_vanishing_criterion": {
+      "checks": 59015,
+      "failures": 0
+    },
+    "G2_region_growth": {
+      "checks": 295,
+      "failures": 0
+    },
+    "G3_count_formula": {
+      "checks": 495,
+      "failures": 0
+    },
+    "G4_published_observations": {
+      "checks": 4,
+      "failures": 0
+    },
+    "G5_forward_predictions": {
+      "checks": 10,
+      "failures": 0
+    }
+  },
+  "result": "ALL GATES PASS"
+}
