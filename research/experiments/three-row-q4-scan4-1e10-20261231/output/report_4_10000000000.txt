@@ -1,0 +1,9 @@
+[scan_4] Smax=10000000000 pbound=100000 primes=2384 candidates=248015
+processed=248015/248015 complete=true unresolved=0
+counts: {"span":28592,"rejV2":62003,"rejInert":157420,"rejD":0,"unresolved":0}
+span mult histogram: 5:11834 6:744 7:51 8:4 10:11175 12:646 14:38 15:47 16:2 18:2 20:3408 24:166 28:6 30:39 36:2 40:392 48:20 56:1 80:15
+gate G1-search11-reproduction: {"gate":"G1-search11-reproduction","need":0,"miss":0,"bad":0,"pass":true} PASS
+gate G2-known-first-occurrences: {"gate":"G2-known-first-occurrences","miss":0,"pass":true} PASS
+gate G3-negative-maxf6: {"gate":"G3-negative-maxf6","bad":0,"pass":true} PASS
+gate G4-pell-members: {"gate":"G4-pell-members","need":0,"miss":0,"pass":true} PASS
+gates: ALL PASS

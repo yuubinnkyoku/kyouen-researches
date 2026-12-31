@@ -1,0 +1,59 @@
+analysis_4_1e10.txt — scan_4@1e10 derived statistics (fast lane 0930z)
+
+rows: 28592 spans (all S=0; every S=1 span <= 1e10 is s=1 or Pell k<=12, all maxf<=2)
+maxf distribution: maxf=4:26910 maxf=5:1580 maxf=6:96 maxf=7:6
+max split exponent over ALL spans <= 1e10 is exactly 7 (maxf>=8,9 absent here; maxf>=10 absent by published scan_10@1e17 with 0 rows <= 1e10, re-verified firsthand)
+maxf=7 spans (all on the 17^7 leg):
+  s=457103449 mult=16 fac=3^4 * 17^7 * 593 * 10601
+  s=5287637973 mult=8 fac=17^7 * 68136681169
+  s=6108315319 mult=16 fac=3^2 * 17^7 * 41 * 246418937
+  s=6518653992 mult=8 fac=2^3 * 17^7 * 12944444633
+  s=7843199563 mult=8 fac=3^2 * 17^7 * 16657183561
+  s=9484554255 mult=8 fac=17^7 * 219225667321
+
+K_min=4 census mults: min-hit == census first occurrence (6/6 MATCH):
+  mult=5 minHit=6984 censusFO=6984 MATCH
+  mult=7 minHit=73923069 censusFO=73923069 MATCH
+  mult=10 minHit=2248083 censusFO=2248083 MATCH
+  mult=15 minHit=21123829 censusFO=21123829 MATCH
+  mult=20 minHit=3250335 censusFO=3250335 MATCH
+  mult=30 minHit=817162480 censusFO=817162480 MATCH
+
+per-mult counts (maxf>=4 spans): mult  <=1e9  (1e9,1e10]
+  5: 1410  10424
+  6: 95  649
+  7: 3  48
+  8: 0  4
+  10: 1177  9998
+  12: 56  590
+  14: 9  29
+  15: 8  39
+  16: 1  1
+  18: 0  2
+  20: 331  3077
+  24: 16  150
+  28: 0  6
+  30: 2  37
+  36: 1  1
+  40: 27  365
+  48: 2  18
+  56: 0  1
+  80: 0  15
+
+mult=80 (NEW class, K_min=4, first occurrence 1217826685): 15 spans <= 1e10,
+all pattern {4,1,1,1,1,1} (D=160, S=0), all on the 17^4 leg with 5 further split primes:
+  s=1217826685 fac=3^2 * 17^4 * 73 * 89 * 281 * 577 * 1873
+  s=1423942545 fac=17^4 * 113 * 193 * 257 * 1049 * 4129
+  s=1463280936 fac=2^3 * 17^4 * 73 * 137 * 569 * 601 * 937
+  s=2718782576 fac=2^3 * 3^2 * 17^4 * 97 * 193 * 257 * 449 * 569
+  s=5711089443 fac=17^4 * 41 * 113 * 137 * 5657 * 108761
+  s=6729043391 fac=3^2 * 17^4 * 41 * 97 * 409 * 2161 * 17137
+  s=6861507697 fac=3^2 * 17^4 * 89 * 193 * 257 * 313 * 45329
+  s=7137280071 fac=17^4 * 89 * 113 * 281 * 577 * 374041
+  s=7186821992 fac=2^3 * 3^2 * 17^4 * 73 * 89 * 193 * 761 * 9001
+  s=8653534273 fac=3^4 * 17^4 * 41 * 137 * 769 * 1489 * 1721
+  s=8681499840 fac=2^3 * 17^4 * 41 * 97 * 449 * 2521 * 25057
+  s=8683518312 fac=2^3 * 17^4 * 233 * 241 * 457 * 1321 * 3329
+  s=8697549840 fac=2^3 * 17^4 * 89 * 137 * 313 * 1009 * 29401
+  s=8988773599 fac=3^2 * 17^4 * 41 * 457 * 521 * 673 * 16361
+  s=9471190895 fac=3^2 * 17^4 * 137 * 313 * 593 * 809 * 5801

@@ -1,0 +1,28 @@
+targets_4_1e10.txt — K_min=4 open mults <= 200, scan_4@1e10 outcome (fast lane 0930z)
+
+K_min(m) = min(maxprime(2m), maxprime(2m+1)) - 1 = 4 for all rows (lemma, see K item).
+prev bound: absent <= 1e9 (K8281 census, complete enumeration, maxMult=128).
+new bound: absent <= 1e10 (scan_4@1e10 complete for maxf>=4; K_min=4 forces maxf>=4;
+S=1 side: Pell k<=12 all maxf=2, k=13 at 1.27e10 > 1e10; no target in pell60 mult set (k<=60, s<=1.21e46)).
+
+mult  outcome<=1e10  note
+25  ABSENT  (bound 1e9 -> 1e10)
+37  ABSENT  (bound 1e9 -> 1e10)
+45  ABSENT  (bound 1e9 -> 1e10)
+50  ABSENT  (bound 1e9 -> 1e10)
+60  ABSENT  (bound 1e9 -> 1e10)
+62  ABSENT  (bound 1e9 -> 1e10)
+67  ABSENT  (bound 1e9 -> 1e10)
+75  ABSENT  (bound 1e9 -> 1e10)
+80  FOUND first=1217826685  D=160 S=0 fac=3^2 * 17^4 * 73 * 89 * 281 * 577 * 1873
+90  ABSENT  (bound 1e9 -> 1e10)
+100  ABSENT  (bound 1e9 -> 1e10)
+112  ABSENT  (bound 1e9 -> 1e10)  [search6@1e13 histogram: 175 maxf>=6 spans <= 1e13, so FO(112) in (1e10, 1e13]]
+120  ABSENT  (bound 1e9 -> 1e10)
+125  ABSENT  (bound 1e9 -> 1e10)
+135  ABSENT  (bound 1e9 -> 1e10)
+150  ABSENT  (bound 1e9 -> 1e10)
+160  ABSENT  (bound 1e9 -> 1e10)
+180  ABSENT  (bound 1e9 -> 1e10)
+187  ABSENT  (bound 1e9 -> 1e10)
+200  ABSENT  (bound 1e9 -> 1e10)
