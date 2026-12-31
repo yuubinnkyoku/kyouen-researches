@@ -2012,3 +2012,37 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
   adoption-pending scratch; WIN/LOSS adjudication is the
   chain owner's exclusive right.
+
+
+## TAKEOVER17 evidence (0739z long-term lane, 2026-12-31 07:57Z)
+
+- Bridge complete: 242/242 functional files
+  git-blob-SHA-1-exact against main at stake 1ae13df3
+  (root docs 6 + input 3 + scripts 11 + per-key raws 220
+  + raw-k18cal pair 2; history audit/k18cal/runner/slice
+  logs not re-fetched, takeover16 precedent). Engine/input
+  pins sha256-verified on the bridged files: jsreplay
+  845856175d, third_impl 08ea958ff59c, k18.csv ece228430f,
+  keys-9399 5800cd56.
+- k18cal TAKEOVER17 bracket PASS 07:55:44Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 both passes (walls 15/14s);
+  third 3,206,199 / ttHits 1,825,665 / ttOverwrites 66,792
+  clean - identical to START and every prior bracket (rows
+  appended to the raw-k18cal pair, republished with this
+  commit; console captured in k18cal-takeover17-0739z.log).
+- Fixed audit 55/55 PASS 0 FAIL (audit-takeover17-0739z.log);
+  REMAINING 8 keys: 315891 316845 317775 310823 312231
+  10809 233819 125224.
+- Runner r29 launched 07:55:49Z (pid 20084, budget 100000s,
+  maxpar 2, STOP_AT_WIN, setsid detached; /proc scan verified
+  a single runner family pgid 20084: 1 slice + 2 measure_one
+  workers): 315891 + 316845 cold first (the wave-lost r28
+  in-flight keys; cross-wave determinism expected at
+  re-measure), then the remaining 6 in published priority
+  order. Publish-as-you-go ck48+ on KEY_DONE; runner-log
+  snapshot republished with every ck.
+- 9399 measurement ownership stays 0739z lane; a foreign
+  publish on this battery triggers yield; RELEASED-on-death
+  if no next publish. 11x11 empty board UNKNOWN; verdicts
+  NOT consumed; all rows adoption-pending scratch; WIN/LOSS
+  adjudication is the chain owner's exclusive right.
