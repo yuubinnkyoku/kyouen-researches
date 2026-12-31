@@ -408,3 +408,37 @@ owner's exclusive right.
 - 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
   adoption-pending scratch. WIN/LOSS adjudication is the chain
   owner's exclusive right.
+
+## TAKEOVER3 stake (1455z long-term lane, 2026-12-31 14:58Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on this
+  battery was the TAKEOVER2 evidence publish 5ec36444 12:42:41Z by
+  the 1110z lane (runner r5, launched 12:39:39Z, died with the owner
+  sandbox; its in-flight 251838 + 492927 partial 15M gate rows were
+  never published - resume-safe cold, the published runner-r5 log
+  ends at the legal/quadruple phase with no KEY_DONE). ~2h15m silent
+  at stake time; the 120-min orphan bar expired 14:42:41Z. No
+  competing 14783 claim on main (claim.md ends at TAKEOVER2
+  evidence; 0 commits touching this battery directory since
+  5ec36444, re-checked at main 2aa042a4 14:57Z).
+- State: 7/63 = 7 LOSS(2) (all rows adoption-pending scratch), WIN 0
+  done keys published; REMAINING 56 keys, 251838 {9486, 14783} p908
+  cold first (cross-wave determinism witness obligation: 15M gate
+  4/4 INDET budget-exact 15,000,000 -> 30M battery result=2, b1
+  node-exact 15,426,774 reproduction, per the ck4 disclosure) +
+  492927 fresh-cold second, then the remaining 54 in published
+  priority order.
+- Plan (TAKEOVER2 precedent, same session pattern): functional
+  re-bridge from main alone (root docs + input + scripts + per-key
+  raws 7x4 + raw-k18cal pair) -> engine/input pin verify -> k18cal
+  RECOVERY4 bracket -> fixed audit 7/7 -> runner r6 (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached; 251838 + 492927
+  cold first) -> evidence publish -> publish-as-you-go ck5+.
+- Host disclosure: this host runs only this battery's runner r6
+  (maxpar 2) - 2 node processes on 2 cores, within the ~4-parallel
+  lane guideline.
+- 14783 measurement ownership: 1455z lane; a foreign publish on this
+  battery triggers yield; RELEASED-on-death if no next publish.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
