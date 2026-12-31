@@ -97,3 +97,40 @@ battery triggers yield; RELEASED-on-death if no next publish.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain owner's
 exclusive right.
+
+## TAKEOVER stake (1350z long-term lane, 2026-12-31 13:58Z)
+
+- Bar-expired orphan takeover: the 1010z owner's last publish on this
+  battery is the stake commit 1e1e932e 10:18:10Z (0/63 done keys
+  published; runner r1 launched 10:15:15Z). The 120-min bar expired
+  12:18:10Z; 1.6h+ silent past the bar with zero KEY_DONE publishes
+  under the publish-as-you-go convention (fleet keys resolve in
+  minutes-to-tens-of-minutes; a live r1 would have published ck1+
+  long before 12:18Z) - the 1010z sandbox is dead (the same
+  generation-loss pattern the 1110z lane disclosed for 12016/14783
+  at the ~12:10-12:20Z env reset). In-flight 524576 + 524460 (r1
+  maxpar 2 first wave) were lost unpublished - runner-r1-1010z.log
+  shows only the two LAUNCH lines, no KEY_DONE; no per-key raws exist
+  on main; resume-safe cold.
+- State at stake: 0/63 done keys, 0 LOSS(2), 0 WIN, REMAINING 63,
+  524576 + 524460 cold first (dual keys p554/p555, both verified
+  fresh-cold by the 1010z stake - no gate/third/done raws for any
+  of the 9 dual kids exist anywhere on main, machine-checked by the
+  1010z prep).
+- Bridge complete from main alone before this stake: 19/19 kit files
+  fetched git-blob-SHA-1-exact (scripts 9 + input 2 + output/raw 5 +
+  README/claim/log/MANIFEST); engine/input pins sha256-verified on
+  the bridged files: jsreplay 845856175d, third_impl 08ea958ff5,
+  keys-15540 311dea26, k18.csv ece228430f (all MANIFEST pin match).
+- Pre-push re-check at main tip c20acc45 (13:55:26Z): no takeover
+  claim or foreign publish on 15540 exists (path-filtered
+  list_commits shows only the 1010z stake; commit search "15540"
+  total=5, nothing after 10:18:10Z; the active 1258z lane is
+  publishing 12243/12166 only). k18cal TAKEOVER bracket + fixed
+  audit 0/0 + runner r2 relaunch (524576 + 524460 cold first) to
+  follow as the evidence commit.
+- 15540 measurement ownership: 1350z lane (1010z stake successor);
+  a foreign publish on this battery triggers yield;
+  RELEASED-on-death if no next publish. 11x11 empty board UNKNOWN;
+  verdicts NOT consumed; all rows adoption-pending scratch;
+  WIN/LOSS adjudication is the chain owner's exclusive right.
