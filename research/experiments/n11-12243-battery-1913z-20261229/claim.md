@@ -983,3 +983,25 @@ STOP_AT_WIN not triggered.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 39 (0915z long-term lane, 2026-12-31 10:56Z)
+
+45/63 done, all LOSS(2), fixed audit 45/45 PASS 0 FAIL
+(audit-ck39-0915z.log). New:
+
+- 255172 (fresh-cold, r12 first wave after recovery2): gate
+  pp1-pp4 @15M node-exact 9,360,591 result=2 legal=109; third
+  A/B pair-identical result=2 nodes 11,399,146 ttHits 5,602,302
+  ttOverwrites 7,204,842 clean; KEY_DONE 10:50:52Z.
+
+In flight: 400585 (gate pp1-pp3 node-exact 14,405,726 result=2
+legal=111, pp4 + third A/B in progress - heaviest key of the
+remaining set). 0 WIN rows, STOP_AT_WIN not triggered. 18 keys
+remaining. Host also runs the 14783 runner r4 (0915z lane, r3
+killed by the ~10:10Z env reset, r4 relaunched 10:30:55Z) - 4
+node processes on 2 cores, within the ~4-parallel lane
+guideline.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
