@@ -1,0 +1,39 @@
+901494 third-party xcheck run log (2130z, 2027-01-01, long-term lane)
+
+21:23-21:24Z  published rows fetched from main @ 7f68251f and
+           git-blob-SHA verified byte-exact (gate c5ea95d3,
+           third 457c55ec, legal f8da9cbc, done 788bfd23);
+           engines sha256 == standing pins; gate csv 11-field;
+           legal probe: derived 108 == published.
+21:24-21:31Z  7 measurement passes, staged rounds (one gate
+           pass of this key paired with one of companion key
+           897082, fresh-cold node process each):
+  g1 @15M  7221423 result=2 wall 86  == published pp1
+  g2 @15M  7221423 result=2 wall ~90 == published pp2
+  g3 @15M  7221423 result=2 wall ~85 == published pp3
+  g4 @15M  7221423 result=2 wall ~85 == published pp4
+  X  @15M  res2 8610960/4403849 ttOv 4416689 clean wall 57.35
+           == published A
+  Y  @15M  res2 8610960/4403849 ttOv 4416689 clean wall 58.25
+           == published B
+
+[verification]
+scripts/xcheck_verify_30645_901494.py (stdlib, fail-closed):
+G1 legal 108, G2 gate@15M 4/4 node-exact 7221423 result=2,
+G3 third@15M pair-identical (2,8610960,4403849) ttOv 4416689
+clean, G4 no WIN rows, G5 published-vs-xcheck field-exact.
+Result: XCHECK VERIFY ALL GATES PASS (G1..G5), exit 0, first run.
+7/7 measurement processes node-exact IDENTICAL vs published rows.
+Tamper 4/4 fail-closed (T1 gate nodes, T2 third result, T3 legal
+derived, T4 published pp1 nodes); restore byte-identical (cmp OK);
+clean rerun ALL PASS exit 0.
+
+[notes]
+- battery kit untouched; no runner launched; active owners
+  honored and untouched (30645: 2046z takeover3; 12243: 1930z
+  takeover8); no verdicts consumed; no adjudication.
+- second n11-30645 key third-party xchecked (coverage 2/63
+  distinct done keys, with 556439 and companion 897082).
+- 11x11 empty board UNKNOWN; all rows remain adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
