@@ -1,0 +1,148 @@
+{
+ "failures": [],
+ "path": "direct (non-table) diff",
+ "pins": [
+  {
+   "a": 865,
+   "digits": 2492,
+   "expect": -1,
+   "k": 703,
+   "label": "w(703)=162 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 866,
+   "digits": 2497,
+   "expect": 1,
+   "k": 703,
+   "label": "w(703) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 806,
+   "digits": 2457,
+   "expect": -1,
+   "k": 702,
+   "label": "d2(702)=104 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 807,
+   "digits": 2463,
+   "expect": 1,
+   "k": 702,
+   "label": "d2(702) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 750,
+   "digits": 2333,
+   "expect": -1,
+   "k": 708,
+   "label": "d3(708)=42 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 751,
+   "digits": 2340,
+   "expect": 1,
+   "k": 708,
+   "label": "d3(708) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  },
+  {
+   "a": 881,
+   "digits": 2545,
+   "expect": -1,
+   "k": 716,
+   "label": "w(716)=165 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 882,
+   "digits": 2550,
+   "expect": 1,
+   "k": 716,
+   "label": "w(716) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 885,
+   "digits": 2560,
+   "expect": -1,
+   "k": 720,
+   "label": "w(720)=165 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 886,
+   "digits": 2562,
+   "expect": 1,
+   "k": 720,
+   "label": "w(720) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 826,
+   "digits": 2528,
+   "expect": -1,
+   "k": 720,
+   "label": "d2(720)=106 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 827,
+   "digits": 2532,
+   "expect": 1,
+   "k": 720,
+   "label": "d2(720) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 762,
+   "digits": 2378,
+   "expect": -1,
+   "k": 720,
+   "label": "d3(720)=42 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 763,
+   "digits": 2381,
+   "expect": 1,
+   "k": 720,
+   "label": "d3(720) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  }
+ ],
+ "tool": "pins_k701_720.py",
+ "verdict": "PASS"
+}
