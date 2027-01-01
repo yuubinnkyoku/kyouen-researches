@@ -412,3 +412,63 @@ Verifier: ALL PASS ~8.0 s, 7 gates, deterministic byte-identical rerun
 R10 coeff +1; W10 coeff +1; JSHIFT[10] to (11,4); R_CONST[10] +1;
 G_CONST[10] +1; FACT_10 exponent 14 to 13; L_10 constant +1; JM[10]
 to 2; S(n+9,n) constant term -144 to -145; JP[10] to 11.
+
+## Postscript 6 (0745z fast lane, continued 3): slice j=11 (k=a-10) — Theorem V4-LOW-J11
+
+`scripts/verify_v4low.py` extended in place again (same file, same
+conventions; all previously published gates for j in {2..10} are
+unchanged and still pass). The theorem becomes **V4-LOW-J2TO11**.
+
+**Theorem V4-LOW-J11 (2-variable universal)**: for all integers
+`a >= 13`, `v >= 4`: `d_{a-10}(0)|(a,v) > 0`. The `a = 12` row of
+the slice is `k = 2`: `d_2(0)|(12,4) = 0` (T2-EXACT band
+`v <= (12-3)//2 = 4`), positive for `v >= 5` (K8409). The
+slice-domain law `a >= j-1+ceil((j-1)/4)` (postscript 5) predicts
+exactly this: j=11 gives `ceil(10/4) = 3`, i.e. the claim starts at
+the k=3 row `a = 13`.
+
+Derivation: the same j-generic EXP-POLY machinery
+(`derive_j11_main.py`: per-v 46-point exact linear solve in a at
+degree 22, 42 v-values, out-of-sample at a in {50,55,60}; per-v
+solve cache `j11_cache.json`; `a_start = j-1 = 10`, the k=0
+column). Engine tie 222/222 before pinning.
+
+Structure (j-patterns continue): `p_11 = 13`, `FACT_11 =
+prod_{i=1..10}(a-i) * (v-1)(v+1)^15`, `L_11 = 367873228800 v^10
+(v+1)^10` (`D_11 = 735746457600 = 2*D_10` — the doubling pattern
+`D_9 = 2*D_8`, broken at `D_10 = 132*D_9`, RESUMES), `A_11 = v^13
+R_11` (286 monomials, a-deg 22, v-deg 14), `W_11` (152 monomials,
+a-deg 12, v-deg 11). **R_11 carries the septuple
+(a-4)(a-5)(a-6)(a-7)(a-8)(a-9)(a-10)** — the a-root law
+`prod_{i=4}^{j-1}(a-i)` is now pinned for `j in {5..11}`.
+
+Certificates: unlike j=10 (where the natural-boundary corner (11,4)
+had all-nonneg shifts with ZERO constants), at the j=11 k=2 corner
+(12,4) both shifts have NEGATIVE coefficients (R_11: 9, G'_1: 12)
+with zero constants — the T2-EXACT structural zero
+`d_2(0)|(12,4) = 0` degenerates the certificate in a second mode.
+The certificates sit at (13,4): `R_11` shifted (13,4): 343 coeffs,
+0 negative, const 1,169,606,255,214,329,856,000,000; `G'_1` (m=1)
+shifted (13,4): 670 coeffs, 0 negative, const
+1,323,590,982,225,251,803,676,540,928,000,000. Hence
+`JSHIFT[11] = (13,4)`, m=1 (M-DESCENT continues
+4,2,1,1,1,1,1,1,1,1,1). Proof: R_11 > 0 for a >= 13, v >= 4
+(direct shift (13,4)); TRUNC m=1 (hand, binomial theorem; valid
+since A_11 > 0 and m=1 <= a); G'_1 > 0 for a >= 13, v >= 4 (shift
+(13,4)); hence `Nhat_11 >= v^{a-1} G'_1 > 0`.
+
+New/extended gates: G2 2322 (j=11 tied on a in [10,22] x v in
+[4,18] + sparse — the k=0 row a=10 is the board identity), G3/G4
+with j=11 entries (G4 identity grid 24x28), G5 census unchanged in
+code (its deep j in {8..11} rows already cover j=11; the a >= 13,
+v >= 4 part is now theorem-covered; the a=12 row is governed by
+the k=2 T2-EXACT rule including the structural zero at (12,4)),
+G6 gains S(n+10,n) = n(n+1)...(n+10)(99n^9+1485n^8+6930n^7+8778n^6
+-8085n^5-8195n^4+11792n^3-2068n^2-2288n+768)/367873228800, G7
+unchanged.
+
+Verifier: ALL PASS ~13.6 s, 7 gates, deterministic byte-identical
+rerun (md5 confirmed). Tamper tests (10, all fail-closed, observed):
+R11 coeff +1; W11 coeff +1; JSHIFT[11] to (12,4); R_CONST[11] +1;
+G_CONST[11] +1; FACT_11 exponent 15 to 14; L_11 constant +1; JM[11]
+to 2; S(n+10,n) constant term 768 to 769; JP[11] to 12.
