@@ -1,0 +1,24 @@
+RUN_START 774395 xcheck 0900z lane 08:46:21Z
+host: a6630d34-7fe8-403c-b7cb-0c4b1692186e node: v22.23.5 cpus: 2
+sha_pin jsreplay.js 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df
+sha_pin third_impl.js 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+(node:1304) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL done 08:46:21Z derived=115
+GATE g2 done 08:49:16Z
+GATE g1 done 08:49:16Z
+GATE g4 done 08:54:10Z
+GATE g3 done 08:54:11Z
+THIRD Y done 08:55:58Z
+THIRD X done 08:55:59Z
+THIRD X30 done 08:57:49Z
+THIRD Y30 done 08:57:49Z
+VERIFY run1: v1 done-row check false FAIL (missing timestamp in expected line); fixed to prefix match
+VERIFY run2: XCHECK VERIFY ALL GATES PASS (G1..G6) exit=0 08:59:17Z
+TAMPER gate g1 nodes +1 -> FAIL rc=1; restored
+TAMPER third X30 result 2->1 -> FAIL rc=1; restored
+TAMPER legal 115->114 -> FAIL rc=1; restored
+TAMPER published pp1 nodes +1 -> FAIL rc=1; restored
+CLEAN VERIFY after restore: ALL PASS exit=0
+NOTE first call (legal+g1-g4) hit 280s cap; g3/g4 killed mid-run wrote no rows; re-run fresh-cold
+RUN_END 774395 xcheck 9/9 node-exact IDENTICAL vs published 08:59:17Z
