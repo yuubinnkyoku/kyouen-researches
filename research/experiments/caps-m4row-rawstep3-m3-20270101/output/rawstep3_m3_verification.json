@@ -1,0 +1,111 @@
+{
+ "theorem": "RAW-STEP-3-M3: s3 > 7*s2 for ALL M=3 boards v>=2 (c in [0,v], a=4v-c+4 in [3v+4,4v+4]); uniform sharp attained bound margin = s3/(7*s2) >= 149591/140085 with equality iff (v,c)=(2,2); the slice is clean everywhere (no boundary exceptions; the K8380 census worst (2,0,10) IS the anchor)",
+ "kit": "verify_rawstep3_m3.py",
+ "lane": "0245z fast lane, K8383 (provisional)",
+ "gates": [
+  {
+   "gate": "G1-REG",
+   "checks": 5240,
+   "fails": 0
+  },
+  {
+   "gate": "G2-CF",
+   "checks": 2592,
+   "fails": 0
+  },
+  {
+   "gate": "G3-POS",
+   "checks": 6518,
+   "fails": 0
+  },
+  {
+   "gate": "G4-RMONO",
+   "checks": 11432,
+   "fails": 0
+  },
+  {
+   "gate": "G5-VMONO",
+   "checks": 436,
+   "fails": 0
+  },
+  {
+   "gate": "G6-FINAL",
+   "checks": 13830,
+   "fails": 0
+  },
+  {
+   "gate": "G7-CONSEQ",
+   "checks": 364,
+   "fails": 0
+  }
+ ],
+ "total_checks": 40412,
+ "total_fails": 0,
+ "all_gates_pass": true,
+ "closed_forms": {
+  "s2": "(6v)!/(2v+c+2)! * Psi2; Psi2=(6v+1)(6v+2)*Br2-(2v+c-2)(2v+c-1)(2v+c)(2v+c+1)(2v+c+2)(4v+2c+24), Br2=4(6v)(6v-1)(6v-2)(6v-3)+60(6v)(6v-1)(6v-2)+6(2v-c-2)(6v+5)(6v+4)(6v+3)",
+  "s3": "(7v)!/(3v+c+3)! * Psi3; Psi3=(7v+1)(7v+2)(7v+3)*Br3-(3v+c-2)(3v+c-1)(3v+c)(3v+c+1)(3v+c+2)(3v+c+3)(6v+2c+36), Br3=4(7v)(7v-1)(7v-2)(7v-3)+84(7v)(7v-1)(7v-2)+7(2v-c-3)(7v+6)(7v+5)(7v+4)",
+  "margin": "(7v)!*(2v+c+2)!*Psi3 / (7*(6v)!*(3v+c+3)!*Psi2)"
+ },
+ "certificates": {
+  "psi3_quadrant_2d": {
+   "coords": "v=c+1+e covers c<=v-1",
+   "degree": 7,
+   "b00": 6441120,
+   "all_nonneg": true,
+   "nonzero_count": 36
+  },
+  "psi2_quadrant_2d": {
+   "coords": "v=c+1+e covers c<=v-1",
+   "degree": 6,
+   "b00": 483840,
+   "all_nonneg": true,
+   "nonzero_count": 28
+  },
+  "psi_strips_1d": {
+   "psi3_c=v": {
+    "v0": 2,
+    "degree": 7,
+    "b0": 927924480
+   },
+   "psi2_c=v": {
+    "v0": 2,
+    "degree": 6,
+    "b0": 22821120
+   }
+  },
+  "delta_quadrant_2d": {
+   "coords": "v=c+1+e covers EVERY step c<=v-1 (no strips needed)",
+   "degree": 14,
+   "b00": 12458722752000,
+   "all_nonneg": true,
+   "nonzero_count": 120
+  },
+  "vmono_d_exact_1d": {
+   "form": "NUM_X-DEN_X, NUM_X=(7v+1..7v+7)(3v+3)(3v+4)(3v+5)Psi3(v+1,v+1)Psi2(v,v), DEN_X=(6v+1..6v+6)(4v+4)(4v+5)(4v+6)(4v+7)Psi3(v,v)Psi2(v+1,v+1)",
+   "degree": 23,
+   "v0": 2,
+   "b0": 97696032434931564026265600000,
+   "all_nonneg": true
+  }
+ },
+ "uniform_constant": {
+  "margin_bound": "149591/140085",
+  "s3_over_s2_bound": "1047137/140085",
+  "sharp": true,
+  "attained": true,
+  "attained_at": "(v,c)=(2,2), board a=10",
+  "note": "strict R-MONO (single all-nonneg quadrant Newton certificate, b00>0) and strict V-MONO (D_exact>0) give unique attainment; the anchor is the K8380 census worst point"
+ },
+ "boundary": {
+  "status": "CLEAN: no failures anywhere in the M=3 slice",
+  "min_a": "min a = 3v+4 >= 10 (v>=2)",
+  "contrast": "M=1 had 3 a=6 failures, M=2 had 2 v=2 failures; M=3 has none"
+ },
+ "consequences": {
+  "d7_observation": "d7(0)=s3-7s2+21s1-35s0 = (s3-7s2)+7(3s1-5s0) > 0 on v in [2,60] all c + spots (CENSUS, not theorem); 3s1>5s0 census-clean; with 3s1>5s0 the theorem gives d7(0) > 0 (conditional tie to the K8365 ROW-0-DOMINANCE row-0 chain, n=3, M=3 form)"
+ },
+ "rawstep3_status": "M=0 PROVED (K8380, uniform sharp 4096/729); M=1 PROVED (K8381, sharp attained margin 149990/133437); M=2 PROVED (K8382, sharp attained margin 3129836/2506595, sharp threshold a>=9); M=3 PROVED (this, sharp attained margin 149591/140085, slice clean); M>=4 census-only (K8380: M=4 v in [2,12] clean, worst at (2,0,13); M=7 v in [2,8] clean, worst at (2,0,22))",
+ "deterministic": true,
+ "elapsed_seconds": 4.2
+}
