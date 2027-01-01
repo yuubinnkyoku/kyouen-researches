@@ -1,0 +1,209 @@
+{
+  "meta": {
+    "compiled": "2027-01-01T01:05Z",
+    "lane": "2345z long-term lane (0005z census follow-up session)",
+    "scope": "u63-band WIN(1) candidates published on main as of 2027-01-01 00:05Z (census commit 3090e1ae)",
+    "purpose": "adjudication-support consolidation: one place with the evidence pointers and headline numbers of every published u63 WIN(1) candidate, so the chain owner's WIN/LOSS adjudication can rest on independently checked raws without re-searching the repo",
+    "epistemic_state": "NOT an adjudication. NOT a stake claim. Verdicts NOT consumed. WIN/LOSS adjudication is the chain owner's exclusive right. 11x11 empty board UNKNOWN. All rows adoption-pending scratch.",
+    "verification_layers": [
+      "mapping layer (kid -> battery -> WIN tripwire, no PASS anywhere, no conflicts): machine-verified by scripts/dossier_xcheck.py against the 19 published battery audit logs (snapshot fetched byte-exact from main this session; see README)",
+      "numbers layer (gate/third/legal node counts): cited verbatim to the published logs/kits listed per candidate; every cited source is an immutable published file on main",
+      "cross-lane layer: each candidate lists its independent (different-lane) verification artifacts; two candidates (903423, 916580) have fresh-cold ENGINE re-measures, the rest have restored-raws re-parses/re-audits (and 556613/634916 have two concordant third-party xchecks)"
+    ]
+  },
+  "candidates": [
+    {
+      "kid": 144692,
+      "battery_class": 14711,
+      "dual_classes": [6439, 14711],
+      "priority_p": 613,
+      "legal": 98,
+      "route": "battery 30M INDET -> supp60 60M resolution (deepest WIN candidate)",
+      "gate": {"cap": "60M", "passes": "c1-c4 4/4 node-exact", "nodes": 30940884, "result": 1},
+      "third": {"cap": "60M", "pair": "A60/B60 pair-identical", "nodes": [37732365, 18652102], "tt_overwrites": 33538061, "result": 1,
+                "note": "A/B + A30/B30 @30M pair-identical INDET runlimit:cap 30,000,001 (nodes 14,843,405) before the 60M resolution"},
+      "original_publication": {"kit": "research/experiments/n11-14711-battery-2025z-20261230/", "logs": ["research/experiments/n11-14711-battery-2025z-20261230/log-2026-12-31-0814z-14711-battery-ck10.md", "research/experiments/n11-14711-battery-2025z-20261230/log-2026-12-31-1520z-14711-battery-ck11.md", "research/experiments/n11-14711-battery-2025z-20261230/log-2026-12-31-1531z-14711-battery-ck12.md"]},
+      "audit_tripwire": "research/experiments/n11-14711-battery-2025z-20261230/output/raw/audit-ck19-1939z.log",
+      "cross_lane_verification": [
+        {"kind": "third-party xcheck (raw re-parse, 130 checks 0 issues)", "kit": "research/experiments/n11-14711-wincand-xcheck-1635z-20261231/", "log": "research/log/2026-12-31-1635z-14711-wincand-xcheck.md"},
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2155z-14711-15540-16081-win-candidates-independent-reaudit.md"}
+      ]
+    },
+    {
+      "kid": 524576,
+      "battery_class": 15540,
+      "dual_classes": [15540, 16211],
+      "priority_p": 554,
+      "legal": 106,
+      "route": "15M direct",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 fresh-cold node-exact", "nodes": 7238433, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [8655598, 4352856], "tt_overwrites": 4461320, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-15540-battery-1010z-20261231/", "commits": ["160322c0", "9b10ef1c"], "logs": ["research/experiments/n11-15540-battery-1010z-20261231/log-2026-12-31-1010z-15540-battery.md"]},
+      "audit_tripwire": "research/experiments/n11-15540-battery-1010z-20261231/output/raw/audit-ck2-1350z.log",
+      "cross_lane_verification": [
+        {"kind": "third-party xcheck (raw re-parse, 105 checks 0 issues)", "kit": "research/experiments/n11-15540-wincand-xcheck-1510z-20261231/", "log": "research/log/2026-12-31-1510z-15540-wincand-xcheck.md"},
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2155z-14711-15540-16081-win-candidates-independent-reaudit.md"}
+      ]
+    },
+    {
+      "kid": 542699,
+      "battery_class": 16081,
+      "dual_classes": [16081, 16562],
+      "priority_p": 563,
+      "legal": 104,
+      "route": "15M direct",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 fresh-cold node-exact", "nodes": 4752296, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [5588678, 2844198], "tt_overwrites": 1437075, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-16081-battery-1610z-20261231/", "commits": ["f33d4b1b", "aac4524f"], "logs": []},
+      "audit_tripwire": "research/experiments/n11-16081-battery-1610z-20261231/output/raw/audit-ck2-1645z.log",
+      "cross_lane_verification": [
+        {"kind": "third-party xcheck (raw re-parse, 204 checks 0 issues)", "kit": "research/experiments/n11-16081-wincand-xcheck-1705z-20261231/", "log": "research/log/2026-12-31-1705z-16081-wincand-xcheck.md"},
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2155z-14711-15540-16081-win-candidates-independent-reaudit.md"}
+      ]
+    },
+    {
+      "kid": 556613,
+      "battery_class": 20116,
+      "dual_classes": [16635, 20116],
+      "priority_p": 143,
+      "legal": 96,
+      "route": "15M direct (first key of the battery, STOP_AT_WIN fired 17:01:50Z)",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 budget-exact node-exact", "nodes": 3437913, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [4028218, 4028218], "tt_hits": 2066348, "tt_overwrites": 307348, "result": 1,
+                "note": "pair-identical A/B; nodes field of the pair is 4,028,218 with ttHits 2,066,348"},
+      "original_publication": {"kit": "research/experiments/n11-20116-battery-1700z-20261231/", "commits": ["76abee56", "ec9b3298"], "logs": []},
+      "audit_tripwire": "research/experiments/n11-20116-battery-1700z-20261231/output/raw/audit-ck2-1713z.log",
+      "cross_lane_verification": [
+        {"kind": "third-party xcheck (raw re-parse, 247 checks 0 issues)", "kit": "research/experiments/n11-20116-wincand-xcheck-1750z-20261231/", "log": "research/log/2026-12-31-1750z-20116-wincand-xcheck.md"},
+        {"kind": "second independent xcheck, concordant (320 checks 0 issues, built before the 1750z kit was visible)", "kit": "research/experiments/n11-20116-wincand-xcheck2-1815z-20261231/", "log": "research/log/2026-12-31-1815z-20116-wincand-xcheck-concordance.md"}
+      ]
+    },
+    {
+      "kid": 634916,
+      "battery_class": 20116,
+      "dual_classes": [18958, 20116],
+      "priority_p": 145,
+      "legal": 96,
+      "route": "15M direct (marker-race window key, launched in the STOP_FIRST_WIN second, run to completion per protocol)",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 budget-exact node-exact", "nodes": 6373924, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [7474851, 7474851], "tt_hits": 3894186, "tt_overwrites": 3281353, "result": 1,
+                "note": "pair-identical A/B; nodes field of the pair is 7,474,851 with ttHits 3,894,186"},
+      "original_publication": {"kit": "research/experiments/n11-20116-battery-1700z-20261231/", "commits": ["76abee56", "ec9b3298"], "logs": []},
+      "audit_tripwire": "research/experiments/n11-20116-battery-1700z-20261231/output/raw/audit-ck2-1713z.log",
+      "cross_lane_verification": [
+        {"kind": "third-party xcheck (raw re-parse, 247 checks 0 issues)", "kit": "research/experiments/n11-20116-wincand-xcheck-1750z-20261231/", "log": "research/log/2026-12-31-1750z-20116-wincand-xcheck.md"},
+        {"kind": "second independent xcheck, concordant (320 checks 0 issues)", "kit": "research/experiments/n11-20116-wincand-xcheck2-1815z-20261231/", "log": "research/log/2026-12-31-1815z-20116-wincand-xcheck-concordance.md"}
+      ]
+    },
+    {
+      "kid": 561681,
+      "battery_class": 28405,
+      "dual_classes": [16982, 28405],
+      "priority_p": 92,
+      "legal": 94,
+      "route": "15M direct (clean r2b re-measurement after the 1841z env reset destroyed the original r2 raws pre-publication)",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 node-exact", "nodes": 8746160, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [10324091, 5510880], "tt_overwrites": 6129788, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-28405-battery-1810z-20261231/", "commits": ["16d34dac"], "logs": ["research/log/2026-12-31-1856z-n11-28405-battery-ck1.md"]},
+      "audit_tripwire": "research/experiments/n11-28405-battery-1810z-20261231/output/raw/audit-r2b-1856z.txt",
+      "cross_lane_verification": [
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2135z-30635-28405-win-candidates-independent-reaudit.md"}
+      ],
+      "notes": "three independent node-exact observations agree (r0/r1 concurrent workers in the 1823z incident archive, the lost r2 per the transcript record, and the clean r2b)"
+    },
+    {
+      "kid": 897056,
+      "battery_class": 30625,
+      "dual_classes": [30625, 33005],
+      "priority_p": 471,
+      "legal": 108,
+      "route": "gate WIN @15M; third escalated 15M INDET -> 30M",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 node-exact", "nodes": 13830172, "result": 1},
+      "third": {"cap": "30M", "pair": "A30/B30 pair-identical", "nodes": [16748149, 8049537], "tt_overwrites": 12553845, "result": 1,
+                "note": "A/B @15M pair-identical INDET runlimit:cap (15,000,001 / 7,201,307, ttOv 10,805,688) before escalation"},
+      "original_publication": {"kit": "research/experiments/n11-30625-battery-1850z-20261231/", "commits": ["778c717d"], "logs": ["research/log/2026-12-31-1935z-n11-30625-battery-ck3.md"]},
+      "audit_tripwire": "research/experiments/n11-30625-battery-1850z-20261231/output/audit-30625-ck3.log",
+      "cross_lane_verification": [
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2130z-30625-win-candidates-independent-reaudit.md"}
+      ]
+    },
+    {
+      "kid": 903566,
+      "battery_class": 30625,
+      "dual_classes": [30625, 32198],
+      "priority_p": 474,
+      "legal": 96,
+      "route": "15M direct",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 node-exact", "nodes": 8628838, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [10324848, 5164827], "tt_overwrites": 6130544, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-30625-battery-1850z-20261231/", "commits": ["778c717d"], "logs": ["research/log/2026-12-31-1935z-n11-30625-battery-ck3.md"]},
+      "audit_tripwire": "research/experiments/n11-30625-battery-1850z-20261231/output/audit-30625-ck3.log",
+      "cross_lane_verification": [
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2130z-30625-win-candidates-independent-reaudit.md"}
+      ]
+    },
+    {
+      "kid": 556400,
+      "battery_class": 30635,
+      "dual_classes": [17103, 30635],
+      "priority_p": 491,
+      "legal": 96,
+      "route": "15M direct",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 node-exact", "nodes": 4857849, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [5702914, 3005597], "tt_overwrites": 1547041, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-30635-battery-1846z-20261231/", "commits": ["dbd5359c"], "logs": ["research/log/2026-12-31-1901z-30635-battery-ck1.md"]},
+      "audit_tripwire": "research/experiments/n11-30635-battery-1846z-20261231/output/raw/audit-ck2-1936z.log",
+      "cross_lane_verification": [
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2135z-30635-28405-win-candidates-independent-reaudit.md"}
+      ]
+    },
+    {
+      "kid": 556436,
+      "battery_class": 30653,
+      "dual_classes": [17121, 30653],
+      "priority_p": 169,
+      "legal": 108,
+      "route": "30M battery: gate @15M INDET budget-exact -> b1-b4 @30M resolution",
+      "gate": {"cap": "30M", "passes": "b1-b4 4/4 node-exact", "nodes": 23230722, "result": 1,
+               "note": "pp1-pp4 @15M pair-identical INDET budget-exact (nodes 15,000,000 result=0) before escalation"},
+      "third": {"cap": "30M", "pair": "A/B pair-identical", "nodes": [28183230, 13258283], "tt_overwrites": 23988926, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-30653-battery-2100z-20261231/", "commits": ["36b47e4a"], "logs": ["research/log/2026-12-31-2149z-30653-battery-ck2.md"]},
+      "audit_tripwire": "research/experiments/n11-30653-battery-2100z-20261231/output/raw/audit-ck2-2149z.log",
+      "cross_lane_verification": [
+        {"kind": "restored-raws independent re-audit (different lane)", "log": "research/log/2026-12-31-2250z-30653-independent-reaudit.md"}
+      ],
+      "notes": "dual partner 17121 is citation-closable lineage; a WIN row on a citation-closable-lineage dual is adjudication-relevant input"
+    },
+    {
+      "kid": 903423,
+      "battery_class": 33673,
+      "dual_classes": [30599, 33673],
+      "priority_p": 95,
+      "legal": 92,
+      "route": "15M direct",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 fresh-cold node-exact", "nodes": 4647605, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [5405195, 2901480], "tt_overwrites": 1282925, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-33673-battery-2230z-20261231/", "commits": ["4632f69c"], "logs": ["research/log/2026-12-31-2245z-33673-battery-ck1.md"]},
+      "audit_tripwire": "research/experiments/n11-33673-battery-2230z-20261231/output/raw/audit-ck1-2245z.log",
+      "cross_lane_verification": [
+        {"kind": "fresh-cold ENGINE re-measure, full concordance (strongest tier: engines re-run, not just raws re-parsed)", "kit": "research/experiments/n11-33673-903423-cross-remeasure-2300z-20261231/", "commit": "a4677fe7", "log": "research/log/2026-12-31-2310z-n11-903423-cross-lane-remeasure.md"}
+      ]
+    },
+    {
+      "kid": 916580,
+      "battery_class": 31762,
+      "dual_classes": [31157, 31762],
+      "priority_p": 455,
+      "legal": 100,
+      "route": "15M direct",
+      "gate": {"cap": "15M", "passes": "pp1-pp4 4/4 fresh-cold node-exact", "nodes": 8001609, "result": 1},
+      "third": {"cap": "15M", "pair": "A/B pair-identical", "nodes": [9623564, 4854165], "tt_overwrites": 5429260, "result": 1},
+      "original_publication": {"kit": "research/experiments/n11-31762-battery-2300z-20261231/", "commits": ["692adb21"], "logs": ["research/log/2026-12-31-2348z-n11-31762-battery-ck5.md"]},
+      "audit_tripwire": "research/experiments/n11-31762-battery-2300z-20261231/output/raw/audit-ck5-2348z.log",
+      "cross_lane_verification": [
+        {"kind": "fresh-cold ENGINE re-measure, full concordance (strongest tier: engines re-run; published audit re-executed byte-identical sha256 15f956d4; k18cal pins reproduced; STOP_FIRST_WIN reproduced)", "kit": "research/experiments/n11-31762-916580-cross-remeasure-2300z-20261231/", "commit": "5083e015", "log": "research/log/2026-12-31-2359z-n11-916580-cross-lane-remeasure.md"}
+      ],
+      "notes": "the 31762 battery is adjudication-pending halted (STOP_FIRST_WIN 23:45:38Z); runner restart forbidden until adjudication; in-flight 901481/923945 lost unpublished to the ~23:49Z env reset, discarded + requeued, zero published-evidence loss"
+    }
+  ]
+}
