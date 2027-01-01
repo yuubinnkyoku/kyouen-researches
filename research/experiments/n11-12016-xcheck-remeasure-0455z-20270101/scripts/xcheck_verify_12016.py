@@ -144,7 +144,62 @@ for kid in PUB:
             fail("G6 WIN third row %s" % kid)
 print("PASS G6 no WIN rows")
 
+# --- 408915 deep-trap extension (deciding tiers only) ---
+# Published: gate b1-b4 @30M 4/4 node-exact 27,139,540 result=2;
+# third A60/B60 @60M pair-identical 32,746,056/16,632,412 result=2
+# ttOv 28,551,752 clean; legal 107. The INDET rows (gate pp1-4 @15M,
+# third A/B/A30/B30 @30M) are cap-hits and were not re-measured
+# (disclosed in README).
+KID = "408915"
+grows = gate_rows(KID)
+gtags = sorted(r[2] for r in grows)
+if gtags != ["g1", "g2", "g3", "g4"]:
+    fail("G7 %s gate tags=%s" % (KID, gtags))
+else:
+    gnodes = {r[10] for r in grows}
+    gres = {r[9] for r in grows}
+    glegal = {r[6] for r in grows}
+    gcap = {r[1] for r in grows}
+    if gnodes != {"27139540"}:
+        fail("G7 %s gate nodes %s != 27139540" % (KID, sorted(gnodes)))
+    elif gres != {"2"}:
+        fail("G7 %s gate result %s" % (KID, sorted(gres)))
+    elif glegal != {"107"} or gcap != {"30000000"}:
+        fail("G7 %s gate legal/cap %s/%s" % (KID, sorted(glegal), sorted(gcap)))
+    else:
+        print("PASS G7 gate %s 4/4 node-exact 27139540 result=2 @30M" % KID)
+trows = third_rows(KID)
+ttags = sorted(r[2] for r in trows)
+if ttags != ["X60", "Y60"]:
+    fail("G8 %s third tags=%s" % (KID, ttags))
+else:
+    pair = [(r[8], r[9], r[10]) for r in trows]
+    if pair[0] != pair[1]:
+        fail("G8 %s third not pair-identical %s" % (KID, pair))
+    elif pair[0] != ("2", "32746056", "16632412"):
+        fail("G8 %s third %s != published" % (KID, pair[0]))
+    else:
+        print("PASS G8 third %s pair-identical 32746056/16632412 result=2 @60M" % KID)
+    ttov = {r[16].split("=")[1] for r in trows if r[16].startswith("ttOverwrites=")}
+    if ttov != {"28551752"}:
+        fail("G8 %s ttOverwrites %s != 28551752" % (KID, sorted(ttov)))
+    stat = {r[14] for r in trows}
+    if stat != {"clean"}:
+        fail("G8 %s status %s" % (KID, sorted(stat)))
+with open(os.path.join(OUT, "legal-%s.txt" % KID)) as f:
+    first = f.readline().rstrip("\n").split(",")
+if (first[4] if len(first) > 4 else None) != "107":
+    fail("G9 %s legal derived=%s expected=107" % (KID, first[4] if len(first) > 4 else None))
+else:
+    print("PASS G9 legal %s=107" % KID)
+for r in grows:
+    if r[9] == "1":
+        fail("G9 WIN gate row %s" % KID)
+for r in trows:
+    if r[8] == "1":
+        fail("G9 WIN third row %s" % KID)
+
 if fails:
     print("XCHECK VERIFY FAIL=%d" % fails)
     sys.exit(1)
-print("XCHECK VERIFY ALL GATES PASS (G1..G6)")
+print("XCHECK VERIFY ALL GATES PASS (G1..G9)")

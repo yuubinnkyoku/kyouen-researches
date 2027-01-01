@@ -63,6 +63,28 @@ ALL GATES PASS (scripts/xcheck_verify_12016.py, G1..G6, exit 0):
 Twelve fresh-cold independent node processes (4 gate + 2 third per
 key) reproduce the published 12016 closure rows node-for-node.
 
+## Extension (0525z): 408915 deep-trap deciding tiers
+
+The closure's single hardest key - 408915 (key
+1153343717071912960:33, legal 107), the only 60M-tier key
+(ck39 7cf234c8, "deep-trap COMPLETE via supp60 A60/B60 @60M") -
+was added as a deciding-tier remeasure:
+
+- legal probe: derived 107 == published.
+- gate g1-g4 @30M fresh-cold (4 independent node processes):
+  4/4 node-exact 27,139,540 result=2 == published b1-b4.
+- third X60/Y60 @60M fresh-cold (2 independent node processes):
+  pair-identical 32,746,056/16,632,412 result=2,
+  ttOverwrites 28,551,752, clean == published A60/B60.
+- NOT re-measured (disclosed): the INDET rows of the published
+  record - gate pp1-4 @15M (cap-hit 15,000,000) and third
+  A/B/A30/B30 @30M (cap-hit 30,000,001) - which are mechanical
+  cap-hits upstream of the deciding tiers.
+
+Six further independent node processes reproduce the deep-trap
+deciding evidence node-for-node. Verifier extended to G1..G9,
+ALL GATES PASS (exit 0).
+
 ## Epistemic state
 
 11x11 empty board UNKNOWN. This xcheck consumes no verdicts and
