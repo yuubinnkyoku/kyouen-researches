@@ -96,3 +96,43 @@ Finite exact-integer census k <= 500. The piecewise laws are conjectures
 beyond k=500, not universal theorems. 11x11 empty board remains UNKNOWN,
 verdicts NOT consumed, WIN/LOSS adjudication remains with the chain
 owner. check.py / build.py not run (no PC access from this sandbox).
+
+## Addendum 4 probe (same session): k=675 third-transition candidate FALSIFIED
+
+After publishing Addendum 3 (commit 8571818), ran the discriminative
+probe for the K8462 speculation (depth2 third transition at m=100,
+k=675, from the 2-point extrapolation of the observed transitions
+m=16/k=111 and m=58/k=393).
+
+- probe_k675.py: single-point discriminator. depth2(674)=99 and
+  depth2(676)=100 agree under BOTH hypotheses, so depth2(675) alone
+  decides: 100 = current law floor((7k-25)/47) = floor(4700/47)
+  (no transition) vs 99 = flipped law floor((7k-26)/47) =
+  floor(4699/47) (third transition).
+- RESULT: depth2(675) = 100 -> NO TRANSITION AT k=675. The
+  m=16,58,100 arithmetic progression (2-point extrapolation) is
+  FALSIFIED at its next term. The current post-393 law survives.
+- Bonus far-extrapolation (175 k past the k=500 census frontier):
+  w(674)=w(675)=w(676)=155 (law exact; 674,675,676 = 11,12,0 mod 13,
+  no jumps), depth3 = 39/40/40 (law exact; onset at k=675 = 15 mod 33
+  exactly as the Addendum 3 forecast), holes=[] for all three k.
+- Verification: 15 checks PASS, 0 failures; 18 pins (band-end,
+  depth2, depth3 boundary rows for each k) verified via the direct
+  (non-table) diff path with exact integer equality against the
+  table path (max 2384 digits); canonical md5
+  dbad708eee231fa8924764dd8c4866d9; two runs byte-identical.
+- Robustness note: the sandbox environment was RESET mid-session
+  (the whole scratch workdir was wiped) between the probe's first
+  run and its publication. The probe script was rebuilt from the
+  session record, the NumL table rebuilt from scratch (2 chunks),
+  and the rerun reproduced canonical md5
+  dbad708eee231fa8924764dd8c4866d9 exactly - an independent
+  reproduction across an environment reset. All published commits
+  (c5239234, 6f00ef4c, 5fc64ad5, 8571818) were unaffected.
+- New output: output/probe_k675.json. New K item:
+  K8463-caps-bandlaws-k675-probe-falsification.md.
+- Next: k=501..600 census (Addendum 3 forecast w(504)=116, depth2
+  onset 501, depth3 onset 510); the third-transition hunt is now
+  open (class-17 onsets 722, 769, 816...; the row-equals-boundary-
+  index structure gives only a necessary condition, not the firing
+  point).
