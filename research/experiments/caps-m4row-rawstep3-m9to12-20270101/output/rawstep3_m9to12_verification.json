@@ -1,0 +1,169 @@
+{
+ "kit": "verify_rawstep3_m9to12",
+ "theorems": [
+  "RAW-STEP-3-M9",
+  "RAW-STEP-3-M10",
+  "RAW-STEP-3-M11",
+  "RAW-STEP-3-M12"
+ ],
+ "claims": {
+  "9": "s3 > 13*s2 for all v>=2, c in [0,v], a=10v-c+10",
+  "10": "s3 > 14*s2 for all v>=2, c in [0,v], a=11v-c+11",
+  "11": "s3 > 15*s2 for all v>=2, c in [0,v], a=12v-c+12",
+  "12": "s3 > 16*s2 for all v>=2, c in [0,v], a=13v-c+13"
+ },
+ "slices": {
+  "9": {
+   "anchor": {
+    "num": 5164481,
+    "den": 1235124,
+    "v": 2,
+    "c": 2,
+    "a": 28
+   },
+   "uniform_ratio": {
+    "num": 67138253,
+    "den": 1235124
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 3848,
+    "G4-RMONO": 3678,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 5897212870348800,
+    "psi2_quadrant_nz": 91,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 270941934290227200,
+    "psi3_quadrant_nz": 105,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 35793035117199360000,
+    "delta_quadrant_nz": 378,
+    "d_exact_deg": 41,
+    "d_exact_b0": 5020534946148339502213165375215091883552185975590145228800000000,
+    "psi2_strip_b0": 4190507522353152000,
+    "psi3_strip_b0": 346934858601313382400
+   }
+  },
+  "10": {
+   "anchor": {
+    "num": 6682718,
+    "den": 1367465,
+    "v": 2,
+    "c": 2,
+    "a": 31
+   },
+   "uniform_ratio": {
+    "num": 93558052,
+    "den": 1367465
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 3906,
+    "G4-RMONO": 3792,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 335706686822707200,
+    "psi2_quadrant_nz": 105,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 16833654478242201600,
+    "psi3_quadrant_nz": 120,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 6514332391330283520000,
+    "delta_quadrant_nz": 435,
+    "d_exact_deg": 44,
+    "d_exact_b0": 6365653320458333540725798949630782090315932592627158676175585280000000,
+    "psi2_strip_b0": 397513370787550617600,
+    "psi3_strip_b0": 35614765692027493171200
+   }
+  },
+  "11": {
+   "anchor": {
+    "num": 45469,
+    "den": 8052,
+    "v": 2,
+    "c": 2,
+    "a": 34
+   },
+   "uniform_ratio": {
+    "num": 682035,
+    "den": 8052
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 3968,
+    "G4-RMONO": 3914,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 20330951114996121600,
+    "psi2_quadrant_nz": 120,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 1103979971668654080000,
+    "psi3_quadrant_nz": 136,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 1368009802179359539200000,
+    "delta_quadrant_nz": 496,
+    "d_exact_deg": 47,
+    "d_exact_b0": 9783968309643233118763506100783815909191979844237387067404912164864000000000,
+    "psi2_strip_b0": 40223030135662441267200,
+    "psi3_strip_b0": 3876980548131222884352000
+   }
+  },
+  "12": {
+   "anchor": {
+    "num": 3959569,
+    "den": 612810,
+    "v": 2,
+    "c": 2,
+    "a": 37
+   },
+   "uniform_ratio": {
+    "num": 63353104,
+    "den": 612810
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 4034,
+    "G4-RMONO": 4044,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 1306823176600381440000,
+    "psi2_quadrant_nz": 136,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 76352980173611581440000,
+    "psi3_quadrant_nz": 153,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 328322352523046289408000000,
+    "delta_quadrant_nz": 561,
+    "d_exact_deg": 50,
+    "d_exact_b0": 18051669057804886465778874082252511373469476750484987363952549783666688000000000000,
+    "psi2_strip_b0": 4327954840925567115264000,
+    "psi3_strip_b0": 446527589283673116291072000
+   }
+  }
+ },
+ "total_checks": 96500,
+ "failures": 0,
+ "all_gates_pass": true,
+ "elapsed_seconds": 30.56
+}
