@@ -1,0 +1,98 @@
+{
+  "all_pass": true,
+  "calibration": [
+    {
+      "matches": {
+        "completed": true,
+        "forbidden_quadruples": true,
+        "nodes": true,
+        "safe_configs": true,
+        "stop_reason": true,
+        "trigger_count": true
+      },
+      "n": 4
+    },
+    {
+      "matches": {
+        "completed": true,
+        "forbidden_quadruples": true,
+        "nodes": true,
+        "safe_configs": true,
+        "stop_reason": true,
+        "trigger_count": true
+      },
+      "n": 5
+    },
+    {
+      "matches": {
+        "completed": true,
+        "forbidden_quadruples": true,
+        "nodes": true,
+        "safe_configs": true,
+        "stop_reason": true,
+        "trigger_count": true
+      },
+      "n": 6
+    },
+    {
+      "matches": {
+        "completed": true,
+        "forbidden_quadruples": true,
+        "nodes": true,
+        "safe_configs": true,
+        "stop_reason": true,
+        "trigger_count": true
+      },
+      "n": 7
+    },
+    {
+      "matches": {
+        "completed": true,
+        "forbidden_quadruples": true,
+        "nodes": true,
+        "safe_configs": true,
+        "stop_reason": true,
+        "trigger_count": true
+      },
+      "n": 8
+    },
+    {
+      "matches": {
+        "completed": true,
+        "forbidden_quadruples": true,
+        "nodes": true,
+        "safe_configs": true,
+        "stop_reason": true,
+        "trigger_count": true
+      },
+      "n": 9
+    }
+  ],
+  "checks": 46,
+  "independent_reproduced": true,
+  "input_sha256": {
+    "dfs_n10.json": "90836bb4c5d774018ce95ca62ff5ddac003c23965e82afc3c4aa9140720afb1c",
+    "independent_dfs_n10.json": "567623e946a029ae0970bd3babdaa29ddba6d25232a0c13637c8e1d0c77d170c",
+    "independent_dfs_n4.json": "bd322f58860d6823fa7b182bc5d015f660def85129e75ad8401b73e6eeb723bb",
+    "independent_dfs_n5.json": "a5f6fd478cf1d94133ab4716eaff52ada8f3ff151477f8bfcfd00875b56be598",
+    "independent_dfs_n6.json": "56767e95a806a2acefe1b22afb3aa55d0e19a86889979f0041a8fcb0fa7da585",
+    "independent_dfs_n7.json": "ff4de7ef35821565bf9a60ad9e911dea945341ab5c716daf5da1784d1fbf982f",
+    "independent_dfs_n8.json": "080afa16699af1b5c4f1efd69efd698149454e1eee904e7c8e4bc59d1eddfb9b",
+    "independent_dfs_n9.json": "8b4c000b96de657f945338c7641c3ac112263a0af1af697ed8e80f03dc80df6b",
+    "sat_run_status.json": "895afa54d0f92e94dbae88fda8a3016b96175b64b03e65676d2e9da4e34c17d6"
+  },
+  "mismatches": [],
+  "n10": {
+    "matches": {
+      "completed": true,
+      "conclusive_negative": true,
+      "conclusive_positive": true,
+      "forbidden_quadruples": true,
+      "nodes": true,
+      "safe_configs": true,
+      "stop_reason": true,
+      "trigger_count": true
+    }
+  },
+  "sat_scope": "Both SAT backends timed out at 180 s. No SAT verdict is used; this report compares only the two DFS implementations and preserves that boundary."
+}

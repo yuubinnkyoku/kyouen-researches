@@ -1,0 +1,38 @@
+{
+  "complete": false,
+  "cnf": {
+    "file": "sat_n10.cnf",
+    "sha256": "08f3c32755c78dc4f3e15872d77f53853b297c3910829e990023c633093e1920",
+    "variables": 550,
+    "clauses": 65351,
+    "forbidden_quadruples": 54441,
+    "note": "Both encoding runs wrote the same CNF hash before entering the solver."
+  },
+  "runs": [
+    {
+      "backend": "cadical195",
+      "exit_code": 124,
+      "timeout_seconds": 180,
+      "status": "timeout",
+      "last_completed_stage": "cnf_written",
+      "inferred_phase": "solve",
+      "calibration": "SAT/UNSAT basic cases and 100/100 random brute-force cases passed",
+      "log_file": null,
+      "log_sha256": null,
+      "log_note": "The original /tmp log disappeared before preservation. Exit 124, the calibration output, and CNF creation were observed in the session; no replacement raw log is fabricated."
+    },
+    {
+      "backend": "glucose42",
+      "exit_code": 124,
+      "timeout_seconds": 180,
+      "status": "timeout",
+      "last_completed_stage": "cnf_written",
+      "inferred_phase": "solve",
+      "calibration": "SAT/UNSAT basic cases and 100/100 random brute-force cases passed",
+      "log_file": "sat_glucose.log",
+      "log_sha256": "a566e42c0ae61fa37386511d26121bb33f58a26603282cf1c99ea9dc42c49ff2",
+      "log_note": "Raw log preserved; it contains the successful calibration line and no solver verdict."
+    }
+  ],
+  "scope": "Both SAT solves are INDET. No sat_results.json verdict was produced and no SAT-based existence or nonexistence claim is made. The separate completed DFS result is recorded in dfs_n10.json."
+}
