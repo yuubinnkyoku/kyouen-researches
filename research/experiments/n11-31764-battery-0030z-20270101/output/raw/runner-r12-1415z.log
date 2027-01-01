@@ -1,0 +1,32 @@
+P31764_SLICE_START 14:15:52Z budget=call-capped maxpar=2 pid=r12-drive (1400z takeover3 lane, stake f218e804)
+# drive_pair.sh mode (same sandbox constraint as r11: background workers are
+# killed across bash calls, so the drive is explicit per-call rounds with
+# timeout 280s per worker, torn-trailing-line repair after every kill,
+# skip-grep resume). Engine pins verified by measure_one sha_pin on every
+# invocation. Bridge: split-merged rebuild byte-exact vs published merged raws
+# (sha256 5bee8c9b.../97bc56b8...), audit 58/58 PASS, k18cal END PASS 14:14:01Z.
+P31764_LAUNCH 461959 14:14:27Z elapsed=0 running=1
+P31764_LAUNCH 378429 14:14:27Z elapsed=0 running=2
+P31764_ROUND 461959 rc=124 14:19:06Z (pp1+pp2; legal 101 derived==expected)
+P31764_ROUND 378429 rc=124 14:19:06Z (pp1+pp2; legal 110 derived==expected)
+P31764_ROUND 461959 rc=124 14:23:52Z (pp3+pp4)
+P31764_ROUND 378429 rc=124 14:23:52Z (pp3+pp4)
+P31764_ROUND 378429 rc=0 14:26:17Z KEY_DONE (third A/B 71.1s/69.9s)
+P31764_ROUND 461959 rc=0 14:26:28Z KEY_DONE (third A/B 83.9s/68.9s)
+P31764_SLICE_NOTE 14:26Z done=60/63 (461959 + 378429 both LOSS(2) @15M clean; 461959 gate 4/4 node-exact 10,495,927, third pair-identical 12,503,752; 378429 gate 4/4 node-exact 8,936,239, third pair-identical 10,472,782)
+P31764_LAUNCH 66382 14:27:00Z elapsed=0 running=1
+P31764_LAUNCH 284510 14:27:00Z elapsed=0 running=2
+P31764_ROUND 66382 rc=0 14:29:38Z KEY_DONE (LOSS(2) @15M clean, single round)
+P31764_ROUND 284510 rc=0 14:30:17Z KEY_DONE (LOSS(2) @15M clean, single round)
+P31764_SLICE_NOTE 14:30Z done=62/63 (66382 + 284510 both LOSS(2) @15M clean)
+P31764_LAUNCH 179642 14:30:20Z elapsed=0 running=1
+P31764_ROUND 179642 rc=124 14:35:02Z (pp1-pp3 all INDET @15M cap 15,000,000 -> 30M battery queued; legal 105 derived==expected)
+P31764_ROUND 179642 rc=124 14:39:48Z (pp4 INDET + b1/b2 @30M LOSS(2) node-exact 15,814,680)
+P31764_ROUND 179642 rc=124 14:44:32Z (b3/b4 @30M LOSS(2) node-exact + third A 54.6s)
+P31764_ROUND 179642 rc=0 14:45:30Z KEY_DONE (third B 54.6s; A/B pair-identical result=2 clean 18,952,758/9,423,711)
+P31764_SLICE_END 14:45:30Z done=63/63 elapsed=1858
+# BATTERY COMPLETE: 63/63 done = 62 LOSS(2) + 925556 WIN(1) @60M (adjudication-pending).
+# No stop-first-win marker written (no WIN below 60M; 179642 resolved LOSS(2) at the 30M battery).
+# audit 63/63 PASS FAIL=0; CSV 63 rows gate==third 0 mismatch; merged raws 280 gate / 140 third rows.
+# Verdicts NOT consumed; all rows adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right. 11x11 empty board UNKNOWN.
