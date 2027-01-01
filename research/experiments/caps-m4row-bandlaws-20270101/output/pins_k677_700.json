@@ -1,0 +1,128 @@
+{
+ "failures": [],
+ "path": "direct (non-table) diff",
+ "pins": [
+  {
+   "a": 833,
+   "digits": 2386,
+   "expect": -1,
+   "k": 677,
+   "label": "w(677)=156 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 834,
+   "digits": 2391,
+   "expect": 1,
+   "k": 677,
+   "label": "w(677) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 783,
+   "digits": 2378,
+   "expect": -1,
+   "k": 682,
+   "label": "d2(682)=101 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 784,
+   "digits": 2383,
+   "expect": 1,
+   "k": 682,
+   "label": "d2(682) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 733,
+   "digits": 2274,
+   "expect": -1,
+   "k": 692,
+   "label": "d3(692)=41 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 734,
+   "digits": 2280,
+   "expect": 1,
+   "k": 692,
+   "label": "d3(692) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  },
+  {
+   "a": 861,
+   "digits": 2480,
+   "expect": -1,
+   "k": 700,
+   "label": "w(700)=161 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 862,
+   "digits": 2484,
+   "expect": 1,
+   "k": 700,
+   "label": "w(700) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 803,
+   "digits": 2448,
+   "expect": -1,
+   "k": 700,
+   "label": "d2(700)=103 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 804,
+   "digits": 2451,
+   "expect": 1,
+   "k": 700,
+   "label": "d2(700) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 741,
+   "digits": 2303,
+   "expect": -1,
+   "k": 700,
+   "label": "d3(700)=41 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 742,
+   "digits": 2307,
+   "expect": 1,
+   "k": 700,
+   "label": "d3(700) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  }
+ ],
+ "tool": "pins_k677_700.py",
+ "verdict": "PASS"
+}

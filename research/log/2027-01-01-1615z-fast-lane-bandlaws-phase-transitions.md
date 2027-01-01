@@ -231,3 +231,40 @@ m=16/k=111 and m=58/k=393).
 - Next: k=677..700 census (Addendum 6 forecast w(677)=156,
   depth2 onset 682, depth3 onset 692); continue the
   third-transition hunt at 769, 816, 863... (~4 min per point).
+
+## Addendum 8 (same session): k=677..700 census - forecast HIT, probe cross-validation, Addendum 6 jump-list CORRECTION
+
+- Ran census_range.py on [677,700], reusing the Addendum 7 probe
+  table (a in [722,893], t<=723) + build of a in [678,721]
+  (t<=700). Prev seed = the Addendum 4 probe's k=676 endpoints
+  (w=155, d2=100, d3=40).
+- Forecast HIT: w(677)=156, depth2 onsets 682, 689, 696, depth3
+  onset 692.
+- CORRECTION of an Addendum 6 hand-enumeration typo: the published
+  jump list said "689" where the correct jump is 690
+  (689 = 13*53 = 0 mod 13; 690 = 1 mod 13). The authoritative
+  forecaster was always the closed-form w_law (C5 predicts from
+  w_law, not from hand lists): observed jumps
+  [677, 682, 686, 690, 695, 699] match the w_law prediction
+  exactly. From now on, forecasts cite w_law-derived lists only.
+- PROBE CROSS-VALIDATION: the C8 overlap recomputed k=676 and
+  reproduced the Addendum 4 probe endpoints (155, 100, 40,
+  holes=[]) via a different table and a different build path -
+  the probe and the census machinery validate each other.
+- All three piecewise laws ZERO violations on [677,700]: w jumps
+  6/6 per w_law (146 consecutive since k=71), depth2 onsets 3/3,
+  depth3 onsets 1/1. NO new transitions: old-d2-law divergence
+  set is EMPTY in [677,700] (consistent with the k=722 probe),
+  old-d3-law divergence exactly [691] (k = 31 mod 33).
+- Endpoints: w(700)=161, depth2(700)=103, depth3(700)=41.
+- Verification: 102 checks PASS, 0 failures, canonical md5
+  e05bd5c1b6baae1821a4a70f04536bd4, byte-identical rerun.
+- NEW pins_k677_700.py: 12 boundary pins via the direct non-table
+  path (k=677 w, k=682 d2, k=692 d3, k=700 all three), all
+  sign-consistent.
+- Next forecast (k=701..720, the last gap to continuous coverage
+  with the 721..723 probe): w jumps 703, 708, 712, 716
+  (w(703)=162, all w_law-derived), depth2 onsets 702 (= 44 mod
+  47), 709 (= 4), 716 (= 11), depth3 onset 708 (= 15 mod 33).
+  Prev seed: k=700 endpoints (161, 103, 41). Completing this
+  makes the census CONTINUOUS k <= 723.
