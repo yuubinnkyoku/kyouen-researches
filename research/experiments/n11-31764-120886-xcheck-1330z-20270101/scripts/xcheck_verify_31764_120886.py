@@ -25,8 +25,8 @@ Fail-closed, stdlib only. Checks:
       and wall_s; published pp1-pp4 4/4 node-exact; published A/B
       pair-identical; published done row capres=15000000 res15=2
       consistent with the gate deciding tier
-  G5 LOSS consistency: all deciding-tier rows (gate @15M and third
-      @15M)  report result=2; no WIN(1) row anywhere in the xcheck
+  G5  LOSS consistency: all deciding-tier rows (gate @15M and third
+      @15M) report result=2; no WIN(1) row anywhere in the xcheck
       output (a mixed WIN/LOSS reading would be a hard conflict for
       the chain owner)
 Exit 0 iff all gates pass; exit 1 with a FAIL line otherwise.
@@ -74,28 +74,31 @@ else:
 
 # G2 gate deciding tier @15M
 g15 = [r for r in rows(os.path.join(OUT, "xcheck-gate.txt"), "replay", KID) if r[1] == "15000000"]
-gtags = sorted(r[2] for r in g15])
+gtags = sorted(r[2] for r in g15)
 if gtags != ["g1", "g2", "g3", "g4"]:
     fail("G2 gate tags=%s" % gtags)
 else:
     gnodes = {r[10] for r in g15}
     gres = {r[9] for r in g15}
     glegal = {r[6] for r in g15}
-    gkey = {(rr[12], r[13]) for r in g15}
+    gkey = {(r[12], r[13]) for r in g15}
+    gcap = {r[1] for r in g15}
+    gbud = {r[8] for r in g15}
+    ok = True
     if gnodes != {"3937420"}:
         fail("G2 gate nodes %s != 3937420 (published pp1-pp4)" % sorted(gnodes)); ok = False
     if gres != {"2"}:
         fail("G2 gate result %s != 2 (LOSS)" % sorted(gres)); ok = False
     if glegal != {"102"}:
         fail("G2 gate legal %s" % sorted(glegal)); ok = False
-    if gkey != {(LO, HH)}:
+    if gkey != {(LO, HI)}:
         fail("G2 gate key %s" % sorted(gkey)); ok = False
-    if gcap != {"1500000"} or gbud != {"15000000"}:
+    if gcap != {"15000000"} or gbud != {"15000000"}:
         fail("G2 gate cap/budget %s/%s" % (sorted(gcap), sorted(gbud))); ok = False
     if ok:
         print("PASS G2 gate g1-g4 @15M 4/4 node-exact 3937420 result=2 LOSS")
 
-# G3 third deciding tier @155
+# G3 third deciding tier @15M
 t15 = [r for r in rows(os.path.join(OUT, "xcheck-third.txt"), "third", KID) if r[1] == "15000000"]
 if sorted(r[2] for r in t15) != ["X", "Y"]:
     fail("G3 third@15M tags=%s" % [r[2] for r in t15])

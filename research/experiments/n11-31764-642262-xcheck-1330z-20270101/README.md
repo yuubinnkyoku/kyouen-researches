@@ -98,7 +98,7 @@ ALL PASS.
 
 11x11 empty board UNKNOWN. This xcheck is an independent-verification
 statement about the published 642262 deciding-tier measurement
-evidence: the LOSS(2) two-impll agreement (gate @15M + third @15M)
+evidence: the LOSS(2) two-impl agreement (gate @15M + third @15M)
 reproduces node-for-node in a third party's fresh-cold processes.
 It is NOT a verdict. WIN/LOSS adjudication is the chain owner's
 exclusive right.

@@ -18,7 +18,7 @@ RUN_END 642262 13:36:20Z
 # wall_s: gate g1 65 / g2 146 / g3 146 / g4 111; third X 88.18 / Y 40.12
 # tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
 TAMPER T1 gate g1 nodes 11507352->11507353: FAIL, restored
-TAMPER T2 third X result 2->18 FAIL, restored
+TAMPER T2 third X result 2->1: FAIL, restored
 TAMPER T3 legal derived 110->109: FAIL, restored
 TAMPER T4 published pp1 nodes 11507352->11507353: FAIL, restored
 # T3 note: the first T3 attempt used a sed that collided with the
