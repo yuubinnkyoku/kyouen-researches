@@ -6,7 +6,7 @@
     "t1_closed_form_checks": 779
   },
   "g2_nform": {
-    "checks": 1392,
+    "checks": 1624,
     "grid": "a in [8,22] x v in [4,18] + sparse",
     "sparse": [
       [
@@ -43,27 +43,59 @@
   "g3_rcert": {
     "j2": {
       "const": 3296832,
-      "n_coeffs": 28
+      "n_coeffs": 28,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j3": {
       "const": 229090752,
-      "n_coeffs": 47
+      "n_coeffs": 47,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j4": {
       "const": 365832460800,
-      "n_coeffs": 70
+      "n_coeffs": 70,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j5": {
       "const": 3431614464000,
-      "n_coeffs": 97
+      "n_coeffs": 97,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j6": {
       "const": 1026962012160000,
-      "n_coeffs": 128
+      "n_coeffs": 128,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j7": {
       "const": 197522841600000,
-      "n_coeffs": 163
+      "n_coeffs": 163,
+      "shift": [
+        8,
+        4
+      ]
+    },
+    "j8": {
+      "const": 110612791296000000,
+      "n_coeffs": 202,
+      "shift": [
+        9,
+        4
+      ]
     },
     "status": "PASS"
   },
@@ -72,37 +104,71 @@
       "const": 37818326784,
       "m": 2,
       "n_coeffs_shifted": 73,
-      "scale": 2
+      "scale": 2,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j3": {
       "const": 497612160576,
       "m": 1,
       "n_coeffs_shifted": 94,
-      "scale": 1
+      "scale": 1,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j4": {
       "const": 6308757113241600,
       "m": 1,
       "n_coeffs_shifted": 138,
-      "scale": 1
+      "scale": 1,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j5": {
       "const": 328926256538112000,
       "m": 1,
       "n_coeffs_shifted": 190,
-      "scale": 1
+      "scale": 1,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j6": {
       "const": 508150925147013120000,
       "m": 1,
       "n_coeffs_shifted": 250,
-      "scale": 1
+      "scale": 1,
+      "shift": [
+        8,
+        4
+      ]
     },
     "j7": {
       "const": 529907373460684800000,
       "m": 1,
       "n_coeffs_shifted": 318,
-      "scale": 1
+      "scale": 1,
+      "shift": [
+        8,
+        4
+      ]
+    },
+    "j8": {
+      "const": 1452949481197928448000000,
+      "m": 1,
+      "n_coeffs_shifted": 394,
+      "scale": 1,
+      "shift": [
+        9,
+        4
+      ]
     },
     "status": "PASS"
   },
@@ -128,14 +194,15 @@
     "status": "PASS"
   },
   "slices": {
-    "j=2": "k=a-1, m=2, cert consts R=3296832 G=37818326784 (2*v^2*G)",
-    "j=3": "k=a-2, m=1, cert consts R=229090752 G=497612160576",
-    "j=4": "k=a-3, m=1, cert consts R=365832460800 G=6308757113241600",
-    "j=5": "k=a-4, m=1, cert consts R=3431614464000 G=328926256538112000",
-    "j=6": "k=a-5, m=1, cert consts R=1026962012160000 G=508150925147013120000",
-    "j=7": "k=a-6, m=1, cert consts R=197522841600000 G=529907373460684800000"
+    "j=2": "k=a-1, m=2, shift (8,4), cert consts R=3296832 G=37818326784 (2*v^2*G)",
+    "j=3": "k=a-2, m=1, shift (8,4), cert consts R=229090752 G=497612160576",
+    "j=4": "k=a-3, m=1, shift (8,4), cert consts R=365832460800 G=6308757113241600",
+    "j=5": "k=a-4, m=1, shift (8,4), cert consts R=3431614464000 G=328926256538112000",
+    "j=6": "k=a-5, m=1, shift (8,4), cert consts R=1026962012160000 G=508150925147013120000",
+    "j=7": "k=a-6, m=1, shift (8,4), cert consts R=197522841600000 G=529907373460684800000",
+    "j=8": "k=a-7 (a>=9), m=1, shift (9,4), cert consts R=110612791296000000 G=1452949481197928448000000, L_8=696729600 v^7 (v+1)^7, R_8 carries (a-4)(a-5)(a-6)(a-7)"
   },
-  "statement": "for all integers a >= 8, v >= 4, j in {2,3,4,5,6,7}: d_{a+1-j}(0)|(a,v) > 0 (t=0 column positive at k = a-1, ..., a-6 on the v >= 4 side)",
+  "statement": "for all integers a >= 9, v >= 4, j in {2,...,8}: d_{a+1-j}(0)|(a,v) > 0 (t=0 column positive at k = a-1, ..., a-7 on the v >= 4 side; for j in {2..7} the claim also holds at a = 8)",
   "status": "ALL PASS",
-  "theorem": "V4-LOW-J234567"
+  "theorem": "V4-LOW-J2345678"
 }

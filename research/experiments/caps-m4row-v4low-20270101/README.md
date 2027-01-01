@@ -225,3 +225,59 @@ FAIL; R_CONST6 +1 => G3 FAIL; G_CONST7 +1 => G4 FAIL; FACT_6
 constant term −120→−119 => G2 FAIL; G5 k=2 band edge +1 => G5 FAIL;
 G7 band edge −1 => G7 FAIL; S(n+6,n) 63→64 => G6 FAIL; JM7 1→2 =>
 G4 FAIL.
+
+## Postscript 3 (0745z fast lane, continued): slice j=8 (k=a-7) — Theorem V4-LOW-J8
+
+`scripts/verify_v4low.py` extended in place again (same file, same
+conventions; all previously published gates for j in {2..7} are
+unchanged and still pass).
+
+**Theorem V4-LOW-J8 (2-variable universal)**: for all integers
+`a >= 9`, `v >= 4`: `d_{a-7}(0)|(a,v) > 0`. With K8402 (j=1) and the
+earlier slices, the t=0 column is now strictly positive on
+`k in {a-7, ..., a}` — eight slices of LOW-DIAG-NONNEG-V4 (K8400),
+v >= 4 side (j=8 needs `a >= 9` since its slice is `k = a-7 >= 2`;
+for j in {2..7} the a = 8 row remains covered as before).
+
+Derivation: the EXP-POLY machinery generalized to arbitrary j
+(`derive_j8_main.py`: per-v 34-point exact linear solve in a at
+degree 16, 42 v-values, out-of-sample at a in {50,55,60}). Before
+trusting it on j=8, the j-generic code re-derived the pinned R_7/W_7
+tables EXACTLY (140/68 monomials, L = 2903040, identical to the
+postscript-2 tables). Engine tie 222/222 before pinning.
+
+Structure (j-patterns continue): `p_8 = 10` (`p_j = j+2`),
+`FACT_8 = prod_{i=1}^{7}(a-i) * (v-1)(v+1)^12`,
+`L_8 = 696729600 v^7 (v+1)^7` (D_8 = 1393459200) —
+`L_j = (D_j/2) v^{j-1} (v+1)^{j-1}` continues. `R_8`: 172 monomials
+(a-deg 16, v-deg 11), carries an explicit
+`(a-4)(a-5)(a-6)(a-7)` factor — the pattern "R_j carries
+prod_{i=j-4}^{j-1}(a-i)" (four consecutive roots ending at j-1)
+continues from R_5/R_6/R_7. `W_8`: 86 monomials (a-deg 9, v-deg 8).
+
+**New feature — the uniform (8,4) shift breaks at j=8**: the direct
+(8,4) shifts of R_8 and G'_1 have 16 / 24 negative coefficients
+(first break of the pattern that held for all j in {2..7};
+`cert_search_j8.py` documents the search: m in {1,2,3} at ten shift
+points). But at (9,4) — exactly the natural domain boundary of the
+slice, `k = a-7 >= 2 iff a >= 9` — BOTH certificates are
+all-nonneg with positive constants: `R_8` shifted at (9,4): 202
+coefficients, const 110,612,791,296,000,000; `G'_1`(j=8) shifted at
+(9,4): 394 coefficients, const 1,452,949,481,197,928,448,000,000.
+Hence `JSHIFT[8] = (9,4)` and **m = 1** — M-DESCENT continues
+4, 2, 1, 1, 1, 1, 1, 1. Consistency: at a = 9 the slice is k = 2 and
+the T2-EXACT band (K8409) is v <= 3, which never meets v >= 4.
+
+New/extended gates: G2 1624 (seven slices), G3/G4 with j=8 entries
+(G4 identity grid 18x22 for j=8; certificate shift points now
+per-j via JSHIFT), G5 census unchanged (its deep j=8 rows,
+a in [8,40] x v in [4,10], are now theorem-covered for a >= 9 and
+remain ground truth at a = 8), G6/G7 unchanged.
+
+Verifier: ALL PASS ~3.2 s, 7 gates, deterministic byte-identical
+rerun (md5 confirmed). Tamper tests (8, all fail-closed, observed):
+R8 coeff +1 => G2 FAIL; W8 coeff +1 => G2 FAIL; R_CONST8 +1 => G3
+FAIL; G_CONST8 +1 => G4 FAIL; FACT_8 coefficient 6769→6768 => G2
+FAIL; L_8 exponent (7,7)→(7,6) => G2 FAIL; dropped R8 monomial =>
+G2 FAIL; JSHIFT[8] (9,4)→(8,4) => G3 FAIL (negative coefficient —
+confirming the (9,4) boundary is genuinely necessary).
