@@ -1,0 +1,51 @@
+# run-919347-1805z.log -- 1745z long-term lane, third-party
+# fresh-cold remeasure xcheck of published n11-31764 battery key
+# 919347 (done 09:49:32Z; standard @15M archetype: done
+# capres=15000000 res15=2, no escalation; CSV row 919347 legal=111
+# cap=15000000 verdict=2 nodes=4350186 third=2). Single-service
+# {31764} (not one of the battery's four dual-service keys
+# 905001/926832/923940/926836, per the 1120z count-basis correction
+# log 3094b11a). Census-driven un-xchecked-key selection,
+# lightest-end complement: nodes 4350186, second-lightest of the
+# 12 remaining un-xchecked published keys after the complete
+# 12-key weight census (925085 3924166 < 919347 4350186 < 924573
+# 4831506 < 917625 4849732 < 856104 4985079 < ...; the parallel
+# 1630z lane works heaviest-first from 635923 down).
+# CENSUS ERRATUM: the 1750z 740710 kit's "lightest" and the 1755z
+# 914234 kit's "second-lightest" selection claims were computed
+# before the 925085/924573/920226/926812 gate rows were fetched;
+# with the complete census 925085 (3924166) is the lightest, so
+# 740710 was second-lightest and 914234 fourth-lightest at their
+# measurement times. No measurement or verification row is
+# affected; the selection-order description only.
+# Atypical key_lo 1152921521786717184; key_hi 134250496 (common).
+# Host: 2-core sandbox, node v22.23.5, all stages run singly,
+# absolute paths. Engine pins sha256-verified against the
+# standing pins.
+RUN_START 919347 xcheck 1805z
+STAGE_DONE 919347 legal (derived=111, no --legal flag)
+STAGE_DONE 919347 gate g1-g4 (sequential)
+STAGE_DONE 919347 third X/Y (sequential)
+RUN_END 919347
+# wall_s: gate g1-g4 22/23/22/22; third X 16.04 / Y 15.88
+# (published 47/48 on the battery host; wall_s excluded from all
+# node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 111==; g1-g4 @15M 4/4 node-exact 4350186 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 5090982 ttHits 2746318 ttOv 996118 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# ported from the 911869 1820z template + post-port diff,
+# residual stale-constant grep CLEAN).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 4350186->4350187: FAIL (3 FAIL lines), restored
+TAMPER T2 third X result 2->18: FAIL (3 FAIL lines), restored
+TAMPER T3 legal derived 111->110: FAIL (2 FAIL lines), restored
+TAMPER T4 published pp1 nodes 4350186->4350187: FAIL (3 FAIL lines), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 53 xcheck kits / 52 distinct keys of 63 done in the
+# 31764 battery (872738 remains the only double-covered key).
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
