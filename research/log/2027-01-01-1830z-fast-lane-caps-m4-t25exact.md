@@ -39,9 +39,9 @@ and proves the a=k+3 two-negative row shape for the SECOND time.
    fact the FIRST EVER (the K8475 kit log correctly says "for the
    FIRST time" - no k < 24 has a depth-2 a=k+3 row, per the
    bandlaws depth2 law).  The SECOND EVER is k=25's a=28, PROVED
-   here.  The K8476 item title had the same mislabel and was
-   fixed in a separate commit (d26e19fb also fixed the EXC2424
-   table name).  No mathematical content of T24-EXACT is
+   here.  The K8476 item title had the same mislabel; it is
+   corrected in the follow-up erratum commit of this session
+   (d26e19fb, earlier, fixed only the EXC2424 table name).  No mathematical content of T24-EXACT is
    affected - only the ordinal label.  The erratum is recorded
    explicitly in the T25 docstring, README and K8477 item.
 4. k=26 peek (NEW DISCOVERY, finite observation): w(26) = 5
