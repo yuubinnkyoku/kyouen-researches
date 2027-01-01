@@ -1,0 +1,16 @@
+comparison.txt - normalized (wall_s-stripped) diffs, published ck29 raws vs this fresh-cold same-lane re-measure
+
+gate-760030.txt (replay rows, fields 1-11,13-14):
+IDENTICAL
+
+third-760030.txt (third rows, fields 1-11,13-):
+IDENTICAL
+
+legal-760030.txt (fields 1-8,10-):
+IDENTICAL
+
+done-760030.txt:
+published: KEY_DONE 760030 capres=30000000 res15=0 01:29:44Z
+remeasure: KEY_DONE 760030 capres=30000000 res15=0 01:55:08Z
+(identical except timestamp)
+
