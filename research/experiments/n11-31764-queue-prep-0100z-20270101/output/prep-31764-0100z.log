@@ -1,1 +1,23 @@
-LOG_PLACEHOLDER
+KEYS_SHA256 61fc85978e14a82255ea1e936562a6fd7ccb50341ad4b4b7b6843a19fe5f647e PASS
+ROWS 63 PASS
+DUP_KID 0 DUP_KEY 0
+LEGAL min 96 max 115 mean 108.396825
+OVERLAP_TOTAL 2 {'30688': ['905001'], '31762': ['926832']}
+SAME_ENGINE_PRIORS 5 ['901584', '905001', '916578', '923940', '926832']
+  IN_BAND 905001 {30688,31764} prior LOSS LOSS(2) nodes=10026449
+  IN_BAND 926832 {31762,31764} prior LOSS LOSS(2) nodes=7917738
+  OUT_OF_BAND 901584 {30409,31764} prior LOSS(2) @15M res15=2 (n11-30409-battery-1430z-20261219)
+  OUT_OF_BAND 916578 {31157,31764} prior LOSS(2) @15M res15=2 (n11-31157-battery-0750z-20261222)
+  OUT_OF_BAND 923940 {31542,31764} prior LOSS(2) @15M res15=2 (n11-31542-battery-0830z-20261219)
+FRESH_COLD_NO_KIT ['547568', '926836', '887283', '495348']
+AUDIT_MEASURED_INTERSECTION ['905001', '926832']
+PREP_31764 RE-VERIFICATION CLEAN: 19-battery overlap exactly the 2 expected in-band duals, 5 same-engine priors (all LOSS(2)), 4 fresh-cold duals, 0 issues
+(script exit 0; input/keys-31764.txt fetched byte-exact from
+research/experiments/n11-u63-queue-prep-250-258-1945z-20261231/input/keys-31764.txt
+this session, sha256 reproduction PASS vs the fe4b3f14 pin; the 19 battery
+keyset kid lists fetched byte-exact from each kit's published input/keys-<cls>.txt;
+audits/ = the 0005z census 19-audit snapshot, paths in the census README)
+negative tests (fail-closed confirmed):
+  - tampered overlap expectation (drop 30688:[905001]): exit 1
+  - truncated keys file (62 rows): exit 1
+  - restored: exit 0
