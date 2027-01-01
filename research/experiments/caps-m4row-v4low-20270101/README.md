@@ -109,3 +109,56 @@ FAIL; FACT_4 constant term −6→−7 => G2 FAIL.
   v >= 4 side;
 - same engine as `research/experiments/caps-m4row-leadt0-20270101`,
   `caps-m4row-stair-t0-20270101`, `caps-m4row-dasign-20270101`.
+
+## Postscript (0730z fast lane): slice j=5 (k=a-4) — Theorem V4-LOW-J5
+
+`scripts/verify_v4low.py` extended in place (same file, same
+conventions; the original j in {2,3,4} gates are unchanged and
+still pass). The sigma machinery was extended to the 5th top
+coefficient `e_{a-4}` (p5/s5 root-power sums of the six product
+factors; s5 by Newton's identity from p1..p5), the j=5 N-form was
+derived and tied to the engine, and both certificates were found.
+
+**Theorem V4-LOW-J5 (2-variable universal)**: for all integers
+`a >= 8`, `v >= 4`: `d_{a-4}(0)|(a,v) > 0`. With K8402 (j=1) and
+the original theorem (j=2,3,4), the t=0 column is now strictly
+positive on `k in {a-4, ..., a}` — five slices of
+LOW-DIAG-NONNEG-V4 (K8400).
+
+Structure (the j-patterns continue): `p_5 = 7` (`p_j = j+2`),
+`FACT_5 = (a-4)(a-3)(a-2)(a-1)(v-1)(v+1)^9`
+(`prod_{i=1}^{j-1}(a-i) * (v-1)(v+1)^{j+4}`), `L_5 = 5760 v^4
+(v+1)^4`. `R_5`: 85 monomials — it carries an explicit `(a-4)`
+factor, a new feature at j=5 (R_2/R_3/R_4 do not carry the
+corresponding `(a-j+1)` factor; checked on the pinned tables:
+R_2(1,.) sums to 300, R_3(2,.) to -3,348, R_4(3,.) to 1,735,220).
+`W_5`: 38 monomials. Both pinned as integer tables.
+
+Certificates: `R_5` shifted at (8,4): all-nonneg, 97 coefficients,
+const 3,431,614,464,000. `G'_1` shifted at (8,4): all-nonneg, 190
+coefficients, const 328,926,256,538,112,000. **m = 1** — M-DESCENT
+continues 4 (j=1) → 2 (j=2) → 1 (j=3) → 1 (j=4) → 1 (j=5).
+
+New/extended gates: G2 928 (four slices), G3/G4 with j=5 entries,
+G5 census `j in {2..5}` (1,224 checks, includes the a in {6,7}
+boundary and sparse large points, all strictly positive) + deep
+census extended to `j in {6..9}` (924 checks, all non-negative;
+k=0 zeros: 7 boards (j=9, a=8); k=1 zeros: 7 boards (j=8, a=8,
+v in {4,5,6}; j=9, a=9, v in {4..7}) — exactly the `v <= a-2`
+cases of T1-CLOSED-FORM, K8404), G6 gains `S(n+5,n) = n^2(n+1)^2
+(n+2)(n+3)(n+4)(n+5)(3n^2+7n-2)/11520` (100 checks), G1 gains the
+T1-CLOSED-FORM regression (779 checks; hand proof and dedicated
+kit in K8404).
+
+Verifier: ALL PASS ~0.9 s, deterministic byte-identical rerun
+(md5 confirmed). Tamper tests (7, all fail-closed, observed):
+R5 coeff 7741440→7741439 => G2 FAIL; W5 coeff 480→481 => G2 FAIL;
+R_CONST5 +1 => G3 FAIL; G_CONST5 +1 => G4 FAIL; FACT_5 constant
+term 24→25 => G2 FAIL; JM5 1→2 => G4 FAIL; T1 regression
+3(a-5)→3(a-4) => G1 FAIL.
+
+Derivation notes: the j=5 slice needed `e_{a-4}` (5th top
+coefficient), beyond the sig_1..sig_4 machinery noted above as the
+former blocker. The N-form engine tie was checked on 56 points
+(a in {8..45} x v in {4..40} sparse) with exact Fractions before
+pinning.
