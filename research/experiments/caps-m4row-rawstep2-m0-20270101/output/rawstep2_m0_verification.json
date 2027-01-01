@@ -1,0 +1,58 @@
+{
+ "theorem": "RAW-STEP-2-M0 + S0CF + SHARP-A5",
+ "kit": "verify_rawstep2_m0.py",
+ "lane": "0245z fast lane, K8378 (provisional)",
+ "gates": [
+  {
+   "gate": "G1-REG",
+   "checks": 824,
+   "fails": 0
+  },
+  {
+   "gate": "G2-CF",
+   "checks": 1746,
+   "fails": 0
+  },
+  {
+   "gate": "G3-POS",
+   "checks": 6576,
+   "fails": 0
+  },
+  {
+   "gate": "G4-ERATIO",
+   "checks": 5334,
+   "fails": 0
+  },
+  {
+   "gate": "G5-HCERT",
+   "checks": 21828,
+   "fails": 0
+  },
+  {
+   "gate": "G6-FINAL",
+   "checks": 9172,
+   "fails": 0
+  },
+  {
+   "gate": "G7-CONSEQ",
+   "checks": 3682,
+   "fails": 0
+  }
+ ],
+ "total_checks": 49162,
+ "total_fails": 0,
+ "all_gates_pass": true,
+ "h_grid_argmin": {
+  "H": "222/143",
+  "at": "(v,c)=(5,0)"
+ },
+ "b_table_b00": 3600,
+ "final_constant": "729/256 > 1",
+ "grid_worst_margin": {
+  "value": "20451469/5258872",
+  "at": "(v,c)=(80,75)"
+ },
+ "deterministic": true,
+ "elapsed_seconds": 0.33
+}
+ALL GATES PASS
