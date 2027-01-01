@@ -1,0 +1,70 @@
+328952 third-party xcheck run log (0720z, 2027-01-01, 0720z long-term lane)
+
+07:23:30Z  target selection: 328952 (ck24 afdf538d, 07:22:27Z) is the
+           first key published from the 0620z lane's post-second-reset
+           state (second sandbox reset ~07:18Z per the ck24 message;
+           328952 itself was measured by r7 on the post-first-reset
+           rebuilt kit and published in ck24 after the reset). The
+           0620z lane is ALIVE (ck24/ck24a at 07:22Z, gate60 EXCLUSIVE
+           treatment of 925556 in flight), so this session does NOT
+           touch the battery kit and does NOT launch any runner;
+           per the 0430z-lane early-de-risk precedent (418735 @0605z,
+           918433 @0610z) one fresh-cold remeasure of the newest
+           published key validates the reset-recovery chain before
+           more battery compute is spent.
+07:24:30Z  kit setup: engines fetched from the published 418735 xcheck
+           kit, sha256 verified == published n11-31764 battery MANIFEST
+           pins (jsreplay 845856175d / third_impl 08ea958ff5).
+           Published comparison rows fetched from main this session:
+           gate-328952.txt (pp1-pp4), third-328952.txt (A,B),
+           legal-328952.txt, done-328952.txt (KEY_DONE capres=15000000
+           res15=2 07:15:12Z).
+           gate csv written in the battery's 11-field measure_one
+           format (confirmed vs measure_one_31764.sh gate_pass and the
+           418735 xcheck kit input).
+           legal probe (third cap=1): derived 111 == published 111,
+           full row byte-identical (quads=95670).
+           Disclosure: the first legal-probe invocation redirected
+           stderr into the file and captured a node UNDICI warning
+           line; the probe was re-run with stderr excluded and the
+           row is identical. No measurement row was affected.
+07:26-07:31Z  6 measurement passes, 2-parallel rounds, one fresh-cold
+           node process each:
+  x1 @15M  8442306 result=2 wall 46    == published pp1
+  X  @15M  res2 10198121/5178035 ttOv 6003818 clean wall 71.78
+           == published A
+  x2 @15M  8442306 result=2 wall 86    == published pp2
+  Y  @15M  res2 10198121/5178035 ttOv 6003818 clean wall 70.06
+           == published B
+  x3 @15M  8442306 result=2 wall 86    == published pp3
+  x4 @15M  8442306 result=2 wall 46    == published pp4
+           Disclosure: the first X attempt (07:26Z round) was lost to
+           the documented shell-precedence trap (`&` binds looser than
+           `&&`; the second parallel group ran in the initial cwd, its
+           append target did not resolve, sed died, the row was never
+           written). x1 of that round survived (its group inherited
+           the cd). X was re-run cleanly in the next round; no torn or
+           partial row exists in any output file (verified by the
+           gate script's strict row-shape parsing).
+
+[verification]
+scripts/xcheck_verify_31764_328952.py (stdlib, fail-closed):
+  G1 legal 111 (derived == published),
+  G2 gate x1-x4 @15M: 4/4 node-exact 8442306 result=2,
+  G3 third X/Y @15M pair-identical (2,10198121,5178035)
+     ttOv 6003818 clean,
+  G4 published cross-comparison: all 4 gate rows and both third rows
+     field-exact vs the published battery rows (tag, wall_s excluded);
+     published A/B pair-identical,
+  G5 no WIN rows.
+Result: XCHECK VERIFY ALL GATES PASS (G1..G5), exit 0.
+6/6 measurement processes node-exact IDENTICAL vs published rows.
+
+[notes]
+- battery kit untouched; no runner launched; the in-flight battery
+  belongs to the 0620z lane (alive at 07:22Z, gate60 EXCLUSIVE on
+  925556 in flight; 774395 re-measure queued by that lane).
+- only main-published rows compared (gate/third/legal/done-328952).
+- 11x11 empty board UNKNOWN; no verdicts consumed; all rows remain
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
