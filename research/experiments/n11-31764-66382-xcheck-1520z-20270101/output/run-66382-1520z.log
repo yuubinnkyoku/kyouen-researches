@@ -1,0 +1,29 @@
+RUN_START 66382 xcheck 1520z 15:24:31Z
+STAGE_DONE 66382 legal - 15:24:31Z
+STAGE_DONE 66382 gate g2 15:25:07Z
+STAGE_DONE 66382 gate g1 15:25:07Z
+STAGE_DONE 66382 gate g4 15:25:43Z
+STAGE_DONE 66382 gate g3 15:25:43Z
+STAGE_DONE 66382 third X 15:26:07Z
+STAGE_DONE 66382 third Y 15:26:07Z
+# wall_s: gate g1 34 / g2 34 / g3 33 / g4 33 (2-way pairs); third X 23.57 /
+# Y 23.78 (published 24.01/23.39 on the battery host). wall_s excluded from
+# all node-exact comparisons.
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 109==; g1-g4 @15M 4/4 node-exact 3013331 result=2 == published
+# pp1-pp4; X/Y @15M pair-identical result=2 expansion 3464102 ttHits
+# 1928532 ttOv 105343 quads 95670 clean == published A/B. Verify G1..G5
+# ALL PASS first run (verifier generated from the 926795 template by
+# controlled constant substitution with complete post-port diff review).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+# T1 gate g1 nodes +1: FAIL (G2 nodes mismatch) - DISCLOSURE: the T1 tamper
+# sed used a 0,/pattern/ range that over-matched and bumped BOTH the g1 and
+# g2 lines; both restored, sha256 -c 4/4 OK afterwards; fail-closed
+# detection unaffected; no measurement file content changed net.
+# T2 third X result 2->18: FAIL (G3 pair mismatch), restored
+# T3 legal derived 109->108: FAIL (G1), restored
+# T4 published pp1 nodes +1: FAIL (G4 published node-exact), restored
+RESTORE byte-identical (sha256 -c 4/4 OK)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 34 xcheck kits / 33 distinct keys of 63 done in the 31764
+# battery (872738 remains the only double-covered key).
