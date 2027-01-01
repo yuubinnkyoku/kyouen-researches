@@ -1,0 +1,36 @@
+{
+ "kit": "caps-m4row-leadt0-20270101",
+ "postscript": "verify_klo_table.py (0512z part2 postscript)",
+ "gates": [
+  {
+   "gate": "G1-EMPTYIFF",
+   "checks": 852,
+   "fails": 0
+  },
+  {
+   "gate": "G2-KLO",
+   "checks": 236,
+   "fails": 0
+  },
+  {
+   "gate": "G3-FLIPTIE",
+   "checks": 25,
+   "fails": 0
+  },
+  {
+   "gate": "G4-REG",
+   "checks": 43,
+   "fails": 0
+  }
+ ],
+ "total_checks": 1156,
+ "total_fails": 0,
+ "status": "PASS",
+ "fail_samples": [],
+ "results": {
+  "t0_band_empty_iff": "t=0 band nonempty iff c_a(v)<0; k_hi=a+1 when nonempty (126 boards, 0 viol)",
+  "t0_klo_pattern": "v=2: klo-a=-1..-7, transitions at a=19,27,35,43,50,58 (a<=60); v=3: a; v>=4: a+1 while c<0 except (6,4..7),(7,4): a",
+  "flip_tie": "band emptiness boundary in v == LEAD-T0 flip v*(a)"
+ },
+ "deterministic": true
+}

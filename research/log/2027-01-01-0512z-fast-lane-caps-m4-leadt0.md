@@ -67,3 +67,36 @@ K番号は仮番号・衝突時は後着が再採番 (AGENTS.md 規約)。
 2. T0-LO-V2 の全称化 (d_{a−1}(0) < 0 on (a,2) for all a ≥ 6)
 3. t=0 帯の下端 k_lo(a,v) の完全特徴づけ
 4. T0-BAND-VANISH の全称化 (c_a(v) > 0 ⟹ 帯全体消失)
+
+## Postscript (0512z part2 追加セッション): t=0 帯の完全地図
+
+K8400 出版後、次候補③「t=0 帯の下端 k_lo(a,v) の完全特徴づけ」と④
+「T0-BAND-VANISH の全称化」に着手。a∈[6,60]×v∈[2,30] の正確な帯センサスで
+3つの新観測を確定し、kit に postscript 検証器
+`scripts/verify_klo_table.py` (4ゲート 1,156チェック ALL PASS・決定論的
+byte-identical) を追加した。
+
+1. **Observation T0-BAND-EMPTY-IFF**: t=0 負帯が空でない ⟺ c_a(v) < 0、
+   かつ空でないとき常に k_hi = a+1 (a∈[6,30]×v∈[2,30]、126非空盤面・
+   0違反)。T0-BAND-VANISH の双方向化: 帯の存在そのものが LEAD-T0 の
+   首項係数符号で完全決定される。「⟸」は d_{a+1}(0)=(a+1)!·c_a(v) から
+   自明、非自明なのは「c ≥ 0 ⟹ 帯の完全消失」。
+2. **Observation T0-KLO**: 下端パターン。v=2: k_lo−a = −1 (a∈[6,18])、
+   −2 ([19,26])、−3 ([27,34])、−4 ([35,42])、−5 ([43,49])、−6 ([50,57])、
+   −7 ([58,60]) — 遷移点 19,27,35,43,50,58 (ほぼ周期8、43..49 だけ7幅。
+   単純 floor 閉形式は a=17,33,41 で反例)。v=3: k_lo = a (全 a∈[6,30])。
+   v≥4: k_lo = a+1 (単点帯) — ただし (6,4),(6,5),(6,6),(6,7),(7,4) の
+   5盤面は k_lo = a。
+3. **Observation T0-FLIPTIE**: 帯消失の v 境界 = LEAD-T0 符号転換点 v*(a)
+   と完全一致 (25盤面、G3-FLIPTIE)。
+
+**T0-LO-V2 の精密化**: d_{a−1}(0) < 0 on (a,2) は a∈[6,18] まで。
+a≥19 で帯の下端は a−2 に下がる。BAND-NECESSARY の a≥15 反例 (t=1 側)
+と同型の「v=2 では a の増大とともに帯が下へ伸びる」現象。
+
+**Conjecture LOW-DIAG-NONNEG-V4** (未証明): v≥4, a≥8 ⟹ d_k(0) ≥ 0
+for all k ≤ a (5例外盤面を除く a≤30×v≤30 センサスで 0違反)。
+
+規約上の注記は本 log 本文に同じ (check.py/build.py 未実行・PC 到達不可、
+11×11 空盤 UNKNOWN、verdicts 不消費、全行 adoption-pending scratch、
+WIN/LOSS 判定は chain owner 専権、K番号は仮番号・衝突時は後着が再採番)。

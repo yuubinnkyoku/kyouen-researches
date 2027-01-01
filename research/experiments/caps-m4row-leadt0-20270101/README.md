@@ -130,3 +130,41 @@ M+5 ∈ [a−1, a+1] ⟺ a ≤ 8 (v=2 では M = ⌊(a−1)/3⌋)。
 
 check.py / build.py は PC 到達不可のため未実行。11×11 空盤は UNKNOWN のまま。
 verdict 消費なし。全行 adoption-pending scratch。WIN/LOSS 判定は chain owner 専権。
+
+## Postscript (0512z part2): t=0 帯の完全地図 — T0-BAND-EMPTY-IFF と k_lo パターン
+
+`scripts/verify_klo_table.py` / `output/klo_table_verification.json` (4ゲート
+1,046チェック ALL PASS・決定論的 byte-identical)。
+
+**Observation T0-BAND-EMPTY-IFF** (有限センサス a∈[6,30]×v∈[2,30]、126非空盤面・
+0違反): t=0 負帯 [k_lo, k_hi] が空でない ⟺ c_a(v) < 0。かつ空でないとき
+常に k_hi = a+1。K8400 の T0-BAND-VANISH の双方向化: 帯の「存在」そのものが
+LEAD-T0 の首項係数符号で完全決定される (d_{a+1}(0) = (a+1)!·c_a(v) なので
+「⟸」は自明、非自明なのは「c ≥ 0 ⟹ d_k(0) ≥ 0 for all k」すなわち帯の
+完全消失)。
+
+**Observation T0-KLO** (pin・同センサス): 下端 k_lo のパターン
+- v=2: k_lo = a−1 (a∈[6,18]) → a−2 (a∈[19,26]) → a−3 (a∈[27,30])
+  (帯幅 3点→4点→5点と a とともに下へ拡大)
+- v=3: k_lo = a (全 a∈[6,30]、2点帯 [a, a+1])
+- v≥4: k_lo = a+1 (単点帯 {a+1}) — ただし5盤面 (6,4),(6,5),(6,6),(6,7),(7,4)
+  は例外で k_lo = a (2点帯)
+
+**Observation T0-FLIPTIE** (25盤面): 帯消失の v 境界 = LEAD-T0 の符号転換点
+v*(a) と完全一致 (G3-FLIPTIE、T0-BAND-EMPTY-IFF の直接の系)。
+
+**T0-LO-V2 の精密化**: d_{a−1}(0) < 0 on (a,2) は a∈[6,18]。a≥19 で帯の
+下端は a−2 に下がる (d_{a−2}(0) < 0 も成立)。BAND-NECESSARY の a≥15 反例
+(t=1 帯の下端低下) と t=0 側の同型現象であり、「v=2 では a の増大とともに
+帯が下方向へ伸びる」という統一見解の追加データ。
+
+v≥4 では (a,v)=(6,4..7),(7,4) を除き d_k(0) ≥ 0 for k ≤ a、すなわち
+LOW-DIAG-NONNEG-14 の自然な拡張候補 (Conjecture LOW-DIAG-NONNEG-V4:
+v≥4, a≥8 ⟹ d_k(0) ≥ 0 for all k ≤ a — 未証明)。
+
+次課題 (README 本体の課題3・4を部分的に消化):
+1. T0-BAND-EMPTY-IFF の全称化: c_a(v) ≥ 0 ⟹ d_k(0) ≥ 0 ∀k の証明。
+   d_k(0) の係数を c_a(v) の多項式で書く閉形式が本命。
+2. k_lo(a,2) の遷移点 pin (a≤60): 19, 27, 35, 43, 50, 58 (オフセット −1→−7、
+   区間幅 13, 8, 8, 8, 7, 8 — ほぼ周期8だが 43..49 が7幅。単純な floor 閉形式
+   ⌊(a−9)/8⌋ は a=17,33,41 で反例。巨大整数符号の微妙な非周期性)。
