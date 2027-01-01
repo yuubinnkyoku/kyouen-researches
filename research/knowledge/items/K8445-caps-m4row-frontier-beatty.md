@@ -188,3 +188,24 @@ beatty_data.json は provenance (fresh / transcribed) で区別する。
 
 check.py/build.py not run (PC unreachable, scheduled task). 11x11 empty
 board UNKNOWN. Verdicts NOT consumed.
+
+
+## 1330z アドエンダム (fast lane): slip n=17 (j=455) 的中 — 事前予測 累計 8/8・v=3 厳整除類 j≤455
+
+- 1230z 出版時点で未検証だった次予測 n=17 (j=455) を ckscan.py
+  (kit fastfront.py MANIFEST sha e28ff849 一致、pickle チェックポイント分割掃引、
+  kit の cell()/step() と厳密等価) で完走 (k_hi=7611, 2 call 制 240s+222s)。
+- **結果: frontier=7531, g=47 — 予測どおり**。Beatty 式
+  ⌊(446·455+380)/27⌋+1 = 7531 に厳密命中 (27·7530=203310 割り切り)、
+  g 閉形式 (奇 j: 37+2⌊(j−185)/54⌋) = 47 も一致 (g=2k−33j)。
+  zeros 142 個・max 151=⌊454/3⌋ ✓・mono 違反 0 ✓。
+- no-slip ピン j=399 (frontier 6605, g=43)・j=426 (frontier 7051, g=44):
+  いずれも Beatty+1 を維持し、slip が正確に j=401/428 だけにあることを裏付け。
+- master 則 27n−4 の事前予測は**累計 8/8**
+  (266,293,320,347,374 by 1215z; 401,428 by 1230z; 455 by 1330z)。
+- **v=3 厳整除類 (j≡23 mod 27) の x+1 維持は j≤455 に拡張**。ディップ窓は
+  j≤455 では未開放のまま (OPEN (4) の継続データ)。CONJ-BEATTY の機械確認範囲
+  v=3 は j≤428 → j≤455 に拡張 (有限センサスの拡張であり全称主張ではない)。
+- 次予測 (未実施): n=18 → j=482 (偶, g_偶 46→48,
+  予測 k=⌊(446·482+380)/27⌋+1=7977, 27·7976=215352 割り切り)。
+- 詳細・ckscan.py 全文: research/log/2027-01-01-1330z-fast-lane-caps-m4-slip-n17.md
