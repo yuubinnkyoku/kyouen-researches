@@ -3,7 +3,7 @@ id: K8338
 title: "CAPS クロス除数問題 m=4 行: e(2) レジーム追跡 a=73..103 — L3 停滞則の反例確定 (m(2)(85)=72≠73、失敗集合 {85,93,101}) と新則 L3' (m(2)(a)=a−5−⌊(a−21)/8⌋、a=78..103 で26値成立)、L6 双重 +6 対 6連続確定 ((73,74)..(98,99)、次 (103,104))、e(2) の +3 ラン構造 (ラン開始 62,73,84,95 等差 +11・偶奇反転・ギャップ年 72,83,94) は外挿判定 15/15 成功 (次: ギャップ 105・ラン 5 開始 106)"
 kind: computation
 status: computed
-topics: [caps-counting-class-theory, cross-divisor-problem, m4-row, below-tier, ladder-family, e2-regime, l3-stall-law-refuted, l3-prime-law, e2-plus3-run-structure, l6-double-plus6-pairs, m3-stall-law, front-depth-consistency, constructor-xcheck, exact-integers]
+topics: [caps-counting-class-theory, cross-divisor-problem, m4-row, below-tier, ladder-family, e2-regime, l3-stall-law-refuted, l3-prime-law, l3-prime-window-adjudicated, e2-plus3-run-structure, l6-double-plus6-pairs, m3-stall-law, front-depth-consistency, constructor-xcheck, exact-integers]
 aliases: [L3-prime, e2-run-structure]
 relations:
   - extends K8337
@@ -36,6 +36,14 @@ scope: |
   成立 (73..103 での失敗は境界 a=77 のみ)。新旧両則は 78..84 で一致し
   85 で分岐。停滞列 {62, 70, 78} → {85, 93, 101} (78→85 だけ間隔 7、
   他は 8)。次の停滞予測 a=109。m(2)(103)=88。
+
+  **R1'-ADJ (2027-01-01 追記・0225z レーン adjudication)**: L3' の成立窓は
+  両方向で確定した。後方: a=45 で L3' は 37 を予測するが m(2)(45)=38 が
+  precheck_L45・verify_exitL45 の両方で確定 (d_37, d_38(4,2) > 0 >
+  d_39(4,2)・定理EXITL45-P・K8376) — L3' は a < 78 へ後方外挿しない
+  (旧 L3 停滞則が a=22..84 で勝利)。前方: a=116 で反例 (K8340・停滞は
+  31周期 78+{0,7,15,23}+31j)。L3' は a=78..103 の26値の有限則として
+  窓が確定 (全称則ではない)。
 
   **R2 — L6 双重 +6 対**: (73,74), (78,79), (83,84), (88,89), (93,94),
   (98,99) がすべて確定 ((63,64), (68,69) から8連続・5年周期完全維持)。
@@ -82,6 +90,15 @@ K8337 が残した3予測を判定し、さらに先のデータで新しい構�
 (K8325 L3 の最初の反例・構成子でも二重確認)。失敗は {85, 93, 101} の
 3値に限定され、**新則 L3' m(2)(a)=a−5−⌊(a−21)/8⌋** が a=78..103 の
 26値連続で成立。次の停滞予測は 109。
+
+**(1b) L3' の両方向 adjudication (2027-01-01 追記・0225z レーン)**:
+後方 a=45: L3' 予測 37 に対し m(2)(45)=38 が precheck_L45・
+verify_exitL45 の両方で確定 (定理EXITL45-P・K8376・目撃者
+d_37, d_38(4,2) > 0 > d_39(4,2)) — 旧 L3 停滞則の勝利で L3' の
+a < 78 への拡張は否定 (0112z adjudication cc747fb8 の予測どおり)。
+前方 a=116: 反例 (K8340) で停滞は 31 周期へ。a=46 は 46 ≡ 6 mod 8 で
+両 L3 則が 38 で一致し a−7 直線 (39) が初の敗北候補 (predict_L46・
+92d0b6af・先行計算グレード・precheck_L46 で確定予定)。
 
 **(2) L6 双重 +6 対**: (73,74) から (98,99) まで6対連続確定・5年周期
 完全維持 (通算8対)。次は (103,104)。
