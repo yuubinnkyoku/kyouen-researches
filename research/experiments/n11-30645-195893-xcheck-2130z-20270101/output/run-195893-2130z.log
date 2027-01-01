@@ -1,0 +1,22 @@
+# 2130z xcheck run log: n11-30645 195893 (started 21:48:27Z)
+# cmd: node scripts/third_impl.js --lo=1729382259058278400 --hi=65536 --stones=5 --row=195893 --cap=1 --memo-power=22
+# cmd: node scripts/jsreplay.js --exact-replay=input/gate-195893.csv --exact-replay-budget=15000000 --only=5 --memo=22 (x4: g1-g4, 2 parallel)
+# cmd: node scripts/third_impl.js --lo=1729382259058278400 --hi=65536 --stones=5 --legal=99 --row=195893 --cap=15000000 --memo-power=22 (x2: X,Y parallel)
+(node:3796) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+(node:3806) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3808) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+(node:3825) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3827) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3845) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:3847) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
