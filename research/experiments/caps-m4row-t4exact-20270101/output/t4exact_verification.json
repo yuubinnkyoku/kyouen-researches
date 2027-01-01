@@ -1,0 +1,42 @@
+{
+ "all_pass": true,
+ "gates": [
+  {
+   "checks": 4707,
+   "errors": [],
+   "name": "G1-REG"
+  },
+  {
+   "checks": 4609,
+   "errors": [],
+   "name": "G2-BAND"
+  },
+  {
+   "checks": 894,
+   "errors": [],
+   "name": "G3-MID1"
+  },
+  {
+   "checks": 19339,
+   "errors": [],
+   "name": "G4-OUT"
+  },
+  {
+   "checks": 1377,
+   "errors": [],
+   "name": "G5-CENSUS"
+  },
+  {
+   "checks": 8305,
+   "errors": [],
+   "name": "G5X-EXT"
+  },
+  {
+   "checks": 4761,
+   "errors": [],
+   "name": "G6-DKX"
+  }
+ ],
+ "statement": "d_4(0)|(a,v) = 0 <=> 0 <= v <= (a-5)//4; strictly positive outside; all a >= 6, v >= 0",
+ "theorem": "T4-EXACT"
+}
