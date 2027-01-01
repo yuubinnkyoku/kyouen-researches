@@ -1,0 +1,55 @@
+926824 third-party xcheck run log (0720z, 2027-01-01, 0720z long-term lane)
+
+07:44:30Z  target selection: 926824 (ck22 49ba6e10) is the battery's
+           OWNER-PRODUCED key: gate pp1-pp4 and third A/B were all
+           written by the dead 0030z owner's runner r4 (KEY_DONE
+           05:09:05Z, unpublished at the owner's death ~05:13Z) and
+           first published by the 0620z takeover lane after its
+           bridge (b942d3df: 127 main files vs live kit, 125
+           blob-exact + 2 content-verified) and audit (ck22: 31
+           done-keys 30 PASS). A fresh-cold remeasure independently
+           validates the bridge/audit chain for owner-produced rows:
+           if r4's pre-death state or the bridge had corrupted any
+           row, this measurement would diverge.
+           The 0620z lane remains alive (gate60 EXCLUSIVE on 925556);
+           battery kit untouched, no runner launched.
+07:45:00Z  kit setup: engines copied from the sha-verified 926834
+           xcheck kit (same battery MANIFEST pins). Published
+           comparison rows fetched from main: gate-926824.txt
+           (pp1-pp4), third-926824.txt (A,B), legal-926824.txt,
+           done-926824.txt (KEY_DONE capres=15000000 res15=2
+           05:09:05Z).
+           legal probe (third cap=1): derived 112 == published 112
+           (quads=95670; wall 0.01 vs published 0.06 - wall_s
+           excluded from all comparisons).
+07:45-07:49Z  6 measurement passes, 2-parallel rounds, one fresh-cold
+           node process each:
+  x1 @15M  7841201 result=2 wall 78    == published pp1
+  X  @15M  res2 9458647/4592493 ttOv 5264347 clean wall 63.18
+           == published A
+  x2 @15M  7841201 result=2 wall 78    == published pp2
+  Y  @15M  res2 9458647/4592493 ttOv 5264347 clean wall 64.61
+           == published B
+  x3 @15M  7841201 result=2 wall 99    == published pp3
+  x4 @15M  7841201 result=2 wall 99    == published pp4
+
+[verification]
+scripts/xcheck_verify_31764_926824.py (stdlib, fail-closed):
+  G1 legal 112 (derived == published),
+  G2 gate x1-x4 @15M: 4/4 node-exact 7841201 result=2,
+  G3 third X/Y @15M pair-identical (2,9458647,4592493)
+     ttOv 5264347 clean,
+  G4 published cross-comparison: all 4 gate rows and both third rows
+     field-exact vs the published battery rows (tag, wall_s excluded);
+     published A/B pair-identical,
+  G5 no WIN rows.
+Result: XCHECK VERIFY ALL GATES PASS (G1..G5), exit 0.
+6/6 measurement processes node-exact IDENTICAL vs published rows.
+
+[notes]
+- battery kit untouched; no runner launched; the in-flight battery
+  belongs to the 0620z lane.
+- only main-published rows compared (gate/third/legal/done-926824).
+- 11x11 empty board UNKNOWN; no verdicts consumed; all rows remain
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
