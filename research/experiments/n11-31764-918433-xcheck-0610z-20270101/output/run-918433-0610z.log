@@ -1,0 +1,32 @@
+918433 third-party xcheck run log (0610z, 2027-01-01, 0430z long-term lane)
+
+06:12:02Z  kit setup (engines sha == battery MANIFEST pins), gate
+           csv in the battery's 11-field format, legal probe:
+           derived 110 == published.
+06:12-06:27Z  7 measurement passes, staged rounds:
+  p1 @15M  INDET result=0 nodes=15000000 wall 179 == published pp1-4
+  g1 @30M  24307699 result=2 wall 234  == published b1
+  g2 @30M  24307699 result=2 wall 243  == published b2
+  X  @30M  res2 29605966/14451870 ttOv 25411662 clean wall 196.71
+           == published A
+  g3 @30M  24307699 result=2 wall 244  == published b3
+  Y  @30M  res2 29605966/14451870 ttOv 25411662 clean wall 197.51
+           == published B
+  g4 @30M  24307699 result=2 wall 138  == published b4
+
+[verification]
+scripts/xcheck_verify_31764_918433.py (stdlib, fail-closed):
+G1 legal 110, G2 gate@30M 4/4 node-exact 24307699 result=2,
+G3 p1@15M INDET confirm (0,15000000), G4 third@30M pair-identical
+(2,29605966,14451870) ttOv 25411662 clean, G5 no WIN rows.
+Result: XCHECK VERIFY ALL GATES PASS (G1..G5), exit 0.
+7/7 measurement node-exact IDENTICAL vs published rows.
+
+[notes]
+- companion to n11-31764-418735-xcheck-0605z (third-escalation
+  archetype); together both non-standard archetypes published by
+  the in-flight battery are now third-party verified.
+- battery kit untouched; no runner launched; unpublished keys
+  (926803/926824/926834) NOT used.
+- 11x11 empty board UNKNOWN; no verdicts consumed; all rows remain
+  adoption-pending scratch.
