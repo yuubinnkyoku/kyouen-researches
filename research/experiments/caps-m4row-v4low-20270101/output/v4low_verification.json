@@ -6,7 +6,7 @@
     "t1_closed_form_checks": 779
   },
   "g2_nform": {
-    "checks": 1624,
+    "checks": 1856,
     "grid": "a in [8,22] x v in [4,18] + sparse",
     "sparse": [
       [
@@ -97,6 +97,14 @@
         4
       ]
     },
+    "j9": {
+      "const": 252829237248000000,
+      "n_coeffs": 245,
+      "shift": [
+        10,
+        4
+      ]
+    },
     "status": "PASS"
   },
   "g4_gcert": {
@@ -170,6 +178,16 @@
         4
       ]
     },
+    "j9": {
+      "const": 14846197535487295488000000,
+      "m": 1,
+      "n_coeffs_shifted": 478,
+      "scale": 1,
+      "shift": [
+        10,
+        4
+      ]
+    },
     "status": "PASS"
   },
   "g5_census": {
@@ -184,7 +202,7 @@
     }
   },
   "g6_stir": {
-    "checks": 140,
+    "checks": 160,
     "status": "PASS"
   },
   "g7_t2census": {
@@ -200,9 +218,10 @@
     "j=5": "k=a-4, m=1, shift (8,4), cert consts R=3431614464000 G=328926256538112000",
     "j=6": "k=a-5, m=1, shift (8,4), cert consts R=1026962012160000 G=508150925147013120000",
     "j=7": "k=a-6, m=1, shift (8,4), cert consts R=197522841600000 G=529907373460684800000",
-    "j=8": "k=a-7 (a>=9), m=1, shift (9,4), cert consts R=110612791296000000 G=1452949481197928448000000, L_8=696729600 v^7 (v+1)^7, R_8 carries (a-4)(a-5)(a-6)(a-7)"
+    "j=8": "k=a-7 (a>=9), m=1, shift (9,4), cert consts R=110612791296000000 G=1452949481197928448000000, L_8=696729600 v^7 (v+1)^7, R_8 carries (a-4)(a-5)(a-6)(a-7)",
+    "j=9": "k=a-8 (a>=10), m=1, shift (10,4), cert consts R=252829237248000000 G=14846197535487295488000000, L_9=1393459200 v^8 (v+1)^8, R_9 carries (a-4)(a-5)(a-6)(a-7)(a-8)"
   },
-  "statement": "for all integers a >= 9, v >= 4, j in {2,...,8}: d_{a+1-j}(0)|(a,v) > 0 (t=0 column positive at k = a-1, ..., a-7 on the v >= 4 side; for j in {2..7} the claim also holds at a = 8)",
+  "statement": "for all integers a >= 10, v >= 4, j in {2,...,9}: d_{a+1-j}(0)|(a,v) > 0 (t=0 column positive at k = a-1, ..., a-8 on the v >= 4 side; for j in {2..7} the claim also holds at a = 8, and j=8 at a = 9)",
   "status": "ALL PASS",
-  "theorem": "V4-LOW-J2345678"
+  "theorem": "V4-LOW-J23456789"
 }

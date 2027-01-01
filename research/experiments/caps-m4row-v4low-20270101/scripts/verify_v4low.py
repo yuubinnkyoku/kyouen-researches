@@ -1,5 +1,26 @@
 #!/usr/bin/env python3
-"""V4-LOW kit verifier (K8403, fast lane; postscripts 0730z, 0745z, j8).
+"""V4-LOW kit verifier (K8403, fast lane; postscripts 0730z, 0745z, j8, j9).
+
+POSTSCRIPT 4 (j9 fast lane session, same kit): slice j=9 (k=a-8)
+added; the theorem becomes V4-LOW-J23456789. The N-form was derived
+by the same j-generic machinery (derive_j9_main.py: per-v 38-point
+exact linear solve in a, EXP-POLY deg 18, 42 v-values,
+out-of-sample at a in {50,55,60}; per-v solve cache j9_cache.json).
+Engine tie 222/222. Structural: R_9 carries the quintuple
+(a-4)(a-5)(a-6)(a-7)(a-8) -- the a-root law of R_j is now pinned
+for j in {5..9} as prod_{i=4}^{j-1}(a-i) (exact a-roots {4..j-1},
+identity in v; R_2/R_3/R_4 have none), sharpening the postscript-3
+"four consecutive roots" phrasing, which coincides with this law
+only at j=8. D_9 = 2786918400, L_9 = 1393459200 v^8 (v+1)^8, m=1
+(M-DESCENT continues 4,2,1,1,1,1,1,1,1). At (9,4) both shifts have
+negative coefficients (consistent with T1-CLOSED-FORM: at a=9 the
+slice is k=1, zero for v <= 7), but at (10,4), exactly the natural
+domain boundary of the slice (k = a-8 >= 2 iff a >= 10), BOTH
+certificates are all-nonneg with positive constants -- and unlike
+j=8, the DIRECT R_9 shift already works at (10,4). Hence
+JSHIFT[9] = (10,4) and the j=9 claim is universal for a >= 10,
+v >= 4 (for a = 10 the slice is k = 2, consistent with T2-EXACT:
+the band v <= 3 never meets v >= 4). G6 gains S(n+8,n).
 
 POSTSCRIPT 3 (j8 fast lane session, same kit): slice j=8 (k=a-7)
 added; the theorem becomes V4-LOW-J2345678. The N-form was derived
@@ -55,13 +76,14 @@ Verifies, with exact integer arithmetic (stdlib only, fail-closed,
 deterministic, byte-identical rerun), every machine-checkable
 component of:
 
-  Theorem V4-LOW-J2345678 (2-variable universal, seven slices).
-  For all integers a >= 9, v >= 4 and j in {2,3,4,5,6,7,8}:
+  Theorem V4-LOW-J23456789 (2-variable universal, eight slices).
+  For all integers a >= 10, v >= 4 and j in {2,3,4,5,6,7,8,9}:
       d_{a+1-j}(0)|(a,v) > 0.
-  (For j in {2..7} the claim also holds at a = 8, as in the
-  previous V4-LOW-J234567; j=8 needs a >= 9 since k = a-7 >= 2.)
-  I.e. the t=0 column is strictly positive at k = a-1, ..., a-7
-  on every board with v >= 4 -- the first seven slices below the
+  (For j in {2..7} the claim also holds at a = 8, and j=8 at a = 9,
+  as in the previous V4-LOW-J2345678; j=9 needs a >= 10 since
+  k = a-8 >= 2.)
+  I.e. the t=0 column is strictly positive at k = a-1, ..., a-8
+  on every board with v >= 4 -- the first eight slices below the
   band top of Conjecture LOW-DIAG-NONNEG-V4 (K8400), for the
   v >= 4 side.
 
@@ -79,8 +101,9 @@ Proof architecture per j (identical to K8402's V4-DA-POS):
      j=6: L=1451520 v^5 (v+1)^5, analogous
      j=7: L=2903040 v^6 (v+1)^6, analogous
      j=8: L=696729600 v^7 (v+1)^7, analogous
+     j=9: L=1393459200 v^8 (v+1)^8, analogous
   Nhat_j := L_j N_j = (v+1)^a A_j - v^a B_j, where
-     A_j = v^{p_j} R_j  (p = 4, 5, 6, 7, 8, 9, 10 for j = 2..8)
+     A_j = v^{p_j} R_j  (p = 4, 5, 6, 7, 8, 9, 10, 11 for j = 2..9)
      B_j = FACT_j * W_j with
         FACT_2 = (a-1)(v+1)^6
         FACT_3 = (a-2)(a-1)(v-1)(v+1)^7
@@ -89,12 +112,15 @@ Proof architecture per j (identical to K8402's V4-DA-POS):
         FACT_6 = (a-5)(a-4)(a-3)(a-2)(a-1)(v-1)(v+1)^10
         FACT_7 = (a-6)(a-5)(a-4)(a-3)(a-2)(a-1)(v-1)(v+1)^11
         FACT_8 = (a-7)(a-6)(a-5)(a-4)(a-3)(a-2)(a-1)(v-1)(v+1)^12
-     R_6 carries the extra factor pair (a-5)(a-4) and R_7 the triple
-     (a-6)(a-5)(a-4) inside the pinned tables; like R_5's (a-4),
-     these are positive on a >= 8 and the factored R_j shifts
-     all-nonneg at (8,4) directly (G3).
+        FACT_9 = (a-8)(a-7)(a-6)(a-5)(a-4)(a-3)(a-2)(a-1)(v-1)(v+1)^13
+     R_6 carries the extra factor pair (a-5)(a-4), R_7 the triple
+     (a-6)(a-5)(a-4), R_8 the quadruple (a-4)..(a-7) and R_9 the
+     quintuple (a-4)..(a-8) inside the pinned tables; the exact
+     a-root law is R_j = prod_{i=4}^{j-1}(a-i) * (rest) for
+     j in {5..9}, and R_2/R_3/R_4 carry no a-roots.
   (1) R_j > 0 on the slice domain: shifted certificate at
-      JSHIFT[j] = (8,4) for j in {2..7}, (9,4) for j=8;
+      JSHIFT[j] = (8,4) for j in {2..7}, (9,4) for j=8,
+      (10,4) for j=9;
       all-nonneg, const > 0 (G3).
   (2) TRUNC (hand, binomial theorem, omitted terms positive):
       (1+1/v)^a >= sum_{i<=m} C(a,i)/v^i, C(a,i) >= 0.
@@ -103,8 +129,8 @@ Proof architecture per j (identical to K8402's V4-DA-POS):
                 = v^{a-m} G'_m,  G'_m := sum_{i<=m} C(a,i) A_j v^{m-i} - v^m B_j.
   (3) G'_m > 0 on the slice domain: shifted certificate at
       JSHIFT[j] (as in (1)); all-nonneg, const > 0 (G4).
-      m = 2 (j=2), m = 1 (j=3..8).  For j=8 the domain is
-      a >= 9, v >= 4 and m = 1 <= a holds.
+      m = 2 (j=2), m = 1 (j=3..9).  For j=8 the domain is
+      a >= 9, for j=9 it is a >= 10 (v >= 4) and m = 1 <= a holds.
       C(a,2) = a(a-1)/2 is rational, so j=2 uses the scaled integer
       polynomial 2*G'_2.
 
@@ -117,19 +143,20 @@ Gates:
               3*(a-5)*prod_{i=0}^{a-2}(v-i) on a in [6,24] x
               v in [0,40] (per-a polynomial identity: degree a-1
               vs 41 points; hand proof in K8404).
-  G2-NFORM    for j in {2..8}: the identity
+  G2-NFORM    for j in {2..9}: the identity
               L_j * 2 v^2 (v+1)^5 * d_{a+1-j}(0)/(a+1-j)! == Nhat_j(a,v)
               on grid a in [8,22] x v in [4,18] plus sparse points
               (exact Fractions).
-  G3-RCERT    R_2, ..., R_8 shifted at JSHIFT[j] ((8,4) for
-              j in {2..7}, (9,4) for j=8): all coefficients
-              >= 0, pinned positive constant terms.
+  G3-RCERT    R_2, ..., R_9 shifted at JSHIFT[j] ((8,4) for
+              j in {2..7}, (9,4) for j=8, (10,4) for j=9): all
+              coefficients >= 0, pinned positive constant terms.
   G4-GCERT    scaled G'_m constructed from the pinned tables by exact
               integer polynomial arithmetic; identity vs the direct
               TRUNC formula on a degree-sized grid (>= deg+1 points
               per variable, so a per-variable identity proof;
               12x18 for j in {2..5}, 14x18 for j=6, 16x20 for j=7,
-              18x22 for j=8); shifted at JSHIFT[j]: all-nonneg,
+              18x22 for j=8, 20x24 for j=9); shifted at JSHIFT[j]:
+              all-nonneg,
               pinned positive constants.
   G5-CENSUS   unified finite ground truth with the structural
               k-rules: k=0 -> d=0 (board identity, universal);
@@ -141,10 +168,11 @@ Gates:
               [4,15] (includes the a in {6,7} boundary, outside the
               universal claim) plus sparse large points; deep
               j in {8..11}: a in [max(8,j-1),40] x v in [4,10]
-              (finite observation; j=8 with a >= 9, v >= 4 is now
-              covered by the theorem, the rest is ground truth).
+              (finite observation; j=8 with a >= 9 and j=9 with
+              a >= 10, v >= 4 are now covered by the theorem, the
+              rest is ground truth).
   G6-STIR     near-diagonal Stirling sanity (used in the derivation):
-              S(n+2,n), ..., S(n+7,n) closed forms vs
+              S(n+2,n), ..., S(n+8,n) closed forms vs
               exact recurrence, n in [1,20].  (The G2 engine tie is
               the actual correctness anchor; this gate documents the
               derivation.)
@@ -494,12 +522,96 @@ W8_TABLE = [
     ((9, 6), -945), ((9, 7), 135),
 ]
 
+R9_TABLE = [
+    ((0, 0), 6742112993280000), ((0, 1), 6657033948364800), ((0, 2), 29667838840012800), ((0, 3), 93682618741555200),
+    ((0, 4), 79066379943936000), ((0, 5), -42580038677299200), ((0, 6), -117437965605273600), ((0, 7), -86166684411494400),
+    ((0, 8), -31270762826956800), ((0, 9), -5728990121164800), ((0, 10), -421382062080000), ((1, 0), -8436916106035200),
+    ((1, 1), -17143874731376640), ((1, 2), -39118286867005440), ((1, 3), -101357676972933120), ((1, 4), -83581603024896000),
+    ((1, 5), 91594465730150400), ((1, 6), 230283991852646400), ((1, 7), 190589671968768000), ((1, 8), 80732345828843520),
+    ((1, 9), 17744179932979200), ((1, 10), 1604172619284480), ((1, 11), -26484418437120), ((1, 12), -8283472404480),
+    ((2, 0), 4340507242659840), ((2, 1), 13644415938134016), ((2, 2), 23836482004156416), ((2, 3), 42728616109080576),
+    ((2, 4), 22395701791825920), ((2, 5), -97375943621578752), ((2, 6), -214526506915270656), ((2, 7), -197408912628639744),
+    ((2, 8), -97075489471736832), ((2, 9), -25384058633806848), ((2, 10), -2771031889299456), ((2, 11), 90096618599424),
+    ((2, 12), 32566393783296), ((3, 0), -1184191974604800), ((3, 1), -5316739847110656), ((3, 2), -8780999363125248),
+    ((3, 3), -7425997715853312), ((3, 4), 10593422696122368), ((3, 5), 66319721593663488), ((3, 6), 128430250939643904),
+    ((3, 7), 129039233934157824), ((3, 8), 73083185363331840), ((3, 9), 22576507415097600), ((3, 10), 2962383206775552),
+    ((3, 11), -128790123083520), ((3, 12), -56627683745280), ((4, 0), 182195100057600), ((4, 1), 1157233493606400),
+    ((4, 2), 2037270913468416), ((4, 3), -683079775606784), ((4, 4), -10908716943101440), ((4, 5), -32392622721820672),
+    ((4, 6), -56998527758943488), ((4, 7), -61185355486457728), ((4, 8), -39341713648456512), ((4, 9), -14206152319482816),
+    ((4, 10), -2235528848490880), ((4, 11), 101167540978624), ((4, 12), 58326001524160), ((5, 0), -14608561766400),
+    ((5, 1), -135677544099840), ((5, 2), -234909547407360), ((5, 3), 855922559411200), ((5, 4), 4823728109378560),
+    ((5, 5), 12249154126291200), ((5, 6), 20553144863494400), ((5, 7), 23072849233807360), ((5, 8), 16447793379847280),
+    ((5, 9), 6811435736124240), ((5, 10), 1273537903152400), ((5, 11), -46277069950640), ((5, 12), -40058802151680),
+    ((6, 0), 147613777920), ((6, 1), 3251866963968), ((6, 2), -21815603046912), ((6, 3), -339649863373312),
+    ((6, 4), -1505461600341120), ((6, 5), -3762859522809856), ((6, 6), -6310108959054208), ((6, 7), -7319749283297472),
+    ((6, 8), -5623760218151696), ((6, 9), -2598928595337264), ((6, 10), -565819861849488), ((6, 11), 10576113407952),
+    ((6, 12), 19526683271648), ((7, 0), 112405708800), ((7, 1), 1752935841792), ((7, 2), 15214308535296),
+    ((7, 3), 93567944228864), ((7, 4), 370953763236224), ((7, 5), 949079552239552), ((7, 6), 1645816962779968),
+    ((7, 7), 1979068530628160), ((7, 8), 1605739724496344), ((7, 9), 805279065028488), ((7, 10), 198591989625224),
+    ((7, 11), 714317377608), ((7, 12), -7004658995040), ((8, 0), -15792537600), ((8, 1), -343139328000),
+    ((8, 2), -3201764009472), ((8, 3), -18422293780992), ((8, 4), -72053043088640), ((8, 5), -192566723985856),
+    ((8, 6), -353207695372944), ((8, 7), -446530322423864), ((8, 8), -380822209435996), ((8, 9), -203312655829428),
+    ((8, 10), -55223774894000), ((8, 11), -1453712634748), ((8, 12), 1888549149660), ((9, 0), 1083801600),
+    ((9, 1), 32980193280), ((9, 2), 387209625600), ((9, 3), 2517676124160), ((9, 4), 10591892219520),
+    ((9, 5), 30427104607040), ((9, 6), 60180498652800), ((9, 7), 81439021430160), ((9, 8), 73613552277575),
+    ((9, 9), 41558921239605), ((9, 10), 12149491364625), ((9, 11), 561031704965), ((9, 12), -386784117120),
+    ((10, 0), -30965760), ((10, 1), -1711632384), ((10, 2), -28352853504), ((10, 3), -231073560064),
+    ((10, 4), -1128243703040), ((10, 5), -3624271059392), ((10, 6), -7905658144576), ((10, 7), -11673055422944),
+    ((10, 8), -11352875489967), ((10, 9), -6804512340813), ((10, 10), -2107479714461), ((10, 11), -127809162481),
+    ((10, 12), 60297016976), ((11, 1), 37822464), ((11, 2), 1169021952), ((11, 3), 13537538048),
+    ((11, 4), 83281774208), ((11, 5), 314889723072), ((11, 6), 780539026432), ((11, 7), 1284717905408),
+    ((11, 8), 1369217279332), ((11, 9), 881198883564), ((11, 10), 286750421756), ((11, 11), 19338803564),
+    ((11, 12), -7109010240), ((12, 2), -20857344), ((12, 3), -456410624), ((12, 4), -4005400320),
+    ((12, 5), -19152779072), ((12, 6), -56285908448), ((12, 7), -106087112208), ((12, 8), -126555490972),
+    ((12, 9), -88925202516), ((12, 10), -30375608700), ((12, 11), -1940953716), ((12, 12), 623443240),
+    ((13, 3), 6722560), ((13, 4), 112117120), ((13, 5), 765421760), ((13, 6), 2847478400),
+    ((13, 7), 6383721760), ((13, 8), 8749834090), ((13, 9), 6859278270), ((13, 10), 2477587750),
+    ((13, 11), 115358430), ((13, 12), -39419520), ((14, 4), -1375360), ((14, 5), -17864000),
+    ((14, 6), -94637760), ((14, 7), -268078240), ((14, 8), -437514890), ((14, 9), -393480030),
+    ((14, 10), -153023950), ((14, 11), -1713110), ((14, 12), 1698480), ((15, 5), 181888),
+    ((15, 6), 1826496), ((15, 7), 7315008), ((15, 8), 15023884), ((15, 9), 16091748),
+    ((15, 10), 6967668), ((15, 11), -322652), ((15, 12), -44640), ((16, 6), -15120),
+    ((16, 7), -113400), ((16, 8), -324720), ((16, 9), -437040), ((16, 10), -223020),
+    ((16, 11), 28440), ((16, 12), 540), ((17, 7), 720), ((17, 8), 3735),
+    ((17, 9), 6885), ((17, 10), 4545), ((17, 11), -1035), ((18, 8), -15),
+    ((18, 9), -45), ((18, 10), -45), ((18, 11), 15),
+]
+W9_TABLE = [
+    ((0, 0), 69120), ((0, 1), -1797120), ((0, 2), 18524160), ((0, 3), -94694400),
+    ((0, 4), 237703680), ((0, 5), -202106880), ((0, 6), -206530560), ((0, 7), 348364800),
+    ((1, 0), -473952), ((1, 1), 10974912), ((1, 2), -99865344), ((1, 3), 446960256),
+    ((1, 4), -988105920), ((1, 5), 847183872), ((1, 6), 239092224), ((1, 7), -636295296),
+    ((1, 8), 267639072), ((1, 9), -205443264), ((2, 0), 1379704), ((2, 1), -28047632),
+    ((2, 2), 221144512), ((2, 3), -853856288), ((2, 4), 1671132912), ((2, 5), -1481001024),
+    ((2, 6), 197374208), ((2, 7), 595835168), ((2, 8), -569976616), ((2, 9), 249332816),
+    ((3, 0), -2207140), ((3, 1), 38458496), ((3, 2), -258617824), ((3, 3), 863331696),
+    ((3, 4), -1528329096), ((3, 5), 1374770544), ((3, 6), -397386176), ((3, 7), -353892656),
+    ((3, 8), 388798156), ((3, 9), -124926000), ((4, 0), 2075734), ((4, 1), -30534700),
+    ((4, 2), 175614240), ((4, 3), -516055960), ((4, 4), 841337532), ((4, 5), -744184560),
+    ((4, 6), 261596240), ((4, 7), 101494360), ((4, 8), -125094786), ((4, 9), 33751900),
+    ((5, 0), -1166905), ((5, 1), 14566940), ((5, 2), -72972520), ((5, 3), 192907260),
+    ((5, 4), -293103090), ((5, 5), 252993300), ((5, 6), -102739520), ((5, 7), -5762060),
+    ((5, 8), 20615635), ((5, 9), -5339040), ((6, 0), 394387), ((6, 1), -4264848),
+    ((6, 2), 19061252), ((6, 3), -46235448), ((6, 4), 66335010), ((6, 5), -56530152),
+    ((6, 6), 26038628), ((6, 7), -3821832), ((6, 8), -1473437), ((6, 9), 496440),
+    ((7, 0), -79738), ((7, 1), 767912), ((7, 2), -3135568), ((7, 3), 7107672),
+    ((7, 4), -9774900), ((7, 5), 8297448), ((7, 6), -4154432), ((7, 7), 1028488),
+    ((7, 8), -31682), ((7, 9), -25200), ((8, 0), 9360), ((8, 1), -82620),
+    ((8, 2), 315000), ((8, 3), -678600), ((8, 4), 903960), ((8, 5), -761760),
+    ((8, 6), 394920), ((8, 7), -113400), ((8, 8), 12600), ((8, 9), 540),
+    ((9, 0), -585), ((9, 1), 4860), ((9, 2), -17640), ((9, 3), 36540),
+    ((9, 4), -47250), ((9, 5), 39060), ((9, 6), -20160), ((9, 7), 5940),
+    ((9, 8), -765), ((10, 0), 15), ((10, 1), -120), ((10, 2), 420),
+    ((10, 3), -840), ((10, 4), 1050), ((10, 5), -840), ((10, 6), 420),
+    ((10, 7), -120), ((10, 8), 15),
+]
+
 # per-j structure: A_j = v^p * R_j ; B_j = FACT_j(a,v) * W_j
-JP = {2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 7: 9, 8: 10}   # v-power in A_j
+JP = {2: 4, 3: 5, 4: 6, 5: 7, 6: 8, 7: 9, 8: 10, 9: 11}   # v-power in A_j
 JR = {2: R2_TABLE, 3: R3_TABLE, 4: R4_TABLE, 5: R5_TABLE,
-      6: R6_TABLE, 7: R7_TABLE, 8: R8_TABLE}
+      6: R6_TABLE, 7: R7_TABLE, 8: R8_TABLE, 9: R9_TABLE}
 JW = {2: W2_TABLE, 3: W3_TABLE, 4: W4_TABLE, 5: W5_TABLE,
-      6: W6_TABLE, 7: W7_TABLE, 8: W8_TABLE}
+      6: W6_TABLE, 7: W7_TABLE, 8: W8_TABLE, 9: W9_TABLE}
 # FACT_j as (a-poly as (i, c) pairs meaning sum c*a^i), (v-1 exponent), (v+1 exponent)
 JFACT = {2: ([(1, 1), (0, -1)], 0, 6),            # (a-1), (v-1)^0, (v+1)^6
          3: ([(2, 1), (1, -3), (0, 2)], 1, 7),    # (a-2)(a-1)
@@ -508,26 +620,31 @@ JFACT = {2: ([(1, 1), (0, -1)], 0, 6),            # (a-1), (v-1)^0, (v+1)^6
          6: ([(5, 1), (4, -15), (3, 85), (2, -225), (1, 274), (0, -120)], 1, 10),
          7: ([(6, 1), (5, -21), (4, 175), (3, -735), (2, 1624), (1, -1764), (0, 720)], 1, 11),
          8: ([(7, 1), (6, -28), (5, 322), (4, -1960), (3, 6769),
-             (2, -13132), (1, 13068), (0, -5040)], 1, 12)}  # (a-7)..(a-1)
+             (2, -13132), (1, 13068), (0, -5040)], 1, 12),  # (a-7)..(a-1)
+         9: ([(8, 1), (7, -36), (6, 546), (5, -4536), (4, 22449), (3, -67284), (2, 118124), (1, -109584), (0, 40320)], 1, 13)}  # (a-8)..(a-1)
 JL = {2: (12, 1, 1), 3: (24, 2, 2), 4: (2880, 3, 3), 5: (5760, 4, 4),
-      6: (1451520, 5, 5), 7: (2903040, 6, 6), 8: (696729600, 7, 7)}
-JM = {2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1}     # truncation order m
+      6: (1451520, 5, 5), 7: (2903040, 6, 6), 8: (696729600, 7, 7),
+      9: (1393459200, 8, 8)}
+JM = {2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1}     # truncation order m
 # certificate shift point per j: (8,4) for j in {2..7}; the j=8 slice
 # lives at k = a-7 >= 2, i.e. a >= 9, and its R_8 / G'_1 certificates
 # are all-nonnegative exactly from (9,4) (at (8,4) both have negative
-# coefficients; cert_search_j8.py documents the search).
+# coefficients; cert_search_j8.py documents the search); likewise the
+# j=9 slice lives at k = a-8 >= 2, i.e. a >= 10, and its certificates
+# are all-nonnegative exactly from (10,4) (at (9,4) both have negative
+# coefficients; derive_j9_main.py documents the search).
 JSHIFT = {2: (8, 4), 3: (8, 4), 4: (8, 4), 5: (8, 4), 6: (8, 4),
-          7: (8, 4), 8: (9, 4)}
+          7: (8, 4), 8: (9, 4), 9: (10, 4)}
 # R_j shifted-at-JSHIFT[j] pinned constant terms (direct shift, factors
-# kept inside the tables, same structure for all j in {2..8}).
+# kept inside the tables, same structure for all j in {2..9}).
 R_CONST = {2: 3296832, 3: 229090752, 4: 365832460800, 5: 3431614464000,
            6: 1026962012160000, 7: 197522841600000,
-           8: 110612791296000000}
-G_SCALE = {2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1}  # pinned poly = G_SCALE * G'_m
+           8: 110612791296000000, 9: 252829237248000000}
+G_SCALE = {2: 2, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1, 8: 1, 9: 1}  # pinned poly = G_SCALE * G'_m
 G_CONST = {2: 37818326784, 3: 497612160576, 4: 6308757113241600,
            5: 328926256538112000,
            6: 508150925147013120000, 7: 529907373460684800000,
-           8: 1452949481197928448000000}
+           8: 1452949481197928448000000, 9: 14846197535487295488000000}
 
 NFORM_SPARSE = [(30, 4), (30, 10), (40, 6), (60, 4), (60, 20), (100, 4), (80, 12)]
 CENSUS_SPARSE = [(50, 4), (50, 12), (80, 6), (100, 4), (100, 30), (60, 50)]
@@ -679,7 +796,7 @@ def g1_reg(stats):
 def g2_nform(stats):
     n = 0
     pts = [(a, v) for a in range(8, 23) for v in range(4, 19)] + NFORM_SPARSE
-    for j in (2, 3, 4, 5, 6, 7, 8):
+    for j in (2, 3, 4, 5, 6, 7, 8, 9):
         k = j  # a+1-j with a from grid; compute per point
         for (a, v) in pts:
             kk = a + 1 - j
@@ -695,7 +812,7 @@ def g2_nform(stats):
 
 def g3_rcert(stats):
     res = {}
-    for j in (2, 3, 4, 5, 6, 7, 8):
+    for j in (2, 3, 4, 5, 6, 7, 8, 9):
         A, V = JSHIFT[j]
         sh = pshift(from_table(JR[j]), A, V)
         require(all(c >= 0 for c in sh.values()),
@@ -709,7 +826,7 @@ def g3_rcert(stats):
 
 def g4_gcert(stats):
     res = {}
-    for j in (2, 3, 4, 5, 6, 7, 8):
+    for j in (2, 3, 4, 5, 6, 7, 8, 9):
         m = JM[j]
         G = Gpoly(j)
         # identity vs direct TRUNC formula on a degree-sized grid
@@ -822,7 +939,12 @@ def g6_stir(stats):
         num7 = (p ** 2 * (p + 1) ** 2 * (p + 2) * (p + 3) * (p + 4) * (p + 5)
                 * (p + 6) * (p + 7) * (9 * p ** 4 + 54 * p ** 3 + 51 * p ** 2 - 58 * p + 16))
         require(num7 // 5806080 == S_exact(p + 7, p), "G6: S(n+7,n) at n=%d" % p)
-        n += 7
+        num8 = (p * (p + 1) * (p + 2) * (p + 3) * (p + 4) * (p + 5) * (p + 6)
+                * (p + 7) * (p + 8)
+                * (135 * p ** 7 + 1260 * p ** 6 + 3150 * p ** 5 + 840 * p ** 4
+                   - 2345 * p ** 3 + 540 * p ** 2 + 404 * p - 144))
+        require(num8 // 1393459200 == S_exact(p + 8, p), "G6: S(n+8,n) at n=%d" % p)
+        n += 8
     stats["g6_stir"] = {"checks": n, "status": "PASS"}
 
 
@@ -858,11 +980,12 @@ def g7_t2census(stats):
 
 
 def main():
-    stats = {"theorem": "V4-LOW-J2345678",
-             "statement": ("for all integers a >= 9, v >= 4, j in {2,...,8}: "
+    stats = {"theorem": "V4-LOW-J23456789",
+             "statement": ("for all integers a >= 10, v >= 4, j in {2,...,9}: "
                            "d_{a+1-j}(0)|(a,v) > 0 (t=0 column positive at "
-                           "k = a-1, ..., a-7 on the v >= 4 side; for j in "
-                           "{2..7} the claim also holds at a = 8)"),
+                           "k = a-1, ..., a-8 on the v >= 4 side; for j in "
+                           "{2..7} the claim also holds at a = 8, and j=8 "
+                           "at a = 9)"),
              "slices": {"j=2": "k=a-1, m=2, shift (8,4), cert consts R=3296832 G=37818326784 (2*v^2*G)",
                         "j=3": "k=a-2, m=1, shift (8,4), cert consts R=229090752 G=497612160576",
                         "j=4": "k=a-3, m=1, shift (8,4), cert consts R=365832460800 G=6308757113241600",
@@ -872,7 +995,11 @@ def main():
                         "j=8": "k=a-7 (a>=9), m=1, shift (9,4), cert consts "
                                "R=110612791296000000 G=1452949481197928448000000, "
                                "L_8=696729600 v^7 (v+1)^7, R_8 carries "
-                               "(a-4)(a-5)(a-6)(a-7)"},
+                               "(a-4)(a-5)(a-6)(a-7)",
+                        "j=9": "k=a-8 (a>=10), m=1, shift (10,4), cert consts "
+                               "R=252829237248000000 G=14846197535487295488000000, "
+                               "L_9=1393459200 v^8 (v+1)^8, R_9 carries "
+                               "(a-4)(a-5)(a-6)(a-7)(a-8)"},
              "engine": "identical to K8400/K8401/K8402 kit engine",
              }
     gates = [g1_reg, g2_nform, g3_rcert, g4_gcert, g5_census, g6_stir,

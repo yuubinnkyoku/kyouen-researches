@@ -281,3 +281,65 @@ FAIL; G_CONST8 +1 => G4 FAIL; FACT_8 coefficient 6769→6768 => G2
 FAIL; L_8 exponent (7,7)→(7,6) => G2 FAIL; dropped R8 monomial =>
 G2 FAIL; JSHIFT[8] (9,4)→(8,4) => G3 FAIL (negative coefficient —
 confirming the (9,4) boundary is genuinely necessary).
+
+## Postscript 4 (0745z fast lane, continued): slice j=9 (k=a-8) — Theorem V4-LOW-J9
+
+`scripts/verify_v4low.py` extended in place again (same file, same
+conventions; all previously published gates for j in {2..8} are
+unchanged and still pass). The theorem is now V4-LOW-J23456789.
+
+**Theorem V4-LOW-J9 (2-variable universal)**: for all integers
+`a >= 10`, `v >= 4`: `d_{a-8}(0)|(a,v) > 0`. With K8402 (j=1) and the
+earlier slices, the t=0 column is now strictly positive on
+`k in {a-8, ..., a}` — nine slices of LOW-DIAG-NONNEG-V4 (K8400) on
+the v >= 4 side (j=9 needs `a >= 10` since its slice is
+`k = a-8 >= 2`; for j in {2..7} the claim also holds at a = 8, and
+j=8 at a = 9, as before).
+
+Derivation: the j-generic EXP-POLY machinery (derive_j9_main.py:
+per-v 38-point exact linear solve at degree 18, 42 v-values,
+out-of-sample a in {50,55,60}; per-v solve cache j9_cache.json so the
+run resumes after timeouts). Engine tie 222/222.
+
+Structure (j-patterns continue): `p_9 = 11` (`p_j = j+2`),
+`FACT_9 = prod_{i=1}^{8}(a-i) * (v-1)(v+1)^13`,
+`L_9 = 1393459200 v^8 (v+1)^8` (`D_9 = 2786918400 = 2 D_8`), the
+`L_j = (D_j/2) v^{j-1}(v+1)^{j-1}` pattern continues. `R_9`: 207
+monomials (a-deg 18, v-deg 12); `W_9`: 106 monomials (a-deg 10,
+v-deg 9). Both pinned as integer tables inside the verifier.
+
+**Structural discovery — the R_j a-root law**: R_9 carries
+`(a-4)(a-5)(a-6)(a-7)(a-8)` — five consecutive roots. Exact checks on
+the pinned tables (as identities in v) give a-roots exactly {4} for
+R_5, {4,5} for R_6, {4,5,6} for R_7, {4,5,6,7} for R_8 and
+{4,5,6,7,8} for R_9, with NO a-roots for R_2/R_3/R_4. So the law is
+`R_j = prod_{i=4}^{j-1}(a-i) * (rest)`, sharpening the postscript-3
+"four consecutive roots ending at j-1" phrasing, which coincides with
+this law only at j=8.
+
+Certificates: at (9,4) both direct shifts have negative coefficients
+(R_9: 25, G'_1: 43; consistent with T1-CLOSED-FORM — at a=9 the slice
+is k=1, zero for v <= 7, and indeed both shifted constants vanish),
+but at (10,4) — exactly the natural domain boundary
+(k = a-8 >= 2 iff a >= 10) — BOTH certificates are all-nonneg, and
+unlike j=8 the DIRECT R_9 shift already works:
+`R_9` shifted (10,4): 245 coeffs, 0 negative, const
+252,829,237,248,000,000; `G'_1` (m=1) shifted (10,4): 478 coeffs,
+0 negative, const 14,846,197,535,487,295,488,000,000. Hence
+`JSHIFT[9] = (10,4)`, m=1 (M-DESCENT 4,2,1,1,1,1,1,1,1). Consistency:
+at a = 10 the slice is k = 2 and the T2-EXACT band (K8409) is v <= 3,
+which never meets v >= 4.
+
+New/extended gates: G2 1856 (eight slices), G3/G4 with j=9 entries
+(G4 identity grid 20x24 for j=9; certificate shift points are
+per-j via JSHIFT), G5 census unchanged (its deep j in {8..11} rows
+already cover j=9; the a >= 10, v >= 4 part is now theorem-covered,
+a in {8,9} remains structural ground truth), G6 gains S(n+8,n) =
+n(n+1)...(n+8)(135n^7+1260n^6+3150n^5+840n^4-2345n^3+540n^2+404n-144)
+/1393459200, G7 unchanged.
+
+Verifier: ALL PASS ~5.2 s, 7 gates, deterministic byte-identical rerun
+(md5 confirmed). Tamper tests (10, all fail-closed, observed):
+R9 coeff +1; W9 coeff +1; JSHIFT[9] to (9,4); R_CONST[9] +1;
+G_CONST[9] +1; FACT_9 exponent 13 to 12; L_9 constant +1; JM[9] to 2;
+S(n+8,n) constant term -144 to -145; JP[9] to 10.
