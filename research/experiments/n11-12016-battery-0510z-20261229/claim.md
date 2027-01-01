@@ -1629,6 +1629,32 @@ owner's exclusive right.
   adoption-pending scratch; WIN/LOSS adjudication is the chain
   owner's exclusive right.
 
+## TAKEOVER20 evidence (0115z long-term lane, 2027-01-01 01:31Z)
+
+- Functional re-bridge from main alone complete: 187/187 files
+  git-blob-SHA-1-exact (171 raws [done 56 + gate 57 + third 56 +
+  raw-k18cal pair 2] + scripts 9 + input 2 + root 5; per-file
+  name+git-blob-SHA-1 verified against the main listing). Pins
+  re-verified: jsreplay 845856175d / third_impl 08ea958ff5 /
+  k18.csv ece228430f / keys-12016 0417ff4f.
+- k18cal RECOVERY66 bracket PASS 01:26:58Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 (wall 14s/14s); third 3,206,199 /
+  1,825,665 ttOv=66,792 clean, identical to every prior bracket.
+  Rows appended to the raw-k18cal pair (k18cal-recovery66-0115z.log,
+  republished with the evidence commit 263dc03a).
+- Fixed audit 56/56 PASS 0 FAIL (audit-takeover20-0115z.log);
+  REMAINING 7: 408915 402458 394265 382913 368312 347542 54905.
+- Runner r29 launched 01:28:05Z (pid 15893, maxpar 2, budget
+  100000s, STOP_AT_WIN, setsid detached; 408915 third-phase resume
+  + 402458 cold first). 408915 reuses the published gate rows (15M
+  pp1-pp4 INDET + 30M b1-b4 node-exact 27,139,540 result=2) via
+  skip-grep; its third A/B + A30/B30 @30M and supp60 A60/B60 @60M
+  cold re-measures must reproduce the lost r24/r27/r28 in-flight
+  observations (all-INDET 30,000,001 runlimit:cap node-exact
+  15,205,226 quadruple-identical; A60/B60 result=2 node-exact
+  32,746,056 pair-identical) as cross-wave witnesses per the stake
+  disclosure. Legal probes derived 107/102 == expected (both PASS).
+
 ## Checkpoint 37 (0115z long-term lane, 2027-01-01 01:38Z)
 
 57/63 done, fixed audit 57 PASS 0 FAIL (audit-ck37-0115z.log). New:
