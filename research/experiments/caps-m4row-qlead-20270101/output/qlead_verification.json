@@ -1,0 +1,48 @@
+{
+ "theorem": "Q-LEAD",
+ "statement": "for all integers t >= 1 and all integers a: x^t coeff of Q_poly(a,t) is 0 and [v^(t-1)] Q_poly(a,t) = 3 t^t (a-5); deg = t-1 iff a != 5",
+ "all_pass": true,
+ "gates": [
+  {
+   "name": "G1-FACTOR",
+   "checks": 2969,
+   "errors": []
+  },
+  {
+   "name": "G2-LEAD",
+   "checks": 1188,
+   "errors": []
+  },
+  {
+   "name": "G3-VIETA",
+   "checks": 445,
+   "errors": []
+  },
+  {
+   "name": "G4-XT",
+   "checks": 90,
+   "errors": []
+  },
+  {
+   "name": "G5-ASSEMBLY",
+   "checks": 86,
+   "errors": []
+  },
+  {
+   "name": "G6-TIE",
+   "checks": 180,
+   "errors": []
+  },
+  {
+   "name": "G7-CLOSED",
+   "checks": 1068,
+   "errors": []
+  },
+  {
+   "name": "G8-SMALLT",
+   "checks": 250,
+   "errors": []
+  }
+ ],
+ "total_checks": 6276
+}
