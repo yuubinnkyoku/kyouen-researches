@@ -1,0 +1,10 @@
+# 2330z xcheck run log: n11-30645 901876 (started 23:33Z)
+# cmd: node scripts/third_impl.js --lo=1152921506754854912 --hi=98304 --stones=5 --row=901876 --cap=1 --memo-power=22
+# cmd: node scripts/jsreplay.js --exact-replay=input/gate-901876.csv --exact-replay-budget=15000000 --only=5 --memo=22 (x4: g1-g4, 2 parallel)
+# cmd: node scripts/third_impl.js --lo=1152921506754854912 --hi=98304 --stones=5 --legal=105 --row=901876 --cap=15000000 --memo-power=22 (x2: X,Y parallel)
+# engine pins sha256-verified before run: jsreplay.js 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df, third_impl.js 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+# legal probe: derived 105 (0.02s)
+# gate g1-g4 @15M: 4/4 node-exact 3689047 result=2 (wall 50/51/54/54s, 2 parallel batches)
+# third X/Y @15M: pair-identical result=2 expansion=4254251 ttHits=2329081 ttOverwrites=406693 clean (33.73s/33.95s)
+# total wall ~2m22s (single host, 2-way parallel within each stage)
+# verify G1..G5 ALL PASS first run; tamper 4/4 fail-closed (T1 gate nodes -> G2, T2 third result -> G3, T3 legal derived -> G1, T4 published pp1 nodes -> G5); restore byte-identical (mv); clean rerun ALL PASS exit 0
