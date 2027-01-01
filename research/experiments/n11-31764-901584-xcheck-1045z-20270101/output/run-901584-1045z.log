@@ -1,0 +1,17 @@
+RUN_START 901584 xcheck 1045z 11:07:39Z
+LEGAL done 11:07:39Z
+third,901584,5,-1,98,0,2,0,0.01,1152921504606848000,134316032,runlimit:cap,quads=95670,ttOverwrites=0,memoPower=22
+G1 done 11:08:21Z
+G2 done 11:09:04Z
+G3 done 11:09:50Z
+G4 done 11:10:32Z
+X done 11:10:59Z
+Y done 11:11:26Z
+RUN_END 11:11:26Z
+TAMPER 1 gate g1 nodes 7574845->7574846: verify exit 1 (fail-closed) ; restored identical
+TAMPER 2 third X result 2->1: verify exit 1 (fail-closed) ; restored identical
+TAMPER 3 legal 98->97: verify exit 1 (fail-closed) ; restored identical
+TAMPER 4 published pp1 nodes 7574845->7574846: verify exit 1 (fail-closed) ; restored identical
+TAMPER 5 prior30409 pp1 nodes 7574845->7574846: verify exit 1 (fail-closed) ; restored identical
+VERIFY clean re-run after restore: exit 0
+XCHECK VERIFY ALL GATES PASS (G1..G6)
