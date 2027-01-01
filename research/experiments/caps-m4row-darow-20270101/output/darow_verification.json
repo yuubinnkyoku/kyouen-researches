@@ -1,0 +1,30 @@
+{
+ "kit": "caps-m4row-darow-20270101",
+ "gates": {
+  "G1": "PASS (944 checks)",
+  "G2": "PASS (468 checks)",
+  "G3": "PASS (56 checks)",
+  "G4": "PASS (866 checks)",
+  "G5": "PASS (87 checks)",
+  "G6": "PASS (288 checks)",
+  "G7": "PASS (51 checks)",
+  "G8": "PASS (1014 checks)"
+ },
+ "tamper": {
+  "engine_t3v": "detected",
+  "s3_shift": "detected",
+  "t_shift": "detected",
+  "ca_v3": "detected",
+  "v1_quad": "detected",
+  "stir_c": "detected",
+  "pert_t4": "detected"
+ },
+ "ok": true,
+ "claims": {
+  "DA-ROW-CLOSED": "explicit closed form of the k=a diagonal row d_a(0)|(a,v) = a!(e_a(v) + (a(a+1)/2)c_a(v)) for ALL a >= 5, all integer v (G1 engine tie 962+8 boards incl. (200,5); G6 per-term pins). Hand proof: STIR-TOP2 + degree pairing.",
+  "STIR-TOP2": "Delta^a P(0) = a!([t^a]P + C(a+1,2)[t^{a+1}P) for any poly of degree <= a+1 (G5, 87 deterministic cases incl. deg-a and annihilation deg-(a-1) cases).",
+  "DA-V1-NEG": "d_a(0)|(a,1) = -a!(2^(a-5)(3a^2-7a+28)+2a) < 0 for all a >= 5 (G2: collapse identity a in [5,200], engine tie a in [5,80], discriminant -287 < 0). a in {2,3,4}: -18/-48/-768 (K8425 corner, G7). NEW: closes the last uncovered cell family of the diagonal row (K8402 DA-SIGN-COMPLETE covers v >= 2 only).",
+  "DA-ROW-COMPLETE": "unified classification of the k=a row for ALL a >= 2, v >= 0: zero at v=0, negative iff 1 <= v <= v+(a), v+ = 1,1,INF,INF,7,4,3,3,3,... (G8 census a in [2,40] x v in [0,25]; v=1 this work, v >= 2 K8402 + K8425 corner).",
+  "K8402-TIE": "closed form reproduces K8402's pinned exception values ((6,2..7),(7,2..4)) and full v >= 2 sign classification (G4, 975 checks)."
+ }
+}
