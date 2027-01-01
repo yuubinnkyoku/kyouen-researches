@@ -4,7 +4,7 @@ Seventh third-party (cross-lane) REMEASURE-type xcheck of the
 n11-30645 battery (u63 rank 249, 63-key STOP_AT_WIN battery,
 experiment dir
 research/experiments/n11-30645-battery-1950z-20261231/): 901876
-(ck9 era, done 2026-12-31T16:22:48Z, standard @15M archetype:
+(ck9 era, done 2027-01-01T16:22:48Z, standard @15M archetype:
 gate 4/4 resolve at 15M, third at 15M, no escalation, LOSS(2)).
 Fourth-lightest published key of the battery (gate nodes
 3,689,047). key_lo 1152921506754854912; key_hi 98304; legal 105;
