@@ -1,0 +1,29 @@
+# run-120886-1330z.log -- 1330z long-term lane, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 120886
+# (ck36 b3efde89 + ck36b 5c215d4e provenance, done 13:13:40Z;
+# single-service {31764}, FIRST takeover2 (r11) produced key xcheck).
+# Host: 2-core sandbox, node, 2-way parallel grouping per stage
+# pair; 3.9M-node gate key measured with g2/g3 and X/g4 pairs in
+# parallel bash calls.
+RUN_START 120886 xcheck 1330z 13:28:01Z
+STAGE_DONE 120886 legal - 13:28:01Z
+STAGE_DONE 120886 gate g1 13:28:22Z
+STAGE_DONE 120886 gate g2 13:29:11Z
+STAGE_DONE 120886 gate g3 13:29:12Z
+STAGE_DONE 120886 third X 13:29:44Z
+STAGE_DONE 120886 gate g4 13:29:49Z
+STAGE_DONE 120886 third Y 13:30:04Z
+RUN_END 120886 13:30:04Z
+# wall_s: gate g1 20 / g2 43 / g3 44 / g4 37; third X 31.63 / Y 14.10
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 3937420->3937421: FAIL, restored
+TAMPER T2 third X result 2->1: FAIL, restored
+TAMPER T3 legal derived 102->101: FAIL, restored
+TAMPER T4 published pp1 nodes 3937420->3937421: FAIL, restored
+# T3 note: the first T3 attempt used a sed that collided with the
+# tamper tooling (python regex NoneType after the sed had already
+# corrupted the legal value); fail-closed was still observed. T3 was
+# re-tested cleanly as T3b (targeted derived 102->101 field edit):
+TAMPER T3b legal derived 102->101 (clean re-test): FAIL G1, restored
+RESTORE byte-identical (cp from pre-tamper measurement copies)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
