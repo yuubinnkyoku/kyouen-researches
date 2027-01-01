@@ -1,0 +1,18 @@
+RUN_START 872738 xcheck 1120z 11:31:19Z
+LEGAL done 11:31:20Z
+G1 done 11:33:29Z
+G2 done 11:33:32Z
+G3 done 11:35:52Z
+G4 done 11:35:54Z
+Y done 11:37:20Z
+X done 11:37:20Z
+RUN_END 11:37:20Z
+NOTE: the 1045z lane published its own 872738 xcheck (954799dc,
+11:27:51Z) BEFORE this lane's measurement started (11:31:19Z); this
+kit is therefore an INDEPENDENT SECOND-LANE confirmation, not a race.
+TAMPER 1 gate g1 nodes +1: verify exit 1 (fail-closed) ; restored identical
+TAMPER 2 third X result 2->1: verify exit 1 (fail-closed) ; restored identical
+TAMPER 3 legal 110->109: verify exit 1 (fail-closed) ; restored identical
+TAMPER 4 published pp1 nodes +1: verify exit 1 (fail-closed) ; restored identical
+VERIFY clean re-run after restore: exit 0
+XCHECK VERIFY ALL GATES PASS (G1..G5)
