@@ -1,0 +1,179 @@
+{
+ "kit": "verify_rawstep3_b0allm_m1316",
+ "theorems": [
+  "RAW-STEP-3-B0-ALLM",
+  "ANCHOR-ALLM",
+  "RAW-STEP-3-M13",
+  "RAW-STEP-3-M14",
+  "RAW-STEP-3-M15",
+  "RAW-STEP-3-M16"
+ ],
+ "claims": {
+  "b0_allm": "s3 > (M+4)*s2 for all M >= 9, v >= 2, 0 <= c <= min(v, M-1-3v)",
+  "anchor_allm": "s3(2,2) > (M+4)*s2(2,2) for M = 0 and all M >= 3; fails at M in {1,2} (not the worst point)"
+ },
+ "part_a_gates": {
+  "A1-B0STRUCT": 7840,
+  "A2-LEMF": 1895,
+  "A3-LEMG": 875,
+  "A4-FINAL1D": 595,
+  "A5-ANCHORCF": 49,
+  "A6-SMALLM": 9,
+  "A7-B0CONSEQ": 872,
+  "A8-CORNERS": 314
+ },
+ "slices": {
+  "13": {
+   "anchor": {
+    "num": 41046651,
+    "den": 5599660,
+    "v": 2,
+    "c": 2,
+    "a": 40
+   },
+   "uniform_ratio": {
+    "num": 697793067,
+    "den": 5599660
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 4104,
+    "G4-RMONO": 4182,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 88929258879378677760000,
+    "psi2_quadrant_nz": 153,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 5560743619998373847040000,
+    "psi3_quadrant_nz": 171,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 89303679886268590718976000000,
+    "delta_quadrant_nz": 630,
+    "d_exact_deg": 53,
+    "d_exact_b0": 39613836731583936318399253084228237280989567703022693828927891036909209439436800000000000,
+    "psi2_strip_b0": 493705319333094353092608000,
+    "psi3_strip_b0": 54284411748684054017912832000
+   }
+  },
+  "14": {
+   "anchor": {
+    "num": 5671505,
+    "den": 687159,
+    "v": 2,
+    "c": 2,
+    "a": 43
+   },
+   "uniform_ratio": {
+    "num": 102087090,
+    "den": 687159
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 4178,
+    "G4-RMONO": 4328,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 6390778014579002204160000,
+    "psi2_quadrant_nz": 171,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 425732186747627744624640000,
+    "psi3_quadrant_nz": 190,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 27326926045198188760006656000000,
+    "delta_quadrant_nz": 703,
+    "d_exact_deg": 56,
+    "d_exact_b0": 102513651243039804441857097285875216747354145231396892044974062654149183965123680665600000000000,
+    "psi2_strip_b0": 59538295322369600843538432000,
+    "psi3_strip_b0": 6949837191271241340937543680000
+   }
+  },
+  "15": {
+   "anchor": {
+    "num": 28806401,
+    "den": 3120480,
+    "v": 2,
+    "c": 2,
+    "a": 46
+   },
+   "uniform_ratio": {
+    "num": 547321619,
+    "den": 3120480
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 4256,
+    "G4-RMONO": 4482,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 483834594368271729623040000,
+    "psi2_quadrant_nz": 190,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 34202397263089372083486720000,
+    "psi3_quadrant_nz": 210,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 9345808707457780555922276352000000,
+    "delta_quadrant_nz": 780,
+    "d_exact_deg": 59,
+    "d_exact_b0": 310372089021396719625632211441312347457711352287222790038870061349012192517497872535519232000000000000,
+    "psi2_strip_b0": 7570395896803128500284293120000,
+    "psi3_strip_b0": 934952753858834963788405309440000
+   }
+  },
+  "16": {
+   "anchor": {
+    "num": 464681,
+    "den": 45274,
+    "v": 2,
+    "c": 2,
+    "a": 49
+   },
+   "uniform_ratio": {
+    "num": 9293620,
+    "den": 45274
+   },
+   "gates": {
+    "G1-REG": 2542,
+    "G2-CF": 1740,
+    "G3-POS": 4338,
+    "G4-RMONO": 4644,
+    "G5-VMONO": 228,
+    "G6-FINAL": 7123,
+    "G7-CONSEQ": 4696
+   },
+   "certificates": {
+    "psi2_quadrant_e0": 1,
+    "psi2_quadrant_b00": 38501975427017026973368320000,
+    "psi2_quadrant_nz": 210,
+    "psi3_quadrant_e0": 1,
+    "psi3_quadrant_b00": 2878160863896220440880742400000,
+    "psi3_quadrant_nz": 231,
+    "delta_quadrant_e0": 0,
+    "delta_quadrant_b00": 3551407308833956611250465013760000000,
+    "delta_quadrant_nz": 861,
+    "d_exact_deg": 62,
+    "d_exact_b0": 1091390467822854999292292496395668098369632822991279450205695984275035776885582013136828891136000000000000000,
+    "psi2_strip_b0": 1012438732765789522604134563840000,
+    "psi3_strip_b0": 131891070199496525073450130636800000
+   }
+  }
+ },
+ "total_checks": 112277,
+ "failures": 0,
+ "all_gates_pass": true,
+ "elapsed_seconds": 52.45
+}
