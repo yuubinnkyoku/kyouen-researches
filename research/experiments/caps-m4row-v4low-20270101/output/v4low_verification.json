@@ -1,0 +1,97 @@
+{
+  "engine": "identical to K8400/K8401/K8402 kit engine",
+  "g1_reg": {
+    "checks": 320,
+    "status": "PASS"
+  },
+  "g2_nform": {
+    "checks": 696,
+    "grid": "a in [8,22] x v in [4,18] + sparse",
+    "sparse": [
+      [
+        30,
+        4
+      ],
+      [
+        30,
+        10
+      ],
+      [
+        40,
+        6
+      ],
+      [
+        60,
+        4
+      ],
+      [
+        60,
+        20
+      ],
+      [
+        100,
+        4
+      ],
+      [
+        80,
+        12
+      ]
+    ],
+    "status": "PASS"
+  },
+  "g3_rcert": {
+    "j2": {
+      "const": 3296832,
+      "n_coeffs": 28
+    },
+    "j3": {
+      "const": 229090752,
+      "n_coeffs": 47
+    },
+    "j4": {
+      "const": 365832460800,
+      "n_coeffs": 70
+    },
+    "status": "PASS"
+  },
+  "g4_gcert": {
+    "j2": {
+      "const": 37818326784,
+      "m": 2,
+      "n_coeffs_shifted": 73,
+      "scale": 2
+    },
+    "j3": {
+      "const": 497612160576,
+      "m": 1,
+      "n_coeffs_shifted": 94,
+      "scale": 1
+    },
+    "j4": {
+      "const": 6308757113241600,
+      "m": 1,
+      "n_coeffs_shifted": 138,
+      "scale": 1
+    },
+    "status": "PASS"
+  },
+  "g5_census": {
+    "checks": 918,
+    "deep_checks_j5to8": 924,
+    "deep_structural_zeros_k1": 3,
+    "grid": "a in [6,30] x v in [4,15] + sparse; deep j in [5,8] a in [8,40] x v in [4,10]",
+    "status": "PASS"
+  },
+  "g6_stir": {
+    "checks": 80,
+    "status": "PASS"
+  },
+  "slices": {
+    "j=2": "k=a-1, m=2, cert consts R=3296832 G=37818326784 (2*v^2*G)",
+    "j=3": "k=a-2, m=1, cert consts R=229090752 G=497612160576",
+    "j=4": "k=a-3, m=1, cert consts R=365832460800 G=6308757113241600"
+  },
+  "statement": "for all integers a >= 8, v >= 4, j in {2,3,4}: d_{a+1-j}(0)|(a,v) > 0 (t=0 column positive at k = a-1, a-2, a-3 on the v >= 4 side)",
+  "status": "ALL PASS",
+  "theorem": "V4-LOW-J234"
+}
