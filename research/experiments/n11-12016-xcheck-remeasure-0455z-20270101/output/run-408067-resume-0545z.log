@@ -1,0 +1,51 @@
+408067 remeasure resume log (0545z, 2027-01-01, 0430z long-term lane)
+
+[previous incarnation, before env-death #5]
+05:26:41Z  launch: legal probe + gate x1-x4 @15M + third X/Y @15M
+           (worker A), third X30/Y30 @30M (worker B).
+~05:32Z    sandbox environment reset (Koyeb sync failure, env-death #5)
+           killed both workers. Lost: run-gate-408067.log,
+           run-third-408067.log (progress logs, never synced).
+           Survived (synced before reset, verified complete untorn
+           blocks this session before reuse):
+             legal-408067.txt          derived 104 == expected
+             gate x1  @15M             12935370 result=2 wall 177
+             third X  @15M             INDET 15000001 ttHits 7810364
+             third Y  @15M             INDET 15000001 ttHits 7810364
+             third X30 @30M            res2 15243563/7949327 clean
+
+[resume, this incarnation]
+05:35Z     attempt 1: nohup background workers do NOT survive across
+           bash calls in this sandbox (process lesson; killed at call
+           return). Collateral: a mis-grouped parallel launch left the
+           gate x2 pass running to completion inside the call
+           (tmp-x2.txt, complete block with replay_done present,
+           12935370 result=2 wall 75) - verified and appended.
+05:37-05:40Z  gate x3 + x4 run in-call parallel (independent node
+           processes, separate tmp files then appended):
+           x3 12935370 result=2 wall 167, x4 12935370 result=2 wall 167.
+05:41:43Z   third Y30 @30M in-call: res2 15243563/7949327 clean
+           wall 47.44, pair-identical to X30, node-exact vs
+           published B30.
+
+[verification]
+scripts/xcheck_verify_12016.py extended with G10-G13 (408067 both
+tiers), all published expectations embedded from the canonical
+rows fetched from main this session
+(n11-12016-battery-0510z-20261229/output/raw/{gate,third}-408067.txt):
+  G10 gate x1-x4 @15M 4/4 node-exact 12935370 result=2
+  G11 third X/Y @15M pair-identical result=0 INDET expansion=15000001
+      ttHits=7810364 ttOverwrites=10805687 runlimit:cap
+  G12 third X30/Y30 @30M pair-identical result=2 15243563/7949327
+      ttOverwrites=11049259 clean
+  G13 legal 104, no WIN rows
+Result: XCHECK VERIFY ALL GATES PASS (G1..G13), exit 0.
+
+[notes]
+- wall_s varies 47-300s across passes (shared-infra load); wall_s is
+  excluded from all node-exact comparisons (tag and wall_s only).
+- 408067 is the only 12016 key with an INDET 15M third tier whose
+  deciding tier sits at 30M; both tiers re-measured (unlike 408915
+  where only the deciding tiers were re-measured).
+- 11x11 empty board UNKNOWN; no verdicts consumed; all rows remain
+  adoption-pending scratch.

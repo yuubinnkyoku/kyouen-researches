@@ -85,6 +85,48 @@ Six further independent node processes reproduce the deep-trap
 deciding evidence node-for-node. Verifier extended to G1..G9,
 ALL GATES PASS (exit 0).
 
+## Extension (0545z): 408067 third-escalation, BOTH tiers
+
+The battery's third-escalation key - 408067 (key
+1153062379534155776:33, legal 104), the only key whose 15M third
+tier is INDET (cap-hit) with the deciding tier at 30M - was added
+as a full two-tier remeasure. Unlike 408915 (deciding tiers only),
+here BOTH the INDET 15M tier and the deciding 30M tier were
+re-measured:
+
+- legal probe: derived 104 == published.
+- gate x1-x4 @15M fresh-cold (4 independent node processes):
+  4/4 node-exact 12,935,370 result=2 == published pp1-pp4.
+- third X/Y @15M (2 independent node processes): pair-identical
+  result=0 (RUNLIMIT cap) expansion=15,000,001 ttHits=7,810,364,
+  ttOverwrites 10,805,687, runlimit:cap == published A/B. The
+  cap-hit tier itself reproduces node-for-node, not just the
+  deciding tier.
+- third X30/Y30 @30M (2 independent node processes):
+  pair-identical result=2 expansion=15,243,563 ttHits=7,949,327,
+  ttOverwrites 11,049,259, clean == published A30/B30.
+
+Eight further independent node processes reproduce both the INDET
+tier and the deciding tier node-for-node. Verifier extended to
+G1..G13, ALL GATES PASS (exit 0). Kit total: 26 fresh measurement
+node processes across four keys, 26/26 node-exact vs the published
+12016 rows.
+
+### Execution incident disclosure (env-death #5)
+
+The original 05:26:41Z launch was killed by a sandbox environment
+reset (~05:32Z, Koyeb sync failure) after legal, gate x1, third
+X/Y @15M and X30 had completed; those rows synced before the
+reset and were verified as complete untorn blocks before reuse
+(see output/run-408067-resume-0545z.log). The remaining passes
+(gate x2-x4, third Y30) were re-run 05:37-05:41Z; one gate pass
+(x2) completed inside a mis-grouped parallel launch and its
+complete block (replay_done present, 12,935,370) was appended
+after verification. Also disclosed: background workers do not
+survive across bash calls in this sandbox. Wall times vary widely
+across passes (47-300s, shared-infra load); wall_s is excluded
+from all node-exact comparisons.
+
 ## Epistemic state
 
 11x11 empty board UNKNOWN. This xcheck consumes no verdicts and

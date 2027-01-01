@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """xcheck_verify_12016.py -- machine verification of the 0455z third-party
-remeasure xcheck of two published n11-12016 battery keys (368312, 54905).
+remeasure xcheck of two published n11-12016 battery keys (368312, 54905),
+extended 0525z with the 408915 deep-trap deciding tiers and 0545z with
+the 408067 third-escalation tiers (15M INDET + 30M deciding).
 
 Fail-closed, stdlib only. Checks:
   G1  legal derived == published legal for both keys
@@ -199,7 +201,82 @@ for r in trows:
     if r[8] == "1":
         fail("G9 WIN third row %s" % KID)
 
+# --- 408067 third-escalation extension (BOTH tiers: 15M INDET + 30M deciding) ---
+# Published (n11-12016-battery-0510z-20261229 output/raw/, fetched from main
+# this session): gate pp1-4 @15M 4/4 node-exact 12935370 result=2;
+# third A/B @15M pair-identical result=0 (RUNLIMIT cap) expansion=15000001
+# ttHits=7810364 ttOverwrites=10805687 runlimit:cap;
+# third A30/B30 @30M pair-identical result=2 expansion=15243563
+# ttHits=7949327 ttOverwrites=11049259 clean; legal 104.
+# 408067 is the battery's third-escalation member (the only key whose
+# 15M third tier is INDET and whose deciding tier sits at 30M).
+KID = "408067"
+grows = gate_rows(KID)
+gtags = sorted(r[2] for r in grows)
+if gtags != ["x1", "x2", "x3", "x4"]:
+    fail("G10 %s gate tags=%s" % (KID, gtags))
+else:
+    gnodes = {r[10] for r in grows}
+    gres = {r[9] for r in grows}
+    glegal = {r[6] for r in grows}
+    gcap = {r[1] for r in grows}
+    if gnodes != {"12935370"}:
+        fail("G10 %s gate nodes %s != 12935370" % (KID, sorted(gnodes)))
+    elif gres != {"2"}:
+        fail("G10 %s gate result %s" % (KID, sorted(gres)))
+    elif glegal != {"104"} or gcap != {"15000000"}:
+        fail("G10 %s gate legal/cap %s/%s" % (KID, sorted(glegal), sorted(gcap)))
+    else:
+        print("PASS G10 gate %s 4/4 node-exact 12935370 result=2 @15M" % KID)
+trows = third_rows(KID)
+t15 = [r for r in trows if r[1] == "15000000"]
+t30 = [r for r in trows if r[1] == "30000000"]
+if sorted(r[2] for r in t15) != ["X", "Y"]:
+    fail("G11 %s third@15M tags=%s" % (KID, [r[2] for r in t15]))
+else:
+    pair = [(r[8], r[9], r[10]) for r in t15]
+    if pair[0] != pair[1]:
+        fail("G11 %s third@15M not pair-identical %s" % (KID, pair))
+    elif pair[0] != ("0", "15000001", "7810364"):
+        fail("G11 %s third@15M %s != published (0,15000001,7810364)" % (KID, pair[0]))
+    else:
+        print("PASS G11 third@15M %s pair-identical result=0 INDET expansion=15000001 ttHits=7810364" % KID)
+    ttov = {r[16].split("=")[1] for r in t15 if r[16].startswith("ttOverwrites=")}
+    stat = {r[14] for r in t15}
+    if ttov != {"10805687"}:
+        fail("G11 %s third@15M ttOverwrites %s != 10805687" % (KID, sorted(ttov)))
+    if stat != {"runlimit:cap"}:
+        fail("G11 %s third@15M status %s" % (KID, sorted(stat)))
+if sorted(r[2] for r in t30) != ["X30", "Y30"]:
+    fail("G12 %s third@30M tags=%s" % (KID, [r[2] for r in t30]))
+else:
+    pair = [(r[8], r[9], r[10]) for r in t30]
+    if pair[0] != pair[1]:
+        fail("G12 %s third@30M not pair-identical %s" % (KID, pair))
+    elif pair[0] != ("2", "15243563", "7949327"):
+        fail("G12 %s third@30M %s != published (2,15243563,7949327)" % (KID, pair[0]))
+    else:
+        print("PASS G12 third@30M %s pair-identical result=2 15243563/7949327" % KID)
+    ttov = {r[16].split("=")[1] for r in t30 if r[16].startswith("ttOverwrites=")}
+    stat = {r[14] for r in t30}
+    if ttov != {"11049259"}:
+        fail("G12 %s third@30M ttOverwrites %s != 11049259" % (KID, sorted(ttov)))
+    if stat != {"clean"}:
+        fail("G12 %s third@30M status %s" % (KID, sorted(stat)))
+with open(os.path.join(OUT, "legal-%s.txt" % KID)) as f:
+    first = f.readline().rstrip("\n").split(",")
+if (first[4] if len(first) > 4 else None) != "104":
+    fail("G13 %s legal derived=%s expected=104" % (KID, first[4] if len(first) > 4 else None))
+else:
+    print("PASS G13 legal %s=104" % KID)
+for r in grows:
+    if r[9] == "1":
+        fail("G13 WIN gate row %s" % KID)
+for r in trows:
+    if r[8] == "1":
+        fail("G13 WIN third row %s" % KID)
+
 if fails:
     print("XCHECK VERIFY FAIL=%d" % fails)
     sys.exit(1)
-print("XCHECK VERIFY ALL GATES PASS (G1..G9)")
+print("XCHECK VERIFY ALL GATES PASS (G1..G13)")
