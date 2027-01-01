@@ -103,3 +103,20 @@ SIX-row bands ever seen (finite observations, T27 candidates).
 - 11x11 empty board UNKNOWN. Verdicts NOT consumed. WIN/LOSS
   adjudication is the chain owner's prerogative.
 - check.py/build.py not run (PC unreachable, scheduled task).
+
+## Post-publication fix (2027-01-01, 2130z lane)
+
+The G4(4) s-decomposition grid in scripts/verify_t26exact.py
+was one a-point short of the completeness its comment claimed
+(a in [84,110) = 26 points for deg_a <= 26; now [84,111) =
+27x26 complete as claimed; support [110,113) unchanged).
+Post-publication self-review catch during the T27-EXACT build
+(the T27 kit's corresponding grid was recomputed from the new
+degrees and exposed the off-by-one), same kind as the K8474
+G4 fix (commit 70516780), no mathematical content affected
+(the a=110 identity was already covered by the [110,113)
+support checks at 5 s-points each, and the identity is
+algebraic).  Kit re-run ALL PASS 199,988 checks (+52), md5
+2a7f9215fa85a01c806694aa5a372c4b, tamper 10/10 fail-closed
+re-confirmed.  11x11 empty board UNKNOWN. Verdicts NOT
+consumed.

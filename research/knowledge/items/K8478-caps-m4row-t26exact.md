@@ -139,8 +139,8 @@ evidence: |
   検証キット caps-m4row-t26exact-20270101 (research/experiments/
   caps-m4row-t26exact-20270101/)。scripts/verify_t26exact.py は
   stdlib のみ・決定論的・fail-closed、8ゲート ALL PASS
-  (199,936 チェック ~93 秒、再実行で md5 同一
-  (733d1b27acc0f0ecb1114ac952ad2675))。tamper 10/10
+  (199,988 チェック ~94 秒・2027-01-01 2130zレーンのG4(4)グリッド修復後 (+52チェック)、再実行で md5 同一
+  (2a7f9215fa85a01c806694aa5a372c4b))。tamper 10/10
   検出 (band, q26lead, p0lead, tay-e, tay-s, engine-t26,
   d2627, e84id, b26coeff, c26tt)。k=27 覗きピン (d₂₇(28..34,
   v∈{1,2}) + d₂₇(35,1) の15点・6行帯発見の正確な値) と k=28
@@ -157,4 +157,9 @@ evidence: |
   84 に修正、docstring・README に明示的に記録。M26 ドリフトの
   a=83 開口遅延 (v=1986・走査窓 200..700 クリーン) は k=25 の
   a=78 と対照的な新観測として記録。11×11 空盤は UNKNOWN の
-  まま、verdicts 不消費。
+  まま、verdicts 不消費。G4(4) s分解グリッドの完全性欠陥
+  (range(84,110)=26点→range(84,111)=27点・コメントの「27x26
+  complete」主張に1点不足・数学的内容への影響なし・a=110は
+  サポート[110,113)の5 s点で既被覆・K8474修正70516780と同種)
+  は2027-01-01 2130zレーンのT27-EXACT構築中に発見・修復・再検証済み
+  (ALL PASS 199,988チェック・tamper 10/10 fail-closed)。

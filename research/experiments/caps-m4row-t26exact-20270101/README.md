@@ -323,8 +323,8 @@ observed.  Finite observation, NOT a universal claim.
 
 `scripts/verify_t26exact.py` (stdlib only, exact Fraction/integer
 arithmetic, deterministic, fail-closed). 8 gates ALL PASS
-(~93 s, 199,936 checks, md5-identical re-run, output md5
-733d1b27acc0f0ecb1114ac952ad2675):
+(~94 s, 199,988 checks, md5-identical re-run, output md5
+2a7f9215fa85a01c806694aa5a372c4b):
 
 - G1-REG: engine regression; T-FACTOR t in {2..26} per-a complete
   (t=26 new, a >= 26); Q26 closed form vs K8417 Q_poly(a,26)
@@ -369,3 +369,19 @@ arithmetic, deterministic, fail-closed). 8 gates ALL PASS
 
 Tamper 10/10 fail-closed: band, q26lead, p0lead, tay-e, tay-s,
 engine-t26, d2627, e84id, b26coeff (5200 -> 5201), c26tt.
+
+## Post-publication fix (2027-01-01, 2130z lane)
+
+The G4(4) s-decomposition grid was one a-point short of the
+completeness its comment claimed (a in [84,110) = 26 points
+for deg_a <= 26; now [84,111) = 27x26 complete as claimed;
+support [110,113) unchanged).  Post-publication self-review
+catch during the T27-EXACT build (the T27 kit's corresponding
+grid was recomputed from the new degrees and exposed the
+off-by-one), same kind as the K8474 G4 fix (commit 70516780),
+no mathematical content affected (the a=110 identity was
+already covered by the [110,113) support checks at 5 s-points
+each, and the identity is algebraic).  Kit re-run ALL PASS
+199,988 checks (+52), md5 2a7f9215fa85a01c806694aa5a372c4b,
+tamper 10/10 fail-closed re-confirmed.  11x11 empty board
+UNKNOWN. Verdicts NOT consumed.

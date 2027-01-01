@@ -1529,7 +1529,13 @@ def run_gates():
             g.check(lhs >= rhs, "prodineq %d %d" % (a, v))
     # (4) s-decomposition per-a complete: R26 == sum P_i s^i,
     #     R25p == sum S_i s^i (deg_a 26/25, deg_s 25 -> 27x26 complete)
-    for a in range(84, 110):
+    #     [FIX 2027-01-01 2130z lane: was range(84,110) = 26 a-points,
+    #     one short of the claimed 27x26 completeness for deg_a <= 26;
+    #     now range(84,111) = 27 a-points.  Post-publication self-review
+    #     catch, same kind as the K8474 G4 fix (commit 70516780); no
+    #     mathematical content affected (the a=110 identity was already
+    #     covered by the [110,113) support checks at 5 s-points each).]
+    for a in range(84, 111):
         for s in range(0, 26):
             r26 = sum(Fr(poly_eval_int(P[i], a)) * s ** i for i in range(26))
             r25 = sum(Fr(poly_eval_int(S[i], a)) * s ** i for i in range(26))
