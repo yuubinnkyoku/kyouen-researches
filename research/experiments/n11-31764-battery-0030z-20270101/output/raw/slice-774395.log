@@ -1,0 +1,21 @@
+ONE_START 774395 07:45:14Z
+LEGAL 774395 derived=115 expected=115 07:45:14Z
+# forbidden quadruples: 95670
+(node:4861) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 774395 pp4 done 07:48:15Z
+(node:5137) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 774395 A done 07:50:00Z
+(node:5162) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 774395 B done 07:51:31Z
+THIRD_INDET_AT_CAP 774395 escalating A30/B30 @30M 07:51:31Z
+(node:5237) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 774395 A30 done 07:53:21Z
+(node:5291) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 774395 B30 done 07:55:13Z
+KEY_DONE 774395 capres=15000000 res15=2 07:55:13Z
+ONE_END 774395 07:55:13Z
