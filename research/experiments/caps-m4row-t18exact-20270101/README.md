@@ -1,4 +1,4 @@
-# caps-m4row-t18exact-20270101 (K8459)
+# caps-m4row-t18exact-20270101 (K8461・旧 K8459)
 
 Theorem T18-EXACT: complete zero set of d_18(0)|(a,v). Fast lane,
 2027-01-01 (1615z session).  First k with a FOUR-row near-diagonal
@@ -253,3 +253,6 @@ engine-t18, d1819, e51id, b18coeff (1632 -> 1633), c18tt.
 
 check.py/build.py not run (PC unreachable, scheduled task).
 11x11 empty board UNKNOWN. Verdicts NOT consumed.
+
+**番号変更**: 本キットの knowledge item は並走レーンとの K8459
+重複 (先着63秒差) を解消するため K8461 に付け直した (2027-01-01)。
