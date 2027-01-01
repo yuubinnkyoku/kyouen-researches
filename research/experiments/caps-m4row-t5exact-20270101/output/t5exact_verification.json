@@ -1,0 +1,47 @@
+{
+ "all_pass": true,
+ "gates": [
+  {
+   "checks": 5592,
+   "errors": [],
+   "name": "G1-REG"
+  },
+  {
+   "checks": 3960,
+   "errors": [],
+   "name": "G2-BAND"
+  },
+  {
+   "checks": 623,
+   "errors": [],
+   "name": "G3-MID1"
+  },
+  {
+   "checks": 25272,
+   "errors": [],
+   "name": "G4-OUT"
+  },
+  {
+   "checks": 1377,
+   "errors": [],
+   "name": "G5-CENSUS"
+  },
+  {
+   "checks": 8302,
+   "errors": [],
+   "name": "G5X-EXT"
+  },
+  {
+   "checks": 81,
+   "errors": [],
+   "name": "G6-SMALL"
+  },
+  {
+   "checks": 6045,
+   "errors": [],
+   "name": "G7-DKX"
+  }
+ ],
+ "statement": "d_5(0)|(a,v) = 0 <=> 0 <= v <= (a-6)//5 for a >= 7 (strictly positive outside); a=6: zero at v=0, negative at v in {1,2}, positive for v >= 3",
+ "theorem": "T5-EXACT"
+}
