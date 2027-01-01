@@ -1710,3 +1710,33 @@ STOP_AT_WIN not triggered. 4 keys remaining: 382913 368312 347542
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 39 (0115z long-term lane, 2027-01-01 01:55Z)
+
+60/63 done, fixed audit 60 PASS 0 FAIL (audit-ck39-0115z.log) -
+the 408915 deep-trap branch now PASSES (A60/B60 rows present,
+pair-identical, result == gate result=2). New:
+
+- 408915 supp60 COMPLETE (the advance-disclosed deep-trap
+  completion): A60/B60 @60M pair-identical result=2 node-exact
+  32,746,056 (walls 325.23/317.68s, ttOv=28,551,752) - reproducing
+  the stake-disclosed r24/r27/r28 cross-wave witness node-for-node
+  (expected result=2 node-exact 32,746,056 pair-identical).
+  408915 is LOSS(2): 15M pp1-pp4 INDET -> 30M b1-b4 node-exact
+  27,139,540 result=2 -> third A/B + A30/B30 @30M all-INDET
+  30,000,001 runlimit:cap node-exact 15,205,226 quadruple-identical
+  -> supp60 A60/B60 @60M result=2 node-exact 32,746,056. Full
+  chain machine-verified by the audit deep-trap branch.
+- 382913 (fresh-cold, @15M standard clean): gate pp1-pp4
+  node-exact 6,585,742 result=2 (walls 80/106/135s + pp4); third
+  A/B @15M pair-identical result=2 nodes 7,726,611 / ttHits
+  4,218,767, clean, ttOv=3,532,796; legal derived=101 expected=101
+  PASS; KEY_DONE 01:50:49Z (r29).
+
+In flight: 368312 (third B @15M), 347542 (cold, launched
+01:50:49Z). 0 WIN rows, STOP_AT_WIN not triggered. 3 keys
+remaining: 368312 347542 54905.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
