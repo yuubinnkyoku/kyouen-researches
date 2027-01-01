@@ -1,0 +1,75 @@
+{
+ "theorem": "RAW-STEP-2-M1 + S0CF-M1 (completes RAW-STEP-2 for a>=6, all M>=0)",
+ "kit": "verify_rawstep2_m1.py",
+ "lane": "0245z fast lane, K8379 (provisional)",
+ "gates": [
+  {
+   "gate": "G1-REG",
+   "checks": 1390,
+   "fails": 0
+  },
+  {
+   "gate": "G2-CF",
+   "checks": 3252,
+   "fails": 0
+  },
+  {
+   "gate": "G3-PSI2",
+   "checks": 8183,
+   "fails": 0
+  },
+  {
+   "gate": "G4-RMONO",
+   "checks": 5416,
+   "fails": 0
+  },
+  {
+   "gate": "G5-VMONO",
+   "checks": 198,
+   "fails": 0
+  },
+  {
+   "gate": "G6-FINAL",
+   "checks": 13263,
+   "fails": 0
+  },
+  {
+   "gate": "G7-CONSEQ",
+   "checks": 5922,
+   "fails": 0
+  }
+ ],
+ "total_checks": 37624,
+ "total_fails": 0,
+ "all_gates_pass": true,
+ "psi2_quadrant": {
+  "degree": 4,
+  "b00": 190128,
+  "all_nonneg": true
+ },
+ "delta1_quadrant": {
+  "degree": 9,
+  "b00": 43482776832,
+  "all_nonneg": true
+ },
+ "vmono_dv": {
+  "degree": 22,
+  "b0": 4905151100151489847296000,
+  "all_nonneg": true
+ },
+ "anchor_margin_4_4": "3464/2035 > 1",
+ "finite_margins": [
+  "343/165",
+  "3817/609",
+  "2915/868",
+  "550/303"
+ ],
+ "grid_worst_margin": {
+  "value": "3464/2035",
+  "at": "(v,c)=(4,4)"
+ },
+ "rawstep2_status": "M=0 (K8378) + M=1 (this) + M=2 (K8373) + M in [3,6] (K8374) + M>=7 (K8377): ALL M>=0, a>=6",
+ "deterministic": true,
+ "elapsed_seconds": 1.2
+}
+ALL GATES PASS
