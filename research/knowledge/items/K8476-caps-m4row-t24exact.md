@@ -83,7 +83,7 @@ scope: |
   は k=24 と同一行形状の例外5行を必要とする、の6点で構造的に
   新しい。証明は t20..t23 キットと完全同型 (TT-POS 置換 →
   BRACKET-DECOMP → PAIR 不等式 → G-POS Taylor 証明書 → 小ケース
-  多項式閉包) で、全物体 (Q24C, C24, C24_TAY26, EXC2524, P, S,
+  多項式閉包) で、全物体 (Q24C, C24, C24_TAY26, EXC2424, P, S,
   E75, S_TAY75, E_TAY75, D24_a×45, B24_COEFF) を新規生成し、
   決定論的検証キット (8ゲート 166,000 チェック・tamper 10/10
   fail-closed) で機械検証。
