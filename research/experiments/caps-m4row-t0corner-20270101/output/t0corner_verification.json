@@ -1,0 +1,67 @@
+{
+ "gates": {
+  "G1-IDENT": {
+   "total": 466,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G2-CHART": {
+   "total": 212,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G3-STURM": {
+   "total": 101,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G4-TDEG": {
+   "total": 227,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G5-T1X": {
+   "total": 6,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G6-BAND": {
+   "total": 1281,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G7-CENSUS": {
+   "total": 2592,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G8-AK1": {
+   "total": 322,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G9-TIE": {
+   "total": 9,
+   "fails": 0,
+   "status": "PASS"
+  }
+ },
+ "tamper": {
+  "T1-CHART": "detected",
+  "T2-ENGINE": "detected",
+  "T3-CEXP": "detected",
+  "T4-V0TOP": "detected",
+  "T5-T1WIT": "detected",
+  "T6-AK1": "detected",
+  "T7-K41PIN": "detected"
+ },
+ "ok": true,
+ "claims": {
+  "T0-CORNER": "complete sign/zero charts of d_k(0)|(a,v) for a in {2,3,4,5}, k in [1,KMAX(a)], ALL integers v >= 0. Per-(a,k) complete polynomial identity (G1, points > degree) + Cauchy-bound tail constancy (G2) + independent Sturm root counts (G3). 21 rows: 17 new, (4,1)/(5,1) re-derive K8404, (4,5)/(5,6) extend K8400 LEAD-T0 c_a to a in {4,5}.",
+  "T-DEG-SMALL": "a in {2,3}: t-degree of NumL is 5 (not a+1), d_5(0)|(a,v) = 240*v^3 exactly, d_k == 0 for k >= 6 (G4 complete identities). Corrects the a >= 2 reading of K8400 'd_k == 0 for k >= a+2' (valid only for a >= 4).",
+  "V0-TOP": "d_{a+1}(0)|(a,0) = -(a+1)! for all a >= 2 (hand proof: v=0 structural vanishing + t4 = (a+1)!; machine pins a in [2,8], G4).",
+  "EXTRA-ZEROS": "beyond-band zeros in the corner: exactly (4,2) at v=1 (band-tightness failure) + degenerate slice (5,1) == 0 (G6).",
+  "AK1-UNIV": "every k >= 2 has an a=k+1 negative exception: k=2 at v=1 only; k in {3,4} negative for ALL v >= 1; k in [5,13] exactly {1,2} (k in {5,6,7} proved by T5/T6/T7-EXACT(2), k in [8,13] finite observation, G8). Corrects K8418's parenthetical 'k in {2,3,4} has no exception' (G9 pins -16/-144/-1536).",
+  "AK2-ROWS": "a=k+2 rows: k in {2,3} (=(4,2),(5,3)) violate (proved, corner); k in [4,7] proved clean by T4..T7-EXACT; k=8 census clean; k in [9,11] violate at v=1 (census, confirms K8411 G7-KMAP, G8)."
+ }
+}
