@@ -52,8 +52,11 @@ content: |
   (i) 帯内 v ≤ band₈ (a ≥ 9): DK-ZEROS k=8 (K8406)。NumL(8) の
   6項は各々消滅、NumL(t ≤ 7) も band₈ ≤ band_t より消滅
   (BOARD-ZEROS、K8406)。d₈ = 0。
-  (ii) 中間 band₈ < v ≤ band₇ (非空 ⟺ a ≥ 15): NumL(1..7) = 0
+  (ii) 中間 band₈ < v ≤ band₇: NumL(1..7) = 0
   より d₈ = NumL(8) > 0 (TT-POSITIVITY-T18 t=8、K8407、a ≥ 10)。
+  (備考: (ii) の非空性は証明に使用しない — (ii)/(iii) は {v > band₈} を常に
+  分割する。実際 (ii) は非空 ⟺ band₇(a) > band₈(a) であり、a ≥ 57 では
+  常に非空、それ未満では散発的。2027-01-01 修正、log addendum 参照。)
   (iii) 帯外 v ≥ band₇+1 (a ≥ 16): **ブラケット分解 (K8419
   係数公式の第2消費)**: d₈ = [NumL(8) − 8NumL(7)] + B8、
   B8 = 28NumL(6)−56NumL(5)+70NumL(4)−56NumL(3)+28NumL(2)−8NumL(1)

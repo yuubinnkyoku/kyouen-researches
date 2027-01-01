@@ -61,8 +61,11 @@ content: |
   (i) 帯内 v ≤ band₉ (a ≥ 10): DK-ZEROS k=9 (K8406)。NumL(9) の
   6項は各々消滅、NumL(t ≤ 8) も band₉ ≤ band_t より消滅
   (BOARD-ZEROS)。d₉ = 0。
-  (ii) 中間 band₉ < v ≤ band₈ (非空 ⟺ a ≥ 19): NumL(1..8) = 0
+  (ii) 中間 band₉ < v ≤ band₈: NumL(1..8) = 0
   より d₉ = NumL(9) > 0 (**Lemma TT-POS-T9**、下記)。
+  (備考: (ii) の非空性は証明に使用しない — (ii)/(iii) は {v > band₉} を常に
+  分割する。実際 (ii) は非空 ⟺ band₈(a) > band₉(a) であり、a ≥ 73 では
+  常に非空、それ未満では散発的。2027-01-01 修正、log addendum 参照。)
   (iii) 帯外 v ≥ band₈+1 (a ≥ 19): **ブラケット分解 (K8419
   係数公式の第3消費)**: d₉ = [NumL(9) − 9NumL(8)] + B9、
   B9 = 36NumL(7)−84NumL(6)+126NumL(5)−126NumL(4)+84NumL(3)−36NumL(2)+9NumL(1)
