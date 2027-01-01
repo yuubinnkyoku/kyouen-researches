@@ -200,3 +200,34 @@ m=16/k=111 and m=58/k=393).
   w=155, d2=100, d3=40): w(677)=156 (jumps 677, 682, 686, 689,
   695, 699...), depth2 onsets 682, 689, 696, 703... (675 already
   probed), depth3 onsets 692, 708... (675 already probed).
+
+## Addendum 7 probe (same session): k=722 third-transition candidate FALSIFIED - 3 consecutive falsifications
+
+- Probed the next untested class-17 onset k=722 (m=107,
+  7*722-25 = 5029 = 47*107) with probe_k722.py (same single-point
+  discriminator structure as K8463: depth2(721)=106 and
+  depth2(723)=107 agree under both hypotheses, so depth2(722) alone
+  decides: 107 = current law, no transition vs 106 = flipped law,
+  third transition).
+- RESULT: depth2(722) = 107 -> NO TRANSITION AT k=722. Third
+  consecutive falsification after k=628 (K8465) and k=675 (K8463).
+  Next candidates: 769, 816, 863, 910...
+- SOFT OBSERVATION (not a conjecture): 3/3 consecutive
+  falsifications are consistent with the possibility that the
+  k=393 reversal was the LAST transition (the current law
+  floor((7k-25)/47) is terminal), but finite testing cannot
+  decide this.
+- Bonus far-extrapolation (+45 past the continuous k=676 census
+  frontier): w(721)=166 (jump at 721 = 6 mod 13, as the Addendum 6
+  forecast), w(722)=w(723)=166 (law exact), depth3 = 42/42/42
+  (law exact, no onset in range; next at 725 = 32 mod 33),
+  holes=[] for all three k.
+- Verification: 15 checks PASS, 0 failures; 18 pins (band-end,
+  depth2, depth3 boundary rows per k) via the direct non-table
+  path with exact integer equality (max ~2600 digits); canonical
+  md5 1af5acc4b3bdbc8f8e0fd2dd90f058d8; two runs byte-identical.
+- New output: output/probe_k722.json. New K item:
+  K8466-caps-bandlaws-k722-probe-falsification.md.
+- Next: k=677..700 census (Addendum 6 forecast w(677)=156,
+  depth2 onset 682, depth3 onset 692); continue the
+  third-transition hunt at 769, 816, 863... (~4 min per point).
