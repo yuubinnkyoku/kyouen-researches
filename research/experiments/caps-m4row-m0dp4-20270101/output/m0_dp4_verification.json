@@ -1,0 +1,58 @@
+{
+ "kit": "caps-m4row-m0dp4-20270101",
+ "lane": "fast",
+ "date": "2027-01-01",
+ "gates": [
+  {
+   "gate": "G1-REG",
+   "checks": 196,
+   "fails": 0
+  },
+  {
+   "gate": "G2-REFUTE",
+   "checks": 267,
+   "fails": 0
+  },
+  {
+   "gate": "G3-A67",
+   "checks": 440,
+   "fails": 0
+  },
+  {
+   "gate": "G4-M0CEN",
+   "checks": 1996,
+   "fails": 0
+  },
+  {
+   "gate": "G5-M14CEN",
+   "checks": 10,
+   "fails": 0
+  },
+  {
+   "gate": "G6-TIE",
+   "checks": 24,
+   "fails": 0
+  }
+ ],
+ "total_checks": 2933,
+ "total_fails": 0,
+ "status": "PASS",
+ "fail_samples": [],
+ "census": {
+  "m0_a8_30_boards": 368,
+  "m14_window_boards": 625,
+  "m14_violation_boards": [
+   "(6,2)",
+   "(6,3)",
+   "(6,4)",
+   "(7,2)",
+   "(8,2)"
+  ],
+  "m14_violations": 12,
+  "rawstep4_m0_refuted": "a=6 all v>=5; a=7 v>=19 (universal, certificates)",
+  "rawstep4_m0_holds_census": "a in {8..25} (all-nonneg E_a(k), NOT universal)",
+  "m0_dp4_a67": "universal: D(p,4) > 0 on all M=0 boards with a in {6,7}",
+  "conjecture_m0_dp4_alla": "D(p,4) > 0 on ALL M=0 boards (a>=8 open)"
+ },
+ "deterministic": true
+}
