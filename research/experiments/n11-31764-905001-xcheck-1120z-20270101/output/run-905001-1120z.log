@@ -1,0 +1,16 @@
+RUN_START 905001 xcheck 1120z 11:56:03Z
+LEGAL done 11:56:03Z
+G1 done 11:58:13Z
+G2 done 11:58:15Z
+G3 done 12:00:30Z
+G4 done 12:00:30Z
+X done 12:01:54Z
+Y done 12:01:54Z
+RUN_END 12:01:54Z
+TAMPER 1 gate g1 nodes +1: verify exit 1 (fail-closed) ; restored identical
+TAMPER 2 third X result 2->1: verify exit 1 (fail-closed) ; restored identical
+TAMPER 3 legal 106->105: verify exit 1 (fail-closed) ; restored identical
+TAMPER 4 published pp1 nodes +1: verify exit 1 (fail-closed) ; restored identical
+TAMPER 5 prior-30688 pp1 nodes +1: verify exit 1 (fail-closed) ; restored identical
+VERIFY clean re-run after restore: exit 0
+XCHECK VERIFY ALL GATES PASS (G1..G6)
