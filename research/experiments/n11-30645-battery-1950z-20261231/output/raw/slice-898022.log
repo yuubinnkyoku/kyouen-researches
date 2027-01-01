@@ -1,0 +1,46 @@
+ONE_START 898022 16:26:42Z
+(node:5692) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL 898022 derived=105 expected=105 16:26:42Z
+# forbidden quadruples: 95670
+(node:5713) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 898022 pp1 done 16:29:36Z
+# forbidden quadruples: 95670
+ONE_START 898022 16:31:25Z
+LEGAL 898022 derived=105 expected=105 16:31:25Z
+# forbidden quadruples: 95670
+(node:5885) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 898022 pp2 done 16:34:17Z
+# forbidden quadruples: 95670
+ONE_START 898022 16:36:09Z
+LEGAL 898022 derived=105 expected=105 16:36:09Z
+# forbidden quadruples: 95670
+(node:6044) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 898022 pp3 done 16:38:52Z
+# forbidden quadruples: 95670
+(node:6089) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 898022 pp4 done 16:40:06Z
+ONE_START 898022 16:40:51Z
+LEGAL 898022 derived=105 expected=105 16:40:51Z
+(node:6203) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 898022 A done 16:42:37Z
+(node:6238) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 898022 B done 16:44:24Z
+THIRD_INDET_AT_CAP 898022 escalating A30/B30 @30M 16:44:24Z
+ONE_START 898022 16:45:39Z
+LEGAL 898022 derived=105 expected=105 16:45:39Z
+THIRD_INDET_AT_CAP 898022 escalating A30/B30 @30M 16:45:39Z
+(node:6400) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 898022 A30 done 16:47:27Z
+(node:6426) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 898022 B30 done 16:49:07Z
+KEY_DONE 898022 capres=15000000 res15=2 16:49:07Z
+ONE_END 898022 16:49:07Z
