@@ -1,0 +1,128 @@
+{
+ "failures": [],
+ "path": "direct (non-table) diff",
+ "pins": [
+  {
+   "a": 620,
+   "digits": 1697,
+   "expect": -1,
+   "k": 504,
+   "label": "w(504)=116 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 621,
+   "digits": 1701,
+   "expect": 1,
+   "k": 504,
+   "label": "w(504) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 575,
+   "digits": 1669,
+   "expect": -1,
+   "k": 501,
+   "label": "d2(501)=74 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 576,
+   "digits": 1674,
+   "expect": 1,
+   "k": 501,
+   "label": "d2(501) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 540,
+   "digits": 1603,
+   "expect": -1,
+   "k": 510,
+   "label": "d3(510)=30 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 541,
+   "digits": 1609,
+   "expect": 1,
+   "k": 510,
+   "label": "d3(510) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  },
+  {
+   "a": 738,
+   "digits": 2076,
+   "expect": -1,
+   "k": 600,
+   "label": "w(600)=138 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 739,
+   "digits": 2080,
+   "expect": 1,
+   "k": 600,
+   "label": "w(600) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 688,
+   "digits": 2052,
+   "expect": -1,
+   "k": 600,
+   "label": "d2(600)=88 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 689,
+   "digits": 2055,
+   "expect": 1,
+   "k": 600,
+   "label": "d2(600) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 635,
+   "digits": 1931,
+   "expect": -1,
+   "k": 600,
+   "label": "d3(600)=35 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 636,
+   "digits": 1935,
+   "expect": 1,
+   "k": 600,
+   "label": "d3(600) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  }
+ ],
+ "tool": "pins_k501_600.py",
+ "verdict": "PASS"
+}

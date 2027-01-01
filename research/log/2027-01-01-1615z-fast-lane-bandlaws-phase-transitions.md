@@ -136,3 +136,34 @@ m=16/k=111 and m=58/k=393).
   open (class-17 onsets 722, 769, 816...; the row-equals-boundary-
   index structure gives only a necessary condition, not the firing
   point).
+
+## Addendum 5 (same session): k=501..600 census - forecast 3/3 HIT, no new transitions
+
+- Ran the published generic census_range.py (Addendum 3 version) on
+  [501,600], reusing the Addendum 4 probe's NumL table (a in
+  [675,836], t<=676) plus a chunked build of a in [502,674] (t<=600).
+- Addendum 3 discriminative forecast 3/3 HIT: w(504)=116 (jump
+  504 = 10 mod 13), depth2 onset 501 (= 31 mod 47), depth3 onset
+  510 (= 15 mod 33).
+- All three piecewise laws ZERO violations on [501,600]: w jumps
+  23/23 (123 consecutive since k=71), depth2 onsets 15/15 (all in
+  the post-393 class set {17,24,31,38,44,4,11} mod 47; 18
+  consecutive since k=393), depth3 onsets 6/6 (classes {15,32}
+  mod 33). NO new transitions.
+- C9/C10 old-law divergence certification exact: depth2 old law
+  breaks at [534, 581] (k = 17 mod 47), depth3 old law at
+  [526, 559, 592] (k = 31 mod 33) - both exactly the Addendum 3
+  transition positions continued.
+- Endpoints: w(600)=138, depth2(600)=88, depth3(600)=35. C8 overlap:
+  k=500 recomputed = published Addendum 3 endpoints (115, 73, 29,
+  holes=[]).
+- Verification: 406 checks PASS, 0 failures, canonical md5
+  4cdeb4d029621cf8364d3ae87641660e, byte-identical rerun.
+- NEW pins_k501_600.py: 12 boundary pins (k=504 w, k=501 d2, k=510
+  d3, k=600 all three boundaries) computed via the direct
+  (non-table) diff path; all 12 sign-consistent with the census.
+- Next forecast: w(604)=139 (jumps 604, 608, 612, 617...), depth2
+  onsets 602, 608, 615, 622, 628..., depth3 onsets 609, 626, 642,
+  659, 675... (k=674..676 already probed in Addendum 4). Third-
+  transition hunt: next UNTESTED class-17 onset is 628, then 722,
+  769, 816 (k=675 falsified by Addendum 4).
