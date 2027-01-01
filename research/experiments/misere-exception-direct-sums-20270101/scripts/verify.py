@@ -86,9 +86,10 @@ def single_recursive(c: dict) -> tuple[tuple[int, int], list[int], int]:
     return solve(0), children, solve.cache_info().currsize
 
 
-def pair_reverse(a: dict, b: dict) -> int:
+def pair_reverse(a: dict, b: dict) -> tuple[int, int]:
     """Pair DP with index y*64+x, opposite to compute.py's x*64+y."""
     tab = bytearray([255]) * (64 * 64)
+    visited = 0
     for total in range(12, -1, -1):
         for kb in range(max(0, total - 6), min(6, total) + 1):
             ka = total - kb
@@ -101,7 +102,8 @@ def pair_reverse(a: dict, b: dict) -> int:
                     for t in b["moves"][y]:
                         seen |= 1 << tab[t * 64 + x]
                     tab[base + x] = 1 if seen == 0 else mex(seen)
-    return tab[0]
+                    visited += 1
+    return tab[0], visited
 
 
 def edge_sum(classes: list[dict], indices: list[int]) -> tuple[int, int]:
@@ -205,9 +207,11 @@ def main() -> None:
     pair_states = 0
     for i in range(len(classes)):
         for j in range(i, len(classes)):
-            actual = pair_reverse(prepped[i], prepped[j])
-            check(f"pair/{i}/{j}", actual, results["pairs"]["values"][pair_index])
-            pair_states += prepped[i]["count"] * prepped[j]["count"]
+            actual, used = pair_reverse(prepped[i], prepped[j])
+            expected_states = prepped[i]["count"] * prepped[j]["count"]
+            check(f"pair/{i}/{j}/h", actual, results["pairs"]["values"][pair_index])
+            check(f"pair/{i}/{j}/states", used, expected_states)
+            pair_states += used
             pair_index += 1
     check("pairs/count", pair_index, results["pairs"]["count"])
     check("pairs/state_visits", pair_states, results["pairs"]["state_visits"])
@@ -267,11 +271,15 @@ def main() -> None:
         "checks": checks,
         "mismatches": mismatches,
         "independent_single_classes": len(classes),
-        "independent_pairs": pair_index,
+        "pair_reverse_regression_cases": pair_index,
         "independent_same_type_triples": len(classes),
         "independent_random_triples": len(results["random_triples"]["cases"]),
-        "independent_cpp_cases": independent_cpp,
-        "independent_case_results": independent_results,
+        "python_recomputed_cpp_cases": independent_cpp,
+        "python_recomputed_cpp_distinct_cases": len({
+            tuple(case["indices"]) for case in metadata if case["id"] in independent_results
+        }),
+        "python_recomputed_case_results": independent_results,
+        "pair_state_count_basis": "measured visits per pair, each checked against the safe-count product",
         "cpp_full_state_cases": len(metadata),
         "cpp_input_mask_cases": len(cpp_inputs),
         "downward_closed_classes": len(classes),

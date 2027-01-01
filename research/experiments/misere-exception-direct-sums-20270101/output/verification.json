@@ -1,11 +1,18 @@
 {
   "all_pass": true,
-  "checks": 15886,
+  "checks": 30251,
   "cpp_full_state_cases": 33,
   "cpp_input_mask_cases": 33,
   "downward_closed_classes": 169,
   "implementation_independence": "implementations differ; terminal/mex and safe-move modeling are shared",
-  "independent_case_results": {
+  "independent_random_triples": 200,
+  "independent_same_type_triples": 169,
+  "independent_single_classes": 169,
+  "mismatches": [],
+  "pair_reverse_regression_cases": 14365,
+  "pair_reverse_role": "index-order regression, not an independent algorithm",
+  "pair_state_count_basis": "measured visits per pair, each checked against the safe-count product",
+  "python_recomputed_case_results": {
     "C6_x1": {
       "h": 0,
       "states": 18
@@ -139,13 +146,8 @@
       "states": 104976
     }
   },
-  "independent_cpp_cases": 33,
-  "independent_pairs": 14365,
-  "independent_random_triples": 200,
-  "independent_same_type_triples": 169,
-  "independent_single_classes": 169,
-  "mismatches": [],
-  "pair_reverse_role": "index-order regression, not an independent algorithm",
+  "python_recomputed_cpp_cases": 33,
+  "python_recomputed_cpp_distinct_cases": 32,
   "skipped_independent_recomputation": [],
   "slow_c6_x5": true
 }

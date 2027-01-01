@@ -81,8 +81,9 @@ def single(c: dict) -> tuple[int, int, list[int]]:
     return g[0], h[0], children
 
 
-def pair(a: dict, b: dict) -> int:
+def pair(a: dict, b: dict) -> tuple[int, int]:
     tab = bytearray([255]) * (64 * 64)
+    visited = 0
     for total in range(12, -1, -1):
         for ka in range(max(0, total - 6), min(6, total) + 1):
             kb = total - ka
@@ -95,7 +96,8 @@ def pair(a: dict, b: dict) -> int:
                     for t in b["moves"][y]:
                         seen |= 1 << tab[base + t]
                     tab[base + y] = 1 if seen == 0 else mex(seen)
-    return tab[0]
+                    visited += 1
+    return tab[0], visited
 
 
 def triple(a: dict, b: dict, c: dict) -> int:
@@ -189,8 +191,11 @@ def main() -> None:
     pair_states = 0
     for i in range(n):
         for j in range(i, n):
-            pair_values.append(pair(prepped[i], prepped[j]))
-            pair_states += prepped[i]["count"] * prepped[j]["count"]
+            pair_h, pair_used = pair(prepped[i], prepped[j])
+            expected_pair_states = prepped[i]["count"] * prepped[j]["count"]
+            assert pair_used == expected_pair_states, (i, j, pair_used, expected_pair_states)
+            pair_values.append(pair_h)
+            pair_states += pair_used
 
     same_triple_values: list[int] = []
     same_triple_states = 0
@@ -242,7 +247,7 @@ def main() -> None:
         "quad_seed": SEED + 1,
         "class_count": n,
         "downward_closed_classes": n,
-        "state_count_basis": "safe-state popcount products; verified downward closure makes these the reachable-state counts",
+        "state_count_basis": "measured pair visits asserted against safe-count products; other Python totals use safe-state popcount products, with verified downward closure making the products reachable-state counts",
         "scope": {
             "exhaustive_here": ["all unordered pairs i<=j", "all same-type triples (i,i,i)"],
             "exhaustive_separate_script": "mixed_triples.py covers every (i,i,j) with i!=j",

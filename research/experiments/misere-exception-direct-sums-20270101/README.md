@@ -38,7 +38,7 @@
 （20270102）ランダム4型の組合せである。`C6_x4` と `same_quad_8` は同じindex列なので、
 33件中32個が異なるケースである。C6の5コピーは1,889,568状態を全て訪問して
 `h=0` で、`--slow` のPython再計算でも同じ値と状態数を得た。個別の値は
-`output/verification.json` の `independent_case_results` にも記録する。
+`output/verification.json` の `python_recomputed_case_results` にも記録する。
 
 ## 独立実装と検査の強度
 
@@ -47,21 +47,34 @@
   反復DPと独立だが、終端・mex・安全手のモデルは共有する。`K>10` はexit 2で拒否する。
 - `scripts/verify.py`: `minimal_forbidden` から直接作る7ビットlaneの再帰。
   ペアの `pair_reverse` はindex順の回帰検査であり、独立したアルゴリズムではない。
+  ペアの訪問状態は実測し、各件をsafe-countの積と照合する。
 - `scripts/mixed_triples.cpp`: 二型混合三つ組の全数を計算するdense反復DP。
   未計算の子を読めばexit 4で停止する。
+- `scripts/output_manifest.py`: 出力のraw SHA-256とCRLF→LF正規化SHA-256を記録し、
+  バイト同一性と改行に依存しない内容同一性を分けて検査する。
 
 したがって「独立」は**実装の独立**であり、ゲームのモデル化の独立ではない。
 また例外データでは全ての根 `h` が0なので、`h` の一致だけでは識別力が限られる。
 負荷のかかっている検査は、全安全積状態数、`child_normal_values`（2/3を含む）、
 root assert、censusとC++入力maskの一致、下方閉性、および次の対照実験である。
 
-- 元の `verify.py --slow`: **15,886チェック**、不一致0、skip 0。
+- 元の `verify.py --slow`: **30,251チェック**、不一致0、skip 0。
   census mask・実際のC++入力mask・状態積・seed・source hashを個別に検査する。
+  14,365ペアそれぞれについて、`pair_reverse` の実測訪問状態数も積と一致した。
+  C++の33ケースをPythonで再計算したが、重複を除くdistinct gameは32件である。
 - 二型混合の `mixed_triples.py verify`: **58,079チェック**、不一致0。
   全28,392件の状態数を検査し、固定seed 20270103の256件を8ビットlaneのPython再帰と
   既存のhash再帰C++で独立に再計算する。非零ケースがあればそれもPythonで再計算する。
 - `differential.py`: 合成した下方閉ゲーム80組で、pairに**51非零**、tripleに**47非零**を
-  含む **800チェック** が全て一致した。全て0を返す実装では通らない対照である。
+  含む **1,616チェック** が全て一致した。`verify` は保存されたproduction結果を信用せず、
+  `compute.py` のpair/triple/sum_dpを再実行して新たなbrute forceと比較する。
+  さらに現在の `sum_dp.cpp` と `mixed_triples.cpp` をtemporary directoryでcompile・実行し、
+  freshな結果を検査に使うとともに保存出力との一致を必須にする。`sum_dp.cpp` はK=4/5を含む
+  全33 battery casesも再実行する。両入力ファイルは全文一致を検査し、verify開始時に旧reportを
+  削除するので、compile失敗等があっても古いpassing reportは残らない。したがって古い出力だけを
+  読んで壊れた現行engineを通すことはできない。
+  同じ80個の `(a,b,a)` を `mixed_triples.cpp` にも入力し、**47非零**を含む全件が一致した。
+  したがって dense mixed engine 自身も、全て0を返す実装では通らない対照になった。
 - `tamper_mask.py`: popcountを保存するmask置換を temporary copy に適用したところ、
   `census_masks` と `input_masks` の両方を検出してexit 1になった。
 
@@ -76,19 +89,61 @@ python "$Exp/scripts/mixed_triples.py" generate
 python "$Exp/scripts/differential.py" generate
 
 tmp=$(mktemp -d)
-g++ -O3 -std=c++17 -Wall -Wextra "$Exp/scripts/sum_dp.cpp" -o "$tmp/sum_dp"
-g++ -O3 -std=c++17 -Wall -Wextra "$Exp/scripts/mixed_triples.cpp" -o "$tmp/mixed"
+g++ -O3 -std=c++17 -Wall -Wextra -Werror "$Exp/scripts/sum_dp.cpp" -o "$tmp/sum_dp"
+g++ -O3 -std=c++17 -Wall -Wextra -Werror "$Exp/scripts/mixed_triples.cpp" -o "$tmp/mixed"
 "$tmp/sum_dp" < "$Exp/output/cpp_cases.txt" > "$Exp/output/cpp_results.txt"
 "$tmp/mixed" < "$Exp/output/mixed_cases.txt" > "$Exp/output/mixed_results.txt"
 "$tmp/sum_dp" < "$Exp/output/mixed_sample.txt" > "$Exp/output/mixed_sample_cpp_results.txt"
 "$tmp/sum_dp" < "$Exp/output/differential_cases.txt" > "$Exp/output/differential_cpp_results.txt"
+"$tmp/mixed" < "$Exp/output/mixed_differential_cases.txt" > "$Exp/output/mixed_differential_results.txt"
 
 python "$Exp/scripts/verify.py" --slow
 python "$Exp/scripts/mixed_triples.py" verify
 python "$Exp/scripts/differential.py" verify
 python "$Exp/scripts/tamper_mask.py"
+python "$Exp/scripts/output_manifest.py" write
 rm -rf "$tmp"
 ```
+
+`differential.py verify` 自身も両C++ engineと全33 battery casesを再compile・実行するので、
+保存出力の検査だけを行う場合にも `g++` が必要である。上の明示的な実行は保存出力を作り、
+verifyはそれらとfreshな結果の一致を検査する。verify開始時には旧 `differential.json` を削除し、
+異常終了時に古いpassing reportを残さない。compile・実行errorにはstderrを含めて報告する。
+
+別directoryへ再生成した出力を公開manifestと比較するには、次を使う。
+
+```bash
+python "$Exp/scripts/output_manifest.py" check --output-dir "/path/to/regenerated/output"
+```
+
+`check` には外部の再生成directoryを明示する。公開 `output/` 自身との比較は `self_check=true`
+として記録され、内容が一致しても証拠としては `all_pass=false` になる。公開される検査報告は
+外部の一時copyとの比較による `self_check=false` である。
+
+比較用copyは `research/experiments/` 直下のtemporary directoryへ `scripts/` と `output/` を置き、
+上の再現コマンドの `Exp` をそのdirectoryへ置き換える。各scriptがrepo rootを `parents[4]` で
+解決するため、任意の `/tmp` へ余分にネストしない。
+
+`output_manifest_check.json` の `canonical_all_pass` はCRLF→LF正規化後の内容一致、
+`raw_all_pass` はバイト列まで一致することを意味する。`all_pass` はさらに `self_check=false`
+を要求する。raw判定は実行hostと改行設定に依存するので、移植性のある再現判定にはcanonicalを使う。
+
+## Re-review addendum (2027-01-01)
+
+独立re-reviewの指摘を受け、混合engineへの非零対照、productionの再実行、ペア実測状態数、
+機械可読フィールド名、出力hash manifestを追加した。計算対象・seed・根の値・主張の範囲は変わらない。
+
+`04cda4fe51` のコミットメッセージにあった「16 outputs byte-identical」は、repo内のmanifestを
+伴わないセッション内の比較であり、host非依存の恒久証拠ではなかった。以降は上のraw /
+canonicalの区別と `output_manifest.json`・`output_manifest_check.json` を証拠とする。
+
+続くre-reviewでは、`differential.py verify` が保存C++出力だけを読み、現行engineの破壊を
+見逃し得ることが指摘された。そのためverify内での両engineのcompile・実行とsaved/fresh一致検査を
+必須化した。計算対象・seed・根の値・主張の範囲はこの追加でも変わらない。
+
+Focused re-reviewの残余指摘も反映し、manifestのself-check拒否、異常時の旧report削除とstderr表示、
+K=4/5を含む全33 battery casesの再実行、reproductionの `-Werror`、`differential_cases.txt` の
+全文検査を追加した。
 
 ## 主張の範囲
 

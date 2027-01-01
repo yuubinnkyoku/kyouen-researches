@@ -1,0 +1,100 @@
+{
+  "algorithm": "sha256",
+  "canonicalization": "replace CRLF with LF before hashing",
+  "excluded_self_referential_files": [
+    "output_manifest.json",
+    "output_manifest_check.json"
+  ],
+  "files": {
+    "case_metadata.json": {
+      "bytes": 9409,
+      "lf_canonical_sha256": "05a4991db0c5ceb1b7912f18c76edbc45ab8736e87f190d601b4902013af73e8",
+      "raw_sha256": "561bfe0148f1e9bc87e1a13d8b0975a3a4c3e0aeef3d84467859496bbb75f2b3"
+    },
+    "cpp_cases.txt": {
+      "bytes": 2361,
+      "lf_canonical_sha256": "59c6290588f3442cd19aba3a3b3cb1dbd8d497c563d096a7ed28615364a7bb92",
+      "raw_sha256": "9c65c5f9649ee389bee40902675b3a4c75e326ad650bdeff9521da0906e8480c"
+    },
+    "cpp_results.txt": {
+      "bytes": 984,
+      "lf_canonical_sha256": "6c5a733a60b0e228bebc9442a0244fc5486fb3cb6ed2f4d2c8fd2ddf922b910d",
+      "raw_sha256": "de0bdccc5f6160a0542341bec161e1265bdf660967f14de060c8aa9a1efe60c1"
+    },
+    "differential.json": {
+      "bytes": 1084,
+      "lf_canonical_sha256": "aa09ae9739dbf988b4ea8cc1a2be6b36b98aaac42448729fb72318aa101a31d9",
+      "raw_sha256": "e4ff9dbb87f1d8a9e69da7cf4d692d22e740664b5d6914c63636cd28aca49a3c"
+    },
+    "differential_cases.txt": {
+      "bytes": 9906,
+      "lf_canonical_sha256": "0bb15b68b8111dd8421bdef9a56a86d2c88203b558586fb9c2d8a95039f64a4f",
+      "raw_sha256": "cab6212e1b4bb344ec0351c8b4fdee11a7959c91b20b34e2e87a703877ef0295"
+    },
+    "differential_cpp_results.txt": {
+      "bytes": 4572,
+      "lf_canonical_sha256": "337c3068b1cccb812ea30fe7dc9ca004d8109bc30772ee02660d018c4053c510",
+      "raw_sha256": "e6d051ff1f4eb175c3980e7439f69a303d3bf920a3a7b7a8ac98058ebbc648f9"
+    },
+    "differential_expected.json": {
+      "bytes": 45492,
+      "lf_canonical_sha256": "5ef3509d77f236f7b71471d0259773ff112598613376d1b63795e162be7bf1d3",
+      "raw_sha256": "9989761dcda375cb59e461d1ccf1c1ea28b6cc81b3c016a1beef5b4604d69d33"
+    },
+    "mixed_cases.txt": {
+      "bytes": 600229,
+      "lf_canonical_sha256": "463bbec2c2865e83ee2fec15f40ac13634a6d7a8095a2ea56050fb0c5d4ccb12",
+      "raw_sha256": "185dbed38754edfda4db7904133e7dbe8177d2ac4e2f2780ca54b7b4e212dd9a"
+    },
+    "mixed_differential_cases.txt": {
+      "bytes": 5052,
+      "lf_canonical_sha256": "bcfc3f1061a4af3a9f4e1be12fa5428dfd62d64d1573246348027dcb9857b225",
+      "raw_sha256": "78f4abfcb009a63e425b92f1846add18bc1030bd6aebdbeb9545d94c3ccef1eb"
+    },
+    "mixed_differential_results.txt": {
+      "bytes": 2400,
+      "lf_canonical_sha256": "bf1f7a799adf29f006880ef5201e2b4c6c996d130b3ee58ea0f1aad74cd52547",
+      "raw_sha256": "f07e9a40e9f7884cfdeb9fe6880aba62b8bb4becdcd24eae99756e15138dcb42"
+    },
+    "mixed_metadata.json": {
+      "bytes": 8074,
+      "lf_canonical_sha256": "96fff63bfa08d7297ce0aeb6cd0455f43cce6dde27810b60bfb27cb42741a68b",
+      "raw_sha256": "3daf651edbbe990f7e8a570bc0a3e3b6d1863b08aa1ecf0c98ba0815b8dce788"
+    },
+    "mixed_results.txt": {
+      "bytes": 708796,
+      "lf_canonical_sha256": "05f69dfec9616be51d472d6653ebf7bf623f87e5e9ce8be74d9ea48c13c5d50b",
+      "raw_sha256": "bf5716528e2f345ee53a1fd19257a93eb5dcdab6020c67da6d6cdac276d503ec"
+    },
+    "mixed_sample.txt": {
+      "bytes": 14542,
+      "lf_canonical_sha256": "88b17b4681d2dc0086c18582f8a6b40ada79f97431c0165146eb0b0ba0374a33",
+      "raw_sha256": "f09fa9e29e43faec856f468d6742745dc2957c87c7a2be14e029a096334659af"
+    },
+    "mixed_sample_cpp_results.txt": {
+      "bytes": 6390,
+      "lf_canonical_sha256": "b7194cd1988b49a2843667e0e4ab317d2989cd9c2b3579be92512e3fd9dc5751",
+      "raw_sha256": "f7910df2ce405567d1bdd1b063ef3037e3893de94aa14bc69a02cb624fe723b3"
+    },
+    "mixed_verification.json": {
+      "bytes": 629,
+      "lf_canonical_sha256": "e61af578907801250cbaa3aeff4691fedd35074a8d1f2b28ff9414746a082bb6",
+      "raw_sha256": "60eca6117832ffcd4335a681cd3061bfded13e3f9d4261d81bb919d6fa8c894b"
+    },
+    "results.json": {
+      "bytes": 175585,
+      "lf_canonical_sha256": "dfa3c33b5d0e55c8f69f6bcc899f6b498be87f9e73d60bf3e9af591c7f564378",
+      "raw_sha256": "bbf3dfca603a976b9c562a1fbf05ccbe4a721badbdde4cbedad9732e9234fa2d"
+    },
+    "tamper_mask_substitution.json": {
+      "bytes": 411,
+      "lf_canonical_sha256": "cf6865d62f971c9862dbe0b12319ba790dff9805f568616b0d3c1a2dd974ea1f",
+      "raw_sha256": "ecf7d8f482c594f4b95fb95ca350ed7adfeeb44bfade8dc0ddaf46659b35eff1"
+    },
+    "verification.json": {
+      "bytes": 3119,
+      "lf_canonical_sha256": "7dfda223babf1eb3ff0b11d6c01dae0021c32fb4dae86249eac63c62276be713",
+      "raw_sha256": "77893066e8caafe2366e3cfb39f637dd6ea41cb415f0860614cd8dcf58ef28b4"
+    }
+  }
+}

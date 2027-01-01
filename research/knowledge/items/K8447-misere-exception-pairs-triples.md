@@ -24,7 +24,7 @@ artifacts:
   note: 定義・結果・再現手順・独立実装の限界・主張の範囲。
 - path: research/experiments/misere-exception-direct-sums-20270101/scripts/compute.py
   role: solver
-  note: 安全族と下方閉性の再構成、反復DP、seedとscopeの記録。
+  note: 安全族と下方閉性の再構成、反復DP、ペア訪問状態の実測、seedとscopeの記録。
 - path: research/experiments/misere-exception-direct-sums-20270101/scripts/sum_dp.cpp
   role: verifier
   note: 6ビット/成分のhash再帰DPと成分数ガード。
@@ -37,23 +37,35 @@ artifacts:
 - path: research/experiments/misere-exception-direct-sums-20270101/scripts/mixed_triples.py
   role: verifier
   note: 全件の入力・状態数検査と256件の独立再計算。
+- path: research/experiments/misere-exception-direct-sums-20270101/scripts/differential.py
+  role: verifier
+  note: production・現行C++・全33 battery casesの再実行、saved/fresh一致、旧report削除、非零合成対照。
+- path: research/experiments/misere-exception-direct-sums-20270101/scripts/output_manifest.py
+  role: verifier
+  note: rawとLF正規化のSHA-256を分離し、外部directory必須・self-check拒否で内容一致を検査する。
 - path: research/experiments/misere-exception-direct-sums-20270101/output/results.json
   role: data
   note: 元の全ペア・同型三つ組・固定seed標本の値とstate countの根拠。
 - path: research/experiments/misere-exception-direct-sums-20270101/output/verification.json
   role: data
-  note: 15,886チェックとC6_x5を含む個別の独立結果。
+  note: 30,251チェック、全ペアの実測状態数、C6_x5を含むPython再計算結果と32 distinct game。
 - path: research/experiments/misere-exception-direct-sums-20270101/output/mixed_verification.json
   role: data
   note: 二型混合三つ組の58,079チェックと全状態数。
 - path: research/experiments/misere-exception-direct-sums-20270101/output/differential.json
   role: data
-  note: 非零を含む合成ゲーム800チェック。
+  note: production・現行C++ engine・全33 battery casesの再実行、saved/fresh一致を含む非零合成ゲーム1,616チェック。
 - path: research/experiments/misere-exception-direct-sums-20270101/output/tamper_mask_substitution.json
   role: data
   note: popcount保存mask置換のfail-closed検出記録。
+- path: research/experiments/misere-exception-direct-sums-20270101/output/output_manifest.json
+  role: data
+  note: 各出力のrawとLF正規化SHA-256。manifest自身とcheck報告は自己参照を避けて除外。
+- path: research/experiments/misere-exception-direct-sums-20270101/output/output_manifest_check.json
+  role: data
+  note: 外部再生成出力とのcanonical/raw一致を分け、self_check=falseを記録する検査結果。
 scope: "K0309の6頂点swap例外169同型クラスそれぞれの初期空配置を成分とする直和。完全列挙は順序を同一視した2成分14,365個、同型3成分169個、二型混合3成分28,392個。相異なる3型は200標本のみで、各成分の任意後続局面への量化ではない。"
-evidence: "minimal_forbiddenからの安全族・下方閉性の再構成、反復DPとhash再帰DPと最小禁止辺からの再帰、census/input mask一致、全安全積状態被覆、非零合成対照、mask置換tamper。実装は独立だがゲームモデルは共有する。"
+evidence: "minimal_forbiddenからの安全族・下方閉性の再構成、反復DPとhash再帰DPと最小禁止辺からの再帰、census/input mask一致、全安全積状態被覆、ペア訪問状態の実測、production・現行C++ engine・全33 battery casesの再実行、saved/fresh一致、両入力全文検査、異常時の旧report削除、sum_dpとmixed engineの両方への非零合成対照、mask置換tamper、外部限定のraw/LF正規化hash比較。実装は独立だがゲームモデルは共有する。"
 ---
 
 # 例外型のmisère直和：完全計算した有限範囲
@@ -72,9 +84,14 @@ evidence: "minimal_forbiddenからの安全族・下方閉性の再構成、反�
 同型・ランダム四つ組を含む元のC++指定33ケースも全て `h=0` である。相異なる3型の
 全 `C(169,3)` 個や全四つ組は列挙していない。
 
-元の検証は **15,886チェック**、二型混合の検証は **58,079チェック** で不一致0である。
-非零を含む合成ゲームの **800チェック** とpopcount保存mask置換のfail-closed検出により、
-全て0を返す実装やmaskのすり替えを見逃さないことを確認した。これらは**実装の独立**で、
+元の検証は **30,251チェック**、二型混合の検証は **58,079チェック** で不一致0である。
+全14,365ペアについて訪問状態を実測し、safe-countの積と各件で一致した。
+非零を含む合成ゲームの **1,616チェック** では、`verify` がproduction・現行の両C++ engine・
+K=4/5を含む全33 battery casesを再実行し、保存出力との一致と両入力の全文一致を必須にした。
+verify開始時には旧reportを削除する。`sum_dp.cpp` だけでなく `mixed_triples.cpp` にも
+同じ80個の `(a,b,a)` を通して47非零を再現した。popcount保存mask置換のfail-closed検出と
+外部限定のraw/LF正規化hash比較を併せ、
+全て0を返す実装・maskのすり替え・改行だけの差を見分ける。これらは**実装の独立**で、
 終端・mex・安全手のモデルは共有する。詳細は
 [実験記録](../../experiments/misere-exception-direct-sums-20270101/README.md) を参照。
 空でない任意有限直和へ拡張する全称命題はK8448の**予想**であり、本項目の `computed` は

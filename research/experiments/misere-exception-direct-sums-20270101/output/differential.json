@@ -1,11 +1,20 @@
 {
   "all_pass": true,
-  "checks": 800,
+  "battery_cpp_cases": 33,
+  "battery_engine_control": "sum_dp.cpp is re-executed on all 33 cpp_cases.txt cases including K=4/5; saved outputs must equal fresh results",
+  "brute_stored_replay_role": "stale-artifact regression only, not independent model validation",
+  "checks": 1616,
   "cpp_cases": 160,
+  "cpp_execution": "verify compiles and runs current sum_dp.cpp and mixed_triples.cpp; saved outputs must equal fresh results",
   "game_pairs": 80,
   "mismatches": [],
+  "mixed_cpp_cases": 80,
+  "mixed_engine_control": "mixed_triples.cpp executes every synthetic (a,b,a) triple",
+  "nonzero_mixed_cpp_cases": 47,
   "nonzero_pair_cases": 51,
   "nonzero_triple_cases": 47,
   "note": "Synthetic masks make the all-zero exception census discriminating; these are not exception classes.",
+  "production_recheck": "compute.py pair/triple/sum_dp are rerun during verify against fresh brute force",
+  "report_invalidation": "existing differential.json is removed at verify start; exceptions leave no stale passing report",
   "seed": 20270104
 }
