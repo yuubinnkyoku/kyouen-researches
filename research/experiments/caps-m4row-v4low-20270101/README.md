@@ -162,3 +162,66 @@ coefficient), beyond the sig_1..sig_4 machinery noted above as the
 former blocker. The N-form engine tie was checked on 56 points
 (a in {8..45} x v in {4..40} sparse) with exact Fractions before
 pinning.
+
+## Postscript 2 (0745z fast lane): slices j=6, j=7 — Theorem V4-LOW-J67
+
+`scripts/verify_v4low.py` extended in place again (same file, same
+conventions; all previously published gates for j in {2..5} are
+unchanged and still pass — for j in {2..5} the new unified census
+rules reduce exactly to the previous unconditional d > 0).
+
+**Theorem V4-LOW-J67 (2-variable universal)**: for all integers
+`a >= 8`, `v >= 4`: `d_{a-5}(0)|(a,v) > 0` and `d_{a-6}(0)|(a,v) > 0`.
+With K8402 (j=1) and the earlier slices, the t=0 column is now
+strictly positive on `k in {a-6, ..., a}` — seven slices of
+LOW-DIAG-NONNEG-V4 (K8400), v >= 4 side.
+
+Structure (j-patterns continue): `p_6 = 8`, `p_7 = 9` (`p_j = j+2`),
+`FACT_6 = prod_{i=1}^{5}(a-i) * (v-1)(v+1)^10`,
+`FACT_7 = prod_{i=1}^{6}(a-i) * (v-1)(v+1)^11`,
+`L_6 = 1451520 v^5 (v+1)^5` (D_6 = 2903040),
+`L_7 = 2903040 v^6 (v+1)^6` (D_7 = 5806080) — `L_j = (D_j/2)
+v^{j-1}(v+1)^{j-1}` continues. `R_6`: 111 monomials (a-deg 12,
+v-deg 9), carries an explicit `(a-5)(a-4)` factor; `R_7`: 140
+monomials (a-deg 14, v-deg 10), carries `(a-6)(a-5)(a-4)`. `W_6`:
+52 monomials; `W_7`: 68. All pinned as integer tables.
+
+Certificates (both DIRECT shifts at (8,4), factors kept inside the
+tables — the same gate structure as j=5, no division needed):
+`R_6` shifted: all-nonneg, 128 coefficients, const
+1,026,962,012,160,000. `G'_1`(j=6) shifted: all-nonneg, 250
+coefficients, const 508,150,925,147,013,120,000. `R_7` shifted:
+all-nonneg, 163 coefficients, const 197,522,841,600,000.
+`G'_1`(j=7) shifted: all-nonneg, 318 coefficients, const
+529,907,373,460,684,800,000. **m = 1 for both** — M-DESCENT
+continues 4, 2, 1, 1, 1, 1, 1.
+
+Derivation: EXP-POLY machinery (K8401) — per-v exact rational
+interpolation in a (26-point solve at deg 12 for j=6, 30-point at
+deg 14 for j=7), out-of-sample verified (j=6: a in [34,45],
+v in [4,45]), then coefficient-wise exact v-fits. Validation: the
+pinned R_5/W_5 tables were first reconstructed EXACTLY by the same
+machinery (85/38 monomials, identical). Engine ties before pinning:
+222/222 (j=6) and 220/220 (j=7) grid points, exact Fractions.
+
+New/extended gates: G2 1392 (six slices), G3/G4 with j=6,7 entries
+(G4 identity grid now degree-sized: 14x18 for j=6, 16x20 for j=7),
+G5 unified census with the structural k-rules (k=0: board identity;
+k=1: T1-CLOSED-FORM exact, K8404; k=2: T2-EXACT band, K8409;
+k>=3: positive) over j in {2..7} (2,739 checks) + deep j in {8..11}
+(903 checks; the only k=2 zeros are the T2-EXACT band points
+(11,4),(12,4)), G6 gains S(n+6,n), S(n+7,n) (140 checks), new
+G7-T2CENSUS (1,275 checks + 1,236 band-summand checks).
+
+Near-diagonal Stirling closed forms added to G6:
+`S(n+6,n) = n(n+1)...(n+6)(63n^5+315n^4+315n^3-91n^2-42n+16)/2903040`,
+`S(n+7,n) = n^2(n+1)^2(n+2)...(n+7)(9n^4+54n^3+51n^2-58n+16)/5806080`,
+both verified against the exact recurrence.
+
+Verifier: ALL PASS ~2.2 s, 7 gates, deterministic byte-identical
+rerun (md5 confirmed). Tamper tests (10, all fail-closed, observed):
+R6 coeff +1 => G2 FAIL; W6 coeff +1 => G2 FAIL; R7 coeff +1 => G2
+FAIL; R_CONST6 +1 => G3 FAIL; G_CONST7 +1 => G4 FAIL; FACT_6
+constant term −120→−119 => G2 FAIL; G5 k=2 band edge +1 => G5 FAIL;
+G7 band edge −1 => G7 FAIL; S(n+6,n) 63→64 => G6 FAIL; JM7 1→2 =>
+G4 FAIL.
