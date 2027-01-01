@@ -82,12 +82,28 @@ for kid in order:
     if len(results) != 1:
         problems.append("results-not-uniform(%s)" % sorted(results))
     resfin = int(next(iter(results))) if results else None
+    # 60M supplementary gate tier (c1..c4), the 925556 deep-trap pattern:
+    # gate INDET at the 30M battery -> c1..c4 @60M must be 4/4 node-exact
+    # with a uniform result; a non-0 result there is the key's final verdict.
+    c_rows = [r for r in gate_rows if r[0] == 60000000]
+    res60 = None
+    if c_rows:
+        if len(c_rows) != 4 or {r[1] for r in c_rows} != {"c1", "c2", "c3", "c4"}:
+            problems.append("c60-rows=%d" % len(c_rows))
+        else:
+            n60 = {r[2][6] for r in c_rows}
+            r60 = {r[2][5] for r in c_rows}
+            if len(n60) != 1:
+                problems.append("c60-nodes-not-exact(%s)" % sorted(n60))
+            if len(r60) != 1:
+                problems.append("c60-results-not-uniform(%s)" % sorted(r60))
+            res60 = int(next(iter(r60))) if r60 else None
     for r in gate_rows:
         if r[2][2] != expected_legal[kid]:
             problems.append("gate-legal-mismatch(cap=%d,tag=%s,%s!=%s)" % (r[0], r[1], r[2][2], expected_legal[kid]))
             break
-    if any(r[2][5] == "1" for r in gate_rows):
-        problems.append("WIN-gate-row")
+    if any(r[2][5] == "1" for r in gate_rows if r[0] != 60000000):
+        problems.append("WIN-gate-row-below-60M")
 
     tpath = os.path.join(RAW, "third-%s.txt" % kid)
     third_rows = []
@@ -125,17 +141,31 @@ for kid in order:
                     problems.append("A30B30-not-pair-identical")
                 if esc[0][2][4] != str(resfin):
                     problems.append("A30-result-vs-gate(%s vs %s)" % (esc[0][2][4], resfin))
+                if esc[0][2][4] == "0" and c_rows:
+                    # gate escalated to 60M (c1..c4) -> the third must also
+                    # escalate: A60/B60 pair-identical with result == res60.
+                    esc60 = [r for r in third_rows if r[1] in ("A60", "B60")]
+                    if len(esc60) != 2:
+                        problems.append("A60B60-rows=%d" % len(esc60))
+                    if len(esc60) == 2:
+                        g0 = esc60[0][2][:7] + esc60[0][2][8:]
+                        g1 = esc60[1][2][:7] + esc60[1][2][8:]
+                        if g0 != g1:
+                            problems.append("A60B60-not-pair-identical")
+                        if res60 is not None and esc60[0][2][4] != str(res60):
+                            problems.append("A60-result-vs-c60(%s vs %s)" % (esc60[0][2][4], res60))
         elif a_rows[0][2][4] != str(resfin):
             problems.append("third-result-vs-gate(%s vs %s)" % (a_rows[0][2][4], resfin))
-    if any(r[2][4] == "1" for r in third_rows):
-        problems.append("WIN-third-row")
+    if any(r[2][4] == "1" for r in third_rows if r[0] != 60000000):
+        problems.append("WIN-third-row-below-60M")
 
     if problems:
         fails += 1
         print("FAIL %s: %s" % (kid, "; ".join(problems)))
     else:
         passes += 1
-        print("PASS %s capres=%d res15=%s result=%s nodes=%s" % (kid, capres, res15, resfin, next(iter(nodes)) if nodes else "?"))
+        final = res60 if (res60 is not None and res60 != 0) else resfin
+        print("PASS %s capres=%d res15=%s result=%s nodes=%s" % (kid, capres, res15, final, next(iter(nodes)) if nodes else "?"))
 
 print("AUDIT done-keys=%d PASS=%d FAIL=%d" % (len(done_keys), passes, fails))
 remaining = [k for k in order if k not in set(done_keys)]

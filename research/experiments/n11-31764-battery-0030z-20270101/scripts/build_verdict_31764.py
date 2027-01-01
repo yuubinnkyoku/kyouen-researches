@@ -2,7 +2,11 @@
 """Build costchild-verdict CSV for the 31764 battery from raw transcripts.
 
 Extraction rules (lane convention):
-- gate verdict/nodes: from the resolving-cap pass (pp1 when cap=15M, b1 when cap=30M).
+- gate verdict/nodes: from the resolving-cap pass (pp1 when cap=15M, b1 when cap=30M);
+  if that pass is INDET (result=0) and a 60M supplementary gate tier exists
+  (c1..c4 in raw-gate-passes.txt, node-exact per the audit), c1 @60M is the
+  final gate verdict and the CSV cap column reports 60000000 (the 925556
+  deep-trap pattern).
 - third verdict/nodes: from the third A run at the resolving cap; if the third
   was INDET (runlimit:cap) at the gate's resolving cap, use the escalated 30M
   A30/B30 pair (recorded in raw-third.txt) and set third_cap=30000000; if the
@@ -24,8 +28,10 @@ with open(os.path.join(ROOT, "input", "keys-31764.txt")) as f:
             keys[parts[0]] = (parts[1], parts[2])
 
 done = sorted(
-    int(re.match(r"done-(\d+)\.txt", os.path.basename(p)).group(1))
+    int(m.group(1))
     for p in glob.glob(os.path.join(RAW, "done-*.txt"))
+    for m in [re.match(r"done-(\d+)\.txt", os.path.basename(p))]
+    if m
 )
 
 gate = {}  # (kid, cap, tag) -> {res, nodes}
@@ -51,6 +57,16 @@ for kid in done:
     cap = re.search(r"capres=(\d+)", dm).group(1)
     gp = "b1" if cap == "30000000" else "pp1"
     gres, gnodes = gate[(kid, cap, gp)]
+    # gate-side 60M escalation (the 925556 deep-trap pattern): gate INDET at
+    # the resolving cap -> c1 @60M (with c1..c4 node-exact per the audit) is
+    # the final gate verdict; the CSV cap column reports the tier that
+    # actually resolved the key.
+    if gres == "0":
+        g60 = gate.get((kid, "60000000", "c1"))
+        if g60 is not None and g60[0] != "0":
+            gres, gnodes = g60
+            cap = "60000000"
+            notes.append((kid, "gate-INDET-at-battery-cap-escalated-60M-c1"))
     # third at resolving cap
     tA = third.get((kid, cap, "A"))
     tB = third.get((kid, cap, "B"))
