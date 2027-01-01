@@ -1,0 +1,64 @@
+{
+ "kit": "caps-m4row-leadt0-20270101",
+ "lane": "fast",
+ "date": "2027-01-01",
+ "gates": [
+  {
+   "gate": "G1-LEADID",
+   "checks": 637,
+   "fails": 0
+  },
+  {
+   "gate": "G2-A67",
+   "checks": 1220,
+   "fails": 0
+  },
+  {
+   "gate": "G3-DEG",
+   "checks": 2052,
+   "fails": 0
+  },
+  {
+   "gate": "G4-VANISH",
+   "checks": 92,
+   "fails": 0
+  },
+  {
+   "gate": "G5-BAND",
+   "checks": 1680,
+   "fails": 0
+  },
+  {
+   "gate": "G6-LOWDIAG",
+   "checks": 16386,
+   "fails": 0
+  },
+  {
+   "gate": "G7-TIE",
+   "checks": 35,
+   "fails": 0
+  }
+ ],
+ "total_checks": 22102,
+ "total_fails": 0,
+ "status": "PASS",
+ "fail_samples": [],
+ "results": {
+  "theorem_lead_t0": "d_{a+1}(0) = (a+1)! c_a(v), c_a(v) = 2(v+1)^{a-4}v^3 - (v+1)^{a-1} - v^{a-1} (universal, hand proof)",
+  "corollary_a67": "c_6, c_7 < 0 for all v >= 1 (expansion all-positive; universal)",
+  "flips": {
+   "8": 12,
+   "9": 8,
+   "10": 6,
+   "11": 6,
+   "12": 5,
+   "13": 5,
+   "14": 5
+  },
+  "obs_t0_band_vanish": "c_a(v)>0 => entire t=0 negative band vanishes (census a=8,9,10)",
+  "obs_band_necessary": "t>=1: d_k(t)<0 => a-t <= k <= a+1 for a<=14 (census); 7 pinned counterexamples at a>=15, v=2",
+  "obs_lowdiag_nonneg": "t>=1, k+t<=a-1, a<=14 => d_k(t) >= 0 (census); same 7 counters at a>=15",
+  "obs_t0_lo_v2": "d_{a-1}(0) < 0 on (a,2) for a in [6,20] (census)"
+ },
+ "deterministic": true
+}
