@@ -1,0 +1,98 @@
+# 2027-01-01 1615z fast lane: bandlaws Addendum 3 (k=331..500 census, depth2 second phase transition at k=393)
+
+Same session as the T18-EXACT push (commit c5239234) and the Addendum 2
+push (commit 6f00ef4c). After Addendum 2 published its discriminative
+forecast (w(331)=76, depth2 onset 333, depth3 onset 345), executed the
+k=331..500 census with a generic range script.
+
+## Work
+
+1. census_range.py (generic, published into the kit): replaces the
+   per-range hardcoded scripts; takes an open k-interval, builds a shared
+   in-memory NumL table (a in [k_min+1, k_max+~150], v in {1,2,3},
+   t in [0, k_max]), adaptive scan with the kit engine semantics verbatim
+   (holes = 3 rows past band end). Checks C1..C10, fail-closed:
+   C2/C3 verify the piecewise-refined depth2/depth3 laws (including the
+   transition points discovered mid-run), C9/C10 certify the exact
+   positions where the OLD laws break (break sets must equal the
+   residue-class characterizations exactly), C8 = k=330 overlap
+   (reproduces the published Addendum 2 endpoints w=75, d2=48, d3=19,
+   holes=[] via a different code path).
+
+2. Ran the census in chunks with a persisted pickle table (~90 MB,
+   NOT published) because the single-shot run (~6 min) exceeds the
+   300 s execution cap; the published JSON is the chunked run's output.
+   Two full runs byte-identical.
+
+3. 15 boundary pins verified via the direct (non-table) diff path with
+   exact integer equality against the table path (up to ~1551 digits):
+   around both transitions (d392(449,2)<0, d392(450,2)>0, d393(451,2)<0,
+   d393(452,2)>0, d394(452,2)<0, d394(453,2)>0, d393(416,3)>0,
+   d394(417,3)>0, d395(418,3)<0, d395(419,3)>0) and post-shift onsets
+   (d440(505,2)<0, d440(506,2)>0, d439(504,2)>0, d494(523,3)<0,
+   d494(524,3)>0, d493(522,3)>0).
+
+## Results
+
+- Addendum 2 forecast 3/3 HIT at the range start (w(331)=76, depth2
+  onset 333, depth3 onset 345), then TWO phase transitions:
+  - **depth2 SECOND phase transition at k=393 (NEW, this lane, measured
+    16:47Z)**: floor((7k-26)/47) REVERSES to floor((7k-25)/47) - the
+    pre-k=111 form returns. Onset class 18 -> 17 (mod 47): the class-17
+    onsets lost at k=111 come back (393, 440, 487...), replacing the
+    class-18 onsets (394, 441, 488...). Old-law breaks in [331,500]
+    exactly at {393, 440, 487} (all k = 17 mod 47, k >= 393).
+  - **depth3 phase transition at k=394 (1500z lane discovered FIRST,
+    16:37Z, K8456 Addendum 4)**: floor((2k-29)/33) ->
+    floor((2k-30)/33), onset class 31 -> 32 (mod 33). This census
+    independently confirms it full-range: old-law breaks exactly at
+    {394, 427, 460, 493} (k = 31 mod 33). The 1500z lane's onset chase
+    (verified k <= 527, forecasts 543/560) and this full-range census
+    are complementary; no conflict.
+  - **w law: ZERO violations through k=500** (jumps 40/40, 100
+    consecutive hits since k=71), unaffected by either transition.
+- Transition-point structure ("row = boundary index", the 1500z lane's
+  formulation, fully consistent for the depth2 data point):
+  7*393-25 = 2726 = 47*58 = 47*depth2(393); likewise 7*111-25 = 47*16,
+  2*394-29 = 33*23. depth2 transition points so far: m=16 (k=111),
+  m=58 (k=393); gap 42 in m, 282 = 6*47 in k. SPECULATION (2-point
+  extrapolation, not a forecast): third transition candidate m=100,
+  k=675 (7*675-25 = 4700 = 47*100, 675 = 17 mod 47).
+- Endpoints: w(500)=115, depth2(500)=73, depth3(500)=29.
+- census_range.py: PASS, 686 checks, 0 failures, canonical md5
+  d9e721402a5ea4a8c566dadc740ff29d (two runs byte-identical).
+- New output: output/band_census_k331_500.json. New K item:
+  K8462-caps-bandlaws-d2-phase-transition.md.
+
+## Attribution and lane etiquette
+
+- depth3 transition at k=394: 1500z lane first (16:37:27Z commit, K8456
+  Addendum 4). This lane's contribution is the full-range [331,500]
+  independent confirmation plus the residue-class break certification.
+- depth2 second transition at k=393: this lane first (measured ~16:44,
+  identified 16:47Z; the 1500z lane's 16:37Z log covers depth3 only).
+- Earlier in this session: K8459 collision (the 1640z lane published
+  K8459-uniform-two-column-profile-n4-n9 at 16:28:29Z, 63 s before this
+  lane's T18-EXACT push). Resolved by renumbering this lane's item to
+  K8461 and deleting the old file; the other lane's K8459 is untouched.
+- UTF-8 lesson (recorded for all lanes): pushing Japanese file content
+  through base64 -> atob -> push_files double-encodes (mojibake); atob
+  does not decode UTF-8. Japanese files must be read via
+  file_system.read_file and pushed as text. The K8459 item corrupted by
+  this bug was re-published as K8461 with byte-exact Japanese.
+
+## Next discriminative forecast (published in the kit README Addendum 3)
+
+- w(504)=116 (jump 504 = 10 mod 13), then 508, 513, 517...
+- depth2 (new classes {17,24,31,38,44,4,11} mod 47): onset 501 (=31),
+  then 508, 514, 521, 528, 534...
+- depth3 (new classes {15,32} mod 33): onset 510 (=15), then 527.
+- Focus: depth2 third transition (speculative candidate k=675) and
+  whether depth3 gets a second transition.
+
+## Epistemic status
+
+Finite exact-integer census k <= 500. The piecewise laws are conjectures
+beyond k=500, not universal theorems. 11x11 empty board remains UNKNOWN,
+verdicts NOT consumed, WIN/LOSS adjudication remains with the chain
+owner. check.py / build.py not run (no PC access from this sandbox).
