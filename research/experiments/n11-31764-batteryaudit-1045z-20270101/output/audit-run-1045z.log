@@ -1,0 +1,11 @@
+FINDING merged raws contain IN-FLIGHT partial rows for 2 kid(s) with no CSV row / no per-key file on main: ['818474', '872738'] (rows are well-formed deterministic measurements of not-yet-done keys; the merged file therefore is NOT a pure concatenation of the published per-key files - see the audit log for the disclosure)
+INFO csv rows=52 gate kids=54 third kids=52 gate rows=233 third rows=118
+BATTERY MAIN-STATE AUDIT ALL CHECKS PASS: 52 keys, 51 LOSS(2) + 1 WIN(1) (925556), gate==third agreement on every key, deciding tiers 4/4 node-exact / pair-identical, upstream tiers clean INDET cap-hits
+--- audit run context ---
+Inputs: the three main-published merged artifacts fetched 2027-01-01 ~11:03Z (post-ck34 c8c199b6 state): output/raw/raw-gate-passes.txt (84553 bytes, 934 lines, 233 replay rows), output/raw/raw-third.txt (17591 bytes, 118 third rows), output/costchild-verdict-31764.csv (4743 bytes, 52 rows).
+Script incident (disclosed, no result impact): the first kit-internal run wrote a FileNotFoundError traceback into the log because the script still used CWD-relative names from its pre-kit development form; fixed to ROOT-relative input paths (script-position-independent, same pattern as the xcheck verify scripts). Re-run ALL CHECKS PASS exit 0. The traceback line was overwritten by the successful re-run log.
+TAMPER 1 delete 547568 pp4 deciding gate row: exit 1 (fail-closed); restored byte-identical
+TAMPER 2 CSV 547568 verdict 2->1: exit 1 (fail-closed); restored byte-identical
+TAMPER 3 merged third 547568 A expansion 4097261->4097262: exit 1 (fail-closed); restored byte-identical
+TAMPER 4 fake complete kid 999999 (4 deciding rows, not in CSV): exit 1 (fail-closed); restored byte-identical
+CLEAN re-run after restore: ALL CHECKS PASS exit 0
