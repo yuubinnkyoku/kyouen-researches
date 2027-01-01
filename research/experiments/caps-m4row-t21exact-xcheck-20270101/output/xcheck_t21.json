@@ -1,0 +1,50 @@
+{
+ "kit": "caps-m4row-t21exact-xcheck-20270101",
+ "theorem": "T21-EXACT",
+ "gates": [
+  {
+   "name": "X1-ENGINE",
+   "checks": 11400,
+   "errors": [],
+   "pass": true
+  },
+  {
+   "name": "X2-D21GRID",
+   "checks": 4140,
+   "errors": [],
+   "pass": true
+  },
+  {
+   "name": "X3-BAND",
+   "checks": 178,
+   "errors": [],
+   "pass": true
+  },
+  {
+   "name": "X4-ZEROSET",
+   "checks": 5120,
+   "errors": [],
+   "pass": true
+  },
+  {
+   "name": "X5-TABLES",
+   "checks": 108,
+   "errors": [],
+   "pass": true
+  },
+  {
+   "name": "X6-PINS",
+   "checks": 36,
+   "errors": [],
+   "pass": true
+  },
+  {
+   "name": "TX-TAMPER",
+   "checks": 1,
+   "errors": [],
+   "pass": true
+  }
+ ],
+ "all_pass": true,
+ "total_checks": 20983
+}
