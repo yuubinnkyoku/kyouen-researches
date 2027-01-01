@@ -1,0 +1,31 @@
+{
+  "all_pass": true,
+  "gates": {
+    "G1-IDENT": {
+      "checks": 276,
+      "pass": true
+    },
+    "G2-PIN": {
+      "checks": 168,
+      "pass": true
+    },
+    "G3-STIR4": {
+      "checks": 40,
+      "pass": true
+    },
+    "G4-LEADFLIP": {
+      "checks": 54,
+      "pass": true
+    },
+    "G5-SIGN": {
+      "checks": 24972,
+      "pass": true
+    },
+    "G6-V0": {
+      "checks": 22,
+      "pass": true
+    }
+  },
+  "kit": "K8432-caps-m4row-j3row",
+  "total_checks": 25532
+}
