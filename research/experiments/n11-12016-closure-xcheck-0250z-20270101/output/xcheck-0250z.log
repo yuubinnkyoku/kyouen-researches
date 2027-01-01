@@ -1,0 +1,15 @@
+PASS X1 keys=63 63
+PASS X2 gate kids=63 63
+PASS X3 resolving-cap node-exact all 63 []
+PASS X4 third pairs identical all 63
+PASS X5 gate==third verdict all 63
+PASS X6 all LOSS(2) (result=2), 0 WIN
+PASS X7 CSV rows=63+header 64
+PASS X8 CSV matches re-derivation 63/63 []
+PASS X9 audit 63 PASS consistent 63 rows
+PASS X10 k18cal END gate pins 2,794,769 result=2
+PASS X11 k18cal END third pin 3,206,199/1,825,665 ttOv=66,792 clean
+PASS X12 zero WIN rows in all raws gate=[] third=[]
+PASS X13 all 26 k18cal third rows pin-consistent
+
+XCHECK: ALL PASS 13/13
