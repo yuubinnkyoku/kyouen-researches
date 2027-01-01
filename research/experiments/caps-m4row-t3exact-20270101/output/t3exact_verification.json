@@ -1,0 +1,60 @@
+{
+ "claims": {
+  "K-ZERO-EXACT-census": "finite observation only (G7), k in [1,12] x a in [max(6,k+1),45] x v in [0,110]; NOT a theorem",
+  "T3-EXACT": "universal hand proof; machine-checked components: product forms per-a complete (G1), band/mid1/tail regimes (G2/G3/G4), E monotonicity + parity closed forms + polynomial pins (G4), census (G5/G5X)"
+ },
+ "gates": {
+  "G1-REG": {
+   "checks": 1094,
+   "disc_checks": 294,
+   "q2_root": 195,
+   "status": "PASS",
+   "t2_form": 840,
+   "t3_form": 840
+  },
+  "G2-BAND": {
+   "checks": 245,
+   "status": "PASS",
+   "summand_checks": 1470
+  },
+  "G3-MID1": {
+   "checks": 131,
+   "status": "PASS"
+  },
+  "G4-OUT": {
+   "checks": 2135,
+   "mono_tie": 2835,
+   "pins": 832,
+   "status": "PASS"
+  },
+  "G5-CENSUS": {
+   "band_zeros": 182,
+   "checks": 1377,
+   "status": "PASS"
+  },
+  "G5X-EXT": {
+   "band_zeros": 568,
+   "checks": 8305,
+   "status": "PASS"
+  },
+  "G6-DKX": {
+   "checks": 861,
+   "status": "PASS"
+  },
+  "G7-KMAP": {
+   "checks": 50172,
+   "status": "PASS"
+  }
+ },
+ "ok": true,
+ "tamper": {
+  "T1-BAND": "detected",
+  "T2-Q3": "detected",
+  "T3-ENGINE": "detected",
+  "T3b-ENGINE": "detected",
+  "T4-DIFF": "detected",
+  "T5-PE": "detected",
+  "T6-PO": "detected",
+  "T7-QUARTIC": "detected"
+ }
+}
