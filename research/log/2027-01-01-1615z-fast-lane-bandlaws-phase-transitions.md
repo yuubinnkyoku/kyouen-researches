@@ -305,3 +305,31 @@ endpoints (161, 103, 41).
   endpoints (165, 106, 42). NOTE: a census past k=723 needs a
   fresh NumL table with t <= 800 (probe_k722_tab.pkl only covers
   t <= 723).
+
+## Addendum 10 (same session): k=769 probe - FOURTH consecutive class-17 falsification, no third transition at 769
+
+Executed the discriminative probe at the next class-17 onset k=769
+(m=114), the sole discriminating point (depth2(768)=113 and
+depth2(770)=114 under both hypotheses). New probe_k769.py (modeled
+on probe_k722.py, k in {768,769,770}, t <= 770, rows a in
+[769,951], exact integers).
+
+- VERDICT: NO TRANSITION AT k=769. depth2(769) = 114 = current law
+  floor((7k-25)/47). FOURTH consecutive class-17 falsification
+  (628, 675, 722, 769). The K8462 2-point extrapolation series is
+  now 0/4. Next class-17 onsets: 816, 863, 910.
+- Secondary checks 45..47 k past the census frontier k=723:
+  w(768)=w(769)=w(770)=177 per w_law (the k=768 jump is not
+  adjudicable - w(767) is uncensused), depth3 all 45 per d3_law
+  (no onset in range), holes=[] at all three k.
+- Verification: 15 checks PASS, 0 failures, canonical md5
+  7e189c53806a1d9198ffd205aa90429d, byte-identical rerun, 18 pins
+  via the direct non-table path with exact integer equality
+  against the table path.
+- OPERATIONAL NOTE: the sandbox has a 1 GiB cgroup memory cap;
+  the first single-shot k=724..800 census attempt (427 MB shared
+  NumL pickle) was OOM-killed during table load. All published
+  censuses (pickle <= 327 MB) ran fine. The k=724..800 census
+  will be split into runs with pickle ~330 MB or less.
+  probe_k769.py drops the page cache via posix_fadvise after
+  loading (no semantic effect).
