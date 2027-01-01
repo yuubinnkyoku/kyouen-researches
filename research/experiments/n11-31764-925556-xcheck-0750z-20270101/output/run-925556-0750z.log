@@ -1,0 +1,70 @@
+925556 third-party xcheck run log (0750z, 2027-01-01, 0720z long-term lane)
+
+07:47:00Z  target selection: 925556 (ck25 833ccdc2, 07:44:38Z) is the
+           battery's FIRST NON-LOSS key - RESOLVED WIN(1) at the 60M
+           deciding tier (deep-trap archetype: 15M/30M gate and third
+           tiers all INDET runlimit:cap; gate c1-c4 @60M node-exact
+           37,618,525 result=1 clean; third A60/B60 @60M
+           pair-identical result=1 nodes 45,416,064 clean; verdict
+           row cap=60000000 gate=third agreement). A WIN candidate
+           halts the battery under STOP_AT_WIN pending chain-owner
+           adjudication, so it is the single highest-value
+           verification target in the battery. Precedent: the 0430z
+           lane's 408915 xcheck (12016 battery deep-trap 60M deciding
+           tier) and the 0515z lane's 760030 WIN-candidate xcheck.
+           The 0620z lane remains alive; battery kit untouched, no
+           runner launched.
+07:47:30Z  kit setup: engines copied from the sha-verified 926824
+           xcheck kit (same battery MANIFEST pins). Published
+           comparison rows fetched from main this session:
+           gate-925556.txt (12 replay rows pp1-4 + b1-b4 + c1-c4),
+           third-925556.txt (6 rows A/B + A30/B30 + A60/B60),
+           legal-925556.txt, done-925556.txt.
+           legal probe (third cap=1): derived 105 == published 105,
+           full row byte-identical (quads=95670).
+07:48-07:58Z  deciding-tier remeasurement, one fresh-cold node
+           process per pass. The upstream 15M/30M INDET tiers are
+           mechanical cap-hit rows and were NOT remeasured (408915
+           precedent, disclosed in the README).
+  c1 @60M  37618525 result=1 wall 214  == published c1
+  c2 @60M  37618525 result=1 wall 214  == published c2
+  c3 @60M  37618525 result=1 wall 212  == published c3
+  c4 @60M  37618525 result=1 wall 210  == published c4
+  A60x @60M res1 45416064/22381499 ttOv 41221760 clean wall 131.60
+           == published A60
+  B60x @60M res1 45416064/22381499 ttOv 41221760 clean wall 135.08
+           == published B60
+           Disclosure: the first A60x/B60x attempt ran the pair
+           2-parallel and hit the 295s bash cap (both processes
+           killed mid-run; xcheck-third.txt verified 0 bytes, no
+           torn row); the passes were re-run single and completed
+           cleanly. Gate c-passes were run single throughout (each
+           ~210-214s vs the 295s cap).
+
+[verification]
+scripts/xcheck_verify_31764_925556.py (stdlib, fail-closed):
+  G1 legal 105 (derived == published),
+  G2 gate c1-c4 @60M: 4/4 node-exact 37618525 result=1,
+  G3 third A60x/B60x @60M pair-identical (1,45416064,22381499)
+     ttOv 41221760 clean,
+  G4 published cross-comparison: all 4 gate rows and both third
+     rows field-exact vs the published deciding-tier rows (tag,
+     wall_s excluded); published A60/B60 pair-identical,
+  G5 two-impl WIN agreement: gate 4/4 result=1 AND third pair
+     result=1; no LOSS(2) row in the deciding tier (a mixed
+     reading would be a hard conflict for the chain owner).
+Result: XCHECK VERIFY ALL GATES PASS (G1..G5), exit 0.
+7/7 measurement processes node-exact IDENTICAL vs published rows.
+
+[notes]
+- battery kit untouched; no runner launched; the in-flight battery
+  belongs to the 0620z lane (alive, ck25/ck25b 07:44Z).
+- only main-published rows compared; the stale done-925556.txt
+  marker (KEY_DONE capres=30000000 res15=0 05:00:03Z, predating the
+  60M treatment) is the battery's own in-treatment hold artifact,
+  observed but not touched by this lane.
+- 11x11 empty board UNKNOWN; no verdicts consumed; all rows remain
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right. This xcheck is an independent-verification
+  statement about the published 925556 deciding-tier evidence; it
+  does NOT adjudicate the WIN candidate.
