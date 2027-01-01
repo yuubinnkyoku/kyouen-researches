@@ -1,0 +1,15 @@
+PASS G1 legal 760030 derived=99 quads=quads=95670
+PASS G2 gate x1-x4 @15M 4/4 res=0 nodes=15,000,000 INDET (budget-exhausted)
+PASS G3 battery y1-y4 @30M 4/4 node-exact 18,787,677 result=1 == published b1-b4
+PASS G4 third X/Y @30M pair-identical WIN(1) 22,132,747/11,369,809 clean
+PASS G5 third node-exact == published A/B (ttOverwrites=17,938,443 memoPower=22 quads=95,670)
+PASS G6 k18cal START+END pins reproduced (gate 2,794,769 result=2 x4; third 3,206,199/1,825,665 ttOv=66,792)
+PASS G7 WIN(1) reproduced on all 6 resolving rows (y1-y4 gate battery + X/Y third)
+PASS N1 battery node-tamper detected
+PASS N2 gate result-tamper detected
+PASS N3 missing-tag set detected
+PASS N4 third node-tamper detected
+PASS N5 third ttOv-tamper detected
+PASS N6 empty-row set detected
+
+ALL GATES PASS (G1-G7 + N1-N6)
