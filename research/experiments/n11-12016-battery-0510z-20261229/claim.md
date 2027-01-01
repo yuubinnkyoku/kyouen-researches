@@ -1761,3 +1761,31 @@ rows, STOP_AT_WIN not triggered. 1 key remaining: 347542.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Reset wave 5 disclosure (0115z long-term lane, 2027-01-01 ~02:09Z)
+
+Env reset between 02:07:46Z (last live poll: 347542 b3 done
+02:06:30Z) and 02:10:02Z wiped the local kit and killed runner r29
+(parallel_slice_12016.sh, pid 15893) mid-347542. Zero
+published-evidence loss: all 62 done keys' raws, claim, and log
+stand on main through ck40 (d16f362c).
+
+Lost in-flight local-only observations for 347542 (disclosed as
+dead evidence, to be fully re-measured fresh-cold):
+
+- legal probe: derived=108 expected=108 PASS (01:50:50Z).
+- gate pp1-pp4 @15M all INDET (res=0): pp1 done 01:54:24Z, pp2
+  01:57:20Z, pp3 01:58:52Z, pp4 02:00:16Z.
+- 30M battery: b1 done 02:02:22Z node-exact 21,988,319 result=2;
+  b2 done 02:04:25Z; b3 done 02:06:30Z (b2/b3 node counts not
+  retained in the session context); b4 in flight at reset; third
+  A/B @30M never started.
+
+Recovery: full kit re-bridge from main (440 files, git-blob-SHA-1
+verified per file), runner relaunch r30 for the last key 347542
+fresh-cold from the legal probe. 62/63 unchanged; battery state
+IN FLIGHT (1 key remaining).
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
