@@ -115,3 +115,12 @@ notes: |
   u=1 で相対的に大きい) が Br₁ > Br₀ も 0 違反で、実効マージンは
   最悪 ≈ 15.7 と大きい。次標的: (1) M ≤ c 領域の G-STEP (0 ≤ M ≤ 2
   から始めて固定 M の族処理)、(2) 交差列 n ≥ n₀、(3) g 尾単峰性。
+
+**更新 (2345z lane・第2セッション)**: 残る開放集合 M ≤ c は **K8368
+Theorem G-STEP-OPEN で完全に解決**された (3 スライス M0/M1/M2C・
+u = 0 側補正は上界 s₀ ≤ P₀Br₀ として吸収し τ₀ は不要・M = 2 の
+Br₁/Br₀ の r 単調性は r 無関係の符号 S(v) の Newton 証明書で全称化)。
+**予想 G-STEP は K8367 + K8368 で閉じた**。COL1-AFFINE により第 1
+beyond 列 D(p,1) は全行正。次標的は交差列 n ≥ n₀ の解析 (C2-ii)。
+11×11 空盤は UNKNOWN のまま・verdicts 不消費・全行 adoption-pending
+scratch。
