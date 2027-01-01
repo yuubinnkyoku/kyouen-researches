@@ -1,0 +1,52 @@
+# run-913098-1630z.log -- 1630z long-term lane, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 913098
+# (done 06:45:18Z; standard @15M archetype: done capres=15000000
+# res15=2, no escalation; CSV row 913098 legal=113 cap=15000000
+# verdict=2 nodes=8003577 third=2). Single-service {31764} (not one
+# of the battery's four dual-service keys 905001/926832/923940/
+# 926836, per the 1120z count-basis correction log 3094b11a).
+# Census-driven un-xchecked-key selection: heaviest nodes 8003577
+# among the remaining un-xchecked published keys (26 remained at
+# session start; baseline 38 kits / 37 distinct keys of 63 done,
+# re-established by commit enumeration this session). Host: 2-core
+# sandbox, node v22.23.5, single-run stages (the first 2-way
+# parallel gate pair produced an empty g2 file - disclosed below;
+# all stages re-run singly, absolute paths).
+RUN_START 913098 xcheck 1630z 16:17:00Z
+STAGE_DONE 913098 legal - 16:17:30Z (derived=113, no --legal flag)
+STAGE_DONE 913098 gate g1 16:18:30Z
+STAGE_DONE 913098 gate g2 16:20:30Z (singly, after empty-file repair)
+STAGE_DONE 913098 gate g3 16:22:00Z
+STAGE_DONE 913098 gate g4 16:22:30Z
+STAGE_DONE 913098 third X 16:23:30Z
+STAGE_DONE 913098 third Y 16:24:00Z
+RUN_END 913098 16:24:00Z
+# wall_s: gate g1 46 / g2 45 / g3 45 / g4 47; third X 30.20 / Y 30.23
+# (published 108-122 / 73.04-87.32 on the battery host; wall_s
+# excluded from all node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 113==; g1-g4 @15M 4/4 node-exact 8003577 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 9553159 ttHits 4857522 ttOv 5358857 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# generated from the 926795 1330z template by full-rewrite constant
+# substitution + complete post-port diff; one stale docstring
+# constant legal=109->113 caught by the post-port grep and fixed
+# before the first verify run; comparison logic unchanged).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 8003577->8003578: FAIL (G2+G4), restored
+TAMPER T2 third X result 2->18: FAIL (G3+G4), restored
+TAMPER T3 legal derived 113->108: FAIL (G1), restored
+TAMPER T4 published pp1 nodes 8003577->8003578: FAIL (G2+G4), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 39 xcheck kits / 38 distinct keys of 63 done in the
+# 31764 battery (872738 remains the only double-covered key).
+# Process disclosure: the first attempt at a 2-way parallel gate
+# pair (g1 & g2) left xg2.txt empty (0 bytes, no torn row); g2 was
+# re-run singly and completed node-exact. All later stages were
+# run singly. No measurement row was affected; the empty file was
+# never part of any comparison.
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
