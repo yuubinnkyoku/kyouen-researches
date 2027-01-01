@@ -1,0 +1,47 @@
+{
+ "all_pass": true,
+ "failed_gates": [],
+ "gates": [
+  {
+   "checks": 1191,
+   "errors": [],
+   "name": "G1-LEAD"
+  },
+  {
+   "checks": 777,
+   "errors": [],
+   "name": "G2-MLEAD"
+  },
+  {
+   "checks": 6769,
+   "errors": [],
+   "name": "G3-THRESH"
+  },
+  {
+   "checks": 314,
+   "errors": [],
+   "name": "G4-CENSUS"
+  },
+  {
+   "checks": 10,
+   "errors": [],
+   "name": "G5-DEEP"
+  },
+  {
+   "checks": 10,
+   "errors": [],
+   "name": "G6-CROSS"
+  },
+  {
+   "checks": 221,
+   "errors": [],
+   "name": "G7-ASYM"
+  }
+ ],
+ "kit": "caps-m4row-leadflip-20270101",
+ "md5": "eaff66ab1fcef11c46306711ef5f9bdd",
+ "seconds": 1.42,
+ "tamper": null,
+ "theorem": "NUML-LEAD+THRESH-FLIP",
+ "total_checks": 9292
+}
