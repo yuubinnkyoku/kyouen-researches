@@ -1,0 +1,15 @@
+comparison.txt - normalized (wall_s-stripped) diffs, published ck5 raws vs this fresh-cold re-measure
+
+gate-916580.txt (replay rows, fields 1-11,13-14):
+IDENTICAL
+
+third-916580.txt (third rows, fields 1-11,13-):
+IDENTICAL
+
+legal-916580.txt (fields 1-8,10-):
+IDENTICAL
+
+done-916580.txt:
+published: KEY_DONE 916580 capres=15000000 res15=1 23:45:38Z
+remeasure: KEY_DONE 916580 capres=15000000 res15=1 23:59:25Z
+(identical except timestamp)
