@@ -1,0 +1,135 @@
+{
+ "theorem": "RAW-STEP-3-M2: s3 > 6*s2 for all M=2 boards v>=3 (c in [0,v], a=3v-c+3); uniform sharp attained bound margin = s3/(6*s2) >= 3129836/2506595 with equality iff (v,c)=(3,3); boundary fully characterized (2 genuine v=2 failures (2,2,7),(2,1,8); (2,0,9) passes above the anchor; sharp threshold a>=9)",
+ "kit": "verify_rawstep3_m2.py",
+ "lane": "0245z fast lane, K8382 (provisional)",
+ "gates": [
+  {
+   "gate": "G1-REG",
+   "checks": 5241,
+   "fails": 0
+  },
+  {
+   "gate": "G2-CF",
+   "checks": 2589,
+   "fails": 0
+  },
+  {
+   "gate": "G3-POS",
+   "checks": 6428,
+   "fails": 0
+  },
+  {
+   "gate": "G4-RMONO",
+   "checks": 11254,
+   "fails": 0
+  },
+  {
+   "gate": "G5-VMONO",
+   "checks": 430,
+   "fails": 0
+  },
+  {
+   "gate": "G6-FINAL",
+   "checks": 13815,
+   "fails": 0
+  },
+  {
+   "gate": "G7-CONSEQ",
+   "checks": 369,
+   "fails": 0
+  }
+ ],
+ "total_checks": 40126,
+ "total_fails": 0,
+ "all_gates_pass": true,
+ "closed_forms": {
+  "s2": "(5v)!/(2v+c+2)! * Psi2; Psi2=(5v+1)*Br2-(2v+c-1)(2v+c)(2v+c+1)(2v+c+2)(4v+2c+16), Br2=4(5v)(5v-1)(5v-2)(5v-3)+40(5v)(5v-1)(5v-2)+5(v-c-2)(5v+4)(5v+3)(5v+2)",
+  "s3": "(6v)!/(3v+c+3)! * Psi3; Psi3=(6v+1)(6v+2)*Br3-(3v+c-1)(3v+c)(3v+c+1)(3v+c+2)(3v+c+3)(6v+2c+26), Br3=4(6v)(6v-1)(6v-2)(6v-3)+60(6v)(6v-1)(6v-2)+6(v-c-3)(6v+5)(6v+4)(6v+3)",
+  "margin": "(6v)!*(2v+c+2)!*Psi3 / (6*(5v)!*(3v+c+3)!*Psi2)"
+ },
+ "certificates": {
+  "psi3_quadrant_2d": {
+   "coords": "v=c+2+e covers c<=v-2",
+   "degree": 6,
+   "b00": 18033120,
+   "all_nonneg": true,
+   "nonzero_count": 28
+  },
+  "psi2_quadrant_2d": {
+   "coords": "v=c+2+e covers c<=v-2",
+   "degree": 5,
+   "b00": 529920,
+   "all_nonneg": true,
+   "nonzero_count": 21
+  },
+  "psi_strips_1d": {
+   "psi3_c=v-0": {
+    "v0": 3,
+    "degree": 6,
+    "b0": 132557760
+   },
+   "psi3_c=v-1": {
+    "v0": 3,
+    "degree": 6,
+    "b0": 163271520
+   },
+   "psi2_c=v-0": {
+    "v0": 3,
+    "degree": 5,
+    "b0": 2644320
+   },
+   "psi2_c=v-1": {
+    "v0": 3,
+    "degree": 5,
+    "b0": 3217440
+   }
+  },
+  "delta_quadrant_2d": {
+   "coords": "v=c+2+e covers steps c<=v-2",
+   "degree": 12,
+   "b00": 23509110643200,
+   "all_nonneg": true,
+   "nonzero_count": 91
+  },
+  "delta_strips_1d": {
+   "c=v-1": {
+    "v0": 3,
+    "degree": 12,
+    "b0": 1784669153817600
+   }
+  },
+  "vmono_d_exact_1d": {
+   "form": "NUM_X-DEN_X, NUM_X=(6v+1..6v+6)(3v+3)(3v+4)(3v+5)Psi3(v+1,v+1)Psi2(v,v), DEN_X=(5v+1..5v+5)(4v+4)(4v+5)(4v+6)(4v+7)Psi3(v,v)Psi2(v+1,v+1)",
+   "degree": 20,
+   "v0": 3,
+   "b0": 171963879399028033486848000,
+   "all_nonneg": true
+  }
+ },
+ "uniform_constant": {
+  "margin_bound": "3129836/2506595",
+  "s3_over_s2_bound": "18779016/2506595",
+  "sharp": true,
+  "attained": true,
+  "attained_at": "(v,c)=(3,3)",
+  "note": "strict R-MONO (Delta>0 everywhere via all-nonneg Newton certificates with positive b00/b0) and strict V-MONO (D_exact>0) give unique attainment; the boundary board (2,0,9) also exceeds the anchor, so the uniform bound holds on the full a>=9 M=2 domain"
+ },
+ "boundary": {
+  "v2_failures": {
+   "(2,2,a=7)": "10234/15705",
+   "(2,1,a=8)": "16478/16525"
+  },
+  "v2_pass": {
+   "(2,0,a=9)": "19679/13248"
+  },
+  "genuine": "all three v=2 boards have s2>0 and s3>0",
+  "no_a_below_7": "min a in the M=2 slice is 2v+3 >= 7",
+  "sharp_threshold": "a >= 9"
+ },
+ "consequences": {
+  "d6_observation": "d6(0)=s3-6s2+15s1-20s0 = (s3-6s2)+5(3s1-4s0) > 0 on v in [3,60] all c + spots (CENSUS, not theorem); 3s1>4s0 census-clean; with 3s1>4s0 the theorem gives d6(0) > 0 (conditional tie to the K8365 ROW-0-DOMINANCE row-0 chain, n=3, M=2 form)"
+ },
+ "rawstep3_status": "M=0 PROVED (K8380, uniform sharp 4096/729); M=1 PROVED (K8381, uniform sharp attained margin 149990/133437, s3/s2 749950/133437); M=2 PROVED (this, uniform sharp attained margin 3129836/2506595, s3/s2 18779016/2506595, sharp threshold a>=9, boundary fully characterized); M>=3 census-only (K8380: M=3 v in [2,25] clean, M=4 v in [2,12], M=7 v in [2,8] clean)",
+ "deterministic": true,
+ "elapsed_seconds": 2.59
+}
