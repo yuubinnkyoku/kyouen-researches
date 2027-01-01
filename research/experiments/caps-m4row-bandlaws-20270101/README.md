@@ -85,3 +85,29 @@ fail-closed: 1つでも失敗すれば非ゼロ終了・PASS出力を書かな�
 - output/band_census_k2_70.json — canonical md5 36ff1abaa9d06b315d21a9b2e2c33679
 - output/band_census_k71_200.json — canonical md5 f4c851aadac137635d1398585b53ed74
 - output/bandlaws_verification.json — verdict PASS・821チェック・canonical md5 946fd72800542987232f1116435854f8
+
+## Addendum 1 (同セッション): k=201..260 拡張
+
+出版直後に census を k=260 まで延長し、K8458 の3予報を検証した。
+
+- **3則とも [201,260] で違反ゼロ** (w・depth2・depth3 全 k で閉形式と一致)。
+- 帯幅拡大点 201, 205, 210, 214, 218, 223, 227, 231, 236, 240, 244, 249,
+  253, 257 — **14/14 的中** (k=71 以降 **44連続**)。
+- {1,2} 波 onset 206, 212, 219, 226, 232, 239, 246, 253, 259 — **9/9 的中**
+  (位相転移後 **23連続**・floor((7k−26)/47) は k=260 まで生存)。
+- {1,2,3} 波 onset 213, 229, 246 — **3/3 的中** (計14連続)。
+- 端点値: w(260)=59・depth2(260)=38・depth3(260)=14。
+- 新規出力: output/band_census_k201_260.json
+  (canonical md5 bb8f1b27963933cb654bb91bafaafcf7)。
+- verify_bandlaws.py を k=260 に拡張 (検証結果は下記追記)。
+
+**次の判別予報**: w(261)=60 (跳躍 261 ≡ 1 mod 13)・{1,2} 波 onset 266
+(≡ 31 mod 47)・{1,2,3} 波 onset 262 (≡ 31 mod 33)。
+
+### Addendum 1 検証結果 (k=260 拡張後のフルゲート)
+
+```
+python3 scripts/verify_bandlaws.py
+# verdict: PASS, checks: 1061, failures: 0 (~7 min)
+# canonical md5: 2a1a457c6232089c8e439211e50fef08
+```

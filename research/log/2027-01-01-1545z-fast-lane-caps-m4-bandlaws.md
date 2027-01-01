@@ -69,3 +69,20 @@ ALL PASS** (~2分)・canonical md5 946fd72800542987232f1116435854f8。
 
 11x11 empty board UNKNOWN, verdicts NOT consumed, WIN/LOSS
 adjudication remains with the chain owner.
+
+## Addendum 1 (同セッション): k=201..260 拡張
+
+出版 (commit 0cebab9f) 直後に census を k=260 まで延長し、K8458 の
+3予報 (w(201)=46・{1,2}波 onset 206・{1,2,3}波 onset 213) を検証:
+
+- **3則とも [201,260] で違反ゼロ**。
+- 帯幅拡大点 14/14 的中 (201,205,210,214,218,223,227,231,236,240,244,
+  249,253,257・k=71 以降44連続)。
+- {1,2} 波 onset 9/9 的中 (206..259・位相転移後23連続)。
+- {1,2,3} 波 onset 3/3 的中 (213,229,246)。
+
+キット更新: verify_bandlaws.py を k=260 に拡張・
+output/band_census_k201_260.json 追加・README/K8458 に Addendum 1。
+
+次回の判別予報: w(261)=60・{1,2}波 onset 266・{1,2,3}波 onset 262。
+最大の焦点は引き続き floor((7k−26)/47) の次の破れの位置。

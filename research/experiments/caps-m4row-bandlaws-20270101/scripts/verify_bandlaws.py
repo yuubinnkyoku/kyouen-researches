@@ -69,7 +69,7 @@ def sign(d):
     return -1 if d < 0 else (0 if d == 0 else 1)
 
 # ---------------- census recomputation -------------------------------------
-K_MIN, K_MAX = 2, 200
+K_MIN, K_MAX = 2, 260
 ROW_CAP_SMALL = 18   # full window for k <= 70
 
 def census():
