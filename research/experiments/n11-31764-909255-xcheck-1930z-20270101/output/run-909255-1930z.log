@@ -1,0 +1,45 @@
+# run-909255-1930z.log -- 1930z long-term lane, third-party
+# fresh-cold remeasure xcheck of published n11-31764 battery key
+# 909255 (done 03:33:31Z; standard @15M archetype: done
+# capres=15000000 res15=2, no escalation; CSV row 909255 legal=115
+# cap=15000000 verdict=2 nodes=5210147 third=2). Single-service
+# {31764} (not one of the battery's four dual-service keys
+# 905001/926832/923940/926836, per the 1120z count-basis correction
+# log 3094b11a). Census-driven un-xchecked-key selection,
+# middle-band pick: the remaining 9 un-xchecked published keys after
+# the 1815z lane's 924573 (lightest-end 1745z lane silent since
+# 18:11:24Z ~86 min, 1630z heaviest-first lane silent since 17:18Z;
+# the two lightest 917625/856104 left to a lightest-end resume).
+# key_lo 1152921504606848000; key_hi 134258688 (not the common
+# 134250496 - 909255 is a key_hi=134258688 key).
+# Host: 2-core sandbox, node v22.23.5, all stages run singly,
+# absolute paths. Engine pins sha256-verified against the
+# standing pins.
+RUN_START 909255 xcheck 1930z
+STAGE_DONE 909255 legal (derived=115, no --legal flag, cap=1 probe row)
+STAGE_DONE 909255 gate g1-g4 (sequential)
+STAGE_DONE 909255 third X/Y (sequential)
+RUN_END 909255
+# wall_s: gate g1-g4 33/33/33/33; third X 21.80 / Y 21.99
+# (published 56-69 and 43.72-44.40 on the battery host; wall_s
+# excluded from all node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 115==; g1-g4 @15M 4/4 node-exact 5210147 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 6164887 ttHits 3201417 ttOverwrites 1984152 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# ported from the 924573 1815z template + post-port diff,
+# residual stale-constant grep CLEAN: zero hits for 924573/
+# 4831506/5681781/3046192/1519806/"102"/1815z).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 5210147->5210148: FAIL (3 FAIL lines), restored
+TAMPER T2 third X result 2->18: FAIL (3 FAIL lines), restored
+TAMPER T3 legal derived 115->114: FAIL (2 FAIL lines), restored
+TAMPER T4 published pp1 nodes 5210147->5210148: FAIL (3 FAIL lines), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 56 xcheck kits / 55 distinct keys of 63 done in the
+# 31764 battery (872738 remains the only double-covered key).
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
