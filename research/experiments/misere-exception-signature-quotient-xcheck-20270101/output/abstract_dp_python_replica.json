@@ -1,0 +1,49 @@
+{
+  "all_pass": true,
+  "cases": {
+    "1": {
+      "mismatches": 0,
+      "states": 15
+    },
+    "10": {
+      "mismatches": 0,
+      "states": 1961256
+    },
+    "2": {
+      "mismatches": 0,
+      "states": 120
+    },
+    "3": {
+      "mismatches": 0,
+      "states": 680
+    },
+    "4": {
+      "mismatches": 0,
+      "states": 3060
+    },
+    "5": {
+      "mismatches": 0,
+      "states": 11628
+    },
+    "6": {
+      "mismatches": 0,
+      "states": 38760
+    },
+    "7": {
+      "mismatches": 0,
+      "states": 116280
+    },
+    "8": {
+      "mismatches": 0,
+      "states": 319770
+    },
+    "9": {
+      "mismatches": 0,
+      "states": 817190
+    }
+  },
+  "expected_total_states": 3268759,
+  "failures": [],
+  "implementation": "independent Python replica of abstract_dp.cpp",
+  "total_states": 3268759
+}

@@ -1,0 +1,61 @@
+{
+  "all_pass": true,
+  "checks": {
+    "abstract_dp_python_replica": {
+      "all_pre_registered_counts_reproduced": true,
+      "method": "independent Python re-implementation of abstract_dp.cpp (no C++ compiler in xcheck env)",
+      "mismatches": 0,
+      "note": "cross-language re-derivation; stronger than the published kit's own check which only validates the C++ output file against pre-registered counts",
+      "pass": true,
+      "state_counts": {
+        "1": 15,
+        "10": 1961256,
+        "2": 120,
+        "3": 680,
+        "4": 3060,
+        "5": 11628,
+        "6": 38760,
+        "7": 116280,
+        "8": 319770,
+        "9": 817190
+      },
+      "total_states": 3268759
+    },
+    "behavior_table_regeneration": {
+      "byte_exact": true,
+      "md5_published": "6a8c01fc8ee4cb569b125e40e615f099",
+      "md5_regenerated": "6a8c01fc8ee4cb569b125e40e615f099",
+      "method": "build_behavior_table.py re-run from fetched source JSON in fresh environment",
+      "pass": true
+    },
+    "source_json_sha256": {
+      "actual": "0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e",
+      "expected": "0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e",
+      "pass": true
+    },
+    "verify_abstract_dp_rerun": {
+      "all_pass": true,
+      "cases_match": true,
+      "exit": 0,
+      "lf_canonical_sha256_match": true,
+      "note": "raw_sha256 differs only by CRLF/LF line endings; lf-canonical hash matches",
+      "pass": true
+    },
+    "verify_quotient_rerun": {
+      "all_pass": true,
+      "alternative_witnesses_checked": 132840,
+      "exit": 0,
+      "output_byte_exact_vs_published": true,
+      "pass": true,
+      "quotient_contexts": 132840,
+      "quotient_failures": 0,
+      "witnesses_checked": 132840
+    }
+  },
+  "limitations": [
+    "abstract_dp.cpp itself was not recompiled (no C++ compiler in the xcheck environment); the Python replica re-implements its algorithm from the published source",
+    "the C++ raw output file abstract_dp.txt was validated via verify_abstract_dp.py (lf-canonical hash match) rather than re-executed"
+  ],
+  "xcheck_kit": "misere-exception-signature-quotient-xcheck-20270101",
+  "xcheck_of": "K8479 / misere-exception-signature-quotient-20270101 (commit 74d4c6c9)"
+}
