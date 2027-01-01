@@ -1,0 +1,18 @@
+RUN_START 5880 xcheck 1045z 10:59:55Z
+LEGAL done 10:59:56Z
+third,5880,5,-1,108,0,2,0,0.01,1152921504741065728,134250496,runlimit:cap,quads=95670,ttOverwrites=0,memoPower=22
+G1 done 11:00:19Z
+G2 done 11:00:43Z
+G3 done 11:01:21Z
+G4 done 11:01:45Z
+X done 11:02:02Z
+Y done 11:02:19Z
+RUN_END 11:02:19Z
+VERIFY first-run: FAIL G2 gate legal ['108'] - FALSE-FAIL, adaptation bug (sed port from the 547568 script left the G2 legal constant at 104; the measurement rows were never wrong - G4 cross-comparison vs published passed even on the first run). Fixed the constant to 108; no measurement re-run needed.
+VERIFY second-run: G1..G5 ALL PASS exit 0
+TAMPER 1 gate g1 nodes 4420563->4420564: verify exit 1 (fail-closed) ; restored byte-identical
+TAMPER 2 third X result 2->1: verify exit 1 (fail-closed) ; restored byte-identical
+TAMPER 3 legal 108->107: verify exit 1 (fail-closed) ; restored byte-identical
+TAMPER 4 published pp1 nodes 4420563->4420564: verify exit 1 (fail-closed) ; restored byte-identical
+RESTORE check: all four tampered files cmp-identical to pre-tamper copies
+VERIFY clean re-run after restore: G1..G5 ALL PASS exit 0
