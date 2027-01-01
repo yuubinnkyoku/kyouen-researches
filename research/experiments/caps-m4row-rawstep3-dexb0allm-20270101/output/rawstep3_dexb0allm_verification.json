@@ -1,0 +1,20 @@
+{
+ "kit": "verify_rawstep3_dexb0allm",
+ "theorems": [
+  "DEXB0-ALLM"
+ ],
+ "claims": {
+  "dexb0_allm": "d_exact b0(M) > 0 for every M >= 13 (identity D1 + Br corner positivity D2 + LHS>1 certificate D3 + RHS<1 monotonicity D4 + chain D5)"
+ },
+ "gates": {
+  "D1-IDENT": 40,
+  "D2-BRPOS": 228,
+  "D3-LHS1": 50,
+  "D4-RHS": 147,
+  "D5-FINAL": 192
+ },
+ "total_checks": 657,
+ "failures": 0,
+ "all_gates_pass": true,
+ "elapsed_seconds": 0.83
+}
