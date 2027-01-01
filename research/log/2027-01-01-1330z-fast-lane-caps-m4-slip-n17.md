@@ -2,7 +2,8 @@
 
 ## 背景
 
-1330z fast lane セッション。開始時に最新 main・AGENTS.md・research/knowledge/README.md*を確認。並走状況: 1230z fast lane が K8445 (CONJ-BEATTY 統一形式) を出版済みで、かつ
+1330z fast lane セッション。開始時に最新 main・AGENTS.md・research/knowledge/README.md
+を確認。並走状況: 1230z fast lane が K8445 (CONJ-BEATTY 統一形式) を出版済みで、かつ
 slip n=15/16 (j=401/428) の独立確認まで出版済み。よって n=15/16 の再掃引は重複と
 判断し、1230z 時点で**未検証だった次予測 n=17 (j=455)** を本レーンで掃引した。
 
@@ -118,6 +119,6 @@ main()
 
 - 本エントリの結果は有限センサスの拡張であり、全称定理ではない
   (CONJ-BEATTY は K8441 の機構帰着による証明が本命の予想)。
-- 11x11 empty board UNKNNWN / verdicts NOT consumed / WIN/LOSS adjudication
+- 11x11 empty board UNKNOWN / verdicts NOT consumed / WIN/LOSS adjudication
   is the chain owner's exclusive right.
 - check.py/build.py not run (PC unreachable, scheduled task).
