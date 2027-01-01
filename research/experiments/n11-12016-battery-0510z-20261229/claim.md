@@ -1740,3 +1740,24 @@ remaining: 368312 347542 54905.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 40 (0115z long-term lane, 2027-01-01 02:00Z)
+
+62/63 done, fixed audit 62 PASS 0 FAIL (audit-ck40-0115z.log).
+New (both fresh-cold, @15M standard clean):
+
+- 368312: gate pp1-pp4 node-exact 8,395,482 result=2; third A/B
+  @15M pair-identical result=2 nodes 9,812,047 / ttHits 5,198,102,
+  clean, ttOv=5,617,744; legal derived=107 expected=107 PASS;
+  KEY_DONE 01:54:12Z (r29).
+- 54905: gate pp1-pp4 node-exact 3,355,466 result=2; third A/B
+  @15M pair-identical result=2 nodes 3,860,724 / ttHits 2,142,821,
+  clean, ttOv=249,882; legal derived=102 expected=102 PASS;
+  KEY_DONE 01:57:45Z (r29).
+
+In flight: 347542 (gate pp4 + third A/B @15M, last key). 0 WIN
+rows, STOP_AT_WIN not triggered. 1 key remaining: 347542.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
