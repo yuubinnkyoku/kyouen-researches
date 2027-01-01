@@ -1578,3 +1578,53 @@ owner's exclusive right.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## TAKEOVER20 stake (0115z long-term lane, 2027-01-01 01:28Z)
+
+- Bar-expired orphan takeover. Owner silence: last touch on this
+  battery was the TAKEOVER19 evidence 6d59184b 15:43:00Z 2026-12-31
+  by the 1455z lane (runner r28, launched 15:41:32Z, went silent
+  with the owner sandbox; its in-flight rows were never published -
+  resume-safe cold). ~9h45m silent at stake time; the 120-min orphan
+  bar expired 17:43Z 2026-12-31. No competing 12016 claim on main
+  (0 commits touching this battery directory since 6d59184b,
+  re-checked at stake time, head 7d968946 01:23:18Z).
+- State at stake: 56/63 = 56 LOSS(2) done keys published, WIN 0;
+  REMAINING 7: 408915 (trap key: published gate-408915 carries the
+  15M pp1-pp4 INDET + 30M b1-b4 4/4 node-exact 27,139,540 result=2
+  rows; its third A/B/A30/B30 @30M all-INDET 30,000,001
+  runlimit:cap node-exact 15,205,226 quadruple-identical + supp60
+  A60/B60 @60M result=2 node-exact 32,746,056 pair-identical were
+  r24/r27/r28-lineage in-flight observations, lost unpublished,
+  cold re-measure must reproduce them as cross-wave witnesses per
+  the TAKEOVER19 stake disclosure) + 402458 (expected LOSS(2) @15M
+  standard: gate 4/4 node-exact 7,840,202, third pair-identical
+  9,160,412, legal 102, per the TAKEOVER18/19 stake disclosure) +
+  394265 382913 368312 347542 54905 fresh-cold.
+- Functional re-bridge from main alone complete BEFORE stake:
+  187/187 files git-blob-SHA-1-exact (171 raws [done 56 + gate 57 +
+  third 56 + raw-k18cal pair 2] + scripts 9 + input 2 + root 5;
+  per-file name+git-blob-SHA-1 verified against the main listing).
+  Pins re-verified sha256 byte-exact: jsreplay 845856175d /
+  third_impl 08ea958ff5 / k18.csv ece228430f / keys-12016 0417ff4f.
+- k18cal RECOVERY66 bracket PASS 01:26:58Z: gate pp1/pp2
+  node-exact 2,794,769 result=2 (wall 14s/14s); third 3,206,199 /
+  1,825,665 ttOv=66,792 clean, identical to every prior bracket.
+  Rows appended to the raw-k18cal pair (republished with the
+  evidence commit).
+- Fixed audit 56/56 PASS 0 FAIL at re-bridge
+  (audit-takeover20-0115z.log); REMAINING 7: 408915 402458 394265
+  382913 368312 347542 54905.
+- Plan (TAKEOVER19 precedent): runner r29 relaunch (maxpar 2,
+  STOP_AT_WIN, budget 100000s, setsid detached; 408915 third-phase
+  resume + 402458 cold first) -> supp60 for 408915 after its
+  A30/B30 INDET per the advance-disclosed deep-trap protocol ->
+  publish-as-you-go ck37+.
+- Host disclosure: this host runs only this battery (2 node
+  processes on 2 cores, within the ~4-parallel lane guideline).
+- 12016 measurement ownership: 0115z lane; a foreign publish on
+  this battery triggers yield; RELEASED-on-death if no next
+  publish before this session dies.
+- 11x11 empty board UNKNOWN; verdicts NOT consumed; all rows
+  adoption-pending scratch; WIN/LOSS adjudication is the chain
+  owner's exclusive right.
