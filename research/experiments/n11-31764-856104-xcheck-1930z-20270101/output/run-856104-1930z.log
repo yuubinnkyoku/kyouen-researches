@@ -1,0 +1,61 @@
+# run-856104-1930z.log -- 1930z long-term lane, third-party
+# fresh-cold remeasure xcheck of published n11-31764 battery key
+# 856104 (done 04:31:09Z; standard @15M archetype: done
+# capres=15000000 res15=2, no escalation; CSV row 856104 legal=109
+# cap=15000000 verdict=2 nodes=4985079 third=2). Single-service
+# {31764} (not one of the battery's four dual-service keys
+# 905001/926832/923940/926836, per the 1120z count-basis correction
+# log 3094b11a). Last un-xchecked key; the 1745z lightest-end
+# lane had worked this band but fell silent at 18:11Z, so this
+# lane took the reserved key (ninth of the session, after 909255
+# 59f31b28, 566746 b4109ace, 908010 e1598789, 817177 1b2e8b51,
+# 920226 544d9770, 926812 be58d899, 635923 d6b430f4 and
+# 917625 528b95b4). If the lightest-end lane resumes and also
+# publishes an 856104 xcheck, the later publish is the duplicate
+# to reconcile.
+# OPERATIONAL NOTE: a full sandbox reset wiped the local kit tree
+# after the published rows were fetched; the kit was rebuilt
+# fresh-cold from the repo - the pinned engines and the verifier
+# template were re-fetched from the published 917625 kit
+# (sha256 pins re-verified: jsreplay 845856..., third_impl
+# 08ea958...), the published rows re-written and git-blob-SHA
+# verified byte-exact (gate 41fe2f2042d5360b490abbcc206aee12fb7e3926,
+# third ca08216c6ef264c5bbf583eeed76dc5820b69d07, legal
+# 5710e248b7233199aa6ad557aad46c081e6ee3fa, done
+# 169694df8400c410db873111c27cc1db83244965), and the verifier
+# re-derived by constant substitution from the 917625 verifier.
+# key_lo 1152921504606848016; key_hi 134250496.
+# Host: 2-core sandbox, node v22.23.5, all stages run singly,
+# absolute paths. Engine pins sha256-verified against the
+# standing pins.
+RUN_START 856104 xcheck 1930z
+STAGE_DONE 856104 legal (derived=109, --legal=-1, cap=1 probe row)
+STAGE_DONE 856104 gate g1-g4 (sequential)
+STAGE_DONE 856104 third X/Y (sequential)
+RUN_END 856104
+# wall_s: gate g1-g4 27/27/27/27; third X 18.29 / Y 18.55
+# (published 56-64 and 41.09-41.39 on the battery host; wall_s
+# excluded from all node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 109==; g1-g4 @15M 4/4 node-exact 4985079 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 5887039 ttHits 3141713 ttOverwrites 1716988 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# derived from the published 917625 1930z verifier + post-port
+# diff, residual stale-constant grep CLEAN).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 4985079->4985080: FAIL (3 FAIL lines), restored
+TAMPER T2 third X result 2->18: FAIL (3 FAIL lines), restored
+TAMPER T3 legal derived 109->108: FAIL (2 FAIL lines), restored
+TAMPER T4 published pp1 nodes 4985079->4985080: FAIL (3 FAIL lines), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 64 xcheck kits / 63 distinct keys of 63 - ALL 63
+# published keys of the n11-31764 battery are now third-party
+# xchecked (872738 remains the only double-covered key, by the
+# 1045z and 1120z lanes). Middle-band + lightest-end un-xchecked
+# backlog: CLEARED by this lane (817177 920226 926812 635923
+# 917625 856104 in this session, plus 909255 566746 908010).
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
