@@ -1,0 +1,348 @@
+{
+  "all_pass": true,
+  "checks": {
+    "determinant_mismatches_empty": true,
+    "determinant_quadruple_count": true,
+    "grid_counts_match": true,
+    "pg32_examples_valid": true,
+    "pg32_maximum_is_five": true,
+    "round61_all_zero_and_samples_match": true,
+    "round61_total": true
+  },
+  "determinant_cross_checks": {
+    "mismatches": [],
+    "quadruples": 12777
+  },
+  "grid_censuses": {
+    "2": [
+      {
+        "safe_count": 1,
+        "size": 0,
+        "witness": []
+      },
+      {
+        "safe_count": 4,
+        "size": 1,
+        "witness": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "safe_count": 6,
+        "size": 2,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "safe_count": 4,
+        "size": 3,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "safe_count": 0,
+        "size": 4,
+        "witness": null
+      }
+    ],
+    "3": [
+      {
+        "safe_count": 1,
+        "size": 0,
+        "witness": []
+      },
+      {
+        "safe_count": 9,
+        "size": 1,
+        "witness": [
+          [
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "safe_count": 36,
+        "size": 2,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "safe_count": 84,
+        "size": 3,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ]
+      },
+      {
+        "safe_count": 108,
+        "size": 4,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "safe_count": 36,
+        "size": 5,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      {
+        "safe_count": 0,
+        "size": 6,
+        "witness": null
+      },
+      {
+        "safe_count": 0,
+        "size": 7,
+        "witness": null
+      },
+      {
+        "safe_count": 0,
+        "size": 8,
+        "witness": null
+      },
+      {
+        "safe_count": 0,
+        "size": 9,
+        "witness": null
+      }
+    ],
+    "5": [
+      {
+        "safe_count": 1600,
+        "size": 6,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "safe_count": 0,
+        "size": 7,
+        "witness": null
+      }
+    ]
+  },
+  "grid_count_mismatches": [],
+  "pg32": {
+    "examples": {
+      "[1, 2, 4, 8, 15]": {
+        "first_coordinate_zero_count": 3,
+        "max_plane_intersection": 3
+      },
+      "[3, 4, 6, 8, 9]": {
+        "first_coordinate_zero_count": 3,
+        "max_plane_intersection": 3
+      }
+    },
+    "maximum": 5,
+    "maximum_witness": [
+      3,
+      4,
+      6,
+      8,
+      9
+    ],
+    "safe_counts_by_size": {
+      "0": 1,
+      "1": 15,
+      "2": 105,
+      "3": 455,
+      "4": 840,
+      "5": 168
+    }
+  },
+  "round61": {
+    "records": [
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 5,
+        "quadruples": 5
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 13,
+        "quadruples": 715
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 17,
+        "quadruples": 2380
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 29,
+        "quadruples": 23751
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 37,
+        "quadruples": 66045
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 41,
+        "quadruples": 101270
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 53,
+        "quadruples": 292825
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 61,
+        "quadruples": 521855
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 73,
+        "quadruples": 1088430
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 89,
+        "quadruples": 2441626
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 97,
+        "quadruples": 3464840
+      },
+      {
+        "integer_zero": 0,
+        "lift_sample_mismatch": 0,
+        "mod_zero": 0,
+        "p": 101,
+        "quadruples": 4082925
+      }
+    ],
+    "source": "research/experiments/original-claims/output/round61_split_prime_verified.json",
+    "source_sha256": "eacf0ac99d1aa69b39d8f97b63df6c053d29c6471b2302a467b38fe5964f51f8",
+    "total_quadruples": 12086667
+  },
+  "round61_bad_records": [],
+  "scope": "Finite checks only; the odd-prime projection proof and even-prime exclusion are in README.md."
+}
