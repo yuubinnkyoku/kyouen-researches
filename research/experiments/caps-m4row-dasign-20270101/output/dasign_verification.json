@@ -1,0 +1,132 @@
+{
+  "engine": "identical to K8400/K8401 kit engine",
+  "g1_reg": {
+    "checks": 348,
+    "status": "PASS"
+  },
+  "g2_nform": {
+    "checks": 586,
+    "grid": "a in [6,25] x v in [2,30] + sparse",
+    "sparse": [
+      [
+        30,
+        4
+      ],
+      [
+        40,
+        10
+      ],
+      [
+        60,
+        6
+      ],
+      [
+        80,
+        4
+      ],
+      [
+        100,
+        50
+      ],
+      [
+        30,
+        60
+      ]
+    ],
+    "status": "PASS"
+  },
+  "g3_rcert": {
+    "const": 2612,
+    "n_coeffs": 13,
+    "shift_at": [
+      8,
+      4
+    ],
+    "status": "PASS"
+  },
+  "g4_trunc": {
+    "comb_checks": 1600,
+    "const": 259768320,
+    "identity_grid": "a in [0,7] x v in [0,11]",
+    "n_coeffs_shifted": 66,
+    "status": "PASS"
+  },
+  "g5_a67": {
+    "status": "PASS",
+    "t6_const": 286,
+    "t6_shift_at": 8,
+    "t6_tie_v": [
+      2,
+      40
+    ],
+    "t7_const": 6524,
+    "t7_shift_at": 5,
+    "t7_tie_v": [
+      2,
+      40
+    ]
+  },
+  "g6_census": {
+    "checks": 396,
+    "grid": "a in [6,25] x v in [2,20] + sparse",
+    "neg_pins": {
+      "6,2": -865440,
+      "6,3": -2531520,
+      "6,4": -5163840,
+      "6,5": -8179200,
+      "6,6": -10130400,
+      "6,7": -8447040,
+      "7,2": -20371680,
+      "7,3": -59814720,
+      "7,4": -78120000
+    },
+    "sparse": [
+      [
+        30,
+        4
+      ],
+      [
+        30,
+        10
+      ],
+      [
+        40,
+        6
+      ],
+      [
+        60,
+        4
+      ],
+      [
+        60,
+        30
+      ],
+      [
+        100,
+        4
+      ],
+      [
+        100,
+        50
+      ]
+    ],
+    "status": "PASS"
+  },
+  "negative_set": [
+    "v in {2,3}, a >= 6 (universal: K8401 STAIR-T0 j=1)",
+    "(6,4)",
+    "(6,5)",
+    "(6,6)",
+    "(6,7)",
+    "(7,4)"
+  ],
+  "statement": "for all integers a >= 6, v >= 2: d_a(0)|(a,v) < 0 iff v <= v+(a); v+(6)=7, v+(7)=4, v+(a)=3 for a >= 8",
+  "status": "ALL PASS",
+  "theorem": "DA-SIGN-COMPLETE",
+  "universal_side_v23": "K8401 STAIR-T0 j=1 (d_a(0) < 0, all a >= 6)",
+  "vplus": {
+    "6": 7,
+    "7": 4,
+    "else": 3
+  }
+}
