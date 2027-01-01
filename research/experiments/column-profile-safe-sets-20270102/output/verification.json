@@ -1,0 +1,507 @@
+{
+  "all_pass": true,
+  "checks": 103345,
+  "dfs": {
+    "4": {
+      "cpp": {
+        "completed": true,
+        "conclusive_negative": true,
+        "conclusive_positive": false,
+        "nodes": 318,
+        "safe_configs": 0,
+        "stop_reason": "complete"
+      },
+      "nodes": 318,
+      "safe_configs": 0,
+      "trigger_count": 354
+    },
+    "5": {
+      "cpp": {
+        "completed": true,
+        "conclusive_negative": true,
+        "conclusive_positive": false,
+        "nodes": 3390,
+        "safe_configs": 0,
+        "stop_reason": "complete"
+      },
+      "nodes": 3390,
+      "safe_configs": 0,
+      "trigger_count": 2059
+    },
+    "6": {
+      "cpp": {
+        "completed": true,
+        "conclusive_negative": true,
+        "conclusive_positive": false,
+        "nodes": 34800,
+        "safe_configs": 0,
+        "stop_reason": "complete"
+      },
+      "nodes": 34800,
+      "safe_configs": 0,
+      "trigger_count": 7889
+    },
+    "7": {
+      "cpp": {
+        "completed": true,
+        "conclusive_negative": true,
+        "conclusive_positive": false,
+        "nodes": 324492,
+        "safe_configs": 0,
+        "stop_reason": "complete"
+      },
+      "nodes": 324492,
+      "safe_configs": 0,
+      "trigger_count": 24854
+    },
+    "8": {
+      "cpp": {
+        "completed": true,
+        "conclusive_negative": true,
+        "conclusive_positive": false,
+        "nodes": 2881396,
+        "safe_configs": 0,
+        "stop_reason": "complete"
+      }
+    },
+    "9": {
+      "cpp": {
+        "completed": true,
+        "conclusive_negative": true,
+        "conclusive_positive": false,
+        "nodes": 26943228,
+        "safe_configs": 0,
+        "stop_reason": "complete"
+      }
+    }
+  },
+  "identity_checks": {
+    "all_pass": true,
+    "checks": 2000,
+    "det4_sha256": "6ef7f7316b60392204e2dc63e15cc29d0404003586e6363a603b18514420fd39",
+    "seeds": {
+      "2+1+1": 20270102,
+      "2+2": 20270103
+    }
+  },
+  "independent_censuses": {
+    "4": {
+      "checks": 1296,
+      "summary": {
+        "bad_histogram": {
+          "2": 12,
+          "3": 84,
+          "4": 132,
+          "5": 184,
+          "6": 156,
+          "7": 168,
+          "8": 202,
+          "9": 100,
+          "10": 66,
+          "11": 28,
+          "12": 13,
+          "13": 4,
+          "15": 20,
+          "16": 36,
+          "17": 52,
+          "18": 22,
+          "35": 16,
+          "70": 1
+        },
+        "config_count": 1296,
+        "forbidden_by_level": {
+          "0": 4,
+          "1111": 34,
+          "211": 108,
+          "22": 48
+        },
+        "forbidden_quadruples": 194,
+        "min_bad": 2,
+        "min_bad_configs": 12,
+        "min_level_histogram": {
+          "0,0,2": 4,
+          "0,1,1": 4,
+          "1,1,0": 4
+        },
+        "safe_configs": 0,
+        "zero_22_211_configs": 4,
+        "zero_22_211_level1111_histogram": {
+          "2": 4
+        },
+        "zero_22_configs": 216
+      }
+    },
+    "5": {
+      "checks": 100000,
+      "summary": {
+        "bad_histogram": {
+          "1": 2,
+          "2": 4,
+          "3": 28,
+          "4": 208,
+          "5": 880,
+          "6": 2306,
+          "7": 4180,
+          "8": 5936,
+          "9": 7122,
+          "10": 9026,
+          "11": 9754,
+          "12": 9916,
+          "13": 8292,
+          "14": 7605,
+          "15": 6260,
+          "16": 5425,
+          "17": 3666,
+          "18": 2855,
+          "19": 2566,
+          "20": 2798,
+          "21": 2322,
+          "22": 1952,
+          "23": 1604,
+          "24": 1544,
+          "25": 974,
+          "26": 708,
+          "27": 326,
+          "28": 206,
+          "29": 70,
+          "30": 60,
+          "31": 16,
+          "32": 36,
+          "33": 46,
+          "34": 40,
+          "35": 8,
+          "36": 44,
+          "37": 156,
+          "38": 240,
+          "39": 252,
+          "40": 177,
+          "41": 176,
+          "42": 72,
+          "43": 44,
+          "44": 40,
+          "45": 8,
+          "70": 4,
+          "71": 12,
+          "72": 24,
+          "74": 10
+        },
+        "config_count": 100000,
+        "forbidden_by_level": {
+          "0": 25,
+          "1111": 195,
+          "211": 446,
+          "22": 160
+        },
+        "forbidden_quadruples": 826,
+        "min_bad": 1,
+        "min_bad_configs": 2,
+        "min_level_histogram": {
+          "0,0,1": 2
+        },
+        "safe_configs": 0,
+        "zero_22_211_configs": 2,
+        "zero_22_211_level1111_histogram": {
+          "1": 2
+        },
+        "zero_22_configs": 12240
+      }
+    }
+  },
+  "input_canonical_sha256": {
+    "census_n4.json": "ba3e6f10216ed5ff3bde48b7b8ae332ecf6b022d04e045614520a811a5419bd2",
+    "census_n5.json": "89ef3a3eed9917405ef499ac98267c5745ac70e4462aaca33e03cf1ec29738fb",
+    "dfs_n4.json": "54cd3d4f482d8d075bb555d284fdb0ae3d5c57e2dbd3f9b6f5eeda014ec47400",
+    "dfs_n5.json": "81c674ccb813706f012987fff90ed3b512c99964bef0f8aed5a94f3596fd0846",
+    "dfs_n6.json": "8f8c7454693a7384dd074403f2625d47e47e031922290af1d1e7a2bf2ee35b66",
+    "dfs_n7.json": "990caf5b397f23c719e07ba8e1f04a0a23003cfbe0776be9111f8c2fead57e95",
+    "dfs_n8.json": "5d031119d32f12450f9b876bbfa6fd4b14e42e907ceddd9ee70502d4591b9cdf",
+    "dfs_n9.json": "efde97c2254f846725210111ffe9cd18108e95f1add7f616a2ee04cbef2a1c46",
+    "identity_checks.json": "a9407e0e9b63091e0339350219593e7d50d45de3ee3cf3a1756841c90b3ccc45",
+    "sat_results.json": "af1699e332f2a5c7ebd14b8a1026dd60342a4b9ddb03f4e799bd56cca8c0e98b"
+  },
+  "mismatches": [],
+  "n7_catalog": {
+    "catalog_completeness_rederived": false,
+    "column_profiles": [
+      [
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        1,
+        2,
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        1,
+        1,
+        2,
+        3,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        2
+      ],
+      [
+        1,
+        3,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        3
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        3,
+        2,
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        3
+      ]
+    ],
+    "d4_configs": 16,
+    "maximal_configs": 16,
+    "published_complete_catalog_claim": true,
+    "representatives": 2,
+    "safe_configs": 16,
+    "scope": "All published D4 configs independently checked; completeness of the source catalog is an in-repo prior, not re-proved here.",
+    "uniform_2_configs": 0
+  },
+  "sat_verification": {
+    "all_pass": true,
+    "calibration": {
+      "cadical195": {
+        "all_pass": true,
+        "random_brute_force_pass": 100,
+        "random_cases": 100,
+        "sat_calibration": true,
+        "unsat_calibration": true
+      },
+      "glucose42": {
+        "all_pass": true,
+        "random_brute_force_pass": 100,
+        "random_cases": 100,
+        "sat_calibration": true,
+        "unsat_calibration": true
+      }
+    },
+    "cases": [
+      {
+        "backend": "cadical195",
+        "cnf_sha256": "2d03698a7bee599d9963721d9fadd806a262a95dc17de5ec9f695fa043103a20",
+        "matches_dfs": true,
+        "n": 4,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "glucose42",
+        "cnf_sha256": "2d03698a7bee599d9963721d9fadd806a262a95dc17de5ec9f695fa043103a20",
+        "matches_dfs": true,
+        "n": 4,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "cadical195",
+        "cnf_sha256": "962cc24b8eeffb388375f057684e925fc9b8f51bd2f8dfca50aa6d2c3df91499",
+        "matches_dfs": true,
+        "n": 5,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "glucose42",
+        "cnf_sha256": "962cc24b8eeffb388375f057684e925fc9b8f51bd2f8dfca50aa6d2c3df91499",
+        "matches_dfs": true,
+        "n": 5,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "cadical195",
+        "cnf_sha256": "f0ebd0e10274b85b648aef511877700a07ec118c216668775a32ec07d57291bd",
+        "matches_dfs": true,
+        "n": 6,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "glucose42",
+        "cnf_sha256": "f0ebd0e10274b85b648aef511877700a07ec118c216668775a32ec07d57291bd",
+        "matches_dfs": true,
+        "n": 6,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "cadical195",
+        "cnf_sha256": "4d668a3b473fa9133cc3889b194dd01f571dda8a4f948901efb11e471a0683f1",
+        "matches_dfs": true,
+        "n": 7,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "glucose42",
+        "cnf_sha256": "4d668a3b473fa9133cc3889b194dd01f571dda8a4f948901efb11e471a0683f1",
+        "matches_dfs": true,
+        "n": 7,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "cadical195",
+        "cnf_sha256": "0a13b0edcb39acd2fcdc885b728328f388b7365eae1f3f1a2fbfab51982408b2",
+        "matches_dfs": true,
+        "n": 8,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "glucose42",
+        "cnf_sha256": "0a13b0edcb39acd2fcdc885b728328f388b7365eae1f3f1a2fbfab51982408b2",
+        "matches_dfs": true,
+        "n": 8,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "cadical195",
+        "cnf_sha256": "8531fb8ec0ee8b3a8c3512d04f3468af5193d389a8b99cc6bd05540155586332",
+        "matches_dfs": true,
+        "n": 9,
+        "status": "UNSAT"
+      },
+      {
+        "backend": "glucose42",
+        "cnf_sha256": "8531fb8ec0ee8b3a8c3512d04f3468af5193d389a8b99cc6bd05540155586332",
+        "matches_dfs": true,
+        "n": 9,
+        "status": "UNSAT"
+      }
+    ],
+    "complete": true,
+    "pysat_version": "1.9.dev27"
+  },
+  "scope": {
+    "capped_search": "cap without witness is INDET, never a negative proof",
+    "negative_dfs": "only completed=true and safe_configs=0 is conclusive",
+    "python_replay": "n=4..7 replayed; a max-n=9 attempt hit its 300 s verification timeout, so n=8,9 use two calibrated SAT backends instead",
+    "safety": "no four concyclic or collinear; three collinear allowed"
+  },
+  "w9": {
+    "column_counts": [
+      3,
+      2,
+      2,
+      1,
+      1,
+      2,
+      2,
+      3,
+      2
+    ],
+    "safe": true,
+    "uniform_2": false
+  }
+}

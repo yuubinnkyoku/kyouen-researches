@@ -1,0 +1,71 @@
+{
+  "all_pass": true,
+  "caps": {
+    "n4_n6_dfs": [
+      0,
+      0,
+      0
+    ],
+    "n7_n8_dfs": [
+      100000000,
+      60,
+      0
+    ],
+    "n9_dfs": [
+      100000000,
+      60,
+      1
+    ]
+  },
+  "cases": [
+    {
+      "canonical_sha256": "ba3e6f10216ed5ff3bde48b7b8ae332ecf6b022d04e045614520a811a5419bd2",
+      "file": "census_n4.json",
+      "match": true,
+      "reproduced_sha256": "ba3e6f10216ed5ff3bde48b7b8ae332ecf6b022d04e045614520a811a5419bd2"
+    },
+    {
+      "canonical_sha256": "89ef3a3eed9917405ef499ac98267c5745ac70e4462aaca33e03cf1ec29738fb",
+      "file": "census_n5.json",
+      "match": true,
+      "reproduced_sha256": "89ef3a3eed9917405ef499ac98267c5745ac70e4462aaca33e03cf1ec29738fb"
+    },
+    {
+      "canonical_sha256": "54cd3d4f482d8d075bb555d284fdb0ae3d5c57e2dbd3f9b6f5eeda014ec47400",
+      "file": "dfs_n4.json",
+      "match": true,
+      "reproduced_sha256": "54cd3d4f482d8d075bb555d284fdb0ae3d5c57e2dbd3f9b6f5eeda014ec47400"
+    },
+    {
+      "canonical_sha256": "81c674ccb813706f012987fff90ed3b512c99964bef0f8aed5a94f3596fd0846",
+      "file": "dfs_n5.json",
+      "match": true,
+      "reproduced_sha256": "81c674ccb813706f012987fff90ed3b512c99964bef0f8aed5a94f3596fd0846"
+    },
+    {
+      "canonical_sha256": "8f8c7454693a7384dd074403f2625d47e47e031922290af1d1e7a2bf2ee35b66",
+      "file": "dfs_n6.json",
+      "match": true,
+      "reproduced_sha256": "8f8c7454693a7384dd074403f2625d47e47e031922290af1d1e7a2bf2ee35b66"
+    },
+    {
+      "canonical_sha256": "990caf5b397f23c719e07ba8e1f04a0a23003cfbe0776be9111f8c2fead57e95",
+      "file": "dfs_n7.json",
+      "match": true,
+      "reproduced_sha256": "990caf5b397f23c719e07ba8e1f04a0a23003cfbe0776be9111f8c2fead57e95"
+    },
+    {
+      "canonical_sha256": "5d031119d32f12450f9b876bbfa6fd4b14e42e907ceddd9ee70502d4591b9cdf",
+      "file": "dfs_n8.json",
+      "match": true,
+      "reproduced_sha256": "5d031119d32f12450f9b876bbfa6fd4b14e42e907ceddd9ee70502d4591b9cdf"
+    },
+    {
+      "canonical_sha256": "efde97c2254f846725210111ffe9cd18108e95f1add7f616a2ee04cbef2a1c46",
+      "file": "dfs_n9.json",
+      "match": true,
+      "reproduced_sha256": "efde97c2254f846725210111ffe9cd18108e95f1add7f616a2ee04cbef2a1c46"
+    }
+  ],
+  "scope": "All 8 C++ JSON artifacts regenerated in a temporary directory. Only elapsed_seconds is removed before canonical comparison; every mathematical field is compared. SAT and Python verification are separate artifacts."
+}

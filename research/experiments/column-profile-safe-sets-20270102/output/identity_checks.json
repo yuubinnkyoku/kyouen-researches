@@ -1,0 +1,16 @@
+{
+  "all_pass": true,
+  "checks": 2000,
+  "det4_sha256": "6ef7f7316b60392204e2dc63e15cc29d0404003586e6363a603b18514420fd39",
+  "det4_source": "research/experiments/original-claims/scripts/round25_forced_verify.py",
+  "identities": {
+    "2+1+1": "det4[(x,u),(x,v),(y,w),(z,t)] = (u-v)E; E=(t-u)(t-v)(y-x)+(z-x)(z-y)(y-x)-(z-x)(w-u)(w-v)",
+    "2+2": "det4[(x,u),(x,v),(z,s),(z,t)] = (z-x)(v-u)(t-s)((u+v)-(s+t))"
+  },
+  "mismatches": [],
+  "scope": "Deterministic exact regression of identities proved by row expansion in README; these samples are not the proof.",
+  "seeds": {
+    "2+1+1": 20270102,
+    "2+2": 20270103
+  }
+}
