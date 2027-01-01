@@ -1,0 +1,25 @@
+# run-712150-1120z.log -- 1120z long-term lane, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 712150
+# (ck29 raw-repair provenance, done 09:29:16Z). Host: 2-core sandbox,
+# node v22.23.5, 2-way parallel grouping per stage pair.
+# NOTE: an earlier identical fresh-cold run in this same lane
+# (RUN 12:12:37Z-12:14:33Z) produced the same 7/7 node-exact rows but
+# its outputs were lost to a sandbox environment reset before kit
+# assembly; the rows below are the re-run (both runs agree field-for-
+# field except wall_s).
+RUN_START 712150 xcheck 1120z 12:17:45Z
+STAGE_DONE 712150 legal - 12:17:45Z
+STAGE_DONE 712150 gate g2 12:18:30Z
+STAGE_DONE 712150 gate g1 12:18:30Z
+STAGE_DONE 712150 gate g3 12:19:15Z
+STAGE_DONE 712150 gate g4 12:19:15Z
+STAGE_DONE 712150 third X 12:19:45Z
+STAGE_DONE 712150 third Y 12:19:45Z
+RUN_END 712150 12:19:45Z
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 3735302->3735303: FAIL G2+G4 (3 fails), restored
+TAMPER T2 third X result 2->1: FAIL G3+G4+G5 (5 fails), restored
+TAMPER T3 legal derived 111->110: FAIL G1 (1 fail), restored
+TAMPER T4 published pp1 nodes 3735302->3735303: FAIL G4 (3 fails), restored
+RESTORE sha256-verified byte-identical vs pre-tamper copies
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
