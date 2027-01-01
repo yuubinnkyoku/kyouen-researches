@@ -1,0 +1,22 @@
+# run-924200-1120z.log -- 1120z long-term lane, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 924200
+# (ck32 post-reset r10 batch provenance, done 10:35:30Z).
+# Host: 2-core sandbox, node v22.23.5, 2-way parallel grouping per
+# stage pair; gate 12M-node key measured in three bash calls
+# (legal+g1/g2, g3/g4, X/Y).
+RUN_START 924200 xcheck 1120z 12:30:27Z
+STAGE_DONE 924200 legal - 12:30:27Z
+STAGE_DONE 924200 gate g2 12:33:01Z
+STAGE_DONE 924200 gate g1 12:33:01Z
+STAGE_DONE 924200 gate g3 12:35:41Z
+STAGE_DONE 924200 gate g4 12:35:41Z
+STAGE_DONE 924200 third X 12:37:26Z
+STAGE_DONE 924200 third Y 12:37:26Z
+RUN_END 924200 12:37:26Z
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 11988939->11988940: FAIL, restored
+TAMPER T2 third X result 2->1: FAIL, restored
+TAMPER T3 legal derived 105->104: FAIL, restored
+TAMPER T4 published pp1 nodes 11988939->11988940: FAIL, restored
+RESTORE byte-identical (cp from pre-tamper measurement copies)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
