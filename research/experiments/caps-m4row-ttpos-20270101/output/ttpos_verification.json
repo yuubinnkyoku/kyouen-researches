@@ -1,0 +1,31 @@
+{
+  "all_pass": true,
+  "gates": {
+    "G1-TFACTOR": {
+      "checks": 197,
+      "pass": true
+    },
+    "G2-BSUB": {
+      "checks": 4080,
+      "pass": true
+    },
+    "G3-COEF": {
+      "checks": 72,
+      "pass": true
+    },
+    "G4-EXC": {
+      "checks": 16,
+      "pass": true
+    },
+    "G5-CENSUS": {
+      "checks": 19174,
+      "pass": true
+    },
+    "G6-BOUNDARY": {
+      "checks": 22,
+      "pass": true
+    }
+  },
+  "kit": "K8438-caps-m4row-ttpos",
+  "total_checks": 23561
+}
