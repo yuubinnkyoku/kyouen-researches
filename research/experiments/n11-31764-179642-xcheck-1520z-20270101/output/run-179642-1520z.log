@@ -1,0 +1,35 @@
+RUN_START 179642 xcheck 1520z 15:40:17Z
+STAGE_DONE 179642 legal - 15:40:18Z
+STAGE_DONE 179642 gate g0 15:41:43Z
+STAGE_DONE 179642 gate b1 15:45:05Z
+STAGE_DONE 179642 gate b2 15:45:06Z
+STAGE_DONE 179642 gate b4 15:48:31Z
+STAGE_DONE 179642 gate b3 15:48:33Z
+STAGE_DONE 179642 third X 15:51:15Z
+STAGE_DONE 179642 third Y 15:52:13Z
+RUN_END 179642 15:52:13Z
+# PROCESS NOTE: the stage runner initially emitted battery-style b1-b4 tags
+# for this lane's 30M gate passes; retagged to the xcheck-convention
+# g1-g4 before verification (tag field only, all other fields unchanged).
+# wall_s: g0 @15M INDET 85 (published pp1-pp4 82-83 on the battery host);
+# gate g1-g4 @30M 198/198/201/199 (2-way pairs; published b1-b4 87-89);
+# third X 55.28 / Y 55.75 single (published A/B 54.60/54.59). The X/Y pair
+# was launched 2-way in one call with the b34 pair and hit the 300s call
+# cap (killed cleanly, empty third file, no torn row); X and Y were then
+# re-run singly in their own calls. wall_s excluded from all node-exact
+# comparisons.
+# 9/9 measurement processes node-exact vs the published rows:
+# legal 105==; g0 @15M INDET reproduced result=0 nodes=15000000 ==
+# published pp1-pp4 (done res15=0); g1-g4 @30M 4/4 node-exact 15814680
+# result=2 == published b1-b4; X/Y @30M pair-identical result=2 expansion
+# 18952758 ttHits 9423711 ttOv 14758454 quads 95670 clean == published
+# A/B. Verify G1..G5 + G2b ALL PASS. The only non-PASS verify run was the
+# very first one, which failed G2's tag check because this lane's 30M gate
+# rows still carried battery-style b1-b4 tags (xcheck-side tag naming
+# only; every measurement field was already node-exact). After the
+# disclosed retag to g1-g4, ALL PASS first run; tamper suite then run.
+# tamper suite 5/5 fail-closed (T1 gate g1 nodes, T2 third X result,
+# T3 legal derived 105->104, T4 published b1 nodes, T5 g0 INDET nodes);
+# restore byte-identical (sha256 -c 4/4 OK); clean rerun ALL PASS exit 0.
+# Coverage: 38 xcheck kits / 37 distinct keys of 63 done in the 31764
+# battery (872738 remains the only double-covered key).
