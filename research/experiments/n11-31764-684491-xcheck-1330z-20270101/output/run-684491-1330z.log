@@ -1,0 +1,45 @@
+# run-684491-1330z.log -- 1330z long-term lane cont6, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 684491
+# (done 09:45:08Z; standard @15M archetype: done capres=15000000
+# res15=2, no escalation; CSV row 684491 legal=110 cap=15000000
+# verdict=2 nodes=12005300 third=2). Single-service {31764}, no dual.
+# Selected as the heaviest-nodes un-xchecked key of the 29 un-xchecked
+# published battery keys (identified this session from the ck37 CSV
+# against the 29 distinct xchecked keys enumerated in the 1120z
+# count-basis correction log 3094b11a plus this lane's 120886/642262/
+# 527608). Host: 2-core sandbox, node v22.23.5, 2-way parallel per
+# stage pair with per-job `cd $D &&` grouping and absolute paths
+# (standing lesson; the earlier relative-path cat failure in the g1/g2
+# launcher did not affect any measurement output, g1/g2 landed
+# cleanly and were read back with absolute paths).
+RUN_START 684491 xcheck 1330zcont6 14:13:47Z
+STAGE_DONE 684491 legal - 14:14:06Z
+STAGE_DONE 684491 gate g1 14:17:29Z (parallel with g2)
+STAGE_DONE 684491 gate g2 14:17:29Z (parallel with g1)
+STAGE_DONE 684491 gate g3 14:20:14Z (parallel with g4)
+STAGE_DONE 684491 gate g4 14:20:14Z (parallel with g3)
+STAGE_DONE 684491 third X 14:22:07Z (parallel with Y)
+STAGE_DONE 684491 third Y 14:22:07Z (parallel with X)
+RUN_END 684491 14:22:07Z
+# wall_s: gate g1 156 / g2 157 / g3 156 / g4 157 (2-way pairs);
+# third X 102.22 / Y 102.85 (published 93.63/98.42 on the battery
+# host). wall_s excluded from all node-exact comparisons.
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 110==; g1-g4 @15M 4/4 node-exact 12005300 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 14314803 ttHits 7176672 ttOv 10120499 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (after two
+# verify-script field-index fixes in the G3/G4 comparison helpers,
+# disclosed: tag exclusion at index 2 and quads/ttOv positions;
+# no measurement row was touched).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 12005300->12005301: FAIL (G2 nodes mismatch), restored
+TAMPER T2 third X result 2->18: FAIL (G3 pair mismatch + G4 published cross), restored
+TAMPER T3 legal derived 110->109 (clean field edit): FAIL (G1), restored
+TAMPER T4 published pp1 nodes 12005300->12005301: FAIL (G4 published node-exact), restored
+RESTORE byte-identical (sha256 -c 4/4 OK)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 31 xcheck kits / 30 distinct keys of 58 done in the
+# 31764 battery (29 prior distinct keys + 684491; 872738 remains the
+# only double-covered key). 684491 is the FIRST un-xchecked-key
+# census selection (heaviest nodes) by this lane.
