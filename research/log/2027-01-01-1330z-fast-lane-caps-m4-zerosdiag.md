@@ -1,4 +1,4 @@
-# 2027-01-01 1330z fast lane: Corollary DIAG-ZEROS (K8447) — 掃引ゼロ統計の定理昇格
+# 2027-01-01 1330z fast lane: Corollary DIAG-ZEROS (K8449) — 掃引ゼロ統計の定理昇格
 
 ## 背景
 
@@ -14,7 +14,7 @@
 K8446 の構造ゼロブロック [0, T0] を対角 a=k+j で読み下ろしたものとして
 **定理から直接導出できる**ことに気づいたため、系として厳密化した。
 
-## 主張 (Corollary DIAG-ZEROS = K8447)
+## 主張 (Corollary DIAG-ZEROS = K8449)
 
 全整数 v≥1, j≥6, q=⌊(j−1)/v⌋ について:
 
@@ -54,3 +54,11 @@ K8446 の構造ゼロブロック [0, T0] を対角 a=k+j で読み下ろした�
 11x11 empty board UNKNOWN / verdicts NOT consumed / WIN/LOSS adjudication
 is the chain owner's exclusive right. check.py/build.py not run
 (PC unreachable, scheduled task).
+
+## 改番注記 (同セッション)
+
+本項目を K8447 として出版した直後に、並走レーン (misere 直和、14:41:35Z
+commit 59914f5a) が同番号 K8447/K8448 を先取していたことが判明したため
+(私の出版は 14:53)、本レーンの項目を **K8449 に改番** した
+(K8447-caps-m4row-zerosdiag.md は削除済み)。数学的内容に変更はない。
+kit README・本ログの参照もすべて K8449 に更新済み。

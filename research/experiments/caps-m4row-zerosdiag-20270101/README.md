@@ -1,6 +1,6 @@
 # caps-m4row-zerosdiag-20270101
 
-Corollary DIAG-ZEROS (K8447): reading the K8446 DKZ-EXACT structural-zero
+Corollary DIAG-ZEROS (K8449): reading the K8446 DKZ-EXACT structural-zero
 block along the frontier-scan diagonal a = k + j gives exact zero
 statistics for every deep sweep.
 
