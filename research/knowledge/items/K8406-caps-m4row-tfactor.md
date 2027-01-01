@@ -6,6 +6,7 @@ status: proved
 topics: [caps-counting-class-theory, cross-divisor-problem, beyond-tier, universal-theorem, product-decomposition, closed-form, board-identity, structural-zero, sign-structure, hand-proof, t0-column, low-diag-nonneg-v4, k8404-generalization, positivity-conjecture]
 relations:
   - extends K8404
+  - refined-by K8423
   - related K8400
   - related K8401
   - related K8403
@@ -16,6 +17,13 @@ artifacts:
   - research/experiments/caps-m4row-tfactor-20270101/output/tfactor_verification.json
   - research/experiments/caps-m4row-tfactor-20270101/MANIFEST.sha256
 scope: |
+  **K8423 による定義域修正 (2027-01-01)**: 出版 Q 公式の v 多項式
+  恒等式としての正確な定義域は a ≥ 4 (失敗集合は厳密に
+  {(1,2),(1,3),(2,3)}。W | NumL の整除性は全 a ≥ 2 で成立し、下限
+  max(0,min(4−t,a−t)) の修正 A*/B* による Q* 公式は全 a ≥ 2 で成立。
+  系 BOARD-ZEROS / DK-ZEROS は a ∈ {2,3} でも直接成立)。詳細は K8423。
+  以下は元の記述 (量化「a ≥ 2」はこの修正により「a ≥ 4」と読み替える)。
+
   K8404 (T1-CLOSED-FORM) を全 t に一般化する。NumL_a(a,t,v) を
   固定 t の v の多項式として見たときの完全積分解を与える。
 

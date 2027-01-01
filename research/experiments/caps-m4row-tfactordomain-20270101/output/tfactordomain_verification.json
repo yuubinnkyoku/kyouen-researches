@@ -1,0 +1,69 @@
+{
+ "gates": {
+  "G1-DIV": {
+   "total": 1225,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G2-UNIV": {
+   "total": 1225,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G3-DOMAIN": {
+   "fails": 0,
+   "pairs": 1225,
+   "failure_set": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "status": "PASS"
+  },
+  "G4-TERM": {
+   "total": 4680,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G5-ENGINE": {
+   "total": 39780,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G6-ZEROS": {
+   "total": 2762,
+   "bad": 0,
+   "status": "PASS"
+  },
+  "G7-INTERP": {
+   "total": 153,
+   "fails": 0,
+   "status": "PASS"
+  }
+ },
+ "tamper": {
+  "T1-PUBLOW": "detected",
+  "T2-TRUEQ": "detected",
+  "T3-WITNESS": "detected",
+  "T4-ENGINE": "detected",
+  "T5-NUMLPOLY": "detected",
+  "T6-DOM45": "detected",
+  "T7-TERMT5": "detected"
+ },
+ "ok": true,
+ "claims": {
+  "DIVISIBILITY": "universal hand proof (multiset covering); machine-complete a in [2,50] (G1)",
+  "T-FACTOR-DOMAIN": "NumL/W == Q_pub <=> a >= 4; failure set exactly {(1,2),(1,3),(2,3)}; hand proof per-term (t1/t2 quotient needs a>=4; t3..t6 always); machine-complete a in [2,50] (G3), witnesses pinned (G5)",
+  "T-FACTOR-UNIV": "corrected Q* (A*/B* lower limit max(0,min(4-t,a-t))) valid for ALL a>=2; machine-complete a in [2,50] (G2); per-term identities G4; independent engine path G5; independent interpolation path G7",
+  "BOARD-ZEROS/DK-ZEROS": "hold for ALL a>=2 (a in {2,3} direct engine, G6)"
+ }
+}
