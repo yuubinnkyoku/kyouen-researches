@@ -1,0 +1,41 @@
+{
+  "engine": "identical to K8400..K8406 kit engine",
+  "g1_reg": {
+    "checks": 1094,
+    "q2_root_checks": 195,
+    "status": "PASS",
+    "t2_form_checks": 840
+  },
+  "g2_band": {
+    "checks": 376,
+    "status": "PASS",
+    "summand_checks": 2256
+  },
+  "g3_mid": {
+    "checks": 394,
+    "status": "PASS"
+  },
+  "g4_tail": {
+    "checks": 3465,
+    "pin_checks": 295,
+    "status": "PASS"
+  },
+  "g5_census": {
+    "band_zeros": 279,
+    "checks": 1377,
+    "grid": "a in [6,30] and {50,100} x v in [0,50]",
+    "status": "PASS"
+  },
+  "g6_dkx": {
+    "checks": 764,
+    "status": "PASS"
+  },
+  "regimes": {
+    "band": "v <= (a-3)//2: six-summand vanishing (DK-ZEROS k=2)",
+    "mid": "band < v <= a-2: d_2 = NumL(2) > 0 (K8406 T2-THRESHOLD)",
+    "tail": "v >= a-1: pairing bound with B(v) > 0 (new)"
+  },
+  "statement": "for all integers a >= 6, v >= 0: d_2(0)|(a,v) = 0 iff 0 <= v <= (a-3)//2; strictly positive outside",
+  "status": "ALL PASS",
+  "theorem": "T2-EXACT"
+}
