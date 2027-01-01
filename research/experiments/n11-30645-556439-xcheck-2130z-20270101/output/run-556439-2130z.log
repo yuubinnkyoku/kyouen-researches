@@ -1,0 +1,46 @@
+556439 third-party xcheck run log (2130z, 2027-01-01, long-term lane)
+
+21:12-21:19Z  latest main re-fetch (HEAD 7f68251f), battery state
+           re-confirmed: n11-30645 at 40/63 done (ck13, 2046z
+           takeover3 owner active, honored and untouched); 556439
+           selected: battery's first done key (ck1 era, done
+           2026-12-31T19:50:10Z), standard @15M archetype, LOSS(2).
+21:19:41Z  kit setup: engines sha256 == standing pins
+           (jsreplay 845856175d..., third_impl 08ea958ff5...);
+           published rows fetched from main @ 7f68251f and git-blob
+           -SHA verified byte-exact (gate d21ea192, third 6bd0b641,
+           legal 41d1c6c9, done 9ab0b690); gate csv in the battery's
+           11-field format; legal probe: derived 106 == published.
+21:20-21:22Z  7 measurement passes, staged rounds (pairs in
+           parallel, fresh-cold node process each):
+  g1 @15M  4745095 result=2 wall 57  == published pp1
+  g2 @15M  4745095 result=2 wall 57  == published pp2
+  g3 @15M  4745095 result=2 wall 55  == published pp3
+  g4 @15M  4745095 result=2 wall 55  == published pp4
+  X  @15M  res2 5540611/2888443 ttOv 1391832 clean wall 38.88
+           == published A
+  Y  @15M  res2 5540611/2888443 ttOv 1391832 clean wall 38.78
+           == published B
+
+[verification]
+scripts/xcheck_verify_30645_556439.py (stdlib, fail-closed):
+G1 legal 106, G2 gate@15M 4/4 node-exact 4745095 result=2,
+G3 third@15M pair-identical (2,5540611,2888443) ttOv 1391832
+clean, G4 no WIN rows, G5 published-vs-xcheck field-exact
+(gate 4/4, third 2/2, tag+wall_s excluded).
+Result: XCHECK VERIFY ALL GATES PASS (G1..G5), exit 0, first run.
+7/7 measurement processes node-exact IDENTICAL vs published rows.
+Tamper 4/4 fail-closed (T1 gate nodes -> G2+G5 FAIL, T2 third
+result -> G3+G4 FAIL, T3 legal derived -> G1 FAIL, T4 published
+pp1 nodes -> G5 FAIL); restore byte-identical (cmp OK); clean
+rerun ALL PASS exit 0.
+
+[notes]
+- battery kit untouched; no runner launched; the active 2046z
+  takeover3 owner and the 1930z 12243 takeover8 owner are honored
+  and untouched; no verdicts consumed; no adjudication.
+- 556439 is the first third-party xcheck of any n11-30645
+  battery key (kit coverage 1/63 distinct done keys).
+- 11x11 empty board UNKNOWN; all rows remain adoption-pending
+  scratch; WIN/LOSS adjudication is the chain owner's exclusive
+  right.
