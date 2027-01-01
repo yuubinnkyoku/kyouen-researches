@@ -1,0 +1,61 @@
+{
+ "gates": {
+  "G1-QDIV": {
+   "total": 274,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G2-ENGINE": {
+   "total": 10659,
+   "fails": 0,
+   "status": "PASS"
+  },
+  "G3-ZEROS": {
+   "bad_zeros": 0,
+   "bad_nonpos": 0,
+   "positives": 18306,
+   "status": "PASS"
+  },
+  "G4-T123": {
+   "identity_bad": 0,
+   "t2root_bad": 0,
+   "status": "PASS"
+  },
+  "G5-T3DISC": {
+   "quartic_vals_6_12": [
+    215,
+    828,
+    2151,
+    4592,
+    8655,
+    14940,
+    24143
+   ],
+   "identity_bad": 0,
+   "status": "PASS"
+  },
+  "G6-DKZ": {
+   "total": 996,
+   "bad": 0,
+   "status": "PASS"
+  }
+ },
+ "tamper": {
+  "T1-QFORM": "detected",
+  "T2-ENGINE": "detected",
+  "T3-ZEROS": "detected",
+  "T4-CLOSED": "detected",
+  "T5-DISC": "detected",
+  "T6-DKZ": "detected"
+ },
+ "ok": true,
+ "claims": {
+  "T-FACTOR": "universal hand proof; per-(a,t) machine proof t in [1,8] x a in [6,40] (G1)",
+  "BOARD-ZEROS": "universal (hand, from T-FACTOR); machine-checked t in [1,10] x a in [6,40] (G3)",
+  "DK-ZEROS": "universal (hand); machine-checked k in [1,6] x a in [6,30] (G6)",
+  "T1/T2/T3-CLOSED": "universal polynomial identities, machine-complete 11x11 grid (G4)",
+  "T2-THRESHOLD": "universal a>=6: zeros iff v<=floor((a-3)/2), positive beyond (hand + G4 root)",
+  "T3-THRESHOLD": "universal a>=6: zeros iff v<=floor((a-4)/3), positive beyond (hand + G5 disc; a>=13 hand argument in K item)",
+  "TT-POSITIVITY": "CONJECTURE (general t): census t in [1,10] x a in [6,40] x v in [0,60], 18306 positives, 0 violations (G3)"
+ }
+}
