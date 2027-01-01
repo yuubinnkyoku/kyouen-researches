@@ -1,0 +1,21 @@
+PASS G1 legal 898353 derived=100 quads=quads=95670
+PASS G2 gate 898353 x1-x4 @15M 4/4 node-exact 6582332 result=2 == published pp1-pp4
+PASS G4/G5 third 898353 X/Y @15M pair-identical LOSS(2) 7622570/4140180 ttOv=3428913 clean
+PASS G7 898353 LOSS(2) reproduced on all 6 resolving rows (x1-x4 + X/Y)
+PASS G1 legal 931026 derived=98 quads=quads=95670
+PASS G2 gate 931026 x1-x4 @15M 4/4 node-exact 8576090 result=2 == published pp1-pp4
+PASS G4/G5 third 931026 X/Y @15M pair-identical LOSS(2) 10217355/5234365 ttOv=6023051 clean
+PASS G7 931026 LOSS(2) reproduced on all 6 resolving rows (x1-x4 + X/Y)
+PASS G1 legal 939227 derived=100 quads=quads=95670
+PASS G2 gate 939227 x1-x4 @15M 4/4 node-exact 7119300 result=2 == published pp1-pp4
+PASS G4/G5 third 939227 X/Y @15M pair-identical LOSS(2) 8471158/4462066 ttOv=4276926 clean
+PASS G7 939227 LOSS(2) reproduced on all 6 resolving rows (x1-x4 + X/Y)
+PASS G6 k18cal START+END pins reproduced (gate 2,794,769 result=2 x4; third 3,206,199/1,825,665 ttOv=66,792)
+PASS N1 gate node-tamper detected
+PASS N2 gate result-tamper detected
+PASS N3 missing-tag set detected
+PASS N4 third node-tamper detected
+PASS N5 third ttOv-tamper detected
+PASS N6 empty-row set detected
+
+ALL GATES PASS (G1/G2/G4/G5/G7 x3 keys + G6 + N1-N6)
