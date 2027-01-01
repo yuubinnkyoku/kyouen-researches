@@ -1789,3 +1789,38 @@ IN FLIGHT (1 key remaining).
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Closure (0115z long-term lane, 2027-01-01 02:40Z)
+
+63/63 COMPLETE. First fully-complete 63-key u63-band battery of
+this campaign: 63 LOSS(2), 0 WIN, STOP_AT_WIN never triggered.
+
+Final key 347542 (fresh-cold re-measure after reset wave 5,
+runner r30, launched 02:19:50Z):
+
+- legal derived=108 expected=108 PASS.
+- gate pp1-pp4 @15M all INDET (res=0) -> 30M battery.
+- b1-b4 @30M node-exact 21,988,319 result=2 (b1 matches the
+  dead r29 evidence node-for-node - cross-reset determinism
+  witness).
+- third A/B @30M pair-identical result=2 nodes 25,562,339 /
+  ttHits 12,829,558, clean, ttOv=21,368,035.
+- KEY_DONE 02:37:50Z (r30). Verdict: LOSS(2).
+
+Closure pipeline (all from the re-bridged kit, engines sha-pinned):
+
+- merge_raw: 272 gate rows / 134 third rows (full rebuild in
+  published priority order).
+- build_verdict: costchild-verdict-12016.csv 63 rows,
+  gate==third verdict mismatches 0, pair mismatches 0. Notes:
+  408067 + 412087 third-INDET-at-gate-cap escalated 30M;
+  408915 third-INDET-at-30M escalated 60M supp (A60/B60).
+- fixed audit: 63 PASS 0 FAIL (audit-closure-0210z.log).
+- k18cal END bracket PASS 02:40:23Z: gate pp1/pp2 node-exact
+  2,794,769 result=2, third 3,206,199 / ttHits 1,825,665 clean,
+  ttOv=66,792 (pins unchanged).
+
+Battery state: COMPLETE. 63/63 = 63 LOSS(2), WIN 0. Verdicts
+NOT consumed. 11x11 empty board UNKNOWN. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
