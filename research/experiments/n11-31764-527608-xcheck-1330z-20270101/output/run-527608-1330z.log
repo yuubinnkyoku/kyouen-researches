@@ -1,0 +1,41 @@
+# run-527608-1330z.log -- 1330z long-term lane cont5, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 527608
+# (ck37 d755d437, done 13:35:03Z; @30M escalation archetype:
+# 15M pp1-pp4 INDET -> 30M b1-b4 LOSS(2) node-exact 17177209;
+# third A/B @30M LOSS(2) clean; done capres=30000000 res15=0).
+# Single-service {31764}, SECOND takeover2 (r11) produced key xcheck
+# (after 120886/642262), FIRST @30M escalation key xcheck.
+# Host: 2-core sandbox, node v22.23.5, 2-way parallel grouping per
+# stage pair with absolute paths (see g3 note below).
+RUN_START 527608 xcheck 1330zcont 13:51:50Z
+STAGE_DONE 527608 legal - 13:51:50Z
+STAGE_DONE 527608 gate g1 13:53:28Z
+STAGE_DONE 527608 gate g2 13:55:11Z
+# g3 note: the first g2/g3 parallel attempt used a shell chain where
+# `cd && { g2 } & { g3 } &` grouped the cd INTO the first background
+# job, so the g3 job ran without the kit cwd and failed instantly
+# ("output/xcheck-gate.txt: No such file or directory"). No
+# measurement output was affected; g2 landed cleanly. g3 was re-run
+# with per-job `cd $D &&` grouping (absolute paths), the standing
+# lesson from the 1120z lane. Recorded as an experiment fact.
+STAGE_DONE 527608 gate g3 13:57:04Z
+STAGE_DONE 527608 third X 13:59:26Z
+STAGE_DONE 527608 gate g4 14:00:02Z
+STAGE_DONE 527608 third Y 14:02:26Z
+STAGE_DONE 527608 gate g0 @15M (INDET tier) 14:02:50Z
+RUN_END 527608 14:02:50Z
+# wall_s: gate g1 97 / g2 98 / g3 97 / g4 174 (parallel with X);
+# third X 137.81 / Y 139.71 (slower under 2-way load; published
+# 69.36/68.98 on the battery host); g0 @15M 163 (published pp1-pp4
+# 97-230). wall_s excluded from all node-exact comparisons.
+# 8/8 measurement processes node-exact vs the published rows:
+# legal 111==; g1-g4 @30M result=2 nodes 17177209 ==; X/Y @30M
+# result=2 expansion 20400931 ttHits 9937606 ttOv 16206627 clean ==;
+# g0 @15M result=0 nodes 15000000 (INDET reproduced, res15=0).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 17177209->17177210: FAIL (G2 nodes mismatch), restored
+TAMPER T2 third X result 2->18: FAIL (G3 pair mismatch), restored
+TAMPER T3 legal derived 111->110 (clean field edit): FAIL (G1), restored
+TAMPER T4 published b1 nodes 17177209->17177210: FAIL (G4 published node-exact), restored
+RESTORE byte-identical (sha256 pairs all equal)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
