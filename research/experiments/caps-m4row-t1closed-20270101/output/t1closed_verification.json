@@ -1,0 +1,27 @@
+{
+  "engine": "identical to K8400/K8401/K8402/K8403 kit engine",
+  "g1_closed": {
+    "a_le_3_failures_pinned": 5,
+    "checks": 4332,
+    "grid": "a in [4,60] x v in [0,75]",
+    "per_a_proof": "degree <= a vs 76 points >= a+1",
+    "status": "PASS"
+  },
+  "g2_diff": {
+    "checks": 4182,
+    "grid": "a in [5,45] x v in [0,50]",
+    "status": "PASS"
+  },
+  "g3_thresh": {
+    "checks": 4617,
+    "grid": "a in [6,60] x v in [0,80] + a in {4,5} boundary",
+    "status": "PASS"
+  },
+  "g4_struct": {
+    "checks": 2224,
+    "status": "PASS"
+  },
+  "statement": "for all integers a >= 4: NumL_a(a,1,v) = 3(a-5)*prod_{i=0}^{a-2}(v-i); with NumL_a(a,0,v)= 0 this is d_1(0)|(a,v); corollary: for a >= 6 zeros exactly on 0 <= v <= a-2, positive for v >= a-1",
+  "status": "ALL PASS",
+  "theorem": "T1-CLOSED-FORM"
+}
