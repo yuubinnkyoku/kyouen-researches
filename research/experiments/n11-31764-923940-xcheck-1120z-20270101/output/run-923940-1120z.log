@@ -1,0 +1,23 @@
+# run-923940-1120z.log -- 1120z long-term lane, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 923940
+# (ck2 provenance, done 00:40:27Z; dual-service {31542,31764}, THIRD
+# in-band cross-battery xcheck with the 31542 prior rows in G6).
+# Host: 2-core sandbox, node v22.23.5, 2-way parallel grouping per
+# stage pair.
+RUN_START 923940 xcheck 1120z 12:41:14Z
+STAGE_DONE 923940 legal - 12:41:15Z
+STAGE_DONE 923940 gate g1 12:41:55Z
+STAGE_DONE 923940 gate g2 12:41:55Z
+STAGE_DONE 923940 gate g3 12:42:35Z
+STAGE_DONE 923940 gate g4 12:42:36Z
+STAGE_DONE 923940 third Y 12:43:03Z
+STAGE_DONE 923940 third X 12:43:03Z
+RUN_END 923940 12:43:03Z
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 3489877->3489878: FAIL, restored
+TAMPER T2 third X result 2->1: FAIL, restored
+TAMPER T3 legal derived 96->95: FAIL, restored
+TAMPER T4 published pp1 nodes 3489877->3489878: FAIL, restored
+TAMPER T5 prior 31542 pp1 nodes 3489877->3489878: FAIL, restored (re-extracted from the merged 31542 raw)
+RESTORE byte-identical
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G6) exit 0
