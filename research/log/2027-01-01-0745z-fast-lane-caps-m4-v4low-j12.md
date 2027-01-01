@@ -89,3 +89,18 @@ K8416 (V4-LOW-J11) を出版済み。本実行はその続き5。K8416 出版後
   pinned。ρ_i(v) = (v+1)^{j−1}φ_i(v)/v³ の構造からの導出が理想。
 - 11×11 空盤は UNKNOWN のまま。verdicts 不消費。WIN/LOSS 判定は
   chain owner 専権。
+
+## 出版後の追記: K8419 番号の 21 秒レース
+
+出版直後の fetch-back で、本項目の push (b0cabcdc、08:24:57Z) の
+**21 秒後**に 0820z 並走実行が Lemma BRACKET-DECOMP を K8419 として
+push したこと (c8ee2a0f7c20、08:25:18Z、
+research/knowledge/items/K8419-caps-m4-bracketdecomp.md) を確認。
+main 上に K8419 が 2 つ存在する状態になった。AGENTS.md §K番号 の
+方針 (作業中の新規K番号は仮番号・重複可、統合時に衝突項目を
+再採番、main に既に存在するK番号は変更しない) に従い、本レーンは
+先行出版 (08:24:57Z) として K8419 を維持し、再採番も相手項目の
+変更も行わない。**統合時に bracketdecomp 側を再採番することを
+推奨する記録として本追記を残す。** なお本レーンの成果
+(V4-LOW-J12 の定理・証明書・verify kit) には番号と無関係に
+影響なし。
