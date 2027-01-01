@@ -1,0 +1,100 @@
+{
+ "gates": {
+  "G1-SUBST": {
+   "total": 328,
+   "bad": 0,
+   "status": "PASS"
+  },
+  "G2-CERTS": {
+   "cert_bases": {
+    "1": {
+     "0": 6
+    },
+    "2": {
+     "0": 6,
+     "1": 6
+    },
+    "3": {
+     "0": 6,
+     "1": 6,
+     "2": 6
+    },
+    "4": {
+     "0": 6,
+     "1": 6,
+     "2": 6,
+     "3": 6
+    },
+    "5": {
+     "0": 6,
+     "1": 6,
+     "2": 7,
+     "3": 6,
+     "4": 6
+    },
+    "6": {
+     "0": 7,
+     "1": 7,
+     "2": 7,
+     "3": 8,
+     "4": 7,
+     "5": 6
+    },
+    "7": {
+     "0": 8,
+     "1": 7,
+     "2": 9,
+     "3": 8,
+     "4": 9,
+     "5": 7,
+     "6": 6
+    },
+    "8": {
+     "0": 9,
+     "1": 9,
+     "2": 8,
+     "3": 10,
+     "4": 9,
+     "5": 10,
+     "6": 8,
+     "7": 6
+    }
+   },
+   "status": "PASS"
+  },
+  "G3-EXCEPT": {
+   "closed_exceptions": {
+    "(6,5)": 4,
+    "(7,6)": 5,
+    "(8,7)": 6,
+    "(9,8)": 7
+   },
+   "status": "PASS"
+  },
+  "G4-ENGINE": {
+   "bad_zeros": 0,
+   "bad_nonpos": 0,
+   "positives": 19736,
+   "status": "PASS"
+  },
+  "G5-WPOS": {
+   "total": 9734,
+   "bad": 0,
+   "status": "PASS"
+  }
+ },
+ "tamper": {
+  "T1-PIN": "detected",
+  "T2-ENGINE": "detected",
+  "T3-ZHI": "detected",
+  "T4-PINNEG": "detected",
+  "T5-SMIN": "detected",
+  "T6-WEXTRA": "detected"
+ },
+ "ok": true,
+ "claims": {
+  "TT-POSITIVITY-T18": "universal: t in [1,8], a >= max(6,t+1), v >= floor((a-1-t)/t)+1 => NumL_a(a,t,v) > 0 (T-FACTOR + threshold substitution + Taylor certificates; complete sign determination with BOARD-ZEROS)",
+  "certificates": "per-(t,i) Taylor certificates valid for ALL a >= base; exceptions (t+1,t), t in [5,8], closed at s_min = t-1",
+  "census": "G4 engine census t in [1,8] x a in [6,45] x v in [0,70] (finite support, not part of the proof)"
+ }
+}
