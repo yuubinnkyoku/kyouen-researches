@@ -1,0 +1,148 @@
+{
+ "failures": [],
+ "path": "direct (non-table) diff",
+ "pins": [
+  {
+   "a": 743,
+   "digits": 2092,
+   "expect": -1,
+   "k": 604,
+   "label": "w(604)=139 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 744,
+   "digits": 2096,
+   "expect": 1,
+   "k": 604,
+   "label": "w(604) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 691,
+   "digits": 2061,
+   "expect": -1,
+   "k": 602,
+   "label": "d2(602)=89 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 692,
+   "digits": 2066,
+   "expect": 1,
+   "k": 602,
+   "label": "d2(602) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 645,
+   "digits": 1965,
+   "expect": -1,
+   "k": 609,
+   "label": "d3(609)=36 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 646,
+   "digits": 1971,
+   "expect": 1,
+   "k": 609,
+   "label": "d3(609) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  },
+  {
+   "a": 721,
+   "digits": 2163,
+   "expect": -1,
+   "k": 628,
+   "label": "d2(628)=93 (current law, NO transition): row j=93 neg rules out flipped law 92",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 722,
+   "digits": 2169,
+   "expect": 1,
+   "k": 628,
+   "label": "d2(628) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 828,
+   "digits": 2370,
+   "expect": -1,
+   "k": 673,
+   "label": "w(673)=155 band last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 1
+  },
+  {
+   "a": 829,
+   "digits": 2375,
+   "expect": 1,
+   "k": 673,
+   "label": "w(673) band end +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 1
+  },
+  {
+   "a": 772,
+   "digits": 2341,
+   "expect": -1,
+   "k": 673,
+   "label": "d2(673)=99 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 2
+  },
+  {
+   "a": 773,
+   "digits": 2344,
+   "expect": 1,
+   "k": 673,
+   "label": "d2(673) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 2
+  },
+  {
+   "a": 712,
+   "digits": 2201,
+   "expect": -1,
+   "k": 673,
+   "label": "d3(673)=39 last row neg",
+   "ok": true,
+   "sign": -1,
+   "v": 3
+  },
+  {
+   "a": 713,
+   "digits": 2204,
+   "expect": 1,
+   "k": 673,
+   "label": "d3(673) boundary +1 non-neg",
+   "ok": true,
+   "sign": 1,
+   "v": 3
+  }
+ ],
+ "tool": "pins_k601_673.py",
+ "verdict": "PASS"
+}

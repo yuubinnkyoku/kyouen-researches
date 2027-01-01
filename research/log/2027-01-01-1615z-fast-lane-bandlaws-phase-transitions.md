@@ -167,3 +167,36 @@ m=16/k=111 and m=58/k=393).
   659, 675... (k=674..676 already probed in Addendum 4). Third-
   transition hunt: next UNTESTED class-17 onset is 628, then 722,
   769, 816 (k=675 falsified by Addendum 4).
+
+## Addendum 6 (same session): k=601..673 census - forecast HIT, k=628 candidate also falsified, census continuous to k=676
+
+- Ran census_range.py on [601,673], reusing the Addendum 4 probe
+  table (a in [675,836], t<=676) + chunked build of a in [602,674]
+  (t<=673; the insufficient t<=600 keys from the k=501..600 cache
+  were pruned first so build_only rebuilt them - deleting a cache
+  key can only cause a rebuild, never a wrong value).
+- Addendum 5 forecast 3/3 HIT: w(604)=139 (jump 604 = 6 mod 13),
+  depth2 onset 602 (= 38 mod 47), depth3 onset 609 (= 15 mod 33).
+- All three piecewise laws ZERO violations on [601,673]: w jumps
+  17/17 (140 consecutive since k=71), depth2 onsets 11/11 (all in
+  the post-393 class set), depth3 onsets 4/4 (609, 626, 642, 659).
+- THIRD-TRANSITION CANDIDATE k=628 ALSO FALSIFIED: depth2(628)=93
+  = current law floor((7k-25)/47) (4371 = 47*93, class-17 onset).
+  C9 certifies the old law floor((7k-26)/47) diverges exactly at
+  [628] in [601,673] (k = 17 mod 47, k >= 393). Next untested
+  class-17 onsets: 722, 769, 816.
+- C10: old depth3 law breaks exactly at [625, 658] (k = 31 mod 33).
+- Endpoints: w(673)=155, depth2(673)=99, depth3(673)=39. C8
+  overlap: k=600 recomputed = published Addendum 5 endpoints.
+- Census coverage is now CONTINUOUS k <= 676 (this census +
+  the Addendum 4 probe on 674..676).
+- Verification: 298 checks PASS, 0 failures, canonical md5
+  fb44236c4eb5ba7a9c34c7b8aaf8e3d1, byte-identical rerun.
+- NEW pins_k601_673.py: 14 boundary pins via the direct non-table
+  path (k=604 w, k=602 d2, k=609 d3, k=628 d2 discriminator - row
+  j=93 negative rules out the flipped law d2=92 - and k=673 all
+  three boundaries); all sign-consistent with the census.
+- Next forecast (k=677..700, prev seed = probe k=676 endpoints
+  w=155, d2=100, d3=40): w(677)=156 (jumps 677, 682, 686, 689,
+  695, 699...), depth2 onsets 682, 689, 696, 703... (675 already
+  probed), depth3 onsets 692, 708... (675 already probed).
