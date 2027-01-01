@@ -75,3 +75,23 @@ Extends the t=0 column chain to k = 22.
 - 11x11 empty board UNKNOWN. Verdicts NOT consumed. WIN/LOSS
   adjudication is the chain owner's prerogative.
 - check.py/build.py not run (PC unreachable, scheduled task).
+
+## Fix (19:2xZ, same session)
+
+Post-publication self-review caught a grid defect in kit G4:
+the s-decomposition identity check ran on a in [67,89) (22
+a-points) while P_i has deg_a <= 22, so completeness needs 23
+a-points; the gate comment claimed "23x22 complete".  The T21
+kit's analogous grid (range(63,85), 22 points for deg_a <= 21)
+was correct; the T22 port kept 22 points instead of growing to
+23.  No mathematical content is affected (the identity is
+algebraically derived and additionally covered by the support
+checks and the coefficient-exact E67id gate), but the
+completeness claim was inaccurate.  Fixed: G4(4) a in [67,90)
+(23x22 complete, now true), G4(5) support a in [90,93); kit
+re-run ALL PASS 142,857 checks (+44), md5
+72f4813c0584ca58a212a5768c1b53c5, tamper 10/10 fail-closed
+re-confirmed, README/K8474-evidence/MANIFEST updated in the
+same fix commit.  LESSON for T23+: when porting gate grids,
+recompute every "deg+1 points" bound from the new degrees
+instead of copying the previous kit's numeric ranges.

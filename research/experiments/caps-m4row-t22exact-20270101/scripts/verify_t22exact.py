@@ -1234,14 +1234,14 @@ def run_gates():
             g.check(lhs >= rhs, "prodineq %d %d" % (a, v))
     # (4) s-decomposition per-a complete: R22 == sum P_i s^i,
     #     R21p == sum S_i s^i (deg_a 22/21, deg_s 21 -> 23x22 complete)
-    for a in range(67, 89):
+    for a in range(67, 90):
         for s in range(0, 22):
             r22 = sum(Fr(poly_eval_int(P[i], a)) * s ** i for i in range(22))
             r21 = sum(Fr(poly_eval_int(S[i], a)) * s ** i for i in range(22))
             g.check(r22 == R22_direct(a, s), "R22id %d %d" % (a, s))
             g.check(r21 == R21p_direct(a, s), "R21id %d %d" % (a, s))
     # (5) P/S support beyond completeness
-    for a in range(89, 92):
+    for a in range(90, 93):
         for s in (0, 1, 2, 21, 23):
             r22 = sum(Fr(poly_eval_int(P[i], a)) * s ** i for i in range(22))
             r21 = sum(Fr(poly_eval_int(S[i], a)) * s ** i for i in range(22))

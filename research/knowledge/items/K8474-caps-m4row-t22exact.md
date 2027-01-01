@@ -117,8 +117,8 @@ evidence: |
   検証キット caps-m4row-t22exact-20270101 (research/experiments/
   caps-m4row-t22exact-20270101/)。scripts/verify_t22exact.py は
   stdlib のみ・決定論的・fail-closed、8ゲート ALL PASS
-  (142,813 チェック ~51.0 秒、再実行で md5 同一
-  (75740788fa266caafa785442d5226c87))。tamper 10/10
+  (142,857 チェック ~50.8 秒、再実行で md5 同一
+  (72f4813c0584ca58a212a5768c1b53c5))。tamper 10/10
   検出 (band, q22lead, p0lead, tay-e, tay-s, engine-t22,
   d2223, e67id, b22coeff, c22tt)。k=23 覗きピン (d₂₃(24..30,
   v∈{1,2}) 13点) は G5 に有限観測として収め、全称主張とは

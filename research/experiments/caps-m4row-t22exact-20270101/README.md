@@ -244,8 +244,8 @@ claim.
 
 `scripts/verify_t22exact.py` (stdlib only, exact Fraction/integer
 arithmetic, deterministic, fail-closed). 8 gates ALL PASS
-(~51.0 s, 142,813 checks, md5-identical re-run, output md5
-75740788fa266caafa785442d5226c87):
+(~50.8 s, 142,857 checks, md5-identical re-run, output md5
+72f4813c0584ca58a212a5768c1b53c5):
 
 - G1-REG: engine regression; T-FACTOR t in {2..22} per-a complete
   (t=22 new, a >= 22); Q22 closed form vs K8417 Q_poly(a,22)
