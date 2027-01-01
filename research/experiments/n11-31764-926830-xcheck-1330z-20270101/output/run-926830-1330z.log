@@ -1,0 +1,42 @@
+# run-926830-1330z.log -- 1330z long-term lane cont6, third-party fresh-cold
+# remeasure xcheck of published n11-31764 battery key 926830
+# (done 08:04:51Z; standard @15M archetype: done capres=15000000
+# res15=2, no escalation; CSV row 926830 legal=107 cap=15000000
+# verdict=2 nodes=11227972 third=2). Single-service {31764} (the
+# battery's four dual-service keys are 905001/30688, 926832/31762,
+# 923940/31542 and the no-kit dual 926836, per the 1120z count-basis
+# correction log 3094b11a; 926830 is none of them). SECOND
+# census-driven un-xchecked-key selection (second-heaviest nodes
+# 11227972 of the remaining un-xchecked published keys, after
+# 684491 this session). Host: 2-core sandbox, node v22.23.5, 2-way
+# parallel per stage pair with per-job `cd $D &&` grouping and
+# absolute paths (standing lesson).
+RUN_START 926830 xcheck 1330zcont6 14:24:33Z
+STAGE_DONE 926830 legal - 14:24:33Z
+STAGE_DONE 926830 gate g1 14:27:00Z (parallel with g2)
+STAGE_DONE 926830 gate g2 14:27:00Z (parallel with g1)
+STAGE_DONE 926830 gate g3 14:29:26Z (parallel with g4)
+STAGE_DONE 926830 gate g4 14:29:26Z (parallel with g3)
+STAGE_DONE 926830 third X 14:31:11Z (parallel with Y)
+STAGE_DONE 926830 third Y 14:31:11Z (parallel with X)
+RUN_END 926830 14:31:11Z
+# wall_s: gate g1 140 / g2 139 / g3 141 / g4 141 (2-way pairs);
+# third X 93.78 / Y 93.70 (published 96.68/98.80 on the battery
+# host). wall_s excluded from all node-exact comparisons.
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 107==; g1-g4 @15M 4/4 node-exact 11227972 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 13470175 ttHits 6635884 ttOv 9275871 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# generated from the 684491 template by parameter substitution,
+# both verifiers share the fixed helper layout disclosed in the
+# 684491 run log).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 11227972->11227973: FAIL (G2 nodes mismatch), restored
+TAMPER T2 third X result 2->18: FAIL (G3 pair mismatch), restored
+TAMPER T3 legal derived 107->106 (clean field edit): FAIL (G1), restored
+TAMPER T4 published pp1 nodes 11227972->11227973: FAIL (G4 published node-exact), restored
+RESTORE byte-identical (sha256 -c 4/4 OK)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 32 xcheck kits / 31 distinct keys of 58 done in the
+# 31764 battery (872738 remains the only double-covered key).
