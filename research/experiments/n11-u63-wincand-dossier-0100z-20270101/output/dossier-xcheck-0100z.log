@@ -1,1 +1,11 @@
-PLACEHOLDER
+structure: 12 candidates, unique kids, field sanity PASS
+mapping: every candidate tripwired by exactly its owner battery, no other-battery rows PASS
+completeness: audit WIN-tripwire set == dossier set (12) PASS
+DOSSIER MAPPING LAYER CLEAN: 12/12 candidates verified, 0 issues
+(script exit 0; audits/ = 19 published u63-band battery audit logs fetched
+byte-exact from main, snapshot 2027-01-01 ~00:00Z, same source set as the
+0005z census n11-u63-verdict-census-0005z-20270101)
+negative tests (fail-closed confirmed):
+  - tampered owner battery (144692 -> 12016): exit 1
+  - dropped candidate (12 -> 11): exit 1
+  - restored dossier: exit 0
