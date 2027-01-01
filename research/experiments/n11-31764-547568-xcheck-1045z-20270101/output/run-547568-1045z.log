@@ -1,0 +1,17 @@
+RUN_START 547568 xcheck 1045z 10:54:53Z
+LEGAL done 10:54:53Z
+third,547568,5,-1,104,0,2,0,0.01,1152921504606848000,134250560,runlimit:cap,quads=95670,ttOverwrites=0,memoPower=22
+G1 done 10:55:12Z
+G2 done 10:55:31Z
+G3 done 10:55:53Z
+G4 done 10:56:11Z
+X done 10:56:25Z
+Y done 10:56:39Z
+RUN_END 10:56:39Z
+VERIFY first-run: xcheck_verify_31764_547568.py G1..G5 ALL PASS exit 0 (2027-01-01 ~10:58Z)
+TAMPER 1 gate g1 nodes 3577517->3577518: verify exit 1 (fail-closed) ; restored byte-identical
+TAMPER 2 third X result 2->1: verify exit 1 (fail-closed) ; restored byte-identical
+TAMPER 3 legal 104->103: verify exit 1 (fail-closed) ; restored byte-identical
+TAMPER 4 published pp1 nodes 3577517->3577518: verify exit 1 (fail-closed) ; restored byte-identical
+RESTORE check: xcheck-gate / xcheck-third / legal / published gate all cmp-identical to pre-tamper copies
+VERIFY clean re-run after restore: G1..G5 ALL PASS exit 0
