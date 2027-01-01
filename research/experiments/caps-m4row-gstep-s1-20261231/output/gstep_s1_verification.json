@@ -1,0 +1,27 @@
+{
+ "kit": "caps-m4row-gstep-s1-20261231",
+ "theorem": "G-STEP-S1 (provisional K8367)",
+ "statement": "M >= c+1 (i.e. M+r >= v+1, includes all deep rows) => s_1 > (M+2)s_0 <=> g(M+2) > g(M+1)",
+ "grade": "universal, hand proof; machine-checked chain",
+ "subsumes": "K8366 G-STEP-DEEP",
+ "gates": {
+  "G1-W-TELESCOPE": 378,
+  "G2-FRONTS": 2394,
+  "G3-POS-ORDER": 1041,
+  "G4-BR-CERT": 2512,
+  "G5-W-BOUND": 9535,
+  "G6-CORR-BOUND": 1668,
+  "G7-FINAL-COMPARE": 834,
+  "G8-END2END": 1168,
+  "G9-REGRESSION": 4,
+  "G10-SCOPE": 1699
+ },
+ "total_checks": 21233,
+ "failures": 0,
+ "all_pass": true,
+ "not_covered": "rows with M <= c (M+r <= v); census worst (7,2,2,0) ratio 959/195",
+ "epistemic": "11x11 empty board UNKNOWN; verdicts not consumed; all-row adoption-pending scratch; check.py/build.py not run (PC unreachable)",
+ "deterministic": true,
+ "stdlib_only": true,
+ "exact_fractions": true
+}
