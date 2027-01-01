@@ -1,0 +1,44 @@
+{
+ "kit": "verify_rawstep4_m5",
+ "theorem": "RAW-STEP-4-M5",
+ "claim": "s4 > 10*s3 for all v>=2, c in [0,v], a=6v-c+6",
+ "anchor": {
+  "num": 10795325,
+  "den": 10054023,
+  "v": 2,
+  "c": 2,
+  "a": 16
+ },
+ "uniform_ratio": {
+  "num": 107953250,
+  "den": 10054023
+ },
+ "gates": {
+  "G1-REG": 3342,
+  "G2-CF": 1740,
+  "G3-POS": 3698,
+  "G4-RMONO": 3384,
+  "G5-VMONO": 228,
+  "G6-FINAL": 7123,
+  "G7-CONSEQ": 7092
+ },
+ "total_checks": 26607,
+ "failures": 0,
+ "all_gates_pass": true,
+ "certificates": {
+  "psi3_quadrant_e0": 1,
+  "psi3_quadrant_b00": 29163214080,
+  "psi3_quadrant_nz": 55,
+  "psi4_quadrant_e0": 1,
+  "psi4_quadrant_b00": 863480217600,
+  "psi4_quadrant_nz": 66,
+  "delta4_quadrant_e0": 0,
+  "delta4_quadrant_b00": 26336378880000,
+  "delta4_quadrant_nz": 231,
+  "d4_exact_deg": 33,
+  "d4_exact_b0": 151666961655790878975538768315172121477120000000,
+  "psi3_strip_b0": 5733206075520,
+  "psi4_strip_b0": 353803754304000
+ },
+ "elapsed_seconds": 2.88
+}
