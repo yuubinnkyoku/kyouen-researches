@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """xcheck_verify_12016.py -- machine verification of the 0455z third-party
 remeasure xcheck of two published n11-12016 battery keys (368312, 54905),
-extended 0525z with the 408915 deep-trap deciding tiers and 0545z with
-the 408067 third-escalation tiers (15M INDET + 30M deciding).
+extended 0525z with the 408915 deep-trap deciding tiers, 0545z with
+the 408067 third-escalation tiers (15M INDET + 30M deciding), and
+0556z with the 205413 gate-escalation deciding tiers (+1-pass INDET
+confirm).
 
 Fail-closed, stdlib only. Checks:
   G1  legal derived == published legal for both keys
@@ -276,7 +278,72 @@ for r in trows:
     if r[8] == "1":
         fail("G13 WIN third row %s" % KID)
 
+# --- 205413 gate-escalation extension (deciding tiers + 1-pass INDET confirm) ---
+# Published (n11-12016-battery-0510z-20261229 output/raw/, fetched from main
+# this session): gate pp1-4 @15M all INDET (result=0, nodes=15000000
+# cap-hit); gate b1-b4 @30M 4/4 node-exact 15478253 result=2;
+# third A/B @30M pair-identical result=2 expansion=18359565
+# ttHits=9483301 ttOverwrites=14165261 clean; legal 107.
+# 205413 is the battery's gate-escalation archetype (gate needs 30M;
+# third also at 30M). Deciding tiers re-measured 4/4 + 2/2; the INDET
+# 15M gate tier is confirmed by a single fresh pass (p1) rather than
+# 4/4 (disclosed), consistent with the 408915 INDET-skip precedent.
+KID = "205413"
+grows = gate_rows(KID)
+g30 = [r for r in grows if r[1] == "30000000"]
+gp1 = [r for r in grows if r[1] == "15000000"]
+if sorted(r[2] for r in g30) != ["g1", "g2", "g3", "g4"]:
+    fail("G14 %s gate@30M tags=%s" % (KID, [r[2] for r in g30]))
+else:
+    gnodes = {r[10] for r in g30}
+    gres = {r[9] for r in g30}
+    glegal = {r[6] for r in g30}
+    if gnodes != {"15478253"}:
+        fail("G14 %s gate@30M nodes %s != 15478253" % (KID, sorted(gnodes)))
+    elif gres != {"2"}:
+        fail("G14 %s gate@30M result %s" % (KID, sorted(gres)))
+    elif glegal != {"107"}:
+        fail("G14 %s gate@30M legal %s" % (KID, sorted(glegal)))
+    else:
+        print("PASS G14 gate@30M %s 4/4 node-exact 15478253 result=2" % KID)
+if [r[2] for r in gp1] != ["p1"]:
+    fail("G14 %s gate@15M confirm tags=%s" % (KID, [r[2] for r in gp1]))
+else:
+    if (gp1[0][9], gp1[0][10]) != ("0", "15000000"):
+        fail("G14 %s p1 %s != published INDET (0,15000000)" % (KID, (gp1[0][9], gp1[0][10])))
+    else:
+        print("PASS G14 p1@15M %s INDET confirm result=0 nodes=15000000" % KID)
+trows = third_rows(KID)
+if sorted(r[2] for r in trows) != ["X", "Y"] or {r[1] for r in trows} != {"30000000"}:
+    fail("G15 %s third tags/caps %s" % (KID, [(r[2], r[1]) for r in trows]))
+else:
+    pair = [(r[8], r[9], r[10]) for r in trows]
+    if pair[0] != pair[1]:
+        fail("G15 %s third not pair-identical %s" % (KID, pair))
+    elif pair[0] != ("2", "18359565", "9483301"):
+        fail("G15 %s third %s != published (2,18359565,9483301)" % (KID, pair[0]))
+    else:
+        print("PASS G15 third@30M %s pair-identical result=2 18359565/9483301" % KID)
+    ttov = {r[16].split("=")[1] for r in trows if r[16].startswith("ttOverwrites=")}
+    stat = {r[14] for r in trows}
+    if ttov != {"14165261"}:
+        fail("G15 %s third ttOverwrites %s != 14165261" % (KID, sorted(ttov)))
+    if stat != {"clean"}:
+        fail("G15 %s third status %s" % (KID, sorted(stat)))
+with open(os.path.join(OUT, "legal-%s.txt" % KID)) as f:
+    first = f.readline().rstrip("\n").split(",")
+if (first[4] if len(first) > 4 else None) != "107":
+    fail("G16 %s legal derived=%s expected=107" % (KID, first[4] if len(first) > 4 else None))
+else:
+    print("PASS G16 legal %s=107" % KID)
+for r in grows:
+    if r[9] == "1":
+        fail("G16 WIN gate row %s" % KID)
+for r in trows:
+    if r[8] == "1":
+        fail("G16 WIN third row %s" % KID)
+
 if fails:
     print("XCHECK VERIFY FAIL=%d" % fails)
     sys.exit(1)
-print("XCHECK VERIFY ALL GATES PASS (G1..G13)")
+print("XCHECK VERIFY ALL GATES PASS (G1..G16)")

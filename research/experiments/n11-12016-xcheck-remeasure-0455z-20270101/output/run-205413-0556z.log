@@ -1,0 +1,48 @@
+205413 gate-escalation xcheck run log (0556z, 2027-01-01, 0430z long-term lane)
+
+[context]
+205413 is the n11-12016 battery's gate-escalation archetype (the
+lowest kid of the four keys whose GATE tier needed 30M: 205413,
+347542, 412014, 412106). Published canonical rows fetched from
+main this session (output/raw/{gate,third,legal}-205413.txt):
+  gate pp1-4 @15M  all INDET result=0 nodes=15000000 (cap-hit)
+  gate b1-b4 @30M 4/4 node-exact 15478253 result=2
+  third A/B @30M  pair-identical result=2 expansion=18359565
+                  ttHits=9483301 ttOverwrites=14165261 clean
+  legal 107, key 1153625192048623616:33
+
+[passes run this session, all in-call (no cross-call background)]
+05:46:37Z  legal probe (third cap=1): derived 107 == published.
+05:46-05:49Z  p1 @15M INDET confirm (1 fresh pass, not 4/4 -
+           disclosed, consistent with the 408915 INDET-skip
+           precedent; the deterministic cap-hit reproduces):
+           result=0 nodes=15000000 wall 178.
+           g1 @30M: 15478253 result=2 wall 182.
+05:50-05:52Z  g2: 15478253 result=2 wall 188.
+           g3: 15478253 result=2 wall 186.
+05:53-05:55Z  g4: 15478253 result=2 wall 145.
+           third X @30M: result=2 18359565/9483301 ttOv 14165261
+           clean wall 119.38.
+05:56:35Z  third Y @30M: pair-identical to X, wall 54.05.
+
+[verification]
+scripts/xcheck_verify_12016.py extended with G14-G16:
+  G14 gate g1-g4 @30M 4/4 node-exact 15478253 result=2
+      + p1 @15M INDET confirm (0, 15000000)
+  G15 third X/Y @30M pair-identical (2, 18359565, 9483301)
+      ttOverwrites 14165261 clean
+  G16 legal 107, no WIN rows
+Result: XCHECK VERIFY ALL GATES PASS (G1..G16), exit 0.
+
+[notes]
+- 7 fresh measurement node processes for 205413 (p1, g1-g4, X, Y),
+  7/7 node-exact vs the published 12016 rows. Kit total: 33
+  measurement processes across five keys, 33/33 node-exact.
+- With 205413, all four 12016 battery archetypes now have
+  third-party remeasure coverage: standard 15M (368312, 54905),
+  deep-trap 60M deciding (408915), third-escalation both-tiers
+  (408067), gate-escalation 30M deciding + INDET confirm (205413).
+- wall_s varies 54-188s (published 181-437s; shared-infra load);
+  wall_s is excluded from all node-exact comparisons.
+- 11x11 empty board UNKNOWN; no verdicts consumed; all rows remain
+  adoption-pending scratch.

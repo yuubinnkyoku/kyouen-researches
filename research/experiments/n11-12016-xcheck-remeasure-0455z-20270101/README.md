@@ -127,6 +127,32 @@ survive across bash calls in this sandbox. Wall times vary widely
 across passes (47-300s, shared-infra load); wall_s is excluded
 from all node-exact comparisons.
 
+## Extension (0556z): 205413 gate-escalation archetype
+
+The battery's gate-escalation archetype - 205413 (key
+1153625192048623616:33, legal 107), the lowest kid of the four
+keys whose GATE tier needed 30M (205413, 347542, 412014, 412106)
+- was added, completing third-party coverage of all four 12016
+battery archetypes:
+
+- legal probe: derived 107 == published.
+- gate g1-g4 @30M fresh-cold (4 independent node processes):
+  4/4 node-exact 15,478,253 result=2 == published b1-b4.
+- gate p1 @15M (1 fresh pass): INDET confirm result=0
+  nodes=15,000,000 == published pp1-pp4 cap-hit rows. A single
+  confirmation pass rather than 4/4 (disclosed), consistent with
+  the 408915 INDET-skip precedent.
+- third X/Y @30M (2 independent node processes): pair-identical
+  result=2 expansion=18,359,565 ttHits=9,483,301,
+  ttOverwrites 14,165,261, clean == published A/B.
+
+Seven further independent node processes reproduce the
+gate-escalation deciding evidence node-for-node. Verifier
+extended to G1..G16, ALL GATES PASS (exit 0). Kit total: 33
+fresh measurement node processes across five keys
+(368312, 54905, 408915, 408067, 205413), 33/33 node-exact vs
+the published 12016 rows.
+
 ## Epistemic state
 
 11x11 empty board UNKNOWN. This xcheck consumes no verdicts and
