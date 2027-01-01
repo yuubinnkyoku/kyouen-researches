@@ -343,3 +343,72 @@ Verifier: ALL PASS ~5.2 s, 7 gates, deterministic byte-identical rerun
 R9 coeff +1; W9 coeff +1; JSHIFT[9] to (9,4); R_CONST[9] +1;
 G_CONST[9] +1; FACT_9 exponent 13 to 12; L_9 constant +1; JM[9] to 2;
 S(n+8,n) constant term -144 to -145; JP[9] to 10.
+
+## Postscript 5 (0745z fast lane, continued 2): slice j=10 (k=a-9) — Theorem V4-LOW-J10
+
+`scripts/verify_v4low.py` extended in place again (same file, same
+conventions; all previously published gates for j in {2..9} are
+unchanged and still pass). The theorem becomes **V4-LOW-J2TO10**.
+
+**Theorem V4-LOW-J10 (2-variable universal)**: for all integers
+`a >= 12`, `v >= 4`: `d_{a-9}(0)|(a,v) > 0`. The `a = 11` row of the
+slice is `k = 2` and is NOT strictly positive on the `v >= 4` side:
+`d_2(0)|(11,4) = 0` (T2-EXACT band `v <= (11-3)//2 = 4`), positive
+for `v >= 5` (T2-EXACT, K8409). This is the FIRST slice whose
+`k = 2` corner meets `v >= 4`: for `j <= 9` the T2 band on the
+slice's `k = 2` row (`a = j+1`, band top `(j-2)//2`) stays `<= 3`;
+at `j = 10` it reaches 4. Equivalently: strict positivity of the
+slice on `v >= 4` requires `k >= ceil((j-1)/4)` (rows with
+`(j-2)//k >= 4` carry structural zeros at `v = 4` by DK-ZEROS), so
+the maximal universal domain of slice `j` on the `v >= 4` side
+starts at `a = j - 1 + ceil((j-1)/4)` — for j=10 that is a = 12.
+
+Derivation: the same j-generic EXP-POLY machinery
+(`derive_j10_main.py`: per-v 42-point exact linear solve in a at
+degree 20, 42 v-values, out-of-sample at a in {50,55,60}; per-v
+solve cache `j10_cache.json`; `a_start` forced to `j-1 = 9`, the
+k=0 column, since `derive_tables` hardcodes `a_start=8` which is
+out of domain for j=10). Engine tie 222/222 before pinning.
+
+Structure (j-patterns continue): `p_10 = 12`, `FACT_10 =
+prod_{i=1..9}(a-i) * (v-1)(v+1)^14`, `L_10 = 183936614400 v^9
+(v+1)^9` (`D_10 = 367873228800`), `A_10 = v^12 R_10` (245
+monomials, a-deg 20, v-deg 13), `W_10` (128 monomials, a-deg 11,
+v-deg 10). **R_10 carries the sextuple (a-4)(a-5)(a-6)(a-7)(a-8)
+(a-9)** — the a-root law `prod_{i=4}^{j-1}(a-i)` is now pinned for
+`j in {5..10}` (exact a-roots {4..9}, identity in v).
+
+Certificates — NEW PHENOMENON: at the natural boundary (11,4)
+(`k = a-9 >= 2 iff a >= 11`) both shifts are all-nonneg but their
+constant terms are ZERO: `R_10` shifted (11,4): 291 coeffs, 0
+negative, const 0; `G'_1` (m=1) shifted (11,4): 569 coeffs, 0
+negative, const 0. The certificate degenerates exactly at the
+T2-EXACT structural zero `d_2(0)|(11,4) = 0` (N-form forces
+`R_10(11,4) = G'_1(11,4) = 0` there). The certificates therefore
+sit at (12,4): `R_10` shifted (12,4): 292 coeffs, 0 negative, const
+178,230,959,481,028,608,000,000; `G'_1` shifted (12,4): 570 coeffs,
+0 negative, const 46,459,493,051,591,437,737,525,248,000,000.
+Additionally (11,5) and (11,6) certify the a=11 row for v >= 5
+(`G'_1` const 25,833,632,846,922,680,011,377,868,800,000 at
+(11,5)), consistent with T2-EXACT. Hence `JSHIFT[10] = (12,4)`,
+m=1 (M-DESCENT continues 4,2,1,1,1,1,1,1,1,1). Proof: R_10 > 0 for
+a >= 12, v >= 4 (direct shift (12,4)); TRUNC m=1 (hand, binomial
+theorem; valid since A_10 > 0 and m=1 <= a); G'_1 > 0 for
+a >= 12, v >= 4 (shift (12,4)); hence `Nhat_10 >= v^{a-1} G'_1 > 0`.
+
+New/extended gates: G2 2073 (j=10 tied on a in [9,22] x v in
+[4,18] + sparse — the k=0 row a=9 is the board identity, both
+sides vanish), G3/G4 with j=10 entries (G4 identity grid 22x27),
+G5 census unchanged in code (its deep j in {8..11} rows already
+cover j=10; the a >= 12, v >= 4 part is now theorem-covered; the
+a=11 row is governed by the k=2 T2-EXACT rule including the
+structural zero at (11,4) — 2 k=2 band zeros now appear in the
+deep census: (11,4) and (12,4)), G6 gains S(n+9,n) =
+n(n+1)...(n+9)(15n^8+180n^7+630n^6+448n^5-665n^4-100n^3+404n^2-144n)
+/2786918400, G7 unchanged.
+
+Verifier: ALL PASS ~8.0 s, 7 gates, deterministic byte-identical rerun
+(md5 confirmed). Tamper tests (10, all fail-closed, observed):
+R10 coeff +1; W10 coeff +1; JSHIFT[10] to (11,4); R_CONST[10] +1;
+G_CONST[10] +1; FACT_10 exponent 14 to 13; L_10 constant +1; JM[10]
+to 2; S(n+9,n) constant term -144 to -145; JP[10] to 11.
