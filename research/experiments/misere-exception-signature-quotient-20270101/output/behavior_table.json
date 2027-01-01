@@ -1,0 +1,285 @@
+{
+  "behavior_count": 15,
+  "behaviors": [
+    {
+      "children": [
+        10
+      ],
+      "depth": 3,
+      "g": 0,
+      "h": 0,
+      "id": 0,
+      "is_a": true,
+      "position_count": 67,
+      "witness_class": 0,
+      "witness_state": 0
+    },
+    {
+      "children": [
+        10,
+        11,
+        12,
+        14
+      ],
+      "depth": 4,
+      "g": 0,
+      "h": 0,
+      "id": 1,
+      "is_a": true,
+      "position_count": 2,
+      "witness_class": 139,
+      "witness_state": 0
+    },
+    {
+      "children": [
+        10,
+        12
+      ],
+      "depth": 4,
+      "g": 0,
+      "h": 0,
+      "id": 2,
+      "is_a": true,
+      "position_count": 2,
+      "witness_class": 54,
+      "witness_state": 0
+    },
+    {
+      "children": [
+        10,
+        12,
+        13,
+        14
+      ],
+      "depth": 4,
+      "g": 0,
+      "h": 0,
+      "id": 3,
+      "is_a": true,
+      "position_count": 2,
+      "witness_class": 112,
+      "witness_state": 0
+    },
+    {
+      "children": [
+        10,
+        12,
+        14
+      ],
+      "depth": 4,
+      "g": 0,
+      "h": 0,
+      "id": 4,
+      "is_a": true,
+      "position_count": 70,
+      "witness_class": 16,
+      "witness_state": 0
+    },
+    {
+      "children": [
+        10,
+        13,
+        14
+      ],
+      "depth": 4,
+      "g": 0,
+      "h": 0,
+      "id": 5,
+      "is_a": true,
+      "position_count": 2,
+      "witness_class": 68,
+      "witness_state": 0
+    },
+    {
+      "children": [
+        10,
+        14
+      ],
+      "depth": 4,
+      "g": 0,
+      "h": 0,
+      "id": 6,
+      "is_a": true,
+      "position_count": 24,
+      "witness_class": 4,
+      "witness_state": 0
+    },
+    {
+      "children": [],
+      "depth": 0,
+      "g": 0,
+      "h": 1,
+      "id": 7,
+      "is_a": false,
+      "position_count": 1279,
+      "witness_class": 0,
+      "witness_state": 9
+    },
+    {
+      "children": [
+        9
+      ],
+      "depth": 2,
+      "g": 0,
+      "h": 1,
+      "id": 8,
+      "is_a": false,
+      "position_count": 318,
+      "witness_class": 4,
+      "witness_state": 9
+    },
+    {
+      "children": [
+        7
+      ],
+      "depth": 1,
+      "g": 1,
+      "h": 0,
+      "id": 9,
+      "is_a": false,
+      "position_count": 1650,
+      "witness_class": 0,
+      "witness_state": 3
+    },
+    {
+      "children": [
+        7,
+        9
+      ],
+      "depth": 2,
+      "g": 2,
+      "h": 2,
+      "id": 10,
+      "is_a": false,
+      "position_count": 934,
+      "witness_class": 0,
+      "witness_state": 1
+    },
+    {
+      "children": [
+        8,
+        9
+      ],
+      "depth": 3,
+      "g": 2,
+      "h": 2,
+      "id": 11,
+      "is_a": false,
+      "position_count": 2,
+      "witness_class": 139,
+      "witness_state": 1
+    },
+    {
+      "children": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "depth": 3,
+      "g": 3,
+      "h": 3,
+      "id": 12,
+      "is_a": false,
+      "position_count": 128,
+      "witness_class": 16,
+      "witness_state": 1
+    },
+    {
+      "children": [
+        7,
+        9,
+        10
+      ],
+      "depth": 3,
+      "g": 3,
+      "h": 3,
+      "id": 13,
+      "is_a": false,
+      "position_count": 4,
+      "witness_class": 68,
+      "witness_state": 4
+    },
+    {
+      "children": [
+        8,
+        9,
+        10
+      ],
+      "depth": 3,
+      "g": 3,
+      "h": 3,
+      "id": 14,
+      "is_a": false,
+      "position_count": 291,
+      "witness_class": 4,
+      "witness_state": 1
+    }
+  ],
+  "class_count": 169,
+  "nonroot_a_count": 0,
+  "safe_position_count": 4775,
+  "signature_flavor_count": 7,
+  "signature_flavors": [
+    {
+      "children_signatures": [
+        "2,2"
+      ],
+      "count": 67,
+      "signature": "0,0"
+    },
+    {
+      "children_signatures": [
+        "2,2",
+        "3,3"
+      ],
+      "count": 102,
+      "signature": "0,0"
+    },
+    {
+      "children_signatures": [],
+      "count": 1279,
+      "signature": "0,1"
+    },
+    {
+      "children_signatures": [
+        "1,0"
+      ],
+      "count": 318,
+      "signature": "0,1"
+    },
+    {
+      "children_signatures": [
+        "0,1"
+      ],
+      "count": 1650,
+      "signature": "1,0"
+    },
+    {
+      "children_signatures": [
+        "0,1",
+        "1,0"
+      ],
+      "count": 936,
+      "signature": "2,2"
+    },
+    {
+      "children_signatures": [
+        "0,1",
+        "1,0",
+        "2,2"
+      ],
+      "count": 423,
+      "signature": "3,3"
+    }
+  ],
+  "signatures": {
+    "0,0": 169,
+    "0,1": 1597,
+    "1,0": 1650,
+    "2,2": 936,
+    "3,3": 423
+  },
+  "source": "research/experiments/game-structure/output/game_structure_20261003_complexes.json",
+  "source_sha256": "0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e"
+}

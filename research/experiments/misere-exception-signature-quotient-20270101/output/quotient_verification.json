@@ -1,0 +1,34 @@
+{
+  "all_pass": true,
+  "alternative_witness_child_set_mismatches": 0,
+  "alternative_witness_context_mismatches": 0,
+  "alternative_witness_current_mismatches": 0,
+  "alternative_witnesses_checked": 132840,
+  "behavior_count": 15,
+  "behavior_mex_consistency": "terminal (g,h)=(0,1); otherwise g and h are the mex of child values",
+  "behavior_position_count_total": 4775,
+  "configuration_counts": {
+    "A": 135,
+    "BIG": 37,
+    "OTHER": 8
+  },
+  "nonroot_a_count": 0,
+  "proof_obligations": {
+    "context_key_lemma": "S_enum depends only on presence sets, singleton flags, and X; two multiplicity representatives are checked per context",
+    "coverage": "every presence/singleton/parity context is enumerated and realized by an explicit witness",
+    "terminal_base": "empty sum and all-terminal behavior contexts are checked with h=1",
+    "transition_set_exactness": "direct child F sets are compared for both witnesses of every context",
+    "well_foundedness": "every child depth is strictly smaller than its parent depth"
+  },
+  "quotient_contexts": 132840,
+  "quotient_failures": [],
+  "signature_flavor_count": 7,
+  "source_sha256": "0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e",
+  "table_lf_canonical_sha256": "94f265932b2966bec98aa1d7c5b7103b41e634dd559b270267074a693e5ef8ba",
+  "table_sha256": "94f265932b2966bec98aa1d7c5b7103b41e634dd559b270267074a693e5ef8ba",
+  "terminal_context_count": 2,
+  "witness_child_set_mismatches": 0,
+  "witness_context_mismatches": 0,
+  "witness_current_mismatches": 0,
+  "witnesses_checked": 132840
+}
