@@ -1,0 +1,21 @@
+RUN_START 284510 xcheck 1520z 15:26:50Z
+STAGE_DONE 284510 legal - 15:26:51Z
+STAGE_DONE 284510 gate g2 15:27:42Z
+STAGE_DONE 284510 gate g1 15:27:42Z
+STAGE_DONE 284510 gate g3 15:28:32Z
+STAGE_DONE 284510 gate g4 15:28:32Z
+STAGE_DONE 284510 third Y 15:29:09Z
+STAGE_DONE 284510 third X 15:29:09Z
+# wall_s: gate g1 51 / g2 50 / g3 48 / g4 49 (2-way pairs); third X 36.23 /
+# Y 36.21 (published 15.45/15.61 on the battery host). wall_s excluded from
+# all node-exact comparisons.
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 109==; g1-g4 @15M 4/4 node-exact 4371103 result=2 == published
+# pp1-pp4; X/Y @15M pair-identical result=2 expansion 5053822 ttHits
+# 2784348 ttOv 970307 quads 95670 clean == published A/B. Verify G1..G5
+# ALL PASS first run.
+# tamper suite 4/4 fail-closed (T1 gate g1 nodes, T2 third X result,
+# T3 legal derived, T4 published pp1 nodes); restore byte-identical
+# (sha256 -c 4/4 OK); clean rerun ALL PASS exit 0.
+# Coverage: 35 xcheck kits / 34 distinct keys of 63 done in the 31764
+# battery (872738 remains the only double-covered key).
