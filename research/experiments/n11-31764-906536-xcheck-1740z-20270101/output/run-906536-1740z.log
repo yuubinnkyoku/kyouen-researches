@@ -1,0 +1,48 @@
+# run-906536-1740z.log -- 1630z long-term lane cont, third-party
+# fresh-cold remeasure xcheck of published n11-31764 battery key
+# 906536 (done 03:52:28Z; standard @15M archetype: done
+# capres=15000000 res15=2, no escalation; CSV row 906536 legal=111
+# cap=15000000 verdict=2 nodes=6672307 third=2). Single-service
+# {31764} (not one of the battery's four dual-service keys
+# 905001/926832/923940/926836, per the 1120z count-basis correction
+# log 3094b11a). Census-driven un-xchecked-key selection:
+# eighth-heaviest nodes 6672307 among the remaining un-xchecked
+# published keys (after 913098, 914502, 841071, 796807, 926776,
+# 921750 and 871699 this session). Atypical key_hi 34493988864
+# (not the common small key_hi); key_lo 1152921504606848000.
+# ENVIRONMENT NOTE: the sandbox was reset mid-session after the
+# 871699 kit was pushed (commit fa112eb0); this kit was rebuilt
+# entirely from repo-fresh fetches (engines re-fetched from the
+# 871699 kit scripts and sha256-pinned; published raws re-fetched
+# from the battery output/raw; verify template re-fetched from the
+# 926795 1330z kit). No local-only state is load-bearing.
+# Host: 2-core sandbox, node v22.23.5, all stages run singly,
+# absolute paths.
+RUN_START 906536 xcheck 1740z
+STAGE_DONE 906536 legal (derived=111, no --legal flag)
+STAGE_DONE 906536 gate g1-g4 (sequential)
+STAGE_DONE 906536 third X/Y (sequential)
+RUN_END 906536
+# wall_s: gate g1-g4 37 each; third X 24.84 / Y 25.04
+# (published 78/77/77/106 / 60.79-54.91 on the battery host;
+# wall_s excluded from all node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 111==; g1-g4 @15M 4/4 node-exact 6672307 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 7997740 ttHits 4137563 ttOv 3803624 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# full-rewrite from the 926795 1330z template + post-port diff,
+# residual stale-constant grep CLEAN incl. the bare-109 legal
+# pattern, legal being 111 for this key).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 6672307->6672308: FAIL (3 FAIL lines), restored
+TAMPER T2 third X result 2->18: FAIL (3 FAIL lines), restored
+TAMPER T3 legal derived 111->110: FAIL (2 FAIL lines), restored
+TAMPER T4 published pp1 nodes 6672307->6672308: FAIL (3 FAIL lines), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 46 xcheck kits / 45 distinct keys of 63 done in the
+# 31764 battery (872738 remains the only double-covered key).
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
