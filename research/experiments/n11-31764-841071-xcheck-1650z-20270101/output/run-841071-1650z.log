@@ -1,0 +1,39 @@
+# run-841071-1650z.log -- 1630z long-term lane cont, third-party
+# fresh-cold remeasure xcheck of published n11-31764 battery key
+# 841071 (done 04:58:42Z; standard @15M archetype: done
+# capres=15000000 res15=2, no escalation; CSV row 841071 legal=110
+# cap=15000000 verdict=2 nodes=7561441 third=2). Single-service
+# {31764} (not one of the battery's four dual-service keys
+# 905001/926832/923940/926836, per the 1120z count-basis correction
+# log 3094b11a). Census-driven un-xchecked-key selection:
+# third-heaviest nodes 7561441 among the remaining un-xchecked
+# published keys (after 913098 and 914502 this session). Host:
+# 2-core sandbox, node v22.23.5, all stages run singly, absolute
+# paths.
+RUN_START 841071 xcheck 1650z
+STAGE_DONE 841071 legal (derived=110, no --legal flag)
+STAGE_DONE 841071 gate g1-g4 (sequential)
+STAGE_DONE 841071 third X/Y (sequential)
+RUN_END 841071
+# wall_s: gate g1 42 / g2 43 / g3 42 / g4 42; third X 27.47 / Y 27.39
+# (published 94-100 / 62.49-62.77 on the battery host; wall_s
+# excluded from all node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 110==; g1-g4 @15M 4/4 node-exact 7561441 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 9153154 ttHits 4503851 ttOv 4958859 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# full-rewrite from the 926795 1330z template + post-port diff,
+# residual stale-constant grep CLEAN).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 7561441->7561442: FAIL (G2+G4), restored
+TAMPER T2 third X result 2->18: FAIL (G3+G4), restored
+TAMPER T3 legal derived 110->111: FAIL (G1), restored
+TAMPER T4 published pp1 nodes 7561441->7561442: FAIL (G2+G4), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 41 xcheck kits / 40 distinct keys of 63 done in the
+# 31764 battery (872738 remains the only double-covered key).
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
