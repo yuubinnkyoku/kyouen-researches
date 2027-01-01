@@ -1,0 +1,22 @@
+RUN_START 916578 xcheck 1030z lane 09:31:51Z
+host: b76dfc30-2a8e-4bb0-9b0c-1f17c2f47d7f node: v22.23.5 cpus: 2
+sha_pin jsreplay.js 845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df
+sha_pin third_impl.js 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+(node:795) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL done 09:31:52Z derived=100
+GATE g2 done 09:34:42Z
+GATE g1 done 09:34:43Z
+GATE g3 done 09:37:42Z
+GATE g4 done 09:37:43Z
+THIRD Y done 09:39:23Z
+THIRD X done 09:39:24Z
+THIRD X30 done 09:41:22Z
+THIRD Y30 done 09:41:23Z
+VERIFY: XCHECK VERIFY ALL GATES PASS (G1..G6) exit=0 first run 09:41:50Z
+TAMPER gate g1 nodes +1 -> FAIL rc=1; restored
+TAMPER third X30 result 2->1 -> FAIL rc=1; restored
+TAMPER legal 100->99 -> FAIL rc=1; restored
+TAMPER published pp1 nodes +1 -> FAIL rc=1; restored
+CLEAN VERIFY after restore: ALL PASS exit=0
+RUN_END 916578 xcheck 9/9 node-exact IDENTICAL vs published 09:41:50Z
