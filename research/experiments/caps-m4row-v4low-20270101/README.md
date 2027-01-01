@@ -531,3 +531,65 @@ rerun (md5 confirmed). Tamper tests (10, all fail-closed, observed):
 R12 coeff +1; W12 coeff +1; JSHIFT[12] to (13,4); R_CONST[12] +1;
 G_CONST[12] +1; FACT_12 exponent 16 to 15; L_12 constant +1; JM[12]
 to 2; S(n+11,n) constant term 768 to 769; JP[12] to 13.
+
+## Postscript 8 (0745z fast lane, continued 5): slice j=13 (k=a-12) — Theorem V4-LOW-J13
+
+**Theorem V4-LOW-J13 (2-variable universal).** For all integers
+a >= 15, v >= 4: d_{a-12}(0)|(a,v) > 0. The a=14 row is the k=2
+slice: d_2(0)|(14,4) = d_2(0)|(14,5) = 0 by T2-EXACT (band
+v <= (14-3)//2 = 5), positive for v >= 6; rows a in {12,13,14}
+below the claim are k in {0,1,2} (board identity /
+T1-CLOSED-FORM / T2-EXACT). Combined with postscripts 1-7 the
+t=0 column is now universally positive on the 13 slices
+k in {a-12, ..., a} (v >= 4).
+
+Derivation: same j-generic EXP-POLY machinery (derive_j13_main.py:
+per-v 54-element exact linear solve in a, degree 26, 42 v-values,
+out-of-sample a in {50,55,60}; per-v solve cache j13_cache.json;
+a_start = j-1 = 12, the k=0 column). Engine tie 222/222. R_13:
+377 monomials (a-deg 26, v-deg 16), W_13: 206 monomials (a-deg
+14, v-deg 13), L_13 = 24103053950976000 v^12 (v+1)^12 = D_12,
+i.e. D_13 = 2*D_12 — the doubling pattern RESUMES again
+(D_9 = 2*D_8, D_10 = 132*D_9, D_11 = 2*D_10, D_12 = 32760*D_11,
+D_13 = 2*D_12; alternating break/resume, no clean law).
+
+Structural: R_13 carries the nonuple (a-4)..(a-12) — the a-root
+law prod_{i=4}^{j-1}(a-i) is now pinned for j in {5..13} (9
+consecutive a-roots, exact identity check over v in [4,19]).
+
+**Slice-domain law: third verified prediction.** The law
+a >= j-1+ceil((j-1)/4) predicts for j=13: ceil(12/4) = 3,
+a >= 15, JSHIFT[13] = (15,4) — CONFIRMED (3 for 3). At the k=2
+corner (14,4) both shifts have NEGATIVE coefficients (R_13: 37,
+G'_1: 59) with zero constants; at (14,5) G'_1 has 12 negative
+coefficients with zero constant: the degeneration again exactly
+tracks the T2-EXACT band v <= 5 (structural zeros at BOTH (14,4)
+and (14,5)), same shape as the j=12 a=13 row.
+
+Certificates at (15,4), m=1 (M-DESCENT continues
+4,2,1,1,1,1,1,1,1,1,1,1,1): R_13 shifted (15,4): 457 coeffs, 0
+negative, const 179,530,991,885,129,487,482,880,000,000; G'_1
+shifted (15,4): 894 coeffs, 0 negative, const
+3,662,628,759,134,094,552,955,002,059,489,280,000,000. Proof:
+R_13 > 0 for a >= 15, v >= 4 (direct shift (15,4)); TRUNC m=1
+(hand, binomial theorem; valid since A_13 > 0 and m=1 <= a);
+G'_1 > 0 for a >= 15, v >= 4 (shift (15,4)); hence
+Nhat_13 >= v^{a-1} G'_1 > 0.
+
+New/extended gates: G2 2634 (j=13 tied on a in [12,22] x v in
+[4,18] + sparse — the k=0 row a=12 is the board identity), G3/G4
+with j=13 entries (G4 identity grid 28x32), G5 census deep loop
+extended to j in {8..13} (the a >= 15, v >= 4 part is
+theorem-covered; the a=14 row is governed by the k=2 T2-EXACT
+rule including the structural zeros at (14,4) and (14,5)), G6
+gains S(n+12,n) = n(n+1)...(n+12)(12285n^11+270270n^10
++2027025n^9+5495490n^8+315315n^7-12882870n^6+5760755n^5
++14444430n^4-15875860n^3+2037672n^2+3327584n-1061376)
+/24103053950976000, G7 unchanged.
+
+Verifier: ALL PASS ~31.9 s, 7 gates, deterministic byte-identical
+rerun (md5 confirmed). Tamper tests (10, all fail-closed, observed):
+R13 coeff +1; W13 coeff +1; JSHIFT[13] to (14,4); R_CONST[13] +1;
+G_CONST[13] +1; FACT_13 exponent 17 to 16; L_13 constant +1;
+JM[13] to 2; S(n+12,n) constant term -1061376 to -1061375;
+JP[13] to 14.
