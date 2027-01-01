@@ -1,0 +1,170 @@
+{
+ "checks_total": 12345,
+ "claims": {
+  "corollary_band": "For v=2, 6 <= a <= 200; v=3, 6 <= a <= 160 (engine-verified windows, G5): the t=0 negative band is exactly [a+1-j*(a), a+1] with j*(a) = max{j <= jmax: A_j <= a}, contiguous, k_hi = a+1. Universally (all a >= 6): the band contains [a+1-j*(a), a+1]; equality holds unless some unpinned j > jmax has A_j <= a.",
+  "observations": "A_j gaps: v=2 near-period 8 with 7s at j=7,10,14,17,21,25 (first gap 13 at j=3, gap 0 at j=2); v=3 alternating 18/17 after the first gap 26; A_j/j slowly increasing (v=2: 7.58 at j=26; v=3: 17.2 at j=9). v=3 A_2=32 breaks the K8400 T0-KLO census extrapolation (k_lo=a claimed for all a<=30; from a=32 k_lo drops to a-1).",
+  "theorem_stair_t0": "For v=2, j in [1,26]; v=3, j in [1,9]; all integers a >= max(6,j): d_{a+1-j}(0)|(a,v) < 0 iff a >= A_j (tables below). Proof: Lemma EXP-POLY (deg <= 2j exponential-polynomial form, hand) + Lemma TIE-UNIV (agreement on 4j+2 consecutive points implies universal agreement, linear-recurrence argument, hand) + G2 grid + G3 shifted-basis certificates (a >= A2_j) + G4 exhaustive direct window."
+ },
+ "gates": {
+  "G1-REG": {
+   "checks": 685,
+   "status": "PASS"
+  },
+  "G2-FORMTIE": {
+   "checks": 5034,
+   "status": "PASS"
+  },
+  "G3-CERT": {
+   "checks": 1759,
+   "status": "PASS"
+  },
+  "G4-DIRECT": {
+   "checks": 2985,
+   "status": "PASS"
+  },
+  "G5-BAND": {
+   "checks": 1849,
+   "status": "PASS"
+  },
+  "G6-MONO": {
+   "checks": 33,
+   "status": "PASS"
+  }
+ },
+ "kit": "caps-m4row-stair-t0-20270101",
+ "status": "ALL PASS",
+ "tables": {
+  "v2": {
+   "A2_j": [
+    6,
+    11,
+    19,
+    27,
+    35,
+    43,
+    50,
+    58,
+    66,
+    73,
+    81,
+    89,
+    97,
+    104,
+    112,
+    120,
+    128,
+    135,
+    143,
+    151,
+    158,
+    166,
+    174,
+    182,
+    189,
+    197
+   ],
+   "A_j": [
+    6,
+    6,
+    19,
+    27,
+    35,
+    43,
+    50,
+    58,
+    66,
+    73,
+    81,
+    89,
+    97,
+    104,
+    112,
+    120,
+    128,
+    135,
+    143,
+    151,
+    158,
+    166,
+    174,
+    182,
+    189,
+    197
+   ],
+   "band_window_engine_verified": [
+    6,
+    200
+   ],
+   "gaps": [
+    6,
+    0,
+    13,
+    8,
+    8,
+    8,
+    7,
+    8,
+    8,
+    7,
+    8,
+    8,
+    8,
+    7,
+    8,
+    8,
+    8,
+    7,
+    8,
+    8,
+    7,
+    8,
+    8,
+    8,
+    7,
+    8
+   ],
+   "jmax": 26
+  },
+  "v3": {
+   "A2_j": [
+    14,
+    32,
+    50,
+    67,
+    85,
+    102,
+    120,
+    137,
+    155
+   ],
+   "A_j": [
+    6,
+    32,
+    50,
+    67,
+    85,
+    102,
+    120,
+    137,
+    155
+   ],
+   "band_window_engine_verified": [
+    6,
+    160
+   ],
+   "gaps": [
+    6,
+    26,
+    18,
+    17,
+    18,
+    17,
+    18,
+    17,
+    18
+   ],
+   "jmax": 9
+  }
+ },
+ "verifier": "verify_stair_t0.py"
+}
