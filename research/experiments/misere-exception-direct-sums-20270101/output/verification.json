@@ -1,13 +1,151 @@
 {
   "all_pass": true,
-  "checks": 15750,
+  "checks": 15886,
   "cpp_full_state_cases": 33,
+  "cpp_input_mask_cases": 33,
+  "downward_closed_classes": 169,
+  "implementation_independence": "implementations differ; terminal/mex and safe-move modeling are shared",
+  "independent_case_results": {
+    "C6_x1": {
+      "h": 0,
+      "states": 18
+    },
+    "C6_x2": {
+      "h": 0,
+      "states": 324
+    },
+    "C6_x3": {
+      "h": 0,
+      "states": 5832
+    },
+    "C6_x4": {
+      "h": 0,
+      "states": 104976
+    },
+    "C6_x5": {
+      "h": 0,
+      "states": 1889568
+    },
+    "random_quad_00": {
+      "h": 0,
+      "states": 365400
+    },
+    "random_quad_01": {
+      "h": 0,
+      "states": 1039500
+    },
+    "random_quad_02": {
+      "h": 0,
+      "states": 558000
+    },
+    "random_quad_03": {
+      "h": 0,
+      "states": 825282
+    },
+    "random_quad_04": {
+      "h": 0,
+      "states": 680340
+    },
+    "random_quad_05": {
+      "h": 0,
+      "states": 443300
+    },
+    "random_quad_06": {
+      "h": 0,
+      "states": 758880
+    },
+    "random_quad_07": {
+      "h": 0,
+      "states": 1374450
+    },
+    "random_quad_08": {
+      "h": 0,
+      "states": 841500
+    },
+    "random_quad_09": {
+      "h": 0,
+      "states": 986125
+    },
+    "random_quad_10": {
+      "h": 0,
+      "states": 480000
+    },
+    "random_quad_11": {
+      "h": 0,
+      "states": 520676
+    },
+    "random_quad_12": {
+      "h": 0,
+      "states": 859248
+    },
+    "random_quad_13": {
+      "h": 0,
+      "states": 509600
+    },
+    "random_quad_14": {
+      "h": 0,
+      "states": 665280
+    },
+    "random_quad_15": {
+      "h": 0,
+      "states": 524784
+    },
+    "random_quad_16": {
+      "h": 0,
+      "states": 352222
+    },
+    "random_quad_17": {
+      "h": 0,
+      "states": 781456
+    },
+    "random_quad_18": {
+      "h": 0,
+      "states": 486000
+    },
+    "random_quad_19": {
+      "h": 0,
+      "states": 668360
+    },
+    "same_quad_0": {
+      "h": 0,
+      "states": 234256
+    },
+    "same_quad_1": {
+      "h": 0,
+      "states": 279841
+    },
+    "same_quad_100": {
+      "h": 0,
+      "states": 331776
+    },
+    "same_quad_168": {
+      "h": 0,
+      "states": 1874161
+    },
+    "same_quad_17": {
+      "h": 0,
+      "states": 160000
+    },
+    "same_quad_31": {
+      "h": 0,
+      "states": 390625
+    },
+    "same_quad_50": {
+      "h": 0,
+      "states": 331776
+    },
+    "same_quad_8": {
+      "h": 0,
+      "states": 104976
+    }
+  },
   "independent_cpp_cases": 33,
   "independent_pairs": 14365,
   "independent_random_triples": 200,
   "independent_same_type_triples": 169,
   "independent_single_classes": 169,
   "mismatches": [],
+  "pair_reverse_role": "index-order regression, not an independent algorithm",
   "skipped_independent_recomputation": [],
   "slow_c6_x5": true
 }

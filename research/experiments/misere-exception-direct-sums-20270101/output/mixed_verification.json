@@ -1,0 +1,22 @@
+{
+  "all_pass": true,
+  "case_count": 28392,
+  "checks": 58079,
+  "distinct_case_count": 28392,
+  "downward_closed_classes": 169,
+  "histogram": {
+    "0": 28392
+  },
+  "implementations": {
+    "cpp_sample": "existing hash-recursive sum_dp.cpp",
+    "full_census": "dense layered C++ with uncomputed-child fail-closed reads",
+    "python_sample": "eight-bit-lane recursion directly from minimal_forbidden"
+  },
+  "independent_python_cases": 256,
+  "independent_sample_cpp_cases": 256,
+  "mismatches": [],
+  "nonzero_cases": [],
+  "sample_seed": 20270103,
+  "sample_size": 256,
+  "total_states": 654452408
+}

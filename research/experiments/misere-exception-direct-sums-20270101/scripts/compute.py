@@ -43,6 +43,11 @@ def load_classes() -> list[dict]:
         edges = [int(e) for e in c["minimal_forbidden"]]
         rebuilt = sum(1 << s for s in range(64) if all(s & e != e for e in edges))
         assert rebuilt == int(c["safe_mask"]), "safe_mask/minimal_forbidden mismatch"
+        for state in range(64):
+            if rebuilt >> state & 1:
+                for point in range(6):
+                    if state >> point & 1:
+                        assert rebuilt >> (state ^ (1 << point)) & 1, "not downward closed"
     return classes
 
 
@@ -173,6 +178,7 @@ def main() -> None:
     classes = load_classes()
     prepped = [prepare(c) for c in classes]
     n = len(classes)
+    source_sha256 = hashlib.sha256(SOURCE.read_bytes()).hexdigest()
 
     for i, c in enumerate(classes):
         g, h, children = single(c)
@@ -212,7 +218,17 @@ def main() -> None:
         str(len(cpp_cases)) + "\n" + "".join(
             f"{case['id']} {len(case['indices'])} {' '.join(map(str, case['masks']))}\n"
             for case in cpp_cases), encoding="utf-8")
-    dump(OUT / "case_metadata.json", {"cases": cpp_cases})
+    dump(OUT / "case_metadata.json", {
+        "seed": SEED,
+        "quad_seed": SEED + 1,
+        "source": "research/experiments/game-structure/output/game_structure_20261003_complexes.json",
+        "source_sha256": source_sha256,
+        "cases": cpp_cases,
+    })
+    case_groups: dict[tuple[int, ...], list[str]] = {}
+    for case in cpp_cases:
+        case_groups.setdefault(tuple(case["indices"]), []).append(case["id"])
+    duplicate_cases = [ids for ids in case_groups.values() if len(ids) > 1]
 
     result = {
         "definitions": {
@@ -221,9 +237,18 @@ def main() -> None:
             "pair_order": "unordered pairs i<=j in published class order",
         },
         "source": "research/experiments/game-structure/output/game_structure_20261003_complexes.json",
-        "source_sha256": hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
+        "source_sha256": source_sha256,
         "seed": SEED,
+        "quad_seed": SEED + 1,
         "class_count": n,
+        "downward_closed_classes": n,
+        "state_count_basis": "safe-state popcount products; verified downward closure makes these the reachable-state counts",
+        "scope": {
+            "exhaustive_here": ["all unordered pairs i<=j", "all same-type triples (i,i,i)"],
+            "exhaustive_separate_script": "mixed_triples.py covers every (i,i,j) with i!=j",
+            "samples": ["200 distinct-type triples", "20 distinct-type quads", "selected C6 and same-type copy ladders"],
+            "universal_finite_direct_sum_conjecture": "unproved; see K8448",
+        },
         "single_class_checks": {"count": n, "root_g_h": [0, 0], "child_normal_values_match": n},
         "pairs": {
             "count": len(pair_values),
@@ -245,6 +270,8 @@ def main() -> None:
         },
         "c6_copies_python": c6_copies,
         "cpp_case_count": len(cpp_cases),
+        "cpp_distinct_case_count": len(case_groups),
+        "cpp_duplicate_cases": duplicate_cases,
     }
     dump(OUT / "results.json", result)
     print(json.dumps({

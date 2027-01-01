@@ -23,11 +23,19 @@
   ],
   "class_count": 169,
   "cpp_case_count": 33,
+  "cpp_distinct_case_count": 32,
+  "cpp_duplicate_cases": [
+    [
+      "C6_x4",
+      "same_quad_8"
+    ]
+  ],
   "definitions": {
     "h": "terminal 1; otherwise mex of child h values; h=0 iff misere P",
     "pair_order": "unordered pairs i<=j in published class order",
     "sum": "disjunctive sum on disjoint copies of the six vertices"
   },
+  "downward_closed_classes": 169,
   "pairs": {
     "count": 14365,
     "histogram": {
@@ -14402,6 +14410,7 @@
       0
     ]
   },
+  "quad_seed": 20270102,
   "random_triples": {
     "cases": [
       {
@@ -16389,6 +16398,19 @@
       0
     ]
   },
+  "scope": {
+    "exhaustive_here": [
+      "all unordered pairs i<=j",
+      "all same-type triples (i,i,i)"
+    ],
+    "exhaustive_separate_script": "mixed_triples.py covers every (i,i,j) with i!=j",
+    "samples": [
+      "200 distinct-type triples",
+      "20 distinct-type quads",
+      "selected C6 and same-type copy ladders"
+    ],
+    "universal_finite_direct_sum_conjecture": "unproved; see K8448"
+  },
   "seed": 20270101,
   "single_class_checks": {
     "child_normal_values_match": 169,
@@ -16399,5 +16421,6 @@
     ]
   },
   "source": "research/experiments/game-structure/output/game_structure_20261003_complexes.json",
-  "source_sha256": "0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e"
+  "source_sha256": "0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e",
+  "state_count_basis": "safe-state popcount products; verified downward closure makes these the reachable-state counts"
 }

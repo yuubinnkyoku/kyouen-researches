@@ -83,7 +83,11 @@ int main() {
     if (!(cin >> cases)) return 2;
     for (int ci = 0; ci < cases; ++ci) {
         string id;
-        cin >> id >> K;
+        if (!(cin >> id >> K)) return 2;
+        if (K < 1 || K > 10) {
+            cerr << "component count outside the six-bit sentinel range: " << K << '\n';
+            return 2;
+        }
         safe.resize(K);
         size_t expected = 1;
         for (int i = 0; i < K; ++i) {

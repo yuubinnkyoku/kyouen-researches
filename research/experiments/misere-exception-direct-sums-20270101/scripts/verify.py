@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Independent verification for compute.py and sum_dp.cpp.
 
-Three different paths are used:
+These are independent implementations, not independent models of the game:
+the terminal/mex and safe-move definitions are shared.  The paths are:
 * single positions: recursive g/h from minimal_forbidden;
-* all pairs: iterative DP with the opposite component-major index order;
+* all pairs: iterative DP with the opposite component-major index order
+  (an index-order regression, not an independent algorithm);
 * triples and higher orders: recursive product DP directly from the minimal
   forbidden edges, also checking that every safe product state was visited.
+The C++ hash-recursive DP is the main algorithmically independent cross-check.
 
 --slow additionally recomputes C6_x5 in Python (about two minutes on the
 author's host).  Without it, that one case is checked only for C++ full-state
@@ -16,6 +19,7 @@ from __future__ import annotations
 import argparse
 from functools import lru_cache
 import json
+import math
 from pathlib import Path
 
 EXP = Path(__file__).resolve().parents[1]
@@ -41,6 +45,11 @@ def load_classes() -> list[dict]:
         c["rebuilt_safe"] = sum(1 << s for s in range(64)
                                 if all(s & e != e for e in c["edges"]))
         assert c["rebuilt_safe"] == int(c["safe_mask"])
+        for state in range(64):
+            if c["rebuilt_safe"] >> state & 1:
+                for point in range(6):
+                    if state >> point & 1:
+                        assert c["rebuilt_safe"] >> (state ^ (1 << point)) & 1, "not downward closed"
     return classes
 
 
@@ -148,6 +157,20 @@ def read_cpp() -> dict[str, tuple[int, int, int]]:
     return answer
 
 
+def read_cpp_inputs() -> dict[str, tuple[int, list[int]]]:
+    lines = (OUT / "cpp_cases.txt").read_text(encoding="utf-8").splitlines()
+    count = int(lines[0])
+    assert len(lines) == count + 1
+    answer = {}
+    for line in lines[1:]:
+        fields = line.split()
+        name, k = fields[0], int(fields[1])
+        masks = [int(value) for value in fields[2:]]
+        assert len(masks) == k and name not in answer
+        answer[name] = (k, masks)
+    return answer
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--slow", action="store_true", help="also recompute C6_x5 in Python")
@@ -156,8 +179,11 @@ def main() -> None:
     classes = load_classes()
     prepped = [prepare(c) for c in classes]
     results = json.loads((OUT / "results.json").read_text(encoding="utf-8"))
-    metadata = json.loads((OUT / "case_metadata.json").read_text(encoding="utf-8"))["cases"]
+    metadata_doc = json.loads((OUT / "case_metadata.json").read_text(encoding="utf-8"))
+    metadata = metadata_doc["cases"]
     cpp = read_cpp()
+    cpp_inputs = read_cpp_inputs()
+    independent_results: dict[str, dict] = {}
     mismatches: list[dict] = []
     checks = 0
     skipped: list[str] = []
@@ -203,19 +229,30 @@ def main() -> None:
         check(f"random_triple/{number}/states", used, case["states"])
     print(f"verified random triples: {len(results['random_triples']['cases'])}", flush=True)
 
+    check("metadata/seed", metadata_doc["seed"], results["seed"])
+    check("metadata/quad_seed", metadata_doc["quad_seed"], results["quad_seed"])
+    check("metadata/source_sha256", metadata_doc["source_sha256"], results["source_sha256"])
     cpp_names = set(cpp)
     check("cpp/case_set", cpp_names, {case["id"] for case in metadata})
+    check("cpp/input_case_set", set(cpp_inputs), {case["id"] for case in metadata})
     independent_cpp = 0
     for case in metadata:
         name = case["id"]
         print(f"checking cpp case: {name}", flush=True)
         ids = case["indices"]
         expected_states = case["expected_states"]
+        expected_masks = [int(classes[i]["safe_mask"]) for i in ids]
+        check(f"cpp/{name}/census_masks", case["masks"], expected_masks)
+        check(f"cpp/{name}/input_k", cpp_inputs[name][0], len(ids))
+        check(f"cpp/{name}/input_masks", cpp_inputs[name][1], expected_masks)
+        check(f"cpp/{name}/expected_product", expected_states,
+              math.prod(prepped[i]["count"] for i in ids))
         check(f"cpp/{name}/metadata_states", cpp[name][2], expected_states)
         check(f"cpp/{name}/full_states", cpp[name][1], expected_states)
         k = len(ids)
         if k <= 4 or (name == "C6_x5" and args.slow):
             actual, used = edge_sum(classes, ids)
+            independent_results[name] = {"h": actual, "states": used}
             check(f"cpp/{name}/independent_h", actual, cpp[name][0])
             check(f"cpp/{name}/independent_states", used, expected_states)
             independent_cpp += 1
@@ -234,7 +271,12 @@ def main() -> None:
         "independent_same_type_triples": len(classes),
         "independent_random_triples": len(results["random_triples"]["cases"]),
         "independent_cpp_cases": independent_cpp,
+        "independent_case_results": independent_results,
         "cpp_full_state_cases": len(metadata),
+        "cpp_input_mask_cases": len(cpp_inputs),
+        "downward_closed_classes": len(classes),
+        "implementation_independence": "implementations differ; terminal/mex and safe-move modeling are shared",
+        "pair_reverse_role": "index-order regression, not an independent algorithm",
         "slow_c6_x5": args.slow,
         "skipped_independent_recomputation": skipped,
     }
