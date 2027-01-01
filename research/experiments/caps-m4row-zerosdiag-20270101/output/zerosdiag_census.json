@@ -1,0 +1,59 @@
+{
+ "g1_zeros_block": {
+  "checks": 5956,
+  "j_range": [
+   6,
+   80
+  ],
+  "v_range": [
+   1,
+   3
+  ],
+  "violations": 0
+ },
+ "g2_tplus1_cell": {
+  "checks": 225,
+  "min_pos_value": 46080,
+  "violations": 0
+ },
+ "g3_no_extra_zeros_window": {
+  "checks": 1800,
+  "violations": 0,
+  "window": 8
+ },
+ "g4_sparse_extension": {
+  "checks": 1110,
+  "j_points": [
+   100,
+   200,
+   300
+  ],
+  "violations": 0
+ },
+ "g5_recorded_sweeps": {
+  "checks": 6,
+  "points": [
+   [
+    455,
+    142,
+    151
+   ],
+   [
+    482,
+    151,
+    160
+   ],
+   [
+    509,
+    160,
+    169
+   ]
+  ],
+  "violations": 0
+ },
+ "meta": {
+  "deterministic": true,
+  "engine_sha256_prefix": "f92c0050",
+  "kit": "caps-m4row-zerosdiag-20270101"
+ }
+}
