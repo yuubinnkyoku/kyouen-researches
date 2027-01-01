@@ -1,0 +1,18 @@
+P31764_SLICE_START 12:58:34Z budget=call-capped maxpar=2 pid=r11-drive (1245z takeover2 lane)
+# drive_pair.sh mode: this sandbox kills background workers across bash
+# calls (0545z lesson re-confirmed by a 120s setsid probe at 12:56Z), so
+# r11 drives measure_one_31764.sh in explicit per-call rounds (timeout 280s
+# per worker, torn-trailing-line repair after every kill, skip-grep resume).
+# Engine pins verified by measure_one sha_pin on every invocation.
+P31764_LAUNCH 642262 12:58:34Z elapsed=0 running=1
+P31764_LAUNCH 527608 12:58:34Z elapsed=0 running=2
+P31764_LAUNCH 120886 13:08:05Z elapsed=571 running=2
+P31764_ROUND 642262 rc=124 13:03:13Z (pp1)
+P31764_ROUND 527608 rc=124 13:03:13Z (pp1)
+P31764_ROUND 642262 rc=124 13:08:03Z (pp2)
+P31764_ROUND 527608 rc=124 13:08:03Z (pp2; res15=0 both passes -> 30M battery queued, single-run rounds: paired 30M full-cap passes would exceed the 280s call cap at half core speed)
+P31764_ROUND 642262 rc=124 13:12:58Z (pp3)
+P31764_ROUND 120886 rc=124 13:12:58Z (pp1-pp4)
+P31764_ROUND 120886 rc=0 13:13:40Z KEY_DONE (third A/B 36.5s/34.6s)
+P31764_ROUND 642262 rc=0 13:16:13Z KEY_DONE (pp4 + third A/B 46.0s/46.3s)
+P31764_SLICE_NOTE 13:16Z done=57/63 (642262 + 120886 both LOSS(2) @15M clean; 527608 INDET @15M pending 30M battery)
