@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""verify_rawstep4_m9to12.py - Theorems RAW-STEP-4-M6/M7/M8 machine-verification
-kit (multi-slice, K8374 precedent).
+"""verify_rawstep4_m9to12.py - Theorems RAW-STEP-4-M9/M10/M11/M12 machine-verification
+kit (multi-slice, K8374/K8391 precedent).
 
 THEOREMS (RAW-STEP-4-Mk, universal, k in {9,10,11,12}): s4 > (k+5)*s3 for
 every M=k board, i.e. every v >= 2, c in [0,v], a = (k+1)v - c + (k+1),
