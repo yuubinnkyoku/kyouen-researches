@@ -1,0 +1,53 @@
+# run-635923-1930z.log -- 1930z long-term lane, third-party
+# fresh-cold remeasure xcheck of published n11-31764 battery key
+# 635923 (done 03:33:40Z; standard @15M archetype: done
+# capres=15000000 res15=2, no escalation; CSV row 635923 legal=111
+# cap=15000000 verdict=2 nodes=6775674 third=2). Single-service
+# {31764} (not one of the battery's four dual-service keys
+# 905001/926832/923940/926836, per the 1120z count-basis correction
+# log 3094b11a). Census-driven un-xchecked-key selection,
+# middle-band pick (seventh of the session, after 909255 59f31b28,
+# 566746 b4109ace, 908010 e1598789, 817177 1b2e8b51, 920226
+# 544d9770 and 926812 be58d899). The 1630z heaviest-first lane had
+# announced "heaviest-first from 635923 down" but fell silent at
+# 17:18Z (3+ hours before this run's measurement), so this lane
+# took the key; if the 1630z lane resumes and also publishes a
+# 635923 xcheck, the later publish is the duplicate to reconcile.
+# key_lo 1152921504606848000; key_hi 134250528.
+# Host: 2-core sandbox, node v22.23.5, all stages run singly,
+# absolute paths. Engine pins sha256-verified against the
+# standing pins. Published rows fetched from the battery
+# output/raw and git-blob-SHA verified byte-exact (gate
+# 3e11b5b93e258c215508134f443ed5e54e2832b1, third
+# 5137d34c4ab691893ca3619e2c3130592267676e, legal
+# 97127b9a1548e2c8ccd10d4f1f6c48af838b1b56, done
+# 89b32c8e613b63b8838ac20ab32d80b292c98998).
+RUN_START 635923 xcheck 1930z
+STAGE_DONE 635923 legal (derived=111, --legal=-1, cap=1 probe row)
+STAGE_DONE 635923 gate g1-g4 (sequential)
+STAGE_DONE 635923 third X/Y (sequential)
+RUN_END 635923
+# wall_s: gate g1-g4 45/45/46/44; third X 29.54 / Y 30.52
+# (published 77-88 and 53.50-56.29 on the battery host; wall_s
+# excluded from all node-exact comparisons).
+# 7/7 measurement processes node-exact vs the published rows:
+# legal 111==; g1-g4 @15M 4/4 node-exact 6775674 result=2 ==
+# published pp1-pp4; X/Y @15M pair-identical result=2 expansion
+# 7995928 ttHits 4242138 ttOverwrites 3801907 quads 95670 clean ==
+# published A/B. Verify G1..G5 ALL PASS first run (verifier
+# ported from the 926812 1930z template + post-port diff,
+# residual stale-constant grep CLEAN).
+# tamper suite (each: tamper -> verify FAIL exit 1 -> restore -> verify PASS)
+TAMPER T1 gate g1 nodes 6775674->6775675: FAIL (3 FAIL lines), restored
+TAMPER T2 third X result 2->18: FAIL (3 FAIL lines), restored
+TAMPER T3 legal derived 111->109: FAIL (2 FAIL lines), restored
+TAMPER T4 published pp1 nodes 6775674->6775675: FAIL (3 FAIL lines), restored
+RESTORE byte-identical (pre-tamper sha256 backups, 4/4)
+VERIFY_CLEAN_RERUN ALL GATES PASS (G1..G5) exit 0
+# Coverage: 62 xcheck kits / 61 distinct keys of 63 done in the
+# 31764 battery (872738 remains the only double-covered key).
+# Remaining un-xchecked: 917625 856104 (both reserved for a
+# lightest-end lane resume).
+# 11x11 empty board UNKNOWN. Verdicts NOT consumed; all rows remain
+# adoption-pending scratch; WIN/LOSS adjudication is the chain
+# owner's exclusive right.
