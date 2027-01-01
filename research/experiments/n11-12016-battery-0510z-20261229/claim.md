@@ -1676,3 +1676,37 @@ remaining: 408915 394265 382913 368312 347542 54905.
 11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
 adoption-pending scratch. WIN/LOSS adjudication is the chain
 owner's exclusive right.
+
+## Checkpoint 38 (0115z long-term lane, 2027-01-01 01:43Z)
+
+59/63 done, fixed audit 58 PASS + 1 expected in-flight FAIL
+(audit-ck38-0115z.log; the single FAIL is 408915 "A60B60-rows=0":
+measure_one wrote its KEY_DONE marker at 01:41:02Z and the
+advance-disclosed supp60 A60/B60 pair is computing since 01:42:03Z -
+the audit's deep-trap branch is the completion gate for that key;
+ck39 will publish it). New:
+
+- 394265 (fresh-cold, @15M standard clean): gate pp1-pp4 node-exact
+  4,296,858 result=2 (walls 48/47/47/49s); third A/B @15M
+  pair-identical result=2 nodes 4,963,438 / ttHits 2,732,385,
+  clean, ttOv=903,398; legal derived=102 expected=102 PASS;
+  KEY_DONE 01:40:43Z (r29).
+- 408915 (trap key, third-phase resume complete): third A/B @30M
+  and A30/B30 @30M all INDET 30,000,001 runlimit:cap, node-exact
+  15,205,226 quadruple-identical (walls 193.03/192.10/197.44/192.01,
+  ttOv=25,805,686) - reproducing the stake-disclosed r24/r27/r28
+  cross-wave witness node-for-node; gate rows reused from the
+  published gate-408915 (15M pp1-pp4 INDET + 30M b1-b4 node-exact
+  27,139,540 result=2) via skip-grep; legal derived=107 expected=107
+  PASS; KEY_DONE 01:41:02Z (capres=30M res15=0). supp60 A60/B60
+  @60M launched 01:42:03Z (expected result=2 node-exact 32,746,056
+  pair-identical per the stake disclosure).
+
+In flight: 382913 (launched 01:40:43Z), 368312 (launched
+01:41:02Z), supp60 408915 A60 (01:42:03Z). 0 WIN rows,
+STOP_AT_WIN not triggered. 4 keys remaining: 382913 368312 347542
+54905.
+
+11x11 empty board UNKNOWN. Verdicts NOT consumed. All rows
+adoption-pending scratch. WIN/LOSS adjudication is the chain
+owner's exclusive right.
