@@ -1,0 +1,119 @@
+{
+ "theorem": "RAW-STEP-3-M0 (sharp uniform form): s3 > 4*s2 and s3/s2 > 4096/729 for all v>=5, c in [0,v-5] (M=0, a=v-c+1); uniform constant sharp (inf margin3 = 1024/729)",
+ "kit": "verify_rawstep3_m0.py",
+ "lane": "0245z fast lane, K8380 (provisional)",
+ "gates": [
+  {
+   "gate": "G1-REG",
+   "checks": 2120,
+   "fails": 0
+  },
+  {
+   "gate": "G2-CF",
+   "checks": 4342,
+   "fails": 0
+  },
+  {
+   "gate": "G3-A3POS",
+   "checks": 8380,
+   "fails": 0
+  },
+  {
+   "gate": "G4-RMONO",
+   "checks": 3666,
+   "fails": 0
+  },
+  {
+   "gate": "G5-EDGE",
+   "checks": 1770,
+   "fails": 0
+  },
+  {
+   "gate": "G6-FINAL",
+   "checks": 14644,
+   "fails": 0
+  },
+  {
+   "gate": "G7-CONSEQ",
+   "checks": 7936,
+   "fails": 0
+  }
+ ],
+ "total_checks": 42858,
+ "total_fails": 0,
+ "all_gates_pass": true,
+ "closed_forms": {
+  "s2": "E2*A/Y, E2=(3v)!/(2v+c-1)!, Y=(2v+c)(2v+c+1)(2v+c+2), A=65v^3-237v^2-80v-24-51v^2c-75vc-28c-12vc^2-12c^2-2c^3 (K8378)",
+  "s3": "E3*A3/Z3, E3=(4v)!/(3v+c+1)!, Z3=(3v+c+2)(3v+c+3), A3=4(4v)(4v-1)(4v-2)(4v-3)+24(4v)(4v-1)(4v-2)-4(v+c+3)(4v+1)(4v+2)(4v+3)-2(3v+c+1)(3v+c+2)(3v+c+3)(3v+c+6)"
+ },
+ "certificates": {
+  "a3_cdecrease_identity": "A3(v,c)-A3(v,c+1) = 4(4v+1)(4v+2)(4v+3) + 2(3v+c+2)(3v+c+3)(12v+4c+22) (exact)",
+  "a3_edge_1d": {
+   "degree": 3,
+   "b": [
+    83616,
+    63936,
+    26496,
+    4608
+   ],
+   "b0": 83616
+  },
+  "delta3_quadrant_2d": {
+   "degree": 8,
+   "b00": 5922783936,
+   "all_nonneg": true,
+   "coords": "v=c+6+e covers all steps c<=v-6"
+  },
+  "edge_de_1d": {
+   "degree": 5,
+   "b": [
+    12380160,
+    18071808,
+    16671648,
+    9491616,
+    3051936,
+    424800
+   ],
+   "b0": 12380160
+  },
+  "uniform_f_1d": {
+   "degree": 4,
+   "b": [
+    3303930240,
+    3851517312,
+    2677957632,
+    1026307584,
+    167215104
+   ],
+   "b0": 3303930240,
+   "form": "F = 729*NUM - 4096*DEN, NUM=(4v-1)(4v)A3(v,v-5), DEN=(3v-2)(3v-1)(3v)(81v^2-63v+66)"
+  }
+ },
+ "uniform_constant": {
+  "value": "4096/729",
+  "margin_limit": "1024/729",
+  "sharp": true,
+  "note": "edge margin strictly decreasing (grid-observed v in [5,300]), limit 1024/729, never attained"
+ },
+ "grid_worst_margin": {
+  "value": "1479402056/1043024919",
+  "at": "(v,c)=(80,75)",
+  "note": "edge point at largest tested v; inf over domain = 1024/729"
+ },
+ "consequences": {
+  "d4_identity": "d4(0) = s3-4s2+6s1-4s0 = (s3-4s2)+(6s1-4s0) > 0 (theorem + G-STEP s1>2s0)",
+  "row0_newton_orders": "d1(0)=s0>0 (S0CF K8378), d2(0)=s1-2s0>0 (G-STEP), d3(0)=s2-3s1+3s0>0 (K8378), d4(0)>0 (this)",
+  "row0_dominance": "K8365 (i) n=3 -> D(p,3) third beyond column all-row positivity on M=0 boards",
+  "boundary_a5": "s3(5,v) = -192v(2v-1)(4v+1) < 0 for all v>=1 (sign failure)"
+ },
+ "cross_m_observations": {
+  "M1": "fails exactly at a=6 boards (2,0),(3,2),(4,4): margins 3645/5488, 1161/1540, 2689/3464; a=5 boards sign-flipped (s2<0, s3<0); census a>=7 v in [2,80] clean, worst 149990/133437 at (5,0,7) -> CONJECTURE RAW-STEP-3-M1 (a>=7)",
+  "M2": "COUNTEREXAMPLES (2,0,7)=10234/15705, (2,1,8)=16478/16525 (s2,s3>0); census v in [3,40] clean, worst 3129836/2506595 at (3,0,9); (2,2,9) passes -> naive all-v M=2 statement FALSE",
+  "M3": "census v in [2,25] clean, worst 149591/140085 at (2,0,10) (tightest slice)",
+  "M4_M7": "spot censuses clean (M=4 v in [2,12], M=7 v in [2,8])",
+  "status": "finite censuses + exact counterexample fractions, NOT theorems (except the M=0 main theorem)"
+ },
+ "rawstep3_status": "M=0 PROVED (this, uniform 4096/729); M=1 conjectured a>=7 (3 exact a=6 counterexamples); M=2 has 2 exact counterexamples at v=2, conjectured v>=3; M>=3 census-only",
+ "deterministic": true,
+ "elapsed_seconds": 0.83
+}
