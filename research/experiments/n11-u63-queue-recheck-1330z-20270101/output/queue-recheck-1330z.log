@@ -1,0 +1,35 @@
+CSV_ROWS 16029
+PIN_12016 rows=63 PASS 0417ff4f99f14f4a610259e0b522e6c0265404814b9b4533462a4a1f5a7d593e
+PIN_23769 rows=63 PASS 5edd95f41df2adbb2b0a9bbfbbd82f450a7e83e15518f499955bc7689cf3569d
+PIN_30645 rows=63 PASS 9af41da106652b272914e01e61c11767885d38623a2fdb934888be2ed1ddb50d
+PIN_31764 rows=63 PASS 61fc85978e14a82255ea1e936562a6fd7ccb50341ad4b4b7b6843a19fe5f647e
+PIN_33806 rows=63 PASS 8f583833eb6dd32348801297d3894a48219dbcacb232f841f4fbf6f9e2aa5b11
+PIN_33894 rows=63 PASS ad5ae03c06b2c71dd25c9fefdac026f4e6d7d89e1c949b35d6bf66f92fee8dda
+PIN_33896 rows=63 PASS ed2a9be76053ed8406e89631e91d2df6a0ca18aae5cb33f9ff0f093001d6c46a
+PIN_33897 rows=63 PASS fefe6267ebff905237f7144f4563dc0fe1a7c2350d6755ff4c3c5c5cab772adb
+PIN_34321 rows=63 PASS fc8f6f20af39939808825b01e558fe32c02b04857d96107aa44ece1f69133bfe
+PIN_34919 rows=63 PASS 01a4fcd9ebf535f37412a0527b3a6db950e30290006d8f54ef84959e9b2544db
+PIN_34942 rows=63 PASS 59c9fd75e8f814ebb9b12ef35dc9b1c35d422309d63630dcd8794844db083c49
+ALL_PINS PASS (7 spares + 4 anchors, 63 rows each)
+
+== QUEUE RESULT (1330z) ==
+SPARE 33806: BLOCKED by 1 in-flight overlap(s)
+   kid 952941 x 33673 (serves 33673 33806)
+SPARE 33894: BLOCKED by 1 in-flight overlap(s)
+   kid 952985 x 33673 (serves 33673 33894)
+SPARE 33896: BLOCKED by 1 in-flight overlap(s)
+   kid 952988 x 33673 (serves 33673 33896)
+SPARE 33897: BLOCKED by 1 in-flight overlap(s)
+   kid 952990 x 33673 (serves 33673 33897)
+SPARE 34321: BLOCKED by 1 in-flight overlap(s)
+   kid 901496 x 30653 (serves 30653 34321)
+SPARE 34919: BLOCKED by 1 in-flight overlap(s)
+   kid 897083 x 30653 (serves 30653 34919)
+SPARE 34942: BLOCKED by 1 in-flight overlap(s)
+   kid 887293 x 30653 (serves 30653 34942)
+
+BLOCKED spares: 7 / 7  CLEAN: 0
+NO CLEAN SPARE REMAINS in the u63 band: every unstaked spare is blocked
+by at least one in-flight battery kid. New batteries can only start after
+an in-flight battery completes (releasing its kids) or an adjudication
+consumes a class.
