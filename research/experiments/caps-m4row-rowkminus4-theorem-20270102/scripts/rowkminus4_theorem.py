@@ -40,13 +40,26 @@ recorded grids, fail-closed):
       iff 14k^3+8k^2+14k+15 > 0), so the THRESHOLD-CROSSING order
       N4*(k) <= N3(k) <= N2(k) <= NEXP(k) is universal for the four
       deepest rows (N4* = min{N: r(N) >= t_{k-4,4}}).
-  D4' no-tie for r(N) = t_{k-4,4}: the Diophantine equation
+  D4' no-tie for r(N) = t_{k-4,4} (hand proof, all cases): the
+      Diophantine equation
       k^{N+k-4}(3k^3+k^2+k+1) = 3(k-4)(k-1)^{N+k-1}
-      is machine-checked to have no solutions in a window around N4*
-      for k = 6..45 (hand proof OPEN - recorded, not claimed).
+      has NO integer solutions (k >= 6, N >= 1).  With
+      A = 3k^3+k^2+k+1: A-1 = k(3k^2+k+1), A-6 = (k-1)(3k^2+4k+5)
+      (so A == 6 mod (k-1)), hence (i) odd prime p >= 5 dividing k
+      gives v_p(LHS) >= 3 > 0 = v_p(RHS); (ii) odd prime p >= 5
+      dividing k-1 gives v_p(RHS) >= k > 0 = v_p(LHS); so odd
+      primes of k and of k-1 are all 3.  k odd -> k = 3^b and
+      v_3(LHS) >= 12 > 1 = v_3(RHS); k even -> k-1 = 3^d, and
+      either 3|k (forcing k-1 == 1, k = 2 < 6) or k = 2^a with
+      2^a - 3^d = 1, killed mod 8 (3^d mod 8 in {1,3}, never 7).
+      Simpler than K8505 D4: no 2^alpha v_2 endgame, and the
+      71 | (A, k-4) coincidence case never arises.  Machine
+      echo: the three divisibility identities on k = 6..45 plus
+      a wide sweep k = 6..45 x N = 1..200 (0 solutions).
   NOT claimed (stage 2 candidates): exit law for row k-4 (needs
-      increasing-chain base table B0inc4 + no-tie hand proof),
-      count-6 domain (quartic h4), full Taylor table (e2/e1/e0).
+      the increasing-chain base table B0inc4; note t_3 < t_4
+      FAILS at k = 6,7,8), count-6 domain (quartic h4), full
+      Taylor table (e2/e1/e0).
 
 Usage: python3 rowkminus4_theorem.py <repo_root>
 """
@@ -436,8 +449,8 @@ def main():
                    "deepest rows",
             "k_range": "6..59", "status": "PASS"}
 
-        # G6: no-tie machine check around N4* + N4* table (k=6..45).
-        #     Hand proof OPEN; exit law NOT claimed.
+        # G6: no-tie (hand proof; machine echo: congruence engines +
+        #     wide sweep) + N4* table (k=6..45)
         n4_table = {}
         for k in range(6, 46):
             t4 = t_top4(k)
@@ -451,15 +464,38 @@ def main():
                 require(r_of(k, n4 - 1) < t4,
                         "G6: r(N4*-1) not below t4 k=%d" % k)
             n4_table[k] = n4
+        # machine echo of the D4' hand proof: the three divisibility
+        # engines A-1 = k(3k^2+k+1), A-6 = (k-1)(3k^2+4k+5),
+        # A-213 = (k-4)(3k^2+13k+53) on the grid
+        for k in range(6, 46):
+            A = 3 * k ** 3 + k * k + k + 1
+            require((A - 1) % k == 0 and (A - 1) // k == 3 * k * k + k + 1,
+                    "G6: engine A-1 broken k=%d" % k)
+            require((A - 6) % (k - 1) == 0
+                    and (A - 6) // (k - 1) == 3 * k * k + 4 * k + 5,
+                    "G6: engine A-6 broken k=%d" % k)
+            require((A - 213) % (k - 4) == 0
+                    and (A - 213) // (k - 4) == 3 * k * k + 13 * k + 53,
+                    "G6: engine A-213 broken k=%d" % k)
+        # wide sweep: no solutions k=6..45 x N=1..200
+        for k in range(6, 46):
+            A = 3 * k ** 3 + k * k + k + 1
+            for N in range(1, 201):
+                require(k ** (N + k - 4) * A
+                        != 3 * (k - 4) * (k - 1) ** (N + k - 1),
+                        "G6: no-tie SOLUTION at k=%d N=%d" % (k, N))
         rep["g6_notie_n4star"] = {
             "checks": CHECKS["n"],
             "law": "k^{N+k-4}(3k^3+k^2+k+1) = 3(k-4)(k-1)^{N+k-1} has "
-                   "no integer solutions in [N4*-3, N4*+3] for "
-                   "k=6..45 (hand proof OPEN); N4*(k) = min{N: r(N) >= "
-                   "t_{k-4,4}} table recorded",
+                   "NO integer solutions (k>=6, N>=1); hand proof all "
+                   "cases (odd primes of k and k-1 are all 3; k odd "
+                   "dies on v_3; k even dies on k-1=3^d: 3|k forces "
+                   "k=2, else 2^a-3^d=1 killed mod 8); machine echo: "
+                   "divisibility engines on k=6..45 + wide sweep "
+                   "k=6..45 x N=1..200 (0 solutions)",
             "N4star": {str(k): n4_table[k] for k in range(6, 46)},
             "exit_law": "NOT claimed (stage 2: needs B0inc4 chain table "
-                        "+ no-tie hand proof + count-6 domain)",
+                        "+ count-6 domain)",
             "status": "PASS"}
 
         # G7: tamper battery

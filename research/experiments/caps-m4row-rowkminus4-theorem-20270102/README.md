@@ -5,7 +5,7 @@ Stage-1 universal closed-form theorem for the FOURTH-LAST en_scan row
 single-scalar model).  One level deeper than the K8505 row k-3
 theorem; the fourth step of the en_scan tail.
 
-Status: ALL PASS, 11,141 machine checks (report in
+Status: ALL PASS, 19,261 machine checks (report in
 `output/rowkminus4_report.json`; stdout byte-identical across two
 consecutive runs, ~2 s).  Provenance: the verifier imports the
 blob-SHA-pinned published T35 engine
@@ -159,32 +159,61 @@ EXIT law for row k-4 (exit == N4*) is NOT claimed here (see
 below).  Verified `k = 6..59` plus both polynomial signs on
 `[1,59]`.
 
-**D4' (no-tie, machine window only).** `r(N) = t_{k-4,4}` iff
+**D4' (no-tie, hand proof, all cases).** `r(N) = t_{k-4,4}` iff
 
 ```
 k^{N+k-4}(3k^3+k^2+k+1) = 3(k-4)(k-1)^{N+k-1}      (*')
 ```
 
-has no integer solutions in `[N4*(k)-3, N4*(k)+3]` for all
-`k = 6..45`, with the crossing inequalities
-`r(N4*-1) < t_4 < r(N4*)` (machine-checked).  A hand p-adic
-proof in the style of K8505 D4 is OPEN (the `3k^3+k^2+k+1`
-factor makes the `gcd` bookkeeping messier; `gcd(k, 3k^3+k^2+k+1)
-= gcd(k,1) = 1` for every `k`, so the odd-prime-outside case
-structure starts the same way).  The `N4*` table for
-`k = 6..45` is recorded in the report (e.g. `N4*(28) = 61`,
-one step below the published `N3(28) = 62`).
+has NO integer solutions (`k >= 6, N >= 1`).  Hand proof (all
+cases), with `A = 3k^3+k^2+k+1` and the three polynomial
+divisibility engines
+
+```
+A - 1   = k   * (3k^2 + k + 1)
+A - 6   = (k-1) * (3k^2 + 4k + 5)
+A - 213 = (k-4) * (3k^2 + 13k + 53)
+```
+
+(so `A ≡ 1 mod k`, `A ≡ 6 mod (k-1)`):
+
+- (i) odd prime `p >= 5` dividing `k`: `v_p(LHS) =
+  (N+k-4)v_p(k) >= 3 > 0` while `p ∤ 3(k-4)(k-1)` (consecutive,
+  and `p | k, p | k-4` would force `p | 4`), so `v_p(RHS) = 0`.
+  Contradiction.  Hence all odd prime divisors of `k` are 3.
+- (ii) odd prime `p >= 5` dividing `k-1`: `v_p(RHS) >= N+k-1 >=
+  k >= 6 > 0` while `A ≡ 6 (mod p)` gives `v_p(A) = 0` and
+  `p ∤ k`, so `v_p(LHS) = 0`.  Contradiction.  Hence all odd
+  prime divisors of `k-1` are 3.
+- `k` odd: `k = 3^b` with `b >= 2` (`k >= 9`), so `v_3(LHS) =
+  (N+k-4)b >= 12` while `k ≡ 0 (mod 3)` gives `v_3(k-4) =
+  v_3(k-1) = 0`, so `v_3(RHS) = 1`.  Contradiction.
+- `k` even: `k-1` is odd with only the prime 3, so `k-1 = 3^d`.
+  If `3 | k` then `k-1 ≡ 2 (mod 3)` forces `d = 0`, i.e.
+  `k = 2 < 6`.  So `k = 2^a`, `a >= 3`, and `2^a - 3^d = 1`
+  requires `3^d ≡ 7 (mod 8)`, but `3^d mod 8 ∈ {3, 1}`.
+  Contradiction.  No solutions.
+
+This is SIMPLER than K8505's D4 (no `k = 2^alpha` `v_2` endgame
+is needed, and the `71 | gcd(A, k-4)` coincidence case that the
+`A ≡ 213 (mod (k-4))` engine exposes never has to be entered).
+Machine echo: the three divisibility engines verified on
+`k = 6..45` (exact quotients), a wide sweep `k = 6..45 x
+N = 1..200` (0 solutions), and the window check around `N4*`
+with the crossing inequalities `r(N4*-1) < t_4 < r(N4*)`.  The
+`N4*` table for `k = 6..45` is recorded in the report (e.g.
+`N4*(28) = 61`, one step below the published `N3(28) = 62`).
 
 ## Scope and what is NOT claimed
 
 - The EXIT law for row k-4 (exit == N4*) is NOT claimed: it
-  needs (i) the no-tie hand proof for (*'), (ii) an
-  increasing-chain base table `B0inc4(k)` (`t0 < t1 < t2 < t3 <
-  t4`; note `t3 < t4` FAILS at `k = 6,7,8` by D3', so the chain
-  structure has a genuinely new small-k regime), and (iii) the
-  count-6 domain (the quartic `h4_k(B) = S_{k-4}(B) - r(N)
-  P_{k-4}(B)`, the K8503/K8506 analog).  All three are recorded
-  as stage-2 candidates.
+  needs the increasing-chain base table `B0inc4(k)` (`t0 < t1 <
+  t2 < t3 < t4`; note `t3 < t4` FAILS at `k = 6,7,8` by D3', so
+  the chain structure has a genuinely new small-k regime) and
+  the count-6 domain (the quartic `h4_k(B) = S_{k-4}(B) - r(N)
+  P_{k-4}(B)`, the K8503/K8506 analog).  Both are recorded as
+  stage-2 candidates.  (The no-tie ingredient is now proved,
+  D4'.)
 - The full Taylor table (e2/e1/e0 of both families) is not
   fitted here; only `e4` (`eps_P/eps_S`) and `e3` are, since
   they carry D1' and D3'.
@@ -196,6 +225,6 @@ one step below the published `N3(28) = 62`).
 ## Files
 
 - `scripts/rowkminus4_theorem.py` - the verifier (P0 + G1..G7).
-- `output/rowkminus4_report.json` - PASS report, 11,141 checks.
+- `output/rowkminus4_report.json` - PASS report, 19,261 checks.
 - `MANIFEST.sha256` - SHA-256 of the two files above and this
   README.

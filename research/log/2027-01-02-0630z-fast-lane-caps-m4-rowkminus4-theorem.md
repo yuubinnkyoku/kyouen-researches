@@ -75,3 +75,41 @@ MANIFEST.sha256 alongside.
 K8505 (3bbcdd5b), K8506 (67ee789f) and the k=46..48 predictions
 log (41349e2b).  HEAD at push time: 41349e2b (no parallel pushes
 since 07:02Z).  K8507 confirmed free on latest main before push.
+
+## Amendment (same session): D4' no-tie hand proof completed
+
+The D4' no-tie lemma is now PROVED by hand (all cases), closing
+the "hand proof OPEN" gap recorded above:
+
+```
+k^{N+k-4}(3k^3+k^2+k+1) = 3(k-4)(k-1)^{N+k-1}
+```
+
+has NO integer solutions (k >= 6, N >= 1).  With
+A = 3k^3+k^2+k+1 and the three polynomial divisibility engines
+
+```
+A - 1   = k     * (3k^2 + k + 1)
+A - 6   = (k-1) * (3k^2 + 4k + 5)
+A - 213 = (k-4) * (3k^2 + 13k + 53)
+```
+
+(i) an odd prime p >= 5 dividing k gives v_p(LHS) >= 3 >
+0 = v_p(RHS); (ii) an odd prime p >= 5 dividing k-1 gives
+v_p(RHS) >= k > 0 = v_p(LHS) (A = 6 mod p).  So all odd prime
+divisors of k and of k-1 are 3.  k odd -> k = 3^b, v_3(LHS) >=
+12 > 1 = v_3(RHS).  k even -> k-1 = 3^d; 3 | k forces d = 0
+(k = 2 < 6); else k = 2^a and 2^a - 3^d = 1 needs 3^d = 7
+(mod 8), impossible (3^d mod 8 in {1,3}).
+
+Simpler than K8505's D4: no k = 2^alpha v_2 endgame, and the
+71 | gcd(A, k-4) coincidence case exposed by the A-213 engine
+never has to be entered.  Kit G6 upgraded with the machine echo
+(three engines on k=6..45 with exact quotients + wide sweep
+k=6..45 x N=1..200, 0 solutions): 19,261 checks ALL PASS,
+byte-identical rerun, ~2 s.  README, K8507 item and MANIFEST
+updated in the same amendment commit.
+
+Remaining stage-2 candidates for the row k-4 exit law: the
+B0inc4 increasing-chain base table (t_3 < t_4 fails at k=6,7,8,
+a new small-k regime) and the count-6 quartic domain.

@@ -1,7 +1,7 @@
 {
  "kit": "caps-m4row-rowkminus4-theorem-20270102",
  "status": "PASS",
- "checks": 11141,
+ "checks": 19261,
  "p0_provenance": {
   "checks": 2,
   "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
@@ -52,8 +52,8 @@
   "status": "PASS"
  },
  "g6_notie_n4star": {
-  "checks": 11134,
-  "law": "k^{N+k-4}(3k^3+k^2+k+1) = 3(k-4)(k-1)^{N+k-1} has no integer solutions in [N4*-3, N4*+3] for k=6..45 (hand proof OPEN); N4*(k) = min{N: r(N) >= t_{k-4,4}} table recorded",
+  "checks": 19254,
+  "law": "k^{N+k-4}(3k^3+k^2+k+1) = 3(k-4)(k-1)^{N+k-1} has NO integer solutions (k>=6, N>=1); hand proof all cases (odd primes of k and k-1 are all 3; k odd dies on v_3; k even dies on k-1=3^d: 3|k forces k=2, else 2^a-3^d=1 killed mod 8); machine echo: divisibility engines on k=6..45 + wide sweep k=6..45 x N=1..200 (0 solutions)",
   "N4star": {
    "6": 1,
    "7": 1,
@@ -96,11 +96,11 @@
    "44": 118,
    "45": 121
   },
-  "exit_law": "NOT claimed (stage 2: needs B0inc4 chain table + no-tie hand proof + count-6 domain)",
+  "exit_law": "NOT claimed (stage 2: needs B0inc4 chain table + count-6 domain)",
   "status": "PASS"
  },
  "g7_tamper": {
-  "checks": 11141,
+  "checks": 19261,
   "mutations": 7,
   "detected": 7,
   "status": "PASS"
