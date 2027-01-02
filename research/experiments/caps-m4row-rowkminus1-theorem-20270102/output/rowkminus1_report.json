@@ -1,0 +1,189 @@
+{
+ "G1_lead_law": {
+  "division_exact": "all grid points (K8423 DIV-UNIV is the universal ground; here machine-checked)",
+  "grid": "t=1..45, a in [max(t+1,6), min(2t+12, t+15)]",
+  "lead_numl": "3*t^a*(a-5)",
+  "lead_q": "3*t^t*(a-5)",
+  "lead_w": "t^(a-t)",
+  "points": 662,
+  "status": "PASS"
+ },
+ "G2_closed_forms": {
+  "P_kminus1": "3*k^k*(a-5)",
+  "S_kminus1": "3*(k-1)^k*(a-5)",
+  "k_range": "3..45",
+  "points": 783,
+  "status": "PASS"
+ },
+ "G3_tie_identity": {
+  "bases_per_k": "canonical a0-2 plus 89,100,a0-17,a0+13,a0+28,200 (deduped, >=6, >k)",
+  "k_range": "28..45",
+  "ncP_row": "[3k^k(B-5), 3k^k, 0...]",
+  "ncS_row": "[3(k-1)^k(B-5), 3(k-1)^k, 0...]",
+  "status": "PASS",
+  "tie_value": "((k-1)/k)^k (exact Fraction, base-free)"
+ },
+ "G4_failure_set_law": {
+  "a0_one_condition": "a0(k) = min{A: k^(A-1) > (k-1)^A} (machine-checked k=28..45)",
+  "k_range": "28..45",
+  "law": "row k-1 fails (nbad=3) iff k^(N+k-1) < (k-1)^(N+k); fails exactly on N <= a0(k)-k-1, exits at NEXP = a0(k)-k; count exactly 3 throughout",
+  "no_tie_lemma": "k^(M-1) = (k-1)^M has no solutions k>=3 (gcd hand proof; machine-checked M in [k+1, a0+3])",
+  "per_k": {
+   "28": {
+    "a0": 92,
+    "nexp": 64,
+    "row_kminus1": "count 3 on N=55..63, pass at 64"
+   },
+   "29": {
+    "a0": 96,
+    "nexp": 67,
+    "row_kminus1": "count 3 on N=55..66, pass at 67"
+   },
+   "30": {
+    "a0": 101,
+    "nexp": 71,
+    "row_kminus1": "count 3 on N=55..70, pass at 71"
+   },
+   "31": {
+    "a0": 105,
+    "nexp": 74,
+    "row_kminus1": "count 3 on N=55..73, pass at 74"
+   },
+   "32": {
+    "a0": 110,
+    "nexp": 78,
+    "row_kminus1": "count 3 on N=55..77, pass at 78"
+   },
+   "33": {
+    "a0": 114,
+    "nexp": 81,
+    "row_kminus1": "count 3 on N=55..80, pass at 81"
+   },
+   "34": {
+    "a0": 119,
+    "nexp": 85,
+    "row_kminus1": "count 3 on N=55..84, pass at 85"
+   },
+   "35": {
+    "a0": 123,
+    "nexp": 88,
+    "row_kminus1": "count 3 on N=55..87, pass at 88"
+   },
+   "36": {
+    "a0": 128,
+    "nexp": 92,
+    "row_kminus1": "count 3 on N=55..91, pass at 92"
+   },
+   "37": {
+    "a0": 132,
+    "nexp": 95,
+    "row_kminus1": "count 3 on N=55..94, pass at 95"
+   },
+   "38": {
+    "a0": 137,
+    "nexp": 99,
+    "row_kminus1": "count 3 on N=55..98, pass at 99"
+   },
+   "39": {
+    "a0": 142,
+    "nexp": 103,
+    "row_kminus1": "count 3 on N=55..102, pass at 103"
+   },
+   "40": {
+    "a0": 146,
+    "nexp": 106,
+    "row_kminus1": "count 3 on N=55..105, pass at 106"
+   },
+   "41": {
+    "a0": 151,
+    "nexp": 110,
+    "row_kminus1": "count 3 on N=55..109, pass at 110"
+   },
+   "42": {
+    "a0": 156,
+    "nexp": 114,
+    "row_kminus1": "count 3 on N=55..113, pass at 114"
+   },
+   "43": {
+    "a0": 160,
+    "nexp": 117,
+    "row_kminus1": "count 3 on N=55..116, pass at 117"
+   },
+   "44": {
+    "a0": 165,
+    "nexp": 121,
+    "row_kminus1": "count 3 on N=55..120, pass at 121"
+   },
+   "45": {
+    "a0": 170,
+    "nexp": 125,
+    "row_kminus1": "count 3 on N=55..124, pass at 125"
+   }
+  },
+  "small_k_extension": "no-tie + C5 machine-checked k=3..27",
+  "status": "PASS"
+ },
+ "G5_published_cross_validation": {
+  "k8494_anatomy": "row k-1 exit == NEXP == a0(k)-k, 8/8 kits (k=28..35), blob-SHA-pinned json",
+  "per_k": {
+   "28": {
+    "nexp": 64,
+    "row_kminus1_exit": 64
+   },
+   "29": {
+    "nexp": 67,
+    "row_kminus1_exit": 67
+   },
+   "30": {
+    "nexp": 71,
+    "row_kminus1_exit": 71
+   },
+   "31": {
+    "nexp": 74,
+    "row_kminus1_exit": 74
+   },
+   "32": {
+    "nexp": 78,
+    "row_kminus1_exit": 78
+   },
+   "33": {
+    "nexp": 81,
+    "row_kminus1_exit": 81
+   },
+   "34": {
+    "nexp": 85,
+    "row_kminus1_exit": 85
+   },
+   "35": {
+    "nexp": 88,
+    "row_kminus1_exit": 88
+   }
+  },
+  "prelim_literals": {
+   "k41": "terminal run [105,109] ends at NEXP-1=109 (commit 3742df3fb)",
+   "k44": "terminal run [117,120] ends at NEXP-1=120 (commit 27c1b0fb1)"
+  },
+  "status": "PASS"
+ },
+ "G6_tamper": {
+  "P_root_off_by_one": "detected",
+  "S_wrong_power": "detected",
+  "anatomy_exit_flip": "detected",
+  "bracket_flip": "detected",
+  "failure_off_by_one": "detected",
+  "no_tie_fake": "detected",
+  "status": "PASS (7/7 detected)",
+  "tie_wrong_exponent": "detected"
+ },
+ "P0_provenance": {
+  "entrans_blob_sha": "707dcae7c20fc444e334ec12e0a68f2faa3127e9",
+  "regression_pins": "NumL(0)=0 x12, T1 form x9, Q35 lead x3",
+  "status": "PASS",
+  "t35_blob_sha": "3f36104fef5db16957c966242804072d8c0546fe"
+ },
+ "checks": 478353,
+ "kit": "caps-m4row-rowkminus1-theorem-20270102",
+ "limits": "Universal claims: Lemma A (lead law), Theorem ROW-KMINUS1 and corollaries C1-C5 are hand-proved for all integers in the stated domains (a >= 6, 1 <= t <= a-1; k >= 3, a >= k+1; base B >= 6); the kit machine-verifies them on the recorded grids and cross-checks the published finite observations. The exactness of the T-FACTOR division for ALL a >= 2 is Lemma DIV-UNIV of K8423 (proved there); this kit re-verifies it on its grid. The table-level first-pass law (ALL rows pass at NEXP) is NOT claimed here: only the row k-1 side is universal; other rows' exits remain finite observations.",
+ "status": "PASS",
+ "theorem": "ROW-KMINUS1 universal closed form"
+}
