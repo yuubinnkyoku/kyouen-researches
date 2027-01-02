@@ -1,0 +1,419 @@
+{
+ "kit": "caps-m4row-exitclass-j711-20270102",
+ "status": "PASS",
+ "checks": 166035,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "p1_anchor": {
+  "checks": 152735,
+  "rows": 245,
+  "law": "t_{k-j,j} = c_j(k-j)(k-1)^{k-1}/(k^{k-j} D_j(k)) for j = 7..11 re-anchored to the engine at base k+12 for every k = 12..60 (245 row-anchors)",
+  "status": "PASS"
+ },
+ "g1_identity": {
+  "checks": 154625,
+  "law": "R_{j-1}/R_j = 1 + Delta_j/(k c_j (k-j) D_{j-1}) exactly for j = 7..11, k = 12..200; Delta_j > 0 on the same domain (K8524 echo)",
+  "status": "PASS"
+ },
+ "g3_gap_finiteness": {
+  "checks": 159440,
+  "law": "Q_j == F1 general closed form (published hand proof) for j = 7..11 on k = 12..200; C(j) = (3j^3-7j+10)/2 values 495/745/1067/1470/1963; negativity on [C(j), C(j)+100] and on the whole gap (last, C(j)); last-gap-possible k = 222/322/448/603/790 (independent echo of the published 0945z general kit scan)",
+  "C": {
+   "7": 495,
+   "8": 745,
+   "9": 1067,
+   "10": 1470,
+   "11": 1963
+  },
+  "last_gap_possible": {
+   "7": 222,
+   "8": 322,
+   "9": 448,
+   "10": 603,
+   "11": 790
+  },
+  "status": "PASS"
+ },
+ "g4_q2": {
+  "checks": 159895,
+  "law": "Q2_j == (k-1) Q_j - k^2 c_j (k-j) D_{j-1} exactly (published hand proof echo, j = 7..11, k = 12..100); candidate sets {k: Q2_j >= 0} on the 12..5000 scan frozen; last candidates 12/14/16/18/20",
+  "candidates": {
+   "7": [
+    12
+   ],
+   "8": [
+    12,
+    13,
+    14
+   ],
+   "9": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "10": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "11": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  "status": "PASS"
+ },
+ "g2_census": {
+  "checks": 165913,
+  "law": "CLASS-LAW CENSUS (exact integer arithmetic, no float decisions): dictionary prediction floor(delta_j)+1-[{A_{j-1}}>{delta_j}] == N_{j-1}*-N_j* at EVERY in-domain point of k = 12..C(j)-1 for j = 7..11 (census sizes 483/733/1055/1458/1951 minus saturations; ZERO mismatches; all decisions exact big-int comparisons; float logs only steer the search and the bracket is re-verified exactly)",
+  "per_j": {
+   "7": {
+    "in_domain": 483,
+    "classes": {
+     "2": 20,
+     "1": 460,
+     "0": 3
+    },
+    "gaps": [
+     12,
+     13,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     26,
+     29,
+     37,
+     40,
+     50,
+     59,
+     71,
+     102,
+     111,
+     158
+    ],
+    "equals": [
+     323,
+     358,
+     428
+    ],
+    "multigap": {},
+    "sat": {},
+    "min_margin": 0.0012202537614770922
+   },
+   "8": {
+    "in_domain": 733,
+    "classes": {
+     "3": 3,
+     "2": 15,
+     "1": 711,
+     "0": 4
+    },
+    "gaps": [
+     15,
+     23,
+     24,
+     27,
+     30,
+     32,
+     34,
+     39,
+     43,
+     49,
+     60,
+     61,
+     67,
+     83,
+     97
+    ],
+    "equals": [
+     467,
+     613,
+     627,
+     705
+    ],
+    "multigap": {
+     "12": [
+      8,
+      5,
+      2
+     ],
+     "13": [
+      11,
+      8,
+      2
+     ],
+     "14": [
+      14,
+      11,
+      2
+     ]
+    },
+    "sat": {},
+    "min_margin": 0.0010146732560501973
+   },
+   "9": {
+    "in_domain": 1055,
+    "classes": {
+     "3": 2,
+     "2": 24,
+     "1": 1021,
+     "0": 8
+    },
+    "gaps": [
+     13,
+     14,
+     15,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     25,
+     28,
+     36,
+     42,
+     47,
+     48,
+     62,
+     75,
+     78,
+     123,
+     139,
+     169,
+     186,
+     226,
+     323
+    ],
+    "equals": [
+     679,
+     754,
+     785,
+     788,
+     838,
+     957,
+     1026,
+     1043
+    ],
+    "multigap": {
+     "12": [
+      5,
+      2,
+      3
+     ],
+     "16": [
+      18,
+      15,
+      2
+     ]
+    },
+    "sat": {},
+    "min_margin": 0.0010146732560501973
+   },
+   "10": {
+    "in_domain": 1457,
+    "classes": {
+     "sat": 1,
+     "4": 1,
+     "3": 2,
+     "2": 33,
+     "1": 1419,
+     "0": 2
+    },
+    "gaps": [
+     15,
+     16,
+     18,
+     19,
+     20,
+     21,
+     23,
+     24,
+     26,
+     27,
+     29,
+     31,
+     33,
+     35,
+     38,
+     41,
+     46,
+     63,
+     68,
+     72,
+     81,
+     99,
+     114,
+     118,
+     129,
+     138,
+     159,
+     176,
+     216,
+     233,
+     257,
+     358,
+     467
+    ],
+    "equals": [
+     1315,
+     1365
+    ],
+    "multigap": {
+     "13": [
+      6,
+      2,
+      3
+     ],
+     "14": [
+      9,
+      6,
+      2
+     ],
+     "17": [
+      19,
+      16,
+      2
+     ]
+    },
+    "sat": {
+     "12": [
+      2,
+      1
+     ]
+    },
+    "min_margin": 0.00126763101106128
+   },
+   "11": {
+    "in_domain": 1949,
+    "classes": {
+     "sat": 2,
+     "4": 2,
+     "3": 2,
+     "2": 28,
+     "1": 1906,
+     "0": 11
+    },
+    "gaps": [
+     17,
+     19,
+     20,
+     22,
+     23,
+     25,
+     26,
+     28,
+     30,
+     32,
+     34,
+     37,
+     40,
+     44,
+     45,
+     64,
+     69,
+     86,
+     88,
+     90,
+     92,
+     104,
+     107,
+     137,
+     160,
+     198,
+     380,
+     428
+    ],
+    "equals": [
+     1331,
+     1374,
+     1431,
+     1460,
+     1528,
+     1531,
+     1534,
+     1563,
+     1652,
+     1676,
+     1767
+    ],
+    "multigap": {
+     "14": [
+      6,
+      2,
+      3
+     ],
+     "15": [
+      10,
+      6,
+      3
+     ],
+     "16": [
+      13,
+      10,
+      2
+     ],
+     "18": [
+      20,
+      17,
+      2
+     ]
+    },
+    "sat": {
+     "12": [
+      1,
+      1
+     ],
+     "13": [
+      2,
+      1
+     ]
+    },
+    "min_margin": 0.0006901464104250418
+   }
+  },
+  "status": "PASS"
+ },
+ "g5_xcheck": {
+  "checks": 166018,
+  "law": "census N7*/N8* (k = 12..60) equal the published K8522/K8528 kit per-k exits (49+49, independent path: exact integer definitions here vs engine-path canonical exits there); the published segment-dip exception ks sit on nonempty segments: j=8 gaps contain {43,49,60} (all three K8528 exceptions are gaps), j=7 gaps contain {37,40,50,59} while k=60 is a ONE-STEP (the K8522 exception at 60 sits on the first segment point N7* itself)",
+  "xchecks": {
+   "N7star": 49,
+   "N8star": 49
+  },
+  "status": "PASS"
+ },
+ "g6_structure": {
+  "checks": 166029,
+  "law": "(a) TRICHOTOMY BREAKS AT j >= 8: double gaps at j=8 {12,13,14}, j=9 {12,16}, j=10 {14,17}, j=11 {16,18}; QUADRUPLE gaps at j=10 {13}, j=11 {14,15}; the K8526/K8527 exactly-three-valued theorem (proved j=3..6) does NOT extend to j >= 8; all multi-gap ks lie in 12..18 (small-k anomaly zone). (b) all EQUAL ks are > 60: on the engine-verified domain k <= 60 adjacent exits are never equal for j = 7..11 (exit staircase STRICT on the verified domain). (c) the A > 0 premise fails only at (10,12), (11,12), (11,13): exits saturate at 1, recorded, law not asserted there",
+  "status": "PASS"
+ },
+ "g7_tamper": {
+  "checks": 166035,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
