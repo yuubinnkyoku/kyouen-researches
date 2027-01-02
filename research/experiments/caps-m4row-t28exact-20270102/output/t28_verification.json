@@ -1,0 +1,136 @@
+{
+  "a0": 92,
+  "en_scan_base90": {
+    "55": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "20": 10,
+        "21": 9,
+        "22": 8,
+        "23": 7,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "56": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "21": 9,
+        "22": 8,
+        "23": 7,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "57": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "22": 8,
+        "23": 7,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "58": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "23": 7,
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "59": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "24": 6,
+        "25": 5,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "60": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "24": 2,
+        "25": 5,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "61": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "25": 3,
+        "26": 4,
+        "27": 3
+      }
+    },
+    "62": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "26": 4,
+        "27": 3
+      }
+    },
+    "63": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "27": 3
+      }
+    },
+    "64": {
+      "all_rows_pass": true,
+      "bad_rows": {}
+    }
+  },
+  "engine": "K8400..K8406 kit engine, fresh from-first-principles kit (no literal tables; all objects recomputed at run time; 95 published peek pins re-pinned in G5)",
+  "g1_reg": {
+    "checks": 1730,
+    "status": "PASS"
+  },
+  "g2_band": {
+    "board_zero_checks": 1122,
+    "checks": 204,
+    "status": "PASS"
+  },
+  "g3_ttpos": {
+    "c28_rows_certified": 28,
+    "checks": 3756,
+    "status": "PASS"
+  },
+  "g4_out": {
+    "checks": 3853,
+    "status": "PASS"
+  },
+  "g5_census": {
+    "checks": 1055,
+    "peek_pins": 95,
+    "status": "PASS"
+  },
+  "g5x_ext": {
+    "checks": 9966,
+    "status": "PASS"
+  },
+  "g6_small": {
+    "checks": 4095,
+    "slices": 63,
+    "status": "PASS"
+  },
+  "g7_dkx": {
+    "checks": 29691,
+    "status": "PASS"
+  },
+  "k": 28,
+  "n_exp": 64,
+  "statement": "for all integers a >= 29, v >= 0: d_28(0)|(a,v) = 0 iff 0 <= v <= (a-29)//28; strictly positive outside for a >= 35, with the six exception rows a=29..34 negative at v in {1,2}/{1} (w(28)=6, SECOND EVER)",
+  "status": "ALL PASS",
+  "theorem": "T28-EXACT"
+}
