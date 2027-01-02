@@ -24,7 +24,10 @@ artifacts:
   note: source hashで固定した4,775安全局面から構成した15 behavior、子・depth・witness・position_count。
 - path: research/experiments/misere-exception-signature-quotient-20270101/scripts/verify_quotient.py
   role: verifier
-  note: configuration・possible-X closure・context被覆・各contextの2代表witnessを再計算する証明書検査器。
+  note: configuration・possible-X closure・context被覆・各contextの2代表witnessを再計算し、審査済みtable hashのpinと失敗を明示する証明書検査器。
+- path: research/experiments/misere-exception-signature-quotient-20270101/scripts/verify_abstract_dp.py
+  role: verifier
+  note: 未知行を拒否し、LF canonical hashを必須、raw hashを審査済みCRLF/LFのいずれかにpinして補強計算を検査する。
 - path: research/experiments/misere-exception-signature-quotient-20270101/output/quotient_verification.json
   role: certificate
   note: 132,840 context、primary/alternative witnessを各132,840件、不一致0の結果。
@@ -32,7 +35,7 @@ artifacts:
   role: data
   note: size 1〜10の3,268,759 abstract multisetを照合した補強計算。証明本体は有限商帰納法である。
 scope: "SHA-256 0f80e0af49da7f2fba3792e8a3109fce0f89bf4ff80f0c1dc047262bec19c47e で固定した169例外型の任意の安全局面を成分とする任意有限disjunctive sum（空直和を含む）。他のゲーム・盤・禁止族は含まない。"
-evidence: "正準再帰behavior B(s)=(g,h,frozenset(B(t))) が15型に有限化されること、135/37/8 configurationsと132,840の実現可能なlocal contextの全被覆、各contextの2代表witnessでのcontext・現在値・子F集合の不一致0、depthの厳密減少と2つの終端baseを機械検査し、総残りdepthの帰納法でh=Fを閉じる。独立abstract DPの3,268,759 states・不一致0は補強証拠である。実装の独立性はゲームモデルの独立性を意味しない。"
+evidence: "正準再帰behavior B(s)=(g,h,frozenset(B(t))) が15型に有限化されること、135/37/8 configurationsと132,840の実現可能なlocal contextの全被覆、各contextの2代表witnessでのcontext・現在値・子F集合の不一致0、depthの厳密減少と2つの終端baseを機械検査し、総残りdepthの帰納法でh=Fを閉じる。独立abstract DPの3,268,759 states・不一致0は補強証拠である。tableと抽象出力は審査済みhashでpinし、未知の出力行は拒否する。実装の独立性はゲームモデルの独立性を意味しない。"
 ---
 
 # 例外型安全局面の有限直和に対するsignature公式

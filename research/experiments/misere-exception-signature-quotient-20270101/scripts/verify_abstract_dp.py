@@ -21,12 +21,17 @@ EXPECTED = {
     9: 817190,
     10: 1961256,
 }
+EXPECTED_RAW_SHA256 = "96ab0ac0af3d185dfbb904cd31062ba070b4105060fe4bd32b79e1306030afc7"
+EXPECTED_LF_CANONICAL_SHA256 = "387952dd3c31b6c3e9281f4768e8375a590be33c823acea7d845347b7cb491e2"
 
 
 def main() -> None:
     raw = (OUT / "abstract_dp.txt").read_bytes()
+    raw_sha256 = hashlib.sha256(raw).hexdigest()
+    lf_canonical_sha256 = hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()
     cases = {}
     mismatch_lines = []
+    unrecognized_lines = []
     for line in raw.decode("utf-8").splitlines():
         match = re.fullmatch(r"k=(\d+) states=(\d+) mismatches=(\d+)", line)
         if match:
@@ -35,7 +40,11 @@ def main() -> None:
             cases[k] = {"states": states, "mismatches": mismatches}
         elif line.startswith("MISMATCH"):
             mismatch_lines.append(line)
+        else:
+            unrecognized_lines.append(line)
     failures = []
+    if unrecognized_lines:
+        failures.append({"check": "unrecognized_lines", "actual": unrecognized_lines, "expected": []})
     if set(cases) != set(EXPECTED):
         failures.append({"check": "case_set", "actual": sorted(cases), "expected": sorted(EXPECTED)})
     for k, expected in EXPECTED.items():
@@ -47,10 +56,22 @@ def main() -> None:
             failures.append({"check": f"k={k}/mismatches", "actual": cases[k]["mismatches"], "expected": 0})
     if mismatch_lines:
         failures.append({"check": "mismatch_lines", "actual": mismatch_lines, "expected": []})
+    if raw_sha256 not in {EXPECTED_RAW_SHA256, EXPECTED_LF_CANONICAL_SHA256}:
+        failures.append({
+            "check": "raw_sha256",
+            "actual": raw_sha256,
+            "expected": sorted({EXPECTED_RAW_SHA256, EXPECTED_LF_CANONICAL_SHA256}),
+        })
+    if lf_canonical_sha256 != EXPECTED_LF_CANONICAL_SHA256:
+        failures.append({
+            "check": "lf_canonical_sha256",
+            "actual": lf_canonical_sha256,
+            "expected": EXPECTED_LF_CANONICAL_SHA256,
+        })
     report = {
         "all_pass": not failures,
-        "raw_sha256": hashlib.sha256(raw).hexdigest(),
-        "lf_canonical_sha256": hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest(),
+        "raw_sha256": raw_sha256,
+        "lf_canonical_sha256": lf_canonical_sha256,
         "cases": cases,
         "total_states": sum(case["states"] for case in cases.values()),
         "expected_total_states": sum(EXPECTED.values()),

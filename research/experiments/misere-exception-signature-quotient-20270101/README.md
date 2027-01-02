@@ -170,8 +170,10 @@ k=10 1,961,256
 
 合計 **3,268,759 states、不一致0**。生出力は `output/abstract_dp.txt`、
 事前登録した個数との照合は `output/abstract_verification.json`（`all_pass=true`）。
-同reportには生バイト列とLF canonical化したバイト列の両方のSHA-256を記録し、
-WindowsのCRLF出力もそのまま保存する。これは証明の補強であり、証明本体は上の有限商帰納法である。
+`verify_quotient.py` は審査済みtableのraw/LF SHA-256を `all_pass` にpinする。
+`verify_abstract_dp.py` は未知の出力行を拒否し、LF canonical SHA-256を必須、raw SHA-256を
+審査済みのCRLF/LFのいずれかにpinする。reportには両方のhashを記録し、WindowsのCRLF出力もそのまま保存する。
+これは証明の補強であり、証明本体は上の有限商帰納法である。
 
 ## 5. 再現
 
@@ -188,14 +190,17 @@ tmp_win=$tmp
 if command -v cygpath >/dev/null 2>&1; then tmp_win=$(cygpath -w "$tmp"); fi
 python "$Exp/scripts/emit_abstract_header.py" \
   "$Exp/output/behavior_table.json" "$tmp_win/abstract_behaviors.hpp"
-g++ -O3 -std=c++17 -Wall -Wextra -Werror -I"$tmp" \
-  "$Exp/scripts/abstract_dp.cpp" -o "$tmp/abstract_dp"
-"$tmp/abstract_dp" > "$Exp/output/abstract_dp.txt"
+g++ -O3 -std=c++17 -Wall -Wextra -Werror -I"$tmp_win" \
+  "$Exp/scripts/abstract_dp.cpp" -o "$tmp_win/abstract_dp.exe"
+"$tmp/abstract_dp.exe" > "$Exp/output/abstract_dp.txt"
 python "$Exp/scripts/verify_abstract_dp.py"
 rm -rf "$tmp"
 ```
 
 `build_behavior_table.py` はLFバイト列を明示して書き、再生成時も同じtable hashになる。
+`cygpath` があるGit Bash/MSYS2では、g++へ渡すinclude/output引数をWindowsパスに統一し、
+POSIXの `/tmp` をコンパイラへ渡さない。`cygpath` がない環境では従来のPOSIXパスへfallbackする。
+生成binaryの起動と出力redirectionだけGit Bash側のPOSIXパスを使う。
 C++のinclude headerはtemporary directoryに作り、repoには生成物を残さない。
 
 ## 6. 信頼境界

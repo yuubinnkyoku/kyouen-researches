@@ -11,6 +11,8 @@ from pathlib import Path
 
 EXP = Path(__file__).resolve().parents[1]
 OUT = EXP / "output"
+EXPECTED_TABLE_SHA256 = "94f265932b2966bec98aa1d7c5b7103b41e634dd559b270267074a693e5ef8ba"
+EXPECTED_TABLE_LF_CANONICAL_SHA256 = "94f265932b2966bec98aa1d7c5b7103b41e634dd559b270267074a693e5ef8ba"
 
 
 def mex(values) -> int:
@@ -38,6 +40,8 @@ def main() -> None:
     parser.add_argument("--output", type=Path, default=OUT / "quotient_verification.json")
     args = parser.parse_args()
     raw = args.table.read_bytes()
+    table_sha256 = hashlib.sha256(raw).hexdigest()
+    table_lf_canonical_sha256 = hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()
     document = json.loads(raw)
     rows = document["behaviors"]
     N = len(rows)
@@ -202,10 +206,23 @@ def main() -> None:
 
     primary_witnesses = check_witnesses(0)
     alternative_witnesses = check_witnesses(2)
+    if (table_sha256 != EXPECTED_TABLE_SHA256
+            or table_lf_canonical_sha256 != EXPECTED_TABLE_LF_CANONICAL_SHA256):
+        failures.append({
+            "check": "table_hash_pin",
+            "actual": {
+                "raw": table_sha256,
+                "lf_canonical": table_lf_canonical_sha256,
+            },
+            "expected": {
+                "raw": EXPECTED_TABLE_SHA256,
+                "lf_canonical": EXPECTED_TABLE_LF_CANONICAL_SHA256,
+            },
+        })
 
     report = {
-        "table_sha256": hashlib.sha256(raw).hexdigest(),
-        "table_lf_canonical_sha256": hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest(),
+        "table_sha256": table_sha256,
+        "table_lf_canonical_sha256": table_lf_canonical_sha256,
         "source_sha256": document["source_sha256"],
         "behavior_count": N,
         "behavior_position_count_total": sum(row["position_count"] for row in rows),
@@ -235,7 +252,9 @@ def main() -> None:
         },
     }
     report["all_pass"] = (
-        not failures and len(contexts) == 132840 and terminal_context_count == 2
+        table_sha256 == EXPECTED_TABLE_SHA256
+        and table_lf_canonical_sha256 == EXPECTED_TABLE_LF_CANONICAL_SHA256
+        and not failures and len(contexts) == 132840 and terminal_context_count == 2
         and primary_witnesses["checked"] == 132840
         and not primary_witnesses["context_mismatches"]
         and not primary_witnesses["current_mismatches"]
