@@ -1,0 +1,155 @@
+{
+ "kit": "caps-m4row-exitclass-law-20270102",
+ "status": "PASS",
+ "checks": 196315,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "p1_closed_form_anchor": {
+  "checks": 153532,
+  "law": "the class-law premises (family law closed forms t_{k-j,j} = c_j(k-j)(k-1)^{k-1}/(k^{k-j+1} D_j), j = 3..6) re-anchored to the blob-pinned engine: degree exactly j, support {0..j}, base-free ratio at base k+12 for every k = 9..60",
+  "status": "PASS"
+ },
+ "g1_ratio_identity": {
+  "checks": 154304,
+  "law": "R_{j-1}/R_j = 1 + Delta_j/(k c_j (k-j) D_{j-1}) EXACTLY (rational arithmetic, j = 3..6, k = 9..200), with Delta_j in both the definition form and the K8524 staircase-gap family form - so delta_j = A_{j-1} - A_j = log(1+Delta_j/(k c_j (k-j) D_{j-1}))/L > 0 by K8524",
+  "status": "PASS"
+ },
+ "g2_class_law": {
+  "checks": 156608,
+  "law": "N_{j-1}* - N_j* = floor(delta_j) + 1 - [{A_{j-1}} > {delta_j}] (hand proof, README; conditional on the closed forms + no-tie): echoed on j = 3..6, k = 9..200 with FULL match against the exact integer census and float margins >= 1e-6 (near-boundary cases within 100x margin: 1); N_j* = ceil(A_j) echoed everywhere",
+  "near_boundary_cases": 1,
+  "status": "PASS"
+ },
+ "g3_gap_finiteness": {
+  "checks": 176309,
+  "law": "gap (difference 2) forces delta_j >= 1 iff Q_j(k) = Delta_j(k)(k-1) - c_j k(k-j) D_{j-1}(k) >= 0 (exact).  Q_3 = -k^3+27k^2-4k+8, Q_4 = -k^4+48k^3+24k^2-5k+15, Q_5 = -k^5+88k^4+28k^3+35k^2-6k+24, Q_6 = -k^6+145k^5+40k^4+40k^3+48k^2-7k+35.  Hand proofs (README): Q_3 < 0 for k >= 27, Q_4 < 0 for k >= 49, Q_5 < 0 for k >= 89, Q_6 < 0 for k >= 164; machine: exact last gap-possible k = 26, 48, 88, 145 (scan 9..20000, hand proof covers the tail) - the K8526 gap tables are COMPLETE for k >= 9",
+  "frozen_Q": {
+   "3": [
+    8,
+    -4,
+    27,
+    -1
+   ],
+   "4": [
+    15,
+    -5,
+    24,
+    48,
+    -1
+   ],
+   "5": [
+    24,
+    -6,
+    35,
+    28,
+    88,
+    -1
+   ],
+   "6": [
+    35,
+    -7,
+    48,
+    40,
+    40,
+    145,
+    -1
+   ]
+  },
+  "hand_thresholds": {
+   "3": 27,
+   "4": 49,
+   "5": 89,
+   "6": 164
+  },
+  "last_gap_possible": {
+   "3": 26,
+   "4": 48,
+   "5": 88,
+   "6": 145
+  },
+  "status": "PASS"
+ },
+ "g4_complete_tables": {
+  "checks": 196303,
+  "law": "COMPLETE gap tables (k >= 9, conditional on the closed forms + no-tie; machine census k = 9..200 + G3 finiteness beyond): j=3 {9,14,18,23}, j=4 {10,17}, j=5 {9,10,11,13,16,24,28,33,52,58}, j=6 {9,10,11,12,14,15,25,31,35,44,51} - no further gaps EVER.  Equal ks recorded to k = 200: j=3 {52,58,97,123,129,138,160,198}, j=4 {102,111,139,159,169,176,186}, j=5 {158}, j=6 {} (data beyond k = 60: closed-form model extension, engine-verified only to k = 60).  NO double gaps: difference >= 3 forces delta_j >= 2 (exact polynomial Q2_j = (k-1)^2 Delta_j - (2k-1) k c_j (k-j) D_{j-1}); hand proofs (README): Q2_j < 0 for k >= 5/7/9/11 (j = 3/4/5/6), and the only Q2 >= 0 cases (j=6, k in {9,10}) have {A_5} > {delta_6} with margin - the trichotomy is EXACTLY three-valued for ALL k >= 9, j = 3..6 (hand-complete, conditional on the closed forms + no-tie)",
+  "census": {
+   "3": {
+    "gaps": [
+     9,
+     14,
+     18,
+     23
+    ],
+    "equals_to_200": [
+     52,
+     58,
+     97,
+     123,
+     129,
+     138,
+     160,
+     198
+    ]
+   },
+   "4": {
+    "gaps": [
+     10,
+     17
+    ],
+    "equals_to_200": [
+     102,
+     111,
+     139,
+     159,
+     169,
+     176,
+     186
+    ]
+   },
+   "5": {
+    "gaps": [
+     9,
+     10,
+     11,
+     13,
+     16,
+     24,
+     28,
+     33,
+     52,
+     58
+    ],
+    "equals_to_200": [
+     158
+    ]
+   },
+   "6": {
+    "gaps": [
+     9,
+     10,
+     11,
+     12,
+     14,
+     15,
+     25,
+     31,
+     35,
+     44,
+     51
+    ],
+    "equals_to_200": []
+   }
+  },
+  "status": "PASS"
+ },
+ "g5_tamper": {
+  "checks": 196315,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
