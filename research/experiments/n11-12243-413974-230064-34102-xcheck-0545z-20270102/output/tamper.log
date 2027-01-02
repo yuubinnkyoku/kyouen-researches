@@ -1,0 +1,82 @@
+=== T1: gate nodes 413974 (g2 nodes 6985070 -> 6985071) ===
+PASS G1 legal 230064=106
+PASS G2 230064 gate@15M 4/4 node-exact 7014309 result=2
+PASS G3 230064 third@15M pair-identical result=2 8321804/4358963
+PASS G5 230064 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 34102=111
+PASS G2 34102 gate@15M 4/4 node-exact 7028073 result=2
+PASS G3 34102 third@15M pair-identical result=2 8445375/4323431
+PASS G5 34102 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 413974=110
+FAIL G2 413974 gate@15M nodes ['6985070', '6985071'] != 6985070
+PASS G3 413974 third@15M pair-identical result=2 8320511/4339900
+FAIL G5 413974 gate field mismatch ['413974', '15000000', 'g2', 'replay', '0', '5', '110', '0', '15000000', '2', '6985071', '144', '1152921504606853120', '34359738369'] vs ['413974', '15000000', 'pp2', 'replay', '0', '5', '110', '0', '15000000', '2', '6985070', '94', '1152921504606853120', '34359738369']
+XCHECK VERIFY FAIL=2
+T1 exit=1
+=== T2: third result 34102 (X result 2 -> 1) ===
+PASS G1 legal 230064=106
+PASS G2 230064 gate@15M 4/4 node-exact 7014309 result=2
+PASS G3 230064 third@15M pair-identical result=2 8321804/4358963
+PASS G5 230064 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 34102=111
+PASS G2 34102 gate@15M 4/4 node-exact 7028073 result=2
+FAIL G3 34102 third not pair-identical [('1', '8445375', '4323431'), ('2', '8445375', '4323431')]
+FAIL G4 WIN third row 34102
+FAIL G5 34102 third field mismatch ['34102', '15000000', 'X', 'third', '34102', '5', '111', '111', '1', '8445375', '4323431', '109.57', '1152921504741066752', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=4251156', 'memoPower=22'] vs ['34102', '15000000', 'A', 'third', '34102', '5', '111', '111', '2', '8445375', '4323431', '60.28', '1152921504741066752', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=4251156', 'memoPower=22']
+PASS G1 legal 413974=110
+PASS G2 413974 gate@15M 4/4 node-exact 6985070 result=2
+PASS G3 413974 third@15M pair-identical result=2 8320511/4339900
+PASS G5 413974 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+XCHECK VERIFY FAIL=3
+T2 exit=1
+=== T3: legal derived 230064 (106 -> 105) ===
+FAIL G1 230064 legal derived=105 expected=106
+PASS G2 230064 gate@15M 4/4 node-exact 7014309 result=2
+PASS G3 230064 third@15M pair-identical result=2 8321804/4358963
+PASS G5 230064 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 34102=111
+PASS G2 34102 gate@15M 4/4 node-exact 7028073 result=2
+PASS G3 34102 third@15M pair-identical result=2 8445375/4323431
+PASS G5 34102 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 413974=110
+PASS G2 413974 gate@15M 4/4 node-exact 6985070 result=2
+PASS G3 413974 third@15M pair-identical result=2 8320511/4339900
+PASS G5 413974 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+XCHECK VERIFY FAIL=1
+T3 exit=1
+=== T4: published pp1 nodes 230064 (7014309 -> 7014310) ===
+PASS G1 legal 230064=106
+PASS G2 230064 gate@15M 4/4 node-exact 7014309 result=2
+PASS G3 230064 third@15M pair-identical result=2 8321804/4358963
+FAIL G5 230064 gate field mismatch ['230064', '15000000', 'g1', 'replay', '0', '5', '106', '0', '15000000', '2', '7014309', '148', '1441151880758560768', '34359738369'] vs ['230064', '15000000', 'pp1', 'replay', '0', '5', '106', '0', '15000000', '2', '7014310', '114', '1441151880758560768', '34359738369']
+PASS G1 legal 34102=111
+PASS G2 34102 gate@15M 4/4 node-exact 7028073 result=2
+PASS G3 34102 third@15M pair-identical result=2 8445375/4323431
+PASS G5 34102 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 413974=110
+PASS G2 413974 gate@15M 4/4 node-exact 6985070 result=2
+PASS G3 413974 third@15M pair-identical result=2 8320511/4339900
+PASS G5 413974 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+XCHECK VERIFY FAIL=1
+T4 exit=1
+=== restore check ===
+output/xcheck-gate-413974.txt: OK
+output/xcheck-third-34102.txt: OK
+output/legal-230064.txt: OK
+published/gate-230064.txt: OK
+RESTORE_CHECK_DONE
+=== clean rerun ===
+PASS G1 legal 230064=106
+PASS G2 230064 gate@15M 4/4 node-exact 7014309 result=2
+PASS G3 230064 third@15M pair-identical result=2 8321804/4358963
+PASS G5 230064 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 34102=111
+PASS G2 34102 gate@15M 4/4 node-exact 7028073 result=2
+PASS G3 34102 third@15M pair-identical result=2 8445375/4323431
+PASS G5 34102 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 413974=110
+PASS G2 413974 gate@15M 4/4 node-exact 6985070 result=2
+PASS G3 413974 third@15M pair-identical result=2 8320511/4339900
+PASS G5 413974 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+XCHECK VERIFY ALL GATES PASS (G1..G5, kids 230064 34102 413974)
+RERUN exit=0
