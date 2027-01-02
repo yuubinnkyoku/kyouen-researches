@@ -1,0 +1,45 @@
+{
+ "kit": "caps-m4row-enscan-threshold-k39-20270102-xcheck",
+ "xcheck": "caps-m4row-enscan-threshold-k39 (K8499, kit caps-m4row-enscan-threshold-k39-20270102)",
+ "xcheck_by": "independent long-term lane, 2027-01-02",
+ "x1_artifacts": {
+  "manifest_sha256": "3/3",
+  "t35_blob_sha": "match"
+ },
+ "x2_rerun": {
+  "byte_identical": true,
+  "md5": "d964c4c3f693da8d3d33e4c3fcca3b54"
+ },
+ "x3_a0": {
+  "a0_39": 142,
+  "a0_40": 146,
+  "note": "independent THRESH-FLIP power scan; agrees with K8500 xcheck X11 literals"
+ },
+ "x4_construction": {
+  "builders_match": 165,
+  "famP_famS": "39+39 rows exact",
+  "ncP_ncS_base140": "39+39 rows exact",
+  "independent_path": "Lagrange-interpolated Q + binomial substitution (no Q_of/subst_lin)"
+ },
+ "x5_tables": {
+  "model_table": "49/49 N exact match vs published dump",
+  "two_path_mismatches": 0,
+  "bad_entries": 792,
+  "first_pass": 103
+ },
+ "x6_census_anatomy": {
+  "jmax_census": "39/39 exact",
+  "anatomy": "exact (stalls/deviant/exits/gaps/dips)",
+  "f55": 12,
+  "solo_102": "{38:3}",
+  "g6_LP_LS": "LP > 38*LS, 361/354 bits"
+ },
+ "x7_tamper": {
+  "model_table_flip": "detected",
+  "a0_flip": "detected (independent a0 rescan disagrees)",
+  "jmax_flip": "detected",
+  "t35_blob_tamper": "detected (kit P0, exit 1)"
+ },
+ "checks": 26048,
+ "status": "ALL PASS"
+}
