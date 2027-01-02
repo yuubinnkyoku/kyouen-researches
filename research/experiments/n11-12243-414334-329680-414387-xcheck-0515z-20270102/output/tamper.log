@@ -1,0 +1,14 @@
+Tamper suite (fail-closed checks, sha256-verified restores):
+- T1 gate nodes 414334 (xcheck-gate-414334.txt 5565213->5565214):
+  first attempt was a NO-OP (the sed pattern anchored on a wall_s
+  value that does not occur in this sandbox's rows; verifier exit 0
+  with 0 FAIL correctly showed no tamper had been applied); retried
+  with a matching pattern: exit 1, 5 FAIL lines, restore
+  byte-identical.
+- T2 third result 329680 (X row result 2->1): exit 1, 3 FAIL lines,
+  restore byte-identical.
+- T3 legal derived 414387 (110->... 104->105): exit 1, 1 FAIL line,
+  restore byte-identical.
+- T4 published pp1 nodes 329680 (6004012->6004013): exit 1, 1 FAIL
+  line, restore byte-identical.
+- Clean rerun after all restores: ALL GATES PASS exit 0.
