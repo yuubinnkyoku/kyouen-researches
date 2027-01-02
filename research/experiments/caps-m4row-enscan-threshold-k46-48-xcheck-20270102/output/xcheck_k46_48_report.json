@@ -1,0 +1,70 @@
+{
+ "X1_artifacts": {
+  "manifest_sha256": "8/8",
+  "report_literals": "PASS (5 modes, a0/NEXP/base/first-pass)",
+  "t35_blob_sha": "match"
+ },
+ "X2_rerun": {
+  "bases46": "byte-identical (4491 checks)",
+  "k46": "byte-identical (8075 checks)",
+  "k47": "byte-identical (8402 checks)",
+  "k48": "byte-identical (8729 checks)",
+  "val39": "byte-identical (5896 checks)"
+ },
+ "X3_a0_independent": {
+  "a0_46": 175,
+  "a0_47": 180,
+  "a0_48": 184,
+  "note": "independent THRESH-FLIP power scan with minimality window; agrees with the published k46/k47/k48 reports"
+ },
+ "X4_construction_independent": {
+  "builder_spot_checks": 36,
+  "independent_path": "Lagrange-interpolated Q + binomial substitution (no Q_of/subst_lin); integrality require()-checked",
+  "per_k": {
+   "46": {
+    "a_values": [
+     58,
+     59,
+     103,
+     104,
+     175,
+     178
+    ],
+    "pairs_checked": 12
+   },
+   "47": {
+    "a_values": [
+     59,
+     60,
+     105,
+     106,
+     180,
+     183
+    ],
+    "pairs_checked": 12
+   },
+   "48": {
+    "a_values": [
+     60,
+     61,
+     107,
+     108,
+     184,
+     187
+    ],
+    "pairs_checked": 12
+   }
+  }
+ },
+ "X5_tamper": {
+  "T1_tampered_report_detected": true,
+  "T2_tampered_engine_fail_closed": true,
+  "T3_tampered_k39ref_fail_closed": true,
+  "restore_byte_identical": true
+ },
+ "checks": 3625,
+ "kit": "caps-m4row-enscan-threshold-k46-48-xcheck-20270102",
+ "lane": "0845z long-term lane, 2027-01-02",
+ "status": "ALL PASS",
+ "target": "caps-m4row-enscan-threshold-k46-48-20270102 (K8510 provisional, 891f124a)"
+}
