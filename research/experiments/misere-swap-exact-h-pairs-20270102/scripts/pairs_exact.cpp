@@ -144,6 +144,12 @@ int main(int argc, char** argv) {
         cerr << "cannot open output files\n";
         return 65;
     }
+    filesystem::remove(outdir / "run_metadata.json");
+    auto write_metadata = [&](double elapsed) {
+        ofstream metadata(outdir / "run_metadata.json", ios::trunc);
+        metadata << "{\"elapsed_seconds\":" << elapsed
+                 << ",\"wall_seconds_cap\":" << MAX_WALL_SECONDS << "}\n";
+    };
 
     vector<Family> families;
     vector<Component> components;
@@ -283,7 +289,6 @@ int main(int argc, char** argv) {
                     << ",\"sum_states\":" << total_states
                     << ",\"value_mismatch_count\":" << value_mismatches
                     << ",\"pn_mismatch_count\":" << pn_mismatches
-                    << ",\"elapsed_seconds\":" << elapsed
                     << ",\"caps\":{\"components\":" << MAX_COMPONENTS
                     << ",\"pairs\":" << MAX_PAIRS << ",\"sum_states\":" << MAX_SUM_STATES
                     << ",\"wall_seconds\":" << MAX_WALL_SECONDS << "}"
@@ -295,18 +300,20 @@ int main(int argc, char** argv) {
         summary_out.close();
         pair_out.close();
         component_out.close();
+        write_metadata(elapsed);
         if (pn_stop) return 3;
         return value_mismatches ? 1 : 0;
     } catch (const CapExceeded& cap) {
         double elapsed = chrono::duration<double>(chrono::steady_clock::now() - started).count();
         summary_out << "{\"complete\":false,\"status\":\"inconclusive\",\"reason\":\"" << cap.reason
-                    << "\",\"component_count\":" << components.size()
-                    << ",\"elapsed_seconds\":" << elapsed << "}\n";
+                    << "\",\"component_count\":" << components.size() << "}\n";
+        write_metadata(elapsed);
         cerr << "INCONCLUSIVE: " << cap.reason << "\n";
         return 2;
     } catch (const exception& error) {
         summary_out << "{\"complete\":false,\"status\":\"model_error\",\"reason\":\""
                     << error.what() << "\"}\n";
+        write_metadata(chrono::duration<double>(chrono::steady_clock::now() - started).count());
         cerr << "model error: " << error.what() << "\n";
         return 3;
     }

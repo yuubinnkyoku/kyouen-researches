@@ -2,6 +2,7 @@
 """Independently verify the exhaustive v<=4 exact-h pair census."""
 from __future__ import annotations
 
+from collections import Counter
 from functools import lru_cache
 import hashlib
 import json
@@ -126,6 +127,11 @@ def main() -> None:
     pn_mismatches = 0
     next_i, next_j = 0, 0
     eligible_v4 = []
+    h_histogram = Counter()
+    f_histogram = Counter()
+    actual_p_count = 0
+    big_or_has_a_pair_count = 0
+    has_a_pair_count = 0
     for index, (i, j, h_sum, stored_f) in enumerate(records):
         require((i, j) == (next_i, next_j), f"pair order at {index}: {(i, j)} != {(next_i, next_j)}")
         if not (0 <= i < len(components) and 0 <= j < len(components)):
@@ -141,6 +147,11 @@ def main() -> None:
         require(stored_f == expected_f, f"F mismatch at pair {index}")
         predicted_p = (x == 0) if big else (x == 1)
         actual_p = h_sum == 0
+        h_histogram[h_sum] += 1
+        f_histogram[stored_f] += 1
+        actual_p_count += actual_p
+        big_or_has_a_pair_count += big or has_a
+        has_a_pair_count += has_a
         value_mismatches += h_sum != stored_f
         pn_mismatches += predicted_p != actual_p
         if (i, j) in witness_pairs:
@@ -191,6 +202,13 @@ def main() -> None:
         "expected_pair_count": expected_pairs,
         "value_mismatch_count": value_mismatches,
         "pn_mismatch_count": pn_mismatches,
+        "h_histogram": dict(sorted(h_histogram.items())),
+        "F_histogram": dict(sorted(f_histogram.items())),
+        "actual_p_count": actual_p_count,
+        "actual_n_count": len(records) - actual_p_count,
+        "big_or_has_a_pair_count": big_or_has_a_pair_count,
+        "tau_pair_count": len(records) - big_or_has_a_pair_count,
+        "has_a_pair_count": has_a_pair_count,
         "dp_recomputations": len(selected),
         "dp_mismatch_indices": dp_mismatches,
         "random_seed": SEED,

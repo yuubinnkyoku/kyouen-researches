@@ -54,4 +54,41 @@ P/Nが一致しても `h` の値が一致するとは限らないため、両者
 
 ## 結果
 
-（主計算前。結果はこの節へ追記する。）
+事前登録した上限内で全ペアを完了した。`summary.json` は `complete=true`、`status=no_mismatch` である。
+
+- 族数: `1 / 2 / 9 / 114`（`v=1,2,3,4`）。成分数: **1,146**。
+- 順序なしペア: **657,231組**。直和DPの新規計算状態: **6,310,833**。
+- 正確な値の不一致 `h!=F`: **0**。K0319のP/N予測との不一致: **0**。
+- 実行時間はdeterministic certificateから `run_metadata.json` へ分離した。本記録は0.385147秒、独立再現は0.364545秒だった（性能主張ではなく記録）。
+
+独立Python verifierも `all_pass=true` だった。**1,973,802 checks** で、全成分・全ペア順序・全 `F`・P/N集計を照合し、`v<=3` の全ペアとseed `20270102` の `v=4` を含む200ペアを合わせた **2,091件** を別DPで再計算して不一致0だった。独立reviewの第三実装は、さらに全657,231ペアをbottom-up box DPで再計算し、`h`・`F`・P/Nの不一致0を確認した（この第三実装の証拠はreview recordであり、`verification.json` の2,091件とは別である）。
+
+全ペアの `h` と `F` の分布はともに `{0: 272245, 1: 271953, 2: 57950, 3: 55083}` で、P **272,245**・N **384,986** だった。`big or hasA` branchは **119,028**、`tau` branchは **538,203**、`hasA` は **0件** である。したがって、このdomainでは `hasA` clauseは未試験であり、結果の主張に含めない。
+
+artifactのSHA-256:
+
+- `components.bin`: `a0391b5f44fb99645368354af65d4e1c4da5416b7da0a6084ac3280272f9c3f5`
+- `pair_values.bin`: `a31344e570c1643d00ba6b473b0f5be65294f908fb39de73f94573564daca8cd`
+- `summary.json`: `6b05af211bb1a4130cca2cacfb9fb958c952c35d0502d3d7a1db78acd4751109`
+- `verification.json`: `138713efafd4d44b3edd4049df8bc4c5a88bd4935e0c3e0935922aef6a39cb03`
+
+実行時間を `run_metadata.json` へ分離したため、上の4ファイルは独立したtemp再現でもbyte-identicalだった。`run_metadata.json` だけが実行ごとに異なる想定で、deterministic certificateには含めない。
+
+上のhashは `.gitattributes` でbyte-preserveした公開blobに対するもので、stage blobのexportとfresh cloneでもverifier passを確認した。下の再現blockは主計算を `output/` へ再生成するため、C++ text modeによるJSON改行はhostに依存する。異OSでは公開blobの検証と再生成outputの比較を分け、再生成byte一致までは主張しない。
+
+これは事前登録どおり、**`v<=4` の全labeled family・全安全局面の順序なし2成分ペアにおける有限の完全corroboration** である。反例は見つからなかったが、3成分以上・`v>=5`・任意のhereditary placement gameへの一般定理ではない。なお、swap則を満たさない盤まで含めた無条件の一般化には、既存の2×6一石witness `(g,h)=(3,0)` という反例がある。本結果はその反例を上書きするものではなく、swap則が保証される有限範囲を確定したものである。
+
+### 再現
+
+repo rootで次を実行する。主計算の終了コード0は `no_mismatch` を意味する。
+
+```bash
+set -e
+Exp=research/experiments/misere-swap-exact-h-pairs-20270102
+tmp=$(mktemp -d)
+g++ -O3 -std=c++17 -Wall -Wextra -Werror \
+  "$Exp/scripts/pairs_exact.cpp" -o "$tmp/pairs_exact"
+"$tmp/pairs_exact" "$Exp/output"
+python "$Exp/scripts/verify_pairs.py"
+rm -rf "$tmp"
+```
