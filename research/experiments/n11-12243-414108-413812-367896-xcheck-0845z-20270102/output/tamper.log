@@ -14,5 +14,3 @@ T5 third result 367896: 2 -> 1 (WIN)
   FAIL G4 WIN third row 367896 (x2) -> G3+G4+G5 FAIL, G4 WIN detection exercised
 restore: 5/5 data files cmp-identical to pre-tamper backups
 clean rerun: exit=0 XCHECK VERIFY ALL GATES PASS (G1..G5, kids 367896 413812 414108)
-
-===END===
