@@ -1,0 +1,19 @@
+TAMPER T1 gate nodes 333227: exit 1, detected [FAIL G2 333227]
+TAMPER T2 third result 403328: exit 1, detected [FAIL G3 403328]
+TAMPER T3 legal derived 413366: exit 1, detected [FAIL G1 413366]
+TAMPER T4 published pp1 nodes 333227: exit 1, detected [FAIL G5 333227]
+TAMPER T5 third result 403328 WIN: exit 1, detected [FAIL G4 WIN third row 403328]
+--- restore check ---
+published restored identical
+restored OK xcheck-gate-333227.txt
+restored OK xcheck-gate-403328.txt
+restored OK xcheck-gate-413366.txt
+restored OK xcheck-third-333227.txt
+restored OK xcheck-third-403328.txt
+restored OK xcheck-third-413366.txt
+restored OK legal-333227.txt
+restored OK legal-403328.txt
+restored OK legal-413366.txt
+--- clean rerun ---
+CLEAN RERUN ALL PASS exit 0
+XCHECK VERIFY ALL GATES PASS (G1..G5, kids 333227 403328 413366)

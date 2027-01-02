@@ -1,0 +1,124 @@
+# Resume note: the 300s bash cap split this run into 5 driver
+# invocations (UNIT_START markers at 10:43:36Z, 10:48:29Z, 10:54:15Z, 10:59:36Z, 11:04:54Z).
+# The driver is resume-safe via skip-grep (existing legal/gate/third
+# rows are skipped on re-invocation), so repeated UNIT_START/
+# LEGAL_DONE lines are skip passes, not re-measurements. Every
+# measurement process ran exactly once fresh-cold: 21 processes total
+# (3 legal probes + 12 gate passes + 6 third runs), zero data loss,
+# gate files exactly 16 lines, third files exactly 2 rows, all
+# newline-terminated (machine-checked).
+UNIT_START 413366 10:43:36Z
+UNIT_START 403328 10:43:36Z
+UNIT_START 333227 10:43:36Z
+(node:2208) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2209) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL_DONE 413366 10:43:37Z
+LEGAL_DONE 403328 10:43:37Z
+(node:2210) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL_DONE 333227 10:43:37Z
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+(node:2243) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 403328 g1 done 10:46:09Z
+# forbidden quadruples: 95670
+(node:2255) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 333227 g1 done 10:46:29Z
+# forbidden quadruples: 95670
+(node:2235) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 413366 g1 done 10:46:38Z
+# forbidden quadruples: 95670
+UNIT_START 403328 10:48:29Z
+UNIT_START 413366 10:48:29Z
+UNIT_START 333227 10:48:29Z
+LEGAL_DONE 403328 10:48:29Z
+LEGAL_DONE 413366 10:48:29Z
+LEGAL_DONE 333227 10:48:29Z
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+(node:2343) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 413366 g2 done 10:50:54Z
+# forbidden quadruples: 95670
+(node:2345) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 403328 g2 done 10:51:13Z
+# forbidden quadruples: 95670
+(node:2341) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 333227 g2 done 10:51:53Z
+# forbidden quadruples: 95670
+UNIT_START 403328 10:54:15Z
+UNIT_START 413366 10:54:15Z
+UNIT_START 333227 10:54:15Z
+LEGAL_DONE 413366 10:54:15Z
+LEGAL_DONE 333227 10:54:15Z
+LEGAL_DONE 403328 10:54:15Z
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+(node:2467) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 403328 g3 done 10:56:39Z
+# forbidden quadruples: 95670
+(node:2469) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 333227 g3 done 10:57:17Z
+# forbidden quadruples: 95670
+(node:2471) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 413366 g3 done 10:57:19Z
+# forbidden quadruples: 95670
+UNIT_START 333227 10:59:36Z
+UNIT_START 413366 10:59:36Z
+UNIT_START 403328 10:59:36Z
+LEGAL_DONE 413366 10:59:36Z
+LEGAL_DONE 403328 10:59:36Z
+LEGAL_DONE 333227 10:59:36Z
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+(node:2599) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 333227 g4 done 11:02:03Z
+(node:2597) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 403328 g4 done 11:02:31Z
+(node:2600) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+GATE 413366 g4 done 11:02:48Z
+(node:2626) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 333227 X done 11:03:53Z
+(node:2637) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 403328 X done 11:04:24Z
+UNIT_START 333227 11:04:54Z
+UNIT_START 403328 11:04:54Z
+UNIT_START 413366 11:04:54Z
+LEGAL_DONE 403328 11:04:54Z
+LEGAL_DONE 413366 11:04:54Z
+LEGAL_DONE 333227 11:04:54Z
+(node:2752) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 413366 X done 11:06:42Z
+(node:2755) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 333227 Y done 11:06:48Z
+UNIT_END 333227 11:06:48Z
+(node:2756) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 403328 Y done 11:06:51Z
+UNIT_END 403328 11:06:51Z
+(node:2782) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+THIRD 413366 Y done 11:07:20Z
+UNIT_END 413366 11:07:20Z
+XCHECK_ALL_DONE 11:07:20Z
