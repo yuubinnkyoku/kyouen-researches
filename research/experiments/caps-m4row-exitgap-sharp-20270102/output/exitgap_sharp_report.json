@@ -1,0 +1,226 @@
+{
+ "kit": "caps-m4row-exitgap-sharp-20270102",
+ "status": "PASS",
+ "checks": 8004,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "g1_q2_closed_form": {
+  "checks": 202,
+  "law": "Q2_j = (k-1)Q_j - k^2 c_j(k-j)D_{j-1} (K8530) closes off EXPLICITLY for EVERY j >= 5: Q2_j(k) = -L k^{j+1} + M k^j + N k^{j-1} + (j-1)(j+2) (k^{j-2}+...+k^4) + j(j+2) k^3 - (j+1) k^2 + j(j+1) k - (j^2-1), L=(j^2+3j+4)/2, M=j(j+1)(2j+1)/2+j^2-3, N=(j-1)(-j^2+j+4)/2 (j=3,4 = K8527 frozen; collisions at small j).  Workhorse: (k-1)Q_j = -k^{j+1}+((j-1)L+1)k^j - A k^{j-1} + (j+2)k^3 - (j^2+3j+1)k^2 + (j^2+j)k + (1-j^2), A=j(j-1)(j+1)/2, ALL j >= 3.  Echo: Q2 identity j=5..40, (k-1)Q identity j=3..40, K8530 Q/Q2 re-echo j=3..40, Q2_10 = -67k^11+1252k^10-387k^9+108(k^8+...+k^4)+120k^3-11k^2+110k-99",
+  "status": "PASS"
+ },
+ "g2_q_sharp": {
+  "checks": 4033,
+  "law": "SHARP single-gap threshold (hand proof, ALL j >= 4): Q_j(k) < 0 for every k >= K(j) := (j(j+1)^2-2)/2 AND Q_j(K(j)-1) > 0, so the LAST k with Q_j >= 0 is EXACTLY K(j)-1 = (j(j+1)^2-4)/2.  Echo: negativity on [K(j),K(j)+100] and positivity at K(j)-1, j=4..40; j=4..12 equal the K8527/K8530 frozen last-gap-possible values (48, 88, 145, 222, 322, 448, 603, 790, 1012).  j=3 EXCEPTION: Q_3(23)=2032>0, last=26 (K8527), so j=3 keeps its own frozen bound",
+  "table": {
+   "4": {
+    "K_j": 49,
+    "last_gap_possible": 48
+   },
+   "5": {
+    "K_j": 89,
+    "last_gap_possible": 88
+   },
+   "6": {
+    "K_j": 146,
+    "last_gap_possible": 145
+   },
+   "7": {
+    "K_j": 223,
+    "last_gap_possible": 222
+   },
+   "8": {
+    "K_j": 323,
+    "last_gap_possible": 322
+   },
+   "9": {
+    "K_j": 449,
+    "last_gap_possible": 448
+   },
+   "10": {
+    "K_j": 604,
+    "last_gap_possible": 603
+   },
+   "11": {
+    "K_j": 791,
+    "last_gap_possible": 790
+   },
+   "12": {
+    "K_j": 1013,
+    "last_gap_possible": 1012
+   },
+   "13": {
+    "K_j": 1273,
+    "last_gap_possible": 1272
+   },
+   "14": {
+    "K_j": 1574,
+    "last_gap_possible": 1573
+   },
+   "15": {
+    "K_j": 1919,
+    "last_gap_possible": 1918
+   },
+   "16": {
+    "K_j": 2311,
+    "last_gap_possible": 2310
+   },
+   "17": {
+    "K_j": 2753,
+    "last_gap_possible": 2752
+   },
+   "18": {
+    "K_j": 3248,
+    "last_gap_possible": 3247
+   },
+   "19": {
+    "K_j": 3799,
+    "last_gap_possible": 3798
+   },
+   "20": {
+    "K_j": 4409,
+    "last_gap_possible": 4408
+   },
+   "21": {
+    "K_j": 5081,
+    "last_gap_possible": 5080
+   },
+   "22": {
+    "K_j": 5818,
+    "last_gap_possible": 5817
+   },
+   "23": {
+    "K_j": 6623,
+    "last_gap_possible": 6622
+   },
+   "24": {
+    "K_j": 7499,
+    "last_gap_possible": 7498
+   },
+   "25": {
+    "K_j": 8449,
+    "last_gap_possible": 8448
+   },
+   "26": {
+    "K_j": 9476,
+    "last_gap_possible": 9475
+   },
+   "27": {
+    "K_j": 10583,
+    "last_gap_possible": 10582
+   },
+   "28": {
+    "K_j": 11773,
+    "last_gap_possible": 11772
+   },
+   "29": {
+    "K_j": 13049,
+    "last_gap_possible": 13048
+   },
+   "30": {
+    "K_j": 14414,
+    "last_gap_possible": 14413
+   },
+   "31": {
+    "K_j": 15871,
+    "last_gap_possible": 15870
+   },
+   "32": {
+    "K_j": 17423,
+    "last_gap_possible": 17422
+   },
+   "33": {
+    "K_j": 19073,
+    "last_gap_possible": 19072
+   },
+   "34": {
+    "K_j": 20824,
+    "last_gap_possible": 20823
+   },
+   "35": {
+    "K_j": 22679,
+    "last_gap_possible": 22678
+   },
+   "36": {
+    "K_j": 24641,
+    "last_gap_possible": 24640
+   },
+   "37": {
+    "K_j": 26713,
+    "last_gap_possible": 26712
+   },
+   "38": {
+    "K_j": 28898,
+    "last_gap_possible": 28897
+   },
+   "39": {
+    "K_j": 31199,
+    "last_gap_possible": 31198
+   },
+   "40": {
+    "K_j": 33619,
+    "last_gap_possible": 33618
+   }
+  },
+  "j3_exception": {
+   "last": 26,
+   "Q3_23": 2032
+  },
+  "status": "PASS"
+ },
+ "g3_q2_sharp": {
+  "checks": 7992,
+  "law": "SHARP double-gap threshold (hand proof, ALL j >= 3): Q2_j(k) < 0 for every k >= 2j-1 AND Q2_j(2j-2) > 0, so the LAST k with Q2_j >= 0 is EXACTLY 2j-2.  Echo: negativity on [2j-1,2j+100], positivity at 2j-2, and full scan (2..5000) last = 2j-2, j=3..40; j=6..12 equal the K8527/K8530 frozen values; j=3..5 give 4, 6, 8 (BELOW the old scan start 9 - new).  Census: double-gap tables complete at 2j-2 (j=7: 12, j=8: 14, j=11: 20)",
+  "last_q2_possible": {
+   "3": 4,
+   "4": 6,
+   "5": 8,
+   "6": 10,
+   "7": 12,
+   "8": 14,
+   "9": 16,
+   "10": 18,
+   "11": 20,
+   "12": 22,
+   "13": 24,
+   "14": 26,
+   "15": 28,
+   "16": 30,
+   "17": 32,
+   "18": 34,
+   "19": 36,
+   "20": 38,
+   "21": 40,
+   "22": 42,
+   "23": 44,
+   "24": 46,
+   "25": 48,
+   "26": 50,
+   "27": 52,
+   "28": 54,
+   "29": 56,
+   "30": 58,
+   "31": 60,
+   "32": 62,
+   "33": 64,
+   "34": 66,
+   "35": 68,
+   "36": 70,
+   "37": 72,
+   "38": 74,
+   "39": 76,
+   "40": 78
+  },
+  "status": "PASS"
+ },
+ "g4_tamper": {
+  "checks": 8004,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
