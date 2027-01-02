@@ -1,0 +1,14 @@
+integer-radius-squared circles tested: 5004
+nonempty circles: 1447
+unordered chord pairs: 103404
+direct norm-N^2 product set checks (N<=120): 50
+max (directions,N,lattice points): (324, 32045, 64)
+1 points, directions, sum(m^2), histogram: (4, 4, 10, {1: 2, 2: 2})
+2 points, directions, sum(m^2), histogram: (4, 4, 10, {1: 2, 2: 2})
+5 points, directions, sum(m^2), histogram: (8, 12, 84, {1: 4, 2: 4, 4: 4})
+25 points, directions, sum(m^2), histogram: (12, 20, 270, {1: 4, 2: 4, 4: 8, 5: 2, 6: 2})
+65 points, directions, sum(m^2), histogram: (16, 36, 552, {1: 8, 2: 8, 4: 16, 8: 4})
+1105 points, directions, sum(m^2), histogram: (32, 108, 3408, {1: 16, 2: 16, 4: 48, 8: 24, 16: 4})
+71825 points, directions, sum(m^2), histogram: (72, 300, 34292, {1: 16, 2: 16, 4: 80, 5: 16, 6: 16, 8: 64, 12: 48, 16: 16, 17: 4, 18: 4, 24: 16, 36: 4})
+32045 points, directions, sum(m^2), histogram: (64, 324, 20640, {1: 32, 2: 32, 4: 128, 8: 96, 16: 32, 32: 4})
+PASS: Gaussian product bijection, multiplicity histogram, second moment, extrema
