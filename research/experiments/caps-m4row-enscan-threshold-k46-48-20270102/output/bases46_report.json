@@ -1,0 +1,306 @@
+{
+ "bases46": {
+  "canonical_base": 173,
+  "checks": 4491,
+  "lo_row_base_sweep": {
+   "100": 29,
+   "120": 28,
+   "140": 28,
+   "160": 27,
+   "173": 27,
+   "190": 27,
+   "200": 27,
+   "80": 30
+  },
+  "per_base": {
+   "100": {
+    "count_diffs": [
+     55,
+     56,
+     60,
+     61,
+     65,
+     69,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "110": {
+    "count_diffs": [
+     55,
+     56,
+     60,
+     61,
+     65,
+     69,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "120": {
+    "count_diffs": [
+     55,
+     56,
+     60,
+     65,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "130": {
+    "count_diffs": [
+     55,
+     56,
+     60,
+     65,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "135": {
+    "count_diffs": [
+     55,
+     56,
+     60,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "140": {
+    "count_diffs": [
+     55,
+     56,
+     60,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "145": {
+    "count_diffs": [
+     56,
+     60,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "150": {
+    "count_diffs": [
+     56,
+     60,
+     72,
+     84,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "155": {
+    "count_diffs": [
+     60,
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "160": {
+    "count_diffs": [
+     60,
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "165": {
+    "count_diffs": [
+     60,
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "168": {
+    "count_diffs": [
+     60,
+     72,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "170": {
+    "count_diffs": [
+     60
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "173": {
+    "count_diffs": [],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": true
+   },
+   "175": {
+    "count_diffs": [],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": true
+   },
+   "180": {
+    "count_diffs": [
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "185": {
+    "count_diffs": [
+     60,
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "190": {
+    "count_diffs": [
+     60,
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "200": {
+    "count_diffs": [
+     55,
+     60,
+     72,
+     84,
+     89
+    ],
+    "exits_equal_canonical": true,
+    "table_equal_canonical": false
+   },
+   "80": {
+    "count_diffs": [
+     55,
+     56,
+     57,
+     60,
+     61,
+     62,
+     65,
+     66,
+     69,
+     72,
+     73,
+     76,
+     79,
+     82,
+     84,
+     87,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   },
+   "90": {
+    "count_diffs": [
+     55,
+     56,
+     57,
+     60,
+     61,
+     65,
+     69,
+     72,
+     76,
+     79,
+     84,
+     87,
+     89,
+     119
+    ],
+    "exits_equal_canonical": false,
+    "table_equal_canonical": false
+   }
+  },
+  "plateau_in_sweep": [
+   173,
+   175
+  ],
+  "status": "PASS",
+  "sweep": [
+   80,
+   90,
+   100,
+   110,
+   120,
+   130,
+   135,
+   140,
+   145,
+   150,
+   155,
+   160,
+   165,
+   168,
+   170,
+   173,
+   175,
+   180,
+   185,
+   190,
+   200
+  ]
+ },
+ "checks": 4491,
+ "kit": "caps-m4row-enscan-threshold-k46-48-20270102",
+ "mode": "bases46",
+ "p0_provenance": {
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "checks": 2,
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "status": "PASS"
+}
