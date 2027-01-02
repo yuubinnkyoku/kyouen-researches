@@ -1,0 +1,47 @@
+{
+ "all_pass": true,
+ "constraint": "published verify_t27exact.py is 1,160,994 bytes (> connector ~1MiB limit): verifier rerun NOT possible; script sha256 1126c023... recorded as published-but-unverified; README and output json sha256-verified against the MANIFEST",
+ "engine_consumed_from": "caps-m4row-t2829exact-xcheck-20270102 (commit 43d3a117)",
+ "failures": [],
+ "layers": {
+  "A_engine_objects": "Q27/T-FACTOR, TT-POS-T27 (C27_i minimal bases), G27-POS (S27/E88 Taylor at 88), N=61 vs N=60 at 87, PAIR/bracket",
+  "B_peek_pins": "k=27 (15) + k=28..32 (16 each, incl. (28,36,2) first computed in K8481)",
+  "C_theorem_literals": "exceptions, clean pin, a0(27)=88, B27, bands, slices, regime-ii",
+  "D_finite_core": "TT-POS grid, census [28,88)x[0,150], identities, drift 61 rows, window, cleanliness"
+ },
+ "published_kit": "caps-m4row-t27exact-20270101 (K8481)",
+ "report": {
+  "C27_min_bases": [
+   6,
+   13,
+   20,
+   22,
+   24,
+   25,
+   25,
+   26,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   27,
+   28,
+   28,
+   28,
+   28,
+   28,
+   28,
+   29,
+   29,
+   29,
+   29,
+   29
+  ],
+  "E88_S88_strictly_positive": true
+ },
+ "total_checks": 25781,
+ "xcheck_kit": "caps-m4row-t27exact-xcheck-20270102"
+}
