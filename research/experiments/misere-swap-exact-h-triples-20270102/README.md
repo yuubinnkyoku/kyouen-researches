@@ -60,4 +60,41 @@ P/Nが一致しても `h` の値が一致するとは限らないため、両者
 
 ## 結果
 
-計算前のため、結果・artifact hash・実行時間はまだ記録しない。計算と独立検証後にこの節だけを追記する。事前登録した列挙・上限・判定規則は結果を見て変更しない。
+preregistrationはcommit `440cc9b559b7cd24eb3dcf3797f7eae9549c3c69` で計算前にpush済みである。主計算は終了コード0、`complete=true`、`status=no_mismatch` だった。
+
+- 族数: `1 / 2 / 9`（`v=1,2,3`）。成分数: **61**。
+- 順序なし三つ組: **39,711組**。DP訪問状態: **580,666** で、事前calibrationの `expected_sum_states` と一致した。
+- 正確な値の不一致 `h!=F`: **0**。K0319のP/N予測との不一致: **0**。
+- 主計算の記録上の実行時間は0.0450089秒だった（性能主張ではなくrun metadata）。
+
+独立Python verifierも終了コード0、`all_pass=true` だった。**158,868 checks** で、全成分・全三つ組の順序・`F`・P/N・分布を照合し、標本ではなく **全39,711組** を別DPで再計算した。`dp_recomputations=39711`、`dp_states=580666`、`primary_sum_states=580666`、DP不一致0である。
+
+全三つ組の `h` と `F` の分布はともに `{0: 17232, 1: 17336, 2: 2632, 3: 2511}` で、P **17,232**・N **22,479** だった。`big or hasA` branchは **5,491**、`tau` branchは **34,220**、`hasA` は **0件** である。したがって、このdomainでは `hasA` clauseは未試験であり、結果の主張に含めない。
+
+deterministic artifactのSHA-256:
+
+- `components.bin`: `de4c8d09beb7987e7d2d14aebda1e28176c990b1b25b22956edcf35e3606927d`
+- `triple_values.bin`: `968e7ccb2bf7cf462208f92cfaa6391b963100889fbde6a29c167595da2c3c41`
+- `summary.json`: `bff79374b7bda0c56c8e53819f87638676aa11899a4f0902b13272f2d19e2f3d`
+- `verification.json`: `3401420eb43fb8294c8f68594182168ff54b8e148c979801bf940a7b5cbfa293`
+
+2回の独立したfresh reproductionでも、上の4ファイルはrepoおよび相互にbyte-identicalだった。`run_metadata.json` だけが実行ごとに異なり、2回の記録は0.04474秒と0.0494948秒だった。JSONはLF bytesを明示しているが、異OSでの再現は未試験である。
+
+tempでのmutation controlsも事前登録した経路を確認した。三つ組record 0の `h` byte（offset 6）の反転はverifier終了1、主計算の `MAX_SUM_STATES=1` は終了2で部分count/witnessを保持し旧reportを削除、verifierの状態capは終了2の `INCONCLUSIVE`、`EXPECTED_SUM_STATES=1` の意図的な不一致は終了3でobserved 580,666・expected 1・39,711組をsummaryに記録した。
+
+これは事前登録どおり、**`v<=3` の全labeled family・全安全局面の順序なし3成分39,711組における有限の完全corroboration** である。4成分以上・`v>=4`・任意のhereditary placement gameへの一般定理ではない。既存の2×6一石witness `(g,h)=(3,0)` が示す、swap則を満たさない盤まで含めた一般化への反例も上書きしない。
+
+### 再現
+
+repo rootで次を実行する。主計算の終了コード0は `no_mismatch` を意味し、`run_metadata.json` の実行時間だけが更新される。
+
+```bash
+set -e
+Exp=research/experiments/misere-swap-exact-h-triples-20270102
+tmp=$(mktemp -d)
+g++ -O3 -std=c++17 -Wall -Wextra -Werror \
+  "$Exp/scripts/triples_exact.cpp" -o "$tmp/triples_exact"
+"$tmp/triples_exact" "$Exp/output"
+python "$Exp/scripts/verify_triples.py"
+rm -rf "$tmp"
+```
