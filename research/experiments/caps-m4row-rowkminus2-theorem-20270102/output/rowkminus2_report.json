@@ -1,0 +1,303 @@
+{
+ "kit": "caps-m4row-rowkminus2-theorem-20270102",
+ "status": "PASS",
+ "checks": 195967,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "g1_lemmaB": {
+  "checks": 530,
+  "points": 176,
+  "closed_form": "t^{t-1}(t-1)(-2a^2+5at-29t+62)/2",
+  "t_range": "2..45",
+  "status": "PASS"
+ },
+ "g2_families": {
+  "checks": 9474,
+  "points": 172,
+  "k_range": "3..45",
+  "degree_in_a": 2,
+  "status": "PASS"
+ },
+ "g3_tie_top": {
+  "checks": 75869,
+  "points": 210,
+  "t_top2": "2(k-2)(k-1)^{k-1}/((2k+1)k^{k-1})",
+  "t_top2_lt_mu_k": "proved: ratio 2k(k-2)/((2k+1)(k-1)) < 1",
+  "k_range": "4..45",
+  "bases_per_k": 5,
+  "t_top2_floats": {
+   "4": 0.1875,
+   "11": 0.3017295308578944,
+   "18": 0.3273009990361307,
+   "25": 0.3386080264597394,
+   "32": 0.3449856850482024,
+   "39": 0.34908101725560436
+  },
+  "status": "PASS"
+ },
+ "g4_support": {
+  "checks": 75869,
+  "law": "ncP[k-2] and ncS[k-2] have support exactly {0,1,2} at every base",
+  "k_range": "4..45",
+  "bases_per_k": 5,
+  "status": "PASS"
+ },
+ "g5_dominance": {
+  "checks": 142600,
+  "points": 252,
+  "t2_gt_t1": "iff k >= 4 (base-free; sign of k^3+14k^2-79k+64)",
+  "t1_gt_t0": "iff g(k,B) < 0 (explicit quadratic in B)",
+  "B0_per_k": {
+   "4": 14,
+   "11": 12,
+   "18": 19,
+   "25": 26,
+   "32": 33,
+   "39": 40
+  },
+  "B0_max_k4_45": 46,
+  "status": "PASS"
+ },
+ "g6_notie": {
+  "checks": 143020,
+  "law": "r(N) = t_{k-2,2} has no solutions (gcd hand proof; machine-checked around N2)",
+  "k_range": "3..45",
+  "crossing": "r(N2-1) < t2 asserted for k >= 5 (N2 >= 2); k=3,4 have N2=1 with r(1) > t2 (row k-2 above t2 for all N >= 1)",
+  "status": "PASS"
+ },
+ "g7_exit_law": {
+  "checks": 195960,
+  "law": "row k-2 fails exactly on N < N2(k) (canonical bases, k=28..45); count exactly 4 on the failing range; the pure {k-1:3} segment is [N2(k), NEXP-1]",
+  "per_k": {
+   "28": {
+    "a0": 92,
+    "nexp": 64,
+    "exit_kminus2": 63,
+    "N2": 63,
+    "pure_segment": [
+     63,
+     63
+    ],
+    "pure_len": 1
+   },
+   "29": {
+    "a0": 96,
+    "nexp": 67,
+    "exit_kminus2": 66,
+    "N2": 66,
+    "pure_segment": [
+     66,
+     66
+    ],
+    "pure_len": 1
+   },
+   "30": {
+    "a0": 101,
+    "nexp": 71,
+    "exit_kminus2": 69,
+    "N2": 69,
+    "pure_segment": [
+     69,
+     70
+    ],
+    "pure_len": 2
+   },
+   "31": {
+    "a0": 105,
+    "nexp": 74,
+    "exit_kminus2": 73,
+    "N2": 73,
+    "pure_segment": [
+     73,
+     73
+    ],
+    "pure_len": 1
+   },
+   "32": {
+    "a0": 110,
+    "nexp": 78,
+    "exit_kminus2": 76,
+    "N2": 76,
+    "pure_segment": [
+     76,
+     77
+    ],
+    "pure_len": 2
+   },
+   "33": {
+    "a0": 114,
+    "nexp": 81,
+    "exit_kminus2": 80,
+    "N2": 80,
+    "pure_segment": [
+     80,
+     80
+    ],
+    "pure_len": 1
+   },
+   "34": {
+    "a0": 119,
+    "nexp": 85,
+    "exit_kminus2": 83,
+    "N2": 83,
+    "pure_segment": [
+     83,
+     84
+    ],
+    "pure_len": 2
+   },
+   "35": {
+    "a0": 123,
+    "nexp": 88,
+    "exit_kminus2": 87,
+    "N2": 87,
+    "pure_segment": [
+     87,
+     87
+    ],
+    "pure_len": 1
+   },
+   "36": {
+    "a0": 128,
+    "nexp": 92,
+    "exit_kminus2": 90,
+    "N2": 90,
+    "pure_segment": [
+     90,
+     91
+    ],
+    "pure_len": 2
+   },
+   "37": {
+    "a0": 132,
+    "nexp": 95,
+    "exit_kminus2": 94,
+    "N2": 94,
+    "pure_segment": [
+     94,
+     94
+    ],
+    "pure_len": 1
+   },
+   "38": {
+    "a0": 137,
+    "nexp": 99,
+    "exit_kminus2": 97,
+    "N2": 97,
+    "pure_segment": [
+     97,
+     98
+    ],
+    "pure_len": 2
+   },
+   "39": {
+    "a0": 142,
+    "nexp": 103,
+    "exit_kminus2": 101,
+    "N2": 101,
+    "pure_segment": [
+     101,
+     102
+    ],
+    "pure_len": 2
+   },
+   "40": {
+    "a0": 146,
+    "nexp": 106,
+    "exit_kminus2": 105,
+    "N2": 105,
+    "pure_segment": [
+     105,
+     105
+    ],
+    "pure_len": 1
+   },
+   "41": {
+    "a0": 151,
+    "nexp": 110,
+    "exit_kminus2": 108,
+    "N2": 108,
+    "pure_segment": [
+     108,
+     109
+    ],
+    "pure_len": 2
+   },
+   "42": {
+    "a0": 156,
+    "nexp": 114,
+    "exit_kminus2": 112,
+    "N2": 112,
+    "pure_segment": [
+     112,
+     113
+    ],
+    "pure_len": 2
+   },
+   "43": {
+    "a0": 160,
+    "nexp": 117,
+    "exit_kminus2": 116,
+    "N2": 116,
+    "pure_segment": [
+     116,
+     116
+    ],
+    "pure_len": 1
+   },
+   "44": {
+    "a0": 165,
+    "nexp": 121,
+    "exit_kminus2": 120,
+    "N2": 120,
+    "pure_segment": [
+     120,
+     120
+    ],
+    "pure_len": 1
+   },
+   "45": {
+    "a0": 170,
+    "nexp": 125,
+    "exit_kminus2": 123,
+    "N2": 123,
+    "pure_segment": [
+     123,
+     124
+    ],
+    "pure_len": 2
+   }
+  },
+  "pure_len_series_k28_45": [
+   1,
+   1,
+   2,
+   1,
+   2,
+   1,
+   2,
+   1,
+   2,
+   1,
+   2,
+   2,
+   1,
+   2,
+   2,
+   1,
+   1,
+   2
+  ],
+  "status": "PASS"
+ },
+ "g8_tamper": {
+  "checks": 195967,
+  "mutations": 7,
+  "detected": 7,
+  "status": "PASS"
+ }
+}
