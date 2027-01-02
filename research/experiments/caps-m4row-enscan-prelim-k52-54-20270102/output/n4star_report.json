@@ -1,0 +1,75 @@
+{
+ "checks": 39,
+ "kit": "caps-m4row-enscan-prelim-k49-51-20270102",
+ "mode": "n4star",
+ "n4star_crosscheck_46_54": {
+  "checks": 39,
+  "law": "K8508 E2: row k-4 table exit == N4*(k) closed form",
+  "matches": 9,
+  "prior_verification": "k=9..45 canonical census 37/37 (K8508) + k=46..48 (K8510)",
+  "rows": [
+   {
+    "k": 46,
+    "match": true,
+    "n4star_closed_form": 125,
+    "row_k4_table_exit": 125
+   },
+   {
+    "k": 47,
+    "match": true,
+    "n4star_closed_form": 129,
+    "row_k4_table_exit": 129
+   },
+   {
+    "k": 48,
+    "match": true,
+    "n4star_closed_form": 133,
+    "row_k4_table_exit": 133
+   },
+   {
+    "k": 49,
+    "match": true,
+    "n4star_closed_form": 137,
+    "row_k4_table_exit": 137
+   },
+   {
+    "k": 50,
+    "match": true,
+    "n4star_closed_form": 141,
+    "row_k4_table_exit": 141
+   },
+   {
+    "k": 51,
+    "match": true,
+    "n4star_closed_form": 145,
+    "row_k4_table_exit": 145
+   },
+   {
+    "k": 52,
+    "match": true,
+    "n4star_closed_form": 149,
+    "row_k4_table_exit": 149
+   },
+   {
+    "k": 53,
+    "match": true,
+    "n4star_closed_form": 152,
+    "row_k4_table_exit": 152
+   },
+   {
+    "k": 54,
+    "match": true,
+    "n4star_closed_form": 156,
+    "row_k4_table_exit": 156
+   }
+  ],
+  "status": "PASS"
+ },
+ "p0_provenance": {
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "checks": 2,
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "status": "PASS"
+}
