@@ -96,7 +96,10 @@ kits should include d_k(k+1,3)") is implemented here.
   items); this session's exact integer checks agree.
 - NEXP expected 78 = a0(32)-32 (matching the long-term lane's
   NEXP prediction); band-2 slices below base 110:
-  a=98..109, TWELVE (band_32 = (a-33)//32).
+  a=97..109, THIRTEEN (band_32 = (a-33)//32; erratum
+  2027-01-02: originally published as 98..109/TWELVE, off by
+  one - band(32,97) = (97-33)//32 = 2, so 97 is a band-2
+  slice).
 - w(32) = 7 per the bandwidth law floor(93/13) = 7 - the
   six-row era ends at k=31.  Outlook scan (finite): k=32..34
   shape is 3-neg at k+1, 2-neg at k+2..k+4, single-negative at

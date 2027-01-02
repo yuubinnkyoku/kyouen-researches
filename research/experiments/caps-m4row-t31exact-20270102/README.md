@@ -205,8 +205,10 @@ items for T32: a0(32) = 110 (exact integer check run in this
 session: A=109 fails cond2, A=110 holds both; concurrently
 published as a dedicated confirmation kit by the 0130z
 long-term lane, commit 5c54cac8), NEXP expected 78 =
-a0(32)-32, band-2 slices below base 110 will be a=98..109
-(band_32 = (a-33)//32, TWELVE slices), w(32) = 7 (bandwidth law
+a0(32)-32, band-2 slices below base 110 will be a=97..109
+(band_32 = (a-33)//32, THIRTEEN slices; corrected 2027-01-02
+from an erratum: the originally published forecast said
+98..109/TWELVE, off by one), w(32) = 7 (bandwidth law
 floor(93/13) = 7 - the six-row era ends, per this session's
 outlook scan the shape is 3-neg at k+1, 2-neg at k+2..k+4,
 single at k+5..k+7, clean at k+8), and a0(33) = 114 (A=113
