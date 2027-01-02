@@ -1,0 +1,51 @@
+{
+ "kit": "caps-m4row-taylor-audit-20270102-xcheck",
+ "xcheck": "caps-m4row-taylor-audit (K8502, kit caps-m4row-taylor-audit-20270102)",
+ "xcheck_by": "independent long-term lane, 2027-01-02",
+ "x1_artifacts": {
+  "manifest_sha256": "3/3",
+  "t35_blob_sha": "match"
+ },
+ "x2_rerun": {
+  "byte_identical": true,
+  "md5": "2dabcff1457c187daac0b97310126b60"
+ },
+ "x3_bug": {
+  "published_taylor": [
+   "5",
+   "34/3",
+   "4",
+   "1/3"
+  ],
+  "published_eval_w1": "62/3",
+  "correct_taylor": [
+   "5",
+   "17/3",
+   "2",
+   "1/3"
+  ],
+  "bug_identity": "published newton_to_taylor == S2/j! conversion (exact, 7 lists)",
+  "s1_selftest": "values reproduced at w=0..n-1, newton_eval agreement w=0..5"
+ },
+ "x4_certificates": {
+  "certificates": 193,
+  "verdicts_mins": "193/193 exact match (nonneg flag + min string)"
+ },
+ "x4b_d35_spot": {
+  "d35_spot_checks": 26,
+  "engine": "NumL integer-range products (T35 xcheck lineage)"
+ },
+ "x5_summary": {
+  "status": "PASS",
+  "total": 193,
+  "negative": 0
+ },
+ "x6_tamper": {
+  "min_negate": "detected",
+  "flag_flip": "detected",
+  "demo_taylor_tamper": "detected",
+  "t35_blob_tamper": "detected (published P0, exit 1)"
+ },
+ "checks": 979,
+ "status": "ALL PASS"
+}
