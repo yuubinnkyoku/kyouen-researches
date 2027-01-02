@@ -1,0 +1,393 @@
+{
+ "kit": "caps-m4row-rowkminus4-exit-20270102",
+ "status": "PASS",
+ "checks": 11185,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "g1_b0inc4": {
+  "checks": 4977,
+  "points": 4938,
+  "law": "t_0 < t_1 < t_2 < t_3 < t_4 from B0inc4(k) upward (k = 9..45, verified to B = 200); t_4 > t_3 is base-free for k >= 9 (K8507 D3')",
+  "B0inc4": {
+   "9": 129,
+   "10": 57,
+   "11": 43,
+   "12": 38,
+   "13": 37,
+   "14": 37,
+   "15": 38,
+   "16": 39,
+   "17": 40,
+   "18": 42,
+   "19": 44,
+   "20": 46,
+   "21": 48,
+   "22": 50,
+   "23": 52,
+   "24": 54,
+   "25": 57,
+   "26": 59,
+   "27": 61,
+   "28": 64,
+   "29": 66,
+   "30": 69,
+   "31": 71,
+   "32": 74,
+   "33": 76,
+   "34": 78,
+   "35": 81,
+   "36": 83,
+   "37": 86,
+   "38": 89,
+   "39": 91,
+   "40": 94,
+   "41": 96,
+   "42": 99,
+   "43": 101,
+   "44": 104,
+   "45": 106
+  },
+  "status": "PASS"
+ },
+ "g2_exit_law": {
+  "checks": 8000,
+  "law": "canonical bases (a0-2): exit == N4* for all k=15..45 (31/31, theorem instances: canonical >= B0inc4); count exactly 6 on the failing range except k=24 (dip {47:2}) and k=28 (dip {60:2}), both single last-step dips at N=N4*-1 with count 2 (r(N4*-1) in (t_2, t_3))",
+  "per_k": {
+   "15": {
+    "a0": 40,
+    "base": 38,
+    "N4star": 21,
+    "exit": 21,
+    "count6_all": true,
+    "dips": {}
+   },
+   "16": {
+    "a0": 43,
+    "base": 41,
+    "N4star": 24,
+    "exit": 24,
+    "count6_all": true,
+    "dips": {}
+   },
+   "17": {
+    "a0": 47,
+    "base": 45,
+    "N4star": 26,
+    "exit": 26,
+    "count6_all": true,
+    "dips": {}
+   },
+   "18": {
+    "a0": 51,
+    "base": 49,
+    "N4star": 29,
+    "exit": 29,
+    "count6_all": true,
+    "dips": {}
+   },
+   "19": {
+    "a0": 55,
+    "base": 53,
+    "N4star": 32,
+    "exit": 32,
+    "count6_all": true,
+    "dips": {}
+   },
+   "20": {
+    "a0": 59,
+    "base": 57,
+    "N4star": 35,
+    "exit": 35,
+    "count6_all": true,
+    "dips": {}
+   },
+   "21": {
+    "a0": 63,
+    "base": 61,
+    "N4star": 38,
+    "exit": 38,
+    "count6_all": true,
+    "dips": {}
+   },
+   "22": {
+    "a0": 67,
+    "base": 65,
+    "N4star": 41,
+    "exit": 41,
+    "count6_all": true,
+    "dips": {}
+   },
+   "23": {
+    "a0": 71,
+    "base": 69,
+    "N4star": 44,
+    "exit": 44,
+    "count6_all": true,
+    "dips": {}
+   },
+   "24": {
+    "a0": 75,
+    "base": 73,
+    "N4star": 48,
+    "exit": 48,
+    "count6_all": false,
+    "dips": {
+     "47": 2
+    }
+   },
+   "25": {
+    "a0": 79,
+    "base": 77,
+    "N4star": 51,
+    "exit": 51,
+    "count6_all": true,
+    "dips": {}
+   },
+   "26": {
+    "a0": 84,
+    "base": 82,
+    "N4star": 54,
+    "exit": 54,
+    "count6_all": true,
+    "dips": {}
+   },
+   "27": {
+    "a0": 88,
+    "base": 86,
+    "N4star": 57,
+    "exit": 57,
+    "count6_all": true,
+    "dips": {}
+   },
+   "28": {
+    "a0": 92,
+    "base": 90,
+    "N4star": 61,
+    "exit": 61,
+    "count6_all": false,
+    "dips": {
+     "60": 2
+    }
+   },
+   "29": {
+    "a0": 96,
+    "base": 94,
+    "N4star": 64,
+    "exit": 64,
+    "count6_all": true,
+    "dips": {}
+   },
+   "30": {
+    "a0": 101,
+    "base": 99,
+    "N4star": 67,
+    "exit": 67,
+    "count6_all": true,
+    "dips": {}
+   },
+   "31": {
+    "a0": 105,
+    "base": 103,
+    "N4star": 71,
+    "exit": 71,
+    "count6_all": true,
+    "dips": {}
+   },
+   "32": {
+    "a0": 110,
+    "base": 108,
+    "N4star": 74,
+    "exit": 74,
+    "count6_all": true,
+    "dips": {}
+   },
+   "33": {
+    "a0": 114,
+    "base": 112,
+    "N4star": 78,
+    "exit": 78,
+    "count6_all": true,
+    "dips": {}
+   },
+   "34": {
+    "a0": 119,
+    "base": 117,
+    "N4star": 81,
+    "exit": 81,
+    "count6_all": true,
+    "dips": {}
+   },
+   "35": {
+    "a0": 123,
+    "base": 121,
+    "N4star": 85,
+    "exit": 85,
+    "count6_all": true,
+    "dips": {}
+   },
+   "36": {
+    "a0": 128,
+    "base": 126,
+    "N4star": 88,
+    "exit": 88,
+    "count6_all": true,
+    "dips": {}
+   },
+   "37": {
+    "a0": 132,
+    "base": 130,
+    "N4star": 92,
+    "exit": 92,
+    "count6_all": true,
+    "dips": {}
+   },
+   "38": {
+    "a0": 137,
+    "base": 135,
+    "N4star": 95,
+    "exit": 95,
+    "count6_all": true,
+    "dips": {}
+   },
+   "39": {
+    "a0": 142,
+    "base": 140,
+    "N4star": 99,
+    "exit": 99,
+    "count6_all": true,
+    "dips": {}
+   },
+   "40": {
+    "a0": 146,
+    "base": 144,
+    "N4star": 103,
+    "exit": 103,
+    "count6_all": true,
+    "dips": {}
+   },
+   "41": {
+    "a0": 151,
+    "base": 149,
+    "N4star": 106,
+    "exit": 106,
+    "count6_all": true,
+    "dips": {}
+   },
+   "42": {
+    "a0": 156,
+    "base": 154,
+    "N4star": 110,
+    "exit": 110,
+    "count6_all": true,
+    "dips": {}
+   },
+   "43": {
+    "a0": 160,
+    "base": 158,
+    "N4star": 114,
+    "exit": 114,
+    "count6_all": true,
+    "dips": {}
+   },
+   "44": {
+    "a0": 165,
+    "base": 163,
+    "N4star": 118,
+    "exit": 118,
+    "count6_all": true,
+    "dips": {}
+   },
+   "45": {
+    "a0": 170,
+    "base": 168,
+    "N4star": 121,
+    "exit": 121,
+    "count6_all": true,
+    "dips": {}
+   }
+  },
+  "status": "PASS"
+ },
+ "g3_small_k": {
+  "checks": 8138,
+  "law": "canonical bases k=9..14 (below B0inc4, outside the chain domain): exit == N4* and count-6 hold as recorded MODEL FACTS - at k=12,13,14 t_4 is still the row max (exit explained locally); at k=9,10,11 the row max is t_0 but r(N4*) jumps past the whole threshold band (machine-checked: r(N4*) > max, r(N4*-1) < t_4)",
+  "per_k": {
+   "9": {
+    "a0": 19,
+    "base": 17,
+    "N4star": 6,
+    "exit": 6,
+    "t4_is_row_max": false,
+    "row_max": "t_0/jump",
+    "count6_all": true
+   },
+   "10": {
+    "a0": 22,
+    "base": 20,
+    "N4star": 8,
+    "exit": 8,
+    "t4_is_row_max": false,
+    "row_max": "t_0/jump",
+    "count6_all": true
+   },
+   "11": {
+    "a0": 26,
+    "base": 24,
+    "N4star": 11,
+    "exit": 11,
+    "t4_is_row_max": false,
+    "row_max": "t_0/jump",
+    "count6_all": true
+   },
+   "12": {
+    "a0": 29,
+    "base": 27,
+    "N4star": 13,
+    "exit": 13,
+    "t4_is_row_max": true,
+    "row_max": "t_4",
+    "count6_all": true
+   },
+   "13": {
+    "a0": 33,
+    "base": 31,
+    "N4star": 16,
+    "exit": 16,
+    "t4_is_row_max": true,
+    "row_max": "t_4",
+    "count6_all": true
+   },
+   "14": {
+    "a0": 36,
+    "base": 34,
+    "N4star": 18,
+    "exit": 18,
+    "t4_is_row_max": true,
+    "row_max": "t_4",
+    "count6_all": true
+   }
+  },
+  "status": "PASS"
+ },
+ "g4_anatomy_xcheck": {
+  "checks": 8146,
+  "law": "published K8494 anatomy row k-4 exits equal N4*(k) for k=28..35 (8/8; independent path: published engine table vs closed form)",
+  "status": "PASS"
+ },
+ "g5_segments": {
+  "checks": 11179,
+  "points": 112,
+  "law": "[N4*, N3): {k-1:3, k-2:4, k-3:5, k-4:0} for all k=15..45 except the PUBLISHED row k-3 dip points k=17 (N=27) and k=28 (N=61) where row k-3 has count 3 (K8505 D5b dips land inside the new segment; rows k-1/k-2/k-4 unchanged); row k-4 contributes 0 on [N3, NEXP) with row k-1 = 3",
+  "status": "PASS"
+ },
+ "g6_tamper": {
+  "checks": 11185,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
