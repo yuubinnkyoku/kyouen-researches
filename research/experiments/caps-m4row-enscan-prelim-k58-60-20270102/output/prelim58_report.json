@@ -4784,3 +4784,41 @@
    "band_break_width_law_holds": true,
    "f55": 7,
    "f55_prior_instances": [
+    8,
+    8,
+    7
+   ],
+   "head_row_drops_to_6": false,
+   "head_row_stays_7": true,
+   "lo": 33,
+   "lo_pair_law_holds": true,
+   "lo_prior_instances": [
+    32,
+    32,
+    33
+   ],
+   "n4": 173,
+   "nexp_minus_n2_gap": 2,
+   "row_k5_exit": 171,
+   "row_k5_exit_is_n4_minus_1": false
+  }
+ },
+ "kit": "caps-m4row-enscan-prelim-k58-60-20270102",
+ "mode": "prelim58",
+ "n1_ncp_laws": {
+  "checks": 11870,
+  "ncp_negative": 0,
+  "nonzero_law_rows_1_plus": true,
+  "prefix_support_law": true,
+  "row0_58pt_nonzero": 58,
+  "row0_true_59pt_nonzero": 59,
+  "status": "PASS"
+ },
+ "p0_provenance": {
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "checks": 2,
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "status": "PASS"
+}
