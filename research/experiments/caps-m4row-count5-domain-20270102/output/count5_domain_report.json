@@ -1,0 +1,332 @@
+{
+ "kit": "caps-m4row-count5-domain-20270102",
+ "status": "PASS",
+ "checks": 173692,
+ "p0_provenance": {
+  "checks": 4,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "published_k8505_report_pass": true,
+  "status": "PASS"
+ },
+ "g1_lead": {
+  "checks": 199,
+  "points": 39,
+  "law": "h3_k cubic lead = alpha_S - r(N3-1) alpha_P = alpha_P (t_{k-3,3} - r(N3-1)) > 0, universal (alpha_P > 0, r(N3-1) < t3 by minimality of N3 + K8505 D4 no-tie)",
+  "k_range": "7..45",
+  "status": "PASS"
+ },
+ "g2_b3_structure": {
+  "checks": 57918,
+  "points": 57642,
+  "law": "per k=7..45: single in-domain sign change B3(k) (k=7,8: none, B3=k+1), h3<0 strict on [k+1,B3), h3(B3)>0, h3>0 on [B3,1500], h3'>0 on [B3,inf) by exact quadratic analysis -> h3>0 for ALL B>=B3(k)",
+  "B3": {
+   "7": 8,
+   "8": 9,
+   "9": 11,
+   "10": 47,
+   "11": 16,
+   "12": 15,
+   "13": 21,
+   "14": 17,
+   "15": 20,
+   "16": 27,
+   "17": 51,
+   "18": 21,
+   "19": 23,
+   "20": 24,
+   "21": 26,
+   "22": 26,
+   "23": 27,
+   "24": 70,
+   "25": 43,
+   "26": 36,
+   "27": 33,
+   "28": 95,
+   "29": 43,
+   "30": 36,
+   "31": 64,
+   "32": 41,
+   "33": 97,
+   "34": 44,
+   "35": 89,
+   "36": 44,
+   "37": 64,
+   "38": 44,
+   "39": 52,
+   "40": 82,
+   "41": 47,
+   "42": 53,
+   "43": 67,
+   "44": 125,
+   "45": 51
+  },
+  "status": "PASS"
+ },
+ "g3_equivalence": {
+  "checks": 58726,
+  "points": 314,
+  "law": "count exactly 5 on [1,N3) <=> h3_k(B) > 0 (STRICT; equality would give count 4 at the top step), machine-checked at ~8 probed bases per k with ncP>0 and exit==N3 always; chain required and verified on the B0inc-clamped probe set; canonical/B3-1/B3 probes are direct (chain status recorded, broken only below B0inc)",
+  "chain_broken_at_recorded_bases": {
+   "7": [
+    11,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ]
+  },
+  "below_chain_domain_records": {
+   "7": [
+    {
+     "B": 11,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 8,
+     "exit": 4,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 9,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 10,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 11,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 12,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 13,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 14,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 15,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 16,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    },
+    {
+     "B": 17,
+     "exit": 3,
+     "count5": true,
+     "h3_positive": true
+    }
+   ]
+  },
+  "status": "PASS"
+ },
+ "g4_census": {
+  "checks": 58811,
+  "law": "canonical census: h3_k(a0(k)-2) < 0 exactly for k=10,17,28 (B3 > a0-2), positive for all other k=7..45; dips {10:{9:2},17:{27:3},28:{61:3}} reproduced by direct engine evaluation and matching the published K8505 report fields (g6/g9) exactly",
+  "per_k": {
+   "7": {
+    "a0": 13,
+    "h3_canonical_sign": "positive"
+   },
+   "8": {
+    "a0": 16,
+    "h3_canonical_sign": "positive"
+   },
+   "9": {
+    "a0": 19,
+    "h3_canonical_sign": "positive"
+   },
+   "10": {
+    "a0": 22,
+    "h3_canonical_sign": "negative"
+   },
+   "11": {
+    "a0": 26,
+    "h3_canonical_sign": "positive"
+   },
+   "12": {
+    "a0": 29,
+    "h3_canonical_sign": "positive"
+   },
+   "13": {
+    "a0": 33,
+    "h3_canonical_sign": "positive"
+   },
+   "14": {
+    "a0": 36,
+    "h3_canonical_sign": "positive"
+   },
+   "15": {
+    "a0": 40,
+    "h3_canonical_sign": "positive"
+   },
+   "16": {
+    "a0": 43,
+    "h3_canonical_sign": "positive"
+   },
+   "17": {
+    "a0": 47,
+    "h3_canonical_sign": "negative"
+   },
+   "18": {
+    "a0": 51,
+    "h3_canonical_sign": "positive"
+   },
+   "19": {
+    "a0": 55,
+    "h3_canonical_sign": "positive"
+   },
+   "20": {
+    "a0": 59,
+    "h3_canonical_sign": "positive"
+   },
+   "21": {
+    "a0": 63,
+    "h3_canonical_sign": "positive"
+   },
+   "22": {
+    "a0": 67,
+    "h3_canonical_sign": "positive"
+   },
+   "23": {
+    "a0": 71,
+    "h3_canonical_sign": "positive"
+   },
+   "24": {
+    "a0": 75,
+    "h3_canonical_sign": "positive"
+   },
+   "25": {
+    "a0": 79,
+    "h3_canonical_sign": "positive"
+   },
+   "26": {
+    "a0": 84,
+    "h3_canonical_sign": "positive"
+   },
+   "27": {
+    "a0": 88,
+    "h3_canonical_sign": "positive"
+   },
+   "28": {
+    "a0": 92,
+    "h3_canonical_sign": "negative"
+   },
+   "29": {
+    "a0": 96,
+    "h3_canonical_sign": "positive"
+   },
+   "30": {
+    "a0": 101,
+    "h3_canonical_sign": "positive"
+   },
+   "31": {
+    "a0": 105,
+    "h3_canonical_sign": "positive"
+   },
+   "32": {
+    "a0": 110,
+    "h3_canonical_sign": "positive"
+   },
+   "33": {
+    "a0": 114,
+    "h3_canonical_sign": "positive"
+   },
+   "34": {
+    "a0": 119,
+    "h3_canonical_sign": "positive"
+   },
+   "35": {
+    "a0": 123,
+    "h3_canonical_sign": "positive"
+   },
+   "36": {
+    "a0": 128,
+    "h3_canonical_sign": "positive"
+   },
+   "37": {
+    "a0": 132,
+    "h3_canonical_sign": "positive"
+   },
+   "38": {
+    "a0": 137,
+    "h3_canonical_sign": "positive"
+   },
+   "39": {
+    "a0": 142,
+    "h3_canonical_sign": "positive"
+   },
+   "40": {
+    "a0": 146,
+    "h3_canonical_sign": "positive"
+   },
+   "41": {
+    "a0": 151,
+    "h3_canonical_sign": "positive"
+   },
+   "42": {
+    "a0": 156,
+    "h3_canonical_sign": "positive"
+   },
+   "43": {
+    "a0": 160,
+    "h3_canonical_sign": "positive"
+   },
+   "44": {
+    "a0": 165,
+    "h3_canonical_sign": "positive"
+   },
+   "45": {
+    "a0": 170,
+    "h3_canonical_sign": "positive"
+   }
+  },
+  "status": "PASS"
+ },
+ "g5_chain_range": {
+  "checks": 173687,
+  "points": 57438,
+  "law": "ncP[k-3][0..3] > 0 and t_0<t_1<t_2<t_3 at EVERY base B0inc(k) <= B <= 1500, k=7..45 (extends K8505's recorded [B0inc,199])",
+  "status": "PASS"
+ },
+ "g6_tamper": {
+  "checks": 173692,
+  "mutations": 5,
+  "detected": 5,
+  "status": "PASS"
+ }
+}
