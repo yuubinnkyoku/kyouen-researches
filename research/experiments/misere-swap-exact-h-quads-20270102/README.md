@@ -85,4 +85,37 @@ verifierもvalue/P-N不一致を1件でも検出した場合は終了コード1�
 
 ## 結果
 
-計算前のため、結果・artifact hash・実行時間はまだ記録しない。計算と独立検証後にこの節だけを追記する。事前登録した列挙・上限・判定規則・分布予測は結果を見て変更しない。
+事前登録commit `0e38ca8d83562db290a9211024924181cb0413d7` をpushしてから計算を実行した。両scriptはこのcommitから変更していない。
+
+主計算は `complete=true`、`status=no_mismatch` で全 **635,376** 四つ組を完了した。族数は `1/2/9`、成分数は61、DP状態総数は事前calibrationと一致する **23,080,481**、`h!=F` とP/N不一致はともに **0**、witnessは空である。独立Python verifierも終了コード0、`all_pass=true`、**2,541,533 checks** で、全635,376組を標本ではなく直接DPで再計算した（`dp_recomputations=635376`）。その `dp_states=23080481` は `primary_sum_states=23080481` とも一致し、`failures=[]`、`dp_mismatch_indices=[]` である。
+
+- `h` 分布と `F` 分布はともに `{0: 265845, 1: 266291, 2: 51832, 3: 51408}` で、事前予測と一致した。
+- 実際のP/Nは **P=265,845 / N=369,531** で、予測との不一致は0である。
+- `big or hasA` は **113,521**、`tau` は **521,855**、`hasA` は **0** である。
+
+### Artifact SHA-256
+
+| file | SHA-256 |
+|---|---|
+| `output/components.bin` | `de4c8d09beb7987e7d2d14aebda1e28176c990b1b25b22956edcf35e3606927d` |
+| `output/quad_values.bin` | `c30123267c5b17984fd7963f90c3d93cda745caa64700440a2deff5768b901f1` |
+| `output/summary.json` | `cfe80030bba80eb02c75ef42c423cdb55785084794755c18a7be1871af974593` |
+| `output/verification.json` | `be342eded3a19091eae749740a03a8aee4fa2a02f707e376b77f34952007af3b` |
+| `output/run_metadata.json` | `b9f733674cbe99678a6dcebbd2e7bb365b8549e7a49fe86782f8531af2ca7670` |
+
+`run_metadata.json` は主計算の `elapsed_seconds=2.91686` を持つ実行固有のmetadataであり、残り4 artifactのようなdeterministic byte一致のpinではない。temp外へのcopyで主計算とverifierを新規build・実行した2回の再現では、`components.bin`、`quad_values.bin`、`summary.json`、`verification.json` がrepo artifactとも互いともbyte-identicalだった。2回のmetadataだけは `elapsed_seconds=1.96995` と `1.86202` で異なった。ここで主張する再生成byte一致はこのWindows環境での確認であり、異OSでの再生成byte一致までは主張しない。
+
+### Fail-closed controls
+
+すべてrepo外のtemp copyで確認した。
+
+- 主計算の `MAX_SUM_STATES=1`: 終了コード2、`INCONCLUSIVE`。部分count・不一致数・witness欄を保持し、旧 `verification.json` を削除し、`quad_values.bin` のrecord数と部分 `quad_count` が一致した。
+- 主計算の `EXPECTED_SUM_STATES=1`: 終了コード3、`model_error`。observed `23080481`、expected `1`、完了した `quad_count=635376` をsummaryへ記録した。
+- 主計算の `F` formula mutation: 全635,376組を数えた後に終了コード1、`status=value_mismatch`、正の不一致数と20件のwitnessを記録した。
+- Verifierの `MAX_SUM_STATES=1`: 終了コード2、`INCONCLUSIVE`。
+- 四つ組record 0の `h` byte（offset 8）を反転: verifierは終了コード1、`dp_mismatch_indices=[0]`、かつ無条件の `nonzero mismatch counts` gateも発火した。
+- 現在の `verify_quads.py` から `nonzero mismatch counts` の実際のAST nodeを抽出して合成値で実行する対象controlでは、nonzero caseがfailしzero caseがpassした。これはhistogram pinとは独立にgate自体を検査するunit controlであり、全数のhistogram-coincidence反例を再現した計算ではない。
+
+### 結論の範囲
+
+これは **61成分の順序なし4成分635,376組すべてに関する有限の完全corroboration** である。5成分以上、`v>=4`、任意ゲーム、普遍的な `h=F` への証明にはしない。`hasA=0` なので当該clauseは未試験のままであり、K8479の固定169型の証明やK8504/K8509の結果を拡張・反証するものでもない。実装の独立性はゲームmodelの独立性を意味しない。
