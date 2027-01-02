@@ -1,0 +1,30 @@
+UNIT_START 414108 08:43:26Z
+UNIT_START 367896 08:43:26Z
+UNIT_START 413812 08:43:26Z
+(node:1424) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL_DONE 413812 08:43:27Z
+(node:1423) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL_DONE 367896 08:43:27Z
+(node:1422) [UNDICI-EHPA] Warning: EnvHttpProxyAgent is experimental, expect them to change at any time.
+(Use `node --trace-warnings ...` to show where the warning was created)
+LEGAL_DONE 414108 08:43:28Z
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+# forbidden quadruples: 95670
+# --- resume note (honest record) ---
+# The initial background launch (UNIT_START 08:43:26Z above) was killed by
+# the sandbox command wrapper when the launching bash call returned (legal
+# probes completed and were kept; the three in-flight g1 gate processes
+# were killed before writing any row - xcheck-gate-*.txt were 0 lines at
+# 08:48Z). The drive was then resumed in foreground rounds with the
+# skip-grep resume design; completed units were skipped, no partial rows
+# existed. Round outputs (grep of GATE/THIRD/UNIT/ALL_DONE lines):
+# round 1 (08:49:06Z-08:54:04Z): GATE 367896 g1 08:51:03Z / GATE 414108 g1 08:52:37Z / GATE 413812 g1 08:52:43Z / GATE 367896 g2 08:53:40Z
+# round 2 (08:54:06Z-08:59:0xZ): UNIT_START x3 08:54:06Z / GATE 367896 g3 08:56:52Z / GATE 413812 g2 08:57:01Z / GATE 414108 g2 08:57:03Z
+# round 3 (08:59:1xZ-09:04:0xZ): GATE 414108 g3 09:01:33Z / GATE 367896 g4 09:02:03Z / GATE 413812 g3 09:02:05Z
+# round 4 (09:04:1xZ-09:09:0xZ): THIRD 367896 X 09:05:40Z / GATE 413812 g4 09:06:24Z / GATE 414108 g4 09:06:43Z / THIRD 367896 Y 09:07:55Z / THIRD 413812 X 09:08:00Z / THIRD 414108 X 09:08:19Z
+# round 5 (09:09:1xZ-09:10:00Z): THIRD 414108 Y 09:09:56Z / THIRD 413812 Y 09:09:58Z / XCHECK_ALL_DONE 09:09:58Z
+# 21/21 processes completed; gate files exactly 16 lines (4 gates x 4 rows),
+# third files exactly 2 rows, all newline-terminated (wc -l verified).

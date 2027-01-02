@@ -1,0 +1,18 @@
+# tamper tests for xcheck_verify_12243_3keys_b10.py (fail-closed, 5/5)
+T1 gate nodes 413812: 7450221 -> 7450222
+  exit=1 FAIL G2 413812 gate@15M nodes ['7450222'] != 7450221
+  FAIL G5 413812 gate field mismatch (4 rows) -> G2+G5 FAIL
+T2 third result 414108: 2 -> 4
+  exit=1 FAIL G3 414108 third ('4','8575124','4437984') != published ('2','8575124','4437984')
+  FAIL G5 414108 third field mismatch (2 rows) -> G3+G5 FAIL
+T3 legal derived 367896: 112 -> 113
+  exit=1 FAIL G1 367896 legal derived=113 expected=112 -> G1 FAIL
+T4 published pp1..pp4 nodes 413812: 7450221 -> 7450220
+  exit=1 FAIL G5 413812 gate field mismatch (5 FAIL lines) -> G5 FAIL
+T5 third result 367896: 2 -> 1 (WIN)
+  exit=1 FAIL G3 367896 third ('1','8993821','4512898') != published
+  FAIL G4 WIN third row 367896 (x2) -> G3+G4+G5 FAIL, G4 WIN detection exercised
+restore: 5/5 data files cmp-identical to pre-tamper backups
+clean rerun: exit=0 XCHECK VERIFY ALL GATES PASS (G1..G5, kids 367896 413812 414108)
+
+===END===
