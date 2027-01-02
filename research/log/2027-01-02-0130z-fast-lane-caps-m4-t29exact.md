@@ -71,3 +71,11 @@ nexp G4, excpin1 G5, excpin2 G5, r28p G4, bcoeff G4, pair G4).
 11x11 empty board UNKNOWN. Verdicts NOT consumed. WIN/LOSS
 adjudication is the chain owner's prerogative. check.py/build.py
 not run (PC unreachable, scheduled task).
+
+## Erratum (0145z, same session)
+
+The T30 outlook line above said "band-2 slices below base 101
+predicted a=88..100 (thirteen)".  That is wrong: band_30(88..90)
+= 1, so the band-2 rows below base 101 are exactly a=91..100
+(TEN slices).  Corrected in this kit's README and the K8484 item
+in the same erratum commit.

@@ -175,8 +175,11 @@ by the G29-POS chain with M29 = 0 exactly on the band
 Watch item for T30: a0(30) = 101 (exact integer check run in
 the K8483 session; to be machine-confirmed by the T30 kit), so
 if the opening shrink trend continues the M30 window probe will
-matter even more; band-2 slices below base 101 will be a=88..100,
-THIRTEEN slices.
+matter even more; band-2 slices below base 101 will be a=91..100,
+TEN slices.  (ERRATUM 0145z, same session: this line
+originally read "a=88..100, THIRTEEN" - band_30(88..90)
+= 1, not 2; the band-2 rows below 101 are exactly
+a=91..100.)
 
 ## Verification
 
