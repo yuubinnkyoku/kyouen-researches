@@ -1,0 +1,93 @@
+{
+  "published_commit": "cee0a009",
+  "status": "ALL PASS",
+  "x1_artifacts": {
+    "status": "PASS"
+  },
+  "x2_engine_grid": {
+    "checks": 1215,
+    "status": "PASS"
+  },
+  "x3_pins": {
+    "checks": 17,
+    "pins": 17,
+    "status": "PASS"
+  },
+  "x4_a0": {
+    "a0_34": 119,
+    "a0_35": 123,
+    "status": "PASS"
+  },
+  "x5_drift": {
+    "a118_window_dirty": 0,
+    "rows": 84,
+    "status": "PASS",
+    "top_slice_opening": 1737,
+    "window_full_rows": 83
+  },
+  "x6_stalls": {
+    "k34_first_pass": 85,
+    "k34_pure_staircase": true,
+    "k34_stalls": [
+      [
+        56,
+        57
+      ],
+      [
+        58,
+        59
+      ],
+      [
+        60,
+        61
+      ],
+      [
+        62,
+        63
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        66,
+        67
+      ],
+      [
+        69,
+        70
+      ],
+      [
+        72,
+        73
+      ],
+      [
+        76,
+        77
+      ],
+      [
+        83,
+        84
+      ]
+    ],
+    "published_cross_reads": 3,
+    "status": "PASS"
+  },
+  "x7_rerun": {
+    "board_zero_checks": 1482,
+    "checks": 67016,
+    "status": "PASS"
+  },
+  "x8_t35_outlook": {
+    "band2_slices": "106..122 (17)",
+    "checks": 27,
+    "d35_36_3": "-26512260514416275867568952351013613167146834278473111961600000000",
+    "d35_36_3_note": "expected NEW depth-3 pin for the T35 kit; novelty not claimed here (the T35 builder does its own repo-wide search)",
+    "nexp_prediction": 88,
+    "regime_ii_first": 69,
+    "status": "PASS",
+    "w35_scan_shape": "3-neg a=36; 2-neg 37..39; single 40..42; clean 43"
+  },
+  "xcheck": "T34-EXACT (K8489, kit caps-m4row-t34exact-20270102)",
+  "xcheck_by": "independent fast lane, 2027-01-02"
+}
