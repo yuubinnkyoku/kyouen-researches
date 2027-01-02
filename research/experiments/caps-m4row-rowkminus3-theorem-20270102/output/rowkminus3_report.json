@@ -1,0 +1,519 @@
+{
+ "kit": "caps-m4row-rowkminus3-theorem-20270102",
+ "status": "PASS",
+ "checks": 20146,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "g1_lemmaC": {
+  "checks": 518,
+  "points": 258,
+  "closed_form": "t^{t-2}(t-1)(t-2)(8a^3-24a^2t+(21t^2+21t-20)a-129t^2+591t-876)/24",
+  "t_range": "3..45",
+  "status": "PASS"
+ },
+ "g2_families": {
+  "checks": 9419,
+  "points": 168,
+  "k_range": "4..45",
+  "degree_in_a": 3,
+  "status": "PASS"
+ },
+ "g3_newton": {
+  "checks": 10047,
+  "points": 252,
+  "t_top3": "5(k-1)^{k-1}(k-3)/(k^{k-2}(5k^2+2k+2))",
+  "t_top3_lt_mu_k": "proved: 5k^2(k-3) < (k-1)(5k^2+2k+2) iff 12k^2>2",
+  "taylor_table": "alpha/beta/gamma/delta closed forms verified k=5..45",
+  "status": "PASS"
+ },
+ "g4_dominance": {
+  "checks": 17320,
+  "points": 7064,
+  "t3_gt_t2": "iff k >= 6 (base-free; cubic k^3+2k^2-35k-46, root in (5,6), increasing for k>=3)",
+  "wronskian": "ncS[3]ncP[2]-ncS[2]ncP[3] = 12W, W = k^{k-2}(k-1)^{k+1}(k-2)^2(k^3+2k^2-35k-46)/6",
+  "increasing_chain": "t0<t1<t2<t3 from base B0inc(k) upward",
+  "B0inc": {
+   "6": 56,
+   "7": 18,
+   "8": 10,
+   "9": 11,
+   "10": 12,
+   "11": 13,
+   "12": 14,
+   "13": 15,
+   "14": 16,
+   "15": 17,
+   "16": 18,
+   "17": 19,
+   "18": 20,
+   "19": 21,
+   "20": 22,
+   "21": 23,
+   "22": 24,
+   "23": 25,
+   "24": 26,
+   "25": 27,
+   "26": 28,
+   "27": 29,
+   "28": 30,
+   "29": 31,
+   "30": 32,
+   "31": 33,
+   "32": 34,
+   "33": 35,
+   "34": 36,
+   "35": 37,
+   "36": 38,
+   "37": 39,
+   "38": 40,
+   "39": 41,
+   "40": 42,
+   "41": 43,
+   "42": 44,
+   "43": 45,
+   "44": 46,
+   "45": 47
+  },
+  "k5": "reversed order t0>t1>t2>t3 at every base (recorded)",
+  "status": "PASS"
+ },
+ "g5_notie": {
+  "checks": 17727,
+  "law": "k^{N+k-3}(5k^2+2k+2) = 5(k-3)(k-1)^{N+k-1} has no integer solutions (k>=4, N>=1); hand proof (odd prime outside {3,5}; p=3 and p=5 v_p balance; k=2^alpha v_2), machine-checked around N3",
+  "k_range": "4..45",
+  "status": "PASS"
+ },
+ "g6_exit_law": {
+  "checks": 19130,
+  "law": "row k-3 fails exactly on N < N3(k), N3(k) = min{N: k^{N+k-3}(5k^2+2k+2) >= 5(k-3)(k-1)^{N+k-1}}; count exactly 5 on the failing range (k=29..45); k=28 dip (61,25):3 is the published K8494 anomaly, explained as r(61) in (t_0, t_1]",
+  "per_k": {
+   "28": {
+    "a0": 92,
+    "nexp": 64,
+    "N3": 62,
+    "N2": 63,
+    "exit_kminus3": 62,
+    "count5_all": false,
+    "dips": {
+     "61": 3
+    },
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "29": {
+    "a0": 96,
+    "nexp": 67,
+    "N3": 65,
+    "N2": 66,
+    "exit_kminus3": 65,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "30": {
+    "a0": 101,
+    "nexp": 71,
+    "N3": 68,
+    "N2": 69,
+    "exit_kminus3": 68,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "31": {
+    "a0": 105,
+    "nexp": 74,
+    "N3": 72,
+    "N2": 73,
+    "exit_kminus3": 72,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "32": {
+    "a0": 110,
+    "nexp": 78,
+    "N3": 75,
+    "N2": 76,
+    "exit_kminus3": 75,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "33": {
+    "a0": 114,
+    "nexp": 81,
+    "N3": 79,
+    "N2": 80,
+    "exit_kminus3": 79,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "34": {
+    "a0": 119,
+    "nexp": 85,
+    "N3": 82,
+    "N2": 83,
+    "exit_kminus3": 82,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "35": {
+    "a0": 123,
+    "nexp": 88,
+    "N3": 86,
+    "N2": 87,
+    "exit_kminus3": 86,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "36": {
+    "a0": 128,
+    "nexp": 92,
+    "N3": 89,
+    "N2": 90,
+    "exit_kminus3": 89,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "37": {
+    "a0": 132,
+    "nexp": 95,
+    "N3": 93,
+    "N2": 94,
+    "exit_kminus3": 93,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "38": {
+    "a0": 137,
+    "nexp": 99,
+    "N3": 96,
+    "N2": 97,
+    "exit_kminus3": 96,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "39": {
+    "a0": 142,
+    "nexp": 103,
+    "N3": 100,
+    "N2": 101,
+    "exit_kminus3": 100,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "40": {
+    "a0": 146,
+    "nexp": 106,
+    "N3": 104,
+    "N2": 105,
+    "exit_kminus3": 104,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "41": {
+    "a0": 151,
+    "nexp": 110,
+    "N3": 107,
+    "N2": 108,
+    "exit_kminus3": 107,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "42": {
+    "a0": 156,
+    "nexp": 114,
+    "N3": 111,
+    "N2": 112,
+    "exit_kminus3": 111,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "43": {
+    "a0": 160,
+    "nexp": 117,
+    "N3": 115,
+    "N2": 116,
+    "exit_kminus3": 115,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "44": {
+    "a0": 165,
+    "nexp": 121,
+    "N3": 119,
+    "N2": 120,
+    "exit_kminus3": 119,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   },
+   "45": {
+    "a0": 170,
+    "nexp": 125,
+    "N3": 122,
+    "N2": 123,
+    "exit_kminus3": 122,
+    "count5_all": true,
+    "dips": {},
+    "seg_N3_N2": "{k-1:3, k-2:4}",
+    "seg_N2_NEXP": "{k-1:3}"
+   }
+  },
+  "published_anatomy_crosscheck": "8/8 (k=28..35 row k-3 exits)",
+  "status": "PASS"
+ },
+ "g9_canonical_small_k": {
+  "checks": 20026,
+  "law": "canonical-base small-k extension: exit==N3 for k=7..27 (21/21; with k=28..45 total 39/39 for k=7..45); count-5 on the failing range fails exactly at k=10 and k=17 (plus k=28 in the published range), each a single LAST-STEP dip at N=N3-1: k=10 count 2 (r(N3-1) in (t_1,t_2)), k=17 count 3 (r(N3-1) in (t_0,t_1)); k=6 canonical base 8 < B0inc(6)=56 (chain not increasing), exit>N3: domain boundary of D5",
+  "per_k": {
+   "6": {
+    "a0": 10,
+    "base": 8,
+    "N3": 1,
+    "exit_kminus3": 2,
+    "exit_eq_N3": false,
+    "count5_all": true,
+    "dips": {}
+   },
+   "7": {
+    "a0": 13,
+    "base": 11,
+    "N3": 3,
+    "exit_kminus3": 3,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "8": {
+    "a0": 16,
+    "base": 14,
+    "N3": 5,
+    "exit_kminus3": 5,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "9": {
+    "a0": 19,
+    "base": 17,
+    "N3": 7,
+    "exit_kminus3": 7,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "10": {
+    "a0": 22,
+    "base": 20,
+    "N3": 10,
+    "exit_kminus3": 10,
+    "exit_eq_N3": true,
+    "count5_all": false,
+    "dips": {
+     "9": 2
+    }
+   },
+   "11": {
+    "a0": 26,
+    "base": 24,
+    "N3": 12,
+    "exit_kminus3": 12,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "12": {
+    "a0": 29,
+    "base": 27,
+    "N3": 14,
+    "exit_kminus3": 14,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "13": {
+    "a0": 33,
+    "base": 31,
+    "N3": 17,
+    "exit_kminus3": 17,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "14": {
+    "a0": 36,
+    "base": 34,
+    "N3": 19,
+    "exit_kminus3": 19,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "15": {
+    "a0": 40,
+    "base": 38,
+    "N3": 22,
+    "exit_kminus3": 22,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "16": {
+    "a0": 43,
+    "base": 41,
+    "N3": 25,
+    "exit_kminus3": 25,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "17": {
+    "a0": 47,
+    "base": 45,
+    "N3": 28,
+    "exit_kminus3": 28,
+    "exit_eq_N3": true,
+    "count5_all": false,
+    "dips": {
+     "27": 3
+    }
+   },
+   "18": {
+    "a0": 51,
+    "base": 49,
+    "N3": 30,
+    "exit_kminus3": 30,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "19": {
+    "a0": 55,
+    "base": 53,
+    "N3": 33,
+    "exit_kminus3": 33,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "20": {
+    "a0": 59,
+    "base": 57,
+    "N3": 36,
+    "exit_kminus3": 36,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "21": {
+    "a0": 63,
+    "base": 61,
+    "N3": 39,
+    "exit_kminus3": 39,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "22": {
+    "a0": 67,
+    "base": 65,
+    "N3": 42,
+    "exit_kminus3": 42,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "23": {
+    "a0": 71,
+    "base": 69,
+    "N3": 45,
+    "exit_kminus3": 45,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "24": {
+    "a0": 75,
+    "base": 73,
+    "N3": 49,
+    "exit_kminus3": 49,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "25": {
+    "a0": 79,
+    "base": 77,
+    "N3": 52,
+    "exit_kminus3": 52,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "26": {
+    "a0": 84,
+    "base": 82,
+    "N3": 55,
+    "exit_kminus3": 55,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   },
+   "27": {
+    "a0": 88,
+    "base": 86,
+    "N3": 58,
+    "exit_kminus3": 58,
+    "exit_eq_N3": true,
+    "count5_all": true,
+    "dips": {}
+   }
+  },
+  "status": "PASS"
+ },
+ "g7_staircase": {
+  "checks": 20139,
+  "law": "t_{k-3,3} < t_{k-2,2} < mu_k for all k >= 4 (5k(k-3)(2k+1) < 2(k-2)(5k^2+2k+2) iff 9k^2+11k-8>0; 2k(k-2)/((2k+1)(k-1)) < 1 iff 3k>1); exit order N3(k) <= N2(k) <= NEXP(k) universal for the three deepest rows",
+  "k_range": "4..59",
+  "status": "PASS"
+ },
+ "g8_tamper": {
+  "checks": 20146,
+  "mutations": 7,
+  "detected": 7,
+  "status": "PASS"
+ }
+}
