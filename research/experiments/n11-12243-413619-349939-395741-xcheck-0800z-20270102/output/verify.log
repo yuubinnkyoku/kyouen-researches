@@ -1,0 +1,13 @@
+PASS G1 legal 349939=108
+PASS G2 349939 gate@15M 4/4 node-exact 7110618 result=2
+PASS G3 349939 third@15M pair-identical result=2 8566011/4377494
+PASS G5 349939 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 395741=114
+PASS G2 395741 gate@15M 4/4 node-exact 7200668 result=2
+PASS G3 395741 third@15M pair-identical result=2 8447258/4290527
+PASS G5 395741 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+PASS G1 legal 413619=115
+PASS G2 413619 gate@15M 4/4 node-exact 7110373 result=2
+PASS G3 413619 third@15M pair-identical result=2 8508550/4218242
+PASS G5 413619 published-vs-xcheck field-exact (gate 4/4, third 2/2, tag+wall_s excluded)
+XCHECK VERIFY ALL GATES PASS (G1..G5, kids 349939 395741 413619)

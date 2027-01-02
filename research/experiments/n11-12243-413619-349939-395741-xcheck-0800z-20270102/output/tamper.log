@@ -1,0 +1,11 @@
+TAMPER_START 08:17:26Z
+T1 gate-nodes-349939 exit=1 2 FAIL lines: FAIL G2 349939 gate@15M nodes ['7110618', '7110619'] != 7110618 FAIL G5 349939 gate field mismatch ['349939', '15000000', 'g1', 'replay', '0', '5', '108', '0', '15000000', '2', '7110619', '124', '1152921504606849024', '34359738371'] vs ['349939', '15000000', 'pp1', 'replay', '0', '5', '108', '0', '15000000', '2', '7110618', '119', '1152921504606849024', '34359738371'] 
+T2 third-result-413619 exit=1 2 FAIL lines: FAIL G3 413619 third not pair-identical [('4', '8508550', '4218242'), ('2', '8508550', '4218242')] FAIL G5 413619 third field mismatch ['413619', '15000000', 'X', 'third', '413619', '5', '115', '115', '4', '8508550', '4218242', '85.55', '1152991873351026688', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=4314326', 'memoPower=22'] vs ['413619', '15000000', 'A', 'third', '413619', '5', '115', '115', '2', '8508550', '4218242', '25.11', '1152991873351026688', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=4314326', 'memoPower=22'] 
+T3 legal-395741 exit=1 1 FAIL lines: FAIL G1 395741 legal derived=115 expected=114 
+T4 published-pp1-349939 exit=1 1 FAIL lines: FAIL G5 349939 gate field mismatch ['349939', '15000000', 'g1', 'replay', '0', '5', '108', '0', '15000000', '2', '7110618', '124', '1152921504606849024', '34359738371'] vs ['349939', '15000000', 'pp1', 'replay', '0', '5', '108', '0', '15000000', '2', '7110617', '119', '1152921504606849024', '34359738371'] 
+RESTORE_OK byte-identical 4/4
+CLEAN_RERUN exit=0 XCHECK VERIFY ALL GATES PASS (G1..G5, kids 349939 395741 413619)
+TAMPER_END 08:17:26Z
+T5 third-result-WIN-413619 (result 2 -> 1): exit=1, G3 pair-identical + G4 WIN-third-row + G5 field mismatch FAIL (3 gates)
+T5 restore sha256-checked byte-identical; clean rerun exit=0 ALL PASS
+TAMPER_END2 08:17:34Z
