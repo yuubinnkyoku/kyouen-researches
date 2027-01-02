@@ -1,0 +1,86 @@
+{
+ "kit": "caps-m4row-exitgap-general-20270102",
+ "status": "PASS",
+ "checks": 6105,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "g1_general_Q": {
+  "checks": 92,
+  "law": "Q_j(k) = (k-1) Delta_j - c_j k(k-j) D_{j-1} = (k-1) c_{j-1}(k-j+1) D_j - c_j k^2 (k-j) D_{j-1} equals, for EVERY j >= 3 (hand proof, README, via the K8524 S-expansions and parity identities): -k^j + [j(j-1)(j+1)/2] k^{j-1} + (j-1)(j+2) (k^{j-1}+...+k^3) + j(j+2) k^2 - (j+1) k + (j^2-1); machine echo: exact polynomial identity j = 3..40, pattern constants vs the published table, j = 3..6 instances = the K8527 frozen forms, Q_10 = -k^10+603k^9+108(k^8+...+k^3)+120k^2-11k+99",
+  "status": "PASS"
+ },
+ "g2_threshold": {
+  "checks": 3989,
+  "law": "Q_j(k) < 0 for ALL k >= C(j) := (3j^3-7j+10)/2, every j >= 3 (hand proof: middle terms capped by their k^{j-1} ceilings give Q_j <= k^{j-1}[C(j)-k] - (j+1)k < 0; machine echo j = 3..40 on [C(j), C(j)+100], C(j) integrality).  Data (scan 9..5000, within the hand-proof tail): last gap-possible k = 26, 48, 88, 145 (j=3..6, = K8527), 222 (j=7), 322 (j=8), 448, 603, 790, 1012 (j=9..12) - all far below C(j)",
+  "table": {
+   "3": {
+    "C_j": 35,
+    "last_gap_possible": 26
+   },
+   "4": {
+    "C_j": 87,
+    "last_gap_possible": 48
+   },
+   "5": {
+    "C_j": 175,
+    "last_gap_possible": 88
+   },
+   "6": {
+    "C_j": 308,
+    "last_gap_possible": 145
+   },
+   "7": {
+    "C_j": 495,
+    "last_gap_possible": 222
+   },
+   "8": {
+    "C_j": 745,
+    "last_gap_possible": 322
+   },
+   "9": {
+    "C_j": 1067,
+    "last_gap_possible": 448
+   },
+   "10": {
+    "C_j": 1470,
+    "last_gap_possible": 603
+   },
+   "11": {
+    "C_j": 1963,
+    "last_gap_possible": 790
+   },
+   "12": {
+    "C_j": 2555,
+    "last_gap_possible": 1012
+   }
+  },
+  "status": "PASS"
+ },
+ "g3_q2_reduction": {
+  "checks": 6093,
+  "law": "Q2_j = (k-1) Q_j - k^2 c_j (k-j) D_{j-1} EXACTLY (hand proof: one line from the definitions - (k-1)Q_j = (k-1)^2 Delta_j - (k-1) c_j k(k-j) D_{j-1}, and (k-1)+k = 2k-1; machine echo: exact identity j = 3..40, lead coeff -(j^2+3j+4)/2, degree j+1).  Hence Q2_j < 0 for k >= C(j) too (both pieces negative).  COROLLARY (conditional on the family law closed forms + no-tie, K8521/K8527 class law): for EVERY j >= 3 the adjacent-exit gap table is FINITELY COMPLETE - gaps and double gaps can occur only at k < C(j); census completion bounds j=7: 494, j=8: 744 (the 1000z lane's current territory, recorded for them).  Data: last Q2>=0 = None (j=3..5), 10, 12, 14, 16, 18, 20, 22 (j=6..12)",
+  "last_q2_possible": {
+   "3": null,
+   "4": null,
+   "5": null,
+   "6": 10,
+   "7": 12,
+   "8": 14,
+   "9": 16,
+   "10": 18,
+   "11": 20,
+   "12": 22
+  },
+  "status": "PASS"
+ },
+ "g4_tamper": {
+  "checks": 6105,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
