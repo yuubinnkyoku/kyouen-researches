@@ -1,0 +1,316 @@
+{
+  "en_scan_table_rebuilt": {
+    "55": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "18": 14,
+        "19": 13,
+        "20": 12,
+        "21": 11,
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "56": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "18": 14,
+        "19": 13,
+        "20": 12,
+        "21": 11,
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "57": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "19": 13,
+        "20": 12,
+        "21": 11,
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "58": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "20": 12,
+        "21": 11,
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "59": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "20": 12,
+        "21": 11,
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "60": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "21": 11,
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "61": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "22": 10,
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "62": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "63": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "23": 9,
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "64": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "24": 8,
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "65": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "25": 7,
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "66": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "26": 6,
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "67": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "27": 5,
+        "28": 4,
+        "29": 3
+      }
+    },
+    "68": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "28": 4,
+        "29": 3
+      }
+    },
+    "69": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "29": 3
+      }
+    },
+    "70": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "29": 3
+      }
+    },
+    "71": {
+      "all_rows_pass": true,
+      "bad_rows": {}
+    }
+  },
+  "method": "independent rebuild: math.prod engine, Pascal binomials, divided-difference Newton forms with Horner evaluation, basis-expansion Newton->Taylor, evaluation+interpolation polynomials and substitution objects, upward a0 scan; embedded published data machine-extracted",
+  "statement": "for all integers a >= 31, v >= 0: d_30(0)|(a,v) = 0 iff 0 <= v <= (a-31)//30; strictly positive outside for a >= 37, with the six exception rows a=31..36 negative at v in {1,2}/{1} (w(30)=6, FOURTH consecutive)",
+  "status": "ALL PASS",
+  "theorem": "T30-EXACT",
+  "x10_mdrift": {
+    "checks": 862,
+    "drift": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      6,
+      6,
+      6,
+      7,
+      7,
+      8,
+      8,
+      9,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      19,
+      22,
+      26,
+      31,
+      38,
+      51,
+      74,
+      131,
+      542
+    ],
+    "status": "PASS"
+  },
+  "x1_engine": {
+    "checks": 1488,
+    "status": "PASS"
+  },
+  "x2_thresh": {
+    "a0_30": 101,
+    "checks": 52,
+    "status": "PASS"
+  },
+  "x3_thm_grid": {
+    "checks": 20100,
+    "status": "PASS"
+  },
+  "x4_thm_sparse": {
+    "checks": 455,
+    "status": "PASS"
+  },
+  "x5_pins": {
+    "checks": 115,
+    "pins": 95,
+    "status": "PASS"
+  },
+  "x6_bracket": {
+    "checks": 229,
+    "status": "PASS"
+  },
+  "x7_gobj": {
+    "checks": 1290,
+    "status": "PASS"
+  },
+  "x8_enscan": {
+    "checks": 36,
+    "first_pass": 71,
+    "status": "PASS"
+  },
+  "x9_ttpos": {
+    "checks": 3774,
+    "status": "PASS"
+  },
+  "xcheck_of": "caps-m4row-t30exact-20270102 (K8485, commit cb12cd7cc4)"
+}
