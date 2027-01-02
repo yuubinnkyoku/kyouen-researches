@@ -1,0 +1,26 @@
+=== T1: gate nodes 397469 (g2 nodes 6909711 -> 6909712) ===
+T1 exit=1
+FAIL G2 397469 gate@15M nodes ['6909711', '6909712'] != 6909711
+FAIL G5 397469 gate field mismatch ['397469', '15000000', 'g2', 'replay', '0', '5', '108', '0', '15000000', '2', '6909712', '135', '1152921504606980096', '34359738369'] vs ['397469', '15000000', 'pp2', 'replay', '0', '5', '108', '0', '15000000', '2', '6909711', '88', '1152921504606980096', '34359738369']
+XCHECK VERIFY FAIL=2
+=== T2: third result 405745 (X result 2 -> 1) ===
+T2 exit=1
+FAIL G3 405745 third not pair-identical [('1', '8455269', '4360557'), ('2', '8455269', '4360557')]
+FAIL G4 WIN third row 405745
+FAIL G5 405745 third field mismatch ['405745', '15000000', 'X', 'third', '405745', '5', '112', '112', '1', '8455269', '4360557', '102.81', '1152921504606881792', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=4261079', 'memoPower=22'] vs ['405745', '15000000', 'A', 'third', '405745', '5', '112', '112', '2', '8455269', '4360557', '59.13', '1152921504606881792', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=4261079', 'memoPower=22']
+XCHECK VERIFY FAIL=3
+=== T3: legal derived 391755 (115 -> 114) ===
+T3 exit=1
+FAIL G1 391755 legal derived=114 expected=115
+XCHECK VERIFY FAIL=1
+=== T4: published pp1 nodes 391755 (6954224 -> 6954225) ===
+T4 exit=1
+FAIL G5 391755 gate field mismatch ['391755', '15000000', 'g1', 'replay', '0', '5', '115', '0', '15000000', '2', '6954224', '118', '1152922604118476800', '34359738369'] vs ['391755', '15000000', 'pp1', 'replay', '0', '5', '115', '0', '15000000', '2', '6954225', '90', '1152922604118476800', '34359738369']
+XCHECK VERIFY FAIL=1
+=== restore check ===
+output/tamper.log: FAILED
+sha256sum: WARNING: 1 computed checksum did NOT match
+RESTORE_CHECK_DONE
+=== clean rerun ===
+RERUN exit=0
+XCHECK VERIFY ALL GATES PASS (G1..G5, kids 391755 397469 405745)
