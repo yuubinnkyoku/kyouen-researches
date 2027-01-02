@@ -1,0 +1,37 @@
+DRIVE-TAKEOVER5 r16 per-call drive (0345z long-term lane, stake 4a84c617)
+config: maxpar 2, fresh-cold, skip-grep resume, STOP_AT_WIN honored (no WIN key -> no stop)
+engine pins verified pre-drive: jsreplay 845856175d / third_impl 08ea958ff5 (sha256)
+k18cal REPRO START bracket PASS 03:43:35Z (gate 2794769 2/2 node-exact, third 3206199/1825665 ttOv=66792 clean)
+
+03:44:01Z LAUNCH 879733 827876 (parallel 2)
+03:44:02Z LEGAL 879733 derived=110 expected=110 OK
+03:44:02Z LEGAL 827876 derived=114 expected=114 OK
+03:48:51Z CALL-WALL-TIMEOUT-1 (bash 290s cap; sandbox tool limit, not an engine event):
+         879733 pp1-pp3 done (gate node-exact 6391622 x3), 827876 pp1-pp4 + third A done
+         no data loss (per-key raws persisted; skip-grep resume design worked as intended)
+03:48:59Z RESUME 879733 827876
+03:49:38Z KEY_DONE 827876 capres=15000000 res15=2 (gate 4/4 node-exact 4668995, third A/B pair-identical clean)
+03:50:42Z KEY_DONE 879733 capres=15000000 res15=2 (gate 4/4 node-exact 6391622, third A/B pair-identical clean)
+03:50:46Z LAUNCH 754995 657723 (parallel 2)
+03:50:46Z LEGAL 754995 derived=110 expected=110 OK
+03:50:46Z LEGAL 657723 derived=103 expected=103 OK
+03:53:25Z KEY_DONE 657723 capres=15000000 res15=2 (gate 4/4 node-exact 2516906, third A/B pair-identical clean)
+03:54:02Z KEY_DONE 754995 capres=15000000 res15=2 (gate 4/4 node-exact 3787140, third A/B pair-identical clean)
+03:54:06Z LAUNCH 541288 solo (30M-battery archetype expected per ck17 disclosure)
+03:54:06Z LEGAL 541288 derived=109 expected=109 OK
+03:58:51Z CALL-WALL-TIMEOUT-2 (bash 290s cap): 541288 pp1-pp3 done, all INDET res=0 nodes=15000000 (cap)
+03:59:0xZ RESUME 541288 -> pp4 INDET (4/4 res15=0) -> BATTERY30M start 04:00:27Z
+04:02:03Z b1 done result=2 nodes=16345900
+04:03:37Z b2 done result=2 nodes=16345900 (node-exact)
+04:04:02Z CALL-WALL-TIMEOUT-3 (bash 295s cap): b1-b2 persisted
+04:05:35Z b3 done result=2 nodes=16345900
+04:07:10Z b4 done result=2 nodes=16345900 (4/4 node-exact)
+04:08:08Z THIRD A done result=2 nodes=19283788 ttOv=15089484 clean
+04:09:0xZ CALL-WALL-TIMEOUT-4 (bash 295s cap): b3-b4 + third A persisted
+04:10:01Z THIRD B done result=2 nodes=19283788 pair-identical
+04:10:01Z KEY_DONE 541288 capres=30000000 res15=0 (30M battery: b1-b4 node-exact 16345900, third A/B @30M pair-identical 19283788/9784884 clean)
+
+AUDIT 63/63 PASS FAIL=0 (audit-takeover5-0412z.log, full re-fetch of the 58 published keys from main + 5 local)
+k18cal END bracket PASS 04:26:38Z (gate 2794769 2/2 node-exact, third 3206199/1825665 ttOv=66792 clean)
+FINAL TALLY: 63 LOSS(2) (60 @15M + 3 @30M battery: 903653 903416 541288), 0 WIN candidates, 0 stop-first-win
+11x11 empty board UNKNOWN. Verdicts NOT consumed. WIN/LOSS adjudication is the chain owner's exclusive right.
