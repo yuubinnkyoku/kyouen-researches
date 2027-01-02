@@ -84,6 +84,12 @@ tempでのmutation controlsも事前登録した経路を確認した。三つ�
 
 これは事前登録どおり、**`v<=3` の全labeled family・全安全局面の順序なし3成分39,711組における有限の完全corroboration** である。4成分以上・`v>=4`・任意のhereditary placement gameへの一般定理ではない。既存の2×6一石witness `(g,h)=(3,0)` が示す、swap則を満たさない盤まで含めた一般化への反例も上書きしない。
 
+### Verifier semanticsの補足（2027-01-02）
+
+現行の `verify_triples.py` の `all_pass` はartifactとsummaryの整合性を報告するもので、仮想的な `status=value_mismatch` のrunをそれだけで反例として終了1にする設計ではない。内部整合した `value_mismatch` runでは `all_pass=true`・終了0になり得る。反例runでは、主計算の終了1/3と `summary.status` をauthoritative signalとする。
+
+公開runは主計算終了0、`status=no_mismatch`、value/P-N不一致0であり、全recordの `stored_f==expected_f` と全39,711組の独立DPも検査されている。したがって記録された有限結果に影響はない。この補足はscript・artifact・hash・結論を変更しない。
+
 ### 再現
 
 repo rootで次を実行する。主計算の終了コード0は `no_mismatch` を意味し、`run_metadata.json` の実行時間だけが更新される。

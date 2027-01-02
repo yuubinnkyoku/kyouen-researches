@@ -78,6 +78,12 @@ artifactのSHA-256:
 
 これは事前登録どおり、**`v<=4` の全labeled family・全安全局面の順序なし2成分ペアにおける有限の完全corroboration** である。反例は見つからなかったが、3成分以上・`v>=5`・任意のhereditary placement gameへの一般定理ではない。なお、swap則を満たさない盤まで含めた無条件の一般化には、既存の2×6一石witness `(g,h)=(3,0)` という反例がある。本結果はその反例を上書きするものではなく、swap則が保証される有限範囲を確定したものである。
 
+### Verifier semanticsの補足（2027-01-02）
+
+現行の `verify_pairs.py` の `all_pass` はartifactとsummaryの整合性を報告するもので、仮想的な `status=value_mismatch` のrunをそれだけで反例として終了1にする設計ではない。内部整合した `value_mismatch` runでは `all_pass=true`・終了0になり得る。反例runでは、主計算の終了1/3と `summary.status` をauthoritative signalとする。
+
+公開runは主計算終了0、`status=no_mismatch`、value/P-N不一致0であり、全recordの `stored_f==expected_f` も検査されている。したがって記録された有限結果に影響はない。この補足はscript・artifact・hash・結論を変更しない。
+
 ### 再現
 
 repo rootで次を実行する。主計算の終了コード0は `no_mismatch` を意味する。
