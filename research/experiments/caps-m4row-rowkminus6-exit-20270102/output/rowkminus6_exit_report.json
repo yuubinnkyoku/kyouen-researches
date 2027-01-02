@@ -1,0 +1,872 @@
+{
+ "kit": "caps-m4row-rowkminus6-exit-20270102",
+ "status": "PASS",
+ "checks": 186978,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "x1_bridge": {
+  "checks": 13983,
+  "points": 96,
+  "law": "extended Newton evaluation (valid for negative w) equals the published evaluator for w >= 0 and reproduces the direct engine P/S rows below the family anchor",
+  "status": "PASS"
+ },
+ "g2_b0inc6": {
+  "checks": 186752,
+  "law": "t_0 < ... < t_6 from B0inc6(k) upward (k = 14..60; verified through B = 200 for k >= 15 and B = 1000 for k = 14); table spike 738 at k=14 (the chain heals step by step from the top as B grows), minimum plateau 47 at k = 21..24; k = 9..13 have no chain base (t_6 < t_5 at every recorded base k+2..200, the j=6 reversal window)",
+  "B0inc6": {
+   "14": 738,
+   "15": 154,
+   "16": 93,
+   "17": 70,
+   "18": 59,
+   "19": 53,
+   "20": 49,
+   "21": 47,
+   "22": 47,
+   "23": 47,
+   "24": 47,
+   "25": 48,
+   "26": 49,
+   "27": 50,
+   "28": 52,
+   "29": 53,
+   "30": 55,
+   "31": 56,
+   "32": 58,
+   "33": 59,
+   "34": 61,
+   "35": 63,
+   "36": 64,
+   "37": 66,
+   "38": 68,
+   "39": 69,
+   "40": 71,
+   "41": 73,
+   "42": 75,
+   "43": 76,
+   "44": 78,
+   "45": 80,
+   "46": 82,
+   "47": 84,
+   "48": 85,
+   "49": 87,
+   "50": 89,
+   "51": 91,
+   "52": 93,
+   "53": 95,
+   "54": 97,
+   "55": 98,
+   "56": 100,
+   "57": 102,
+   "58": 104,
+   "59": 106,
+   "60": 108
+  },
+  "canonical_ge_B0inc6_from": 19,
+  "status": "PASS"
+ },
+ "g3_dominance": {
+  "checks": 186756,
+  "law": "row k-j top dominance t_j > t_{j-1} holds on the kit frame k = 9..60 exactly from k = 14 (j=6), 17 (j=7), 19 (j=8), 21 (j=9); sign consistent across the two recorded bases at every k (base-free evidence; hand proof open).  Shift-law table with K8505/K8507/K8518: j=3..9 -> 6, 9, 12, 14, 17, 19, 21 (steps +3, +3, +2, +3, +2, +2)",
+  "reversal_ks": {
+   "6": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "7": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "8": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "9": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  "status": "PASS"
+ },
+ "g5_exit_law": {
+  "checks": 186758,
+  "law": "canonical bases: exit == N6* for all k = 12..60 (49/49; k = 19..60 theorem instances, k = 12..18 model facts - k=12..16 row max t_0 with full-band jump, k=17,18 row max t_6 but canonical < B0inc6); k = 9, 10, 11: exit = N6*+1 (r crosses t6 inside the band, clears the row max one step later).  count-8 census: dips exactly {37: (N6*-1, 5), 40: (.,2), 50: (.,4), 59: (.,1), 60: (.,6)}, all single last-step, five DIFFERENT depths, k=59,60 consecutive; count 5 <=> r in (t_1,t_2), 4 <=> (t_2,t_3), 2 <=> (t_4,t_5), 1 <=> (t_5,t_6), 6 <=> (t_0,t_1)",
+  "per_k": {
+   "9": {
+    "a0": 19,
+    "canonical_base": 17,
+    "N6star": 2,
+    "exit": 3,
+    "exit_law": "N6*+1",
+    "dips": {
+     "2": 2
+    },
+    "theorem_instance": false
+   },
+   "10": {
+    "a0": 22,
+    "canonical_base": 20,
+    "N6star": 4,
+    "exit": 5,
+    "exit_law": "N6*+1",
+    "dips": {
+     "4": 6
+    },
+    "theorem_instance": false
+   },
+   "11": {
+    "a0": 26,
+    "canonical_base": 24,
+    "N6star": 7,
+    "exit": 8,
+    "exit_law": "N6*+1",
+    "dips": {
+     "7": 2
+    },
+    "theorem_instance": false
+   },
+   "12": {
+    "a0": 29,
+    "canonical_base": 27,
+    "N6star": 10,
+    "exit": 10,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "13": {
+    "a0": 33,
+    "canonical_base": 31,
+    "N6star": 13,
+    "exit": 13,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "14": {
+    "a0": 36,
+    "canonical_base": 34,
+    "N6star": 15,
+    "exit": 15,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "15": {
+    "a0": 40,
+    "canonical_base": 38,
+    "N6star": 18,
+    "exit": 18,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "16": {
+    "a0": 43,
+    "canonical_base": 41,
+    "N6star": 21,
+    "exit": 21,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "17": {
+    "a0": 47,
+    "canonical_base": 45,
+    "N6star": 24,
+    "exit": 24,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "18": {
+    "a0": 51,
+    "canonical_base": 49,
+    "N6star": 27,
+    "exit": 27,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": false
+   },
+   "19": {
+    "a0": 55,
+    "canonical_base": 53,
+    "N6star": 30,
+    "exit": 30,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "20": {
+    "a0": 59,
+    "canonical_base": 57,
+    "N6star": 33,
+    "exit": 33,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "21": {
+    "a0": 63,
+    "canonical_base": 61,
+    "N6star": 36,
+    "exit": 36,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "22": {
+    "a0": 67,
+    "canonical_base": 65,
+    "N6star": 39,
+    "exit": 39,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "23": {
+    "a0": 71,
+    "canonical_base": 69,
+    "N6star": 42,
+    "exit": 42,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "24": {
+    "a0": 75,
+    "canonical_base": 73,
+    "N6star": 45,
+    "exit": 45,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "25": {
+    "a0": 79,
+    "canonical_base": 77,
+    "N6star": 48,
+    "exit": 48,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "26": {
+    "a0": 84,
+    "canonical_base": 82,
+    "N6star": 52,
+    "exit": 52,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "27": {
+    "a0": 88,
+    "canonical_base": 86,
+    "N6star": 55,
+    "exit": 55,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "28": {
+    "a0": 92,
+    "canonical_base": 90,
+    "N6star": 58,
+    "exit": 58,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "29": {
+    "a0": 96,
+    "canonical_base": 94,
+    "N6star": 62,
+    "exit": 62,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "30": {
+    "a0": 101,
+    "canonical_base": 99,
+    "N6star": 65,
+    "exit": 65,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "31": {
+    "a0": 105,
+    "canonical_base": 103,
+    "N6star": 68,
+    "exit": 68,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "32": {
+    "a0": 110,
+    "canonical_base": 108,
+    "N6star": 72,
+    "exit": 72,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "33": {
+    "a0": 114,
+    "canonical_base": 112,
+    "N6star": 75,
+    "exit": 75,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "34": {
+    "a0": 119,
+    "canonical_base": 117,
+    "N6star": 79,
+    "exit": 79,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "35": {
+    "a0": 123,
+    "canonical_base": 121,
+    "N6star": 82,
+    "exit": 82,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "36": {
+    "a0": 128,
+    "canonical_base": 126,
+    "N6star": 86,
+    "exit": 86,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "37": {
+    "a0": 132,
+    "canonical_base": 130,
+    "N6star": 90,
+    "exit": 90,
+    "exit_law": "N6*",
+    "dips": {
+     "89": 5
+    },
+    "theorem_instance": true
+   },
+   "38": {
+    "a0": 137,
+    "canonical_base": 135,
+    "N6star": 93,
+    "exit": 93,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "39": {
+    "a0": 142,
+    "canonical_base": 140,
+    "N6star": 97,
+    "exit": 97,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "40": {
+    "a0": 146,
+    "canonical_base": 144,
+    "N6star": 101,
+    "exit": 101,
+    "exit_law": "N6*",
+    "dips": {
+     "100": 2
+    },
+    "theorem_instance": true
+   },
+   "41": {
+    "a0": 151,
+    "canonical_base": 149,
+    "N6star": 104,
+    "exit": 104,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "42": {
+    "a0": 156,
+    "canonical_base": 154,
+    "N6star": 108,
+    "exit": 108,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "43": {
+    "a0": 160,
+    "canonical_base": 158,
+    "N6star": 112,
+    "exit": 112,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "44": {
+    "a0": 165,
+    "canonical_base": 163,
+    "N6star": 115,
+    "exit": 115,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "45": {
+    "a0": 170,
+    "canonical_base": 168,
+    "N6star": 119,
+    "exit": 119,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "46": {
+    "a0": 175,
+    "canonical_base": 173,
+    "N6star": 123,
+    "exit": 123,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "47": {
+    "a0": 180,
+    "canonical_base": 178,
+    "N6star": 127,
+    "exit": 127,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "48": {
+    "a0": 184,
+    "canonical_base": 182,
+    "N6star": 131,
+    "exit": 131,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "49": {
+    "a0": 189,
+    "canonical_base": 187,
+    "N6star": 135,
+    "exit": 135,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "50": {
+    "a0": 194,
+    "canonical_base": 192,
+    "N6star": 139,
+    "exit": 139,
+    "exit_law": "N6*",
+    "dips": {
+     "138": 4
+    },
+    "theorem_instance": true
+   },
+   "51": {
+    "a0": 199,
+    "canonical_base": 197,
+    "N6star": 142,
+    "exit": 142,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "52": {
+    "a0": 204,
+    "canonical_base": 202,
+    "N6star": 146,
+    "exit": 146,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "53": {
+    "a0": 209,
+    "canonical_base": 207,
+    "N6star": 150,
+    "exit": 150,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "54": {
+    "a0": 214,
+    "canonical_base": 212,
+    "N6star": 154,
+    "exit": 154,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "55": {
+    "a0": 219,
+    "canonical_base": 217,
+    "N6star": 158,
+    "exit": 158,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "56": {
+    "a0": 224,
+    "canonical_base": 222,
+    "N6star": 162,
+    "exit": 162,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "57": {
+    "a0": 229,
+    "canonical_base": 227,
+    "N6star": 166,
+    "exit": 166,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "58": {
+    "a0": 234,
+    "canonical_base": 232,
+    "N6star": 170,
+    "exit": 170,
+    "exit_law": "N6*",
+    "dips": {},
+    "theorem_instance": true
+   },
+   "59": {
+    "a0": 239,
+    "canonical_base": 237,
+    "N6star": 175,
+    "exit": 175,
+    "exit_law": "N6*",
+    "dips": {
+     "174": 1
+    },
+    "theorem_instance": true
+   },
+   "60": {
+    "a0": 244,
+    "canonical_base": 242,
+    "N6star": 179,
+    "exit": 179,
+    "exit_law": "N6*",
+    "dips": {
+     "178": 6
+    },
+    "theorem_instance": true
+   }
+  },
+  "status": "PASS"
+ },
+ "g6_segments": {
+  "checks": 186759,
+  "law": "[N6*, N5*) = {k-1:3, k-2:4, k-3:5, k-4:6, k-5:7} at all k = 12..60 except the PUBLISHED row k-5 dip points N = N5*-1 at k = 31, 35, 44, 51, 59 (the K8518 dips land inside the new segment; row k-5 has count 4/3/4/3/4 there, band membership re-verified); NO new exceptions.  6-row staircase N6* <= N5* <= N4* <= N3 <= N2 <= NEXP at every k = 9..60",
+  "exception_ks": [
+   31,
+   35,
+   44,
+   51,
+   59
+  ],
+  "status": "PASS"
+ },
+ "g1_t6_law": {
+  "checks": 186759,
+  "law": "t_{k-6,6} = 4(k-6)(k-1)^{k-1} / (k^{k-5} D6(k)), D6 = 4k^5+k^4+k^3+k^2+k+1: base-free, support {0..6}, degree 6, ncP[0..6] > 0, verified k = 9..60 at three bases per k against the engine (the j=6 member of the K8519 family law, independently re-verified)",
+  "per_k": {
+   "9": {
+    "a0": 19,
+    "canonical_base": 17
+   },
+   "10": {
+    "a0": 22,
+    "canonical_base": 20
+   },
+   "11": {
+    "a0": 26,
+    "canonical_base": 24
+   },
+   "12": {
+    "a0": 29,
+    "canonical_base": 27
+   },
+   "13": {
+    "a0": 33,
+    "canonical_base": 31
+   },
+   "14": {
+    "a0": 36,
+    "canonical_base": 34
+   },
+   "15": {
+    "a0": 40,
+    "canonical_base": 38
+   },
+   "16": {
+    "a0": 43,
+    "canonical_base": 41
+   },
+   "17": {
+    "a0": 47,
+    "canonical_base": 45
+   },
+   "18": {
+    "a0": 51,
+    "canonical_base": 49
+   },
+   "19": {
+    "a0": 55,
+    "canonical_base": 53
+   },
+   "20": {
+    "a0": 59,
+    "canonical_base": 57
+   },
+   "21": {
+    "a0": 63,
+    "canonical_base": 61
+   },
+   "22": {
+    "a0": 67,
+    "canonical_base": 65
+   },
+   "23": {
+    "a0": 71,
+    "canonical_base": 69
+   },
+   "24": {
+    "a0": 75,
+    "canonical_base": 73
+   },
+   "25": {
+    "a0": 79,
+    "canonical_base": 77
+   },
+   "26": {
+    "a0": 84,
+    "canonical_base": 82
+   },
+   "27": {
+    "a0": 88,
+    "canonical_base": 86
+   },
+   "28": {
+    "a0": 92,
+    "canonical_base": 90
+   },
+   "29": {
+    "a0": 96,
+    "canonical_base": 94
+   },
+   "30": {
+    "a0": 101,
+    "canonical_base": 99
+   },
+   "31": {
+    "a0": 105,
+    "canonical_base": 103
+   },
+   "32": {
+    "a0": 110,
+    "canonical_base": 108
+   },
+   "33": {
+    "a0": 114,
+    "canonical_base": 112
+   },
+   "34": {
+    "a0": 119,
+    "canonical_base": 117
+   },
+   "35": {
+    "a0": 123,
+    "canonical_base": 121
+   },
+   "36": {
+    "a0": 128,
+    "canonical_base": 126
+   },
+   "37": {
+    "a0": 132,
+    "canonical_base": 130
+   },
+   "38": {
+    "a0": 137,
+    "canonical_base": 135
+   },
+   "39": {
+    "a0": 142,
+    "canonical_base": 140
+   },
+   "40": {
+    "a0": 146,
+    "canonical_base": 144
+   },
+   "41": {
+    "a0": 151,
+    "canonical_base": 149
+   },
+   "42": {
+    "a0": 156,
+    "canonical_base": 154
+   },
+   "43": {
+    "a0": 160,
+    "canonical_base": 158
+   },
+   "44": {
+    "a0": 165,
+    "canonical_base": 163
+   },
+   "45": {
+    "a0": 170,
+    "canonical_base": 168
+   },
+   "46": {
+    "a0": 175,
+    "canonical_base": 173
+   },
+   "47": {
+    "a0": 180,
+    "canonical_base": 178
+   },
+   "48": {
+    "a0": 184,
+    "canonical_base": 182
+   },
+   "49": {
+    "a0": 189,
+    "canonical_base": 187
+   },
+   "50": {
+    "a0": 194,
+    "canonical_base": 192
+   },
+   "51": {
+    "a0": 199,
+    "canonical_base": 197
+   },
+   "52": {
+    "a0": 204,
+    "canonical_base": 202
+   },
+   "53": {
+    "a0": 209,
+    "canonical_base": 207
+   },
+   "54": {
+    "a0": 214,
+    "canonical_base": 212
+   },
+   "55": {
+    "a0": 219,
+    "canonical_base": 217
+   },
+   "56": {
+    "a0": 224,
+    "canonical_base": 222
+   },
+   "57": {
+    "a0": 229,
+    "canonical_base": 227
+   },
+   "58": {
+    "a0": 234,
+    "canonical_base": 232
+   },
+   "59": {
+    "a0": 239,
+    "canonical_base": 237
+   },
+   "60": {
+    "a0": 244,
+    "canonical_base": 242
+   }
+  },
+  "status": "PASS"
+ },
+ "g4_notie": {
+  "checks": 186760,
+  "sweep_ties": 0,
+  "law": "k^{N+k-6} D6(k) = 4(k-6)(k-1)^{N+k-1} has no solutions on k = 9..60 x N = 1..300 (machine echo); hand proof for all k >= 9, N >= 1 in README (D4''': gcd(k, k-1) = 1 forces k^{N+k-6} | 4(k-6), but k^{N+k-6} >= k^2 > 4(k-6) since k^2 - 4k + 24 > 0 - contradiction)",
+  "status": "PASS"
+ },
+ "g7_family_j9": {
+  "checks": 186969,
+  "law": "family law j=9: c_9=11, e_9=2 (odd-j pattern), t_{k-9,9} = 11(k-9)(k-1)^{k-1}/(k^{k-8} D9(k)), D9 = 11k^8+2(k^7+...+1), OUT-OF-SAMPLE prediction of the K8519 c/e pattern, verified against the engine on the full slot domain k = 10..60 (three bases per k, first fit at k = 10); Delta_9 = 5(k-7)D9 - 11k(k-9)D8 EQUALS the staircase-gap family 54k^8 + 18(k^7+...+k^2) + 29k - 80 (exact polynomial identity), positive on k = 10..200, hand-positive for all k >= 2 (K8519 component 5 covers j = 9); Delta_6 identity re-verified",
+  "delta9_ascending": [
+   -80,
+   29,
+   18,
+   18,
+   18,
+   18,
+   18,
+   18,
+   54
+  ],
+  "status": "PASS"
+ },
+ "h9_anatomy_xcheck": {
+  "checks": 186972,
+  "law": "published k58/59/60 prelim ANATOMY row k-6 exits equal N6* at all three k (170, 175, 179); independent path (published model tables vs closed form)",
+  "status": "PASS"
+ },
+ "g8_tamper": {
+  "checks": 186978,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
