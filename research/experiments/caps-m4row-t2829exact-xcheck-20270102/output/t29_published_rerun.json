@@ -1,0 +1,185 @@
+{
+  "a0": 96,
+  "en_scan_base94": {
+    "55": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "19": 12,
+        "20": 11,
+        "21": 10,
+        "22": 9,
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "56": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "20": 11,
+        "21": 10,
+        "22": 9,
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "57": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "20": 11,
+        "21": 10,
+        "22": 9,
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "58": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "21": 10,
+        "22": 9,
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "59": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "22": 9,
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "60": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "61": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "23": 8,
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "62": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "24": 7,
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "63": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "25": 6,
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "64": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "26": 5,
+        "27": 4,
+        "28": 3
+      }
+    },
+    "65": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "27": 4,
+        "28": 3
+      }
+    },
+    "66": {
+      "all_rows_pass": false,
+      "bad_rows": {
+        "28": 3
+      }
+    },
+    "67": {
+      "all_rows_pass": true,
+      "bad_rows": {}
+    },
+    "68": {
+      "all_rows_pass": true,
+      "bad_rows": {}
+    }
+  },
+  "engine": "K8400..K8406 kit engine, fresh from-first-principles kit (no literal tables; all objects recomputed at run time; 95 published peek pins re-pinned in G5)",
+  "g1_reg": {
+    "checks": 1740,
+    "status": "PASS"
+  },
+  "g2_band": {
+    "board_zero_checks": 1326,
+    "checks": 234,
+    "status": "PASS"
+  },
+  "g3_ttpos": {
+    "c29_rows_certified": 29,
+    "checks": 3765,
+    "status": "PASS"
+  },
+  "g4_out": {
+    "checks": 3803,
+    "status": "PASS"
+  },
+  "g5_census": {
+    "checks": 1055,
+    "peek_pins": 95,
+    "status": "PASS"
+  },
+  "g5x_ext": {
+    "checks": 10419,
+    "status": "PASS"
+  },
+  "g6_small": {
+    "checks": 4455,
+    "slices": 66,
+    "status": "PASS"
+  },
+  "g7_dkx": {
+    "checks": 30955,
+    "status": "PASS"
+  },
+  "k": 29,
+  "n_exp": 67,
+  "statement": "for all integers a >= 30, v >= 0: d_29(0)|(a,v) = 0 iff 0 <= v <= (a-30)//29; strictly positive outside for a >= 36, with the six exception rows a=30..35 negative at v in {1,2}/{1} (w(29)=6, THIRD consecutive)",
+  "status": "ALL PASS",
+  "theorem": "T29-EXACT"
+}
