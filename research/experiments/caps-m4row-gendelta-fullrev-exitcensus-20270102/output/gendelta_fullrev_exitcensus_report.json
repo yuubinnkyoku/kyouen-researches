@@ -1,0 +1,219 @@
+{
+ "kit": "caps-m4row-gendelta-fullrev-exitcensus-20270102",
+ "status": "PASS",
+ "checks": 55304,
+ "p0_provenance": {
+  "checks": 2,
+  "blob_sha_t35_script": "3f36104fef5db16957c966242804072d8c0546fe",
+  "published_output_all_pass": true,
+  "status": "PASS"
+ },
+ "p1_sibling_xcheck": {
+  "checks": 6,
+  "blob_sha_rowkminus6_script": "d1e13b44d5194fcd7cd529310465d4965f7bd159",
+  "rerun_returncode": 0,
+  "rerun_byte_identical": true,
+  "published_checks": 186978,
+  "status": "PASS"
+ },
+ "g1_general_delta": {
+  "checks": 9366,
+  "law": "Delta_j = [j(j+3)/2]k^{j-1} + 2j(k^{j-2}+...+k^2) + (3j+2)k - (j^2-1) for ALL j >= 3 (j=2: 3k-1), where Delta_j = c_{j-1}(k-j+1)D_j - c_j k(k-j)D_{j-1} and D_j = c_j k^{j-1} + e_j S_{j-2} carries the recorded parity pattern: HAND PROOF (README) via the S-expansions (k-j+1)S_{j-2} = k^{j-1}+(2-j)(k^{j-2}+...+k)-(j-1) and k(k-j)S_{j-3} = k^{j-1}-(j-1)(k^{j-2}+...+k^2)-jk plus the parity identities c_{j-1}c_j=(j+1)(j+2)/2, c_{j-1}e_j=j+1, c_je_{j-1}=j+2 (all four parity combos; j=2 excluded since e_1=0); machine echo: exact identity j = 3..40, positivity k = 2..200, parity constants per j - closes the 'general identity unproven' limitation of K8519/K8521; GIVEN the family law closed forms, the strict staircase t_{k-j,j} < t_{k-j+1,j-1} holds for EVERY j >= 3",
+  "identity_j_range": [
+   3,
+   40
+  ],
+  "delta10_ascending": [
+   -99,
+   32,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   20,
+   65
+  ],
+  "status": "PASS"
+ },
+ "g2_full_reversal": {
+  "checks": 55074,
+  "law": "for every j = 3..10, row k-j is STRICTLY full-band reversed t_0 > t_1 > ... > t_j at EVERY recorded base B = k+2..200 on the whole slot range below the dominance window, k = j+1..w_j-1 (w_j = 6,9,12,14,17,19,21,23; w_3..w_9 published, the j=10 window bottom {11..22} and k=23 top-pair boundary established by this kit's own sweep - the full dominance window j=10 is the 1000z lane's staked item, not claimed here); at k = w_j the top pair is already non-reversed (the band heals from the top).  Upgrades the published top-pair reversal records (K8507 D3', K8518 E3, K8520 H2) to a unified full-band law, extended to the full slot domains and to j = 7..10.  EXCEPTION j = 2: no full-reversal window (k=3 support base-dependent - fails exactly at base 5 on the probed range 5..40, holds at 6..40; k=4..8 not full-band reversed at any recorded base, support full throughout k+2..200)",
+  "windows": {
+   "3": {
+    "ks": [
+     4,
+     5
+    ],
+    "w_j": 6
+   },
+   "4": {
+    "ks": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "w_j": 9
+   },
+   "5": {
+    "ks": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "w_j": 12
+   },
+   "6": {
+    "ks": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "w_j": 14
+   },
+   "7": {
+    "ks": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "w_j": 17
+   },
+   "8": {
+    "ks": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "w_j": 19
+   },
+   "9": {
+    "ks": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "w_j": 21
+   },
+   "10": {
+    "ks": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "w_j": 23
+   }
+  },
+  "exception_j": 2,
+  "j2_k3_fail_bases": [
+   5
+  ],
+  "status": "PASS"
+ },
+ "g3_exit_census": {
+  "checks": 55292,
+  "law": "adjacent-exit trichotomy (base-free closed forms, published inequality conventions, k = 9..60): N_j* = N_{j-1}* - 1 for the majority; EQUALITIES (empty staircase segments) only at j=3: k = 52, 58 - the SAME ks as the K8508 [N5*,N4*) segment's new isomorphic row k-4 dips; gap sets frozen per j (the row k-j dip ks sit inside the (j+1)-gap set or end one step short: k=59 for j=6 has N_6* = N_5*-1, the exit landing exactly on the row k-5 dip step)",
+  "census": {
+   "3": {
+    "one_step": 46,
+    "equal": [
+     52,
+     58
+    ],
+    "gap": [
+     9,
+     14,
+     18,
+     23
+    ]
+   },
+   "4": {
+    "one_step": 50,
+    "equal": [],
+    "gap": [
+     10,
+     17
+    ]
+   },
+   "5": {
+    "one_step": 42,
+    "equal": [],
+    "gap": [
+     9,
+     10,
+     11,
+     13,
+     16,
+     24,
+     28,
+     33,
+     52,
+     58
+    ]
+   },
+   "6": {
+    "one_step": 41,
+    "equal": [],
+    "gap": [
+     9,
+     10,
+     11,
+     12,
+     14,
+     15,
+     25,
+     31,
+     35,
+     44,
+     51
+    ]
+   }
+  },
+  "status": "PASS"
+ },
+ "g4_tamper": {
+  "checks": 55304,
+  "mutations": 6,
+  "detected": 6,
+  "status": "PASS"
+ }
+}
