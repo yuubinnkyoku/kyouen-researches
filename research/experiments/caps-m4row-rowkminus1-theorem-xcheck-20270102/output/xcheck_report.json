@@ -1,0 +1,252 @@
+{
+ "X10_c5_notie": {
+  "checks": 3839,
+  "k_range": "3..80 (extension beyond kit's 45)",
+  "status": "PASS"
+ },
+ "X11_prelim_literals": {
+  "a0_series_k38_46": "137,142,146,151,156,160,165,170,175",
+  "k41_run": "[105,109] ends at NEXP-1",
+  "k44_run": "[117,120]",
+  "k45_first_pass": "125 = a0(45)-45 (k45 prelim, commit df7ac23e)",
+  "status": "PASS"
+ },
+ "X12_tamper": {
+  "P_wrong_root": "detected",
+  "c5_plus_one": "detected",
+  "failure_off_by_one": "detected",
+  "k39_table_tamper": "detected",
+  "lead_off_by_one": "detected",
+  "notie_fake": "detected",
+  "status": "PASS (7/7 detected)",
+  "tie_wrong_exponent": "detected"
+ },
+ "X1_provenance": {
+  "dep_blob_shas": "2/2",
+  "manifest_sha256": "3/3",
+  "status": "PASS"
+ },
+ "X2_published_rerun": {
+  "result": "PASS 478353 checks ~1m44s, stdout byte-identical to output/rowkminus1_report.json, md5 1977dc5650dfb988edd8c6de4172825c, rerun identical",
+  "status": "PASS"
+ },
+ "X3_numl_vs_published_module": {
+  "points": 195,
+  "status": "PASS"
+ },
+ "X4_lemma_a": {
+  "extension_max_a": 200,
+  "grid": "t=1..45, a in [max(t+1,6), min(2t+9, t+12)] (offset from the published grid) + extension points a=64..200",
+  "lead_numl": "3*t^a*(a-5) via divided differences",
+  "points": 534,
+  "status": "PASS"
+ },
+ "X5_lead_q": {
+  "identity_points_per_pt": "a+1",
+  "lead_q": "3*t^t*(a-5)",
+  "points": 26,
+  "status": "PASS"
+ },
+ "X6_closed_forms": {
+  "P_kminus1": "3*k^k*(a-5)",
+  "S_kminus1": "3*(k-1)^k*(a-5)",
+  "k_range": "3..45 + extension 46,48,50,52",
+  "path": "s-interpolation of R_k / R'_{k-1} (independent of the kit's extraction identities)",
+  "points": 229,
+  "status": "PASS"
+ },
+ "X7_tie_identity": {
+  "bases": {
+   "28": [
+    90,
+    97,
+    112,
+    113
+   ],
+   "33": [
+    97,
+    112,
+    135
+   ],
+   "38": [
+    97,
+    112,
+    135,
+    158
+   ],
+   "41": [
+    97,
+    112,
+    149,
+    172
+   ],
+   "44": [
+    97,
+    112,
+    163,
+    186
+   ],
+   "45": [
+    97,
+    112,
+    168,
+    191
+   ]
+  },
+  "k": [
+   28,
+   33,
+   38,
+   41,
+   44,
+   45
+  ],
+  "points": 23,
+  "status": "PASS",
+  "tie_value": "((k-1)/k)^k exact"
+ },
+ "X8_failure_set_law": {
+  "k_range": "28..45",
+  "law": "nbad(row k-1)=3 iff N<=NEXP-1, 0 at NEXP (and NEXP+1 extension), both paths",
+  "per_k": {
+   "28": {
+    "a0": 92,
+    "nexp": 64
+   },
+   "29": {
+    "a0": 96,
+    "nexp": 67
+   },
+   "30": {
+    "a0": 101,
+    "nexp": 71
+   },
+   "31": {
+    "a0": 105,
+    "nexp": 74
+   },
+   "32": {
+    "a0": 110,
+    "nexp": 78
+   },
+   "33": {
+    "a0": 114,
+    "nexp": 81
+   },
+   "34": {
+    "a0": 119,
+    "nexp": 85
+   },
+   "35": {
+    "a0": 123,
+    "nexp": 88
+   },
+   "36": {
+    "a0": 128,
+    "nexp": 92
+   },
+   "37": {
+    "a0": 132,
+    "nexp": 95
+   },
+   "38": {
+    "a0": 137,
+    "nexp": 99
+   },
+   "39": {
+    "a0": 142,
+    "nexp": 103
+   },
+   "40": {
+    "a0": 146,
+    "nexp": 106
+   },
+   "41": {
+    "a0": 151,
+    "nexp": 110
+   },
+   "42": {
+    "a0": 156,
+    "nexp": 114
+   },
+   "43": {
+    "a0": 160,
+    "nexp": 117
+   },
+   "44": {
+    "a0": 165,
+    "nexp": 121
+   },
+   "45": {
+    "a0": 170,
+    "nexp": 125
+   }
+  },
+  "points": 126,
+  "status": "PASS"
+ },
+ "X9_k39_published_table": {
+  "N_window": [
+   55,
+   56,
+   57,
+   58,
+   59,
+   60,
+   61,
+   62,
+   63,
+   64,
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   73,
+   74,
+   75,
+   76,
+   77,
+   78,
+   79,
+   80,
+   81,
+   82,
+   83,
+   84,
+   85,
+   86,
+   87,
+   88,
+   89,
+   90,
+   91,
+   92,
+   93,
+   94,
+   95,
+   96,
+   97,
+   98,
+   99,
+   100,
+   101,
+   102,
+   103
+  ],
+  "points": 49,
+  "row": "38 (k-1)",
+  "source": "published threshold_k39_report.json (kit caps-m4row-enscan-threshold-k39-20270102)",
+  "status": "PASS"
+ },
+ "checks": 475425,
+ "engine": "evaluation + Newton divided differences (no coefficient-list algebra, no kit-code import)",
+ "kit": "caps-m4row-rowkminus1-theorem-xcheck-20270102",
+ "limits": "Independent evaluation-based verification of the K8500 claims on the recorded grids plus extensions (Lemma A to a=200, closed forms to k=52, C5/no-tie to k=80, NEXP+1). Universal claims remain hand proofs; this xcheck machine-verifies them by a different algorithm and cross-checks published data (k39 model_table_39 row 38, prelim a0 series). 11x11 empty board UNKNOWN; verdicts NOT consumed.",
+ "published_rerun_md5": "1977dc5650dfb988edd8c6de4172825c",
+ "status": "PASS",
+ "target": "K8500 caps-m4row-rowkminus1-theorem-20270102"
+}
