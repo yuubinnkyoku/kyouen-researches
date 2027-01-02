@@ -1,0 +1,57 @@
+run-xcheck.log -- 0845z long-term lane, cross-lane remeasure xcheck batch 11
+(3 published n11-12243 battery keys: 361029, 410159, 347118)
+
+Context
+- Batch 11 of the cross-lane xcheck series, following batch 10
+  (n11-12243-414108-413812-367896-xcheck-0845z-20270102, commits f9fe1932 + 490ea7d5).
+- Key selection per the 0800z lane ranking note (33fdc570): the next three
+  lightest un-xchecked keys by published gate nodes,
+  361029 (7539520) < 410159 (7696063) < 347118 (7723691), ranks 4-6 of the
+  36-key census. All three are standard @15M archetype (gate 4/4 resolve at
+  15M, third at 15M, no escalation).
+- Engine pins enforced by run_xcheck.sh sha_pin at every drive start:
+  jsreplay.js  845856175d3c793a7eb4306f5902ecda3f1c046a8a53e8f34ed375e51febc3df
+  third_impl.js 08ea958ff59c3234ec5ac55c5c40689bd0999a34e101a88ea0546800cc4a1998
+
+Drive
+- Driver: run_xcheck.sh (3 kids in parallel, 1 legal + 4 gate + 2 third
+  processes per kid = 21 processes total, skip-grep resume design).
+- Foreground rounds of `timeout 290 bash run_xcheck.sh` repeated until
+  XCHECK_ALL_DONE (nohup/background is killed by the wrapper; not used).
+- CPU parallelism kept at 3 concurrent kids (within the ~4-parallel guidance;
+  host has 2 cores, so gate replays interleave).
+
+Environment reset (disclosed honestly)
+- At ~09:30Z the sandbox environment was reset and the work directory was
+  wiped once. The first partial drive of this batch (legal rows + the first
+  g1/g2 gate rows) was lost. Nothing had been published from it, so there is
+  no impact on the record; the kit was rebuilt from main:
+  - published/ 12 files re-fetched from main and blob-SHA verified
+    (done-361029 52dd2c23..., gate-361029 6ef41f4c..., all 12 OK),
+  - input/gate-361029.csv and input/gate-410159.csv rebuilt,
+  - input/gate-347118.csv copied byte-identical from the n11-12243 battery
+    kit on main,
+  - run_xcheck.sh and scripts/ restored,
+  - the whole 21-process drive was then re-run from scratch.
+- All rows in output/ therefore come from the post-reset re-drive; no row
+  survives from the lost partial run.
+
+Completion
+- 21/21 processes done, XCHECK_ALL_DONE 09:55:00Z (2027-01-02).
+- Gate rows: 16 lines per kid (per g1..g4: 2 comment header + 1 replay row +
+  1 replay_done row), third rows: 2 lines per kid (X and Y), as expected.
+
+Verification (this session, post-completion)
+- scripts/xcheck_verify_12243_3keys_b11.py: G1..G5 ALL PASS, exit 0
+  (output/verify.log). G2 gate 4/4 node-exact per kid, G3 third X/Y
+  pair-identical per kid, G5 published-vs-xcheck field-exact (tag and wall_s
+  excluded), G4 no WIN rows.
+- scripts/tamper_b11.sh: 5/5 tamper cases fail-closed (T1 gate nodes ->
+  G2+G5, T2 third expansion -> G3+G5, T3 legal derived -> G1, T4 published
+  pp nodes -> G5, T5 third result 2->1 WIN -> G3+G4+G5), each restored with
+  cmp-identical backup, clean rerun exit 0 (output/tamper.log).
+
+Status
+- 11x11 empty board remains UNKNOWN. This batch only re-measures three
+  published battery rows independently; no verdict is consumed and no
+  WIN/LOSS adjudication is made here.

@@ -1,0 +1,26 @@
+=== T1: output/xcheck-gate-347118.txt : s/2,7723691,161,/2,7723692,161,/ : expect [G2 G5]
+verify_exit=1
+FAIL G2 347118 gate@15M nodes ['7723691', '7723692'] != 7723691
+FAIL G5 347118 gate field mismatch ['347118', '15000000', 'g1', 'replay', '0', '5', '112', '0', '15000000', '2', '7723692', '161', '1170935903116331008', '34359738369'] vs ['347118', '15000000', 'pp1', 'replay', '0', '5', '112', '0', '15000000', '2', '7723691', '93', '1170935903116331008', '34359738369']
+T1: tamper detected fail-closed, restored OK
+=== T2: output/xcheck-third-347118.txt : s/2,9277117,4534386,103.49,/2,9277118,4534386,103.49,/ : expect [G3 G5]
+verify_exit=1
+FAIL G3 347118 third not pair-identical [('2', '9277118', '4534386'), ('2', '9277117', '4534386')]
+FAIL G5 347118 third field mismatch ['347118', '15000000', 'X', 'third', '347118', '5', '112', '112', '2', '9277118', '4534386', '103.49', '1170935903116331008', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=5082822', 'memoPower=22'] vs ['347118', '15000000', 'A', 'third', '347118', '5', '112', '112', '2', '9277117', '4534386', '61.48', '1170935903116331008', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=5082822', 'memoPower=22']
+T2: tamper detected fail-closed, restored OK
+=== T3: output/legal-347118.txt : s/third,347118,5,-1,112,0,2,/third,347118,5,-1,111,0,2,/ : expect [G1]
+verify_exit=1
+FAIL G1 347118 legal derived=111 expected=112
+T3: tamper detected fail-closed, restored OK
+=== T4: published/gate-347118.txt : s/2,7723691,93,/2,7723692,93,/ : expect [G5]
+verify_exit=1
+FAIL G5 347118 gate field mismatch ['347118', '15000000', 'g1', 'replay', '0', '5', '112', '0', '15000000', '2', '7723691', '161', '1170935903116331008', '34359738369'] vs ['347118', '15000000', 'pp1', 'replay', '0', '5', '112', '0', '15000000', '2', '7723692', '93', '1170935903116331008', '34359738369']
+T4: tamper detected fail-closed, restored OK
+=== T5: output/xcheck-third-347118.txt : s/,2,9277117,4534386,103.49,/,1,9277117,4534386,103.49,/ : expect [G3 G4 G5]
+verify_exit=1
+FAIL G3 347118 third not pair-identical [('1', '9277117', '4534386'), ('2', '9277117', '4534386')]
+FAIL G4 WIN third row 347118
+FAIL G5 347118 third field mismatch ['347118', '15000000', 'X', 'third', '347118', '5', '112', '112', '1', '9277117', '4534386', '103.49', '1170935903116331008', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=5082822', 'memoPower=22'] vs ['347118', '15000000', 'A', 'third', '347118', '5', '112', '112', '2', '9277117', '4534386', '61.48', '1170935903116331008', '34359738369', 'clean', 'quads=95670', 'ttOverwrites=5082822', 'memoPower=22']
+T5: tamper detected fail-closed, restored OK
+clean rerun verify_exit=0
+TAMPER ALL PASS (5/5 fail-closed, clean rerun exit 0)
